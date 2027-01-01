@@ -77201,6 +77201,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give Allah your whole self and do good while you give it; the reward is kept with Him, and no name or group can stand in for either part.",
     "lessonBn": "নিজের সবটুকু আল্লাহকে সঁপে দিন, আর সৎকর্ম করতে করতেই দিন। প্রতিদান তাঁর কাছেই রাখা আছে। কোনো নাম বা দলের পরিচয় এ দুটোর কোনোটারই জায়গা নিতে পারে না।"
+  },
+  "69:12": {
+    "reflectionEn": "The flood has gone down and the ship has stopped. Now the surah says what it was all for: that it might be a reminder for you, and that an ear which keeps things might keep it. Not the sharpest ear or the most learned, just one that holds on. I think of how much has passed through mine: verses I have known since childhood, advice I asked for and let slip, a warning I agreed with and forgot by evening. Hearing was never my difficulty. Keeping was. To keep a thing is to find it still there when I am about to act, when a wrong is easy or a favour is going unthanked. What have I really kept of what I heard this week?",
+    "reflectionBn": "প্লাবন নেমে গেছে, নৌকা থেমেছে। এবার সূরাটি বলছে, এত কিছু কেন হলো: যেন তা তোমাদের জন্য স্মারক হয়, আর যে কান ধরে রাখতে জানে, সে যেন তা ধরে রাখে। সবচেয়ে তীক্ষ্ণ কান নয়, সবচেয়ে জ্ঞানী মানুষের কানও নয়। শুধু এমন কান, যা হাতছাড়া করে না। ভাবি, আমার কান দিয়ে কত কথাই তো এল আর গেল। ছোটবেলা থেকে জানা আয়াত, নিজে চেয়ে নেওয়া পরামর্শ, এমন সতর্কবাণী যাতে সকালে মাথা নেড়েছি আর সন্ধ্যায় ভুলে গেছি। শোনায় আমার ঘাটতি ছিল না, ঘাটতি ছিল ধরে রাখায়। ধরে রাখা মানে কাজের মুহূর্তে কথাটা হাতের কাছে পাওয়া, যখন গুনাহ করা সহজ, কিংবা কোনো নিয়ামতের শোকর বাদ পড়ে যাচ্ছে। এ সপ্তাহে যা শুনেছি, তার কতটুকু সত্যিই আমার কাছে রয়ে গেছে?",
+    "pointsEn": [
+      "Which verse have I heard so often that I no longer notice what it asks of me?",
+      "What good advice did I receive this year, agree with, and then let slip before it changed anything?",
+      "When I listen to the Qur'an, what is usually competing for my attention, and can I put it down for ten minutes?",
+      "Which everyday sight, like a boat on a river, could I let remind me of Allah's favour?",
+      "Who might keep a good word better than I have, if I passed it on to them carefully?"
+    ],
+    "pointsBn": [
+      "কোন আয়াতটা এত বেশি শুনেছি যে তা আমার কাছে কী চায়, সেটা আর খেয়ালই করি না?",
+      "এ বছর কোন ভালো পরামর্শ পেয়ে মাথা নেড়েছি, অথচ জীবনে কিছু বদলানোর আগেই তা হারিয়ে ফেলেছি?",
+      "কুরআন শোনার সময় সাধারণত কোন জিনিসটা আমার মন টেনে নেয়? দশ মিনিটের জন্য কি সেটা সরিয়ে রাখতে পারি?",
+      "নদীতে ভাসা নৌকার মতো রোজকার কোন দৃশ্য আমাকে আল্লাহর নিয়ামতের কথা মনে করিয়ে দিতে পারে?",
+      "যত্ন করে পৌঁছে দিলে কোন ভালো কথাটা আমার চেয়েও ভালোভাবে ধরে রাখতে পারেন এমন কেউ কি আমার আশপাশে আছেন?"
+    ],
+    "lessonEn": "Hearing a reminder is only the start. Keep one thing from Allah's Book until it changes what you do, then pass it on just as you heard it.",
+    "lessonBn": "উপদেশ কানে আসা শুধু শুরু। আল্লাহর কিতাব থেকে একটি কথা ততদিন ধরে রাখুন, যতদিন না তা আপনার আমল বদলে দেয়। তারপর যেমন শুনেছেন, তেমনি অন্যের কাছে পৌঁছে দিন।"
   }
 };
 

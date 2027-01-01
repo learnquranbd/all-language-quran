@@ -879,6 +879,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "69:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Carrying Was For",
+          "bn": "কেন তুলে নেওয়া হলো"
+        },
+        "p": [
+          {
+            "en": "Li-naj'alaha lakum tadhkiratan wa-ta'iyaha udhunun wa'iya: that We might make it for you a reminder, and that a conscious ear would be conscious of it. The sentence began in 69:11, where the water passed its bound and Allah carried people in the running ship; the reflection there stays with the rescue. These six Arabic words give its purpose, and the purpose has two parts. One is offered to a whole audience: for you. The other rests on a single ear.",
+            "bn": "লিনাজআলাহা লাকুম তাযকিরাতান ওয়া তাইয়াহা উযুনুন ওয়াইয়াহ: যেন আমি একে তোমাদের জন্য স্মারক বানাই, আর ধরে রাখার মতো কান যেন তা ধরে রাখে। বাক্যটি শুরু হয়েছিল ৬৯:১১ আয়াতে। পানি সেখানে সীমা ছাড়িয়ে গেল, আর আল্লাহ মানুষকে চলন্ত নৌযানে তুলে নিলেন। সেই উদ্ধারের কথা আছে ওই আয়াতের প্রবন্ধে। এখানে আরবি ছয়টি শব্দে বলা হচ্ছে তার উদ্দেশ্য। উদ্দেশ্যের দুটি অংশ। একটি সব শ্রোতার জন্য: তোমাদের জন্য। অন্যটির ভার একটিমাত্র কানের উপর।"
+          },
+          {
+            "en": "Both halves turn on a small it, the -ha at the end of naj'alaha and again at the end of ta'iyaha. Something is made a reminder, and an ear is to keep it. The verse does not say what that something is. The commentaries read here answer in three ways: the very ship of Nuh (AS), ships as a kind, or what Allah did that day. The reflection on 54:15 meets a similar it after the same flood. Here the second half of the verse enters the argument, and the question takes a different shape.",
+            "bn": "দুই অংশেই আছে ছোট্ট একটি 'হা', মানে 'একে'। নাজআলাহা শব্দের শেষে একবার, তাইয়াহা শব্দের শেষে আরেকবার। কোনো একটা কিছুকে স্মারক বানানো হলো, আর কান তা ধরে রাখবে। সেটা কী, আয়াত তা বলে না। এখানে দেখা তাফসীরগুলোতে জবাব তিনটি: নূহ (আঃ)-এর সেই নৌকাটি, জাত হিসেবে সব নৌযান, অথবা সেদিন আল্লাহ যা করেছিলেন সেই ঘটনা। একই প্লাবনের পরে ৫৪:১৫ আয়াতেও এমন একটি 'হা' আছে, তার আলোচনা সেখানকার প্রবন্ধে। তবে এখানে আয়াতের দ্বিতীয় অংশও যুক্তিতে যোগ দেয়, তাই প্রশ্নটার চেহারা বদলে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Timbers, a Kind, a Deed",
+          "bn": "কাঠের তক্তা, জাত, না ঘটনা"
+        },
+        "p": [
+          {
+            "en": "Qatada takes it as the ship itself. In at-Tabari's report from him, Allah kept it as a reminder, a lesson and a sign, until the first people of this Ummah looked at it, and how many a ship after Nuh's has turned to ash. Al-Qurtubi opens with the same view under Qatada's name and adds a line from Ibn Jurayj: its planks were on al-Judi. The meaning, he says, is that those timbers were left so that you would remember what befell the people of Nuh, and how Allah saved your fathers. These are the early commentators' own statements, not a claim about anything to be found today.",
+            "bn": "কাতাদার মতে এটি সেই নৌকা নিজেই। তাবারী তাঁর কথা বর্ণনা করেন: আল্লাহ নৌকাটিকে স্মারক, শিক্ষা আর নিদর্শন হিসেবে টিকিয়ে রাখলেন, শেষে এই উম্মতের প্রথম দিকের মানুষেরা তা দেখল। অথচ নূহের নৌকার পরে কত নৌকা ছাই হয়ে গেছে। কুরতুবী কাতাদার নামে এই মত দিয়েই শুরু করেন, সঙ্গে আনেন ইবন জুরাইজের একটি কথা: এর তক্তাগুলো ছিল জুদীর উপর। তাঁর কথায় অর্থটা এই: ওই কাঠগুলো তোমাদের জন্য রেখে দেওয়া হলো, যাতে তোমরা মনে রাখো নূহের জাতির কী হয়েছিল, আর আল্লাহ তোমাদের পূর্বপুরুষদের কীভাবে বাঁচিয়েছিলেন। এগুলো প্রথম যুগের মুফাসসিরদের নিজেদের কথা, আজ কোথাও কিছু খুঁজে পাওয়া যাবে এমন দাবি নয়।"
+          },
+          {
+            "en": "Ibn Kathir reads the kind. Allah left you vessels of the same sort, to ride over the currents of the seas; he sets 43:12 and 43:13 beside this, then 36:41 and 36:42, records Qatada's view, and calls the first reading more apparent. As-Sa'di also says the kind is meant, and explains how it reminds. A ship brings to mind the first ship that was made, what its story was, and how Allah saved on it those who believed in Him and followed His messenger. His reason is one short line: the kind of a thing reminds one of its origin.",
+            "bn": "ইবন কাসীর পড়েন জাত হিসেবে। সমুদ্রের স্রোতে চড়ে বেড়ানোর জন্য আল্লাহ তোমাদের কাছে একই জাতের নৌযান রেখে দিয়েছেন। পাশে তিনি রাখেন ৪৩:১২ ও ৪৩:১৩, তারপর ৩৬:৪১ ও ৩৬:৪২। কাতাদার মতও উল্লেখ করেন, তবে প্রথম পাঠটিকেই বলেন বেশি স্পষ্ট। সা'দীও বলেন, উদ্দেশ্য হলো জাত। কীভাবে তা স্মরণ করায়, সেটাও তিনি বুঝিয়ে দেন। নৌযান দেখলে মনে পড়ে প্রথম বানানো নৌকাটির কথা, তার কাহিনি, আর যারা আল্লাহর উপর ঈমান এনে তাঁর রাসূলকে মেনেছিল তাদের তিনি কীভাবে তাতে বাঁচিয়েছিলেন। তাঁর যুক্তি ছোট্ট এক লাইনের: কোনো জিনিসের জাত তার মূলকে মনে করিয়ে দেয়।"
+          },
+          {
+            "en": "Al-Baghawi gives only the third reading: that We might make that deed which We did, the drowning of Nuh's people and the rescue of those We carried with him, a lesson and an admonition for you. Al-Muyassar is close to this, naming the event in which the believers were saved and the disbelievers drowned. Al-Qurtubi records this view too, in second place, under the words it is said. So the reminder may be old timber, any boat on the water, or something Allah did. The commentators differ, and this article takes no side.",
+            "bn": "বাগাভী দেন শুধু তৃতীয় পাঠটি: আমি যে কাজটি করেছি, অর্থাৎ নূহের জাতিকে ডুবিয়ে দেওয়া আর তাঁর সঙ্গে যাদের তুলে নিয়েছি তাদের বাঁচানো, তাকে যেন তোমাদের জন্য শিক্ষা আর উপদেশ বানাই। মুয়াসসারের কথাও এর কাছাকাছি: সেই ঘটনা, যাতে মুমিনরা রক্ষা পেল আর কাফিররা ডুবে গেল। কুরতুবীও মতটি উল্লেখ করেন, তবে দ্বিতীয় স্থানে, 'বলা হয়' কথাটি দিয়ে। তাহলে স্মারক হতে পারে পুরোনো কাঠ, পানিতে ভাসা যেকোনো নৌকা, কিংবা আল্লাহর করা একটি কাজ। তাফসীরকারদের মত এখানে আলাদা, এ প্রবন্ধ কোনো পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Clause, Two Arguments",
+          "bn": "এক বাক্যাংশ, দুই যুক্তি"
+        },
+        "p": [
+          {
+            "en": "What stands out is that the second half of the verse is called as a witness for two different readings. In al-Qurtubi, the view that the deed is meant comes with its proof: for this reason Allah said that a retaining ear would retain it, that is, an ear that keeps what has come from Allah would keep it and hear it. Then comes the objection to the other view, in four Arabic words: a ship is not described in this way.",
+            "bn": "খেয়াল করার মতো ব্যাপার হলো, আয়াতের দ্বিতীয় অংশকে দুটি আলাদা পাঠের পক্ষেই সাক্ষী হিসেবে ডাকা হয়েছে। কুরতুবীর তাফসীরে 'ঘটনা' মতটি আসে নিজের দলিলসহ: এ কারণেই আল্লাহ বলেছেন, ধরে রাখার কান তা ধরে রাখবে। অর্থাৎ আল্লাহর কাছ থেকে যা এসেছে তা সংরক্ষণ করে এমন কান একে সংরক্ষণ করবে, শুনবে। এরপর আরবি চারটি শব্দে অন্য মতের উপর আপত্তি: নৌকার বেলায় এমন কথা বলা হয় না।"
+          },
+          {
+            "en": "Ibn Kathir draws on the same clause and arrives elsewhere. Having called his reading, ships in general, the more apparent, he goes on: and for this reason He said that a retaining ear would retain it, meaning that it would understand this favour and remember it. For him what the ear holds is not wood but the kindness in being carried. The two explanations part over what it is, yet they agree on what is asked. Whatever was left behind, it does its work only when someone takes in what it means.",
+            "bn": "একই অংশ ধরে ইবন কাসীর পৌঁছান অন্য জায়গায়। সাধারণভাবে সব নৌযান, এই পাঠকে বেশি স্পষ্ট বলার পর তিনি লেখেন: এ কারণেই আল্লাহ বলেছেন, ধরে রাখার কান তা ধরে রাখবে। মানে, কান এই নিয়ামত বুঝবে আর মনে রাখবে। তাঁর কাছে কান যা ধরে রাখে তা কাঠ নয়, নৌযানে বহন করার অনুগ্রহ। 'একে' বলতে কী বোঝায়, তা নিয়ে দুই ব্যাখ্যা আলাদা। কিন্তু শ্রোতার কাছে কী চাওয়া হচ্ছে, সেখানে দুটি মিলে যায়। পেছনে যা-ই রেখে দেওয়া হোক, তার অর্থ কেউ মনে না নিলে সে স্মরণ করানোর কাজটা করতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept Within, Kept in a Vessel",
+          "bn": "মনে রাখা আর পাত্রে রাখা"
+        },
+        "p": [
+          {
+            "en": "The verb ta'iya and the describing word wa'iya share one root, and al-Qurtubi turns to az-Zajjaj to explain it. One says wa'aytu of a thing: I kept it within myself. It is said of knowledge, and of what someone has told you. One says aw'aytu of goods: I put them in the wi'a', the vessel. Az-Zajjaj draws the line this way: whatever you keep in something other than yourself takes the form with an added alif, and whatever you keep in yourself takes the form without it.",
+            "bn": "তাইয়া ক্রিয়া আর ওয়াইয়াহ বিশেষণ এসেছে একই ধাতু থেকে। ধাতুটি বোঝাতে কুরতুবী আনেন যাজ্জাজের কথা। কোনো কিছু নিয়ে ওয়াআইতু বললে অর্থ হয়: আমি তা নিজের ভেতরে ধরে রাখলাম। জ্ঞানের বেলায় এ কথা বলা হয়, কারও বলা কথার বেলাতেও। আর মালপত্রের বেলায় বলা হয় আওআইতু: আমি তা বিআ, অর্থাৎ পাত্রের ভেতর রাখলাম। যাজ্জাজ দুটির সীমা টানেন এভাবে: নিজের বাইরে অন্য কিছুতে যা রাখা হয়, তার জন্য বাড়তি আলিফসহ রূপ। নিজের ভেতরে যা রাখা হয়, তার জন্য আলিফ ছাড়া রূপ।"
+          },
+          {
+            "en": "The Qur'an uses this root in three other verses. In 12:76 it names the bags searched in the story of Yusuf (AS). In 70:18 it describes someone who collected wealth and hoarded it. In 84:23 Allah is most knowing of what people keep within themselves, and there too the verb is the one with the added alif, so az-Zajjaj's line should not be pressed onto every verse. None of the commentaries read here brings these passages to 69:12; they are set beside it only to compare the wording.",
+            "bn": "কুরআনে এই ধাতু আছে আরও তিনটি আয়াতে। ১২:৭৬ আয়াতে ইউসুফ (আঃ)-এর কাহিনিতে তল্লাশি করা থলেগুলোর নাম এই ধাতুর শব্দে। ৭০:১৮ আয়াতে এমন একজনের কথা, যে সম্পদ জমিয়ে আগলে রেখেছে। ৮৪:২৩ আয়াতে আছে, মানুষ নিজেদের ভেতরে যা রাখে আল্লাহ তা সবচেয়ে ভালো জানেন। অথচ ক্রিয়াটি সেখানেও বাড়তি আলিফের রূপ থেকে। তাই যাজ্জাজের টানা সীমাটা সব আয়াতের উপর চাপানো ঠিক হবে না। এখানে দেখা কোনো তাফসীর ৬৯:১২ আয়াতের আলোচনায় এগুলো আনেনি, শব্দ মেলানোর জন্যই শুধু পাশে রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Makes an Ear Retain",
+          "bn": "কোন কান ধরে রাখে"
+        },
+        "p": [
+          {
+            "en": "The early explanations of udhun wa'iya are short. From Ibn 'Abbas (RA) at-Tabari has two, by two routes: an ear that keeps, and an ear that hears. Ibn Kathir gives them together, keeping and hearing. Ad-Dahhak says: an ear heard it and retained it. Qatada's saying reaches at-Tabari in more than one wording. In one it is an ear that understood from Allah. In another it understood from Allah and benefited by what it heard of the Book of Allah. In a third it heard, and understood what it heard.",
+            "bn": "উযুন ওয়াইয়াহ নিয়ে প্রথম যুগের ব্যাখ্যাগুলো ছোট ছোট। ইবন আব্বাস (রাঃ) থেকে তাবারী দুই সূত্রে দুটি কথা আনেন: সংরক্ষণকারী কান, আর শ্রবণকারী কান। ইবন কাসীর দুটোকে একসঙ্গে দেন, সংরক্ষণকারী ও শ্রবণকারী। যাহহাক বলেন: কোনো কান তা শুনল আর ধরে রাখল। কাতাদার কথাটি তাবারীর কাছে পৌঁছেছে একাধিক শব্দে। একটিতে আছে, এমন কান যা আল্লাহর কথা বুঝেছে। আরেকটিতে, আল্লাহর কথা বুঝেছে আর আল্লাহর কিতাব থেকে যা শুনেছে তা থেকে উপকার নিয়েছে। তৃতীয়টিতে, শুনেছে, আর যা শুনেছে তা বুঝেছে।"
+          },
+          {
+            "en": "At-Tabari's own gloss gathers these up: a keeping ear, that understood from Allah what it heard. Ibn Kathir describes the person behind the ear, someone with sound hearing and a weighty mind. As-Sa'di speaks of people of understanding, who take it in and know what is intended by it. Opposite them he places, among others, those who turn away and the heedless, who do not benefit from the signs of Allah because they neither take in what comes from Him nor reflect on it.",
+            "bn": "তাবারীর নিজের ব্যাখ্যায় এগুলো এক হয়ে আসে: সংরক্ষণকারী কান, যা শুনেছে তা আল্লাহর পক্ষ থেকে বুঝে নিয়েছে। ইবন কাসীর বলেন কানের মালিকের কথা, যার শ্রবণ সুস্থ আর বিবেচনা ভারী। সা'দী বলেন বুদ্ধিমান মানুষদের কথা, যারা বিষয়টা হৃদয়ঙ্গম করে আর এর উদ্দেশ্য চেনে। তাদের উল্টো দিকে তিনি যাদের রাখেন, তাদের মধ্যে আছে মুখ ফিরিয়ে নেওয়া আর গাফেল মানুষ। আল্লাহর নিদর্শন তাদের উপকারে আসে না, কারণ আল্লাহর কাছ থেকে যা আসে তা তারা ধরে রাখে না, তা নিয়ে ভাবেও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Heart Behind the Ear",
+          "bn": "কানের পেছনে যে অন্তর"
+        },
+        "p": [
+          {
+            "en": "At-Tabari closes with Ibn Zayd, who follows the sound further in. He explains wa'iya by people who are wary of disobeying Allah, lest He punish them for it as He punished those before them; the ear hears it and retains it. Then he says where the keeping is done: it is only hearts that retain what ears hear, of good and of evil. In his explanation, what has been kept shows itself in caution. Someone may repeat the whole story of the flood and still be asked what he does when a sin is within reach.",
+            "bn": "তাবারী শেষ করেন ইবন যায়দকে দিয়ে। তিনি কানে আসা কথাটার পিছু নেন আরও ভেতর পর্যন্ত। ওয়াইয়াহ বলতে তিনি বোঝেন এমন মানুষ, যারা আল্লাহর নাফরমানি থেকে সাবধান থাকে, পাছে আগের লোকদের মতো তাদেরও আল্লাহ সে কারণে শাস্তি দেন। কান তা শোনে, ধরে রাখে। তারপর তিনি বলে দেন ধরে রাখার কাজটা কোথায় হয়: কান ভালো-মন্দ যা শোনে, তা ধরে রাখে কেবল অন্তর। তাঁর ব্যাখ্যায় ধরে রাখার ছাপ পড়ে সাবধানতায়। প্লাবনের কাহিনি কেউ হুবহু শুনিয়ে দিতে পারে। তবু প্রশ্ন থেকে যায়, গুনাহ হাতের নাগালে এলে সে কী করে।"
+          },
+          {
+            "en": "Al-Qurtubi makes a similar link by setting another verse beside this one: in that is a reminder for whoever has a heart, from 50:37. The reflection on that verse goes through what is meant there by a heart, and by casting one's hearing. Here it is enough to notice how the two fit. In 69:12 the reminder is met by an ear, in 50:37 by a heart, and Ibn Zayd's sentence joins them: the ear lets a thing in, and the heart keeps it.",
+            "bn": "কুরতুবীও কাছাকাছি একটি যোগসূত্র টানেন, এ আয়াতের পাশে আরেকটি আয়াত রেখে: এতে উপদেশ আছে তার জন্য, যার অন্তর আছে। আয়াতটি ৫০:৩৭। সেখানে অন্তর বলতে কী বোঝায়, কান পেতে দেওয়া মানে কী, তার আলোচনা ওই আয়াতের প্রবন্ধে। এখানে শুধু দেখার বিষয়, দুটি কেমন মিলে যায়। ৬৯:১২ আয়াতে স্মারককে গ্রহণ করে কান, ৫০:৩৭ আয়াতে অন্তর। ইবন যায়দের বাক্যটি দুটোকে জুড়ে দেয়: কান কথাটাকে ঢুকতে দেয়, আর অন্তর তাকে রেখে দেয়।"
+          },
+          {
+            "en": "Whose ear is it? The Arabic says an ear, one and unnamed. Al-Farra', quoted by al-Baghawi, opens it out: so that every ear may keep it, and it may be a lesson and an admonition for those who come afterwards. Al-Muyassar also says every ear whose way is to keep, and Ibn Kathir says this is general, covering whoever understood and retained.",
+            "bn": "কানটি কার? আরবিতে আছে শুধু 'একটি কান', কোনো নাম নেই। বাগাভী ফাররার যে কথা এনেছেন, তা অর্থটাকে খুলে দেয়: যেন প্রতিটি কান তা সংরক্ষণ করে, আর পরে যারা আসবে তাদের জন্য তা শিক্ষা আর উপদেশ হয়। মুয়াসসারও বলে, সংরক্ষণ করা যার স্বভাব এমন প্রতিটি কান। ইবন কাসীর বলেন, কথাটি ব্যাপক, যে-ই বুঝেছে আর ধরে রেখেছে সে-ই এর মধ্যে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports About One Listener",
+          "bn": "একজন শ্রোতাকে ঘিরে কিছু বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Some commentaries also carry reports, raised to the Prophet ﷺ, that connect this ear with 'Ali ibn Abi Talib (RA). At-Tabari relays them through Makhul and through Burayda (RA), and al-Qurtubi has them in several forms. Ibn Kathir, who brings them too, says what he thinks of their strength. Makhul's report is mursal: it does not name who stood between him and the Prophet ﷺ. Of what comes from Burayda he says that it is not sound either. For that reason this article mentions these reports and does not give their words.",
+            "bn": "কয়েকটি তাফসীরে এমন কিছু বর্ণনাও আছে, যা নবী ﷺ-এর নামে এসেছে আর এই কানকে আলী ইবন আবী তালিব (রাঃ)-এর সঙ্গে যুক্ত করে। তাবারী সেগুলো এনেছেন মাকহুল ও বুরাইদা (রাঃ)-এর সূত্রে, কুরতুবী এনেছেন কয়েক রকম শব্দে। ইবন কাসীরও এনেছেন, সঙ্গে এগুলোর মান নিয়ে নিজের মত জানিয়েছেন। মাকহুলের বর্ণনাটি মুরসাল, অর্থাৎ তাঁর আর নবী ﷺ-এর মাঝখানে কে ছিলেন, তার নাম নেই। বুরাইদার সূত্রে যা এসেছে, সে সম্পর্কে তিনি বলেন, এটিও সহীহ নয়। তাই এ প্রবন্ধ বর্ণনাগুলোর শুধু উল্লেখ করছে, কথাগুলো তুলে দিচ্ছে না।"
+          },
+          {
+            "en": "One of them also makes the verse come down on that occasion. Since Ibn Kathir does not accept it as sound, no occasion of revelation is given here. His remark weighs chains of transmission. It is not a remark about 'Ali (RA), and nothing in it lessens him. The order of Ibn Kathir's page is worth noticing as well: before he cites any of these reports, he has already said that the verse is general, for whoever understands and retains.",
+            "bn": "এর একটিতে আয়াতটি সেই উপলক্ষেই নাযিল হয়েছে বলা আছে। ইবন কাসীর যেহেতু বর্ণনাটিকে সহীহ মানেননি, তাই এখানে নাযিলের কোনো উপলক্ষ দেওয়া হলো না। তাঁর মন্তব্য বর্ণনার সূত্র নিয়ে। আলী (রাঃ)-কে নিয়ে নয়, এতে তাঁর মর্যাদা একটুও কমে না। ইবন কাসীরের লেখার ক্রমটাও খেয়াল করার মতো। এসব বর্ণনার একটিও আনার আগে তিনি বলে নিয়েছেন, আয়াতটি ব্যাপক, যে বোঝে আর ধরে রাখে তার জন্যই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Passed to a Better Keeper",
+          "bn": "শ্রোতার চেয়েও ভালো ধারক"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith graded sound to this verse. A general narration, not tied to it, does use its root. At-Tirmidhi records (2657), from 'Abdur-Rahman, from his father 'Abdullah ibn Mas'ud (RA), who heard the Messenger of Allah ﷺ saying: \"May Allah gladden a man who hears something from us, so he conveys it as he heard it. Perhaps the one it is conveyed to is more understanding than the one who heard it.\" At-Tirmidhi calls it a hasan sahih hadith. Where the published English has more understanding, the Arabic has aw'a, more retaining.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে সহীহ মানের কোনো হাদীস যুক্ত করেনি। তবে একটি সাধারণ হাদীসে আয়াতটির ধাতু ফিরে আসে, যদিও হাদীসটি এ আয়াত প্রসঙ্গে বলা নয়। তিরমিযী (২৬৫৭) এনেছেন আবদুর রহমানের সূত্রে, তিনি তাঁর পিতা আবদুল্লাহ ইবন মাসউদ (রাঃ) থেকে, যিনি রাসূলুল্লাহ ﷺ-কে বলতে শুনেছেন: “আল্লাহ সেই মানুষকে সতেজ ও উজ্জ্বল রাখুন, যে আমাদের কাছ থেকে কিছু শুনল, তারপর যেমন শুনেছে তেমনই তা পৌঁছে দিল। কারণ যার কাছে পৌঁছানো হয়, এমন অনেকে শ্রোতার চেয়েও বেশি ধরে রাখে।” (আমাদের অনুবাদ) তিরমিযী একে বলেছেন হাসান সহীহ হাদীস। 'বেশি ধরে রাখে' কথাটির আরবি আওআ, ওয়াইয়াহ শব্দেরই ধাতু থেকে।"
+          },
+          {
+            "en": "The narration adds a step that the verse leaves unsaid. In the verse an ear keeps what it has been given. In the hadith the hearer also hands it on, as he heard it, and the next person may hold it better than he did. A parent teaching a child a verse, or a friend repeating a piece of good advice, cannot know where it will settle. That is a reason to pass things on with care, and a reason for modesty. The best keeper of a word may not be the one who heard it first.",
+            "bn": "আয়াত যে ধাপের কথা বলেনি, হাদীসটি তা যোগ করে। আয়াতে কান যা পায় তা ধরে রাখে। হাদীসে শ্রোতা তা আবার পৌঁছেও দেয়, যেমন শুনেছে ঠিক তেমন। আর যার কাছে পৌঁছাল, সে হয়তো আরও ভালোভাবে ধরে রাখল। মা-বাবা সন্তানকে একটি আয়াত শেখান, বন্ধু বন্ধুকে একটা ভালো কথা মনে করিয়ে দেয়। কথাটা কোথায় গিয়ে বসবে, তা কারও জানা নেই। তাই পৌঁছানোর সময় যত্ন দরকার, বিনয়ও দরকার। কোনো কথার সবচেয়ে ভালো ধারক হয়তো তিনি নন, যিনি তা সবার আগে শুনেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Listening for Our Own Sake",
+          "bn": "নিজের জন্যই কান পাতা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse recalls a people of the distant past, drowned after they denied Nuh (AS), and those who were saved with him. It licenses nothing against any living person or community. Nobody is entitled by it to point at others as ears that do not retain, or to read a flood of our own day as a verdict on the people it strikes. The reminder is for you, the verse says, and Ibn Zayd's listener is wary of his own disobedience, not of his neighbour's.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি মনে করিয়ে দেয় বহু আগের এক জাতির কথা, যারা নূহ (আঃ)-কে অস্বীকার করার পর ডুবে গিয়েছিল, আর তাঁর সঙ্গে যারা রক্ষা পেয়েছিল তাদের কথা। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। অন্যের দিকে আঙুল তুলে 'এদের কান কিছু ধরে রাখে না' বলার অধিকার এখান থেকে কেউ পায় না। আমাদের সময়ের কোনো বন্যাকে দুর্গত মানুষের উপর রায় বলে পড়ার অধিকারও পায় না। আয়াত বলছে, স্মারকটি তোমাদের জন্য। আর ইবন যায়দের শ্রোতা সাবধান থাকে নিজের নাফরমানি নিয়ে, প্রতিবেশীরটা নিয়ে নয়।"
+          },
+          {
+            "en": "The surah moves on at once. In 69:13 the Horn is blown, with one blast, and the reflection there weighs that single sound against the many reminders of this life. So the keeping belongs to now, and it can begin small. Choose one verse you heard this week. Say in a sentence what it asks of you. Carry that sentence to the next moment when it would matter, an argument, a bill to settle, a favour you had not thanked Allah for, and see whether it is still with you.",
+            "bn": "সূরাটি এরপর আর দাঁড়ায় না। ৬৯:১৩ আয়াতেই সিঙ্গায় ফুঁ পড়ে, মাত্র একটি ফুঁ। সেই একটি আওয়াজের পাশে এ জীবনের বহু স্মরণকে রেখে দেখা হয়েছে ওই আয়াতের প্রবন্ধে। ধরে রাখার সময় তাই এখনই, আর শুরুটা ছোট হলেও চলে। এ সপ্তাহে শোনা একটি আয়াত বেছে নিন। আয়াতটি আপনার কাছে কী চায়, এক বাক্যে বলুন। তারপর বাক্যটি সঙ্গে রাখুন সেই মুহূর্ত পর্যন্ত, যখন তার দরকার পড়বে: কোনো তর্কে, কারও পাওনা মেটানোর সময়, কিংবা এমন কোনো নিয়ামতের সামনে যার শোকর করা হয়নি। দেখুন, তখনো তা আপনার সঙ্গে আছে কি না।"
+          }
+        ]
+      }
+    ]
+  },
   "69:13": {
     "sections": [
       {
