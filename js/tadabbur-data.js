@@ -75623,6 +75623,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You are not too late: take your place by learning what the first believers learned, make room for whoever comes after you, and claim no rank for your own people.",
     "lessonBn": "আপনি দেরি করে ফেলেননি। প্রথম মুমিনেরা যা শিখেছিলেন তা শিখে নিজের জায়গাটা নিন, পরে যে আসবে তার জন্য জায়গা করে দিন, আর নিজের জাতিকে কারও চেয়ে বড় দাবি করবেন না।"
+  },
+  "89:8": {
+    "reflectionEn": "Six words of praise stand over people who are gone: nothing like them was ever created in the land. Their size was real, their strength was real, and the verse does not shrink either one. It only says created. The body they were proud of had been made for them, as mine was made for me. Later tongues added more, towers of height and a hidden city of gold, as if the truth were not enough to hold us. But the verse does not ask me to gape at them. It sits inside a question about how their Lord dealt with them. If even the unmatched could be brought down, what am I resting on when I think nobody here is quite like me?",
+    "reflectionBn": "যারা আর নেই, তাদের মাথার উপর ছয়টি শব্দের এক বর্ণনা: দেশে দেশে তাদের মতো আর কাউকে সৃষ্টি করা হয়নি। তাদের বিশাল গড়ন সত্যি ছিল, শক্তিও সত্যি ছিল। আয়াত কোনোটাই খাটো করে না। শুধু বলে, সৃষ্টি। যে দেহ নিয়ে তাদের গর্ব, তা তাদের বানিয়ে দেওয়া হয়েছিল, যেমন আমারটা আমাকে। পরে মানুষের মুখে মুখে আরও কত কী জুড়েছে: আকাশছোঁয়া উচ্চতা, সোনায় গড়া লুকানো শহর। যেন সত্যটুকু আমাদের মন টানার জন্য যথেষ্ট ছিল না। অথচ আয়াত আমাকে হাঁ করে তাকিয়ে থাকতে বলে না। কথাটা এসেছে এক প্রশ্নের ভেতরে: তাদের রব তাদের সঙ্গে কী করেছিলেন? যাদের জুড়ি ছিল না, তারাও যদি টিকতে না পারে, তবে ‘এখানে আমার মতো কেউ নেই’ ভাবার সময় আমি আসলে কিসের উপর ভর দিয়ে আছি?",
+    "pointsEn": [
+      "In what do I quietly believe that nobody around me is my equal, and who gave me that?",
+      "When I am praised for something I was born with, where does the praise stop: with me, or with the One who made me?",
+      "Which amazing story have I passed on lately without asking whether it was true?",
+      "Has anyone ever drawn money or trust out of me with the promise of a secret that only they could open?",
+      "If my best strength were taken from me this year, what would be left of my tie with my Lord?"
+    ],
+    "pointsBn": [
+      "কোন জিনিসে আমি মনে মনে ভাবি, আশপাশে আমার সমান কেউ নেই? আর সেটা আমাকে দিয়েছেন কে?",
+      "জন্মসূত্রে পাওয়া কোনো গুণের জন্য কেউ আমার প্রশংসা করলে তা কোথায় গিয়ে থামে: আমার কাছে, নাকি যিনি আমাকে বানিয়েছেন তাঁর কাছে?",
+      "সত্যি কি না যাচাই না করেই সম্প্রতি কোন চমকপ্রদ গল্প আমি অন্যের কানে তুলে দিয়েছি?",
+      "এমন কোনো রহস্যের লোভ দেখিয়ে, যা নাকি শুধু সে-ই খুলতে পারে, কেউ কি কখনো আমার টাকা বা বিশ্বাস হাতিয়ে নিয়েছে?",
+      "আমার সবচেয়ে বড় শক্তিটা যদি এ বছরই চলে যায়, তবে আমার আর আমার রবের মাঝে কোন সম্পর্কটুকু টিকে থাকবে?"
+    ],
+    "lessonEn": "Being without equal is still being created. Thank the One who made your strength, spend it as He likes, and do not let wonder at the mighty replace learning from their end.",
+    "lessonBn": "যার জুড়ি নেই, সেও সৃষ্টিই। আপনার শক্তি যিনি গড়েছেন তাঁর শোকর করুন, তাঁর পছন্দের পথে তা খরচ করুন। শক্তিমানদের দেখে মুগ্ধ হতে গিয়ে তাদের পরিণতির শিক্ষাটা হারিয়ে ফেলবেন না।"
   }
 };
 

@@ -467,6 +467,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "89:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words of Description",
+          "bn": "ছয় শব্দের এক বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Allati lam yukhlaq mithluha fil-bilad: the like of which was never created in the lands. The verse is six Arabic words and no sentence of its own. It hangs on the question opened at 89:6, have you not seen how your Lord dealt with 'Ad, and it follows the name Iram in 89:7. Al-Muyassar joins these verses into a single question: how did your Lord deal with the people of 'Ad, whose like was not created in the lands for greatness of body and strength in force?",
+            "bn": "আল্লাতী লাম ইউখলাক মিসলুহা ফিল বিলাদ: যার মতো আর কিছু দেশে দেশে সৃষ্টি করা হয়নি। আয়াতটি ছয়টি আরবি শব্দের, আর একা দাঁড়ানো কোনো বাক্য নয়। ৮৯:৬ আয়াতে যে প্রশ্ন শুরু হয়েছে, তুমি কি দেখোনি তোমার রব ‘আদের সঙ্গে কী করেছিলেন, এ কথা তারই অংশ। এর ঠিক আগে ৮৯:৭ আয়াতে এসেছে ইরাম নামটি। মুয়াসসার আয়াতগুলো জুড়ে একটি প্রশ্ন বানায়: ‘আদ জাতির সঙ্গে তোমার রব কী করেছিলেন, দেহের বিশালতা আর শক্তির দাপটে যাদের মতো কাউকে দেশে দেশে সৃষ্টি করা হয়নি?"
+          },
+          {
+            "en": "Who Iram was, and what its pillars were, is told in the article on 89:6 and 89:7, and Thamud and Pharaoh come next in the article on 89:9. This article stays with the line between them. Its whole difficulty sits in one small ending, the -ha of mithluha, its like. Something was without equal in the lands. The commentators had to decide what that something was, and their answers lead to very different pictures: a people, a set of pillars, or a city.",
+            "bn": "ইরাম কারা, আর তাদের স্তম্ভই বা কী, সে আলোচনা আছে ৮৯:৬ ও ৮৯:৭ আয়াতের প্রবন্ধে। সামূদ আর ফেরাউনের কথা আছে পরের প্রবন্ধে, ৮৯:৯ আয়াতে। এ প্রবন্ধ থাকছে মাঝের লাইনটি নিয়ে। পুরো জটিলতা জমে আছে ছোট্ট এক সর্বনামে: মিসলুহা শব্দের শেষের ‘হা’, অর্থাৎ ‘তার’ মতো। দেশে দেশে কিছু একটার জুড়ি ছিল না। সেটা কী, মুফাসসিরদের তা ঠিক করতে হয়েছে। তাঁদের উত্তরে ছবিও পাল্টে যায়: কোথাও এক জাতি, কোথাও সারি সারি স্তম্ভ, কোথাও এক শহর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Like? Three Answers",
+          "bn": "কার মতো? তিনটি উত্তর"
+        },
+        "p": [
+          {
+            "en": "The first answer is the people. At-Tabari says it means the like of 'Ad, and the pronoun goes back to 'Ad; it may also go back to Iram, he adds, since he has already shown that Iram is a tribe. Al-Qurtubi returns it to the tribe, and gives the sense from al-Hasan and others. He calls this the more apparent view and says most hold it. Ibn Kathir names Qatadah and Ibn Jarir for it. As-Sa'di writes simply, the like of 'Ad, and al-Baghawi, the like of that tribe.",
+            "bn": "প্রথম উত্তর: জাতিটি। তাবারী বলেন, অর্থ হলো ‘আদের মতো, সর্বনামটি ফিরেছে ‘আদের দিকে। ইরামের দিকেও ফিরতে পারে, কারণ ইরাম যে একটি গোত্র, তা তিনি আগেই দেখিয়েছেন। কুরতুবী সর্বনামটিকে ফেরান গোত্রের দিকে, আর হাসান ও অন্যদের থেকে এর অর্থ আনেন। তাঁর মতে এটিই বেশি স্পষ্ট, অধিকাংশের মতও এটিই। এ মতের পক্ষে ইবন কাসীর নাম নেন কাতাদা ও ইবন জারীরের। সা'দী সংক্ষেপে লেখেন, ‘আদের মতো। বাগাভী লেখেন, সেই গোত্রের মতো।"
+          },
+          {
+            "en": "The second answer is the pillars. Ibn Zayd, whom Ibn Kathir and at-Tabari both name for it, took the pronoun back to the 'imad of the verse before. Ibn Kathir gives the reason, their height, and his words: they built pillars in al-Ahqaf, the like of which was not created in the lands. Al-Qurtubi carries the same idea without a name, under it is said: nothing was created like the buildings of 'Ad that were known for their pillars.",
+            "bn": "দ্বিতীয় উত্তর: স্তম্ভ। এ মতে ইবন কাসীর ও তাবারী দুজনেই নাম নেন ইবন যায়দের। তিনি সর্বনামটিকে ফেরান আগের আয়াতের ‘ইমাদ শব্দের দিকে। ইবন কাসীরের ভাষায় কারণটা হলো স্তম্ভগুলোর উচ্চতা। ইবন যায়দ বলেন, তারা আহকাফে এমন স্তম্ভ বানিয়েছিল, যার মতো কিছু দেশে দেশে সৃষ্টি করা হয়নি। একই ভাবনা কুরতুবী আনেন কারও নাম ছাড়া, ‘বলা হয়’ বলে: ‘আদের যে দালানগুলো স্তম্ভের জন্য পরিচিত ছিল, তার মতো কিছু সৃষ্টি করা হয়নি।"
+          },
+          {
+            "en": "The third is a city. Al-Qurtubi reports it with it is said, and explains what its holders must supply: how your Lord dealt with the city of 'Ad, Iram, or with 'Ad, the owner of Iram. He adds that Ibn al-'Arabi chose Damascus because, in his view, no city in the lands is like it. He praised its waters and good things, and allowed that Alexandria has wonders, its lighthouse above all; yet Alexandria has equals, he said, and Damascus has none.",
+            "bn": "তৃতীয় উত্তর: একটি শহর। কুরতুবী এটিও আনেন ‘বলা হয়’ বলে। যাঁরা এ মত নেন, তাঁদের বাক্যে কিছু কথা উহ্য ধরতে হয়, সেটাও তিনি দেখান: তোমার রব কী করেছিলেন ‘আদের শহর ইরামের সঙ্গে, কিংবা ইরামের মালিক ‘আদের সঙ্গে। তিনি জানান, ইবনুল আরাবী বেছে নিয়েছেন দামেশক, কারণ তাঁর চোখে দেশে দেশে এর মতো শহর আর নেই। তিনি সেখানকার পানি আর প্রাচুর্যের তারিফ করেন। আলেকজান্দ্রিয়ায় যে বিস্ময় আছে, বিশেষ করে তার বাতিঘর, তাও মানেন। তবে তাঁর কথা, আলেকজান্দ্রিয়ার জুড়ি আছে, দামেশকের নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Argument From Gender",
+          "bn": "স্ত্রীবাচক শব্দের দলিল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave these side by side. Of the pillars he says this is a view with no basis, and his proof is grammar. 'Imad is singular and masculine, while allati belongs to the feminine, and a masculine noun is not described with allati. Had the words described the pillars, he says, the verse would have read alladhi lam yukhlaq mithluhu, with the masculine form in both places. The feminine fits a tribe, and that is where he places it.",
+            "bn": "তাবারী মতগুলোকে পাশাপাশি রেখে দেন না। স্তম্ভের মতটি নিয়ে তিনি বলেন, এ কথার কোনো ভিত্তি নেই। তাঁর দলিল ব্যাকরণ। ‘ইমাদ একবচন ও পুরুষবাচক, অথচ আল্লাতী আসে স্ত্রীবাচক শব্দের জন্য। পুরুষবাচক শব্দের বর্ণনা আল্লাতী দিয়ে হয় না। কথাটা স্তম্ভের বর্ণনা হলে, তিনি বলেন, আয়াতে থাকত আল্লাযী লাম ইউখলাক মিসলুহু, দুই জায়গাতেই পুরুষবাচক রূপ। স্ত্রীবাচক রূপটি গোত্রের সঙ্গে মেলে, আর তিনি একে সেখানেই বসান।"
+          },
+          {
+            "en": "Al-Qurtubi, when he reports the pillars reading, adds a short remark that touches this very point: on this view, he says, 'imad is the plural of 'amad. He does not mention at-Tabari's objection, and he does not say his remark answers it. Still, a reader can see the word counted differently: a singular masculine noun for at-Tabari, a plural in the view al-Qurtubi is reporting. Al-Qurtubi himself stays with the tribe.",
+            "bn": "স্তম্ভের মতটি বর্ণনা করতে গিয়ে কুরতুবী ছোট একটি মন্তব্য জোড়েন, যা ঠিক এ জায়গাটিই ছুঁয়ে যায়। তাঁর কথা, এ মত অনুযায়ী ‘ইমাদ হলো ‘আমাদ শব্দের বহুবচন। তাবারীর আপত্তির কথা তিনি তোলেন না, নিজের মন্তব্যকে তার জবাবও বলেন না। তবু পাঠক দেখতে পান, শব্দটিকে গোনা হচ্ছে দুভাবে। তাবারীর কাছে এটি একবচন পুরুষবাচক শব্দ। কুরতুবী যে মতটি বর্ণনা করছেন, সেখানে এটি বহুবচন। কুরতুবী নিজে অবশ্য গোত্রের মতেই থাকেন।"
+          },
+          {
+            "en": "Against Damascus and Alexandria at-Tabari turns from grammar to the ground itself. Allah has described the country of 'Ad in His Book, he says, and he quotes 46:21, where their brother warned his people in al-Ahqaf. Ahqaf is the plural of hiqf, sand that bends and curves. Neither Alexandria nor Damascus is a land of sands, he writes; that is rather ash-Shihr, in the country of Hadramawt, and what lies near it. The article on 46:21 says more about those dunes.",
+            "bn": "দামেশক ও আলেকজান্দ্রিয়ার বিপক্ষে তাবারী ব্যাকরণ ছেড়ে মাটির দিকে তাকান। তিনি বলেন, ‘আদের দেশ কেমন ছিল, আল্লাহ নিজেই তাঁর কিতাবে তা জানিয়েছেন। তারপর আনেন ৪৬:২১ আয়াত, যেখানে তাদের ভাই আহকাফে নিজ জাতিকে সতর্ক করেছিলেন। আহকাফ হলো হিকফ শব্দের বহুবচন, মানে বাঁকানো, মোড় নেওয়া বালু। আলেকজান্দ্রিয়া বা দামেশক কোনোটাই বালুর দেশ নয়। বালুর দেশ হলো হাদরামাওত এলাকার শিহর আর তার আশপাশ। সেই বালিয়াড়ির কথা আরও আছে ৪৬:২১ আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Created, Not Constructed",
+          "bn": "গড়া নয়, সৃষ্টি করা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reaches the same side by another road. He calls the view that returns the pronoun to the tribe the correct one, and the view of Ibn Zayd and those who went his way weak. His reason is the verb. Had pillars been meant, he says, the verse would have said allati lam yu'mal mithluha, the like of which was not made. What it says is lam yukhlaq, was not created. At-Tabari looked at the gender of the words, and Ibn Kathir at the choice between two verbs.",
+            "bn": "ইবন কাসীর একই মতে পৌঁছান অন্য পথে। সর্বনাম গোত্রের দিকে ফেরে, এ মতকেই তিনি সঠিক বলেন। ইবন যায়দ ও তাঁর পথের লোকদের মতকে বলেন দুর্বল। তাঁর যুক্তি ক্রিয়াপদে। স্তম্ভ বোঝানো হলে, তিনি বলেন, আয়াতে থাকত আল্লাতী লাম ইউ‘মাল মিসলুহা, যার মতো কিছু বানানো হয়নি। অথচ আছে লাম ইউখলাক, সৃষ্টি করা হয়নি। তাবারী দেখেছেন শব্দ পুরুষবাচক নাকি স্ত্রীবাচক, আর ইবন কাসীর দেখেছেন দুই ক্রিয়ার মধ্যে কোনটি বেছে নেওয়া হয়েছে।"
+          },
+          {
+            "en": "He then widens the point. Whatever the 'imad were, he says, 'Ad were a tribe and a nation, named in the Qur'an in several places and paired with Thamud, as they are here. What is meant is news of the destruction of the tribe called 'Ad and of the force Allah brought down on them, which is not turned back. It is not news of a city or a region. So he also questions at-Tabari's willingness to allow that Iram might be a town.",
+            "bn": "এরপর তিনি কথাটা আরও বড় করে দেখান। ‘ইমাদের অর্থ যা-ই হোক, ‘আদ ছিল একটি গোত্র, একটি উম্মত। কুরআনে একাধিক জায়গায় তাদের কথা আছে, আর এখানকার মতোই সামূদের সঙ্গে জোড়া বেঁধে। তাঁর মতে এখানে খবর দেওয়া হচ্ছে ‘আদ নামের গোত্রের ধ্বংসের, আর আল্লাহর সেই শাস্তির, যা ফেরানো যায় না। কোনো শহর বা অঞ্চলের খবর এটি নয়। ইরাম কোনো জনপদও হতে পারে, তাবারী এ সম্ভাবনা খোলা রেখেছিলেন। ইবন কাসীর তাতেও আপত্তি তোলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unmatched in What, and When?",
+          "bn": "কিসে অতুলনীয়, কোন যুগে"
+        },
+        "p": [
+          {
+            "en": "In what were they without equal? At-Tabari answers with three nouns: in size, in force and in might. Al-Qurtubi's list, from al-Hasan and others, is strength, hardness, greatness of body and tallness of stature. Al-Baghawi says height and strength, and adds that these are the people who said, who is stronger than us? That boast, and Allah's reply to it, belong to the article on 41:15. Ma'arif al-Qur'an says the Qur'an made it clear that this nation was the tallest and the strongest in physical stature.",
+            "bn": "কোন দিক থেকে তাদের সমান কেউ ছিল না? তাবারীর উত্তর তিনটি শব্দে: বিশালতায়, দাপটে আর শক্তিতে। হাসান ও অন্যদের থেকে কুরতুবী যে তালিকা দেন, তাতে আছে শক্তি, কঠোরতা, দেহের বিশালতা আর দীর্ঘ গড়ন। বাগাভী বলেন উচ্চতা ও শক্তির কথা। সঙ্গে জানান, এরাই সেই লোক যারা বলেছিল, শক্তিতে আমাদের চেয়ে প্রবল কে? সেই অহংকার আর আল্লাহর জবাব নিয়ে আলোচনা আছে ৪১:১৫ আয়াতের প্রবন্ধে। মাআরিফুল কুরআনের কথা, কুরআন স্পষ্ট করে দিয়েছে যে দৈহিক গড়নে এ জাতিই ছিল সবচেয়ে দীর্ঘ, সবচেয়ে শক্তিশালী।"
+          },
+          {
+            "en": "How far does in the lands reach? Ibn Kathir limits it by time: the like of that tribe was not created in the lands, meaning in their own age. As-Sa'di opens it by place: in all the lands. Neither comments on the other's limit, and the two can stand together, since one speaks of when and the other of where. Ma'arif writes more broadly still, of a people stronger and more powerful than any other nations. This article leaves each as stated.",
+            "bn": "‘দেশে দেশে’ কথাটা কত দূর পর্যন্ত যায়? ইবন কাসীর এর সীমা টানেন সময় দিয়ে: সেই গোত্রের মতো কাউকে দেশে দেশে সৃষ্টি করা হয়নি, অর্থাৎ তাদের নিজেদের যুগে। সা'দী একে মেলে ধরেন জায়গার দিক থেকে: সব দেশে। একজন অন্যজনের সীমা নিয়ে কিছু বলেননি। দুটি কথা একসঙ্গে চলতেও পারে, কারণ একজন বলছেন কখন, আরেকজন কোথায়। মাআরিফ আরও ব্যাপক ভাষায় লেখে, তারা অন্য যেকোনো জাতির চেয়ে শক্তিশালী ও ক্ষমতাবান ছিল। এ প্রবন্ধ প্রত্যেকের কথা তাঁর নিজের ভাষাতেই রেখে দিচ্ছে।"
+          },
+          {
+            "en": "Numbers came later. At-Tabari relays from Qatadah that it was mentioned that they were twelve cubits tall, and al-Baghawi has the same figure from Muqatil. Ma'arif says that six yards, or 18 feet, is reported from Ibn Abbas (RA) and Muqatil, and that this too seems to come from Israelite reports. The Qur'an, it notes, gave no exact measurement because none was needed. The verse says without equal and stops. Whoever adds a figure is adding it on someone else's word.",
+            "bn": "মাপের হিসাব এসেছে আলাদা পথে। তাবারী কাতাদা থেকে আনেন, উল্লেখ করা হয়েছে যে তারা ১২ হাত লম্বা ছিল। বাগাভীতে একই মাপ আছে মুকাতিল থেকে। মাআরিফ জানায়, ইবন আব্বাস (রাঃ) ও মুকাতিল থেকে ৬ গজ বা ১৮ ফুটের কথা বর্ণিত হয়েছে, আর এটিও ইসরাঈলী বর্ণনা থেকে নেওয়া বলে মনে হয়। মাআরিফের কথা, কুরআন সঠিক মাপ দেয়নি, কারণ তার দরকার ছিল না। আয়াত বলে, তাদের জুড়ি ছিল না, তারপর থেমে যায়। এর সঙ্গে যে মাপ জোড়ে, সে তা জোড়ে অন্য কারও কথার উপর ভর করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gold Bricks and Guarded Hoards",
+          "bn": "সোনার ইট আর আগলানো ধন"
+        },
+        "p": [
+          {
+            "en": "Around the city reading a story grew. Al-Qurtubi, with it is reported, and al-Baghawi, with it is said, tell of Shaddad son of 'Ad, who built a place to rival Paradise and was destroyed before he reached it. Ma'arif repeats it from al-Qurtubi, and says most commentators prefer the reading in which the verse speaks of the nation. Al-Qurtubi and Ibn Kathir also mention writings said to be in Shaddad's own voice. None of this is presented as the Prophet's ﷺ word, and its details are left out here.",
+            "bn": "শহরের মতটিকে ঘিরে এক কাহিনি গড়ে উঠেছে। কুরতুবী ‘বর্ণিত আছে’ আর বাগাভী ‘বলা হয়’ বলে শোনান ‘আদের পুত্র শাদ্দাদের কথা। সে জান্নাতের সঙ্গে পাল্লা দিতে এক জায়গা বানিয়েছিল, আর সেখানে পৌঁছানোর আগেই ধ্বংস হয়ে যায়। মাআরিফ কুরতুবী থেকে এটি আনে। সঙ্গে জানায়, অধিকাংশ মুফাসসির সেই ব্যাখ্যাই পছন্দ করেন, যেখানে আয়াত জাতিটির কথা বলে। কুরতুবী ও ইবন কাসীর এমন কিছু লেখার কথাও বলেন, যা নাকি শাদ্দাদের নিজের জবানিতে। এর কোনোটিই নবী ﷺ-এর কথা হিসেবে আসেনি। খুঁটিনাটি তাই এখানে বাদ রইল।"
+          },
+          {
+            "en": "Ibn Kathir weighs the golden city and rejects it. He says he raises the matter so that readers are not deceived by what a number of commentators mention here, a city of gold and silver brick that moves from land to land, and he counts it all among fables taken from Israelite lore. As for the desert Arab said to have walked into it while looking for his camels, the story itself has people going back with him and seeing nothing. Ibn Kathir says its untruth is certain.",
+            "bn": "সোনার শহরের কাহিনি ইবন কাসীর যাচাই করেন, তারপর নাকচ করেন। তিনি বলেন, কথাটা তুলছেন যাতে এ আয়াতে একদল মুফাসসিরের বর্ণনায় কেউ ধোঁকা না খায়। সে বর্ণনায় আছে সোনা-রুপার ইটে গড়া এক শহর, যা এক দেশ থেকে আরেক দেশে সরে বেড়ায়। তাঁর মতে এর পুরোটাই ইসরাঈলী কল্পকাহিনি। আবার বলা হয়, এক বেদুঈন হারানো উট খুঁজতে গিয়ে সেখানে ঢুকে পড়েছিল। কাহিনিতেই আছে, লোকজন তার সঙ্গে ফিরে গিয়ে কিছুই দেখতে পায়নি। ইবন কাসীর বলেন, এটি যে সত্য নয়, তা নিশ্চিত।"
+          },
+          {
+            "en": "Then he turns to his own readers' purses. The tale, he says, is close to what many ignorant, greedy and scheming people claim: hoards under the earth, heaps of gold and jewels, with barriers that keep anyone from reaching them. By this they trick the rich, the weak and the foolish out of their money, spending it on incenses and drugs. Buried treasure does exist, he grants, and whoever finds some can carry it off. The guarded kind they describe is a lie. A commentary on 'Ad ends up protecting someone's savings.",
+            "bn": "এরপর তিনি তাকান নিজের পাঠকদের পকেটের দিকে। তিনি বলেন, এ কাহিনি অনেক মূর্খ, লোভী আর ফন্দিবাজ লোকের দাবির কাছাকাছি। তারা বলে, মাটির নিচে সোনা আর মণিমুক্তার স্তূপ আছে, কিন্তু সেখানে পৌঁছাতে বাধা দেয় নানা পাহারা। এই কথা বলে তারা ধনী, দুর্বল আর সরল লোকদের টাকা হাতিয়ে নেয়, ধূপ-ধুনো আর ওষুধপত্রের নামে তা উড়িয়ে দেয়। মাটির নিচে গুপ্তধন সত্যিই আছে, তিনি মানেন। কেউ পেলে তা তুলেও নিতে পারে। কিন্তু পাহারা দেওয়া ধনের যে বর্ণনা তারা দেয়, তা মিথ্যা। ‘আদের তাফসীর এভাবে কারও জমানো টাকাও বাঁচিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Maker Inside the Verb",
+          "bn": "ক্রিয়ার ভেতরে স্রষ্টার কথা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di explains this verse by another. After the like of 'Ad, in all the lands, he quotes what their prophet Hud (AS) said to them in 7:69: remember when He made you successors after the people of Nuh and increased you in stature, so remember the favours of Allah, that you may succeed. The word translated stature there is khalq, creation, from the same root as yukhlaq here. What 89:8 states as a fact about them, Hud (AS) had once told them to their faces as a favour to be remembered.",
+            "bn": "সা'দী এ আয়াতের ব্যাখ্যা করেন আরেক আয়াত দিয়ে। ‘সব দেশে ‘আদের মতো’, এটুকু বলেই তিনি আনেন ৭:৬৯ আয়াত, যেখানে তাদের নবী হূদ (আঃ) তাদের বলছেন: স্মরণ করো, তিনি তোমাদের নূহের জাতির পরে উত্তরসূরি বানিয়েছেন, আর গড়নে তোমাদের বাড়িয়ে দিয়েছেন। তাই আল্লাহর নিয়ামতগুলো স্মরণ করো, যাতে তোমরা সফল হও। সেখানে গড়ন বোঝাতে এসেছে খালক শব্দটি, মানে সৃষ্টি। এখানকার ইউখলাকও একই ধাতুর। ৮৯:৮ আয়াত তাদের সম্পর্কে যা জানাচ্ছে, হূদ (আঃ) একদিন সেটাই তাদের সামনে বলেছিলেন নিয়ামত হিসেবে, মনে রাখার জন্য।"
+          },
+          {
+            "en": "What follows is this article's own reading. The verb is passive, was not created, and a passive leaves its doer unnamed. Here the reader needs no telling. So the line that lifts 'Ad above other peoples also places them among created things. Their frame was a thing done to them, not a thing they did. That may be why the description can be so generous without flattering anyone: the more astonishing the body, the more it says about its Maker.",
+            "bn": "এবার যা বলা হচ্ছে, তা এ প্রবন্ধের নিজস্ব পাঠ। ক্রিয়াটি কর্মবাচ্যে: সৃষ্টি করা হয়নি। কে সৃষ্টি করেন, তা বলা নেই, বলার দরকারও পড়ে না। ফলে যে লাইন ‘আদকে অন্য জাতিদের উপরে তুলে ধরে, সেই লাইনই তাদের সৃষ্ট জিনিসের কাতারে বসিয়ে দেয়। তাদের গড়ন তাদের নিজেদের কীর্তি ছিল না, ছিল তাদের পাওয়া দান। হয়তো এ কারণেই বর্ণনাটি এত উদার, অথচ কারও তোষামোদ নয়। দেহ যত বিস্ময়কর, তা তত বেশি বলে তার স্রষ্টার কথা।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to this verse. Ibn Kathir relays from Ibn Abi Hatim a report raised to the Prophet ﷺ about the strength of a man of Iram; one link in its chain is unnamed and Ibn Kathir gives it no grading, so it is only mentioned. A general narration, not attached to this verse, speaks to being unmatched. In Sahih al-Bukhari (6501), Anas (RA) tells of the Prophet's ﷺ camel that no other could outrun, until one did. What he ﷺ then said is quoted in the article on 11:44.",
+            "bn": "এখানে যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদিস জোড়েনি। ইবন কাসীর ইবন আবী হাতিম থেকে নবী ﷺ-এর নামে একটি বর্ণনা আনেন, ইরামের এক লোকের শক্তি নিয়ে। সনদের এক জায়গায় বর্ণনাকারীর নাম নেই, ইবন কাসীর কোনো মানও বলেননি। তাই এখানে শুধু উল্লেখটুকুই থাকল। একটি সাধারণ হাদিস, যা এ আয়াতের সঙ্গে যুক্ত নয়, অপরাজেয় থাকার প্রসঙ্গে কথা বলে। সহীহ বুখারীতে (৬৫০১) আনাস (রাঃ) নবী ﷺ-এর এক উটনীর কথা বলেন, যাকে দৌড়ে কেউ হারাতে পারত না, শেষে একদিন একটি উট হারিয়ে দিল। তখন তিনি ﷺ কী বলেছিলেন, তার উদ্ধৃতি আছে ১১:৪৪ আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Description, Not a Pedigree",
+          "bn": "এ বর্ণনা, বংশগৌরব নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: a people of the past called 'Ad, and the build and strength they were given. It licenses nothing against any living person or community. It gives nobody grounds to call a nation or a town of today the heirs of 'Ad, or to hold any people's height, build or strength against them. Nor does it rank living peoples by their bodies. Its words are about 'Ad, and 'Ad are gone.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি শুধু তা-ই বর্ণনা করে, যা এর শব্দে আছে: অতীতের এক জাতি, নাম ‘আদ, আর তাদের দেওয়া গড়ন ও শক্তি। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুরই অনুমতি দেয় না। আজকের কোনো জাতি বা শহরকে ‘আদের উত্তরসূরি বলার সুযোগ এতে নেই। কারও উচ্চতা, গড়ন বা শক্তিকে তার দোষ বানানোর সুযোগও নেই। দেহের বিচারে আজকের জাতিগুলোর উঁচু-নিচুও এ আয়াত ঠিক করে না। এর কথা ‘আদকে নিয়ে, আর ‘আদ আজ নেই।"
+          },
+          {
+            "en": "What stays with the reader is smaller and closer. Most of us are without equal somewhere: the best cook in the family, the quickest in the office, the one whose memory never fails. The verse allows that such things are real. It asks only that the sentence be finished: created so, by Someone, for a while. Say that much over the gift you are proudest of, and then ask what it has been used for this week.",
+            "bn": "পাঠকের জন্য যা থেকে যায়, তা আরও ছোট, আরও কাছের। আমরা অনেকেই কোথাও না কোথাও অতুলনীয়। কেউ পরিবারের সেরা রাঁধুনি, কেউ অফিসে সবার চেয়ে চটপটে, কারও স্মৃতি কখনো ধোঁকা দেয় না। এসব যে সত্যি, আয়াত তা মানতে বাধা দেয় না। শুধু চায়, কথাটা শেষ পর্যন্ত বলা হোক: এমন করে সৃষ্টি করা হয়েছে, একজন করেছেন, অল্প কিছু দিনের জন্য। যে গুণ নিয়ে আপনার সবচেয়ে বেশি গর্ব, তার উপর এটুকু বলে দেখুন। তারপর ভাবুন, এ সপ্তাহে সেটা কোন কাজে লেগেছে।"
+          }
+        ]
+      }
+    ]
+  },
   "89:9": {
     "sections": [
       {
