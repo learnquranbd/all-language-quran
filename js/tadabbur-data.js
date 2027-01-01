@@ -77021,6 +77021,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah alone will judge between the communities, and He has witnessed everything. Leave the verdict on others with Him, give each person his right, and prepare your own case.",
     "lessonBn": "সব সম্প্রদায়ের মধ্যে ফয়সালা করবেন একমাত্র আল্লাহ, আর তিনি সবকিছুর সাক্ষী। অন্যের রায় তাঁর হাতে ছেড়ে দিন, প্রত্যেকের হক আদায় করুন, আর নিজের হিসাবের প্রস্তুতি নিন।"
+  },
+  "6:110": {
+    "reflectionEn": "They had promised faith if only a sign would come. The answer speaks of something nearer than any sign: the heart that would receive it and the eyes that would look. We turn them, Allah says, just as they did not believe the first time, and We leave them wandering in their own excess. So there had been a first time. The truth had already stood in front of them, and they had let it pass. I read this and think of my own first times: the verse that once stopped me, the advice that was right, the pull to get up and pray. I cannot promise that my heart will feel it again. What will I do with it today?",
+    "reflectionBn": "তাদের ওয়াদা ছিল, একটা নিদর্শন এলেই ঈমান আনবে। জবাবে এমন কিছুর কথা এল, যা যেকোনো নিদর্শনের চেয়েও কাছের: যে অন্তর তা গ্রহণ করবে, যে চোখ তা দেখবে। আল্লাহ বলছেন, আমি সেগুলো ঘুরিয়ে দিই, যেমন প্রথমবার তারা ঈমান আনেনি, আর তাদের ছেড়ে দিই নিজেদেরই বাড়াবাড়ির মধ্যে ঘুরপাক খেতে। তার মানে একটা প্রথমবার ছিল। সত্য তাদের সামনে এসে দাঁড়িয়েছিল, তারা তাকে চলে যেতে দিয়েছে। পড়তে পড়তে নিজের প্রথমবারগুলোর কথা মনে পড়ে। যে আয়াত একদিন আমাকে থামিয়ে দিয়েছিল, যে উপদেশটা ঠিক ছিল, উঠে নামাজে দাঁড়ানোর সেই টান। অন্তর আবার এমন করে সাড়া দেবে, সে নিশ্চয়তা আমার হাতে নেই। তাহলে আজকের টানটুকু নিয়ে আমি কী করব?",
+    "pointsEn": [
+      "Which truth reached me long ago, clearly, and is still waiting for my answer?",
+      "When did a verse or a reminder last move me, and what did I do in the hour after it?",
+      "Is there an excess I have gone round in for so long that I no longer notice I am circling?",
+      "Do I ask Allah to keep my heart firm, or do I assume it will stay as it is?",
+      "Whose heart have I called closed, when only Allah knows what is in it?"
+    ],
+    "pointsBn": [
+      "কোন সত্য অনেক আগেই পরিষ্কারভাবে আমার কাছে পৌঁছেছে, অথচ আজও আমার সাড়ার অপেক্ষায় আছে?",
+      "শেষ কবে কোনো আয়াত বা উপদেশ আমাকে নাড়া দিয়েছিল? তার পরের এক ঘণ্টায় আমি কী করেছিলাম?",
+      "এমন কোনো বাড়াবাড়ি কি আছে, যার মধ্যে এতদিন ধরে ঘুরছি যে ঘুরপাকটা আর টেরই পাই না?",
+      "আমি কি আল্লাহর কাছে চাই তিনি আমার অন্তরকে অটল রাখুন, নাকি ধরে নিই যে অন্তর এমনই থাকবে?",
+      "কার অন্তরকে আমি বন্ধ বলে দিয়েছি, অথচ ভেতরে কী আছে তা জানেন কেবল আল্লাহ?"
+    ],
+    "lessonEn": "Answer the truth when it first reaches you, and keep asking Allah to hold your heart firm, for the heart that feels it today is in His hand, not yours.",
+    "lessonBn": "সত্য প্রথম যখন আপনার কাছে পৌঁছায়, তখনই সাড়া দিন। আর আল্লাহর কাছে চাইতে থাকুন, তিনি যেন অন্তরকে অটল রাখেন। আজ যে অন্তর সাড়া দিচ্ছে, সেটি তাঁর হাতে, আপনার হাতে নয়।"
   }
 };
 

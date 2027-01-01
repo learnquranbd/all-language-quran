@@ -11787,6 +11787,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:110": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nearer Than Any Sign",
+          "bn": "নিদর্শনের চেয়েও কাছে"
+        },
+        "p": [
+          {
+            "en": "The oath in 6:109 was about something outside the people who swore it: let a sign come, and we will surely believe. That oath and its answer have their own reflection. This verse moves inside. Wa-nuqallibu af'idatahum wa-absarahum: and We turn their hearts and their eyes. A sign has to be seen by someone's eyes and recognised by someone's heart, and it is these two that the verse now speaks about.",
+            "bn": "৬:১০৯ আয়াতের কসমটা ছিল বাইরের কিছু নিয়ে: একটা নিদর্শন আসুক, আমরা অবশ্যই ঈমান আনব। সেই কসম আর তার জবাব নিয়ে আলাদা আলোচনা আছে। এ আয়াত চলে যায় ভেতরে। ওয়া নুকাল্লিবু আফইদাতাহুম ওয়া আবসারাহুম: আর আমি ঘুরিয়ে দিই তাদের অন্তর ও তাদের চোখ। নিদর্শন এলে কারও চোখকে তা দেখতে হয়, কারও অন্তরকে তা চিনতে হয়। আয়াত এখন কথা বলছে এই দুটি নিয়েই।"
+          },
+          {
+            "en": "The verse has thirteen Arabic words and four verbs. Two are Allah's: We turn, and We leave them. Two are theirs: they did not believe, and they wander. Al-Qurtubi opens his comment by calling it ayah mushkilah, a difficult verse, especially since it contains the words and We leave them in their transgression, wandering blindly. He then sets out several readings. They follow here with those of the other commentaries, each as its source reports it.",
+            "bn": "আয়াতে আরবি শব্দ তেরোটি, ক্রিয়া চারটি। দুটি আল্লাহর: আমি ঘুরিয়ে দিই, আমি তাদের ছেড়ে দিই। দুটি তাদের: তারা ঈমান আনেনি, তারা দিশাহারা ঘোরে। কুরতুবী শুরুতেই একে বলেন আয়াতুন মুশকিলাহ, কঠিন আয়াত, বিশেষ করে এতে 'আর আমি তাদের ছেড়ে দিই তাদের সীমালঙ্ঘনে, দিশাহারা ঘুরতে' কথাটা আছে বলে। তারপর একে একে কয়েকটি মত তুলে ধরেন। নিচে সেই মতগুলো আর অন্য তাফসীরের মতগুলো আসছে, যেটি যেভাবে বর্ণিত হয়েছে সেভাবেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Heart That Cannot Settle",
+          "bn": "যে অন্তর কোথাও থিতু হয় না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains We turn with a second verb, yusarrifuha: He directs them as He wills. That is in His hand, he says; He sets upright when He wills and makes swerve when He wills. Their hearts are made to swerve from faith, and their eyes from seeing the truth and recognising where the proof lies. Al-Muyassar puts both together: We come between them and benefiting from the signs of Allah.",
+            "bn": "'আমি ঘুরিয়ে দিই' কথাটা তাবারী বোঝান আরেকটি ক্রিয়া দিয়ে, ইউসাররিফুহা: তিনি যেভাবে চান সেভাবেই সেগুলোকে ফেরান। তাঁর কথায়, এটা আল্লাহর হাতে। তিনি চাইলে সোজা রাখেন, চাইলে বাঁকিয়ে দেন। অন্তর সরে যায় ঈমান থেকে। আর চোখ সরে যায় সত্যকে দেখা থেকে, প্রমাণ কোথায় আছে তা চেনা থেকে। মুয়াসসার দুটিকে একসঙ্গে আনে: আল্লাহর নিদর্শন থেকে উপকার পাওয়া আর তাদের মাঝে আমি অন্তরায় হয়ে যাই।"
+          },
+          {
+            "en": "Mujahid explains: We come between them and faith, even if every sign came to them, so they do not believe, as We came between them and faith the first time. Ibn Kathir says 'Ikrimah and 'Abd ar-Rahman ibn Zayd ibn Aslam said the same, and at-Tabari has Ibn Zayd's own short form: We prevent them from that. Al-Qurtubi cites 8:24 here, that Allah comes between a person and his heart. The reflection on 8:24 follows that clause at length.",
+            "bn": "মুজাহিদের ব্যাখ্যা: তাদের ও ঈমানের মাঝে আমি অন্তরায় হয়ে যাই, সব নিদর্শন এলেও, ফলে তারা ঈমান আনে না, যেমন প্রথমবারও তাদের ও ঈমানের মাঝে অন্তরায় হয়েছিলাম। ইবন কাসীর জানান, ইকরিমা ও আব্দুর রহমান ইবন যায়দ ইবন আসলামও একই কথা বলেছেন। তাবারীতে ইবন যায়দের নিজের কথাটা আরও ছোট: আমি তাদের তা থেকে আটকে দিই। কুরতুবী এখানে ৮:২৪ আয়াত আনেন, আল্লাহ মানুষ ও তার অন্তরের মাঝে অন্তরায় হন। ৮:২৪ আয়াতের আলোচনায় এ নিয়ে বিস্তারিত আছে।"
+          },
+          {
+            "en": "A report from Ibn 'Abbas (RA), which Ibn Kathir gives through al-'Awfi and at-Tabari with its chain, describes the heart itself: when the idolaters denied what Allah had sent down, their hearts did not stay firm on anything, and they were turned back from every matter. In that sentence the denial is mentioned first. What comes after it is a heart with nowhere to rest.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা সরাসরি অন্তরের অবস্থাটা বলে। ইবন কাসীর সেটি আনেন আওফীর সূত্রে, তাবারী আনেন সনদসহ: মুশরিকরা যখন আল্লাহর নাযিল করা বিষয় অস্বীকার করল, তাদের অন্তর কোনো কিছুর ওপরই স্থির রইল না, সব ব্যাপার থেকেই তা ফিরিয়ে দেওয়া হলো। এ বাক্যে অস্বীকারের কথাটা আগে। তার পরে যা আসে, তা এমন এক অন্তর যার দাঁড়ানোর জায়গা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Was the First Time?",
+          "bn": "প্রথমবারটা কবে ছিল?"
+        },
+        "p": [
+          {
+            "en": "Kama lam yu'minu bihi awwala marrah: just as they did not believe in it the first time. Which time was that? For al-Muyassar it was when the verses of the Qur'an first came down. Al-Qurtubi says it was the first time signs came to them that they were unable to match, such as the Qur'an and others. As-Sa'di makes it the first time the caller comes to them and the proof is established against them.",
+            "bn": "কামা লাম ইউ'মিনূ বিহী আওয়ালা মাররাহ: যেমন তারা প্রথমবার এতে ঈমান আনেনি। সেই প্রথমবারটা কখন? মুয়াসসারের কাছে তা কুরআনের আয়াত প্রথম নাযিল হওয়ার সময়। কুরতুবী বলেন, যখন প্রথম তাদের কাছে এমন নিদর্শন এল যার মোকাবিলা করতে তারা অক্ষম ছিল, যেমন কুরআন ও অন্যান্য নিদর্শন। সা'দীর কাছে তা সেই প্রথমবার, যখন আহ্বানকারী তাদের কাছে আসেন আর তাদের সামনে দলিল পূর্ণ হয়ে যায়।"
+          },
+          {
+            "en": "Al-Baghawi gives more than one answer. In the first, under the name of Ibn 'Abbas (RA), it is the signs before the ones they asked for, such as the splitting of the moon; the reflection on 6:111 has a narration about it. In another, introduced with it was said, it is the miracles of Musa (AS) and other prophets, and he cites 28:48: did they not disbelieve in what Musa was given before? Al-Qurtubi also records a view that looks to past peoples, who did not believe when they saw the signs they had proposed.",
+            "bn": "বাগাভী একাধিক উত্তর দেন। প্রথমটি ইবন আব্বাস (রাঃ)-এর নামে: তারা যা চেয়েছিল তার আগের নিদর্শনগুলো, যেমন চাঁদ দ্বিখণ্ডিত হওয়া। এ নিয়ে একটি বর্ণনা আছে ৬:১১১ আয়াতের আলোচনায়। আরেকটি তিনি আনেন 'বলা হয়েছে' বলে: এ হলো মূসা (আঃ) ও অন্য নবীদের মুজিযা। প্রমাণ হিসেবে আনেন ২৮:৪৮ আয়াত: এর আগে মূসাকে যা দেওয়া হয়েছিল, তারা কি তা অস্বীকার করেনি? কুরতুবী এমন একটি মতও লেখেন যা আগের জাতিগুলোর দিকে তাকায়। নিজেদের চাওয়া নিদর্শন চোখে দেখেও তারা ঈমান আনেনি।"
+          },
+          {
+            "en": "On most of these answers, the sign they asked for would not have been the first to reach them. The oath in 6:109 had left that out. It spoke as though nothing had come yet. The verse replies with two words, awwala marrah, the first time, and brings back a beginning they had passed by. A new sign would have met people who already had a history with the truth.",
+            "bn": "এসব উত্তরের বেশির ভাগ ধরলে, তারা যে নিদর্শন চাইছিল সেটাই তাদের কাছে পৌঁছানো প্রথম নিদর্শন হতো না। ৬:১০৯ আয়াতের কসমে এ কথাটা বাদ পড়ে গিয়েছিল। শুনলে মনে হতো, এখনো কিছুই আসেনি। আয়াত জবাব দেয় দুটি শব্দে, আওয়ালা মাররাহ, প্রথমবার। যে শুরুটা তারা পাশ কাটিয়ে গিয়েছিল, সেটা আবার সামনে চলে আসে। নতুন নিদর্শন এলে এমন মানুষের কাছেই আসত, সত্যের সঙ্গে যাদের পুরোনো একটা ইতিহাস আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Second Life, Same Answer",
+          "bn": "আবার জীবন, একই জবাব"
+        },
+        "p": [
+          {
+            "en": "A second group in at-Tabari moves the scene. For them the first time is life in this world, and the turning is what would happen if these people were sent back to it from the Hereafter. At-Tabari has it from Ibn 'Abbas (RA) through 'Ali ibn Abi Talhah: were they returned to the world, they would be kept from guidance, as We kept them from it the first time, while they were in the world. The report leans on 6:28, were they returned, they would go back to what they were forbidden.",
+            "bn": "তাবারীর উল্লেখ করা দ্বিতীয় দলটি দৃশ্যটাই বদলে দেয়। তাদের কাছে প্রথমবার মানে দুনিয়ার জীবন। আর অন্তর ঘুরিয়ে দেওয়াটা ঘটত, যদি এই মানুষগুলোকে আখিরাত থেকে আবার দুনিয়ায় ফেরত পাঠানো হতো। তাবারী কথাটা আনেন আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে: তাদের দুনিয়ায় ফেরানো হলে হিদায়াত থেকে আটকে দেওয়া হতো, যেমন প্রথমবার দুনিয়ায় থাকতে আমি তাদের তা থেকে আটকে দিয়েছিলাম। বর্ণনাটি ভর করে ৬:২৮ আয়াতের ওপর: ফেরত পাঠানো হলে তারা আবার তা-ই করত, যা তাদের নিষেধ করা হয়েছিল।"
+          },
+          {
+            "en": "Ibn Kathir and al-Baghawi carry this report beside the earlier one, so two explanations stand under the name of the same Companion. One is about people in Makkah and the signs they asked for, the other about a return they will wish for. Neither commentator says which he prefers. The reflections on 6:28 and 39:58 stay with that wish. In both, a change of circumstances, a wonder or a whole second life, does not bring the faith that was promised.",
+            "bn": "ইবন কাসীর ও বাগাভী আগের বর্ণনার পাশেই এটি রাখেন। ফলে একই সাহাবীর নামে দুটি ব্যাখ্যা পাওয়া যায়। একটি মক্কার মানুষ আর তাদের চাওয়া নিদর্শন নিয়ে। অন্যটি এমন এক ফেরা নিয়ে, যা তারা একদিন চাইবে। কোনটি তাঁদের পছন্দ, দুই মুফাসসিরের কেউই তা বলেন না। ফিরে আসার সেই ইচ্ছা নিয়ে কথা আছে ৬:২৮ ও ৩৯:৫৮ আয়াতের আলোচনায়। দুই ব্যাখ্যাতেই অবস্থা বদলালেও, তা বিস্ময়কর কোনো নিদর্শন হোক বা গোটা একটা নতুন জীবন, ওয়াদা করা ঈমানটা আসে না।"
+          },
+          {
+            "en": "Al-Qurtubi's first reading is different again. We turn their hearts and eyes, on the Day of Resurrection, over the flame of the Fire and the heat of the coals, as they did not believe in the world; and We leave them, in the world, by giving them time and not punishing them. Part of the verse is then about the Hereafter and part about this life. He compares 88:2 and 88:3, where he takes the humbled faces to belong to that Day and the labour and weariness to this world.",
+            "bn": "কুরতুবীর প্রথম মতটি আবার আলাদা। কিয়ামতের দিন আমি তাদের অন্তর ও চোখ উল্টেপাল্টে দেব আগুনের শিখা আর অঙ্গারের তাপের ওপর, যেমন দুনিয়ায় তারা ঈমান আনেনি। আর দুনিয়ায় তাদের ছেড়ে দিই, মানে সময় দিই, শাস্তি দিই না। তাহলে আয়াতের এক অংশ আখিরাতের, আরেক অংশ দুনিয়ার। তিনি মিলিয়ে দেখান ৮৮:২ ও ৮৮:৩ আয়াতের সঙ্গে। সেখানে অবনত চেহারার কথাটা তিনি ধরেন ওই দিনের, আর খাটুনি ও ক্লান্তির কথাটা এই দুনিয়ার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Clause Left Unspoken",
+          "bn": "যে কথাটা উহ্য রইল"
+        },
+        "p": [
+          {
+            "en": "Kama, just as, compares one thing with another, and at-Tabari says it shows that something has been left out of the sentence. Al-Baghawi and al-Qurtubi supply it: so they do not believe, just as they did not believe in it the first time. Al-Qurtubi records another way to hear it, in which the order is rearranged and the comparison belongs with the end of 6:109: when it comes they will not believe, as they did not believe the first time, and We turn their hearts and their eyes.",
+            "bn": "কামা, যেমন, একটার সঙ্গে আরেকটার তুলনা করে। তাবারী বলেন, শব্দটা দেখিয়ে দেয় যে বাক্যে কিছু একটা উহ্য আছে। বাগাভী ও কুরতুবী সেটা বসিয়ে দেন: ফলে তারা ঈমান আনে না, যেমন প্রথমবার এতে ঈমান আনেনি। কুরতুবী আরেকভাবে শোনার কথাও লেখেন। তাতে কথার ক্রম আগে-পরে হয়েছে, আর তুলনাটা যুক্ত হয় ৬:১০৯ আয়াতের শেষের সঙ্গে: নিদর্শন এলেও তারা ঈমান আনবে না, যেমন প্রথমবার আনেনি, আর আমি তাদের অন্তর ও চোখ ঘুরিয়ে দিই।"
+          },
+          {
+            "en": "At-Tabari then gives his own choice. The verse is about those who swore their strongest oaths, and it means that even if the sign they asked for came, they would not believe in Allah, His Messenger and what he brought. He adds something the other commentaries read here do not. The pronoun in bihi, he says, stands for the turning itself: they did not believe, through Our turning their hearts and eyes, a time before this, before the sign came. On his reading the first refusal, too, is tied to that turning.",
+            "bn": "এরপর তাবারী নিজের পছন্দের মতটি জানান। আয়াতটি তাদের নিয়ে, যারা কঠিনতম কসম খেয়েছিল। অর্থ হলো, তারা যে নিদর্শন চেয়েছিল তা এলেও আল্লাহ, তাঁর রাসূল আর তিনি যা এনেছেন, এসবে তারা ঈমান আনবে না। তিনি এমন একটা কথা যোগ করেন যা এখানে পড়া অন্য তাফসীরগুলোতে নেই। তাঁর মতে 'বিহী'র সর্বনামটি ওই ঘুরিয়ে দেওয়াকেই বোঝায়: নিদর্শন আসার আগে, এর আগের বারেও, আমি তাদের অন্তর ও চোখ ঘুরিয়ে দেওয়ায় তারা ঈমান আনেনি। এ মতে প্রথম প্রত্যাখ্যানটিও সেই ঘুরিয়ে দেওয়ার সঙ্গে যুক্ত।"
+          },
+          {
+            "en": "The others point that small pronoun at what was refused. For al-Muyassar it is the verses of the Qur'an. For al-Baghawi it is the signs that had come earlier, or those of earlier prophets. So one short word can be heard as naming what Allah did or what these people turned down. This article does not choose between the two.",
+            "bn": "অন্যরা ছোট এই সর্বনামটিকে ফেরান সেই জিনিসের দিকে, যা প্রত্যাখ্যান করা হয়েছিল। মুয়াসসারের কাছে তা কুরআনের আয়াত। বাগাভীর কাছে তা আগে আসা নিদর্শন, অথবা আগের নবীদের নিদর্শন। তাহলে ছোট একটা শব্দে শোনা যায় দুটি কথা: আল্লাহ যা করলেন, কিংবা এই মানুষগুলো যা ফিরিয়ে দিল। এ লেখায় কোনো একটি বেছে নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Turning, Their Refusing",
+          "bn": "তাঁর ঘোরানো, তাদের অস্বীকার"
+        },
+        "p": [
+          {
+            "en": "How do the two meet, a heart that Allah turns and a person who refuses? As-Sa'di reads the verse as a penalty. Since they did not believe the first time the caller came and the proof stood against them, Allah punishes them by turning their hearts, coming between them and faith, and not granting them success on the straight path. He calls this part of Allah's justice and His wisdom. They are the ones who wronged themselves, he says: the door was opened for them and they did not enter, the road was made clear and they did not take it.",
+            "bn": "অন্তর ঘোরান আল্লাহ, আবার অস্বীকার করে মানুষ। দুটি কোথায় মেলে? সা'দী আয়াতটিকে পড়েন শাস্তি হিসেবে। প্রথম যখন আহ্বানকারী এলেন আর দলিল পূর্ণ হলো, তারা ঈমান আনেনি। তাই আল্লাহ তাদের শাস্তি দেন অন্তর ঘুরিয়ে দিয়ে, তাদের ও ঈমানের মাঝে অন্তরায় হয়ে, সরল পথে চলার তাওফীক না দিয়ে। সা'দী একে বলেন আল্লাহর ইনসাফ ও হিকমতের অংশ। তাঁর কথায়, জুলুমটা তারা নিজেরাই নিজেদের ওপর করেছে। দরজা খুলে দেওয়া হয়েছিল, তারা ঢোকেনি। পথ স্পষ্ট করে দেওয়া হয়েছিল, তারা চলেনি।"
+          },
+          {
+            "en": "At-Tabari's words begin from the other side: this is in Allah's hand, and He turns hearts as He wills. Mujahid says even of the first time that We came between them and faith. Al-Qurtubi writes that they ought to have believed once they saw the sign with their eyes and knew it with their hearts, and that if they did not, it was by Allah's turning. Yet when at-Tabari reaches the end of the verse, he names what is theirs: rebellion against Allah and overstepping of His limits.",
+            "bn": "তাবারীর কথা শুরু হয় অন্য দিক থেকে: এটা আল্লাহর হাতে, তিনি যেভাবে চান অন্তর ঘোরান। মুজাহিদের কথায় প্রথমবারের ব্যাপারেও বলা হয়েছে, আমি তাদের ও ঈমানের মাঝে অন্তরায় হয়েছিলাম। কুরতুবী লেখেন, নিদর্শন চোখে দেখার পর আর অন্তরে চেনার পর তাদের ঈমান আনাই উচিত ছিল। তা যদি না আনে, তবে সেটা আল্লাহর ঘুরিয়ে দেওয়ার কারণে। আবার আয়াতের শেষে পৌঁছে তাবারী বলে দেন কোনটা তাদের নিজেদের: আল্লাহর অবাধ্য হওয়া আর তাঁর সীমা ছাড়িয়ে যাওয়া।"
+          },
+          {
+            "en": "The commentaries read here say these things without building a theory to join them, and this article adds none. The turning is Allah's. The not believing is said of them. The transgression is called theirs, tughyanihim. The reflections on 7:101 and 30:10 show other commentators citing this verse where a refusal comes first and its recompense follows.",
+            "bn": "এখানে পড়া তাফসীরগুলো কথাগুলো বলে, কিন্তু জোড়া লাগানোর জন্য কোনো তত্ত্ব দাঁড় করায় না। এ লেখাও নতুন কিছু যোগ করছে না। ঘুরিয়ে দেওয়াটা আল্লাহর। ঈমান না আনার কথাটা তাদের সম্পর্কে। আর সীমালঙ্ঘনকে বলা হয়েছে তাদেরই, তুগইয়ানিহিম। ৭:১০১ ও ৩০:১০ আয়াতের আলোচনায় দেখা যায়, অন্য জায়গায় মুফাসসিররা এ আয়াত টেনেছেন সেখানে, যেখানে আগে আসে প্রত্যাখ্যান, পরে তার প্রতিফল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left in Their Own Excess",
+          "bn": "নিজেদের বাড়াবাড়িতেই ছেড়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa-nadharuhum fi tughyanihim: and We leave them in their transgression. Ibn Kathir glosses the verb as simply as it can be glossed, We leave them. Al-Qurtubi, within his first reading, hears time being given: We grant them respite and do not punish them. 'Ata', in al-Baghawi, hears something heavier: We forsake them and leave them in their misguidance, going on and on in it. What they are left in is already their own.",
+            "bn": "ওয়া নাযারুহুম ফী তুগইয়ানিহিম: আর আমি তাদের ছেড়ে দিই তাদের সীমালঙ্ঘনের মধ্যে। ইবন কাসীর ক্রিয়াটির অর্থ বলেন একেবারে সোজা কথায়: তাদের ছেড়ে দিই। কুরতুবী তাঁর প্রথম মতের ভেতরে এখানে সময় দেওয়ার কথা শোনেন: তাদের অবকাশ দিই, শাস্তি দিই না। বাগাভীতে আতার কথাটা আরও ভারী: আমি তাদের সাহায্যহীন করে ছেড়ে দিই তাদের গোমরাহিতে, তারা তাতে এগিয়েই চলে। যার মধ্যে ছাড়া হলো, তা আগে থেকেই তাদের নিজেদের।"
+          },
+          {
+            "en": "In Ibn Kathir, Ibn 'Abbas (RA) and as-Suddi explain the transgression as their disbelief; Abu l-'Aliyah, ar-Rabi' ibn Anas and Qatada as their misguidance. For ya'mahun he reports from Ibn 'Abbas, Mujahid and others that they waver in their disbelief, and from al-A'mash that they play. Al-Qurtubi and al-Muyassar say bewildered. The word is opened more fully at 7:186 and 27:4. At-Tabari closes: they find no way to the truth, being forsaken has overcome them, and Satan has taken hold of them.",
+            "bn": "ইবন কাসীরের বর্ণনায় ইবন আব্বাস (রাঃ) ও সুদ্দী এই সীমালঙ্ঘনকে বলেন তাদের কুফর। আবুল আলিয়া, রাবী ইবন আনাস ও কাতাদা বলেন তাদের গোমরাহি। ইয়া'মাহূন শব্দে ইবন আব্বাস, মুজাহিদ ও অন্যদের কথা: তারা কুফরের মধ্যে দোটানায় ঘোরে। আ'মাশের কথা: তারা খেলায় মেতে থাকে। কুরতুবী ও মুয়াসসার বলেন দিশাহারা। শব্দটি নিয়ে আরও কথা আছে ৭:১৮৬ ও ২৭:৪ আয়াতের আলোচনায়। তাবারী শেষ করেন এই বলে: তারা সত্যের পথ পায় না, সাহায্যহীনতা তাদের কাবু করে ফেলেছে, শয়তান তাদের ওপর চেপে বসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answering While the Heart Moves",
+          "bn": "অন্তর নড়ে উঠলেই সাড়া"
+        },
+        "p": [
+          {
+            "en": "None of these commentaries attaches a hadith of the Prophet ﷺ to the verse. Two general narrations, not tied to it, name Allah as the Turner of hearts. In Sahih al-Bukhari (6628) Ibn 'Umar (RA) tells how the Prophet ﷺ used to swear by Him in those words; the reflection on 23:88 quotes it. At-Tirmidhi (2140), who grades it hasan, has from Anas (RA) the prayer for a firm heart that he ﷺ often made; the wording is in the reflection on 15:15.",
+            "bn": "এসব তাফসীরের কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি। দুটি সাধারণ বর্ণনায়, যা এ আয়াতের সঙ্গে যুক্ত নয়, আল্লাহর কথা এসেছে অন্তর ঘোরানোর মালিক হিসেবে। সহীহ বুখারীতে (৬৬২৮) ইবন উমর (রাঃ) জানান, নবী ﷺ এই পরিচয়েই তাঁর নামে কসম করতেন। কথাগুলো আছে ২৩:৮৮ আয়াতের আলোচনায়। তিরমিযীতে (২১৪০), যাকে তিনি হাসান বলেছেন, আনাস (রাঃ) জানান অন্তর অটল রাখার সেই দোয়ার কথা, যা তিনি ﷺ প্রায়ই করতেন। দোয়াটির ভাষা আছে ১৫:১৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes those who swore in Makkah and refused what had reached them. It licenses nothing against any living person or community: no contempt, no harm, and no verdict that someone's heart has been turned. None of the commentaries read here offers a way to recognise such a heart from outside. A person who is still asking, or still slow to believe, is not ours to place inside this verse. We can speak to them kindly and pray for them.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তাদের কথা বলে, যারা মক্কায় কসম খেয়েছিল আর তাদের কাছে পৌঁছানো সত্য ফিরিয়ে দিয়েছিল। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না: অবজ্ঞা নয়, ক্ষতি নয়, কারও অন্তর ঘুরিয়ে দেওয়া হয়েছে এমন রায়ও নয়। বাইরে থেকে এমন অন্তর চেনার কোনো উপায় এখানে পড়া কোনো তাফসীর বলে দেয় না। যে এখনো প্রশ্ন করছে, কিংবা বিশ্বাসে পৌঁছাতে যার সময় লাগছে, তাকে এ আয়াতের ভেতরে বসানো আমাদের কাজ নয়। আমরা তার সঙ্গে নরম হয়ে কথা বলতে পারি, তার জন্য দোয়া করতে পারি।"
+          },
+          {
+            "en": "For ourselves, as-Sa'di's phrase is worth keeping: the first time the caller comes. A reminder that moves me today has come to a heart I do not control. Is there a command I understood years ago and have been circling since? When a verse last stopped me, did I act on it before the feeling passed? If I have let many first times go, I can still do today what I put off then, and ask Allah to keep this heart facing Him.",
+            "bn": "নিজেদের জন্য মনে রাখার মতো কথাটা সা'দীর: প্রথম যখন আহ্বানকারী আসেন। আজ যে উপদেশ আমাকে নাড়া দিল, তা এসেছে এমন এক অন্তরে যার নিয়ন্ত্রণ আমার হাতে নেই। এমন কোনো হুকুম কি আছে, যা বহু বছর আগে বুঝেছি, অথচ আজও তার চারপাশে ঘুরছি? শেষবার যে আয়াত আমাকে থামিয়ে দিয়েছিল, অনুভূতিটা কেটে যাওয়ার আগে কি তার ওপর আমল করেছিলাম? অনেক প্রথমবার হাতছাড়া হয়ে গেলেও, তখন যা পিছিয়ে দিয়েছিলাম তা আজ করা যায়। আর আল্লাহর কাছে চাওয়া যায়, এই অন্তরটা যেন তাঁর দিকেই ফেরানো থাকে।"
+          }
+        ]
+      }
+    ]
+  },
   "6:111": {
     "sections": [
       {
