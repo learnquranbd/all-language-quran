@@ -75183,6 +75183,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A long and comfortable stay can end as if it had never been. Thank the Lord who settled you, answer Him while He is near, and leave good behind.",
     "lessonBn": "দীর্ঘ আরামের বসবাসও এমনভাবে শেষ হতে পারে, যেন কখনো ছিলই না। যে রব আপনাকে থাকতে দিয়েছেন তাঁর শোকর করুন, সময় থাকতে তাঁর ডাকে সাড়া দিন, আর পেছনে ভালো কিছু রেখে যান।"
+  },
+  "33:19": {
+    "reflectionEn": "The same people appear twice in this verse. While the danger is near they say nothing. Their eyes turn without settling, like the eyes of someone near death. When the danger has gone, they find their voices, and their words cut the very people who had stood firm. Before and after, one thing stays the same: they hold back from others every good they could have given. Fear itself is not the charge here, and nobody who panics or trembles should hear a rebuke in it. Allah knew these hearts; I do not know anyone's. So I turn the verse on my own habits. When help was needed, was I quiet? And when it was all over, was I suddenly full of words?",
+    "reflectionBn": "এ আয়াতে একই মানুষদের দুবার দেখা যায়। বিপদ যখন কাছে, তাদের মুখে কথা নেই। চোখ ঘুরছে, কোথাও স্থির হচ্ছে না, যেন মৃত্যু এসে পড়া কারও চোখ। বিপদ কেটে গেলে তাদের গলা ফিরে আসে, আর সেই কথার ধার গিয়ে লাগে তাদেরই গায়ে, যারা অটল ছিল। আগে-পরে একটা জিনিস বদলায় না: যে ভালোটুকু তারা দিতে পারত, তার সবই তারা আটকে রাখে। শুধু ভয় পাওয়ার জন্য এখানে কাউকে দোষ দেওয়া হচ্ছে না। যে আতঙ্কে কাঁপে, সে যেন এতে নিজের জন্য ধমক না শোনে। ওই অন্তরগুলো আল্লাহ জানতেন, আমি কারও অন্তর জানি না। তাই আয়াতটা ধরি নিজের অভ্যাসের সামনে। সাহায্য যখন দরকার ছিল, আমি কি চুপ ছিলাম? আর সব মিটে যাওয়ার পর হঠাৎ কি আমার মুখে কথার বন্যা নামল?",
+    "pointsEn": [
+      "When did I last stay silent while someone needed help, and then have plenty to say once it was over?",
+      "Besides money, what am I holding back: my time, my knowledge, a good word, an honest opinion?",
+      "When I tell the story of a hard day, do I make my own part bigger than it was?",
+      "Who carried the weight while I stood aside, and have I thanked them or only criticised them?",
+      "When fear takes hold of me or of someone near me, do I meet it with gentleness and turn to Allah?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কারও সাহায্য দরকার ছিল আর আমি চুপ ছিলাম, অথচ সব মিটে যাওয়ার পর আমার অনেক কথা বলার ছিল?",
+      "টাকাপয়সা ছাড়া আর কী আমি আটকে রাখছি: সময়, জ্ঞান, একটা ভালো কথা, একটা সৎ মতামত?",
+      "কঠিন কোনো দিনের গল্প বলতে গিয়ে আমি কি নিজের ভূমিকাটা বাড়িয়ে বলি?",
+      "আমি যখন সরে ছিলাম, ভারটা কে বয়েছে? তাকে কি ধন্যবাদ দিয়েছি, নাকি শুধু তার ভুল ধরেছি?",
+      "ভয় যখন আমাকে বা আমার কাছের কাউকে চেপে ধরে, আমি কি কোমল থাকি আর আল্লাহর দিকে ফিরি?"
+    ],
+    "lessonEn": "Give what you can while it is still needed, and when danger has passed, keep your tongue gentle and claims small; ask Allah to guard you from the grudging of your own soul.",
+    "lessonBn": "প্রয়োজন থাকতে থাকতেই যা পারেন দিন। বিপদ কেটে গেলে জিভ নরম রাখুন, নিজের দাবি ছোট রাখুন। আর নিজের মনের কৃপণতা থেকে আল্লাহর কাছে আশ্রয় চান।"
   }
 };
 

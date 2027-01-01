@@ -1975,6 +1975,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:19": {
+    "sections": [
+      {
+        "h": {
+          "en": "Grudging You What, Exactly?",
+          "bn": "কী দিতে এত কার্পণ্য?"
+        },
+        "p": [
+          {
+            "en": "Ashihhatan 'alaykum: grudging towards you. The verse opens without a verb of its own, because the sentence began in 33:18, with the hinderers and the callers who come to the fight only a little. At-Tabari reads the word as describing their state in that coming, as if it were said: cowards when the battle is on, grudging over the spoils when they are shared out. No commentary read here gives the verse a separate occasion of revelation.",
+            "bn": "আশিহহাতান আলাইকুম: তোমাদের প্রতি কৃপণ হয়ে। আয়াতটি নিজের কোনো ক্রিয়া ছাড়াই শুরু হয়, কারণ বাক্য শুরু হয়েছে ৩৩:১৮ আয়াতে। সেখানে আছে বাধাদানকারীরা, আর আছে সেই লোকেরা যারা অন্যদের ডেকে নেয় আর নিজেরা যুদ্ধে আসে সামান্যই। তাবারী শব্দটিকে পড়েন তাদের ওই আসার অবস্থার বর্ণনা হিসেবে। যেন বলা হলো: লড়াইয়ের সময় ভীরু, গনীমত ভাগের সময় কৃপণ। আয়াতটি নাযিলের আলাদা কোনো উপলক্ষ এখানে দেখা কোনো তাফসীরে নেই।"
+          },
+          {
+            "en": "Shuhh is a tight holding back, and the reflection on 59:9 tells how the scholars define it. What did these men hold back? At-Tabari lists three answers. Qatadah says it concerns the spoils. Mujahid says it concerns good. Another view, which he leaves unnamed, is spending on the weak among the believers. He then declines to narrow it. Allah described these hypocrites with cowardice and grudging, he says, and did not single out one sense of it. So they were grudging in all of these: the spoils, the good, and spending in Allah's path on poor Muslims.",
+            "bn": "শুহহ মানে শক্ত মুঠোয় আটকে রাখা। আলিমরা এর সংজ্ঞা কীভাবে দেন, ৫৯:৯ আয়াতের আলোচনায় তা আছে। এ লোকেরা কী আটকে রাখত? তাবারী তিনটি উত্তর আনেন। কাতাদার মতে গনীমত। মুজাহিদের মতে কল্যাণ। আরেকটি মত তিনি কারও নাম ছাড়াই আনেন: মুমিনদের মধ্যে যারা দুর্বল, তাদের জন্য খরচ। এরপর তিনি অর্থটাকে ছোট করতে রাজি হন না। তাঁর কথা, আল্লাহ এ মুনাফিকদের ভীরুতা আর কৃপণতার কথা বলেছেন, কৃপণতার কোনো একটা দিক আলাদা করে দেননি। তাই সবগুলোতেই তারা কৃপণ: গনীমতে, কল্যাণে, আর আল্লাহর পথে গরিব মুসলমানদের জন্য খরচে।"
+          },
+          {
+            "en": "Al-Qurtubi's list is wider, and its labels do not match. He puts Mujahid and Qatadah together behind a different answer: digging the trench and spending in the path of Allah. The spoils he gives to as-Suddi. Ibn Kathir begins with affection and compassion: they were misers with their warmth. As-Sa'di names their bodies when there is fighting, and their wealth when it needs funds. And why such tightness towards people of their own city? Through Ibn Ishaq, at-Tabari relays the answer of Yazid ibn Ruman: because of the rancour in their souls.",
+            "bn": "কুরতুবীর তালিকা আরও বড়, আর কোন কথা কার, সেখানে তা মেলে না। মুজাহিদ ও কাতাদা দুজনের নামেই তিনি অন্য একটি উত্তর দেন: খন্দক খোঁড়া আর আল্লাহর পথে খরচ। গনীমতের কথাটা তিনি দেন সুদ্দীর নামে। ইবন কাসীর শুরু করেন ভালোবাসা আর মমতা দিয়ে: আন্তরিকতাটুকু দিতেও তাদের কার্পণ্য। সা'দী বলেন, লড়াইয়ের সময় শরীর নিয়ে, আর তাতে খরচের সময় সম্পদ নিয়ে। কিন্তু নিজের শহরের মানুষের প্রতি এত কার্পণ্য কেন? ইবন ইসহাকের সূত্রে তাবারী ইয়াযীদ ইবন রূমানের উত্তর আনেন: তাদের মনে যে বিদ্বেষ ছিল, সে কারণে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eyes Without a Resting Place",
+          "bn": "যে চোখ কোথাও থামে না"
+        },
+        "p": [
+          {
+            "en": "Fa-idha ja'a l-khawf: then when fear comes. The Prophet ﷺ is addressed directly: you see them looking at you, their eyes turning. At-Tabari says that when the fighting arrived they feared being killed, and they looked at him seeking shelter in him. As-Sa'di adds a worry of another kind: they were afraid of being made to do what they disliked, which was to fight. On the first account the look asks for cover. On the second it watches for an order.",
+            "bn": "ফাইযা জাআল খাওফ: তারপর যখন ভয় আসে। এখানে সরাসরি নবী ﷺ-কে বলা হচ্ছে: আপনি দেখবেন তারা আপনার দিকে তাকিয়ে আছে, তাদের চোখ ঘুরছে। তাবারী বলেন, লড়াই এসে পড়লে তারা মারা পড়ার ভয় পেত, আর তাঁর দিকে তাকাত তাঁর আড়ালে আশ্রয় খুঁজতে। সা'দী আরেক রকম দুশ্চিন্তার কথাও বলেন। যে কাজ তাদের অপছন্দ, সেই লড়াইয়ে তাদের বাধ্য করা হবে, এ ভয়ও ছিল। প্রথম ব্যাখ্যায় দৃষ্টিটা আড়াল খোঁজে। দ্বিতীয়টিতে সে হুকুমের আশঙ্কায় চেয়ে থাকে।"
+          },
+          {
+            "en": "The likeness is severe: ka-lladhi yughsha 'alayhi mina l-mawt, like a person overcome by death. At-Tabari completes the comparison: like the turning of the eye of a man who faints from the death coming down on him. Al-Baghawi describes what the image draws on. When a person is near death, he says, its causes cover him, his mind goes and his gaze is fixed, so that he does not blink.",
+            "bn": "উপমাটা কঠিন: কাল্লাযী ইউগশা আলাইহি মিনাল মাওত, যার উপর মৃত্যুর ঘোর নেমে এসেছে তার মতো। তুলনাটা তাবারী পুরো করে দেন: মৃত্যু নেমে আসায় যে জ্ঞান হারাচ্ছে, তার চোখ যেমন ঘোরে। ছবিটা কোথা থেকে নেওয়া, বাগাভী তা বলেন। মৃত্যু কাছে এলে তার লক্ষণগুলো মানুষকে ঢেকে ফেলে, হুঁশ চলে যায়, দৃষ্টি স্থির হয়ে যায়, চোখের পলক আর পড়ে না।"
+          },
+          {
+            "en": "Al-Qurtubi offers two reasons for the turning. Their minds have gone, so their sight cannot properly settle in any direction; al-Muyassar says much the same. Or, under the words it is said, their fear is so strong that they are on guard against death from every side. In one picture the eye wanders because nobody is steering it. In the other it is sent to every corner at once.",
+            "bn": "চোখ ঘোরার দুটি কারণ কুরতুবী দেন। এক, তাদের হুঁশ চলে গেছে, তাই দৃষ্টি কোনো দিকেই ঠিকমতো স্থির হয় না। মুয়াসসারের কথাও কাছাকাছি। দুই, 'বলা হয়' বলে তিনি আনেন, ভয় এত বেশি যে মৃত্যু কোন দিক থেকে আসে, সেই আশঙ্কায় তারা সব দিকেই সতর্ক। দুই কারণে ছবি দুই রকম। একটিতে চোখ ঘোরে, কারণ তাকে চালানোর কেউ নেই। অন্যটিতে চোখকে একসঙ্গে সব কোণে পাঠানো হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Fear Was It?",
+          "bn": "ভয়টা কিসের ছিল?"
+        },
+        "p": [
+          {
+            "en": "What was the fear that came? Al-Qurtubi records two answers. For as-Suddi it is fear of fighting the enemy when he advances. For Ibn Shajarah it is fear of the Prophet ﷺ, if he should prevail. The look changes with the answer: on the first view they look at him because they dread the battle, and on the second because they dread him. At-Tabari, al-Muyassar and Ibn Kathir explain the clause by the fear of battle and mention no other view.",
+            "bn": "যে ভয় এল, সেটা কিসের? কুরতুবী দুটি উত্তর আনেন। সুদ্দীর মতে, শত্রু এগিয়ে এলে তার সঙ্গে লড়াইয়ের ভয়। ইবন শাজারার মতে, নবী ﷺ বিজয়ী হলে তাঁকে নিয়ে ভয়। উত্তর বদলালে তাকানোর মানেও বদলায়। প্রথম মতে তারা তাঁর দিকে তাকায় যুদ্ধের আতঙ্কে, দ্বিতীয় মতে তাঁরই ভয়ে। তাবারী, মুয়াসসার ও ইবন কাসীর কথাটা বোঝান লড়াইয়ের ভয় দিয়ে, অন্য কোনো মতের কথা বলেন না।"
+          },
+          {
+            "en": "Something needs saying gently here. A racing heart, eyes that will not settle, a body that freezes or faints: these come to many people through anxiety, illness or a terrible memory, and nobody chooses them. This verse is not about such people. In 33:10 the believers' own eyes swerved and their hearts reached their throats, and the reflection there shows that the fear was not counted as a charge. What is blamed in 33:19 is what surrounds the fear: the grudging before it, the sharp tongue after it, and the missing faith beneath it.",
+            "bn": "এখানে একটা কথা নরম করে বলা দরকার। বুক ধড়ফড় করা, চোখ স্থির না হওয়া, শরীর জমে যাওয়া বা জ্ঞান হারানো: উদ্বেগ, অসুস্থতা বা কোনো ভয়াবহ স্মৃতির কারণে অনেক মানুষেরই এমন হয়। কেউ এগুলো বেছে নেয় না। এ আয়াত তাদের কথা বলছে না। ৩৩:১০ আয়াতে মুমিনদের নিজেদের চোখই বিচলিত হয়েছিল, প্রাণ উঠে এসেছিল গলায়। সেই ভয়কে যে দোষ ধরা হয়নি, ওই আয়াতের আলোচনায় তা আছে। ৩৩:১৯ আয়াতে দোষ ভয়ের চারপাশের জিনিসগুলোর: আগে কৃপণতা, পরে ধারালো জিভ, আর ভেতরে ঈমানের অভাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tongues Filed Sharp",
+          "bn": "শান দেওয়া জিভ"
+        },
+        "p": [
+          {
+            "en": "Fa-idha dhahaba l-khawf: then when the fear goes. The same word returns, and the same men, changed. Salaqukum bi-alsinatin hidad: they lash you with sharp tongues. In a search of the Arabic text, this verb occurs nowhere else in the Qur'an. At-Tabari explains it as biting with cutting tongues, and notes that an orator with a piercing tongue is called mislaq. Al-Baghawi says hidad is the plural of hadid, sharp.",
+            "bn": "ফাইযা যাহাবাল খাওফ: তারপর যখন ভয় চলে যায়। ভয় শব্দটা আবার এল, মানুষগুলোও একই, শুধু চেহারা বদলে গেছে। সালাকূকুম বিআলসিনাতিন হিদাদ: তারা ধারালো জিভ দিয়ে তোমাদের আঘাত করে। আরবি পাঠ খুঁজে দেখলে কুরআনে এ ক্রিয়া আর কোথাও মেলে না। তাবারী এর মানে বলেন, ধারালো জিভে কামড় বসানো। তিনি জানান, যে বক্তার জিভ খুব ধারালো তাকে মিসলাক বলা হয়। বাগাভী বলেন, হিদাদ হলো হাদীদের বহুবচন, মানে ধারালো।"
+          },
+          {
+            "en": "What were they saying? At-Tabari reports three answers. Qatadah hears a demand when the spoils are shared: give us, give us, for we were present with you. Others hear plain hurt, and here he places Ibn 'Abbas (RA), who said, they met you, and Ibn Zayd, who said, they spoke to you. Yazid ibn Ruman hears talk that pleases: they say what you love to hear, because they hope for no Hereafter. At-Tabari prefers the spoils, since the next words are grudging over the good, and he adds that such talk was no doubt hurtful too.",
+            "bn": "তারা বলত কী? তাবারী তিনটি উত্তর আনেন। কাতাদা শোনেন গনীমত ভাগের সময়ের দাবি: আমাদের দাও, আমাদের দাও, আমরাও তো তোমাদের সঙ্গে ছিলাম। অন্যরা শোনেন সোজাসুজি কষ্ট দেওয়া। এখানেই তাবারী রাখেন ইবন আব্বাস (রাঃ)-এর কথা, তারা তোমাদের মুখোমুখি হলো, আর ইবন যায়দের কথা, তারা তোমাদের সঙ্গে কথা বলল। ইয়াযীদ ইবন রূমান শোনেন মন ভোলানো কথা: তোমরা যা শুনতে ভালোবাসো তারা তা-ই বলে, কারণ আখিরাতের কোনো আশা তাদের নেই। তাবারীর পছন্দ গনীমতের মতটি, কারণ পরের কথাটাই হলো কল্যাণের ব্যাপারে কৃপণ। তিনি যোগ করেন, এমন কথায় কষ্টও নিশ্চয়ই ছিল।"
+          },
+          {
+            "en": "Al-Baghawi words Ibn 'Abbas (RA) more sharply: they bit you, and went at you with belittling and backbiting. Al-Qurtubi keeps Qatadah's scene, and adds, under the words it is said, that they went to great lengths in disputing with you. Demand, backbiting, quarrel, pleasing talk: the commentators differ over the content, but not over the timing. All of it comes once speaking has become safe.",
+            "bn": "বাগাভীতে ইবন আব্বাস (রাঃ)-এর কথাটা আরও ঝাঁঝালো: তারা তোমাদের কামড়াল, তোমাদের খাটো করল, গীবত করল। কুরতুবী কাতাদার দৃশ্যটাই রাখেন, আর 'বলা হয়' বলে যোগ করেন, তারা তোমাদের সঙ্গে ঝগড়ায় বাড়াবাড়ি করত। দাবি, গীবত, ঝগড়া, মন ভোলানো কথা: কী বলত তা নিয়ে তাফসীরকারদের মত আলাদা, কখন বলত তা নিয়ে নয়। সবই আসে তখন, যখন মুখ খোলায় আর কোনো বিপদ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brave in the Retelling",
+          "bn": "বীরত্ব শুধু গল্পে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir hears a boast. Once there is safety, he says, they speak in fluent, lofty words and claim for themselves high ranks in courage and in coming to the rescue, and they are lying. As-Sa'di hears much the same: hard speech and claims that are not true, and when you listen you would take them for people of courage and daring. On this reading the tongue does more than wound. It rewrites the day. The reflection on 9:86 carries a like portrait from Ibn Kathir.",
+            "bn": "ইবন কাসীর এতে শোনেন বড়াই। তিনি বলেন, নিরাপদ হলেই তারা সাজানো, উঁচু গলার কথা বলে। সাহসে আর বিপদে এগিয়ে আসায় নিজেদের জন্য বড় বড় মর্যাদা দাবি করে, অথচ মিথ্যা বলে। সা'দীও প্রায় তা-ই শোনেন: কড়া কথা আর এমন সব দাবি যা সত্য নয়। শুনলে মনে হবে এরা বুঝি খুব সাহসী, এগিয়ে যাওয়ার লোক। এ ব্যাখ্যায় জিভ শুধু আঘাত করে না, দিনটার ইতিহাসও নতুন করে লেখে। ৯:৮৬ আয়াতের আলোচনায় ইবন কাসীরের এমনই আরেকটি ছবি আছে।"
+          },
+          {
+            "en": "Ibn Kathir sums them up: they joined cowardice, lying and little good. A narration in al-Bukhari (2821) shows the reverse. It is general, no commentary read here attaches it to this verse, and placing it here is this page's own step. Jubayr ibn Mut'im (RA) tells that on the way back from Hunayn people pressed the Prophet ﷺ with requests until his cloak was snatched away. He stopped and said: \"Give me my cloak. If I had as many camels as these thorny trees, I would have distributed them amongst you and you will not find me a miser or a liar or a coward.\"",
+            "bn": "ইবন কাসীর তাদের কথা গুটিয়ে আনেন এভাবে: ভীরুতা, মিথ্যা আর কল্যাণের অভাব তারা একসঙ্গে জড়ো করেছে। বুখারীর একটি বর্ণনায় (২৮২১) দেখা যায় ঠিক উল্টো ছবি। বর্ণনাটি সাধারণ, এখানে দেখা কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি। এখানে আনাটা এই লেখার নিজের সিদ্ধান্ত। জুবাইর ইবন মুতইম (রাঃ) জানান, হুনাইন থেকে ফেরার পথে লোকেরা চাইতে চাইতে নবী ﷺ-কে এমন চেপে ধরল যে তাঁর চাদরটাও টান পড়ে চলে গেল। তিনি থেমে বললেন: 'আমার চাদরটা আমাকে দাও। এই কাঁটাগাছগুলোর সমান সংখ্যায় উট যদি আমার থাকত, আমি সব তোমাদের মধ্যে ভাগ করে দিতাম। তারপর তোমরা আমাকে কৃপণও পেতে না, মিথ্যাবাদীও না, ভীরুও না।' (আমাদের অনুবাদ)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Word Again",
+          "bn": "আবার সেই কৃপণতা"
+        },
+        "p": [
+          {
+            "en": "Ashihhatan 'ala l-khayr: grudging over the good. The word that opened the verse comes back, and a search of the Arabic text finds this form nowhere else in the Qur'an. First they grudge you, then they grudge the good. At-Tabari explains the good as the spoils when the believers have won, and al-Qurtubi gives the spoils from Yahya ibn Sallam. As-Suddi, in al-Qurtubi, says it is wealth, which they will not spend in the path of Allah. Ibn Kathir takes it as a statement about the men themselves: there is no good in them.",
+            "bn": "আশিহহাতান আলাল খাইর: কল্যাণের ব্যাপারে কৃপণ। যে শব্দে আয়াত শুরু হয়েছিল, সেটাই ফিরে এল। আরবি পাঠ খুঁজে দেখলে কুরআনে শব্দটির এ রূপ আর কোথাও পাওয়া যায় না। প্রথমে তারা তোমাদের প্রতি কৃপণ, তারপর কল্যাণের প্রতি। তাবারীর ব্যাখ্যায় কল্যাণ মানে মুমিনরা জিতলে পাওয়া গনীমত। কুরতুবীও গনীমতের কথা আনেন ইয়াহইয়া ইবন সাল্লাম থেকে। কুরতুবীর উদ্ধৃতিতে সুদ্দী বলেন, এটা সম্পদ, যা আল্লাহর পথে খরচ করতে তারা নারাজ। ইবন কাসীর একে নেন মানুষগুলোর নিজেদের সম্পর্কে কথা হিসেবে: তাদের মধ্যে কোনো কল্যাণ নেই।"
+          },
+          {
+            "en": "As-Sa'di reads it most widely. The good is whatever was wanted of them, and he calls this the worst thing in a person: to be tight with what he has been commanded. Then he counts. Tight with his wealth, tight with his body, tight with his standing, tight with his knowledge, his sincere advice and his opinion. Much of that list has nothing to do with money. Someone with an empty purse can still be generous with a word of guidance, an introduction, an honest view or an hour of work.",
+            "bn": "সবচেয়ে বড় পরিসরে পড়েন সা'দী। তাদের কাছে যে ভালোটুকু চাওয়া হয়েছিল, কল্যাণ মানে তা-ই। আর মানুষের মধ্যে সবচেয়ে মন্দ জিনিস তিনি একেই বলেন: যা করার হুকুম হয়েছে, তাতেই কৃপণ হওয়া। এরপর তিনি গুনে দেখান। সম্পদে কৃপণ, শরীর খাটাতে কৃপণ, নিজের প্রভাব কাজে লাগাতে কৃপণ, জ্ঞানে, সৎ পরামর্শে আর মতামতে কৃপণ। তালিকার অনেকটার সঙ্গেই টাকাপয়সার সম্পর্ক নেই। যার পকেট খালি, সে-ও উদার হতে পারে: একটা পথ দেখানো কথায়, কারও সঙ্গে পরিচয় করিয়ে দেওয়ায়, সৎ একটা মতামতে, এক ঘণ্টার খাটুনিতে।"
+          },
+          {
+            "en": "He ends by turning to the believers. Allah guarded them from the grudging of their own souls, he says, and enabled them to give what they were commanded, from their bodies, their wealth, their standing and their knowledge. On these words, generosity is first something received. 59:9 and 64:16 say the same of anyone: whoever is guarded from the shuhh of his own soul, those are the successful. So the verse gives a reader something to ask for.",
+            "bn": "শেষে তিনি ফেরেন মুমিনদের দিকে। তিনি বলেন, আল্লাহ তাঁদের নিজেদের মনের কৃপণতা থেকে বাঁচিয়েছেন। যা দেওয়ার হুকুম ছিল, শরীর, সম্পদ, প্রভাব আর জ্ঞান থেকে তা দেওয়ার তাওফীকও দিয়েছেন। এ কথায় উদারতা আগে পাওয়া জিনিস, পরে দেওয়া। ৫৯:৯ ও ৬৪:১৬ আয়াত সবার জন্যই কথাটা বলে: যাকে নিজের মনের শুহহ থেকে বাঁচানো হয়, তারাই সফল। তাই আয়াতটি পাঠকের হাতে একটা চাওয়ার জিনিস তুলে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Work That Came to Nothing",
+          "bn": "যে আমলের কিছুই রইল না"
+        },
+        "p": [
+          {
+            "en": "Ula'ika lam yu'minu fa-ahbata llahu a'malahum: those have not believed, so Allah made their deeds worthless. At-Tabari says they did not hold Allah and His Messenger ﷺ to be true, and that Allah took away the rewards of their deeds. Al-Qurtubi explains the first words as not believing with their hearts, though outwardly they showed faith, and the voiding as their going unrewarded, since they had not sought Allah's Face by what they did. As-Sa'di too names their lack of faith as the cause. Muqatil, in al-Baghawi, specifies the deed: Allah voided their jihad.",
+            "bn": "উলাইকা লাম ইউ'মিনূ ফাআহবাতাল্লাহু আ'মালাহুম: তারা ঈমান আনেনি, তাই আল্লাহ তাদের আমল নিষ্ফল করে দিয়েছেন। তাবারী বলেন, তারা আল্লাহ ও তাঁর রাসূল ﷺ-কে সত্য বলে মানেনি, আর আল্লাহ তাদের আমলের সওয়াব মুছে দিয়েছেন। কুরতুবীর ব্যাখ্যায় প্রথম কথাটির মানে, বাইরে ঈমান দেখালেও তারা অন্তরে ঈমান আনেনি। আমল নিষ্ফল হওয়ার মানে, তারা এর সওয়াব পায়নি, কারণ কাজগুলো দিয়ে তারা আল্লাহর সন্তুষ্টি চায়নি। সা'দীও কারণ হিসেবে ঈমান না থাকার কথাই বলেন। বাগাভীর উদ্ধৃতিতে মুকাতিল আমলটাও নির্দিষ্ট করে দেন: আল্লাহ তাদের জিহাদ বাতিল করে দিয়েছেন।"
+          },
+          {
+            "en": "The order of the words matters. The verse does not say that fear emptied their deeds. It says they had not believed, and the voiding follows from that. What a believer does with shaking hands is not what is being described. Then, wa kana dhalika 'ala llahi yasira: and that is easy for Allah. Al-Qurtubi allows two meanings: their hypocrisy is a slight thing to Allah, or the voiding of their deeds is. At-Tabari takes the second. Yet the passage leaves a door open. In 33:24 Allah may punish the hypocrites if He wills, or turn to them in mercy.",
+            "bn": "কথার ক্রমটা খেয়াল করার মতো। আয়াত বলেনি যে ভয় তাদের আমল খালি করে দিয়েছে। বলেছে, তারা ঈমান আনেনি, আর আমল নিষ্ফল হওয়া এসেছে তার ফল হয়ে। একজন মুমিন কাঁপা হাতে যা করে, তার কথা এখানে হচ্ছে না। এরপর ওয়া কানা যালিকা আলাল্লাহি ইয়াসীরা: আর আল্লাহর জন্য তা সহজ। কুরতুবী দুটি অর্থের সুযোগ রাখেন: তাদের মুনাফিকী আল্লাহর কাছে তুচ্ছ, অথবা তাদের আমল নিষ্ফল করা তাঁর জন্য সহজ। তাবারী নেন দ্বিতীয়টি। তবু এ বর্ণনায় একটা দরজা খোলা থাকে। ৩৩:২৪ আয়াতে আছে, আল্লাহ চাইলে মুনাফিকদের শাস্তি দেবেন, অথবা তাদের তওবা কবুল করবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Silent Then, Loud Now",
+          "bn": "তখন চুপ, এখন সরব"
+        },
+        "p": [
+          {
+            "en": "This has to be said plainly. The verse describes a group during one siege, whose hearts Allah knew and disclosed. It licenses nothing against any living person or community. Nobody alive today may be called a hypocrite on the strength of it, whether for being frightened, for staying away, for asking for a share or for talking too much afterwards. Nobody may announce that another person's deeds are void, because that knowledge has not been given to us. Nor is the verse a measure for the wars and politics of our own day.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একটি অবরোধের সময়কার একদল লোকের কথা বলছে, যাদের অন্তর আল্লাহ জানতেন আর তিনিই তা প্রকাশ করেছেন। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। এর জোরে আজকের কাউকে মুনাফিক বলা যাবে না। সে ভয় পেয়েছে, দূরে থেকেছে, ভাগ চেয়েছে বা পরে বেশি কথা বলেছে, কোনো কারণেই নয়। অন্যের আমল বাতিল হয়ে গেছে, এমন ঘোষণাও কেউ দিতে পারে না, কারণ সে খবর আমাদের দেওয়া হয়নি। আজকের যুদ্ধ আর রাজনীতি মাপার মাপকাঠিও এ আয়াত নয়।"
+          },
+          {
+            "en": "What follows is this page's own reflection, not a commentator's. Many of us know a small version of this. The meeting was tense and I said nothing; in the corridor afterwards I had a great deal to say. A relative's illness needed hands and I was busy; when it was over I had opinions on how it was handled. Silent during the hard hour, loud after it. The cure may be as simple as changing the order: to offer what I have while it is needed, and afterwards to say little, and to speak well of those who stayed.",
+            "bn": "এরপরের কথাটুকু এই লেখার নিজের ভাবনা, কোনো তাফসীরকারের নয়। ব্যাপারটার ছোট একটা রূপ আমাদের অনেকেরই চেনা। বৈঠকে পরিবেশ গরম ছিল, আমি কিছু বলিনি। পরে বারান্দায় এসে আমার কত কথা! আত্মীয়ের অসুখে হাত লাগানোর লোক দরকার ছিল, আমি তখন ব্যস্ত। সব মিটে গেলে কোনটা কীভাবে করা উচিত ছিল, তা নিয়ে আমার মতের অভাব হলো না। কঠিন সময়ে চুপ, পরে সরব। সারানোর উপায় হয়তো শুধু ক্রমটা উল্টে দেওয়া। যতক্ষণ দরকার আছে, ততক্ষণ যা আছে তা দেওয়া। আর পরে কম বলা, এবং যারা পাশে ছিল তাদের সুনাম করা।"
+          }
+        ]
+      }
+    ]
+  },
   "33:20": {
     "sections": [
       {
