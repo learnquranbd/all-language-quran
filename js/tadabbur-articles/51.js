@@ -1687,6 +1687,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "51:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words and a Small Ma",
+          "bn": "ছয়টি শব্দ, ছোট্ট একটি মা"
+        },
+        "p": [
+          {
+            "en": "Kanu qalilan mina al-layli ma yahja'un: they used to sleep but little of the night. The verse is six Arabic words. 51:15 placed the people of taqwa among gardens and springs, and 51:16 said that before this they were doers of good. What that good looked like begins here. Ibn Kathir's abridged English introduces the verse in just that way, as Allah describing the good acts they performed. The first to be named belongs to the night.",
+            "bn": "কানূ কালীলাম মিনাল লাইলি মা ইয়াহজাঊন: রাতের সামান্য অংশই তারা ঘুমাত। আরবিতে আয়াতটিতে শব্দ ছয়টি। ৫১:১৫ মুত্তাকীদের রেখেছে বাগান আর ঝর্ণার মাঝে, ৫১:১৬ বলেছে এর আগে তারা ছিল সৎকর্মশীল। সেই সৎকর্ম দেখতে কেমন ছিল, তার বিবরণ শুরু হয় এখানে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণও আয়াতটিকে এভাবেই আনে: তারা যেসব নেক কাজ করত, আল্লাহ সেগুলোর বর্ণনা দিচ্ছেন। প্রথম যে কাজটির নাম এল, সেটা রাতের।"
+          },
+          {
+            "en": "The general sense is clear, and it is praise. The detail turns on a very short word, ma. Is it a 'not', so that there was a little of the night in which they did not sleep? Is it a connecting word, so that they slept only a little? Or does the sentence pause before it altogether? Ibn Kathir says the commentators differed and counts two views; at-Tabari sets out four groups. Each answer draws a slightly different night.",
+            "bn": "মোটের উপর অর্থটা পরিষ্কার, আর তা প্রশংসার। সূক্ষ্ম পার্থক্যটা আটকে আছে খুব ছোট একটা শব্দে, মা। এটা কি 'না' অর্থে, অর্থাৎ রাতের সামান্য একটা অংশ তারা ঘুমাত না? নাকি কেবল জোড়া দেওয়ার শব্দ, অর্থাৎ তারা সামান্যই ঘুমাত? নাকি বাক্যটা এর আগেই থেমে যায়? ইবন কাসীর জানান, তাফসীরকারদের মধ্যে এ নিয়ে মতভেদ আছে, আর তিনি দুটি মত গোনেন। তাবারী সাজিয়ে দেন চারটি দল। একেক উত্তরে রাতের ছবিটা একটু একটু করে বদলে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Huju' Names",
+          "bn": "হুজূ মানে কোন ঘুম"
+        },
+        "p": [
+          {
+            "en": "The verb at the end, yahja'un, comes from huju'. At-Tabari says it means sleep, and gives the same gloss from Ibn 'Abbas (RA), Ibrahim and ad-Dahhak. Al-Baghawi narrows it: huju' is sleep by night and not by day. Al-Qurtubi also calls it sleep at night, and sets beside it a sister word, tahja', a light sleep, with a line by the poet Abu Qays ibn al-Aslat, who says he tastes no sleep except a light one.",
+            "bn": "শেষের ক্রিয়া ইয়াহজাঊন এসেছে হুজূ থেকে। তাবারী বলেন এর মানে ঘুম, আর একই অর্থ তিনি আনেন ইবন আব্বাস (রাঃ), ইবরাহীম ও দাহহাকের কাছ থেকে। বাগাভী অর্থটা আরও নির্দিষ্ট করেন: হুজূ হলো রাতের ঘুম, দিনের নয়। কুরতুবীও একে রাতের ঘুমই বলেন। পাশে রাখেন একই পরিবারের আরেকটি শব্দ, তাহজা, মানে হালকা ঘুম। সঙ্গে আনেন কবি আবু কায়স ইবনুল আসলাতের একটি পঙ্‌ক্তি, যেখানে কবি বলেন, হালকা ঘুম ছাড়া কোনো ঘুমের স্বাদই তিনি পান না।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, brings the word down to the road. The Arabs say to a companion on a journey, ihja' bina qalilan, let us sleep a little. It is the short halt of travellers who mean to go on. Ibn Zayd offers it to explain the word, not as a parable. Still, a reader may keep the picture: people who do sleep, because bodies need it, and who have somewhere to be before morning. That last thought is this page's own.",
+            "bn": "তাবারীর বর্ণনায় ইবন যায়দ শব্দটাকে নামিয়ে আনেন পথের ধুলোয়। সফরে আরবরা সঙ্গীকে বলে, ইহজা বিনা কালীলান, চলো একটু ঘুমিয়ে নিই। যে মুসাফিরকে আবার পথ ধরতে হবে, এ তার অল্প সময়ের বিশ্রাম। ইবন যায়দ কথাটা এনেছেন শব্দের অর্থ বোঝাতে, উপমা দিতে নয়। তবু ছবিটা পাঠক মনে রাখতে পারেন। এরা ঘুমায়, কারণ শরীরের ঘুম লাগে, কিন্তু ভোরের আগে এদের পৌঁছানোর একটা জায়গাও আছে। শেষ কথাটুকু এ পাতার নিজের ভাবনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hardly a Night Left Out",
+          "bn": "বাদ যেত না প্রায় কোনো রাত"
+        },
+        "p": [
+          {
+            "en": "The first group in at-Tabari take ma as a denial: a little of the night they did not sleep. Ibn 'Abbas (RA) put it this way: no night would pass over them without their taking something from it, even if only a little. Mutarrif ibn 'Abdullah said: hardly a night came to them in which they did not pray to Allah, either in its first part or in its middle. Mujahid said that seldom did they sleep a night through until morning without praying tahajjud.",
+            "bn": "তাবারীর প্রথম দল মা-কে ধরেন 'না' অর্থে: রাতের সামান্য একটা অংশ তারা ঘুমাত না। ইবন আব্বাস (রাঃ) কথাটা বলেন এভাবে: এমন কোনো রাত তাদের উপর দিয়ে যেত না, যেখান থেকে তারা কিছু না কিছু নিয়ে নিত না, হোক তা সামান্য। মুতাররিফ ইবন আবদুল্লাহ বলেন, এমন রাত তাদের কমই আসত, যে রাতে তারা আল্লাহর জন্য নামাজ পড়ত না, হয় রাতের শুরুতে, নয়তো মাঝখানে। মুজাহিদ বলেন, তাহাজ্জুদ না পড়ে সকাল পর্যন্ত টানা ঘুমিয়েছে, এমন রাত তাদের কমই যেত।"
+          },
+          {
+            "en": "On this reading the little is what they gave, and the weight falls on how regularly they gave it. Abu al-'Aliyah, in at-Tabari, says they used to gain a share of the night. Ma'arif al-Qur'an, which names Ibn 'Abbas (RA), Qatada and Mujahid for this view, draws out who then comes under the verse: all who pray to Allah in any part of the night, at its beginning, its middle or its end.",
+            "bn": "এই পাঠে সামান্য হলো সেটুকু, যা তারা দিত। আর জোরটা পড়ে কতটা নিয়মিত দিত, তার উপর। তাবারীর বর্ণনায় আবুল আলিয়া বলেন, রাত থেকে তারা একটা ভাগ তুলে নিত। মাআরিফুল কুরআন এ মতের পক্ষে ইবন আব্বাস (রাঃ), কাতাদা ও মুজাহিদের নাম নেয়। তারপর খুলে বলে, তাহলে আয়াতের আওতায় কারা আসে: রাতের যেকোনো অংশে যারা আল্লাহর জন্য নামাজ পড়ে তারা সবাই, শুরুতে হোক, মাঝে হোক বা শেষে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Only the Least of It",
+          "bn": "রাতের সবচেয়ে কম অংশ"
+        },
+        "p": [
+          {
+            "en": "The second group read it the other way: they slept a little of the night. Here ma only connects, or joins with the verb to mean 'their sleeping', and the sense comes out the same. Al-Hasan al-Basri is its chief voice. They toiled at standing the night, he says, and slept no more than the least of it; they were eager and stretched the prayer on until the time just before dawn. In al-Qurtubi he adds that their sleep is counted as little beside their waking for prayer.",
+            "bn": "দ্বিতীয় দল পড়েন উল্টো দিক থেকে: রাতের সামান্য অংশই তারা ঘুমাত। মা এখানে কেবল জোড়া দেয়, অথবা ক্রিয়ার সঙ্গে মিলে অর্থ দেয় 'তাদের ঘুমানো'। দুভাবেই কথা দাঁড়ায় একটাই। এ মতের প্রধান কণ্ঠ হাসান বসরী। তিনি বলেন, তারা কষ্ট করে রাতের নামাজে দাঁড়াত, আর ঘুমাত রাতের সবচেয়ে কম অংশটুকু। উদ্যম নিয়ে নামাজ টেনে নিত ভোরের ঠিক আগের সময় পর্যন্ত। কুরতুবীর কাছে তাঁর আরেকটি কথা আছে: নামাজের জন্য তাদের জেগে থাকার পাশে ঘুমটাকে সামান্য ধরা হয়েছে।"
+          },
+          {
+            "en": "Others stand here too. Al-Baghawi opens with this meaning and spells it out: they pray for most of the night. Al-Qurtubi gives the connecting ma to Ibrahim an-Nakha'i. Ma'mar, in at-Tabari, reports that al-Hasan and az-Zuhri used to say: they prayed for much of the night. As-Sa'di fills the hours in. Their sleep at night was little, and for most of it they were devoted to their Lord, between prayer, recitation, remembrance, supplication and humble pleading.",
+            "bn": "এ পক্ষে আরও অনেকে আছেন। বাগাভী শুরুই করেন এই অর্থ দিয়ে, আর খুলে বলেন: তারা রাতের বেশির ভাগ নামাজ পড়ত। জোড়া দেওয়ার মা-র মতটি কুরতুবী আনেন ইবরাহীম নাখাঈর নামে। তাবারীর কাছে মা'মার জানান, হাসান ও যুহরী বলতেন, রাতের অনেকটা জুড়ে তারা নামাজ পড়ত। সময়টা কী দিয়ে ভরা থাকত, সা'দী তা বলে দেন। রাতে তাদের ঘুম ছিল অল্প, আর বেশির ভাগ সময় তারা রবের অনুগত হয়ে কাটাত নামাজ, তিলাওয়াত, জিকির, দোয়া আর কাকুতি-মিনতিতে।"
+          },
+          {
+            "en": "At-Tabari chooses this side and says why. Allah described them so as to praise them, and to describe them with much work, with wakefulness by night and with effort in what brings them near to Him is more fitting than to describe them with little work and much sleep. He adds that it is the meaning most apparent from the wording. Ibn Kathir notes the choice, sets both views out and ranks neither. Those who hold the first view hear praise as well, in a worship that hardly missed a night.",
+            "bn": "তাবারী এ পক্ষই বেছে নেন, কারণও বলেন। আল্লাহ তাদের এই বর্ণনা দিয়েছেন প্রশংসা করতে। তাই অল্প আমল আর বেশি ঘুমের চেয়ে বেশি আমল, রাত জাগা আর আল্লাহর নৈকট্যের জন্য পরিশ্রমের বর্ণনাই এখানে বেশি মানায়। তিনি যোগ করেন, শব্দের বাহ্যিক অর্থেও এটাই সবচেয়ে জোরালো। ইবন কাসীর তাঁর এই পছন্দের কথা জানান, দুটি মতই সাজিয়ে দেন, কোনোটিকে এগিয়ে রাখেন না। প্রথম মতের লোকেরাও এখানে প্রশংসাই শোনেন, এমন ইবাদতের প্রশংসা যা প্রায় কোনো রাতেই বাদ যেত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Pause After Qalilan",
+          "bn": "কালীলানের পরে বিরতি"
+        },
+        "p": [
+          {
+            "en": "A third reading moves the pause. Ad-Dahhak, in several of at-Tabari's reports, stops after qalilan, few, and ties it to the verse before: the doers of good were few among people. Then a new sentence begins, mina al-layli ma yahja'un, at night they do not sleep. He compares 57:19, where he also hears a statement end and another begin. Al-Baghawi names ad-Dahhak and Muqatil for this view: they do not sleep at night at all, but stand for prayer and worship.",
+            "bn": "তৃতীয় পাঠে থামার জায়গাটাই সরে যায়। তাবারীর একাধিক বর্ণনায় দাহহাক থামেন কালীলান, অর্থাৎ অল্প, শব্দের পরে, আর একে জুড়ে দেন আগের আয়াতের সঙ্গে: মানুষের মধ্যে সৎকর্মশীলরা ছিল অল্প। এরপর শুরু হয় নতুন বাক্য, মিনাল লাইলি মা ইয়াহজাঊন, রাতে তারা ঘুমায় না। তিনি তুলনা আনেন ৫৭:১৯ থেকে, সেখানেও তিনি এক কথা শেষ হয়ে আরেক কথার শুরু শোনেন। বাগাভী এ মতে দাহহাক ও মুকাতিলের নাম নেন: তারা রাতে একেবারেই ঘুমায় না, বরং নামাজ ও ইবাদতে দাঁড়িয়ে থাকে।"
+          },
+          {
+            "en": "Al-Qurtubi records an objection. Ya'qub al-Hadrami had reported that some pause after 'they were few' and then read on in the sense that they do sleep at night. Ibn al-Anbari calls this unsound: the verse points to how little they slept, not to how few they were, and there would be no praise in it, since all people sleep at night, unless ma is a denial. On the other readings, al-Qurtubi says, the pause falls at the end, on yahja'un.",
+            "bn": "কুরতুবী এখানে একটি আপত্তি তুলে ধরেন। ইয়াকুব হাদরামী জানিয়েছিলেন, কেউ কেউ 'তারা ছিল অল্প' বলে থামেন, তারপর বাকিটা পড়েন এই অর্থে যে রাতে তারা ঘুমায়। ইবনুল আনবারী একে ভুল বলেন। আয়াত বোঝাচ্ছে তাদের ঘুম কত কম, তাদের সংখ্যা কত কম তা নয়। তা ছাড়া এতে কোনো প্রশংসাও থাকে না, কারণ রাতে তো সব মানুষই ঘুমায়, যদি না মা-কে 'না' অর্থে ধরা হয়। কুরতুবী বলেন, অন্য পাঠগুলোতে থামার জায়গা একেবারে শেষে, ইয়াহজাঊন শব্দে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Anas and the Evening Hours",
+          "bn": "আনাসের চোখে সন্ধ্যার প্রহর"
+        },
+        "p": [
+          {
+            "en": "Anas ibn Malik (RA) places the verse early in the night. Sunan Abu Dawud (1322) records it: 'Anas said (explaining the meaning) of the following Qur'anic verse \"They used to sleep but little of the night\" (51:17): They (the people) used to pray between the Maghrib and 'Isha. The version of Yahya adds: The verse tatajafa junubuhum also means so.' These are a Companion's words explaining the verse, not a saying of the Prophet ﷺ, and Abu Dawud gives no grading with them.",
+            "bn": "আনাস ইবন মালিক (রাঃ) আয়াতটিকে রাখেন রাতের শুরুর দিকে। সুনান আবু দাউদে (১৩২২) তা লিপিবদ্ধ আছে। 'তারা রাতের সামান্য অংশই ঘুমাত' (৫১:১৭), এ আয়াতের অর্থ বোঝাতে গিয়ে আনাস বলেন: 'তারা মাগরিব ও ইশার মাঝখানে নামাজ পড়ত।' ইয়াহইয়ার বর্ণনায় বাড়তি আছে: 'তাতাজাফা জুনূবুহুম আয়াতটিও তেমনই।' এগুলো আয়াতের ব্যাখ্যায় একজন সাহাবীর কথা, নবী ﷺ-এর বাণী নয়। আবু দাউদ এর সঙ্গে কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "The second verse he mentions is 32:16, and the reflection there lays out the same kind of disagreement. Al-Qurtubi gives this reading of 51:17 to Anas and Qatada together. Abu al-'Aliyah says they did not sleep between maghrib and 'isha. Muhammad ibn 'Ali, whom Ibn Kathir calls Abu Ja'far al-Baqir, says they did not sleep until they had prayed al-'atamah, the 'isha prayer. At-Tabari also lists, as a group of its own, a man of Makkah whom Qatada named, who said the verse means that prayer.",
+            "bn": "দ্বিতীয় যে আয়াতের কথা এল, সেটা ৩২:১৬। সেখানকার আলোচনায় একই ধরনের মতভেদ সাজানো আছে। ৫১:১৭ আয়াতের এই ব্যাখ্যা কুরতুবী আনেন আনাস (রাঃ) ও কাতাদা দুজনের নামে। আবুল আলিয়া বলেন, মাগরিব ও ইশার মাঝখানে তারা ঘুমাত না। মুহাম্মাদ ইবন আলী, ইবন কাসীর যাঁকে আবু জাফর বাকির বলেন, তাঁর কথা: আতামা, অর্থাৎ ইশার নামাজ না পড়ে তারা ঘুমাত না। তাবারী আলাদা একটি দল হিসেবে মক্কার এক ব্যক্তির কথাও আনেন, কাতাদা যাঁর নাম বলেছিলেন। তাঁর মতে আয়াতে সেই নামাজই উদ্দেশ্য।"
+          },
+          {
+            "en": "At-Tabari and Ibn Kathir both file these evening reports under ma as a denial: there was a little of the night, its first stretch, in which they did not sleep. What stands out is how near that is to ordinary life. It asks for no alarm and no broken sleep. It is the hour when the day's work has ended and the bed is already calling. Someone who keeps it for prayer is doing, by the explanation of Anas (RA), what this verse describes.",
+            "bn": "সন্ধ্যার এই বর্ণনাগুলো তাবারী ও ইবন কাসীর দুজনেই রাখেন মা-র 'না' অর্থের নিচে: রাতের সামান্য একটা অংশ, তার প্রথম ভাগ, তারা ঘুমাত না। চোখে পড়ে, ব্যাপারটা সাধারণ জীবনের কত কাছাকাছি। এর জন্য অ্যালার্ম লাগে না, ঘুম ভাঙতেও হয় না। দিনের কাজ শেষ, বিছানা ডাকছে, সময়টা ঠিক তখনকার। যিনি এ সময়টুকু নামাজের জন্য রাখেন, আনাস (রাঃ)-এর ব্যাখ্যা অনুযায়ী তিনি সেই কাজটাই করছেন, যার বর্ণনা এ আয়াত দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Nights, and When",
+          "bn": "কাদের রাত, কোন সময়ের"
+        },
+        "p": [
+          {
+            "en": "Some reports tie the verse to a time. Al-Qurtubi quotes 'Ata': this was when they were commanded to stand the night. The passage goes on to say that Abu Dharr (RA) would take a staff and lean on it, until the easing came down, and it cites the words of 73:2. That duty and its lightening are told in the reflections that open at 73:1 and 73:20. At-Tabari, introducing ad-Dahhak's reading, likewise speaks of these doers of good before the obligations were laid on them.",
+            "bn": "কয়েকটি বর্ণনা আয়াতটিকে একটা সময়ের সঙ্গে বাঁধে। কুরতুবী আতার কথা আনেন: এটা তখনকার কথা, যখন তাদের রাতে দাঁড়ানোর আদেশ দেওয়া হয়েছিল। এরপর সেখানে আছে, আবু যার (রাঃ) লাঠি নিয়ে তাতে ভর দিতেন, যতক্ষণ না সহজ করার হুকুম নামল, আর উদ্ধৃত হয়েছে ৭৩:২ আয়াতের কথা। সেই দায়িত্ব আর তা হালকা হওয়ার বিবরণ আছে ৭৩:১ ও ৭৩:২০ আয়াতের আলোচনায়। দাহহাকের মতটি আনার সময় তাবারীও বলেন সেই সৎকর্মশীলদের কথা, যাদের উপর তখনো ফরজগুলো আসেনি।"
+          },
+          {
+            "en": "Al-Qurtubi has a further report, from Mujahid: it came down about the Ansar, who would pray maghrib and 'isha in the mosque of the Prophet ﷺ and then go off to Quba'. He gives no chain for it, and the other commentaries read here do not carry it on this verse, so it is set down as a report and nothing is built on it. A similar account from Ibn Wahb is in the reflection on 51:18.",
+            "bn": "কুরতুবীর কাছে মুজাহিদের আরেকটি বর্ণনা আছে: আয়াতটি নাজিল হয়েছে আনসারদের নিয়ে, যারা মাগরিব ও ইশা পড়ত নবী ﷺ-এর মসজিদে, তারপর রওনা হতো কুবার দিকে। তিনি এর কোনো সনদ দেননি। এখানে পড়া অন্য তাফসীরগুলোতেও এ আয়াতের আলোচনায় বর্ণনাটি নেই। তাই একে বর্ণনা হিসেবেই রাখা হলো, এর উপর কিছু দাঁড় করানো হলো না। ইবন ওয়াহবের কাছ থেকে কাছাকাছি একটি বিবরণ আছে ৫১:১৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Who Felt They Fell Short",
+          "bn": "নিজেকে খাটো ভাবা দুজন"
+        },
+        "p": [
+          {
+            "en": "Not everyone who loved this verse found himself in it. Qatada reports that al-Ahnaf ibn Qays explained it, they slept only a little, and when he recited it said: I am not of the people of this verse. His longer weighing of his own deeds is in the reflection on 51:18. A man of Banu Tamim told Zayd ibn Aslam much the same: this is a quality I do not find in us; by Allah, little of the night do we stand.",
+            "bn": "আয়াতটি যাঁরা ভালোবাসতেন, তাঁদের সবাই নিজেকে এর ভেতরে খুঁজে পাননি। কাতাদা জানান, আহনাফ ইবন কায়স এর অর্থ বলতেন, তারা সামান্যই ঘুমাত। আর আয়াতটি পড়ে বলতেন, আমি এ আয়াতের লোকদের কেউ নই। নিজের আমল নিয়ে তাঁর আরও লম্বা হিসাব আছে ৫১:১৮ আয়াতের আলোচনায়। বনু তামীমের এক ব্যক্তি যায়েদ ইবন আসলামকে প্রায় একই কথা বলেছিলেন: এ গুণ তো আমাদের মধ্যে দেখি না; আল্লাহর কসম, রাতের সামান্যই আমরা দাঁড়াই।"
+          },
+          {
+            "en": "Zayd's answer, as his son relates it in Ibn Kathir, was gentle: good news for whoever sleeps when he is drowsy and fears Allah when he is awake. It is his own saying, not a hadith. Ma'arif al-Qur'an explains that acceptance with Allah is not necessarily tied to long waking hours at night; someone driven to sleep, who keeps from sin while awake, is also worthy of congratulation.",
+            "bn": "যায়েদের জবাব ছিল কোমল। ইবন কাসীরের কাছে তাঁর ছেলের বর্ণনায় তা এ রকম: সুসংবাদ তার জন্য, যে তন্দ্রা এলে ঘুমায় আর জেগে থাকলে আল্লাহকে ভয় করে। কথাটা তাঁর নিজের, হাদীস নয়। মাআরিফুল কুরআন বুঝিয়ে বলে, আল্লাহর কাছে কবুল হওয়া কেবল দীর্ঘ রাত জাগার সঙ্গে বাঁধা নয়। ঘুম যাকে কাবু করে, অথচ জেগে থাকা অবস্থায় যে গুনাহ থেকে দূরে থাকে, সেও অভিনন্দনের যোগ্য।"
+          },
+          {
+            "en": "A narration in Sahih al-Bukhari (212), general and not said about this verse, speaks to the same tiredness. 'Aishah (RA) reports that Allah's Messenger ﷺ said, \"If anyone of you feels drowsy while praying he should go to bed (sleep) till his slumber is over because in praying while drowsy one does not know whether one is asking for forgiveness or for a bad thing for oneself.\" Al-Bukhari placed it in his Sahih. Sleep has its place even for someone already standing in prayer.",
+            "bn": "সহীহ বুখারীর একটি হাদীস (২১২) এই ক্লান্তি নিয়েই কথা বলে। হাদীসটি সাধারণ, এ আয়াত প্রসঙ্গে বলা নয়। আয়েশা (রাঃ) জানান, আল্লাহর রাসূল ﷺ বলেছেন: 'নামাজ পড়তে পড়তে তোমাদের কারও তন্দ্রা এলে সে যেন ঘুমিয়ে নেয়, যতক্ষণ না ঘুম কেটে যায়। কারণ তন্দ্রার মধ্যে নামাজ পড়লে সে জানে না, ক্ষমা চাইছে নাকি নিজের জন্য খারাপ কিছু চেয়ে বসছে।' বুখারী হাদীসটি তাঁর সহীহ গ্রন্থে এনেছেন। যিনি নামাজে দাঁড়িয়ে গেছেন, তাঁর জন্যও ঘুমের জায়গা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Share You Can Keep",
+          "bn": "যেটুকু ধরে রাখা যায়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets beside the verse the first words 'Abdullah ibn Salam (RA) heard from the Prophet ﷺ in Madinah, which include praying at night while people sleep. At-Tirmidhi records that narration (2485) and grades it sahih; its wording is in the reflection on 10:17. Ibn Kathir also relays a report from Ahmad on rooms in Paradise, without a grading, and nothing here rests on it. In the first, night prayer stands in company, next to greeting people with peace and feeding them.",
+            "bn": "ইবন কাসীর আয়াতটির পাশে রাখেন মদীনায় নবী ﷺ-এর মুখে আবদুল্লাহ ইবন সালাম (রাঃ)-এর শোনা প্রথম কথাগুলো। তার মধ্যে আছে, মানুষ যখন ঘুমিয়ে থাকে তখন রাতে নামাজ পড়া। তিরমিযী বর্ণনাটি এনেছেন (২৪৮৫) এবং সহীহ বলেছেন। এর ভাষ্য আছে ১০:১৭ আয়াতের আলোচনায়। জান্নাতের কক্ষ নিয়ে আহমাদের একটি বর্ণনাও ইবন কাসীর আনেন, মান উল্লেখ না করে। এখানে তার উপর কিছু দাঁড় করানো হয়নি। প্রথম বর্ণনাটিতে রাতের নামাজ একা নয়, পাশেই আছে সালামের প্রসার আর মানুষকে খাওয়ানো।"
+          },
+          {
+            "en": "The verse praises; it does not scold. None of the commentaries read here draws from it a number of hours for today's reader, or a reproach for anyone who sleeps. Someone ill, someone on a night shift, someone rocking a feverish child has no charge to answer here, and nobody should use these six words to count another person's sleep. 73:20 itself makes room for the sick and for those who travel to earn.",
+            "bn": "আয়াতটি প্রশংসা করে, ধমক দেয় না। এখানে পড়া কোনো তাফসীরই এ থেকে আজকের পাঠকের জন্য ঘণ্টার হিসাব বের করেনি, ঘুমানোর জন্য কাউকে দোষও দেয়নি। যিনি অসুস্থ, যাঁর রাতের ডিউটি, যিনি জ্বরে কাতর শিশুকে কোলে নিয়ে দোলাচ্ছেন, তাঁর বিরুদ্ধে এখানে কোনো অভিযোগ নেই। এই ছয়টি শব্দ হাতে নিয়ে অন্যের ঘুম মাপতে বসাও কারও কাজ নয়। ৭৩:২০ আয়াত নিজেই জায়গা রেখেছে অসুস্থদের জন্য, আর রুজির খোঁজে যারা সফরে থাকে তাদের জন্য।"
+          },
+          {
+            "en": "For the reader whose evening is free, the readings offer a ladder, and this last thought is a reflection, not a ruling. The lowest rung is some part of the night, however small, that seldom goes missing: a prayer before sleep, or a page recited. The highest is the night of al-Hasan's description. As-Sa'di's list shows how many things can fill either. Start where you can stay, and let 51:18 tell you how such a night should end.",
+            "bn": "যাঁর সন্ধ্যাটা অবসর, এই ব্যাখ্যাগুলো তাঁর সামনে একটা মই রেখে দেয়। শেষ এই কথাটা ভাবনা, কোনো বিধান নয়। সবচেয়ে নিচের ধাপ হলো রাতের কিছু একটা অংশ, যত ছোটই হোক, যা সহজে বাদ যায় না: ঘুমের আগে একটু নামাজ, অথবা এক পাতা তিলাওয়াত। সবচেয়ে উঁচু ধাপ হাসানের বর্ণনার সেই রাত। সা'দীর তালিকা দেখায়, দুটোই কত কিছু দিয়ে ভরে তোলা যায়। যেখানে টিকে থাকতে পারবেন, সেখান থেকে শুরু করুন। এমন রাতের শেষটা কেমন হওয়া চাই, তা বলে দেবে ৫১:১৮।"
+          }
+        ]
+      }
+    ]
+  },
   "51:18": {
     "sections": [
       {

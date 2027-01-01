@@ -72623,6 +72623,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When grief closes in, look for the mercy your Lord has already placed near you; and when someone else is grieving, bring gentle words before advice.",
     "lessonBn": "দুঃখ যখন চেপে ধরে, খুঁজে দেখুন আপনার রব কাছেই কোন রহমত রেখে দিয়েছেন। আর অন্য কেউ দুঃখে থাকলে উপদেশের আগে নরম কথা নিয়ে যান।"
+  },
+  "51:17": {
+    "reflectionEn": "Gardens have just been promised to people who did good, and the first good named is one that almost nobody saw. In the dark, while others slept, they kept something of the night for their Lord. Some who explained the verse heard a whole way of life in it: short sleep and long prayer. Others heard something smaller and very steady: hardly a night went by without a share of it given to Allah. Both begin in the same place, with a night that is not all mine. This is no reproach to the sick, the night worker or the parent up with a baby. It is a gentle question about the hours that are free. What do I do with them, and does any of it reach Him?",
+    "reflectionBn": "একটু আগেই সৎকর্মশীলদের জন্য এসেছে বাগানের সুসংবাদ। তাদের যে নেক কাজের কথা সবার আগে বলা হলো, তা প্রায় কারও চোখেই পড়েনি। অন্ধকারে, অন্যরা যখন ঘুমিয়ে, রাতের কিছুটা তারা রেখে দিত রবের জন্য। আয়াতটির ব্যাখ্যায় কেউ কেউ শুনেছেন গোটা এক জীবনধারার কথা: অল্প ঘুম, দীর্ঘ নামাজ। অন্যরা শুনেছেন আরও ছোট, কিন্তু খুব নিয়মিত কিছু: এমন রাত প্রায় যেতই না, যার একটা ভাগ আল্লাহ পেতেন না। দুটোরই শুরু এক জায়গায়, রাতের পুরোটা আমার একার নয়। যিনি অসুস্থ, যিনি রাতে কাজ করেন, যিনি কোলের শিশু নিয়ে জেগে থাকেন, তাঁদের জন্য এতে কোনো তিরস্কার নেই। প্রশ্নটা কোমল, আর তা অবসর সময়টুকু নিয়ে। সেই সময় আমি কী করি, আর তার কতটুকু তাঁর কাছে পৌঁছায়?",
+    "pointsEn": [
+      "Which part of my night is truly free, and who or what usually gets it?",
+      "What is the smallest act of night worship I could keep on ordinary nights, and not only on special ones?",
+      "When I read about people who worshipped far more than I do, do I give up, or do I take one step?",
+      "Is there something I stay awake for easily that shows me I could also stay awake a little for Allah?",
+      "When I am truly worn out, can I go to sleep with a quiet heart and wake up mindful of Him?"
+    ],
+    "pointsBn": [
+      "আমার রাতের কোন অংশটা সত্যিই অবসর, আর সেটা সাধারণত কে বা কী নিয়ে নেয়?",
+      "শুধু বিশেষ রাতে নয়, সাধারণ রাতেও ধরে রাখতে পারব, এমন সবচেয়ে ছোট ইবাদত আমার জন্য কোনটা?",
+      "যাঁরা আমার চেয়ে অনেক বেশি ইবাদত করতেন, তাঁদের কথা পড়ে আমি কি হাল ছেড়ে দিই, নাকি এক পা এগোই?",
+      "এমন কিছু কি আছে, যার জন্য আমি সহজেই জেগে থাকি, আর যা আমাকে বলে দেয় যে আল্লাহর জন্যও একটু জাগা সম্ভব?",
+      "সত্যিই যখন শরীর আর চলে না, তখন কি শান্ত মনে ঘুমাতে পারি, আর জেগে উঠে তাঁকে মনে রাখতে পারি?"
+    ],
+    "lessonEn": "Give Allah a share of your night that you can keep, however small, and when tiredness overtakes you, sleep with a quiet heart and wake mindful of Him.",
+    "lessonBn": "রাতের একটা ভাগ আল্লাহকে দিন, যত ছোটই হোক, যা আপনি ধরে রাখতে পারবেন। আর ক্লান্তি চেপে ধরলে শান্ত মনে ঘুমান, জেগে উঠে তাঁকে মনে রাখুন।"
   }
 };
 
