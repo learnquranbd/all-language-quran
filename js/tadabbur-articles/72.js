@@ -2511,6 +2511,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "72:27": {
+    "sections": [
+      {
+        "h": {
+          "en": "Who Is Let In",
+          "bn": "কার জন্য দরজা খোলে"
+        },
+        "p": [
+          {
+            "en": "Illa mani rtada min rasulin: except a messenger whom He approves. The thirteen words of this verse finish a sentence that 72:26 began: He is the Knower of the unseen, and He lays His unseen open to no one, except. The reflection on 72:26 stays with the closed door, and with what al-Qurtubi says about those who read the stars. Here we follow what comes after the word except: who is let in, how much he is shown, and why watchers are then set around him.",
+            "bn": "ইল্লা মানির তাদা মির রাসূল: তবে সেই রাসূল ছাড়া, যাকে তিনি পছন্দ করেন। ৭২:২৬ আয়াতে যে বাক্যের শুরু, এ আয়াতের তেরোটি শব্দ তা শেষ করে। তিনি অদৃশ্যের জ্ঞানী, নিজের অদৃশ্য তিনি কারও কাছে প্রকাশ করেন না, তবে। ৭২:২৬-এর আলোচনা থেমেছে বন্ধ দরজার কাছে, আর যারা তারা দেখে ভাগ্য বলে তাদের নিয়ে কুরতুবী যা বলেন তার কাছে। এখানে আমরা দেখব ‘তবে’ শব্দটার পরের অংশ: কে ভেতরে ডাক পান, কতটুকু তাঁকে দেখানো হয়, আর তারপর তাঁর চারপাশে পাহারা বসে কেন।"
+          },
+          {
+            "en": "Irtada is the verb of approval, and the commentators explain it as a choosing. Al-Baghawi writes: one whom He selects for His messengership. Al-Qurtubi, giving the meaning he prefers, writes: one whom He selected for prophethood. Al-Muyassar joins two verbs: one whom Allah chose for His message and approved. In each gloss the choosing is Allah's, and it is for a task. None of them speaks of a person who reaches this place by training, by devotion or by skill at reading signs.",
+            "bn": "ইরতাদা মানে পছন্দ করা, আর তাফসীরকারেরা একে বুঝিয়েছেন বাছাই করা অর্থে। বাগাভী লেখেন, যাকে তিনি নিজের রিসালাতের জন্য বেছে নেন। কুরতুবী যে অর্থটিকে অগ্রাধিকার দেন তা হলো, যাকে তিনি নবুওয়াতের জন্য বেছে নিয়েছেন। মুয়াসসার দুটি ক্রিয়া একসঙ্গে আনে: যাকে আল্লাহ তাঁর রিসালাতের জন্য নির্বাচন করেছেন ও পছন্দ করেছেন। প্রতিটি ব্যাখ্যায় বাছাইটা আল্লাহর, আর তা একটা দায়িত্বের জন্য। চর্চা করে, সাধনা করে বা আলামত পড়ার দক্ষতা দিয়ে কেউ এ জায়গায় পৌঁছায়, এমন কথা তাঁদের কেউ বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Measure Stays With Him",
+          "bn": "কতটুকু, তা তিনিই ঠিক করেন"
+        },
+        "p": [
+          {
+            "en": "How much is the messenger shown? Qatada, in at-Tabari, answers in a line: He shows him of the unseen whatever He wills, once He has approved him. Al-Baghawi and al-Qurtubi keep the same limit, what He wills. Al-Muyassar says He acquaints them with some of the unseen. As-Sa'di names what sets the amount: Allah tells him what His wisdom required that he be told. Not one of these sentences lets the messenger draw on the unseen for himself. He receives, and the measure stays with the Giver.",
+            "bn": "রাসূলকে কতটুকু দেখানো হয়? তাবারীতে কাতাদার জবাব এক লাইনের: আল্লাহ যখন তাঁকে পছন্দ করেন, তখন অদৃশ্যের যতটুকু চান তাঁকে দেখান। বাগাভী ও কুরতুবীও একই সীমা টানেন: যতটুকু তিনি চান। মুয়াসসার বলে, তিনি তাঁদের অদৃশ্যের কিছু অংশ জানান। পরিমাণটা কীসে ঠিক হয়, সা'দী তা বলে দেন: আল্লাহর হিকমত যতটুকু জানানো দাবি করেছে, ততটুকুই তিনি তাঁকে জানান। রাসূল নিজে থেকে অদৃশ্যের ভাণ্ডার খুলে নেন, এমন কথা এর কোনোটিতেই নেই। তিনি পান, আর কতটুকু পাবেন তা ঠিক করেন দাতা।"
+          },
+          {
+            "en": "Ibn Zayd, also in at-Tabari, gives the most concrete answer. Allah sends down to the prophets whatever He wills of His unseen, he says, and to the Messenger of Allah ﷺ He sent down the unseen, the Qur'an; and in it we were told of the unseen, of what will be on the Day of Resurrection. On this account the unseen that was disclosed is no private secret passed among a few. It is recited in prayer and out of it, and anyone who opens the Book has it in front of them.",
+            "bn": "সবচেয়ে স্পষ্ট জবাবটা ইবন যায়দের, সেটিও তাবারীতে। তিনি বলেন, আল্লাহ নবীদের কাছে তাঁর অদৃশ্যের যা চান নাযিল করেন। আর রাসূলুল্লাহ ﷺ-এর কাছে তিনি যে অদৃশ্য নাযিল করেছেন, তা হলো কুরআন। তাতে আমাদের অদৃশ্যের কথা বলা হয়েছে, কিয়ামতের দিন কী ঘটবে সে কথা। এ ব্যাখ্যায় প্রকাশ করা অদৃশ্য অল্প কজনের মধ্যে চালাচালি হওয়া কোনো গোপন কথা নয়। নামাযে ও নামাযের বাইরে তা তিলাওয়াত হয়। যে-ই কিতাবটা খোলে, তার চোখের সামনেই তা থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Informed, Yet Not All-Knowing",
+          "bn": "জানানো হয়েছে, তবু সর্বজ্ঞ নন"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an looks at the grammar of except. It calls this istithna' munqati', a disconnected exception, where what is excepted differs in kind from what was denied. The sentence before denies total knowledge of the unseen to anyone but Allah, and the exception does not then give that total knowledge to a messenger. It affirms something else: acquaintance with particular reports, sent by revelation and needed for his office. The Qur'an's own name for them, Ma'arif notes, is anba' al-ghayb, reports of the unseen, as in 11:49.",
+            "bn": "মাআরিফুল কুরআন ‘তবে’ শব্দটার ব্যাকরণ দেখে। তার মতে এটি ইসতিসনা মুনকাতি, অর্থাৎ বিচ্ছিন্ন ব্যতিক্রম। এতে যা আলাদা করা হয়, তা আগে অস্বীকার করা জিনিসের জাতেরই নয়। আগের বাক্য বলেছে, অদৃশ্যের পূর্ণ জ্ঞান আল্লাহ ছাড়া কারও নেই। ব্যতিক্রমটা এসে সেই পূর্ণ জ্ঞান রাসূলের হাতে তুলে দেয় না। এটি অন্য কিছু সাব্যস্ত করে: নির্দিষ্ট কিছু খবর জানা, যা ওহীর মাধ্যমে আসে আর তাঁর দায়িত্বের জন্য দরকার হয়। মাআরিফ মনে করিয়ে দেয়, কুরআন নিজেই এর নাম দিয়েছে আনবাউল গাইব, অদৃশ্যের খবর, যেমন ১১:৪৯ আয়াতে।"
+          },
+          {
+            "en": "It offers a comparison from ordinary life. If a man tells a friend a secret that nobody else has, the friend is not thereby all-knowing. In the same way Allah gave His prophets thousands of pieces of news from the unseen, and they are still not described as knowing everything. Ma'arif guards the other edge as well: to say the Prophet ﷺ was told nothing of the unseen would bring down the whole structure of prophethood. A messenger is neither a knower of all things nor a man left uninformed. He is someone who has been told.",
+            "bn": "মাআরিফ সাধারণ জীবন থেকে একটা তুলনা দেয়। কেউ যদি বন্ধুকে এমন গোপন কথা বলে যা আর কেউ জানে না, তাতে বন্ধুটি সর্বজ্ঞ হয়ে যায় না। আল্লাহও তাঁর নবীদের অদৃশ্যের হাজারো খবর দিয়েছেন, তবু তাঁরা সবকিছু জানেন, এমন বলা হয় না। মাআরিফ অন্য দিকটাও আগলে রাখে। নবী ﷺ-কে অদৃশ্যের কিছুই জানানো হয়নি, এ কথা বললে নবুওয়াতের গোটা ইমারতই ধসে পড়ে। রাসূল তাই সবজান্তা নন, আবার খবরহীনও নন। তিনি সেই মানুষ, যাঁকে জানানো হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rasad on Every Side",
+          "bn": "চারপাশ ঘিরে রাসাদ"
+        },
+        "p": [
+          {
+            "en": "Fa-innahu yasluku min bayni yadayhi wa-min khalfihi rasada: and He sends watchers before him and behind him. At-Tabari explains: He sends, in front of him and behind him, guards and keepers who protect him. For rasad al-Qurtubi quotes the dictionary as-Sihah: people who keep watch, like a guard, one word for the single and the many, for male and female. The same word closed 72:9, where a flame lay in wait for any jinn who tried to listen. There it was a threat to the thief. Here it is shelter for the messenger.",
+            "bn": "ফাইন্নাহূ ইয়াসলুকু মিম বাইনি ইয়াদাইহি ওয়া মিন খালফিহী রাসাদা: তিনি তাঁর সামনে ও পেছনে পাহারাদার পাঠান। তাবারীর ব্যাখ্যা: তিনি তাঁর সামনে ও পেছনে প্রহরী ও হেফাজতকারী পাঠান, যারা তাঁকে রক্ষা করে। রাসাদ শব্দের জন্য কুরতুবী আস-সিহাহ অভিধান উদ্ধৃত করেন: যারা নজর রাখে, প্রহরীদলের মতো। একজন হোক বা অনেক, পুরুষ হোক বা নারী, শব্দটা একই থাকে। ৭২:৯ আয়াতও শেষ হয়েছিল এ শব্দেই। সেখানে কোনো জিন শুনতে গেলে তার জন্য ওঁত পেতে ছিল অগ্নিশিখা। চোরের জন্য সেখানে যা হুমকি, রাসূলের জন্য এখানে তা আশ্রয়।"
+          },
+          {
+            "en": "Only two directions are named. Al-Baghawi says that some of the directions are mentioned to point to all of them, so the messenger is covered on every side. Who are the watchers? Qatada, in at-Tabari, answers simply: the angels. Al-Qurtubi has from Qatada and Sa'id ibn al-Musayyab that they are four; the report of four who come with Jibril (AS) is told in the reflection on 72:28. Ibn Kathir calls them additional mu'aqqibat, angels who guard him by Allah's command and accompany him with the revelation he carries. Mu'aqqibat is also the word of 13:11.",
+            "bn": "আয়াতে নাম এসেছে মাত্র দুটি দিকের। বাগাভী বলেন, কয়েকটি দিক উল্লেখ করে সব দিকই বোঝানো হয়েছে। মানে রাসূল চারপাশ থেকেই সুরক্ষিত। এই পাহারাদার কারা? তাবারীতে কাতাদার জবাব সোজা: ফেরেশতারা। কুরতুবী কাতাদা ও সাঈদ ইবনুল মুসাইয়াব থেকে আনেন যে তাঁরা চারজন। জিবরাঈল (আঃ)-এর সঙ্গে আসা চারজনের বর্ণনাটি আছে ৭২:২৮-এর আলোচনায়। ইবন কাসীর তাঁদের বলেন বাড়তি মুআক্কিবাত: এমন ফেরেশতা, যাঁরা আল্লাহর হুকুমে তাঁকে হেফাজত করেন আর তাঁর কাছে থাকা ওহী নিয়ে তাঁর সঙ্গে চলেন। ১৩:১১ আয়াতেও এই মুআক্কিবাত শব্দটিই এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Front, Whose Back",
+          "bn": "কার সামনে, কার পেছনে"
+        },
+        "p": [
+          {
+            "en": "Before him and behind him: who stands in the middle? Most of the early reports answer, the one who receives. Ibn 'Abbas (RA), in at-Tabari, says these are angels who guard the Prophet ﷺ from Shaytan until what he was sent with is made plain to the people. Ibrahim, an early authority and not the prophet of that name, is quoted once with a plural, they guard them, and twice with a singular, him. Ad-Dahhak speaks of our Prophet ﷺ in at-Tabari, and in al-Qurtubi of every prophet Allah sent.",
+            "bn": "তাঁর সামনে ও পেছনে: মাঝখানে তাহলে কে? প্রথম যুগের বেশির ভাগ বর্ণনার জবাব, যিনি ওহী গ্রহণ করেন তিনি। তাবারীতে ইবন আব্বাস (রাঃ) বলেন, এঁরা ফেরেশতা। নবী ﷺ যা নিয়ে প্রেরিত হয়েছেন তা মানুষের কাছে স্পষ্ট হওয়া পর্যন্ত তাঁরা তাঁকে শয়তান থেকে হেফাজত করেন। ইবরাহীম নামে প্রথম যুগের এক আলেম (একই নামের নবী নন) এক বর্ণনায় বহুবচনে বলেন, তাঁরা তাঁদের হেফাজত করেন। আর দুই বর্ণনায় বলেন একবচনে, তাঁকে। দাহহাকের কথা তাবারীতে আমাদের নবী ﷺ-কে নিয়ে, আর কুরতুবীতে আল্লাহর পাঠানো প্রত্যেক নবীকে নিয়ে।"
+          },
+          {
+            "en": "Al-Farra', in al-Qurtubi, puts Jibril (AS) in the middle: when he came down with the message, angels came down with him to guard him. That sits near the view of Sa'id ibn Jubayr that the approved messenger is himself Jibril. Al-Qurtubi finds this remote and prefers the person chosen for prophethood; Ibn Kathir says the word takes in both the angel messenger and the human messenger. As-Suddi looks past the carrier to the load: they are keepers who guard the revelation. The views stand side by side here, with no verdict added.",
+            "bn": "কুরতুবীতে ফাররার মত হলো, মাঝখানে আছেন জিবরাঈল (আঃ)। তিনি যখন বাণী নিয়ে নামতেন, তাঁকে পাহারা দিতে সঙ্গে ফেরেশতারাও নামতেন। সাঈদ ইবন জুবাইরের মত এর কাছাকাছি: পছন্দের রাসূল বলতে জিবরাঈলকেই বোঝানো হয়েছে। কুরতুবীর কাছে এ মত দূরবর্তী। তিনি অগ্রাধিকার দেন নবুওয়াতের জন্য বাছাই করা মানুষটিকে। ইবন কাসীর বলেন, শব্দটি ফেরেশতা রাসূল ও মানুষ রাসূল দুজনকেই শামিল করে। সুদ্দীর নজর বাহকের দিকে নয়, বাণীর দিকে: এঁরা এমন হেফাজতকারী, যাঁরা ওহীকে পাহারা দেন। মতগুলো এখানে পাশাপাশি রাখা হলো, কোনো রায় যোগ করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Falsehood in an Angel's Likeness",
+          "bn": "ফেরেশতার বেশে মিথ্যা"
+        },
+        "p": [
+          {
+            "en": "What were the watchers guarding against? One answer is disguise. Ad-Dahhak, in at-Tabari, says that when the angel was sent to the Prophet ﷺ with revelation, other angels were sent with him, before and behind, lest Shaytan take on the angel's form. In al-Qurtubi his account is fuller. If a devil came in that form they said: this is a devil, so beware of him. If the angel came they said: this is the messenger of your Lord. Al-Baghawi relates much the same from Muqatil and others, and adds that the watchers drove the devils away.",
+            "bn": "পাহারাটা কীসের বিরুদ্ধে? একটা জবাব হলো ছদ্মবেশ। তাবারীতে দাহহাক বলেন, নবী ﷺ-এর কাছে যখন ওহী দিয়ে ফেরেশতা পাঠানো হতো, তাঁর সঙ্গে সামনে-পেছনে আরও ফেরেশতা পাঠানো হতো, যাতে শয়তান সেই ফেরেশতার রূপ ধরতে না পারে। কুরতুবীতে তাঁর কথাটা আরও বিস্তারিত। কোনো শয়তান সেই রূপে এলে তাঁরা বলতেন, এ শয়তান, এর থেকে সাবধান। আর ফেরেশতা এলে বলতেন, ইনি আপনার রবের দূত। বাগাভী মুকাতিল ও অন্যদের থেকে প্রায় একই কথা আনেন, আর যোগ করেন যে পাহারাদাররা শয়তানদের তাড়িয়ে দিতেন।"
+          },
+          {
+            "en": "These are explanations from early commentators. None of the commentaries read here raises them to the Prophet ﷺ, and none attaches a hadith of his to this verse. As-Suddi describes a similar sorting: of what came from Allah the keepers said, it is from Allah, and of what Shaytan cast they said, it is from Shaytan. The danger in all three accounts is imitation, a falsehood that borrows the look of truth. And in all three it is named for what it is. The messenger is not left to guess whose voice has reached him.",
+            "bn": "এগুলো প্রথম যুগের মুফাসসিরদের ব্যাখ্যা। এখানে দেখা কোনো তাফসীরই কথাগুলোকে নবী ﷺ পর্যন্ত পৌঁছায়নি, আর এ আয়াতের সঙ্গে তাঁর কোনো হাদীসও যুক্ত করেনি। সুদ্দীর বর্ণনাতেও এমন বাছাইয়ের কথা আছে। আল্লাহর কাছ থেকে যা আসত, হেফাজতকারীরা বলতেন, এটা আল্লাহর পক্ষ থেকে। আর শয়তান যা ছুড়ে দিত, তাঁরা বলতেন, এটা শয়তানের পক্ষ থেকে। তিনটি বর্ণনাতেই বিপদটা হলো নকল: এমন মিথ্যা, যা সত্যের চেহারা ধার করে আসে। আর তিনটিতেই তার আসল পরিচয় বলে দেওয়া হয়। কার কথা তাঁর কাছে পৌঁছাল, রাসূলকে তা আন্দাজ করতে হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Leaked, Nothing Slipped In",
+          "bn": "কিছু ফাঁস হয়নি, কিছু মেশেনি"
+        },
+        "p": [
+          {
+            "en": "The other answer is theft. Ibrahim, in at-Tabari, says the angels guard him from the jinn. Al-Baghawi spells it out: from devils stealing a hearing, and from jinn listening to the revelation and passing it to the soothsayers. Al-Qurtubi and al-Muyassar say the same, and al-Farra' adds what would follow: the soothsayers would get ahead of the Messenger. One can picture the harm. The words would reach the market first as a fortune-teller's whisper, and the truth would arrive looking like an echo. The jinn's own account of the guarded sky is in 72:8 and 72:9.",
+            "bn": "অন্য জবাবটা হলো চুরি। তাবারীতে ইবরাহীম বলেন, ফেরেশতারা তাঁকে জিনদের থেকে হেফাজত করেন। বাগাভী কথাটা খুলে বলেন: শয়তানরা যাতে চুরি করে শুনতে না পারে, আর জিনরা যাতে ওহী শুনে গণকদের কাছে পৌঁছে দিতে না পারে। কুরতুবী ও মুয়াসসারও একই কথা বলেন। তাহলে কী ঘটত, তা যোগ করেন ফাররা: গণকরা রাসূলের আগেই কথাটা বলে ফেলত। ক্ষতিটা কল্পনা করা যায়। কথাগুলো আগে বাজারে পৌঁছাত গণকের ফিসফিসানি হয়ে, আর সত্য যখন আসত, তখন তাকে মনে হতো প্রতিধ্বনি। পাহারা-ঘেরা আকাশ নিয়ে জিনদের নিজেদের কথা আছে ৭২:৮ ও ৭২:৯ আয়াতে।"
+          },
+          {
+            "en": "As-Sa'di looks at what was carried. Messengers are not like others, he says: Allah supported them as He supported no one else in creation, and He preserved what He revealed to them until they delivered it as it truly was, with no devils confusing them and with nothing added or taken away. So the guarding works in both directions. Nothing leaks out early, and nothing foreign slips in. The same pair, before and behind, describes the Book itself in 41:42, where falsehood comes to it from neither side. Setting the two verses together is our own step.",
+            "bn": "সা'দী দেখেন কী বহন করা হচ্ছে, সেটা। তিনি বলেন, রাসূলরা অন্যদের মতো নন। আল্লাহ তাঁদের এমন সাহায্য দিয়েছেন, যা সৃষ্টির আর কাউকে দেননি। তাঁদের কাছে পাঠানো ওহী তিনি হেফাজত করেছেন, যতক্ষণ না তাঁরা তা ঠিক যেমন ছিল তেমনই পৌঁছে দেন। শয়তানরা তাঁদের এলোমেলো করতে পারেনি, তাতে কিছু বাড়েনি, কিছু কমেওনি। পাহারাটা তাই দুই দিকেই কাজ করে: আগেভাগে কিছু ফাঁস হয় না, বাইরের কিছু ঢুকেও পড়ে না। সামনে ও পেছনে, এই জোড়া কথাটাই ৪১:৪২ আয়াতে খোদ কিতাবের বেলায় এসেছে: কোনো দিক থেকেই মিথ্যা তার কাছে আসে না। দুটি আয়াত পাশাপাশি রাখার কাজটা আমাদের নিজেদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Claim Nobody Inherits",
+          "bn": "এ দাবির কোনো উত্তরাধিকারী নেই"
+        },
+        "p": [
+          {
+            "en": "The exception is for a messenger, and the Qur'an calls Muhammad ﷺ the seal of the prophets (33:40). So the verse gives nobody alive today a ground for claiming a share in the unseen, whatever his title, his following or his reputation, and it puts no listener under a duty to believe him. Al-Qurtubi says of those who divine by stars, pebbles and birds that they are not among the approved messengers; that discussion is set out in the reflection on 72:26 and is not repeated here.",
+            "bn": "ব্যতিক্রমটা শুধু রাসূলের জন্য। আর কুরআন মুহাম্মাদ ﷺ-কে বলেছে খাতামুন নাবিয়্যীন, নবীদের শেষজন (৩৩:৪০)। তাই আজ বেঁচে থাকা কেউ এ আয়াত ধরে অদৃশ্যের কোনো ভাগ দাবি করতে পারেন না, তাঁর উপাধি, অনুসারী বা খ্যাতি যা-ই হোক। এমন দাবি বিশ্বাস করার কোনো দায়ও আয়াতটি শ্রোতার উপর চাপায় না। যারা তারা, নুড়ি আর পাখি দেখে ভাগ্য বলে, কুরতুবী তাদের সম্পর্কে বলেন, তারা সেই পছন্দের রাসূলদের কেউ নয়। সে আলোচনা ৭২:২৬-এর লেখায় আছে, এখানে আবার বলা হলো না।"
+          },
+          {
+            "en": "This sets a limit on claims, and it is no weapon against people. The verse describes messengers and the angels around them; the commentators add the devils and the soothsayers of that time. It licenses nothing against any living person or community. It gives no one leave to accuse a neighbour of dealing with jinn, or to shame someone who went to a fortune-teller because a child was ill or a debt was due. Fear sent that person looking for tomorrow. What helps is company, practical aid, and a reminder of what Allah has already told us.",
+            "bn": "কথাটা দাবির সীমা টানে, মানুষের বিরুদ্ধে অস্ত্র জোগায় না। আয়াতটি রাসূলদের আর তাঁদের ঘিরে থাকা ফেরেশতাদের কথা বলে। তাফসীরকারেরা যোগ করেন শয়তানদের আর সে যুগের গণকদের কথা। আজ বেঁচে থাকা কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। প্রতিবেশীকে জিনের সঙ্গে কারবারের অপবাদ দেওয়ার অনুমতি নেই। সন্তানের অসুখে বা ঋণের চাপে যে গণকের কাছে গেছে, তাকে লজ্জা দেওয়ারও অনুমতি নেই। ভয়ই তাকে আগামীকাল খুঁজতে পাঠিয়েছে। তার দরকার পাশে থাকা মানুষ, কাজে লাগে এমন সাহায্য, আর আল্লাহ আমাদের আগেই যা জানিয়েছেন তার কথা মনে করিয়ে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Opening What Came Under Guard",
+          "bn": "পাহারায় আসা বাণী খুলে দেখা"
+        },
+        "p": [
+          {
+            "en": "Think of the care the verse describes: watchers ahead, watchers behind, and all of it so that words would reach human beings whole. Ibn Zayd told us what was delivered, the Qur'an, with its news of the Day of Resurrection. That gives a simple practice. Choose one passage about that Day and read it slowly, as a report of something nobody has yet lived through, brought by the road that was watched. Then ask what a person who believed the report would do before tonight.",
+            "bn": "আয়াতে যে যত্নের কথা আছে, একবার ভাবুন। সামনে পাহারা, পেছনে পাহারা, আর সবটাই এজন্য যে কথাগুলো যেন মানুষের কাছে অটুট পৌঁছায়। কী পৌঁছাল, ইবন যায়দ তা বলে দিয়েছেন: কুরআন, আর তাতে কিয়ামতের দিনের খবর। এখান থেকে সহজ একটা আমল পাওয়া যায়। সেই দিনটি নিয়ে একটি অংশ বেছে নিন, ধীরে ধীরে পড়ুন। পড়ুন এমন ঘটনার খবর হিসেবে, যার ভেতর দিয়ে এখনো কেউ যায়নি, আর যে খবর এসেছে পাহারা দেওয়া পথ ধরে। তারপর নিজেকে জিজ্ঞেস করুন, এ খবর যে সত্যিই বিশ্বাস করে, আজ রাতের আগে সে কী করত?"
+          },
+          {
+            "en": "A second practice concerns what we pass on. In the commentators' telling, each arrival was identified before it was accepted: this is from your Lord, beware of that. We have no such angels standing over our phones, but we can ask the question they answered. Where did this come from? Who said it, and how would he know? A striking prediction, or a saying with the Prophet's name on it and no source, can wait until someone who knows has checked it. The message was guarded on its way to us. We can at least add nothing to it on its way from us.",
+            "bn": "দ্বিতীয় আমলটা আমরা যা ছড়াই তা নিয়ে। মুফাসসিরদের বর্ণনায় কিছু এলে গ্রহণের আগেই তার পরিচয় বলে দেওয়া হতো: এটা আপনার রবের পক্ষ থেকে, ওটা থেকে সাবধান। আমাদের ফোনের উপর তেমন ফেরেশতা দাঁড়িয়ে নেই। তবে যে প্রশ্নের জবাব তাঁরা দিতেন, সেটা আমরা করতে পারি। এটা কোথা থেকে এল? কে বলেছে, আর সে জানল কী করে? চমকে দেওয়া কোনো ভবিষ্যদ্বাণী, কিংবা নবীজি ﷺ-এর নামে সূত্রহীন কোনো কথা, জানেন এমন কেউ যাচাই না করা পর্যন্ত অপেক্ষা করতে পারে। বাণীটা আমাদের কাছে এসেছে পাহারার ভেতর দিয়ে। আমাদের হাত থেকে যাওয়ার সময় তাতে অন্তত কিছু যেন না জুড়ি।"
+          }
+        ]
+      }
+    ]
+  },
   "72:28": {
     "sections": [
       {

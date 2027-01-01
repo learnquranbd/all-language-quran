@@ -76721,6 +76721,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "However urgent your matter feels, respect the door of another person's privacy and worship: knock, ask and wait, as you would want your own quiet hour with Allah to be respected.",
     "lessonBn": "নিজের কাজ যত জরুরিই মনে হোক, অন্যের একান্ত সময় আর ইবাদতের দরজাকে সম্মান করুন। কড়া নাড়ুন, অনুমতি চান, অপেক্ষা করুন, যেমনটা আপনি চান আল্লাহর সঙ্গে আপনার নিরিবিলি সময়ের বেলায়।"
+  },
+  "72:27": {
+    "reflectionEn": "The door of the unseen is closed, and then the verse says: except a messenger He approves. Even for him it is not left open and unguarded. Watchers go in front of him and behind him, so that what he is given reaches people as it was sent. I think of how carelessly I take in news. A confident voice tells me what is coming, a stranger's message claims a secret, and I pass it on before asking where it came from. Yet the one report of the hidden world that travelled under guard is lying on my shelf. Do I open it with the eagerness I give to rumours? And when I speak about Allah's religion, do I hand on what I received, or what I have added?",
+    "reflectionBn": "অদৃশ্যের দরজা বন্ধ। তারপর আয়াত বলে, তবে সেই রাসূল ছাড়া, যাকে তিনি পছন্দ করেন। তাঁর বেলায়ও দরজাটা পাহারা ছাড়া খুলে রাখা হয় না। তাঁর সামনে পাহারাদার, পেছনেও পাহারাদার, যাতে তাঁকে যা দেওয়া হলো তা যেমন পাঠানো হয়েছে তেমনই মানুষের কাছে পৌঁছায়। আমি ভাবি, খবর নেওয়ার বেলায় আমি কত অসাবধান! কেউ জোর গলায় বলে দেয় সামনে কী ঘটবে, অচেনা কারও বার্তা গোপন কথা জানার দাবি করে, আর কোথা থেকে এল তা না জেনেই আমি অন্যকে পাঠিয়ে দিই। অথচ অদেখা জগতের যে খবর পাহারার ভেতর দিয়ে এসেছে, তা পড়ে আছে আমার তাকে। গুজবে আমার যত আগ্রহ, ততটা আগ্রহ নিয়ে কি আমি সেটা খুলি? আর আল্লাহর দ্বীন নিয়ে যখন কথা বলি, তখন যা পেয়েছি তা-ই কি পৌঁছে দিই, নাকি নিজের জোড়া দেওয়া কথা?",
+    "pointsEn": [
+      "Which claim about the future have I believed lately without asking how the person could know it?",
+      "When did I last read the Qur'an as news from the unseen, sent to me, and not only as a duty to finish?",
+      "Before I share something about the religion, do I check where it came from, or only whether it moved me?",
+      "Where might something false be reaching me in a form that looks trustworthy, and who could help me see it clearly?",
+      "If someone I love has turned to a fortune-teller out of fear, how can I answer the fear without shaming the person?"
+    ],
+    "pointsBn": [
+      "ভবিষ্যৎ নিয়ে এমন কোন দাবি সম্প্রতি বিশ্বাস করেছি, অথচ একবারও জিজ্ঞেস করিনি যে লোকটি তা জানল কী করে?",
+      "কুরআনকে শেষ করার দায়িত্ব হিসেবে নয়, আমার কাছে পাঠানো অদৃশ্যের খবর হিসেবে শেষ কবে পড়েছি?",
+      "দ্বীনের কোনো কথা অন্যকে পাঠানোর আগে কি দেখে নিই কথাটা কোথা থেকে এল, নাকি মন ছুঁয়েছে বলেই পাঠিয়ে দিই?",
+      "কোথায় হয়তো মিথ্যা কিছু ভরসার চেহারা নিয়ে আমার কাছে আসছে? তা পরিষ্কার দেখতে কে আমাকে সাহায্য করতে পারেন?",
+      "আমার প্রিয় কেউ যদি ভয়ে পড়ে গণকের কাছে গিয়ে থাকেন, তাঁকে লজ্জা না দিয়ে তাঁর ভয়টার জবাব আমি কীভাবে দিতে পারি?"
+    ],
+    "lessonEn": "Allah shows His unseen only to the messengers He approves, and He set guards around what He sent them; take news of the hidden from that guarded revelation and from no one's guess.",
+    "lessonBn": "আল্লাহ তাঁর অদৃশ্যের খবর দেন শুধু তাঁর পছন্দের রাসূলদের, আর তাঁদের কাছে পাঠানো বাণীর চারপাশে পাহারা বসান। তাই অদেখা জগতের খবর নিন সেই পাহারা-ঘেরা ওহী থেকে, কারও অনুমান থেকে নয়।"
   }
 };
 
