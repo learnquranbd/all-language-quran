@@ -72343,6 +72343,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Obey Allah and His Messenger, and take care both where you are and where you are missing; the message has been delivered clearly, and the answer is now yours.",
     "lessonBn": "আল্লাহ ও তাঁর রাসূলের আনুগত্য করুন। কোথায় আছেন আর কোথায় নেই, দুই দিকেই সাবধান থাকুন। বার্তা স্পষ্টভাবে পৌঁছে গেছে, এখন জবাব আপনার।"
+  },
+  "2:76": {
+    "reflectionEn": "In company the sentence is short and warm: we believe. Then the door closes, and the same circle turns on its own. Why did you tell them that? Now they have something to use against you before your Lord. Nobody in that room says the thing was untrue. They only wish it had not been said. The verse speaks of one group in one time, and it gives me no right to guess at anyone's heart. But I have two rooms of my own. If my words in the second were played aloud in the first, which of them would I have to explain? And when a true word slips out of me, am I sorry that I said it, or sorry that I do not live by it?",
+    "reflectionBn": "সবার সামনে কথাটা ছোট আর আন্তরিক: আমরা ঈমান এনেছি। তারপর দরজা বন্ধ হয়, আর নিজেদের লোকই নিজেদের লোককে ধরে। ওদের এ কথা বললে কেন? এখন তো তোমাদের রবের সামনে ওরা এটা দিয়েই তোমাদের আটকাবে। কথাটা মিথ্যা, ঘরের কেউ কিন্তু তা বলে না। আফসোস শুধু এই যে কথাটা বলা হয়ে গেছে। আয়াতটি এক সময়ের একটি দলের কথা বলে, কারও মনের খবর আন্দাজ করার অধিকার আমাকে দেয় না। তবে দুটো ঘর আমারও আছে। দ্বিতীয় ঘরের কথাগুলো প্রথম ঘরে বাজিয়ে শোনালে কোনটার জন্য আমাকে কৈফিয়ত দিতে হবে? মুখ ফসকে সত্য কথা বেরিয়ে গেলে আমার দুঃখ কীসের? কথাটা বলে ফেলেছি বলে, নাকি কথাটা মেনে চলি না বলে?",
+    "pointsEn": [
+      "What did I say warmly in company this week that I took back once I was home?",
+      "When someone close to me admits an awkward truth, do I thank them or scold them for saying it?",
+      "Is there something I know to be right that I speak of as good for others and not for me?",
+      "Which true thing am I hoping nobody will ever quote back to me?",
+      "Who in my life hears the same words from me in both rooms?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে সবার সামনে আন্তরিকভাবে বলা কোন কথাটা বাড়ি ফিরে আমি ফিরিয়ে নিয়েছি?",
+      "কাছের কেউ অস্বস্তিকর কোনো সত্য স্বীকার করলে আমি কি তাকে ধন্যবাদ দিই, নাকি বলার জন্য বকি?",
+      "এমন কিছু কি আছে যা আমি ঠিক বলে জানি, অথচ বলি যেন তা অন্যদের জন্য ভালো, আমার জন্য নয়?",
+      "কোন সত্য কথাটা নিয়ে মনে মনে চাই, কেউ যেন কখনো তা আমাকে মনে করিয়ে না দেয়?",
+      "আমার জীবনে কে আছে, যে দুই ঘরেই আমার মুখে একই কথা শোনে?"
+    ],
+    "lessonEn": "Say in private what you said in company, and when a true word of yours is held up against you, live by it instead of wishing it unsaid.",
+    "lessonBn": "সবার সামনে যা বলেছেন, আড়ালেও তা-ই বলুন। নিজের বলা সত্য কথা নিজের বিপক্ষে গেলে তা মেনে চলুন, কথাটা না বললেই হতো বলে আফসোস করবেন না।"
   }
 };
 

@@ -7487,6 +7487,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:76": {
+    "sections": [
+      {
+        "h": {
+          "en": "Warm in Company, Sharp Alone",
+          "bn": "সামনে আন্তরিক, আড়ালে কড়া"
+        },
+        "p": [
+          {
+            "en": "Wa-idha laqu alladhina amanu qalu amanna: when they meet those who believe, they say, we believe. Then the company changes. Wa-idha khala ba'duhum ila ba'd: when they are alone among themselves they say, do you talk to them about what Allah has opened to you, so that they can argue with you by it before your Lord? At-Tabari explains khala as coming to a place where nobody else is present. As-Sa'di says nobody from outside their own religion was with them.",
+            "bn": "ওয়া ইযা লাকুল্লাযীনা আমানূ কালূ আমান্না: মুমিনদের সঙ্গে দেখা হলে তারা বলে, আমরা ঈমান এনেছি। তারপর আসর বদলে যায়। ওয়া ইযা খালা বাদুহুম ইলা বাদ: নিজেরা একা হলে বলে, আল্লাহ তোমাদের কাছে যা খুলে দিয়েছেন তা কি ওদের বলে দিচ্ছ, যাতে তোমাদের রবের সামনে ওরা তা দিয়েই তোমাদের বিরুদ্ধে যুক্তি দেয়? খালা শব্দের ব্যাখ্যায় তাবারী বলেন, এমন জায়গায় আসা যেখানে অন্য কেউ নেই। সা'দী বলেন, তাদের ধর্মের বাইরের কেউ তখন সঙ্গে ছিল না।"
+          },
+          {
+            "en": "Who are they? At-Tabari links them to 2:75: the same group whose faith the Companions were told not to count on. The commentaries describe some Jews of the Prophet's ﷺ own time, in and around Madinah. So this needs saying at the start. The verse reports what that group said, and it licenses nothing against any Jew, or against any other person or community, living today: no contempt, no suspicion, and no guess about what someone is hiding. Allah disclosed that private conversation. A reader knows only one private room from the inside, and it is his own.",
+            "bn": "এরা কারা? তাবারী তাদের ২:৭৫ আয়াতের সঙ্গে জোড়েন: এরা সেই দল, যাদের ঈমানের আশা না রাখতে সাহাবীদের বলা হয়েছিল। তাফসীরগুলো নবী ﷺ-এর নিজের সময়ের, মদীনা ও তার আশপাশের কিছু ইহুদির কথা বলে। তাই একটা কথা শুরুতেই বলা দরকার। সেই দলটি কী বলেছিল, আয়াত তারই খবর দেয়। আজকের কোনো ইহুদির বিরুদ্ধে, কিংবা অন্য কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। ঘৃণার নয়, সন্দেহের নয়, কে কী লুকাচ্ছে তা আন্দাজ করারও নয়। সেই আড়ালের কথা প্রকাশ করেছেন আল্লাহ। পাঠক ভেতর থেকে চেনে একটিমাত্র আড়ালের ঘর, সেটা তার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Much Was in That Yes",
+          "bn": "সেই ‘হ্যাঁ’-তে কতটুকু ছিল"
+        },
+        "p": [
+          {
+            "en": "The commentaries do not all hear the same thing in amanna. Ibn 'Abbas (RA), through ad-Dahhak, says these were hypocrites from among the Jews, who said it when they met the Companions of Muhammad ﷺ. As-Suddi says they were people who believed and then became hypocrites. As-Sa'di says they showed faith in speech, with their tongues, while it was not in their hearts. At-Tabari says Allah is telling us that they took on the manners of the hypocrites and walked their road. On this reading the sentence was complete and the heart behind it was missing.",
+            "bn": "আমান্না কথাটায় সব তাফসীরকার এক জিনিস শোনেন না। দাহহাকের সূত্রে ইবন আব্বাস (রাঃ) বলেন, এরা ছিল ইহুদিদের ভেতরকার মুনাফিক, মুহাম্মাদ ﷺ-এর সাহাবীদের সঙ্গে দেখা হলে এ কথা বলত। সুদ্দী বলেন, এরা কিছু লোক, যারা ঈমান এনেছিল, পরে মুনাফিক হয়ে যায়। সা'দী বলেন, তারা মুখের কথায় ঈমান দেখিয়েছে, অথচ অন্তরে তা ছিল না। তাবারীর কথায়, আল্লাহ জানাচ্ছেন যে তারা মুনাফিকদের স্বভাব ধরেছিল আর তাদের পথেই হেঁটেছিল। এ পাঠে কথাটা ছিল পুরো, শুধু তার পেছনের অন্তরটা ছিল না।"
+          },
+          {
+            "en": "Another report from Ibn 'Abbas (RA), which at-Tabari and Ibn Kathir carry through Ibn Ishaq, hears a limit spoken out loud. We believe in your companion, the Messenger of Allah, they said, but he is for you alone. At-Tabari introduces this as a different saying of Ibn 'Abbas on the verse. Here the trouble is the condition tied to the yes. The speaker grants that the message is true and, in the same breath, excuses himself from it: good for you, no claim on me.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর আরেকটি বর্ণনা তাবারী ও ইবন কাসীর আনেন ইবন ইসহাকের সূত্রে। সেখানে সীমাটা মুখেই বলে দেওয়া হয়। তারা বলত, তোমাদের সঙ্গী আল্লাহর রাসূল, এ কথায় আমরা ঈমান এনেছি, তবে তিনি শুধু তোমাদের জন্য। তাবারী একে এ আয়াতে ইবন আব্বাসের ভিন্ন একটি মত হিসেবে আনেন। গোলমালটা এখানে ‘হ্যাঁ’-এর সঙ্গে জুড়ে দেওয়া শর্তে। বক্তা মেনে নিচ্ছে যে বার্তা সত্য, আবার একই নিঃশ্বাসে নিজেকে তা থেকে ছাড়িয়েও নিচ্ছে: তোমাদের জন্য ভালো, আমার উপর এর কোনো দাবি নেই।"
+          },
+          {
+            "en": "Were the speakers and the scolders the same people? Al-Qurtubi divides the verse: the first clause concerns the hypocrites, and the second the Jews who rebuked them. Ma'arif al-Qur'an also pictures two groups, some who pretended to accept Islam, and others who openly kept to their own religion and reprimanded them. Al-Hasan, in Ibn Kathir, speaks of one body of people who said 'we believe' outside and, once alone, told each other not to talk. The sources leave both pictures standing.",
+            "bn": "যারা ‘আমরা ঈমান এনেছি’ বলত আর যারা পরে বকত, তারা কি একই লোক? কুরতুবী আয়াতটিকে দুই ভাগ করেন: প্রথম অংশ মুনাফিকদের নিয়ে, দ্বিতীয় অংশ সেই ইহুদিদের নিয়ে যারা তাদের তিরস্কার করত। মাআরিফুল কুরআনও দুটি দলের ছবি আঁকে। একদল ইসলাম গ্রহণের ভান করত, আরেক দল খোলাখুলি নিজেদের ধর্মে থেকে তাদের ধমকাত। ইবন কাসীরের আনা হাসানের বর্ণনায় দলটা একটাই: বাইরে তারা বলত ‘আমরা ঈমান এনেছি’, আর একা হলে একে অন্যকে মুখ খুলতে মানা করত। উৎসগুলোতে দুটো ছবিই থেকে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fataha: Ruled, Sent, or Made Plain",
+          "bn": "ফাতাহা: ফয়সালা, নাযিল, না স্পষ্ট করা"
+        },
+        "p": [
+          {
+            "en": "The whole private sentence hangs on bi-ma fataha Allahu 'alaykum. Al-Qurtubi says fataha here means judged: among the Arabs al-fath is decision and judgement, and he cites the prayer of 7:89, our Lord, decide (iftah) between us and our people in truth. In the speech of Yemen, he adds, a judge is called al-fattah, and it is said that this is because he helps the wronged against the wrongdoer. He also lists victory, and the parting of two things. At-Tabari gives the root meaning in nearly the same words: victory, decision and judgement.",
+            "bn": "আড়ালের গোটা কথাটা ঝুলে আছে একটি বাক্যাংশে: বিমা ফাতাহাল্লাহু আলাইকুম। কুরতুবী বলেন, এখানে ফাতাহা মানে ফয়সালা করেছেন। আরবদের কাছে ফাতহ হলো সিদ্ধান্ত ও বিচার। প্রমাণ হিসেবে তিনি আনেন ৭:৮৯ আয়াতের দোয়া: হে আমাদের রব, আমাদের ও আমাদের জাতির মধ্যে ন্যায়ের সঙ্গে ফয়সালা করে দিন (ইফতাহ)। তিনি আরও জানান, ইয়েমেনের ভাষায় বিচারককে বলে ফাত্তাহ। বলা হয়, কারণ তিনি জালিমের বিরুদ্ধে মজলুমকে সাহায্য করেন। বিজয় অর্থটিও তিনি আনেন, আর আনেন দুই জিনিসকে আলাদা করা। তাবারীও মূল অর্থ দেন প্রায় একই কথায়: বিজয়, সিদ্ধান্ত ও বিচার।"
+          },
+          {
+            "en": "Al-Baghawi collects other glosses. Al-Kisa'i: what Allah made clear to you, the knowledge of the Prophet's ﷺ description. Al-Waqidi: what Allah sent down to you, as in 7:96, where blessings from the sky are 'opened', that is, sent down. Abu 'Ubayda: what Allah favoured you with and gave you. Al-Baghawi's own wording is what Allah told you in your Book, that Muhammad ﷺ is true and his word truthful. One verb, then, can carry a verdict, a revelation, an explanation or a gift.",
+            "bn": "বাগাভী আরও কয়েকটি ব্যাখ্যা জড়ো করেন। কিসাঈ: আল্লাহ তোমাদের কাছে যা স্পষ্ট করেছেন, অর্থাৎ নবী ﷺ-এর বর্ণনার জ্ঞান। ওয়াকিদী: আল্লাহ তোমাদের উপর যা নাযিল করেছেন, যেমন ৭:৯৬ আয়াতে আকাশের বরকত ‘খুলে দেওয়া’ মানে নাযিল করা। আবু উবাইদা: আল্লাহ অনুগ্রহ করে তোমাদের যা দিয়েছেন। বাগাভীর নিজের কথায়, আল্লাহ তোমাদের কিতাবে যা জানিয়েছেন, তা এই যে মুহাম্মাদ ﷺ সত্য আর তাঁর কথা সত্য। একটি ক্রিয়া তাহলে ফয়সালা, ওহী, ব্যাখ্যা বা দান, সবই বোঝাতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Had Been Let Slip",
+          "bn": "কোন কথাটা বলা হয়ে গিয়েছিল"
+        },
+        "p": [
+          {
+            "en": "Abu al-'Aliya says it was what Allah had sent down in their Book of the description of Muhammad ﷺ. Qatada agrees, and in Ibn Kathir he adds that they used to say a prophet was coming, and then blamed each other in private for saying so. Ibn Ishaq's report lets the private voice speak at length: do not tell the Arabs this, for you used to seek victory over them through him, and he came from among them; you know the covenant was taken from you to follow him; deny him, and do not acknowledge him. The story behind that hope is told in the reflection on 2:89.",
+            "bn": "আবুল আলিয়া বলেন, কথাটা ছিল মুহাম্মাদ ﷺ-এর বর্ণনা, যা আল্লাহ তাদের কিতাবে নাযিল করেছিলেন। কাতাদাও তা-ই বলেন। ইবন কাসীরে তাঁর কথায় আরও আছে, তারা বলত একজন নবী আসছেন, পরে একা হলে এ কথা বলার জন্যই একে অন্যকে দোষ দিত। ইবন ইসহাকের বর্ণনায় আড়ালের কথাটা বিস্তারে শোনা যায়: আরবদের এ কথা বোলো না। তাঁর মাধ্যমে তোমরাই তো ওদের উপর বিজয় চাইতে, অথচ তিনি এলেন ওদের মধ্য থেকে। তোমরা জানো, তাঁকে অনুসরণ করার অঙ্গীকার তোমাদের কাছ থেকে নেওয়া হয়েছে। তাঁকে অস্বীকার করো, মেনে নিয়ো না। সেই আশার পেছনের কাহিনি আছে ২:৮৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "As-Suddi says it was punishment. Some who had believed and then turned hypocrite used to tell the Arab believers how they had been punished, and others asked: do you tell them this, so that they can say, we are dearer to Allah than you, and more honoured? Al-Qurtubi gives the same from Ibn 'Abbas (RA) and as-Suddi, and says it was their forefathers who had been punished. On this view fataha keeps its sense of judgement, and the private fear is about rank.",
+            "bn": "সুদ্দী বলেন, তা ছিল শাস্তির কথা। যারা ঈমান এনে পরে মুনাফিক হয়েছিল, তাদের কেউ কেউ আরব মুমিনদের বলত কীভাবে তারা শাস্তি পেয়েছে। অন্যরা তখন বলত: এসব কি ওদের বলছ, যাতে ওরা বলতে পারে, আল্লাহর কাছে আমরা তোমাদের চেয়ে প্রিয়, তোমাদের চেয়ে সম্মানিত? কুরতুবী একই কথা আনেন ইবন আব্বাস (রাঃ) ও সুদ্দী থেকে, আর জানান শাস্তিটা পেয়েছিল তাদের পূর্বপুরুষেরা। এ মতে ফাতাহা শব্দে ফয়সালার অর্থই থাকে, আর আড়ালের ভয়টা মর্যাদা নিয়ে।"
+          },
+          {
+            "en": "Other answers are shorter. Ibn 'Abbas (RA), through ad-Dahhak: what Allah commanded you, to which the others reply that they are only mocking the believers and laughing. 'Ata' al-Khurasani: what Allah decreed for you and against you. Mujahid ties the words to the day the Prophet ﷺ stood below the strongholds of Banu Qurayza and spoke to them: they asked who had told him this, and said it could only have come from among themselves. Ibn Kathir lists most of these views by name and does not choose; at-Tabari's own preference, and his reason, are in the reflection on 2:77.",
+            "bn": "অন্য উত্তরগুলো ছোট। দাহহাকের সূত্রে ইবন আব্বাস (রাঃ): আল্লাহ তোমাদের যা আদেশ করেছেন। জবাবে অন্যরা বলত, আমরা তো মুমিনদের নিয়ে শুধু ঠাট্টা করি আর হাসি। আতা খুরাসানী: আল্লাহ তোমাদের পক্ষে ও বিপক্ষে যা ফয়সালা করেছেন। মুজাহিদ কথাটিকে জোড়েন সেই দিনের সঙ্গে, যেদিন নবী ﷺ বনু কুরাইযার দুর্গের নিচে দাঁড়িয়ে তাদের সঙ্গে কথা বলেন। তারা তখন জিজ্ঞেস করেছিল, তাঁকে এ কথা কে বলল, আর বলেছিল, এ কথা নিজেদের ভেতর থেকে ছাড়া বেরোতে পারে না। ইবন কাসীর এসব মতের বেশির ভাগ নামসহ সাজিয়ে দেন, কোনোটি বেছে নেন না। তাবারীর নিজের পছন্দ আর তার যুক্তি আছে ২:৭৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In by Morning, Out After 'Asr",
+          "bn": "সকালে ঢোকা, আসরের পরে ফেরা"
+        },
+        "p": [
+          {
+            "en": "Ibn Zayd, in at-Tabari and Ibn Kathir, gives the scene its hours. Their leaders told them: go and say we believe, and disbelieve when you come back. So they came into Madinah in the early mornings and returned after 'asr, and he recites 3:72, which reports such a plan. Inside the city they said, we are Muslims, in order to learn the news of the Messenger of Allah ﷺ. His account also mentions an instruction of the Prophet ﷺ about who might enter; neither commentary grades it, so it is only mentioned here.",
+            "bn": "ইবন যায়দের বর্ণনা আছে তাবারী ও ইবন কাসীরে। তিনি দৃশ্যটার সময়ও বলে দেন। নেতারা তাদের বলত: যাও, গিয়ে বলো আমরা ঈমান এনেছি, আর ফিরে এসে অস্বীকার কোরো। তাই তারা সকাল সকাল মদীনায় আসত, ফিরত আসরের পরে। এ প্রসঙ্গে তিনি ৩:৭২ আয়াত পড়েন, যেখানে এমনই এক ফন্দির কথা আছে। শহরে ঢুকে তারা বলত, আমরা মুসলিম। উদ্দেশ্য ছিল রাসূলুল্লাহ ﷺ-এর খবর জানা। কে শহরে ঢুকতে পারবে তা নিয়ে নবী ﷺ-এর একটি নির্দেশের কথাও তাঁর বর্ণনায় আছে। দুই তাফসীরের কোনোটিই তার মান বলেনি, তাই এখানে শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "The believers took them at their word. They would ask, Ibn Zayd says, did Allah not tell you such and such? And the visitors would answer, yes. It was for that yes that they were questioned at home: do you talk to them about what Allah has opened to you? The believers in this account did nothing clever to draw it out. They asked an ordinary question about scripture, and received a true answer, which those who gave it were then blamed for giving.",
+            "bn": "মুমিনরা তাদের কথা বিশ্বাস করতেন। ইবন যায়দ বলেন, তাঁরা জিজ্ঞেস করতেন, আল্লাহ কি তোমাদের এমন এমন কথা বলেননি? আগন্তুকরা জবাব দিত, হ্যাঁ, বলেছেন। এই ‘হ্যাঁ’-এর জন্যই বাড়ি ফিরে তাদের জেরা হতো: আল্লাহ তোমাদের কাছে যা খুলে দিয়েছেন, তা কি ওদের বলে দিচ্ছ? এ বর্ণনায় মুমিনরা কথা বের করার কোনো কৌশল করেননি। কিতাব নিয়ে সাধারণ একটা প্রশ্ন করেছেন, সত্য উত্তরও পেয়েছেন। আর সেই উত্তর যারা দিয়েছিল, পরে দোষ পড়েছে তাদেরই ঘাড়ে।"
+          },
+          {
+            "en": "Two smaller scenes stand beside it. Al-Qurtubi records, under 'it was said', that a man among them would meet his Muslim friend and tell him: hold on to the religion of Muhammad, for he is truly a prophet. Al-Baghawi says that when the people of Madinah consulted them about following Muhammad ﷺ, they said, believe in him, for he is true, and afterwards asked each other why they had said it. In both, the words that drew the blame are honest advice, given to someone who trusted them.",
+            "bn": "এর পাশে আছে আরও দুটি ছোট দৃশ্য। কুরতুবী ‘বলা হয়েছে’ বলে আনেন, তাদের কেউ কোনো মুসলিম বন্ধুর দেখা পেলে বলত: মুহাম্মাদের দ্বীন আঁকড়ে থাকো, তিনি সত্যিই নবী। বাগাভী বলেন, মুহাম্মাদ ﷺ-কে অনুসরণ করা নিয়ে মদীনার লোকেরা তাদের পরামর্শ চাইলে তারা বলেছিল, তাঁর উপর ঈমান আনো, তিনি সত্য। পরে নিজেরাই একে অন্যকে ধরেছে, এ কথা কেন বললে। দুই দৃশ্যেই যে কথার জন্য দোষ দেওয়া হলো, তা আসলে খাঁটি পরামর্শ, এমন মানুষকে দেওয়া যে তাদের বিশ্বাস করেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Quoted Against Yourself",
+          "bn": "নিজের কথাই নিজের বিপক্ষে"
+        },
+        "p": [
+          {
+            "en": "Li-yuhajjukum bihi: so that they may argue with you by it. Al-Qurtubi gives two senses. One is taunting: they will shame you and say, we are more honoured with Allah than you. The other is argument from your own mouth: you disbelieved in him after you had learned that he was truthful. Al-Baghawi words the charge in the same way: you acknowledged that he is a true prophet in your Book, and then you do not follow him. As-Sa'di puts it more widely: they have admitted that what we are upon is true.",
+            "bn": "লিইউহাজ্জূকুম বিহি: যাতে তারা তা দিয়ে তোমাদের বিরুদ্ধে যুক্তি দেয়। কুরতুবী দুটি অর্থ দেন। একটি খোঁটা দেওয়া: ওরা তোমাদের লজ্জা দেবে, বলবে আল্লাহর কাছে আমরা তোমাদের চেয়ে সম্মানিত। অন্যটি নিজের মুখের কথা দিয়ে নিজেকে আটকানো: তিনি সত্যবাদী, এ কথা জানার পরও তোমরা তাঁকে অস্বীকার করেছ। বাগাভীর ভাষায়ও অভিযোগটা এমনই: তোমরা স্বীকার করেছ যে তোমাদের কিতাবে তিনি সত্য নবী, তারপরও তাঁকে অনুসরণ করো না। সা'দী কথাটাকে আরও বড় করে বলেন: তারা তো মেনেই নিয়েছে যে আমরা যার উপর আছি তা সত্য।"
+          },
+          {
+            "en": "Al-Qurtubi pauses on the noun behind the verb. Hujja, he says, is speech that is straight, and from it comes mahajjat at-tariq, the main line of a road. He cites the phrase fa-hajja Adamu Musa, from the narration of Adam and Musa (AS) whose wording is in the reflection on 7:145. What the scolders dreaded was therefore something straight. They do not call it a lie or a trick. Their complaint is that it would win.",
+            "bn": "ক্রিয়াটির পেছনের বিশেষ্য নিয়ে কুরতুবী একটু থামেন। তাঁর কথায়, হুজ্জাহ হলো সোজা কথা, আর মাহাজ্জাতুত তারীক, অর্থাৎ রাস্তার মূল ধারা, এখান থেকেই এসেছে। উদাহরণ হিসেবে তিনি আনেন ফাহাজ্জা আদামু মূসা কথাটি। এটি আদম ও মূসা (আঃ)-এর সেই বর্ণনা থেকে নেওয়া, যার পুরো কথা আছে ৭:১৪৫ আয়াতের আলোচনায়। তিরস্কারকারীরা তাহলে ভয় পাচ্ছিল একটা সোজা কথাকে। কথাটাকে তারা মিথ্যা বলে না, চালাকিও বলে না। তাদের নালিশ, এ কথা জিতে যাবে।"
+          },
+          {
+            "en": "And 'inda rabbikum, before your Lord? Al-Qurtubi lists three readings: in the Hereafter, as 39:31 says that on the Day of Resurrection you will dispute before your Lord; or when your Lord is mentioned; or, with 'inda in the sense of 'about', that they would argue with you concerning your Lord and prove to have more right to Him than you, which is narrated from al-Hasan. Al-Baghawi says in this world and in the next, and the Muyassar names the Day of Resurrection.",
+            "bn": "আর ইনদা রাব্বিকুম, তোমাদের রবের সামনে? কুরতুবী তিনটি পাঠ আনেন। এক, আখিরাতে, যেমন ৩৯:৩১ আয়াতে আছে, কিয়ামতের দিন তোমরা তোমাদের রবের সামনে বিতর্ক করবে। দুই, যখন তোমাদের রবের কথা ওঠে। তিন, ইনদা শব্দটিকে ‘বিষয়ে’ অর্থে ধরলে, তারা তোমাদের রবের বিষয়ে তোমাদের সঙ্গে যুক্তি দেবে আর প্রমাণ হবে তাঁর উপর তাদের হকই তোমাদের চেয়ে বেশি। এ কথা হাসান থেকে বর্ণিত। বাগাভী বলেন দুনিয়াতেও, আখিরাতেও। আর মুয়াসসার সরাসরি কিয়ামতের দিনের কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good Sense, Put to Poor Use",
+          "bn": "বুদ্ধি আছে, কাজে লাগছে ভুল জায়গায়"
+        },
+        "p": [
+          {
+            "en": "The verse ends afa-la ta'qilun, will you not reason? As-Sa'di hears the scolders still talking: have you no sense, so that you would leave what is a proof against you? Al-Qurtubi records that these are the rabbis' words to their followers, and another view that Allah is addressing the believers; the reflection on 2:77 sets them side by side. If the scolders are speaking, reason has been given a strange task. In 2:75 a party altered Allah's words after 'aqaluhu, after they had understood them. Here the same root is used to urge that what was understood should not be repeated.",
+            "bn": "আয়াত শেষ হয় আফালা তাকিলূন দিয়ে: তোমরা কি বোঝ না? সা'দী এখানে তিরস্কারকারীদের গলাই শোনেন: তোমাদের কি বুদ্ধি নেই, যাতে নিজেদের বিরুদ্ধে প্রমাণ হয় এমন কাজ ছেড়ে দাও? কুরতুবী জানান, এক মতে কথাটা পণ্ডিতরা বলছেন অনুসারীদের, আরেক মতে আল্লাহ মুমিনদের সম্বোধন করছেন। ২:৭৭ আয়াতের আলোচনায় মত দুটি পাশাপাশি আছে। তিরস্কারকারীরাই যদি বলে থাকে, তবে বুদ্ধিকে দেওয়া হয়েছে অদ্ভুত এক কাজ। ২:৭৫ আয়াতে একটি দল আল্লাহর কথা বদলে দিয়েছিল আকালূহু, অর্থাৎ বুঝে নেওয়ার পরে। এখানে সেই একই ধাতুর শব্দে তাগিদ দেওয়া হচ্ছে, যা বোঝা গেছে তা যেন মুখে আনা না হয়।"
+          },
+          {
+            "en": "The answer comes in the next verse: do they not know that Allah knows what they conceal and what they declare? In Ibn Ishaq's report it follows directly on the private order to deny him. It takes away the wall on which the plan depended. A faith with two faces needs two audiences that never meet, and 2:77 says that Allah knows what is said to both.",
+            "bn": "জবাব আসে পরের আয়াতে: তারা কি জানে না, তারা যা গোপন করে আর যা প্রকাশ করে, আল্লাহ সবই জানেন? ইবন ইসহাকের বর্ণনায় আড়ালে দেওয়া অস্বীকারের হুকুমের ঠিক পরেই আসে এ আয়াত। যে দেয়ালের ভরসায় গোটা ফন্দি, এ জবাব সেই দেয়ালটাই সরিয়ে দেয়। দুই চেহারার ঈমান চলতে হলে এমন দুই দল শ্রোতা লাগে যাদের কখনো দেখা হয় না। আর ২:৭৭ বলছে, দুই দলকে বলা কথাই আল্লাহ জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After We Leave the Room",
+          "bn": "ঘর থেকে বেরিয়ে আসার পর"
+        },
+        "p": [
+          {
+            "en": "2:14 opens with almost the same words: when they meet those who believe, they say, we believe. There, alone with their own, they reassure them: we are with you, we were only mocking. Here the private words are a reprimand, because something true got out. None of the commentaries read here attaches a sound hadith to this verse. A saying of Ibn 'Umar (RA) in al-Bukhari (7178), not tied to it, comes close. Some people said to him, \"When we enter upon our ruler(s) we say in their praise what is contrary to what we say when we leave them.\" Ibn 'Umar said, \"We used to consider this as hypocrisy.\"",
+            "bn": "২:১৪ আয়াত শুরু হয় প্রায় একই কথা দিয়ে: মুমিনদের সঙ্গে দেখা হলে তারা বলে, আমরা ঈমান এনেছি। সেখানে নিজেদের লোকের কাছে ফিরে তারা ভরসা দেয়: আমরা তোমাদের সঙ্গেই আছি, ওদের সঙ্গে শুধু ঠাট্টা করছিলাম। এখানে আড়ালের কথাটা ধমক, কারণ একটা সত্য বেরিয়ে গেছে। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে সহীহ হাদীস যুক্ত করেনি। বুখারীতে (৭১৭৮) ইবন উমর (রাঃ)-এর একটি উক্তি আছে, যা এ আয়াতের সঙ্গে বাঁধা নয়, তবে বেশ কাছাকাছি আসে। কিছু লোক তাঁকে বলল, ‘আমরা আমাদের শাসকের কাছে গেলে তাদের প্রশংসায় যা বলি, বেরিয়ে এসে বলি তার উল্টো।’ ইবন উমর বললেন, ‘আমরা একে মুনাফেকি গণ্য করতাম।’"
+          },
+          {
+            "en": "Keeping another person's secret is not what this verse blames; the silence here was meant to keep a truth from being used. So the practice is small. Before leaving a gathering, ask what you will say about it at home. When someone in your own circle admits what is right, and it is awkward for the circle, thank them. And when your own good words are quoted back to you, let them win. Then there is one sentence for both rooms, and nothing to take back.",
+            "bn": "অন্যের গোপন কথা রাখাকে এ আয়াত দোষ দেয় না। এখানে চুপ থাকার উদ্দেশ্য ছিল একটা সত্যকে কাজে লাগতে না দেওয়া। তাই করার কাজটা ছোট। কোনো আসর ছাড়ার আগে নিজেকে জিজ্ঞেস করুন, বাড়ি গিয়ে এ নিয়ে কী বলবেন। নিজের লোকদের কেউ ঠিক কথাটা মেনে নিলে, আর তাতে সবাই অস্বস্তিতে পড়লেও, তাকে ধন্যবাদ দিন। আপনারই বলা ভালো কথা কেউ আপনাকে মনে করিয়ে দিলে কথাটাকে জিততে দিন। তখন দুই ঘরের জন্য একটাই কথা থাকে, ফিরিয়ে নেওয়ার কিছু থাকে না।"
+          }
+        ]
+      }
+    ]
+  },
   "2:77": {
     "sections": [
       {
