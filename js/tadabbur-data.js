@@ -79061,6 +79061,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Truth is safe because it comes from your Lord; when your heart wavers, think and ask until you are sure, and do not make a home in doubt.",
     "lessonBn": "সত্য নিরাপদ, কারণ তা আপনার রবের কাছ থেকে আসে; মন দুলে উঠলে ভাবুন আর জিজ্ঞেস করুন যতক্ষণ না নিশ্চিত হন, সন্দেহের মধ্যে ঘর বাঁধবেন না।"
+  },
+  "90:3": {
+    "reflectionEn": "First the surah swore by a city. Now it swears by people: a father, and what he begot. No name is given. Many have heard Adam (AS) here, with all his children. Others have heard Ibrahim (AS) and his line, or every parent and every child. Some even heard the one who has children set beside the one who has none. On the widest hearing I am inside this oath, since I am somebody's child whether or not I am anybody's parent. Allah swears by what He made, and He made this: one life coming out of another. Do I see my own family as something worth an oath? And do I see the same worth in the stranger's child, and in the person with no child at all?",
+    "reflectionBn": "সূরাটি প্রথমে শপথ করেছে এক নগরের। এবার শপথ মানুষের: এক পিতা, আর যা সে জন্ম দিয়েছে। কারও নাম বলা হয়নি। অনেকে এখানে শুনেছেন আদম (আঃ)-এর কথা, সঙ্গে তাঁর সব সন্তান। কেউ শুনেছেন ইবরাহীম (আঃ) ও তাঁর বংশের কথা, কেউ সব মা-বাবা আর সব সন্তানের কথা। কেউ আবার শুনেছেন, যার সন্তান আছে তার পাশেই রাখা হয়েছে তাকে, যার সন্তান নেই। সবচেয়ে বিস্তৃত অর্থটি ধরলে আমিও এ শপথের ভেতরে আছি। আমি কারও মা-বাবা হই বা না হই, কারও সন্তান তো বটেই। আল্লাহ শপথ করেন তাঁর সৃষ্টির, আর এও তাঁরই সৃষ্টি: এক জীবন থেকে আরেক জীবন। নিজের পরিবারকে কি আমি শপথের যোগ্য কিছু বলে দেখি? অচেনা মানুষের সন্তানের মধ্যে, কিংবা যার কোনো সন্তানই নেই তার মধ্যে, আমি কি সেই একই মর্যাদা দেখি?",
+    "pointsEn": [
+      "When did I last thank Allah for the people I came from, with their faults as well as their care?",
+      "If every person I meet today belongs to a family Allah swore by, whom would I speak to differently?",
+      "Have my questions or jokes ever hurt someone who has no children, and what could I say or leave unsaid next time?",
+      "What am I passing on to those who come after me, whether they are my own children or not?",
+      "Do I lean on my family name for worth, when the verse gives no name at all?"
+    ],
+    "pointsBn": [
+      "যাঁদের ঘর থেকে আমি এসেছি, তাঁদের যত্ন আর ভুলত্রুটি দুটোই মনে রেখে শেষ কবে আল্লাহর শোকর করেছি?",
+      "আজ যার সঙ্গেই দেখা হবে, সে যদি এমন এক পরিবারের মানুষ হয় যার শপথ আল্লাহ করেছেন, তাহলে কার সঙ্গে আমার কথার সুর বদলাবে?",
+      "আমার কোনো প্রশ্ন বা ঠাট্টা কি কখনো নিঃসন্তান কাউকে কষ্ট দিয়েছে? পরেরবার কী বলব, আর কোন কথাটা না বলাই ভালো?",
+      "আমার পরে যারা আসবে, তারা আমার সন্তান হোক বা না হোক, তাদের হাতে আমি কী তুলে দিচ্ছি?",
+      "আয়াতে তো কারও নামই নেই। তবু আমি কি বংশের নাম দিয়ে নিজের দাম বাড়াতে চাই?"
+    ],
+    "lessonEn": "Allah swore by a parent and a child without naming them; honour the people you came from, and look down on no one for their family or for having no child.",
+    "lessonBn": "আল্লাহ এক পিতা আর তার সন্তানের শপথ করেছেন, কারও নাম না বলেই। যাঁদের থেকে এসেছেন তাঁদের সম্মান করুন, আর কারও বংশ দেখে বা সন্তান নেই বলে কাউকে ছোট করবেন না।"
   }
 };
 

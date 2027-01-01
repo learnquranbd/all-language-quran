@@ -311,6 +311,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "90:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Father Without a Name",
+          "bn": "নাম না বলা এক পিতা"
+        },
+        "p": [
+          {
+            "en": "Wa-walidin wa-ma walad: and by a father and what he begot. Three Arabic words, set inside a longer oath. 90:1 swears by the city. 90:2 speaks to the Prophet ﷺ about that same city. Here the oath passes from a place to people, and its answer comes in 90:4, on man created in hardship. Those verses have articles of their own. This article stays with a parent and a child whom the verse does not name, and with the people who tried to say who they are.",
+            "bn": "ওয়া ওয়ালিদিন ওয়া মা ওয়ালাদ: শপথ এক পিতার, আর যা সে জন্ম দিয়েছে তার। আরবিতে শব্দ মাত্র তিনটি, আর তা এক লম্বা শপথের অংশ। ৯০:১ আয়াতে শপথ নগরের। ৯০:২ আয়াতে সেই নগর নিয়েই নবী ﷺ-কে সম্বোধন। এখানে শপথ জায়গা ছেড়ে মানুষের দিকে আসে। আর জবাব আসে ৯০:৪ আয়াতে, মানুষকে কষ্টের মধ্যে সৃষ্টি করার কথায়। ওই আয়াতগুলোর আলাদা লেখা আছে। এ লেখা থাকবে সেই পিতা আর সন্তানের কাছে, যাদের নাম আয়াত বলেনি, আর তাঁদের কাছে, যাঁরা সেই পরিচয় খুঁজেছেন।"
+          },
+          {
+            "en": "At-Tabari first says what the words say: Allah swore by a father and by the child he begot. Then he reports that the interpreters differed over who is meant. Across the commentaries read here there are five answers: Adam (AS) and his children; Ibrahim (AS) and his; every father with every child; those who have children beside those who have none; and, offered only as a possibility, the Prophet ﷺ and his community. Part of the difference comes down to one tiny word, ma.",
+            "bn": "তাবারী আগে শব্দগুলোর সোজা অর্থ বলেন: আল্লাহ শপথ করেছেন এক পিতার, আর যে সন্তান সে জন্ম দিয়েছে তার। তারপর জানান, কাদের কথা বলা হচ্ছে তা নিয়ে ব্যাখ্যাকারদের মত এক নয়। এখানে দেখা তাফসীরগুলোতে উত্তর মেলে পাঁচটি। আদম (আঃ) ও তাঁর সন্তানেরা। ইবরাহীম (আঃ) ও তাঁর সন্তানেরা। সব পিতা আর সব সন্তান। যার সন্তান আছে, আর তার পাশে যার নেই। আর শুধু সম্ভাবনা হিসেবে বলা একটি মত: নবী ﷺ ও তাঁর উম্মত। এই মতভেদের একটা অংশ দাঁড়িয়ে আছে ছোট্ট একটি শব্দের ওপর, মা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Adam and Everyone After Him",
+          "bn": "আদম (আঃ) ও তাঁর পরের সবাই"
+        },
+        "p": [
+          {
+            "en": "The answer with the most names behind it is Adam (AS). At-Tabari carries it, with his chains, from Mujahid, Qatada, Abu Salih, ad-Dahhak and Sufyan: the father is Adam, and what he begot is his children. Al-Qurtubi's list adds al-Hasan. Ibn Kathir's is longer still, with Sa'id ibn Jubayr, as-Suddi, Khusayf and Shurahbil ibn Sa'd. Three brief commentaries mention nothing else. As-Sa'di writes only: Adam and his offspring. Al-Baghawi says the same, and al-Muyassar calls him the father of humankind.",
+            "bn": "সবচেয়ে বেশি নাম যে উত্তরের পেছনে, তা আদম (আঃ)। তাবারী নিজের সনদে এটি আনেন মুজাহিদ, কাতাদা, আবু সালিহ, দাহহাক ও সুফিয়ান থেকে: পিতা হলেন আদম, আর যা জন্ম দিয়েছেন তা তাঁর সন্তানেরা। কুরতুবীর তালিকায় যোগ হয় হাসানের নাম। ইবন কাসীরের তালিকা আরও লম্বা। সেখানে আছেন সাঈদ ইবন জুবাইর, সুদ্দী, খুসাইফ ও শুরাহবীল ইবন সা'দও। সংক্ষিপ্ত তিনটি তাফসীরে এ ছাড়া অন্য কোনো মতই নেই। সা'দী শুধু লেখেন: আদম ও তাঁর বংশধর। বাগাভীর কথাও তাই। আর মুয়াসসার আদমকে বলে মানবজাতির পিতা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws the line as far as it will go: his children \"from the inception of the world to the end of the world\". On this reading whoever recites the verse is also inside it. Al-Qurtubi records a narrower version with no name attached, that the oath is by Adam and the righteous among his descendants. The verse itself states no such condition. Whether words this general may be narrowed without a proof is a question at-Tabari takes up, and his answer comes further on.",
+            "bn": "মাআরিফুল কুরআন এই ধারাকে টেনে নেয় শেষ সীমা পর্যন্ত: দুনিয়ার শুরু থেকে শেষ পর্যন্ত আদমের যত সন্তান, সবাই। এ ব্যাখ্যায় যে মানুষ আয়াতটি পড়ছে, সে নিজেও আয়াতের ভেতরে। কুরতুবী একটি সংকীর্ণ মতও আনেন, কারও নাম না বলে: শপথটি আদমের, আর তাঁর বংশধরদের মধ্যে যাঁরা নেককার তাঁদের। আয়াতে এমন কোনো শর্তের উল্লেখ নেই। এত ব্যাপক একটি কথাকে প্রমাণ ছাড়া সংকীর্ণ করা যায় কি না, সে প্রশ্ন তাবারী তুলেছেন। তাঁর জবাব আসছে একটু পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the Houses to the Householder",
+          "bn": "ঘরবাড়ি থেকে ঘরের মানুষ"
+        },
+        "p": [
+          {
+            "en": "Why swear by these two, and why here? Ibn Kathir calls the view of Mujahid and those with him good and strong, and his reason is the order of the oaths. Allah had sworn by the Mother of Cities, which is dwellings. After it He swore by those who dwell in them: Adam, the father of mankind, and his children. First the place, then the people it is for. Read this way, 90:3 does not change the subject. It walks in through the gate that 90:1 opened.",
+            "bn": "এই দুজনের শপথ কেন, আর এখানেই বা কেন? মুজাহিদ ও তাঁর সঙ্গীদের মতটিকে ইবন কাসীর বলেন সুন্দর ও শক্তিশালী। তাঁর যুক্তি শপথের ক্রম। আল্লাহ আগে শপথ করেছেন উম্মুল কুরার, অর্থাৎ বসতির। তারপর শপথ করেছেন সেখানে যে বাস করে তার: মানবজাতির পিতা আদম ও তাঁর সন্তানদের। আগে জায়গা, তারপর সেই মানুষ, যাদের জন্য জায়গা। এভাবে পড়লে ৯০:৩ আয়াতে প্রসঙ্গ বদলায় না। ৯০:১ যে দরজা খুলেছিল, এ আয়াত সেই দরজা দিয়েই ভেতরে ঢোকে।"
+          },
+          {
+            "en": "Al-Qurtubi gives a different reason, drawn from what human beings are. Allah swore by them, he says, because they are the most wondrous thing He created on the face of the earth, for the clear expression, the speech and the planning found in them, and because the prophets and those who call to Allah are among them. Later this surah will itself point to a tongue and two lips, in 90:9. One reason follows the sequence of the verses and the other the nature of the creature, and a reader can hold both.",
+            "bn": "কুরতুবীর কারণটি আলাদা। তিনি তাকান মানুষের নিজের দিকে। তাঁর কথায়, আল্লাহ মানুষের শপথ করেছেন, কারণ জমিনের বুকে তাঁর সৃষ্টির মধ্যে সবচেয়ে বিস্ময়কর মানুষই। তার মধ্যে আছে মনের ভাব খুলে বলার শক্তি, কথা আর পরিকল্পনা। আর নবীরা এবং আল্লাহর পথে যাঁরা ডাকেন, তাঁরাও মানুষেরই মধ্যে। একটু পরে এ সূরা নিজেই ৯০:৯ আয়াতে জিহ্বা আর দুই ঠোঁটের কথা তুলবে। একটি কারণ আসে আয়াতের ক্রম থেকে, অন্যটি মানুষের গড়ন থেকে। পাঠক দুটিকেই একসঙ্গে রাখতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibrahim and His Line",
+          "bn": "ইবরাহীম (আঃ) ও তাঁর বংশ"
+        },
+        "p": [
+          {
+            "en": "Another group in at-Tabari has a single voice. Abu 'Imran al-Jawni was heard reciting the verse, and he said: Ibrahim and what he begot. Ibn Kathir records it too, noting that both at-Tabari and Ibn Abi Hatim transmit it. Al-Qurtubi then asks how far the word offspring reaches on this view. It may mean all the descendants of Ibrahim (AS), he says, or it may mean the Muslims among them. He leaves the two possibilities side by side.",
+            "bn": "তাবারীর আরেকটি দলে কণ্ঠ মাত্র একজনের। আবু ইমরান আল-জাওনীকে আয়াতটি পড়তে শোনা গেছে, আর তিনি বলেছেন: ইবরাহীম, আর যাদের তিনি জন্ম দিয়েছেন। ইবন কাসীরও মতটি আনেন, আর জানান যে তাবারী ও ইবন আবী হাতিম দুজনেই এটি বর্ণনা করেছেন। কুরতুবী এরপর ভাবেন, এ মতে বংশধর কথাটি কতদূর যায়। হতে পারে ইবরাহীম (আঃ)-এর সব বংশধর, হতে পারে তাঁদের মধ্যে যাঁরা মুসলিম। দুটি সম্ভাবনাই তিনি পাশাপাশি রেখে দেন।"
+          },
+          {
+            "en": "None of the commentaries read here says why Abu 'Imran thought of Ibrahim. What follows is our own observation, not theirs. The Qur'an ties him closely to this place. In 14:35 he prays for hadha al-balad, this city, the same phrase that closes 90:1 and 90:2, and in 14:37 he says that he has settled some of his offspring beside the sacred House. So his name sits easily in the surah. That shows the reading is fitting. It does not prove that he is the father meant.",
+            "bn": "আবু ইমরানের মনে ইবরাহীম (আঃ)-এর কথা কেন এল, এখানে দেখা কোনো তাফসীর তা বলে না। এবার যা বলা হচ্ছে তা আমাদের নিজেদের লক্ষ করা কথা, তাঁদের নয়। কুরআন তাঁকে এই জায়গার সঙ্গে গভীরভাবে জুড়ে দিয়েছে। ১৪:৩৫ আয়াতে তিনি দোয়া করেন হাযাল বালাদ, এই নগরের জন্য। ঠিক এই কথাতেই ৯০:১ ও ৯০:২ শেষ হয়েছে। আর ১৪:৩৭ আয়াতে তিনি বলেন, পবিত্র ঘরের পাশে তিনি তাঁর বংশের কিছু মানুষকে বসিয়ে এসেছেন। তাই এ সূরায় তাঁর নাম সহজেই মানিয়ে যায়। এতে বোঝা যায় ব্যাখ্যাটি মানানসই। তবে আয়াতে তাঁকেই বোঝানো হয়েছে, এতে তা প্রমাণ হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As General As He Made It",
+          "bn": "যেমন ব্যাপক, তেমনই থাকুক"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own choice is the widest. The correct view, he says, is that Allah swore by every father and his child, because He spoke of every father and what he begot in general terms. No one may narrow that down without a proof that has to be accepted, whether a report or an argument from reason. Here, he says, there is no report that singles anyone out, and no such proof. So the wording stays as general as Allah made it.",
+            "bn": "তাবারীর নিজের পছন্দ সবচেয়ে বিস্তৃত অর্থটি। তাঁর মতে সঠিক কথা হলো, আল্লাহ প্রত্যেক পিতা ও তার সন্তানের শপথ করেছেন, কারণ তিনি কথাটা বলেছেন সব পিতা আর তাদের সন্তানদের জন্য ব্যাপকভাবে। মেনে নিতেই হয় এমন প্রমাণ ছাড়া একে সংকীর্ণ করা চলে না, সে প্রমাণ কোনো বর্ণনা হোক বা যুক্তি। আর তিনি বলেন, এখানে কাউকে আলাদা করে দেখানোর মতো বর্ণনা নেই, তেমন কোনো প্রমাণও নেই। তাই আল্লাহ কথাটা যত ব্যাপক রেখেছেন, তা তত ব্যাপকই থাকবে।"
+          },
+          {
+            "en": "Al-Qurtubi gives this view to 'Atiyyah al-'Awfi, and says its sense is also related from Ibn 'Abbas (RA); at-Tabari has a chain in which Ibn 'Abbas says simply, he is the father and his child. Ibn Kathir, after praising the reading about Adam, says that the general one is possible too. So Ibn Kathir leans on the order of the oaths, and at-Tabari on the breadth of the words. This article does not choose between them. Adam and Ibrahim were both fathers, and the wide reading has room for both.",
+            "bn": "কুরতুবী এ মতটি দেন আতিয়্যা আল-আওফীর নামে। বলেন, একই অর্থের কথা ইবন আব্বাস (রাঃ) থেকেও বর্ণিত। তাবারীর একটি সনদে ইবন আব্বাসের কথাটা একেবারে সাদামাটা: তা হলো পিতা আর তার সন্তান। আদমকে নিয়ে মতটির প্রশংসা করার পর ইবন কাসীরও বলেন, ব্যাপক অর্থটিও সম্ভব। অর্থাৎ ইবন কাসীর ভর দেন শপথের ক্রমের ওপর, আর তাবারী শব্দের ব্যাপকতার ওপর। এ লেখা কোনো একটিকে বেছে নেয় না। আদম ও ইবরাহীম (আঃ) দুজনেই তো পিতা ছিলেন, ব্যাপক অর্থে দুজনেরই জায়গা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Letters, Three Jobs",
+          "bn": "দুই অক্ষরের তিন রকম কাজ"
+        },
+        "p": [
+          {
+            "en": "Arabic ma usually means what, and a child is a who. Al-Qurtubi answers with al-Farra': ma can serve for people. He compares 4:3, ma taba lakum, such women as please you, and 92:3, wa-ma khalaqa adh-dhakara wal-untha, where it refers to Allah, the Creator of the male and the female. On this footing ma walad is simply whom he begot. That is how the readings about Adam, Ibrahim and every father all take it. The reflection on 92:3 follows this use of ma further.",
+            "bn": "আরবিতে মা বলতে সাধারণত বোঝায় যা, অথচ সন্তান তো মানুষ, তার জন্য চাই যে বা যাকে। কুরতুবী জবাব দেন ফাররার কথা দিয়ে: মানুষের বেলায়ও মা চলে। উদাহরণ ৪:৩ আয়াতের মা তাবা লাকুম, যে নারীরা তোমাদের ভালো লাগে। আরেকটি ৯২:৩ আয়াতের ওয়া মা খালাকায যাকারা ওয়াল উনসা, যেখানে উদ্দেশ্য আল্লাহ নিজে, নর ও নারীর স্রষ্টা। এই হিসাবে মা ওয়ালাদ মানে সোজাসুজি যাকে সে জন্ম দিয়েছে। আদম, ইবরাহীম কিংবা সব পিতা, এই তিন ব্যাখ্যাতেই শব্দটি এভাবে নেওয়া হয়েছে। মা শব্দের এ ব্যবহার নিয়ে আরও কথা আছে ৯২:৩ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Al-Qurtubi records two more possibilities. In one, ma joins the verb after it to make a verbal noun, as in 91:5, wa-s-sama'i wa-ma banaha. The sense is then a father and his begetting, so the oath falls on the father and on the coming of the child. In the other, ma means not. The same two words, ma walad, then say the opposite: one who has not begotten. That reading has early names behind it, and it deserves a section to itself.",
+            "bn": "কুরতুবী আরও দুটি সম্ভাবনা আনেন। একটিতে মা তার পরের ক্রিয়ার সঙ্গে মিলে কাজের নাম হয়ে যায়, যেমন ৯১:৫ আয়াতের ওয়াস সামাই ওয়া মা বানাহা। তখন অর্থ দাঁড়ায় পিতা ও তার জন্মদান। শপথ তখন পিতার, আর সন্তান আসার ঘটনাটির। অন্যটিতে মা মানে না। সেই একই দুই শব্দ, মা ওয়ালাদ, তখন বলে উল্টো কথা: যে জন্ম দেয়নি। এ ব্যাখ্যার পেছনে প্রথম যুগের কয়েকজনের নাম আছে, তাই এর জন্য আলাদা জায়গা দরকার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One With No Child",
+          "bn": "যার কোলে সন্তান নেই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reports through 'Ikrimah that Ibn 'Abbas (RA) said: the father is he who begets, and ma walad is the 'aqir, the person to whom no child is born. A second chain words it as the 'aqir and the woman who gives birth, and 'Ikrimah's own words are the same. Ibn Kathir also has a version from 'Ikrimah with the two roles exchanged. Al-Qurtubi adds the name of Sa'id ibn Jubayr, whom Ibn Kathir lists under the reading about Adam.",
+            "bn": "তাবারী ইকরিমার সূত্রে ইবন আব্বাস (রাঃ)-এর কথা আনেন: পিতা সে, যে জন্ম দেয়। আর মা ওয়ালাদ হলো আকির, মানে যে মানুষের ঘরে সন্তান জন্মায় না। আরেকটি সনদে কথাটা এসেছে এভাবে: আকির, আর যে নারী জন্ম দেয়। ইকরিমার নিজের কথাও হুবহু তাই। ইবন কাসীরের কাছে ইকরিমার আরেকটি বর্ণনা আছে, যেখানে দুজনের জায়গা অদলবদল হয়ে গেছে। কুরতুবী এ মতে সাঈদ ইবন জুবাইরের নামও যোগ করেন, যদিও ইবন কাসীর তাঁকে রাখেন আদমকে নিয়ে মতটির তালিকায়।"
+          },
+          {
+            "en": "Al-Qurtubi calls this reading far-fetched. It works only if a missing word is supplied, he says, so that the phrase becomes and a father and the one who did not beget, and the grammarians of Basra do not allow that. The reason he gives is one of grammar. What the report preserves is still worth hearing: as it is told from Ibn 'Abbas (RA), one oath of Allah holds the person who has children and the person who has none, side by side. Nothing in the report's words places either above the other.",
+            "bn": "কুরতুবীর চোখে এ ব্যাখ্যা দূরের। তিনি বলেন, একটি উহ্য শব্দ ধরে না নিলে এটি দাঁড়ায় না। তখন বাক্যটা হতে হয়: এক পিতা, আর সে যে জন্ম দেয়নি। বসরার ব্যাকরণবিদেরা এভাবে শব্দ উহ্য রাখা মানেন না। যে কারণ তিনি দেন, তা ব্যাকরণের। তবু বর্ণনাটি যা ধরে রেখেছে, তা শোনার মতো। ইবন আব্বাস (রাঃ) থেকে যেভাবে কথাটা এসেছে, তাতে আল্লাহর একই শপথে পাশাপাশি আছে যার সন্তান আছে সে, আর যার নেই সেও। বর্ণনার কোনো শব্দ একজনকে অন্যজনের ওপরে রাখে না।"
+          },
+          {
+            "en": "Anyone for whom this verse touches a sore place may note that on every wide reading they are already in it, as somebody's child. The reflection on 42:50 shows that childlessness is a portion and not a verdict. A narration in Abu Dawud (4970), which does not mention this verse, is tender here. 'A'ishah (RA) said that all her fellow-wives had a kunyah, a name as mother of someone. The Prophet ﷺ told her to take hers from 'Abdullah (RA), her sister's son, whom he called her son. Abu Dawud gives no grading there.",
+            "bn": "এ আয়াত যাঁর মনের কোনো ব্যথার জায়গা ছুঁয়ে যায়, তিনি খেয়াল করতে পারেন: ব্যাপক অর্থগুলোর প্রতিটিতে তিনি আগে থেকেই আছেন, কারও সন্তান হিসেবে। সন্তান না থাকা আল্লাহর এক বণ্টন, কারও ওপর রায় নয়, ৪২:৫০ আয়াতের লেখায় তা দেখানো হয়েছে। আবু দাউদের (৪৯৭০) একটি বর্ণনা এখানে মন ছুঁয়ে যায়, যদিও তাতে এ আয়াতের উল্লেখ নেই। আয়েশা (রাঃ) বললেন, নবী ﷺ-এর অন্য স্ত্রীদের সবার কুনিয়াত আছে, মানে অমুকের মা বলে একটি ডাকনাম। নবী ﷺ তাঁকে বললেন বোনের ছেলে আবদুল্লাহ (রাঃ)-এর নামে কুনিয়াত নিতে, আর আবদুল্লাহকে বললেন আয়েশারই ছেলে। আবু দাউদ সেখানে কোনো মান উল্লেখ করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As a Father Teaches",
+          "bn": "পিতা যেভাবে শেখান"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi ends with a suggestion from al-Mawardi. The father may be the Prophet ﷺ, since he was mentioned just before, and what he begot may be his community. Allah would then have sworn by him and his community after swearing by his city, to honour him all the more. Al-Mawardi puts it forward as something the words could bear, and none of the other commentaries read here mentions it. His support is a saying in which the Prophet ﷺ compares himself to a father.",
+            "bn": "কুরতুবী আলোচনা শেষ করেন মাওয়ার্দীর একটি প্রস্তাব দিয়ে। পিতা হতে পারেন নবী ﷺ, কারণ ঠিক আগেই তাঁর কথা এসেছে। আর যা জন্ম দিয়েছেন তা হতে পারে তাঁর উম্মত। তাহলে আল্লাহ তাঁর নগরের শপথ করার পর তাঁর নিজের ও তাঁর উম্মতের শপথ করেছেন, তাঁর সম্মান আরও বাড়িয়ে দিতে। মাওয়ার্দী একে বলেন শব্দগুলোর একটি সম্ভাব্য অর্থ। এখানে দেখা অন্য কোনো তাফসীরে এ মত নেই। তাঁর ভরসা একটি হাদীস, যেখানে নবী ﷺ নিজেকে পিতার সঙ্গে তুলনা করেছেন।"
+          },
+          {
+            "en": "That saying is in an-Nasa'i (40) and Abu Dawud (8), both from Abu Hurayrah (RA), and al-Qurtubi gives it in the wording found in Abu Dawud. In it the Prophet ﷺ tells those he is teaching that he is to them as a father is. He then goes straight on to the manners of relieving oneself, such as not facing the qiblah there. Al-Mawardi's point rests only on the comparison with a father. Neither collector gives a grading there, and the hadith does not mention this verse; al-Mawardi brought the two together.",
+            "bn": "হাদীসটি আছে নাসাঈ (৪০) ও আবু দাউদে (৮), দুই জায়গাতেই আবু হুরায়রা (রাঃ) থেকে। কুরতুবী যে শব্দে এটি এনেছেন, তা আবু দাউদের বর্ণনার শব্দ। সেখানে নবী ﷺ যাঁদের শেখাচ্ছেন তাঁদের বলেন, তিনি তাঁদের কাছে পিতার মতো। তারপর সোজা চলে যান প্রাকৃতিক প্রয়োজন সারার আদবে, যেমন সে সময় কিবলার দিকে মুখ না করা। মাওয়ার্দীর কথাটি দাঁড়িয়ে আছে শুধু পিতার সঙ্গে ওই তুলনার ওপর। দুই সংকলকের কেউই সেখানে কোনো মান উল্লেখ করেননি। হাদীসটিতে এ আয়াতের কথাও নেই, দুটিকে পাশাপাশি এনেছেন মাওয়ার্দী।"
+          },
+          {
+            "en": "The likeness needs its limit. In 33:40 the Qur'an says that Muhammad ﷺ is not the father of any of your men, so what the hadith describes is the care of a father and not a tie of blood. It also shows what that care looks like. He teaches grown people about the most private and ordinary of needs, and he does not treat the subject as beneath him. Whatever one makes of al-Mawardi's suggestion, that is a picture of fatherhood any parent or teacher can learn from.",
+            "bn": "তুলনাটির একটা সীমাও আছে। ৩৩:৪০ আয়াতে কুরআন বলে, মুহাম্মাদ ﷺ তোমাদের কোনো পুরুষের পিতা নন। তাই হাদীসে যা আছে তা পিতার যত্নের কথা, রক্তের সম্পর্কের নয়। সেই যত্ন দেখতে কেমন, হাদীসটি তাও দেখায়। বড় মানুষদের তিনি শেখাচ্ছেন সবচেয়ে একান্ত, সবচেয়ে সাধারণ প্রয়োজনের কথা। বিষয়টিকে তিনি নিজের জন্য ছোট মনে করছেন না। মাওয়ার্দীর মতটি কেউ নিক বা না নিক, পিতৃত্বের এই ছবি থেকে যেকোনো মা-বাবা বা শিক্ষক শিখতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Birth Leads Into",
+          "bn": "জন্মের পরে যে পথ"
+        },
+        "p": [
+          {
+            "en": "Every reading leads to the same answer: We have certainly created man in hardship. Parent and child are where that hardship is first met. On 90:4 Ibn Kathir passes on a remark of Mujahid, who cites 46:15, on the mother who bears her child with hardship and gives birth to him with hardship. So the surah swears by the pair before it speaks of the toil they share. That link is ours to notice, and the article on 90:4 takes up the toil itself.",
+            "bn": "যে ব্যাখ্যাই নেওয়া হোক, সব কটি গিয়ে পৌঁছায় একই জবাবে: নিশ্চয়ই আমি মানুষকে সৃষ্টি করেছি কষ্টের মধ্যে। সেই কষ্টের সঙ্গে প্রথম দেখা হয় মা-বাবা আর সন্তানের ঘরেই। ৯০:৪ আয়াতে ইবন কাসীর মুজাহিদের একটি কথা আনেন। মুজাহিদ সেখানে ৪৬:১৫ আয়াত টানেন, যেখানে মা কষ্ট করে সন্তানকে গর্ভে ধরেন আর কষ্ট করেই জন্ম দেন। অর্থাৎ যে কষ্ট দুজনে ভাগ করে নেয়, তার কথা বলার আগেই সূরা দুজনের শপথ করেছে। এই যোগসূত্র আমাদের নিজেদের লক্ষ করা। কষ্টের আলোচনাটা আছে ৯০:৪ আয়াতের লেখায়।"
+          },
+          {
+            "en": "The verse leaves the father unnamed, and that is a lesson in itself. It gives no one a lineage to boast of, and no licence to belittle a person for their family, for a parent they never knew, or for having no child. Some readers carry gratitude into this verse and some carry grief, and it has room for both. What can be done today is small: make a du'a for those you came from, and do one kind thing for someone younger who is learning from you.",
+            "bn": "আয়াতটি পিতার নাম বলেনি, আর সেটাই এক শিক্ষা। বংশ নিয়ে গর্ব করার কিছু এখানে কারও হাতে তুলে দেওয়া হয়নি। কারও পরিবার দেখে, কেউ মা-বাবাকে কখনো চিনতে পারেনি বলে, কিংবা কারও সন্তান নেই বলে তাকে ছোট করার অনুমতিও এ আয়াত দেয় না। কেউ এ আয়াতের কাছে আসেন কৃতজ্ঞতা নিয়ে, কেউ আসেন দুঃখ নিয়ে। এখানে দুজনেরই জায়গা আছে। আজ করার মতো কাজ ছোট: যাঁদের থেকে এসেছেন তাঁদের জন্য দোয়া করুন, আর বয়সে ছোট যে মানুষটি আপনাকে দেখে শিখছে, তার জন্য একটা ভালো কাজ করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "90:4": {
     "sections": [
       {
