@@ -16367,6 +16367,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:162": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where Al-Baqarah Words It Otherwise",
+          "bn": "সূরা বাকারার ভাষ্যে যা আলাদা"
+        },
+        "p": [
+          {
+            "en": "In 7:161 the Children of Israel are given a town, a word to say, hitta, and a gate to enter bowing. This verse tells what some of them did with the word, and what followed. Al-Baqarah tells it too, at 2:59, and the reflection on 2:58 and 2:59 covers the scene as a whole. Al-Qurtubi says here that the meanings and rulings have already been given under al-Baqarah, and Ma'arif al-Qur'an sends its reader back there as well. So their comments on 2:59 are used below, and named as such.",
+            "bn": "৭:১৬১ আয়াতে বনী ইসরাঈল পেয়েছিল একটা জনপদ, বলার জন্য একটা কথা, হিত্তা, আর নত হয়ে ঢোকার একটা দরজা। সেই কথাটা নিয়ে তাদের কেউ কেউ কী করল আর তার ফল কী হলো, আমাদের আয়াত তা-ই বলে। সূরা বাকারাতেও ঘটনাটা আছে, ২:৫৯ আয়াতে। পুরো দৃশ্যটির আলোচনা রয়েছে ২:৫৮ ও ২:৫৯ আয়াতের লেখায়। কুরতুবী এখানে বলেন, এর অর্থ ও বিধান সূরা বাকারায় বলা হয়ে গেছে। মাআরিফুল কুরআনও পাঠককে সেখানেই ফেরত পাঠায়। তাই নিচে ২:৫৯ আয়াতে তাঁদের কথাও আনা হয়েছে, আর কোনটি সেখানকার তা বলে দেওয়া হয়েছে।"
+          },
+          {
+            "en": "Set side by side, the two verses differ in four places. This verse adds minhum, among them. It says arsalna, We sent, where al-Baqarah has anzalna, We sent down. It says 'alayhim, upon them, where al-Baqarah repeats the full phrase, upon those who wronged; on that repetition al-Qurtubi says, at 2:59, that it shows how grave the matter was. And it ends on yazlimun, they were doing wrong, where al-Baqarah ends on yafsuqun, they were disobeying. The commentaries read here do not compare the two endings.",
+            "bn": "দুটি আয়াত পাশাপাশি রাখলে চারটি জায়গায় তফাত চোখে পড়ে। আমাদের আয়াতে বাড়তি আছে মিনহুম, তাদের মধ্য থেকে। এখানে আরসালনা, আমি পাঠালাম; বাকারায় আনযালনা, আমি নামালাম। এখানে আলাইহিম, তাদের উপর; বাকারায় পুরো কথাটাই আবার আসে, যারা যুলুম করেছিল তাদের উপর। সেই পুনরাবৃত্তি নিয়ে কুরতুবী ২:৫৯ আয়াতে বলেন, ব্যাপারটা কত গুরুতর তা বোঝাতেই এমন বলা। আর এখানে শেষ শব্দ ইয়াযলিমুন, তারা যুলুম করত; বাকারায় ইয়াফসুকুন, তারা নাফরমানি করত। এখানে পড়া তাফসীরগুলো এই দুই সমাপ্তির তুলনা করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Some Changed It, Not Everyone",
+          "bn": "মিনহুম: ছোট শব্দ, বড় সীমা"
+        },
+        "p": [
+          {
+            "en": "Fa-baddala alladhina zalamu minhum: those who wronged among them changed. As-Sa'di explains the restriction at 2:59, where he supplies the very word that al-A'raf prints. Allah did not say simply, so they changed, he writes, because not all of them had changed it. The sentence therefore has a boundary inside it. A people stood at that gate, and the verse charges some of them. Three verses earlier, 7:159 has already spoken of a community among the people of Musa (AS) who guide by the truth and do justice by it.",
+            "bn": "ফাবাদ্দালাল্লাযীনা যালামূ মিনহুম: তাদের মধ্যে যারা যুলুম করেছিল, তারা বদলে ফেলল। এই সীমা টানার কারণ সা'দী বলেন ২:৫৯ আয়াতে। যে শব্দটি সূরা আ'রাফে লেখাই আছে, সেখানে তিনি সেটিই জুড়ে দেন। তিনি লেখেন, আল্লাহ শুধু 'তারা বদলাল' বলেননি, কারণ তাদের সবাই বদলায়নি। বাক্যের ভেতরেই তাহলে একটা সীমারেখা আছে। দরজার সামনে দাঁড়িয়েছিল গোটা একটা জাতি, আর আয়াত অভিযুক্ত করছে তাদের কিছু লোককে। তিনটি আয়াত আগে ৭:১৫৯ আয়াত জানিয়েই রেখেছে, মূসা (আঃ)-এর জাতির মধ্যে একদল আছে যারা সত্য দিয়ে পথ দেখায় আর তা দিয়েই ইনসাফ করে।"
+          },
+          {
+            "en": "What made them those who wronged? At-Tabari, on this verse, says they were those among them who disbelieved in Allah, and al-Muyassar repeats him. On 2:59 at-Tabari keeps nearer to the word itself: they did what was not theirs to do. Al-Baghawi, also on 2:59, says that it was themselves they wronged. As-Sa'di describes the attitude: they disobeyed Allah and made light of His command. Between them these glosses name a refusal, a trespass, a self-inflicted loss and a shrug. None of them treats it as a slip of the tongue.",
+            "bn": "কী কারণে তারা যুলুমকারী হলো? এ আয়াতে তাবারী বলেন, এরা তাদের মধ্যকার সেই লোক, যারা আল্লাহকে অস্বীকার করেছিল। মুয়াসসারও একই কথা বলেন। ২:৫৯ আয়াতে তাবারী শব্দটির আরও কাছে থাকেন: যে কাজ করার অধিকার তাদের ছিল না, তারা তা-ই করেছে। বাগাভীও ২:৫৯ আয়াতে বলেন, যুলুমটা তারা করেছে নিজেদের উপর। সা'দী ধরিয়ে দেন মনের ভাবটা: তারা আল্লাহর নাফরমানি করেছে আর তাঁর আদেশকে হালকা করে দেখেছে। সব মিলিয়ে পাওয়া যায় অস্বীকার, সীমা পেরোনো, নিজের ক্ষতি আর তাচ্ছিল্য। মুখ ফসকে বেরিয়ে যাওয়া কথা বলে কেউই একে ধরেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wheat, Barley, and a Hair",
+          "bn": "গম, যব আর একটা চুল"
+        },
+        "p": [
+          {
+            "en": "Qawlan ghayra alladhi qila lahum: a saying other than what had been said to them. The verse leaves the saying untold; the reports supply it. Abu Hurayra (RA) relates from the Prophet ﷺ that both the word and the manner of entry were changed, and that what they said was some nonsense about a grain in a hair. Al-Bukhari (4479, 4641) and Muslim (3015) record it, and the wording is in the reflection on 2:58 and 2:59. At-Tirmidhi (2956) ties it to the very clause about the changed word, and grades it hasan sahih.",
+            "bn": "কাওলান গাইরাল্লাযী কীলা লাহুম: তাদের যা বলা হয়েছিল, তা বাদে অন্য এক কথা। কথাটা কী, আয়াত তা বলে না, বলে বর্ণনাগুলো। আবু হুরায়রা (রাঃ) নবী ﷺ থেকে বর্ণনা করেন, তারা শব্দটাও বদলেছিল, ঢোকার ভঙ্গিও। আর মুখে যা বলেছিল তা চুলের ভেতর দানা নিয়ে এক অর্থহীন কথা। হাদীসটি আছে বুখারী (৪৪৭৯, ৪৬৪১) ও মুসলিমে (৩০১৫)। এর ভাষ্য রয়েছে ২:৫৮ ও ২:৫৯ আয়াতের আলোচনায়। তিরমিযী (২৯৫৬) একে কথা বদলানোর এই বাক্যাংশের সঙ্গেই যুক্ত করেছেন, আর এর মান বলেছেন হাসান সহীহ।"
+          },
+          {
+            "en": "The other reports vary in detail. At-Tabari, here, has them say wheat in a barleycorn. Ibn Kathir gives two routes from Ibn Mas'ud (RA): in one, wheat, a red grain with a barleycorn in it; in the other, words in another tongue which in Arabic come to a grain of red wheat, pierced, with a black hair in it. From Ibn 'Abbas (RA), through Sa'id, comes the single word hinta, wheat. Ibn Kathir adds that the like is related from 'Ata', Mujahid, 'Ikrima, ad-Dahhak, al-Hasan, Qatada, ar-Rabi' ibn Anas and Yahya ibn Rafi'.",
+            "bn": "অন্য বর্ণনাগুলোতে খুঁটিনাটি আলাদা। এ আয়াতে তাবারীর ভাষায় তারা বলেছিল, যবের দানার ভেতরে গম। ইবন কাসীর ইবন মাসউদ (রাঃ) থেকে দুটি সূত্র আনেন। একটিতে আছে: গম, লাল একটা দানা, তার ভেতরে যবের দানা। অন্যটিতে আছে ভিন্ন এক ভাষার কিছু শব্দ, আরবিতে যার মানে দাঁড়ায় ছিদ্র করা লাল গমের দানা, তার ভেতরে একটা কালো চুল। সাঈদের মাধ্যমে ইবন আব্বাস (রাঃ) থেকে আসে একটিই শব্দ, হিনতা, গম। ইবন কাসীর জানান, এমন বর্ণনা আছে আতা, মুজাহিদ, ইকরিমা, দাহহাক, হাসান, কাতাদা, রাবী ইবন আনাস ও ইয়াহইয়া ইবন রাফি' থেকেও।"
+          },
+          {
+            "en": "Ibn Zayd, whom at-Tabari quotes on 2:59, lets us hear the tone. They mocked Musa (AS), he says: hitta, hitta, what is hitta? And they said to one another, wheat. The reports do not agree on the grain, the hair or the language, and nothing in the verse turns on choosing between them. They agree on what matters. The word they had been given was a request to Allah. The words they put in its place were about food, and they were said for a laugh.",
+            "bn": "২:৫৯ আয়াতে তাবারী ইবন যায়দের যে কথা আনেন, তাতে গলার সুরটাও শোনা যায়। তিনি বলেন, তারা মূসা (আঃ)-কে নিয়ে ঠাট্টা করেছিল: হিত্তা, হিত্তা, হিত্তা আবার কী? আর একে অন্যকে বলেছিল, গম। দানা, চুল বা ভাষা নিয়ে বর্ণনাগুলো এক নয়, আর কোনো একটা বেছে নেওয়ার উপর আয়াতের অর্থ নির্ভরও করে না। আসল জায়গায় সবাই এক। যে কথা তাদের দেওয়া হয়েছিল, তা ছিল আল্লাহর কাছে চাওয়া। তার জায়গায় যা বসাল, তা খাবারের কথা, আর বলা হয়েছিল হাসির জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Letter Too Many",
+          "bn": "একটা বাড়তি অক্ষর"
+        },
+        "p": [
+          {
+            "en": "Between hitta and hinta there is one letter, a nun. Al-Qurtubi notices it in his comment on 2:59. They were told to say hitta and said hinta; they added one letter to the speech, and met with the affliction they met with. He takes from it a warning that adding to the religion and inventing in the sacred law is of grave danger and great harm. Then he measures: all this came of changing a word that expressed repentance, and speech is less than action, so what of changing and altering in deeds?",
+            "bn": "হিত্তা আর হিনতার মাঝে তফাত একটিমাত্র অক্ষরের, নূন। ২:৫৯ আয়াতের আলোচনায় কুরতুবী তা লক্ষ করেন। বলতে বলা হয়েছিল হিত্তা, তারা বলল হিনতা। কথায় একটা অক্ষর বাড়াল, আর যে বিপদে পড়ার তাতে পড়ল। এখান থেকে তিনি সতর্ক করেন: দীনের মধ্যে কিছু বাড়ানো, শরীয়তে নতুন কিছু বানানো খুবই বিপজ্জনক আর ভীষণ ক্ষতিকর। তারপর তিনি ওজন করে দেখান। তওবার অর্থ বহন করে এমন একটা শব্দ বদলানোতেই এত কিছু হলো। কথা তো কাজের চেয়ে ছোট। তাহলে কাজে রদবদল করলে কী হবে?"
+          },
+          {
+            "en": "As-Sa'di, on our verse, reasons from the other end. They changed the saying although it was easy and light; so that they changed the deed is less surprising still, and that is why they went in dragging themselves along. For al-Qurtubi the small change warns of larger ones. For as-Sa'di it explains a larger change that had already happened. Both are speaking of people who altered a command in order to belittle it. That should be remembered before the warning is turned on a fellow believer who stumbles over a word, or who is still learning how to say it.",
+            "bn": "আমাদের আয়াতে সা'দী যুক্তি দেন উল্টো দিক থেকে। কথাটা ছিল সহজ আর হালকা, তবু তারা সেটা বদলেছে। কাজ বদলে ফেলা তাহলে আরও স্বাভাবিক, আর সে কারণেই তারা শরীর হেঁচড়ে ঢুকেছিল। কুরতুবীর কাছে ছোট বদল বড় বদলের হুঁশিয়ারি। সা'দীর কাছে তা ঘটে যাওয়া আরেক বদলের ব্যাখ্যা। দুজনেই বলছেন এমন লোকের কথা, যারা আদেশকে তুচ্ছ করতে গিয়ে তা পাল্টেছিল। এ হুঁশিয়ারি কোনো মুমিন ভাই বা বোনের দিকে তাক করার আগে কথাটা মনে রাখা দরকার। কেউ হয়তো শব্দে হোঁচট খাচ্ছেন, কেউ হয়তো এখনো বলতে শিখছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heads Kept High at the Gate",
+          "bn": "দরজায় যে মাথা নিচু হয়নি"
+        },
+        "p": [
+          {
+            "en": "The verse mentions only the saying. The commentators add the body, because the hadith does. Ibn Kathir gathers it up: what the commentators say, and what the context points to, is that they exchanged Allah's command to be humble in word and in deed. Told to enter bowing, they came in dragging themselves on their seats with their heads raised. Told to ask that their sins be put down from them, they mocked. This, he writes, is the furthest that opposition and stubbornness can go, and for it Allah sent down His punishment.",
+            "bn": "আয়াত শুধু কথাটারই উল্লেখ করে। শরীরের ভঙ্গি যোগ করেন তাফসীরকারেরা, কারণ হাদীসে তা আছে। ইবন কাসীর সবটা গুছিয়ে আনেন। তাফসীরকারেরা যা বলেছেন আর প্রসঙ্গ যা দেখায়, তার সার হলো, কথায় ও কাজে বিনীত হওয়ার যে আদেশ আল্লাহ দিয়েছিলেন, তারা তা পাল্টে দিয়েছে। বলা হয়েছিল নত হয়ে ঢুকতে, তারা ঢুকল মাথা উঁচু রেখে, নিতম্বে ভর দিয়ে শরীর হেঁচড়ে। বলা হয়েছিল গুনাহ ঝরিয়ে দেওয়ার প্রার্থনা করতে, তারা করল ঠাট্টা। তিনি লেখেন, বিরোধিতা আর একগুঁয়েমি এর চেয়ে বেশি দূর যেতে পারে না। আর এজন্যই আল্লাহ তাদের উপর তাঁর শাস্তি নামিয়েছিলেন।"
+          },
+          {
+            "en": "Mujahid, in at-Tabari's reports on 2:59, adds that the gate had been lowered for them so that they would bow their heads, and still they would not. If so, even the doorway was helping them obey. Going in humbly would have been the natural way through; keeping the head up took effort and a stranger posture. At-Tabari also carries from Qatada and al-Hasan that they entered in a way other than the one they had been commanded. Word and body had been asked to say one thing together, and both were made to say another.",
+            "bn": "২:৫৯ আয়াতে তাবারীর আনা বর্ণনায় মুজাহিদ আরেকটু যোগ করেন। দরজাটা তাদের জন্য নিচু করে দেওয়া হয়েছিল, যেন তারা মাথা নোয়ায়। তবু তারা নোয়ায়নি। তা-ই যদি হয়, তাহলে দরজাটাও তাদের আদেশ মানতে সাহায্য করছিল। নত হয়ে ঢোকাই ছিল স্বাভাবিক পথ। মাথা উঁচু রাখতে বরং কষ্ট করতে হয়েছে, অদ্ভুত এক ভঙ্গি ধরতে হয়েছে। কাতাদা ও হাসান থেকেও তাবারী বর্ণনা করেন, যেভাবে ঢুকতে আদেশ ছিল, তারা ঢুকেছিল অন্যভাবে। মুখ আর শরীরকে একসঙ্গে একটাই কথা বলতে বলা হয়েছিল। দুটোকে দিয়েই তারা বলাল অন্য কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rijz, and What It Names",
+          "bn": "রিজয শব্দে কী বোঝায়"
+        },
+        "p": [
+          {
+            "en": "Fa-arsalna 'alayhim rijzan mina as-sama': so We sent upon them a rijz from the sky. At-Tabari, al-Baghawi and al-Muyassar all gloss it here with one word, punishment. Ibn Kathir relates through ad-Dahhak that Ibn 'Abbas (RA) said that everything in the Book of Allah called rijz means punishment, and he lists Mujahid, Abu Malik, as-Suddi, al-Hasan and Qatada as saying the same. Abu al-'Aliya's answer was different: rijz is anger. The first names what reached the people. The second names what it came from.",
+            "bn": "ফাআরসালনা আলাইহিম রিজযাম মিনাস সামা: তাই আমি তাদের উপর আকাশ থেকে রিজয পাঠালাম। তাবারী, বাগাভী ও মুয়াসসার তিনজনই এখানে এক শব্দে অর্থ করেন, আযাব। ইবন কাসীর দাহহাকের সূত্রে ইবন আব্বাস (রাঃ)-এর কথা আনেন: আল্লাহর কিতাবে যেখানেই রিজয আছে, তার মানে আযাব। একই কথা বলেছেন বলে তিনি নাম নেন মুজাহিদ, আবু মালিক, সুদ্দী, হাসান ও কাতাদার। আবুল আলিয়ার উত্তর ছিল আলাদা: রিজয মানে গযব, ক্রোধ। প্রথম অর্থ বলে মানুষের উপর কী এসে পড়ল। দ্বিতীয়টি বলে তা এল কোথা থেকে।"
+          },
+          {
+            "en": "Others were more specific. Sa'id ibn Jubayr said it was plague. Ash-Sha'bi said it was either plague or hail; the second word, printed without vowels, can also be read as cold. As-Sa'di leaves the door open: a severe punishment, whether plague or some other punishment from the sky. Ibn Kathir then brings the hadith of Usama (RA), in which the Prophet ﷺ calls plague a rijz by which people before this community were punished. Al-Bukhari (3473) and Muslim (2218) record it, and its wording, too, is given in the reflection on 2:58 and 2:59.",
+            "bn": "কেউ কেউ আরও নির্দিষ্ট করে বলেছেন। সাঈদ ইবন জুবাইরের মতে এটি ছিল প্লেগ। শা'বী বলেছেন, হয় প্লেগ, নয়তো শিলাবৃষ্টি। দ্বিতীয় শব্দটি ছাপা হয়েছে হরকত ছাড়া, তাই একে 'ঠান্ডা' অর্থেও পড়া যায়। সা'দী পথটা খোলা রাখেন: কঠিন আযাব, তা প্লেগ হতে পারে, আকাশ থেকে আসা অন্য কোনো শাস্তিও হতে পারে। এরপর ইবন কাসীর উসামা (রাঃ)-এর হাদীস আনেন। সেখানে নবী ﷺ প্লেগকে বলেছেন রিজয, যা দিয়ে এ উম্মতের আগের মানুষদের শাস্তি দেওয়া হয়েছিল। হাদীসটি আছে বুখারী (৩৪৭৩) ও মুসলিমে (২২১৮)। এর ভাষ্যও দেওয়া আছে ২:৫৮ ও ২:৫৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Leaning, Not a Certainty",
+          "bn": "মন ঝোঁকে, নিশ্চিত হয় না"
+        },
+        "p": [
+          {
+            "en": "Does that hadith settle what fell on them? At-Tabari takes up the question at 2:59, and his answer is a model of care. It may have been plague, he says, and it may have been something else. Neither the apparent sense of the Qur'an nor an established report from the Messenger ﷺ shows which kind it was. So the right thing is to say what Allah said: We sent down on them a rijz from the sky for their disobedience. On Pharaoh's people, at 7:134, he stops at the same line.",
+            "bn": "তাদের উপর কী নেমেছিল, ওই হাদীসে কি তার মীমাংসা হয়ে যায়? প্রশ্নটা তাবারী ধরেন ২:৫৯ আয়াতে, আর তাঁর উত্তর সতর্কতার এক নমুনা। তিনি বলেন, তা প্লেগ হতে পারে, আবার অন্য কিছুও হতে পারে। কোন ধরনের আযাব ছিল, কুরআনের প্রকাশ্য অর্থে তার কোনো প্রমাণ নেই, রাসূল ﷺ থেকে প্রমাণিত কোনো বর্ণনাতেও নেই। তাই আল্লাহ যা বলেছেন সেটুকু বলাই ঠিক: তাদের নাফরমানির কারণে আমি তাদের উপর আকাশ থেকে রিজয নামালাম। ৭:১৩৪ আয়াতে ফেরাউনের লোকদের বেলাতেও তিনি এই সীমাতেই থামেন।"
+          },
+          {
+            "en": "At 2:59, though, he goes a step further and says so openly. His heart leans to Ibn Zayd's view that it was plague, because the Prophet ﷺ called plague a rijz that punished a people before us. Yet he will not say that it was certainly so. The report does not make clear which nation was meant, and those punished by plague may have been others than the people of this verse. He tells the reader what he thinks likely, and why, and where his knowledge stops. A view can be held that way without being passed off as revelation.",
+            "bn": "তবে ২:৫৯ আয়াতে তিনি আর এক ধাপ এগোন, আর তা খোলাখুলিই বলেন। ইবন যায়দের মত ছিল, এটি প্লেগ। তাবারীর মন সেদিকেই ঝোঁকে, কারণ নবী ﷺ প্লেগকে বলেছেন রিজয, যা দিয়ে আমাদের আগের এক জাতিকে শাস্তি দেওয়া হয়েছিল। তবু নিশ্চিত করে তিনি তা বলবেন না। বর্ণনাটিতে স্পষ্ট নয় কোন জাতির কথা বলা হচ্ছে। প্লেগে যারা শাস্তি পেয়েছিল, তারা এ আয়াতের লোক না-ও হতে পারে। কোনটা তাঁর কাছে সম্ভাব্য, কেন, আর তাঁর জানা কোথায় শেষ, তিনটিই তিনি পাঠককে জানিয়ে দেন। মত এভাবেও রাখা যায়, তাকে ওহী বলে চালাতে হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wrong as a Running Habit",
+          "bn": "যুলুম যখন অভ্যাস"
+        },
+        "p": [
+          {
+            "en": "Bima kanu yazlimun: for the wrong that they were doing. Al-Qurtubi reads ma with its verb as a noun, because of their wrongdoing. At-Tabari spells out what it covered: they kept changing what they were commanded, doing other than Allah had told them to do and saying other than He had told them to say. As-Sa'di guards the other side of the sentence. Allah did not wrong them by punishing them, he writes; it came only because they used to leave obedience for disobedience, with no necessity driving them to it.",
+            "bn": "বিমা কানূ ইয়াযলিমুন: তারা যে যুলুম করে চলছিল তার কারণে। কুরতুবী মা শব্দটিকে ক্রিয়ার সঙ্গে মিলিয়ে বিশেষ্যের অর্থে পড়েন: তাদের যুলুমের কারণে। এর মধ্যে কী কী পড়ে, তাবারী তা খুলে বলেন। যে আদেশ তারা পেত তা পাল্টে দিত। আল্লাহ যা করতে বলেছেন তার উল্টো করত, যা বলতে বলেছেন তার বদলে অন্য কথা বলত। সা'দী বাক্যটির অন্য দিকটা আগলে রাখেন। তিনি লেখেন, শাস্তি দিয়ে আল্লাহ তাদের উপর যুলুম করেননি। শাস্তি এসেছে কেবল এ কারণে যে, তারা আনুগত্য ছেড়ে নাফরমানিতে যেত, অথচ কোনো ঠেকায় পড়ে তাদের তা করতে হয়নি।"
+          },
+          {
+            "en": "The root z-l-m runs through this short passage. 7:160 closed on it: they did not wrong Us, but it was themselves they were wronging. Our verse opens its charge with it, those who wronged, and ends on it. So when the verse says wrong, the listener has just been told whom that wrong reaches. Nothing was taken from Allah at the gate. What was lost was the promise made in 7:161, forgiveness for the sins they carried and more besides for those who do good, and it had been offered in exchange for a word.",
+            "bn": "য-ল-ম ধাতুটি এই ছোট্ট অংশজুড়ে ঘুরে ঘুরে আসে। ৭:১৬০ আয়াত শেষই হয়েছে এটি দিয়ে: তারা আমার উপর যুলুম করেনি, যুলুম করছিল নিজেদেরই উপর। আমাদের আয়াতের অভিযোগ শুরু হয় এ শব্দে, যারা যুলুম করেছিল, শেষও হয় এ শব্দেই। তাই এখানে যুলুম শব্দটা কানে আসার আগেই শ্রোতা জেনে গেছেন, সে যুলুম গিয়ে লাগে কার গায়ে। দরজার সামনে আল্লাহর কিছুই খোয়া যায়নি। হারিয়েছে ৭:১৬১ আয়াতের সেই ওয়াদা: বয়ে আনা গুনাহের ক্ষমা, আর সৎকর্মশীলদের জন্য তার চেয়েও বেশি। সে ওয়াদার বিনিময়ে চাওয়া হয়েছিল কেবল একটা কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Children Who Came After",
+          "bn": "পরে যে সন্তানেরা এল"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what some people did at one gate, long ago, and the punishment Allah sent on them. It licenses nothing against any Jewish person or community, and it gives no one leave to call an illness or a disaster today a punishment on those it strikes. Ibn Zayd's report, in at-Tabari on 2:59, carries its own reminder. The fathers perished, he says, and the sons remained, and in them were the merit, the worship and the good for which the Children of Israel are described.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। বহুকাল আগে একটা দরজায় কিছু মানুষ কী করেছিল আর আল্লাহ তাদের উপর কী আযাব পাঠিয়েছিলেন, আয়াতটি কেবল তারই বিবরণ। কোনো ইহুদি মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজকের কোনো অসুখ বা দুর্যোগকে তাতে পড়া মানুষের শাস্তি বলার অধিকারও কাউকে দেয় না। ২:৫৯ আয়াতে তাবারীর আনা ইবন যায়দের বর্ণনায় নিজস্ব এক স্মরণও আছে। তিনি বলেন, বাবারা মারা গেল, রয়ে গেল সন্তানেরা। বনী ইসরাঈলের যে মর্যাদা, ইবাদত আর কল্যাণের কথা বলা হয়, তা ছিল এই সন্তানদের মধ্যেই।"
+          },
+          {
+            "en": "For the reader the mirror is close at hand. We too are sometimes asked for one plain sentence, I was wrong, forgive me, and we offer something that sounds like it: I am sorry if you were upset; it was only a joke. The shape is kept and the asking is gone. The cure is as small as the fault. Say astaghfirullah tonight slowly, naming to yourself the thing you want put down. Then, if a person is owed an apology, give it in words that ask.",
+            "bn": "পাঠকের জন্য আয়নাটা হাতের কাছেই। আমাদের কাছেও কখনো কখনো একটা সোজা বাক্য চাওয়া হয়: ভুলটা আমার, আমাকে মাফ করে দিন। আমরা দিই শুনতে সেরকম কিছু: আপনার খারাপ লেগে থাকলে দুঃখিত, ওটা তো মজা করে বলা। চেহারাটা থাকে, চাওয়াটা থাকে না। দোষ যেমন ছোট, তার ওষুধও তেমনি ছোট। আজ রাতে ধীরে ধীরে বলুন আসতাগফিরুল্লাহ, আর কোন বোঝাটা নামাতে চান, মনে মনে তার নাম নিন। তারপর কোনো মানুষের কাছে ক্ষমা চাওয়া বাকি থাকলে এমন কথায় চান, যাতে সত্যিই চাওয়া থাকে।"
+          }
+        ]
+      }
+    ]
+  },
   "7:163": {
     "sections": [
       {

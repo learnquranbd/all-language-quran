@@ -77921,6 +77921,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You are never as alone as you feel; let the two who sit beside you receive something good from you today, even if no one else sees it.",
     "lessonBn": "যতটা একা মনে হয়, আপনি ততটা একা নন। পাশে বসা দুজন আজ আপনার কাছ থেকে ভালো কিছু পাক, আর কেউ না দেখলেও।"
+  },
+  "7:162": {
+    "reflectionEn": "They had been told to say one word, a plea that their sins be put down from them, and to bow as they went in. Some of them said something else. It sounded close enough to raise a laugh, and it asked for nothing. The verse does not repeat what they said; it says only that it was not what they had been told. Nor does it blame everyone: those who wronged, among them. I think of the times I have been asked for a plain apology and handed over something that merely resembled one. What was wanted from me was small, a few words and a lowered head. Was it really too hard to say, or did I not want to be the one asking?",
+    "reflectionBn": "তাদের বলতে বলা হয়েছিল একটিমাত্র কথা, গুনাহ ঝরিয়ে দেওয়ার মিনতি। আর ঢুকতে বলা হয়েছিল মাথা নুইয়ে। তাদের কেউ কেউ বলল অন্য কিছু। শুনতে কাছাকাছি, হাসি তোলার জন্য যথেষ্ট, কিন্তু তাতে চাওয়ার কিছুই ছিল না। তারা কী বলেছিল, আয়াত তা শোনায় না। শুধু জানায়, যা বলতে বলা হয়েছিল এ তা নয়। সবাইকে দোষও দেয় না, বলে: তাদের মধ্যে যারা যুলুম করেছিল। আমার মনে পড়ে সেসব সময়ের কথা, যখন আমার কাছে সোজাসাপটা একটা ক্ষমা চাওয়া হয়েছিল, আর আমি দিয়েছিলাম দেখতে ক্ষমা চাওয়ার মতো অন্য কিছু। আমার কাছে চাওয়া হয়েছিল সামান্যই, কয়েকটা শব্দ আর নিচু একটা মাথা। বলাটা কি সত্যিই এত কঠিন ছিল, নাকি যে চায় সেই মানুষটা আমি হতে চাইনি?",
+    "pointsEn": [
+      "When I last owed someone an apology, did I say the words that were needed, or something that only sounded like them?",
+      "Which words of worship do I joke with, or let others joke with, because everyone around me is laughing?",
+      "What small, easy thing have I been asked to do that I keep replacing with my own version?",
+      "When some people in a group do wrong, am I careful to say some, or do I blame them all?",
+      "Is there a wrong I still call a slip, though I have been doing it for years?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন কারও কাছে আমার ক্ষমা চাওয়ার কথা ছিল, আমি কি দরকারি কথাটাই বলেছিলাম, নাকি শুনতে সেরকম অন্য কিছু?",
+      "ইবাদতের কোন কথাগুলো নিয়ে আমি ঠাট্টা করি, বা অন্যকে করতে দিই, শুধু আশপাশের সবাই হাসছে বলে?",
+      "কোন ছোট, সহজ কাজটা আমাকে করতে বলা হয়েছে, অথচ বারবার তার জায়গায় আমি নিজের মতো কিছু বসিয়ে দিচ্ছি?",
+      "কোনো দলের কিছু মানুষ অন্যায় করলে আমি কি খেয়াল করে 'কিছু মানুষ' বলি, নাকি সবার ঘাড়ে দোষ চাপাই?",
+      "এমন কোনো অন্যায় কি আছে, যাকে আমি এখনো হঠাৎ হয়ে যাওয়া ভুল বলি, অথচ বছরের পর বছর তা করে যাচ্ছি?"
+    ],
+    "lessonEn": "When you are given simple words for asking forgiveness, say them as they were given and mean them. A clever substitute asks for nothing.",
+    "lessonBn": "ক্ষমা চাওয়ার সহজ কথা হাতে তুলে দেওয়া হলে সেটাই বলুন, মন থেকে বলুন। চালাকি করে বদলে দেওয়া কথায় কিছুই চাওয়া হয় না।"
   }
 };
 
