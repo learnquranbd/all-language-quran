@@ -8015,6 +8015,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:83": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where Lut's Account Closes",
+          "bn": "লূতের কাহিনির শেষ কথা"
+        },
+        "p": [
+          {
+            "en": "Musawwamatan 'inda rabbika wa ma hiya mina z-zalimina bi-ba'id: marked with your Lord, and it is not far from the wrongdoers. The verse has eight Arabic words and two halves. The first three finish the sentence begun in 11:82, where stones of sijjil came down on the town of Lut's people. The last five add a short sentence about the wrongdoers. With them the account of Lut (AS) in this surah ends, and 11:84 opens on Madyan. What happened that morning is told in the reflection on 11:82. This reflection stays with the mark and with the words not far.",
+            "bn": "মুসাওওয়ামাতান ইনদা রাব্বিকা ওয়ামা হিয়া মিনায যালিমীনা বিবাঈদ: আপনার রবের কাছে চিহ্নিত, আর তা জালিমদের থেকে দূরে নয়। আরবিতে আয়াতটির শব্দ আটটি, ভাগ দুটি। প্রথম তিনটি শব্দে শেষ হয় ১১:৮২ আয়াতে শুরু হওয়া বাক্য, যেখানে লূত (আঃ)-এর জাতির জনপদে সিজ্জীলের পাথর নেমেছিল। বাকি পাঁচ শব্দে আছে জালিমদের নিয়ে ছোট একটি বাক্য। এখানেই এই সূরায় লূত (আঃ)-এর বিবরণ শেষ, ১১:৮৪ থেকে শুরু মাদইয়ানের কথা। সেই সকালে কী ঘটেছিল, তা আছে ১১:৮২ আয়াতের আলোচনায়। এই লেখা থাকবে চিহ্নের কথা আর 'দূরে নয়' কথাটি নিয়ে।"
+          },
+          {
+            "en": "One thing has to be said before anything else. This verse licenses no harm to anyone. It describes a past people and an act of Allah, and it gives no person, crowd or state permission to hurt, threaten or shame any human being. Its own words keep the matter where it belongs: the stones were marked with your Lord, not with us. What is left for a reader is the warning, and the commentators differ over whom it addresses. Their answers are set out below by name, and this article does not choose between them.",
+            "bn": "সবার আগে একটা কথা বলে নেওয়া দরকার। এই আয়াত কারও কোনো ক্ষতি করার অনুমতি দেয় না। এতে আছে অতীতের এক জাতির কথা আর আল্লাহর একটি কাজের কথা। কোনো মানুষকে আঘাত করা, হুমকি দেওয়া বা অপমান করার ছাড়পত্র এখানে কোনো ব্যক্তি, জনতা বা রাষ্ট্র পায় না। বিষয়টা কার হাতে, আয়াত নিজেই তা বলে দেয়: পাথরগুলো চিহ্নিত ছিল আপনার রবের কাছে, আমাদের কাছে নয়। পাঠকের জন্য থাকে সতর্কবাণীটুকু। সেই সতর্কবাণী কাদের উদ্দেশে, তা নিয়ে তাফসীরকারদের মধ্যে মতভেদ আছে। নিচে নাম ধরে ধরে তাঁদের কথা তুলে ধরা হলো, কোনোটিকে বেছে নেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Gloss Shared by Six",
+          "bn": "ছয় তাফসীরে একই অর্থ"
+        },
+        "p": [
+          {
+            "en": "Musawwamah describes the stones. At-Tabari says so, and al-Qurtubi adds the contrast: mandud, layered, belongs to sijjil, while musawwamah belongs to hijarah, the stones. Al-Baghawi agrees that it describes them, and explains its ending as a hal, a word for the state they were in. On the basic meaning there is no quarrel. At-Tabari, al-Qurtubi, al-Baghawi, Ibn Kathir, as-Sa'di and al-Muyassar all gloss it with the same word, mu'allamah, marked.",
+            "bn": "মুসাওওয়ামাহ শব্দটি পাথরের বর্ণনা। তাবারী তা-ই বলেন, আর কুরতুবী পার্থক্যটা দেখিয়ে দেন: মানদূদ, অর্থাৎ স্তরে স্তরে সাজানো, কথাটা সিজ্জীলের, আর মুসাওওয়ামাহ কথাটা হিজারাহ অর্থাৎ পাথরের। বাগাভীও একে পাথরের বর্ণনা বলেন, আর শব্দের শেষের রূপটিকে বলেন হাল, মানে পাথরগুলো তখন কী অবস্থায় ছিল তা জানানো। মূল অর্থ নিয়ে কোনো বিরোধ নেই। তাবারী, কুরতুবী, বাগাভী, ইবন কাসীর, সা'দী ও মুয়াসসার সবাই একই শব্দে অর্থ করেন: মু'আল্লামাহ, চিহ্ন দেওয়া।"
+          },
+          {
+            "en": "Al-Qurtubi traces the word to sima, a sign, and quotes a line of poetry in which a form of that word is used. Related forms stand elsewhere in the Qur'an, for horses in 3:14 and for angels in 3:125, and what they mean there belongs to those verses. The closest match is 51:34, where the angels tell Ibrahim (AS) of stones marked with your Lord for the transgressors. The reflection on 51:33 lists the descriptions given there.",
+            "bn": "কুরতুবী শব্দটির মূল খুঁজে পান সীমা শব্দে, যার অর্থ চিহ্ন। সঙ্গে আনেন কবিতার একটি চরণ, যেখানে এই শব্দেরই একটি রূপ আছে। কুরআনের অন্য জায়গাতেও এর কাছাকাছি রূপ আছে: ৩:১৪ আয়াতে ঘোড়ার বেলায়, ৩:১২৫ আয়াতে ফেরেশতাদের বেলায়। সেখানে কী অর্থ, সে আলোচনা ওই আয়াতগুলোর। সবচেয়ে বেশি মিল ৫১:৩৪ আয়াতের সঙ্গে, যেখানে ফেরেশতারা ইবরাহীম (আঃ)-কে জানান, পাথরগুলো সীমালঙ্ঘনকারীদের জন্য আপনার রবের কাছে চিহ্নিত। সেখানকার বর্ণনাগুলো আছে ৫১:৩৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ringed, Lined or Sealed",
+          "bn": "বলয়, রেখা নাকি সিলমোহর"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives his own sense first: marked with Allah, and it was Allah who marked them. Then he lists the early authorities. Mujahid says only marked. Qatadah and 'Ikrimah say ringed, with a tint of red on them. In another report Qatadah says they bore a known mark, and that someone who had seen them spoke of ringed stones, or stones with a tint of red, not like your stones. Ar-Rabi' says the mark was lines. As-Suddi says sealed. Ibn Jurayj mentions no colour, only that they did not resemble the stones of the earth.",
+            "bn": "তাবারী আগে নিজের অর্থটা দেন: আল্লাহর কাছে চিহ্নিত, আর চিহ্ন দিয়েছেন আল্লাহই। এরপর তিনি আগের যুগের আলেমদের কথা আনেন। মুজাহিদ শুধু বলেন, চিহ্নিত। কাতাদা ও ইকরিমা বলেন, বলয় দেওয়া, গায়ে লালের ছোপ। আরেক বর্ণনায় কাতাদা বলেন, সেগুলোতে ছিল চেনা একটা চিহ্ন। যারা দেখেছে তাদের কেউ জানিয়েছে, পাথরগুলো ছিল বলয় দেওয়া, কিংবা লালের ছোপ লাগা, তোমাদের পাথরের মতো নয়। রাবী বলেন, চিহ্নটা ছিল রেখা। সুদ্দী বলেন, সিলমোহর করা। ইবন জুরাইজ রঙের কথা তোলেন না, শুধু বলেন, দুনিয়ার পাথরের সঙ্গে সেগুলোর মিল ছিল না।"
+          },
+          {
+            "en": "The later commentators add to the list. Al-Baghawi has from Qatadah and 'Ikrimah red lines in the manner of jaz', a word he does not explain, and from al-Hasan and as-Suddi that the stones were sealed, with what looked like the marks of signet rings. Al-Qurtubi gives those ring marks as his own gloss. He then brings al-Farra', who passes on a claim that the stones were streaked with red and black on white, and Ka'b, who says they were marked with white and red.",
+            "bn": "পরের তাফসীরকারেরা তালিকাটা আরও বাড়ান। বাগাভী কাতাদা ও ইকরিমা থেকে আনেন, পাথরে ছিল জায'-এর মতো লাল রেখা। জায' শব্দটির অর্থ তিনি খুলে বলেননি। হাসান ও সুদ্দী থেকে আনেন, পাথরগুলো ছিল সিলমোহর করা, গায়ে যেন আংটির ছাপ। কুরতুবী আংটির ছাপের কথাটা দেন নিজের ব্যাখ্যা হিসেবেই। তারপর আনেন ফাররার কথা। ফাররা জানান, লোকে দাবি করত পাথরগুলো ছিল সাদার ওপর লাল-কালো ডোরাকাটা। আর কা'ব বলেন, সেগুলোতে ছিল সাদা ও লালের চিহ্ন।"
+          },
+          {
+            "en": "A further description concerns a person and not a colour. Ibn Kathir says each stone had written on it the name of the person it would come down on. Al-Qurtubi and al-Baghawi report the same, but only under the words it is said. As-Sa'di describes the mark by what it meant: upon them was the sign of punishment and anger. None of these details is in the verse itself, which says marked and no more.",
+            "bn": "আরেকটি বর্ণনা রং নিয়ে নয়, মানুষ নিয়ে। ইবন কাসীর বলেন, প্রতিটি পাথরে লেখা ছিল সেই লোকের নাম, যার উপর সেটা নামবে। কুরতুবী ও বাগাভীও কথাটা আনেন, তবে শুধু 'বলা হয়' বলে। সা'দী চিহ্নটা বোঝান তার অর্থ দিয়ে: সেগুলোর গায়ে ছিল আযাব আর গজবের আলামত। এসব খুঁটিনাটির কোনোটিই আয়াতের নিজের কথা নয়। আয়াত শুধু বলে চিহ্নিত, এর বেশি কিছু নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What With Your Lord Adds",
+          "bn": "'আপনার রবের কাছে' কী জানায়"
+        },
+        "p": [
+          {
+            "en": "'Inda rabbika, with your Lord. Al-Hasan, quoted by al-Qurtubi, finds evidence in the phrase: it shows that these were not stones of the earth. Al-Muyassar joins the two thoughts, saying they were marked with Allah by a known sign and did not resemble earthly stones. At-Tabari hears in the phrase who did the marking: Allah marked them. One reading speaks of where the stones came from, the other of whose mark they carried. As we read them, neither shuts out the other.",
+            "bn": "ইনদা রাব্বিকা, আপনার রবের কাছে। কুরতুবী হাসানের একটি কথা আনেন। হাসান এই কথাটিতেই দলিল পান যে, এগুলো দুনিয়ার পাথর ছিল না। মুয়াসসার দুটি ভাবনা একসঙ্গে রাখে: পাথরগুলো আল্লাহর কাছে এক পরিচিত আলামতে চিহ্নিত ছিল, আর দুনিয়ার পাথরের সঙ্গে সেগুলোর মিল ছিল না। তাবারী এখানে শোনেন চিহ্নটা কার দেওয়া: আল্লাহ নিজে সেগুলো চিহ্নিত করেছেন। এক পাঠে জানা যায় পাথর কোথাকার, অন্য পাঠে জানা যায় চিহ্ন কার। আমাদের কাছে মনে হয়, একটি মানলে অন্যটি বাদ পড়ে না।"
+          },
+          {
+            "en": "The word your is worth a pause. In 51:34 angels say the same phrase to Ibrahim (AS). Here at-Tabari explains the clause that follows as spoken to the Prophet ﷺ: the polytheists of your people, O Muhammad. So the One who marked the stones in that old account is called your Lord, to a man whose own people were refusing him. No commentary read here draws this out; it is our observation. Heard that way, the phrase warns the one who does wrong, and it also steadies the one who is being wronged.",
+            "bn": "'আপনার' শব্দটির কাছে একটু থামা যায়। ৫১:৩৪ আয়াতে ফেরেশতারা এই একই কথা বলেন ইবরাহীম (আঃ)-কে। আর এখানে পরের বাক্যটিকে তাবারী ধরেন নবী ﷺ-কে বলা কথা হিসেবে: হে মুহাম্মাদ, আপনার জাতির মুশরিকরা। তাহলে সেই পুরোনো ঘটনায় পাথর চিহ্নিত করেছিলেন যিনি, তাঁকেই বলা হচ্ছে 'আপনার রব'। বলা হচ্ছে এমন একজনকে, যাঁর নিজের জাতি তাঁকে মানছিল না। এখানে পড়া কোনো তাফসীর কথাটা এভাবে খুলে বলেনি, এ আমাদের নিজের পর্যবেক্ষণ। এভাবে শুনলে কথাটা জালিমকে সাবধান করে, আবার মজলুমের মনে সাহসও জোগায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stones, Vengeance or Towns",
+          "bn": "পাথর, শাস্তি, না জনপদ"
+        },
+        "p": [
+          {
+            "en": "Wa ma hiya, and it is not: the verse does not say what it is. At-Tabari, al-Baghawi and al-Muyassar take the pronoun as the stones. In at-Tabari's reading, the stones rained on Lut's people are not far from being rained on the polytheists of Quraysh as well. Ibn Kathir takes it as the punishment behind the stones: this vengeance, he writes, is not far from whoever resembles them in their wrong. On both readings, far is a matter of what could still happen.",
+            "bn": "ওয়ামা হিয়া, আর তা নয়। এই 'তা' কী, আয়াত সেটা বলে দেয় না। তাবারী, বাগাভী ও মুয়াসসার সর্বনামটিকে ধরেন পাথর অর্থে। তাবারীর পাঠে, লূত (আঃ)-এর জাতির উপর যে পাথর বর্ষিত হয়েছিল, কুরাইশের মুশরিকদের উপরও তা বর্ষিত হওয়া দূরের কিছু নয়। ইবন কাসীর ধরেন পাথরের পেছনের শাস্তিটাকে। তিনি লেখেন, জুলুমে যে তাদের মতো, এই প্রতিশোধ তার থেকে দূরে নয়। দুই পাঠেই দূরত্বের কথাটা হলো, কী এখনো ঘটতে পারে।"
+          },
+          {
+            "en": "Al-Qurtubi adds another reading, under the words it is said: these towns are not far from the wrongdoers, and they lie between ash-Sham and Madinah. Here far is a matter of road, of what a traveller could go and see. The road past those ruins is the subject of 15:76, which has its own reflection. Al-Qurtubi also explains a point of form. The pronoun hiya is feminine, yet ba'id, far, is masculine; it comes that way, he says, in the sense of a far place.",
+            "bn": "কুরতুবী আরেকটি পাঠ আনেন 'বলা হয়' বলে: এই জনপদগুলো জালিমদের থেকে দূরে নয়, সেগুলো শাম আর মদিনার মাঝখানে। এখানে দূরত্ব মানে পথের দূরত্ব, মুসাফির যা গিয়ে দেখে আসতে পারে। ওই ধ্বংসাবশেষের পাশের পথের কথা আছে ১৫:৭৬ আয়াতে, তার আলোচনাও আলাদা। কুরতুবী শব্দের রূপ নিয়েও একটি কথা বলেন। হিয়া সর্বনামটি স্ত্রীলিঙ্গ, অথচ বাঈদ অর্থাৎ দূর শব্দটি পুংলিঙ্গ। তাঁর ব্যাখ্যায়, শব্দটি এভাবে এসেছে 'দূরের জায়গা' অর্থে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Listeners the Clause Reaches",
+          "bn": "সতর্কবাণীটা কাদের জন্য"
+        },
+        "p": [
+          {
+            "en": "The next question is who the wrongdoers are. Al-Qurtubi opens with the people of Lut themselves: the stones were not going to miss them. On that reading the clause still belongs to the story. At-Tabari reads it as a threat to the polytheists of Quraysh, al-Baghawi says the polytheists of Makkah, and al-Muyassar the disbelievers of Quraysh. Al-Qurtubi brings the like from Mujahid, that it frightens Quraysh. At-Tabari's own reports from Mujahid are less specific: that what struck that people could strike them, and that by it He frightens whom He wills.",
+            "bn": "পরের প্রশ্ন, জালিম বলতে কারা। কুরতুবী শুরু করেন লূত (আঃ)-এর জাতিকে দিয়েই: পাথরগুলো তাদের কাউকে এড়িয়ে যাওয়ার ছিল না। এই পাঠে বাক্যটি তখনো কাহিনিরই অংশ। তাবারীর কাছে এটি কুরাইশের মুশরিকদের প্রতি হুমকি, বাগাভী বলেন মক্কার মুশরিক, আর মুয়াসসার বলে কুরাইশের কাফির। কুরতুবী মুজাহিদ থেকেও এমন কথা আনেন যে, এতে কুরাইশকে ভয় দেখানো হয়েছে। তাবারীর আনা মুজাহিদের বর্ণনাগুলো এতটা নির্দিষ্ট নয়: ওই জাতির উপর যা এসেছিল তা এদের উপরও আসতে পারে, আর এ দিয়ে তিনি যাকে চান ভয় দেখান।"
+          },
+          {
+            "en": "Others open the word wider. As-Suddi, in at-Tabari, says the wrongdoers of the Arabs. Qatadah says the wrongdoers of this ummah, and swears that Allah has given no wrongdoer protection from it since; al-Qurtubi and al-Baghawi carry this from 'Ikrimah too. Abu Bakr al-Hudhali, in at-Tabari, says the wrongdoers of your ummah, so let no wrongdoer among them feel safe from it. Ibn Kathir speaks of whoever resembles that people in their wrong. The verse's own word is az-zalimin, the wrongdoers, and it names no group of people living today.",
+            "bn": "অন্যরা শব্দটিকে আরও ছড়িয়ে ধরেন। তাবারীর বর্ণনায় সুদ্দী বলেন, আরবদের মধ্যকার জালিমরা। কাতাদা বলেন, এই উম্মতের জালিমরা। তিনি কসম করে বলেন, এরপর আল্লাহ কোনো জালিমকেই তা থেকে নিরাপত্তা দেননি। কুরতুবী ও বাগাভী কথাটা ইকরিমা থেকেও আনেন। তাবারীর বর্ণনায় আবু বকর হুযালী বলেন, আপনার উম্মতের জালিমরা, কাজেই তাদের কোনো জালিম যেন নিজেকে নিরাপদ না ভাবে। ইবন কাসীর বলেন তাদের কথা, জুলুমে যারা ওই জাতির মতো। আয়াতের নিজের শব্দ আয-যালিমীন, অর্থাৎ জালিমরা। আজকের কোনো জনগোষ্ঠীর নাম এতে নেই।"
+          },
+          {
+            "en": "Two commentaries hold both directions. Al-Muyassar names Quraysh and then adds that here is a threat to everyone who disobeys and rebels against Allah. Al-Baghawi sets the polytheists of Makkah beside the wrongdoers of this ummah and does not choose. One observation on the wider reading is ours: Qatadah and al-Hudhali did not point at strangers. They read the warning as addressed to their own community.",
+            "bn": "দুটি তাফসীরে দুই দিকই আছে। মুয়াসসার কুরাইশের নাম নেয়, তারপর যোগ করে, আল্লাহর অবাধ্য ও বিদ্রোহী প্রত্যেকের জন্যই এতে হুমকি আছে। বাগাভী মক্কার মুশরিক আর এই উম্মতের জালিম, দুটি কথাই পাশাপাশি রাখেন, কোনোটি বেছে নেন না। ব্যাপক অর্থের পাঠ নিয়ে একটি পর্যবেক্ষণ আমাদের নিজের। কাতাদা আর হুযালী অচেনা কারও দিকে আঙুল তোলেননি। সতর্কবাণীটা তাঁরা পড়েছেন নিজেদের উম্মতের উদ্দেশে বলা কথা হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If They Do Not Repent",
+          "bn": "যদি তারা তওবা না করে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari attaches a condition to the threat: the stones are not far from them if they do not repent of their shirk. As-Suddi has it too: if they do not repent, and so are punished with them. Not far, then, is not the same as already here. In between there is time, and in that time a person can turn back. That is our reflection on their wording, but the surah itself keeps making the offer. Ask forgiveness of your Lord, then turn to Him, it says in 11:3, and in the story that follows this one Shu'ayb (AS) says it again in 11:90.",
+            "bn": "তাবারী হুমকির সঙ্গে একটি শর্ত জুড়ে দেন: পাথরগুলো তাদের থেকে দূরে নয়, যদি তারা শিরক থেকে তওবা না করে। সুদ্দীর কথাতেও শর্তটা আছে: যদি তওবা না করে, আর তাই সেগুলো দিয়ে শাস্তি পায়। তাহলে দূরে নয় মানে এসে গেছে, এমন নয়। মাঝখানে কিছু সময় আছে, আর সেই সময়ে মানুষ ফিরে আসতে পারে। তাঁদের কথা থেকে এ ভাবনাটুকু আমাদের, তবে সূরাটি নিজেই বারবার এই ডাক দেয়। ১১:৩ আয়াতে বলা হয়েছে, তোমাদের রবের কাছে ক্ষমা চাও, তারপর তাঁর দিকে ফিরে এসো। এর পরের কাহিনিতেই ১১:৯০ আয়াতে শু'আইব (আঃ) সে কথা আবার বলেন।"
+          },
+          {
+            "en": "A sound hadith on the respite of the wrongdoer belongs to a later verse of this surah and is not attached to ours. Al-Bukhari records it from Abu Musa, number 4686: a wrongdoer is given time, but once he is seized he is not let go. The Prophet ﷺ then recited 11:102. Its full wording is in the reflection on 11:20. Being given time is not the same as being given safety.",
+            "bn": "জালিমের অবকাশ নিয়ে একটি সহীহ হাদীস আছে, তবে সেটি এই সূরারই পরের একটি আয়াতের, আমাদের আয়াতের সঙ্গে যুক্ত নয়। বুখারী তা বর্ণনা করেন আবূ মূসা থেকে, হাদীস নম্বর ৪৬৮৬: জালিম সময় পায়, কিন্তু একবার ধরা পড়লে আর ছাড়া পায় না। এরপর নবী ﷺ ১১:১০২ তিলাওয়াত করেন। পুরো ভাষ্য আছে ১১:২০ আয়াতের আলোচনায়। সময় পাওয়া আর নিরাপত্তা পাওয়া এক কথা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mark We Cannot Read",
+          "bn": "যে চিহ্ন আমরা পড়তে পারি না"
+        },
+        "p": [
+          {
+            "en": "It is easy to read a verse like this with someone else in mind. Its wording leaves little room for that. The mark was with your Lord, the rain in 11:82 was His, and what the verse gives its hearers is a distance: not far. It names no living person, and it asks no one to go looking for the wrongdoers. A reader who uses it to frighten a neighbour, or to speak of anyone with contempt, claims a knowledge that Allah kept with Himself. If I want to know who stands near this warning, the only life I can search honestly is my own.",
+            "bn": "এমন আয়াত অন্য কাউকে মনে রেখে পড়ে ফেলা সহজ। কিন্তু আয়াতের ভাষা তার জায়গা রাখে না বললেই চলে। চিহ্ন ছিল আপনার রবের কাছে, ১১:৮২ আয়াতের বর্ষণও ছিল তাঁর। শ্রোতাকে আয়াতটি জানায় শুধু দূরত্বের কথা: দূরে নয়। জীবিত কারও নাম এতে নেই, জালিম কারা তা খুঁজে বেড়াতেও কাউকে বলা হয়নি। যে পাঠক এ আয়াত দিয়ে প্রতিবেশীকে ভয় দেখায়, বা কারও সম্পর্কে তুচ্ছ করে কথা বলে, সে এমন জ্ঞানের দাবি করে যা আল্লাহ নিজের কাছেই রেখেছেন। এই সতর্কবাণীর কাছাকাছি কে আছে জানতে চাইলে সততার সঙ্গে আমি খুঁজে দেখতে পারি একটিই জীবন, আমার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Measuring My Own Distance",
+          "bn": "আমি নিজে কত দূরে"
+        },
+        "p": [
+          {
+            "en": "Near and far run through the end of this account. In 11:81 the angels ask, is not the morning near? Here the last word is far, with a not before it. In 11:89 Shu'ayb (AS) uses almost the same phrase about Lut's people. In 50:31 the word returns for Paradise, brought near to the mindful, not far. Setting these verses together is our own observation. A punishment is said to be not far, and a garden is said to be not far, and what I do today leans towards one or the other.",
+            "bn": "এই বিবরণের শেষ দিকে কাছে আর দূরের কথা ঘুরেফিরে আসে। ১১:৮১ আয়াতে ফেরেশতারা জিজ্ঞেস করেন, সকাল কি কাছে নয়? আর এখানে শেষ শব্দটি 'দূর', তার আগে একটি 'না'। ১১:৮৯ আয়াতে শু'আইব (আঃ) লূত (আঃ)-এর জাতি সম্পর্কে প্রায় একই কথা বলেন। ৫০:৩১ আয়াতে শব্দটি ফিরে আসে জান্নাতের বেলায়: মুত্তাকীদের কাছে আনা হবে, দূরে নয়। আয়াতগুলো পাশাপাশি রাখাটা আমাদের নিজের পর্যবেক্ষণ। শাস্তির বেলায় বলা হলো দূরে নয়, জান্নাতের বেলায়ও বলা হলো দূরে নয়। আমার আজকের কাজ এ দুয়ের কোনো একটির দিকেই ঝুঁকে আছে।"
+          },
+          {
+            "en": "A wrong of mine seldom feels near to anything. A wage I have delayed, a sister's share of an inheritance I have kept, a rumour I passed on: each is quiet, and each week makes it seem more settled. The verse measures differently. Which wrong have I begun to think of as old, and therefore finished? Whom would I have to speak to in order to put it right? What would I do before tonight if I believed that the answer to it was not far?",
+            "bn": "নিজের করা অন্যায়কে খুব কমই কোনো পরিণতির কাছাকাছি মনে হয়। কারও মজুরি আটকে রেখেছি, বোনের উত্তরাধিকারের অংশ নিজের কাছে রেখে দিয়েছি, একটা গুজব ছড়িয়েছি। কোনোটাই শব্দ করে না, আর যত সপ্তাহ যায় তত মনে হয় ব্যাপারটা মিটে গেছে। আয়াতের মাপকাঠি আলাদা। কোন অন্যায়কে আমি পুরোনো ভাবতে ভাবতে শেষ হয়ে গেছে বলে ধরে নিয়েছি? সেটা শুধরাতে হলে কার সঙ্গে কথা বলতে হবে? এর জবাব দূরে নয়, এ কথা সত্যিই বিশ্বাস করলে আজ রাতের আগে আমি কী করতাম?"
+          },
+          {
+            "en": "No commentary read here attaches a supplication to this verse, so this prayer is only our own. O Allah, nothing is hidden from You. Show me the wrong I do before I am asked about it, give me the courage to return what I have taken, and bring me back while there is time. Do not let me feel safe inside a wrong, and do not let me despair of Your mercy. Bring near to me what You have promised the mindful, and keep far from me what You have warned the wrongdoers of.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো দোয়া যুক্ত করেনি, তাই এই দোয়াটি কেবল আমাদের নিজের ভাষায়। হে আল্লাহ, আপনার কাছে কিছুই গোপন নয়। আমার করা জুলুম আমাকে দেখিয়ে দিন, তা নিয়ে প্রশ্ন ওঠার আগেই। যা নিয়েছি তা ফিরিয়ে দেওয়ার সাহস দিন, সময় থাকতে আমাকে ফিরিয়ে আনুন। অন্যায়ের ভেতরে থেকে আমি যেন নিজেকে নিরাপদ না ভাবি, আবার আপনার রহমত থেকেও নিরাশ না হই। মুত্তাকীদের যে ওয়াদা দিয়েছেন তা আমার কাছে এনে দিন, আর জালিমদের যা নিয়ে সাবধান করেছেন তা আমার থেকে দূরে রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "11:84": {
     "sections": [
       {

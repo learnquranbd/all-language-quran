@@ -72423,6 +72423,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Believe and do good while it is still your own free choice, for the day that makes everything plain is too late a day to begin.",
     "lessonBn": "ঈমান আর নেক কাজ এখনই বেছে নিন, যখন বেছে নেওয়াটা আপনার নিজের হাতে। যেদিন সব কিছু চোখের সামনে স্পষ্ট হয়ে যাবে, সেদিন শুরু করার সময় আর থাকবে না।"
+  },
+  "11:83": {
+    "reflectionEn": "The story of Lut's people closes on a word about distance. The stones were marked with your Lord, and then the verse adds: it is not far from the wrongdoers. It licenses no harm to anyone. The marking was with Allah, and He handed no one a list. What reaches me is the warning. I like to keep old stories at a distance, as if wrong were something other people did long ago. But a wrong I have left unrepaired does not grow smaller with time; I only stop looking at it. Not far is also not yet. There is still room to return what I took, to ask pardon, and to turn back.",
+    "reflectionBn": "লূত (আঃ)-এর জাতির কাহিনি শেষ হয় দূরত্বের একটি কথায়। পাথরগুলো চিহ্নিত ছিল আপনার রবের কাছে। তারপর আয়াতটি বলে: জালিমদের থেকে তা দূরে নয়। কারও ক্ষতি করার অনুমতি এ আয়াত দেয় না। চিহ্ন ছিল আল্লাহর কাছে, কারও হাতে তিনি কোনো তালিকা তুলে দেননি। আমার কাছে পৌঁছায় শুধু সতর্কবাণীটুকু। পুরোনো কাহিনিকে আমি দূরে সরিয়ে রাখতে ভালোবাসি, যেন জুলুম কেবল অন্যরা করত, বহুকাল আগে। অথচ যে অন্যায় আমি শুধরে নিইনি, সময় গেলে তা ছোট হয় না, আমিই শুধু সেদিকে তাকানো বন্ধ করে দিই। তবে দূরে নয় মানে এখনো এসে পড়েনি। যা নিয়েছি তা ফিরিয়ে দেওয়ার, মাফ চাওয়ার, তওবা করে ফেরার সুযোগ এখনো আছে।",
+    "pointsEn": [
+      "Which wrong of mine have I started to treat as finished only because it is old?",
+      "When I read about wrongdoers in the Qur'an, whose face comes to mind first, and why is it not my own?",
+      "The marking was with Allah alone. Where have I spoken as if I knew who deserves His punishment?",
+      "If the answer to what I did were not far, whom would I go to today, and what would I give back?",
+      "Not far still leaves time to turn back. What am I doing with the time I have been given?"
+    ],
+    "pointsBn": [
+      "আমার কোন অন্যায়টাকে আমি চুকে গেছে বলে ধরে নিয়েছি, শুধু সেটা পুরোনো হয়ে গেছে বলে?",
+      "কুরআনে জালিমদের কথা পড়লে প্রথমে কার মুখ মনে পড়ে? নিজের মুখটা কেন মনে পড়ে না?",
+      "চিহ্ন ছিল একমাত্র আল্লাহর কাছে। কোথায় আমি এমনভাবে কথা বলেছি, যেন কে তাঁর শাস্তির যোগ্য তা আমার জানা?",
+      "আমি যা করেছি তার জবাব যদি দূরে না হয়, তাহলে আজই কার কাছে যাব, আর কী ফিরিয়ে দেব?",
+      "দূরে নয়, তবু ফেরার সময় এখনো আছে। যে সময়টুকু পেয়েছি, তা দিয়ে আমি কী করছি?"
+    ],
+    "lessonEn": "Do not count an old wrong as a finished one. Put it right while there is time, and leave the judgement of other people with Allah.",
+    "lessonBn": "পুরোনো অন্যায়কে চুকে যাওয়া অন্যায় ভাববেন না। সময় থাকতে তা শুধরে নিন, আর অন্যদের বিচার আল্লাহর হাতেই ছেড়ে দিন।"
   }
 };
 
