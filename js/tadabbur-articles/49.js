@@ -1535,6 +1535,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "49:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Large Word, Early",
+          "bn": "বড় কথা, আগেভাগে"
+        },
+        "p": [
+          {
+            "en": "Qalati al-a'rabu amanna: the bedouins said, we have believed. At-Tabari opens the word up: we have affirmed Allah and His Messenger, so we are believers. The Muyassar and as-Sa'di both hear a larger claim in it, a faith that is complete. As-Sa'di says this is what their statement amounts to: faith fulfilled in all its matters. Ibn Kathir adds the timing. These were people who had only just entered Islam, and they claimed the station of faith for themselves while it had not yet taken firm hold in their hearts.",
+            "bn": "কালাতিল আ'রাবু আমান্না: বেদুঈনরা বলল, আমরা ঈমান এনেছি। তাবারী কথাটা খুলে বলেন: আমরা আল্লাহ ও তাঁর রসূলকে সত্য বলে মেনেছি, কাজেই আমরা মু'মিন। মুয়াসসার ও সা'দী এতে আরও বড় দাবি শোনেন, পরিপূর্ণ ঈমানের দাবি। সা'দীর মতে তাদের কথার মানে দাঁড়ায় এই: ঈমানের সব দিক আমাদের পূর্ণ হয়ে গেছে। ইবন কাসীর জানান সময়টা। এরা সবে ইসলামে ঢুকেছিল। ঈমান তখনো অন্তরে শক্ত হয়ে বসেনি, অথচ সে মর্যাদা তারা নিজেদের জন্য দাবি করে ফেলেছিল।"
+          },
+          {
+            "en": "Al-a'rab is a wide word, and the commentators narrow it here. Qatada, in at-Tabari, begins with \"by my life\": this verse did not take in all the bedouins, for among the bedouins are some who believe in Allah and the Last Day. In a second report he goes on in the words of 9:99, that they take what they spend as a means of nearness to Allah. The first report says it was sent down about one clan among them. Al-Qurtubi reaches the same conclusion in a line: the verse is particular to some of the bedouins.",
+            "bn": "আল-আ'রাব শব্দটা ব্যাপক, কিন্তু তাফসীরকারেরা এখানে তার পরিধি ছোট করে আনেন। তাবারীর বর্ণনায় কাতাদাহ শুরু করেন \"আমার জীবনের কসম\" বলে: এ আয়াত সব বেদুঈনকে ধরেনি, কারণ তাদের মধ্যে এমন লোকও আছে যারা আল্লাহ ও শেষ দিনে ঈমান রাখে। আরেক বর্ণনায় তিনি ৯:৯৯ আয়াতের কথাও টানেন: তারা যা খরচ করে, তাকে আল্লাহর নৈকট্যের উপায় মনে করে। প্রথম বর্ণনায় আছে, আয়াতটি নেমেছে তাদের একটি গোত্রকে নিয়ে। কুরতুবীও এক লাইনে একই সিদ্ধান্তে আসেন: আয়াতটি কিছু বেদুঈনের জন্য নির্দিষ্ট।"
+          },
+          {
+            "en": "So this needs saying plainly. The verse describes what certain people once said, and how they were answered. It licenses nothing against any living person or community: not against desert or village people, not against any tribe or its descendants, and not against anyone who is new to Islam. The praise of bedouins who believed is told in the reflection on 9:99. Whoever uses this verse to look down on a people has walked past 49:11, which forbids ridiculing another people.",
+            "bn": "তাই কথাটা সোজাসুজি বলা দরকার। এক বিশেষ মুহূর্তে কিছু লোক কী বলেছিল আর তার কী জবাব পেয়েছিল, আয়াতটি সে কথাই জানায়। আজকের কোনো মানুষ বা সমাজের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। মরুভূমি বা গ্রামের মানুষের বিরুদ্ধে নয়, কোনো গোত্র বা তার বংশধরদের বিরুদ্ধে নয়, ইসলামে নতুন আসা কারও বিরুদ্ধেও নয়। যে বেদুঈনরা ঈমান এনেছিল, তাদের প্রশংসা আছে ৯:৯৯ আয়াতের আলোচনায়। এ আয়াত দিয়ে যে কোনো জাতিকে ছোট করে দেখে, সে ৪৯:১১ পাশ কাটিয়ে এসেছে। সেখানে অন্য সম্প্রদায়কে নিয়ে উপহাস করতে নিষেধ করা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Answers to One Why",
+          "bn": "এক কেন, তিন জবাব"
+        },
+        "p": [
+          {
+            "en": "At-Tabari records that the early commentators differed over why these people were told to say \"we have submitted\" and not \"we have believed\". The first answer is that they had affirmed with their tongues but had not made their words true by what they did. Az-Zuhri puts it briefly: islam is the word, and iman is the deed. Ibn Zayd says much the same: they did not prove their faith by their deeds, so Allah turned the claim back to them. He then points to the people of 49:15, who did prove theirs.",
+            "bn": "এদের কেন \"ঈমান এনেছি\" না বলে \"আত্মসমর্পণ করেছি\" বলতে বলা হলো? তাবারী জানান, এ নিয়ে প্রথম যুগের তাফসীরকারদের মত ভিন্ন। প্রথম জবাব: তারা মুখে মেনেছিল, কিন্তু কাজ দিয়ে সে কথাকে সত্য করেনি। যুহরী অল্প কথায় বলেন: ইসলাম হলো মুখের কথা, আর ঈমান হলো আমল। ইবন যায়দের কথাও প্রায় একই: তারা আমল দিয়ে ঈমানের প্রমাণ দেয়নি, তাই আল্লাহ তাদের দাবি ফিরিয়ে দিয়েছেন। এরপর তিনি দেখান ৪৯:১৫ আয়াতের লোকদের, যারা সে প্রমাণ দিয়েছিল।"
+          },
+          {
+            "en": "The second answer, which at-Tabari reports from Ibn 'Abbas (RA), is about a name. They wanted to be called by the name of the hijra before they had made hijra, so Allah let them know that theirs were the names of bedouins and not the names of emigrants. The third is about motive. They had counted their Islam as a favour to the Messenger ﷺ, and were told, in effect: you have not believed, you have surrendered for fear of captivity and killing. Under this answer at-Tabari places words of Qatada and of Sa'id ibn Jubayr.",
+            "bn": "দ্বিতীয় জবাবটি তাবারী আনেন ইবন আব্বাস (রাঃ) থেকে, আর তা একটা নাম নিয়ে। হিজরত না করেই তারা হিজরতকারীর নামে পরিচিত হতে চেয়েছিল। তাই আল্লাহ জানিয়ে দিলেন, তাদের নাম বেদুঈনের নাম, মুহাজিরের নয়। তৃতীয় জবাব উদ্দেশ্য নিয়ে। নিজেদের ইসলামকে তারা রসূল ﷺ-এর উপর অনুগ্রহ ভেবেছিল। তাদের যেন বলা হলো: তোমরা ঈমান আনোনি, বন্দি হওয়া ও নিহত হওয়ার ভয়ে আত্মসমর্পণ করেছ। এ জবাবের নিচে তাবারী কাতাদাহ আর সাঈদ ইবন জুবাইরের কথা রাখেন।"
+          },
+          {
+            "en": "Who they were is known only through reports. At-Tabari introduces Banu Asad with \"it has been mentioned\" and carries the name from Mujahid; al-Qurtubi and al-Baghawi tell of some of that tribe who came in a year of drought and asked for charity. As-Suddi, in both of them, connects the verse instead with the bedouins of Surah al-Fath who stayed behind when they were called out. The reports come without a grading, and the favour they counted belongs to 49:17. At-Tabari himself prefers the first answer, az-Zuhri's.",
+            "bn": "তারা কারা ছিল, তা জানা যায় কেবল কিছু বর্ণনা থেকে। তাবারী বনু আসাদের নাম আনেন \"উল্লেখ করা হয়েছে\" বলে, আর নামটি নেন মুজাহিদ থেকে। কুরতুবী ও বাগাভী বলেন সেই গোত্রের কিছু লোকের কথা, যারা এক খরার বছরে এসে সদকা চেয়েছিল। দুজনের কিতাবেই সুদ্দীর মত অন্য: আয়াতটি সূরা ফাতহের সেই বেদুঈনদের নিয়ে, ডাক পেয়েও যারা পেছনে থেকে গিয়েছিল। বর্ণনাগুলোর সঙ্গে মান বলা নেই। অনুগ্রহের খোঁটা দেওয়ার প্রসঙ্গ আছে ৪৯:১৭ আয়াতে। তাবারী নিজে বেছে নেন প্রথম জবাবটি, যা যুহরীর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like Stepping Into Winter",
+          "bn": "শীতে পা রাখার মতো"
+        },
+        "p": [
+          {
+            "en": "What does aslamna say, then? Al-Baghawi goes to the word itself. Islam is entering into silm, which he explains as yielding and obedience. Aslama is said of a man who enters silm, just as ashta is said when he enters winter. Then he divides it. Some islam is true obedience of tongue, body and heart together, as when Ibrahim (AS) was told to submit and answered, in 2:131, that he had submitted to the Lord of the worlds. Some is the tongue's yielding without the heart, and that, he says, is the word here.",
+            "bn": "তাহলে আসলামনা কী বলে? বাগাভী সরাসরি শব্দটির কাছে যান। ইসলাম মানে সিলমে প্রবেশ করা, আর সিলমের ব্যাখ্যায় তিনি বলেন নতি স্বীকার ও আনুগত্য। কেউ সিলমে ঢুকলে বলা হয় আসলামা, যেমন শীতে ঢুকলে বলা হয় আশতা। এরপর তিনি দুটি ভাগ করেন। এক ইসলাম হলো জিহ্বা, দেহ ও অন্তর মিলিয়ে সত্যিকারের আনুগত্য। যেমন ২:১৩১ আয়াতে ইবরাহীম (আঃ)-কে আত্মসমর্পণ করতে বলা হলে তিনি জবাব দেন, বিশ্বজগতের রবের কাছে আত্মসমর্পণ করলাম। আরেক ইসলাম শুধু জিহ্বার নতি, অন্তর তাতে নেই। তাঁর মতে এ আয়াতের শব্দটি সেই অর্থে।"
+          },
+          {
+            "en": "At-Tabari's interest is in what a listener would understand. These people had entered the religion by affirming it in words, and were not to say \"we have believed\" without any limit on it. They were directed, he says, to the saying that raises no confusion for those who hear it, and in which the speaker is right: we have submitted, meaning we have entered the community of the religion. They were given a word they could stand behind.",
+            "bn": "তাবারীর নজর শ্রোতা কী বুঝবে, সেদিকে। এরা মুখের স্বীকৃতি দিয়ে দ্বীনে ঢুকেছিল। তাই কোনো সীমা না টেনে \"ঈমান এনেছি\" বলা তাদের জন্য নয়। তাঁর ভাষায়, তাদের এমন কথা বলতে বলা হলো যা শুনে কারও ভুল বোঝার সুযোগ থাকে না, আর যা বললে বক্তার কথাও ঠিক থাকে: আমরা আত্মসমর্পণ করেছি, অর্থাৎ দ্বীনের সমাজে ঢুকেছি। যে কথার ভার তারা বইতে পারে, সেটাই তাদের দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Portraits of One Group",
+          "bn": "একই দলের দুই ছবি"
+        },
+        "p": [
+          {
+            "en": "Was there weak faith in them, or none? Part of this dispute is at 49:15 and 49:17. Al-Qurtubi reads \"we have submitted\" as surrender for fear of killing and captivity, and calls that the description of hypocrites, whose hearts did not believe. Al-Baghawi explains the word by the same fear. Ibn Kathir reports that al-Bukhari too held them to be hypocrites who made a show of faith, and he relays the reading \"we surrendered, for fear of killing and captivity\" from Sa'id ibn Jubayr, Mujahid and Ibn Zayd.",
+            "bn": "তাদের মধ্যে কি দুর্বল ঈমান ছিল, নাকি একেবারেই ছিল না? এ মতভেদের কিছুটা ৪৯:১৫ ও ৪৯:১৭ আয়াতের আলোচনায় আছে। কুরতুবী \"আত্মসমর্পণ করেছি\" কথাটা পড়েন নিহত ও বন্দি হওয়ার ভয়ে নতি স্বীকার হিসেবে। তাঁর মতে এটা মুনাফিকদের বর্ণনা, যাদের অন্তর ঈমান আনেনি। বাগাভীও শব্দটির ব্যাখ্যায় একই ভয়ের কথা বলেন। ইবন কাসীর জানান, বুখারীও তাদের মুনাফিক মনে করতেন, যারা ঈমানের ভান করত। \"নিহত ও বন্দি হওয়ার ভয়ে আত্মসমর্পণ করেছি\", এ অর্থটি তিনি সাঈদ ইবন জুবাইর, মুজাহিদ ও ইবন যায়দ থেকেও উদ্ধৃত করেন।"
+          },
+          {
+            "en": "Ibn Kathir himself holds that they were Muslims in whom faith had not yet become firm. His argument listens to the tone. Had they been hypocrites, he says, they would have been dealt with harshly and exposed, as the hypocrites are in Surah Bara'ah; these people were only being taught manners. He also rests on a hadith, given below. As-Sa'di speaks of people who entered Islam without insight and without carrying out what faith requires. This article takes neither side. On either reading, the claim was larger than what the heart held.",
+            "bn": "ইবন কাসীরের নিজের মত ভিন্ন। তাঁর মতে তারা মুসলিমই ছিল, তবে ঈমান তাদের মধ্যে তখনো মজবুত হয়নি। তাঁর যুক্তি কথার সুর নিয়ে। মুনাফিক হলে তাদের কঠোর ভাষায় ধরা হতো, গোমর ফাঁস করা হতো, যেমন সূরা বারাআতে মুনাফিকদের বেলায় হয়েছে। এখানে তাদের শুধু আদব শেখানো হচ্ছে। একটি হাদীসও তাঁর দলিল, যা নিচে আসছে। সা'দী বলেন এমন লোকদের কথা, যারা না বুঝেই ইসলামে ঢুকেছিল, ঈমানের দাবিগুলোও পালন করেনি। এ লেখা কোনো পক্ষ নিচ্ছে না। যেভাবেই পড়া হোক, অন্তরে যা ছিল, দাবিটা ছিল তার চেয়ে বড়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Merely a Muslim",
+          "bn": "নাকি শুধু মুসলিম"
+        },
+        "p": [
+          {
+            "en": "The hadith Ibn Kathir rests on, which al-Baghawi also brings in another wording, is about one man and not about these bedouins. It is in Sahih al-Bukhari (27), from Sa'd ibn Abi Waqqas (RA): \"Allah's Messenger (ﷺ) distributed (Zakat) amongst (a group of) people while I was sitting there but Allah's Messenger (ﷺ) left a man whom I thought the best of the lot. I asked, 'O Allah's Messenger (ﷺ)! Why have you left that person? By Allah I regard him as a faithful believer.' The Prophet (ﷺ) commented: 'Or merely a Muslim.'\"",
+            "bn": "ইবন কাসীর যে হাদীসের উপর ভর করেন, বাগাভীও তা আনেন অন্য শব্দে। হাদীসটি একজন মানুষকে নিয়ে, এই বেদুঈনদের নিয়ে নয়। এটি আছে সহীহ বুখারীতে (২৭), সা'দ ইবন আবী ওয়াক্কাস (রাঃ)-এর বর্ণনায়: \"আল্লাহর রসূল ﷺ একদল লোকের মধ্যে (যাকাত) বণ্টন করলেন, আমি সেখানে বসা ছিলাম। কিন্তু তিনি এমন একজনকে বাদ দিলেন, যাকে আমি তাদের মধ্যে সবচেয়ে ভালো মনে করতাম। আমি বললাম, 'হে আল্লাহর রসূল! ওই লোকটিকে কেন বাদ দিলেন? আল্লাহর কসম, আমি তো তাকে মু'মিন মনে করি।' নবী ﷺ বললেন: 'নাকি শুধু মুসলিম।'\""
+          },
+          {
+            "en": "Sa'd's account goes on: \"I remained quiet for a while, but could not help repeating my question because of what I knew about him. And then asked Allah's Messenger (ﷺ), 'Why have you left so and so? By Allah! He is a faithful believer.' The Prophet (ﷺ) again said, 'Or merely a Muslim.' And I could not help repeating my question because of what I knew about him. Then the Prophet (ﷺ) said, 'O Sa'd! I give to a person while another is dearer to me, for fear that he might be thrown on his face in the Fire by Allah.'\"",
+            "bn": "সা'দ (রাঃ) আরও বলেন: \"আমি কিছুক্ষণ চুপ থাকলাম। কিন্তু লোকটি সম্পর্কে যা জানতাম, তার কারণে কথাটা আবার না তুলে পারলাম না। আল্লাহর রসূল ﷺ-কে বললাম, 'অমুককে কেন বাদ দিলেন? আল্লাহর কসম! সে তো মু'মিন।' নবী ﷺ আবার বললেন, 'নাকি শুধু মুসলিম।' তার সম্পর্কে যা জানতাম, তার কারণে আমি আবারও কথাটা না তুলে পারলাম না। তখন নবী ﷺ বললেন, 'হে সা'দ! আমি একজনকে দিই, অথচ আরেকজন আমার কাছে তার চেয়ে বেশি প্রিয়। দিই এই ভয়ে যে, আল্লাহ হয়তো তাকে উপুড় করে আগুনে ফেলে দেবেন।'\""
+          },
+          {
+            "en": "In Arabic the reply is just aw musliman, \"or a Muslim\". From it Ibn Kathir draws that the Prophet ﷺ distinguished the Muslim from the believer, so faith is the more particular; and that the man was a Muslim, not a hypocrite, since he was left to the Islam he had. Ma'arif al-Qur'an, as told at 49:15, does not find that technical distinction in this verse. Notice how the hadith ends: the person passed over may be dearer. Muslim (150) has it too, and the reflection on 2:131 mentions it.",
+            "bn": "আরবিতে জবাবটা শুধু আও মুসলিমান, \"অথবা মুসলিম\"। এখান থেকে ইবন কাসীর বোঝেন, নবী ﷺ মুসলিম আর মু'মিনকে আলাদা করেছেন, তাই ঈমান ইসলামের চেয়ে বেশি বিশেষ। আর লোকটি মুসলিম ছিল, মুনাফিক নয়, কারণ তাকে তার ইসলামের উপরই ছেড়ে দেওয়া হয়েছে। মাআরিফুল কুরআন অবশ্য এ আয়াতে সেই পারিভাষিক পার্থক্য দেখে না, ৪৯:১৫ আয়াতের আলোচনায় তা বলা আছে। হাদীসের শেষটা খেয়াল করুন: যাকে দেওয়া হলো না, সে-ই হয়তো বেশি প্রিয়। সহীহ মুসলিমেও (১৫০) হাদীসটি আছে, ২:১৩১ আয়াতের আলোচনায় তার উল্লেখ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Yet Is Not Never",
+          "bn": "এখনো না মানে কখনো না নয়"
+        },
+        "p": [
+          {
+            "en": "Wa-lamma yadkhuli al-imanu fi qulubikum: and faith has not yet entered your hearts. The Arabic is lamma, not yet, a word the reflection on 3:142 explains. As-Sa'di builds on it. The meaning, he says, is at the time of these words that came from you, and so the phrase holds a hint about their condition afterwards; for many of them, he goes on, were favoured by Allah with true faith and with striving in His path. The correction was not the end of their story.",
+            "bn": "ওয়া লাম্মা ইয়াদখুলিল ঈমানু ফী কুলূবিকুম: আর ঈমান এখনো তোমাদের অন্তরে ঢোকেনি। আরবি শব্দটি লাম্মা, এখনো না। ৩:১৪২ আয়াতের আলোচনায় এর ব্যাখ্যা আছে। সা'দী এ শব্দের উপরই কথা গড়েন। তাঁর মতে এর মানে, তোমাদের মুখ থেকে কথাটা বের হওয়ার সময় পর্যন্ত। তাই তাদের পরের অবস্থার দিকেও এতে ইশারা আছে। কারণ তাদের অনেককেই আল্লাহ পরে সত্যিকারের ঈমান আর তাঁর পথে জিহাদের নিয়ামত দিয়েছেন। শুধরে দেওয়াটা তাদের কাহিনির শেষ ছিল না।"
+          },
+          {
+            "en": "What had not yet come in? At-Tabari says: knowledge of the laws of faith and of the realities of its meanings. As-Sa'di says they had believed out of fear, or hope, or something like these, and so the joy of faith had not entered their hearts. Al-Baghawi draws the general point: the reality of faith is affirmation by the heart, and what the tongue confesses and the body practises is not faith without that affirmation and without sincerity.",
+            "bn": "কী এখনো ঢোকেনি? তাবারী বলেন: ঈমানের বিধানগুলোর জ্ঞান আর তার অর্থের আসল রূপ। সা'দী বলেন, তারা ঈমান এনেছিল ভয়ে, আশায় বা এমন কোনো কারণে, তাই ঈমানের আনন্দ তাদের অন্তরে ঢোকেনি। বাগাভী টানেন সাধারণ কথাটা: ঈমানের আসল রূপ অন্তরের সত্য বলে মেনে নেওয়া। সেই মেনে নেওয়া আর ইখলাস না থাকলে মুখের স্বীকৃতি ও দেহের আমল ঈমান হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Held Back From You",
+          "bn": "আপনার পাওনায় কমতি নেই"
+        },
+        "p": [
+          {
+            "en": "The verse could have ended at the correction. It turns instead to what they should do next: wa-in tuti'u Allaha wa-rasulahu, and if you obey Allah and His Messenger. At-Tabari spells it out: follow His command and His Messenger's, do what He made obligatory and stop at what He forbade. Ibn Zayd reads it as the answer to the fault he had named: if you make your faith true by your deeds, that will be accepted from you. Al-Baghawi gives a gloss from Ibn 'Abbas (RA): that you make your faith sincere.",
+            "bn": "শুধরে দিয়েই আয়াতটি থেমে যেতে পারত। তা না করে এবার বলে, সামনে কী করতে হবে: ওয়া ইন তুতীউল্লাহা ওয়া রাসূলাহু, আর যদি তোমরা আল্লাহ ও তাঁর রসূলের আনুগত্য করো। তাবারী ভেঙে বলেন: তাঁর ও তাঁর রসূলের হুকুম মানো, যা ফরয করেছেন তা করো, যা নিষেধ করেছেন তা থেকে থামো। ইবন যায়দ আগে যে ঘাটতির কথা বলেছিলেন, এখানে তার সমাধান দেখেন: আমল দিয়ে ঈমানকে সত্য করলে তা তোমাদের কাছ থেকে কবুল করা হবে। বাগাভী ইবন আব্বাস (রাঃ) থেকে আনেন আরেকটি অর্থ: ঈমানকে খাঁটি করো।"
+          },
+          {
+            "en": "La yalitkum min a'malikum shay'a: He will not deprive you of anything of your deeds. In at-Tabari, Mujahid glosses it as He will not lessen you, and Qatada as He will not wrong you. As-Sa'di says not even the weight of a speck, nothing small and nothing large. Abu 'Amr read ya'litkum, and the other reciters yalitkum; al-Baghawi calls them two dialect forms with one meaning. Several commentators set beside it 52:21, which uses the related verb for deeds that Allah does not reduce. Whatever was done in obedience, even by a beginner, stays on the account.",
+            "bn": "লা ইয়ালিতকুম মিন আ'মালিকুম শাইআ: তোমাদের আমল থেকে তিনি কিছুই কমাবেন না। তাবারীর বর্ণনায় মুজাহিদ এর অর্থ করেন, তোমাদের কম দেবেন না, আর কাতাদাহ করেন, তোমাদের উপর জুলুম করবেন না। সা'দী বলেন, কণা পরিমাণও নয়, ছোট-বড় কিছুই বাদ যাবে না। আবু আমর পড়েছেন ইয়া'লিতকুম, অন্য কারীরা ইয়ালিতকুম। বাগাভীর মতে এ দুটি আরবের দুই ভাষারীতি, অর্থ একই। কয়েকজন তাফসীরকার এর পাশে রাখেন ৫২:২১, যেখানে আমল না কমানোর কথায় একই জাতের ক্রিয়া এসেছে। আনুগত্য করে যা করা হলো, একেবারে নতুন মানুষের হাতে হলেও, তা হিসাবে থেকে যায়।"
+          },
+          {
+            "en": "Then the close: Allah is Forgiving, Merciful. At-Tabari turns it towards the very people being corrected. Allah pardons, O bedouins, whoever obeys Him and repents to Him of past sins; so obey Him and He will forgive you, and repent to Him and He will have mercy on you. As-Sa'di finds the mercy in His accepting their repentance. A verse that began by turning back a claim ends by inviting the people who made it.",
+            "bn": "তারপর সমাপ্তি: আল্লাহ ক্ষমাশীল, দয়ালু। তাবারী কথাটা ফেরান ঠিক সেই লোকদের দিকেই, যাদের শুধরে দেওয়া হচ্ছিল। হে বেদুঈনরা, যে আল্লাহর আনুগত্য করে আর আগের গুনাহ থেকে তওবা করে, আল্লাহ তাকে মাফ করেন। তাই তাঁর কথা মানো, তিনি তোমাদের ক্ষমা করবেন। তাঁর কাছে তওবা করো, তিনি তোমাদের দয়া করবেন। সা'দী সেই দয়া দেখেন তওবা কবুল করার মধ্যে। যে আয়াত শুরু হয়েছিল এক দাবি ফিরিয়ে দিয়ে, তা শেষ হয় দাবিদারদেরই কাছে ডেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Honest Size of My Words",
+          "bn": "আমার কথার আসল মাপ"
+        },
+        "p": [
+          {
+            "en": "Nobody may take this verse as a tool for grading another person's faith. \"You have not believed\" was sent down by Allah, who knows what hearts hold, for His Prophet ﷺ to say to particular people. None of us has been told any such thing about a neighbour. As-Sa'di's caution about speaking of what is hidden in hearts is in the reflection on 49:15, and 49:16 reminds us who already knows everything in the heavens and the earth. What the surah gives us to live by together is 49:10: the believers are brothers.",
+            "bn": "অন্যের ঈমান মাপার যন্ত্র হিসেবে এ আয়াত কেউ ব্যবহার করতে পারে না। \"তোমরা ঈমান আনোনি\" কথাটা নাযিল করেছেন আল্লাহ, যিনি অন্তরের খবর জানেন। আর তা নবী ﷺ-কে বলতে বলা হয়েছে নির্দিষ্ট কিছু লোককে। প্রতিবেশী সম্পর্কে এমন কোনো খবর আমাদের কাউকে দেওয়া হয়নি। অন্তরের গোপন কথা নিয়ে রায় দেওয়ার ব্যাপারে সা'দীর সতর্কবাণী আছে ৪৯:১৫ আয়াতের আলোচনায়। আর ৪৯:১৬ মনে করিয়ে দেয়, আসমান ও যমীনের সবকিছু কে আগে থেকেই জানেন। পরস্পরের জন্য এ সূরা আমাদের হাতে দিয়েছে ৪৯:১০: মু'মিনরা ভাই ভাই।"
+          },
+          {
+            "en": "Turned on myself, the verse is useful. The Muyassar hears in it a rebuke for anyone who displays faith while his deeds testify otherwise, and that is a check I can run only on me. I may speak warmly of trust in Allah and then plan the week as if He had no part in it. The verse does not tell me to stop hoping for these things. It teaches me to say the smaller, truer sentence, to obey in what is already clear, and to bring the \"not yet\" to Allah, the Forgiving, the Merciful.",
+            "bn": "নিজের দিকে ফেরালে আয়াতটি বড় কাজের। মুয়াসসার এতে ধমক শোনে তার জন্য, যে ঈমান জাহির করে অথচ যার আমল উল্টো সাক্ষ্য দেয়। এ পরীক্ষা আমি চালাতে পারি কেবল নিজের উপর। আমি হয়তো আল্লাহর উপর ভরসা নিয়ে দরদ দিয়ে কথা বলি, তারপর সারা সপ্তাহের পরিকল্পনা করি এমনভাবে যেন সেখানে তাঁর কোনো হাত নেই। এসবের আশা ছাড়তে আয়াতটি বলে না। শেখায় আরও ছোট, আরও সত্য কথাটা বলতে, যা স্পষ্ট তা মানতে, আর \"এখনো না\" টুকু ক্ষমাশীল, দয়ালু আল্লাহর কাছে নিয়ে যেতে।"
+          }
+        ]
+      }
+    ]
+  },
   "49:15": {
     "sections": [
       {

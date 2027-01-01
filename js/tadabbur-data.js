@@ -73323,6 +73323,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No name, family or community is a shelter from Allah's justice. You are one of those He created, so seek His love by obeying Him and His forgiveness by turning back.",
     "lessonBn": "কোনো নাম, বংশ বা সমাজ আল্লাহর ন্যায়বিচার থেকে আড়াল হতে পারে না। আপনিও তাঁর সৃষ্টিরই একজন। তাই তাঁর ভালোবাসা খুঁজুন আনুগত্যে, আর তাঁর ক্ষমা খুঁজুন তওবায়।"
+  },
+  "49:14": {
+    "reflectionEn": "Some desert Arabs came and said, \"We have believed.\" The answer did not send them away. It gave them a smaller word that they could say truthfully: \"We have submitted.\" Faith had not yet entered their hearts, and \"not yet\" leaves a door open. Then comes a promise: obey Allah and His Messenger, and nothing of your deeds will be lost. I know the pull of the larger word. I can speak of trust, or humility, or love of the Prophet ﷺ, long before they have settled in me. The verse does not ask me to despair over that gap, or to go looking for it in anyone else. It asks me to name it honestly, to keep obeying, and to keep asking for what has not yet arrived.",
+    "reflectionBn": "মরুভূমির কিছু আরব এসে বলল, \"আমরা ঈমান এনেছি।\" জবাবে তাদের তাড়িয়ে দেওয়া হয়নি। তাদের হাতে তুলে দেওয়া হয়েছে আরেকটু ছোট একটা কথা, যা তারা সত্যি করেই বলতে পারে: \"আমরা আত্মসমর্পণ করেছি।\" ঈমান তাদের অন্তরে এখনো ঢোকেনি। এই \"এখনো\" শব্দটাই একটা দরজা খোলা রাখে। তারপর আসে প্রতিশ্রুতি: আল্লাহ ও তাঁর রসূলের কথা মেনে চলো, তোমাদের আমলের কিছুই হারাবে না। বড় কথাটা বলার টান আমিও চিনি। ভরসা, বিনয় বা নবী ﷺ-এর ভালোবাসা মনে থিতু হওয়ার অনেক আগেই আমি সেসব নিয়ে কথা বলতে পারি। এ ফাঁক দেখে আয়াতটি আমাকে নিরাশ হতে বলে না, অন্যের মধ্যে তা খুঁজতেও বলে না। বলে, ফাঁকটা সৎভাবে মেনে নিতে, আনুগত্য চালিয়ে যেতে, আর যা এখনো আসেনি তা চাইতে থাকতে।",
+    "pointsEn": [
+      "Which word do I use about my own faith that is larger than what I have actually reached?",
+      "What is the smaller, truer sentence I could say about myself before Allah today?",
+      "What good has \"not yet\" entered my heart, and have I asked Allah for it this week?",
+      "Which clear command could I simply obey now, without waiting until I feel ready?",
+      "When someone new to faith speaks with great confidence, do I help them grow, or do I enjoy finding the gap?"
+    ],
+    "pointsBn": [
+      "নিজের ঈমান নিয়ে আমি এমন কোন কথাটা বলি, যা আমার আসল অবস্থার চেয়ে বড়?",
+      "আজ আল্লাহর সামনে নিজের সম্পর্কে আরও ছোট, আরও সত্য কোন কথাটা আমি বলতে পারি?",
+      "কোন ভালো জিনিসটা আমার অন্তরে \"এখনো\" ঢোকেনি? এ সপ্তাহে কি আল্লাহর কাছে তা চেয়েছি?",
+      "মন তৈরি হওয়ার অপেক্ষায় না থেকে কোন স্পষ্ট হুকুমটা আমি এখনই মেনে নিতে পারি?",
+      "দ্বীনের পথে নতুন কেউ খুব জোর দিয়ে কথা বললে আমি কি তাকে এগোতে সাহায্য করি, নাকি তার ঘাটতি ধরতে পেরে মজা পাই?"
+    ],
+    "lessonEn": "Claim no more for your faith than is true, keep obeying Allah and His Messenger ﷺ, and trust that no deed of yours will be lost on the way.",
+    "lessonBn": "নিজের ঈমান নিয়ে যতটুকু সত্য ততটুকুই দাবি করুন, আল্লাহ ও তাঁর রসূল ﷺ-এর কথা মেনে চলতে থাকুন, আর ভরসা রাখুন যে এ পথে আপনার কোনো আমল হারাবে না।"
   }
 };
 
