@@ -78181,6 +78181,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Stop a wrong while you still have time, and give back what you owe. Take this warning for yourself, and never call another people's disaster their punishment.",
     "lessonBn": "সময় থাকতেই অন্যায় থামান, যার যা পাওনা ফিরিয়ে দিন। সতর্কবাণীটি নিজের জন্য নিন, অন্যের দুর্যোগকে কখনো তাদের শাস্তি বলে দেবেন না।"
+  },
+  "28:57": {
+    "reflectionEn": "They do not say the message is false. They say it will cost too much: follow the guidance with you, and we will be snatched from our land. The answer does not scold them for feeling fear. It asks them to look around. Who made this city a safe place while others were raided? Who has the fruits of everything carried to a valley like this one? They were already living inside His protection, and they feared that turning to Him would end it. I know that reasoning. I call something right, then count what people might do to me. Some fears are real, and those who carry them deserve kindness. But before I decide that obedience is unsafe, let me ask who has kept me safe until today.",
+    "reflectionBn": "তারা বলেনি যে বার্তাটা মিথ্যা। বলেছে, দাম বড় বেশি: আপনার সঙ্গে হিদায়াতের পথে চললে নিজেদের ভূমি থেকেই আমাদের ছিনিয়ে নেওয়া হবে। ভয় পাওয়ার জন্য জবাবে তাদের ধমক দেওয়া হয়নি। বলা হয়েছে চারপাশে তাকাতে। অন্যরা যখন লুটতরাজের শিকার, এই শহরকে তখন নিরাপদ রেখেছে কে? এমন এক উপত্যকায় সব কিছুর ফলফসল এনে দিচ্ছে কে? তারা আগে থেকেই তাঁর হেফাজতে ছিল, অথচ ভয় পাচ্ছিল, তাঁর দিকে ফিরলেই সেটা হারাবে। এই হিসাব আমারও চেনা। মুখে বলি কাজটা ঠিক, তারপর গুনতে বসি লোকে আমার কী করতে পারে। কিছু ভয় সত্যিই বাস্তব, আর যারা তা বয়ে বেড়ায় তাদের পাওনা মমতা। তবে আল্লাহর কথা মানাকে বিপদ ভাবার আগে নিজেকে একবার জিজ্ঞেস করি: আজ পর্যন্ত আমাকে নিরাপদে রেখেছেন কে?",
+    "pointsEn": [
+      "What do I already know is right, and keep putting off because of what people might do or say?",
+      "Which safety in my life have I stopped noticing because it has never failed me?",
+      "When I picture obeying Allah, do I expect Him to look after me, or to leave me on my own?",
+      "Whose hands and whose roads brought today's food to me, and did I thank the One who sent it?",
+      "Is there someone near me who is truly afraid of losing home or family for their faith, and how can I stand beside them?"
+    ],
+    "pointsBn": [
+      "কোন কাজটা ঠিক বলে জানি, তবু লোকে কী বলবে বা কী করবে ভেবে বারবার পিছিয়ে দিচ্ছি?",
+      "জীবনের কোন নিরাপত্তা কখনো হাতছাড়া হয়নি বলে এখন আর চোখেই পড়ে না?",
+      "আল্লাহর কথা মানার কথা ভাবলে আমি কি আশা করি তিনি আমাকে দেখে রাখবেন, নাকি ধরে নিই আমাকে একা ছেড়ে দেবেন?",
+      "আজকের খাবার কত হাত ঘুরে, কত পথ পেরিয়ে আমার কাছে এসেছে? যিনি পাঠিয়েছেন, তাঁর শুকরিয়া কি আদায় করেছি?",
+      "আমার কাছের কেউ কি ঈমানের কারণে ঘর বা পরিবার হারানোর ভয়ে সত্যিই কাঁপছে? আমি কীভাবে তার পাশে দাঁড়াতে পারি?"
+    ],
+    "lessonEn": "Following Allah's guidance is not what puts you in danger. Remember who has kept you safe and fed until now, and take the right step with trust in Him.",
+    "lessonBn": "আল্লাহর হিদায়াত মেনে চলা আপনাকে বিপদে ফেলে না। এতদিন কে আপনাকে নিরাপদে রেখেছেন আর খাইয়েছেন, তা মনে করুন, আর তাঁর উপর ভরসা রেখে সঠিক পা-টা বাড়ান।"
   }
 };
 

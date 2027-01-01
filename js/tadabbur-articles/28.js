@@ -5831,6 +5831,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:57": {
+    "sections": [
+      {
+        "h": {
+          "en": "Pulled Away in an Instant",
+          "bn": "এক ঝটকায় তুলে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa-qalu in nattabi'i l-huda ma'aka nutakhattaf min ardina: and they said, if we follow the guidance with you, we will be snatched from our land. At-Tabari names the speakers as the disbelievers of Quraysh and opens the sentence out: if we follow the truth you have brought and disown the rivals and the gods, people will snatch us from our land, all of them united in opposing and fighting us. Al-Qurtubi and al-Baghawi note that the land they mean is Makkah.",
+            "bn": "ওয়া কালূ ইন নাত্তাবি'ইল হুদা মা'আকা নুতাখাত্তাফ মিন আরদিনা: আর তারা বলল, আপনার সঙ্গে হিদায়াতের পথে চললে আমাদের ভূমি থেকে আমাদের ছিনিয়ে নেওয়া হবে। তাবারী বলেন, কথাটা কুরাইশের কাফিরদের। বাক্যটা তিনি খুলে দেন এভাবে: আপনি যে সত্য এনেছেন তা যদি মেনে নিই, আর শরীক ও উপাস্যদের ছেড়ে দিই, তাহলে সব মানুষ আমাদের বিরোধিতায় আর যুদ্ধে এক হয়ে আমাদের ভূমি থেকে ছিনিয়ে নেবে। কুরতুবী ও বাগাভী জানান, ভূমি বলতে তারা মক্কাকেই বুঝিয়েছে।"
+          },
+          {
+            "en": "The verb carries the picture. Al-Qurtubi and al-Baghawi both define it as pulling something away quickly. It is passive here, so the sentence does not name who would do the snatching; the commentators supply the Arabs around them. As-Sa'di and al-Muyassar say what it would look like: killing, captivity and the plunder of property. Ibn Kathir adds that they feared being snatched wherever they might be. The same verb tells of other people's fear in 8:26 and other people's fate in 29:67, and each has its own reflection.",
+            "bn": "ছবিটা ধরা আছে ক্রিয়াপদে। কুরতুবী ও বাগাভী দুজনেই এর অর্থ করেন দ্রুত টেনে নেওয়া। কে ছিনিয়ে নেবে, বাক্যে তা বলা নেই। তাফসীরকারেরা বলে দেন, চারপাশের আরবরা। সেটা দেখতে কেমন হতো, তা বলেন সা'দী ও মুয়াসসার: হত্যা, বন্দিত্ব আর ধনসম্পদ লুট। ইবন কাসীর যোগ করেন, তাদের ভয় ছিল যেখানেই থাকুক সেখান থেকেই তাদের তুলে নেওয়া হবে। একই ক্রিয়া ৮:২৬ আয়াতে অন্য একদল মানুষের ভয়ের কথা বলে, আর ২৯:৬৭ আয়াতে অন্যদের পরিণতির কথা। দুটিরই আলাদা আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Man, Three Names",
+          "bn": "একজন মানুষ, তিন রকম নাম"
+        },
+        "p": [
+          {
+            "en": "The verse says they said, in the plural. Some reports put one man in front of the rest, and his name reaches us in more than one form. At-Tabari has it from Ibn 'Abbas (RA), through Ibn Abi Mulayka, as al-Harith ibn Nawfal. Ibn Kathir quotes an-Nasa'i's report from Ibn 'Abbas, where he is al-Harith ibn 'Amir ibn Nawfal. Al-Qurtubi, from Ibn 'Abbas, and al-Baghawi have al-Harith ibn 'Uthman ibn Nawfal ibn 'Abd Manaf, and Ma'arif al-Qur'an shortens that to Harith ibn 'Uthman.",
+            "bn": "আয়াতে আছে 'তারা বলল', বহুবচনে। কিছু বর্ণনা অবশ্য সবার সামনে একজনকে দাঁড় করায়, আর তার নাম আমাদের কাছে পৌঁছেছে কয়েক রকমে। তাবারী ইবন আবী মুলাইকার সূত্রে ইবন আব্বাস (রাঃ) থেকে আনেন হারিস ইবন নাওফাল। ইবন কাসীর ইবন আব্বাস থেকে নাসাঈর যে বর্ণনা উদ্ধৃত করেন, তাতে নাম হারিস ইবন আমির ইবন নাওফাল। ইবন আব্বাসের সূত্রে কুরতুবী, আর বাগাভীও, লেখেন হারিস ইবন উসমান ইবন নাওফাল ইবন আবদ মানাফ। মাআরিফুল কুরআন সংক্ষেপে বলে হারিস ইবন উসমান।"
+          },
+          {
+            "en": "None says which form is right; an-Nasa'i's report is ungraded, and its own chain admits a gap before Ibn 'Abbas. At-Tabari also carries a second report from Ibn 'Abbas with no name in it at all: they were people of Quraysh who said to Muhammad ﷺ, if we follow you, people will snatch us away. Ma'arif keeps both, the one man and other Makkans with him. Only al-Baghawi says in so many words that the verse came down about him. None of the commentaries read here attaches a saying of the Prophet ﷺ to this verse.",
+            "bn": "কোন নামটা ঠিক, তা কেউ বলেননি। নাসাঈর বর্ণনার কোনো মানও উল্লেখ করা হয়নি, আর তার সনদেই বলা আছে, ইবন আব্বাস থেকে তা সরাসরি শোনা হয়নি। তাবারী ইবন আব্বাস থেকে আরেকটি বর্ণনা আনেন, যাতে কারও নামই নেই: এরা কুরাইশের কিছু লোক, যারা মুহাম্মাদ ﷺ-কে বলেছিল, আপনাকে অনুসরণ করলে লোকে আমাদের ছিনিয়ে নেবে। মাআরিফ দুটোই রাখে, সেই একজন আর তার সঙ্গে মক্কার অন্যরাও। আয়াতটি তার ব্যাপারেই নাযিল হয়েছে, এ কথা সরাসরি বলেন শুধু বাগাভী। এখানে যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "We Know, But We Fear",
+          "bn": "জানি, কিন্তু ভয় পাই"
+        },
+        "p": [
+          {
+            "en": "What stands out in these reports is how much the speaker concedes. In al-Qurtubi he tells the Prophet ﷺ: we know that what you say is true, but what keeps us from following the guidance with you and believing in you is the fear that the Arabs will snatch us from our land, for they are united against us and we have no strength to face them. Al-Baghawi's wording is close to this. At-Tabari's report goes further, though it introduces the words with they claimed: we know that you are the Messenger of Allah, but we are afraid.",
+            "bn": "এসব বর্ণনায় চোখে পড়ে, বক্তা কতখানি মেনে নিচ্ছে। কুরতুবীর বর্ণনায় সে নবী ﷺ-কে বলে: আমরা জানি আপনার কথা সত্য। কিন্তু আপনার সঙ্গে হিদায়াতের পথে চলতে আর আপনার উপর ঈমান আনতে আমাদের আটকে রাখছে এই ভয় যে, আরবরা আমাদের ভূমি থেকে আমাদের ছিনিয়ে নেবে। তারা আমাদের বিরুদ্ধে এককাট্টা, আর তাদের সামলানোর শক্তি আমাদের নেই। বাগাভীর ভাষাও এর কাছাকাছি। তাবারীর বর্ণনা আরও এগিয়ে যায়, যদিও কথাটা সেখানে এসেছে 'তাদের দাবি' বলে: আমরা জানি আপনি আল্লাহর রাসূল, তবে আমরা ভয় পাই।"
+          },
+          {
+            "en": "The verse's own wording leans the same way, though this is our observation: in the words it gives them, they call what they are refusing the guidance. Al-Qurtubi counts the plea among their ta'allulat, the pretexts they used to offer, and Ibn Kathir calls what they offered as an excuse false. Nothing in the sentence argues against the message. It speaks only of the cost. The reflection on 6:33 looks at people who knew and still refused; what was settled in any one heart is for Allah to know.",
+            "bn": "আয়াতের নিজের শব্দও সেদিকেই ইঙ্গিত করে, যদিও এটি আমাদের পর্যবেক্ষণ: তাদের মুখে যে কথা এসেছে, তাতে যা তারা ফিরিয়ে দিচ্ছে তাকে তারাই বলছে হিদায়াত। কুরতুবী এ কথাকে ধরেন তাদের তা'আল্লুলাতের মধ্যে, মানে যেসব ছুতা তারা দেখাত। ইবন কাসীর বলেন, তাদের দেখানো এই ওজর মিথ্যা। গোটা বাক্যে বার্তার বিরুদ্ধে একটা যুক্তিও নেই, আছে শুধু দামের হিসাব। যারা জেনেও মানেনি, তাদের কথা আছে ৬:৩৩ আয়াতের আলোচনায়। কোন অন্তরে আসলে কী ছিল, তা আল্লাহই জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Protected Before They Believed",
+          "bn": "ঈমানের আগেই যে হেফাজত"
+        },
+        "p": [
+          {
+            "en": "A-wa-lam numakkin lahum haraman aminan: have We not established for them a secure sanctuary? The answer points to a protection they already have. Ibn Kathir's reasoning, that a place safe for them in disbelief would hardly become unsafe once they followed the truth, is set out in the reflection on 28:56. Yahya ibn Sallam, in al-Qurtubi, turns the thought into a question put to them: you were safe in His sanctuary, eating His provision and worshipping others; are you afraid, then, if you worship Him and believe in Him?",
+            "bn": "আওয়ালাম নুমাক্কিন লাহুম হারামান আমিনা: আমি কি তাদের জন্য এক নিরাপদ হারাম প্রতিষ্ঠিত করিনি? জবাবটা আঙুল তোলে এমন হেফাজতের দিকে, যা তারা আগে থেকেই পাচ্ছে। কুফরের অবস্থায় যে জায়গা তাদের জন্য নিরাপদ ছিল, সত্য মেনে নিলে তা অনিরাপদ হবে কেন? ইবন কাসীরের এই যুক্তি ২৮:৫৬ আয়াতের আলোচনায় আছে। কুরতুবীর উদ্ধৃতিতে ইয়াহইয়া ইবন সাল্লাম ভাবনাটাকে তাদের প্রতি প্রশ্ন বানিয়ে দেন: তোমরা তাঁর হারামে নিরাপদে ছিলে, তাঁর রিযিক খেতে, আর ইবাদত করতে অন্যের। এখন তাঁর ইবাদত করলে, তাঁর উপর ঈমান আনলে ভয় পাচ্ছ?"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, relaying Ibn Sallam, sharpens it: living that way had never worried them, and believing did. In its own summary, the worst kind of ignorance is to suppose that the Lord who had been so kind to them would take these gifts away if they believed in Him. As-Sa'di looks beneath the sentence and finds su' az-zann, a bad opinion of Allah: that He would not help His religion or raise His word, but would leave its people in the power of others, and that falsehood would rise above the truth.",
+            "bn": "ইবন সাল্লামের কথা তুলে ধরতে গিয়ে মাআরিফুল কুরআন সেটাকে আরও ধারালো করে: ওভাবে জীবন কাটানো নিয়ে তাদের কখনো দুশ্চিন্তা হয়নি, দুশ্চিন্তা হলো ঈমান আনা নিয়ে। মাআরিফের নিজের সারকথা হলো, যে রব তাদের প্রতি এত দয়া করেছেন, তাঁর উপর ঈমান আনলে তিনিই এসব নিয়ামত কেড়ে নেবেন, এমন ভাবা সবচেয়ে খারাপ রকমের অজ্ঞতা। সা'দী কথাটার তলায় খুঁজে পান সূউয যন, আল্লাহ সম্পর্কে মন্দ ধারণা। যেন তিনি তাঁর দীনকে সাহায্য করবেন না, তাঁর কালিমাকে উঁচু করবেন না, বরং দীনের লোকদের অন্যের হাতে ছেড়ে দেবেন। যেন বাতিলই হকের উপরে উঠে যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gazelles Beside the Wolves",
+          "bn": "নেকড়ের পাশে নির্ভয় হরিণ"
+        },
+        "p": [
+          {
+            "en": "What did that safety consist of? At-Tabari glosses the phrase as preparing for them a land where Allah forbade people to shed blood and kept them from harming its residents, secure from raid, killing and captivity. Al-Qurtubi reads aminan as dha amn, possessing safety. He and al-Baghawi draw the contrast: before Islam the Arabs raided and killed each other, while the people of Makkah were safe wherever they were, because of the sanctity of the Haram. Where that sanctity comes from is told in the reflection on 27:91.",
+            "bn": "সেই নিরাপত্তা আসলে কেমন ছিল? তাবারীর ব্যাখ্যায়, আল্লাহ তাদের জন্য এমন এক ভূমি তৈরি করে দিয়েছেন, যেখানে রক্তপাত তিনি মানুষের জন্য হারাম করেছেন, আর বাসিন্দাদের ক্ষতি করা থেকে লোকদের ঠেকিয়ে রেখেছেন। হামলা, হত্যা ও বন্দিত্ব থেকে তারা সেখানে নিরাপদ। কুরতুবী আমিনান শব্দের অর্থ করেন নিরাপত্তাওয়ালা। তিনি ও বাগাভী পার্থক্যটা দেখান: জাহিলি যুগে আরবরা একে অন্যের উপর হামলা করত, একে অন্যকে হত্যা করত, অথচ হারামের মর্যাদার কারণে মক্কাবাসী যেখানেই থাকুক নিরাপদ ছিল। এই মর্যাদা কোথা থেকে এল, তা আছে ২৭:৯১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Qatada has two reports in at-Tabari. In one, they are safe inside their sanctuary, neither raided there nor afraid. In the other the safety goes out with them: they travelled where they wished, and when one of them said, I am from the people of the Haram, no one troubled him, while anyone else who went out was killed. The second report meets their fear most directly, in our view. They were afraid of what the Arabs would do to them, and it was those same Arabs who let them pass at the mention of this place.",
+            "bn": "তাবারীতে কাতাদার বর্ণনা দুটি। একটিতে তারা নিজেদের হারামের ভেতরে নিরাপদ, সেখানে কেউ তাদের উপর হামলা করে না, তাদের ভয়ও নেই। অন্যটিতে নিরাপত্তা তাদের সঙ্গে বাইরেও যায়। তারা যেখানে খুশি যেত। কেউ যদি বলত, আমি হারামের লোক, তাকে কেউ ঘাঁটাত না, অথচ অন্য কেউ বের হলে মারা পড়ত। আমাদের মনে হয়, এই দ্বিতীয় বর্ণনাই তাদের ভয়ের সবচেয়ে সরাসরি জবাব। আরবরা কী করবে, তা নিয়েই তো তাদের ভয়। অথচ এই জায়গার নাম শুনেই সেই আরবরা তাদের পথ ছেড়ে দিত।"
+          },
+          {
+            "en": "Smaller details bring it close. Al-Baghawi says it was well known that gazelles were safe there from wolves, and doves from kites. Ma'arif al-Qur'an says that a son who met his father's killer in the Haram could not raise a hand against him, however strongly he longed for revenge. As-Sa'di thinks of the visitors: many come to it and seek it out, those far away and those nearby honour it, and its people are left undisturbed, while every place around them was hemmed in by fear on all sides.",
+            "bn": "ছোট ছোট কিছু খুঁটিনাটি ছবিটাকে কাছে আনে। বাগাভী বলেন, এ কথা সবার জানা ছিল যে সেখানে নেকড়ের হাত থেকে হরিণ নিরাপদ, চিলের হাত থেকে কবুতর। মাআরিফুল কুরআন বলে, হারামে বাবার হত্যাকারীকে সামনে পেলেও ছেলে তার গায়ে হাত তুলতে পারত না, প্রতিশোধের ইচ্ছা যত তীব্রই হোক। সা'দীর চোখ যায় আগন্তুকদের দিকে। বহু মানুষ সেখানে আসে, সেখানে যাওয়ার নিয়ত করে, দূরের ও কাছের সবাই তাকে সম্মান করে। তার বাসিন্দাদের কেউ বিরক্ত করে না, অথচ আশপাশের প্রতিটি জায়গা ছিল চারদিক থেকে ভয়ে ঘেরা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like Water Into a Basin",
+          "bn": "যেমন হাউজে পানি জমে"
+        },
+        "p": [
+          {
+            "en": "Yujba ilayhi: to it are gathered. At-Tabari, al-Qurtubi and al-Baghawi all explain the verb through water: people say it of gathering water in a hawd, a basin, and al-Qurtubi adds that a jabiya is a large basin. So the picture, as we see it, is of many streams led to a single place. At-Tabari says what is meant is that the fruits of every land are carried there. Muqatil, in al-Baghawi, says simply: carried to the Haram.",
+            "bn": "ইউজবা ইলাইহি: সেখানে এনে জমা করা হয়। তাবারী, কুরতুবী ও বাগাভী তিনজনই ক্রিয়াটি বোঝান পানি দিয়ে। হাউজে পানি জমা করার বেলায় লোকে এই শব্দই বলে। কুরতুবী যোগ করেন, বড় হাউজকে বলা হয় জাবিয়া। আমাদের চোখে ছবিটা তাই এমন: নানা দিকের অনেক ধারা এসে মিলছে এক জায়গায়। তাবারী বলেন, এখানে উদ্দেশ্য হলো, সব দেশের ফলফসল সেখানে বয়ে আনা হয়। বাগাভীর উদ্ধৃতিতে মুকাতিল বলেন সোজা কথায়: হারামে বয়ে আনা হয়।"
+          },
+          {
+            "en": "The word is recited in two ways. Al-Baghawi gives tujba, with ta', as the reading of the people of Madinah and of Ya'qub, and al-Qurtubi names Nafi' for it; the others read yujba, with ya'. The ta' is there because of the word for fruits, which is feminine. For the ya', al-Qurtubi gives Abu 'Ubayd's reasons for choosing it: something stands between the feminine noun and its verb, and the plural fruits is not a true feminine. Neither commentator draws a difference in meaning from it.",
+            "bn": "শব্দটি দুভাবে পড়া হয়। বাগাভী জানান, মদীনাবাসী ও ইয়াকুব পড়েন তা দিয়ে, তুজবা। কুরতুবী এই কিরাআতের জন্য নাফি'র নাম নেন। অন্যরা পড়েন ইয়া দিয়ে, ইউজবা। তা এসেছে 'ফলফসল' শব্দের কারণে, আরবিতে সেটি স্ত্রীলিঙ্গ। আর ইয়া বেছে নেওয়ার পেছনে আবু উবাইদের যুক্তি কুরতুবী তুলে ধরেন: স্ত্রীলিঙ্গ শব্দ আর তার ক্রিয়ার মাঝখানে অন্য শব্দ এসে গেছে, তা ছাড়া এই বহুবচন প্রকৃত স্ত্রীলিঙ্গও নয়। এতে অর্থের কোনো পার্থক্য দুজনের কেউই দেখাননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Wide Is Every Thing?",
+          "bn": "'সব কিছু' কতখানি?"
+        },
+        "p": [
+          {
+            "en": "Thamaratu kulli shay': the fruits of every thing. Ibn 'Abbas (RA), through Mujahid in at-Tabari, says the fruits of the earth, and al-Qurtubi gives from him and others the fruits of every land and town. Ibn Kathir begins nearby, with the produce of at-Ta'if and other places around, and then adds trade goods and wares. As-Sa'di's list is fruits, foods and merchandise. Ma'arif al-Qur'an rests a wider sense on the word thing, where tree might have been expected; the reflection on 14:37 takes that up.",
+            "bn": "সামারাতু কুল্লি শাই: সব কিছুর ফলফসল। তাবারীতে মুজাহিদের সূত্রে ইবন আব্বাস (রাঃ) বলেন, জমিনের ফলফসল। কুরতুবী তাঁর ও অন্যদের থেকে আনেন, প্রতিটি দেশ ও শহরের ফলফসল। ইবন কাসীর শুরু করেন কাছের জায়গা দিয়ে, তায়েফ ও আশপাশের ফলন। তারপর যোগ করেন ব্যবসার পণ্য ও মালপত্র। সা'দীর তালিকায় আছে ফল, খাবার ও পণ্যসামগ্রী। মাআরিফুল কুরআন অর্থটা আরও বড় করে দেখে একটি শব্দের জোরে: 'সব গাছের' বলাই যেখানে স্বাভাবিক ছিল, আয়াত বলেছে 'সব কিছুর'। সে কথা ১৪:৩৭ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "Then comes the phrase that says where to look: rizqan min ladunna, a provision from Us. At-Tabari and Ibn Kathir both gloss it as min 'indina, from Us. Every load that came in had an owner, a driver and a buyer, and the Makkans could have named them; the verse names Him who is behind them all. That is our thought, but it suits what the commentators heard in the excuse. As-Sa'di heard a fear of plundered property there, and the answer speaks of provision as well as of safety.",
+            "bn": "এরপর আসে সেই কথা, যা বলে দেয় কোন দিকে তাকাতে হবে: রিযকাম মিল্লাদুন্না, আমার পক্ষ থেকে রিযিক। তাবারী ও ইবন কাসীর দুজনেই এর অর্থ করেন মিন ইনদিনা, আমার কাছ থেকে। যত বোঝা আসত, প্রতিটির মালিক ছিল, চালক ছিল, ক্রেতা ছিল। মক্কার লোকেরা তাদের নামও বলতে পারত। আয়াত নাম নেয় তাঁর, যিনি সবার পেছনে। ভাবনাটা আমাদের, তবে তাফসীরকারেরা ওই অজুহাতে যা শুনেছেন তার সঙ্গে এটি মেলে। সা'দী সেখানে সম্পদ লুট হওয়ার ভয় শুনেছেন, আর জবাবে নিরাপত্তার পাশাপাশি রিযিকের কথাও এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Know What, Exactly?",
+          "bn": "অধিকাংশ কী জানত না"
+        },
+        "p": [
+          {
+            "en": "Wa-lakinna aktharahum la ya'lamun: but most of them do not know. Know what? The verse does not say, and the commentators fill the gap differently. At-Tabari: that it is We who settled them in a secure sanctuary, provided for them in it and had fruits from every land brought to them; not knowing who did this for them, they disbelieve and do not thank Him. Al-Muyassar shifts it a little: they do not know the worth of these favours, so as to thank Him who gave them and obey Him.",
+            "bn": "ওয়া লাকিন্না আকসারাহুম লা ইয়া'লামূন: কিন্তু তাদের অধিকাংশই জানে না। কী জানে না? আয়াতে তা বলা নেই, আর তাফসীরকারেরা ফাঁকটা ভরেন ভিন্ন ভিন্নভাবে। তাবারী বলেন, তারা জানে না যে আমিই তাদের নিরাপদ হারামে বসিয়েছি, সেখানে রিযিক দিয়েছি, সব দেশ থেকে ফলফসল এনে দিয়েছি। কে তাদের জন্য এসব করেছেন তা না জানায় তারা কুফরি করে, তাঁর শুকরিয়া আদায় করে না। মুয়াসসারের কথা একটু আলাদা: তারা এসব নিয়ামতের কদর জানে না। জানলে যিনি দিয়েছেন তাঁর শুকরিয়া আদায় করত, তাঁর কথা মানত।"
+          },
+          {
+            "en": "Al-Baghawi takes a different object: they do not know that what he says is true. His own report had the speaker say, we know it is true. Our thought, not his, is that the verse says most of them and not all, so one man may admit what the crowd around him does not see. Ibn Kathir reads the clause as the root of the whole sentence: this is why they said what they said. As-Sa'di turns to what was owed instead: let them praise their Lord for this complete safety and this plentiful provision.",
+            "bn": "বাগাভী ধরেন অন্য কথা: তারা জানে না যে তিনি যা বলছেন তা সত্য। অথচ তাঁর নিজের আনা বর্ণনাতেই বক্তা বলেছিল, আমরা জানি এটা সত্য। আমাদের ভাবনা, বাগাভীর নয়: আয়াত বলেছে অধিকাংশ, সবাই বলেনি। চারপাশের ভিড় যা দেখে না, একজন তা স্বীকার করতেই পারে। ইবন কাসীর এ অংশকে গোটা কথার গোড়া হিসেবে পড়েন: এ কারণেই তারা যা বলার বলেছে। সা'দী বলেন তাদের আসলে কী করা উচিত ছিল: এই পূর্ণ নিরাপত্তা আর এই প্রচুর রিযিকের জন্য তারা যেন তাদের রবের প্রশংসা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Danger Is Real",
+          "bn": "বিপদ যখন সত্যিকারের"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes some of Quraysh in the Prophet's ﷺ time, living in a protected city, and the answer they were given. It licenses nothing against any living person or community. Nor is it a stick to use on someone who is frightened today. A person who may lose a home, a job or a family for believing is not inventing an excuse, and may have no sanctuary around them. What they need from us is shelter, company and prayer, not a charge of weak faith.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর যুগের কুরাইশের কিছু লোকের কথা বলে, যারা এক সুরক্ষিত শহরে থাকত, আর বলে তাদের কী জবাব দেওয়া হয়েছিল। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। আজ যে ভয়ে আছে, তাকে খোঁচা দেওয়ার হাতিয়ারও এটি নয়। ঈমানের কারণে যার ঘর, চাকরি বা পরিবার হারানোর আশঙ্কা, সে ছুতা বানাচ্ছে না। হয়তো তার চারপাশে কোনো হারামও নেই। আমাদের কাছে তার দরকার আশ্রয়, সঙ্গ আর দোয়া, দুর্বল ঈমানের অপবাদ নয়।"
+          },
+          {
+            "en": "The Qur'an speaks of such fear with care. In 8:26 the believers are reminded that they too once feared being snatched away, and that Allah sheltered them. 2:155 says that fear will be part of the test, along with hunger and a loss of fruits, the same word as here, and it ends with good news for the patient. 16:106 makes an exception for someone who is forced while the heart is at rest in faith. So a life without loss is not promised. What this verse corrects is the idea that guidance itself is the danger.",
+            "bn": "এমন ভয়ের কথা কুরআন মমতা নিয়েই বলে। ৮:২৬ আয়াতে মুমিনদের মনে করিয়ে দেওয়া হয়, তারাও একদিন ছিনিয়ে নেওয়ার ভয়ে ছিল, আর আল্লাহ তাদের আশ্রয় দিয়েছেন। ২:১৫৫ আয়াত জানায়, পরীক্ষার মধ্যে ভয় থাকবে, ক্ষুধা থাকবে, থাকবে ফলফসলের ক্ষতিও, ঠিক এ আয়াতের শব্দটিই। সে আয়াত শেষ হয় ধৈর্যশীলদের সুসংবাদ দিয়ে। যাকে জোর করা হয় অথচ যার অন্তর ঈমানে স্থির, ১৬:১০৬ তাকে আলাদা করে রাখে। কাজেই ক্ষতিহীন জীবনের প্রতিশ্রুতি নেই। এ আয়াত শুধরে দেয় এই ধারণাটা যে, হিদায়াতই বিপদ।"
+          },
+          {
+            "en": "Many of us stand nearer to the Makkans, with some safety already in hand. So the question can be a small one. Which step am I putting off because people might turn on me: an honest figure at work, a prayer where no one else prays, a word to relatives about an unfair share? The fear may be partly right. Before I weigh it, I can count what already surrounds me, a roof, a meal carried from far away, and say who sent it. Then I can ask Him for the courage to take one step.",
+            "bn": "আমাদের অনেকের অবস্থা বরং মক্কার লোকদের কাছাকাছি, কিছু নিরাপত্তা হাতে আছেই। প্রশ্নটা তাই ছোট হতে পারে। লোকে বিগড়ে যাবে ভেবে কোন কাজটা আমি পিছিয়ে দিচ্ছি? অফিসের হিসাবে সঠিক অঙ্কটা লেখা, যেখানে কেউ নামায পড়ে না সেখানে নামাযে দাঁড়ানো, নাকি ভাগে কেউ ঠকলে আত্মীয়দের সে কথা বলা? ভয়টা হয়তো কিছুটা ঠিকও। তবু মাপতে বসার আগে গুনে নিই কী কী আমাকে ঘিরে আছে: মাথার উপর ছাদ, বহু দূর থেকে আসা একবেলা খাবার। বলি, এসব কে পাঠিয়েছেন। তারপর তাঁর কাছেই চাই একটা পা বাড়ানোর সাহস।"
+          }
+        ]
+      }
+    ]
+  },
   "28:58": {
     "sections": [
       {
