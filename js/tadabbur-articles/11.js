@@ -6627,6 +6627,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:65": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Limit, Already Crossed",
+          "bn": "সীমা পেরোনো হয়ে গেছে"
+        },
+        "p": [
+          {
+            "en": "In 11:64 Salih (AS) pointed Thamud to the she-camel of Allah and set one limit: let her graze, do not touch her with harm, or a near punishment will seize you. This verse opens with the limit already broken: fa-'aqaruha, so they hamstrung her. A second fa follows, fa-qala, so he said, and what he says is a date. Eleven Arabic words hold the deed, the announcement and its guarantee. In 11:66 the command comes and the believers are saved; in 11:67 a cry takes the rest.",
+            "bn": "১১:৬৪ আয়াতে সালিহ (আঃ) সামূদকে আল্লাহর উষ্ট্রী দেখিয়ে একটা সীমা টেনে দিয়েছিলেন: তাকে চরে খেতে দাও, কোনো ক্ষতি কোরো না, নইলে নিকটবর্তী আযাব তোমাদের ধরবে। এ আয়াত শুরুই হয় সীমা ভাঙার খবর দিয়ে: ফা'আকারূহা, তারা তার পায়ের রগ কেটে ফেলল। তারপর আরেকটি 'ফা', ফাকালা, তখন তিনি বললেন। তিনি যা বললেন তা আসলে এক মেয়াদ। আরবিতে মোট ১১টি শব্দে আছে কাজটা, ঘোষণাটা, আর তার নিশ্চয়তা। ১১:৬৬ আয়াতে আল্লাহর হুকুম আসে, মুমিনরা বেঁচে যান। ১১:৬৭ আয়াতে এক বিকট আওয়াজ বাকিদের ধরে ফেলে।"
+          },
+          {
+            "en": "At-Tabari hears something unspoken before the blow. The sentence leaves a word out, he writes, because what is visible points to it: they denied him, and so they hamstrung her. The Muyassar fills the gap the same way, and 91:14 says the pair aloud, fa-kadhdhabuhu fa-'aqaruha. The hand, then, moved after a judgement about the man who had warned them. What 'aqr means, and who struck, are read at 7:77 and 54:29. This article stays with what Salih (AS) said next.",
+            "bn": "আঘাতের আগে একটা না-বলা কথা আছে, তাবারী সেটা ধরিয়ে দেন। তিনি লেখেন, বাক্য থেকে একটা কথা বাদ রাখা হয়েছে, কারণ যা সামনে আছে তা থেকেই সেটা বোঝা যায়: তারা তাঁকে মিথ্যাবাদী বলল, তারপর উষ্ট্রীর রগ কাটল। মুয়াসসারও ফাঁকটা এভাবেই ভরে। আর ৯১:১৪ আয়াতে দুটি কথাই মুখে বলা আছে: ফাকাযযাবূহু ফা'আকারূহা। অর্থাৎ হাত ওঠার আগেই সতর্ককারী মানুষটি সম্পর্কে তারা রায় দিয়ে ফেলেছিল। 'আকর মানে কী, আঘাত কে করেছিল, সে আলোচনা আছে ৭:৭৭ ও ৫৪:২৯ আয়াতে। এখানে আমরা থাকছি সালিহ (আঃ)-এর পরের কথাটুকু নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "So-and-So Did It",
+          "bn": "করেছে তো অমুক"
+        },
+        "p": [
+          {
+            "en": "The verb is plural. Al-Qurtubi explains on this verse that only some of them hamstrung her, and that the deed was attributed to all because it was done with the consent of the rest. At-Tabari makes the tribe the subject outright: Thamud hamstrung the she-camel of Allah. The reflection on 7:77 follows the report of how that consent was collected. Here, notice that the reply is plural too. Tamatta'u is said to all of them, and nobody is told that his own days are not being counted.",
+            "bn": "ক্রিয়াটি বহুবচন। এ আয়াতের ব্যাখ্যায় কুরতুবী বলেন, রগ কেটেছিল তাদের কয়েকজন, কিন্তু কাজটা সবার নামে লেখা হয়েছে, কারণ বাকিরা তাতে রাজি ছিল। তাবারী সোজাসুজি গোটা জাতিকেই কর্তা বানান: সামূদ আল্লাহর উষ্ট্রীর রগ কাটল। সেই সম্মতি কীভাবে জোগাড় হয়েছিল, তার বর্ণনা আছে ৭:৭৭ আয়াতের আলোচনায়। এখানে খেয়াল করার বিষয়, জবাবটাও বহুবচনে। তামাত্তা'ঊ বলা হচ্ছে তাদের সবাইকে। কাউকে আলাদা করে বলা হচ্ছে না যে তার দিনগুলো এ গোনার বাইরে।"
+          },
+          {
+            "en": "A story al-Baghawi relays under 7:79 shows people trying to climb out of that plural. When Salih (AS) was told and came, they went out to meet him with excuses: O prophet of Allah, so-and-so hamstrung her, and we have no sin in it. In his telling it is not raised to the Prophet ﷺ, and the verse does not need it. Yet the excuse is familiar. People who did not mind while a wrong was being planned can discover, once it is done, that it was somebody else's work.",
+            "bn": "৭:৭৯ আয়াতের ব্যাখ্যায় বাগাভী একটি কাহিনি আনেন। সেখানে দেখা যায়, লোকে ওই বহুবচন থেকে নিজেকে বের করে নিতে চাইছে। খবর পেয়ে সালিহ (আঃ) এলে তারা ওজর নিয়ে তাঁর সামনে হাজির হয়: হে আল্লাহর নবী, রগ তো কেটেছে অমুক, এতে আমাদের কোনো গুনাহ নেই। তাঁর বর্ণনায় কাহিনিটি নবী ﷺ পর্যন্ত পৌঁছানো নয়, আর আয়াতের বক্তব্যও এর উপর দাঁড়িয়ে নেই। তবে অজুহাতটা আমাদের চেনা। অন্যায়ের পরিকল্পনার সময় যাদের কোনো আপত্তি থাকে না, কাজ শেষ হলে তাদেরই মনে পড়ে যে ওটা ছিল অন্য কারও কাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enjoy, Meaning Stay Alive",
+          "bn": "ভোগ করো, মানে বেঁচে থাকো"
+        },
+        "p": [
+          {
+            "en": "Tamatta'u: enjoy yourselves. At-Tabari paraphrases it as making use of your lives. Al-Baghawi reduces it to one word, 'ishu, live. Al-Qurtubi says it means enjoying the favours of Allah before the punishment, and he explains why being alive can be called enjoyment at all: the dead taste no pleasure and enjoy nothing. At-Tabari also passes on Qatada's gloss of the three days, baqiyyatu ajalihim, what was left of their terms. On that gloss the order adds nothing to them. It measures a remainder.",
+            "bn": "তামাত্তা'ঊ: ভোগ করে নাও। তাবারী এর অর্থ করেন, নিজেদের জীবনটা কাজে লাগিয়ে নাও। বাগাভী একটি শব্দেই সারেন: 'ঈশূ, বাঁচো। কুরতুবী বলেন, এর মানে আযাবের আগে আল্লাহর নিয়ামতগুলো ভোগ করা। শুধু বেঁচে থাকাকে কেন ভোগ বলা হলো, সেটাও তিনি বুঝিয়ে দেন: মৃত মানুষ কোনো স্বাদ পায় না, কিছু ভোগও করে না। ৩ দিনের ব্যাখ্যায় তাবারী কাতাদার একটি কথাও আনেন: বাকিয়্যাতু আজালিহিম, তাদের আয়ুর যেটুকু বাকি ছিল। এ ব্যাখ্যা ধরলে হুকুমটি তাদের আয়ুতে কিছু যোগ করছে না, শুধু জানিয়ে দিচ্ছে কতটুকু বাকি।"
+          },
+          {
+            "en": "The same plural command comes in 14:30, 16:55, 30:34, 51:43 and 77:46, each time to people being warned. In 51:43 it is Thamud again, told to enjoy themselves until a time, and al-Qurtubi there gives the time as three days, citing this verse. Surah Hud had also used the verb for something gentler: in 11:3, those who seek forgiveness and turn back are promised a good enjoyment until a named term. To Thamud, in 11:61, Salih (AS) had held out that same forgiveness.",
+            "bn": "বহুবচনে একই হুকুম আছে ১৪:৩০, ১৬:৫৫, ৩০:৩৪, ৫১:৪৩ ও ৭৭:৪৬ আয়াতে, আর প্রতিবারই তা শোনানো হচ্ছে এমন লোকদের, যাদের সতর্ক করা হচ্ছে। ৫১:৪৩ আয়াতেও সামূদ: তাদের বলা হয় এক সময় পর্যন্ত ভোগ করতে। সেখানে কুরতুবী এ আয়াতের হাওয়ালা দিয়ে বলেন, সময়টা ৩ দিন। সূরা হূদেই আবার ক্রিয়াটি এসেছে কোমল এক ওয়াদায়: ১১:৩ আয়াতে যারা মাফ চায় আর ফিরে আসে, তাদের জন্য নির্দিষ্ট মেয়াদ পর্যন্ত উত্তম ভোগের কথা আছে। ১১:৬১ আয়াতে সালিহ (আঃ) সামূদকেও সেই মাগফিরাতের দিকেই ডেকেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "World, Land, or Own Rooms",
+          "bn": "দুনিয়া, দেশ, নাকি নিজের ঘর"
+        },
+        "p": [
+          {
+            "en": "Fi darikum: in your dar, a singular word for a place where people live. At-Tabari gives it the widest sense: make use of your lives in the abode of this world, dar ad-dunya, for three days. Al-Qurtubi takes it as your land and argues from the form: had he meant the dwelling, he would have said durikum, your houses. The Muyassar also says your land. Al-Baghawi turns the singular into a plural, fi diyarikum, and moves on.",
+            "bn": "ফী দারিকুম: তোমাদের দারে। 'দার' একবচন, মানে মানুষের থাকার জায়গা। সবচেয়ে বড় অর্থটা নেন তাবারী: দারুদ দুনিয়া, অর্থাৎ এই দুনিয়ার আবাসে ৩ দিন নিজেদের জীবন কাজে লাগাও। কুরতুবীর মতে এর অর্থ তোমাদের দেশ, আর তাঁর যুক্তি শব্দের রূপ থেকে: বাড়ি বোঝাতে চাইলে তিনি বলতেন দূরিকুম, তোমাদের বাড়িগুলোতে। মুয়াসসারও বলে তোমাদের দেশে। বাগাভী একবচনটিকে বহুবচন করে দেন, ফী দিয়ারিকুম, তারপর এগিয়ে যান।"
+          },
+          {
+            "en": "Al-Qurtubi keeps a second view, introduced with it is said: each of them is to enjoy himself in his own house. The singular then works as it does in yukhrijukum tiflan, He brings you out as a child, where each is a child (22:5, 40:67). So the three days are spent in this world, in their own country, or each man in his own rooms. On every reading they stay where they are. No journey is ordered, and nothing around them has to change for the count to begin.",
+            "bn": "'বলা হয়' কথাটি দিয়ে কুরতুবী আরেকটি মতও রাখেন: তাদের প্রত্যেকে নিজ নিজ বাড়িতে ভোগ করবে। তখন একবচনটি কাজ করে ইউখরিজুকুম তিফলান কথাটির মতো, তিনি তোমাদের বের করেন শিশুরূপে, অর্থাৎ প্রত্যেককে একেকটি শিশু হিসেবে (২২:৫, ৪০:৬৭)। তাহলে ৩ দিন কাটবে এই দুনিয়ায়, কিংবা নিজেদের দেশে, কিংবা যার যার ঘরে। যে অর্থই নিন, তারা যেখানে ছিল সেখানেই থাকছে। কোথাও যাওয়ার হুকুম নেই। গোনা শুরু হওয়ার জন্য চারপাশের কিছু বদলানোরও দরকার নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How the Reports Fill Them",
+          "bn": "বর্ণনায় সেই দিনগুলো"
+        },
+        "p": [
+          {
+            "en": "What happened on each day is told in reports, not in the verse. Through at-Tabari, Qatada says it was mentioned to him that the sign would be their colour: yellow on the first day, red on the second, black on the third. Al-Baghawi opens the same account with ruwiya, it is narrated, and puts it in the mouth of Salih (AS). Al-Qurtubi and Ibn Kathir relate the colours too. On the next verse at-Tabari carries a long telling raised to the Prophet ﷺ, with no grading; it is only mentioned here.",
+            "bn": "কোন দিন কী ঘটেছিল, তা আয়াতে নেই, আছে বর্ণনায়। তাবারীর সূত্রে কাতাদা বলেন, তাঁর কাছে উল্লেখ করা হয়েছে যে চিহ্নটা হবে তাদের গায়ের রং: প্রথম দিন হলুদ, দ্বিতীয় দিন লাল, তৃতীয় দিন কালো। বাগাভী একই কথা শুরু করেন রুওয়িয়া, 'বর্ণিত আছে' বলে, আর কথাটা রাখেন সালিহ (আঃ)-এর মুখে। কুরতুবী আর ইবন কাসীরও রঙের কথা বলেন। পরের আয়াতে তাবারী একটি দীর্ঘ বর্ণনা আনেন, যা নবী ﷺ পর্যন্ত পৌঁছানো, তবে তার কোনো মান তিনি জানাননি। এখানে তাই শুধু তার উল্লেখ রইল।"
+          },
+          {
+            "en": "Weekdays are named as well. Al-Qurtubi and Ibn Kathir have her killed on a Wednesday, the days run through Thursday, Friday and Saturday, and the punishment come on Sunday. Al-Baghawi, relaying Ibn Ishaq under 7:79, keeps the names those people are said to have used: Mu'nis for Thursday, al-'Aruba for Friday, Shiyar for Saturday and Awwal for Sunday. Why three days? Al-Qurtubi links the number to her calf, which cried out three times. That also is a report.",
+            "bn": "বারের নামও পাওয়া যায়। কুরতুবী আর ইবন কাসীরের বর্ণনায় উষ্ট্রীকে মারা হয় বুধবার, তারপর যায় বৃহস্পতি, শুক্র আর শনিবার, আর আযাব আসে রবিবার। ৭:৭৯ আয়াতে ইবন ইসহাকের সূত্রে বাগাভী সেই নামগুলোও ধরে রাখেন, যা ওই জাতি ব্যবহার করত বলে বলা হয়: বৃহস্পতিবার মু'নিস, শুক্রবার আল-'আরূবা, শনিবার শিয়ার আর রবিবার আওয়াল। ৩ দিনই কেন? কুরতুবী সংখ্যাটিকে মেলান উষ্ট্রীর বাচ্চার সঙ্গে, যে তিনবার ডেকে উঠেছিল। সেটাও বর্ণনারই কথা।"
+          },
+          {
+            "en": "Other reports say how the time was used. On 11:66 Qatada, again through at-Tabari, was told that those with means gave the poor something to be shrouded in, and that a man would dig a grave for himself and his household, ready for the appointment Salih (AS) had set. And on 26:157 al-Qurtubi relays a view that, once certain of the punishment, they did not repent but went looking for Salih (AS) to kill him. If these reports hold, they believed the date and still did not turn back.",
+            "bn": "সময়টা কীভাবে কেটেছিল, সে কথাও কিছু বর্ণনায় আছে। ১১:৬৬ আয়াতে তাবারীর সূত্রেই কাতাদা বলেন, তাঁর কাছে উল্লেখ করা হয়েছে যে সচ্ছল লোকেরা গরিবদের কাফনের কাপড় দিত, আর একেকজন নিজের ও পরিবারের জন্য কবর খুঁড়ত, সালিহ (আঃ) যে সময় দিয়েছিলেন তার প্রস্তুতিতে। ২৬:১৫৭ আয়াতে কুরতুবী একটি মত আনেন: আযাব নিশ্চিত জেনেও তারা তওবা করেনি, উল্টো সালিহ (আঃ)-কে হত্যা করতে খুঁজতে বেরিয়েছিল। বর্ণনাগুলো ঠিক হলে, তারা মেয়াদটা বিশ্বাস করেছিল, তবু ফিরে আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As-Sa'di Argues From Tamatta'u",
+          "bn": "এই শব্দ থেকেই সা'দীর আপত্তি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not accept the colours. He answers them under 7:79, and his evidence is this verse. The camel from the rock, the calf's three cries and the changing faces, he says, are isra'iliyyat, with nothing in the Qur'an to point to them, and the Qur'an contradicts part of it. Salih (AS) told them to enjoy three days: take your ease in this very short time, for you have no other. What pleasure, he asks, is left to people who watch the first signs of punishment fall on them day after day?",
+            "bn": "রং বদলানোর কথা সা'দী মানেন না। তিনি এর জবাব দেন ৭:৭৯ আয়াতে, আর তাঁর দলিল এই আয়াতই। পাথর থেকে উষ্ট্রীর বেরিয়ে আসা, বাচ্চার তিনবার ডাক, মুখের রং বদল, তাঁর মতে এসব ইসরাঈলি বর্ণনা। কুরআনে এসবের দিকে কোনো ইশারা নেই, বরং কুরআন এর কিছু অংশের উল্টো কথা বলে। সালিহ (আঃ) তো তাদের ৩ দিন ভোগ করতে বলেছিলেন, অর্থাৎ এই অতি অল্প সময়টুকু আরামে কাটাও, এর বাইরে তোমাদের আর কিছু নেই। সা'দীর প্রশ্ন: যারা দিনের পর দিন নিজেদের উপর আযাবের লক্ষণ নামতে দেখছে, তাদের আবার কিসের সুখ?"
+          },
+          {
+            "en": "The two sides meet at one word. Al-Qurtubi, who relates the colours, explains tamatta'u by the fact of being alive. As-Sa'di hears ease in it, and ease does not fit three days of visible terror. Al-Qurtubi is not replying to him; we have set the two side by side. As-Sa'di adds that anything authentically established from the Messenger of Allah ﷺ that does not contradict the Qur'an would be welcomed. We leave the disagreement standing. The three days are in the Qur'an; the colours are in the reports.",
+            "bn": "দুই পক্ষ এসে মেলে একটি শব্দে। কুরতুবী রঙের কথা বলেন, আর তামাত্তা'ঊ শব্দটি বোঝান বেঁচে থাকা দিয়ে। সা'দী শব্দটিতে শোনেন আরাম, আর চোখের সামনে ৩ দিনের আতঙ্কের সঙ্গে সে আরাম মেলে না। কুরতুবী অবশ্য তাঁর জবাব দিচ্ছেন না, দুজনকে পাশাপাশি রেখেছি আমরা। সা'দী আরও বলেন, রাসূলুল্লাহ ﷺ থেকে কিছু সহীহভাবে প্রমাণিত হলে, আর তা কুরআনের বিপরীত না হলে, তা মাথা পেতে নেওয়া হবে। মতভেদটা আমরা যেমন আছে তেমনই রাখছি। ৩ দিনের কথা আছে কুরআনে, রঙের কথা আছে বর্ণনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nobody Lied to You",
+          "bn": "কেউ তোমাদের মিথ্যা বলেনি"
+        },
+        "p": [
+          {
+            "en": "Dhalika wa'dun ghayru makdhub: that is a promise not belied. At-Tabari spells it out: this term I have set for you is a promise from Allah, who has promised you that when it ends, destruction and punishment will come down on you. So Salih (AS) speaks the words, and the promise behind them is Allah's. What is promised here is a punishment, and it is called wa'd all the same. Thamud had used its verb first, daring him to bring what he promised (7:77).",
+            "bn": "যালিকা ওয়া'দুন গাইরু মাকযূব: এ এমন ওয়াদা, যা মিথ্যা হওয়ার নয়। তাবারী কথাটা খুলে বলেন: তোমাদের জন্য যে মেয়াদ আমি ঠিক করে দিলাম, তা আল্লাহর ওয়াদা। তিনি তোমাদের ওয়াদা দিয়েছেন, এটা ফুরালেই তোমাদের উপর ধ্বংস আর আযাব নামবে। অর্থাৎ কথাটা সালিহ (আঃ)-এর মুখে, কিন্তু ওয়াদাটা আল্লাহর। যা আসছে তা শাস্তি, তবু তার নাম ওয়াদা। ওয়াদার কথাটা আগে সামূদই তুলেছিল। তাঁকে চ্যালেঞ্জ করে তারা বলেছিল, যার ওয়াদা দিচ্ছ তা নিয়ে এসো (৭:৭৭)।"
+          },
+          {
+            "en": "Makdhub is passive, and the Qur'an uses this form only here. What does it mean for a promise not to be lied about? Al-Qurtubi and al-Baghawi gloss it as ghayr kadhib, not false. Al-Qurtubi adds another view, that there has been no lying in it, and at-Tabari's paraphrase goes that way: whoever told you of this did not lie to you. The first reading vouches for the promise, the second for its bearer. As-Sa'di and the Muyassar state the outcome: it is bound to happen.",
+            "bn": "মাকযূব শব্দটি কর্মবাচ্যের, আর কুরআনে এ রূপটি এসেছে শুধু এখানেই। ওয়াদার বেলায় এর মানে কী? কুরতুবী আর বাগাভী অর্থ করেন গাইরু কাযিব, অর্থাৎ ওয়াদাটা মিথ্যা নয়। কুরতুবী আরেকটি মতও জানান: এতে কোনো মিথ্যা বলা হয়নি। তাবারীর ব্যাখ্যাও সেদিকে যায়: যিনি তোমাদের এ কথা জানিয়েছেন, তিনি তোমাদের মিথ্যা বলেননি। এক ব্যাখ্যা ওয়াদাটির সত্যতার সাক্ষ্য দেয়, অন্যটি দেয় যিনি তা এনেছেন তাঁর সত্যতার। আর সা'দী ও মুয়াসসার ফলটা বলে দেন: এ ঘটবেই।"
+          },
+          {
+            "en": "Put at-Tabari's two comments together and the verse closes on itself. At the start he supplies the missing word, fa-kadhdhabuhu: they called him a liar. At the end stands makdhub, from the same root. They acted on the belief that the man was lying, and the last word they hear about the date is that no one lied to them. The link is our observation, not his. It is also a comfort for anyone who tells the truth and is not believed: the truth does not need their agreement to arrive.",
+            "bn": "তাবারীর দুটি কথা পাশাপাশি রাখলে আয়াতের শুরু আর শেষ মিলে যায়। শুরুতে তিনি বাদ পড়া শব্দটা জুড়ে দেন, ফাকাযযাবূহু: তারা তাঁকে মিথ্যাবাদী বলল। শেষে দাঁড়িয়ে আছে মাকযূব, একই ধাতুর শব্দ। মানুষটি মিথ্যা বলছেন ধরে নিয়েই তারা কাজটা করেছিল। আর মেয়াদ নিয়ে শেষ যে কথাটা তারা শুনল তা হলো, কেউ তোমাদের মিথ্যা বলেনি। এ যোগসূত্র আমাদের দেখা, তাবারীর বলা নয়। সত্য বলেও যাঁকে কেউ বিশ্বাস করে না, তাঁর জন্য এখানে সান্ত্বনা আছে: সত্য আসতে কারও সম্মতির অপেক্ষা করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Travellers in Their Own Town",
+          "bn": "নিজ শহরেই মুসাফির"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws something unexpected from the number. Our scholars, he says, took this delay as evidence about travel: someone who has not resolved to stay four nights still shortens the prayer, since three days fall outside the rule of residence. On 4:101 he lists other views, one of them fifteen nights. We report his inference and give no ruling; for your own journeys, ask a scholar you trust. What matters here is the reason he passes on for it.",
+            "bn": "সংখ্যাটি থেকে কুরতুবী এমন একটা কথা বের করেন, যা সহজে মাথায় আসে না। তিনি বলেন, আমাদের আলেমরা এই অবকাশকে সফরের মাসআলায় দলিল করেছেন: কেউ ৪ রাত থাকার নিয়ত না করলে সে নামায কসর করবে, কারণ ৩ দিন মুকিম হওয়ার হুকুমে পড়ে না। ৪:১০১ আয়াতে তিনি অন্য মতও দেন, তার একটিতে সময়টা ১৫ রাত। আমরা শুধু তাঁর কথাটা জানাচ্ছি, কোনো ফতোয়া দিচ্ছি না। নিজের সফরের মাসআলা নির্ভরযোগ্য আলেমের কাছে জেনে নিন। এখানে আমাদের দরকার এর পেছনের কারণটা, যা তিনি তুলে ধরেছেন।"
+          },
+          {
+            "en": "On 4:101 he quotes Ibn al-'Arabi, who had heard a learned man say that the three days were not residence because those given them were certain of leaving the world. The thought outlasts the legal question. Thamud were in their own country, perhaps in their own rooms, and on this reckoning they were already travellers. A general hadith, not attached to this verse, tells a believer to be in the world like a stranger or a traveller; the reflection on 10:8 gives its wording.",
+            "bn": "৪:১০১ আয়াতে তিনি ইবনুল আরাবীর কথা আনেন। ইবনুল আরাবী এক আলেমকে বলতে শুনেছিলেন: ওই ৩ দিন মুকিম থাকার মধ্যে গণ্য নয়, কারণ যাদের তা দেওয়া হয়েছিল, তারা নিশ্চিত জানত যে দুনিয়া ছেড়ে যাচ্ছে। মাসআলা ছাড়িয়েও কথাটা মনে থেকে যায়। সামূদ ছিল নিজেদের দেশে, হয়তো নিজেদের ঘরেই, অথচ এ হিসাবে তারা তখনই মুসাফির। একটি সাধারণ হাদীসে, যা এ আয়াতের সঙ্গে যুক্ত নয়, মুমিনকে দুনিয়ায় অচেনা লোক বা মুসাফিরের মতো থাকতে বলা হয়েছে। তার শব্দগুলো আছে ১০:৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Ordinary Day, Still Open",
+          "bn": "সাধারণ একটা দিন, এখনো হাতে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to this verse. The narrations Ibn Kathir brings into the story belong to the march past al-Hijr, and 11:67 treats them. The verse describes an ancient people, what they did, and a date announced by a prophet. It licenses nothing against any living person or community. Nobody today may call another people Thamud, fix a day for their ruin, or look at someone's illness or a town's disaster and count it as a promised punishment.",
+            "bn": "এখানে দেখা তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। ইবন কাসীর কাহিনির ভেতরে যে বর্ণনাগুলো আনেন, সেগুলো হিজরের পাশ দিয়ে অভিযানে যাওয়ার সময়ের, তার আলোচনা আছে ১১:৬৭ আয়াতে। আয়াতটি বলছে প্রাচীন এক জাতি, তাদের কাজ, আর এক নবীর মুখে ঘোষিত এক মেয়াদের কথা। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। আজ কেউ অন্য কোনো জাতিকে সামূদ বলতে পারে না, তাদের ধ্বংসের দিন ঠিক করতে পারে না, কারও অসুখ বা কোনো শহরের দুর্যোগকে ওয়াদা করা আযাব বলেও গুনতে পারে না।"
+          },
+          {
+            "en": "Were those days a last door? The comments on this verse do not discuss it; they say the date was fixed and was kept. Whether a people can still turn when punishment is near is taken up at 10:98, where the people of Yunus (AS) believed and were spared, and at 26:157, where regret did not help. What follows is our own reflection. A delay can be read as proof that the warning was empty, or as time in which to come back, and whoever is waiting chooses how to read it.",
+            "bn": "ওই দিনগুলো কি শেষ দরজা ছিল? এ আয়াতের ব্যাখ্যায় তাফসীরকারেরা সে আলোচনায় যাননি। তাঁরা বলেন, মেয়াদটা ছিল পাকা, আর তা ঠিক সময়েই ফুরিয়েছে। আযাব কাছে এসে গেলে কোনো জাতি তখনো ফিরতে পারে কি না, সে কথা আছে ১০:৯৮ আয়াতে, যেখানে ইউনুস (আঃ)-এর সম্প্রদায় ঈমান এনে রেহাই পায়, আর ২৬:১৫৭ আয়াতে, যেখানে অনুতাপ কাজে আসেনি। এরপরের কথাটুকু আমাদের নিজেদের ভাবনা। দেরি দেখে কেউ ভাবতে পারে সতর্কবাণীটা ফাঁকা ছিল। কেউ আবার সেটাকে নিতে পারে ফিরে আসার সময় হিসেবে। কীভাবে নেবে, তা ঠিক করে যে অপেক্ষায় আছে সে-ই।"
+          },
+          {
+            "en": "Most of us are given no number. We wake to another day in our own rooms, with food and with people we love, and there is no blame in enjoying it. But if something I broke is still unmended, a day of ease is also a day for mending. I can go to the person I hurt, stop saying that so-and-so did it, and ask forgiveness tonight of the Lord whom Salih (AS) called near and answering in 11:61.",
+            "bn": "আমাদের বেশির ভাগকেই কোনো সংখ্যা জানানো হয় না। আরেকটা দিনে ঘুম ভাঙে নিজের ঘরে, খাবার আছে, প্রিয় মানুষেরা আছে। তা ভোগ করায় কোনো দোষ নেই। কিন্তু যা ভেঙেছি তা যদি এখনো জোড়া না লেগে থাকে, তবে আরামের দিনটাই তা ঠিক করারও দিন। যাকে কষ্ট দিয়েছি তার কাছে যেতে পারি। 'করেছে তো অমুক' বলাটা থামাতে পারি। আর ১১:৬১ আয়াতে সালিহ (আঃ) যে রবকে নিকটবর্তী ও সাড়াদানকারী বলেছেন, আজ রাতেই তাঁর কাছে মাফ চাইতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "11:67": {
     "sections": [
       {

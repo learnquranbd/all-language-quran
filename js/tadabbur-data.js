@@ -74203,6 +74203,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not offer Allah what you would refuse for yourself. Give Him your best, honour every daughter as His gift, and let your hope in Him rest on honest effort.",
     "lessonBn": "নিজের জন্য যা নিতে চাইবেন না, আল্লাহর জন্য তা রাখবেন না। তাঁকে দিন আপনার সেরাটা, প্রতিটি কন্যাকে তাঁর দান বলে সম্মান করুন, আর তাঁর প্রতি আশার সঙ্গে রাখুন সৎ চেষ্টা।"
+  },
+  "11:65": {
+    "reflectionEn": "The animal they were told to leave alone is lying on the ground, and the answer they get is not a blow. It is a number: enjoy yourselves in your homes for three days. The same rooms, the same food, only now they have been told how many days are left. And that promise, they hear, is no lie. I have never been handed a number like that. I live as though silence meant plenty of time, as though nothing happening yet meant nothing would. But my days are counted too; I have simply not been shown the count. What have I broken that I keep meaning to mend later? And what would I do tonight if I believed that later might not come?",
+    "reflectionBn": "যে উষ্ট্রীকে ছেড়ে রাখতে বলা হয়েছিল, সে মাটিতে পড়ে আছে। অথচ জবাবে তখনই কোনো আঘাত নামল না, এল একটা সংখ্যা: নিজেদের ঘরে তিন দিন ভোগ করে নাও। সেই একই ঘর, একই খাবার, শুধু এবার জানিয়ে দেওয়া হয়েছে আর কয় দিন বাকি। সঙ্গে এটাও বলা হলো, এ ওয়াদা মিথ্যা নয়। আমার হাতে কেউ কখনো এমন সংখ্যা তুলে দেয়নি। তাই আমি এমনভাবে চলি, যেন চারপাশ চুপচাপ মানেই হাতে অনেক সময়, যেন এখনো কিছু ঘটেনি মানে আর ঘটবেও না। কিন্তু আমার দিনও গোনা, শুধু হিসাবটা আমাকে দেখানো হয়নি। কী এমন ভেঙেছি, যা 'পরে' ঠিক করব বলে ফেলে রেখেছি? আর সেই 'পরে' না-ও আসতে পারে, কথাটা সত্যি বিশ্বাস করলে আজ রাতে আমি কী করতাম?",
+    "pointsEn": [
+      "What have I damaged, in a person or in my duty to Allah, that I have been meaning to put right later?",
+      "When a wrong turns out badly, do I hurry to say that someone else did it, even though I was content while it was planned?",
+      "Do I take the fact that nothing has happened yet as a sign that nothing is wrong?",
+      "If I knew how many days I had left in this house, what would I stop doing tonight, and whom would I speak to first?",
+      "Which comfort of an ordinary day do I use without once thanking the One who lent it to me?"
+    ],
+    "pointsBn": [
+      "কোনো মানুষের, বা আল্লাহর হকের, এমন কী ক্ষতি আমি করেছি, যা 'পরে ঠিক করব' বলে রেখে দিয়েছি?",
+      "কোনো অন্যায়ের ফল খারাপ হলে আমি কি তাড়াহুড়ো করে বলি 'ও করেছে', অথচ পরিকল্পনার সময় আমার কোনো আপত্তি ছিল না?",
+      "এখনো কিছু ঘটেনি, এটাকেই কি আমি ধরে নিই যে সব ঠিক আছে?",
+      "এ ঘরে আর কয় দিন আছি তা জানা থাকলে আজ রাতেই আমি কোন কাজটা বন্ধ করতাম, আর সবার আগে কার সঙ্গে কথা বলতাম?",
+      "সাধারণ একটা দিনের কোন আরামটুকু আমি ভোগ করি, অথচ যিনি তা কিছুদিনের জন্য দিয়েছেন তাঁর শুকরিয়া একবারও আদায় করি না?"
+    ],
+    "lessonEn": "A delay is not a pardon. While the days are still ordinary, own what you have done and turn back to Allah, because His promise does not prove false.",
+    "lessonBn": "দেরি মানে মাফ নয়। দিনগুলো স্বাভাবিক থাকতেই নিজের দোষ স্বীকার করুন, আল্লাহর দিকে ফিরে আসুন। তাঁর ওয়াদা কখনো মিথ্যা হয় না।"
   }
 };
 
