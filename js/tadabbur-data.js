@@ -77061,6 +77061,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Call on the One who hears and creates: a name people invented can give you nothing, and whoever turns you away from Allah is the one you end up serving.",
     "lessonBn": "ডাকুন তাঁকেই, যিনি শোনেন ও সৃষ্টি করেন। মানুষের বানানো নাম কিছুই দিতে পারে না, আর যে আপনাকে আল্লাহর দিক থেকে ফেরায়, শেষে গোলামি করা হয় তারই।"
+  },
+  "18:105": {
+    "reflectionEn": "Here the question of the last two verses is answered. Those who lost most by their deeds are the ones who refused their Lord's signs and refused to believe they would ever meet Him. So their deeds came to nothing, and on the Day no weight will be set up for them. The order matters: first the refusal, then the emptied deeds, then the empty scale. It is a hard sentence, and it is about what Allah will do, not about what I may say of anyone. It leaves me with a question about my own work. People can see how big a deed is. Only He knows what it weighs. When I am busy with something good, is the meeting with Him anywhere in my mind?",
+    "reflectionBn": "আগের দুই আয়াতের প্রশ্নের জবাব এখানে। আমলের দিক থেকে সবচেয়ে বেশি হারিয়েছে তারাই, যারা রবের নিদর্শন মানেনি, আর তাঁর সঙ্গে কোনোদিন দেখা হবে সে কথাও মানেনি। তাই তাদের আমল নিষ্ফল হয়ে গেছে, আর সেদিন তাদের জন্য কোনো ওজন দাঁড় করানো হবে না। ধাপগুলো খেয়াল করার মতো: আগে অস্বীকার, তারপর ফাঁকা হয়ে যাওয়া আমল, তারপর শূন্য পাল্লা। কথাটা কঠিন। তবে এ হলো আল্লাহ কী করবেন তার কথা, কারও সম্পর্কে আমি কী বলতে পারি তার কথা নয়। আমার হাতে থেকে যায় নিজের আমল নিয়ে একটা প্রশ্ন। আমল কত বড়, তা মানুষ দেখে। কত ভারী, তা জানেন শুধু তিনি। ভালো কোনো কাজে যখন ব্যস্ত থাকি, তাঁর সঙ্গে সাক্ষাতের কথা কি আমার মনে কোথাও থাকে?",
+    "pointsEn": [
+      "Which of my good works would I do differently today if I remembered that I will meet my Lord with it?",
+      "Do I measure what I do by how large it looks to people, or by what it may weigh with Allah?",
+      "Which sign of my Lord, in His Book or in the world around me, have I been passing by without letting it change anything?",
+      "Have I ever judged someone's worth by their body, their wealth or their standing, and what would it take to stop?",
+      "When I hear of deeds that came to nothing, do I think first of other people, or of my own?"
+    ],
+    "pointsBn": [
+      "এই আমল নিয়েই একদিন রবের সামনে দাঁড়াব, এ কথা মনে থাকলে আজ আমার কোন ভালো কাজটা অন্যভাবে করতাম?",
+      "আমার কাজ আমি কী দিয়ে মাপি: মানুষের চোখে তা কত বড় দেখায়, নাকি আল্লাহর কাছে তার কত ওজন হতে পারে?",
+      "রবের কোন নিদর্শনের পাশ দিয়ে আমি রোজ হেঁটে যাই, তাঁর কিতাবে বা চারপাশের জগতে, অথচ নিজের ভেতরে কিছুই বদলাতে দিই না?",
+      "শরীর, টাকাপয়সা বা পদমর্যাদা দেখে কি কখনো কারও দাম ঠিক করেছি? এ অভ্যাস ছাড়তে আমার কী করা দরকার?",
+      "আমল নিষ্ফল হয়ে যাওয়ার কথা শুনলে আমার আগে কার কথা মনে পড়ে, অন্যদের, নাকি নিজের?"
+    ],
+    "lessonEn": "A deed's size is what people see; its weight is with Allah. Believe in His signs, work as someone who will meet Him, and leave the weighing of others to Him.",
+    "lessonBn": "আমল কত বড়, তা মানুষ দেখে; কত ভারী, তা আল্লাহ জানেন। তাঁর নিদর্শনে ঈমান রাখুন, তাঁর সঙ্গে দেখা হবে জেনে কাজ করুন, আর অন্যদের ওজন করার ভার তাঁর উপর ছেড়ে দিন।"
   }
 };
 

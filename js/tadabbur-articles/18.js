@@ -10615,6 +10615,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:105": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Losers, Finally Described",
+          "bn": "অবশেষে মিলল পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Ula'ika lladhina kafaru bi-ayati rabbihim wa-liqa'ihi: those are the ones who disbelieved in the signs of their Lord and the meeting with Him. 18:103 asked who loses most by their deeds, and 18:104 spoke of people whose effort went astray while they reckoned they were doing well. That could make almost any listener uneasy. Now a pointing word, ula'ika, gathers up the description and says who they are. At-Tabari reads it so: these whose description We have given, the greatest losers in deeds, are those who disbelieved.",
+            "bn": "উলাইকাল্লাযীনা কাফারূ বিআয়াতি রাব্বিহিম ওয়া লিকাইহ: এরাই তারা, যারা নিজেদের রবের নিদর্শন আর তাঁর সঙ্গে সাক্ষাৎকে অস্বীকার করেছে। ১৮:১০৩ জানতে চেয়েছিল, আমলে সবচেয়ে বেশি হারায় কারা। ১৮:১০৪ বলেছিল এমন লোকের কথা, যাদের চেষ্টা পথ হারিয়েছে, অথচ তারা ভেবেছে ভালোই করছে। এটুকু শুনে প্রায় যে কেউ অস্বস্তিতে পড়তে পারে। এবার ইঙ্গিতের শব্দ উলাইকা পুরো বর্ণনাটা গুটিয়ে এনে বলে দেয়, তারা কারা। তাবারী এভাবেই পড়েন: যাদের বর্ণনা আমি দিলাম, আমলে সবচেয়ে ক্ষতিগ্রস্ত সেই লোকেরা হলো তারা, যারা কুফরি করেছে।"
+          },
+          {
+            "en": "After the naming, the sentence moves in two short steps, each opening with fa, so. They disbelieved, so their deeds came to nothing, fa-habitat a'maluhum; so on the Day of Resurrection We shall set up no weight for them, fa-la nuqimu lahum yawma l-qiyamati wazna. The missing weight follows from the emptied deeds, and the emptied deeds from the disbelief. The question before this verse is told in the reflection on 18:103, and the verdict after it at 18:106.",
+            "bn": "পরিচয়ের পরে বাক্য এগোয় ছোট দুই ধাপে। দুটোই শুরু হয় ফা দিয়ে, মানে তাই। তারা কুফরি করেছে, তাই তাদের আমল নিষ্ফল হয়েছে, ফাহাবিতাত আ'মালুহুম। তাই কিয়ামতের দিন আমি তাদের জন্য কোনো ওজন দাঁড় করাব না, ফালা নুকীমু লাহুম ইয়াওমাল কিয়ামাতি ওয়াযনা। ওজন নেই, কারণ আমল ফাঁকা। আমল ফাঁকা, কারণ তারা অস্বীকার করেছে। এ আয়াতের আগের প্রশ্নটির কথা আছে ১৮:১০৩-এর আলোচনায়, আর পরের রায়ের কথা ১৮:১০৬-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Signs Refused, a Meeting Denied",
+          "bn": "নিদর্শন মানেনি, সাক্ষাৎও না"
+        },
+        "p": [
+          {
+            "en": "Which signs? At-Tabari says the arguments of their Lord and His proofs, hujaj and adilla. Ibn Kathir places the refusal in this life: they rejected the signs of Allah in the world, and the proofs He set up for His oneness and for the truthfulness of His messengers. As-Sa'di sees two kinds, the signs of the Qur'an and the signs that eyes can see. Both, he says, point to the duty of believing in Him, His angels, His messengers, His books and the Last Day.",
+            "bn": "কোন নিদর্শন? তাবারী বলেন, তাদের রবের হুজ্জত ও দলিল। ইবন কাসীর এ অস্বীকারকে রাখেন দুনিয়ার জীবনে: তারা দুনিয়াতে আল্লাহর নিদর্শন মানেনি, আর মানেনি সেই প্রমাণগুলো, যা তিনি নিজের একত্ব ও রাসূলদের সত্যতার পক্ষে দাঁড় করিয়েছেন। সা'দী দেখেন দুই রকম নিদর্শন: কুরআনের আয়াত, আর চোখে দেখা যায় এমন নিদর্শন। তাঁর কথায়, দুটোই জানিয়ে দেয় যে আল্লাহ, তাঁর ফেরেশতা, রাসূল, কিতাব ও শেষ দিনের উপর ঈমান আনা ফরজ।"
+          },
+          {
+            "en": "The second refusal is of liqa'ihi, the meeting with Him. Ibn Kathir explains it as calling the abode of the Hereafter a lie, and the Muyassar as denying that they would meet Him on the Day of Resurrection. The verse says the signs of their Lord, rabbihim, not only the signs of Allah. A reader may pause there, and the thought is ours: He whom they would not expect to meet was their own Lord all along, and denying the meeting did not change whose servants they were.",
+            "bn": "দ্বিতীয় অস্বীকার লিকাইহ নিয়ে, তাঁর সঙ্গে সাক্ষাৎ। ইবন কাসীর এর অর্থ করেন আখিরাতের জীবনকে মিথ্যা বলা। মুয়াসসার বলে, কিয়ামতের দিন তাঁর সঙ্গে দেখা হবে, এ কথা তারা মানেনি। আয়াতে শুধু আল্লাহর নিদর্শন বলা হয়নি, বলা হয়েছে রাব্বিহিম, তাদের রবের নিদর্শন। এখানে পাঠক একটু থামতে পারেন, আর এ ভাবনাটা আমাদের: যাঁর সঙ্গে দেখা হবে বলে তারা মানেনি, তিনি তো বরাবর তাদেরই রব। সাক্ষাৎ অস্বীকার করে তারা অন্য কারও বান্দা হয়ে যায়নি।"
+          },
+          {
+            "en": "The Qur'an joins these two refusals elsewhere. In 29:23 those who disbelieve in the signs of Allah and the meeting with Him have despaired of His mercy. In 7:147 the words habitat a'maluhum return, said of those who denied Our signs and the meeting of the Hereafter. This surah then ends on the other side of the word: in 18:110, whoever hopes for the meeting with his Lord, liqa'a rabbihi, is told to do righteous work and to associate no one in His worship.",
+            "bn": "এই দুই অস্বীকারকে কুরআন অন্য জায়গাতেও পাশাপাশি রাখে। ২৯:২৩ আয়াতে যারা আল্লাহর নিদর্শন ও তাঁর সঙ্গে সাক্ষাৎ মানে না, তারা তাঁর রহমত থেকে নিরাশ। ৭:১৪৭ আয়াতে যারা আমার নিদর্শন ও আখিরাতের সাক্ষাৎকে মিথ্যা বলেছে, তাদের বেলায়ও এসেছে একই কথা, হাবিতাত আ'মালুহুম। আর এ সূরা শেষ হয় একই শব্দের উল্টো পিঠে। ১৮:১১০ বলে, যে তার রবের সাক্ষাতের আশা রাখে, লিকাআ রাব্বিহি, সে যেন নেক আমল করে আর তাঁর ইবাদতে কাউকে শরিক না করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Emptied Before the Scale",
+          "bn": "পাল্লায় ওঠার আগেই ফাঁকা"
+        },
+        "p": [
+          {
+            "en": "Fa-habitat a'maluhum. At-Tabari explains it as batalat: their deeds became void, and had no reward that would benefit their owners in the Hereafter; what those deeds bring them instead is punishment and a long disgrace. Al-Baghawi gives the same single word, batalat. The Muyassar states the cause in the clause itself: because of their disbelief. The history of the verb, which al-Qurtubi takes from a sickness of grazing animals, is told in the reflections on 2:217 and on 3:21 and 3:22.",
+            "bn": "ফাহাবিতাত আ'মালুহুম। তাবারী এর অর্থ করেন বাতালাত: তাদের আমল বাতিল হয়ে গেছে, আখিরাতে কাজে লাগবে এমন কোনো সওয়াব তাতে রইল না। সে আমল থেকে তাদের ভাগে আসবে বরং আযাব আর দীর্ঘ লাঞ্ছনা। বাগাভীও ঠিক এই একটি শব্দই দেন, বাতালাত। মুয়াসসার কারণটা কথার ভেতরেই বলে দেয়: তাদের কুফরির কারণে। ক্রিয়াটির পেছনের গল্প, কুরতুবী যা টেনে আনেন চরে খাওয়া পশুর এক রোগ থেকে, তা আছে ২:২১৭ আর ৩:২১ ও ৩:২২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Why would a deed that looks good be empty? As-Sa'di answers that its condition is missing, and the condition is faith. He cites 20:112, where whoever does righteous deeds while he is a believer fears neither injustice nor any cutting down. Ma'arif al-Qur'an says such deeds may appear great outwardly, yet are of no use there because of disbelief and the ascribing of partners to Allah. How good done without faith is repaid in this world is a separate question, taken up in the reflection on 11:15.",
+            "bn": "দেখতে ভালো একটা আমল ফাঁকা হয় কেন? সা'দীর জবাব, তার শর্তটাই নেই, আর সেই শর্ত হলো ঈমান। তিনি ২০:১১২ আয়াত আনেন: ঈমান থাকা অবস্থায় যে নেক আমল করে, তার জুলুমের ভয়ও নেই, কমতির ভয়ও নেই। মাআরিফুল কুরআন বলে, এমন আমল বাইরে থেকে বিরাট দেখাতে পারে, কিন্তু কুফর ও শিরকের কারণে সেখানে তা কোনো কাজে আসে না। ঈমান ছাড়া করা ভালো কাজের বদলা দুনিয়ায় কীভাবে মেলে, সেটা আলাদা প্রশ্ন। তার আলোচনা আছে ১১:১৫ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Ways to Hear Wazn",
+          "bn": "ওয়াযন শব্দের দুই অর্থ"
+        },
+        "p": [
+          {
+            "en": "Then the clause people remember: We shall set up no weight for them. Some commentators hear a scale in it. At-Tabari says the meaning is that their scales will not be made heavy, because scales grow heavy only with righteous deeds, and these people have none to make them so. Ibn Kathir says the same in fewer words: We shall not make their scales heavy, for they are empty of good. Al-Qurtubi's first explanation is close to this: they have no good deed to be weighed in the scales of that Day.",
+            "bn": "এরপর সেই কথা, যা মানুষের মনে গেঁথে থাকে: আমি তাদের জন্য কোনো ওজন দাঁড় করাব না। কয়েকজন তাফসীরকার এতে পাল্লার কথা শোনেন। তাবারী বলেন, অর্থ হলো তাদের পাল্লা ভারী হবে না। কারণ পাল্লা ভারী হয় কেবল নেক আমলে, আর পাল্লা ভারী করার মতো কোনো নেক আমল এদের নেই। ইবন কাসীর একই কথা আরও অল্পে বলেন: আমি তাদের পাল্লা ভারী করব না, কারণ তাতে ভালো কিছু নেই। কুরতুবীর প্রথম ব্যাখ্যাও এর কাছাকাছি: সেদিনের পাল্লায় মাপার মতো কোনো নেকিই তাদের নেই।"
+          },
+          {
+            "en": "Others hear worth. Al-Baghawi explains: We shall give them no standing and no value, khatar and qadr. He supports it from everyday Arabic, where people say ma li-fulanin 'indi wazn, so-and-so has no weight with me, meaning no worth. The Muyassar chooses the same word, qadr. Al-Qurtubi records this second, under the words it is said: the phrase may be a figure of speech, as if Allah had said that they have no worth with Us on that Day. He ends with, and Allah knows best.",
+            "bn": "অন্যেরা শোনেন মর্যাদার কথা। বাগাভীর ব্যাখ্যা: আমি তাদের কোনো গুরুত্ব বা দাম দেব না, খাতার ও কাদর। প্রমাণ আনেন আরবদের রোজকার কথা থেকে। তারা বলে, মা লিফুলানিন ইনদী ওয়াযন, আমার কাছে অমুকের কোনো ওজন নেই, মানে কোনো দাম নেই। মুয়াসসারও বেছে নেয় একই শব্দ, কাদর। কুরতুবী এ মতটি আনেন দ্বিতীয় স্থানে, 'বলা হয়' বলে: কথাটা রূপক হতে পারে, যেন আল্লাহ বলছেন, সেদিন আমার কাছে তাদের কোনো মর্যাদা নেই। শেষে তিনি বলেন, আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "So the commentators differ over what is missing: heaviness in a pan, or standing before Allah. At-Tabari and Ibn Kathir speak of scales, al-Baghawi and the Muyassar of worth, and al-Qurtubi sets down both. The difference is left here as they left it. Whether the Balance itself is real, and what is placed on it, is the subject of the reflection on 7:8.",
+            "bn": "তাহলে মতভেদ এই নিয়ে যে, নেই কোনটা: পাল্লার ভার, নাকি আল্লাহর কাছে মর্যাদা। তাবারী ও ইবন কাসীর বলেন পাল্লার কথা, বাগাভী ও মুয়াসসার বলেন মর্যাদার কথা, আর কুরতুবী দুটোই লিখে রাখেন। তাঁরা যেমন রেখে গেছেন, মতভেদটা এখানেও তেমনই থাকল। মীযান সত্যিকারের পাল্লা কি না, আর তাতে কী তোলা হবে, সে আলোচনা আছে ৭:৮ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counted, Though Not Compared",
+          "bn": "গোনা হবে, তুলনা হবে না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di takes the clause a step further. The use of weighing, he says, is to set good deeds against bad and see which side outweighs the other, and these people have no good deeds to set. That does not mean their lives go unexamined. Their deeds are counted and listed, they are made to acknowledge them, they are disgraced by them before all who witness that Day, and then they are punished for them. In his reading, no weighing is not the same as no account.",
+            "bn": "সা'দী কথাটাকে আরেক ধাপ এগিয়ে নেন। তিনি বলেন, ওজনের কাজ হলো নেকির সামনে গুনাহ রেখে দেখা, কোন দিক ভারী। অথচ এদের রাখার মতো কোনো নেকিই নেই। তাই বলে তাদের জীবন হিসাবের বাইরে থেকে যায় না। তাদের আমল গোনা হবে, লিখে রাখা হবে, তাদের দিয়ে স্বীকার করানো হবে। সবার চোখের সামনে সেই আমলের কারণেই তারা লাঞ্ছিত হবে, তারপর শাস্তি পাবে। তাঁর পাঠে, ওজন না হওয়া মানে হিসাব না হওয়া নয়।"
+          },
+          {
+            "en": "Another picture has the deeds reach the scale. Al-Baghawi, al-Qurtubi and Ma'arif al-Qur'an bring a saying of Abu Sa'id al-Khudri (RA). In al-Baghawi's wording, people will come with deeds that in their own eyes are as huge as the mountains of Tihama, and when they are weighed they weigh nothing. These are a Companion's words, and none of these books gives a chain for them. The hadith that also speaks of Tihama's mountains, about people of the Prophet's ﷺ own community, is a different report, told in the reflection on 13:10.",
+            "bn": "আরেকটা ছবিতে আমল পাল্লা পর্যন্ত পৌঁছায়। বাগাভী, কুরতুবী ও মাআরিফুল কুরআন আবূ সাঈদ খুদরী (রাঃ)-এর একটি কথা আনেন। বাগাভীর ভাষায়, কিছু মানুষ এমন আমল নিয়ে আসবে, যা তাদের নিজেদের চোখে তিহামার পাহাড়ের মতো বিশাল। ওজন করলে দেখা যাবে, কোনো ভারই নেই। এ একজন সাহাবীর কথা, আর এসব কিতাবের কোনোটিতেই এর সনদ দেওয়া নেই। তিহামার পাহাড়ের উল্লেখ আছে যে হাদীসে, নবী ﷺ-এর নিজের উম্মতের কিছু লোককে নিয়ে, সেটি আলাদা বর্ণনা। তার কথা আছে ১৩:১০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Less Than a Gnat's Wing",
+          "bn": "মশার ডানার চেয়েও হালকা"
+        },
+        "p": [
+          {
+            "en": "This verse has a sound hadith tied to its own words. Sahih al-Bukhari (4729) has it: “Narrated Abu Huraira: Allah's Messenger (ﷺ) said, \"On the Day of Resurrection, a huge fat man will come who will not weigh, the weight of the wing of a mosquito in Allah's Sight.\" and then the Prophet (ﷺ) added, 'We shall not give them any weight on the Day of Resurrection ' (18.105)”. Muslim records it too (2785), also from Abu Hurayrah (RA).",
+            "bn": "এ আয়াতের নিজের শব্দের সঙ্গেই জুড়ে আছে একটি সহীহ হাদীস। সহীহ বুখারীতে (৪৭২৯) আছে: “আবূ হুরায়রা (রাঃ) থেকে বর্ণিত, রাসূলুল্লাহ ﷺ বলেছেন, 'কিয়ামতের দিন বিশাল মোটাসোটা এক লোক আসবে, আল্লাহর কাছে তার ওজন একটা মশার ডানার সমানও হবে না।' তিনি আরও বলেছেন, 'তোমরা পড়ো: কিয়ামতের দিন আমি তাদের জন্য কোনো ওজন দাঁড় করাব না' (১৮.১০৫)” (আমাদের অনুবাদ)। মুসলিমও এটি বর্ণনা করেছেন (২৭৮৫), তিনিও আবূ হুরায়রা (রাঃ) থেকে।"
+          },
+          {
+            "en": "The Arabic in both collections has a word that the published English leaves out: iqra'u, recite. The listeners are given a picture, then sent to the verse that explains it. Ibn Kathir, al-Baghawi, al-Qurtubi and Ma'arif al-Qur'an all bring this hadith to 18:105. The picture works by contrast. A mosquito's wing is about the lightest thing a person could think of putting on a scale, and someone who fills the eye turns out, with Allah, to weigh less than that.",
+            "bn": "দুই কিতাবের আরবীতেই এমন একটি শব্দ আছে, প্রচলিত ইংরেজি অনুবাদে যা বাদ পড়েছে: ইকরাউ, তোমরা পড়ো। শ্রোতাদের সামনে প্রথমে একটা ছবি রাখা হয়, তারপর তাদের পাঠানো হয় সেই আয়াতের কাছে, যা ছবিটাকে বুঝিয়ে দেয়। ইবন কাসীর, বাগাভী, কুরতুবী ও মাআরিফুল কুরআন, সবাই ১৮:১০৫ আয়াতে এ হাদীস এনেছেন। ছবিটার জোর তার বৈপরীত্যে। পাল্লায় তোলার মতো সবচেয়ে হালকা জিনিস ভাবতে গেলে মশার ডানার কথাই মনে আসে। অথচ যাকে দেখলে চোখ ভরে যায়, আল্লাহর কাছে তার ওজন তারও কম।"
+          },
+          {
+            "en": "Similar words come by other roads. At-Tabari has a version raised to the Prophet ﷺ through Salih, the freedman of at-Taw'ama; he gives it no grading, so it is only mentioned here. He also has the saying from Ka'b as Ka'b's own words. Al-Qurtubi quotes it from 'Ubayd ibn 'Umayr, whose report at-Tabari brings at 7:8, and comments that such a thing is not said out of personal opinion, and that its meaning is established from the Prophet ﷺ in the two Sahihs.",
+            "bn": "কাছাকাছি কথা এসেছে অন্য পথেও। তাবারী একটি বর্ণনা আনেন, যা তাওআমার আযাদ করা গোলাম সালিহের সূত্রে নবী ﷺ পর্যন্ত পৌঁছায়। তিনি এর কোনো মান বলেননি, তাই এখানে কেবল উল্লেখটুকুই থাকল। কা'ব থেকেও তিনি কথাটা আনেন, কা'বের নিজের কথা হিসেবে। কুরতুবী এটি উদ্ধৃত করেন উবাইদ ইবন উমাইর থেকে, যাঁর বর্ণনা তাবারী এনেছেন ৭:৮ আয়াতে। তারপর মন্তব্য করেন, এমন কথা কেউ নিজের মত থেকে বলে না, আর এর অর্থ দুই সহীহ কিতাবে নবী ﷺ থেকে প্রমাণিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Word Against Bodies",
+          "bn": "শরীরের গড়ন অপরাধ নয়"
+        },
+        "p": [
+          {
+            "en": "This must not be turned into a joke about anyone's size. The verse recited with the hadith says why there is no weight: disbelief in the signs of their Lord and in meeting Him. The man's bulk is what people see, and it cannot help him; the verse does not name it as his crime. A thin man who refused the same things would weigh no more. A general hadith in Sahih Muslim (2564) teaches that Allah looks at hearts and deeds, not at faces and wealth; its wording is in the reflection on 34:37.",
+            "bn": "কারও শরীরের গড়ন নিয়ে ঠাট্টা করার জন্য এ হাদীস নয়। হাদীসের সঙ্গে যে আয়াত পড়তে বলা হলো, ওজন না থাকার কারণ সে নিজেই বলে: রবের নিদর্শন আর তাঁর সঙ্গে সাক্ষাৎকে অস্বীকার করা। লোকটার বিশাল শরীর মানুষের চোখে পড়ে, কিন্তু তাকে বাঁচাতে পারে না। আয়াত সেটাকে তার অপরাধ বলেনি। একই জিনিস অস্বীকার করলে রোগা মানুষের ওজনও একচুল বেশি হতো না। সহীহ মুসলিমের একটি সাধারণ হাদীস (২৫৬৪) শেখায়, আল্লাহ দেখেন অন্তর ও আমল, চেহারা ও সম্পদ নয়। তার ভাষা আছে ৩৪:৩৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi does draw a lesson about eating from the hadith. What he blames is fatness in someone who goes out of his way to gain it, because that means taking pains over dishes and being busy with them instead of with noble things. His target is appetite made into a goal. He ends the discussion with a report about the slender shin of Ibn Mas'ud (RA), which he gives without a chain or a grading; it is mentioned in the reflection on 7:8, and nothing here rests on it.",
+            "bn": "কুরতুবী অবশ্য এ হাদীস থেকে খাওয়াদাওয়া নিয়ে একটি শিক্ষা বের করেন। তিনি দোষ দেন সেই স্থূলতাকে, যা কেউ ইচ্ছা করে, চেষ্টা করে অর্জন করে। কারণ তাতে খাবারের আয়োজনেই মানুষ মেতে থাকে, মহৎ কাজের দিকে আর মন যায় না। তাঁর আপত্তি পেটের চাহিদাকেই জীবনের লক্ষ্য বানানো নিয়ে। আলোচনার শেষে তিনি ইবন মাসঊদ (রাঃ)-এর সরু পায়ের নলা নিয়ে একটি বর্ণনা আনেন, সনদ বা মান কোনোটাই না দিয়ে। ৭:৮ আয়াতের আলোচনায় তার উল্লেখ আছে, আর এখানে কোনো কথা তার উপর দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verse That Tests the Names",
+          "bn": "যে আয়াতে নামগুলো যাচাই হয়"
+        },
+        "p": [
+          {
+            "en": "Who are they? Al-Qurtubi opens with names. Ibn 'Abbas (RA) says the disbelievers of Makkah are meant. The other answers, from 'Ali and Sa'd (RA), are set out in the reflection on 18:103. Then he quotes Ibn 'Atiyya, whose argument rests on this very verse. These words weaken such identifications, he says, for none of those groups disbelieves in Allah, in meeting Him and in the resurrection; this is the description of Makkah's idol-worshippers. 'Ali and Sa'd (RA), he adds, were mentioning people who took a share of this verse.",
+            "bn": "এরা কারা? কুরতুবী শুরু করেন কয়েকটি নাম দিয়ে। ইবন আব্বাস (রাঃ) বলেন, উদ্দেশ্য মক্কার কাফিররা। আলী ও সা'দ (রাঃ) থেকে আসা অন্য জবাবগুলো আছে ১৮:১০৩ আয়াতের আলোচনায়। এরপর তিনি আনেন ইবন আতিয়্যার কথা, যাঁর যুক্তি দাঁড়িয়ে আছে ঠিক এই আয়াতের উপর। ইবন আতিয়্যা বলেন, এ কথাগুলো ওইসব পরিচয়কে দুর্বল করে দেয়। কারণ ওই দলগুলোর কেউ আল্লাহকে, তাঁর সাক্ষাৎকে বা পুনরুত্থানকে অস্বীকার করে না। এ হলো মক্কার মূর্তিপূজারিদের বর্ণনা। আর আলী ও সা'দ (রাঃ) এমন লোকদের কথা বলেছেন, এ আয়াতে যাদেরও একটা ভাগ আছে।"
+          },
+          {
+            "en": "So this needs saying plainly. The verse describes those who refused the signs of their Lord and the meeting with Him, and what Allah will do with their deeds on a Day that has not come. It licenses nothing against any living person or community. No one may use it to call a neighbour worthless, to sneer at a stranger's kindness, or to treat anyone unjustly. \"We shall set up no weight\" is Allah's sentence about His own act. None of us has been handed that scale.",
+            "bn": "তাই কথাটা সোজাসুজি বলা দরকার। যারা রবের নিদর্শন আর তাঁর সঙ্গে সাক্ষাৎকে অস্বীকার করেছে, আয়াত তাদের বর্ণনা দেয়। আর বলে, যে দিন এখনো আসেনি, সেদিন আল্লাহ তাদের আমলের কী করবেন। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এর জোরে কেউ প্রতিবেশীকে মূল্যহীন বলতে পারে না, অচেনা কারও দয়াকে তাচ্ছিল্য করতে পারে না, কারও সঙ্গে অন্যায়ও করতে পারে না। 'আমি কোনো ওজন দাঁড় করাব না', এ আল্লাহর নিজের কাজ নিয়ে তাঁর নিজের কথা। সেই পাল্লা আমাদের কারও হাতে দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Working Toward the Meeting",
+          "bn": "দেখা হবে জেনে কাজ করা"
+        },
+        "p": [
+          {
+            "en": "The verb deserves one more look. Nuqimu is from aqama, to set something upright. The surah used it in 18:77, when a wall was about to fall and al-Khidr set it straight, fa-aqamahu. In 55:9 the same verb meets the same noun in a command to people: aqimu l-wazna bil-qist, set up the weight with justice. Laying these verses side by side is our own step, not a commentator's. Here Allah withholds a weight; there He asks us to keep our weighing fair while we still hold the scales of this life.",
+            "bn": "ক্রিয়াটির দিকে আরেকবার তাকানো যাক। নুকীমু এসেছে আকামা থেকে, মানে কোনো কিছুকে সোজা করে দাঁড় করানো। এ সূরার ১৮:৭৭ আয়াতে শব্দটি আগেই এসেছে। একটা দেয়াল পড়ে যাচ্ছিল, খিযির সেটা সোজা করে দিলেন, ফাআকামাহ। আর ৫৫:৯ আয়াতে একই ক্রিয়া একই বিশেষ্যের সঙ্গে এসেছে মানুষের প্রতি আদেশ হয়ে: আকীমুল ওয়াযনা বিলকিসত, ইনসাফের সঙ্গে ওজন কায়েম করো। আয়াতগুলো পাশাপাশি রাখাটা আমাদের কাজ, কোনো তাফসীরকারের নয়। এখানে আল্লাহ একটা ওজন দিচ্ছেন না। ওখানে তিনি আমাদের বলছেন, দুনিয়ার পাল্লা যতদিন হাতে আছে, মাপে যেন ইনসাফ থাকে।"
+          },
+          {
+            "en": "What is left for a reader is smaller and nearer than the Day itself. The verse names two things whose absence empties a life's work, and both can be tended now: paying attention to the signs of our Lord, in His Book and in what we see, and expecting to meet Him. Before the next good deed, one quiet question is enough. Would I do it this way if I were bringing it to Him? People will notice how big it is. What it weighs is for Him to say.",
+            "bn": "পাঠকের জন্য যা থাকে, তা সেই দিনের চেয়ে ছোট, আর অনেক কাছের। দুটি জিনিস না থাকলে সারা জীবনের কাজ ফাঁকা হয়ে যায়, আয়াত সে দুটোর নাম বলে দিয়েছে। দুটোরই যত্ন এখনই নেওয়া যায়: রবের নিদর্শনে মন দেওয়া, তাঁর কিতাবে আর চোখের সামনের জগতে, এবং তাঁর সঙ্গে দেখা হবে বলে তৈরি থাকা। পরের ভালো কাজটার আগে মনে মনে একটা প্রশ্নই যথেষ্ট: এটা যদি তাঁর সামনে নিয়ে দাঁড়াতে হয়, তাহলে কি এভাবেই করতাম? কাজটা কত বড়, তা মানুষ দেখবে। কত ভারী, সে কথা বলবেন তিনি।"
+          }
+        ]
+      }
+    ]
+  },
   "18:106": {
     "sections": [
       {
