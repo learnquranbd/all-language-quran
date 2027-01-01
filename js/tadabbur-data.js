@@ -72103,6 +72103,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Leave to your heirs what Allah made theirs, and give those you bound yourself to by your word the help and honest counsel you owe them, for He witnesses both.",
     "lessonBn": "আল্লাহ যা ওয়ারিশদের জন্য ঠিক করেছেন তা তাদের জন্যই থাকতে দিন, আর যাদের কথা দিয়ে নিজেকে বেঁধেছেন, তাদের পাওনা সাহায্য ও সৎ পরামর্শ পৌঁছে দিন। দুটোরই সাক্ষী তিনি।"
+  },
+  "68:42": {
+    "reflectionEn": "The questions stop and a scene opens. A Day comes when a shin is laid bare, and people are called to prostrate, and they cannot. The commentators carry more than one account of the opening words: some hear the Arabs' way of speaking about extreme hardship, others hold to what has been narrated about that Day. I can leave that with those who know and still hear the rest. The call is heard, the wish may even be there, and the back will not go down. Today mine does. I put my forehead on the ground several times a day and hardly notice that I was able to. Who is it for when people are watching? And is there any prostration of mine that only Allah knows about?",
+    "reflectionBn": "প্রশ্নের পালা শেষ, এবার একটা দৃশ্য খুলে যায়। এমন এক দিন আসছে, যেদিন পায়ের গোছা উন্মোচিত হবে, মানুষকে সিজদার জন্য ডাকা হবে, আর তারা পারবে না। শুরুর কথাটুকু নিয়ে তাফসীরকারেরা একাধিক বর্ণনা এনেছেন। কেউ এতে শোনেন চরম কষ্ট বোঝাতে আরবদের বলার ধরন, কেউ ধরে থাকেন সেদিন সম্পর্কে যা বর্ণিত হয়েছে তা। সে আলোচনা জ্ঞানীদের হাতে রেখেও বাকিটুকু আমি শুনতে পারি। ডাক কানে আসবে, ইচ্ছাও হয়তো থাকবে, কিন্তু পিঠ নুইবে না। আজ আমার পিঠ নোয়। দিনে কয়েকবার মাটিতে কপাল রাখি, অথচ পারছি যে, সেটাই খেয়াল করি না। লোকে যখন দেখে, তখন সিজদাটা কার জন্য হয়? আর আমার এমন কোনো সিজদা কি আছে, যার খবর শুধু আল্লাহ জানেন?",
+    "pointsEn": [
+      "When did I last notice, in the middle of a prayer, that being able to bow down is itself a gift?",
+      "What changes in my prayer when someone walks into the room, and what does that change tell me?",
+      "Is there one prostration in my week that nobody knows about except Allah?",
+      "When I read about people who could not prostrate, does my mind go to someone else's face before my own?",
+      "Can I hear scholars differ over a phrase of the Qur'an and still let the verse move me, without turning it into a quarrel?"
+    ],
+    "pointsBn": [
+      "সিজদায় যেতে পারাটাই যে একটা নেয়ামত, নামাজের মাঝখানে শেষ কবে তা খেয়াল করেছি?",
+      "নামাজের সময় ঘরে কেউ ঢুকলে আমার নামাজে কী বদলে যায়? সেই বদল আমাকে কী বলে?",
+      "সারা সপ্তাহে আমার কি এমন একটা সিজদাও আছে, যার কথা আল্লাহ ছাড়া কেউ জানে না?",
+      "যারা সিজদা করতে পারেনি তাদের কথা পড়ে নিজের আগে অন্য কারও মুখ মনে ভেসে ওঠে কি?",
+      "কুরআনের একটি কথা নিয়ে আলেমদের মতভেদ শুনেও কি আমি ঝগড়ায় না গিয়ে আয়াতটিকে মনে দাগ কাটতে দিতে পারি?"
+    ],
+    "lessonEn": "Give Allah a prostration that nobody else needs to see, while your back still bends, and leave the sincerity of other people's prayer to Him.",
+    "lessonBn": "পিঠ যতদিন নোয়, আল্লাহকে এমন সিজদা দিন যা আর কারও দেখার দরকার নেই; আর অন্যের নামাজে কতটা ইখলাস আছে, তার বিচার তাঁর হাতেই ছেড়ে দিন।"
   }
 };
 

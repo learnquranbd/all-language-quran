@@ -3103,6 +3103,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "68:42": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Day Hangs On",
+          "bn": "দিনটি কোন কথার সঙ্গে জোড়া"
+        },
+        "p": [
+          {
+            "en": "Yawma yukshafu 'an saqin wa yud'awna ila s-sujudi fa-la yastati'un: the Day a shin is laid bare and they are called to prostration, but they are not able. Nine Arabic words hold three movements: something is uncovered, a call goes out, and people fail to answer it. The verse opens on a word of time, yawma, and the commentators first ask what that Day is attached to. The verse before it ended in a demand: let them bring their partners, if they are truthful (68:41).",
+            "bn": "ইয়াওমা ইউকশাফু 'আন সাকিন ওয়া ইউদ'আওনা ইলাস সুজূদি ফালা ইয়াসতাতী'ঊন: যেদিন পায়ের গোছা উন্মোচিত হবে, তাদের সিজদার জন্য ডাকা হবে, কিন্তু তারা পারবে না। আরবিতে নয়টি শব্দ, তার ভেতরে তিনটি ধাপ। কিছু একটা উন্মোচিত হয়, একটা ডাক আসে, আর একদল মানুষ সাড়া দিতে পারে না। আয়াতের শুরু সময়বাচক শব্দ 'ইয়াওমা' দিয়ে। তাফসীরকারেরা তাই আগে খোঁজেন, এই দিনটি কোন কথার সঙ্গে জোড়া। আগের আয়াত শেষ হয়েছে একটি দাবিতে: তারা তাদের শরীকদের হাজির করুক, যদি সত্যবাদী হয় (৬৮:৪১)।"
+          },
+          {
+            "en": "Al-Qurtubi allows two answers. The Day may belong to the demand in 68:41: let them bring their partners on the Day a shin is laid bare, so that the partners may intercede for them. Or an unspoken verb stands before it: mention the Day. A reciter may pause at the end of 68:41 on the second view, he says, but not on the first. Al-Baghawi relays only the first, as something that has been said. Ibn Kathir looks further back. Allah has spoken of gardens of delight for the mindful (68:34), and here He makes clear when that will be.",
+            "bn": "কুরতুবী দুটি উত্তরের সুযোগ রাখেন। দিনটি ৬৮:৪১ আয়াতের দাবির সঙ্গে যুক্ত হতে পারে: যেদিন পায়ের গোছা উন্মোচিত হবে, সেদিন তারা শরীকদের হাজির করুক, যেন শরীকেরা তাদের জন্য সুপারিশ করে। অথবা এর আগে একটি ক্রিয়া ঊহ্য আছে: সেই দিনের কথা স্মরণ করুন। তিনি বলেন, দ্বিতীয় মতে তিলাওয়াতকারী ৬৮:৪১-এর শেষে থামতে পারেন, প্রথম মতে পারেন না। বাগাভী কেবল প্রথমটি এনেছেন, 'বলা হয়েছে' বলে। ইবন কাসীর তাকান আরও পেছনে। আল্লাহ মুত্তাকীদের জন্য নেয়ামতভরা জান্নাতের কথা বলেছেন (৬৮:৩৪), আর এখানে জানিয়ে দিচ্ছেন তা কবে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hardship in the Arabs' Speech",
+          "bn": "আরবদের মুখে কঠিন সময়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens with what he attributes to a group of the Companions and the Successors: a severe matter appears. Ibn 'Abbas (RA) is the main voice, in several wordings. It is a day of war and hardship. It is a grave matter, and he points to a poet's line about war standing on a shin. It is the severe matter, dreadful in its terror, on the Day of Resurrection. Through Mujahid he calls it the hardest hour of that Day, though one chain from Mujahid has the first hour instead.",
+            "bn": "তাবারী শুরু করেন একদল সাহাবী ও তাবেয়ীর কথা দিয়ে: এক কঠিন ব্যাপার প্রকাশ পাবে। এখানে প্রধান কণ্ঠ ইবন আব্বাস (রাঃ), আর তাঁর কথা এসেছে কয়েকভাবে। এটি যুদ্ধ ও কষ্টের দিন। এটি এক গুরুতর ব্যাপার, আর এর প্রমাণে তিনি এক কবির চরণ শোনান, যেখানে যুদ্ধ পায়ের গোছার উপর দাঁড়িয়েছে। এটি কিয়ামতের দিনের সেই কঠিন ব্যাপার, যার বিভীষিকা ভয়ংকর। মুজাহিদের সূত্রে তিনি একে বলেন সেদিনের সবচেয়ে কঠিন মুহূর্ত, যদিও মুজাহিদ থেকে একটি সূত্রে আছে প্রথম মুহূর্ত।"
+          },
+          {
+            "en": "Mujahid himself says the severity and earnestness of the matter, Sa'id ibn Jubayr its severity, and Qatada a dreadful and momentous matter. At-Tabari explains the usage: the Arabs say a matter has uncovered a shin when it has turned to hardship. Al-Qurtubi traces the phrase to its origin. Someone who falls into a thing that demands effort tucks up his garment from his shin, so the shin and its uncovering were borrowed for hardship. Al-Baghawi gives a similar account from Ibn Qutayba. The idiom is met again under 75:29.",
+            "bn": "মুজাহিদের নিজের কথা: ব্যাপারটির কঠোরতা ও গুরুত্ব। সাঈদ ইবন জুবাইর বলেন এর কঠোরতা, আর কাতাদা বলেন ভয়াবহ ও বিরাট এক ব্যাপার। তাবারী কথাটির ব্যবহার বুঝিয়ে দেন। কোনো ব্যাপার কঠিন হয়ে উঠলে আরবরা বলে, তা পায়ের গোছা খুলে দিয়েছে। কুরতুবী যান কথাটির গোড়ায়। যে কাজে খাটুনি লাগে, তাতে পড়লে মানুষ পায়ের গোছা থেকে কাপড় গুটিয়ে নেয়। সেখান থেকেই পায়ের গোছা আর তা খোলার কথা কষ্টের অর্থে ধার করা হয়েছে। বাগাভী ইবন কুতাইবা থেকে কাছাকাছি কথা আনেন। ৭৫:২৯ আয়াতের আলোচনায়ও এই বাগধারা এসেছে।"
+          },
+          {
+            "en": "A second strand is less about hardship than about disclosure. In another report at-Tabari carries from Ibn 'Abbas, it is when the matter is uncovered and deeds appear, and its uncovering is the entry into the Hereafter. In ad-Dahhak's report Ibn 'Abbas recalls how people before Islam said that war had tucked up its garment from a shin, and the sense given is the Hereafter arriving and this world departing. Ar-Rabi' says the covering is taken away. So even this side is not of a single mind: some hear how hard the Day is, others what it brings into view.",
+            "bn": "আরেকটি ধারায় কষ্টের চেয়ে বড় কথা প্রকাশ পাওয়া। ইবন আব্বাস থেকে তাবারীর আনা অন্য এক বর্ণনায় এটি সেই সময়, যখন ব্যাপারটি খুলে যাবে আর আমলগুলো সামনে আসবে; আর এই খুলে যাওয়া মানে আখিরাতে প্রবেশ। দাহহাকের বর্ণনায় ইবন আব্বাস মনে করিয়ে দেন, ইসলামের আগে লোকেরা বলত যুদ্ধ পায়ের গোছা থেকে কাপড় গুটিয়েছে; অর্থ দাঁড়ায় আখিরাতের আগমন আর দুনিয়ার বিদায়। রাবী বলেন, আবরণ সরিয়ে দেওয়া হবে। তাই এই পক্ষের সবাইও এক কথা বলেন না। কেউ শোনেন দিনটি কত কঠিন, কেউ শোনেন সেদিন কী সামনে আসবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Two Sahihs Carry",
+          "bn": "দুই সহীহ গ্রন্থের বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "The second account comes by way of hadith. Al-Bukhari (4919) records from Abu Sa'id al-Khudri (RA) that he heard the Prophet ﷺ speak of our Lord uncovering His shin, of every believing man and woman prostrating to Him, and of those who had prostrated in this world to be seen and heard of, whose backs will not bend when they try. The published wording is given in the reflection on 68:43, so only its gist stands here. Ibn Kathir and al-Baghawi both bring this narration under 68:42 itself, and al-Muyassar quotes it in explaining the verse.",
+            "bn": "দ্বিতীয় বর্ণনাটি আসে হাদিসের পথে। বুখারী (৪৯১৯) আবু সাঈদ খুদরী (রাঃ) থেকে বর্ণনা করেন, তিনি নবী ﷺ-কে বলতে শুনেছেন আমাদের রবের নিজের পায়ের গোছা উন্মোচন করার কথা, প্রত্যেক মুমিন নারী-পুরুষের তাঁকে সিজদা করার কথা, আর সেই লোকদের কথা যারা দুনিয়ায় সিজদা করত মানুষকে দেখাতে ও শোনাতে, চেষ্টা করলেও যাদের পিঠ বাঁকবে না। হাদিসটির প্রকাশিত পাঠ ৬৮:৪৩ আয়াতের আলোচনায় আছে, এখানে তাই শুধু সারকথা। ইবন কাসীর ও বাগাভী দুজনেই বর্ণনাটি এনেছেন খোদ ৬৮:৪২ আয়াতের অধীনে, আর মুয়াসসার আয়াতটি বোঝাতে গিয়ে এটি উদ্ধৃত করে।"
+          },
+          {
+            "en": "A longer narration from Abu Sa'id stands in al-Bukhari (7439) and Muslim (183). People ask whether they will see their Lord, and the scene is part of the answer. In al-Bukhari's Arabic the phrase is again His shin. In Muslim's, which al-Baghawi transmits here with his own chain, it is fa-yukshafu 'an saq, a shin is laid bare, without the word His. The difference is reported as it stands, and nothing is built on it. Muslim's next sentence, in the published English: \"Those who used to prostrate themselves before God of their own accord would be permitted by God to prostrate themselves.\"",
+            "bn": "আবু সাঈদ (রাঃ) থেকে আরও দীর্ঘ একটি বর্ণনা আছে বুখারী (৭৪৩৯) ও মুসলিমে (১৮৩)। লোকেরা জানতে চায় তারা তাদের রবকে দেখবে কি না, আর এই দৃশ্য সেই উত্তরেরই অংশ। বুখারীর আরবি পাঠে এখানেও আছে 'তাঁর পায়ের গোছা'। মুসলিমের পাঠটি বাগাভী এখানে নিজের সনদে এনেছেন। সেখানে আছে 'ফা-ইউকশাফু 'আন সাক', পায়ের গোছা উন্মোচিত হবে; 'তাঁর' শব্দটি নেই। পার্থক্যটি যেমন আছে তেমনই জানানো হলো, এর উপর কিছু দাঁড় করানো হচ্ছে না। মুসলিমের বর্ণনায় এর পরের বাক্যটি: \"যারা নিজের ইচ্ছায় আল্লাহকে সিজদা করত, আল্লাহ তাদের সিজদা করার অনুমতি দেবেন।\""
+          },
+          {
+            "en": "Another narration uses the verse's own words, though none of the commentaries read here attaches it to 68:42. In Muslim (2940), 'Abdullah ibn 'Amr (RA) relates a long report from the Prophet ﷺ on the last days. One clause on the Day of rising, in the published English: \"that would be the day which would make the children old because of its terror and that would be the day about which it has been said: 'On the day when the shank would be uncovered'.\" It names the Day by this phrase and does not explain it.",
+            "bn": "আরেকটি বর্ণনায় এ আয়াতের নিজের শব্দই এসেছে, যদিও এখানে পড়া কোনো তাফসীর সেটিকে ৬৮:৪২-এর সঙ্গে জোড়েনি। মুসলিমে (২৯৪০) আবদুল্লাহ ইবন আমর (রাঃ) শেষ যুগ নিয়ে নবী ﷺ থেকে এক দীর্ঘ হাদিস বর্ণনা করেন। পুনরুত্থানের দিন সম্পর্কে তার একটি অংশ: \"সেটিই সেই দিন, যার বিভীষিকা শিশুদের বৃদ্ধ করে দেবে, আর সেটিই সেই দিন যার সম্পর্কে বলা হয়েছে: 'যেদিন পায়ের গোছা উন্মোচিত হবে'।\" হাদিসটি এই কথা দিয়ে দিনটির পরিচয় দেয়, কথাটির কোনো ব্যাখ্যা যোগ করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Accounts, Often Side by Side",
+          "bn": "পাশাপাশি রাখা দুই বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "The commentaries do not divide neatly. Ibn Kathir first explains the verse as the Day of Resurrection with its terrors, earthquakes and trials, then quotes al-Bukhari's narration, then gives the reports from Ibn 'Abbas on hardship. At-Tabari begins with hardship, then transmits long narrations from 'Abdullah, Abu Hurayra and Abu Sa'id (RA) in which a shin is uncovered and the believers fall in prostration, and ends with the Arab usage. Al-Baghawi sets the severe matter first and the two Sahihs after it. None of the three says that one account cancels the other.",
+            "bn": "তাফসীরগুলো পরিষ্কার দুই ভাগে ভাগ হয়ে যায়নি। ইবন কাসীর প্রথমে আয়াতটিকে বোঝান কিয়ামতের দিন হিসেবে, তার বিভীষিকা, ভূকম্পন আর পরীক্ষাসহ। এরপর আনেন বুখারীর হাদিস, তারপর কষ্টের অর্থে ইবন আব্বাসের বর্ণনাগুলো। তাবারী শুরু করেন কষ্টের অর্থ দিয়ে। পরে আবদুল্লাহ, আবু হুরাইরা ও আবু সাঈদ (রাঃ) থেকে দীর্ঘ বর্ণনা আনেন, যেখানে পায়ের গোছা উন্মোচিত হয় আর মুমিনেরা সিজদায় লুটিয়ে পড়ে। শেষে ফেরেন আরবদের ব্যবহারে। বাগাভী আগে রাখেন কঠিন ব্যাপারের অর্থ, পরে দুই সহীহের বর্ণনা। তিনজনের কেউ বলেন না যে একটি বর্ণনা অন্যটিকে বাতিল করে।"
+          },
+          {
+            "en": "Others speak more directly. As-Sa'di says that shocks and terrors beyond imagining are laid open, that the Creator comes to judge between His servants, and that He uncovers His noble shin, which nothing resembles. Al-Muyassar says the matter grows severe, and then speaks of the shin in almost the same words as as-Sa'di. Al-Qurtubi takes up what is narrated about Allah uncovering His shin and says that He is exalted above limbs and parts, and above being uncovered and covered. Its meaning, he says, is that He uncovers what is mighty of His affair.",
+            "bn": "অন্যরা আরও সোজাসুজি বলেন। সাদী বলেন, সেদিন কল্পনারও বাইরের কম্পন ও বিভীষিকা প্রকাশ পাবে, সৃষ্টিকর্তা আসবেন বান্দাদের মধ্যে ফয়সালা করতে, আর তিনি উন্মোচন করবেন তাঁর সম্মানিত পায়ের গোছা, যার মতো কিছুই নেই। মুয়াসসার বলে, ব্যাপার কঠিন হয়ে উঠবে; এরপর পায়ের গোছার কথা বলে প্রায় সাদীর ভাষাতেই। আল্লাহ নিজের পায়ের গোছা উন্মোচন করবেন বলে যা বর্ণিত হয়েছে, কুরতুবী তা নিয়ে বলেন, আল্লাহ অঙ্গ ও অংশ থেকে ঊর্ধ্বে, খোলা বা ঢাকা পড়া থেকেও ঊর্ধ্বে। তাঁর মতে এর অর্থ, আল্লাহ তাঁর ব্যাপারের যা মহান, তা প্রকাশ করবেন।"
+          },
+          {
+            "en": "These are the commentators' own words, set down with their names. This reflection does not choose between them, and it offers no account of how. At-Tabari, al-Qurtubi and Ibn Kathir also relay a report from Abu Musa (RA), raised to the Prophet ﷺ, explaining this phrase. In at-Tabari's chain it passes through an unnamed freedman of 'Umar ibn 'Abd al-'Aziz, and Ibn Kathir remarks on the unnamed man. It is only mentioned here, and nothing rests on it.",
+            "bn": "এগুলো তাফসীরকারদের নিজেদের কথা, যাঁর যাঁর নামসহ তুলে ধরা হলো। এ আলোচনা কোনো একটিকে বেছে নেয় না, কেমন করে তা হবে সে কথাও বলে না। এই কথাটির ব্যাখ্যায় আবু মূসা (রাঃ) থেকে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনাও তাবারী, কুরতুবী ও ইবন কাসীর এনেছেন। তাবারীর সনদে সেটি এসেছে উমর ইবন আবদুল আযীযের এক মুক্তদাসের মাধ্যমে, যার নাম বলা হয়নি। ইবন কাসীরও এই নামহীন ব্যক্তির কথা উল্লেখ করেন। এখানে শুধু উল্লেখ করা হলো; এর উপর কিছু নির্ভর করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Readings Left Without a Name",
+          "bn": "কার কথা, বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gathers several more readings, each opened only with wa qila, it has been said. In one, the saq of a thing is the base it stands on, like the trunk of a tree or the leg of a person, so this is the Day when the root of the matter is laid bare and the truths of things appear. In another it is the shin of Hell, and in another the shin of the Throne. He names no one for these and does not argue for them.",
+            "bn": "কুরতুবী আরও কয়েকটি মত জড়ো করেন, প্রতিটির শুরুতে শুধু 'ওয়া কীলা', বলা হয়েছে। একটি মতে কোনো জিনিসের 'সাক' হলো তার মূল, যার উপর সে দাঁড়িয়ে থাকে, যেমন গাছের কাণ্ড বা মানুষের পা। তখন অর্থ দাঁড়ায়, সেদিন ব্যাপারের গোড়াটা খুলে যাবে আর সবকিছুর আসল রূপ প্রকাশ পাবে। আরেক মতে এটি জাহান্নামের সাক, অন্য মতে আরশের সাক। এসব মত কার, তিনি তা বলেননি, পক্ষে যুক্তিও দেননি।"
+          },
+          {
+            "en": "One of them moves the scene into this life. The time meant is when a person's term draws near and the body weakens: the sick man uncovers his shin to see how weak it has become, the muezzin calls him to prayer, and he cannot rise and go out. No other commentary read here gives this reading; they place the verse on the Day of Resurrection. Nor is it blame of the sick, since it describes only a body that has lost its strength.",
+            "bn": "একটি মত দৃশ্যটিকে নিয়ে আসে এই জীবনে। এখানে সেই সময়ের কথা, যখন মানুষের আয়ু ফুরিয়ে আসে আর শরীর দুর্বল হয়ে পড়ে। অসুস্থ মানুষটি পায়ের গোছার কাপড় সরিয়ে দেখে তা কতটা দুর্বল হয়েছে, মুয়াজ্জিন নামাজে ডাকে, আর সে উঠে বেরোতে পারে না। এখানে পড়া আর কোনো তাফসীরে এই মত নেই, সেগুলো আয়াতটিকে কিয়ামতের দিনেই রাখে। একে অসুস্থ মানুষের প্রতি দোষারোপ হিসেবেও শোনা চলে না, কারণ এতে শুধু শক্তি হারানো এক শরীরের কথা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Call With No Caller Named",
+          "bn": "ডাক আছে, কে ডাকছে বলা নেই"
+        },
+        "p": [
+          {
+            "en": "Wa yud'awna ila s-sujud: and they are called to prostration. The verse does not say who calls. At-Tabari gives the sentence an unexpected subject: the uncovering of the shin itself calls them to prostrate to Allah. As-Sa'di keeps an order of events. The creatures see of the majesty and greatness of Allah what cannot be put into words, and then, at that moment, they are called to prostrate to Him. In both, the call comes out of what has just been shown.",
+            "bn": "ওয়া ইউদ'আওনা ইলাস সুজূদ: আর তাদের সিজদার জন্য ডাকা হবে। কে ডাকবে, আয়াতে তা বলা নেই। তাবারীর বাক্যে কর্তা হয়ে আসে এমন কিছু, যা সহজে মাথায় আসে না: পায়ের গোছা উন্মোচিত হওয়াটাই তাদের ডাকবে আল্লাহকে সিজদা করতে। সাদী ঘটনার একটা ক্রম রাখেন। সৃষ্টিকুল আল্লাহর এমন মহিমা ও বড়ত্ব দেখবে যা ভাষায় প্রকাশ করা যায় না, আর ঠিক তখনই তাদের ডাকা হবে তাঁকে সিজদা করতে। দুজনের কথাতেই ডাকটা আসে সদ্য দেখা দৃশ্যের ভেতর থেকে।"
+          },
+          {
+            "en": "Some answer it. Those who prostrate then, as-Sa'di says, are the believers who used to prostrate to Allah, willingly and by choice. The same words, called to prostration, return in the next verse for invitations that reached people in this world, and what those were is discussed under 68:43. One of at-Tabari's reports from 'Abdullah joins the two times. The hypocrites are left behind, and the answer given them echoes the next verse: the call had reached them while they were sound.",
+            "bn": "কেউ কেউ সাড়া দেবে। সাদী বলেন, তখন সিজদা করবে সেই মুমিনরা, যারা আল্লাহকে সিজদা করত স্বেচ্ছায়, নিজের পছন্দে। 'সিজদার জন্য ডাকা' কথাটি পরের আয়াতে আবার আসে দুনিয়ায় পাওয়া ডাকের অর্থে; সে ডাক কী ছিল, তার আলোচনা আছে ৬৮:৪৩-এ। আবদুল্লাহ থেকে তাবারীর একটি বর্ণনা দুই সময়কে মিলিয়ে দেয়। মুনাফিকরা পেছনে রয়ে যাবে, আর তাদের দেওয়া জবাবে পরের আয়াতেরই প্রতিধ্বনি: সুস্থ থাকতেই তাদের কাছে ডাক পৌঁছেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Trying, and Still Unable",
+          "bn": "চেষ্টা আছে, সাধ্য নেই"
+        },
+        "p": [
+          {
+            "en": "Fa-la yastati'un: but they are not able. At-Tabari glosses it with another word for lacking the power to do a thing. The verse does not say that they refuse. As-Sa'di says they go to prostrate and cannot, and the narration in al-Bukhari also speaks of a person who tries. Al-Baghawi and as-Sa'di liken their backs to the horns of cattle, and a report from 'Abdullah in at-Tabari says it is as if skewers were in them.",
+            "bn": "ফালা ইয়াসতাতী'ঊন: কিন্তু তারা পারবে না। তাবারী এর অর্থ করেন আরেকটি শব্দে, যার মানে কোনো কাজের সাধ্য না থাকা। আয়াত বলছে না যে তারা অস্বীকার করবে। সাদী বলেন, তারা সিজদা করতে যাবে কিন্তু পারবে না। বুখারীর বর্ণনাতেও এমন মানুষের কথা আছে, যে চেষ্টা করে। বাগাভী ও সাদী তাদের পিঠের তুলনা দেন গরুর শিংয়ের সঙ্গে। তাবারীতে আবদুল্লাহর এক বর্ণনায় আছে, পিঠের ভেতর যেন লোহার শিক গাঁথা।"
+          },
+          {
+            "en": "Who are they? The verse says only they. Al-Baghawi says the disbelievers and the hypocrites. Ibrahim, in at-Tabari, speaks of the disbeliever, whose back hardens into a single bone. The reports from Ibn Mas'ud there name the hypocrites, and as-Sa'di says the wicked, the hypocrites. Abu Sa'id's narration in al-Bukhari describes them by something they did: they prostrated in this world to be seen and to be heard of. So the answers run from open denial to a prostration performed for an audience.",
+            "bn": "তারা কারা? আয়াতে শুধু 'তারা'। বাগাভী বলেন, কাফির ও মুনাফিকরা। তাবারীতে ইবরাহীম বলেন কাফিরের কথা, যার পিঠ শক্ত হয়ে একটিমাত্র হাড় হয়ে যাবে। সেখানে ইবন মাসউদের বর্ণনাগুলোতে আছে মুনাফিকদের কথা, আর সাদী বলেন পাপাচারী মুনাফিকরা। বুখারীতে আবু সাঈদের হাদিস তাদের চেনায় একটি কাজ দিয়ে: দুনিয়ায় তারা সিজদা করত মানুষকে দেখাতে ও শোনাতে। তাই উত্তরগুলো ছড়িয়ে আছে প্রকাশ্য অস্বীকার থেকে দর্শকের জন্য করা সিজদা পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a List to Fill In",
+          "bn": "কারও নাম বসানোর জায়গা নয়"
+        },
+        "p": [
+          {
+            "en": "This has to be said plainly. The verse describes people on the Day of Resurrection who are called to prostrate and cannot. It licenses nothing against any living person or community. It does not let anyone say which neighbour, which worshipper in the next row or which group will be standing there. Prostrating to be seen is a matter of intention, and Allah alone knows what is in a heart. A back that cannot bend in this life is no sign either. Illness, age and disability are not what this verse is speaking of.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি কিয়ামতের দিনের এমন কিছু মানুষের বর্ণনা দেয়, যাদের সিজদার জন্য ডাকা হবে কিন্তু তারা পারবে না। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুরই অনুমতি দেয় না। কোন প্রতিবেশী, পাশের কাতারের কোন মুসল্লি বা কোন দল সেদিন দাঁড়িয়ে থাকবে, তা বলার অধিকার কাউকে দেয় না। লোক দেখানোর ব্যাপারটা নিয়তের, আর মনের খবর জানেন শুধু আল্লাহ। এই জীবনে কারও পিঠ না বাঁকাও কোনো কিছুর আলামত নয়। অসুস্থতা, বার্ধক্য বা প্রতিবন্ধিতার কথা এ আয়াত বলছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While the Back Still Bends",
+          "bn": "পিঠ যতদিন নোয়"
+        },
+        "p": [
+          {
+            "en": "A reader can leave the scholars' difference with the scholars and still be stopped by the last words. On an ordinary day no one thinks of prostration as an ability. We think of it as a duty, or a habit, or something to fit in before the next task. The verse shows a Day when it is a thing people reach for and do not have. Seen from there, this evening's prayer looks different. The knees fold, the forehead finds the floor, and that is a gift.",
+            "bn": "আলেমদের মতভেদ আলেমদের হাতে রেখেও পাঠক আয়াতের শেষ কথাটায় এসে থমকে যেতে পারেন। সাধারণ দিনে সিজদাকে কেউ সামর্থ্য বলে ভাবে না। আমরা ভাবি দায়িত্ব, অভ্যাস, কিংবা পরের কাজের আগে সেরে ফেলার মতো কিছু। আয়াত এমন এক দিন দেখায়, যখন মানুষ সিজদার দিকে হাত বাড়াবে কিন্তু নাগাল পাবে না। সেখান থেকে তাকালে আজ সন্ধ্যার নামাজটা অন্যরকম লাগে। হাঁটু ভাঁজ হয়, কপাল মেঝে ছোঁয়, আর এটাই নেয়ামত।"
+          },
+          {
+            "en": "The narration adds the question of who it is for. Few people are free of the wish to be thought well of, and the cure is not to stop praying where people can see. It is to have some prostration that no one will ever hear about: two rak'at in a dark room, or a longer stay on the ground when the house is asleep. Whoever keeps a little of it has somewhere to return to when the public prayer begins to feel like a performance, and can ask Allah to make the one as sincere as the other.",
+            "bn": "হাদিসটি আরেকটা প্রশ্ন যোগ করে: সিজদাটা কার জন্য? মানুষ আমাকে ভালো ভাবুক, এই ইচ্ছা থেকে মুক্ত মানুষ কমই আছে। এর চিকিৎসা লোকের সামনে নামাজ ছেড়ে দেওয়া নয়। চিকিৎসা হলো এমন কিছু সিজদা রাখা, যার কথা কেউ কোনোদিন জানবে না: অন্ধকার ঘরে দুই রাকাত, কিংবা বাড়ির সবাই ঘুমালে মাটিতে একটু বেশি সময় থাকা। যে এর সামান্যও ধরে রাখে, লোকের সামনের নামাজ যখন অভিনয়ের মতো লাগে, তখন তার ফেরার একটা জায়গা থাকে। সে আল্লাহর কাছে চাইতে পারে, প্রকাশ্য নামাজটাও যেন গোপনটার মতো খাঁটি হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "68:43": {
     "sections": [
       {
