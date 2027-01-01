@@ -76541,6 +76541,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Look honestly at where your habits are leading, turn back while the road is open, and ask Allah to keep you from the Fire before you think of anyone else's end.",
     "lessonBn": "আপনার অভ্যাস আপনাকে কোন দিকে নিচ্ছে তা সৎভাবে দেখুন, পথ খোলা থাকতেই ফিরে আসুন, আর অন্যের পরিণতি নিয়ে ভাবার আগে নিজের জন্য আল্লাহর কাছে জাহান্নাম থেকে আশ্রয় চান।"
+  },
+  "37:146": {
+    "reflectionEn": "The ground he lay on had nothing to cover him. Then Allah made something grow. It was no palace and no crowd of helpers, only a plant with leaves, and it was put exactly where a weak man lay. It gave what a worn body needs first: cool cover from the sun. The verb belongs to Allah: We caused it to grow. I tend to look for help that is large and loud, and so I miss the help that comes as leaves. A bed, a warm meal, a friend's quiet visit, a little shade on a hard day: Someone made these reach me. What has Allah already grown over me that I have been calling ordinary?",
+    "reflectionBn": "যে মাটিতে তিনি পড়ে ছিলেন, সেখানে আড়াল বলতে কিছু ছিল না। তারপর আল্লাহ সেখানে কিছু একটা গজিয়ে দিলেন। প্রাসাদ নয়, সাহায্যকারীর ভিড়ও নয়, শুধু পাতাওয়ালা একটা গাছ। আর তা গজাল ঠিক সেখানেই, যেখানে দুর্বল মানুষটি শুয়ে ছিলেন। ক্লান্ত শরীরের সবার আগে যা দরকার, রোদ থেকে বাঁচার ঠান্ডা ছায়া, গাছটা তাঁকে তা-ই দিল। ক্রিয়াটা আল্লাহর: আমি গজিয়ে দিলাম। আমি খুঁজি বড় আর জাঁকালো সাহায্য, তাই পাতার মতো নীরবে আসা সাহায্য চোখ এড়িয়ে যায়। একটা বিছানা, গরম ভাত, বন্ধুর চুপচাপ এসে বসা, কঠিন দিনে একটু ছায়া: এসব তো কেউ একজন আমার কাছে পৌঁছে দিয়েছেন। আল্লাহ আমার উপর কোন ছায়া আগেই গজিয়ে রেখেছেন, যাকে আমি মামুলি বলে পাশ কাটিয়ে যাচ্ছি?",
+    "pointsEn": [
+      "What small, ordinary thing sheltered me this week, and did I thank Allah for that one thing?",
+      "When I ask Allah for help, do I picture only one great rescue and overlook the small relief that has already come?",
+      "Who near me is recovering from illness or hardship, and what shade, meal or quiet company can I bring before they ask?",
+      "What am I holding back from giving because I think it is too slight to help anyone?",
+      "When I pass a creeper on a fence or a bed of vegetables, do I see only a plant, or something Allah causes to grow?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কোন ছোট, সাধারণ জিনিসটা আমাকে আগলে রেখেছে? ওই একটা জিনিসের জন্য আলাদা করে কি আল্লাহর শোকর করেছি?",
+      "আল্লাহর কাছে সাহায্য চাওয়ার সময় আমি কি শুধু বিরাট কোনো উদ্ধারের কথাই ভাবি, আর যে ছোট স্বস্তি এসে গেছে তা খেয়ালই করি না?",
+      "আমার কাছের কে এখন অসুখ বা কষ্ট কাটিয়ে উঠছে? চাওয়ার আগেই তার কাছে আমি কোন ছায়া, কোন খাবার বা নীরব সঙ্গ নিয়ে যেতে পারি?",
+      "কোন জিনিসটা আমি দিচ্ছি না শুধু এই ভেবে যে এত সামান্য জিনিসে কারও কী উপকার হবে?",
+      "বেড়ায় ওঠা লতা বা সবজির খেতের পাশ দিয়ে গেলে আমি কি শুধু গাছই দেখি, নাকি দেখি আল্লাহ যা গজিয়ে তোলেন?"
+    ],
+    "lessonEn": "Do not wait only for great rescues. Allah's kindness often comes as something small and near, like leaves over a weak man, so notice it, thank Him, and pass some on.",
+    "lessonBn": "শুধু বড় উদ্ধারের অপেক্ষায় থাকবেন না। আল্লাহর দয়া অনেক সময় আসে ছোট আর কাছের কিছু হয়ে, দুর্বল মানুষের উপর পাতার ছায়ার মতো। তা চিনে নিন, তাঁর শোকর করুন, আর তার কিছুটা অন্যকেও দিন।"
   }
 };
 

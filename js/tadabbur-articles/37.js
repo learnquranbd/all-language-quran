@@ -11371,6 +11371,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:146": {
+    "sections": [
+      {
+        "h": {
+          "en": "Something Begins to Grow",
+          "bn": "খালি মাটিতে গজিয়ে ওঠা"
+        },
+        "p": [
+          {
+            "en": "Wa-anbatna 'alayhi shajaratan min yaqtin: and We caused a plant of yaqtin to grow over him. The verse before, 37:145, left Yunus (AS) ill on open ground with nothing to cover him. These five Arabic words put something there. The verb speaks of making a thing grow, and its subject is the same We that cast him onto that ground. The verse does not say that he found a plant or reached one. It says that Allah grew it, and that it was over him.",
+            "bn": "ওয়া আম্বাতনা আলাইহি শাজারাতাম মিন ইয়াকতীন: আর আমি তার উপর ইয়াকতীনের একটি গাছ গজিয়ে দিলাম। আগের আয়াত, ৩৭:১৪৫, ইউনুস (আঃ)-কে রেখে গিয়েছিল খোলা প্রান্তরে, অসুস্থ, মাথার উপর কোনো আড়াল ছাড়া। আরবির এই পাঁচটি শব্দ সেই খালি জায়গায় কিছু একটা এনে দেয়। ক্রিয়াটির অর্থ গজিয়ে তোলা। যে 'আমি' তাঁকে সেই মাটিতে নিক্ষেপ করেছিলেন, গজিয়ে দিলেনও তিনিই। তিনি গাছটা খুঁজে পেয়েছিলেন, কিংবা কোনোমতে গাছের কাছে পৌঁছেছিলেন, আয়াত এমন বলেনি। বলেছে, আল্লাহ তা গজিয়েছেন, আর তা ছিল তাঁর উপরে।"
+          },
+          {
+            "en": "Al-Qurtubi relays, under qila, it is said, that there had been no yaqtin in that place, and Allah made it grow there and then, fi l-hal. Ibn Kathir passes on a remark of a different kind: among the benefits some people mention for the gourd is that it grows quickly. One statement is about what Allah did for Yunus (AS), the other about the plant as anyone may know it. The verse itself gives no length of time.",
+            "bn": "কুরতুবী 'কীলা', অর্থাৎ বলা হয়, বলে একটি কথা আনেন: সেখানে আগে কোনো ইয়াকতীন ছিল না, আল্লাহ তখনই, 'ফিল হাল', তা গজিয়ে দিলেন। ইবন কাসীরের আনা কথাটি অন্য ধরনের। লাউয়ের যেসব গুণের কথা কেউ কেউ বলেন, তার একটি হলো এটি তাড়াতাড়ি বাড়ে। প্রথম কথাটি ইউনুস (আঃ)-এর জন্য আল্লাহ কী করেছিলেন তা নিয়ে। দ্বিতীয়টি সেই গাছ নিয়ে, যাকে যে কেউ চিনতে পারে। কতটা সময় লেগেছিল, আয়াত তা জানায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Over Him, Beside Him, For Him",
+          "bn": "তাঁর উপরে, তাঁর পাশে, তাঁর জন্য"
+        },
+        "p": [
+          {
+            "en": "The small word 'alayhi draws a comment of its own. Al-Qurtubi explains it first as 'indahu, beside him, and compares the words of Musa (AS) in 26:14, wa-lahum 'alayya dhanbun, where he takes 'alayya in the sense of 'indi, with me. Then, under qila, he adds a second sense: 'alayhi means lahu, for him. Al-Baghawi has the same pair in the opposite order, for him first and beside him under qila. At-Tabari keeps the preposition and supplies the name: We grew over Yunus.",
+            "bn": "ছোট্ট 'আলাইহি' শব্দটি নিয়েও তাফসীরকারেরা আলাদা করে কথা বলেন। কুরতুবী প্রথমে এর অর্থ করেন 'ইনদাহু', তাঁর পাশে। তুলনা হিসেবে আনেন ২৬:১৪ আয়াতে মূসা (আঃ)-এর কথা, 'ওয়া লাহুম আলাইয়া যাম্বুন'। সেখানে 'আলাইয়া'-কে তিনি ধরেন 'ইনদী', আমার কাছে, অর্থে। এরপর 'কীলা' বলে দ্বিতীয় অর্থটি যোগ করেন: 'আলাইহি' মানে 'লাহু', তাঁর জন্য। বাগাভীতেও এই দুটি অর্থই আছে, তবে উল্টো ক্রমে: আগে তাঁর জন্য, পরে 'কীলা' বলে তাঁর পাশে। তাবারী শব্দটি যেমন আছে তেমনই রেখে শুধু নামটা বসিয়ে দেন: আমি ইউনুসের উপর গজিয়ে দিলাম।"
+          },
+          {
+            "en": "The choices lean different ways without colliding. Beside him speaks of where the plant stood, for him of whom it was meant to serve, and over him of what its leaves did. The last fits the shade that al-Muyassar, as-Sa'di and Ma'arif al-Qur'an all mention. Al-Qurtubi also quotes al-Qushayri, who finds in the verse a sign that the plant was spread out, mafrush, so that Yunus (AS) would have shade.",
+            "bn": "অর্থগুলোর ঝোঁক আলাদা, কিন্তু সংঘাত নেই। 'তাঁর পাশে' বললে বোঝা যায় গাছটা কোথায় ছিল। 'তাঁর জন্য' বললে বোঝা যায় কার কাজে লাগার জন্য ছিল। আর 'তাঁর উপরে' বললে চোখে ভাসে পাতাগুলো কী করছিল। মুয়াসসার, সা'দী আর মাআরিফুল কুরআন তিন জায়গাতেই যে ছায়ার কথা আছে, শেষ অর্থটি তার সঙ্গে মেলে। কুরতুবী কুশাইরীর কথাও আনেন। কুশাইরী এ আয়াতে ইঙ্গিত পান যে গাছটা ছিল 'মাফরূশ', ছড়ানো, যাতে ইউনুস (আঃ) ছায়া পান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Plants With No Stem",
+          "bn": "কাণ্ড নেই যেসব গাছের"
+        },
+        "p": [
+          {
+            "en": "What is yaqtin? At-Tabari answers in his own voice first: it is one of the plants that do not stand on a stem, and every such plant, like the gourd, the watermelon and the colocynth, is yaqtin among the Arabs. He then reports Sa'id ibn Jubayr, through al-Qasim ibn Abi Ayyub: everything that grows on the face of the earth and has no stem. From Mujahid, through Ibn Abi Najih, he has a plant without a trunk, whether the gourd or something else like it.",
+            "bn": "ইয়াকতীন কী? তাবারী আগে নিজের ভাষায় জবাব দেন। যেসব গাছ কাণ্ডের উপর দাঁড়ায় না, এটি তাদেরই একটি। লাউ, তরমুজ, তেতো হানযাল, এমন সব গাছকেই আরবরা ইয়াকতীন বলে। এরপর কাসিম ইবন আবি আইয়ুবের সূত্রে তিনি সাঈদ ইবন জুবাইরের কথা আনেন: মাটির উপর যা কিছু জন্মায় আর যার কাণ্ড নেই, তা-ই ইয়াকতীন। ইবন আবি নাজীহের সূত্রে মুজাহিদ থেকে তাঁর আনা কথাটি হলো: এমন গাছ যার গুঁড়ি নেই, লাউ হোক বা লাউয়ের মতো অন্য কিছু।"
+          },
+          {
+            "en": "Al-Qurtubi gives a similar account from Ibn Abbas (RA), al-Hasan and Muqatil: every plant that stretches out over the ground, does not stay upright and has no stem, such as the cucumber, the watermelon, the gourd and the colocynth, is yaqtin. Al-Baghawi reports it from al-Hasan and Muqatil and adds a further mark, that it does not last through the winter.",
+            "bn": "কাছাকাছি কথা কুরতুবী আনেন ইবন আব্বাস (রাঃ), হাসান ও মুকাতিল থেকে। যে গাছ মাটির উপর লতিয়ে ছড়ায়, খাড়া থাকে না, যার কাণ্ড নেই, যেমন শসা, তরমুজ, লাউ আর হানযাল, তা-ই ইয়াকতীন। বাগাভী কথাটি আনেন হাসান ও মুকাতিল থেকে, সঙ্গে আরেকটি চিহ্ন যোগ করেন: শীত পার করে তা টিকে থাকে না।"
+          },
+          {
+            "en": "At-Tabari also keeps a brief exchange, again from Sa'id ibn Jubayr. In the presence of Ibn Abbas (RA), people explained the plant of this verse as the gourd. He replied, \"And what gives it a better claim than the watermelon?\" (our translation). In that report he declines to narrow the word to one vegetable. Yet by another chain at-Tabari has from the same Ibn Abbas a single word of explanation: the gourd.",
+            "bn": "সাঈদ ইবন জুবাইর থেকেই তাবারী ছোট্ট একটি কথোপকথন ধরে রেখেছেন। ইবন আব্বাস (রাঃ)-এর সামনে লোকেরা এ আয়াতের গাছকে লাউ বলে ব্যাখ্যা করল। তিনি জবাব দিলেন, \"তরমুজের চেয়ে লাউয়ের দাবি বেশি হলো কিসে?\" (আমাদের অনুবাদ)। এ বর্ণনায় তিনি শব্দটিকে একটিমাত্র সবজিতে আটকে দিতে রাজি নন। অথচ অন্য এক সনদে সেই ইবন আব্বাস থেকেই তাবারী এক শব্দের ব্যাখ্যা আনেন: লাউ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Gourd, Say Many",
+          "bn": "অনেকের মতে লাউ"
+        },
+        "p": [
+          {
+            "en": "A second group says plainly that it was the gourd, al-qar'. At-Tabari reports this from Abdullah (RA) through Amr ibn Maymun, and from Qatada, ad-Dahhak, as-Suddi and Mughira; as-Suddi adds that the Arabs call it ad-dubba'. Ibn Kathir's list is longer. It opens with Ibn Mas'ud and Ibn Abbas (RA), runs through Mujahid, Ikrima, Sa'id ibn Jubayr and Wahb ibn Munabbih, and ends by saying that all of them, and others besides, said yaqtin is the gourd.",
+            "bn": "দ্বিতীয় দল সোজাসুজি বলে, গাছটি ছিল লাউ, 'আল-কার'। তাবারী এ কথা আনেন আমর ইবন মাইমূনের সূত্রে আবদুল্লাহ (রাঃ) থেকে, আর কাতাদা, দাহহাক, সুদ্দী ও মুগীরা থেকে। সুদ্দী যোগ করেন, আরবরা একে 'দুব্বা' বলে। ইবন কাসীরের তালিকা আরও লম্বা। শুরুতে আছেন ইবন মাসঊদ ও ইবন আব্বাস (রাঃ), এরপর মুজাহিদ, ইকরিমা, সাঈদ ইবন জুবাইর, ওয়াহব ইবন মুনাব্বিহ। শেষে তিনি জানান, এঁরা সবাই এবং আরও অনেকে বলেছেন ইয়াকতীন হলো লাউ।"
+          },
+          {
+            "en": "Al-Baghawi calls the gourd the view of all the commentators. The other works show more variety than that. Al-Qurtubi puts the gourd first, then notes that something else has been said, which Ibn al-A'rabi mentioned; on 37:145 he also relays a fig tree and a banana plant, adding that most hold it was the yaqtin. At-Tabari has a third heading as well: others held that the yaqtin was a tree that shaded Yunus (AS). Under it stands a report from Sa'id ibn Jubayr, through Hilal ibn Khabbab: it was a tree that Allah named yaqtin, it shaded him, and it was not the gourd.",
+            "bn": "বাগাভী বলেন, লাউয়ের কথাটি সব মুফাসসিরের মত। অন্য কিতাবগুলোয় কিন্তু এর চেয়ে বেশি বৈচিত্র্য দেখা যায়। কুরতুবী লাউকে প্রথমে রাখেন, তারপর জানান যে অন্য কিছুর কথাও বলা হয়েছে, ইবনুল আ'রাবী তা উল্লেখ করেছেন। ৩৭:১৪৫ আয়াতের আলোচনায় তিনি ডুমুরগাছ ও কলাগাছের কথাও আনেন, আর জানান যে অধিকাংশের মতে তা ইয়াকতীনই। তাবারীর আলোচনায় তৃতীয় একটি মতও আছে: অন্যরা বলেন, ইয়াকতীন এমন এক গাছ যা ইউনুস (আঃ)-কে ছায়া দিয়েছিল। এর নিচে হিলাল ইবন খাব্বাবের সূত্রে সাঈদ ইবন জুবাইরের কথা: আল্লাহ নিজেই গাছটির নাম দিয়েছেন ইয়াকতীন, তা তাঁকে ছায়া দিয়েছে, আর তা লাউ নয়।"
+          },
+          {
+            "en": "So Sa'id ibn Jubayr is reported on several sides at once: every stemless plant, every plant that grows and then dies within its year, the gourd, and a tree that was not the gourd. The commentators do not settle which was his final word. The first two groups need not exclude each other, since the gourd is itself one of the stemless plants at-Tabari lists; one names the kind, the other a member of it. Of Sa'id's reports, only the last rules the gourd out.",
+            "bn": "ফলে সাঈদ ইবন জুবাইরের নাম একসঙ্গে কয়েক দিকেই পাওয়া যায়: কাণ্ডহীন সব গাছ, যে গাছ জন্মে সে বছরেই মরে যায়, লাউ, আবার এমন গাছ যা লাউ নয়। এর কোনটি তাঁর শেষ কথা, তাফসীরকারেরা তা ঠিক করে দেননি। প্রথম দুই দলের কথা একে অন্যকে বাতিল করে না। তাবারী কাণ্ডহীন গাছের যে তালিকা দেন, লাউ তো তার ভেতরেই আছে। একদল বলছে জাতের নাম, অন্যদল সেই জাতের একটি গাছের নাম। সাঈদের বর্ণনাগুলোর মধ্যে শুধু শেষটিই লাউকে বাদ দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Call a Vine Shajara?",
+          "bn": "লতাকে 'শাজারা' বলা কেন?"
+        },
+        "p": [
+          {
+            "en": "The verse says shajara, the ordinary word for a tree, of something most explain as a trailing plant. Al-Qurtubi quotes the grammarian al-Mubarrad, who sorts the words: a stemless plant whose leaves spread on the ground is yaqtina; with a stem to carry it, it is simply shajara; and what spreads by its roots is najma, plural najm. The passage cites 55:6, where najm and shajar prostrate together. At-Tabari's usage is wider. He writes without hesitation of shajar that do not stand on a stem.",
+            "bn": "অধিকাংশের ব্যাখ্যায় এটি লতানো গাছ, অথচ আয়াতে শব্দটি 'শাজারা', যা সাধারণত বৃক্ষ বোঝায়। কুরতুবী ব্যাকরণবিদ মুবাররাদের কথা আনেন, যিনি শব্দগুলো আলাদা করে দেন। কাণ্ড নেই, পাতা মাটিতে বিছিয়ে থাকে, এমন গাছ 'ইয়াকতীনা'। যাকে বয়ে রাখার মতো কাণ্ড আছে, তা শুধুই 'শাজারা'। আর যা শিকড় দিয়ে ছড়ায়, তা 'নাজমা', বহুবচনে 'নাজম'। এখানে ৫৫:৬ আয়াতের উল্লেখ আছে, যেখানে নাজম ও শাজার একসঙ্গে সিজদা করে। তাবারীর ব্যবহার আরও প্রশস্ত। কাণ্ডের উপর দাঁড়ায় না এমন গাছকেও তিনি নির্দ্বিধায় 'শাজার' লেখেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an takes up the question and offers two possibilities. Either Allah made this very gourd grow with a trunk, as a miracle, or there was another tree and the creeper was made to climb it, so that the shade would be thick; a trailing plant alone, it says, would hardly have given enough. These are offered as possibilities, not as reports of what happened. The verse does not describe how the plant stood.",
+            "bn": "মাআরিফুল কুরআন প্রশ্নটি তুলে দুটি সম্ভাবনার কথা বলে। হয় আল্লাহ এই লাউগাছকেই মুজিযা হিসেবে কাণ্ডসহ গজিয়েছিলেন। নয়তো সেখানে অন্য কোনো গাছ ছিল, আর লতাটিকে তার গা বেয়ে তুলে দেওয়া হয়েছিল, যাতে ছায়া ঘন হয়। কারণ শুধু লতানো গাছে যথেষ্ট ছায়া হওয়া কঠিন। কথাগুলো সম্ভাবনা হিসেবেই বলা, কী ঘটেছিল তার বর্ণনা হিসেবে নয়। গাছটা কীভাবে দাঁড়িয়ে ছিল, আয়াত তার বিবরণ দেয় না।"
+          },
+          {
+            "en": "The origin of the name is discussed too. Az-Zajjaj, in al-Qurtubi, derives yaqtin from qatana bi-l-makan, to settle and stay in a place; another view, under qila, makes it a foreign name. Al-Qurtubi also tests Sa'id ibn Jubayr's definition by lifespan. If yaqtin is whatever grows and dies within its year, the banana would come under it, and al-Qurtubi remarks that the banana is a plant with a stem.",
+            "bn": "নামটির উৎস নিয়েও কথা আছে। কুরতুবীর উদ্ধৃতিতে যাজ্জাজ বলেন, ইয়াকতীন এসেছে 'কাতানা বিল মাকান' থেকে, মানে কোনো জায়গায় থিতু হয়ে থাকা। 'কীলা' বলে আনা আরেক মতে এটি অনারব নাম। সাঈদ ইবন জুবাইর আয়ু দিয়ে যে সংজ্ঞা দিয়েছেন, কুরতুবী সেটিও যাচাই করেন। জন্মে সে বছরেই মরে যায় এমন সবকিছু যদি ইয়াকতীন হয়, তবে কলাগাছও এর মধ্যে পড়ে। অথচ কুরতুবী মনে করিয়ে দেন, কলাগাছের কাণ্ড আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cool Shade, No Flies, Food",
+          "bn": "ঠান্ডা ছায়া, মাছি নেই, খাবারও"
+        },
+        "p": [
+          {
+            "en": "Why this plant? The verse gives no reason, and the commentators look at what the plant does. As-Sa'di says it covered him with its deep shade, for its shade is cool and flies do not settle on it, and he closes: this is from Allah's gentleness with him and His kindness, lutf and birr. Al-Qurtubi, under qila, gives the flies as the reason yaqtin is the plant named here.",
+            "bn": "এত গাছ থাকতে এটিই কেন? আয়াত কারণ বলেনি, তাই তাফসীরকারেরা দেখেন গাছটি কী কাজে লাগে। সা'দী বলেন, গাছটি তাঁকে ঘন ছায়ায় ঢেকে রেখেছিল, কারণ এর ছায়া ঠান্ডা আর এতে মাছি বসে না। শেষে তিনি লেখেন, এ ছিল তাঁর প্রতি আল্লাহর কোমলতা ও সদয় আচরণ, 'লুতফ' ও 'বিরর'। কুরতুবী 'কীলা' বলে জানান, এতে মাছি নামে না বলেই এখানে বিশেষভাবে ইয়াকতীনের নাম এসেছে।"
+          },
+          {
+            "en": "Food is the other thread. At-Tabari reports Qatada: we used to be told that it was ad-dubba', this gourd you have seen, which Allah grew over him so that he could eat from it. Al-Muyassar joins both uses, a gourd plant that shades him and that he benefits from. Ibn Kathir relays from some people a list of its merits: large, soft leaves, no flies near it, and a nourishing fruit eaten raw or cooked, with its pulp and its peel. These are remarks on a plant; the verse prescribes no remedy.",
+            "bn": "আরেকটি দিক খাবার। তাবারী কাতাদার কথা আনেন: আমাদের বলা হতো, এটি সেই দুব্বা, তোমরা যে লাউ দেখেছ সেটিই, আল্লাহ তা তাঁর উপর গজিয়েছিলেন যাতে তিনি তা থেকে খেতে পারেন। মুয়াসসার দুটি উপকারই একসঙ্গে বলে: লাউগাছ, যা তাঁকে ছায়া দেয় আর যা থেকে তিনি উপকার পান। ইবন কাসীর কারও কারও কাছ থেকে এর গুণের একটি তালিকা আনেন: বড় ও নরম পাতা, কাছে মাছি আসে না, ফল পুষ্টিকর, কাঁচা বা রান্না করে শাঁস ও খোসাসহ খাওয়া যায়। এগুলো একটি গাছ নিয়ে মন্তব্য মাত্র, আয়াত কোনো চিকিৎসা বাতলে দেয় না।"
+          },
+          {
+            "en": "At-Tabari also quotes a line that he says Ibn Abi as-Salt composed before Islam: \"So He grew a yaqtin over him, by a mercy from Allah; were it not for Allah, he would have been found exposed to the sun\" (our translation). It is poetry, brought to show how the word was used, and not a source for the event. Yet it sets side by side the shade over his body and the mercy that put it there.",
+            "bn": "তাবারী একটি কবিতার চরণও আনেন। তাঁর ভাষ্যে, ইবন আবিস সালত এটি ইসলামের আগে রচনা করেছিলেন: \"আল্লাহর রহমতে তিনি তার উপর ইয়াকতীন গজিয়ে দিলেন; আল্লাহ সহায় না হলে তাকে খোলা রোদে পড়ে থাকতে দেখা যেত\" (আমাদের অনুবাদ)। এটি কবিতা, শব্দটির ব্যবহার দেখাতে আনা, ঘটনার দলিল নয়। তবু চরণটিতে দুটি জিনিস পাশাপাশি আছে: শরীরের উপর ছায়া, আর যে রহমত সেই ছায়া এনে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Milk, Morning and Evening",
+          "bn": "সকাল-সন্ধ্যার দুধ"
+        },
+        "p": [
+          {
+            "en": "How did he regain his strength? At-Tabari reports through Ibn Qusayt that Abu Hurayra (RA), having explained the yaqtina as the gourd plant, said that Allah also readied a wild mountain goat, which gave Yunus (AS) her milk every evening and morning. Al-Baghawi has something close from Muqatil ibn Hayyan: shade under the plant, and milk until his flesh grew firm and his strength returned. Ibn Zayd, in at-Tabari, has the milk come from the leaves themselves. In at-Tabari's text the first is Abu Hurayra's own statement, not raised to the Prophet ﷺ.",
+            "bn": "তিনি শক্তি ফিরে পেলেন কীভাবে? ইবন কুসাইতের সূত্রে তাবারী আবু হুরায়রা (রাঃ)-এর কথা আনেন। ইয়াকতীনা যে লাউগাছ তা বুঝিয়ে দিয়ে তিনি বলেন, আল্লাহ একটি বুনো পাহাড়ি ছাগলও প্রস্তুত করে দিয়েছিলেন, যা প্রতি সন্ধ্যায় ও সকালে ইউনুস (আঃ)-কে দুধ দিত। বাগাভী মুকাতিল ইবন হাইয়ান থেকে এর কাছাকাছি কথা আনেন: গাছের নিচে ছায়া, আর দুধ, যতদিন না তাঁর মাংস শক্ত হলো ও বল ফিরে এল। তাবারীতে ইবন যায়দের বর্ণনায় দুধ আসে পাতা থেকেই। তাবারীর পাঠে প্রথম কথাটি আবু হুরায়রার নিজের, নবী ﷺ পর্যন্ত পৌঁছানো নয়।"
+          },
+          {
+            "en": "Several reports then go further: the plant dries up, and words are addressed to Yunus (AS) about it and about his people. At-Tabari has this at the end of a report from Sa'id ibn Jubayr, introduced by \"as was mentioned\"; al-Baghawi has it from Muqatil ibn Hayyan and al-Qurtubi from ath-Tha'labi. None of them gives it a grading here, and it ascribes speech to Allah, so its words are not repeated and nothing is built on it. What the Qur'an itself says of that people is in 37:147 and 10:98.",
+            "bn": "কয়েকটি বর্ণনা এরপর আরও এগোয়: গাছটি শুকিয়ে যায়, আর সেই গাছ ও তাঁর কওমকে নিয়ে ইউনুস (আঃ)-কে কিছু কথা বলা হয়। তাবারীতে এটি আছে সাঈদ ইবন জুবাইরের এক বর্ণনার শেষে, \"যেমন উল্লেখ করা হয়েছে\" বলে। বাগাভী আনেন মুকাতিল ইবন হাইয়ান থেকে, কুরতুবী সা'লাবী থেকে। এখানে তাঁদের কেউই এর মান জানাননি, অথচ এতে আল্লাহর নামে কথা বলা হয়েছে। তাই কথাগুলো এখানে তুলে দেওয়া হলো না, এর উপর কিছু দাঁড় করানোও হলো না। ওই কওম সম্পর্কে কুরআনের নিজের কথা আছে ৩৭:১৪৭ ও ১০:৯৮ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gourd at a Tailor's Table",
+          "bn": "দর্জির দাওয়াতে লাউ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and al-Qurtubi both add that the Prophet ﷺ liked gourd. Al-Bukhari (5436) has it from Anas ibn Malik (RA): \"A tailor invited the Prophet (ﷺ) to a meal which he had prepared, and I went along with the Prophet (ﷺ). The tailor presented barley bread and soup containing gourd and cured meat. I saw the Prophet (ﷺ) picking the pieces of gourd from around the dish, and since then I have kept on liking gourd.\"",
+            "bn": "নবী ﷺ লাউ পছন্দ করতেন, এ কথা ইবন কাসীর ও কুরতুবী দুজনেই যোগ করেন। বুখারীতে (৫৪৩৬) আনাস ইবন মালিক (রাঃ) থেকে বর্ণনাটি এ রকম: \"এক দর্জি নবী ﷺ-কে নিজের তৈরি খাবারের দাওয়াত দিলেন। আমিও নবী ﷺ-এর সঙ্গে গেলাম। তিনি সামনে দিলেন যবের রুটি আর ঝোল, যাতে ছিল লাউ ও শুকানো গোশত। আমি দেখলাম, নবী ﷺ পাত্রের চারপাশ থেকে লাউয়ের টুকরা খুঁজে নিচ্ছেন। সেদিনের পর থেকে আমি লাউ পছন্দ করেই আসছি।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "That narration describes a meal. It does not mention Yunus (AS) or this verse; the commentators place it here because of the plant. Al-Qurtubi also carries two sayings raised to the Prophet ﷺ, one linking the gourd with Yunus (AS) and one about gourd and watermelon. He gives neither a grading here, so they are only mentioned. Ma'arif al-Qur'an says hadith narrations identify the plant as a gourd, but cites none. In the commentaries read here, no sound hadith is attached to the verse's own words.",
+            "bn": "এ বর্ণনা একটি দাওয়াতের। এতে ইউনুস (আঃ) বা এ আয়াতের কোনো উল্লেখ নেই, গাছটির সূত্রেই তাফসীরকারেরা একে এখানে আনেন। কুরতুবী নবী ﷺ পর্যন্ত পৌঁছানো আরও দুটি কথা আনেন। একটিতে লাউয়ের সঙ্গে ইউনুস (আঃ)-এর সম্পর্কের কথা, অন্যটি লাউ ও তরমুজ নিয়ে। এখানে তিনি কোনোটিরই মান বলেননি, তাই শুধু উল্লেখ করা হলো। মাআরিফুল কুরআন বলে, হাদীসের বর্ণনায় গাছটিকে লাউ বলা হয়েছে, তবে কোনো হাদীস উদ্ধৃত করে না। এখানে পড়া তাফসীরগুলোয় আয়াতের নিজস্ব কথার সঙ্গে কোনো সহীহ হাদীস যুক্ত পাওয়া যায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kindness the Size of Leaves",
+          "bn": "পাতার মাপে দয়া"
+        },
+        "p": [
+          {
+            "en": "Set aside what is disputed, and the verse still says a good deal. A man was ill on bare ground, and Allah made a plant grow over him. Shade came to him there, without his having to stand up and look for it. In the order of the verses this small mercy is told before the great number: the plant here, the hundred thousand or more in 37:147. Here the Qur'an gives a whole verse to the leaves above one man.",
+            "bn": "মতভেদের জায়গাগুলো সরিয়ে রাখলেও আয়াতটি অনেক কথা বলে। একজন মানুষ খালি মাটিতে অসুস্থ পড়ে আছেন, আর আল্লাহ তাঁর উপর একটি গাছ গজিয়ে দিলেন। উঠে দাঁড়িয়ে ছায়া খুঁজতে হয়নি, ছায়াই তাঁর কাছে এসেছে। আয়াতের ক্রমে বিরাট সংখ্যাটির আগে এই ছোট দয়ার কথা: গাছ এখানে, আর এক লাখ বা তার বেশি মানুষ ৩৭:১৪৭ আয়াতে। এখানে কুরআন গোটা একটি আয়াত রেখেছে একজন মানুষের মাথার উপরকার পাতার জন্য।"
+          },
+          {
+            "en": "As-Sa'di's two words, lutf and birr, give the reader somewhere to stand. Gentleness can arrive as something with leaves: shade on a hot day, a meal someone carried in, a quiet room after a long illness. It may look too ordinary to be counted as kindness. This verse counts it, and names Allah as the One who made it grow. And whoever has once been sheltered like that can look around for someone still lying in the sun, and bring them a little shade.",
+            "bn": "সা'দীর দুটি শব্দ, 'লুতফ' আর 'বিরর', পাঠককে দাঁড়ানোর একটা জায়গা দেয়। আল্লাহর কোমলতা পাতার রূপ ধরেও আসতে পারে: গরমের দিনে একটু ছায়া, কারও বয়ে আনা এক বেলার খাবার, লম্বা অসুখের পর নিরিবিলি একটা ঘর। এত সাধারণ যে একে আলাদা কোনো দয়া বলে মনেই হয় না। এ আয়াত কিন্তু তাকে হিসাবে ধরে, আর জানিয়ে দেয় তা গজিয়েছেন আল্লাহ। এমন ছায়া যে একবার পেয়েছে, সে চারপাশে তাকিয়ে খুঁজতে পারে কে এখনো রোদে পড়ে আছে, আর তার জন্য একটু ছায়া নিয়ে যেতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "37:147": {
     "sections": [
       {
