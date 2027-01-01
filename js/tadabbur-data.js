@@ -73023,6 +73023,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Being close to something holy is a trust, not a rank; let it humble you before its message, and let your late hours hold words you would be glad to find written.",
     "lessonBn": "পবিত্র কিছুর কাছে থাকা একটা আমানত, বড়াইয়ের পদ নয়। তা যেন আপনাকে তার বাণীর সামনে বিনয়ী করে, আর রাতের আলাপে থাকুক এমন কথা যা আমলনামায় দেখে আপনি খুশি হবেন।"
+  },
+  "53:11": {
+    "reflectionEn": "The heart did not lie about what it saw. In five Arabic words the verse looks inside the Prophet ﷺ at the moment of revelation and finds no gap between what he was shown and what his heart told him of it. It does not say what he saw, and those who loved him most answered that in more than one way. It says that the witness was true. My own heart is not so reliable. I see a duty clearly, and my heart calls it optional. I see a fault in myself, and it offers me a kinder story. The faith I hold came through a heart that did not do this. Can I ask mine to be a little more honest today?",
+    "reflectionBn": "অন্তর যা দেখেছে, তা নিয়ে মিথ্যা বলেনি। মাত্র পাঁচটি আরবি শব্দে আয়াতটি ওয়াহীর মুহূর্তে নবী ﷺ-এর ভেতরটা দেখায়। যা তাঁকে দেখানো হলো আর তাঁর অন্তর যা জানাল, দুয়ের মধ্যে কোনো ফাঁক নেই। কী দেখেছিলেন, আয়াত তা বলে না। যাঁরা তাঁকে সবচেয়ে বেশি ভালোবাসতেন, তাঁরাও এর একাধিক উত্তর দিয়েছেন। আয়াত শুধু জানায়, সাক্ষী সত্য বলেছে। আমার অন্তর অতটা ভরসার নয়। কর্তব্যটা পরিষ্কার দেখি, অন্তর বলে, না করলেও চলে। নিজের দোষ চোখে পড়ে, অন্তর তখন নরম একটা গল্প শুনিয়ে দেয়। অথচ যে ঈমান আমি পেয়েছি, তা এসেছে এমন এক অন্তর হয়ে, যা কখনো এমন করেনি। আজ কি আমি নিজের অন্তরকে আরেকটু সৎ হতে বলতে পারি?",
+    "pointsEn": [
+      "What have I seen clearly about myself lately that my heart keeps describing as something else?",
+      "When I retell an event, where does what I saw end, and where does what I added begin?",
+      "Which command of Allah do I know to be true, yet treat in my heart as if it were doubtful?",
+      "How does it change my reading of the Qur'an to remember that the one who received it had no doubt about it?",
+      "Can I leave a question about the unseen open, without filling the space with my own picture?"
+    ],
+    "pointsBn": [
+      "ইদানীং নিজের সম্পর্কে কোন কথাটা পরিষ্কার দেখেছি, অথচ আমার অন্তর সেটাকে বারবার অন্য নামে ডাকছে?",
+      "কোনো ঘটনা বলার সময় আমার নিজের চোখে দেখা কথা কোথায় শেষ হয়, আর জুড়ে দেওয়া কথা কোথা থেকে শুরু?",
+      "আল্লাহর কোন হুকুমকে আমি সত্য বলে জানি, অথচ মনে মনে এমনভাবে নিই যেন তাতে সন্দেহ আছে?",
+      "যিনি কুরআন গ্রহণ করেছিলেন, তাঁর মনে এ নিয়ে কোনো সন্দেহ ছিল না। এ কথা মনে রাখলে আমার তিলাওয়াত কতটা বদলায়?",
+      "গায়েবের কোনো প্রশ্ন কি আমি খোলা রেখে দিতে পারি, নিজের কল্পনার ছবি দিয়ে ফাঁকটা না ভরে?"
+    ],
+    "lessonEn": "Trust the revelation that came through a heart which never misreported what it was shown, and teach your own heart to tell you the truth about what you have plainly seen.",
+    "lessonBn": "যে অন্তর দেখা জিনিস নিয়ে কখনো ভুল খবর দেয়নি, তার মাধ্যমে আসা ওয়াহীর উপর ভরসা রাখুন। আর নিজের অন্তরকে শেখান, পরিষ্কার দেখা সত্যটা যেন আপনাকে সত্য করেই বলে।"
   }
 };
 

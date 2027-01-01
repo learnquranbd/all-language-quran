@@ -907,6 +907,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Heart as Witness",
+          "bn": "সাক্ষী যখন অন্তর"
+        },
+        "p": [
+          {
+            "en": "Ma kadhaba l-fu'adu ma ra'a: the heart did not lie about what it saw. In Arabic it is five words, and the small word ma stands in it twice, first to deny and then to point to the thing seen. After the approach of 53:8 and 53:9 and the revelation of 53:10, the surah turns from what happened to how it was received. The commentators read here agree on whose heart this is: the heart of Muhammad ﷺ.",
+            "bn": "মা কাযাবাল ফুআদু মা রাআ: অন্তর যা দেখেছে, তা নিয়ে মিথ্যা বলেনি। আরবিতে পাঁচটি শব্দ। তার মধ্যে ছোট্ট 'মা' এসেছে দুবার, প্রথমবার 'না' বোঝাতে, পরেরবার দেখা জিনিসটির দিকে ইশারা করতে। ৫৩:৮ ও ৫৩:৯ আয়াতে কাছে আসার কথা গেল, ৫৩:১০ আয়াতে ওয়াহীর কথা। এবার সূরা ঘটনা থেকে সরে এসে বলছে, তা কীভাবে গ্রহণ করা হলো। এ অন্তর কার, তা নিয়ে এখানে পড়া তাফসীরকারেরা একমত: মুহাম্মাদ ﷺ-এর অন্তর।"
+          },
+          {
+            "en": "What the verse does not say is what he saw. Ma'arif al-Qur'an points this out directly: the phrase ma ra'a, what he saw, leaves it unspecified. From that open word comes a question the Companions themselves answered in more than one way. But the sentence is first of all about truthfulness, and it is worth hearing that before asking anything else. None of the commentaries read here gives an occasion of revelation for it.",
+            "bn": "কী দেখেছিলেন, আয়াত সেটা বলে না। মাআরিফুল কুরআন কথাটা সরাসরি ধরিয়ে দেয়: 'মা রাআ', যা তিনি দেখেছেন, এটুকুতে নির্দিষ্ট করে কিছু জানানো হয়নি। এই খোলা শব্দ থেকেই একটা প্রশ্ন ওঠে, আর সাহাবিরা নিজেরাই তার একাধিক উত্তর দিয়েছেন। তবে বাক্যটির প্রথম কথা সত্যবাদিতা নিয়ে। অন্য প্রশ্নে যাওয়ার আগে সেটুকু শুনে নেওয়া ভালো। এ আয়াত নাযিলের কোনো বিশেষ উপলক্ষ এখানে পড়া তাফসীরগুলোতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Lie Told to Someone",
+          "bn": "কাকে মিথ্যা বলা"
+        },
+        "p": [
+          {
+            "en": "English speaks of lying about a thing. Here the commentators hear a lie told to a person. Al-Baghawi explains the usage: kadhabahu is said when someone tells another what is false. At-Tabari builds his paraphrase on it: the heart of Muhammad did not lie to Muhammad about what he saw, but confirmed to him that it was true. So the sentence has two parties in it, a man and his own heart, and the heart brings him an honest report.",
+            "bn": "মিথ্যা বলা মানে আমরা সাধারণত ভাবি, কোনো বিষয় নিয়ে মিথ্যা বলা। তাফসীরকারেরা এখানে শুনছেন, কাউকে মিথ্যা বলা। বাগাভী শব্দটির ব্যবহার বুঝিয়ে দেন: কেউ কাউকে মিথ্যা কথা শোনালে বলা হয় 'কাযাবাহু'। তাবারীর ব্যাখ্যাও এর উপর দাঁড়ানো: মুহাম্মাদ যা দেখেছেন, তাঁর অন্তর তা নিয়ে মুহাম্মাদকে মিথ্যা বলেনি, বরং সত্য বলেই জানিয়েছে। বাক্যটিতে তাহলে দুই পক্ষ আছে, একজন মানুষ আর তাঁর নিজের অন্তর। সেই অন্তর তাঁকে সৎ খবর এনে দিচ্ছে।"
+          },
+          {
+            "en": "The last two words then need a small explanation. Al-Qurtubi says a preposition has been dropped, so that the sense is: his heart did not lie in what he saw. Al-Baghawi supplies the same in. For a parallel al-Qurtubi quotes half a line by Hassan (RA), law kunti sadiqata lladhi haddathtini, \"if you were truthful in what you told me\" (our translation), where the in is likewise understood and not spoken.",
+            "bn": "শেষ দুটি শব্দ নিয়ে তখন একটু ব্যাখ্যা লাগে। কুরতুবী বলেন, এখানে একটি অব্যয় উহ্য আছে। অর্থ দাঁড়ায়: তিনি যা দেখেছেন, সে ব্যাপারে তাঁর অন্তর মিথ্যা বলেনি। বাগাভীও একই অব্যয় ধরে নেন। নমুনা হিসেবে কুরতুবী হাসসান (রাঃ)-এর কবিতার আধখানা পঙক্তি আনেন, লাও কুনতি সাদিকাতাল্লাযী হাদ্দাসতিনী, \"তুমি আমাকে যা বলেছ, তাতে যদি সত্যবাদী হতে\" (আমাদের অনুবাদ)। সেখানেও অব্যয়টি মুখে আসেনি, বুঝে নিতে হয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an says it without the grammar. Whatever the eyes saw, the heart did not err in grasping it, and this erring is what the verse describes as lying. A slip of understanding sounds like a small thing, and the verse speaks of it with the word for falsehood. Then it clears the Prophet's heart ﷺ of it completely.",
+            "bn": "মাআরিফুল কুরআন ব্যাকরণে না গিয়ে সোজা কথাটা বলে। চোখ যা দেখেছে, অন্তর তা বুঝতে ভুল করেনি, আর এই ভুল করাকেই আয়াত বলছে মিথ্যা বলা। বোঝার ভুলকে আমরা ছোট ব্যাপার মনে করি, অথচ আয়াত তার জন্য এনেছে মিথ্যার শব্দ। তারপর নবী ﷺ-এর অন্তরকে তা থেকে পুরোপুরি মুক্ত ঘোষণা করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Letter Said Twice",
+          "bn": "একটি হরফ, দুবার উচ্চারণ"
+        },
+        "p": [
+          {
+            "en": "The verb is recited in two ways. Most read kadhaba, with a single dhal; at-Tabari counts the reciters of Madinah, Makkah, Kufah and Basrah in general among them. Others read kadhdhaba, with the dhal doubled. At-Tabari and al-Baghawi name Abu Ja'far for it, and al-Qurtubi names Hisham from Ibn 'Amir and the people of Sham. The doubled verb means to call something false. Al-Baghawi and al-Qurtubi gloss it so: his heart did not call false what he saw with his eyes that night, but held it to be true.",
+            "bn": "ক্রিয়াটি দুইভাবে পড়া হয়। বেশির ভাগ কারী পড়েন কাযাবা, যাল হরফে তাশদীদ ছাড়া। তাবারী বলেন, মদীনা, মক্কা, কূফা ও বসরার কারীরা সাধারণভাবে এভাবেই পড়েছেন। অন্যরা পড়েন কাযযাবা, যাল হরফে তাশদীদ দিয়ে। এ পাঠে তাবারী ও বাগাভী নাম নেন আবু জা'ফরের, আর কুরতুবী নাম নেন ইবন আমির থেকে হিশামের এবং শামের লোকদের। তাশদীদ দিলে অর্থ হয় কোনো কিছুকে মিথ্যা বলে উড়িয়ে দেওয়া। বাগাভী ও কুরতুবী এভাবে বোঝান: সে রাতে তিনি নিজের চোখে যা দেখেছেন, তাঁর অন্তর তাকে মিথ্যা বলেনি, সত্য বলে মেনেছে।"
+          },
+          {
+            "en": "At-Tabari allows a second sense for the doubled reading: the owner of the heart did not deny what he saw. He then weighs the two. The single letter is to him the more correct, because the reciters whose agreement carries proof agree on it; the other is not to be rejected either, since its meaning is sound. Side by side, as we hear them, they look in two directions. In one, the heart gives the man a true report. In the other, the heart accepts the report his eyes have brought.",
+            "bn": "তাশদীদের পাঠে তাবারী আরেকটি অর্থেরও সুযোগ রাখেন: যাঁর অন্তর, তিনি নিজে যা দেখেছেন তা অস্বীকার করেননি। এরপর তিনি দুই পাঠ ওজন করেন। তাঁর কাছে তাশদীদ ছাড়া পাঠটাই বেশি সঠিক, কারণ যে কারীদের ঐকমত্য দলিল হিসেবে গণ্য, তাঁরা এতে একমত। তবে অন্যটিকেও ফেলে দেওয়া যায় না, কেননা তার অর্থ শুদ্ধ। পাশাপাশি রাখলে আমাদের কানে দুটি পাঠ দুই দিকে তাকায়। একটিতে অন্তর মানুষটিকে সত্য খবর দিচ্ছে। অন্যটিতে চোখের আনা খবর অন্তর মেনে নিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Eye and Heart Meet",
+          "bn": "চোখ আর অন্তর যেখানে মেলে"
+        },
+        "p": [
+          {
+            "en": "Was it the eye that saw, or the heart? The Muyassar keeps both in a short sentence: the heart of Muhammad ﷺ did not lie about what his sight saw. Ma'arif al-Qur'an argues for the same order. The verb ra'a, it says, originally means seeing with the physical eyes, and after that the heart grasps and comprehends. So he first saw Jibril (AS) with his eyes and then took him in with his heart, and there is no need, it holds, to read the verb as a figurative seeing with the heart.",
+            "bn": "দেখল কে, চোখ নাকি অন্তর? মুয়াসসার ছোট এক বাক্যে দুটোই রাখে: মুহাম্মাদ ﷺ-এর দৃষ্টি যা দেখেছে, তাঁর অন্তর তা নিয়ে মিথ্যা বলেনি। মাআরিফুল কুরআনও এই ক্রমের পক্ষে যুক্তি দেয়। তার কথায়, 'রাআ' ক্রিয়ার মূল অর্থ চোখ দিয়ে দেখা। চোখ দেখার পর অন্তর তা ধরে আর বোঝে। তাই তিনি প্রথমে জিবরীল (আঃ)-কে চোখে দেখেছেন, তারপর অন্তর দিয়ে উপলব্ধি করেছেন। ক্রিয়াটিকে রূপক ধরে 'অন্তর দিয়ে দেখা' অর্থ নেওয়ার দরকার তার মতে নেই।"
+          },
+          {
+            "en": "Ma'arif names al-Qurtubi as having taken it the other way. Al-Qurtubi opens by saying that on the night of the Mi'raj Allah placed his sight in his heart, so that he saw his Lord, and that Allah made this a seeing. Next he records, under the words it was said, that it was a real seeing with the eyes. At-Tabari too has the phrase about sight placed in the heart, as the saying of those who held that he saw his Lord with his heart and not with his eye.",
+            "bn": "অন্য পথে যাঁরা গেছেন, তাঁদের মধ্যে মাআরিফুল কুরআন কুরতুবীর নাম বলে। কুরতুবী শুরুতেই বলেন, মি'রাজের রাতে আল্লাহ তাঁর দৃষ্টিকে তাঁর অন্তরে রেখে দেন, ফলে তিনি তাঁর রবকে দেখেন, আর আল্লাহ এটাকেই দেখা বলে গণ্য করেন। এরপর 'বলা হয়' কথাটি দিয়ে তিনি আনেন আরেক মত: এ ছিল চোখ দিয়ে সত্যিকারের দেখা। অন্তরে দৃষ্টি রাখার কথাটা তাবারীতেও আছে। যাঁরা বলেন তিনি রবকে অন্তর দিয়ে দেখেছেন, চোখ দিয়ে নয়, সেখানে কথাটা তাঁদের।"
+          },
+          {
+            "en": "Ma'arif adds a question of its own. Most famous philosophers, it says, connect understanding with the intellect, so why does the verse give it to the heart? It answers that many verses show the heart to be the real centre of understanding, and cites two: 50:37, a reminder for whoever has a heart, and 7:179, where hearts are mentioned that do not comprehend. Our verse speaks of a heart that met what it was shown and did not fail.",
+            "bn": "মাআরিফুল কুরআন নিজে থেকে আরেকটা প্রশ্ন তোলে। নামকরা বেশির ভাগ দার্শনিক তো বোঝার কাজটা দেন বুদ্ধিকে। আয়াত তাহলে সেটা অন্তরকে দিল কেন? জবাবে সে বলে, কুরআনের বহু আয়াত থেকে জানা যায়, বোঝার আসল কেন্দ্র অন্তর। দুটি আয়াত সে আনে: ৫০:৩৭, যেখানে উপদেশ তার জন্য যার অন্তর আছে, আর ৭:১৭৯, যেখানে এমন অন্তরের কথা আছে যা বোঝে না। আমাদের আয়াত বলছে এমন এক অন্তরের কথা, যা দেখানো জিনিসের সামনে ব্যর্থ হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'Abdullah's Answer: Jibril",
+          "bn": "আবদুল্লাহর উত্তর: জিবরীল"
+        },
+        "p": [
+          {
+            "en": "On what his heart saw, at-Tabari reports that the people of interpretation differed. He sets out two groups and does not choose between them here. One said it was Jibril (AS). At-Tirmidhi records such an answer on our very verse (3283), from 'Abdullah: \"The Messenger of Allah (ﷺ) saw Jibra'il in a Hullah (dress normally made up of two pieces) of Rafraf filling what is between the heavens and the earth.\" The words in brackets are the translator's. At-Tirmidhi grades the report hasan sahih.",
+            "bn": "তাঁর অন্তর কী দেখেছিল, তাবারী বলেন, তা নিয়ে ব্যাখ্যাকারদের মতভেদ আছে। তিনি দুই পক্ষের কথা সাজিয়ে দেন, এখানে কোনো একটিকে বেছে নেন না। এক পক্ষ বলেছে, তিনি জিবরীল (আঃ)। ঠিক আমাদের আয়াতের ব্যাখ্যাতেই তিরমিযী (৩২৮৩) এমন একটি উত্তর আনেন আবদুল্লাহ থেকে: \"রাসূলুল্লাহ ﷺ জিবরীলকে দেখেছেন রফরফের এক হুল্লায়, আসমান ও জমিনের মাঝখানটা তিনি ভরে ফেলেছিলেন।\" প্রকাশিত ইংরেজি অনুবাদে বন্ধনীর ভেতরে হুল্লার একটা ব্যাখ্যা আছে, সেটা অনুবাদকের: সাধারণত দুই খণ্ডের পোশাক। তিরমিযী বর্ণনাটিকে হাসান সহীহ বলেছেন।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi name Ibn Mas'ud (RA) for this view, and al-Baghawi adds 'A'ishah (RA). Muslim (174) also records from 'Abdullah, on our verse, that he saw Jibril with 600 wings; the reflection on 53:10 tells of them. Al-Baghawi brings here 'A'ishah's words to Masruq, which are in al-Bukhari (4855): she denied that he had seen his Lord, and said that he saw Jibril in his form twice. Her use of 6:103 is told in the reflection on that verse. At-Tabari adds Qatadah: he saw Jibril in his own true form.",
+            "bn": "এ মতের পক্ষে বাগাভী ও কুরতুবী ইবন মাসউদ (রাঃ)-এর নাম বলেন, বাগাভী যোগ করেন আয়িশা (রাঃ)-এর নাম। আমাদের আয়াতের ব্যাখ্যায় মুসলিমও (১৭৪) আবদুল্লাহ থেকে আনেন, তিনি জিবরীলকে দেখেছেন, তাঁর ৬০০ ডানা। সে ডানার কথা আছে ৫৩:১০ আয়াতের আলোচনায়। মাসরূককে বলা আয়িশার কথাও বাগাভী এখানে আনেন, বুখারীতে তা আছে (৪৮৫৫)। নবী ﷺ তাঁর রবকে দেখেছেন, এ কথা তিনি মানেননি। বলেছেন, তিনি জিবরীলকে তাঁর নিজ আকৃতিতে দুবার দেখেছেন। ৬:১০৩ দিয়ে তাঁর দলিল দেওয়ার কথা সেই আয়াতের আলোচনায় আছে। তাবারী আরও আনেন কাতাদার কথা: তিনি জিবরীলকে তাঁর আসল আকৃতিতে দেখেছেন।"
+          },
+          {
+            "en": "As-Sa'di takes this side and says why. Jibril is meant, he writes, as the context shows, and he was seen twice in his original form, once on the highest horizon and once above the seventh heaven on the night journey. He also allows that the words may refer to the great signs of Allah which the Prophet ﷺ saw that night, made certain to his heart and his sight alike. The view that he saw his Lord he reports as the choice of many scholars, and he prays for mercy on them before giving his own.",
+            "bn": "সা'দী এ পক্ষ নেন, কারণটাও বলেন। তাঁর কথায়, প্রসঙ্গই দেখিয়ে দেয় যে এখানে জিবরীলের কথা। নবী ﷺ তাঁকে আসল আকৃতিতে দুবার দেখেছেন, একবার সর্বোচ্চ দিগন্তে, আরেকবার রাতের সফরে সপ্তম আসমানের উপরে। সা'দী আরেকটি অর্থেরও সুযোগ রাখেন: সে রাতে নবী ﷺ আল্লাহর যে বড় বড় নিদর্শন দেখেছেন, তাঁর অন্তর ও দৃষ্টি দুটোই সেগুলো নিশ্চিতভাবে জেনেছে। তিনি তাঁর রবকে দেখেছেন, এ মতকে সা'দী বহু আলেমের পছন্দ বলে জানান। নিজের মত দেওয়ার আগে তিনি তাঁদের জন্য রহমতের দোয়া করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn 'Abbas: With His Heart",
+          "bn": "ইবন আব্বাস: অন্তর দিয়ে দেখেছেন"
+        },
+        "p": [
+          {
+            "en": "The other group in at-Tabari said that what his heart saw was the Lord of the worlds. Their first voice is Ibn 'Abbas (RA). At-Tirmidhi records his answer on our verse too (3281): \"He saw Him with his heart.\" He grades it hasan. The Arabic has only ra'ahu, he saw him, with no name; at-Tabari places the saying among those who understood his Lord. Muslim (176) has a like report from Ibn 'Abbas that joins our verse to 53:13, and its wording is in the reflection on 53:7.",
+            "bn": "তাবারীর অন্য পক্ষ বলেছে, তাঁর অন্তর দেখেছে রাব্বুল আলামীনকে। এ পক্ষের প্রথম নাম ইবন আব্বাস (রাঃ)। আমাদের আয়াতের ব্যাখ্যায় তাঁর উত্তরও তিরমিযী এনেছেন (৩২৮১): \"তিনি তাঁকে দেখেছেন নিজের অন্তর দিয়ে।\" তিরমিযী এটিকে হাসান বলেছেন। আরবিতে আছে শুধু 'রাআহু', তাঁকে দেখেছেন, কারও নাম নেই। যাঁরা এখানে রবকে বুঝেছেন, তাবারী কথাটা রেখেছেন তাঁদের মধ্যে। মুসলিমেও (১৭৬) ইবন আব্বাস থেকে কাছাকাছি একটি বর্ণনা আছে, যেখানে আমাদের আয়াতের সঙ্গে ৫৩:১৩ আয়াতও এসেছে। তার ভাষ্য আছে ৫৩:৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Others are named with him. At-Tabari gives Abu Salih, who said that he saw Him twice with his heart, and ar-Rabi', who said that Muhammad saw his Lord with his heart. 'Ikrimah answered with more force. Asked about this verse, he asked in return: do you want me to tell you that he saw Him? Yes, he saw Him, he said, and he repeated it until, in the words of the report, the breath runs out. At-Tabari sets that answer in this group, though its words do not mention the heart.",
+            "bn": "তাঁর সঙ্গে আরও নাম আছে। তাবারী আনেন আবু সালিহের কথা: তিনি তাঁকে অন্তর দিয়ে দুবার দেখেছেন। আনেন রাবী'-এর কথা: মুহাম্মাদ ﷺ তাঁর রবকে দেখেছেন অন্তর দিয়ে। ইকরিমার জবাবে জোর আরও বেশি। এ আয়াত নিয়ে জিজ্ঞেস করা হলে তিনি উল্টো জানতে চাইলেন, তুমি কি চাও আমি বলি যে তিনি তাঁকে দেখেছেন? হ্যাঁ, দেখেছেন। কথাটা তিনি বারবার বললেন, বর্ণনার ভাষায়, দম ফুরিয়ে যাওয়া পর্যন্ত। তাবারী এ জবাবও এই পক্ষেই রেখেছেন, যদিও এতে অন্তরের উল্লেখ নেই।"
+          },
+          {
+            "en": "A further view speaks of the eye. Al-Baghawi says a group held that he saw Him with his eye, and names Anas (RA), al-Hasan and 'Ikrimah; al-Qurtubi names Anas and a group. Ibn Kathir calls this sentence of al-Baghawi's open to question, and says that where Ibn 'Abbas is reported as speaking of seeing without qualification, it is to be understood by the reports that specify the heart. Al-Qurtubi also records from al-Hasan a third answer: he saw His majesty and His greatness. The text says no more than that, and nothing is added here.",
+            "bn": "আরেকটি মত চোখের কথা বলে। বাগাভী জানান, একদল মনে করেন তিনি তাঁকে নিজের চোখে দেখেছেন, আর এ মতে তিনি আনাস (রাঃ), হাসান ও ইকরিমার নাম বলেন। কুরতুবী বলেন আনাস ও একদলের কথা। ইবন কাসীরের মতে বাগাভীর এ বাক্য নিয়ে প্রশ্ন আছে। তিনি আরও বলেন, ইবন আব্বাস থেকে যেখানে শুধু 'দেখেছেন' এসেছে, সেখানে তা বুঝতে হবে অন্তরের কথা বলা বর্ণনাগুলো দিয়ে। হাসান থেকে কুরতুবী তৃতীয় একটি উত্তরও আনেন: তিনি দেখেছেন তাঁর মহিমা ও তাঁর বড়ত্ব। মূল কথাটা এটুকুই, এখানে এর সঙ্গে কিছু যোগ করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names on More Than One List",
+          "bn": "একাধিক তালিকায় একই নাম"
+        },
+        "p": [
+          {
+            "en": "Read the lists closely and some names stand in several places. Abu Dharr (RA) is counted by al-Qurtubi among those who said he saw Him with his heart, and by Ma'arif al-Qur'an among those who said Jibril. His own question to the Prophet ﷺ, and the answer about light, are quoted in the reflection on 53:13. Al-Hasan is named for the eye by al-Baghawi, and for majesty and greatness by al-Qurtubi. Ar-Rabi' says here that he saw his Lord, while at 53:13 at-Tabari gives him among those who said Jibril.",
+            "bn": "তালিকাগুলো খুঁটিয়ে পড়লে দেখা যায়, কিছু নাম একাধিক জায়গায় আছে। আবু যার (রাঃ)-কে কুরতুবী রাখেন তাঁদের মধ্যে, যাঁরা অন্তর দিয়ে দেখার কথা বলেছেন। মাআরিফুল কুরআন তাঁকে রাখে জিবরীলের পক্ষে। নবী ﷺ-কে করা তাঁর নিজের প্রশ্ন আর নূর নিয়ে পাওয়া জবাব উদ্ধৃত আছে ৫৩:১৩ আয়াতের আলোচনায়। হাসানের নাম বাগাভী বলেন চোখে দেখার পক্ষে, কুরতুবী বলেন মহিমা ও বড়ত্ব দেখার কথায়। রাবী' এখানে বলেন, তিনি তাঁর রবকে দেখেছেন। অথচ ৫৩:১৩ আয়াতে তাবারী তাঁকে আনেন জিবরীলের পক্ষের লোকদের মধ্যে।"
+          },
+          {
+            "en": "These crossings are a reason for care. A view reaches us through several reporters, and later writers may sort it differently; that gives no one the right to leave out a name that does not suit him. At-Tabari and Ibn Kathir also relay under this verse several reports raised to the Prophet ﷺ. Those were not confirmed for this page in the hadith collections, so their content is not told, and nothing here rests on them. This article gives no verdict between the views, and the difference is no ground for speaking ill of anyone who holds one of them.",
+            "bn": "নামের এই আনাগোনা আমাদের সাবধান হতে বলে। একটি মত কয়েকজন বর্ণনাকারীর হাত ঘুরে আমাদের কাছে আসে, পরের লেখকেরা সেটাকে আলাদা আলাদা ঘরে রাখতে পারেন। তাই বলে যে নামটা নিজের মতের সঙ্গে মেলে না, তা চেপে যাওয়ার অধিকার কারও নেই। নবী ﷺ-এর কথা হিসেবে আসা কয়েকটি বর্ণনাও তাবারী ও ইবন কাসীর এ আয়াতে এনেছেন। হাদীসের সংকলনে সেগুলো এ লেখার জন্য যাচাই করা যায়নি। তাই সেখানে কী আছে তা বলা হলো না, এ লেখার কোনো কথাও সেগুলোর উপর দাঁড়িয়ে নেই। মতগুলোর মধ্যে এখানে কোনো রায় নেই। আর এই মতভেদ কারও নামে মন্দ বলার অজুহাতও নয়, তিনি যে মতই মানুন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Received Without a Doubt",
+          "bn": "সন্দেহের ছোঁয়া ছাড়া গ্রহণ"
+        },
+        "p": [
+          {
+            "en": "What no side disputes is the truthfulness of the witness, and as-Sa'di states it most fully. The Prophet's heart and his sight, he says, agreed on the revelation that Allah revealed to him; his hearing, his heart and his sight were at one on it. He takes this as proof of how complete that revelation was, and that the Prophet ﷺ received it in a way that left no doubt, no confusion and no misgiving. His heart did not belie what his eyes saw, and he had no doubt of it.",
+            "bn": "একটা কথায় কোনো পক্ষেরই আপত্তি নেই: সাক্ষী সত্যবাদী। সা'দী কথাটা সবচেয়ে খুলে বলেন। আল্লাহ তাঁর রাসূল ﷺ-এর কাছে যে ওয়াহী পাঠিয়েছেন, তাতে তাঁর অন্তর আর তাঁর দৃষ্টি একমত হয়েছে। তাঁর কান, অন্তর ও চোখ সেখানে এক কথায় মিলেছে। সা'দীর কাছে এটা সেই ওয়াহীর পূর্ণতার দলিল। নবী ﷺ তা এমনভাবে পেয়েছেন, যাতে কোনো সন্দেহ, কোনো অস্পষ্টতা, কোনো খটকা ছিল না। তাঁর চোখ যা দেখেছে, অন্তর তাকে মিথ্যা বলেনি, তা নিয়ে তাঁর মনে সংশয়ও জাগেনি।"
+          },
+          {
+            "en": "So the verse tells a believer something about the Qur'an he holds. It did not begin as a vague impression that someone later talked himself into. It was met, as it came, by a heart that knew it to be true. The next verse, 53:12, turns to those who argued with him over it, and 53:17 says of his sight that it did not swerve or overstep.",
+            "bn": "হাতে ধরা কুরআন সম্পর্কে আয়াতটি তাই মুমিনকে একটা কথা জানিয়ে দেয়। এর শুরু কোনো ঝাপসা অনুভূতি থেকে নয়, যা কেউ পরে নিজেকে বুঝিয়ে সত্য বানিয়ে নিয়েছে। এ বাণী যখন এসেছে, তখনই তাকে গ্রহণ করেছে এমন এক অন্তর, যা একে সত্য বলে চিনেছে। পরের আয়াত ৫৩:১২ ফেরে তাদের দিকে, যারা এ নিয়ে তাঁর সঙ্গে তর্ক করত। আর ৫৩:১৭ তাঁর দৃষ্টি সম্পর্কে বলে, তা এদিক-ওদিক হয়নি, সীমাও ছাড়ায়নি।"
+          },
+          {
+            "en": "Our own hearts carry no such guarantee, and here the verse becomes personal. I can see a thing plainly, a duty, a fault of mine, a kindness done to me, and still let my heart tell another story about it. A small habit may help: before retelling something, ask what I truly saw, what I supplied, and what I only wish were so. And when someone asks what he ﷺ saw, give the answers with their names, and stop where the reports stop.",
+            "bn": "আমাদের অন্তরের বেলায় এমন কোনো নিশ্চয়তা নেই। এখানে এসে আয়াতটা নিজের দিকে ফেরে। একটা কর্তব্য, নিজের একটা দোষ, কারও করা একটা উপকার, সবই আমি পরিষ্কার দেখতে পারি, তবু অন্তরকে তা নিয়ে অন্য গল্প বলতে দিই। ছোট একটা অভ্যাস কাজে আসতে পারে। কোনো কথা অন্যকে বলার আগে নিজেকে জিজ্ঞেস করি: কতটুকু আমি সত্যিই দেখেছি, কতটুকু জুড়ে দিয়েছি, আর কতটুকু শুধু আমার ইচ্ছা? আর কেউ যদি জানতে চান নবী ﷺ কী দেখেছিলেন, নামসহ উত্তরগুলো জানিয়ে দিন। বর্ণনা যেখানে থেমেছে, আপনিও সেখানে থামুন।"
+          }
+        ]
+      }
+    ]
+  },
   "53:12": {
     "sections": [
       {
