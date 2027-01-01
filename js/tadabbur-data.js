@@ -75163,6 +75163,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your Lord speaks of mercy before He warns; so when you have turned back from a wrong, do not return to it, and if you slip, return to Him.",
     "lessonBn": "আপনার রব সতর্ক করার আগে রহমতের কথা বলেন। তাই যে অন্যায় ছেড়ে এসেছেন, তার কাছে আর ফিরবেন না। আর পা পিছলে গেলে তাঁর কাছেই ফিরে আসুন।"
+  },
+  "11:68": {
+    "reflectionEn": "The cry has passed and the homes are quiet. Then comes one short line: as if they had never lived there. They had lived there. They had settled that land, built on it, and thought of it as theirs. Now all those years weigh so little that the place seems never to have known them. The verse gives the reason, that they denied their Lord, and then it closes: away with Thamud. That sentence is Allah's, about a people of long ago, and nobody may turn it on anyone alive. What I can take from it is smaller and nearer. I too live in rooms that will one day forget me. What am I doing in them that will not be lost when I leave?",
+    "reflectionBn": "বিকট আওয়াজ থেমে গেছে, ঘরগুলো নীরব। তখন আসে ছোট্ট একটা কথা: যেন তারা সেখানে কোনো দিন বাসই করেনি। অথচ তারা বাস করেছিল। সে জমিনে বসতি গড়েছিল, ঘর তুলেছিল, জায়গাটাকে নিজের বলেই জানত। এখন সেই এত বছরের ওজন এত কম যে মনে হয়, জায়গাটা তাদের কখনো চিনতই না। কারণটা আয়াতই বলে দেয়, তারা তাদের রবকে অস্বীকার করেছিল। তারপর শেষ কথা: দূর হোক সামূদ। এ রায় আল্লাহর, বহুকাল আগের এক জাতি সম্পর্কে। আজ বেঁচে থাকা কারও দিকে তা ঘুরিয়ে দেওয়ার অধিকার কারও নেই। আমার নেওয়ার মতো কথাটা আরও ছোট, আরও কাছের। আমিও এমন ঘরে থাকি, যে ঘর একদিন আমাকে ভুলে যাবে। সেখানে আমি এমন কী করছি, যা আমি চলে গেলেও হারাবে না?",
+    "pointsEn": [
+      "If my home were emptied tomorrow, what good done inside it would still remain with Allah?",
+      "Which comfort do I treat as mine by right, and when did I last thank Allah for it?",
+      "Has a clear reminder reached me that I keep putting aside because it asks me to change?",
+      "When I hear of a people who were destroyed, do I look at my own heart first, or at someone I dislike?",
+      "What could I do in my home today, so that someone in it feels nearer to Allah?"
+    ],
+    "pointsBn": [
+      "কাল যদি আমার ঘরটা খালি হয়ে যায়, এর ভেতরে করা কোন ভালো কাজ আল্লাহর কাছে তবু থেকে যাবে?",
+      "কোন আরামকে আমি নিজের পাওনা বলে ধরে নিয়েছি? শেষ কবে তার জন্য আল্লাহর শোকর করেছি?",
+      "এমন কোনো স্পষ্ট নসিহত কি আমার কাছে এসেছে, যা বদলাতে বলে বলেই আমি বারবার সরিয়ে রাখছি?",
+      "কোনো জাতির ধ্বংসের কথা শুনলে আমি কি আগে নিজের অন্তরের দিকে তাকাই, নাকি অপছন্দের কারও দিকে?",
+      "আজ ঘরে আমি কী করতে পারি, যাতে ঘরের কেউ আল্লাহর আরেকটু কাছে আসে?"
+    ],
+    "lessonEn": "A long and comfortable stay can end as if it had never been. Thank the Lord who settled you, answer Him while He is near, and leave good behind.",
+    "lessonBn": "দীর্ঘ আরামের বসবাসও এমনভাবে শেষ হতে পারে, যেন কখনো ছিলই না। যে রব আপনাকে থাকতে দিয়েছেন তাঁর শোকর করুন, সময় থাকতে তাঁর ডাকে সাড়া দিন, আর পেছনে ভালো কিছু রেখে যান।"
   }
 };
 

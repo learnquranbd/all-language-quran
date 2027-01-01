@@ -7251,6 +7251,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:68": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Last Sentence on Thamud",
+          "bn": "সামূদ নিয়ে শেষ বাক্য"
+        },
+        "p": [
+          {
+            "en": "In 11:67 the cry took those who had wronged, and morning found them lifeless in their homes. This verse adds no further detail to the scene. It speaks over it: as if they had never lived there. Then it turns to the listener twice with ala, a word that calls for attention: Thamud denied their Lord; away with Thamud. The Arabic has twelve words, four for the empty homes, five for what the people did, and three for the sentence passed on them.",
+            "bn": "১১:৬৭ আয়াতে বিকট আওয়াজ জালিমদের ধরে ফেলল, আর সকাল তাদের পেল নিজেদের ঘরে প্রাণহীন। এ আয়াত সেই দৃশ্যে নতুন কিছু যোগ করে না, দৃশ্যটার উপর শুধু একটা কথা বলে: যেন তারা সেখানে কখনো বাসই করেনি। এরপর দুবার শ্রোতার দিকে ফেরে আলা শব্দ দিয়ে, যা কান পেতে শুনতে বলে: সামূদ তাদের রবকে অস্বীকার করেছিল, দূর হোক সামূদ। আরবিতে মোট বারোটি শব্দ। চারটি খালি ঘরের জন্য, পাঁচটি তাদের কাজের জন্য, আর তিনটি তাদের উপর দেওয়া রায়ের জন্য।"
+          },
+          {
+            "en": "Surah Hud has been telling their story since 11:61, where it named them and sent Salih (AS) to them. After that it says only they, my people, and those who wronged. Here the name returns, and returns twice. None of the commentaries read here gives an occasion of revelation. Al-Qurtubi says only that the meaning has come before, so what is quoted from him below comes from his comments on 11:60, 11:61 and 7:92. The last morning itself belongs to the reflection on 11:67.",
+            "bn": "সূরা হূদ তাদের কাহিনি বলছে ১১:৬১ আয়াত থেকে। সেখানে তাদের নাম এসেছিল, আর তাদের কাছে পাঠানো হয়েছিল সালিহ (আঃ)-কে। এরপর শুধু তারা, আমার সম্প্রদায় আর যারা জুলুম করেছে, এভাবেই তাদের কথা এসেছে। এখানে নামটা ফিরে আসে, আর আসে দুবার। এখানে দেখা কোনো তাফসীর এর নাযিলের বিশেষ উপলক্ষ জানায় না। কুরতুবী শুধু বলেন, এর অর্থ আগে গেছে। তাই নিচে তাঁর যে কথাগুলো আছে, তা ১১:৬০, ১১:৬১ ও ৭:৯২ আয়াতে তাঁর আলোচনা থেকে নেওয়া। শেষ সকালটার কথা আছে ১১:৬৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb for Staying On",
+          "bn": "থেকে যাওয়ার এক ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Ka-an lam yaghnaw fiha. At-Tabari explains it here as: as if they had not lived in it and had not peopled it. He brings the first half with a chain from Ibn Abbas (RA), and says Qatada said the same. On 11:95, where the clause is used of Madyan, he gives the idiom behind it: people say ghanitu bi-makani kadha when they have stayed in such a place. Al-Baghawi explains our verse the same way: as if they had not stayed and been there.",
+            "bn": "কাআল্লাম ইয়াগনাও ফীহা। তাবারী এখানে অর্থ করেন: যেন তারা সেখানে জীবন কাটায়নি, জায়গাটা আবাদও করেনি। প্রথম অংশটি তিনি সনদসহ আনেন ইবন আব্বাস (রাঃ) থেকে, আর জানান কাতাদাও একই কথা বলেছেন। ১১:৯৫ আয়াতে একই কথা এসেছে মাদইয়ান সম্পর্কে। সেখানে তিনি এর পেছনের চলতি কথাটা দেখান: কেউ কোনো জায়গায় থাকলে বলে গানীতু বিমাকানি কাযা, আমি অমুক জায়গায় থেকেছি। আমাদের আয়াতে বাগাভীও একই পথে হাঁটেন: যেন তারা সেখানে থাকেনি, সেখানে ছিলই না।"
+          },
+          {
+            "en": "Al-Qurtubi fills this out on 7:92, the third verse that carries the clause. Ghaniya l-qawmu fi darihim, he writes, means that their stay in their home was long. Al-maghna is a dwelling, and its plural is al-maghani. At-Tabari, on that same verse, quotes Ibn Zayd: as if they had never been in it at all. Ibn Kathir, on 11:95, says: as if they had not lived in their home before that.",
+            "bn": "৭:৯২ আয়াতেও একই কথা আছে, আর সেখানে কুরতুবী বিষয়টা আরও খুলে বলেন। তিনি লেখেন, গানিয়াল কাওমু ফী দারিহিম মানে নিজেদের ঘরে তাদের থাকা লম্বা হয়েছে। মাগনা মানে বাসস্থান, বহুবচনে মাগানী। ওই আয়াতেই তাবারী ইবন যায়দের কথা আনেন: যেন তারা সেখানে কোনো কালেই ছিল না। ১১:৯৫ আয়াতে ইবন কাসীর বলেন: যেন এর আগে তারা নিজেদের ঘরে বাসই করেনি।"
+          },
+          {
+            "en": "A second reading hears comfort in the verb. At-Tabari reports from Qatada on 7:92: as if they had not lived, as if they had not known ease. Al-Baghawi mentions this sense there too, under the words it is said. As-Sa'di takes it up on our verse: once the punishment came, it was as if they had not enjoyed their homes, felt at ease in them or lived in comfort there for a single day. Qatada is quoted for both senses, so they need not be rivals. The reflection on 10:24 meets the same verb over a field.",
+            "bn": "আরেক ব্যাখ্যায় ক্রিয়াটির ভেতরে শোনা যায় সুখের কথা। ৭:৯২ আয়াতে তাবারী কাতাদা থেকে আনেন: যেন তারা বাস করেনি, যেন তারা সুখ ভোগ করেনি। বাগাভীও সেখানে 'বলা হয়' বলে এ অর্থটি উল্লেখ করেন। আমাদের আয়াতে সা'দী এ অর্থই ধরেন: আযাব আসার পর মনে হলো, নিজেদের ঘরে তারা একটা দিনও ভোগ করেনি, স্বস্তি পায়নি, আরামে থাকেনি। কাতাদার নামে দুটি অর্থই এসেছে, তাই একটি মানলে অন্যটি ছাড়তেই হবে এমন নয়। ১০:২৪ আয়াতে একই ক্রিয়া এসেছে ফসলের মাঠ নিয়ে, সে কথা আছে ওই আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Settled by Him, Then Erased",
+          "bn": "তিনিই বসিয়েছিলেন, তারপর সব মুছে গেল"
+        },
+        "p": [
+          {
+            "en": "The clause says as if. They had lived there, and the surah has already said so. In 11:61 Salih (AS) told them that Allah brought them forth from the earth and wa-sta'marakum fiha, settled them in it. At-Tabari explains: He made you 'ummar in it, people who inhabit it. On our verse he uses a verb from the same root for the undoing: wa-lam ya'muru biha, and they had not peopled it. The gift named at the start of the story looks, at its end, as though it had never been given.",
+            "bn": "আয়াত বলছে 'যেন'। বাস তারা ঠিকই করেছিল, আর সূরাটি আগেই সে কথা বলেছে। ১১:৬১ আয়াতে সালিহ (আঃ) তাদের বলেছিলেন, আল্লাহ তাদের জমিন থেকে সৃষ্টি করেছেন, ওয়াসতা'মারাকুম ফীহা, আর সেখানেই তাদের বসতি দিয়েছেন। তাবারী অর্থ করেন: তিনি তোমাদের সেখানকার উম্মার, অর্থাৎ বাসিন্দা বানিয়েছেন। আমাদের আয়াতে উল্টো কথাটা বলতে তিনি একই ধাতুর ক্রিয়া আনেন: ওয়া লাম ইয়া'মুরূ বিহা, আর তারা তা আবাদ করেনি। কাহিনির শুরুতে যে দানের কথা ছিল, শেষে এসে মনে হয় তা যেন কখনো দেওয়াই হয়নি।"
+          },
+          {
+            "en": "By the commentators' reckoning the stay was not short. Al-Baghawi, on 11:61, relays from ad-Dahhak that one of them would live from 300 years up to 1000. This is a report about their lifespans, and we pass it on as no more than that. The Muyassar, on our verse, puts the weight on speed: so quickly did they pass away and perish that it was as if they had not lived there. Long years stand on one side and a single morning on the other.",
+            "bn": "তাফসীরকারদের হিসাবে এ বসবাস ছোট ছিল না। ১১:৬১ আয়াতে বাগাভী দাহহাক থেকে জানান, তাদের একেকজন ৩০০ বছর থেকে ১০০০ বছর পর্যন্ত বাঁচত। এটি তাদের আয়ু নিয়ে একটি বর্ণনা, আমরা এর বেশি কিছু দাবি করছি না। আমাদের আয়াতে মুয়াসসার জোর দেয় দ্রুততার উপর: এত তাড়াতাড়ি তারা শেষ হয়ে গেল যে মনে হয় সেখানে তারা বাসই করেনি। এক পাশে লম্বা লম্বা বছর, আরেক পাশে একটিমাত্র সকাল।"
+          },
+          {
+            "en": "As-Sa'di describes the change as it reached those homes: comfort parted from them, and punishment took hold of them. Nothing here makes a house, or comfort in it, the wrong. In 7:74 Salih (AS) reminded his people of the palaces they built on the plains and the homes they carved in the mountains, and told them to remember Allah's favours. The next words of our verse say what the wrong was.",
+            "bn": "সেই ঘরগুলোতে কী বদল এল, সা'দী তা বলেন এভাবে: সুখ তাদের ছেড়ে গেল, আর আযাব তাদের ধরে ফেলল। তাই বলে ঘর থাকা বা ঘরে আরামে থাকা কোনো অপরাধ নয়। ৭:৭৪ আয়াতে সালিহ (আঃ) নিজ কওমকে মনে করিয়ে দিয়েছিলেন সমতলে গড়া প্রাসাদ আর পাহাড় কেটে বানানো ঘরের কথা, আর বলেছিলেন আল্লাহর নিয়ামত স্মরণ করতে। অপরাধটা কী ছিল, তা বলে আমাদের আয়াতের পরের কথাগুলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Exactly They Rejected",
+          "bn": "ঠিক কী তারা মানেনি"
+        },
+        "p": [
+          {
+            "en": "Ala inna Thamuda kafaru rabbahum: they denied their Lord, with the object straight after the verb. At-Tabari explains that they denied the signs of their Lord and rejected them, and the Muyassar says the signs of their Lord and His proofs. As-Sa'di keeps the Lord Himself as the object, they rejected Him, and he adds when: after al-ayah al-mubsirah, the sign that gives sight, had come to them. In 17:59 the Qur'an uses that word, mubsirah, of the she-camel. Her story belongs to 11:64 and 11:65.",
+            "bn": "আলা ইন্না সামূদা কাফারূ রাব্বাহুম: তারা তাদের রবকে অস্বীকার করেছিল। তাবারী অর্থ করেন, তারা রবের নিদর্শনগুলো অস্বীকার করেছিল, সেগুলো মানতে চায়নি। মুয়াসসার বলে, তাদের রবের নিদর্শন ও তাঁর প্রমাণগুলো। সা'দী সরাসরি রবের কথাই বলেন, তারা তাঁকেই অস্বীকার করেছে। কখন, তা-ও তিনি যোগ করেন: আল আয়াতুল মুবসিরাহ, চোখ খুলে দেওয়া নিদর্শন আসার পরে। ১৭:৫৯ আয়াতে কুরআন এই মুবসিরাহ শব্দটি বলেছে উষ্ট্রী সম্পর্কে। তার কাহিনি আছে ১১:৬৪ ও ১১:৬৫ আয়াতে।"
+          },
+          {
+            "en": "11:60 says the same of Aad in the same form, and the commentators discuss the wording there. At-Tabari notes that kafara takes its object with or without a preposition, just as people say both shakartuka and shakartu laka, I thanked you. Then he reports another sense: they denied the favour of their Lord. Al-Qurtubi gives that one from al-Farra'. Heard this way, the charge is ingratitude too. On Aad, as-Sa'di writes that they rejected the One who created them, provided for them and raised them.",
+            "bn": "১১:৬০ আয়াতে আদ সম্পর্কে একই ছাঁচে একই কথা আছে, আর তাফসীরকারেরা শব্দগুলো নিয়ে আলোচনা করেছেন সেখানেই। তাবারী জানান, কাফারা ক্রিয়ার কর্ম অব্যয় ছাড়াও আসে, অব্যয় দিয়েও আসে। যেমন 'আমি তোমার শোকর করলাম' বোঝাতে শাকারতুকা আর শাকারতু লাকা দুটোই চলে। এরপর তিনি আরেকটি অর্থ আনেন: তারা রবের নিয়ামত অস্বীকার করেছিল। কুরতুবী এ অর্থ আনেন ফাররার নামে। এভাবে শুনলে অভিযোগটা অকৃতজ্ঞতারও। আদ সম্পর্কে সা'দী লেখেন, যিনি তাদের সৃষ্টি করেছেন, রিযিক দিয়েছেন, লালন করেছেন, তাঁকেই তারা অস্বীকার করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Man's Name, or Tribe's Name",
+          "bn": "পুরুষের নাম, নাকি গোত্রের"
+        },
+        "p": [
+          {
+            "en": "Reciters have handed this verse down in more than one form, and al-Baghawi sets them out. In the second clause Hamza, Hafs and Ya'qub read Thamuda without tanwin, and the others read Thamudan with it. In the last clause al-Kisa'i reads li-Thamudin, with a kasra and tanwin, and the others li-Thamuda. Al-Baghawi explains both: whoever gives the name its full endings does so because it is a masculine name, and whoever does not has made it the name of the tribe. The people meant are the same.",
+            "bn": "কারীরা আয়াতটি একাধিক রূপে পড়েছেন, আর বাগাভী সেগুলো গুছিয়ে দেন। দ্বিতীয় অংশে হামযা, হাফস ও ইয়াকূব পড়েন সামূদা, তানবীন ছাড়া। বাকিরা পড়েন সামূদান, তানবীনসহ। শেষ অংশে কিসাঈ পড়েন লিসামূদিন, যের ও তানবীন দিয়ে, আর বাকিরা লিসামূদা। দুটিরই কারণ বলেন বাগাভী। যিনি নামটির শেষে সব হরকত ও তানবীন দেন, তিনি দেন শব্দটি পুরুষবাচক নাম বলে। যিনি দেন না, তিনি একে গোত্রের নাম ধরেছেন। দুই পাঠেই মানুষগুলো একই।"
+          },
+          {
+            "en": "Al-Baghawi says the same difference comes in al-Furqan, al-Ankabut and an-Najm. In the Uthmani script those are the places, 25:38, 29:38 and 53:51, where the name ends in a written alif, as it does in our second clause. On 11:61 al-Qurtubi relays Abu 'Ubayda's view that, were it not for departing from the written text, the word would best be left without tanwin, being mostly feminine. An-Nahhas rejects that: Thamud is called a clan as well as a tribe, and Sibawayh preferred the full endings for such names.",
+            "bn": "বাগাভী বলেন, একই পার্থক্য আছে সূরা ফুরকান, আনকাবূত ও নাজমেও। উসমানী লিপিতে ২৫:৩৮, ২৯:৩৮ ও ৫৩:৫১, এই জায়গাগুলোতেই নামটির শেষে আলিফ লেখা আছে, যেমন আছে আমাদের আয়াতের দ্বিতীয় অংশে। ১১:৬১ আয়াতে কুরতুবী আবু উবাইদার মত আনেন: মুসহাফের লেখার বিরুদ্ধে যাওয়া না হলে তানবীন ছেড়ে পড়াই ভালো হতো, কারণ শব্দটি বেশির ভাগ সময় স্ত্রীবাচক। নাহহাস তা মানেন না। তাঁর কথা, সামূদকে গোত্র যেমন বলা হয়, গোষ্ঠীও বলা হয়, আর এমন নামে সীবাওয়াইহ সব হরকত ও তানবীন দেওয়াই বেশি পছন্দ করতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Far From the One Near",
+          "bn": "যিনি কাছে, তাঁর থেকে দূরে"
+        },
+        "p": [
+          {
+            "en": "Ala bu'dan li-Thamud. At-Tabari puts it as: Allah has put Thamud far away, because the punishment came down on them. The Muyassar says distance for Thamud, and being driven out of the mercy of Allah. On the matching words about Aad in 11:60, al-Baghawi reports two views, distance from Allah's mercy and destruction, and explains that the word has two meanings, one the opposite of nearness and the other perishing. Al-Qurtubi has both meanings there as well, and explains the phrase as: may they remain far removed from the mercy of Allah. We leave both standing.",
+            "bn": "আলা বু'দান লিসামূদ। তাবারী বলেন: আল্লাহ সামূদকে দূর করে দিয়েছেন, কারণ তাদের উপর আযাব নেমে এসেছে। মুয়াসসার বলে, সামূদের জন্য দূরত্ব, আর আল্লাহর রহমত থেকে বিতাড়ন। ১১:৬০ আয়াতে আদ সম্পর্কে একই কথায় বাগাভী দুটি মত জানান: আল্লাহর রহমত থেকে দূরত্ব, আর ধ্বংস। তিনি বুঝিয়ে দেন, শব্দটির দুটি অর্থ। একটি কাছে থাকার উল্টো, অন্যটি বিনাশ। সেখানে কুরতুবীর কাছেও দুটি অর্থই আছে। কথাটার ব্যাখ্যা তিনি করেন এভাবে: তারা আল্লাহর রহমত থেকে দূরেই থাকুক। আমরাও দুটি অর্থই রেখে দিচ্ছি।"
+          },
+          {
+            "en": "The opposite of nearness is worth holding beside the start of the story. In 11:61 Salih (AS) told Thamud: my Lord is near, and answers. At-Tabari explains it as near to the one who worships Him sincerely and longs to turn back to Him. In 11:68 the last word spoken over the same people is distance. None of the commentaries read here joins the two verses; the pairing is ours. The nearness was offered first, along with an invitation to ask forgiveness, and it was they who turned it down.",
+            "bn": "'কাছে থাকার উল্টো', এ কথাটা কাহিনির শুরুর পাশে রেখে দেখার মতো। ১১:৬১ আয়াতে সালিহ (আঃ) সামূদকে বলেছিলেন: আমার রব কাছেই আছেন, তিনি সাড়া দেন। তাবারী অর্থ করেন, যে খাঁটি মনে তাঁর ইবাদত করে আর তাঁর কাছে ফিরতে চায়, তিনি তার কাছে। ১১:৬৮ আয়াতে সেই একই জাতির উপর বলা শেষ কথা হলো দূরত্ব। এখানে দেখা কোনো তাফসীর এ দুই আয়াতকে জোড়েনি, পাশাপাশি রাখাটা আমাদের। আগে দেওয়া হয়েছিল কাছে আসার ডাক, সঙ্গে মাফ চাওয়ার আহ্বান। ফিরিয়ে দিয়েছে তারাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Aad, Thamud and Madyan Compared",
+          "bn": "আদ, সামূদ, মাদইয়ান পাশাপাশি"
+        },
+        "p": [
+          {
+            "en": "Three accounts in this surah close with the words ala bu'dan. Aad's, in 11:60, has the charge of denying their Lord and the sentence, but no line about empty homes; it speaks of a curse that follows them in this world and on the Day of Resurrection. Madyan's, in 11:95, has the empty homes and the sentence, without the charge. Only Thamud's verse carries all three. The closing words on the flood of Nuh (AS) come close to these, and the reflection on 11:44 sets them side by side.",
+            "bn": "এ সূরার তিনটি কাহিনি শেষ হয় আলা বু'দান কথাটি দিয়ে। ১১:৬০ আয়াতে আদের বেলায় আছে রবকে অস্বীকার করার অভিযোগ আর রায়, কিন্তু খালি ঘরের কথা নেই। সেখানে আছে এক লানত, যা দুনিয়ায় আর কিয়ামতের দিন তাদের পিছু নেয়। ১১:৯৫ আয়াতে মাদইয়ানের বেলায় আছে খালি ঘর আর রায়, কিন্তু অভিযোগটি নেই। তিনটিই একসঙ্গে আছে শুধু সামূদের আয়াতে। নূহ (আঃ)-এর প্লাবনের কাহিনির শেষ কথাও এর কাছাকাছি, ১১:৪৪ আয়াতের আলোচনায় সেগুলো পাশাপাশি রাখা আছে।"
+          },
+          {
+            "en": "Madyan's sentence also looks back to this one: away with Madyan, just as Thamud were taken away. Why Thamud? Ibn Kathir, on 11:95, says they were neighbours whose homes lay close by, alike in disbelief and in robbing travellers, and Arabs like them. As-Sa'di says the two tribes shared in being crushed, removed and destroyed. Before that end, in 11:89, Shu'ayb (AS) had named the people of Salih (AS) to his own people as a warning.",
+            "bn": "মাদইয়ানের রায় আবার ফিরে তাকায় এ রায়ের দিকে: দূর হোক মাদইয়ান, যেমন দূর হয়েছে সামূদ। সামূদের কথাই কেন? ১১:৯৫ আয়াতে ইবন কাসীর বলেন, তারা ছিল প্রতিবেশী, ঘরবাড়ি কাছাকাছি, কুফরে আর পথে ডাকাতিতেও একই রকম, আর তাদের মতোই আরব। সা'দী বলেন, পিষ্ট হওয়া, দূর হওয়া আর ধ্বংসে দুই গোত্র শরিক। সেই পরিণতির আগে ১১:৮৯ আয়াতে শুআইব (আঃ) নিজ কওমকে সতর্ক করতে সালিহ (আঃ)-এর কওমের নাম নিয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sentence Only Allah Passed",
+          "bn": "এ রায় শুধু আল্লাহর"
+        },
+        "p": [
+          {
+            "en": "This has to be said plainly. The verse describes an ancient people, what they denied after a clear sign had come, and what Allah said of them. It licenses nothing against any living person or community. Bu'dan here is His word about them, and it is not a curse for us to borrow. Nobody may call another people Thamud, and no earthquake, storm, flood or war of our time may be named as this punishment come again. Homes emptied today call for mercy, shelter and help.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি প্রাচীন এক জাতির কথা বলে: স্পষ্ট নিদর্শন আসার পরও তারা কী অস্বীকার করেছিল, আর আল্লাহ তাদের সম্পর্কে কী বলেছেন। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। বু'দান এখানে তাদের সম্পর্কে আল্লাহর কথা, আমাদের ধার নেওয়ার মতো বদদোয়া নয়। কেউ অন্য কোনো জাতিকে সামূদ বলতে পারে না। আমাদের সময়ের কোনো ভূমিকম্প, ঝড়, বন্যা বা যুদ্ধকেও বলা যাবে না যে সেই আযাব আবার এসেছে। আজ যাদের ঘর খালি হয়েছে, তাদের দরকার দয়া, আশ্রয় আর সাহায্য।"
+          },
+          {
+            "en": "The houses themselves are pointed to in 27:52, empty because of the wrong their people did. None of the commentaries read here attaches a sound hadith to 11:68 itself. Ibn Kathir's long account of Thamud, which follows the telling in al-A'raf, brings narrations of the Prophet ﷺ passing their dwellings on the way to Tabuk. The wording of one is given in the reflection on 11:67. What he asked of those who entered was weeping, out of fear for themselves.",
+            "bn": "ঘরগুলোর দিকে আঙুল তোলে ২৭:৫২ আয়াত: বাসিন্দাদের জুলুমের কারণে সেগুলো খালি পড়ে আছে। এখানে দেখা কোনো তাফসীর ১১:৬৮ আয়াতের সঙ্গে সরাসরি কোনো সহীহ হাদীস জুড়ে দেয়নি। সামূদ নিয়ে ইবন কাসীরের লম্বা আলোচনা চলে সূরা আ'রাফের বর্ণনা ধরে। সেখানে তিনি তাবুকের পথে তাদের বসতির পাশ দিয়ে নবী ﷺ-এর যাওয়ার বর্ণনাগুলো আনেন। তার একটির শব্দ আছে ১১:৬৭ আয়াতের আলোচনায়। যারা ঢুকবে, তাদের কাছে তিনি চেয়েছিলেন কান্না, নিজেদের জন্য ভয় থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rooms That Will Forget Us",
+          "bn": "যে ঘর আমাদের ভুলে যাবে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends his comment with a prayer of his own: we ask Allah's protection from the punishment of this world and its disgrace. His word for disgrace, khizy, is the word of 11:66, where Salih (AS) and those who believed with him were saved from the disgrace of that day. One morning held two outcomes. Of the wrongdoers it is said, as if they had never lived there. Of the believers it is said that Allah saved them by a mercy from Himself.",
+            "bn": "সা'দী তাঁর আলোচনা শেষ করেন নিজের একটি দোয়া দিয়ে: দুনিয়ার আযাব ও তার লাঞ্ছনা থেকে আমরা আল্লাহর কাছে আশ্রয় চাই। লাঞ্ছনার জন্য তাঁর শব্দ খিযয়ুন। ১১:৬৬ আয়াতেও এ শব্দই আছে, যেখানে সালিহ (আঃ) ও তাঁর সঙ্গের মুমিনরা সেদিনের লাঞ্ছনা থেকে বেঁচে যান। একই সকালে ছিল দুই পরিণতি। জালিমদের সম্পর্কে বলা হলো, যেন তারা সেখানে বাসই করেনি। আর মুমিনদের সম্পর্কে বলা হলো, আল্লাহ নিজ রহমতে তাদের বাঁচিয়েছেন।"
+          },
+          {
+            "en": "What follows is our own reflection. Every home is left in the end, by good people too, and one day other voices will fill its rooms. That is not a punishment, and no grieving family should hear it as one. In a general narration, not attached to this verse, the Prophet ﷺ likens himself in this world to a rider who rests in a tree's shade and then leaves it. At-Tirmidhi (2377) grades it hasan sahih, and the reflection on 93:3 to 93:5 tells it.",
+            "bn": "এরপরের কথাগুলো আমাদের নিজেদের ভাবনা। প্রতিটি ঘরই একদিন ছেড়ে যেতে হয়, ভালো মানুষকেও। একদিন সে ঘর ভরে উঠবে অন্য কারও কণ্ঠে। এটা শাস্তি নয়, শোকে থাকা কোনো পরিবার যেন একে শাস্তি বলে না শোনে। একটি সাধারণ হাদীসে, যা এ আয়াতের সঙ্গে যুক্ত নয়, নবী ﷺ দুনিয়ায় নিজের তুলনা দেন এমন আরোহীর সঙ্গে, যে গাছের ছায়ায় জিরিয়ে নিয়ে আবার তা ছেড়ে চলে যায়। তিরমিযী (২৩৭৭) একে হাসান সহীহ বলেছেন। ঘটনাটি আছে ৯৩:৩ থেকে ৯৩:৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The rider leaves lightly because he never took the shade to be his. So a quiet check for today, in the place where I live: who was fed here, who was forgiven here, was Allah remembered here? A prayer in our own words: O Allah, You settled us where we are. Do not let us deny You in it. Keep us near to You, and leave some good behind us when we are gone.",
+            "bn": "আরোহী সহজেই উঠে যায়, কারণ ছায়াটাকে সে কখনো নিজের ভাবেনি। তাই আজ যে ঘরে থাকি, সেখানে চুপচাপ একটু হিসাব নেওয়া যায়: এখানে কে খেতে পেয়েছে, কাকে মাফ করা হয়েছে, আল্লাহর জিকির কি হয়েছে? নিজেদের ভাষায় একটি দোয়া: হে আল্লাহ, আমরা যেখানে আছি, আপনিই আমাদের সেখানে থাকতে দিয়েছেন। সেখানে থেকে যেন আপনাকে অস্বীকার না করি। আমাদের আপনার কাছে রাখুন, আর আমরা চলে গেলে আমাদের পেছনে ভালো কিছু রেখে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "11:69": {
     "sections": [
       {
