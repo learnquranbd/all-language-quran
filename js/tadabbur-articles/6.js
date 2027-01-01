@@ -4011,6 +4011,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:44": {
+    "sections": [
+      {
+        "h": {
+          "en": "Blamed for Forgetting",
+          "bn": "ভুলে যাওয়ার দায়"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma nasu ma dhukkiru bihi: so when they forgot what they had been reminded of. They are the nations of 6:42, and at-Tabari takes the reminder to be what Allah had commanded them on the tongues of His messengers. How hardship was sent to them, and how their hearts set hard under it, is told in the reflections on 6:42 and 6:43. This verse begins after that, and in twenty Arabic words it goes from a reminder left behind, to doors, to joy, to a sudden end.",
+            "bn": "ফালাম্মা নাসূ মা যুক্কিরূ বিহী: তাদের যা মনে করিয়ে দেওয়া হয়েছিল, তারা যখন তা ভুলে গেল। এরা ৬:৪২ আয়াতের সেই জাতিগুলো। তাবারীর মতে মনে করানো কথাটা হলো রাসূলদের মুখে আল্লাহ তাদের যে আদেশ দিয়েছিলেন। কষ্ট কীভাবে এসেছিল আর তার ভেতরেও মন কীভাবে শক্ত হয়ে গেল, সে কথা আছে ৬:৪২ ও ৬:৪৩ আয়াতের আলোচনায়। এ আয়াতের শুরু তার পর থেকে। বিশটি আরবি শব্দে সে চলে যায় ফেলে রাখা উপদেশ থেকে খোলা দরজায়, সেখান থেকে আনন্দে, তারপর আচমকা পরিণতিতে।"
+          },
+          {
+            "en": "Can anyone be blamed for forgetting? Al-Qurtubi raises the question himself, since forgetting is not something a person does. His first answer is that nasu here means they left it, a meaning he gives from Ibn 'Abbas (RA) and Ibn Jurayj. Whoever leaves a thing by turning away from it has put it in the place of something forgotten. His second answer keeps the ordinary sense of the word. They exposed themselves to forgetting, and that can be blamed, just as courting Allah's anger can.",
+            "bn": "ভুলে যাওয়ার জন্য কি কাউকে দোষ দেওয়া যায়? প্রশ্নটা কুরতুবী নিজেই তোলেন, কারণ ভোলা তো মানুষের ইচ্ছার কাজ নয়। তাঁর প্রথম জবাব, নাসূ এখানে মানে তারা ছেড়ে দিল। এ অর্থ তিনি আনেন ইবন আব্বাস (রাঃ) ও ইবন জুরাইজ থেকে। মুখ ফিরিয়ে কেউ যখন কোনো কিছু ছেড়ে দেয়, সে তাকে ভুলে যাওয়া জিনিসের জায়গাতেই নামিয়ে দেয়। দ্বিতীয় জবাবে শব্দের সাধারণ অর্থই থাকে। ভুলে যাওয়ার পথে তারা নিজেরাই পা দিয়েছিল। দোষ সেখানে, যেমন দোষ হয় নিজেকে আল্লাহর ক্রোধের মুখে ঠেলে দিলে।"
+          },
+          {
+            "en": "At-Tabari has the first meaning with its chains, and Ibn Jurayj's wording there is sharper: what Allah and His messengers called them to, they refused and threw back. Al-Baghawi and the Muyassar also explain the word as leaving. Ibn Kathir describes it almost as a movement of the body: they turned from it, made themselves forget it, and put it behind their backs. The same clause stands word for word in 7:165, about the town by the sea, and is studied in the reflection there.",
+            "bn": "প্রথম অর্থটি তাবারী সনদসহ আনেন, আর সেখানে ইবন জুরাইজের কথা আরও ধারালো: আল্লাহ ও তাঁর রাসূলেরা যেদিকে ডেকেছিলেন, তারা তা মানেনি, উল্টো ফিরিয়ে দিয়েছিল। বাগাভী ও মুয়াসসারও শব্দটির ব্যাখ্যা করেন ছেড়ে দেওয়া বলে। ইবন কাসীরের বর্ণনায় যেন শরীরের নড়াচড়া দেখা যায়: তারা মুখ ফেরাল, জোর করে ভুলে থাকল, কথাটা ফেলে দিল পিঠের পেছনে। হুবহু এই বাক্যাংশ আছে ৭:১৬৫ আয়াতেও, সাগরপাড়ের সেই জনপদ নিয়ে। সেখানকার আলোচনায় শব্দটি খুঁটিয়ে দেখা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Came Through the Doors",
+          "bn": "দরজা দিয়ে কী এল"
+        },
+        "p": [
+          {
+            "en": "Fatahna 'alayhim abwaba kulli shay': We opened to them the doors of every thing. Which doors? At-Tabari matches them to what had been taken. In the place of poverty came ease and ample living; in the place of illness came health and soundness of body. The Muyassar keeps the same two pairs and calls the whole of it provision. Al-Baghawi says it in one line: ease and health, where there had been affliction and hardship. Read this way, the verse reverses 6:42 item by item.",
+            "bn": "ফাতাহনা আলাইহিম আবওয়াবা কুল্লি শাইয়িন: আমি তাদের জন্য খুলে দিলাম সবকিছুর দরজা। কোন দরজা? যা কেড়ে নেওয়া হয়েছিল, তাবারী তার সঙ্গে মিলিয়ে দেখান। অভাবের জায়গায় এল সচ্ছলতা আর খোলা হাতের জীবন, রোগের জায়গায় এল সুস্থতা আর নিরোগ শরীর। মুয়াসসারেও এই দুই জোড়া, আর পুরোটাকে সে বলে রিযিক। বাগাভী সারেন এক লাইনে: যেখানে বিপদ আর কষ্ট ছিল, সেখানে স্বাচ্ছন্দ্য আর সুস্থতা। এভাবে পড়লে আয়াতটি ৬:৪২-এর উল্টো পিঠ, একটা একটা করে।"
+          },
+          {
+            "en": "The early voices in at-Tabari differ slightly in width. As-Suddi says only provision. Qatada says ease and abundant provision. Mujahid says the comfort and ease of this world, given to the early generations. Ibn Kathir writes of the doors of provision, from everything they would choose. Al-Qurtubi is broader: blessings and good things, made plentiful for them. As-Sa'di names something the others do not. What was opened, he says, was this world with its pleasures and its distractions. If so, we may add, some of what came in could itself help them forget.",
+            "bn": "তাবারীতে প্রথম যুগের মানুষদের কথায় পরিধির সামান্য তফাত আছে। সুদ্দী শুধু বলেন রিযিক। কাতাদা বলেন সচ্ছলতা আর রিযিকের প্রাচুর্য। মুজাহিদ বলেন দুনিয়ার আরাম আর সহজ জীবন, যা আগের প্রজন্মগুলোকে দেওয়া হয়েছিল। ইবন কাসীর লেখেন রিযিকের দরজার কথা, তারা যা যা পছন্দ করে সবকিছু থেকে। কুরতুবীর কথা আরও চওড়া: নিয়ামত আর কল্যাণ, যা তাদের জন্য বাড়িয়ে দেওয়া হলো। সা'দী এমন কিছুর নাম নেন যা অন্যরা নেননি। তাঁর মতে খুলে দেওয়া হয়েছিল দুনিয়া, তার স্বাদ আর তার গাফলতি। তা হলে আমরা যোগ করতে পারি, দরজা দিয়ে যা ঢুকল তার কিছু নিজেই ভুলিয়ে রাখার মতো জিনিস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Wide Is Every Thing",
+          "bn": "সবকিছু মানে কতখানি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari lets someone object. How can the verse say every thing, when the door of mercy and the door of repentance, and many others, were not opened to them? That is not what it means, he replies. It means the doors of everything that We had shut against them when We seized them with poverty and hardship, because the end of this speech refers back to its beginning. He supports this from 7:94 and 7:95, where good is put in the place of bad in the same order. Al-Qurtubi gives the same completion from the scholars of Arabic: everything that had been closed to them.",
+            "bn": "তাবারী একজনকে আপত্তি তুলতে দেন। আয়াত সবকিছু বলে কীভাবে, যেখানে রহমতের দরজা, তওবার দরজা আর আরও বহু দরজা তাদের জন্য খোলেনি? তাঁর জবাব, কথাটার মানে তা নয়। মানে হলো, অভাব আর কষ্ট দিয়ে পাকড়াও করার সময় যা কিছুর দরজা আমি তাদের উপর বন্ধ করেছিলাম, সেসব খুলে দিলাম। কারণ এ কথার শেষটুকু তার শুরুর দিকেই ফেরে। দলিল হিসেবে তিনি আনেন ৭:৯৪ ও ৭:৯৫, যেখানে একই ক্রমে মন্দের জায়গায় ভালো বসানো হয়েছে। কুরতুবীও আরবি ভাষার পণ্ডিতদের থেকে বাক্যটি এভাবেই পূর্ণ করেন: তাদের জন্য যা কিছু বন্ধ ছিল তার সব।"
+          },
+          {
+            "en": "The objector's words are about those nations and not about anyone who can still ask Allah for forgiveness. Every may also simply mean a great many, a usage discussed at 14:34. Al-Baghawi adds a note on recitation: Abu Ja'far reads the verb with a doubled letter, fattahna, throughout the Qur'an, and Ibn 'Amir does so when a plural follows, while the rest read it lightly. He mentions no change of meaning. Most of the commentaries read here also call this opening istidraj, a drawing on by degrees. That word is explained at 7:182.",
+            "bn": "আপত্তিকারীর কথাটা ওই জাতিগুলোকে নিয়ে। যে মানুষ এখনো আল্লাহর কাছে ক্ষমা চাইতে পারে, তাকে নিয়ে নয়। সব শব্দটি আবার শুধু অনেক বোঝাতেও আসে, সে ব্যবহারের আলোচনা আছে ১৪:৩৪ আয়াতে। বাগাভী কিরাআতের একটি কথা যোগ করেন। আবু জা'ফর গোটা কুরআনে ক্রিয়াটি পড়েন তাশদীদ দিয়ে, ফাত্তাহনা। ইবন আমির তা করেন পরে বহুবচন এলে। বাকিরা পড়েন তাশদীদ ছাড়া। এতে অর্থ বদলায়, এমন কথা তিনি বলেননি। এখানে পড়া বেশিরভাগ তাফসীর এই খুলে দেওয়াকে ইসতিদরাজও বলে, মানে ধাপে ধাপে টেনে নেওয়া। শব্দটির ব্যাখ্যা আছে ৭:১৮২ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Joy That Stopped at the Gift",
+          "bn": "দাতাকে ভুলে দানে মগ্ন"
+        },
+        "p": [
+          {
+            "en": "Hatta idha farihu bima utu: until, when they rejoiced in what they had been given. Joy is not the fault here, since 10:58 tells people to rejoice in Allah's bounty and mercy. So the commentators say what kind of joy it was. Al-Baghawi calls it farah batar, the joy of insolence, like Qarun's joy over what he got of this world; his story is at 28:76. The Muyassar says they grew insolent and were taken with the good they had been given. Ibn Kathir lists that good: wealth, children and provision.",
+            "bn": "হাত্তা ইযা ফারিহূ বিমা ঊতূ: অবশেষে যা দেওয়া হয়েছিল তা নিয়ে তারা যখন আনন্দে মেতে উঠল। আনন্দ এখানে দোষ নয়। ১০:৫৮ তো আল্লাহর অনুগ্রহ আর রহমত নিয়ে আনন্দ করতেই বলে। তাফসীরকারেরা তাই বলে দেন এ আনন্দ কেমন ছিল। বাগাভী একে বলেন ফারাহু বাতার, দম্ভের আনন্দ, দুনিয়ার যা পেয়েছিল তা নিয়ে কারূনের আনন্দ যেমন ছিল। কারূনের কাহিনি আছে ২৮:৭৬ আয়াতে। মুয়াসসার বলে, তারা উদ্ধত হয়ে উঠেছিল, পাওয়া নিয়ামতে নিজেরাই মুগ্ধ ছিল। ইবন কাসীর সেই নিয়ামতের তালিকা দেন: সম্পদ, সন্তান আর রিযিক।"
+          },
+          {
+            "en": "Al-Qurtubi goes furthest into what they were thinking. They were insolent and pleased with themselves, he says, and they supposed two things: that this giving would never come to an end, and that it showed Allah was pleased with them. The gift itself had told them neither. Set beside them Sulayman (AS) in 27:40, who is also given something astonishing and says: \"This is from the favor of my Lord to test me whether I will be grateful or ungrateful.\" He names the Giver, and he leaves the question about himself open.",
+            "bn": "তাদের মনের ভেতরে সবচেয়ে দূর পর্যন্ত যান কুরতুবী। তিনি বলেন, তারা ছিল উদ্ধত, নিজেদের নিয়ে মুগ্ধ। আর তারা ধরে নিয়েছিল দুটি কথা: এ দান কোনোদিন ফুরাবে না, আর এ দানই প্রমাণ যে আল্লাহ তাদের উপর সন্তুষ্ট। অথচ দান নিজে তাদের এর কোনোটাই বলেনি। তাদের পাশে রাখা যায় ২৭:৪০ আয়াতের সুলাইমান (আঃ)-কে। তিনিও পান বিস্ময়কর এক জিনিস, আর বলেন: \"এ আমার রবের অনুগ্রহ, তিনি আমাকে পরীক্ষা করতে চান, আমি কৃতজ্ঞ হই নাকি অকৃতজ্ঞ।\" তিনি দাতার নাম নেন, আর নিজের ব্যাপারে প্রশ্নটা খোলা রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sudden, but Not Unannounced",
+          "bn": "আচমকা, তবু আগেই জানানো"
+        },
+        "p": [
+          {
+            "en": "Akhadhnahum baghtatan: We seized them suddenly. At-Tabari explains that the punishment came while they were off guard, with no sense that it would happen. Mujahid says: suddenly, while they felt safe. Ibn Jurayj places it at the height of their delight, when what they had was most pleasing to them, and al-Baghawi has both: at their safest, and at their most charmed by the world. As-Sa'di explains why that hour is the hardest. To be taken in heedlessness and calm, he says, makes the punishment more severe and the calamity greater.",
+            "bn": "আখাযনাহুম বাগতাতান: আমি তাদের আচমকা ধরে ফেললাম। তাবারী বুঝিয়ে বলেন, শাস্তি এসেছিল তাদের অসতর্ক অবস্থায়, এমন কিছু ঘটবে বলে তারা টেরও পায়নি। মুজাহিদ বলেন: হঠাৎ, যখন তারা নিজেদের নিরাপদ ভাবছিল। ইবন জুরাইজ সময়টাকে রাখেন তাদের আনন্দের চূড়ায়, হাতের জিনিস যখন তাদের সবচেয়ে ভালো লাগছিল। বাগাভীর কথায় দুটোই আছে: যখন তারা সবচেয়ে নিশ্চিন্ত, আর দুনিয়া নিয়ে সবচেয়ে মুগ্ধ। সা'দী বলেন কেন ওই সময়ের আঘাতই সবচেয়ে কঠিন। গাফলতি আর নিশ্চিন্ততার মধ্যে ধরা পড়লে শাস্তি আরও তীব্র হয়, বিপদ আরও বড় হয়ে নামে।"
+          },
+          {
+            "en": "Al-Qurtubi defines the word as being seized unawares, with no sign beforehand, and adds that nothing wounds like what comes by surprise. Then he passes on a remark under it has been said: the reminder that went before, which they turned away from, stood in the place of a sign. So the blow was unexpected, but they had been told. He and at-Tabari also relay a saying of Muhammad ibn an-Nadr al-Harithi, that these people were given twenty years. No source is given for the number. Still, sudden need not mean hurried.",
+            "bn": "কুরতুবী শব্দটির সংজ্ঞা দেন: আগাম কোনো লক্ষণ ছাড়া অসতর্ক অবস্থায় ধরা পড়া। তিনি যোগ করেন, হঠাৎ যা আসে তার মতো যন্ত্রণা আর কিছুতে নেই। এরপর 'বলা হয়েছে' বলে একটি মন্তব্য আনেন: আগে যে উপদেশ এসেছিল, যা থেকে তারা মুখ ফিরিয়েছিল, সেটাই ছিল লক্ষণের জায়গায়। আঘাতটা তাই তাদের কাছে অপ্রত্যাশিত, কিন্তু খবর তাদের দেওয়া ছিল। তিনি ও তাবারী মুহাম্মাদ ইবন নাদর আল-হারিসীর একটি কথাও আনেন, এদের বিশ বছর সময় দেওয়া হয়েছিল। সংখ্যাটির কোনো সূত্র দেওয়া নেই। তবু মনে রাখার মতো, আচমকা মানেই তাড়াহুড়ো নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hopeless, Speechless, Sorry",
+          "bn": "আশাহারা, নির্বাক, অনুতপ্ত"
+        },
+        "p": [
+          {
+            "en": "Fa-idha hum mublisun: and at once they were mublisun. The commentators give this last word different weights. Ibn Kathir explains it as despairing of every good, and relays from Ibn 'Abbas that the mublis is one who has lost hope. As-Sa'di, al-Baghawi and the Muyassar say much the same. At-Tabari says they are perishing, their arguments cut off, sorry for having denied their messengers. In his reports as-Suddi says they are destroyed and their condition changed, while Mujahid says only: gloom. Al-Baghawi also quotes Abu 'Ubayda, for whom the mublis is the one who regrets and grieves.",
+            "bn": "ফাইযা হুম মুবলিসূন: আর তখনই তারা মুবলিসূন। শেষ এই শব্দটির ওজন তাফসীরকারদের কাছে এক রকম নয়। ইবন কাসীরের ব্যাখ্যায় তারা সব কল্যাণ থেকে নিরাশ। ইবন আব্বাস থেকে তিনি আনেন, মুবলিস মানে যে আশা হারিয়েছে। সা'দী, বাগাভী ও মুয়াসসারও প্রায় একই কথা বলেন। তাবারী বলেন, তারা ধ্বংসের মুখে, তাদের সব যুক্তি ফুরিয়ে গেছে, রাসূলদের মিথ্যাবাদী বলার জন্য তারা অনুতপ্ত। তাঁর আনা বর্ণনায় সুদ্দী বলেন, তারা ধ্বংসপ্রাপ্ত, তাদের অবস্থা পাল্টে গেছে। মুজাহিদ বলেন শুধু একটি শব্দ: বিষণ্নতা। বাগাভী আবু উবাইদার কথাও আনেন, তাঁর কাছে মুবলিস মানে যে অনুতাপ করে আর দুঃখে ডুবে থাকে।"
+          },
+          {
+            "en": "At-Tabari then shows where the spread comes from. Among speakers of Arabic, he writes, some took iblas as grief and regret over a thing, some as an argument running out and the silence that follows, and some as lowliness; it was also said that the mublis is a person forsaken and left. Al-Baghawi gives the root as bowing the head in grief and regret. Al-Qurtubi gathers several of these together: stunned, grieving, without hope of good, unable to answer because of what has come down on him. Ibn Zayd's remark on the word is told at 23:77, and the question of the name Iblis at 30:12.",
+            "bn": "এত রকম অর্থ এল কোথা থেকে, তাবারী এরপর তা দেখান। তিনি লেখেন, আরবদের কারও কাছে ইবলাস মানে কোনো কিছু নিয়ে দুঃখ আর অনুতাপ। কারও কাছে যুক্তি ফুরিয়ে যাওয়া আর তার পরের নীরবতা। কারও কাছে নত হয়ে পড়া। এমনও বলা হয়েছে, মুবলিস হলো যাকে অসহায় ফেলে রাখা হয়েছে। বাগাভীর মতে শব্দটির মূলে আছে দুঃখে আর অনুতাপে মাথা নিচু করা। কুরতুবী এর কয়েকটিকে এক জায়গায় জড়ো করেন: হতভম্ব, শোকার্ত, কল্যাণের আশা নেই, যা নেমে এসেছে তার চাপে মুখে জবাবও নেই। শব্দটি নিয়ে ইবন যায়দের মন্তব্য আছে ২৩:৭৭ আয়াতে, আর ইবলীস নামের প্রশ্নটি ৩০:১২ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sayings Kept Beside It",
+          "bn": "আয়াতের পাশে রাখা কথা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir brings two early voices here, both from Ibn Abi Hatim. Al-Hasan al-Basri said that a person given plenty who does not consider that a plan may be at work against him has no judgement, and that a person kept short who does not consider that he may be being cared for has no judgement either. Then he recited this verse. Al-Qurtubi has a similar saying from him. Both halves belong to it. Qatada's advice was not to be deluded about Allah. What planning means when it is said of Allah is explained at 7:98.",
+            "bn": "ইবন কাসীর এখানে প্রথম যুগের দুজনের কথা আনেন, দুটিই ইবন আবি হাতিমের সূত্রে। হাসান বসরী বলেছেন, যাকে প্রাচুর্য দেওয়া হলো অথচ সে ভাবল না যে এতে তার বিরুদ্ধে কোনো কৌশল থাকতে পারে, তার বিচারবুদ্ধি নেই। আর যার রিযিক টেনে দেওয়া হলো অথচ সে ভাবল না যে এতে তার ভালোটাই দেখা হচ্ছে, তারও বিচারবুদ্ধি নেই। এরপর তিনি এ আয়াত পড়েন। কুরতুবীও তাঁর থেকে প্রায় একই রকম একটি কথা আনেন। কথাটির দুই অর্ধেকই দরকারি। কাতাদার উপদেশ ছিল, আল্লাহর ব্যাপারে ধোঁকায় পড়ো না। আল্লাহর বেলায় কৌশল বলতে কী বোঝায়, তার ব্যাখ্যা আছে ৭:৯৮ আয়াতে।"
+          },
+          {
+            "en": "At-Tabari, al-Qurtubi, al-Baghawi and Ibn Kathir all attach to this verse a report from 'Uqba ibn 'Amir (RA), about worldly gifts that reach someone who stays in sin; Ibn Kathir has it from Ahmad. He adds another from 'Ubada ibn as-Samit (RA), through Ibn Abi Hatim, on what makes a people last or end. None of them gives a grading, so both are only mentioned, and nothing here is built on them. Two general narrations, not attached to this verse, are quoted elsewhere: al-Bukhari (4015), on fearing plenty more than poverty, at 72:17, and Muslim (2739), a supplication against sudden wrath, at 7:91.",
+            "bn": "তাবারী, কুরতুবী, বাগাভী ও ইবন কাসীর চারজনই এ আয়াতের সঙ্গে উকবা ইবন আমির (রাঃ)-এর একটি বর্ণনা জুড়ে দেন। তার বিষয়, গুনাহে লেগে থাকা মানুষের হাতে দুনিয়ার দান আসা। ইবন কাসীর সেটি এনেছেন আহমাদ থেকে। তিনি উবাদা ইবন সামিত (রাঃ)-এর আরেকটি বর্ণনাও আনেন, ইবন আবি হাতিমের সূত্রে, কোনো জাতি কীসে টেকে আর কীসে শেষ হয় তা নিয়ে। কেউই এগুলোর মান বলেননি। তাই এখানে শুধু উল্লেখ থাকল, এর উপর কিছু দাঁড় করানো হলো না। দুটি সাধারণ হাদীস, যা এ আয়াতের সঙ্গে যুক্ত নয়, অন্য জায়গায় উদ্ধৃত আছে। দারিদ্র্যের চেয়ে প্রাচুর্যকে বেশি ভয় করা নিয়ে বুখারী (৪০১৫), ৭২:১৭ আয়াতে। আর আকস্মিক ক্রোধ থেকে আশ্রয় চাওয়ার দু'আ, মুসলিম (২৭৩৯), ৭:৯১ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ease Is Not a Verdict",
+          "bn": "সুখ কোনো রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes nations of the past who were sent messengers and turned from what they were reminded of. It licenses nothing against any living person or community. Ease does not prove that Allah is angry with someone, and nobody can say of a comfortable neighbour, a wealthy country or a thriving family that they are being led to ruin. We know what the open doors meant for those nations because Allah has told us. In 7:96 the same verb of opening is used for blessings that believing, mindful towns would have been given.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ আয়াত অতীতের সেই জাতিগুলোর বর্ণনা, যাদের কাছে রাসূল এসেছিলেন আর যারা উপদেশ থেকে মুখ ফিরিয়েছিল। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। সুখ-স্বাচ্ছন্দ্য প্রমাণ করে না যে আল্লাহ কারও উপর রাগ করেছেন। সচ্ছল প্রতিবেশী, ধনী দেশ বা সুখী পরিবার দেখে কেউ বলতে পারে না যে তাদের ধ্বংসের দিকে নেওয়া হচ্ছে। ওই জাতিগুলোর বেলায় খোলা দরজার মানে আমরা জানি, কারণ আল্লাহ জানিয়েছেন। ৭:৯৬ আয়াতে খুলে দেওয়ার এই ক্রিয়াটিই এসেছে সেই বরকতের জন্য, যা ঈমানদার ও মুত্তাকী জনপদ পেত।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an guards the opposite side. No one, it says, should be deceived by the affluence of persons or groups into concluding that they are on the correct path and that their life is a model of success. So comfort does not convict, and it does not acquit. A reader who is having a good year and feels frightened here may also look at the order of the verse. The doors did not make those people forget. They had already let the reminder go when the doors were opened, and the reminder is the part that is in our hands.",
+            "bn": "মাআরিফুল কুরআন পাহারা দেয় উল্টো দিকটা। তার কথা, কোনো ব্যক্তি বা দলের সচ্ছলতা দেখে কেউ যেন ধোঁকায় পড়ে ধরে না নেয় যে তারাই সঠিক পথে আছে আর তাদের জীবনই সাফল্যের নমুনা। সুখ তাহলে কাউকে দোষীও বানায় না, নির্দোষও না। যাঁর বছরটা ভালো যাচ্ছে আর আয়াতটি পড়ে ভয় লাগছে, তিনি আয়াতের ক্রমটাও দেখতে পারেন। দরজা খোলায় ওই মানুষেরা ভোলেনি। দরজা যখন খুলল, উপদেশ তারা তার আগেই ছেড়ে দিয়েছে। আর উপদেশ আঁকড়ে থাকার অংশটুকুই আমাদের হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recite It, Then Stop",
+          "bn": "পড়ুন, তারপর একটু থামুন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari preserves, through Hammad ibn Zayd, what a certain man used to say: \"May Allah have mercy on a man who recited this verse, then thought about what was meant by it\" (our translation). Al-Qurtubi has nearly the same from one of the scholars. Neither says what the man should find. Perhaps the first thing to look for is the reminder itself. If forgetting can be something a person does, by turning away and putting it behind him, then each of us can turn round and see what is lying there.",
+            "bn": "হাম্মাদ ইবন যায়দের সূত্রে তাবারী এক ব্যক্তির কথা ধরে রেখেছেন, যিনি বলতেন: \"আল্লাহ রহম করুন সেই মানুষের উপর, যে এ আয়াত পড়ল, তারপর ভেবে দেখল এ দিয়ে কী বোঝানো হয়েছে\" (আমাদের অনুবাদ)। কুরতুবীও একজন আলেম থেকে প্রায় এ কথাই আনেন। ভেবে সে কী পাবে, দুজনের কেউ তা বলেননি। হয়তো প্রথমে খোঁজা যায় সেই উপদেশটাই। ভুলে যাওয়া যদি মানুষের নিজের কাজ হতে পারে, মুখ ফিরিয়ে কথাটা পিঠের পেছনে ফেলে রাখা, তাহলে আমরাও ঘুরে দাঁড়িয়ে দেখতে পারি সেখানে কী পড়ে আছে।"
+          },
+          {
+            "en": "So take one good thing that is in your hands now: health, a salary, a quiet house. Thank Allah for it by name. Then, while things are still easy, pick up one reminder that was left: a prayer that slipped, a debt not paid, someone owed an apology. There is no need to spoil the joy, or give the gift up in fear. Joy that remembers the Giver is the joy 10:58 asks for. The next verse, 6:45, closes the account of those nations. Ours is still open, and we can still ask.",
+            "bn": "এখন হাতে আছে এমন একটা ভালো জিনিস বেছে নিন: সুস্থতা, বেতন, শান্ত একটা ঘর। নাম ধরে সেটার জন্য আল্লাহর শুকরিয়া করুন। তারপর সময়টা সহজ থাকতে থাকতে ফেলে রাখা একটা উপদেশ তুলে নিন: ছুটে যাওয়া নামায, না দেওয়া ঋণ, যাঁর কাছে মাফ চাওয়া বাকি। এর জন্য আনন্দ মাটি করার দরকার নেই, ভয়ে নিয়ামত ছেড়ে দেওয়ারও না। দাতাকে মনে রাখা আনন্দই ১০:৫৮ আয়াতের চাওয়া আনন্দ। পরের আয়াত ৬:৪৫ ওই জাতিগুলোর হিসাব শেষ করে দেয়। আমাদেরটা এখনো খোলা, এখনো চাওয়া যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "6:45": {
     "sections": [
       {

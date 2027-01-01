@@ -72683,6 +72683,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Thank Allah for the harm He kept from you and for the harm He kept you from doing; the upper hand is also a test of when to let go.",
     "lessonBn": "যে ক্ষতি আল্লাহ আপনার কাছে আসতে দেননি তার জন্য শোকর করুন, যে ক্ষতি আপনাকে করতে দেননি তার জন্যও। হাতে ক্ষমতা আসাটাও এক পরীক্ষা: কখন ছেড়ে দিতে হয়, তা জানার পরীক্ষা।"
+  },
+  "6:44": {
+    "reflectionEn": "They had been reminded, and they put the reminder behind them. Then, instead of a harder blow, the doors opened: health, money, room to breathe, all that had been shut. They were delighted, and the delight was all they looked at. In the middle of it they were taken, with nothing left to say. Allah told us this about nations long gone. He has told us nothing like it about the family doing well next door, so their ease is not mine to interpret. My own is. Open doors did not make those people forget; the forgetting came first. So when life is going well I can ask, without panic: which reminder did I set aside, and have I thanked the One who opened this?",
+    "reflectionBn": "তাদের মনে করিয়ে দেওয়া হয়েছিল, তারা সে কথা পেছনে ফেলে দিল। এরপর আরও কঠিন আঘাত নয়, খুলে গেল দরজা: সুস্থতা, টাকাপয়সা, হাঁফ ছাড়ার জায়গা, এতদিন যা কিছু বন্ধ ছিল সব। তারা খুশিতে মেতে উঠল, আর সেই খুশির বাইরে কিছুই দেখল না। ঠিক তার মাঝখানে তাদের ধরা হলো, মুখে আর কোনো কথা রইল না। এ খবর আল্লাহ দিয়েছেন বহু আগে হারিয়ে যাওয়া জাতিদের সম্পর্কে। পাশের বাড়ির সচ্ছল পরিবারটি সম্পর্কে তিনি এমন কিছু জানাননি, তাই তাদের সুখের মানে বের করা আমার কাজ নয়। আমার কাজ নিজেরটুকু নিয়ে। দরজা খোলায় তারা ভোলেনি, ভুলেছিল তার আগেই। তাই দিন যখন ভালো যায়, ঘাবড়ে না গিয়ে নিজেকে জিজ্ঞেস করতে পারি: কোন উপদেশটা সরিয়ে রেখেছি? আর যিনি এ দরজা খুললেন, তাঁকে কি শুকরিয়া জানিয়েছি?",
+    "pointsEn": [
+      "Which reminder did I once take seriously and then quietly put behind my back?",
+      "When something good reaches me, how long is it before I mention the One who gave it?",
+      "Have I ever taken a good year as proof that nothing in me needed to change?",
+      "Whose comfort have I judged in my heart, as if I had been told what it means?",
+      "What could I put right this week, while things are still easy?"
+    ],
+    "pointsBn": [
+      "কোন উপদেশটা একসময় মন দিয়ে নিয়েছিলাম, তারপর চুপচাপ পিঠের পেছনে ফেলে রেখেছি?",
+      "ভালো কিছু হাতে এলে, যিনি দিলেন তাঁর কথা মুখে আনতে আমার কত সময় লাগে?",
+      "একটা ভালো বছর কাটিয়ে কি কখনো ধরে নিয়েছি, আমার ভেতরে বদলানোর মতো কিছু নেই?",
+      "কার সুখ-স্বাচ্ছন্দ্য দেখে মনে মনে রায় দিয়েছি, যেন তার মানে আমাকে জানিয়ে দেওয়া হয়েছে?",
+      "সময়টা সহজ থাকতে থাকতে এ সপ্তাহে আমি কোন জিনিসটা শুধরে নিতে পারি?"
+    ],
+    "lessonEn": "When doors open for you, thank the One who opened them and go back to any reminder you set aside, and never read another person's comfort as a sign of Allah's anger.",
+    "lessonBn": "আপনার জন্য দরজা খুলে গেলে যিনি খুললেন তাঁর শুকরিয়া করুন, সরিয়ে রাখা উপদেশের কাছে ফিরে যান। আর অন্যের সুখকে কখনো আল্লাহর অসন্তুষ্টির চিহ্ন বলে পড়বেন না।"
   }
 };
 
