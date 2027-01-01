@@ -73863,6 +73863,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Practise the speech of the Garden now: glorify Allah before you ask, let your salam mean safety, and end what you do with His praise.",
     "lessonBn": "জান্নাতের ভাষার চর্চা এখনই শুরু করুন। চাওয়ার আগে আল্লাহর পবিত্রতা বলুন, আপনার সালামে যেন সত্যিই নিরাপত্তা থাকে, আর প্রতিটি কাজ শেষ করুন তাঁর প্রশংসায়।"
+  },
+  "10:16": {
+    "reflectionEn": "They asked for a different Book, and he was told to answer with his own life: I lived among you a lifetime before this. They had seen him young, and they had seen him reach forty. In all those years he had never claimed to bring them a word from heaven. Then he did, and the man was the same man they had always trusted. The verse does not shout at them. It points to what they already know and asks them to think. I wonder what my own years would say for me. If the people who have lived beside me were called as witnesses, and I could not choose which ones, would their memory support my words, or quietly argue against them?",
+    "reflectionBn": "তারা চেয়েছিল অন্য এক কিতাব। তাঁকে বলা হলো নিজের জীবন দিয়ে জবাব দিতে: এর আগে তো আমি তোমাদের মধ্যেই একটা জীবন কাটিয়েছি। তারা তাঁকে তরুণ দেখেছে, চল্লিশে পৌঁছাতেও দেখেছে। এত বছরে তিনি একবারও বলেননি যে আসমান থেকে কোনো কথা এনেছেন। তারপর একদিন বললেন, আর মানুষটা তখনো সেই মানুষ, যাঁকে তারা বরাবর বিশ্বাস করে এসেছে। আয়াতটি তাদের ধমক দেয় না। যা তারা আগে থেকেই জানে, সেদিকে তাকাতে বলে, ভাবতে বলে। আমার নিজের বছরগুলো আমার হয়ে কী বলবে? যারা আমার পাশে থেকেছে, তাদের যদি সাক্ষী ডাকা হয়, আর কাকে ডাকা হবে তা বেছে নেওয়ার সুযোগ আমার না থাকে, তাদের স্মৃতি কি আমার কথার পক্ষে দাঁড়াবে, নাকি চুপচাপ বিপক্ষে যাবে?",
+    "pointsEn": [
+      "If my family or colleagues were asked whether I tell the truth, what would they say without me in the room?",
+      "Which part of what I say about faith is not yet backed by how I live at home?",
+      "When a true word reaches me from someone I know to be honest, what makes me look for a reason to refuse it?",
+      "Before I trust someone with a responsibility, do I look at how they have lived, or only at how well they speak?",
+      "What small promise can I keep this week, so that my word weighs a little more than it did?"
+    ],
+    "pointsBn": [
+      "আমি ঘরে না থাকলে পরিবার বা সহকর্মীদের যদি জিজ্ঞেস করা হয় আমি সত্য বলি কি না, তারা কী বলবে?",
+      "দ্বীন নিয়ে আমি যা বলি, তার কোন অংশটা আমার ঘরের জীবনে এখনো দেখা যায় না?",
+      "যাকে সৎ বলে জানি, তার মুখে সত্য কথা শুনেও আমি কেন তা না মানার অজুহাত খুঁজি?",
+      "কাউকে দায়িত্ব দেওয়ার আগে আমি কি দেখি সে কীভাবে জীবন কাটিয়েছে, নাকি শুধু দেখি সে কত সুন্দর করে কথা বলে?",
+      "এ সপ্তাহে কোন ছোট ওয়াদাটা রাখতে পারি, যাতে আমার কথার ওজন আগের চেয়ে একটু বাড়ে?"
+    ],
+    "lessonEn": "Let your years speak before your words do. A life of honesty is evidence people can check, and a truth that comes with such evidence deserves thought, not refusal.",
+    "lessonBn": "মুখের কথার আগে নিজের জীবনকে কথা বলতে দিন। সততার জীবন এমন প্রমাণ, যা মানুষ যাচাই করতে পারে; আর এমন প্রমাণ নিয়ে আসা সত্যকে ফিরিয়ে না দিয়ে তা নিয়ে ভাবুন।"
   }
 };
 

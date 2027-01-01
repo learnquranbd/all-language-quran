@@ -1723,6 +1723,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "Answered With His Own Years",
+          "bn": "জবাব এল নিজের জীবন দিয়ে"
+        },
+        "p": [
+          {
+            "en": "In 10:15 people who did not expect to meet Allah asked for a different Qur'an, or for changes to it, and the first reply was about authority: he follows only what is revealed to him. Our verse opens with a second qul, say, and the reply turns to evidence. At-Tabari introduces it as Allah teaching His Prophet ﷺ the argument against those very askers. The demand itself is told at 10:15.",
+            "bn": "১০:১৫ আয়াতে একদল লোক, যারা আল্লাহর সাক্ষাতের আশা রাখে না, অন্য কুরআন চেয়েছিল, নয়তো এটাকেই বদলে দিতে বলেছিল। প্রথম জবাবটা ছিল এখতিয়ার নিয়ে: তাঁর কাছে যা ওহী আসে, তিনি শুধু তা-ই মেনে চলেন। আমাদের আয়াত শুরু হয় আরেকটি কুল দিয়ে, বলুন। এবার কথা ঘুরে যায় প্রমাণের দিকে। তাবারী বলেন, যারা ওই দাবি তুলেছিল, তাদের বিরুদ্ধে দলিলটা আল্লাহ এখানে তাঁর নবী ﷺ-কে শিখিয়ে দিচ্ছেন। দাবিটার কথা আছে ১০:১৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "As-Sa'di looks at the motive behind the asking. If they claimed that they only wanted the truth made clear by the signs they requested, he says, that claim was false, because Allah had already made clear signs of the kind people believe upon. So the verse sends them back to something they already had in hand. Its eighteen Arabic words fall into three steps: ten on Allah's will, six on a life lived in the open, and two that ask a question.",
+            "bn": "সা'দী তাকান এই চাওয়ার পেছনের উদ্দেশ্যের দিকে। তারা যদি বলত, যে নিদর্শন চাইছি তা দিয়ে শুধু সত্যটা পরিষ্কার হোক, এটুকুই আমাদের ইচ্ছা, তবে সে দাবি মিথ্যা। কারণ যে ধরনের নিদর্শন দেখে মানুষ ঈমান আনে, আল্লাহ তা আগেই স্পষ্ট করে দিয়েছেন। তাই যা তাদের হাতেই ছিল, আয়াতটি তাদের সেদিকেই ফিরিয়ে দেয়। আরবিতে আঠারোটি শব্দ, তিনটি ধাপ: দশটি শব্দে আল্লাহর ইচ্ছা, ছয়টি শব্দে সবার চোখের সামনে কাটানো এক জীবন, আর দুটি শব্দে একটি প্রশ্ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Had Allah Willed Otherwise",
+          "bn": "আল্লাহ অন্যরকম চাইলে"
+        },
+        "p": [
+          {
+            "en": "Law sha'a Allahu ma talawtuhu 'alaykum: had Allah willed, I would not have recited it to you. The commentators fill in what that would have meant, each at a different point. Al-Qurtubi goes back furthest: Allah would not have sent me to you, to recite the Qur'an to you. Al-Baghawi says that He would not have sent the Qur'an down to me. At-Tabari joins two links together: He would not have sent it down to me and so commanded me to recite it to you.",
+            "bn": "লাও শাআল্লাহু মা তালাওতুহু আলাইকুম: আল্লাহ চাইলে আমি তোমাদের সামনে তা তিলাওয়াত করতাম না। তেমনটা চাইলে কী হতো, মুফাসসিররা তা একেক জায়গা থেকে দেখান। কুরতুবী যান সবচেয়ে গোড়ায়: আল্লাহ আমাকে তোমাদের কাছে পাঠাতেনই না, কুরআন পড়ে শোনানোও হতো না। বাগাভী বলেন, তিনি আমার উপর কুরআন নাযিলই করতেন না। তাবারী দুটি কথা একসঙ্গে জোড়েন: তিনি তা আমার উপর নাযিল করতেন না, আর তাই তোমাদের পড়ে শোনানোর হুকুমও দিতেন না।"
+          },
+          {
+            "en": "Ibn Kathir states the other side of the same sentence: I brought you this only by Allah's permission, His will and His wish. They had spoken to the Prophet ﷺ as if he were an author who could be bargained with over his text. He answers that neither its coming nor its being recited began with him. Since 10:15 had just refused any change made from himself, the two verses close the door from both directions: he could not alter it, and he did not start it.",
+            "bn": "একই কথার অন্য পিঠটা বলেন ইবন কাসীর: আমি এটা তোমাদের কাছে এনেছি কেবল আল্লাহর অনুমতিতে, তাঁর ইচ্ছায়, তাঁর চাওয়ায়। তারা নবী ﷺ-এর সঙ্গে এমনভাবে কথা বলেছিল, যেন তিনি কোনো লেখক, যাঁর সঙ্গে লেখা নিয়ে দরকষাকষি চলে। জবাবে তিনি বলছেন, এর আসা বা পড়ে শোনানো, কোনোটাই তাঁর কাছ থেকে শুরু হয়নি। ১০:১৫ আয়াত একটু আগেই জানিয়েছে, নিজের থেকে তিনি কিছু বদলাতে পারেন না। দুই আয়াত মিলে দুই দিক থেকেই দরজা বন্ধ: বদলানোও তাঁর হাতে নেই, শুরুটাও তাঁর হাতে হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nor Made It Known",
+          "bn": "জানিয়েও দিতেন না"
+        },
+        "p": [
+          {
+            "en": "Wa-la adrakum bihi: nor would He have made it known to you. Al-Qurtubi explains the verb from ordinary use: one says that I came to know a thing, and that Allah made me know it. At-Tabari relays the same sense from Ibn 'Abbas (RA), had Allah willed He would not have taught it to you, and from ad-Dahhak, nor would Allah have made you aware of it. The verb is the one heard in wa-ma adraka, what has made you know, in 97:2 and 101:3.",
+            "bn": "ওয়ালা আদরাকুম বিহী: আর তিনি তোমাদের তা জানাতেনও না। ক্রিয়াটি কুরতুবী বোঝান রোজকার ব্যবহার থেকে: আরবিতে বলা হয়, আমি জিনিসটা জানলাম, আর বলা হয়, আল্লাহ আমাকে তা জানালেন। তাবারী একই অর্থ আনেন ইবন আব্বাস (রাঃ) থেকে: আল্লাহ চাইলে তোমাদের তা শেখাতেন না। যাহহাক থেকে আনেন: আল্লাহ তোমাদের তা টেরও পেতে দিতেন না। ৯৭:২ আর ১০১:৩ আয়াতের ওয়ামা আদরাকা, কীসে তোমাকে জানাল, সেখানেও এই একই ক্রিয়া।"
+          },
+          {
+            "en": "There is also a second reading. Al-Baghawi gives it from al-Bazzi, from Ibn Kathir the reciter, who is not the commentator of that name, and al-Qurtubi gives it too: wa-la-adrakum bihi, with the lam joined straight to the verb. The lam then affirms where the other reading negates. Al-Qurtubi explains: had Allah willed, He would have made it known to you without my reciting it to you. In one reading there would have been neither recitation nor knowledge; in the other, knowledge with no reciter. Both leave the decision with Allah.",
+            "bn": "আরেকটি কিরাআতও আছে। বাগাভী তা আনেন বাযযী থেকে, তিনি কারী ইবন কাসীর থেকে; ইনি একই নামের মুফাসসির নন। কুরতুবীও এটি উল্লেখ করেন: ওয়ালাআদরাকুম বিহী, লাম এখানে সোজা ক্রিয়ার সঙ্গে জোড়া। এক কিরাআতে যেখানে না বলা হয়, এখানে সেখানে জোর দিয়ে হ্যাঁ বলা হয়। কুরতুবী অর্থটা খুলে দেন: আল্লাহ চাইলে আমার তিলাওয়াত ছাড়াই তোমাদের তা জানিয়ে দিতেন। এক কিরাআতে তিলাওয়াতও থাকত না, জানাও হতো না। অন্যটিতে জানা হতো, শুধু পড়ে শোনানোর কেউ থাকত না। দুটিতেই ফয়সালা আল্লাহর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Lifetime Spent Among You",
+          "bn": "তোমাদের মাঝেই কাটানো জীবন"
+        },
+        "p": [
+          {
+            "en": "Fa-qad labithtu fikum 'umuran min qablihi: for I had stayed among you a lifetime before it. At-Tabari renders the verb simply as I remained. Al-Qurtubi reads 'umuran as an adverbial, a measure of time; al-Baghawi glosses it as a while, and as-Sa'di adds the word long. Before what, exactly? Before the Qur'an, says al-Qurtubi. Before the Qur'an came down, says al-Baghawi, when I had brought you nothing. At-Tabari spells out both ends: before I recited it to you, and before my Lord revealed it to me.",
+            "bn": "ফাকাদ লাবিসতু ফীকুম উমুরান মিন কাবলিহী: এর আগে তো আমি তোমাদের মাঝে একটা জীবন কাটিয়েছি। তাবারী ক্রিয়াটির অর্থ করেন সাদামাটা: আমি থেকেছি। কুরতুবীর কাছে উমুরান এখানে সময় বোঝায়, সময়ের একটা পরিমাণ। বাগাভী বলেন কিছু কাল, আর সা'দী জুড়ে দেন দীর্ঘ কথাটি। ঠিক কীসের আগে? কুরতুবী বলেন, কুরআনের আগে। বাগাভী বলেন, কুরআন নাযিলের আগে, যখন আমি তোমাদের কাছে কিছুই আনিনি। তাবারী দুটোই খুলে বলেন: তোমাদের পড়ে শোনানোর আগে, আর আমার রব আমার কাছে ওহী পাঠানোর আগে।"
+          },
+          {
+            "en": "We may add an observation. Staying and lifetime come together in one other verse, 26:18, where Pharaoh says to Musa (AS): did you not remain among us years of your life? Pharaoh recalls the shared years as something to hold against a messenger. The Prophet ﷺ recalls them as something to be examined. In our verse much rests on fikum, among you. His witnesses were the very people who were asking him for another Qur'an. The reflection on 34:46 dwells on that closeness.",
+            "bn": "এখানে আমাদের নিজেদের একটি লক্ষ করা কথা বলি। থাকা আর জীবনকাল, এই দুই শব্দ একসঙ্গে এসেছে আর একটি মাত্র আয়াতে, ২৬:১৮। সেখানে ফিরাউন মূসা (আঃ)-কে বলে: তুমি কি তোমার জীবনের বহু বছর আমাদের মাঝে কাটাওনি? একসঙ্গে কাটানো বছরগুলো ফিরাউন তোলে একজন রাসূলকে খোঁটা দিতে। নবী ﷺ সেগুলো তোলেন যাচাই করে দেখার জন্য। আমাদের আয়াতে অনেকটা ভার ফীকুম শব্দের উপর: তোমাদের মাঝে। যারা তাঁর কাছে অন্য কুরআন চাইছিল, তারাই ছিল তাঁর অতীতের সাক্ষী। এই কাছের সম্পর্কের কথা আছে ৩৪:৪৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forty Years, by Most Counts",
+          "bn": "বেশির ভাগ হিসাবে চল্লিশ বছর"
+        },
+        "p": [
+          {
+            "en": "How long was that lifetime? At-Tabari, al-Qurtubi and al-Baghawi all say forty years, and at-Tabari relays the figure from Qatada. Ibn Kathir gives forty as well, then records forty-three years from Sa'id ibn al-Musayyib, and says that the first is the sound and well-known view. The verse itself names no number. It says a lifetime, and those first listeners in Makka could do the counting for themselves, because they had lived through the same years in the same city.",
+            "bn": "সেই জীবনকাল কত বছরের? তাবারী, কুরতুবী আর বাগাভী তিনজনই বলেন চল্লিশ বছর, তাবারী সংখ্যাটি আনেন কাতাদা থেকে। ইবন কাসীরও চল্লিশ বলেন। এরপর সাঈদ ইবনুল মুসাইয়িব থেকে তেতাল্লিশ বছরের কথা উল্লেখ করে জানান, প্রথমটিই সহীহ আর প্রসিদ্ধ। আয়াতে কোনো সংখ্যা নেই। সেখানে শুধু একটা জীবনকালের কথা। মক্কার প্রথম শ্রোতারা হিসাবটা নিজেরাই করে নিতে পারত, কারণ একই শহরে ওই একই বছরগুলো তারাও পার করেছে।"
+          },
+          {
+            "en": "A narration in Sahih al-Bukhari (3902) also gives forty. None of the commentaries read here cites it on this verse, so it stands as general background: \"Narrated Ibn `Abbas: Allah's Messenger (ﷺ) started receiving the Divine Inspiration at the age of forty. Then he stayed in Mecca for thirteen years, receiving the Divine Revelation. Then he was ordered to migrate and he lived as an Emigrant for ten years and then died at the age of sixty-three (years).\" These are the words of Ibn 'Abbas (RA) about the Prophet's ﷺ life.",
+            "bn": "সহীহ বুখারীর একটি বর্ণনাতেও (৩৯০২) চল্লিশ বছরই আছে। এখানে দেখা কোনো তাফসীর এ আয়াতে সেটি আনেনি, তাই সাধারণ পটভূমি হিসেবেই রাখা হলো: \"ইবন আব্বাস থেকে বর্ণিত: চল্লিশ বছর বয়সে রাসূলুল্লাহ ﷺ-এর কাছে ওহী আসা শুরু হয়। এরপর ১৩ বছর তিনি মক্কায় থাকেন, তাঁর কাছে ওহী আসতে থাকে। তারপর তাঁকে হিজরতের হুকুম দেওয়া হয়। মুহাজির হিসেবে তিনি ১০ বছর কাটান, আর ৬৩ বছর বয়সে ইন্তেকাল করেন।\" (আমাদের অনুবাদ) নবী ﷺ-এর জীবন নিয়ে এ কথাগুলো ইবন আব্বাস (রাঃ)-এর।"
+          },
+          {
+            "en": "The reports part ways after that point. Al-Baghawi gives thirteen years in Makka, ten in Madina and a death at sixty-three; then he relays from Anas (RA) ten, ten and sixty, and calls the first better known and clearer. In al-Bukhari's text from Anas (3548) the stay in Makka is again ten years, yet the age at which Allah sent him is still forty. So these two Companions differ over the years after revelation began, and agree on the number that concerns this verse.",
+            "bn": "বর্ণনাগুলো আলাদা হয়ে যায় এর পরের বছরগুলো নিয়ে। বাগাভী বলেন, মক্কায় ১৩ বছর, মদীনায় ১০, ইন্তেকাল ৬৩ বছর বয়সে। তারপর আনাস (রাঃ) থেকে আনেন ১০, ১০ আর ৬০; আর বলেন, প্রথমটিই বেশি প্রসিদ্ধ ও বেশি স্পষ্ট। বুখারীতে আনাস (রাঃ)-এর বর্ণনাতেও (৩৫৪৮) মক্কার সময় ১০ বছর, কিন্তু আল্লাহ তাঁকে যে বয়সে পাঠান তা সেই চল্লিশই। তাহলে ওহী শুরুর পরের বছর নিয়ে এই দুই সাহাবীর কথা আলাদা, অথচ যে সংখ্যাটি এ আয়াতের জন্য দরকার, তাতে দুজনে একমত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Rehearsal in Forty Years",
+          "bn": "চল্লিশ বছরে কোনো মহড়া নেই"
+        },
+        "p": [
+          {
+            "en": "What do those years prove? At-Tabari hears two arguments in them. If I were a man to claim words that were not mine, I would have done so in the days of my youth, before the time at which I recited this to you. And had nothing been revealed to me, with a command to recite it, I had every room to avoid making enemies of you. Put plainly, a man does not invent a message in order to lose the goodwill of his own city.",
+            "bn": "এই বছরগুলো কী প্রমাণ করে? তাবারী এখানে দুটি যুক্তি শোনেন। যে কথা আমার নয় তা নিজের বলে চালানোর লোক হলে আমি তা করতাম যৌবনের দিনগুলোতেই, তোমাদের এটা পড়ে শোনানোর অনেক আগে। আর আমার কাছে যদি ওহী না আসত, পড়ে শোনানোর হুকুম না থাকত, তবে তোমাদের শত্রু বানানো এড়ানোর যথেষ্ট সুযোগ আমার ছিল। সোজা কথায়, নিজের শহরের ভালোবাসা হারানোর জন্য কেউ বাণী বানায় না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an puts the first argument in terms of skill. In forty years they had never heard him composing poetry or writing prose, and a man able to produce speech like this would have shown some of it in all that time. As-Sa'di adds that he was unlettered, neither reading nor writing, neither studying nor learning from anyone, and has him say that this had never even crossed his mind. Then he brought them a Book that left the eloquent powerless. 29:48 argues from the same fact, and the reflection on 25:4 takes it up.",
+            "bn": "প্রথম যুক্তিটা মাআরিফুল কুরআন বলে দক্ষতার দিক থেকে। চল্লিশ বছরে তারা কখনো তাঁকে কবিতা বাঁধতে বা গদ্য লিখতে শোনেনি। এমন বাণী রচনার ক্ষমতা কারও থাকলে এত দিনে তার কিছু না কিছু প্রকাশ পেতই। সা'দী যোগ করেন, তিনি ছিলেন উম্মী; পড়তেন না, লিখতেন না, কারও কাছে পাঠও নেননি। সা'দীর ভাষায় তিনি যেন বলছেন, এ কথা আমার মনেও কখনো আসেনি। তারপর তিনি এমন এক কিতাব আনলেন, যার সামনে বাকপটুরাও অক্ষম। ২৯:৪৮ আয়াতের যুক্তিও দাঁড়ায় এই একই সত্যের উপর, আর ২৫:৪ আয়াতের আলোচনায় তা আছে।"
+          },
+          {
+            "en": "Ibn Kathir sets two proofs side by side. You are unable to produce anything to rival it; and you have known my truthfulness and trustworthiness from the time I grew up among you until Allah sent me, with nothing you could find to hold against me. One proof looks at the Book, the other at the man who carried it. As-Sa'di asks for both to be weighed together: had they put their minds to work and pondered his state and the state of this Book, they would have been certain of its truth beyond doubt.",
+            "bn": "ইবন কাসীর দুটি প্রমাণ পাশাপাশি রাখেন। এর মোকাবিলায় কিছু আনতে তোমরা অক্ষম। আর তোমাদের মাঝে বড় হওয়া থেকে শুরু করে আল্লাহ আমাকে পাঠানো পর্যন্ত আমার সত্যবাদিতা আর আমানতদারি তোমরা জানো, দোষ ধরার মতো কিছুই পাওনি। একটি প্রমাণ কিতাবের দিকে তাকায়, অন্যটি কিতাব নিয়ে আসা মানুষটির দিকে। সা'দী দুটোকে একসঙ্গে মেপে দেখতে বলেন: তারা যদি মাথা খাটাত, তাঁর অবস্থা আর এই কিতাবের অবস্থা নিয়ে ভাবত, তবে এর সত্যতা নিয়ে এমন নিশ্চিত হতো যে সন্দেহের জায়গাই থাকত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Would I Disobey Him Now",
+          "bn": "এখন কি তাঁর নাফরমানি করব"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records another way to hear the clause, introduced only with the words it is said. I stayed among you through the span of my youth and did not disobey Allah. Do you want me now, when I have reached forty, to go against Allah's command and change what He sends down to me? Heard this way, the lifetime is evidence of obedience more than of authorship, and the sentence leans back towards 10:15, where a change was exactly what they had asked for.",
+            "bn": "কথাটা শোনার আরেকটি ধরনও কুরতুবী উল্লেখ করেন, কার মত তা না বলে, শুধু 'বলা হয়' দিয়ে। আমি যৌবনের পুরোটা তোমাদের মাঝে কাটিয়েছি, আল্লাহর নাফরমানি করিনি। এখন চল্লিশে পৌঁছে তোমরা কি চাও আমি আল্লাহর হুকুমের বিরুদ্ধে যাই, তিনি আমার উপর যা নাযিল করেন তা বদলে দিই? এভাবে শুনলে ওই জীবনকাল কিতাবটা কার, তার চেয়ে বেশি প্রমাণ দেয় তাঁর আনুগত্যের। তখন বাক্যটা আবার ১০:১৫ আয়াতের দিকে ঝুঁকে পড়ে, কারণ সেখানে তারা ঠিক এই বদলটাই চেয়েছিল।"
+          },
+          {
+            "en": "His first explanation agrees with the others: before the Qur'an you knew me for truthfulness and trust, neither reading nor writing, and then I came to you with miracles. He sets the second after it and does not say which he prefers. Side by side, they answer two different suspicions. In the first, the years show where this Book could not have come from. In the second, they show what this man would never do to it.",
+            "bn": "তাঁর প্রথম ব্যাখ্যাটাই অন্যদের সঙ্গে মেলে: কুরআনের আগে তোমরা আমাকে সত্যবাদী আর আমানতদার বলে চিনতে, আমি পড়তাম না, লিখতাম না; তারপর আমি তোমাদের কাছে মুজিযা নিয়ে এলাম। দ্বিতীয়টি তিনি এর পরে রাখেন, কোনটি তাঁর পছন্দ তা বলেন না। পাশাপাশি রাখলে দুটি ব্যাখ্যা দুটি আলাদা সন্দেহের জবাব দেয়। প্রথমটিতে বছরগুলো দেখায়, এই কিতাব কোথা থেকে আসতে পারে না। দ্বিতীয়টিতে দেখায়, এই মানুষটি এর সঙ্গে কী কখনো করবেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Opponents Who Could Not Deny It",
+          "bn": "বিরোধীরাও যা অস্বীকার করেনি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir calls a witness from the other camp: Abu Sufyan, questioned by Heraclius at a time when he still led the opposition to the Prophet ﷺ. Had they suspected him of lying before he said what he said? He answered no, and Ibn Kathir remarks that even so he admitted the truth. The account is in Sahih al-Bukhari (7); it is told at 10:15 and quoted at 26:125.",
+            "bn": "ইবন কাসীর সাক্ষী ডাকেন অন্য শিবির থেকে। আবু সুফিয়ান তখনো নবী ﷺ-এর বিরোধীদের নেতা, আর হিরাক্লিয়াস তাঁকে প্রশ্ন করছেন। এ কথা বলার আগে তোমরা কি তাঁকে মিথ্যাবাদী বলে সন্দেহ করতে? তিনি বললেন, না। ইবন কাসীর বলেন, বিরোধী হয়েও তিনি সত্যটা স্বীকার করেছিলেন। ঘটনাটি সহীহ বুখারীতে (৭) আছে; ১০:১৫ আয়াতের আলোচনায় তা বলা হয়েছে, আর ২৬:১২৫ আয়াতের আলোচনায় আছে উদ্ধৃতি।"
+          },
+          {
+            "en": "The scene on as-Safa, told at 26:214, runs in the same order: first he asked Quraysh whether they would believe him, and only then did he warn them. Yet knowing that a man is truthful did not bring everyone to believe him, and the verse speaks to that gap. It addresses particular people in Makka about what they themselves had seen. It passes no verdict on any living person or community, and it licenses no contempt for those who do not believe today, many of whom have never been told about this life at all.",
+            "bn": "২৬:২১৪ আয়াতের আলোচনায় সাফা পাহাড়ের যে ঘটনা, তার ক্রমও এমনই। আগে তিনি কুরাইশকে জিজ্ঞেস করেছিলেন তারা তাঁকে বিশ্বাস করবে কি না, তারপর সাবধান করেছিলেন। তবু একজন মানুষকে সত্যবাদী বলে জানা সবাইকে ঈমান পর্যন্ত নিয়ে যায়নি। আয়াতটি কথা বলে ঠিক এই ফাঁকটুকু নিয়ে। মক্কার নির্দিষ্ট কিছু মানুষকে বলা হচ্ছে তাদের নিজের চোখে দেখা কথা। আজকের কোনো মানুষ বা সম্প্রদায়ের উপর এ আয়াত কোনো রায় দেয় না। যারা আজ ঈমান আনেনি, তাদের তুচ্ছ করার অনুমতিও দেয় না। তাদের অনেকে তো এই জীবনের কথা কখনো শোনেইনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Past Can Vouch For",
+          "bn": "অতীত যার সাক্ষ্য দিতে পারে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an draws a standing rule from the argument. When a post of responsibility has to be filled, look through the record of the person's past life. If they were truthful and trustworthy, the same can be expected of them later; if nothing shows it, relying on their claims alone is not wise. This is Ma'arif's inference, about care in handing over a trust. It is no licence to dig up what people have repented of: 25:70 speaks of Allah replacing their evil deeds with good.",
+            "bn": "এই যুক্তি থেকে মাআরিফুল কুরআন একটি স্থায়ী নিয়ম বের করে। দায়িত্বের কোনো পদে কাউকে বসাতে হলে তার অতীত জীবনটা দেখে নিন। সে সত্যবাদী আর আমানতদার হয়ে থাকলে সামনেও তেমনটাই আশা করা যায়। আর তার কোনো প্রমাণ না থাকলে শুধু মুখের দাবিতে ভরসা করা বুদ্ধির কাজ নয়। নিয়মটি মাআরিফের নিজের সিদ্ধান্ত, আর কথাটা আমানত তুলে দেওয়ার সময়ের সতর্কতা নিয়ে। মানুষ যে গুনাহ থেকে তওবা করেছে, তা খুঁড়ে বের করার অনুমতি যেন এটা না হয়ে যায়। ২৫:৭০ আয়াতে তো আছে, যারা তওবা করে, আল্লাহ তাদের মন্দ কাজগুলো নেকি দিয়ে বদলে দেন।"
+          },
+          {
+            "en": "A-fa-la ta'qilun: will you not reason? Ibn Kathir hears in it: have you no minds by which to know truth from falsehood? The Muyassar hears: will you not use your minds, pondering and reflecting? The same two words close thirteen verses of the Qur'an, 2:44 and 11:51 among them. Here they are put to people who carried the evidence in their own memory. They had only to let what they knew about the man bear on what they said about the Book.",
+            "bn": "আফালা তাকিলূন: তবু কি তোমরা বুঝবে না? ইবন কাসীর এতে শোনেন: সত্য আর মিথ্যা আলাদা করার মতো বিবেক কি তোমাদের নেই? মুয়াসসার শোনে: চিন্তাভাবনা করে তোমরা কি বিবেকটা কাজে লাগাবে না? এই দুটি শব্দেই শেষ হয় কুরআনের তেরোটি আয়াত, তার মধ্যে ২:৪৪ আর ১১:৫১ আছে। এখানে প্রশ্নটা এমন মানুষদের কাছে, যাদের প্রমাণ জমা ছিল নিজেদের স্মৃতিতেই। মানুষটি সম্পর্কে যা জানে, কিতাব নিয়ে কথা বলার সময় সেটুকু হিসাবে ধরলেই হতো।"
+          },
+          {
+            "en": "The question can be turned on oneself. No one after him ﷺ brings revelation, and no one else's life is a proof as his was. Still, the people who hear us speak about the Qur'an have often watched us first. What would those who have shared my home or my workplace say about my word? Is there a promise I can keep today, or an untruth I can put right, so that what I say and how I have lived stop contradicting each other?",
+            "bn": "প্রশ্নটা নিজের দিকেও ঘোরানো যায়। তাঁর ﷺ পরে আর কারও কাছে ওহী আসে না, আর কারও জীবনও তাঁর জীবনের মতো দলিল নয়। তবু আমরা যখন কুরআনের কথা বলি, শ্রোতারা অনেক সময় আগে থেকেই আমাদের দেখে এসেছে। যারা আমার সঙ্গে এক ঘরে থেকেছে বা এক জায়গায় কাজ করেছে, আমার কথার দাম নিয়ে তারা কী বলবে? আজ কি এমন কোনো ওয়াদা আছে যা রাখতে পারি, এমন কোনো অসত্য আছে যা শুধরে নিতে পারি, যাতে আমার মুখের কথা আর কাটানো জীবন একে অন্যের বিপক্ষে না যায়?"
+          }
+        ]
+      }
+    ]
+  },
   "10:17": {
     "sections": [
       {
