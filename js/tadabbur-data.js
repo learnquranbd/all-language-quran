@@ -74023,6 +74023,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Feeling the weight of a hard day is no failure. Say so honestly, and let your worry go to the people who need your protection, not turn you away from them.",
     "lessonBn": "কঠিন দিনের ভার টের পাওয়া ব্যর্থতা নয়। সহজভাবে তা বলুন, আর আপনার দুশ্চিন্তা যেন যাদের আগলে রাখা দরকার তাদেরই জন্য হয়, তাদের থেকে মুখ ফেরানোর কারণ না হয়।"
+  },
+  "27:8": {
+    "reflectionEn": "He has walked through the cold for an ember and a word about the road. He reaches the fire, and a voice speaks. It does not begin with an order, or even with his name. It begins with blessing: blessed is whoever is at the fire and whoever is around it. Then, in the same breath, it lifts his mind above everything he can see: exalted is Allah, Lord of the worlds. The flame is in front of him, but his Lord is not like the flame, nor like anything He made. I also arrive with small needs and a mind full of pictures. Do I notice the blessing before I ask? And when my imagination runs out, do I let it rest in saying subhan Allah?",
+    "reflectionBn": "শীতের রাতে তিনি হেঁটে এসেছেন একটু আগুন আর পথের একটা খবরের আশায়। আগুনের কাছে পৌঁছাতেই একটি ডাক এলো। সে ডাকের শুরুতে কোনো আদেশ নেই, তাঁর নামও নেই। শুরু হলো বরকতের কথা দিয়ে: বরকতময় যে আগুনের মধ্যে আছে আর যে আছে তার চারপাশে। সঙ্গে সঙ্গেই কথাটা তাঁর মনকে তুলে নিল চোখের সামনের সবকিছুর উপরে: পবিত্র আল্লাহ, জগৎসমূহের রব। শিখাটা সামনেই জ্বলছে, কিন্তু তাঁর রব শিখার মতো নন, নিজের সৃষ্টি করা কোনো কিছুর মতোই নন। আমিও তো ছোট ছোট প্রয়োজন আর মাথাভরা কল্পনা নিয়ে হাজির হই। চাওয়ার আগে কি বরকতটুকু আমার চোখে পড়ে? আর কল্পনা যেখানে ফুরিয়ে যায়, সেখানে কি আমি সুবহানাল্লাহ বলে থামতে পারি?",
+    "pointsEn": [
+      "What small, practical need am I walking towards today, and am I open to Allah giving me more than I went for?",
+      "Before I list what I still lack, which blessing already around me can I name?",
+      "When I think about Allah, what picture do I need to put down and replace with subhan Allah?",
+      "Is there a place or an object I treat as if it could help me by itself, when every blessing in it comes from Allah?",
+      "When I have something hard to tell someone, do I begin with a kind word, or go straight to the demand?"
+    ],
+    "pointsBn": [
+      "আজ কোন ছোটখাটো দরকারে আমি পা বাড়াচ্ছি? যা চাইতে যাচ্ছি, আল্লাহ তার চেয়ে বেশি দিলে তা নিতে কি আমার মন তৈরি?",
+      "কী কী নেই সেই হিসাব করার আগে, আমার চারপাশে এখনই আছে এমন কোন বরকতের নাম আমি বলতে পারি?",
+      "আল্লাহর কথা ভাবতে গিয়ে মনে কোন ছবি এসে যায়, যা সরিয়ে রেখে আমার সুবহানাল্লাহ বলা দরকার?",
+      "এমন কোনো জায়গা বা জিনিস কি আছে, যা নিজেই আমার উপকার করতে পারে বলে আমি ধরে নিই, অথচ তার সব বরকত আল্লাহর দেওয়া?",
+      "কাউকে কঠিন কিছু বলার থাকলে আমি কি ভালো একটা কথা দিয়ে শুরু করি, নাকি সোজা দাবিতে চলে যাই?"
+    ],
+    "lessonEn": "Bring Allah your ordinary needs and notice the blessing He gives first. When your mind reaches for a picture of Him, put it down and say subhan Allah.",
+    "lessonBn": "রোজকার প্রয়োজন নিয়েই আল্লাহর দিকে আসুন, আর তিনি আগে যে বরকত দেন তা খেয়াল করুন। মন তাঁর কোনো ছবি আঁকতে চাইলে তা সরিয়ে রেখে বলুন সুবহানাল্লাহ।"
   }
 };
 

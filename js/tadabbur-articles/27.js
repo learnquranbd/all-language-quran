@@ -727,6 +727,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "Brighter Flame, Greener Tree",
+          "bn": "আগুন যত জ্বলে, গাছ তত সবুজ"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma ja'aha: so when he came to it. At-Tabari spells it out: when Musa (AS) came to the fire he had perceived. In 27:7 he set out for news of the road and a brand to warm his family, and the reflection on that verse walks with him. Now the distance is gone. Ibn Kathir says he reached a tremendous and awesome sight: a fire blazing in a green tree, the fire growing only brighter and the tree only greener and fresher. He raised his head, and its light reached up to the clouds.",
+            "bn": "ফালাম্মা জাআহা: তারপর যখন সে তার কাছে এলো। তাবারী কথাটা খুলে বলেন: মূসা (আঃ) যখন তাঁর দেখা সেই আগুনের কাছে এলেন। ২৭:৭ আয়াতে তিনি বেরিয়েছিলেন পথের খবর আর পরিবারকে গরম রাখার মতো একটু আগুনের জন্য, সে পথটুকুর কথা ওই আয়াতের আলোচনায় আছে। এবার আর দূরত্ব নেই। ইবন কাসীর বলেন, তিনি এসে দেখলেন বিরাট, গা শিউরে ওঠা এক দৃশ্য: সবুজ গাছে আগুন দাউ দাউ করছে, আগুন কেবল আরও উজ্জ্বল হচ্ছে, আর গাছ কেবল আরও সবুজ ও সতেজ হচ্ছে। মাথা তুলে দেখলেন, তার আলো গিয়ে ঠেকেছে আকাশের মেঘে।"
+          },
+          {
+            "en": "Al-Qurtubi, who mentions Wahb ibn Munabbih as he opens the passage, tells it in closer detail. Musa (AS) stopped near the fire and reached out with a bundle in his hand to take a light from it. It leaned towards him, and he drew back in fear. So it went on, until it was clear that this fire was under command, though he did not know whose. None of the commentaries read here traces these details to the Prophet ﷺ. They are scenery passed on by early narrators; nothing here rests on them.",
+            "bn": "কুরতুবী এ আলোচনার শুরুতে ওয়াহব ইবন মুনাব্বিহের নাম নেন, তারপর দৃশ্যটা আরও কাছ থেকে বলেন। মূসা (আঃ) আগুনের কাছে এসে থামলেন, আর হাতের এক গোছা খড়কুটো বাড়িয়ে তা থেকে আগুন ধরাতে চাইলেন। আগুন তাঁর দিকে ঝুঁকে এলো, তিনি ভয়ে পিছিয়ে গেলেন। এভাবেই চলল, শেষে বোঝা গেল এ আগুন কারও হুকুমে চলছে, তবে কার হুকুমে তা তিনি জানতেন না। এখানে পড়া কোনো তাফসীরই এসব খুঁটিনাটি নবী ﷺ পর্যন্ত পৌঁছায় না। এগুলো আগের যুগের বর্ণনাকারীদের বলা দৃশ্য, এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Blessing First, the Name Second",
+          "bn": "আগে বরকত, পরে পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Nudiya: he was called. The verb is passive, and for the moment the caller is not stated. Al-Qurtubi supplies Him: Allah called him, as He says in 19:52, We called him from the right side of the mount. As-Sa'di and al-Muyassar say the same. The words of introduction come only in the next verse, O Musa, it is I, Allah, the Mighty, the Wise, and the reflection on 27:9 and 27:10 treats them. Here the call has not yet addressed him by name.",
+            "bn": "নূদিয়া: তাকে ডাকা হলো। কে ডাকলেন, এ মুহূর্তে আয়াত তা বলে না। কুরতুবী বলে দেন: আল্লাহ তাঁকে ডাকলেন, যেমন ১৯:৫২ আয়াতে তিনি বলেছেন, আমি তাকে ডাকলাম তূরের ডান পাশ থেকে। সা'দী আর মুয়াসসারও একই কথা বলেন। পরিচয়ের বাক্যটি আসে ঠিক পরের আয়াতে: হে মূসা, আমিই আল্লাহ, মহাপরাক্রমশালী, প্রজ্ঞাময়। ২৭:৯ ও ২৭:১০ আয়াতের আলোচনায় তার কথা আছে। এখানে ডাক এখনো তাঁকে নাম ধরে সম্বোধন করেনি।"
+          },
+          {
+            "en": "Set the tellings side by side and this one stands out. In 20:11 and 20:12 the call opens with O Musa, then I am your Lord. In 28:30 it opens with O Musa, then I am Allah, Lord of the worlds. Here two other sentences come first: a blessing on whoever is at the fire and around it, and a declaration that Allah is exalted. Ma'arif al-Qur'an reads all three as one event, and suggests the call may have been repeated in different words.",
+            "bn": "কুরআনের তিন জায়গার বর্ণনা পাশাপাশি রাখলে এখানকারটি আলাদা করে চোখে পড়ে। ২০:১১ ও ২০:১২ আয়াতে ডাক শুরু হয় হে মূসা বলে, তারপর আমি তোমার রব। ২৮:৩০ আয়াতেও শুরুতে হে মূসা, তারপর আমি আল্লাহ, জগৎসমূহের রব। এখানে তার আগে এসেছে আরও দুটি বাক্য: আগুনে ও তার চারপাশে যে আছে তার জন্য বরকতের কথা, আর আল্লাহর পবিত্রতার ঘোষণা। মাআরিফুল কুরআনের মতে তিনটি একই ঘটনা। ডাকটা হয়তো নানা শব্দে বারবার এসেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Burika, a Greeting of Honour",
+          "bn": "বূরিকা, সম্মানের সম্ভাষণ"
+        },
+        "p": [
+          {
+            "en": "Burika means is blessed. At-Tabari notices that the verse says burika man, blessed is whoever, without the small word fi that many speakers would put between them. He explains it by usage: the Arabs say barakaka Allah and they say baraka fika. Al-Qurtubi quotes ath-Tha'labi counting four such forms, and al-Baghawi says they carry one meaning, so nothing hidden hangs on the missing word. At-Tabari also relays a gloss from Ibn 'Abbas (RA) on burika in this verse: quddisa, is hallowed. That gloss matters for one of the readings below.",
+            "bn": "বূরিকা মানে বরকতময় করা হয়েছে। তাবারী লক্ষ করেন, আয়াতে আছে বূরিকা মান, মাঝখানে ফী শব্দটি নেই, অথচ অনেকে তা বসিয়েই কথাটা বলে। তাঁর ব্যাখ্যা ভাষার চল থেকে: আরবরা বারাকাকাল্লাহও বলে, আবার বারাকা ফীকাও বলে। কুরতুবী সা'লাবীর বরাতে এমন চারটি রূপ গুনে দেন, আর বাগাভী বলেন সবগুলোর অর্থ একই। তাই ওই শব্দটি না থাকার মধ্যে লুকানো কোনো অর্থ নেই। তাবারী এ আয়াতের বূরিকা শব্দের আরেকটি অর্থও আনেন ইবন আব্বাস (রাঃ) থেকে: কুদ্দিসা, পবিত্র ঘোষিত। নিচের একটি ব্যাখ্যায় এ অর্থটি কাজে লাগবে।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi also hear a greeting in it. On the view that Musa (AS) shares in the blessing, they say, this is a salutation from Allah to him, as He greeted Ibrahim (AS) on the tongues of the angels who came into his home: the mercy of Allah and His blessings be upon you, people of the house (11:73). Al-Qurtubi adds that it was a mark of honour. Before he is told to throw down his staff, and before he is sent to anyone, the traveller is welcomed.",
+            "bn": "বাগাভী ও কুরতুবী এতে একটি সম্ভাষণও শুনতে পান। মূসা (আঃ) এ বরকতের অংশীদার, এই মত ধরে তাঁরা বলেন, এ হলো আল্লাহর পক্ষ থেকে তাঁকে অভিবাদন। ইবরাহীম (আঃ)-কেও আল্লাহ এভাবেই সম্ভাষণ জানিয়েছিলেন তাঁর ঘরে আসা ফেরেশতাদের মুখে: তোমাদের উপর আল্লাহর রহমত ও তাঁর বরকত, হে ঘরের লোকেরা (১১:৭৩)। কুরতুবী যোগ করেন, এতে তাঁকে সম্মানও দেওয়া হলো। লাঠি ফেলার আদেশ আসেনি, কারও কাছে পাঠানোও হয়নি, তার আগেই পথিককে স্বাগত জানানো হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Answers to One Who",
+          "bn": "কে আছে আগুনে, তিন জবাব"
+        },
+        "p": [
+          {
+            "en": "Who is in the fire, and who is around it? Al-Baghawi reports what he calls the view of most commentators: those in it are angels, since the light Musa (AS) saw held angels whose voices hummed with hallowing and glorifying, and the one around it is Musa, who stood close by. Others turn it round: Musa is the one in it and the angels are around it, just as a man is said to have reached a house when he is only near. Ma'arif al-Qur'an gives that second view from Ibn 'Abbas (RA), Mujahid and 'Ikrima.",
+            "bn": "আগুনের মধ্যে কে, আর চারপাশেই বা কে? বাগাভী একটি মতকে বলেন অধিকাংশ মুফাসসিরের মত: মধ্যে আছেন ফেরেশতারা, কারণ মূসা (আঃ) যে আলো দেখেছিলেন তাতে ছিলেন ফেরেশতারা, তাঁদের তাসবীহ ও পবিত্রতা ঘোষণার গুঞ্জন উঠছিল; আর চারপাশে যিনি, তিনি মূসা, কারণ তিনি কাছেই দাঁড়িয়ে ছিলেন। কেউ কেউ উল্টো করে বলেন: মধ্যে মূসা, চারপাশে ফেরেশতারা। বাড়ির কাছাকাছি এলেই তো বলা হয়, লোকটা বাড়ি পৌঁছে গেছে। মাআরিফুল কুরআন এই দ্বিতীয় মতটি আনে ইবন আব্বাস (রাঃ), মুজাহিদ ও ইকরিমা থেকে।"
+          },
+          {
+            "en": "A second answer gives the blessing to the fire itself. At-Tabari relays it from Mujahid and says Ibn 'Abbas said likewise. Al-Baghawi compares 28:30, where the spot is called blessed: here the fire is called blessed in the same way. As-Sa'di and al-Muyassar speak of the place. Allah told Musa (AS) that this was a hallowed and blessed site, and as-Sa'di says what its blessing was: that Allah made it the place where He spoke to Musa, called him and sent him.",
+            "bn": "দ্বিতীয় জবাবে বরকতটা আগুনেরই। তাবারী এটি আনেন মুজাহিদ থেকে, আর বলেন ইবন আব্বাসও তা-ই বলেছেন। বাগাভী ২৮:৩০ আয়াতের সঙ্গে মিলিয়ে দেখান: সেখানে জায়গাটিকে বরকতময় বলা হয়েছে, এখানে তেমনি আগুনকে। সা'দী ও মুয়াসসার কথা বলেন স্থানটি নিয়ে। আল্লাহ মূসা (আঃ)-কে জানালেন, এ জায়গা পবিত্র ও বরকতময়। সে বরকত কী, সা'দী তা-ও বলে দেন: আল্লাহ এ জায়গাকেই বেছে নিলেন মূসার সঙ্গে কথা বলা, তাঁকে ডাকা আর তাঁকে রাসূল করে পাঠানোর জন্য।"
+          },
+          {
+            "en": "A third answer comes first in at-Tabari: Allah meant Himself, and the fire was His light. Al-Baghawi and al-Qurtubi report it from Ibn 'Abbas, Sa'id ibn Jubayr and al-Hasan, with burika read as hallowed. Al-Baghawi explains it at once: in the sense that He called Musa (AS) from it and let him hear His speech from its direction. It does not mean that a flame held Him, as the section after next shows. So Ibn 'Abbas is cited for all three answers. The commentators pass them on side by side, and this article does not choose.",
+            "bn": "তৃতীয় জবাবটি তাবারী এনেছেন সবার আগে: আল্লাহ এখানে নিজের কথাই বলেছেন, আর আগুন ছিল তাঁর নূর। বাগাভী ও কুরতুবী এ মত আনেন ইবন আব্বাস, সাঈদ ইবন জুবাইর ও হাসান বসরী থেকে, যেখানে বূরিকার অর্থ পবিত্র। বাগাভী সঙ্গে সঙ্গে ব্যাখ্যা দেন: অর্থাৎ তিনি সেখান থেকে মূসা (আঃ)-কে ডেকেছেন আর সেদিক থেকে নিজের কথা তাঁকে শুনিয়েছেন। কোনো শিখা তাঁকে ধারণ করেছিল, কথাটির মানে তা নয়; এক অংশ পরেই তা আসছে। দেখা যাচ্ছে, তিনটি জবাবেই ইবন আব্বাসের নাম আছে। তাফসীরকারেরা মতগুলো পাশাপাশি রেখে গেছেন, এ লেখাও কোনোটি বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Was It Flame or Radiance?",
+          "bn": "শিখা ছিল, নাকি দীপ্তি?"
+        },
+        "p": [
+          {
+            "en": "A related question is what Musa (AS) was looking at. Ibn Kathir relays from Ibn 'Abbas (RA) and others that it was not a fire but a light, glowing, and from Ibn 'Abbas in one report that it was the light of the Lord of the worlds. Al-Baghawi says it is called fire because Musa took it for fire, and al-Qurtubi, who gives the same reason, adds that the Arabs use either word in place of the other. On this view the verse names what the traveller thought he had found.",
+            "bn": "এর সঙ্গে জড়িয়ে আছে আরেকটি প্রশ্ন: মূসা (আঃ) আসলে কী দেখছিলেন? ইবন কাসীর ইবন আব্বাস (রাঃ) ও অন্যদের থেকে আনেন, তা আগুন ছিল না, ছিল জ্বলজ্বলে এক আলো। ইবন আব্বাসের এক বর্ণনায় আছে, তা ছিল জগৎসমূহের রবের নূর। বাগাভী বলেন, আগুন শব্দটি এসেছে কারণ মূসা একে আগুনই ভেবেছিলেন। কুরতুবীও একই কারণ দেখান, আর যোগ করেন যে আরবরা শব্দ দুটির একটির জায়গায় অন্যটি বলে। এ মতে পথিক যা পেয়েছেন বলে ভেবেছিলেন, আয়াত সেই নামটিই নিচ্ছে।"
+          },
+          {
+            "en": "Others kept the word as it stands. At-Tabari reports a group who said that it means fire and not light, and he cites Sa'id ibn Jubayr, who counts several veils, a veil of fire among them, and says this was the fire from which Musa (AS) was called. Al-Baghawi and al-Qurtubi give his view briefly: it was fire, the very thing. This list of veils is Sa'id's own saying, not a hadith.",
+            "bn": "অন্যরা শব্দটিকে যেমন আছে তেমনই রাখেন। তাবারী এমন এক দলের কথা জানান, যাঁদের মতে এখানে আগুন মানে আগুনই, আলো নয়। প্রমাণ হিসেবে তিনি আনেন সাঈদ ইবন জুবাইরের কথা। সাঈদ কয়েকটি পর্দার নাম করেন, তার একটি আগুনের পর্দা, আর বলেন এ সেই আগুন যেখান থেকে মূসা (আঃ)-কে ডাকা হয়েছিল। বাগাভী ও কুরতুবী তাঁর মতটি ছোট করে বলেন: তা হুবহু আগুনই ছিল। পর্দার এ তালিকা সাঈদের নিজের কথা, হাদীস নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing He Made Contains Him",
+          "bn": "কোনো সৃষ্টি তাঁকে ধরে না"
+        },
+        "p": [
+          {
+            "en": "Whichever answer is taken, the verse closes the door on one mistake by itself: and exalted is Allah, Lord of the worlds. Ibn Kathir opens out the sentence. Allah does what He wills, and nothing among His creatures resembles Him. Nothing He has made encompasses Him, and neither the earth nor the heavens enclose Him. He is the High, the Great, distinct from all He created. Al-Qurtubi says, of the third answer, that Allah made Himself known to Musa (AS) by His signs and His speech from the fire, not that He was confined.",
+            "bn": "যে জবাবই নেওয়া হোক, একটি ভুলের দরজা আয়াত নিজেই বন্ধ করে দেয়: আর পবিত্র আল্লাহ, জগৎসমূহের রব। ইবন কাসীর বাক্যটি খুলে বলেন। আল্লাহ যা চান তা-ই করেন, তাঁর সৃষ্টির কোনো কিছুই তাঁর মতো নয়। তাঁর বানানো কিছুই তাঁকে ঘিরে রাখতে পারে না, আসমান-জমিনও তাঁকে বেষ্টন করে না। তিনি সুউচ্চ, মহান, সব সৃষ্টি থেকে আলাদা। তৃতীয় জবাবটি প্রসঙ্গে কুরতুবী বলেন, আল্লাহ মূসা (আঃ)-এর কাছে নিজেকে জানিয়েছেন আগুনের দিক থেকে আসা নিদর্শন আর কথা দিয়ে; তিনি সেখানে আবদ্ধ ছিলেন, তা নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an argues the same from another side. Fire is created, and the Creator does not enter into what He creates, so the report from Ibn 'Abbas (RA) cannot be taken that way. Nor did Musa (AS) see his Lord here, it says, for he later asked, show me Yourself, and was told, you will not see Me (7:143). The reader can take a plain limit from this. The verse gives no one leave to worship a fire, a tree or a place, or to picture Allah, and it passes no judgement on any person living today.",
+            "bn": "মাআরিফুল কুরআন একই কথা বলে অন্য দিক থেকে। আগুন তো সৃষ্টি, আর স্রষ্টা নিজের সৃষ্টির ভেতরে ঢুকে যান না। কাজেই ইবন আব্বাস (রাঃ)-এর বর্ণনাকে সেই অর্থে নেওয়া যায় না। মূসা (আঃ) এখানে তাঁর রবকে দেখেনওনি। পরে তিনি তো নিজেই চেয়েছিলেন, আমাকে দেখা দিন, আর জবাব পেয়েছিলেন, তুমি আমাকে দেখতে পাবে না (৭:১৪৩)। পাঠকের জন্য সীমাটা এখানে পরিষ্কার। আগুন, গাছ বা কোনো জায়গার ইবাদত করার কিংবা আল্লাহর ছবি কল্পনা করার অনুমতি এ আয়াত কাউকে দেয় না। আজকের কোনো জীবিত মানুষের উপর কোনো রায়ও দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Narrator Recites This Verse",
+          "bn": "বর্ণনাকারীর মুখে এই আয়াত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and al-Qurtubi both bring a hadith of Abu Musa al-Ash'ari (RA) here. Its tie to the verse is a narrator's recitation. In Ibn Majah (196), who gives no grading, Abu 'Ubayda passes on the words of the Prophet ﷺ from Abu Musa and then recites: blessed is whoever is in the fire and whoever is around it, to the end of the verse. So the link is Abu 'Ubayda's, and the report does not say that the verse came down about it.",
+            "bn": "ইবন কাসীর ও কুরতুবী দুজনেই এখানে আবু মূসা আশআরী (রাঃ)-এর একটি হাদীস আনেন। আয়াতের সঙ্গে হাদীসটির যোগ এক বর্ণনাকারীর তিলাওয়াতে। ইবন মাজাহর বর্ণনায় (১৯৬), যার কোনো মান তিনি বলেননি, আবু উবাইদা আবু মূসা থেকে নবী ﷺ-এর কথা শোনান, তারপর তিলাওয়াত করেন: বরকতময় যে আগুনের মধ্যে আছে আর যে আছে তার চারপাশে, আয়াতের শেষ পর্যন্ত। যোগসূত্রটি তাই আবু উবাইদার। আয়াতটি এ বিষয়েই নাযিল হয়েছে, এমন কথা বর্ণনায় নেই।"
+          },
+          {
+            "en": "Sahih Muslim (179) has the fuller wording, five things the Prophet ﷺ stood and told them: \"Verily the Exalted and Mighty God does not sleep, and it does not befit Him to sleep. He lowers the scale and lifts it. The deeds in the night are taken up to Him before the deeds of the day, and the deeds of the day before the deeds of the night. His veil is the light. In the hadith narrated by Abu Bakr (instead of the word \"light\" ) it is fire. If he withdraws it (the veil), the splendour of His countenance would consume His creation so far as His sight reaches.\"",
+            "bn": "সহীহ মুসলিমে (১৭৯) কথাগুলো আরও পূর্ণ, নবী ﷺ দাঁড়িয়ে পাঁচটি কথা বলেছিলেন: \"নিশ্চয় মহান ও পরাক্রমশালী আল্লাহ ঘুমান না, আর ঘুমানো তাঁর জন্য শোভনও নয়। তিনি দাঁড়িপাল্লা নামান ও ওঠান। রাতের আমল দিনের আমলের আগেই তাঁর কাছে তুলে নেওয়া হয়, আর দিনের আমল রাতের আমলের আগে। তাঁর পর্দা হলো নূর। আবু বকরের বর্ণনায় ('নূর' শব্দের জায়গায়) আছে আগুন। তিনি যদি তা (পর্দা) সরিয়ে দেন, তবে তাঁর চেহারার মহিমা তাঁর সৃষ্টিকে পুড়িয়ে দেবে, যত দূর তাঁর দৃষ্টি পৌঁছায়।\""
+          },
+          {
+            "en": "The Abu Bakr named there is Ibn Abi Shayba, from whom Muslim heard it, not the Companion. Even the hadith, then, reached Muslim with both words, light and fire. Al-Qurtubi adds that in truth it is the creature who is veiled, for nothing veils Allah. He also quotes Abu 'Ubayd on subuhat, the word translated splendour: it is the majesty of His face, and from it comes subhan Allah, which magnifies Him and declares Him free of all lack. The reflection on 6:103 treats the same hadith beside the verse on sight.",
+            "bn": "এখানে যে আবু বকরের নাম এসেছে, তিনি সাহাবী নন; তিনি ইবন আবী শাইবা, মুসলিম তাঁর কাছেই হাদীসটি শুনেছেন। দেখা যাচ্ছে, মুসলিমের কাছে হাদীসটিও পৌঁছেছে দুই শব্দেই, নূর ও আগুন। কুরতুবী যোগ করেন, আসলে পর্দার আড়ালে আছে সৃষ্টি, আল্লাহকে কোনো কিছু আড়াল করে না। সুবুহাত শব্দটি, যার অনুবাদ উপরে মহিমা, তার ব্যাখ্যা তিনি আনেন আবু উবাইদ থেকে: তা আল্লাহর চেহারার মহত্ত্ব, আর এ থেকেই এসেছে সুবহানাল্লাহ, যা তাঁকে বড় বলে মানে আর সব ত্রুটি থেকে পবিত্র ঘোষণা করে। ৬:১০৩ আয়াতের আলোচনায় দৃষ্টির প্রসঙ্গে এই হাদীসের কথা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Says the Closing Words",
+          "bn": "শেষ বাক্যটি কে বলছেন"
+        },
+        "p": [
+          {
+            "en": "Wa subhana Allahi rabbi l-'alamin. At-Tabari glosses it as declaring Allah, Lord of the worlds, free of what wrongdoers ascribe to Him. As-Sa'di widens it: free of any thought of lack or ill, for He is complete in His attributes and His acts. Ma'arif al-Qur'an explains why it stands here. A voice coming from a fire is the kind of moment in which people slip into worshipping what they see, so the warning is given in the call itself. The reflection on 27:9 and 27:10 follows that point through the other surahs.",
+            "bn": "ওয়া সুবহানাল্লাহি রব্বিল আলামীন। তাবারী এর অর্থ করেন: যালিমরা আল্লাহর নামে যা বলে, জগৎসমূহের রব তা থেকে পবিত্র। সা'দী কথাটি আরও বড় করে বলেন: তাঁর সম্পর্কে কোনো কমতি বা মন্দ ধারণা থেকেই তিনি পবিত্র, কারণ গুণে ও কাজে তিনি পূর্ণ। বাক্যটি ঠিক এখানেই কেন, মাআরিফুল কুরআন তা বুঝিয়ে দেয়। আগুন থেকে ডাক আসছে, এমন মুহূর্তেই মানুষ চোখে দেখা জিনিসের ইবাদতে পিছলে পড়ে। তাই সতর্ক করা হলো ডাকের ভেতরেই। অন্য সূরাগুলোতে এ কথা কীভাবে এসেছে, তা আছে ২৭:৯ ও ২৭:১০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Whose words are they? Al-Qurtubi records three possibilities. Those around the fire say it, with the verb left out. Or Musa (AS) said it when he had finished hearing the call, seeking Allah's help and declaring Him exalted, which is as-Suddi's view. Or it is Allah's own speech, and al-Baghawi takes it so: Allah declared Himself free of every ill and fault. An angel, a prophet or the Lord Himself: on each reading, the right words after such a blessing are words that lift Him above everything present.",
+            "bn": "কথাটি কার? কুরতুবী তিনটি সম্ভাবনা লেখেন। হয়তো আগুনের চারপাশে যারা আছে তারাই বলছে, 'বলছে' কথাটি শুধু উহ্য। হয়তো মূসা (আঃ) ডাক শোনা শেষ করে নিজেই বলেছেন, আল্লাহর সাহায্য চেয়ে ও তাঁর পবিত্রতা ঘোষণা করে; এটি সুদ্দীর মত। অথবা এ আল্লাহর নিজের কথা। বাগাভী এভাবেই নেন: আল্লাহ সব মন্দ ও ত্রুটি থেকে নিজেকে পবিত্র ঘোষণা করলেন। ফেরেশতা, নবী কিংবা স্বয়ং রব, যাঁর কথাই হোক, এমন বরকতের পরে মানায় সেই কথাই, যা আল্লাহকে সামনের সবকিছুর উপরে তুলে ধরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carrying an Ordinary Need",
+          "bn": "সাধারণ একটি প্রয়োজন হাতে নিয়ে"
+        },
+        "p": [
+          {
+            "en": "What follows is this article's own reflection. No one now is called as Musa (AS) was called. Yet the order of the verse is worth keeping. He came with a family's need, and blessing was spoken before any duty was laid on him. A parent leaving for an early shift, or a student walking into an exam, can begin the same way: name one blessing already given, then ask. And a place where Allah showed someone kindness can be remembered with love, while the thanks go to Him and not to the place.",
+            "bn": "এবার এ লেখার নিজের কিছু ভাবনা। মূসা (আঃ)-কে যেভাবে ডাকা হয়েছিল, আজ আর কাউকে সেভাবে ডাকা হয় না। তবু আয়াতের ক্রমটা মনে রাখার মতো। তিনি এসেছিলেন পরিবারের একটা দরকার নিয়ে, আর কোনো দায়িত্ব কাঁধে ওঠার আগেই উচ্চারিত হলো বরকতের কথা। ভোরের শিফটে বেরোনো কোনো মা-বাবা, কিংবা পরীক্ষার হলে ঢুকতে যাওয়া কোনো ছাত্রও এভাবে শুরু করতে পারেন: আগে পাওয়া একটি নেয়ামতের নাম নিন, তারপর চান। যে জায়গায় আল্লাহ কাউকে দয়া করেছেন, তাকে ভালোবেসে মনে রাখা যায়, তবে শোকর যাবে আল্লাহর কাছে, জায়গার কাছে নয়।"
+          },
+          {
+            "en": "The second half of the verse helps when the mind reaches for a picture. Reading about the fire, the call and the light, many people will try to imagine, and then feel uneasy at what they imagined. The verse has already given the answer to say: subhan Allah. It affirms what Allah told us, leaves the how to Him, and lets the heart stay near without pretending to see.",
+            "bn": "মন যখন ছবি আঁকতে চায়, তখন কাজে লাগে আয়াতের শেষ অংশ। আগুন, ডাক আর আলোর কথা পড়তে পড়তে অনেকেই কল্পনা করতে বসেন, তারপর নিজের কল্পনায় নিজেরই অস্বস্তি লাগে। কী বলতে হবে, আয়াত তা আগেই শিখিয়ে রেখেছে: সুবহানাল্লাহ। এ কথায় আল্লাহ যা জানিয়েছেন তা মানা হয়, কেমন করে তা তাঁর হাতেই ছেড়ে দেওয়া হয়, আর না দেখেও অন্তর তাঁর কাছাকাছি থাকে।"
+          }
+        ]
+      }
+    ]
+  },
   "27:9-10": {
     "sections": [
       {
