@@ -8839,6 +8839,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:81": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Arrival and a Departure",
+          "bn": "একজনের আসা, আরেকজনের যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa qul ja'a-l-haqqu wa zahaqa-l-batil, inna-l-batila kana zahuqa: and say, truth has come and falsehood has vanished; falsehood is ever bound to vanish. The verse has nine Arabic words in three short clauses. The first reports an arrival, the second a departure, and the third gives the reason: leaving is what falsehood does. As in 17:80, the opening word is an order to speak. There the Prophet ﷺ was told to ask his Lord for a sound entry, a sound exit and a supporting authority. Here he is told to announce.",
+            "bn": "ওয়া কুল জাআল হাক্কু ওয়া যাহাকাল বাতিল, ইন্নাল বাতিলা কানা যাহূকা: আর বলো, সত্য এসেছে, মিথ্যা বিলুপ্ত হয়েছে, মিথ্যা তো বিলুপ্ত হওয়ারই। আরবিতে নয়টি শব্দ, ছোট ছোট তিনটি বাক্যাংশ। প্রথমটি আসার খবর দেয়, দ্বিতীয়টি যাওয়ার। তৃতীয়টি জানায় কারণ: চলে যাওয়াই মিথ্যার কাজ। ১৭:৮০ আয়াতের মতো এখানেও প্রথম শব্দটি বলার আদেশ। সেখানে নবী ﷺ-কে বলা হয়েছিল রবের কাছে চাইতে: সুন্দর প্রবেশ, সুন্দর প্রস্থান আর সাহায্যকারী এক শক্তি। এখানে তাঁকে বলা হচ্ছে ঘোষণা দিতে।"
+          },
+          {
+            "en": "To whom? At-Tabari names the audience: say it, Muhammad, to these idolaters who almost unsettled you from the land to drive you out of it. He is sending the reader back to 17:76, and the reflection on that verse describes the pressure. Ibn Kathir calls the words a threat and a warning to the disbelievers of Quraysh, because a truth has come to them from Allah in which there is no doubt and which they have no power to withstand. A man whose own town had nearly pushed him out is told to speak of the matter as done: it has come, it has gone.",
+            "bn": "কাদের সামনে? তাবারী শ্রোতাদের চিনিয়ে দেন: হে মুহাম্মাদ, এ কথা বলো সেই মুশরিকদের, যারা তোমাকে দেশ থেকে প্রায় উৎখাত করে বের করে দিচ্ছিল। পাঠককে তিনি ফিরিয়ে নেন ১৭:৭৬ আয়াতে। সেই চাপের কথা ওই আয়াতের আলোচনায় আছে। ইবন কাসীর কথাটাকে বলেন কুরাইশের কাফিরদের প্রতি হুমকি ও সতর্কবাণী। কারণ আল্লাহর কাছ থেকে তাদের কাছে এমন সত্য এসেছে, যাতে কোনো সন্দেহ নেই, আর যা ঠেকানোর সাধ্যও তাদের নেই। নিজের শহর যাঁকে প্রায় ঠেলে বের করে দিয়েছিল, তাঁকেই বলা হচ্ছে ব্যাপারটা শেষ হয়ে গেছে এমনভাবে বলতে: এসে গেছে, চলে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Truth, Which Falsehood?",
+          "bn": "কোন সত্য, কোন মিথ্যা?"
+        },
+        "p": [
+          {
+            "en": "What came, and what left? At-Tabari says the interpreters differed. Qatada took the truth here as the Qur'an and the falsehood as Satan: falsehood has perished, he said, and it is Satan. Al-Qurtubi gives the same pair from Mujahid. Ibn Jurayj heard an event in the words. The truth has come, he said, means that the fighting has drawn near, and the falsehood that has vanished is shirk and the state those people were in.",
+            "bn": "কী এল, আর কী গেল? তাবারী জানান, ব্যাখ্যাকারদের মধ্যে এ নিয়ে মতভেদ আছে। কাতাদার কাছে এখানে সত্য মানে কুরআন, আর মিথ্যা মানে শয়তান। তিনি বলেন, মিথ্যা ধ্বংস হয়েছে, আর সে হলো শয়তান। কুরতুবী একই জোড়াটি আনেন মুজাহিদের সূত্রে। ইবন জুরাইজ কথাটার মধ্যে শোনেন একটি ঘটনার খবর। তাঁর মতে, সত্য এসেছে মানে লড়াই ঘনিয়ে এসেছে। আর যে মিথ্যা বিলুপ্ত হয়েছে তা হলো শিরক এবং ওই লোকেরা যে অবস্থায় ছিল সেটা।"
+          },
+          {
+            "en": "Al-Baghawi adds two more pairs. As-Suddi read Islam and shirk, and others, whom he does not name, read the worship of Allah and the worship of idols. Al-Muyassar follows the first of these: Islam has come and shirk has gone. Ibn Kathir lists what the truth contains, the Qur'an, faith and beneficial knowledge, and as-Sa'di says it is what Allah revealed to His Messenger Muhammad ﷺ. Set side by side, most of these answers seem to hold one thing from two ends: the revelation that arrived, and the life it calls people to. That comparison is our own.",
+            "bn": "বাগাভী আরও দুটি জোড়া যোগ করেন। সুদ্দীর মতে ইসলাম আর শিরক। অন্যদের মতে, যাঁদের নাম তিনি বলেননি, আল্লাহর ইবাদত আর মূর্তির ইবাদত। মুয়াসসার প্রথমটিই নেয়: ইসলাম এসেছে, শিরক চলে গেছে। সত্যের ভেতরে কী কী আছে, ইবন কাসীর তা গুনে দেখান: কুরআন, ঈমান আর উপকারী জ্ঞান। সা'দী বলেন, সত্য হলো তা-ই, যা আল্লাহ তাঁর রাসূল মুহাম্মাদ ﷺ-এর প্রতি নাযিল করেছেন। পাশাপাশি রাখলে মনে হয়, বেশির ভাগ উত্তর একই জিনিসকে দুই প্রান্ত থেকে ধরেছে: যে ওহী এসেছে, আর যে জীবনের দিকে সে ডাকে। এই তুলনাটা আমাদের নিজেদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept as Wide as Possible",
+          "bn": "অর্থটা যত চওড়া রাখা যায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not pick one pair over the rest. The soundest view, he says, is that the truth is everything that holds Allah's pleasure and obedience to Him, and the falsehood is everything that does not: whatever disobeys Him and obeys Satan. His ground is the wording. Allah did not single out some acts of obedience as having come, or some sins as having gone. He spoke of the coming of all truth and the going of all falsehood, and with that, at-Tabari adds, the Qur'an came down.",
+            "bn": "কোনো একটি জোড়াকে তাবারী বাকিগুলোর উপরে তোলেন না। তাঁর মতে সবচেয়ে সঠিক কথা হলো, যা কিছুতে আল্লাহর সন্তুষ্টি ও আনুগত্য আছে, তার সবই সত্য। আর যাতে তা নেই, যা আল্লাহর নাফরমানি আর শয়তানের আনুগত্য, তার সবই মিথ্যা। তাঁর দলিল আয়াতের শব্দ। আল্লাহ আলাদা করে বলেননি যে আনুগত্যের অমুক কাজটি এসেছে বা অমুক গুনাহটি গেছে। তিনি বলেছেন সব সত্যের আসা আর সব মিথ্যার যাওয়ার কথা। তাবারী যোগ করেন, কুরআন এ নিয়েই নাযিল হয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi reaches the same place. After listing the narrower views, he says the correct course is to take the wording as generally as it will go: the revealed law has come, with everything it holds. This wide reading asks more of a listener than the narrow ones. If falsehood were only an idol, most of us could hear the verse as a sentence about somebody else. If it is whatever obeys Satan, then a lie told at work or a debt quietly denied is inside the word too. The examples are ours; the breadth is theirs.",
+            "bn": "কুরতুবীও একই জায়গায় পৌঁছান। সংকীর্ণ মতগুলো একে একে উল্লেখ করে তিনি বলেন, সঠিক পথ হলো শব্দকে যত ব্যাপক রাখা যায় তত ব্যাপক রাখা: শরীয়ত এসেছে, তার ভেতরে যা কিছু আছে সব নিয়ে। এই চওড়া অর্থ শ্রোতার কাছে দাবিও করে বেশি। মিথ্যা যদি শুধু মূর্তি হতো, আমরা অনেকেই আয়াতটাকে অন্য কারও কথা ভেবে শুনে যেতাম। কিন্তু শয়তানের আনুগত্য যেখানে, সেটাই যদি মিথ্যা হয়, তবে অফিসে বলা একটা মিথ্যা কথা বা চুপচাপ অস্বীকার করা একটা ঋণও এ শব্দের ভেতরে পড়ে। উদাহরণ দুটি আমাদের, অর্থের ব্যাপ্তি তাঁদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Zahaqa, as Breath Leaves",
+          "bn": "যাহাকা: প্রাণ যেভাবে বেরিয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "The verb zahaqa carries a picture. At-Tabari explains that falsehood went away, and he takes the sense from what the Arabs say of a dying man, zahaqat nafsuhu, his soul has gone out. He adds a saying about an arrow that passes its target and keeps going the way it was heading. Al-Baghawi and al-Qurtubi use the image of the soul as well. As-Sa'di says falsehood dwindled and faded to nothing. In none of these has falsehood merely lost an argument and stayed in the room. It has gone, as breath goes from a body.",
+            "bn": "যাহাকা ক্রিয়াটির ভেতরে একটা ছবি আছে। তাবারী বলেন, এর মানে মিথ্যা চলে গেছে। অর্থটা তিনি নেন আরবদের কথা থেকে: কারও মৃত্যু হলে তারা বলে যাহাকাত নাফসুহু, তার প্রাণ বেরিয়ে গেছে। সঙ্গে আনেন তীর নিয়ে আরেকটি কথা, যে তীর নিশানা পেরিয়ে নিজের পথেই ছুটতে থাকে। প্রাণের ছবিটি বাগাভী আর কুরতুবীও আনেন। সা'দীর ভাষায়, মিথ্যা ক্ষীণ হতে হতে মিলিয়ে গেছে। এর কোনোটিতেই মিথ্যা শুধু তর্কে হেরে ঘরের কোণে বসে নেই। সে চলে গেছে, শরীর থেকে প্রাণ যেভাবে যায়।"
+          },
+          {
+            "en": "The root appears in only four verses of the Qur'an. In 9:55 and 9:85 it is used of souls departing in disbelief. In 21:18 Allah says that He hurls the truth against falsehood and it crushes it, and at once falsehood is zahiq, gone. Ibn Kathir quotes that verse here, and the reflection on 34:49 follows the image of the throw. Our verse uses the root twice, first for what happened, zahaqa, and then for what falsehood is, zahuqa. Ibn 'Abbas (RA), in at-Tabari, glosses the second word simply as going away. Al-Muyassar spells it out: falsehood has no permanence and no firmness, and truth is what remains.",
+            "bn": "কুরআনে এই ধাতু এসেছে মাত্র চারটি আয়াতে। ৯:৫৫ ও ৯:৮৫ আয়াতে তা কুফরের অবস্থায় প্রাণ বেরিয়ে যাওয়ার কথা বলে। ২১:১৮ আয়াতে আল্লাহ বলেন, তিনি সত্যকে মিথ্যার উপর ছুড়ে মারেন, সত্য তাকে চুরমার করে দেয়, আর অমনি মিথ্যা যাহিক, উধাও। ইবন কাসীর সেই আয়াতটি এখানে আনেন। ছুড়ে মারার ছবিটি নিয়ে কথা আছে ৩৪:৪৯ আয়াতের আলোচনায়। আমাদের আয়াতে ধাতুটি এসেছে দুবার। প্রথমে যা ঘটল তার জন্য, যাহাকা। তারপর মিথ্যা আসলে কেমন তার জন্য, যাহূকা। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) দ্বিতীয় শব্দটির সহজ অর্থ দেন: যে চলে যায়। মুয়াসসার খুলে বলে: মিথ্যার কোনো স্থায়িত্ব নেই, দৃঢ়তাও নেই, আর সত্যই টিকে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Hijra, or After?",
+          "bn": "হিজরতের আগে, নাকি পরে?"
+        },
+        "p": [
+          {
+            "en": "When was he told to say it? The commentaries read here do not agree on an answer. Ma'arif al-Qur'an says the verse came down after the Hijra, about the conquest of Makkah. At-Tabari, as we saw, has it addressed to the people who had nearly driven the Prophet ﷺ from the land, and in explaining 17:76 he takes them to be Quraysh in Makkah. Ibn Kathir also reads it as a warning to Quraysh, and gives no date for it here. Ibn Jurayj's gloss, the fighting has drawn near, sounds to us like a word spoken before the event.",
+            "bn": "কথাটা বলার আদেশ এল কখন? এখানে পড়া তাফসীরগুলো এ নিয়ে একমত নয়। মাআরিফুল কুরআন বলে, আয়াতটি নাযিল হয়েছে হিজরতের পরে, মক্কা বিজয় প্রসঙ্গে। তাবারীর মতে, আগেই যেমন দেখেছি, কথাটা বলা হচ্ছে তাদের, যারা নবী ﷺ-কে দেশ থেকে প্রায় বের করে দিয়েছিল। ১৭:৭৬ আয়াতের ব্যাখ্যায় তিনি তাদের মক্কার কুরাইশ বলেই ধরেন। ইবন কাসীরও একে কুরাইশের প্রতি সতর্কবাণী হিসেবে পড়েন, তবে এখানে কোনো সময় উল্লেখ করেন না। ইবন জুরাইজের ব্যাখ্যা, লড়াই ঘনিয়ে এসেছে, আমাদের কানে ঘটনার আগের কথা বলেই বাজে।"
+          },
+          {
+            "en": "The narration about the conquest does not settle the matter. It says that the Prophet ﷺ was saying these words that day. It does not say that they came down that day. So both possibilities stay open, and we take no side. If the order came before the Hijra, he announced the end of falsehood while the idols still stood around the House. If it came after, it gave him the words for what Allah was bringing about. On either view the certainty of the sentence comes from Allah, who told him to say it, and not from how things looked at the time.",
+            "bn": "মক্কা বিজয়ের বর্ণনাটিও এর মীমাংসা করে না। তাতে আছে, সেদিন নবী ﷺ কথাগুলো বলছিলেন। সেদিনই এগুলো নাযিল হয়েছিল, এমন কথা তাতে নেই। তাই দুটি সম্ভাবনাই খোলা থাকে, আমরা কোনো পক্ষ নিচ্ছি না। আদেশটা হিজরতের আগে এসে থাকলে তিনি মিথ্যার বিদায় ঘোষণা করেছেন এমন সময়ে, যখন কাবাঘরের চারপাশে মূর্তিগুলো দাঁড়িয়েই আছে। আর পরে এসে থাকলে, আল্লাহ যা ঘটাচ্ছিলেন তার ভাষা তাঁকে দেওয়া হয়েছে। যেটাই হোক, বাক্যটির নিশ্চয়তা আসে আল্লাহর কাছ থেকে, যিনি তা বলতে আদেশ দিয়েছেন। তখন চারপাশ কেমন দেখাচ্ছিল, তা থেকে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recited Among the Idols",
+          "bn": "মূর্তিগুলোর মাঝে এই তিলাওয়াত"
+        },
+        "p": [
+          {
+            "en": "Several commentaries place one scene beside the verse. It is a sound narration from 'Abdullah ibn Mas'ud (RA), found in al-Bukhari (4720) and Muslim (1781). The Prophet ﷺ entered Makkah, three hundred and sixty idols stood around the House, and he went on jabbing at them with a stick while saying the words of this verse and then those of 34:49. The full wording is in the reflection on 17:80. At-Tirmidhi (3138) records it too and calls it hasan sahih. His version names the year of the conquest, and its narrator gives two words for the stick, mikhsara and perhaps 'ud.",
+            "bn": "কয়েকটি তাফসীর আয়াতটির পাশে একটি দৃশ্য রাখে। আবদুল্লাহ ইবন মাসউদ (রাঃ) থেকে আসা এই সহীহ বর্ণনা আছে বুখারী (৪৭২০) ও মুসলিমে (১৭৮১)। নবী ﷺ মক্কায় ঢুকলেন, কাবাঘরের চারপাশে তখন তিনশ ষাটটি মূর্তি। তিনি একটি লাঠি দিয়ে সেগুলোতে খোঁচা দিতে থাকলেন, আর মুখে বলতে থাকলেন এই আয়াতের কথা, তারপর ৩৪:৪৯ আয়াতের কথা। পুরো বর্ণনাটি আছে ১৭:৮০ আয়াতের আলোচনায়। তিরমিযীও (৩১৩৮) এটি এনেছেন এবং একে হাসান সহীহ বলেছেন। তাঁর বর্ণনায় বিজয়ের বছরের উল্লেখ আছে, আর লাঠির জন্য বর্ণনাকারী দুটি শব্দ দেন: মিখসারা, কিংবা হয়তো ঊদ।"
+          },
+          {
+            "en": "Why that number? Al-Qurtubi passes on an explanation from the scholars: the people used to honour one idol each day and gave the greatest of them two days. He also relays, with the words it is said, that the idols were fixed in place with lead, and that one struck in the face fell on its back while one struck from behind fell on its face. Ibn Kathir adds a report of the same entry from Jabir (RA), through Abu Ya'la, and does not grade it. Such details fill in the picture. The sound narration stands without them.",
+            "bn": "সংখ্যাটা ঠিক এত কেন? কুরতুবী আলেমদের একটি ব্যাখ্যা জানান: লোকেরা একেক দিন একেক মূর্তিকে সম্মান দেখাত, আর সবচেয়ে বড়টির জন্য রাখত দুই দিন। 'বলা হয়' কথাটি জুড়ে দিয়ে তিনি আরও জানান, মূর্তিগুলো সিসা দিয়ে আটকানো ছিল। মুখে আঘাত লাগলে মূর্তি পড়ত চিত হয়ে, আর পেছনে লাগলে মুখ থুবড়ে। ইবন কাসীর জাবির (রাঃ) থেকে আবু ইয়ালার সূত্রে একই প্রবেশের আরেকটি বর্ণনা আনেন, তার মান বলেন না। এসব খুঁটিনাটি ছবিটাকে ভরাট করে। এগুলো ছাড়াও সহীহ বর্ণনাটি নিজের জায়গায় দাঁড়িয়ে থাকে।"
+          },
+          {
+            "en": "Muslim (1780) has another account of the day, from Abu Hurayra (RA), inside a long report that also tells of fighting. The Prophet ﷺ comes to the Black Stone, goes round the House, and reaches an idol at its side that people used to worship. He has a bow in his hand, and he jabs at its eye while saying that truth has come and falsehood has vanished. What he does next deserves notice. He climbs as-Safa until he can see the House, raises his hands, and begins to praise Allah and to ask of Him. The announcement leads into prayer.",
+            "bn": "সেদিনের আরেকটি বিবরণ আছে মুসলিমে (১৭৮০), আবু হুরাইরা (রাঃ) থেকে। বর্ণনাটি দীর্ঘ, তাতে লড়াইয়ের কথাও আছে। নবী ﷺ হাজরে আসওয়াদের কাছে আসেন, কাবাঘর তাওয়াফ করেন, তারপর পৌঁছান ঘরের পাশের একটি মূর্তির কাছে, লোকেরা যার পূজা করত। তাঁর হাতে একটি ধনুক। তা দিয়ে তিনি মূর্তির চোখে খোঁচা দেন আর বলেন, সত্য এসেছে, মিথ্যা বিলুপ্ত হয়েছে। এরপর তিনি যা করেন তা খেয়াল করার মতো। তিনি সাফা পাহাড়ে ওঠেন, যেখান থেকে কাবাঘর দেখা যায়। তারপর দুই হাত তুলে আল্লাহর প্রশংসা করেন, তাঁর কাছে চান। ঘোষণার পরেই আসে দোয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words That Arm Nobody",
+          "bn": "এ কথা কারও হাতের অস্ত্র নয়"
+        },
+        "p": [
+          {
+            "en": "This has to be said plainly. The verse describes what the text describes, truth arriving and falsehood passing away. The scene joined to it is one act of the Prophet ﷺ, on one day, at the House whose site Allah gave to Ibrahim (AS) with the order to associate nothing with Him (22:26). It licenses nothing against any living person or community. It is no call to damage what others hold sacred, to enter their places or to humiliate them, and nobody today may lift its words as a slogan over a neighbour's head.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতে যা আছে আয়াত তা-ই বর্ণনা করে: সত্যের আসা আর মিথ্যার চলে যাওয়া। এর সঙ্গে যে দৃশ্য জুড়ে আছে, তা নবী ﷺ-এর একটি কাজ, একটি নির্দিষ্ট দিনে। আর তা সেই ঘরে, যার জায়গা আল্লাহ ইবরাহীম (আঃ)-কে দেখিয়ে দিয়েছিলেন তাঁর সঙ্গে কিছু শরিক না করার আদেশসহ (২২:২৬)। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। অন্যের কাছে যা পবিত্র তা ভাঙা, তাদের উপাসনার জায়গায় ঢুকে পড়া বা তাদের অপমান করার ডাক এখানে নেই। প্রতিবেশীর মাথার উপর এ কথাকে স্লোগান বানিয়ে তোলার অধিকারও আজ কারও নেই।"
+          },
+          {
+            "en": "Al-Qurtubi and Ma'arif al-Qur'an go on from the verse to legal rulings about images and other objects. Those belong to the jurists, and this reflection does not take them up. It only notes what the verse names as leaving: al-batil, falsehood. No people are mentioned. In another version of Abu Hurayra's (RA) report in Muslim (1780), safety that same day is promised to whoever enters the house of Abu Sufyan (RA), lays down his arms or locks his door. The reflection on 110:1 says more about how some of that day's opponents were met.",
+            "bn": "কুরতুবী আর মাআরিফুল কুরআন আয়াতটি থেকে এগিয়ে যান ছবি ও অন্য কিছু জিনিসের শরয়ি বিধানের দিকে। সেগুলো ফকীহদের বিষয়, এ আলোচনা তাতে ঢুকছে না। আমরা শুধু খেয়াল করি, আয়াত কাকে বিদায় নিতে বলছে: আল-বাতিল, মিথ্যাকে। কোনো জনগোষ্ঠীর নাম এখানে নেই। মুসলিমে (১৭৮০) আবু হুরাইরা (রাঃ)-এর বর্ণনাটির আরেক রূপে সেদিনই নিরাপত্তার কথা দেওয়া হয়েছে তাকে, যে আবু সুফিয়ান (রাঃ)-এর ঘরে ঢুকবে, অস্ত্র ফেলে দেবে বা নিজের দরজা বন্ধ করে রাখবে। সেদিনের কয়েকজন বিরোধীর সঙ্গে কেমন আচরণ হয়েছিল, সে কথা আরও আছে ১১০:১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Falsehood Finds a Market",
+          "bn": "মিথ্যার বাজার বসে কোথায়"
+        },
+        "p": [
+          {
+            "en": "If falsehood is bound to vanish, why does it so often look strong? As-Sa'di faces the question. Vanishing is the description of falsehood, he says, yet it may surge and circulate when no truth meets it. When the truth comes, it fades until no movement is left in it. For this reason, he concludes, falsehood sells only in times and places empty of the knowledge of Allah's signs and clear proofs. His explanation puts the weight on an absence. Falsehood spreads where the truth has not been brought.",
+            "bn": "মিথ্যা যদি বিলুপ্ত হওয়ারই হয়, তবে তাকে প্রায়ই এত শক্তিশালী দেখায় কেন? সা'দী প্রশ্নটার মুখোমুখি হন। তিনি বলেন, বিলুপ্ত হওয়াই মিথ্যার স্বভাব। তবু সত্য সামনে না দাঁড়ালে তার দাপট থাকতে পারে, সে চারদিকে ঘুরেও বেড়াতে পারে। সত্য এলে সে মিলিয়ে যায়, নড়াচড়ার শক্তিটুকুও আর থাকে না। তাই তাঁর সিদ্ধান্ত, মিথ্যা চলে শুধু সেই সময়ে আর সেই জায়গায়, যেখানে আল্লাহর আয়াত ও স্পষ্ট প্রমাণের জ্ঞান নেই। তাঁর ব্যাখ্যায় জোর পড়ে একটা শূন্যতার উপর। সত্য যেখানে পৌঁছে দেওয়া হয়নি, মিথ্যা ছড়ায় সেখানেই।"
+          },
+          {
+            "en": "That corrects a lazy way of hearing the verse. Someone could take the words bound to vanish and sit back, as though nothing were left to do. As-Sa'di's sentence points elsewhere: falsehood goes when truth has actually come, been learned and been made clear. That is work for parents, teachers, writers and friends, and it is done with proof and patience. The reflection on 13:17 holds the Qur'an's own picture of the same law: foam rides high on the flood and is thrown off, while what benefits people stays in the ground.",
+            "bn": "আয়াতটিকে অলসভাবে শোনার একটা ভুল এতে শুধরে যায়। 'বিলুপ্ত হওয়ারই' কথাটুকু শুনে কেউ হাত গুটিয়ে বসে থাকতে পারে, যেন করার আর কিছু নেই। সা'দীর কথা অন্য দিকে নিয়ে যায়। মিথ্যা যায় তখন, যখন সত্য সত্যিই এসেছে, শেখা হয়েছে, পরিষ্কার করে বলা হয়েছে। এ কাজ মা-বাবার, শিক্ষকের, লেখকের, বন্ধুর। আর তা করতে হয় প্রমাণ দিয়ে, ধৈর্য ধরে। একই নিয়মের যে ছবি কুরআন নিজে এঁকেছে, তা আছে ১৩:১৭ আয়াতের আলোচনায়: ফেনা ঢলের মাথায় চড়ে ভাসে, তারপর ছিটকে পড়ে যায়। মানুষের যা কাজে লাগে তা মাটিতে থেকে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Starting With My Own Rooms",
+          "bn": "শুরুটা নিজের ঘর থেকে"
+        },
+        "p": [
+          {
+            "en": "The order to say this was given to the Prophet ﷺ. A reader who repeats it today does best to begin close to home. If falsehood is as wide as at-Tabari makes it, some of it lives in us: an excuse repeated until it sounds true, a gain we know is not clean, an opinion kept only for pride. Disliking such things does not move them. They leave when something true comes in and takes the space.",
+            "bn": "কথাটা বলার আদেশ দেওয়া হয়েছিল নবী ﷺ-কে। আজ যিনি তা মুখে আনেন, তাঁর জন্য ভালো হয় নিজের কাছ থেকে শুরু করা। তাবারী মিথ্যার অর্থ যত চওড়া করেছেন, তা মেনে নিলে তার কিছুটা আমাদের ভেতরেও বাস করে। এমন অজুহাত, যা বলতে বলতে সত্যি মনে হয়। এমন আয়, যা হালাল নয় বলে নিজেই জানি। এমন মত, যা ধরে আছি শুধু অহংকারে। অপছন্দ করলেই এরা নড়ে না। সত্য কিছু ভেতরে এসে জায়গাটা নিলে তবেই এরা যায়।"
+          },
+          {
+            "en": "The next verse says what comes in. 17:82 speaks of the Qur'an as healing and mercy for the believers, and Qatada has already named the Qur'an as the truth that came. So the practical step is small. Take one untruth you live with, find what Allah's Book says about it, and let that be read, understood and obeyed. Then the verse stops being a victory claimed over others. It becomes news about one room in one heart: truth has come here, and falsehood has gone.",
+            "bn": "ভেতরে কী আসবে, পরের আয়াত তা বলে দেয়। ১৭:৮২ আয়াতে কুরআন মুমিনদের জন্য শিফা ও রহমত। আর যে সত্য এসেছে, কাতাদা তো তাকে কুরআন বলেই চিনিয়েছেন। তাই কাজটা ছোট। যে অসত্য নিয়ে আপনি দিন কাটাচ্ছেন, তার একটি বেছে নিন। সে বিষয়ে আল্লাহর কিতাব কী বলে খুঁজে দেখুন। তারপর তা পড়ুন, বুঝুন, মেনে চলুন। তখন আয়াতটি আর অন্যের উপর জয়ের দাবি থাকে না। হয়ে ওঠে এক হৃদয়ের এক ঘরের খবর: এখানে সত্য এসেছে, মিথ্যা চলে গেছে।"
+          }
+        ]
+      }
+    ]
+  },
   "17:82": {
     "sections": [
       {

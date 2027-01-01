@@ -76661,6 +76661,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer a warning while there is still time to answer it, and when disaster strikes others, bring help and prayer, never a verdict.",
     "lessonBn": "সময় থাকতেই সতর্কবাণীতে সাড়া দিন। আর অন্যের উপর দুর্যোগ এলে সাহায্য ও দোয়া নিয়ে এগিয়ে যান, রায় নিয়ে নয়।"
+  },
+  "17:81": {
+    "reflectionEn": "Two short movements: truth has come, falsehood has gone. The Prophet ﷺ is told to say it aloud to people who had almost pushed him out of his town. Then comes the reason, and it is wider than any one day: falsehood is the kind of thing that leaves. It can be loud, rich and well dressed, and can fill a whole street for a time. It cannot stay once truth has really arrived. So these words are no stick to shake at others. They send me back to my own rooms. Which untruth has lived with me so long that I take it for furniture? It will not go because I am tired of it. It goes when I let something true come in and take its place.",
+    "reflectionBn": "ছোট্ট দুটি খবর: সত্য এসেছে, মিথ্যা চলে গেছে। নবী ﷺ-কে বলা হচ্ছে কথাটা জোরে জানিয়ে দিতে, তাদেরই সামনে যারা তাঁকে নিজের শহর থেকে প্রায় বের করে দিয়েছিল। তারপর আসে কারণ, আর তা কোনো এক দিনের গণ্ডিতে আটকে থাকে না। চলে যাওয়াই মিথ্যার ধরন। মিথ্যার গলা চড়া হতে পারে, টাকা থাকতে পারে, সাজপোশাকও চমৎকার হতে পারে। কিছুদিন গোটা রাস্তা তার দখলে থাকতে পারে। কিন্তু সত্য যখন সত্যিই এসে পৌঁছায়, তখন সে আর টিকতে পারে না। তাই এ কথা অন্যের দিকে উঁচিয়ে ধরার লাঠি নয়। এ কথা আমাকে ফেরত পাঠায় নিজের ঘরে। কোন অসত্য আমার সঙ্গে এত দিন ধরে আছে যে এখন তাকে ঘরের আসবাব মনে হয়? আমি বিরক্ত হলেই সে যাবে না। সে যাবে, যখন সত্য কিছুকে ভেতরে এনে তার জায়গায় বসাব।",
+    "pointsEn": [
+      "Which untruth have I repeated so often that I no longer hear it as one?",
+      "Where am I impressed by something only because it is loud and everywhere?",
+      "When I speak for what is true, do I want the other person to see it, or do I only want to win?",
+      "Is there someone near me who believes something false simply because nobody has explained the truth to them kindly?",
+      "What is one thing from the Qur'an I could learn this week that would leave less room for a falsehood in me?"
+    ],
+    "pointsBn": [
+      "কোন অসত্য আমি এতবার বলেছি যে এখন আর তাকে অসত্য বলে কানেই লাগে না?",
+      "কোন জিনিস দেখে আমি মুগ্ধ হচ্ছি শুধু এ জন্য যে তার আওয়াজ বড়, আর সে সবখানে আছে?",
+      "সত্যের পক্ষে কথা বলার সময় আমি কি চাই মানুষটা সত্যটা দেখুক, নাকি শুধু জিততে চাই?",
+      "আমার কাছের কেউ কি ভুল কিছু বিশ্বাস করে বসে আছে শুধু এ কারণে যে কেউ তাকে মমতা নিয়ে সত্যটা বুঝিয়ে বলেনি?",
+      "এ সপ্তাহে কুরআনের কোন একটি কথা শিখলে আমার ভেতরে মিথ্যার জায়গা একটু কমবে?"
+    ],
+    "lessonEn": "Falsehood leaves when truth truly arrives. Learn the truth, live by it and say it clearly, and begin with the untruths in your own life before anyone else's.",
+    "lessonBn": "সত্য সত্যিই এসে পৌঁছালে মিথ্যা চলে যায়। সত্যকে শিখুন, মেনে চলুন, পরিষ্কার করে বলুন। আর শুরু করুন অন্যের নয়, নিজের জীবনের অসত্য দিয়ে।"
   }
 };
 
