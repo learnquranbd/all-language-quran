@@ -74163,6 +74163,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When someone is on their way to the truth, prepare what will help them be sure of it, and do not rely on pressure to bring them the rest of the way.",
     "lessonBn": "কেউ যখন সত্যের দিকে পা বাড়ায়, তখন এমন কিছু তৈরি রাখুন যা তাকে নিশ্চিত হতে সাহায্য করবে। বাকি পথটুকু চাপ দিয়ে পার করানোর ভরসায় থাকবেন না।"
+  },
+  "3:63": {
+    "reflectionEn": "A long argument has reached its end. The true account has been told, the proofs have been given, and a solemn way to settle the matter has been offered. Then come six quiet Arabic words: if they turn away, Allah knows the corrupters. Nobody is told here to shout louder or to chase anyone. The matter passes to the One who knows. The verse speaks of one meeting long ago, and it hands me no neighbour to accuse. What it gives me is a question. Truth refused rarely stays private; it spoils something in me first, and then in whoever learns from me. So when something true reaches me and I start looking for the door, what am I about to spoil?",
+    "reflectionBn": "লম্বা এক বিতর্ক শেষ প্রান্তে এসে থেমেছে। সত্য ঘটনা বলা হয়ে গেছে, দলিল দেওয়া হয়ে গেছে, মীমাংসার এক গুরুগম্ভীর পথও সামনে রাখা হয়েছে। তারপর আসে ছয় শব্দের শান্ত একটি আরবি বাক্য: তারা মুখ ফিরিয়ে নিলে আল্লাহ তো ফাসাদকারীদের জানেন। এখানে কাউকে আরও চেঁচাতে বলা হয়নি, কারও পিছু নিতেও বলা হয়নি। যিনি জানেন, বিষয়টা চলে যায় তাঁর হাতে। আয়াতটি বহু আগের এক সাক্ষাতের কথা বলে, দোষ চাপানোর জন্য কোনো প্রতিবেশীকে আমার হাতে তুলে দেয় না। আমাকে দেয় একটা প্রশ্ন। সত্য ফিরিয়ে দিলে ক্ষতিটা খুব কমই নিজের ভেতরে আটকে থাকে। আগে আমার ভেতরে কিছু নষ্ট হয়, তারপর নষ্ট হয় তার ভেতরে, যে আমাকে দেখে শেখে। তাই কোনো সত্য কথা কানে এলে আমি যখন সরে পড়ার পথ খুঁজি, তখন আসলে কী নষ্ট করতে যাচ্ছি?",
+    "pointsEn": [
+      "Which true thing have I been told lately that I answered by changing the subject?",
+      "When someone walks away from what I said in good faith, can I stop there, or do I need to win?",
+      "Who learns from the way I treat the truth, and what are they learning from me this month?",
+      "Do I ever call people by a harsh name when only Allah knows what is in them?",
+      "If Allah's knowledge of me were my only witness, would it warn me today or comfort me?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি কোন সত্য কথাটা শুনে আমি প্রসঙ্গ পাল্টে ফেলেছি?",
+      "ভালো মনে বলা কথা শুনে কেউ চলে গেলে আমি কি সেখানেই থামতে পারি, নাকি আমাকে জিততেই হয়?",
+      "সত্যের সঙ্গে আমার আচরণ দেখে কে শিখছে? এ মাসে আমার কাছ থেকে সে কী শিখল?",
+      "কার মনে কী আছে তা শুধু আল্লাহ জানেন, তবু আমি কি মানুষকে কঠিন কোনো নামে ডেকে ফেলি?",
+      "আমার ব্যাপারে আল্লাহর জানাটাই যদি একমাত্র সাক্ষী হয়, আজ তা আমাকে সাবধান করবে, নাকি সান্ত্বনা দেবে?"
+    ],
+    "lessonEn": "Say what is true clearly, then leave those who turn away to Allah's knowledge; and when truth comes to you, do not turn from it, for that turning spoils more than yourself.",
+    "lessonBn": "সত্য কথাটা স্পষ্ট করে বলুন, তারপর যে মুখ ফিরিয়ে নেয় তাকে আল্লাহর জ্ঞানের হাতে ছেড়ে দিন। আর সত্য আপনার কাছে এলে মুখ ফেরাবেন না, কারণ তাতে শুধু আপনারই ক্ষতি হয় না।"
   }
 };
 

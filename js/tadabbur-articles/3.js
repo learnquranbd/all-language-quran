@@ -5123,6 +5123,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:63": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Account Comes to Rest",
+          "bn": "ঘটনা বলা যেখানে শেষ"
+        },
+        "p": [
+          {
+            "en": "Fa-in tawallaw fa-inna Allaha 'alimun bi-l-mufsidin: but if they turn away, then Allah knows the corrupters. The verse is six Arabic words long, and it leans on what stands before it. 3:62 has just said that this is the true account, that there is no god except Allah, and that He is the Almighty, the Wise. Then comes an if. The account of 'Isa (AS) has been told and its meaning stated. What remains open is how the people who heard it will respond.",
+            "bn": "ফাইন তাওয়াল্লাও ফাইন্নাল্লাহা আলীমুম বিল মুফসিদীন: তারা যদি মুখ ফিরিয়ে নেয়, তবে আল্লাহ তো ফাসাদকারীদের জানেন। আরবিতে আয়াতটি ছয়টি শব্দের, আর তা দাঁড়িয়ে আছে আগের কথার উপর। ৩:৬২ আয়াতে এইমাত্র বলা হয়েছে, এটাই সত্য ঘটনা, আল্লাহ ছাড়া কোনো ইলাহ নেই, আর তিনিই পরাক্রমশালী, প্রজ্ঞাময়। তারপর আসে একটা 'যদি'। ঈসা (আঃ)-এর ঘটনা বলা হয়ে গেছে, তার অর্থও জানানো হয়েছে। বাকি শুধু একটা কথা: যারা শুনল, তারা কী করবে?"
+          },
+          {
+            "en": "Who are they? At-Tabari answers: those who argued with you about 'Isa. The commentators connect that argument with a delegation of Christians from Najran. The abridged English Ibn Kathir takes the report from Ibn Ishaq, and at-Tabari speaks of the delegation by name in his comment here. It is a report about one visit to Madinah. The guests, their questions and the offer of mutual invocation in 3:61 are described in the reflection on 3:59 to 3:61, and are not repeated here.",
+            "bn": "এই 'তারা' কারা? তাবারীর উত্তর: যারা ঈসাকে নিয়ে তোমার সঙ্গে বিতর্ক করেছে। তাফসীরকারেরা সে বিতর্ককে মেলান নাজরান থেকে আসা এক খ্রিস্টান প্রতিনিধিদলের সঙ্গে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে বর্ণনাটি এসেছে ইবন ইসহাকের সূত্রে, আর তাবারীও এখানকার আলোচনায় প্রতিনিধিদলটির নাম নেন। এ হলো মদীনায় একটি সাক্ষাতের বর্ণনা। সেই অতিথিরা কারা, কী জিজ্ঞেস করেছিলেন, আর ৩:৬১ আয়াতের মুবাহালার প্রস্তাব কেমন ছিল, তা আছে ৩:৫৯ থেকে ৩:৬১ আয়াতের লেখায়। এখানে আর বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Did They Turn From?",
+          "bn": "কী থেকে মুখ ফেরানো?"
+        },
+        "p": [
+          {
+            "en": "The verse does not say what they might turn from, and the commentators fill the gap differently. Ibn al-Jawzi lists three answers. Muqatil said: from the mutual invocation. Az-Zajjaj said: from the clear explanation the Prophet ﷺ brought. Abu Sulayman ad-Dimashqi said: from affirming the oneness of Allah and that He has no consort and no child. Abu Hayyan gives the same three, adds al-Mursi's answer, from this reminder, and then another under 'it is said': from faith.",
+            "bn": "কী থেকে মুখ ফেরানো, আয়াত তা বলে দেয়নি। ফাঁকটা তাফসীরকারেরা ভরেছেন একেকজন একেকভাবে। ইবনুল জাওযী তিনটি উত্তর সাজান। মুকাতিল বলেন, মুবাহালা থেকে। যাজ্জাজ বলেন, নবী ﷺ যে স্পষ্ট বর্ণনা এনেছেন তা থেকে। আবু সুলাইমান দিমাশকী বলেন, আল্লাহ এক এবং তাঁর স্ত্রী-সন্তান নেই, এ কথার স্বীকৃতি থেকে। আবু হাইয়ান এই তিনটিই আনেন। সঙ্গে যোগ করেন মুরসীর উত্তর, এই উপদেশ থেকে। শেষে 'বলা হয়' বলে আরেকটি আনেন: ঈমান থেকে।"
+          },
+          {
+            "en": "Others give one answer without listing the rest. At-Tabari: from the truth that came to you from your Lord about 'Isa, and from all the other guidance and clear proof He gave you; they turned from it and did not accept it. Al-Baghawi: from faith. The Muyassar: from affirming you and following you. Ar-Raghib al-Isfahani holds two together: from listening to the truth and keeping to it, and from answering the call to mutual invocation.",
+            "bn": "অন্যরা তালিকা না করে একটাই উত্তর দেন। তাবারীর কথায়: ঈসা সম্পর্কে তোমার রবের কাছ থেকে যে সত্য তোমার কাছে এসেছে তা থেকে, আর তিনি তোমাকে আরও যত হিদায়াত ও স্পষ্ট প্রমাণ দিয়েছেন তা থেকেও। তারা সেসব থেকে সরে গেছে, গ্রহণ করেনি। বাগাভী বলেন, ঈমান থেকে। মুয়াসসার বলে, তোমাকে সত্য বলে মানা ও তোমার অনুসরণ করা থেকে। রাগিব ইসফাহানী দুটি কথা একসঙ্গে রাখেন: সত্য কান পেতে শোনা ও আঁকড়ে ধরা থেকে, আবার মুবাহালার ডাকে সাড়া দেওয়া থেকেও।"
+          },
+          {
+            "en": "The choice changes the order of events. At-Tabari writes that once Allah had judged between His Prophet ﷺ and the delegation, He commanded him, if they turned from what he called them to and would have nothing but argument, to call them to the mutual invocation. There the turning comes first, and the offer answers it. As-Sa'di and Ibn Ashur tell it the other way: the offer was made, they drew back from it, and this verse speaks about that drawing back. Both orders are kept here.",
+            "bn": "কোন উত্তরটা নেওয়া হলো, তাতে ঘটনার ক্রমও বদলে যায়। তাবারী লেখেন, আল্লাহ তাঁর নবী ﷺ ও প্রতিনিধিদলের মধ্যে ফয়সালা করে দেওয়ার পর তাঁকে নির্দেশ দিলেন: তিনি যেদিকে ডাকছেন তা থেকে তারা মুখ ফেরালে আর তর্ক ছাড়া কিছুতে রাজি না হলে তাদের মুবাহালায় ডাকতে। এখানে মুখ ফেরানো আগে, প্রস্তাব তার জবাব। সা'দী ও ইবন আশূর বলেন উল্টো ক্রমে: প্রস্তাব দেওয়া হলো, তারা পিছিয়ে গেল, আর এ আয়াত সেই পিছিয়ে যাওয়ার কথাই বলছে। দুটি ক্রমই এখানে রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Noun Where 'Them' Would Do",
+          "bn": "'তাদের' না বলে নাম"
+        },
+        "p": [
+          {
+            "en": "The sentence could have ended with one small pronoun: if they turn away, Allah knows them. It ends with a noun instead, al-mufsidin, the corrupters. Several commentators stop at this. Al-Baydawi says the noun was set in the pronoun's place to show that turning from the proofs, and from the oneness of Allah, is itself a corrupting of religion and belief. Al-Qasimi says the name points to what their turning does: it corrupts what they believe about Allah, and what others believe about Him.",
+            "bn": "বাক্যটা ছোট্ট এক সর্বনামেই শেষ হতে পারত: তারা মুখ ফেরালে আল্লাহ তাদের জানেন। কিন্তু শেষ হয়েছে একটা নাম দিয়ে, আল-মুফসিদীন, ফাসাদকারীরা। কয়েকজন তাফসীরকার ঠিক এখানে এসে থামেন। বাইদাবী বলেন, সর্বনামের জায়গায় নাম বসেছে একটা কথা বোঝাতে: দলিল থেকে আর আল্লাহর একত্ব থেকে মুখ ফেরানোটাই দ্বীন ও বিশ্বাসকে নষ্ট করা। কাসিমী বলেন, নামটা দেখিয়ে দেয় তাদের মুখ ফেরানোর ফল কী। তাতে আল্লাহ সম্পর্কে তাদের নিজেদের বিশ্বাস নষ্ট হয়, অন্যদের বিশ্বাসও নষ্ট হয়।"
+          },
+          {
+            "en": "Abu Hayyan draws two more things from it. The noun gives the reason for the penalty, which is the corrupting, and a pronoun would have left that unsaid. And because it is plural, it is general: it takes in those who turned away and others besides them. For a reader this matters. The verse names a deed before it points at any people, and the deed is one that anybody can do, whatever community they were born into. That last step is this reflection's own, not Abu Hayyan's.",
+            "bn": "আবু হাইয়ান এখান থেকে আরও দুটি কথা বের করেন। প্রথমত, নামটা শাস্তির কারণ জানিয়ে দেয়, আর সে কারণ হলো ফাসাদ। সর্বনাম থাকলে কথাটা না বলাই থেকে যেত। দ্বিতীয়ত, শব্দটা বহুবচন, তাই ব্যাপক। যারা মুখ ফিরিয়েছিল তারা যেমন এর ভেতরে পড়ে, তেমনি পড়ে অন্যরাও। পাঠকের জন্য কথাটা জরুরি। আয়াত কোনো মানুষের দিকে আঙুল তোলার আগে একটা কাজের নাম নেয়। আর সে কাজ যে কেউ করে বসতে পারে, তার জন্ম যে সমাজেই হোক। এই শেষ কথাটুকু এ লেখার নিজের, আবু হাইয়ানের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Refusal Can Spoil",
+          "bn": "ফিরিয়ে দিলে যা নষ্ট হয়"
+        },
+        "p": [
+          {
+            "en": "What does corruption mean here? At-Tabari explains it as disobeying their Lord and doing, on His earth and in His lands, what He forbade them. Ibn Kathir ties it to the turning itself: whoever leaves truth for falsehood is the corrupter. Al-Baghawi describes people who worship other than Allah and call others to worship other than Him. Ibn al-Jawzi sets out two views: Muqatil's, that it is acting in disobedience, and a view Abu Sulayman ad-Dimashqi mentioned, that it is disbelief.",
+            "bn": "এখানে ফাসাদ মানে কী? তাবারীর ব্যাখ্যায়, রবের নাফরমানি করা, আর তাঁর জমিনে ও তাঁর জনপদে তাঁরই নিষেধ করা কাজ করা। ইবন কাসীর একে জুড়ে দেন মুখ ফেরানোর সঙ্গেই: যে হক ছেড়ে বাতিলের দিকে যায়, সে-ই ফাসাদকারী। বাগাভীর বর্ণনায় এরা সেই লোক, যারা আল্লাহ ছাড়া অন্যের ইবাদত করে এবং মানুষকেও সেদিকে ডাকে। ইবনুল জাওযী দুটি মত রাখেন। মুকাতিলের মতে এর অর্থ গুনাহের কাজ করা। আবু সুলাইমান দিমাশকী যে মত উল্লেখ করেছেন, তাতে এর অর্থ কুফর।"
+          },
+          {
+            "en": "How does a refusal inside one heart become corruption? Al-Baydawi traces the steps: harm to religion and belief leads to the ruin of the soul, and even to the ruin of the world. Al-Baghawi's words about calling others show one way it travels. The Qur'an joins the two ideas elsewhere. As-Sa'di reads 47:22 as saying that whoever turns from obeying Allah turns to no good, only to corruption on the earth and the cutting of family ties. Other readings of that verse are in its own reflection.",
+            "bn": "একজনের মনের ভেতরের প্রত্যাখ্যান কীভাবে ফাসাদ হয়ে ওঠে? বাইদাবী ধাপগুলো দেখান: দ্বীন ও বিশ্বাসের ক্ষতি মানুষকে নিয়ে যায় নিজের সর্বনাশের দিকে, এমনকি দুনিয়ার সর্বনাশের দিকেও। বাগাভী যে অন্যদের ডাকার কথা বলেছেন, তাতে বোঝা যায় ক্ষতিটা ছড়ায় কোন পথে। কুরআন অন্যত্রও এ দুটি কথা একসঙ্গে এনেছে। সা'দী ৪৭:২২ আয়াত পড়েন এভাবে: যে আল্লাহর আনুগত্য থেকে মুখ ফেরায়, সে কোনো ভালোর দিকে যায় না, যায় শুধু জমিনে ফাসাদ আর আত্মীয়তা ছিন্ন করার দিকে। সে আয়াতের অন্য ব্যাখ্যাগুলো আছে তার নিজের লেখায়।"
+          },
+          {
+            "en": "Corruption does not always know its own name. In 2:11 and 2:12, people who are told not to corrupt the earth answer that they are only setting things right, and Allah says that they are the corrupters but do not perceive it. Those verses describe hypocrites, not the visitors of 3:63, and the two groups should not be merged. What they share is the word, and a warning that comes with it: a person's own account of what he is doing does not settle the matter. Our verse says who knows.",
+            "bn": "ফাসাদ সব সময় নিজের নাম জানে না। ২:১১ ও ২:১২ আয়াতে কিছু লোককে বলা হয়, জমিনে ফাসাদ কোরো না। তারা বলে, আমরা তো কেবল ঠিকঠাক করছি। আল্লাহ জানিয়ে দেন, ফাসাদকারী তারাই, তবে তারা টের পায় না। সে আয়াতগুলো মুনাফিকদের নিয়ে, ৩:৬৩ আয়াতের অতিথিদের নিয়ে নয়। দুই দলকে এক করে ফেলা ঠিক হবে না। মিল শুধু শব্দটায়, আর তার সঙ্গে আসা এক সতর্কতায়: নিজের কাজ সম্পর্কে মানুষ নিজে যা বলে, তাতে ফয়সালা হয়ে যায় না। কে জানেন, আমাদের আয়াত সেটাই বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Knowing Is the Warning",
+          "bn": "জানাটাই যখন হুঁশিয়ারি"
+        },
+        "p": [
+          {
+            "en": "The second half of the verse names no punishment. It says only that Allah knows. Abu Hayyan explains that what is meant is what follows from His knowledge: He will requite them, and the penalty is expressed through the knowledge it comes from. At-Tabari describes the knowing itself: He knows them and their deeds, counts those deeds and keeps them, until He repays them. As-Samarqandi calls it a word of threat. Ibn Kathir adds that nothing escapes Him.",
+            "bn": "আয়াতের দ্বিতীয় অংশে কোনো শাস্তির নাম নেই। শুধু বলা হয়েছে, আল্লাহ জানেন। আবু হাইয়ান বুঝিয়ে দেন, উদ্দেশ্য হলো এই জানার ফল: তিনি তাদের প্রতিফল দেবেন। যে জ্ঞান থেকে শাস্তি আসে, সেই জ্ঞানের কথা বলেই শাস্তির কথা বলা হয়েছে। তাবারী জানাটারই বর্ণনা দেন: তিনি তাদের জানেন, তাদের কাজও জানেন। সেসব গুনে রাখেন, সংরক্ষণ করেন, শেষে তার প্রতিদান দেন। সামারকান্দী একে বলেন হুমকির কথা। ইবন কাসীর যোগ করেন, তাঁর হাত থেকে কিছুই ফসকায় না।"
+          },
+          {
+            "en": "Al-Alusi passes on another reading under 'it is said', and hints that he has doubts about it. On that view Allah is telling the Prophet ﷺ that He knows these people argue without right, and that they will not come forward to the invocation because they recognise his prophethood; the words are there to console him. The two readings hear different things in the same sentence. One hears a warning to those who turn away. The other hears comfort for the one they turned from.",
+            "bn": "আলূসী 'বলা হয়' বলে আরেকটি ব্যাখ্যা আনেন, আর তাতে যে তাঁর আপত্তি আছে সে ইঙ্গিতও দেন। সে ব্যাখ্যায় আল্লাহ নবী ﷺ-কে জানাচ্ছেন: এরা যে অন্যায়ভাবে তর্ক করছে, তা তিনি জানেন। তারা যে মুবাহালায় এগিয়ে আসবে না, তাও জানেন, কারণ তাঁর নবুওয়াত তারা চিনতে পেরেছে। কথাটা তাঁকে সান্ত্বনা দেওয়ার জন্য। একই বাক্যে দুই ব্যাখ্যা দুই সুর শোনে। একটিতে শোনা যায় মুখ ফেরানো লোকদের প্রতি হুঁশিয়ারি। অন্যটিতে শোনা যায় তাঁর জন্য সান্ত্বনা, যাঁর দিক থেকে তারা মুখ ফিরিয়েছিল।"
+          },
+          {
+            "en": "The exact phrase, 'alimun bi- followed by al- and a kind of people, comes seven times in the Qur'an. Four times the people are the wrongdoers, in 2:95, 2:246, 9:47 and 62:7. Twice they are the God-fearing, in 3:115 and 9:44. Only here are they the corrupters. So the words that warn in 3:63 reassure in 3:115, which says of upright people among the People of the Scripture that no good they do will be denied them. The knowledge is one. What differs is what it finds.",
+            "bn": "'আলীমুন বি' আর তার পরে 'আল' যুক্ত এক শ্রেণির মানুষের নাম, হুবহু এই গড়নের কথা কুরআনে এসেছে সাতটি আয়াতে। চারটিতে সেই মানুষ যালিমরা: ২:৯৫, ২:২৪৬, ৯:৪৭ ও ৬২:৭। দুটিতে মুত্তাকীরা: ৩:১১৫ ও ৯:৪৪। ফাসাদকারীদের কথা এভাবে এসেছে শুধু এখানে। তাই ৩:৬৩ আয়াতে যে কথা সাবধান করে, ৩:১১৫ আয়াতে সে কথাই ভরসা দেয়। সেখানে আহলে কিতাবের সৎ মানুষদের সম্পর্কে বলা হয়েছে, তাদের কোনো ভালো কাজ অস্বীকার করা হবে না। জ্ঞান একটাই। তফাত শুধু এতে যে সে জ্ঞান কার মধ্যে কী পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Condition, Four Replies",
+          "bn": "একই শর্ত, চার জবাব"
+        },
+        "p": [
+          {
+            "en": "Surah Al 'Imran says 'if they turn away' four times, and each time the words after it are different. In 3:20: then your duty is only to convey. In 3:32, as at-Tabari reads it: then Allah does not love those who reject faith. In 3:63: then Allah knows the corrupters. In 3:64: then say, bear witness that we are Muslims. Two of them tell the Prophet ﷺ and the believers what is theirs to do, and two say what belongs to Allah. Setting the four side by side is this reflection's own reading.",
+            "bn": "সূরা আলে ইমরানে 'তারা যদি মুখ ফিরিয়ে নেয়' কথাটা চারবার এসেছে, আর প্রতিবার তার পরের কথা আলাদা। ৩:২০ আয়াতে: তবে তোমার কাজ শুধু পৌঁছে দেওয়া। ৩:৩২ আয়াতে, তাবারীর ব্যাখ্যায়: তবে আল্লাহ কাফিরদের ভালোবাসেন না। ৩:৬৩ আয়াতে: তবে আল্লাহ ফাসাদকারীদের জানেন। ৩:৬৪ আয়াতে: তবে বলো, সাক্ষী থাকো, আমরা মুসলিম। দুটিতে বলা হয়েছে নবী ﷺ ও মুমিনদের কী করার আছে। আর দুটিতে বলা হয়েছে কোনটা আল্লাহর এখতিয়ারে। চারটিকে এভাবে পাশাপাশি রেখে পড়া এ লেখার নিজের ভাবনা।"
+          },
+          {
+            "en": "Ar-Razi hears in 3:63 an instruction that the wording leaves unspoken. Know, he says, that their turning away is only out of stubbornness, so end your talk with them and entrust their affair to Allah, for He knows the corruption of the corrupters and sees the aims in their hearts. Stubbornness is his reading of those visitors. Sight of their hearts he leaves to Allah alone, and no onlooker has it. What he draws for the Prophet ﷺ is an ending: the explaining had been done, and the matter could be handed over.",
+            "bn": "৩:৬৩ আয়াতে রাযী এমন এক নির্দেশ শোনেন, যা শব্দে বলা নেই। তিনি বলেন, জেনে রাখো, তাদের মুখ ফেরানো নিছক জেদ থেকে। তাই তাদের সঙ্গে কথা শেষ করো, তাদের ব্যাপার আল্লাহর হাতে সঁপে দাও। ফাসাদকারীদের ফাসাদ তিনি জানেন, তাদের অন্তরের উদ্দেশ্যও দেখেন। জেদের কথাটা সেই অতিথিদের ব্যাপারে রাযীর নিজের ব্যাখ্যা। আর অন্তর দেখার কথা তিনি বলেন শুধু আল্লাহর বেলায়, বাইরের কোনো দর্শকের সে ক্ষমতা নেই। নবী ﷺ-এর জন্য তিনি এখান থেকে পান একটা সমাপ্তি: বোঝানোর কাজ হয়ে গেছে, এবার বিষয়টা তুলে দেওয়া যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Their Visit Ended",
+          "bn": "সাক্ষাৎ যেভাবে শেষ হলো"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di judges the visitors severely: they stayed content with their religion while certain it was false, and he calls that the utmost corruption. Ibn Ashur takes their drawing back as a sign that they meant to be obstinate and were not seeking the truth. Al-Bukhari 4380, given here only in gist, lets us hear a worry: one of their two leaders told the other not to go ahead, because if this was a prophet, neither they nor their descendants would prosper. The full wording is in the reflection on 3:59 to 3:61.",
+            "bn": "অতিথিদের ব্যাপারে সা'দীর রায় কঠোর: নিজেদের ধর্ম বাতিল বলে নিশ্চিত হয়েও তারা তা নিয়েই সন্তুষ্ট থাকল, আর একেই তিনি বলেন চরম ফাসাদ। ইবন আশূর তাদের পিছিয়ে যাওয়াকে দেখেন এই লক্ষণ হিসেবে যে তারা জেদ ধরেই ছিল, সত্য খুঁজছিল না। বুখারীর ৪৩৮০ নম্বর হাদীসে একটা শঙ্কার কথা শোনা যায়, এখানে শুধু তার সারটুকু বলা হলো। তাদের দুই নেতার একজন অন্যজনকে এগোতে মানা করেন, কারণ ইনি সত্যিই নবী হলে তারাও সফল হবে না, তাদের বংশধরেরাও না। পুরো কথাটা আছে ৩:৫৯ থেকে ৩:৬১ আয়াতের লেখায়।"
+          },
+          {
+            "en": "How did it end? In Ibn Ishaq's account, which at-Tabari and Ibn Kathir relay, they told the Prophet ﷺ that they would leave him on his religion and go back on theirs, and asked him to send one of his Companions to judge between them in disputes over property, since they found his people acceptable. They left with an agreement, not under a curse. No commentary read here ties a hadith to the wording of 3:63 itself. Ibn Ashur relates an account of the settlement and names no collection for it, so it is only mentioned.",
+            "bn": "শেষটা কেমন হয়েছিল? ইবন ইসহাকের যে বিবরণ তাবারী ও ইবন কাসীর আনেন, তাতে তারা নবী ﷺ-কে জানায়, তাঁকে তাঁর দ্বীনের উপর রেখে তারা নিজেদের দ্বীনে ফিরে যাবে। তারা চায়, তিনি তাঁর একজন সাহাবিকে পাঠান, যিনি সম্পদ নিয়ে তাদের বিরোধ মেটাবেন, কারণ তাঁর লোকদের উপর তাদের আস্থা আছে। তারা ফিরেছিল সমঝোতা নিয়ে, লানত নিয়ে নয়। এখানে পড়া কোনো তাফসীর ৩:৬৩ আয়াতের কথার সঙ্গে কোনো হাদীস জুড়ে দেয়নি। ইবন আশূর সমঝোতার একটি বিবরণ আনেন, তবে কোনো হাদীসগ্রন্থের নাম নেন না। তাই এখানে শুধু তার উল্লেখ রইল।"
+          },
+          {
+            "en": "The verse describes people who met the Prophet ﷺ, heard the account from him and turned from it. It licenses nothing against any Christian living today, or against any other person or community: no insult, no suspicion, no harm. It gives nobody the right to call a neighbour a corrupter because he believes differently. 5:82 says that the nearest in affection to the believers are those who say, we are Christians. And the knowledge this verse speaks of is Allah's. It was not handed to us to use on other people.",
+            "bn": "আয়াতটি তাদের কথা বলে, যারা নবী ﷺ-এর সঙ্গে দেখা করেছিল, তাঁর মুখে ঘটনাটা শুনেছিল, তারপর মুখ ফিরিয়েছিল। আজকের কোনো খ্রিস্টানের বিরুদ্ধে, বা অন্য কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না: না অপমানের, না সন্দেহের, না ক্ষতি করার। বিশ্বাস আলাদা বলে প্রতিবেশীকে ফাসাদকারী ডাকার অধিকারও কাউকে দেয় না। ৫:৮২ আয়াত বলে, মুমিনদের প্রতি ভালোবাসায় সবচেয়ে কাছের তারা, যারা বলে, আমরা খ্রিস্টান। আর এ আয়াতে যে জানার কথা আছে, তা আল্লাহর। একে অন্যের উপর খাটানোর জন্য তা আমাদের হাতে দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Once You Have Said It Well",
+          "bn": "ভালোভাবে বলে ফেলার পর"
+        },
+        "p": [
+          {
+            "en": "What follows is this reflection's own counsel. Most of us have explained something true, with care, and watched the other person walk off: a son who has stopped praying, a friend who will not hear about a debt, a colleague who changes the subject. It hurts, and the pull is to say it again, louder, or to give the person a name. The verse shows another ending. Say it well, leave the door open, pray for them, and let it be enough that Allah knows.",
+            "bn": "এবারের পরামর্শটুকু এ লেখার নিজের। যত্ন করে একটা সত্য কথা বোঝালাম, আর মানুষটা উঠে চলে গেল, এমন অভিজ্ঞতা কমবেশি সবারই আছে। হয়তো ছেলে নামায ছেড়ে দিয়েছে, বন্ধু দেনার কথা শুনতে চায় না, সহকর্মী প্রসঙ্গ ঘুরিয়ে দেয়। কষ্ট লাগে। মন চায় আবার বলি, আরও জোরে বলি, কিংবা মানুষটার গায়ে একটা নাম সেঁটে দিই। আয়াতটি অন্য এক সমাপ্তি দেখায়। ভালোভাবে বলুন, দরজা খোলা রাখুন, তার জন্য দোয়া করুন। তারপর আল্লাহ জানেন, এটুকুকেই যথেষ্ট ভাবুন।"
+          },
+          {
+            "en": "Then turn the verse round. When was it I who turned away? It may have been a correction I knew was right, or advice I disliked because of who gave it. Ibn Kathir's short definition is uncomfortable because it seems to reach small things too: leaving what is true for what is not. And the harm seldom stops with me. A child learns from my excuse, and a friend borrows it.",
+            "bn": "এবার আয়াতটা নিজের দিকে ঘোরান। মুখ ফিরিয়ে নেওয়া মানুষটা আমি ছিলাম কবে? হয়তো কেউ ভুল ধরিয়ে দিয়েছিল, আর আমি জানতাম সে ঠিক। হয়তো উপদেশটা ভালো লাগেনি শুধু কে দিয়েছে তা দেখে। ইবন কাসীরের ছোট্ট সংজ্ঞাটা অস্বস্তিতে ফেলে, কারণ ছোটখাটো ব্যাপারেও তা খেটে যায় বলে মনে হয়: হক ছেড়ে বাতিলের দিকে যাওয়া। আর ক্ষতিটা আমার মধ্যে থেমে থাকে কমই। আমার অজুহাত দেখে সন্তান শেখে, বন্ধু সেটা ধার নেয়।"
+          },
+          {
+            "en": "Having turned away is not the same as being unable to turn back. While I live, what Allah knows of me can still include my return. So I can ask Him, in words composed for this reflection and not transmitted as a du'a: O Allah, You know what I spoil and what I mend. Show me the truth I have been avoiding, make me glad to accept it, and let no one be harmed because I once turned from it.",
+            "bn": "একবার মুখ ফিরিয়েছি মানে আর ফেরা যাবে না, তা নয়। যত দিন বেঁচে আছি, আল্লাহ আমার সম্পর্কে যা জানেন, তার মধ্যে আমার ফিরে আসাটাও থাকতে পারে। তাই তাঁর কাছে চাইতে পারি। কথাগুলো এ লেখার জন্য সাজানো, বর্ণিত কোনো দোয়া নয়: হে আল্লাহ, আমি কী নষ্ট করি আর কী ঠিক করি, আপনি জানেন। যে সত্য আমি এড়িয়ে চলছি, তা আমাকে দেখিয়ে দিন। খুশিমনে তা মেনে নেওয়ার তাওফিক দিন। আমি একদিন মুখ ফিরিয়েছিলাম বলে আর কারও যেন ক্ষতি না হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "3:64": {
     "sections": [
       {
