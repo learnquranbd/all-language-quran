@@ -1211,6 +1211,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "46:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Newcomers Become the Argument",
+          "bn": "আগে আসা মানুষেরাই যখন আপত্তি"
+        },
+        "p": [
+          {
+            "en": "Law kana khayran ma sabaquna ilayh: had it been good, they would not have gone ahead of us to it. The previous verse asked the deniers to consider where they would stand if the Qur'an were from Allah; the reflection on 46:10 follows that question and the dispute over its witness. Here they speak. Their answer does not touch the question. It offers no flaw in the recited verses. It looks at the people who have already believed, and treats their early arrival as proof against what they believed in.",
+            "bn": "লাও কানা খাইরান মা সাবাকূনা ইলাইহ: এটা ভালো কিছু হলে তারা আমাদের আগে এর দিকে পৌঁছাতে পারত না। ঠিক আগের আয়াতে অস্বীকারকারীদের ভেবে দেখতে বলা হয়েছিল, কুরআন আল্লাহর কাছ থেকে এসে থাকলে তাদের অবস্থা কী হবে। সেই প্রশ্ন আর তার সাক্ষীকে নিয়ে মতভেদ আছে ৪৬:১০ আয়াতের আলোচনায়। এবার তারা মুখ খুলল। কিন্তু প্রশ্নটার ধারেকাছেও গেল না। তিলাওয়াত করা আয়াতের কোনো ভুল তারা দেখাল না। তারা তাকাল যাঁরা আগেই ঈমান এনেছেন তাঁদের দিকে, আর তাঁদের আগে পৌঁছানোকেই দাঁড় করাল সেই ঈমানের বিপক্ষে প্রমাণ হিসেবে।"
+          },
+          {
+            "en": "To whom are they talking? The words are lilladhina amanu, to or of those who believed, yet the verb says they preceded us, not you. Ibn Kathir takes it as something said about the believers. Al-Qurtubi records two explanations: the disbelievers may have been speaking to some of the believers about others, or the sentence may pass from direct address to the third person, as 10:22 does when it turns from you to them in the middle of a sea voyage. Al-Muyassar simply restores the address: you would not have preceded us to believing it.",
+            "bn": "কথাটা তারা বলছে কাকে? আরবি শব্দ লিল্লাযীনা আমানূ, মানে মুমিনদের উদ্দেশে অথবা মুমিনদের সম্পর্কে। অথচ ক্রিয়াটি বলছে 'তারা আমাদের আগে গেছে', 'তোমরা' নয়। ইবন কাসীর একে ধরেন মুমিনদের সম্পর্কে বলা কথা হিসেবে। কুরতুবী দুটি ব্যাখ্যা লেখেন। হতে পারে, কাফিররা কিছু মুমিনের সঙ্গে অন্য মুমিনদের নিয়ে কথা বলছিল। আবার হতে পারে, বাক্যটি সরাসরি সম্বোধন ছেড়ে দূরের কারও কথা বলার ভঙ্গিতে চলে গেছে, যেমন ১০:২২ আয়াতে সমুদ্রযাত্রার মাঝখানে 'তোমরা' হয়ে যায় 'তারা'। মুয়াসসার সোজাসুজি সম্বোধনটাই ফিরিয়ে আনে: তোমরা আমাদের আগে এটা সত্য বলে মেনে নিতে পারতে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "We Are Mightier, and We",
+          "bn": "আমরা বেশি সম্মানী, আর আমরা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari carries two chains to Qatada, who heard in this the voice of the idolaters. In the first, some of them said: we are mightier, and we, and we; had it been good, so-and-so and so-and-so would not have gone ahead of us to it. Each we is left unfinished. In the second they were people who had been mightier than the believers before Islam, and they swore by Allah that the sons of so-and-so could not have beaten them to anything good.",
+            "bn": "তাবারী কাতাদা পর্যন্ত দুটি সনদ আনেন। কাতাদা এ কথায় শুনেছেন মুশরিকদের গলা। প্রথম বর্ণনায় তাদের কিছু লোক বলেছিল: আমরা বেশি সম্মানী, আর আমরা, আর আমরা। এটা ভালো হলে অমুক আর অমুক আমাদের আগে এর কাছে পৌঁছাত না। প্রতিটি 'আমরা'র পর কথাটা অসমাপ্ত থেকে যায়। দ্বিতীয় বর্ণনায় তারা এমন লোক, জাহিলিয়াতের যুগে যাদের প্রতাপ মুমিনদের চেয়ে বেশি ছিল। আল্লাহর কসম খেয়ে তারা বলেছিল, ভালো কিছু হলে অমুকের সন্তানেরা তাদের আগে তা পেত না।"
+          },
+          {
+            "en": "Ibn Kathir puts names to the so-and-sos: Bilal, 'Ammar, Suhayb and Khabbab (RA), and others like them among the weak, the male slaves and the female slaves. Then he explains what lay under the remark. The speakers believed that they themselves had standing with Allah and that He took special care of them. That, he says, was a gross mistake and a plain error, and he sets 6:53 beside it, where such people ask in wonder whether these are the ones Allah has favoured. The reflection on 6:53 stays with that question.",
+            "bn": "সেই 'অমুক আর অমুক' কারা, ইবন কাসীর তাঁদের নাম বলেন: বিলাল, আম্মার, সুহাইব ও খাব্বাব (রাঃ), আর তাঁদের মতো দুর্বল মানুষ, দাস ও দাসীরা। তারপর তিনি দেখান, মন্তব্যটার তলায় কী ছিল। বক্তারা বিশ্বাস করত, আল্লাহর কাছে তাদের আলাদা মর্যাদা আছে, তাদের প্রতি তাঁর বিশেষ নজর আছে। তিনি বলেন, এটা ছিল মারাত্মক ভুল, স্পষ্ট ভ্রান্তি। এর পাশে তিনি রাখেন ৬:৫৩ আয়াত, যেখানে এমন লোকেরাই অবাক হয়ে জিজ্ঞেস করে, আল্লাহ কি এদেরই অনুগ্রহ করলেন? সেই প্রশ্ন নিয়ে বিস্তারিত আছে ৬:৫৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Qatada answers them briefly, and at-Tabari gives the answer in both reports: Allah singles out for His mercy whom He wills. The second adds that Allah honours with His mercy whom He wills. It does not say that the weak were chosen for being weak, or that the strong were shut out for being strong. It moves the whole matter away from rank. Guidance was never an honour handed down by seniority, so nobody's place in Makkah could show who ought to have received it before others.",
+            "bn": "কাতাদা তাদের জবাব দেন এক কথায়, তাবারীর দুই বর্ণনাতেই তা আছে: আল্লাহ যাকে চান, তাকে নিজের রহমতের জন্য বেছে নেন। দ্বিতীয় বর্ণনায় আরও আছে, আল্লাহ যাকে চান নিজের রহমত দিয়ে সম্মানিত করেন। জবাবে বলা হয়নি যে দুর্বলেরা দুর্বল বলেই বাছাই হয়েছেন, বা শক্তিমানেরা শক্তিমান বলেই বাদ পড়েছে। কথাটা গোটা বিষয়কে পদমর্যাদার হিসাব থেকেই সরিয়ে আনে। হেদায়েত কোনোদিন বংশ বা বয়সের ক্রম ধরে বিলি হওয়া সম্মান ছিল না। তাই মক্কায় কার আসন কোথায়, তা দেখে বলা যেত না কার আগে পাওয়ার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Sentence, Several Reported Speakers",
+          "bn": "এক কথা, বক্তা নিয়ে নানা বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Who said it is disputed. At-Tabari's first gloss gives the words to those Jews of the Children of Israel who denied the Prophet ﷺ, and he says openly that this follows from taking the witness of 46:10 to be 'Abdullah ibn Salam (RA). If 46:10 is about the idolaters of Quraysh, he continues, then this verse should be read of them too. Qatada did read it so, and at-Tabari remarks that in doing so he left his own explanation of 46:10. Al-Baghawi opens with the first view, and al-Qurtubi relays from ath-Tha'labi that most commentators held it.",
+            "bn": "কথাটা কে বলেছিল, তা নিয়ে মতভেদ আছে। তাবারীর প্রথম ব্যাখ্যায় বক্তা বনী ইসরাঈলের সেই ইহুদিরা, যারা নবী ﷺ-কে অস্বীকার করেছিল। তিনি খোলাখুলি বলেন, ৪৬:১০ আয়াতের সাক্ষী আবদুল্লাহ ইবন সালাম (রাঃ) হলে তবেই এ ব্যাখ্যা দাঁড়ায়। আর ৪৬:১০ যদি কুরাইশের মুশরিকদের নিয়ে হয়, তবে এ আয়াতও তাদের নিয়েই পড়তে হবে। কাতাদা সেভাবেই পড়েছেন। তাবারীর মন্তব্য, এতে কাতাদা ৪৬:১০ নিয়ে নিজেরই ব্যাখ্যা ছেড়ে দিয়েছেন। বাগাভী শুরু করেন প্রথম মতটি দিয়ে। কুরতুবী সা'লাবী থেকে জানান, অধিকাংশ মুফাসসির এ মতই নিয়েছেন।"
+          },
+          {
+            "en": "Al-Qurtubi announces six opinions on the occasion. Abu al-Mutawakkil tied it to Abu Dharr (RA), whose people of Ghifar accepted Islam, after which Quraysh made the remark about them. 'Urwa ibn az-Zubayr tied it to Zinnira (RA), a woman whose early Islam the chiefs of Quraysh held up in the same way; Ma'arif al-Qur'an also relays a report naming her, from Ibn al-Mundhir. Al-Kalbi and others heard stronger tribes speaking of smaller ones as mere herders of lambs. Masruq has the disbelievers say that the Jews would not have reached it before them.",
+            "bn": "কুরতুবী বলেন, নাযিলের কারণ নিয়ে মত আছে ছয়টি। আবুল মুতাওয়াক্কিল একে যুক্ত করেন আবু যার (রাঃ)-এর সঙ্গে। তাঁর গোত্র গিফার ইসলাম গ্রহণ করলে কুরাইশ তাদের নিয়ে এ মন্তব্য করে। উরওয়া ইবনুয যুবাইর যুক্ত করেন যিন্নীরা (রাঃ)-এর সঙ্গে। এই নারীর আগেভাগে ইসলাম গ্রহণ নিয়েও কুরাইশের নেতারা একই কথা তুলেছিল। মাআরিফুল কুরআনও ইবনুল মুনযির থেকে তাঁর নামে একটি বর্ণনা আনে। কালবী ও আরও কেউ কেউ এতে শোনেন বড় গোত্রের কথা, যারা ছোট গোত্রকে বলেছিল নিছক ভেড়ার ছানার রাখাল। মাসরূকের বর্ণনায় কাফিররা বলে, ভালো হলে ইহুদিরা আমাদের আগে এতে পৌঁছাত না।"
+          },
+          {
+            "en": "None of the commentaries read here grades any of these reports, so none is given here as settled fact. They do share one shape. Whether the speakers were chiefs in Makkah, tribesmen in the desert or people of an earlier scripture, each account has someone look at who came first and conclude that the thing itself cannot be good. The Qur'an gives the sentence without a name. It says only those who disbelieved, and so leaves the reader with the reasoning, which can be examined whoever first spoke it.",
+            "bn": "এখানে যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এসব বর্ণনার মান জানায় না। তাই কোনোটিকে এখানে প্রমাণিত ঘটনা হিসেবে বলা হচ্ছে না। তবে সবগুলোর গড়ন এক। বক্তা মক্কার নেতা হোক, মরুভূমির গোত্রের লোক হোক, বা আগের কোনো কিতাবের অনুসারী হোক, প্রতিটি বর্ণনায় কেউ একজন দেখছে কে আগে এসেছে, আর তা থেকে ধরে নিচ্ছে জিনিসটাই ভালো হতে পারে না। কুরআন কথাটা এনেছে নাম ছাড়া। শুধু বলেছে, যারা কুফর করেছে। পাঠকের সামনে তাই থাকে যুক্তিটা, আর প্রথমে যে-ই বলে থাকুক, যুক্তিকে যাচাই করা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Stood There at First",
+          "bn": "শুরুতে পাশে ছিলেন যাঁরা"
+        },
+        "p": [
+          {
+            "en": "No commentary read here attaches a graded hadith to the occasion of this verse. A general narration, not tied to it, shows who the first arrivals were. Al-Bukhari (3660) records in his Sahih that 'Ammar (RA), one of the men Ibn Kathir names, said: \"I saw the Messenger of Allah ﷺ, and there was no one with him but five slaves, two women, and Abu Bakr.\" (our translation) The narration lists them in that order and adds no comment.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের প্রেক্ষাপটে মান-জানানো কোনো হাদীস আনে না। একটি সাধারণ বর্ণনা আছে, আয়াতের সঙ্গে যুক্ত নয়, তবে তাতে দেখা যায় প্রথমে কারা এসেছিলেন। বুখারী তাঁর সহীহ গ্রন্থে (৩৬৬০) আম্মার (রাঃ) থেকে বর্ণনা করেন, ইবন কাসীর যাঁদের নাম বলেছেন তিনি তাঁদেরই একজন। তিনি বলেন: \"আমি রাসূলুল্লাহ ﷺ-কে দেখেছি, তখন তাঁর সঙ্গে পাঁচজন দাস, দুজন নারী আর আবু বকর ছাড়া কেউ ছিল না।\" (আমাদের অনুবাদ) বর্ণনাটি এই ক্রমেই তাঁদের কথা বলে, কোনো মন্তব্য জোড়ে না।"
+          },
+          {
+            "en": "Yet Abu Bakr (RA) is in the same sentence, a free man standing with people who were owned. Another report in al-Bukhari (3754) shows how that company came to be spoken of later: 'Umar (RA) used to give Abu Bakr and Bilal (RA) one and the same title of honour, and to say that the first had set the second free. Those whose presence had been used as an argument against the message were now named with respect.",
+            "bn": "অথচ একই বাক্যে আছেন আবু বকর (রাঃ)-ও, এক স্বাধীন মানুষ, দাঁড়িয়ে আছেন এমন মানুষদের পাশে যাঁদের মালিক ছিল অন্য কেউ। পরে এই সঙ্গীদের কথা কীভাবে বলা হতো, বুখারীর আরেকটি বর্ণনায় (৩৭৫৪) তা দেখা যায়। উমর (রাঃ) আবু বকর আর বিলাল (রাঃ) দুজনকেই একই সম্মানের উপাধিতে ডাকতেন, আর বলতেন, প্রথমজন দ্বিতীয়জনকে মুক্ত করেছেন। যাঁদের উপস্থিতিকে একদিন এই বার্তার বিরুদ্ধে যুক্তি বানানো হয়েছিল, এখন তাঁদের নাম উচ্চারিত হচ্ছে শ্রদ্ধার সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Questions Left Unanswered",
+          "bn": "যে তিন প্রশ্নের জবাব নেই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di calls the remark bahraja, glitter with nothing behind it, and takes it apart by asking for its proof. What evidence shows that the mark of truth is for its deniers to reach it before the believers? Then he puts three questions. Are they purer in soul? Are they more complete in mind? Or is guidance in their hands? The remark only works if one of these is granted. Once they are said aloud, the sentence that sounded like an argument turns out to be a claim about the people making it.",
+            "bn": "সা'দী এ কথাকে বলেন বাহরাজা, মানে এমন চাকচিক্য যার ভেতরে কিছু নেই। তারপর প্রমাণ চেয়ে একে খুলে ফেলেন। কোন দলিল বলে যে সত্যের চিহ্ন হলো, অস্বীকারকারীরা মুমিনদের আগে সেখানে পৌঁছাবে? এরপর তিনি তিনটি প্রশ্ন রাখেন। তাদের অন্তর কি বেশি পবিত্র? তাদের বুদ্ধি কি বেশি পূর্ণ? নাকি হেদায়েত তাদেরই হাতে? এর কোনো একটা মেনে নিলে তবেই কথাটা টেকে। প্রশ্নগুলো মুখে উচ্চারণ করলেই বোঝা যায়, যা যুক্তি বলে শোনাচ্ছিল, তা আসলে বক্তাদের নিজেদের সম্পর্কেই এক দাবি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an describes the habit from inside. Pride bends the intellect as well, it says: an arrogant person takes his own opinions and deeds as the criterion for right and wrong, good and bad, and if he does not like a thing he counts everyone who does as foolish. Ibn Kathir closes his comment with the Prophet's ﷺ definition of pride, which has two halves, refusing the truth and looking down on people. The full narration is in the reflection on 7:48. This one remark manages both halves at once.",
+            "bn": "মাআরিফুল কুরআন অভ্যাসটাকে দেখায় ভেতর থেকে। অহংকার বুদ্ধিকেও বাঁকিয়ে দেয়। অহংকারী মানুষ নিজের মত আর নিজের কাজকেই বানায় ঠিক-বেঠিক, ভালো-মন্দের মাপকাঠি। কোনো কিছু তার পছন্দ না হলে, যারা সেটা পছন্দ করে তাদের সবাইকে সে বোকা ভাবে। ইবন কাসীর আলোচনা শেষ করেন নবী ﷺ-এর দেওয়া অহংকারের সংজ্ঞা দিয়ে। তার দুটি ভাগ: সত্যকে মানতে না চাওয়া, আর মানুষকে ছোট করে দেখা। পুরো হাদীসটি আছে ৭:৪৮ আয়াতের আলোচনায়। এই একটা মন্তব্যে দুটো ভাগই একসঙ্গে ধরা পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Argument That Turns Around",
+          "bn": "যে যুক্তি নিজের দিকেই ফেরে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi passes on from al-Mawardi that this objection rebounds on those who make it. Anyone who differs with them can say it back: if what you follow were good, we would not have turned away from it; and if your denial of the Messenger were good, you would not have been ahead of us in it. An argument that serves both sides equally well proves nothing for either. It shows only that two groups arrived at different times.",
+            "bn": "কুরতুবী মাওয়ার্দী থেকে জানান, এ আপত্তি উল্টে গিয়ে আপত্তিকারীদের উপরেই পড়ে। তাদের সঙ্গে যার মতের মিল নেই, সে-ই কথাটা ফিরিয়ে দিতে পারে: তোমরা যা মানো তা ভালো হলে আমরা তা থেকে মুখ ফেরাতাম না। আর রাসূলকে তোমাদের অস্বীকার করাটা ভালো হলে তোমরা তাতে আমাদের আগে থাকতে না। যে যুক্তি দুই পক্ষের কাজেই সমান লাগে, তা কারও পক্ষেই কিছু প্রমাণ করে না। তাতে শুধু এটুকু জানা যায় যে দুই দল দুই সময়ে পৌঁছেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Running Down What They Missed",
+          "bn": "না পেয়ে তার নিন্দা"
+        },
+        "p": [
+          {
+            "en": "Wa-idh lam yahtadu bihi: and since they were not guided by it. By what? Al-Qurtubi lists faith, the Qur'an, and Muhammad ﷺ. Ibn Kathir, al-Baghawi and al-Muyassar say the Qur'an, and al-Baghawi adds, as the people of faith were guided by it. At-Tabari joins the Messenger to the message: they did not see, through Muhammad ﷺ and the guidance he brought from Allah, the way to the straight road. The same Book was recited to both groups, and one of them found its way by it.",
+            "bn": "ওয়া ইয লাম ইয়াহতাদূ বিহী: আর যেহেতু তারা এর দ্বারা পথ পেল না। কীসের দ্বারা? কুরতুবী তিনটি মত লেখেন: ঈমান, কুরআন, মুহাম্মাদ ﷺ। ইবন কাসীর, বাগাভী ও মুয়াসসার বলেন কুরআন। বাগাভী সঙ্গে জোড়েন, যেমন করে ঈমানদারেরা এর দ্বারা পথ পেয়েছে। তাবারী বার্তাবাহক আর বার্তাকে একসঙ্গে ধরেন: মুহাম্মাদ ﷺ আর আল্লাহর কাছ থেকে তিনি যে হেদায়েত এনেছেন, তা দিয়ে তারা সোজা পথটা দেখতে পেল না। একই কিতাব দুই দলকেই শোনানো হয়েছিল, এক দল তা দিয়ে পথ খুঁজে নিল।"
+          },
+          {
+            "en": "As-Sa'di reads the clause as the cause of everything that follows. They were consoling themselves, he says, like a person who could not get hold of a thing and then set about disparaging it. The greatest of gifts had passed them by, so they attacked it as a lie, when it is the truth in which there is no doubt. Al-Qurtubi likewise says that when they did not find guidance they turned hostile to it, and he relates an exchange about being the enemy of what one does not know; the reflection on 10:39 tells it.",
+            "bn": "সা'দীর কাছে পরের সবকিছুর কারণ এই অংশেই। তিনি বলেন, তারা নিজেদের সান্ত্বনা দিচ্ছিল, ঠিক সেই লোকের মতো যে কোনো জিনিস হাতে পায়নি, তারপর তার নিন্দা শুরু করেছে। সবচেয়ে বড় দান তাদের হাতছাড়া হয়ে গেল, তাই তারা তাকে মিথ্যা বলে আঘাত করল। অথচ এ সেই সত্য যাতে কোনো সন্দেহ নেই। কুরতুবীও বলেন, হেদায়েত না পেয়ে তারা এর শত্রু হয়ে উঠল। মানুষ যা জানে না তার শত্রু হয়, এ নিয়ে একটা কথোপকথনও তিনি আনেন। সেটি আছে ১০:৩৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Old Is an Insult",
+          "bn": "পুরনো বলা যখন কটাক্ষ"
+        },
+        "p": [
+          {
+            "en": "Fa-sa-yaquluna hadha ifkun qadim: so they will say, this is an ancient falsehood. Ibn Kathir glosses ifk as a lie and qadim as handed down from people of old, and says that they belittle the Qur'an and its people by it. At-Tabari explains: lies out of the reports of the ancients. He supports this with 25:5, where they call it tales of the former peoples that he has had written down, and al-Baghawi and al-Qurtubi recall the same phrase. The charge of outside help is answered in the reflection on 25:4.",
+            "bn": "ফাসাইয়াকূলূনা হাযা ইফকুন কাদীম: তাই তারা বলবে, এ তো এক পুরনো মিথ্যা। ইবন কাসীর ইফকের অর্থ করেন মিথ্যা, আর কাদীমের অর্থ করেন আগের যুগের মানুষের কাছ থেকে চলে আসা। তিনি বলেন, এ কথায় তারা কুরআন আর কুরআনের অনুসারীদের ছোট করে। তাবারীর ব্যাখ্যা: আগের লোকদের খবর থেকে নেওয়া মিথ্যা। সমর্থনে তিনি আনেন ২৫:৫ আয়াত, যেখানে তারা একে বলে আগের লোকদের কাহিনী, যা তিনি লিখিয়ে নিয়েছেন। বাগাভী ও কুরতুবীও একই কথা মনে করিয়ে দেন। বাইরের সাহায্য নেওয়ার অভিযোগের জবাব আছে ২৫:৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Set the two halves of the verse side by side. This is our own observation, not the commentators'. In the first half the message is refused because of the people who have newly come to it. In the second it is refused for being too old. The followers are wrong and the age is wrong, and in neither half has anyone said what in the message is untrue. The next verse takes up the word ancient and answers it by naming the Book of Musa (AS); the reflection on 46:12 follows that reply.",
+            "bn": "আয়াতের দুই অংশ পাশাপাশি রাখা যাক। কথাটা আমাদের নিজেদের লক্ষ করা, মুফাসসিরদের নয়। প্রথম অংশে বার্তাটা নাকচ হচ্ছে তার নতুন অনুসারীদের দেখে। দ্বিতীয় অংশে নাকচ হচ্ছে বেশি পুরনো বলে। অনুসারী ঠিক নেই, বয়সও ঠিক নেই, অথচ বার্তার কোন কথাটা অসত্য, দুই অংশের কোথাও কেউ তা বলল না। পরের আয়াত 'পুরনো' শব্দটাই তুলে নেয়, আর মূসা (আঃ)-এর কিতাবের নাম নিয়ে তার জবাব দেয়। সেই জবাব নিয়ে কথা আছে ৪৬:১২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Arriving After Someone Else",
+          "bn": "অন্যের পরে পৌঁছালেও ক্ষতি নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports what certain deniers said, and the commentators differ over who they were. It describes their reasoning and licenses nothing against any living person or community, whether Jewish, Arab or any other. Nor does it turn the scale over and make poverty a proof of being right or wealth a proof of being wrong; Abu Bakr (RA) stood in that first small company too. What it takes away is the use of anyone's rank, high or low, as evidence about the truth.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি কিছু অস্বীকারকারীর কথা জানায়, আর তারা কারা ছিল তা নিয়ে মুফাসসিরদের মতভেদ আছে। আয়াত তাদের যুক্তির বর্ণনা দেয়। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এটা কোনো কিছুর অনুমতি দেয় না, সে ইহুদি হোক, আরব হোক বা অন্য কেউ। দাঁড়িপাল্লাটা উল্টে দিয়ে আয়াত এও বলে না যে গরিব হলেই ঠিক, ধনী হলেই ভুল। প্রথম দিনের সেই ছোট দলে আবু বকর (রাঃ)-ও ছিলেন। আয়াত যা কেড়ে নেয় তা হলো, উঁচু বা নিচু কারও পদমর্যাদাকে সত্যের প্রমাণ বানানোর সুযোগ।"
+          },
+          {
+            "en": "The remark is easy to recognise in smaller things. A younger colleague starts praying on time, a cousin with little schooling learns to recite well, a neighbour we never took seriously gives up a bad habit, and something in us looks for the flaw. As-Sa'di's picture of a man disparaging what he could not reach is worth keeping for that moment. We can say instead: they got there before me, and it is good. Being second costs nothing but a little pride, and the way they took is open to us.",
+            "bn": "ছোট ছোট ব্যাপারে এ কথাটা সহজেই চেনা যায়। বয়সে ছোট সহকর্মী সময়মতো নামায ধরেছে, অল্প পড়াশোনা জানা চাচাতো ভাই সুন্দর তিলাওয়াত শিখে ফেলেছে, যে প্রতিবেশীকে কোনোদিন গুরুত্ব দিইনি সে একটা খারাপ অভ্যাস ছেড়েছে। আর আমাদের ভেতরে কেউ একজন খুঁত খুঁজতে শুরু করে। যা নাগালে আসেনি তার নিন্দা করা মানুষ, সা'দীর আঁকা এই ছবিটা ঠিক তখনই মনে রাখার মতো। এর বদলে আমরা বলতে পারি: সে আমার আগে পৌঁছেছে, আর জিনিসটা ভালো। দ্বিতীয় হতে একটু অহংকার ছাড়া আর কিছু খরচ হয় না। যে পথে সে গেছে, তা আমাদের জন্যও খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "46:12": {
     "sections": [
       {

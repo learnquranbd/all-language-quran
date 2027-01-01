@@ -78521,6 +78521,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What cannot protect itself cannot protect you. Let every support that breaks turn you back to Allah, and when you show others the truth, leave them a way to return.",
     "lessonBn": "যে নিজেকে বাঁচাতে পারে না, সে আপনাকেও বাঁচাতে পারবে না। ভেঙে পড়া প্রতিটি ভরসা আপনাকে আল্লাহর দিকে ফেরাক, আর কাউকে সত্য দেখানোর সময় তার ফেরার পথটা খোলা রাখুন।"
+  },
+  "46:11": {
+    "reflectionEn": "They did not say the message was false. They said the wrong people had reached it first. If this were any good, we would have been there before them. In one sentence the speakers made themselves the test of truth: what we welcome is good, and what we missed cannot be. Then, when the Book did not guide them, they needed a name for it, and they called it an old lie. It is a very human road. I can miss something good, feel the sting, and begin to find fault with it, because that hurts less than admitting I am late. But arriving after someone else is no disgrace. The door they entered is still open, and the only question that matters is whether what stands inside is true.",
+    "reflectionBn": "তারা বলেনি যে কথাটা মিথ্যা। তারা বলেছিল, ভুল মানুষেরা আগে পৌঁছে গেছে। এটা ভালো কিছু হলে আমরাই তো ওদের আগে থাকতাম। এক বাক্যেই তারা নিজেদের বানিয়ে ফেলল সত্যের মাপকাঠি: আমরা যা নিই তা ভালো, আর যা আমাদের হাতছাড়া হয়েছে তা ভালো হতেই পারে না। এরপর কিতাব থেকে যখন তারা পথ পেল না, তখন তার একটা নাম দেওয়া দরকার হলো। তারা বলল, পুরনো মিথ্যা। পথটা খুবই মানবিক। ভালো কিছু হাতছাড়া হলে মনে লাগে, আর তখন আমি তার খুঁত ধরতে শুরু করি। দেরি হয়ে গেছে, এ কথা মানার চেয়ে সেটা সহজ। অথচ অন্যের পরে পৌঁছানোতে লজ্জার কিছু নেই। যে দরজা দিয়ে তারা ঢুকেছে, তা এখনো খোলা। আসল প্রশ্ন একটাই: ভেতরে যা আছে, তা কি সত্য?",
+    "pointsEn": [
+      "Whose good example have I brushed aside because of their job, their schooling or their family?",
+      "What good thing have I started to criticise only after I failed to reach it?",
+      "When I hear something true, do I ask whether it is right, or who said it first?",
+      "Is there someone younger or newer in faith than me whom I could learn from this week?",
+      "Where am I staying away from something good only because I would be arriving late?"
+    ],
+    "pointsBn": [
+      "কারও পেশা, পড়াশোনা বা পরিবার দেখে তার কোন ভালো দৃষ্টান্তটা আমি পাশ কাটিয়ে গেছি?",
+      "কোন ভালো জিনিসের সমালোচনা আমি শুরু করেছি কেবল নিজে সেখানে পৌঁছাতে না পেরে?",
+      "সত্য কোনো কথা শুনলে আমি কি দেখি কথাটা ঠিক কি না, নাকি দেখি কে আগে বলল?",
+      "বয়সে ছোট বা দ্বীনের পথে নতুন এমন কে আছে, যার কাছ থেকে এ সপ্তাহে আমি কিছু শিখতে পারি?",
+      "শুধু দেরিতে পৌঁছাব বলে কোন ভালো কাজ থেকে আমি দূরে সরে আছি?"
+    ],
+    "lessonEn": "Judge a thing by whether it is true, not by who reached it before you, and never run down a good you missed when you can still walk towards it.",
+    "lessonBn": "কে আগে পৌঁছেছে তা দেখে নয়, কথাটা সত্য কি না তা দেখে বিচার করুন। আর যে ভালো জিনিস হাতছাড়া হয়েছে তার নিন্দা না করে সেদিকে হাঁটুন, পথ এখনো খোলা।"
   }
 };
 
