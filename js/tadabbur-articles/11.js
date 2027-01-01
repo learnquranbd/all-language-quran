@@ -2739,6 +2739,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:27": {
+    "sections": [
+      {
+        "h": {
+          "en": "The First Voices Against Him",
+          "bn": "বিরোধিতার প্রথম কণ্ঠ"
+        },
+        "p": [
+          {
+            "en": "Nuh (AS) has spoken only two verses in this surah so far. He is a clear warner (11:25), and his people should worship none but Allah, because he fears for them the punishment of a painful day (11:26). The first to answer are al-mala'. At-Tabari explains the word as the great and noble men of his people, who disbelieved in Allah and denied his prophethood. As-Sa'di remarks that this is the usual way with such men: they are the first to reject the call of the messengers.",
+            "bn": "এ সূরায় এ পর্যন্ত নূহ (আঃ)-এর কথা এসেছে মাত্র দুই আয়াতে। তিনি এক স্পষ্ট সতর্ককারী (১১:২৫)। কওম যেন আল্লাহ ছাড়া কারও ইবাদত না করে, কারণ তাদের জন্য তিনি এক বেদনাদায়ক দিনের আযাবের ভয় করেন (১১:২৬)। সবার আগে জবাব দিল আল-মালা। তাবারীর ব্যাখ্যায় এরা তাঁর কওমের বড় ও অভিজাত লোক, যারা আল্লাহকে অস্বীকার করেছিল, তাঁর নবুওয়াতও মানেনি। সা'দী বলেন, এমন লোকদের রীতিই এই: রাসূলদের ডাক সবার আগে তারাই ফিরিয়ে দেয়।"
+          },
+          {
+            "en": "The verse has twenty-nine Arabic words, and the chiefs' speech makes four points. You are only a human being like us. Only the lowest of us follow you, badiya r-ra'y. We see in you no merit over us. Rather, we think you are liars. Nuh (AS) spoke of worshipping Allah alone and of a coming day, and none of the four points takes up either. His reply runs from 11:28 to 11:31 and is read there; here we stay with the objections.",
+            "bn": "আয়াতে আরবী শব্দ ঊনত্রিশটি, আর নেতাদের বক্তব্যে কথা চারটি। তুমি তো আমাদেরই মতো মানুষ। তোমার পিছু নিয়েছে কেবল আমাদের সবচেয়ে হীন লোকেরা, বাদিয়ার রা'য়ি। আমাদের উপর তোমাদের কোনো শ্রেষ্ঠত্ব দেখি না। বরং আমরা মনে করি তোমরা মিথ্যাবাদী। নূহ (আঃ) বলেছিলেন এক আল্লাহর ইবাদতের কথা, সামনের এক দিনের কথা। চারটির কোনোটিই সে দুই প্রসঙ্গ ছোঁয় না। তাঁর জবাব চলেছে ১১:২৮ থেকে ১১:৩১ পর্যন্ত, তার আলোচনা সেখানেই আছে। এখানে আমরা থাকব আপত্তিগুলোর সঙ্গে।"
+          },
+          {
+            "en": "A single verb holds the speech together. Ma naraka, we do not see you, opens it. Wa ma naraka comes again, and then wa ma nara lakum, we do not see in you. The noun ra'y in badiya r-ra'y belongs to the same root, so the root of seeing comes four times in this verse. Only the last clause changes the verb: nazunnukum, we think you, which al-Muyassar explains as we believe. The reflection on 11:29 shows how Nuh (AS) takes up their verb in his answer.",
+            "bn": "গোটা বক্তব্য গাঁথা এক ক্রিয়ায়। শুরু মা নারাকা দিয়ে: তোমাকে আমরা দেখি না। তারপর আবার ওয়া মা নারাকা। এরপর ওয়া মা নারা লাকুম: তোমাদের মধ্যে দেখি না। বাদিয়ার রা'য়ি কথার রা'য় শব্দটিও একই ধাতুর। তাই এ আয়াতে দেখার ধাতু এসেছে চারটি জায়গায়। শুধু শেষ বাক্যে ক্রিয়া বদলায়: নাযুন্নুকুম, তোমাদের আমরা মনে করি। মুয়াসসার এর অর্থ করে: আমরা বিশ্বাস করি। জবাবে নূহ (আঃ) তাদের এই ক্রিয়াটিই কীভাবে তুলে নেন, তা আছে ১১:২৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Passed Over for a Man",
+          "bn": "আমাদের রেখে সে কেন"
+        },
+        "p": [
+          {
+            "en": "Ma naraka illa basharan mithlana: we see you only as a human being like us. At-Tabari takes them to mean that he is a son of Adam like them in make, form and kind, as though they denied that Allah would send a messenger to His creation from among human beings. Ibn Kathir and al-Muyassar hear a second thought inside it: you are no angel, so how was revelation given to you and not to us? In that form, part of the trouble is that they were not chosen.",
+            "bn": "মা নারাকা ইল্লা বাশারান মিসলানা: তোমাকে আমরা আমাদেরই মতো মানুষ ছাড়া আর কিছু দেখি না। তাবারীর মতে তারা বোঝাচ্ছে, গড়নে, চেহারায় ও জাতে তিনি তাদেরই মতো আদমসন্তান। যেন তারা মানতেই চায় না যে আল্লাহ তাঁর সৃষ্টির কাছে মানুষের মধ্য থেকে রাসূল পাঠাবেন। ইবন কাসীর ও মুয়াসসার এর ভেতরে আরেকটি কথা শোনেন: তুমি তো ফেরেশতা নও, তাহলে আমাদের বাদ দিয়ে ওহী তোমার কাছে এল কীভাবে? এভাবে দেখলে তাদের কষ্টের একটা কারণ এই যে, বাছাই তারা হলো না।"
+          },
+          {
+            "en": "As-Sa'di answers the first thought. They claimed his being human was a bar to following him, when in fact nothing else would have been fitting. Human beings are able to receive from a human being and to go back to him in every matter; with angels it would be otherwise. So what they counted against him was what made him of use to them. Ma'arif al-Qur'an's longer argument on this is told in the reflection on 11:28, and 23:24 shows the same objection carried to the common people.",
+            "bn": "প্রথম কথাটির জবাব দেন সা'দী। তাদের দাবি ছিল, মানুষ হওয়াটাই তাঁকে মানার পথে বাধা। অথচ আসলে এর বাইরে অন্য কিছু মানাতই না। মানুষ মানুষের কাছ থেকে শিখতে পারে, প্রতিটি ব্যাপারে তার কাছে ফিরে গিয়ে জিজ্ঞেস করতে পারে। ফেরেশতার বেলায় তা হতো না। তাই যা তারা তাঁর বিরুদ্ধে গুনল, তাদের উপকারে আসত ঠিক সেটাই। এ নিয়ে মাআরিফুল কুরআনের লম্বা আলোচনা আছে ১১:২৮ আয়াতের পাতায়। আর ২৩:২৪ আয়াতে দেখা যায়, একই আপত্তি তারা সাধারণ মানুষের কানে তুলছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Label of Their Making",
+          "bn": "নামটা তাদেরই বানানো"
+        },
+        "p": [
+          {
+            "en": "Aradhiluna: the lowest of us. Al-Baghawi explains radhl as what is inferior in anything. Its plural is ardhul, and that is made plural again as aradhil, the way Arabic goes from kalb, a dog, to aklub and then akalib. The root comes only four times in the Qur'an. In 16:70 and 22:5 it describes the feeblest stage of old age. Here and in 26:111 it describes those who followed Nuh (AS), and both times his opponents are speaking. It is never the Qur'an's own name for them.",
+            "bn": "আরাযিলুনা: আমাদের মধ্যে সবচেয়ে হীন যারা। বাগাভী বলেন, রাযল মানে যেকোনো জিনিসের নিচু মানের অংশ। এর বহুবচন আরযুল, তার আবার বহুবচন আরাযিল, যেমন আরবীতে কালব (কুকুর) থেকে আকলুব, তা থেকে আকালিব। কুরআনে ধাতুটি আছে মাত্র চারটি জায়গায়। ১৬:৭০ ও ২২:৫ আয়াতে তা বার্ধক্যের সবচেয়ে দুর্বল দশার কথা বলে। এখানে আর ২৬:১১১ আয়াতে বলে নূহ (আঃ)-এর অনুসারীদের কথা, আর দুবারই কথাটা তাঁর বিরোধীদের মুখের। কুরআন নিজে তাঁদের এ নামে কখনো ডাকেনি।"
+          },
+          {
+            "en": "Whom did they mean? At-Tabari says the low among the people, as against the great and the noble. Ibn Kathir has them point to sellers, weavers and the like. Al-Qurtubi quotes an-Nahhas: the poor, those with no lineage to boast of, and those in humble trades; his own conclusion is the poor and the weak. He also passes on az-Zajjaj's remark that crafts have no bearing on religion. The reports about their trades are weighed in the reflection on 26:111.",
+            "bn": "কাদের কথা বলছিল তারা? তাবারী বলেন, বড় ও অভিজাতদের বিপরীতে সমাজের নিচু স্তরের লোক। ইবন কাসীরের ভাষ্যে তাদের ইঙ্গিত বিক্রেতা, তাঁতি আর এ রকম মানুষের দিকে। কুরতুবী নাহহাসের কথা আনেন: গরিব, যাদের গর্ব করার মতো বংশ নেই, আর যারা ছোট পেশায় আছে। তাঁর নিজের সিদ্ধান্ত, এরা গরিব ও দুর্বল মানুষ। যাজ্জাজের একটি মন্তব্যও তিনি পৌঁছে দেন: দ্বীনের ব্যাপারে পেশায় কিছু আসে যায় না। তাঁদের পেশা নিয়ে যেসব বর্ণনা আছে, সেগুলো যাচাই হয়েছে ২৬:১১১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi calls the objection ignorance: they faulted a prophet of Allah for something that is no fault. Prophets have to bring proofs and signs. They do not have to change people's looks and circumstances. They are sent to everyone, so when a person of low standing accepts Islam, no loss touches the prophet by it; he must accept the Islam of whoever accepts it. The truth, Ibn Kathir adds, is not shamed by the rank of its followers; it is sound in itself.",
+            "bn": "কুরতুবী এ আপত্তিকে বলেন অজ্ঞতা: আল্লাহর নবীকে তারা এমন কিছুর জন্য দোষ দিল, যাতে কোনো দোষই নেই। নবীদের দায়িত্ব প্রমাণ ও নিদর্শন নিয়ে আসা। মানুষের চেহারা আর হালচাল বদলে দেওয়া তাঁদের কাজ নয়। তাঁরা আসেন সবার কাছে। তাই নিচু অবস্থানের কেউ ইসলাম গ্রহণ করলে নবীর তাতে কোনো কমতি হয় না; যে-ই ইসলাম গ্রহণ করুক, তাঁকে তা মেনে নিতে হয়। ইবন কাসীর যোগ করেন, অনুসারীর মর্যাদা কম বলে সত্যের গায়ে কোনো কলঙ্ক লাগে না; সত্য নিজের জোরেই সত্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At First Glance, but Whose",
+          "bn": "প্রথম নজর, কিন্তু কার"
+        },
+        "p": [
+          {
+            "en": "Badiya r-ra'y is read in two ways. At-Tabari reports badiya, without a hamza, from the reciters of Madinah and Iraq in general, and derives it from appearing: the view on the surface. He reports badi'a, with a hamza, from some of Basra, and derives it from beginning: the opening view. Al-Baghawi and al-Qurtubi name Abu 'Amr for it. At-Tabari prefers the first. Al-Qurtubi says the meaning here does not differ with the hamza or without it.",
+            "bn": "বাদিয়ার রা'য়ি পড়ার ধরন দুটি। তাবারী জানান, মদীনা ও ইরাকের সাধারণ কারীরা হামযা ছাড়া পড়েন বাদিয়া। তিনি একে আনেন প্রকাশ পাওয়ার অর্থ থেকে: উপরে উপরে যে মত দেখা যায়। হামযাসহ বাদিআ তিনি বর্ণনা করেন বসরার কিছু লোকের কাছ থেকে, আর একে আনেন শুরু করার অর্থ থেকে: যে মত দিয়ে ভাবনা শুরু হয়। এ পাঠে বাগাভী ও কুরতুবী আবু আমরের নাম নেন। তাবারীর পছন্দ প্রথমটি। কুরতুবী বলেন, হামযা থাকুক বা না থাকুক, এখানে অর্থে তফাত হয় না।"
+          },
+          {
+            "en": "The larger question is whose view it is. At-Tabari gives it to the chiefs themselves: those who follow you are the lowest of us, as far as we see and as it appears to us. He supports this with a report from Ibn 'Abbas (RA), who explained the phrase as: in what has appeared to us. Mujahid, quoted by al-Baghawi, says: as the eye sees. On this reading the chiefs looked, and it seemed so to them.",
+            "bn": "বড় প্রশ্ন হলো, এ নজর কার। তাবারী একে নেতাদের নিজেদের বলেই ধরেন: আমরা যতটুকু দেখি, আমাদের কাছে যা প্রকাশ পায়, তাতে তোমার অনুসারীরা আমাদের সবচেয়ে হীন লোক। এর পক্ষে তিনি ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আনেন, যিনি কথাটির ব্যাখ্যা করেছেন: আমাদের কাছে যা প্রকাশ পেয়েছে তাতে। বাগাভীর উদ্ধৃতিতে মুজাহিদ বলেন: চোখের দেখায়। এ অর্থে নেতারা তাকাল, আর তাদের কাছে তেমনই মনে হলো।"
+          },
+          {
+            "en": "Others give the glance to the followers. Ibn Kathir, as-Sa'di and al-Muyassar have the chiefs say that these people followed him without reflection; for the first two, he only had to call and they answered. Al-Baghawi explains both readings along this line: they followed at the first thought, and had they considered it they would not have; or they followed outwardly, without pondering it inwardly. Al-Qurtubi also records a sharper shade, that their inner state was other than what they showed. Heard this way, the phrase adds a new charge: they did not think.",
+            "bn": "অন্যরা এ নজরকে ধরেন অনুসারীদের। ইবন কাসীর, সা'দী ও মুয়াসসারের ভাষ্যে নেতারা বলছে, এই লোকেরা না ভেবেই তাঁর পিছু নিয়েছে। প্রথম দুজনের ভাষ্যে আরও আছে: তিনি ডাকলেন, অমনি তারা সাড়া দিল। বাগাভী দুই পাঠকেই এই পথে বোঝান: তারা প্রথম ভাবনাতেই মেনে নিয়েছে, তলিয়ে দেখলে মানত না; অথবা বাইরে বাইরে মেনেছে, ভেতরে ভেবে দেখেনি। কুরতুবী আরও ধারালো একটি অর্থও লেখেন: তাদের ভেতরটা বাইরের মতো নয়। এভাবে শুনলে অপমানের সঙ্গে যোগ হয় নতুন এক অভিযোগ: তারা ভেবে দেখেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Quick Yes Is Sound",
+          "bn": "দ্রুত সাড়া যখন দোষের নয়"
+        },
+        "p": [
+          {
+            "en": "Suppose they did answer at once. Ibn Kathir says this is neither blame nor fault, because when the truth is plain no room is left for hesitating, and the messengers came with a matter that was plain and clear. As-Sa'di makes the same defence. The mind's own first sense calls a person to manifest truth, and people of understanding recognise it as soon as it reaches them; it is hidden matters that need long thought.",
+            "bn": "ধরা যাক, তাঁরা সঙ্গে সঙ্গেই সাড়া দিয়েছিলেন। ইবন কাসীর বলেন, এতে নিন্দা বা দোষের কিছু নেই। সত্য যখন পরিষ্কার, তখন ইতস্তত করার জায়গা থাকে না, আর রাসূলগণ এনেছিলেন স্পষ্ট ও পরিষ্কার বিষয়। সা'দীও একই কথা বলে তাঁদের পক্ষ নেন। সুস্পষ্ট সত্যের দিকে মানুষের সহজ বুদ্ধিই তাকে ডাকে, আর বুঝমান মানুষের কাছে তা পৌঁছামাত্র তাঁরা চিনে ফেলেন। গূঢ় বিষয়ের কথা আলাদা, সেখানে লম্বা ভাবনা লাগে।"
+          },
+          {
+            "en": "This is no praise of not thinking. In 34:46 the Prophet ﷺ is told to ask people to stand up for Allah and then reflect. What the commentators defend is recognising something plain, not agreeing to whatever we hear. A remark of our own: the chiefs charged others with not reflecting, yet in this verse they bring no reflection of their own on the message, only what they saw and what they supposed.",
+            "bn": "এ কিন্তু না ভাবার প্রশংসা নয়। ৩৪:৪৬ আয়াতে নবী ﷺ-কে বলা হয়েছে মানুষকে এই ডাক দিতে: আল্লাহর জন্য দাঁড়াও, তারপর চিন্তা করো। তাফসীরকারেরা যার পক্ষ নিচ্ছেন তা হলো পরিষ্কার জিনিসকে চিনে নেওয়া, যা শুনি তাতেই মাথা নাড়া নয়। আমাদের নিজেদের একটি মন্তব্য: নেতারা অন্যদের দোষ দিল না ভাবার, অথচ এ আয়াতে বার্তাটি নিয়ে তাদের নিজেদের কোনো ভাবনা নেই। আছে শুধু যা তারা দেখল, আর যা ধারণা করল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Show Us What You Gained",
+          "bn": "কী পেলে, দেখাও"
+        },
+        "p": [
+          {
+            "en": "Wa ma nara lakum 'alayna min fadl: we see in you no merit over us. Merit in what? Ibn Kathir lists build, character, provision and condition, since you entered this religion of yours. Al-Muyassar says provision and wealth. At-Tabari has them look for some advantage the believers gained by leaving the idols for the sincere worship of Allah, something worth following them for. As-Sa'di hears rank: you are not better than us, that we should submit to you. Al-Qurtubi calls it their denial of his prophethood. Several of these ask faith to show a visible profit.",
+            "bn": "ওয়া মা নারা লাকুম আলাইনা মিন ফাদল: আমাদের উপর তোমাদের কোনো শ্রেষ্ঠত্ব দেখি না। কীসে শ্রেষ্ঠত্ব? ইবন কাসীর গোনেন গড়ন, চরিত্র, রিযিক আর অবস্থা, তোমাদের এই দ্বীনে ঢোকার পর থেকে। মুয়াসসার বলে রিযিক ও সম্পদ। তাবারীর ভাষ্যে তারা খুঁজছে এমন কোনো লাভ, যা মুমিনেরা মূর্তি ছেড়ে একনিষ্ঠভাবে আল্লাহর ইবাদত করে পেয়েছে, যার জন্য তাদের পিছু নেওয়া যায়। সা'দী শোনেন মর্যাদার কথা: তোমরা আমাদের চেয়ে ভালো নও যে তোমাদের মেনে চলব। কুরতুবীর মতে এ হলো তাঁর নবুওয়াত অস্বীকার। এর কয়েকটি ব্যাখ্যায় দাবিটা এই: ঈমানের লাভ চোখে দেখাতে হবে।"
+          },
+          {
+            "en": "Then bal nazunnukum kadhibin: rather, we think you are liars. The you is plural. At-Tabari says it means Nuh (AS) alone, in his claim that Allah had sent him, since his followers were not messengers; a plural is used for a single person, as in 65:1, O Prophet, when you divorce women. Al-Qurtubi says it addresses him and those who believed with him. Ibn Kathir takes it of what they all claimed: goodness, worship, and happiness in the next life. As-Sa'di returns the charge. The chiefs lied in saying this, for they had seen signs supporting Nuh (AS) that obliged them to be certain of his truthfulness.",
+            "bn": "তারপর বাল নাযুন্নুকুম কাযিবীন: বরং আমরা মনে করি তোমরা মিথ্যাবাদী। এখানে 'তোমরা' বহুবচন। তাবারী বলেন, উদ্দেশ্য একা নূহ (আঃ), আল্লাহ তাঁকে পাঠিয়েছেন এই দাবির কারণে, কেননা তাঁর অনুসারীরা তো রাসূল ছিলেন না। একজনকেও বহুবচনে সম্বোধন করা চলে, যেমন ৬৫:১ আয়াতে: হে নবী, তোমরা যখন স্ত্রীদের তালাক দাও। কুরতুবীর মতে কথাটা তাঁকে এবং তাঁর সঙ্গে যাঁরা ঈমান এনেছিলেন তাঁদেরও। ইবন কাসীর ধরেন তাঁদের সবার দাবির কথা: নেকি, ইবাদত আর আখেরাতের সুখ। সা'দী অভিযোগটা ফিরিয়ে দেন। এ কথা বলে নেতারাই মিথ্যা বলেছে, কারণ নূহ (আঃ)-এর পক্ষে তারা এমন নিদর্শন দেখেছিল, যাতে তাঁর সত্যবাদিতা নিশ্চিত মানতেই হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Weak Came First",
+          "bn": "দুর্বলেরা আগে এলেন কেন"
+        },
+        "p": [
+          {
+            "en": "Usually, Ibn Kathir says, it is the weak who follow the truth, and most nobles and great men oppose it; he cites 43:23. He, al-Qurtubi and Ma'arif al-Qur'an all recall a scene in which Heraclius asks Abu Sufyan (RA), not yet a Muslim, whether the nobles or the weak follow the Prophet ﷺ. Al-Bukhari records it in a long report (7). Its words on this point are in the reflection on 7:75, which also notes that the conclusion drawn there is Heraclius's own.",
+            "bn": "ইবন কাসীর বলেন, বেশির ভাগ সময় দুর্বলেরাই সত্যের অনুসারী হয়, আর অভিজাত ও বড়দের অধিকাংশ তার বিরোধিতা করে। দলিল হিসেবে আনেন ৪৩:২৩। তিনি, কুরতুবী ও মাআরিফুল কুরআন, সবাই একই দৃশ্যের কথা তোলেন: হিরাক্লিয়াস আবু সুফিয়ান (রাঃ)-কে, তখনো তিনি মুসলিম হননি, জিজ্ঞেস করছেন নবী ﷺ-এর অনুসারী অভিজাতরা, নাকি দুর্বলেরা। বুখারী এক দীর্ঘ বর্ণনায় (৭) তা এনেছেন। এ অংশের কথাগুলো আছে ৭:৭৫ আয়াতের আলোচনায়, সেখানে এও বলা আছে যে সিদ্ধান্তটি হিরাক্লিয়াসের নিজের।"
+          },
+          {
+            "en": "Why should it be so? Al-Qurtubi passes on an explanation from the scholars: leadership takes hold of the nobles, it is hard to break loose from it, and they disdain to be led by another. The poor man is free of those obstacles, so he is quick to respond. Ma'arif al-Qur'an says much the same of power and wealth: they can intoxicate.",
+            "bn": "এমন হয় কেন? কুরতুবী আলেমদের একটি ব্যাখ্যা পৌঁছে দেন: নেতৃত্ব অভিজাতদের পেয়ে বসে, তা থেকে ছাড়া পাওয়া কঠিন, আর অন্যের অধীনে চলতে তাদের আত্মসম্মানে লাগে। গরিব মানুষের সামনে এসব বাধা নেই, তাই সে দ্রুত সাড়া দেয়। ক্ষমতা ও সম্পদ নিয়ে মাআরিফুল কুরআনেও প্রায় একই কথা: এগুলো মানুষকে নেশায় ফেলতে পারে।"
+          },
+          {
+            "en": "Then the label is turned round. The followers of the truth are the noble ones, Ibn Kathir writes, even if they are poor, and those who refuse it are the low, even if they are rich. As-Sa'di says likewise that those followers were in reality the nobles and the people of sound mind. Neither makes poverty a proof. Ibn Kathir says usually, and al-Qurtubi speaks of how things mostly go. What raised these people was that they answered, and that door is open to someone with money or a title too.",
+            "bn": "এরপর নামটা উল্টে যায়। ইবন কাসীর লেখেন, সত্যের অনুসারীরাই অভিজাত, গরিব হলেও; আর যারা তা মানতে চায় না তারাই হীন, ধনী হলেও। সা'দীও বলেন, ওই অনুসারীরাই আসলে ছিলেন সম্মানিত ও বুদ্ধিমান মানুষ। দুজনের কেউই দারিদ্র্যকে প্রমাণ বানান না। ইবন কাসীর বলেন 'বেশির ভাগ সময়', কুরতুবীও বলেন সাধারণত যা ঘটে তার কথা। এই মানুষগুলোকে উঁচু করেছিল তাঁদের সাড়া দেওয়া। যার টাকা বা পদ আছে, সে দরজা তার জন্যও খোলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent Away From the Door",
+          "bn": "দরজা থেকে যাকে ফেরানো হয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here brings a graded saying of the Prophet ﷺ to explain this verse. A general narration, not attached to it, speaks to the same habit of the eye. Muslim records in his Sahih (2622) that Abu Hurayrah (RA) reported the Prophet ﷺ as saying: \"Many a person with disheveled hair and covered with dust is turned away from the doors (whereas he is held in such a high esteem by Allah) that if he were to adjure in the name of Allah (about anything) Allah would fulfil that.\" The words in brackets are the translator's.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের ব্যাখ্যায় নবী ﷺ-এর এমন কোনো হাদীস আনেনি, যার মান বলে দেওয়া আছে। একটি সাধারণ হাদীস চোখের এই একই অভ্যাস নিয়ে কথা বলে, যদিও তা এ আয়াতের সঙ্গে বাঁধা নয়। মুসলিম তাঁর সহীহ গ্রন্থে (২৬২২) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: \"এলোমেলো চুল আর ধুলোমাখা কত মানুষকে দরজা থেকে ফিরিয়ে দেওয়া হয় (অথচ আল্লাহর কাছে তার মর্যাদা এত উঁচু), সে যদি (কোনো বিষয়ে) আল্লাহর নামে কসম করে, আল্লাহ তা পূরণ করেন।\" বন্ধনীর কথাগুলো ইংরেজি অনুবাদকের।"
+          },
+          {
+            "en": "First, a plain limit. The verse describes what the leaders of a people long gone said to their prophet. It licenses nothing against any living person or community. It does not make the wealthy or the powerful of our day the heirs of those chiefs, and it does not prove that whoever is looked down on must be right. Nor does it lend anyone their word. To call a worker, a poor relative or a new Muslim low is to speak in the chiefs' voice, and the Qur'an quotes that voice without ever sharing it.",
+            "bn": "আগে সীমাটা পরিষ্কার করা দরকার। বহু আগে বিদায় নেওয়া এক কওমের নেতারা তাদের নবীকে কী বলেছিল, আয়াত তার বর্ণনা দেয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। আমাদের সময়ের ধনী বা ক্ষমতাবানদের এ আয়াত ওই নেতাদের উত্তরাধিকারী বানায় না। যাকে ছোট করে দেখা হয় সে-ই সঠিক, এমন প্রমাণও দেয় না। তাদের শব্দটাও কাউকে ধার দেয় না। কোনো শ্রমিক, গরিব আত্মীয় বা নতুন মুসলিমকে হীন বলা মানে ওই নেতাদের গলায় কথা বলা। কুরআন সে গলা শোনায়, কিন্তু কখনো তাতে গলা মেলায় না।"
+          },
+          {
+            "en": "What is left is a check on our own seeing. When advice arrives, I can notice what I look at before anything else: the accent, the job, the clothes, who else is nodding. Then I can ask what the chiefs never asked here, whether it is true. And if I am the person being looked past, the verse has comfort for me. The people who stood with Nuh (AS) were called the lowest, and he would not part with them.",
+            "bn": "বাকি থাকে নিজের দেখাটা যাচাই করা। কেউ পরামর্শ দিলে খেয়াল করতে পারি, প্রথমে আমার চোখ যায় কোথায়: কথার টানে, পেশায়, পোশাকে, নাকি আর কে কে মাথা নাড়ছে তাতে। নেতারা এখানে যে প্রশ্ন করেনি, তারপর আমি তা করতে পারি: কথাটা কি সত্য? আর আমিই যদি হই সেই মানুষ, যাকে কেউ চোখে দেখে না, তবে এ আয়াতে আমার জন্য সান্ত্বনা আছে। নূহ (আঃ)-এর পাশে যাঁরা দাঁড়িয়েছিলেন, তাঁদেরও হীন বলা হয়েছিল, আর তিনি তাঁদের ছাড়েননি।"
+          }
+        ]
+      }
+    ]
+  },
   "11:28": {
     "sections": [
       {

@@ -74303,6 +74303,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Look at what Allah has made until the look becomes a thought about Him, and look at your own remaining time too, for it may already be near.",
     "lessonBn": "আল্লাহর সৃষ্টির দিকে তাকান, যতক্ষণ না সেই দেখা তাঁর কথা মনে এনে দেয়। নিজের বাকি সময়টুকুর দিকেও তাকান, তা হয়তো এরই মধ্যে ফুরিয়ে এসেছে।"
+  },
+  "11:27": {
+    "reflectionEn": "A prophet has just asked his people to worship Allah alone. The leading men answer, and what they talk about is what they can see. He is a man like us. The people around him are the lowest of us. We see no advantage in any of you; we think you are liars. Nobody stops to ask whether the message is true. I know that habit. I look at who is speaking, who came with them, what it has done for them, and I call that thinking. The people they called lowest had heard the same words and answered. Lowest was the chiefs' word, never the Qur'an's. When truth reaches me through someone I had not counted, do I hear it, or do I only see who brought it?",
+    "reflectionBn": "এক নবী এইমাত্র তাঁর কওমকে ডেকে বলেছেন, শুধু আল্লাহর ইবাদত করো। জবাব দিল নেতারা, আর তারা বলল কেবল চোখে দেখা জিনিসের কথা। সে তো আমাদেরই মতো মানুষ। তার চারপাশে যারা, তারা আমাদের মধ্যে সবচেয়ে হীন। তোমাদের কারও মধ্যে বাড়তি কিছু তো দেখি না; আমাদের মনে হয় তোমরা মিথ্যাবাদী। বার্তাটা সত্য কি না, থেমে সে প্রশ্ন কেউ করল না। এ অভ্যাস আমার চেনা। কে বলছে, সঙ্গে কারা এসেছে, এতে তাদের কী লাভ হয়েছে, এসব দেখি আর ভাবি, বিচার-বিবেচনা করছি। যাদের তারা হীন বলল, তারা একই কথা শুনে সাড়া দিয়েছিল। 'হীন' শব্দটা নেতাদের, কুরআনের নয়। যাকে কোনো দিন গোনায় ধরিনি, তার মুখে সত্য এলে আমি কি কথাটা শুনি, নাকি শুধু দেখি কে বলল?",
+    "pointsEn": [
+      "The last time I turned down good advice, was it the advice I weighed, or the person who gave it?",
+      "Whose company would embarrass me in a gathering of faith, and what does that embarrassment say about me?",
+      "Do I expect faith to show some visible advantage before I take it seriously?",
+      "Which position, habit or circle would be hardest for me to loosen if the truth asked it of me?",
+      "What plain truth have I kept \"thinking over\" long after it became clear to me?"
+    ],
+    "pointsBn": [
+      "শেষবার যে ভালো পরামর্শ ফিরিয়ে দিয়েছি, তখন কি পরামর্শটা যাচাই করেছিলাম, নাকি পরামর্শদাতাকে?",
+      "দ্বীনের কোনো মজলিসে কার পাশে বসতে আমার অস্বস্তি হবে? সেই অস্বস্তি আমার সম্পর্কে কী বলে?",
+      "ঈমানকে গুরুত্ব দেওয়ার আগে আমি কি চোখে দেখার মতো কোনো লাভ খুঁজি?",
+      "সত্য যদি দাবি করে, কোন পদ, অভ্যাস বা মহল ছাড়তে আমার সবচেয়ে কষ্ট হবে?",
+      "কোন সোজা সত্য আমার কাছে অনেক আগেই পরিষ্কার হয়েছে, অথচ আজও বলে যাচ্ছি 'ভেবে দেখছি'?"
+    ],
+    "lessonEn": "Weigh a message by whether it is true, not by the rank of those who bring it or follow it. What the eye counts as low may be honoured with Allah.",
+    "lessonBn": "কথাটা সত্য কি না, তা দিয়েই বিচার করুন; কে আনল বা কারা মানল, তাদের মর্যাদা দিয়ে নয়। চোখ যাকে ছোট দেখে, আল্লাহর কাছে সে সম্মানিত হতে পারে।"
   }
 };
 
