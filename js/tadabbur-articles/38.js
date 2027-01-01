@@ -4847,6 +4847,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:42": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Reply Was an Instruction",
+          "bn": "জবাবটাই ছিল এক নির্দেশ"
+        },
+        "p": [
+          {
+            "en": "Urkud bi-rijlik, hadha mughtasalun baridun wa-sharab: strike with your foot; this is a cool washing water, and a drink. The verse before it ends in the middle of pain, with Ayyub (AS) telling his Lord that Shaytan has touched him with hardship and torment. The reflection on 38:41 stays with that call. Here, in six Arabic words, comes the reply. Nobody introduces it. Al-Qurtubi points out that something is left unspoken and has to be understood: We said to him, strike.",
+            "bn": "উরকুদ বিরিজলিক, হাযা মুগতাসালুন বারিদুন ওয়া শারাব: তোমার পা দিয়ে আঘাত করো; এ হলো গোসলের ঠান্ডা পানি, আর পানীয়। আগের আয়াতটি শেষ হয় কষ্টের মাঝখানে। আইয়ুব (আঃ) তাঁর রবকে জানাচ্ছেন, শয়তান তাঁকে কষ্ট আর যন্ত্রণায় ছুঁয়েছে। সেই ডাকের কথা আছে ৩৮:৪১ আয়াতের আলোচনায়। এখানে আরবি ছয়টি শব্দে আসে তার জবাব। কে বলছেন, আয়াত তা আলাদা করে জানায় না। কুরতুবী দেখিয়ে দেন, এখানে একটা কথা উহ্য আছে, বুঝে নিতে হয়: আমি তাঁকে বললাম, আঘাত করো।"
+          },
+          {
+            "en": "The other commentaries supply the same link. Al-Muyassar writes: so We said to him. As-Sa'di and the Jalalayn have: it was said to him. Al-Baghawi adds the timing, when the term of his trial had run out. Al-Qurtubi passes on al-Kisa'i's remark that this was when Allah healed him. So the order is itself the turning point. He called, and the first thing he was given was an instruction he could carry out where he was.",
+            "bn": "অন্য তাফসীরগুলোও এই ফাঁকটুকু একইভাবে পূরণ করে। মুয়াসসার লেখে: তখন আমি তাঁকে বললাম। সা'দী আর জালালাইনে আছে: তাঁকে বলা হলো। বাগাভী সময়টাও জুড়ে দেন, তাঁর পরীক্ষার মেয়াদ যখন ফুরাল। কুরতুবী কিসায়ীর মন্তব্য এনেছেন যে এটি সেই সময়ের কথা, যখন আল্লাহ তাঁকে সুস্থ করলেন। অর্থাৎ মোড় ঘুরল এই হুকুমেই। তিনি ডাকলেন, আর প্রথমেই পেলেন এমন এক নির্দেশ, যা নিজের জায়গায় থেকেই পালন করা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Push With the Foot",
+          "bn": "পায়ের এক ধাক্কা"
+        },
+        "p": [
+          {
+            "en": "What is rakd? Al-Qurtubi defines it as pushing with the foot: a rider does it to his mount, and a man does it to his own garment. Al-Mubarrad, whom he quotes, says it means setting something in motion. Al-Asma'i drew a careful line from that. One says the animal was spurred, not that it spurred, because the word names the rider moving his legs, and the animal has no part in that act.",
+            "bn": "রাকদ মানে কী? কুরতুবী বলেন, পা দিয়ে ঠেলা বা ধাক্কা দেওয়া। সওয়ারি তার বাহনকে এভাবে ধাক্কা দেয়, মানুষ নিজের কাপড়েও পা দিয়ে এভাবে ঠেলা দেয়। তাঁর উদ্ধৃতিতে মুবাররাদ বলেন, এর মানে কোনো কিছুকে নাড়িয়ে দেওয়া। আসমায়ী সেখান থেকে একটা সূক্ষ্ম সীমা টানেন। বলতে হয়, পশুটিকে তাড়া দেওয়া হলো; পশুটি তাড়া দিল, এমন বলা যায় না। কারণ শব্দটি বোঝায় সওয়ারির পা নাড়ানো, আর সেই কাজে পশুর কোনো ভাগ নেই।"
+          },
+          {
+            "en": "Sibawayh, also in al-Qurtubi, reports that the Arabs did use the verb both ways: I spurred the animal and it ran, in the same way as I set the bone and it set, or I saddened him and he was sad. For this verse the commentaries settle on the plain sense. Al-Baghawi, as-Sa'di and al-Muyassar all write: strike the ground with your foot. The word ground is theirs; the verse names only the foot, and leaves us to see what lies under it.",
+            "bn": "কুরতুবী সীবাওয়াইহের কথাও এনেছেন। তিনি জানান, আরবরা ক্রিয়াটি দুইভাবেই বলত: পশুটিকে তাড়া দিলাম, আর সে ছুটল। যেমন বলা হয়, হাড় জোড়া দিলাম, আর তা জোড়া লাগল; তাকে দুঃখ দিলাম, আর সে দুঃখ পেল। এ আয়াতে তাফসীরগুলো সোজা অর্থটাই নেয়। বাগাভী, সা'দী ও মুয়াসসার, তিন জায়গাতেই আছে: তোমার পা দিয়ে মাটিতে আঘাত করো। মাটি শব্দটি তাফসীরের যোগ করা। আয়াতে আছে শুধু পায়ের কথা; পায়ের নিচে কী আছে, তা আমরাই বুঝে নিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Running Away, Striking in Place",
+          "bn": "পালানোর দৌড়, দাঁড়িয়ে আঘাত"
+        },
+        "p": [
+          {
+            "en": "The root comes three times in the Qur'an, and the other two stand side by side in Surah al-Anbiya'. When wrongdoing towns felt Allah's punishment, they were at once running from it, yarkudun (21:12), and they were told: do not run, la tarkudu (21:13). Those are towns of the past, treated in the reflection on 21:11. Al-Bukhari put the two uses together. In the Book of the Prophets he gives Ayyub (AS) a chapter, and its title carries two short glosses: urkud means strike, and yarkudun means they run.",
+            "bn": "এই ধাতু কুরআনে এসেছে তিনবার। বাকি দুটি জায়গা পাশাপাশি, সূরা আম্বিয়ায়। জালিম জনপদগুলো যখন আল্লাহর শাস্তি টের পেল, তখনই তারা পালাতে লাগল, ইয়ারকুদূন (২১:১২)। তাদের বলা হলো: পালিয়ো না, লা তারকুদূ (২১:১৩)। সেগুলো অতীতের জনপদ, তাদের কথা আছে ২১:১১ আয়াতের আলোচনায়। বুখারী এই দুই ব্যবহার একসঙ্গে রেখেছেন। নবীদের অধ্যায়ে তিনি আইয়ুব (আঃ)-এর জন্য আলাদা পরিচ্ছেদ রেখেছেন। তার শিরোনামেই আছে ছোট দুটি অর্থ: উরকুদ মানে আঘাত করো, আর ইয়ারকুদূন মানে তারা দৌড়ায়।"
+          },
+          {
+            "en": "Ibn Hajar, explaining that title in Fath al-Bari, cites al-Farra' for the second: they flee. Set side by side, the verses show one root in two scenes. This comparison is ours, not the commentators'. In one, feet beat the ground to get away from what Allah has sent, and there is nowhere to go. In the other, a servant who has turned to Allah is told to strike where he stands, and relief rises at that very spot.",
+            "bn": "ফাতহুল বারীতে ইবন হাজার এই শিরোনাম বোঝাতে গিয়ে দ্বিতীয় শব্দটির জন্য ফাররার কথা আনেন: তারা পালায়। আয়াতগুলো পাশাপাশি রাখলে একই ধাতুর দুটি দৃশ্য দেখা যায়। তুলনাটি আমাদের, তাফসীরকারদের নয়। এক দৃশ্যে মানুষের পা মাটিতে পড়ছে আল্লাহর পাঠানো শাস্তি থেকে বাঁচতে, অথচ যাওয়ার জায়গা নেই। অন্য দৃশ্যে আল্লাহর দিকে ফেরা এক বান্দাকে বলা হচ্ছে, যেখানে আছ সেখানেই আঘাত করো। আর মুক্তি উঠে আসে ঠিক সেখান থেকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Spring or a Pair",
+          "bn": "ঝর্ণা একটি, নাকি এক জোড়া"
+        },
+        "p": [
+          {
+            "en": "How many springs were there? Al-Qurtubi first explains the verse with one: he struck, a spring of water came up, he washed in it and the illness left the outside of his body, then he drank from it and the illness left the inside. As-Sa'di likewise speaks of a spring from which you wash and drink, and the Jalalayn say the same. Al-Muyassar says only cool water. On this reading a single gift did both kinds of work.",
+            "bn": "ঝর্ণা ছিল কয়টি? কুরতুবী প্রথমে একটি ঝর্ণা ধরেই আয়াতটি বোঝান: তিনি আঘাত করলেন, পানির একটি ঝর্ণা উঠল। তাতে গোসল করলে শরীরের বাইরের রোগ চলে গেল, তারপর তা থেকে পান করলে ভেতরের রোগও চলে গেল। সা'দীও এমন এক ঝর্ণার কথা বলেন, যা থেকে তুমি গোসল করবে আর পান করবে। জালালাইনেও তা-ই। মুয়াসসার শুধু ঠান্ডা পানির কথা বলে। এই মতে একটিই দান দুই কাজ সেরেছে।"
+          },
+          {
+            "en": "Others count two. At-Tabari relays al-Hasan: he struck and washed in the spring that rose, walked about forty cubits, struck again, and drank from another. Al-Baghawi tells it with forty steps and the other foot, Ibn Kathir with a second strike in a different place. Qatada, in al-Qurtubi, also has two springs, and sets them in al-Jabiya, in the land of Sham. Ibn Hajar quotes him, through Ibn Jarir, with both springs flowing at one strike.",
+            "bn": "অন্যরা বলেন দুটি। তাবারী হাসানের কথা এনেছেন: তিনি আঘাত করলেন, যে ঝর্ণা উঠল তাতে গোসল করলেন। প্রায় চল্লিশ হাত হেঁটে আবার আঘাত করলেন, আর অন্য ঝর্ণা থেকে পান করলেন। বাগাভীর বর্ণনায় চল্লিশ কদম আর অন্য পায়ের আঘাত; ইবন কাসীরের বর্ণনায় দ্বিতীয় আঘাত ভিন্ন জায়গায়। কুরতুবীতে কাতাদাও দুটি ঝর্ণার কথা বলেন, জায়গাটা শামের জাবিয়া। ইবন জারীরের সূত্রে ইবন হাজার তাঁর যে কথা এনেছেন, তাতে একটি আঘাতেই দুটি ঝর্ণা বইছে।"
+          },
+          {
+            "en": "None of these details is raised to the Prophet ﷺ in the sources just named; they are explanations from the early generations and the commentators after them. At-Tabari gives al-Hasan's account and adds no verdict. The verse itself has one pointing word, hadha, this, and then two gifts joined by and. Either count can live with that. What all of them hold in common is Ibn Kathir's summary: his wellbeing was made complete, outwardly and inwardly.",
+            "bn": "এইমাত্র যাঁদের কথা বলা হলো, তাঁদের কেউ এসব খুঁটিনাটি নবী ﷺ পর্যন্ত পৌঁছাননি। এগুলো প্রথম যুগের মনীষী ও পরের তাফসীরকারদের ব্যাখ্যা। তাবারী হাসানের বর্ণনাটি দেন, নিজের কোনো রায় যোগ করেন না। আয়াতে ইশারার শব্দ একটিই, হাযা, এই; তারপর 'আর' দিয়ে জোড়া দুটি দান। দুই হিসাবই এর সঙ্গে মেলে। সবার কথার মিল যেখানে, ইবন কাসীর তা এক বাক্যে বলেছেন: ভেতরে-বাইরে তাঁর সুস্থতা পূর্ণ হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mughtasal: Water or Washplace",
+          "bn": "মুগতাসাল: পানি, না গোসলের জায়গা"
+        },
+        "p": [
+          {
+            "en": "Mughtasal appears only here in the Qur'an. At-Tabari explains it as the water a person washes with, and says the Arabs use both mughtasal and ghasul for such water. Al-Qurtubi opens with the same meaning. Both then record a second use: the place where a person washes is also called mughtasal. Al-Qurtubi names Muqatil for that sense, and quotes al-Jawhari, who lists the two together. So the phrase can be heard as cool water for washing, or as a cool place to wash.",
+            "bn": "মুগতাসাল শব্দটি কুরআনে এসেছে শুধু এখানেই। তাবারী এর অর্থ করেন সেই পানি, যা দিয়ে গোসল করা হয়। তিনি বলেন, এমন পানিকে আরবরা মুগতাসালও বলে, গাসূলও বলে। কুরতুবীও শুরু করেন এই অর্থ দিয়ে। এরপর দুজনই আরেকটি ব্যবহার জানান: যে জায়গায় মানুষ গোসল করে, তাকেও মুগতাসাল বলে। এই অর্থের সঙ্গে কুরতুবী মুকাতিলের নাম নেন, আর জাওহারীর কথা আনেন, যিনি দুটোই পাশাপাশি রেখেছেন। তাই কথাটা শোনা যায় গোসলের ঠান্ডা পানি হিসেবে, আবার গোসলের ঠান্ডা জায়গা হিসেবেও।"
+          },
+          {
+            "en": "Al-Baghawi divides the words between his two springs: the cool mughtasal is what he washed in, and the sharab is what he drank. Muqatil, as al-Qurtubi relays him, has a hot spring for the washing and then another, of sweet water, for the drinking. Al-Qurtubi passes this on without comment. The word the verse itself uses beside the washing is barid, cool, and none of the other commentaries read here speaks of hot water.",
+            "bn": "বাগাভী শব্দগুলো তাঁর দুই ঝর্ণার মধ্যে ভাগ করে দেন: ঠান্ডা মুগতাসাল হলো যাতে তিনি গোসল করলেন, আর শারাব হলো যা তিনি পান করলেন। কুরতুবীর উদ্ধৃতিতে মুকাতিলের বর্ণনা একটু আলাদা। তাতে গোসলের ঝর্ণা ছিল গরম, আর পান করার দ্বিতীয় ঝর্ণা ছিল মিষ্টি পানির। কুরতুবী এ কথা কোনো মন্তব্য ছাড়াই এনেছেন। গোসলের পানির জন্য আয়াতের নিজের শব্দ কিন্তু বারিদ, ঠান্ডা। এখানে পড়া অন্য কোনো তাফসীর গরম পানির কথা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Coolness, Then a Drink",
+          "bn": "শীতলতা, তারপর পানীয়"
+        },
+        "p": [
+          {
+            "en": "Elsewhere the Qur'an uses these two words for what is withheld. Of the people of the Fire it says that they taste in it neither coolness nor drink, bardan wa-la sharaba (78:24), and of their shade that it is neither cool nor generous (56:44). Here both are handed to a servant in the same breath. And when a fire was lit for Ibrahim (AS), the command that saved him was: be coolness and safety (21:69).",
+            "bn": "কুরআনের অন্য জায়গায় এই দুটি শব্দই এসেছে না পাওয়ার কথায়। জাহান্নামবাসীদের সম্পর্কে বলা হয়েছে, সেখানে তারা শীতলতাও চাখবে না, পানীয়ও না, বারদান ওয়ালা শারাবা (৭৮:২৪)। তাদের ছায়া সম্পর্কে বলা হয়েছে, তা ঠান্ডাও নয়, আরামেরও নয় (৫৬:৪৪)। আর এখানে এক নিঃশ্বাসে দুটোই তুলে দেওয়া হলো এক বান্দার হাতে। ইবরাহীম (আঃ)-এর জন্য যখন আগুন জ্বালানো হলো, তখন যে হুকুম তাঁকে বাঁচাল তা ছিল: শীতল আর নিরাপদ হয়ে যাও (২১:৬৯)।"
+          },
+          {
+            "en": "Surah Sad itself returns to drink twice more. In 38:51 the righteous, resting in the Garden, call for fruit and sharab, the same word as here. In 38:57 the transgressors are told to taste scalding water instead, which the reflection on that verse explains. These links are our own reading, not the commentators'. Read in order, they make the cup given to Ayyub (AS) look like an early taste of a mercy the surah is still going to describe.",
+            "bn": "সূরা সাদেও পানীয়ের কথা আরও দুবার আসে। ৩৮:৫১ আয়াতে জান্নাতে হেলান দিয়ে বসা মুত্তাকিরা ফলমূল আর শারাব চাইবেন; শব্দটি এখানকারই। ৩৮:৫৭ আয়াতে সীমালঙ্ঘনকারীদের বলা হবে তার বদলে ফুটন্ত পানি চাখতে। সেই আয়াতের আলোচনায় তার ব্যাখ্যা আছে। এই যোগগুলো আমাদের নিজেদের পাঠ, তাফসীরকারদের কথা নয়। পরপর পড়লে মনে হয়, যে রহমতের বর্ণনা সূরাটি পরে দেবে, আইয়ুব (আঃ) তার একটু স্বাদ আগেই পেয়ে গেলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Blow Goes Unreported",
+          "bn": "আঘাতের কথা বলাই হলো না"
+        },
+        "p": [
+          {
+            "en": "Notice what is missing. The verse gives the order and then points at the water; it never says that he struck. As-Sa'di fills the gap: he did that, and the harm left him. At-Tabari fills it at the start of the next verse: so he washed and drank, and We relieved him of his trial. The commands to Musa (AS) to strike the stone and the sea are told in the same quick way, and the reflection on 2:60 follows that pattern.",
+            "bn": "কী বাদ পড়েছে, খেয়াল করুন। আয়াত হুকুম দেয়, তারপরই পানির দিকে ইশারা করে। তিনি যে আঘাত করলেন, সে কথা কোথাও বলে না। ফাঁকটা সা'দী পূরণ করেন: তিনি তা-ই করলেন, আর কষ্ট তাঁকে ছেড়ে গেল। তাবারী পূরণ করেন পরের আয়াতের শুরুতে: তিনি গোসল করলেন, পান করলেন, আর আমি তাঁর পরীক্ষার কষ্ট দূর করে দিলাম। পাথরে আর সাগরে আঘাত করার যে হুকুম মূসা (আঃ) পেয়েছিলেন, তা-ও এমন দ্রুত ভঙ্গিতে বলা। ২:৬০ আয়াতের আলোচনায় সেই ধরনটি আছে।"
+          },
+          {
+            "en": "What was the strike for? As-Sa'di says: so that a spring would well up for you. Ibn al-Jawzi, quoted by al-Qurtubi under 38:44, says he was told to strike only so that water would spring up, and Ibn 'Aqil, beside him, calls it a miracle. Al-Qurtubi also records, under it was said, that the stamping was to shake every illness from his body. However it is read, as-Sa'di's last words say who healed him: and Allah, the Exalted, cured him.",
+            "bn": "আঘাতটা কীসের জন্য? সা'দী বলেন: যাতে তোমার জন্য ঝর্ণা উৎসারিত হয়। ৩৮:৪৪ আয়াতের আলোচনায় কুরতুবী ইবনুল জাওযীর কথা এনেছেন: তাঁকে আঘাত করতে বলা হয়েছিল কেবল পানি ওঠার জন্যই। পাশেই ইবন আকীল একে মুজিযা বলেন। কুরতুবী 'বলা হয়েছে' কথাটি দিয়ে আরেকটি মত জানান: পায়ের এই আঘাত ছিল শরীর থেকে সব রোগ ঝরিয়ে দিতে। যেভাবেই পড়ি, কে তাঁকে সুস্থ করলেন তা আছে সা'দীর শেষ কথায়: আর আল্লাহ তাআলা তাঁকে আরোগ্য দিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Years Nobody Agrees On",
+          "bn": "যে বছরের হিসাব মেলে না"
+        },
+        "p": [
+          {
+            "en": "How long had he waited for this? Al-Qurtubi sets out the disagreement under this verse. From Ibn 'Abbas (RA) he gives seven years, seven months, seven days and seven hours; from Wahb ibn Munabbih, seven years; and under it was said, ten years, and forty. A further figure rests on a report from Anas (RA) raised to the Prophet ﷺ, which Ibn Kathir also relays here. No grading by its collectors stands in these pages, so it is only named. The verse gives no number.",
+            "bn": "এর জন্য তিনি কতদিন অপেক্ষা করেছিলেন? এ আয়াতের আলোচনাতেই কুরতুবী মতভেদটি তুলে ধরেন। ইবন আব্বাস (রাঃ) থেকে তিনি আনেন ৭ বছর, ৭ মাস, ৭ দিন, ৭ ঘণ্টা; ওয়াহব ইবন মুনাব্বিহ থেকে ৭ বছর; আর 'বলা হয়েছে' কথাটি দিয়ে ১০ বছর, ৪০ বছরও। আরেকটি সংখ্যা এসেছে আনাস (রাঃ) থেকে নবী ﷺ পর্যন্ত পৌঁছানো এক বর্ণনায়, যা ইবন কাসীরও এখানে এনেছেন। এসব পাতায় সংকলকদের দেওয়া কোনো মান নেই, তাই শুধু উল্লেখ করা হলো। আয়াত কোনো সংখ্যা দেয় না।"
+          },
+          {
+            "en": "Nor does it describe the illness. The reflection on 38:41 explains why the long tales about it are set aside. Ibn Hajar, before he turns to the longer report just named, observes that nothing of the story of Ayyub (AS) was established for al-Bukhari, who contented himself with a single hadith that met his conditions: the golden locusts that fell on him as he bathed (3391). That narration does not say the bath was this one. The reflection on 21:84 gives its wording. None of the commentaries read here reports an occasion of revelation for this verse.",
+            "bn": "রোগের বর্ণনাও আয়াতে নেই। তা নিয়ে লম্বা কাহিনিগুলো কেন সরিয়ে রাখা হয়, সে কথা আছে ৩৮:৪১ আয়াতের আলোচনায়। এইমাত্র বলা লম্বা বর্ণনাটির কথায় যাওয়ার আগে ইবন হাজার লক্ষ করেন, আইয়ুব (আঃ)-এর কাহিনির কিছু বুখারীর কাছে প্রমাণিত হয়নি। তাই তিনি তাঁর শর্তে টেকা একটি হাদীসেই থেমেছেন: গোসলের সময় তাঁর উপর সোনার পঙ্গপাল পড়ার হাদীস (৩৩৯১)। সেটি এই গোসলেরই ঘটনা, বর্ণনাটি তা বলে না। তার ভাষ্য আছে ২১:৮৪ আয়াতের আলোচনায়। এখানে পড়া কোনো তাফসীর এ আয়াত নাযিলের আলাদা কোনো উপলক্ষ জানায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Hand Is Placed",
+          "bn": "ব্যথার জায়গায় হাত রাখা"
+        },
+        "p": [
+          {
+            "en": "A general narration, which no commentary here ties to this verse, shows another person in pain given something small to do. In Sahih Muslim (2202), 'Uthman ibn Abi al-'As (RA) complained of a pain he had felt in his body since becoming Muslim, and Allah's Messenger ﷺ said: \"Place your hand at the place where you feel pain in your body and say Bismillah (in the name of Allah) three times and seven times A'udhu billahi wa qudratihi min sharri ma ajidu wa uhadhiru (I seek refuge with Allah and with His Power from the evil that I find and that I fear).\"",
+            "bn": "সাধারণ একটি হাদীস আছে, এখানকার কোনো তাফসীর তা এ আয়াতের সঙ্গে জোড়েনি। তাতেও ব্যথায় কাতর একজনকে ছোট্ট একটা কাজ দেওয়া হয়েছে। সহীহ মুসলিমে (২২০২) উসমান ইবন আবিল আস (রাঃ) জানালেন, ইসলাম গ্রহণের পর থেকে তাঁর শরীরে একটা ব্যথা। আল্লাহর রাসূল ﷺ বললেন: \"শরীরের যে জায়গায় ব্যথা, সেখানে তোমার হাত রাখো আর তিনবার বলো বিসমিল্লাহ। আর ৭ বার বলো: আউযু বিল্লাহি ওয়া কুদরাতিহি মিন শাররি মা আজিদু ওয়া উহাযির, আমি যা অনুভব করছি আর যার ভয় করছি, তার অনিষ্ট থেকে আল্লাহ ও তাঁর কুদরতের আশ্রয় চাই।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The verse tells what Allah did for one prophet. It is not a method of treatment, and it does not promise that every illness will lift, or when. Nor does it give anyone grounds to tell a person still unwell after years of asking that Allah has refused them, or that their faith is short. What it offers is a way to hold on: keep asking, and take the step in reach, whether a prayer, an appointment or a dose of medicine. For those who are well, carrying cool water to someone's bedside is a good beginning.",
+            "bn": "আয়াতটি বলছে, একজন নবীর জন্য আল্লাহ কী করেছিলেন। এটা কোনো চিকিৎসাপদ্ধতি নয়। সব রোগ সেরে যাবে, বা কবে সারবে, এমন প্রতিশ্রুতিও এতে নেই। বছরের পর বছর চেয়েও যিনি এখনো অসুস্থ, তাঁকে আল্লাহ ফিরিয়ে দিয়েছেন বা তাঁর ঈমানে ঘাটতি আছে, এমন কথা বলার কোনো ভিত্তিও এ আয়াত কাউকে দেয় না। আয়াতটি শেখায় লেগে থাকতে: চাইতে থাকুন, আর সাধ্যের ভেতরের পদক্ষেপটা নিন, হোক তা একটা দোয়া, ডাক্তারের কাছে যাওয়া বা এক দাগ ওষুধ। আর যাঁরা সুস্থ, তাঁরা কারও বিছানার পাশে এক গ্লাস ঠান্ডা পানি নিয়ে গিয়ে শুরু করতে পারেন।"
+          }
+        ]
+      }
+    ]
+  },
   "38:44": {
     "sections": [
       {

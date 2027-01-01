@@ -78001,6 +78001,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What you measure out already belongs to someone else. Give it with the care you use when you are the one receiving, and let any extra come after the full due.",
     "lessonBn": "যা মেপে দিচ্ছেন, তা আগে থেকেই অন্যের হক। নিজে নেওয়ার সময় যতটা যত্ন করেন, দেওয়ার সময়ও ততটাই করুন। আগে পাওনা পুরো দিন, বাড়তিটা তার পরে।"
+  },
+  "38:42": {
+    "reflectionEn": "Ayyub (AS) has called to his Lord, and the answer begins with something for him to do. He is not told to travel or to search. He is told to strike the ground with his foot, the ground already beneath him. Then the verse points: here is cool water to wash in, and here is a drink. It says nothing of how long he had waited, and does not pause to say that he struck. The command is there, and then the mercy is there. A foot does not make a spring; Allah gave the water, and Allah gave the healing. Still, He let a servant take part in his own relief. When I have asked and asked, am I ready for an answer that begins with one small step?",
+    "reflectionBn": "আইয়ুব তাঁর রবকে ডেকেছেন। জবাব এলো, আর তার শুরুতেই তাঁর জন্য একটা কাজ। দূরে কোথাও যেতে বলা হলো না, কিছু খুঁজতেও না। বলা হলো, পা দিয়ে মাটিতে আঘাত করো। যে মাটি আগে থেকেই তাঁর পায়ের নিচে। তারপর আয়াত দেখিয়ে দেয়: এই যে গোসলের ঠান্ডা পানি, এই যে পানীয়। কতদিন তিনি অপেক্ষায় ছিলেন, সে কথা নেই। তিনি যে আঘাত করলেন, সেটুকু বলতেও আয়াত থামে না। হুকুম এলো, আর রহমত হাজির। পায়ের আঘাতে ঝর্ণা তৈরি হয় না। পানি দিয়েছেন আল্লাহ, সুস্থতাও দিয়েছেন আল্লাহ। তবু বান্দাকে তিনি নিজের মুক্তিতে শরিক হতে দিলেন। আমি যখন চাইতেই থাকি, তখন ছোট্ট এক পদক্ষেপ দিয়ে শুরু হওয়া জবাবের জন্য কি তৈরি থাকি?",
+    "pointsEn": [
+      "What small step is within my reach today, while I keep asking Allah for what is beyond it?",
+      "When help comes through a doctor, a medicine or a friend, do I remember who sent it?",
+      "Do I overlook the mercy near my feet because I expected it to come from far away?",
+      "When did I last thank Allah for cool water to wash in and clean water to drink?",
+      "How can I make things a little easier this week for someone who has been ill for a long time?"
+    ],
+    "pointsBn": [
+      "যা আমার সাধ্যের বাইরে, তা আল্লাহর কাছে চাইতে চাইতে আজ সাধ্যের ভেতরের কোন ছোট কাজটা করতে পারি?",
+      "ডাক্তার, ওষুধ বা বন্ধুর হাত ধরে সাহায্য এলে কি মনে রাখি, কে তা পাঠিয়েছেন?",
+      "রহমত দূর থেকে আসবে ভেবে কি পায়ের কাছের রহমতটা চোখ এড়িয়ে যায়?",
+      "গোসলের ঠান্ডা পানি আর খাওয়ার পরিষ্কার পানির জন্য শেষ কবে আল্লাহর শোকর করেছি?",
+      "অনেক দিন ধরে অসুস্থ এমন কারও কষ্ট এ সপ্তাহে কীভাবে একটু হালকা করতে পারি?"
+    ],
+    "lessonEn": "Ask Allah for relief, and take the small step He has put within your reach; the healing is His, whatever means it comes through.",
+    "lessonBn": "আল্লাহর কাছে মুক্তি চান, আর যে ছোট পদক্ষেপ তিনি আপনার সাধ্যে রেখেছেন তা নিন; যে পথেই আসুক, সুস্থতা তাঁরই দান।"
   }
 };
 
