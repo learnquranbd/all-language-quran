@@ -8851,6 +8851,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:89": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Second Telling Adds",
+          "bn": "দ্বিতীয়বারের বর্ণনায় যা যোগ হলো"
+        },
+        "p": [
+          {
+            "en": "Five verses earlier, 16:84 raised a witness from every nation. As-Sa'di hears the echo: what was mentioned before is mentioned here as well, and this time one witness is singled out from among them, the noble Messenger ﷺ. The verse is twenty-four Arabic words long, and it adds three things to 16:84. The witness is now over them and from among themselves. The Prophet ﷺ is addressed directly. And the sentence turns from that Day to the Book. Ibn Kathir reads the opening as a call to him to remember that Day, its terror, and the great honour Allah has granted him in it.",
+            "bn": "পাঁচ আয়াত আগে ১৬:৮৪ আয়াতে প্রত্যেক উম্মত থেকে একজন সাক্ষী দাঁড় করানোর কথা এসেছে। সা'দী মিলটা লক্ষ করেন: আগে যা বলা হয়েছিল, এখানেও তা বলা হলো, তবে এবার সাক্ষীদের মধ্য থেকে একজনের কথা আলাদা করে এল, তিনি এই সম্মানিত রাসূল ﷺ। আরবিতে আয়াতটি চব্বিশ শব্দের, আর ১৬:৮৪ আয়াতের সঙ্গে এটি তিনটি কথা যোগ করে। সাক্ষী এবার তাদের উপর, তাদের নিজেদেরই মধ্য থেকে। নবী ﷺ-কে সরাসরি সম্বোধন করা হয়েছে। আর কথা সেই দিন থেকে ফিরে আসে আগেই নাযিল হওয়া কিতাবের দিকে। ইবন কাসীরের মতে শুরুর কথাটি তাঁকে স্মরণ করতে বলছে সেই দিন, তার ভয়াবহতা, আর সেদিন আল্লাহ তাঁকে যে মহান সম্মান দিয়েছেন তার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One of Their Own",
+          "bn": "তাদেরই একজন"
+        },
+        "p": [
+          {
+            "en": "Min anfusihim: from among themselves. At-Tabari explains the words by the way Allah used to send: to the nations He sent their prophets from among them. Al-Baghawi says the same. Al-Muyassar adds language: the messenger whom Allah sent to them from themselves and in their own tongue. So the one who speaks about a people on that Day is no stranger to them. He came from them, and he spoke to them in words they knew.",
+            "bn": "মিন আনফুসিহিম: তাদের নিজেদের মধ্য থেকে। আল্লাহ কীভাবে নবী পাঠাতেন, তাবারী তা দিয়েই কথাটি বোঝান: উম্মতগুলোর কাছে তিনি নবী পাঠাতেন তাদেরই ভেতর থেকে। বাগাভীও একই কথা বলেন। মুয়াসসার ভাষার কথাটিও যোগ করে: তিনি সেই রাসূল, যাঁকে আল্লাহ তাদের কাছে পাঠিয়েছেন তাদের মধ্য থেকে, তাদেরই ভাষায়। তাই সেদিন যিনি কোনো জাতির ব্যাপারে কথা বলবেন, তিনি তাদের অচেনা কেউ নন। তিনি তাদের ভেতর থেকেই এসেছিলেন, আর তাদের সঙ্গে কথা বলেছিলেন তাদের চেনা ভাষায়।"
+          },
+          {
+            "en": "What does this witness speak about? At-Tabari puts it as a question asked of the prophet: what did they answer you, and what did they say back to you? Al-Qurtubi puts the weight on the other side. The prophets are witnesses over their nations on the Day of Resurrection that they conveyed the message and called them to faith. Delivery and reply are both on the record; the reflection on 16:84 follows the two sides further.",
+            "bn": "এ সাক্ষী কী নিয়ে কথা বলবেন? তাবারী একে নবীর কাছে করা প্রশ্নের আকারে বলেন: তারা আপনাকে কী জবাব দিয়েছিল, পাল্টা কী বলেছিল? কুরতুবী জোর দেন অন্য দিকটায়। নবীগণ কিয়ামতের দিন নিজ নিজ উম্মতের উপর সাক্ষী হবেন যে তাঁরা বার্তা পৌঁছে দিয়েছেন এবং তাদের ঈমানের দিকে ডেকেছেন। পৌঁছানো আর জবাব, দুটোই তাহলে হিসাবে থাকছে। এ দুই দিকের আরও কথা আছে ১৬:৮৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi then goes a step further. In every age, he says, there is a witness, even if he is not a prophet, and he records two views of who these are: the leaders of guidance who succeed the prophets, or the scholars through whom Allah preserved the laws of His prophets. From this he concludes that no gap between messengers was without someone who affirmed Allah's oneness. He names men from before Islam, Zayd ibn 'Amr ibn Nufayl among them, as a proof over the people of their time. The other commentaries read here do not take this step.",
+            "bn": "কুরতুবী এরপর আরও এক ধাপ এগিয়ে যান। তিনি বলেন, প্রত্যেক যুগেই একজন সাক্ষী থাকেন, নবী না হলেও। এঁরা কারা, তা নিয়ে তিনি দুটি মত আনেন। এক মতে এঁরা হেদায়েতের ইমাম, নবীদের উত্তরসূরি। অন্য মতে এঁরা সেই আলেমগণ, যাঁদের মাধ্যমে আল্লাহ তাঁর নবীদের শরিয়ত রক্ষা করেছেন। এ থেকে তিনি সিদ্ধান্ত টানেন, দুই রাসূলের মাঝের কোনো বিরতিকালই এমন যায়নি, যখন আল্লাহর একত্বে বিশ্বাসী কেউ ছিলেন না। ইসলামের আগের কয়েকজনের নামও তিনি নেন, তাঁদের একজন যায়দ ইবন আমর ইবন নুফাইল। তাঁর মতে এঁরা নিজ নিজ যুগের মানুষের উপর প্রমাণ। এখানে পড়া অন্য তাফসীরগুলো এ পর্যন্ত যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "You, Over These People",
+          "bn": "আপনি, এই মানুষদের উপর"
+        },
+        "p": [
+          {
+            "en": "Wa ji'na bika shahidan 'ala ha'ula'i: and We bring you as a witness over these. At-Tabari reads these as your people and your nation to whom I sent you, and the testimony as how they answered you and what they did with what I sent you to bring them. Ibn Kathir, as-Sa'di and al-Muyassar say his nation; al-Baghawi says those to whom you were sent. None of them records a dispute here. On the closely matching words of 4:41 the commentators do divide, and the reflection on that verse gives the sides.",
+            "bn": "ওয়া জি'না বিকা শাহীদান আলা হাউলাই: আর আপনাকে আনব এদের উপর সাক্ষী হিসেবে। 'এদের' বলতে তাবারী বোঝেন, আপনার কওম ও আপনার উম্মত, যাদের কাছে আমি আপনাকে পাঠিয়েছি। আর সাক্ষ্য হলো, তারা আপনাকে কী জবাব দিয়েছে এবং যা দিয়ে আপনাকে পাঠিয়েছি তা নিয়ে তারা কী করেছে। ইবন কাসীর, সা'দী ও মুয়াসসার বলেন, তাঁর উম্মত। বাগাভী বলেন, যাদের কাছে আপনি প্রেরিত। এখানে তাঁদের কেউ কোনো মতভেদের কথা আনেন না। তবে ৪:৪১ আয়াতের প্রায় একই রকম কথায় তাফসীরকারেরা ভাগ হয়ে যান। সেখানকার মতগুলো ওই আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "As-Sa'di explains why a messenger should be the witness at all. It belongs to the perfection of Allah's justice, he says, that every messenger testifies over his own nation. He knows their deeds better than anyone else does, and he is too just and too compassionate to testify against them except to what they deserve. As-Sa'di says the Prophet ﷺ will testify to good and to evil alike. So knowledge, fairness and tenderness meet in one witness. The one who will speak about us cared about us, and his care will not bend the truth.",
+            "bn": "সাক্ষী একজন রাসূলই কেন হবেন, সা'দী তার কারণ বলেন। প্রত্যেক রাসূল নিজের উম্মতের উপর সাক্ষ্য দেবেন, এটি আল্লাহর ইনসাফের পূর্ণতারই অংশ। কারণ উম্মতের আমল তিনি অন্য সবার চেয়ে ভালো জানেন। তিনি এত ন্যায়পরায়ণ, এত দরদি যে তাদের যা প্রাপ্য তার বাইরে তাদের বিরুদ্ধে কিছুই বলবেন না। সা'দী এ-ও বলেন, নবী ﷺ সাক্ষ্য দেবেন ভালো-মন্দ দুটোরই। জানা, ইনসাফ আর দরদ তাই এক সাক্ষীর মধ্যে এসে মেলে। আমাদের ব্যাপারে যিনি কথা বলবেন, তিনি আমাদের জন্য ভেবেছেন। তবু সেই দরদ সত্যকে বাঁকাবে না।"
+          },
+          {
+            "en": "Two narrations stand beside the verse. Ibn Kathir likens it to 4:41, the verse at which the Prophet ﷺ stopped the recitation of Ibn Mas'ud (RA), his eyes shedding tears; the wording is in the reflection on 16:84. Al-Qurtubi brings the hadith of Nuh (AS), which al-Bukhari (4487) has from Abu Sa'id al-Khudri (RA). The people of Nuh deny that any warner came, and Muhammad ﷺ and his nation are named as witnesses for him. Its wording is in the reflection on 22:78.",
+            "bn": "আয়াতটির পাশে দুটি বর্ণনা আসে। ইবন কাসীর একে ৪:৪১ আয়াতের সঙ্গে মেলান। সেই আয়াতে পৌঁছালে নবী ﷺ ইবন মাসউদ (রাঃ)-কে তিলাওয়াত থামাতে বলেছিলেন, তখন তাঁর চোখ বেয়ে অশ্রু ঝরছিল। হাদীসটির পাঠ আছে ১৬:৮৪ আয়াতের আলোচনায়। কুরতুবী আনেন নূহ (আঃ)-এর হাদীস, যা বুখারী (৪৪৮৭) আবু সাঈদ খুদরী (রাঃ) থেকে বর্ণনা করেছেন। নূহ (আঃ)-এর কওম বলবে, কোনো সতর্ককারী আসেননি। তখন তাঁর পক্ষে সাক্ষী হিসেবে নাম আসবে মুহাম্মাদ ﷺ ও তাঁর উম্মতের। এর পাঠ আছে ২২:৭৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Tied to the Gift",
+          "bn": "নিয়ামতের সঙ্গে বাঁধা প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Why does a sentence about that Day turn, without a break, to the Book? The meaning, Ibn Kathir says, and Allah knows best, is that the One who made it your duty to convey the Book He sent down to you will ask you about that on the Day of Resurrection. The Book is the very thing the witness was charged to deliver. He sets beside it 7:6, where messengers and those who received them are both questioned, along with 15:92 and 15:93, 5:109 and 28:85. He calls this one of the views, well founded and good, and does not present it as the only one.",
+            "bn": "সেই দিনের কথা বলতে বলতে আয়াত হঠাৎ কিতাবের কথায় চলে এল কেন? ইবন কাসীর বলেন, আল্লাহই ভালো জানেন, তবে অর্থ হলো: যিনি আপনার উপর নাযিল করা কিতাব পৌঁছে দেওয়া আপনার উপর ফরজ করেছেন, কিয়ামতের দিন তিনি সে বিষয়ে আপনাকে জিজ্ঞাসা করবেন। এ কিতাব পৌঁছানোর দায়িত্বই তো সাক্ষীকে দেওয়া হয়েছিল। এর পাশে তিনি রাখেন ৭:৬ আয়াত, যেখানে রাসূলগণ আর যাদের কাছে তাঁরা এসেছিলেন, দুই পক্ষকেই জিজ্ঞাসা করা হবে। সঙ্গে আনেন ১৫:৯২ ও ১৫:৯৩, ৫:১০৯ আর ২৮:৮৫ আয়াত। তাঁর ভাষায় এটি মতগুলোর একটি, যুক্তিসংগত ও সুন্দর। একমাত্র মত বলে তিনি দাবি করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far Does Everything Reach?",
+          "bn": "'সবকিছু' বলতে কতটুকু?"
+        },
+        "p": [
+          {
+            "en": "Tibyanan li-kulli shay': a clarification of everything. At-Tabari and al-Baghawi both gloss tibyan as bayan, making clear, and both tie everything to need. At-Tabari: an explanation of all that people have need of, in knowing the lawful and the unlawful, reward and punishment. Al-Baghawi: everything that is needed of command and prohibition, lawful and unlawful, limits and rulings. Al-Muyassar: every matter that needs explaining, such as the rulings of the lawful and the unlawful, reward and punishment, and more besides. As-Sa'di: the religion's roots and branches, the rulings of both abodes, and all that servants need. The measure throughout is need.",
+            "bn": "তিবয়ানান লিকুল্লি শাই: সবকিছুর স্পষ্ট বিবরণ। তাবারী ও বাগাভী দুজনেই তিবয়ান শব্দের অর্থ করেন বায়ান, অর্থাৎ স্পষ্ট করে বলা। আর 'সবকিছু' কথাটিকে দুজনেই মেলান প্রয়োজনের সঙ্গে। তাবারী বলেন, হালাল-হারাম ও সওয়াব-শাস্তি জানার ব্যাপারে মানুষের যা কিছু দরকার, তার সবটুকুর বিবরণ। বাগাভী বলেন, আদেশ-নিষেধ, হালাল-হারাম, সীমারেখা ও বিধানের মধ্যে যা কিছু প্রয়োজন। মুয়াসসার বলে, এমন প্রতিটি বিষয় যা বুঝিয়ে বলা দরকার, যেমন হালাল-হারামের বিধান, সওয়াব ও শাস্তি, আরও অনেক কিছু। সা'দী বলেন, দীনের মূল ও শাখা, দুনিয়া-আখিরাতের বিধান আর বান্দাদের যা কিছু দরকার। সবখানেই মাপকাঠি এক: প্রয়োজন।"
+          },
+          {
+            "en": "The early voices divide over how wide to speak. Mujahid, in two of at-Tabari's three reports from him, says: what was made lawful and what was forbidden. In the third he says: what was commanded and what was prohibited, and Ibn Jurayj says nearly the same. Ibn Mas'ud (RA) speaks more broadly. In at-Tabari's report, whose chain passes through a man left unnamed, he says that all knowledge was sent down in this Qur'an and that everything has been made clear to us in it; then he recited this verse.",
+            "bn": "কতটা প্রশস্ত করে বলা হবে, তা নিয়ে প্রথম যুগের মনীষীদের কথায় পার্থক্য আছে। তাবারী মুজাহিদের তিনটি বর্ণনা আনেন। দুটিতে তিনি বলেন, যা হালাল করা হয়েছে আর যা হারাম করা হয়েছে। তৃতীয়টিতে বলেন, যা আদেশ করা হয়েছে আর যা নিষেধ করা হয়েছে। ইবন জুরাইজের কথাও প্রায় একই। ইবন মাসউদ (রাঃ) বলেন আরও ব্যাপকভাবে। তাবারীর বর্ণনায়, যার সনদে একজনের নাম বলা হয়নি, তিনি বলেন: এ কুরআনে সব জ্ঞান নাযিল হয়েছে, আর কুরআনে আমাদের জন্য সবকিছু স্পষ্ট করে দেওয়া হয়েছে। তারপর তিনি এ আয়াত তিলাওয়াত করেন।"
+          },
+          {
+            "en": "Ibn Kathir sets the two beside each other and calls the words of Ibn Mas'ud (RA) more general and more inclusive. Then he says what kind of knowledge he means: every beneficial knowledge, news of what has passed and knowledge of what is to come, the ruling on everything lawful and unlawful, and what people need in their worldly life and their religion, their living and their return. Even this widest reading speaks of benefit and need. None of these commentaries says the Qur'an lists the findings of medicine or physics, and the verse should not be quoted as if they did.",
+            "bn": "ইবন কাসীর দুটি কথা পাশাপাশি রেখে বলেন, ইবন মাসউদ (রাঃ)-এর কথাই বেশি ব্যাপক, বেশি কিছু ধারণ করে। এরপর তিনি বলে দেন কোন জ্ঞানের কথা হচ্ছে: প্রতিটি উপকারী জ্ঞান। যা ঘটে গেছে তার খবর, যা আসবে তার জ্ঞান, সব হালাল-হারামের বিধান, আর দুনিয়া ও দীনে, জীবিকায় ও আখিরাতে মানুষের যা দরকার। সবচেয়ে প্রশস্ত এ ব্যাখ্যাও তাই উপকার আর প্রয়োজনের কথাই বলে। চিকিৎসাবিদ্যা বা পদার্থবিদ্যার আবিষ্কারের তালিকা কুরআনে আছে, এমন কথা এ তাফসীরগুলোর কোনোটিতেই নেই। আয়াতটিকে সেভাবে উদ্ধৃত করাও ঠিক নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made Clear Through the Sunnah",
+          "bn": "সুন্নাহর মাধ্যমে স্পষ্ট করা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir also passes on a short gloss from al-Awza'i on the clarification of everything: bis-sunna, by the Sunnah. The Qur'an commands the prayer, for instance, yet a person still has to learn how to pray. On al-Awza'i's reading the Book's clarity includes the teaching of the Prophet ﷺ to whom it came. The reflection on 16:44 treats his task of making it clear to people, and the reflection on 59:7 treats the command to take what the Messenger ﷺ gives.",
+            "bn": "'সবকিছুর স্পষ্ট বিবরণ' কথাটির ব্যাখ্যায় ইবন কাসীর আওযাঈর ছোট একটি মন্তব্যও আনেন: বিস-সুন্নাহ, অর্থাৎ সুন্নাহর মাধ্যমে। যেমন, কুরআন নামাযের হুকুম দেয়, কিন্তু নামায কীভাবে পড়তে হয় তা তো মানুষকে শিখতে হয়। আওযাঈর ব্যাখ্যায় এ কিতাবের স্পষ্টতার মধ্যে নবী ﷺ-এর শিক্ষাও পড়ে, যাঁর উপর কিতাবটি নাযিল হয়েছে। মানুষের কাছে তা স্পষ্ট করে দেওয়ার দায়িত্বের কথা আছে ১৬:৪৪ আয়াতের আলোচনায়। আর রাসূল ﷺ যা দেন তা গ্রহণ করার হুকুমের কথা আছে ৫৯:৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an states the objection openly. Everything, it says, means everything about the religion, since that is the concern of revelation and prophethood; to search the Qur'an for answers to problems of the economic sciences is an error, though a hint may appear somewhere. And what of religious details the Qur'an does not spell out? It carries the basic principles, the hadiths clarify matters in their light, and some details are left to consensus and analogy. Ibn Kathir had counted people's living among the things covered; Ma'arif draws the line at religion. The two are left as they stand.",
+            "bn": "মাআরিফুল কুরআন আপত্তিটা খোলাখুলিই তোলে। সেখানে বলা হয়েছে, 'সবকিছু' মানে দীনের সবকিছু, কারণ ওহি আর নবুয়তের উদ্দেশ্য দীন নিয়েই। অর্থনীতির শাস্ত্রীয় সমস্যার সমাধান কুরআনে খুঁজতে যাওয়া ভুল, যদিও কোথাও কোথাও ইঙ্গিত মিলতে পারে। তাহলে দীনেরই যেসব খুঁটিনাটি কুরআনে খুলে বলা নেই, সেগুলো? জবাব হলো, মূলনীতিগুলো কুরআনে আছে, তার আলোয় হাদীস বিষয়গুলো স্পষ্ট করে, আর কিছু খুঁটিনাটি ছেড়ে দেওয়া হয়েছে ইজমা ও কিয়াসের উপর। ইবন কাসীর মানুষের জীবিকার প্রয়োজনকেও এর মধ্যে ধরেছিলেন, মাআরিফ সীমা টানে দীনে। দুটি কথাই যেমন আছে তেমনই রাখা হলো।"
+          },
+          {
+            "en": "None of the commentaries read here attaches the next narration to this verse. It is a general one, and it shows how far his teaching reached. In Sahih Muslim (262): \"Salman reported that it was said to him: Your Apostle (ﷺ) teaches you about everything, even about excrement. He replied: Yes, he has forbidden us to face the Qibla at the time of excretion or urination, or cleansing with right hand or with less than three pebbles, or with dung or bone.\" In Muslim's second report the remark comes from the polytheists. Salman (RA) answers it with a plain yes.",
+            "bn": "পরের বর্ণনাটি এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে জুড়ে দেয়নি। এটি সাধারণ একটি বর্ণনা, তবে তাঁর শিক্ষা কত দূর পৌঁছেছিল তা এতে বোঝা যায়। সহীহ মুসলিমে (২৬২) আছে: \"সালমান (রাঃ) থেকে বর্ণিত, তাঁকে বলা হলো: তোমাদের নবী ﷺ তো তোমাদের সবকিছুই শিখিয়েছেন, এমনকি পায়খানা করার নিয়মও। তিনি বললেন: হ্যাঁ, তিনি আমাদের নিষেধ করেছেন পায়খানা বা পেশাবের সময় কিবলামুখী হতে, ডান হাতে শৌচ করতে, তিনটির কম পাথরে শৌচ করতে, আর গোবর বা হাড় দিয়ে শৌচ করতে।\" (আমাদের অনুবাদ) মুসলিমের দ্বিতীয় বর্ণনায় কথাটি বলেছিল মুশরিকরা। সালমান (রাঃ) সোজা জবাব দিলেন: হ্যাঁ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said Again Until It Settles",
+          "bn": "অন্তরে বসা পর্যন্ত বারবার বলা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di points to two habits of the Qur'an in making things clear. The first is return. The great matters, which the heart needs to have pass over it at every time, Allah brings back in different words and with varied proofs, so that they settle in hearts and bear goodness in the measure that they are rooted there. The second is brevity: many meanings are gathered into a few clear words that serve them as a rule and foundation, and his example is the very next verse, 16:90. So a familiar theme met for the tenth time is not filler. What was understood once may not yet have taken root.",
+            "bn": "কুরআন কীভাবে স্পষ্ট করে, সা'দী তার দুটি ধরন দেখিয়ে দেন। প্রথমটি ফিরে ফিরে বলা। বড় বড় বিষয়গুলো অন্তরের সব সময়ই দরকার। তাই আল্লাহ সেগুলো বারবার আনেন, ভিন্ন ভিন্ন শব্দে, নানা রকম প্রমাণসহ। যেন তা অন্তরে বসে যায়, আর যত গভীরে বসে তত কল্যাণ ও নেকির ফল দেয়। দ্বিতীয়টি সংক্ষেপে বলা। অল্প কয়েকটি স্পষ্ট শব্দে অনেক অর্থ জমা হয়, আর সেই শব্দগুলো হয়ে যায় অর্থগুলোর মূলনীতি ও ভিত্তি। তাঁর উদাহরণ ঠিক পরের আয়াত, ১৬:৯০। তাই চেনা কোনো কথা দশমবার সামনে এলে তা বাড়তি নয়। একবার যা বোঝা হয়েছে, তা হয়তো এখনো শিকড় গাড়েনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Gifts and Their Receivers",
+          "bn": "তিন উপহার, কারা পাবে"
+        },
+        "p": [
+          {
+            "en": "Wa-hudan wa-rahmatan wa-bushra lil-muslimin: and guidance, and mercy, and good news for the Muslims. At-Tabari gives each word its own direction. Guidance is out of error. Mercy is for whoever affirms the Book and acts on its limits, its command and prohibition, holding its lawful as lawful and its unlawful as unlawful. Good news is for whoever obeys Allah, humbles himself to Him in affirming His oneness and yields to Him in obedience; it promises him abundant reward in the Hereafter and great honour. Ibn Kathir says briefly that the guidance is for hearts.",
+            "bn": "ওয়া হুদান ওয়া রহমাতান ওয়া বুশরা লিল মুসলিমীন: আর পথনির্দেশ, রহমত ও মুসলিমদের জন্য সুসংবাদ। তাবারী প্রতিটি শব্দের আলাদা দিক দেখান। পথনির্দেশ মানে গোমরাহি থেকে বের করে আনা। রহমত তার জন্য, যে কিতাবকে সত্য বলে মানে এবং এর সীমারেখা ও আদেশ-নিষেধ মেনে চলে, এর হালালকে হালাল আর হারামকে হারাম জানে। সুসংবাদ তার জন্য, যে আল্লাহর আনুগত্য করে, তাওহীদ মেনে তাঁর সামনে বিনীত হয় এবং তাঁর হুকুমের কাছে নত হয়। সে সুসংবাদ আখিরাতে বিপুল সওয়াব আর বড় সম্মানের। ইবন কাসীর ছোট করে বলেন, এ পথনির্দেশ অন্তরের জন্য।"
+          },
+          {
+            "en": "As-Sa'di draws a line from the clarity to the gifts. Because the Qur'an makes everything clear, it became Allah's proof over all His servants. The argument of the wrongdoers is cut off by it, and the Muslims benefit from it. Guidance, he says, is what they gain through it of useful knowledge and righteous action. Mercy is what follows from that, in this world and the next: the heart set right, its goodness and its calm, noble deeds and fine character, and the pleasure of Allah. In this order mercy grows out of guidance that is acted on.",
+            "bn": "স্পষ্টতা থেকে উপহার পর্যন্ত সা'দী একটা যোগসূত্র টানেন। কুরআন সবকিছু স্পষ্ট করে বলেই তা সব বান্দার উপর আল্লাহর প্রমাণ হয়ে গেছে। এতে জালিমদের যুক্তি কাটা পড়ে, আর মুসলিমরা উপকৃত হয়। তিনি বলেন, পথনির্দেশ হলো এর মাধ্যমে তারা যে উপকারী জ্ঞান আর নেক আমল পায়। আর রহমত হলো তার ফল, দুনিয়ায় ও আখিরাতে: অন্তর শুধরে যাওয়া, অন্তরের নেকি ও প্রশান্তি, ভালো কাজ, সুন্দর চরিত্র আর আল্লাহর সন্তুষ্টি। এ ধারায় পথনির্দেশ মেনে চললে তা থেকেই রহমত জন্ম নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Witness Speaks",
+          "bn": "সাক্ষী কথা বলার আগে"
+        },
+        "p": [
+          {
+            "en": "One limit has to be stated plainly. The verse describes what it describes: a Day, a witness in every nation, and the Prophet ﷺ over his own. It licenses nothing against any living person or community, and it gives no reader the right to announce how someone else will stand there. That testimony belongs to those whom Allah raises for it, and as-Sa'di's reason shows why it is not ours: it takes knowledge of people's deeds, justice and compassion together. We are among those about whom it will be given.",
+            "bn": "একটা সীমা পরিষ্কার করে বলা দরকার। আয়াত যা বর্ণনা করে তা-ই বর্ণনা করে: একটি দিন, প্রত্যেক উম্মতের মধ্যে একজন সাক্ষী, আর নিজের উম্মতের উপর নবী ﷺ। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। সেদিন অন্য কেউ কোন অবস্থায় দাঁড়াবে, তা ঘোষণা করার অধিকারও কোনো পাঠককে দেয় না। সে সাক্ষ্য তাঁদেরই, আল্লাহ যাঁদের সেজন্য দাঁড় করাবেন। সা'দীর বলা কারণেই বোঝা যায় কেন তা আমাদের কাজ নয়: এর জন্য মানুষের আমল জানা, ইনসাফ আর দরদ একসঙ্গে লাগে। সাক্ষ্য যাদের ব্যাপারে দেওয়া হবে, আমরা তাদেরই মধ্যে।"
+          },
+          {
+            "en": "If the Book was sent to make clear what I need, I can bring it a real need. Take one matter left vague this week: a debt, a quarrel at home, a prayer I keep delaying. Ask someone of knowledge what the Qur'an and the Sunnah say about it, since a ruling is not something to guess from a translation. Then do one thing the answer asks. At-Tabari says the testimony over this nation will be about how they answered and what they did. That answer is still being given, and today is part of it.",
+            "bn": "আমার যা দরকার তা স্পষ্ট করতেই যদি এ কিতাব এসে থাকে, তবে সত্যিকারের একটা প্রয়োজন নিয়েই এর কাছে আসা যায়। এ সপ্তাহে ঝুলিয়ে রাখা একটা বিষয় বেছে নিই: কারও পাওনা, ঘরের কোনো ঝগড়া, কিংবা যে নামায বারবার পিছিয়ে দিচ্ছি। কুরআন ও সুন্নাহ এ নিয়ে কী বলে, তা একজন জানাশোনা আলেমের কাছে জিজ্ঞাসা করি, কারণ অনুবাদ পড়ে আন্দাজে বিধান ঠিক করা যায় না। তারপর উত্তরে যা করতে বলা হয়, তার একটি কাজ করি। তাবারী বলেন, এ উম্মতের ব্যাপারে সাক্ষ্য হবে তারা কী জবাব দিয়েছে আর কী করেছে তা নিয়ে। সে জবাব এখনো দেওয়া চলছে, আজকের দিনটাও তার অংশ।"
+          }
+        ]
+      }
+    ]
+  },
   "16:90": {
     "sections": [
       {

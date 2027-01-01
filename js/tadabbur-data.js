@@ -78021,6 +78021,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask Allah for relief, and take the small step He has put within your reach; the healing is His, whatever means it comes through.",
     "lessonBn": "আল্লাহর কাছে মুক্তি চান, আর যে ছোট পদক্ষেপ তিনি আপনার সাধ্যে রেখেছেন তা নিন; যে পথেই আসুক, সুস্থতা তাঁরই দান।"
+  },
+  "16:89": {
+    "reflectionEn": "On that Day, every nation will hear from someone who came from among them, and the Prophet ﷺ will be brought as a witness over his own. Then, without a pause, the verse turns to what is already in our hands: a Book sent down to make things clear, a guidance, a mercy and good news. The two belong together. The message he carried is the message about which we will be asked. I often treat what I do not know as an excuse, yet some of what I need has been clear for years. The Book was not sent to sit on a shelf. It was sent so that I could find my way. What have I answered so far, and what am I doing with it today?",
+    "reflectionBn": "সেদিন প্রত্যেক উম্মতের ব্যাপারে কথা বলবেন তাদেরই মধ্য থেকে আসা একজন। আর নবী ﷺ-কে আনা হবে তাঁর নিজের উম্মতের উপর সাক্ষী হিসেবে। এরপর কোনো বিরতি ছাড়াই আয়াত ফিরে আসে সেই জিনিসের দিকে, যা এখনই আমাদের হাতে আছে: এক কিতাব, যা সব স্পষ্ট করে, পথ দেখায়, রহমত আনে, সুসংবাদ দেয়। দুটো কথা আলাদা নয়। যে বার্তা তিনি পৌঁছে দিয়েছেন, আমাদের জিজ্ঞাসা করা হবে সেই বার্তা নিয়েই। যা জানি না, তাকে আমি প্রায়ই অজুহাত বানাই। অথচ আমার যা দরকার, তার কিছুটা তো বহু বছর ধরেই আমার কাছে স্পষ্ট। এ কিতাব তাকে তুলে রাখার জন্য আসেনি। এসেছে যেন আমি পথ খুঁজে পাই। এ পর্যন্ত আমি কী সাড়া দিয়েছি? আর আজ এ কিতাব নিয়ে আমি কী করছি?",
+    "pointsEn": [
+      "If the Prophet ﷺ were asked today how I answered his message, which part of my week would I want mentioned first?",
+      "Which command is already clear to me, though I still speak of it as if I were unsure?",
+      "When I open the Qur'an, am I looking for my way, or for something to prove to someone else?",
+      "Which truth does the Qur'an keep repeating to me, and has it settled in my heart yet?",
+      "Who around me needs the mercy of this Book to reach them through the way I treat them?"
+    ],
+    "pointsBn": [
+      "আজ যদি নবী ﷺ-কে জিজ্ঞাসা করা হতো আমি তাঁর বার্তার কী জবাব দিয়েছি, আমার এ সপ্তাহের কোন কাজটির কথা আগে আসুক বলে চাইতাম?",
+      "কোন হুকুমটি আমার কাছে পরিষ্কার, অথচ এখনো এমনভাবে বলি যেন আমি নিশ্চিত নই?",
+      "কুরআন খুলে আমি কি নিজের পথ খুঁজি, নাকি অন্যকে হারানোর মতো কোনো কথা খুঁজি?",
+      "কোন সত্যটি কুরআন আমাকে বারবার শোনায়? তা কি এখনো আমার অন্তরে বসেছে?",
+      "আমার আশপাশে কে আছেন, যাঁর কাছে এ কিতাবের রহমত আমার আচরণের ভেতর দিয়ে পৌঁছানো দরকার?"
+    ],
+    "lessonEn": "The Book came to make clear what you need. Bring it one real question, act on the answer, and live as someone whose reply to the Messenger ﷺ will be told.",
+    "lessonBn": "আপনার যা দরকার তা স্পষ্ট করতেই এ কিতাব এসেছে। সত্যিকারের একটি প্রশ্ন নিয়ে এর কাছে আসুন, যে উত্তর পান তার উপর আমল করুন, আর মনে রাখুন, রাসূল ﷺ-এর ডাকে আপনি কী সাড়া দিলেন তা একদিন বলা হবে।"
   }
 };
 
