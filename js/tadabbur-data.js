@@ -75203,6 +75203,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give what you can while it is still needed, and when danger has passed, keep your tongue gentle and claims small; ask Allah to guard you from the grudging of your own soul.",
     "lessonBn": "প্রয়োজন থাকতে থাকতেই যা পারেন দিন। বিপদ কেটে গেলে জিভ নরম রাখুন, নিজের দাবি ছোট রাখুন। আর নিজের মনের কৃপণতা থেকে আল্লাহর কাছে আশ্রয় চান।"
+  },
+  "28:78": {
+    "reflectionEn": "His people had asked Qarun to remember who gave him his wealth. He answers in one line: I was only given it because of knowledge I have. He admits it was given, and then explains the giver away. The reply does not argue about how clever he was. It asks whether he knew that Allah had already destroyed people stronger than him, who had gathered more. Wealth had not proved them right, and it could not hold them up. Skill and effort are good, and nothing here blames them. But the mind that learned, the health that worked and the doors that opened were gifts too. When I tell the story of what I have, where does Allah come in it?",
+    "reflectionBn": "কারূনের লোকেরা তাকে মনে করিয়ে দিয়েছিল, এ সম্পদ কে দিয়েছেন। সে এক কথায় জবাব দিল: এ তো আমাকে দেওয়া হয়েছে কেবল আমার জ্ঞানের কারণে। দেওয়া হয়েছে, এটুকু সে মানে। কিন্তু যিনি দিয়েছেন, তাঁকে কথার আড়ালে সরিয়ে দেয়। সে কতটা চতুর ছিল, জবাবে সেই তর্ক নেই। আছে একটা প্রশ্ন: সে কি জানত না, তার চেয়ে শক্তিশালী আর বেশি সঞ্চয়ী মানুষদেরও আল্লাহ আগে ধ্বংস করেছেন? সম্পদ তাদের ভালো বলে প্রমাণ করেনি, টিকিয়েও রাখতে পারেনি। দক্ষতা আর পরিশ্রম ভালো জিনিস, এখানে সেগুলোর নিন্দা নেই। তবে যে মন শিখেছে, যে শরীর খেটেছে, যে দরজা খুলে গেছে, সেগুলোও তো দান। আমার যা আছে তার গল্প যখন বলি, সেখানে আল্লাহর কথা কোথায় আসে?",
+    "pointsEn": [
+      "Which of my successes do I explain entirely by my own ability?",
+      "When someone who cares about me gives me advice about my money or work, do I listen, or do I list my qualifications?",
+      "Have I ever taken comfort in life as proof that Allah is pleased with me?",
+      "Who taught me, helped me or opened a door for me, and have I thanked Allah and them?",
+      "If nothing about me needed to be asked because it is all known, what would I want to put right today?"
+    ],
+    "pointsBn": [
+      "আমার কোন সাফল্যের পুরো কৃতিত্ব আমি কেবল নিজের যোগ্যতাকে দিই?",
+      "আপন কেউ আমার টাকা-পয়সা বা কাজ নিয়ে পরামর্শ দিলে আমি কি শুনি, নাকি নিজের যোগ্যতার ফর্দ শোনাই?",
+      "জীবনের সচ্ছলতা দেখে আমি কি কখনো ধরে নিয়েছি, আল্লাহ নিশ্চয়ই আমার উপর সন্তুষ্ট?",
+      "কে আমাকে শিখিয়েছেন, সাহায্য করেছেন বা পথ খুলে দিয়েছেন? আমি কি আল্লাহর শোকর করেছি, তাঁদেরও ধন্যবাদ দিয়েছি?",
+      "আমার সবকিছুই যখন জানা, জিজ্ঞেস করারও দরকার নেই, তখন আজ আমি কোন জিনিসটা শুধরে নিতে চাইব?"
+    ],
+    "lessonEn": "Own your effort, but name the Giver first. Wealth and skill are gifts from Allah, not proof that He is pleased with you, so meet them with thanks and hear advice openly.",
+    "lessonBn": "পরিশ্রমের কথা বলুন, তবে আগে বলুন দাতার নাম। সম্পদ ও দক্ষতা আল্লাহর দান, তাঁর সন্তুষ্টির প্রমাণ নয়। তাই এগুলো পেয়ে শোকর করুন, আর কেউ নসিহত করলে মন দিয়ে শুনুন।"
   }
 };
 

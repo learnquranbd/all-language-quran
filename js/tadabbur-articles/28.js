@@ -7467,6 +7467,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:78": {
+    "sections": [
+      {
+        "h": {
+          "en": "His People Get Their Answer",
+          "bn": "নসিহত শুনে তার জবাব"
+        },
+        "p": [
+          {
+            "en": "Qala innama utituhu 'ala 'ilmin 'indi: he said, I was only given it because of knowledge I have. This is a reply. In 28:76 and 28:77 his people told Qarun not to exult, to seek the Hereafter with what Allah had given him, and to do good. As-Sa'di calls what he says here a rejection of their counsel and a denial of his Lord's favour. Ibn Kathir puts it bluntly in Qarun's voice: I have no need of what you are saying.",
+            "bn": "কালা ইন্নামা ঊতীতুহূ আলা ইলমিন ইনদী: সে বলল, এ তো আমাকে দেওয়া হয়েছে কেবল আমার কাছে থাকা জ্ঞানের কারণে। কথাটা একটা জবাব। ২৮:৭৬ ও ২৮:৭৭ আয়াতে তার লোকেরা কারূনকে বলেছিল, দম্ভ করো না, আল্লাহ যা দিয়েছেন তা দিয়ে আখিরাত খোঁজো, মানুষের ভালো করো। সা'দীর ভাষায়, এখানে সে তাদের নসিহত ফিরিয়ে দিচ্ছে আর নিজের রবের নিয়ামত অস্বীকার করছে। ইবন কাসীর কারূনের মুখে কথাটা সোজাসুজি বসান: তোমরা যা বলছ, তাতে আমার কোনো দরকার নেই।"
+          },
+          {
+            "en": "Set beside the counsel, the reply leaves something out. This is our own observation, not the commentators'. His people had said: what Allah has given you. Qarun keeps the giving, in the same verb turned passive, I was given it, and does not say who gave. Then he supplies a reason and closes the matter with innama, only. As-Sa'di, on one of his two readings, hears a further push in it: Allah knows my state and knows I am fit for this, so why do you advise me about what He gave me?",
+            "bn": "নসিহতের পাশে রাখলে বোঝা যায়, জবাব থেকে কিছু একটা বাদ পড়েছে। এটি আমাদের নিজেদের লক্ষ করা কথা, তাফসীরকারদের নয়। লোকেরা বলেছিল: আল্লাহ তোমাকে যা দিয়েছেন। কারূন দেওয়ার কথাটা রাখে, একই ক্রিয়া ঘুরিয়ে বলে 'আমাকে দেওয়া হয়েছে', কিন্তু কে দিয়েছেন তা বলে না। তারপর নিজেই একটা কারণ বসায়, আর ইন্নামা, অর্থাৎ 'কেবল', বলে আলোচনা বন্ধ করে দেয়। সা'দী দুটি ব্যাখ্যা দেন। তার একটিতে আরও একটু ধাক্কা শোনা যায়: আল্লাহ আমার অবস্থা জানেন, জানেন আমি এর যোগ্য। তাহলে তিনি যা দিয়েছেন তা নিয়ে তোমরা আমাকে নসিহত করছ কেন?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Knowledge Is Allah's",
+          "bn": "জ্ঞান যদি আল্লাহর হয়"
+        },
+        "p": [
+          {
+            "en": "Whose knowledge does he mean? Some commentary leans on what Allah knew of him. At-Tabari has him say: I was given these treasures for a merit of knowledge in me, which Allah knew in me, and so He was pleased with me and favoured me over you with this wealth. Al-Baghawi writes nearly the same: He saw me as fit for it. Ibn Zayd, in at-Tabari's chain, voices him like this: were it not for Allah's pleasure with me and His knowing my merit, He would not have given me this.",
+            "bn": "কার জ্ঞানের কথা সে বলছে? একদল ব্যাখ্যাকার জোর দেন তার সম্পর্কে আল্লাহর জানার উপর। তাবারী কারূনের কথাটা এভাবে খোলেন: এ ধনভান্ডার আমি পেয়েছি আমার মধ্যে থাকা জ্ঞানের গুণে। আল্লাহ তা আমার মধ্যে জেনেছেন, তাই আমার উপর সন্তুষ্ট হয়েছেন আর এ সম্পদ দিয়ে তোমাদের চেয়ে আমাকে এগিয়ে রেখেছেন। বাগাভীর কথাও প্রায় এক: তিনি আমাকে এর যোগ্য দেখেছেন। তাবারীর সনদে ইবন যায়দ এক বাক্যে বলেন: আমার উপর আল্লাহর সন্তুষ্টি না থাকলে, আমার গুণ তাঁর জানা না থাকলে, তিনি আমাকে এটা দিতেন না।"
+          },
+          {
+            "en": "Ibn Kathir holds this to be the correct meaning: He gave it to me because He knows I deserve it, and because He loves me. He relays as-Suddi in the same sense: on a knowledge that I am worthy of it. Beside it he places two verses: 39:49, where a person relieved of harm says almost the same words, and 41:50, this is mine, which he explains as, I deserve this. On this reading Qarun has not forgotten Allah. He treats his wealth as Allah's verdict in his favour.",
+            "bn": "ইবন কাসীরের মতে এ অর্থই সঠিক: তিনি আমাকে দিয়েছেন, কারণ তিনি জানেন আমি এর হকদার, আর তিনি আমাকে ভালোবাসেন। সুদ্দী থেকেও তিনি একই অর্থ আনেন: আমি যে এর যোগ্য, সেই জ্ঞানের ভিত্তিতে। পাশে রাখেন দুটি আয়াত। ৩৯:৪৯, যেখানে কষ্ট থেকে মুক্তি পাওয়া মানুষ প্রায় একই কথা বলে। আর ৪১:৫০, যেখানে সে বলে 'এটা আমার', ইবন কাসীরের ব্যাখ্যায় যার মানে, আমি এর হকদার। এভাবে পড়লে কারূন আল্লাহকে ভোলেনি। নিজের সম্পদকেই সে ধরে নিয়েছে তার পক্ষে আল্লাহর রায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Knowledge Is His Own",
+          "bn": "জ্ঞান যদি তার নিজের হয়"
+        },
+        "p": [
+          {
+            "en": "The other line makes it know-how that Qarun had. As-Sa'di puts this reading first: I came by this wealth through my own earning, my acquaintance with the ways of gain, and my skill. Al-Qurtubi records it from 'Ali ibn 'Isa, the ways of trade and earning, and al-Baghawi, under it is said, adds farming. Al-Muyassar has knowledge and ability. Ma'arif al-Qur'an finds this more plausible in the context: skill in managing trade and industry, with, in his mind, no favour of Allah involved in it.",
+            "bn": "অন্য ব্যাখ্যায় এ জ্ঞান কারূনের নিজের দক্ষতা। সা'দী এটিকেই আগে রাখেন: এ সম্পদ আমি পেয়েছি নিজের উপার্জনে, আয়ের পথঘাট চিনি বলে, নিজের পটুতায়। কুরতুবী কথাটা আনেন আলী ইবন ঈসা থেকে: ব্যবসা ও উপার্জনের নানা পথের জ্ঞান। বাগাভী 'বলা হয়' বলে এর সঙ্গে চাষবাসও যোগ করেন। মুয়াসসার বলে জ্ঞান ও সামর্থ্য। মাআরিফুল কুরআনের মতে প্রসঙ্গের সঙ্গে এটাই বেশি মানায়: ব্যবসা ও শিল্প চালানোর দক্ষতা। আর কারূনের ধারণায় এর মধ্যে আল্লাহর কোনো অনুগ্রহ ছিল না।"
+          },
+          {
+            "en": "A third answer is the Torah. Al-Qurtubi opens with it: he means knowledge of the Torah, for he was, in what is reported, among those who recited it best and knew it most, one of the seventy scholars Musa (AS) chose for the appointed meeting. Ma'arif al-Qur'an relays the same from some narrations and adds that he grew conceited over his knowledge and regarded it as his personal achievement. Al-Qurtubi notes that az-Zajjaj chose the first view, which in his order is this one.",
+            "bn": "তৃতীয় উত্তর তাওরাত। কুরতুবী এটি দিয়েই শুরু করেন: সে বোঝাচ্ছে তাওরাতের জ্ঞান। বর্ণনায় আছে, তাওরাত যারা সবচেয়ে ভালো পড়ত ও জানত, সে ছিল তাদের একজন। নির্ধারিত সাক্ষাতের জন্য মূসা (আঃ) যে সত্তরজন আলেমকে বেছে নিয়েছিলেন, সে তাদেরও একজন। মাআরিফুল কুরআন কিছু বর্ণনার বরাতে একই কথা আনে। সঙ্গে যোগ করে, নিজের জ্ঞান নিয়ে সে অহংকারী হয়ে ওঠে আর সেটাকে নিজের অর্জন ভাবতে থাকে। কুরতুবী জানান, যাজ্জাজ প্রথম মতটি বেছে নিয়েছেন, আর তাঁর সাজানোয় প্রথম মত এটিই।"
+          },
+          {
+            "en": "Then there are the tales. Al-Qurtubi relays from Ibn 'Abbas (RA), and al-Baghawi under it is said, that the knowledge was alchemy, the making of gold, and stories follow about who taught it to him, which do not agree with one another. Ibn Kathir adds that some said he knew Allah's greatest name and prayed by it. None of this comes with a chain in these books, so we only mention it. Az-Zajjaj rejected the alchemy view, calling alchemy false and without reality, and Ibn Kathir calls that view weak.",
+            "bn": "এরপর আছে কিছু কাহিনি। কুরতুবী ইবন আব্বাস (রাঃ) থেকে আর বাগাভী 'বলা হয়' বলে আনেন যে এ জ্ঞান ছিল কিমিয়া, অর্থাৎ সোনা বানানোর বিদ্যা। কে তাকে এটা শিখিয়েছিল, তা নিয়ে এরপর নানা গল্প আসে, যেগুলো একটির সঙ্গে আরেকটি মেলে না। ইবন কাসীর জানান, কেউ কেউ বলেছেন সে আল্লাহর ইসমে আযম জানত আর তা দিয়ে দোয়া করেছিল। এসবের কোনোটির সনদ এ বইগুলোতে নেই, তাই আমরা শুধু উল্লেখ করছি। কিমিয়ার মত যাজ্জাজ মানেননি। তাঁর কথায় কিমিয়া বাতিল, এর কোনো বাস্তবতা নেই। ইবন কাসীরও মতটিকে দুর্বল বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With Me, As I See It",
+          "bn": "'আমার কাছে', নাকি 'আমার মতে'"
+        },
+        "p": [
+          {
+            "en": "'Indi, with me, is the word that 39:49 does not have. Most of the glosses above take it as something I have, or something in me. At-Tabari records another use, under it has been said: 'indi in the sense of I think, as if he had said, I was only given it for the merit of my knowledge, as I see it. Al-Qurtubi unfolds Ibn Zayd's reading along the same path: in my view, Allah gave me these treasures knowing that I deserve them, for a merit in me.",
+            "bn": "ইনদী, 'আমার কাছে', এ শব্দটি ৩৯:৪৯ আয়াতে নেই। উপরের বেশির ভাগ ব্যাখ্যায় এর মানে আমার কাছে যা আছে, কিংবা আমার ভেতরে যা আছে। তাবারী 'বলা হয়েছে' বলে আরেকটি ব্যবহারের কথা লেখেন: ইনদী মানে 'আমি মনে করি'। যেন সে বলছে, আমার দৃষ্টিতে, জ্ঞানের গুণেই আমি এটা পেয়েছি। ইবন যায়দের ব্যাখ্যাটি কুরতুবীও এ পথেই খুলে বলেন: আমার মতে, আল্লাহ আমাকে এ ধনভান্ডার দিয়েছেন একথা জেনেই যে আমি এর হকদার, আমার মধ্যে গুণ আছে বলে।"
+          },
+          {
+            "en": "Qatada's short gloss appears in two spellings. In at-Tabari it reads 'ala khubrin 'indi, for an expertise I have; in Ibn Kathir it reads 'ala khayrin 'indi, for a good that is in me. In Arabic script the two words differ only in their dots. The first points to what Qarun knew, the second to what he thought he was. We leave both standing. Either way the sentence rests on Qarun's own word about himself.",
+            "bn": "কাতাদার ছোট্ট ব্যাখ্যাটি দুই বানানে পাওয়া যায়। তাবারীতে আছে আলা খুবরিন ইনদী: আমার অভিজ্ঞতার কারণে। ইবন কাসীরে আছে আলা খাইরিন ইনদী: আমার ভেতরের ভালো গুণের কারণে। আরবি লিপিতে শব্দ দুটির তফাত শুধু নুকতায়। প্রথমটি বলে কারূন কী জানত, দ্বিতীয়টি বলে সে নিজেকে কী ভাবত। আমরা দুটোই রেখে দিচ্ছি। যেটাই ধরা হোক, কথাটা দাঁড়িয়ে আছে নিজের সম্পর্কে কারূনের নিজেরই সাক্ষ্যের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowledge Answered With a Question",
+          "bn": "জ্ঞানের দাবির মুখে একটি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "A-wa-lam ya'lam: did he not know? The man has just claimed 'ilm, and the answer, as we notice, comes in the same root, asking about the thing his knowledge missed: that Allah had destroyed, before him, generations stronger than he was and greater in gathering. Al-Qurtubi hears in it a rebuke from Allah to Qarun. The verse looks past the claim to the history behind him, and that history answers every version of it.",
+            "bn": "আওয়া লাম ইয়ালাম: সে কি জানত না? লোকটি এইমাত্র ইলমের দাবি করেছে। আমরা লক্ষ করি, জবাবও এল একই ধাতুর শব্দে, আর প্রশ্নটা সেই জিনিস নিয়ে যা তার জ্ঞানে ধরা পড়েনি: তার আগে আল্লাহ এমন বহু প্রজন্মকে ধ্বংস করেছেন, যারা শক্তিতে তার চেয়ে প্রবল ছিল, সঞ্চয়েও বড়। কুরতুবী এখানে শোনেন কারূনের প্রতি আল্লাহর তিরস্কার। আয়াত দাবিটা পেরিয়ে তাকায় তার পেছনের ইতিহাসের দিকে। দাবির যে অর্থই ধরা হোক, সেই ইতিহাসই তার জবাব।"
+          },
+          {
+            "en": "At-Tabari sets out the reasoning. If Allah gave wealth to people for some merit and good in them, and because He was pleased with them, He would not have destroyed those owners of wealth who had more than Qarun. It is impossible, he says, that Allah should destroy someone while pleased with him. Al-Qurtubi puts it briefly: if wealth were a sign of merit, He would not have destroyed them. As-Sa'di says Allah is making clear that His giving is no proof that the receiver's state is good.",
+            "bn": "যুক্তিটা তাবারী সাজিয়ে দেন। মানুষের ভেতরের গুণ ও ভালোর জন্য, কিংবা তাদের উপর সন্তুষ্ট বলেই যদি আল্লাহ সম্পদ দিতেন, তবে কারূনের চেয়ে বেশি সম্পদের মালিকদের তিনি ধ্বংস করতেন না। আল্লাহ কারও উপর সন্তুষ্ট থাকা অবস্থায় তাকে ধ্বংস করবেন, তাবারীর কথায় এটা অসম্ভব। কুরতুবী সংক্ষেপে বলেন: সম্পদ যদি গুণের প্রমাণ হতো, তিনি তাদের ধ্বংস করতেন না। সা'দী বলেন, আল্লাহ এখানে স্পষ্ট করে দিচ্ছেন, তাঁর দান গ্রহীতার ভালো অবস্থার দলিল নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stronger Arms, Larger Stores",
+          "bn": "শক্তিতে বড়, সঞ্চয়েও বড়"
+        },
+        "p": [
+          {
+            "en": "Two measures are named: ashaddu minhu quwwatan, stronger than him, and aktharu jam'an, greater in gathering. At-Tabari takes the first as might in striking and the second as the amassing of wealth. Al-Qurtubi also reads wealth, then records another view: the strength is equipment, and the gathering is helpers and supporters. That second sense looks ahead, in our reading, to 28:81, where Qarun has no company to help him.",
+            "bn": "দুটি মাপকাঠির নাম এসেছে: আশাদ্দু মিনহু কুওয়াতান, তার চেয়ে শক্তিতে প্রবল, আর আকসারু জামআন, জমানোয় বেশি। তাবারীর কাছে প্রথমটি আঘাত হানার শক্তি, দ্বিতীয়টি সম্পদ জমানো। কুরতুবীও সম্পদ অর্থ করেন, তারপর আরেকটি মত লেখেন: শক্তি মানে সাজসরঞ্জাম, আর জমানো মানে সাহায্যকারী ও সমর্থকের দল। আমাদের পাঠে এ দ্বিতীয় অর্থটি চোখ নিয়ে যায় ২৮:৮১ আয়াতের দিকে, যেখানে কারূনকে সাহায্য করার কোনো দল নেই।"
+          },
+          {
+            "en": "Why were they destroyed? Not for having. Ibn Kathir says there had been people with more wealth than he had, that this was not because Allah loved them, and that He destroyed them for their disbelief and their lack of gratitude. As-Sa'di turns the precedent towards Qarun: what was to prevent his destruction, when it had long been Allah's way to destroy those like him and greater, once he did what brings it on? The wealth was neither the crime nor the shield.",
+            "bn": "তারা ধ্বংস হলো কেন? সম্পদ থাকার জন্য নয়। ইবন কাসীর বলেন, কারূনের চেয়ে বেশি সম্পদের মানুষ আগেও ছিল, আর আল্লাহ তাদের ভালোবাসতেন বলে তা ছিল, এমন নয়। তিনি তাদের ধ্বংস করেছেন তাদের কুফর ও অকৃতজ্ঞতার জন্য। সা'দী এ নজিরকে ঘুরিয়ে দেন কারূনের দিকে: তার মতো, এমনকি তার চেয়ে বড়দেরও ধ্বংস করা যখন আল্লাহর বহুদিনের রীতি, তখন ধ্বংস ডেকে আনার মতো কাজ করলে তার ধ্বংসে বাধা কোথায়? সম্পদ এখানে অপরাধও নয়, ঢালও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Sins Are Meant",
+          "bn": "'তাদের গুনাহ' বলতে কাদের"
+        },
+        "p": [
+          {
+            "en": "Wa-la yus'alu 'an dhunubihimu l-mujrimun: and the guilty will not be asked about their sins. Whose sins? Muhammad ibn Ka'b, in at-Tabari, takes them as the sins of those who passed on: the guilty will not be asked for what those peoples were destroyed. On this reading, the word their points back to the generations just mentioned.",
+            "bn": "ওয়ালা ইউসআলু আন যুনূবিহিমুল মুজরিমূন: আর অপরাধীদের তাদের গুনাহ সম্পর্কে জিজ্ঞেস করা হবে না। কাদের গুনাহ? তাবারীর বর্ণনায় মুহাম্মাদ ইবন কা'ব বলেন, যারা গত হয়েছে তাদের গুনাহ: ওই জাতিগুলো কী কারণে ধ্বংস হয়েছিল, অপরাধীদের তা জিজ্ঞেস করা হবে না। এভাবে পড়লে 'তাদের' শব্দটি ফিরে যায় একটু আগে বলা প্রজন্মগুলোর দিকে।"
+          },
+          {
+            "en": "At-Tabari prefers the other reading, in which the sins are the guilty people's own. His reason is that Allah asks no one, believer or disbeliever, about the sins of someone else. If the sentence meant the sins of earlier peoples, there would be no point in singling out the guilty, since everyone is equally free of that question. We may add a verse that states the principle he leans on: 2:134 says of a people who had passed on, you will not be asked about what they used to do.",
+            "bn": "তাবারীর কাছে অন্য পাঠটিই বেশি গ্রহণযোগ্য: গুনাহগুলো অপরাধীদের নিজেদেরই। তাঁর যুক্তি, একজনের গুনাহ নিয়ে আল্লাহ আরেকজনকে জিজ্ঞেস করেন না, সে মুমিন হোক বা কাফির। কথাটা যদি আগের জাতিগুলোর গুনাহ নিয়ে হতো, তবে আলাদা করে অপরাধীদের নাম নেওয়ার মানে থাকত না, কারণ ওই প্রশ্ন থেকে সবাই সমান মুক্ত। যে নীতির উপর তিনি দাঁড়ান, আমরা তার পাশে একটি আয়াত রাখতে পারি। গত হয়ে যাওয়া এক উম্মতের কথায় ২:১৩৪ বলে: তারা যা করত, সে সম্পর্কে তোমাদের জিজ্ঞেস করা হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Asked, Yet Not Overlooked",
+          "bn": "জিজ্ঞাসা নেই, তবু ছাড়ও নেই"
+        },
+        "p": [
+          {
+            "en": "How can the guilty not be asked, when 15:92 swears that all of them will be questioned? Al-Hasan answers by the kind of question. In al-Baghawi he says they are not asked in order to learn something, but asked in reproach and rebuke. In al-Qurtubi the first half reads differently: not an asking that invites them to make amends; and 15:92 is cited for the asking that remains. Al-Muyassar agrees: Allah knows their sins, and they are asked only to rebuke them and make them admit.",
+            "bn": "১৫:৯২ কসম করে বলে, তাদের সবাইকে জিজ্ঞেস করা হবে। তাহলে অপরাধীদের জিজ্ঞেস করা হবে না কীভাবে? হাসান বসরী জবাব দেন প্রশ্নের ধরন দিয়ে। বাগাভীর বর্ণনায় তিনি বলেন, কিছু জানার জন্য তাদের জিজ্ঞেস করা হবে না, জিজ্ঞেস করা হবে ধমক ও তিরস্কারের জন্য। কুরতুবীতে কথাটির প্রথম অংশ আলাদা: এমন জিজ্ঞাসা নয়, যাতে ভুল শুধরে সন্তুষ্ট করার সুযোগ মেলে। আর যে জিজ্ঞাসা থাকছে, তার দলিল হিসেবে আসে ১৫:৯২। মুয়াসসারও একমত: আল্লাহ তাদের গুনাহ জানেন। তাদের জিজ্ঞেস করা হবে শুধু তিরস্কার করতে আর স্বীকার করাতে।"
+          },
+          {
+            "en": "Others read no questioning here at all. Qatada says they enter the Fire without reckoning, and al-Qurtubi gives his reason: their sins are so plain and so many. Mujahid says it is the angels who do not ask about them, because they know them by their marks, as in 55:41. A further view, unnamed in al-Qurtubi, is that Allah destroyed those generations knowing their sins, and had no need to ask. The reflection on 15:92 sets out how al-Qurtubi reconciles such verses, 55:39 among them.",
+            "bn": "অন্যরা এখানে কোনো জিজ্ঞাসাই দেখেন না। কাতাদা বলেন, তারা হিসাব ছাড়াই আগুনে ঢুকবে। কুরতুবী তাঁর কারণটাও দেন: তাদের গুনাহ এতই প্রকাশ্য আর এতই বেশি। মুজাহিদ বলেন, ফেরেশতারা তাদের সম্পর্কে জিজ্ঞেস করবেন না, কারণ চিহ্ন দেখেই তাদের চিনবেন, যেমন আছে ৫৫:৪১ আয়াতে। কুরতুবীতে নাম ছাড়া আরেকটি মত: আল্লাহ ওই প্রজন্মগুলোকে ধ্বংস করেছেন তাদের গুনাহ জেনেই, জিজ্ঞেস করার দরকার হয়নি। ৫৫:৩৯-সহ এ ধরনের আয়াতগুলো কুরতুবী কীভাবে মেলান, তা ১৫:৯২ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "As-Sa'di draws the point nearest to Qarun's claim. Even if such people affirm a good state for themselves and testify that they are saved, their word is not accepted and turns nothing of the punishment away, because their sins are not hidden. That ties the last clause to the first. Qarun vouched for himself; the verse ends before Him who already knows, where a person's praise of himself settles nothing.",
+            "bn": "কারূনের দাবির সবচেয়ে কাছের কথাটা বলেন সা'দী। এমন লোকেরা নিজেদের অবস্থা ভালো বলে দাবি করলেও, নিজেদের নাজাতের সাক্ষ্য দিলেও সে কথা গ্রহণ করা হবে না, আযাবের কিছুই তা ঠেকাবে না। কারণ তাদের গুনাহ গোপন নয়। এতে আয়াতের শেষ কথা জুড়ে যায় প্রথম কথার সঙ্গে। কারূন নিজের সাফাই নিজে দিয়েছিল। আয়াত শেষ হয় তাঁর সামনে, যিনি আগে থেকেই সব জানেন, যেখানে নিজের মুখের প্রশংসায় কিছুই মীমাংসা হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Telling the Whole Story of Success",
+          "bn": "সাফল্যের গল্পটা পুরো বলা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes one man's answer and what befell peoples before him, as the text describes. It licenses nothing against any living person or community, and gives no one the right to call a wealthy neighbour a Qarun or to read another's loss as a judgement. Nor does it blame earning, trade, skill or learning. A person can have all of them and be grateful. What the verse exposes is the step from I know how to do this, to therefore I owe no one for it. Ma'arif al-Qur'an answers that step directly: the skill and experience were Allah's gift too.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একজন মানুষের জবাব আর তার আগের জাতিগুলোর পরিণতির বর্ণনা দেয়, তার শব্দে যতটুকু আছে ততটুকুই। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। ধনী প্রতিবেশীকে কারূন ডাকার, কিংবা কারও ক্ষতিকে আল্লাহর রায় ভাবার অধিকারও কাউকে দেয় না। উপার্জন, ব্যবসা, দক্ষতা বা বিদ্যার নিন্দাও এখানে নেই। এর সবকটি থাকার পরও মানুষ কৃতজ্ঞ হতে পারে। আয়াত ধরিয়ে দেয় একটা পা ফেলা: 'কাজটা আমি পারি' থেকে 'তাই এর জন্য আমি কারও কাছে ঋণী নই'। মাআরিফুল কুরআনের জবাব সোজা: সেই দক্ষতা আর অভিজ্ঞতাও ছিল আল্লাহরই দান।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to the meaning of this verse; the one Ibn Kathir brings belongs to his argument against alchemy. Two general narrations, not tied to the verse, stand near it. In al-Bukhari (3464), a man whom Allah healed and enriched is asked for a camel, and claims he inherited his wealth from his forefathers; the reflection on 2:263 tells the story. In al-Bukhari (2896), the Prophet ﷺ teaches that people are helped and provided for through the weak among them; 17:31 has the wording.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের অর্থের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। ইবন কাসীর যে হাদীসটি আনেন, তা কিমিয়ার বিরুদ্ধে তাঁর যুক্তির অংশ। দুটি সাধারণ হাদীস এ আয়াতের কাছাকাছি দাঁড়ায়, যদিও আয়াতের সঙ্গে যুক্ত নয়। বুখারীর (৩৪৬৪) হাদীসে আল্লাহ এক লোককে সুস্থ ও ধনী করেন। পরে তার কাছে একটা উট চাওয়া হলে সে দাবি করে, এ সম্পদ সে বাপ-দাদার কাছ থেকে পেয়েছে। পুরো ঘটনা আছে ২:২৬৩ আয়াতের আলোচনায়। বুখারীর (২৮৯৬) হাদীসে নবী ﷺ শেখান, মানুষ সাহায্য ও রিজিক পায় তাদের দুর্বলদের উসিলায়। এর শব্দগুলো আছে ১৭:৩১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "So the verse leaves a habit to watch in oneself. A degree, a business, a craft, a quick mind: each has a true story of effort behind it, and it is honest to tell it. But the health, the teacher and the hour at which a door opened were not of our making. To say, I worked for this and Allah gave it to me, is to tell the whole of it. And when someone who cares for us speaks about what we hold, our first answer need not be our qualifications.",
+            "bn": "আয়াতটি তাই নিজের একটা অভ্যাসের দিকে নজর রাখতে বলে। একটা ডিগ্রি, একটা ব্যবসা, হাতের কোনো কাজ, চটপটে মাথা: প্রতিটির পেছনে পরিশ্রমের সত্যি গল্প আছে, আর তা বলাও সততা। কিন্তু শরীরের সুস্থতা, শেখানোর মানুষ, কিংবা ঠিক যে সময়ে দরজাটা খুলে গেল, তার কিছুই আমাদের বানানো নয়। 'আমি এর জন্য খেটেছি, আর আল্লাহ আমাকে এটা দিয়েছেন', এভাবে বললে কথাটা পুরো হয়। আর আমাদের ভালো চান এমন কেউ যখন আমাদের হাতে যা আছে তা নিয়ে কিছু বলেন, তখন প্রথম জবাবটা নিজের যোগ্যতার ফর্দ না হলেও চলে।"
+          }
+        ]
+      }
+    ]
+  },
   "28:79": {
     "sections": [
       {
