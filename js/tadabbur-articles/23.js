@@ -9299,6 +9299,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:108": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Verse of Five Words",
+          "bn": "পাঁচ শব্দের আয়াত"
+        },
+        "p": [
+          {
+            "en": "Qala ikhsa'u fiha wa la tukallimun: He will say, remain despised therein and do not speak to Me. The Arabic is five words long. Ibn Kathir names what kind of speech it is: an answer from Allah to the disbelievers, when they ask to leave the Fire and go back to this world. That request is 23:107, and the reflection there follows it word by word. At-Tabari begins in the same way: the Lord, majestic is His praise, said this to them in reply.",
+            "bn": "কালাখসাঊ ফীহা ওয়ালা তুকাল্লিমূন: তিনি বলবেন, ধিকৃত অবস্থায় এখানেই থাকো, আর আমার সঙ্গে কথা বোলো না। আরবিতে শব্দ মাত্র পাঁচটি। এ কথা কোন জাতের, ইবন কাসীর তা বলে দেন: কাফিররা যখন আগুন থেকে বের হয়ে এই দুনিয়ায় ফিরতে চাইবে, তখন আল্লাহর পক্ষ থেকে এ তার জবাব। সেই আবেদন আছে ২৩:১০৭ আয়াতে, আর ওই আয়াতের আলোচনায় তা শব্দ ধরে ধরে এসেছে। তাবারীও এভাবেই শুরু করেন: মহিমান্বিত রব তাদের জবাব দিতে গিয়ে এ কথা বলেছেন।"
+          },
+          {
+            "en": "The reply holds two commands. The first concerns their place: they had asked to be out of it, and they are told to be in it. The second concerns their speech: they had called Him our Lord in 23:106 and again in 23:107, and they are told to call no more. Al-Muyassar puts both into a plain line, stay in the Fire abased and do not address Me, and then adds what followed: with that, their supplication and their hope were cut off.",
+            "bn": "জবাবে আদেশ দুটি। প্রথমটি তাদের জায়গা নিয়ে: তারা চেয়েছিল সেখান থেকে বের হতে, বলা হলো সেখানেই থাকতে। দ্বিতীয়টি তাদের কথা নিয়ে: ২৩:১০৬ আয়াতে, আবার ২৩:১০৭ আয়াতে তারা ডেকেছিল 'হে আমাদের রব' বলে, এবার বলা হলো আর না ডাকতে। মুয়াসসার দুটোকেই সহজ বাক্যে ধরে: লাঞ্ছিত হয়ে আগুনে থাকো, আমাকে সম্বোধন কোরো না। তারপর জানায় এর পরিণতি: এতেই তাদের দোয়া আর আশা দুটোই কেটে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verb for Sending Off",
+          "bn": "তাড়িয়ে দেওয়ার ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Ikhsa'u is a hard word, and the commentators do not hide where it comes from. Al-Qurtubi and al-Baghawi both say it is what was said to a dog to send it away. Al-Qurtubi adds that the verb works in two directions: a person can drive the animal off, and the animal can go off by itself. At-Tabari gives the forms of the verb with a person as its object, khasa'tu fulanan, I drove so-and-so away, and leaves the animal out of his comment here.",
+            "bn": "ইখসাঊ শব্দটা কঠিন, আর কোথা থেকে এসেছে তা তাফসীরকারেরা আড়াল করেন না। কুরতুবী ও বাগাভী দুজনেই বলেন, কুকুরকে সরিয়ে দিতে এ শব্দ বলা হতো। কুরতুবী আরও জানান, ক্রিয়াটি দুই দিকে চলে: কেউ প্রাণীটিকে তাড়াতে পারে, আবার প্রাণীটি নিজেও সরে যেতে পারে। তাবারী ক্রিয়াটির রূপগুলো দেখান মানুষকে কর্ম ধরে, খাসা'তু ফুলানান, আমি অমুককে তাড়িয়ে দিলাম। এখানকার আলোচনায় প্রাণীর প্রসঙ্গ তিনি তোলেন না।"
+          },
+          {
+            "en": "The same root describes something quite different in 67:4. There a person is told to look at the sky again and again for a flaw, and the eye comes back khasi'an. At-Tabari explains it there as humbled and sent far off, and mentions the same call used for a dog. Ibn Kathir says the eye is turned back from seeing any defect. So the root is wider than an insult. It names being turned away from what one was reaching for, and in 23:108 what they reached for was the way out.",
+            "bn": "একই মূলের শব্দ ৬৭:৪ আয়াতে একেবারে ভিন্ন জিনিসের বর্ণনা দেয়। সেখানে মানুষকে বলা হয়েছে আকাশে খুঁত খুঁজতে বারবার তাকাতে, আর চোখ ফিরে আসে খাসিআন হয়ে। তাবারী সেখানে এর অর্থ করেন নত আর দূরে সরানো, কুকুর তাড়ানোর সেই ডাকের কথাও বলেন। ইবন কাসীর বলেন, কোনো ত্রুটি দেখতে না পেয়ে চোখ ফিরে আসে। কাজেই মূলটার অর্থ গালির চেয়ে বড়। হাত যেদিকে বাড়ানো হয়েছিল সেখান থেকে ফিরিয়ে দেওয়া, এটাই তার কথা। আর ২৩:১০৮ আয়াতে তারা হাত বাড়িয়েছিল বেরোনোর পথের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stay Down, or Keep Away",
+          "bn": "পড়ে থাকো, নাকি দূর হও"
+        },
+        "p": [
+          {
+            "en": "What exactly are they told to do? The commentaries give two shades. At-Tabari says: sit in the Fire. Ibn Kathir says: stay in it, belittled, humiliated and abased, and al-Muyassar keeps to the same sense of staying. Al-Qurtubi and al-Baghawi gloss the word by distance instead: be far off. The first group hears a command about remaining, with humiliation as its manner. The second hears the older sense of the verb, a command to get away, spoken to people who are already inside.",
+            "bn": "ঠিক কী করতে বলা হচ্ছে তাদের? তাফসীরগুলোতে অর্থের দুটি ছায়া মেলে। তাবারী বলেন: আগুনে বসে থাকো। ইবন কাসীর বলেন: সেখানে থাকো তুচ্ছ, অপমানিত ও লাঞ্ছিত হয়ে। মুয়াসসারও থাকার অর্থটাই ধরে রাখে। কুরতুবী ও বাগাভী শব্দটা বোঝান দূরত্ব দিয়ে: দূর হয়ে যাও। প্রথম দল শোনেন থেকে যাওয়ার আদেশ, লাঞ্ছনা যার ধরন। দ্বিতীয় দল শোনেন ক্রিয়াটির পুরোনো অর্থ, সরে যাওয়ার আদেশ, যা বলা হচ্ছে এমন মানুষদের যারা আগে থেকেই ভেতরে।"
+          },
+          {
+            "en": "Far from what, then, if they are not to leave? Al-Qurtubi answers in another place. Explaining the same root at 2:65, he quotes the words of our verse and glosses them: be distant, with the distance of displeasure. On that gloss the space being measured is not between two places. It is between them and the One they are calling. None of the commentators read here sets one shade against the other, and the verse has room for both: held where they are, and far from Him.",
+            "bn": "বেরোতেই যখন পারবে না, তখন দূর হবে কীসের থেকে? কুরতুবী এর উত্তর দেন অন্য জায়গায়। ২:৬৫ আয়াতে একই মূলের ব্যাখ্যা করতে গিয়ে তিনি আমাদের আয়াতের শব্দগুলো আনেন আর অর্থ করেন: দূর হও, অসন্তুষ্টির দূরত্বে। এ ব্যাখ্যায় দূরত্বটা দুই জায়গার মাঝখানে নয়। দূরত্ব তাদের আর যাঁকে তারা ডাকছে তাঁর মাঝখানে। এখানে পড়া তাফসীরকারদের কেউ এক অর্থকে অন্যটির বিরুদ্ধে দাঁড় করান না, আর আয়াতে দুটোরই জায়গা আছে: যেখানে আছে সেখানে আটকা, আবার তাঁর থেকে দূরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Wide Is the Silence",
+          "bn": "নীরবতা কতখানি"
+        },
+        "p": [
+          {
+            "en": "The second command can be heard narrowly or widely. Ibn Kathir hears it narrowly: do not come back to this request of yours, for there is no answer to it with Me. Al-Baghawi also ties it to a subject: do not speak to Me about lifting the punishment, for I will not lift it from you. On this hearing one topic is closed. They asked for release, the matter has been decided, and raising it again will change nothing.",
+            "bn": "দ্বিতীয় আদেশটা ছোট অর্থেও শোনা যায়, বড় অর্থেও। ইবন কাসীর শোনেন ছোট অর্থে: তোমাদের এই আবেদন নিয়ে আর ফিরে এসো না, আমার কাছে এর কোনো জবাব নেই। বাগাভীও একে একটা বিষয়ের সঙ্গে বাঁধেন: আযাব তুলে নেওয়ার ব্যাপারে আমার সঙ্গে কথা বোলো না, আমি তোমাদের থেকে তা তুলব না। এভাবে শুনলে বন্ধ হলো একটামাত্র প্রসঙ্গ। তারা মুক্তি চেয়েছিল, ফয়সালা হয়ে গেছে, আবার তুললেও কিছু বদলাবে না।"
+          },
+          {
+            "en": "Others hear the end of speech itself. Al-Baghawi, right after his own gloss, relays al-Hasan: this is the last that the people of the Fire speak, and after it there are only sighs and moans. At-Tabari relays Qatadah to the same effect, that they do not say a word afterwards. Al-Muyassar's wording, do not address Me, sets no limit of subject. So al-Baghawi's page carries both hearings together, and he does not say that one cancels the other.",
+            "bn": "অন্যরা শোনেন কথারই সমাপ্তি। বাগাভী নিজের ব্যাখ্যার ঠিক পরেই হাসান থেকে বর্ণনা করেন: জাহান্নামবাসীদের এটাই শেষ কথা বলা, এরপর শুধু দীর্ঘশ্বাস আর গোঙানি। তাবারী কাতাদা থেকে একই মর্মের কথা আনেন, এরপর তারা একটি শব্দও বলে না। মুয়াসসারের ভাষা, আমাকে সম্বোধন কোরো না, কোনো বিষয়ের সীমা টানে না। ফলে বাগাভীর একই আলোচনায় দুটো অর্থই পাশাপাশি থাকে, আর একটা অন্যটাকে বাতিল করে, এমন কথা তিনি বলেন না।"
+          },
+          {
+            "en": "A reader who goes on will notice something. In 23:112 the people of the Fire are asked how long they stayed on earth, and in 23:113 they reply. The commentaries read here on 23:108 do not take up that point. The narrow hearing fits it easily, since a closed request does not prevent an answer to a question. On the wide hearing one would have to ask about the order of events, and the text gives no clock. The difference is left here as it stands.",
+            "bn": "যিনি পড়া চালিয়ে যাবেন, তাঁর চোখে একটা জিনিস পড়বে। ২৩:১১২ আয়াতে জাহান্নামবাসীদের জিজ্ঞেস করা হয় পৃথিবীতে তারা কতদিন ছিল, আর ২৩:১১৩ আয়াতে তারা উত্তর দেয়। ২৩:১০৮ আয়াতে এখানে পড়া তাফসীরগুলো এ প্রসঙ্গ তোলে না। ছোট অর্থটা এর সঙ্গে সহজেই মেলে, কারণ একটা আবেদন বন্ধ হলে প্রশ্নের উত্তর দিতে বাধা থাকে না। বড় অর্থ ধরলে ঘটনার ক্রম নিয়ে প্রশ্ন ওঠে, আর আয়াতে কোনো ঘড়ি দেওয়া নেই। মতভেদটা এখানে যেমন আছে তেমনই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Gloating in the Commentaries",
+          "bn": "তাফসীরে কোনো উল্লাস নেই"
+        },
+        "p": [
+          {
+            "en": "It is worth noticing how the commentators speak about these people. At-Tabari writes that at this point al-masakin, the poor wretches, despaired of relief, though they had been hoping for it. Al-Baghawi uses nearly the same sentence and the same word. It is the word 9:60 uses for the needy who are owed a share of the alms. Neither man softens the verdict or questions its justice, and neither speaks with satisfaction. They describe people who had one hope left and then had none.",
+            "bn": "এই মানুষগুলো সম্পর্কে তাফসীরকারেরা কোন সুরে কথা বলেন, তা খেয়াল করার মতো। তাবারী লেখেন, এ সময় আল-মাসাকীন, বেচারারা, মুক্তির আশা ছেড়ে দিল, অথচ তারা সে আশা করে আসছিল। বাগাভীর বাক্যও প্রায় একই, শব্দটাও একই। ৯:৬০ আয়াতে সদকার হকদার অভাবীদের বোঝাতে এ শব্দই এসেছে। দুজনের কেউ রায়কে নরম করেন না, তার ন্যায্যতা নিয়ে প্রশ্নও তোলেন না, আবার তৃপ্তির সুরেও কথা বলেন না। তাঁরা এমন মানুষের কথা বলছেন যাদের একটা আশা বাকি ছিল, তারপর সেটাও রইল না।"
+          },
+          {
+            "en": "As-Sa'di does something rarer. He begins, and this saying, then breaks off to pray, we ask Him, the Exalted, for well-being, and only then finishes: it is the greatest saying the criminals will ever hear for disappointment, rebuke, humiliation and despair of all good. He adds that these words, and the anger of the merciful Lord, are harder on them than the punishment of the Blaze. He stops to ask for safety before he finishes describing people who have none.",
+            "bn": "সা'দী করেন আরও বিরল একটা কাজ। 'আর এ কথাটি' বলে শুরু করে তিনি থেমে দোয়া করেন, আমরা মহান আল্লাহর কাছে নিরাপত্তা চাই। তারপর বাক্য শেষ করেন: নিরাশা, তিরস্কার, লাঞ্ছনা আর সব কল্যাণ থেকে হতাশার দিক দিয়ে অপরাধীরা এর চেয়ে বড় কথা কখনো শুনবে না। আরও বলেন, এই কথা আর দয়াময় রবের রাগ তাদের কাছে জাহান্নামের আযাবের চেয়েও কঠিন। যাদের কোনো নিরাপত্তা নেই তাদের বর্ণনা শেষ করার আগে তিনি থেমে নিরাপত্তা চেয়ে নেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Ar-Rahman Himself",
+          "bn": "স্বয়ং আর-রাহমানের কথা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari closes his comment with a line from Ibn 'Abbas (RA), which Ibn Kathir also relays through al-'Awfi. In Arabic it reads: this is the saying of ar-Rahman, when their speech was cut off from Him. Ibn Kathir's English abridgement words it as the words of ar-Rahman when silencing them. Of all the names that could have been used for the speaker here, the one in the report is the Most Merciful. As-Sa'di too calls Him the merciful Lord in this very place.",
+            "bn": "তাবারী তাঁর আলোচনা শেষ করেন ইবন আব্বাস (রাঃ)-এর একটি কথা দিয়ে, যা ইবন কাসীরও আওফীর সূত্রে আনেন। আরবিতে কথাটি এমন: এ হলো আর-রাহমানের বাণী, যখন তাঁর সঙ্গে তাদের কথা কেটে গেল। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে আছে, তাদের চুপ করানোর সময় আর-রাহমানের কথা। বক্তার জন্য কত নামই তো আনা যেত, অথচ এ বর্ণনায় এসেছে পরম দয়াময় নামটি। সা'দীও ঠিক এ জায়গায় তাঁকে বলেন দয়াময় রব।"
+          },
+          {
+            "en": "None of them explains the choice, so what follows is a reader's reflection and not their teaching. A refusal from someone known to be harsh tells us little. A refusal from the Most Merciful tells us that mercy was on offer first, for a whole lifetime, and was left untaken. The name does not make the sentence lighter. It makes the years before it look different: every day of them was lived under a Lord who could have been asked.",
+            "bn": "এ নাম কেন, তাঁদের কেউ তা ব্যাখ্যা করেন না। তাই পরের কথাটুকু একজন পাঠকের ভাবনা, তাঁদের শিক্ষা নয়। কঠোর বলে পরিচিত কেউ ফিরিয়ে দিলে তা থেকে তেমন কিছু জানা যায় না। পরম দয়াময় ফিরিয়ে দিলে বোঝা যায়, রহমত আগেই সামনে ছিল, গোটা একটা জীবন ধরে, আর তা নেওয়া হয়নি। নামটা কথাটাকে হালকা করে না। বদলে দেয় আগের বছরগুলোর চেহারা: প্রতিটি দিন কেটেছে এমন এক রবের অধীনে, যাঁর কাছে চাওয়া যেত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Others Had Been Asking",
+          "bn": "অন্যরা কিন্তু চাইত"
+        },
+        "p": [
+          {
+            "en": "The speech does not stop at the command. Verse 23:109 goes straight on: indeed, there was a party of My servants who used to say, our Lord, we have believed, so forgive us and have mercy on us. As-Sa'di introduces it as the state that brought them to the punishment and cut mercy off from them. Ibn Kathir says that Allah then reminds them of their sins in the world and of how they made fun of His believing servants.",
+            "bn": "আদেশেই কথা শেষ হয় না। ২৩:১০৯ আয়াত সোজা এগিয়ে যায়: আমার বান্দাদের একদল তো বলত, হে আমাদের রব, আমরা ঈমান এনেছি, আমাদের মাফ করুন, আমাদের প্রতি রহম করুন। সা'দী আয়াতটির পরিচয় দেন এভাবে: এ সেই অবস্থা, যা তাদের আযাবে পৌঁছে দিয়েছে আর তাদের থেকে রহমত কেটে দিয়েছে। ইবন কাসীর বলেন, আল্লাহ এরপর তাদের মনে করিয়ে দেন দুনিয়ার গুনাহগুলো, আর কীভাবে তারা তাঁর মুমিন বান্দাদের নিয়ে ঠাট্টা করত।"
+          },
+          {
+            "en": "Put the two verses next to each other and a contrast appears, one the commentaries do not spell out. The people told not to speak had laughed at people for speaking: for saying our Lord, for asking to be forgiven. Now they have said our Lord themselves, and it is late. How the mockery worked, and how it emptied those who did it, is told in the reflection on 23:110. What the mocked received for their patience is told at 23:111.",
+            "bn": "দুটি আয়াত পাশাপাশি রাখলে একটা বৈপরীত্য চোখে পড়ে, যা তাফসীরগুলো খুলে বলে না। যাদের কথা বলতে মানা করা হলো, তারা হেসেছিল অন্যদের কথা বলা নিয়েই: 'হে আমাদের রব' বলা নিয়ে, মাফ চাওয়া নিয়ে। এখন তারা নিজেরাই বলেছে 'হে আমাদের রব', কিন্তু দেরি হয়ে গেছে। ঠাট্টাটা কীভাবে কাজ করত, আর ঠাট্টাকারীদেরই কীভাবে খালি করে দিত, তা আছে ২৩:১১০ আয়াতের আলোচনায়। যাদের নিয়ে হাসা হতো, সবরের বদলে তারা কী পেল, তা আছে ২৩:১১১ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Words the Reports Are",
+          "bn": "বর্ণনাগুলো আসলে কার কথা"
+        },
+        "p": [
+          {
+            "en": "Several early reports place this answer at the end of a long series of calls. Ibn Kathir and al-Qurtubi bring one through Qatadah from 'Abdullah ibn 'Amr (RA): a call to Malik, the keeper of the Fire, a long wait, then the plea of 23:106 and 23:107, a longer wait, then this verse. At-Tabari has much the same from Qatadah, who says only that it reached him. Another, from 'Abdullah, whom Ibn Kathir names as Ibn Mas'ud (RA), sets the answer after the believers' intercession.",
+            "bn": "প্রথম যুগের কয়েকটি বর্ণনা এই জবাবকে রাখে দীর্ঘ ডাকাডাকির শেষে। ইবন কাসীর ও কুরতুবী একটি আনেন কাতাদার মাধ্যমে আবদুল্লাহ ইবন আমর (রাঃ) থেকে: জাহান্নামের রক্ষী মালিককে ডাকা, দীর্ঘ অপেক্ষা, তারপর ২৩:১০৬ ও ২৩:১০৭ আয়াতের মিনতি, আরও দীর্ঘ অপেক্ষা, তারপর এই আয়াত। তাবারীতে প্রায় একই কথা আছে কাতাদা থেকে, যিনি শুধু বলেন, কথাটা তাঁর কাছে পৌঁছেছে। আরেকটি বর্ণনা আবদুল্লাহ থেকে, ইবন কাসীর যাঁর নাম দেন ইবন মাসউদ (রাঃ)। সেখানে এ জবাব আসে মুমিনদের সুপারিশের পরে।"
+          },
+          {
+            "en": "One report is also raised to the Prophet ﷺ. At-Tabari gives it from Abu ad-Darda' (RA) twice, once as his own words and once as the Prophet's ﷺ, and al-Qurtubi says at-Tirmidhi recorded it as the Prophet's ﷺ. At-Tirmidhi does record it (2586), but he says there that it is known only as Abu ad-Darda's own saying and is not raised. So it is only mentioned here, and no hadith established as the Prophet's ﷺ is attached to this verse in the commentaries read here.",
+            "bn": "একটি বর্ণনা নবী ﷺ পর্যন্তও পৌঁছানো হয়েছে। তাবারী সেটি আবুদ দারদা (রাঃ) থেকে দুবার আনেন, একবার তাঁর নিজের কথা হিসেবে, একবার নবী ﷺ-এর কথা হিসেবে। কুরতুবী বলেন, তিরমিযী এটি নবী ﷺ-এর কথা হিসেবে এনেছেন। তিরমিযীতে বর্ণনাটি আছে ঠিকই (২৫৮৬), তবে সেখানে তিনি বলেন, এটি কেবল আবুদ দারদা (রাঃ)-এর নিজের কথা হিসেবেই জানা, নবী ﷺ পর্যন্ত পৌঁছানো নয়। তাই এখানে শুধু উল্লেখ করা হলো। এখানে পড়া তাফসীরগুলোতে এ আয়াতের সঙ্গে নবী ﷺ-এর কথা হিসেবে প্রতিষ্ঠিত কোনো হাদীস যুক্ত নেই।"
+          },
+          {
+            "en": "Some of these reports also describe the sounds that follow. The details are left where the commentators put them, since the verse gives none. It gives a place, a refusal and a silence, and it stops. What the reports agree on is the order: many calls came first, and this was the answer that ended them. How early readers heard that sequence is set out further in the reflection on 23:106, and nothing in this article depends on the lengths of time they mention.",
+            "bn": "কিছু বর্ণনায় এরপরের আওয়াজের কথাও আছে। সেসব খুঁটিনাটি তাফসীরকারেরা যেখানে রেখেছেন সেখানেই থাকল, কারণ আয়াত নিজে তার কিছুই বলে না। আয়াত দেয় একটা জায়গা, একটা প্রত্যাখ্যান আর একটা নীরবতা, তারপর থেমে যায়। বর্ণনাগুলো যেখানে একমত তা হলো ক্রম: আগে অনেক ডাক, আর তার শেষ টানল এই জবাব। প্রথম যুগের মানুষ এই ধারাটা কীভাবে শুনেছিলেন, তা আরও আছে ২৩:১০৬ আয়াতের আলোচনায়। তাঁরা যে সময়ের দৈর্ঘ্য বলেন, এ লেখার কোনো কথা তার উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "You May Still Speak",
+          "bn": "আপনি এখনো কথা বলতে পারেন"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: an answer given in the Fire, after judgement, by the only One entitled to give it. It licenses nothing against any living person or community. The word it uses for sending away belongs to Allah's own sentence on that Day, and no reader is handed it to use on a neighbour, a sinner or someone of another faith. Nobody alive has been told this, and nobody alive can say who will be.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বলে তা-ই বলে: বিচারের পরে, আগুনের ভেতরে দেওয়া একটি জবাব, যা দেওয়ার অধিকার কেবল একজনেরই। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। তাড়িয়ে দেওয়ার শব্দটি সেদিন আল্লাহর নিজের রায়ের অংশ। প্রতিবেশী, গুনাহগার বা অন্য ধর্মের কারও উপর ব্যবহার করতে তা কোনো পাঠকের হাতে দেওয়া হয়নি। জীবিত কাউকে এ কথা বলা হয়নি, আর কাকে বলা হবে তা জীবিত কেউ বলতে পারে না।"
+          },
+          {
+            "en": "To the living the Qur'an says the opposite. I am near, 2:186 says; I answer the call of the caller when he calls on Me. Your Lord has said, call on Me, I will answer you, says 40:60. A narration not tied to this verse, in Sahih al-Bukhari (6549), tells of Allah speaking to the people of Paradise and asking if they are pleased; its wording is in the reflection on 43:68. Between that conversation and this silence lies the life we are in.",
+            "bn": "জীবিতদের কুরআন বলে এর উল্টোটা। ২:১৮৬ আয়াতে আছে, আমি কাছেই আছি; যে ডাকে, সে যখন আমাকে ডাকে আমি তার ডাকে সাড়া দিই। ৪০:৬০ আয়াতে আছে, তোমাদের রব বলেছেন, আমাকে ডাকো, আমি সাড়া দেব। এ আয়াতের সঙ্গে যুক্ত নয় এমন একটি বর্ণনা আছে সহীহ বুখারীতে (৬৫৪৯): আল্লাহ জান্নাতবাসীদের সঙ্গে কথা বলবেন, জানতে চাইবেন তারা সন্তুষ্ট কি না। তার ভাষা আছে ৪৩:৬৮ আয়াতের আলোচনায়। সেই আলাপ আর এই নীরবতার মাঝখানে আছে আমাদের এই জীবন।"
+          },
+          {
+            "en": "So the verse can be turned into practice tonight. Say one thing to Him that you have been putting off: an admission, a request, a thank you. It need not be polished. Then think of someone whose praying or repenting you once found a little ridiculous, and let that thought become a prayer for them. The people of 23:108 ran out of time to speak. A reader who has just finished the verse has not, and the next sentence can be addressed to Him.",
+            "bn": "কাজেই আয়াতটিকে আজ রাতেই আমলে আনা যায়। তাঁকে এমন একটা কথা বলুন যা অনেকদিন ধরে পিছিয়ে দিচ্ছেন: কোনো স্বীকারোক্তি, কোনো চাওয়া, কোনো শোকর। গুছিয়ে বলার দরকার নেই। তারপর এমন কারও কথা ভাবুন যার দোয়া বা তওবা একদিন আপনার কাছে একটু হাস্যকর লেগেছিল, আর সেই ভাবনাটাকেই তার জন্য দোয়া বানিয়ে নিন। ২৩:১০৮ আয়াতের মানুষগুলোর কথা বলার সময় ফুরিয়ে গেছে। যিনি এইমাত্র আয়াতটি পড়ে শেষ করলেন, তাঁর ফুরায়নি। পরের বাক্যটা তাঁকেই বলা যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "23:110": {
     "sections": [
       {

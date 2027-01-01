@@ -76501,6 +76501,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let giving belong to all your hours, seen and unseen, and leave the reward, the fear and the grief with your Lord.",
     "lessonBn": "দান থাকুক আপনার সব সময়ে, কেউ দেখুক বা না দেখুক। আর প্রতিদান, ভয় আর দুঃখের ভার ছেড়ে দিন আপনার রবের কাছে।"
+  },
+  "23:108": {
+    "reflectionEn": "They had asked to be let out. The verse is five Arabic words, and it answers: stay there, driven off, and do not speak to Me. Hope ends there, because there is no one else left to ask. I read this on a day when nobody has told me to be silent. I can speak to my Lord in the kitchen, on the bus, in the dark, badly and without preparation, and He hears. The verses that follow say what these people had done with their own days: others were asking Him for forgiveness, and they laughed. So the verse gives me no one to look down on. It asks what I am doing with a permission I still have, and how I treat those who use it.",
+    "reflectionBn": "তারা বেরিয়ে আসতে চেয়েছিল। গোটা আয়াতটি আরবিতে পাঁচ শব্দের, আর তাতে জবাব এল: বিতাড়িত হয়ে ওখানেই থাকো, আমার সঙ্গে কথা বোলো না। আশা সেখানেই শেষ, কারণ চাওয়ার মতো আর কেউ বাকি নেই। আমি আয়াতটা পড়ছি এমন এক দিনে, যখন কেউ আমাকে চুপ করতে বলেনি। রান্নাঘরে, বাসে, অন্ধকারে, এলোমেলো কথায়, কোনো প্রস্তুতি ছাড়াই রবের সঙ্গে কথা বলতে পারি, আর তিনি শোনেন। পরের আয়াতগুলো জানায়, নিজেদের দিনগুলো এরা কীভাবে কাটিয়েছিল: অন্যরা তাঁর কাছে মাফ চাইত, আর এরা হাসত। তাই নিচু চোখে দেখার মতো কাউকে এ আয়াত আমার হাতে তুলে দেয় না। জানতে চায়, যে অনুমতি আজও আমার আছে তা দিয়ে আমি কী করছি, আর যারা তা কাজে লাগায় তাদের সঙ্গে আমার আচরণ কেমন।",
+    "pointsEn": [
+      "When did I last speak to Allah in my own words, outside the set prayers, and what did I say?",
+      "Which request or apology have I been putting off, as if the time for saying it could never run out?",
+      "Whose way of praying or repenting have I smiled at, aloud or only inside?",
+      "If I could say just one sentence to my Lord tonight, which one would I not want to leave unsaid?",
+      "When I read about punishment, do I think first of someone else, or of myself?"
+    ],
+    "pointsBn": [
+      "ফরজ নামাজের বাইরে, নিজের ভাষায় আল্লাহর সঙ্গে শেষ কবে কথা বলেছি? কী বলেছিলাম?",
+      "কোন চাওয়া বা কোন মাফ চাওয়াটা আমি পিছিয়ে দিচ্ছি, যেন বলার সময় কোনোদিন ফুরাবে না?",
+      "কার দোয়া বা তওবার ধরন দেখে আমি হেসেছি, প্রকাশ্যে কিংবা শুধু মনে মনে?",
+      "আজ রাতে রবকে যদি একটামাত্র কথা বলতে পারতাম, কোন কথাটা না বলে থাকতে চাইতাম না?",
+      "শাস্তির কথা পড়লে আমার আগে কার কথা মনে আসে, অন্য কারও, নাকি নিজের?"
+    ],
+    "lessonEn": "You are still allowed to speak to your Lord at any hour; use that permission today, and never belittle anyone for using theirs.",
+    "lessonBn": "রবের সঙ্গে যেকোনো সময় কথা বলার অনুমতি আপনার এখনো আছে। আজই তা কাজে লাগান, আর অন্য কেউ কাজে লাগালে তাকে কখনো ছোট করবেন না।"
   }
 };
 
