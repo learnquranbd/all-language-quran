@@ -887,6 +887,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "72:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Report Ends in a Question",
+          "bn": "বিবরণ এসে থামে প্রশ্নে"
+        },
+        "p": [
+          {
+            "en": "Wa-anna la nadri a-sharrun urida bi-man fi l-ardi am arada bihim rabbuhum rashada: and we do not know whether evil is intended for those on earth, or whether their Lord intends for them a right course. As the passage runs, the speakers are still the jinn whose report opens the surah. In 72:8 they found the sky packed with guards, and in 72:9 they spoke of the flame that waits for a listener. Those two verses say what they met. Here they say what they could not tell from it.",
+            "bn": "ওয়া আন্না লা নাদরী আশাররুন উরীদা বিমান ফিল আরদি আম আরাদা বিহিম রাব্বুহুম রাশাদা: আর আমরা জানি না, পৃথিবীতে যারা আছে তাদের অকল্যাণ চাওয়া হয়েছে, নাকি তাদের রব তাদের জন্য সঠিক পথ চেয়েছেন। যে জিনদের কথা দিয়ে সূরার শুরু, আয়াতের ধারায় এখনো তারাই বলছে। ৭২:৮ আয়াতে তারা আকাশ পেয়েছিল প্রহরীতে ভরা, আর ৭২:৯ আয়াতে বলেছিল সেই শিখার কথা, যা শ্রোতার জন্য ওত পেতে থাকে। ওই দুই আয়াতে আছে তারা কীসের মুখে পড়েছিল। এ আয়াতে আছে, তা থেকে তারা কী বুঝতে পারেনি।"
+          },
+          {
+            "en": "The sentence opens with we do not know, and the rest of it is one question with two branches, joined by am, or. Both branches concern the same people, those on earth. Ibn Kathir fills in what the question is about: we do not know what this matter is that has happened in the sky, whether evil is intended for those on the earth, or whether their Lord intended right guidance for them. The change was overhead. What it meant, as they saw it, had to do with the people below.",
+            "bn": "বাক্যের শুরুতেই আছে আমরা জানি না। বাকিটুকু একটাই প্রশ্ন, যার দুটি শাখা জুড়ে দিয়েছে আম, মানে নাকি। দুই শাখাতেই কথা একই মানুষদের নিয়ে, যারা পৃথিবীতে আছে। প্রশ্নটা কী নিয়ে, ইবন কাসীর তা ভরে দেন: আকাশে এই যে ব্যাপারটা ঘটল, আমরা জানি না, পৃথিবীতে যারা আছে তাদের অকল্যাণ চাওয়া হয়েছে, নাকি তাদের রব তাদের জন্য সঠিক পথ চেয়েছেন। বদলটা ঘটেছিল মাথার উপরে। কিন্তু তাদের চোখে এর অর্থ জড়িয়ে ছিল নিচের মানুষদের সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sure That Something Was Coming",
+          "bn": "কিছু একটা আসছে, এটুকু নিশ্চিত"
+        },
+        "p": [
+          {
+            "en": "Not knowing did not mean knowing nothing. As-Sa'di says the jinn were certain that Allah meant to bring about some great event on earth, of good or of evil, and he explains their sentence as: it must be this or that. He also says how they came to be certain. They saw that matters had changed for them in a way they did not recognise, and by their quick understanding they knew that this was something Allah willed and was bringing about on the earth.",
+            "bn": "না জানা মানে কিছুই না জানা নয়। সা'দী বলেন, জিনেরা নিশ্চিত ছিল, আল্লাহ পৃথিবীতে বড় কোনো ঘটনা ঘটাতে চান, ভালো অথবা মন্দ। তাদের কথার ব্যাখ্যা তিনি করেন এভাবে: হয় এটা, নয় ওটা, একটা হবেই। এ নিশ্চয়তা এল কোথা থেকে, তাও তিনি বলেন। তারা দেখল, তাদের অবস্থা এমনভাবে বদলে গেছে যা তাদের কাছে একেবারে অচেনা। তীক্ষ্ণ বুদ্ধি দিয়ে তারা ধরে ফেলল, এ কাজ আল্লাহর ইচ্ছায় হচ্ছে, আর পৃথিবীতে তিনিই তা ঘটাচ্ছেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an shows why the sign could be read either way. That the jinn were barred from the news of heaven could be a punishment for the inhabitants of the earth. Or, if Allah intended people to be rightly guided, He had barred them so that they would not interfere with divine revelation. The same shut sky fits both. One plain remark from the verse's own words, and it is this page's own: both branches speak of something intended, and what the jinn say they do not know is which of the two it is.",
+            "bn": "আলামতটা কেন দুদিকেই পড়া যায়, মাআরিফুল কুরআন তা দেখিয়ে দেয়। জিনদের কাছে আসমানের খবর বন্ধ হওয়াটা পৃথিবীবাসীর জন্য শাস্তি হতে পারত। আবার আল্লাহ যদি মানুষের হেদায়েত চেয়ে থাকেন, তবে তিনি তাদের আটকেছেন যেন তারা ওহির মধ্যে নাক গলাতে না পারে। একই বন্ধ আকাশ দুই অর্থের সঙ্গেই মেলে। আয়াতের শব্দ থেকেই একটা সহজ কথা বলা যায়, আর কথাটা এ লেখার নিজস্ব: দুই শাখাতেই আছে কিছু একটা চাওয়ার কথা, আর জিনেরা যা জানে না বলছে তা হলো, দুটোর কোনটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Accounts of the Speaker",
+          "bn": "কথাটা কার, তিন বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Who said this, and when? Al-Qurtubi relays three accounts. In the first, from Ibn Zayd, it is Iblis who says he does not know whether Allah, by this barring, wanted to send down punishment on the people of the earth or to send them a messenger. At-Tabari has Ibn Zayd's account at more length. The jinn return to Iblis and say that hearing has been barred from them, and he answers that the sky was never guarded except for one of two things: a punishment Allah wants to send on the earth's people suddenly, or a prophet who guides and sets right.",
+            "bn": "কথাটা কে বলেছিল, আর কখন? কুরতুবী তিনটি বর্ণনা আনেন। প্রথমটি ইবন যায়দের। সেখানে ইবলীস বলছে, সে জানে না আল্লাহ এই বাধা দিয়ে পৃথিবীবাসীর উপর শাস্তি নামাতে চেয়েছেন, নাকি তাদের কাছে একজন রাসূল পাঠাতে চেয়েছেন। ইবন যায়দের এ বর্ণনা তাবারীর কাছে আছে আরেকটু লম্বা করে। জিনেরা ইবলীসের কাছে ফিরে গিয়ে জানায়, তাদের শোনা বন্ধ করে দেওয়া হয়েছে। সে জবাব দেয়, আকাশে পাহারা বসে কেবল দুই কারণের একটিতে: হয় আল্লাহ পৃথিবীবাসীর উপর হঠাৎ কোনো শাস্তি নামাতে চান, নয়তো আসছেন কোনো নবী, যিনি পথ দেখান ও সংশোধন করেন।"
+          },
+          {
+            "en": "In the second, the jinn say it among themselves, before they have heard the Prophet ﷺ recite. In the third, they say it to their own people after going back to them as warners. Al-Qurtubi gives no preference among the three. At-Tabari, explaining the verse in his own words, calls it Allah's report of what this group of jinn said. So the sentence may be a first puzzled reaction, or it may come from jinn who already believe. Each account changes how the question sounds, and the disagreement is left standing here.",
+            "bn": "দ্বিতীয় বর্ণনায় জিনেরা কথাটা বলে নিজেদের মধ্যে, নবী ﷺ-এর তিলাওয়াত শোনার আগে। তৃতীয় বর্ণনায় তারা বলে নিজেদের কওমকে, সতর্ককারী হয়ে তাদের কাছে ফিরে যাওয়ার পর। তিনটির কোনোটিকে কুরতুবী এগিয়ে রাখেন না। তাবারী নিজের ভাষায় আয়াতটি ব্যাখ্যা করতে গিয়ে বলেন, এই জিনের দল যা বলেছিল, আল্লাহ এখানে তারই খবর দিচ্ছেন। তাই কথাটা হতে পারে প্রথম ধাক্কার বিস্ময়, আবার হতে পারে ঈমান আনা জিনদের মুখের কথা। বর্ণনা বদলালে প্রশ্নের সুরও বদলায়। মতভেদটা এখানে যেমন আছে তেমনই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Punishment, or Someone to Guide",
+          "bn": "শাস্তি, নাকি পথ দেখানোর কেউ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari puts a definite meaning on each branch. Evil here is 'adhab, punishment: we do not know whether Allah wanted to send a punishment down on the people of the earth, by keeping us from hearing the sky and pelting those of us who listened. The other branch is al-huda, guidance: or whether their Lord wanted guidance for them, by sending from among them a messenger who would direct them to the truth. He notes that this follows Ibn Zayd's account. On this reading the good that may be coming has a human face. It is someone sent.",
+            "bn": "তাবারী দুই শাখারই নির্দিষ্ট অর্থ দেন। অকল্যাণ মানে এখানে আযাব, শাস্তি। আমরা জানি না, আমাদের আকাশের কথা শোনা বন্ধ করে আর যে শুনতে গেছে তাকে শিখা ছুড়ে মেরে আল্লাহ পৃথিবীবাসীর উপর শাস্তি নামাতে চেয়েছেন কি না। অন্য শাখাটি আল-হুদা, হেদায়েত। নাকি তাদের রব তাদের হেদায়েত চেয়েছেন, তাদেরই মধ্য থেকে এমন রাসূল পাঠিয়ে যিনি তাদের সত্যের পথ দেখাবেন। তিনি জানিয়ে দেন, এ ব্যাখ্যা ইবন যায়দের বর্ণনা ধরে। এভাবে পড়লে যে কল্যাণ হয়তো আসছে, তার একটা মানুষের মুখ আছে। তিনি একজন প্রেরিত মানুষ।"
+          },
+          {
+            "en": "Others gloss the words more briefly. Al-Qurtubi explains rashad as khayr, good, and the Muyassar as good and guidance. For what might carry the evil, al-Baghawi writes only: by the throwing of the flames. Al-Qurtubi points to the guard with which the sky was guarded. Both look back to what the jinn had just described. When that guarding began, and whether flames were thrown before it, is a dispute set out in the reflection on 72:8. The jinn's question here does not wait for it to be settled.",
+            "bn": "অন্যরা শব্দগুলোর অর্থ করেন আরও সংক্ষেপে। রাশাদ শব্দের ব্যাখ্যায় কুরতুবী বলেন খাইর, কল্যাণ। মুয়াসসার বলে কল্যাণ ও হেদায়েত। অকল্যাণটা আসতে পারে কীসের মাধ্যমে? বাগাভী শুধু লেখেন: শিখা ছুড়ে মারার মাধ্যমে। কুরতুবী দেখান সেই পাহারার দিকে, যা দিয়ে আকাশ ঘিরে রাখা হয়েছিল। জিনেরা একটু আগে যা বলেছে, দুজনেই সেদিকে ফিরে তাকান। সেই পাহারা কবে শুরু, তার আগেও শিখা ছোড়া হতো কি না, এ নিয়ে মতভেদ আছে ৭২:৮ আয়াতের আলোচনায়। জিনদের এ প্রশ্ন সেই মীমাংসার অপেক্ষায় বসে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Answer Lies With People",
+          "bn": "উত্তর যদি থাকে মানুষের হাতে"
+        },
+        "p": [
+          {
+            "en": "A second way of reading moves the question from the sky to the listeners. At-Tabari records it from al-Kalbi: that they obey this Messenger and so are guided aright, or that they disobey him and so are destroyed. Here the messenger is not one of the two possibilities. He has come, and what is unknown is the response. In the second account al-Qurtubi relays, the evil is likewise that people will deny Muhammad ﷺ and perish by that denial, as earlier nations perished, and the right course is that they believe and are guided.",
+            "bn": "আরেকভাবে পড়লে প্রশ্নটা আকাশ থেকে নেমে আসে শ্রোতাদের উপর। তাবারী এটি উল্লেখ করেন কালবী থেকে: তারা এই রাসূলের আনুগত্য করবে, ফলে সঠিক পথ পাবে, নাকি তাঁর অবাধ্য হবে, ফলে ধ্বংস হবে। এখানে রাসূলের আসাটা দুই সম্ভাবনার একটি নয়। তিনি এসে গেছেন, অজানা শুধু মানুষের সাড়া। কুরতুবীর আনা দ্বিতীয় বর্ণনাতেও অকল্যাণ মানে এমনই। মানুষ মুহাম্মাদ ﷺ-কে অস্বীকার করবে, আর আগের জাতিগুলোর মতো সেই অস্বীকারেই ধ্বংস হবে। আর সঠিক পথ মানে তারা ঈমান আনবে ও হেদায়েত পাবে।"
+          },
+          {
+            "en": "So al-Qurtubi says that on this view evil and right guidance mean disbelief and faith. He draws a consequence too: the jinn would then have known already that the Prophet ﷺ was sent, and on hearing him recite they understood that they had been kept from the sky to guard the revelation. The third account has the warmest tone. Having believed, he relays, they were afraid that many of the earth's people would not, and said: we do not know whether they will disbelieve in what we have believed in, or believe. It is worry for somebody else.",
+            "bn": "তাই কুরতুবী বলেন, এ মতে অকল্যাণ আর সঠিক পথ মানে কুফর আর ঈমান। এ থেকে আরেকটা কথাও বেরিয়ে আসে বলে তিনি জানান। তাহলে নবী ﷺ যে প্রেরিত হয়েছেন, জিনেরা তা আগেই জানত। আর তাঁর তিলাওয়াত শুনে তারা বুঝেছিল, ওহির পাহারার জন্যই আকাশ থেকে তাদের আটকানো হয়েছে। তৃতীয় বর্ণনার সুর সবচেয়ে কোমল। তাতে আছে, ঈমান আনার পর তাদের আশঙ্কা হলো, পৃথিবীর অনেকেই হয়তো ঈমান আনবে না। তারা বলল: আমরা জানি না, আমরা যাতে ঈমান এনেছি তারা তা অস্বীকার করবে, নাকি ঈমান আনবে। এ দুশ্চিন্তা অন্যের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why At-Tabari Looked One Verse Back",
+          "bn": "তাবারী কেন আগের আয়াতে তাকালেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave his two readings level. He chooses the first, punishment or a guiding messenger, and his reason is the verse's place. These words come straight after the jinn's saying that they used to sit in positions for hearing. It is therefore fitter, he argues, that they complete the account of what stands next to them and near them than the account of something far away. The seats, the flame and the question belong to one story, and the story tells us what the question is about.",
+            "bn": "তাবারী তাঁর দুই ব্যাখ্যাকে সমান রেখে দেন না। তিনি বেছে নেন প্রথমটি: শাস্তি, নাকি পথ দেখানো এক রাসূল। তাঁর যুক্তি আয়াতের অবস্থান। জিনেরা বলেছিল, তারা শোনার জন্য ঘাঁটিতে ঘাঁটিতে বসত, আর তার ঠিক পরেই এসেছে এ কথা। তাই তিনি বলেন, দূরের কোনো প্রসঙ্গের চেয়ে পাশের ও কাছের প্রসঙ্গটাই এ কথা দিয়ে পূর্ণ হচ্ছে, এমন ধরাই বেশি সঙ্গত। ঘাঁটি, শিখা আর প্রশ্ন একই কাহিনির অংশ। প্রশ্নটা কী নিয়ে, সেই কাহিনিই তা বলে দেয়।"
+          },
+          {
+            "en": "He still records al-Kalbi's words with their chain before he sets them second, so the reader can weigh what he weighed. The argument is also one anybody can use with a mushaf open. Before bringing a meaning to a verse from elsewhere, read the line before it and ask what was being spoken of. That does not end the discussion, for al-Qurtubi, as we saw, passes on other accounts without ranking them. It does show that a preference in tafsir can rest on a reason plain enough to check.",
+            "bn": "তবু কালবীর কথাটি তিনি সনদসহ লিপিবদ্ধ করেন, তারপর তাকে দ্বিতীয় স্থানে রাখেন। তাই তিনি যা যাচাই করেছেন, পাঠকও তা যাচাই করতে পারেন। মুসহাফ খুলে যে কেউ এ যুক্তি কাজে লাগাতে পারেন। অন্য কোথাও থেকে কোনো অর্থ এনে আয়াতে বসানোর আগে আগের লাইনটা পড়ুন, দেখুন কথা হচ্ছিল কী নিয়ে। আলোচনা তাতে শেষ হয়ে যায় না। আমরা দেখেছি, কুরতুবী অন্য বর্ণনাগুলোও আনেন, কোনোটিকে এগিয়ে না রেখে। তবে এটুকু বোঝা যায়, তাফসীরে একটা মত বেছে নেওয়ার পেছনে এমন সোজা কারণও থাকে, যা নিজে মিলিয়ে দেখা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Evil Is Left Without a Name",
+          "bn": "অকল্যাণের পাশে কারও নাম নেই"
+        },
+        "p": [
+          {
+            "en": "The two branches are not built alike. For evil the verb is urida, is intended, a passive that names nobody. For guidance it is arada bihim rabbuhum, their Lord intended for them, and He is named. Ibn Kathir calls this part of their courtesy in expression: they ascribed the evil to no doer, and the good they attributed to Allah. As-Sa'di says the same, that they attributed the good to Allah and dropped the doer of the evil out of courtesy towards Him.",
+            "bn": "দুই শাখার গড়ন এক নয়। অকল্যাণের বেলায় ক্রিয়াটি উরীদা, চাওয়া হয়েছে। কে চেয়েছেন, তা বলা নেই। সঠিক পথের বেলায় আছে আরাদা বিহিম রাব্বুহুম, তাদের রব তাদের জন্য চেয়েছেন। এখানে যিনি চেয়েছেন তাঁর কথা স্পষ্ট করে বলা। ইবন কাসীর একে বলেন কথা বলায় তাদের আদব: অকল্যাণকে তারা কোনো কর্তার সঙ্গে জোড়েনি, আর কল্যাণকে সম্পৃক্ত করেছে আল্লাহর সঙ্গে। সা'দীও তা-ই বলেন। তারা কল্যাণকে আল্লাহর দিকে সম্পৃক্ত করেছে, আর অকল্যাণের কর্তাকে উহ্য রেখেছে আল্লাহর প্রতি আদবে।"
+          },
+          {
+            "en": "Courtesy is not denial. As-Sa'di has just said that the jinn knew the whole matter to be willed by Allah, and when at-Tabari and the Muyassar restate the verse, each supplies Allah's name in the first branch as well. Nothing is being placed outside His will. What the jinn guard is their own manner of speaking about Him. The same care is heard from Ibrahim (AS) when he speaks of his illness in 26:80, and from al-Khidr when he explains his three acts, and the reflections on 26:80 and 18:82 follow those passages.",
+            "bn": "আদব মানে অস্বীকার নয়। সা'দী একটু আগেই বলেছেন, পুরো ব্যাপারটা যে আল্লাহর ইচ্ছায়, জিনেরা তা জানত। তাবারী আর মুয়াসসার যখন আয়াতের অর্থ খুলে বলেন, প্রথম শাখাতেও তাঁরা আল্লাহর নাম বসান। কোনো কিছুকেই তাঁর ইচ্ছার বাইরে রাখা হচ্ছে না। জিনেরা আগলে রাখছে তাঁর ব্যাপারে নিজেদের কথা বলার ধরনটুকু। একই যত্ন শোনা যায় ইবরাহীম (আঃ)-এর মুখে, যখন ২৬:৮০ আয়াতে তিনি নিজের অসুখের কথা বলেন। শোনা যায় খিযিরের মুখেও, যখন তিনি নিজের তিনটি কাজের ব্যাখ্যা দেন। ২৬:৮০ ও ১৮:৮২ আয়াতের আলোচনায় সেসব আছে।"
+          },
+          {
+            "en": "Ibn Kathir supports the point with a clause he says is in the Sahih, in which evil is not ascribed to Allah. Muslim records it (771) from 'Ali ibn Abi Talib (RA), inside a long supplication the Prophet ﷺ used in his prayer; its wording is given in the reflection on 38:41. Muslim does not tie it to this verse; Ibn Kathir sets it here. He also recalls the narration of Ibn 'Abbas (RA) about a star thrown while the Companions sat with the Prophet ﷺ, which can be read in the reflection on 72:9.",
+            "bn": "ইবন কাসীর এর সমর্থনে একটি বাক্যাংশ আনেন। তিনি বলেন সেটি সহীহতে আছে, আর তাতে অকল্যাণকে আল্লাহর দিকে সম্পৃক্ত করা হয়নি। মুসলিম এটি বর্ণনা করেছেন (৭৭১) আলী ইবন আবী তালিব (রাঃ) থেকে। নবী ﷺ নামাযে যে দীর্ঘ দোয়া পড়তেন, এটি তার ভেতরের কথা। এর শব্দগুলো আছে ৩৮:৪১ আয়াতের আলোচনায়। মুসলিম একে এ আয়াতের সঙ্গে জোড়েননি, এখানে এনেছেন ইবন কাসীর। ইবন আব্বাস (রাঃ)-এর একটি বর্ণনার কথাও তিনি মনে করিয়ে দেন। সাহাবীরা নবী ﷺ-এর সঙ্গে বসা, এমন সময় একটি তারা ছুটে গেল। সেটি পড়া যাবে ৭২:৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They Called Him Their Lord",
+          "bn": "তারা বলল, তাদের রব"
+        },
+        "p": [
+          {
+            "en": "One small word remains. The jinn say rabbuhum, their Lord, of the people on earth, and they say it exactly where guidance is mentioned. No commentary read here stops at it, so this is only a reader's remark on the wording. In 72:2 and 72:3 the jinn say rabbina, our Lord. Here the talk is of people, and the same Lord is called theirs. The branch about evil has no such name in it; the branch about right guidance does.",
+            "bn": "একটা ছোট শব্দ বাকি রইল। পৃথিবীর মানুষদের কথা বলতে গিয়ে জিনেরা বলে রাব্বুহুম, তাদের রব। আর বলে ঠিক সেখানে, যেখানে সঠিক পথের কথা। এখানে দেখা কোনো তাফসীর এ শব্দে থামেনি, তাই এ শুধু শব্দচয়ন নিয়ে একজন পাঠকের কথা। ৭২:২ ও ৭২:৩ আয়াতে জিনেরা বলে রাব্বিনা, আমাদের রব। এখানে কথা মানুষদের নিয়ে, আর সেই একই রবকে বলা হচ্ছে তাদের রব। অকল্যাণের শাখায় এমন কোনো নাম নেই, সঠিক পথের শাখায় আছে।"
+          },
+          {
+            "en": "The surah does not leave rashad as one half of a question. In 72:2 the recitation they heard guides to rushd, a word from the same root. In 72:13 they say that when they heard the guidance they believed in it. In 72:14 the very form used here, rashada, returns: whoever submits has sought out a right course. What they could not promise the people of the earth is there described as the very thing sought by those who submit. The reflection on 72:21 follows the root through the surah.",
+            "bn": "রাশাদ শব্দটিকে সূরা প্রশ্নের অর্ধেক হিসেবে ফেলে রাখে না। ৭২:২ আয়াতে তাদের শোনা তিলাওয়াত পথ দেখায় রুশদের দিকে, শব্দটি একই ধাতুর। ৭২:১৩ আয়াতে তারা বলে, হেদায়েত যখন শুনল, তখন তাতে ঈমান আনল। ৭২:১৪ আয়াতে ফিরে আসে এখানকার হুবহু সেই রূপ, রাশাদা: যে আত্মসমর্পণ করে, সে সঠিক পথের খোঁজ করেছে। পৃথিবীবাসীকে যার কথা তারা দিতে পারেনি, সেখানে আত্মসমর্পণকারীরা ঠিক তারই খোঁজ করেছে। পুরো সূরায় এ ধাতু কীভাবে চলেছে, ৭২:২১ আয়াতের আলোচনায় তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Naming What It Means",
+          "bn": "মানে কী, তা বলে ফেলার আগে"
+        },
+        "p": [
+          {
+            "en": "The verse reports what some jinn said about one event. It licenses nothing against any living person or community, and it gives no one the right to read a neighbour's illness, a flood or a hungry year as evil that Allah intended for those people. The jinn, who had watched the sky itself change, did not claim to know that. Nor is there anything here to make a listener afraid of jinn. In this verse they are creatures who do not know, and who say so.",
+            "bn": "একটি ঘটনা নিয়ে কিছু জিন যা বলেছিল, আয়াতটি তারই খবর দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এতে কোনো অনুমতি নেই। প্রতিবেশীর অসুখ, কোথাও বন্যা কিংবা অভাবের বছর দেখে বলে দেওয়ার অধিকারও এতে কেউ পায় না যে, আল্লাহ ওই মানুষদের অকল্যাণ চেয়েছেন। যে জিনেরা খোদ আকাশকে বদলে যেতে দেখেছে, তারাও তা জানে বলে দাবি করেনি। জিনকে ভয় পাওয়ার মতো কিছুও এখানে নেই। এ আয়াতে তারা এমন সৃষ্টি, যারা জানে না আর সে কথা মুখে বলে।"
+          },
+          {
+            "en": "For our own closed doors the sentence offers a pattern of speech. Say what happened. Say that you do not know what it is for, if you do not. Keep your words about your Lord courteous while you wait, and when you speak of good, speak of it as His. Then look for the guidance that may be in it, in the Book the jinn heard. Someone in pain may also need a friend, a doctor or simple company before any explanation, and that is a good place to begin.",
+            "bn": "আমাদের নিজেদের বন্ধ দরজার সামনে এ বাক্য কথা বলার একটা ধরন শেখায়। কী ঘটেছে, বলুন। কেন ঘটেছে তা না জানলে বলুন, জানি না। অপেক্ষার দিনগুলোতে রবের ব্যাপারে আদব রেখে কথা বলুন, আর কল্যাণের কথা বলতে গেলে তা তাঁরই দান বলে বলুন। তারপর এর ভেতরে যে হেদায়েত থাকতে পারে তা খুঁজুন সেই কিতাবে, যা জিনেরা শুনেছিল। যে কষ্টে আছে, ব্যাখ্যার আগে তার হয়তো দরকার একজন বন্ধু, একজন ডাক্তার, কিংবা পাশে বসে থাকার মতো কেউ। শুরুটা সেখান থেকেই হোক।"
+          }
+        ]
+      }
+    ]
+  },
   "72:11": {
     "sections": [
       {

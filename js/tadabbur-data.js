@@ -79101,6 +79101,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not let how large or small a thing looks decide for you; count honestly, take your step, and leave the outcome with Allah, to whom every matter returns.",
     "lessonBn": "কোন জিনিস কত বড় বা কত ছোট দেখাচ্ছে, তা দিয়ে সিদ্ধান্ত নেবেন না। সৎভাবে হিসাব করুন, নিজের পা বাড়ান, আর ফল ছেড়ে দিন আল্লাহর হাতে, সব বিষয় যাঁর কাছে ফেরে।"
+  },
+  "72:10": {
+    "reflectionEn": "Something in the sky had changed, and the jinn could not read it. They might have announced a disaster, or promised themselves good news. What they said was: we do not know whether evil is intended for those on earth, or whether their Lord intends right guidance for them. They knew what they had seen, and they knew where their knowledge stopped. Listen, too, to how they said it. The evil is left with no name beside it; the guidance is placed with their Lord. When a door closes in my life, or a hard season comes over someone I love, I am quick to say what it means. Can I say only what I know, speak well of my Lord while I wait, and go looking for His guidance?",
+    "reflectionBn": "আকাশে কিছু একটা বদলে গেছে, জিনেরা তার মানে ধরতে পারছে না। তারা বলে বসতে পারত, মহাবিপদ আসছে। আবার নিজেদের সুখবরও শোনাতে পারত। তারা বলল: আমরা জানি না, পৃথিবীতে যারা আছে তাদের অকল্যাণ চাওয়া হয়েছে, নাকি তাদের রব তাদের জন্য সঠিক পথ চেয়েছেন। কী দেখেছে তা তারা জানত, আর জানা কোথায় গিয়ে শেষ হয়েছে তাও জানত। বলার ধরনটাও শুনুন। অকল্যাণের পাশে কারও নাম নেই, সঠিক পথের পাশে আছে তাদের রবের কথা। আমার জীবনে কোনো দরজা বন্ধ হলে, কিংবা প্রিয় কারও উপর কঠিন সময় নেমে এলে আমি তাড়াতাড়ি বলে দিই এর মানে কী। আমি কি শুধু জানা কথাটুকু বলতে পারি, অপেক্ষার সময় রবের ব্যাপারে সুন্দর কথা বলতে পারি, আর তাঁর হেদায়েত খুঁজতে বের হতে পারি?",
+    "pointsEn": [
+      "What changed in my life lately that I have already explained to others, though I do not really know what it means?",
+      "When I tell the story of a loss, which part is what I saw, and which part is what I guessed?",
+      "How do I speak of my Lord on a bad day, and would I be at ease hearing those words again?",
+      "Whose hardship have I called a punishment or a bad sign, when what they needed from me was help?",
+      "If the change I am afraid of were a way to guidance, where would I start looking for it today?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি আমার জীবনে কী বদলেছে, যার মানে আসলে জানি না, অথচ অন্যদের বুঝিয়ে ফেলেছি?",
+      "কোনো কিছু হারানোর গল্প যখন বলি, তার কতটুকু নিজের দেখা আর কতটুকু আমার অনুমান?",
+      "খারাপ দিনে আমি আমার রবের ব্যাপারে কীভাবে কথা বলি? সেই কথাগুলো আবার শুনলে কি স্বস্তি পাব?",
+      "কার কষ্টকে আমি শাস্তি বা অশুভ লক্ষণ বলে ফেলেছি, যখন আমার কাছে তার দরকার ছিল সাহায্য?",
+      "যে পরিবর্তনকে ভয় পাচ্ছি, সেটাই যদি হেদায়েতের পথ হয়, তবে আজ কোথা থেকে খোঁজা শুরু করব?"
+    ],
+    "lessonEn": "Say what you saw and stop where your knowledge stops; when a change may mean harm or good, speak of your Lord with courtesy and look for His guidance in it.",
+    "lessonBn": "যা দেখেছেন তা-ই বলুন, আর জানা যেখানে শেষ সেখানে থামুন। কোনো পরিবর্তনে ভালো না মন্দ আছে বোঝা না গেলে রবের ব্যাপারে আদব রেখে কথা বলুন, আর তাতে তাঁর হেদায়েত খুঁজুন।"
   }
 };
 
