@@ -83795,6 +83795,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A label is not an answer. When a true word reaches you, weigh what was said before you say anything about the person who said it.",
     "lessonBn": "তকমা কোনো জবাব নয়। সত্য কথা কানে এলে আগে কথাটা ওজন করুন, যে বলেছে তাকে নিয়ে কিছু বলবেন তার পরে।"
+  },
+  "28:16": {
+    "reflectionEn": "A man lies dead, and no one has accused anyone yet. Musa (AS) had come to help someone crying out, and he had not meant to kill. He could have begun there. He begins instead with himself: my Lord, I have wronged myself, so forgive me. There is no long speech, and nobody else is brought in to share the weight. The answer follows in the same breath: so He forgave him. Forgiveness does not make a life small, and it is no permission to harm. It shows where to go when something I did cannot be undone. How often do I stay away from my Lord because I am ashamed, when shame could be what walks me to Him?",
+    "reflectionBn": "একজন মানুষ মরে পড়ে আছে, এখনো কেউ কাউকে দোষ দেয়নি। মূসা (আঃ) এগিয়েছিলেন এক আর্তনাদ শুনে সাহায্য করতে, হত্যার ইচ্ছা তাঁর ছিল না। কথা সেখান থেকেই শুরু করা যেত। তিনি শুরু করলেন নিজেকে দিয়ে: হে আমার রব, আমি নিজের উপর জুলুম করেছি, আমাকে ক্ষমা করুন। লম্বা কোনো বক্তব্য নেই, ভার ভাগ করে নিতে আর কারও নামও আসেনি। জবাব এল যেন একই নিঃশ্বাসে: আল্লাহ তাঁকে ক্ষমা করলেন। ক্ষমা মানে একটি প্রাণের দাম কমে যাওয়া নয়, কারও ক্ষতি করার অনুমতিও নয়। যা আর ফেরানো যায় না, তা নিয়ে কোথায় যেতে হয়, আয়াত সেই পথটা দেখায়। লজ্জায় আমি কতবার রবের কাছ থেকে দূরে থেকেছি, অথচ সেই লজ্জাই তো আমাকে তাঁর কাছে নিয়ে যেতে পারত!",
+    "pointsEn": [
+      "What have I been explaining to myself for a long time that I have not yet simply said to my Lord?",
+      "When I admit a fault, how soon do I bring in what the other person did?",
+      "Is there harm I caused without meaning to, and have I asked Allah's forgiveness and done what I can for the person hurt?",
+      "Do I wait to feel worthy before I ask, or do I ask because I am in need?",
+      "Once I have asked to be forgiven, what would it look like to trust His mercy and still stay careful?"
+    ],
+    "pointsBn": [
+      "কোন কথাটা আমি অনেক দিন ধরে নিজেকে বোঝাচ্ছি, অথচ রবের কাছে এখনো সোজাসুজি বলিনি?",
+      "নিজের দোষ স্বীকার করতে গিয়ে কত তাড়াতাড়ি আমি অন্যজন কী করেছিল সেই কথা টেনে আনি?",
+      "না চাইতেও কি আমার হাতে কারও ক্ষতি হয়েছে? আল্লাহর কাছে কি ক্ষমা চেয়েছি, আর যার ক্ষতি হলো তার জন্য যতটুকু পারি করেছি?",
+      "চাওয়ার আগে আমি কি যোগ্য হওয়ার অপেক্ষায় থাকি, নাকি আমার দরকার বলেই চাই?",
+      "ক্ষমা চাওয়ার পর তাঁর রহমতে ভরসা রাখা, আবার সাবধানও থাকা, আমার জীবনে এ দুটো একসঙ্গে কেমন দেখাবে?"
+    ],
+    "lessonEn": "When you have done harm, go to your Lord at once. Say it plainly, ask to be forgiven, hope in Him, and answer honestly to the people you hurt.",
+    "lessonBn": "কোনো ক্ষতি করে ফেললে দেরি না করে রবের কাছে যান। সোজা কথায় স্বীকার করুন, ক্ষমা চান, তাঁর রহমতের আশা রাখুন, আর যাদের ক্ষতি হয়েছে তাদের কাছে সততার সঙ্গে জবাবদিহি করুন।"
   }
 };
 

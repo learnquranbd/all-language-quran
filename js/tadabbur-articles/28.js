@@ -1627,6 +1627,174 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "He Turns and Speaks Again",
+          "bn": "আবার বললেন, এবার রবকে"
+        },
+        "p": [
+          {
+            "en": "The blow, the death and the words about Satan are told at 28:15. Now comes a second qala, he said: qala rabbi inni zalamtu nafsi fa-ghfir li fa-ghafara lahu, innahu huwa al-ghafuru ar-rahim. He said, my Lord, I have wronged myself, so forgive me; so He forgave him. Indeed He is the Forgiving, the Merciful. In thirteen Arabic words it holds a confession, a request, an answer and the reason for the answer.",
+            "bn": "আঘাত, মৃত্যু আর শয়তানকে নিয়ে বলা কথাটা আছে ২৮:১৫ আয়াতের আলোচনায়। এবার দ্বিতীয়বার আসে কালা, তিনি বললেন: কালা রাব্বি ইন্নী যালামতু নাফসী ফাগফির লী ফাগাফারা লাহু, ইন্নাহু হুয়াল গাফূরুর রাহীম। তিনি বললেন, হে আমার রব, আমি নিজের উপর জুলুম করেছি, তাই আমাকে ক্ষমা করুন। অতঃপর তিনি তাঁকে ক্ষমা করলেন। নিশ্চয়ই তিনিই ক্ষমাশীল, পরম দয়ালু। আরবিতে তেরোটি শব্দ। তার ভেতরেই আছে স্বীকারোক্তি, আর্জি, জবাব আর সেই জবাবের কারণ।"
+          },
+          {
+            "en": "A human being died in this story, and the verse does not make that small. It describes one servant's plea and his Lord's answer. It licenses nothing against any living person or community, it excuses no killing, and it tells no one to strike first and ask pardon later. Whatever the commentators say below about the blow should be read with this in mind.",
+            "bn": "এই কাহিনিতে একজন মানুষ মারা গেছেন, আয়াত সেটাকে ছোট করে দেখায় না। আয়াত বর্ণনা করে একজন বান্দার আর্জি আর তাঁর রবের জবাব। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না, কোনো হত্যার পক্ষে অজুহাত জোগায় না, আগে আঘাত করে পরে ক্ষমা চেয়ে নিতেও বলে না। আঘাতটি নিয়ে তাফসীরকারেরা নিচে যা-ই বলুন, তা এ কথা মনে রেখেই পড়তে হবে।"
+          },
+          {
+            "en": "Why say he said again, when the same speaker has only just finished? Abu as-Su'ud and al-Alusi answer that the two speeches differ in kind: this one is intimate talk with Allah and supplication, and the first was not. Ibn 'Ashur ties them closely together. To be certain that a deed was Satan's work already contains the thought that it was a wrong to oneself, and that one should turn to Allah. So the second sentence unfolds what was folded inside the first.",
+            "bn": "একই মানুষ এইমাত্র কথা শেষ করলেন, তাহলে আবার 'তিনি বললেন' কেন? আবুস সুঊদ ও আলূসীর জবাব, দুটি কথার ধরন আলাদা। এটি আল্লাহর সঙ্গে একান্ত আলাপ ও দোয়া, প্রথমটি তা ছিল না। ইবন আশূর দুটিকে কাছাকাছি বাঁধেন। কাজটা শয়তানের, এ কথা নিশ্চিত জানার ভেতরেই আছে যে এতে নিজের উপর জুলুম হয়েছে এবং আল্লাহর দিকে ফেরা দরকার। প্রথম বাক্যে যা ভাঁজ করা ছিল, দ্বিতীয় বাক্য সেটাই খুলে ধরে।"
+          },
+          {
+            "en": "Al-Biqa'i listens to the word inni, indeed I. Someone who goes ahead with an act looks as though he wanted it and approved of it. So the sentence is made emphatic, he says, to declare that what was inside Musa (AS) was not what the outside of the deed suggested. The run of prayers that open with rabbi is traced in the reflection on 28:21.",
+            "bn": "বিকাঈ কান পাতেন ইন্নী শব্দে, নিশ্চয়ই আমি। কেউ কোনো কাজ করে ফেললে মনে হয়, সে বুঝি সেটাই চেয়েছিল, সেটাই তার পছন্দ। তাই বাক্যটিতে জোর দেওয়া হয়েছে, তিনি বলেন, এটা জানাতে যে কাজের বাইরের চেহারা যা বোঝায়, মূসা (আঃ)-এর ভেতরটা তেমন ছিল না। রাব্বি ডাক দিয়ে শুরু হওয়া দোয়াগুলোর ধারা আছে ২৮:২১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Wrong Did He Mean?",
+          "bn": "নিজের উপর কোন জুলুম"
+        },
+        "p": [
+          {
+            "en": "The verse does not say what the wrong was. At-Tabari fills it in: by killing a soul You had not commanded me to kill. Ibn Jurayj, whom he quotes, gives the reason: it is not for a prophet to kill until he is commanded, and he had not been commanded. Al-Baghawi says the same, without command, and az-Zamakhshari says he killed before he was given leave. On this answer the weight lies on the missing permission, not on an intention to kill.",
+            "bn": "জুলুমটা কী ছিল, আয়াত তা বলে না। তাবারী শূন্যস্থানটা পূরণ করেন এভাবে: এমন এক প্রাণ হত্যা করে, যাকে হত্যার আদেশ আপনি আমাকে দেননি। তিনি ইবন জুরাইজের কথা আনেন, যিনি কারণটা বলেন: আদেশ না আসা পর্যন্ত কোনো নবীর জন্য হত্যা করা সাজে না, আর তাঁকে আদেশ দেওয়া হয়নি। বাগাভীও সংক্ষেপে তা-ই বলেন, আদেশ ছাড়া। যামাখশারীর ভাষায়, অনুমতি পাওয়ার আগেই তিনি হত্যা করেছিলেন। এই উত্তরে ভারটা পড়ে অনুমতি না থাকার উপর, হত্যার কোনো ইচ্ছার উপর নয়।"
+          },
+          {
+            "en": "Others look at the blow itself. Ibn 'Ashur says it came out of strong anger on behalf of a man of his own party, an anger he was able to hold. Ma'arif al-Qur'an says he struck only to free the Israelite, and such a blow does not normally kill; then he saw that a lighter one would have been enough, and he repented.",
+            "bn": "অন্যরা তাকান আঘাতটার দিকেই। ইবন আশূর বলেন, নিজের দলের একজন মানুষের জন্য তীব্র রাগ থেকে তা এসেছিল, আর সেই রাগ সামলানোর ক্ষমতা তাঁর ছিল। মাআরিফুল কুরআন বলে, তিনি আঘাত করেছিলেন কেবল ইসরাঈলী লোকটিকে ছাড়াতে, আর এমন আঘাতে সাধারণত কেউ মরে না। পরে তিনি বুঝলেন, আরও হালকা আঘাতেই কাজ হতো, তাই তওবা করলেন।"
+          },
+          {
+            "en": "A third group hears the language of nearness. Ar-Razi sets the words beside Adam's (AS) in 7:23, our Lord, we have wronged ourselves, and offers two senses. Musa (AS) may be giving himself up wholly to Allah and admitting that he falls short of His rights, even if there was no sin there at all; or he had deprived himself of a reward by leaving what was better. Al-Alusi says those brought near treat even the less excellent choice as something grave.",
+            "bn": "তৃতীয় একদল এতে শোনেন নৈকট্যের ভাষা। রাযী কথাটিকে রাখেন ৭:২৩ আয়াতে আদম (আঃ)-এর কথার পাশে: হে আমাদের রব, আমরা নিজেদের উপর জুলুম করেছি। তারপর দুটি অর্থ দেন। হতে পারে মূসা (আঃ) নিজেকে পুরোপুরি আল্লাহর কাছে সঁপে দিচ্ছেন এবং মেনে নিচ্ছেন যে তাঁর হক আদায়ে কমতি আছে, যদিও সেখানে আদৌ কোনো গুনাহ ছিল না। অথবা যা উত্তম ছিল তা ছেড়ে দিয়ে তিনি নিজেকে একটি সওয়াব থেকে বঞ্চিত করেছেন। আলূসী বলেন, আল্লাহর নৈকট্য পাওয়া মানুষেরা উত্তমের চেয়ে কম উত্তম কাজকেও গুরুতর মনে করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgive Me, or Hide Me?",
+          "bn": "ক্ষমা করুন, নাকি আড়াল করুন"
+        },
+        "p": [
+          {
+            "en": "The verb of forgiving also carries the sense of covering. At-Tabari uses both when he explains the plea: pardon that sin of mine, and cover it for me, and do not punish me for it. Out of the idea of covering came another reading, which ar-Razi records: I have wronged myself, because if Pharaoh learns of this he will kill me for it; so hide it, and do not let the news reach him. Then so He forgave him would mean that He kept it from Pharaoh.",
+            "bn": "ক্ষমা করার এই ক্রিয়াটিতে ঢেকে দেওয়ার অর্থও আছে। আর্জিটির ব্যাখ্যায় তাবারী দুটিই আনেন: আমার সেই গুনাহ মাফ করুন, তা ঢেকে দিন, তার জন্য আমাকে শাস্তি দেবেন না। ঢেকে দেওয়ার এই ভাব থেকেই এসেছে আরেকটি পাঠ, রাযী যা উল্লেখ করেন: আমি নিজের উপর জুলুম করেছি, কারণ ফেরাউন জানতে পারলে এর জন্য আমাকে হত্যা করবে; তাই ব্যাপারটা আড়াল করুন, খবরটা তার কাছে পৌঁছাতে দেবেন না। তখন 'তিনি তাঁকে ক্ষমা করলেন' কথার মানে দাঁড়ায়, আল্লাহ তা ফেরাউনের কাছ থেকে আড়ালে রাখলেন।"
+          },
+          {
+            "en": "Ar-Razi finds support for it in the next verse: if helping that man had been a disobedience, he says, Musa (AS) would not have spoken as he does there. Two later commentators are not persuaded. Al-Alusi says the verse's own ending refuses it: so He forgave him, indeed He is the Forgiving, the Merciful. Ash-Shawkani calls it contrary to the apparent sense, because Musa (AS) went on regretting the matter.",
+            "bn": "রাযী এর পক্ষে সমর্থন পান পরের আয়াতে: লোকটিকে সাহায্য করা যদি নাফরমানি হতো, তিনি বলেন, তবে মূসা (আঃ) সেখানে ওভাবে কথা বলতেন না। পরের যুগের দুজন তাফসীরকার তাতে সন্তুষ্ট হননি। আলূসীর মতে আয়াতের শেষটুকুই এ পাঠ মেনে নেয় না: অতঃপর তিনি তাঁকে ক্ষমা করলেন, নিশ্চয়ই তিনিই ক্ষমাশীল, পরম দয়ালু। শাওকানী একে বলেন বাহ্যিক অর্থের বিপরীত, কারণ মূসা (আঃ) এরপরও বিষয়টি নিয়ে অনুতপ্ত ছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Words, Not Our Verdict",
+          "bn": "কথাটা তাঁর, রায় আমাদের নয়"
+        },
+        "p": [
+          {
+            "en": "So the answers range from a missing command to no sin at all. The commentators also differ over the time. An-Naqqash, in al-Qurtubi, passes on a saying that this was before prophethood, and Ibn 'Ashur says he was not yet a prophet that day; Ma'arif al-Qur'an explains his plea by the dignity of a prophet. The question of the call is opened at 28:14 and 28:15. We leave all of this with those who said it.",
+            "bn": "তাহলে উত্তরগুলো ছড়িয়ে আছে এক প্রান্ত থেকে আরেক প্রান্তে: আদেশ ছিল না, এখান থেকে শুরু করে আদৌ কোনো গুনাহই ছিল না, এ পর্যন্ত। সময় নিয়েও তাঁরা একমত নন। কুরতুবীর উদ্ধৃতিতে নাক্কাশ জানান, বলা হয়েছে এটি নবুওয়াতের আগের ঘটনা। ইবন আশূর বলেন, সেদিন তিনি নবী ছিলেন না। মাআরিফুল কুরআন আবার তাঁর এই আর্জির ব্যাখ্যা দেয় নবীর মর্যাদা দিয়ে। নবুওয়াত কখন এল, সে আলোচনা আছে ২৮:১৪ ও ২৮:১৫ আয়াতে। এ সবই আমরা যাঁর কথা তাঁর নামেই রেখে দিচ্ছি।"
+          },
+          {
+            "en": "What the verse gives us is a prophet's own sentence about himself, spoken to his Lord. It was not handed to us as a charge to repeat against him. Al-Qurtubi remarks that the prophets are anxious over things that do not trouble other people. If someone so near to Allah speaks like this about a blow he never meant to be deadly, what do I say about the harm I knew I was doing?",
+            "bn": "আয়াতটি আমাদের সামনে আনে নিজের সম্পর্কে একজন নবীর নিজের কথা, যা তিনি বলেছেন তাঁর রবকে। তাঁর বিরুদ্ধে অভিযোগ হিসেবে আওড়ানোর জন্য কথাটা আমাদের হাতে দেওয়া হয়নি। কুরতুবীর মন্তব্য, নবীরা এমন বিষয়েও শঙ্কিত হন, যা নিয়ে অন্যরা ভাবেই না। যে আঘাতে মৃত্যু হবে বলে তিনি ভাবেননি, তা নিয়ে আল্লাহর এত কাছের একজন যদি এভাবে বলেন, তবে জেনেশুনে করা ক্ষতি নিয়ে আমি কী বলি?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Knew the Way Out",
+          "bn": "বেরোনোর পথ তিনি চিনতেন"
+        },
+        "p": [
+          {
+            "en": "Qatada has a short comment on this prayer, carried by at-Tabari and, with an oath, by al-Qurtubi: he knew, by Allah, the way out, and so he asked forgiveness. Al-Qurtubi describes the road to it. Musa (AS) regretted the blow that took a life, and the regret carried him to humility before his Lord and to asking His pardon. Regret can also leave a person sitting alone with what happened. Here it moved towards Allah.",
+            "bn": "এই দোয়া নিয়ে কাতাদার ছোট্ট একটি কথা আছে। তাবারী তা এনেছেন, কুরতুবী এনেছেন কসমসহ: আল্লাহর কসম, বেরোনোর পথ তিনি চিনেছিলেন, তাই ক্ষমা চাইলেন। সে পথে কীভাবে পৌঁছালেন, কুরতুবী তা বলেন। যে আঘাতে একটি প্রাণ গেল, মূসা (আঃ) তার জন্য অনুতপ্ত হলেন, আর সেই অনুতাপ তাঁকে নিয়ে গেল রবের সামনে বিনয়ে, তাঁর কাছে ক্ষমা চাওয়ায়। অনুতাপ মানুষকে একা বসিয়েও রাখতে পারে, যা ঘটেছে তা নিয়ে। এখানে তা এগিয়ে গেল আল্লাহর দিকে।"
+          },
+          {
+            "en": "How did he know, when the Torah had not yet come? Ibn 'Ashur gives two possibilities. Allah may have inspired him with it, since no divine law stood among the Copts at that time. Or he had learned it from his mother and her people, who still held to what remained of the religion of Ishaq (AS) and Ya'qub (AS). If the second is right, a prayer said in the worst hour had its roots at home, with the mother to whom 28:13 returns him; that last link is our own.",
+            "bn": "তাওরাত তো তখনো আসেনি, তাহলে তিনি জানলেন কীভাবে? ইবন আশূর দুটি সম্ভাবনার কথা বলেন। হতে পারে আল্লাহ তাঁর মনে তা ঢেলে দিয়েছিলেন, কারণ কিবতীদের মধ্যে তখন কোনো আসমানি শরীয়ত ছিল না। অথবা তিনি তা শিখেছিলেন মা আর মায়ের সম্প্রদায়ের কাছে, যারা ইসহাক (আঃ) ও ইয়াকুব (আঃ)-এর দ্বীনের যেটুকু টিকে ছিল তা আঁকড়ে ছিল। দ্বিতীয়টি ঠিক হলে, সবচেয়ে কঠিন সময়ের এই দোয়ার শিকড় ছিল ঘরে, সেই মায়ের কাছে, ২৮:১৩ আয়াতে যাঁর কাছে তাঁকে ফিরিয়ে দেওয়া হয়। শেষের এই যোগটুকু আমাদের নিজেদের।"
+          },
+          {
+            "en": "We may also notice, as our own observation, what the prayer leaves out. By 28:15 he had been called to help, and the man he struck was from the enemy's side. The commentators add that he never meant to kill. He could have said all of this, and he says none of it to his Lord. Nor does he stop at naming Satan. The one verb he uses for the wrong has himself as its doer, and himself as the one it hurt.",
+            "bn": "দোয়াটিতে কী নেই, সেটাও আমরা নিজেদের পর্যবেক্ষণ হিসেবে খেয়াল করতে পারি। ২৮:১৫ আয়াত অনুযায়ী তাঁকে সাহায্যের জন্য ডাকা হয়েছিল, আর যাকে আঘাত করলেন সে ছিল শত্রুপক্ষের। তাফসীরকারেরা যোগ করেন, হত্যার ইচ্ছা তাঁর ছিল না। এসবই বলা যেত, কিন্তু রবের কাছে তিনি এর কিছুই বলেননি। শয়তানের নাম নিয়েও থেমে যাননি। জুলুম বোঝাতে তিনি যে একটিমাত্র ক্রিয়া আনেন, তাতে কাজটা তাঁর নিজের, ক্ষতিটাও তাঁর নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Letter Before the Answer",
+          "bn": "জবাবের আগে একটিমাত্র অক্ষর"
+        },
+        "p": [
+          {
+            "en": "Fa-ghfir li, fa-ghafara lahu: so forgive me, so He forgave him. Ibn 'Ashur explains the second fa as marking what follows directly: Allah answered his plea and hastened the forgiveness to him. He also reads the clause as an aside. It stands between one speech of Musa (AS) and the next, and was placed there to let the people of the Qur'an know how honoured he was with his Lord.",
+            "bn": "ফাগফির লী, ফাগাফারা লাহু: তাই আমাকে ক্ষমা করুন, অতঃপর তিনি তাঁকে ক্ষমা করলেন। ইবন আশূরের ব্যাখ্যায় দ্বিতীয় ফা বোঝায়, এর পরের ব্যাপারটা সঙ্গে সঙ্গেই এসেছে: আল্লাহ তাঁর ডাকে সাড়া দিলেন এবং দ্রুত তাঁকে ক্ষমা করলেন। কথাটিকে তিনি মাঝখানে বসানো একটি বাক্য হিসেবেও পড়েন। মূসা (আঃ)-এর এক কথা আর পরের কথার মাঝে তা রাখা হয়েছে, যাতে কুরআনের অনুসারীরা জানতে পারে রবের কাছে তাঁর কত সম্মান।"
+          },
+          {
+            "en": "Al-Alusi draws the cause out of the same letter. Forgiving is set after asking by fa, which suggests that he was forgiven because he asked; the closing words then give the reason why asking works, since Allah forgives His servants' sins so greatly. Al-Baydawi has it in a single word: for his asking. Whether Musa (AS) himself knew at that hour that he had been forgiven is a further question, and two answers to it are set out at 28:17.",
+            "bn": "একই অক্ষর থেকে আলূসী বের করেন কারণটা। চাওয়ার পর ক্ষমার কথা এসেছে ফা দিয়ে, যা ইঙ্গিত দেয় যে তিনি চেয়েছেন বলেই ক্ষমা পেয়েছেন। আর চাইলে কেন কাজ হয়, শেষের কথাগুলো তার কারণ জানায়: আল্লাহ বান্দাদের গুনাহ অনেক বেশি ক্ষমা করেন। বায়যাভী একই কথা বলেন আরও সংক্ষেপে: তাঁর ক্ষমা চাওয়ার কারণে। ক্ষমা যে পেয়ে গেছেন, মূসা (আঃ) নিজে সেই মুহূর্তে তা জানতেন কি না, সেটা আলাদা প্রশ্ন। তার দুটি উত্তর আছে ২৮:১৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Covering Sin, Lifting Shame",
+          "bn": "গুনাহ ঢাকা, লজ্জা মোছা"
+        },
+        "p": [
+          {
+            "en": "The verse ends with two names. At-Tabari explains al-Ghafur as covering the sins of those who turn back to Him and pardoning them generously, and ar-Rahim as merciful to people, not punishing them for their sins once they have repented. An-Nasafi divides the work between the two names in a few words: Forgiving, by lifting the slips; Merciful, by removing the shame. A forgiven person may still be unable to look up, and the second name reaches that too.",
+            "bn": "আয়াত শেষ হয় দুটি নাম দিয়ে। তাবারীর ব্যাখ্যায় আল-গাফূর তিনি, যিনি তাঁর দিকে ফিরে আসা মানুষের গুনাহ ঢেকে দেন আর উদারভাবে তাদের মাফ করেন। আর-রাহীম মানে মানুষের প্রতি দয়ালু, তাই তওবার পর গুনাহের জন্য তিনি তাদের শাস্তি দেন না। নাসাফী অল্প কথায় দুটি নামের কাজ ভাগ করে দেন: ক্ষমাশীল, পদস্খলন মুছে দিয়ে; দয়ালু, লজ্জা দূর করে। ক্ষমা পাওয়ার পরও মানুষ হয়তো মুখ তুলে তাকাতে পারে না। দ্বিতীয় নামটি সেখানেও পৌঁছায়।"
+          },
+          {
+            "en": "As-Sa'di turns from Musa (AS) to everyone like him in this: Allah is forgiving and merciful especially to the humble who hasten to turn back and repent, as happened with Musa (AS). The same closing words, innahu huwa al-ghafur ar-rahim, also end 12:98 and 39:53, and the reflection on 12:98 sets the three side by side. In 39:53 they are spoken to all who have gone to excess against themselves.",
+            "bn": "সা'দী মূসা (আঃ) থেকে চোখ ফেরান তাঁদের দিকে, যাঁরা এ ব্যাপারে তাঁর মতো। আল্লাহ বিশেষভাবে ক্ষমাশীল ও দয়ালু সেই বিনয়ীদের প্রতি, যারা দ্রুত ফিরে আসে ও তওবা করে, যেমনটা মূসা (আঃ)-এর বেলায় ঘটেছে। ইন্নাহু হুয়াল গাফূরুর রাহীম, এই একই কথায় শেষ হয় ১২:৯৮ ও ৩৯:৫৩ আয়াতও। ১২:৯৮ আয়াতের আলোচনায় তিনটিকে পাশাপাশি রাখা হয়েছে। ৩৯:৫৩ আয়াতে কথাটি বলা হয় তাদের সবাইকে, যারা নিজেদের উপর সীমা ছাড়িয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgiven, Yet He Remembers",
+          "bn": "ক্ষমা পেয়েও ভোলেননি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and Ibn 'Atiyya both add what came after. Musa (AS) went on counting this against himself although he knew he had been forgiven, so much so that on the Day of Resurrection he will say that he killed a soul he was not commanded to kill. The words belong to the long hadith of intercession in al-Bukhari (4712), whose gist is at 28:15. Being forgiven did not make him speak lightly of a life. Nor did remembering it stop him from going on to serve his Lord.",
+            "bn": "এরপর কী হলো, কুরতুবী ও ইবন আতিয়্যা দুজনেই তা যোগ করেন। ক্ষমা পেয়েছেন জেনেও মূসা (আঃ) এটিকে নিজের হিসাবে ধরে গেছেন। এমনকি কিয়ামতের দিনও তিনি বলবেন, তিনি এমন এক প্রাণ হত্যা করেছেন, যাকে হত্যার আদেশ তাঁকে দেওয়া হয়নি। কথাটি আছে বুখারীর শাফাআতের দীর্ঘ হাদীসে (৪৭১২), তার সারকথা দেওয়া হয়েছে ২৮:১৫ আয়াতের আলোচনায়। ক্ষমা পেয়ে তিনি একটি প্রাণের কথা হালকাভাবে বলতে শুরু করেননি। আবার সেই স্মৃতি তাঁকে রবের কাজে এগিয়ে যেতে বাধাও দেয়নি।"
+          },
+          {
+            "en": "Apart from it, no commentary read here brings a hadith about the words of the plea itself. In a narration not tied to this verse, al-Bukhari (834) records a prayer the Prophet ﷺ taught Abu Bakr (RA) to say in salah. It opens with the same admission and ends on the same two names, and the reflection on 33:68 gives its wording. That likeness is our own observation.",
+            "bn": "এটি ছাড়া আর্জিটির শব্দ নিয়ে এখানে দেখা কোনো তাফসীর আর কোনো হাদীস আনেনি। এ আয়াতের সঙ্গে যুক্ত নয় এমন এক বর্ণনায় বুখারী (৮৩৪) একটি দোয়ার কথা জানান, নামাযে বলার জন্য নবী ﷺ যা আবু বকর (রাঃ)-কে শিখিয়েছিলেন। দোয়াটি শুরু হয় একই স্বীকারোক্তি দিয়ে, শেষ হয় একই দুটি নামে। তার পূর্ণ ভাষ্য আছে ৩৩:৬৮ আয়াতের আলোচনায়। দুটির এই মিল আমাদের নিজেদের পর্যবেক্ষণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strong Hope, No Permission",
+          "bn": "আশা অনেক, অনুমতি নেই"
+        },
+        "p": [
+          {
+            "en": "The verse does not discuss what is owed to those harmed, and its silence does not close that question. Someone who has hurt another, or taken a life even by accident, has two steps to take. One is repentance to Allah, with nothing held back. The other is to answer for it honestly to the people who were hurt, under the law, and with the help of a scholar who can explain what is due. The first is no way around the second.",
+            "bn": "যাদের ক্ষতি হয়েছে তাদের কী পাওনা, সে আলোচনা এ আয়াতে নেই, আর আয়াতের এই নীরবতা প্রশ্নটা বন্ধ করে দেয় না। যিনি কারও ক্ষতি করেছেন, কিংবা দুর্ঘটনাবশত হলেও কারও প্রাণ নিয়েছেন, তাঁর সামনে দুটি পদক্ষেপ। একটি হলো আল্লাহর কাছে তওবা, কিছুই না লুকিয়ে। অন্যটি হলো যাদের ক্ষতি হয়েছে তাদের কাছে সততার সঙ্গে জবাবদিহি করা, আইন মেনে, এবং কী পাওনা তা বুঝিয়ে দিতে পারেন এমন একজন আলেমের সাহায্য নিয়ে। প্রথমটি দিয়ে দ্বিতীয়টি এড়ানো যায় না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an asks why Musa (AS) called it a wrong, and part of its answer is a principle about living together. Where Muslims and others live side by side in peace, it says, that settled practice is itself an unwritten agreement, and to break it is not allowed. People who share a town or a workplace count themselves safe from one another, and this is a trust for every person to honour. We may add that the man who died was of another people, and still Musa (AS) did not treat his death as nothing.",
+            "bn": "মূসা (আঃ) একে জুলুম বললেন কেন, মাআরিফুল কুরআন সে প্রশ্ন তোলে, আর তার উত্তরের একটি অংশ হলো একসঙ্গে বসবাসের একটি নীতি। মুসলিম ও অন্যরা যেখানে শান্তিতে পাশাপাশি থাকে, সেখানে চলে আসা এই রীতিটাই এক অলিখিত চুক্তি, আর তা ভাঙা বৈধ নয়। একই শহরে বা একই কাজের জায়গায় যারা থাকে, তারা একে অন্যের কাছ থেকে নিজেকে নিরাপদ মনে করে। এ এক আমানত, প্রত্যেক মানুষকে যা রক্ষা করতে হবে। আমরা যোগ করি, যিনি মারা গেলেন তিনি ছিলেন অন্য জাতির মানুষ। তবু মূসা (আঃ) তাঁর মৃত্যুকে তুচ্ছ করে দেখেননি।"
+          },
+          {
+            "en": "Someone reading this may be carrying an accident, a moment of temper, or words that did lasting harm. The prayer in this verse is short enough for a person who can hardly speak: my Lord, I have wronged myself, so forgive me. It does not wait for a better day or a cleaner heart. Say it, then mend what can be mended. The One who heard it from Musa (AS) is still the Forgiving, the Merciful.",
+            "bn": "এ লেখা যিনি পড়ছেন, তিনি হয়তো বয়ে বেড়াচ্ছেন কোনো দুর্ঘটনা, রাগের একটি মুহূর্ত, কিংবা এমন কোনো কথা যার ক্ষত এখনো শুকায়নি। যাঁর মুখে কথা সরে না, তাঁর জন্যও এই দোয়াটি যথেষ্ট ছোট: হে আমার রব, আমি নিজের উপর জুলুম করেছি, আমাকে ক্ষমা করুন। এর জন্য ভালো কোনো দিনের অপেক্ষা লাগে না, আগে মন সাফ করে নিতেও হয় না। কথাটা বলুন, তারপর যতটুকু শোধরানো যায় শুধরে নিন। মূসা (আঃ)-এর মুখে যিনি এ কথা শুনেছিলেন, তিনি আজও ক্ষমাশীল, পরম দয়ালু।"
+          }
+        ]
+      }
+    ]
+  },
   "28:17": {
     "sections": [
       {
