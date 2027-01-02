@@ -82417,6 +82417,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Live as someone who belongs to Allah and is on the way back to Him: leave those you miss with Him, and mend today what you would not want to meet in the account.",
     "lessonBn": "এমনভাবে বাঁচুন যেন আপনি এখনই আল্লাহর, আর তাঁর কাছেই ফিরছেন। যাদের হারিয়েছেন তাদের তাঁর হাতেই সঁপে দিন। আর হিসাবে যা দেখতে চান না, তা আজই ঠিক করে নিন।"
+  },
+  "9:39": {
+    "reflectionEn": "First came a question, and now a condition. If you do not go forth, there is a painful punishment, and others can be brought to stand where you stood. Then comes the line that takes away my importance: you will not harm Him at all, or, as some read it, His Messenger ﷺ. The words were spoken to believers about one summons from the Prophet ﷺ, and they give nobody a reason to harm anyone today. Whoever truly cannot go is excused in 9:91. What is left for me is a closer fear. Something good was within my reach, and I kept sitting. It will still be done, perhaps by someone quicker. Nothing of Allah's will be missing, only I, and I was told in time to get up.",
+    "reflectionBn": "আগে এসেছিল একটা প্রশ্ন, এবার এল শর্ত। তোমরা বের না হলে আছে কষ্টদায়ক শাস্তি, আর আছে অন্য মানুষ, যাদের এনে তোমাদের জায়গায় দাঁড় করানো যায়। তারপর যে কথাটা আসে, তাতে নিজেকে বড় ভাবার আর জায়গা থাকে না: তোমরা তাঁর কোনো ক্ষতিই করতে পারবে না, কিংবা কারও কারও মতে, তাঁর রাসূল ﷺ-এর। কথাগুলো বলা হয়েছিল ঈমানদারদের, নবী ﷺ-এর একটি নির্দিষ্ট ডাক নিয়ে। আজ কারও ক্ষতি করার কোনো অজুহাত এতে নেই। যে সত্যিই যেতে পারে না, ৯:৯১ আয়াতে তার ছাড় আছে। আমার জন্য থেকে যায় আরও কাছের এক ভয়। ভালো একটা কাজ আমার হাতের নাগালে রাখা হয়েছিল, আর আমি বসেই রইলাম। কাজটা তবু হবে, হয়তো আরও চটপটে কারও হাতে। আল্লাহর কিছুই কম পড়বে না। শুধু আমিই সেখানে থাকব না। অথচ উঠে দাঁড়ানোর কথা আমাকে সময় থাকতেই বলা হয়েছিল।",
+    "pointsEn": [
+      "Which good deed has been waiting for me so long that someone else may soon be given it in my place?",
+      "Do I serve as if Allah needs my help, or as someone who needs to be allowed to help?",
+      "When I stay back from a shared duty, who notices, and what does my empty place teach them?",
+      "Do I hear a warning as an insult, or as time I have been given to get up?",
+      "Have I ever looked at another people's hardship and called it their punishment, when I had no knowledge of it?"
+    ],
+    "pointsBn": [
+      "কোন ভালো কাজটা এত দিন ধরে আমার অপেক্ষায় আছে যে হয়তো শিগগিরই তা আমার বদলে অন্য কাউকে দিয়ে দেওয়া হবে?",
+      "আমি কি এমনভাবে দ্বীনের কাজ করি যেন আল্লাহর আমার সাহায্য দরকার, নাকি এমনভাবে যে কাজের সুযোগটা আমারই দরকার?",
+      "সবার মিলে করার কোনো দায়িত্ব থেকে আমি সরে থাকলে কে তা খেয়াল করে? আমার খালি জায়গাটা তাকে কী শেখায়?",
+      "সতর্কবাণী শুনলে আমি কি অপমান বোধ করি, নাকি বুঝি যে উঠে দাঁড়ানোর জন্য আমাকে সময় দেওয়া হয়েছে?",
+      "অন্য কোনো জাতির কষ্ট দেখে আমি কি কখনো না জেনেই বলে ফেলেছি, এটা তাদের শাস্তি?"
+    ],
+    "lessonEn": "Allah's work will be done with you or without you; answer while the call is still yours. Staying back takes nothing from Him, and the loss is your own.",
+    "lessonBn": "আল্লাহর কাজ আপনাকে নিয়েও হবে, আপনাকে ছাড়াও হবে। ডাকটা আপনার থাকতে থাকতেই সাড়া দিন। পিছিয়ে থাকলে তাঁর কিছুই কমে না, ক্ষতিটা আপনার নিজের।"
   }
 };
 

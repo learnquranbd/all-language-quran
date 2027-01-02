@@ -4707,6 +4707,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:39": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Question Becomes an If",
+          "bn": "প্রশ্নের পর এবার শর্ত"
+        },
+        "p": [
+          {
+            "en": "In 9:38 the believers were asked why they had grown heavy toward the earth when they were told to go forth. The article on that verse describes the season and the road to Tabuk. Here the asking stops and a condition begins. If you do not go forth, He will punish you with a painful punishment and put another people in your place; you will not harm Him at all; and Allah has power over everything. The verse has sixteen Arabic words, and the warning runs through all of them.",
+            "bn": "৯:৩৮ আয়াতে ঈমানদারদের কাছে জানতে চাওয়া হয়েছিল, বের হতে বলা হলে তাঁরা মাটির দিকে ভারী হয়ে পড়লেন কেন। সেই মৌসুম আর তাবুকের পথের কথা আছে ওই আয়াতের আলোচনায়। এখানে প্রশ্ন থেমে যায়, শুরু হয় শর্ত। তোমরা বের না হলে তিনি তোমাদের কষ্টদায়ক শাস্তি দেবেন, তোমাদের জায়গায় অন্য এক জাতিকে আনবেন। তোমরা তাঁর কোনো ক্ষতিই করতে পারবে না। আর আল্লাহ সবকিছুর উপর ক্ষমতাবান। আরবিতে আয়াতটি ১৬ শব্দের, আর সতর্কবাণী ছড়িয়ে আছে তার পুরোটা জুড়ে।"
+          },
+          {
+            "en": "Who is being warned? At-Tabari says Allah is speaking to those who believed in Him among the Companions of His Messenger ﷺ, and warning them against leaving the march toward their Byzantine enemy. So these hard words are addressed to people of faith, about one summons given by the Messenger ﷺ himself. This article issues no call to arms and settles nobody's duty today, and the verse licenses nothing against any living person or community. The fear it stirs is meant for the one who hears it, about himself.",
+            "bn": "সতর্ক করা হচ্ছে কাদের? তাবারী বলেন, আল্লাহ এখানে কথা বলছেন তাঁর রাসূল ﷺ-এর সেই সাহাবীদের সঙ্গে, যাঁরা তাঁর উপর ঈমান এনেছেন। রোমান শত্রুর দিকে অভিযানে না যাওয়ার ব্যাপারে তিনি তাঁদের সাবধান করছেন। অর্থাৎ এই কঠিন কথাগুলো ঈমানদারদের উদ্দেশেই বলা, রাসূল ﷺ-এর নিজের দেওয়া একটি ডাক নিয়ে। এ লেখা কাউকে অস্ত্র ধরতে ডাকে না, আজ কার কী দায়িত্ব তা-ও ঠিক করে দেয় না। আয়াতটিও জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুর অনুমতি দেয় না। যে ভয় এটি জাগায়, তা শ্রোতার নিজেকে নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Price Told in Advance",
+          "bn": "আগেই জানিয়ে দেওয়া পরিণতি"
+        },
+        "p": [
+          {
+            "en": "Illa tanfiru: if you do not go forth. Al-Qurtubi calls the phrase a condition, and says this is why the verb has lost its final nun. The answer to the condition comes in two verbs, yu'adhdhibkum, He will punish you, and yastabdil, He will bring in exchange. He describes the whole as a severe threat and an emphatic warning about leaving the march. At-Tabari restates it plainly as if you do not go forth. So illa does not mean except here. It joins if and not, and the warning hangs on it.",
+            "bn": "ইল্লা তানফিরূ: তোমরা যদি বের না হও। কুরতুবী একে বলেন শর্ত, আর জানান যে এ কারণেই ক্রিয়াটির শেষের নূন পড়ে গেছে। শর্তের জবাব আসে দুটি ক্রিয়ায়। একটি ইউআযযিবকুম, তিনি তোমাদের শাস্তি দেবেন। অন্যটি ইয়াসতাবদিল, তিনি বদলে আনবেন। পুরো কথাটাকে তিনি বলেন অভিযান ছেড়ে দেওয়ার ব্যাপারে কঠোর হুমকি আর জোরালো সতর্কবাণী। তাবারীও সোজা করে বলেন, যদি তোমরা বের না হও। তাই ইল্লা এখানে 'ছাড়া' অর্থে আসেনি। এতে 'যদি' আর 'না' একসঙ্গে মিশে আছে, আর সতর্কবাণীটি ঝুলে আছে এরই উপর।"
+          },
+          {
+            "en": "Al-Qurtubi then quotes a point from Ibn al-'Arabi. A command, taken alone, asks for an act and does no more than that. The punishment for leaving the act is not drawn out of the command itself; it is known only by being told, as when someone says: if you do not do this, I will punish you with that. This verse is such a telling. What follows is this article's own reflection: to be told beforehand is also a kindness. A penalty announced early leaves the listener time to stand up.",
+            "bn": "এরপর কুরতুবী ইবনুল আরাবীর একটি কথা আনেন। হুকুম একা থাকলে তা শুধু কাজটা চায়, এর বেশি কিছু নয়। কাজ না করার শাস্তি খোদ হুকুমের ভেতর থেকে বের করা যায় না। সেটা জানা যায় কেবল জানিয়ে দিলে, যেমন কেউ বলল: এটা না করলে তোমাকে এই শাস্তি দেব। এ আয়াত তেমনই এক জানিয়ে দেওয়া। এর পরের কথাটা এ লেখার নিজের ভাবনা: আগেভাগে জানিয়ে দেওয়াও এক রকম দয়া। পরিণতির কথা আগে শোনা গেলে শ্রোতার হাতে উঠে দাঁড়ানোর সময় থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Painful, but in Which World?",
+          "bn": "কষ্টদায়ক, তবে কোন জগতে?"
+        },
+        "p": [
+          {
+            "en": "'Adhaban aliman: a painful punishment. At-Tabari and al-Qurtubi both gloss alim as something that hurts. Where it falls is a different matter. At-Tabari says soon, in this world. Al-Baghawi says in the Hereafter, and then adds, under it is said, that it was rain held back from them in this world. As-Sa'di says in this world and the Hereafter. Ibn al-'Arabi, in al-Qurtubi, says that if the report about rain is not established, it is the enemy gaining the upper hand here and the Fire there. The Muyassar says only that Allah would send His punishment down on them.",
+            "bn": "আযাবান আলীমা: কষ্টদায়ক শাস্তি। তাবারী ও কুরতুবী দুজনেই আলীম-এর অর্থ করেন এমন কিছু, যা ব্যথা দেয়। কিন্তু সেই শাস্তি কোথায় নামবে, তা নিয়ে কথা আলাদা আলাদা। তাবারী বলেন শিগগিরই, এই দুনিয়াতেই। বাগাভী বলেন আখিরাতে। তারপর 'বলা হয়' কথাটি দিয়ে যোগ করেন, তা ছিল দুনিয়াতে তাদের বৃষ্টি আটকে যাওয়া। সা'দী বলেন দুনিয়া ও আখিরাত দুই জায়গাতেই। কুরতুবীর উদ্ধৃতিতে ইবনুল আরাবী বলেন, বৃষ্টির বর্ণনাটি প্রমাণিত না হলে শাস্তিটি হলো দুনিয়ায় শত্রুর চেপে বসা আর আখিরাতে আগুন। মুয়াসসার শুধু বলে, আল্লাহ তাদের উপর তাঁর শাস্তি নামাবেন।"
+          },
+          {
+            "en": "The verse itself gives the punishment one description, painful, and leaves the rest unsaid, so each view stays here with the one who held it. At-Tabari also carries a line from Qatada about the moment of the summons. Allah called the believers out in the blazing heat, for the campaign of Tabuk towards Syria, with a hardship that Allah knew. We take something from that last phrase, and the thought is ours: the warning did not come from One who had overlooked the heat. He knew how heavy the day was, and He still asked.",
+            "bn": "আয়াত নিজে শাস্তিটির একটাই পরিচয় দেয়, কষ্টদায়ক। বাকিটা বলে না। তাই প্রতিটি মত এখানে তার বক্তার নামেই থাকল। ডাক আসার মুহূর্তটা নিয়ে তাবারী কাতাদার একটি কথাও আনেন। আল্লাহ ঈমানদারদের বের হতে বলেছিলেন প্রচণ্ড গরমে, শামের দিকে তাবুক অভিযানে, আর তাতে কত কষ্ট তা আল্লাহ জানতেন। শেষের কথাটুকু থেকে আমরা কিছু পাই, ভাবনাটা আমাদের নিজেদের: গরমের কথা খেয়াল না করে এ সতর্কবাণী দেওয়া হয়নি। দিনটা কত ভারী তা তিনি জানতেন, জেনেই চেয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Najda Asks Ibn 'Abbas",
+          "bn": "ইবন আব্বাসের কাছে নাজদার প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "One early answer is preserved in a hadith collection. In Sunan Abu Dawud (2506), Najda ibn Nufay' says that he asked Ibn 'Abbas (RA) about this verse, and he replied: \"The rain stopped from them. This was their punishment.\" Abu Dawud gives no grading there, and the words are the Companion's explanation, not a saying of the Prophet ﷺ. At-Tabari, al-Baghawi and Ibn Kathir carry a longer form: the Messenger of Allah ﷺ summoned one of the Arab clans, they were slow to answer him, and rain was held back from them. None of the three names the clan.",
+            "bn": "শুরুর যুগের একটি জবাব হাদীসের কিতাবে রয়ে গেছে। সুনানে আবু দাউদে (২৫০৬) নাজদা ইবন নুফাই বলেন, তিনি ইবন আব্বাস (রাঃ)-কে এ আয়াত সম্পর্কে জিজ্ঞেস করেছিলেন। তিনি জবাব দেন: \"তাদের থেকে বৃষ্টি আটকে রাখা হলো, আর সেটাই ছিল তাদের শাস্তি\" (আমাদের অনুবাদ)। আবু দাউদ সেখানে কোনো মান জানাননি। কথাটা সাহাবীর ব্যাখ্যা, নবী ﷺ-এর বাণী নয়। তাবারী, বাগাভী ও ইবন কাসীর আনেন আরেকটু লম্বা বর্ণনা: আল্লাহর রাসূল ﷺ আরবদের একটি গোত্রকে বের হতে ডেকেছিলেন, তারা সাড়া দিতে গড়িমসি করল, তখন তাদের বৃষ্টি আটকে গেল। গোত্রটির নাম তিনজনের কেউই বলেন না।"
+          },
+          {
+            "en": "Ibn al-'Arabi handled the report with care: if it is sound from him, then he knows best where he took it from. Al-Qurtubi answers by pointing to Abu Dawud's narration. Even so, it is a Companion speaking about one clan at one time. We add a caution of our own. Nobody living has been given that knowledge about a dry season in our day, and nobody may look at people who have lost their rain or their crops and call it a sentence passed on them. Drought asks us for prayer, for water and for help.",
+            "bn": "ইবনুল আরাবী বর্ণনাটি নিয়ে সাবধানে কথা বলেছেন: তাঁর থেকে এটি সহীহভাবে প্রমাণিত হলে, কোথা থেকে বলেছেন তা তিনিই ভালো জানেন। জবাবে কুরতুবী আবু দাউদের বর্ণনাটি দেখিয়ে দেন। তারপরও এটি একজন সাহাবীর কথা, এক সময়ের এক গোত্র নিয়ে। এখানে আমাদের নিজেদের একটি সতর্কতা যোগ করি। আজকের কোনো খরা নিয়ে সেই জ্ঞান জীবিত কাউকে দেওয়া হয়নি। যাদের বৃষ্টি নেই, ফসল নষ্ট হয়ে গেছে, তাদের দিকে তাকিয়ে একে তাদের সাজা বলার অধিকার কারও নেই। খরা আমাদের কাছে চায় দোয়া, পানি আর সাহায্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Others in Your Place",
+          "bn": "তোমাদের জায়গায় অন্য কেউ"
+        },
+        "p": [
+          {
+            "en": "Wa-yastabdil qawman ghayrakum: and He will bring, in exchange, a people other than you. At-Tabari says for whom the exchange is made: Allah would give His Prophet ﷺ, in your place, a people who go out when they are summoned, answer when they are called, and obey Allah and His Messenger. Al-Qurtubi is briefer: a people who will not sit back when he calls them out. Al-Baghawi has better than you and more obedient. Ibn Kathir says they would help His Prophet and uphold His religion, and he sets 47:38 beside it.",
+            "bn": "ওয়া ইয়াসতাবদিল কাওমান গাইরাকুম: আর তিনি তোমাদের বদলে আনবেন অন্য এক জাতিকে। এই বদল কার জন্য, তাবারী তা বলে দেন। আল্লাহ তাঁর নবী ﷺ-কে তোমাদের জায়গায় এমন মানুষ দেবেন, যারা বের হতে বলা হলে বের হয়, ডাকা হলে সাড়া দেয়, আল্লাহ ও তাঁর রাসূলের কথা মানে। কুরতুবী বলেন আরও অল্প কথায়: এমন জাতি, যারা তিনি ডাকলে বসে থাকবে না। বাগাভীর ভাষায়, তোমাদের চেয়ে ভালো আর বেশি অনুগত। ইবন কাসীর বলেন, তারা তাঁর নবীকে সাহায্য করবে, তাঁর দ্বীন কায়েম করবে। এর পাশে তিনি রাখেন ৪৭:৩৮।"
+          },
+          {
+            "en": "Who would they be? Al-Baghawi gives Sa'id ibn Jubayr's answer, the sons of Persia, and then, under it is said, the people of Yemen. Al-Qurtubi lists the same two and names nobody for either. At-Tabari, Ibn Kathir, as-Sa'di and the Muyassar identify no nation in their comments on this verse. A longer list of answers belongs to 47:38 and is set out in the article there. The verse says only other than you. We would add that no people today can claim that place for itself, or announce that another has lost it.",
+            "bn": "কারা হতো তারা? বাগাভী সাঈদ ইবন জুবাইরের জবাব দেন: পারস্যের সন্তানেরা। তারপর 'বলা হয়' বলে আনেন ইয়েমেনবাসীর কথা। কুরতুবীও এ দুটিই উল্লেখ করেন, তবে কোনোটিরই বক্তার নাম দেন না। তাবারী, ইবন কাসীর, সা'দী ও মুয়াসসার এ আয়াতের ব্যাখ্যায় কোনো জাতিকে চিহ্নিত করেন না। জবাবের লম্বা তালিকাটি ৪৭:৩৮ আয়াতের, সেখানকার আলোচনায় তা আছে। আয়াত শুধু বলে, তোমরা ছাড়া অন্য। আমরা এটুকু যোগ করব: আজকের কোনো জাতি সেই জায়গাটা নিজের বলে দাবি করতে পারে না, অন্য কেউ তা হারিয়েছে বলে ঘোষণাও দিতে পারে না।"
+          },
+          {
+            "en": "It helps to remember that the sentence is conditional. None of the commentaries read here reports that the exchange was carried out upon the Companions. Later in the same surah, 9:117 says that Allah turned in mercy to the Prophet ﷺ and to the Emigrants and Helpers who followed him in the hour of hardship. Setting the two verses side by side is this article's own step. Read together, they show a warning against staying behind, and mercy meeting those who walked the hard road.",
+            "bn": "মনে রাখা ভালো, বাক্যটি শর্তের। এখানে পড়া কোনো তাফসীরেই এ কথা নেই যে সাহাবীদের বেলায় এই বদল ঘটেছিল। একই সূরায় আরও পরে ৯:১১৭ জানায়, আল্লাহ দয়া করে ফিরেছেন নবী ﷺ-এর দিকে, আর সেই মুহাজির ও আনসারদের দিকে, যাঁরা কঠিন সময়ে তাঁকে অনুসরণ করেছিলেন। দুটি আয়াত পাশাপাশি রাখা এ লেখার নিজের কাজ। একসঙ্গে পড়লে দেখা যায়, পিছিয়ে থাকার ব্যাপারে আছে সতর্কবাণী, আর যাঁরা কঠিন পথটা হেঁটেছেন তাঁদের জন্য আছে রহমত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One Left Unharmed",
+          "bn": "যাঁর কোনো ক্ষতি হয় না"
+        },
+        "p": [
+          {
+            "en": "Wa-la tadurruhu shay'an: and you will not harm Him at all. Him, or him? Al-Qurtubi records both: it is said the pronoun refers to Allah, and it is said it refers to the Prophet ﷺ. At-Tabari takes it as Allah and gives the reason: He has no need of you, while you are the ones in need of Him. Ibn Kathir and the Muyassar read it the same way. As-Sa'di says that Allah has taken it on Himself to help His religion, whether you carry out His command or throw it behind your backs.",
+            "bn": "ওয়ালা তাদুররূহু শাইআ: আর তোমরা তাঁর কোনো ক্ষতিই করতে পারবে না। এই 'তাঁর' বলতে কার? কুরতুবী দুটো মতই লিখে রাখেন: বলা হয় সর্বনামটি আল্লাহর জন্য, আবার বলা হয় নবী ﷺ-এর জন্য। তাবারী এর অর্থ নেন আল্লাহ, কারণও বলে দেন: তোমাদের তাঁর কোনো দরকার নেই, দরকার তো তোমাদেরই তাঁকে। ইবন কাসীর ও মুয়াসসারও এভাবেই পড়েন। সা'দী বলেন, নিজের দ্বীনকে সাহায্য করার ভার আল্লাহ নিজেই নিয়েছেন, তোমরা তাঁর হুকুম মানো কিংবা পিঠের পেছনে ছুঁড়ে ফেলো।"
+          },
+          {
+            "en": "The next verse opens with illa again, and it too has a pronoun: if you do not help him, Allah has already helped him. There it is the Prophet ﷺ, and the article on 9:40 tells of the cave. We notice, as our own remark, that the two readings of our verse arrive at one place. Whether the word points to Allah or to His Messenger ﷺ, those who stay at home have not left the truth without a helper. And shay'an, at all, closes the small gap in which a person might still imagine that his absence had weakened the truth itself.",
+            "bn": "পরের আয়াতও শুরু হয় ইল্লা দিয়ে, আর সেখানেও আছে একটি সর্বনাম: তোমরা তাঁকে সাহায্য না করলে, আল্লাহ তো তাঁকে আগেই সাহায্য করেছেন। সেখানে তিনি নবী ﷺ, আর গুহার কথা আছে ৯:৪০ আয়াতের আলোচনায়। আমাদের নিজেদের চোখে একটা ব্যাপার ধরা পড়ে। এ আয়াতের দুই অর্থ এসে মেলে একই জায়গায়। শব্দটি আল্লাহর দিকে ফিরুক বা তাঁর রাসূল ﷺ-এর দিকে, যারা ঘরে বসে থাকে তারা সত্যকে অসহায় করে রেখে যায় না। আর শাইআ, অর্থাৎ একটুও, শেষ ফাঁকটুকুও বন্ধ করে দেয়। আমি না থাকায় সত্যটাই দুর্বল হয়ে গেছে, এমন ভাবার সুযোগ আর থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Last Clause Covers",
+          "bn": "শেষ কথাটি কিসের সঙ্গে জোড়া"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu 'ala kulli shay'in qadir: and Allah has power over everything. The commentaries read here attach these words to different parts of the verse. At-Tabari ties them to the threat: He is able to destroy you, to put others in your place, and to do whatever else He wills. Ibn Kathir ties them to the victory: He is able to prevail over the enemies without you. The Muyassar has the same thought, helping His religion and His Prophet without you. As-Sa'di leaves them open: nothing He wills is beyond Him, and no one overpowers Him.",
+            "bn": "ওয়াল্লাহু আলা কুল্লি শাইইন কাদীর: আর আল্লাহ সবকিছুর উপর ক্ষমতাবান। এখানে পড়া তাফসীরগুলোতে একেকজন কথাটাকে জোড়েন আয়াতের একেক অংশের সঙ্গে। তাবারী জোড়েন সতর্কবাণীর সঙ্গে: তোমাদের ধ্বংস করতে, তোমাদের জায়গায় অন্যদের আনতে, আর যা কিছু তিনি চান তা করতে তিনি সক্ষম। ইবন কাসীর জোড়েন বিজয়ের সঙ্গে: তোমাদের ছাড়াই তিনি শত্রুদের উপর জয়ী হতে সক্ষম। মুয়াসসারও তা-ই বলে: তোমাদের ছাড়াই তাঁর দ্বীন ও নবীকে সাহায্য করা। সা'দী কথাটা খোলা রাখেন: তিনি যা চান তার কিছুই তাঁর সাধ্যের বাইরে নয়, আর কেউ তাঁকে হারাতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Repealed, or Kept for Some",
+          "bn": "রহিত, নাকি কিছু লোকের জন্য"
+        },
+        "p": [
+          {
+            "en": "Does the warning still stand as a ruling? Abu Dawud (2505) relates from Ibn 'Abbas (RA), without a grading, that this verse, along with 9:120 and 9:121, was abrogated by 9:122, which says the believers should not all go forth together. Al-Qurtubi adds that this was also the view of ad-Dahhak, al-Hasan and 'Ikrima, and Ibn Kathir includes Zayd ibn Aslam. On this view, a duty that once pressed on everyone was lightened, so that a group from each section goes and others remain. The article on 9:122 looks at that verse from its own side.",
+            "bn": "বিধান হিসেবে এ সতর্কবাণী কি এখনো বহাল? আবু দাউদ (২৫০৫) ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, মান না জানিয়ে, যে এ আয়াত, আর তার সঙ্গে ৯:১২০ ও ৯:১২১, রহিত হয়েছে ৯:১২২ দিয়ে। সেখানে বলা হয়েছে, মুমিনদের সবার একসঙ্গে বেরিয়ে পড়া ঠিক নয়। কুরতুবী যোগ করেন, যাহহাক, হাসান ও ইকরিমার মতও এটাই। ইবন কাসীর এঁদের সঙ্গে যায়দ ইবন আসলামের নামও আনেন। এ মতে, যে দায়িত্ব একসময় সবার উপর ছিল তা হালকা করা হয়েছে। প্রতিটি দল থেকে কিছু লোক যাবে, বাকিরা থাকবে। ৯:১২২ আয়াতের আলোচনা সেটিকে তার নিজের দিক থেকে দেখে।"
+          },
+          {
+            "en": "At-Tabari is not persuaded. He finds no report on the abrogation that has to be accepted, and says the verse may be about particular people: those whom the Messenger of Allah ﷺ summoned and who did not go, as in the account from Ibn 'Abbas (RA). Then 9:122 forbids leaving the land of Islam empty of believers and makes going due only on those who are summoned, and each verse keeps its force in the matter it was meant for. Ibn Kathir reports this answer and says that it has something to it. Both views are left standing here, each under its own names.",
+            "bn": "তাবারী এতে সন্তুষ্ট নন। রহিত হওয়ার পক্ষে মানতেই হবে এমন কোনো বর্ণনা তিনি পান না। তাঁর মতে আয়াতটি নির্দিষ্ট কিছু মানুষের ব্যাপারে হতে পারে: আল্লাহর রাসূল ﷺ যাদের ডেকেছিলেন অথচ তারা যায়নি, যেমনটি ইবন আব্বাস (রাঃ)-এর বর্ণনায় আছে। তাহলে ৯:১২২ নিষেধ করছে ইসলামের ভূমি মুমিনশূন্য করে সবার চলে যেতে, আর জানাচ্ছে যে বের হওয়া কেবল তাদেরই দায়িত্ব যাদের ডাকা হয়। আর যে ব্যাপারে যে আয়াত, সেখানে তার হুকুম বহাল। ইবন কাসীর এ জবাবটি উল্লেখ করে বলেন, কথাটার ভিত্তি আছে। এখানে দুটি মতই রইল, যার যার নামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Empty Place Others Can See",
+          "bn": "খালি জায়গাটা অন্যরাও দেখে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di explains why staying behind, once the summons has come, earns so severe a warning. He counts it among the grave sins, and lists what it does. The one who stays has disobeyed Allah. He has not helped the religion, nor aided his brothers against an enemy who wanted to uproot them. Then the list turns to other people: someone weak in faith may follow his example, and he may even sap the strength of those who had already stood up. On this account, staying home was not a private matter.",
+            "bn": "ডাক এসে যাওয়ার পর পিছিয়ে থাকা কেন এত কঠিন সতর্কবাণীর যোগ্য, সা'দী তা বুঝিয়ে দেন। তিনি একে বড় গুনাহের মধ্যে গোনেন, আর এতে কী কী হয় তা একে একে বলেন। যে রয়ে গেল, সে আল্লাহর নাফরমানি করল। দ্বীনের সাহায্যে এল না। যে শত্রু তার ভাইদের শেকড়সুদ্ধ উপড়ে ফেলতে চায়, তার বিরুদ্ধে ভাইদের পাশেও দাঁড়াল না। তারপর তালিকা ঘুরে যায় অন্যদের দিকে: দুর্বল ঈমানের কেউ তার দেখাদেখি একই কাজ করতে পারে। এমনকি যারা উঠে দাঁড়িয়েছিল, তাদের মনোবলও সে ভেঙে দিতে পারে। এ হিসাবে ঘরে থেকে যাওয়াটা শুধু তার নিজের ব্যাপার ছিল না।"
+          },
+          {
+            "en": "That campaign ended long ago, and what follows is our own application. Some good deeds are open only for a while: a neighbour who needs a visit, a child still eager to be taught, a share of work others are carrying. Someone may be watching how lightly we treat them. The weak, the ill and those with nothing to spend are cleared of blame in 9:91 when they are sincere, and nobody should hold this verse against them. For the rest of us a question remains. If this good is taken from my hands and given to another, what will I have lost that Allah never needed from me?",
+            "bn": "সেই অভিযান কবেই শেষ হয়ে গেছে। এর পরের কথাগুলো আমাদের নিজেদের জীবনে মিলিয়ে দেখা। কিছু ভালো কাজের সুযোগ খোলা থাকে অল্প কিছু দিন: যে প্রতিবেশীকে দেখতে যাওয়া দরকার, যে শিশু এখনো শিখতে চায়, কিংবা কাজের সেই ভাগ যা এখন অন্যরা টানছে। আমরা এগুলোকে কত হালকা করে দেখি, কেউ হয়তো তা খেয়াল করছে। দুর্বল, অসুস্থ আর যাদের খরচ করার মতো কিছু নেই, তারা আন্তরিক হলে তাদের কোনো দোষ নেই, ৯:৯১ তা জানিয়ে দেয়। এ আয়াত তাদের বিরুদ্ধে দাঁড় করানো কারও উচিত নয়। বাকি আমাদের জন্য থেকে যায় নীরব এক প্রশ্ন। এই ভালো কাজটা আমার হাত থেকে নিয়ে অন্য কাউকে দিয়ে দিলে আমি কী হারাব, যা আমার কাছ থেকে আল্লাহর কখনো দরকারই ছিল না?"
+          }
+        ]
+      }
+    ]
+  },
   "9:40": {
     "sections": [
       {
