@@ -1515,6 +1515,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "55:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "Man, Named a Second Time",
+          "bn": "মানুষের কথা আবার"
+        },
+        "p": [
+          {
+            "en": "Khalaqa al-insana min salsalin ka-l-fakhkhar: He created man from salsal like fakhkhar, dry clay like pottery. The opening two words have been heard already, at 55:3, where nothing followed them. Here the surah returns to them and names a material. Al-Qurtubi explains the placing. Once Allah had mentioned the creation of the great world, the heaven and the earth and the signs in them of His oneness and power, He mentioned the creation of the small world, man. The refrain of 55:13 has just been asked, and it will be asked again at 55:16.",
+            "bn": "খালাকাল ইনসানা মিন সালসালিন কাল ফাখখার: তিনি মানুষকে সৃষ্টি করেছেন ফাখখারের মতো সালসাল থেকে, অর্থাৎ পোড়ামাটির পাত্রের মতো শুকনো মাটি থেকে। প্রথম দুটি শব্দ আগেও শোনা গেছে, ৫৫:৩ আয়াতে। সেখানে এর পরে আর কিছু ছিল না। এখানে সূরা সেই কথায় ফিরে এসে উপাদানের নাম বলে। এ কথা কেন এখানে এল, কুরতুবী তা বুঝিয়ে দেন। আল্লাহ আগে বলেছেন বড় জগতের সৃষ্টির কথা, আসমান-যমীন আর তাতে ছড়ানো তাঁর একত্ব ও কুদরতের নিদর্শনের কথা। তারপর বললেন ছোট জগৎ, মানে মানুষের সৃষ্টির কথা। ৫৫:১৩ আয়াতে প্রশ্নটি এইমাত্র করা হয়েছে, ৫৫:১৬ আয়াতে আবার করা হবে।"
+          },
+          {
+            "en": "Who is al-insan here? At-Tabari, as-Sa'di and the Muyassar say Adam (AS). Al-Qurtubi says the people of interpretation agree on it, and Ma'arif al-Qur'an calls it unanimous. Al-Alusi words it more carefully: Adam according to the majority, while some said the whole human kind, which is allowable because their father was created from what the verse mentions. At 55:3, as the reflection there tells, at-Tabari left the same two answers open. They sit close together. On the first, the verse speaks of our father; on the second, it speaks of us through him.",
+            "bn": "এখানে আল-ইনসান কে? তাবারী, সা'দী ও মুয়াসসার বলেন, আদম (আঃ)। কুরতুবীর কথায় তাফসীরবিদেরা এ ব্যাপারে একমত, আর মাআরিফুল কুরআনও একে সর্বসম্মত বলে। আলূসী কথাটা আরেকটু মেপে বলেন: অধিকাংশের মতে আদম, তবে কেউ কেউ বলেছেন গোটা মানবজাতি। সে কথাও চলে, কারণ আয়াতে যে উপাদানের কথা আছে, তাদের পিতাকে তো তা থেকেই সৃষ্টি করা হয়েছে। ৫৫:৩ আয়াতের আলোচনায় আছে, সেখানে তাবারী এই দুটি উত্তরই খোলা রেখেছিলেন। দুটি খুব কাছাকাছি। প্রথমটিতে আয়াত বলছে আমাদের পিতার কথা, দ্বিতীয়টিতে তাঁর সূত্রে আমাদেরই কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like Pottery, Yet Never Fired",
+          "bn": "পাত্রের মতো, তবু আগুনে পোড়েনি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari builds his explanation on the difference between the two nouns. Salsal is dry clay that has not been cooked; from its dryness it has a salsala, a ringing, when it is moved or tapped. Fakhkhar is clay that has been cooked with fire. So the man was made from something which, though never baked, was like a thing baked, and it rang as pottery rings. Ibn al-Jawzi quotes the same distinction from Abu 'Ubayda. The small word ka, like, carries the point: the verse compares Adam's clay to pottery, and does not say that it went into a kiln.",
+            "bn": "দুটি শব্দের তফাতের উপরেই তাবারী তাঁর ব্যাখ্যা দাঁড় করান। সালসাল হলো শুকনো মাটি, যা পোড়ানো হয়নি। এতই শুকনো যে নাড়লে বা টোকা দিলে সালসালা, মানে ঝনঝন আওয়াজ ওঠে। আর ফাখখার হলো আগুনে পোড়ানো মাটি। অর্থাৎ মানুষকে যা থেকে বানানো হলো তা কখনো পোড়ানো হয়নি, অথচ তা ছিল পোড়ানো জিনিসের মতো, আর বাজত পোড়ামাটির মতোই। ইবনুল জাওযী আবু উবাইদা থেকে একই পার্থক্য তুলে ধরেন। ছোট্ট 'কা', মানে 'মতো', আসল কথাটা বলে দেয়। আয়াত আদম (আঃ)-এর মাটিকে পোড়ামাটির সঙ্গে তুলনা করছে, ভাটায় দেওয়া হয়েছিল এমন কথা বলছে না।"
+          },
+          {
+            "en": "As-Sa'di goes back a step, to the water. He describes moistened clay whose wetting was done thoroughly and well, until it dried and came to have a ring and a sound resembling the sound of pottery baked on the fire. He opens by counting this among Allah's favours to His servants, since He has shown them in it the traces of His power and the wonder of His making. As this article hears him, the ring is a mark of good workmanship: clay well prepared, then left to dry until it sounds.",
+            "bn": "সা'দী এক ধাপ পেছনে যান, পানির কাছে। তাঁর বর্ণনায় এ হলো ভেজানো মাটি, যা খুব ভালো করে, নিপুণভাবে ভেজানো হয়েছিল। তারপর শুকিয়ে তাতে এমন ঝনঝনানি আর আওয়াজ এল, যা আগুনে পোড়ানো পাত্রের আওয়াজের মতো। কথার শুরুতেই তিনি একে বান্দাদের উপর আল্লাহর নিয়ামতের মধ্যে গোনেন, কারণ এতে আল্লাহ তাদের দেখিয়েছেন তাঁর কুদরতের চিহ্ন আর তাঁর অপূর্ব কারিগরি। এ লেখা তাঁর কথা থেকে যা বোঝে, আওয়াজটা যত্ন করে গড়ার চিহ্ন: মাটি ভালোভাবে তৈরি করা হয়েছে, তারপর শুকিয়ে বেজে উঠেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Early Voices Pictured",
+          "bn": "প্রথম যুগের চোখে সেই মাটি"
+        },
+        "p": [
+          {
+            "en": "Under this verse at-Tabari sets out a row of early descriptions. Several go back to Ibn 'Abbas (RA) by different chains. In one, it is the clay left when rain has fallen and the ground has dried, as though it were thin potsherds. In others it is finely ground earth, or simply dry clay. In another it is what is squeezed and comes out between the fingers. 'Ikrima says clay mixed with sand, so that it was like pottery. Mujahid says dry earth whose ringing is heard, and Qatada says much the same.",
+            "bn": "এ আয়াতের নিচে তাবারী প্রথম যুগের বেশ কিছু বর্ণনা পরপর সাজিয়ে দেন। কয়েকটি ভিন্ন ভিন্ন সনদে ইবন আব্বাস (রাঃ) পর্যন্ত পৌঁছেছে। একটিতে এ হলো সেই মাটি, বৃষ্টির পর জমিন শুকিয়ে গেলে যা পাতলা খোলামকুচির মতো হয়ে থাকে। অন্য বর্ণনায় মিহি গুঁড়া মাটি, কিংবা শুধুই শুকনো মাটি। আরেকটিতে সেই মাটি, যা চাপ দিলে আঙুলের ফাঁক গলে বেরিয়ে আসে। ইকরিমা বলেন, বালি মেশানো মাটি, তাই তা পোড়ামাটির মতো হয়েছিল। মুজাহিদ বলেন, শুকনো মাটি, যার ঝনঝনানি শোনা যায়। কাতাদার কথাও প্রায় একই।"
+          },
+          {
+            "en": "Al-Mawardi sorts such reports into five views, and the names do not always fall where at-Tabari has them. He gives the mixture with sand to Ibn 'Abbas (RA), and to 'Ikrima the moist clay whose water comes out between the fingers when it is pressed. He adds hollow clay that sounds when struck, and lists foul-smelling clay under ad-Dahhak. So the pictures run from wet to dry. This article's own guess is that some of them describe the clay at different moments, but none of the commentators read here says so of these reports, and the difference stays as it is.",
+            "bn": "মাওয়ার্দী এ ধরনের বর্ণনাগুলোকে পাঁচটি মতে ভাগ করেন। তবে কোন কথা কার, তা সব জায়গায় তাবারীর সঙ্গে মেলে না। বালি মেশানো মাটির কথা তিনি দেন ইবন আব্বাস (রাঃ)-এর নামে। আর যে ভেজা মাটি চাপলে আঙুলের ফাঁকে পানি বেরোয়, সে কথা দেন ইকরিমার নামে। তিনি যোগ করেন ফাঁপা মাটির কথা, যা আঘাত করলে বাজে। দুর্গন্ধময় মাটির মতটি লেখেন দাহহাকের নামে। ছবিগুলো তাই ভেজা থেকে শুকনো পর্যন্ত ছড়ানো। এ লেখার নিজের অনুমান, এর কয়েকটি হয়তো একই মাটির আলাদা আলাদা সময়ের বর্ণনা। কিন্তু এখানে পড়া কোনো তাফসীরকার এই বর্ণনাগুলো সম্পর্কে তা বলেননি। মতভেদটা তাই যেমন আছে তেমনই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sound or Smell, Weighed Here",
+          "bn": "আওয়াজ না গন্ধ, এ আয়াতের বিচারে"
+        },
+        "p": [
+          {
+            "en": "Two roots compete for the word salsal. Ar-Razi lays them side by side: from salil, as iron is said to ring, or from sulul, as meat is said to turn. The dispute is told in full in the reflection on 15:26, where at-Tabari decides for the sound and calls this verse as his witness, because pottery does not stink. What he writes here, at 55:14 itself, is gentler. Having given the reports of dry and ringing clay, he adds that if someone took salsal from the meat that has gone off, that too would be a view and a way of reading.",
+            "bn": "সালসাল শব্দের মূল নিয়ে দুটি দাবি আছে। রাযী দুটিকে পাশাপাশি রাখেন: হয় সালীল থেকে, যেমন লোহা বেজে উঠলে বলা হয়, নয়তো সুলূল থেকে, যেমন মাংস নষ্ট হলে বলা হয়। বিতর্কটা বিস্তারিত আছে ১৫:২৬ আয়াতের আলোচনায়। সেখানে তাবারী আওয়াজের পক্ষে রায় দেন, আর সাক্ষী মানেন এই আয়াতকেই, কারণ পোড়ামাটিতে দুর্গন্ধ হয় না। কিন্তু খোদ ৫৫:১৪ আয়াতে এসে তাঁর সুর নরম। শুকনো, বেজে ওঠা মাটির বর্ণনাগুলো দেওয়ার পর তিনি যোগ করেন, কেউ যদি শব্দটিকে নষ্ট মাংসের ওই কথা থেকে নেয়, তবে সেটাও একটা মত, একটা পথ।"
+          },
+          {
+            "en": "Al-Alusi takes up the same question and leans on the last word of the verse. He reports the sense of foul-smelling clay with qila, it is said, and then remarks that Allah's saying ka-l-fakhkhar makes it unlikely. Al-Qurtubi simply lists it last, after the ringing clay and the clay mixed with sand. So on al-Alusi's reading one comparison, like pottery, does the work of a commentary. It tells the reader which quality of the clay to notice here, its dryness and its sound, while the darker mud of 15:26 keeps its own place in the story.",
+            "bn": "আলূসী একই প্রশ্ন ধরেন আয়াতের শেষ শব্দটির উপর ভর করে। দুর্গন্ধময় মাটির অর্থটা তিনি আনেন 'কীলা', মানে 'বলা হয়েছে' কথাটি দিয়ে। তারপর বলেন, আল্লাহর কথা 'কাল ফাখখার' এই অর্থকে দূরে সরিয়ে দেয়। কুরতুবী ঝনঝনে মাটি আর বালি মেশানো মাটির পরে, সবার শেষে, এটিকে শুধু উল্লেখ করেন। আলূসীর পাঠে তাই একটিমাত্র তুলনা, 'পোড়ামাটির মতো', এখানে তাফসীরের কাজ করে দিচ্ছে। মাটির কোন গুণটা এখানে খেয়াল করতে হবে, পাঠককে তা বলে দিচ্ছে: তার শুষ্কতা আর তার আওয়াজ। ১৫:২৬ আয়াতের কালো কাদা কাহিনির নিজের জায়গাতেই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hollow When Struck",
+          "bn": "টোকায় ধরা পড়ে ভেতরটা ফাঁপা"
+        },
+        "p": [
+          {
+            "en": "Some hear more than dryness in these words. Tantawi defines fakhkhar as hollow earthenware that has been through the fire, and the Jalalayn has dry hollow mud that echoes when tapped. One of the five views in al-Mawardi's list, with no name beside it, runs the same way: hollow clay that sounds when something strikes it. The verse itself does not say hollow. It names the clay and gives the likeness, and the hollowness is what these writers hear in its words.",
+            "bn": "কেউ কেউ এই শব্দগুলোতে শুষ্কতার চেয়েও বেশি কিছু পান। তানতাবীর সংজ্ঞায় ফাখখার হলো আগুন পেরিয়ে আসা ফাঁপা মাটির পাত্র। জালালাইনে আছে শুকনো ফাঁপা মাটি, টোকা দিলে যা থেকে প্রতিধ্বনি ওঠে। মাওয়ার্দীর তালিকার পাঁচটি মতের একটিও এ রকম, তার পাশে কারও নাম নেই: ফাঁপা মাটি, কিছু দিয়ে আঘাত করলে যা বাজে। আয়াত নিজে ফাঁপা কথাটি বলেনি। আয়াত মাটির নাম বলেছে আর উপমাটি দিয়েছে। ফাঁপা হওয়ার কথাটা এই লেখকেরা তার শব্দে শুনেছেন।"
+          },
+          {
+            "en": "Two reports speak of a time of waiting. Al-Mawardi gives, without a chain, a saying of 'Abdullah ibn Salam (RA) that counts three spans of forty years each. Ibn Zayd, in at-Tabari, says only that Adam (AS) dried in the Garden until he became like salsal. The verse gives no length of time, and nothing is built on these reports here. A general narration in Sahih Muslim (2611), which no commentary read here ties to this verse, comes from the Prophet ﷺ through Anas (RA). It tells of Iblis going round the shaped form and finding it hollow. Its wording is given in the reflection on 38:71.",
+            "bn": "দুটি বর্ণনায় অপেক্ষার একটা সময়ের কথা আছে। মাওয়ার্দী সনদ ছাড়াই আবদুল্লাহ ইবন সালাম (রাঃ)-এর একটি কথা আনেন, তাতে আছে তিনটি পর্ব, একেকটি চল্লিশ বছরের। আর তাবারীর বর্ণনায় ইবন যায়দ শুধু বলেন, আদম (আঃ) জান্নাতে শুকাতে শুকাতে সালসালের মতো হয়ে গিয়েছিলেন। আয়াত কোনো সময়ের কথা বলেনি, এ লেখাও বর্ণনা দুটির উপর কিছু দাঁড় করায় না। সহীহ মুসলিমে (২৬১১) আনাস (রাঃ)-এর সূত্রে নবী ﷺ থেকে একটি সাধারণ বর্ণনা আছে। এখানে পড়া কোনো তাফসীর সেটিকে এ আয়াতের সঙ্গে জোড়েনি। তাতে আছে, ইবলীস গড়ে তোলা সেই অবয়বের চারপাশে ঘুরেছিল আর দেখেছিল তা ফাঁপা। হাদীসটির পাঠ আছে ৩৮:৭১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Making, Several Verses",
+          "bn": "এক সৃষ্টির কথা, নানা আয়াতে"
+        },
+        "p": [
+          {
+            "en": "The Qur'an says dust in 3:59, clay in 38:71, clinging clay in 37:11, dark altered mud in 15:26 and dry clay like pottery here. Az-Zamakhshari raises the question openly: the revelation has varied on this. He answers that it agrees in meaning. Allah created him from dust, made it clay, then altered mud, then salsal. Al-Qurtubi gives the same order and the same verdict. Ibn al-Jawzi calls the verses reports about the states of the origin of Adam (AS), and Tantawi writes that each verse speaks of one stage, so that none of them collides with another and each supports the rest.",
+            "bn": "কুরআন ৩:৫৯ আয়াতে বলে ধুলামাটি, ৩৮:৭১ আয়াতে কাদা, ৩৭:১১ আয়াতে আঠালো কাদা, ১৫:২৬ আয়াতে বদলে যাওয়া কালো কাদা, আর এখানে পোড়ামাটির মতো শুকনো মাটি। যামাখশারী প্রশ্নটা খোলাখুলি তোলেন: এ ব্যাপারে তো একেক জায়গায় একেক কথা নাযিল হয়েছে। জবাবে বলেন, অর্থ একই। আল্লাহ তাঁকে সৃষ্টি করেছেন ধুলামাটি থেকে, তাকে করেছেন কাদা, তারপর বদলে যাওয়া কাদা, তারপর সালসাল। কুরতুবীও একই ক্রম দেন, একই কথা বলেন। ইবনুল জাওযীর ভাষায় এসব আয়াত আদম (আঃ)-এর মূলের বিভিন্ন অবস্থার খবর। তানতাবী লেখেন, প্রতিটি আয়াত একেকটি ধাপের কথা বলছে। তাই কোনোটির সঙ্গে কোনোটির সংঘাত নেই, বরং একটি আরেকটিকে জোরালো করে।"
+          },
+          {
+            "en": "One word has no fixed seat in that order. Az-Zamakhshari and al-Qurtubi both cite the clinging clay of 37:11, yet neither gives it a step of its own. Ar-Razi does, and puts it after the altered mud. They agree that the verses fit together and differ a little on how. The sequence is told at more length in the reflection on 15:26. Tantawi also quotes scholars who matched the body's elements with the soil's, and then warns strongly against confining the Qur'an's words to a human finding that may be right or wrong and may be revised. This article follows that caution and makes no claim of science.",
+            "bn": "এই ক্রমে একটি শব্দের জায়গা পাকা নয়। যামাখশারী ও কুরতুবী দুজনেই ৩৭:১১ আয়াতের আঠালো কাদার কথা আনেন, কিন্তু তাকে আলাদা কোনো ধাপ দেন না। রাযী দেন, আর রাখেন বদলে যাওয়া কাদার পরে। আয়াতগুলো যে পরস্পর মেলে, এতে তাঁরা একমত। কীভাবে মেলে, তাতে সামান্য তফাত। ধাপগুলোর কথা আরও বিস্তারিত আছে ১৫:২৬ আয়াতের আলোচনায়। তানতাবী এমন আলিমদের কথাও আনেন, যাঁরা মানবদেহের উপাদানের সঙ্গে মাটির উপাদান মিলিয়ে দেখেছেন। তারপর জোর দিয়ে সাবধান করেন: মানুষের আবিষ্কার ঠিকও হতে পারে, ভুলও হতে পারে, বদলেও যেতে পারে, কুরআনের কথাকে তার মধ্যে আটকে ফেলা চলবে না। এ লেখাও সেই সতর্কতা মানে, বিজ্ঞানের কোনো দাবি করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Loose Earth That Learns to Hold",
+          "bn": "ঝুরঝুরে মাটি যখন পানি ধরে"
+        },
+        "p": [
+          {
+            "en": "Why is pottery called fakhkhar at all? Ar-Razi connects it with fakhir, a boaster, in an intensive form, as 'allam is to 'alim. Earth by nature crumbles. When it reaches a state where a vessel for water and other liquids can be made of it, and it neither crumbles nor soaks through, it is as though it boasts over the rest of its kind. Al-Alusi hears the boast in the noise instead: pottery was given the name for the sound it makes when tapped, as if it had taken on the shape of someone who boasts a great deal.",
+            "bn": "পোড়ামাটির পাত্রের নাম ফাখখার কেন? রাযী একে মেলান ফাখির শব্দের সঙ্গে, যার মানে যে গর্ব করে। ফাখখার তারই জোরালো রূপ, যেমন আলিম থেকে আল্লাম। মাটির স্বভাব ঝুরঝুর করে ভেঙে পড়া। সেই মাটি যখন এমন অবস্থায় পৌঁছায় যে তা দিয়ে পানি আর তরল রাখার পাত্র বানানো যায়, ভাঙেও না, ভিজে গলেও যায় না, তখন সে যেন নিজের জাতের বাকি সবার উপর গর্ব করে। আলূসী গর্বটা শোনেন আওয়াজে। তাঁর কথায়, টোকা দিলে যে শব্দ হয় তার জন্যই এ নাম, যেন সে এমন কারও রূপ ধরেছে, যে খুব বড়াই করে।"
+          },
+          {
+            "en": "These are notes about a word, not statements about Adam (AS), and neither writer turns them into a sermon. The reflection that follows is this article's own. A pot's two reasons to boast are not equal. One is that it can carry water to someone thirsty; the other is that it is loud when knocked. And it gave itself neither of them, since earth does not wet, shape or dry itself. Whatever firmness a person has come to, in knowledge, patience or skill, began as something loose to which the Maker gave form.",
+            "bn": "এগুলো একটি শব্দ নিয়ে টীকা, আদম (আঃ) সম্পর্কে কোনো মন্তব্য নয়। দুজনের কেউ এ থেকে ওয়াজও বানাননি। এরপরের ভাবনাটুকু এ লেখার নিজের। পাত্রের গর্ব করার দুটি কারণ সমান নয়। একটি হলো, সে পিপাসার্তের কাছে পানি বয়ে নিতে পারে। অন্যটি হলো, টোকা দিলে সে জোরে বাজে। আর দুটির কোনোটিই তার নিজের দেওয়া নয়। মাটি তো নিজেকে ভেজায় না, গড়ে না, শুকায়ও না। ইলমে, সবরে বা দক্ষতায় মানুষ যতটুকু শক্ত হয়েছে, তার শুরু হয়েছিল ঝুরঝুরে কিছু একটা থেকে, স্রষ্টাই তাকে আকার দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Likeness Is Doing",
+          "bn": "উপমাটি এখানে কী কাজে এল"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Ashur makes a frank remark here. The commentators, as he reads them, take like pottery as describing the clay, and they did not pause over what the description adds. His own view is that it describes the man: He created him from salsal, and man came to be like pottery in having a particular form and a firmness. He keeps the likeness in bounds all the same, for the thing compared is not the thing it is compared to. He offers this as what appears to him, and the more common reading stands beside it.",
+            "bn": "ইবন আশূর এখানে খোলাখুলি একটা কথা বলেন। তাঁর দেখামতে তাফসীরকারেরা 'পোড়ামাটির মতো' কথাটিকে মাটির বর্ণনা ধরেছেন, কিন্তু এ বর্ণনায় বাড়তি কী পাওয়া গেল, তা নিয়ে থামেননি। তাঁর নিজের মত, বর্ণনাটি মানুষের: আল্লাহ তাকে সালসাল থেকে সৃষ্টি করলেন, আর মানুষ হয়ে উঠল পোড়ামাটির পাত্রের মতো, বিশেষ এক আকারে আর দৃঢ়তায়। তবু উপমার সীমা তিনি মনে রাখেন, কারণ যাকে তুলনা করা হয় আর যার সঙ্গে তুলনা করা হয়, দুটি এক জিনিস নয়। কথাটি তিনি বলেছেন নিজের কাছে যা স্পষ্ট মনে হয়েছে সেই হিসেবে। বেশি প্রচলিত ব্যাখ্যাটিও এর পাশেই আছে।"
+          },
+          {
+            "en": "On the purpose he is just as direct. The creation of man is the point, he says, as the refrain after it shows, and the jinn of 55:15 are mentioned alongside to bring out how complete the favour is: man was made from a soft material, open to refinement and completion, and able to be gentle with the creatures who share the earth with him. Abu as-Su'ud hears a sterner note. For him the verse prepares a rebuke to both kinds for falling short in the thanks they owe for their own making.",
+            "bn": "উদ্দেশ্য নিয়েও তিনি সোজা কথা বলেন। মূল কথা মানুষের সৃষ্টি, পরের ধুয়া থেকেই তা বোঝা যায়। ৫৫:১৫ আয়াতের জিনের কথা পাশে এসেছে নিয়ামতটা কত পূর্ণ তা দেখাতে। মানুষকে বানানো হয়েছে এমন নরম উপাদান থেকে, যা পরিশীলিত হতে পারে, পূর্ণতা পেতে পারে, আর পৃথিবীতে তার সঙ্গে থাকা সৃষ্টির প্রতি কোমল হতে পারে। আবুস সুঊদ শোনেন আরেকটু কড়া সুর। তাঁর মতে এ আয়াত একটি তিরস্কারের ভূমিকা: নিজেদের সৃষ্টির জন্য যে শুকরিয়া পাওনা ছিল, মানুষ ও জিন দুই জাতিই তাতে কমতি করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answering the Knock",
+          "bn": "টোকার জবাবে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir, in the English abridgement that treats 55:14 to 55:23 together, brings one hadith from Imam Ahmad, narrated by 'A'isha (RA), which Muslim also recorded (2996). It names what the angels and the jinn were created from, and for Adam (AS) it says only that he was created from what has been described to you. Its wording is given in the reflection on 55:15. This verse is one of the places where that description is found, and it is given in five words, with no praise of the clay and no scorn for it.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীরে ৫৫:১৪ থেকে ৫৫:২৩ একসঙ্গে আলোচিত হয়েছে। সেখানে ইমাম আহমাদের বরাতে আয়েশা (রাঃ)-এর একটি হাদীস আছে, মুসলিমও তা বর্ণনা করেছেন (২৯৯৬)। ফেরেশতা আর জিন কী থেকে সৃষ্ট, হাদীসটি তা নাম ধরে বলে। আদম (আঃ)-এর বেলায় শুধু বলে, তাঁর সৃষ্টি সেই জিনিস থেকে, যার বর্ণনা তোমাদের দেওয়া হয়েছে। হাদীসটির পাঠ আছে ৫৫:১৫ আয়াতের আলোচনায়। সেই বর্ণনা যেসব জায়গায় পাওয়া যায়, এ আয়াত তার একটি। মাত্র পাঁচ শব্দে বলা, তাতে মাটির প্রশংসা নেই, তাচ্ছিল্যও নেই।"
+          },
+          {
+            "en": "To carry the verse into a day, this article suggests something small. When a small annoyance knocks against you, wait before you answer, and listen for the sound you are about to make. When you drink from a cup, remember that its clay and yours have a likeness Allah Himself drew, and thank Him for one thing He made you able to hold: a verse learned, a promise kept, a child's trust. This is for small knocks; whoever is being harmed may speak up and seek help. Then the refrain comes round at 55:16, which of your Lord's favours will you two deny, and you have an answer ready.",
+            "bn": "আয়াতটিকে দিনের কাজে নিয়ে আসতে এ লেখার প্রস্তাব ছোট একটা অভ্যাস। ছোটখাটো কোনো বিরক্তি যখন আপনাকে টোকা দেয়, জবাবের আগে একটু থামুন। যে আওয়াজটা বের হতে যাচ্ছে, আগে নিজে শুনে নিন। পেয়ালায় চুমুক দেওয়ার সময় মনে করুন, তার মাটির সঙ্গে আপনার মাটির মিল আল্লাহ নিজেই টেনেছেন। তারপর এমন একটা জিনিসের জন্য শুকরিয়া জানান, যা ধরে রাখার ক্ষমতা তিনি আপনাকে দিয়েছেন: মুখস্থ করা একটি আয়াত, রক্ষা করা একটি কথা, একটি শিশুর ভরসা। এ কথা ছোট টোকার জন্য। যার উপর অন্যায় বা আঘাত আসছে, তিনি মুখ খুলতে পারেন, সাহায্যও চাইতে পারেন। এরপর ৫৫:১৬ আয়াতে ধুয়াটি ফিরে আসে, তোমরা দুজন তোমাদের রবের কোন নিয়ামতকে অস্বীকার করবে? তখন আপনার জবাব তৈরি।"
+          }
+        ]
+      }
+    ]
+  },
   "55:15": {
     "sections": [
       {

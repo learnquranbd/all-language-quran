@@ -82857,6 +82857,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What is beyond your reach is not beyond Allah's; do what you can, leave the rest in His keeping, and do not call a thing lost because your hands could not hold it.",
     "lessonBn": "আপনার নাগালের বাইরে যা, তা আল্লাহর নাগালের বাইরে নয়। যতটুকু পারেন করুন, বাকিটা তাঁর হেফাজতে ছেড়ে দিন, আর হাতে ধরতে পারেননি বলেই কোনো কিছুকে হারানো ভাববেন না।"
+  },
+  "55:14": {
+    "reflectionEn": "Knock on a clay pot and it answers. Many who explained this verse heard that sound in its word for what the first human being was made from: clay so dry that it rang, like fired pottery. It is an ordinary thing to be compared to. A pot has nothing to boast of in its material, and its worth lies in what it can hold. So I think about the knocks in my day, a sharp word, a delay, a plan that fails, and the sound I give back. And I think of the One who took loose earth, which holds no shape, and made from it a creature who can listen, learn and say thank You. The question that follows is waiting for my answer.",
+    "reflectionBn": "মাটির কলসে টোকা দিন, সে সাড়া দেবে। প্রথম মানুষ কী দিয়ে তৈরি, তা বলতে এ আয়াতে যে শব্দটি এসেছে, ব্যাখ্যাকারদের অনেকে তাতে ওই আওয়াজটাই শুনেছেন: এমন শুকনো মাটি, যা কুমারের ভাটা থেকে বেরোনো পাত্রের মতো বেজে ওঠে। তুলনাটা খুব সাধারণ এক জিনিসের সঙ্গে। উপাদান নিয়ে কলসের গর্ব করার কিছু নেই, তার দাম সে কী ধরে রাখতে পারে তাতে। তাই ভাবি, সারাদিনে আমার গায়েও কত টোকা লাগে: একটা কড়া কথা, একটু দেরি, ভেস্তে যাওয়া কোনো পরিকল্পনা। তখন আমার ভেতর থেকে কেমন আওয়াজ বেরোয়? আর ভাবি তাঁর কথা, যিনি ঝুরঝুরে মাটি নিলেন, যে মাটি কোনো আকারই ধরে রাখে না, আর তা থেকে বানালেন এমন এক সৃষ্টি, যে শুনতে পারে, শিখতে পারে, শুকরিয়া জানাতে পারে। এরপরের প্রশ্নটা আমার জবাবের অপেক্ষায় আছে।",
+    "pointsEn": [
+      "When something knocked against me today, what sound came out of me, and would I want to hear it again?",
+      "What am I filling myself with this week, and would I be glad to see it poured out?",
+      "Which ability that I use every day have I never once thanked Allah for?",
+      "Whom have I looked down on, as if they and I were made from different ground?"
+    ],
+    "pointsBn": [
+      "আজ যখন কোনো কিছু আমাকে ধাক্কা দিল, আমার ভেতর থেকে কেমন আওয়াজ বেরোল? সেই আওয়াজ কি আমি আবার শুনতে চাইব?",
+      "এ সপ্তাহে আমি নিজেকে কী দিয়ে ভরছি? তা যদি সবার সামনে ঢেলে দেওয়া হয়, আমি কি খুশি হব?",
+      "রোজ কাজে লাগাই, অথচ আল্লাহর কাছে একবারও শুকরিয়া জানাইনি, এমন কোন ক্ষমতা আমার আছে?",
+      "কাকে আমি ছোট চোখে দেখেছি, যেন তার মাটি আর আমার মাটি আলাদা?"
+    ],
+    "lessonEn": "Remember the plain clay you come from, thank Allah for what He made of it, and take care what you carry inside and how you sound when life knocks.",
+    "lessonBn": "যে সাধারণ মাটি থেকে আপনার শুরু, তা মনে রাখুন। আল্লাহ তা দিয়ে যা বানিয়েছেন, তার শুকরিয়া আদায় করুন। ভেতরে কী বহন করছেন আর জীবনের টোকায় কেমন সাড়া দিচ্ছেন, সেদিকে খেয়াল রাখুন।"
   }
 };
 
