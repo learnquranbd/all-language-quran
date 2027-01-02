@@ -83835,6 +83835,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not build your safety on a promise Allah never made. Check the comforts you repeat to yourself, and ask Him for protection while you can still change.",
     "lessonBn": "আল্লাহ যে কথা দেননি, তার উপর নিজের নিরাপত্তা দাঁড় করাবেন না। নিজেকে যেসব সান্ত্বনা শোনান, সেগুলো যাচাই করুন। আর বদলানোর সময় থাকতেই তাঁর কাছে আশ্রয় চান।"
+  },
+  "18:38": {
+    "reflectionEn": "His companion has gardens, people around him and a great deal to say about both. The believer has less, and he has just been told so. He asks his friend one question about the One who made him, and then he speaks for himself: but as for me, He is Allah, my Lord, and I do not set anyone beside Him. He does not argue that he is secretly richer, and he does not apologise for having little. He says where he stands and whose he is. I know talk like this, when someone's success fills the room and I begin to feel small. What do I reach for then, a boast of my own, a silence I regret, or this one steady sentence?",
+    "reflectionBn": "বন্ধুর আছে বাগান, লোকজন, আর সেসব নিয়ে বলার মতো অনেক কথা। বিশ্বাসী মানুষটির আছে কম, আর একটু আগে সে কথা তাঁকে শুনিয়েও দেওয়া হয়েছে। যিনি বন্ধুকে সৃষ্টি করেছেন, তাঁর ব্যাপারে তিনি একটা প্রশ্ন করেন। তারপর বলেন নিজের কথা: কিন্তু আমি বলি, তিনিই আল্লাহ, আমার রব, আর আমি আমার রবের সঙ্গে কাউকে শরিক করি না। আসলে আমিই বেশি ধনী, এমন তর্কে তিনি যান না। কম আছে বলে কৈফিয়তও দেন না। শুধু জানিয়ে দেন, তিনি কোথায় দাঁড়িয়ে আছেন আর তিনি কার। এমন আলাপ আমারও চেনা। কারও সাফল্যে ঘর ভরে ওঠে, আর নিজেকে ছোট লাগতে থাকে। তখন আমি কী আঁকড়ে ধরি? নিজের কোনো বড়াই, এমন নীরবতা যা নিয়ে পরে আফসোস হয়, নাকি এই একটি স্থির বাক্য?",
+    "pointsEn": [
+      "When someone measures me by what I own, what is the first thing I want to say back?",
+      "Could I tell a close friend plainly what I believe, without putting them down and without hiding it?",
+      "When I say 'my Lord', do I say it as someone who is grateful, or as someone who feels owed?",
+      "What have I lately credited to my own effort without once thinking of the One who gave it?",
+      "If I have little right now, do I let it tell me that Allah thinks little of me?"
+    ],
+    "pointsBn": [
+      "কেউ যখন সম্পদ দিয়ে আমাকে মাপে, জবাবে সবার আগে আমার কী বলতে ইচ্ছে করে?",
+      "কাছের কোনো বন্ধুকে কি আমি আমার বিশ্বাসের কথা সোজাসুজি বলতে পারি, তাকে ছোট না করে, আবার কিছু না লুকিয়েও?",
+      "‘আমার রব’ কথাটা আমি কীভাবে বলি? কৃতজ্ঞ মানুষের মতো, নাকি এমনভাবে যেন আমার কিছু পাওনা আছে?",
+      "সম্প্রতি কোন জিনিসটা আমি নিজের চেষ্টার ফল ভেবেছি, যিনি দিয়েছেন তাঁর কথা একবারও মনে না করে?",
+      "এখন যদি আমার হাতে কম থাকে, আমি কি ধরে নিই যে আল্লাহর কাছে আমার দামও কম?"
+    ],
+    "lessonEn": "When others measure by wealth, answer with your faith: say calmly that Allah is your Lord and that you set no one beside Him, whether you have much or little.",
+    "lessonBn": "অন্যেরা যখন সম্পদ দিয়ে মাপে, আপনি জবাব দিন ঈমান দিয়ে। হাতে বেশি থাকুক বা কম, শান্তভাবে বলুন, আল্লাহই আমার রব, আমি তাঁর সঙ্গে কাউকে শরিক করি না।"
   }
 };
 

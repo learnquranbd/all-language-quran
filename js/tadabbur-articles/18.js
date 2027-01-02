@@ -4823,6 +4823,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:38": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Reply Without a 'You'",
+          "bn": "যে জবাবে ‘তুমি’ নেই"
+        },
+        "p": [
+          {
+            "en": "Lakinna huwa llahu rabbi wa la ushriku bi-rabbi ahada: but as for me, He is Allah, my Lord, and I do not associate anyone with my Lord. The believer in the parable of the two gardens has just asked his companion whether he has disbelieved in Him who made him from dust (18:37). Now he turns from the question to himself. Al-Biqa'i marks the step: having objected to his companion, he states his own belief, which is the opposite of his companion's.",
+            "bn": "লাকিন্না হুওয়াল্লাহু রাব্বী ওয়ালা উশরিকু বিরাব্বী আহাদা: কিন্তু আমি বলি, তিনিই আল্লাহ, আমার রব, আর আমি আমার রবের সঙ্গে কাউকে শরিক করি না। দুই বাগানের উপমার বিশ্বাসী মানুষটি এইমাত্র সাথীকে জিজ্ঞেস করেছেন, যিনি তাকে মাটি থেকে বানিয়েছেন, তাঁকেই কি সে অস্বীকার করল (১৮:৩৭)? এবার প্রশ্ন ছেড়ে তিনি নিজের কথায় আসেন। এই মোড়টা বিকাঈ ধরিয়ে দেন: সাথীর কথায় আপত্তি জানানোর পর তিনি নিজের বিশ্বাস জানালেন, যা সাথীর বিশ্বাসের ঠিক উল্টো।"
+          },
+          {
+            "en": "As-Sa'di gives the moment its setting. The believer saw the state his companion was in and how he persisted in it, and so he spoke about himself, in thanks to his Lord and as an open declaration of his religion, at a time when arguments and doubts were arriving. Tantawi hears courage and clarity in the words. One observation is this article's own: the verse contains no 'you'. After a question aimed at the other man, what follows is a statement about the speaker alone.",
+            "bn": "সা'দী মুহূর্তটার পটভূমি তুলে ধরেন। বিশ্বাসী মানুষটি দেখলেন সাথীর কী অবস্থা আর সে কেমন গোঁ ধরে আছে। তাই তর্ক আর সংশয়ের মুখে দাঁড়িয়ে তিনি নিজের কথা বললেন, রবের শোকর আদায় করে, নিজের দ্বীন প্রকাশ্যে জানিয়ে। তানতাবী এ কথায় সাহস আর স্পষ্টতা দেখতে পান। একটা বিষয় এই লেখার নিজের পর্যবেক্ষণ: আয়াতে কোথাও ‘তুমি’ নেই। অন্যজনের দিকে ছোড়া প্রশ্নের পর যা এলো, তা কেবল বক্তার নিজের কথা।"
+          },
+          {
+            "en": "One thing should be said before going further. The verse describes what the text describes, one man's confession inside a parable. It licenses nothing against any living person or community. It gives no one leave to call a wealthy neighbour, a doubting friend or anyone who is struggling a disbeliever, or a mushrik, someone who sets partners beside Allah. A person troubled by questions of faith deserves patience and an honest answer, not a label.",
+            "bn": "আর এগোনোর আগে একটা কথা বলে রাখা দরকার। আয়াতটি যা বলে তা এটুকুই, উপমার ভেতরে একজন মানুষের স্বীকারোক্তি। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। ধনী প্রতিবেশী, সংশয়ে পড়া বন্ধু বা কষ্টের সঙ্গে লড়ছেন এমন কাউকে কাফির কিংবা মুশরিক, অর্থাৎ আল্লাহর সঙ্গে শরিক করে এমন লোক, বলে ডাকার অধিকারও এ আয়াত কাউকে দেয় না। ঈমান নিয়ে প্রশ্নে যিনি অস্থির, তাঁর পাওনা ধৈর্য আর সৎ জবাব, কোনো তকমা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An 'I' Folded Into 'But'",
+          "bn": "‘কিন্তু’র ভাঁজে একটি ‘আমি’"
+        },
+        "p": [
+          {
+            "en": "The first word is two words joined. Al-Baghawi gives the original as lakin ana, but I. The hamza, the catch in the voice that opens ana, was dropped to lighten a phrase in frequent use, and the two n's that then met were merged into one doubled n. Al-Qurtubi passes on much the same account from several grammarians, with small differences over how it happened. At-Tabari opens the word up again in his paraphrase: as for me, I do not disbelieve in my Lord; rather, I say, He is Allah, my Lord.",
+            "bn": "প্রথম শব্দটি আসলে দুটি শব্দের জোড়া। বাগাভী এর মূল রূপ দেখান ‘লাকিন আনা’, অর্থাৎ কিন্তু আমি। বহুল ব্যবহারের কারণে উচ্চারণ হালকা করতে ‘আনা’র শুরুর হামযা বাদ পড়েছে, তারপর পাশাপাশি আসা দুই নূন মিলে একটি দ্বিত্ব নূন হয়ে গেছে। কুরতুবীও কয়েকজন ভাষাবিদের কাছ থেকে প্রায় একই বিবরণ আনেন, কীভাবে ঘটল তা নিয়ে সামান্য পার্থক্যসহ। তাবারী ব্যাখ্যায় শব্দটির ভাঁজ আবার খুলে দেন: আমি তো আমার রবকে অস্বীকার করি না, বরং আমি বলি, তিনিই আল্লাহ, আমার রব।"
+          },
+          {
+            "en": "Could it be the ordinary lakinna, the 'but' that has a doubled n of its own? Ibn 'Ashur says no: that particle needs a different form of pronoun after it from the one that stands here. Nor can the ending mean 'we', he adds, because the pronouns that follow are singular: my Lord, I do not associate, my Lord. Ibn 'Atiyya does pass on from Abu 'Ali the possibility of a 'we' with a singular sense, and Abu Hayyan calls that explanation far-fetched.",
+            "bn": "এটা কি তবে সেই সাধারণ ‘লাকিন্না’, যার নিজেরই দ্বিত্ব নূন আছে? ইবন আশূর বলেন, না। সেই শব্দের পরে সর্বনামের যে রূপ আসার কথা, এখানে তা নেই। শেষের অংশটুকু ‘আমরা’ অর্থেও হতে পারে না, কারণ পরের সব সর্বনাম একবচন: আমার রব, আমি শরিক করি না, আমার রব। ইবন আতিয়্যা অবশ্য আবু আলীর কাছ থেকে একটা সম্ভাবনার কথা আনেন, শব্দে ‘আমরা’ কিন্তু অর্থে একজন। আবু হাইয়ান একে দূরবর্তী ব্যাখ্যা বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Alif the Pause Restores",
+          "bn": "থামলে যে আলিফ ফিরে আসে"
+        },
+        "p": [
+          {
+            "en": "The word is written in the mushaf with an alif, a long a, at its end, and the reciters agree on sounding it when they stop there. They differ when the recitation runs on. Al-Baghawi names Ibn 'Amir and Ya'qub as those who keep the alif while continuing, and says the rest leave it out. Ibn 'Ashur adds Abu Ja'far, and traces Ya'qub's reading to his transmitter Ruways. The written form, he remarks, allows both. So a listener may hear the word end long or short.",
+            "bn": "মুসহাফে শব্দটির শেষে একটা আলিফ লেখা আছে, অর্থাৎ লম্বা আ। সেখানে থামলে সব কারীই তা উচ্চারণ করেন, এ নিয়ে মতভেদ নেই। মতভেদ হয় না থেমে পড়ে গেলে। বাগাভী জানান, ইবন আমির ও ইয়াকুব তখনো আলিফ রাখেন, বাকিরা ছেড়ে দেন। ইবন আশূর এঁদের সঙ্গে আবু জাফরের নাম যোগ করেন, আর জানান, ইয়াকুবের পাঠটি এসেছে তাঁর বর্ণনাকারী রুওয়াইসের সূত্রে। তাঁর মন্তব্য, মুসহাফের লিখনরীতিতে দুটোই খাপ খায়। তাই শ্রোতা শব্দটির শেষটা লম্বাও শুনতে পারেন, ছোটও শুনতে পারেন।"
+          },
+          {
+            "en": "Which is the better Arabic was argued over. The reading at-Tabari counts as correct drops the alif when one reads on, as people do when they say ana qa'im, I am standing. Sounding it there, he says, belongs to the needs of poetry and is not eloquent speech. Az-Zajjaj, quoted by al-Qurtubi and Ibn al-Jawzi, calls the reading that sounds it good: ana has lost its opening hamza here, and the alif makes up for the loss. Both are recited, and this article ranks neither. Ar-Razi says of the two readings that the meaning is one.",
+            "bn": "কোনটা বেশি সুন্দর আরবি, তা নিয়ে কথা হয়েছে। তাবারী যে পাঠকে সঠিক বলেন, তাতে না থেমে পড়লে আলিফ বাদ যায়, যেমন লোকে ‘আনা কাইম’ (আমি দাঁড়িয়ে আছি) বলার সময় করে। তিনি বলেন, সেখানে আলিফ উচ্চারণ করা কবিতার প্রয়োজনের ব্যাপার, তা প্রাঞ্জল ভাষা নয়। কুরতুবী ও ইবনুল জাওযীর উদ্ধৃতিতে যাজ্জাজ আলিফ উচ্চারণের পাঠটিকেই ভালো বলেন: এখানে ‘আনা’ তার শুরুর হামযা হারিয়েছে, আলিফ সেই ক্ষতি পুষিয়ে দেয়। দুটোই তিলাওয়াত হয়, আর এ লেখা কোনোটিকে এগিয়ে রাখে না। দুই পাঠ নিয়ে রাযীর কথা, অর্থ একই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Close Friends, Different Creeds",
+          "bn": "বন্ধুত্ব এক, বিশ্বাস আলাদা"
+        },
+        "p": [
+          {
+            "en": "A 'but' has to answer something. Az-Zamakhshari asks what this one answers, and points to the question in the verse before: have you disbelieved? It is as if he said to his brother, you disbelieve in Allah, but I am a believer who holds Him to be One, just as people say, Zayd is absent, but 'Amr is present. Al-Alusi passes on a refinement: the first half of the verse carries the faith, the second half the tawhid, and the 'but' introduces both.",
+            "bn": "‘কিন্তু’ বলতে হলে আগে এমন একটা কথা থাকতে হয়, যার জবাবে তা বলা। যামাখশারী জিজ্ঞেস করেন, এই ‘কিন্তু’ কোন কথার জবাবে? তিনি দেখান আগের আয়াতের প্রশ্নটা: তুমি কি অস্বীকার করলে? যেন তিনি ভাইকে বলছেন, তুমি আল্লাহকে অস্বীকার করছ, কিন্তু আমি মুমিন, তাঁকে এক বলে মানি। যেমন লোকে বলে, যায়দ নেই, কিন্তু আমর আছে। আলূসী আরেকটু সূক্ষ্ম একটা কথা আনেন: আয়াতের প্রথম অর্ধেকে আছে ঈমান, দ্বিতীয় অর্ধেকে তাওহীদ, আর ‘কিন্তু’ শব্দটা দুটোকেই সামনে আনে।"
+          },
+          {
+            "en": "Ibn 'Ashur explains what the contrast is for. What follows 'but' is the opposite of what came before it, and this matters all the more if the two men were brothers or close friends, as has been said, because someone might imagine that they believed the same thing. Who they were is taken up in the reflection on 18:32. This article would carry the point a little further. People who share a table, a surname or a long friendship are easily assumed to share a creed, and sometimes one of them has to say, kindly, where he stands.",
+            "bn": "এই বৈপরীত্যের দরকার কী ছিল, ইবন আশূর তা বুঝিয়ে দেন। ‘কিন্তু’র পরের কথা আগের কথার উল্টো। দুজন যদি ভাই বা ঘনিষ্ঠ বন্ধু হয়ে থাকেন, যেমনটা বলা হয়েছে, তাহলে এর প্রয়োজন আরও বেশি। কারণ কেউ ভেবে বসতে পারে, দুজনের বিশ্বাস বুঝি একই। তাঁরা কারা ছিলেন, সে কথা আছে ১৮:৩২ আয়াতের আলোচনায়। এ লেখা কথাটাকে আরেকটু এগিয়ে নিতে চায়। এক টেবিলে খাওয়া, এক পদবি বা বহুদিনের বন্ধুত্ব দেখে মানুষ সহজেই ধরে নেয়, বিশ্বাসও এক। মাঝে মাঝে তাই একজনকে নরম গলায় বলতে হয়, তিনি কোথায় দাঁড়িয়ে আছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Huwa, Before Any Name",
+          "bn": "নামের আগে ‘তিনি’"
+        },
+        "p": [
+          {
+            "en": "Then comes huwa, He, before any name has been given. Al-Qurtubi calls it the pronoun of the story, the matter and the affair: it points to the whole statement and not to a person already named. He compares 112:1, say: He is Allah, One, and a phrase in 21:97. On this reading, as az-Zamakhshari puts it, the sense is: the matter is that Allah is my Lord. Al-Kisa'i, quoted by al-Baghawi and al-Qurtubi, explains the sentence by reordering it: but Allah, He is my Lord.",
+            "bn": "তারপর আসে ‘হুওয়া’, তিনি, অথচ তখনো কোনো নাম বলা হয়নি। কুরতুবী একে বলেন ঘটনা, বিষয় ও ব্যাপারের সর্বনাম: তা ইশারা করে গোটা কথাটার দিকে, আগে নাম বলা কারও দিকে নয়। তিনি তুলনা করেন ১১২:১ আয়াতের সঙ্গে, বলো, তিনিই আল্লাহ, এক। ২১:৯৭ আয়াতের একটি অংশও আনেন। এভাবে পড়লে যামাখশারীর ভাষায় অর্থ দাঁড়ায়: কথা হলো, আল্লাহ আমার রব। বাগাভী ও কুরতুবীর উদ্ধৃতিতে কিসাঈ বাক্যটি বোঝান শব্দ আগে-পরে সাজিয়ে: কিন্তু আল্লাহ, তিনিই আমার রব।"
+          },
+          {
+            "en": "Abu Hayyan allows a second reading. The pronoun can go back to the One who created you from dust in 18:37, so that the believer is saying: He, your Creator, is Allah, my Lord. Al-Biqa'i mentions this possibility too. If the second reading is followed, this article would notice how near the two men still stand. The Lord whom one of them confesses is the Maker of them both.",
+            "bn": "আবু হাইয়ান আরেকটি পাঠেরও সুযোগ রাখেন। ‘তিনি’ বলতে বোঝানো যেতে পারে ১৮:৩৭ আয়াতের সেই সত্তাকে, যিনি তোমাকে মাটি থেকে সৃষ্টি করেছেন। তখন বিশ্বাসী মানুষটি বলছেন: তিনি, তোমার স্রষ্টা, তিনিই আল্লাহ, আমার রব। বিকাঈও এ সম্ভাবনার কথা বলেন। দ্বিতীয় পাঠটি ধরলে এ লেখার চোখে পড়ে, দুজন তখনো কত কাছাকাছি। একজন যাঁকে রব বলে মানছেন, তিনি দুজনেরই স্রষ্টা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "My Lord, Said Firmly",
+          "bn": "জোর দিয়ে বলা ‘আমার রব’"
+        },
+        "p": [
+          {
+            "en": "What kind of sentence is this? Ibn 'Ashur reads it as an acknowledgement: I confess that He is my Lord, unlike you. He counts four things that strengthen it. There are two sentences built without a verb; there is the pronoun huwa; there is the definite wording on both sides of 'Allah is my Lord', which marks the speaker off from his companion, who, as Ibn 'Ashur takes it, worships gods other than Allah; and there is the second clause, I do not associate anyone with my Lord, which confirms the first.",
+            "bn": "এ কেমন বাক্য? ইবন আশূর একে পড়েন স্বীকারোক্তি হিসেবে: আমি মানি যে তিনি আমার রব, তুমি যা মানছ না। বাক্যটিকে জোরালো করেছে এমন চারটি জিনিস তিনি গোনেন। এক, ক্রিয়াহীন দুই বাক্যের গাঁথুনি। দুই, ‘হুওয়া’ সর্বনামটি। তিন, ‘আল্লাহ আমার রব’ কথাটির দুই দিকই নির্দিষ্ট করে বলা, যা বক্তাকে আলাদা করে দেয় তাঁর সাথীর কাছ থেকে, যে ইবন আশূরের মতে আল্লাহ ছাড়া অন্য উপাস্যের ইবাদত করে। চার, দ্বিতীয় অংশটি, আমি আমার রবের সঙ্গে কাউকে শরিক করি না, যা প্রথম অংশকে আবার পাকা করে।"
+          },
+          {
+            "en": "Other commentaries put the confession into plainer speech. Ibn Kathir: I do not say what you say; rather, I acknowledge Allah's lordship and oneness. As-Sa'di hears a commitment along with the statement, for the man affirmed that his Lord alone is Lord, and bound himself to obey and worship Him. Al-Biqa'i finds the reason in the man's own life: no one but Him has done me good, whether in creating me or in providing for me.",
+            "bn": "অন্য তাফসীরগুলো স্বীকারোক্তিটাকে আরও সাদামাটা ভাষায় বলে। ইবন কাসীর: তুমি যা বলছ আমি তা বলি না, আমি বরং মেনে নিই যে আল্লাহই রব, তিনি এক। সা'দী এ কথায় ঘোষণার সঙ্গে অঙ্গীকারও দেখেন। মানুষটি মেনে নিলেন যে রব একমাত্র তিনিই, আর তাঁর আনুগত্য ও ইবাদত নিজের উপর বেঁধে নিলেন। বিকাঈ কারণটা খুঁজে পান মানুষটির নিজের জীবনে: আমাকে সৃষ্টি করা হোক বা রিযিক দেওয়া হোক, তিনি ছাড়া আর কেউ আমার এ উপকার করেনি।"
+          },
+          {
+            "en": "There is also a small echo here, and the observation is this article's own. The owner of the gardens had used the same word two verses earlier: if I am brought back to my Lord, I will surely find something better than this (18:36). On his tongue rabbi, my Lord, came with a claim to be owed more. Here it is said twice, and no claim comes with it. The word is the same in both mouths. What each man expects from it is not.",
+            "bn": "এখানে ছোট একটা প্রতিধ্বনিও আছে, আর এ পর্যবেক্ষণ এই লেখার নিজের। দুই আয়াত আগে বাগানের মালিকও একই শব্দ বলেছিল: আমাকে যদি আমার রবের কাছে ফিরিয়ে নেওয়া হয়ই, এর চেয়ে ভালো কিছু আমি অবশ্যই পাব (১৮:৩৬)। তার মুখে ‘রাব্বী’, আমার রব, এসেছিল আরও পাওনার দাবি নিয়ে। এখানে শব্দটি এসেছে দুবার, সঙ্গে কোনো দাবি নেই। দুজনের মুখে শব্দ একই। সেই শব্দের কাছে দুজনের চাওয়া এক নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Partner Was Meant?",
+          "bn": "কোন শরিকের কথা?"
+        },
+        "p": [
+          {
+            "en": "Wa la ushriku bi-rabbi ahada: and I do not associate anyone with my Lord. Al-Qurtubi and Abu as-Su'ud hear in this that the other man did, and al-Qurtubi adds that he worshipped another besides Allah. Yet nothing he has said in the parable so far mentions an idol, so what was his shirk? Ar-Razi passes on three explanations from al-Qaffal. Perhaps, besides denying the resurrection, he did worship an idol. Or perhaps the denial was itself the shirk: by holding that Allah could not raise the dead, he made Him equal to His creatures in their inability. Al-Qurtubi records this explanation too.",
+            "bn": "ওয়ালা উশরিকু বিরাব্বী আহাদা: আর আমি আমার রবের সঙ্গে কাউকে শরিক করি না। কুরতুবী আর আবুস সুঊদ এ থেকে বোঝেন, অন্যজন শরিক করত। কুরতুবী যোগ করেন, সে আল্লাহ ছাড়া অন্যের ইবাদত করত। অথচ উপমায় এ পর্যন্ত তার মুখে কোনো মূর্তির কথা আসেনি। তাহলে তার শিরকটা কী ছিল? রাযী কাফফালের কাছ থেকে তিনটি ব্যাখ্যা আনেন। হতে পারে, পুনরুত্থান অস্বীকারের পাশাপাশি সে মূর্তিপূজাও করত। আবার হতে পারে, সেই অস্বীকারটাই ছিল শিরক। আল্লাহ মৃতকে জীবিত করতে পারেন না, এ কথা ধরে নিয়ে সে অক্ষমতায় তাঁকে সৃষ্টির সমান করে ফেলেছিল। এ ব্যাখ্যাটি কুরতুবীও উল্লেখ করেন।"
+          },
+          {
+            "en": "The remaining explanation looks at the wealth. Since he prided himself on riches and standing, it was as though he had affirmed a partner for Allah in giving them. Al-Biqa'i says it briefly: when you relied on your wealth, you were making it a partner. Al-Alusi suggests that shirk here may simply mean unbelief. The explanations from wealth and from the resurrection he finds forced, both of them, and he then reports another view: that the man really did associate partners with Allah, as his later words make plain. Those words are treated in the reflection on 18:42. The question is left open here.",
+            "bn": "বাকি ব্যাখ্যাটি তাকায় সম্পদের দিকে। ধন আর প্রতিপত্তি নিয়ে সে এমন গর্ব করত, যেন এসব দেওয়ার কাজে আল্লাহর একজন শরিক সে মেনে নিয়েছে। বিকাঈ অল্প কথায় বলেন: তুমি যখন নিজের সম্পদের উপর ভরসা করলে, তখন তাকেই শরিক বানালে। আলূসী বলেন, এখানে শিরক বলতে হয়তো কেবল কুফরই বোঝানো হয়েছে। সম্পদ আর পুনরুত্থান নিয়ে ব্যাখ্যা দুটোকেই তাঁর কষ্টকল্পিত মনে হয়। এরপর তিনি আরেকটি মত জানান: লোকটি বাস্তবেই আল্লাহর সঙ্গে শরিক করত, তার পরের কথাতেই তা স্পষ্ট। সেই কথা নিয়ে বলা হয়েছে ১৮:৪২ আয়াতের আলোচনায়। এখানে প্রশ্নটা খোলা রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Much or Little, One Giver",
+          "bn": "কম হোক বেশি হোক, দাতা একজনই"
+        },
+        "p": [
+          {
+            "en": "Al-Qaffal's explanation from wealth comes with a picture of how such a believer lives. He sees poverty and riches as coming only from Allah; so he praises Him when He gives, is patient when He tests, does not grow proud when he is favoured, and does not think that plentiful wealth and helpers come from himself. Al-Qurtubi records a similar view in the believer's own voice. He knows that Allah could take this world away from its owner if He willed, and he says of his own state: He is the One who gave me poverty.",
+            "bn": "সম্পদ নিয়ে কাফফালের ব্যাখ্যায় এমন একজন মুমিনের জীবনের ছবিও আছে। তিনি দেখেন, অভাব আর প্রাচুর্য আসে কেবল আল্লাহর কাছ থেকে। তাই আল্লাহ দিলে তিনি প্রশংসা করেন, পরীক্ষা নিলে সবর করেন, নিয়ামত পেলে অহংকার করেন না। ধন আর সাহায্যকারীর প্রাচুর্য নিজের কাছ থেকে এসেছে, এমনটাও ভাবেন না। কুরতুবী কাছাকাছি একটি মত আনেন বিশ্বাসী মানুষটির নিজের মুখের ভাষায়। তিনি জানেন, যার হাতে দুনিয়া আছে, আল্লাহ চাইলে তার কাছ থেকে তা কেড়ে নিতে পারেন। আর নিজের অবস্থা নিয়ে তিনি বলেন: তিনিই আমাকে দিয়েছেন দারিদ্র্য।"
+          },
+          {
+            "en": "This article hears neither shame nor complaint in that last sentence. Having little is no fault in the man, and nothing in the verse blames him for it. As-Sa'di says the believer goes on to tell his companion that Allah's gift of faith and Islam, even with little wealth and few children, is the real blessing, and that everything else is open to loss. Nor, this article would add, does the verse praise poverty for its own sake or ask anyone in need to hide it. A person can hold this creed and still look for work, ask for help and hope for more.",
+            "bn": "শেষ কথাটিতে এ লেখা লজ্জাও শোনে না, নালিশও না। কম থাকাটা মানুষটির কোনো দোষ নয়, আয়াতও তাকে দোষ হিসেবে দেখায় না। সা'দী বলেন, এরপর তিনি সাথীকে জানান, ধন আর সন্তান কম হলেও আল্লাহর দেওয়া ঈমান ও ইসলামই আসল নিয়ামত, বাকি সব হারিয়ে যেতে পারে। এ লেখা আরও একটু যোগ করতে চায়। আয়াতটি দারিদ্র্যকে দারিদ্র্য বলেই মহিমা দেয় না, অভাবী কাউকে অভাব লুকাতেও বলে না। এই বিশ্বাস বুকে রেখেও মানুষ কাজ খুঁজতে পারে, সাহায্য চাইতে পারে, আরও ভালো কিছুর আশা করতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First to a Friend, Then Alone",
+          "bn": "আগে বন্ধুকে, পরে একা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di describes the man as advising his companion, and Ibn Kathir hears rebuke in the speech as well. His manner in this verse is worth copying, and that is this article's own reading. He had been told he had less (18:34). He disagrees openly, yet he sends no boast back. He does not pretend to agree, and he does not need an insult to make his point. For the length of this verse he speaks only of his Lord and of himself.",
+            "bn": "সা'দীর বর্ণনায় মানুষটি সাথীকে উপদেশ দিচ্ছেন, ইবন কাসীর সেখানে ভর্ৎসনাও শোনেন। এ আয়াতে তাঁর বলার ধরনটা শেখার মতো, আর এ পাঠ এই লেখার নিজের। তাঁকে শোনানো হয়েছিল, তাঁর আছে কম (১৮:৩৪)। তিনি খোলাখুলি দ্বিমত জানান, কিন্তু পাল্টা বড়াই করেন না। একমত হওয়ার ভান করেন না, আবার নিজের কথা বোঝাতে অপমানেরও দরকার পড়ে না তাঁর। এই আয়াতটুকু জুড়ে তিনি বলেন কেবল তাঁর রবের কথা আর নিজের কথা।"
+          },
+          {
+            "en": "Among the commentaries read here, only al-Alusi sets a report beside this verse itself. What it contains, he says, is a noble remembrance, and he relays from Ibn Abi Hatim that the Prophet ﷺ taught Asma' bint 'Umays (RA) similar words for times of distress. Abu Dawud has such a report from her (1525) and gives it no grading. It does not mention this verse, and its wording is given in the reflection on 10:12. This article hears a likeness: my Lord, and no partner. A confession made here in front of a friend can also be said alone, when something has gone wrong.",
+            "bn": "এখানে পড়া তাফসীরগুলোর মধ্যে শুধু আলূসীই খোদ এ আয়াতের পাশে একটি বর্ণনা রাখেন। তিনি বলেন, আয়াতটিতে আছে এক মহান জিকির। তারপর ইবন আবী হাতিমের সূত্রে জানান, নবী ﷺ আসমা বিনতে উমাইস (রাঃ)-কে কষ্টের সময়ের জন্য এর কাছাকাছি কিছু কথা শিখিয়েছিলেন। আবু দাউদে তাঁর কাছ থেকে এমন একটি হাদীস আছে (১৫২৫), সংকলক এর কোনো মান উল্লেখ করেননি। হাদীসটিতে এ আয়াতের কথা নেই, আর এর ভাষ্য দেওয়া আছে ১০:১২ আয়াতের আলোচনায়। এ লেখা দুটোর মধ্যে একটা মিল শোনে: আমার রব, আর কোনো শরিক নেই। এখানে যে স্বীকারোক্তি বন্ধুর সামনে, বিপদের সময় একা বসেও তা বলা যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "18:40": {
     "sections": [
       {
