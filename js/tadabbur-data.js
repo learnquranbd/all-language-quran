@@ -81297,6 +81297,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you differ over the religion, search your heart for envy before you search for an answer, and leave the final judgement to Allah, who has set its time.",
     "lessonBn": "দ্বীনের কোনো বিষয়ে মতভেদ হলে জবাব খোঁজার আগে নিজের অন্তরে হিংসা আছে কি না খুঁজে দেখুন, আর চূড়ান্ত ফয়সালা আল্লাহর হাতে ছেড়ে দিন। তার সময় তিনিই ঠিক করে রেখেছেন।"
+  },
+  "18:12": {
+    "reflectionEn": "They went in praying, and they slept. Then, after years they never felt, We raised them. The verse does not stop to describe a yawn or a shaft of light. It turns at once to a question: of the two parties, whose count of that time would stand? It does not say who the two were, and it does not say who won. I know that kind of argument, two sides, each sure of its figure. Allah says 'that We might know', yet He already knew; the waking brings it into the open. So I can look into things honestly, and still accept that I may turn out to be wrong. And I can ask what the years were for, not only how many they were.",
+    "reflectionBn": "দোয়া করতে করতে তারা গুহায় ঢুকেছিল, তারপর ঘুম। কত বছর কেটে গেল, তারা টেরও পেল না। এরপর আল্লাহ তাদের তুলে দাঁড় করালেন। চোখ মেলার দৃশ্য বা গুহায় আলো পড়ার কথা এ আয়াতে নেই। সোজা একটা প্রশ্ন আসে: দুই দলের মধ্যে সময়ের হিসাব কাদেরটা টিকবে? দল দুটি কারা, আয়াত তা বলে না। কারা জিতল, তাও বলে না। এমন তর্ক আমার চেনা। দুই পক্ষ, আর নিজের সংখ্যা নিয়ে দুই পক্ষই নিশ্চিত। আল্লাহ বলেন 'যাতে আমি জানি', অথচ তিনি আগে থেকেই জানতেন। এই জাগানোয় বিষয়টি প্রকাশ্যে আসে। তাই আমি সৎভাবে খোঁজ নিতে পারি, আবার আমার ভুল হতে পারে সে কথাও মেনে নিতে পারি। আর শুধু কত বছর গেল তা নয়, বছরগুলো কিসের জন্য ছিল, সে প্রশ্নও করতে পারি।",
+    "pointsEn": [
+      "In which argument am I defending a figure or a detail that I have never really checked?",
+      "When I look into a question, do I want to find out what is true, or to find out that I was right?",
+      "Which stretch of my life passed without my noticing, and what did Allah carry me through in it?",
+      "When I wake each morning, do I think of it as something I did, or as being raised once more?",
+      "What did a long wait of mine bring to light that I could not have seen if it had never ended?"
+    ],
+    "pointsBn": [
+      "কোন তর্কে আমি এমন একটা সংখ্যা বা খুঁটিনাটি আঁকড়ে আছি, যা কখনো ঠিকমতো যাচাই করিনি?",
+      "কোনো প্রশ্নের খোঁজে নামলে আমি কি সত্যটা জানতে চাই, নাকি জানতে চাই যে আমিই ঠিক ছিলাম?",
+      "জীবনের কোন সময়টা আমার অজান্তেই পার হয়ে গেল, আর তার ভেতর দিয়ে আল্লাহ আমাকে কীভাবে পার করে আনলেন?",
+      "রোজ সকালে ঘুম ভাঙলে আমি কি ভাবি নিজেই উঠলাম, নাকি ভাবি আমাকে আরেকবার তোলা হলো?",
+      "আমার কোনো দীর্ঘ অপেক্ষা শেষ হওয়ার পর এমন কী সামনে এল, যা অপেক্ষা না ফুরালে দেখতেই পেতাম না?"
+    ],
+    "lessonEn": "Look into a disputed matter with honesty and patience, hold your own reckoning lightly, and let what comes to light turn you toward the power and mercy of Allah.",
+    "lessonBn": "যে বিষয়ে মতভেদ আছে, সততা আর ধৈর্য নিয়ে তার খোঁজ নিন। নিজের হিসাবকে শেষ কথা ভাববেন না। আর যা সামনে আসে, তা যেন আপনাকে আল্লাহর কুদরত ও রহমতের দিকে ফেরায়।"
   }
 };
 

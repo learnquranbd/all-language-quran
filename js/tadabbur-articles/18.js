@@ -1211,6 +1211,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "An End to the Sleep",
+          "bn": "যেখানে ঘুমের শেষ"
+        },
+        "p": [
+          {
+            "en": "Thumma ba'athnahum li-na'lama ayyu l-hizbayni ahsa lima labithu amada: then We raised them, that We might know which of the two parties reckoned, or best reckoned, the length of time they had stayed. The verse is nine Arabic words. The verse before, 18:11, laid a sleep over the youths for a number of years; this verse opens with thumma, then, and ends that sleep. The talk inside the cave, the guess and the errand into town are told at 18:19. Here we have only the act, and what it was to bring out.",
+            "bn": "সুম্মা বাআসনাহুম লিনা'লামা আইয়ুল হিযবাইনি আহসা লিমা লাবিসূ আমাদা: তারপর আমি তাদের জাগালাম, যাতে জানি দুই দলের মধ্যে কারা তাদের অবস্থানের সময়টা হিসাব করেছে, কিংবা বেশি ভালো হিসাব করেছে। আরবিতে আয়াতটি নয়টি শব্দের। আগের আয়াত ১৮:১১ যুবকদের উপর কয়েক বছরের ঘুম নামিয়েছিল। এ আয়াত শুরু হয় 'সুম্মা' দিয়ে, মানে তারপর, আর সেই ঘুমের ইতি টানে। গুহার ভেতরের কথাবার্তা, তাদের অনুমান আর শহরে লোক পাঠানোর কথা আছে ১৮:১৯ আয়াতে। এখানে আছে শুধু জাগানোর কাজটা, আর তা থেকে কী সামনে আসবে সে কথা।"
+          },
+          {
+            "en": "At-Tabari ties the two verses together: after Allah had struck upon their ears in the cave for a number of years, He raised these youths who had taken shelter there from their sleep. Ibn Kathir, too, speaks of that sleep of theirs, and he already looks ahead, to the one who went out with their dirhams to buy food, as he will explain in its place. His abridged commentary takes 18:9 to 18:12 as the story told in brief, before the detail. So the short telling ends on this verse, and it ends with a question about time.",
+            "bn": "তাবারী দুই আয়াতকে এক সুতায় গাঁথেন: গুহায় কয়েক বছর ধরে কানের উপর ঘুম চাপিয়ে রাখার পর আল্লাহ সেখানে আশ্রয় নেওয়া এই যুবকদের নিদ্রা থেকে তুললেন। ইবন কাসীরও তাদের সেই ঘুমের কথা বলেন, আর তখনই সামনের দিকে তাকান: তাদের একজন দিরহাম নিয়ে খাবার কিনতে বেরিয়েছিল, যার ব্যাখ্যা তিনি যথাস্থানে দেবেন। তাঁর সংক্ষিপ্ত তাফসীরে ১৮:৯ থেকে ১৮:১২ হলো কাহিনির সংক্ষেপ, বিস্তারিত আসে পরে। তাই ছোট বিবরণটি এ আয়াতেই শেষ হয়, আর শেষ হয় সময় নিয়ে এক প্রশ্নে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word, Two Risings",
+          "bn": "এক শব্দে দুই রকম ওঠা"
+        },
+        "p": [
+          {
+            "en": "Al-Muyassar gives the plain sense of ba'athnahum: We woke them from their sleep. Al-Qurtubi looks at the word itself. Whoever is brought to life, or is made to rise from his sleep, is called mab'uth, a person who has been raised, because until then he had been kept from rousing himself and from acting freely. The dead and the sleeper share the word, and he gives a single reason for both: someone who was held back is let go.",
+            "bn": "মুয়াসসার 'বাআসনাহুম' কথাটির সোজা অর্থ দেয়: আমি তাদের ঘুম থেকে জাগালাম। কুরতুবী শব্দটিকেই খুঁটিয়ে দেখেন। যাকে জীবিত করা হয়, কিংবা ঘুম থেকে তোলা হয়, তাকে বলা হয় মাবঊস, অর্থাৎ যাকে ওঠানো হয়েছে। কারণ ততক্ষণ সে নিজে জেগে উঠতে বা স্বাধীনভাবে কিছু করতে পারছিল না। মৃত আর ঘুমন্ত দুজনের জন্যই শব্দটি এক, আর তাঁর দেওয়া কারণও এক: যে আটকে ছিল, তাকে ছেড়ে দেওয়া হলো।"
+          },
+          {
+            "en": "The Qur'an itself uses the verb both ways. In 6:60 Allah takes people by night and then raises them by day; in 58:6 He raises them all together and tells them what they did. The comparison is ours, not a commentator's. The tie between the youths' waking and the raising of the dead is drawn openly in 18:21, and the reflection there follows it. One small observation here is also ours. The verse does not say that they woke. It says We raised them.",
+            "bn": "কুরআন নিজেও ক্রিয়াটি দুভাবেই ব্যবহার করে। ৬:৬০ আয়াতে আল্লাহ রাতে ঘুমের মধ্যে মানুষকে নিয়ে নেন, তারপর দিনে তাদের জাগিয়ে তোলেন। ৫৮:৬ আয়াতে তিনি সবাইকে একসঙ্গে ওঠাবেন, আর তারা কী করেছিল তা জানিয়ে দেবেন। তুলনাটা আমাদের, কোনো তাফসীরকারের নয়। যুবকদের জেগে ওঠা আর মৃতদের পুনরুত্থানের সম্পর্ক খোলাখুলি এসেছে ১৮:২১ আয়াতে, সেখানকার আলোচনায় তা আছে। এখানে ছোট্ট একটা কথা খেয়াল করি, এটিও আমাদের নিজেদের। আয়াত বলে না যে তারা জেগে উঠল। বলে, আমি তাদের জাগালাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known Before, Now Seen",
+          "bn": "আগেই জানা, এবার প্রকাশ্য"
+        },
+        "p": [
+          {
+            "en": "Li-na'lama: that We might know. A reader may pause here, since nothing is hidden from Allah, and the commentators pause too. Al-Qurtubi says the phrase expresses a thing's coming out into existence and its being witnessed. That, he says, follows the way the Arabs speak, and the sense is: that We might know it as something existing. Allah, he adds, already knew which of the two parties had reckoned the term.",
+            "bn": "লিনা'লামা: যাতে আমি জানি। আল্লাহর কাছে তো কিছুই গোপন নেই, তাই পাঠক এখানে একটু থামতে পারেন। তাফসীরকারেরাও থেমেছেন। কুরতুবী বলেন, কথাটি বোঝায় বিষয়টির অস্তিত্বে বেরিয়ে আসা আর তা প্রত্যক্ষ হওয়া। তাঁর মতে এটা আরবদের কথা বলার ধরনেই বলা, আর অর্থ হলো: যাতে আমি তা ঘটে যাওয়া বিষয় হিসেবে জানি। তিনি যোগ করেন, দুই দলের মধ্যে কারা সময়টা হিসাব করেছে, আল্লাহ তা আগে থেকেই জানতেন।"
+          },
+          {
+            "en": "Al-Baghawi says it in two words, 'ilm al-mushahada, the knowledge of witnessing, and al-Jalalayn explains it in the same way. Others bring people into the sentence. Al-Muyassar reads: so that We may show people what We knew from eternity, and it becomes clear which of the two disputing groups was more exact. At-Tabari goes further still: so that My servants may look, and come to know by inquiry, which of the two groups was nearer the mark. In his wording it is the servants who come to know.",
+            "bn": "বাগাভী দুই শব্দে বলেন, ইলমুল মুশাহাদা, অর্থাৎ প্রত্যক্ষ করার জ্ঞান। জালালাইনও একইভাবে ব্যাখ্যা করে। অন্যরা বাক্যটিতে মানুষকেও আনেন। মুয়াসসারের ভাষায়: যাতে অনাদিকাল থেকে আমি যা জানি তা মানুষের সামনে প্রকাশ করি, আর বিবাদরত দুই দলের মধ্যে কাদের হিসাব বেশি নিখুঁত তা আলাদা হয়ে যায়। তাবারী আরও এগিয়ে যান: যাতে আমার বান্দারা দেখে, আর খোঁজ নিয়ে জানতে পারে, দুই দলের মধ্যে কারা সঠিকের বেশি কাছে। তাঁর কথায় জানার কাজটা বান্দাদের।"
+          },
+          {
+            "en": "Two explanations stand, then. One keeps the knowing with Allah and speaks of the moment when what He knew has happened and is seen. The other speaks of what becomes known to people. In neither does Allah learn something He had not known: al-Qurtubi says He already knew, and al-Muyassar says He knew from eternity. What is new is the event, and what people come to see through it. We leave the two explanations side by side. Similar wording comes in 2:143 and 47:31, and the reflection on 47:31 sets out more of the early explanations.",
+            "bn": "তাহলে ব্যাখ্যা দাঁড়াল দুটি। একটিতে জানা আল্লাহরই, আর কথাটা সেই মুহূর্তের, যখন তাঁর জানা বিষয়টি ঘটে গেছে এবং দেখা যাচ্ছে। অন্যটিতে কথাটা মানুষের কাছে কী প্রকাশ পেল তা নিয়ে। আগে অজানা ছিল এমন কিছু আল্লাহ নতুন করে জানলেন, এ কথা কোনোটিতেই নেই। কুরতুবী বলেন, তিনি আগে থেকেই জানতেন; মুয়াসসার বলে, তিনি জানেন অনাদিকাল থেকে। নতুন হলো ঘটনাটি, আর তার ভেতর দিয়ে মানুষ যা দেখতে পায় তা। ব্যাখ্যা দুটি আমরা পাশাপাশিই রাখলাম। কাছাকাছি শব্দ এসেছে ২:১৪৩ ও ৪৭:৩১ আয়াতে। প্রথম যুগের আরও ব্যাখ্যা আছে ৪৭:৩১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Parties, Left Unnamed",
+          "bn": "নাম না বলা দুই দল"
+        },
+        "p": [
+          {
+            "en": "Al-hizbayn means the two parties, and the verse says no more about them than that. Al-Qurtubi finds the apparent sense in the story itself. One party is the youths, because they supposed that they had stayed only a little while. The other is the people of the city in whose time they were raised, because those people had the date of the youths' affair. This, he says, is what the majority of commentators hold.",
+            "bn": "আল-হিযবাইন মানে দুটি দল। এর বেশি আয়াত তাদের সম্পর্কে কিছু বলে না। কুরতুবী কাহিনির ভেতর থেকেই আয়াতের বাহ্যিক অর্থটি নেন। একটি দল যুবকেরা নিজেরাই, কারণ তারা ভেবেছিল অল্প সময়ই থেকেছে। আরেক দল সেই শহরের মানুষ, যাদের যুগে যুবকদের জাগানো হয়েছিল, কারণ যুবকদের ঘটনার তারিখ তাদের কাছে ছিল। তিনি বলেন, অধিকাংশ তাফসীরকারের মত এটাই।"
+          },
+          {
+            "en": "He records others beside it. A group said the two were both parties of disbelievers, who differed over the length of the stay; it was also said that both were parties of believers. At-Tabari begins elsewhere. It has been mentioned, he says, that those who differed were some of the youths' own people, and he brings this from Mujahid. Among those he reports, some said that both parties were disbelievers, and some said that one was Muslim and the other disbelieving.",
+            "bn": "এর পাশে তিনি অন্য মতও লেখেন। একদল বলেছেন, দুটি দলই কাফিরদের, অবস্থানের সময় নিয়ে তাদের মতভেদ হয়েছিল। আবার এও বলা হয়েছে, দুটি দলই মুমিনদের। তাবারী শুরু করেন অন্য জায়গা থেকে। তিনি বলেন, উল্লেখ করা হয়েছে যে মতভেদ করেছিল যুবকদের নিজেদের জাতিরই কিছু লোক। কথাটি তিনি মুজাহিদ থেকে আনেন। যাদের মত তিনি শোনান, তাদের কেউ বলেছেন দুটি দলই কাফির ছিল, আর কেউ বলেছেন একটি মুসলিম, অন্যটি কাফির।"
+          },
+          {
+            "en": "The remaining commentaries mark the parties by their dispute and not by their faith. Al-Baghawi says the people of the town argued over how long the youths had stayed in the cave. Ibn Kathir says only: those who differed about them. Al-Muyassar speaks of two groups disputing whether it was a day, part of a day, or a long time. We leave each view with its holder. The verse could have named the parties, and it did not.",
+            "bn": "বাকি তাফসীরগুলো দল দুটিকে চেনায় তাদের বিবাদ দিয়ে, ঈমান দিয়ে নয়। বাগাভী বলেন, যুবকেরা গুহায় কতকাল ছিল তা নিয়ে জনপদের লোকেরা তর্ক করেছিল। ইবন কাসীর শুধু বলেন, তাদের ব্যাপারে যারা মতভেদ করেছিল। মুয়াসসার দুটি দলের কথা বলে, যাদের বিবাদ ছিল সময়টা একদিন, দিনের কিছু অংশ, নাকি দীর্ঘ কাল। প্রতিটি মত আমরা তার প্রবক্তার কাছেই রেখে দিলাম। আয়াত চাইলে দল দুটির পরিচয় দিতে পারত, দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qatada Gives Neither the Prize",
+          "bn": "কাতাদার চোখে জয়ী কেউ নয়"
+        },
+        "p": [
+          {
+            "en": "One early voice steps back from the contest. Qatada says, in the report at-Tabari gives with his chain, that neither of the two groups had any knowledge of it, not the disbelievers among them and not the believers. He hears faith on one side and denial on the other, and still he does not hand the right number to the faithful. In our own reading, his remark keeps two things apart: to be right about Allah is one matter, and to be right about a count of years is another.",
+            "bn": "প্রথম যুগের একটি কণ্ঠ এই প্রতিযোগিতা থেকে সরে দাঁড়ায়। তাবারী সনদসহ কাতাদার কথা আনেন: দুই দলের কারও কাছেই এর জ্ঞান ছিল না, না তাদের কাফিরদের কাছে, না তাদের মুমিনদের কাছে। তিনি এক পাশে ঈমান আর অন্য পাশে অস্বীকার দেখেন, তবু সঠিক সংখ্যাটা ঈমানদারদের হাতে তুলে দেন না। আমাদের পাঠে তাঁর কথা দুটি জিনিসকে আলাদা রাখে। আল্লাহ সম্পর্কে সঠিক হওয়া এক কথা, বছরের হিসাবে সঠিক হওয়া আরেক কথা।"
+          },
+          {
+            "en": "The verse asks which, and announces no winner. The surah comes back to the matter later: in 18:19 the youths hand the length of their stay to their Lord, who knows it best, and the years are put into a number in 18:25, where the reflection also takes up whose statement that number is. As for the disbelievers some commentators mention here, they mean people of an age long past. The verse blames no one for counting, and it licenses nothing against any living person or community.",
+            "bn": "আয়াত প্রশ্ন করে কোন দল, কিন্তু বিজয়ীর নাম ঘোষণা করে না। সূরা পরে আবার এ প্রসঙ্গে ফেরে। ১৮:১৯ আয়াতে যুবকেরা অবস্থানের হিসাব ছেড়ে দেয় তাদের রবের কাছে, যিনি তা সবচেয়ে ভালো জানেন। বছরের সংখ্যা আসে ১৮:২৫ আয়াতে, আর সংখ্যাটা কার কথা সে আলোচনাও সেখানেই। কোনো কোনো তাফসীরকার এখানে যে কাফিরদের কথা বলেন, তারা বহু আগের এক যুগের মানুষ। গোনার জন্য আয়াত কাউকে দোষ দেয় না। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতিও এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept Count, or Counted Better",
+          "bn": "হিসাব রাখল, নাকি ভালো রাখল"
+        },
+        "p": [
+          {
+            "en": "Ahsa can be taken in two ways. Al-Qurtubi states that it is a past-tense verb, so the question is which of the two parties reckoned the time. Al-Jalalayn says it is on the pattern af'al, the form Arabic uses to compare, and means more precise, so the question is which of the two was the better at reckoning. Other glosses are worded as comparisons, though their authors do not name the form: at-Tabari says nearer the mark, al-Muyassar more exact in counting, al-Baghawi better at retaining how long they had stayed.",
+            "bn": "'আহসা' শব্দটি দুভাবে নেওয়া যায়। কুরতুবী বলেন, এটি অতীত কালের ক্রিয়া। তাহলে প্রশ্ন হলো, দুই দলের মধ্যে কারা সময়টা হিসাব করেছে। জালালাইন বলে, শব্দটি 'আফআল' ওজনের, আরবিতে তুলনা বোঝাতে যে রূপ আসে, আর অর্থ অধিক নিখুঁত। তাহলে প্রশ্ন হলো, হিসাবে কারা বেশি ভালো। অন্য কয়েকটি ব্যাখ্যার ভাষাও তুলনার, যদিও লেখকেরা শব্দের গঠন নিয়ে কিছু বলেননি। তাবারী বলেন সঠিকের বেশি কাছে, মুয়াসসার বলে গণনায় বেশি নিখুঁত, আর বাগাভী বলেন অবস্থানের সময়টা যারা বেশি ভালো মনে রেখেছে।"
+          },
+          {
+            "en": "Al-Qurtubi relays Ibn 'Atiyya on the difficulty in the second way. The comparative is not formed from a four-letter verb except in rare cases, and ahsa is a four-letter verb. A reply can be made, the passage goes on: such forms have become many, as when people say of someone, how freely he gives wealth. We leave both ways standing. In our own words, the difference is this: in the first, the question is who kept the count; in the second, whose count came closer.",
+            "bn": "দ্বিতীয় পথের অসুবিধা নিয়ে কুরতুবী ইবন আতিয়্যার কথা আনেন। চার অক্ষরের ক্রিয়া থেকে তুলনার রূপ হয় না, হলেও তা বিরল, আর 'আহসা' চার অক্ষরেরই ক্রিয়া। তবে এর জবাবও দেওয়া যায়, আলোচনাটি এগোয় এভাবে: এমন রূপ অনেক হয়ে গেছে, যেমন লোকে কারও সম্পর্কে বলে, কী উদার হাতে সে সম্পদ দেয়! আমরা দুটি পথই খোলা রাখলাম। আমাদের নিজেদের ভাষায় তফাতটা এই: প্রথম পথে প্রশ্ন হলো হিসাবটা কারা রেখেছে, দ্বিতীয় পথে কাদের হিসাব সঠিকের বেশি কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far the Time Ran",
+          "bn": "সময় গড়াল কত দূর"
+        },
+        "p": [
+          {
+            "en": "The last word, amad, drew more than one gloss. Ibn 'Abbas (RA), in at-Tabari's chain, says: far off. Mujahid says: a number. At-Tabari's own opening gloss is ghaya, the end a thing runs to, and al-Baghawi gives that first and Mujahid's after it. Ibn Kathir lists number and end, each under 'it is said', and supports the second. Al-Qurtubi remarks that Mujahid was explaining the sense by way of approximation.",
+            "bn": "শেষ শব্দ 'আমাদ'-এর ব্যাখ্যা এসেছে একাধিক। তাবারীর সনদে ইবন আব্বাস (রাঃ) বলেন: দূরবর্তী। মুজাহিদ বলেন: সংখ্যা। তাবারী নিজে শুরুতেই অর্থ করেন 'গায়াহ', মানে যে শেষ সীমা পর্যন্ত কোনো কিছু গড়ায়। বাগাভীও আগে এই অর্থ দেন, পরে মুজাহিদেরটা। ইবন কাসীর 'বলা হয়েছে' বলে সংখ্যা ও শেষ সীমা দুটোই আনেন, আর দ্বিতীয়টির পক্ষে প্রমাণ দেন। কুরতুবীর মন্তব্য, মুজাহিদ আসলে কাছাকাছি একটা অর্থ দিয়ে বুঝিয়েছেন।"
+          },
+          {
+            "en": "The proof is a line of poetry. At-Tabari names an-Nabigha, and Ibn Kathir cites the same half-line without a name: \"as the fine horse outruns, when it has reached the amad\" (our translation). There the amad is the point where the race ends. The Qur'an has the word in three other verses; in 3:30 a soul will wish for amadan ba'idan, a great distance, between itself and the evil it did. That last comparison is ours. Heard this way, the two parties were asking how far the sleep had run.",
+            "bn": "প্রমাণটি একটি কবিতার চরণ। তাবারী কবির নাম বলেন, নাবিগা। ইবন কাসীর নাম ছাড়াই একই অর্ধেক চরণ আনেন: \"যেমন এগিয়ে যায় তেজি ঘোড়া, যখন সে আমাদে পৌঁছে যায়\" (আমাদের অনুবাদ)। সেখানে আমাদ হলো দৌড় যেখানে শেষ হয়। কুরআনে শব্দটি আরও তিনটি আয়াতে আছে। ৩:৩০ আয়াতে মানুষ চাইবে, তার আর তার করা মন্দ কাজের মাঝখানে যদি 'আমাদান বাঈদা', বিরাট এক দূরত্ব থাকত। শেষের এই তুলনা আমাদের। এভাবে শুনলে দুই দলের প্রশ্নটা ছিল, ঘুমটা কত দূর গড়িয়েছে।"
+          },
+          {
+            "en": "Where this word belongs in the sentence is a question for grammarians, but at-Tabari puts his two answers in plain words. Joined to ahsa, it gives: which of the two parties was nearer the mark in number, for the length of their stay. Joined to labithu, they stayed, it gives: which of the two parties reckoned an end to their staying. He holds the first to be the sounder, because the commentators' explanation came with it. To our ear both ask the same plain thing: how long was it?",
+            "bn": "বাক্যে শব্দটি কার সঙ্গে যুক্ত, তা ব্যাকরণবিদদের প্রশ্ন। তবে তাবারী তাঁর দুটি উত্তরই সহজ কথায় বুঝিয়ে দেন। 'আহসা'-র সঙ্গে যুক্ত হলে অর্থ: তাদের অবস্থানের পরিমাণ নিয়ে দুই দলের মধ্যে কাদের সংখ্যা সঠিকের বেশি কাছে। 'লাবিসূ' (তারা অবস্থান করেছিল) ক্রিয়ার সঙ্গে যুক্ত হলে অর্থ: দুই দলের মধ্যে কারা তাদের অবস্থানের শেষ সীমা হিসাব করেছে। প্রথমটিকেই তিনি বেশি সঠিক মনে করেন, কারণ তাফসীরকারদের ব্যাখ্যা সেভাবেই এসেছে। আমাদের কানে দুটিতেই একই সোজা প্রশ্ন: সময়টা কত ছিল?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If They Had Slept On",
+          "bn": "ঘুম যদি আর না ভাঙত"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di asks what there was to gain from all this, and he ties the verse to 18:19, where the youths are raised to question each other. In knowing how long they stayed, he says, there is exactness in reckoning, and there is recognition of the perfection of Allah's power, His wisdom and His mercy. Had they gone on sleeping, nothing of this would have come to light from their story.",
+            "bn": "এসব জেনে লাভ কী, সা'দী সেদিকে নজর দেন। আয়াতটিকে তিনি মেলান ১৮:১৯ আয়াতের সঙ্গে, যেখানে যুবকদের জাগানো হয় পরস্পরকে জিজ্ঞেস করার জন্য। তিনি বলেন, তারা কতকাল ছিল তা জানার মধ্যে আছে হিসাবের যথার্থতা। আর আছে আল্লাহর পরিপূর্ণ কুদরত, হিকমত ও রহমতের পরিচয়। তারা যদি ঘুমিয়েই থাকত, তাদের কাহিনির এসব কিছুই জানা যেত না।"
+          },
+          {
+            "en": "His last sentence changes how the waking looks. The sleep of 18:11 had already sheltered the youths, and it would have sheltered them just as well had it never ended, but no one would have known. The waking opened a hidden mercy to other eyes. That sits close to at-Tabari's gloss, in which servants look and learn by inquiry. These thoughts on as-Sa'di's words, and the joining of the two, are ours. On this view the count is a way in: people ask how many years, and are led to ask who kept the sleepers through them.",
+            "bn": "তাঁর শেষ কথাটিতে জাগরণের চেহারা বদলে যায়। ১৮:১১ আয়াতের ঘুম যুবকদের আগেই আশ্রয় দিয়েছিল। সে ঘুম কোনোদিন না ভাঙলেও আশ্রয় থাকত, কিন্তু কেউ জানতে পারত না। জেগে ওঠার ফলে লুকানো এক রহমত অন্যদের চোখের সামনে এল। তাবারীর ব্যাখ্যার সঙ্গে এর মিল আছে, সেখানে বান্দারা দেখে আর খোঁজ নিয়ে জানে। সা'দীর কথা নিয়ে এই ভাবনা, আর দুটি কথা এভাবে মেলানো, আমাদের। এভাবে দেখলে হিসাবটা একটা দরজা। মানুষ জিজ্ঞেস করে কত বছর, তারপর ভাবতে বসে, এত বছর ঘুমন্তদের আগলে রাখলেন কে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Counted, and They Forgot",
+          "bn": "তিনি গুনে রেখেছেন, মানুষ ভুলেছে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here explains this verse by a hadith. Ma'arif al-Qur'an, on 18:11 and 18:12 together, gathers reports about the place and the period and then says that the understanding of no verse depends on them; more of that is in the reflection on 18:11. The same restraint suits this verse. It tells us that there were two parties and a question between them, and it keeps back their names and their result.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই কোনো হাদীস দিয়ে এ আয়াতের ব্যাখ্যা করে না। মাআরিফুল কুরআন ১৮:১১ ও ১৮:১২ আয়াত একসঙ্গে নিয়ে স্থান আর কাল সম্পর্কে নানা বর্ণনা জড়ো করে। তারপর বলে, কোনো আয়াত বোঝা এগুলোর উপর নির্ভর করে না। এ নিয়ে আরও কথা আছে ১৮:১১ আয়াতের আলোচনায়। একই সংযম এ আয়াতেও মানায়। আয়াত জানায়, দুটি দল ছিল আর তাদের মাঝে একটি প্রশ্ন ছিল। তাদের পরিচয় আর ফলাফল জানায় না।"
+          },
+          {
+            "en": "What remains can be turned on ourselves, and the turning is ours. The youths lost their years in sleep, and the verse does not blame them for it. A reader may have lost years too, to illness, prison or grief, or to a sleep they cannot control. Nothing here blames that reader either. The verb ahsa returns in 58:6, where Allah has reckoned what people did while they forgot it, and in 72:28, where He has reckoned everything by number. Two parties may argue over a stretch of time and both be unsure. The days we cannot account for are still known to Him.",
+            "bn": "যা থাকে তা নিজেদের দিকেও ফেরানো যায়, আর এই ফেরানোটা আমাদের। যুবকদের বছরগুলো ঘুমের মধ্যে চলে গিয়েছিল, আয়াত সেজন্য তাদের দোষ দেয় না। কোনো পাঠকেরও হয়তো বছর হারিয়ে গেছে অসুখে, কারাগারে বা শোকে, কিংবা এমন ঘুমে যা তাঁর নিয়ন্ত্রণে নেই। এখানে তাঁকেও দোষ দেওয়ার কিছু নেই। 'আহসা' ক্রিয়াটি আবার আসে ৫৮:৬ আয়াতে: মানুষ যা করেছিল আল্লাহ তা গুনে রেখেছেন, আর তারা তা ভুলে গেছে। আসে ৭২:২৮ আয়াতেও, সেখানে তিনি সবকিছু সংখ্যায় গুনে রেখেছেন। কোনো একটা সময় নিয়ে দুই দল তর্ক করতে পারে, দুই দলই অনিশ্চিত থাকতে পারে। যে দিনগুলোর হিসাব আমরা দিতে পারি না, সেগুলোও তাঁর জানা।"
+          }
+        ]
+      }
+    ]
+  },
   "18:13": {
     "sections": [
       {
