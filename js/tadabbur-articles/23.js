@@ -291,6 +291,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Warning Set Among Virtues",
+          "bn": "গুণের তালিকায় এক সতর্কবাণী"
+        },
+        "p": [
+          {
+            "en": "Fa-mani btagha wara'a dhalika fa-ula'ika humu l-'adun: but whoever seeks beyond that, then those are the transgressors. The surah opens by declaring the believers successful (23:1) and then draws them trait by trait, from humility in prayer (23:2) to the careful keeping of prayer (23:9). In the middle of that portrait stands this sentence of seven words, and it describes someone else. The other lines from 23:2 to 23:9 speak of what the successful do, or of why no blame reaches them. Here the subject is the person who steps outside the picture.",
+            "bn": "ফামানিবতাগা ওয়ারাআ যালিকা ফাউলাইকা হুমুল আদূন: আর যে এর বাইরে কিছু খোঁজে, তারাই সীমালঙ্ঘনকারী। সূরার শুরুতেই ঘোষণা আসে, মুমিনরা সফল (২৩:১)। তারপর এক এক করে তাদের গুণ আঁকা হয়, নামাযের বিনয় (২৩:২) থেকে নামাযের যত্ন (২৩:৯) পর্যন্ত। সেই ছবির মাঝখানে সাতটি শব্দের এই বাক্য, আর এটি বলছে অন্য কারও কথা। ২৩:২ থেকে ২৩:৯ পর্যন্ত বাকি আয়াতগুলো জানায় সফল মানুষেরা কী করে, কিংবা কেন তাদের উপর দোষ আসে না। এই আয়াত জানায় তার কথা, যে ছবিটার বাইরে পা রাখে।"
+          },
+          {
+            "en": "It leans on the two verses before it. 23:5 names the guarding of chastity, and 23:6 names where no blame falls; both, with the history behind the second phrase of 23:6, are treated in the reflection on 23:6. The same seven words return at 70:31, after the same exception, which is studied at 70:30. This article keeps to what 23:7 itself adds: the seeking, the beyond, and the name given to the one who crosses. It stays with general terms throughout, because the verse does the same.",
+            "bn": "আয়াতটি আগের দুই আয়াতের উপর ভর করে আছে। ২৩:৫ বলে লজ্জাস্থান হেফাজতের কথা, আর ২৩:৬ বলে কোথায় কোনো দোষ নেই। এ দুটির আলোচনা, আর ২৩:৬ আয়াতের দ্বিতীয় অংশের পেছনের ইতিহাস, আছে ২৩:৬ আয়াতের লেখায়। ঠিক এই সাতটি শব্দ আবার আসে ৭০:৩১ আয়াতে, একই ব্যতিক্রমের পরে, যার আলোচনা আছে ৭০:৩০ আয়াতের লেখায়। এখানে থাকছে শুধু ২৩:৭ নিজে যা যোগ করে: খোঁজা, বাইরে যাওয়া, আর যে সীমা পেরোয় তার নাম। আয়াত নিজে সাধারণ ভাষায় কথা বলে, এ লেখাও তা-ই করবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb of Pursuit",
+          "bn": "পেছনে ছোটার কথা"
+        },
+        "p": [
+          {
+            "en": "The commentators explain the verb ibtagha with plain synonyms. At-Tabari says iltamasa, he looked for. Al-Baghawi says iltamasa wa talaba, he looked for and sought. Al-Qurtubi and the Muyassar both use talaba, he sought. None of them describes a passing thought, or a temptation that came unbidden; their words are words of pursuit. The commentators do not spell out what follows from that, but a reader may find both comfort and warning in it. The verse names whoever goes after what lies beyond the bound, not whoever feels a pull and holds back.",
+            "bn": "ইবতাগা ক্রিয়াটির ব্যাখ্যা তাফসীরকারেরা দেন সহজ সমার্থক শব্দে। তাবারী বলেন ইলতামাসা, অর্থাৎ খুঁজল। বাগাভী বলেন ইলতামাসা ওয়া তালাবা, খুঁজল ও চাইল। কুরতুবী আর মুয়াসসার, দুই তাফসীরেই আছে তালাবা, চাইল। হঠাৎ মনে আসা কোনো ভাবনার কথা, বা না ডাকতেই আসা প্রলোভনের কথা তাঁদের কেউ বলেননি। তাঁদের শব্দগুলো পেছনে ছোটার শব্দ। এ থেকে কী দাঁড়ায়, তাফসীরকারেরা তা খুলে বলেননি। তবে পাঠক এতে সান্ত্বনা আর সতর্কতা দুটোই পেতে পারেন। সীমার বাইরের জিনিসের পেছনে যে ছোটে, আয়াত তার কথা বলছে। মনে টান আসার পরও যে নিজেকে থামায়, তার কথা নয়।"
+          },
+          {
+            "en": "The verb itself carries no blame. In 2:187 the same verb is a command: wa-btaghu ma kataba llahu lakum, and seek what Allah has written for you, said to husbands about their wives. What that clause means is discussed at 2:187. Set beside 23:7, the difference lies in what is sought. One person seeks what Allah has written for him; another seeks what lies past what He allowed. The commentaries read here do not draw this comparison; it is offered as a reflection. It suggests that the Qur'an does not condemn wanting. It gives wanting a direction.",
+            "bn": "ক্রিয়াটি নিজে দোষের নয়। ২:১৮৭ আয়াতে এই একই ক্রিয়া এসেছে আদেশ হয়ে: ওয়াবতাগূ মা কাতাবাল্লাহু লাকুম, আল্লাহ তোমাদের জন্য যা লিখে রেখেছেন তা খোঁজো। কথাটি স্বামীদের বলা, স্ত্রীদের প্রসঙ্গে। এর অর্থ কী, সে আলোচনা ২:১৮৭ আয়াতের লেখায়। ২৩:৭ আয়াতের পাশে রাখলে বোঝা যায়, তফাতটা কী খোঁজা হচ্ছে তাতে। একজন খোঁজে আল্লাহ তার জন্য যা লিখেছেন, আরেকজন খোঁজে তাঁর অনুমতির ওপারের জিনিস। এখানে পড়া তাফসীরগুলোতে এই তুলনা নেই, এটি পাঠকের ভাবনা হিসেবে রাখা হলো। এতে মনে হয়, কুরআন চাওয়াকে দোষ দেয় না, চাওয়াকে পথ দেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Than That, or After It",
+          "bn": "'এ ছাড়া', নাকি 'এর পরে'"
+        },
+        "p": [
+          {
+            "en": "Wara'a often means behind, so what does it mean here? Al-Qurtubi answers that it has the sense of siwa, other than, and that it is the object of the verb: whoever seeks something other than the two that the verse before has named. At-Tabari and al-Baghawi also explain it with siwa, and Ibn Kathir and as-Sa'di with ghayr, which comes to the same meaning. The wider range of the word is explored in the reflection on 2:91, where al-Baghawi brings 23:7 as a parallel use.",
+            "bn": "ওয়ারাআ শব্দের চেনা অর্থ পেছনে। তাহলে এখানে এর মানে কী? কুরতুবীর উত্তর, এর অর্থ সিওয়া, অর্থাৎ 'এ ছাড়া অন্য কিছু', আর যা খোঁজা হচ্ছে শব্দটি তাকেই বোঝায়: আগের আয়াতে যে দুইয়ের নাম এসেছে, তার বাইরে যে অন্য কিছু খোঁজে। তাবারী ও বাগাভীও সিওয়া শব্দেই এর ব্যাখ্যা দেন। ইবন কাসীর ও সা'দী বলেন গাইর, যার অর্থ একই দাঁড়ায়। শব্দটির আরও নানা অর্থের আলোচনা আছে ২:৯১ আয়াতের লেখায়, সেখানে বাগাভী একই ব্যবহারের নমুনা হিসেবে ২৩:৭ এনেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi then sets another explanation beside it, from az-Zajjaj: whoever seeks what comes after that. On this reading the thing sought is left unsaid, and wara'a only tells us where it lies. Al-Qurtubi adds that dhalika, that, can point to anything already mentioned, masculine or feminine. He does not choose between the two explanations, and the upshot hardly changes. On the first, the verse says what is sought: something else. On the second, it pictures a limit and a person already looking past it, and leaves what he wants without a name.",
+            "bn": "কুরতুবী এর পাশে যাজ্জাজের আরেকটি ব্যাখ্যা রাখেন: যে এর পরে যা আছে তা খোঁজে। এভাবে পড়লে কী খোঁজা হচ্ছে তা মুখে বলা হয়নি, ওয়ারাআ শব্দটি শুধু জানায় জিনিসটা কোথায়। কুরতুবী আরও বলেন, যালিকা, অর্থাৎ 'এ', আগে বলা যেকোনো কিছুর দিকে ইশারা করতে পারে, তা পুরুষবাচক হোক বা স্ত্রীবাচক। দুই ব্যাখ্যার কোনোটিকে তিনি বেছে নেননি, আর শেষ কথাটাও তাতে বিশেষ বদলায় না। প্রথম ব্যাখ্যায় আয়াত বলে দেয় কী খোঁজা হচ্ছে: অন্য কিছু। দ্বিতীয়টিতে ফুটে ওঠে একটা সীমা আর তার ওপারে তাকিয়ে থাকা একজন মানুষ। সে কী চায়, তার নাম আয়াত নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Name for Crossing Over",
+          "bn": "সীমা পেরোলে যে নাম"
+        },
+        "p": [
+          {
+            "en": "Who are al-'adun? Al-Qurtubi explains them as those who go past the limit, from 'ada, to pass a limit and leave it behind. At-Tabari says whose limit it is. They are al-'aduna hududa llah, those who overstep the limits of Allah, al-mujawizuna ma ahalla llahu lahum ila ma harrama 'alayhim, who pass from what Allah made lawful for them to what He forbade them. Ibn Zayd, whose saying at-Tabari reports, puts the same movement in fewer words: those who cross from the lawful to the forbidden.",
+            "bn": "আল-আদূন কারা? কুরতুবী বলেন, যারা সীমা ছাড়িয়ে যায়। শব্দটি আদা থেকে, যার অর্থ সীমা পার হয়ে তা পেছনে ফেলে যাওয়া। সীমাটা কার, সে কথা বলেন তাবারী। তারা আল-আদূনা হুদূদাল্লাহ, আল্লাহর সীমা লঙ্ঘনকারী। তারা আল-মুজাওয়িযূনা মা আহাল্লাল্লাহু লাহুম ইলা মা হাররামা আলাইহিম, আল্লাহ তাদের জন্য যা হালাল করেছেন তা পার হয়ে তিনি যা হারাম করেছেন সেদিকে চলে যায়। তাবারীর আনা ইবন যায়দের কথাটি আরও ছোট: যারা হালাল পেরিয়ে হারামের দিকে যায়।"
+          },
+          {
+            "en": "The others agree, and each adds a shade. Ibn Kathir says al-mu'tadun, those who overstep. Al-Baghawi puts another word first: az-zalimun, the wrongdoers, who pass from the lawful to the forbidden. As-Sa'di adds boldness: al-mutajarri'una 'ala maharimi llah, those who dare to approach what Allah has made forbidden. The Muyassar ends with the consequence: such a person has exposed himself to Allah's punishment and displeasure. Taken together they look at a single step from four sides: a line passed, a wrong done, a boldness shown, a danger entered.",
+            "bn": "অন্যরাও একমত, আর প্রত্যেকে একটু করে রং যোগ করেন। ইবন কাসীর বলেন আল-মু'তাদূন, যারা সীমা ছাড়ায়। বাগাভী শুরুতেই আনেন আরেকটি শব্দ: আয-যালিমূন, সেই জালিমরা যারা হালাল পেরিয়ে হারামে যায়। সা'দী যোগ করেন দুঃসাহসের কথা: আল-মুতাজাররিঊনা আলা মাহারিমিল্লাহ, আল্লাহর হারাম করা বিষয়ে যারা দুঃসাহস দেখায়। মুয়াসসার শেষ করে পরিণাম দিয়ে: এমন মানুষ নিজেকে আল্লাহর শাস্তি ও অসন্তোষের সামনে দাঁড় করিয়েছে। সব মিলিয়ে একটিমাত্র পদক্ষেপকে তাঁরা চারটি দিক থেকে দেখান: সীমা পেরোনো, জুলুম করা, দুঃসাহস দেখানো, বিপদে ঢুকে পড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Short Reports in at-Tabari",
+          "bn": "তাবারীর আনা তিনটি ছোট বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari supports his reading with three short reports, each with its chain. In the first, Ibn 'Abbas (RA) says that Allah forbade them with a severe prohibition and then said the words of this verse, and so He named whoever commits zina among the transgressors. In the last, Abu 'Abd ar-Rahman says in a single line that whoever commits zina is a transgressor. Between the two stands Ibn Zayd's saying, quoted above. These are comments from early teachers, not narrations from the Prophet ﷺ, and at-Tabari passes them on without grading them.",
+            "bn": "নিজের ব্যাখ্যার পক্ষে তাবারী তিনটি ছোট বর্ণনা আনেন, প্রতিটি তার সনদসহ। প্রথমটিতে ইবন আব্বাস (রাঃ) বলেন, আল্লাহ তাদের কঠোরভাবে নিষেধ করেছেন, তারপর এই আয়াতের কথাগুলো বলেছেন। এভাবে যে যিনা করে তাকে তিনি সীমালঙ্ঘনকারীদের মধ্যে গুনেছেন। শেষটিতে আবু আবদুর রহমান এক বাক্যে বলেন, যে যিনা করে সে সীমালঙ্ঘনকারী। দুইয়ের মাঝখানে আছে উপরে উল্লেখ করা ইবন যায়দের কথা। এগুলো প্রথম যুগের শিক্ষকদের মন্তব্য, নবী ﷺ থেকে বর্ণিত হাদীস নয়। তাবারী এগুলোর মান নিয়ে কিছু বলেননি।"
+          },
+          {
+            "en": "So two of the three name one plain example, zina, and the other states the principle. At-Tabari meets the same words again at 70:31, and there he closes his comment with a short clause: fa-humu l-malumun, so they are the ones who are blamed. That reaches back across the exception. Those who stayed inside the bound were called ghayru malumin, not blamed (23:6, 70:30). Whoever leaves it takes up the blame that had been lifted from the others. Read with at-Tabari's clause, the two halves of the passage answer each other.",
+            "bn": "তাহলে তিনটির মধ্যে দুটি একটা সোজা উদাহরণ দেয়, যিনা, আর অন্যটি মূল কথাটা বলে। ৭০:৩১ আয়াতে তাবারী একই শব্দগুলো আবার পান, আর সেখানে ব্যাখ্যা শেষ করেন ছোট একটা বাক্যে: ফাহুমুল মালূমূন, কাজেই দোষ তাদেরই। কথাটা ব্যতিক্রম পেরিয়ে পেছনে হাত বাড়ায়। যারা সীমার ভেতরে ছিল, তাদের বলা হয়েছিল গাইরু মালূমীন, তাদের কোনো দোষ নেই (২৩:৬, ৭০:৩০)। যে দোষ তাদের উপর থেকে তুলে নেওয়া হয়েছিল, সীমা ছেড়ে যে বেরোয় সে তা নিজের কাঁধে নেয়। তাবারীর এই বাক্য ধরে পড়লে দুই অংশ একে অন্যের জবাব হয়ে ওঠে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Questions Left to the Jurists",
+          "bn": "যে প্রশ্ন ফকীহদের জন্য"
+        },
+        "p": [
+          {
+            "en": "The commentators state the scope in a line: that refers to the two named in 23:6, and whatever is sought outside them is beyond. Several of them then draw legal conclusions from this breadth. This article does not retell them and gives no list. Not every one of those questions was settled among the scholars, as the reflection on 23:6 shows. They are better put to a teacher who knows the person asking, and the meaning of the verse is whole without them. Its own wording is a single open phrase, whoever seeks beyond that.",
+            "bn": "আয়াতের পরিধি তাফসীরকারেরা এক লাইনেই বলে দেন: 'এ' মানে ২৩:৬ আয়াতে বলা দুটি ক্ষেত্র, আর তার বাইরে যা-ই খোঁজা হোক তা সীমার ওপারে। কথাটা ব্যাপক, তাই তাঁদের কয়েকজন এখান থেকে নানা বিধানও বের করেন। এ লেখা সেসব আবার শোনাবে না, কোনো তালিকাও দেবে না। সব প্রশ্নে আলিমরা একমত ছিলেন না, ২৩:৬ আয়াতের লেখায় তা দেখা যায়। এসব প্রশ্ন এমন শিক্ষকের কাছে নেওয়াই ভালো, যিনি প্রশ্নকারীকে চেনেন। এগুলো ছাড়াও আয়াতের অর্থ পুরো থাকে। আয়াতের নিজের কথা একটাই খোলা বাক্য: যে এর বাইরে কিছু খোঁজে।"
+          },
+          {
+            "en": "One thing must be said plainly. The verse describes whoever seeks past the bound, and it licenses nothing against any living person or community. It names no one. It gives nobody leave to search into another's private life, to guess at it, or to shame anyone with it. Nor is anyone who was forced or abused counted among these transgressors: the verb is about seeking, and as the reflection on 24:33 sets out, the sin lies on whoever did the forcing. The second phrase of 23:6 belongs to the law of a past age, and nothing here permits owning or harming anyone.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। যে সীমার ওপারে কিছু খোঁজে, আয়াত তার বর্ণনা দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। আয়াত কারও নাম নেয় না। অন্যের গোপন জীবন খোঁজা, তা নিয়ে আন্দাজ করা বা কাউকে লজ্জা দেওয়ার সুযোগও কাউকে দেয় না। যার উপর জোর খাটানো বা নির্যাতন করা হয়েছে, সে এই সীমালঙ্ঘনকারীদের মধ্যে পড়ে না। আয়াতের ক্রিয়াটি খোঁজার। আর ২৪:৩৩ আয়াতের লেখায় আছে, গুনাহ তারই যে জোর খাটিয়েছে। ২৩:৬ আয়াতের দ্বিতীয় অংশ বিগত এক যুগের আইনের বিষয়। কাউকে মালিকানায় নেওয়ার বা কষ্ট দেওয়ার কোনো অনুমতি এখানে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Limits These Are",
+          "bn": "সীমাগুলো আসলে কার"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's phrase, the limits of Allah, is the Qur'an's own. In 2:229, amid the rules of divorce, it says: tilka hududu llahi fa-la ta'taduha, these are the limits of Allah, so do not overstep them; and of whoever oversteps them, fa-ula'ika humu z-zalimun, those are the wrongdoers. That ending is built like the ending of 23:7. And when al-Baghawi explains al-'adun here as az-zalimun, he arrives at the very word that closes 2:229. He does not cite that verse; the link is a reader's observation.",
+            "bn": "তাবারীর 'আল্লাহর সীমা' কথাটা কুরআনেরই কথা। ২:২২৯ আয়াতে তালাকের বিধানের মধ্যে বলা হয়েছে: তিলকা হুদূদুল্লাহি ফালা তা'তাদূহা, এগুলো আল্লাহর সীমা, কাজেই তা লঙ্ঘন কোরো না। আর যে তা লঙ্ঘন করে তার সম্পর্কে: ফাউলাইকা হুমুয যালিমূন, তারাই জালিম। এই শেষটুকুর গড়ন ২৩:৭ আয়াতের শেষটুকুর মতোই। বাগাভী যখন এখানে আল-আদূন শব্দের ব্যাখ্যায় বলেন আয-যালিমূন, তখন তিনি ঠিক সেই শব্দে পৌঁছান যা দিয়ে ২:২২৯ শেষ হয়। তিনি ওই আয়াতের কথা তোলেননি, মিলটা পাঠকের চোখে ধরা পড়ে।"
+          },
+          {
+            "en": "65:1 says who is hurt: whoever oversteps the limits of Allah has wronged himself. The commentaries read here do not bring that verse to 23:7; this link too is our own. Read that way, the fence stands for the sake of the people inside it. A line drawn by the Creator of desire is no sign that He despises it, since 23:6 has just said that inside the bound there is no blame at all. What the line does is keep a good thing good. How far a careful person stays from such a line is a question the reflection on 2:187 takes up.",
+            "bn": "ক্ষতিটা কার, সে কথা বলে ৬৫:১: যে আল্লাহর সীমা লঙ্ঘন করে, সে নিজের উপরেই জুলুম করে। এখানে পড়া তাফসীরগুলো ২৩:৭ আয়াতে ওই আয়াতের কথা তোলে না, এই মিলও আমাদের নিজের দেখা। এভাবে পড়লে বোঝা যায়, বেড়াটা দাঁড়িয়ে আছে ভেতরের মানুষগুলোর ভালোর জন্যই। কামনা যিনি সৃষ্টি করেছেন, সীমাও তিনিই টেনেছেন। সীমা টানা মানে তিনি কামনাকে ঘৃণা করেন, এমন নয়। ২৩:৬ তো এইমাত্র বলে এল, সীমার ভেতরে কোনো দোষই নেই। ভালো জিনিসটাকে ভালো রাখাই এই সীমার কাজ। সাবধানী মানুষ এমন সীমা থেকে কতটা দূরে থাকে, সে আলোচনা আছে ২:১৮৭ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Things Kept, One Guarantee",
+          "bn": "দুটি হেফাজত, একটি জামিন"
+        },
+        "p": [
+          {
+            "en": "The commentaries read here record no occasion of revelation for 23:7. The only report raised to the Prophet ﷺ that they bring at this verse is in Ibn Kathir, who himself calls it gharib, with an unknown person in its chain, so it is not retold here. A general narration in Sahih al-Bukhari (6474), from Sahl ibn Sa'd (RA) and not said about this verse, speaks of the same guarding: \"Allah's Messenger (ﷺ) said, 'Whoever can guarantee (the chastity of) what is between his two jaw-bones and what is between his two legs (i.e. his tongue and his private parts), I guarantee Paradise for him.'\"",
+            "bn": "এখানে পড়া তাফসীরগুলোতে ২৩:৭ নাযিলের কোনো বিশেষ উপলক্ষের কথা নেই। এ আয়াতে নবী ﷺ-এর নামে বর্ণিত একটি কথাই শুধু তাঁরা আনেন, সেটি আছে ইবন কাসীরে। তিনি নিজেই একে গরীব বলেছেন, আর এর সনদে আছেন অচেনা একজন। তাই তা এখানে শোনানো হলো না। সহীহ বুখারীতে (৬৪৭৪) সাহল ইবন সা'দ (রাঃ) থেকে একটি সাধারণ হাদীস আছে। এটি এই আয়াত সম্পর্কে বলা নয়, তবে একই হেফাজতের কথা বলে: \"আল্লাহর রাসূল ﷺ বলেছেন, 'যে ব্যক্তি আমাকে তার দুই চোয়ালের মাঝখানের জিনিস এবং তার দুই পায়ের মাঝখানের জিনিসের (অর্থাৎ তার জিহ্বা ও লজ্জাস্থানের) নিশ্চয়তা দেবে, আমি তার জন্য জান্নাতের নিশ্চয়তা দিই।'\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The hadith turns the warning over. The verse names whoever goes beyond; the hadith makes a promise to whoever keeps within, and its guarantor is the Prophet ﷺ himself. It sets chastity beside the tongue, and the surah's list holds both: turning away from empty talk in 23:3 and guarding chastity in 23:5. The pairing with these verses is our own observation. It is useful for a young reader, because words, messages and jokes usually come long before deeds, and a guard kept over the tongue makes the other guard lighter.",
+            "bn": "হাদীসটি সতর্কবাণীর উল্টো পিঠ দেখায়। আয়াত বলে যে সীমার বাইরে যায় তার কথা, আর হাদীস প্রতিশ্রুতি দেয় তাকে যে ভেতরে থাকে। সেই প্রতিশ্রুতির জামিন স্বয়ং নবী ﷺ। লজ্জাস্থানের পাশে তিনি রেখেছেন জিহ্বাকে, আর সূরার তালিকাতেও দুটিই আছে: ২৩:৩ আয়াতে অসার কথা থেকে মুখ ফেরানো, ২৩:৫ আয়াতে লজ্জাস্থানের হেফাজত। আয়াতগুলোর সঙ্গে এই মিল আমাদের নিজের দেখা। অল্পবয়সী পাঠকের এটা কাজে লাগবে। কাজের অনেক আগে সাধারণত আসে কথা, মেসেজ আর ঠাট্টা। জিহ্বার উপর পাহারা থাকলে অন্য পাহারাটাও হালকা হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Way Back Inside",
+          "bn": "সীমার ভেতরে ফেরার পথ"
+        },
+        "p": [
+          {
+            "en": "Al-'adun is a heavy name, but the Qur'an does not fasten it to anyone who turns back. 25:68 sets zina beside shirk and killing, and 25:70 opens an exception right there: whoever repents, believes and does righteous work, Allah will change their evil deeds into good. What each condition asks is set out in the reflection on 25:70. In 24:31, after its commands on chastity, all the believers are told to turn to Allah in repentance, la'allakum tuflihun, that you may succeed. That verb shares its root with aflaha, the success announced in 23:1.",
+            "bn": "আল-আদূন ভারী এক নাম। তবে যে ফিরে আসে, কুরআন তার গায়ে এ নাম সেঁটে রাখে না। ২৫:৬৮ আয়াতে যিনার কথা এসেছে শিরক ও হত্যার পাশে, আর ঠিক সেখানেই ২৫:৭০ একটা দরজা খুলে দেয়: যে তওবা করে, ঈমান আনে ও নেক আমল করে, আল্লাহ তার মন্দ কাজগুলো ভালো দিয়ে বদলে দেবেন। কোন শর্ত কী চায়, তা আছে ২৫:৭০ আয়াতের লেখায়। ২৪:৩১ আয়াতেও পবিত্রতার আদেশগুলোর পরে সব মুমিনকে বলা হয় আল্লাহর কাছে তওবা করতে, লাআল্লাকুম তুফলিহূন, যাতে তোমরা সফল হও। ২৩:১ আয়াতে যে সফলতার ঘোষণা, আফলাহা, তার ধাতু আর এই তুফলিহূন শব্দের ধাতু একই।"
+          },
+          {
+            "en": "So the passage that names the transgressor is still a passage about success, and the way into it stays open. 4:28 says that Allah wants to lighten things for us, and that the human being was created weak. For the reader a few quiet questions remain. What am I going after, and not only what do I feel? Have I drawn a line of my own, a little past His? If the honest answer hurts, it can be taken straight to Allah, without an audience, and the step back inside can be taken today.",
+            "bn": "কাজেই যে অংশে সীমালঙ্ঘনকারীর নাম আসে, সেটাও আসলে সফলতার আলোচনা, আর তাতে ঢোকার পথ খোলা। ৪:২৮ বলে, আল্লাহ আমাদের ভার হালকা করতে চান, আর মানুষকে সৃষ্টি করা হয়েছে দুর্বল করে। পাঠকের জন্য থেকে যায় শান্ত কয়েকটি প্রশ্ন। মনে কী আসে শুধু তা নয়, আমি ছুটছি কিসের পেছনে? আল্লাহর সীমার একটু ওপারে আমি কি নিজের একটা সীমা টেনে নিয়েছি? সৎ উত্তরটা যদি কষ্ট দেয়, তা সোজা আল্লাহর কাছে নিয়ে যাওয়া যায়, কাউকে না শুনিয়েই। আর ভেতরে ফেরার পা-টা বাড়ানো যায় আজই।"
+          }
+        ]
+      }
+    ]
+  },
   "23:8": {
     "sections": [
       {

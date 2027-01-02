@@ -79741,6 +79741,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah gains nothing from anyone's punishment. Mend what you carry inside while it can still be mended, thank Him, believe, and ask Him to keep you from the Fire.",
     "lessonBn": "কাউকে শাস্তি দিয়ে আল্লাহর কোনো লাভ নেই। ভেতরে যা বয়ে বেড়ান, সময় থাকতে তা শুধরে নিন, শোকর করুন, ঈমান আনুন, আর আগুন থেকে বাঁচতে তাঁর কাছেই আশ্রয় চান।"
+  },
+  "23:7": {
+    "reflectionEn": "In the middle of a portrait of people who succeed, one short sentence turns to someone else: whoever seeks beyond that. I do not hear in it a feeling that came uninvited. I hear someone going after something, outside the place where Allah said there is no blame. Then the sentence gives that step a name, crossing the line. The verse lists nothing and points at no one, so I have no business pointing either. It asks me to look at my own direction. A line drawn by the One who made my heart is not there to shame me; it keeps something good from being spoiled. And if I have already crossed it, the same Book that names the crossing calls me back, gently and more than once.",
+    "reflectionBn": "সফল মানুষদের ছবি আঁকা চলছে, তার মাঝখানে ছোট একটা বাক্য ঘুরে যায় অন্য একজনের দিকে: যে এর বাইরে কিছু খোঁজে। না চাইতে মনে যে টান আসে, আমি এতে তার কথা শুনি না। শুনি একজনের কিছুর পেছনে ছোটার কথা, আল্লাহ যেখানে কোনো দোষ নেই বলেছেন সেই জায়গার বাইরে। তারপর সেই পা বাড়ানোর একটা নাম দেওয়া হয়: সীমা পেরোনো। আয়াতটি কোনো তালিকা দেয় না, কারও দিকে আঙুলও তোলে না। তাই আঙুল তোলা আমারও কাজ নয়। আমার কাজ নিজে কোন দিকে যাচ্ছি তা দেখা। আমার মন যিনি গড়েছেন, তাঁর টানা সীমা আমাকে লজ্জা দিতে নয়, ভালো একটা জিনিসকে নষ্ট হওয়া থেকে বাঁচাতে। আর যদি সীমা পেরিয়েই গিয়ে থাকি, যে কিতাব সেই পেরোনোর নাম দেয়, সেই কিতাবই আমাকে কোমল গলায় বারবার ফিরে ডাকে।",
+    "pointsEn": [
+      "What am I going after these days, and does it lie inside what Allah has made good for me or past it?",
+      "Can I tell the difference in myself between a pull I did not choose and a pursuit I did?",
+      "Where have I quietly moved a line that was never mine to move?",
+      "When I hear of someone else's fall, do I pray for them and keep silent, or do I pass the story on?",
+      "If I have crossed a limit, what is keeping me from turning back to Allah today?"
+    ],
+    "pointsBn": [
+      "ইদানীং আমি কিসের পেছনে ছুটছি? আল্লাহ আমার জন্য যা ভালো করেছেন, জিনিসটা কি তার ভেতরে, নাকি বাইরে?",
+      "যে টান আমি নিজে বেছে নিইনি আর যে জিনিসের পেছনে আমি নিজেই ছুটেছি, এ দুইয়ের তফাত কি নিজের ভেতরে ধরতে পারি?",
+      "যে সীমা সরানোর অধিকার আমার ছিল না, কোথায় আমি তা চুপিচুপি সরিয়ে নিয়েছি?",
+      "অন্য কারও পা পিছলানোর কথা শুনলে আমি কি তার জন্য দোয়া করে চুপ থাকি, নাকি গল্পটা আরও ছড়াই?",
+      "কোনো সীমা যদি পেরিয়ে গিয়ে থাকি, আজই আল্লাহর দিকে ফিরতে আমাকে আটকাচ্ছে কী?"
+    ],
+    "lessonEn": "Watch what you go after, not only what you feel. Stay inside the limits Allah has drawn, and if you have stepped past them, turn back, for He still calls you.",
+    "lessonBn": "শুধু মনের টান নয়, কিসের পেছনে ছুটছেন সেটাও খেয়াল করুন। আল্লাহর টানা সীমার ভেতরে থাকুন। সীমা পেরিয়ে গিয়ে থাকলে ফিরে আসুন, তিনি এখনো ডাকছেন।"
   }
 };
 
