@@ -81637,6 +81637,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah gives His Book as insight, guidance and mercy. Read it to see clearly, act on what it shows you, and let it remind you before a loss has to.",
     "lessonBn": "আল্লাহ তাঁর কিতাব দেন অন্তর্দৃষ্টি, হিদায়াত ও রহমত হিসেবে। স্পষ্ট দেখার জন্য তা পড়ুন, যা দেখায় তা মেনে চলুন, আর কোনো ক্ষতি এসে মনে করিয়ে দেওয়ার আগেই কিতাবের কথায় সজাগ হোন।"
+  },
+  "7:39": {
+    "reflectionEn": "The last had asked for the punishment of the first to be doubled, and were told that each has double. Now the first turn to them: then you had no favour over us. Nobody here offers to carry anything for anybody. The words that close the verse, taste the punishment for what you used to earn, speak of earning, not of being led. I hear a question underneath the reply: you could see where this road went, so why did you take it? I have watched roads end too, in other lives and in my own. No name belongs in this scene, living or dead. It is shown to me while I can still turn back, learn from what I saw, and say so to anyone who followed me.",
+    "reflectionBn": "শেষের দল চেয়েছিল প্রথম দলের শাস্তি দ্বিগুণ হোক। জবাব এসেছে, প্রত্যেকের জন্যই দ্বিগুণ। এবার প্রথম দল তাদের দিকে ফিরে বলে: তাহলে আমাদের উপর তোমাদের কোনো শ্রেষ্ঠত্ব ছিল না। এখানে কেউ কারও বোঝা বইতে এগিয়ে আসে না। আয়াতের শেষ কথা, যা তোমরা অর্জন করতে তার জন্য শাস্তির স্বাদ নাও। কথাটা অর্জনের, কার পেছনে চলেছিলে তার নয়। জবাবটার ভেতরে আমি একটা প্রশ্ন শুনি: এ পথ কোথায় গিয়ে ঠেকে তা তো দেখার সুযোগ ছিল, তবু এ পথে এলে কেন? আমিও অনেক পথের শেষ দেখেছি, অন্যের জীবনে, নিজের জীবনেও। এ দৃশ্যে জীবিত বা মৃত কারও নাম বসানোর জায়গা নেই। দৃশ্যটা আমাকে দেখানো হচ্ছে এমন সময়ে, যখন ফিরে আসা যায়, যা দেখেছি তা থেকে শেখা যায়, আর আমার পেছনে যে এসেছে তাকেও কথাটা বলা যায়।",
+    "pointsEn": [
+      "Whose mistake have I watched up close, and what am I doing differently because of it?",
+      "When I explain something wrong I did, how soon do I reach for the name of the person who led me to it?",
+      "Is there someone I keep pleasing at the cost of what is right, as if they will owe me something for it later?",
+      "Who has picked up a habit from me that I would not want them to keep, and what can I say to them this week?",
+      "If only what I earned today were read out, with no mention of who influenced me, what would be on the list?"
+    ],
+    "pointsBn": [
+      "কার ভুল আমি খুব কাছ থেকে দেখেছি? সেটা দেখে নিজের চলায় কী বদলেছি?",
+      "নিজের কোনো অন্যায়ের কথা বোঝাতে গিয়ে কত তাড়াতাড়ি আমি সেই মানুষটার নাম টেনে আনি, যে আমাকে ওদিকে নিয়েছিল?",
+      "এমন কেউ কি আছে, যাকে খুশি রাখতে গিয়ে আমি ন্যায় ছেড়ে দিচ্ছি, যেন একদিন সে এর দাম শোধ করবে?",
+      "আমার কোন অভ্যাসটা অন্য কেউ শিখে নিয়েছে, যা তার মধ্যে থেকে যাক আমি চাই না? এ সপ্তাহে তাকে কী বলতে পারি?",
+      "কে আমাকে প্রভাবিত করেছে সে কথা বাদ দিয়ে যদি শুধু আমার আজকের অর্জনটুকু পড়ে শোনানো হতো, তালিকায় কী থাকত?"
+    ],
+    "lessonEn": "When you have seen where a wrong road ends, let that be enough to keep you off it, and answer for your own steps while they can still be changed.",
+    "lessonBn": "ভুল পথ কোথায় গিয়ে শেষ হয় তা যখন দেখেছেন, সে পথে পা না দেওয়ার জন্য সেটুকুই যথেষ্ট হোক। আর নিজের পদক্ষেপের দায় নিজে নিন, যতক্ষণ তা বদলানো যায়।"
   }
 };
 

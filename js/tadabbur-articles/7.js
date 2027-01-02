@@ -4795,6 +4795,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:39": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Accused Speak Back",
+          "bn": "অভিযুক্তরা এবার মুখ খোলে"
+        },
+        "p": [
+          {
+            "en": "In 7:38 the last to enter the Fire asked their Lord to double the punishment of the first, who had misled them, and the answer was: for each there is double. Now the first speak. Wa-qalat ulahum li-ukhrahum: and the first of them said to the last of them. Al-Alusi sets the moment: they say it when they have heard Allah's answer to the others. Who the first and the last are is disputed, leaders and followers or earlier and later generations, and the reflection on 7:38 gives the views with their names.",
+            "bn": "৭:৩৮ আয়াতে আগুনে ঢোকা শেষের দল রবের কাছে চেয়েছিল, যারা তাদের পথভ্রষ্ট করেছে সেই প্রথম দলের শাস্তি দ্বিগুণ হোক। জবাব এসেছিল: প্রত্যেকের জন্যই দ্বিগুণ। এবার কথা বলে প্রথম দল। ওয়া কালাত ঊলাহুম লি-উখরাহুম: আর তাদের প্রথম দল শেষের দলকে বলল। সময়টা আলূসী ধরিয়ে দেন: অন্যদের দেওয়া আল্লাহর জবাব শোনার পরই তারা এ কথা বলে। প্রথম দল কারা আর শেষের দল কারা, তা নিয়ে মতভেদ আছে। কেউ বলেন নেতা আর অনুসারী, কেউ বলেন আগের প্রজন্ম আর পরের প্রজন্ম। কার কোন মত, তা ৭:৩৮ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "One small letter has changed its work. In 7:38 the last did not address the first at all; they spoke to their Lord about them, and that reflection explains the lam there. Here al-Alusi allows the lam to be the one that carries speech to its hearer, because the sentence goes on with lakum, for you. A complaint made over someone's head is answered to the face.",
+            "bn": "ছোট একটা অক্ষরের কাজ এখানে বদলে গেছে। ৭:৩৮ আয়াতে শেষের দল প্রথম দলকে কিছুই বলেনি, তাদের ব্যাপারে বলেছিল নিজেদের রবকে। সেখানকার লাম অক্ষরটির ব্যাখ্যা ওই আয়াতের আলোচনায় আছে। এখানে আলূসীর মতে লামটি শ্রোতার কাছে কথা পৌঁছানোর লাম হতে পারে, কারণ পরেই আছে লাকুম, তোমাদের জন্য। মাথার উপর দিয়ে যে নালিশ গিয়েছিল, তার জবাব এল মুখের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Resting on the Word Then",
+          "bn": "'তাহলে' শব্দের উপর দাঁড়ানো কথা"
+        },
+        "p": [
+          {
+            "en": "The reply opens with fa: fa-ma kana lakum 'alayna min fadl, then you had no favour over us. Then, after what? Az-Zamakhshari says they joined their words to what Allah had told the lower ones, for each there is double: so it stands proven that you have no favour over us, and that we are equal in deserving the double. Ibn 'Ashur likewise builds the fa on that answer.",
+            "bn": "জবাবটা শুরু হয় ফা দিয়ে: ফামা কানা লাকুম আলাইনা মিন ফাদল, তাহলে আমাদের উপর তোমাদের কোনো শ্রেষ্ঠত্ব ছিল না। কিসের পরে এই 'তাহলে'? যামাখশারী বলেন, আল্লাহ নিচু স্তরের লোকদের যা বলেছেন, প্রত্যেকের জন্য দ্বিগুণ, তার সঙ্গেই তারা নিজেদের কথা জুড়েছে: তবে তো প্রমাণ হয়েই গেল, আমাদের উপর তোমাদের কোনো শ্রেষ্ঠত্ব নেই, দ্বিগুণের যোগ্য হওয়ায় আমরা সমান। ইবন আশূরও ফা অক্ষরটিকে ওই জবাবের উপরই দাঁড় করান।"
+          },
+          {
+            "en": "Ibn 'Ashur adds that min is there to strengthen the denial: no favour of any kind. So the first bring nothing new. They take the ruling the others had just received and hand it back. Al-Mawardi, on the plea in 7:38, sees two things it could have been after: to have their own punishment lightened, or to take revenge on their leaders by having theirs doubled. Either way they had hoped for a gap between the two groups, and the first sentence they hear from the other side says that there is none.",
+            "bn": "ইবন আশূর আরও বলেন, মিন শব্দটি এসেছে অস্বীকারকে জোরালো করতে: কোনো রকম শ্রেষ্ঠত্বই নয়। কাজেই প্রথম দল নতুন কিছু আনেনি। অন্যরা এইমাত্র যে ফয়সালা পেয়েছে, সেটাই তুলে তাদের হাতে ফিরিয়ে দিয়েছে। ৭:৩৮ আয়াতের আবেদনটির পেছনে মাওয়ার্দী দুটি উদ্দেশ্যের সম্ভাবনা দেখেন: নিজেদের শাস্তি হালকা করানো, অথবা নেতাদের শাস্তি দ্বিগুণ করিয়ে প্রতিশোধ নেওয়া। যেটাই হোক, তারা আশা করেছিল দুই দলের মধ্যে একটা ফারাক থাকবে। অথচ ওপাশ থেকে প্রথম যে কথাটা কানে এল, তা হলো, কোনো ফারাক নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Favour They Deny",
+          "bn": "কোন শ্রেষ্ঠত্বের কথা হচ্ছে"
+        },
+        "p": [
+          {
+            "en": "What favour is meant? The commentaries differ, and the reflection on 7:38 already quotes several of them. Mujahid says lightening of the punishment, and al-Qurtubi ends in the same place. Ibn 'Atiyya opens up Mujahid's short gloss. When Allah had said that each has double, the first told the last: you did not reach your hope of a punishment lighter than ours, and you were not favoured by having your request granted. Al-Alusi also takes the favour as a lighter punishment. Ibn 'Ashur draws from Allah's answer that the last have no advantage in being punished less.",
+            "bn": "কোন শ্রেষ্ঠত্ব? তাফসীরগুলোর উত্তর আলাদা আলাদা, আর তার কয়েকটি ৭:৩৮ আয়াতের আলোচনায় আগেই এসেছে। মুজাহিদ বলেন, শাস্তি হালকা হওয়া। কুরতুবীও সেখানেই পৌঁছান। মুজাহিদের ছোট্ট কথাটা খুলে বলেন ইবন আতিয়্যা। আল্লাহ যখন বললেন প্রত্যেকের জন্য দ্বিগুণ, প্রথম দল তখন শেষের দলকে বলল: আমাদের চেয়ে হালকা শাস্তির যে আশা তোমরা করেছিলে, তা পেলে না। আবেদন মঞ্জুর হওয়ার বাড়তি মর্যাদাও তোমাদের জুটল না। আলূসীও শ্রেষ্ঠত্ব বলতে হালকা শাস্তিই বোঝেন। আল্লাহর জবাব থেকে ইবন আশূর বুঝে নেন, কম শাস্তি পাওয়ার কোনো বাড়তি সুবিধা শেষের দলের নেই।"
+          },
+          {
+            "en": "Others place the favour in how they lived. Ar-Razi reads: no favour in giving up disbelief and error. As-Sa'di puts it as a question: we all shared in error and in doing what brings the punishment, so what favour do you have over us? Al-Baghawi holds both ends, equal in disbelief and equal in punishment. At-Tabari argues against Mujahid's reading from the verb kana, had, and the reflection on 7:38 sets out his argument. This article chooses neither reading.",
+            "bn": "অন্যরা শ্রেষ্ঠত্ব খোঁজেন তাদের জীবনযাপনে। রাযীর ব্যাখ্যা: কুফর আর গোমরাহি ছাড়ার দিক থেকে কোনো শ্রেষ্ঠত্ব নেই। সা'দী কথাটা রাখেন প্রশ্নের আকারে: গোমরাহিতে আর শাস্তি ডেকে আনা কাজে আমরা সবাই শরিক ছিলাম, তাহলে আমাদের উপর তোমাদের কিসের শ্রেষ্ঠত্ব? বাগাভী দুই দিকই ধরেন: কুফরিতে সমান, শাস্তিতেও সমান। তাবারী কানা, মানে ছিল, ক্রিয়াটি দেখিয়ে মুজাহিদের মতের বিপক্ষে যুক্তি দেন। সে যুক্তি ৭:৩৮ আয়াতের আলোচনায় আছে। দুই মতের কোনোটিকেই এ লেখা বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Obedience That Bought Nothing",
+          "bn": "যে আনুগত্যের কোনো দাম মেলেনি"
+        },
+        "p": [
+          {
+            "en": "Two more explanations hear something colder. Al-Biqa'i reads the sentence like this: you have no favour over us for having let us lead you and having followed us in error, such that we should bear some of the punishment for you because of it. No benefit came back to us from your going astray, and you were our partners in disbelief.",
+            "bn": "আরও দুটি ব্যাখ্যায় সুরটা আরও শীতল। বিকাঈ বাক্যটি পড়েন এভাবে: তোমরা আমাদের কথায় চলেছ, গোমরাহিতে আমাদের পিছু নিয়েছ, এর জন্য আমাদের উপর তোমাদের এমন কোনো শ্রেষ্ঠত্ব নেই যে তোমাদের শাস্তির কিছুটা আমরা বয়ে দেব। তোমাদের পথ হারানোয় আমাদের কোনো লাভ হয়নি, আর কুফরিতে তোমরা আমাদের শরিকই ছিলে।"
+          },
+          {
+            "en": "Al-Alusi relays another view without naming its holder: you had no favour over us in the world for following us. Whether you followed or not was all the same to us, and you followed by your own choice, without our forcing you. Satan speaks in the same manner in 14:22: I only called you and you answered me, so do not blame me, blame yourselves. The comparison is ours; the reflection on 14:22 follows that speech. People give up what is right to please someone, and learn late how little it meant to them.",
+            "bn": "আলূসী আরেকটি মত আনেন, কার মত তা বলেন না: আমাদের অনুসরণ করেছ বলে দুনিয়ায় আমাদের উপর তোমাদের কোনো শ্রেষ্ঠত্ব ছিল না। তোমরা পিছু নিলে কি না নিলে, আমাদের কাছে দুটোই সমান। তোমরা এসেছিলে নিজের ইচ্ছায়, আমরা জোর করিনি। ১৪:২২ আয়াতে শয়তানও এই সুরে কথা বলে: আমি তো শুধু ডেকেছিলাম, তোমরা সাড়া দিয়েছ, তাই আমাকে দোষ দিয়ো না, নিজেদের দোষ দাও। এ তুলনা আমাদের নিজেদের। সে ভাষণের কথা ১৪:২২ আয়াতের আলোচনায় আছে। কাউকে খুশি করতে মানুষ ন্যায় ছেড়ে দেয়, আর অনেক দেরিতে টের পায় তার কাছে এর দাম কত সামান্য ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sentence They Could Not Say",
+          "bn": "যে কথাটা তারা বলতে পারেনি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes the first and the last as earlier and later generations of one creed, and he hears a question in the reply. You knew what Allah's punishment had done to us for disobeying Him and denying His signs, and messengers and warners had come to us and to you. So did you turn back to obeying Allah, and hold yourselves back from your error? Abu Mijlaz, in the report at-Tabari gives, is shorter: what is your favour over us, when it had been made clear to you what was done to us, and you had been warned?",
+            "bn": "তাবারীর কাছে প্রথম দল আর শেষের দল একই ধর্মমতের আগের ও পরের প্রজন্ম। জবাবটার ভেতরে তিনি একটা প্রশ্ন শোনেন। আল্লাহর নাফরমানি আর তাঁর নিদর্শন অস্বীকারের কারণে আমাদের উপর কী শাস্তি নেমেছিল, তোমরা তো তা জানতে। রাসূল আর সতর্ককারী আমাদের কাছে এসেছিলেন, তোমাদের কাছেও। তাহলে তোমরা কি আল্লাহর আনুগত্যে ফিরে এসেছিলে? নিজেদের গোমরাহি থেকে সরে এসেছিলে? তাবারীর আনা বর্ণনায় আবু মিজলাযের কথা আরও ছোট: আমাদের উপর তোমাদের কিসের শ্রেষ্ঠত্ব, যখন আমাদের সঙ্গে কী করা হয়েছে তা তোমাদের কাছে স্পষ্ট করা হয়েছিল, আর তোমাদের সতর্কও করা হয়েছিল?"
+          },
+          {
+            "en": "With that, at-Tabari says, their argument was cut off and they could find no answer. Then he writes out the answer they could not give: we were favoured over you, because we took heed from you, believed in Allah and held His messengers true. Nobody in that scene can say it. Yet it describes how people who come later can be better off than those before them: they can look at where a road ended and refuse to take it. That favour had been within reach, since the warning had reached them.",
+            "bn": "তাবারী বলেন, এখানেই তাদের যুক্তি ফুরিয়ে যায়, তারা কোনো জবাব খুঁজে পায় না। তারপর তিনি সেই জবাবটাই লিখে দেন, যা তারা দিতে পারেনি: আমরা তোমাদের চেয়ে শ্রেষ্ঠ, কারণ তোমাদের দেখে আমরা শিক্ষা নিয়েছি, আল্লাহর উপর ঈমান এনেছি, তাঁর রাসূলদের সত্য বলে মেনেছি। ওই দৃশ্যে এ কথা বলার কেউ নেই। অথচ পরে আসা মানুষ আগের মানুষের চেয়ে ভালো অবস্থায় থাকতে পারে ঠিক এভাবেই। পথটা কোথায় শেষ হয়েছে তা দেখে তারা সে পথে পা না-ও বাড়াতে পারে। এ শ্রেষ্ঠত্ব তাদের নাগালেই ছিল, কারণ সতর্কবার্তা তাদের কাছে পৌঁছেছিল।"
+          },
+          {
+            "en": "Muslim records in his Sahih (2645) a saying of 'Abdullah ibn Mas'ud (RA), in his own words and not as the Prophet's ﷺ: “Evil one is he who is evil in the womb of his mother and the good one is he who takes a lesson from the (fate of) others.” Its second half is very near the answer missing here. No commentary read for this verse brings the saying to it; setting them side by side is our own step.",
+            "bn": "মুসলিম তাঁর সহীহ গ্রন্থে (২৬৪৫) আবদুল্লাহ ইবন মাসউদ (রাঃ)-এর একটি উক্তি এনেছেন। কথাটা তাঁর নিজের, নবী ﷺ-এর বাণী হিসেবে নয়: “হতভাগা সে, যে মায়ের পেটেই হতভাগা। আর সৌভাগ্যবান সে, যে অন্যকে দেখে শিক্ষা নেয়।” (আমাদের অনুবাদ) দ্বিতীয় অর্ধেক এখানকার না-বলা জবাবটির খুব কাছাকাছি। এ আয়াতের জন্য পড়া কোনো তাফসীর উক্তিটি এখানে আনেনি। দুটোকে পাশাপাশি রাখা আমাদের নিজেদের কাজ।"
+          },
+          {
+            "en": "The first half concerns the decree, and it can frighten. The reflection on 96:4 mentions it, and keeps it apart from the hadith of the Prophet ﷺ, narrated by Hudhayfa (RA), that follows it in Muslim. It is no reason to give up. People asked the Prophet ﷺ whether they should rely on what is written and leave work, and he told them to carry on doing; the reflection on 92:7 has that hadith. None of us knows what is written for him, and each of us can still take the lesson.",
+            "bn": "প্রথম অর্ধেক তাকদীর নিয়ে, পড়লে ভয় লাগতে পারে। ৯৬:৪ আয়াতের আলোচনায় এর উল্লেখ আছে। মুসলিমে এর পরেই আছে হুযায়ফা (রাঃ)-এর বর্ণনা করা নবী ﷺ-এর হাদীস। দুটো যে আলাদা, সে কথাও সেখানে বলা হয়েছে। এটা হাল ছেড়ে দেওয়ার কারণ নয়। মানুষ নবী ﷺ-কে জিজ্ঞেস করেছিল, যা লেখা আছে তার উপর ভরসা করে তারা কি আমল ছেড়ে দেবে? তিনি আমল করে যেতে বলেছিলেন। হাদীসটি ৯২:৭ আয়াতের আলোচনায় আছে। নিজের জন্য কী লেখা আছে, আমরা কেউ তা জানি না। আর শিক্ষাটা আমরা প্রত্যেকে এখনো নিতে পারি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Are They Telling the Truth?",
+          "bn": "তারা কি সত্যি বলছে?"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi raises the objection himself. These speakers were heads and chiefs. They called others to disbelief and urged them hard towards it, so they were astray and led others astray, while the followers were astray but misled nobody. How can they claim there was no difference? He answers that the most this shows is disbelievers saying something false on the Day of Resurrection, which he considers possible, pointing to 6:23, where they swear: by Allah, our Lord, we were not idolaters. On this account the Qur'an reports their sentence without vouching for it. Whether anyone can lie there is disputed; the reflection on 6:21 gives both sides.",
+            "bn": "আপত্তিটা রাযী নিজেই তোলেন। এই বক্তারা ছিল নেতা আর সর্দার। তারা কুফরির দিকে ডেকেছে, তাতে জোর উৎসাহও দিয়েছে। কাজেই তারা নিজেরা পথহারা, অন্যকেও পথহারা করেছে। অনুসারীরা পথহারা ছিল ঠিকই, কিন্তু কাউকে পথহারা করেনি। তাহলে কোনো ফারাক নেই, এ দাবি তারা করে কী করে? রাযীর জবাব: এ থেকে বড়জোর এটুকু বোঝা যায় যে কিয়ামতের দিন কাফেররা একটা মিথ্যা কথা বলছে। তিনি এটা সম্ভব মনে করেন, আর ৬:২৩ আয়াতের কথা তোলেন, যেখানে তারা কসম করে বলে: আমাদের রব আল্লাহর কসম, আমরা মুশরিক ছিলাম না। এ হিসাবে কুরআন তাদের কথাটা শুধু জানিয়েছে, তার সত্যতার সাক্ষ্য দেয়নি। সেখানে কেউ মিথ্যা বলতে পারে কি না, তা নিয়ে মতভেদ আছে। দুই পক্ষের কথাই ৬:২১ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "Others find more in the claim. Az-Zamakhshari says each side gets double because leaders and followers alike were astray and led others astray. Al-Biqa'i shows how: the leader caused the follower's error, but the follower also helped the leader persist in his, by following him, arguing for him and defending him. Even so, he says, the two doubles are not equal. As-Sa'di too holds the leaders' punishment heavier, as the reflection on 7:38 tells. Ibn Kathir sets 34:31 to 34:33 beside this verse, where the two sides argue again; the reflections on 34:31 and 34:33 follow them.",
+            "bn": "অন্যরা দাবিটার মধ্যে আরও কিছু দেখেন। যামাখশারী বলেন, দুই পক্ষই দ্বিগুণ পায়, কারণ নেতা আর অনুসারী সবাই ছিল পথহারা, আর অন্যকেও পথহারা করত। কীভাবে, তা বোঝান বিকাঈ: নেতা অনুসারীর গোমরাহির কারণ ছিল, আবার অনুসারীও নেতাকে তার গোমরাহিতে টিকে থাকতে সাহায্য করেছে। সে পিছু চলেছে, তার হয়ে তর্ক করেছে, তাকে আগলে রেখেছে। তবু তিনি বলেন, দুই দ্বিগুণ সমান নয়। সা'দীও নেতাদের শাস্তি বেশি কঠিন মনে করেন, ৭:৩৮ আয়াতের আলোচনায় তা আছে। ইবন কাসীর এ আয়াতের পাশে রাখেন ৩৪:৩১ থেকে ৩৪:৩৩ আয়াত, যেখানে দুই পক্ষ আবার তর্ক করে। সে তর্কের কথা ৩৪:৩১ ও ৩৪:৩৩ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Says 'So Taste'?",
+          "bn": "'স্বাদ নাও' কথাটা কার?"
+        },
+        "p": [
+          {
+            "en": "Fa-dhuqu l-'adhab: so taste the punishment. Whose words are these? At-Tabari gives them to Allah, who says to all of them: taste, all of you. The Muyassar does the same. Ibn 'Atiyya first explains them as the earlier nation speaking to the later, which he ties to as-Suddi, Abu Mijlaz and others; then he records, under it is said, that they are Allah's words to them all. Az-Zamakhshari and ar-Razi leave both doors open: the leaders may be saying it, or Allah may be saying it to both sides together.",
+            "bn": "ফাযূকুল আযাব: অতএব শাস্তির স্বাদ নাও। কথাটা কার? তাবারীর মতে আল্লাহর। তিনি তাদের সবাইকে বলছেন: তোমরা সবাই স্বাদ নাও। মুয়াসসারও তা-ই বলে। ইবন আতিয়্যা প্রথমে এটাকে ধরেন পরের জাতির প্রতি আগের জাতির কথা হিসেবে, আর একে জোড়েন সুদ্দী, আবু মিজলায ও অন্যদের ব্যাখ্যার সঙ্গে। তারপর 'বলা হয়' কথাটি দিয়ে জানান, এটা তাদের সবার প্রতি আল্লাহর কথা। যামাখশারী আর রাযী দুটো পথই খোলা রাখেন: নেতারা বলতে পারে, আবার আল্লাহ দুই পক্ষকে একসঙ্গে বলতে পারেন।"
+          },
+          {
+            "en": "Al-Alusi finds it more apparent that the leaders say it, gloating. He allows that Allah says it to both in rebuke, with a pause in reading after fadl, and calls a third view, that each group says it to the other, very far from the apparent sense. Ibn 'Ashur shows how the grammar follows the speaker. If it is the leaders, so taste follows from no favour, and is said to humiliate. If it is Allah, it follows from for each there is double, and the leaders' sentence stands as an aside in between. The question is left open here.",
+            "bn": "আলূসীর কাছে বেশি স্পষ্ট মনে হয়, কথাটা নেতাদের, মনের ঝাল মেটাতে বলা। আল্লাহ দুই দলকেই ধমক দিয়ে বলছেন, এ মতেরও সুযোগ তিনি রাখেন। তখন ফাদল শব্দের পরে থামতে হয়। তৃতীয় একটি মতে প্রত্যেক দল অন্য দলকে এ কথা বলে। সেটা তাঁর কাছে বাহ্যিক অর্থ থেকে অনেক দূরের। বক্তা বদলালে বাক্যের গাঁথুনিও কীভাবে বদলায়, ইবন আশূর তা দেখান। বক্তা নেতারা হলে 'স্বাদ নাও' আসে 'কোনো শ্রেষ্ঠত্ব ছিল না' কথাটার পিছু পিছু, অপমান করার জন্য। বক্তা আল্লাহ হলে তা আসে 'প্রত্যেকের জন্য দ্বিগুণ' কথাটার পরে, আর নেতাদের বাক্যটি মাঝখানে আলাদা কথা হয়ে থাকে। প্রশ্নটা এখানে খোলাই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Earned, Not Just Followed",
+          "bn": "নিজের অর্জন, শুধু অনুসরণ নয়"
+        },
+        "p": [
+          {
+            "en": "Bima kuntum taksibun: for what you used to earn. At-Tabari fills in the earnings as the sins and acts of disobedience they gathered in the world. Ibn al-Jawzi reports Muqatil's gloss: idolatry and denial. Al-Biqa'i adds: because of what you earned, and not because of your following us in disbelief. In 7:38 the followers had put everything down to others: these misled us. The last words of this verse put each deed down to whoever earned it.",
+            "bn": "বিমা কুনতুম তাকসিবূন: তোমরা যা অর্জন করতে তার জন্য। কী সেই অর্জন? তাবারী বলেন, দুনিয়ায় তারা যে গুনাহ আর নাফরমানি জমা করেছিল। ইবনুল জাওযী মুকাতিলের ব্যাখ্যা আনেন: শিরক আর অস্বীকার। বিকাঈ যোগ করেন: শাস্তি তোমাদের নিজেদের অর্জনের জন্য, কুফরিতে আমাদের পিছু নেওয়ার জন্য নয়। ৭:৩৮ আয়াতে অনুসারীরা সব দায় দিয়েছিল অন্যদের: এরাই আমাদের পথভ্রষ্ট করেছে। এ আয়াতের শেষ কথা প্রতিটি কাজের দায় রাখে তার উপর, যে তা অর্জন করেছে।"
+          },
+          {
+            "en": "Why earning, and not disbelief? Ibn 'Ashur answers that the word covers more of what they were. They led later people astray through disbelief, and also through love of boasting, through the strange things they taught them and the customs they laid down for them. The word takes in all of it. The verse speaks of people who denied Allah's signs, and nobody else should be read into it. Still, we take a lesson from its width: showing off before the young and starting a bad custom are earnings too.",
+            "bn": "কুফরি না বলে অর্জন বলা হলো কেন? ইবন আশূরের জবাব: তাদের অবস্থার আরও বেশি কিছু এ শব্দে ধরা পড়ে। পরের লোকদের তারা পথহারা করেছিল কুফরি দিয়ে। সঙ্গে ছিল বড়াইয়ের নেশা, তাদের শেখানো অদ্ভুত সব কথা, আর তাদের জন্য চালু করে যাওয়া রীতি। শব্দটিতে সবই এসে যায়। আয়াতটি তাদের কথা বলে যারা আল্লাহর নিদর্শন অস্বীকার করেছিল, অন্য কাউকে এর মধ্যে ঢোকানো চলে না। তবু শব্দটার বিস্তার থেকে আমরা নিজেদের জন্য একটা শিক্ষা নিই। ছোটদের সামনে বড়াই করা আর খারাপ রীতি চালু করাও তো এক ধরনের অর্জন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While an Answer Is Possible",
+          "bn": "জবাব দেওয়ার সময় এখনো আছে"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi says the aim of telling all this is to frighten and to hold back. Ibn 'Ashur hears counsel for two groups: for leaders among Muslims, not to push their followers into error and make their desires look good to them; for ordinary people, not to go on backing someone who goes along with their desires and gives them no honest advice. He closes with the hadith that each person is a guardian who will be asked about those in his care (al-Bukhari 893), told at 66:6. None of the commentaries read here gives the verse an occasion of revelation.",
+            "bn": "রাযী বলেন, এ সব কথা শোনানোর উদ্দেশ্য ভয় দেখানো আর ফিরিয়ে রাখা। ইবন আশূর এতে দুই দলের জন্য উপদেশ শোনেন। মুসলিমদের নেতাদের জন্য: অনুসারীদের গোমরাহিতে ঠেলে দেবেন না, তাদের খেয়ালখুশিকে সুন্দর করে দেখাবেন না। সাধারণ মানুষের জন্য: যে শুধু তাঁদের খেয়ালখুশিতে সায় দেয় আর খাঁটি পরামর্শ দেয় না, তাকে সমর্থন করে যাবেন না। শেষে তিনি আনেন সেই হাদীস, প্রত্যেকেই রক্ষক আর নিজের অধীনদের ব্যাপারে জিজ্ঞাসিত হবে (বুখারী ৮৯৩)। সেটি ৬৬:৬ আয়াতের আলোচনায় আছে। এখানে পড়া কোনো তাফসীর আয়াতটির নাযিলের আলাদা কোনো উপলক্ষ জানায়নি।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes people who denied Allah's signs, as the text describes them, and it licenses nothing against any living person or community. No leader or group of today may be written into it, and nobody misled by a parent, teacher or leader should be mocked, or told that the wrong done to them was nothing. For the reader the quarrel has not happened. Whoever misled someone can still go back and say so; whoever was misled can still turn around. We set 7:43 beside this, where the people of the Garden claim no favour over anyone: praise be to Allah, who guided us to this.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তাদের কথা বলে যারা আল্লাহর নিদর্শন অস্বীকার করেছিল, যেভাবে আয়াত নিজে তাদের বর্ণনা দিয়েছে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। আজকের কোনো নেতা বা দলের নাম এখানে বসানো যায় না। মা-বাবা, শিক্ষক বা নেতার হাতে যে ভুল পথে গেছে, তাকে নিয়ে উপহাস করা যায় না। তাকে বলাও যায় না যে তার উপর করা অন্যায়টা কিছুই নয়। পাঠকের জন্য এ ঝগড়া এখনো ঘটেনি। যে কাউকে ভুল পথে নিয়েছে, সে এখনো ফিরে গিয়ে কথাটা বলতে পারে। যে ভুল পথে গেছে, সে এখনো ঘুরে দাঁড়াতে পারে। এর পাশে আমরা রাখি ৭:৪৩ আয়াত। সেখানে জান্নাতবাসীরা কারও উপর শ্রেষ্ঠত্ব দাবি করেন না: সব প্রশংসা আল্লাহর, যিনি আমাদের এর পথ দেখিয়েছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "7:40": {
     "sections": [
       {
