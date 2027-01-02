@@ -3407,6 +3407,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "42:35": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Ships to Arguers",
+          "bn": "জাহাজ থেকে তর্কে"
+        },
+        "p": [
+          {
+            "en": "Wa-ya'lama lladhina yujadiluna fi ayatina ma lahum min mahis: and that those who dispute concerning Our signs may know that for them there is no place of escape. That is the verse as it is recited in the text shown here; another established recitation opens it differently, and we come to both below. Its nine Arabic words follow the ships that run like mountains (42:32), lie still when the wind is held back (42:33), and could be wrecked or pardoned (42:34). The reflections on 42:33 and 42:34 stay with those scenes.",
+            "bn": "ওয়া ইয়া'লামাল্লাযীনা ইয়ুজাদিলূনা ফী আয়াতিনা মা লাহুম মিম মাহীস: আর যাতে যারা আমার নিদর্শন নিয়ে বিতর্ক করে, তারা জেনে নেয় যে তাদের পালানোর কোনো জায়গা নেই। এখানে যে পাঠ দেখানো হয়েছে, অর্থটা সে অনুযায়ী। প্রতিষ্ঠিত আরেক পাঠে শুরুটা অন্যরকম, দুটির কথাই নিচে আসছে। আরবিতে নয়টি শব্দ। এর আগে গেছে পাহাড়ের মতো চলমান জাহাজ (৪২:৩২), বাতাস থামলে সেগুলোর স্থির হয়ে থাকা (৪২:৩৩), তারপর ধ্বংস বা মাফের কথা (৪২:৩৪)। ওই দৃশ্যগুলোর আলোচনা আছে ৪২:৩৩ ও ৪২:৩৪ আয়াতে।"
+          },
+          {
+            "en": "What joins this verse to them is one word, and the link is our own observation. The ships are among His signs in 42:32. In 42:33 there are signs in them for everyone patient and grateful. Here the signs return as Our signs, and a different kind of person is standing in front of them. The sea, the wind and the hulls have not changed. One onlooker learns patience and thanks from them, and another finds something to argue with.",
+            "bn": "আগের আয়াতগুলোর সঙ্গে এ আয়াতকে জোড়া দেয় একটি শব্দ: নিদর্শন। এটি আমাদের নিজেদের লক্ষ করা কথা। ৪২:৩২ আয়াতে জাহাজ তাঁর নিদর্শনের একটি। ৪২:৩৩ আয়াতে তাতে নিদর্শন আছে প্রত্যেক ধৈর্যশীল ও কৃতজ্ঞ মানুষের জন্য। এখানে শব্দটা ফিরে আসে 'আমার নিদর্শন' হয়ে, আর তার সামনে দাঁড়িয়ে থাকে অন্য ধরনের মানুষ। সাগর, বাতাস, জাহাজ সবই আগের মতো। একজন তা দেখে সবর আর শোকর শেখে, আরেকজন খুঁজে পায় তর্কের বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Signs, and Whose Quarrel",
+          "bn": "কোন নিদর্শন, কাদের ঝগড়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the disputers as those of the idolaters who quarrelled with Allah's Messenger Muhammad ﷺ over His signs, His lessons and His proofs of His oneness. Al-Qurtubi says simply: the disbelievers. Al-Baghawi says: those who deny the Qur'an. So the word ayat is heard in two ways. At-Tabari, al-Muyassar and Tantawi speak of signs that point to Allah's unity, and Tantawi adds His power. Al-Baghawi hears the Book itself. Arabic uses the same word for a sign and for a verse, and none of these commentaries argues against the other.",
+            "bn": "তাবারীর মতে এই বিতর্ককারীরা মুশরিকদের সেই লোকেরা, যারা আল্লাহর রাসূল মুহাম্মাদ ﷺ-এর সঙ্গে ঝগড়া করত আল্লাহর নিদর্শন, তাঁর দেওয়া শিক্ষা আর তাঁর একত্বের প্রমাণ নিয়ে। কুরতুবী শুধু বলেন, কাফিররা। বাগাভী বলেন, যারা কুরআনকে মিথ্যা বলে। ফলে 'আয়াত' শব্দটি দুভাবে শোনা যায়। তাবারী, মুয়াসসার ও তানতাবী বলেন আল্লাহর একত্ব দেখিয়ে দেওয়া নিদর্শনের কথা, তানতাবী সঙ্গে যোগ করেন তাঁর ক্ষমতা। বাগাভী শোনেন খোদ কিতাবের কথা। আরবিতে নিদর্শন আর কুরআনের আয়াত, দুটির জন্যই এক শব্দ। এসব তাফসীরের কোনোটি অন্যটির বিরুদ্ধে যুক্তি দেয় না।"
+          },
+          {
+            "en": "How they argue matters as much as who they are. Al-Muyassar adds to the verse's own words bi-l-batil, with falsehood. As-Sa'di names the aim: to cancel the signs by means of their falsehood. Tantawi says they have no escape because they argued with falsehood in order to refute the truth, and his phrase is nearly the wording of 18:56 and 40:5. In all three glosses the tool is falsehood, and in the last two the arguing also has a target: it sets out to bring down what is true.",
+            "bn": "তারা কারা, এর মতোই জরুরি প্রশ্ন, তারা তর্কটা করে কীভাবে। মুয়াসসার আয়াতের কথার সঙ্গে যোগ করে 'বিল বাতিল', অর্থাৎ মিথ্যা দিয়ে। সা'দী লক্ষ্যটা বলে দেন: নিজেদের মিথ্যা দিয়ে নিদর্শনগুলোকে বাতিল করে দেওয়া। তানতাবী বলেন, তাদের পালানোর পথ নেই, কারণ তারা মিথ্যা দিয়ে তর্ক করেছে সত্যকে খণ্ডন করতে। তাঁর এ কথা ১৮:৫৬ ও ৪০:৫ আয়াতের শব্দের খুব কাছাকাছি। তিনটি ব্যাখ্যাতেই হাতিয়ার হলো মিথ্যা। শেষ দুটিতে তর্কের একটা নিশানাও আছে: যা সত্য, তাকে ধসিয়ে দেওয়া।"
+          },
+          {
+            "en": "By our own count, people dispute about the signs of Allah, in this wording, in five verses. Four are in Surah Ghafir: 40:4, 40:35, 40:56 and 40:69. The reflections on 40:35 and 40:56 look at what those verses add, an argument with no authority behind it and a pride that will not reach its goal. This is the fifth, and only here does it say Our signs. It gives no motive and describes no method. It says only where the arguing ends.",
+            "bn": "আমাদের নিজেদের গণনায়, আল্লাহর নিদর্শন নিয়ে বিতর্ক করার কথা এই শব্দে এসেছে পাঁচটি আয়াতে। চারটি সূরা গাফিরে: ৪০:৪, ৪০:৩৫, ৪০:৫৬ ও ৪০:৬৯। ওই আয়াতগুলো বাড়তি যা বলে, তা আছে ৪০:৩৫ ও ৪০:৫৬ আয়াতের আলোচনায়: এমন তর্ক যার পেছনে কোনো দলিল নেই, আর এমন অহংকার যা লক্ষ্যে পৌঁছাবে না। পঞ্চমটি এই আয়াত, আর শুধু এখানেই বলা হয়েছে 'আমার নিদর্শন'। কেন তারা তর্ক করে বা কীভাবে করে, আয়াত তা বলে না। বলে শুধু তর্কের শেষ কোথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Vowel, Two Openings",
+          "bn": "এক হরকতে দুই শুরু"
+        },
+        "p": [
+          {
+            "en": "The first verb is recited in two ways. Al-Qurtubi says Nafi' and Ibn 'Amir read wa-ya'lamu, ending in u, and the rest read wa-ya'lama, ending in a. At-Tabari sorts the readings by region: most readers of Medina recite the u, and the readers of Kufa and Basra the a. Al-Baghawi gives the u to the people of Medina and of Syria, and the a to the others. The consonants are the same. One short vowel decides how the verse is tied to what came before it.",
+            "bn": "প্রথম ক্রিয়াটি পড়া হয় দুভাবে। কুরতুবী বলেন, নাফি' ও ইবন আমির পড়েন ওয়া ইয়া'লামু, শেষে পেশ দিয়ে। বাকিরা পড়েন ওয়া ইয়া'লামা, শেষে যবর দিয়ে। তাবারী পাঠ দুটিকে ভাগ করেন অঞ্চল ধরে: মদীনার অধিকাংশ কারী পড়েন পেশ, কূফা ও বসরার কারীরা পড়েন যবর। বাগাভীর হিসাবে পেশ মদীনা ও শামের লোকদের পাঠ, যবর অন্যদের। অক্ষরগুলো একই। ছোট একটি হরকতই ঠিক করে দেয়, আয়াতটি আগের কথার সঙ্গে কীভাবে বাঁধা।"
+          },
+          {
+            "en": "With the u, the sentence makes a fresh start: and those who dispute know that they have no escape. At-Tabari, al-Baghawi and al-Qurtubi all compare 9:15, where a run of promised results is finished and then, newly begun, comes: and Allah turns in forgiveness to whom He wills. Al-Qurtubi adds an everyday example, if you come to me I will come to you, and 'Abdullah is setting off. He also allows a second account: a subject has been left unspoken before the verb, and the verb says something about it.",
+            "bn": "পেশ দিয়ে পড়লে বাক্যটি নতুন করে শুরু হয়: আর যারা বিতর্ক করে, তারা জানে যে তাদের পালানোর পথ নেই। তাবারী, বাগাভী ও কুরতুবী তিনজনই মিলিয়ে দেখান ৯:১৫ আয়াতের সঙ্গে। সেখানে প্রতিশ্রুত ফলগুলোর কথা শেষ হয়, তারপর নতুন করে শুরু হয়: আর আল্লাহ যাকে ইচ্ছা তার তওবা কবুল করেন। কুরতুবী রোজকার কথার একটা উদাহরণও দেন: তুমি আমার কাছে এলে আমি তোমার কাছে যাব, আর আবদুল্লাহ রওনা হচ্ছে। আরেকটি ব্যাখ্যাও তিনি রাখেন: ক্রিয়ার আগে একটি কর্তা না-বলা রয়ে গেছে, আর ক্রিয়াটি তার সম্পর্কেই কিছু জানাচ্ছে।"
+          },
+          {
+            "en": "At-Tabari closes the question without choosing. These are two well-known readings and two familiar usages, he says, close to each other in meaning, and whoever recites either is right. A reader who has learned the verse with the a can therefore hear the other in a different mosque and know that it too is the Qur'an. The difference is in how the knowledge is joined to the scene at sea. That there is no escape is the same in both.",
+            "bn": "তাবারী কোনোটিকে বেছে না নিয়েই আলোচনা শেষ করেন। তিনি বলেন, দুটিই প্রসিদ্ধ পাঠ, দুটিই পরিচিত ব্যবহার, অর্থেও কাছাকাছি। যিনি যেটিই পড়ুন, ঠিক পড়েছেন। কাজেই যিনি একভাবে আয়াতটি শিখেছেন, অন্য মসজিদে আরেকভাবে শুনলে তিনি জানবেন, সেটিও কুরআন। পার্থক্য এইটুকু যে জানার কথাটা সাগরের দৃশ্যের সঙ্গে কীভাবে জুড়ছে। পালানোর পথ যে নেই, দুই পাঠেই তা এক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Gives the Verb Its A",
+          "bn": "যবরটা এল কোথা থেকে"
+        },
+        "p": [
+          {
+            "en": "The a needs explaining, because the verbs before it, He stills, He wrecks, He pardons, stand in the clipped form that follows if. One answer is sarf, a turning away. At-Tabari, al-Baghawi and al-Qurtubi all use the word. Al-Baghawi and al-Qurtubi say the verb was turned from the clipped form to the a for lightness, since a string of clipped verbs is disliked, and al-Qurtubi traces this sense to al-Farra'. All three point to the same ending in 3:142, whose reflection says more about sarf.",
+            "bn": "যবরের ব্যাখ্যা লাগে। কারণ আগের ক্রিয়াগুলো, তিনি থামিয়ে দেন, তিনি ধ্বংস করেন, তিনি মাফ করেন, সবই আছে 'যদি'র পরে আসা জযমের রূপে। এক উত্তর হলো সারফ, অর্থাৎ ঘুরিয়ে দেওয়া। তাবারী, বাগাভী ও কুরতুবী তিনজনই শব্দটি ব্যবহার করেন। বাগাভী ও কুরতুবী বলেন, পরপর অনেক জযম ভালো শোনায় না, তাই উচ্চারণ হালকা করতে ক্রিয়াটিকে জযম থেকে যবরে ঘোরানো হয়েছে। কুরতুবীর মতে ফাররার কথার অর্থও এ-ই। তিনজনই ৩:১৪২ আয়াতে একই যবর দেখান। সারফ নিয়ে আরও কথা আছে সে আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Others look for a hidden word, an, that. Al-Qurtubi relays this from az-Zajjaj, who explains it by the clipped verb that comes before. Abu 'Ali and al-Mubarrad, also in al-Qurtubi, treat what comes first as if it were a noun, so that the sense becomes: there will be pardon from Him, and their knowing. On that account the knowing of the disputers stands right beside the pardon that closes 42:34, as a second thing that comes to pass.",
+            "bn": "অন্যরা খোঁজেন লুকানো একটি শব্দ: আন, মানে 'যে'। কুরতুবী এ মত আনেন যাজ্জাজ থেকে। যাজ্জাজ কারণ দেখান, এর আগে জযমওয়ালা ক্রিয়া আছে। কুরতুবীতেই আবু আলী ও মুবাররাদের কথা আছে। তাঁরা আগের অংশটিকে বিশেষ্যের মতো ধরেন। তখন অর্থ দাঁড়ায়: তাঁর পক্ষ থেকে থাকবে মাফ, আর থাকবে তাদের জেনে নেওয়া। এভাবে ৪২:৩৪ আয়াতের শেষে যে মাফের কথা, বিতর্ককারীদের জানাটা দাঁড়ায় ঠিক তার পাশে, ঘটার মতো দ্বিতীয় একটি বিষয় হয়ে।"
+          },
+          {
+            "en": "A third explanation supplies a whole reason that was left unsaid. In the published English of al-Jalalayn it reads: \"He drowns them in order to exact vengeance against them and so that they may know\". The drowning there is the one 42:34 only supposes, not a wreck anyone can point to. Tantawi words it more widely: He did what He did to take retribution on the wrongdoers, and so that those who dispute may know. So this knowing is seated beside pardon, or beside retribution, or simply after a run of verbs. The accounts differ, and we set them side by side without choosing.",
+            "bn": "তৃতীয় ব্যাখ্যায় না-বলা একটা পুরো কারণ বসিয়ে দেওয়া হয়। জালালাইনের প্রকাশিত ইংরেজি অনুবাদে কথাটা এমন: তিনি তাদের ডুবিয়ে দেন তাদের থেকে প্রতিশোধ নিতে, আর যাতে তারা জেনে নেয়। এখানে সেই ডোবার কথা, ৪২:৩৪ আয়াত যা কেবল 'যদি' দিয়ে বলেছে; আঙুল তুলে দেখানো যায় এমন কোনো জাহাজডুবি নয়। তানতাবী বলেন আরও ব্যাপক ভাষায়: তিনি যা করেছেন তা করেছেন জালিমদের থেকে প্রতিশোধ নিতে, আর যাতে বিতর্ককারীরা জেনে নেয়। অর্থাৎ এই জানাকে কেউ বসান মাফের পাশে, কেউ প্রতিশোধের পাশে, কেউ কেবল একসারি ক্রিয়ার পরে। ব্যাখ্যাগুলো আলাদা। আমরা সেগুলো পাশাপাশি রাখছি, বেছে নিচ্ছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaning on a Mortal Man",
+          "bn": "মরণশীল মানুষে ভর"
+        },
+        "p": [
+          {
+            "en": "For that a, at-Tabari and al-Qurtubi call an-Nabigha as a witness: fa-in yahlik Abu Qabusa yahlik rabi'u n-nasi wa-sh-shahru l-haram, \"If Abu Qabus perishes, there perish the people's springtime and the sacred month\" (our translation). In the next line, after two clipped verbs, comes a verb of holding that ends in a: what is left to hold is the tail of a life pictured as a camel with no hump on its back. The books quote it for the vowel. What it pictures is our own remark: people whose whole springtime hung on one man, and he could die. A shelter that can die is no escape.",
+            "bn": "এই যবরের পক্ষে তাবারী ও কুরতুবী সাক্ষী মানেন কবি নাবিগাকে: ফা ইন ইয়াহলিক আবূ কাবূসা ইয়াহলিক রাবীউন নাসি ওয়াশ শাহরুল হারাম, \"আবু কাবুস যদি মারা যান, তবে শেষ হয়ে যাবে মানুষের বসন্ত আর সম্মানিত মাস\" (আমাদের অনুবাদ)। পরের পঙ্‌ক্তিতে জযমওয়ালা দুটি ক্রিয়ার পর আসে আঁকড়ে ধরার ক্রিয়া, শেষে যবর নিয়ে। তখন আঁকড়ে ধরার মতো বাকি থাকে এমন এক জীবনের লেজ, যা যেন পিঠে কুঁজ নেই এমন এক উট। কিতাবগুলো পঙ্‌ক্তিটি এনেছে হরকতের জন্য। ছবিটা নিয়ে কথাটুকু আমাদের নিজেদের: কিছু মানুষের গোটা বসন্ত ঝুলে ছিল একজন মানুষের ওপর, আর তিনিও মরণশীল। যে আশ্রয় নিজেই মরে যেতে পারে, তা পালানোর জায়গা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Does It Dawn on Them?",
+          "bn": "কখন টের পায় তারা"
+        },
+        "p": [
+          {
+            "en": "When do they come to know it? Al-Qurtubi places the moment at sea, with the winds closing in or the ships standing still, and the reflection on 42:34 gives his scene. Al-Baghawi places it far later: when they come to Allah after being raised, they know that they have nowhere to flee from His punishment. On the first reading they learn it on a deck, in this life, with the shore perhaps still ahead. On the second they learn it when every voyage is over.",
+            "bn": "কথাটা তারা জানতে পারে কখন? কুরতুবী মুহূর্তটাকে রাখেন সাগরে, যখন বাতাস চারদিক থেকে চেপে আসে বা জাহাজ থেমে থাকে। তাঁর আঁকা দৃশ্যটি আছে ৪২:৩৪ আয়াতের আলোচনায়। বাগাভী রাখেন অনেক পরে: পুনরুত্থানের পর আল্লাহর কাছে পৌঁছে তারা জানে, তাঁর আযাব থেকে পালানোর কোনো জায়গা তাদের নেই। প্রথম ব্যাখ্যায় তারা জানছে জাহাজের পাটাতনে, এই জীবনেই, হয়তো তীর তখনো সামনে। দ্বিতীয় ব্যাখ্যায় জানছে তখন, যখন সব সফর শেষ।"
+          },
+          {
+            "en": "Others fix no hour. At-Tabari and al-Muyassar tie the words to an event: there is no escape for them from Allah's punishment when He punishes them for their sins and their disbelief in Him. As-Sa'di speaks as if it had already arrived: no rescuer will save them from the penalty that has come down on them. We set these side by side and do not choose. As we read them, what al-Qurtubi and al-Baghawi share is that the knowledge comes together with the thing itself, when arguing has stopped being of any use.",
+            "bn": "অন্যরা কোনো সময় বেঁধে দেন না। তাবারী ও মুয়াসসার কথাটা জোড়েন একটি ঘটনার সঙ্গে: আল্লাহ যখন তাদের গুনাহ ও কুফরের জন্য শাস্তি দেন, তখন সে শাস্তি থেকে তাদের পালানোর পথ নেই। সা'দীর কথায় শাস্তি যেন এসেই গেছে: যে শাস্তি তাদের ওপর নেমেছে, তা থেকে কোনো উদ্ধারকারী তাদের উদ্ধার করবে না। আমরা মতগুলো পাশাপাশি রাখছি, বেছে নিচ্ছি না। আমাদের পাঠে কুরতুবী ও বাগাভীর কথায় একটা মিল আছে: জানাটা আসে ঘটনার সঙ্গে সঙ্গেই, যখন তর্ক আর কোনো কাজে লাগে না।"
+          },
+          {
+            "en": "The last four Arabic words here, ma lahum min mahis, also close 41:48. There the partners people used to call upon have vanished from them, on the Day when Allah calls out to them in 41:47, and they become certain that they have no escape. That verse speaks of people who had leaned on something. Ours speaks of people who argued. Reading the two together is our own step, but the surahs, one after the other, bring both to the same four words.",
+            "bn": "এ আয়াতের শেষ চারটি আরবি শব্দ, মা লাহুম মিম মাহীস, ৪১:৪৮ আয়াতেরও শেষ কথা। সেখানে ৪১:৪৭ আয়াতের সেই দিনের কথা, যেদিন আল্লাহ তাদের ডাক দেবেন। মানুষ যেসব শরিককে ডাকত, তারা উধাও হয়ে যায়, আর মানুষ নিশ্চিত বুঝে নেয় যে তাদের পালানোর পথ নেই। ওই আয়াত এমন মানুষের কথা বলে, যারা কিছু একটার ওপর ভর দিয়ে ছিল। আমাদের আয়াত বলে তাদের কথা, যারা তর্ক করেছিল। দুটিকে মিলিয়ে পড়াটা আমাদের নিজেদের, তবে পরপর দুই সূরা দুই দলকেই এনে দাঁড় করায় একই চারটি শব্দে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Room to Swerve",
+          "bn": "পাশ কাটানোর জায়গা নেই"
+        },
+        "p": [
+          {
+            "en": "What is a mahis? As-Suddi, in at-Tabari and al-Qurtubi, says a refuge. Qutrub, in al-Qurtubi, says a flight and a place to run to. Tantawi says a way to flee and be saved from the punishment, and Ibn Kathir says they have no way to turn aside from Our might and retribution, because they are overpowered by Our power. As-Sa'di puts a person in the word's place: no rescuer. Some name the act of running and some the shelter at the end of it, and the verse denies them all.",
+            "bn": "মাহীস কী? সুদ্দী বলেন আশ্রয়, তাঁর কথা আছে তাবারী ও কুরতুবীতে। কুরতুবীতে কুতরুবের কথা: পালানো, আর পালিয়ে যাওয়ার জায়গা। তানতাবী বলেন, শাস্তি থেকে পালিয়ে বাঁচার পথ। ইবন কাসীর বলেন, আমার পরাক্রম ও প্রতিশোধ থেকে সরে যাওয়ার কোনো উপায় তাদের নেই, কারণ তারা আমার ক্ষমতার কাছে পরাভূত। সা'দী শব্দটির জায়গায় একজন মানুষকে বসান: কোনো উদ্ধারকারী নেই। কেউ বলেন দৌড়ে পালানোর কথা, কেউ বলেন দৌড়ের শেষে আশ্রয়ের কথা। আয়াত সবকটিই নাকচ করে।"
+          },
+          {
+            "en": "Al-Qurtubi takes the word back to Arab speech. They said hasa of a camel when it threw its rider, and they said that a man yahisu 'ani l-haqq, swerves away from the truth. The second usage sits strikingly close to this verse, though the remark is ours and not his. These people swerved when the signs were shown to them, and when they look for room to swerve once more, there is none. The reflection on 50:36 follows the word through its five places in the Qur'an.",
+            "bn": "কুরতুবী শব্দটিকে নিয়ে যান আরবদের মুখের ভাষায়। উট আরোহীকে ফেলে দিলে তারা বলত 'হাসা'। আবার কেউ সত্য থেকে সরে গেলে বলত, সে 'ইয়াহীসু আনিল হাক্ক'। দ্বিতীয় ব্যবহারটি এ আয়াতের আশ্চর্য রকম কাছে, যদিও এ কথা আমাদের, তাঁর নয়। নিদর্শন দেখানোর সময় এরা পাশ কাটিয়ে গিয়েছিল। এবার আবার পাশ কাটানোর জায়গা খুঁজতে গিয়ে দেখে, জায়গা নেই। কুরআনের পাঁচ জায়গায় শব্দটি কীভাবে এসেছে, তা আছে ৫০:৩৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Knowledge, in Time",
+          "bn": "একই জানা, সময় থাকতে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's sentence about the sea has an exception in it: they know that there is no refuge for them except Allah. So the knowledge that shuts every other door leaves one open. The Qur'an shows people who reached it in time. In 9:118 three Companions (RA), with the wide earth grown narrow around them, were certain that there is no refuge from Allah except with Him, and He turned to them in mercy. The reflection on that verse tells their story. Setting it beside ours is our own reading.",
+            "bn": "সাগর নিয়ে কুরতুবীর বাক্যে একটা ব্যতিক্রম আছে: তারা জানে, আল্লাহ ছাড়া তাদের কোনো আশ্রয় নেই। মানে যে জানা বাকি সব দরজা বন্ধ করে, সেটিই একটা দরজা খোলা রাখে। সময় থাকতেই এ কথা জেনেছেন, এমন মানুষও কুরআনে আছেন। ৯:১১৮ আয়াতে তিনজন সাহাবী (রাঃ), প্রশস্ত পৃথিবী যাঁদের জন্য সংকীর্ণ হয়ে এসেছিল, নিশ্চিত জেনেছিলেন যে আল্লাহর কাছ থেকে বাঁচার আশ্রয় তাঁর কাছে ছাড়া আর কোথাও নেই। আর তিনি দয়া করে তাঁদের দিকে ফিরলেন। তাঁদের ঘটনা আছে সে আয়াতের আলোচনায়। আয়াত দুটিকে পাশাপাশি রাখা আমাদের নিজেদের পাঠ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Word Against Asking",
+          "bn": "প্রশ্ন করায় দোষ নেই"
+        },
+        "p": [
+          {
+            "en": "A limit must be stated plainly. The verse speaks of people who fought Allah's signs, and the commentaries describe those who denied them, at-Tabari the idolaters who quarrelled with the Messenger ﷺ. It licenses nothing against any living person or community: no contempt, no threat, no harm. Nobody may point it at a neighbour who doubts, a student who asks or a Muslim who disagrees, and nobody may call a person lost at sea, or in any other disaster, an arguer who was caught. Who has no escape is for Allah alone to say.",
+            "bn": "একটা সীমা স্পষ্ট করে বলা দরকার। আয়াতটি তাদের কথা বলে যারা আল্লাহর নিদর্শনের বিরুদ্ধে লড়েছিল, আর তাফসীরগুলো বলে অস্বীকারকারীদের কথা, তাবারী বলেন রাসূল ﷺ-এর সঙ্গে ঝগড়া করা মুশরিকদের কথা। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না: অবজ্ঞা নয়, হুমকি নয়, ক্ষতি নয়। যে প্রতিবেশী সন্দেহে আছেন, যে ছাত্র প্রশ্ন করে, যে মুসলিম ভিন্নমত রাখেন, কারও দিকে এ আয়াত তাক করা যাবে না। সাগরে বা অন্য কোনো দুর্যোগে হারিয়ে যাওয়া কাউকে ধরা-পড়া তর্ককারীও বলা যাবে না। কার পালানোর পথ নেই, তা বলার অধিকার শুধু আল্লাহর।"
+          },
+          {
+            "en": "Nor is all arguing blamed. The same verb is a command in 16:125, where the Prophet ﷺ is told to argue with people in the way that is best, and 29:46 asks the same manner of believers. What the commentaries describe here is falsehood used to cancel a sign. None of those read here attaches a hadith to this verse or gives an occasion for it, so none is quoted. The next time a reminder stings and a clever reply is ready, wait a moment before using it. Ask whether the reminder is true.",
+            "bn": "সব তর্কও দোষের নয়। ১৬:১২৫ আয়াতে এই একই ক্রিয়া এসেছে আদেশ হয়ে। সেখানে নবী ﷺ-কে বলা হয়েছে, আপনি মানুষের সঙ্গে বিতর্ক করুন সবচেয়ে সুন্দর পন্থায়। ২৯:৪৬ আয়াতে মুমিনদের কাছেও একই আচরণ চাওয়া হয়েছে। তাফসীরগুলো এখানে যার কথা বলে, তা হলো নিদর্শনকে বাতিল করতে মিথ্যার ব্যবহার। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে হাদীস বা নাযিলের উপলক্ষ আনেনি, তাই কোনো হাদীস উদ্ধৃত হলো না। এরপর কোনো উপদেশ গায়ে লাগলে আর মুখে চটপট একটা জবাব এসে গেলে একটু থামুন। আগে নিজেকে জিজ্ঞেস করুন, কথাটা কি সত্য?"
+          }
+        ]
+      }
+    ]
+  },
   "42:36-38": {
     "sections": [
       {

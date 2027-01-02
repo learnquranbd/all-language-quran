@@ -80797,6 +80797,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Enjoy what is lawful as something small and passing, thank Allah for it, and look at where it is leading you before you envy what anyone else has.",
     "lessonBn": "হালাল জিনিস উপভোগ করুন, তবে তা সামান্য আর অল্প দিনের জেনে। এর জন্য আল্লাহর শোকর করুন। অন্যের যা আছে তা দেখে হিংসা করার আগে দেখুন, নিজেরটা আপনাকে কোথায় নিয়ে যাচ্ছে।"
+  },
+  "42:35": {
+    "reflectionEn": "For three verses we have been watching ships: running like mountains, lying still when the wind drops, wrecked or spared. Now the surah turns from ships to people. It looks at those who argue over Allah's signs and sets one fact beside them: for them there is no way out. They are not blamed for thinking or for asking. Their trouble is that they fight what has been shown to them. A quick answer can get me out of an awkward conversation, and sometimes out of blame. It cannot take me out of Allah's reach. So let me look at my own arguing. When something true comes close, do I turn and face it, or do I start looking for a side door?",
+    "reflectionBn": "তিন আয়াত ধরে আমরা জাহাজ দেখছিলাম। পাহাড়ের মতো জাহাজ চলছে, বাতাস পড়ে গেলে থেমে থাকছে, কখনো ধ্বংসের মুখে, কখনো রক্ষা পাচ্ছে। এবার সূরা জাহাজ থেকে চোখ ফেরায় মানুষের দিকে। যারা আল্লাহর নিদর্শন নিয়ে তর্ক করে, তাদের পাশে সে একটা সত্য রেখে দেয়: তাদের পালানোর কোনো পথ নেই। ভাবা বা প্রশ্ন করার জন্য এখানে কাউকে দোষ দেওয়া হচ্ছে না। সমস্যা হলো, যা চোখের সামনে দেখিয়ে দেওয়া হয়েছে, তারা লড়ছে তারই সঙ্গে। চটপট একটা জবাব দিয়ে আমি অস্বস্তিকর আলাপ থেকে বেরিয়ে আসতে পারি, কখনো দায় থেকেও। কিন্তু আল্লাহর নাগালের বাইরে যেতে পারি না। তাই নিজের তর্কগুলোর দিকে একবার তাকাই। সত্য কাছে এলে আমি কি তার মুখোমুখি হই, নাকি পাশের দরজা খুঁজতে শুরু করি?",
+    "pointsEn": [
+      "What was the last reminder I argued with, and did I answer what it said or only find a way around it?",
+      "When I ask a question about the faith, what would I do if the answer turned out to be clear?",
+      "Which sign of Allah have I grown so used to that I talk about it and no longer learn from it?",
+      "What am I quietly counting on to get me out, if Allah were to ask me about this week?",
+      "Is there someone whose honest question I treated as an attack?"
+    ],
+    "pointsBn": [
+      "শেষ কোন উপদেশটার সঙ্গে আমি তর্ক করেছি? তার কথার জবাব দিয়েছি, নাকি শুধু পাশ কাটানোর পথ খুঁজেছি?",
+      "দ্বীন নিয়ে যখন প্রশ্ন করি, উত্তরটা পরিষ্কার হয়ে গেলে আমি কী করব?",
+      "আল্লাহর কোন নিদর্শন আমার এত চেনা হয়ে গেছে যে তা নিয়ে কথা বলি, কিন্তু তা থেকে আর কিছু শিখি না?",
+      "আল্লাহ যদি এই সপ্তাহটার হিসাব চান, পার পাওয়ার জন্য আমি মনে মনে কিসের ওপর ভরসা করে আছি?",
+      "কারও সৎ প্রশ্নকে আমি কি আক্রমণ বলে ধরে নিয়েছি?"
+    ],
+    "lessonEn": "Ask honestly about Allah's signs and accept what becomes clear; no argument will carry you out of His reach, so turn to Him while turning back is open.",
+    "lessonBn": "আল্লাহর নিদর্শন নিয়ে সৎভাবে প্রশ্ন করুন, আর যা পরিষ্কার হয়ে যায় তা মেনে নিন। কোনো তর্কই আপনাকে তাঁর নাগালের বাইরে নেবে না, তাই ফেরার পথ খোলা থাকতেই তাঁর দিকে ফিরুন।"
   }
 };
 
