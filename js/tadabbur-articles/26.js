@@ -11847,6 +11847,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:153": {
+    "sections": [
+      {
+        "h": {
+          "en": "Thamud Reply to the Sermon",
+          "bn": "নসিহতের জবাবে সামূদ"
+        },
+        "p": [
+          {
+            "en": "Qalu innama anta mina l-musahharin: they said, you are only one of the musahharin. Five Arabic words answer a speech that began at 26:142. Salih (AS) had asked his people whether they would not fear Allah, told them he wanted no wage, reminded them of gardens, springs and carved houses, and warned them in 26:151 and 26:152 against obeying those who spoil the land and mend nothing. Ibn Kathir introduces the line as Thamud's reply to their prophet when he called them to worship their Lord.",
+            "bn": "কালূ ইন্নামা আনতা মিনাল মুসাহহারীন: তারা বলল, তুমি তো কেবল মুসাহহারদের একজন। ২৬:১৪২ আয়াতে যে নসিহত শুরু হয়েছিল, তার জবাব এল আরবি পাঁচটি শব্দে। সালিহ (আঃ) তাঁর কওমকে জিজ্ঞেস করেছিলেন তারা কি আল্লাহকে ভয় করবে না। জানিয়েছিলেন, কোনো পারিশ্রমিক তিনি চান না। মনে করিয়ে দিয়েছিলেন বাগান, ঝরনা আর পাহাড় কেটে বানানো ঘরের কথা। ২৬:১৫১ ও ২৬:১৫২ আয়াতে সাবধান করেছিলেন, যারা জমিনে অনর্থ ঘটায় আর কিছুই শোধরায় না, তাদের কথা যেন না মানে। ইবন কাসীর এ আয়াতের পরিচয় দেন এভাবে: নবী যখন সামূদকে তাদের রবের ইবাদতের দিকে ডাকলেন, এ ছিল তাদের জবাব।"
+          },
+          {
+            "en": "Ibn 'Ashur describes what kind of reply it is: they answered his admonition with slander, claiming that he had lost his good sense and that his state had changed. The accusation is Thamud's. The Qur'an reports it without approving it, and it licenses nothing against any living person or community. This article's own observation is how little of the sermon survives in the answer: not the gardens, not the wage he refused, not the fear of Allah. They turn from what Salih (AS) said to what he is. The commentators differ over what they called him: a man bewitched, or a man who merely eats and drinks.",
+            "bn": "জবাবটা কোন ধরনের, ইবন আশূর তা বলে দেন: নসিহতের জবাব তারা দিল অপবাদ দিয়ে। তাদের দাবি, তাঁর সুবুদ্ধি হারিয়ে গেছে, অবস্থা বদলে গেছে। অপবাদটা সামূদের। কুরআন তা শুধু জানায়, সমর্থন করে না, আর জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। এই প্রবন্ধের নিজের পর্যবেক্ষণ হলো, জবাবে নসিহতের প্রায় কিছুই নেই: বাগানের কথা নেই, যে পারিশ্রমিক তিনি নেননি তার কথা নেই, আল্লাহর ভয়ের কথাও নেই। সালিহ (আঃ) কী বললেন তা ছেড়ে তারা কথা তুলল তিনি কেমন মানুষ তা নিয়ে। তারা তাঁকে ঠিক কী বলেছিল, তা নিয়ে তাফসীরকারদের মতভেদ আছে: জাদুগ্রস্ত মানুষ, অথবা এমন মানুষ যে কেবল খায় আর পান করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Magic, or the Lung",
+          "bn": "জাদু, নাকি ফুসফুস"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens his comment by saying that the interpreters differed over musahharin, and the difference starts in the root. The first path runs through sihr, magic. Ibn 'Ashur explains musahhar as a man on whom magic has been worked so that it takes firm hold of him, and az-Zamakhshari as a man bewitched many times over, until magic has overcome his mind. On this path the word is a remark about the state of a man's reason, and it says that the reason is gone.",
+            "bn": "তাবারী শুরুতেই জানিয়ে দেন, মুসাহহারীন শব্দের অর্থ নিয়ে তাফসীরকারেরা একমত নন। মতভেদের শুরু শব্দের মূল থেকেই। এক পথ গেছে সিহর, অর্থাৎ জাদুর দিকে। ইবন আশূরের ব্যাখ্যায় মুসাহহার সেই ব্যক্তি, যার উপর এমন জাদু করা হয়েছে যা তাকে শক্ত করে পেয়ে বসেছে। যামাখশারীর ভাষায়, যাকে এতবার জাদু করা হয়েছে যে জাদু তার বুদ্ধিকে কাবু করে ফেলেছে। এ পথে শব্দটা মানুষের বিবেচনাবোধ নিয়ে মন্তব্য, আর মন্তব্যটা এই যে সেটা আর নেই।"
+          },
+          {
+            "en": "The other path runs through sahr, a part of the body. Al-Qurtubi and Ibn Kathir explain sahr as the lung. Ar-Razi, listing this as one of several explanations, places it at the top of the belly, says that every creature that eats is musahhar, and relays from al-Farra' that the musahhar is one with a hollow inside. On this path the word has nothing to do with spells. It describes a body that has to be filled, and it says that Salih (AS) has one like everybody else.",
+            "bn": "অন্য পথটা গেছে সাহর শব্দের দিকে, যা শরীরের একটা অংশের নাম। কুরতুবী ও ইবন কাসীর সাহরের অর্থ বলেন ফুসফুস। রাযী কয়েকটি ব্যাখ্যার একটি হিসেবে এটি আনেন: সাহর পেটের উপরের অংশ, আর যে প্রাণীই খায় সে মুসাহহার। ফাররা থেকে তিনি আরও উদ্ধৃত করেন, মুসাহহার সে-ই যার ভেতরটা ফাঁপা। এ পথে জাদুমন্ত্রের সঙ্গে শব্দটার কোনো সম্পর্ক নেই। এখানে কথা হচ্ছে এমন এক শরীরের, যাকে খাবার দিয়ে ভরতে হয়। আর বলা হচ্ছে, সবার মতো সালিহ (আঃ)-এরও তেমনই এক শরীর আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Hear a Spell",
+          "bn": "যাঁরা জাদুর কথাই শোনেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives the first reading from Mujahid, by two routes, and from Qatada: you are only one of the bewitched. Al-Baghawi reports it from the same two and adds a second word, deceived, explaining that they meant someone bewitched time after time. Al-Muyassar paraphrases in the same direction: one of those so heavily bewitched that magic has overcome your mind. As-Sa'di draws out what follows from the charge in their mouths: you have been bewitched, so you are raving, saying things that carry no meaning.",
+            "bn": "প্রথম অর্থটি তাবারী আনেন মুজাহিদ থেকে দুই সূত্রে, আর কাতাদা থেকে: তুমি তো কেবল জাদুগ্রস্তদের একজন। বাগাভীও এই দুজনের নামেই কথাটা আনেন, সঙ্গে জুড়ে দেন আরেকটা শব্দ, প্রতারিত। তিনি বুঝিয়ে বলেন, উদ্দেশ্য এমন কেউ যাকে বারবার জাদু করা হয়েছে। মুয়াসসারের ভাবার্থও একই দিকে: তুমি তাদেরই একজন যাদের উপর অনেক জাদু করা হয়েছে, শেষে জাদু তোমার বুদ্ধিকে কাবু করে ফেলেছে। তাদের মুখে এ অপবাদের ফল কী দাঁড়ায়, সা'দী তা খুলে বলেন: তোমাকে জাদু করা হয়েছে, তাই তুমি প্রলাপ বকছ, যার কোনো মানে নেই।"
+          },
+          {
+            "en": "Ibn Kathir sets both readings down and then weighs them. The more apparent, he writes, is the view of Mujahid and Qatada: they are saying that in this speech of yours you are bewitched, a man with no mind. His wording ties the insult to the speech. It is what Salih (AS) has just said, the call to worship Allah, that they offer as the symptom. These are Thamud's words, which the Qur'an quotes as theirs. Ibn 'Ashur calls them slander, and nothing in the commentaries read here treats them as anything else.",
+            "bn": "ইবন কাসীর দুটো অর্থই উল্লেখ করেন, তারপর ওজন করেন। তাঁর মতে মুজাহিদ ও কাতাদার কথাই বেশি স্পষ্ট: তারা বলছে, তোমার এই কথাবার্তায় তুমি জাদুগ্রস্ত, তোমার কোনো বুদ্ধি নেই। খেয়াল করার মতো ব্যাপার, গালিটাকে তিনি জুড়ে দেন কথার সঙ্গে। সালিহ (আঃ) এইমাত্র যা বললেন, আল্লাহর ইবাদতের সেই ডাকটাকেই তারা দেখাচ্ছে রোগের লক্ষণ হিসেবে। কথাগুলো সামূদের, কুরআন তাদের কথা হিসেবেই তা তুলে ধরেছে। ইবন আশূর একে বলেন অপবাদ, আর এখানে পড়া কোনো তাফসীরেই একে অন্য কিছু ভাবা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Hear a Body",
+          "bn": "যাঁরা শোনেন দেহের কথা"
+        },
+        "p": [
+          {
+            "en": "The second reading comes from Ibn 'Abbas (RA), through Abu Salih: one of the created beings. Al-Baghawi has it from al-Kalbi by the same route in a longer form, created beings kept going on food and drink, and spells out the taunt: you eat food and drink, and you are not an angel. At-Tabari then turns to those who know the speech of the Arabs for how the word can carry this. Some of the Basrans used to say that whatever eats, human or animal, is musahhar, because it has a sahr that takes in what it eats.",
+            "bn": "দ্বিতীয় অর্থটি এসেছে ইবন আব্বাস (রাঃ) থেকে, আবু সালিহের সূত্রে: সৃষ্ট জীবদের একজন। বাগাভী একই সূত্রে কালবীর মাধ্যমে কথাটা আরেকটু লম্বা করে আনেন: এমন সৃষ্টি, খাবার আর পানীয় দিয়ে যাদের চালিয়ে রাখা হয়। খোঁচাটাও তিনি খুলে বলেন: তুমি খাও, পান করো, তুমি তো ফেরেশতা নও। শব্দটা এমন অর্থ কীভাবে বহন করে, তাবারী তা খোঁজেন আরবি ভাষাবিদদের কাছে। বসরার কেউ কেউ বলেন, মানুষ হোক বা পশু, যে-ই খায় সে-ই মুসাহহার, কারণ তার একটা সাহর আছে, খাবার সেখানে গিয়ে জমা হয়।"
+          },
+          {
+            "en": "At-Tabari himself chooses this side. What is right in his view is the saying he reported from Ibn 'Abbas (RA), and he unfolds it as a full sentence in Thamud's voice: you are only one of the created beings who are kept going on food and drink as we are; you are neither a lord nor an angel, that we should obey you and know that you are truthful in what you say. Heard this way, the insult contains a fact. Salih (AS) did eat and drink. The fault lies in what they took the fact to prove.",
+            "bn": "তাবারী নিজে এ পক্ষই বেছে নেন। তাঁর মতে সঠিক হলো ইবন আব্বাস (রাঃ) থেকে আনা কথাটি। সামূদের মুখে বসিয়ে তিনি সেটাকে পুরো বাক্যে মেলে ধরেন: তুমি তো কেবল সৃষ্ট জীবদের একজন, আমাদের মতোই খাবার আর পানীয়ে যাদের দিন চলে। তুমি রবও নও, ফেরেশতাও নও যে আমরা তোমার কথা মানব আর জানব তুমি সত্য বলছ। এভাবে শুনলে গালিটার ভেতরে একটা সত্য তথ্য আছে। সালিহ (আঃ) সত্যিই খেতেন, পান করতেন। গোলমালটা অন্য জায়গায়: এ তথ্য থেকে তারা যা প্রমাণ করতে চাইল, সেখানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Line of Labid, Twice Read",
+          "bn": "লাবীদের এক পঙ্‌ক্তি, দুই পাঠ"
+        },
+        "p": [
+          {
+            "en": "Both groups of grammarians in at-Tabari lean on the same verse of the poet Labid: if you ask us what we are, we are sparrows of this musahhar mankind (our translation). The reflection on 17:47 meets this line too, over the related word mashur. For the Basrans it proves that the word means creatures that eat. Some of the Kufan grammarians said much the same, tracing it to the expression your sahr has swollen, that is, you take food and drink and are kept occupied by it.",
+            "bn": "তাবারীর উদ্ধৃত দুই দল ব্যাকরণবিদই ভর দেন কবি লাবীদের একই পঙ্‌ক্তির উপর: আমরা কী, এ কথা যদি জিজ্ঞেস করো, তবে আমরা এই মুসাহহার মানবকুলের চড়ুই (আমাদের অনুবাদ)। কাছাকাছি শব্দ মাসহূর নিয়ে আলোচনায় ১৭:৪৭ আয়াতের প্রবন্ধেও এ পঙ্‌ক্তির দেখা মেলে। বসরার ভাষাবিদদের কাছে এটা প্রমাণ যে শব্দটার মানে খাবার-খাওয়া প্রাণী। কুফার কিছু ব্যাকরণবিদও প্রায় একই কথা বলেন। তাঁরা শব্দটার উৎস দেখান একটা বাগধারায়, তোমার সাহর ফুলে উঠেছে, মানে তুমি খাও আর পান করো, আর তা-ই তোমাকে ভুলিয়ে রাখে।"
+          },
+          {
+            "en": "But the Kufan took Labid's line a step further. This musahhar mankind, he said, is mankind kept diverted and deceived, and he passes on a view that sihr, magic, itself comes from this, because it is like a deception. In that remark the two paths nearly touch: food that keeps a person busy and a spell that fools him share one idea. The names cross over as well. Al-Qurtubi, citing ath-Tha'labi, lists Mujahid and Qatada for the food and drink reading too, and al-Mawardi counts seven interpretations in all.",
+            "bn": "তবে লাবীদের পঙ্‌ক্তি নিয়ে কুফার ব্যাকরণবিদ আরও এক ধাপ এগোন। তাঁর মতে এই মুসাহহার মানবকুল মানে সেই মানুষ, যাকে ভুলিয়ে রাখা হয়েছে, ধোঁকায় রাখা হয়েছে। তিনি এমন মতও আনেন যে সিহর, অর্থাৎ জাদু শব্দটাই এখান থেকে এসেছে, কারণ জাদুও একরকম ধোঁকা। এ কথায় দুই পথ প্রায় মিলে যায়: যে খাবার মানুষকে ব্যস্ত রাখে আর যে জাদু তাকে বোকা বানায়, দুটোর ভাব একই। নামগুলোও এপার-ওপার হয়। সা'লাবীর বরাতে কুরতুবী মুজাহিদ ও কাতাদার নাম খাবার-পানীয়ের অর্থের পক্ষেও লেখেন। আর মাওয়ার্দী গুনে গুনে মোট সাতটি ব্যাখ্যা দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Judges, Two Verdicts",
+          "bn": "দুই বিচারক, দুই রায়"
+        },
+        "p": [
+          {
+            "en": "So at-Tabari and Ibn Kathir stand on opposite sides with the same reports in front of them, and this article leaves the choice where they left it. The next verse, you are only a man like us, can be joined to either reading. Al-Alusi shows how. If musahhar means a being with lungs, 26:154 confirms it by saying the same thing again in plain words; Abu as-Su'ud says this as well. If it means bewitched, al-Alusi takes 26:154 as the reason: you are like us, with nothing to set you apart, so your claim can only come from a fault in your mind.",
+            "bn": "তাহলে একই বর্ণনা সামনে রেখে তাবারী আর ইবন কাসীর দাঁড়ালেন দুই পাশে। তাঁরা বিষয়টা যেখানে রেখে গেছেন, এ প্রবন্ধও সেখানেই রাখছে। পরের আয়াতের কথা, তুমি আমাদের মতো মানুষ ছাড়া কিছু নও, দুই অর্থের সঙ্গেই জোড়া লাগে। কীভাবে, আলূসী তা দেখান। মুসাহহার মানে যদি হয় ফুসফুসওয়ালা প্রাণী, তবে ২৬:১৫৪ একই কথা সোজা ভাষায় আবার বলে তাকে জোরদার করছে। আবুস সুঊদও তা-ই বলেন। আর যদি মানে হয় জাদুগ্রস্ত, তবে আলূসীর মতে ২৬:১৫৪ তার কারণ: তুমি আমাদেরই মতো, আলাদা করার মতো কিছু তোমার নেই, কাজেই তোমার দাবিটা এসেছে মাথার গোলমাল থেকেই।"
+          },
+          {
+            "en": "Al-Qurtubi gives the bewitched reading the same logic: magic has struck you and your mind has failed, because you are a human like us, so why claim the message for yourself and not for us? As this article reads them, the two readings share a floor: both treat an ordinary human being as someone who could not have been sent. Ibn 'Ashur says so directly: in their claim a messenger had to be a creature that breaks the usual order, such as an angel or a jinn. The reflections on 54:24 and 26:186 take up that objection.",
+            "bn": "জাদুগ্রস্ত অর্থটার পেছনে কুরতুবীও একই যুক্তি দেখান: তোমাকে জাদুতে ধরেছে, তোমার বুদ্ধি অচল হয়ে গেছে, কারণ তুমি তো আমাদের মতোই মানুষ। তাহলে আমাদের বাদ দিয়ে রিসালাতের দাবি তুমি কেন করছ? এই প্রবন্ধের পাঠে দুই অর্থের তলার মাটি একই: দুটোতেই ধরে নেওয়া হচ্ছে, সাধারণ একজন মানুষকে আল্লাহ পাঠাতেই পারেন না। ইবন আশূর কথাটা সরাসরি বলেন: তাদের দাবিতে রাসূল হতে হলে তাকে হতে হবে নিয়মভাঙা কোনো সৃষ্টি, যেমন ফেরেশতা কিংবা জিন। এ আপত্তি নিয়ে আলোচনা আছে ৫৪:২৪ ও ২৬:১৮৬ আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Filed Among the Many",
+          "bn": "একজন নয়, একটা দলের লোক"
+        },
+        "p": [
+          {
+            "en": "They did not say you are musahhar. They said you are one of the musahharin, and Ibn 'Ashur holds that this is the stronger way to put it. He compares 26:116, where the people of Nuh (AS) threatened that he would be one of those stoned, which he explains as a threat to count him with the ruffians punished that way. At 26:185 he adds the threat to Lut (AS) in 26:167, that he would be one of those driven out. The phrasing takes a man out of his own name and puts him in a category.",
+            "bn": "তারা বলেনি, তুমি মুসাহহার। বলেছে, তুমি মুসাহহারদের একজন। ইবন আশূরের মতে এভাবে বলাটাই বেশি জোরালো। তুলনা হিসেবে তিনি আনেন ২৬:১১৬, যেখানে নূহ (আঃ)-এর কওম হুমকি দিয়েছিল, তিনি হবেন পাথর মেরে শাস্তি দেওয়া লোকদের একজন। তাঁর ব্যাখ্যায় হুমকিটার মানে, যে দুর্বৃত্তদের এভাবে শাস্তি দেওয়া হয়, নূহ (আঃ)-কেও তাদের দলে ধরা হবে। ২৬:১৮৫ আয়াতের আলোচনায় তিনি ২৬:১৬৭ আয়াতও জুড়ে দেন, যেখানে লূত (আঃ)-কে বলা হয়েছিল তিনি হবেন বহিষ্কৃতদের একজন। এমন কথায় মানুষটার নিজের নাম মুছে যায়, পড়ে থাকে একটা শ্রেণি।"
+          },
+          {
+            "en": "This article adds a comparison of its own from the same surah. Pharaoh uses the shape on Musa (AS) in 26:29: I will surely make you one of those imprisoned. In 26:154, right after our verse, Thamud use it once more, telling Salih (AS) to bring a sign if he is one of the truthful. Ibn 'Ashur explains that phrase too as a class, those known for truthfulness, by which they mean truthful messengers. So within two short verses, as we read them, they name two groups, and they have put him in the first before asking for any sign that he belongs to the second.",
+            "bn": "একই সূরা থেকে এ প্রবন্ধ নিজের একটি তুলনা যোগ করছে। ২৬:২৯ আয়াতে মূসা (আঃ)-কে ফেরাউনও এই ছাঁচেই হুমকি দেয়: আমি তোমাকে অবশ্যই কয়েদিদের একজন বানিয়ে ছাড়ব। আমাদের আয়াতের ঠিক পরেই, ২৬:১৫৪ আয়াতে, সামূদ নিজেরাই ছাঁচটা আবার ব্যবহার করে। সালিহ (আঃ)-কে তারা বলে, তুমি যদি সত্যবাদীদের একজন হও, তাহলে একটা নিদর্শন আনো। ইবন আশূর এ কথাকেও একটা শ্রেণির নাম হিসেবে বোঝান: সত্যবাদিতায় পরিচিত দল, মানে সত্যবাদী রাসূলগণ। আমাদের পাঠে তাই ছোট দুটি আয়াতে তারা দুটো দলের নাম নিল, আর দ্বিতীয় দলের প্রমাণ হিসেবে নিদর্শন চাওয়ার আগেই তাঁকে প্রথম দলে ফেলে রাখল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Charge, Plus One Wa",
+          "bn": "একই অপবাদ, বাড়তি এক ওয়াও"
+        },
+        "p": [
+          {
+            "en": "The whole line comes back in 26:185, word for word, this time aimed at Shu'ayb (AS) by the people of the thicket. Ibn Kathir remarks there that they answered their messenger as Thamud had answered theirs, for their hearts were alike. What follows begins to differ, at first by a single letter. Thamud go straight on: you are only a man like us. The people of the thicket say: and you are only a man like us. Az-Zamakhshari asks whether the added wa, and, alters the meaning, and says that it does.",
+            "bn": "পুরো বাক্যটা ২৬:১৮৫ আয়াতে হুবহু ফিরে আসে। এবার লক্ষ্য শুআইব (আঃ), বলছে আইকাবাসীরা। ইবন কাসীর সেখানে মন্তব্য করেন, সামূদ তাদের রাসূলকে যে জবাব দিয়েছিল, এরাও নিজেদের রাসূলকে সেই জবাবই দিল, কারণ তাদের অন্তর একই রকম। তফাত শুরু হয় পরের কথায়, প্রথমে মাত্র একটি হরফে। সামূদ একটানা বলে যায়: তুমি আমাদের মতো মানুষ ছাড়া কিছু নও। আইকাবাসীরা বলে: আর তুমি আমাদের মতো মানুষ ছাড়া কিছু নও। এই বাড়তি ওয়াও, মানে আর, কি অর্থ বদলায়? যামাখশারী প্রশ্নটা তোলেন, আর জবাব দেন, হ্যাঁ, বদলায়।"
+          },
+          {
+            "en": "With the wa, he explains, two things are meant, and each in their eyes rules a messenger out: being musahhar, and being human. Without it, in Thamud's mouth, only one thing is meant, that he is musahhar, and his being a man like them is brought in to support it. Ibn 'Ashur agrees about the difference in route, but says both sentences arrive at the same place. On az-Zamakhshari's account, then, Thamud's reply is a single accusation with a single prop: that Salih (AS) was a man like them.",
+            "bn": "তাঁর ব্যাখ্যা এই: ওয়াও থাকলে উদ্দেশ্য দুটো কথা, আর তাদের চোখে দুটোর প্রতিটিই রাসূল হওয়ার পথে বাধা। এক, মুসাহহার হওয়া। দুই, মানুষ হওয়া। সামূদের মুখে ওয়াও নেই, তাই সেখানে কথা একটাই: তিনি মুসাহহার। তাদের মতো মানুষ হওয়ার কথাটা আনা হয়েছে সেটাকেই ঠেকা দিতে। পথ যে আলাদা, ইবন আশূরও তা মানেন, তবে তাঁর মতে দুই বাক্য শেষে একই জায়গায় পৌঁছায়। যামাখশারীর ব্যাখ্যায় সামূদের জবাব তাহলে একটিমাত্র অপবাদ, তার ঠেকাও একটি: সালিহ (আঃ) তাদের মতোই মানুষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Label Leaves Standing",
+          "bn": "তকমার পরেও যা টিকে থাকে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse or gives an occasion for it. A narration in Sahih Muslim (868), not connected to the verse, shows the same kind of label at work in Makkah. Dimad heard people there call the Prophet ﷺ mad, went to him offering a cure, listened to what he actually said, and embraced Islam. Its wording is in the reflection on 23:70. He had been handed a label too; the difference is that he went and heard the words.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি, নাযিলের কোনো উপলক্ষও বলেনি। সহীহ মুসলিমের (৮৬৮) একটি বর্ণনা এ আয়াতের সঙ্গে যুক্ত নয়, তবে মক্কায় একই ধরনের তকমা কীভাবে চলত তা দেখায়। দিমাদ সেখানকার লোকদের মুখে শুনলেন, নবী ﷺ নাকি পাগল। তিনি চিকিৎসা করতে চেয়ে তাঁর কাছে গেলেন, তিনি আসলে কী বলেন তা শুনলেন, তারপর ইসলাম গ্রহণ করলেন। পুরো ভাষ্য আছে ২৩:৭০ আয়াতের প্রবন্ধে। তকমা দিমাদের হাতেও ধরিয়ে দেওয়া হয়েছিল। তফাত এটুকু, তিনি গিয়ে কথাগুলো শুনেছিলেন।"
+          },
+          {
+            "en": "So nobody may take this verse as grounds to call a critic Thamud, to declare a neighbour bewitched, or to make illness of the mind an insult. Nor does it say that anyone's sadness, sickness or trouble comes from magic. If you live with such an illness, or have been called mad, possessed or bewitched, that word does not decide your worth. A prophet whom Allah honoured was given a label too. You deserve care and a fair hearing, and a doctor, a counsellor or someone you trust can help. The wrong shown here is using a word about a person to escape a word about Allah.",
+            "bn": "তাই এ আয়াত দেখিয়ে সমালোচককে সামূদ বলে ডাকা, প্রতিবেশীকে জাদুগ্রস্ত বলে রটানো, কিংবা মনের অসুখকে গালি বানানো চলে না। কারও মন খারাপ, অসুখ বা বিপদ জাদু থেকে এসেছে, এমন কথাও এ আয়াত বলে না। আপনি যদি এমন অসুখ নিয়ে বাঁচেন, কিংবা কেউ আপনাকে পাগল, জিনে ধরা বা জাদুগ্রস্ত বলে থাকে, ওই শব্দে আপনার মূল্য ঠিক হয় না। আল্লাহ যাঁকে সম্মান দিয়েছিলেন, সেই নবীর গায়েও তকমা লাগানো হয়েছিল। আপনার প্রাপ্য যত্ন, আর মন দিয়ে শোনা। একজন ডাক্তার, একজন কাউন্সেলর বা বিশ্বাসের কোনো মানুষ আপনাকে সাহায্য করতে পারেন। এখানে যে অন্যায় দেখানো হয়েছে তা হলো, আল্লাহর কথা এড়াতে মানুষটাকে নিয়ে কথা তোলা।"
+          },
+          {
+            "en": "For the reader, the two readings make two tests. Under the first, I dismiss a hard truth by deciding that the speaker is not in their right mind. Under the second, I dismiss it because the speaker is just like me: a sibling, a colleague, someone I have seen eat and get tired. Each lets me leave the sentence itself untouched. Salih (AS) had asked his people a question, and it was still waiting when they finished speaking. It is worth checking which questions are still waiting for me.",
+            "bn": "পাঠকের জন্য দুই অর্থ থেকে দুটো পরীক্ষা বেরোয়। প্রথমটায় আমি কঠিন সত্যটা সরিয়ে দিই এই বলে যে বক্তার মাথা ঠিক নেই। দ্বিতীয়টায় সরিয়ে দিই এই জন্য যে বক্তা আমারই মতো: ভাই বা বোন, সহকর্মী, যাকে আমি খেতে দেখেছি, ক্লান্ত হতে দেখেছি। দুভাবেই আসল কথাটা পড়ে থাকে, কেউ ছোঁয় না। সালিহ (আঃ) তাঁর কওমকে একটা প্রশ্ন করেছিলেন। তাদের কথা ফুরাল, প্রশ্নটা তখনো জবাবের অপেক্ষায়। আমার কাছে কোন কোন প্রশ্ন এখনো জবাবের অপেক্ষায় আছে, একবার খুঁজে দেখা ভালো।"
+          }
+        ]
+      }
+    ]
+  },
   "26:155": {
     "sections": [
       {

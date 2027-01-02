@@ -83775,6 +83775,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Seek the life that is truly alive: purify your heart, remember your Lord's name and pray, and leave every other person's end to Allah.",
     "lessonBn": "যে জীবন সত্যিই জীবন, তা-ই খুঁজুন: মনকে পবিত্র করুন, রবের নাম স্মরণ করুন, নামায পড়ুন। আর অন্য কার শেষ কেমন হবে, তা আল্লাহর হাতে ছেড়ে দিন।"
+  },
+  "26:153": {
+    "reflectionEn": "Salih (AS) has asked his people a question about their gardens and springs, told them to fear Allah, and warned them off leaders who spoil and never mend. Their reply is one short line, and it touches none of that. You are only one of those, they say, and the word they reach for has been heard in two ways: a man whose mind magic has taken, or a man who simply eats and drinks as we do. Either way it is a charge against the man, and it answers nothing he said. I know that move from the inside. Someone tells me something true, and I talk about their mood, their age, their background. What did they actually say, and have I answered it?",
+    "reflectionBn": "সালিহ (আঃ) তাঁর কওমকে বাগান আর ঝরনা নিয়ে প্রশ্ন করেছেন, আল্লাহকে ভয় করতে বলেছেন, সাবধান করেছেন এমন নেতাদের থেকে যারা শুধু নষ্ট করে, কিছু শোধরায় না। জবাবে তারা বলল ছোট্ট এক কথা, আর তাতে এসবের কোনোটারই উত্তর নেই। তুমি তো কেবল ওদেরই একজন, বলল তারা। যে শব্দটা তারা বেছে নিল, তা দুভাবে বোঝা হয়েছে: জাদু যার বুদ্ধি কেড়ে নিয়েছে, অথবা যে আমাদের মতোই খায়-দায়। যেভাবেই বুঝি, এটা মানুষটার বিরুদ্ধে একটা অভিযোগ, তাঁর কোনো কথার জবাব নয়। এই কৌশল আমার নিজেরও চেনা। কেউ একটা সত্যি কথা বলে, আর আমি কথা তুলি তার মেজাজ, বয়স বা পরিবার নিয়ে। সে আসলে কী বলেছিল? আমি কি তার জবাব দিয়েছি?",
+    "pointsEn": [
+      "The last time someone corrected me, did I answer what they said, or talk about what kind of person they are?",
+      "Which word do I use for people I would rather not listen to, and what does it save me from hearing?",
+      "Is there a true thing I have set aside only because the one who said it is as ordinary as I am?",
+      "When I have been given a label I did not earn, can I keep to the truth without handing one back?",
+      "When someone near me is unwell or troubled in mind, do I speak of them with care, or use their state as an insult?"
+    ],
+    "pointsBn": [
+      "শেষবার কেউ যখন আমার ভুল ধরিয়ে দিল, আমি কি তার কথার জবাব দিয়েছিলাম, নাকি সে কেমন মানুষ তা নিয়ে কথা তুলেছিলাম?",
+      "যাদের কথা শুনতে ইচ্ছে করে না, তাদের জন্য আমি কোন শব্দটা ব্যবহার করি? সেই শব্দ আমাকে কী শোনা থেকে বাঁচিয়ে দেয়?",
+      "এমন কোনো সত্যি কথা কি আছে, যা সরিয়ে রেখেছি শুধু এই কারণে যে কথাটা বলেছে আমার মতোই সাধারণ একজন?",
+      "আমার গায়ে যখন এমন তকমা লাগে যা আমার প্রাপ্য নয়, তখন পাল্টা তকমা না দিয়ে কি সত্যের উপর থাকতে পারি?",
+      "কাছের কেউ অসুস্থ হলে বা মনের কষ্টে থাকলে আমি কি তার কথা যত্ন নিয়ে বলি, নাকি তার অবস্থাটাকেই গালি বানাই?"
+    ],
+    "lessonEn": "A label is not an answer. When a true word reaches you, weigh what was said before you say anything about the person who said it.",
+    "lessonBn": "তকমা কোনো জবাব নয়। সত্য কথা কানে এলে আগে কথাটা ওজন করুন, যে বলেছে তাকে নিয়ে কিছু বলবেন তার পরে।"
   }
 };
 
