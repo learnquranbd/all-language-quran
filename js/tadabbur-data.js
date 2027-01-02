@@ -83595,6 +83595,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do the good in front of you well and for Allah, even unseen. People may forget it, or it may seem to fail, but He does not let its reward be lost.",
     "lessonBn": "সামনের ভালো কাজটুকু আল্লাহর জন্য সুন্দর করে করুন, কেউ না দেখলেও। মানুষ ভুলে যেতে পারে, মনে হতে পারে সব বৃথা গেল, কিন্তু আল্লাহ তার প্রতিদান নষ্ট হতে দেন না।"
+  },
+  "38:88": {
+    "reflectionEn": "The surah has sworn by the Qur'an, told of prophets, and shown the pride of Iblis. Its last sentence is four Arabic words: and you will surely know its news after a time. There is no argument left in it, and no date. Those who first heard it had called the message an invention, and they are told that one day they will know. Some of them came to believe while there was still time. I live between the telling and the knowing as well. Everything the Qur'an has promised me is already said, and the day I see it for myself has not been shown to me. What do I do with a truth I have been told and have not yet seen?",
+    "reflectionBn": "এই সূরা কুরআনের কসম দিয়ে শুরু হয়েছে, নবীদের কথা শুনিয়েছে, ইবলীসের অহংকার দেখিয়েছে। তার শেষ বাক্যে আরবিতে মাত্র চারটি শব্দ: কিছুকাল পরে এর সংবাদ তোমরা অবশ্যই জানতে পারবে। এখানে আর কোনো যুক্তিতর্ক নেই, কোনো তারিখও নেই। প্রথম যারা শুনেছিল, তারা এই বাণীকে বলেছিল বানানো কথা। তাদের বলা হলো, একদিন তোমরা জানবে। তাদের কেউ কেউ সময় থাকতেই ঈমান এনেছিল। শোনা আর জানার মাঝখানের সেই সময়টাতে আমিও আছি। কুরআন আমাকে যা কিছুর ওয়াদা দিয়েছে, সবই বলা হয়ে গেছে। নিজের চোখে দেখার দিনটি কবে, তা আমাকে জানানো হয়নি। যে সত্য শুনেছি কিন্তু এখনো দেখিনি, তা নিয়ে আমি কী করছি?",
+    "pointsEn": [
+      "Which promise or warning of the Qur'an do I believe in words, while living as if its news will never reach me?",
+      "If I came to know today what I will one day know for certain, what would I stop doing first?",
+      "When someone waves away what I hold true, can I say it once, kindly, and leave the rest to Allah?",
+      "What am I putting off because nobody has told me how much time is left?",
+      "Have I ever learned that I was wrong while there was still time to change, and did I thank Allah for it?"
+    ],
+    "pointsBn": [
+      "কুরআনের কোন ওয়াদা বা সতর্কবার্তা আমি মুখে মানি, অথচ চলি এমনভাবে যেন তার খবর কোনোদিন আমার কাছে পৌঁছাবে না?",
+      "একদিন যা নিশ্চিত জানব, তা যদি আজই জেনে যেতাম, তাহলে সবার আগে কোন কাজটা ছেড়ে দিতাম?",
+      "আমি যা সত্য বলে মানি, কেউ তা উড়িয়ে দিলে আমি কি নরম গলায় একবার বলে বাকিটা আল্লাহর হাতে ছেড়ে দিতে পারি?",
+      "হাতে কত সময় আছে তা কেউ বলে দেয়নি বলে কোন কাজটা আমি ফেলে রাখছি?",
+      "শুধরানোর সময় থাকতেই কি কখনো জেনেছি যে আমি ভুল ছিলাম? সেজন্য কি আল্লাহর শুকরিয়া করেছি?"
+    ],
+    "lessonEn": "The truth of the Qur'an will be known to everyone in its time. Take its word now, while knowing it can still change how you live.",
+    "lessonBn": "কুরআনের সত্যতা সময় হলে সবাই জানবে। তাই তার কথা এখনই মেনে নিন, যখন সেই জানা আপনার জীবনকে বদলাতে পারে।"
   }
 };
 

@@ -8714,5 +8714,161 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "38:88": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Last Four Words of Sad",
+          "bn": "সূরা সাদের শেষ চার শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-la-ta'lamunna naba'ahu ba'da hin: and you will surely know its news after a time. Four Arabic words close the surah. The Prophet ﷺ has just been told to say that he asks no wage and is no pretender (38:86), and that the Qur'an is nothing but a reminder for the worlds (38:87). Ibn 'Ashur joins this sentence to that last verse. You will know the news of this Qur'an after a while, he explains, with a knowledge so firm that your doubt about it goes. He adds that such a promise of a coming hour tells the listener the speech is ending, and ends it well.",
+            "bn": "ওয়ালাতা'লামুন্না নাবাআহু বা'দা হীন: কিছুকাল পরে এর সংবাদ তোমরা অবশ্যই জানতে পারবে। আরবিতে চারটি শব্দ, আর এখানেই সূরা শেষ। এর ঠিক আগে নবী ﷺ-কে বলতে বলা হয়েছে, তিনি কোনো পারিশ্রমিক চান না, ভানও করেন না (৩৮:৮৬), আর এই কুরআন বিশ্বজগতের জন্য কেবলই উপদেশ (৩৮:৮৭)। ইবন আশূর এ বাক্যকে আগের বাক্যের সঙ্গে জোড়েন। তাঁর ব্যাখ্যায়, কিছুকাল পরে তোমরা এই কুরআনের খবর এমন পাকাপাকি জানবে যে তোমাদের সন্দেহ আর থাকবে না। তিনি আরও বলেন, সামনের এক সময়ের এই ওয়াদা শ্রোতাকে জানিয়ে দেয় যে কথা শেষ হয়ে আসছে, আর সুন্দরভাবেই শেষ হচ্ছে।"
+          },
+          {
+            "en": "Who is the you? At-Tabari names the idolaters of Quraysh, al-Baghawi the disbelievers of Makka, and the Muyassar says, O idolaters. Tantawi's paraphrase is wider: you will know, O people, the truth of what I told you. Al-Hasan, quoted below, spoke of it to the son of Adam, which leaves nobody out. So the sentence had its first hearers, a particular people in a particular city who had called the message invented. It describes what was said to them, and it licenses nothing against any living person or community.",
+            "bn": "'তোমরা' বলতে কারা? তাবারী বলেন কুরাইশের মুশরিকরা, বাগাভী বলেন মক্কার কাফিররা, মুয়াসসার বলে, হে মুশরিকরা। তানতাবীর ভাষা আরও প্রশস্ত: হে মানুষ, আমি তোমাদের যা জানিয়েছি তার সত্যতা তোমরা জানবে। আর হাসান বসরী কথাটা শুনিয়েছেন আদম সন্তানকে, তাতে কেউই বাদ পড়ে না। সে কথা সামনে আসছে। অর্থাৎ বাক্যটির প্রথম শ্রোতা ছিল নির্দিষ্ট এক শহরের নির্দিষ্ট কিছু মানুষ, যারা এই বাণীকে বানানো বলেছিল। তাদের কী বলা হয়েছিল, আয়াতটি তারই বর্ণনা। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Its News: News of What",
+          "bn": "'এর সংবাদ' মানে কীসের সংবাদ"
+        },
+        "p": [
+          {
+            "en": "Naba' is news, and at-Tabari explains it with the everyday word khabar. Its is the Qur'an's, he says: you will know the reality of the promise and the warning it contains. He relays two more voices. Ibn Zayd called it the truth of this discourse, news of the very thing they had denied. An unnamed view reads it as the truth about Muhammad ﷺ, that he is a prophet. Al-Mawardi lists three answers in a row: the news that the Qur'an is true, that Muhammad ﷺ is a messenger, and that the warning is true.",
+            "bn": "নাবা মানে সংবাদ। তাবারী একে বুঝিয়েছেন চেনা শব্দ 'খবর' দিয়ে। তাঁর মতে এ সংবাদ কুরআনের: এতে যে ওয়াদা আর যে সতর্কবার্তা আছে, তার বাস্তবতা তোমরা জানবে। তিনি আরও দুটি মত এনেছেন। ইবন যায়দ বলেছেন, এর মানে এই বাণীর সত্যতা, অর্থাৎ যা তারা মিথ্যা বলেছিল ঠিক তারই সংবাদ। নাম ছাড়া আরেকটি মত হলো, এ মুহাম্মাদ ﷺ-এর ব্যাপারটির বাস্তবতা, তিনি যে নবী সেই কথা। মাওয়ারদী পরপর তিনটি উত্তর দেন: কুরআন যে সত্য তার সংবাদ, মুহাম্মাদ ﷺ যে রাসূল তার সংবাদ, আর সতর্কবার্তা যে সত্য তার সংবাদ।"
+          },
+          {
+            "en": "Ibn 'Ashur sorts these by grammar into two. The news of a thing can be a report of how that thing really stands. Then the sense is that they will come to see the Qur'an was described truly, and he compares 41:53, where Allah promises signs until it is clear to them that it is the truth. Or its news can be the news it brought, its warning of punishment, and then the sentence is a threat. Both happened, in his view. Abu as-Su'ud also gives both, without choosing. The reflection on 41:53 takes up that promise.",
+            "bn": "ইবন আশূর এগুলোকে ভাষার দিক থেকে দুই ভাগে সাজান। কোনো জিনিসের সংবাদ মানে হতে পারে, জিনিসটা আসলে কেমন তার খবর। তখন অর্থ দাঁড়ায়, কুরআনের যে পরিচয় দেওয়া হয়েছে তা যে ঠিক, সেটা তারা জানবে। এখানে তিনি ৪১:৫৩ আয়াতের সঙ্গে মিল দেখান, যেখানে আল্লাহ নিদর্শন দেখানোর ওয়াদা দেন, যতক্ষণ না তাদের কাছে স্পষ্ট হয় যে এ-ই সত্য। আবার এর সংবাদ মানে হতে পারে, কুরআন নিজে যে খবর এনেছে, তার আযাবের সতর্কবার্তা। তখন বাক্যটি একটি হুমকি। তাঁর মতে দুটোই ঘটেছে। আবুস সুঊদও বাছাই না করে দুটোই রাখেন। ৪১:৫৩-এর ওয়াদার কথা আছে ওই আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Naba' Three Times Over",
+          "bn": "এক সূরায় তিনবার 'নাবা'"
+        },
+        "p": [
+          {
+            "en": "The word has been used before in this surah. The count that follows is this article's own. Naba' comes three times in Sad. In 38:21 it is a question: has the news of the litigants reached you? In 38:67 it is a declaration: say, it is great news. Here it is a promise. Read in order, a story is offered, then something is called great news while its hearers are turning away from it (38:68), and last they are told that they will know.",
+            "bn": "শব্দটি এ সূরায় আগেও এসেছে। নিচের হিসাবটি এই প্রবন্ধের নিজের। সূরা সাদে 'নাবা' আছে তিনবার। ৩৮:২১ আয়াতে এটি প্রশ্ন: বিবাদকারীদের সংবাদ কি আপনার কাছে পৌঁছেছে? ৩৮:৬৭ আয়াতে ঘোষণা: বলুন, এ এক মহাসংবাদ। আর এখানে ওয়াদা। পরপর পড়লে দেখা যায়, প্রথমে একটি কাহিনি শোনানো হলো। তারপর একটা কিছুকে বলা হলো মহাসংবাদ, অথচ শ্রোতারা তা থেকে মুখ ফিরিয়ে আছে (৩৮:৬৮)। শেষে তাদের বলা হলো, তোমরা জানবে।"
+          },
+          {
+            "en": "Two commentators tie the verse to another in al-An'am. In 6:67 it is said that every piece of news has its settling place, and you will come to know. Ibn Kathir, explaining that verse, says every report comes to pass, even if after a while, and he quotes 38:88 beside it. Here at-Tabari has Ibn Zayd recite 6:67 in the other direction and say that this too is about the Hereafter, where the truth settles and falsehood comes to nothing. The setting of 6:67 is told in the reflection on 6:66.",
+            "bn": "দুজন তাফসীরকার এ আয়াতকে সূরা আনআমের একটি আয়াতের সঙ্গে মেলান। ৬:৬৭ আয়াতে বলা হয়েছে, প্রত্যেক সংবাদের একটি স্থির হওয়ার জায়গা আছে, আর তোমরা শিগগির জানবে। সেখানে ইবন কাসীর বলেন, প্রতিটি খবরই বাস্তবে ঘটে, কিছুকাল পরে হলেও। তার পাশেই তিনি উদ্ধৃত করেন ৩৮:৮৮। এদিকে তাবারী এ আয়াতের আলোচনায় ইবন যায়দের কথা এনেছেন, যিনি উল্টো দিক থেকে ৬:৬৭ তিলাওয়াত করে বলেন, এটিও আখিরাতের কথা, সেখানে সত্য স্থির হয় আর মিথ্যা বাতিল হয়ে যায়। ৬:৬৭-এর প্রসঙ্গ বলা আছে ৬:৬৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Person Dies, or Rises",
+          "bn": "মৃত্যুর পরে, নাকি কিয়ামতে"
+        },
+        "p": [
+          {
+            "en": "After a time: how long? The commentators differed, says at-Tabari, and his first answer is death. Qatada said: after death. There too al-Hasan puts it as an address: \"Son of Adam, at death the certain news comes to you\" (our translation). Az-Zajjaj also says after death. Ibn 'Atiyya explains that it points to the term each of them has been given, since each knows the realities after dying. On this reading, we may add, the date differs from person to person. Al-Hasan's sentence speaks of what is known then. It does not say how anyone's dying will be, and it judges nobody who has died.",
+            "bn": "'কিছুকাল পরে' মানে কতদিন পরে? তাবারী বলেন, এ নিয়ে তাফসীরকারদের মতভেদ আছে। তাঁর আনা প্রথম উত্তর হলো মৃত্যু। কাতাদা বলেছেন, মৃত্যুর পরে। সেখানেই হাসান বসরী কথাটা বলেছেন সরাসরি ডেকে: 'হে আদম সন্তান, মৃত্যুর সময় তোমার কাছে নিশ্চিত খবরটি আসে' (আমাদের অনুবাদ)। যাজ্জাজও বলেন, মৃত্যুর পরে। ইবন আতিয়্যা বুঝিয়ে দেন, এখানে ইঙ্গিত তাদের প্রত্যেকের নির্ধারিত আয়ুর দিকে, কারণ মৃত্যুর পর তাদের প্রত্যেকেই আসল সত্য জেনে যায়। আমরা যোগ করতে পারি, এভাবে পড়লে তারিখটা একেক মানুষের জন্য একেক রকম। হাসান বসরীর কথাটি শুধু তখন কী জানা যাবে তা নিয়ে। কার মৃত্যু কেমন হবে তা এতে বলা নেই, আর যিনি মারা গেছেন তাঁর সম্পর্কে কোনো রায়ও এতে নেই।"
+          },
+          {
+            "en": "'Ikrima and Ibn Zayd said: the Day of Resurrection. The name of Ibn 'Abbas (RA) stands on both sides. Al-Baghawi puts him with Qatada, after death; al-Qurtubi puts him with 'Ikrima, on the Day; and Ibn al-Jawzi says that both are reported from him. We leave it as they left it. Ibn Kathir, who glosses the phrase itself as soon, sees no contradiction between death and the Day, because whoever dies has already entered under the ruling of the Resurrection. As we read him, the two answers are one road, named at its gate and at its end.",
+            "bn": "ইকরিমা ও ইবন যায়দ বলেছেন, কিয়ামতের দিন। ইবন আব্বাস (রাঃ)-এর নাম আছে দুই দিকেই। বাগাভী তাঁকে রাখেন কাতাদার সঙ্গে, মৃত্যুর পরে। কুরতুবী রাখেন ইকরিমার সঙ্গে, কিয়ামতের দিনে। আর ইবনুল জাওযী বলেন, দুটি কথাই তাঁর থেকে বর্ণিত। তাঁরা যেভাবে রেখে গেছেন, আমরাও সেভাবেই রাখলাম। ইবন কাসীর কথাটির অর্থ করেন 'শিগগিরই', আর মৃত্যু ও কিয়ামতের মধ্যে তিনি কোনো বিরোধ দেখেন না। কারণ যে মারা গেল, সে কিয়ামতের হুকুমের মধ্যে ঢুকেই গেল। তাঁর কথা থেকে আমরা যা বুঝি, উত্তর দুটি যেন একই পথের কথা, একটিতে পথের দরজা, অন্যটিতে পথের শেষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Badr, or Islam in the Open",
+          "bn": "বদর, নাকি ইসলামের প্রকাশ"
+        },
+        "p": [
+          {
+            "en": "Other answers stay inside this world. As-Suddi said the time was the day of Badr. Muqatil ibn Sulayman says the same and compares 37:174, where the Prophet ﷺ is told to turn away from them for a time. Ibn 'Atiyya gives the reason for as-Suddi's view: on that day the disbelievers came to know that the Qur'an's warning to them was true. The reflection on 37:175 follows the same dispute over the same word in that surah.",
+            "bn": "অন্য উত্তরগুলো এই দুনিয়ার ভেতরেই থাকে। সুদ্দী বলেছেন, সময়টা বদরের দিন। মুকাতিল ইবন সুলায়মানও তা-ই বলেন, আর তুলনা করেন ৩৭:১৭৪ আয়াতের সঙ্গে, যেখানে নবী ﷺ-কে বলা হয়েছে কিছুকাল তাদের থেকে মুখ ফিরিয়ে থাকতে। সুদ্দীর মতের কারণ জানান ইবন আতিয়্যা: কুরআন তাদের যে সতর্কবার্তা দিয়েছিল, তা যে সত্য, কাফিররা সেদিন তা জেনেছিল। একই শব্দ নিয়ে ওই সূরাতেও একই মতভেদ আছে। ৩৭:১৭৫ আয়াতের আলোচনায় তা বলা হয়েছে।"
+          },
+          {
+            "en": "Others name no battle. Al-Baydawi lists, after death and the Day, the time when Islam became manifest, and az-Zamakhshari adds its spreading. The Muyassar joins two moments: when Islam prevails and people enter it in crowds, and when the punishment falls and every tie is cut. Al-Kalbi, in al-Baghawi, divides the hearers themselves. Whoever lived on knew it when the Prophet's ﷺ cause appeared and rose high, and whoever died knew it after his death. Al-Farra' says nearly the same in fewer words: after death, and before it.",
+            "bn": "কেউ কেউ কোনো যুদ্ধের নাম নেন না। বায়দাবী মৃত্যু আর কিয়ামতের পর তৃতীয় একটি সময় লেখেন, ইসলাম যখন প্রকাশ্য হলো। যামাখশারী তার সঙ্গে যোগ করেন ইসলামের ছড়িয়ে পড়া। মুয়াসসার দুটি মুহূর্ত একসঙ্গে রাখে: যখন ইসলাম বিজয়ী হবে আর মানুষ দলে দলে তাতে ঢুকবে, আর যখন আযাব নেমে আসবে, সব অবলম্বন ছিঁড়ে যাবে। বাগাভীর বর্ণনায় কালবী ভাগ করেন শ্রোতাদেরই। যারা বেঁচে ছিল, তারা জেনেছে যখন নবী ﷺ-এর বিষয়টি প্রকাশ পেল আর উঁচু হলো। যারা মারা গেছে, তারা জেনেছে মৃত্যুর পরে। ফাররা প্রায় একই কথা বলেন আরও কম শব্দে: মৃত্যুর পরে, এবং তার আগেও।"
+          },
+          {
+            "en": "Badr, the opening of Makka and the crowds entering Islam are the history of one people. Our own caution belongs here. The verse calls no one to arms, and it is not a line to throw at a living person: 'you will see'. It lets no one read a defeat, an illness or a death today as this promise coming true. Nor may a discovery or event of our time be announced as the promised news; no commentary read here says so.",
+            "bn": "বদর, মক্কা বিজয় আর দলে দলে মানুষের ইসলামে আসা, এ সবই এক জাতির ইতিহাস। এখানে আমাদের নিজেদের একটি সাবধানতার কথা আছে। এ আয়াত কাউকে লড়াইয়ে ডাকে না। 'দেখে নিও' বলে কোনো জীবিত মানুষের দিকে ছুড়ে দেওয়ার কথাও এটি নয়। আজ কারও পরাজয়, অসুখ বা মৃত্যু দেখে 'এই ওয়াদা ফলে গেল' বলার অনুমতি এটি কাউকে দেয় না। আমাদের যুগের কোনো আবিষ্কার বা ঘটনাকেও সেই প্রতিশ্রুত সংবাদ বলে ঘোষণা করা যায় না, কারণ এখানে পড়া কোনো তাফসীর তা বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Sets No Limit",
+          "bn": "তাবারী কোনো সীমা টানেন না"
+        },
+        "p": [
+          {
+            "en": "Having listed the answers, at-Tabari picks none. Allah told those who denied the Qur'an that they would know its news after a time, he writes, and set no boundary to that time. Some of them lived until its truth stood plain in this world, and knew. Some learned it through their ruin at Badr, and some before that. The Arabs have no fixed length for a hin that may not be passed or fallen short of. So, he concludes, nothing said about it is sounder than to leave it unlimited, as Allah left it.",
+            "bn": "উত্তরগুলো সাজিয়ে তাবারী কোনোটিই বেছে নেন না। তিনি লেখেন, কুরআন অস্বীকারকারীদের আল্লাহ জানিয়েছেন যে কিছুকাল পরে তারা এর সংবাদ জানবে, কিন্তু সে সময়ের কোনো সীমা ঠিক করে দেননি। তাদের কেউ কেউ বেঁচে ছিল, দুনিয়াতেই এর সত্যতা স্পষ্ট হতে দেখে জেনেছে। কেউ জেনেছে বদরে ধ্বংস হয়ে, কেউ তারও আগে। আরবদের কাছে 'হীন'-এর এমন কোনো বাঁধা মাপ নেই, যার বেশি বা কম হওয়া চলে না। তাই তাঁর সিদ্ধান্ত, আল্লাহ যেমন খোলা রেখেছেন তেমনই খোলা রাখার চেয়ে সঠিক কথা এখানে আর নেই।"
+          },
+          {
+            "en": "This restraint shows more clearly beside 37:174. There he had the same word and the same three answers, and he leaned towards Badr, because the verses around it speak of a punishment the deniers were hurrying. Here he points to nothing of that kind, and he stops. That comparison is ours, not his. Al-Biqa'i words it from the speaker's side: a time vague to you and known to me, in this world when Allah's servants prevail, and in the Hereafter without limit. So an honest reader can say what Qatada, 'Ikrima or as-Suddi thought, and still say that the verse itself names no day.",
+            "bn": "৩৭:১৭৪ আয়াতের পাশে রাখলে এই সংযম আরও পরিষ্কার হয়। সেখানেও ছিল একই শব্দ, একই তিনটি উত্তর। সেখানে তিনি বদরের দিকে ঝুঁকেছিলেন, কারণ আশপাশের আয়াতে এমন এক আযাবের কথা আছে, যা অস্বীকারকারীরা তাড়াতাড়ি চাইছিল। এখানে তিনি তেমন কিছু দেখান না, থেমে যান। এ তুলনা আমাদের, তাঁর নয়। বিকাঈ কথাটা বলেন বক্তার দিক থেকে: এমন সময়, যা তোমাদের কাছে অস্পষ্ট, আমার কাছে জানা। দুনিয়ায় তা আল্লাহর বান্দারা বিজয়ী হলে, আর আখিরাতে কোনো সীমা ছাড়াই। তাই একজন সৎ পাঠক কাতাদা, ইকরিমা বা সুদ্দীর মত জানাতে পারেন, আবার এ কথাও বলতে পারেন যে আয়াত নিজে কোনো দিনের নাম নেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked About a Man's Oath",
+          "bn": "এক লোকের কসম নিয়ে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The word once came up in a practical question. 'Ikrima says, in at-Tabari's report, that he was asked about a man who swore not to do something until a hin. There is a hin that cannot be reached, he answered, and a hin that can. For the one that cannot be reached he recited our verse. For the one that can he recited 14:25, the good tree that gives its fruit every hin, and counted it as six months, from the cutting of the dates to the palm's next budding.",
+            "bn": "একবার শব্দটি এসে পড়েছিল একেবারে বাস্তব এক প্রশ্নে। তাবারীর বর্ণনায় ইকরিমা জানান, তাঁকে এমন এক লোকের কথা জিজ্ঞেস করা হয়েছিল, যে কসম করেছিল 'এক হীন পর্যন্ত' একটা কাজ করবে না। তিনি জবাব দেন, এক রকম হীন আছে যার নাগাল পাওয়া যায় না, আরেক রকম আছে যার নাগাল পাওয়া যায়। যার নাগাল মেলে না, তার জন্য তিনি পড়েন আমাদের এই আয়াত। যার নাগাল মেলে, তার জন্য পড়েন ১৪:২৫, সেই ভালো গাছ, যা প্রতি হীনে ফল দেয়। সেটিকে তিনি ধরেন ছয়টি মাস, খেজুর কাটা থেকে গাছে আবার মোচা আসা পর্যন্ত।"
+          },
+          {
+            "en": "Other answers he and others gave are told in the reflection on 14:24 to 14:26. None of it is offered here as a ruling on oaths; that belongs to a qualified scholar. What matters for 38:88 is where 'Ikrima filed it, among the times that cannot be reached. Ibn 'Ashur measures the word differently, from an hour up to forty years, and then makes it personal: each group's hin is whatever passed between hearing this sentence and seeing it come true. The palm keeps a calendar. This promise, as far as we are told, does not.",
+            "bn": "তাঁর এবং অন্যদের আরও উত্তর বলা আছে ১৪:২৪ থেকে ১৪:২৬ আয়াতের আলোচনায়। এসব এখানে কসমের মাসআলা হিসেবে দেওয়া হচ্ছে না, সে কাজ যোগ্য আলেমের। ৩৮:৮৮-এর জন্য জরুরি কথা হলো, ইকরিমা একে রেখেছেন সেই সময়ের দলে, যার নাগাল পাওয়া যায় না। ইবন আশূর শব্দটির মাপ দেন অন্যভাবে, এক ঘণ্টা থেকে চল্লিশ বছর। তারপর তিনি একে প্রত্যেকের নিজের করে দেন: এ বাক্য শোনা আর তাকে সত্য হতে দেখার মাঝে যে দলের যতটা সময় কেটেছে, সেটাই তাদের হীন। খেজুরগাছ পঞ্জিকা মেনে চলে। এই ওয়াদার কোনো পঞ্জিকা আমাদের জানানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Warning With Time in It",
+          "bn": "যে হুমকির ভেতরে সময় আছে"
+        },
+        "p": [
+          {
+            "en": "Az-Zamakhshari, al-Baydawi and Abu as-Su'ud all hear a threat in the sentence, and as-Sa'di reads the time as the moment punishment falls. Ar-Razi listens to how it is put. The surah has laid out its proofs, he says, and now it tells them: if you insist on refusing, you will know after a while whether you were right in this turning away or wrong. Nothing, he thinks, could be added to that as a way of making someone afraid. As we hear it, the verdict is left to what they will see.",
+            "bn": "যামাখশারী, বায়দাবী ও আবুস সুঊদ তিনজনই এ বাক্যে হুমকি শোনেন। সা'দীর মতে সময়টা হলো আযাব নেমে আসার মুহূর্ত। রাযী খেয়াল করেন কথাটা বলার ধরন। তাঁর ব্যাখ্যায়, সূরাটি তার প্রমাণগুলো সামনে রেখেছে, এখন বলছে: তোমরা যদি না মানার জেদ ধরেই থাকো, তাহলে কিছুকাল পরে জানবে, এই মুখ ফেরানোতে তোমরা ঠিক ছিলে, না ভুল। তাঁর মতে, কাউকে ভয় দেখাতে এর উপর আর কিছু যোগ করার নেই। আমরা যেভাবে শুনি, রায়টা ছেড়ে দেওয়া হলো তাদের নিজেদের চোখে দেখার উপর।"
+          },
+          {
+            "en": "And some of them saw in time. Ibn 'Ashur counts among those addressed people who witnessed the opening of Makka and believed, and others who watched the tribes enter the religion in crowds and grew in faith. Al-Biqa'i says the knowing was put off so that they would be left with no excuse. For such people, we may add, the news arrived as a door and not as a sentence. The same words that warned them had also told them there was still a while.",
+            "bn": "আর তাদের কেউ কেউ সময় থাকতেই দেখেছিল। যাদের উদ্দেশে এ কথা, ইবন আশূর তাদের মধ্যে এমন মানুষের কথাও বলেন, যারা মক্কা বিজয় দেখে ঈমান এনেছিল। আবার কেউ দেখেছিল, গোত্রের পর গোত্র দলে দলে দ্বীনে ঢুকছে, তাতে তাদের ঈমান আরও বেড়েছিল। বিকাঈ বলেন, জানার সময়টা পিছিয়ে দেওয়া হয়েছিল, যাতে তাদের ওজরের আর কোনো সুযোগ বাকি না থাকে। আমরা যোগ করতে পারি, এমন মানুষের কাছে সংবাদটি শাস্তি হয়ে আসেনি, এসেছিল খোলা দরজা হয়ে। যে কথা তাদের সতর্ক করেছিল, সে কথাই জানিয়েছিল যে হাতে এখনো কিছু সময় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Between No Time and a Time",
+          "bn": "'সময় নেই' আর 'কিছু সময়'-এর মাঝে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches to this verse a saying of the Prophet ﷺ that explains it. Az-Zamakhshari, al-Baydawi and Abu as-Su'ud close the surah with a report on the reward for reciting it; they give it no grading, so its content is left out. Nor does any of them mention an occasion for which 38:88 came down.",
+            "bn": "এ আয়াতের অর্থ খুলে দেয়, নবী ﷺ-এর এমন কোনো হাদীস এখানে পড়া তাফসীরগুলোর কোনোটিই এর সঙ্গে আনেনি। যামাখশারী, বায়দাবী ও আবুস সুঊদ সূরার শেষে এটি তিলাওয়াতের সওয়াব নিয়ে একটি বর্ণনা দেন। তাঁরা এর মান জানাননি, তাই তার বক্তব্য এখানে দেওয়া হলো না। ৩৮:৮৮ কোন ঘটনায় নাযিল হয়েছে, তেমন কিছুও এসব তাফসীরের কোনোটিতে নেই।"
+          },
+          {
+            "en": "A last thread is our own observation. Hin appears twice in Sad. Near its start, in 38:3, earlier nations cry out when it was no time for escape: wa-lata hina manas. In its final verse the living are told, after a time. The reflection on 38:3 stays with that cry. Between the two lies the whole surah, and every reader of it, hearing the news before it can be seen.",
+            "bn": "শেষ সূত্রটি আমাদের নিজেদের লক্ষ করা। সূরা সাদে 'হীন' এসেছে দুবার। শুরুর দিকে, ৩৮:৩ আয়াতে, আগের জাতিগুলো চিৎকার করে ডাকে, কিন্তু তখন পালানোর সময় নয়: ওয়ালাতা হীনা মানাস। আর শেষ আয়াতে জীবিতদের বলা হয়, কিছুকাল পরে। ৩৮:৩ আয়াতের আলোচনায় সেই চিৎকারের কথাই আছে। এ দুইয়ের মাঝখানে গোটা সূরা, আর তার প্রত্যেক পাঠক, যে চোখে দেখার আগেই সংবাদটা শুনছে।"
+          },
+          {
+            "en": "So what can be done with a while whose length nobody has told us? Al-Hasan's sentence gives a place to begin. The certain news comes at death, he says. As we take it, that leaves today for trust, and trust is what the surah has been asking for. Choose one thing the Qur'an has told you that you accept and do not act on. Act on it today, in whatever measure your strength allows, before you are shown that it was true.",
+            "bn": "তাহলে যে সময়টুকু কতখানি তা কেউ আমাদের বলেনি, তা নিয়ে কী করা যায়? শুরু করা যায় হাসান বসরীর কথাটি দিয়ে। তিনি বলেন, নিশ্চিত খবরটি আসে মৃত্যুর সময়। আমরা এ থেকে বুঝি, আজকের দিনটি না দেখে বিশ্বাস করার, আর এ সূরা তো সেই বিশ্বাসই চেয়ে এসেছে। কুরআনের এমন একটি কথা বেছে নিন, যা আপনি মানেন কিন্তু সে অনুযায়ী চলেন না। আজই তার উপর আমল করুন, শরীরে-মনে যতটুকু কুলায় ততটুকুই, কথাটা যে সত্য ছিল তা চোখের সামনে এসে যাওয়ার আগে।"
+          }
+        ]
+      }
+    ]
   }
 });
