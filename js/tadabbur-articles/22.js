@@ -1979,6 +1979,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "22:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Poured Water Goes",
+          "bn": "ঢালা পানি যেখানে পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "Yusharu bihi ma fi butunihim wa-l-julud: by it is melted what is in their bellies, and the skins. The verse is six words in Arabic and cannot be read alone. Bihi, by it, points back to the last word of 22:19, al-hamim, the scalding water poured from above their heads. At-Tabari joins the two in his paraphrase: what is in their bellies is melted by the hamim that is poured from above their heads. The sentence runs across a verse ending, and this half tells what the water does.",
+            "bn": "ইউসহারু বিহী মা ফী বুতূনিহিম ওয়াল জুলূদ: তা দিয়ে গলিয়ে দেওয়া হবে তাদের পেটে যা আছে তা, আর চামড়াও। আরবিতে ছয়টি শব্দ, আর আগের আয়াত ছাড়া এর অর্থ পুরো হয় না। বিহী মানে 'তা দিয়ে'। এই 'তা' হলো ২২:১৯ আয়াতের শেষ শব্দ আল-হামীম, মাথার উপর থেকে ঢালা ফুটন্ত পানি। তাবারী ব্যাখ্যায় দুটিকে জুড়ে দেন: মাথার উপর থেকে যে হামীম ঢালা হয়, তা দিয়েই গলানো হয় পেটের ভেতরের সবকিছু। বাক্যটি এক আয়াতে শুরু হয়ে পরের আয়াতে গড়িয়েছে। পানি কী করে, তা বলা হয়েছে এই অংশে।"
+          },
+          {
+            "en": "The people meant are those who disbelieved, one of the two sides in 22:19 that disputed about their Lord, and the article on that verse tells who the two sides were. The garments of fire are described there, and the iron maces under 22:21. What is left to this verse is small and severe: one verb, and the two things it falls on, the inside of the body and its skin. The verb is passive. No doer is named, and the reader is left looking only at what the water does.",
+            "bn": "এখানে বলা হচ্ছে তাদের কথা, যারা কুফরি করেছে। ২২:১৯ আয়াতে রবকে নিয়ে বিবাদ করা দুই পক্ষের একটি তারা। পক্ষ দুটি কারা, সে আলোচনা ওই আয়াতের লেখায় আছে। আগুনের পোশাকের কথাও সেখানে, আর লোহার মুগুরের কথা ২২:২১ আয়াতে। এ আয়াতের ভাগে যা থাকে তা অল্প, কিন্তু কঠিন: একটি ক্রিয়া, আর সে ক্রিয়া যে দুই জিনিসের উপর পড়ে, শরীরের ভেতরটা আর তার চামড়া। ক্রিয়াটি কর্মবাচ্যে। কে গলাবে, আয়াত তা বলে না। পাঠকের চোখ থাকে শুধু পানি কী করছে তার দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb for Melting Fat",
+          "bn": "চর্বি গলানোর ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "On the verb the commentators largely agree. Sahr is melting, say at-Tabari and al-Qurtubi; al-Qurtubi makes it the melting of fat in particular, and calls what runs off suhara. At-Tabari and al-Baghawi give the everyday use: sahartu l-alya, I melted the fat tail of a sheep, said when it is rendered over a fire. At-Tabari then relays Mujahid, it is melted outright, and Qatada, by it is melted what is in their bellies. The word comes from ordinary cooking, something its first hearers could have seen at home.",
+            "bn": "ক্রিয়াটির অর্থ নিয়ে তাফসীরকারেরা মোটামুটি একমত। তাবারী ও কুরতুবী বলেন, সহর মানে গলানো। কুরতুবীর মতে বিশেষ করে চর্বি গলানো, আর গলে যা বেরোয় তার নাম সুহারা। তাবারী ও বাগাভী রোজকার ব্যবহারটা দেখান: সহারতুল আলইয়াহ, অর্থাৎ দুম্বার লেজের চর্বি আগুনে গলালাম। এরপর তাবারী মুজাহিদের কথা আনেন, একেবারে গলিয়ে দেওয়া হয়। কাতাদা বলেন, তা দিয়ে গলানো হয় তাদের পেটে যা আছে। শব্দটি এসেছে সাধারণ রান্নাঘর থেকে। প্রথম যাঁরা শুনেছিলেন, নিজের ঘরেই তাঁরা এ দৃশ্য দেখে থাকতে পারেন।"
+          },
+          {
+            "en": "One early voice in at-Tabari takes another road. Ibn Jurayj explains yusharu bihi as what has been cut out for them of the punishment. At-Tabari sets the line down straight after Mujahid's and makes no comment on it. Its wording recalls the garments cut out for them in 22:19, though Ibn Jurayj does not say in this report that he has them in mind. At-Tabari's own meaning, given before any report, remains melting, and al-Qurtubi, al-Baghawi and Ibn Kathir all read the verb that way.",
+            "bn": "তাবারীর আনা বর্ণনার মধ্যে একটি কথা অন্য পথে যায়। ইবন জুরাইজ ইউসহারু বিহী-এর ব্যাখ্যা করেন এভাবে: আযাবের যতটুকু তাদের জন্য কেটে রাখা হয়েছে। মুজাহিদের কথার ঠিক পরেই তাবারী এটি তুলে দেন, কোনো মন্তব্য করেন না। কথাটা ২২:১৯ আয়াতের কেটে বানানো পোশাকের কথা মনে করিয়ে দেয়। তবে ইবন জুরাইজ সেটাই বুঝিয়েছেন কি না, এ বর্ণনায় তা নেই। কোনো বর্ণনা আনার আগেই তাবারী নিজের যে অর্থ দেন, তা গলানোই। কুরতুবী, বাগাভী ও ইবন কাসীরও ক্রিয়াটি সেভাবেই পড়েন।"
+          },
+          {
+            "en": "Al-Qurtubi adds a line by the poet Ibn Ahmar about a sandgrouse chick: the sun melts it, and it does not melt. He explains that the sun melts it and it bears this with patience. At-Tabari quotes the line too, without naming the poet. The root itself is rare. It comes only once more in the Qur'an, in 25:54, where sihr means kinship through marriage.",
+            "bn": "কুরতুবী কবি ইবন আহমারের একটি চরণ আনেন, কাতা পাখির ছানাকে নিয়ে: সূর্য তাকে গলায়, তবু সে গলে না। কুরতুবী বুঝিয়ে দেন, সূর্য তাকে গলায় আর সে তা ধৈর্য ধরে সয়ে নেয়। চরণটি তাবারীও এনেছেন, তবে কবির নাম বলেননি। ধাতুটি কুরআনে বিরল। আর একবারই এসেছে, ২৫:৫৪ আয়াতে। সেখানে সিহর মানে বিয়ের সূত্রে গড়া আত্মীয়তা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fat, Flesh, or Entrails",
+          "bn": "চর্বি, গোশত, না নাড়িভুঁড়ি"
+        },
+        "p": [
+          {
+            "en": "Ma fi butunihim, what is in their bellies, is left open by the verse, and the commentators fill it in with different words. At-Tabari names the fats. Al-Baghawi has the fats and the entrails. As-Sa'di lists flesh, fat and entrails, and gives the cause in the same breath: the severity of the water's heat. Sa'id ibn Jubayr, in a long report at-Tabari relays, says it means their entrails. The lists sit beside one another more like additions than rival readings, and none of these commentators turns them into a dispute.",
+            "bn": "মা ফী বুতূনিহিম, তাদের পেটে যা আছে। সেটা কী, আয়াত খুলে বলে না। তাফসীরকারেরা বলেন ভিন্ন ভিন্ন শব্দে। তাবারী বলেন চর্বি। বাগাভী বলেন চর্বি আর নাড়িভুঁড়ি। সা'দীর তালিকায় আছে গোশত, চর্বি ও নাড়িভুঁড়ি, সঙ্গে কারণটাও: পানির প্রচণ্ড তাপ। তাবারীর আনা এক লম্বা বর্ণনায় সাঈদ ইবন জুবাইর বলেন, এর অর্থ তাদের নাড়িভুঁড়ি। তালিকাগুলো একটির সঙ্গে আরেকটি যোগ হয়, একে অন্যকে খণ্ডন করে না। এঁদের কেউ এ নিয়ে বিতর্কও তোলেননি।"
+          },
+          {
+            "en": "What does the melting is also described in two ways. Ibn Kathir first explains al-hamim as hot water at the furthest limit of heat, and the Muyassar says the same. Ibn Kathir then relays from Sa'id ibn Jubayr that it is molten copper, which melts the fat and entrails in their bellies. He does not choose between them. Sa'id names copper for the garments of 22:19 as well, and the article on that verse gives his words.",
+            "bn": "কী দিয়ে গলানো হবে, তারও দুটি বিবরণ আছে। ইবন কাসীর প্রথমে আল-হামীমের অর্থ দেন এমন পানি, যার তাপ চরমে পৌঁছেছে। মুয়াসসারও তা-ই বলে। এরপর ইবন কাসীর সাঈদ ইবন জুবাইরের কথা আনেন: এ হলো গলানো তামা, যা তাদের পেটের চর্বি আর নাড়িভুঁড়ি গলিয়ে দেয়। কোনটি বেশি ঠিক, তিনি তা বলেন না। ২২:১৯ আয়াতের পোশাকের বেলায়ও সাঈদ তামার কথাই বলেন। তাঁর সে কথা ওই আয়াতের লেখায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Poured On, or Given to Drink",
+          "bn": "উপর থেকে ঢালা, না পান করানো"
+        },
+        "p": [
+          {
+            "en": "How does water poured on a head reach the belly? Most of the commentators let the pouring itself do it. At-Tabari and al-Baghawi both speak of the hamim poured from above their heads and of what it then melts inside. The Muyassar traces the path: the water goes down into their insides and melts what is there, until it passes through to their skins. On this reading there is one road, from above the head, inward, and out to the skin, and the order of the verse, bellies first and skins after, fits it.",
+            "bn": "মাথায় ঢালা পানি পেটে পৌঁছায় কীভাবে? বেশির ভাগ তাফসীরকারের কথায় ঢালাটাই যথেষ্ট। তাবারী ও বাগাভী দুজনেই বলেন মাথার উপর থেকে ঢালা হামীমের কথা, তারপর ভেতরে তা কী গলায় সে কথা। মুয়াসসার পথটা দেখিয়ে দেয়: পানি নেমে যায় শরীরের ভেতরে, সেখানে যা আছে গলিয়ে দেয়, শেষে চামড়া পর্যন্ত পৌঁছে যায়। এ ব্যাখ্যায় রাস্তা একটাই, মাথার উপর থেকে ভেতরে, ভেতর থেকে চামড়ায়। আয়াতেও পেটের কথা আগে, চামড়ার কথা পরে, তাই ক্রমটা এর সঙ্গে মেলে।"
+          },
+          {
+            "en": "At-Tabari also relays a different picture from Ibn 'Abbas (RA). They are given to drink something that, when it enters their bellies, melts them, and the skins along with the bellies. Here the water arrives as a drink. Al-Qurtubi uses this verse in a similar way at 14:17: he takes it as evidence that the drink named there does go down, a question the article on that verse sets out. And 47:15 speaks openly of scalding water given to drink, so that it cuts their bowels.",
+            "bn": "ইবন আব্বাস (রাঃ) থেকে তাবারী আরেক রকম বিবরণও আনেন। তাদের এমন কিছু পান করানো হবে, যা পেটে ঢুকলেই পেট গলিয়ে দেয়, আর পেটের সঙ্গে চামড়াও। এখানে পানি আসে পানীয় হয়ে। ১৪:১৭ আয়াতে কুরতুবীও এ আয়াতকে কাছাকাছি কাজে লাগান। সেখানে যে পানীয়ের কথা, তা যে গলা দিয়ে নামে, এ আয়াতকে তিনি তার প্রমাণ ধরেন। প্রশ্নটির আলোচনা ওই আয়াতের লেখায় আছে। আর ৪৭:১৫ আয়াতে স্পষ্টই এসেছে ফুটন্ত পানি পান করানোর কথা, যা তাদের নাড়িভুঁড়ি ছিন্নভিন্ন করে দেয়।"
+          },
+          {
+            "en": "As-Sa'di makes the link from 18:29, where those who cry for relief are given water like al-muhl that scorches faces. If that is what it does to faces, he says, then what of the entrails and the bellies, and he answers by reciting this verse. None of these commentators sets pouring against drinking. The Qur'an speaks of both, poured in 22:19 and 44:48, drunk in 18:29 and 47:15. This verse can be read with either, because it names only what the water reaches and not the way it came.",
+            "bn": "সা'দী যোগসূত্রটা টানেন ১৮:২৯ আয়াত থেকে। সেখানে যারা পানির জন্য ফরিয়াদ করে, তাদের দেওয়া হয় আল-মুহলের মতো পানি, যা মুখ ঝলসে দেয়। মুখেরই যদি এ দশা হয়, তাহলে নাড়িভুঁড়ি আর পেটের কী হবে? জবাবে তিনি এই আয়াতটিই পড়ে শোনান। ঢালা আর পান করানো, এ দুটিকে তাফসীরকারদের কেউ মুখোমুখি দাঁড় করান না। কুরআনে দুটিই আছে: ঢালার কথা ২২:১৯ ও ৪৪:৪৮ আয়াতে, পান করার কথা ১৮:২৯ ও ৪৭:১৫ আয়াতে। এ আয়াত দুটির সঙ্গেই পড়া যায়। পানি কোথায় পৌঁছায় সে কথাই এখানে আছে, কোন পথে এল সে কথা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Does Skin Melt or Burn",
+          "bn": "চামড়া গলে, না পোড়ে"
+        },
+        "p": [
+          {
+            "en": "The last word, wa-l-julud, and the skins, gave the commentators something real to settle. Read as it stands, one verb covers both: what is in their bellies is melted, and so are the skins. Ibn Kathir takes it that way, saying that their skins melt likewise. The report from Ibn 'Abbas (RA) in at-Tabari, where the drink melts the bellies and the skins go along with them, points in the same direction.",
+            "bn": "শেষ শব্দ ওয়াল জুলূদ, আর চামড়া। এখানে এসে তাফসীরকারদের সত্যিই একটু ভাবতে হয়েছে। শব্দগুলো যেমন আছে তেমন পড়লে একটি ক্রিয়াই দুটির উপর খাটে: পেটে যা আছে তা গলে, চামড়াও গলে। ইবন কাসীর এভাবেই নেন। তিনি বলেন, তাদের চামড়াও একইভাবে গলে যাবে। ইবন আব্বাস (রাঃ)-এর যে কথা তাবারী এনেছেন, তাতে পানীয় পেট গলায় আর পেটের সঙ্গে চামড়াও যায়। সেটিও এই দিকেই ইশারা করে।"
+          },
+          {
+            "en": "Al-Qurtubi reads it otherwise. Skins are not melted, he says; they are burned, or roasted, so a second verb is understood before the word. Arabic gives each thing the verb that suits it, and he offers an everyday sentence: I came to him and he fed me tharid, yes by Allah, and sour milk, meaning that he gave me the milk to drink. He ends with a poet's words about fodder of straw and cold water, a line that also comes up in the articles on 5:109 and 66:6.",
+            "bn": "কুরতুবী পড়েন অন্যভাবে। তিনি বলেন, চামড়া গলে না, পোড়ে বা ঝলসে যায়। তাই শব্দটির আগে আরেকটি ক্রিয়া ধরে নিতে হয়। আরবিতে প্রতিটি জিনিসের জন্য তার সঙ্গে মানানসই ক্রিয়াটি ধরে নেওয়া হয়। রোজকার কথা থেকে তিনি একটা উদাহরণ দেন: তার কাছে গেলাম, সে আমাকে খাওয়াল সারীদ, আল্লাহর কসম, আর টক দুধও। মানে দুধটা পান করাল। শেষে আনেন খড় আর ঠান্ডা পানি খাওয়ানো নিয়ে এক কবির কথা। চরণটি ৫:১০৯ ও ৬৬:৬ আয়াতের লেখাতেও এসেছে।"
+          },
+          {
+            "en": "At-Tabari, al-Baghawi and the Muyassar reach much the same sense without the lesson in grammar: the heat roasts their skins, and the skins fall away. The published English of al-Jalalayn divides the verbs as well, melted for what is inside and grilled for the skins. Ibn Kathir relays the falling away from Ibn 'Abbas (RA) and Sa'id ibn Jubayr. So the difference is narrow. It concerns which verb belongs to the skin, and both sides speak of its ruin. What comes after a skin is burned through is the subject of 4:56, and is discussed there.",
+            "bn": "ব্যাকরণের আলোচনায় না গিয়েও তাবারী, বাগাভী ও মুয়াসসার প্রায় একই অর্থে পৌঁছান: তাপে তাদের চামড়া ঝলসে যায়, তারপর খসে পড়ে। জালালাইনের প্রকাশিত ইংরেজি অনুবাদেও ক্রিয়া দুটি আলাদা, ভেতরের জন্য গলানো, চামড়ার জন্য ঝলসানো। চামড়া খসে পড়ার কথা ইবন কাসীর আনেন ইবন আব্বাস (রাঃ) ও সাঈদ ইবন জুবাইর থেকে। তাই মতভেদটা সামান্য। চামড়ার জন্য কোন ক্রিয়া, প্রশ্ন শুধু সেটুকু। চামড়া যে নষ্ট হয়ে যায়, সে কথা দুই পক্ষই বলে। চামড়া পুড়ে যাওয়ার পর কী হয়, সেটি ৪:৫৬ আয়াতের বিষয়, আলোচনাও সেখানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Held at Their Weight",
+          "bn": "কোন বর্ণনার কতটুকু ওজন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari relays one long account from Sa'id ibn Jubayr, a Successor, that gives the verse a place in a sequence. Hunger and the tree of zaqqum come first, then thirst and water like al-muhl, then the melting of this verse, and after it the maces of 22:21. The account is only summarised here, because it holds more detail than a reader needs. The words are Sa'id's own. They are not raised to the Prophet ﷺ, and at-Tabari gives them no grading.",
+            "bn": "তাবারী সাঈদ ইবন জুবাইরের একটি লম্বা বর্ণনা আনেন। সাঈদ একজন তাবেয়ী। এ বর্ণনায় আয়াতটি বসে পরপর ঘটা কয়েকটি ঘটনার মাঝে। আগে ক্ষুধা আর যাক্কুম গাছ, তারপর পিপাসা আর আল-মুহলের মতো পানি, তারপর এ আয়াতের গলানো, শেষে ২২:২১ আয়াতের মুগুর। এখানে শুধু সারটুকু দেওয়া হলো, কারণ বর্ণনায় যত খুঁটিনাটি আছে, পাঠকের তত দরকার নেই। কথাগুলো সাঈদের নিজের। এগুলো নবী ﷺ-এর কথা হিসেবে বর্ণিত নয়, আর তাবারী এর কোনো মান বলেননি।"
+          },
+          {
+            "en": "One report is raised to the Prophet ﷺ. It comes from Abu Hurayra (RA) and concerns the scalding water; Ibn Kathir and al-Baghawi cite it at this verse, at-Tabari and al-Qurtubi at 22:19. At-Tirmidhi, who records it (2582), grades it hasan sahih gharib, so it is only named here and nothing in this article rests on it. Ibn Kathir also relays, from Ibn Abi Hatim, a description by 'Abdullah ibn as-Sari. That is a narrator's own account, and it too is only mentioned. The commentaries read here attach no other hadith to the verse.",
+            "bn": "একটি বর্ণনা নবী ﷺ পর্যন্ত পৌঁছানো। বর্ণনাকারী আবু হুরায়রা (রাঃ), বিষয় সেই ফুটন্ত পানি। ইবন কাসীর ও বাগাভী সেটি আনেন এ আয়াতে, তাবারী ও কুরতুবী আনেন ২২:১৯ আয়াতে। তিরমিযী হাদীসটি সংকলন করেছেন (২৫৮২) এবং মান দিয়েছেন হাসান সহীহ গরীব। তাই এখানে শুধু এর উল্লেখ রইল, এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই। ইবন আবী হাতিম থেকে ইবন কাসীর আবদুল্লাহ ইবন আস-সারীর একটি বিবরণও আনেন। সেটি একজন বর্ণনাকারীর নিজের কথা, তাই সেটিরও উল্লেখই যথেষ্ট। এখানে পড়া তাফসীরগুলো আয়াতটির সঙ্গে আর কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Allah Does Not Need",
+          "bn": "যা আল্লাহর দরকার নেই"
+        },
+        "p": [
+          {
+            "en": "A verse this severe leaves a question behind: what is such a punishment for? In 4:147 the Qur'an itself puts a question to people: what would Allah do with your punishment, if you are grateful and believe? At-Tabari takes those words as spoken to the hypocrites, whose place in the lowest depth of the Fire 4:145 had just named. Allah, he explains, draws no benefit to Himself by punishing you and wards off no harm. When He punishes, it is a requital for defying His command and for ingratitude towards His favours.",
+            "bn": "এত কঠিন আয়াত পড়ে মনে একটা প্রশ্ন থেকে যায়: এমন শাস্তি কেন? ৪:১৪৭ আয়াতে কুরআন নিজেই মানুষকে প্রশ্ন করে: তোমরা যদি শোকর করো আর ঈমান আনো, তাহলে তোমাদের শাস্তি দিয়ে আল্লাহ কী করবেন? তাবারীর মতে কথাটা বলা হয়েছে মুনাফিকদের। একটু আগে ৪:১৪৫ আয়াতে এসেছে, তাদের জায়গা আগুনের সবচেয়ে নিচের স্তরে। তাবারী বুঝিয়ে দেন, তোমাদের শাস্তি দিয়ে আল্লাহ নিজের জন্য কোনো লাভ আনেন না, কোনো ক্ষতিও ঠেকান না। তিনি যাকে শাস্তি দেন, তা তাঁর হুকুম অমান্য করা আর তাঁর নেয়ামতের নাশোকরির বদলা।"
+          },
+          {
+            "en": "As-Sa'di hears in the same words the breadth of Allah's forbearance and mercy. He wants repentance from you, and return to Him, he writes; and if you do return, what would He do with your punishment? He takes no satisfaction in it and gains nothing by it, and whoever disobeys harms only himself. At-Tabari adds a sentence from Qatada: Allah does not punish one who is grateful, nor one who believes. None of this was said about 22:20, yet it tells a frightened reader which way to run.",
+            "bn": "একই কথায় সা'দী শুনতে পান আল্লাহর সহনশীলতা আর রহমতের বিস্তার। তিনি লেখেন, আল্লাহ তোমাদের কাছে চান তওবা, চান তাঁর দিকে ফিরে আসা। তোমরা ফিরে এলে তোমাদের শাস্তি দিয়ে তিনি কী করবেন? তোমাদের শাস্তিতে তাঁর কোনো তৃপ্তি নেই, কোনো লাভও নেই। যে নাফরমানি করে, সে ক্ষতি করে শুধু নিজের। তাবারী কাতাদার একটি কথা যোগ করেন: আল্লাহ শোকরকারীকে শাস্তি দেন না, মুমিনকেও না। এর কোনোটাই ২২:২০ আয়াত নিয়ে বলা হয়নি। তবু ভয় পাওয়া পাঠককে এ কথাগুলো দেখিয়ে দেয়, ছুটতে হবে কোন দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mending Starts on the Inside",
+          "bn": "শুধরানো শুরু হোক ভেতর থেকে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what Allah does in the Hereafter with those who disbelieved, after the judgment that 22:17 leaves to Him. It licenses nothing against any living person or community: no cruelty, no contempt, no wish to see someone burn. The article on 4:56 recalls that punishing with fire belongs to the Lord of fire alone. The verse names no one, so no reader can say that they, or someone they have lost, are the people meant. How another person's life ends is known to Allah, and while anyone lives, the way back to Allah is as open to them as it is to us.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। যারা কুফরি করেছে, আখিরাতে আল্লাহ তাদের সঙ্গে কী করবেন, আয়াতটি সেই বর্ণনা দেয়। আর ২২:১৭ আয়াত বলে, তার আগের ফয়সালাও আল্লাহরই হাতে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। নিষ্ঠুরতার নয়, ঘৃণার নয়, কাউকে পুড়তে দেখার ইচ্ছারও নয়। আগুন দিয়ে শাস্তি দেওয়ার অধিকার শুধু আগুনের রবের, ৪:৫৬ আয়াতের লেখায় সে কথা আছে। আয়াতে কারও নাম নেই। তাই কোনো পাঠক বলতে পারেন না যে এখানে তাঁর নিজের বা তাঁর হারানো কোনো আপনজনের কথাই বলা হয়েছে। কার জীবন কীভাবে শেষ হয়, তা আল্লাহ জানেন। মানুষ যতক্ষণ বেঁচে আছে, আল্লাহর দিকে ফেরার পথ তার জন্যও ততটাই খোলা, যতটা আমাদের জন্য।"
+          },
+          {
+            "en": "The verse names the inside first and the skin, which people see, last. None of the commentators read here draws a lesson from that order; it is only a reader's thought. Still, it turns the warning the right way, toward what I carry where no one looks: envy kept warm, money held back from its owner, a prayer quietly dropped. As-Sa'di, on 4:147, says that Allah knows your outside and your inside, and the sincerity or its opposite from which your deeds come. What is hidden can still be mended while it is hidden.",
+            "bn": "আয়াতে ভেতরের কথা আগে। চামড়া, যা মানুষ দেখে, তার কথা শেষে। এখানে পড়া তাফসীরকারদের কেউ এই ক্রম থেকে কোনো শিক্ষা টানেননি, এ কেবল একজন পাঠকের ভাবনা। তবু এতে সতর্কবাণীটা ঠিক দিকে মুখ করে। মানুষের চোখের আড়ালে আমি যা বয়ে বেড়াই, সেই দিকে: পুষে রাখা হিংসা, মালিককে না দেওয়া টাকা, চুপচাপ ছেড়ে দেওয়া নামায। ৪:১৪৭ আয়াতে সা'দী বলেন, আল্লাহ তোমাদের বাইরেটা জানেন, ভেতরটাও জানেন। কোন আমল ইখলাস থেকে আসছে আর কোনটা তার উল্টো কিছু থেকে, তা-ও জানেন। যা আড়ালে আছে, আড়ালে থাকতেই তা শুধরে নেওয়া যায়।"
+          },
+          {
+            "en": "Three verses later the other side of the dispute receives its answer: gardens with rivers flowing beneath them, and garments of silk (22:23). The passage that speaks of scalding water also sets rivers before the reader, and does so while there is still time to choose. In 3:190 and 3:191 the people of understanding look at the heavens and the earth and end with a request: protect us from the punishment of the Fire. That prayer is an honest reply to this verse. It admits a need, and it asks the only One who can meet it.",
+            "bn": "তিনটি আয়াত পরেই বিবাদের অন্য পক্ষ তার জবাব পায়: এমন জান্নাত যার নিচ দিয়ে নদী বয়ে যায়, আর রেশমের পোশাক (২২:২৩)। যে অংশে ফুটন্ত পানির কথা, সেই অংশই পাঠকের সামনে নদীও রাখে। আর রাখে এমন সময়ে, যখন বেছে নেওয়ার সুযোগ এখনো আছে। ৩:১৯০ ও ৩:১৯১ আয়াতে জ্ঞানবানেরা আসমান ও জমিনের দিকে তাকিয়ে ভাবেন, আর শেষে একটি জিনিস চান: আগুনের শাস্তি থেকে আমাদের বাঁচান। এ আয়াতের খাঁটি জবাব এই দোয়া। এতে নিজের অভাবটা মেনে নেওয়া হয়, আর চাওয়া হয় তাঁর কাছে, যিনি ছাড়া কেউ তা মেটাতে পারে না।"
+          }
+        ]
+      }
+    ]
+  },
   "22:21": {
     "sections": [
       {

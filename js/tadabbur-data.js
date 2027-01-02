@@ -79721,6 +79721,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer Allah's question with what you have: give it clean, glad and quiet, and trust Him to return it many times over on the Day you need it most.",
     "lessonBn": "আপনার যা আছে তা দিয়েই আল্লাহর প্রশ্নের জবাব দিন: হালাল থেকে, খুশিমনে, নীরবে। আর ভরসা রাখুন, যেদিন সবচেয়ে বেশি দরকার হবে, সেদিন তিনি তা বহুগুণে ফেরত দেবেন।"
+  },
+  "22:20": {
+    "reflectionEn": "Six words carry the scalding water inward: by it is melted what is in their bellies, and the skins. The inside is named first and the skin last. I live the other way round. I look after what people can see, and I let what is underneath wait. A grudge, a lie, money I know is not mine, a prayer whose loss no longer hurts: none of it shows on the skin. This verse is hard to read, and it is easier to read it thinking of others. But it reached me while water is still cool and the inside can still be mended. Allah gains nothing from punishing me. So what am I carrying in there today that I could put down before Him tonight?",
+    "reflectionBn": "ছয়টি শব্দে ফুটন্ত পানি পৌঁছে যায় ভেতরে: তা দিয়ে গলিয়ে দেওয়া হবে তাদের পেটে যা আছে তা, আর চামড়াও। ভেতরের কথা আগে, চামড়ার কথা শেষে। আমি চলি উল্টো নিয়মে। মানুষ যা দেখে তার যত্ন নিই, ভেতরেরটা পড়ে থাকে পরের জন্য। পুষে রাখা রাগ, একটা মিথ্যা, যে টাকা আমার নয় বলে জানি, যে নামায ছুটে গেলে এখন আর খারাপ লাগে না, এর কোনোটাই চামড়ায় ফোটে না। আয়াতটি পড়া কঠিন, অন্যদের কথা ভেবে পড়ে যাওয়াই সহজ। কিন্তু এটি আমার কাছে এসেছে এমন সময়ে, যখন পানি এখনো ঠান্ডা, আর ভেতরটা এখনো শুধরানো যায়। আমাকে শাস্তি দিয়ে আল্লাহর কোনো লাভ নেই। তাহলে আজ ভেতরে কী বয়ে বেড়াচ্ছি, যা আজ রাতেই তাঁর সামনে নামিয়ে রাখতে পারি?",
+    "pointsEn": [
+      "What do I keep polished because people see it, and what have I left untended because nobody does?",
+      "Is there something inside me, a grudge, a debt, a habit, that I would be ashamed to have brought out?",
+      "When I read about the Fire, do I start judging other people, or do I ask Allah to keep me and those I love safe from it?",
+      "If Allah gains nothing from my punishment, what is keeping me from turning back to Him today?",
+      "Which ordinary comfort, a cool drink or healthy skin, have I stopped thanking Him for?"
+    ],
+    "pointsBn": [
+      "মানুষ দেখে বলে কোন জিনিসটা আমি ঝকঝকে রাখি? আর কেউ দেখে না বলে কোনটা অযত্নে ফেলে রেখেছি?",
+      "আমার ভেতরে কি এমন কিছু আছে, কোনো রাগ, কোনো দেনা, কোনো অভ্যাস, যা বাইরে বেরিয়ে এলে লজ্জায় পড়ব?",
+      "জাহান্নামের কথা পড়লে আমি কি অন্যদের বিচার করতে বসি, নাকি নিজের আর প্রিয়জনদের জন্য আল্লাহর কাছে তা থেকে নিরাপত্তা চাই?",
+      "আমাকে শাস্তি দিয়ে আল্লাহর যদি কোনো লাভই না থাকে, তাহলে আজ তাঁর দিকে ফিরতে আমাকে আটকাচ্ছে কী?",
+      "ঠান্ডা এক গ্লাস পানি বা সুস্থ চামড়া, রোজকার কোন আরামটার জন্য শোকর করা আমি ছেড়ে দিয়েছি?"
+    ],
+    "lessonEn": "Allah gains nothing from anyone's punishment. Mend what you carry inside while it can still be mended, thank Him, believe, and ask Him to keep you from the Fire.",
+    "lessonBn": "কাউকে শাস্তি দিয়ে আল্লাহর কোনো লাভ নেই। ভেতরে যা বয়ে বেড়ান, সময় থাকতে তা শুধরে নিন, শোকর করুন, ঈমান আনুন, আর আগুন থেকে বাঁচতে তাঁর কাছেই আশ্রয় চান।"
   }
 };
 
