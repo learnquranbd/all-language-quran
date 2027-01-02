@@ -6683,6 +6683,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:72": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eighteen Words to a King",
+          "bn": "এক রাজাকে বলা আঠারো শব্দ"
+        },
+        "p": [
+          {
+            "en": "Qalu: they said. In 20:71 Pharaoh has threatened the believing magicians with a cruel death, which the reflection on 20:70 and 20:71 covers, and told them they will surely know which of them is more severe in punishment and more lasting. At-Tabari ties this verse to that threat: the magicians said it to Pharaoh when he threatened them with what he threatened. After that opening word come eighteen more in Arabic, and in them they do three things. They refuse to put him first, they leave his decision to him, and they tell him where that decision ends.",
+            "bn": "কালূ: তারা বলল। ২০:৭১ আয়াতে ফেরাউন ঈমান আনা জাদুকরদের নিষ্ঠুর মৃত্যুর ভয় দেখিয়েছে। ২০:৭০ ও ২০:৭১ আয়াতের আলোচনায় সে কথা আছে। সে আরও বলেছে, কার শাস্তি বেশি কঠিন আর বেশি স্থায়ী, তা তারা অবশ্যই জানতে পারবে। তাবারী এ আয়াতকে সেই হুমকির সঙ্গে জুড়ে দেন: ফেরাউন যখন তাদের ওই হুমকি দিল, তখন জাদুকরেরা তাকে এ কথা বলল। শুরুর ওই শব্দটির পরে আরবিতে আছে আর মাত্র আঠারোটি শব্দ, তাতে তারা তিনটি কাজ করে। তাকে সবার উপরে বসাতে অস্বীকার করে, তার সিদ্ধান্ত তার হাতেই ছেড়ে দেয়, আর জানিয়ে দেয় সেই সিদ্ধান্তের শেষ কোথায়।"
+          },
+          {
+            "en": "Other surahs keep other parts of their reply. In 7:125 and 26:50 they say that they are returning to their Lord; 7:126 turns into a prayer for patience, and 26:51 into a hope of forgiveness. The reflections on 7:126 and 26:51 follow those parts. What stands out in Surah Ta Ha is how directly they weigh the king himself. As-Sa'di explains where such an answer came from: they had recognised the truth, and Allah had granted them the kind of reason by which realities are grasped.",
+            "bn": "তাদের জবাবের অন্য অংশগুলো আছে অন্য সূরায়। ৭:১২৫ ও ২৬:৫০ আয়াতে তারা বলে, আমরা তো আমাদের রবের কাছেই ফিরে যাচ্ছি। ৭:১২৬ আয়াতে কথাটা হয়ে যায় সবরের দোয়া, ২৬:৫১ আয়াতে মাগফিরাতের আশা। ৭:১২৬ আর ২৬:৫১ নিয়ে আলাদা আলোচনা আছে। সূরা ত্বা-হায় চোখে পড়ে অন্য জিনিস: স্বয়ং রাজাকেই তারা সরাসরি পাল্লায় তুলছে। এমন জবাব এল কোথা থেকে? সা'দী বলেন, তারা সত্যকে চিনেছিল, আর আল্লাহ তাদের এমন বুদ্ধি দিয়েছিলেন যা দিয়ে আসল ব্যাপারটা ধরা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither His Threat Nor His Wage",
+          "bn": "হুমকিও নয়, মজুরিও নয়"
+        },
+        "p": [
+          {
+            "en": "Lan nu'thiraka: never will we prefer you. Ibn Kathir, al-Qurtubi and al-Baghawi all gloss the verb plainly: we will not choose you. At-Tabari adds what choosing him would have meant in practice, that is, following Pharaoh and calling Musa (AS) a liar for his sake. Al-Muyassar spells out the same: we will not favour you, so as to obey you and follow your religion.",
+            "bn": "লান নু'সিরাকা: আমরা কখনোই তোমাকে প্রাধান্য দেব না। ইবন কাসীর, কুরতুবী ও বাগাভী তিনজনই ক্রিয়াটি বোঝান সহজ শব্দে: আমরা তোমাকে বেছে নেব না। তাকে বেছে নেওয়ার মানে কাজে কী দাঁড়াত, তাবারী তা-ও বলেন: ফেরাউনের পিছে চলা, আর তার খাতিরে মূসা (আঃ)-কে মিথ্যাবাদী বলা। মুয়াসসারের কথাও তা-ই: তোমাকে বড় করে দেখব না, তাই তোমার আনুগত্যও করব না, তোমার ধর্মও মানব না।"
+          },
+          {
+            "en": "As-Sa'di notices that there was an offer on the table as well as a threat. We will not choose you, he has them say, nor the wage and the nearness you promised us. He is recalling the bargain before the contest, when they asked for a reward and were promised it, with a place close to the king besides (26:41 and 26:42). Ma'arif al-Qur'an widens the refusal: they would prefer neither him nor anything he said over the proofs Allah had shown them. Fear and favour are turned down together.",
+            "bn": "সা'দী খেয়াল করেন, সামনে শুধু হুমকি ছিল না, লোভও ছিল। তাঁর ব্যাখ্যায় তারা বলছে: তোমাকেও বেছে নেব না, যে মজুরি আর নৈকট্যের ওয়াদা করেছিলে তা-ও না। এখানে প্রতিযোগিতার আগের সেই দরকষাকষির কথা আসছে। তারা পুরস্কার চেয়েছিল, আর ফেরাউন পুরস্কারের সঙ্গে নিজের কাছের লোক হওয়ার ওয়াদাও দিয়েছিল (২৬:৪১ ও ২৬:৪২)। মাআরিফুল কুরআন কথাটা আরও ছড়িয়ে দেয়: আল্লাহ যে প্রমাণ দেখিয়েছেন তার উপরে তারা ফেরাউনকেও রাখবে না, তার কোনো কথাকেও না। ভয় আর লোভ, দুটোই একসঙ্গে ফিরিয়ে দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Had Come to Them",
+          "bn": "তাদের কাছে যা এসেছিল"
+        },
+        "p": [
+          {
+            "en": "'Ala ma ja'ana mina l-bayyinat: over what has come to us of clear proofs. Which proofs? One group points to things outside them. At-Tabari says the arguments and evidences for the truth of what Musa (AS) called them to. Al-Baghawi explains the word as proofs, and passes on two from Muqatil: the white hand and the staff. As-Sa'di says the clear signs which show that Allah alone is the Lord to be worshipped and revered, and that whatever is beside Him is false.",
+            "bn": "আলা মা জাআনা মিনাল বাইয়িনাত: আমাদের কাছে যেসব স্পষ্ট প্রমাণ এসেছে, তার উপরে। কোন প্রমাণ? একদল তাকান বাইরের জিনিসের দিকে। তাবারী বলেন, মূসা (আঃ) তাদের যেদিকে ডেকেছিলেন, তা যে সত্য তার দলিল ও প্রমাণ। বাগাভী শব্দটির অর্থ করেন দলিল-প্রমাণ, আর মুকাতিল থেকে দুটির নাম আনেন: সাদা হাত আর লাঠি। সা'দীর মতে এগুলো সেই স্পষ্ট নিদর্শন, যা দেখিয়ে দেয় ইবাদত ও সম্মানের হকদার রব একমাত্র আল্লাহ, আর তিনি ছাড়া বাকি সব বাতিল।"
+          },
+          {
+            "en": "Another group points to what those signs left within. Ibn 'Abbas (RA), in al-Qurtubi, explains the word as certainty and knowledge. Ibn Kathir says guidance and certainty. Al-Baghawi passes on a similar view, clarity and knowledge, with the phrase it is said. He also passes on how they are said to have reasoned: had this been magic, where are our ropes and our staffs? The reflection on 7:119 touches on that argument.",
+            "bn": "আরেক দল তাকান ওই নিদর্শনগুলো ভেতরে কী রেখে গেল, সেদিকে। কুরতুবীর উদ্ধৃতিতে ইবন আব্বাস (রাঃ) শব্দটির ব্যাখ্যা দেন ইয়াকিন ও ইলম। ইবন কাসীর বলেন হেদায়েত ও ইয়াকিন। বাগাভীও 'বলা হয়' কথাটি দিয়ে কাছাকাছি একটি মত আনেন, স্পষ্ট বুঝ ও ইলম। তারা কীভাবে যুক্তি করেছিল বলে বলা হয়, সেটাও তিনি জানান: এ যদি জাদু হতো, তবে আমাদের রশি আর লাঠিগুলো গেল কোথায়? ৭:১১৯ আয়াতের আলোচনায় এ যুক্তির কথা আছে।"
+          },
+          {
+            "en": "The reflection on 20:70 and 20:71 mentions an early report that the magicians were shown their places in Paradise while still in prostration. Two commentators tie it to this verse. Al-Qurtubi has it from 'Ikrima and others: that is why they said, we will not prefer you. Al-Baghawi has it from al-Qasim ibn Abi Bazza: it was then that they said it. These are words of early scholars, not of the Prophet ﷺ, and neither commentator grades them. The verse itself names only the clear proofs as what had come to them.",
+            "bn": "২০:৭০ ও ২০:৭১ আয়াতের আলোচনায় প্রাচীন একটি বর্ণনার কথা আছে: সিজদায় থাকতেই জাদুকরদের জান্নাতে তাদের ঠিকানা দেখানো হয়েছিল। দুজন তাফসীরকার একে এ আয়াতের সঙ্গে জোড়েন। কুরতুবী আনেন ইকরিমা ও অন্যদের থেকে: সেজন্যই তারা বলেছিল, তোমাকে প্রাধান্য দেব না। বাগাভী আনেন কাসিম ইবন আবী বাযযা থেকে: ঠিক তখনই তারা কথাটা বলেছিল। এগুলো প্রথম যুগের আলেমদের কথা, নবী ﷺ-এর বাণী নয়, আর দুই তাফসীরকারের কেউই এর মান বলেননি। তাদের কাছে কী এসেছিল, আয়াত নিজে তার উত্তরে শুধু স্পষ্ট প্রমাণের নাম নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Over Him, or By Him",
+          "bn": "তাঁর উপরে, নাকি তাঁর কসম"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhi fatarana: and the One who created us. The small word wa can be heard in two ways. At-Tabari first joins the phrase to what comes before it: we will not prefer you over the proofs, nor over the One who created us. He carries the same sense from Wahb ibn Munabbih. Al-Baghawi and al-Muyassar explain it so, and the latter sets Pharaoh's claimed lordship against the lordship of Allah. As-Sa'di has them recoil at the thought of preferring him to their Maker: this cannot be.",
+            "bn": "ওয়াল্লাযী ফাতারানা: আর যিনি আমাদের সৃষ্টি করেছেন। ছোট্ট 'ওয়া' শব্দটি দুইভাবে শোনা যায়। তাবারী প্রথমে একে আগের কথার সঙ্গে জোড়েন: প্রমাণের উপরেও তোমাকে প্রাধান্য দেব না, আমাদের স্রষ্টার উপরেও না। একই অর্থ তিনি আনেন ওয়াহব ইবন মুনাব্বিহ থেকে। বাগাভী ও মুয়াসসারের ব্যাখ্যাও তা-ই, আর মুয়াসসার ফেরাউনের দাবি করা রবুবিয়াতকে দাঁড় করায় আল্লাহর রবুবিয়াতের বিপরীতে। সা'দীর ব্যাখ্যায় স্রষ্টার উপরে ফেরাউনকে বসানোর চিন্তাতেই তারা পিছিয়ে যায়: এ হতেই পারে না।"
+          },
+          {
+            "en": "The second way is an oath. At-Tabari allows it as possible and words it: we will not prefer you over the proofs that have come to us, by Allah. Al-Baghawi reports it with the phrase it is said; al-Qurtubi reports both readings that way. Ibn Kathir calls both readings possible, and names the oath first. None of them calls the other reading wrong. On the first, they will not set their Creator beneath a king; on the second, they call on Him to seal their refusal.",
+            "bn": "দ্বিতীয় পথটি হলো কসম। তাবারী একেও সম্ভব মনে করেন, আর অর্থটা সাজান এভাবে: আমাদের কাছে আসা প্রমাণের উপরে তোমাকে প্রাধান্য দেব না, আল্লাহর কসম। বাগাভী মতটি আনেন 'বলা হয়' কথাটি দিয়ে, আর কুরতুবী দুটি মতই আনেন সেভাবে। ইবন কাসীর দুটোকেই সম্ভব বলেন, কসমের কথাটা আগে আনেন। কেউ অন্য পাঠকে ভুল বলেননি। প্রথম অর্থে স্রষ্টাকে তারা কোনো রাজার নিচে নামাবে না। দ্বিতীয় অর্থে তাঁর নামেই তারা নিজেদের অস্বীকৃতিতে মোহর লাগায়।"
+          },
+          {
+            "en": "Fatarana, at-Tabari says, means created us. Ibn Kathir draws out the force of the description: He brought us out of nothing and began our creation from clay, so He deserves worship and humility, and you do not. Others in the Qur'an speak of Him with the same verb. Hud (AS) looks for his reward only to Him who created me (11:51), Ibrahim (AS) turns from his people's idols to Him (43:27), and the believer who came running asks why he should not worship Him (36:22).",
+            "bn": "তাবারী বলেন, ফাতারানা মানে আমাদের সৃষ্টি করেছেন। এই পরিচয়ের জোরটা কোথায়, ইবন কাসীর তা খুলে বলেন: তিনি আমাদের অস্তিত্বহীনতা থেকে এনেছেন, মাটি থেকে আমাদের সৃষ্টির সূচনা করেছেন। তাই ইবাদত ও বিনয়ের হকদার তিনি, তুমি নও। কুরআনে অন্যরাও এই ক্রিয়া দিয়েই তাঁর কথা বলেছেন। হূদ (আঃ) পুরস্কার চান শুধু তাঁর কাছে, 'যিনি আমাকে সৃষ্টি করেছেন' (১১:৫১)। ইবরাহীম (আঃ) কওমের মূর্তি ছেড়ে তাঁর দিকেই ফেরেন (৪৩:২৭)। আর দৌড়ে আসা সেই মুমিন জিজ্ঞেস করেন, কেন তাঁর ইবাদত করব না (৩৬:২২)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Once by Pharaoh's Might",
+          "bn": "একদিন কসম ছিল ফেরাউনের নামে"
+        },
+        "p": [
+          {
+            "en": "If the phrase is an oath, it stands beside another oath from the same mouths. When these men threw their ropes and staffs they said, by the might of Pharaoh, it is we who will win (26:44). Now, on this reading, they swear by the One who made them, and they swear it to Pharaoh's face. The comparison is this article's own, made by setting the two verses side by side; the commentaries read here do not draw it. The reflection on 26:44 tells what that first oath leaned on.",
+            "bn": "কথাটা যদি কসম হয়, তবে এর পাশে এসে দাঁড়ায় একই মুখের আরেক কসম। রশি আর লাঠি ছোড়ার সময় এই লোকগুলোই বলেছিল, ফেরাউনের ইজ্জতের কসম, জিতব আমরাই (২৬:৪৪)। আর এখন, এই পাঠ অনুযায়ী, তারা কসম করছে তাঁর নামে, যিনি তাদের বানিয়েছেন। করছে একেবারে ফেরাউনের মুখের উপর। এ তুলনা এই আলোচনার নিজের, দুটি আয়াত পাশাপাশি রেখে করা। এখানে পড়া তাফসীরগুলো তা টানেনি। প্রথম কসমটি কী ছিল আর কিসের উপর ভর করেছিল, সে কথা আছে ২৬:৪৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "None of these commentaries attaches a hadith of the Prophet ﷺ to this verse. A general narration, not tied to it, shows an oath of the same shape, one that names Allah by what He does. In Sahih al-Bukhari (6628) Ibn 'Umar (RA) tells how the Prophet ﷺ used to swear by the One who turns hearts; the reflection on 23:88 gives the wording.",
+            "bn": "এই তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি। তবে একটি সাধারণ বর্ণনায়, যা এ আয়াতের সঙ্গে বাঁধা নয়, একই ধাঁচের কসম দেখা যায়। সেখানে আল্লাহর নাম নেওয়া হয় তাঁর কাজ দিয়ে। সহীহ বুখারীতে (৬৬২৮) ইবন উমর (রাঃ) জানান নবী ﷺ কীভাবে কসম করতেন: তাঁর নামে, যিনি অন্তর ফেরান। কথাগুলো হুবহু আছে ২৩:৮৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Decide, Then, What You Decide",
+          "bn": "তোমার ফয়সালা তুমিই করো"
+        },
+        "p": [
+          {
+            "en": "Fa-qdi ma anta qadin: so decree whatever you are to decree. Ibn 'Abbas (RA), in al-Qurtubi, reads it as acting: do what you are going to do. At-Tabari has the same and adds, deal with us as seems good to you. Al-Qurtubi also relays a reading that keeps the sense of a verdict: judge what you are going to judge, meaning the cutting and the crucifixion. On the first, they speak to a man with power in his hands; on the second, to a man sitting as judge.",
+            "bn": "ফাকদি মা আনতা কাদিন: তুমি যা ফয়সালা করার করো। কুরতুবীর উদ্ধৃতিতে ইবন আব্বাস (রাঃ) একে কাজ হিসেবে বোঝেন: তুমি যা করবে তা করো। তাবারীও তা-ই বলেন, সঙ্গে যোগ করেন, আমাদের সঙ্গে তোমার যা মনে চায় করো। কুরতুবী আরেকটি মতও আনেন, যেখানে রায়ের অর্থটা থেকে যায়: তুমি যে রায় দেবে দাও, অর্থাৎ অঙ্গ কাটা আর শূলে চড়ানোর রায়। প্রথম অর্থে তারা কথা বলছে ক্ষমতা হাতে এক লোকের সঙ্গে, দ্বিতীয় অর্থে বিচারকের আসনে বসা এক লোকের সঙ্গে।"
+          },
+          {
+            "en": "The root q-d-y comes three times in this verse: decree, decreeing, you decree. Al-Qurtubi fills out the middle phrase as what you are decreeing, with an unspoken it. Twice the words leave Pharaoh's authority standing as he claims it. The third time they draw a line around it. The magicians do not argue that he cannot carry out his threat, and they do not mock him.",
+            "bn": "ক-দ-য় ধাতুটি এই এক আয়াতেই এসেছে তিনবার: ফয়সালা করো, ফয়সালাকারী, তুমি ফয়সালা করছ। মাঝের অংশটির পুরো রূপ কুরতুবী এভাবে দেখান: তুমি যার ফয়সালা করছ, যেখানে 'যার' সর্বনামটি উহ্য। দুইবার কথাগুলো ফেরাউনের কর্তৃত্বকে তার দাবি মতোই থাকতে দেয়। তৃতীয়বারে এসে তার চারপাশে দাগ টেনে দেয়। সে হুমকি কাজে পরিণত করতে পারবে না, জাদুকরেরা এমন তর্ক করেনি, তাকে নিয়ে ঠাট্টাও করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where His Authority Runs Out",
+          "bn": "যেখানে তার ক্ষমতা ফুরায়"
+        },
+        "p": [
+          {
+            "en": "Innama taqdi hadhihi l-hayata d-dunya: you can only decree for this worldly life. At-Tabari: you are able to punish us only in this life, which perishes. His report from Wahb is sharper: you have no authority except in it, and after it you have none. Al-Baghawi says Pharaoh's command and rule are in this world and will soon be gone. Ibn Kathir has them say that this is the abode of passing away, while their own desire is set on the abode that stays.",
+            "bn": "ইন্নামা তাকদী হাযিহিল হায়াতাদ দুনইয়া: তুমি ফয়সালা করতে পারো কেবল এই দুনিয়ার জীবনের। তাবারী বলেন, তুমি আমাদের শাস্তি দিতে পারবে শুধু এ জীবনে, যা একদিন শেষ হয়ে যাবে। ওয়াহব থেকে তাঁর আনা কথাটি আরও ধারালো: এর বাইরে তোমার কোনো কর্তৃত্ব নেই, এর পরেও নেই। বাগাভী বলেন, ফেরাউনের হুকুম আর রাজত্ব দুনিয়াতেই, আর তা শিগগিরই মিলিয়ে যাবে। ইবন কাসীরের ব্যাখ্যায় তারা বলছে, এ তো চলে যাওয়ার ঘর, আর আমরা চেয়েছি থেকে যাওয়ার ঘর।"
+          },
+          {
+            "en": "The grammar allows two shades. At-Tabari takes this worldly life as marking time: your decree runs for as long as this life does. Al-Qurtubi gives that too, and adds that the phrase may be the direct object: you decree only the affairs of this life. One limits how long, the other how much. Ma'arif al-Qur'an puts the whole thought in the magicians' mouths: once we die we are out of your reach, but we are in Allah's power both here and after death.",
+            "bn": "ব্যাকরণে দুটি সূক্ষ্ম অর্থের জায়গা আছে। তাবারী 'এই দুনিয়ার জীবন' কথাটিকে সময় বোঝাতে ধরেন: এ জীবন যতক্ষণ, তোমার ফয়সালাও ততক্ষণ। কুরতুবী সেটাও বলেন, সঙ্গে যোগ করেন যে এটি সরাসরি কর্মও হতে পারে: তুমি শুধু এ জীবনের বিষয়গুলোরই ফয়সালা করছ। একটি সীমা টানে কতদিন, অন্যটি কতখানি। মাআরিফুল কুরআন পুরো ভাবনাটা জাদুকরদের মুখে তুলে দেয়: মরে গেলে আমরা তোমার নাগালের বাইরে, কিন্তু আল্লাহর ক্ষমতার ভেতরে আছি এখানেও, মৃত্যুর পরেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Lives on One Scale",
+          "bn": "এক পাল্লায় দুই জীবন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di hears these words as a kind of answer to Pharaoh's boast about whose punishment is harsher and more lasting. What you threaten, they tell him, is the most that can happen in this life; it ends, unlike Allah's punishment for one who persists in disbelief. He then draws a rule for everyone: a sensible person should weigh the pleasures of this world against those of the next, and the punishment of this world against that of the next. A general narration in Sahih Muslim (2807), quoted in the reflection on 10:24, pictures how that weighing turns out.",
+            "bn": "কার শাস্তি বেশি কঠিন আর বেশি স্থায়ী, ফেরাউনের সেই বড়াইয়ের একরকম জবাব সা'দী শোনেন এ কথাগুলোতেই। তারা বলছে, তুমি যার ভয় দেখাচ্ছ তা বড়জোর এ জীবনেই ঘটবে, তারপর শেষ। কুফরে অটল মানুষের জন্য আল্লাহর শাস্তি তেমন নয়। এখান থেকে তিনি সবার জন্য একটা নিয়ম বের করেন: বুদ্ধিমান মানুষের উচিত দুনিয়ার সুখকে আখিরাতের সুখের সঙ্গে আর দুনিয়ার শাস্তিকে আখিরাতের শাস্তির সঙ্গে মেপে দেখা। সেই মাপের ফল কেমন দাঁড়ায়, তার ছবি আছে সহীহ মুসলিমের একটি সাধারণ বর্ণনায় (২৮০৭), যা ১০:২৪ আয়াতের আলোচনায় উদ্ধৃত।"
+          },
+          {
+            "en": "The verb athara, to prefer, returns in Surah al-A'la: rather, you prefer the life of this world, while the Hereafter is better and more lasting (87:16 and 87:17). The magicians' reply shares three of its expressions; this comparison is the article's own, and the commentaries read here do not make it. They too speak of preferring, of this worldly life, and, in 20:73, of what is better and more lasting. But the choice runs the other way: Al-A'la speaks to people who put this life first, and these men will not.",
+            "bn": "আসারা, অর্থাৎ প্রাধান্য দেওয়া, ক্রিয়াটি আবার আসে সূরা আ'লায়: বরং তোমরা দুনিয়ার জীবনকেই প্রাধান্য দাও, অথচ আখিরাত উত্তম ও বেশি স্থায়ী (৮৭:১৬ ও ৮৭:১৭)। সেখানকার তিনটি কথা জাদুকরদের জবাবেও মেলে। এ তুলনাও এই আলোচনার নিজের, এখানে পড়া তাফসীরগুলো তা করেনি। তারাও বলছে প্রাধান্য দেওয়ার কথা, এই দুনিয়ার জীবনের কথা, আর ২০:৭৩ আয়াতে উত্তম ও বেশি স্থায়ীর কথা। তবে বাছাইটা উল্টো দিকে: সূরা আ'লার কথা তাদের সঙ্গে, যারা এ জীবনকে আগে রাখে, আর এই লোকেরা তা রাখতে রাজি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Firm, Without Seeking Harm",
+          "bn": "দৃঢ়তা আছে, বিপদ খোঁজা নেই"
+        },
+        "p": [
+          {
+            "en": "Their courage should be read with care. So decree is said to a man who has already threatened them; it is no call to go looking for danger, or for death. Nor does it ask anyone to face down a violent person at home or at work; whoever is under threat may seek safety and help. In a general narration al-Bukhari records (5671), the Prophet ﷺ told people not to wish for death because of a hardship that has come to them; the reflection on 2:94 gives his words.",
+            "bn": "তাদের সাহসটা সাবধানে পড়া দরকার। 'ফয়সালা করো' কথাটা বলা হয়েছে এমন একজনকে, যে আগেই হুমকি দিয়ে বসেছে। বিপদ বা মৃত্যু খুঁজতে বেরোনোর ডাক এতে নেই। ঘরে বা কাজের জায়গায় কোনো হিংস্র মানুষের মুখোমুখি দাঁড়াতেও এ আয়াত কাউকে বলে না। যে হুমকির মুখে আছে, সে নিরাপত্তা আর সাহায্য খুঁজতে পারে। বুখারীর এক সাধারণ বর্ণনায় (৫৬৭১) নবী ﷺ মানুষকে বলেছেন, কোনো কষ্ট এসে পড়েছে বলে কেউ যেন মৃত্যু কামনা না করে। তাঁর কথাগুলো আছে ২:৯৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Nor does the verse measure people under pressure. 16:106 excuses whoever is forced while his heart is at rest in faith, and 40:28 tells of a believing man at Pharaoh's court who was concealing his. The verse describes a tyrant's threat and the reply of those he threatened. It licenses nothing against any living person or community. Whether the threat was carried out, it does not say; at-Tabari, under 20:71, relays from as-Suddi that it was. Ibn Kathir, closing his comment on 20:73, finds it apparent that Pharaoh was set on it, and speaks of what he did to them. As-Sa'di, in the reflection on 26:51, leaves it open.",
+            "bn": "চাপে পড়া মানুষকে মাপার জন্যও এ আয়াত নয়। যাকে বাধ্য করা হয়েছে অথচ অন্তর ঈমানে স্থির, ১৬:১০৬ আয়াত তাকে ছাড় দেয়। ৪০:২৮ আয়াত বলে ফেরাউনের দরবারের এক মুমিনের কথা, যিনি নিজের ঈমান লুকিয়ে রাখতেন। এ আয়াত বর্ণনা করে এক অত্যাচারীর হুমকি আর যাদের হুমকি দেওয়া হলো তাদের জবাব। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই। হুমকিটা কার্যকর হয়েছিল কি না, আয়াত তা বলে না। ২০:৭১ আয়াতের ব্যাখ্যায় তাবারী সুদ্দী থেকে আনেন যে হয়েছিল। ২০:৭৩ আয়াতের ব্যাখ্যার শেষে ইবন কাসীর বলেন, দৃশ্যত ফেরাউন এতে বদ্ধপরিকর ছিল, আর সে তাদের সঙ্গে যা করেছিল তার কথাও বলেন। ২৬:৫১ আয়াতের আলোচনায় সা'দী বিষয়টি খোলা রাখেন।"
+          },
+          {
+            "en": "What can an ordinary day take from this? Two measurements. When someone's approval or anger begins to bend what you know is right, first ask what you would be setting below it: which clear sign, and which claim of the One who made you. Then ask how far that person's decision reaches, and where it stops. You may still be afraid, and you may need careful words or someone's help. But the thing you fear will have found its true size.",
+            "bn": "সাধারণ একটা দিন এখান থেকে কী নিতে পারে? দুটি মাপ। কারও খুশি বা রাগ যখন আপনার জানা সত্যকে বাঁকাতে শুরু করে, প্রথমে জিজ্ঞেস করুন, এর নিচে আমি কী নামিয়ে রাখছি: কোন স্পষ্ট নিদর্শন, আর আমার স্রষ্টার কোন হক? তারপর দেখুন ওই মানুষটির সিদ্ধান্ত কতদূর পৌঁছায়, আর কোথায় গিয়ে থেমে যায়। ভয় হয়তো তবু থাকবে। হয়তো ভেবেচিন্তে কথা বলতে হবে, কারও সাহায্যও চাইতে হবে। কিন্তু যাকে ভয় পাচ্ছেন, সে তখন নিজের আসল মাপে ফিরে আসবে।"
+          }
+        ]
+      }
+    ]
+  },
   "20:73": {
     "sections": [
       {

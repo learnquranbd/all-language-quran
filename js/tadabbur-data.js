@@ -79681,6 +79681,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take the step you know, admit what you do not know, and meet the rest of the road with a good thought of your Lord.",
     "lessonBn": "যেটুকু জানেন সেই পা ফেলুন, যা জানেন না তা মেনে নিন, আর বাকি পথটুকু পাড়ি দিন আপনার রবের ওপর ভালো ধারণা রেখে।"
+  },
+  "20:72": {
+    "reflectionEn": "The threat has just been spoken: hands, feet, a palm trunk. The men it was aimed at answer in one breath. We will not put you above what we have seen, or above the One who made us. Decide what you will; your deciding ends where this life ends. They do not insult him, and they do not ask to suffer. They weigh him, and he is light. Few of us will ever stand where they stood, and nobody should go looking for it. Yet most days something asks to be placed above what I know is true: a salary, a friend's approval, the fear of looking foolish. How far does its power over me really reach? And who made me, before it ever had a claim on me?",
+    "reflectionBn": "হুমকিটা এইমাত্র উচ্চারিত হয়েছে: হাত, পা, খেজুর গাছের কাণ্ড। যাদের উদ্দেশে বলা, তারা এক নিঃশ্বাসে জবাব দিল। যা আমরা দেখেছি তার উপরে তোমাকে বসাব না, যিনি আমাদের বানিয়েছেন তাঁর উপরেও না। যা ফয়সালা করার করো, এ জীবন যেখানে শেষ, তোমার ফয়সালাও সেখানেই শেষ। তারা গালি দেয়নি, কষ্ট চেয়েও নেয়নি। শুধু তাকে ওজন করেছে, আর দেখেছে সে হালকা। তাদের জায়গায় আমাদের খুব কম মানুষই কখনো দাঁড়াবে, আর যেচে সেখানে যাওয়া কারও উচিতও নয়। তবু প্রায় প্রতিদিনই কিছু না কিছু এসে আমার জানা সত্যের উপরে জায়গা চায়: বেতন, বন্ধুর বাহবা, বোকা দেখানোর ভয়। আমার উপর তার ক্ষমতা আসলে কতদূর? আর সে আমার উপর দাবি তোলার আগে আমাকে বানিয়েছিলেন কে?",
+    "pointsEn": [
+      "What have I been placing above something I already know to be true, and what does it offer me in return?",
+      "When I am afraid of a person's decision, have I ever asked where the reach of that decision stops?",
+      "Which signs of Allah have come to me so clearly that I could name them if someone asked why I believe?",
+      "Can I refuse what is wrong without insults, and without making a show of my own bravery?",
+      "Is there someone near me under pressure for their faith who needs my kindness and help rather than my judgement?"
+    ],
+    "pointsBn": [
+      "যা সত্য বলে জানি, তার উপরে আমি কোন জিনিসকে বসিয়ে রেখেছি? বিনিময়ে সে আমাকে কী দিচ্ছে?",
+      "কারও সিদ্ধান্তকে যখন ভয় পাই, তখন কি কখনো ভেবে দেখেছি সেই সিদ্ধান্তের দৌড় কোথায় গিয়ে থামে?",
+      "আল্লাহর কোন নিদর্শনগুলো আমার কাছে এত স্পষ্ট হয়ে এসেছে যে কেউ ঈমানের কারণ জিজ্ঞেস করলে নাম ধরে বলতে পারব?",
+      "গালমন্দ না করে, নিজের সাহস জাহির না করে আমি কি অন্যায়কে 'না' বলতে পারি?",
+      "ঈমানের কারণে চাপে আছে, আমার কাছের এমন কেউ কি আছে, যার দরকার আমার বিচার নয়, আমার দরদ আর সাহায্য?"
+    ],
+    "lessonEn": "Before you give way to a promise or a threat, measure how far it can reach; then hold to the truth you have been shown, and trust the One who made you.",
+    "lessonBn": "কোনো লোভ বা হুমকির কাছে নত হওয়ার আগে মেপে দেখুন তার দৌড় কতদূর। তারপর আঁকড়ে থাকুন সেই সত্যকে, যা আপনাকে দেখানো হয়েছে, আর ভরসা রাখুন তাঁর উপর, যিনি আপনাকে সৃষ্টি করেছেন।"
   }
 };
 
