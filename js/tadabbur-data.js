@@ -83195,6 +83195,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When something right is left undone, ask yourself honestly what is stopping you. If the answer is pride, name it early, before it turns from a moment into a habit.",
     "lessonBn": "ভালো কোনো কাজ পড়ে থাকলে নিজেকে সৎভাবে জিজ্ঞেস করুন, কিসে আটকাচ্ছে। উত্তর যদি অহংকার হয়, তবে শুরুতেই তাকে চিনে নিন, মুহূর্তের ব্যাপারটা অভ্যাস হয়ে ওঠার আগেই।"
+  },
+  "15:41": {
+    "reflectionEn": "Iblis has finished his vow, and the first thing he hears back is about a road: a path, straight, and upon Me. He had spoken as if people were his to lead. The answer has been heard in more than one way: that the road leads to Allah, that everyone comes back to Him by it, that He makes it clear and keeps it straight. I can hear a warning in that, because no turning I take leaves His sight. I can hear kindness in it too, because the road I need is not hidden, and the one who wants me off it does not own it. Which way have my feet been pointing today? And if they have drifted, what stops me from turning back now?",
+    "reflectionBn": "ইবলীসের কসম শেষ হলো। জবাবে প্রথমেই সে শুনল এক পথের কথা। এ এক পথ, সোজা, আর তা আমার উপর। সে এমনভাবে কথা বলছিল, যেন মানুষ তার হাতের জিনিস, যেদিকে খুশি নিয়ে যাবে। জবাবটির অর্থ একাধিকভাবে বোঝা হয়েছে: পথটি আল্লাহর কাছে নিয়ে যায়, সবাইকে এ পথে তাঁর কাছেই ফিরতে হয়, তিনিই পথ স্পষ্ট করেন আর সোজা রাখেন। এ কথায় আমি সতর্কবাণী শুনি, কারণ আমার কোনো মোড়ই তাঁর চোখের আড়ালে যায় না। আবার মমতাও শুনি। যে পথ আমার দরকার তা লুকানো নয়, আর যে আমাকে সেখান থেকে সরাতে চায়, সে ওই পথের মালিক নয়। আজ তাহলে আমার পা কোন দিকে চলেছে? যদি সরে গিয়ে থাকে, এখনই ফিরে আসতে বাধা কোথায়?",
+    "pointsEn": [
+      "If today's choices were a road, where would that road take me if I stayed on it for ten years?",
+      "Do I speak of my temptations as if the one who whispers owned the road, when he can only call to me from it?",
+      "Which turning have I taken lately because I thought nobody would notice?",
+      "When I do not know what is right, do I go and look for what Allah has already made clear, or do I settle for not knowing?",
+      "Does the thought that I will end before Allah make me hide from Him, or hurry to put something right?"
+    ],
+    "pointsBn": [
+      "আজকের সিদ্ধান্তগুলো যদি একটা রাস্তা হতো, আর দশ বছর ধরে আমি সে রাস্তাতেই চলতাম, তাহলে কোথায় গিয়ে পৌঁছাতাম?",
+      "নিজের লোভ আর টানের কথা বলার সময় আমি কি ধরে নিই যে কুমন্ত্রণাদাতাই রাস্তার মালিক? অথচ সে তো পাশ থেকে শুধু ডাকতেই পারে।",
+      "কেউ টের পাবে না ভেবে সম্প্রতি আমি কোন মোড়টা নিয়েছি?",
+      "কোনটা ঠিক তা না জানলে আমি কি আল্লাহর স্পষ্ট করে দেওয়া কথা খুঁজতে যাই, নাকি না জেনেই দিন কাটিয়ে দিই?",
+      "শেষে আল্লাহর সামনেই দাঁড়াতে হবে, এ ভাবনা কি আমাকে তাঁর কাছ থেকে লুকাতে শেখায়, নাকি কিছু একটা শুধরে নিতে তাড়া দেয়?"
+    ],
+    "lessonEn": "The straight road belongs to Allah, not to the one who whispers beside it: learn it from Him, stay on it, and live as someone who will end before Him.",
+    "lessonBn": "সোজা পথ আল্লাহর, পাশে বসে যে কুমন্ত্রণা দেয় তার নয়। তাই পথটা তাঁর কাছ থেকেই শিখুন, সে পথেই থাকুন, আর এমনভাবে বাঁচুন যেন শেষে তাঁরই সামনে দাঁড়াতে হবে।"
   }
 };
 

@@ -4207,6 +4207,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:41": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Words Answer a Vow",
+          "bn": "এক কসমের জবাবে পাঁচ শব্দ"
+        },
+        "p": [
+          {
+            "en": "Qala hadha siratun 'alayya mustaqim: He said, this is a path, upon Me, straight. The verse is five Arabic words, and it stands between two speeches. In 15:39 and 15:40 Iblis swears to mislead everyone except the chosen servants; in 15:42 he is told that he has no authority over Allah's servants. The reflections on 15:40 and 15:42 tell that part. The verse is addressed to Iblis. It licenses nothing against any living person or community, and it lets nobody call another his follower. Here we stay with the sentence in the middle, where, before Iblis hears anything about people, he is told about a road.",
+            "bn": "কালা হাযা সিরাতুন আলাইয়া মুসতাকীম: তিনি বললেন, এ এক পথ, আমার উপর, সোজা। আরবিতে আয়াতটি পাঁচ শব্দের, আর তার দুপাশে দুটি কথা। ১৫:৩৯ ও ১৫:৪০ আয়াতে ইবলীস কসম খায়, বাছাই করা বান্দারা ছাড়া সবাইকে সে বিপথে নেবে। ১৫:৪২ আয়াতে তাকে জানানো হয়, আল্লাহর বান্দাদের উপর তার কোনো আধিপত্য নেই। সে কথা আছে ১৫:৪০ ও ১৫:৪২ আয়াতের আলোচনায়। এ আয়াতের কথাটি ইবলীসকে বলা। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না, কাউকে ইবলীসের অনুসারী বলার সুযোগও দেয় না। এ লেখা থাকবে মাঝখানের বাক্যটি নিয়ে। মানুষের কথা বলার আগে এখানে ইবলীসকে শোনানো হয় পথের কথা।"
+          },
+          {
+            "en": "Ibn 'Atiyya states what the context shows, that the speaker is Allah, Blessed and Exalted, and he allows that the words may have reached Iblis through an intermediary. Two of the five words kept the commentators busy. One is hadha, this: what is being pointed at, when no road is in sight? The other is 'alayya, literally upon Me: in what sense can a road be upon Allah? Ibn al-Jawzi counts three opinions about the sentence, al-Mawardi four, and ar-Razi also four. They are given here under their owners' names, and this reflection does not choose between them.",
+            "bn": "কথাটি কার, প্রসঙ্গ থেকেই তা বোঝা যায়। ইবন আতিয়্যাও তা বলে দেন: বক্তা আল্লাহ তাবারাকা ওয়া তাআলা। কথাটি কোনো মাধ্যমে ইবলীসের কাছে পৌঁছে থাকতে পারে, এ সম্ভাবনাও তিনি রাখেন। পাঁচ শব্দের দুটি নিয়ে তাফসীরকারেরা অনেক ভেবেছেন। একটি হাযা, মানে 'এ' বা 'এটা'। সামনে তো কোনো পথ দেখা যাচ্ছে না, তাহলে ইশারা কিসের দিকে? অন্যটি আলাইয়া, আক্ষরিক অর্থে 'আমার উপর'। পথ আল্লাহর উপর, এ কথার মানে কী? বাক্যটি নিয়ে ইবনুল জাওযী তিনটি মত গোনেন, মাওয়ার্দী চারটি, রাযীও চারটি। মতগুলো এখানে যার যার নামেই থাকছে। কোনোটিকে এ লেখা বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pointing at a Road Unseen",
+          "bn": "না-দেখা পথের দিকে ইশারা"
+        },
+        "p": [
+          {
+            "en": "Some look back to the word Iblis has just used, al-mukhlasin. Ibn al-Jawzi's first opinion is that this means sincerity, ikhlas: sincerity is a road to Me, straight. Ar-Razi opens with the same thought and adds where the road leads, to Allah's honour and His reward. Abu Hayyan explains it likewise: the sincerity found in My servants is a straight path, and nobody who walks it goes astray or slips. On this reading Iblis named the exception, and Allah named the road those people are on.",
+            "bn": "কেউ কেউ তাকান পেছনে, ইবলীসের মুখে এইমাত্র শোনা আল-মুখলাসীন শব্দটির দিকে। ইবনুল জাওযীর প্রথম মতে 'এ' মানে ইখলাস: ইখলাস আমার কাছে আসার এক সোজা পথ। রাযীও এ কথা দিয়েই শুরু করেন। পথটা কোথায় নিয়ে যায়, তিনি সেটাও বলেন: আল্লাহর দেওয়া সম্মান আর তাঁর সওয়াবের কাছে। আবু হাইয়ানের ব্যাখ্যাও কাছাকাছি: আমার বান্দাদের মধ্যে যে ইখলাস, সেটাই সোজা পথ, এ পথে চলে কেউ পথ হারায় না, পিছলেও পড়ে না। এভাবে পড়লে ইবলীস বলেছিল কারা তার নাগালের বাইরে, আর আল্লাহ জানালেন তারা কোন পথে আছে।"
+          },
+          {
+            "en": "Others point to the exception as a whole. Al-Alusi first explains this as the escape of those servants from being misled, and Tantawi takes the same view and quotes him. Az-Zamakhshari looks forward instead: this is a true road that it is for Me to observe, namely that you have no authority over My servants except whoever chooses to follow you. Ibn 'Ashur puts that direction first and allows the other. He compares the way contracts open, this is what so-and-so has agreed: the word this comes early and makes the listener want to hear what follows.",
+            "bn": "অন্যদের মতে ইশারা পুরো ব্যতিক্রমটির দিকে। আলূসী প্রথমে বলেন, এর মানে ওই বান্দাদের বিপথগামী হওয়া থেকে বেঁচে যাওয়া। তানতাবীও এ মত নেন এবং তাঁকে উদ্ধৃত করেন। যামাখশারী তাকান সামনে: এ এক সত্য পথ, যা রক্ষা করা আমার কাজ, আর তা হলো, আমার বান্দাদের উপর তোমার কোনো আধিপত্য থাকবে না, তবে যে নিজে তোমার পেছনে চলা বেছে নেয় তার কথা আলাদা। ইবন আশূর এই সামনের দিকটিকেই আগে রাখেন, অন্যটিকেও সম্ভব বলেন। তিনি চুক্তিপত্রের শুরুর সঙ্গে তুলনা দেন: 'এ হলো সেই কথা, যাতে অমুক রাজি হয়েছে'। 'এ' শব্দটি আগে আসে, আর তাতে পরের কথা শোনার আগ্রহ জাগে।"
+          },
+          {
+            "en": "Two more answers are given. Ibn 'Atiyya, explaining the reading 'alayya, says this refers to the dividing of people into the misled and the sincere: Iblis had sorted them, and he is told that the matter comes back to Me. Abu as-Su'ud finds it most apparent that the verse answers something Iblis said in another telling, in 7:16, that he would sit in wait on Your straight path. Al-Alusi repeats that suggestion and remarks that he does not know what makes it the most apparent.",
+            "bn": "আরও দুটি উত্তর আছে। আলাইয়া পাঠের ব্যাখ্যায় ইবন আতিয়্যা বলেন, ইশারা মানুষের ভাগ হয়ে যাওয়ার দিকে, একদিকে বিপথগামী, অন্যদিকে মুখলিস। ইবলীস মানুষকে দুই ভাগে সাজিয়েছিল। তাকে বলা হলো, এ ব্যাপারের ফয়সালা আমার কাছেই ফেরে। আবুস সুঊদের কাছে সবচেয়ে স্পষ্ট মনে হয়, এ আয়াত ইবলীসের অন্য এক জায়গার কথার জবাব। ৭:১৬ আয়াতে সে বলেছিল, আপনার সোজা পথে আমি তাদের জন্য ওত পেতে বসব। আলূসী এ মতটি উল্লেখ করেন, তারপর বলেন, এটা কেন সবচেয়ে স্পষ্ট হবে তা তাঁর জানা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Upon Me, Meaning Toward Me",
+          "bn": "'আমার উপর' মানে 'আমার দিকে'"
+        },
+        "p": [
+          {
+            "en": "Al-Hasan al-Basri gives the shortest gloss. At-Tabari reports from him, through Qatada, ilayya mustaqim, to Me, straight. Two early voices, Ziyad ibn Abi Maryam and 'Abdullah ibn Kathir, who is not the later commentator, recited 'alayya and said that it is ilayya and stands in its place. As-Sa'di and the Muyassar paraphrase in this direction: an even road that brings one to Me and to the home of My honour. Al-Qurtubi and al-Mawardi relay, without a chain, a saying of 'Umar ibn al-Khattab (RA): a path that goes straight with its companion until it brings him right into the Garden.",
+            "bn": "সবচেয়ে ছোট ব্যাখ্যাটি হাসান বসরীর। কাতাদার সূত্রে তাবারী তাঁর কথা আনেন: ইলাইয়া মুসতাকীম, আমার দিকে, সোজা। প্রথম যুগের আরও দুজন, যিয়াদ ইবন আবী মারইয়াম ও আবদুল্লাহ ইবন কাসীর (ইনি পরের যুগের তাফসীরকার নন), আলাইয়া পড়েছেন আর বলেছেন, এর অর্থ ইলাইয়া, শব্দটি তারই জায়গায় বসেছে। সা'দী ও মুয়াসসারের ব্যাখ্যাও এ দিকেই: সমান এক পথ, যা পৌঁছে দেয় আমার কাছে আর আমার সম্মানের ঘরে। কুরতুবী ও মাওয়ার্দী সনদ ছাড়া উমর ইবনুল খাত্তাব (রাঃ)-এর একটি কথা আনেন: এ এমন পথ, যা তার পথিককে নিয়ে সোজা চলে, শেষে তাকে একেবারে জান্নাতে পৌঁছে দেয়।"
+          },
+          {
+            "en": "Al-Alusi does not think upon simply means to here. On the view that this means sincerity, he says, the word of height was preferred to the word of arrival in order to stress how straight the road is, and to picture whoever keeps to it as standing firmly on top of it, which says more about his being able to arrive. He calls it an image, and adds at once that nothing is above Allah. Ar-Razi passes on another picture from some scholars: whoever passes along this road has, as it were, passed by Me, by My good pleasure and My honour.",
+            "bn": "আলূসী মনে করেন না যে এখানে 'উপর' মানে স্রেফ 'দিকে'। 'এ' মানে ইখলাস, এ মত ধরে তিনি কারণটা বলেন। পৌঁছানোর শব্দের বদলে উঁচুতে থাকার শব্দ এসেছে পথটা কত সোজা তা জোর দিয়ে বোঝাতে। যে এ পথে অটল থাকে, সে যেন পথের উপরে শক্ত পায়ে দাঁড়িয়ে আছে। তার পৌঁছাতে পারার কথা এতে আরও জোরালো হয়। তিনি একে উপমা বলেন, আর সঙ্গে সঙ্গেই যোগ করেন, আল্লাহর উপরে কিছুই নেই। রাযী কারও কারও কাছ থেকে আরেকটি ছবি আনেন: যে এ পথ দিয়ে যায়, সে যেন আমার পাশ দিয়েই যায়, আমার সন্তুষ্টি আর আমার দেওয়া সম্মানের পাশ দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Road Slips Past Him",
+          "bn": "কোনো পথই তাঁকে এড়ায় না"
+        },
+        "p": [
+          {
+            "en": "A second family of readings hears a warning. At-Tabari reads: this is a road whose return is to Me, and I shall repay each of them for their deeds. He compares what a man says to someone he is threatening: your road is upon me, and I am on your road. Al-Baghawi credits this to al-Kisa'i and supplies the sense, you will not slip away from me. Al-Qurtubi names Mujahid beside al-Kisa'i. All of them set 89:14 next to it, your Lord is at the lookout, a verse with its own reflection. As-Sam'ani says most of the scholars of meanings read our verse as a warning.",
+            "bn": "আরেক ধারার ব্যাখ্যা এখানে সতর্কবাণী শোনে। তাবারী পড়েন এভাবে: এ এমন পথ, যার ফেরা আমারই কাছে, আর আমি প্রত্যেককে তার আমলের প্রতিদান দেব। কাউকে শাসাতে গিয়ে মানুষ যা বলে, তিনি তার সঙ্গে মিল দেখান: তোমার পথ আমার উপর দিয়েই, আর আমি তোমার পথেই আছি। বাগাভী কথাটি কিসাঈর নামে আনেন আর মানেটা বলে দেন, তুমি আমার হাত ফসকে যেতে পারবে না। কুরতুবী কিসাঈর পাশে মুজাহিদের নামও নেন। তাঁরা সবাই এর পাশে রাখেন ৮৯:১৪ আয়াত, আপনার রব তো আছেন সতর্ক পাহারায়। সে আয়াতের আলাদা আলোচনা আছে। সামআনী বলেন, অর্থ নিয়ে যাঁরা কাজ করেন তাঁদের বেশির ভাগ এ আয়াতকে সতর্কবাণী হিসেবেই পড়েছেন।"
+          },
+          {
+            "en": "Who is being warned? Ibn Kathir says Allah spoke this to Iblis, threatening and warning him, yet his paraphrase turns to everyone: the return of all of you is to Me, and I will repay you for your deeds, good for good and evil for evil. As this article reads it, the sentence that closes in on Iblis also holds a measure for the people he wanted to lead: they answer for what they did, not for what he whispered. Ibn 'Atiyya, who hears a statement with a threat folded inside it, puts it briefly: this is a matter whose outcome comes to Me.",
+            "bn": "সতর্ক করা হচ্ছে কাকে? ইবন কাসীর বলেন, আল্লাহ কথাটি ইবলীসকে বলেছেন, তাকে শাসিয়ে ও সতর্ক করে। কিন্তু তাঁর ব্যাখ্যায় কথাটা সবার দিকে ঘোরে: তোমাদের সবার ফেরা আমারই কাছে, আমি তোমাদের আমলের প্রতিদান দেব, ভালো হলে ভালো, মন্দ হলে মন্দ। এ লেখার নিজের পাঠ এই: যে বাক্য ইবলীসকে ঘিরে ধরে, সে বাক্যেই আছে ওই মানুষদেরও মাপকাঠি, যাদের সে টেনে নিতে চেয়েছিল। তারা জবাব দেবে নিজে যা করেছে তার, সে যা কানে কানে বলেছে তার নয়। ইবন আতিয়্যা এখানে এমন এক খবর শোনেন যার ভেতরে শাসানি আছে। সংক্ষেপে তাঁর কথা: এ এমন ব্যাপার, যার পরিণতি আমার কাছেই আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mine to Show, Mine to Keep",
+          "bn": "দেখানোর ভার, সোজা রাখার ভার"
+        },
+        "p": [
+          {
+            "en": "A third family hears an undertaking. Al-Baghawi quotes al-Akhfash: it is upon Me to point out the straight path. Al-Qurtubi reports this without a name and gives two ways the pointing happens. Some said by clear explanation and proof, others by enabling and guiding. Ibn al-Jawzi's third opinion moves the promise from the showing to the road itself: its straightness is upon Me, meaning I am the guarantor that it stays straight, through explanation and proof. Abu Hayyan quotes a similar phrase from the author of al-Lawamih, that the keeping of it is upon Me.",
+            "bn": "তৃতীয় ধারার ব্যাখ্যা এখানে দায়িত্ব নেওয়ার কথা শোনে। বাগাভী আখফাশের কথা আনেন: সোজা পথ দেখিয়ে দেওয়া আমার উপর। কুরতুবী কথাটি কারও নাম ছাড়াই বলেন, আর পথ দেখানো কীভাবে হয় তার দুটি উত্তর দেন। কেউ বলেছেন, স্পষ্ট বর্ণনা আর দলিল দিয়ে। কেউ বলেছেন, তাওফীক আর হিদায়াত দিয়ে। ইবনুল জাওযীর তৃতীয় মতে দায়িত্বটা শুধু দেখানোর নয়, পথটারও: এর সোজা থাকা আমার উপর, অর্থাৎ বর্ণনা আর দলিল দিয়ে একে সোজা রাখার জামিন আমি। আবু হাইয়ান আল-লাওয়ামিহ গ্রন্থের লেখকের কাছ থেকে কাছাকাছি একটি কথা আনেন, এর হেফাজত আমার উপর।"
+          },
+          {
+            "en": "Ibn 'Ashur reads upon as a figure of obligation, for something that never fails, and compares 92:12, upon Us is guidance. The path in his account is the settled way Allah has placed among people: Iblis misleads only those who follow him. Tantawi speaks of an upright way that Allah has written upon Himself, out of favour and generosity. Al-Alusi notes that some theologians took the word of duty literally, and he reports what others said: it is pure favour from Him, worded like a right that is owed because His promise makes it certain to happen. The related words of 16:9 have their own reflection.",
+            "bn": "ইবন আশূরের মতে 'উপর' শব্দটি এখানে রূপক অর্থে দায়িত্ব বোঝায়, এমন স্থায়ী ব্যাপার যার কখনো ব্যতিক্রম হয় না। তিনি ৯২:১২ আয়াতের সঙ্গে মেলান, পথ দেখানো তো আমারই দায়িত্ব। তাঁর ব্যাখ্যায় পথ মানে সেই স্থির নিয়ম, যা আল্লাহ মানুষের মধ্যে রেখেছেন: যে ইবলীসের পেছনে চলে, শুধু তাকেই সে বিপথে নিতে পারে। তানতাবী বলেন এমন এক সরল নিয়মের কথা, যা আল্লাহ অনুগ্রহ ও উদারতায় নিজেই নিজের উপর লিখে নিয়েছেন। আলূসী জানান, কিছু কালামশাস্ত্রবিদ দায়িত্বের শব্দটিকে আক্ষরিক অর্থেই নিয়েছেন। অন্যরা যা বলেছেন, তাও তিনি আনেন: এ নিছক তাঁর অনুগ্রহ, বলা হয়েছে পাওনা হকের ভাষায়, কারণ তাঁর ওয়াদা আছে বলে তা ঘটবেই। ১৬:৯ আয়াতের কাছাকাছি কথাটির আলাদা আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Second Recitation, a High Road",
+          "bn": "আরেক পাঠে উঁচু এক পথ"
+        },
+        "p": [
+          {
+            "en": "There is also another recitation. Where most read 'alayya, upon Me, others read 'aliyyun, high, as a description of the path: this is a lofty path, straight. Al-Baghawi names Ibn Sirin, Qatada and Ya'qub for it. Al-Qurtubi's list adds al-Hasan, Qays ibn 'Ubad, Abu Raja' and Humayd; Ibn 'Atiyya's adds ad-Dahhak, an-Nakha'i and Mujahid. At-Tabari has Qatada's own explanation, lofty and straight. Ibn Kathir compares 43:4, where the same word describes the Qur'an in the Mother of the Book with Allah, and glosses it as raised high.",
+            "bn": "আয়াতটির আরেকটি পাঠও আছে। বেশির ভাগ কারী পড়েন আলাইয়া, আমার উপর। অন্যরা পড়েন আলিয়্যুন, উঁচু, পথের বিশেষণ হিসেবে: এ এক উঁচু পথ, সোজা। এ পাঠের জন্য বাগাভী ইবন সীরীন, কাতাদা ও ইয়াকুবের নাম নেন। কুরতুবীর তালিকায় আরও আছেন হাসান, কায়স ইবন উবাদ, আবু রাজা ও হুমাইদ। ইবন আতিয়্যার তালিকায় আরও আছেন দাহহাক, নাখঈ ও মুজাহিদ। কাতাদার নিজের ব্যাখ্যা তাবারীর কাছে আছে: উঁচু ও সোজা। ইবন কাসীর ৪৩:৪ আয়াতের সঙ্গে মেলান। সেখানে আল্লাহর কাছে উম্মুল কিতাবে থাকা কুরআনকে এই শব্দেই বর্ণনা করা হয়েছে। তিনি এর অর্থ করেন, সমুন্নত।"
+          },
+          {
+            "en": "High in what way? Al-Qurtubi says lofty in religion and in truth. Then he passes on a saying, which al-Baghawi and al-Mawardi have too: rafi'un an yunal, mustaqimun an yumal, too high to be reached, too straight to be bent. Ibn 'Atiyya ties that height to Iblis. On this reading, he says, this means sincerity, and Allah tells him that it is a lofty, straight road whose people you will not reach with your misleading. Abu Hayyan thinks the reading supports taking this as sincerity.",
+            "bn": "উঁচু কোন অর্থে? কুরতুবী বলেন, দ্বীনে ও সত্যে উঁচু। তারপর তিনি একটি কথা আনেন, যা বাগাভী ও মাওয়ার্দীর কাছেও আছে: রাফীউন আন ইউনাল, মুসতাকীমুন আন ইউমাল, এত উঁচু যে নাগাল পাওয়া যায় না, এত সোজা যে বাঁকানো যায় না। ইবন আতিয়্যা এই উচ্চতাকে ইবলীসের সঙ্গে জুড়ে দেন। তাঁর মতে এ পাঠে 'এ' মানে ইখলাস, আর আল্লাহ তাকে বলছেন, এ এক উঁচু ও সোজা পথ, বিপথে নেওয়ার চেষ্টা করে তুমি এ পথের লোকদের নাগাল পাবে না। আবু হাইয়ানের মতে এ পাঠ 'এ' মানে ইখলাস হওয়ার কথাটিকে জোরালো করে।"
+          },
+          {
+            "en": "Both recitations are handed down, and many commentaries set them side by side. Al-Qurtubi, al-Baghawi, Ibn al-Jawzi and Ibn 'Ashur all name Ya'qub among the readers of the second and explain it without rejecting it. Al-Alusi ends his list of its readers with the words, and many others. Ibn Kathir calls the first well known. At-Tabari prefers it: for him 'alayya is the correct recitation, because the reciters whose agreement is a proof are agreed on it, and he counts the other as standing apart from them. That is his own weighing, and it need not trouble a reader: both are recited, and in both the path is straight.",
+            "bn": "দুটি পাঠই বর্ণিত হয়ে এসেছে, আর অনেক তাফসীরে দুটি পাশাপাশি রাখা আছে। কুরতুবী, বাগাভী, ইবনুল জাওযী ও ইবন আশূর সবাই দ্বিতীয় পাঠের কারীদের মধ্যে ইয়াকুবের নাম বলেন, আর নাকচ না করে এর অর্থ বুঝিয়ে দেন। আলূসী এ পাঠের কারীদের তালিকা শেষ করেন এই বলে, আরও বহু মানুষ। ইবন কাসীর প্রথমটিকে বলেন প্রসিদ্ধ। তাবারী প্রথমটিকেই বেছে নেন। তাঁর মতে আলাইয়া পাঠই সঠিক, কারণ যাঁদের ঐকমত্য দলিল, সেই কারীরা এতে একমত, আর অন্যটিকে তিনি তাঁদের থেকে বিচ্ছিন্ন গণ্য করেন। এ তাঁর নিজের বিচার। পাঠকের এতে বিচলিত হওয়ার কিছু নেই: দুটিই পড়া হয়, আর দুটিতেই পথটি সোজা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Iblis Never Held",
+          "bn": "যা কখনো ইবলীসের ছিল না"
+        },
+        "p": [
+          {
+            "en": "Al-Biqa'i hears the verse correcting an impression. Iblis had talked as if he had some action of his own, independent of Allah. The reply, as al-Biqa'i words it, is that this holds because I decreed it, even had you never said it. An observation of this article's own may be added. The commentators differ over this and over upon Me, yet in every one of their readings the road is Allah's: it leads to Him, or returns to Him, or is kept by Him, or stands too high for Iblis. In none of them does any part of it belong to the one who made the vow.",
+            "bn": "বিকাঈর মতে আয়াতটি একটি ভুল ধারণা শুধরে দেয়। ইবলীস এমনভাবে কথা বলেছিল, যেন আল্লাহকে ছাড়াই তার নিজের কিছু করার ক্ষমতা আছে। বিকাঈর ভাষায় জবাবটা এই: এমনটাই হবে, কারণ আমি এর ফয়সালা করেছি, তুমি না বললেও হতো। এর সঙ্গে এ লেখার নিজের একটি কথা যোগ করা যায়। 'এ' আর 'আমার উপর' নিয়ে তাফসীরকারদের মত আলাদা। তবু তাঁদের প্রতিটি ব্যাখ্যায় পথটা আল্লাহর। হয় তা তাঁর কাছে পৌঁছায়, নয়তো তাঁর কাছে ফেরে, নয়তো তিনি তা রক্ষা করেন, নয়তো তা ইবলীসের নাগালের চেয়ে উঁচু। কসম যে খেয়েছিল, কোনো ব্যাখ্যাতেই পথের কোনো অংশ তার নয়।"
+          },
+          {
+            "en": "The verse names a road and hands out no list of people. It gives nobody the right to announce who is on the straight path and who has left it. None of the commentaries read here attaches a hadith of the Prophet ﷺ to it. Two general narrations come close to its themes and are told elsewhere: the line he drew to show Allah's path, in the reflection on 6:153, and the divine words in Sahih Muslim (2577) that people's own deeds are recorded and then repaid, in the reflection on 41:46.",
+            "bn": "আয়াতটি পথের কথা বলে, মানুষের কোনো তালিকা দেয় না। কে সোজা পথে আছে আর কে সরে গেছে, তা ঘোষণা করার অধিকার এটি কাউকে দেয় না। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি। সাধারণ দুটি বর্ণনা এর ভাবের কাছাকাছি, সেগুলো অন্য জায়গায় বলা আছে। আল্লাহর পথ বোঝাতে নবী ﷺ যে রেখা টেনেছিলেন, তা আছে ৬:১৫৩ আয়াতের আলোচনায়। আর সহীহ মুসলিমে (২৫৭৭) আল্লাহর যে বাণীতে আছে মানুষের নিজের আমলই লিখে রাখা হয়, তারপর তার প্রতিদান দেওয়া হয়, তা আছে ৪১:৪৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keeping My Feet on It",
+          "bn": "এ পথেই পা রাখা"
+        },
+        "p": [
+          {
+            "en": "Each family of readings leaves a reader something to do. If the road leads to Allah, then an act is worth asking about before it is done: does this bring me nearer to Him, or only nearer to being noticed? If every road returns to Him, the message sent in anger and the money quietly kept are also on the way to Him, and it is better to set them right before I arrive. If He has undertaken to make the way clear, then not knowing is a reason to go and learn, and to ask, and not a place to settle.",
+            "bn": "প্রতিটি ধারার ব্যাখ্যা পাঠকের হাতে একটা করে কাজ দেয়। পথ যদি আল্লাহর কাছে নিয়ে যায়, তবে কাজে নামার আগে নিজেকে জিজ্ঞেস করা চলে: এতে কি আমি তাঁর কাছে যাচ্ছি, নাকি শুধু মানুষের নজরে আসছি? সব পথ যদি তাঁর কাছেই ফেরে, তবে রাগের মাথায় পাঠানো বার্তা আর চুপচাপ রেখে দেওয়া টাকাও তাঁর দিকেই চলেছে। পৌঁছানোর আগে ওগুলো শুধরে নেওয়াই ভালো। আর পথ স্পষ্ট করার ভার যদি তিনি নিয়ে থাকেন, তবে না জানাটা বসে থাকার জায়গা নয়। তখন শিখতে হয়, জিজ্ঞেস করতে হয়।"
+          },
+          {
+            "en": "There is comfort here for someone who has slipped and feels that the whisperer has won. In 7:16 Iblis himself calls the road Your straight path, as the reflection on that verse notes. He can call to people who pass but, this article would add, he did not lay the road and cannot move it. So the way back is where it was yesterday. The reflection on 15:42 gives al-Qurtubi's answer about a slip: repentance removes it and returning erases it. In each prayer a Muslim asks, in the words of 1:6, to be guided along the straight path. Asked slowly, it is a good place to begin again.",
+            "bn": "যার পা পিছলেছে, যার মনে হচ্ছে কুমন্ত্রণাদাতাই জিতে গেল, তার জন্য এখানে সান্ত্বনা আছে। ৭:১৬ আয়াতে ইবলীস নিজেই পথটিকে বলে 'আপনার সোজা পথ', সে আয়াতের আলোচনায় কথাটি আছে। পথচারীকে সে ডাকতে পারে। কিন্তু এ লেখা যোগ করবে, পথটা সে বানায়নি, সরাতেও পারে না। তাই ফেরার রাস্তা গতকাল যেখানে ছিল, আজও সেখানেই আছে। পা পিছলানো নিয়ে কুরতুবীর জবাব আছে ১৫:৪২ আয়াতের আলোচনায়: তওবা তা দূর করে, ফিরে আসা তা মুছে দেয়। প্রতিটি নামাযে একজন মুসলিম ১:৬ আয়াতের ভাষায় চায়, আমাদের সোজা পথে চালান। ধীরে ধীরে কথাটি বলুন। নতুন করে শুরু করার জন্য জায়গাটা ভালো।"
+          }
+        ]
+      }
+    ]
+  },
   "15:42": {
     "sections": [
       {
