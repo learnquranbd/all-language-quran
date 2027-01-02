@@ -9087,6 +9087,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:71": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Mistake in the Reckoning",
+          "bn": "গোড়ার হিসাবেই ভুল"
+        },
+        "p": [
+          {
+            "en": "Wa-hasibu alla takuna fitna: and they reckoned that there would be no trial. The verse has nineteen words and it opens inside a mind. The verse before it, 5:70, supplies the people and the acts: a covenant taken from the Children of Israel, messengers sent to them, and, whenever a messenger came with what they did not desire, some called liars and some killed. 5:71 goes behind those acts to the thought that made room for them, the thought that nothing would follow.",
+            "bn": "ওয়া হাসিবূ আল্লা তাকূনা ফিতনা: আর তারা ধরে নিয়েছিল, কোনো ফিতনা হবে না। আয়াতে শব্দ উনিশটি, আর শুরুটা মানুষের মনের ভেতরে। মানুষগুলো কারা আর তারা কী করেছিল, আগের আয়াত ৫:৭০ তা জানিয়ে দিয়েছে। বনী ইসরাঈলের কাছ থেকে অঙ্গীকার নেওয়া হয়েছিল, তাদের কাছে রাসূলেরা এসেছিলেন। যখনই কেউ তাদের মনঃপূত নয় এমন কিছু এনেছেন, কাউকে তারা মিথ্যাবাদী বলেছে, কাউকে হত্যা করেছে। ৫:৭১ আয়াত সেসব কাজের পেছনে গিয়ে সেই ভাবনাটা দেখায়, যা কাজগুলোর জায়গা করে দিয়েছিল: এতে কিছুই হবে না।"
+          },
+          {
+            "en": "Then comes the small letter fa, so: fa-'amu wa-sammu, so they went blind and deaf. At-Tabari spells out the link. They were blind to the truth and to keeping the covenant, he says, by that reckoning and supposing of theirs. As-Sa'di describes the same slide: they supposed that their disobedience and denial would bring no punishment on them, and so they carried on in their falsehood. None of the commentaries read here gives an occasion of revelation.",
+            "bn": "তারপর আসে ছোট্ট হরফ ফা, অর্থাৎ তাই। ফা-আমূ ওয়া সাম্মূ: তাই তারা অন্ধ ও বধির হয়ে গেল। যোগসূত্রটা তাবারী খুলে বলেন। সত্যের ব্যাপারে আর অঙ্গীকার রক্ষার ব্যাপারে তারা অন্ধ হলো তাদের ওই হিসাব আর ধারণার কারণেই। সা'দী একই পিছলে যাওয়ার কথা বলেন। তারা ভেবেছিল, তাদের নাফরমানি আর অস্বীকারের জন্য কোনো শাস্তি আসবে না, তাই নিজেদের বাতিল পথেই চলতে থাকল। এখানে দেখা কোনো তাফসীর এ আয়াতের শানে নুযূল উল্লেখ করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Trial They Ruled Out",
+          "bn": "যে পরীক্ষা তারা বাদ দিয়ে রেখেছিল"
+        },
+        "p": [
+          {
+            "en": "What did they think would not come? The word is fitna, and the early glosses in at-Tabari do not all match. Al-Hasan says bala', affliction. Qatada says they reckoned there would be no affliction, and adds that whenever one came to test them, they perished in it. As-Suddi: they reckoned they would not be tested. A report through Ibn Jurayj has affliction and sifting. But from Ibn 'Abbas (RA) comes a single, different word: shirk, associating others with Allah. At-Tabari sets it among the rest without weighing it.",
+            "bn": "কী আসবে না বলে তারা ভেবেছিল? শব্দটি ফিতনা, আর তাবারীতে আগের যুগের ব্যাখ্যাগুলো সব এক নয়। হাসান বলেন বালা, অর্থাৎ বিপদ। কাতাদা বলেন, তারা ভেবেছিল কোনো বিপদ আসবে না। তিনি যোগ করেন, যখনই কোনো বিপদ এসে তাদের পরীক্ষা করেছে, তারা তাতে ধ্বংস হয়েছে। সুদ্দীর কথা: তারা ভেবেছিল তাদের পরীক্ষা করা হবে না। ইবন জুরাইজের সূত্রে আসা বর্ণনায় আছে বিপদ ও যাচাই-বাছাই। কিন্তু ইবন আব্বাস (রাঃ) থেকে এসেছে একটিমাত্র ভিন্ন শব্দ: শিরক। তাবারী সেটিকে বাকিগুলোর সারিতেই রাখেন, ওজন করে দেখান না।"
+          },
+          {
+            "en": "At-Tabari's own wording joins two ideas: a testing from Allah by hardships, sent as punishment for what they used to do. Others lean to one side. Al-Baghawi gives punishment and killing first, and then, as something said, trial and testing. As-Sa'di and al-Muyassar speak of punishment, and Ibn Kathir of harm following from what they had done. So the word can be heard as a test, or as a consequence.",
+            "bn": "তাবারীর নিজের কথায় দুটি ভাব একসঙ্গে মেলে: আল্লাহর পক্ষ থেকে কঠিন বিপদ দিয়ে পরীক্ষা, যা আসবে তাদের কৃতকর্মের শাস্তি হয়ে। অন্যরা একটি দিকে ঝোঁকেন। বাগাভী আগে বলেন আযাব ও হত্যা, তারপর 'বলা হয়' বলে আনেন পরীক্ষা ও যাচাই। সা'দী ও মুয়াসসার বলেন শাস্তির কথা, আর ইবন কাসীর বলেন কৃতকর্মের জেরে নেমে আসা অনিষ্টের কথা। শব্দটি তাই দুভাবে শোনা যায়, পরীক্ষা হিসেবে কিংবা পরিণাম হিসেবে।"
+          },
+          {
+            "en": "Why so sure? Al-Qurtubi names their saying, we are the children of Allah and His beloved, which 5:18 quotes and answers, and the length of the respite they had been given. He also records two recitations. Abu 'Amr, Hamza and al-Kisa'i read alla takunu, and there, he explains, the verb hasiba carries the sense of knowing for certain. The other reciters read alla takuna, which leaves it in its ordinary sense of supposing. One reading shows people who assumed it, the other people who had stopped doubting it.",
+            "bn": "এত নিশ্চিন্ত কেন? কুরতুবী দুটি কারণ বলেন। এক, তাদের সেই দাবি যে আমরা আল্লাহর সন্তান ও তাঁর প্রিয়জন, যা ৫:১৮ আয়াত উদ্ধৃত করে জবাব দিয়েছে। দুই, তারা যে লম্বা অবকাশ পেয়েছিল। তিনি দুটি কিরাআতও উল্লেখ করেন। আবু আমর, হামযা ও কিসাঈ পড়েন আল্লা তাকূনু। তাঁর ব্যাখ্যায় এখানে হাসিবা ক্রিয়ার অর্থ নিশ্চিত জানা। বাকি কারীরা পড়েন আল্লা তাকূনা, আর তাতে ক্রিয়াটি থাকে নিজের সাধারণ অর্থে, অর্থাৎ ধারণা করা। একটি পাঠে দেখি তারা কথাটা ধরে নিয়েছিল। অন্যটিতে দেখি এ নিয়ে তাদের আর কোনো সন্দেহই ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eyes Open, Sight Gone",
+          "bn": "চোখ খোলা, তবু দেখা নেই"
+        },
+        "p": [
+          {
+            "en": "The commentators read both words as a loss of guidance, not of the senses. Blind to the truth, so they did not see it, and deaf to it, so they did not hear it, says al-Baghawi. Al-Qurtubi gives the reason: they drew no benefit from what they saw or what they heard. The eyes, then, were working. 22:46 says as much: it is not the eyes that go blind but the hearts within the breasts. Nothing here touches a person who lives without sight or hearing; that is no fault, and no sign of any.",
+            "bn": "তাফসীরকারেরা দুটি শব্দকেই হিদায়াত হারানো অর্থে নেন, ইন্দ্রিয় হারানো অর্থে নয়। বাগাভী বলেন, সত্যের ব্যাপারে অন্ধ, তাই তারা তা দেখেনি। সত্যের ব্যাপারে বধির, তাই তা শোনেনি। কারণটা দেন কুরতুবী: যা দেখেছে আর যা শুনেছে, কোনোটা থেকেই তারা উপকার নেয়নি। চোখ তাহলে ঠিকই কাজ করছিল। ২২:৪৬ আয়াতও তা-ই বলে: চোখ অন্ধ হয় না, অন্ধ হয় বুকের ভেতরের অন্তর। যিনি দৃষ্টি বা শ্রবণশক্তি ছাড়া জীবন কাটান, এ আয়াতের কোনো কথাই তাঁর গায়ে লাগে না। সেটা কোনো দোষ নয়, কোনো দোষের আলামতও নয়।"
+          },
+          {
+            "en": "The form of the words matters too. Most often the Qur'an uses deaf as a description, as in 2:18, 2:171 and 8:22. In 47:23 it says that Allah made certain people deaf. Only in this verse does the plain verb appear, sammu, they went deaf, and it appears twice. A description says what someone is. A verb says that something happened, and leaves room for it to change. That is a reader's observation and not a commentator's, but the next clause bears it out: between the two times, something did change.",
+            "bn": "শব্দের রূপটাও খেয়াল করার মতো। কুরআনে বধির কথাটা বেশির ভাগ জায়গায় আসে বর্ণনা হিসেবে, যেমন ২:১৮, ২:১৭১ ও ৮:২২ আয়াতে। ৪৭:২৩ আয়াত বলে, আল্লাহ কিছু লোককে বধির করে দিয়েছেন। শুধু এই আয়াতেই আসে সোজাসুজি ক্রিয়াটি, সাম্মূ, তারা বধির হয়ে গেল, আর আসে দুইবার। বর্ণনা বলে কে কেমন। ক্রিয়া বলে কিছু একটা ঘটেছে, আর ঘটনা বদলাতেও পারে। এ কথা কোনো তাফসীরকারের নয়, একজন পাঠকের লক্ষ করা। তবে পরের বাক্যই এর পক্ষে দাঁড়ায়, কারণ দুবারের মাঝখানে সত্যিই কিছু বদলেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Turning Came First",
+          "bn": "কার ফেরা আগে"
+        },
+        "p": [
+          {
+            "en": "Thumma taba Allahu 'alayhim: then Allah turned to them. At-Tabari, wording it in the divine voice, puts guidance first: I guided them, by a kindness from Me to them, until they turned back and gave up the disobedience they had been in. As-Sa'di says that Allah raised them up again and turned to them when they repented to Him. Al-Muyassar places hardship in between: Allah sent His punishment down on them, they repented, and He accepted their repentance.",
+            "bn": "সুম্মা তাবাল্লাহু আলাইহিম: তারপর আল্লাহ তাদের দিকে ফিরলেন। তাবারী কথাটা সাজান আল্লাহর জবানিতে, আর হিদায়াতকে রাখেন আগে: আমি নিজের পক্ষ থেকে অনুগ্রহ করে তাদের পথ দেখালাম, শেষে তারা ফিরে এল আর যে নাফরমানিতে ছিল তা ছেড়ে দিল। সা'দী বলেন, তারা যখন তওবা করে ফিরল, আল্লাহ তখন তাদের আবার তুলে দাঁড় করালেন ও তাদের তওবা কবুল করলেন। মুয়াসসার মাঝখানে রাখেন বিপদকে: আল্লাহ তাদের উপর শাস্তি নামালেন, তারা তওবা করল, আর তিনি তা কবুল করলেন।"
+          },
+          {
+            "en": "Al-Qurtubi finds something left unsaid and supplies it. The trial fell on them, they repented, and Allah turned to them by lifting the drought. Or He turned to them by sending Muhammad ﷺ, who told them that Allah would accept them if they believed. On that reading, he says, the clause means that He turns to them if they believe and affirm the truth, not that they had in fact repented. The first account speaks of a repentance that was made, the second of an offer held open. Both are left standing here.",
+            "bn": "কুরতুবী মনে করেন বাক্যে কিছু কথা উহ্য আছে, আর সেটা তিনি পূরণ করেন। তাদের উপর ফিতনা এসে পড়ল, তারা তওবা করল, আর আল্লাহ অনাবৃষ্টির কষ্ট সরিয়ে তাদের দিকে ফিরলেন। অথবা তিনি ফিরলেন মুহাম্মাদ ﷺ-কে পাঠিয়ে, যিনি তাদের জানালেন, ঈমান আনলে আল্লাহ তাদের তওবা কবুল করবেন। তাঁর কথায়, এ পাঠে বাক্যটির অর্থ, তারা ঈমান আনলে ও সত্য মেনে নিলে আল্লাহ কবুল করবেন। বাস্তবে তারা তওবা করে ফেলেছিল, এমন নয়। প্রথম ব্যাখ্যায় তওবা হয়ে গেছে, দ্বিতীয়টিতে তওবার দরজা খোলা রাখা হয়েছে। এখানে দুটি মতই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Falls Without a Date",
+          "bn": "দুবার পতন, সাল-তারিখ নেই"
+        },
+        "p": [
+          {
+            "en": "The verse says then, and then again, and names no time. Al-Baghawi fills it in. The first blindness came after Musa (AS), Allah turned to them by sending 'Isa (AS), and the second was disbelief in Muhammad ﷺ. Al-Qurtubi places the second in the same period, after the truth had become clear to them through Muhammad ﷺ. Ma'arif al-Qur'an, in a comment that covers 5:70 to 5:72 and cites Tafsir Usmani's notes, sets the second much earlier.",
+            "bn": "আয়াত বলে তারপর, আবার বলে তারপর, কিন্তু কোনো সময়ের নাম নেয় না। বাগাভী সময়টা বসিয়ে দেন। প্রথম অন্ধত্ব মূসা (আঃ)-এর পরে, আল্লাহ তাদের দিকে ফিরলেন ঈসা (আঃ)-কে পাঠিয়ে, আর দ্বিতীয়টি মুহাম্মাদ ﷺ-কে অস্বীকার করা। কুরতুবীও দ্বিতীয়টিকে এই সময়েই রাখেন, মুহাম্মাদ ﷺ-এর মাধ্যমে সত্য স্পষ্ট হওয়ার পরে। মাআরিফুল কুরআন ৫:৭০ থেকে ৫:৭২ আয়াতের আলোচনা একসঙ্গে করে, আর সেখানে তাফসীরে উসমানীর টীকার বরাত দিয়ে দ্বিতীয়টিকে আরও অনেক আগে নিয়ে যায়।"
+          },
+          {
+            "en": "In its account the first blindness went as far as the killing of some prophets, and then came the rule of Nebuchadnezzar and captivity in Babylon. After a long time they were sent back to Jerusalem, they repented, and Allah accepted it. The second came as time passed, when Zakariyya (AS) and Yahya (AS) were killed and the life of 'Isa (AS) was sought. At-Tabari, Ibn Kathir, as-Sa'di and al-Muyassar give no dates at all. None of these comments links the verse to the two corruptions of 17:4, whose own dispute is told there.",
+            "bn": "এ বর্ণনায় প্রথম অন্ধত্ব গড়িয়েছিল কয়েকজন নবীকে হত্যা করা পর্যন্ত। তারপর এল বুখতে নসরের আধিপত্য ও বাবেলের বন্দিজীবন। বহুদিন পর তাদের বাইতুল মাকদিসে ফেরত পাঠানো হয়, তারা তওবা করে, আল্লাহ কবুল করেন। দ্বিতীয়টি এল সময় গড়ানোর সঙ্গে, যখন যাকারিয়া (আঃ) ও ইয়াহইয়া (আঃ)-কে হত্যা করা হলো, ঈসা (আঃ)-এর প্রাণও নিতে চাওয়া হলো। তাবারী, ইবন কাসীর, সা'দী ও মুয়াসসার কোনো সময়ই বলেন না। ১৭:৪ আয়াতের দুই ফাসাদের সঙ্গে এসব আলোচনার কোনোটিই এ আয়াতকে জোড়েনি। সেই মতভেদের কথা আছে ১৭:৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Did Not Slip Back",
+          "bn": "যারা আবার পিছলে যায়নি"
+        },
+        "p": [
+          {
+            "en": "At the second fall the verse adds two words: kathirun minhum, many of them. Al-Qurtubi offers several ways to parse the phrase. In the first it stands in place of the they inside the verbs: they went blind and deaf, that is, many of them did. Al-Akhfash, whom he quotes, gives an everyday parallel: I saw your people, two thirds of them.",
+            "bn": "দ্বিতীয় পতনের বেলায় আয়াত দুটি শব্দ যোগ করে: কাসীরুম মিনহুম, তাদের অনেকে। বাক্যে এর জায়গা কোথায়, কুরতুবী তার কয়েকটি ব্যাখ্যা দেন। প্রথমটিতে এটি ক্রিয়ার ভেতরের 'তারা' কথাটিরই বদলি: তারা অন্ধ ও বধির হলো, মানে তাদের অনেকে হলো। তিনি আখফাশের দেওয়া রোজকার একটা উদাহরণ আনেন: আপনার লোকজনকে দেখলাম, তাদের তিন ভাগের দুই ভাগকে।"
+          },
+          {
+            "en": "As-Sa'di says who stands outside the phrase: most of them turned back to the ugly state, and the few continued in their repentance and their faith. So the verse leaves room for people who were forgiven and stayed. Many of them is a phrase this surah keeps using, in eight verses: 5:32, 5:62, 5:64, 5:66, 5:68, 5:71, 5:80 and 5:81. In 5:66 a moderate community stands beside it.",
+            "bn": "এ কথার বাইরে কারা, তা বলেন সা'দী। তাদের বেশির ভাগ আবার সেই মন্দ অবস্থায় ফিরে গেল, আর অল্প কিছু মানুষ তওবা ও ঈমানে অটল রইল। আয়াত তাই তাদের জন্যও জায়গা রাখে, যারা মাফ পেয়ে আর পিছু হটেনি। 'তাদের অনেকে' কথাটি এ সূরায় বারবার এসেছে, মোট আটটি আয়াতে: ৫:৩২, ৫:৬২, ৫:৬৪, ৫:৬৬, ৫:৬৮, ৫:৭১, ৫:৮০ ও ৫:৮১। এর মধ্যে ৫:৬৬ আয়াতে কথাটির পাশেই আছে মধ্যপন্থী একটি দল।"
+          },
+          {
+            "en": "This needs saying plainly. At-Tabari reports from Mujahid that the verse is about the Jews, and from 'Abdullah ibn Kathir (an earlier man, not the commentator) that it is about the Children of Israel. Either way it describes what some people did in the past, and it says many, not all. It licenses nothing against any living person or community, Jewish, Christian or any other: no contempt, no suspicion, no guessing whose heart is closed. Two verses earlier, 5:69 names Jews and Christians within a promise of no fear and no grief, with its condition.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। তাবারী মুজাহিদ থেকে বর্ণনা করেন যে আয়াতটি ইহুদিদের নিয়ে, আর আবদুল্লাহ ইবন কাসীর থেকে (ইনি আগের যুগের মানুষ, তাফসীরকার ইবন কাসীর নন) যে এটি বনী ইসরাঈলকে নিয়ে। যেটিই হোক, আয়াতটি অতীতের কিছু মানুষের কাজের বর্ণনা দেয়, আর বলে অনেকে, সবাই নয়। ইহুদি, খ্রিস্টান বা অন্য যে-ই হোক, জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। তাচ্ছিল্য নয়, সন্দেহ নয়, কার অন্তর বন্ধ তা আন্দাজ করাও নয়। ঠিক দুই আয়াত আগে ৫:৬৯ আয়াত ইহুদি ও খ্রিস্টানদের নাম নেয় ভয় ও দুঃখ না থাকার এক ওয়াদায়, তার শর্তসহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgiven, and Forgiven Again",
+          "bn": "মাফ, তারপর আবার মাফ"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. A general narration in al-Bukhari (7507), not tied to it, speaks of falling again after pardon. Abu Hurayrah (RA) heard the Prophet ﷺ say, in words that run into the next paragraph: \"If somebody commits a sin and then says, 'O my Lord! I have sinned, please forgive me!' and his Lord says, 'My slave has known that he has a Lord who forgives sins and punishes for it, I therefore have forgiven my slave (his sins).' Then he remains without committing any sin for a while and then again commits another sin and says,\"",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি। বুখারীর (৭৫০৭) একটি সাধারণ বর্ণনা আছে, এ আয়াতের সঙ্গে বাঁধা নয়, যা মাফ পাওয়ার পর আবার পড়ে যাওয়ার কথা বলে। আবু হুরায়রা (রাঃ) নবী ﷺ-কে বলতে শুনেছেন, আর কথাগুলো গড়িয়েছে পরের অনুচ্ছেদ পর্যন্ত: \"কেউ একটি গুনাহ করে, তারপর বলে, হে আমার রব, আমি গুনাহ করেছি, আমাকে মাফ করে দিন। তার রব বলেন, আমার বান্দা জেনেছে যে তার এমন এক রব আছেন যিনি গুনাহ মাফ করেন, আবার গুনাহের জন্য পাকড়াও করেন। আমি আমার বান্দাকে মাফ করে দিলাম। তারপর কিছুকাল সে গুনাহ ছাড়া থাকে, তারপর আবার একটি গুনাহ করে বলে,\""
+          },
+          {
+            "en": "The narration goes on: \"'O my Lord, I have committed another sin, please forgive me,' and Allah says, 'My slave has known that he has a Lord who forgives sins and punishes for it, I therefore have forgiven my slave (his sin). Then he remains without Committing any another sin for a while and then commits another sin (for the third time) and says, 'O my Lord, I have committed another sin, please forgive me,' and Allah says, 'My slave has known that he has a Lord Who forgives sins and punishes for it I therefore have forgiven My slave (his sin), he can do whatever he likes.\"",
+            "bn": "বর্ণনাটি এরপর বলে: \"হে আমার রব, আমি আরেকটি গুনাহ করেছি, আমাকে মাফ করে দিন। আল্লাহ বলেন, আমার বান্দা জেনেছে যে তার এমন এক রব আছেন যিনি গুনাহ মাফ করেন, আবার গুনাহের জন্য পাকড়াও করেন। আমি আমার বান্দাকে মাফ করে দিলাম। তারপর কিছুকাল সে গুনাহ ছাড়া থাকে, তারপর তৃতীয়বার আরেকটি গুনাহ করে বলে, হে আমার রব, আমি আরেকটি গুনাহ করেছি, আমাকে মাফ করে দিন। আল্লাহ বলেন, আমার বান্দা জেনেছে যে তার এমন এক রব আছেন যিনি গুনাহ মাফ করেন, আবার গুনাহের জন্য পাকড়াও করেন। আমি আমার বান্দাকে মাফ করে দিলাম, সে যা ইচ্ছা করুক।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The last words are no permit to sin. Each time, this servant knows two things about his Lord, that He forgives and that He takes to account, and each time he asks. Setting him beside 5:71 is our own step, but the contrast is clear: the people of the verse had reckoned the second of those two things away. Falling again is in both stories. What differs is whether the person who fell still turns and asks. The reflection on 3:136 tells where al-Baghawi brings this narration.",
+            "bn": "শেষের কথাটা গুনাহের ছাড়পত্র নয়। প্রতিবারই এই বান্দা তার রব সম্পর্কে দুটি কথা জানে: তিনি মাফ করেন, আর তিনি পাকড়াও করেন। প্রতিবারই সে ক্ষমা চায়। ৫:৭১ আয়াতের পাশে তাকে দাঁড় করানো আমাদের নিজেদের কাজ, তবে তফাতটা পরিষ্কার। আয়াতের মানুষগুলো ওই দুটির দ্বিতীয়টিকে হিসাব থেকে বাদ দিয়েছিল। আবার পড়ে যাওয়া দুই কাহিনিতেই আছে। তফাত শুধু এই, যে পড়ল সে আবার ফিরে এসে চাইল কি না। বাগাভী বর্ণনাটি কোথায় এনেছেন, তা আছে ৩:১৩৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Words Asked of Believers",
+          "bn": "সেই দুই শব্দ মুমিনের সামনেও"
+        },
+        "p": [
+          {
+            "en": "By our own count, not a commentator's remark, the roots of the two opening words, h-s-b for reckoning and f-t-n for trial, meet in only one other verse of the Qur'an. 29:2 asks whether people think they will be left to say, we believe, and not be tried. There the question reaches those who say they believe. So this reckoning is not somebody else's mistake. The two causes al-Qurtubi named travel easily: a sense of belonging that feels like immunity, and a long quiet spell that feels like approval.",
+            "bn": "এটি আমাদের নিজেদের গোনা, কোনো তাফসীরকারের কথা নয়: শুরুর দুটি শব্দের ধাতু, হিসাব করা অর্থে হা-সীন-বা আর পরীক্ষা অর্থে ফা-তা-নূন, কুরআনের আর একটিমাত্র আয়াতে একসঙ্গে এসেছে। ২৯:২ আয়াত জিজ্ঞেস করে, মানুষ কি মনে করে যে ঈমান এনেছি বললেই তাদের ছেড়ে দেওয়া হবে, আর পরীক্ষা করা হবে না? সেখানে প্রশ্নটা গিয়ে পৌঁছায় তাদের কাছে, যারা মুখে ঈমানের কথা বলে। ভুল হিসাবটা তাই শুধু অন্য কারও ভুল নয়। কুরতুবীর বলা দুটি কারণ সহজেই আমাদের ঘরেও ঢোকে। আপন হওয়ার গর্ব, যাকে নিরাপত্তা বলে মনে হয়। আর লম্বা নির্ঝঞ্ঝাট সময়, যাকে সম্মতি বলে মনে হয়।"
+          },
+          {
+            "en": "The verse closes: wa-Allahu basirun bima ya'malun, and Allah sees what they do. At-Tabari says He sees their deeds, the good and the evil, and will repay them for all of it on the Day of Resurrection, good for good and evil for evil. After two blindnesses, the last word is about sight. Shutting our own eyes never made us unseen. And since the good is seen as well, those who stayed faithful while many slipped were seen staying.",
+            "bn": "আয়াত শেষ হয় এভাবে: ওয়াল্লাহু বাসীরুম বিমা ইয়া'মালূন, তারা যা করে আল্লাহ তা দেখেন। তাবারী বলেন, তিনি তাদের ভালো-মন্দ সব আমল দেখেন, আর কিয়ামতের দিন সবকিছুরই প্রতিদান দেবেন, ভালোর বদলে ভালো, মন্দের বদলে মন্দ। দুইবার অন্ধত্বের কথার পর শেষ কথাটা দেখা নিয়ে। নিজের চোখ বুজলে কেউ অদেখা হয়ে যায় না। আর ভালোটাও যেহেতু দেখা হয়, অনেকে যখন পিছলে গেল তখন যারা টিকে রইল, তাদের সেই টিকে থাকাও তিনি দেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Hour After the Pardon",
+          "bn": "মাফ পাওয়ার পরের সময়টুকু"
+        },
+        "p": [
+          {
+            "en": "The risky hour in this verse comes after the mercy, not before it. Relief can slide back into the old sum: it passed, so it was nothing. One practice is to name, while the memory is fresh, the first small step that led there last time, and to close that one. Another is to notice what has gone quiet: the advice I no longer hear, the verse I read past.",
+            "bn": "এ আয়াতে বিপদের সময়টা রহমতের আগে নয়, পরে। স্বস্তি গড়িয়ে আবার সেই পুরোনো হিসাবে ফিরে যেতে পারে: কেটে তো গেল, তার মানে কিছুই ছিল না। একটা কাজ করা যায়। স্মৃতি টাটকা থাকতেই চিনে রাখি, গতবার কোন ছোট্ট পা ফেলা দিয়ে শুরু হয়েছিল, আর সেই পথটুকু বন্ধ করি। আরেকটা কাজ, খেয়াল করি কোন আওয়াজ থেমে গেছে: যে উপদেশ আর কানে ঢোকে না, যে আয়াত না থেমেই পড়ে যাই।"
+          },
+          {
+            "en": "A prayer composed here, not a transmitted one: O Allah, You turned to me when I had closed my eyes; do not let me close them again, and do not let me mistake Your patience for approval. Then the questions. What have I quietly decided will have no consequence? What was I forgiven last year that I am walking back towards? And if most around me slipped, would I be found among the few who stayed?",
+            "bn": "একটি দোয়া, বর্ণিত নয়, এখানেই সাজানো: হে আল্লাহ, আমি চোখ বুজে ছিলাম, তবু আপনি আমার দিকে ফিরেছেন। আমাকে আর চোখ বুজতে দেবেন না, আর আপনার ধৈর্যকে সম্মতি ভেবে ভুল করতে দেবেন না। তারপর কয়েকটি প্রশ্ন। কোন কাজের ব্যাপারে চুপচাপ ঠিক করে রেখেছি যে এর কোনো পরিণাম নেই? গত বছর যা থেকে মাফ পেয়েছি, আবার কি সেদিকেই হাঁটছি? আর চারপাশের বেশির ভাগ মানুষ পিছলে গেলে আমাকে কি পাওয়া যাবে টিকে থাকা অল্প কজনের মধ্যে?"
+          }
+        ]
+      }
+    ]
+  },
   "5:72": {
     "sections": [
       {

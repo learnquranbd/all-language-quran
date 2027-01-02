@@ -79261,6 +79261,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give Allah a part of your night and the last moments before daylight; a day that begins with His praise does not begin with other people's words.",
     "lessonBn": "রাতের একটু অংশ আর ভোরের আলো ফোটার ঠিক আগের সময়টুকু আল্লাহকে দিন। যে দিন তাঁর প্রশংসায় শুরু হয়, মানুষের কথায় তার শুরু হয় না।"
+  },
+  "5:71": {
+    "reflectionEn": "It begins with a thought, not a deed: nothing will come of this. They had turned away whatever did not suit them, decided there would be no trial, and that thought closed their eyes and ears. Then Allah turned to them in mercy. And then, after the mercy, many of them closed the same eyes again. Many, the verse says, not all; it describes people of long ago and hands me no verdict on anyone alive. What it hands me is the pattern. I know that first closing, and I know the relief of being taken back. What do I do with the relief? Do I guard it, or do I take being forgiven as proof that nothing was at stake?",
+    "reflectionBn": "শুরুটা কোনো কাজ দিয়ে নয়, একটা ভাবনা দিয়ে: এতে কিছুই হবে না। যা মনঃপূত হয়নি তা তারা ফিরিয়ে দিয়েছিল, ধরে নিয়েছিল কোনো পরীক্ষা আসবে না। সেই ভাবনাই তাদের চোখ-কান বন্ধ করে দিল। তারপর আল্লাহ দয়া করে তাদের দিকে ফিরলেন। আর সেই দয়ার পরও তাদের অনেকে আবার সেই চোখ বুজে ফেলল। আয়াত বলছে অনেকে, সবাই নয়। কথাটা বহু আগের মানুষদের নিয়ে, আজ বেঁচে আছে এমন কারও উপর রায় দেওয়ার ভার আমাকে দেয় না। আমাকে দেয় শুধু ছকটা। প্রথমবার চোখ বোজা কেমন, আমি জানি। ফিরে জায়গা পাওয়ার স্বস্তিও জানি। সেই স্বস্তি নিয়ে আমি কী করি? আগলে রাখি, নাকি মাফ পেয়ে গেছি বলে ধরে নিই যে ব্যাপারটা তেমন কিছুই ছিল না?",
+    "pointsEn": [
+      "What am I doing at the moment on the quiet assumption that nothing will come of it?",
+      "Which advice did I once hear clearly, and can hardly hear now?",
+      "After the last time I was forgiven, by Allah or by a person, what did I change, and did the change hold?",
+      "When I speak about a group of people, do I say many of them when I mean many, or do I let it slide into all of them?",
+      "If a few stayed awake while many slipped back, what would it take for me to be among the few?"
+    ],
+    "pointsBn": [
+      "এখন এমন কী করছি, যার পেছনে নীরবে ধরে নিয়েছি যে এতে কিছুই হবে না?",
+      "কোন উপদেশ একসময় স্পষ্ট শুনতে পেতাম, অথচ এখন প্রায় কানেই ঢোকে না?",
+      "শেষবার যখন মাফ পেয়েছি, আল্লাহর কাছে বা কোনো মানুষের কাছে, তারপর নিজের মধ্যে কী বদলেছি? সে বদল কি টিকেছে?",
+      "কোনো গোষ্ঠীর কথা বলতে গিয়ে অনেকে বোঝাতে কি অনেকেই বলি, নাকি কথাটা গড়িয়ে সবাই হয়ে যায়?",
+      "অনেকে যখন পিছলে গেল আর অল্প কজন জেগে রইল, সেই অল্প কজনের একজন হতে আমার কী লাগবে?"
+    ],
+    "lessonEn": "Being forgiven does not prove that nothing was at stake: guard the sight you were given back, and never reckon yourself beyond being tested.",
+    "lessonBn": "মাফ পাওয়া মানে এ নয় যে ব্যাপারটা তুচ্ছ ছিল। ফিরে পাওয়া দৃষ্টিটুকু আগলে রাখুন, আর নিজেকে কখনো পরীক্ষার ঊর্ধ্বে ভাববেন না।"
   }
 };
 
