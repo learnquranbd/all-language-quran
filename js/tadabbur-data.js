@@ -83015,6 +83015,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Deal honestly with people whose hearts you cannot read, leave what they hide to Allah, and keep in ease the word you gave in difficulty.",
     "lessonBn": "যার মন পড়তে পারেন না, তার সঙ্গেও সততা নিয়ে চলুন, সে যা লুকায় তা আল্লাহর হাতে ছেড়ে দিন, আর বিপদে দেওয়া কথা স্বস্তির দিনেও রাখুন।"
+  },
+  "9:15": {
+    "reflectionEn": "Rage can outlive the thing that caused it. The people this verse first spoke about had been wronged, and it does not scold them for what they felt. It says that Allah would take it out of their hearts. Then, without a pause, it says that Allah turns to whom He wills, and the very people they were angry with are not shut out of that sentence. Both belong to one old conflict, and neither hands me permission to get even with anyone. What they leave me is an order of work. Holding back my hand and tongue is my part. Ending the anger is His. And the list of those He may yet forgive is not mine to write, or to shorten.",
+    "reflectionBn": "যে ঘটনায় রাগ জন্মেছিল, অনেক সময় রাগটা তার চেয়ে বেশি দিন বাঁচে। এ আয়াত প্রথমে যাঁদের কথা বলেছে, তাঁদের উপর জুলুম হয়েছিল। মনে ক্ষোভ ছিল বলে আয়াত তাঁদের বকেনি। বলেছে, আল্লাহ তা তাঁদের অন্তর থেকে সরিয়ে দেবেন। তারপর না থেমেই বলেছে, আল্লাহ যাকে চান তার তওবা কবুল করেন। যাদের উপর তাঁদের এত রাগ, সেই মানুষগুলোও এ কথার বাইরে নয়। দুটো কথাই পুরোনো এক সংঘাতের। কারও উপর শোধ তোলার অনুমতি এখানে আমার জন্য নেই। আমার জন্য আছে কাজের ভাগ। হাত আর জিভ সামলে রাখা আমার কাজ, রাগ মিটিয়ে দেওয়া তাঁর। আর তিনি কাকে মাফ করবেন, সে তালিকা লেখার বা ছোট করার ভার আমার নয়।",
+    "pointsEn": [
+      "Which anger of mine has lasted longer than the thing that started it?",
+      "If that anger were gone tomorrow morning, is there any part of me that would miss it?",
+      "Whose name have I quietly crossed off the list of people Allah might turn to?",
+      "What is mine to hold back this week, and what do I need to stop trying to finish by myself?",
+      "Is there someone still waiting for the hurt I caused to leave them, and what do I owe that person?"
+    ],
+    "pointsBn": [
+      "আমার কোন রাগটা তার কারণের চেয়েও বেশি দিন টিকে আছে?",
+      "কাল সকালে উঠে যদি দেখি রাগটা আর নেই, মনের কোনো কোণ কি সেটাকে খুঁজবে?",
+      "আল্লাহ যাদের তওবার পথে ফেরাতে পারেন, সেই তালিকা থেকে আমি চুপচাপ কার নাম কেটে দিয়েছি?",
+      "এ সপ্তাহে কোনটা সামলে রাখা আমার কাজ, আর কোনটা নিজে নিজে শেষ করার চেষ্টা এবার ছাড়া দরকার?",
+      "আমার দেওয়া কষ্ট কার মন থেকে এখনো যায়নি? সেই মানুষটির কাছে আমার কী দেনা রয়ে গেছে?"
+    ],
+    "lessonEn": "Hold back what anger wants you to do, ask Allah to take the anger itself away, and never strike anyone's name from those He may yet turn to.",
+    "lessonBn": "রাগ যা করাতে চায় তা থেকে নিজেকে থামান, রাগটা সরিয়ে দিতে আল্লাহর কাছে চান, আর তিনি যাদের তওবা কবুল করতে পারেন তাদের মধ্য থেকে কারও নাম কাটবেন না।"
   }
 };
 

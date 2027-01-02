@@ -1647,6 +1647,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "Chest First, Then Heart",
+          "bn": "আগে বুক, তারপর অন্তর"
+        },
+        "p": [
+          {
+            "en": "The verse opens in the middle of a promise. 9:14 told the believers what Allah would do through the fighting, and it ended with the healing of the breasts of a believing people. Now comes wa-yudhhib ghayza qulubihim: and He will remove the rage of their hearts. Whose hearts? 'Ikrima, in Ibn Abi Hatim, answers in one word: Khuza'a. At-Tabari says the believers of Khuza'a, against whom Banu Bakr had been helped. Ibn Kathir refers the words to all the believers. Both readings stand here, and the reflection on 9:14 tells the story. This one stays with what 9:15 adds: a rage taken away, a turning, and two names.",
+            "bn": "আয়াতটি শুরু হয়েছে একটা প্রতিশ্রুতির মাঝখান থেকে। লড়াইয়ের মধ্য দিয়ে আল্লাহ কী করবেন, ৯:১৪ মুমিনদের তা জানিয়েছিল। তার শেষ কথা ছিল মুমিন সম্প্রদায়ের বুকের নিরাময়। এবার এল ওয়া ইউযহিব গাইযা কুলূবিহিম: আর তিনি তাদের অন্তরের ক্ষোভ দূর করবেন। কাদের অন্তর? ইবন আবী হাতিমের বর্ণনায় ইকরিমার উত্তর এক শব্দের: খুযাআ। তাবারীর মতে তাঁরা খুযাআর মুমিনগণ, যাঁদের বিরুদ্ধে বনু বকরকে সাহায্য করা হয়েছিল। ইবন কাসীর কথাটা নেন সব মুমিনের বেলায়। দুটি মতই এখানে পাশাপাশি রইল। কাহিনিটি আছে ৯:১৪-এর তাদাব্বুরে। এখানে আলোচনা কেবল ৯:১৫ যা যোগ করে তা নিয়ে: ক্ষোভ সরে যাওয়া, আল্লাহর দিক থেকে তওবা কবুল, আর তাঁর দুটি নাম।"
+          },
+          {
+            "en": "Ar-Razi raises the obvious objection. If healing a chest means curing it of the pain of rage, then removing the rage is the same gift named twice. His answer turns on time. The believers had been promised this victory and were caught in the press of waiting for it, and waiting, as the saying he quotes has it, is the red death. Their chests were healed of the waiting; the rage was a separate thing. Al-Alusi mentions a view close to this, that the promise healed the chests and the conquest itself removed the rage. He thinks nothing of it.",
+            "bn": "সহজ আপত্তিটা রাযী নিজেই তোলেন। বুকের নিরাময় মানে যদি ক্ষোভের যন্ত্রণা থেকে সেরে ওঠা হয়, তাহলে ক্ষোভ দূর করা তো একই দানের দ্বিতীয় নাম। তাঁর জবাব সময়ের হিসাব ধরে। এই বিজয়ের কথা মুমিনদের দেওয়া হয়েছিল, আর তাঁরা ছিলেন অপেক্ষার চাপে। তিনি একটা প্রবাদ শোনান: অপেক্ষা হলো লাল মৃত্যু। বুক সেরেছে সেই অপেক্ষার কষ্ট থেকে, আর ক্ষোভ ছিল আলাদা জিনিস। এর কাছাকাছি একটি মত আলূসী উল্লেখ করেন: প্রতিশ্রুতি পেয়েই বুক শীতল হয়েছিল, আর ক্ষোভ গেছে বিজয় আসার পর। মতটিকে তিনি কোনো গুরুত্ব দেন না।"
+          },
+          {
+            "en": "Al-Alusi lists other ways to tell the two apart. Perhaps the healing came from the fall and disgrace of the enemies, and the removal from being helped against them; that help was the real aim, so it reached the heart, which lies deeper than the chest. Or the second phrase only underlines the first, as Abu Hayyan also says. Or it is the stronger of the two, and the verse is climbing. Al-Biqa'i has his own answer: a healing may stop short of being complete, so this was added to complete it. They do not settle it among themselves, and it stays open here.",
+            "bn": "দুটিকে আলাদা করার আরও কয়েকটি পথ আলূসী দেখান। হয়তো নিরাময় এসেছে শত্রুর পতন আর লাঞ্ছনা থেকে, আর ক্ষোভ গেছে তাদের বিরুদ্ধে সাহায্য পেয়ে। সাহায্যটাই ছিল আসল লক্ষ্য, তাই তার প্রভাব পৌঁছেছে অন্তরে, যা বুকের চেয়েও ভেতরে। অথবা দ্বিতীয় কথাটি প্রথমটিকে শুধু জোরালো করে, আবু হাইয়ানও এমন বলেন। অথবা দ্বিতীয়টিই বেশি জোরালো, আয়াত ধাপে ধাপে উপরে উঠছে। বিকাঈর উত্তর আলাদা। নিরাময় কখনো পুরোপুরি হয় না, তাই এ কথা যোগ করে তাকে পূর্ণ করা হয়েছে। তাঁদের মধ্যে প্রশ্নটির মীমাংসা হয়নি, এখানেও তা খোলা রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Old War, Not My Score",
+          "bn": "সেকালের যুদ্ধ, আমার শোধ নয়"
+        },
+        "p": [
+          {
+            "en": "Before going further, one thing must be plain. This is the history of a treaty that was broken and of believers who were wronged, in one conflict of the Prophet's ﷺ lifetime, and the promise belongs to that time. It licenses nothing against any living person or community. It is no call to fight, avenge or hate anyone today. It gives nobody the right to name some other people as the oath-breakers of this passage, and it tells no hurt person to go and get even.",
+            "bn": "আর এগোনোর আগে একটা কথা পরিষ্কার থাকা দরকার। এ হলো নবী ﷺ-এর জীবনকালের একটি সংঘাতের ইতিহাস। একটি চুক্তি ভাঙা হয়েছিল, মুমিনদের উপর জুলুম হয়েছিল, আর প্রতিশ্রুতিটি সেই সময়ের। আজ বেঁচে থাকা কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। আজ কারও সঙ্গে লড়তে, শোধ তুলতে বা কাউকে ঘৃণা করতেও এ আয়াত ডাকে না। অন্য কাউকে এই আয়াতের শপথভঙ্গকারী বলে দাগিয়ে দেওয়ার অধিকার কারও নেই। যে কষ্ট পেয়েছে, তাকে গিয়ে শোধ নিতেও আয়াত বলে না।"
+          },
+          {
+            "en": "As-Sa'di does say that the fighting, and the fall of those enemies, eased what the believers carried. He also says why: they saw people at war with Allah and His Messenger ﷺ, striving to put out the light of Allah. He is speaking of that war, not of a private score. And the verse itself does not say that the believers rid themselves of their rage. Allah is the one who removes it. Ma'arif al-Qur'an, in a remark on 9:12 that the reflection on 9:14 carries, warns against fighting merely to let anger out.",
+            "bn": "সা'দী অবশ্য বলেন, সেই লড়াই আর সেই শত্রুদের পতনে মুমিনদের মনের ভার হালকা হয়েছিল। কেন, তা-ও তিনি বলেন। তাঁরা দেখছিলেন, এই লোকেরা আল্লাহ ও তাঁর রাসূল ﷺ-এর বিরুদ্ধে যুদ্ধ করছে, আল্লাহর নূর নিভিয়ে দিতে চাইছে। তিনি বলছেন সেই যুদ্ধের কথা, কারও ব্যক্তিগত শোধের কথা নয়। আর আয়াতও বলে না যে মুমিনরা নিজেরাই নিজেদের ক্ষোভ মিটিয়েছেন। ক্ষোভ দূর করেন আল্লাহ। ৯:১২ নিয়ে মাআরিফুল কুরআনের একটি কথা ৯:১৪-এর তাদাব্বুরে আছে। সেখানে সতর্ক করা হয়েছে, শুধু রাগ ঝাড়ার জন্য যেন লড়াই না হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grief Inside the Word Rage",
+          "bn": "ক্ষোভের ভেতরে লুকানো দুঃখ"
+        },
+        "p": [
+          {
+            "en": "Ghayz is usually put into English as rage or fury. At-Tabari explains it with three softer words: wajd, the hurt a person holds against someone, then ghamm, grief, and karb, distress. Al-Baghawi keeps two of the three. As-Sa'di does write of fury and rage, yet he says that worry and sorrow were in those hearts as well. Al-Qurtubi, in a distinction told in the reflection on 3:133 and 3:134, says ghayz stays within while ghadab shows on the body. That suits a verse which places it in the heart; the link is ours.",
+            "bn": "গাইয শব্দের অর্থ আমরা সাধারণত করি ক্ষোভ বা আক্রোশ। তাবারী এর ব্যাখ্যায় আনেন তিনটি নরম শব্দ: ওয়াজদ, মানে কারও প্রতি মনে জমা কষ্ট; গাম, মানে দুঃখ; আর কার্ব, মানে মনের যাতনা। বাগাভী তিনটির দুটি রাখেন। সা'দী আক্রোশ আর ক্ষোভের কথাই লেখেন, তবে সঙ্গে জানান, সেসব অন্তরে দুশ্চিন্তা আর দুঃখও ছিল। কুরতুবীর একটি পার্থক্য বলা আছে ৩:১৩৩ ও ৩:১৩৪-এর তাদাব্বুরে: গাইয থাকে ভেতরে, আর গাদাব ফুটে ওঠে শরীরে। যে আয়াত ক্ষোভকে অন্তরের ভেতরে রাখে, তার সঙ্গে কথাটা মেলে। মেলানোটা আমাদের।"
+          },
+          {
+            "en": "What had filled them? As-Suddi, in at-Tabari, points to an event: it was when Banu Bakr killed them and Quraysh gave help. Al-Alusi speaks of harm that had reached them while they had no power to push it away. Then he adds another view, under the words it is said: their rage was at seeing what Allah made sacred violated, and His Messenger ﷺ called a liar. One answer looks at what was done to them, the other at what was done to what they loved.",
+            "bn": "অন্তরে এ ক্ষোভ জমল কীভাবে? তাবারীর বর্ণনায় সুদ্দী একটি ঘটনার দিকে ইশারা করেন: বনু বকর যখন তাঁদের হত্যা করল আর কুরাইশ তাতে সাহায্য করল, তখনকার কথা। আলূসী বলেন সেই কষ্টের কথা, যা তাঁদের উপর এসেছিল অথচ ঠেকানোর সামর্থ্য ছিল না। এরপর 'বলা হয়' বলে তিনি আরেকটি মত আনেন। আল্লাহ যা পবিত্র করেছেন তার অমর্যাদা হচ্ছে, তাঁর রাসূল ﷺ-কে মিথ্যাবাদী বলা হচ্ছে, ক্ষোভ ছিল তা দেখে। এক উত্তরে তাঁদের উপর যা হয়েছে, অন্য উত্তরে তাঁদের ভালোবাসার জিনিসের উপর যা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Feeling He Took Notice Of",
+          "bn": "যে কষ্টের খবর তিনি রাখেন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws something tender from this clause. It shows, he says, Allah's love for His believing servants and His care for their condition, so much so that He made the healing of what is in their breasts, and the going of their rage, one of the aims of His law. A reader can also see what the verse leaves out. It has no word of blame for the rage and no word of praise for it, and it makes no demand that the wronged should act as though nothing had happened.",
+            "bn": "এ কথা থেকে সা'দী বড় কোমল একটি অর্থ বের করেন। তিনি বলেন, এতে বোঝা যায় আল্লাহ তাঁর মুমিন বান্দাদের ভালোবাসেন, তাদের অবস্থার খেয়াল রাখেন। এতটাই যে তাদের বুকের কষ্ট সারানো আর ক্ষোভ দূর হওয়াকে তিনি শরীয়তের উদ্দেশ্যের মধ্যে রেখেছেন। আয়াত কী বলেনি, পাঠক তা-ও দেখতে পান। ক্ষোভের জন্য তিরস্কার নেই, ক্ষোভের প্রশংসাও নেই। যাঁদের উপর জুলুম হয়েছে, তাঁদের এমন দাবিও করা হয়নি যে কিছুই ঘটেনি এমন ভাব করে থাকুন।"
+          },
+          {
+            "en": "3:134 praises people who hold their rage in. Put beside it, this verse says something further, and the pairing is our own. Holding back is a servant's work, and a person can do it well for years with the rage still tied up inside. Taking it away is described here as Allah's. Ibn Kathir passes on at this clause, from Ibn 'Asakir, a report of a du'a the Prophet ﷺ taught 'A'ishah (RA) for times of anger. No grading comes with it, so only its subject is mentioned. None of the commentaries read here brings a graded hadith to explain the verse.",
+            "bn": "৩:১৩৪ প্রশংসা করে তাঁদের, যাঁরা ক্ষোভ চেপে রাখেন। পাশাপাশি রাখলে দেখা যায়, এ আয়াত আরেকটু এগিয়ে কথা বলে। পাশাপাশি রাখাটা আমাদের নিজেদের। চেপে রাখা বান্দার কাজ। কেউ বছরের পর বছর সে কাজ ভালোভাবেই করতে পারে, অথচ ভেতরে ক্ষোভটা বাঁধা থেকে যায়। সরিয়ে দেওয়াটা এখানে আল্লাহর কাজ। এ জায়গায় ইবন কাসীর ইবন আসাকির থেকে একটি বর্ণনা আনেন। বিষয়: রাগের সময় পড়ার একটি দোয়া, যা নবী ﷺ আয়েশা (রাঃ)-কে শিখিয়েছিলেন। সঙ্গে কোনো মান বলা নেই, তাই শুধু বিষয়টুকু জানানো হলো। এখানে পড়া তাফসীরগুলোর কোনোটি এ আয়াতের ব্যাখ্যায় মান উল্লেখ করা কোনো হাদীস আনেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sentence Outside the Chain",
+          "bn": "ফলাফলের সারির বাইরে এক বাক্য"
+        },
+        "p": [
+          {
+            "en": "Then a new sentence begins: wa-yatubu Allahu 'ala man yasha', and Allah turns to whom He wills. Its verb leaves the chain of results, and the reflection on 9:14 gives the reasons at-Tabari and al-Qurtubi state. Al-Farra', quoted by al-Wahidi, offers an example from ordinary talk: 'Come to me and I will give to you, and I love you besides, and honour you' (our translation). In his example the gift waits for the visit, and the love does not. He finds the same break in 42:24, and the reflection on that verse follows it.",
+            "bn": "এরপর শুরু হয় নতুন বাক্য: ওয়া ইয়াতূবুল্লাহু আলা মান ইয়াশা, আর আল্লাহ যাকে চান তার তওবা কবুল করেন। আগের ক্রিয়াগুলো ছিল লড়াইয়ের ফল, এ ক্রিয়া সেই সারিতে নেই। তাবারী ও কুরতুবী এর যে কারণ বলেন, তা আছে ৯:১৪-এর তাদাব্বুরে। ওয়াহিদীর উদ্ধৃতিতে ফাররা রোজকার কথা থেকে একটি উদাহরণ দেন: 'আমার কাছে এসো, তোমাকে দেব, আর আমি তো তোমাকে ভালোবাসিই, সম্মানও করি' (আমাদের অনুবাদ)। তাঁর উদাহরণে দেওয়াটা আসার অপেক্ষায় থাকে, ভালোবাসা থাকে না। ৪২:২৪ আয়াতেও তিনি এমন বিরতি দেখান, সে আলোচনা আছে ওই আয়াতের তাদাব্বুরে।"
+          },
+          {
+            "en": "Much hangs on that break. Ibn 'Atiyya passes on from Abu l-Fath that this turning is a fact whether those people were fought or not. Al-Biqa'i says the earlier gifts come through the fighting, while repentance sometimes follows from it and sometimes from something else. Ar-Razi reports that some did tie it to the fighting: for believers who had found the command hard, obeying it served as their repentance. Al-Alusi answers that the turning is plainly for the disbelievers. On the reading most of them give, we may add, nobody's way back to Allah has to pass through a battlefield.",
+            "bn": "ওই বিরতির উপর অনেক কিছু নির্ভর করে। ইবন আতিয়্যা আবুল ফাতহ থেকে জানান, তাদের সঙ্গে লড়াই হোক বা না হোক, এই তওবা কবুল ঘটেই। বিকাঈ বলেন, আগের দানগুলো আসে লড়াইয়ের মাধ্যমে। তওবা কখনো লড়াই থেকে আসে, কখনো অন্য কোনো কারণে। রাযী জানান, কেউ কেউ একে লড়াইয়ের সঙ্গেই জুড়েছেন। যে মুমিনদের কাছে আদেশটা কঠিন লেগেছিল, আদেশ মেনে নেওয়াই তাঁদের তওবা হয়ে গেছে। আলূসীর জবাব, এ তওবা স্পষ্টতই কাফিরদের জন্য। আমরা যোগ করতে পারি, তাঁদের বেশির ভাগের ব্যাখ্যা নিলে আল্লাহর কাছে ফেরার পথ কারও জন্যই যুদ্ধের মাঠ হয়ে যেতে হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Late Arrivals, Made Brothers",
+          "bn": "যাঁরা দেরিতে এসে ভাই হলেন"
+        },
+        "p": [
+          {
+            "en": "Who are they? Ibn al-Jawzi records two answers. 'Ikrima, the early commentator, says some of Khuza'a themselves; the other answer is the idolaters in general. At-Tabari and as-Sa'di take the second way. As-Sa'di says Allah would help some of these very fighters into Islam, make it beautiful in their hearts, and make disbelief, wickedness and disobedience hateful to them, which to our ear is the language of 49:7. Ibn 'Ashur says they are those who had broken faith but were not killed, and who accepted Islam before this command or after it. He hears in the clause a respite for whoever was late.",
+            "bn": "তাঁরা কারা? ইবনুল জাওযী দুটি উত্তর তুলে ধরেন। প্রাচীন মুফাসসির ইকরিমার মতে, খুযাআরই কেউ কেউ। অন্য উত্তর, সাধারণভাবে মুশরিকদের মধ্য থেকে। তাবারী ও সা'দী দ্বিতীয় পথে যান। সা'দী বলেন, এই যোদ্ধাদেরই কাউকে কাউকে আল্লাহ ইসলামে আসার তাওফীক দেবেন। তাদের অন্তরে ইসলামকে সুন্দর করে দেবেন, কুফর, পাপাচার ও নাফরমানিকে করে দেবেন অপছন্দের। আমাদের কানে এ ভাষা ৪৯:৭-এর। ইবন আশূর বলেন, এরা চুক্তি ভেঙেছিল, কিন্তু নিহত হয়নি, আর এ আদেশের আগে বা পরে ইসলাম গ্রহণ করেছে। যে দেরি করেছে, কথাটিতে তিনি তার জন্য অবকাশ শুনতে পান।"
+          },
+          {
+            "en": "Several give names. Al-Qurtubi lists Abu Sufyan (RA), 'Ikrima ibn Abi Jahl (RA) and a Sulaym ibn Abi 'Amr. Ibn 'Ashur stops at the third, saying he could not find that name among the Companions. Al-Baghawi, an-Nasafi and al-Wahidi have Suhayl ibn 'Amr (RA) in that place. The reflections on 3:128 and 60:7 meet some of these men again. Al-Biqa'i adds what the turning made of such people: brothers to the believers, and friends. People who had once stood across the line, we may say, became family.",
+            "bn": "কয়েকজন নামও বলেন। কুরতুবীর তালিকায় আছেন আবু সুফিয়ান (রাঃ), ইকরিমা ইবন আবী জাহল (রাঃ) আর সুলাইম ইবন আবী আমর নামে একজন। তৃতীয় নামে এসে ইবন আশূর থামেন। সাহাবীদের মধ্যে এ নাম তিনি খুঁজে পাননি। সে জায়গায় বাগাভী, নাসাফী আর ওয়াহিদীর কাছে আছেন সুহাইল ইবন আমর (রাঃ)। এঁদের কয়েকজনের কথা আবার আসে ৩:১২৮ ও ৬০:৭-এর তাদাব্বুরে। তওবা এমন মানুষদের কী বানিয়েছিল, বিকাঈ তা যোগ করেন: মুমিনদের ভাই আর বন্ধু। আমরা বলতে পারি, একদিন যাঁরা ছিলেন ওপারে, তাঁরাই হয়ে গেলেন আপনজন।"
+          },
+          {
+            "en": "Az-Zamakhshari reads the clause as news given beforehand: some of the people of Makkah would repent of their disbelief. That too came about, he says. People among them accepted Islam, and their Islam was good. Abu as-Su'ud says the same, and adds that the will spoken of here is built on far-reaching wisdom. Ma'arif al-Qur'an calls it an added gain, that many from among the enemies would be enabled to accept Islam. In these lines we find no reproach for what such people had been before they came.",
+            "bn": "যামাখশারীর কাছে এ বাক্য একটি আগাম খবর: মক্কাবাসীর কেউ কেউ তাদের কুফর থেকে তওবা করবে। তিনি বলেন, তা-ও ঘটেছে। তাদের মধ্য থেকে মানুষ ইসলাম গ্রহণ করেছেন, তাঁদের ইসলাম সুন্দর হয়েছে। আবুস সুঊদও তা-ই বলেন, আর যোগ করেন, এখানে যে ইচ্ছার কথা আছে তার ভিত্তি গভীর প্রজ্ঞা। মাআরিফুল কুরআন একে বলে বাড়তি পাওয়া: শত্রুদের মধ্য থেকে অনেকে ইসলাম গ্রহণের তাওফীক পাবে। আসার আগে তাঁরা কী ছিলেন, তা নিয়ে এ লেখাগুলোয় আমরা কোনো খোঁটা পাই না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A List Only He Holds",
+          "bn": "যে তালিকা শুধু তাঁর কাছে"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu 'alimun hakim: and Allah is Knowing, Wise. At-Tabari ties the first name to the turning: He knows the secrets of His servants and who among them is fit for repentance. The Muyassar says He knows how true the penitent's repentance is. Ibn Ishaq, in Ibn Abi Hatim, says He knows what they hide. Al-Wahidi passes on a saying of Ibn 'Abbas (RA), without a chain, that looks the other way, at the wronged: He knows the believers' intentions and their love for Allah. As we read them together, the one name covers both camps.",
+            "bn": "ওয়াল্লাহু আলীমুন হাকীম: আর আল্লাহ সর্বজ্ঞ, প্রজ্ঞাময়। তাবারী প্রথম নামটিকে তওবার সঙ্গে বাঁধেন। আল্লাহ বান্দাদের গোপন কথা জানেন, আর জানেন তাদের মধ্যে কে তওবার উপযুক্ত। মুয়াসসার বলে, তওবাকারীর তওবা কতটা খাঁটি, তিনি তা জানেন। ইবন আবী হাতিমের বর্ণনায় ইবন ইসহাক বলেন, তারা যা লুকায় তা তিনি জানেন। ওয়াহিদী সনদ ছাড়া ইবন আব্বাস (রাঃ)-এর একটি কথা আনেন, যা তাকায় অন্য দিকে, জুলুমের শিকার মানুষদের দিকে: মুমিনদের নিয়ত আর আল্লাহর প্রতি তাদের ভালোবাসা তিনি জানেন। দুটি কথা মিলিয়ে আমরা বুঝি, একটি নামই দুই পক্ষকে ঘিরে রাখে।"
+          },
+          {
+            "en": "On the second name, as-Sa'di says He puts things in their right places. Ibn Kathir says He is wise in all He does and says, the Just who never wrongs anyone. Ibn 'Ashur hears in the two names together that Allah deals with people by what He knows of their intentions, and accepts the repentance of whoever repents so that good may increase. Whom He wills, then, is followed at once by knowledge and wisdom. That order is a reader's remark. Nor is the list ours to hold: we do not know what is in another heart.",
+            "bn": "দ্বিতীয় নামটি নিয়ে সা'দী বলেন, তিনি প্রতিটি জিনিস তার ঠিক জায়গায় রাখেন। ইবন কাসীর বলেন, তিনি তাঁর সব কাজে ও কথায় প্রজ্ঞাময়, তিনি সেই ন্যায়বিচারক যিনি কখনো জুলুম করেন না। ইবন আশূর দুটি নাম একসঙ্গে শোনেন। আল্লাহ মানুষের সঙ্গে আচরণ করেন তাদের নিয়ত জেনে, আর যে তওবা করে তার তওবা কবুল করেন, যাতে ভালো বেড়ে যায়। যাকে তিনি চান, এ কথার ঠিক পরেই তাই এসেছে জ্ঞান আর প্রজ্ঞা। এ ক্রমটা পাঠকের চোখে পড়া। তালিকাটা যে আমাদের হাতে নেই, তা-ও এতে বোঝা যায়। অন্যের অন্তরে কী আছে, আমরা জানি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Whoever Is Still Angry",
+          "bn": "যার রাগ এখনো যায়নি"
+        },
+        "p": [
+          {
+            "en": "Someone may come to this verse with an anger that has outlived its cause, and feel ashamed that it is still there. The verse does not say it should have gone by now. It says who removes it. Meanwhile there are things within my reach. I can refuse what the anger wants me to do. I can seek what is owed to me by fair and lawful means, and keep a safe distance from someone who still does harm. Hoping that Allah turns to such a person does not oblige me to stand where they can hurt me again.",
+            "bn": "কেউ হয়তো এ আয়াতের কাছে আসে এমন রাগ নিয়ে, যা তার কারণের চেয়েও বেশি দিন বেঁচে আছে। রাগটা এখনো আছে বলে তার লজ্জাও হয়। আয়াত বলে না, এত দিনে চলে যাওয়া উচিত ছিল। বলে, কে তা সরান। এর মধ্যে কিছু কাজ আমার নাগালেই থাকে। রাগ যা করাতে চায়, আমি তা না করতে পারি। নিজের পাওনা চাইতে পারি ন্যায্য ও বৈধ পথে। যে এখনো ক্ষতি করে, তার থেকে নিরাপদ দূরত্বে থাকতে পারি। আল্লাহ তাকে তওবার পথে আনুন, এ আশা করার মানে এই নয় যে আমাকে আবার তার আঘাতের সামনে গিয়ে দাঁড়াতে হবে।"
+          },
+          {
+            "en": "Then the harder questions. If this rage were lifted tonight, would I be relieved, or would I go looking for it? Whom have I already decided Allah will not turn to, and what made me so sure? Have I prayed only about the person, and never about what the anger is doing to me? And there is the other side of the sentence, where I may be standing as well. Somebody may be carrying an ache that I put there. If so, whom He wills is my hope too, and an apology is mine to give.",
+            "bn": "এবার কঠিন প্রশ্নগুলো। আজ রাতে যদি এই ক্ষোভ তুলে নেওয়া হয়, আমি কি হালকা হব, নাকি সেটাকে খুঁজতে বেরোব? কার ব্যাপারে আমি ধরেই নিয়েছি যে আল্লাহ তার তওবা কবুল করবেন না? এতটা নিশ্চিত হলাম কীভাবে? দোয়ায় কি শুধু ওই মানুষটার কথাই বলেছি, রাগ আমার ভেতরটা কী করছে তা কখনো বলিনি? বাক্যটির আরেকটা দিকও আছে, আমি হয়তো সেখানেও দাঁড়িয়ে আছি। হতে পারে, কেউ এমন কষ্ট বয়ে বেড়াচ্ছে যা আমারই দেওয়া। তাহলে 'যাকে তিনি চান' কথাটা আমারও আশা, আর মাফ চাওয়াটা আমারই কাজ।"
+          }
+        ]
+      }
+    ]
+  },
   "9:16": {
     "sections": [
       {
