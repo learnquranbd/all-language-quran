@@ -83335,6 +83335,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not let a wrong run on because nothing has happened yet. Its time is set and unknown to you, but today is open: stop, put it right and turn back to Allah.",
     "lessonBn": "এখনো কিছু ঘটেনি বলে কোনো অন্যায়কে চলতে দেবেন না। তার সময় ঠিক করা আছে, শুধু আপনার জানা নেই। আজকের দিনটা এখনো খোলা, তাই থামুন, শুধরে নিন, আল্লাহর দিকে ফিরে আসুন।"
+  },
+  "12:108": {
+    "reflectionEn": "Most people will not believe, however much the Prophet ﷺ longs for it. They pass signs every day and look away. What is he told to say then? Not a complaint, and not a threat. He is told to show them his road: this is my way, I call to Allah. He calls to Allah, not to himself. The words that follow speak of clear insight, not guesses. And he does not stand alone, for whoever follows him is named beside him. Then the sentence turns back to Allah, far above every partner, and to the speaker's own heart. An invitation can be given or refused; nobody is dragged along this road. Before I invite anyone, have I looked at where I am standing myself?",
+    "reflectionBn": "নবী ﷺ যতই আকুল হয়ে চান, বেশিরভাগ মানুষ ঈমান আনবে না। প্রতিদিন কত নিদর্শনের পাশ দিয়ে তারা চলে যায়, ফিরেও তাকায় না। এমন অবস্থায় তাঁকে কী বলতে বলা হলো? অভিযোগ নয়, হুমকিও নয়। বলা হলো নিজের পথটা দেখিয়ে দিতে: এটাই আমার পথ, আমি আল্লাহর দিকে ডাকি। ডাকটা আল্লাহর দিকে, নিজের দিকে নয়। এর পরের কথায় আছে স্পষ্ট অন্তর্দৃষ্টি, অনুমান নয়। তিনি একাও নন, যে তাঁকে অনুসরণ করে, তার কথাও তাঁর পাশেই বলা হয়েছে। তারপর কথা ফিরে যায় আল্লাহর দিকে, যিনি সব শরিক থেকে পবিত্র, আর ফিরে আসে বক্তার নিজের অন্তরে। দাওয়াত কেউ নেয়, কেউ ফিরিয়ে দেয়; এ পথে কাউকে টেনে আনা হয় না। কাউকে ডাকার আগে আমি কি দেখে নিয়েছি, আমি নিজে কোথায় দাঁড়িয়ে আছি?",
+    "pointsEn": [
+      "When I invite someone to good, am I hoping they will come closer to Allah, or that they will agree with me?",
+      "Have I lately passed on anything about the religion without knowing whether it was true?",
+      "Which small thing do I know well enough to share this week, and with whom?",
+      "When someone turns down my advice, do I stay kind, or do I start to push?",
+      "Is there anything I urge on others that I have not yet begun to live by?"
+    ],
+    "pointsBn": [
+      "কাউকে ভালোর দিকে ডাকার সময় আমি কী চাই: সে আল্লাহর কাছে আসুক, নাকি আমার কথায় সায় দিক?",
+      "দ্বীনের এমন কোনো কথা কি আমি সম্প্রতি অন্যকে পাঠিয়েছি বা বলেছি, যা সত্য কি না জানতাম না?",
+      "কোন ছোট বিষয়টা আমি এতটুকু ভালো জানি যে এ সপ্তাহে কাউকে বলতে পারি? কাকে বলব?",
+      "কেউ আমার পরামর্শ না নিলে আমি কি নরমই থাকি, নাকি চাপ দিতে শুরু করি?",
+      "এমন কিছু কি আছে, যা আমি অন্যকে করতে বলি অথচ নিজে এখনো শুরুই করিনি?"
+    ],
+    "lessonEn": "Invite people to Allah and not to yourself, speak only of what you truly know, try to live by it yourself, and leave the answer to them and to Him.",
+    "lessonBn": "মানুষকে ডাকুন আল্লাহর দিকে, নিজের দিকে নয়। যতটুকু সত্যিই জানেন ততটুকুই বলুন, নিজেও তা মেনে চলার চেষ্টা করুন, আর সাড়া দেওয়ার ব্যাপারটা তাদের ও আল্লাহর হাতে ছেড়ে দিন।"
   }
 };
 

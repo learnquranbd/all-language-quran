@@ -14023,6 +14023,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:108": {
+    "sections": [
+      {
+        "h": {
+          "en": "Answering With a Road",
+          "bn": "জবাবে একটি পথ দেখানো"
+        },
+        "p": [
+          {
+            "en": "Qul hadhihi sabili ad'u ila Allah: say, this is my way, I call to Allah. The verse before put a question to people who felt safe from Allah's punishment (12:107). Now the command turns to the Prophet ﷺ, and what he is given to say is about his own road. The verse licenses nothing against any living person or community. At-Tantawi writes that Allah orders him to go on along the way marked out for him and to call people to it.",
+            "bn": "কুল হাযিহী সাবীলী আদঊ ইলাল্লাহ: বলুন, এটাই আমার পথ, আমি আল্লাহর দিকে ডাকি। যারা আল্লাহর শাস্তি থেকে নিজেদের নিরাপদ ভাবত, আগের আয়াতে প্রশ্ন ছিল তাদের কাছে (১২:১০৭)। এবার নির্দেশ এল নবী ﷺ-এর প্রতি, আর তাঁকে যা বলতে বলা হলো তা তাঁর নিজের পথ নিয়ে। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। তানতাবী লেখেন, তাঁর জন্য যে পথ এঁকে দেওয়া হয়েছে, আল্লাহ তাঁকে সে পথেই চলতে আর মানুষকে সেদিকে ডাকতে আদেশ করছেন।"
+          },
+          {
+            "en": "In the words however much you long for it (12:103), Abu Hayyan hears a man eager for people's faith who keeps calling them to it; this verse, he says, points to what he was calling them to. Al-Alusi thinks that those who explain this as the call to faith and to Allah's oneness took the first from 12:103 and the second from 12:106. For Ibn 'Ashur the surah is moving on, from the lesson in the story of Yusuf (AS) to everything the Prophet ﷺ brought from Allah.",
+            "bn": "১২:১০৩ আয়াতে আছে, আপনি যতই আকাঙ্ক্ষা করুন। আবু হাইয়ান সেখানে এমন একজনকে দেখেন, যিনি মানুষের ঈমানের জন্য আকুল, অনবরত ডেকে চলেছেন। কিসের দিকে ডাকছিলেন, এ আয়াত সেদিকেই ইশারা করছে। আলূসীর ধারণা, যাঁরা 'এটা' বলতে ঈমান ও তাওহীদের ডাক বোঝেন, তাঁরা প্রথমটি নিয়েছেন ১২:১০৩ থেকে, দ্বিতীয়টি ১২:১০৬ থেকে। আর ইবন আশূরের মতে সূরাটি এখানে মোড় নিচ্ছে: ইউসুফ (আঃ)-এর কাহিনির শিক্ষা থেকে নবী ﷺ আল্লাহর কাছ থেকে যা কিছু এনেছেন তার সবটুকুর দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Way, Several Names",
+          "bn": "পথ এক, নাম কয়েকটি"
+        },
+        "p": [
+          {
+            "en": "What is sabili, my way? Ar-Rabi' ibn Anas, in at-Tabari: my call. Ibn Zayd, in the same place: my affair, my sunnah and my course. Muqatil, in al-Qurtubi and al-Baghawi: my religion. Abu Hayyan adds from 'Ikrima: my prayer. From Ibn 'Abbas (RA) ash-Shawkani relays both, my call and my prayer. Al-Qurtubi, who lists call, sunnah and religion, says that the meaning is one: what I am upon, and what I call to, leads to the Garden.",
+            "bn": "সাবীলী, অর্থাৎ 'আমার পথ', কথাটির মানে কী? তাবারীতে রাবী' ইবন আনাস বলেন: আমার ডাক। সেখানেই ইবন যায়দ বলেন: আমার কাজ, আমার সুন্নাহ, আমার চলার ধারা। কুরতুবী ও বাগাভীতে মুকাতিলের কথা: আমার দ্বীন। আবু হাইয়ান ইকরিমা থেকে আনেন: আমার নামায। ইবন আব্বাস (রাঃ) থেকে শাওকানী দুটিই উল্লেখ করেন: আমার ডাক, আর আমার নামায। ডাক, সুন্নাহ আর দ্বীন, এ তিনটি উল্লেখ করে কুরতুবী বলেন, অর্থ আসলে একটাই: আমি যার উপর আছি আর যার দিকে ডাকি, তা জান্নাতে পৌঁছায়।"
+          },
+          {
+            "en": "Ar-Razi explains the image. Sabil at its root is a road, and beliefs are likened to one because a person passes along them to the Garden. Ibn 'Ashur says much the same of the whole law: it brings people to lasting success as a road brings a traveller to his destination. The pointing word, this, he adds, treats something grasped by the mind as though the eye could see it, so clear has it become. As-Sa'di lists what the road holds: knowing the truth, acting on it, putting it first, and sincerity to Allah alone.",
+            "bn": "উপমাটা খুলে দেন রাযী। সাবীল শব্দের মূল অর্থ রাস্তা। বিশ্বাসকে রাস্তার সঙ্গে তুলনা করা হয়েছে, কারণ মানুষ তার উপর দিয়েই জান্নাতে পৌঁছায়। গোটা শরীয়ত নিয়ে ইবন আশূরের কথাও কাছাকাছি: রাস্তা যেমন পথিককে তার গন্তব্যে নিয়ে যায়, শরীয়ত তেমনি মানুষকে নিয়ে যায় চিরস্থায়ী সাফল্যে। তিনি আরও বলেন, বিষয়টা বোঝার, চোখে দেখার নয়। তবু 'এটা' বলা হলো, যেন তা চোখের সামনেই আছে, কারণ তা এতটাই স্পষ্ট। এ পথে কী কী আছে, সা'দী তার তালিকা দেন: সত্যকে জানা, সে অনুযায়ী আমল করা, তাকে সবার আগে রাখা, আর একমাত্র আল্লাহর জন্য ইখলাস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Allah, Not to Himself",
+          "bn": "ডাক আল্লাহর দিকে, নিজের দিকে নয়"
+        },
+        "p": [
+          {
+            "en": "The road is then described by a verb: ad'u ila Allah, I call to Allah. Abu Hayyan stops at where the call leads: to Him and to nothing else, whether a human being, a star or an idol. At-Tabari has Allah alone, without partner, and includes obeying Him and giving up disobedience. Ma'arif al-Qur'an puts the gist in the Prophet's ﷺ own voice: his call does not aim at making people his servants. He is himself a servant of Allah, and he invites them to that servitude.",
+            "bn": "এরপর পথটার পরিচয় দেওয়া হলো, আর সে পরিচয় একটা কাজ: আদঊ ইলাল্লাহ, আমি আল্লাহর দিকে ডাকি। ডাকটা কোথায় নিয়ে যায়, আবু হাইয়ান সেখানে থামেন: শুধু আল্লাহর দিকে, কোনো মানুষ, তারা বা মূর্তির দিকে নয়। তাবারীর কথায়, একমাত্র আল্লাহর দিকে, যাঁর কোনো শরিক নেই। তাঁর আনুগত্য করা আর নাফরমানি ছেড়ে দেওয়াও এর মধ্যে পড়ে। মাআরিফুল কুরআন সারকথাটা নবী ﷺ-এর জবানিতে বলে: মানুষকে নিজের বান্দা বানানো তাঁর ডাকের উদ্দেশ্য নয়। তিনি নিজেই আল্লাহর বান্দা, আর সেই বন্দেগির দিকেই তিনি সবাইকে ডাকেন।"
+          },
+          {
+            "en": "As-Sa'di shows what the calling looks like: I urge people towards reaching their Lord, I make them long for it, and I warn them of what would carry them far from Him. The small word to deserves a pause, and this is our own observation. The verse does not say that he calls to his tribe, his fame or his opinion. Anyone who invites others to good can ask where the invitation really ends: with Allah, or with being agreed with, thanked and followed.",
+            "bn": "ডাকার কাজটা কেমন, সা'দী তা দেখিয়ে দেন: আমি মানুষকে তাদের রবের কাছে পৌঁছাতে উৎসাহ দিই, সে আগ্রহ তাদের মনে জাগাই, আর যা তাদের তাঁর কাছ থেকে দূরে নিয়ে যায় সে ব্যাপারে সাবধান করি। 'দিকে' কথাটা ছোট, তবু এখানে একটু থামা যায়। এটা আমাদের নিজেদের লক্ষ করা বিষয়। আয়াত বলছে না যে তিনি নিজের গোত্র, খ্যাতি বা মতের দিকে ডাকেন। যে কেউ অন্যকে ভালোর দিকে ডাকে, সে নিজেকে জিজ্ঞেস করতে পারে: আমার ডাক শেষ পর্যন্ত কোথায় গিয়ে থামে? আল্লাহর কাছে, নাকি মানুষের সায়, ধন্যবাদ আর অনুসরণ পাওয়ার কাছে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seeing What One Says",
+          "bn": "যা বলছি তা দেখে বলা"
+        },
+        "p": [
+          {
+            "en": "'Ala basira: upon clear insight. Al-Baghawi glosses it as certainty, then defines basira as the knowledge by which you tell truth from falsehood. Al-Qurtubi has certainty and truth; as-Sa'di, knowledge and certainty with no doubt or wavering. Ibn Kathir joins certainty to proof, the proof of revelation and the proof of reason. Az-Zamakhshari says a clear argument. Al-Biqa'i explains the word's tie to sight: it is as if the person sees the meaning with his eye. The plural, basa'ir, is taken up in the reflection on 6:104.",
+            "bn": "আলা বাসীরাহ: স্পষ্ট অন্তর্দৃষ্টির উপর। বাগাভী প্রথমে বলেন, এর মানে ইয়াকীন। তারপর বাসীরার সংজ্ঞা দেন: যে জ্ঞান দিয়ে আপনি সত্যকে মিথ্যা থেকে আলাদা করেন। কুরতুবীর কথায় ইয়াকীন ও সত্য, সা'দীর কথায় এমন জ্ঞান ও ইয়াকীন যাতে কোনো সন্দেহ বা দোদুল্যমানতা নেই। ইবন কাসীর ইয়াকীনের সঙ্গে প্রমাণও যোগ করেন, শরীয়তের প্রমাণ এবং যুক্তির প্রমাণ। যামাখশারী বলেন স্পষ্ট দলিল। শব্দটির সঙ্গে দেখার সম্পর্ক কী, তা বলেন বিকাঈ: মানুষ যেন অর্থটাকে নিজের চোখে দেখছে। এর বহুবচন বাসাইর নিয়ে কথা আছে ৬:১০৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ar-Razi turns the phrase into a condition. Calling to Allah is good, and permitted, only when the caller has insight into what he says and stands on guidance and certainty; otherwise, he writes, it is sheer delusion. In our own reading, that is a question for the caller to ask himself, not a verdict to pass on others. Ma'arif al-Qur'an says that the Prophet's ﷺ call rests on insight, reason and wisdom. An example of our own: a message forwarded before anyone has checked it may be kindly meant, but it is not yet basira.",
+            "bn": "রাযী এ কথাটিকে শর্ত হিসেবে নেন। আল্লাহর দিকে ডাকা তখনই সুন্দর ও জায়েয, যখন যে ডাকছে সে নিজের কথা স্পষ্ট বোঝে এবং হেদায়েত ও ইয়াকীনের উপর থাকে। তা না হলে, তিনি লেখেন, সেটা নিছক আত্মপ্রবঞ্চনা। আমাদের নিজেদের পাঠে, এটা এমন প্রশ্ন যা যে ডাকছে সে নিজেকে করবে; অন্যের উপর রায় দেওয়ার জন্য নয়। মাআরিফুল কুরআন বলে, নবী ﷺ-এর ডাক দাঁড়িয়ে আছে অন্তর্দৃষ্টি, যুক্তি ও প্রজ্ঞার উপর। আমাদের নিজেদের একটা উদাহরণ দিই: যাচাই না করে পাঠিয়ে দেওয়া একটা বার্তার পেছনে ভালো নিয়ত থাকতে পারে, কিন্তু সেটা তখনো বাসীরা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Voice May Pause",
+          "bn": "কণ্ঠ কোথায় থামতে পারে"
+        },
+        "p": [
+          {
+            "en": "The sentence can be heard in two ways, and the commentators record both. In the first it runs on: I call to Allah upon clear insight, I and whoever follows me. At-Tabari's paraphrase goes this way: I call with insight and certain knowledge, and whoever follows me, affirms me and believes in me calls to it with insight too. Al-Baghawi names al-Kalbi and Ibn Zayd for it. Ash-Shawkani, and Ibn al-Qayyim in a collection of his comments, give al-Farra's wording: whoever follows me calls to Allah as I call. Abu Hayyan says that the apparent sense ties upon insight to I call.",
+            "bn": "বাক্যটা দুইভাবে শোনা যায়, মুফাসসিররা দুটিই লিখে রেখেছেন। প্রথমটিতে কথা একটানা চলে: আমি আল্লাহর দিকে ডাকি স্পষ্ট অন্তর্দৃষ্টির উপর, আমি এবং যে আমাকে অনুসরণ করে। তাবারীর ব্যাখ্যা এ ধারার: আমি ডাকি অন্তর্দৃষ্টি ও নিশ্চিত জ্ঞান নিয়ে, আর যে আমাকে অনুসরণ করে, সত্য বলে মানে ও আমার উপর ঈমান আনে, সেও ডাকে অন্তর্দৃষ্টি নিয়েই। বাগাভী এ মতে কালবী ও ইবন যায়দের নাম নেন। ফাররার ভাষা তুলে দেন শাওকানী, আর ইবনুল কাইয়্যিমও, তাঁর মন্তব্যের একটি সংকলনে: যে আমাকে অনুসরণ করে, সে আল্লাহর দিকে ডাকে যেমন আমি ডাকি। আবু হাইয়ান বলেন, 'অন্তর্দৃষ্টির উপর' কথাটি 'আমি ডাকি'র সঙ্গেই যুক্ত, এটাই বাহ্যত বোঝা যায়।"
+          },
+          {
+            "en": "In the second, the voice stops after I call to Allah, and a new sentence begins: upon clear insight am I, and whoever follows me. Ash-Shawkani and Ibn al-Qayyim give this from Ibn al-Anbari, as something allowed. Al-Baghawi reports it without a name and explains: I am upon insight from my Lord, and so is everyone who follows me. Az-Zamakhshari also allows a construction in which these words stand as a statement of their own, that he and his followers are upon argument and proof and not upon whim.",
+            "bn": "দ্বিতীয়টিতে 'আমি আল্লাহর দিকে ডাকি' বলে কণ্ঠ থামে, তারপর নতুন বাক্য শুরু হয়: স্পষ্ট অন্তর্দৃষ্টির উপর আছি আমি, আর যে আমাকে অনুসরণ করে। শাওকানী ও ইবনুল কাইয়্যিম এটি আনেন ইবনুল আনবারী থেকে, এভাবে পড়াও চলে এই হিসেবে। বাগাভী কারও নাম না নিয়ে এটি উল্লেখ করেন এবং বুঝিয়ে দেন: আমি আমার রবের পক্ষ থেকে অন্তর্দৃষ্টির উপর আছি, আমার প্রত্যেক অনুসারীও তাই। যামাখশারীও এমন এক গঠনের সুযোগ রাখেন, যেখানে কথাগুলো নিজেই আলাদা এক সংবাদ: তিনি ও তাঁর অনুসারীরা আছেন দলিল ও প্রমাণের উপর, খেয়ালখুশির উপর নয়।"
+          },
+          {
+            "en": "What changes between them? On the first, to follow him is to call as he called. On the second, to follow him is to stand on insight as he stood. Ibn al-Qayyim finds al-Farra's view better and nearer to eloquence, yet he says that each reading entails the other: a true follower calls to what the Prophet ﷺ called to and is upon insight. That preference is his. This article leaves both readings open.",
+            "bn": "দুটোর মধ্যে তফাত কী? প্রথমটিতে তাঁকে অনুসরণ করা মানে তাঁর মতো ডাকা। দ্বিতীয়টিতে তাঁকে অনুসরণ করা মানে তাঁর মতো অন্তর্দৃষ্টির উপর দাঁড়ানো। ইবনুল কাইয়্যিমের কাছে ফাররার মতটি বেশি ভালো, সুন্দর ভাষারীতিরও বেশি কাছাকাছি। তবু তিনি বলেন, একটি থাকলে অন্যটিও থাকতে হয়: যে সত্যিকারের অনুসারী, সে নবী ﷺ যার দিকে ডেকেছেন তার দিকে ডাকে, আবার অন্তর্দৃষ্টির উপরও থাকে। এ পছন্দ তাঁর নিজের। এ লেখা দুটি পাঠই খোলা রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Counts as a Follower",
+          "bn": "অনুসারী বলতে কারা"
+        },
+        "p": [
+          {
+            "en": "Who are the followers? Al-Baghawi gives Ibn 'Abbas (RA): the Companions of Muhammad ﷺ, who were upon the best way and the straightest guidance. He adds words of 'Abdullah ibn Mas'ud (RA) praising them as the best of this community, the most righteous in heart, the deepest in knowledge and the least given to affectation. Ma'arif al-Qur'an relays both, then allows a general sense: every person who carries the Prophet's ﷺ call to his community, until the Last Day.",
+            "bn": "অনুসারী কারা? বাগাভী ইবন আব্বাস (রাঃ)-এর কথা আনেন: মুহাম্মাদ ﷺ-এর সাহাবীরা, যাঁরা ছিলেন সবচেয়ে সুন্দর পথে ও সবচেয়ে সোজা হেদায়েতের উপর। সঙ্গে আনেন আবদুল্লাহ ইবন মাসউদ (রাঃ)-এর প্রশংসা: তাঁরা এ উম্মতের সেরা মানুষ, সবচেয়ে নেক অন্তরের, সবচেয়ে গভীর জ্ঞানের, আর লৌকিকতা তাঁদের মধ্যে সবচেয়ে কম। মাআরিফুল কুরআন দুটিই উল্লেখ করে, তারপর ব্যাপক অর্থেরও সুযোগ রাখে: কিয়ামত পর্যন্ত যে কেউ নবী ﷺ-এর ডাক তাঁর উম্মতের কাছে পৌঁছে দেয়, সে-ই এর মধ্যে পড়ে।"
+          },
+          {
+            "en": "Ibn Zayd hears a duty in the phrase, and al-Baghawi names al-Kalbi with him. By Allah, says Ibn Zayd in at-Tabari, whoever follows him is bound to call to what he called to, to remind people with the Qur'an and good counsel, and to forbid disobedience to Allah. Ibn 'Ashur measures the duty by ability. Early in the mission, he says, it lay on each person as far as he could; once the call had reached people's ears it became a duty that the community carries together, and he cites 3:104.",
+            "bn": "ইবন যায়দ কথাটির মধ্যে দায়িত্ব শুনতে পান, বাগাভী তাঁর সঙ্গে কালবীর নামও নেন। তাবারীতে ইবন যায়দ বলেন: আল্লাহর কসম, যে তাঁকে অনুসরণ করে তার উপর হক হলো, তিনি যার দিকে ডেকেছেন তার দিকে ডাকা, কুরআন ও উপদেশ দিয়ে মনে করিয়ে দেওয়া, আর আল্লাহর নাফরমানি থেকে নিষেধ করা। ইবন আশূর এ দায়িত্ব মাপেন সামর্থ্য দিয়ে। নবুয়তের শুরুর দিকে, তাঁর মতে, এটা ছিল সাধ্যমতো প্রত্যেকের উপর। ডাক মানুষের কানে পৌঁছে যাওয়ার পর তা হয়ে গেল গোটা উম্মতের মিলিত দায়িত্ব। দলিল হিসেবে তিনি ৩:১০৪ আনেন।"
+          },
+          {
+            "en": "That could frighten someone with little learning. Ibn al-Jawzi quotes a gentle sentence from Ibn al-Anbari: none of the Muslims is without a share in calling to Allah, because when he recites the Qur'an he has called to Allah by what is in it. And the Arabic word here is man, meaning whoever; it names no tribe, title or party. We take from this, as our own remark, that no group may hold the verse up as its private certificate, or use it to shut other Muslims out of following him.",
+            "bn": "যার পড়াশোনা কম, এ কথায় সে ঘাবড়ে যেতে পারে। ইবনুল জাওযী ইবনুল আনবারীর একটি কোমল কথা তুলে দেন: আল্লাহর দিকে ডাকার কাজে প্রত্যেক মুসলমানেরই কিছু অংশ আছে, কারণ সে যখন কুরআন তিলাওয়াত করে, তখন কুরআনে যা আছে তা দিয়েই সে আল্লাহর দিকে ডেকে ফেলে। আর আয়াতের শব্দটি হলো মান, 'যে কেউ'। তাতে কোনো গোত্র, উপাধি বা দলের নাম নেই। এখান থেকে আমাদের নিজেদের একটা মন্তব্য: কোনো দল এ আয়াতকে শুধু নিজেদের সনদ বলে তুলে ধরতে পারে না, এ আয়াত দিয়ে অন্য মুসলমানদের তাঁর অনুসরণ থেকে বাদও দিতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Handing On What One Holds",
+          "bn": "হাতে যা আছে তা পৌঁছে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here gives a hadith as the occasion of this verse, but some recall general narrations on conveying. Ibn 'Ashur cites the instruction to convey from the Prophet ﷺ even a single verse, quoted in the reflection on 72:23. Ibn al-Qayyim mentions it too, with the Prophet's ﷺ prayer for whoever passes on even one hadith, and his words to 'Ali (RA) about one person guided through him. The prayer is quoted at 69:12 and the words to 'Ali at 35:8.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের নাযিলের কারণ হিসেবে কোনো হাদীস আনেনি, তবে পৌঁছে দেওয়া নিয়ে কয়েকটি সাধারণ হাদীস কেউ কেউ মনে করিয়ে দিয়েছেন। ইবন আশূর আনেন নবী ﷺ-এর সেই নির্দেশ, একটি আয়াত হলেও তাঁর পক্ষ থেকে পৌঁছে দিতে হবে। হাদীসটি ৭২:২৩ আয়াতের আলোচনায় উদ্ধৃত আছে। ইবনুল কাইয়্যিমও সেটি উল্লেখ করেন। সঙ্গে আনেন একটি হাদীস হলেও যে পৌঁছে দেয় তার জন্য নবী ﷺ-এর দোয়া, আর আলী (রাঃ)-কে বলা কথা, তাঁর মাধ্যমে একজন মানুষের হেদায়েত পাওয়া নিয়ে। দোয়াটি আছে ৬৯:১২ আয়াতের আলোচনায়, আলী (রাঃ)-কে বলা কথাটি ৩৫:৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Zayd ibn Thabit (RA) relates a form of that prayer in Sunan Abi Dawud (3660), where Abu Dawud gives no grading. It ends on a point that suits this verse: people often carry knowledge to someone who understands it better, and often they are not versed in it themselves. Setting that beside basira is our own step. Handing on a text and seeing into it are two different things. Whoever has learned one hadith well can pass it on faithfully, and leave its explanation to those who know.",
+            "bn": "যায়দ ইবন সাবিত (রাঃ) সেই দোয়ারই একটি রূপ বর্ণনা করেন সুনান আবু দাউদে (৩৬৬০), সেখানে আবু দাউদ কোনো মান উল্লেখ করেননি। বর্ণনাটির শেষে এমন কথা আছে যা এ আয়াতের সঙ্গে মেলে: অনেকে জ্ঞান বয়ে নিয়ে যায় এমন মানুষের কাছে যে তার চেয়ে ভালো বোঝে, আবার অনেকে তা বয়ে নেয় অথচ নিজে তাতে পারদর্শী নয়। এ কথাকে বাসীরার পাশে রাখা আমাদের নিজেদের কাজ। কোনো কথা পৌঁছে দেওয়া আর তার গভীরে দেখা, দুটি আলাদা বিষয়। যে একটি হাদীস ভালো করে শিখেছে, সে তা বিশ্বস্তভাবে পৌঁছে দিতে পারে, আর ব্যাখ্যার ভার ছেড়ে দিতে পারে যাঁরা জানেন তাঁদের হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glory to Him, Then I",
+          "bn": "আগে তাঁর পবিত্রতা, তারপর আমি"
+        },
+        "p": [
+          {
+            "en": "Wa subhana Allah: and glory be to Allah. At-Tabari takes it as part of what the Prophet ﷺ is told to say, declaring Allah far above having a partner in His kingdom. Ibn Kathir lengthens the list: no equal, no rival, no child or parent, no consort, no minister or adviser, and he cites 17:44, where the heavens and the earth glorify Him. Al-Biqa'i draws a condition from the placing of the words: every call to Allah must come joined to declaring Him free of all shortcoming.",
+            "bn": "ওয়া সুবহানাল্লাহ: আর আল্লাহ পবিত্র। তাবারীর মতে এটাও নবী ﷺ-কে বলতে বলা কথার অংশ। এর অর্থ, আল্লাহর রাজত্বে কোনো শরিক থাকবে, তা থেকে তিনি বহু ঊর্ধ্বে। ইবন কাসীর তালিকাটা লম্বা করেন: তাঁর কোনো সমকক্ষ নেই, প্রতিদ্বন্দ্বী নেই, সন্তান বা পিতামাতা নেই, সঙ্গিনী নেই, উজির বা পরামর্শদাতাও নেই। তিনি আনেন ১৭:৪৪ আয়াত, যেখানে আসমান-জমিন তাঁর তাসবীহ পাঠ করে। কথাটির অবস্থান থেকে বিকাঈ একটি শর্ত বের করেন: আল্লাহর দিকে প্রতিটি ডাকের সঙ্গে থাকতে হবে সব অপূর্ণতা থেকে তাঁর পবিত্রতার ঘোষণা।"
+          },
+          {
+            "en": "Wa ma ana mina al-mushrikin: and I am not of those who associate others with Allah. Abu Hayyan follows the order: he tells of his calling, then that Allah is above any partner, then of himself, that shirk has had no place in him at any time. As-Sa'di: in all my affairs I worship Allah, making the religion sincerely His. The word ana, I, stands twice in the verse, and this is our own observation: once beside his followers, once alone. The road is shared; the confession is his own.",
+            "bn": "ওয়া মা আনা মিনাল মুশরিকীন: আর আমি তাদের মধ্যে নই যারা আল্লাহর সঙ্গে শরিক করে। আবু হাইয়ান ক্রমটা ধরে এগোন: প্রথমে তিনি জানান তাঁর ডাকের কথা, তারপর জানান আল্লাহ সব শরিকের ঊর্ধ্বে, তারপর নিজের কথা, কোনো সময়েই তাঁর মধ্যে শিরকের কোনো স্থান ছিল না। সা'দীর কথায়: আমার সব বিষয়ে আমি আল্লাহরই ইবাদত করি, দ্বীনকে তাঁর জন্য খাঁটি রেখে। আমাদের নিজেদের লক্ষ করা একটা বিষয়: আনা, অর্থাৎ 'আমি', আয়াতে এসেছে দুবার। একবার অনুসারীদের পাশে, একবার একা। পথটায় অন্যরাও সঙ্গে আছে, কিন্তু স্বীকারোক্তিটা তাঁর নিজের।"
+          },
+          {
+            "en": "So the closing words say where the speaker stands, and they name nobody else. They give no one the right to call a neighbour a mushrik. For a follower who repeats it, the sentence works best as a check on himself: is what I do for Allah still for Him alone? The reflection on 12:106 speaks of the kind of shirk that its doer may miss.",
+            "bn": "শেষ কথাগুলো তাই জানায় বক্তা নিজে কোথায় দাঁড়িয়ে আছেন, অন্য কারও নাম নেয় না। প্রতিবেশীকে মুশরিক বলে ডাকার অধিকার এ কথা কাউকে দেয় না। যে অনুসারী কথাটা নিজের মুখে আনে, তার জন্য এটা সবচেয়ে বেশি কাজে লাগে নিজেকে যাচাই করতে: আল্লাহর জন্য যা করছি, তা কি এখনো শুধু তাঁরই জন্য? যে শিরক মানুষ নিজের মধ্যে টেরও পায় না, তার কথা আছে ১২:১০৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Invitation, Never a Shove",
+          "bn": "ডাকা মানে ঠেলে দেওয়া নয়"
+        },
+        "p": [
+          {
+            "en": "The verb is I call, and a person who is called can come or stay away. That is our own reading, though the passage leans the same way: most people will not believe however much he longs for it (12:103), and he asks them for no payment (12:104). The reflection on 10:99 takes up the question of forcing people. Pressure, mockery and threats are no part of this road. Its manner is described in 16:125: wisdom, good counsel, and arguing in the best way.",
+            "bn": "ক্রিয়াটা হলো 'আমি ডাকি', আর যাকে ডাকা হয় সে আসতেও পারে, না-ও আসতে পারে। এটা আমাদের নিজেদের পাঠ, তবে আশপাশের আয়াতও একই দিকে যায়: তিনি যতই চান, বেশিরভাগ মানুষ ঈমান আনবে না (১২:১০৩), আর তাদের কাছে তিনি কোনো পারিশ্রমিকও চান না (১২:১০৪)। মানুষকে বাধ্য করার প্রশ্নটি নিয়ে কথা আছে ১০:৯৯ আয়াতের আলোচনায়। চাপ, বিদ্রূপ আর হুমকির জায়গা এ পথে নেই। ডাকার ধরন কেমন হবে, তা আছে ১৬:১২৫ আয়াতে: হিকমত, সুন্দর উপদেশ, আর সবচেয়ে ভালো পন্থায় বিতর্ক।"
+          },
+          {
+            "en": "Most of us will never address a crowd. The verse can still reach a parent explaining the prayer, a friend asked a hard question, or anyone about to share a post. Three questions fit its words. Am I calling to Allah, or to myself? Do I know this, or have I only heard it? Is it something I live by? And where the honest answer is I do not know, saying so is one way of staying upon basira.",
+            "bn": "আমাদের বেশিরভাগই কোনোদিন জনসভায় কথা বলব না। তবু আয়াতটি পৌঁছে যায় সেই মা-বাবার কাছে যাঁরা সন্তানকে নামায বোঝাচ্ছেন, সেই বন্ধুর কাছে যাকে কঠিন একটা প্রশ্ন করা হয়েছে, আর যে কেউ এখনই কিছু শেয়ার করতে যাচ্ছে তার কাছে। আয়াতের কথার সঙ্গে তিনটি প্রশ্ন মেলে। আমি কি আল্লাহর দিকে ডাকছি, নাকি নিজের দিকে? কথাটা কি আমি জানি, নাকি শুধু শুনেছি? আমি নিজে কি এটা মেনে চলি? আর সৎ উত্তর যখন 'আমি জানি না', তখন সেটা বলে দেওয়াও বাসীরার উপর থাকারই একটা উপায়।"
+          }
+        ]
+      }
+    ]
+  },
   "12:109": {
     "sections": [
       {
