@@ -1679,6 +1679,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Commands, a Question",
+          "bn": "হুকুমের পরে এল প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Wa ma tilka bi-yaminika ya Musa: and what is that in your right hand, O Musa? The verse has four words in Arabic, and all of them are question. Until now the call at Tuwa has told and commanded: worship and prayer (20:14), the Hour (20:15), and those who would turn him from it (20:16). Now, for the first time in this scene, Musa (AS) is asked something, about the thing he is holding.",
+            "bn": "ওয়া মা তিলকা বিয়ামীনিকা ইয়া মূসা: হে মূসা, তোমার ডান হাতে ওটা কী? আরবিতে মাত্র চারটি শব্দ, আর পুরোটাই প্রশ্ন। তুওয়া উপত্যকায় এতক্ষণ শুধু জানানো হচ্ছিল আর হুকুম দেওয়া হচ্ছিল: ইবাদত ও নামাযের কথা (২০:১৪), কিয়ামতের কথা (২০:১৫), আর যারা তা থেকে ফেরাতে চাইবে তাদের কথা (২০:১৬)। এই দৃশ্যে এবারই প্রথম মূসা (আঃ)-কে কিছু জিজ্ঞেস করা হলো। প্রশ্নটা তাঁর হাতে ধরা জিনিসটা নিয়ে।"
+          },
+          {
+            "en": "Al-Alusi marks the turn: what Musa (AS) was commanded about himself has been told, and now begins what he was charged with toward other people. As-Sa'di sees a next step: once Allah had made the root of faith clear to him, He willed to show him signs by which his heart would be at rest, his eye cooled and his faith strengthened. What Musa (AS) replied is the subject of 20:18; this reflection stays with the question.",
+            "bn": "আলূসী কথার এই মোড়টা ধরিয়ে দেন। মূসা (আঃ)-কে নিজের ব্যাপারে যা হুকুম করা হয়েছে, তা বলা হয়ে গেছে। এবার শুরু হচ্ছে মানুষের প্রতি তাঁকে যে দায়িত্ব দেওয়া হলো তার বর্ণনা। সা'দী এখানে দেখেন পরের একটা ধাপ। ঈমানের মূল কথা বুঝিয়ে দেওয়ার পর আল্লাহ তাঁকে এমন নিদর্শন দেখাতে চাইলেন, যাতে তাঁর অন্তর শান্ত হয়, চোখ জুড়ায়, ঈমান মজবুত হয়। মূসা (আঃ) কী জবাব দিলেন, তা আছে ২০:১৮ আয়াতের আলোচনায়। এখানে থাকছে কেবল প্রশ্নটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Asked to Find Out",
+          "bn": "জানার জন্য এ প্রশ্ন নয়"
+        },
+        "p": [
+          {
+            "en": "A question usually means that the asker does not know. At-Tabari puts the difficulty in a reader's mouth: why would Allah ask Musa (AS) about what was in his hand; did He not know that it was a staff? The matter, he answers, is not as you have supposed. Ar-Razi presses the point: a question is asked in order to learn, and that is impossible of Allah, so what is the use of this question? He then lists several. Al-Qurtubi says that Allah knew what it was from all eternity, and as-Sa'di, too, says that He asked while knowing.",
+            "bn": "কেউ প্রশ্ন করলে আমরা সাধারণত ধরে নিই, উত্তরটা তার জানা নেই। তাবারী পাঠকের মুখ দিয়েই খটকাটা তোলেন: হাতে কী আছে, আল্লাহ তা মূসা (আঃ)-কে জিজ্ঞেস করবেন কেন? ওটা যে লাঠি, তিনি কি জানতেন না? তাবারীর জবাব, তুমি যা ভেবেছ ব্যাপারটা তা নয়। রাযী কথাটা আরও জোর দিয়ে তোলেন। প্রশ্ন করা হয় জানার জন্য, আর আল্লাহর বেলায় তা অসম্ভব। তাহলে এ প্রশ্নের ফায়দা কী? এরপর তিনি কয়েকটা ফায়দার কথা বলেন। কুরতুবী বলেন, ওটা কী, আল্লাহ তা অনাদিকাল থেকেই জানতেন। সা'দীও বলেন, আল্লাহ জেনেই প্রশ্ন করেছেন।"
+          },
+          {
+            "en": "What kind of question is it, then? Al-Baghawi, Ibn Kathir and Tantawi call it taqrir, a question that draws out an acknowledgement. Al-Baghawi shows it from Arab speech: a man asks another, do you know this?, sure that he does, wanting the tongue's admission joined to the heart's knowledge. Al-Qurtubi gives the aim as settling the matter: Musa (AS) would say that it was his staff, and the proof would stand on what he had acknowledged. For as-Sa'di the words took the form of a question to give this moment added attention. Ibn 'Ashur, comparing 20:83, hears in it a call to notice how important the thing is.",
+            "bn": "তাহলে এ কেমন প্রশ্ন? বাগাভী, ইবন কাসীর ও তানতাবী একে বলেন তাকরীর, অর্থাৎ যে প্রশ্ন স্বীকৃতি বের করে আনে। বাগাভী আরবদের রোজকার কথা থেকে নমুনা দেন। একজন আরেকজনকে বলে, এটা চেনো? সে যে চেনে, তাতে প্রশ্নকারীর সন্দেহ নেই। সে শুধু চায়, মনের জানার সঙ্গে মুখের স্বীকারটুকুও যোগ হোক। কুরতুবীর মতে উদ্দেশ্য ছিল বিষয়টা পাকা করা। মূসা (আঃ) নিজেই বলবেন ওটা তাঁর লাঠি, আর সেই স্বীকৃতির উপর প্রমাণ দাঁড়াবে। সা'দীর কথা হলো, এ জায়গাটা বাড়তি মনোযোগের দাবি রাখে বলেই কথাটা প্রশ্নের রূপে এসেছে। ইবন আশূর তুলনা টানেন ২০:৮৩ আয়াতের সঙ্গে। তাঁর মতে জিনিসটা কত গুরুত্বপূর্ণ, এ প্রশ্ন সেদিকে সজাগ করে।"
+          },
+          {
+            "en": "Plain things, says Ibn 'Ashur, are asked about only when the asker has something less plain in view. His parallel is the Farewell Hajj, when the Prophet ﷺ asked the people what day it was. In al-Bukhari (1741) Abu Bakra (RA) says that they left the answer to Allah and His Messenger, and he stayed silent until they thought he might rename it. Part of that sermon is in the reflection on 9:37.",
+            "bn": "ইবন আশূরের কথা হলো, স্পষ্ট জিনিস নিয়ে কেউ তখনই প্রশ্ন করে, যখন তার উদ্দেশ্য থাকে কম স্পষ্ট কিছু। এর নজির হিসেবে তিনি আনেন বিদায় হজের কথা। নবী ﷺ মানুষকে জিজ্ঞেস করেছিলেন, আজ কোন দিন। বুখারীতে (১৭৪১) আবু বাকরা (রাঃ) জানান, তাঁরা জবাবটা আল্লাহ ও তাঁর রাসূলের উপর ছেড়ে দেন। নবী ﷺ এতক্ষণ চুপ করে থাকেন যে তাঁরা ভাবেন, তিনি হয়তো দিনটার অন্য কোনো নাম দেবেন। সেই খুতবার একটা অংশ আছে ৯:৩৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wood, Before Anything Else",
+          "bn": "সবার আগে ওটা কাঠ"
+        },
+        "p": [
+          {
+            "en": "Why draw out an acknowledgement about a stick? At-Tabari's answer looks ahead. Allah willed to turn it into a moving snake, and it was a piece of wood. So He drew the attention of Musa (AS) to it and had him affirm that it was wood, to make known to him His power over whatever He wills. Al-Baghawi calls this the wisdom in the question: he was brought to see that it was a staff, so that when Allah turned it into a snake he would know it for a great miracle.",
+            "bn": "একটা লাঠি নিয়ে স্বীকৃতি আদায়ের দরকার কী? তাবারীর জবাব সামনের ঘটনার দিকে তাকিয়ে। আল্লাহ ওটাকে ছুটন্ত সাপে বদলে দিতে চাইলেন, অথচ ওটা এক টুকরো কাঠ। তাই মূসা (আঃ)-এর মনোযোগ সেদিকে ফেরালেন, তাঁকে দিয়ে স্বীকার করালেন যে ওটা কাঠই। উদ্দেশ্য, তিনি যা চান তা-ই করতে পারেন, মূসা (আঃ)-কে সেই ক্ষমতা চিনিয়ে দেওয়া। বাগাভী একেই বলেন প্রশ্নটির হিকমত। আগে তাঁকে থামিয়ে দেখানো হলো যে ওটা লাঠি। পরে আল্লাহ যখন ওটাকে সাপ বানাবেন, তখন তিনি জানবেন এ এক বিরাট মুজিযা।"
+          },
+          {
+            "en": "Az-Zamakhshari explains it with a scene from a workshop. An armourer shows you a lump of iron and asks what it is, and you say: a lump of iron. Some days later he shows you a finished coat of mail and tells you that this is that same lump. In the same way, he says, the question settles in the soul how far the first thing is from the second, and points to Allah's dazzling power. Tantawi quotes the passage, and says that after such an acknowledgement the change would increase the certainty of Musa (AS) in Allah's power.",
+            "bn": "যামাখশারী বিষয়টা বোঝান এক কারিগরের দৃশ্য দিয়ে। বর্ম বানায় এমন একজন আপনাকে একটা লোহার টুকরো দেখিয়ে জিজ্ঞেস করল, এটা কী? আপনি বললেন, লোহার টুকরো। কয়েক দিন পর সে আপনাকে দেখাল নিখুঁত বুননের এক বর্ম। বলল, এটা সেই টুকরোটাই। যামাখশারীর মতে আয়াতের প্রশ্নটাও তেমন। আগের জিনিস আর পরের জিনিসের মাঝে দূরত্ব কত, প্রশ্নটা তা মনে গেঁথে দেয়, আর আল্লাহর বিস্ময়কর কুদরতের দিকে নজর ফেরায়। তানতাবী এই অংশটুকু উদ্ধৃত করেন। তিনি আরও বলেন, এমন স্বীকৃতির পর লাঠিটাকে বদলে যেতে দেখলে আল্লাহর কুদরতের উপর মূসা (আঃ)-এর ইয়াকীন আরও বাড়বে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Closing a Door to Doubt",
+          "bn": "সংশয়ের পথ আগেই বন্ধ"
+        },
+        "p": [
+          {
+            "en": "In Ma'arif al-Qur'an, Musa (AS) first satisfied himself that what he held was a staff of wood and nothing more, and only then was the miracle shown. So no thought could arise that in the darkness of the night he might have picked up a serpent in place of his staff. The darkness is Ma'arif's detail; this verse does not mention it.",
+            "bn": "মাআরিফুল কুরআন আরেকটা কথা বলে। হাতে যা আছে তা কাঠের লাঠি ছাড়া কিছু নয়, মূসা (আঃ) আগে এ ব্যাপারে নিশ্চিত হলেন। মুজিযা দেখানো হলো তার পরে। তাই এ কথা মনে আসার আর সুযোগ রইল না যে, রাতের অন্ধকারে লাঠির বদলে হয়তো একটা সাপই তুলে নেওয়া হয়েছিল। অন্ধকারের কথাটা মাআরিফের। এই আয়াতে তার উল্লেখ নেই।"
+          },
+          {
+            "en": "Ibn 'Ashur speaks of people in general: when the ordinary course of things is broken, the mind hurries to explain it away: the usual thing must be hidden somewhere, or the sight is imagined. So Musa (AS) was asked first, that he might be certain he was holding his own staff, and have no doubt, when it became a snake, that this had been his staff. Ar-Razi lists one more benefit, that he should not fear it then. What Allah said to him at that moment is in 20:21.",
+            "bn": "ইবন আশূর কাছাকাছি একটা কথা বলেন সব মানুষের স্বভাব নিয়ে। চেনা নিয়ম ভেঙে কিছু ঘটতে দেখলে মন তাড়াতাড়ি একটা ব্যাখ্যা খাড়া করে। ভাবে, আসল জিনিসটা নিশ্চয় কোথাও আড়ালে আছে, অথবা পুরোটাই চোখের ভুল। তাই মূসা (আঃ)-কে আগে জিজ্ঞেস করা হলো, যাতে তিনি নিশ্চিত থাকেন যে নিজের লাঠিটাই ধরে আছেন। পরে ওটা সাপ হয়ে গেলে সন্দেহ থাকবে না যে এই সাপই ছিল তাঁর লাঠি। রাযী আরও একটা ফায়দা গোনেন: বদলে যাওয়ার পর তিনি যেন ওটাকে ভয় না পান। সেই মুহূর্তে আল্লাহ তাঁকে কী বললেন, তা আছে ২০:২১ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kindness Carried by a Question",
+          "bn": "প্রশ্নের ভেতরে মমতা"
+        },
+        "p": [
+          {
+            "en": "Other answers look at how the question reached him. Ibn Kathir reports that some commentators, whom he does not name, said Allah asked it only to put Musa (AS) at ease, 'ala sabil al-inas. Next to it he sets a view introduced with it is said: the question confirms that this is the staff he knows, and now he will see what is done with it. In al-Baydawi the question rouses Musa (AS) to the wonders he is about to be shown, and his name is repeated for greater ease and attention.",
+            "bn": "অন্য কিছু জবাব দেখে, প্রশ্নটা তাঁর মনে কীভাবে পৌঁছেছিল। ইবন কাসীর জানান, কোনো কোনো মুফাসসির বলেছেন আল্লাহ এ প্রশ্ন করেছেন কেবল মূসা (আঃ)-কে স্বস্তি দিতে, আলা সাবীলিল ঈনাস। তাঁদের নাম তিনি বলেননি। এর পাশে 'বলা হয়েছে' বলে আরেকটা মত রাখেন: এটা যে তাঁর চেনা লাঠি তা পাকা করা হলো, এবার তিনি দেখবেন একে নিয়ে কী করা হয়। বায়যাভীর কথায়, সামনে যে বিস্ময় দেখানো হবে, প্রশ্নটা তার জন্য মূসা (আঃ)-কে জাগিয়ে তোলে। আর নামটা আবার ডাকা হয় বাড়তি স্বস্তি ও মনোযোগের জন্য।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an gives the gentle reading its fullest form. It calls the question the beginning of a special favour to Musa (AS), meant to remove the fear that came from the unusual sights and the divine words, and calls the manner of address friendly. Az-Zamakhshari passes on, as something others said, that it was to set him at ease and lessen his awe. Ar-Razi too speaks of dahsha, being overwhelmed, in that Presence. The Lord of might willed to remove it, he writes, and so asked him about the staff, a matter in which he would make no mistake.",
+            "bn": "কোমল এই ব্যাখ্যাটা সবচেয়ে খুলে বলে মাআরিফুল কুরআন। তার মতে এই প্রশ্ন থেকেই মূসা (আঃ)-এর প্রতি এক বিশেষ অনুগ্রহের শুরু। অচেনা দৃশ্য আর ইলাহী কালাম থেকে যে ভয় এসেছিল, তা দূর করাই এর উদ্দেশ্য। সম্বোধনের ধরনটাকে মাআরিফ বলে বন্ধুসুলভ। যামাখশারী অন্যদের কথা হিসেবে জানান, প্রশ্নটা ছিল তাঁকে সহজ করতে আর তাঁর মনের সম্ভ্রমের ভার কমাতে। রাযীও সেই মহান দরবারে দাহশার কথা বলেন, অর্থাৎ অভিভূত হয়ে পড়া। রব্বুল ইযযত তা দূর করতে চাইলেন, রাযী লেখেন। তাই জিজ্ঞেস করলেন লাঠিটা নিয়ে, যে ব্যাপারে তাঁর ভুল হওয়ার কথা নয়।"
+          },
+          {
+            "en": "As we see it, to be filled with awe there is no weakness in a prophet. Musa (AS) had been told that it was his Lord who was speaking to him (20:12). The reasons above are the commentators' accounts; the verse does not describe what he felt. What the surah does show is the order. Before the staff is thrown, and before he is sent to Pharaoh (20:24), he is called by his name and asked about something he knows well.",
+            "bn": "আমরা যেভাবে বুঝি, ওই জায়গায় ভয় আর শ্রদ্ধায় মন ভরে যাওয়া কোনো নবীর দুর্বলতা নয়। এর আগেই মূসা (আঃ)-কে জানানো হয়েছে, যিনি কথা বলছেন তিনি তাঁর রব (২০:১২)। কেন প্রশ্ন করা হলো, উপরের কথাগুলো সে বিষয়ে তাফসীরকারদের ব্যাখ্যা। তাঁর মনে কী চলছিল, আয়াত তা বলে না। সূরা যা দেখায় তা হলো ক্রমটা। লাঠি ফেলার আগে, ফেরাউনের কাছে পাঠানোর আগে (২০:২৪) তাঁকে নাম ধরে ডাকা হলো। জিজ্ঞেস করা হলো এমন কিছু, যা তিনি ভালো করেই চেনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Ways to Hear Tilka",
+          "bn": "তিলকা শব্দটা বোঝার দুই পথ"
+        },
+        "p": [
+          {
+            "en": "The sentence can be built in two ways. In the first, tilka is simply that, and bi-yaminika describes its state: what is that, resting in your right hand? Az-Zamakhshari puts this first, and Ibn 'Ashur parses it so as well. In the second, tilka works like which: what is it that is in your right hand? At-Tabari reads it this way, saying that the Arabs join such words to a phrase as they do alladhi. Al-Qurtubi gives this from az-Zajjaj and al-Farra'.",
+            "bn": "বাক্যটা দুইভাবে সাজানো যায়। প্রথমভাবে তিলকা মানে কেবল 'ওটা', আর বিয়ামীনিকা বলে দেয় ওটা কী অবস্থায় আছে: তোমার ডান হাতে ধরা ওটা কী? যামাখশারী এটিই আগে আনেন, ইবন আশূরও এভাবেই বিশ্লেষণ করেন। দ্বিতীয়ভাবে তিলকা কাজ করে 'যা' শব্দের মতো: তোমার ডান হাতে যা আছে, তা কী? তাবারী এভাবেই বোঝেন। তিনি বলেন, আরবরা আল্লাযীর মতো এসব শব্দের সঙ্গেও পরের অংশ জুড়ে দেয়। কুরতুবী এ মত উল্লেখ করেন যাজ্জাজ ও ফাররার নামে।"
+          },
+          {
+            "en": "Al-Alusi says the grammarians of Kufa allow the second and those of Basra do not; az-Zamakhshari accepts both here. Ibn 'Ashur draws a shade of meaning from the first. To point at a thing in the state of being in his hand, he says, hints that the question is about something unusual in it, and for that reason Musa (AS) explained more than what it was.",
+            "bn": "আলূসী জানান, দ্বিতীয় বিশ্লেষণটা কূফার ব্যাকরণবিদেরা মানেন, বসরার ব্যাকরণবিদেরা মানেন না। যামাখশারীর মতে এই আয়াতে দুটোই চলে। প্রথম বিশ্লেষণ থেকে ইবন আশূর অর্থের একটা সূক্ষ্ম দিক বের করেন। হাতে থাকা অবস্থায় জিনিসটার দিকে ইশারা করায় আভাস মেলে, প্রশ্নটা তার ভেতরের অসাধারণ কিছু নিয়ে। এ কারণেই মূসা (আঃ) শুধু জিনিসটার পরিচয় দিয়ে থামেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Hand and the Staff",
+          "bn": "হাত আর হাতের লাঠি"
+        },
+        "p": [
+          {
+            "en": "The verse names the hand as well as the thing in it. Tilka points to the staff, says ar-Razi, and bi-yaminika points to the hand, and when Allah had pointed to both of them He made each an overpowering miracle and a dazzling proof. The staff comes alive in 20:20, and the hand comes out white in 20:22. On his reading, then, one short question already holds both signs. He also speaks of the baraka, the blessing, of the right hand in which Musa (AS) held it.",
+            "bn": "আয়াতে শুধু জিনিসটার কথা নেই, হাতের কথাও আছে। রাযী বলেন, তিলকা ইশারা করছে লাঠির দিকে, আর বিয়ামীনিকা ইশারা করছে হাতের দিকে। আল্লাহ যখন দুটোর দিকেই ইশারা করলেন, তখন দুটোকেই বানালেন অপ্রতিরোধ্য মুজিযা আর উজ্জ্বল প্রমাণ। লাঠি জীবন্ত হয়ে ওঠে ২০:২০ আয়াতে। হাত সাদা হয়ে বেরিয়ে আসে ২০:২২ আয়াতে। রাযীর এই ব্যাখ্যায় ছোট্ট একটা প্রশ্ন তাই আগে থেকেই দুটো নিদর্শন ধরে রেখেছে। মূসা (আঃ)-এর যে ডান হাতে লাঠিটা ছিল, তিনি তার বরকতের কথাও বলেন।"
+          },
+          {
+            "en": "The other commentaries read here say little about the right hand, and none draws a ruling from it. From the staff, ar-Razi turns to the heart. His argument, shortened here, is this: if a lifeless thing became living, what wonder is it if a servant's heart should turn from the death of disobedience to the happiness of obedience and the light of knowing Allah? This is his own reflection, not a gloss on the words, and there is hope in it for a heart that has felt like dry wood. We would add that hearts also feel dry from grief or tiredness, and that is no verdict on anyone.",
+            "bn": "এখানে পড়া অন্য তাফসীরগুলো ডান হাত নিয়ে তেমন কিছু বলে না, কোনোটি এ থেকে কোনো বিধানও বের করে না। লাঠির কথা থেকে রাযী চলে যান অন্তরের কথায়। সংক্ষেপে তাঁর যুক্তিটা এই: প্রাণহীন একটা জিনিস যদি জীবন্ত হয়ে উঠতে পারে, তবে বান্দার অন্তর নাফরমানির মৃত্যু থেকে আনুগত্যের সুখে আর আল্লাহকে চেনার আলোয় ফিরে এলে অবাক হওয়ার কী আছে? এটা তাঁর নিজের ভাবনা, শব্দের ব্যাখ্যা নয়। তবে যে অন্তর কখনো শুকনো কাঠের মতো লেগেছে, তার জন্য এতে আশা আছে। আমরা যোগ করব, শোকে বা ক্লান্তিতেও অন্তর শুকনো লাগে, আর এমন লাগা কারও ব্যাপারে কোনো রায় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Whom the Sign Was Meant",
+          "bn": "এ নিদর্শনের লক্ষ্য কে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi passes on one view: the address was revelation, since Musa (AS) had been told to listen to what is revealed, and a prophet must have a miracle for himself by which he knows that his prophethood is true. So he was shown the staff and a sign in his own person. Al-Qurtubi then allows another: what he saw at the tree may have been sign enough for him, and the hand and the staff came as added confirmation and as a proof with which to meet his people.",
+            "bn": "কুরতুবী একটা মত তুলে ধরেন। এই সম্বোধন ছিল ওহী, কারণ মূসা (আঃ)-কে বলা হয়েছিল যা ওহী করা হয় তা শুনতে। আর নবীর নিজের জন্যও এমন মুজিযা থাকা চাই, যা দিয়ে তিনি নিজের নবুওয়াতের সত্যতা জানবেন। তাই লাঠিতে আর তাঁর নিজের দেহে তাঁকে যা দেখানোর তা দেখানো হলো। এরপর কুরতুবী আরেকটা সম্ভাবনাও রাখেন। গাছের কাছে যা দেখেছিলেন, তাঁর নিজের জন্য হয়তো সেটুকুই যথেষ্ট নিদর্শন ছিল। হাত আর লাঠি এল বাড়তি দৃঢ়তা হিসেবে, আর কওমের সামনে পেশ করার প্রমাণ হিসেবে।"
+          },
+          {
+            "en": "At-Tabari looks outward: Allah willed to make it a sign for Musa (AS), along with his other signs, to Pharaoh and his people. Ibn 'Ashur keeps both directions. Musa (AS) is shown how to argue from the miracle before those he is sent to, and his own heart grows surer that he stands where the chosen stand and that the words he heard came from Allah. Pharaoh and his people belong to this account; it describes them and licenses nothing against any living person or community.",
+            "bn": "তাবারীর নজর বাইরের দিকে। আল্লাহ চাইলেন মূসা (আঃ)-এর অন্য নিদর্শনগুলোর সঙ্গে এটাও হোক ফেরাউন ও তার কওমের কাছে নিয়ে যাওয়ার এক নিদর্শন। ইবন আশূর দুই দিকই রাখেন। যাদের কাছে পাঠানো হবে, তাদের সামনে মুজিযা দিয়ে কীভাবে দলিল পেশ করতে হয়, মূসা (আঃ)-কে তা দেখানো হলো। আবার তাঁর নিজের অন্তরও আরও নিশ্চিত হলো যে তিনি মনোনীতদের স্থানে দাঁড়িয়ে, আর যা শুনেছেন তা আল্লাহরই কালাম। ফেরাউন ও তার কওমের কথা এই ঘটনারই অংশ। এ বিবরণ কেবল তাদেরই, আজকের কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছুর অনুমতি দেয় না।"
+          },
+          {
+            "en": "None of the commentaries read here brings a hadith of the Prophet ﷺ that explains this verse, and none gives an occasion for its revelation. The narrations al-Qurtubi brings here concern the length of the answer. They belong to 20:18, and so do the reports about where the staff came from and what it was called, which the reflection there weighs.",
+            "bn": "এ আয়াতের ব্যাখ্যায় নবী ﷺ-এর কোনো হাদীস এখানে পড়া তাফসীরগুলো আনেনি, নাযিলের কোনো উপলক্ষও জানায়নি। কুরতুবী এ জায়গায় যে হাদীসগুলো আনেন, সেগুলো জবাবের দৈর্ঘ্য নিয়ে, আর সে কথা ২০:১৮ আয়াতের। লাঠিটা কোথা থেকে এসেছিল, নাম কী ছিল, সেসব বর্ণনাও সেখানকার। ২০:১৮ আয়াতের আলোচনায় তা যাচাই করা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking Someone Who Is Overwhelmed",
+          "bn": "দিশেহারা মানুষকে প্রশ্ন করা"
+        },
+        "p": [
+          {
+            "en": "The reasons stay side by side. Some hear preparation in the question, some comfort, and several mention both. Nobody can ask as Allah asks, for He knew the answer and He knew what the staff would become. Yet, and this is our own thought, the manner they describe can teach us something about speaking to people. The question came with a name, about something near and familiar, before the heavy task was mentioned.",
+            "bn": "কারণগুলো পাশাপাশিই থাকল। কেউ এই প্রশ্নে শোনেন প্রস্তুতি, কেউ শোনেন সান্ত্বনা, আর কয়েকজন দুটোর কথাই বলেন। আল্লাহ যেভাবে প্রশ্ন করেন, সেভাবে আর কেউ পারে না। উত্তর তাঁর জানা ছিল, লাঠিটা কী হতে যাচ্ছে তা-ও জানা ছিল। তবু আমাদের নিজেদের ভাবনা হলো, তাফসীরকারেরা যে ধরনটার কথা বলেছেন, মানুষের সঙ্গে কথা বলার ব্যাপারে তাতে শেখার কিছু আছে। প্রশ্নটা এসেছিল নাম ধরে। বিষয়টা ছিল হাতের কাছের, চেনা। আর তা এসেছিল ভারী দায়িত্বের কথা ওঠার আগেই।"
+          },
+          {
+            "en": "Think of a child on the first day at a new school, a patient waiting for results, a colleague just handed a duty that frightens them. We tend to begin with instructions. We could begin with their name and one question they can answer easily. And if you are the one who is overwhelmed, raising your hands in du'a and finding no words, begin with what you know. Tell Allah what is in your hands today, though He knows it. He asked Musa (AS) about a staff, and the Qur'an has kept his answer (20:18).",
+            "bn": "নতুন স্কুলে প্রথম দিনের একটা বাচ্চার কথা ভাবুন। ভাবুন রিপোর্টের অপেক্ষায় বসা কোনো রোগীর কথা, কিংবা সেই সহকর্মীর কথা, যার কাঁধে এইমাত্র এমন দায়িত্ব পড়েছে যা তাকে ভয় পাইয়ে দিচ্ছে। আমরা সাধারণত শুরু করি উপদেশ দিয়ে। শুরুটা হতে পারত তার নাম ধরে, আর এমন একটা প্রশ্ন দিয়ে যার জবাব সে সহজেই দিতে পারে। আর দিশেহারা মানুষটা যদি আপনি নিজেই হন, দোয়ায় হাত তুলেছেন অথচ মুখে কথা আসছে না, তাহলে যা জানেন তা দিয়েই শুরু করুন। আজ আপনার হাতে কী আছে, আল্লাহকে বলুন, যদিও তিনি তা জানেন। মূসা (আঃ)-কে তিনি একটা লাঠি নিয়ে জিজ্ঞেস করেছিলেন, আর কুরআন তাঁর জবাবটা ধরে রেখেছে (২০:১৮)।"
+          }
+        ]
+      }
+    ]
+  },
   "20:18": {
     "sections": [
       {

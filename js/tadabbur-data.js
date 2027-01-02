@@ -82057,6 +82057,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask not only whether the orphan near you is fed, but whether they are treated as someone who matters. Give them the honour you would want for yourself.",
     "lessonBn": "কাছের ইয়াতীমটি খেতে পেল কি না, শুধু সে খোঁজ নিয়ে থামবেন না। দেখুন সে কদর পাচ্ছে কি না। নিজের জন্য যে সম্মান চান, তাকেও তা দিন।"
+  },
+  "20:17": {
+    "reflectionEn": "He has just heard his Lord speak. He has been told to worship, to pray, and to remember that the Hour is coming. Then he is asked about the stick in his hand. Allah knew what it was. Those who explain the verse give more than one reason for the question: to make him look closely at plain wood before it changed, to settle a heart filled with awe, to show how much this moment mattered. I do not have to choose one to be moved by it. He is called by name and asked about something he knows well. Then I think of how I speak to people who are overwhelmed. Do I start with orders? Or with their name, and a question they can answer?",
+    "reflectionBn": "এইমাত্র তিনি তাঁর রবের কথা শুনেছেন। ইবাদতের হুকুম পেয়েছেন, নামাযের হুকুম পেয়েছেন, জেনেছেন কিয়ামত আসছে। এরপর প্রশ্ন এল তাঁর হাতের লাঠিটা নিয়ে। ওটা কী, আল্লাহ তা জানতেন। তাহলে প্রশ্ন কেন? যাঁরা আয়াতটি ব্যাখ্যা করেছেন, তাঁরা একাধিক কারণ বলেছেন। বদলে যাওয়ার আগে সাধারণ কাঠটুকু তিনি যেন ভালো করে দেখে নেন। ভয় আর শ্রদ্ধায় ভরা মনটা যেন শান্ত হয়। মুহূর্তটা কত বড়, তা যেন বোঝা যায়। মন ছুঁয়ে যাওয়ার জন্য এর একটিকে আমার বেছে নিতে হয় না। তাঁকে নাম ধরে ডাকা হলো, আর জিজ্ঞেস করা হলো এমন কিছু, যা তিনি ভালো করেই চেনেন। তখন নিজের কথা ভাবি। দিশেহারা মানুষের সঙ্গে আমি কীভাবে কথা বলি? শুরুতেই কি হুকুম দিই? নাকি আগে নাম ধরে ডাকি, এমন কিছু জিজ্ঞেস করি যার জবাব তার জানা?",
+    "pointsEn": [
+      "Who around me is overwhelmed just now, and what simple question could I ask them before I offer any advice?",
+      "When did someone last calm me by using my name and talking about something ordinary?",
+      "What do I hold every day without really looking at it, and what would I say if I were asked about it?",
+      "Do I ask people questions to listen to them, or only to check on them?",
+      "Allah already knows my situation. What would I like to tell Him about it today, in my own words?"
+    ],
+    "pointsBn": [
+      "আমার আশেপাশে এখন কে দিশেহারা হয়ে আছে? পরামর্শ দেওয়ার আগে তাকে কোন সহজ প্রশ্নটা করতে পারি?",
+      "শেষ কবে কেউ আমার নাম ধরে ডেকে, সাধারণ কোনো বিষয়ে কথা বলে আমাকে শান্ত করেছিল?",
+      "রোজ কোন জিনিসটা হাতে নিই, অথচ মন দিয়ে দেখি না? কেউ ওটা নিয়ে জিজ্ঞেস করলে কী বলতাম?",
+      "মানুষকে আমি প্রশ্ন করি কি তার কথা শোনার জন্য, নাকি শুধু যাচাই করার জন্য?",
+      "আমার অবস্থা আল্লাহ আগে থেকেই জানেন। আজ নিজের ভাষায় সে কথার কতটুকু তাঁকে বলতে চাই?"
+    ],
+    "lessonEn": "When someone in front of you is overwhelmed, begin gently: say their name and ask about something they know. And speak to Allah about what is in your hands, though He already knows it.",
+    "lessonBn": "সামনের মানুষটি যখন দিশেহারা, তখন কোমলভাবে শুরু করুন। নাম ধরে ডাকুন, তার চেনা কিছু নিয়ে জিজ্ঞেস করুন। আর আপনার হাতে যা আছে, আল্লাহ জানলেও তাঁকে সে কথা বলুন।"
   }
 };
 
