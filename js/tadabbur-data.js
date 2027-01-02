@@ -79341,6 +79341,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah swore by ten nights and left them unnamed. Honour the blessed seasons when they come round, and fill their nights with worship while you still have nights to fill.",
     "lessonBn": "আল্লাহ দশটি রাতের শপথ করেছেন, নাম বলেননি। বরকতের মৌসুম ফিরে এলে তার কদর করুন, আর হাতে রাত থাকতে থাকতেই সেই রাতগুলো ইবাদতে ভরে তুলুন।"
+  },
+  "28:52": {
+    "reflectionEn": "Attention had been fixed on people who heard and wanted something else. Then, in eight words, the verse points to others, people who had been given a Scripture earlier, and says simply that they believe. It gives no name, no number, no home town. It tells me only what they had been given and what they did when more came. What they already held could have become a reason to close the door: we have our Book, we need nothing else. Instead it became the reason they opened it. I too have been given things: a little knowledge, some good teachers, years of hearing the Qur'an. Gifts like these can make a person ready, or they can make a person full. Which have they made me?",
+    "reflectionBn": "এতক্ষণ কথা চলছিল এমন লোকদের নিয়ে, যারা শুনেও অন্য কিছু চেয়েছিল। এবার মাত্র আট শব্দে আয়াতটি দেখিয়ে দেয় অন্য কিছু মানুষকে। তাদের আগেই কিতাব দেওয়া হয়েছিল, আর তারা ঈমান আনে। নাম নেই, সংখ্যা নেই, কোথাকার লোক তা-ও নেই। আছে শুধু এটুকু: তারা কী পেয়েছিল, আর আরও কিছু এলে কী করেছিল। হাতে যা আছে তা-ই দরজা বন্ধ করার অজুহাত হতে পারত: আমাদের তো কিতাব আছে, আর কিছু লাগবে না। অথচ সেটাই হয়ে গেল দরজা খোলার কারণ। আমিও তো কম পাইনি: একটু ইলম, কয়েকজন ভালো শিক্ষক, বছরের পর বছর কুরআন শোনার সুযোগ। এসব পেয়ে মানুষ তৈরি হতে পারে, আবার নিজেকে ভরপুরও ভাবতে পারে। আমার বেলায় কোনটা হয়েছে?",
+    "pointsEn": [
+      "What have I already been given of knowledge, and has it made me more ready to listen or harder to teach?",
+      "When truth is welcomed by people I did not expect, am I glad for them, or do I feel my own place is threatened?",
+      "Which part of what I know have I actually kept to, and which part do I only own?",
+      "Do I ever judge a whole community by some of its people, when the Qur'an takes care to praise those who deserve it?",
+      "If all that could be written of me were what I was given and what I did with it, what would the line say?"
+    ],
+    "pointsBn": [
+      "ইলমের কতটুকু আমি ইতিমধ্যে পেয়েছি? তা কি আমাকে শুনতে আরও আগ্রহী করেছে, নাকি শেখানো কঠিন করে তুলেছে?",
+      "যাদের কথা ভাবিনি, তারা যখন সত্যকে আপন করে নেয়, আমি কি তাদের জন্য খুশি হই, নাকি মনে হয় আমার জায়গাটা নড়ে গেল?",
+      "যা জানি, তার কোন অংশ সত্যিই মেনে চলেছি, আর কোন অংশ শুধু জেনেই রেখে দিয়েছি?",
+      "কুরআন যেখানে প্রশংসার যোগ্য মানুষের প্রশংসা করতে ভোলে না, আমি কি সেখানে কয়েকজনকে দেখে গোটা এক সম্প্রদায়কে বিচার করে বসি?",
+      "আমার সম্পর্কে যদি শুধু এটুকুই লেখা যেত, কী পেয়েছিলাম আর তা নিয়ে কী করেছি, তাহলে লাইনটা কেমন হতো?"
+    ],
+    "lessonEn": "Let what Allah has already given you open you to more of His guidance, not close you to it. And be glad for whoever believes, wherever they come from.",
+    "lessonBn": "আল্লাহ আপনাকে আগে যা দিয়েছেন, তা যেন তাঁর আরও হিদায়াতের দরজা খুলে দেয়, বন্ধ না করে। আর যে-ই ঈমান আনুক, যেখান থেকেই আসুক, তার জন্য খুশি হোন।"
   }
 };
 

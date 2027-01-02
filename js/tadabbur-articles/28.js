@@ -5371,6 +5371,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:52": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Surah Turns to Others",
+          "bn": "এবার অন্য মানুষের কথা"
+        },
+        "p": [
+          {
+            "en": "From 28:48 the surah has followed people who heard the truth and asked for something else. Now it looks elsewhere: alladhina ataynahumu l-kitaba min qablihi hum bihi yu'minun, those to whom We gave the Scripture before it, they believe in it. That takes eight Arabic words. There is no name in them, no place and no number. The next verse, 28:53, lets these people speak for themselves. This verse says only what they had been given, and what they did when something more was sent.",
+            "bn": "২৮:৪৮ থেকে সূরাটি বলছিল এমন লোকদের কথা, যারা সত্য শুনেও অন্য কিছু চেয়েছিল। এবার দৃষ্টি ঘোরে অন্যদিকে: আল্লাযীনা আতাইনাহুমুল কিতাবা মিন কাবলিহী হুম বিহী ইউমিনূন, এর আগে যাদেরকে আমি কিতাব দিয়েছি, তারা এতে ঈমান আনে। আরবিতে মাত্র আটটি শব্দ। তাতে কোনো নাম নেই, জায়গা নেই, সংখ্যাও নেই। পরের আয়াত ২৮:৫৩ এই মানুষগুলোকে নিজের মুখে কথা বলতে দেয়। এ আয়াত শুধু জানায়, তারা কী পেয়েছিল, আর নতুন কিছু এলে কী করেছিল।"
+          },
+          {
+            "en": "At-Tabari hears a contrast in it. These people affirm that the Qur'an is truth from Allah, he says, while the ignorant among the unlettered deny it. He explains the last word himself: those to whom no book from Allah had come. It is a remark about having no scripture, then, not about reading and writing. As-Sa'di hears the verse speaking first about the Qur'an: Allah mentions its greatness and its truth, and says that the people of real knowledge recognise it, believe in it and admit that it is the truth.",
+            "bn": "তাবারী এখানে একটা বৈপরীত্য শুনতে পান। তিনি বলেন, এই মানুষগুলো স্বীকার করে যে কুরআন আল্লাহর পক্ষ থেকে সত্য, আর উম্মীদের মধ্যে যারা অজ্ঞ তারা তা অস্বীকার করে। উম্মী বলতে কী বোঝাচ্ছেন, তিনি নিজেই বলে দেন: যাদের কাছে আল্লাহর কোনো কিতাব আসেনি। কথাটা তাই কিতাব না থাকা নিয়ে, লেখাপড়া জানা না-জানা নিয়ে নয়। সা'দীর কাছে আয়াতটি সবার আগে কুরআনের কথা বলে। আল্লাহ এখানে কুরআনের মহত্ত্ব ও সত্যতা তুলে ধরেন, আর জানান যে প্রকৃত ইলমের অধিকারীরা একে চেনে, এতে ঈমান আনে, একে সত্য বলে মেনে নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before What, Believing in Whom",
+          "bn": "কিসের আগে, কার উপর ঈমান"
+        },
+        "p": [
+          {
+            "en": "Two small pronouns carry much of the verse. The first is in min qablihi, before it. At-Tabari and al-Muyassar say before the Qur'an. Al-Qurtubi also puts the Qur'an first, and then adds, with the words it is said, before Muhammad ﷺ. Al-Baghawi has the same two answers in the opposite order: before Muhammad ﷺ comes first, and it is said, before the Qur'an comes second. Whether the line is drawn at the Book or at the Messenger, it is drawn at the same moment in history.",
+            "bn": "আয়াতের অনেকটা ভার ছোট দুটি সর্বনামের উপর। প্রথমটি মিন কাবলিহী, এর আগে। তাবারী ও মুয়াসসার বলেন, কুরআনের আগে। কুরতুবীও প্রথমে কুরআনের কথাই বলেন, তারপর 'বলা হয়' দিয়ে যোগ করেন, মুহাম্মাদ ﷺ-এর আগে। বাগাভীর কাছে উত্তর দুটি একই, শুধু ক্রম উল্টো: মুহাম্মাদ ﷺ-এর আগে কথাটা প্রথমে, আর 'বলা হয়' দিয়ে কুরআনের আগে কথাটা পরে। সীমারেখা কিতাবের কাছে টানা হোক বা রাসূলের কাছে, ইতিহাসের একই সময়ে গিয়ে তা পড়ে।"
+          },
+          {
+            "en": "The second is in bihi, in it. At-Tabari: they believe in this Qur'an. Yet the gloss he hands down from Ibn 'Abbas (RA) names the person: those of the People of the Book who believed in Muhammad ﷺ. Al-Qurtubi leaves it open, the Qur'an or Muhammad ﷺ. As-Sa'di and al-Muyassar need no or. As-Sa'di writes, in this Qur'an and him who brought it, and al-Muyassar, in the Qur'an and in Muhammad ﷺ. To believe the recitation was to believe the man reciting it.",
+            "bn": "দ্বিতীয়টি বিহী, এতে। তাবারী বলেন, তারা এই কুরআনে ঈমান আনে। অথচ ইবন আব্বাস (রাঃ) থেকে তিনি যে ব্যাখ্যা বর্ণনা করেন, তাতে আসে ব্যক্তির কথা: আহলে কিতাবের যারা মুহাম্মাদ ﷺ-এর উপর ঈমান এনেছে। কুরতুবী দুই পথই খোলা রাখেন, কুরআন অথবা মুহাম্মাদ ﷺ। সা'দী ও মুয়াসসারের 'অথবা' লাগে না। সা'দী লেখেন, এই কুরআনে এবং যিনি তা নিয়ে এসেছেন তাঁর উপর। মুয়াসসার লেখেন, কুরআনে ও মুহাম্মাদ ﷺ-এর উপর। যা পড়ে শোনানো হচ্ছে তা মেনে নেওয়া মানে তো যিনি শোনাচ্ছেন তাঁকেও সত্যবাদী মানা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keepers of What They Had",
+          "bn": "যা পেয়েছিল, আগলে রেখেছিল"
+        },
+        "p": [
+          {
+            "en": "How many people does the verse mean? The commentators hear a group, not everyone who had received a Scripture. At-Tabari writes of a people from among the People of the Book who believed in the Messenger ﷺ. Al-Qurtubi writes of a people from those of the Children of Israel who were given the Book. Mujahid, in at-Tabari, says of the whole passage up to the end of 28:55 that it is about the Muslims of the People of the Book. Ibn Kathir describes them by quality: the scholars among them who were close to Allah.",
+            "bn": "'যাদেরকে' বলতে কতজন? তাফসীরকারেরা এখানে একটি দলের কথা শোনেন, আগে কিতাব পাওয়া প্রত্যেকের কথা নয়। তাবারী লেখেন আহলে কিতাবের এমন কিছু লোকের কথা, যারা রাসূল ﷺ-এর উপর ঈমান এনেছিল। কুরতুবী লেখেন বনী ইসরাঈলের কিতাবপ্রাপ্তদের মধ্য থেকে কিছু লোকের কথা। তাবারীর বর্ণনায় মুজাহিদ ২৮:৫৫-এর শেষ পর্যন্ত গোটা অংশ সম্পর্কে বলেন, এ হলো আহলে কিতাবের মুসলিমদের কথা। ইবন কাসীর তাদের চেনান গুণ দিয়ে: আহলে কিতাবের সেই আলেমরা, যারা আল্লাহর ওলী।"
+          },
+          {
+            "en": "What marked them out? Al-Muyassar says they were the Jews and Christians who had made no alteration, and as-Sa'di says the people of the Torah and the Gospel who did not change or substitute. Qatada, in at-Tabari, says something close to this from the side of conduct. He had been told that they lived by a law that was true, held to it and stopped at its limits, until Allah sent Muhammad ﷺ and they believed in him. All three describe people who had kept what they were given.",
+            "bn": "তাদের আলাদা করেছিল কী? মুয়াসসার বলেন, এরা সেই ইহুদি ও খ্রিস্টান, যারা কিছু বদলে ফেলেনি। সা'দী বলেন, তাওরাত ও ইনজীলের সেই অনুসারীরা, যারা পরিবর্তন করেনি, এক কথার জায়গায় আরেক কথা বসায়নি। তাবারীর বর্ণনায় কাতাদা কাছাকাছি কথাই বলেন, তবে আমলের দিক থেকে। তাঁকে জানানো হয়েছিল, তারা এক সত্য শরীয়তের উপর ছিল, তা মেনে চলত, তার সীমায় এসে থামত। তারপর আল্লাহ মুহাম্মাদ ﷺ-কে পাঠালেন, আর তারা তাঁর উপর ঈমান আনল। তিনজনের কথা মেলালে এমন মানুষের ছবি পাওয়া যায়, যারা পাওয়া জিনিসটা আগলে রেখেছিল।"
+          },
+          {
+            "en": "Ibn Kathir sets four other passages beside the verse: 2:121, 3:199, 17:107 to 17:108 and 5:82 to 5:83. Each shows such people doing something: reciting the Book as it deserves, humbling themselves before Allah, falling down in prostration, weeping at what they recognise. This verse has none of those gestures. It gives the plain word that lies beneath them all, that they believe. That last observation is this page's own; the gathering of the passages is his.",
+            "bn": "আয়াতটির পাশে ইবন কাসীর আরও চারটি জায়গা রাখেন: ২:১২১, ৩:১৯৯, ১৭:১০৭ ও ১৭:১০৮, আর ৫:৮২ ও ৫:৮৩। প্রতিটিতে এমন মানুষদের কিছু করতে দেখা যায়। কোথাও তারা কিতাব পড়ে যেমন পড়া উচিত, কোথাও আল্লাহর সামনে বিনীত হয়, কোথাও সিজদায় লুটিয়ে পড়ে, কোথাও সত্য চিনে কাঁদে। এ আয়াতে এসব দৃশ্য নেই। আছে শুধু সবকিছুর গোড়ার কথাটি: তারা ঈমান আনে। শেষ কথাটা এই লেখার নিজের পর্যবেক্ষণ, আয়াতগুলো একত্র করেছেন ইবন কাসীর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names That Keep Returning",
+          "bn": "ঘুরেফিরে আসা কয়েকটি নাম"
+        },
+        "p": [
+          {
+            "en": "The verse names nobody, but the reports do. Al-Baghawi opens with the believers of the People of the Book, 'Abdullah ibn Salam (RA) and his companions. Al-Qurtubi gives Ibn Salam and Salman (RA) as his own examples, then relays from Qatada a list of four who accepted Islam and about whom the verse came down: 'Abdullah ibn Salam, Tamim ad-Dari, al-Jarud al-'Abdi and Salman al-Farisi (RA). At-Tabari's version of Qatada has only Salman and Ibn Salam, and says they were among those people, not that they were all of them.",
+            "bn": "আয়াত কারও নাম বলে না, বর্ণনাগুলো বলে। বাগাভী শুরু করেন আহলে কিতাবের মুমিনদের দিয়ে: আবদুল্লাহ ইবন সালাম (রাঃ) ও তাঁর সঙ্গীরা। কুরতুবী নিজের কথায় উদাহরণ দেন ইবন সালাম ও সালমান (রাঃ)-এর। তারপর কাতাদা থেকে আনেন চারজনের তালিকা, যাঁরা ইসলাম গ্রহণ করেছিলেন আর যাঁদের ব্যাপারে আয়াতটি নাযিল হয়: আবদুল্লাহ ইবন সালাম, তামীম আদ-দারী, আল-জারূদ আল-আবদী ও সালমান ফারসী (রাঃ)। তাবারীর কাছে কাতাদার যে বর্ণনা, তাতে আছেন শুধু সালমান ও ইবন সালাম। সেখানে বলা হয়েছে তাঁরা ওই মানুষদের মধ্যে ছিলেন, তাঁরাই সব, এমন নয়।"
+          },
+          {
+            "en": "Other reports give a number. Al-Qurtubi has Rifa'a al-Qurazi saying that it came down about ten, and that he was one of them; the reflection on 28:51 meets the same report on its own verse. At-Tabari, on this one, has 'Ali ibn Rifa'a speak of ten men with his father among them, and 28:54 tells that account. Both reports say ten. Neither commentator discusses whether they describe the same ten men, and neither grades what he relays.",
+            "bn": "কিছু বর্ণনায় আসে সংখ্যা। কুরতুবীর কাছে রিফাআ আল-কুরাযী বলেন, আয়াতটি দশজনের ব্যাপারে নাযিল হয়েছিল, আর তিনি তাঁদের একজন। ২৮:৫১ আয়াতের আলোচনায় একই বর্ণনা সেই আয়াতের সূত্রে এসেছে। এ আয়াতে তাবারী আনেন আলী ইবন রিফাআর কথা। তিনিও দশজনের কথা বলেন, তাঁদের মধ্যে ছিলেন তাঁর বাবা। ২৮:৫৪ আয়াতের আলোচনায় সেই বিবরণ আছে। দুই বর্ণনাতেই সংখ্যাটা দশ। এঁরা একই দশজন কি না, দুই তাফসীরকারের কেউ সে আলোচনায় যাননি, বর্ণনার মানও বলেননি।"
+          },
+          {
+            "en": "One of these names left a line about his own road. It has no link to this verse, and it is a Companion's word about himself, not a saying of the Prophet ﷺ. Sahih al-Bukhari (3946) has: \"Narrated Salman Al-Farisi: That he was sold (as a slave) by one master to another for more than ten times (i.e between 13 and 19).\" Behind the few plain words of a verse there can be a life like that.",
+            "bn": "এই নামগুলোর একজন নিজের পথচলা নিয়ে একটি কথা রেখে গেছেন। এ আয়াতের সঙ্গে তার কোনো যোগ নেই। আর তা নবী ﷺ-এর বাণী নয়, নিজের সম্পর্কে এক সাহাবীর কথা। সহীহ বুখারীতে (৩৯৪৬) আছে: \"সালমান ফারসী (রাঃ) থেকে বর্ণিত, তিনি দশ বারেরও বেশি (দাস হিসেবে) এক মনিবের হাত থেকে আরেক মনিবের হাতে বিক্রি হয়েছেন (অর্থাৎ ১৩ থেকে ১৯ বারের মধ্যে)।\" (আমাদের অনুবাদ) আয়াতের সহজ কয়েকটি শব্দের পেছনে এমন একটা জীবনও থাকতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Company of Ja'far",
+          "bn": "জাফরের সঙ্গে যাঁরা এলেন"
+        },
+        "p": [
+          {
+            "en": "A second set of reports looks to Christians who came from abroad. Al-Qurtubi includes the Christian scholars who accepted Islam, forty men who came to Madinah with Ja'far ibn Abi Talib (RA): thirty-two from Abyssinia and eight from Syria. From al-Mawardi he copies seven names, Bahira the monk among them, and he credits the account to Qatada too. Muqatil, in al-Baghawi, says they were people of the Gospel who came from Abyssinia. From Ibn 'Abbas (RA), al-Baghawi has eighty: the same thirty-two and eight, and forty more from Najran.",
+            "bn": "আরেক গুচ্ছ বর্ণনা দূর দেশ থেকে আসা খ্রিস্টানদের কথা বলে। ইসলাম গ্রহণ করা খ্রিস্টান আলেমদেরও কুরতুবী এ আয়াতে শামিল করেন। তাঁরা চল্লিশজন, জাফর ইবন আবী তালিব (রাঃ)-এর সঙ্গে মদীনায় এসেছিলেন: বত্রিশজন হাবশা থেকে, আটজন শাম থেকে। মাওয়ার্দীর সূত্রে তিনি সাতটি নাম তুলে দেন, তার একটি সন্ন্যাসী বাহীরার। এ বিবরণও তিনি কাতাদার বলে জানান। বাগাভীর বর্ণনায় মুকাতিল বলেন, এরা ইনজীলের অনুসারী, হাবশা থেকে এসেছিল। ইবন আব্বাস (রাঃ) থেকে বাগাভী আনেন আশিজনের কথা: সেই একই বত্রিশ আর আট, সঙ্গে নাজরানের আরও চল্লিশ।"
+          },
+          {
+            "en": "Sa'id ibn Jubayr, again in al-Baghawi, also counts forty who came with Ja'far (RA), and his report is about their generosity: seeing how hard pressed the Muslims were, they brought their own wealth and shared it. Ma'arif al-Qur'an relays a similar account from Ibn 'Abbas (RA) and places it at the time of Khaybar. Neither book grades it. Ibn Kathir has a different report from the same Sa'id, of seventy priests, which 28:54 tells.",
+            "bn": "বাগাভীর কাছেই সাঈদ ইবন জুবাইরও জাফর (রাঃ)-এর সঙ্গে আসা চল্লিশজনের কথা বলেন। তাঁর বর্ণনার বিষয় তাঁদের উদারতা। মুসলিমদের অভাব দেখে তাঁরা নিজেদের সম্পদ এনে ভাগ করে দিয়েছিলেন। মাআরিফুল কুরআন ইবন আব্বাস (রাঃ) থেকে কাছাকাছি এক বিবরণ আনে, আর সেটিকে রাখে খাইবারের সময়ে। কোনো বইয়েই বর্ণনাটির মান বলা নেই। একই সাঈদ থেকে ইবন কাসীরের কাছে আছে ভিন্ন এক বর্ণনা, সত্তরজন পাদ্রির, যা ২৮:৫৪ আয়াতের আলোচনায় এসেছে।"
+          },
+          {
+            "en": "No commentary read here explains this verse by a saying of the Prophet ﷺ. Sahih al-Bukhari (3876), not attached to it, tells part of the setting: \"Narrated Abu Musa: We received the news of the departure of the Prophet (to Medina) while we were in Yemen. So we went on board a ship but our ship took us away to An-Najashi (the Negus) in Ethiopia. There we met Ja`far bin Abi Talib and stayed with him till we came (to Medina) by the time when the Prophet (ﷺ) had conquered Khaibar. The Prophet (ﷺ) said, 'O you people of the ship! You will have (the reward of) two migrations.'\"",
+            "bn": "এখানে দেখা তাফসীরগুলোর কোনোটিই নবী ﷺ-এর কোনো বাণী দিয়ে আয়াতটির ব্যাখ্যা করেনি। সহীহ বুখারীর (৩৮৭৬) একটি বর্ণনা আয়াতের সঙ্গে যুক্ত নয়, তবে প্রেক্ষাপটের একটি অংশ জানায়: \"আবু মূসা (রাঃ) থেকে বর্ণিত: আমরা ইয়েমেনে থাকতে নবী ﷺ-এর (মদীনায়) রওনা হওয়ার খবর পেলাম। আমরা জাহাজে উঠলাম, কিন্তু জাহাজ আমাদের নিয়ে গেল হাবশায় নাজাশীর কাছে। সেখানে জাফর ইবন আবী তালিবের সঙ্গে আমাদের দেখা হলো। আমরা তাঁর সঙ্গে থেকে গেলাম, শেষে (মদীনায়) এলাম। নবী ﷺ যখন খাইবার জয় করেছেন, তখন তাঁর সঙ্গে আমাদের দেখা হলো। নবী ﷺ বললেন, 'হে জাহাজের যাত্রীরা, তোমাদের জন্য রয়েছে দুটি হিজরত।'\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "So this report puts Ja'far's (RA) arrival around the conquest of Khaybar. The forty are not mentioned there. Abu Musa (RA) speaks of his own party from Yemen and of Ja'far, and his words should not be made to prove more. The reflection on 20:46 takes up what Asma' bint 'Umays (RA) remembered of Abyssinia, and the same good news of two migrations.",
+            "bn": "এ বর্ণনা অনুযায়ী জাফর (রাঃ) ফিরে আসেন খাইবার বিজয়ের সময়ে। কিন্তু সেই চল্লিশজনের কথা এখানে নেই। আবু মূসা (রাঃ) বলছেন ইয়েমেন থেকে বেরোনো নিজের দলের কথা, আর জাফরের কথা। হাদীসটি যতটুকু বলে, তার বেশি প্রমাণ এর কাছে চাওয়া ঠিক নয়। হাবশার সেই বছরগুলো আসমা বিনতে উমাইস (রাঃ) কীভাবে মনে রেখেছিলেন, তা আছে ২০:৪৬ আয়াতের আলোচনায়। দুই হিজরতের একই সুসংবাদও সেখানে এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Madinan Passage, or Makkan?",
+          "bn": "অংশটি মাদানী, নাকি মাক্কী?"
+        },
+        "p": [
+          {
+            "en": "The names raise a question of date. At the head of the surah al-Qurtubi reports that al-Hasan, 'Ikrima and 'Ata' held all of it to be Makkan, and that Ibn 'Abbas (RA) and Qatada excepted only 28:85. Muqatil, he adds, counted this verse to the end of 28:55 as Madinan, and al-Baghawi opens the surah with the same exception. That would suit Ibn Salam (RA), who accepted Islam in Madinah, and those who arrived with Ja'far (RA). The reflection on 46:10 follows the same difficulty over Ibn Salam.",
+            "bn": "নামগুলো থেকে সময়ের প্রশ্ন ওঠে। সূরার শুরুতে কুরতুবী জানান, হাসান, ইকরিমা ও আতার মতে পুরো সূরাটিই মাক্কী। ইবন আব্বাস (রাঃ) ও কাতাদা বাদ রাখেন শুধু ২৮:৮৫। তিনি আরও জানান, মুকাতিল এ আয়াত থেকে ২৮:৫৫-এর শেষ পর্যন্ত অংশটিকে মাদানী ধরেন, আর বাগাভীও সূরার শুরুতে একই ব্যতিক্রমের কথা বলেন। ইবন সালাম (রাঃ) ইসলাম গ্রহণ করেছেন মদীনায়, জাফর (রাঃ)-এর সঙ্গীরাও এসেছেন সেখানে। তাঁদের সঙ্গে এ মতটি মেলে। ইবন সালামকে নিয়ে একই জটিলতা ৪৬:১০ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "Other reports stay in Makkah. Ibn Kathir, on 28:55, quotes Ibn Ishaq: about twenty Christians came to the Prophet ﷺ there, heard the Qur'an, wept and believed, and it is said, Allah knows best, that these verses are about them. 'Urwa ibn az-Zubayr, in al-Qurtubi, names an-Najashi and his companions, and says he sent twelve men, with Abu Jahl sitting near them. Ibn Ishaq had put the question to az-Zuhri, who replied that he had always heard from their scholars that it was an-Najashi and his companions. None of these reports settles the date.",
+            "bn": "অন্য কিছু বর্ণনার ঘটনাস্থল মক্কা। ২৮:৫৫ আয়াতে ইবন কাসীর উদ্ধৃত করেন ইবন ইসহাককে: সেখানে নবী ﷺ-এর কাছে প্রায় বিশজন খ্রিস্টান এসেছিল। কুরআন শুনে তারা কেঁদেছিল, ঈমান এনেছিল। বলা হয়, আল্লাহই ভালো জানেন, এ আয়াতগুলো তাদের ব্যাপারে। কুরতুবীর বর্ণনায় উরওয়া ইবনুয যুবাইর বলেন নাজাশী ও তাঁর সঙ্গীদের কথা, আর জানান যে নাজাশী বারোজন লোক পাঠিয়েছিলেন, আবু জাহল তখন তাদের কাছাকাছিই ছিল। ইবন ইসহাক প্রশ্নটা যুহরীকেও করেছিলেন। যুহরীর জবাব, তিনি তাঁদের আলেমদের কাছে বরাবর শুনে এসেছেন, এ হলো নাজাশী ও তাঁর সঙ্গীদের কথা। এসব বর্ণনার কোনোটি দিয়েই সময়টা স্থির হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Believing Before They Met Him",
+          "bn": "দেখা হওয়ার আগেই ঈমান"
+        },
+        "p": [
+          {
+            "en": "Some early readers place their belief before the meeting. Abu al-'Aliya, in al-Qurtubi, says these are people who believed in Muhammad ﷺ before he was sent, and that some of them lived to reach him. Ad-Dahhak, in at-Tabari, says they believed in the Torah and the Gospel, and in Muhammad ﷺ before he was sent, then followed him when he came. Ma'arif al-Qur'an gives the ground: what the Torah and the Gospel had foretold, so that they accepted Islam when he announced his prophethood. The reflection on 7:157 takes up that description.",
+            "bn": "আগের যুগের কেউ কেউ তাদের ঈমানকে সাক্ষাতেরও আগে রাখেন। কুরতুবীর বর্ণনায় আবুল আলিয়া বলেন, এরা এমন মানুষ যারা মুহাম্মাদ ﷺ প্রেরিত হওয়ার আগেই তাঁর উপর ঈমান এনেছিল, আর তাদের কেউ কেউ তাঁকে পেয়েছিল। তাবারীর বর্ণনায় দাহহাক বলেন, তারা তাওরাত ও ইনজীলে ঈমান এনেছিল, মুহাম্মাদ ﷺ প্রেরিত হওয়ার আগে তাঁর উপরও, তারপর তিনি এলে তাঁর অনুসরণ করে। মাআরিফুল কুরআন এর ভিত্তি জানায়: তাওরাত ও ইনজীলের ভবিষ্যদ্বাণী। তাই তিনি নবুয়তের ঘোষণা দিলে তারা ইসলাম গ্রহণ করে। সেই বিবরণের কথা আছে ৭:১৫৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Abu al-'Aliya's some of them is worth a pause. If some lived to reach the Prophet ﷺ, then, on his words, others believed and did not. He says nothing more about them, and this page only draws the inference. Most of us stand on the far side of the same distance. We too believe in him without having met him, though we hold in full the Book that those people were still waiting to hear.",
+            "bn": "আবুল আলিয়ার 'তাদের কেউ কেউ' কথাটায় একটু থামতে হয়। কেউ কেউ যদি নবী ﷺ-কে পেয়ে থাকে, তবে তাঁর কথা থেকে দাঁড়ায়, অন্যরা ঈমান এনেও পায়নি। তাদের নিয়ে তিনি আর কিছু বলেননি। এটুকু এ লেখার অনুমান। আমরা দাঁড়িয়ে আছি সেই একই দূরত্বের অন্য পারে। আমরাও তাঁকে না দেখেই তাঁর উপর ঈমান এনেছি। তবে যে কিতাব শোনার অপেক্ষায় তারা ছিল, আমাদের হাতে তা পুরোটাই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Honour Given, No Charge Laid",
+          "bn": "সম্মান আছে, অভিযোগ নেই"
+        },
+        "p": [
+          {
+            "en": "The verse honours particular people for believing. It lays no charge on anyone else, and it licenses nothing against any living person or community, Jewish, Christian or any other. The phrase about those who did not alter their Scripture is the commentators' praise of the people described here; it gives no reader a measure of who among Jews and Christians is good today. What is in a person's heart is known to Allah, and 28:56 says that guidance is His to give. What the verse does ask of a reader is fairness: when people deserve praise, say so, whatever community they come from.",
+            "bn": "আয়াতটি নির্দিষ্ট কিছু মানুষকে ঈমান আনার জন্য সম্মান দেয়। অন্য কারও উপর কোনো অভিযোগ চাপায় না। ইহুদি, খ্রিস্টান বা অন্য যে-ই হোক, কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। যারা কিতাব বদলায়নি, এ কথাটা তাফসীরকারেরা বলেছেন এখানে বর্ণিত মানুষদের প্রশংসায়। আজকের ইহুদি ও খ্রিস্টানদের মধ্যে কে ভালো, তা মাপার মাপকাঠি এটা কোনো পাঠকের হাতে দেয় না। কার অন্তরে কী আছে তা আল্লাহ জানেন, আর ২৮:৫৬ বলছে, হিদায়াত দেওয়া তাঁরই হাতে। পাঠকের কাছে আয়াতটি বরং ইনসাফ চায়: কেউ প্রশংসার যোগ্য হলে তা মুখে বলুন, সে যে সম্প্রদায়েরই হোক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Room Left for More",
+          "bn": "আরও নেওয়ার জায়গা"
+        },
+        "p": [
+          {
+            "en": "There is an old temptation in having been given something first. It can make a person feel complete. The people in this verse had a Scripture, and some of them, by the reports, were scholars and leaders. When the Qur'an came, what they already knew did not stand in its way. As-Sa'di says it is the people of real knowledge who recognise this Book. By that measure, knowledge shows itself in recognising the truth when it arrives.",
+            "bn": "আগে থেকে কিছু পেয়ে যাওয়ার মধ্যে একটা পুরোনো ফাঁদ আছে। মনে হতে পারে, আমার তো সব হয়েই গেছে। এ আয়াতের মানুষদের হাতে কিতাব ছিল। বর্ণনা অনুযায়ী তাদের কেউ কেউ ছিলেন আলেম ও নেতা। তবু কুরআন এলে আগের জানা তাদের পথ আটকায়নি। সা'দী বলেন, প্রকৃত ইলমের অধিকারীরাই এ কিতাবকে চেনে। সেই মাপে দেখলে, ইলমের পরিচয় মেলে সত্য সামনে এলে তাকে চিনতে পারায়।"
+          },
+          {
+            "en": "So the question comes home. I may have grown up with the Qur'an, learned its letters early, and heard its stories many times. Has that left room for more, or filled the space? One way to find out is to take a passage I think I know, read it this week with a commentary I have not opened before, and write down one thing I had missed. Then ask Allah to let what He has already taught me be a door, and not a wall.",
+            "bn": "প্রশ্নটা তাই নিজের ঘরে ফেরে। হয়তো কুরআনের সঙ্গেই আমি বড় হয়েছি, ছোটবেলায় হরফ শিখেছি, কাহিনিগুলো বহুবার শুনেছি। তাতে কি আরও নেওয়ার জায়গা রয়ে গেছে, নাকি সব ভরাট মনে হয়? একটা উপায়ে পরখ করা যায়। যে অংশ খুব চেনা ভাবি, এ সপ্তাহে সেটাই এমন কোনো তাফসীর খুলে পড়ি, যা আগে কখনো খুলিনি। তারপর যা এত দিন চোখ এড়িয়ে গেছে, এমন একটা কথা লিখে রাখি। আর আল্লাহর কাছে চাই, তিনি আমাকে যা শিখিয়েছেন তা যেন দরজা হয়, দেয়াল না হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "28:53": {
     "sections": [
       {
