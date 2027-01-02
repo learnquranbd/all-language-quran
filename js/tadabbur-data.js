@@ -82955,6 +82955,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Pick up the part Allah laid on you, obeying Him and His Messenger ﷺ; and once you have told others the truth kindly and clearly, leave their answer to Allah.",
     "lessonBn": "আল্লাহ আপনার কাঁধে যে ভার দিয়েছেন তা তুলে নিন: তাঁকে মানুন, তাঁর রাসূল ﷺ-কে মানুন। আর অন্যকে সত্য কথাটা নরম গলায় স্পষ্ট করে বলা হয়ে গেলে তার জবাবের ভার আল্লাহর হাতে ছেড়ে দিন।"
+  },
+  "9:66": {
+    "reflectionEn": "The sentence begins by closing a mouth: make no excuse. Then, in the same breath, it speaks of pardon. That surprises me, because I usually treat the excuse as my road to being forgiven. I explain, I soften, I say I never meant it, and I wait for the other person to agree. Here the explaining is stopped, and pardon is still named, for one party of them at least. What was refused was the story they told, not their return. These words judged certain people whose hearts Allah knew, and they are not mine to use on anyone else. But I can borrow their order. First I put the excuse down. Then I ask Him to wipe away what I never could.",
+    "reflectionBn": "আয়াতের শুরুতেই মুখ বন্ধ করে দেওয়া হলো: ওজর দিয়ো না। অথচ সেই একই নিঃশ্বাসে চলে এল ক্ষমার কথা। আমার কাছে এটা অবাক লাগে। আমি তো ভাবি, ওজর দিয়েই ক্ষমা পেতে হয়। বুঝিয়ে বলি, কথাটা নরম করি, বলি 'ওভাবে বলতে চাইনি', তারপর অপেক্ষা করি সামনের মানুষটা কখন মেনে নেবে। এখানে বোঝানো থামিয়ে দেওয়া হলো, কিন্তু ক্ষমার কথা রয়ে গেল, অন্তত তাদের এক দলের জন্য। ফিরিয়ে দেওয়া হয়েছে তাদের বানানো গল্পটা, তাদের ফিরে আসা নয়। এ রায় ছিল এমন কিছু মানুষের বিষয়ে, যাদের অন্তর আল্লাহ জানতেন। অন্য কারও উপর তা চাপানো আমার কাজ নয়। তবে ক্রমটা আমি শিখে নিতে পারি। আগে ওজরটা নামিয়ে রাখি। তারপর তাঁর কাছে চাই, যা আমি কোনোদিন মুছতে পারিনি, তিনি তা মুছে দিন।",
+    "pointsEn": [
+      "Which explanation have I repeated so often that I now half believe it?",
+      "When I say sorry, how many of my words are about what I did, and how many are about why it was not so bad?",
+      "Is there a wrong I have admitted but not left?",
+      "Do I read the first half of this verse and stop, as if the pardon in the second half were meant for everyone but me?",
+      "When people around me laugh at something they should not, can I object without deciding what is in their hearts?"
+    ],
+    "pointsBn": [
+      "কোন ব্যাখ্যাটা আমি এতবার দিয়েছি যে এখন নিজেই তা অর্ধেক বিশ্বাস করি?",
+      "যখন মাফ চাই, আমার কতটুকু কথা থাকে কী করেছি তা নিয়ে, আর কতটুকু থাকে কাজটা কেন তত খারাপ ছিল না তা নিয়ে?",
+      "এমন কোনো অন্যায় কি আছে, যা আমি স্বীকার করেছি কিন্তু ছাড়িনি?",
+      "আমি কি আয়াতের প্রথম অর্ধেক পড়েই থেমে যাই, যেন পরের অর্ধেকের ক্ষমা আমি ছাড়া আর সবার জন্য?",
+      "চারপাশের লোকেরা যখন এমন কিছু নিয়ে হাসে যা নিয়ে হাসা উচিত নয়, তাদের অন্তরে কী আছে সে রায় না দিয়ে কি আমি আপত্তি জানাতে পারি?"
+    ],
+    "lessonEn": "When you have done wrong, stop polishing the explanation: admit it to Allah, leave it, and ask for the pardon that wipes away what no excuse can.",
+    "lessonBn": "ভুল করে ফেললে ব্যাখ্যা সাজানো থামান। আল্লাহর কাছে তা স্বীকার করুন, কাজটা ছাড়ুন, আর তাঁর ক্ষমা চান। ওজর যা মুছতে পারে না, তাঁর ক্ষমা তা মুছে দেয়।"
   }
 };
 

@@ -7851,6 +7851,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:66": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words, Then Ten",
+          "bn": "আগে ছয় শব্দ, পরে দশ"
+        },
+        "p": [
+          {
+            "en": "La ta'tadhiru: make no excuse. This carries on the reply the Prophet ﷺ was told to give in 9:65, to men on the road to Tabuk who said that they had only been playing with talk. Their story is told there. Here the reply runs on for sixteen words and falls into two parts. The first six close the excuse: make no excuse, you have disbelieved after your belief. The other ten bring in something a listener might not expect: if We pardon a party of you, We will punish another party, because they were wrongdoers.",
+            "bn": "লা তা'তাযিরূ: ওজর দিয়ো না। নবী ﷺ-কে যে জবাব দিতে বলা হয়েছিল, তা শুরু হয়েছে ৯:৬৫ আয়াতে। তাবুকের পথে কিছু লোক বলেছিল, আমরা তো শুধু কথার খেলায় মেতে ছিলাম। সেই ঘটনা ওখানেই বলা আছে। এখানে জবাব চলে আরও ষোলো শব্দ জুড়ে, আর তার দুটি ভাগ। প্রথম ছয়টি শব্দে ওজরের পথ বন্ধ: ওজর দিয়ো না, ঈমানের পর তোমরা কুফরী করেছ। বাকি দশটি শব্দে এমন কথা আসে, শ্রোতা যা হয়তো আশাই করেনি: তোমাদের এক দলকে যদি ক্ষমা করি, আরেক দলকে শাস্তি দেব, কারণ তারা ছিল অপরাধী।"
+          },
+          {
+            "en": "One thing needs saying before we go further. These are Allah's own words about certain men in the Prophet's ﷺ time, whose hearts He knew. The verse licenses nothing against any living person or community. It gives nobody the right to call another Muslim a disbeliever or a hypocrite, or to harm anyone, over a joke, a post, a remark or a laugh. Nor is it there for a frightened believer to read out against himself, for the same verse goes on to pardon.",
+            "bn": "আরও এগোনোর আগে একটা কথা বলে নেওয়া দরকার। এগুলো নবী ﷺ-এর যুগের নির্দিষ্ট কিছু লোক সম্পর্কে আল্লাহর নিজের কথা, যাদের অন্তর তিনি জানতেন। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। একটা কৌতুক, একটা পোস্ট, একটা মন্তব্য বা একটু হাসির জন্য কোনো মুসলিমকে কাফির বা মুনাফিক বলার, কিংবা কারও ক্ষতি করার অধিকার তা কাউকে দেয় না। ভয় পাওয়া কোনো মুমিন আয়াতটা নিজের বিরুদ্ধে পড়ে শোনাবেন, এ জন্যও তা আসেনি, কারণ একই আয়াত এগিয়ে যায় ক্ষমার কথায়।"
+          },
+          {
+            "en": "Ibn 'Ashur notices that no and joins this sentence to the one before it. Rebukes, he says, are set down one by one, like things being counted: one, two. The question in 9:65 came first, and this is a step higher. Ar-Razi looks at what they had pleaded. Play gives nobody leave for such mockery, so it had never been a real excuse, and they are told not to bring it.",
+            "bn": "ইবন আশূর লক্ষ করেন, আগের বাক্যের সঙ্গে এ বাক্য কোনো 'আর' দিয়ে জোড়া হয়নি। তিনি বলেন, তিরস্কারের কথাগুলো বসে একটার পর একটা, যেন গোনা হচ্ছে: এক, দুই। ৯:৬৫ আয়াতের প্রশ্ন ছিল প্রথম ধাপ, এটা তার চেয়ে এক ধাপ উপরে। রাযী তাকান তাদের ওজরটার দিকে। খেলার ছলে এমন ঠাট্টা করা যায় না, কাজেই ওটা কখনো সত্যিকারের ওজর ছিলই না। তাই তাদের বলা হলো, এ কথা তুলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What an Excuse Tries to Wipe",
+          "bn": "ওজর যে দাগ মুছতে চায়"
+        },
+        "p": [
+          {
+            "en": "The commentators pause over the word for excusing oneself, i'tidhar. Al-Qurtubi relates different origins. It may be wiping away the trace of someone's displeasure, as Arabs say it of houses whose remains have worn away. Or, from Ibn al-A'rabi, it may be cutting: you cut off the resentment in the other person's heart. At-Tantawi speaks of the trace of the sin, which whoever offers an excuse is trying to remove.",
+            "bn": "ওজর দেখানোর আরবি শব্দ ই'তিযার। শব্দটির কাছে এসে তাফসীরকারেরা একটু থামেন। কুরতুবী এর একাধিক মূল আনেন। এক মতে এর মানে কারও অসন্তোষের চিহ্ন মুছে ফেলা। পুরোনো ঘরবাড়ির শেষ চিহ্নটুকু মিলিয়ে গেলে আরবেরা এই শব্দই বলে। ইবনুল আ'রাবীর মতে এর মূলে আছে কেটে ফেলা: অন্যের মনে জমে থাকা ক্ষোভ কেটে দেওয়া। তানতাবী বলেন গুনাহের চিহ্নের কথা, ওজর দেখিয়ে মানুষ যা সরাতে চায়।"
+          },
+          {
+            "en": "The verse then uses a verb of its own, na'fu, We pardon. As the reflection on 2:52 tells, al-Qurtubi explains 'afw as erasing the sin, from the wind that wipes out a track. Set the two words side by side; the comparison is ours. Both are about a mark and its removal. The men were rubbing at the mark themselves, with a sentence about play. The verse takes that work out of their hands and speaks of the One who can do it. They are told to stop excusing. Nothing in these sixteen words tells them to stop repenting.",
+            "bn": "এরপর আয়াত আনে নিজের একটি ক্রিয়া, না'ফু: আমরা ক্ষমা করি। ২:৫২ আয়াতের আলোচনায় আছে, কুরতুবী 'আফওয়ের মানে বলেন গুনাহ মুছে দেওয়া, যেমন বাতাস পথের চিহ্ন মুছে দেয়। এই দুটি শব্দ পাশাপাশি রাখুন। তুলনাটা আমাদের নিজেদের। দুটোই দাগ আর দাগ তোলার কথা। লোকগুলো 'খেলছিলাম' বলে নিজেরাই দাগটা ঘষে তুলতে চাইছিল। আয়াত কাজটা তাদের হাত থেকে নিয়ে নেয়, আর বলে তাঁর কথা যিনি সত্যিই তা পারেন। তাদের ওজর থামাতে বলা হয়েছে। তওবা থামাতে বলা হয়েছে, এমন কিছু এই ষোলো শব্দের কোথাও নেই।"
+          },
+          {
+            "en": "So which excuse is turned away here? At-Tabari says: do not excuse yourselves with falsehood. Az-Zamakhshari too calls these excuses lying ones, and adds that they could do the men no good once their secret was out. None of the commentaries read here brings a hadith about excuses under this verse. An honest reason, or a plain apology to someone we have hurt, is a different thing from what those men brought. That distinction is our own.",
+            "bn": "তাহলে এখানে কোন ওজর ফিরিয়ে দেওয়া হলো? তাবারী বলেন: বাতিল কথা দিয়ে ওজর দিয়ো না। যামাখশারীও এসব ওজরকে মিথ্যা বলেন। তিনি আরও বলেন, গোপন কথা ফাঁস হয়ে যাওয়ার পর এতে তাদের কোনো লাভ নেই। এখানে পড়া কোনো তাফসীর এ আয়াতে ওজর নিয়ে কোনো হাদীস আনেনি। সত্যিকারের কারণ জানানো, কিংবা যাকে কষ্ট দিয়েছি তার কাছে সোজাসুজি মাফ চাওয়া, ওই লোকেরা যা এনেছিল তার থেকে আলাদা জিনিস। এই পার্থক্যটা আমাদের নিজেদের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After Which Belief?",
+          "bn": "কোন ঈমানের পরে?"
+        },
+        "p": [
+          {
+            "en": "You have disbelieved after your belief. If these were hypocrites, which belief is meant? Most of the commentaries read here answer: the belief they had shown. Ar-Razi reports this from al-Hasan. In Ibn 'Atiyya it is the faith they had claimed and spoken. Ibn 'Ashur hears a hint in the word your: it does not say after belief, but after that belief of yours. Al-Biqa'i leaves room for a difference between them. What their tongues had claimed was true from some and hypocrisy from others.",
+            "bn": "ঈমানের পর তোমরা কুফরী করেছ। এরা মুনাফিক হলে এখানে কোন ঈমানের কথা? এখানে পড়া বেশির ভাগ তাফসীরের জবাব: যে ঈমান তারা দেখিয়েছিল। রাযী এ মত আনেন হাসান বসরী থেকে। ইবন আতিয়্যার ভাষায়, যে ঈমানের দাবি তারা করেছিল আর মুখে বলেছিল। ইবন আশূর ইঙ্গিত পান 'তোমাদের' শব্দটায়। শুধু 'ঈমানের পর' বলা হয়নি, বলা হয়েছে তোমাদের সেই ঈমানের পর। বিকাঈ তাদের মধ্যে তফাতের জায়গা রাখেন। মুখে যে দাবি তারা করেছিল, কারও বেলায় তা ছিল সত্য, কারও বেলায় নিফাক।"
+          },
+          {
+            "en": "They differ over the moment too. Ibn Kathir and al-Muyassar say it was through the words in which they mocked. Ibn 'Ashur takes the past tense to mean that the disbelief was there before the mockery, and already known. As-Sa'di writes here that mocking Allah, His verses and His Messenger ﷺ is disbelief, and ar-Razi says the same of mocking the religion. We report this as what they wrote, in general terms, about the act. It is not a verdict on any person alive, and no reader can make one out of it.",
+            "bn": "কখন ঘটল, তা নিয়েও কথা দুরকম। ইবন কাসীর ও মুয়াসসার বলেন, যে কথায় তারা ঠাট্টা করেছিল, সেই কথার কারণেই। ইবন আশূর অতীতকালের ক্রিয়া থেকে বোঝেন, কুফর ছিল ঠাট্টারও আগে, আর তা জানাই ছিল। সা'দী এখানে লেখেন, আল্লাহ, তাঁর আয়াত ও তাঁর রাসূল ﷺ-কে নিয়ে ঠাট্টা করা কুফর। দ্বীন নিয়ে ঠাট্টার বেলায় রাযীও একই কথা বলেন। কাজটি সম্পর্কে সাধারণভাবে তাঁরা যা লিখেছেন, আমরা শুধু তা জানালাম। এটা জীবিত কোনো মানুষের উপর রায় নয়, আর কোনো পাঠক এ থেকে তেমন রায় বানিয়ে নিতে পারেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "We Pardon, or Pardon Is Given",
+          "bn": "ক্ষমা করি, নাকি ক্ষমা হয়"
+        },
+        "p": [
+          {
+            "en": "The second part is recited in two ways. 'Asim read na'fu and nu'adhdhib: if We pardon, We will punish. The others, says al-Baghawi, read both verbs in the passive: if a party is pardoned, another is punished. Al-Biqa'i says the passive draws the eye to the act itself, which is the great aim, and not to a particular doer. Our own note: on either reading, the pardon is not something the men could award themselves by explaining well.",
+            "bn": "আয়াতের দ্বিতীয় ভাগ দুই ভাবে পড়া হয়। আসিম পড়েছেন না'ফু ও নু'আযযিব: আমরা যদি ক্ষমা করি, আমরা শাস্তি দেব। বাগাভী বলেন, অন্য কারীরা দুটো ক্রিয়াই এমনভাবে পড়েছেন যাতে কর্তার উল্লেখ থাকে না: এক দলকে যদি ক্ষমা করা হয়, আরেক দলকে শাস্তি দেওয়া হবে। বিকাঈ বলেন, দ্বিতীয় কিরাআতে চোখ যায় কাজটার দিকেই, সেটাই বড় উদ্দেশ্য, নির্দিষ্ট কোনো কর্তার দিকে নয়। আমাদের নিজেদের একটা কথা: যেভাবেই পড়া হোক, ভালো করে বুঝিয়ে বলে এ ক্ষমা নিজেকে নিজে দেওয়ার উপায় তাদের ছিল না।"
+          },
+          {
+            "en": "The sentence hangs on an if. Ibn Kathir takes it to mean that not all of them will be pardoned, and that some must be punished. Ibn 'Ashur sees here a habit of the Qur'an: after a warning it brings good news for whoever wishes to repent, to remind him that his state can still be mended. The case of the hypocrites was a strange one, he says, so their good news came mixed with what was left of the warning.",
+            "bn": "বাক্যটা ঝুলে আছে একটা 'যদি'র উপর। ইবন কাসীর এর মানে করেন: তাদের সবাইকে ক্ষমা করা হবে না, কিছু লোকের শাস্তি হবেই। ইবন আশূর এখানে কুরআনের একটা রীতি দেখেন। সতর্ক করার পর কুরআন সুসংবাদ আনে তার জন্য, যে তওবা করতে চায়, যাতে সে মনে রাখে যে তার অবস্থা এখনো শোধরানো যায়। মুনাফিকদের অবস্থাটা ছিল অদ্ভুত, তিনি বলেন, তাই তাদের সুসংবাদের সঙ্গে সতর্কবাণীর রেশটুকুও মিশে রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why One Party, Not Both",
+          "bn": "দুই দলের তফাত কোথায়"
+        },
+        "p": [
+          {
+            "en": "What divided the two parties? As the reflection on 9:65 notes, at-Tabari records two explanations. In one, a party is pardoned for having objected to what the rest were saying. In the other the line is repentance: whoever repents is pardoned, and whoever leaves it is punished. As-Sa'di, al-Muyassar and at-Tantawi explain the verse by repentance, and Ibn al-Jawzi says where that comes from: We pardon a party by enabling them to repent. Abu Hayyan also gives a view that places both the pardon and the punishment in this world.",
+            "bn": "দুই দলকে কী আলাদা করল? ৯:৬৫ আয়াতের আলোচনায় যেমন আছে, তাবারী দুটি ব্যাখ্যা আনেন। একটিতে এক দল ক্ষমা পায়, কারণ অন্যদের কথায় তারা আপত্তি করেছিল। অন্যটিতে সীমারেখা হলো তওবা: যে তওবা করে সে ক্ষমা পায়, যে তা ছেড়ে দেয় সে শাস্তি পায়। সা'দী, মুয়াসসার ও তানতাবী আয়াতটি তওবা দিয়েই বোঝান। সেই তওবা কোত্থেকে আসে, তা বলেন ইবনুল জাওযী: আমরা এক দলকে ক্ষমা করি তাদের তওবার তাওফীক দিয়ে। আবু হাইয়ান আরেকটি মতও আনেন, তাতে ক্ষমা ও শাস্তি দুটোই এই দুনিয়ার।"
+          },
+          {
+            "en": "Ar-Razi reports another answer. There were three men, commentators said; two mocked and one laughed, and since laughing was the lighter fault, it was pardoned. A scholar he calls al-Qadi finds that far-fetched. The verse says of both parties that they had disbelieved, and pardon for this, he holds, comes only after repentance. So one party turned back and the other persisted. The passage then suggests that the man had held back from the worst of it, and that Allah guided him out. Hence its advice: whoever has waded into a wrong should strive to keep it small, hoping that Allah will turn to him in all of it.",
+            "bn": "রাযী আরও একটি জবাব আনেন। তাফসীরকারেরা বলেছেন, লোক ছিল তিনজন। দুজন ঠাট্টা করেছিল, একজন হেসেছিল। হাসির দোষটা হালকা, তাই তা মাফ হয়ে গেল। রাযী যাঁকে 'কাযী' বলেন, তাঁর কাছে কথাটা দূরবর্তী মনে হয়, কারণ আয়াতে দুই দলেরই কুফরীর কথা বলা হয়েছে, আর তাঁর মতে তওবার পরেই কেবল এর ক্ষমা হয়। কাজেই এক দল ফিরে এসেছে, আরেক দল জেদ ধরে থেকেছে। এরপর একটা সম্ভাবনার কথা আসে। লোকটি হয়তো সবচেয়ে খারাপ অংশটা থেকে নিজেকে আটকে রেখেছিলেন, আর আল্লাহ তাঁকে পথ দেখিয়ে বের করে আনলেন। সেখান থেকেই উপদেশ: কেউ অন্যায়ে নেমে পড়লে তা যেন যতটা পারে কম রাখার চেষ্টা করে। আশা করা যায়, আল্লাহ তার সবটুকুর তওবাই কবুল করবেন।"
+          },
+          {
+            "en": "The closing words give the ground for the punishment: because they were mujrimin, wrongdoers. Ar-Razi asks: if both parties shared in the wrong, how can it explain why only the second is punished? His answer is that the second party's wrong was heavier, and that it stayed and did not stop. As-Sa'di and az-Zamakhshari also read the word as persisting in hypocrisy, while Ibn Kathir and al-Baghawi tie it to the mockery itself. We notice ourselves that the verse gives a reason for the punishment and none for the pardon. On ar-Razi's answer, what shut the door was not having entered the wrong, but living on in it.",
+            "bn": "শেষ কথাগুলো শাস্তির কারণ জানায়: কারণ তারা ছিল মুজরিমীন, অপরাধী। রাযী প্রশ্ন তোলেন, অপরাধে তো দুই দলই শরিক ছিল, তাহলে শুধু দ্বিতীয় দলের শাস্তির কারণ সেটা হয় কী করে? তাঁর জবাব: দ্বিতীয় দলের অপরাধ ছিল আরও ভারী, আর তা থেকেই গেছে, থামেনি। সা'দী ও যামাখশারীও শব্দটিতে নিফাকে অটল থাকার কথা বোঝেন। ইবন কাসীর ও বাগাভী একে জোড়েন সেই ঠাট্টার সঙ্গেই। আমাদের নিজেদের চোখে পড়ে আরেকটা জিনিস: আয়াত শাস্তির কারণ বলে, ক্ষমার কোনো কারণ বলে না। রাযীর জবাব ধরলে দরজা বন্ধ হয়েছে অন্যায়ে একবার ঢোকার জন্য নয়, সেখানেই বাস করতে থাকার জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Man Called a Party",
+          "bn": "একজন মানুষ, শব্দটা 'দল'"
+        },
+        "p": [
+          {
+            "en": "Ta'ifa is a word for a group. Yet at-Tabari mentions that here a single man is meant, and al-Baghawi says the same. Can the language bear it? Az-Zajjaj, in ar-Razi, says the word is at root a number able to circle round a thing, and that one person may then be called by it. The reflection on 24:2 meets the same word in another setting.",
+            "bn": "তা'ইফা শব্দটা দলের জন্যই। অথচ তাবারী উল্লেখ করেন, এখানে একজন মাত্র মানুষ উদ্দেশ্য, বাগাভীও তা-ই বলেন। ভাষায় কি এটা চলে? রাযীতে যাজ্জাজের কথা আছে: শব্দটির মূলে আছে এতজন লোক, যারা কোনো কিছুকে ঘিরে ফেলতে পারে। পরে একজনকেও এ নামে ডাকা যায়। একই শব্দ অন্য প্রসঙ্গে এসেছে ২৪:২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Why say a party, if one man was meant? Two commentators offer reasons, and both are gentle. Ibn 'Ashur calls it a way of concealing him, and compares the Prophet's ﷺ words about people who set conditions not found in Allah's Book, where nobody is pointed out; the reflection on 5:1 quotes that hadith in one of its versions. Al-Biqa'i says that perhaps it honours the man, covers him, and brings good news that others would repent as well. On that view the word leaves room for others beside him.",
+            "bn": "একজনই যদি উদ্দেশ্য হন, 'দল' বলা কেন? দুজন তাফসীরকার কারণ খোঁজেন, আর দুটো কারণই কোমল। ইবন আশূর বলেন, এতে মানুষটিকে আড়াল করা হলো। তিনি তুলনা দেন নবী ﷺ-এর সেই কথার সঙ্গে, যেখানে তিনি এমন লোকদের কথা বলেন যারা আল্লাহর কিতাবে নেই এমন শর্ত জুড়ে দেয়, অথচ কাউকে দেখিয়ে দেন না। হাদীসটির একটি বর্ণনা উদ্ধৃত আছে ৫:১ আয়াতের আলোচনায়। বিকাঈ বলেন, হয়তো এতে তাঁকে সম্মান দেওয়া হলো, তাঁকে ঢেকে রাখা হলো, আবার অন্যদেরও তওবার সুসংবাদ দেওয়া হলো। এ ব্যাখ্যায় শব্দটা তাঁর পাশে অন্যদের জন্যও জায়গা রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pardoned, and Given a New Name",
+          "bn": "ক্ষমা, আর নতুন একটি নাম"
+        },
+        "p": [
+          {
+            "en": "The sources do not agree on the name this man had before, and nothing in the lesson hangs on it, so we leave it aside, as the reflection on 9:65 does. They differ about his state as well. Ibn 'Atiyya relays both views, a hypocrite who then truly repented, or a sincere Muslim who laughed along and did not object, and adds that on either view Allah pardoned him. A report in Ibn al-Jawzi has him swear that he said nothing and only laughed in surprise at what the others said.",
+            "bn": "মানুষটির আগের নাম নিয়ে সূত্রগুলো একমত নয়, আর এখানে যা শেখার আছে তা ওই নামের উপর নির্ভরও করে না। তাই ৯:৬৫ আয়াতের আলোচনার মতো এখানেও নামটি বাদ রাখা হলো। তিনি আগে কী ছিলেন, তা নিয়েও মতভেদ। ইবন আতিয়্যা দুটো মতই আনেন: তিনি মুনাফিক ছিলেন, পরে সত্যিকারের তওবা করেন; অথবা তিনি খাঁটি মুসলিমই ছিলেন, ওদের সঙ্গে হেসেছিলেন, আপত্তি করেননি। এরপর বলেন, যে মতই ধরা হোক, আল্লাহ তাঁকে ক্ষমা করেছেন। ইবনুল জাওযীর আনা এক বর্ণনায় তিনি কসম করে বলেন, তিনি কিছুই বলেননি, শুধু অন্যদের কথায় অবাক হয়ে হেসেছিলেন।"
+          },
+          {
+            "en": "What the reports do give is the name he took afterwards. Al-Qurtubi and Ibn 'Atiyya relate that he repented and was called 'Abd ar-Rahman, servant of the Most Merciful. His prayer, and how it ended at al-Yamama, are told in the reflection on 9:65. Ibn 'Ashur says that his Islam became good and that he was counted among the Companions. The commentaries give these reports without a grading. If they hold, he lived the rest of his life with Allah's mercy in his name.",
+            "bn": "পরে তিনি যে নাম নিয়েছিলেন, বর্ণনাগুলোতে তা আছে। কুরতুবী ও ইবন আতিয়্যা জানান, তিনি তওবা করেন আর তাঁর নাম হয় আবদুর রহমান, পরম দয়াময়ের বান্দা। তাঁর দোয়া, আর ইয়ামামায় তা কীভাবে পূর্ণ হলো, বলা আছে ৯:৬৫ আয়াতের আলোচনায়। ইবন আশূর বলেন, তাঁর ইসলাম সুন্দর হয়েছিল, আর তাঁকে সাহাবীদের মধ্যে গণ্য করা হতো। তাফসীরগুলো এসব বর্ণনার কোনো মান বলেনি। বর্ণনাগুলো ঠিক হলে, বাকি জীবন তিনি কাটিয়েছেন নামের ভেতর আল্লাহর রহমতের কথা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When an Old Joke Comes Back",
+          "bn": "পুরোনো ঠাট্টা মনে পড়লে"
+        },
+        "p": [
+          {
+            "en": "Someone may read this verse, remember a joke of their own from years ago, about prayer or about something holier, and be shaken. It would be untrue to call it nothing. But the verse was said to other men, and even with them it does not stop at you have disbelieved; it goes on to pardon. As-Sa'di, whose stern words were reported above, closes the same comment by saying that repentance is accepted from every sin, however great. A person who is ashamed of what they once said, and wants to be forgiven, has no reason here to despair. The door is open to them now.",
+            "bn": "এ আয়াত পড়তে গিয়ে কারও হয়তো বহু বছর আগের নিজের একটা ঠাট্টা মনে পড়ে যায়, নামায নিয়ে কিংবা আরও পবিত্র কিছু নিয়ে, আর বুকটা কেঁপে ওঠে। ওটা কিছুই ছিল না, এ কথা তাঁকে বললে সত্য বলা হবে না। তবে আয়াতটি বলা হয়েছিল অন্য কিছু লোককে, আর তাদের বেলাতেও 'তোমরা কুফরী করেছ' বলে তা থেমে যায় না, এগিয়ে যায় ক্ষমার কথায়। সা'দীর কঠিন কথাটা উপরে জানানো হয়েছে। সেই একই আলোচনা তিনি শেষ করেন এই বলে: গুনাহ যত বড়ই হোক, সব গুনাহের তওবা কবুল হয়। একসময় যা বলেছেন তা নিয়ে যিনি আজ লজ্জিত, যিনি ক্ষমা চান, এ আয়াতে তাঁর নিরাশ হওয়ার কিছু নেই। দরজা তাঁর জন্য এখনই খোলা।"
+          },
+          {
+            "en": "The same two words, la ta'tadhiru, are said in 9:94 to those who will bring excuses when the army comes home, and in 66:7 to those who disbelieved, on a Day when only recompense is left. Here, and this is our own observation, the verse that says them goes on to name a pardon. In 3:89, after almost the same charge, the door is opened in plain words: except those who repent after that and set things right. So while a person is alive the order can still be followed. Leave the excuse, then turn back.",
+            "bn": "লা তা'তাযিরূ, ঠিক এই দুটি শব্দ ৯:৯৪ আয়াতে বলা হয়েছে তাদের, সেনাদল ঘরে ফিরলে যারা ওজর নিয়ে আসবে। ৬৬:৭ আয়াতে বলা হয়েছে কাফিরদের, এমন এক দিনে যখন প্রতিদান পাওয়া ছাড়া আর কিছু বাকি নেই। আর এখানে, এটা আমাদের নিজেদের লক্ষ করা কথা, যে আয়াতে শব্দ দুটো আছে সেই আয়াতই এগিয়ে গিয়ে ক্ষমার নাম নেয়। ৩:৮৯ আয়াতে প্রায় একই অভিযোগের পর দরজা খুলে দেওয়া হয় স্পষ্ট কথায়: তবে তারা নয়, যারা এরপর তওবা করে আর শুধরে নেয়। তাই মানুষ যতদিন বেঁচে আছে, এ ক্রম মেনে চলা যায়। আগে ওজর ছাড়া, তারপর ফিরে আসা।"
+          },
+          {
+            "en": "That leaves me something small to do tonight. There is probably one sentence I have been explaining for years, to others or only to myself. I can stop explaining it. I can tell Allah what it was, without the word just, and ask Him to wipe out what I cannot. If it hurt someone, I can go to them without a speech. And the next time friends laugh at what should not be laughed at, I can do what one report says the pardoned man did, and object to some of it, while leaving their hearts to Allah.",
+            "bn": "এতে আজ রাতে করার মতো ছোট একটা কাজ আমার হাতে থাকে। হয়তো এমন একটা কথা আছে, বছরের পর বছর যার ব্যাখ্যা দিয়ে যাচ্ছি, অন্যদের কাছে, কিংবা শুধু নিজের কাছেই। সেই ব্যাখ্যা আমি থামাতে পারি। আল্লাহকে বলতে পারি আসলে কী বলেছিলাম, 'শুধু' শব্দটা বাদ দিয়ে। তারপর চাইতে পারি, আমি যা মুছতে পারি না তিনি তা মুছে দিন। কথাটায় কেউ কষ্ট পেয়ে থাকলে লম্বা ভূমিকা ছাড়াই তার কাছে যেতে পারি। আর বন্ধুরা আবার যখন এমন কিছু নিয়ে হাসবে যা হাসির নয়, তখন এক বর্ণনায় ক্ষমা পাওয়া মানুষটি যা করেছিলেন, আমিও তা করতে পারি: কিছু কথায় আপত্তি জানানো, আর তাদের অন্তরের হিসাব আল্লাহর উপর ছেড়ে দেওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "9:67": {
     "sections": [
       {
