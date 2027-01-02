@@ -4671,6 +4671,178 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "22:41": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Portrait After the Promise",
+          "bn": "ওয়াদার পরে একটি পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Alladhina in makkannahum fi al-ard: those who, if We give them a firm place in the land. The Arabic verse has seventeen words and opens with those who, which needs an owner. 22:39 spoke of leave given to people who had been wronged. 22:40 told how they were driven from their homes, and then promised that Allah will surely help whoever helps Him. The reflections there tell what was done to these people; this verse says what they do when they are given room.",
+            "bn": "আল্লাযীনা ইন মাক্কান্নাহুম ফিল আরদ: যাদেরকে আমি যমীনে শক্ত জায়গা দিলে। আরবীতে আয়াতটি সতেরো শব্দের, আর শুরু হয়েছে 'যারা' দিয়ে। কারা এই 'যারা', তা খুঁজতে হয় পেছনে। ২২:৩৯ আয়াতে ছিল মজলুম মানুষদের অনুমতি পাওয়ার কথা। ২২:৪০ জানিয়েছে তাদের ঘরছাড়া হওয়ার কথা, তারপর ওয়াদা করেছে: যে আল্লাহকে সাহায্য করে, আল্লাহ অবশ্যই তাকে সাহায্য করবেন। তাদের সঙ্গে কী করা হয়েছিল, তা ওই দুই আয়াতের আলোচনায় আছে। এ আয়াত বলে, জায়গা পেলে তারা নিজেরা কী করে।"
+          },
+          {
+            "en": "The grammarians looked for the owner in two places. Al-Qurtubi quotes az-Zajjaj: the word is accusative and goes back to whoever in the promise of 22:40. Al-Baghawi gives the sense of it from him: this is part of the description of those who help Allah. Others, al-Qurtubi says, make it genitive and join it to 22:39, leave is given to those who are being fought. At-Tabari also joins it to that verse.",
+            "bn": "ব্যাকরণবিদেরা সেই 'যারা'-র খোঁজ করেছেন দুই জায়গায়। কুরতুবী যাজ্জাজের কথা আনেন: শব্দটি নসবের অবস্থায় আছে, আর ফিরে যায় ২২:৪০ আয়াতের ওয়াদায় থাকা 'যে' শব্দের দিকে। বাগাভী তাঁর কাছ থেকেই কথাটার সারটুকু দেন: আল্লাহকে যারা সাহায্য করে, এ তাদেরই গুণের বর্ণনা। কুরতুবী জানান, অন্যেরা একে জরের অবস্থায় ধরে ২২:৩৯ আয়াতের সঙ্গে জোড়েন: যাদের সঙ্গে যুদ্ধ করা হচ্ছে তাদের অনুমতি দেওয়া হলো। তাবারীও একে ওই আয়াতের সঙ্গেই জোড়েন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an ties the verse to the people expelled from their homes at the start of 22:40. As-Sa'di follows the promise, and hears a test in it. This is the mark by which a helper of Allah is known, he says, and whoever claims to help Allah and His religion without having this description is not truthful. I can hold that mark up against my own claims. It gives me no seat from which to call someone else a liar.",
+            "bn": "মাআরিফুল কুরআন আয়াতটিকে জোড়ে ২২:৪০ আয়াতের শুরুতে বলা ঘরছাড়া মানুষদের সঙ্গে। সা'দী চলেন ওয়াদার সূত্র ধরে, আর এখানে তিনি একটা পরীক্ষা দেখতে পান। তাঁর কথায়, কে আল্লাহর সাহায্যকারী তা চেনার চিহ্ন এটাই। কেউ যদি দাবি করে সে আল্লাহকে আর তাঁর দীনকে সাহায্য করছে, অথচ এই গুণ তার মধ্যে নেই, তবে তার দাবি সত্য নয়। এ চিহ্ন দিয়ে আমি নিজের দাবিটা মেপে দেখতে পারি। অন্য কাউকে মিথ্যাবাদী বলার আসন এটা আমাকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Does the Placing",
+          "bn": "জায়গাটা কে দেন"
+        },
+        "p": [
+          {
+            "en": "Makkannahum has two parties in it, We and them. At-Tabari explains: if We settle them in the lands, so that they overcome the idolaters there, meaning the idolaters of Makkah. Al-Baghawi says: We help them against their enemy until they are established in the lands. As-Sa'di says: We give them possession of it and put them in charge, with nobody to contend with them or oppose them.",
+            "bn": "মাক্কান্নাহুম শব্দে দুটি পক্ষ আছে: আমি আর তারা। তাবারীর ব্যাখ্যা: আমি যদি তাদের জনপদে বসতি দিই, ফলে তারা সেখানকার মুশরিকদের উপর জয়ী হয়। এখানে তিনি মক্কার মুশরিকদের কথাই বলেছেন। বাগাভী বলেন: আমি তাদের শত্রুর বিরুদ্ধে সাহায্য করি, যতক্ষণ না তারা জনপদে প্রতিষ্ঠিত হয়। আর সা'দীর কথায়: আমি তাদের যমীনের মালিক বানাই, কর্তৃত্ব দিই, তাদের সঙ্গে টানাটানি বা বিরোধিতা করার কেউ থাকে না।"
+          },
+          {
+            "en": "In every one of these glosses the giver is Allah. The next step is our own observation. One verb in the sentence belongs to Him, and four belong to them: they keep up the prayer, they give zakah, they enjoin what is right, they forbid what is wrong. The first is a gift, and the four are the answer to it. Nothing in the wording counts the gift among their merits.",
+            "bn": "সব কটি ব্যাখ্যাতেই দাতা আল্লাহ। এর পরের কথাটা আমাদের নিজেদের লক্ষ করা। বাক্যে একটি কাজ তাঁর, চারটি কাজ তাদের: নামায কায়েম করা, যাকাত দেওয়া, সৎকাজের আদেশ, মন্দ কাজে নিষেধ। প্রথমটি দান, বাকি চারটি সেই দানের জবাব। দানটাকে তাদের কৃতিত্ব বলে গোনা হয়েছে, এমন কোনো শব্দ আয়াতে নেই।"
+          },
+          {
+            "en": "The Qur'an uses this verb for very different people, and the comparison is again ours. In 12:56 Allah establishes Yusuf (AS) in the land. In 6:6 He speaks of generations He had established on the earth more firmly than those being addressed, and then destroyed for their sins. So a strong position proves nothing by itself about the one who holds it. A prophet was given it, and so were people who came to ruin.",
+            "bn": "একেবারে ভিন্ন ধরনের মানুষের বেলায়ও কুরআন এই ক্রিয়া ব্যবহার করেছে। এ তুলনাও আমাদের নিজেদের। ১২:৫৬ আয়াতে আল্লাহ ইউসুফ (আঃ)-কে যমীনে প্রতিষ্ঠিত করেন। ৬:৬ আয়াতে বলা হয়েছে আগের যুগের এমন সব প্রজন্মের কথা, যাদের তিনি শ্রোতাদের চেয়েও শক্ত করে যমীনে বসিয়েছিলেন, তারপর তাদের গুনাহের কারণে ধ্বংস করেছেন। শক্ত অবস্থান তাই একা কারও সম্পর্কে কিছু প্রমাণ করে না। একজন নবী তা পেয়েছেন, আবার ধ্বংস হয়ে যাওয়া মানুষও পেয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Generation, or All After",
+          "bn": "এক প্রজন্ম, নাকি পরের সবাই"
+        },
+        "p": [
+          {
+            "en": "Who are they? At-Tabari says the Companions of the Messenger of Allah ﷺ, and Qatada says the same in al-Qurtubi and al-Baghawi. From Ibn 'Abbas (RA), al-Qurtubi carries a wider circle: the Emigrants, the Helpers, and those who followed them in doing good. Alongside the genitive reading he also records, with no name attached, that they are four of the Companions, and that there were none but them in the land. He does not say who the four are.",
+            "bn": "তারা কারা? তাবারী বলেন, আল্লাহর রাসূল ﷺ-এর সাহাবীরা। কুরতুবী ও বাগাভীতে কাতাদাও একই কথা বলেন। ইবন আব্বাস (রাঃ) থেকে কুরতুবী আরও বড় একটা পরিধির কথা আনেন: মুহাজির, আনসার, আর যারা নেক আমলে তাঁদের অনুসরণ করেছেন। জরের পাঠের সঙ্গে তিনি কারও নাম না নিয়ে আরেকটি মতও লেখেন: তাঁরা সাহাবীদের মধ্যে চারজন, যমীনে তাঁরা ছাড়া আর কেউ ছিল না। এই চারজন কারা, তিনি তা বলেন না।"
+          },
+          {
+            "en": "Other early voices do not stop at one generation. 'Ikrima says they are the people of the five prayers. Al-Hasan says they are this community, who keep up the prayer when Allah gives them victory. Ibn Abi Najih says the verse means those who govern. Abu al-'Aliya is reported in two ways: al-Qurtubi places him beside al-Hasan, while in Ibn Kathir he says they were the Companions of Muhammad ﷺ.",
+            "bn": "প্রথম যুগের অন্য কয়েকজন একটি প্রজন্মে থামেন না। ইকরিমা বলেন, তারা পাঁচ ওয়াক্ত নামাযের মানুষ। হাসান বলেন, তারা এই উম্মত, আল্লাহ তাদের বিজয় দিলে তারা নামায কায়েম করে। ইবন আবী নাজীহের মতে এখানে শাসকদের কথা বলা হয়েছে। আবুল আলিয়ার কথা এসেছে দুই রকমে। কুরতুবী তাঁকে রাখেন হাসানের পাশে, আর ইবন কাসীরে তিনি বলেন, তাঁরা মুহাম্মাদ ﷺ-এর সাহাবী।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the verse as news given in advance. By its account the verse came soon after the Hijra, when Muslims ruled nowhere, and was fulfilled in the first four caliphs and the Emigrants. Citing Ruh al-Ma'ani, it says many scholars see evidence here that the rule of those four fulfilled Allah's promise and accorded with His will. It then adds that the Qur'an's general words are not confined to one setting. These answers are not the same, and this article does not choose among them. The reflection on 24:55 sets out a similar disagreement.",
+            "bn": "মাআরিফুল কুরআন আয়াতটিকে পড়ে আগাম খবর হিসেবে। এ তাফসীরের মতে আয়াতটি নাযিল হয় হিজরতের অল্প পরে, যখন কোথাও মুসলিমদের শাসন ছিল না, আর খবরটি সত্য হয়েছে প্রথম চারজন খলীফা ও মুহাজিরদের মধ্যে। রূহুল মাআনীর সূত্রে এটি জানায়, বহু আলেম এখানে প্রমাণ দেখেন যে ওই চারজনের শাসনে আল্লাহর ওয়াদা পূর্ণ হয়েছে, আর তা ছিল তাঁর ইচ্ছা অনুযায়ী। এরপর যোগ করে, কুরআনের ব্যাপক শব্দ কোনো একটি পরিস্থিতিতে আটকে থাকে না। এ উত্তরগুলো এক নয়, আর এ লেখা কোনোটি বেছে নিচ্ছে না। এ রকম আরেকটি মতভেদ ২৪:৫৫ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praised Ahead of the Deed",
+          "bn": "কাজের আগেই প্রশংসা"
+        },
+        "p": [
+          {
+            "en": "From Ibn Abi Hatim, Ibn Kathir brings the words of 'Uthman ibn 'Affan (RA), who says of the verse: it came down about us. We were driven from our homes without right, only because we said our Lord is Allah. Then we were given a place in the land, and we kept up the prayer, gave zakah, enjoined what is right and forbade what is wrong. So it is for me and my companions, he says. Ibn Kathir adds no grading.",
+            "bn": "ইবন আবী হাতিমের সূত্রে ইবন কাসীর উসমান ইবন আফফান (রাঃ)-এর কথা আনেন। তিনি বলেন, আয়াতটি নাযিল হয়েছে আমাদের ব্যাপারে। আমাদের অন্যায়ভাবে ঘর থেকে বের করে দেওয়া হয়েছিল, শুধু এ জন্য যে আমরা বলেছিলাম আমাদের রব আল্লাহ। তারপর যমীনে আমাদের জায়গা দেওয়া হলো, আর আমরা নামায কায়েম করলাম, যাকাত দিলাম, সৎকাজের আদেশ দিলাম, মন্দ কাজে নিষেধ করলাম। তাই এ আয়াত আমার ও আমার সঙ্গীদের জন্য। ইবন কাসীর বর্ণনাটির মান সম্পর্কে কিছু বলেননি।"
+          },
+          {
+            "en": "Ma'arif relays another remark from 'Uthman (RA) about the verse, naming no chain for it: it is praise before the trial. Allah, it explains, praised these people before they had done the deeds they are praised for. It came with an if at the front. Our own thought on that: it gave its first hearers something to live up to, not something to rest on.",
+            "bn": "আয়াতটি নিয়ে উসমান (রাঃ)-এর আরেকটি কথা আনে মাআরিফুল কুরআন, কোনো সনদ উল্লেখ না করে: এ হলো পরীক্ষার আগেই প্রশংসা। ব্যাখ্যায় বলে, যে কাজের জন্য এ প্রশংসা, তা করার আগেই আল্লাহ এই মানুষদের প্রশংসা করেছেন। তার শুরুতেই একটা 'যদি' আছে। এ থেকে আমাদের নিজেদের একটা ভাবনা: প্রথম শ্রোতারা এতে পেয়েছিলেন যোগ্য হয়ে ওঠার তাগিদ, হাত গুটিয়ে বসে থাকার সুযোগ নয়।"
+          },
+          {
+            "en": "Ad-Dahhak heard the if as a term of contract. It is a condition, he says, which Allah, Mighty and Majestic, has set upon whoever He gives rule. Al-Qurtubi comments, and this is good. Ma'arif takes the same saying as an instruction to everyone who is granted power and authority. Read like this, the verse also asks something of whoever holds power later.",
+            "bn": "দাহহাক ওই 'যদি'-কে শুনেছেন চুক্তির শর্ত হিসেবে। তিনি বলেন, এ এমন এক শর্ত, যা মহান আল্লাহ আরোপ করেছেন তার উপর, যাকে তিনি রাজত্ব দিয়েছেন। কুরতুবীর মন্তব্য: কথাটি সুন্দর। মাআরিফুল কুরআন একই কথাকে নেয় ক্ষমতা ও কর্তৃত্ব পাওয়া প্রত্যেকের প্রতি নির্দেশ হিসেবে। এভাবে পড়লে পরে যার হাতেই ক্ষমতা আসে, তার কাছেও আয়াতটির দাবি আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First the Prayer, Then the Purse",
+          "bn": "আগে নামায, তারপর টাকার থলে"
+        },
+        "p": [
+          {
+            "en": "Aqamu as-salah: they keep up the prayer. At-Tabari says they obeyed Allah and kept it with its limits. As-Sa'di lists its times, limits, pillars and conditions, on Fridays and in congregation. Of everything a people might do with new ground under their feet, this is what the verse names first. A place in the land becomes, before anything else, a place to stand before Allah.",
+            "bn": "আকামুস সালাত: তারা নামায কায়েম করে। তাবারী বলেন, তারা আল্লাহর আনুগত্য করেছে, আর নামায আদায় করেছে তার সীমারেখা মেনে। সা'দী একে একে বলেন ওয়াক্ত, সীমা, রুকন আর শর্তের কথা, জুমুআয় ও জামাআতে। পায়ের নিচে নতুন মাটি পেলে মানুষ কত কিছুই তো করতে পারে। আয়াত সবার আগে বলেছে নামাযের কথা। যমীনে পাওয়া জায়গাটা প্রথমেই হয়ে ওঠে আল্লাহর সামনে দাঁড়ানোর জায়গা।"
+          },
+          {
+            "en": "Wa-atawu az-zakah: and they give zakah. At-Tabari explains that they gave the zakah of their wealth to those for whom Allah appointed it. As-Sa'di sees two layers in it: the zakah they themselves owe in particular, and that of the people in their care in general, delivered to those entitled to it. He mentions their own share first, before anyone else's.",
+            "bn": "ওয়া আতাউয যাকাত: আর যাকাত দেয়। তাবারীর ব্যাখ্যা: আল্লাহ যাদের জন্য যাকাত ঠিক করে দিয়েছেন, নিজেদের সম্পদের যাকাত তারা তাদের হাতে দিয়েছে। সা'দী এখানে দুটি স্তর দেখেন। একটি বিশেষভাবে তাদের নিজেদের যাকাত, অন্যটি সাধারণভাবে তাদের অধীন মানুষের, আর তা পৌঁছায় হকদারদের কাছে। অন্যের আগে নিজেদের অংশের কথাই তিনি বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Call People Towards",
+          "bn": "মানুষকে তারা কোন দিকে ডাকে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains al-ma'ruf here as calling people to Allah's oneness, to obeying Him, and to what the people of faith recognise; al-munkar is associating partners with Allah and disobeying Him. Through ar-Rabi' ibn Anas he relays Abu al-'Aliya: their enjoining was a call to sincerity towards Allah alone, and their forbidding was against worshipping idols and Satan. Whoever calls to Allah, from among all people, has enjoined what is right.",
+            "bn": "তাবারীর ব্যাখ্যায় এখানে মা'রূফ হলো মানুষকে আল্লাহর তাওহীদের দিকে, তাঁর আনুগত্যের দিকে, আর ঈমানদাররা যাকে ভালো বলে চেনে তার দিকে ডাকা। মুনকার হলো আল্লাহর সঙ্গে শরীক করা আর তাঁর নাফরমানি। রাবী ইবন আনাসের সূত্রে তিনি আবুল আলিয়ার কথা আনেন: তাদের আদেশ ছিল একমাত্র আল্লাহর প্রতি ইখলাসের ডাক, আর তাদের নিষেধ ছিল মূর্তি ও শয়তানের ইবাদত থেকে। সব মানুষের মধ্যে যে-ই আল্লাহর দিকে ডাকে, সে সৎকাজের আদেশ দিয়েছে।"
+          },
+          {
+            "en": "As-Sa'di draws it wide: every good that the Law and reason know as good, whether it is owed to Allah or to people. As-Sa'di adds whatever the work cannot be done without, such as learning and teaching, and people assigned to it. What he says there about compelling and penalties concerns those who hold authority, and is not taken up here.",
+            "bn": "সা'দী পরিধিটা বড় করে দেখেন: শরীয়ত ও বিবেক যাকে ভালো বলে জানে তার সবই এর মধ্যে, তা আল্লাহর হক হোক বা মানুষের হক। যা ছাড়া এ কাজ চলে না, সা'দী সেগুলোও যোগ করেন, যেমন শেখা ও শেখানো, আর এ কাজে নিযুক্ত মানুষ। বাধ্য করা ও শাস্তি নিয়ে সেখানে তিনি যা বলেন, তা কর্তৃত্ব যাদের হাতে তাদের বিষয়, এখানে তা তোলা হচ্ছে না।"
+          },
+          {
+            "en": "On whom does the duty fall? Al-Qurtubi quotes Sahl ibn 'Abdullah: on the ruler, and on the scholars who come to him. In Sahl's view it is not for the people to command the ruler, since the duty already binds him, nor to command the scholars, since the proof already stands against them. That is one scholar's view, recorded under his name, not a ruling given here. How far this duty reaches each believer is set out, with its sides and its limits, in the reflection on 3:104.",
+            "bn": "দায়িত্বটা কার উপর? কুরতুবী সাহল ইবন আবদুল্লাহর কথা আনেন: শাসকের উপর, আর সেই আলেমদের উপর যাঁরা তাঁর কাছে যান। সাহলের মতে শাসককে আদেশ দেওয়া মানুষের কাজ নয়, কারণ দায়িত্বটা আগে থেকেই তাঁর উপর আছে। আলেমদের আদেশ দেওয়াও নয়, কারণ দলিল তাঁদের উপর আগেই প্রতিষ্ঠিত। এটি একজন আলেমের মত, তাঁর নামেই লেখা, এখানে দেওয়া কোনো হুকুম নয়। এ দায়িত্ব প্রত্যেক মুমিনের কাছে কতটা পৌঁছায়, তার নানা মত ও সীমা ৩:১০৪ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not on the Governor Alone",
+          "bn": "দায় শুধু শাসকের একার নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir carries a different emphasis. As-Sabah ibn Suwada al-Kindi heard 'Umar ibn 'Abd al-'Aziz recite the opening of this verse in a sermon and say that it is not upon the governor alone, but upon the governor and the governed. Then he told the people what they are owed: that the governor hold them to Allah's rights upon them, that he take from some of them what is due to others, and that he guide them to what is straightest, as far as he is able.",
+            "bn": "ইবন কাসীর যে কথা আনেন, তার জোরটা অন্য জায়গায়। সাবাহ ইবন সুওয়াদা আল-কিনদী শুনেছেন, উমর ইবন আবদুল আযীয খুতবায় এ আয়াতের শুরুটা পড়ে বললেন, এ দায়িত্ব শুধু শাসকের উপর নয়, শাসক আর শাসিত দুজনেরই উপর। তারপর তিনি মানুষকে জানালেন তাদের কী পাওনা: আল্লাহর যে হক তাদের উপর আছে, শাসক সে বিষয়ে তাদের জবাবদিহি করবেন, একজনের কাছ থেকে আরেকজনের হক আদায় করে দেবেন, আর সাধ্যমতো তাদের সবচেয়ে সোজা পথটা দেখাবেন।"
+          },
+          {
+            "en": "The governor is owed something too, he went on: an obedience that is not wrung out of people, not given with resentment, and not one thing in private and another in public. This is a sermon and not a hadith of the Prophet ﷺ, and Ibn Kathir passes it on without a grading. It settles nothing here about what anyone owes a government today.",
+            "bn": "এরপর তিনি বললেন শাসকের পাওনার কথা: এমন আনুগত্য, যা জোর করে আদায় করা নয়, মনে বিরক্তি চেপে দেওয়া নয়, আর গোপনে এক রকম প্রকাশ্যে আরেক রকম নয়। এটি একটি খুতবা, নবী ﷺ-এর হাদীস নয়। ইবন কাসীর এর মান সম্পর্কেও কিছু বলেননি। আজকের কোনো সরকারের কাছে কার কী দায়, এখানে তা এ দিয়ে ঠিক করা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sweet Start, a Hard Weaning",
+          "bn": "শুরুটা মিষ্টি, ছাড়াটা কঠিন"
+        },
+        "p": [
+          {
+            "en": "The commentaries read here attach no hadith of the Prophet ﷺ to this verse. A general one, not tied to it, can stand beside it. Al-Bukhari (7148) records from Abu Hurayra (RA) that the Prophet ﷺ said: \"You people will be keen to have the authority of ruling which will be a thing of regret for you on the Day of Resurrection. What an excellent wet nurse it is, yet what a bad weaning one it is!\"",
+            "bn": "এখানে পড়া তাফসীরগুলো এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জোড়েনি। পাশে রাখার মতো একটি সাধারণ হাদীস আছে, তবে তা এ আয়াত নিয়ে বলা নয়। বুখারী (৭১৪৮) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: \"তোমরা শাসনক্ষমতা পেতে লালায়িত হবে, আর কিয়ামতের দিন তা হবে আফসোসের কারণ। দুধ খাওয়ানোর সময় সে কতই না ভালো, আর দুধ ছাড়ানোর সময় কতই না মন্দ!\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Al-Bukhari then notes another chain that gives it as Abu Hurayra's own saying. As we read the image, power feeds whoever holds it, and one day it is taken away. Others were told similar things, and the reflections on 4:58, 12:55 and 12:56 quote them; 66:6 has the hadith in which everyone is a shepherd.",
+            "bn": "এরপর বুখারী আরেকটি সনদের কথা জানান, যেখানে এটি আবু হুরায়রার নিজের কথা হিসেবে এসেছে। ছবিটা আমরা এভাবে পড়ি: ক্ষমতা যার হাতে থাকে তাকে সে খাওয়ায়, তারপর একদিন তা সরিয়ে নেওয়া হয়। এ ধরনের কথা অন্যদেরও বলা হয়েছিল। ৪:৫৮, ১২:৫৫ ও ১২:৫৬ আয়াতের আলোচনায় সেগুলো আছে, আর ৬৬:৬ আয়াতে আছে সেই হাদীস, যেখানে প্রত্যেকেই একজন রাখাল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Kingship Handed Back",
+          "bn": "সব রাজত্ব যেখানে ফিরে যায়"
+        },
+        "p": [
+          {
+            "en": "Wa-lillahi 'aqibatu al-umur: and to Allah belongs the outcome of all matters. At-Tabari reads it as their return to Him for reward and punishment in the Hereafter. Al-Baghawi says every kingship but His will come to nothing, and matters will return to Him with no one to contest or claim them. Ibn Kathir places the close of 28:83 beside it, and relays Zayd ibn Aslam: with Allah is the reward for what they did.",
+            "bn": "ওয়া লিল্লাহি আকিবাতুল উমূর: সব বিষয়ের শেষ পরিণাম আল্লাহরই। তাবারীর পাঠে এর মানে, আখিরাতে সওয়াব ও শাস্তির জন্য সব কিছু তাঁর কাছেই ফিরবে। বাগাভী বলেন, তাঁর রাজত্ব ছাড়া সব রাজত্ব বাতিল হয়ে যাবে, সব বিষয় ফিরবে তাঁর কাছে, টানাটানি বা দাবি করার কেউ থাকবে না। ইবন কাসীর এর পাশে রাখেন ২৮:৮৩ আয়াতের শেষ অংশ, আর যায়দ ইবন আসলামের কথা আনেন: তারা যা করেছে তার সওয়াব আল্লাহর কাছে।"
+          },
+          {
+            "en": "As-Sa'di draws two endings: good for a ruler who carried out Allah's command, and blameworthy for whoever overbore people and set up his own desire, even if he ruled for a time. The verse names no state, party, ruler or movement, past or present, and nobody may use it to crown or condemn any of them, or as a weapon in quarrels over the first generations. Enjoining right is not leave for private force. It licenses nothing against any living person or community.",
+            "bn": "সা'দী দুটি পরিণামের কথা বলেন। যে শাসক আল্লাহর হুকুম কায়েম করেছে, তার পরিণাম ভালো। যে মানুষের উপর জবরদস্তি করেছে আর নিজের খেয়ালখুশি চালিয়েছে, কিছুদিন রাজত্ব পেলেও তার পরিণাম নিন্দনীয়। আয়াতটি অতীতের বা আজকের কোনো রাষ্ট্র, দল, শাসক বা আন্দোলনের নাম নেয় না। এ দিয়ে কাউকে মহিমান্বিত বা দোষী করা যায় না, প্রথম প্রজন্মগুলো নিয়ে বিবাদের হাতিয়ারও এটি নয়। সৎকাজের আদেশ মানে নিজের হাতে জোর খাটানোর অনুমতি নয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না।"
+          },
+          {
+            "en": "For most of us the land is small: a household, a shop floor, a classroom. The order of the verse still works there. Is my own prayer standing? Have I paid what I owe before asking others for theirs? Do the people under me hear good from me, or only orders? A person with nobody under them can still pray and say a good word. Whoever failed in a trust can return what is owed, ask forgiveness and begin again with the prayer. O Allah, whatever You place in my hands, let me answer it with these four, and make its end good when it returns to You.",
+            "bn": "আমাদের বেশির ভাগ মানুষের যমীন ছোট: একটা সংসার, একটা দোকান, একটা শ্রেণিকক্ষ। আয়াতের ক্রমটা সেখানেও কাজ করে। আমার নিজের নামায কি ঠিক আছে? অন্যের কাছে পাওনা চাওয়ার আগে আমার দেনা কি শোধ করেছি? আমার অধীনে যারা আছে, তারা কি আমার কাছ থেকে ভালো কথা শোনে, নাকি শুধু হুকুম? যার অধীনে কেউ নেই, সে-ও নামায পড়তে পারে, একটা ভালো কথা বলতে পারে। যে কোনো আমানতে ব্যর্থ হয়েছে, সে পাওনা ফিরিয়ে দিতে পারে, ক্ষমা চাইতে পারে, আবার নামায দিয়ে শুরু করতে পারে। হে আল্লাহ, আপনি আমার হাতে যা-ই দিন, এই চারটি কাজ দিয়ে তার জবাব দেওয়ার তাওফীক দিন। আর যখন তা আপনার কাছে ফিরবে, তার পরিণাম সুন্দর করে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "22:42": {
     "sections": [
       {

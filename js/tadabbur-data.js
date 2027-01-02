@@ -81497,6 +81497,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep the work in your hands fit to be interrupted: trade honestly, settle what you owe, and pray on time, for the Day may begin on an ordinary one.",
     "lessonBn": "হাতের কাজ এমন রাখুন, যেন যেকোনো মুহূর্তে থেমে গেলেও লজ্জা না থাকে। সৎভাবে লেনদেন করুন, দেনা মেটান, সময়মতো নামায পড়ুন। সেই দিনটি শুরু হতে পারে খুব সাধারণ কোনো দিনেই।"
+  },
+  "22:41": {
+    "reflectionEn": "Most of us keep a quiet list of what we would do if we were in charge. This verse has a list too, and it opens in a place I might not expect: they stand in prayer, they give what is due, then they call to what is right and away from what is wrong. Allah gives the firm place; the four deeds are their answer. The place itself is not what they are praised for. I may never hold an office, yet something has been put into my hands: a home, a class, a small team, a younger brother who listens to me. What did I do first when it came? And when it goes back, as every matter does, what of it will I find with Allah?",
+    "reflectionBn": "আমার হাতে ক্ষমতা থাকলে কী কী করতাম, তার একটা তালিকা অনেকেরই মনে মনে তৈরি থাকে। এ আয়াতেও তালিকা আছে, তবে শুরুটা আমার হিসাবের সঙ্গে নাও মিলতে পারে: তারা নামাযে দাঁড়ায়, যার যা পাওনা তা দেয়, তারপর ভালোর দিকে ডাকে আর মন্দ থেকে ফেরায়। শক্ত জায়গাটা দেন আল্লাহ, আর চারটি কাজ হলো তাদের জবাব। প্রশংসা তাই জায়গা পাওয়ার জন্য নয়। আমি হয়তো কোনোদিন কোনো পদে বসব না। তবু আমার হাতেও কিছু দেওয়া আছে: একটা সংসার, একটা ক্লাস, ছোট একটা দল, কিংবা আমার কথা শোনে এমন এক ছোট ভাই। হাতে আসার পর প্রথম কোন কাজটা করেছি? আর সব বিষয়ের মতো এটাও যখন আল্লাহর কাছে ফিরে যাবে, তখন তাঁর কাছে এর কী জমা পাব?",
+    "pointsEn": [
+      "What has Allah put in my charge right now, and what was the first thing I did with it?",
+      "When life became easier for me, did my prayer grow steadier or did it slip?",
+      "Is there someone whose due is still sitting with me while I give others advice?",
+      "Do I call people to what is right so that they benefit, or so that I am obeyed?",
+      "If what I am in charge of were taken back tonight, what would I wish I had done with it?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে আল্লাহ আমার দায়িত্বে কী রেখেছেন, আর তা হাতে পেয়ে সবার আগে আমি কী করেছি?",
+      "জীবন যখন একটু সহজ হলো, আমার নামায কি আরও মজবুত হয়েছে, নাকি ঢিলে হয়ে গেছে?",
+      "অন্যকে উপদেশ দিচ্ছি, অথচ কারও পাওনা কি এখনো আমার কাছে পড়ে আছে?",
+      "মানুষকে ভালোর দিকে ডাকি কি তাদের উপকারের জন্য, নাকি লোকে আমার কথা মানুক সেই জন্য?",
+      "আমার দায়িত্বে যা আছে, আজ রাতেই যদি তা ফিরিয়ে নেওয়া হয়, কোন কাজটা করিনি বলে আফসোস হবে?"
+    ],
+    "lessonEn": "Any place Allah gives you is a duty before it is an honour. Answer it with prayer, with what you owe others, and with calling to good, for its outcome returns to Him.",
+    "lessonBn": "আল্লাহ আপনাকে যে জায়গাই দিন, তা সম্মানের আগে দায়িত্ব। নামায দিয়ে, অন্যের পাওনা দিয়ে আর ভালোর দিকে ডেকে তার জবাব দিন, কারণ এর শেষ পরিণাম তাঁরই কাছে।"
   }
 };
 
