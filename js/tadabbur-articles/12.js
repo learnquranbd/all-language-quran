@@ -7799,6 +7799,174 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:59": {
+    "sections": [
+      {
+        "h": {
+          "en": "Camels Ready, One Request Left",
+          "bn": "উট তৈরি, বাকি একটি অনুরোধ"
+        },
+        "p": [
+          {
+            "en": "Wa-lamma jahhazahum bi-jahazihim: and when he had furnished them with their supplies. In 12:58 the brothers came in to Yusuf (AS), and he knew them while they did not know him. This verse picks the story up when their loads are ready. He then tells them three things: bring me a brother of yours from your father, see that I give full measure, and see that I am the best of hosts. The condition that follows belongs to 12:60.",
+            "bn": "ওয়ালাম্মা জাহহাযাহুম বিজাহাযিহিম: আর যখন তিনি তাদের রসদ গুছিয়ে দিলেন। ১২:৫৮ আয়াতে ভাইয়েরা ইউসুফ (আঃ)-এর সামনে এসেছিল। তিনি তাদের চিনেছিলেন, তারা তাঁকে চেনেনি। এ আয়াতে কাহিনি আবার শুরু হয় তাদের বোঝা তৈরি হয়ে যাওয়ার পর। এবার তিনি তাদের তিনটি কথা বলেন: বাবার দিক থেকে তোমাদের যে এক ভাই আছে তাকে আনো, দেখো আমি পুরো মাপে দিই, আর দেখো আমি সবচেয়ে ভালো মেহমানদার। এর পরের শর্তটি ১২:৬০ আয়াতের বিষয়।"
+          },
+          {
+            "en": "Al-Qurtubi explains the verb: you say jahhaztu of a group when you take on the trouble of their travel supplies. A bride's jahaz is what she needs when she is brought to her husband, and in this verse, he says, the jahaz is the food they had obtained from him. Ibn Kathir puts the clause simply: he gave them their measure in full and loaded their loads for them.",
+            "bn": "ক্রিয়াটির মানে কুরতুবী খুলে বলেন: কোনো দলের সফরের রসদ জোগাড়ের কষ্টটা নিজে নিলে বলা হয় জাহহাযতু। কনের জাহায হলো স্বামীর ঘরে যাওয়ার সময় তার যা যা লাগে। তাঁর মতে এ আয়াতে জাহায মানে সেই খাদ্য, যা তারা ইউসুফ (আঃ)-এর কাছ থেকে সংগ্রহ করেছিল। ইবন কাসীর সহজ করে বলেন: তিনি তাদের পুরো মাপে দিলেন আর তাদের বোঝা বাহনে তুলে দিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Measured Like Everyone Else",
+          "bn": "সবার জন্য যে মাপ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di notices how ordinary the transaction was: he measured for them as he used to measure for others. It was part of his good management, as-Sa'di adds, that no one was given more than a camel's load. At-Tabari says he loaded each man's camel until it was heavy with food, and al-Baghawi that he loaded one camel for each, by their number. The rationing itself is told in the reflection on 12:58.",
+            "bn": "লেনদেনটা কত সাধারণ ছিল, সা'দী তা লক্ষ করেন: অন্যদের যেভাবে মেপে দিতেন, তাদেরও সেভাবেই মেপে দিলেন। তিনি আরও বলেন, কাউকে এক উট-বোঝাইয়ের বেশি না দেওয়াটা ছিল ইউসুফ (আঃ)-এর সুন্দর ব্যবস্থাপনার অংশ। তাবারী বলেন, প্রত্যেকের উট তিনি খাদ্যে ভারী করে বোঝাই করে দেন। বাগাভীর কথায়, মাথা গুনে প্রত্যেকের জন্য একটি করে উট বোঝাই। এই বণ্টনব্যবস্থার কথা ১২:৫৮ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "One detail is told in different ways. As-Suddi, in al-Qurtubi, counts ten men and eleven camels: we have a brother who stayed behind, they said, and his camel is with us. Tantawi, in al-Wasit, relays a report that they asked for something beyond their number on his account, that Yusuf (AS) gave it, and that he then required them to bring him. Ibn Ishaq, in at-Tabari, places the extra load ahead of them instead: bring him, and I will add another camel for you. The verse itself counts no camels.",
+            "bn": "একটি খুঁটিনাটি নিয়ে বর্ণনাগুলো এক নয়। কুরতুবীর আনা সুদ্দীর বর্ণনায় মানুষ ১০ জন, উট ১১টি। তারা বলেছিল, আমাদের এক ভাই আসেনি, তার উটটা আমাদের সঙ্গে আছে। তানতাবী তাঁর আল-ওয়াসীত তাফসীরে একটি বর্ণনা আনেন: সেই ভাইয়ের জন্য তারা নিজেদের সংখ্যার চেয়ে বেশি কিছু চায়, ইউসুফ (আঃ) তা দেন, তারপর ভাইটিকে আনার শর্ত দেন। তাবারীর আনা ইবন ইসহাকের বর্ণনায় বাড়তি বোঝাটা বরং সামনের জন্য তোলা: তাকে আনো, তোমাদের আরেকটি উট বোঝাই করে দেব। আয়াত নিজে কোনো উট গোনে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Talk Behind the Request",
+          "bn": "অনুরোধের আগের কথাবার্তা"
+        },
+        "p": [
+          {
+            "en": "How does he come to ask for a brother nobody in the scene has mentioned? Tantawi answers from the wording. The request implies that a varied conversation had passed between them, from which he learned that they had a brother who had not come. Had he asked the moment he recognised them, they would have sensed that he knew them, and he did not want that. As-Sa'di says he had asked about their circumstances and they told him of a brother with his father.",
+            "bn": "দৃশ্যে যে ভাইয়ের নামই কেউ তোলেনি, তিনি তার কথা বললেন কী করে? তানতাবী জবাব খোঁজেন শব্দের ভেতরেই। এ অনুরোধ থেকে বোঝা যায়, দুই পক্ষে নানা বিষয়ে কথা হয়েছিল, আর তাতেই তিনি জানতে পারেন যে তাদের এক ভাই আসেনি। চেনার সঙ্গে সঙ্গেই এ কথা বললে তারা টের পেত যে তিনি তাদের চেনেন, আর তিনি তা চাননি। সা'দী বলেন, তিনি তাদের খোঁজখবর নিয়েছিলেন, তখন তারা জানায় বাবার কাছে তাদের এক ভাই আছে।"
+          },
+          {
+            "en": "The reflection on 12:58 gives as-Suddi's version of that talk. Al-Qurtubi also has one from Ibn 'Abbas (RA), in which Yusuf (AS) speaks through an interpreter. Your language and dress are not ours, so perhaps you are spies. By Allah, we are not; we are sons of one father, an old and truthful man. We were twelve; one went into the wilderness and perished, and the other is with our father. Who knows that you are truthful? No one here knows us. Then bring me that brother, he says, and I will be content.",
+            "bn": "সেই আলাপের যে রূপ সুদ্দী বর্ণনা করেন, তা ১২:৫৮ আয়াতের আলোচনায় আছে। কুরতুবী ইবন আব্বাস (রাঃ) থেকেও একটি বর্ণনা আনেন, যেখানে ইউসুফ (আঃ) কথা বলেন দোভাষীর মাধ্যমে। তোমাদের ভাষা আর পোশাক আমাদের মতো নয়, তোমরা হয়তো গুপ্তচর। আল্লাহর কসম, আমরা তা নই; আমরা এক বাবার সন্তান, তিনি বৃদ্ধ ও সত্যবাদী। আমরা ছিলাম বারোজন, একজন মরুপ্রান্তরে গিয়ে মারা গেছে, অন্যজন বাবার কাছে। তোমরা যে সত্য বলছ, কে জানে? এখানে আমাদের কেউ চেনে না। তাহলে সেই ভাইকে আনো, তিনি বলেন, আমি তাতেই সন্তুষ্ট হব।"
+          },
+          {
+            "en": "These are reports, and they are kept here as reports. Al-Qurtubi gives this account without a chain. What the Qur'an itself has already said is that Yusuf (AS) had a brother whom the family knew as his: in 12:8 the others complain that Yusuf and his brother are dearer to their father. So he did not need to be told that the boy existed. The accounts explain how he could mention him without showing what he knew.",
+            "bn": "এগুলো বর্ণনা, এখানে বর্ণনা হিসেবেই রাখা হলো। এই বর্ণনাটির কোনো সনদ কুরতুবী দেননি। তবে কুরআন নিজে আগেই জানিয়েছে, ইউসুফ (আঃ)-এর এমন এক ভাই ছিল যাকে পরিবারে তাঁর ভাই বলেই সবাই জানত। ১২:৮ আয়াতে অন্যরা অভিযোগ করে, ইউসুফ আর তার ভাই আমাদের বাবার কাছে বেশি প্রিয়। কাজেই ছেলেটি যে আছে, এ খবর তাঁকে কারও দিতে হয়নি। বর্ণনাগুলো শুধু বোঝায়, নিজের জানার কথা প্রকাশ না করে তিনি কীভাবে তার কথা তুলতে পারলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yours, Not Yet Mine",
+          "bn": "তোমাদের ভাই, আমার বলা বাকি"
+        },
+        "p": [
+          {
+            "en": "Bi-akhin lakum min abikum: a brother of yours, from your father. The word is indefinite and no name is given. Qatada, in at-Tabari, supplies it: this is Binyamin, the brother of Yusuf (AS) by both his father and his mother. Al-Baghawi and as-Sa'di give the same name, and al-Muyassar says that the brother they had told him of was his own full brother. So the man he calls a brother of yours is, of all the sons, the nearest to himself.",
+            "bn": "বিআখিল লাকুম মিন আবীকুম: তোমাদের এক ভাই, তোমাদের বাবার দিক থেকে। শব্দটি অনির্দিষ্ট, কোনো নামও নেই। নামটা জানান কাতাদা, তাবারীর বর্ণনায়: ইনি বিনইয়ামীন, ইউসুফ (আঃ)-এর আপন ভাই, বাবা ও মা দুদিক থেকেই। বাগাভী ও সা'দীও এই নামই বলেন। মুয়াসসার বলে, যে ভাইয়ের কথা তারা জানিয়েছিল, সে ছিল তাঁরই সহোদর। অর্থাৎ যাকে তিনি বলছেন তোমাদের এক ভাই, সব ছেলের মধ্যে সে-ই তাঁর সবচেয়ে আপন।"
+          },
+          {
+            "en": "Tantawi takes from your father as a description: a brother who is your father's son and not your full brother; I want him, and no other. He hears deliberate distance in it, as though Yusuf (AS) knew nothing of them or of him beyond what they had mentioned. Our own remark: every word he says is true as it stands; what he leaves unsaid is his own tie. That comes later, to one brother in 12:69 and to all of them in 12:90, where a brother of yours becomes this is my brother.",
+            "bn": "তোমাদের বাবার দিক থেকে, এ কথাটিকে তানতাবী পরিচয় হিসেবে পড়েন: যে ভাই তোমাদের বাবার সন্তান, কিন্তু তোমাদের সহোদর নয়, আমি তাকেই চাই, আর কাউকে নয়। এতে তিনি ইচ্ছাকৃত এক দূরত্ব দেখেন, যেন তাদের মুখে শোনা কথার বাইরে ইউসুফ (আঃ) তাদের বা তার সম্পর্কে কিছুই জানেন না। আমাদের নিজেদের একটি কথা: তিনি যা বলেছেন তার প্রতিটি শব্দ সত্য। না-বলা রয়ে গেছে শুধু তাঁর নিজের সম্পর্কটা। তা প্রকাশ পায় পরে, ১২:৬৯ আয়াতে একজন ভাইয়ের কাছে, আর ১২:৯০ আয়াতে সবার সামনে। সেখানে তোমাদের এক ভাই হয়ে যায় এ আমার ভাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Bring Him? Several Answers",
+          "bn": "কেন আনতে হবে, কয়েকটি জবাব"
+        },
+        "p": [
+          {
+            "en": "Why should they bring him? The verse gives no reason, and the commentators differ. At-Tabari has Yusuf (AS) offer a gain: so that I may load another camel for you, and you go home with one more camel's load. Ibn Ishaq says much the same, and al-Baghawi writes that he would add a camel's load for their brother's sake and honour their standing.",
+            "bn": "তাকে আনতে হবে কেন? আয়াত কারণ বলে না, তাফসীরকারেরাও সবাই একই কারণ দেন না। তাবারীর ব্যাখ্যায় ইউসুফ (আঃ) তাদের লাভের কথা শোনান: যাতে তোমাদের আরেকটি উট বোঝাই করে দিতে পারি, আর তোমরা এক উট-বোঝাই বেশি নিয়ে ফিরতে পারো। ইবন ইসহাকের কথাও প্রায় একই। বাগাভী লেখেন, ভাইয়ের খাতিরে তিনি এক উটের বোঝা বাড়িয়ে দেবেন আর তাদের মর্যাদা দেবেন।"
+          },
+          {
+            "en": "Ibn Kathir names a test instead: bring me this brother you mentioned, so that I may know you told me the truth. As-Suddi, in al-Qurtubi, joins two aims: I want to see him, to learn why your father loves him so, and to learn whether you are truthful. On this line the brother's arrival would be their evidence.",
+            "bn": "ইবন কাসীর বলেন যাচাইয়ের কথা: তোমরা যে ভাইয়ের কথা বললে তাকে আনো, যাতে বুঝতে পারি তোমরা সত্য বলেছ। কুরতুবীর আনা সুদ্দীর বর্ণনায় উদ্দেশ্য দুটি: আমি তাকে দেখতে চাই, জানতে চাই তোমাদের বাবা তাকে এত ভালোবাসেন কেন, আর জানতে চাই তোমরা সত্যবাদী কি না। এ ব্যাখ্যায় ভাইটির আসাই হতো তাদের প্রমাণ।"
+          },
+          {
+            "en": "These are reasons the commentators have him give the brothers. Ma'arif al-Qur'an speaks of his own thinking: having learned all this from them, it was only natural that he would look ahead to a second visit, and this request was one obvious arrangement he made for it. None of the commentaries read here calls the request a deceit, and none describes what he felt as he made it.",
+            "bn": "তাফসীরকারদের ব্যাখ্যায় এ কারণগুলো ভাইদের সামনে বলা। মাআরিফুল কুরআন বলে ইউসুফ (আঃ)-এর নিজের ভাবনার কথা: তাদের মুখে সব জানার পর তাদের দ্বিতীয়বার আসার কথা ভাবাটা ছিল খুবই স্বাভাবিক, আর এ অনুরোধ ছিল তারই জন্য নেওয়া একটি স্পষ্ট ব্যবস্থা। এখানে পড়া কোনো তাফসীর এ অনুরোধকে ধোঁকা বলে না। বলার সময় তাঁর মনে কী চলছিল, সে কথাও কেউ লেখেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Full Measure, Heard Two Ways",
+          "bn": "পুরো মাপের দুই অর্থ"
+        },
+        "p": [
+          {
+            "en": "Ala tarawna anni ufi l-kayl: do you not see that I give full measure? At-Tabari glosses it: I do not cut it short for anyone. Ibn Ishaq and al-Baghawi say he does not short people in anything. Al-Qurtubi first gives the same sense, I complete it and do not cut it, then allows two ways of taking the words. Either he had lowered the price for them, so that it came to more grain in the measure, or he had measured for them with a full-sized vessel.",
+            "bn": "আলা তারাওনা আন্নী ঊফিল কাইল: তোমরা কি দেখছ না, আমি পুরো মাপে দিই? তাবারীর ব্যাখ্যা: আমি কারও মাপে কম দিই না। ইবন ইসহাক ও বাগাভী বলেন, তিনি মানুষকে কোনো কিছুতেই ঠকান না। কুরতুবীও শুরুতে একই অর্থ দেন, আমি মাপ পূর্ণ করি, কমাই না। তারপর কথাটি বোঝার দুটি সম্ভাবনা রাখেন। হয় তিনি তাদের জন্য দাম কমিয়েছিলেন, ফলে একই দামে শস্য বেশি পড়েছে। নয়তো তিনি মেপেছিলেন পুরো মাপের পাত্র দিয়ে।"
+          },
+          {
+            "en": "Tantawi looks at the form of the verb. Yusuf (AS) says this after loading their camels, yet the clause is in the imperfect, and for Tantawi that shows his full measure to be a lasting habit with them, whenever they come. Al-Muyassar paraphrases in the past: did you not see that I gave you the measure in full? Both can hold. What they had seen once is offered as a sample of what he always does.",
+            "bn": "তানতাবীর চোখ ক্রিয়ার রূপের দিকে। ইউসুফ (আঃ) কথাটা বলছেন উট বোঝাই করার পরে, অথচ ক্রিয়া এসেছে চলমান কালের রূপে। তানতাবীর মতে এতে বোঝা যায়, তারা যখনই আসুক, পুরো মাপে দেওয়াই তাঁর নিয়মিত অভ্যাস। মুয়াসসার কথাটা বলে অতীতের সুরে: তোমরা কি দেখোনি, আমি তোমাদের পুরো মেপে দিয়েছি? দুটো কথা মিলে যায়। একবার যা তারা দেখেছে, তা-ই তাঁর সব সময়ের কাজের নমুনা।"
+          },
+          {
+            "en": "One echo is our own observation, not the commentators'. Their glosses, not the verse, use the verb abkhas for cutting short. It shares its root with bakhs, the word 12:20 itself uses for the low price at which Yusuf (AS) was once sold. What bakhs holds and who sold him are disputed; the reflection on 12:20 names the views. But the boy whose price was cut short has become the man who cuts short nobody's measure, and he says so to the brothers who had thrown him into the well.",
+            "bn": "একটা মিল আমাদের নিজেদের চোখে পড়া, তাফসীরকারদের কথা নয়। মাপে কম দেওয়া বোঝাতে তাঁরা যে আবখাস ক্রিয়াটি আনেন, তা আয়াতে নেই, আছে তাঁদের ব্যাখ্যায়। তার ধাতু আর বাখস শব্দের ধাতু একই। বাখস আছে ১২:২০ আয়াতেই, সেই কম দাম বোঝাতে, যে দামে ইউসুফ (আঃ) একদিন বিক্রি হয়েছিলেন। বাখস শব্দের ভেতরে কী আছে আর বিক্রেতা কারা ছিল, দুটো নিয়েই মতভেদ আছে। কার কোন মত, তা ১২:২০ আয়াতের আলোচনায় দেওয়া আছে। তবু একদিন যাঁর দাম কমিয়ে ধরা হয়েছিল, আজ তিনিই কারও মাপে কমান না। আর কথাটা তিনি বলছেন সেই ভাইদেরই, যারা তাঁকে কুয়ায় ফেলেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Best of Hosts, in Which Sense?",
+          "bn": "সেরা মেহমানদার কোন অর্থে?"
+        },
+        "p": [
+          {
+            "en": "Wa-ana khayru l-munzilin: and I am the best of hosts. The commentators keep the claim within a place. Mujahid, in at-Tabari, has: I am the best of those who host guests in Egypt. At-Tabari writes: I am better than anyone in this land who takes in a guest, so I will host you. Al-Muyassar reads it as the best of hosts for you, and says he had ordered that they be honoured and well received.",
+            "bn": "ওয়া আনা খাইরুল মুনযিলীন: আর আমি সবচেয়ে ভালো মেহমানদার। তাফসীরকারেরা কথাটাকে একটা জায়গার সীমার মধ্যে রাখেন। তাবারীর আনা মুজাহিদের বর্ণনায়: মিসরে যারা মেহমানদারি করে, আমি তাদের সেরা। তাবারী লেখেন: এ দেশে যে-ই মেহমান রাখুক, আমি তার চেয়ে ভালো, তাই তোমাদের মেহমানদারি আমিই করব। মুয়াসসার পড়ে, তোমাদের জন্য সেরা মেহমানদার, আর বলে যে তিনি তাদের সম্মান ও ভালো আপ্যায়নের আদেশ দিয়েছিলেন।"
+          },
+          {
+            "en": "Al-Qurtubi gives two senses and a root for each. In the first, Mujahid's, he is the best at hosting because he had hosted them well, and the word comes from nuzul, food. The second he calls possible: the best of the trustworthy people you could have stayed with, from manzil, the house. Ibn Ishaq hears a promise: I am better for you than others, and if you bring him I will honour your standing and treat you well.",
+            "bn": "কুরতুবী দুটি অর্থ দেন, প্রতিটির সঙ্গে একটি করে উৎসও। প্রথমটি মুজাহিদের: তিনি সেরা মেহমানদার, কারণ তাদের সুন্দর মেহমানদারি করেছেন। তখন শব্দটি এসেছে নুযুল থেকে, অর্থাৎ খাবার। দ্বিতীয়টিকে তিনি সম্ভাব্য বলেন: যেসব বিশ্বস্ত মানুষের কাছে তোমরা উঠতে পারতে, আমি তাদের সেরা। তখন উৎস মানযিল, মানে ঘর। ইবন ইসহাক শোনেন প্রতিশ্রুতি: অন্যদের চেয়ে আমি তোমাদের জন্য ভালো, তাকে আনলে তোমাদের মর্যাদা দেব, ভালো ব্যবহার করব।"
+          },
+          {
+            "en": "In 23:29 Nuh (AS) is taught to say the same closing words to Allah, You are the best of those who set down, and the reflection there explains that prayer. Said to Allah they are praise; said here by Yusuf (AS), the glosses above tie them to one land and its guests. Is he boasting? Ibn Kathir, as-Sa'di and Tantawi all read the line as encouragement, meant to make the brothers want to come back and bring him. Whether a person may speak of their own merit is taken up in the reflection on 12:55.",
+            "bn": "২৩:২৯ আয়াতে নূহ (আঃ)-কে আল্লাহর কাছে এই একই কথা বলতে শেখানো হয়েছে: আপনিই সবচেয়ে ভালো আশ্রয়দাতা। সে দোয়ার ব্যাখ্যা ওই আয়াতের আলোচনায় আছে। আল্লাহকে বললে কথাটি প্রশংসা। এখানে ইউসুফ (আঃ)-এর মুখে, উপরের ব্যাখ্যাগুলো একে বেঁধে রাখে একটি দেশ আর তার মেহমানদের সঙ্গে। তিনি কি তবে বড়াই করছেন? ইবন কাসীর, সা'দী ও তানতাবী তিনজনই কথাটিকে পড়েন উৎসাহ হিসেবে, যাতে ভাইদের মনে তাকে নিয়ে ফিরে আসার ইচ্ছা জাগে। নিজের গুণের কথা বলা চলে কি না, তা ১২:৫৫ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Invitation Before Any Warning",
+          "bn": "সতর্ক করার আগে আমন্ত্রণ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di says he made them eager to bring their brother, and Ibn Kathir that he made them eager to return to him. What Yusuf (AS) holds up is not a promise alone but something already done. The reflection on 12:60 tells how the speech then turns firm, and that on 12:62 how their payment went quietly back into their bags.",
+            "bn": "সা'দী বলেন, তিনি ভাইকে আনার জন্য তাদের আগ্রহী করে তুললেন। ইবন কাসীরের কথায়, আগ্রহী করলেন তাঁর কাছে ফিরে আসতে। ইউসুফ (আঃ) শুধু প্রতিশ্রুতি দেখাচ্ছেন না, দেখাচ্ছেন যা করা হয়ে গেছে। এরপর কথার সুর কীভাবে কঠিন হয়, তা আছে ১২:৬০ আয়াতের আলোচনায়। আর তাদের দেওয়া দাম কীভাবে চুপচাপ তাদের বোঝায় ফিরে গেল, তা ১২:৬২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The verse describes a prophet and his brothers in one story. It licenses nothing against any living person, family or community, and it gives nobody leave to cast a relative as these brothers, who own their fault in 12:91 and are forgiven in 12:92. Nor does it tell anyone wronged by family that they must do as he did, or go back to where they are not safe. And it does not teach kindness as bait: the grain was already measured and the guests already honoured when he asked.",
+            "bn": "আয়াতটি একটি কাহিনির ভেতরে একজন নবী আর তাঁর ভাইদের কথা বলে। জীবিত কোনো মানুষ, পরিবার বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। কোনো আত্মীয়কে এই ভাইদের জায়গায় বসানোর অধিকারও কাউকে দেয় না। ১২:৯১ আয়াতে তারা নিজেদের দোষ স্বীকার করে, আর ১২:৯২ আয়াতে ক্ষমা পায়। পরিবারের কারও হাতে যিনি কষ্ট পেয়েছেন, তাঁকে ইউসুফ (আঃ)-এর মতোই করতে হবে, কিংবা যেখানে তিনি নিরাপদ নন সেখানে ফিরতে হবে, এমন কথাও আয়াত বলে না। ভালো ব্যবহারকে টোপ বানাতেও শেখায় না: তিনি যখন কথাটা বললেন, শস্য তখন মাপা হয়ে গেছে, মেহমানদের সম্মানও করা হয়ে গেছে।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. One general narration in Sahih al-Bukhari, which is not about this story, comes near its second claim. From Abu Hurayra (RA), it asks whoever believes in Allah and the Last Day to honour the guest (6018); its wording is in the reflection on 15:51. Another general one in the same collection, from al-Miqdam ibn Ma'dikarib (RA), is about measuring food (2128) and is given at 73:14.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে হাদীস যুক্ত করে না। তবে আয়াতের দ্বিতীয় দাবির কাছাকাছি একটি সাধারণ বর্ণনা সহীহ বুখারীতে আছে, যা এ কাহিনি নিয়ে নয়। আবু হুরায়রা (রাঃ)-এর সেই বর্ণনায় আল্লাহ ও শেষ দিবসে যে ঈমান রাখে, তাকে মেহমানের সম্মান করতে বলা হয়েছে (৬০১৮); তার ভাষ্য আছে ১৫:৫১ আয়াতের আলোচনায়। একই গ্রন্থের আরেকটি সাধারণ বর্ণনা, মিকদাম ইবন মা'দীকারিব (রাঃ)-এর, খাদ্য মাপা নিয়ে (২১২৮); সেটি আছে ৭৩:১৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Let Your Dealing Speak First",
+          "bn": "আগে কথা বলুক আপনার লেনদেন"
+        },
+        "p": [
+          {
+            "en": "We all hold some measure that others depend on: wages, marks, a share of an inheritance, attention at the end of a long day. The hard test is the person with whom we have a history. As-Sa'di's line stays in the mind here: he measured for them as he measured for others. The past had not reached the scale.",
+            "bn": "আমাদের সবার হাতেই এমন কোনো মাপ আছে, যার উপর অন্যরা নির্ভর করে: কারও মজুরি, পরীক্ষার নম্বর, মিরাসের অংশ, লম্বা দিনের শেষে একটু মনোযোগ। কঠিন পরীক্ষাটা আসে তার বেলায়, যার সঙ্গে আমাদের পুরোনো হিসাব আছে। এখানে সা'দীর কথাটা মনে থেকে যায়: অন্যদের যেমন মেপে দিতেন, তাদেরও তেমনি দিলেন। অতীত এসে দাঁড়িপাল্লায় হাত রাখেনি।"
+          },
+          {
+            "en": "The verse also shows an order for asking. He served first, pointed to what they had seen, and only looked for trust on that ground. Before the next request I make of a colleague, a neighbour or my own child, I can ask what they have already seen of me. And if there is a truth I cannot tell yet, as he did not tell his, I can still see to it that whatever I do say is true.",
+            "bn": "কিছু চাওয়ার একটা ক্রমও আয়াতে দেখা যায়। আগে তিনি তাদের সেবা করলেন, তারপর দেখালেন যা তারা নিজেরাই দেখেছে, আর সেই ভিত্তিতেই ভরসা চাইলেন। সহকর্মী, প্রতিবেশী বা নিজের সন্তানের কাছে পরের বার কিছু চাওয়ার আগে ভাবতে পারি, এ পর্যন্ত তারা আমার মধ্যে কী দেখেছে। আর এমন কোনো সত্য যদি থাকে যা এখনই বলা যাচ্ছে না, যেমন তিনি তখন বলেননি, তবু খেয়াল রাখতে পারি, যা বলছি তা যেন সত্য হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "12:60": {
     "sections": [
       {

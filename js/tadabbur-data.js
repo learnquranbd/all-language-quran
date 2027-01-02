@@ -81257,6 +81257,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Bring hard news honestly, ask gently of anyone who has been hurt before, and promise only the care you can truly give, leaving the outcome to Allah.",
     "lessonBn": "কঠিন খবর সততার সঙ্গে জানান, আগে কষ্ট পাওয়া মানুষের কাছে নরম করে চান, আর ততটুকু যত্নেরই কথা দিন যা সত্যিই আপনার সাধ্যে। ফল আল্লাহর হাতে ছেড়ে দিন।"
+  },
+  "12:59": {
+    "reflectionEn": "The camels are loaded and the hosting is done. Only then does he ask: bring me a brother of yours from your father. He does not say who he is. He points to what they have watched him do: a full measure, a good welcome. These are men who once wronged him, and he has given them what he gives everyone, with nothing held back. I think of how I treat people with whom I have a history. Does my old hurt find its way into the measure, a colder tone, a slower reply, a little less than they are owed? And when I want something from someone, have I given them any reason to trust me, or only a request?",
+    "reflectionBn": "উটের পিঠে বোঝা উঠে গেছে, মেহমানদারিও শেষ। তখনই তিনি কথাটা পাড়লেন: বাবার দিক থেকে তোমাদের যে এক ভাই আছে, তাকে আমার কাছে নিয়ে এসো। নিজের পরিচয় দিলেন না। শুধু মনে করিয়ে দিলেন যা তারা নিজের চোখে দেখেছে: ভরা মাপ আর ভালো আপ্যায়ন। এরাই একদিন তাঁর উপর অন্যায় করেছিল। অথচ সবাইকে যা দেন, তাদেরও তা-ই দিলেন, কিছুই কমালেন না। যাদের সঙ্গে আমার পুরোনো তিক্ততা আছে, তাদের সঙ্গে আমার ব্যবহার কেমন? মনের ক্ষত কি মাপে ঢুকে পড়ে, গলার সুর ঠান্ডা হয়, জবাব দিতে দেরি হয়, পাওনা থেকে একটু কমে যায়? আর কারও কাছে কিছু চাওয়ার আগে তাকে কি আমার উপর ভরসা করার মতো কিছু দিয়েছি, নাকি কেবল আবদারটুকুই সামনে রেখেছি?",
+    "pointsEn": [
+      "Whom do I quietly give less than their due because of something that happened between us long ago?",
+      "If I told people to judge me by what they have already seen of my dealing, what would they point to?",
+      "Before I asked for my last favour, what had I done to make the other person feel safe with me?",
+      "When a guest leaves my home or a customer leaves my counter, do they leave with the full measure?",
+      "What truth am I holding back for a good reason, and am I still careful that every word I do say is true?"
+    ],
+    "pointsBn": [
+      "বহু আগের কোনো ঘটনার জের ধরে কাকে আমি চুপচাপ তার পাওনার চেয়ে কম দিয়ে যাচ্ছি?",
+      "যদি বলি, আমার লেনদেন যা দেখেছেন তা দিয়েই আমাকে বিচার করুন, মানুষ তখন কোন কাজটার কথা বলবে?",
+      "শেষবার কারও কাছে কিছু চাওয়ার আগে আমি এমন কী করেছিলাম, যাতে তিনি আমার কাছে নিশ্চিন্ত বোধ করেন?",
+      "আমার ঘর থেকে মেহমান বা আমার দোকান থেকে ক্রেতা যখন ফেরেন, তিনি কি পুরো পাওনা নিয়ে ফেরেন?",
+      "ভালো কারণে কোন সত্যটা এখন চেপে রেখেছি? আর যতটুকু বলছি, তার প্রতিটি কথা সত্য কি না, সে খেয়াল রাখছি তো?"
+    ],
+    "lessonEn": "Give the full measure even when dealing with someone who once hurt you, and when you need to ask for something, let the way you have already treated people speak for you first.",
+    "lessonBn": "যার সঙ্গে লেনদেন করছেন, সে একদিন কষ্ট দিয়ে থাকলেও তার পাওনা পুরো মেপে দিন। আর কিছু চাইতে হলে আগে আপনার ব্যবহারকেই আপনার হয়ে কথা বলতে দিন।"
   }
 };
 
