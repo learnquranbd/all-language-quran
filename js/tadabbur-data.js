@@ -79761,6 +79761,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Watch what you go after, not only what you feel. Stay inside the limits Allah has drawn, and if you have stepped past them, turn back, for He still calls you.",
     "lessonBn": "শুধু মনের টান নয়, কিসের পেছনে ছুটছেন সেটাও খেয়াল করুন। আল্লাহর টানা সীমার ভেতরে থাকুন। সীমা পেরিয়ে গিয়ে থাকলে ফিরে আসুন, তিনি এখনো ডাকছেন।"
+  },
+  "28:55": {
+    "reflectionEn": "These people have just listened to the Qur'an and said yes to it. Now other words reach them, ugly or empty, and they turn away. What they say is short: our deeds are ours, yours are yours, peace be upon you, we do not seek the ignorant. They do not pretend to agree, and they leave no insult behind them. I know how rare that is. When someone mocks me I want the last word, and I go over it for days afterwards. This verse shows another kind of strength. I can hear the talk, leave it where it fell, and let the other person be safe from my tongue. My own deeds are enough for me to answer for.",
+    "reflectionBn": "একটু আগেই এই মানুষগুলো কুরআন শুনে মেনে নিয়েছেন। এবার কানে এল অন্য রকম কথা, কুৎসিত বা ফাঁপা। তাঁরা মুখ ফিরিয়ে নিলেন। বললেন সামান্যই: আমাদের কাজ আমাদের, তোমাদের কাজ তোমাদের, তোমাদের প্রতি সালাম, আমরা জাহিলদের চাই না। একমত হওয়ার ভান করলেন না, আবার পেছনে কোনো গালিও রেখে গেলেন না। কাজটা কত কঠিন, আমি জানি। কেউ বিদ্রূপ করলে শেষ কথাটা আমিই বলতে চাই, তারপর কয়েক দিন ধরে মনে মনে সেটাই আওড়াই। এ আয়াত আমাকে অন্য এক শক্তি দেখায়। কথাটা শুনেও আমি তা যেখানে পড়েছে সেখানেই ফেলে আসতে পারি। সামনের মানুষটা আমার জিভ থেকে নিরাপদ থাকতে পারে। জবাবদিহির জন্য আমার নিজের আমলই তো যথেষ্ট।",
+    "pointsEn": [
+      "Whose words am I still answering in my head, long after the conversation ended?",
+      "When I walk away from a quarrel, is the other person safe from what I will say about them later?",
+      "Do I turn from empty talk only when it hurts me, or also when it amuses me?",
+      "If I say that my deeds are mine, which of them would I be glad to stand beside today?",
+      "Have I ever won an argument by becoming what I was arguing against?"
+    ],
+    "pointsBn": [
+      "আলাপ কবেই শেষ, অথচ কার কথার জবাব আমি এখনো মনে মনে দিয়ে চলেছি?",
+      "ঝগড়া ছেড়ে চলে আসার পর আড়ালে আমি যা বলি, তা থেকে কি ওই মানুষটা নিরাপদ থাকে?",
+      "অসার কথা থেকে কি শুধু তখনই সরে আসি যখন তা আমাকে কষ্ট দেয়, নাকি মজা লাগলেও সরে আসি?",
+      "যদি বলি আমার আমল আমার, তবে আজ কোন আমলটার পাশে খুশি মনে দাঁড়াতে পারব?",
+      "যে আচরণের বিরুদ্ধে তর্ক করছিলাম, জিততে গিয়ে কি কখনো নিজেই তেমন হয়ে গেছি?"
+    ],
+    "lessonEn": "When talk turns ugly or empty, leave it without returning it. Keep to your own deeds, let your word to them be peace, and do not go looking for the quarrel again.",
+    "lessonBn": "কথা কুৎসিত বা অসার হয়ে উঠলে পাল্টা কিছু না বলে সরে আসুন। নিজের আমল নিয়ে থাকুন, মুখের কথাটা হোক শান্তির, আর সেই ঝগড়া আবার খুঁজতে যাবেন না।"
   }
 };
 

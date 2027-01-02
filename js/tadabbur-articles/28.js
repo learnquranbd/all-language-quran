@@ -5987,6 +5987,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:55": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Passage, Two Hearings",
+          "bn": "দুই রকম কথা, দুই রকম সাড়া"
+        },
+        "p": [
+          {
+            "en": "Wa idha sami'u al-laghwa a'radu 'anhu: and when they hear laghw, they turn away from it. The people are still those the passage has followed since 28:52, given the Scripture before and now believing in the Qur'an. Al-Muyassar explains this verse together with the one before it, as a single description: they are rewarded twice, they push away bad with good, they give, and when false talk reaches them they do not listen to it. Then the verse lets us hear their reply, four short statements without an insult in any of them.",
+            "bn": "ওয়া ইযা সামিউল লাগওয়া আ'রাদূ আনহু: আর যখন তারা লাগও শোনে, তা থেকে মুখ ফিরিয়ে নেয়। এরা সেই মানুষেরাই, ২৮:৫২ থেকে যাদের কথা চলছে: আগে কিতাব পেয়েছিলেন, এখন কুরআনে ঈমান এনেছেন। মুয়াসসার আগের আয়াতের সঙ্গে মিলিয়ে একটাই পরিচয় হিসেবে এর ব্যাখ্যা করে। তাঁরা দুবার প্রতিদান পান, ভালো দিয়ে মন্দ ঠেকান, দান করেন, আর বাতিল কথা কানে এলে তাতে কান দেন না। এরপর আয়াত তাঁদের জবাবটা শোনায়। ছোট ছোট চারটি কথা, কোনোটিতেই গালি নেই।"
+          },
+          {
+            "en": "Set beside 28:53, the verse makes a pair; the pairing is this page's own. There, too, they hear something and speak. The Qur'an is recited to them and they answer: we have believed in it. Here something worthless is said and they answer by leaving it. Al-Qurtubi and Ibn Kathir also recall 25:72, where the servants of the Most Merciful pass by laghw with dignity. Here, as-Sa'di says, an ignorant person has addressed them with it.",
+            "bn": "২৮:৫৩ আয়াতের পাশে রাখলে এ আয়াত একটা জোড়া হয়ে ওঠে। মিলটা এ পাতার নিজের। সেখানেও তাঁরা কিছু শোনেন, তারপর কথা বলেন। কুরআন তিলাওয়াত করা হয়, তাঁরা বলেন: আমরা এতে ঈমান এনেছি। এখানে বলা হয় মূল্যহীন কিছু, আর তাঁদের জবাব হলো সেটা ছেড়ে যাওয়া। কুরতুবী আর ইবন কাসীর ২৫:৭২ আয়াতও মনে করান, যেখানে রহমানের বান্দারা লাগওর পাশ দিয়ে মর্যাদা নিয়ে চলে যান। এখানে, সা'দীর কথায়, কোনো জাহিল তাঁদের উদ্দেশ করেই কথাটা বলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Accounts of the Talk",
+          "bn": "কথাটা কী ছিল, তিন বিবরণ"
+        },
+        "p": [
+          {
+            "en": "What is laghw in this verse? At-Tabari first glosses it as falsehood in speech and supports that with Qatada, who says that these people do not go along with the ignorant and the false in their falsehood. Something had come to them from Allah, Qatada adds, that held them back from it. On this account the word is broad, covering any talk that has no truth in it.",
+            "bn": "এ আয়াতে লাগও মানে কী? তাবারী প্রথমে বলেন, বাতিল কথা। সমর্থনে আনেন কাতাদার বক্তব্য: জাহিল ও বাতিলপন্থীরা যখন বাতিলে মাতে, এঁরা তাদের সঙ্গে তাল মেলান না। কাতাদা যোগ করেন, আল্লাহর পক্ষ থেকে তাঁদের কাছে এমন কিছু এসেছিল যা তাঁদের এ থেকে ফিরিয়ে রেখেছে। এ ব্যাখ্যায় শব্দটির পরিধি বড়: যে কথায় সত্য নেই, সবই এর মধ্যে পড়ে।"
+          },
+          {
+            "en": "The second account, from Ibn Zayd, is narrower. The laghw was something that people had written with their own hands alongside the Book of Allah and then ascribed to Him. When those who had accepted Islam passed by and heard it recited, they turned away, as though they had not heard it before they believed in the Prophet ﷺ. Ibn Zayd explains that they had been Muslims upon the religion of 'Isa (AS), and cites their words in 28:53. That is his reading of one word, reported as his.",
+            "bn": "দ্বিতীয় বিবরণ ইবন যায়দের, আর তা অনেক নির্দিষ্ট। কিছু লোক আল্লাহর কিতাবের পাশাপাশি নিজেদের হাতে কিছু লিখে তা আল্লাহর নামে চালিয়েছিল। তাঁর মতে লাগও হলো সেই লেখা। যাঁরা ইসলাম গ্রহণ করেছিলেন, তাঁরা পাশ দিয়ে যাওয়ার সময় তা পড়তে শুনলে মুখ ফিরিয়ে নিতেন, যেন নবী ﷺ-এর উপর ঈমান আনার আগে কথাটা কখনো শোনেনইনি। ইবন যায়দ বলেন, তাঁরা ছিলেন ঈসা (আঃ)-এর দীনের উপর মুসলিম, আর প্রমাণ হিসেবে আনেন ২৮:৫৩ আয়াতে তাঁদের নিজেদের কথা। এটি আয়াতের একটি শব্দ নিয়ে তাঁর ব্যাখ্যা, এখানেও তাঁর নামেই বলা হলো।"
+          },
+          {
+            "en": "The third is Mujahid's, and here laghw is abuse. In one of at-Tabari's chains he speaks of idolaters who accepted Islam and were hurt by their own people; in another, of some People of the Book who accepted Islam, were hurt by the idolaters, and would pardon them. At-Tabari settles on Mujahid's sense, because the reply, ours are our deeds, shows people answering hurtful words about themselves with gracious ones. Al-Qurtubi and al-Baghawi also read it as the idolaters' insults, and al-Baghawi reports the taunt: that they had abandoned their religion.",
+            "bn": "তৃতীয় বিবরণ মুজাহিদের, এখানে লাগও মানে গালমন্দ। তাবারীর একটি সনদে তিনি বলেন এমন মুশরিকদের কথা, যারা ইসলাম গ্রহণের পর নিজেদের লোকের হাতেই কষ্ট পেত। আরেক সনদে বলেন আহলে কিতাবের কিছু মানুষের কথা: তাঁরা ইসলাম নিলে মুশরিকরা কষ্ট দিত, আর তাঁরা মাফ করে দিতেন। তাবারী মুজাহিদের অর্থটিই বেছে নেন। কারণ 'আমাদের কাজ আমাদের' জবাবটাই দেখায়, নিজেদের নিয়ে বলা কষ্টের কথার উত্তর তাঁরা সুন্দর কথায় দিচ্ছেন। কুরতুবী আর বাগাভীও একে মুশরিকদের গালমন্দ বলেন। বাগাভী খোঁটাটাও জানান: তোমরা নিজেদের ধর্ম ছেড়ে দিয়েছ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stopped on the Way Out",
+          "bn": "বেরোনোর পথে বাধা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir tells a story here from Ibn Ishaq's Sira. About twenty Christians came to the Messenger of Allah ﷺ in Makkah, heard the Qur'an from him and believed; the reflection on 28:52 gives that part. What matters for this verse is what happened as they rose to go. Abu Jahl and a group of Quraysh stood in their way and mocked them. Their own people had sent them to bring back news of this man, they were told, and they had hardly sat down with him before they gave up their religion. No more foolish party of riders was known.",
+            "bn": "ইবন কাসীর এখানে ইবন ইসহাকের সীরাত থেকে একটি ঘটনা আনেন। মক্কায় রাসূলুল্লাহ ﷺ-এর কাছে প্রায় বিশজন খ্রিস্টান এসেছিলেন, তাঁর মুখে কুরআন শুনে ঈমান এনেছিলেন। সে অংশটুকু ২৮:৫২ আয়াতের আলোচনায় আছে। এ আয়াতের জন্য জরুরি হলো এর পরেরটুকু। তাঁরা উঠে রওনা হতেই আবু জাহল আর কুরাইশের কয়েকজন পথ আটকে দাঁড়াল, শুরু হলো বিদ্রূপ। তোমাদের লোকেরা পাঠিয়েছিল এই মানুষটির খবর নিয়ে যেতে, আর তোমরা তাঁর কাছে ঠিকমতো বসতে না বসতেই নিজেদের ধর্ম ছেড়ে দিলে! তোমাদের চেয়ে বোকা কোনো কাফেলার কথা আমাদের জানা নেই।"
+          },
+          {
+            "en": "Their reply, in Ibn Ishaq's telling: \"Peace be upon you. We will not trade ignorance with you. For us is what we are upon, and for you is what you are upon. We have not failed to seek good for ourselves\" (our translation). This is a report from the Sira, not a hadith. Ibn Ishaq says only that it is said, and Allah knows best, that they came from Najran and that these verses are about them, while az-Zuhri named to him an-Najashi and his companions. So the occasion stays open. None of the commentaries read here attaches a saying of the Prophet ﷺ to it.",
+            "bn": "ইবন ইসহাকের বর্ণনায় তাঁদের জবাব: \"তোমাদের প্রতি সালাম। আমরা তোমাদের সঙ্গে মূর্খতার পাল্লা দেব না। আমরা যার উপর আছি তা আমাদের, তোমরা যার উপর আছ তা তোমাদের। নিজেদের কল্যাণ খুঁজতে আমরা কোনো ত্রুটি করিনি\" (আমাদের অনুবাদ)। এটি সীরাতের বর্ণনা, হাদীস নয়। ইবন ইসহাক শুধু এটুকু বলেন: বলা হয়, আর আল্লাহই ভালো জানেন, তাঁরা এসেছিলেন নাজরান থেকে, আর এ আয়াতগুলো তাঁদের ব্যাপারে। যুহরী অবশ্য তাঁকে বলেছিলেন নাজাশী ও তাঁর সঙ্গীদের কথা। নাযিলের উপলক্ষ কোনটি, তা তাই খোলাই থাকে। এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Withholding Ear and Tongue",
+          "bn": "কানও নয়, জিভও নয়"
+        },
+        "p": [
+          {
+            "en": "A'radu 'anhu, they turned away from it, is explained through different parts of a person's life. At-Tabari puts it in the ear: they did not incline to it or listen. Al-Qurtubi puts it in attention: they did not busy themselves with it. Al-Baghawi puts it in the tongue: they do not answer back. Ibn Kathir begins with company, since they do not mix with the people of such talk, and then comes to the harder case, when a foolish person speaks to them directly. They do not meet him with ugly words like his, and only good speech comes from them.",
+            "bn": "আ'রাদূ আনহু, তা থেকে মুখ ফিরিয়ে নিল। ব্যাখ্যাকারেরা একে জীবনের একেক জায়গায় দেখান। তাবারী দেখান কানে: তাঁরা সেদিকে কান পাতেননি, শোনেননি। কুরতুবী দেখান মনোযোগে: তা নিয়ে ব্যস্ত হননি। বাগাভী দেখান জিভে: পাল্টা জবাব দেন না। ইবন কাসীর শুরু করেন সঙ্গ দিয়ে: যারা এমন কথায় মাতে, এঁরা তাদের সঙ্গে মেলামেশা করেন না। তারপর আসেন কঠিন জায়গাটায়, যখন কোনো নির্বোধ সরাসরি তাঁদেরই কিছু বলে। তখন তার মতো কুৎসিত কথা তাঁরা ফিরিয়ে দেন না, মুখ থেকে বের হয় শুধু ভালো কথা।"
+          },
+          {
+            "en": "So turning away here is not the same as saying nothing. They do speak. What they refuse is the exchange, blow for blow. A general narration, which these commentaries do not attach to the verse, deals with two people trading abuse and with where the blame for it falls; its gist is given in the reflection on 4:148. That reflection also shows that a wronged person has a right to speak of the wrong. This verse praises people who, in the face of taunts, chose something else.",
+            "bn": "কাজেই এখানে মুখ ফেরানো মানে একেবারে চুপ থাকা নয়। তাঁরা কথা বলেন। যেটা নেন না তা হলো আঘাতের বদলে আঘাতের পথ। দুজনের পাল্টাপাল্টি গালমন্দ আর তার দায় কার উপর পড়ে, এ নিয়ে একটি সাধারণ হাদীস আছে। এ তাফসীরগুলো সেটিকে এ আয়াতের সঙ্গে যুক্ত করেনি। এর সারকথা আছে ৪:১৪৮ আয়াতের আলোচনায়। যার উপর অন্যায় হয়েছে তার যে সে কথা বলার অধিকার আছে, সেটাও সেখানে দেখানো হয়েছে। এ আয়াত প্রশংসা করে এমন মানুষের, যাঁরা খোঁটার মুখে অন্য পথ বেছে নিয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ours to Us, Yours to You",
+          "bn": "যার কাজ, তার কাছেই"
+        },
+        "p": [
+          {
+            "en": "Lana a'maluna wa lakum a'malukum: for us are our deeds, and for you are your deeds. At-Tabari hears contentment in it: we are pleased with ours for ourselves, and you are pleased with yours for yourselves. Al-Qurtubi and al-Baghawi take deeds to mean religion, ours for us and yours for you. As-Sa'di looks ahead to the recompense: each will be repaid only for what he himself did, and nobody carries any of another's burden. Al-Muyassar brings in both sides. We will not swerve from our deeds, and the burden of yours is upon you.",
+            "bn": "লানা আ'মালুনা ওয়া লাকুম আ'মালুকুম: আমাদের কাজ আমাদের, তোমাদের কাজ তোমাদের। তাবারী এতে শোনেন সন্তুষ্টির কথা: আমরা নিজেদের জন্য আমাদেরটা নিয়ে সন্তুষ্ট, তোমরা নিজেদের জন্য তোমাদেরটা নিয়ে। কুরতুবী আর বাগাভীর কাছে কাজ মানে দীন: আমাদের দীন আমাদের, তোমাদের দীন তোমাদের। সা'দী তাকান প্রতিফলের দিকে: প্রত্যেকে শুধু নিজের করা কাজেরই ফল পাবে, অন্যের বোঝা কেউ এতটুকু বইবে না। মুয়াসসার দুই দিকই আনে: আমরা আমাদের কাজ থেকে সরব না, আর তোমাদের কাজের বোঝা তোমাদেরই।"
+          },
+          {
+            "en": "Is this a way of saying that everything is equally fine? As-Sa'di's comment points away from that. It follows from these words, he writes, that they declare themselves free of what the ignorant are upon: the idle talk, the falsehood, the speech with no benefit in it. The sentence draws a line without a fight over the line. 2:139 and 42:15 use nearly the same words in an argument about Allah, and the reflections on them follow that debate.",
+            "bn": "তাহলে কি বলা হচ্ছে, সবই সমান ঠিক? সা'দীর ব্যাখ্যা সেদিকে যায় না। তিনি লেখেন, এ কথার অনিবার্য ফল হলো, জাহিলরা যা নিয়ে আছে তার সঙ্গে তাঁরা কোনো সম্পর্ক রাখেন না: অসার কথা, বাতিল, আর যে কথায় কোনো উপকার নেই। বাক্যটা একটা সীমারেখা টানে, কিন্তু সেই রেখা নিয়ে লড়াইয়ে নামে না। ২:১৩৯ আর ৪২:১৫ আয়াতে প্রায় একই কথা এসেছে আল্লাহকে নিয়ে বিতর্কের মধ্যে, সে বিতর্কের আলোচনা ওই দুই জায়গায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Kind of Peace Is Meant",
+          "bn": "এ সালাম কেমন সালাম"
+        },
+        "p": [
+          {
+            "en": "Salamun 'alaykum: peace be upon you. The commentators are careful about what kind of peace it is. At-Tabari: a safety for you from us, that we will not trade insults with you and you will not hear from us what you dislike. Al-Qurtubi calls it mutaraka, leaving each other alone, compares 25:63, and says that it has nothing to do with greeting. Al-Baghawi too says that the salam of greeting is not meant; the sense is, you are safe from us, and we will not oppose you with abuse and ugly words.",
+            "bn": "সালামুন আলাইকুম: তোমাদের প্রতি সালাম। এ কেমন সালাম, তা নিয়ে তাফসীরকারেরা সতর্ক। তাবারী বলেন, আমাদের পক্ষ থেকে তোমাদের জন্য নিরাপত্তা: আমরা তোমাদের সঙ্গে গালাগালিতে নামব না, তোমরা আমাদের মুখে অপছন্দের কিছু শুনবে না। কুরতুবী একে বলেন মুতারাকা, মানে একে অন্যকে নিজের মতো ছেড়ে দেওয়া। তিনি ২৫:৬৩ আয়াতের সঙ্গে মেলান, আর বলেন অভিবাদনের সঙ্গে এর কোনো সম্পর্ক নেই। বাগাভীও বলেন, এখানে অভিবাদনের সালাম উদ্দেশ্য নয়। অর্থ হলো: তোমরা আমাদের থেকে নিরাপদ, গালি আর কুৎসিত কথা নিয়ে আমরা তোমাদের মুখোমুখি হব না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an passes on a distinction from al-Jassas. There are two kinds of salam. One is the salutation that Muslims give each other. The other is for making peace and avoiding dispute, a way of telling an opponent that you do not mean to take notice of his foolishness; and that second kind, it says, is intended here. As-Sa'di and al-Muyassar do not raise the question of greeting, but they arrive close by. You will hear nothing but good from us, they have the speakers say, and we will not address you as your ignorance invites.",
+            "bn": "মাআরিফুল কুরআন জাসসাসের একটি পার্থক্য তুলে ধরে। সালাম দুই রকম। একটি অভিবাদন, যা মুসলিমরা একে অপরকে দেয়। অন্যটি শান্তি রাখার আর তর্ক এড়ানোর সালাম। এর মাধ্যমে প্রতিপক্ষকে জানানো হয়, তোমার নির্বুদ্ধিতায় আমি কান দিতে চাই না। মাআরিফ বলে, এখানে দ্বিতীয়টিই উদ্দেশ্য। সা'দী আর মুয়াসসার অভিবাদনের প্রশ্ন তোলেন না, তবে পৌঁছান কাছাকাছি জায়গায়। তাঁদের ব্যাখ্যায় বক্তারা বলছেন: আমাদের কাছে ভালো ছাড়া কিছু শুনবে না, আর তোমাদের মূর্খতা যেমন জবাব ডেকে আনে, তেমন জবাব আমরা দেব না।"
+          },
+          {
+            "en": "One report leans the other way. On 25:63 al-Baghawi relays from al-Hasan that the servants of the Most Merciful do greet the ignorant with salam, and the proof offered is this very verse. Just before it stands another gloss from al-Hasan, that they forbear, with the note that the familiar salam is not meant there. So both stand in his book, and this page does not choose. Who may be greeted with salam, and how, is a separate question that the reflection on 19:47 touches. On either reading, the person who spoke the ugly words walks away unharmed.",
+            "bn": "একটি বর্ণনা অন্য দিকে ঝোঁকে। ২৫:৬৩ আয়াতে বাগাভী হাসানের সূত্রে আনেন, রহমানের বান্দারা জাহিলদের সত্যিই সালাম দেন, আর এর দলিল হিসেবে আসে এই আয়াতটিই। ঠিক আগেই তিনি হাসানের আরেকটি ব্যাখ্যা এনেছেন, তাঁরা সহনশীল থাকেন। সঙ্গে এই মন্তব্যও আছে যে সেখানে পরিচিত সালামটি উদ্দেশ্য নয়। তাঁর কিতাবে তাই দুটোই আছে, এ পাতা কোনোটি বেছে নিচ্ছে না। কাকে কীভাবে সালাম দেওয়া যায় তা আলাদা প্রশ্ন, ১৯:৪৭ আয়াতের আলোচনায় তা ছুঁয়ে যাওয়া হয়েছে। যে অর্থই নিন, কুৎসিত কথাটা যে বলেছিল সে অক্ষত অবস্থাতেই ফিরে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Company, or Their Road",
+          "bn": "তাদের সঙ্গ, নাকি তাদের পথ"
+        },
+        "p": [
+          {
+            "en": "La nabtaghi al-jahilin: we do not seek the ignorant. What exactly is not being sought? For at-Tabari it is the conversation: we do not want to talk back and forth with people of ignorance and trade insults with them. Al-Qurtubi is close to him: we do not go after them for dispute, retort and abuse. For Ibn Kathir and al-Muyassar it is the road: we do not want the way of the ignorant, and we do not love it. As-Sa'di leaves nothing out. They do not seek them, he says, in any respect.",
+            "bn": "লা নাবতাগিল জাহিলীন: আমরা জাহিলদের চাই না। ঠিক কী চাওয়া হচ্ছে না? তাবারীর কাছে সেটা আলাপ: জাহিলদের সঙ্গে কথা কাটাকাটি আর গালাগালি আমরা চাই না। কুরতুবীও কাছাকাছি: তর্ক, পাল্টা জবাব আর গালমন্দের জন্য আমরা তাদের খুঁজি না। ইবন কাসীর আর মুয়াসসারের কাছে সেটা পথ: জাহিলদের পথ আমরা চাই না, ভালোও বাসি না। সা'দী কিছুই বাদ রাখেন না। তাঁর কথায়, কোনো দিক থেকেই তাঁরা তাদের চান না।"
+          },
+          {
+            "en": "Al-Baghawi gives two senses. The first is the religion of the ignorant. The second, introduced with it is said, turns the sentence inward: we do not want to be among the people of ignorance and foolishness. That sense speaks to anyone who has been provoked. A person can answer mockery so well that he comes away a mocker. The reflection on 25:63 notes from Ma'arif al-Qur'an that the word covers whoever behaves as the ignorant do, even a learned man. It names conduct, then, not a lack of schooling.",
+            "bn": "বাগাভী দুটি অর্থ দেন। প্রথমটি জাহিলদের ধর্ম। দ্বিতীয়টি তিনি আনেন 'বলা হয়' কথাটি দিয়ে, আর তা বাক্যটিকে নিজের দিকে ঘুরিয়ে দেয়: আমরা নিজেরা মূর্খ আর নির্বোধদের দলে পড়তে চাই না। যাকে কেউ খেপিয়ে তুলেছে, এ অর্থ তার জন্যই। বিদ্রূপের জবাব মানুষ এত ভালোভাবে দিতে পারে যে শেষে সে নিজেই বিদ্রূপকারী হয়ে ফেরে। ২৫:৬৩ আয়াতের আলোচনায় মাআরিফুল কুরআনের একটি কথা আছে: যে-ই জাহিলের মতো আচরণ করে, শব্দটি তার জন্যও খাটে, সে আলিম হলেও। শব্দটি তাই আচরণের নাম, লেখাপড়া না জানার নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Remark About Its Time",
+          "bn": "সময় নিয়ে একটি মন্তব্য"
+        },
+        "p": [
+          {
+            "en": "Did a later command change this verse? Two of the commentaries touch on time. Al-Qurtubi quotes az-Zajjaj that this was before the command to fight, and al-Baghawi closes with the same remark in his own words. Neither uses the word abrogated here. At-Tabari, Ibn Kathir, as-Sa'di and al-Muyassar do not raise the matter under it. The question is argued more openly on 25:63 and 43:89, where the reflections set out the differing views. This page gives no ruling, and the remark permits nobody to harm others or drop courtesy today.",
+            "bn": "পরের কোনো হুকুম কি এ আয়াতকে বদলে দিয়েছে? দুটি তাফসীর সময়ের কথা তোলে। কুরতুবী যাজ্জাজের কথা আনেন: এটি যুদ্ধের হুকুমের আগের। বাগাভীও নিজের ভাষায় একই মন্তব্য দিয়ে শেষ করেন। এখানে মানসুখ শব্দটি তাঁরা কেউ ব্যবহার করেন না। তাবারী, ইবন কাসীর, সা'দী আর মুয়াসসার এ আয়াতের নিচে প্রসঙ্গটাই তোলেন না। ২৫:৬৩ আর ৪৩:৮৯ আয়াতে প্রশ্নটা আরও খোলাখুলি এসেছে, ভিন্ন ভিন্ন মত সেখানকার আলোচনায় আছে। এ পাতা কোনো রায় দিচ্ছে না। আর এ মন্তব্য আজ কাউকে অন্যের ক্ষতি করার বা সৌজন্য ছেড়ে দেওয়ার অনুমতি দেয় না।"
+          },
+          {
+            "en": "Several of these books dwell on the praise. Al-Qurtubi opens by saying that Allah then praised them also for turning away from laghw. Ma'arif al-Qur'an calls it a good quality that they say salam to an ignorant foe and do not entangle themselves with him. Al-Muyassar ends with the widest use of all: this is among the best of what those who call people to Allah can say.",
+            "bn": "এসব কিতাবের কয়েকটিতে জোর পড়েছে প্রশংসার উপর। কুরতুবী শুরুই করেন এভাবে: লাগও থেকে মুখ ফেরানোর জন্যও আল্লাহ তাঁদের প্রশংসা করলেন। মাআরিফুল কুরআন একে ভালো গুণ বলে যে তাঁরা মূর্খ প্রতিপক্ষকে সালাম বলে দেন, তার সঙ্গে জড়িয়ে পড়েন না। মুয়াসসার শেষ করে সবচেয়ে বড় পরিসরে: আল্লাহর দিকে যাঁরা ডাকেন, তাঁদের বলার মতো সেরা কথাগুলোর একটি এটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When It Is Said to Me",
+          "bn": "কথাটা যখন আমাকেই বলা"
+        },
+        "p": [
+          {
+            "en": "The verse describes certain believers and the talk that reached them. It licenses nothing against any living person or community: no contempt for the followers of another religion, and no right to call a neighbour or relative ignorant and cut him off. Nor does it order anyone to bear cruelty in silence or to stay within its reach. Someone who is being threatened or harmed may leave, may ask for help and may say what was done. The next verse, 28:56, says that guiding hearts belongs to Allah, so turning from a person's words is no verdict on the person.",
+            "bn": "এ আয়াত কিছু মুমিনের কথা বলে, আর বলে তাঁদের কানে আসা কথার কথা। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এতে কোনো কিছুর অনুমতি নেই। অন্য ধর্মের মানুষকে তুচ্ছ করার অনুমতি নেই, প্রতিবেশী বা আত্মীয়কে জাহিল বলে সম্পর্ক ছিন্ন করার অধিকারও নেই। নীরবে নিষ্ঠুরতা সয়ে যেতে হবে বা তার নাগালের মধ্যেই থেকে যেতে হবে, এমন হুকুমও এখানে নেই। যাকে হুমকি দেওয়া হচ্ছে বা যার ক্ষতি করা হচ্ছে, সে সরে যেতে পারে, সাহায্য চাইতে পারে, কী ঘটেছে তা বলতে পারে। পরের আয়াত ২৮:৫৬ জানায়, অন্তরকে হিদায়াত দেওয়া আল্লাহর কাজ। তাই কারও কথা থেকে মুখ ফেরানো মানে সেই মানুষটির উপর রায় দেওয়া নয়।"
+          },
+          {
+            "en": "For the smaller quarrels of an ordinary week, the four statements can be tried in order. A message arrives that was written to sting. I can stop reading it a second time. I can remember that my deeds are mine and go back to them. I can make the other person safe from me, which includes what I say about him afterwards to people who were not there. And I can decide not to go looking for the next round.",
+            "bn": "সাধারণ একটা সপ্তাহের ছোটখাটো ঝগড়ায় এই চারটি কথা একে একে কাজে লাগিয়ে দেখা যায়। খোঁচা দেওয়ার জন্যই লেখা একটা মেসেজ এল। সেটা দ্বিতীয়বার না পড়লেও চলে। মনে করতে পারি আমার আমল আমার, তারপর নিজের কাজে ফিরে যেতে পারি। মানুষটাকে আমার হাত থেকে নিরাপদ রাখতে পারি, আর যারা সেখানে ছিল না তাদের কাছে পরে তার নামে যা বলি সেটাও এর মধ্যে পড়ে। ঠিক করতে পারি, পরের দফার খোঁজে আর যাব না।"
+          }
+        ]
+      }
+    ]
+  },
   "28:56": {
     "sections": [
       {
