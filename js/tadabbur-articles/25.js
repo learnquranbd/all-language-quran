@@ -7555,6 +7555,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:69": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Sentence Still Unfinished",
+          "bn": "যে বাক্য এখনো শেষ হয়নি"
+        },
+        "p": [
+          {
+            "en": "Yuda'af lahu l-'adhabu yawma l-qiyamati wa-yakhlud fihi muhana: multiplied for him is the punishment on the Day of Resurrection, and he will abide therein humiliated. The him is whoever does that, the person left standing at the end of 25:68, where three acts were named: calling on another god with Allah, taking a life He made sacred, and zina. What those words cover, and the question put to the Prophet ﷺ behind them, belong to the reflection on 25:68. Here the surah says what the penalty is like.",
+            "bn": "ইউদাআফ লাহুল আযাবু ইয়াওমাল কিয়ামাতি ওয়া ইয়াখলুদ ফীহি মুহানা: কিয়ামতের দিন তার শাস্তি বহুগুণ করা হবে, আর সেখানে সে লাঞ্ছিত হয়ে থাকবে। এই ‘তার’ কে? ২৫:৬৮ আয়াতের শেষে যার কথা রেখে আসা হয়েছে, অর্থাৎ যে ওই কাজগুলো করে। কাজ তিনটি: আল্লাহর সঙ্গে অন্য ইলাহকে ডাকা, তাঁর হারাম করা প্রাণ নেওয়া, আর জিনা। সেই কথাগুলোর ব্যাখ্যা আর তার পেছনে নবী ﷺ-কে করা প্রশ্নটি ২৫:৬৮ আয়াতের আলোচনায় আছে। এখানে সূরা জানাচ্ছে, শাস্তিটা কেমন।"
+          },
+          {
+            "en": "A reader who has done one of these things should know at once that the sentence does not stop here. The next word in the surah is illa, except: Except for those who repent, believe and do righteous work (25:70). Ibn Kathir explains the join between the two verses: the recompense of these ugly deeds is what has been mentioned, except for whoever turns to Allah from all of it in this world, for Allah accepts his repentance. The warning is real, and so is the way out of it.",
+            "bn": "এ কাজগুলোর কোনো একটি যে করে ফেলেছে, তার শুরুতেই জানা দরকার, কথা এখানে থামেনি। সূরার ঠিক পরের শব্দটি ইল্লা, মানে ‘তবে’: তবে যারা তওবা করে, ঈমান আনে আর নেক আমল করে (২৫:৭০)। দুই আয়াতের জোড়টা ইবন কাসীর এভাবে বোঝান: এসব কুৎসিত কাজের প্রতিফল তা-ই, যা বলা হলো। তবে দুনিয়াতে থাকতেই যে এর সবকিছু ছেড়ে আল্লাহর দিকে ফেরে, আল্লাহ তার তওবা কবুল করেন। সতর্কবাণী সত্য, তা থেকে বেরোনোর পথও সত্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How the Two Verbs End",
+          "bn": "দুই ক্রিয়ার শেষে কী"
+        },
+        "p": [
+          {
+            "en": "The two verbs, yuda'af and yakhlud, are recited with different endings, and the commentaries sort the reciters differently. At-Tabari says the readers of the cities in general, apart from 'Asim, cut both verbs short, yuda'af and yakhlud, while 'Asim ended both with u, yuda'afu and yakhludu. Al-Qurtubi gives the u ending to 'Asim in Abu Bakr's transmission, and the short ending to Nafi', Hamza and al-Kisa'i, among others. Al-Baghawi too has Abu Bakr on the u.",
+            "bn": "ইউদাআফ আর ইয়াখলুদ, ক্রিয়া দুটির শেষটা একাধিকভাবে পড়া হয়। আর কে কীভাবে পড়েছেন, সে হিসাব তাফসীরগুলোতে এক নয়। তাবারী বলেন, আসিম ছাড়া বিভিন্ন শহরের কারীরা সাধারণভাবে দুটিকেই জযম দিয়ে পড়েছেন: ইউদাআফ, ইয়াখলুদ। আসিম দুটিতেই পেশ দিয়েছেন: ইউদাআফু, ইয়াখলুদু। কুরতুবী পেশের পাঠটি দেন আবু বকরের বর্ণনায় আসিমের নামে, আর জযমের পাঠ নাফি, হামযা, কিসাঈ ও আরও কারও নামে। বাগাভীও আবু বকরকে পেশের দিকে রাখেন।"
+          },
+          {
+            "en": "There is a second difference, inside the first verb. Al-Qurtubi reports that Ibn Kathir the reciter, who is not the commentator, dropped the long a and doubled the consonant, yuda''af, with the short ending. Ibn 'Amir is placed differently: al-Qurtubi gives him the long a with the short ending, al-Baghawi the doubled consonant with u, and Ibn 'Ashur lists him twice: doubled with the short ending, and long a with u. At-Tabari calls the short ending correct in his view, for a reason of grammar. The others here record the readings without choosing, as we do. Whether the two forms differ in meaning is taken up at 33:30.",
+            "bn": "আরেকটি পার্থক্য আছে প্রথম ক্রিয়াটির ভেতরে। কুরতুবী জানান, কারী ইবন কাসীর, যিনি মুফাসসির ইবন কাসীর নন, আলিফ বাদ দিয়ে আইনে তাশদীদ দিয়ে পড়েছেন: ইউদা''আফ, শেষে জযম। ইবন আমিরের পাঠ নিয়ে সূত্রগুলো এক নয়। কুরতুবীর কাছে তা আলিফ আর জযম দিয়ে, বাগাভীর কাছে তাশদীদ আর পেশ দিয়ে। ইবন আশূর তাঁর নাম লেখেন দুই জায়গায়: তাশদীদ ও জযমের পাঠে, আবার আলিফ ও পেশের পাঠে। তাবারীর মতে জযমের পাঠই সঠিক, আর তার পক্ষে তিনি ব্যাকরণের যুক্তি দেন। এখানকার অন্যরা কোনোটি বেছে না নিয়ে পাঠগুলো শুধু লিখে রাখেন, এ আলোচনাও তা-ই করছে। ক্রিয়ার দুই রূপে অর্থের তফাত আছে কি না, সে কথা ৩৩:৩০ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Opening Up the Word Athama",
+          "bn": "আসামা শব্দটির ভাঁজ খোলা"
+        },
+        "p": [
+          {
+            "en": "With the short ending, the verse leans on the verse before it. At-Tabari says it explains the athama of 25:68. Al-Qurtubi calls yuda'af a substitute for yalqa, will meet, and quotes Sibawayh: the multiplying of the punishment is the meeting of athama. He illustrates it with a line of poetry: when you come to us, when you alight at our homes, you find thick firewood and a fire ablaze. Alighting only says again what coming meant. Az-Zamakhshari, who cites the same line, says the two verbs here share a meaning.",
+            "bn": "জযমের পাঠে আয়াতটি ভর দেয় আগের আয়াতের উপর। তাবারী বলেন, ২৫:৬৮ আয়াতের আসামা শব্দটিরই ব্যাখ্যা এটি। কুরতুবী বলেন, ইউদাআফ এসেছে ইয়ালকা, মানে ‘সাক্ষাৎ পাবে’, এ ক্রিয়ার বদলে। তিনি সীবাওয়াইহর কথা আনেন: শাস্তি বহুগুণ হওয়াটাই আসামার সাক্ষাৎ পাওয়া। উদাহরণ দেন কবিতার একটি পঙ্‌ক্তি দিয়ে: যখন তুমি আমাদের কাছে আসবে, আমাদের বাড়িতে এসে উঠবে, তখন পাবে মোটা মোটা কাঠ আর দাউদাউ আগুন। এসে ওঠা কথাটা আসারই আরেক নাম। যামাখশারীও পঙ্‌ক্তিটি এনে বলেন, এখানে দুই ক্রিয়ার অর্থ এক।"
+          },
+          {
+            "en": "With the u ending, the sentence begins afresh. At-Tabari says that for 'Asim the speech was complete at athama, and then it started again. Al-Qurtubi offers two accounts: the verb is cut off from what precedes it, or it answers an unspoken question, as if someone asked, what is the meeting of athama, and was told, the punishment is multiplied for him. Ibn 'Ashur too calls it a new sentence that explains. So on several of these accounts, by either ending, the verse tells the listener what that heavy word at the end of 25:68 holds.",
+            "bn": "পেশের পাঠে বাক্যটি নতুন করে শুরু হয়। তাবারী বলেন, আসিমের কাছে কথা আসামা শব্দেই পূর্ণ হয়েছিল, তারপর আবার শুরু হয়েছে। কুরতুবী দুটি ব্যাখ্যা দেন। হয় ক্রিয়াটি আগের কথা থেকে আলাদা, নয়তো এটি না-বলা এক প্রশ্নের উত্তর। যেন কেউ জানতে চাইল, আসামার সাক্ষাৎ পাওয়া মানে কী? তাকে বলা হলো, তার শাস্তি বহুগুণ করা হবে। ইবন আশূরও একে বলেন ব্যাখ্যা দেওয়ার জন্য আনা নতুন বাক্য। তাই এসব ব্যাখ্যার কয়েকটিতে, শেষটা যেভাবেই পড়া হোক, আয়াতটি শ্রোতাকে জানাচ্ছে ২৫:৬৮ আয়াতের শেষের ভারী শব্দটির ভেতরে কী আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Makes It Multiply",
+          "bn": "শাস্তি বহুগুণ হয় কেন"
+        },
+        "p": [
+          {
+            "en": "What does multiplied mean here? Ibn Kathir explains it in two verbs: it is repeated upon him and it is made heavy. Ibn 'Ashur allows that the word may be used for strength alone, a severe punishment, and not for the repeating of a measured one. But he also gives an account in which something really is added up, and az-Zamakhshari and ar-Razi give one close to it. The sources do not settle on a single picture, so each is given here under its own name.",
+            "bn": "এখানে ‘বহুগুণ’ কথাটার মানে কী? ইবন কাসীর দুটি ক্রিয়ায় বোঝান: শাস্তি তার উপর বারবার ফিরে আসবে, আর তা কঠোর করা হবে। ইবন আশূরের মতে শব্দটি শুধু তীব্রতা বোঝাতেও আসতে পারে, অর্থাৎ কঠিন শাস্তি, মাপা কোনো শাস্তির পুনরাবৃত্তি নয়। তবে তিনি আরেকটি ব্যাখ্যাও দেন, যেখানে সত্যিই কিছু যোগ হতে থাকে। যামাখশারী আর রাযীর ব্যাখ্যাও তার কাছাকাছি। সূত্রগুলো একটিমাত্র ছবিতে এসে থামে না, তাই এখানে প্রতিটি কথা যাঁর, তাঁর নামেই রাখা হলো।"
+          },
+          {
+            "en": "Az-Zamakhshari puts the question to himself and answers it. When one who associates others with Allah commits sins along with that, he is punished for the association and for the sins together, so the penalty multiplies because the things punished have multiplied. Ar-Razi gives the same cause. Ma'arif al-Qur'an reads it likewise: a first punishment for disbelief, doubled when these sins were committed as well. Ibn 'Ashur says each crime named brings a punishment that fits it, and the greatest punishment, for the greatest crime, is not treated as covering the rest.",
+            "bn": "যামাখশারী প্রশ্নটা নিজেই তোলেন, নিজেই উত্তর দেন। যে আল্লাহর সঙ্গে শরীক করে, সে যখন তার সঙ্গে অন্য গুনাহও করে, তখন শিরক আর গুনাহ দুটির জন্যই তাকে শাস্তি পেতে হয়। শাস্তি বাড়ে, কারণ যার জন্য শাস্তি তা-ই বেড়েছে। রাযীও একই কারণ বলেন। মাআরিফুল কুরআনের পাঠও এমন: প্রথম শাস্তি কুফরের জন্য, আর এসব গুনাহও করে থাকলে তা দ্বিগুণ। ইবন আশূর বলেন, এখানে বলা প্রতিটি অপরাধের জন্য তার উপযুক্ত শাস্তি আছে। সবচেয়ে বড় অপরাধের সবচেয়ে বড় শাস্তি দিয়ে বাকিগুলোর হিসাব চুকে যায় না।"
+          },
+          {
+            "en": "Ibn 'Ashur also says why this needed announcing. It is a notice that associating others with Allah does not save anyone from answering for the crimes and harms he commits besides, because the call to Islam came asking people to give up both. On that account, as we read it, a life taken is still counted as a life taken. The same verb stands over other people for other reasons: the reflections on 11:20 and 33:30 tell those, and nothing in this verse should be read back into them.",
+            "bn": "কথাটা জানিয়ে দেওয়ার দরকার কেন ছিল, ইবন আশূর তা-ও বলেন। এটি এক সতর্কতা: শিরক করেছে বলে কেউ তার বাকি অপরাধ আর অনিষ্টের দায় থেকে বেঁচে যাবে না। কারণ ইসলামের ডাক মানুষকে শিরক আর সব অনিষ্ট, দুটিই ছাড়তে বলেছে। আমাদের পাঠে, এ ব্যাখ্যায় একটি প্রাণ নেওয়ার হিসাব আলাদা করেই থেকে যায়। একই ক্রিয়া কুরআনে অন্য মানুষের বেলায় অন্য কারণেও এসেছে। সেসব কথা ১১:২০ ও ৩৩:৩০ আয়াতের আলোচনায় আছে, এ আয়াতের কথা সেখানে টেনে নেওয়া ঠিক হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Squared With a Single Recompense",
+          "bn": "একটি মন্দের একটিই প্রতিফল"
+        },
+        "p": [
+          {
+            "en": "Al-Alusi sees a question that a careful reader of the Qur'an will ask. Elsewhere Allah says, And the retribution for an evil act is an evil one like it (42:40), and that whoever comes with an evil deed will not be recompensed except the like thereof (6:160). How then can a punishment be multiplied? He passes on an answer under the words it was said: because the disobedience was joined to disbelief. On that answer, as we read it, no deed is paid back beyond its like. There is simply more than one deed to answer for.",
+            "bn": "কুরআনের মনোযোগী পাঠকের মনে যে প্রশ্ন উঠবেই, আলূসী সেটি তুলে ধরেন। অন্য জায়গায় আল্লাহ বলেছেন, মন্দের প্রতিফল তার মতোই একটি মন্দ (৪২:৪০)। আরও বলেছেন, যে মন্দ কাজ নিয়ে আসবে, তাকে শুধু তার সমান প্রতিফলই দেওয়া হবে (৬:১৬০)। তাহলে শাস্তি বহুগুণ হয় কী করে? ‘বলা হয়েছে’ কথাটি দিয়ে তিনি এক উত্তর আনেন: কারণ সেখানে কুফরের সঙ্গে নাফরমানিও যোগ হয়েছে। আমাদের পাঠে, এ উত্তর ধরলে কোনো কাজের প্রতিফলই তার সমানের বেশি হয় না। জবাব দেওয়ার মতো কাজই সেখানে একাধিক।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an starts from the same principle and draws a boundary with it. The Qur'an and the Sunnah both say that one sin meets one punishment, so, it argues, this phrase cannot be speaking of a believer who sinned. A general narration in Sahih Muslim (2687), which none of these commentaries attaches to this verse, carries the principle and then goes further. There Allah says that an evil deed is repaid with one like it, or is forgiven. Its wording is given in the reflection on 6:160.",
+            "bn": "মাআরিফুল কুরআন একই নীতি থেকে শুরু করে একটি সীমা টানে। কুরআন ও সুন্নাহ দুটিই বলে, এক গুনাহর এক শাস্তি। তাই তার যুক্তি, গুনাহগার মুমিনের কথা এ বাক্যে বলা হতে পারে না। সহীহ মুসলিমের একটি সাধারণ হাদীসে (২৬৮৭) নীতিটি আছে, যদিও এসব তাফসীরের কোনোটি একে এ আয়াতের সঙ্গে জোড়েনি। হাদীসটি আরও এক ধাপ এগিয়ে যায়। সেখানে আল্লাহ জানান, মন্দ কাজের প্রতিফল তার সমান একটিই, অথবা তা মাফ। পুরো কথাটি ৬:১৬০ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Stays Without End",
+          "bn": "চিরকাল থাকবে কে"
+        },
+        "p": [
+          {
+            "en": "Wa-yakhlud fihi: and he will abide in it. At-Tabari explains that he remains there without end, in humiliation, and adds no limit on who is meant. As-Sa'di does. The threat of abiding forever is certain, he says, for whoever did all three, and likewise for whoever associated others with Allah, and a severe punishment is threatened for each of the three. But whoever killed or committed zina is not covered by the eternity, because the Qur'an and the Sunnah show that no believer stays in the Fire forever.",
+            "bn": "ওয়া ইয়াখলুদ ফীহি: আর সে তাতে থেকে যাবে। তাবারীর ব্যাখ্যায়, সে সেখানে লাঞ্ছনার মধ্যে থাকবে, যার কোনো শেষ নেই। কার কথা বলা হচ্ছে, সে বিষয়ে তিনি কোনো সীমা টানেন না। সীমা টানেন সা'দী। তিনি বলেন, যে তিনটিই করেছে তার জন্য চিরকাল থাকার হুঁশিয়ারি নিশ্চিত, যে শিরক করেছে তার জন্যও। আর তিনটির প্রতিটির জন্যই কঠিন শাস্তির হুঁশিয়ারি আছে। কিন্তু হত্যাকারী বা জিনাকারী এই চিরকালের আওতায় পড়ে না। কারণ কুরআন ও সুন্নাহ জানায়, কোনো মুমিন জাহান্নামে চিরকাল থাকবে না।"
+          },
+          {
+            "en": "Al-Muyassar attaches the eternity to the same two cases. Ma'arif al-Qur'an says no believer will be left in the Fire forever, however great his sin. Ibn 'Ashur takes that in the previous verse to point to all three acts together, so that whoever does only some of them, association aside, has a lesser recompense. He adds that many proofs show that sins short of disbelief do not bring eternity, which means the verse's apparent wording has to be interpreted. In his account it was association that required the abiding.",
+            "bn": "মুয়াসসারও চিরকাল থাকার কথাটি এই দুই ক্ষেত্রেই রাখে। মাআরিফুল কুরআন বলে, গুনাহ যত বড়ই হোক, কোনো মুমিনকে চিরকাল জাহান্নামে ফেলে রাখা হবে না। ইবন আশূরের মতে আগের আয়াতের ‘এসব’ কথাটি তিনটি কাজকে একসঙ্গে বোঝায়। তাই শিরক বাদে এর কেবল কিছু যে করে, তার প্রতিফল তুলনায় কম। তিনি আরও বলেন, কুফরের নিচের গুনাহ যে চিরকালের শাস্তি আনে না, তার বহু দলিল আছে। কাজেই আয়াতের বাহ্যিক কথাটির ব্যাখ্যা দরকার। তাঁর বিশ্লেষণে চিরকাল থাকাটা এসেছে শিরকের কারণে।"
+          },
+          {
+            "en": "The multiplying, too, az-Zamakhshari, ar-Razi and Ma'arif al-Qur'an explain through someone who joined these sins to association or disbelief. As-Sa'di appeals to the Sunnah without quoting it; a general narration of that kind, al-Bukhari's (44) from Anas (RA), is given in the reflection on 2:80. And every threat here, even for whoever did all three, stands before an exception. Ibn Kathir reads 25:70 as showing that a killer's repentance is accepted too; where scholars differed is told in the reflections on 4:92, 4:93 and 25:70. Then 25:71 says that whoever repents and does righteous work has truly turned to Allah.",
+            "bn": "শাস্তি বহুগুণ হওয়ার কথাটিও যামাখশারী, রাযী ও মাআরিফুল কুরআন এমন মানুষের বেলায় বোঝান, যে শিরক বা কুফরের সঙ্গে এসব গুনাহও করেছে। সা'দী সুন্নাহর কথা বলেন, কিন্তু কোনো হাদীস উদ্ধৃত করেন না। এ ধরনের একটি সাধারণ হাদীস আনাস (রাঃ) থেকে বুখারীতে (৪৪) আছে, আর তা দেওয়া আছে ২:৮০ আয়াতের আলোচনায়। আর এখানকার প্রতিটি হুঁশিয়ারির পরেই একটি ব্যতিক্রম আছে, তিনটি কাজই যে করেছে, তার জন্যও। ইবন কাসীরের মতে ২৫:৭০ থেকে বোঝা যায়, হত্যাকারীর তওবাও কবুল হয়। এ নিয়ে আলিমদের মতভেদের কথা আছে ৪:৯২ ও ৪:৯৩ আয়াতের আলোচনায়, আর ২৫:৭০ আয়াতের আলোচনায়। তারপর ২৫:৭১ জানায়, যে তওবা করে আর নেক আমল করে, সে সত্যিই আল্লাহর দিকে ফিরেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Muhana, the Last Word",
+          "bn": "শেষ শব্দ মুহানা"
+        },
+        "p": [
+          {
+            "en": "The verse ends on muhana, humiliated. Ibn Kathir glosses it as contemptible and abased. Al-Qurtubi gives four words: abased, spurned, kept far off, driven away. Ibn 'Ashur says it describes a humiliation over and above what the punishment itself carries, in being insulted and belittled. For al-Alusi, pain of the body and pain of the spirit are brought together in it. Ar-Razi draws the principle: punishment is pure harm joined with abasement, just as reward is pure benefit joined with honour.",
+            "bn": "আয়াত শেষ হয় মুহানা শব্দে: লাঞ্ছিত অবস্থায়। ইবন কাসীর এর অর্থ করেন তুচ্ছ ও অপদস্থ। কুরতুবী চারটি শব্দ দেন: অপদস্থ, ধিক্কৃত, দূরে সরিয়ে রাখা, তাড়িয়ে দেওয়া। ইবন আশূর বলেন, শাস্তির ভেতরে যে লাঞ্ছনা এমনিতেই থাকে, এ তার উপরে বাড়তি লাঞ্ছনা: তাকে গালমন্দ করা হবে, হেয় করা হবে। আলূসীর কাছে এখানে শরীরের কষ্ট আর মনের কষ্ট একসঙ্গে মিলেছে। রাযী মূলনীতিটা বলে দেন: শাস্তি হলো নিখাদ ক্ষতি, যার সঙ্গে থাকে অপমান, যেমন পুরস্কার হলো নিখাদ কল্যাণ, যার সঙ্গে থাকে সম্মান।"
+          },
+          {
+            "en": "The surah itself shows the other half of that pair. A little further on, the servants of the Most Merciful are given the Chamber, and they will be received therein with greetings and words of peace (25:75). The ending there is a welcome, and here it is a turning away. Set side by side, as we read them, they show that what is at stake is more than comfort or pain. It is also whether a person is met with honour. The passage began by giving these servants a name of honour, tied to the Most Merciful (25:63).",
+            "bn": "এ জোড়ার অন্য দিকটা সূরা নিজেই দেখায়। কয়েক আয়াত পরে রহমানের বান্দাদের দেওয়া হয় জান্নাতের উঁচু কক্ষ, আর সেখানে তাদের বরণ করা হয় অভিবাদন ও সালাম দিয়ে (২৫:৭৫)। সেখানকার পরিণতিতে আছে স্বাগত, আর এখানে ফিরিয়ে দেওয়া। আমাদের পাঠে, দুটিকে পাশাপাশি রাখলে বোঝা যায়, প্রশ্নটা শুধু আরাম বা কষ্টের নয়। একজন মানুষকে সম্মান দিয়ে গ্রহণ করা হবে কি না, প্রশ্ন সেটাও। এই অংশের শুরুতেই তো এ বান্দাদের সম্মানের এক নাম দেওয়া হয়েছে, রহমানের সঙ্গে জুড়ে (২৫:৬৩)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faith, Life and Honour Ruined",
+          "bn": "দ্বীন, প্রাণ ও সম্মানের ক্ষতি"
+        },
+        "p": [
+          {
+            "en": "Why these three and not others? As-Sa'di answers that they are among the greatest of the major sins, and he names what each destroys. Associating others with Allah is the ruin of religion, killing is the ruin of bodies, and zina is the ruin of people's honour. His words keep the earlier discussion from becoming a comfort to the careless. To say that a believer's punishment will end is not to call it light: in the same passage he affirms a severe threat over every one of the three.",
+            "bn": "অন্য কিছু নয়, এই তিনটিই কেন? সা'দীর উত্তর, এগুলো সবচেয়ে বড় কবীরা গুনাহগুলোর মধ্যে পড়ে। কোনটি কী নষ্ট করে, তা-ও তিনি বলে দেন। শিরকে নষ্ট হয় দ্বীন, হত্যায় নষ্ট হয় দেহ, আর জিনায় নষ্ট হয় মানুষের সম্মান। আগের আলোচনা শুনে কেউ যেন গা ছেড়ে না দেয়, এ কথাগুলো সেদিকে খেয়াল রাখে। মুমিনের শাস্তি একদিন শেষ হবে বলা মানে তাকে হালকা বলা নয়। একই জায়গায় তিনি তিনটির প্রতিটির জন্য কঠিন হুঁশিয়ারির কথা নিশ্চিত করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If This Verse Frightens You",
+          "bn": "এ আয়াতে যদি ভয় লাগে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what awaits whoever does these deeds and does not turn back. It licenses nothing against any living person or community, and it hands no reader a verdict on anyone, living or dead. In the hadith of the pledge, told in the reflection on 60:12, the Prophet ﷺ left those whose sin Allah had screened to Him, to punish or forgive. We do not know how another person's story ended, or what passed between them and their Lord.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এসব কাজ করে যে আর ফিরে আসে না, তার সামনে কী আছে, আয়াতটি তারই বিবরণ। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। জীবিত বা মৃত কারও ব্যাপারে রায় দেওয়ার ভারও কোনো পাঠকের হাতে তুলে দেয় না। বাই'আতের হাদীসটি আছে ৬০:১২ আয়াতের আলোচনায়। সেখানে যার গুনাহ আল্লাহ ঢেকে রেখেছেন, তার বিষয় নবী ﷺ আল্লাহর হাতেই ছেড়ে দিয়েছেন, চাইলে তিনি শাস্তি দেবেন, চাইলে ক্ষমা করবেন। অন্যের জীবনের শেষটা কেমন হয়েছে, তার আর তার রবের মধ্যে কী কথা হয়েছে, আমরা জানি না।"
+          },
+          {
+            "en": "Ar-Razi notices something hopeful in what follows. The word except, he says, would by itself show only that the punishment of one who repents is not multiplied. What proves that repentance is accepted is the promise after it, that Allah will replace their evil deeds with good. So the next verse does more than lift the multiplying from him. Ma'arif al-Qur'an calls it a solace for the very sinners spoken of here. How that exchange happens is discussed in the reflection on 25:70.",
+            "bn": "পরের কথায় রাযী আশার একটি দিক লক্ষ করেন। তাঁর মতে শুধু ‘তবে’ শব্দটি থেকে এতটুকুই বোঝা যেত যে তওবাকারীর শাস্তি বহুগুণ করা হবে না। তওবা যে কবুল হয়, তার প্রমাণ এর পরের ওয়াদা: আল্লাহ তাদের মন্দ কাজগুলো বদলে দেবেন ভালো কাজ দিয়ে। কাজেই পরের আয়াত তার উপর থেকে শুধু বাড়তি শাস্তির বোঝা নামায় না, আরও বেশি কিছু দেয়। মাআরিফুল কুরআনের ভাষায়, এখানে যাদের কথা হচ্ছে, ঠিক সেই গুনাহগারদের জন্যই তা সান্ত্বনা। বদলটা কীভাবে হয়, সে কথা ২৫:৭০ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "So if this verse finds you afraid, let the fear carry you one verse further. Leave the deed today, tell Allah you are sorry, and begin one good work you can keep. If someone was hurt by what you did, ask a person of knowledge how to make it right with them. And if it is someone else who comes to you, ashamed of what they have done, do not stop reading to them at muhana. Read them the next word too.",
+            "bn": "এ আয়াত পড়ে যদি ভয় লাগে, সেই ভয় আপনাকে আর একটি আয়াত সামনে নিয়ে যাক। কাজটা আজই ছাড়ুন, আল্লাহকে বলুন আপনি লজ্জিত, আর ধরে রাখতে পারবেন এমন একটি নেক আমল শুরু করুন। আপনার কাজে কেউ কষ্ট পেয়ে থাকলে কোনো আলিমের কাছে জেনে নিন, তার হক কীভাবে আদায় করবেন। আর যদি অন্য কেউ নিজের কাজের লজ্জা নিয়ে আপনার কাছে আসে, তাকে পড়ে শোনাতে গিয়ে মুহানা শব্দে থেমে যাবেন না। পরের শব্দটিও তাকে শোনান।"
+          }
+        ]
+      }
+    ]
+  },
   "25:70": {
     "sections": [
       {

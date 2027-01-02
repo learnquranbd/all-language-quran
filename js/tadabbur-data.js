@@ -81837,6 +81837,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Watch what you let into your heart: drop the sneer before it becomes a habit, let the verse you understood change something today, and leave other people's hearts to Allah.",
     "lessonBn": "অন্তরে কী ঢুকতে দিচ্ছেন খেয়াল রাখুন: বিদ্রূপ অভ্যাস হয়ে ওঠার আগেই ছেড়ে দিন, বোঝা আয়াতটিকে আজই কিছু বদলাতে দিন, আর অন্যের অন্তরের বিচার আল্লাহর হাতে ছেড়ে দিন।"
+  },
+  "25:69": {
+    "reflectionEn": "It is one of the hardest sentences in the surah: a punishment multiplied, and a stay in it with no honour left. It continues the warning to whoever does the three things just named: calling on another beside Allah, killing a soul He made sacred, unlawful intimacy. Yet the sentence has not finished. The very next word is except, and after it come repentance, faith and good work. So I must not read this line alone, and I must not skip it either. Read alone, it can crush someone who is already sorry. Skipped, it lets me treat grave things as small. I am not told whose name belongs here. I am told which way to walk while the door still stands open.",
+    "reflectionBn": "সূরার সবচেয়ে কঠিন বাক্যগুলোর একটি এটি। শাস্তি বাড়ানো হবে বহুগুণে, আর তার ভেতরে থাকতে হবে সব সম্মান হারিয়ে। একটু আগে তিনটি কাজের কথা এসেছে: আল্লাহর সঙ্গে অন্য কাউকে ডাকা, তাঁর হারাম করা প্রাণ নেওয়া, আর জিনা। যে এসব করে, তাকে দেওয়া সতর্কবাণীই এখানে এগিয়ে চলেছে। কিন্তু কথা এখনো শেষ হয়নি। ঠিক পরের শব্দটিই হলো ‘তবে’, আর তার পরে আসে তওবা, ঈমান ও নেক আমল। তাই এ আয়াত আমি একা পড়ব না, আবার এড়িয়েও যাব না। একা পড়লে যে মানুষটা আগে থেকেই অনুতপ্ত, সে ভেঙে পড়তে পারে। এড়িয়ে গেলে ভয়ানক গুনাহও আমার চোখে ছোট হয়ে যায়। এখানে কার নাম বসবে, তা আমাকে বলা হয়নি। বলা হয়েছে, দরজা খোলা থাকতে থাকতে কোন দিকে হাঁটতে হবে।",
+    "pointsEn": [
+      "Is there a grave wrong I have started calling small because I have grown used to it?",
+      "When a verse of warning reaches me, do I think first of someone else's name or of my own deeds?",
+      "If I have been too ashamed to turn back to Allah, what is the first step I could take today?",
+      "Have I ever spoken to someone who was sorry as if the next verse did not exist?",
+      "Whose dignity have I wounded, and how can I begin to put it right?"
+    ],
+    "pointsBn": [
+      "এমন কোনো বড় গুনাহ কি আছে, যা অভ্যাস হয়ে গেছে বলে আমি এখন ছোট করে দেখি?",
+      "সতর্কবাণীর আয়াত শুনলে আমার মনে আগে কী আসে, অন্য কারও নাম, নাকি নিজের আমল?",
+      "লজ্জায় যদি আল্লাহর দিকে ফিরতে না পেরে থাকি, তবে আজ প্রথম কোন পদক্ষেপটা নিতে পারি?",
+      "অনুতপ্ত কোনো মানুষের সঙ্গে আমি কি কখনো এমনভাবে কথা বলেছি, যেন পরের আয়াতটা নেই?",
+      "কার সম্মানে আমি আঘাত দিয়েছি, আর তা শোধরানো কোথা থেকে শুরু করতে পারি?"
+    ],
+    "lessonEn": "Take this warning seriously enough to leave what it warns of, and read on to the next verse: whatever you have done, turn back to Allah today.",
+    "lessonBn": "এ সতর্কবাণীকে এতটা গুরুত্ব দিন যেন গুনাহটা ছেড়ে দিতে পারেন, তারপর পরের আয়াতটাও পড়ুন: যা-ই করে থাকুন, আজই আল্লাহর দিকে ফিরে আসুন।"
   }
 };
 
