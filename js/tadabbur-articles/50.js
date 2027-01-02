@@ -3723,6 +3723,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "50:36": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Garden Back to Earth",
+          "bn": "জান্নাতের কথা থেকে মাটির পৃথিবীতে"
+        },
+        "p": [
+          {
+            "en": "Wa kam ahlakna qablahum min qarnin hum ashaddu minhum batshan fa-naqqabu fi l-biladi hal min mahis: how many a generation We destroyed before them, mightier than these in striking power, and they searched through the lands: is there any place of escape? Just before this the righteous were in the Garden, with whatever they wish and more besides (50:35). Now, in fifteen Arabic words, the surah comes back to the ground under its listeners' feet, and to the people who lived on it before them.",
+            "bn": "ওয়া কাম আহলাকনা কাবলাহুম মিন কারনিন হুম আশাদ্দু মিনহুম বাতশান ফানাক্কাবূ ফিল বিলাদি হাল মিম মাহীস: এদের আগে আমি কত প্রজন্মকে ধ্বংস করেছি, যারা শক্তিতে এদের চেয়ে প্রবল ছিল, আর তারা দেশে দেশে চষে বেড়িয়েছিল; পালানোর কোনো জায়গা আছে কি? ঠিক আগের আয়াতে মুত্তাকীরা ছিলেন জান্নাতে। যা চান তা-ই পাচ্ছেন, আছে তারও বেশি (৫০:৩৫)। এবার আরবির পনেরোটি শব্দে সূরা ফিরে এল শ্রোতাদের পায়ের নিচের মাটিতে, তাদের আগে এখানে যারা বাস করে গেছে তাদের কাছে।"
+          },
+          {
+            "en": "Before them means before the first listeners. At-Tabari names these as the polytheists of Quraysh who denied Muhammad ﷺ, and al-Muyassar agrees. Al-Qurtubi has the words spoken to the Prophet ﷺ himself: how many nations We destroyed, O Muhammad, before your people. In 50:12 to 50:14 the surah had listed ruined nations by name. Here nobody is named. The same opening, how many a generation We destroyed before them, also begins 19:74 and 19:98, and the reflection on 19:74 sets the three side by side.",
+            "bn": "'এদের আগে' মানে প্রথম শ্রোতাদের আগে। তাবারী এদের পরিচয় দেন কুরাইশের মুশরিক বলে, যারা মুহাম্মদ ﷺ-কে অস্বীকার করেছিল। মুয়াসসারও তা-ই বলে। কুরতুবীর ব্যাখ্যায় কথাটা সরাসরি নবী ﷺ-কেই বলা: হে মুহাম্মদ, আপনার কওমের আগে কত জাতিকে আমি ধ্বংস করেছি! ৫০:১২ থেকে ৫০:১৪ আয়াতে সূরা ধ্বংস হওয়া জাতিগুলোর নাম ধরে ধরে বলেছিল। এখানে কারও নাম নেই। 'এদের আগে আমি কত প্রজন্মকে ধ্বংস করেছি', এই একই সূচনা আছে ১৯:৭৪ ও ১৯:৯৮ আয়াতেও। ১৯:৭৪ আয়াতের আলোচনায় তিনটিকে পাশাপাশি রাখা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Granted Every Advantage but One",
+          "bn": "সবই ছিল, শুধু রেহাই ছিল না"
+        },
+        "p": [
+          {
+            "en": "The comparison turns on batsh. Al-Muyassar explains it with two words, strength and overpowering force. As-Sa'di explains it as strength and the traces they left on the earth. Ibn Kathir widens the gap: they were more numerous than these, stronger, and they worked the land and built on it more than these have. His wording stays close to 30:9, where the comparison is made at greater length, and the reflection on that verse looks at the ploughing and the building.",
+            "bn": "তুলনাটা দাঁড়িয়ে আছে 'বাতশ' শব্দের ওপর। মুয়াসসার এর অর্থ করে দুটি শব্দে: শক্তি আর দাপট। সা'দীর ব্যাখ্যায় এটি শক্তি, সেই সঙ্গে জমিনে রেখে যাওয়া তাদের নিদর্শন। ইবন কাসীর ব্যবধানটা আরও বড় করে দেখান: তারা সংখ্যায় এদের চেয়ে বেশি ছিল, শক্তিতেও বেশি, জমিন চষেছে ও আবাদ করেছে এদের চেয়ে বেশি। তাঁর ভাষা ৩০:৯ আয়াতের খুব কাছাকাছি, যেখানে একই তুলনা এসেছে আরও বিস্তারিতভাবে। সেই চাষ আর নির্মাণের কথা আছে ওই আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Notice how the argument is built. It does not say that the earlier peoples were weak and so they fell. It grants them the very strength the living were proud of, and more of it. Ibn Kathir and as-Sa'di both join the next clause to this one with the same phrase, and for this reason He said: they were that strong, and so they did in the lands what they did. Their reach across the earth showed their power. The end of the verse asks how far that reach could carry them.",
+            "bn": "যুক্তিটা কীভাবে সাজানো, খেয়াল করুন। আয়াত বলছে না যে আগের লোকেরা দুর্বল ছিল বলে শেষ হয়ে গেছে। জীবিতরা যে শক্তি নিয়ে গর্ব করত, তা-ই তাদের ছিল, বরং বেশিই ছিল। ইবন কাসীর ও সা'দী দুজনেই পরের অংশটাকে এর সঙ্গে জোড়েন একই কথা দিয়ে: 'এ জন্যই তিনি বলেছেন'। অর্থাৎ এত শক্তি ছিল বলেই তারা দেশে দেশে যা করেছে তা করতে পেরেছে। জমিনজুড়ে তাদের নাগালেই ধরা পড়ে তাদের শক্তি। সেই নাগাল তাদের কত দূর নিতে পারল, আয়াতের শেষটুকু সে প্রশ্নই তোলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb That Bores Through",
+          "bn": "যে ক্রিয়া ছিদ্র করে এগোয়"
+        },
+        "p": [
+          {
+            "en": "Fa-naqqabu comes from a root about holes. Al-Qurtubi says naqb is piercing a thing and going into it. A hole made in a wall has that name, and so, he relays from Ibn as-Sikkit, does a road through a mountain. At-Tabari's paraphrase keeps the picture: they pierced the lands, travelled in them, went around them and pushed on to their furthest parts. Ma'arif al-Qur'an says the word literally means to make a hole, and is used for journeying through distant country.",
+            "bn": "'ফানাক্কাবূ' যে মূল থেকে এসেছে, তার সঙ্গে ছিদ্রের সম্পর্ক। কুরতুবী বলেন, নাকব মানে কোনো কিছু ফুঁড়ে তার ভেতরে ঢোকা। দেয়ালে করা গর্তেরও এ নাম। ইবনুস সিক্কীতের বরাতে তিনি আনেন, পাহাড়ের ভেতরের পথকেও নাকব বলে। তাবারীর ব্যাখ্যায় ছবিটা অটুট থাকে: তারা দেশ ফুঁড়ে এগিয়েছে, তাতে চলেছে, ঘুরেছে, ঢুকে গেছে একেবারে দূরতম প্রান্তে। মাআরিফুল কুরআন বলে, শব্দটির আক্ষরিক অর্থ ছিদ্র করা, আর ব্যবহারে তা দূর দেশে সফর করা বোঝায়।"
+          },
+          {
+            "en": "Al-Baghawi starts from the road instead of the hole. Naqb is a road, he writes, so it is as though they had taken every road there is. Al-Qurtubi has one more picture, with no name attached: they left their mark on the lands as iron marks what it bores into. The root is rare in the Qur'an. Besides this verse it appears in 5:12, in naqib, a leader, and in 18:97, where Ya'juj and Ma'juj could not make a naqb, a hole, through the barrier. There a wall could not be pierced. Here whole lands were, and the question of a way out remained.",
+            "bn": "বাগাভী শুরু করেন গর্ত থেকে নয়, পথ থেকে। তিনি লেখেন, নাকব মানে পথ, যেন তারা কোনো পথই বাদ রাখেনি। কুরতুবী আরেকটি ছবি দেন, তবে কার কথা তা বলেন না: লোহা যা ফুঁড়ে যায় তাতে যেমন দাগ রাখে, তারাও দেশে দেশে তেমন দাগ রেখে গেছে। কুরআনে এ মূলের শব্দ খুব কম। এ আয়াত ছাড়া আছে ৫:১২ আয়াতে 'নাকীব', অর্থাৎ নেতা, আর ১৮:৯৭ আয়াতে। সেখানে ইয়াজুজ ও মাজুজ প্রাচীরে কোনো নাকব, অর্থাৎ ছিদ্র, করতে পারেনি। সেখানে একটা দেয়ালও ফোঁড়া যায়নি। এখানে দেশের পর দেশ ফুঁড়ে যাওয়া হলো, তবু বেরোনোর পথের প্রশ্নটা রয়েই গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Travelled Far, or Left Traces",
+          "bn": "দূরে সফর, নাকি রেখে যাওয়া চিহ্ন"
+        },
+        "p": [
+          {
+            "en": "For some of the early authorities the verb is movement. Mujahid, as Ibn Kathir gives him, said they journeyed through the land; in at-Tabari's report he keeps to the word itself, they did that boring through in the lands. Qatada said they travelled, in Ibn Kathir, and went all around, in al-Qurtubi. Al-Qurtubi has two more names: an-Nadr ibn Shumayl, they circled round, and al-Mu'arrij, they went far off. Al-Baghawi sets down a run of such verbs: they travelled, journeyed, moved about and went round.",
+            "bn": "প্রথম যুগের কারও কারও কাছে ক্রিয়াটি চলাফেরার। ইবন কাসীরের উদ্ধৃতিতে মুজাহিদ বলেন, তারা জমিনে সফর করেছে। তাবারীর বর্ণনায় তিনি শব্দটির কাছেই থাকেন: তারা দেশে দেশে সেই 'নাকব'-এর কাজই করেছে। কাতাদার কথা ইবন কাসীরে এসেছে 'তারা চলেছে', কুরতুবীতে 'তারা ঘুরে বেড়িয়েছে'। কুরতুবী আরও দুজনের নাম আনেন। নাদর ইবন শুমাইলের মতে তারা চক্কর দিয়েছে, মুআররিজের মতে তারা বহু দূরে চলে গেছে। বাগাভী এমন কয়েকটি ক্রিয়া পরপর বসান: তারা সফর করেছে, পথ চলেছে, এদিক-ওদিক গেছে, ঘুরে বেড়িয়েছে।"
+          },
+          {
+            "en": "For others it is about what stayed behind. Ibn 'Abbas (RA), in at-Tabari, Ibn Kathir and al-Qurtubi alike, said aththaru, they left traces. As-Sa'di describes such traces and does not mention travel: they built strong forts and high dwellings, planted trees, made rivers flow, sowed, built up and tore down. The first reading shows a people always on the road, the second what they put on the land where they stopped. At-Tabari lists the word of Ibn 'Abbas among those who said much the same as he did, which suggests that he heard no quarrel between them.",
+            "bn": "অন্যদের কাছে কথাটা পেছনে যা রয়ে গেল তা নিয়ে। তাবারী, ইবন কাসীর ও কুরতুবী তিনজনেই ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা আনেন 'আসসারূ', তারা চিহ্ন রেখে গেছে। সা'দী এমন চিহ্নেরই বর্ণনা দেন, সফরের কথা তোলেন না: তারা মজবুত দুর্গ আর উঁচু ঘরবাড়ি বানিয়েছে, গাছ লাগিয়েছে, নদী বইয়েছে, ফসল বুনেছে, গড়েছে, ভেঙেছে। প্রথম ব্যাখ্যায় দেখি সারাক্ষণ পথে থাকা মানুষ, দ্বিতীয়টিতে দেখি তারা যেখানে থেমেছে সেখানে কী রেখে গেছে। তাবারী ইবন আব্বাস (রাঃ)-এর কথাটা রাখেন তাঁদের মধ্যে, যাঁরা তাঁর নিজের মতোই বলেছেন। এতে মনে হয়, দুটোর মধ্যে তিনি বিরোধ দেখেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Trade Routes, or Escape Routes",
+          "bn": "ব্যবসার পথ, নাকি পালানোর পথ"
+        },
+        "p": [
+          {
+            "en": "Why were they on the move? Ibn Kathir explains Qatada's word, they travelled, by saying that they went about the lands seeking provision, trade and earnings, more than you have gone about in them. Ma'arif al-Qur'an also says trade and business. On this reading the searching was ordinary life, only very busy. The same lands return in 3:196, where the free movement of deniers through them is not to deceive anyone, and the reflection on that verse takes up the warning.",
+            "bn": "তারা ঘুরছিল কেন? কাতাদার কথা 'তারা চলেছে', আর ইবন কাসীর তা খুলে বলেন: তারা দেশে দেশে ঘুরেছে রিজিক, ব্যবসা আর উপার্জনের খোঁজে, তোমরা যত ঘুরেছ তার চেয়েও বেশি। মাআরিফুল কুরআনও ব্যবসা-বাণিজ্যের কথাই বলে। এ ব্যাখ্যায় এই চষে বেড়ানো ছিল সাধারণ জীবন, তবে খুব ব্যস্ত জীবন। দেশে দেশে চলাফেরার কথা আবার আছে ৩:১৯৬ আয়াতে। সেখানে বলা হয়েছে, অস্বীকারকারীদের অবাধ বিচরণ যেন কাউকে ধোঁকায় না ফেলে। সেই সতর্কবাণীর আলোচনা আছে ওই আয়াতের পাতায়।"
+          },
+          {
+            "en": "Others hear fear in the verb. Al-Qurtubi's first gloss is that they went through the lands seeking a place to flee to. Al-Muyassar says it more fully: they went around the lands and took every road, seeking to escape destruction. Further on, al-Qurtubi reports both purposes, each under the words it is said. First: they toured the furthest lands seeking trade, and did they find any escape from death? Then: they toured the lands looking for an escape from death. He sets the two side by side and does not rule between them.",
+            "bn": "অন্যরা ক্রিয়াটির ভেতরে ভয়ের আওয়াজ পান। কুরতুবীর প্রথম ব্যাখ্যাই হলো, তারা দেশে দেশে গেছে পালানোর জায়গার খোঁজে। মুয়াসসার আরও খুলে বলে: ধ্বংস থেকে বাঁচতে তারা দেশে দেশে ঘুরেছে, সব পথেই হেঁটেছে। পরে কুরতুবী দুটি উদ্দেশ্যই আনেন, 'বলা হয়েছে' কথাটি দিয়ে। প্রথমে: তারা ব্যবসার খোঁজে দূরতম দেশগুলো ঘুরেছে, কিন্তু মৃত্যু থেকে বাঁচার জায়গা কি পেয়েছে? তারপর: তারা ঘুরেছেই মৃত্যু থেকে বাঁচার জায়গা খুঁজতে। তিনি দুটি কথা পাশাপাশি রাখেন, কোনোটির পক্ষে রায় দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Poets Use the Verb",
+          "bn": "দুই কবির মুখে একই ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, Ibn Kathir and al-Qurtubi all bring a line of Imru' al-Qays to show how the Arabs used the verb. In at-Tabari's wording: laqad naqqabtu fi l-afaqi hatta raditu mina l-ghanimati bi-l-iyab, \"I ranged the horizons until, for my share of the spoils, I was content with coming home\" (our translation). The line is there as a witness for a word. It also sits well beside the verse: a man goes as far as he can, and what he has left to want is the way back.",
+            "bn": "আরবরা ক্রিয়াটি কীভাবে ব্যবহার করত, তা দেখাতে তাবারী, ইবন কাসীর ও কুরতুবী তিনজনেই ইমরুল কায়সের একটি পঙ্‌ক্তি আনেন। তাবারীর পাঠে সেটি এমন: লাকাদ নাক্কাবতু ফিল আফাকি হাত্তা রাদীতু মিনাল গানীমাতি বিল ইয়াব, \"দিগন্তে দিগন্তে ঘুরে বেড়ালাম, শেষে গনিমতের ভাগ হিসেবে ঘরে ফিরতে পারাতেই আমি খুশি\" (আমাদের অনুবাদ)। পঙ্‌ক্তিটি আনা হয়েছে শুধু শব্দের সাক্ষী হিসেবে। তবু আয়াতের পাশে তা বেশ মানায়: একজন মানুষ যত দূর পারে যায়, শেষে তার চাওয়ার থাকে শুধু ফেরার পথটুকু।"
+          },
+          {
+            "en": "Al-Qurtubi adds a second line, from al-Harith ibn Hilliza, straight after the reading about fear: naqqabu fi l-biladi min hadhari l-mawti wa-jalu fi l-ardi kulla majal, \"they searched through the lands in dread of death, and roamed the earth in every way of roaming\" (our translation). It has the verse's own phrase, naqqabu fi l-bilad, and it states a reason that the verse leaves unsaid. So the words could carry flight to an Arab ear. That does not prove the verse means flight, and al-Qurtubi does not claim that it does.",
+            "bn": "ভয়ের ব্যাখ্যাটির ঠিক পরেই কুরতুবী আনেন দ্বিতীয় পঙ্‌ক্তি, হারিস ইবন হিল্লিযার: নাক্কাবূ ফিল বিলাদি মিন হাযারিল মাওতি ওয়া জালূ ফিল আরদি কুল্লা মাজাল, \"মৃত্যুর ভয়ে তারা দেশে দেশে চষে বেড়াল, জমিনে ঘুরল যত রকমে ঘোরা যায়\" (আমাদের অনুবাদ)। আয়াতের নিজের কথাটাই এখানে আছে, 'নাক্কাবূ ফিল বিলাদ'। সঙ্গে আছে এমন এক কারণ, যা আয়াত খুলে বলেনি। তাহলে বোঝা যায়, আরবের কানে এ শব্দে পালানোর অর্থও ধরত। তবে এতে প্রমাণ হয় না যে আয়াতের অর্থ পালানোই। কুরতুবীও তেমন দাবি করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Question Is It?",
+          "bn": "প্রশ্নটা আসলে কার"
+        },
+        "p": [
+          {
+            "en": "Hal min mahis: is there any place of escape? The verse does not mark who says it. At-Tabari reads it as Allah asking about them: did their boring through the lands give them any way round death, any rescue from destruction, when Our command came to them? A word for was, he says, is left unspoken here, as in 47:13, where no helper for them means that they had none when they were destroyed. Ibn Kathir words it likewise, was there any place for them to flee, and asks whether what they had gathered benefited them.",
+            "bn": "হাল মিম মাহীস: পালানোর কোনো জায়গা আছে কি? কথাটা কে বলছে, আয়াত তা দাগিয়ে দেয় না। তাবারীর ব্যাখ্যায় প্রশ্নটা তাদের সম্পর্কে, আল্লাহর: আমার আদেশ যখন তাদের কাছে এল, তখন দেশে দেশে এত ঘোরা কি তাদের মৃত্যু এড়ানোর পথ দিয়েছিল, ধ্বংস থেকে বাঁচাতে পেরেছিল? তিনি বলেন, 'ছিল' অর্থের একটা শব্দ এখানে উহ্য আছে। যেমন ৪৭:১৩ আয়াতে 'তাদের কোনো সাহায্যকারী নেই' মানে, ধ্বংসের সময় তাদের কোনো সাহায্যকারী ছিল না। ইবন কাসীরও একইভাবে বলেন, তাদের পালানোর কোনো জায়গা ছিল কি? আর জিজ্ঞেস করেন, যা তারা জমিয়েছিল তা কি কাজে লেগেছে?"
+          },
+          {
+            "en": "Al-Jalalayn explains the verb as they searched, and runs the question straight on from the search: is there any escape from death, for them or for others? They found none. Its published English has the searchers wondering this themselves. Ma'arif al-Qur'an hears Allah putting a rhetorical question to the unbelievers in this verse, and adds that no land could give those earlier people shelter. So the same three Arabic words may be read as the thought of people on the run, a verdict on them afterwards, or a challenge to those who came next. The commentaries give these separately, and none of those read here argues against the others.",
+            "bn": "জালালাইন ক্রিয়াটির অর্থ করে 'তারা খুঁজেছে', আর প্রশ্নটা জুড়ে দেয় ঠিক সেই খোঁজার সঙ্গেই: তাদের বা অন্য কারও জন্য মৃত্যু থেকে পালানোর কোনো জায়গা আছে কি? তারা পায়নি। এর প্রকাশিত ইংরেজি অনুবাদে সেই সন্ধানীরা নিজেরাই মনে মনে এ কথা ভাবছে। মাআরিফুল কুরআনের মতে এ আয়াতে আল্লাহ অবিশ্বাসীদের সামনে এমন প্রশ্ন রাখেন যার জবাব প্রশ্নেই আছে। সঙ্গে বলে, কোনো দেশই আগের সেই মানুষদের আশ্রয় দিতে পারেনি। তাহলে আরবির এই তিনটি শব্দকে পড়া যায় নানাভাবে: হতে পারে পলাতক মানুষের মনের কথা, হতে পারে পরে তাদের সম্পর্কে দেওয়া রায়, আবার হতে পারে পরবর্তীদের প্রতি চ্যালেঞ্জ। তাফসীরগুলো এসব আলাদা আলাদাভাবে বলে। এখানে পড়া কোনো তাফসীর অন্যটির বিরুদ্ধে যুক্তি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They Swerved, It Overtook Them",
+          "bn": "তারা পাশ কাটাল, তবু ধরা পড়ল"
+        },
+        "p": [
+          {
+            "en": "Mahis comes from hasa, which al-Qurtubi explains as turning aside and veering off. Qatada, in two reports that at-Tabari carries, builds his comment on that verb. In one, the wicked swerved and found Allah's command following them. In the other, the enemies of Allah swerved and found Allah's command overtaking them. Ibn Zayd says simply: is there any rescue? The word pictures a sidestep, the quick move of someone who hopes that what is coming will pass by. It did not pass them by.",
+            "bn": "'মাহীস' এসেছে 'হাসা' থেকে। কুরতুবী এর অর্থ বলেন সরে যাওয়া, পাশ কাটানো। তাবারীর আনা দুটি বর্ণনায় কাতাদা এই ক্রিয়াটি দিয়েই তাঁর ব্যাখ্যা গড়েন। একটিতে: পাপাচারীরা পাশ কাটাল, আর দেখল আল্লাহর আদেশ তাদের পিছু নিয়েছে। অন্যটিতে: আল্লাহর শত্রুরা পাশ কাটাল, আর দেখল আল্লাহর আদেশ তাদের ধরে ফেলেছে। ইবন যায়দ বলেন শুধু এটুকু: বাঁচার কোনো উপায় আছে কি? শব্দটায় আছে ঝট করে একপাশে সরে যাওয়ার ছবি, যে সরে সে আশা করে বিপদটা পাশ দিয়ে চলে যাবে। তাদের বেলায় যায়নি।"
+          },
+          {
+            "en": "Escape from what? The answers differ a little. At-Tabari says death and destruction. Ibn Kathir says Allah's decree, and His punishment when it came because they had denied the messengers. As-Sa'di says Allah's punishment when it came down on them, and lists what was no help: their strength, their wealth, their children. Al-Baghawi has Allah's command first, and then, under the words it is said, death. However it is named, no one in these commentaries says that any of them found a way out.",
+            "bn": "কিসের হাত থেকে পালানো? জবাবগুলোয় সামান্য তফাত আছে। তাবারী বলেন মৃত্যু আর ধ্বংস। ইবন কাসীর বলেন আল্লাহর ফয়সালা ও তাকদির, আর রাসূলদের অস্বীকার করার কারণে তাদের ওপর আসা আল্লাহর আযাব। সা'দী বলেন তাদের ওপর নেমে আসা আল্লাহর আযাব। কী কী কাজে আসেনি তা-ও তিনি গুনে দেন: তাদের শক্তি, তাদের সম্পদ, তাদের সন্তান। বাগাভী প্রথমে বলেন আল্লাহর আদেশ, তারপর 'বলা হয়েছে' বলে আনেন মৃত্যুর কথা। নাম যা-ই দেওয়া হোক, এসব তাফসীরের কোথাও নেই যে তাদের কেউ বেরোনোর পথ পেয়েছিল।"
+          },
+          {
+            "en": "Mahis occurs five times in the Qur'an, and the other four are statements. In 4:121 some will find no mahis from Hell. In 14:21 people say on the Last Day, we have no mahis. In 41:48 the deniers realise that they have none, and 42:35 says the same of those who dispute about Allah's signs. Only in our verse does the word come inside a question. This is our own observation, but it may help a reader: a statement closes a matter, while a question waits for whoever hears it.",
+            "bn": "কুরআনে 'মাহীস' শব্দটি এসেছে পাঁচবার। বাকি চারটি সোজা বিবৃতি। ৪:১২১ আয়াতে কিছু লোক জাহান্নাম থেকে কোনো মাহীস পাবে না। ১৪:২১ আয়াতে শেষ দিনে মানুষ বলবে, আমাদের কোনো মাহীস নেই। ৪১:৪৮ আয়াতে অস্বীকারকারীরা বুঝে যায় তাদের মাহীস নেই। ৪২:৩৫ আয়াতে একই কথা তাদের সম্পর্কে, যারা আল্লাহর আয়াত নিয়ে বিতর্ক করে। শুধু আমাদের আয়াতেই শব্দটি এসেছে প্রশ্নের ভেতরে। এটি আমাদের নিজেদের লক্ষ করা বিষয়, তবে পাঠকের কাজে লাগতে পারে। বিবৃতি কথা শেষ করে দেয়, আর প্রশ্ন শ্রোতার জবাবের অপেক্ষায় থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked While Roads Are Open",
+          "bn": "পথ খোলা থাকতেই যে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir ends by turning to the listeners: you too have no place to flee, nowhere to veer and no refuge. Al-Baghawi has the people of Makkah in view: they are on the same path as those before them and will find no escape from death. Two limits belong here. The verse speaks of past generations, names none of them, points to no country or people of today as sharing their fate, and licenses nothing against any living person or community. And none of the commentaries read here attaches a hadith to it or gives an occasion for its revelation.",
+            "bn": "ইবন কাসীর শেষে শ্রোতাদের দিকে ফেরেন: তোমাদেরও পালানোর জায়গা নেই, পাশ কাটানোর উপায় নেই, আশ্রয় নেই। বাগাভীর চোখে মক্কাবাসী: তারা আগের লোকদের পথেই আছে, মৃত্যু থেকে পালানোর জায়গা তারাও পাবে না। এখানে দুটি সীমা মনে রাখা দরকার। আয়াতটি অতীতের কিছু প্রজন্মের কথা বলে, কারও নাম বলে না। আজকের কোনো দেশ বা জাতিকে তাদের পরিণতির ভাগীদার বলে দেখায় না, আর কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। আর এখানে পড়া কোনো তাফসীর এর সঙ্গে কোনো হাদীস জোড়েনি, নাযিলের কোনো উপলক্ষও বলেনি।"
+          },
+          {
+            "en": "Travel, trade and building are not blamed in this verse; it asks only how far they can take a person. A bedtime prayer taught by the Prophet ﷺ, given in the reflection on 11:43, shows the one direction left: from Allah there is no refuge except towards Him. That link is ours, not the commentators'. The next verse, 50:37, says who gains from the reminder, whoever has a heart or listens with full presence. The generations in our verse met the answer when the command had already come. We are asked while the way back is open.",
+            "bn": "সফর, ব্যবসা বা নির্মাণকে এ আয়াত দোষ দেয় না। শুধু জিজ্ঞেস করে, এগুলো মানুষকে কত দূর নিতে পারে। নবী ﷺ ঘুমের আগে পড়ার একটি দোয়া শিখিয়েছেন, তা আছে ১১:৪৩ আয়াতের আলোচনায়। সেখানে বাকি থাকা একমাত্র দিকটা দেখা যায়: আল্লাহর হাত থেকে আশ্রয় নেই, তাঁর দিকে যাওয়া ছাড়া। এ মিলটা আমাদের টানা, তাফসীরকারদের নয়। পরের আয়াত ৫০:৩৭ জানায় এ উপদেশে কার লাভ: যার অন্তর আছে, কিংবা যে মন হাজির রেখে শোনে। আমাদের আয়াতের প্রজন্মগুলো জবাব পেয়েছিল আদেশ এসে যাওয়ার পর। আমাদের জিজ্ঞেস করা হচ্ছে ফেরার পথ খোলা থাকতেই।"
+          }
+        ]
+      }
+    ]
+  },
   "50:37": {
     "sections": [
       {

@@ -80079,6 +80079,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Being on guard is only as good as what you are guarding; take sensible care, ask whether the alarm is just, and let your heart rest on Allah, not on your numbers.",
     "lessonBn": "সতর্কতার দাম ততটুকুই, যতটুকু দাম সেই জিনিসের, যা আপনি পাহারা দিচ্ছেন। দরকারি সাবধানতা নিন, আতঙ্কটা ন্যায্য কি না জিজ্ঞেস করুন, আর ভরসা রাখুন আল্লাহর উপর, দলের সংখ্যার উপর নয়।"
+  },
+  "50:36": {
+    "reflectionEn": "The Garden has just been described, with more than anyone could wish for. Then the surah turns our eyes back to the ground. Many generations lived here before, stronger than the people who were refusing the Qur'an. What they did throughout the lands some have understood as trade, some as running from death, some as leaving their mark on the earth. At the end of every road the same question is waiting: is there any place of escape? I can still hear it while there is time to answer it well. I have roads of my own: work, savings, a full week, a change of scene. None of them is wrong in itself. None of them takes me out of Allah's reach. So where am I really going?",
+    "reflectionBn": "এইমাত্র জান্নাতের কথা হলো, যেখানে মানুষ যা চাইবে তা-ই পাবে, পাবে তার চেয়েও বেশি। তারপরই সূরা আমাদের চোখ ফিরিয়ে আনে মাটির দিকে। এখানে আগে বহু প্রজন্ম বাস করে গেছে। যারা কুরআনকে ফিরিয়ে দিচ্ছিল, তাদের চেয়ে তারা ছিল অনেক শক্তিশালী। দেশে দেশে তারা যা করেছিল, কেউ তার মানে বুঝেছেন ব্যবসার সফর, কেউ মৃত্যু থেকে পালানো, কেউ জমিনে নিজেদের ছাপ রেখে যাওয়া। সব পথের শেষে অপেক্ষা করছে একই প্রশ্ন: পালানোর কোনো জায়গা আছে কি? ভালোভাবে জবাব দেওয়ার সময় থাকতেই প্রশ্নটা আমি শুনতে পাচ্ছি। আমারও নিজের কিছু পথ আছে: কাজ, সঞ্চয়, ঠাসা ব্যস্ততা, একটু জায়গা বদল। এগুলোর কোনোটাই এমনিতে মন্দ নয়। তবে কোনোটাই আমাকে আল্লাহর নাগালের বাইরে নিয়ে যায় না। তাহলে আমি আসলে যাচ্ছি কোথায়?",
+    "pointsEn": [
+      "What do I reach for first when the thought of death comes near: a screen, a plan, a purchase, or Allah?",
+      "Which strength of mine, health, money, skill or connections, do I quietly treat as if it could protect me from anything?",
+      "When I pass an old ruin or an empty house, do I think only about the people who left, or also about myself?",
+      "If someone looked at the marks I am leaving on the earth, what would they learn about what I was looking for?",
+      "What have I been avoiding with Allah that I could turn and face today?"
+    ],
+    "pointsBn": [
+      "মৃত্যুর চিন্তা কাছে এলে আমি সবার আগে কিসের দিকে হাত বাড়াই: ফোনের পর্দা, নতুন কোনো পরিকল্পনা, কেনাকাটা, নাকি আল্লাহ?",
+      "স্বাস্থ্য, টাকা, দক্ষতা বা চেনাজানা, আমার কোন শক্তিটাকে আমি মনে মনে এমন ভাবি যেন তা আমাকে সবকিছু থেকে বাঁচাতে পারবে?",
+      "পুরোনো কোনো ধ্বংসাবশেষ বা খালি বাড়ির পাশ দিয়ে গেলে আমি কি শুধু চলে যাওয়া মানুষগুলোর কথা ভাবি, নাকি নিজের কথাও?",
+      "জমিনে আমি যে ছাপ রেখে যাচ্ছি তা দেখে কেউ কী বুঝবে, আমি সারা জীবন কী খুঁজছিলাম?",
+      "আল্লাহর সঙ্গে কোন বিষয়টা আমি এড়িয়ে চলছি, যার দিকে আজই ঘুরে দাঁড়াতে পারি?"
+    ],
+    "lessonEn": "No strength and no distance puts you beyond Allah's reach; stop looking for a way around Him, and turn towards Him while you still can.",
+    "lessonBn": "কোনো শক্তি, কোনো দূরত্ব আপনাকে আল্লাহর নাগালের বাইরে নেয় না; তাঁকে এড়ানোর পথ খোঁজা ছেড়ে সময় থাকতেই তাঁর দিকে ফিরুন।"
   }
 };
 
