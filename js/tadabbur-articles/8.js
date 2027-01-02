@@ -2139,6 +2139,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "Why the Words Went No Further",
+          "bn": "কথা কেন ভেতরে গেল না"
+        },
+        "p": [
+          {
+            "en": "8:22 has just called certain people deaf and dumb, people who do not reason. The words are an image: their ears and tongues worked, as the reflection on that verse explains; no deaf person is meant, there or here. 8:23 gives the cause in two sentences, each opening with law, if. Had Allah known any good in them, He would have made them hear; and had He made them hear, they would have turned away, averse. Ibn Kathir introduces it this way: they have no sound understanding, and no sound aim either, supposing that they had understanding.",
+            "bn": "৮:২২ আয়াতে এইমাত্র কিছু লোককে বলা হয়েছে বধির ও বোবা, যারা বুদ্ধি খাটায় না। কথাটা রূপক। তাদের কান আর জিহ্বা ঠিকই কাজ করত, ওই আয়াতের আলোচনায় তা খুলে বলা আছে। যিনি কানে শোনেন না, এমন কোনো মানুষের কথা সেখানেও নয়, এখানেও নয়। ৮:২৩ জানায় কারণটা, দুটি বাক্যে। দুটিই শুরু হয় 'লাও' দিয়ে, অর্থাৎ যদি। আল্লাহ যদি তাদের মধ্যে কোনো ভালো জানতেন, তবে তাদের শোনাতেন। আর যদি শোনাতেন, তারা বিমুখ হয়ে মুখ ফিরিয়ে নিত। ইবন কাসীর ভূমিকা করেন এভাবে: তাদের সঠিক বুঝ নেই, আর বুঝ আছে ধরে নিলেও সঠিক উদ্দেশ্য নেই।"
+          },
+          {
+            "en": "Two things need saying first. The verse speaks of certain hearers in the Prophet's ﷺ own time, and it rests on what Allah knew of them. No reader has that knowledge. It licenses nothing against any living person or community, and it lets nobody say of a neighbour, a relative, a stranger or himself: there is no good here. And a reader who meets these words with a sinking heart should stay until the end. Ibn 'Ashur, read below, says that some who turned away at first came forward later and believed.",
+            "bn": "শুরুতেই দুটি কথা বলে রাখা দরকার। আয়াতটি বলছে নবী ﷺ-এর যুগের কিছু শ্রোতার কথা, আর এর ভিত্তি তাদের সম্পর্কে আল্লাহর জ্ঞান। কোনো পাঠকের সে জ্ঞান নেই। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। প্রতিবেশী, আত্মীয়, অচেনা কেউ বা নিজের সম্পর্কে 'এখানে ভালো কিছু নেই' বলার অধিকারও কাউকে দেয় না। আর যে পাঠকের বুক এ কথা পড়ে কেঁপে ওঠে, তিনি যেন শেষ পর্যন্ত থাকেন। ইবন আশূরের কথা সামনে আসছে: শুরুতে যাঁরা মুখ ফিরিয়েছিলেন, তাঁদের কেউ কেউ পরে এগিয়ে এসে ঈমান এনেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Khayr, a Thirst for Truth",
+          "bn": "খাইর মানে সত্যের তৃষ্ণা"
+        },
+        "p": [
+          {
+            "en": "What is the good that was not there? In Ma'arif al-Qur'an, khayr at this place means the desire to find out the truth, because that quest opens the doors of deliberation and understanding, and it is what enables a person to believe and act. Whoever has no quest for truth is as if he has no good in him. Tantawi is close to this: the good is a readiness for faith, and a wish for what would set their souls and hearts right.",
+            "bn": "কোন ভালোটা তাদের মধ্যে ছিল না? মাআরিফুল কুরআনের মতে এখানে খাইর মানে সত্য খুঁজে পাওয়ার আকাঙ্ক্ষা। কারণ এই খোঁজই চিন্তা আর বোঝার দরজা খোলে, এর জোরেই মানুষ ঈমান আনে ও আমল করে। যার মধ্যে সত্যের খোঁজ নেই, তার মধ্যে যেন কোনো ভালোই নেই। তানতাবীর কথাও এর কাছাকাছি: ভালো মানে ঈমানের জন্য প্রস্তুতি, আর যা তাদের মন ও অন্তরকে শুধরে দেবে তার প্রতি আগ্রহ।"
+          },
+          {
+            "en": "Others word it differently. Al-Mawardi allows two senses, being guided or lending an ear. Az-Zamakhshari takes it as benefiting from Allah's kindness. Al-Alusi says it is anything of the kind of good, and counts within it turning their powers to seeking the truth and following guidance. Ibn 'Ashur speaks of receptiveness, a soul able to take good in when it comes. The observation that follows is this article's own: none of these describes learning or reputation. Most describe which way a person is facing when the truth arrives.",
+            "bn": "অন্যরা কথাটা অন্যভাবে বলেন। মাওয়ার্দী দুটি অর্থের সুযোগ রাখেন: হেদায়েত পাওয়া, অথবা কান পেতে শোনা। যামাখশারীর কাছে এর অর্থ আল্লাহর অনুগ্রহ থেকে উপকৃত হওয়া। আলূসী বলেন, ভালো জাতের যেকোনো কিছু। নিজের শক্তিগুলো সত্যের খোঁজে আর হেদায়েতের অনুসরণে লাগানোও এর ভেতরে পড়ে। ইবন আশূর বলেন গ্রহণক্ষমতার কথা: ভালো কিছু এলে মন যেন তা নিতে পারে। পরের কথাটা এই লেখার নিজের পর্যবেক্ষণ। এসব ব্যাখ্যার কোনোটিতে বিদ্যা বা সুনামের কথা নেই। বেশির ভাগই বলে, সত্য যখন আসে তখন মানুষটির মুখ কোন দিকে ফেরানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made to Hear, Three Ways",
+          "bn": "'শোনাতেন' কথার তিন অর্থ"
+        },
+        "p": [
+          {
+            "en": "La-asma'ahum: He would have made them hear. Ibn Kathir glosses it with a single word, la-afhamahum, He would have made them understand. Al-Baghawi calls it a hearing of understanding and acceptance. At-Tabari fills it out: He would have made them hear the Qur'an's admonitions and lessons, until they understood from Allah His proofs in it. On this reading the words had already sounded in the ear, and the gift in question is the understanding that should have followed the sound.",
+            "bn": "লা-আসমাআহুম: তিনি তাদের শোনাতেন। ইবন কাসীর এক শব্দে ব্যাখ্যা করেন, লা-আফহামাহুম, অর্থাৎ তাদের বুঝিয়ে দিতেন। বাগাভী বলেন, এ হলো বোঝা ও মেনে নেওয়ার শোনা। তাবারী কথাটা খুলে বলেন: আল্লাহ তাদের কুরআনের উপদেশ ও শিক্ষা এমনভাবে শোনাতেন যে তারা তাতে আল্লাহর দেওয়া প্রমাণগুলো বুঝে নিত। এই পাঠে আওয়াজ আগেই কানে পৌঁছেছিল। এখানে যে দানের কথা, তা হলো আওয়াজের পরে যে বুঝ আসার কথা ছিল সেটি।"
+          },
+          {
+            "en": "Al-Mawardi lists three readings, and al-Qurtubi relays the same three. The first is hearing the proofs with understanding, which al-Mawardi credits to Ibn Jurayj and Ibn Zayd. The second is hearing the speech of dead men whom they had asked to have brought back to life; he credits it only to some later scholars. The third, from az-Zajjaj, is hearing an answer to everything they asked about. Al-Mawardi then lets the verse's ending divide too: they would have turned from listening and understanding, or, had their proposals been granted, they would have turned from believing.",
+            "bn": "মাওয়ার্দী তিনটি ব্যাখ্যা গুনে দেন, কুরতুবীও সেই তিনটিই আনেন। প্রথমটি বুঝেশুনে দলিল-প্রমাণ শোনা। মাওয়ার্দী এটি ইবন জুরাইজ ও ইবন যায়দের নামে দেন। দ্বিতীয়টি মৃতদের কথা শোনা, যাদের জীবিত করে আনতে তারা দাবি করেছিল। এটি তিনি শুধু পরের যুগের কয়েকজন আলিমের কথা বলে জানান। তৃতীয়টি যাজ্জাজের: তারা যা কিছু জিজ্ঞেস করেছিল তার জবাব শোনা। মাওয়ার্দী এরপর আয়াতের শেষটাও দুভাবে পড়েন। হয় তারা শোনা আর বোঝা থেকেই মুখ ফেরাত, নয়তো তাদের প্রস্তাব মেনে নেওয়া হলেও তা বিশ্বাস করা থেকে মুখ ফেরাত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Dead Had Spoken",
+          "bn": "মৃতেরা যদি কথা বলত"
+        },
+        "p": [
+          {
+            "en": "Behind the second reading stands a report. Al-Baghawi opens it with qila, it was said, and gives no chain: some used to ask the Prophet ﷺ to bring Qusayy, a man long dead, back to life, so that he could testify to his prophethood and they would believe. On this reading, had Allah let them hear Qusayy speak, they would still have turned away. The report only explains that reading; the commentaries read here do not grade it, and it is not an established occasion of revelation. The reflection on 13:31 tells of a similar demand.",
+            "bn": "দ্বিতীয় ব্যাখ্যাটির পেছনে একটি বর্ণনা আছে। বাগাভী সেটি আনেন 'কীলা' শব্দে, অর্থাৎ বলা হয়েছে, আর কোনো সনদ দেন না। তাতে আছে, কিছু লোক নবী ﷺ-এর কাছে দাবি করত, তিনি যেন বহু আগে মারা যাওয়া কুসাইকে জীবিত করে আনেন। কুসাই তাঁর নবুওয়াতের সাক্ষ্য দিলে তারা ঈমান আনবে। এই ব্যাখ্যায় আয়াতের অর্থ, আল্লাহ তাদের কুসাইয়ের কথা শোনালেও তারা মুখ ফিরিয়ে নিত। বর্ণনাটি শুধু ওই ব্যাখ্যাটুকুই বোঝায়। এখানে পড়া তাফসীরগুলো এর মান নিয়ে কিছু বলে না, আর এটি নাযিলের প্রমাণিত প্রেক্ষাপটও নয়। এ রকম আরেকটি দাবির কথা আছে ১৩:৩১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn Jurayj, in at-Tabari, finds the same habit without any dead man. Made to hear, they would have said: bring a Qur'an other than this (10:15), and: why have you not devised it (7:203)? And had another Qur'an come, they would have turned away, averse. Ibn 'Ashur compares the wording of 6:111, where angels sent down, the dead speaking and all things gathered before them would not have brought them to believe, unless Allah willed. In this article's own words, the demand moved each time; one more sign was never what was missing.",
+            "bn": "তাবারীর বর্ণনায় ইবন জুরাইজ একই স্বভাব দেখান, কোনো মৃত মানুষের কথা না এনেই। শোনানো হলে তারা বলত: এটা ছাড়া অন্য কুরআন আনুন (১০:১৫)। বলত: আপনি নিজে একটা বানিয়ে আনলেন না কেন (৭:২০৩)? আর অন্য কুরআন এলেও তারা বিমুখ হয়ে মুখ ফিরিয়ে নিত। ইবন আশূর ৬:১১১ আয়াতের বাক্যরীতির সঙ্গে এর তুলনা করেন। সেখানে বলা হয়েছে, ফেরেশতা নামলেও, মৃতেরা কথা বললেও, সবকিছু তাদের সামনে জড়ো করা হলেও তারা ঈমান আনত না, আল্লাহ চাইলে ভিন্ন কথা। এই লেখার নিজের ভাষায় বললে, দাবিটা প্রতিবারই সরে যেত। আরও একটা নিদর্শনের অভাব আসলে কখনোই ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Hearers Were Meant",
+          "bn": "কোন শ্রোতাদের কথা বলা হচ্ছে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says the people of interpretation differed over who is meant and what the verse says of them. Some said the idolaters: had Allah granted them understanding of what He sent down to His Prophet ﷺ, they would still not have believed, because Allah had judged that they would not. Under this he places Ibn Jurayj and Ibn Zayd. Ibn Zayd's wording is that, had He made them hear after knowing there was no good in them, they would have gained nothing from it and would have turned away.",
+            "bn": "তাবারী জানান, আয়াতটি কাদের নিয়ে আর তাদের সম্পর্কে কী বলছে, তা নিয়ে তাফসীরকারদের মতভেদ আছে। এক দলের মতে এরা মুশরিক। আল্লাহ তাঁর নবী ﷺ-এর উপর যা নাযিল করেছেন তার বুঝ তাদের দিলেও তারা ঈমান আনত না, কারণ তারা ঈমান আনবে না বলে আল্লাহর ফয়সালা হয়ে গেছে। এই মতের নিচে তিনি ইবন জুরাইজ ও ইবন যায়দকে রাখেন। ইবন যায়দের কথায়: তাদের মধ্যে ভালো নেই জানার পরও যদি আল্লাহ তাদের শোনাতেন, তারা তা থেকে কোনো উপকার পেত না, মুখ ফিরিয়েই নিত।"
+          },
+          {
+            "en": "Others said the hypocrites, and at-Tabari gives that from Ibn Ishaq. On his reading, had Allah known good in them, He would have carried through for them the word they spoke with their tongues; but their hearts went against it, and had they gone out with you they would have turned away. At-Tabari prefers the first view, and says this is not a description of the hypocrites. The reflection on 8:22 sets out the same two sides for the verse before.",
+            "bn": "অন্যদের মতে এরা মুনাফিক। তাবারী এ কথা আনেন ইবন ইসহাক থেকে। তাঁর পাঠে অর্থ দাঁড়ায়: আল্লাহ তাদের মধ্যে ভালো জানলে মুখে তারা যে কথা বলেছিল তা তাদের জন্য পূর্ণ করে দিতেন। কিন্তু তাদের অন্তর ছিল সে কথার উল্টো, আর তোমাদের সঙ্গে বের হলেও তারা মুখ ফিরিয়ে নিত। তাবারী প্রথম মতটিকে এগিয়ে রাখেন। তাঁর কথা, এ বর্ণনা মুনাফিকদের নয়। আগের আয়াতটি নিয়েও এই দুই মত আছে, ৮:২২-এর আলোচনায় তা বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Puzzle Between the Sentences",
+          "bn": "দুই বাক্যের মাঝের ধাঁধা"
+        },
+        "p": [
+          {
+            "en": "Read quickly, the two sentences seem to form a chain: good would have led to hearing, hearing would have led to turning away, so good would have led to turning away. Abu Hayyan spells this out and says it cannot be, since people in whom Allah knew good would not have turned away; the words need interpreting. Ma'arif al-Qur'an answers that hearing has two senses here. In the first sentence it is listening to accept and to benefit. In the second it is bland listening, with nothing to it.",
+            "bn": "তাড়াহুড়ো করে পড়লে মনে হয় দুটি বাক্য মিলে একটা শিকল: ভালো থাকলে শোনা হতো, শোনা হলে মুখ ফেরানো হতো, তাহলে ভালো থাকলেও মুখ ফেরানোই হতো। আবু হাইয়ান হিসাবটা খুলে দেখিয়ে বলেন, এ হতে পারে না। যাদের মধ্যে আল্লাহ ভালো জানেন, তারা তো মুখ ফেরাত না। তাই কথাটার ব্যাখ্যা লাগবে। মাআরিফুল কুরআনের জবাব, শোনা শব্দটি এখানে দুই অর্থে এসেছে। প্রথম বাক্যে তা মেনে নেওয়ার ও উপকৃত হওয়ার শোনা। দ্বিতীয় বাক্যে তা নিছক শোনা, যার ভেতরে কিছু নেই।"
+          },
+          {
+            "en": "Al-Alusi finds that kind of answer weak, because nothing in the wording limits the second hearing to a hearing without benefit. The answer he calls strong lets the first sentence govern the second: had He made them hear while knowing there was no good in them, they would have turned away. Al-Baghawi reads the second sentence with the same condition. Ibn Kathir keeps understanding in both places, and for him they would have turned away on purpose and out of stubbornness, after they had understood.",
+            "bn": "এ ধরনের জবাব আলূসী যাচাই করে দুর্বল বলেন। দ্বিতীয় শোনাটি যে উপকারহীন শোনা, আয়াতের শব্দে তার কোনো ইঙ্গিত নেই। যে জবাবকে তিনি জোরালো বলেন, তাতে প্রথম বাক্যের আলোতেই দ্বিতীয়টি পড়া হয়: তাদের মধ্যে ভালো নেই জানা অবস্থায় আল্লাহ যদি তাদের শোনাতেন, তারা মুখ ফিরিয়ে নিত। বাগাভীও দ্বিতীয় বাক্যটি এই শর্তেই পড়েন। ইবন কাসীর দুই জায়গাতেই বোঝার অর্থ রাখেন। তাঁর কাছে তারা মুখ ফেরাত বুঝে নেওয়ার পরেও, ইচ্ছা করে, জেদের বশে।"
+          },
+          {
+            "en": "Ibn 'Ashur says the two sentences are not steps in a single argument. Each stands alone, and only their sense and purpose bring them together. The second law, he says, works like the law in 31:27: if all the trees were pens and the sea were ink, the words of Allah would not run out. That does not mean they run out otherwise. So here: they turn away even in the case where Allah makes them understand, and how much more when they have not understood.",
+            "bn": "ইবন আশূর বলেন, বাক্য দুটি এক যুক্তির দুই ধাপ নয়। প্রতিটি নিজের পায়ে দাঁড়ানো, তাদের মিলিয়েছে শুধু অর্থ আর উদ্দেশ্য। তাঁর মতে দ্বিতীয় 'যদি' কাজ করে ৩১:২৭ আয়াতের 'যদি'-র মতো। সেখানে বলা হয়েছে, সব গাছ কলম আর সমুদ্র কালি হলেও আল্লাহর কথা ফুরাবে না। এর মানে এই নয় যে অন্য সময় তা ফুরিয়ে যায়। এখানেও তেমনি। আল্লাহ বুঝিয়ে দিলেও তারা মুখ ফেরায়, আর যখন বোঝেইনি তখন তো আরও বেশি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Withheld From Whom, and Why",
+          "bn": "কার কাছ থেকে, কেন আটকানো"
+        },
+        "p": [
+          {
+            "en": "How can a verse say, had Allah known? Ar-Razi explains that whatever exists must be known to Allah, so to say that He does not know of a thing is a fitting way of saying that it is not there. Ma'arif al-Qur'an says the same from the other end: had there been good in them, it would have been within Allah's knowledge. Ar-Razi adds that Allah knows how a thing that is not would be if it were, as in 6:28. The reflection on 9:47 follows that thought further.",
+            "bn": "'আল্লাহ যদি জানতেন', আয়াতে এমন কথা আসে কীভাবে? রাযী বুঝিয়ে বলেন, যা কিছু আছে আল্লাহ তা অবশ্যই জানেন। তাই কোনো জিনিস আল্লাহর জানায় নেই বলা মানে সুন্দরভাবে বলা যে জিনিসটা আসলে নেই। মাআরিফুল কুরআন একই কথা বলে অন্য দিক থেকে: তাদের মধ্যে ভালো থাকলে তা আল্লাহর জানার ভেতরেই থাকত। রাযী আরও বলেন, যা নেই তা থাকলে কেমন হতো, আল্লাহ সেটাও জানেন, যেমন ৬:২৮ আয়াতে। ৯:৪৭-এর আলোচনা এই কথাটা আরও দূর এগিয়ে নেয়।"
+          },
+          {
+            "en": "On where the refusal comes from, the commentators place the weight differently. At-Tabari says they were among those for whom wretchedness had been written; al-Qurtubi, that Allah's knowledge of their unbelief came first. Tantawi says His good was held back because of their own poor readiness. As-Sa'di takes the verse as proof that Allah withholds faith and good only from a person who has no good in him, in whom it would not grow or bear fruit, and that to Him belong praise and wisdom in this.",
+            "bn": "মুখ ফেরানোটা আসে কোথা থেকে? এ প্রশ্নে তাফসীরকারেরা আলাদা আলাদা জায়গায় জোর দেন। তাবারী বলেন, তারা ছিল সেই লোকদের মধ্যে, যাদের জন্য দুর্ভাগ্য লেখা হয়ে গেছে। কুরতুবীর কথায়, তাদের কুফরি সম্পর্কে আল্লাহর জ্ঞান আগে থেকেই ছিল। তানতাবীর মতে তাদের নিজেদের প্রস্তুতি খারাপ ছিল বলেই আল্লাহ তাঁর কল্যাণ আটকে রেখেছেন। সা'দী আয়াতটিকে দলিল ধরেন যে, আল্লাহ ঈমান ও কল্যাণ আটকান শুধু তার কাছ থেকে, যার মধ্যে কোনো ভালো নেই, যার ভেতরে তা বাড়বে না, ফলও দেবে না। এতেও প্রশংসা আর হিকমত তাঁরই।"
+          },
+          {
+            "en": "This article leaves those weights where their holders put them, and takes no side on how Allah's decree and a person's choice meet. It adds one observation of its own. None of the texts read here offers the verse as an excuse. Ma'arif al-Qur'an says the aversion came from no flaw they had found in the religion; they simply paid no heed to the truth. And since nobody can read what is written for him, nobody can cite it as a reason to stop listening.",
+            "bn": "যিনি যেখানে জোর দিয়েছেন, এই লেখা তা সেখানেই রাখে। আল্লাহর ফয়সালা আর মানুষের ইচ্ছা কোথায় গিয়ে মেলে, সে প্রশ্নে কোনো পক্ষ নেয় না। নিজের একটি পর্যবেক্ষণ শুধু যোগ করে। এখানে পড়া কোনো তাফসীরই আয়াতটিকে অজুহাত হিসেবে তুলে ধরে না। মাআরিফুল কুরআন বলে, দ্বীনের মধ্যে কোনো ত্রুটি পেয়ে তারা মুখ ফেরায়নি, সত্যের দিকে তারা মনই দেয়নি। আর নিজের জন্য কী লেখা আছে তা যখন কেউ পড়তে পারে না, তখন সেটাকে শোনা বন্ধ করার কারণ হিসেবেও কেউ দেখাতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Some Turned Away, Then Came",
+          "bn": "মুখ ফিরিয়েও যারা ফিরে এলেন"
+        },
+        "p": [
+          {
+            "en": "The verse ends wa-hum mu'ridun, while they were averse. As-Sa'di hears in it no turning towards the truth in any way at all. Ibn 'Ashur looks at the form. The clause is a noun sentence, which shows an aversion firmly settled, with no acceptance after it. This tells us, he says, that there is also a turning away that is followed by a coming forward: that of people who turned away and afterwards became Muslims. This article finds hope in that remark.",
+            "bn": "আয়াতের শেষ কথা ওয়া হুম মু'রিদূন, তারা বিমুখ অবস্থায়। সা'দী এতে শোনেন, সত্যের দিকে তাদের কোনো রকম ফিরে তাকানোই নেই। ইবন আশূর তাকান বাক্যের গড়নের দিকে। এটি বিশেষ্য দিয়ে গড়া বাক্য। তাতে বোঝা যায় বিমুখতা গেঁথে বসেছে, এর পরে আর মেনে নেওয়া নেই। তিনি বলেন, এ থেকেই জানা যায়, এমন মুখ ফেরানোও আছে যার পরে মানুষ এগিয়ে আসে। তা হলো তাঁদের মুখ ফেরানো, যাঁরা পরে মুসলিম হয়েছেন। এই লেখা তাঁর এ কথায় আশা খুঁজে পায়।"
+          },
+          {
+            "en": "He explains how that can be. An idolater of that time who later believed had, in his hour of stubbornness, no good mixed into his soul; yet good was glimmering over him, until its light overcame the dark and Allah put good into his soul. Then, he says, it was true of him that Allah knew good in him and made him hear. He adds that one leader of those days became one of the best of the Muslims. Our own conclusion: only Allah knows which turning away is the last, so nobody need give up on himself or on another.",
+            "bn": "এটা কীভাবে হয়, তা-ও তিনি বুঝিয়ে দেন। সে যুগের যে মুশরিক পরে ঈমান এনেছেন, জেদের সময়টায় তাঁর মনেও ভালো মিশে ছিল না। তবু ভালোর আলো তাঁর উপর ঝিলিক দিচ্ছিল। একসময় সেই আলো অন্ধকারকে ছাপিয়ে গেল, আর আল্লাহ তাঁর মনে ভালো ঢেলে দিলেন। ইবন আশূর বলেন, তখন তাঁর বেলায় সত্য হলো যে আল্লাহ তাঁর মধ্যে ভালো জেনেছেন, তাই শুনিয়েছেন। তিনি আরও বলেন, সেই সময়ের একজন নেতা পরে সেরা মুসলিমদের একজন হয়েছেন। আমাদের নিজের সিদ্ধান্ত এটুকু: কোন মুখ ফেরানোটা শেষবারের, তা জানেন শুধু আল্লাহ। তাই নিজের ব্যাপারে বা অন্য কারও ব্যাপারে হাল ছাড়ার দরকার নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before You Open It Again",
+          "bn": "আবার কুরআন খোলার আগে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a graded hadith of the Prophet ﷺ to this verse as its explanation. A general one, not tied to it by them, sits well beside it. In Sahih Muslim (2722), Zayd ibn Arqam (RA) passes on a du'a in which the Prophet ﷺ sought refuge from knowledge that brings no benefit and from a heart that is not humbled; the reflection on 2:74 gives the wording. As this article reads it, the du'a asks to be kept from hearing that changes nothing.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের ব্যাখ্যা হিসেবে নবী ﷺ-এর মান-নির্ধারিত কোনো হাদীস আনে না। তবে একটি সাধারণ হাদীস এর পাশে মানায়, যদিও তাফসীরগুলো সেটিকে এর সঙ্গে জোড়েনি। সহীহ মুসলিমে (২৭২২) যায়দ ইবন আরকাম (রাঃ) একটি দোয়া পৌঁছে দেন। তাতে নবী ﷺ আশ্রয় চেয়েছেন এমন ইলম থেকে যা উপকারে আসে না, আর এমন অন্তর থেকে যা বিনীত হয় না। পুরো কথাটা আছে ২:৭৪ আয়াতের আলোচনায়। এই লেখার পাঠে, যে শোনা কিছুই বদলায় না, দোয়াটি তা থেকেই বাঁচতে চায়।"
+          },
+          {
+            "en": "The steps here are this article's own. If you fear that your own heart has closed, take that fear to the One who makes people hear, and ask. Before opening the Qur'an, name what you want; if the honest answer is something other than the truth, ask Allah to change the wanting. Choose one verse you understood long ago and have not acted on, and act on it this week. For someone you love who will not listen, drop the verdict: speak gently where it is safe, pray for them, and leave what is in them to the One who knows it. 8:24 follows with an invitation: respond.",
+            "bn": "এবারের পরামর্শগুলো এই লেখার নিজের। যদি ভয় হয় যে নিজের অন্তরটাই বন্ধ হয়ে গেছে, সেই ভয় নিয়ে তাঁর কাছেই যান যিনি মানুষকে শোনান, আর চান। কুরআন খোলার আগে মনে মনে বলুন, এর কাছে কী চান। সৎ জবাবটা যদি সত্য ছাড়া অন্য কিছু হয়, তবে আল্লাহর কাছে চান তিনি যেন চাওয়াটাই বদলে দেন। এমন একটি আয়াত বেছে নিন যা অনেক আগেই বুঝেছেন অথচ আমল করেননি, আর এ সপ্তাহেই তা আমলে আনুন। প্রিয় কেউ যদি শুনতে না চায়, রায় দেওয়া ছেড়ে দিন। যেখানে নিরাপদ সেখানে নরম করে বলুন, তার জন্য দোয়া করুন। তার ভেতরে কী আছে তা তাঁর হাতে ছেড়ে দিন, যিনি তা জানেন। এর পরেই ৮:২৪ ডাক দেয়: সাড়া দাও।"
+          }
+        ]
+      }
+    ]
+  },
   "8:24": {
     "sections": [
       {

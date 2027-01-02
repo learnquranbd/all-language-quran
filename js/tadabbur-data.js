@@ -83055,6 +83055,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What came down from your Lord was sent to you as well; walk behind it, and obey no one against it.",
     "lessonBn": "রবের কাছ থেকে যা নাযিল হয়েছে তা আপনার কাছেও পাঠানো; তার পেছনে চলুন, আর তার বিপরীতে কারও কথা মানবেন না।"
+  },
+  "8:23": {
+    "reflectionEn": "Two short ifs explain why some people heard the Qur'an and stayed as they were. Had Allah known any good in them, He would have made them hear. And had He made them hear, they would still have turned away. The sound had reached their ears; what was missing lay deeper. I cannot use these words on anyone else, because only Allah knows what a heart holds, and some who once turned away came back and believed. I can let them question me. Do I come to the Book wanting the truth, or hoping it will leave me alone? And if I fear that I no longer hear, I can ask the One who gives hearing, today, before I open it again.",
+    "reflectionBn": "কিছু লোক কুরআন শুনেও যেমন ছিল তেমনই রয়ে গেল। কেন, ছোট্ট দুটি 'যদি' তা খুলে বলে। আল্লাহ তাদের মধ্যে কোনো ভালো জানলে তাদের শোনাতেন। আর শোনালেও তারা মুখ ফিরিয়ে নিত। আওয়াজ কানে ঠিকই পৌঁছেছিল, অভাব ছিল আরও ভেতরে। এ কথা আমি অন্য কারও উপর বসাতে পারি না। কার অন্তরে কী আছে তা জানেন শুধু আল্লাহ, আর একদিন যাঁরা মুখ ফিরিয়েছিলেন তাঁদের কেউ কেউ ফিরে এসে ঈমান এনেছেন। তবে কথাটা আমাকে প্রশ্ন করুক, সে সুযোগ দিতে পারি। আমি কি সত্যটা চাই বলে কুরআন খুলি, নাকি মনে মনে চাই কুরআন আমাকে না ঘাঁটাক? আর যদি ভয় হয় যে আমি আর শুনতে পাচ্ছি না, তবে যিনি শোনার ক্ষমতা দেন তাঁর কাছেই চাইতে পারি, আজই, আবার কুরআন খোলার আগে।",
+    "pointsEn": [
+      "When I last opened the Qur'an, what did I want from it: the truth, comfort, or only to finish my portion?",
+      "Which verse have I understood well for years and still turn away from when it asks something of me?",
+      "Do I keep asking for one more proof or one more sign before I do what is already clear to me?",
+      "Whom have I quietly written off as having no good in them, and what would change if I left that judgement to Allah?",
+      "When did I last ask Allah, in my own words, to make me hear?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন কুরআন খুলেছিলাম, কী চেয়েছিলাম: সত্য, সান্ত্বনা, নাকি শুধু নির্ধারিত অংশটুকু শেষ করা?",
+      "কোন আয়াতটি বহু বছর ধরে ভালোই বুঝি, অথচ সে আমার কাছে কিছু চাইলেই মুখ ফিরিয়ে নিই?",
+      "যা আমার কাছে আগেই পরিষ্কার, তা করার আগে আমি কি আরও একটা প্রমাণ, আরও একটা নিদর্শন চাইতে থাকি?",
+      "কাকে আমি চুপচাপ বাতিলের খাতায় রেখেছি, ধরে নিয়েছি তার মধ্যে ভালো কিছু নেই? বিচারটা আল্লাহর হাতে ছেড়ে দিলে কী বদলাত?",
+      "আমাকে শুনিয়ে দিন, এ কথা নিজের ভাষায় আল্লাহর কাছে শেষ কবে চেয়েছি?"
+    ],
+    "lessonEn": "Come to the Qur'an wanting the truth and ask Allah to make you hear it; what lies in another person's heart is His to know, not yours to judge.",
+    "lessonBn": "সত্যটা চাই, এই মন নিয়ে কুরআনের কাছে আসুন আর আল্লাহর কাছে শোনার তাওফীক চান। অন্যের অন্তরে কী আছে তা জানেন তিনি, সে বিচার আপনার নয়।"
   }
 };
 
