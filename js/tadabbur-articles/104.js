@@ -746,5 +746,153 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "104:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Phrase That Finishes 104:8",
+          "bn": "আগের আয়াতের বাকি অংশ"
+        },
+        "p": [
+          {
+            "en": "Fi 'amadin mumaddadah: in extended columns. The verse has three Arabic words and no verb. It opens with fi, in, so it cannot stand by itself; it completes the sentence begun in 104:8, indeed, it will be closed down upon them. The closing itself, and the word mu'sadah, have their own reflection there. What is left for this verse is the last detail the surah gives: columns, and the fact that they have been stretched out. After that the surah is over.",
+            "bn": "ফী আমাদিম মুমাদ্দাদাহ: লম্বা করে দেওয়া স্তম্ভে। আয়াতে আরবি শব্দ তিনটি, কোনো ক্রিয়া নেই। শুরু হয়েছে 'ফী' দিয়ে, অর্থ 'মধ্যে' বা 'ভেতরে'। তাই এটি একা দাঁড়াতে পারে না। ১০৪:৮ আয়াতে যে বাক্য শুরু হয়েছিল, নিশ্চয়ই তা তাদের উপর বন্ধ করে দেওয়া হবে, সেটি এখানে এসে পূর্ণ হয়। বন্ধ হওয়ার কথা আর মু'সাদাহ শব্দের ব্যাখ্যা সেই আয়াতের আলোচনাতেই আছে। এ আয়াতের ভাগে পড়েছে সূরার শেষ তথ্যটুকু: স্তম্ভ, আর সেগুলোকে লম্বা করে দেওয়া হয়েছে। এরপর সূরা শেষ।"
+          },
+          {
+            "en": "How the phrase joins on is where the commentators part. If the people are in the columns, the columns are what holds them. If the shutting is done by means of columns, they are what keeps the doors closed. And if the columns are something in the Fire used to punish, they are neither. At-Tabari says openly that the people of interpretation differed over the meaning, and the later books carry the same spread of answers. The sections below set them out in turn, each with the names these books give.",
+            "bn": "বাক্যের সঙ্গে এই অংশটুকু কীভাবে জুড়বে, তাফসীরকারদের পথ আলাদা হয় সেখানেই। মানুষগুলো যদি স্তম্ভের ভেতরে থাকে, তবে স্তম্ভই তাদের আটকে রাখে। বন্ধ করার কাজটা যদি স্তম্ভ দিয়ে হয়, তবে স্তম্ভ দরজা এঁটে রাখে। আর স্তম্ভ যদি আগুনের ভেতরে শাস্তির কোনো উপকরণ হয়, তবে এ দুটোর কোনোটাই নয়। তাবারী খোলাখুলি বলেন, এর অর্থ নিয়ে ব্যাখ্যাকারদের মধ্যে মতভেদ হয়েছে। পরের গ্রন্থগুলোতেও উত্তরগুলো এভাবেই ছড়িয়ে আছে। নিচে একে একে সেগুলো এল, সঙ্গে সেই নামগুলো, যা এসব গ্রন্থে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'Amad or 'Umud, Both Recited",
+          "bn": "আমাদ ও উমুদ, দুটোই পঠিত"
+        },
+        "p": [
+          {
+            "en": "The word for columns is recited in two ways. Al-Qurtubi and al-Baghawi say that Hamzah, al-Kisa'i and Abu Bakr, whom al-Qurtubi cites as narrating from 'Asim, read 'umud, with a damma on the first two letters; al-Baghawi adds that the others read 'amad, with two fathas. At-Tabari describes the same split by city: most reciters of Madinah and Basra with the fathas, most of Kufa with the dammas. He calls both well-known recitations and sound forms of the language, and says that whichever of them a reciter uses, he is correct.",
+            "bn": "স্তম্ভ বোঝানো শব্দটি দুভাবে তিলাওয়াত করা হয়। কুরতুবী ও বাগাভী জানান, হামযা, কিসাঈ এবং আবু বকর পড়েছেন 'উমুদ', প্রথম দুই হরফে পেশ দিয়ে। কুরতুবীর ভাষায় এই আবু বকর পড়েছেন আসিমের সূত্রে। বাগাভী যোগ করেন, বাকিরা পড়েছেন 'আমাদ', দুই যবর দিয়ে। তাবারী একই ভাগটা দেখান শহর ধরে: মদিনা ও বসরার অধিকাংশ কারী যবর দিয়ে, কুফার অধিকাংশ পেশ দিয়ে। তাঁর মতে দুটোই সুপরিচিত কিরাআত, ভাষার দিক থেকেও দুটোই শুদ্ধ। কারী যেটাই পড়ুন, তিনি সঠিক।"
+          },
+          {
+            "en": "The two forms do not pull the meaning apart. Both are plurals. Al-Farra', quoted by al-Qurtubi and al-Baghawi, takes them as two plurals of 'amud, a column; Abu 'Ubaydah takes the word as the plural of 'imad, a support. Al-Qurtubi adds that Abu 'Ubayd and Abu Hatim preferred the fathas, by comparison with 13:2, where the heavens are raised without 'amad that you see and, he says, all agree on that vowelling. A preference of that kind concerns the sound. It does not cancel the other recitation.",
+            "bn": "দুই রূপে অর্থ আলাদা হয়ে যায় না। দুটোই বহুবচন। কুরতুবী ও বাগাভী ফাররার কথা আনেন: দুটোই 'আমূদ' বা স্তম্ভ শব্দের বহুবচন। আবু উবায়দার মতে শব্দটি 'ইমাদ' বা অবলম্বন শব্দের বহুবচন। কুরতুবী আরও জানান, আবু উবাইদ ও আবু হাতিম যবরের পাঠটি পছন্দ করেছেন ১৩:২ আয়াতের সঙ্গে মিলিয়ে। সেখানে আসমান উঁচু করা হয়েছে এমন কোনো 'আমাদ' ছাড়া, যা তোমরা দেখতে পাও, আর তাঁর কথায় সেখানে যবর নিয়ে সবাই একমত। এ ধরনের পছন্দ উচ্চারণের ব্যাপার। এতে অন্য কিরাআতটি বাতিল হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word From House and Sky",
+          "bn": "ঘর আর আকাশের চেনা শব্দ"
+        },
+        "p": [
+          {
+            "en": "Before it is a word about the Fire, 'amud is a word about a house. Al-Qurtubi quotes al-Jawhari, who begins his entry with the column of the house and then gives its plurals, and he quotes Abu 'Ubaydah: an 'amud is any long piece of wood or iron, and it is a base for building, as an 'imad is. He also gives the verb: to prop a thing is to set it up on a support it can lean on. In ordinary use, then, a column is what keeps a roof over people.",
+            "bn": "আগুনের প্রসঙ্গে আসার আগে 'আমূদ' ঘরেরই শব্দ। কুরতুবী জাওহারীর কথা আনেন। জাওহারী শুরু করেন ঘরের খুঁটি দিয়ে, তারপর শব্দটির বহুবচনগুলো বলেন। কুরতুবী আবু উবায়দার কথাও আনেন: কাঠ বা লোহার যেকোনো লম্বা খণ্ডই আমূদ, আর 'ইমাদ'-এর মতো এটিও দালানের ভিত্তি। এর ক্রিয়াটিও তিনি দেন: কোনো জিনিসে খুঁটি লাগানো মানে এমন অবলম্বনে দাঁড় করানো, যার উপর তা ভর দিতে পারে। অর্থাৎ সাধারণ ব্যবহারে স্তম্ভের কাজ মানুষের মাথার উপর ছাদটা ধরে রাখা।"
+          },
+          {
+            "en": "The Qur'an uses 'amad in only two other places, and both look up. In 13:2 and 31:10 the heavens stand without columns that you see; the two ways of hearing that phrase are in the reflections on those verses. What follows is our own observation, not a commentator's. In those verses columns are named so that we notice a mercy: a roof over everyone, with no support in sight. Here they are named over people who have been shut in. The man of 104:3 supposed his wealth would hold him up for good, and the last support his surah mentions is one that gives no shelter.",
+            "bn": "কুরআনে 'আমাদ' শব্দটি এসেছে আর মাত্র দুই জায়গায়, দুটোতেই দৃষ্টি উপরের দিকে। ১৩:২ ও ৩১:১০ আয়াতে আসমান দাঁড়িয়ে আছে এমন স্তম্ভ ছাড়া, যা তোমরা দেখতে পাও। কথাটা যে দুভাবে বোঝা হয়, তা ওই আয়াতগুলোর আলোচনায় আছে। এরপরের কথাটুকু আমাদের নিজেদের পর্যবেক্ষণ, কোনো তাফসীরকারের নয়। ওই দুই আয়াতে স্তম্ভের নাম আসে একটা রহমত চোখে ধরিয়ে দিতে: সবার মাথার উপর ছাদ, অথচ কোনো খুঁটি দেখা যায় না। আর এখানে নামটা আসে এমন লোকদের প্রসঙ্গে, যাদের আটকে দেওয়া হয়েছে। ১০৪:৩ আয়াতের লোকটি ভেবেছিল, সম্পদ তাকে চিরকাল ধরে রাখবে। তার সূরায় শেষ যে অবলম্বনের কথা আসে, তা কোনো আশ্রয় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Columns That Hold the Gates",
+          "bn": "যে স্তম্ভ দরজা এঁটে রাখে"
+        },
+        "p": [
+          {
+            "en": "On one reading the columns belong to the shutting. At-Tabari reports it first, from some whom he does not name: closed and covered over them by means of extended columns. Al-Qurtubi opens with the same sense and credits it to Ibn Mas'ud (RA). He then cites al-Qushayri, who says that most hold the columns to be the pegs of the covers that are closed over the people of the Fire. Al-Baghawi passes on the same explanation under it is said, without a name.",
+            "bn": "এক ব্যাখ্যায় স্তম্ভগুলো বন্ধ করার কাজেরই অংশ। তাবারী এটিই আগে আনেন, একদল ব্যাখ্যাকারের কথা হিসেবে, নাম না বলে: লম্বা স্তম্ভ দিয়ে তাদের উপর তা বন্ধ ও ঢাকা। কুরতুবীও শুরু করেন এই অর্থ দিয়ে এবং একে ইবন মাসউদ (রাঃ)-এর কথা বলে জানান। এরপর তিনি কুশাইরীর কথা আনেন: অধিকাংশের মতে এ স্তম্ভগুলো হলো সেই ঢাকনাগুলোর কীলক, যা আগুনের অধিবাসীদের উপর বন্ধ করা হয়। বাগাভী একই ব্যাখ্যা আনেন 'বলা হয়েছে' বলে, কারও নাম ছাড়া।"
+          },
+          {
+            "en": "Others say it in terms of doors. Muqatil, in al-Baghawi, says that the gates are closed over them and then made fast with pegs, so that no gate is opened to them. As-Sa'di places the columns behind the gates, stretched out so that the people do not come out, and he continues in the words of 32:20: whenever they want to come out of it, they are returned to it. Ibn Kathir carries a report through 'Ikrimah in which Ibn 'Abbas (RA) says that it is the gates themselves that are extended.",
+            "bn": "অন্যরা কথাটা বলেন দরজার ভাষায়। বাগাভীর গ্রন্থে মুকাতিল বলেন, দরজাগুলো তাদের উপর বন্ধ করা হয়, তারপর কীলক দিয়ে এঁটে দেওয়া হয়, ফলে কোনো দরজা তাদের জন্য খোলে না। সা'দীর মতে স্তম্ভগুলো থাকে দরজার পেছনে, লম্বা করে দেওয়া, যাতে তারা বেরিয়ে আসতে না পারে। এরপর তিনি ৩২:২০ আয়াতের ভাষায় কথা চালিয়ে যান: যখনই তারা সেখান থেকে বের হতে চাইবে, তাদের সেখানেই ফিরিয়ে দেওয়া হবে। ইবন কাসীর ইকরিমার সূত্রে একটি বর্ণনা আনেন। তাতে ইবন আব্বাস (রাঃ) বলেন, লম্বা করে দেওয়া বলতে দরজাগুলোকেই বোঝানো হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Columns That Hold the People",
+          "bn": "যে স্তম্ভের ভেতরে মানুষ"
+        },
+        "p": [
+          {
+            "en": "On a second reading the small word in keeps its plain sense, and the people are inside the columns. At-Tabari gives it from Ibn 'Abbas (RA) through a family chain: He made them enter columns, which were then stretched over them with a support; the report also mentions chains, and the gates being shut by them. Ibn Zayd, also in at-Tabari, has them held inside the columns too. Ibn Kathir and al-Baghawi carry the report of Ibn 'Abbas (RA), al-Baghawi in a shorter form. Al-Jalalayn turns the picture round: the Fire is inside the columns.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় 'ফী' তার সোজা অর্থেই থাকে: মানুষগুলো স্তম্ভের ভেতরে। তাবারী এটি এক পারিবারিক সনদে ইবন আব্বাস (রাঃ) থেকে আনেন: আল্লাহ তাদের স্তম্ভের ভেতরে ঢোকালেন, তারপর সেগুলো অবলম্বনসহ তাদের উপর টেনে দেওয়া হলো। বর্ণনাটিতে শিকলের কথাও আছে, আর আছে তা দিয়ে দরজাগুলো বন্ধ করার কথা। তাবারীর গ্রন্থে ইবন যায়দও বলেন, তারা স্তম্ভের ভেতরেই আটকানো। ইবন কাসীর ও বাগাভীও ইবন আব্বাস (রাঃ)-এর বর্ণনাটি আনেন, বাগাভী একটু ছোট করে। জালালাইন ছবিটা উল্টো দিক থেকে দেখে: আগুনটাই স্তম্ভগুলোর ভেতরে।"
+          },
+          {
+            "en": "Close to this are those who hear columns as a word for bonds. Al-Qurtubi has Ibn 'Abbas (RA) say that the extended columns are shackles on their necks, and Abu Salih that they are fetters on their feet; in Ibn Kathir, Abu Salih's words are simply the long fetters. Al-Muyassar follows this line: in long chains and shackles, so that they do not come out. So several explanations stand under the name of Ibn 'Abbas (RA) in these books, and we report each as it is given, without merging them.",
+            "bn": "এর কাছাকাছি আছেন তাঁরা, যাঁদের কাছে স্তম্ভ মানে বাঁধন। কুরতুবীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, লম্বা স্তম্ভ হলো তাদের গলার বেড়ি। আবু সালিহের মতে তা তাদের পায়ের শিকল। ইবন কাসীরের গ্রন্থে আবু সালিহের কথাটা শুধু 'লম্বা শিকল'। মুয়াসসারও এ পথেই চলে: লম্বা লম্বা শিকল আর বেড়িতে, যাতে তারা সেখান থেকে বেরোতে না পারে। দেখা যাচ্ছে, এসব গ্রন্থে ইবন আব্বাস (রাঃ)-এর নামে একাধিক ব্যাখ্যা আছে। যেটা যেভাবে এসেছে, আমরা সেভাবেই জানালাম, মিলিয়ে এক করে দিলাম না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Chooses, Then Stops",
+          "bn": "বেছে নিয়েও তাবারী থেমে যান"
+        },
+        "p": [
+          {
+            "en": "The third reading comes from Qatada. We used to be told, he says in at-Tabari, that they are columns by which they are punished in the Fire; al-Baghawi has him say, it has reached us. He does not say who told him. Ibn Kathir also lists two short answers about what the columns are made of: 'Atiyyah al-'Awfi says iron, and as-Suddi says fire. Neither answer says what the columns are for, so either could sit beside any of the three readings.",
+            "bn": "তৃতীয় ব্যাখ্যাটি কাতাদার। তাবারীর গ্রন্থে তিনি বলেন, আমাদের বলা হতো, এগুলো এমন স্তম্ভ, যা দিয়ে আগুনে তাদের শাস্তি দেওয়া হয়। বাগাভীর গ্রন্থে তাঁর কথা শুরু হয় 'আমাদের কাছে পৌঁছেছে' দিয়ে। কার কাছে শুনেছেন, তা তিনি বলেন না। স্তম্ভগুলো কিসের তৈরি, তা নিয়ে ইবন কাসীর আরও দুটি ছোট উত্তর আনেন: আতিয়্যা আল-আওফী বলেন লোহার, সুদ্দী বলেন আগুনের। স্তম্ভের কাজ কী, এ দুই উত্তরে তা বলা নেই। তাই তিনটি ব্যাখ্যার যেকোনোটির পাশেই এগুলো বসতে পারে।"
+          },
+          {
+            "en": "At-Tabari prefers this third reading, and al-Qurtubi and Ibn Kathir both record that he chose it. What he writes next deserves as much attention as the choice. Allah knows best, he says, how He punishes them with the columns; no report has come to us that settles the description, and no proof has been set up for us by which we could grasp it, so nothing is to be said about it beyond what he has said. A commentator who has just set out the differing opinions tells his reader where knowledge ends.",
+            "bn": "তাবারী এই তৃতীয় ব্যাখ্যাটিই প্রাধান্য দেন। তিনি যে এটি বেছে নিয়েছেন, কুরতুবী ও ইবন কাসীর দুজনেই তা জানান। তবে এরপর তিনি যা লেখেন, তা তাঁর বাছাইয়ের মতোই মনোযোগের দাবি রাখে। তিনি বলেন, আল্লাহ এগুলো দিয়ে তাদের কীভাবে শাস্তি দেন, তা আল্লাহই ভালো জানেন। এর বিবরণ নিয়ে চূড়ান্ত কোনো বর্ণনা আমাদের কাছে আসেনি, এমন কোনো দলিলও রাখা হয়নি, যা দিয়ে আমরা তা বুঝতে পারি। তাই যতটুকু তিনি বললেন, তার বেশি বলার কিছু নেই। এতগুলো মত একত্র করার পর একজন তাফসীরকার পাঠককে দেখিয়ে দিচ্ছেন, জানার সীমা কোথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Long in Measure, or in Time",
+          "bn": "দৈর্ঘ্যে লম্বা, নাকি সময়ে"
+        },
+        "p": [
+          {
+            "en": "The last word of the surah is mumaddadah, stretched out. Al-Baghawi's commentary takes it as a description of the columns, lengthened, and gives a reason for the detail: a long one is set more firmly than a short one. Al-Qurtubi passes on a similar thought about long chains, tighter and firmer than short ones, with it is said and no name. In the same way he passes on a reading that leaves the columns behind: in a stretched-out age, meaning that it has no end.",
+            "bn": "সূরার শেষ শব্দ মুমাদ্দাদাহ, অর্থাৎ টেনে লম্বা করা। বাগাভীর তাফসীরে এটি স্তম্ভের বিশেষণ, মানে দীর্ঘ করে দেওয়া। এ কথা বলার কারণও সেখানে আছে: ছোটটির চেয়ে লম্বাটি বেশি শক্ত হয়ে গেঁথে থাকে। লম্বা শিকল নিয়ে কাছাকাছি একটি কথা কুরতুবীও আনেন, 'বলা হয়েছে' বলে, কারও নাম ছাড়া: খাটো শিকলের চেয়ে তা বেশি আঁটসাঁট, বেশি মজবুত। একইভাবে নাম ছাড়া তিনি আরেকটি ব্যাখ্যাও আনেন। তাতে স্তম্ভের ছবিটাই আর থাকে না: লম্বা করে দেওয়া এক কালে, অর্থাৎ যার শেষ নেই।"
+          },
+          {
+            "en": "The root of this word, m-d-d, meets wealth elsewhere in the Qur'an, and the comparison here is ours. In 74:12 a man is given wealth stretched wide, and the word is mamdud. In 19:77 another man boasts that he will surely be given wealth and children, and 19:79 answers with kalla, as 104:4 does, and says that the punishment will be extended for him. In this surah a man gathers wealth and expects it to make him last. What is described as stretched out at the end is not his money, and not his life.",
+            "bn": "এ শব্দের মূল ম-দ-দ কুরআনের অন্য জায়গাতেও সম্পদের কথার সঙ্গে আসে। এই তুলনাটুকু আমাদের নিজেদের। ৭৪:১২ আয়াতে একজনকে দেওয়া হয়েছে ছড়ানো বিপুল সম্পদ, শব্দটি সেখানে মামদূদ। ১৯:৭৭ আয়াতে আরেকজন বড়াই করে বলে, তাকে সম্পদ আর সন্তান দেওয়া হবেই। ১৯:৭৯ তার জবাব দেয় 'কাল্লা' দিয়ে, ঠিক ১০৪:৪ আয়াতের মতো, আর বলে, তার জন্য শাস্তি দীর্ঘ করা হবে। এ সূরার লোকটি সম্পদ জমায় আর আশা করে, সম্পদ তাকে টিকিয়ে রাখবে। শেষে যা লম্বা করে দেওয়ার কথা আসে, তা তার টাকাও নয়, তার জীবনও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What No One May Conclude",
+          "bn": "যে সিদ্ধান্ত কারও হাতে নেই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also brings a report here from Abu Hurayrah (RA), from the Prophet ﷺ, about the closing of the Fire and its columns. His text names no collection and gives no grading, so only its existence is noted and nothing above rests on it. The other commentaries read here attach no words of the Prophet ﷺ to this verse, and no occasion of revelation. The explanations set out above are those of Companions, early scholars and commentators, and at-Tabari has already said how far they can take us.",
+            "bn": "কুরতুবী এখানে আবু হুরায়রা (রাঃ)-এর সূত্রে নবী ﷺ থেকে একটি বর্ণনাও আনেন। এর বিষয় আগুন বন্ধ করা আর তার স্তম্ভ। তাঁর লেখায় কোনো হাদীসগ্রন্থের নাম নেই, মানও উল্লেখ নেই। তাই শুধু এটুকু জানানো হলো যে বর্ণনাটি আছে। উপরের কোনো কথাই এর উপর দাঁড়িয়ে নেই। এখানে পড়া অন্য তাফসীরগুলো এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো কথা জুড়ে দেয়নি, নাযিলের কোনো উপলক্ষও বলেনি। উপরের ব্যাখ্যাগুলো সাহাবি, প্রথম যুগের আলিম ও তাফসীরকারদের। সেগুলো আমাদের কতদূর নিয়ে যেতে পারে, তাবারী তা আগেই বলে দিয়েছেন।"
+          },
+          {
+            "en": "One more thing needs saying plainly. The verse describes what it describes, an end for the conduct drawn in 104:1 to 104:3, and it licenses nothing against any living person or community. It gives nobody the right to decide who will be there, to wish it on a rival, or to frighten a child or a grieving family with pictures of it. The verse itself is three words long. Whoever adds details of their own to it is saying more than it says, and more than at-Tabari was willing to say.",
+            "bn": "আরও একটি কথা সোজাসুজি বলা দরকার। আয়াতটি যা বলে, তা-ই বলে: ১০৪:১ থেকে ১০৪:৩ আয়াতে আঁকা আচরণের পরিণতি। এটি জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। কে সেখানে থাকবে, তা ঠিক করার অধিকার এ আয়াত কাউকে দেয় না। প্রতিপক্ষের জন্য এ পরিণতি চাওয়ার অধিকারও দেয় না, এর ছবি এঁকে কোনো শিশু বা শোকার্ত পরিবারকে ভয় দেখানোর অধিকারও না। আয়াতে শব্দ মাত্র তিনটি। এর সঙ্গে যে নিজের থেকে বাড়তি বিবরণ জোড়ে, সে আয়াতের চেয়ে বেশি বলে, তাবারী যতটুকু বলতে রাজি ছিলেন, তার চেয়েও বেশি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Column Worth Leaning On",
+          "bn": "ভর দেওয়ার মতো খুঁটি"
+        },
+        "p": [
+          {
+            "en": "The word 'amud, met above, also has a gentler home. In a long report in at-Tirmidhi (2616), which he calls hasan sahih, Mu'adh ibn Jabal (RA) asks for a deed that will admit him to Paradise and keep him far from the Fire. The Prophet ﷺ tells him, among other things, that charity puts out sins, that the 'amud of the whole matter is the prayer, and that the tongue must be held back. Parts of its wording are in the reflections on 32:16 and on 23:1 to 23:3. No commentary read here ties it to this surah; the link is ours.",
+            "bn": "উপরে আসা 'আমূদ' শব্দটির আরেকটি কোমল ঠিকানা আছে। তিরমিযীর (২৬১৬) একটি দীর্ঘ বর্ণনা, তিনি নিজে একে হাসান সহীহ বলেছেন। তাতে মুআয ইবন জাবাল (রাঃ) এমন আমলের কথা জানতে চান, যা তাঁকে জান্নাতে নেবে আর আগুন থেকে দূরে রাখবে। নবী ﷺ তাঁকে যা যা বলেন, তার মধ্যে আছে: সদকা গুনাহ নিভিয়ে দেয়, পুরো বিষয়টির 'আমূদ' বা খুঁটি হলো নামায, আর জিহ্বাকে সংযত রাখতে হবে। এর কিছু অংশের ভাষা আছে ৩২:১৬ আর ২৩:১ থেকে ২৩:৩ আয়াতের আলোচনায়। এখানে পড়া কোনো তাফসীর একে এ সূরার সঙ্গে জোড়েনি, যোগটা আমাদের।"
+          },
+          {
+            "en": "Set that answer beside the man of this surah and it meets him point by point: a tongue that jabbed, wealth gathered and counted, and nothing firm to stand on. Each has its remedy, and all of them are open today. The servants of the Most Merciful ask in 25:65 for the punishment of Hell to be turned away from them, and 39:53 forbids despair of Allah's mercy. A reader frightened by this verse can do both tonight: ask, and hope. Then, tomorrow, mend one thing the tongue or the hand has done.",
+            "bn": "এ জবাবটা সূরার লোকটির পাশে রাখুন, একে একে মিলে যায়: যে জিহ্বা খোঁচা দিত, যে সম্পদ শুধু জমানো আর গোনা হয়েছে, আর দাঁড়ানোর মতো শক্ত কিছু না থাকা। প্রতিটিরই প্রতিকার আছে, আর সব কটিই আজ খোলা। ২৫:৬৫ আয়াতে দয়াময়ের বান্দারা চান, জাহান্নামের শাস্তি যেন তাঁদের থেকে ফিরিয়ে দেওয়া হয়। আর ৩৯:৫৩ আল্লাহর রহমত থেকে নিরাশ হতে নিষেধ করে। এ আয়াত পড়ে যাঁর ভয় লাগছে, তিনি আজ রাতেই দুটো কাজ করতে পারেন: চাওয়া, আর আশা রাখা। তারপর কাল জিহ্বা বা হাতের করা একটা ভুল শুধরে নেওয়া।"
+          }
+        ]
+      }
+    ]
   }
 });

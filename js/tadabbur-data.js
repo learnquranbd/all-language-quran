@@ -80139,6 +80139,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Paradise is promised as a welcome from One who forgives and has mercy; turn back to Him with hope, keep to the right course, and never claim the welcome as your due.",
     "lessonBn": "জান্নাতের প্রতিশ্রুতি আসে ক্ষমাশীল, দয়ালু রবের আপ্যায়ন হিসেবে। তাই আশা নিয়ে তাঁর দিকে ফিরুন, সোজা পথে অটল থাকুন, আর সে আপ্যায়নকে কখনো নিজের পাওনা ভাববেন না।"
+  },
+  "104:9": {
+    "reflectionEn": "The surah began with what looks small, a jab at someone's good name. It ends with three words: in extended columns. They finish a sentence the verse before had started, and then the surah is silent. No voice pleads and no scene is drawn. What the columns are, those who explained the verse did not agree, and nobody living has seen. I can let that stay with Allah. What I do know is how the man of this surah lived: he mocked, he counted, he thought money would keep him. And I know that I am reading this while I can still change. So let me not stare at the columns. Let me ask what I am stretching out, day after day, that I should have ended long ago.",
+    "reflectionBn": "সূরা শুরু হয়েছিল দেখতে ছোট একটা ব্যাপার দিয়ে: কারও সম্মানে একটা খোঁচা। শেষ হলো তিনটি শব্দে: লম্বা করে দেওয়া স্তম্ভে। আগের আয়াতের অসমাপ্ত বাক্যটা এখানে পূর্ণ হয়, আর তারপর সূরা চুপ। কারও আকুতি শোনা যায় না, কোনো দৃশ্যও আঁকা হয় না। স্তম্ভগুলো আসলে কী, ব্যাখ্যাকারেরা তাতে একমত হননি, আর জীবিত কেউ তা দেখেনি। সে জ্ঞান আমি আল্লাহর কাছেই রেখে দিতে পারি। আমি শুধু জানি এ সূরার লোকটা কীভাবে বেঁচেছিল: বিদ্রূপ করত, টাকা গুনত, ভাবত টাকাই তাকে টিকিয়ে রাখবে। আর জানি, আমি এ আয়াত পড়ছি এমন সময়ে, যখন নিজেকে বদলানো যায়। তাই স্তম্ভের দিকে তাকিয়ে না থেকে নিজেকে জিজ্ঞেস করি: কোন জিনিসটা আমি দিনের পর দিন টেনে লম্বা করছি, যা অনেক আগেই শেষ করা উচিত ছিল?",
+    "pointsEn": [
+      "Which wrong have I been drawing out day after day, when one honest decision could end it?",
+      "When the Qur'an leaves something of the unseen unexplained, am I content to say that Allah knows best?",
+      "Is there someone I have mocked who is still waiting for me to put it right?",
+      "What do I lean on to hold my life up, and would it still stand if my money were gone?",
+      "When did I last ask Allah, in my own words, to keep me and those I love safe from the Fire?"
+    ],
+    "pointsBn": [
+      "কোন অন্যায়টা আমি দিনের পর দিন টেনে চলেছি, অথচ একটা সৎ সিদ্ধান্তেই যা শেষ হতে পারত?",
+      "গায়েবের কোনো কথা কুরআন খুলে না বললে আমি কি 'আল্লাহই ভালো জানেন' বলে শান্ত থাকতে পারি?",
+      "এমন কেউ কি আছে, যাকে আমি বিদ্রূপ করেছি, আর যে আজও অপেক্ষায় আছে আমি ব্যাপারটা শুধরে নেব?",
+      "আমার জীবনটা কিসের উপর ভর করে দাঁড়িয়ে আছে? টাকা চলে গেলেও কি তা দাঁড়িয়ে থাকবে?",
+      "নিজেকে আর প্রিয়জনদের আগুন থেকে বাঁচাতে শেষ কবে নিজের ভাষায় আল্লাহর কাছে চেয়েছি?"
+    ],
+    "lessonEn": "The surah closes on extended columns and leaves their nature to Allah; what it leaves to you is the time you still have to stop mocking, hoarding and trusting wealth to keep you.",
+    "lessonBn": "সূরা শেষ হয় লম্বা করে দেওয়া স্তম্ভের কথায়, আর সেগুলো কেমন, তা আল্লাহই জানেন। আপনার হাতে আছে এখনকার সময়টুকু: বিদ্রূপ, সম্পদ আঁকড়ে থাকা আর সম্পদই টিকিয়ে রাখবে এই ভরসা ছাড়ার সময়।"
   }
 };
 
