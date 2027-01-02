@@ -9835,6 +9835,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:77": {
+    "sections": [
+      {
+        "h": {
+          "en": "Say, for the Second Time",
+          "bn": "পরপর দুবার 'বলুন'"
+        },
+        "p": [
+          {
+            "en": "Two verses in a row open with qul, say. The first, 5:76, is a question: do you worship besides Allah what has no power to harm or benefit you? The second is an instruction. Say: People of the Scripture, do not go to excess in your religion beyond the truth, and do not follow the desires of a people who strayed before, led many astray, and strayed from the level path. The verses from 5:72 to 5:75 dealt with what was said about 'Isa (AS). This verse turns to the habit behind such sayings.",
+            "bn": "পরপর দুটি আয়াত শুরু হয়েছে কুল, অর্থাৎ 'বলুন' দিয়ে। প্রথমটি, ৫:৭৬, এক প্রশ্ন: তোমরা কি আল্লাহকে ছেড়ে এমন কিছুর ইবাদত করো, যা তোমাদের ক্ষতিও করতে পারে না, উপকারও না? দ্বিতীয়টি নির্দেশ। বলুন, হে কিতাবধারীরা, তোমরা নিজেদের দ্বীনে সত্য ছাড়িয়ে বাড়াবাড়ি কোরো না। আর এমন লোকদের খেয়ালখুশির পেছনে চোলো না, যারা আগেই পথ হারিয়েছে, অনেককে পথহারা করেছে আর সোজা পথ থেকে সরে গেছে। ৫:৭২ থেকে ৫:৭৫ পর্যন্ত কথা ছিল ঈসা (আঃ) সম্পর্কে মানুষ কী বলেছে তা নিয়ে। এ আয়াত ধরেছে সেসব কথার পেছনের অভ্যাসটাকে।"
+          },
+          {
+            "en": "The prohibition la taghlu, do not go to excess, stands in the Qur'an in only two places, here and in 4:171. There it is followed by a limit on speech: say nothing about Allah except the truth. Here it is followed by a limit on company: do not follow these people. The reflection on 4:171 explains the word ghuluw. None of the commentaries read here names an event in the Prophet's ﷺ lifetime as the occasion of this verse. What comes next, in 5:78 and 5:79, has its own reflection.",
+            "bn": "লা তাগলূ, অর্থাৎ বাড়াবাড়ি কোরো না, এ নিষেধ কুরআনে আছে মাত্র দুই জায়গায়: এখানে আর ৪:১৭১ আয়াতে। সেখানে এর পরেই এসেছে কথার সীমা: আল্লাহ সম্পর্কে সত্য ছাড়া কিছু বোলো না। এখানে এসেছে সঙ্গের সীমা: এই লোকদের অনুসরণ কোরো না। গুলূ শব্দটির ব্যাখ্যা আছে ৪:১৭১ আয়াতের আলোচনায়। এখানে যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই নবীজির ﷺ সময়ের কোনো ঘটনাকে এ আয়াত নাযিলের কারণ বলেনি। এর পরের কথা, ৫:৭৮ ও ৫:৭৯, নিয়ে আলাদা আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Going Past What Is True",
+          "bn": "সত্য যেখানে শেষ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi defines ghuluw in two words of Arabic: passing the limit. At-Tabari says what is passed: do not overstate what you hold about the Messiah, so that you cross from truth into falsehood. Ibn Kathir notices where this kind of excess begins. Do not praise without measure those you were commanded to honour, he says, until you carry a man out of the station of prophethood to the station of godhood. It began as a duty. Ma'arif al-Qur'an puts the limit plainly: the furthest one may go is to hold the prophets to be the best of Allah's creation.",
+            "bn": "কুরতুবী গুলূর সংজ্ঞা দেন আরবি দুটি শব্দে: সীমা পেরিয়ে যাওয়া। কোন সীমা, সেটা বলেন তাবারী: মসীহ সম্পর্কে নিজেদের বিশ্বাসের কথা বাড়িয়ে বোলো না, তাহলে সত্য পেরিয়ে মিথ্যায় গিয়ে পড়বে। এমন বাড়াবাড়ির শুরুটা কোথায়, ইবন কাসীর তা লক্ষ করেছেন। যাঁদের সম্মান করতে তোমাদের আদেশ করা হয়েছে, তাঁদের প্রশংসায় মাত্রা ছাড়িয়ো না, নইলে একজন মানুষকে নবুওয়াতের মর্যাদা থেকে তুলে খোদার আসনে বসিয়ে দেবে। অর্থাৎ শুরুটা ছিল এক আদেশ মানা দিয়েই। মাআরিফুল কুরআন সীমাটা সোজা কথায় বলে: নবীদের বেলায় সর্বোচ্চ এটুকু বলা যায় যে তাঁরা আল্লাহর সৃষ্টির মধ্যে সেরা।"
+          },
+          {
+            "en": "The words ghayra l-haqq, beyond the truth, are explained in more than one way. Al-Baghawi joins them to religion: in your religion that is contrary to the truth. They had departed from the truth in it, he says, and then went to excess by persisting. Ma'arif al-Qur'an reports that exacting scholars of tafsir take the words as emphasis, because excess in religion is never just. It also reports that az-Zamakhshari and others saw two kinds here: a false excess, which is forbidden, and a just one, such as deep research into belief and law.",
+            "bn": "গাইরাল হাক্ক, অর্থাৎ 'সত্য ছাড়িয়ে', কথাটির ব্যাখ্যা একাধিক। বাগাভী একে দ্বীনের সঙ্গে জোড়েন: তোমাদের সেই দ্বীনে, যা সত্যের বিপরীত। তাঁর কথায়, তারা দ্বীনের ব্যাপারে সত্য থেকে সরে গিয়েছিল, তারপর তাতেই অটল থেকে বাড়াবাড়ি করেছে। মাআরিফুল কুরআন জানায়, গবেষক তাফসীরকারদের মতে কথাটি এসেছে জোর দেওয়ার জন্য, কারণ দ্বীনে বাড়াবাড়ি কখনোই ন্যায্য হয় না। সেখানে আরও আছে, যামাখশারী ও অন্যরা এখানে দুই রকম বাড়াবাড়ি দেখেছেন। একটি অন্যায়, সেটিই নিষিদ্ধ। অন্যটি ন্যায্য, যেমন আকীদা ও ফিকহ নিয়ে গভীর গবেষণা।"
+          },
+          {
+            "en": "Most scholars, Ma'arif al-Qur'an continues, hold that such research does not fall under the word ghuluw at all. So the two sides differ over a name, and neither counts careful study as forbidden here. Ma'arif still sets it a boundary: to stay within what is established from the Prophet ﷺ, his Companions and their Successors.",
+            "bn": "মাআরিফুল কুরআন এরপর বলে, অধিকাংশ আলেমের মতে এমন গবেষণা গুলূ শব্দের আওতায়ই পড়ে না। তাই দুই পক্ষের মতভেদ আসলে নাম নিয়ে। মন দিয়ে ইলম চর্চাকে কোনো পক্ষই এ আয়াতের নিষেধের মধ্যে ধরে না। তবু মাআরিফ এরও একটা সীমা টেনে দেয়: নবীজি ﷺ, সাহাবা ও তাবেয়ীদের থেকে যা প্রমাণিত, গবেষণা থাকবে তার ভেতরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wronged From Opposite Sides",
+          "bn": "দুই দিক থেকে একই অবিচার"
+        },
+        "p": [
+          {
+            "en": "Who is being addressed? At-Tabari says the Christians who went to excess about the Messiah, and he takes the Book in their title to be the Injil. They are told what to say instead: that he is Allah's servant, and His word which He cast to Maryam (AS), and a spirit from Him. Al-Muyassar also names the Christians. Al-Baghawi describes the addressees by their time: those living in the age of the Prophet ﷺ, forbidden to follow what their forebears had invented out of desire.",
+            "bn": "কথাটা বলা হচ্ছে কাদের? তাবারীর মতে, খ্রিস্টানদের মধ্যে যারা মসীহকে নিয়ে বাড়াবাড়ি করেছিল তাদের। 'কিতাব' বলতে তিনি এখানে ইনজিল বোঝেন। তার বদলে কী বলতে হবে, সেটাও তাদের জানানো হচ্ছে: তিনি আল্লাহর বান্দা, মারইয়াম (আঃ)-এর কাছে পাঠানো তাঁর কালিমা, আর তাঁর পক্ষ থেকে এক রূহ। মুয়াসসারও খ্রিস্টানদের কথাই বলে। বাগাভী তাদের চেনান সময় দিয়ে: তারা নবীজির ﷺ যুগের মানুষ। পূর্বপুরুষেরা নিজেদের খেয়ালে যা উদ্ভাবন করেছিল, তাতে তাদের অনুসরণ করতে এদের নিষেধ করা হয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi hears both Jews and Christians in it, and his note says something about the word itself. One party's excess, he writes, was to call 'Isa (AS) a god. The other party's excess was a slander about his birth. So ghuluw is not only too much reverence; contempt can cross the limit as well. The Qur'an answers the slander elsewhere, calling it a tremendous calumny against Maryam (AS) (4:156), and two verses before this one it calls her a woman of truth (5:75). The same prophet was wronged from opposite sides.",
+            "bn": "কুরতুবীর মতে এখানে ইহুদি ও খ্রিস্টান, দুই সম্প্রদায়ের কথাই আছে, আর তাঁর ব্যাখ্যায় গুলূ শব্দটিরও নতুন একটা দিক খুলে যায়। এক পক্ষের বাড়াবাড়ি ছিল ঈসা (আঃ)-কে খোদা বলা। অন্য পক্ষের বাড়াবাড়ি ছিল তাঁর জন্ম নিয়ে অপবাদ। তার মানে গুলূ শুধু মাত্রাছাড়া ভক্তি নয়, অবজ্ঞাও সীমা পেরোতে পারে। সে অপবাদের জবাব কুরআন অন্যত্র দিয়েছে, তাকে বলেছে মারইয়াম (আঃ)-এর বিরুদ্ধে গুরুতর অপবাদ (৪:১৫৬)। আর এ আয়াতের দুই আয়াত আগে তাঁকে বলেছে সত্যনিষ্ঠ নারী (৫:৭৫)। একই নবীর প্রতি অবিচার হয়েছে বিপরীত দুই দিক থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A People Left Without a Name",
+          "bn": "যে দলের নাম বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "The second prohibition speaks of a people who had gone astray before. Who were they? At-Tabari says the Jews of earlier times, in what they said about the Messiah, and he narrates from Mujahid a gloss of one word, Jews, on the closing clause. Al-Qurtubi reports the same identification from Mujahid and al-Hasan. As-Suddi, in at-Tabari's chain, names no community at all. They are those, he says, who went astray and led their followers astray.",
+            "bn": "দ্বিতীয় নিষেধে এমন এক দলের কথা আছে, যারা আগেই পথ হারিয়েছিল। তারা কারা? তাবারীর মতে আগের যুগের ইহুদিরা, মসীহ সম্পর্কে তারা যা বলেছিল সে প্রসঙ্গে। আয়াতের শেষ অংশের ব্যাখ্যায় তিনি মুজাহিদ থেকে এক শব্দের একটি বর্ণনা আনেন: ইহুদি। কুরতুবীও মুজাহিদ ও হাসান থেকে একই পরিচয় উল্লেখ করেন। তাবারীর সনদে সুদ্দী কোনো সম্প্রদায়ের নামই নেন না। তাঁর কথায়, তারা সেই লোক, যারা নিজেরা পথ হারিয়েছে আর অনুসারীদেরও পথহারা করেছে।"
+          },
+          {
+            "en": "Others widen it. Al-Baghawi reads the heads of misguidance from both groups, Jews and Christians. Al-Qurtubi ends his own note in the same place: what is meant is the forebears who set the pattern of misguidance and acted on it, from the leaders of both. Ibn Kathir turns it towards the hearers' own past: they fell into this by taking as their examples teachers of misguidance, their own predecessors. As-Sa'di speaks of leaders of misguidance whose desires and opinions Allah warns against. The difference is left here as the commentators left it.",
+            "bn": "অন্যরা পরিধিটা বড় করেন। বাগাভীর মতে এরা ইহুদি ও খ্রিস্টান, দুই দলেরই ভ্রান্তির নেতারা। কুরতুবীও নিজের আলোচনা শেষ করেন সেখানেই: উদ্দেশ্য হলো দুই দলের নেতাদের মধ্যকার সেই পূর্বসূরিরা, যারা ভ্রান্তির রীতি চালু করেছিল আর তা মেনে চলেছিল। ইবন কাসীর কথাটা ফেরান শ্রোতাদের নিজেদের অতীতের দিকে: ভ্রান্তির যে গুরুরা তাদেরই পূর্বসূরি, তাদের আদর্শ মানার কারণেই তারা এতে পড়েছে। সা'দী বলেন ভ্রান্তির সেই নেতাদের কথা, যাদের খেয়ালখুশি আর মতামত থেকে আল্লাহ সাবধান করেছেন। তাফসীরকারেরা মতভেদটা যেমন রেখেছেন, এখানেও তেমনই থাকল।"
+          },
+          {
+            "en": "The verse itself gives no name. It says qawm, a people, and then describes them by three verbs. What was followed is given a name instead: ahwa', desires, which al-Baghawi explains as what the appetite of the self calls for. The reflection on 2:145 looks at why such a thing is called desire and not religion. The danger is to receive somebody's wish as though it were revelation, because it is old and many people hold it.",
+            "bn": "আয়াত নিজে কারও নাম বলে না। বলে কওম, এক দল লোক, তারপর তিনটি ক্রিয়া দিয়ে তাদের চিনিয়ে দেয়। নাম দেওয়া হয়েছে বরং সেই জিনিসের, যার অনুসরণ করা হচ্ছিল: আহওয়া, খেয়ালখুশি। বাগাভীর ব্যাখ্যায় তা হলো নফসের কামনা যেদিকে ডাকে। এমন জিনিসকে কেন দ্বীন না বলে খেয়ালখুশি বলা হয়, সে আলোচনা আছে ২:১৪৫ আয়াতে। সোজা কথায় বিপদটা এই: কারও মনের ইচ্ছাকে ওহীর মতো মেনে নেওয়া, শুধু এজন্য যে তা পুরোনো আর বহু মানুষ তা মানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Straying, Said Twice Over",
+          "bn": "পথ হারানোর কথা দুবার"
+        },
+        "p": [
+          {
+            "en": "Three verbs describe these people: dallu, they strayed; adallu kathiran, they led many astray; and dallu again. Why say it twice? Al-Qurtubi answers with time: they strayed before and they strayed afterwards. Al-Baghawi answers with cause. The first straying was their own, and the second came through leading astray those who followed them. As-Sa'di says simply that they combined being lost with making others lose their way.",
+            "bn": "এই লোকদের বর্ণনা তিনটি ক্রিয়ায়: দাল্লূ, তারা পথ হারিয়েছে। আদাল্লূ কাসীরান, তারা অনেককে পথহারা করেছে। তারপর আবার দাল্লূ। একই কথা দুইবার কেন? কুরতুবী জবাব দেন সময় দিয়ে: তারা আগেও পথ হারিয়েছে, পরেও হারিয়েছে। বাগাভী জবাব দেন কারণ দিয়ে। প্রথমবার তারা নিজেরা পথ হারিয়েছে, দ্বিতীয়বার হারিয়েছে অনুসারীদের পথহারা করার কারণে। সা'দী সোজা বলেন, তারা নিজেরা পথ হারানো আর অন্যদের পথ হারানো, দুটোই একসঙ্গে জড়ো করেছে।"
+          },
+          {
+            "en": "The last words say what was lost: sawa' as-sabil. At-Tabari explains it as the right aim of the road, and has from as-Suddi 'adl as-sabil, the evenness of the road. Ibn Kathir writes of leaving the way of uprightness and balance. Al-Qurtubi names it the road of Muhammad ﷺ. Ma'arif al-Qur'an calls it the path of moderation between the two extremes. The phrase itself is examined in the reflection on 2:108. Here it completes the picture, since whoever crosses a limit has also left the middle.",
+            "bn": "কী হারিয়েছে, তা আছে শেষ কথায়: সাওয়াআস সাবীল। তাবারীর ব্যাখ্যায় এটি পথের সঠিক লক্ষ্য। সুদ্দী থেকে তিনি আনেন আদলুস সাবীল, অর্থাৎ পথের সমান অংশ। ইবন কাসীর লেখেন সরলতা ও ভারসাম্যের পথ ছেড়ে যাওয়ার কথা। কুরতুবী পথটির পরিচয় দেন: এ হলো মুহাম্মাদ ﷺ-এর পথ। মাআরিফুল কুরআন একে বলে দুই চরমের মাঝখানের মধ্যপন্থা। শব্দবন্ধটির খুঁটিনাটি আছে ২:১০৮ আয়াতের আলোচনায়। এখানে এটি ছবিটা পূর্ণ করে, কারণ যে সীমা পেরোয় সে মাঝখানটাও ছেড়ে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Way Back Stays Open",
+          "bn": "ফেরার পথ খোলাই থাকে"
+        },
+        "p": [
+          {
+            "en": "The words 'led many astray' can frighten someone who once passed on a mistake and now regrets it. Ibn Kathir does relate here, through Ibn Abi Hatim, a story from ar-Rabi' ibn Anas about a man who misled others; he gives no grading for it, it is not a saying of the Prophet ﷺ, and nothing in this article rests on it. The Qur'an's own words stand three verses earlier. After recording what had been said about Allah, 5:74 asks: will they not turn to Allah and seek His forgiveness? Allah is Forgiving, Merciful. The reflection on 5:75 gives Ibn Kathir's comment on that question.",
+            "bn": "'অনেককে পথহারা করেছে', এ কথা শুনে এমন কারও ভয় লাগতে পারে, যিনি একসময় অন্যকে ভুল শিখিয়েছেন আর এখন অনুতপ্ত। ইবন কাসীর এখানে ইবন আবী হাতিমের সূত্রে রাবী ইবন আনাসের একটি কাহিনি এনেছেন, অন্যদের পথহারা করেছিল এমন এক লোককে নিয়ে। এর কোনো মান তিনি উল্লেখ করেননি, এটি নবীজির ﷺ হাদীসও নয়, আর এ লেখার কোনো কথা এর ওপর দাঁড়িয়ে নেই। কুরআনের নিজের কথা আছে তিনটি আয়াত আগে। আল্লাহ সম্পর্কে মানুষ কী বলেছিল তা জানানোর পর ৫:৭৪ জিজ্ঞেস করে: তারা কি আল্লাহর দিকে ফিরবে না, তাঁর কাছে মাফ চাইবে না? আল্লাহ তো ক্ষমাশীল, দয়ালু। এ প্রশ্ন নিয়ে ইবন কাসীরের মন্তব্য আছে ৫:৭৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Elsewhere the Qur'an speaks of people whose wrong reached others, because they hid the guidance Allah had made clear. They too are given a way back: except those who repent, put things right and make the truth clear. Of them Allah says that He accepts their repentance, and that He is the Accepting of repentance, the Merciful (2:160). The reflection on 2:159 and 2:160 explains those three steps. As we read the verses together, whoever has taught a mistake is not shut out. They can turn to Allah today, and tell the people they taught, as far as they can reach them, what was wrong in it.",
+            "bn": "কুরআনের আরেক জায়গায় এমন লোকদের কথা আছে, যাদের অন্যায়ের ফল অন্যদের গায়েও লেগেছিল, কারণ আল্লাহ যে হিদায়াত স্পষ্ট করে দিয়েছিলেন, তারা তা লুকিয়েছিল। ফেরার পথ তাদের জন্যও আছে: তবে যারা তওবা করে, শুধরে নেয় আর সত্যটা স্পষ্ট করে বলে। তাদের সম্পর্কে আল্লাহ বলেন, তিনি তাদের তওবা কবুল করেন, তিনি তওবা কবুলকারী, দয়ালু (২:১৬০)। এ তিনটি ধাপের ব্যাখ্যা আছে ২:১৫৯ ও ২:১৬০ আয়াতের আলোচনায়। আয়াতগুলো একসঙ্গে পড়ে আমরা বুঝি, যিনি ভুল শিখিয়েছেন তাঁর জন্য দরজা বন্ধ নয়। তিনি আজই আল্লাহর দিকে ফিরতে পারেন। আর যাঁদের শিখিয়েছিলেন, যতজনের কাছে পৌঁছানো যায়, তাঁদের জানিয়ে দিতে পারেন ভুলটা কোথায় ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Warning Over Small Stones",
+          "bn": "ছোট কঙ্কর হাতে সতর্কবাণী"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. A general narration, not tied to it, has the noun ghuluw. An-Nasa'i (3057) records from Ibn 'Abbas (RA): \"On the morning of Al-Aqabah, while he was on his mount, the Messenger of Allah said to me: 'Pick up (some pebbles) for me.' So I picked up some pebbles for him that were the size of date stones or fingertips, and when I placed them in his hand he said: 'Like these. And beware of going to extremes in religious matters, for those who came before you were destroyed because of going to extremes in religious matters.'\"",
+            "bn": "এখানে যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি। তবে সাধারণ একটি হাদীসে গুলূ শব্দটি আছে, যদিও তা এ আয়াতের সঙ্গে যুক্ত নয়। নাসাঈ (৩০৫৭) ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: \"আকাবার সকালে আল্লাহর রাসূল ﷺ বাহনের ওপর থেকে আমাকে বললেন, 'দাও, আমার জন্য (কঙ্কর) কুড়িয়ে দাও।' আমি তাঁর জন্য আঙুলে ছোড়ার মতো ছোট ছোট কঙ্কর কুড়ালাম। সেগুলো তাঁর হাতে রাখলে তিনি বললেন, 'এগুলোর মতো। আর দ্বীনের মধ্যে বাড়াবাড়ি থেকে সাবধান থেকো, কারণ তোমাদের আগে যারা ছিল, দ্বীনের মধ্যে বাড়াবাড়িই তাদের ধ্বংস করেছে।'\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "An-Nasa'i gives no grading with it. Ibn Majah (3029) records it too, also without one, and in his version the warning opens with a call to all the people present. The Prophet ﷺ was speaking to his own Companions, in the middle of Hajj, about the size of a pebble. As we read it, excess can enter through something that small: a bigger stone, because bigger feels more devoted. His warning about excess in praising him is discussed under 4:171 and 5:75, and his words on the ease of the religion under 11:112.",
+            "bn": "নাসাঈ এর সঙ্গে কোনো মান উল্লেখ করেননি। ইবন মাজাহও (৩০২৯) মান উল্লেখ না করেই এটি এনেছেন। তাঁর বর্ণনায় সতর্কবাণী শুরু হয় উপস্থিত সব মানুষকে ডেকে। নবীজি ﷺ কথা বলছিলেন নিজের সাহাবীদের সঙ্গে, হজের মাঝখানে, একটা কঙ্করের মাপ নিয়ে। আমাদের মনে হয়, বাড়াবাড়ি এত ছোট জিনিস দিয়েও ঢুকতে পারে: একটু বড় পাথর নিই, বড় হলে ভক্তি বেশি মনে হয়। তাঁর নিজের প্রশংসায় বাড়াবাড়ি নিয়ে সতর্কবাণীর আলোচনা আছে ৪:১৭১ ও ৫:৭৫ আয়াতে, আর দ্বীনের সহজতা নিয়ে তাঁর কথা ১১:১১২ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Overshooting and Falling Short",
+          "bn": "বেশি করা, কম করা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi adds a short line that guards the other edge: excess and falling short are each blameworthy in religion. Ma'arif al-Qur'an says the same at length. Some people raise the messengers, and even saintly men, until they seem to share Allah's own attributes. Others treat a messenger as though he were a courier who hands over a letter and is no longer needed. It counts both as offences. It also calls the guidance given here a basic principle to keep in sight while following a religion, for generations to come until the Last Day. So the verse warns Muslims too.",
+            "bn": "বাগাভীর ছোট একটি বাক্য উল্টো দিকটাও মনে করিয়ে দেয়: দ্বীনে বাড়াবাড়ি আর ঘাটতি, দুটোই নিন্দনীয়। মাআরিফুল কুরআন একই কথা বিস্তারিত বলে। কেউ রাসূলদের, এমনকি নেককার মানুষদেরও, এত ওপরে তোলে যেন আল্লাহর গুণে তাঁদেরও ভাগ আছে। আবার কেউ রাসূলকে দেখে ডাকপিয়নের মতো, চিঠি পৌঁছে দিলেই যাঁর কাজ শেষ। মাআরিফের মতে দুটোই অপরাধ। সেখানে আরও আছে, এ আয়াতের নির্দেশনা দ্বীন মেনে চলার এক মূলনীতি, কিয়ামত পর্যন্ত আগামী প্রজন্মগুলোর জন্য। তাই এ আয়াত মুসলিমদেরও সাবধান করে।"
+          },
+          {
+            "en": "In an ordinary week the two are easy to mix up. Someone takes on extra fasts, which is good, and then begins to think less of a sister who does not. Someone else hears that religion is easy, and quietly drops what is obligatory. A student defends a teacher so fiercely that he can no longer say, here he was mistaken. The verse's own measure is al-haqq, the truth. What did Allah actually ask? Do that much without shrinking it, and do not charge other people for the rest.",
+            "bn": "রোজকার জীবনে দুটি জিনিসকে গুলিয়ে ফেলা সহজ। কেউ নফল রোজা রাখতে শুরু করল, ভালো কথা। তারপর যে বোনটি রাখে না, তাকে একটু ছোট করে দেখতে লাগল। আরেকজন শুনল দ্বীন সহজ, আর চুপচাপ ফরজটাই ছেড়ে দিল। কোনো ছাত্র শিক্ষকের পক্ষে এত জোর দিয়ে দাঁড়াল যে 'এখানে তাঁর ভুল হয়েছে' কথাটা আর মুখেই আসে না। আয়াতের নিজের মাপকাঠি হলো আল-হাক্ক, সত্য। আল্লাহ আসলে কতটুকু চেয়েছেন? ততটুকু কমতি না রেখে করুন, আর বাকিটুকুর দাবি অন্যের কাছে তুলবেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Name to Call Others",
+          "bn": "অন্যকে দাগানোর জন্য নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes particular sayings and particular people of the past, and the commentators themselves differ over who some of them were. It licenses nothing against any living person or community: no insult, suspicion or harm towards Jews or Christians today. It is also no label to pin on a Muslim whose practice looks stricter or looser than mine. The Messenger ﷺ was told to say these words to people, by a title that recalls the Scripture given to them.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ আয়াতে আছে অতীতের নির্দিষ্ট কিছু কথা আর নির্দিষ্ট কিছু মানুষের বর্ণনা। তাদের কেউ কেউ আসলে কারা, তা নিয়ে তাফসীরকারেরাও একমত নন। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। ইহুদি বা খ্রিস্টানদের অপমান, সন্দেহ বা ক্ষতি করার সুযোগ এখানে নেই। যে মুসলিমের আমল আমার চেয়ে কড়া বা ঢিলা মনে হয়, তার গায়ে সেঁটে দেওয়ার তকমাও এটি নয়। রাসূল ﷺ-কে বলা হয়েছিল মানুষকে কথাগুলো বলতে, এমন সম্বোধনে যা তাদের পাওয়া কিতাবের কথা মনে করায়।"
+          },
+          {
+            "en": "So the questions come home. Is there a person whose honour I have protected at the cost of the truth? When I correct someone who goes too far, do I go too far myself? And who is behind me, a child, a younger friend, a reader of what I post, taking my steps for the road? If they kept walking exactly as I walk now, where would they arrive?",
+            "bn": "তাই প্রশ্নগুলো ফিরে আসে নিজের কাছে। এমন কেউ কি আছেন, যাঁর সম্মান বাঁচাতে গিয়ে আমি সত্যকে ছেড়ে দিয়েছি? কেউ সীমা ছাড়ালে তাকে শোধরাতে গিয়ে আমিও কি সীমা ছাড়াই? আর আমার পেছনে কে আছে? কোনো সন্তান, ছোট কোনো বন্ধু, আমার লেখার কোনো পাঠক, যে আমার পায়ের ছাপকেই পথ ভাবছে? আমি এখন যেভাবে হাঁটছি, সে ঠিক সেভাবে হাঁটলে কোথায় গিয়ে পৌঁছাবে?"
+          }
+        ]
+      }
+    ]
+  },
   "5:78-79": {
     "sections": [
       {

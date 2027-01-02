@@ -80159,6 +80159,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The surah closes on extended columns and leaves their nature to Allah; what it leaves to you is the time you still have to stop mocking, hoarding and trusting wealth to keep you.",
     "lessonBn": "সূরা শেষ হয় লম্বা করে দেওয়া স্তম্ভের কথায়, আর সেগুলো কেমন, তা আল্লাহই জানেন। আপনার হাতে আছে এখনকার সময়টুকু: বিদ্রূপ, সম্পদ আঁকড়ে থাকা আর সম্পদই টিকিয়ে রাখবে এই ভরসা ছাড়ার সময়।"
+  },
+  "5:77": {
+    "reflectionEn": "Excess rarely feels like excess. From the inside it feels like love, loyalty or zeal. This verse does not tell people to care less about their religion. It tells them where caring must stop: at the truth. Then it gives a second warning, about company. Do not walk behind people who lost the road and took many others with them. I can recognise both dangers in small things. I praise a teacher until no one may question him. I add a burden Allah never asked for, then look down on whoever does not carry it. Or I call my laziness balance. The road has a middle, and I can leave it from either side. Have I checked lately where I am standing, and whose footsteps I am in?",
+    "reflectionBn": "ভেতর থেকে দেখলে বাড়াবাড়িকে সচরাচর বাড়াবাড়ি মনে হয় না। মনে হয় ভালোবাসা, আনুগত্য কিংবা দ্বীনের জোশ। এ আয়াত দ্বীনের প্রতি টান কমাতে বলে না। টান কোথায় গিয়ে থামবে, সেটা বলে দেয়: সত্যের সীমানায়। এরপর আসে দ্বিতীয় সতর্কতা, কার পেছনে চলছি তা নিয়ে। যারা নিজেরা পথ হারিয়েছে, সঙ্গে আরও অনেককে নিয়ে গেছে, তাদের পেছনে হাঁটা যাবে না। ছোট ছোট ব্যাপারে দুটো বিপদই আমি নিজের মধ্যে চিনতে পারি। কোনো শিক্ষকের প্রশংসা করতে করতে এমন জায়গায় নিই যে তাঁকে আর প্রশ্ন করা চলে না। আল্লাহ যে বোঝা দেননি তা নিজের ঘাড়ে চাপাই, তারপর যে তা বয় না তাকে ছোট চোখে দেখি। আবার কখনো নিজের আলসেমির নাম দিই ভারসাম্য। পথের একটা মাঝখান আছে, আর দুই দিক দিয়েই সেখান থেকে সরে যাওয়া যায়। আমি এখন কোথায় দাঁড়িয়ে, কার পায়ের ছাপ ধরে হাঁটছি, শেষ কবে তা মিলিয়ে দেখেছি?",
+    "pointsEn": [
+      "Whom do I admire so much that I have stopped asking whether what they say is true?",
+      "Have I turned something extra that I chose for myself into a measure for judging other people?",
+      "Where do I use the word balance to excuse something I simply do not want to do?",
+      "Which of my religious habits did I take from others without ever asking where they came from?",
+      "If someone copied my way of practising and speaking, would it bring them nearer to the middle of the road?"
+    ],
+    "pointsBn": [
+      "কাকে আমি এত ভক্তি করি যে তাঁর কথা সত্য কি না, সে প্রশ্ন করাই ছেড়ে দিয়েছি?",
+      "নিজের পছন্দে নেওয়া কোনো বাড়তি আমলকে কি আমি অন্যদের বিচার করার মাপকাঠি বানিয়ে ফেলেছি?",
+      "যে কাজ আসলে করতে ইচ্ছা করে না, কোথায় আমি তাকে ভারসাম্যের নামে এড়িয়ে যাই?",
+      "দ্বীনের কোন অভ্যাসটা আমি অন্যদের দেখে নিয়েছি, অথচ কখনো জানতে চাইনি তা কোথা থেকে এল?",
+      "কেউ যদি আমার আমল আর কথার ধরন হুবহু অনুসরণ করে, সে কি পথের মাঝখানের দিকে এগোবে?"
+    ],
+    "lessonEn": "Let your love and zeal in religion stop where the truth stops, and look carefully at whom you follow, because someone may be following you.",
+    "lessonBn": "দ্বীনের ভালোবাসা আর জোশ সত্যের সীমানাতেই থামুক। কাকে অনুসরণ করছেন ভালো করে দেখে নিন, কারণ আপনার পেছনেও হয়তো কেউ হাঁটছে।"
   }
 };
 
