@@ -7091,6 +7091,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:69": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nine Words of Not Knowing",
+          "bn": "না জানার নয়টি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Ma kana liya min 'ilmin bi-l-mala'i al-a'la idh yakhtasimun: I had no knowledge of the exalted assembly when they were disputing. Nine Arabic words, spoken by the Prophet ﷺ about himself. The verses before, 38:67 and 38:68, called what he brings great news and told his hearers that they turn away from it. The verse after, 38:70, says that nothing is revealed to him except that he is a clear warner. Between the news and the warner stands this one sentence, about what he had not known.",
+            "bn": "মা কানা লিয়া মিন ইলমিম বিল-মালাইল আ'লা ইয ইয়াখতাসিমূন: ঊর্ধ্বজগতের সভায় যখন বাদানুবাদ চলছিল, তার কোনো জ্ঞান আমার ছিল না। আরবিতে নয়টি শব্দ, নবী ﷺ বলছেন নিজের সম্পর্কে। আগের দুই আয়াত, ৩৮:৬৭ ও ৩৮:৬৮, তাঁর আনা বিষয়কে বলেছে মহা সংবাদ, আর শ্রোতাদের বলেছে যে তারা তা থেকে মুখ ফিরিয়ে নিচ্ছে। পরের আয়াত ৩৮:৭০ বলছে, তাঁর কাছে শুধু এটুকুই ওহী করা হয় যে তিনি একজন স্পষ্ট সতর্ককারী। সংবাদ আর সতর্ককারীর মাঝখানে দাঁড়িয়ে আছে এই বাক্য। বিষয়: কী তাঁর জানা ছিল না।"
+          },
+          {
+            "en": "At-Tabari names the hearers. Allah says to His Prophet, he writes: say, O Muhammad, to the idolaters of your people, I had no knowledge of the exalted assembly. So the admission is made to people who deny him, not among friends. The scene itself opens at 38:71 and has its own reflection, and the makeup of the exalted assembly is also taken up at 37:8. This article stays with the two halves of the sentence: the not knowing, and the disputing.",
+            "bn": "শ্রোতা কারা, তাবারী তা বলে দেন। তাঁর ভাষায় আল্লাহ তাঁর নবীকে বলছেন: হে মুহাম্মাদ, আপনার কওমের মুশরিকদের বলুন, ঊর্ধ্বজগতের সভার কোনো জ্ঞান আমার ছিল না। অর্থাৎ কথাটা নিভৃতে বা বন্ধুদের মাঝে বলা নয়। বলা হচ্ছে তাদেরই, যারা তাঁকে অস্বীকার করে। মূল দৃশ্যটা খোলে ৩৮:৭১ আয়াতে, তার আলোচনা আলাদা আছে। ঊর্ধ্বজগতের সভায় কারা থাকেন, সে কথা ৩৭:৮ আয়াতের আলোচনাতেও এসেছে। এখানে আমরা থাকব বাক্যটির দুই অংশ নিয়ে: না জানা, আর বাদানুবাদ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Had Revelation Not Come",
+          "bn": "ওহী যদি না আসত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari adds a clause of time. I had no knowledge of them when they disputed over Adam (AS), he paraphrases, before my Lord revealed it to me and so taught me that. Then he draws out the argument. My telling you of it is a clear proof that this Qur'an is revelation from Allah, sent down from Him, because you know that I did not have this knowledge before the Qur'an came down. Nor is it something I witnessed and saw with my own eyes. I know it only because Allah told me of it.",
+            "bn": "তাবারী এখানে সময়ের একটা কথা জুড়ে দেন। তাঁর ব্যাখ্যায়: আদম (আঃ)-এর ব্যাপারে যখন তারা বাদানুবাদ করছিল, তার কোনো জ্ঞান আমার ছিল না, যতক্ষণ না আমার রব ওহী পাঠিয়ে আমাকে তা জানিয়েছেন। এরপর তিনি যুক্তিটা খুলে বলেন। আমি যে তোমাদের এ খবর দিচ্ছি, এটাই স্পষ্ট দলিল যে এ কুরআন আল্লাহর ওহী, তাঁর কাছ থেকেই নাযিল হয়েছে। কারণ তোমরা জানো, কুরআন নাযিলের আগে এ জ্ঞান আমার ছিল না। এ এমন কিছুও নয়, যা আমি হাজির থেকে নিজের চোখে দেখেছি। আল্লাহ জানিয়েছেন বলেই আমি জেনেছি।"
+          },
+          {
+            "en": "Others say the same more briefly. Ibn Kathir turns it into a question: were it not for revelation, from where would I have known of the disagreement of the exalted assembly? As-Sa'di and al-Muyassar both supply the condition: were it not for Allah's teaching me and His revealing it to me. Ma'arif al-Qur'an calls it a clear proof of prophethood that he tells of things from so high an assembly, things no means other than revelation could reach. In each, the not knowing is half of a thought, and revelation is the other half.",
+            "bn": "অন্যরা একই কথা বলেন আরও সংক্ষেপে। ইবন কাসীর একে প্রশ্নের রূপ দেন: ওহী না থাকলে ঊর্ধ্বজগতের সভার মতভেদের কথা আমি কোথা থেকে জানতাম? সা'দী ও মুয়াসসার দুজনেই শর্তটা বলে দেন: আল্লাহ যদি আমাকে না শেখাতেন, আমার কাছে ওহী না পাঠাতেন। মাআরিফুল কুরআন বলে, এত উঁচু এক সভার খবর তিনি দিচ্ছেন, যা ওহী ছাড়া আর কোনো পথে জানা যায় না, এটাই তাঁর নবুওয়াতের স্পষ্ট প্রমাণ। সবার কাছেই না জানাটা কথার অর্ধেক, বাকি অর্ধেক ওহী।"
+          },
+          {
+            "en": "Al-Qurtubi takes the argument back to the hearers. The verse makes clear, he says, that Muhammad ﷺ told the story of Adam (AS) and others, and that this is inconceivable without divine support, so the sign of his truthfulness stands. What is the matter with them, then, that they turned away from pondering the Qur'an, by which they would know that he is truthful? This, he says, is why the sentence is joined to the words before it, it is great news from which you turn away. What that news is, the reflection on 38:67 and 38:68 sets out.",
+            "bn": "কুরতুবী যুক্তিটাকে ফিরিয়ে আনেন শ্রোতাদের দিকে। তিনি বলেন, এ আয়াত থেকে স্পষ্ট হয় যে মুহাম্মাদ ﷺ আদম (আঃ) ও অন্যদের কাহিনি শুনিয়েছেন, আর আল্লাহর সাহায্য ছাড়া তা কল্পনাও করা যায় না। কাজেই তাঁর সত্যবাদিতার নিদর্শন প্রতিষ্ঠিত। তাহলে তাদের কী হলো যে তারা কুরআন নিয়ে ভাবা থেকে মুখ ফিরিয়ে নিল? ভাবলে তো তারা তাঁর সত্যতা বুঝতে পারত। তাঁর মতে এ কারণেই বাক্যটি জুড়েছে আগের কথার সঙ্গে: এ এক মহা সংবাদ, যা থেকে তোমরা মুখ ফিরিয়ে নিচ্ছ। সেই সংবাদ কী, তা আছে ৩৮:৬৭ ও ৩৮:৬৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Early Voices on Adam",
+          "bn": "আদমকে নিয়ে তিন পূর্বসূরির কথা"
+        },
+        "p": [
+          {
+            "en": "Who was disputing, and over what? The first answer has the most names behind it: the angels, over Adam (AS). Al-Qurtubi gives the angels as the view of Ibn 'Abbas (RA) and as-Suddi. Al-Baghawi has two short glosses, the angels, and about Adam, and cites 2:30, where Allah announces that He is placing a successor on the earth and the angels ask about one who would spread corruption there. As-Sa'di glosses the assembly alone: the angels. Al-Muyassar reads the whole as the disputing of the angels of heaven over the creation of Adam.",
+            "bn": "বাদানুবাদ করছিলেন কারা, আর কী নিয়ে? প্রথম উত্তরের পেছনে নাম সবচেয়ে বেশি: ফেরেশতারা, আদম (আঃ)-এর ব্যাপারে। কুরতুবী জানান, ফেরেশতা অর্থটি ইবন আব্বাস (রাঃ) ও সুদ্দীর মত। বাগাভীর ব্যাখ্যা ছোট দুটি কথায়: ফেরেশতারা, আর আদমের ব্যাপারে। সঙ্গে তিনি আনেন ২:৩০ আয়াত, যেখানে আল্লাহ যমীনে একজন খলীফা বানানোর ঘোষণা দেন, আর ফেরেশতারা জানতে চান এমন কারও কথা, যে সেখানে ফাসাদ ছড়াবে। সা'দী শুধু সভার অর্থ বলেন: ফেরেশতারা। মুয়াসসারের পাঠে পুরোটাই আদমের সৃষ্টি নিয়ে আসমানের ফেরেশতাদের বাদানুবাদ।"
+          },
+          {
+            "en": "At-Tabari brings three early voices for it, each with a chain. From Ibn 'Abbas (RA): the exalted assembly are the angels, when they were consulted about the creation of Adam (AS) and disputed over it. As-Suddi simply points to the words of 2:30. Qatada says their dispute was over Adam, and he joins two passages, 38:71 with what follows it, and 2:30 up to the mention of bloodshed: over this, he says, the exalted assembly disputed. At-Tabari gives no grading for any of the three reports.",
+            "bn": "এ মতের পক্ষে তাবারী তিনজন পূর্বসূরির কথা আনেন, প্রত্যেকটি সনদসহ। ইবন আব্বাস (রাঃ) থেকে: ঊর্ধ্বজগতের সভা মানে ফেরেশতারা। আদম (আঃ)-এর সৃষ্টি নিয়ে যখন তাঁদের মত চাওয়া হলো, তাঁরা তা নিয়ে বাদানুবাদ করলেন। সুদ্দী শুধু ২:৩০ আয়াতের কথাগুলো দেখিয়ে দেন। কাতাদা বলেন, তাঁদের বাদানুবাদ ছিল আদমকে নিয়ে। তিনি দুটি জায়গা জোড়া দেন: ৩৮:৭১ ও তার পরের অংশ, আর ২:৩০ আয়াতের রক্তপাতের কথা পর্যন্ত। তাঁর ভাষায়, এ নিয়েই ঊর্ধ্বজগতের সভা বাদানুবাদ করেছিল। তিনটি বর্ণনার কোনোটিরই মান তাবারী বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far the Scene Extends",
+          "bn": "দৃশ্যটা কত দূর পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "Within this first answer the edges differ. Ibn Kathir's gloss takes in more than the angels' question. It means, he writes, the matter of Adam (AS), the refusal of Iblis to prostrate to him, and Iblis's arguing with his Lord over Adam's being preferred to him. Al-Qurtubi sets two speeches side by side: the angels said what 2:30 records, and Iblis said, I am better than him, words that stand in 38:76. On this telling the disputing runs on into the refusal, which has its own reflections at 38:74 and 38:76.",
+            "bn": "এই প্রথম উত্তরের ভেতরেও সীমানা এক নয়। ইবন কাসীরের ব্যাখ্যায় ফেরেশতাদের প্রশ্নের চেয়ে বেশি কিছু আছে। তাঁর মতে এর মধ্যে পড়ে আদম (আঃ)-এর বিষয়, তাঁকে সেজদা করতে ইবলীসের অস্বীকার, আর আদমকে তার ওপর মর্যাদা দেওয়া নিয়ে নিজের রবের সঙ্গে তার তর্ক। কুরতুবী দুটি কথা পাশাপাশি রাখেন: ফেরেশতারা বলেছিলেন যা ২:৩০ আয়াতে আছে, আর ইবলীস বলেছিল, আমি তার চেয়ে উত্তম। এ কথাটি আছে ৩৮:৭৬ আয়াতে। এভাবে দেখলে বাদানুবাদ গড়ায় সেজদার অস্বীকার পর্যন্ত। সে আলোচনা আছে ৩৮:৭৪ ও ৩৮:৭৬ আয়াতে।"
+          },
+          {
+            "en": "The others stop earlier. Al-Baghawi quotes only the exchange of 2:30. Qatada, in at-Tabari's report, follows the passage of this surah as far as the word sajidin, prostrating, which closes 38:72, two verses before Iblis is named. Al-Muyassar speaks of the creation of Adam (AS) and says nothing of a refusal. None of them argues against the wider reading, and Ibn Kathir simply states it. So the difference stands: how much of the story the word disputing covers.",
+            "bn": "অন্যরা থামেন আরও আগে। বাগাভী উদ্ধৃত করেন শুধু ২:৩০ আয়াতের কথোপকথন। তাবারীর বর্ণনায় কাতাদা এ সূরার অংশটি টানেন সাজিদীন, অর্থাৎ সেজদাকারী, শব্দটি পর্যন্ত। ওই শব্দে ৩৮:৭২ আয়াত শেষ হয়, আর ইবলীসের নাম আসে তারও দুই আয়াত পরে। মুয়াসসার আদম (আঃ)-এর সৃষ্টির কথা বলে, কোনো অস্বীকারের কথা তোলে না। বড় অর্থটির বিরুদ্ধে এঁরা কেউ যুক্তি দেন না। ইবন কাসীরও অর্থটি শুধু বলে যান। তাই পার্থক্যটা থেকেই যায়: বাদানুবাদ শব্দটি কাহিনির কতটুকু জুড়ে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Debate Only in Form",
+          "bn": "শুধু রূপেই বাদানুবাদ"
+        },
+        "p": [
+          {
+            "en": "The verb needs care when the speakers are angels. Ma'arif al-Qur'an says that ikhtisam literally means a quarrel or a debate, and then denies that the angels meant either. They never put their question as an objection; they wanted to find out the wisdom behind the creation of Adam (AS). But the outward pattern of question and answer had taken the form of a debate, and so it was called by that name. It compares this to a younger person who questions an elder, and the elder, speaking freely, calls the exchange a debate or a quarrel.",
+            "bn": "বক্তা যখন ফেরেশতা, তখন ক্রিয়াটি সাবধানে বুঝতে হয়। মাআরিফুল কুরআন জানায়, ইখতিসাম শব্দের আক্ষরিক অর্থ ঝগড়া বা বিতর্ক। তারপরই বলে, ফেরেশতাদের উদ্দেশ্য এর কোনোটাই ছিল না। তাঁরা আপত্তি হিসেবে প্রশ্ন তোলেননি, জানতে চেয়েছিলেন আদম (আঃ)-কে সৃষ্টির পেছনের হিকমত। তবে প্রশ্ন আর উত্তরের বাইরের চেহারাটা বিতর্কের মতো হয়ে উঠেছিল, তাই তাকে ওই নামেই ডাকা হয়েছে। সেখানে একটা তুলনাও আছে: ছোট কেউ বড় কাউকে প্রশ্ন করল, আর বড়জন খোলামেলা ভঙ্গিতে সেই কথাবার্তাকেই বলে ফেললেন বিতর্ক বা ঝগড়া।"
+          },
+          {
+            "en": "The explanation is Ma'arif's, and it keeps the verse's word without turning the angels into opponents of their Lord. The report from Ibn 'Abbas (RA) in at-Tabari is worded more strongly than a question, and at-Tabari passes it on without comment. How the angels' words at 2:30 were understood is set out in the reflection on 2:30 to 2:33. For this verse the point is narrower. Words were exchanged on high, the Prophet ﷺ was not there to hear them, and he who now tells of them says so himself.",
+            "bn": "ব্যাখ্যাটি মাআরিফের। এতে আয়াতের শব্দটা ঠিক থাকে, আবার ফেরেশতাদের নিজেদের রবের প্রতিপক্ষ বানাতে হয় না। তাবারীতে ইবন আব্বাস (রাঃ)-এর বর্ণনার ভাষা প্রশ্নের চেয়ে জোরালো, আর তাবারী কোনো মন্তব্য ছাড়াই তা তুলে দেন। ২:৩০ আয়াতে ফেরেশতাদের কথা কীভাবে বোঝা হয়েছে, তা আছে ২:৩০ থেকে ২:৩৩ আয়াতের আলোচনায়। এ আয়াতের কথা আরও নির্দিষ্ট। ওপরে কথা হয়েছিল, নবী ﷺ তা শোনার জন্য সেখানে ছিলেন না, আর আজ যিনি তা শোনাচ্ছেন, তিনি নিজেই সে কথা জানিয়ে দিচ্ছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked the Same in a Dream",
+          "bn": "স্বপ্নে সেই একই প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "A second answer looks elsewhere. Al-Qurtubi gives it as another view, which Abu al-Ashhab relates from al-Hasan: the subject was the deeds that wipe out sins and the deeds that raise ranks. What al-Hasan relates is raised to the Prophet ﷺ, and al-Qurtubi gives that chain no grading, so its wording is left out here. He adds that at-Tirmidhi records the same sense from Ibn 'Abbas (RA), a narration at-Tirmidhi (3234) grades hasan gharib and which is therefore only named here, and also from Mu'adh ibn Jabal (RA).",
+            "bn": "দ্বিতীয় উত্তরটি তাকায় অন্যদিকে। কুরতুবী একে আরেকটি মত হিসেবে আনেন, যা আবুল আশহাব বর্ণনা করেছেন হাসান থেকে: বিষয় ছিল সেসব আমল, যা গুনাহ মুছে দেয়, আর সেসব আমল, যা মর্যাদা বাড়ায়। হাসান যা বর্ণনা করেন, তা নবী ﷺ পর্যন্ত তোলা। কুরতুবী সেই সনদের কোনো মান বলেননি, তাই তার ভাষা এখানে দেওয়া হলো না। তিনি আরও জানান, তিরমিযী একই মর্মের বর্ণনা এনেছেন ইবন আব্বাস (রাঃ) থেকে। তিরমিযী (৩২৩৪) সেটিকে হাসান গরীব বলেছেন, তাই এখানে শুধু নামটুকু থাকল। আরেকটি এনেছেন মুআয ইবন জাবাল (রাঃ) থেকে।"
+          },
+          {
+            "en": "The narration of Mu'adh (RA) is Jami' at-Tirmidhi 3235. At-Tirmidhi calls it hasan sahih, and says that he asked Muhammad ibn Isma'il, al-Bukhari, who told him the same. It is long; one part is quoted here, and the prayer near its end at 23:93. One morning the Prophet ﷺ came out late for the dawn prayer, led it briefly, and told the people to stay in their rows. In his night prayer, he said, he had fallen asleep, and in a dream he saw his Lord, who asked him a question. He answered that he did not know. Then things were made clear to him, and he was asked again.",
+            "bn": "মুআয (রাঃ)-এর বর্ণনাটি জামে তিরমিযী ৩২৩৫। তিরমিযী একে বলেছেন হাসান সহীহ। তিনি জানান, মুহাম্মাদ ইবন ইসমাঈল, অর্থাৎ বুখারীকে জিজ্ঞেস করলে তিনিও একই কথা বলেন। হাদীসটি লম্বা। এখানে তার একটি অংশ দেওয়া হলো, শেষ দিকের দোয়াটি আছে ২৩:৯৩ আয়াতের আলোচনায়। এক ভোরে নবী ﷺ ফজরের নামাযে দেরিতে বের হলেন, সংক্ষেপে নামায পড়ালেন, তারপর সবাইকে নিজ নিজ কাতারে থাকতে বললেন। তিনি জানালেন, রাতে নামায পড়তে পড়তে তিনি ঘুমিয়ে পড়েছিলেন। সেই ঘুমে, স্বপ্নে, তিনি তাঁর রবকে দেখলেন। রব তাঁকে একটি প্রশ্ন করলেন, তিনি বললেন, জানি না। এরপর তাঁর কাছে সব স্পষ্ট হলো, আর প্রশ্নটা আবার করা হলো।"
+          },
+          {
+            "en": "In the published English the second asking reads: \"So He said: 'O Muhammad!' I said: 'Here I am my Lord!' He said: 'What is it that the most exalted group busy themselves with?' I said: 'In the acts that atone.' He said: 'And what are they?' I said: 'The footsteps to the congregation, the gatherings in the Masajid after the Salat, Isbagh Al-Wudu during difficulties.' He said: 'Then what else?' I said: 'Feeding others, being lenient in speech, and Salat during the night while the people are sleeping.'\" Isbagh al-wudu is washing thoroughly. The Arabic verb behind busy themselves is yakhtasimu, the verb of our verse.",
+            "bn": "দ্বিতীয়বারের প্রশ্নোত্তর এরকম: \"তিনি বললেন, হে মুহাম্মাদ! আমি বললাম, হে রব, আমি হাজির। তিনি বললেন, ঊর্ধ্বজগতের সভা কী নিয়ে বাদানুবাদ করছে? আমি বললাম, গুনাহ মোচনকারী আমল নিয়ে। তিনি বললেন, সেগুলো কী? আমি বললাম, পায়ে হেঁটে জামাতে যাওয়া, নামাযের পর মসজিদে বসে থাকা, আর কষ্টের সময়েও পরিপূর্ণভাবে ওযু করা। তিনি বললেন, আর কী নিয়ে? আমি বললাম, খাবার খাওয়ানো, নরম কথা বলা, আর রাতে মানুষ যখন ঘুমিয়ে, তখন নামায পড়া।\" (আমাদের অনুবাদ) আরবিতে এখানে বাদানুবাদের ক্রিয়াটি ইয়াখতাসিমু, আমাদের আয়াতেরই ক্রিয়া।"
+          },
+          {
+            "en": "Does this hadith explain the verse? Al-Qurtubi lists its subject among the readings. Ibn Kathir, who quotes the narration of Mu'adh (RA) from Imam Ahmad, says it does not. It is the well-known hadith of the dream, he writes, and whoever makes it a waking sight has erred. This dispute is not the one mentioned in the Qur'an, for this one has been explained, while the Qur'an's own is explained in the verses that come next. At-Tabari, in his comment here, does not bring the hadith at all. Both judgements stand here.",
+            "bn": "এ হাদীস কি আয়াতটির ব্যাখ্যা? কুরতুবী এর বিষয়বস্তুকে আয়াতের একটি অর্থ হিসেবে গোনেন। ইবন কাসীর মুআয (রাঃ)-এর বর্ণনাটি ইমাম আহমাদ থেকে উদ্ধৃত করে বলেন, না। তাঁর ভাষায় এ হলো স্বপ্নের সেই প্রসিদ্ধ হাদীস, আর যে একে জেগে দেখা বলে ধরেছে, সে ভুল করেছে। তিনি আরও বলেন, এ বাদানুবাদ কুরআনে উল্লেখ করা বাদানুবাদ নয়। এটির ব্যাখ্যা তো হয়েই গেছে, আর কুরআনেরটির ব্যাখ্যা আছে ঠিক পরের আয়াতগুলোতে। তাবারী এ আয়াতের আলোচনায় হাদীসটি আনেনইনি। দুটি মত এখানে পাশাপাশি রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Readings Left Unnamed",
+          "bn": "নামহীন দুটি মত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi closes with two more readings, each introduced only by it is said. In one, the exalted assembly are still the angels, but the they of they dispute refers to two groups: those who said that the angels are daughters of Allah, and those who said that they are gods to be worshipped. In the other, the assembly here is Quraysh, and what is meant is their disputing among themselves in secret, which Allah then disclosed to His Prophet ﷺ. He names nobody for either, and no other commentary read here has them. None gives an occasion of revelation.",
+            "bn": "কুরতুবী শেষে আরও দুটি মত আনেন, দুটিই শুধু 'বলা হয়' কথাটি দিয়ে। একটিতে ঊর্ধ্বজগতের সভা ফেরেশতারাই, তবে বাদানুবাদ করছে দুই দল: একদল বলেছিল ফেরেশতারা আল্লাহর কন্যা, আরেক দল বলেছিল তাঁরা উপাস্য। অন্যটিতে সভা বলতে এখানে কুরাইশ। অর্থ হলো গোপনে তাদের নিজেদের মধ্যকার বাদানুবাদ, যা আল্লাহ তাঁর নবী ﷺ-কে জানিয়ে দেন। কোনোটির পক্ষেই তিনি কারও নাম বলেননি। এখানে পড়া অন্য কোনো তাফসীরেও এ দুটি নেই। আয়াতটির কোনো শানে নুযূলও কেউ উল্লেখ করেননি।"
+          },
+          {
+            "en": "Even these two keep the frame of the verse. Whether the talk was in heaven or in private among Quraysh, he was not part of it, and what he knows of it he was told. They also call for a plain word. The verse describes what the text describes: an exchange the Prophet ﷺ did not witness. It licenses nothing against any living person or community, and it gives no one leave to guess at what others say behind closed doors. On the last reading the hidden thing came to a prophet from Allah, not by suspicion.",
+            "bn": "এ দুটি মতেও আয়াতের কাঠামো বদলায় না। কথা আসমানে হোক বা কুরাইশের গোপন আসরে, তিনি সেখানে ছিলেন না। যা জানেন, তাঁকে জানানো হয়েছে বলেই জানেন। একটা কথা এখানে সোজাসুজি বলা দরকার। আয়াতটি তা-ই বর্ণনা করে, যা তার ভাষায় আছে: এমন এক কথোপকথন, যা নবী ﷺ নিজে দেখেননি। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। বন্ধ দরজার আড়ালে কে কী বলছে, তা আন্দাজ করার অনুমতিও কারও নেই। শেষ মতটিতে গোপন কথা নবীর কাছে এসেছে আল্লাহর পক্ষ থেকে, সন্দেহ করে বের করা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Naming Where It Came From",
+          "bn": "কোথা থেকে জানলাম, তা বলা"
+        },
+        "p": [
+          {
+            "en": "Under every reading the Prophet ﷺ says, to people who denied him, that he had not known. At-Tabari's argument even depends on it, since the telling is proof only because the teller had no other source. For the rest of us no revelation comes to fill the gap, so the honest sentence is shorter: I do not know, or, I was told this, and by this person. A parent, a teacher or a friend passing on news can say it, and what they do say will be easier to trust.",
+            "bn": "যে অর্থই ধরা হোক, নবী ﷺ অস্বীকারকারীদের সামনেই বলছেন যে তিনি জানতেন না। তাবারীর যুক্তি এর ওপরই দাঁড়িয়ে আছে: অন্য কোনো উৎস তাঁর ছিল না বলেই তো এ খবর দেওয়াটা প্রমাণ। আমাদের ফাঁক পূরণ করতে কোনো ওহী আসে না। তাই আমাদের সৎ কথাটা আরও ছোট: আমি জানি না, অথবা এটা আমি অমুকের কাছে শুনেছি। মা-বাবা, শিক্ষক, খবর পৌঁছে দেওয়া বন্ধু, সবাই এ কথা বলতে পারেন। তখন তাঁরা যা বলবেন, তার ওপর ভরসা করাও সহজ হবে।"
+          },
+          {
+            "en": "The verse also sets a measure for curiosity. Most of the commentaries tell us that the disputing concerned Adam (AS); none of them describes the assembly further or counts its members, and that can be left with Allah. The narration of Mu'adh (RA), taken as a hadith in its own right, points the same way. Its answer turns from what is said on high to what can be done below: walking to the congregation, staying on in the mosque, washing well when it is hard, feeding someone, speaking gently, and standing in prayer while others sleep.",
+            "bn": "কৌতূহলেরও একটা মাপ এ আয়াতে পাওয়া যায়। বেশির ভাগ তাফসীর জানায়, বাদানুবাদ ছিল আদম (আঃ)-কে নিয়ে। সভাটির আর কোনো বর্ণনা বা সংখ্যা কেউ দেননি। ওটুকু আল্লাহর কাছেই থাক। মুআয (রাঃ)-এর বর্ণনাকে স্বতন্ত্র হাদীস হিসেবে নিলে সেটিও একই দিকে নিয়ে যায়। ওপরে কী কথা হয়, সেখান থেকে তার উত্তর নেমে আসে নিচে আমরা কী করতে পারি, সেখানে: হেঁটে জামাতে যাওয়া, মসজিদে আরেকটু থাকা, কষ্ট হলেও ভালোভাবে ওযু করা, কাউকে খাওয়ানো, নরম করে কথা বলা, আর অন্যরা যখন ঘুমিয়ে, তখন নামাযে দাঁড়ানো।"
+          }
+        ]
+      }
+    ]
+  },
   "38:71": {
     "sections": [
       {

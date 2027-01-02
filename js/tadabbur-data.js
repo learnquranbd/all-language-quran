@@ -79381,6 +79381,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No one owns a say with Allah apart from His leave; place your hope in Him, and make your testimony to His oneness something your heart knows, not only something your tongue repeats.",
     "lessonBn": "আল্লাহর অনুমতি ছাড়া তাঁর কাছে সুপারিশের মালিক কেউ নয়। তাই আশা রাখুন তাঁরই কাছে, আর তাঁর একত্বের সাক্ষ্য যেন শুধু মুখে না থাকে, অন্তরও যেন তা জেনে নেয়।"
+  },
+  "38:69": {
+    "reflectionEn": "High above the earth, words were being exchanged, and the Prophet ﷺ was not there to hear them. He is told to say plainly: I had no knowledge of the exalted assembly when they were disputing. He hints at no secret door of his own. The story will follow, and he says first that it did not begin with him. That honesty is part of the proof. If he did not know, and now he tells it, then he was taught, and the One who taught him is his Lord. I pass on so much each day in a confident voice. How much of it did I see, how much was I told, and by whom? Where I do not know, can I say so without feeling smaller?",
+    "reflectionBn": "পৃথিবীর অনেক ওপরে কথা চলছিল, আর তা শোনার জন্য নবী ﷺ সেখানে ছিলেন না। তাঁকে সোজাসুজি বলতে বলা হলো: ঊর্ধ্বজগতের সভায় যখন বাদানুবাদ চলছিল, তার কোনো জ্ঞান আমার ছিল না। নিজের কোনো গোপন দরজার ইশারা তিনি দেন না। কাহিনি আসবে। তবে আগেই তিনি জানিয়ে দেন, এর শুরু তাঁর কাছ থেকে নয়। এই সততাও প্রমাণের অংশ। তিনি জানতেন না, অথচ এখন শোনাচ্ছেন। তাহলে কেউ তাঁকে শিখিয়েছেন, আর তিনি তাঁর রব। আমি রোজ কত কথা জোর গলায় অন্যকে বলি। তার কতটা নিজে দেখেছি, কতটা শুনেছি, আর কার কাছে? যেখানে জানি না, সেখানে নিজেকে ছোট না ভেবে সে কথা বলতে পারি কি?",
+    "pointsEn": [
+      "What did I repeat this week as if I had seen it, when I had only heard it from someone?",
+      "When did I last say I do not know in front of people whose opinion matters to me?",
+      "Do I treat what the Qur'an tells me of the unseen as a gift I could never have reached by myself?",
+      "Which question about the unseen do I keep chasing, though Allah has told me all I need for today?",
+      "When someone admits a gap in their knowledge, do I trust them more or think less of them?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কোন কথাটা এমনভাবে বলেছি যেন নিজের চোখে দেখা, অথচ তা ছিল কেবল কারও মুখে শোনা?",
+      "যাদের মতামত আমার কাছে দামি, তাদের সামনে শেষ কবে বলেছি, আমি জানি না?",
+      "গায়েবের যে খবর কুরআন আমাকে দেয়, তাকে কি এমন উপহার মনে করি, যা নিজের চেষ্টায় কখনো পেতাম না?",
+      "আজকের জন্য যতটুকু দরকার আল্লাহ তা জানিয়েই দিয়েছেন। তবু গায়েবের কোন প্রশ্নের পেছনে আমি এখনো ছুটছি?",
+      "কেউ যখন স্বীকার করে যে সে জানে না, তখন কি তার ওপর আমার আস্থা বাড়ে, নাকি তাকে খাটো মনে হয়?"
+    ],
+    "lessonEn": "The Prophet ﷺ said openly what he had not known, and told only what his Lord taught him. Say where your knowledge comes from, and where it ends, say so.",
+    "lessonBn": "নবী ﷺ যা জানতেন না তা খোলাখুলি বলেছেন, আর শুনিয়েছেন শুধু তা-ই, যা তাঁর রব তাঁকে শিখিয়েছেন। আপনিও বলুন আপনার জানা কোথা থেকে এসেছে, আর যেখানে জানা শেষ, সেখানে সেটাও বলুন।"
   }
 };
 
