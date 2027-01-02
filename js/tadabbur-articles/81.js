@@ -151,6 +151,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "81:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Verb Stands Apart",
+          "bn": "একটি ক্রিয়া সবার থেকে আলাদা"
+        },
+        "p": [
+          {
+            "en": "Wa-idha an-nujumu nkadarat: and when the stars inkadarat. Three Arabic words carry the second 'when' of the surah, after the sun of 81:1 and before the mountains of 81:3. The last of the three is where the commentators part. Most gloss it as scattering and falling; a report from Ibn 'Abbas (RA) gives it as changing. This article follows the one verb through their pages, keeps each sense under the name that holds it, and chooses none of them.",
+            "bn": "ওয়া ইযান নুজূমুনকাদারাত: আর যখন নক্ষত্রগুলোর 'ইনকিদার' ঘটবে। সূরার দ্বিতীয় 'যখন' এটি। আগে ৮১:১ আয়াতের সূর্য, পরে ৮১:৩ আয়াতের পাহাড়। আরবিতে মাত্র তিনটি শব্দ, আর শেষ শব্দটিতে এসেই মুফাসসিরদের মত আলাদা হয়। বেশিরভাগের ব্যাখ্যা, ছড়িয়ে পড়া আর ঝরে যাওয়া। ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনায় আছে, বদলে যাওয়া। এ লেখা ওই এক ক্রিয়ার পিছু পিছু চলবে, প্রতিটি অর্থ রাখবে যিনি বলেছেন তাঁর নামে, আর কোনোটিকেই বেছে নেবে না।"
+          },
+          {
+            "en": "Its form deserves a look before its meaning. Read the twelve 'when' clauses from 81:1 to 81:13 and listen to how each ends: the sun is wound up, the mountains are moved, the camels are left, and so on to the Garden brought near. All the verbs but one are passive; something is done to the subject, and the doer is not named. Only the stars have a verb that is not passive in form: inkadarat. This is our own observation from the text, not one taken from the commentaries, and it settles nothing about the sense.",
+            "bn": "অর্থের আগে শব্দটির গড়ন একবার দেখে নেওয়া যাক। ৮১:১ থেকে ৮১:১৩ পর্যন্ত বারোটি 'যখন' পড়ুন, আর খেয়াল করুন কোনটা কীভাবে শেষ হয়। সূর্যকে গুটিয়ে নেওয়া হবে, পাহাড়কে চালানো হবে, উটনীকে ফেলে রাখা হবে, এভাবে শেষে জান্নাতকে কাছে আনা হবে। একটি ছাড়া সব ক্রিয়াই কর্মবাচ্য। কাজটা কারও ওপর ঘটছে, কে ঘটাচ্ছেন তার নাম নেই। শুধু নক্ষত্রের ক্রিয়াটি গড়নে কর্মবাচ্য নয়: ইনকাদারাত। এটি আয়াতগুলো দেখে আমাদের নিজেদের পর্যবেক্ষণ, কোনো তাফসীর থেকে নেওয়া নয়, আর এতে অর্থের মীমাংসাও হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Poured Down Like a Bird",
+          "bn": "পাখির মতো নেমে আসা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives the root of the word in a phrase: aslu al-inkidar al-insibab, the origin of inkidar is pouring down. Ibn Kathir says the same. As his witness at-Tabari quotes half a line from the poet al-'Ajjaj, in which a hunter sights its quarry on open ground, fa-nkadar, and down it pours. Al-Qurtubi quotes the line with its second half and says what the poet is describing: a falcon.",
+            "bn": "শব্দটির মূল তাবারী এক কথায় বলে দেন: আসলুল ইনকিদার আল-ইনসিবাব, ইনকিদারের গোড়ার অর্থ ঢলে নেমে আসা। ইবন কাসীরও তা-ই বলেন। প্রমাণ হিসেবে তাবারী কবি আজ্জাজের আধখানা পঙ্‌ক্তি আনেন। সেখানে এক শিকারি খোলা মাঠে শিকার দেখতে পায়, ফানকাদার, আর অমনি ঢলে নেমে আসে। কুরতুবী পঙ্‌ক্তিটির বাকি অংশও দেন, আর জানিয়ে দেন কবি কার কথা বলছেন: এক বাজপাখির।"
+          },
+          {
+            "en": "Two more birds follow. Al-Qurtubi reports from Abu 'Ubayda that the stars pour down as an eagle pours down when it breaks (idha inkasarat). Al-Baghawi has a homelier picture: people say inkadara at-ta'ir of a bird that has fallen from its nest. The falcon and the eagle come down by their own skill; the bird from the nest comes down because it has lost its hold. The commentators bring the birds to explain a word, not to paint the sky.",
+            "bn": "এরপর আসে আরও দুটি পাখি। কুরতুবী আবু উবাইদার কথা আনেন: ঈগল ভেঙে নামার সময় (ইযা ইনকাসারাত) যেভাবে নিচে ঢলে পড়ে, নক্ষত্রও সেভাবে নামবে। বাগাভীর ছবিটা আরও ঘরোয়া। পাখি বাসা থেকে পড়ে গেলে লোকে বলে, ইনকাদারাত তাইর। বাজ আর ঈগল নামে নিজের কৌশলে। বাসার পাখিটা পড়ে যায়, কারণ তার ধরে থাকার জায়গাটা আর নেই। পাখির কথা মুফাসসিরেরা এনেছেন শব্দটা বোঝাতে, আকাশের ছবি আঁকতে নয়।"
+          },
+          {
+            "en": "Tantawi, in al-Wasit, keeps the falcon and names what matters in it: the bird comes down on its prey bi-sur'a, with speed. Then he adds a use from war. An enemy is said to do this to a people when it comes at them in wave after wave and pours over them. Put together, these everyday uses give the word a direction, a pace and, in the case of the army, a great number arriving close upon each other.",
+            "bn": "তানতাবী আল-ওয়াসীতে বাজপাখির উদাহরণটা রাখেন, আর এর আসল কথাটা ধরিয়ে দেন: পাখিটা শিকারের ওপর নামে বিসুরআ, দ্রুতগতিতে। তারপর যোগ করেন যুদ্ধের একটি ব্যবহার। শত্রু যখন ঢেউয়ের পর ঢেউ হয়ে এসে কোনো দলের ওপর ঝাঁপিয়ে পড়ে, তখনও এই ক্রিয়া বলা হয়। রোজকার এসব ব্যবহার পাশাপাশি রাখলে শব্দটিতে একটা দিক পাওয়া যায়, একটা গতি পাওয়া যায়। আর সেনাদলের উদাহরণে পাওয়া যায় একের পিঠে এক বহু কিছুর এসে পড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Scattered, Dropped, Thrown",
+          "bn": "ছড়াল, ঝরল, ছুড়ে ফেলা হলো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own paraphrase comes first: when the stars scatter from the sky and fall. Then he lists those who spoke this way. Ar-Rabi' ibn Khuthaym, by two routes, and Mujahid said tanatharat, they scattered. Abu Salih used a sister form of the same root, intatharat. Qatada said tasaqatat wa-tahafatat, they dropped and came tumbling down. Ibn Zayd said rumiya biha, they were thrown from the sky to the earth. His is the only passive gloss in the list, and it turns the mind to the One who throws them.",
+            "bn": "তাবারী প্রথমে দেন নিজের ব্যাখ্যা: যখন নক্ষত্রগুলো আকাশ থেকে ছড়িয়ে পড়ে ঝরে যাবে। তারপর একে একে আনেন যাঁরা এমন বলেছেন তাঁদের কথা। রাবী ইবন খুসাইম, দুটি সূত্রে, আর মুজাহিদ বলেছেন তানাসারাত, ছড়িয়ে পড়ল। আবু সালিহ বলেছেন একই ধাতুর আরেক রূপ, ইনতাসারাত। কাতাদার কথা, তাসাকাতাত ওয়া তাহাফাতাত: ঝরে পড়ল, হুড়মুড় করে নেমে এল। ইবন যায়দ বলেছেন রুমিয়া বিহা, আকাশ থেকে জমিনে ছুড়ে ফেলা হলো। এ তালিকায় কর্মবাচ্য শুধু তাঁর কথাটাই, আর তা মনকে নিয়ে যায় তাঁর দিকে, যিনি এগুলোকে ছুড়ে ফেলেন।"
+          },
+          {
+            "en": "Ibn Kathir opens with the same sense and lets the Qur'an explain itself by citing 82:2, where the stars scatter in so many words. His list of early voices overlaps with at-Tabari's and adds al-Hasan al-Basri, Hammad ibn Abi Sulayman and ad-Dahhak. Al-Baghawi agrees, and brings a picture from al-Kalbi and 'Ata': on that day the sky will rain stars, and not one star will be left that has not fallen.",
+            "bn": "ইবন কাসীরও এই অর্থ দিয়েই শুরু করেন, আর কুরআনের ব্যাখ্যা নেন কুরআন থেকেই। তিনি আনেন ৮২:২, যেখানে নক্ষত্রের ছড়িয়ে পড়ার কথা সোজাসুজি বলা আছে। তাঁর তালিকার অনেক নাম তাবারীর তালিকাতেও আছে। বাড়তি আছেন হাসান বসরী, হাম্মাদ ইবন আবী সুলাইমান ও দাহহাক। বাগাভীর মতও তা-ই, সঙ্গে তিনি কালবী ও আতার একটি ছবি আনেন: সেদিন আকাশ থেকে নক্ষত্রের বৃষ্টি নামবে, ঝরে পড়েনি এমন একটি নক্ষত্রও বাকি থাকবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Shorter Gloss: Changed",
+          "bn": "এক শব্দের ব্যাখ্যা: বদলে গেল"
+        },
+        "p": [
+          {
+            "en": "Then at-Tabari writes: and others said, inkadarat means taghayyarat, they changed. One voice stands under that heading, Ibn 'Abbas (RA), through 'Ali ibn Abi Talha, and his gloss is that single word. Ibn Kathir gives the same report after his list of those who said scattered. Neither of them says what the stars change from, or into what. Al-Qurtubi's version from Ibn 'Abbas is longer, and it does say: they changed, so that no light was left to them, because they had been moved from their places.",
+            "bn": "এরপর তাবারী লেখেন: অন্যরা বলেছেন, ইনকাদারাত মানে তাগাইয়ারাত, বদলে গেল। এ শিরোনামের নিচে একজনেরই কথা। তিনি ইবন আব্বাস (রাঃ), বর্ণনাটি আলী ইবন আবী তালহার সূত্রে, আর ব্যাখ্যা ওই একটিমাত্র শব্দ। যাঁরা 'ছড়িয়ে পড়ল' বলেছেন, তাঁদের নামের পরে ইবন কাসীরও এ বর্ণনাটি দেন। কী থেকে বদলে কী হলো, দুজনের কেউ তা বলেন না। কুরতুবীতে ইবন আব্বাসের কথাটা আরেকটু লম্বা, আর সেখানে উত্তরও আছে: নক্ষত্রগুলো বদলে গেল, তাদের কোনো আলো রইল না, কারণ সেগুলো নিজের জায়গা থেকে সরে গেছে।"
+          },
+          {
+            "en": "Tantawi shows how the language reaches this sense. It comes, he says, from kadartu al-ma'a fa-nkadara, I clouded the water and it clouded, said when something is mixed into it that turns it towards black and the colour of dust. On this reading the light of the stars is wiped out and their gleam is gone.",
+            "bn": "ভাষার কোন পথ ধরে এ অর্থে পৌঁছানো যায়, তানতাবী তা দেখান। আরবরা বলে, কাদারতুল মাআ ফানকাদারা: পানি ঘোলা করলাম, আর তা ঘোলা হয়ে গেল। পানিতে এমন কিছু মিশলে কথাটা বলা হয়, যাতে তার রং কালচে আর ধুলাটে হয়ে আসে। এই পাঠে নক্ষত্রের আলো মুছে যায়, ঝিলিক মিলিয়ে যায়।"
+          },
+          {
+            "en": "Al-Qurtubi adds a possibility of his own: the inkidar of the stars may be the wiping out of their traces. Straight after it comes a note on their name. They are called nujum, he says, because they appear in the sky by their light. He draws no conclusion, but a reader can hear the two as one thought: what was named for showing itself would show itself no more. That stands close to 77:8, where the stars are effaced.",
+            "bn": "কুরতুবী নিজে থেকে আরেকটি সম্ভাবনার কথা বলেন: নক্ষত্রের ইনকিদার মানে সেগুলোর চিহ্ন মুছে যাওয়াও হতে পারে। ঠিক এর পরেই আসে নামটি নিয়ে একটি কথা। এগুলোকে নুজূম বলা হয়, কারণ আলো নিয়ে এরা আকাশে প্রকাশ পায়। তিনি কোনো সিদ্ধান্ত টানেননি। পাঠক তবু কথা দুটিকে মিলিয়ে শুনতে পারেন: প্রকাশ পায় বলেই যার নাম, সে আর প্রকাশ পাবে না। ৭৭:৮ আয়াতে নক্ষত্র মুছে দেওয়ার যে কথা আছে, এটি তার খুব কাছাকাছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Side by Side, or Joined",
+          "bn": "পাশাপাশি, নাকি একসঙ্গে"
+        },
+        "p": [
+          {
+            "en": "Are these two meanings, or one? At-Tabari keeps them apart: his own paraphrase and five names under falling, then a fresh heading for change. He does not argue against the second. Al-Qurtubi sets out the falling, the wiping out and the change, and closes with wal-ma'na mutaqarib, the meaning is close. Ibn 'Abbas (RA) himself is reported on both sides. Ad-Dahhak relates from him that the stars fell, and 'Ali ibn Abi Talha relates from him that they changed.",
+            "bn": "অর্থ কি দুটি, নাকি একটিই? তাবারী আলাদা রাখেন। ঝরে পড়ার অর্থে দেন নিজের ব্যাখ্যা আর পাঁচজনের নাম, তারপর বদলে যাওয়ার জন্য নতুন শিরোনাম। দ্বিতীয়টির বিরুদ্ধে তিনি কোনো যুক্তি দেন না। কুরতুবী ঝরে পড়া, চিহ্ন মুছে যাওয়া আর বদলে যাওয়া, সবই তুলে ধরেন। শেষ করেন এ কথায়: ওয়াল মা'না মুতাকারিব, অর্থ কাছাকাছি। ইবন আব্বাস (রাঃ)-এর নিজের নামই দুই দিকে পাওয়া যায়। দাহহাক তাঁর কাছ থেকে বর্ণনা করেন, নক্ষত্রগুলো ঝরে পড়ল। আলী ইবন আবী তালহা বর্ণনা করেন, বদলে গেল।"
+          },
+          {
+            "en": "Others put both into one sentence. As-Sa'di writes that the stars changed, and fell from their orbits. Al-Muyassar has them scatter, so that their light goes. Tantawi first says that they scatter, fall and turn from shining towards darkness, and then allows change alone as a second sound sense. Ma'arif al-Qur'an stays on one side: the word denotes falling, and the righteous predecessors, it says, interpreted it so. The difference is left here as the books leave it.",
+            "bn": "কেউ কেউ দুটোকে এক বাক্যেই রাখেন। সা'দী লেখেন, নক্ষত্রগুলো বদলে গেল আর নিজেদের কক্ষপথ থেকে ঝরে পড়ল। মুয়াসসারে আছে, সেগুলো ছড়িয়ে পড়ল, ফলে তাদের আলো চলে গেল। তানতাবী প্রথমে বলেন, সেগুলো ছড়িয়ে ঝরে পড়বে আর ঝলমলে চেহারা আঁধারের দিকে ফিরবে। এরপর শুধু বদলে যাওয়াকেও দ্বিতীয় একটি সঠিক অর্থ বলে মেনে নেন। মাআরিফুল কুরআন থাকে এক দিকে: শব্দটির অর্থ পড়ে যাওয়া, আর সালাফে সালেহীন এভাবেই এর ব্যাখ্যা করেছেন। কিতাবগুলো মতভেদটা যেভাবে রেখেছে, এখানেও সেভাবেই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Onto Land, or Into Sea",
+          "bn": "জমিনে, নাকি সাগরে"
+        },
+        "p": [
+          {
+            "en": "The verse says nothing of where the stars go. Those who speak of falling answer in different ways. Ibn Zayd, in at-Tabari, has them thrown to the earth, and al-Baghawi says they fall upon the earth. Ma'arif al-Qur'an says all of them will fall into the oceans. On 81:1 al-Baghawi too relays a saying of Ibn 'Abbas (RA) that puts the sun, the moon and the stars in the sea, which a wind then turns to fire. As-Sa'di names only what they leave, their orbits.",
+            "bn": "নক্ষত্রগুলো কোথায় যাবে, আয়াত তা বলেনি। যাঁরা ঝরে পড়ার কথা বলেন, তাঁদের উত্তর এক নয়। তাবারীতে ইবন যায়দের কথা, সেগুলোকে জমিনে ছুড়ে ফেলা হবে। বাগাভীও বলেন, জমিনে পড়বে। মাআরিফুল কুরআন বলে, সব নক্ষত্র গিয়ে পড়বে সাগরে। ৮১:১ আয়াতে বাগাভীও ইবন আব্বাস (রাঃ)-এর একটি কথা আনেন। সেখানে সূর্য, চাঁদ ও নক্ষত্র যায় সাগরে, তারপর এক বাতাস সেই সাগরকে আগুন বানিয়ে দেয়। সা'দী শুধু বলেন সেগুলো কী ছেড়ে যাবে: নিজেদের কক্ষপথ।"
+          },
+          {
+            "en": "Al-Qurtubi also carries a longer report that ad-Dahhak relates from Ibn 'Abbas (RA). In it the stars are lamps hung between sky and earth on chains of light, held by angels. At the first blast all who are on earth and in the heavens die, the stars scatter, and the chains drop from the hands that held them. He gives no fuller chain for it and no grading. It is a report about the unseen; nothing is built on it here, and this article offers no account of its own of how stars could fall.",
+            "bn": "কুরতুবী আরও লম্বা একটি বর্ণনা দেন, দাহহাক যা ইবন আব্বাস (রাঃ) থেকে বলেন। তাতে নক্ষত্রগুলো বাতি, আকাশ আর জমিনের মাঝে নূরের শিকলে ঝোলানো, শিকল ফেরেশতাদের হাতে। প্রথম ফুঁকে জমিন ও আকাশের সবাই মারা যাবে, নক্ষত্রগুলো ছড়িয়ে যাবে, আর ধরে রাখা হাত থেকে শিকল খসে পড়বে। এর পুরো সনদ তিনি দেননি, মানও বলেননি। বিষয়টি গায়েবের, তাই এর ওপর এখানে কিছু দাঁড় করানো হয়নি। নক্ষত্র কীভাবে ঝরতে পারে, সে বিষয়ে এ লেখার নিজের কোনো ব্যাখ্যাও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Market Day Interrupted",
+          "bn": "হাটের দিনে হঠাৎ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir here, and al-Qurtubi on 81:6, carry a statement of Ubayy ibn Ka'b (RA) on six signs before the Day. The reflections on 81:3 and 81:6 note it; its words about the stars belong here. As Ibn Kathir has it from at-Tabari, people are in their markets when the light of the sun goes, and while they are like that, the stars scatter. Only then come the mountains, the beasts and the burning sea. It is a Companion's statement, and neither commentator gives it a grading.",
+            "bn": "ইবন কাসীর এ আয়াতে, আর কুরতুবী ৮১:৬ আয়াতে, উবাই ইবন কা'ব (রাঃ)-এর একটি কথা আনেন। বিষয়, কিয়ামতের আগের ছয়টি আলামত। ৮১:৩ ও ৮১:৬ আয়াতের লেখায় এর উল্লেখ আছে, তবে নক্ষত্রের অংশটুকুর জায়গা এখানে। তাবারীর বরাতে ইবন কাসীরের বর্ণনা এ রকম: মানুষ বাজারে আছে, এমন সময় সূর্যের আলো চলে যাবে। তারা সে অবস্থায় থাকতেই নক্ষত্রগুলো ছড়িয়ে পড়বে। পাহাড়, পশুপাখি আর জ্বলন্ত সাগরের কথা আসে এরও পরে। এটি একজন সাহাবীর কথা, আর দুই মুফাসসিরের কেউই এর মান বলেননি।"
+          },
+          {
+            "en": "Al-Qurtubi's wording slows down at exactly this point. The sun's light goes and the stars come out; people are bewildered and stunned; and while they stand looking, the stars scatter and fall. For a moment a whole market has stopped to look up. That detail is in his version and not in Ibn Kathir's, and he names no source for it on that page.",
+            "bn": "কুরতুবীর বর্ণনাটি ঠিক এই জায়গায় এসে ধীর হয়ে যায়। সূর্যের আলো চলে যাবে, নক্ষত্র দেখা দেবে। মানুষ দিশেহারা, হতভম্ব। তারা তাকিয়ে আছে, এরই মধ্যে নক্ষত্রগুলো ছড়িয়ে ঝরে পড়বে। একটুখানি সময় গোটা বাজার কাজ থামিয়ে ওপরে চেয়ে আছে। এই খুঁটিনাটি তাঁর বর্ণনায় আছে, ইবন কাসীরের বর্ণনায় নেই, আর ওই পাতায় তিনি এর কোনো সূত্রও বলেননি।"
+          },
+          {
+            "en": "The reports do not agree on the hour. Ubayy places the scattering before the Day, while people are still trading. Al-Kalbi and 'Ata', in al-Baghawi, say only 'on that day'. Al-Qurtubi allows both: these events may come in this world as signs of the Hour, or on the Day of Resurrection itself, as the reflection on 81:6 sets out. The verse says when, and keeps the time with Allah.",
+            "bn": "সময়টা কখন, তা নিয়ে বর্ণনাগুলো এক নয়। উবাইয়ের কথায় নক্ষত্র ছড়াবে কিয়ামতের আগে, মানুষ তখনো বেচাকেনা করছে। বাগাভীতে কালবী ও আতা শুধু বলেন, 'সেদিন'। কুরতুবী দুটোই সম্ভব বলেন: এসব ঘটতে পারে এই দুনিয়ায়, কিয়ামতের আলামত হিসেবে, আবার ঘটতে পারে কিয়ামতের দিনেই। ৮১:৬ আয়াতের লেখায় কথাটা আছে। আয়াত বলে 'যখন', আর সময়ের জ্ঞানটুকু থেকে যায় আল্লাহর কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named Here, but Not Quoted",
+          "bn": "উল্লেখটুকুই, উদ্ধৃতি নয়"
+        },
+        "p": [
+          {
+            "en": "Two narrations raised to the Prophet ﷺ are attached to this verse in the commentaries read here. Al-Qurtubi brings one through Abu Salih from Ibn 'Abbas (RA), on the stars' falling. Ibn Kathir brings the other through Yazid ibn Abi Maryam, on where the stars end, and says that Ibn Abi Hatim recorded it. Neither commentator grades what he brings, so this article names the topics and does not quote the words. None of these commentaries gives an occasion of revelation for the verse either.",
+            "bn": "এখানে পড়া তাফসীরগুলোতে এ আয়াতের সঙ্গে নবী ﷺ-এর নামে দুটি বর্ণনা আছে। একটি আনেন কুরতুবী, আবু সালিহের সূত্রে ইবন আব্বাস (রাঃ) থেকে। বিষয়, নক্ষত্রের ঝরে পড়া। অন্যটি আনেন ইবন কাসীর, ইয়াযীদ ইবন আবী মারইয়ামের সূত্রে। বিষয়, নক্ষত্রের শেষ ঠিকানা। তিনি জানান, এটি সংকলন করেছেন ইবন আবী হাতিম। দুজনের কেউই নিজের আনা বর্ণনাটির মান বলেননি। তাই এখানে শুধু বিষয়টুকু বলা হলো, কথাগুলো উদ্ধৃত করা হলো না। আয়াতটি নাযিলের কোনো বিশেষ উপলক্ষও এসব তাফসীরে নেই।"
+          },
+          {
+            "en": "One more narration about the stars is in Sahih Muslim (2531), though none of these commentaries brings it here. In it the Prophet ﷺ looks up at the sky and speaks of the stars as a safeguard for it, until they go and what was promised arrives; then he turns to himself and his Companions. Its wording is in the reflection on 43:41. It is a general narration, not attached to 81:2.",
+            "bn": "নক্ষত্র নিয়ে আরেকটি হাদীস আছে সহীহ মুসলিমে (২৫৩১), তবে এসব তাফসীরের কোনোটি তা এ আয়াতে আনেনি। সেখানে নবী ﷺ আকাশের দিকে তাকিয়ে নক্ষত্রকে তার নিরাপত্তা বলেন, যতদিন না সেগুলো চলে যায় আর ওয়াদা করা বিষয় এসে পড়ে। এরপর তিনি বলেন নিজের কথা, তাঁর সাহাবীদের কথা। হাদীসটির পুরো কথা আছে ৪৩:৪১ আয়াতের লেখায়। এটি সাধারণ একটি হাদীস, ৮১:২ আয়াতের সঙ্গে যুক্ত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fit to Be Interrupted",
+          "bn": "যে কাজ মাঝপথে থামলেও চলে"
+        },
+        "p": [
+          {
+            "en": "Whichever sense a reader takes, the bird or the clouded water, something people have long used is taken out of use. By the star they are guided, says 16:16. Ubayy's statement then adds a setting, and it is a plain one: a market, with trade going on. Abu Hurayra's (RA) hadith in al-Bukhari of two men whose sale over a spread cloth is never finished (6506), given in the reflection on 26:202, has the same plainness. In both, the end does not wait for people to put down what they are holding.",
+            "bn": "পাখির ছবি ধরুন বা ঘোলা পানির, যে জিনিস মানুষের এতদিন কাজে লেগেছে তা আর কাজে লাগবে না। ১৬:১৬ বলছে, নক্ষত্র দেখে তারা পথ চেনে। উবাইয়ের কথায় এর সঙ্গে যোগ হয় একটা জায়গা, খুবই সাদামাটা জায়গা: বাজার, যেখানে বেচাকেনা চলছে। বুখারীতে আবু হুরায়রা (রাঃ)-এর একটি হাদীসেও (৬৫০৬) একই সাদামাটা ছবি। দুজন লোক কাপড় মেলে ধরেছে, সেই বেচাকেনা আর শেষ হয় না। হাদীসটি আছে ২৬:২০২ আয়াতের লেখায়। দুই জায়গাতেই দেখা যায়, মানুষ কখন হাতের জিনিস নামিয়ে রাখবে, শেষ মুহূর্ত সে অপেক্ষায় থাকে না।"
+          },
+          {
+            "en": "So the verse can be put to work on a working day. Most of us take stock at the close of things: at night, at the year's end, in old age. This scene suggests taking stock in the middle. Is the sale in my hands honest enough to be stopped halfway? Is there a debt I could pay before the shop shuts, a message of apology I have left in draft, a prayer whose time has come while I finish one more thing? Each of these needs only a few minutes of an ordinary afternoon.",
+            "bn": "আয়াতটিকে তাই কাজের দিনেই কাজে লাগানো যায়। হিসাব মেলাতে আমরা বসি সাধারণত শেষে: রাতে, বছর ফুরালে, বুড়ো বয়সে। এ দৃশ্য বলে, হিসাবটা মাঝপথেও নেওয়া যায়। আমার হাতের লেনদেন কি এতটা সৎ যে অর্ধেকে থেমে গেলেও সমস্যা নেই? দোকান বন্ধের আগে শোধ করা যায় এমন কোনো দেনা কি আছে? মাফ চেয়ে লেখা কোনো বার্তা কি না পাঠিয়ে রেখে দিয়েছি? নামাযের সময় হয়ে যাওয়ার পরও কি বলছি, আর একটা কাজ সেরে নিই? এর যেকোনোটির জন্য সাধারণ এক বিকেলের কয়েকটা মিনিটই যথেষ্ট।"
+          },
+          {
+            "en": "And the sentence is still open. The 'when' of the stars waits, with all the others, for 81:14, where a soul will know what it has brought. Al-Muyassar ends the run there, with whatever each person sent ahead of good or evil. That is a warning, but it is also an invitation, because it reaches us before the interruption does. Anyone frightened by it can begin with a few such minutes. What is to be brought can still be gathered tonight, by anyone, whatever yesterday looked like.",
+            "bn": "বাক্যটা কিন্তু এখনো শেষ হয়নি। বাকি সব 'যখন'-এর মতো নক্ষত্রের 'যখন'-ও অপেক্ষা করে ৮১:১৪ আয়াতের জন্য, যেখানে প্রত্যেকে জানবে সে কী নিয়ে এসেছে। মুয়াসসারও কথাটা শেষ করে সেখানে গিয়ে: ভালো বা মন্দ, যে যা আগে পাঠিয়েছে। এটি সতর্কবাণী, আবার দাওয়াতও। কারণ সব থেমে যাওয়ার আগেই কথাটা আমাদের কাছে পৌঁছে গেছে। যার ভয় লাগছে, সে ওই কয়েকটা মিনিট দিয়েই শুরু করতে পারে। সঙ্গে যা নিতে হবে, তা আজ রাতেও জোগাড় করা যায়। গতকালটা যার যেমনই কাটুক, এ সুযোগ সবার।"
+          }
+        ]
+      }
+    ]
+  },
   "81:3": {
     "sections": [
       {

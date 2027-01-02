@@ -81477,6 +81477,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The messenger people would have pleaded for has already been sent: keep today the promise you made with an if only, while there is still time to act on it.",
     "lessonBn": "যে রাসূলের জন্য মানুষ আরজি জানাত, তাঁকে পাঠানো হয়ে গেছে। 'যদি' জুড়ে দিয়ে যে কথা দিয়েছিলেন, সময় থাকতে আজই তা রাখুন।"
+  },
+  "81:2": {
+    "reflectionEn": "Three words about the stars, and the last of them has been heard in more than one way. They drop and scatter, or they change and their light is gone. People used the same verb for a bird coming down fast and for clear water turning cloudy. One early account sets the scene in a market, on a day like any other, with people busy at their trade when the sky begins to go. I notice how ordinary that hour is. Nobody had cleared the day for it. So I ask what such an hour would find in my hands: an honest sale, a quarrel I meant to end, a prayer I was about to pray? And which of these would I hurry to put right first?",
+    "reflectionBn": "নক্ষত্র নিয়ে তিনটি শব্দ। শেষ শব্দটির অর্থ সবাই এক রকম বোঝেননি। কেউ বলেছেন, নক্ষত্রগুলো ঝরে ছড়িয়ে পড়বে। কেউ বলেছেন, সেগুলো বদলে যাবে, আলো আর থাকবে না। পাখি যখন দ্রুত নিচে নামে, আরবরা তার জন্যও এ ক্রিয়াটি বলত। পরিষ্কার পানি ঘোলা হয়ে গেলেও বলত এই একই শব্দ। পুরোনো এক বর্ণনায় দৃশ্যটা শুরু হয় বাজারে। আর দশটা দিনের মতোই একটা দিন, মানুষ বেচাকেনায় ব্যস্ত, এমন সময় আকাশ বদলাতে শুরু করে। সময়টা কত সাধারণ, সেটাই আমাকে ভাবায়। কেউ তো এর জন্য হাত খালি করে বসে ছিল না। এমন মুহূর্ত এলে আমার হাতে কী পাওয়া যাবে? সৎ একটা লেনদেন, মিটিয়ে ফেলব ভেবে রেখে দেওয়া কোনো ঝগড়া, নাকি এখনই পড়ব বলে তুলে রাখা নামায? এর মধ্যে কোনটা আমি সবার আগে ঠিক করতে ছুটব?",
+    "pointsEn": [
+      "If today were cut short at its busiest hour, which piece of work in my hands would I be content to be found doing?",
+      "Which quarrel, debt or apology have I been carrying from one ordinary day to the next?",
+      "When a verse can be understood in more than one way, can I let it stand open and still act on what is clear?",
+      "How honest is my buying and selling on the days when nobody seems to be looking?",
+      "When did I last look up at the stars and remember the One who will bring their time to an end?"
+    ],
+    "pointsBn": [
+      "আজকের দিনটা যদি সবচেয়ে ব্যস্ত সময়েই থেমে যায়, হাতের কোন কাজটা করতে করতে ধরা পড়লে আমার আফসোস থাকবে না?",
+      "কোন ঝগড়া, কোন দেনা বা কোন মাফ চাওয়া আমি দিনের পর দিন শুধু টেনে নিয়ে চলেছি?",
+      "কোনো আয়াতের একাধিক অর্থ থাকলে আমি কি তা খোলা রেখেই যেটুকু স্পষ্ট তার ওপর আমল করতে পারি?",
+      "কেউ দেখছে না মনে হলে আমার বেচাকেনা কতটা সৎ থাকে?",
+      "নক্ষত্রের দিকে তাকিয়ে শেষ কবে তাঁর কথা মনে করেছি, যিনি একদিন এগুলোর সময় ফুরিয়ে দেবেন?"
+    ],
+    "lessonEn": "Keep the work in your hands fit to be interrupted: trade honestly, settle what you owe, and pray on time, for the Day may begin on an ordinary one.",
+    "lessonBn": "হাতের কাজ এমন রাখুন, যেন যেকোনো মুহূর্তে থেমে গেলেও লজ্জা না থাকে। সৎভাবে লেনদেন করুন, দেনা মেটান, সময়মতো নামায পড়ুন। সেই দিনটি শুরু হতে পারে খুব সাধারণ কোনো দিনেই।"
   }
 };
 
