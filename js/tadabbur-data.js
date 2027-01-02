@@ -83635,6 +83635,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not plead for yourself an excuse you would refuse from someone who wronged you; own what you chose, and ask Allah, who guides, to guide you.",
     "lessonBn": "আপনার উপর অন্যায় করা মানুষের যে অজুহাত আপনি মানতেন না, নিজের জন্য তা পেশ করবেন না। যা নিজে বেছে নিয়েছেন তার দায় নিন, আর হিদায়াতের মালিক আল্লাহর কাছে হিদায়াত চান।"
+  },
+  "20:50": {
+    "reflectionEn": "A king asks who this Lord is, and Musa (AS) does not argue thrones. He points at everything. Our Lord is the One who gave to each thing and then showed it its way. The calf finds the udder, the bird finds its seed, and no palace taught them. I was given much as well, before I could ask, and I have been shown a good deal since. Some days I look at what I was given and only see what is missing. Some days I use it all and never say thank You. But I was not made and then left alone. What I have and what I have been shown both came from Him, and I can still ask Him for the next step.",
+    "reflectionBn": "এক রাজা জানতে চায়, কে এই রব। মূসা (আঃ) সিংহাসন নিয়ে তর্কে যান না। তিনি দেখিয়ে দেন চারপাশের সবকিছু। আমাদের রব তিনি, যিনি প্রতিটি জিনিসকে দান করেছেন, তারপর দেখিয়েছেন তার পথ। বাছুর মায়ের ওলান খুঁজে নেয়, পাখি খুঁজে নেয় তার দানা, কোনো রাজপ্রাসাদ তাদের তা শেখায়নি। আমাকেও কত কিছু দেওয়া হয়েছে, চাওয়ার আগেই। তারপর দেখানোও হয়েছে অনেক কিছু। কোনো দিন নিজের দিকে তাকিয়ে শুধু ঘাটতিটুকু চোখে পড়ে। কোনো দিন সবটা কাজে লাগাই, অথচ শুকরিয়ার কথা মনে থাকে না। কিন্তু আমাকে বানিয়ে একা ফেলে রাখা হয়নি। যা পেয়েছি আর যা চিনেছি, দুটোই তাঁর কাছ থেকে। সামনের পদক্ষেপটাও তাঁর কাছেই চাইতে পারি।",
+    "pointsEn": [
+      "What does my body do for me every day that I have never once thanked Allah for?",
+      "When I look at how I was made, do I speak to Allah about what hurts, or carry it alone?",
+      "Whose looks, pace or ability have I made fun of, forgetting who gave them?",
+      "If someone asked me who my Lord is, what around me would I point to first?",
+      "Which right step have I already been shown, and what keeps me from taking it?"
+    ],
+    "pointsBn": [
+      "আমার শরীর রোজ আমার জন্য এমন কী করে, যার জন্য একবারও আল্লাহর শুকরিয়া আদায় করিনি?",
+      "নিজের গঠনের দিকে তাকিয়ে কষ্ট হলে সে কথা কি আল্লাহকে বলি, নাকি একাই বয়ে বেড়াই?",
+      "কার চেহারা, ধীর গতি বা সামর্থ্য নিয়ে হেসেছি, অথচ ভুলে গেছি সেটা কার দেওয়া?",
+      "কেউ যদি জিজ্ঞেস করে আমার রব কে, চারপাশের কোন জিনিসটা আগে দেখাব?",
+      "কোন সঠিক পদক্ষেপটা আমাকে আগেই দেখানো হয়েছে, আর কী আমাকে আটকে রাখছে?"
+    ],
+    "lessonEn": "Allah gives to each thing and then shows it its way; thank Him for both, respect the way He made others, and ask Him for your next step.",
+    "lessonBn": "আল্লাহ প্রতিটি জিনিসকে দান করেন, তারপর পথ দেখান; দুটোর জন্যই তাঁর শুকরিয়া করুন, অন্যকে তিনি যেভাবে গড়েছেন তার সম্মান করুন, আর সামনের পদক্ষেপ তাঁর কাছেই চান।"
   }
 };
 

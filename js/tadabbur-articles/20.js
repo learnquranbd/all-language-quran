@@ -4475,6 +4475,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:50": {
+    "sections": [
+      {
+        "h": {
+          "en": "Whose Lord Is Ours?",
+          "bn": "'আমাদের' বলতে কারা?"
+        },
+        "p": [
+          {
+            "en": "Qala rabbuna lladhi a'ta kulla shay'in khalqahu thumma hada: he said, our Lord is He who gave each thing its form, then guided. Pharaoh had asked who the Lord of the two brothers was, and had called Musa (AS) by name (20:49). So Musa answers alone. Al-Qurtubi points to the verb: had both been addressed, it would have read, they said. The question is treated in the reflection on 20:49; here is the reply. It was given to one ruler in one story, and it licenses nothing against any living person or community.",
+            "bn": "কালা রাব্বুনাল্লাযী আ'তা কুল্লা শাইইন খালকাহূ সুম্মা হাদা: তিনি বললেন, আমাদের রব তিনি, যিনি প্রতিটি জিনিসকে তার গঠন দিয়েছেন, তারপর পথ দেখিয়েছেন। ফেরাউন জানতে চেয়েছিল দুই ভাইয়ের রব কে, আর ডেকেছিল মূসা (আঃ)-এর নাম ধরে (২০:৪৯)। তাই জবাব দেন মূসা একাই। কুরতুবী ক্রিয়াটির দিকে নজর ফেরান: কথাটা দুজনকে বলা হলে এখানে থাকত 'তাঁরা দুজন বললেন'। প্রশ্নটির আলোচনা আছে ২০:৪৯ আয়াতের লেখায়, এখানে জবাবটি। জবাবটি দেওয়া হয়েছিল একটি কাহিনির একজন শাসককে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না।"
+          },
+          {
+            "en": "He says our Lord. Whose? Al-Alusi thinks the plain sense is Musa and his brother Harun (AS). Abu as-Su'ud hears more. The two did not mean themselves only, as Pharaoh had meant it, but every creature. The rest of the sentence, with its each thing, makes that clear. On his reading, then, the man on the throne stands inside the word ours, whether he accepts it or not.",
+            "bn": "তিনি বললেন 'আমাদের রব'। কাদের? আলূসীর কাছে সোজা অর্থ হলো মূসা ও তাঁর ভাই হারূন (আঃ)। আবুস সুঊদ এতে আরও বড় কথা শোনেন। ফেরাউন কথাটা শুধু ওই দুজনের গণ্ডিতে রেখেছিল, তাঁরা কিন্তু শুধু নিজেদের বোঝাননি, বুঝিয়েছেন গোটা সৃষ্টিকে। বাক্যের বাকি অংশে 'প্রতিটি জিনিস' কথাটিই তা খুলে দেয়। তাঁর ব্যাখ্যা ধরলে সিংহাসনে বসা মানুষটিও এই 'আমাদের' শব্দের ভেতরে, সে মানুক আর না মানুক।"
+          },
+          {
+            "en": "Musa offers no portrait and no rank. Al-Qurtubi draws from the answer that Allah is known by His attributes. Ibn 'Atiyya looks at which ones were chosen: those in which Pharaoh had no share at all, not even as a figure of speech. The choice seems telling to us. A king can give land, silver and titles. He has never given one sparrow its wings.",
+            "bn": "মূসা কোনো ছবি আঁকেন না, কোনো পদমর্যাদার কথাও তোলেন না। এই জবাব থেকে কুরতুবী বোঝেন, আল্লাহকে চেনা যায় তাঁর গুণ দিয়ে। কোন গুণগুলো বাছা হলো, ইবন আতিয়্যা সেটা খেয়াল করেন: যেগুলোতে ফেরাউনের কোনো ভাগ নেই, রূপক অর্থেও না। আমাদের চোখে এই বাছাইটা অনেক কথা বলে। রাজা জমি দিতে পারে, রুপা দিতে পারে, খেতাবও দিতে পারে। কিন্তু একটা চড়ুইকেও সে কোনো দিন ডানা দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Verb Is Gave",
+          "bn": "'বানালেন' নয়, 'দিলেন'"
+        },
+        "p": [
+          {
+            "en": "The verb is a'ta, gave. Ibn 'Ashur says it was brought in to make us notice that being created is itself a favour. So one sentence does two things: it argues for who the Lord is, and it reminds the listener of what he has received. In this wording, we notice, every thing in the world has been handed a gift.",
+            "bn": "ক্রিয়াটি আ'তা, দিয়েছেন। ইবন আশূর বলেন, দেওয়ার কথাটা আনা হয়েছে এটুকু খেয়াল করাতে যে অস্তিত্ব পাওয়াটাই এক নেয়ামত। তাই একটি বাক্য দুটি কাজ করে। রব কে, তার প্রমাণ দেয়। আবার শ্রোতাকে মনে করিয়ে দেয় সে কী পেয়েছে। আমাদের মনে হয়, যেভাবে তিনি বলেছেন তাতে জগতের প্রতিটি জিনিসের হাতেই যেন উপহার তুলে দেওয়া হয়েছে।"
+          },
+          {
+            "en": "The next words can be taken in two directions, and az-Zamakhshari and al-Qurtubi set out both. Either He gave each thing its khalq, its own make and form. Or He gave His khalq, His creatures, each thing they need and benefit from. Ibn 'Ashur says the sentence is fit for both meanings. Al-Alusi finds the first plainer, in wording and in sense. Form, in our rendering, is only a working word. The sayings quoted below differ over what each thing was given.",
+            "bn": "পরের শব্দগুলো দুভাবে ধরা যায়। যামাখশারী ও কুরতুবী দুটোই সাজিয়ে দেন। এক, তিনি প্রতিটি জিনিসকে দিয়েছেন তার খালক, অর্থাৎ তার নিজস্ব গঠন ও রূপ। দুই, তিনি তাঁর খালককে, অর্থাৎ তাঁর সৃষ্টিকে দিয়েছেন সেই সবকিছু, যা তাদের দরকার আর যা তাদের উপকারে আসে। ইবন আশূর বলেন, বাক্যটি দুই অর্থেই খাটে। আলূসীর কাছে শব্দ ও অর্থ দুই দিক থেকেই প্রথমটি বেশি স্পষ্ট। আমাদের অনুবাদের 'গঠন' কথাটি কাজ চালানোর একটি শব্দ মাত্র। প্রতিটি জিনিসকে কী দেওয়া হয়েছে, তা নিয়ে নিচের উক্তিগুলোতে মতভেদ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sheep Made a Sheep",
+          "bn": "ভেড়াকে ভেড়াই বানালেন"
+        },
+        "p": [
+          {
+            "en": "One answer is its shape. Mujahid, in at-Tabari, says He gave each thing its form: He did not put people in the make of beasts, nor beasts in the make of people, but created each thing and measured it out. Ad-Dahhak reports from Ibn 'Abbas (RA), in Ibn Kathir, that He made man a man, the donkey a donkey and the sheep a sheep. As-Sa'di thinks of size too. Large, small or in between, each creature received the make that befits it, and it shows how beautifully He makes.",
+            "bn": "একটি উত্তর হলো, তার আকৃতি। তাবারীর বর্ণনায় মুজাহিদ বলেন, তিনি প্রতিটি জিনিসকে তার রূপ দিয়েছেন। মানুষকে পশুর গঠনে বানাননি, পশুকেও মানুষের গঠনে নয়। প্রতিটি জিনিস সৃষ্টি করেছেন মেপে মেপে। ইবন কাসীরে দাহহাক ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, তিনি মানুষকে মানুষ বানিয়েছেন, গাধাকে গাধা, ভেড়াকে ভেড়া। সা'দী আকারের কথাও ভাবেন। বড়, ছোট বা মাঝারি, প্রতিটি সৃষ্টি পেয়েছে তার মানানসই গঠন, আর তাতে ধরা পড়ে তাঁর সৃষ্টির সৌন্দর্য।"
+          },
+          {
+            "en": "Others look at the body more closely. Ad-Dahhak, in al-Baghawi, lists the hand for gripping, the foot for walking, the tongue for speaking, the eye for seeing and the ear for hearing. Az-Zamakhshari says the eye was given a build that suits sight, and the ear a shape that agrees with listening. They praise a Maker by what is familiar to everyone. We claim no scientific discovery for the verse, and it needs none.",
+            "bn": "অন্যরা শরীরটা আরও কাছ থেকে দেখেন। বাগাভীতে দাহহাকের তালিকা এমন: ধরার জন্য হাত, হাঁটার জন্য পা, কথার জন্য জিভ, দেখার জন্য চোখ, শোনার জন্য কান। যামাখশারী বলেন, চোখকে দেওয়া হয়েছে দেখার উপযোগী গড়ন, কানকে শোনার উপযোগী আকার। সবার চেনা জিনিস দিয়েই তাঁরা স্রষ্টার প্রশংসা করছেন। আয়াতটির নামে আমরা কোনো বৈজ্ঞানিক আবিষ্কারের দাবি তুলছি না। আয়াতের তার দরকারও নেই।"
+          },
+          {
+            "en": "A reader whose hand does not grip, whose eye does not see, or whose child was born ill, should hear no verdict in that list. The commentaries read here name the limbs as examples of things fitted to their use. None of them weighs a person by them. Al-Alusi writes that each thing is complete in its own station and good in itself. Why one body differs from another is not explained here, and we do not guess. We would add that the Qur'an tells us what does weigh: the most honoured of you with Allah is the most mindful of Him (49:13).",
+            "bn": "যাঁর হাত ধরতে পারে না, যাঁর চোখ দেখতে পায় না, কিংবা যাঁর সন্তান অসুস্থ হয়ে জন্মেছে, তিনি যেন এই তালিকায় নিজের বা সন্তানের বিরুদ্ধে কোনো রায় না শোনেন। এখানে পড়া তাফসীরগুলো অঙ্গের নাম নিয়েছে উদাহরণ হিসেবে, কোন জিনিস কোন কাজের উপযোগী তা বোঝাতে। এসব দিয়ে কোনো মানুষকে কেউ ওজন করেননি। আলূসী লেখেন, প্রতিটি জিনিস তার নিজের জায়গায় পূর্ণ, আর নিজে থেকেই সুন্দর। একজনের শরীর আরেকজনের চেয়ে আলাদা কেন, তার ব্যাখ্যা এখানে নেই, আমরাও অনুমান করছি না। আমাদের নিজেদের কথা হিসেবে যোগ করি, ওজন কিসে হয় তা কুরআন বলেই দিয়েছে: তোমাদের মধ্যে আল্লাহর কাছে সবচেয়ে সম্মানিত সে-ই, যে তাঁকে সবচেয়ে বেশি ভয় করে চলে (৪৯:১৩)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mate of Its Kind",
+          "bn": "স্বজাতির সঙ্গী"
+        },
+        "p": [
+          {
+            "en": "A second answer is a mate. Through 'Ali ibn Abi Talha, at-Tabari reports from Ibn 'Abbas (RA) that He created for each thing its mate. As-Suddi says the same of every animal. Sa'id ibn Jubayr, in al-Baghawi, gives pairs: the woman for the man, the she-camel for the camel, the mare for the horse. Another report from Ibn 'Abbas explains the guiding by it: He guided them to each other, joined their hearts, and guided them to marry.",
+            "bn": "দ্বিতীয় উত্তর হলো, জোড়া। আলী ইবন আবী তালহার সূত্রে তাবারী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, তিনি প্রতিটি জিনিসের জন্য তার জোড়া সৃষ্টি করেছেন। সুদ্দী প্রতিটি প্রাণী সম্পর্কে একই কথা বলেন। বাগাভীতে সাঈদ ইবন জুবাইর জোড়ার নাম ধরে বলেন: পুরুষের জন্য নারী, উটের জন্য উটনী, ঘোড়ার জন্য ঘোটকী। ইবন আব্বাসের আরেক বর্ণনায় পথ দেখানোর অর্থও এটাই: তিনি তাদের একে অন্যের দিকে পথ দেখিয়েছেন, মনে মনে মিল দিয়েছেন, বিয়ের পথ চিনিয়েছেন।"
+          },
+          {
+            "en": "At-Tabari prefers this answer and argues for it. A gift, he says, is something other than the one who receives it. To say that a man was given his form is to say he was given a part of himself. So the sense must be that He gave each thing the like of its own make, with the word like left out, as people say 'Abdullah is a lion when they mean he is like one. He grants that the words could bear the other meaning. Al-Farra', in al-Qurtubi, also reads it of mates.",
+            "bn": "তাবারী এই উত্তরটিই পছন্দ করেন, যুক্তিও দেন। তাঁর কথা, দান আর দান যে পায়, দুটো আলাদা জিনিস। মানুষকে তার আকৃতি দেওয়া হয়েছে বললে দাঁড়ায়, তাকে তারই একটা অংশ দেওয়া হয়েছে। তাই অর্থ হবে, তিনি প্রতিটি জিনিসকে তার নিজের গঠনের মতো একজন দিয়েছেন। 'মতো' শব্দটি উহ্য। লোকে যেমন বলে আবদুল্লাহ সিংহ, বোঝায় সিংহের মতো। অন্য অর্থটিও যে শব্দে ধরে, তা তিনি মানেন। কুরতুবীর উদ্ধৃতিতে ফাররাও কথাটা জোড়ার অর্থে নেন।"
+          },
+          {
+            "en": "Someone who is alone may wonder whether each thing has passed them by. These sayings describe how kinds were made. None of them, in the commentaries read here, promises every person a spouse or finds fault with anyone who has none. And at-Tabari does not stop at marriage. He goes on to food, drink and whatever else benefits a creature. To our mind, a life without a mate is still a life full of what was given.",
+            "bn": "যিনি একা আছেন, তাঁর মনে হতে পারে, 'প্রতিটি জিনিস' কথাটা কি তাঁকে বাদ দিয়ে গেল? এসব উক্তি বলছে বিভিন্ন জাতের সৃষ্টি কীভাবে হলো। এখানে পড়া তাফসীরের কোনোটিতে প্রত্যেক মানুষকে জীবনসঙ্গীর কথা দেওয়া হয়নি, যাঁর সঙ্গী নেই তাঁকে দোষও দেওয়া হয়নি। তাবারীও বিয়েতে থেমে যান না। সঙ্গে সঙ্গেই যোগ করেন খাবার, পানীয় আর উপকারের অন্য সবকিছু। আমাদের মনে হয়, সঙ্গীহীন জীবনও তাঁর দেওয়া জিনিসে ভরা জীবন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whatever Keeps It Well",
+          "bn": "যা পেলে সে ভালো থাকে"
+        },
+        "p": [
+          {
+            "en": "A third answer comes from Qatada in at-Tabari, and al-Baghawi gives it from al-Hasan as well: He gave each thing what is good for it, then guided it to that. Al-Mawardi adds a fourth as a possibility: He gave each thing the knowledge or craft He inspired in it. The gift is now no longer the outline of a body. It is whatever that body lives by, down to the skill in a weaver's fingers, to take our own example.",
+            "bn": "তৃতীয় উত্তরটি তাবারীতে কাতাদার, আর বাগাভী তা হাসান বসরী থেকেও আনেন: তিনি প্রতিটি জিনিসকে দিয়েছেন যা তার জন্য ভালো, তারপর সেদিকে পথ দেখিয়েছেন। মাওয়ারদী সম্ভাবনা হিসেবে চতুর্থ একটি যোগ করেন: যে জ্ঞান বা কারিগরি তিনি যার মনে দিয়েছেন, সেটাই তার পাওয়া। দান তখন আর শুধু শরীরের গড়ন নয়। শরীরটা যা দিয়ে বেঁচে থাকে, সবই দান। উদাহরণটা আমাদের: তাঁতির আঙুলের দক্ষতাও তার মধ্যে পড়ে।"
+          },
+          {
+            "en": "Must one of these win? At-Tabari chose the mate. Ibn 'Atiyya prefers the form, as the nobler sense and the one that takes in more of what exists. Al-Qurtubi says the verse, being general, takes in all the sayings. At-Tantawi says the approaches support one another, and that the verse seems to him wide enough for them all. So two who chose and two who kept the door open stand side by side, and this article does not vote. What the answers share, as we see it, is one Lord who both gives and guides.",
+            "bn": "এর মধ্যে একটিকে কি জিততেই হবে? তাবারী জোড়ার অর্থটি বেছে নিয়েছেন। ইবন আতিয়্যার পছন্দ গঠনের অর্থটি; তাঁর মতে এটি বেশি মর্যাদার, আর সৃষ্টির বেশি কিছুকে এটি ধরে। কুরতুবী বলেন, আয়াতটি ব্যাপক, তাই সব কথাই এর ভেতরে পড়ে। তানতাবীর মতে ব্যাখ্যাগুলো একে অন্যকে শক্তি জোগায়, আর আয়াতে সবগুলোরই জায়গা হয়। দুজন বেছে নিয়েছেন, দুজন দরজা খোলা রেখেছেন, এ লেখা কোনো পক্ষে ভোট দেয় না। সব উত্তরের মিল আমরা যেখানে দেখি তা হলো, একই রব দেন, আবার তিনিই পথ দেখান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Each Creature Is Led",
+          "bn": "কোন পথে চলে প্রাণীরা"
+        },
+        "p": [
+          {
+            "en": "Then He guided. To what? Ibn 'Abbas (RA), in at-Tabari, names mating, food, drink, a dwelling and giving birth. Mujahid says He guided each animal to what is good for it and taught it that. As-Sa'di says this guidance can be watched in every creature, each running after its good and pushing harm away. Even the animal that cannot speak, he adds, was given by Allah enough understanding to manage it.",
+            "bn": "তারপর পথ দেখিয়েছেন। কিসের পথ? তাবারীতে ইবন আব্বাস (রাঃ) নাম করেন মিলন, খাবার, পানীয়, বাসা আর সন্তান জন্মের। মুজাহিদ বলেন, প্রতিটি প্রাণীকে তিনি তার ভালোর দিকে পথ দেখিয়েছেন, তা শিখিয়েও দিয়েছেন। সা'দী বলেন, এই পথ দেখানো প্রতিটি সৃষ্টির মধ্যে চোখে পড়ে। সবাই নিজের ভালোর পেছনে ছোটে, ক্ষতি ঠেকায়। তিনি যোগ করেন, যে পশু কথা বলতে পারে না, তাকেও আল্লাহ এ কাজের মতো বুদ্ধি দিয়েছেন।"
+          },
+          {
+            "en": "Ar-Razi adds the young led to their mothers' breasts, and says that to begin on the wonders of creating and guiding is to begin on a sea without a shore. Even the small word thumma, then, was weighed. At-Tantawi hears in it a climb in rank: for a creature to find its task stands far above only being made. Ibn 'Ashur hears both time and rank. First comes the making, then something greater.",
+            "bn": "রাযী যোগ করেন মায়ের বুকের দিকে পথ পাওয়া শাবকদের কথা। বলেন, সৃষ্টি আর পথ দেখানোর বিস্ময় বলতে শুরু করা মানে কূলহীন এক সমুদ্রে নামা। সুম্মা, অর্থাৎ 'তারপর', এই ছোট শব্দটিও তাঁরা ওজন করে দেখেছেন। তানতাবী এতে মর্যাদার একটা ধাপ শোনেন: শুধু সৃষ্টি হওয়ার চেয়ে নিজের কাজ চিনে নেওয়া অনেক উঁচু। ইবন আশূর সময় আর মর্যাদা দুটোই শোনেন। আগে গড়া, তারপর গড়ার চেয়েও বড় কিছু।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. A general narration, not tied to it, touches the same creatures. In gist, Sahih Muslim (2752) has from Abu Hurayra (RA) that Allah sent down one part of mercy out of a hundred among jinn, people and animals, and that through it even a beast is gentle with its young; the wording is in the reflection on 20:108. We place it here because tenderness, too, is something no human taught a mother animal.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি। একটি সাধারণ হাদীস আছে, এ আয়াতের সঙ্গে যুক্ত নয়, তবে এই প্রাণীদের কথাই তাতে আসে। সহীহ মুসলিমে (২৭৫২) আবু হুরায়রা (রাঃ) থেকে তার সারকথা: আল্লাহ একশ ভাগ রহমতের এক ভাগ জিন, মানুষ ও পশুর মধ্যে নামিয়েছেন, আর তারই কারণে পশুও নিজের বাচ্চার প্রতি কোমল হয়। পুরো কথাটা আছে ২০:১০৮ আয়াতের লেখায়। আমরা হাদীসটি এখানে আনলাম, কারণ মমতাও এমন জিনিস, যা কোনো মা-প্রাণীকে মানুষ শেখায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Here Pharaoh Could Claim",
+          "bn": "ফেরাউনের দাবি করার কিছু নেই"
+        },
+        "p": [
+          {
+            "en": "How does this answer a king? Ibn al-Jawzi asks it outright, and replies that creating and guiding plainly exist, so there must be One who creates and guides. Ibn 'Ashur notes that Pharaoh is himself one of the things, so each thing covers him. The sentence invites him to look: was it you who gave creatures their make? He knows it was not. Ma'arif al-Qur'an says Musa (AS) began with acts that are obviously Allah's alone and that no one else could claim.",
+            "bn": "এ কথায় এক রাজার জবাব হয় কীভাবে? ইবনুল জাওযী প্রশ্নটা সোজাসুজি তোলেন, জবাবও দেন: সৃষ্টি আর পথ দেখানো যে আছে, তা প্রমাণিত, তাহলে একজন স্রষ্টা ও পথপ্রদর্শক থাকতেই হবে। ইবন আশূর লক্ষ করেন, ফেরাউন নিজেও একটা সৃষ্টি, তাই 'প্রতিটি জিনিস' তাকেও ধরে। বাক্যটি তাকে ভেবে দেখতে বলে: সৃষ্টিকে এই গঠন কি তুমি দিয়েছ? সে জানে, সে দেয়নি। মাআরিফুল কুরআন বলে, মূসা (আঃ) শুরু করেছেন এমন সব কাজ দিয়ে, যা স্পষ্টতই একা আল্লাহর, অন্য কেউ যার দাবি তুলতে পারে না।"
+          },
+          {
+            "en": "Az-Zamakhshari admires the reply: how brief, how full and how clear it is for anyone who turns his mind to it, looks fairly and wants the truth. Abu as-Su'ud finds something more folded into it. Allah had already guided Pharaoh by placing in him a mind and senses, and sending Musa to him was a further guidance, which the reply carries within it. So even the tyrant was being shown a way. How he turned to another question is told in the reflection on 20:51.",
+            "bn": "যামাখশারী জবাবটির তারিফ করেন: কত ছোট, কত ভরাট, কত স্পষ্ট, যে মন দেয়, ইনসাফের চোখে দেখে আর সত্য খোঁজে তার জন্য। আবুস সুঊদ এর ভাঁজে আরও কিছু খুঁজে পান। আল্লাহ আগেই ফেরাউনকে পথ দেখিয়েছিলেন, তার ভেতরে বুদ্ধি আর ইন্দ্রিয় দিয়ে। মূসাকে তার কাছে পাঠানো সেই পথ দেখানোরই আরেক ধাপ। তাঁর মতে জবাবটির ভেতরে এ কথাও আছে। অর্থাৎ জালিমকেও পথ দেখানো হচ্ছিল। সে কীভাবে অন্য প্রশ্নে চলে গেল, তা আছে ২০:৫১ আয়াতের লেখায়।"
+          },
+          {
+            "en": "The verse gives nobody the right to call a doubter Pharaoh, or to turn that name on a ruler or people of today. What can be borrowed, we think, is the manner of Musa. He had been told to speak gently (20:44). Asked a hostile question, he gave a real answer and no insult. Anyone who asks us about Allah deserves that much.",
+            "bn": "সংশয়ে থাকা কাউকে ফেরাউন ডাকার অধিকার এ আয়াত কাউকে দেয় না, আজকের কোনো শাসক বা জাতির গায়ে সে নাম বসানোর অধিকারও নয়। আমাদের মনে হয়, এখান থেকে নেওয়ার জিনিস হলো মূসার ধরনটা। তাঁকে নরম কথা বলতে বলা হয়েছিল (২০:৪৪)। বিরূপ প্রশ্নের মুখেও তিনি সত্যিকারের উত্তর দিয়েছেন, অপমান করেননি। যে কেউ আমাদের কাছে জানতে চান আল্লাহ কে, অন্তত এটুকু তাঁর পাওনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Calf Is Not Asked",
+          "bn": "বাছুরকে জিজ্ঞেস করা হয় না"
+        },
+        "p": [
+          {
+            "en": "Some commentators, whom Ibn Kathir does not name, read this verse like 87:3: Allah wrote deeds, terms and provisions, guided creatures to what He had measured, and they walk along it. That reading, and the worry it can wake in a tender heart, is taken up in the reflection on 87:3. How decree and choice meet is not settled here. We only ask the reader not to draw from it that a wrong he did was never his own.",
+            "bn": "কিছু মুফাসসির, যাঁদের নাম ইবন কাসীর বলেননি, আয়াতটিকে ৮৭:৩-এর মতো করে পড়েন: আল্লাহ আমল, আয়ু আর রিযিক লিখে রেখেছেন, যা মেপে রেখেছেন সেদিকে সৃষ্টিকে পথ দেখিয়েছেন, আর তারা সে পথেই চলে। এই ব্যাখ্যা আর তাতে কোমল মনে যে ভয় জাগতে পারে, তার কথা আছে ৮৭:৩ আয়াতের লেখায়। তাকদীর আর মানুষের ইচ্ছা কীভাবে মেলে, তার মীমাংসা এখানে হচ্ছে না। পাঠকের কাছে আমাদের শুধু অনুরোধ, এ থেকে যেন কেউ না ভাবেন যে তাঁর করা অন্যায়টা তাঁর নিজের ছিল না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, in its discussion of this passage, separates two kinds of guidance. One comes with being created; every thing has it and cannot step outside it. The other is brought by the prophets to human beings and jinn, who have minds. It is not forced, and so it carries reward and punishment. Ibn 'Ashur hears both in this verse: things guided to what they were made for, and people guided to the truth, as in 90:10. As we would put it, the calf is led; I am led, and then I am asked.",
+            "bn": "এ অংশের আলোচনায় মাআরিফুল কুরআন দুই ধরনের পথ দেখানোকে আলাদা করে। একটি আসে সৃষ্টির সঙ্গেই। প্রতিটি জিনিস তা পায়, তার বাইরে পা ফেলতে পারে না। অন্যটি নবীরা নিয়ে আসেন মানুষ ও জিনের কাছে, যাদের বুদ্ধি আছে। সেটি জোর করে চাপানো হয় না, তাই তাতে পুরস্কার আছে, শাস্তিও আছে। ইবন আশূর এ আয়াতে দুটোই শোনেন: যে যে কাজের জন্য সৃষ্টি, সেদিকে তার পথ, আর মানুষের জন্য সত্যের পথ, যেমন ৯০:১০ আয়াতে। আমাদের ভাষায় বললে, বাছুর শুধু পথ পায়। আমি পথ পাই, তারপর আমাকে জিজ্ঞেসও করা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Each Thing to Me",
+          "bn": "প্রতিটি জিনিস থেকে আমি"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi points out that Ibrahim (AS) joined the same two gifts when he said, who created me, and He guides me (26:78). Musa (AS) speaks of each thing, Ibrahim of himself, as the reflection on 26:78 notes. We can make the same move. Tonight, name one thing you were given without asking, and one thing you were shown: a skill, a friend, a right step. Thank Allah for both. If your own body is what hurts, tell Him that as well. Asking Him for ease is not ingratitude.",
+            "bn": "রাযী দেখান, ইবরাহীম (আঃ)-ও এই দুই দান একসঙ্গে বলেছিলেন: যিনি আমাকে সৃষ্টি করেছেন, তিনিই আমাকে পথ দেখান (২৬:৭৮)। মূসা (আঃ) বলেন প্রতিটি জিনিসের কথা, ইবরাহীম বলেন নিজের কথা, ২৬:৭৮ আয়াতের লেখায় তা দেখানো হয়েছে। আমরাও কথাটা এভাবে নিজের কাছে আনতে পারি। আজ রাতে একটা জিনিসের নাম করুন, যা আপনি না চাইতেই পেয়েছেন। আর একটা জিনিসের, যা আপনাকে দেখানো হয়েছে: কোনো দক্ষতা, কোনো বন্ধু, কোনো সঠিক পদক্ষেপ। দুটোর জন্যই আল্লাহর শুকরিয়া করুন। আর নিজের শরীরটাই যদি কষ্টের কারণ হয়, সে কথাও তাঁকে বলুন। তাঁর কাছে উপশম চাওয়া অকৃতজ্ঞতা নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "20:51": {
     "sections": [
       {
