@@ -5079,6 +5079,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:48": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Verbs, One of Them Rare",
+          "bn": "দুই ক্রিয়া, একটি বিরল"
+        },
+        "p": [
+          {
+            "en": "Wa-annahu huwa aghna wa-aqna: and that it is He who enriched, and aqna, a verb the commentators explain in several ways. Its four Arabic words are another link in the chain that began in 53:36 with what is in the scrolls of Musa (AS) and, in 53:37, of Ibrahim (AS). The reflection on 53:45 follows that chain, and that on 53:49 points out the pronoun huwa, it is He, which stands here as well.",
+            "bn": "ওয়া আন্নাহূ হুওয়া আগনা ওয়া আকনা: আর এই যে, তিনিই অভাবমুক্ত করেছেন, আর আকনা। এই দ্বিতীয় ক্রিয়াটির ব্যাখ্যা তাফসীরকারেরা দেন নানাভাবে। আরবিতে চারটি শব্দ। ৫৩:৩৬ আয়াতে মূসা (আঃ)-এর সহীফার কথা দিয়ে, আর ৫৩:৩৭ আয়াতে ইবরাহীম (আঃ)-এর কথা দিয়ে যে সারি শুরু হয়েছিল, এটি তারই আরেকটি কড়ি। সারিটার বিবরণ আছে ৫৩:৪৫-এর আলোচনায়। হুওয়া, অর্থাৎ তিনিই, এ সর্বনামটির কথা আছে ৫৩:৪৯-এর আলোচনায়; শব্দটি এখানেও আছে।"
+          },
+          {
+            "en": "Aghna comes from gh-n-y, the root of wealth and of being free from need, and the Qur'an uses that root often. Aqna is another matter: by our count, the word stands here and nowhere else in the Qur'an. The sentence also leaves two things out. It does not say whom He enriched, or with what. At-Tabari fills both gaps in his paraphrase: your Lord enriched, with wealth, whomever He enriched of His creation.",
+            "bn": "আগনা এসেছে গ-ন-ই ধাতু থেকে, যার অর্থ ধনী হওয়া, অভাবমুক্ত হওয়া। কুরআনে এ ধাতু বারবার আসে। আকনার ব্যাপারটা আলাদা। আমাদের গোনায় শব্দটি কুরআনে আছে শুধু এখানেই, আর কোথাও নয়। বাক্যটি দুটি কথা খুলেও বলে না: কাকে অভাবমুক্ত করলেন, আর কী দিয়ে। তাবারী তাঁর ভাবার্থে দুটো ফাঁকই পূরণ করেন: আপনার রবই সৃষ্টির মধ্যে যাকে ধনী করেছেন, সম্পদ দিয়ে ধনী করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wealth That Stays in the House",
+          "bn": "যে সম্পদ ঘরে থেকে যায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own reading comes first in his text. Allah enriched people with wealth and then gave them a qinya, which he explains as usul amwal, the roots of wealth. He supports it from Abu Salih: He enriched with wealth, and He gave the qinya. On this reading the second verb is heard through a noun of its own family. Ma'arif al-Qur'an makes the same link, and explains that noun as preserving, and as wealth kept in reserve.",
+            "bn": "তাবারীর কিতাবে সবার আগে আসে তাঁর নিজের ব্যাখ্যা। আল্লাহ মানুষকে সম্পদ দিয়ে ধনী করেছেন, তারপর তাকে দিয়েছেন কিনয়া। কিনয়া বলতে তিনি বোঝান উসূলু আমওয়াল, সম্পদের মূল বা শেকড়। সমর্থনে তিনি আনেন আবু সালিহের কথা: তিনি সম্পদ দিয়ে ধনী করেছেন, আর কিনয়া দিয়েছেন। এ পাঠে দ্বিতীয় ক্রিয়ার অর্থ আসে তারই গোত্রের এক বিশেষ্য থেকে। মাআরিফুল কুরআনও একই যোগসূত্র দেখায়। সেখানে শব্দটির অর্থ ধরে রাখা, আর জমা রাখা সম্পদ।"
+          },
+          {
+            "en": "Ibn Kathir says what such a holding is like: Allah gave His servants wealth and made it a qinya for them, staying with them, which they have no need to sell. This, he adds, completes the favour upon them. He says the words of many commentators turn on this sense, and names Abu Salih and Ibn Jarir, that is at-Tabari, among them. Al-Baghawi reports Abu Salih's view more fully: the qinya, the roots of wealth, and what people store away once their needs are met.",
+            "bn": "এমন সম্পদ কেমন, তা বলেন ইবন কাসীর। আল্লাহ বান্দাদের সম্পদের মালিক করেছেন, আর তা তাদের জন্য কিনয়া বানিয়েছেন। সেটা তাদের কাছেই থাকে, বেচে দেওয়ার দরকার পড়ে না। তিনি যোগ করেন, এতেই তাদের উপর নেয়ামত পূর্ণ হয়। তাঁর কথায়, বহু তাফসীরকারের বক্তব্য এই অর্থকে ঘিরেই ঘোরে। তাঁদের মধ্যে তিনি নাম নেন আবু সালিহের, আর ইবন জারীরের, অর্থাৎ তাবারীর। আবু সালিহের কথা বাগাভী আরেকটু খুলে আনেন: কিনয়া, সম্পদের মূল, আর প্রয়োজন মেটার পর মানুষ যা জমিয়ে রাখে।"
+          },
+          {
+            "en": "Ad-Dahhak, in al-Baghawi, divides the verbs by the kind of property. Aghna is with gold, silver and the various sorts of wealth; aqna is with camels, cattle and sheep. As-Sa'di keeps it wide: Allah gave His servants, out of wealth of every kind, what makes them keepers of it and owners of many things. Read this way, the second verb adds to the first. To us, money that passes through the hand is a gift; a thing still there next season is a further gift.",
+            "bn": "বাগাভীর কিতাবে দাহহাক ক্রিয়া দুটিকে ভাগ করেন সম্পদের ধরন দিয়ে। আগনা হলো সোনা, রুপা আর নানা রকম সম্পদ দিয়ে। আকনা হলো উট, গরু আর ভেড়া-ছাগল দিয়ে। সা'দী কথাটা খোলা রাখেন: সব ধরনের সম্পদ থেকে আল্লাহ বান্দাদের এমন কিছু দিয়েছেন, যা তারা নিজের কাছে ধরে রাখে, আর বহু জিনিসের মালিক হয়। এভাবে পড়লে দ্বিতীয় ক্রিয়া প্রথমটির সঙ্গে নতুন কিছু যোগ করে। আমাদের চোখে, হাতে এসে চলে যাওয়া টাকা এক নেয়ামত। পরের মৌসুমেও যা ঘরে থাকে, সেটা আরেক নেয়ামত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Pleased With What Came",
+          "bn": "নাকি পাওয়া জিনিসেই খুশি"
+        },
+        "p": [
+          {
+            "en": "Others hear contentment in aqna. At-Tabari has it from Ibn 'Abbas (RA) by two chains: He enriched and He pleased; and, He gave him and made him pleased. From Mujahid he brings more than one report in the same sense: aghna is that He gave wealth, aqna that He made pleased. Al-Baghawi sets Muqatil beside Mujahid, with one thing added: He made him pleased with what He gave, and content. Al-Muyassar joins this to ownership: He gave people possession of the wealth and made them pleased with it.",
+            "bn": "অন্যরা আকনায় শোনেন সন্তুষ্টির কথা। ইবন আব্বাস (রাঃ) থেকে তাবারী এটি আনেন দুই সনদে। একটিতে আছে: তিনি ধনী করেছেন ও খুশি করেছেন। অন্যটিতে: তিনি তাকে দিয়েছেন ও খুশি করেছেন। মুজাহিদ থেকেও একই অর্থের একাধিক বর্ণনা আছে তাঁর কিতাবে: আগনা মানে সম্পদ দিয়েছেন, আকনা মানে খুশি করেছেন। বাগাভী মুজাহিদের পাশে রাখেন মুকাতিলকে, সঙ্গে একটু বাড়তি কথা: যা দিয়েছেন তাতে তাকে খুশি করেছেন, তুষ্ট করেছেন। মুয়াসসার একে মালিকানার সঙ্গে মেলায়: তিনি সম্পদ মানুষের মালিকানায় দিয়েছেন, আর তাতে তাদের খুশি করেছেন।"
+          },
+          {
+            "en": "Sufyan, in al-Qurtubi, takes money out of the sentence altogether: He enriched with qana'a, being satisfied with a given share, and aqna is with rida, being pleased. Both verbs then happen inside a person. Al-Qurtubi also passes on, without a name, a saying that takes the pair together: He gave him what he finds rest in. To us, the question is then no longer how much stayed in the house, but whether whoever lives there is at peace with it.",
+            "bn": "কুরতুবীর কিতাবে সুফিয়ান বাক্যটি থেকে টাকাপয়সা একেবারেই সরিয়ে নেন। তাঁর কথায়, আগনা হলো কানাআত দিয়ে, অর্থাৎ নিজের ভাগে তৃপ্ত থাকা দিয়ে। আর আকনা হলো রিদা দিয়ে, অর্থাৎ সন্তুষ্টি দিয়ে। তখন দুটো কাজই ঘটে মানুষের ভেতরে। কারও নাম না নিয়ে কুরতুবী আরেকটি কথাও আনেন, যেখানে জোড়াটির অর্থ একসঙ্গে: তিনি তাকে এমন কিছু দিয়েছেন, যাতে তার মন শান্তি পায়। আমাদের পাঠে, এদিক থেকে দেখলে ঘরে কতটা রইল সেটা প্রশ্ন নয়। প্রশ্ন হলো, ঘরের মানুষটা তাতে শান্তিতে আছে কি না।"
+          },
+          {
+            "en": "Can the word carry that? Al-Jawhari, al-Qurtubi says, records both senses: aqnahu Allah means that Allah gave him property of the kind people keep, and it also means that He made him pleased. Abu Zayd is cited for al-qina as contentment. As al-Qurtubi presents it, then, those who explain the verse by keeping and those who explain it by contentment each lean on a sense the word already had.",
+            "bn": "শব্দটি কি এ অর্থ বইতে পারে? কুরতুবী জানান, জাওহারী দুটো অর্থই লিখেছেন। আকনাহুল্লাহ মানে আল্লাহ তাকে এমন সম্পদ দিয়েছেন, যা মানুষ নিজের কাছে রেখে দেয়। আবার এর মানে, আল্লাহ তাকে খুশি করেছেন। আল-কিনা শব্দের অর্থ যে সন্তুষ্টি, তা তিনি আনেন আবু যায়দ থেকে। কুরতুবীর বিবরণে তাহলে কেউ আয়াতটি বোঝান ধরে রাখা সম্পদ দিয়ে, কেউ সন্তুষ্টি দিয়ে, আর দুই দলই ভর দিচ্ছেন এমন অর্থে, যা শব্দটিতে আগে থেকেই ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Goats, Sheep, Then Camels",
+          "bn": "ছাগল, ভেড়া, তারপর উট"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi follows this with a saying of the Arabs. Whoever is given a hundred goats has been given al-qina; whoever is given a hundred sheep has been given al-ghina, wealth; and whoever is given a hundred camels has been given al-muna, what he wishes for. The three words rhyme and, we would add, qina and ghina are a single letter apart, as aqna and aghna are here. It is a proverb of people who lived by their animals, not a narration. Others may count plenty by a field, a shop or a wage; the verse itself names no measure.",
+            "bn": "এরপর কুরতুবী আরবদের একটি প্রবাদ আনেন। যাকে একশ ছাগল দেওয়া হলো, সে পেল কিনা। যাকে একশ ভেড়া দেওয়া হলো, সে পেল গিনা, অর্থাৎ ধন। আর যাকে একশ উট দেওয়া হলো, সে পেল মুনা, মানে মনে যা চায় তা-ই। তিনটি শব্দের শেষে একই মিল। আমরা আরেকটু যোগ করি: কিনা আর গিনার তফাত এক হরফের, এ আয়াতের আকনা আর আগনার মতোই। এটি কোনো হাদীস নয়। পশু পেলে যাদের দিন চলত, এ তাদের মুখের কথা। অন্য কেউ প্রাচুর্য মাপতে পারে জমি, দোকান বা বেতন দিয়ে। আয়াতটি নিজে কোনো মাপকাঠির নাম নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Servants, or Children",
+          "bn": "খাদেম, কিংবা সন্তান"
+        },
+        "p": [
+          {
+            "en": "Another gloss is akhdama: He gave people servants. At-Tabari reports it from al-Hasan, from Mujahid, and from Qatada in two forms: He enriched and gave servants; and, He gave, He pleased, and He gave servants. Al-Baghawi has it from Qatada and al-Hasan, and al-Qurtubi adds Ibn Zayd. Al-Qurtubi also says that the qinya reading comes to the same sense as this one. A further gloss, from Ibn Kaysan in both books, is that He gave children; al-Qurtubi says it goes back to what came before.",
+            "bn": "আরেকটি ব্যাখ্যা আখদামা, অর্থাৎ তিনি মানুষকে খাদেম দিয়েছেন। তাবারী এটি আনেন হাসান থেকে, মুজাহিদ থেকে, আর কাতাদা থেকে দুই রূপে। এক রূপে: তিনি ধনী করেছেন ও খাদেম দিয়েছেন। অন্য রূপে: তিনি দিয়েছেন, খুশি করেছেন, খাদেম দিয়েছেন। বাগাভী এটি আনেন কাতাদা ও হাসান থেকে, কুরতুবী যোগ করেন ইবন যায়দের নাম। কুরতুবী এ-ও বলেন, কিনয়ার ব্যাখ্যাটাও শেষে এই অর্থেই পৌঁছায়। দুজনের কিতাবেই ইবন কায়সানের একটি ব্যাখ্যা আছে: তিনি সন্তান দিয়েছেন। কুরতুবীর মতে, সেটিও আগের কথাতেই ফিরে যায়।"
+          },
+          {
+            "en": "The lists overlap. Mujahid is reported for servants and for contentment alike, and Qatada's second report puts giving, pleasing and the gift of servants into a single breath. None of the commentaries read here turns the gloss into a rule about who should serve whom. It is offered as the meaning of a word, and it stops there.",
+            "bn": "তালিকাগুলো একটার সঙ্গে আরেকটা মিশে আছে। মুজাহিদের নামে খাদেমের কথাও এসেছে, সন্তুষ্টির কথাও। কাতাদার দ্বিতীয় বর্ণনায় দেওয়া, খুশি করা আর খাদেম দেওয়া এক নিঃশ্বাসে বলা। কে কার খেদমত করবে, এ নিয়ে এখানে পড়া কোনো তাফসীরই এই ব্যাখ্যা থেকে নিয়ম বানায় না। কথাটি এসেছে শব্দের অর্থ হিসেবে, সেখানেই তার শেষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Second Verb Means Less",
+          "bn": "দ্বিতীয় ক্রিয়া যদি কম বোঝায়"
+        },
+        "p": [
+          {
+            "en": "Some heard an opposite in aqna. Ibn Zayd, in at-Tabari, says aghna is that He gave much and aqna that He gave less, and he recited: He extends provision for whom He wills of His servants and restricts it for him. Those words are found in 29:62 and 34:39. Al-Qurtubi and Ibn Kathir carry his view in stronger terms: He enriched whom He willed and made poor whom He willed. Al-Akhfash, in al-Qurtubi and al-Baghawi, says it in a single word: aqna means afqara, He made poor.",
+            "bn": "কেউ কেউ আকনায় শুনেছেন উল্টো অর্থ। তাবারীর কিতাবে ইবন যায়দ বলেন, আগনা মানে বেশি দিয়েছেন, আকনা মানে কম দিয়েছেন। তারপর তিনি পড়েন: তিনি তাঁর বান্দাদের মধ্যে যার জন্য চান রিযিক প্রশস্ত করেন, আর যার জন্য চান সীমিত করেন। কথাগুলো আছে ২৯:৬২ ও ৩৪:৩৯ আয়াতে। কুরতুবী ও ইবন কাসীর তাঁর মতটি আনেন আরও জোরালো ভাষায়: যাকে চেয়েছেন ধনী করেছেন, যাকে চেয়েছেন গরিব করেছেন। কুরতুবী ও বাগাভীর কিতাবে আখফাশ এক শব্দেই বলেন: আকনা মানে আফকারা, গরিব করেছেন।"
+          },
+          {
+            "en": "The verses just before move in opposites: laughing and weeping in 53:43, death and life in 53:44. A reader may feel that pull here too, though none of the commentaries read here makes that argument; the observation is ours. Ibn Kathir resists the reading on the ground of language. He reports it together with another, which the next section takes up, and says of both that they are far off in terms of the wording, min haythu l-lafz.",
+            "bn": "ঠিক আগের আয়াতগুলো চলে বিপরীতের জোড়ায়: ৫৩:৪৩-এ হাসি আর কান্না, ৫৩:৪৪-এ মৃত্যু আর জীবন। পাঠকের মনে হতে পারে, এখানেও সেই টান আছে। এখানে পড়া কোনো তাফসীর অবশ্য এ যুক্তি দেয় না, পর্যবেক্ষণটা আমাদের। ইবন কাসীর ভাষার দিক থেকে এ পাঠে আপত্তি তোলেন। তিনি এটি আনেন আরেকটি মতের সঙ্গে, যার কথা পরের অংশে আসছে। দুটো সম্পর্কেই তাঁর মন্তব্য: মিন হাইসুল লাফয, শব্দের দিক থেকে দুটোই দূরের।"
+          },
+          {
+            "en": "Where at-Tabari stood is described in two ways. Al-Qurtubi writes that at-Tabari chose Ibn Zayd's reading. Yet in at-Tabari's own text as read here, the sentence in his own voice gives the qinya reading; he then reports that some have said what we said, and Ibn Zayd's view comes last in his list with no word of preference. Ibn Kathir too counts him with Abu Salih. The mismatch is noted here and left as it stands.",
+            "bn": "তাবারী নিজে কোন দিকে ছিলেন, তা নিয়ে দুই রকম কথা পাওয়া যায়। কুরতুবী লেখেন, তাবারী ইবন যায়দের মতটিই বেছে নিয়েছেন। অথচ তাবারীর যে পাঠ এখানে পড়া হয়েছে, তাতে তাঁর নিজের কথায় আছে কিনয়ার ব্যাখ্যা। এরপর তিনি জানান, আমরা যা বললাম, কেউ কেউ তা-ই বলেছেন। ইবন যায়দের মত আসে তালিকার একেবারে শেষে, সেটিকে এগিয়ে রাখার কোনো কথা ছাড়াই। ইবন কাসীরও তাঁকে গোনেন আবু সালিহের পাশে। এ লেখা অমিলটা জানিয়ে রাখছে, মেটানোর চেষ্টা করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rich in Himself, Needed by All",
+          "bn": "তিনি অভাবহীন, সবাই তাঁর মুখাপেক্ষী"
+        },
+        "p": [
+          {
+            "en": "The other reading turns the first verb round. At-Tabari reports it from al-Mu'tamir ibn Sulayman, from his father, who said that Hadrami claimed it had been mentioned to him: aghna nafsahu, He sufficed Himself, and He made all creatures in need of Him. Al-Qurtubi gives the view to Sulayman at-Taymi, and Ibn Kathir to al-Hadrami ibn Lahiq. Read so, the verse speaks less of possessions than of the difference between the Lord and all He has made.",
+            "bn": "অন্য মতটি প্রথম ক্রিয়াকেই ঘুরিয়ে দেয়। তাবারী এটি আনেন মুতামির ইবন সুলাইমানের সূত্রে, তাঁর পিতা থেকে। পিতা বলেন, হাদরামীর দাবি, তাঁর কাছে এমন কথা বলা হয়েছে: আগনা নাফসাহূ, তিনি নিজেই নিজের জন্য যথেষ্ট, আর সব সৃষ্টিকে করেছেন তাঁর মুখাপেক্ষী। কুরতুবী মতটি দেন সুলাইমান তাইমীর নামে, ইবন কাসীর দেন হাদরামী ইবন লাহিকের নামে। এভাবে পড়লে আয়াতটি কারও ধনসম্পদের কথা তত বলে না, যতটা বলে রব আর তাঁর সব সৃষ্টির তফাতের কথা।"
+          },
+          {
+            "en": "Whether or not this verse says it, the Qur'an does. 35:15 tells all people that they are the ones in need of Allah, while Allah is the Free of need, the Praiseworthy; its own reflection follows that thought. Across every reading collected here, something does not change. Wealth that is kept, contentment, servants, children, much or little, a need that never ends: in each of them the doer is huwa, He. No commentator here reads the verse as someone making himself rich.",
+            "bn": "এ আয়াত কথাটা বলুক বা না বলুক, কুরআন তা বলে। ৩৫:১৫ সব মানুষকে জানায়, তোমরাই আল্লাহর মুখাপেক্ষী, আর আল্লাহ অভাবহীন, প্রশংসিত। ওই আয়াতের আলোচনায় কথাটা খোলা আছে। এখানে জড়ো করা সব ব্যাখ্যার মধ্যে একটা জিনিস কিন্তু বদলায় না। জমা থাকা সম্পদ, সন্তুষ্টি, খাদেম, সন্তান, বেশি বা কম, কিংবা শেষ না হওয়া মুখাপেক্ষিতা, সবখানেই কাজটা যাঁর, তিনি হুওয়া, তিনিই। মানুষ নিজেই নিজেকে ধনী করল, এখানকার কোনো তাফসীরকার আয়াতটি এভাবে পড়েননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Ladder for Ranking People",
+          "bn": "মানুষ মাপার মই নয়"
+        },
+        "p": [
+          {
+            "en": "No commentator here turns wealth into proof that a person is loved, or want into proof that he is not. Even the reading He made poor names something Allah does, not a fault in the person it reaches. 89:15 and 89:16 quote the human being who takes plenty for honour and tight provision for humiliation, and 89:17 answers: No! The reflection on 89:16 looks closely at that complaint, and that on 93:8 shows that want was never a fault.",
+            "bn": "সম্পদকে প্রিয় হওয়ার প্রমাণ বানাননি এখানকার কোনো তাফসীরকার, অভাবকেও বানাননি প্রিয় না হওয়ার প্রমাণ। যাঁরা অর্থ করেন 'গরিব করেছেন', তাঁরাও বলছেন আল্লাহর একটি কাজের কথা, গরিব মানুষটির কোনো দোষের কথা নয়। ৮৯:১৫ ও ৮৯:১৬ এমন মানুষের কথা শোনায়, যে প্রাচুর্যকে ভাবে সম্মান আর টানাটানিকে ভাবে অপমান। ৮৯:১৭ জবাব দেয়: কখনো নয়! ওই অভিযোগটির কথা খুঁটিয়ে বলা আছে ৮৯:১৬-এর আলোচনায়। আর অভাব যে কখনো দোষ ছিল না, তা আছে ৯৩:৮-এর আলোচনায়।"
+          },
+          {
+            "en": "So the verse gives no one leave to look down on a poor person, to call someone's hardship a punishment, or to hold a rich person's wealth against them; it licenses nothing against any living person or community. Nor is it a reason to keep the hand closed. In 36:47 disbelievers who are told to spend reply: should we feed one whom, if Allah had willed, He would have fed? The Qur'an quotes that as a refusal, not as wisdom; its own reflection takes it up. Joining the two verses is our step.",
+            "bn": "তাই এ আয়াত কাউকে গরিব মানুষকে ছোট করার অনুমতি দেয় না। কারও কষ্টকে শাস্তি বলার অনুমতিও দেয় না, সম্পদ আছে বলেই কাউকে দোষ দেওয়ার অনুমতিও নয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুরই অনুমতি দেয় না। হাত গুটিয়ে রাখার অজুহাতও এতে নেই। ৩৬:৪৭ আয়াতে কাফিরদের খরচ করতে বলা হলে তারা জবাব দেয়: আমরা কি এমন একজনকে খাওয়াব, আল্লাহ চাইলে যাকে নিজেই খাওয়াতেন? কুরআন কথাটি শুনিয়েছে না দেওয়ার ওজর হিসেবে, জ্ঞানের কথা হিসেবে নয়। ৩৬:৪৭-এর আলোচনায় তা বিস্তারিত আছে। দুই আয়াতের এই যোগসূত্র আমাদের।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a saying of the Prophet ﷺ or an occasion of revelation to this verse. One general narration, not tied to it, stands near the gloss of contentment. Al-Bukhari (6446) and Muslim (1051) record from Abu Hurayra (RA) that the Prophet ﷺ placed real wealth in the soul, not in the number of goods; the reflection on 93:8 quotes it. It does not settle what aqna means. Nor, we would add, does it tell someone in want to call the want contentment and keep silent about it.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস বা নাযিলের কোনো উপলক্ষ জোড়ে না। সন্তুষ্টির ব্যাখ্যাটির কাছাকাছি দাঁড়ায় একটি সাধারণ হাদীস, যা এ আয়াতের সঙ্গে বাঁধা নয়। আবু হুরায়রা (রাঃ) থেকে এটি এনেছেন বুখারী (৬৪৪৬) ও মুসলিম (১০৫১)। সেখানে নবী ﷺ আসল ধনের জায়গা দেখিয়েছেন মনের মধ্যে, জিনিসপত্রের সংখ্যায় নয়। পূর্ণ ভাষ্য ৯৩:৮-এর আলোচনায় উদ্ধৃত আছে। আকনার অর্থ কী, তার মীমাংসা হাদীসটি করে না। আমরা যোগ করি, অভাবে থাকা মানুষকে এটি বলে না যে অভাবকেই তুষ্টি নাম দিয়ে চুপ করে থাকতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From a Day's Work to Thanks",
+          "bn": "দিনের খাটুনি থেকে শুকরিয়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di explains aghna through ordinary life. Allah enriched His servants by making their livelihood easy for them: trades, kinds of earning, crafts and the rest. On his account, the shop and the workbench are how the verse's first verb reaches people. If so, looking for work, asking for a fair wage, or asking for help when means run out is no complaint against Him who enriches. That last step is ours, not as-Sa'di's; the reflection on 89:16 says something close to it.",
+            "bn": "সা'দী আগনা বোঝান রোজকার জীবন দিয়ে। আল্লাহ বান্দাদের অভাবমুক্ত করেছেন তাদের জীবিকা সহজ করে দিয়ে: ব্যবসা, নানা রকম উপার্জন, হাতের কাজ, এমন আরও অনেক কিছু। সা'দীর কথায় তাহলে আয়াতের প্রথম ক্রিয়াটি মানুষের কাছে পৌঁছায় দোকান আর কারখানার পথ ধরেও। তা-ই যদি হয়, তবে কাজ খোঁজা, ন্যায্য মজুরি চাওয়া, কিংবা হাত খালি হয়ে গেলে সাহায্য চাওয়া তাঁর বিরুদ্ধে কোনো অভিযোগ নয়, যিনি অভাবমুক্ত করেন। শেষের এই কথাটি আমাদের, সা'দীর নয়। এর কাছাকাছি কথা আছে ৮৯:১৬-এর আলোচনায়।"
+          },
+          {
+            "en": "Then he draws the conclusion. That all blessings are from Allah is one of His favours upon His servants, and this obliges them to thank Him and to worship Him alone, with no partner. To our reading, this leads towards the next verse and its worshipped star, which the reflection on 53:49 takes up: if everything people own and keep comes from one Giver, then their thanks and their worship have one address.",
+            "bn": "এরপর তিনি সিদ্ধান্তে আসেন। সব নেয়ামত যে আল্লাহর কাছ থেকেই, এটাও বান্দাদের উপর তাঁর এক নেয়ামত। আর এ কারণে বান্দাদের কর্তব্য তাঁর শুকরিয়া করা, কোনো শরিক ছাড়া একমাত্র তাঁরই ইবাদত করা। পরের আয়াতে আসে এক তারার নাম, কিছু মানুষ যার পূজা করত; সে কথা আছে ৫৩:৪৯-এর আলোচনায়। আমাদের পাঠে কথাটা সেদিকেই এগোয়। মানুষ যা কিছুর মালিক, যা কিছু ধরে রাখে, সবই যদি এক দাতার দেওয়া হয়, তবে শুকরিয়া আর ইবাদতের ঠিকানাও একটাই।"
+          },
+          {
+            "en": "The story of three men whom Allah tested, in al-Bukhari (3464), is told in the reflection on 2:263; it is general, not tied to this verse. When the man who had been blind is asked for a single sheep, he answers that he was poor and Allah enriched him, and the verb in the Arabic is the verb of this verse: aghnani. He then lets the traveller take what he wishes. Two questions stay with me. What has stayed with me so long that I no longer see it as given? And who is waiting for a share of it?",
+            "bn": "আল্লাহ তিনজন মানুষকে পরীক্ষা করেছিলেন। বুখারীর (৩৪৬৪) সেই ঘটনা বলা আছে ২:২৬৩-এর আলোচনায়। হাদীসটি সাধারণ, এ আয়াতের সঙ্গে বাঁধা নয়। একসময় যিনি অন্ধ ছিলেন, তাঁর কাছে একটি মাত্র ভেড়া চাওয়া হলে তিনি জবাবে বলেন, তিনি গরিব ছিলেন, আল্লাহ তাঁকে অভাবমুক্ত করেছেন। আরবিতে ক্রিয়াটি এ আয়াতেরই ক্রিয়া: আগনানী। এরপর তিনি মুসাফিরকে যা খুশি নিতে দেন। এ আয়াত থেকে দুটি প্রশ্ন আমার সঙ্গে থেকে যায়। কোন জিনিস এত দিন ধরে আমার কাছে আছে যে তা কারও দেওয়া, সে কথা আর মনেই পড়ে না? আর তার একটা ভাগের অপেক্ষায় কে বসে আছে?"
+          }
+        ]
+      }
+    ]
+  },
   "53:49": {
     "sections": [
       {

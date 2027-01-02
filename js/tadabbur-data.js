@@ -80717,6 +80717,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Say nothing about yourself to people that you could not say to Allah, for a word that satisfies them changes nothing before the One who knows what is hidden.",
     "lessonBn": "নিজের সম্পর্কে মানুষকে এমন কিছু বলবেন না, যা আল্লাহর সামনে বলতে পারবেন না। যে কথায় মানুষ সন্তুষ্ট হয়ে যায়, গোপন সবকিছু যিনি জানেন তাঁর কাছে তা কিছুই বদলায় না।"
+  },
+  "53:48": {
+    "reflectionEn": "Four words, and the second verb is one the Qur'an uses nowhere else. Some who explained it heard wealth that stays in the house. Some heard a heart pleased with what it was given, or servants, or children. Some heard the opposite: much for one person and little for another. Under every reading the doer is the same: it is He. So this verse is no ladder for ranking people. Plenty does not prove that I am loved, and want does not prove that someone else is not. It asks me to look at what is in my hands, at what has settled in my heart, even at what I still lack, and to remember whose giving I live by, and whom I should thank.",
+    "reflectionBn": "মাত্র চারটি শব্দ, আর দ্বিতীয় ক্রিয়াটি কুরআনে আর কোথাও আসেনি। যাঁরা এর ব্যাখ্যা করেছেন, তাঁদের কেউ শুনেছেন এমন সম্পদের কথা, যা ঘরে থেকে যায়। কেউ শুনেছেন পাওয়া জিনিসে খুশি এক মনের কথা, কেউ খাদেমের কথা, কেউ সন্তানের কথা। কেউ আবার শুনেছেন উল্টোটা: একজনকে বেশি, আরেকজনকে কম। যে অর্থই ধরি, কাজটা একজনেরই: তিনিই। তাই এ আয়াত মানুষকে উঁচু-নিচু সাজানোর মই নয়। আমার প্রাচুর্য প্রমাণ করে না যে আমি তাঁর প্রিয়, অন্যের অভাবও প্রমাণ করে না যে সে প্রিয় নয়। আয়াতটি আমাকে তাকাতে বলে নিজের হাতের দিকে, মনে যা থিতু হয়েছে তার দিকে, এমনকি যা এখনো পাইনি তার দিকেও। আর মনে করিয়ে দেয়, কার দানে বেঁচে আছি, শুকরিয়া কার পাওনা।",
+    "pointsEn": [
+      "What has stayed with me for so long that I have stopped noticing it was given?",
+      "When I last received more, did my heart grow more settled, or only my list of wants?",
+      "Have I ever read someone's poverty, or my own, as a sign that Allah was displeased?",
+      "When I speak about how I earned what I have, where in the story does Allah appear?",
+      "Who could be helped this week by something I am only keeping?"
+    ],
+    "pointsBn": [
+      "কোন জিনিসটা এত দিন ধরে আমার কাছে আছে যে তা কারও দেওয়া, সে কথা আর খেয়ালই হয় না?",
+      "শেষবার যখন বেশি কিছু পেয়েছি, তখন মনটা কি থিতু হয়েছে, নাকি শুধু চাওয়ার তালিকা লম্বা হয়েছে?",
+      "কারও অভাবকে, বা নিজের অভাবকে, আমি কি কখনো আল্লাহর অসন্তুষ্টির চিহ্ন বলে ধরে নিয়েছি?",
+      "যা আছে তা কীভাবে কামাই করেছি, সে গল্প বলার সময় আল্লাহর কথা কোন জায়গায় আসে?",
+      "যে জিনিস আমি শুধু জমিয়ে রেখেছি, তা দিয়ে এ সপ্তাহে কার উপকার হতে পারে?"
+    ],
+    "lessonEn": "Thank Allah for what you hold and turn to Him for what you lack; rank no one by wealth, and let something of what has stayed with you reach someone else.",
+    "lessonBn": "যা আছে তার জন্য আল্লাহর শুকরিয়া করুন, যা নেই তার জন্য তাঁর কাছে চান। সম্পদ দিয়ে কাউকে মাপবেন না, আর যা আপনার কাছে রয়ে গেছে তার কিছুটা অন্যের হাতেও পৌঁছে দিন।"
   }
 };
 
