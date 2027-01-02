@@ -83315,6 +83315,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Garden's cups are filled from a source that never runs dry; hold back from what Allah has forbidden now, and be the one who carries water to others.",
     "lessonBn": "জান্নাতের পেয়ালা ভরে এমন উৎস থেকে, যা কখনো শুকায় না। আল্লাহ এখন যা হারাম করেছেন তা থেকে হাত গুটিয়ে রাখুন, আর অন্যের কাছে পানি পৌঁছে দেওয়ার মানুষটি হয়ে উঠুন।"
+  },
+  "18:59": {
+    "reflectionEn": "The verse points at towns that are no longer there. It names none of them. It tells me what they did, they wronged, and that their end had a time set for it. I have a set time of my own, and I do not know its length. I can turn these ruins into a story about other people, far away and long ago. Or I can ask what in my own life has been going on for too long: a right I am holding back, a habit I keep excusing. I cannot read my own appointed hour. But I can read today, and today is still open. A wrong that is stopped and repented of is no longer running toward its end.",
+    "reflectionBn": "আয়াতটি আঙুল তুলে দেখায় এমন কিছু জনপদ, যেগুলো আর নেই। একটিরও নাম বলে না। শুধু বলে তারা কী করেছিল, জুলুম করেছিল, আর তাদের শেষের একটা সময় ঠিক করা ছিল। আমার জন্যও একটা সময় ঠিক করা আছে, তার কতটুকু বাকি আমি জানি না। এই ধ্বংসস্তূপকে আমি বহু দূরের, বহু আগের অন্য মানুষের গল্প বানিয়ে রাখতে পারি। আবার নিজেকে জিজ্ঞেসও করতে পারি, আমার জীবনে কোন জিনিসটা বড্ড বেশি দিন ধরে চলছে: কারও আটকে রাখা হক, নাকি এমন অভ্যাস যার জন্য রোজ অজুহাত খুঁজি? নিজের নির্ধারিত সময় আমি পড়তে পারি না। কিন্তু আজকের দিনটা তো সামনে, আর আজ এখনো খোলা। যে অন্যায় থামিয়ে তওবা করা হয়েছে, তা আর নিজের পরিণতির দিকে ছুটে চলে না।",
+    "pointsEn": [
+      "What wrong in my life has gone on so long that I have stopped calling it wrong?",
+      "Whose right am I still holding back, and what would it take to return it this week?",
+      "When I hear of people who were ruined, do I look for myself in the story or only for others?",
+      "When disaster strikes a place today, is my first thought to explain it or to help?",
+      "If I treated today as time given to me for turning back, what would I do before I sleep?"
+    ],
+    "pointsBn": [
+      "আমার জীবনে কোন অন্যায়টা এত দিন ধরে চলছে যে তাকে আর অন্যায় বলেই মনে হয় না?",
+      "কার হক আমি এখনো আটকে রেখেছি? এ সপ্তাহেই তা ফিরিয়ে দিতে কী করতে হবে?",
+      "ধ্বংস হয়ে যাওয়া মানুষের কথা শুনলে আমি কি সেখানে নিজেকে খুঁজি, নাকি শুধু অন্যদের?",
+      "আজ কোথাও দুর্যোগ এলে আমার মনে আগে কী আসে: তার ব্যাখ্যা দেওয়া, নাকি পাশে দাঁড়ানো?",
+      "আজকের দিনটা আমাকে ফিরে আসার জন্যই দেওয়া হয়েছে, এ কথা মনে রাখলে ঘুমানোর আগে আমি কী করতাম?"
+    ],
+    "lessonEn": "Do not let a wrong run on because nothing has happened yet. Its time is set and unknown to you, but today is open: stop, put it right and turn back to Allah.",
+    "lessonBn": "এখনো কিছু ঘটেনি বলে কোনো অন্যায়কে চলতে দেবেন না। তার সময় ঠিক করা আছে, শুধু আপনার জানা নেই। আজকের দিনটা এখনো খোলা, তাই থামুন, শুধরে নিন, আল্লাহর দিকে ফিরে আসুন।"
   }
 };
 

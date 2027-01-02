@@ -7239,6 +7239,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:59": {
+    "sections": [
+      {
+        "h": {
+          "en": "Set Beside the Delay",
+          "bn": "দেরির পাশে এক উদাহরণ"
+        },
+        "p": [
+          {
+            "en": "Wa-tilka al-qura ahlaknahum lamma zalamu: and those towns, We destroyed them when they did wrong. Wa-ja'alna li-mahlikihim maw'ida: and We set for their destruction an appointed time. In Arabic the verse is eight words. It follows 18:58, where people who had earned punishment were not hurried to it, and where the Lord is named the Forgiving. This verse turns to people whose time had already run out. None of the commentaries read here attaches a hadith to the verse or names an occasion for its coming down.",
+            "bn": "ওয়া তিলকাল কুরা আহলাকনাহুম লাম্মা যালামূ: আর ওই জনপদগুলো, তারা যখন জুলুম করল, আমি তাদের ধ্বংস করে দিলাম। ওয়া জাআলনা লিমাহলিকিহিম মাওইদা: আর তাদের ধ্বংসের জন্য আমি এক সময় ঠিক করে রেখেছিলাম। আরবিতে আয়াতটিতে আটটি শব্দ। এর আগের আয়াত ১৮:৫৮। সেখানে শাস্তি যাদের পাওনা ছিল, তাদের উপর তা তাড়াতাড়ি পাঠানো হয়নি, আর রবের নাম এসেছে ক্ষমাশীল। এ আয়াত বলে এমন মানুষের কথা, যাদের সময় তত দিনে ফুরিয়ে গেছে। এখানে যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি, নাযিলের কোনো উপলক্ষও বলেনি।"
+          },
+          {
+            "en": "Ibn 'Ashur explains the step from one verse to the next. People had been deceived by the lateness of the punishment and supposed that they had slipped past it. Once that idea was taken from them, he says, an example was set: the people of earlier towns, whose punishment was put off for a while and who in the end did not escape it. Before going on: these are towns of the past, and the verse licenses nothing against any living person or community. Nobody may use it, or this article, to call a disaster of our own day a punishment.",
+            "bn": "এক আয়াত থেকে আরেক আয়াতে আসার পথটা ইবন আশূর বুঝিয়ে দেন। আযাব আসতে দেরি হচ্ছে দেখে লোকে ধোঁকায় পড়েছিল, ভেবেছিল তারা পার পেয়ে গেছে। সে ধারণা ভেঙে দেওয়ার পর তাদের সামনে একটা উদাহরণ রাখা হলো: আগের যুগের জনপদের মানুষ। তাদের আযাবও কিছুকাল পেছানো হয়েছিল, কিন্তু শেষ পর্যন্ত তারা রেহাই পায়নি। এগোনোর আগে একটা কথা: এগুলো অতীতের জনপদ, আর কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আমাদের সময়ের কোনো দুর্যোগকে শাস্তি বলার জন্য এ আয়াত বা এ লেখা কেউ কাজে লাগাতে পারেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pointing at Places Gone",
+          "bn": "যা নেই, তার দিকে ইশারা"
+        },
+        "p": [
+          {
+            "en": "The verse opens by pointing: tilka, those. But the ruined towns were not standing in front of the listeners. Ibn 'Ashur says the word points to something held in the mind. The Arabs knew the dwellings of 'Ad, Thamud and Madyan, and they used to hear of the people of Lut (AS) and the people of Pharaoh, so the towns were as good as present when they were pointed to. Al-Alusi puts it briefly: because the listeners knew of them, the towns are treated like something seen.",
+            "bn": "আয়াতের শুরুতেই ইশারা: তিলকা, ওইগুলো। অথচ ধ্বংস হওয়া জনপদগুলো তো শ্রোতাদের চোখের সামনে ছিল না। ইবন আশূর বলেন, ইশারাটা মনে থাকা জিনিসের দিকে। আদ, সামূদ আর মাদইয়ানের বসতি আরবদের চেনা ছিল। লূত (আঃ)-এর জাতি আর ফেরাউনের জাতির কথাও তারা শুনত। তাই ইশারা করার সময় জনপদগুলো যেন সামনেই হাজির। আলূসী কথাটা সংক্ষেপে বলেন: শ্রোতারা এগুলোর কথা জানত, তাই এগুলোকে চোখে দেখা জিনিসের মতোই ধরা হয়েছে।"
+          },
+          {
+            "en": "Why point at all? So that they would take heed, say az-Zamakhshari and ar-Razi. Abu Hayyan has in mind towns that neighboured the people of Makkah and the Arabs, and al-Muyassar writes: the towns near you. Al-Qurtubi hears the word reaching back to what has been told: those towns whose news We have related to you. By our count the phrase tilka al-qura, those towns, comes in only one other verse, 7:101, and there too the words that follow speak of relating their news.",
+            "bn": "কিন্তু ইশারা কেন? যাতে তারা শিক্ষা নেয়, বলেন যামাখশারী ও রাযী। আবু হাইয়ানের মতে, মক্কাবাসী ও আরবদের আশপাশের জনপদগুলোর কথাই বলা হচ্ছে। মুয়াসসারও লেখে: তোমাদের কাছের জনপদগুলো। কুরতুবী শব্দটিতে শোনেন আগে বলা কাহিনির দিকে ফিরে তাকানো: ওই সব জনপদ, যাদের খবর আমি আপনাকে শুনিয়েছি। আমাদের গণনায় তিলকাল কুরা কথাটা আর একটিমাত্র আয়াতে আছে, ৭:১০১। সেখানেও ঠিক পরেই আসে তাদের খবর শোনানোর কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Several Lists, No Map",
+          "bn": "তালিকা কয়েকটি, মানচিত্র নেই"
+        },
+        "p": [
+          {
+            "en": "Which towns are they? The commentators answer with lists, and the lists are not the same. At-Tabari names 'Ad, Thamud and the companions of the thicket. Al-Qurtubi gives towns such as those of 'Ad, Thamud, Madyan and the people of Lut (AS). Al-Baghawi begins earlier, with the people of Nuh (AS), then 'Ad, Thamud, the people of Lut, and others. Al-Muyassar goes by the prophets: the towns of the peoples of Hud, Salih, Lut and Shu'ayb (AS).",
+            "bn": "কোন জনপদ এগুলো? তাফসীরকারেরা জবাব দেন তালিকা দিয়ে, আর তালিকাগুলো এক নয়। তাবারী বলেন আদ, সামূদ ও আইকাবাসীর কথা। কুরতুবী উদাহরণ দেন আদ, সামূদ, মাদইয়ান আর লূত (আঃ)-এর জাতির জনপদের। বাগাভী শুরু করেন আরও আগে থেকে: নূহ (আঃ)-এর জাতি, তারপর আদ, সামূদ, লূতের জাতি ও অন্যরা। মুয়াসসার চেনায় নবীদের নামে: হূদ, সালিহ, লূত ও শুআইব (আঃ)-এর জাতির জনপদ।"
+          },
+          {
+            "en": "Several of them add such as, or and others, so these read as examples and not as a closed list. Ibn Kathir gives no names at all; he speaks of nations gone by and generations past. The verse itself has neither a name nor a place. The stories are told elsewhere in the Qur'an, and the reflection on 7:101 gathers five of them. Our own remark is that this silence moves the weight. What is kept in view is not who these people were, but what they did and that a time was set.",
+            "bn": "কয়েকজন সঙ্গে জুড়ে দেন 'যেমন' বা 'ও অন্যরা'। তাই এগুলো উদাহরণ, পুরো তালিকা নয়। ইবন কাসীর কোনো নামই নেন না, বলেন বিগত জাতি আর পার হয়ে যাওয়া প্রজন্মের কথা। আয়াতেও কোনো নাম নেই, কোনো জায়গার কথাও নেই। কাহিনিগুলো কুরআনের অন্য জায়গায় আছে, ৭:১০১ আয়াতের আলোচনায় তার পাঁচটি একসঙ্গে এসেছে। আমাদের নিজেদের কথা হলো, এই নীরবতা নজরটা সরিয়ে দেয়। তারা কারা ছিল সেটা নয়, সামনে থাকে তারা কী করেছিল, আর তাদের জন্য যে একটা সময় ঠিক করা ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Towns, and Then Them",
+          "bn": "জনপদ বলে, তারপর 'তাদের'"
+        },
+        "p": [
+          {
+            "en": "The Arabic makes a small turn in its first three words. After those towns one expects We destroyed it, the form used for things. The verse says ahlaknahum, We destroyed them, the form used for people. At-Tabari explains that the ruin came down on the people of the towns, so the sentence goes back to the meaning and not to the outward word. Ibn 'Atiyya supplies the missing word: the people of the towns.",
+            "bn": "আরবিতে প্রথম তিনটি শব্দের মধ্যেই ছোট্ট একটা বাঁক আছে। 'ওই জনপদগুলো' বলার পর আশা করা যায়, বলা হবে 'সেগুলো ধ্বংস করেছি', জিনিসের বেলায় যেমন বলে। আয়াত বলে আহলাকনাহুম, আমি তাদের ধ্বংস করেছি, মানুষের বেলায় যেমন বলে। তাবারী বোঝান, ধ্বংস নেমেছিল জনপদের মানুষের উপর। তাই বাক্যটা শব্দের বাইরের রূপের দিকে না গিয়ে ফিরে গেছে অর্থের দিকে। ইবন আতিয়্যা উহ্য শব্দটা বসিয়ে দেন: জনপদের অধিবাসী।"
+          },
+          {
+            "en": "At-Tabari also passes on two explanations from scholars he does not name. One, a grammarian of Basra, compares ask the town in 12:82, where its people are meant. Another says that a town stands in the place of its people, so that speech may return to them at one time and to it at another. The reflection on 21:6 takes up the other pattern, where the town itself is destroyed. Our own remark: the verse points at places, yet its grammar goes looking for the people who lived in them.",
+            "bn": "নাম না নিয়ে তাবারী আরও দুটি ব্যাখ্যা শোনান। একটি বসরার এক ব্যাকরণবিদের। তিনি ১২:৮২ আয়াতের 'জনপদকে জিজ্ঞেস করুন' কথাটার সঙ্গে মেলান, সেখানেও জনপদ মানে তার মানুষ। আরেকজন বলেন, জনপদ তার বাসিন্দাদের জায়গায় বসে। তাই কথা কখনো মানুষের দিকে ফেরে, কখনো জনপদের দিকে। কথার অন্য ধরনটা, যেখানে খোদ জনপদ ধ্বংসের কথা আছে, তা আছে ২১:৬ আয়াতের আলোচনায়। আমাদের নিজেদের কথা: আয়াতটি ইশারা করে জায়গার দিকে, অথচ তার ভাষা খুঁজে ফেরে সেখানকার মানুষকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When, and Also Because",
+          "bn": "যখন, আবার সেই কারণেও"
+        },
+        "p": [
+          {
+            "en": "Lamma zalamu: when they did wrong. What was the wrong? At-Tabari says they disbelieved in Allah and His signs, Ibn Kathir speaks of disbelief and stubbornness, and Ibn 'Ashur of setting up partners with Allah and calling the messengers liars. Abu as-Su'ud notices that the verse does not say whom they wronged. That may be to leave the wrong general, he says, or because the point is simply that they did wrong. As-Sa'di guards the other side in a few words: by their wrong, not by any wrong from Us.",
+            "bn": "লাম্মা যালামূ: যখন তারা জুলুম করল। জুলুমটা কী ছিল? তাবারী বলেন, তারা আল্লাহ ও তাঁর আয়াতগুলো অস্বীকার করেছিল। ইবন কাসীর বলেন কুফর আর একগুঁয়েমির কথা। ইবন আশূর বলেন শিরক আর রাসূলদের মিথ্যাবাদী বলা। আবুস সুঊদ খেয়াল করেন, তারা কার উপর জুলুম করল আয়াত তা বলে না। হতে পারে জুলুমকে ব্যাপক রাখার জন্য, কিংবা কথাটা শুধু এটুকুই যে তারা জুলুম করেছিল। সা'দী অল্প কথায় অন্য দিকটা পাহারা দেন: তাদের জুলুমের কারণে, আমার পক্ষ থেকে কোনো জুলুমে নয়।"
+          },
+          {
+            "en": "Does lamma give only the time? Abu Hayyan says the phrase lets us know the cause of the destruction, which is the wrong, and he hears in it a warning against wrongdoing. Al-Alusi and Abu as-Su'ud add that no single moment is meant, but a long stretch, from the beginning of the wrong to its end. Al-Biqa'i allows two senses. Either their destruction was decreed when they first did wrong, or it came about in fact only later, after they had been given time and the wrong had reached its limit.",
+            "bn": "লাম্মা কি শুধু সময় বোঝায়? আবু হাইয়ান বলেন, কথাটা ধ্বংসের কারণও জানিয়ে দেয়, আর সে কারণ জুলুম। এর মধ্যে তিনি জুলুমের বিরুদ্ধে সতর্কবাণী শোনেন। আলূসী ও আবুস সুঊদ যোগ করেন, এখানে কোনো একটা মুহূর্তের কথা হচ্ছে না। লম্বা এক সময়ের কথা হচ্ছে, জুলুমের শুরু থেকে শেষ পর্যন্ত। বিকাঈ দুটি অর্থের জায়গা রাখেন। হয় জুলুমের শুরুতেই তাদের ধ্বংসের ফয়সালা হয়েছিল, নয়তো ধ্বংস বাস্তবে এসেছিল পরে, তাদের সময় দেওয়ার পর, জুলুম যখন চূড়ায় পৌঁছেছে।"
+          },
+          {
+            "en": "Al-Mawardi lists two explanations and names nobody for either. In the first, they were destroyed by the punishment because they did wrong by disbelief. In the second, they were destroyed by being left to their own bad management, because they did wrong by giving up gratitude. The other commentaries read here do not mention the second, so it stands as his report alone. As we understand it, their own way of running things became their ruin. It is said of those towns, and it is no measure for a people in trouble today.",
+            "bn": "মাওয়ার্দী দুটি ব্যাখ্যা দেন, কোনোটির সঙ্গেই কারও নাম বলেন না। প্রথমটিতে তারা কুফর করে জুলুম করেছিল, তাই আযাব দিয়ে তাদের ধ্বংস করা হয়। দ্বিতীয়টিতে তারা শোকর ছেড়ে দিয়ে জুলুম করেছিল, তাই তাদের ছেড়ে দেওয়া হয় নিজেদেরই মন্দ পরিচালনার হাতে, আর সেটাই তাদের ধ্বংস করে। এখানে পড়া অন্য তাফসীরগুলোতে দ্বিতীয় কথাটা নেই, তাই এটি শুধু তাঁর বর্ণনা হিসেবেই রইল। আমরা যা বুঝি: নিজেদের কাজকর্ম তারা যেভাবে চালাত, সেটাই তাদের ধ্বংস ডেকে আনে। কথাটা ওই জনপদগুলো নিয়ে, আজ বিপদে থাকা কোনো জাতিকে মাপার মাপকাঠি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Muhlak, Mahlak and Mahlik",
+          "bn": "মুহলাক, মাহলাক ও মাহলিক"
+        },
+        "p": [
+          {
+            "en": "The word for their destruction is recited in three ways. Most reciters read li-muhlakihim, with u after the m and a after the l. Abu Bakr, from 'Asim, reads li-mahlakihim, with a in both places. Hafs, also from 'Asim, reads li-mahlikihim, with a and then i, and that is the form given at the head of this reflection. Ibn 'Ashur, Ibn al-Jawzi and as-Samarqandi set out all three.",
+            "bn": "ধ্বংসের শব্দটা তিনভাবে তিলাওয়াত করা হয়। বেশির ভাগ কারী পড়েন লিমুহলাকিহিম, মীমে পেশ আর লামে যবর। আসিম থেকে আবু বকর পড়েন লিমাহলাকিহিম, দুই জায়গাতেই যবর। আসিম থেকেই হাফস পড়েন লিমাহলিকিহিম, মীমে যবর আর লামে যের। এ আলোচনার শুরুতে এই রূপটাই দেওয়া আছে। ইবন আশূর, ইবনুল জাওযী ও সামারকান্দী তিনটিই উল্লেখ করেন।"
+          },
+          {
+            "en": "At-Tabari mentions two of them, muhlak and mahlak, and prefers the first. He gives two reasons: the reciters whose agreement he counts as proof are united on it, and the verse has just said ahlaknahum, We destroyed them, so a noun from that same verb is the better fit. Al-Qurtubi passes on, through an-Nahhas, that al-Kisa'i found mahlik dearer to him, because it comes from halaka, to perish. These are two scholars' preferences. All three readings are recited, and this article does not choose between them.",
+            "bn": "তাবারী এর দুটির কথা বলেন, মুহলাক আর মাহলাক, এবং প্রথমটিকে এগিয়ে রাখেন। কারণ দেখান দুটি। যেসব কারীর ঐকমত্যকে তিনি দলিল ধরেন, তাঁরা এতে একমত। আর আয়াত একটু আগেই বলেছে আহলাকনাহুম, আমি তাদের ধ্বংস করেছি, তাই একই ক্রিয়া থেকে আসা বিশেষ্যই এখানে বেশি মানায়। কুরতুবী নাহহাসের সূত্রে জানান, কিসাঈর কাছে মাহলিক বেশি প্রিয় ছিল, কারণ তা এসেছে হালাকা থেকে, মানে ধ্বংস হওয়া। এগুলো দুজন আলেমের পছন্দের কথা। তিনটি পাঠই তিলাওয়াত করা হয়, আর এ আলোচনা তার কোনো একটিকে বেছে নেয় না।"
+          },
+          {
+            "en": "Do they differ in sense? Ibn 'Ashur explains muhlak as destroying, what was done to them, and mahlak as perishing, what became of them. Over mahlik the scholars divide. Ibn 'Ashur and Ibn al-Jawzi take it as the time of their ruin, while Ibn 'Atiyya and Abu Hayyan take it as the perishing itself. Yet as-Samarqandi, once he has listed the three, says that the meaning of all of it is one. Whichever is recited, we may add, the sentence still says that the end had a time.",
+            "bn": "অর্থে কি তফাত হয়? ইবন আশূরের ব্যাখ্যায় মুহলাক মানে ধ্বংস করা, তাদের সঙ্গে যা করা হলো। আর মাহলাক মানে ধ্বংস হওয়া, তাদের যা হলো। মাহলিক নিয়ে আলেমরা দুই ভাগ। ইবন আশূর ও ইবনুল জাওযী একে ধরেন তাদের ধ্বংসের সময় অর্থে। ইবন আতিয়্যা ও আবু হাইয়ান ধরেন খোদ ধ্বংস হওয়া অর্থে। তবে সামারকান্দী তিনটি পাঠ বলার পর জানান, সবগুলোর অর্থ একই। আমরা এটুকু যোগ করতে পারি: যেভাবেই পড়া হোক, বাক্যটা এ কথাই বলে যে সেই শেষের একটা সময় ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Lengthened Nor Shortened",
+          "bn": "বাড়েও না, কমেও না"
+        },
+        "p": [
+          {
+            "en": "Maw'id: an appointed time. Mujahid explains it in one word, ajal, a term. At-Tabari fills it out: a fixed time and a term, and when they reached it a punishment came to them. For Ibn Kathir it is a known period that is neither lengthened nor shortened. For as-Sa'di it is a measured time which they do not get ahead of and do not fall behind.",
+            "bn": "মাওইদ: ঠিক করা সময়। মুজাহিদ একটি শব্দে বোঝান, আজাল, মানে মেয়াদ। তাবারী কথাটা খুলে বলেন: এক নির্দিষ্ট সময় ও মেয়াদ, সেখানে পৌঁছাতেই তাদের উপর আযাব এসে গেল। ইবন কাসীরের কথায় এ এক জানা মেয়াদ, যা বাড়েও না, কমেও না। সা'দীর কথায় এ মাপা সময়, তারা তার আগেও যেতে পারে না, পিছিয়েও থাকতে পারে না।"
+          },
+          {
+            "en": "Why set a time at all? Ar-Razi has an answer. Their destruction was hastened, he says, and even so a time was set for it, so that they would be nearer to repentance. In his reading, then, the appointment was also an opening. The reflection on 18:58 finds the same opening in the delay there: time given for turning back.",
+            "bn": "কিন্তু সময় ঠিক করা হলো কেন? রাযীর একটা জবাব আছে। তিনি বলেন, তাদের ধ্বংস তাড়াতাড়িই আনা হয়েছিল, তবু তার জন্য একটা সময় রাখা হয়, যাতে তারা তওবার আরও কাছে আসে। তাঁর পাঠে সেই নির্ধারিত সময় তাই একটা খোলা জায়গাও ছিল। ১৮:৫৮ আয়াতের আলোচনায় সেখানকার দেরিতেও এই একই সুযোগ দেখা যায়: ফিরে আসার জন্য দেওয়া সময়।"
+          },
+          {
+            "en": "What of the first listeners? In the same way, at-Tabari explains, a time has been set for these idolaters of your people who will never believe in you. Ibn Kathir hears the warning: you are not dearer to Us than they were. Az-Zamakhshari, ar-Razi and an-Nasafi name the day of Badr as the time set for the people of Makkah. Al-Baydawi gives the purpose: let them learn from those towns and not be deceived because the punishment is late. The reflection on 18:58 sets out the views on which day is meant there.",
+            "bn": "আর প্রথম শ্রোতারা? তাবারী বোঝান, আপনার জাতির যে মুশরিকরা কখনো আপনার উপর ঈমান আনবে না, তাদের জন্যও একইভাবে একটা সময় ঠিক করা হয়েছে। ইবন কাসীর শোনেন সতর্কবাণী: তোমরা আমার কাছে তাদের চেয়ে বেশি প্রিয় নও। মক্কাবাসীর জন্য ঠিক করা সময় হিসেবে যামাখশারী, রাযী ও নাসাফী বলেন বদরের দিনের কথা। বায়যাবী উদ্দেশ্যটা বলেন: তারা যেন ওই জনপদগুলো থেকে শেখে, আযাব আসতে দেরি দেখে যেন ধোঁকায় না পড়ে। ১৮:৫৮ আয়াতে কোন দিনের কথা বলা হয়েছে, সে নিয়ে মতগুলো আছে ওই আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "We Cannot Date Anyone",
+          "bn": "কারও দিনক্ষণ আমাদের জানা নেই"
+        },
+        "p": [
+          {
+            "en": "What was said at the start needs saying again, more fully. Allah destroyed those towns of the past for the wrong they did, and the verse warned people in Makkah who were denying His Messenger ﷺ. It gives nobody a reason for harm or contempt, and nobody may announce that another's time has come. Setting that time is His act alone. When a flood, an earthquake, an illness or a war strikes today, nobody among us has been told why. The people it strikes need shelter, care and prayer, not an explanation taken from this verse.",
+            "bn": "শুরুতে যা বলা হয়েছে, তা আবার একটু খুলে বলা দরকার। অতীতের সেই জনপদগুলোকে আল্লাহ ধ্বংস করেছিলেন তাদের জুলুমের কারণে। আর এ সতর্কবাণী ছিল মক্কার সেই লোকদের জন্য, যারা তাঁর রাসূল ﷺ-কে অস্বীকার করছিল। এ আয়াত কাউকে ক্ষতি বা ঘৃণা করার কোনো কারণ দেয় না, আর অন্য কারও সময় এসে গেছে, এ ঘোষণাও কেউ দিতে পারেন না। সেই সময় ঠিক করা একমাত্র তাঁরই কাজ। আজ কোথাও বন্যা, ভূমিকম্প, রোগ বা যুদ্ধ এলে কেন এল, তা আমাদের কাউকে জানানো হয়নি। বিপদে পড়া মানুষের দরকার আশ্রয়, যত্ন আর দোয়া, এ আয়াত থেকে টানা কোনো ব্যাখ্যা নয়।"
+          },
+          {
+            "en": "Someone who has lost family in a disaster may find this verse painful to read. It is not speaking of them. It speaks of peoples whose story Allah Himself has told. And even such ruins were no place for pride. Sahih al-Bukhari (3380), from 'Abdullah ibn 'Umar (RA), in a narration not attached to this verse, tells how the Prophet ﷺ passed by al-Hijr and said that the dwellings of those who had wronged themselves were not to be entered except in tears. The reflection on 11:67 gives the wording.",
+            "bn": "দুর্যোগে যিনি আপনজন হারিয়েছেন, এ আয়াত পড়তে তাঁর কষ্ট হতে পারে। আয়াতটি তাঁদের কথা বলছে না। বলছে এমন জাতির কথা, যাদের কাহিনি আল্লাহ নিজে জানিয়েছেন। আর সেই ধ্বংসস্তূপও গর্ব করার জায়গা ছিল না। সহীহ বুখারীতে (৩৩৮০) আবদুল্লাহ ইবন উমর (রাঃ)-এর একটি বর্ণনা আছে, এ আয়াতের সঙ্গে তা যুক্ত নয়। তাতে আছে, নবী ﷺ হিজর এলাকা পার হওয়ার সময় বলেছিলেন, যারা নিজেদের উপর জুলুম করেছে তাদের বসতিতে কান্না ছাড়া ঢোকা যাবে না। পুরো কথাটা আছে ১১:৬৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Next Appointment Is a Meeting",
+          "bn": "পরের নির্ধারিত সময় এক সাক্ষাতের"
+        },
+        "p": [
+          {
+            "en": "Abu as-Su'ud notices what comes next. The surah has just shown that every nation has an appointment, and 18:60 opens the story of Musa (AS), which has an appointment of its own: a meeting. Perhaps, he says, that is part of why the story is recalled at this point. Set side by side, and this is our own observation, one verse has a time fixed for an end, and the next opens a prophet's journey towards knowledge.",
+            "bn": "এরপর কী আসছে, আবুস সুঊদ তা খেয়াল করেন। সূরা এইমাত্র দেখাল, প্রত্যেক জাতির এক নির্ধারিত সময় আছে। আর ১৮:৬০ আয়াতে শুরু হয় মূসা (আঃ)-এর কাহিনি, তাতেও আছে এক নির্ধারিত সময়, তবে সাক্ষাতের। তিনি বলেন, হয়তো এ কারণেও কাহিনিটি এখানে মনে করানো হয়েছে। পাশাপাশি রাখলে আমাদের চোখে পড়ে: এক আয়াতে একটা শেষের সময় ঠিক করা, আর পরের আয়াতে শুরু হয় জ্ঞানের দিকে একজন নবীর সফর।"
+          },
+          {
+            "en": "This last part is our own reflection. I do not know what has been set for me, or when. What I do have is today, and nothing in it has closed. The towns are remembered for a wrong that went on until its time ran out. A wrong of mine can be stopped tonight. I can return what I took, say the apology I have been putting off, and ask Allah's forgiveness in my own plain words. If a set time can bring people nearer to repentance, as ar-Razi says, then the hour I am in can do that for me.",
+            "bn": "এই শেষ অংশটুকু আমাদের নিজেদের ভাবনা। আমার জন্য কী ঠিক করা আছে, কখন, আমি জানি না। হাতে আছে আজকের দিনটা, আর তার কোনো দরজাই এখনো বন্ধ হয়নি। জনপদগুলোকে মনে রাখা হয়েছে এমন এক জুলুমের জন্য, যা সময় ফুরানো পর্যন্ত চলেছিল। আমার অন্যায়টা আজ রাতেই থামতে পারে। যা নিয়েছি তা ফিরিয়ে দিতে পারি, যে মাফ চাওয়া পিছিয়ে রেখেছি তা চেয়ে নিতে পারি, নিজের সাদামাটা ভাষায় আল্লাহর কাছে ক্ষমা চাইতে পারি। রাযী যেমন বলেন, ঠিক করা সময় যদি মানুষকে তওবার কাছে আনতে পারে, তবে যে সময়টুকুতে আমি আছি, তা আমার জন্যও সে কাজ করতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "18:60": {
     "sections": [
       {
