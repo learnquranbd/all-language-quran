@@ -927,6 +927,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "86:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words for a Day",
+          "bn": "তিন শব্দে একটি দিন"
+        },
+        "p": [
+          {
+            "en": "Yawma tubla s-sara'ir: the Day the secrets are put to the test. The verse is only three Arabic words, and it comes straight after 86:8, where Allah is able to bring man back. Ma'arif al-Qur'an takes the words singly: tubla literally means to test or examine, and sara'ir means secrets. Al-Baghawi says plainly which day is meant, the Day of Resurrection. How at-Tabari used this verse to choose among the meanings given for 86:8 is told in the reflection on that verse.",
+            "bn": "ইয়াওমা তুবলাস সারাইর: যেদিন গোপন বিষয়গুলো যাচাই হবে। আয়াতটিতে মাত্র তিনটি আরবি শব্দ। ঠিক আগের আয়াত, ৮৬:৮, বলেছে আল্লাহ মানুষকে ফিরিয়ে আনতে সক্ষম। মাআরিফুল কুরআন শব্দ দুটির অর্থ আলাদা করে দেয়: তুবলা মানে পরীক্ষা বা যাচাই করা, আর সারাইর মানে গোপন বিষয়। কোন দিনের কথা, বাগাভী তা সোজাসুজি বলে দেন: কিয়ামতের দিন। ৮৬:৮ আয়াতের নানা অর্থের মধ্য থেকে একটি বেছে নিতে তাবারী এ আয়াতকে কীভাবে কাজে লাগিয়েছেন, সে কথা ওই আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "Al-Qurtubi begins with a question of grammar that touches the meaning: what does the word yawma, on the Day, hang upon? For those who read 86:8 as the raising of man, he says, it hangs on la-qadir, able: He is able to do it on that Day. For the other readings, such as the drop of fluid being sent back, a hidden verb has to be supplied, because those readings speak of something in this world. So on the first view our three words complete the sentence before them, and on the others they lean on a verb left unsaid.",
+            "bn": "কুরতুবী শুরু করেন ব্যাকরণের এমন এক প্রশ্ন দিয়ে, যা অর্থকেও ছুঁয়ে যায়: ইয়াওমা, অর্থাৎ 'যেদিন', শব্দটি কার সঙ্গে জুড়ে আছে? যাঁরা ৮৬:৮ আয়াতে মানুষের পুনরুত্থান বোঝেন, তাঁদের মতে এটি জুড়ে আছে লাকাদির, অর্থাৎ 'সক্ষম' শব্দের সঙ্গে: সেদিন তিনি তা করতে সক্ষম। অন্য অর্থগুলোতে, যেমন পানির ফোঁটাকে ফিরিয়ে দেওয়া, একটি উহ্য ক্রিয়া ধরে নিতে হয়। কারণ সেসব অর্থ দুনিয়ার ব্যাপার নিয়ে। তাহলে প্রথম মতে আমাদের তিনটি শব্দ আগের বাক্যকে পূর্ণ করে, আর অন্য মতগুলোতে ভর দেয় না-বলা এক ক্রিয়ার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tested, Known, or Brought Out",
+          "bn": "যাচাই, চেনা, নাকি প্রকাশ"
+        },
+        "p": [
+          {
+            "en": "What is done to the secrets? The first answer is that they are tested. At-Tabari explains tubla as tukhtabar, they are tried, and carries the same single word from Sufyan; from Qatada he has that these secrets will be tested. Al-Baghawi gives that sense from Qatada and Muqatil, al-Qurtubi opens with two verbs for it, tumtahan and tukhtabar, and as-Sa'di has it too. The Muyassar adds what such a test is for: the sound among the secrets is told apart from the corrupt.",
+            "bn": "গোপন বিষয়গুলো নিয়ে কী করা হবে? প্রথম জবাব: সেগুলো যাচাই করা হবে। তাবারী তুবলা শব্দের অর্থ করেন তুখতাবার, পরীক্ষা করা হবে। সুফিয়ান থেকেও তিনি এই একটি শব্দই আনেন। আর কাতাদা থেকে আনেন, এসব গোপন বিষয়ের পরীক্ষা হবে। বাগাভী এ অর্থ আনেন কাতাদা ও মুকাতিল থেকে। কুরতুবী শুরুতেই এর জন্য দুটি ক্রিয়া দেন, তুমতাহান ও তুখতাবার। সা'দীও একই কথা বলেন। এমন পরীক্ষার উদ্দেশ্য কী, মুয়াসসার সেটুকু যোগ করে: গোপন বিষয়ের মধ্যে ভালোটা মন্দ থেকে আলাদা হয়ে যাবে।"
+          },
+          {
+            "en": "Al-Qurtubi then listens to the poets. In one line of verse, I test you and you test me, he explains, means I know you and you know me, so testing shades into knowing. In a line by Abu al-Ghul at-Tuhawi about the courage of fighters, he records two forms of the verb, one from testing, the other meaning that these men do not weaken however often war returns. The second belongs to the poem, and he does not offer it for our verse.",
+            "bn": "এরপর কুরতুবী কান পাতেন কবিদের কথায়। এক কবিতায় আছে, আমি তোমাকে পরখ করি, তুমি আমাকে। কুরতুবীর ব্যাখ্যা: আমি তোমাকে চিনি, তুমি আমাকে চেনো। এভাবে যাচাই গিয়ে মেশে চেনার সঙ্গে। যোদ্ধাদের সাহস নিয়ে আবুল গুল তুহাবীর একটি লাইনে তিনি ক্রিয়াটির দুটি রূপের কথা জানান। একটিতে পরীক্ষার অর্থ, অন্যটিতে অর্থ হলো, যুদ্ধ বারবার ফিরে এলেও এরা দুর্বল হয় না। দ্বিতীয় রূপটি কবিতার, আমাদের আয়াতের জন্য তিনি তা পেশ করেননি।"
+          },
+          {
+            "en": "The second answer is that the secrets are brought out. Al-Qurtubi gives it under the words it was said: what they conceal comes out and appears. Al-Baghawi writes that hidden things appear, and Ibn Kathir that the secrets become visible and plain, so that what was secret is public and what was covered is widely known. These glosses need not be rivals. At-Tabari joins them in a single sentence, the secrets are tested and so what was hidden appears, and Ma'arif al-Qur'an has them tested, examined and laid bare.",
+            "bn": "দ্বিতীয় জবাব: গোপন বিষয়গুলো বের করে আনা হবে। কুরতুবী 'বলা হয়েছে' বলে এটি আনেন: সেগুলোর ভেতরে যা লুকানো, তা বেরিয়ে এসে প্রকাশ পাবে। বাগাভী লেখেন, লুকানো জিনিস প্রকাশ পাবে। ইবন কাসীর লেখেন, গোপন বিষয় সামনে এসে স্পষ্ট হয়ে যাবে। তখন যা গোপন ছিল তা প্রকাশ্য, যা ঢাকা ছিল তা সবার জানা। এই অর্থগুলোকে পরস্পরের বিরোধী ধরার দরকার নেই। তাবারী এক বাক্যেই দুটিকে মিলিয়ে দেন: গোপন বিষয় যাচাই হবে, ফলে যা লুকানো ছিল তা প্রকাশ পাবে। মাআরিফুল কুরআনেও আছে যাচাই, পরীক্ষা আর উন্মোচন, তিনটিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Worship Nobody Can Check",
+          "bn": "যে ইবাদতের সাক্ষী নেই"
+        },
+        "p": [
+          {
+            "en": "Which secrets? At-Tabari's answer is narrower than many readers expect. What comes to light on that Day, he writes, is what was hidden in this world from people's eyes of the duties Allah had laid on a person and charged him to carry out. His witness is 'Ata' ibn Abi Rabah, who named three: fasting, prayer, and the full washing after janaba, the state that requires it. If a person wished, 'Ata' said, he could say I have fasted when he had not, I have prayed when he had not, I have washed when he had not.",
+            "bn": "কোন গোপন বিষয়? তাবারীর জবাব অনেক পাঠকের ধারণার চেয়ে সীমিত। তিনি লেখেন, আল্লাহ মানুষের উপর যেসব ফরজ চাপিয়েছেন, যার দায়িত্ব দিয়েছেন, তার যতটুকু দুনিয়ায় মানুষের চোখের আড়ালে ছিল, সেদিন সেটাই প্রকাশ পাবে। এর পক্ষে তিনি আনেন আতা ইবন আবী রাবাহের কথা। আতা তিনটি জিনিসের নাম নেন: রোজা, নামায আর জানাবাতের গোসল, অর্থাৎ নাপাকি থেকে পবিত্র হওয়ার ফরজ গোসল। তিনি বলেন, মানুষ চাইলে বলতে পারে রোজা রেখেছি, অথচ রাখেনি। বলতে পারে নামায পড়েছি, অথচ পড়েনি। বলতে পারে গোসল করেছি, অথচ করেনি।"
+          },
+          {
+            "en": "Al-Baghawi has 'Ata' again, with a phrase that explains the choice. These acts are sara'ir bayna Allahi ta'ala wa bayna al-'abd, secrets between Allah and the servant, and they are tested until it is clear who carried them out and who let them go to waste. Other people have only the person's word for them. What makes the act a secret, on this view, is not that it is shameful but that it is private.",
+            "bn": "বাগাভীও আতার কথা আনেন, আর সেখানে এমন এক কথা আছে যাতে বোঝা যায় কেন এই কাজগুলোই। এগুলো সারাইরু বাইনাল্লাহি তাআলা ওয়া বাইনাল আবদ, আল্লাহ আর বান্দার মাঝের গোপন বিষয়। এগুলোর পরীক্ষা হবে, যতক্ষণ না স্পষ্ট হয় কে আদায় করেছে আর কে নষ্ট করেছে। অন্যদের হাতে থাকে শুধু তার মুখের কথা। এই মতে কাজটি গোপন এজন্য নয় যে তা লজ্জার। গোপন এজন্য যে তা একান্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Malik Is Asked About Ablution",
+          "bn": "অজু নিয়ে মালিককে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi preserves a conversation. Ashhab asked Malik about this verse: has it reached you that ablution is among the secrets? Malik answered that it had reached him as something people say, but as for a hadith he would narrate, no. Then he went on: prayer is among the secrets, and fasting is among the secrets, since a person can say I have prayed when he has not. And among the secrets, he added, is what is in the hearts, and by it Allah recompenses the servants.",
+            "bn": "কুরতুবী একটি কথোপকথন ধরে রেখেছেন। আশহাব মালিককে এ আয়াত নিয়ে জিজ্ঞেস করলেন: অজু যে গোপন বিষয়গুলোর একটি, এমন কথা কি আপনার কাছে পৌঁছেছে? মালিক বললেন, লোকে যা বলে তার মধ্যে এ কথা পৌঁছেছে। কিন্তু হাদীস হিসেবে বর্ণনা করার মতো কিছু? না। তারপর তিনি বলে গেলেন: নামায গোপন বিষয়ের মধ্যে পড়ে, রোজাও পড়ে। মানুষ চাইলে নামায না পড়েও বলতে পারে, পড়েছি। আর অন্তরে যা আছে, তা-ও গোপন বিষয়ের মধ্যে, আল্লাহ বান্দাদের তার প্রতিদান দেন।"
+          },
+          {
+            "en": "Malik separates what people say from what he would pass on as a hadith. And his list does not stop at outward acts, for whatever the heart holds stands beside the fast and the prayer. Al-Qurtubi goes on to the idea of a trust, and relays from Ubayy ibn Ka'b (RA) that it is part of the trust that a woman is entrusted with what concerns her own body. The trust in its full width is the subject of the reflection on 4:58.",
+            "bn": "লোকে যা বলে আর যা হাদীস হিসেবে বর্ণনা করা যায়, মালিক দুটিকে আলাদা রাখেন। আর তাঁর তালিকা বাইরের আমলে থেমে যায় না। রোজা ও নামাযের পাশেই জায়গা পায় অন্তরের সবকিছু। এরপর কুরতুবী যান আমানতের প্রসঙ্গে। উবাই ইবন কা'ব (রাঃ) থেকে তিনি আনেন, নারীকে তার নিজের শরীরের বিষয়ে আমানতদার মানা হয়েছে, এটিও আমানতের অংশ। আমানতের পুরো পরিধি নিয়ে কথা আছে ৪:৫৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "All That the Heart Holds",
+          "bn": "অন্তরে যা কিছু জমা"
+        },
+        "p": [
+          {
+            "en": "Others read the word as wide as it sounds. Al-Qurtubi, still under the words it was said, describes the secrets as everything a person kept to himself, good or evil, and whatever he held within of faith or unbelief. As-Sa'di speaks of sara'ir as-sudur, the secrets of the breasts, and of the good and evil that were in the hearts. Ma'arif al-Qur'an fills in the list: beliefs, thoughts, motives and intentions that no one knew about in this life, and after them the deeds done in secret that no one was aware of.",
+            "bn": "অন্যরা শব্দটিকে নিয়েছেন তার পুরো বিস্তারে। কুরতুবী সেই 'বলা হয়েছে' কথাটির অধীনেই জানান, গোপন বিষয় মানে মানুষ নিজের ভেতরে যা কিছু রেখেছে, ভালো হোক বা মন্দ, আর ঈমান বা কুফরের যা কিছু মনে পুষেছে। সা'দী বলেন সারাইরুস সুদূর, বুকের ভেতরের গোপন বিষয়, আর অন্তরে থাকা ভালো-মন্দের কথা। তালিকাটা পূর্ণ করে মাআরিফুল কুরআন: আকীদা, চিন্তা, উদ্দেশ্য আর নিয়ত, যা এ জীবনে কেউ জানত না। তারপর সেসব কাজ, যা গোপনে করা হয়েছে আর কেউ টের পায়নি।"
+          },
+          {
+            "en": "So there are two lists, and the books leave room for both. At-Tabari speaks of hidden duties; al-Qurtubi and Ma'arif al-Qur'an speak of everything hidden; Malik, as reported, sets some of each side by side. This reflection leaves the two standing. Al-Qurtubi also quotes al-Ahwas, a poet who borrowed the verse for a hidden love: a secret of affection, he says, will remain for her deep in the heart on the Day the secrets are tested.",
+            "bn": "তাহলে তালিকা দুটি, আর কিতাবগুলোতে দুটিরই জায়গা আছে। তাবারী বলেন আড়ালে থাকা ফরজের কথা। কুরতুবী ও মাআরিফুল কুরআন বলে গোপন সবকিছুর কথা। মালিকের যে কথা বর্ণিত হয়েছে, তাতে দুই দিকেরই কিছু কিছু পাশাপাশি আছে। এ আলোচনায়ও দুটিই থাকল। কুরতুবী আহওয়াস নামের এক কবির লাইনও আনেন, যিনি গোপন ভালোবাসার কথা বলতে এ আয়াতের শব্দ ধার নিয়েছিলেন: যেদিন গোপন বিষয় যাচাই হবে, সেদিনও অন্তরের গভীরে তার জন্য ভালোবাসার এক গোপন কথা রয়ে যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Written Across the Faces",
+          "bn": "চেহারায় ফুটে ওঠা কথা"
+        },
+        "p": [
+          {
+            "en": "How will the secrets show? Al-Baghawi and al-Qurtubi both carry a saying of Ibn 'Umar (RA), given as his own words and not raised to the Prophet ﷺ: on the Day of Resurrection Allah will bring every secret into the open, and it will be an adornment on some faces and a blemish on others. Al-Baghawi's text adds an explanation that returns to the hidden duties. Whoever carried them out will have a radiant face, and whoever let them go to waste will have a face the colour of dust.",
+            "bn": "গোপন বিষয় প্রকাশ পাবে কীভাবে? বাগাভী ও কুরতুবী দুজনেই ইবন উমর (রাঃ)-এর একটি কথা আনেন। কথাটি তাঁর নিজের, নবী ﷺ-এর হাদীস হিসেবে বর্ণিত নয়। কিয়ামতের দিন আল্লাহ প্রতিটি গোপন বিষয় প্রকাশ করে দেবেন। কোনো চেহারায় তা হবে সৌন্দর্য, কোনো চেহারায় দাগ। বাগাভীর বর্ণনায় একটি ব্যাখ্যাও আছে, যা আবার সেই আড়ালের ফরজগুলোর দিকে ফিরে যায়। যে সেগুলো আদায় করেছে, তার চেহারা হবে উজ্জ্বল। যে নষ্ট করেছে, তার চেহারা হবে ধূলিমলিন।"
+          },
+          {
+            "en": "As-Sa'di says something close about the heart: the good and evil it held appear on the faces, and he cites 3:106, the Day when some faces turn white and others turn dark. In this world, he writes, many things stay concealed and do not show openly to people; at the Resurrection the goodness of the good and the wickedness of the wicked appear. The brightness and darkness here are signs of deeds on that Day. They say nothing about the colour of anyone's skin, and nobody's face today can be read by them.",
+            "bn": "সা'দী অন্তর নিয়ে কাছাকাছি কথা বলেন: সেখানে যে ভালো-মন্দ ছিল, তা চেহারায় ফুটে উঠবে। তিনি উদ্ধৃত করেন ৩:১০৬, যেদিন কিছু চেহারা উজ্জ্বল হবে আর কিছু চেহারা কালো হবে। তিনি লেখেন, দুনিয়ায় অনেক কিছুই চাপা থাকে, মানুষের চোখে স্পষ্ট ধরা পড়ে না। কিয়ামতে নেককারদের নেকি আর পাপাচারীদের পাপাচার প্রকাশ পেয়ে যাবে। এখানকার উজ্জ্বলতা ও কালিমা সেই দিনের আমলের চিহ্ন। কারও গায়ের রঙের সঙ্গে এর কোনো সম্পর্ক নেই, আর আজ কারও মুখ দেখে এ দিয়ে কিছু বোঝারও উপায় নেই।"
+          },
+          {
+            "en": "Does Allah need a test in order to find out? Near the end of his comment on the verse, al-Qurtubi says in a few words what settles it: Allah knows everything. The examining, then, is not a search for something unknown to Him. It is what He has always known, made plain. The surah has already said, in 86:4, that every soul has a keeper over it.",
+            "bn": "জানার জন্য কি আল্লাহর পরীক্ষার দরকার হয়? আয়াতটির আলোচনার শেষ দিকে কুরতুবী অল্প কথায় যা বলেন, তাতেই এর জবাব: আল্লাহ সবকিছু জানেন। তাহলে এ যাচাই তাঁর অজানা কিছু খুঁজে বের করা নয়। তিনি যা বরাবরই জানেন, সেটাই স্পষ্ট করে দেওয়া। সূরাটি আগেই, ৮৬:৪ আয়াতে, বলে রেখেছে যে প্রত্যেক প্রাণের উপর একজন হেফাজতকারী আছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Banner for the Betrayer",
+          "bn": "বিশ্বাসঘাতকের নামে পতাকা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets one hadith beside this verse. After saying that the secret will become public, he cites from the two Sahihs the report of Ibn 'Umar (RA) about the banner raised for every betrayer on the Day of Resurrection, with the announcement of whose betrayal it is. Al-Bukhari has it (6177 and 6178), and so does Muslim (1735). The wording is in the reflection on 16:27. It speaks of betrayal in general and does not mention this verse; in Ibn Kathir's comment it stands as an example of something hidden made known.",
+            "bn": "ইবন কাসীর এ আয়াতের পাশে একটি হাদীস রাখেন। গোপন বিষয় প্রকাশ্য হয়ে যাবে, এ কথা বলার পর তিনি দুই সহীহ থেকে ইবন উমর (রাঃ)-এর বর্ণনা আনেন। বিষয়: কিয়ামতের দিন প্রত্যেক বিশ্বাসঘাতকের জন্য তোলা পতাকা, সঙ্গে ঘোষণা যে বিশ্বাসঘাতকতাটি কার। বুখারীতে এটি আছে (৬১৭৭ ও ৬১৭৮), মুসলিমেও আছে (১৭৩৫)। পুরো কথাটি আছে ১৬:২৭ আয়াতের আলোচনায়। হাদীসটি সাধারণভাবে বিশ্বাসঘাতকতা নিয়ে, এ আয়াতের উল্লেখ তাতে নেই। ইবন কাসীরের আলোচনায় এটি গোপন জিনিস জানাজানি হওয়ার এক উদাহরণ।"
+          },
+          {
+            "en": "Al-Qurtubi relays three more reports raised to the Prophet ﷺ, naming al-Mahdawi, ath-Tha'labi and al-Mawardi as those who mention them. Their subject is the acts of worship given to people as a trust. He gives no grading for any of them, so they are only mentioned here and nothing is built on them. The thought that prayer, fasting and washing are among the secrets does not depend on them: at-Tabari has it as the saying of 'Ata', and al-Qurtubi notes that ath-Tha'labi also gives the last of the three from 'Ata'.",
+            "bn": "কুরতুবী নবী ﷺ-এর নামে আরও তিনটি বর্ণনা আনেন। কারা এগুলো উল্লেখ করেছেন, তা-ও বলেন: মাহদাবী, সা'লাবী ও মাওয়ারদী। বিষয়: যেসব ইবাদত মানুষের হাতে আমানত হিসেবে দেওয়া হয়েছে। কোনোটিরই মান তিনি বলেননি। তাই এখানে শুধু উল্লেখ থাকল, এগুলোর উপর কোনো কথা দাঁড় করানো হলো না। নামায, রোজা আর গোসল যে গোপন বিষয়ের মধ্যে পড়ে, সে কথা এগুলোর উপর নির্ভরও করে না। তাবারী তা এনেছেন আতার কথা হিসেবে। আর কুরতুবী জানান, তিনটির শেষেরটি সা'লাবী আতা থেকেও এনেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good Kept Out of Sight",
+          "bn": "চোখের আড়ালে রাখা নেকি"
+        },
+        "p": [
+          {
+            "en": "It is easy to hear this verse only as a threat. Qatada, in at-Tabari, drew something else from it. These secrets will be tested, he said, so keep good in secret and show it openly, if you are able, and there is no strength except through Allah. He does not tell people to have no secrets; he tells them to have good ones. And he ends by admitting that even this takes Allah's help.",
+            "bn": "আয়াতটিকে শুধু হুমকি হিসেবে শোনা সহজ। তাবারীর বর্ণনায় কাতাদা এখান থেকে অন্য কিছুও তুলে আনেন। তিনি বলেন, এসব গোপন বিষয়ের পরীক্ষা হবে। তাই পারলে গোপনে ভালো কিছু রাখো, প্রকাশ্যেও ভালোটাই করো, আর আল্লাহর সাহায্য ছাড়া কোনো শক্তি নেই। তিনি বলেননি যে মানুষের গোপন কিছু থাকবে না। বলেছেন, গোপন জিনিসটা যেন ভালো হয়। শেষে মেনেও নিয়েছেন যে এর জন্যও আল্লাহর সাহায্য লাগে।"
+          },
+          {
+            "en": "As-Sa'di's comment holds the same hope, since the goodness of the good appears on that Day too. The prayer nobody saw and the help given without a name are not lost. And what of a believer whose secrets include sins? A general narration in Sahih al-Bukhari (2441), not attached to this verse, comes from Ibn 'Umar (RA). Allah draws a believer near and screens him, has him admit his sins, and forgives what He had covered for him in the world. The wording is in the reflection on 69:19.",
+            "bn": "সা'দীর কথাতেও একই আশা আছে, কারণ সেদিন নেককারদের নেকিও প্রকাশ পাবে। যে নামায কেউ দেখেনি, যে সাহায্য নাম গোপন রেখে করা, তার কিছুই হারায় না। কিন্তু যে মুমিনের গোপন বিষয়ের মধ্যে গুনাহও আছে, তার কী হবে? সহীহ বুখারীতে (২৪৪১) ইবন উমর (রাঃ) থেকে একটি সাধারণ বর্ণনা আছে, যা এ আয়াতের সঙ্গে যুক্ত নয়। আল্লাহ মুমিনকে কাছে টেনে আড়াল করে নেন, তাকে দিয়ে গুনাহ স্বীকার করান, তারপর দুনিয়ায় যা ঢেকে রেখেছিলেন তা মাফ করে দেন। পুরো কথাটি আছে ৬৯:১৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Ours to Test",
+          "bn": "যাচাইয়ের ভার আমাদের নয়"
+        },
+        "p": [
+          {
+            "en": "The verse describes what will happen on that Day and licenses nothing against any living person or community. It gives no one leave to begin now: to search another person's phone, press for a confession, or announce what somebody must have intended. 49:12 says it directly, do not spy. At-Tabari wrote, on another verse, that Allah did not give people the task of searching out secrets, and that is told in the reflection on 9:73.",
+            "bn": "আয়াতটি সেই দিনের কথা বলে। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই। যাচাইয়ের কাজটা এখনই শুরু করার অনুমতি কাউকে দেয় না। কারও ফোন ঘাঁটা, স্বীকারোক্তির জন্য চাপ দেওয়া, কার মনে কী ছিল তা রটিয়ে দেওয়া, কোনোটিরই নয়। ৪৯:১২ সোজাসুজি বলে, গোয়েন্দাগিরি কোরো না। তাবারী অন্য এক আয়াতের আলোচনায় লিখেছেন, গোপন বিষয় খুঁজে দেখার কাজ আল্লাহ মানুষকে দেননি। সে কথা আছে ৯:৭৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Some secrets are simply painful: an illness, a loss, a wrong that someone else did. The commentaries read here speak of duties, beliefs, intentions and deeds. None of them names such pain among the secrets, calls it shameful, or asks anyone to reveal it. A sin already repented of can stay with Allah as well. But silence is not a duty when there is harm. Someone who is being hurt behind closed doors and tells a person who can help has not exposed a secret; they have asked for protection.",
+            "bn": "কিছু গোপন কথা শুধুই কষ্টের: একটা অসুখ, একটা হারানোর বেদনা, অন্য কারও করা অন্যায়। এখানে পড়া তাফসীরগুলো বলে ফরজ, বিশ্বাস, নিয়ত আর কাজের কথা। এমন কষ্টকে কোনোটিই গোপন বিষয়ের তালিকায় রাখেনি, লজ্জার বলেনি, কাউকে তা প্রকাশ করতেও বলেনি। যে গুনাহ থেকে তওবা করা হয়েছে, তা-ও আল্লাহর কাছেই থাকতে পারে। তবে যেখানে ক্ষতি হচ্ছে, সেখানে চুপ থাকা কোনো দায়িত্ব নয়। বন্ধ দরজার ওপাশে যার উপর নির্যাতন হচ্ছে, সে যদি সাহায্য করতে পারে এমন কাউকে জানায়, সে গোপন কথা ফাঁস করেনি, নিরাপত্তা চেয়েছে।"
+          },
+          {
+            "en": "What is left is my own part. The next verse, 86:10, says that man will then have no power and no helper, so whatever needs putting right is better put right today. A neglected duty can be taken up again, something owed can be given back, and a good deed can be done without telling anyone. Turning back to Allah is open tonight, and it can stay between Him and me.",
+            "bn": "বাকি থাকে আমার নিজের অংশটুকু। পরের আয়াত, ৮৬:১০, বলে সেদিন মানুষের কোনো শক্তি থাকবে না, সাহায্যকারীও থাকবে না। তাই যা ঠিক করার, আজই ঠিক করে নেওয়া ভালো। যে ফরজে অবহেলা হয়েছে, তা আবার ধরা যায়। কারও পাওনা থাকলে ফিরিয়ে দেওয়া যায়। কাউকে না জানিয়ে একটা ভালো কাজ করা যায়। তওবার দরজা আজ রাতেও খোলা, আর সে কথা থাকতে পারে শুধু তাঁর আর আমার মাঝে।"
+          }
+        ]
+      }
+    ]
+  },
   "86:11": {
     "sections": [
       {

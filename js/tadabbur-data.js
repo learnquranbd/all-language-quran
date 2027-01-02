@@ -80019,6 +80019,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "One rescue does not guarantee the next: keep on dry land the promise you made to Allah in the storm, and set out again with His name and His thanks.",
     "lessonBn": "একবার বেঁচে ফেরা পরের বারের নিশ্চয়তা নয়। ঝড়ের মধ্যে আল্লাহকে যে কথা দিয়েছেন, ডাঙায় উঠে তা রাখুন, আর আবার রওনা হোন তাঁর নাম নিয়ে, তাঁর শোকর করে।"
+  },
+  "86:9": {
+    "reflectionEn": "Three Arabic words name the Day: the secrets are put to the test. Tested, some explain; brought into the open, others say. Which secrets? Some early teachers thought first of worship that nobody can check: a fast, a prayer, a washing I could claim without doing it. Others heard everything a heart keeps, good and bad alike. On either hearing, the hidden part of my life is not lost. That is a warning, if my outside is better than my inside. It is a comfort too: the prayer no one saw and the kindness I never mentioned are known as well. And it is a limit. The testing belongs to that Day, not me. I have one heart to make ready, and it is my own.",
+    "reflectionBn": "তিনটি আরবি শব্দে সেই দিনের পরিচয়: যেদিন গোপন বিষয়গুলো যাচাই হবে। কেউ বলেছেন যাচাই, কেউ বলেছেন প্রকাশ করে দেওয়া। কোন গোপন বিষয়? প্রথম যুগের শিক্ষকদের কেউ কেউ আগে ভেবেছেন সেই ইবাদতের কথা, যা আর কেউ যাচাই করতে পারে না। রোজা, নামায, ফরজ গোসল: না করেও আমি বলে দিতে পারি, করেছি। অন্যরা বুঝেছেন অন্তরে রাখা সবকিছু, ভালো হোক বা মন্দ। যেভাবেই বুঝি, আমার জীবনের আড়ালের অংশটা হারিয়ে যায় না। ভেতরের চেয়ে বাইরেটা বেশি সুন্দর হলে এ এক সতর্কবার্তা। আবার সান্ত্বনাও, কারণ যে নামায কেউ দেখেনি, যে উপকারের কথা কাউকে বলিনি, তা-ও জানা আছে। আর এখানে একটা সীমাও টানা আছে। যাচাইয়ের কাজ সেই দিনের, আমার নয়। তৈরি করার মতো অন্তর আমার একটাই, আর সেটা আমার নিজের।",
+    "pointsEn": [
+      "Which act of worship do I let people assume I have done, when only Allah and I know the truth of it?",
+      "What good have I done that nobody knows about, and can I be content to leave it that way?",
+      "Where is my outside better than my inside, and what one thing could I do this week to bring them closer?",
+      "Whose private life am I curious about, and what would it take for me to leave it alone?",
+      "If today's hidden hours were opened in front of me, what would I want to have put right before I slept?"
+    ],
+    "pointsBn": [
+      "কোন ইবাদতের বেলায় আমি মানুষকে ধরে নিতে দিই যে কাজটা করেছি, অথচ আসল কথা জানেন আল্লাহ, আর জানি আমি?",
+      "আমার এমন কোন ভালো কাজ আছে, যার খবর কেউ জানে না? সেটা অজানা থাকলেও কি আমি খুশি থাকতে পারি?",
+      "কোথায় আমার বাইরেটা ভেতরের চেয়ে সুন্দর? দুটোকে কাছাকাছি আনতে এ সপ্তাহে কোন একটা কাজ করতে পারি?",
+      "কার ব্যক্তিগত জীবন নিয়ে আমার কৌতূহল? সেখান থেকে সরে আসতে আমার কী করা দরকার?",
+      "আজকের আড়ালের সময়টুকু যদি আমার সামনে খুলে ধরা হতো, ঘুমানোর আগে আমি কোন জিনিসটা ঠিক করে নিতে চাইতাম?"
+    ],
+    "lessonEn": "Keep good in the places no one sees, and leave other people's secrets to Allah; the Day of testing is His, and your own heart is what you can prepare.",
+    "lessonBn": "যেখানে কেউ দেখে না, সেখানেও ভালো কিছু রাখুন, আর অন্যের গোপন বিষয় আল্লাহর হাতে ছেড়ে দিন। যাচাইয়ের দিন তাঁর, আপনি তৈরি করতে পারেন শুধু নিজের অন্তর।"
   }
 };
 
