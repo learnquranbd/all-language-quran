@@ -81777,6 +81777,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not leave a good deed for a better day: go to the nearest one now, at the pace your strength allows, and do it well.",
     "lessonBn": "ভালো কাজ আরও ভালো কোনো দিনের জন্য ফেলে রাখবেন না। সবচেয়ে কাছের কাজটির দিকে এখনই এগিয়ে যান, নিজের সাধ্যের গতিতে, আর সুন্দর করে করুন।"
+  },
+  "35:14": {
+    "reflectionEn": "Picture someone knocking at an empty house. They explain why they came, they ask carefully for what they need, and only the silence tells them that no answer is coming. This verse says that of every prayer sent to other than Allah. It does not hear you. Suppose it did; it would not answer. And on the Day of Resurrection it will deny the place you gave it. I read this and look first at myself. Where does my heart run before it runs to Allah? Whose reply do I wait for as if my life hung on it? People can help me, and I may ask them. But hope itself belongs with the One who hears me before I finish the sentence.",
+    "reflectionBn": "ভাবুন, কেউ এক খালি বাড়ির দরজায় কড়া নাড়ছে। কেন এসেছে তা বুঝিয়ে বলছে, গুছিয়ে নিজের দরকারটাও জানাচ্ছে। শেষে নীরবতাই তাকে জানিয়ে দেয়, কোনো উত্তর আসবে না। আল্লাহ ছাড়া অন্য কারও কাছে পাঠানো প্রতিটি দোয়ার কথা এ আয়াত এভাবেই বলে। সে আপনার ডাক শোনে না। ধরা যাক শুনল, তবু সাড়া দিত না। আর কিয়ামতের দিন আপনার দেওয়া সেই আসন সে অস্বীকার করবে। পড়তে পড়তে আমি আগে নিজের দিকে তাকাই। আল্লাহর কাছে ছোটার আগে আমার মন কোথায় ছোটে? কার উত্তরের জন্য আমি এমনভাবে অপেক্ষা করি, যেন তার উপরেই আমার জীবন ঝুলে আছে? মানুষ আমাকে সাহায্য করতে পারে, তাদের কাছে চাইতেও পারি। কিন্তু আসল আশাটা তাঁর কাছেই রাখার, যিনি আমার কথা শেষ হওয়ার আগেই শোনেন।",
+    "pointsEn": [
+      "When trouble came last, whom did my heart turn to first, and how long was it before I turned to Allah?",
+      "Whose silence hurts me so much that I have begun to treat their answer as my rescue?",
+      "Do I make dua as someone who is being heard, or as someone leaving a message and expecting nothing?",
+      "Which of my hopes would still stand if I asked of it: can you hear me, can you answer, will you be with me on that Day?",
+      "What has Allah told me about the Hereafter that I accept with my tongue but do not yet live by?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন বিপদে পড়েছিলাম, আমার মন প্রথমে কার দিকে ঘুরেছিল? আল্লাহর দিকে ফিরতে কতটা সময় লেগেছিল?",
+      "কার নীরবতা আমাকে এত কষ্ট দেয় যে তার উত্তরকেই আমি নিজের উদ্ধার ভাবতে শুরু করেছি?",
+      "আমি কি এই বিশ্বাস নিয়ে দোয়া করি যে আমাকে শোনা হচ্ছে, নাকি কিছুই না পাওয়ার আশা নিয়ে শুধু কথাগুলো রেখে আসি?",
+      "আমার কোন আশাটা এই তিন প্রশ্নের পরেও টিকবে: তুমি কি আমাকে শুনতে পাও, সাড়া দিতে পারো, সেই দিন আমার পাশে থাকবে?",
+      "আখিরাত নিয়ে আল্লাহর জানানো কোন কথাটা আমি মুখে মানি, অথচ এখনো সে অনুযায়ী চলি না?"
+    ],
+    "lessonEn": "Call on Allah, who hears and answers; whatever is worshipped besides Him gives no answer now and will disown that worship on the Day of Resurrection.",
+    "lessonBn": "আল্লাহকেই ডাকুন, তিনি শোনেন এবং সাড়া দেন। তাঁকে ছাড়া আর যা কিছুর ইবাদত করা হয়, তা আজ কোনো সাড়া দেয় না, আর কিয়ামতের দিন সেই ইবাদতকে অস্বীকার করবে।"
   }
 };
 

@@ -1523,6 +1523,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "35:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "Near Enough to Touch, Unhearing",
+          "bn": "হাতের নাগালে, তবু শোনে না"
+        },
+        "p": [
+          {
+            "en": "The verses before this one walk through creation: winds and rain, dust and the womb, two seas, night and day, the sun and the moon. 35:13 then names the One behind it all, Allah your Lord, to whom the kingdom belongs, and says that those called on besides Him do not own even the skin of a date stone. 35:14 takes up the same people in the same breath. Having said what these objects of worship own, it now says, in eighteen Arabic words, what happens when somebody calls them.",
+            "bn": "এর আগের আয়াতগুলো সৃষ্টিজগৎ ঘুরিয়ে দেখায়: বাতাস আর বৃষ্টি, মাটি আর মায়ের গর্ভ, দুই সমুদ্র, রাত আর দিন, সূর্য আর চাঁদ। তারপর ৩৫:১৩ জানায় এসবের পেছনে কে: তিনিই আল্লাহ, তোমাদের রব, রাজত্ব তাঁরই। আর তাঁকে ছাড়া যাদের ডাকা হয়, খেজুরের আঁটির পাতলা আবরণটুকুরও তারা মালিক নয়। ৩৫:১৪ একই কথার রেশ ধরে সেই মানুষদেরই সম্বোধন করে। এসব উপাস্যের মালিকানায় কী আছে, তা বলা হয়ে গেছে। এবার আঠারোটি আরবি শব্দে আসে, কেউ তাদের ডাকলে কী ঘটে।"
+          },
+          {
+            "en": "Ar-Razi hears an answer to an argument. The idolaters, as he reports them, found honour in idols because people can come near them, look at them and lay their needs before them. The verse replies that these do not hear the call. He then sets beside it a phrase from 35:10: to Allah the good word ascends, so that He may hear it and accept it. In our own words: the nearness they could see brought them no hearing, while the word spoken to the Lord they could not see is received. The reflection on 35:10 follows that ascent.",
+            "bn": "রাযী এ আয়াতে এক যুক্তির জবাব শুনতে পান। তাঁর বর্ণনায় মুশরিকরা মূর্তির মধ্যে সম্মান খুঁজত এ কারণে যে মূর্তির কাছে যাওয়া যায়, তাকে দেখা যায়, তার সামনে নিজের প্রয়োজন পেশ করা যায়। আয়াত বলে দিল, এরা ডাক শোনেই না। এর পাশে তিনি ৩৫:১০ আয়াতের কথাটি রাখেন: পবিত্র কথা আল্লাহর দিকে ওঠে, যাতে তিনি তা শোনেন ও কবুল করেন। আমাদের নিজের ভাষায়: চোখে দেখা নৈকট্য তাদের কোনো শ্রোতা এনে দেয়নি। অথচ যে রবকে তারা দেখত না, তাঁর উদ্দেশে বলা কথা ঠিকই গৃহীত হয়। সেই উপরে ওঠার কথা আছে ৩৫:১০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Call Goes Unheard",
+          "bn": "ডাক কেন পৌঁছায় না"
+        },
+        "p": [
+          {
+            "en": "The verse opens in tad'uhum la yasma'u du'a'akum: if you call them, they do not hear your call. Who are they? At-Tabari, Ibn Kathir, al-Qurtubi and az-Zamakhshari all give the reason in one word, jamad: lifeless matter. Ibn Kathir adds that there are no souls in them, and at-Tabari that they do not understand what you say to them. Al-Baghawi simply writes, if you call the idols. On this clause all of them speak of lifeless things, and the silence is the silence of an object.",
+            "bn": "ইন তাদউহুম লা ইয়াসমাউ দুআআকুম: তোমরা তাদের ডাকলে তারা তোমাদের ডাক শোনে না। এই তারা কারা? তাবারী, ইবন কাসীর, কুরতুবী আর যামাখশারী সবাই একটি শব্দে কারণটা বলেন: জামাদ, অর্থাৎ জড় বস্তু। ইবন কাসীর যোগ করেন, এদের ভেতরে রূহ নেই। তাবারী যোগ করেন, তোমরা কী বলছ তা এরা বোঝে না। বাগাভী সোজা লেখেন, যদি মূর্তিগুলোকে ডাকো। এই বাক্যাংশে তাঁরা সবাই জড় বস্তুর কথাই বলেন, আর এই নীরবতা বস্তুরই নীরবতা।"
+          },
+          {
+            "en": "Others draw the circle wider. As-Sa'di's list, given here in part, has lifeless things in it and also angels, who are occupied with obeying their Lord. Ma'arif al-Qur'an, on the group 35:14 to 35:17, speaks of idols and of prophets and angels whom people took as gods: idols have no ability to listen, while prophets and angels have it, yet they are not present everywhere and do not hear what everybody says. Al-Alusi allows both audiences, worshippers of idols alone, or along with them those who worshipped the angels, 'Isa (AS) and others brought near to Allah.",
+            "bn": "অন্যরা পরিধিটা আরও বড় করে আঁকেন। যাদের ডাকা হয়, সা'দী তাদের একটি তালিকা দেন, এখানে তার কেবল একাংশ বলা হলো: তাতে জড় বস্তু যেমন আছে, তেমনি আছেন ফেরেশতারাও, যাঁরা নিজেদের রবের আনুগত্যে ব্যস্ত। মাআরিফুল কুরআন ৩৫:১৪ থেকে ৩৫:১৭ আয়াত একসঙ্গে আলোচনা করতে গিয়ে মূর্তির কথা বলে, আবার সেই নবী ও ফেরেশতাদের কথাও বলে, মানুষ যাঁদের উপাস্য বানিয়েছে। মূর্তির শোনার ক্ষমতাই নেই। নবী ও ফেরেশতাদের তা আছে, কিন্তু তাঁরা সব জায়গায় উপস্থিত নন, সবার সব কথাও শোনেন না। আলূসী দুই সম্ভাবনাই রাখেন: কথাটি শুধু মূর্তিপূজারিদের সঙ্গে, অথবা তাদের সঙ্গে তাদেরও, যারা ফেরেশতা, ঈসা (আঃ) ও আল্লাহর অন্য নৈকট্যপ্রাপ্তদের ইবাদত করত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Suppose They Could Hear",
+          "bn": "ধরা যাক, শুনতে পেল"
+        },
+        "p": [
+          {
+            "en": "Wa law sami'u: and even if they heard. As-Sa'di, az-Zamakhshari and al-Muyassar all mark this as a supposition, something granted only for the sake of the argument. Why grant it at all? Ibn 'Ashur answers from the habits of the people addressed. They claimed that the idols did hear them, and that was why they talked to them and offered them praise. So the first clause, they do not hear, is not yet the proof, in his reading. It prepares the ground for the second, which meets them on what they themselves believed.",
+            "bn": "ওয়া লাও সামিউ: আর যদি শুনতও। সা'দী, যামাখশারী ও মুয়াসসার তিন জায়গাতেই একে বলা হয়েছে নিছক ধরে নেওয়া কথা, যা কেবল যুক্তির খাতিরে মেনে নেওয়া। কিন্তু মেনে নেওয়াই বা কেন? ইবন আশূর এর উত্তর খোঁজেন সম্বোধিত মানুষদের অভ্যাসে। তাদের দাবি ছিল, মূর্তিরা তাদের কথা শোনে। সে জন্যই তারা মূর্তির সঙ্গে কথা বলত, তাদের গুণগান করত। তাই তাঁর পাঠে প্রথম বাক্যটি, অর্থাৎ তারা শোনে না, এখনো প্রমাণ নয়। এটি দ্বিতীয় বাক্যের জমি তৈরি করে, আর সেই দ্বিতীয় বাক্য তাদের ধরে তাদের নিজেদের বিশ্বাসের জায়গায়।"
+          },
+          {
+            "en": "The proof, he says, rests on what they had seen. Time and again they had called the idols and heard no reply; time and again they had asked and the thing asked for did not come, though the idols stood in plain view with nothing in between. Ar-Razi makes the same point in his own way: people can dispute about whether an idol hears, since that is a matter for reasoning, but they could not say that it answers, for that would deny what their own senses told them.",
+            "bn": "তাঁর মতে প্রমাণটা দাঁড়িয়ে আছে তাদের নিজের চোখে দেখা অভিজ্ঞতার উপর। কতবার তারা মূর্তিকে ডেকেছে, কোনো জবাব শোনেনি। কতবার কিছু চেয়েছে, সেই জিনিস আসেনি। অথচ মূর্তি দাঁড়িয়ে আছে চোখের সামনেই, মাঝখানে কোনো আড়াল নেই। রাযী একই কথা বলেন নিজের মতো করে। মূর্তি শোনে কি না, তা নিয়ে মানুষ তর্ক করতে পারে, কারণ সেটা বুদ্ধি দিয়ে বিচারের বিষয়। কিন্তু মূর্তি জবাব দেয়, এ কথা তারা বলতে পারত না। তাতে নিজেদের ইন্দ্রিয়ের সাক্ষ্যই অস্বীকার করা হতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Word Back, No Help",
+          "bn": "কথাও ফেরে না, সাহায্যও না"
+        },
+        "p": [
+          {
+            "en": "Ma stajabu lakum: they would not answer you. What kind of answer is meant? At-Tabari takes it as speech. Were they given hearing and did they understand you, they still could not reply, because they do not speak, and not everyone who hears words finds it easy to answer them. Yet the report he then brings from Qatada turns to benefit: they would not accept that from you, nor would they be of use to you in it. Ibn Kathir's gloss is about ability: they have no power to do what you ask of them.",
+            "bn": "মাস্তাজাবু লাকুম: তারা তোমাদের সাড়া দিত না। কোন ধরনের সাড়া? তাবারী একে নেন কথার জবাব হিসেবে। তাদের যদি শোনার শক্তি দেওয়াও হতো, তোমাদের কথা যদি বুঝতও, তবু জবাব দিতে পারত না, কারণ তারা কথা বলে না। আর কথা শুনতে পেলেই যে সবার পক্ষে জবাব দেওয়া সহজ হয়, তা-ও নয়। অথচ এরপর কাতাদার যে বর্ণনা তিনি আনেন, তা ঘুরে যায় উপকারের দিকে: তারা তোমাদের কাছ থেকে তা গ্রহণ করত না, এতে তোমাদের কোনো উপকারও করত না। ইবন কাসীরের ব্যাখ্যা সামর্থ্য নিয়ে: তোমরা যা চাও, তা করার ক্ষমতা তাদের নেই।"
+          },
+          {
+            "en": "Ibn 'Ashur says the verb can carry both senses, replying to one who calls out and granting one who asks. Al-Qurtubi records one more reading, under the words it is said: had We given them minds and life so that they heard your call, they would have been more obedient to Allah than you are, and would not have answered you in disbelief. As-Sa'di gives two reasons side by side: they own nothing, and most of them are not pleased with the worship of those who worship them. Ma'arif al-Qur'an adds that they have no control over it, and cannot intercede with Allah for anyone without His permission.",
+            "bn": "ইবন আশূর বলেন, ক্রিয়াটি দুই অর্থই ধরতে পারে: যে ডাকছে তার ডাকে জবাব দেওয়া, আর যে চাইছে তার চাওয়া পূরণ করা। কুরতুবী 'বলা হয়েছে' বলে আরও একটি পাঠ তুলে ধরেন: আমি যদি তাদের বুদ্ধি ও জীবন দিতাম আর তারা তোমাদের ডাক শুনত, তবে তারা তোমাদের চেয়ে আল্লাহর বেশি অনুগত হতো, কুফরির কাজে তোমাদের সাড়া দিত না। সা'দী দুটি কারণ পাশাপাশি রাখেন: তারা কোনো কিছুর মালিক নয়, আর যারা তাদের ইবাদত করে, তাদের সেই ইবাদতে তাদের অধিকাংশই সন্তুষ্ট নয়। মাআরিফুল কুরআন যোগ করে, যা চাওয়া হয় তার উপর তাদের কোনো নিয়ন্ত্রণ নেই, আর আল্লাহর অনুমতি ছাড়া কারও জন্য তাঁর কাছে সুপারিশও তারা করতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Your Partnership, Not Theirs",
+          "bn": "শরীক বানানোর কাজটা তোমাদেরই"
+        },
+        "p": [
+          {
+            "en": "Wa yawma l-qiyamati yakfuruna bi-shirkikum: and on the Day of Resurrection they will deny your association. The verb comes from kufr, and here, Ibn 'Ashur says, it means a denial that carries dislike. He also points at the small ending -kum: the shirk is attached to those who did it. It is your making them partners in godhood with Allah. At-Tabari says the gods will disown ever having been a partner to Allah in this world, and he reports from Qatada that they will neither be pleased with it nor acknowledge it.",
+            "bn": "ওয়া ইয়াওমাল কিয়ামাতি ইয়াকফুরূনা বিশিরকিকুম: আর কিয়ামতের দিন তারা তোমাদের শরীক করাকে অস্বীকার করবে। ক্রিয়াটি এসেছে কুফর থেকে। ইবন আশূর বলেন, এখানে এর অর্থ এমন অস্বীকার, যার সঙ্গে অপছন্দ মিশে আছে। শেষের ছোট্ট 'কুম' অংশটিও তিনি ধরিয়ে দেন। শিরককে জুড়ে দেওয়া হয়েছে তাদের সঙ্গে, যারা কাজটা করেছে। অর্থাৎ উপাস্য হওয়ায় তোমরাই তাদের আল্লাহর শরীক বানিয়েছ। তাবারী বলেন, দুনিয়ায় তারা কখনো আল্লাহর শরীক ছিল, উপাস্যরা সেদিন এ কথাই অস্বীকার করবে। কাতাদা থেকে তিনি বর্ণনা করেন, তারা এতে সন্তুষ্ট হবে না, একে স্বীকৃতিও দেবে না।"
+          },
+          {
+            "en": "Al-Baghawi puts words to the denial: they will say, it was not us you were worshipping. That is the sentence of 10:28, and al-Baydawi cites it here too, beside another possibility, that they will admit the partnership was false. Ibn Kathir explains the line by two other passages, 46:5 to 46:6 and 19:81 to 19:82; the reflections on 10:28, 46:5, 46:6 and 19:82 take these up. Ar-Razi watches the direction of travel. The verse first shows that the idols bring no benefit in this world, and then that in the next they bring none either, but harm.",
+            "bn": "বাগাভী অস্বীকারটিকে কথায় রূপ দেন: তারা বলবে, তোমরা আমাদের ইবাদত করতে না। এ কথা ১০:২৮ আয়াতের, আর বায়যাবীও সেটি এখানে আনেন। পাশে তিনি আরেকটি সম্ভাবনা রাখেন: তারা স্বীকার করবে যে এই শরীক বানানো ছিল বাতিল। ইবন কাসীর কথাটি বোঝান আরও দুই জায়গার আয়াত দিয়ে, ৪৬:৫ ও ৪৬:৬ এবং ১৯:৮১ ও ১৯:৮২। ১০:২৮, ৪৬:৫, ৪৬:৬ ও ১৯:৮২ আয়াতের আলোচনায় এগুলো বিস্তারিত আছে। রাযী খেয়াল করেন কথার গতিপথ। আয়াত প্রথমে দেখায়, মূর্তি দুনিয়ায় কোনো উপকার করে না। তারপর দেখায়, আখিরাতেও করবে না, বরং সেখানে তাদের দিক থেকে আসবে ক্ষতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Worshipped Speak Up",
+          "bn": "যাদের ডাকা হতো, তারা যা বলবে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi first explains the denial as their rejecting that you ever worshipped them. It may belong, he then says, to those worshipped who have understanding: angels, jinn, prophets and devils. They will deny that what was done was right, and deny that they ever ordered it. His example is 'Isa (AS) in 5:116: it is not for me to say what I have no right to. The idols may be included as well, he says, in the sense that Allah gives them life so that they can announce that they are not worthy of worship. He allows both and does not choose between them.",
+            "bn": "কুরতুবী প্রথমে অস্বীকারটি বোঝান এভাবে: তোমরা যে তাদের ইবাদত করেছিলে, সেটাই তারা মানবে না। তারপর বলেন, কথাটি সেই উপাস্যদের নিয়ে হতে পারে, যাদের বোধশক্তি আছে: ফেরেশতা, জিন, নবী ও শয়তান। যা করা হয়েছে তা ন্যায্য ছিল, এ কথা তারা অস্বীকার করবে। এর আদেশ তারা দিয়েছিল, সেটাও অস্বীকার করবে। তাঁর উদাহরণ ৫:১১৬ আয়াতে ঈসা (আঃ)-এর কথা: যা বলার অধিকার আমার নেই, তা বলা আমার সাজে না। মূর্তিও এর মধ্যে পড়তে পারে, তিনি বলেন। সে ক্ষেত্রে আল্লাহ তাদের জীবন দেবেন, যাতে তারা জানিয়ে দেয় যে তারা ইবাদতের যোগ্য নয়। দুটিকেই তিনি সম্ভব বলেন, কোনো একটিকে বেছে নেন না।"
+          },
+          {
+            "en": "As-Sa'di gives the disowning the words of the angels in 34:41: exalted are You, You are our protector, not them. Al-Alusi remarks that if angels and their like are meant, their speaking needs no explanation. If idols are meant, Allah will make them able to talk, or else their condition itself will show the denial as clearly as speech. Our own note: no fault falls on an angel or a prophet in any of this. 'Isa (AS) and the angels are the ones clearing themselves of what others did in their name, and they turn to Allah to do it.",
+            "bn": "এই দায়মুক্তির ভাষা হিসেবে সা'দী আনেন ৩৪:৪১ আয়াতে ফেরেশতাদের কথা: আপনি পবিত্র, আমাদের অভিভাবক আপনিই, তারা নয়। আলূসী বলেন, ফেরেশতা বা তাঁদের মতো কেউ উদ্দেশ্য হলে তাঁদের কথা বলায় বোঝানোর কিছু নেই। আর মূর্তি উদ্দেশ্য হলে আল্লাহ তাদের কথা বলার শক্তি দেবেন, অথবা তাদের অবস্থাটাই মুখের ভাষার মতো স্পষ্ট করে অস্বীকারটা দেখিয়ে দেবে। আমাদের নিজের একটি কথা: এসবের কোথাও কোনো ফেরেশতা বা নবীর উপর দোষ আসে না। অন্যেরা তাঁদের নামে যা করেছে, ঈসা (আঃ) ও ফেরেশতারা তা থেকে নিজেদের মুক্ত ঘোষণা করেন, আর সে কথা তাঁরা বলেন আল্লাহর কাছেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is the Aware One?",
+          "bn": "সেই খবর রাখা সত্তা কে?"
+        },
+        "p": [
+          {
+            "en": "The verse could have stopped at the Day. It adds four more words: wa la yunabbi'uka mithlu khabir, and none informs you like one who is aware. At-Tabari takes the aware one to be Allah, from whom nothing that was or will be is hidden: no one can tell of these gods, and of what will pass between them and their worshippers, like Him. Ibn Kathir widens it to the outcomes of things and where they end. Qatada says, in Ibn Kathir's text, that He means Himself, and al-Baghawi phrases it in the first person: none informs you like Me.",
+            "bn": "আয়াতটি কিয়ামতের কথাতেই থেমে যেতে পারত। কিন্তু আরও চারটি শব্দ যোগ হয়েছে: ওয়ালা ইউনাব্বিউকা মিসলু খাবীর, পূর্ণ খবর রাখেন এমন একজনের মতো করে কেউ আপনাকে জানাতে পারে না। তাবারীর মতে এই সত্তা আল্লাহ, যা হয়েছে বা হবে তার কিছুই যাঁর কাছে গোপন নয়। এই উপাস্যদের কথা, আর তাদের ও তাদের পূজারিদের মধ্যে যা ঘটবে সে কথা, তাঁর মতো করে কেউ বলতে পারে না। ইবন কাসীর একে সব বিষয়ের পরিণতি পর্যন্ত ছড়িয়ে দেন। ইবন কাসীরের উদ্ধৃতিতে কাতাদা বলেন, আল্লাহ এখানে নিজেকেই বুঝিয়েছেন। বাগাভী কথাটি সাজান উত্তম পুরুষে: আমার মতো করে কেউ আপনাকে জানায় না।"
+          },
+          {
+            "en": "Al-Alusi also preserves a different view, from Ibn 'Atiyya. The phrase may complete the talk about the idols: no one informs you like one who tells you about itself, and the idols have told about themselves that they are not gods. Al-Alusi finds this far-fetched. Al-Qurtubi keeps to Allah but words the point differently: no one is more aware of Allah's creation than Allah. The word khabir in the verse has no al- before it, and Ibn 'Ashur thinks it was left indefinite, though one particular knower is meant, so that the sentence would be general.",
+            "bn": "আলূসী ইবন আতিয়্যার একটি ভিন্ন মতও ধরে রেখেছেন। কথাটি মূর্তির আলোচনারই শেষ অংশ হতে পারে: নিজের সম্পর্কে যে নিজে জানায়, তার মতো করে কেউ আপনাকে জানায় না। আর মূর্তিরা তো নিজেদের সম্পর্কে জানিয়েই দিয়েছে যে তারা উপাস্য নয়। আলূসীর কাছে এ মত দূরবর্তী। কুরতুবী আল্লাহর অর্থেই থাকেন, তবে কথাটি বলেন অন্যভাবে: আল্লাহর সৃষ্টির খবর আল্লাহর চেয়ে বেশি কেউ রাখে না। আয়াতে খাবীর শব্দের আগে 'আল' নেই। ইবন আশূর মনে করেন, নির্দিষ্ট একজনই উদ্দেশ্য, তবু শব্দটি অনির্দিষ্ট রাখা হয়েছে, যাতে বাক্যটি ব্যাপক হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "News No Reasoning Could Reach",
+          "bn": "যে খবর বুদ্ধি দিয়ে মেলে না"
+        },
+        "p": [
+          {
+            "en": "The you in yunabbi'uka is singular, and the commentators hear it in different ways. At-Tabari has Allah address the Prophet ﷺ by name, O Muhammad, and al-Muyassar writes, O Messenger. Ar-Razi allows that, and allows also that it is meant for nobody in particular: you who are listening, whoever you are. Ibn 'Ashur holds to the general sense, because the sentence was sent out the way proverbs are. He adds that the verb is built on naba', which is news of a grave and important event.",
+            "bn": "ইউনাব্বিউকা শব্দের 'আপনাকে' একবচন, আর তাফসীরকারেরা এতে একাধিক শ্রোতা খুঁজে পান। তাবারীর ব্যাখ্যায় আল্লাহ এখানে নবী ﷺ-কে নাম ধরে সম্বোধন করেন, হে মুহাম্মাদ। মুয়াসসারে আছে, হে রাসূল। রাযী এ সম্ভাবনা রাখেন, আবার এটাও রাখেন যে কথাটি বিশেষ কারও জন্য নয়: হে শ্রোতা, আপনি যে-ই হোন। ইবন আশূর ব্যাপক অর্থেই থাকেন, কারণ বাক্যটি বলা হয়েছে প্রবাদের ধাঁচে। তিনি আরও বলেন, ক্রিয়াটি এসেছে নাবা থেকে, যার অর্থ গুরুতর ও গুরুত্বপূর্ণ ঘটনার খবর।"
+          },
+          {
+            "en": "Why does such a sentence close the verse? Ar-Razi explains it through the first of his two addressees. That wood and stone should speak on the Day of Resurrection and call their worshipper a liar is not something reason alone could discover; it is known only because Allah has told it. It sounds astonishing, and it is just as He said, because the One who reports it is aware. As-Sa'di turns that into counsel: be as certain of this matter as if you had seen it with your own eyes, and let no doubt into it.",
+            "bn": "আয়াতের শেষে এমন বাক্য কেন? দুই সম্ভাব্য শ্রোতার প্রথমজনের প্রসঙ্গে রাযী তা বুঝিয়ে দেন। কিয়ামতের দিন কাঠ আর পাথর কথা বলবে, নিজের পূজারিকে মিথ্যাবাদী বলবে, শুধু বুদ্ধি খাটিয়ে এ কথা জানার উপায় নেই। জানা গেছে কেবল আল্লাহ জানিয়েছেন বলে। শুনতে আশ্চর্য লাগে, তবু তিনি যেমন বলেছেন ঠিক তেমনই হবে, কারণ খবরটা দিচ্ছেন এমন একজন যিনি সব খবর রাখেন। সা'দী এখান থেকে উপদেশ টানেন: বিষয়টিতে এমন নিশ্চিত থাকুন যেন নিজের চোখে দেখেছেন, কোনো সন্দেহকে জায়গা দেবেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning Toward a Living Answer",
+          "bn": "যিনি সাড়া দেন, তাঁর দিকে ফেরা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari draws a question out of the verse: how can you worship besides Allah what has this description, with no benefit for you and no power to harm you, and leave the worship of Him in whose hand are your benefit and your harm, who created you and blessed you? He addresses it to the idol worshippers of that time, of whom the verse speaks. The verse describes what it describes, and it licenses nothing against any living person or community: no mockery of anyone's worship, no insult, and no charge laid against a fellow believer.",
+            "bn": "তাবারী আয়াতটি থেকে একটি প্রশ্ন বের করে আনেন। যার অবস্থা এই, যার কাছে তোমাদের কোনো উপকার নেই, তোমাদের ক্ষতি করার ক্ষমতাও নেই, আল্লাহকে ছেড়ে তার ইবাদত কীভাবে করো? আর তাঁর ইবাদত কীভাবে ছেড়ে দাও, যাঁর হাতে তোমাদের উপকার ও ক্ষতি, যিনি তোমাদের সৃষ্টি করেছেন, নিয়ামত দিয়েছেন? প্রশ্নটি তিনি রাখেন সেই সময়ের মূর্তিপূজারিদের সামনে, যাদের কথা আয়াতে আছে। আয়াত যা বর্ণনা করে, তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না: কারও উপাসনা নিয়ে বিদ্রূপ নয়, অপমান নয়, কোনো মুমিন ভাইবোনের বিরুদ্ধে অভিযোগও নয়।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith or an occasion of revelation to 35:14, so none is quoted. What the verse leaves behind is a direction. Everything it denies to others, hearing, answering and standing by the caller on the Day, makes a reader look for the One who has it, and 2:186 gives His own word: I am near, I answer the call of the caller when he calls on Me.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই ৩৫:১৪ আয়াতের সঙ্গে কোনো হাদীস বা নাযিলের উপলক্ষ জুড়ে দেয়নি, তাই এখানে কোনো হাদীস উদ্ধৃত হলো না। আয়াতটি পাঠকের হাতে দিয়ে যায় একটা দিক। শোনা, সাড়া দেওয়া, কিয়ামতের দিন পাশে থাকা, এর সবই এখানে অন্যদের বেলায় নাকচ হয়ে গেছে। তখন মন খোঁজে তাঁকে, যাঁর কাছে এসব আছে। ২:১৮৬ আয়াতে তাঁর নিজের কথা: আমি কাছেই আছি, যে ডাকে আমি তার ডাকে সাড়া দিই, যখন সে আমাকে ডাকে।"
+          },
+          {
+            "en": "If you have long asked Allah for something and seen nothing yet, this verse is not speaking about your prayer. Its words, they would not answer you, are said of what people called on besides Him, never of Him. The reflections on 2:186 and 40:60 stay with the call that seems unanswered; commentators quoted there say the response may come in another form than the thing asked, or be stored for the Hereafter. So call on Him today about one thing you have been carrying in silence, and call as someone who is heard.",
+            "bn": "আপনি হয়তো বহুদিন ধরে আল্লাহর কাছে কিছু চাইছেন, এখনো কিছুই দেখেননি। এ আয়াত আপনার সেই দোয়ার কথা বলছে না। তারা সাড়া দিত না, এ কথা বলা হয়েছে তাদের নিয়ে, আল্লাহকে ছেড়ে মানুষ যাদের ডাকত; আল্লাহকে নিয়ে কখনো নয়। যে ডাকের উত্তর আসেনি বলে মনে হয়, তার কথা আছে ২:১৮৬ ও ৪০:৬০ আয়াতের আলোচনায়। সেখানে উদ্ধৃত তাফসীরকারেরা বলেন, সাড়া আসতে পারে চাওয়া জিনিসের বদলে অন্য কোনো রূপে, অথবা তা জমা থাকতে পারে আখিরাতের জন্য। তাই যে একটি কথা এতদিন চুপচাপ বয়ে বেড়াচ্ছেন, আজ সেটা নিয়েই তাঁকে ডাকুন। ডাকুন এই বিশ্বাসে যে আপনার ডাক শোনা হচ্ছে।"
+          }
+        ]
+      }
+    ]
+  },
   "35:15": {
     "sections": [
       {
