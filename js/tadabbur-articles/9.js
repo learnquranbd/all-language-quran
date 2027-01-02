@@ -6047,6 +6047,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:48": {
+    "sections": [
+      {
+        "h": {
+          "en": "Evidence From Their Own Past",
+          "bn": "প্রমাণ তাদেরই অতীতে"
+        },
+        "p": [
+          {
+            "en": "Laqadi btaghawu l-fitnata min qabl: they had already sought discord before. 9:47 told what these men would have done had they marched to Tabuk. A listener might ask how anyone can be sure of a thing that never happened, and this verse answers from the record. Ibn 'Ashur reads it as the reason behind the statement in 9:47: it shows that this had long been their habit. Al-Biqa'i says Allah sets out the proof by reminding the believers of things they had already seen from these men.",
+            "bn": "লাকাদিবতাগাউল ফিতনাতা মিন কাবল: এর আগেও তারা ফিতনা চেয়েছে। এই লোকেরা তাবুকে বের হলে কী করত, ৯:৪৭ আয়াত তা বলেছে। শ্রোতার মনে প্রশ্ন জাগতে পারে, যা ঘটেইনি তা নিয়ে এত নিশ্চিত হওয়া যায় কীভাবে? এ আয়াত উত্তর দেয় তাদের পুরোনো হিসাব খুলে। ইবন আশূর একে ৯:৪৭ আয়াতের কথাটার কারণ হিসেবে পড়েন: এতে বোঝা যায়, এটাই ছিল তাদের বহুদিনের স্বভাব। বিকাঈ বলেন, মুমিনরা এই লোকদের কাছ থেকে আগে যা যা নিজের চোখে দেখেছেন, আল্লাহ তা মনে করিয়ে দিয়ে প্রমাণ হাজির করছেন।"
+          },
+          {
+            "en": "As-Sa'di puts it briefly: they had precedents in evil. The verse has sixteen words in Arabic and moves in three steps: what they wanted, what they did about it, and how it ended. Abu as-Su'ud hears comfort in this verse and 9:47, for the Messenger ﷺ and the believers, over those who stayed behind. Ibn 'Atiyya hears the plotters made small: they had long worked against Islam, and Allah brought their effort to nothing.",
+            "bn": "সা'দী অল্প কথায় বলেন, মন্দ কাজে তাদের আগের নজির আছে। আরবিতে আয়াতটি ষোলো শব্দের, আর এগোয় তিনটি ধাপে: তারা কী চেয়েছিল, সেজন্য কী করেছিল, আর শেষটা কী হলো। আবুস সুঊদ এ আয়াত আর ৯:৪৭ আয়াতে সান্ত্বনা শোনেন। যারা পেছনে রয়ে গেল, তাদের নিয়ে রাসূল ﷺ ও মুমিনদের মনে যে কষ্ট, এ তারই সান্ত্বনা। ইবন আতিয়্যা শোনেন চক্রান্তকারীদের তুচ্ছ করে দেওয়ার সুর: বহুদিন ধরে তারা ইসলামের বিরুদ্ধে খেটেছে, আর আল্লাহ তাদের সব চেষ্টা বাতিল করে দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far Back Is Before?",
+          "bn": "'আগে' মানে কত আগে?"
+        },
+        "p": [
+          {
+            "en": "Before what? Before this campaign, say az-Zamakhshari, ar-Razi, Ibn al-Jawzi and Tantawi. Then which event? At-Tabari and al-Baghawi point to 'Abdullah ibn Ubayy on the day of Uhud, when he turned back with those who followed him; az-Zamakhshari and Ma'arif al-Qur'an name Uhud too. Ibn 'Ashur adds the aim: a third of the army broke away to cast fear into the Muslims who would see it go. That withdrawal is told in the reflections on 3:122 and 3:166 to 3:168.",
+            "bn": "কীসের আগে? যামাখশারী, রাযী, ইবনুল জাওযী ও তানতাবী বলেন, এই অভিযানের আগে। তাহলে কোন ঘটনা? তাবারী ও বাগাভী দেখান উহুদের দিনের আবদুল্লাহ ইবন উবাইকে, যেদিন সে নিজের অনুসারীদের নিয়ে ফিরে গিয়েছিল। যামাখশারী ও মাআরিফুল কুরআনও উহুদের নাম নেয়। ইবন আশূর উদ্দেশ্যটাও বলেন: সৈন্যদলের তিন ভাগের এক ভাগ সরে গিয়েছিল, যাতে সেই দৃশ্য দেখে মুসলিমদের মনে ভয় ঢোকে। সেই ফিরে যাওয়ার কথা আছে ৩:১২২ এবং ৩:১৬৬ থেকে ৩:১৬৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Others start earlier and go on longer. Ibn Kathir counts from the Prophet's ﷺ first arrival in Madinah, when the pagan Arabs of the time shot at him from a single bow, an Arabic idiom for joining forces, and opponents inside the city, the hypocrites among them, fought him. As-Sa'di says: when you emigrated to Madinah. Ibn 'Atiyya takes in the whole stretch from the Hijra, Uhud included. The Muyassar names Uhud and the Trench, and al-Biqa'i's list is longer still. For these readers the verse recalls the habit of years, and Uhud is one entry in it.",
+            "bn": "অন্যরা শুরু করেন আরও আগে থেকে, আর হিসাবটা টানেন আরও দূর। ইবন কাসীর গোনেন নবী ﷺ মদীনায় প্রথম পা রাখার সময় থেকে। সে সময়ের মুশরিক আরবরা তখন এক ধনুক থেকে তাঁর দিকে তীর ছুড়েছিল (আরবি বাগধারায় এর মানে একজোট হওয়া), আর শহরের ভেতরের বিরোধীরা, মুনাফিকরাও যাদের মধ্যে ছিল, তাঁর বিরুদ্ধে লড়েছিল। সা'দী বলেন, যখন তোমরা মদীনায় হিজরত করলে। ইবন আতিয়্যা হিজরত থেকে পুরো সময়টাই ধরেন, উহুদসহ। মুয়াসসার উহুদ ও খন্দকের নাম নেয়, বিকাঈর তালিকা আরও লম্বা। এঁদের পাঠে আয়াতটি বহু বছরের একটা অভ্যাস মনে করিয়ে দেয়, উহুদ তার একটা ঘটনা মাত্র।"
+          },
+          {
+            "en": "A third answer comes from Ibn Jurayj, relayed by al-Qurtubi, ar-Razi, Ibn 'Ashur and Abu as-Su'ud. Twelve hypocrites stood at a mountain pass on the night of the 'Aqaba to take the Prophet ﷺ by surprise and kill him; in Abu as-Su'ud's telling, Allah turned them back, frustrated. The reflection on 9:74 says more about that night. Al-Qurtubi's own gloss names no event: before their affair came to light and revelation came down with what they hid. We leave these readings side by side.",
+            "bn": "তৃতীয় উত্তরটি ইবন জুরাইজের। কুরতুবী, রাযী, ইবন আশূর ও আবুস সুঊদ তা উদ্ধৃত করেন। আকাবার রাতে বারোজন মুনাফিক এক গিরিপথে দাঁড়িয়েছিল, নবী ﷺ-কে অতর্কিতে হত্যা করবে বলে; আবুস সুঊদের বর্ণনায় আছে, আল্লাহ তাদের ব্যর্থ করে ফিরিয়ে দেন। সেই রাতের কথা আরও আছে ৯:৭৪ আয়াতের আলোচনায়। কুরতুবীর নিজের ব্যাখ্যা কোনো ঘটনার নাম নেয় না: তাদের ব্যাপারটা ফাঁস হওয়ার আগে, আর তারা যা লুকাত তা নিয়ে ওহী নামার আগে। আমরা মতগুলো পাশাপাশিই রাখছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Separation After Affection",
+          "bn": "ভালোবাসার পরে বিচ্ছেদ"
+        },
+        "p": [
+          {
+            "en": "What did they seek? The word fitna also stands in 9:47 and 9:49, both with their own reflections. Here at-Tabari explains that they tried to turn the Companions from their religion and were eager to send them back to disbelief. Al-Qurtubi says corruption and ruin. Al-Mawardi says stirring up disagreement and splitting people who were united. Ibn al-Jawzi records two short answers: evil, from Ibn 'Abbas (RA), and shirk, from Muqatil.",
+            "bn": "তারা কী চেয়েছিল? ফিতনা শব্দটি ৯:৪৭ ও ৯:৪৯ আয়াতেও আছে, আর দুটিরই আলাদা আলোচনা আছে। এখানে তাবারীর ব্যাখ্যা: তারা সাহাবীদের দীন থেকে সরাতে চেয়েছিল, কুফরে ফিরিয়ে নেওয়ার জন্য উঠেপড়ে লেগেছিল। কুরতুবী বলেন ফাসাদ ও সর্বনাশ। মাওয়ারদী বলেন মতবিরোধ বাধানো, আর ঐক্যে থাকা মানুষদের ভাগ করে ফেলা। ইবনুল জাওযী দুটি ছোট উত্তর তুলে ধরেন: ইবন আব্বাস (রাঃ) থেকে, অকল্যাণ; আর মুকাতিল থেকে, শিরক।"
+          },
+          {
+            "en": "Ar-Razi defines it from the inside: fitna is the disagreement that brings separation after affection. The hypocrites sought exactly this for the Muslims, he says, and Allah kept them safe from it. His definition carries a thought that we draw out ourselves. Separation of this kind needs a bond to work on; strangers cannot be estranged. So what was being aimed at was one of the most precious things in Madinah, the affection of which 8:63 says that Allah joined their hearts, and that all the wealth on earth could not have done it.",
+            "bn": "রাযী সংজ্ঞা দেন ভেতর থেকে: ফিতনা সেই মতবিরোধ, যা ভালোবাসার পরে বিচ্ছেদ ডেকে আনে। তিনি বলেন, মুনাফিকরা মুসলিমদের জন্য ঠিক এটাই চেয়েছিল, আর আল্লাহ তাঁদের এ থেকে নিরাপদ রেখেছেন। সংজ্ঞাটির ভেতরে একটা কথা লুকিয়ে আছে, তা আমরা নিজেরা টেনে বের করছি। এমন বিচ্ছেদ ঘটাতে আগে একটা বন্ধন লাগে; যারা অচেনা, তাদের আর পর করা যায় না। তাই নিশানা ছিল মদীনার সবচেয়ে দামি জিনিসগুলোর একটি, সেই ভালোবাসা। ৮:৬৩ আয়াত বলে, আল্লাহই তাঁদের অন্তর জুড়ে দিয়েছেন, পৃথিবীর সব সম্পদ খরচ করেও তা করা যেত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turned Over, Back to Belly",
+          "bn": "উল্টেপাল্টে দেখা"
+        },
+        "p": [
+          {
+            "en": "Wa-qallabu laka l-umur: and they turned matters over for you. To turn a matter over, says ar-Razi, is to handle it and go back over it in order to plan and reflect; a man of many ruses is called huwwal qullab, shifting and turning. Ibn 'Atiyya pictures something flipped back to belly, its sides and parts inspected, every ruse tried. Tantawi adds the purpose: to learn which side would lead to the goal they wanted.",
+            "bn": "ওয়া কাল্লাবূ লাকাল উমূর: আর তারা আপনার জন্য বিষয়গুলো উল্টেপাল্টে দেখেছে। রাযী বলেন, কোনো বিষয় ওল্টানো মানে পরিকল্পনা ও চিন্তার জন্য তা নাড়াচাড়া করা, বারবার তাতে ফিরে আসা। যে মানুষ নানা কৌশল জানে, আরবরা তাকে বলে হুওয়াল কুল্লাব, যে কেবলই দিক বদলায় আর উল্টায়। ইবন আতিয়্যা ছবিটা আঁকেন এভাবে: জিনিসটার পিঠ উল্টে পেট দেখা, তার সব পাশ আর অংশ পরখ করা, কোনো কৌশলই বাদ না রাখা। এত দেখাদেখির উদ্দেশ্য কী, তানতাবী তা বলেন: কোন দিক দিয়ে গেলে কাঙ্ক্ষিত লক্ষ্যে পৌঁছানো যায়, তা জানা।"
+          },
+          {
+            "en": "Ibn 'Ashur says the doubled letter in qallabu shows the force of the act, and he allows three senses. They examined things inside and out, again and again, and put plots to work. Or they searched and spied, to learn the Muslims' condition and report it to the enemy. Or they reversed things, hiding what was plain and bringing out what was hidden. Al-umur, he says, are matters of which you know some and do not know others.",
+            "bn": "ইবন আশূর বলেন, কাল্লাবূ শব্দের দ্বিত্ব অক্ষরটি কাজের জোর বোঝায়, আর তিনি তিনটি অর্থের সুযোগ রাখেন। এক, তারা বারবার সবকিছুর ভেতর-বাহির খুঁটিয়ে দেখেছে আর চক্রান্ত চালিয়েছে। দুই, তারা খোঁজাখুঁজি ও গোয়েন্দাগিরি করেছে, যাতে মুসলিমদের অবস্থা জেনে শত্রুকে জানানো যায়। তিন, তারা বিষয় উল্টে দিয়েছে: যা প্রকাশ্য ছিল তা লুকিয়েছে, যা গোপন ছিল তা বের করে এনেছে। আর আল-উমূর, তাঁর কথায়, এমন সব বিষয়, যার কিছু তোমরা জানো, কিছু জানো না।"
+          },
+          {
+            "en": "Careful thought is not what the verse faults; this distinction is our own. Turning a question over is what a responsible person does before deciding. In 3:159 the Prophet ﷺ himself is told to consult his Companions in the matter, and in 42:38 the believers settle their affair by consultation. Here the effort was spent, as at-Tabari says, on bringing to nothing the religion he was sent with. The fault lay in the aim. An honest objection, or advice nobody wanted to hear, is not the discord meant here.",
+            "bn": "ভেবেচিন্তে কাজ করাকে আয়াতটি দোষ দেয় না; এই পার্থক্যটা আমরা নিজেরা টানছি। সিদ্ধান্তের আগে প্রশ্নটা উল্টেপাল্টে দেখা তো দায়িত্বশীল মানুষেরই কাজ। ৩:১৫৯ আয়াতে স্বয়ং নবী ﷺ-কে বলা হয়েছে কাজের ব্যাপারে সাহাবীদের সঙ্গে পরামর্শ করতে, আর ৪২:৩৮ আয়াতে মুমিনরা নিজেদের কাজ ঠিক করে পরামর্শে। এখানে সেই খাটুনি খরচ হয়েছে, তাবারীর কথায়, তাঁকে যে দীন দিয়ে পাঠানো হয়েছে তা বাতিল করার পেছনে। দোষটা ছিল লক্ষ্যে। সৎ আপত্তি, কিংবা কেউ শুনতে চায়নি এমন পরামর্শ, এখানে বলা ফিতনা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Behind a Friendly Face",
+          "bn": "হাসিমুখের আড়ালে"
+        },
+        "p": [
+          {
+            "en": "What did the turning look like in practice? Al-Mawardi says the phrase can bear four meanings. They helped the believers outwardly while siding with the idolaters in secret. They said with their mouths what was not in their hearts. They waited for fortunes to turn and watched for openings. They swore by Allah, had we been able we would have gone out with you, the oath reported in 9:42. Ibn al-Jawzi counts five answers, three of them credited to al-Mawardi.",
+            "bn": "কাজের বেলায় এই ওলটপালট দেখতে কেমন ছিল? মাওয়ারদী বলেন, কথাটার চারটি অর্থ হতে পারে। বাইরে মুমিনদের সাহায্য করা, ভেতরে মুশরিকদের পক্ষ নেওয়া। মুখে এমন কথা বলা, যা অন্তরে নেই। দিন বদলের অপেক্ষায় থাকা, সুযোগ খোঁজা। আর আল্লাহর নামে কসম খাওয়া: পারলে আমরা অবশ্যই আপনাদের সঙ্গে বের হতাম। এই কসমের কথা ৯:৪২ আয়াতে আছে। ইবনুল জাওযী গোনেন পাঁচটি উত্তর, তার তিনটি তিনি মাওয়ারদীর নামে দেন।"
+          },
+          {
+            "en": "The other two in Ibn al-Jawzi are from Ibn 'Abbas (RA), that they sought hidden harm for him, and from Abu Sulayman ad-Dimashqi, that they schemed to scatter his affair and undo his religion. Neither author chooses among them, and nor do we. Al-Mawardi's four have something in common, and this is our own remark: each of them can be done with a friendly face. That gives us no reason to search the smiles around us. Allah made known what those hearts held; we are not asked to guess at anyone's.",
+            "bn": "ইবনুল জাওযীর বাকি দুটি উত্তরের একটি ইবন আব্বাস (রাঃ)-এর: তারা গোপনে তাঁর ক্ষতি চেয়েছিল। অন্যটি আবু সুলাইমান আদ-দিমাশকীর: তারা তাঁর কাজ এলোমেলো করতে আর তাঁর দীন বাতিল করতে কৌশল এঁটেছিল। দুই লেখকের কেউ এগুলোর একটিকে বেছে নেননি, আমরাও নিচ্ছি না। তবে মাওয়ারদীর চারটি পাশাপাশি রাখলে একটা মিল চোখে পড়ে, আর কথাটা আমাদের নিজেদের: চারটিই হাসিমুখে করা যায়। তাই বলে চারপাশের হাসিমুখগুলোকে সন্দেহ করার কোনো কারণ নেই। ওই অন্তরগুলোতে কী ছিল, তা আল্লাহ জানিয়ে দিয়েছেন; কারও অন্তর নিয়ে অনুমান করতে আমাদের বলা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Came, and What Appeared",
+          "bn": "কী এল, কী প্রকাশ পেল"
+        },
+        "p": [
+          {
+            "en": "Hatta ja'a l-haqq: until the truth came. Tantawi says hatta closes a sentence left unspoken: they kept up their war on the call until that point. What is the truth here? Allah's help, say at-Tabari, al-Baghawi and al-Mawardi. Abu Hayyan says the Qur'an and the Messenger's ﷺ law; ar-Razi, the Qur'an and the call of Muhammad ﷺ. Al-Biqa'i hears the promise made earlier, now standing firm beyond dispute.",
+            "bn": "হাত্তা জাআল হাক্ক: অবশেষে সত্য এসে গেল। তানতাবী বলেন, হাত্তা এখানে একটা অনুচ্চারিত বাক্যের শেষ সীমা: এই দাওয়াতের বিরুদ্ধে তাদের লড়াই তারা চালিয়ে গেছে, এ পর্যন্ত। এখানে সত্য কোনটি? তাবারী, বাগাভী ও মাওয়ারদী বলেন, আল্লাহর সাহায্য। আবু হাইয়ান বলেন কুরআন ও রাসূল ﷺ-এর শরীয়ত; রাযী বলেন কুরআন ও মুহাম্মাদ ﷺ-এর দাওয়াত। বিকাঈ শোনেন আগে দেওয়া সেই প্রতিশ্রুতি, যা এখন অটল, তর্কের ঊর্ধ্বে।"
+          },
+          {
+            "en": "Then wa-zahara amru llah: and the command of Allah appeared. Most of them take it as His religion: at-Tabari, al-Baghawi, al-Qurtubi and al-Mawardi. Ar-Razi takes it as the causes that Allah brought out and made effective in strengthening the law Muhammad ﷺ brought. Ibn 'Ashur ties both clauses to events. The truth came when the Muslims' weakness ended and the hypocrites were exposed; the command appeared with the opening of Makkah and people entering the religion in crowds.",
+            "bn": "তারপর ওয়া যাহারা আমরুল্লাহ: আর আল্লাহর হুকুম প্রকাশ পেল। বেশিরভাগের কাছে এর অর্থ তাঁর দীন: তাবারী, বাগাভী, কুরতুবী ও মাওয়ারদী এ কথাই বলেন। রাযীর কাছে এ হলো সেসব উপায়-উপকরণ, যা আল্লাহ সামনে এনেছেন আর মুহাম্মাদ ﷺ-এর শরীয়তকে শক্তি জোগাতে কার্যকর করেছেন। ইবন আশূর দুটি কথাকেই ঘটনার সঙ্গে মেলান। সত্য এল যখন মুসলিমদের দুর্বলতা ঘুচল আর মুনাফিকদের আসল রূপ বেরিয়ে পড়ল। আর হুকুম প্রকাশ পেল মক্কা বিজয়ে, মানুষের দলে দলে দীনে প্রবেশে।"
+          },
+          {
+            "en": "Abu Hayyan listens to the verbs. Came, he says, hints that the truth had been gone; appeared, that the command had been like something veiled. Two other verses, 17:81 and 34:49, use the same phrase, ja'a l-haqq, and both go on to speak of falsehood: in the first it vanishes, in the second it neither begins anything nor brings anything back. Placing them here is our own step. In 9:48 what fails is years of careful planning.",
+            "bn": "আবু হাইয়ান ক্রিয়াগুলো কান পেতে শোনেন। তিনি বলেন, 'এল' শব্দে ইঙ্গিত আছে যে সত্য যেন চলে গিয়েছিল, আর 'প্রকাশ পেল' শব্দে ইঙ্গিত আছে যে হুকুমটি যেন পর্দায় ঢাকা ছিল। জাআল হাক্ক কথাটি ১৭:৮১ ও ৩৪:৪৯ আয়াতেও আছে, আর দুটিই এরপর বাতিলের কথা বলে: প্রথমটিতে বাতিল মিলিয়ে যায়, দ্বিতীয়টিতে তা কিছু শুরুও করতে পারে না, ফিরিয়েও আনতে পারে না। আয়াত দুটি এখানে আমরা নিজেরা এনেছি। ৯:৪৮ আয়াতে যা ব্যর্থ হয়, তা বহু বছরের হিসাব করা পরিকল্পনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Said After Badr",
+          "bn": "বদরের পরে তারা যা বলল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir fixes the moment the plotting went under cover. When Allah gave help at Badr and raised His word high, 'Abdullah ibn Ubayy and his companions said that this was a matter which had now set its course, and they entered Islam outwardly. From then on, each time Allah gave strength to Islam and its people, it angered and grieved them. That, Ibn Kathir says, is why the verse ends as it does, with the truth arriving and these men averse to it.",
+            "bn": "চক্রান্ত ঠিক কখন আড়ালে গেল, ইবন কাসীর তা চিহ্নিত করেন। বদরের দিনে আল্লাহ যখন সাহায্য করলেন আর তাঁর কালেমা উঁচু করলেন, আবদুল্লাহ ইবন উবাই ও তার সঙ্গীরা বলল, এ ব্যাপার তো এখন নিজের পথ ধরে ফেলেছে। তারপর তারা বাইরে বাইরে ইসলামে ঢুকল। এরপর আল্লাহ যতবার ইসলাম ও মুসলিমদের শক্তি দিয়েছেন, ততবার তারা রাগে জ্বলেছে, কষ্ট পেয়েছে। ইবন কাসীর বলেন, এজন্যই আয়াতটি এভাবে শেষ হয়: সত্য আসছে, আর এই লোকেরা তাতে নারাজ।"
+          },
+          {
+            "en": "That remark after Badr also closes a long hadith of Usama ibn Zayd (RA) in Sahih al-Bukhari (4566), whose core is quoted in the reflection on 3:186. In it, on a day before Badr, Sa'd ibn 'Ubada (RA) explains the bitterness: the town had agreed to crown Ibn Ubayy, then Allah brought the truth, and it stuck in his throat. The hadith mentions 3:186 and 2:109, not this verse; the link is ours. The Prophet's ﷺ response that day was to pardon him.",
+            "bn": "বদরের পরের ওই কথাটি সহীহ বুখারীর (৪৫৬৬) একটি দীর্ঘ হাদীসের শেষেও আছে। বর্ণনা করেছেন উসামা ইবন যায়দ (রাঃ), আর হাদীসটির মূল অংশ ৩:১৮৬ আয়াতের আলোচনায় উদ্ধৃত আছে। তাতে বদরের আগের এক দিনে সা'দ ইবন উবাদা (রাঃ) এই তিক্ততার কারণ বলেন: শহরের লোকেরা ইবন উবাইকে মুকুট পরাতে একমত হয়েছিল, তারপর আল্লাহ সত্য নিয়ে এলেন, আর তা তার গলায় আটকে গেল। হাদীসটি ৩:১৮৬ ও ২:১০৯ আয়াতের কথা বলে, এ আয়াতের নয়; যোগসূত্রটি আমাদের। সেদিন নবী ﷺ জবাবে তাকে মাফ করে দিয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Averse, and Nothing Stopped",
+          "bn": "নারাজি কিছুই থামায়নি"
+        },
+        "p": [
+          {
+            "en": "Wa-hum karihun: while they were averse. Abu as-Su'ud and al-Alusi read it as: in spite of them. Ar-Razi finds an assurance in it. Whenever they went after this plotting, Allah turned it back on them and brought about the opposite of what they wanted; as it was in the past, so it will be in what is to come. Earlier in the surah, 9:32 and 9:33 each end with a dislike that changes nothing. The three endings belong together, in our reading.",
+            "bn": "ওয়া হুম কারিহূন: অথচ তারা ছিল নারাজ। আবুস সুঊদ ও আলূসী এর অর্থ করেন: তাদের অনিচ্ছা সত্ত্বেও। রাযী এতে ভরসা খুঁজে পান। তারা যখনই এই চক্রান্তে নেমেছে, আল্লাহ তা তাদের দিকেই ফিরিয়ে দিয়েছেন, আর তারা যা চেয়েছিল ঠিক তার উল্টোটা ঘটিয়েছেন। অতীতে যেমন হয়েছে, সামনেও তেমনই হবে। এ সূরারই একটু আগে ৯:৩২ ও ৯:৩৩ আয়াত দুটিও শেষ হয় এমন অপছন্দে, যা কিছুই বদলায় না। আমাদের পাঠে তিনটি সমাপ্তি একই সুরে বাঁধা।"
+          },
+          {
+            "en": "Ibn 'Ashur connects this with their absence from Tabuk. Once the truth had come, they knew their fitna would not harm the Muslims, so they saw no use in marching with them and excused themselves from the start. As-Sa'di says their plot was undone and their falsehood faded, and the believers need not mind that such people stay behind.",
+            "bn": "তাবুকে তাদের না যাওয়ার সঙ্গে ইবন আশূর এটাকে মেলান। সত্য এসে যাওয়ার পর তারা বুঝেছিল, তাদের ফিতনায় মুসলিমদের ক্ষতি হবে না। তাই সঙ্গে বের হওয়ায় তারা কোনো লাভ দেখেনি, শুরু থেকেই ওজর দিয়েছে। সা'দী বলেন, তাদের চক্রান্ত ভেস্তে গেছে, তাদের বাতিল মিলিয়ে গেছে; এমন লোক পেছনে রয়ে গেলে মুমিনদের তা নিয়ে ভাবার কিছু নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "My Own Late-Night Planning",
+          "bn": "আমার নিজের রাতজাগা হিসাব"
+        },
+        "p": [
+          {
+            "en": "The verse describes hypocrites of Madinah in the Prophet's ﷺ time and names none of them; at-Tabari relays names in two reports, and the lists differ. It licenses nothing against any living person or community. Nobody may use it to call a critic, a rival or a fellow Muslim a hypocrite, for Allah knew those hearts and we do not know anyone's. Even to such men 9:74 held out repentance. None of the commentaries read here ties a hadith from the well-known collections to this verse.",
+            "bn": "আয়াতটি নবী ﷺ-এর যুগের মদীনার মুনাফিকদের বর্ণনা দেয়, কারও নাম নেয় না। তাবারী দুটি বর্ণনায় কিছু নাম আনেন, তবে তালিকা দুটি এক নয়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। সমালোচক, প্রতিদ্বন্দ্বী বা অন্য কোনো মুসলিমকে মুনাফিক বলতে কেউ একে কাজে লাগাতে পারে না। ওই অন্তরগুলোর খবর আল্লাহ জানতেন, আমরা কারও অন্তরের খবর জানি না। এমন লোকদের সামনেও ৯:৭৪ আয়াত তওবার দরজা খোলা রেখেছিল। এখানে পড়া তাফসীরগুলোর কোনোটি প্রসিদ্ধ হাদীসগ্রন্থের কোনো হাদীসকে এ আয়াতের সঙ্গে যুক্ত করেনি।"
+          },
+          {
+            "en": "What is left for me is the last word, averse. A good thing can displease me only because it came through someone else: a cousin's repaired marriage, a colleague's better idea, a class at the mosque that I did not start. I offer congratulations, and later, in the dark, I turn it over and look for the weak side. I can use that same hour differently and ask which side of it needs a hand.",
+            "bn": "আমার জন্য যা থাকে তা ওই শেষ শব্দটা, নারাজ। ভালো একটা জিনিস শুধু এজন্যই আমার খারাপ লাগতে পারে যে তা এসেছে অন্যের হাত ধরে: চাচাতো ভাইয়ের জোড়া লাগা সংসার, সহকর্মীর আরও ভালো একটা বুদ্ধি, মসজিদের এমন একটা ক্লাস যা আমি শুরু করিনি। মুখে অভিনন্দন জানাই, তারপর রাতের অন্ধকারে জিনিসটা উল্টেপাল্টে দেখি আর দুর্বল দিকটা খুঁজি। ওই একই সময়টা আমি অন্যভাবেও কাটাতে পারি, ভাবতে পারি এর কোন দিকটায় একটু হাত লাগানো দরকার।"
+          },
+          {
+            "en": "If someone close to me has worked against me, at home or at work, this verse is not a name for them, and no reason to suspect everyone else. It does hold a comfort: years of hidden planning were never hidden from Allah, and they did not stop the truth. Guarding myself and asking for help is not scheming. I can keep my own work clean and ask in words of my own, which are not a Sunnah du'a: O Allah, heal what was hurt in me, make me glad when truth arrives, whoever carries it, and never let me lie awake planning harm for anyone.",
+            "bn": "কাছের কেউ যদি ঘরে বা কাজের জায়গায় আমার বিরুদ্ধে কিছু করে থাকে, এ আয়াত তার গায়ে লাগানোর কোনো নাম নয়, বাকি সবাইকে সন্দেহ করার কারণও নয়। তবে এতে একটা সান্ত্বনা আছে: বহু বছরের গোপন পরিকল্পনা আল্লাহর কাছে কখনো গোপন ছিল না, আর তা সত্যকে আটকাতেও পারেনি। নিজেকে রক্ষা করা আর সাহায্য চাওয়া চক্রান্ত নয়। আমি নিজের কাজটা পরিষ্কার রাখতে পারি, আর নিজের ভাষায় চাইতে পারি, যা কোনো সুন্নাহর দোয়া নয়: হে আল্লাহ, আমার ভেতরে যা আঘাত পেয়েছে তা সারিয়ে দিন, সত্য যার হাতেই আসুক, তা এলে আমাকে খুশি করুন, আর কারও ক্ষতির পরিকল্পনায় আমাকে কখনো রাত জাগতে দেবেন না।"
+          }
+        ]
+      }
+    ]
+  },
   "9:49": {
     "sections": [
       {

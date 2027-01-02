@@ -82457,6 +82457,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What life wears away, Allah can make new; speak of His promise with modesty, and never let any woman feel lesser for her age or her history.",
     "lessonBn": "জীবন যা ক্ষয় করে, আল্লাহ তা নতুন করে গড়তে পারেন। তাঁর প্রতিশ্রুতির কথা বলুন শালীনভাবে, আর বয়স বা অতীতের কারণে কোনো নারীকে কখনো ছোট মনে করাবেন না।"
+  },
+  "9:48": {
+    "reflectionEn": "A group of people wanted division, and they worked at it. They turned matters over, looked at them from every side, and searched for an opening against the Prophet ﷺ. This went on for years. Then the verse says until: the truth came, the command of Allah stood in the open, and they were still averse. Their dislike was real, and it stopped nothing. The verse speaks of hypocrites in the Prophet's ﷺ own time and hands nobody a label for a person living now. What it can hand me is a question about my own nights. When something good is growing and I had no part in it, what do I turn over in my mind: how to help it, or how it might fail?",
+    "reflectionBn": "একদল মানুষ চেয়েছিল ভাঙন, আর সেজন্য খেটেছেও। তারা বিষয়গুলো উল্টেপাল্টে দেখেছে, সব দিক থেকে মেপেছে, নবী ﷺ-এর বিরুদ্ধে একটা ফাঁক খুঁজেছে। বছরের পর বছর এভাবেই চলেছে। তারপর আয়াতে আসে 'অবশেষে': সত্য এসে গেল, আল্লাহর হুকুম সবার সামনে দাঁড়িয়ে গেল, আর তারা তখনো নারাজ। তাদের অপছন্দ সত্যিই ছিল, কিন্তু তাতে কিছুই আটকায়নি। আয়াতটি নবী ﷺ-এর যুগের মুনাফিকদের কথা বলে, আজকের কোনো মানুষের গায়ে লাগানোর মতো তকমা কারও হাতে দেয় না। আমাকে যা দেয় তা হলো নিজের রাতগুলো নিয়ে একটা প্রশ্ন। ভালো কিছু বেড়ে উঠছে, অথচ তাতে আমার কোনো হাত নেই, তখন আমি মনে মনে কী নাড়াচাড়া করি? কীভাবে সাহায্য করব, নাকি কীভাবে তা ভেস্তে যেতে পারে?",
+    "pointsEn": [
+      "Which good thing around me do I quietly hope will not work out, and what is it about it that bothers me?",
+      "When I lie awake planning, whose harm or whose benefit is the plan for?",
+      "Is there a bond between two people that my words have loosened, and what could I say this week to mend it?",
+      "Where does my face say one thing while my heart is waiting for another?",
+      "If someone is working against a good I am trying to do, can I keep doing it well without becoming a schemer myself?"
+    ],
+    "pointsBn": [
+      "আমার আশপাশের কোন ভালো কাজটা সফল না হোক, এমন আশা আমি চুপিচুপি পুষে রাখি? তার কোন জিনিসটা আমাকে খোঁচায়?",
+      "রাত জেগে যখন পরিকল্পনা আঁটি, তা কার ক্ষতির জন্য, আর কার উপকারের জন্য?",
+      "আমার কথায় কি দুজন মানুষের সম্পর্কে ঢিল পড়েছে? এ সপ্তাহে কী বললে তা জোড়া লাগতে পারে?",
+      "কোথায় আমার মুখ বলে এক কথা, আর মন অপেক্ষায় থাকে অন্য কিছুর?",
+      "আমি যে ভালো কাজটা করতে চাইছি, কেউ যদি তার বিরুদ্ধে খাটে, আমি কি নিজে কূটচালে না নেমে কাজটা সুন্দরভাবে চালিয়ে যেতে পারি?"
+    ],
+    "lessonEn": "Do not spend your nights turning over how a good thing might fail; be glad when truth arrives, whoever brings it, and keep working patiently when others work against you.",
+    "lessonBn": "ভালো কিছু কীভাবে ভেস্তে যাবে, সেই হিসাবে রাত কাটাবেন না। সত্য যার হাত ধরেই আসুক, খুশি হোন। আর কেউ আপনার বিরুদ্ধে খাটলেও ধৈর্য ধরে নিজের কাজ করে যান।"
   }
 };
 
