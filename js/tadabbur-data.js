@@ -82817,6 +82817,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer a good call while it is hard and you are able, and never grow content with staying back; what you turn down gladly today may not be yours to ask for tomorrow.",
     "lessonBn": "ভালো কাজের ডাক কঠিন হলেও সামর্থ্য থাকতেই সাড়া দিন। পিছিয়ে থাকায় কখনো খুশি হবেন না। আজ যা হাসিমুখে ফিরিয়ে দিচ্ছেন, কাল তা চাওয়ার সুযোগ না-ও থাকতে পারে।"
+  },
+  "47:23": {
+    "reflectionEn": "These people had ears, and words reached them. They had eyes, and signs passed in front of them. What was gone was the part that lets a word in and lets a sight mean something. The verse calls that a deafness and a blindness, and sets it beside being put far from mercy. It is not about anyone's body: a person who cannot hear or see may have a heart wide awake. So I ask about my own listening. How many reminders have I heard this year, nodded at, and carried nowhere? Which relative have I stopped seeing, though there is no harm to fear? I have no business pinning this verse on someone else. I can only ask Allah to keep my own heart open, while asking is easy.",
+    "reflectionBn": "এদের কান ছিল, কথা কানে পৌঁছাত। চোখ ছিল, নিদর্শন সামনে দিয়ে যেত। হারিয়ে গিয়েছিল ভেতরের সেই জিনিস, যা কথাকে মনে ঢুকতে দেয়, দেখাকে অর্থ দেয়। আয়াত একেই বলছে বধিরতা আর অন্ধত্ব, আর একে রেখেছে রহমত থেকে দূরে পড়ার পাশে। কারও শরীরের কথা এখানে হচ্ছে না। যিনি কানে শোনেন না বা চোখে দেখেন না, তাঁর অন্তর পুরোপুরি জেগে থাকতে পারে। তাই প্রশ্নটা আমার নিজের শোনা নিয়ে। এ বছর কত নসিহত শুনলাম, মাথা নাড়লাম, তারপর কিছুই সঙ্গে নিলাম না? কোন আত্মীয়ের খোঁজ নেওয়া ছেড়ে দিয়েছি, অথচ তাঁর দিক থেকে কোনো ক্ষতির ভয় নেই? এ আয়াত অন্য কারও গায়ে সেঁটে দেওয়া আমার কাজ নয়। আমি শুধু আল্লাহর কাছে চাইতে পারি, চাওয়াটা সহজ থাকতে থাকতেই তিনি যেন আমার অন্তর খোলা রাখেন।",
+    "pointsEn": [
+      "Which reminder have I heard so often that it no longer moves me to do anything?",
+      "What have I seen with my own eyes this month that should have taught me something, and did I stop to let it?",
+      "Is there a relative I have cut off, and what one small step towards them is safe and possible this week?",
+      "When I read about people far from Allah's mercy, whose face comes to my mind first: someone else's, or my own?",
+      "Do I ask Allah to keep my heart able to hear, or do I take it for granted that it always will?"
+    ],
+    "pointsBn": [
+      "কোন নসিহত এতবার শুনেছি যে এখন আর তা আমাকে কিছুই করতে নাড়া দেয় না?",
+      "এ মাসে নিজের চোখে এমন কী দেখেছি, যা থেকে আমার শেখার কথা ছিল? আমি কি একটু থেমে শিখেছি?",
+      "কোনো আত্মীয়ের সঙ্গে কি সম্পর্ক কেটে দিয়েছি? তাঁর দিকে কোন ছোট পদক্ষেপ এ সপ্তাহে নিরাপদে নেওয়া সম্ভব?",
+      "আল্লাহর রহমত থেকে দূরে থাকা মানুষের কথা পড়লে আগে কার মুখ মনে আসে: অন্য কারও, নাকি আমার নিজের?",
+      "আমার অন্তর যেন শুনতে পায়, আল্লাহর কাছে কি তা চাই? নাকি ধরেই নিয়েছি, সে সব সময় শুনবে?"
+    ],
+    "lessonEn": "Let each reminder reach your heart and change something, mend the ties you can safely mend, and never use this verse as a verdict on another person.",
+    "lessonBn": "প্রতিটি নসিহত অন্তরে পৌঁছাতে দিন, তাতে কিছু বদলাক। যে সম্পর্ক নিরাপদে জোড়া দেওয়া যায়, তা জোড়া দিন। আর এ আয়াতকে কখনো অন্য মানুষের বিরুদ্ধে রায় বানাবেন না।"
   }
 };
 

@@ -2379,6 +2379,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "47:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "Who Are Those?",
+          "bn": "'ওরাই' বলতে কারা"
+        },
+        "p": [
+          {
+            "en": "Ula'ika alladhina la'anahumu Allahu fa-asammahum wa-a'ma absarahum: those are the ones whom Allah has cursed, so He made them deaf and blinded their sight. The verse before it, 47:22, asked a question: if you turned away, would you perhaps spread corruption in the land and sever your ties of kinship? Here the asking pauses. A pointing word, those, is followed by three completed acts: He cursed, He made deaf, He blinded. Where is that word pointing?",
+            "bn": "উলাইকাল্লাযীনা লাআনাহুমুল্লাহু ফাআসাম্মাহুম ওয়া আ'মা আবসারাহুম: ওরাই তারা, যাদের আল্লাহ লানত করেছেন, ফলে তাদের বধির করেছেন আর তাদের দৃষ্টি অন্ধ করে দিয়েছেন। আগের আয়াত ৪৭:২২ প্রশ্ন করেছিল: মুখ ফিরিয়ে নিলে তোমরা কি তবে জমিনে বিপর্যয় ছড়াবে আর আত্মীয়তার বন্ধন কাটবে? এখানে এসে প্রশ্ন থামে। 'ওরাই' বলে কারও দিকে ইশারা করা হয়, তারপর আসে ঘটে যাওয়া তিনটি কাজ: লানত করেছেন, বধির করেছেন, অন্ধ করেছেন। ইশারাটা কার দিকে?"
+          },
+          {
+            "en": "Some commentators point it at the two deeds just named. At-Tabari writes: these who do this, meaning those who spread corruption and cut the ties of kinship. As-Sa'di describes them by the same two acts, and Ma'arif al-Qur'an speaks of people who cause corruption in the land and break bonds of kinship. Az-Zamakhshari, who also points back to those mentioned, states the reason outright: Allah cursed them for their corruption and for their cutting of kin. On this reading the curse answers conduct.",
+            "bn": "কয়েকজন তাফসীরকারের মতে ইশারা সদ্য বলা দুটি কাজের দিকে। তাবারী লেখেন: এরা, যারা এ কাজ করে, অর্থাৎ যারা বিপর্যয় ছড়ায় আর আত্মীয়তার বন্ধন কাটে। সা'দী এদের পরিচয় দেন ওই দুই কাজ দিয়েই। মাআরিফুল কুরআনও বলে তাদের কথা, যারা জমিনে বিপর্যয় ঘটায় আর আত্মীয়তা ছিন্ন করে। যামাখশারীও ইশারাটা নেন আগে উল্লেখ করা লোকদের দিকে, আর কারণটা সোজাসুজি বলে দেন: তাদের বিপর্যয় আর আত্মীয়তা কাটার জন্যই আল্লাহ লানত করেছেন। এ পাঠে লানত এসেছে আচরণের জবাবে।"
+          },
+          {
+            "en": "Others point it further back. Ibn 'Atiyyah says it refers to the sick of heart already mentioned, the people of 47:20, and ar-Razi says it refers to the hypocrites mentioned earlier. Ibn 'Ashur argues for this. The two deeds alone, he holds, do not bring on the curse or make a person like the deaf; besides, the three verbs are in the past, while 47:22 speaks of something only expected. He compares 47:16, where the same pointing word opens a sentence about sealed hearts.",
+            "bn": "অন্যরা ইশারাটা নেন আরও পেছনে। ইবন আতিয়্যাহ বলেন, এর লক্ষ্য আগে উল্লেখ করা রোগগ্রস্ত অন্তরের লোকেরা, অর্থাৎ ৪৭:২০ আয়াতের মানুষগুলো। রাযী বলেন, আগে যে মুনাফিকদের কথা গেছে, তারাই। ইবন আশূর এর পক্ষে যুক্তি দেন। তাঁর মতে শুধু ওই দুই কাজে লানত অবধারিত হয় না, মানুষ বধিরের মতোও হয়ে যায় না। তাছাড়া তিনটি ক্রিয়াই অতীতের, অথচ ৪৭:২২ বলছে এমন কিছুর কথা যা কেবল আশঙ্কা। তিনি ৪৭:১৬ আয়াতের সঙ্গে মিলিয়ে দেখান, সেখানেও মোহর মারা অন্তরের কথা শুরু হয়েছে একই ইশারা দিয়ে।"
+          },
+          {
+            "en": "We leave both readings standing. Yet they meet in practice: Ibn 'Ashur himself ends by calling the two deeds great crimes that believers must keep away from. We add an observation of our own: 13:25 states a curse for people who cut what Allah ordered to be joined and who spread corruption, though it names a third act first, breaking Allah's covenant. Whichever way the word those points, neither deed is made light.",
+            "bn": "দুই পাঠই আমরা যেমন আছে তেমন রাখছি। তবে আমলের জায়গায় এসে দুটো মিলে যায়। ইবন আশূর নিজেই শেষে বলেন, কাজ দুটি বড় অপরাধ, মুমিনদের এ থেকে দূরে থাকতেই হবে। এর সঙ্গে আমাদের নিজেদের একটি পর্যবেক্ষণ যোগ করি। আল্লাহ যা জুড়ে রাখতে বলেছেন তা যারা কাটে আর জমিনে বিপর্যয় ছড়ায়, ১৩:২৫ আয়াতে তাদের জন্য লানতের কথা আছে। অবশ্য সেখানে সবার আগে আছে তৃতীয় আরেকটি কাজ, আল্লাহর অঙ্গীকার ভাঙা। ইশারা যেদিকেই হোক, কোনো কাজই হালকা হয়ে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From You to Them",
+          "bn": "'তোমরা' থেকে 'তারা'"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi notices a turn in the grammar. Allah said, would you perhaps, and then He said, those are the ones whom Allah has cursed; the speech moved from addressing people to speaking about them in their absence, which he calls a habit of the Arabs. He says no more than that. The observation that follows is ours, not his: the question was put to listeners face to face, while the sentence about the curse is not spoken to anyone's face. Whoever hears the question still has room to answer it well.",
+            "bn": "ভাষার একটা মোড় কুরতুবীর চোখে পড়ে। আল্লাহ প্রথমে বললেন, তোমরা কি তবে। তারপর বললেন, ওরাই তারা যাদের আল্লাহ লানত করেছেন। সামনাসামনি সম্বোধন থেকে কথা চলে গেল অনুপস্থিত মানুষের বর্ণনায়। কুরতুবী বলেন, এ হলো আরবদের কথা বলার রীতি। এর বেশি তিনি বলেন না। পরের কথাটা আমাদের নিজেদের পর্যবেক্ষণ, তাঁর নয়: প্রশ্নটা করা হয়েছে শ্রোতার মুখের উপর, কিন্তু লানতের বাক্যটা কারও মুখের উপর বলা হয়নি। যে প্রশ্নটা শুনছে, ভালো জবাব দেওয়ার সুযোগ তার এখনো আছে।"
+          },
+          {
+            "en": "So the limit should be stated early and plainly. This verse describes the people it describes, and the sentence on them is Allah's alone. It licenses nothing against any living person or community, and it gives no one a curse to lay on the dead. It gives no leave to call a neighbour a hypocrite, to tell a relative that Allah has cursed them, or to fasten the words on a ruler or a party, past or present. The only answer a reader can give to the question is their own.",
+            "bn": "তাই সীমাটা শুরুতেই সাফ বলে রাখা দরকার। আয়াতটি যাদের কথা বলছে, শুধু তাদেরই বর্ণনা দিচ্ছে, আর তাদের ব্যাপারে রায় একমাত্র আল্লাহর। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না, মৃত কাউকে লানত করার অধিকারও কাউকে দেয় না। প্রতিবেশীকে মুনাফিক ডাকার অনুমতি এখানে নেই। কোনো আত্মীয়কে আল্লাহর লানতপ্রাপ্ত বলারও নয়। অতীতের বা আজকের কোনো শাসক বা দলের গায়ে কথাটা সেঁটে দেওয়ারও নয়। প্রশ্নটার জবাব পাঠক দিতে পারেন কেবল নিজের হয়ে।"
+          },
+          {
+            "en": "One more reader should hear something before going on. If you have had to keep away from a relative who hurt you, frightened you or was violent, this article is not a curse on you. The next words are ours, not a commentator's: keeping yourself or your children safe is not the cutting of kin this passage blames, and nothing below asks you to go back to harm. The reflection on 13:25 says the same of a reader who keeps some distance.",
+            "bn": "এগোনোর আগে আরেকজন পাঠককে একটা কথা বলা দরকার। যে আত্মীয় আপনাকে কষ্ট দিয়েছে, ভয় দেখিয়েছে বা মারধর করেছে, তার কাছ থেকে যদি আপনাকে দূরে থাকতে হয়, এই লেখা আপনার উপর কোনো লানত নয়। পরের কথাটা আমাদের নিজেদের, কোনো তাফসীরকারের নয়: নিজেকে বা সন্তানদের নিরাপদ রাখা আর এখানে নিন্দা করা আত্মীয়তা কাটা এক জিনিস নয়। নিচের কোনো কথাই আপনাকে ক্ষতির মধ্যে ফিরে যেতে বলে না। যে পাঠক কিছুটা দূরত্ব রাখেন, তাঁর ব্যাপারে ১৩:২৫ আয়াতের আলোচনাতেও একই কথা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Put at a Distance",
+          "bn": "কাছ থেকে দূরে"
+        },
+        "p": [
+          {
+            "en": "What does la'anahum mean? The commentators explain it as distance. At-Tabari: He put them far from His mercy. Al-Qurtubi uses two verbs, He drove them off and put them far from His mercy, and Ma'arif al-Qur'an says He has driven them away from it. Ibn 'Atiyyah says simply ab'adahum, He put them far. Ar-Razi allows either: far from Himself, or far from good. As-Sa'di adds the other side of it: put far from His mercy, they drew near to His displeasure.",
+            "bn": "লাআনাহুম মানে কী? তাফসীরকারেরা একে বোঝান দূরত্ব দিয়ে। তাবারী: তিনি তাদের নিজের রহমত থেকে দূরে সরিয়ে দিয়েছেন। কুরতুবী দুটি ক্রিয়া আনেন, তাড়িয়ে দিয়েছেন আর রহমত থেকে দূর করে দিয়েছেন। মাআরিফুল কুরআন বলে, রহমত থেকে তাড়িয়ে দিয়েছেন। ইবন আতিয়্যাহ শুধু বলেন আবআদাহুম, তাদের দূর করে দিয়েছেন। রাযী দূরত্বটা দুভাবে ভাবার সুযোগ রাখেন: আল্লাহর নিজের কাছ থেকে দূরে, অথবা কল্যাণ থেকে দূরে। সা'দী অন্য দিকটাও জানান: রহমত থেকে দূরে পড়ে তারা চলে গেছে আল্লাহর অসন্তোষের কাছে।"
+          },
+          {
+            "en": "The next word begins with fa, so, and ties the deafness to that distance. Commentators explain the link in their own ways. Al-Qurtubi says Allah is telling us that on whoever does this His curse has come due, and that He strips him of any benefit from his hearing and sight, until he will not yield to the truth even when he hears it. At-Tantawi looks at the human side: it happened because they turned away from the truth. They left their ears and eyes idle, doing no pondering or reflecting, and so became like people who had lost those senses.",
+            "bn": "পরের শব্দের শুরুতে আছে 'ফা', অর্থাৎ ফলে। দূরত্বের সঙ্গে বধিরতা এভাবেই জুড়ে যায়। সম্পর্কটা তাফসীরকারেরা যে যার মতো করে বোঝান। কুরতুবী বলেন, আল্লাহ জানাচ্ছেন, যে এ কাজ করে তার উপর তাঁর লানত সাব্যস্ত হয়ে যায়। নিজের শোনা ও দেখা থেকে উপকার নেওয়ার ক্ষমতা তিনি তার কাছ থেকে তুলে নেন, শেষে সত্য শুনলেও সে আর তা মানে না। তানতাবী দেখেন মানুষের দিকটা: এমন হয়েছে তারা সত্য থেকে মুখ ফিরিয়েছিল বলে। চিন্তাভাবনার কাজ থেকে তারা কান আর চোখকে ছুটি দিয়েছিল, তাই হয়ে গেল ইন্দ্রিয় হারানো মানুষের মতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ears That Still Work",
+          "bn": "কান আছে, শোনা নেই"
+        },
+        "p": [
+          {
+            "en": "None of the commentators read here takes the deafness as silence in the ear. At-Tabari says Allah stripped them of understanding what they hear with their ears of His admonitions in the revelation. Notice that the hearing remains in his sentence; what has gone is the grasp of it. Ibn 'Ashur says the deafness is borrowed as an image for drawing no benefit from what was heard, and he names what was being heard: the verses of the Qur'an and the admonitions of the Prophet ﷺ. Al-Baghawi needs only two words: from the truth.",
+            "bn": "এখানে পড়া কোনো তাফসীরকারই বধিরতা বলতে কানে শব্দ না পৌঁছানো বোঝেননি। তাবারী বলেন, ওহীর মধ্যে আল্লাহর যেসব উপদেশ তারা কান দিয়ে শোনে, তা বোঝার শক্তি তিনি কেড়ে নিয়েছেন। খেয়াল করুন, তাঁর বাক্যে শোনাটা রয়ে গেছে, গেছে শুধু বুঝটা। ইবন আশূর বলেন, শোনা কথা থেকে কোনো ফায়দা না নেওয়াকেই এখানে রূপক করে বধিরতা বলা হয়েছে। কী শোনা হচ্ছিল তা-ও তিনি জানান: কুরআনের আয়াত আর নবী ﷺ-এর নসিহত। বাগাভীর লাগে মাত্র দুটি শব্দ: সত্যের ব্যাপারে।"
+          },
+          {
+            "en": "As-Sa'di draws the finest line here. They have ears, he says, but the ears do not listen with the hearing of submission and acceptance; they listen only with a hearing by which Allah's proof stands against them. So there are two kinds of hearing in his comment. A hearer may yield, or may only lose the excuse of never having been told.",
+            "bn": "সবচেয়ে সূক্ষ্ম পার্থক্যটা টানেন সা'দী। তিনি বলেন, তাদের কান আছে, কিন্তু সে কান মেনে নেওয়ার আর কবুল করার শোনা শোনে না। শোনে কেবল এমনভাবে, যাতে তাদের বিরুদ্ধে আল্লাহর প্রমাণ দাঁড়িয়ে যায়। তাঁর কথায় তাহলে শোনা দুই রকম। কেউ শুনে মাথা নত করে। কেউ শুধু এ অজুহাতটা হারায় যে তাকে কেউ জানায়নি।"
+          },
+          {
+            "en": "On the eyes, the glosses move inward. At-Tabari explains blinded their sight as: He stripped them of their minds, so they do not make out Allah's proofs or take a reminder from the lessons and evidences they see. Al-Qurtubi glosses their sight as their hearts, blinded to what is good. As-Sa'di keeps to the word eyes: they have them, but do not see lessons and signs with them, nor turn them towards proofs. On every account the loss is inward.",
+            "bn": "চোখের কথায় এসে ব্যাখ্যাগুলো ভেতরের দিকে যায়। 'দৃষ্টি অন্ধ করেছেন' কথার অর্থ তাবারী করেন: তিনি তাদের বিবেকবুদ্ধি কেড়ে নিয়েছেন। তাই আল্লাহর প্রমাণ তাদের কাছে স্পষ্ট হয় না, চোখে দেখা শিক্ষা আর নিদর্শন থেকেও তারা উপদেশ নেয় না। কুরতুবীর কাছে দৃষ্টি মানে এখানে অন্তর, যা কল্যাণের ব্যাপারে অন্ধ। সা'দী চোখের কথাই রাখেন: চোখ আছে, কিন্তু তা দিয়ে তারা শিক্ষা ও নিদর্শন দেখে না, প্রমাণের দিকে ফিরেও তাকায় না। সব ব্যাখ্যাতেই ক্ষতিটা ভেতরের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eyes Named, Ears Left Out",
+          "bn": "চোখের নাম আছে, কানের নেই"
+        },
+        "p": [
+          {
+            "en": "The two halves of the sentence are not built alike. It says He made them deaf, without mentioning ears, but it says He blinded their sight, naming the organ. Ar-Razi explains that the eye is the very instrument of seeing, so that if it is damaged there is no sight, while a person whose outer ear is cut may still hear. He adds that where the Qur'an does name the ears, as in 41:5 and 31:7, it uses a milder word, waqr, a heaviness, which he ranks below deafness.",
+            "bn": "বাক্যের দুই অংশ এক ছাঁচে গড়া নয়। বলা হয়েছে তিনি তাদের বধির করেছেন, কানের নাম নেই। অথচ বলা হয়েছে তিনি তাদের দৃষ্টি অন্ধ করেছেন, সেখানে অঙ্গের নাম আছে। রাযীর ব্যাখ্যা: চোখ হলো দেখার আসল যন্ত্র, তা নষ্ট হলে দেখা আর থাকে না। কিন্তু বাইরের কান কাটা গেলেও মানুষ শুনতে পারে। তিনি আরও বলেন, কুরআন যেখানে কানের নাম নেয়, যেমন ৪১:৫ ও ৩১:৭ আয়াতে, সেখানে শব্দটা হালকা: ওয়াকর, অর্থাৎ ভার। তাঁর হিসাবে তা বধিরতার চেয়ে কম।"
+          },
+          {
+            "en": "Ibn 'Ashur gives a different reason, drawn from how people spoke. It was common, he says, to say that Allah blinded someone's sight and to mean by it that He did not guide him, and that is why the phrase takes this shape. On his account the wording is about guidance, not eyesight. The two reasons need not compete.",
+            "bn": "ইবন আশূরের কারণটা আলাদা, তা এসেছে মানুষের কথা বলার ধরন থেকে। তিনি বলেন, 'আল্লাহ তার দৃষ্টি অন্ধ করেছেন' কথাটা লোকে প্রায়ই বলত, আর বোঝাত যে আল্লাহ তাকে হিদায়াত দেননি। বাক্যটি এ রূপ নিয়েছে সে কারণেই। তাঁর ব্যাখ্যায় কথাটা হিদায়াত নিয়ে, চোখের দৃষ্টি নিয়ে নয়। দুই কারণ পাশাপাশি থাকতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Said of Any Disability",
+          "bn": "শারীরিক অক্ষমতার কথা নয়"
+        },
+        "p": [
+          {
+            "en": "A reader who is deaf or blind is not meant by this verse, and no lack of hearing or sight is a sign of Allah's displeasure. The commentators read the words as an image. Ibn 'Atiyyah calls them a metaphor for not listening, as though these people were blind and deaf, and at-Tantawi also makes it a comparison. The Qur'an says in 22:46 that it is not the eyes that go blind but the hearts within the breasts. What is blamed here is turning from the truth, not how anyone's ears or eyes work.",
+            "bn": "যে পাঠক কানে শোনেন না বা চোখে দেখেন না, এ আয়াত তাঁর কথা বলছে না। শোনা বা দেখার শক্তি না থাকা আল্লাহর অসন্তোষের কোনো আলামতও নয়। তাফসীরকারেরা কথাগুলোকে রূপক হিসেবে পড়েন। ইবন আতিয়্যাহ বলেন, এ হলো না শোনার রূপক, যেন এ লোকেরা অন্ধ আর বধির। তানতাবীও একে তুলনা হিসেবেই দেখান। ২২:৪৬ আয়াতে কুরআন বলে, চোখ অন্ধ হয় না, অন্ধ হয় বুকের ভেতরের অন্তর। এখানে নিন্দা করা হয়েছে সত্য থেকে মুখ ফেরানোকে। কার কান বা চোখ কেমন কাজ করে, তা নিয়ে কোনো নিন্দা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy in the Womb's Name",
+          "bn": "রেহেমের নামে রহমত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir draws from this verse a prohibition of corruption in general and of cutting kin in particular, and then says that Allah commanded the opposite: setting things right on earth, and joining kin through kindness in speech, in deeds and in giving. Then he lists hadiths. One of them reaches back to the meaning of the curse. He brings it from Ahmad, and notes that Abu Dawud and at-Tirmidhi also record it. It is a general narration about kinship and does not mention 47:23.",
+            "bn": "এ আয়াত থেকে ইবন কাসীর বের করেন সাধারণভাবে বিপর্যয়ের নিষেধ আর বিশেষভাবে আত্মীয়তা কাটার নিষেধ। তারপর বলেন, আল্লাহ বরং উল্টোটার আদেশ দিয়েছেন: জমিনে সংশোধন, আর কথায়, কাজে ও দানে ভালো আচরণ করে আত্মীয়তা জুড়ে রাখা। এরপর তিনি অনেক হাদীস আনেন। তার একটি লানতের অর্থকে আবার মনে করিয়ে দেয়। তিনি তা আনেন আহমাদ থেকে, আর জানান আবু দাউদ ও তিরমিযীও তা বর্ণনা করেছেন। হাদীসটি আত্মীয়তা নিয়ে সাধারণ বর্ণনা, তাতে ৪৭:২৩ আয়াতের উল্লেখ নেই।"
+          },
+          {
+            "en": "In at-Tirmidhi (1907), 'Abd ar-Rahman ibn 'Awf (RA), visiting a sick man, says he heard the Messenger of Allah ﷺ say: \"Allah, Most Blessed and Most High, said: 'I am Allah, and I am Ar-Rahman. I created the Rahim(womb), and named it after My Name. So whoever keeps good relations with it, I keep good relation with him, and whoever severs it, I am finished with him.'\" At-Tirmidhi calls this narration of Sufyan from az-Zuhri sahih. The last verb in the Arabic, batattuhu, means: I cut him off.",
+            "bn": "তিরমিযীতে (১৯০৭) আছে, আবদুর রহমান ইবন আওফ (রাঃ) এক অসুস্থ ব্যক্তিকে দেখতে গিয়ে বলেন, তিনি আল্লাহর রাসূল ﷺ-কে বলতে শুনেছেন: \"বরকতময় ও সুমহান আল্লাহ বলেছেন: আমি আল্লাহ, আর আমি রহমান। আমি রেহেম (আত্মীয়তার বন্ধন) সৃষ্টি করেছি এবং আমার নাম থেকে তার নাম বের করেছি। যে তা জুড়ে রাখে, আমি তাকে জুড়ে রাখি। আর যে তা কাটে, আমি তাকে কেটে দিই।\" (আমাদের অনুবাদ) যুহরী থেকে সুফিয়ানের এই বর্ণনাকে তিরমিযী সহীহ বলেছেন। আরবির শেষ ক্রিয়াটি হলো বাতাত্তুহু, অর্থাৎ আমি তাকে কেটে দিই।"
+          },
+          {
+            "en": "Set beside the verse, and this is our own reflection, the hadith shows why cutting kin and losing mercy belong together. The commentators said that the curse is being put far from mercy. Here kinship carries a name taken from Ar-Rahman, the All-Merciful, so to cut that tie for no cause is to step away from mercy. Keeping safe from someone who does harm is another matter. The reflection on 47:22 tells of the womb's own plea for refuge, and the reflection on 90:17 has another narration on its name.",
+            "bn": "আয়াতের পাশে রাখলে হাদীসটি দেখিয়ে দেয়, আত্মীয়তা কাটা আর রহমত হারানো কেন একসঙ্গে আসে। এ আমাদের নিজেদের ভাবনা। তাফসীরকারেরা বলেছেন, লানত মানে রহমত থেকে দূরে পড়া। আর এখানে আত্মীয়তার নামটাই নেওয়া রহমান নাম থেকে। তাই বিনা কারণে সে বন্ধন কাটা মানে রহমত থেকে সরে আসা। যে ক্ষতি করে তার কাছ থেকে নিরাপদে থাকা আলাদা ব্যাপার। রেহেমের নিজের আশ্রয় চাওয়ার কথা আছে ৪৭:২২ আয়াতের আলোচনায়, আর তার নাম নিয়ে আরেকটি বর্ণনা আছে ৯০:১৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Curse Without an Address",
+          "bn": "লানত আছে, নামধাম নেই"
+        },
+        "p": [
+          {
+            "en": "The verse names no one. Ma'arif al-Qur'an takes up here whether a particular person may be cursed. It records differing answers, and gives as the view of the majority that no particular person may be cursed unless it is known for certain that he died in disbelief. The reflection on 2:161 sets out the wider debate, and reminds us that no one can know such an end until a life has closed. Our own conclusion: no name, living or dead, is ours to write beside this verse.",
+            "bn": "আয়াতে কারও নাম নেই। নির্দিষ্ট কোনো মানুষকে লানত করা যায় কি না, মাআরিফুল কুরআন সে প্রশ্ন এখানে তোলে। সেখানে ভিন্ন ভিন্ন জবাব আছে। অধিকাংশের মত হিসেবে বলা হয়েছে: কেউ কুফরের উপর মারা গেছে বলে নিশ্চিত জানা না থাকলে নির্দিষ্ট করে তাকে লানত করা জায়েজ নয়। বড় আলোচনাটা আছে ২:১৬১ আয়াতের আলোচনায়। সেখানে মনে করিয়ে দেওয়া হয়েছে, জীবন শেষ হওয়ার আগে কারও এমন পরিণতি জানা সম্ভব নয়। আমাদের নিজেদের সিদ্ধান্ত: জীবিত বা মৃত, কারও নামই এ আয়াতের পাশে লেখার নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While the Question Is Open",
+          "bn": "প্রশ্নটা যতক্ষণ খোলা"
+        },
+        "p": [
+          {
+            "en": "Is such a deafness final? The commentaries read here do not say so at this verse. We set two other passages beside it ourselves. In 5:71 another people went blind and deaf, and then Allah turned to them, though many of them went blind and deaf again. In 2:159 and 2:160 a curse is followed at once by an exception for those who repent, put things right and make the truth plain. So whoever is frightened by these words can still turn back: the door of repentance is open. The next verse, 47:24, asks about locks upon hearts, and its reflection takes up the hope that Allah opens them.",
+            "bn": "এমন বধিরতা কি চিরদিনের? এখানে পড়া তাফসীরগুলো এ আয়াতে এমন কথা বলে না। পাশে আরও দুটি জায়গা রাখছি আমরা নিজেরাই। ৫:৭১ আয়াতে আরেক দল মানুষ অন্ধ ও বধির হয়েছিল, তারপর আল্লাহ তাদের দিকে ফিরলেন, যদিও তাদের অনেকে আবার অন্ধ ও বধির হয়ে যায়। আর ২:১৫৯ ও ২:১৬০ আয়াতে লানতের ঠিক পরেই বাদ রাখা হয়েছে তাদের, যারা তওবা করে, নিজেদের শুধরে নেয় আর সত্য স্পষ্ট করে বলে। তাই এ কথাগুলো শুনে যিনি ভয় পাচ্ছেন, তিনি এখনো ফিরতে পারেন: তওবার দরজা খোলা। পরের আয়াত ৪৭:২৪ প্রশ্ন করে অন্তরের উপর তালা নিয়ে। আল্লাহ সে তালা খুলে দেবেন, সেই আশার কথা আছে ওই আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "So the verse can be carried home as a way of listening. As-Sa'di's two kinds of hearing give a test for any reminder: after the sound stopped, did anything in me yield? At-Tabari's lessons that are seen and not taken give another: what passed in front of me today that I looked at and left? And the womb's name gives a third. If there is a relative I can safely greet, a short message sent today is a small step towards mercy, and nobody else needs to hear about it.",
+            "bn": "আয়াতটিকে তাহলে ঘরে নিয়ে যাওয়া যায় শোনার এক অভ্যাস হিসেবে। সা'দীর দুই রকম শোনা যেকোনো নসিহতের পর নিজেকে যাচাই করতে শেখায়: শব্দ থামার পর আমার ভেতরে কিছু কি নত হলো? তাবারীর কথা থেকে আসে আরেক প্রশ্ন, কারণ শিক্ষা চোখে দেখেও না নেওয়া যায়: আজ সামনে দিয়ে কী গেল, যা দেখলাম আর ফেলে এলাম? রেহেমের নাম থেকে আসে তৃতীয়টি। যে আত্মীয়কে নিরাপদে সালাম দেওয়া যায়, আজ তাঁকে ছোট একটা বার্তা পাঠানো মানে রহমতের দিকে এক কদম এগোনো। আর কারও তা জানার দরকার নেই।"
+          }
+        ]
+      }
+    ]
+  },
   "47:24": {
     "sections": [
       {
