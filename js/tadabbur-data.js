@@ -80639,6 +80639,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A sin you earn stays in your own name: do not put it on others, do not blame one person for another's, and bring yours to Allah while the door is open.",
     "lessonBn": "যে গুনাহ আপনি কামান, তা আপনার নামেই থাকে। তাই নিজের দোষ অন্যের উপর চাপাবেন না, একজনের দোষে আরেকজনকে দুষবেন না, আর দরজা খোলা থাকতেই নিজেরটা নিয়ে আল্লাহর কাছে ফিরুন।"
+  },
+  "10:31": {
+    "reflectionEn": "Four questions come one after another, and none of them is hard. Who feeds you from the sky and the earth? Who owns your hearing and your sight? Who brings the living out of the dead, and the dead out of the living? Who arranges every matter? The people being asked worshipped idols, and still the verse says what they will answer: Allah. Nobody disputes the answer. The Prophet ﷺ is only told to ask one thing more: then will you not fear Him? That last question is where I slow down. I can give the right answer in a second, then spend the day anxious for approval and careless with my ears, as if someone else fed me. Do my days agree with what my tongue already knows?",
+    "reflectionBn": "একের পর এক চারটি প্রশ্ন, কোনোটাই কঠিন নয়। আকাশ আর জমিন থেকে কে তোমাদের রিজিক দেন? তোমাদের শোনা আর দেখার মালিক কে? মৃত থেকে জীবিতকে আর জীবিত থেকে মৃতকে কে বের করেন? সবকিছু পরিচালনা করেন কে? যাদের জিজ্ঞেস করা হচ্ছে তারা মূর্তিপূজা করত, তবু আয়াত জানিয়ে দেয় তারা কী বলবে: আল্লাহ। জবাবটা নিয়ে কোনো তর্ক ওঠে না। নবী ﷺ-কে শুধু আর একটা কথা জিজ্ঞেস করতে বলা হয়: তবু কি তোমরা তাঁকে ভয় করবে না? এই শেষ প্রশ্নে এসে আমি থামি। ঠিক জবাবটা আমি মুহূর্তেই দিতে পারি। তারপর সারা দিন কাটে মানুষের মন পাওয়ার দুশ্চিন্তায়, কানকে যা খুশি শুনতে দিয়ে, যেন আমার রিজিক অন্য কেউ দেয়। আমার মুখ যা জানে, আমার দিনগুলো কি তার সঙ্গে মেলে?",
+    "pointsEn": [
+      "If someone asked me today who provides for me, I would say Allah. Whose displeasure did I actually fear most this week?",
+      "What did I give my hearing and my sight to since this morning, and would I show it to the One who owns them?",
+      "Which meal, harvest or birth have I stopped seeing as something brought out by Him?",
+      "Which matter am I trying to manage as if no one else were arranging it?",
+      "Where in my life does a correct answer sit beside a habit that contradicts it?"
+    ],
+    "pointsBn": [
+      "আজ কেউ জিজ্ঞেস করলে আমি বলব, আমার রিজিক দেন আল্লাহ। তাহলে এ সপ্তাহে আসলে কার অসন্তুষ্টিকে সবচেয়ে বেশি ভয় করেছি?",
+      "সকাল থেকে আমার কান আর চোখ কিসে খরচ করলাম? যিনি এগুলোর মালিক, তাঁর সামনে কি তা মেলে ধরতে পারব?",
+      "কোন খাবার, কোন ফসল বা কোন জন্মকে আমি আর তাঁর বের করে আনা জিনিস হিসেবে দেখি না?",
+      "কোন বিষয়টা আমি এমনভাবে সামলাতে চাইছি, যেন আর কেউ তা পরিচালনা করছেন না?",
+      "আমার জীবনের কোথায় ঠিক জবাবের পাশেই বসে আছে তার উল্টো এক অভ্যাস?"
+    ],
+    "lessonEn": "You already know who feeds you, who owns your hearing and sight, and who runs every affair. Let that answer reach your life: worship Him alone, and be mindful of Him today.",
+    "lessonBn": "কে আপনাকে রিজিক দেন, আপনার শোনা আর দেখার মালিক কে, সবকিছু কে চালান, তা আপনি জানেন। জবাবটা জীবনে নামিয়ে আনুন: ইবাদত করুন শুধু তাঁরই, আর আজই তাঁকে ভয় করে চলুন।"
   }
 };
 

@@ -3847,6 +3847,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "Say It to Them Now",
+          "bn": "এবার তাদের বলুন"
+        },
+        "p": [
+          {
+            "en": "The verses just before this one stand on the Day of Gathering. The partners disown those who worshipped them, and in 10:30 every soul comes face to face with what it sent ahead. Then the scene returns to this world with a single word, qul: say. The Prophet ﷺ is to put a run of questions to living people who can still think and answer. At-Tabari describes them as those who set idols and images beside Allah, and the Muyassar and as-Sa'di likewise say the idolaters.",
+            "bn": "এর ঠিক আগের আয়াতগুলো দাঁড়িয়ে আছে হাশরের ময়দানে। সেখানে শরীকেরা তাদের উপাসকদের অস্বীকার করে, আর ১০:৩০ আয়াতে প্রত্যেকে মুখোমুখি হয় নিজের আগে পাঠানো আমলের। তারপর একটিমাত্র শব্দে দৃশ্য ফিরে আসে দুনিয়ায়। কুল: আপনি বলুন। নবী ﷺ-কে কয়েকটি প্রশ্ন করতে বলা হচ্ছে জীবিত মানুষদের, যারা এখনো ভাবতে পারে, জবাব দিতে পারে। তাবারীর বর্ণনায় এরা সেই লোক, যারা আল্লাহর পাশে মূর্তি আর প্রতিমা দাঁড় করায়। মুয়াসসার ও সা'দীও বলেন, এরা মুশরিক।"
+          },
+          {
+            "en": "Al-Qurtubi says what the questions are for: to answer the idolaters and establish the argument against them. He then thinks of two kinds of hearer. If one of them admits the answer, the argument against him is plain. If he does not, he is to be brought to see that these heavens and this earth must have a creator, something no person of sound mind disputes, and which comes close to what is known of necessity. None of the commentaries read here gives an occasion of revelation for the verse.",
+            "bn": "প্রশ্নগুলোর উদ্দেশ্য কী, কুরতুবী তা বলে দেন: মুশরিকদের জবাব দেওয়া, আর তাদের সামনে দলিল দাঁড় করানো। তারপর তিনি দুই রকম শ্রোতার কথা ভাবেন। যে জবাবটা মেনে নেয়, তার বিরুদ্ধে দলিল তো স্পষ্ট। যে মানে না, তাকে বোঝাতে হবে যে এই আকাশ আর জমিনের একজন স্রষ্টা না থেকে পারেন না। সুস্থ বুদ্ধির কেউ এ নিয়ে তর্ক করে না, কথাটা প্রায় স্বতঃসিদ্ধ। এখানে পড়া তাফসীরগুলোর কোনোটিই আয়াতটি নাযিলের কোনো উপলক্ষ জানায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fed From Above and Below",
+          "bn": "উপর থেকে, নিচ থেকে রিজিক"
+        },
+        "p": [
+          {
+            "en": "Man yarzuqukum mina s-sama'i wa-l-ard: who provides for you from the heaven and the earth? Al-Qurtubi and al-Baghawi answer in a few words: from the sky by rain, from the earth by plants. The Muyassar adds that you eat from these, and so do your cattle. At-Tabari also begins with the rain, but he does not stop there. From the sky Allah brings out its sun for you, darkens its night and brings out its forenoon. From the earth come the food He grows for you and the fruit of its trees.",
+            "bn": "মাইঁ ইয়ারযুকুকুম মিনাস সামায়ি ওয়াল আরদ: আকাশ আর জমিন থেকে কে তোমাদের রিজিক দেন? কুরতুবী ও বাগাভী অল্প কথায় জবাব দেন, আকাশ থেকে বৃষ্টি দিয়ে, জমিন থেকে উদ্ভিদ দিয়ে। মুয়াসসার যোগ করে, তা থেকে তোমরাও খাও, তোমাদের গবাদি পশুও খায়। তাবারীও শুরু করেন বৃষ্টি দিয়ে, তবে সেখানেই থামেন না। আকাশে আল্লাহ তোমাদের জন্য সূর্য তোলেন, রাতকে আঁধার করেন, দিনের আলো ফোটান। আর জমিন থেকে আসে তাঁর ফলানো খাবার আর গাছের ফল।"
+          },
+          {
+            "en": "Ibn Kathir slows the process down. Water comes down, the earth is split by Allah's power and will, and out of it come the grain and grapes, the olives and palms, the dense gardens, the fruit and herbage of 80:27 to 80:31. Then he sets 67:21 beside it: who could provide for you if He withheld His provision? As-Sa'di notices something easy to miss. Besides sending provision down and bringing its many kinds out of the earth, Allah makes the means to it easy.",
+            "bn": "ইবন কাসীর পুরো ব্যাপারটা ধীরে ধীরে দেখান। আকাশ থেকে পানি নামে, আল্লাহর ক্ষমতা আর ইচ্ছায় মাটি ফাটে। সেই মাটি থেকে বেরিয়ে আসে ৮০:২৭ থেকে ৮০:৩১ আয়াতের শস্য আর আঙুর, জয়তুন আর খেজুর, ঘন বাগান, ফল আর ঘাস। এর পাশে তিনি রাখেন ৬৭:২১: তিনি রিজিক আটকে দিলে কে তোমাদের দেবে? সা'দীর চোখে পড়ে এমন এক কথা, যা সহজেই নজর এড়ায়। আল্লাহ রিজিক নামান, জমিন থেকে নানা রকম রিজিক বের করেন, আবার তা পাওয়ার উপায়গুলোও সহজ করে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Ears, Whose Eyes",
+          "bn": "কার কান, কার চোখ"
+        },
+        "p": [
+          {
+            "en": "Amman yamliku s-sam'a wa-l-absar: or who owns hearing and sight? The verb speaks of owning, and the commentators open it in different ways. Al-Qurtubi: who made them and created them for you? Al-Baghawi: who gave you hearing and sight? As-Sa'di puts two things together, asking who it is that created them and is their owner. Ma'arif al-Qur'an brings it to each moment of use: you hear and see as He wills, and you do not if He wills otherwise.",
+            "bn": "আম্মাইঁ ইয়ামলিকুস সাম'আ ওয়াল আবসার: নাকি শোনা আর দেখার মালিক কে? ক্রিয়াটি মালিকানার। তাফসীরকারেরা একে খোলেন নানাভাবে। কুরতুবী বলেন, কে এগুলো বানিয়েছেন, কে তোমাদের জন্য সৃষ্টি করেছেন? বাগাভী বলেন, শোনা আর দেখার শক্তি কে তোমাদের দিয়েছেন? সা'দী দুটি কথা একসঙ্গে রাখেন: কে তিনি, যিনি এ দুটি সৃষ্টি করেছেন আর যিনি এদের মালিক? মাআরিফুল কুরআন কথাটা নামিয়ে আনে প্রতিটি মুহূর্তে। তোমরা শোনো আর দেখো তিনি চান বলে, তিনি অন্য রকম চাইলে শোনো না, দেখো না।"
+          },
+          {
+            "en": "At-Tabari gives the owning its full range. He who owns your hearing can add to its strength, or take it from you and leave you deaf; He can fill your eyes with light, or remove their light and leave you blind. Ibn Kathir also says that Allah could take both away had He willed, citing 67:23 and 6:46, and the reflection on 6:46 stays with that loss. These lines describe His power over a gift. They do not say why any particular person cannot hear or see, and no one may read a disability as a verdict.",
+            "bn": "এই মালিকানা কত দূর যায়, তাবারী তা দেখান। তোমাদের শোনার শক্তি যাঁর হাতে, তিনি তা বাড়াতে পারেন, আবার কেড়ে নিয়ে তোমাদের বধিরও করে দিতে পারেন। চোখে আলো দিতে পারেন, আবার আলো সরিয়ে নিয়ে অন্ধও করে দিতে পারেন। ইবন কাসীরও বলেন, আল্লাহ চাইলে দুটোই নিয়ে নিতে পারতেন। তিনি আনেন ৬৭:২৩ আর ৬:৪৬, আর সেই হারানোর কথা আছে ৬:৪৬ আয়াতের আলোচনায়। এসব কথা একটা নিয়ামতের উপর তাঁর ক্ষমতার বর্ণনা। কোনো নির্দিষ্ট মানুষ কেন শোনেন না বা দেখেন না, তা এখানে বলা নেই। কারও প্রতিবন্ধিতাকে তাঁর সম্পর্কে রায় ভাবার অধিকার কারও নেই।"
+          },
+          {
+            "en": "Why are only these two named, out of everything a person has? As-Sa'di answers that naming the better draws attention to what ranks below it, and that these two are complete in honour and in benefit. A supplication of prostration in Sahih Muslim (771) takes the same fact to the ground: the face has bowed to the One who made it and opened its hearing and its sight. The reflection on 3:6 gives the wording.",
+            "bn": "মানুষের এত কিছু থাকতে শুধু এ দুটির নাম কেন? সা'দীর জবাব, সেরাটার নাম নিলে তার নিচেরগুলোও মনে পড়ে যায়, আর মর্যাদা ও উপকারে এ দুটি পরিপূর্ণ। সহীহ মুসলিমের (৭৭১) সিজদার একটি দোয়া এই সত্যটাকেই মাটিতে নামিয়ে আনে: মুখমণ্ডল সিজদা করেছে তাঁকে, যিনি তা বানিয়েছেন, যিনি তার কান আর চোখ খুলে দিয়েছেন। দোয়াটির শব্দগুলো আছে ৩:৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Drop, Seed, Egg, Heart",
+          "bn": "বিন্দু, বীজ, ডিম, অন্তর"
+        },
+        "p": [
+          {
+            "en": "Wa man yukhriju l-hayya mina l-mayyit: and who brings the living out of the dead, and the dead out of the living? Al-Baghawi keeps to one pair here, the living from the drop and the drop from the living. Al-Qurtubi lists five: plants from the earth, a human from the drop, the ear from the grain, the bird from the egg, the believer from the disbeliever. As-Sa'di has trees and plants from grain and stones, the believer from the disbeliever, and the bird from the egg.",
+            "bn": "ওয়া মাইঁ ইউখরিজুল হাইয়া মিনাল মাইয়িত: আর কে মৃত থেকে জীবিতকে বের করেন, জীবিত থেকে মৃতকে? বাগাভী এখানে একটি জোড়াতেই থাকেন, শুক্রবিন্দু থেকে জীবিত আর জীবিত থেকে শুক্রবিন্দু। কুরতুবী দেন পাঁচটি: মাটি থেকে উদ্ভিদ, শুক্রবিন্দু থেকে মানুষ, দানা থেকে শিষ, ডিম থেকে পাখি, কাফির থেকে মুমিন। সা'দীর তালিকায় আছে দানা আর আঁটি থেকে গাছপালা, কাফির থেকে মুমিন, ডিম থেকে পাখি।"
+          },
+          {
+            "en": "Is one pair meant, or all of them? At-Tabari says he has already dealt with the disagreement in his commentary on Al 'Imran. There, at 3:27, he prefers the drop, because whatever leaves a living body is dead; the reflection on 3:26 names who held each view. Ibn Kathir also recalls the disagreement at this verse, but he takes the verse as general, covering all of it. The Muyassar is as wide: life and death in the whole universe, among the creatures you know and those you do not.",
+            "bn": "এর মধ্যে একটি জোড়াই কি উদ্দেশ্য, নাকি সবগুলো? তাবারী বলেন, এ মতভেদের আলোচনা তিনি আলে ইমরানের তাফসীরেই সেরে এসেছেন। সেখানে, ৩:২৭ আয়াতে, তিনি অগ্রাধিকার দেন শুক্রবিন্দুর ব্যাখ্যাকে, কারণ জীবিত দেহ থেকে যা আলাদা হয় তা মৃত। কোন মত কার, তা আছে ৩:২৬ আয়াতের আলোচনায়। ইবন কাসীরও এখানে সেই মতভেদ মনে করিয়ে দেন, তবে তাঁর মতে আয়াতটি ব্যাপক, সবগুলোই এর ভেতরে পড়ে। মুয়াসসারের কথাও তেমনি চওড়া: গোটা জগতের জীবন আর মৃত্যু, তোমাদের চেনা সৃষ্টিতে, অচেনা সৃষ্টিতেও।"
+          },
+          {
+            "en": "Under 3:27 al-Qurtubi sorts the views by kind. For those who say believer and disbeliever, life and death are borrowed words for the state of the heart; many scholars, he adds, take both words as real. On the same phrase in 30:19, Ibn Kathir finds the point in the opposition itself: Allah creates things and their opposites, and this shows how complete His power is. The reading about belief speaks of what Allah is able to do. It gives nobody a verdict to pass on any parent, any child or any family.",
+            "bn": "৩:২৭ আয়াতের আলোচনায় কুরতুবী মতগুলোকে ধরন অনুযায়ী ভাগ করেন। যাঁরা মুমিন আর কাফিরের কথা বলেন, তাঁদের কাছে জীবন আর মৃত্যু রূপক, অন্তরের অবস্থা বোঝাতে বলা। আর অনেক আলেম, তিনি জানান, দুটি শব্দকেই আসল অর্থে নেন। ৩০:১৯ আয়াতে একই কথার আলোচনায় ইবন কাসীরের নজর পড়ে বৈপরীত্যের উপর। আল্লাহ জিনিস সৃষ্টি করেন, তার বিপরীতটাও সৃষ্টি করেন, আর এতেই বোঝা যায় তাঁর ক্ষমতা কত পরিপূর্ণ। ঈমান নিয়ে ব্যাখ্যাটি বলে আল্লাহ কী করতে পারেন সে কথা। কোনো মা-বাবা, কোনো সন্তান বা কোনো পরিবারের উপর রায় দেওয়ার অধিকার তা কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Mayyit and Al-Mayt",
+          "bn": "আল-মাইয়িত আর আল-মাইত"
+        },
+        "p": [
+          {
+            "en": "The word for dead in this verse is recited in two ways. Al-Baghawi, commenting on 3:27, names Yunus among the places concerned. The people of Madinah, Hamza, al-Kisa'i and Hafs from 'Asim double the letter ya, al-mayyit; the others recite it light, al-mayt, though he adds that the reciter Ya'qub too doubles it in this phrase. At-Tabari records both forms too, each from a group of reciters. The recitations differ by the weight of one letter.",
+            "bn": "এ আয়াতের 'মৃত' শব্দটি দুইভাবে পড়া হয়। ৩:২৭ আয়াতের আলোচনায় বাগাভী যেসব জায়গার নাম নেন, তার মধ্যে সূরা ইউনুসও আছে। মদিনার কারীগণ, হামযা, কিসাঈ এবং আসিম থেকে হাফস ইয়া হরফটি তাশদীদ দিয়ে পড়েন, আল-মাইয়িত। বাকিরা পড়েন হালকা করে, আল-মাইত। তবে তিনি জানান, এই কথাটিতে কারী ইয়াকুবও তাশদীদ দিয়ে পড়েন। তাবারীও দুটি রূপই উল্লেখ করেন, প্রতিটি একদল কারী থেকে। কিরাআত দুটির তফাত একটি হরফের ওজনে।"
+          },
+          {
+            "en": "Does the difference carry meaning? At-Tabari, on 3:27, says the Arabs use mayyit for what has died and also for what has not yet died but will, while mayt is only what has already died. He prefers the doubled form there, since it takes in both states of the drop and is fuller as praise. Al-Qurtubi, on the same word in 35:9, says the two forms are one in meaning, and calls this the view of the skilled grammarians. Both recitations stand.",
+            "bn": "এ তফাতে কি অর্থও বদলায়? ৩:২৭ আয়াতের আলোচনায় তাবারী বলেন, যা মরে গেছে আর যা এখনো মরেনি কিন্তু মরবে, আরবরা দুটোকেই মাইয়িত বলে। আর মাইত শুধু তা-ই, যা মরে গেছে। সেখানে তিনি তাশদীদের পাঠকে অগ্রাধিকার দেন, কারণ শুক্রবিন্দুর দুই অবস্থাই তাতে ধরা পড়ে, আর প্রশংসাও হয় পূর্ণতর। ৩৫:৯ আয়াতে একই শব্দ নিয়ে কুরতুবী বলেন, দুটি রূপের অর্থ এক, আর দক্ষ ব্যাকরণবিদদের মত এটাই। দুটি কিরাআতই বহাল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Question That Holds the Rest",
+          "bn": "যে প্রশ্নে বাকি সব ধরা"
+        },
+        "p": [
+          {
+            "en": "Wa man yudabbiru l-amr: and who arranges the matter? At-Tabari spells out whose matter: the affair of the heaven and the earth and what is in them, your own affair, and the affair of creation. Al-Qurtubi says it means who determines it and decrees it, and al-Baghawi, who decrees the matter. As-Sa'di extends it over the upper world and the lower, and says it takes in every kind of divine arranging. The same phrase stands near the opening of this surah, and the reflection on 10:3 considers it there.",
+            "bn": "ওয়া মাইঁ ইউদাব্বিরুল আমর: আর কে সব বিষয় পরিচালনা করেন? কার বিষয়, তাবারী তা খুলে বলেন: আকাশ আর জমিনের, তার ভেতরে যা আছে তার, তোমাদের নিজেদের, আর গোটা সৃষ্টির। কুরতুবীর ভাষায় অর্থটা হলো, কে তা নির্ধারণ করেন আর ফয়সালা দেন। বাগাভীও বলেন, কে বিষয়ের ফয়সালা করেন। সা'দী একে ছড়িয়ে দেন উপরের জগৎ আর নিচের জগতের উপর। তাঁর মতে আল্লাহর সব রকম পরিচালনাই এর মধ্যে পড়ে। সূরার শুরুর দিকেও এ কথাটি আছে, আর ১০:৩ আয়াতের আলোচনা সেটি নিয়ে।"
+          },
+          {
+            "en": "Ibn Kathir describes the One asked about in phrases taken from the Qur'an. In His hand is the dominion of everything; He protects, and none protects against Him; no one reverses His judgement; He is not asked about what He does, while they are asked. A remark of as-Sa'di on 3:27 fits here. That opposites come out of one another, he writes, shows that all things are subjected and arranged, and hold none of the arranging themselves.",
+            "bn": "যাঁর কথা জিজ্ঞেস করা হচ্ছে, ইবন কাসীর তাঁর পরিচয় দেন কুরআনেরই ভাষায়। সবকিছুর রাজত্ব তাঁর হাতে। তিনি আশ্রয় দেন, তাঁর বিরুদ্ধে কেউ আশ্রয় দিতে পারে না। তাঁর ফয়সালা কেউ পাল্টাতে পারে না। তিনি যা করেন তা নিয়ে তাঁকে জিজ্ঞেস করা হয় না, জিজ্ঞেস করা হয় তাদের। ৩:২৭ আয়াতের আলোচনায় সা'দীর একটি কথা এখানে মানিয়ে যায়। এক বিপরীত থেকে আরেক বিপরীত বেরিয়ে আসে। তাঁর মতে এতেই বোঝা যায়, সব জিনিস অনুগত, সব চলে অন্যের পরিচালনায়, পরিচালনার কিছুই তাদের নিজের হাতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known Already, or Reached Fairly",
+          "bn": "আগেই জানা, নাকি ভেবে পাওয়া"
+        },
+        "p": [
+          {
+            "en": "Fa-sa-yaquluna llah: they will say, Allah. Al-Qurtubi explains this in two ways. They will say it because they used to hold that the Creator is Allah; or, they will say it is Allah if they think and are fair. On the first the answer is already in hand. On the second it has to be reached, by thinking and by being fair. Ibn Kathir says that they know this and admit it. As-Sa'di agrees: they admit all of it, and that Allah has no partner in any of the things mentioned.",
+            "bn": "ফাসাইয়াকূলূনাল্লাহ: তারা বলবে, আল্লাহ। কুরতুবী এর দুটি ব্যাখ্যা দেন। তারা এ কথা বলবে, কারণ তারা বিশ্বাস করত যে স্রষ্টা আল্লাহই। অথবা, তারা বলবে আল্লাহ, যদি ভেবে দেখে আর ইনসাফ করে। প্রথমটিতে জবাব আগে থেকেই হাতে আছে। দ্বিতীয়টিতে জবাবে পৌঁছাতে হয়, ভেবে আর ইনসাফ করে। ইবন কাসীর বলেন, তারা এ কথা জানে এবং মানে। সা'দীও একমত: এর সবটাই তারা মানে, আর এ-ও মানে যে উল্লেখ করা কোনো কিছুতেই আল্লাহর শরীক নেই।"
+          },
+          {
+            "en": "What is the admission used for? As-Sa'di calls it arguing from what they affirmed, that Allah alone is Lord, to what they denied, that He alone is to be worshipped. Ibn Kathir opens his comment with the same point, and the next verse, 10:32, draws the conclusion aloud. Such exchanges are found elsewhere too, and have their own reflections: 23:84, 23:86, 23:88, 29:63, 31:25 and 43:9.",
+            "bn": "এই স্বীকারোক্তি কী কাজে লাগে? সা'দীর ভাষায়, তারা যা মানে তা দিয়ে দলিল দেওয়া হচ্ছে তারা যা মানে না তার পক্ষে। তারা মানে রব একমাত্র আল্লাহ, মানে না যে ইবাদতও একমাত্র তাঁর। ইবন কাসীরও এ কথা দিয়েই আলোচনা শুরু করেন, আর পরের আয়াত ১০:৩২ সিদ্ধান্তটা মুখে বলে দেয়। এমন প্রশ্নোত্তর অন্য জায়গাতেও আছে, সেগুলোর আলাদা আলোচনাও আছে: ২৩:৮৪, ২৩:৮৬, ২৩:৮৮, ২৯:৬৩, ৩১:২৫ ও ৪৩:৯।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Question Left to Ask",
+          "bn": "বাকি থাকে একটি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Fa-qul a-fa-la tattaqun: then say, will you not fear Him? The Prophet ﷺ is told to speak a second time, and these few words are all he is given. At-Tabari fills them out: do you not fear Allah's punishment for associating partners with Him, for claiming a lord who does not fit this description, and for worshipping beside Him what provides you nothing, owns neither harm nor benefit for you, and does no act at all? It is our own observation that provide and own are the verse's verbs too: he turns them towards the idols and finds nothing there.",
+            "bn": "ফাকুল আফালা তাত্তাকূন: তাহলে বলুন, তবু কি তোমরা ভয় করবে না? নবী ﷺ-কে দ্বিতীয়বার বলতে বলা হচ্ছে, আর দেওয়া হচ্ছে শুধু এই কটি শব্দ। তাবারী কথাটা ভরে দেন। তোমরা কি আল্লাহর শাস্তিকে ভয় করো না? তোমরা তাঁর সঙ্গে শরীক করেছ, এমন রবের দাবি করেছ যার মধ্যে এসব গুণ নেই। তাঁর পাশে এমন কিছুর ইবাদত করেছ যা তোমাদের কোনো রিজিক দেয় না, তোমাদের ক্ষতি বা উপকারের মালিক নয়, কোনো কাজই করে না। আমাদের নিজস্ব পর্যবেক্ষণ: রিজিক দেওয়া আর মালিক হওয়া আয়াতেরও ক্রিয়া। তাবারী সে দুটো মূর্তির দিকে ফেরান, আর সেখানে কিছুই পান না।"
+          },
+          {
+            "en": "What exactly is to be feared, or guarded against? Al-Qurtubi says Allah's punishment, in this world and the next. Al-Baghawi gives that sense first, His punishment for your shirk, then a second view: will you not guard against shirk itself, with this admission in your mouths? Ibn Kathir has them fear Him over worshipping others beside Him out of their own opinions and ignorance. As-Sa'di ends with what such fear produces: you give Him your worship sincerely, alone and without partner, and cast off the rivals you worshipped.",
+            "bn": "ভয়টা ঠিক কিসের, বাঁচতে হবে কী থেকে? কুরতুবী বলেন, আল্লাহর শাস্তি থেকে, দুনিয়াতেও আখিরাতেও। বাগাভী আগে এ অর্থই দেন, তোমাদের শিরকের জন্য তাঁর শাস্তি। তারপর আনেন আরেকটি মত: মুখে এই স্বীকারোক্তি নিয়েও কি তোমরা শিরক থেকে বেঁচে থাকবে না? ইবন কাসীর বলেন, নিজেদের মনগড়া মত আর অজ্ঞতা থেকে তাঁর সঙ্গে অন্যের ইবাদত করতে কি তোমরা তাঁকে ভয় করো না? সা'দী শেষ করেন এ ভয়ের ফল দিয়ে। তোমরা তখন শরীক ছাড়া একমাত্র তাঁরই জন্য ইবাদত খাঁটি করবে, আর যেসব সমকক্ষের ইবাদত করতে তাদের ছুড়ে ফেলবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Giving the Answer Each Morning",
+          "bn": "প্রতি সকালে সেই জবাব"
+        },
+        "p": [
+          {
+            "en": "The people in this verse are the idolaters the Prophet ﷺ was told to question. The verse describes their answer and what it ought to have led to. It licenses nothing against any living person or community. Its manner is worth learning from: it asks, lets people answer in their own words, and then asks once more. I can give the same correct answer without a pause, so the last question is mine to hear as well.",
+            "bn": "এ আয়াতের মানুষগুলো সেই মুশরিকেরা, যাদের প্রশ্ন করতে নবী ﷺ-কে বলা হয়েছিল। আয়াতটি তাদের জবাবের কথা বলে, আর সেই জবাব তাদের কোথায় নিয়ে যাওয়ার কথা ছিল তা বলে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। বরং শেখার আছে এর ধরন থেকে। আয়াতটি প্রশ্ন করে, মানুষকে নিজের মুখে জবাব দিতে দেয়, তারপর আর একবার প্রশ্ন করে। ঠিক জবাবটা আমিও না থেমেই দিতে পারি। শেষ প্রশ্নটা তাই আমারও শোনার।"
+          },
+          {
+            "en": "A general narration, which no commentary read here attaches to the verse, shows hearing and sight being asked for every day. In Sunan Abi Dawud (5090), 'Abd ar-Rahman tells his father Abu Bakra (RA) that he hears him pray for well-being in his body, his hearing and his sight, and say that there is no god but Allah, three times each morning and three times each evening. Abu Bakra (RA) answers that he heard the Messenger of Allah ﷺ pray so, and loves to follow his sunnah. Abu Dawud gives no grading. The narration is longer; the reflection on 27:62 gives its prayer for distress.",
+            "bn": "সাধারণ একটি হাদীসে দেখা যায়, শোনা আর দেখার শক্তি প্রতিদিন চেয়ে নেওয়া হচ্ছে। এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি। সুনান আবু দাউদে (৫০৯০) আবদুর রহমান তাঁর বাবা আবু বাকরা (রাঃ)-কে বলেন, তিনি শোনেন বাবা প্রতিদিন সকালে নিজের শরীর, শোনার শক্তি আর দেখার শক্তির সুস্থতা চেয়ে দোয়া করেন, আর বলেন আল্লাহ ছাড়া কোনো ইলাহ নেই, সকালে তিনবার আর সন্ধ্যায় তিনবার। আবু বাকরা (রাঃ) জবাব দেন, তিনি রাসূলুল্লাহ ﷺ-কে এ কথাগুলো দিয়ে দোয়া করতে শুনেছেন, আর তাঁর সুন্নাহ অনুসরণ করতে ভালোবাসেন। আবু দাউদ এর কোনো মান উল্লেখ করেননি। বর্ণনাটি এর চেয়ে দীর্ঘ। বিপদগ্রস্ত মানুষের জন্য এর দোয়াটি আছে ২৭:৬২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "So the questions can be answered slowly, one at a time. At the table: what on this plate came from the sky, and what from the soil? Before opening a screen: who owns the eyes I am about to spend? When a plan falls apart: who was arranging it before I began to worry? Then the last question, asked of one matter only, in which my tongue says Allah while my fear keeps looking at someone else.",
+            "bn": "প্রশ্নগুলোর জবাব তাই ধীরে, একটা একটা করে দেওয়া যায়। খেতে বসে: এই থালার কী এসেছে আকাশ থেকে, কী এসেছে মাটি থেকে? ফোন খোলার আগে: যে চোখ এখন খরচ করতে যাচ্ছি, তার মালিক কে? পরিকল্পনা ভেঙে গেলে: আমি দুশ্চিন্তা শুরু করার আগে এটা চালাচ্ছিলেন কে? তারপর শেষ প্রশ্নটা করি শুধু একটা বিষয় নিয়ে, যেখানে আমার মুখ বলে আল্লাহ, অথচ আমার ভয় তাকিয়ে থাকে অন্য কারও দিকে।"
+          }
+        ]
+      }
+    ]
+  },
   "10:32": {
     "sections": [
       {
