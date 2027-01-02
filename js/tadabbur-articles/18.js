@@ -10631,6 +10631,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:95": {
+    "sections": [
+      {
+        "h": {
+          "en": "A No and a Request",
+          "bn": "একটি না, একটি চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Ma makkanni fihi rabbi khayr, fa-a'inuni bi-quwwa: what my Lord has established me in is better, so help me with strength. The people of the pass have just named their fear and offered to pay for a barrier; the reflection on 18:94 tells that side. This verse is the reply. In twelve Arabic words Dhul-Qarnayn turns down the payment, says why, asks for something else, and promises the work. The iron and the fire belong to 18:96. Here nothing has been built yet. Two sides are only agreeing on who will give what.",
+            "bn": "মা মাক্কান্নী ফীহি রাব্বী খাইর, ফাআঈনূনী বিকুওয়াহ: আমার রব আমাকে যাতে প্রতিষ্ঠিত করেছেন তা-ই উত্তম, তাই তোমরা শক্তি দিয়ে আমাকে সাহায্য করো। গিরিপথের লোকেরা এইমাত্র তাদের ভয়ের কথা জানিয়েছে, বাঁধের জন্য টাকাও দিতে চেয়েছে। সে দিকটা আছে ১৮:৯৪ আয়াতের লেখায়। এ আয়াত তার জবাব। আরবিতে মাত্র বারোটি শব্দ। এর মধ্যেই যুলকারনাইন পারিশ্রমিক ফিরিয়ে দেন, কারণ বলেন, অন্য একটা জিনিস চান, আর কাজের কথা দেন। লোহা আর আগুনের পালা ১৮:৯৬ আয়াতে। এখানে এখনো কিছুই গড়া হয়নি। কে কী দেবে, দুই পক্ষ শুধু তা-ই ঠিক করছে।"
+          },
+          {
+            "en": "His answer is made from their own words. They had asked, shall we make for you a payment, so that you make between us and them a barrier? One verb, ja'ala, to make, carried both halves of the bargain. He lets the first making fall and takes up the second: aj'al, I will make between you and them a radm. What changes is the price, and the last word, for they had said sadd. This comparison of the two verses is our own, not the commentators'.",
+            "bn": "তাঁর জবাব গড়া তাদেরই কথা দিয়ে। তারা জিজ্ঞেস করেছিল, আমরা কি আপনার জন্য কিছু পারিশ্রমিক ঠিক করে দেব, যাতে আপনি আমাদের ও তাদের মাঝে একটা বাঁধ করে দেন? আরবিতে প্রস্তাবের দুই অংশেই ছিল একই ক্রিয়া, জাআলা, মানে করা বা বানানো। প্রথমটা তিনি ছেড়ে দেন, দ্বিতীয়টা তুলে নেন: আজআল, আমি তোমাদের ও তাদের মাঝে এক রাদম বানিয়ে দেব। বদলাল কেবল দাম, আর শেষ শব্দটা। কারণ তারা বলেছিল সাদ্দ। দুই আয়াতের এই তুলনা আমাদের নিজেদের, তাফসীরকারদের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What He Already Held",
+          "bn": "যা আগে থেকেই তাঁর ছিল"
+        },
+        "p": [
+          {
+            "en": "What was it that his Lord had established him in? Ibn Kathir and al-Muyassar say dominion and establishment; al-Qurtubi says the power and kingship that Allah had spread out for him. At-Tabari keeps closer to the job in hand: the One who enabled me in the very work you ask of me, smoothed it for me and strengthened me for it, is my Lord. Al-Baghawi is near to him with what He has strengthened me for. So on one hearing he points to everything he rules, and on the other to his ability to do this one task. Both trace it to the same Giver.",
+            "bn": "রব তাঁকে কিসে প্রতিষ্ঠিত করেছিলেন? ইবন কাসীর ও মুয়াসসার বলেন, রাজত্ব আর প্রতিষ্ঠা। কুরতুবীর কথায়, যে সামর্থ্য ও রাজত্ব আল্লাহ তাঁর জন্য বিছিয়ে দিয়েছেন। তাবারী থাকেন হাতের কাজটার আরও কাছে: তোমরা যে কাজ আমার কাছে চাইছ, তাতে আমাকে সক্ষম করেছেন, কাজটা আমার জন্য সহজ করেছেন আর আমাকে এর শক্তি দিয়েছেন আমার রব। বাগাভী তাঁর কাছাকাছি: যে কাজের শক্তি তিনি আমাকে দিয়েছেন। তাহলে এক অর্থে তিনি দেখাচ্ছেন তাঁর গোটা রাজত্ব, আরেক অর্থে শুধু এই একটা কাজের যোগ্যতা। দাতা দুই অর্থেই একজন।"
+          },
+          {
+            "en": "The verb is recited in two ways. Al-Qurtubi and al-Baghawi say that the reciter Ibn Kathir, who is not the commentator of that name, read makkanani with two separate nuns, and that the others read makkanni with one. At-Tabari explains the shorter form: the word is really ma makkanani, and one nun has been merged into the other. Al-Baghawi says the same, one doubled nun by merging. None of the three draws a different meaning from it.",
+            "bn": "ক্রিয়াটি পড়া হয় দুভাবে। কুরতুবী ও বাগাভী জানান, কারী ইবন কাসীর (একই নামের তাফসীরকার নন) পড়তেন মাক্কানানী, দুটি আলাদা নূন দিয়ে। বাকিরা পড়েন মাক্কান্নী, এক নূনে। ছোট রূপটা তাবারী বুঝিয়ে দেন: শব্দটা আসলে মা মাক্কানানী, এক নূন আরেক নূনের সঙ্গে মিশে গেছে। বাগাভীও তা-ই বলেন, মিলিয়ে পড়ায় একটি দ্বিত্ব নূন। তিনজনের কেউই এ থেকে আলাদা কোনো অর্থ বের করেন না।"
+          },
+          {
+            "en": "A listener of this surah has met the verb before. The story opened with Allah's own statement, We established him upon the earth (18:84). The root comes only twice in al-Kahf, there and here. First Allah says what He did for the man, and now the man says it of himself, with the same verb and with my Lord as its subject. The commentaries read here do not join the two verses, but the match is in the wording. He is offered a fortune, and his account of his own power agrees with the account Allah gives of it.",
+            "bn": "এ সূরার শ্রোতা ক্রিয়াটা আগেও শুনেছেন। কাহিনির শুরুই হয়েছিল আল্লাহর নিজের কথায়: আমি তাঁকে পৃথিবীতে প্রতিষ্ঠিত করেছিলাম (১৮:৮৪)। গোটা সূরা কাহফে শব্দমূলটি এসেছে দুবার, সেখানে আর এখানে। আগে আল্লাহ বলেছেন মানুষটির জন্য তিনি কী করেছেন। এখন মানুষটি নিজের সম্পর্কে সে কথাই বলেন, একই ক্রিয়ায়, কর্তার জায়গায় 'আমার রব'। এখানে পড়া তাফসীরগুলো আয়াত দুটিকে মেলায়নি, তবে মিলটা শব্দেই আছে। সামনে সম্পদের প্রস্তাব, আর নিজের ক্ষমতার যে হিসাব তিনি দেন, তা আল্লাহর দেওয়া হিসাবের সঙ্গে মিলে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better Than Your Payment",
+          "bn": "তোমাদের পারিশ্রমিকের চেয়ে ভালো"
+        },
+        "p": [
+          {
+            "en": "Better than what? The verse leaves the other side of the scale unsaid, and the commentators fill it from the verse before. At-Tabari: better than your fee and the wage you offer me for building it, and more, and more wholesome. Al-Baghawi: than your fee. Al-Qurtubi: than your tribute and your wealth. Ibn Kathir: than what you are gathering. Al-Muyassar: than your money. As-Sa'di: than what you would spend on me and give me. They agree, then, about what was set aside.",
+            "bn": "কিসের চেয়ে উত্তম? পাল্লার অন্য দিকটা আয়াত মুখে বলে না, তাফসীরকাররা তা পূরণ করেন আগের আয়াত থেকে। তাবারী: এ কাজের জন্য তোমরা যে মজুরি ও পারিশ্রমিক দিতে চাইছ তার চেয়ে উত্তম, পরিমাণে বেশি, গুণেও উৎকৃষ্ট। বাগাভী: তোমাদের মজুরির চেয়ে। কুরতুবী: তোমাদের কর আর সম্পদের চেয়ে। ইবন কাসীর: তোমরা যা জড়ো করছ তার চেয়ে। মুয়াসসার: তোমাদের মালের চেয়ে। সা'দী: আমার জন্য তোমরা যা খরচ করবে আর আমাকে যা দেবে তার চেয়ে। কী সরিয়ে রাখা হলো, তা নিয়ে তাহলে সবাই একমত।"
+          },
+          {
+            "en": "Ibn Kathir describes the spirit of the refusal: Dhul-Qarnayn spoke with self-restraint, religion, uprightness and a wish for good. He sets beside it the words of Sulayman (AS) to the envoys of Sheba, what Allah has given me is better than what He has given you; the reflection on 27:36 follows that scene. There is a difference too, and this remark is ours. Sulayman (AS) was answering a gift that came in place of a reply, and he sent it back. These people had come with a need. So the refusal here is half a sentence long, and the other half begins with help me.",
+            "bn": "ফিরিয়ে দেওয়ার সময় মনের ভাবটা কেমন ছিল, ইবন কাসীর তা জানান: যুলকারনাইন কথাটা বলেছিলেন সংযম, দ্বীনদারি, সততা আর কল্যাণের ইচ্ছা নিয়ে। এর পাশে তিনি রাখেন সাবার দূতদের উদ্দেশে সুলাইমান (আঃ)-এর কথা: আল্লাহ আমাকে যা দিয়েছেন তা তোমাদের যা দিয়েছেন তার চেয়ে উত্তম। সে দৃশ্য আছে ২৭:৩৬ আয়াতের লেখায়। তবে একটা তফাতও আছে, এ কথাটা আমাদের। সুলাইমান (আঃ)-এর কাছে উপহার এসেছিল জবাবের বদলে, তাই তিনি তা ফেরত পাঠান। আর এ লোকেরা এসেছিল প্রয়োজন নিয়ে। তাই এখানে না বলাটা বাক্যের অর্ধেক মাত্র, বাকি অর্ধেক শুরু হয় 'আমাকে সাহায্য করো' দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Men, Arms and Tools",
+          "bn": "মানুষ, বাহু আর হাতিয়ার"
+        },
+        "p": [
+          {
+            "en": "Fa-a'inuni bi-quwwa: so help me with strength. What kind of strength? Mujahid, in the report at-Tabari gives, answers in one word: men. At-Tabari's own gloss is workers and craftsmen who are good at building and labour. As-Sa'di has strength from you, with your hands. Others add equipment. Ibn Kathir explains it as your work and the tools of building; al-Qurtubi as the strength of bodies, that is men and bodily work, and the tool with which I build. Al-Baghawi tells it as an exchange: they asked what that strength was, and he named workers and craftsmen, and the tool.",
+            "bn": "ফাআঈনূনী বিকুওয়াহ: তাই শক্তি দিয়ে আমাকে সাহায্য করো। কেমন শক্তি? তাবারীর আনা বর্ণনায় মুজাহিদ জবাব দেন একটি শব্দে: মানুষ। তাবারীর নিজের ব্যাখ্যা, এমন শ্রমিক ও কারিগর যারা নির্মাণ আর কাজ ভালো জানে। সা'দী বলেন, তোমাদের শক্তি, তোমাদের হাত দিয়ে। অন্যরা এর সঙ্গে সরঞ্জাম যোগ করেন। ইবন কাসীরের ব্যাখ্যায় তোমাদের শ্রম আর নির্মাণের হাতিয়ার। কুরতুবীর ব্যাখ্যায় দেহের শক্তি, মানে লোকবল আর গায়ে খাটা কাজ, আর যে হাতিয়ার দিয়ে আমি গড়ব। বাগাভী একে শোনান কথোপকথনের মতো করে: তারা জানতে চাইল সে শক্তি কী, তিনি বললেন শ্রমিক, কারিগর আর হাতিয়ার।"
+          },
+          {
+            "en": "So the narrower reading is people, and the wider reading is people and their tools. None of them reads the word as money. The people had come as customers, able to pay and unable to build, and they leave the conversation as builders. The word quwwa itself is found only twice in this surah. The other place is 18:39, where a believer tells his boastful friend that there is no strength except through Allah. Set side by side, and the pairing is ours, the verses keep asking for help and relying on Allah together.",
+            "bn": "তাহলে সরু অর্থে শক্তি মানে মানুষ, আর চওড়া অর্থে মানুষ ও তার কাজের সরঞ্জাম। টাকা অর্থে শব্দটা এঁদের কেউই পড়েননি। লোকেরা এসেছিল খদ্দের হয়ে, দাম দিতে পারে কিন্তু গড়তে পারে না। ফিরল নির্মাতা হয়ে। কুওয়াহ শব্দটা এ সূরায় আছে মাত্র দুবার। অন্য জায়গাটা ১৮:৩৯, যেখানে এক মুমিন তার দাম্ভিক বন্ধুকে বলে, আল্লাহ ছাড়া কোনো শক্তি নেই। দুটোকে পাশাপাশি রেখেছি আমরা। রাখলে দেখা যায়, মানুষের সাহায্য চাওয়া আর আল্লাহর উপর ভরসা একসঙ্গেই চলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Labour Served Them Better",
+          "bn": "টাকার চেয়ে শ্রমে লাভ কেন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi stops to ask what this answer achieved, and he calls it Allah's support for Dhul-Qarnayn in this exchange. Had the people collected a tribute for him, he says, nobody would have helped him; they would have left him alone with the building. Their help in person was more fitting for him and quicker for finishing the work, and it may even have come to more than the tribute they had mentioned. We may add that a payment can be a way of stepping back. Someone who has paid may feel that his part is over, while someone who is carrying blocks wants the wall to stand.",
+            "bn": "এ জবাবে লাভ কী হলো, কুরতুবী একটু থেমে তা ভেবে দেখেন। তাঁর ভাষায়, এই কথোপকথনে এটি ছিল যুলকারনাইনের প্রতি আল্লাহর সাহায্য। লোকেরা কর জমা করে দিলে কেউ আর তাঁকে সাহায্য করত না, নির্মাণের কাজটা তাঁর একার ঘাড়ে ছেড়ে দিত। নিজেরা এসে হাত লাগানোটা তাঁর জন্য বেশি শোভন, কাজও শেষ হয় তাড়াতাড়ি, আর হয়তো যে করের কথা তারা বলেছিল তার চেয়েও তা বেশি দাঁড়ায়। আমরা যোগ করতে পারি, টাকা দেওয়া কখনো কখনো সরে দাঁড়ানোর উপায়। যে দাম দিয়েছে তার মনে হতে পারে তার পালা শেষ। যে নিজে চাঁই বইছে, সে চায় দেয়ালটা দাঁড়াক।"
+          },
+          {
+            "en": "He adds a second reason, in words he gives to Dhul-Qarnayn: I do not need the money, I need you; the wealth is with me and the men are with you. He saw, al-Qurtubi goes on, that money would not do the job for them. If he took it as a wage, that much would be missing from what the work required, and the cost would come back upon them. So to volunteer the service of their bodies was the better course. In this reading the refusal is no display of generosity. He is simply looking at what the work lacks, and it does not lack money.",
+            "bn": "আরেকটা কারণ কুরতুবী বলেন যুলকারনাইনের মুখে কথা বসিয়ে: টাকা আমার দরকার নেই, দরকার তোমাদের; সম্পদ আছে আমার কাছে, মানুষ আছে তোমাদের কাছে। কুরতুবী বলে চলেন, তিনি দেখলেন টাকায় তাদের কাজ হবে না। পারিশ্রমিক হিসেবে তা নিলে কাজের জন্য যা লাগবে সেখান থেকেই ততটা কমে যাবে, খরচটা ঘুরে তাদের উপরই ফিরবে। তাই স্বেচ্ছায় গায়ে খেটে দেওয়াই ছিল ভালো পথ। এভাবে পড়লে ফিরিয়ে দেওয়াটা উদারতার প্রদর্শনী নয়। তিনি শুধু দেখছেন কাজটায় কিসের অভাব, আর অভাবটা টাকার নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sadd Asked, Radm Promised",
+          "bn": "চাইল সাদ্দ, পেল রাদম"
+        },
+        "p": [
+          {
+            "en": "They had asked for a sadd, and he promises a radm. Do the words mean the same thing? Al-Baghawi and al-Muyassar gloss radm here simply as sadd, and al-Qurtubi, on this verse, says that the radm is the sadd. As-Sa'di explains its use: something that stops them from crossing over to you. At-Tabari hears more in it. Radm is the barrier of a wall and a sadd, he says, except that it is more protective and stronger. He passes on Ibn 'Abbas (RA) saying that it is like the strongest of screens. On his reading, they are promised more than they requested.",
+            "bn": "তারা চেয়েছিল সাদ্দ, তিনি কথা দিলেন রাদমের। শব্দ দুটোর অর্থ কি একই? বাগাভী ও মুয়াসসার এখানে রাদমের অর্থ সোজাসুজি লেখেন সাদ্দ। কুরতুবীও এ আয়াতে বলেন, রাদম মানেই সাদ্দ। সা'দী বলেন এর কাজটা: এমন বাধা, যা তাদের পার হয়ে তোমাদের কাছে আসতে দেবে না। তাবারী শব্দটায় আরও কিছু শোনেন। তাঁর মতে রাদম দেয়াল আর বাঁধের মতোই আড়াল, তবে তার চেয়ে বেশি সুরক্ষিত, বেশি মজবুত। ইবন আব্বাস (রাঃ) থেকে তিনি বর্ণনা করেন, এ হলো সবচেয়ে মজবুত আড়ালের মতো। তাঁর পাঠে লোকেরা যতটা চেয়েছিল, কথা পেল তার চেয়ে বেশির।"
+          },
+          {
+            "en": "Under 18:94 al-Qurtubi explains where the word gets its weight. Radm is what has one part laid upon another until it joins. He also reports, as something said, that radm is stronger than sadd: a sadd is anything that blocks a gap, while radm is the laying of thing upon thing, stones or earth or the like, until a strong barrier stands up out of it. Both he and at-Tabari bring the same everyday example, a garment called muraddam, patched many times over. Both also cite a line of the poet 'Antara that has a word from the same root.",
+            "bn": "শব্দটার ওজন কোথা থেকে আসে, কুরতুবী তা বলেন ১৮:৯৪ আয়াতের আলোচনায়। রাদম হলো যার এক অংশ আরেক অংশের উপর রাখা হয়, যতক্ষণ না সব জুড়ে যায়। 'বলা হয়' কথাটি দিয়ে তিনি আরও জানান, রাদম সাদ্দের চেয়ে জোরালো। ফাঁক বন্ধ করে এমন যেকোনো কিছুই সাদ্দ। আর রাদম হলো একটার উপর আরেকটা রাখা, পাথর, মাটি বা এমন কিছু, যতক্ষণ না তা থেকে মজবুত এক আড়াল দাঁড়িয়ে যায়। তিনি ও তাবারী দুজনেই আনেন ঘরোয়া একই উদাহরণ: মুরাদ্দাম কাপড়, মানে বহু তালি দেওয়া কাপড়। দুজনেই সঙ্গে দেন কবি আনতারার একটি চরণ, যেখানে একই শব্দমূলের একটি শব্দ আছে।"
+          },
+          {
+            "en": "The Qur'an uses this root nowhere else. If the sense of layering is kept, and this is our reflection, the word already suits the plan. Something that is strong because many pieces were joined is a good name for work that many people will share. The Prophet ﷺ also called this barrier a radm, in a narration of al-Bukhari given in full in the reflection on 18:96. The same place mentions the man who said he had seen the barrier, a report that at-Tabari sets under this verse, and tells what Ibn Kathir says about its chain.",
+            "bn": "কুরআনে এ শব্দমূল আর কোথাও নেই। স্তরে স্তরে রাখার অর্থটা ধরলে, আর এ ভাবনা আমাদের, শব্দটা পরিকল্পনার সঙ্গে আগে থেকেই মানিয়ে যায়। অনেক টুকরা জোড়া লেগে যা মজবুত হয়, অনেক মানুষের ভাগ করে নেওয়া কাজের জন্য তা মানানসই নাম। নবী ﷺ-ও এ প্রাচীরকে রাদম বলেছেন। বুখারীর সেই বর্ণনা পুরোটা আছে ১৮:৯৬ আয়াতের লেখায়। এক ব্যক্তি প্রাচীরটা দেখেছেন বলে জানিয়েছিলেন, সে বর্ণনার কথাও সেখানে আছে। তাবারী তা এনেছেন এ আয়াতের নিচে। তার সনদ নিয়ে ইবন কাসীর কী বলেন, তা-ও সেখানেই পাবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Protector Owes",
+          "bn": "রক্ষকের কাঁধে যে দায়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also takes a wider thought from the verse. A king, he says, owes his people protection: he is to keep their land safe, close the gaps in it, mend its frontiers and look after them well. His example is Dhul-Qarnayn himself, a man offered money to hold off the harm these people feared, who answered that he needed them and not it. We bring this as his moral point about power; how a state arranges its affairs is a matter for scholars.",
+            "bn": "আয়াতটি থেকে কুরতুবী আরও বড় একটা ভাবনা তুলে আনেন। তাঁর কথায়, বাদশাহর কাছে তাঁর মানুষের সুরক্ষা পাওনা: তিনি তাদের ভূমি নিরাপদ রাখবেন, তার ফাঁকফোকর বন্ধ করবেন, সীমান্ত মেরামত করবেন, আর যত্ন নিয়ে তাদের দেখাশোনা করবেন। তাঁর উদাহরণ যুলকারনাইন নিজেই। এ লোকেরা যে ক্ষতির ভয় করছিল তা ঠেকাতে তাঁকে টাকা দিতে চাওয়া হয়েছিল, আর তিনি জবাব দিয়েছিলেন, তাঁর দরকার মানুষগুলোকে, টাকাকে নয়। ক্ষমতা নিয়ে কুরতুবীর নৈতিক কথা হিসেবেই আমরা এটি আনছি। রাষ্ট্র তার ব্যাপারগুলো কীভাবে সাজাবে, তা আলেমদের বিষয়।"
+          },
+          {
+            "en": "As-Sa'di, under 18:94, describes the same man from the inside: not greedy, not drawn to the world, and not neglectful of setting right the affairs of those in his care. He took no wage, and he thanked his Lord for the power given to him. Set beside al-Qurtubi's words, and the pairing is ours, this makes power look like something owed to the people beneath it, not something to be sold to them. On a smaller scale the question reaches anyone who looks after a family, a class or a team. Do they feel guarded by me, or charged for it?",
+            "bn": "১৮:৯৪ আয়াতের আলোচনায় সা'দী একই মানুষটির ভেতরটা দেখান: তিনি লোভী ছিলেন না, দুনিয়ার প্রতি তাঁর টান ছিল না, আর যারা তাঁর দায়িত্বে, তাদের অবস্থা শুধরে দিতে তিনি অবহেলাও করতেন না। তাদের কাছ থেকে তিনি পারিশ্রমিক নেননি, আর যে ক্ষমতা পেয়েছেন তার জন্য নিজের রবের শোকর করেছেন। কুরতুবীর কথার পাশে রাখলে, আর এই মেলানোটা আমাদের, মনে হয় ক্ষমতা আসলে অধীন মানুষদের পাওনা, তাদের কাছে বেচার জিনিস নয়। ছোট পরিসরে প্রশ্নটা তাঁদের সবার, যাঁদের দেখাশোনায় আছে একটা পরিবার, একটা ক্লাস বা একটা দল। তারা কি আমার কাছে নিরাপদ বোধ করে, নাকি মনে করে এর দাম তাদের চুকাতে হচ্ছে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Earth Carried on Their Backs",
+          "bn": "পিঠে বয়ে নেওয়া মাটি"
+        },
+        "p": [
+          {
+            "en": "A general narration, which none of the commentaries read here ties to this verse, shows people giving their bodies to a defence they all needed. In al-Bukhari (3797) Sahl (RA) tells how the Prophet ﷺ came to them while they were digging the trench and carrying the earth out on their backs, and how he prayed there for the Emigrants and the Ansar. Al-Bukhari also has such a prayer at the trench from Anas (RA), and its wording is given in the reflection on 33:11. The Prophet ﷺ carried earth there himself, as the reflection on 7:89 tells.",
+            "bn": "একটি সাধারণ বর্ণনায় দেখা যায়, সবার দরকারি এক প্রতিরক্ষায় মানুষ গায়ে খাটছে। এখানে পড়া তাফসীরগুলোর কোনোটিই সেটিকে এ আয়াতের সঙ্গে যুক্ত করেনি। বুখারীতে (৩৭৯৭) সাহল (রাঃ) জানান, তাঁরা যখন পরিখা খুঁড়ছিলেন আর পিঠে করে মাটি বইছিলেন, তখন নবী ﷺ তাঁদের কাছে এলেন, আর সেখানেই মুহাজির ও আনসারদের জন্য দোয়া করলেন। পরিখার ধারে এমন একটি দোয়ার কথা বুখারী আনাস (রাঃ) থেকেও এনেছেন। তার শব্দগুলো দেওয়া আছে ৩৩:১১ আয়াতের লেখায়। নবী ﷺ সেখানে নিজেও মাটি বয়েছেন, সে বর্ণনা আছে ৭:৮৯ আয়াতের লেখায়।"
+          },
+          {
+            "en": "The verse gives the builder's words and leaves out the map. It names no place, and its last pronoun, them, points back to Ya'juj and Ma'juj of 18:94 and to no people of our time. It describes what the text describes and licenses nothing against any living person or community. The reflections on 18:94 and 18:96 say more about why no known wall or people is matched to this story.",
+            "bn": "আয়াতে আছে নির্মাতার কথা, মানচিত্র নেই। কোনো জায়গার নাম এখানে বলা হয়নি। শেষের 'তাদের' শব্দটা ফিরে যায় ১৮:৯৪ আয়াতের ইয়াজূজ ও মাজূজের দিকে, আমাদের সময়ের কোনো জাতির দিকে নয়। আয়াতটি যা বলা আছে তা-ই বর্ণনা করে, জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। চেনা কোনো প্রাচীর বা জাতিকে কেন এ কাহিনির সঙ্গে মেলানো হয় না, ১৮:৯৪ ও ১৮:৯৬ আয়াতের লেখায় তা আরও খুলে বলা আছে।"
+          },
+          {
+            "en": "What can be carried home is the shape of his answer. When someone brings you a trouble, start with what Allah has already placed in your hands, and leave their money alone if the work does not need it. Then say plainly what you do need, and let them lift their share. And if the trouble is yours, bring more than your purse. O Allah, all ability comes from You. Make us content with what You have given, honest about the help we need, and ready with our own hands when others call.",
+            "bn": "ঘরে নিয়ে যাওয়ার মতো জিনিস হলো তাঁর জবাবের ধরনটা। কেউ বিপদ নিয়ে আপনার কাছে এলে প্রথমে দেখুন, আল্লাহ আপনার হাতে আগে থেকেই কী দিয়ে রেখেছেন। কাজে না লাগলে তাদের টাকা তাদের কাছেই থাকুক। তারপর যা লাগবে তা সোজাসুজি বলুন, তাদের ভাগের ভারটুকু তাদের তুলতে দিন। আর বিপদটা যদি আপনার হয়, শুধু টাকার থলে নিয়ে আসবেন না, নিজেও আসুন। হে আল্লাহ, সামর্থ্য দেন আপনিই। যা দিয়েছেন তাতে আমাদের তুষ্ট রাখুন। যে সাহায্য দরকার তা অকপটে বলার মন দিন। আর অন্যের ডাকে নিজের হাত নিয়ে এগিয়ে যাওয়ার তাওফীক দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "18:96": {
     "sections": [
       {

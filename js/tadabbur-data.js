@@ -79181,6 +79181,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Another person's wish cannot take your faith while you hold to Allah; and when you yourself slip, never pull someone down to keep you company.",
     "lessonBn": "আপনি আল্লাহকে আঁকড়ে থাকলে অন্যের ইচ্ছা আপনার ঈমান কেড়ে নিতে পারে না; আর নিজে পিছলে গেলে সঙ্গী পাওয়ার জন্য কাউকে টেনে নামাবেন না।"
+  },
+  "18:95": {
+    "reflectionEn": "Frightened people offer him money, and he does not want it. What my Lord has given me is better, he says. Then, in the same breath, he asks them for something: help me with strength. I notice how rare that pairing is. Some of us take whatever is held out, needed or not. Others refuse everything, help included, and call it dignity. He knew what he already had and who had given it, so he could turn down the payment without pride and ask for hands without shame. And the people who thought they had only money to give found out that they were needed themselves. What am I accepting that I do not need? And whose help do I need that I have never asked for?",
+    "reflectionBn": "ভয় পাওয়া একদল মানুষ তাঁকে টাকা দিতে চায়, তিনি তা চান না। বলেন, আমার রব আমাকে যা দিয়েছেন তা-ই উত্তম। আর ঠিক এক নিঃশ্বাসেই তাদের কাছে একটা জিনিস চান: শক্তি দিয়ে আমাকে সাহায্য করো। এ দুটো একসঙ্গে বড় একটা দেখা যায় না। আমাদের কেউ কেউ যা সামনে আসে তা-ই নিয়ে নেয়, দরকার থাকুক বা না থাকুক। কেউ আবার সবই ফিরিয়ে দেয়, সাহায্যটুকুও, আর ভাবে এটাই আত্মসম্মান। তিনি জানতেন তাঁর কী আছে, আর কে তা দিয়েছেন। তাই অহংকার ছাড়াই পারিশ্রমিক ফেরাতে পেরেছেন, লজ্জা ছাড়াই হাত চাইতে পেরেছেন। যারা ভেবেছিল টাকা ছাড়া তাদের দেওয়ার কিছু নেই, তারা জানল, দরকার আসলে তাদেরই। আমি এমন কী নিয়ে চলেছি, যা আমার লাগে না? আর কার সাহায্য আমার দরকার, অথচ কখনো চাইনি?",
+    "pointsEn": [
+      "What has Allah already given me that is enough for the task in front of me?",
+      "When did I last say no to something I was offered because I truly did not need it?",
+      "Whose help do I need right now, and what keeps me from asking plainly?",
+      "When people bring me a problem, do I let them be part of the solution, or do I quietly take it all over?",
+      "Where could I give my time and effort this week, and not only my money?"
+    ],
+    "pointsBn": [
+      "আমার সামনে যে কাজ, তার জন্য যথেষ্ট এমন কী আল্লাহ আমাকে আগেই দিয়ে রেখেছেন?",
+      "সত্যিই দরকার নেই বলে হাতে আসা কোনো জিনিস শেষ কবে ফিরিয়ে দিয়েছি?",
+      "এই মুহূর্তে কার সাহায্য আমার দরকার, আর সোজাসুজি চাইতে আমাকে আটকাচ্ছে কী?",
+      "কেউ সমস্যা নিয়ে এলে আমি কি তাকেও সমাধানে হাত লাগাতে দিই, নাকি চুপচাপ সবটা নিজের হাতে নিয়ে নিই?",
+      "এ সপ্তাহে শুধু টাকা নয়, আমার সময় আর পরিশ্রম কোথায় দিতে পারি?"
+    ],
+    "lessonEn": "Know what Allah has already given you: then you can turn down what you do not need without pride, and ask for the help you do need without shame.",
+    "lessonBn": "আল্লাহ আপনাকে কী দিয়ে রেখেছেন তা চিনুন। তাহলে যা লাগবে না তা ফেরাতে অহংকার আসবে না, আর যে সাহায্য লাগবে তা চাইতে লজ্জাও হবে না।"
   }
 };
 
