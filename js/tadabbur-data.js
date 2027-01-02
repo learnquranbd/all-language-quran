@@ -80559,6 +80559,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Treat the Day when the sky will split as a promise already certain, and prepare for it today, because Allah never breaks His word.",
     "lessonBn": "যে দিন আকাশ ফেটে যাবে, তাকে নিশ্চিত ওয়াদা বলে মানুন আর প্রস্তুতি শুরু করুন আজই, কারণ আল্লাহ কখনো ওয়াদা ভাঙেন না।"
+  },
+  "16:83": {
+    "reflectionEn": "It is possible to know exactly where a gift came from and still tell its story without the Giver. This verse speaks of people who recognised the favour of Allah and then denied it. The commentators differ over which favour is meant, the sending of the Prophet ﷺ or the homes, herds and clothing this surah counts, and over what the denial sounded like. Several of their answers are things I could say myself: it came to me from my family, or it would never have happened without that person. People and means deserve their thanks, and naming them is no fault. But my knowing should not stop at them. What have I known all along to be from Him, and described as if it were not?",
+    "reflectionBn": "কোনো দান কোথা থেকে এসেছে তা ঠিকঠাক জেনেও মানুষ দাতার নাম বাদ দিয়ে তার গল্প বলতে পারে। এ আয়াতে এমন মানুষের কথা আছে, যারা আল্লাহর নিয়ামত চিনেছে, তারপর অস্বীকার করেছে। কোন নিয়ামতের কথা বলা হচ্ছে, তা নিয়ে তাফসীরকারদের মত এক নয়। কেউ বলেন নবী ﷺ-কে পাঠানো, কেউ বলেন এ সূরায় গোনা ঘরবাড়ি, গবাদি পশু আর পোশাক। অস্বীকারটা কেমন ছিল, তা নিয়েও কয়েকটি মত আছে। তার কোনো কোনোটি আমার মুখেও আসতে পারে: এ তো পরিবার থেকে পাওয়া, কিংবা অমুক না থাকলে এ হতোই না। মানুষ আর উপায়, দুয়েরই কৃতজ্ঞতা পাওনা আছে, তাদের নাম নেওয়ায় দোষ নেই। কিন্তু আমার জানা যেন সেখানে এসে থেমে না যায়। কোন জিনিসটা বরাবর তাঁর দেওয়া বলে জেনেছি, অথচ বলেছি এমনভাবে যেন তা নয়?",
+    "pointsEn": [
+      "When I tell the story of something good in my life, at what point does Allah enter it, if He enters it at all?",
+      "What do I treat as simply mine because my family had it before me?",
+      "Who was the means of a favour I enjoy today, and have I thanked both that person and the One who sent it through them?",
+      "Do I remember Him in hardship and go quiet about Him once things are easy again?",
+      "Where do my words admit His favour while the way I use it says something else?"
+    ],
+    "pointsBn": [
+      "জীবনের কোনো ভালো ঘটনা যখন বলি, আল্লাহর কথা তাতে কখন আসে? আদৌ আসে কি?",
+      "পরিবারে আগে থেকেই ছিল বলে কোন জিনিসটাকে আমি স্রেফ নিজের ধরে নিয়েছি?",
+      "আজ যে নিয়ামত ভোগ করছি, কার হাত দিয়ে তা এসেছিল? সেই মানুষটিকে আর যিনি তার হাত দিয়ে পাঠিয়েছেন তাঁকে, দুজনকেই কি শোকর জানিয়েছি?",
+      "কষ্টের সময় কি তাঁকে স্মরণ করি, আর সুদিন ফিরলেই তাঁর কথায় চুপ হয়ে যাই?",
+      "কোথায় আমার মুখ তাঁর নিয়ামত মানে, অথচ সেই নিয়ামতের ব্যবহার অন্য কথা বলে?"
+    ],
+    "lessonEn": "Name Allah as the source of every good thing you have, thank the people through whom it reached you, and let your use of it agree with what you know.",
+    "lessonBn": "যা কিছু ভালো পেয়েছেন, তার উৎস হিসেবে আল্লাহর নাম নিন। যাদের হাত দিয়ে তা এসেছে, তাদেরও ধন্যবাদ দিন। আর যা জানেন, নিয়ামতের ব্যবহারও তার সঙ্গে মিলিয়ে নিন।"
   }
 };
 

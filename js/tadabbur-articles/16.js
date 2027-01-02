@@ -8711,6 +8711,174 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:83": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Proofs Were Not Hidden",
+          "bn": "প্রমাণ আড়ালে ছিল না"
+        },
+        "p": [
+          {
+            "en": "Verse 16:82 settles what the Messenger ﷺ owes: if they turn away, his duty is only the clear conveying. Ibn 'Ashur says this verse answers a question about the other side. When people turn from Islam although the reasons to follow it are so many, a listener wonders how its proofs stayed hidden from them. The reply is that they knew the favour of Allah, and turned from it in denial and stubbornness.",
+            "bn": "রাসূল ﷺ-এর দায়িত্ব কতটুকু, আগের আয়াতে তা বলা হয়ে গেছে: তারা মুখ ফিরিয়ে নিলে তাঁর কাজ শুধু স্পষ্টভাবে পৌঁছে দেওয়া (১৬:৮২)। ইবন আশূর বলেন, অন্য পক্ষকে নিয়ে এক প্রশ্নের জবাব দিতেই এ আয়াত। ইসলাম মেনে নেওয়ার এত কারণ থাকতেও যখন কেউ মুখ ফেরায়, শ্রোতার মনে প্রশ্ন জাগে, এর প্রমাণগুলো তাদের চোখ এড়িয়ে গেল কীভাবে? জবাব হলো, তারা আল্লাহর নিয়ামত চিনেছিল, তারপর অস্বীকার আর একগুঁয়েমি করে তা থেকে সরে গেছে।"
+          },
+          {
+            "en": "As-Sa'di hears the same handover. Once you have delivered what was yours to deliver, he says, their account is with Allah; for they see the kindness and know the favour of Allah, yet they deny it and reject it. The verse is seven words in Arabic, and two verbs carry its opening: ya'rifuna, they recognise, and yunkirunaha, they deny it. The commentators give several answers on which favour is meant and what the denying looked like.",
+            "bn": "সা'দীও এখানে দায়িত্ব হস্তান্তরের সুর শোনেন। তিনি বলেন, আপনার যা পৌঁছানোর ছিল তা পৌঁছে দিলে তাদের হিসাব আল্লাহর কাছে। কারণ তারা অনুগ্রহ দেখে, আল্লাহর নিয়ামত চেনে, তবু তা অস্বীকার করে, প্রত্যাখ্যান করে। আরবিতে আয়াতটিতে আছে সাতটি শব্দ। শুরুর ভার বইছে দুটি ক্রিয়া: ইয়া'রিফূনা, তারা চেনে; আর ইউনকিরূনাহা, তারা তা অস্বীকার করে। কোন নিয়ামত, আর অস্বীকারটা কেমন ছিল, এ নিয়ে তাফসীরকারদের কাছে কয়েকটি করে জবাব আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Then That Measures Distance",
+          "bn": "তারপর, এক দূরত্বের মাপ"
+        },
+        "p": [
+          {
+            "en": "Between the two verbs stands thumma, then. Az-Zamakhshari asks what it means here and answers that it shows how far-fetched their denial is once knowledge has been reached, because what is due from someone who knows a favour is to acknowledge it, not to deny it. Ar-Razi answers in nearly the same words, and calls such denial the furthest limit of ingratitude.",
+            "bn": "দুই ক্রিয়ার মাঝখানে আছে ছুম্মা, তারপর। যামাখশারী প্রশ্ন তোলেন, এখানে এর অর্থ কী? নিজেই জবাব দেন: চিনে ফেলার পরও অস্বীকার করা যে কত দূরের ব্যাপার, শব্দটি তা-ই দেখায়। কারণ যে নিয়ামত চেনে, তার উচিত তা স্বীকার করা, অস্বীকার করা নয়। রাযীও প্রায় একই ভাষায় জবাব দেন, আর এমন অস্বীকারকে বলেন অকৃতজ্ঞতার শেষ সীমা।"
+          },
+          {
+            "en": "Ibn 'Ashur puts the point in terms of degree. The gap that thumma opens here is one of rank and not of time, he says, because to deny the favour of Allah is a strange thing. We may set 12:58 beside it, where the same two roots meet: Yusuf (AS) recognised his brothers and they did not recognise him. There the two belonged to different people; here one group does both, so plain ignorance does not fit this clause.",
+            "bn": "ইবন আশূর কথাটা বলেন স্তরের হিসাবে। তাঁর মতে ছুম্মা এখানে যে ফাঁক দেখায় তা সময়ের নয়, মর্যাদার স্তরের, কেননা আল্লাহর নিয়ামত অস্বীকার করা এক অদ্ভুত ব্যাপার। এর পাশে আমরা রাখতে পারি ১২:৫৮ আয়াত, একই দুটি ধাতু সেখানেও পাশাপাশি এসেছে। ইউসুফ (আঃ) ভাইদের চিনলেন, আর তারা তাঁকে চিনল না। সেখানে দুটো আলাদা আলাদা মানুষের, এখানে দুটোই করছে একই দল। নিছক না জানা তাই এ বাক্যের সঙ্গে মেলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Favour Is the Messenger",
+          "bn": "নিয়ামত যদি হন রাসূল ﷺ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens with as-Suddi, whose whole comment on the favour is a name: Muhammad ﷺ. Al-Baghawi and al-Qurtubi carry the same view from him, and al-Qurtubi fills it out: they know his prophethood, then they deny it and call him a liar. Al-Baghawi adds that some people said the favour is Islam. At-Tabari sets out other views too, then prefers the first: Allah's favour to them in sending Muhammad ﷺ to call them to what he was sent with.",
+            "bn": "তাবারী শুরু করেন সুদ্দীকে দিয়ে। নিয়ামত কী, তার জবাবে সুদ্দী শুধু একটি নাম বলেন: মুহাম্মাদ ﷺ। বাগাভী আর কুরতুবীও তাঁর কাছ থেকে একই মত আনেন। কুরতুবী তা খুলে বলেন: তারা তাঁর নবুওয়ত চেনে, তারপর তা অস্বীকার করে, তাঁকে মিথ্যাবাদী বলে। বাগাভী যোগ করেন, কেউ কেউ বলেছেন নিয়ামতটি হলো ইসলাম। তাবারী অন্য মতগুলোও তুলে ধরেন, তারপর প্রথমটিকেই এগিয়ে রাখেন: মুহাম্মাদ ﷺ-কে তাঁর দাওয়াতসহ তাদের কাছে পাঠিয়ে আল্লাহ যে অনুগ্রহ করেছেন, এখানে সেটাই উদ্দেশ্য।"
+          },
+          {
+            "en": "His reason is the verse's position. It stands between two verses that both speak of the Messenger ﷺ: the one before it on his clear conveying, and the one after it on the witness raised from every nation, who is its messenger. What lies between them, at-Tabari argues, is best read in their sense, since nothing shows that it turns away from them. The Muyassar gives this reading alone. Ar-Razi lists it as one of three, and supports it with 21:107, where the sending of the Prophet ﷺ is a mercy to the worlds.",
+            "bn": "তাঁর যুক্তি আয়াতের অবস্থান। এর আগে-পরে দুটি আয়াতই রাসূল ﷺ-কে নিয়ে। আগেরটিতে তাঁর স্পষ্টভাবে পৌঁছে দেওয়ার কথা। পরেরটিতে প্রত্যেক উম্মত থেকে একজন সাক্ষী তোলার কথা, আর সেই সাক্ষী হলেন তাদের রাসূল। তাবারীর যুক্তি, মাঝের কথাটি আগে-পরের অর্থেই পড়া সবচেয়ে ভালো, কারণ প্রসঙ্গ ঘুরে যাওয়ার কোনো ইঙ্গিত নেই। মুয়াসসার কেবল এ অর্থটিই দেয়। রাযী একে তিনটি মতের একটি হিসেবে আনেন, আর সমর্থনে আনেন ২১:১০৭, যেখানে নবী ﷺ-কে পাঠানো জগৎসমূহের জন্য রহমত।"
+          },
+          {
+            "en": "We can set two other verses beside this reading. 23:69 asks about those who rejected him: did they not know their messenger, so that they deny him? The roots of knowing and denying are the same as here. On 14:28, which speaks of people who exchanged the favour of Allah for disbelief, a narrator in Sahih al-Bukhari (3977) explains that Muhammad ﷺ is that favour. His words belong to that verse, not to 16:83, and the reflection on 14:28 quotes them.",
+            "bn": "এ ব্যাখ্যার পাশে আমরা আরও দুটি আয়াত রাখতে পারি। যারা তাঁকে প্রত্যাখ্যান করেছিল, তাদের নিয়ে ২৩:৬৯ প্রশ্ন করে: নাকি তারা তাদের রাসূলকে চেনেনি, তাই তাঁকে অস্বীকার করছে? চেনা আর অস্বীকারের ধাতু দুটি এখানকার মতোই। আর ১৪:২৮ আয়াতে এমন লোকদের কথা আছে, যারা আল্লাহর নিয়ামতের বদলে কুফর নিয়েছে। সহীহ বুখারীর (৩৯৭৭) এক বর্ণনাকারী সেখানে বলেন, সেই নিয়ামত মুহাম্মাদ ﷺ। তাঁর কথাটি ওই আয়াতের, ১৬:৮৩ আয়াতের নয়। ১৪:২৮ আয়াতের আলোচনায় তা উদ্ধৃত আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "We Had It From Our Fathers",
+          "bn": "এ তো বাপ-দাদার আমলের"
+        },
+        "p": [
+          {
+            "en": "Mujahid looks at the surah's own list. In at-Tabari's chains he names the dwellings, the cattle and what people are provided from them, and the garments of iron and of cloth. The disbelievers of Quraysh know this, he says, then deny it by saying that it belonged to their fathers, who, in one version, left it to them as an inheritance. Al-Baghawi and al-Qurtubi report the same view from Qatada. The reflections on 16:80 and 16:81 describe the gifts.",
+            "bn": "মুজাহিদ তাকান সূরার নিজের তালিকার দিকে। তাবারীর সনদগুলোতে তিনি নাম নেন ঘরবাড়ির, গবাদি পশু আর তা থেকে পাওয়া রিযিকের, লোহা আর কাপড়ের পোশাকের। তিনি বলেন, কুরাইশের কাফিররা এসব চেনে, তারপর অস্বীকার করে এই বলে যে এগুলো তাদের বাপ-দাদার ছিল। তাঁর কথার এক বর্ণনায় আছে, বাপ-দাদারাই তাদের এসবের ওয়ারিস বানিয়ে গেছে। বাগাভী ও কুরতুবী কাতাদা থেকেও একই মত আনেন। নিয়ামতগুলোর বিবরণ আছে ১৬:৮০ ও ১৬:৮১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Baghawi tells when the sentence came out. They affirm that the gifts are from Allah; then, when they are told to give charity and to obey Allah's command in them, they deny it and say: we inherited them from our fathers. On this telling, as we read it, the denial arrives with the request. While the favour is only admired, its Giver can be named freely. Once something is owed to Him, it turns into family property.",
+            "bn": "কথাটা কখন মুখে আসত, বাগাভী তা বলেন। এগুলো যে আল্লাহর দেওয়া, তারা তা মানে। তারপর যখন বলা হয়, এ থেকে সদকা করো, এগুলোর ব্যাপারে আল্লাহর হুকুম মানো, তখন তারা অস্বীকার করে বলে: আমরা এসব বাপ-দাদার কাছ থেকে পেয়েছি। আমাদের পাঠে, এ বর্ণনায় অস্বীকার আসে দাবির সঙ্গে সঙ্গে। নিয়ামতের শুধু তারিফ চললে দাতার নাম নিতে কারও বাধে না। যেই তা থেকে তাঁর কিছু পাওনা হয়, অমনি সেটা হয়ে যায় পৈতৃক সম্পত্তি।"
+          },
+          {
+            "en": "Ibn Jurayj passes on a broader account from 'Abdullah ibn Kathir, not the commentator: they know that Allah created them and gave them what He gave them, and that is their knowing; their denying is their disbelief afterwards. To say that my father left me this house may be perfectly true. Our own thought on Mujahid's reading is that a true sentence can close the matter one step too early. It tells how the gift travelled, and leaves out who first gave it.",
+            "bn": "ইবন জুরাইজ আবদুল্লাহ ইবন কাসীর থেকে আরেকটু চওড়া এক ব্যাখ্যা আনেন। ইনি তাফসীরকার ইবন কাসীর নন। তারা জানে আল্লাহই তাদের সৃষ্টি করেছেন, যা দেওয়ার তিনিই দিয়েছেন। এটাই তাদের চেনা। আর পরে তাদের কুফরই হলো অস্বীকার। এ বাড়ি আমার বাবা রেখে গেছেন, কথাটা পুরোপুরি সত্য হতে পারে। মুজাহিদের ব্যাখ্যা নিয়ে আমাদের নিজেদের ভাবনা এই: সত্য একটা কথাও আলাপটা এক ধাপ আগেই শেষ করে দিতে পারে। দান কোন পথে এল তা বলা হলো, প্রথমে কে দিলেন তা বাদ পড়ে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Share for the Intercessors",
+          "bn": "সুপারিশকারীদের নামে এক ভাগ"
+        },
+        "p": [
+          {
+            "en": "Al-Kalbi, in al-Qurtubi and al-Baghawi, hears a yes with a condition. When these favours were set before them they said: yes, all of them are from Allah, but through the intercession of our gods. At-Tabari records the same view without naming who held it: asked who provides for them, they affirm that it is Allah, then take it back by saying that the provision came through their gods' intercession. In 10:18 the Qur'an reports the claim itself: these are our intercessors with Allah.",
+            "bn": "কুরতুবী ও বাগাভীতে কালবীর মত এসেছে। তাতে তারা হ্যাঁ বলে, তবে শর্ত জুড়ে। নিয়ামতগুলো সামনে তুলে ধরা হলে তারা বলল: হ্যাঁ, এ সবই আল্লাহর কাছ থেকে, কিন্তু আমাদের উপাস্যদের সুপারিশে। তাবারী একই মত আনেন, কার মত তা না বলে। কে রিযিক দেয় জিজ্ঞেস করলে তারা মানে যে আল্লাহ দেন। তারপর উপাস্যদের সুপারিশে তা পেয়েছি বলে সে কথা ফিরিয়ে নেয়। দাবিটা কুরআন নিজেই উদ্ধৃত করেছে ১০:১৮ আয়াতে: এরা আল্লাহর কাছে আমাদের সুপারিশকারী।"
+          },
+          {
+            "en": "Ibn Kathir looks at what they did. They know that it is Allah who grants them all this, yet they worship others beside Him and credit help and provision to others. How can worship deny a gift? Ibn 'Ashur explains that a favour calls for thanks to its giver. When they worshipped what gives them nothing, it was as though they had denied the favour itself. What they refused was its due.",
+            "bn": "ইবন কাসীর দেখেন তাদের কাজ। তারা জানে এ সবকিছু আল্লাহই দিচ্ছেন। তবু তাঁর সঙ্গে অন্যের ইবাদত করে, সাহায্য আর রিযিকের কৃতিত্ব দেয় অন্যকে। ইবাদত দিয়ে দান অস্বীকার হয় কীভাবে? ইবন আশূর বুঝিয়ে বলেন, নিয়ামতের দাবি হলো দাতার শোকর। যা তাদের কিছুই দেয় না, তার ইবাদত করে তারা যেন নিয়ামতটাকেই অস্বীকার করল। আসলে তারা যা দিতে চায়নি, তা হলো নিয়ামতের হক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Not for So-and-So",
+          "bn": "অমুক না থাকলে"
+        },
+        "p": [
+          {
+            "en": "'Awn ibn 'Abdullah brings the verse into everyday speech. In at-Tabari he says their denial is that a man says: if not for so-and-so, such and such would not have been, and if not for so-and-so, I would not have gained such and such. Al-Qurtubi has him add that they know benefit and harm are from Allah. No idol is mentioned. Anyone might say this after a narrow escape or a new job.",
+            "bn": "আওন ইবন আবদুল্লাহ আয়াতটিকে নিয়ে আসেন রোজকার কথাবার্তায়। তাবারীর বর্ণনায় তিনি বলেন, তাদের অস্বীকার হলো মানুষের এমন বলা: অমুক না থাকলে এমন এমন হতো না, অমুক না থাকলে আমি এটা-ওটা পেতাম না। কুরতুবীর বর্ণনায় এর সঙ্গে আছে, অথচ তারা জানে লাভ-ক্ষতি আল্লাহর কাছ থেকেই আসে। কোনো মূর্তির কথা এখানে নেই। অল্পের জন্য বেঁচে গিয়ে বা নতুন চাকরি পেয়ে এমন কথা যে কেউ বলতে পারে।"
+          },
+          {
+            "en": "Is every such sentence a denial, then? Az-Zamakhshari draws the line. Speaking this way is disallowed only when the speaker does not believe that the favour is from Allah, who made it flow by that person's hand and made him a means of reaching it. By this measure, naming the person is no fault, and neither is thanking a doctor or a friend warmly. The fault lies in not believing that Allah gave the favour through them.",
+            "bn": "তাহলে কি এমন প্রতিটি কথাই অস্বীকার? সীমারেখাটা টেনে দেন যামাখশারী। তাঁর মতে এভাবে বলা নাজায়েয কেবল তখনই, যখন বক্তা বিশ্বাস করে না যে নিয়ামতটি আল্লাহর, তিনিই অমুকের হাত দিয়ে তা পৌঁছে দিয়েছেন, তাকে বানিয়েছেন পাওয়ার উপায়। এ মাপে মানুষটির নাম নেওয়ায় দোষ নেই, ডাক্তার বা বন্ধুকে মন খুলে ধন্যবাদ দেওয়াতেও নেই। দোষ হলো, আল্লাহই তাদের হাত দিয়ে নিয়ামতটি দিয়েছেন, এ কথা বিশ্বাস না করা।"
+          },
+          {
+            "en": "People still have a right to thanks. A hadith in Jami' at-Tirmidhi (1954), which he grades hasan sahih, ties thanking Allah to thanking people; it is general, and the reflection on 2:52 quotes it. The narration in the reflection on 10:21, about those who credited a night's rain to a star, shows the other side, where a cause is named and the Giver is left out. Between them lies an honest sentence: Allah gave me this, and you were how it reached me.",
+            "bn": "মানুষের শোকর পাওয়ার হক তাতে কমে না। জামি' তিরমিযীর (১৯৫৪) এক হাদীস আল্লাহর শোকরকে মানুষের শোকরের সঙ্গে বেঁধে দেয়। তিরমিযী একে হাসান সহীহ বলেছেন। হাদীসটি সাধারণ, এ আয়াত নিয়ে নয়, আর উদ্ধৃত আছে ২:৫২ আয়াতের আলোচনায়। উল্টো দিকটা দেখায় ১০:২১ আয়াতের আলোচনায় আনা বর্ণনা। সেখানে রাতের বৃষ্টির কৃতিত্ব কেউ কেউ দিয়েছিল তারাকে, কারণের নাম আছে, দাতার নাম নেই। এ দুইয়ের মাঝখানে আছে সৎ একটি কথা: আল্লাহ আমাকে এটা দিয়েছেন, আর আপনার হাত দিয়ে তা আমার কাছে পৌঁছেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ease, Deeds, and the Tongue",
+          "bn": "সুদিন, আমল আর জবান"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's list goes on. It was also said that they know the favour by moving about in it and deny it by leaving off thanks. Then he offers three more possibilities: they know it in hardship and deny it in ease; they know it with their words and deny it with their deeds; they know it with their hearts and reject it with their tongues. For the last he cites 27:14, where people rejected the signs though their own souls were certain of them.",
+            "bn": "কুরতুবীর তালিকা আরও এগোয়। এ কথাও বলা হয়েছে যে তারা নিয়ামতের মধ্যে চলাফেরা করে তা চেনে, আর শোকর ছেড়ে দিয়ে তা অস্বীকার করে। এরপর তিনি আরও তিনটি সম্ভাবনা রাখেন। কষ্টে চেনে, সুখে অস্বীকার করে। কথায় চেনে, কাজে অস্বীকার করে। অন্তরে চেনে, মুখে প্রত্যাখ্যান করে। শেষটির জন্য তিনি আনেন ২৭:১৪, যেখানে লোকেরা নিদর্শন প্রত্যাখ্যান করেছিল, অথচ তাদের নিজেদের মন তাতে নিশ্চিত ছিল।"
+          },
+          {
+            "en": "The line about hardship and ease fits 16:53 and 16:54, read together in the reflection on 16:53: a cry to Allah when harm touches, partners beside Him when it lifts. Near the line about deeds stands a reading in ar-Razi, that they do not use the favour in seeking Allah's pleasure. Al-Qurtubi chooses none of his. We add a caution of our own: none of this accuses a person worn down by sadness or need, for whom words of thanks come hard.",
+            "bn": "কষ্ট আর সুখের কথাটি মিলে যায় ১৬:৫৩ ও ১৬:৫৪ আয়াতের সঙ্গে, ১৬:৫৩ আয়াতের আলোচনায় যা একসঙ্গে পড়া হয়েছে: বিপদ ছুঁলে আল্লাহর কাছে আর্তনাদ, বিপদ কাটলে তাঁর সঙ্গে শরিক। কাজ দিয়ে অস্বীকারের কাছাকাছি একটি ব্যাখ্যা আছে রাযীতে: তারা নিয়ামতকে আল্লাহর সন্তুষ্টি খোঁজার কাজে লাগায় না। কুরতুবী তাঁর মতগুলোর কোনোটি বেছে নেন না। আমাদের নিজেদের তরফে একটা সতর্কতা: দুঃখে বা অভাবে যিনি ভেঙে পড়েছেন, শোকরের কথা যাঁর মুখে আসতে চায় না, এর কোনো কথাই তাঁকে অভিযুক্ত করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Most of Them, or Every One",
+          "bn": "বেশির ভাগ, না প্রত্যেকে"
+        },
+        "p": [
+          {
+            "en": "Wa-aktharuhumu l-kafirun: and most of them are the disbelievers. At-Tabari explains: most of your people reject your prophethood and do not affirm it. Al-Baghawi glosses the last word as those who reject. Al-Qurtubi says that all of them are meant, and refers back to what he said before; on 16:75 he had explained that most is mentioned there while the whole is intended.",
+            "bn": "ওয়া আকছারুহুমুল কাফিরূন: আর তাদের অধিকাংশই কাফির। তাবারী বলেন, আপনার কওমের অধিকাংশই আপনার নবুওয়ত প্রত্যাখ্যান করে, তা স্বীকার করে না। বাগাভী শেষ শব্দটির অর্থ করেন প্রত্যাখ্যানকারী। কুরতুবী বলেন, উদ্দেশ্য তাদের সবাই, আর আগে বলা কথার দিকে ইশারা করেন। ১৬:৭৫ আয়াতে তিনি বলেছিলেন, সেখানে অধিকাংশ বলা হলেও উদ্দেশ্য সবাই।"
+          },
+          {
+            "en": "Ar-Razi asks why most is said if all of them disbelieved, and gives three answers. Some had no proof established against them, being under age or not of sound mind. Or the word means the stubborn rejecter, and some were not stubborn but unaware that the Messenger ﷺ was truthful. Or most stands for all. Ibn 'Ashur keeps to the plain sense, most and not all, and takes it of the common people, who gave the matter little thought, unlike leaders who wavered inwardly but loved their rank.",
+            "bn": "রাযী প্রশ্ন তোলেন, সবাই যখন কাফির ছিল, তখন অধিকাংশ বলা কেন? তিনি তিনটি জবাব দেন। কারও কারও বিরুদ্ধে প্রমাণ দাঁড়ায়নি, কারণ তারা ছিল নাবালেগ বা সুস্থ বুদ্ধির নয়। অথবা শব্দটির অর্থ জেদি প্রত্যাখ্যানকারী, আর কেউ কেউ জেদি ছিল না, রাসূল ﷺ যে সত্যবাদী তা-ই জানত না। অথবা অধিকাংশ বলে সবাইকেই বোঝানো হয়েছে। ইবন আশূর সোজা অর্থেই থাকেন: অধিকাংশ, সবাই নয়। তাঁর মতে এরা সাধারণ লোক, যারা বিষয়টা নিয়ে তেমন ভাবেনি। নেতারা আলাদা, তাদের মনে দ্বিধা ছিল, কিন্তু নেতৃত্বের মোহ ছাড়তে পারেনি।"
+          },
+          {
+            "en": "On any of these readings, the verse describes people the Messenger ﷺ was addressing, and it is Allah who tells what they knew inside. It licenses nothing against any living person or community. Nobody today can look at a neighbour and announce that he knows the truth and is only pretending. Nor is the verse a label for a Muslim who spoke carelessly. What a reader can examine is his own knowing, and what he does with it.",
+            "bn": "যে ব্যাখ্যাই নেওয়া হোক, আয়াতটি বলছে সেই লোকদের কথা, রাসূল ﷺ যাদের ডাকছিলেন। আর তাদের ভেতরে কী জানা ছিল, সে খবর দিচ্ছেন আল্লাহ নিজে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। প্রতিবেশীকে দেখে আজ কেউ ঘোষণা করতে পারে না যে সে সত্য জানে, শুধু ভান করছে। কোনো মুসলিম অসতর্ক একটা কথা বলে ফেললে তার গায়ে সেঁটে দেওয়ার তকমাও এ আয়াত নয়। পাঠক যাচাই করতে পারেন নিজের জানাটুকু, আর সেই জানা নিয়ে তিনি কী করছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From You Alone, Each Morning",
+          "bn": "প্রতি সকালে, একা আপনারই দান"
+        },
+        "p": [
+          {
+            "en": "No commentary read here attaches a graded saying of the Prophet ﷺ to this verse. Ibn Kathir relays from Ibn Abi Hatim a report of Mujahid about a desert Arab who heard these verses of favour recited. He gives it no grading, and Mujahid names no one he heard it from, so no occasion of revelation is built on it here.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর এমন কোনো হাদীস জোড়েনি, যার মান বলা আছে। ইবন কাসীর ইবন আবী হাতিম থেকে মুজাহিদের একটি বর্ণনা আনেন, এক বেদুইনকে নিয়ে, যাকে নিয়ামতের এ আয়াতগুলো পড়ে শোনানো হয়েছিল। এর কোনো মান তিনি বলেন না, মুজাহিদও বলেন না কার কাছে শুনেছেন। তাই একে এখানে নাযিলের কারণ ধরা হলো না।"
+          },
+          {
+            "en": "A general narration, not tied to this verse, teaches the reverse of denial. In Sunan Abi Dawud (5073), 'Abdullah ibn Ghannam (RA) reports that the Messenger of Allah ﷺ said: \"Whoever says in the morning: O Allah, whatever favour is with me this morning is from You alone, You have no partner, so to You is praise and to You is thanks, has fulfilled the thanks of his day. And whoever says the like of that in the evening has fulfilled the thanks of his night\" (our translation). Abu Dawud gives no grading with it.",
+            "bn": "সাধারণ একটি বর্ণনা, এ আয়াতের সঙ্গে বাঁধা নয়, অস্বীকারের উল্টোটা শেখায়। সুনান আবু দাউদে (৫০৭৩) আবদুল্লাহ ইবন গান্নাম (রাঃ) বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"যে ব্যক্তি সকালে বলে: হে আল্লাহ, এই সকালে আমার কাছে যে নিয়ামতই আছে, তা একা আপনারই কাছ থেকে, আপনার কোনো শরিক নেই, তাই প্রশংসা আপনারই, শোকরও আপনারই, সে তার দিনের শোকর আদায় করল। আর যে সন্ধ্যায় এমনই বলে, সে তার রাতের শোকর আদায় করল\" (আমাদের অনুবাদ)। আবু দাউদ এর সঙ্গে কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "When we set them beside the verse, the words answer its denials in turn. From You alone leaves no share for the gods they called intercessors. Whatever favour takes in what my father left me and what a friend arranged. The parent and the friend are still thanked, and the knowing is said aloud before the day can bend it. Then the day asks its question: will I tell this story the way I knew it this morning?",
+            "bn": "আমরা যখন দোয়াটিকে আয়াতের পাশে রাখি, একে একে অস্বীকারগুলোর জবাব মেলে। একা আপনারই কাছ থেকে, এ কথার পর তাদের সুপারিশকারী বলে ডাকা উপাস্যদের কোনো ভাগ থাকে না। যে নিয়ামতই আছে, এর ভেতরে পড়ে যায় বাবার রেখে যাওয়া বাড়ি, বন্ধুর জোগাড় করে দেওয়া কাজও। বাবা আর বন্ধুর শোকর তাতে বাদ পড়ে না। দিন গড়িয়ে জানাটা বেঁকে যাওয়ার আগেই তা মুখে বলা হয়ে যায়। তারপর দিনের প্রশ্ন: আজ সকালে যা জেনেছি, গল্পটা কি সেভাবেই বলব?"
+          }
+        ]
+      }
+    ]
+  },
   "16:84": {
     "sections": [
       {
