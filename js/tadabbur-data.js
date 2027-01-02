@@ -83975,6 +83975,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What you give up for Allah today is not lost; it is sent ahead. Fill your passing days with it, and hope for the welcome as His gift.",
     "lessonBn": "আজ আল্লাহর জন্য যা ছাড়ছেন তা হারায় না, আগে পৌঁছে যায়। চলে যাওয়া দিনগুলো তা দিয়েই ভরে তুলুন, আর সেদিনের আপ্যায়ন আশা করুন তাঁর দান হিসেবে।"
+  },
+  "37:180": {
+    "reflectionEn": "The surah has listened to people say what they liked about Allah: that He has children, that the angels are His daughters. Near the end it answers in six words. Exalted is your Lord, the Lord of might, above what they describe. Nothing they said had reached Him. And the verse does not only call Him the Lord of might. First it calls Him your Lord, so the One no slander touches is the One who has been looking after you. I spend a good deal of worry on what people say of me, and on who holds the power to raise or lower me. If all might has one Owner, whose approval am I chasing? And when I speak about Him, do I say only what I know?",
+    "reflectionBn": "আল্লাহ সম্পর্কে মানুষ যা খুশি বলেছে, সূরাটি তা শুনিয়েছে: তাঁর নাকি সন্তান আছে, ফেরেশতারা নাকি তাঁর কন্যা। শেষের কাছে এসে জবাব এল ছয়টি শব্দে। আপনার রব, পরাক্রমের রব, তাদের সব বর্ণনা থেকে পবিত্র। তাদের কোনো কথাই তাঁকে ছুঁতে পারেনি। আয়াতটি তাঁকে শুধু পরাক্রমের রব বলে থামেনি, তার আগে বলেছে আপনার রব। কোনো অপবাদ যাঁর নাগাল পায় না, তিনিই এতদিন আপনাকে দেখে রেখেছেন। লোকে আমাকে কী বলে, কে আমাকে উপরে তুলবে বা নিচে নামাবে, এই দুশ্চিন্তায় আমার অনেকটা সময় যায়। সব পরাক্রমের মালিক যদি একজনই হন, তবে আমি কার মন পাওয়ার জন্য ছুটছি? আর তাঁর সম্পর্কে যখন কথা বলি, যা জানি শুধু তা-ই কি বলি?",
+    "pointsEn": [
+      "Whose opinion of me has taken up the most room in my mind this week, and what do I think that person can really give me or take away?",
+      "When I say subhan Allah after prayer, do I notice what I am declaring Him free of?",
+      "Have I lately said something about Allah, in anger or in a hurry, that I did not know to be true?",
+      "What strength of mine do I treat as my own, though it could leave me in a single day?",
+      "What changes in me when I call Him my Lord, and not only the Lord of might?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কার মতামত আমার মনে সবচেয়ে বেশি জায়গা নিয়েছে? সে আসলে আমাকে কী দিতে পারে, আর কী কেড়ে নিতে পারে?",
+      "নামাযের পর সুবহানাল্লাহ বলার সময় আমি কি খেয়াল করি, কোন কোন জিনিস থেকে তাঁকে পবিত্র ঘোষণা করছি?",
+      "রাগের মাথায় বা তাড়াহুড়োয় আমি কি সম্প্রতি আল্লাহ সম্পর্কে এমন কিছু বলেছি, যা সত্য বলে আমার জানা ছিল না?",
+      "আমার কোন শক্তিটাকে আমি একান্ত নিজের ভাবি, অথচ এক দিনেই তা চলে যেতে পারে?",
+      "তাঁকে শুধু পরাক্রমের রব না বলে যখন আমার রব বলে ডাকি, আমার ভেতরে কী বদলায়?"
+    ],
+    "lessonEn": "No words people say can lower Allah, and all might is His. Seek your worth with Him, and say of Him only what you know.",
+    "lessonBn": "মানুষের কোনো কথা আল্লাহকে খাটো করতে পারে না, আর সব পরাক্রম তাঁরই। নিজের মর্যাদা তাঁর কাছেই খুঁজুন, আর তাঁর সম্পর্কে শুধু তা-ই বলুন যা আপনি জানেন।"
   }
 };
 

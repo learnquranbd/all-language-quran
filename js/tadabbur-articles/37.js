@@ -14547,6 +14547,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:180": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Descriptions, One Lord",
+          "bn": "একই রব, দুটি পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Subhana rabbika rabbi l-'izzati 'amma yasifun: exalted is your Lord, the Lord of might, above what they describe. The verse has six Arabic words, and rabb, Lord, is two of them. Al-Qurtubi and Tantawi explain that the second rabb stands in apposition to the first: it describes again the One just named. So a single Lord is spoken of in two ways. He is yours, and He is the Lord of might. The verse opens by declaring Him free, and only its closing words say of what.",
+            "bn": "সুবহানা রাব্বিকা রাব্বিল ইযযাতি আম্মা ইয়াসিফূন: আপনার রব, পরাক্রমের রব, তারা যা বর্ণনা করে তা থেকে পবিত্র। আরবিতে আয়াতটি ছয়টি শব্দের, তার দুটিই রব। কুরতুবী ও তানতাবী বুঝিয়ে দেন, দ্বিতীয় রব শব্দটি প্রথমটিরই বদল, অর্থাৎ এইমাত্র যাঁর নাম এল, আবার তাঁরই পরিচয়। রব তাই একজনই, পরিচয় দুভাবে। তিনি আপনার রব, আবার তিনিই পরাক্রমের রব। আয়াতের শুরুতেই তাঁর পবিত্রতার ঘোষণা। কী থেকে পবিত্র, তা জানা যায় একেবারে শেষে।"
+          },
+          {
+            "en": "A very similar line came earlier: exalted is Allah above what they describe (37:159). There He is called Allah; here He is called your Lord. Ibn 'Ashur says these words are addressed to the Prophet ﷺ and round off the address that began at 37:149, where he was told to ask the idolaters whether his Lord has daughters. The word rabbika, your Lord, stands in that question and returns in this answer; that echo is our own observation. What the last three verses of the surah do together is treated in the reflection on 37:182.",
+            "bn": "প্রায় একই রকম একটি বাক্য আগেও এসেছে: তারা যা বর্ণনা করে, আল্লাহ তা থেকে পবিত্র (৩৭:১৫৯)। সেখানে নামটি আল্লাহ, এখানে আপনার রব। ইবন আশূর বলেন, কথাটি নবী ﷺ-কে সম্বোধন করে বলা, আর এতেই শেষ হচ্ছে সেই সম্বোধন যার শুরু ৩৭:১৪৯ আয়াতে। সেখানে তাঁকে বলা হয়েছিল মুশরিকদের জিজ্ঞেস করতে, তাঁর রবের কি কন্যা আছে? ওই প্রশ্নে ছিল রাব্বিকা, আপনার রব। জবাবেও ফিরে এল সেই শব্দ। এই মিলটুকু আমাদের নিজস্ব পর্যবেক্ষণ। সূরার শেষ তিনটি আয়াত একসঙ্গে কী বলে, সে আলোচনা আছে ৩৭:১৮২ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cleared of What Was Said",
+          "bn": "বলা কথা থেকে পবিত্র"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses subhana with two nouns: tanzih, holding your Lord far above, and tabri'a, declaring Him clear. He then carries, with a chain, a short word from Qatada: Allah glorifies Himself when slander is spoken of Him. As-Sa'di ties this to the surah as a whole. It has mentioned many of the ugly things they said in describing Him, and so He declared Himself free of them.",
+            "bn": "সুবহানা শব্দটি তাবারী বোঝান দুটি শব্দ দিয়ে। একটি তানযীহ, আপনার রবকে সব ত্রুটির অনেক ঊর্ধ্বে রাখা। অন্যটি তাবরিআ, তাঁকে সব দোষ থেকে মুক্ত ঘোষণা করা। এরপর সনদসহ কাতাদার ছোট একটি কথা আনেন: আল্লাহর নামে অপবাদ দেওয়া হলে তিনি নিজেই নিজের পবিত্রতা ঘোষণা করেন। সা'দী কথাটিকে গোটা সূরার সঙ্গে মেলান। তাঁর বর্ণনা দিতে গিয়ে তারা যেসব জঘন্য কথা বলেছে, সূরায় তার অনেকগুলোই এসেছে। তাই তিনি নিজেকে সেসব থেকে পবিত্র ঘোষণা করলেন।"
+          },
+          {
+            "en": "Al-Qurtubi also mentions a report in which the Prophet ﷺ is asked what subhan Allah means. Here he gives it no chain and no grading, so only its topic is noted. Qatada's line leads to a reflection of our own. The verse does not wait for anyone else to answer the slander. Our praise does not repair Allah's perfection, because no one's words had damaged it. Whoever says subhan Allah is joining a truth that stood before he spoke.",
+            "bn": "কুরতুবী একটি বর্ণনার কথাও বলেন, যেখানে নবী ﷺ-কে সুবহানাল্লাহর অর্থ জিজ্ঞেস করা হয়। এখানে তিনি এর সনদ দেননি, মানও বলেননি। তাই শুধু বিষয়টুকুই উল্লেখ করা হলো। কাতাদার কথা থেকে আমাদের নিজেদের একটি ভাবনা আসে। অপবাদের জবাব আর কেউ দেবে, আয়াতটি সে অপেক্ষায় থাকেনি। আমাদের প্রশংসা আল্লাহর পূর্ণতাকে মেরামত করে না, কারণ কারও কথায় তা ভাঙেইনি। যে সুবহানাল্লাহ বলে, সে এমন এক সত্যে শামিল হয় যা তার বলার আগে থেকেই ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spoken Claims and Silent Ones",
+          "bn": "মুখের দাবি, মনের দাবি"
+        },
+        "p": [
+          {
+            "en": "Who are they, and what did they describe? At-Tabari names the idolaters of Quraysh, who invented lies against Him: their saying that Allah had begotten, their saying that the angels are the daughters of Allah, and the rest of their shirk. Al-Baghawi and al-Qurtubi keep to the heart of it: that He had taken a spouse and children. Ibn Kathir speaks of the wrongdoers who denied and overstepped. The kinship they invented for Him is treated in the reflection on 37:158.",
+            "bn": "তারা কারা, আর কী বর্ণনা করেছিল? তাবারী কুরাইশের মুশরিকদের কথা বলেন, যারা আল্লাহর নামে মিথ্যা রচনা করেছিল। তারা বলত আল্লাহ সন্তান জন্ম দিয়েছেন, বলত ফেরেশতারা আল্লাহর কন্যা, এর সঙ্গে ছিল তাদের আরও নানা শিরক। বাগাভী ও কুরতুবী মূল কথাটুকু ধরেন: তাঁর স্ত্রী ও সন্তান আছে বলে দাবি। ইবন কাসীর বলেন সেই জালিমদের কথা, যারা সত্যকে মিথ্যা বলেছে আর সীমা ছাড়িয়েছে। তাঁর নামে বানানো সেই আত্মীয়তার দাবি নিয়ে আলোচনা আছে ৩৭:১৫৮ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Abu as-Su'ud widens the circle. The verse clears Allah of every unfitting thing the idolaters described Him with, whether the surah mentions it or not. Among the unmentioned he counts the idea that Allah would leave His promise unkept and give His Messenger ﷺ no help against them. He finds it behind their demand that the punishment be hurried (37:176). In our words: when they dared the promise to arrive, they too were describing Allah, as One whose word might fail.",
+            "bn": "আবুস সুঊদ পরিধিটা আরও বড় করেন। মুশরিকরা আল্লাহর জন্য বেমানান যা কিছু বলেছে, সূরায় তার উল্লেখ থাক বা না থাক, আয়াতটি সবকিছু থেকেই তাঁকে পবিত্র ঘোষণা করে। যা উল্লেখ নেই, তার মধ্যে তিনি ধরেন এই ধারণা: আল্লাহ তাঁর ওয়াদা পূরণ করবেন না, তাদের বিরুদ্ধে তাঁর রাসূল ﷺ-কে সাহায্যও করবেন না। তারা শাস্তি তাড়াতাড়ি আনার যে দাবি তুলেছিল (৩৭:১৭৬), তার পেছনে তিনি এই ধারণাই দেখেন। আমাদের ভাষায় বললে, ওয়াদা আসুক দেখি বলে তারা যখন চ্যালেঞ্জ ছুড়ত, তখনো তারা আল্লাহর একটা বর্ণনাই দিত: যেন তাঁর কথার খেলাপ হতে পারে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse answers what the idolaters of that time said about Allah. It licenses nothing against any living person or community, and it gives us no label to put on anyone. Ibn al-Qayyim turns the caution another way. Allah, he says, held Himself above all that His creatures describe Him with, except the messengers, who describe Him only as He has permitted; he reads this verse with the peace that follows it in 37:181. The lesson we take from it is that the first tongue to watch is our own.",
+            "bn": "একটি কথা স্পষ্ট করে বলা দরকার। সেকালের মুশরিকরা আল্লাহ সম্পর্কে যা বলেছিল, আয়াতটি তার জবাব। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই, কারও গায়ে সেঁটে দেওয়ার মতো কোনো তকমাও নেই। ইবনুল কাইয়্যিম সতর্কতাটিকে অন্যদিকে ঘোরান। তিনি বলেন, সৃষ্টি আল্লাহর যে বর্ণনাই দেয়, তিনি নিজেকে তার ঊর্ধ্বে রেখেছেন, রাসূলগণের বর্ণনা ছাড়া। কারণ তাঁরা তাঁর বর্ণনা দেন ঠিক ততটুকু, যতটুকুর অনুমতি তিনি দিয়েছেন। এ আয়াতকে তিনি পড়েন ৩৭:১৮১ আয়াতের সালামের সঙ্গে মিলিয়ে। এখান থেকে আমরা যে শিক্ষা নিই তা হলো, সবার আগে সামলাতে হবে নিজেদের জিহ্বা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yours First, Then Might's",
+          "bn": "আগে আপনার, পরে পরাক্রমের"
+        },
+        "p": [
+          {
+            "en": "Before He is called the Lord of might, He is called your Lord; your Lord, O Muhammad, at-Tabari spells out. Abu as-Su'ud dwells on that order. Lordship, he says, speaks of raising, of bringing to completion and of owning. It is joined to the Prophet ﷺ first and to might second, as if to say: exalted is the One who raises you and completes you, and who owns all might and dominance, above such things as leaving you without help. Abu Hayyan sees in the joining itself an honour given to His Prophet.",
+            "bn": "পরাক্রমের রব বলার আগে বলা হয়েছে আপনার রব। তাবারী খুলে বলেন: হে মুহাম্মাদ, আপনার রব। আবুস সুঊদ এই ক্রমটি নিয়ে ভাবেন। তাঁর মতে রব শব্দে আছে লালন করা, পূর্ণতায় পৌঁছে দেওয়া আর মালিকানার কথা। শব্দটি আগে যুক্ত হয়েছে নবী ﷺ-এর সঙ্গে, পরে পরাক্রমের সঙ্গে। যেন বলা হচ্ছে: যিনি আপনাকে লালন করেন ও পূর্ণতা দেন, আর সব পরাক্রম ও আধিপত্যের মালিক যিনি, তিনি আপনাকে সাহায্যহীন ফেলে রাখার মতো বিষয় থেকে পবিত্র। আবু হাইয়ানের চোখে এভাবে সম্বন্ধ জুড়ে দেওয়াটাই আল্লাহর নবীর জন্য একটি সম্মান।"
+          },
+          {
+            "en": "Al-Biqa'i hears kindness in the same word. Your Lord is the One who did good to you by sending you, by setting up clear proof of your truthfulness and by supporting you with every strength. He adds that the two joinings hint at a might that belongs to the Prophet ﷺ and to those who agree with him in his cause, even if the outward look of things is otherwise. We would set that last clause beside 37:178, where he has been told, for the second time, to turn away from them for a while. Reassurance comes while the waiting is still going on.",
+            "bn": "একই শব্দে বিকাঈ অনুগ্রহের সুর শোনেন। আপনার রব তিনি, যিনি আপনাকে রাসূল করে পাঠিয়ে আপনার উপর অনুগ্রহ করেছেন, আপনার সত্যতার স্পষ্ট প্রমাণ দাঁড় করিয়েছেন, সব রকম শক্তি দিয়ে আপনাকে সাহায্য করেছেন। তিনি আরও বলেন, দুই জায়গায় রব শব্দের এই সম্বন্ধে একটি ইশারা আছে: নবী ﷺ ও তাঁর পথে যাঁরা তাঁর সঙ্গে একমত, মর্যাদা তাঁদেরই, বাইরে থেকে দেখতে অন্য রকম লাগলেও। শেষ কথাটিকে আমরা ৩৭:১৭৮ আয়াতের পাশে রাখি। সেখানে তাঁকে দ্বিতীয়বার বলা হয়েছে কিছুকালের জন্য তাদের থেকে মুখ ফিরিয়ে নিতে। অপেক্ষা তখনো ফুরায়নি, তার মধ্যেই আশ্বাস এসে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Strength Nothing Withstands",
+          "bn": "যে শক্তির সামনে কিছুই টেকে না"
+        },
+        "p": [
+          {
+            "en": "The short glosses of 'izza lie close together. At-Tabari: the Lord of strength and of the overpowering grip. Al-Baghawi: dominance and strength. Ibn Kathir: possessor of a might that is beyond all reach. Tantawi writes that nothing can stand before that strength, and that no one owns it besides Him. Ibn Kathir and Tantawi put the phrase as possession: Lord of might means He who has might.",
+            "bn": "ইযযাত মানে পরাক্রম, মর্যাদা। শব্দটির সংক্ষিপ্ত ব্যাখ্যাগুলো কাছাকাছি। তাবারী: শক্তি ও প্রবল পাকড়াওয়ের রব। বাগাভী: আধিপত্য ও শক্তি। ইবন কাসীর: এমন পরাক্রমের অধিকারী, যার নাগাল কেউ পায় না। তানতাবী লেখেন, সে শক্তির সামনে কিছুই দাঁড়াতে পারে না, আর তিনি ছাড়া কেউ তার মালিকও নয়। ইবন কাসীর ও তানতাবী কথাটিকে মালিকানার অর্থে নেন: পরাক্রমের রব মানে পরাক্রম যাঁর।"
+          },
+          {
+            "en": "As-Sa'di draws two meanings out of the one root. Allah is mighty, so He has subdued everything; and He is too mighty for any evil they describe Him with. The second meaning, as we read it, ties the two ends of the verse together. Lord of might is not one more title placed between the glorification and the slander. It gives the reason the slander fails.",
+            "bn": "সা'দী একই ধাতু থেকে দুটি অর্থ বের করেন। আল্লাহ পরাক্রমশালী, তাই সবকিছু তাঁর অধীন। আবার তারা যে মন্দ কথায় তাঁর বর্ণনা দেয়, তিনি তার সবকিছুর অনেক ঊর্ধ্বে। আমরা যেভাবে পড়ি, দ্বিতীয় অর্থটি আয়াতের দুই প্রান্তকে জুড়ে দেয়। পরাক্রমের রব কথাটি পবিত্রতার ঘোষণা আর অপবাদের মাঝখানে বসানো বাড়তি কোনো উপাধি নয়। অপবাদ কেন খাটে না, কারণটা এখানেই।"
+          },
+          {
+            "en": "Ar-Razi, writing on the closing verses as a group, finds in this line three parts of knowing Allah. Subhana denies of Him whatever does not befit Him. Lord of might affirms what does: lordship points to nurturing, and so to perfect wisdom and mercy, while might points to perfect power. And since all might is His, nothing is left for any partner. Ibn 'Ashur also sees the first two parts here. Our own note is how much the pairing comforts. Power without care would frighten us, and care without power could not help.",
+            "bn": "শেষের আয়াতগুলো একসঙ্গে ব্যাখ্যা করতে গিয়ে রাযী এই বাক্যে আল্লাহকে চেনার তিনটি দিক খুঁজে পান। সুবহানা শব্দটি তাঁর জন্য বেমানান সবকিছু নাকচ করে। পরাক্রমের রব কথাটি যা তাঁর উপযুক্ত তা সাব্যস্ত করে। রব শব্দে লালনের ইশারা, তাই পূর্ণ প্রজ্ঞা ও রহমতের। ইযযাত শব্দে ইশারা পূর্ণ ক্ষমতার। আর সব ইযযাত যেহেতু তাঁরই, কোনো শরীকের জন্য কিছুই বাকি থাকে না। প্রথম দুটি দিক ইবন আশূরও এখানে দেখেন। এই জোড়ায় কতটা সান্ত্বনা আছে, সেটা আমাদের নিজেদের কথা। মমতাহীন ক্ষমতাকে আমরা ভয় পেতাম, আর ক্ষমতাহীন মমতা আমাদের কোনো কাজে আসত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Can Might Have a Lord?",
+          "bn": "পরাক্রমেরও কি রব থাকে?"
+        },
+        "p": [
+          {
+            "en": "Is this might Allah's own quality, or the honour He gives to creatures? Al-Qurtubi relays a question once put to Muhammad ibn Sahnun. Might is an attribute of Allah Himself, and no one says Lord of power; how then can one say Lord of might? He answered that the word is used in two ways. In 35:10, where all might is Allah's, it is an attribute of His own being. In this verse it is the might by which creatures hold themselves high among one another, and that is something Allah created. He also mentions that, in some tafsir, might here means the angels.",
+            "bn": "এই ইযযাত কি আল্লাহর নিজের গুণ, নাকি সৃষ্টিকে তিনি যে মর্যাদা দেন, সেটি? মুহাম্মাদ ইবন সাহনূনকে একবার একটি প্রশ্ন করা হয়েছিল, কুরতুবী তা উল্লেখ করেন। ইযযাত আল্লাহর নিজের গুণ, আর ক্ষমতার রব তো কেউ বলে না। তাহলে ইযযাতের রব বলা যায় কীভাবে? তিনি জবাব দেন, শব্দটির ব্যবহার দুই রকম। ৩৫:১০ আয়াতে বলা হয়েছে সব ইযযাত আল্লাহর, সেখানে এটি তাঁর সত্তার গুণ। আর এ আয়াতে ইযযাত মানে সেই মর্যাদা ও প্রতাপ, যা দিয়ে সৃষ্টি একে অন্যের কাছে বড় হয়। সেটি আল্লাহরই সৃষ্টি। তিনি এ-ও জানান, তাফসীরে এমন কথাও এসেছে যে এখানে ইযযাত বলতে ফেরেশতাদের বোঝানো হয়েছে।"
+          },
+          {
+            "en": "Others stand near him, though each points to different holders. Ibn 'Atiyya: it is the created might found with the prophets and the believers. Ibn al-Jawzi relays from Muqatil: the might of those kings of the world who make themselves mighty. Al-Mawardi, quoted by al-Qurtubi, leaves two possibilities open. Allah is the owner of might, or He is the Lord of everything that makes itself mighty, whether a king or a tyrant.",
+            "bn": "আরও কয়েকজন তাঁর কাছাকাছি কথা বলেন, তবে সে মর্যাদা কাদের, তা নিয়ে তাঁদের কথা আলাদা। ইবন আতিয়্যা: এটি সৃষ্ট ইযযাত, যা নবী ও মুমিনদের মধ্যে আছে। ইবনুল জাওযী মুকাতিলের কথা আনেন: দুনিয়ার যে রাজারা নিজেদের প্রতাপশালী করে তোলে, তাদের প্রতাপ। কুরতুবী মাওয়ার্দীর উদ্ধৃতি দেন, যিনি দুটি সম্ভাবনাই খোলা রাখেন। হয় আল্লাহ ইযযাতের মালিক, নয়তো তিনি এমন সবকিছুর রব যা নিজেকে প্রতাপশালী করে, সে রাজা হোক বা স্বৈরাচারী।"
+          },
+          {
+            "en": "Az-Zamakhshari begins elsewhere. Lord is joined to might because might is His alone, as if the verse said: the One who has might. Then he allows the other sense: no king or anyone else has any might but Allah is its Lord and owner, as in the words You honour whom You will (3:26). Al-Alusi sets the two side by side. On one, Allah is the giver of might; on the other, He is mighty in Himself; and each carries a force the other lacks. We leave each of these readings with the one who holds it.",
+            "bn": "যামাখশারী শুরু করেন অন্য জায়গা থেকে। রব শব্দটি ইযযাতের সঙ্গে জুড়েছে, কারণ ইযযাত একমাত্র তাঁরই, যেন বলা হলো: যিনি ইযযাতের অধিকারী। এরপর তিনি অন্য অর্থটিরও সুযোগ রাখেন: রাজা হোক বা আর কেউ, যার যতটুকু ইযযাত আছে, আল্লাহই তার রব ও মালিক। প্রমাণ হিসেবে আনেন এই কথা: আপনি যাকে ইচ্ছা সম্মান দেন (৩:২৬)। আলূসী দুটি অর্থ পাশাপাশি রাখেন। একটিতে আল্লাহ ইযযাত দান করেন, অন্যটিতে তিনি নিজেই পরাক্রমশালী। প্রতিটিতে এমন জোর আছে, যা অন্যটিতে নেই। আমরা প্রতিটি মত তার প্রবক্তার নামেই রেখে দিচ্ছি, কোনোটি বেছে নিচ্ছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Refuge in the Might of Allah",
+          "bn": "আল্লাহর ইযযাতের আশ্রয়ে"
+        },
+        "p": [
+          {
+            "en": "Al-Bukhari placed words of this verse in a chapter title of his Book of Tawhid, beside 59:24 and 63:8, and added: and whoever swears by the might of Allah and His attributes. Under it he sets the narration of Ibn 'Abbas (RA) that the Prophet ﷺ used to seek refuge in Allah's might (7383); Muslim's longer wording of that prayer is in the reflection on 38:82. Al-Bukhari does not explain the verse; we only note which prayer he set beside it.",
+            "bn": "বুখারী তাঁর সহীহর কিতাবুত তাওহীদে একটি অধ্যায়ের শিরোনামে এ আয়াতের শব্দ রেখেছেন, সঙ্গে ৫৯:২৪ ও ৬৩:৮। আর যোগ করেছেন: এবং যে আল্লাহর ইযযাত ও তাঁর গুণাবলির কসম করে। এর নিচে তিনি আনেন ইবন আব্বাস (রাঃ)-এর বর্ণনা, নবী ﷺ আল্লাহর ইযযাতের আশ্রয় চাইতেন (৭৩৮৩)। সেই দোয়ার যে দীর্ঘ রূপ মুসলিমে আছে, তা পাওয়া যাবে ৩৮:৮২ আয়াতের লেখায়। ওই অধ্যায়ে বুখারী আয়াতটির ব্যাখ্যা দেননি। আমরা শুধু খেয়াল করি, আয়াতটির পাশে তিনি কোন দোয়া রেখেছেন।"
+          },
+          {
+            "en": "A general narration, which no commentary read here ties to this verse, brings the word to a sickbed. In at-Tirmidhi (2080), who grades it hasan sahih, 'Uthman ibn Abi al-'As (RA) had a pain that nearly ruined him. The Prophet ﷺ taught him to wipe the place with his right hand seven times, seeking refuge in Allah's might from the harm of what he felt, and Allah took the pain away. Muslim's wording of his complaint is in the reflection on 38:42. It is a prayer to say alongside treatment, not a promise about every illness.",
+            "bn": "সাধারণ একটি হাদীস এই শব্দটিকে নিয়ে যায় অসুস্থ মানুষের কাছে, যদিও এখানে পড়া কোনো তাফসীর তা এ আয়াতের সঙ্গে জোড়েনি। তিরমিযী (২০৮০) এটি এনেছেন, মান বলেছেন হাসান সহীহ। উসমান ইবন আবিল আস (রাঃ) এমন ব্যথায় ভুগছিলেন যে প্রায় শেষ হয়ে যাচ্ছিলেন। নবী ﷺ তাঁকে শেখালেন ডান হাতে ৭ বার জায়গাটি মুছতে, আর যা অনুভব করছেন তার অনিষ্ট থেকে আল্লাহর ইযযাতের আশ্রয় চাইতে। আল্লাহ তাঁর ব্যথা দূর করে দিলেন। তাঁর এই কষ্টের কথা মুসলিমে যে শব্দে এসেছে, তা আছে ৩৮:৪২ আয়াতের লেখায়। এটি চিকিৎসার পাশাপাশি পড়ার দোয়া, সব রোগ সেরে যাওয়ার প্রতিশ্রুতি নয়।"
+          },
+          {
+            "en": "The commentaries also carry reports about reciting this verse together with the two after it, at the end of the prayer or of a sitting. The reflection on 37:182 sets them out with what is said about their strength, so they are not repeated here. None of the commentaries read for this page attaches to this verse a narration that comes with a collector's sound grading.",
+            "bn": "এ আয়াত ও পরের দুই আয়াত একসঙ্গে নামাযের শেষে বা মজলিসের শেষে পড়া নিয়ে তাফসীরগুলোতে কিছু বর্ণনাও আছে। সেগুলো কতটা মজবুত, সে কথাসহ ৩৭:১৮২ আয়াতের লেখায় তুলে ধরা হয়েছে, তাই এখানে আর বলা হলো না। এই লেখার জন্য পড়া কোনো তাফসীর এ আয়াতের সঙ্গে এমন হাদীস জোড়েনি, যাকে কোনো সংকলক নিজে সহীহ বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Might Do I Lean On",
+          "bn": "কার শক্তিতে ভর দিই"
+        },
+        "p": [
+          {
+            "en": "Az-Zamakhshari says the surah closes this way to teach the believers to say these words and not to be heedless of what they hold. Al-Baydawi puts the lesson of might in a line: there is none except His, or that of someone He has made mighty. Ibn 'Ashur adds that real might has no neediness mixed into it, and only Allah's is like that. Ours always leans on something: a post on whoever gave it, a name on those who repeat it, a body on its health. The examples are ours. We may hold such things gratefully, knowing whose they are.",
+            "bn": "যামাখশারী বলেন, সূরাটি এভাবে শেষ হওয়ার উদ্দেশ্য মুমিনদের শেখানো, তারা যেন এ কথাগুলো বলে এবং এর ভেতরে যা আছে তা ভুলে না থাকে। ইযযাতের শিক্ষাটি বায়যাবী এক বাক্যে বলেন: ইযযাত শুধু তাঁর, অথবা তার যাকে তিনি ইযযাত দিয়েছেন। ইবন আশূর যোগ করেন, আসল ইযযাতে কোনো অভাবের মিশেল থাকে না, আর তা একমাত্র আল্লাহর। আমাদেরটা সব সময় কিছুর উপর ভর দিয়ে থাকে। পদ ভর দেয় যে দিয়েছে তার উপর, সুনাম ভর দেয় লোকের মুখের উপর, শরীর ভর দেয় সুস্থতার উপর। উদাহরণগুলো আমাদের নিজেদের। এসব আমরা কৃতজ্ঞ মনে রাখতে পারি, শুধু মনে থাকা চাই আসল মালিক কে।"
+          },
+          {
+            "en": "Here we speak for ourselves, to someone who has been belittled at work, at home or online. Being small in another person's eyes feels like a verdict, yet the person who gave it does not own might. Its Owner is your Lord. That is no instruction to put up with harm: you can answer, ask for help or leave, and do so without believing that your worth was in their hands.",
+            "bn": "কর্মস্থলে, ঘরে বা অনলাইনে যাকে ছোট করা হয়েছে, কথাটা হয়তো তার মনে পৌঁছবে। এখানে আমরা নিজেদের কথা বলছি, তাফসীরকারদের নয়। অন্যের চোখে ছোট হয়ে যাওয়াকে মনে হয় চূড়ান্ত রায়। অথচ রায়টা যে দিয়েছে, ইযযাতের মালিক সে নয়। মালিক আপনার রব। এর মানে মুখ বুজে ক্ষতি সয়ে যাওয়া নয়। আপনি জবাব দিতে পারেন, সাহায্য চাইতে পারেন, সরে আসতে পারেন। শুধু এটুকু জেনে রাখুন, আপনার মূল্য কখনো তাদের হাতে ছিল না।"
+          },
+          {
+            "en": "Someone else may have thought, on a hard night, that Allah has forgotten him. We do not count such a person among the slanderers this verse answers. He can carry the ache to Allah as a prayer, and let these six words say what he cannot yet feel. O Allah, our Lord and Lord of all might, You are above everything that does not befit You. Let us seek honour with You alone, and keep our tongues from saying of You what we do not know. Amin.",
+            "bn": "কঠিন কোনো রাতে কারও হয়তো মনে হয়েছে, আল্লাহ তাকে ভুলে গেছেন। এ আয়াত যে অপবাদকারীদের জবাব দেয়, আমরা তাকে তাদের দলে ফেলি না। বুকের কষ্টটা সে দোয়া করে আল্লাহর কাছেই নিয়ে যেতে পারে। মন এখনো যা অনুভব করতে পারছে না, এই ছয়টি শব্দ তার হয়ে সেটা বলুক। হে আল্লাহ, আমাদের রব, সব ইযযাতের রব, আপনার জন্য যা কিছু বেমানান, আপনি তার ঊর্ধ্বে। আমরা যেন শুধু আপনার কাছেই সম্মান খুঁজি। আর আপনার সম্পর্কে যা জানি না, তা বলা থেকে আমাদের জিহ্বাকে হেফাজত করুন। আমীন।"
+          }
+        ]
+      }
+    ]
+  },
   "37:182": {
     "sections": [
       {
