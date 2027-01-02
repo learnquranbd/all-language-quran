@@ -1383,6 +1383,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words, Two Voices",
+          "bn": "তিন শব্দে দুই সুর"
+        },
+        "p": [
+          {
+            "en": "Bal 'ajibta wa yaskharun, in the recitation shown with this verse: but you wonder, while they mock. Three words in Arabic, and two responses to one message set side by side. In 37:11 a question was put to those who deny the resurrection: are they harder to create, or what Allah has already created? They themselves came from clinging clay. This verse records no answer from them. It records wonder on one side and laughter on the other, and the surah goes on describing the laughers until 37:15 and 37:16 give their own words.",
+            "bn": "এখানে আয়াতটি যে কিরাআতে লেখা আছে তাতে, বাল আজিবতা ওয়া ইয়াসখারূন: বরং আপনি বিস্মিত হন, আর তারা বিদ্রূপ করে। আরবিতে তিনটি শব্দ। একই বার্তার দুই রকম সাড়া তাতে পাশাপাশি রাখা। ৩৭:১১ আয়াতে পুনরুত্থান অস্বীকারকারীদের কাছে প্রশ্ন রাখা হয়েছিল: সৃষ্টি হিসেবে তারাই বেশি কঠিন, নাকি আল্লাহ যা আগেই সৃষ্টি করেছেন তা? তারা নিজেরা তো আঠালো মাটির তৈরি। তাদের কোনো উত্তর এ আয়াতে নেই। আছে এক দিকে বিস্ময়, অন্য দিকে হাসি। এরপর সূরাটি এই বিদ্রূপকারীদের বর্ণনা দিয়ে চলে, ৩৭:১৫ ও ৩৭:১৬ আয়াতে তাদের নিজেদের কথা আসার আগ পর্যন্ত।"
+          },
+          {
+            "en": "The reflection on 37:13 names the two recitations of this verse and some of their reciters, on the way to its own clause. Here they are the subject. A single vowel decides who is wondering, and a good deal has been said about each way of reading it. At-Tabari, al-Baghawi and al-Qurtubi record both recitations. Ibn Kathir, as-Sa'di and the Muyassar explain the one addressed to the Prophet ﷺ. What follows sets the views out under the names that carry them, and does not choose between them.",
+            "bn": "৩৭:১৩ আয়াতের আলোচনায় এ আয়াতের দুই কিরাআত ও তার কয়েকজন কারীর কথা এসেছে, তবে সেখানে মূল বিষয় ছিল পরের বাক্যটি। এখানে কিরাআত দুটিই মূল বিষয়। মাত্র একটি স্বরচিহ্ন ঠিক করে দেয় বিস্ময়টা কার, আর দুই পাঠ নিয়েই অনেক কথা আছে। তাবারী, বাগাভী ও কুরতুবী দুটি কিরাআতই উল্লেখ করেন। ইবন কাসীর, সা'দী ও মুয়াসসার ব্যাখ্যা করেন সেই পাঠটি, যাতে সম্বোধন নবী ﷺ-কে। যাঁর যে মত, তাঁর নামেই তা নিচে তুলে ধরা হলো। কোনোটিকে বেছে নেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Vowel, Two Speakers",
+          "bn": "যবর নাকি পেশ"
+        },
+        "p": [
+          {
+            "en": "Read with a fatha on the last letter, the word is 'ajibta, you wondered, and the Prophet ﷺ is being addressed. At-Tabari gives this recitation to the reciters of Medina and Basra in general, and to some of those of Kufa. Al-Qurtubi names the people of Medina, Abu 'Amr and 'Asim, and adds that Shurayh recited it so. Al-Baghawi first names the two reciters of the other reading and then says that the rest read it this way.",
+            "bn": "শেষ অক্ষরে যবর দিলে শব্দটি হয় 'আজিবতা', আপনি বিস্মিত হলেন। তখন সম্বোধন নবী ﷺ-কে। তাবারীর বর্ণনায় সাধারণভাবে মদীনা ও বসরার কারীরা এবং কুফার কিছু কারী এভাবে পড়েছেন। কুরতুবী নাম বলেন মদীনাবাসী, আবু আমর ও আসিমের। সঙ্গে জানান, শুরাইহও এভাবেই পড়তেন। বাগাভী আগে অন্য পাঠের দুই কারীর নাম নেন, তারপর বলেন, বাকিরা পড়েছেন এই পাঠে।"
+          },
+          {
+            "en": "Read with a damma, the word is 'ajibtu, I wondered, and the speaker is Allah. Al-Baghawi names Hamzah and al-Kisa'i for it, and says it is the recitation of Ibn Mas'ud (RA) and Ibn 'Abbas (RA). At-Tabari gives it to the reciters of Kufa in general, and al-Qurtubi to the Kufans other than 'Asim. Al-Qurtubi also reports it from 'Ali (RA). He says that Abu 'Ubayd and al-Farra' preferred it, and that al-Farra' gave his reason: it comes from 'Ali, 'Abdullah and Ibn 'Abbas.",
+            "bn": "পেশ দিলে শব্দটি হয় 'আজিবতু', আমি বিস্মিত হলাম। তখন বক্তা আল্লাহ। বাগাভী এর কারী হিসেবে হামযা ও কিসাঈর নাম বলেন, আর জানান এটি ইবন মাসউদ (রাঃ) ও ইবন আব্বাস (রাঃ)-এর কিরাআত। তাবারী বলেন, সাধারণভাবে কুফার কারীদের পাঠ এটি। কুরতুবী বলেন, আসিম ছাড়া কুফার বাকি কারীদের। আলী (রাঃ) থেকেও তিনি এটি বর্ণনা করেন। তাঁর কথায়, আবু উবাইদ ও ফাররা এই পাঠ পছন্দ করতেন। ফাররা কারণও বলেছেন: এটি এসেছে আলী, আবদুল্লাহ ও ইবন আব্বাসের কাছ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What He Wondered At",
+          "bn": "কী দেখে এই বিস্ময়"
+        },
+        "p": [
+          {
+            "en": "On the first reading, what stirred the wonder? The first answer is the Qur'an itself. Al-Qurtubi puts this first: you wondered at the Qur'an that came down to you, while they mock it. At-Tabari reports through his chain from Qatada that Muhammad ﷺ wondered at this Qur'an when he was given it, and the people of misguidance mocked it. In his own words at-Tabari speaks of the favour Allah had granted him. In our own words, a wonder like that is close to awe before a gift.",
+            "bn": "প্রথম পাঠে প্রশ্ন আসে, বিস্ময়টা জাগল কিসে? এক উত্তর হলো, কুরআনই তার কারণ। কুরতুবী এটিই আগে আনেন: আপনার উপর যে কুরআন নাযিল হয়েছে তা দেখে আপনি বিস্মিত হলেন, আর তারা তা নিয়ে বিদ্রূপ করে। তাবারী নিজের সনদে কাতাদা থেকে বর্ণনা করেন: এই কুরআন যখন মুহাম্মাদ ﷺ-কে দেওয়া হলো, তিনি বিস্মিত হলেন, আর পথভ্রষ্টরা তা নিয়ে বিদ্রূপ করল। তাবারীর নিজের কথায়, আল্লাহ তাঁকে যে অনুগ্রহ দিয়েছেন, বিস্ময় ছিল তা নিয়ে। আমাদের নিজের কথায় বললে, এমন বিস্ময় বড় কোনো উপহার হাতে পেয়ে অভিভূত হওয়ার কাছাকাছি।"
+          },
+          {
+            "en": "The other answer is their denial. Ibn Kathir explains: you wondered, Muhammad, at these people who deny the resurrection, while you were certain of what Allah had told you, that bodies will be returned after they perish. The Muyassar is close to this, and al-Qurtubi records it as a second view. Al-Baghawi has: at their calling you a liar. Ma'arif al-Qur'an, on 37:12 and 37:13 together, says he wondered how people with such clear proofs before them could still hold back from the truth.",
+            "bn": "অন্য উত্তর হলো তাদের অস্বীকার। ইবন কাসীরের ব্যাখ্যা: হে মুহাম্মাদ, পুনরুত্থান অস্বীকারকারী এই লোকদের দেখে আপনি বিস্মিত হলেন। অথচ আল্লাহ যা জানিয়েছেন, শরীর বিলীন হওয়ার পর আবার ফিরিয়ে আনা হবে, তাতে আপনার দৃঢ় বিশ্বাস। মুয়াসসারের কথা এর কাছাকাছি, আর কুরতুবী এটিকে আনেন দ্বিতীয় মত হিসেবে। বাগাভী বলেন: তারা আপনাকে মিথ্যাবাদী বলায় আপনি বিস্মিত হলেন। মাআরিফুল কুরআন ৩৭:১২ ও ৩৭:১৩ একসঙ্গে ব্যাখ্যা করে বলে, এমন স্পষ্ট প্রমাণ সামনে পেয়েও মানুষ কীভাবে সত্য মানতে গড়িমসি করে, এটাই ছিল তাঁর বিস্ময়।"
+          },
+          {
+            "en": "As-Sa'di widens the address: O Messenger, and O human being. These people had been shown great signs and straight proofs, he says, so their denial truly is a place for wonder, because what they denied does not admit of denial. On his reading the listener is addressed too. Our own observation: anyone who has followed the sky and the clay of the verses before it may feel the same wonder. What the Prophet ﷺ had hoped for from those who heard the Qur'an, as al-Baghawi tells it, is in the reflection on 37:13.",
+            "bn": "সা'দী সম্বোধনটিকে আরও ছড়িয়ে দেন: হে রাসূল, আর হে মানুষ। তিনি বলেন, এদের বড় বড় নিদর্শন আর সোজাসাপ্টা প্রমাণ দেখানো হয়েছে। তাই তাদের অস্বীকার সত্যিই বিস্ময়ের জায়গা, কারণ যা তারা অস্বীকার করছে তা অস্বীকার করার মতো জিনিসই নয়। তাঁর ব্যাখ্যায় সম্বোধন শ্রোতাকেও। আমাদের নিজের পর্যবেক্ষণ: আগের আয়াতগুলোর আকাশ আর মাটির কথা যিনি মন দিয়ে শুনেছেন, একই বিস্ময় তাঁর মনেও জাগতে পারে। যারা কুরআন শুনবে তাদের কাছে নবী ﷺ কী আশা করেছিলেন, বাগাভীর সে বর্ণনা আছে ৩৭:১৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shurayh Objects, Ibrahim Answers",
+          "bn": "শুরাইহের আপত্তি, ইবরাহীমের জবাব"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi preserves an early exchange about the second reading. Abu Wa'il Shaqiq ibn Salama related that 'Abdullah, meaning Ibn Mas'ud (RA), recited bal 'ajibtu. Shurayh would not accept it. Allah does not wonder at anything, he said; only someone who does not know wonders. In our own words, his concern is about knowledge. People are usually surprised by what they did not see coming, and he would not have that said of Allah.",
+            "bn": "দ্বিতীয় পাঠ নিয়ে গোড়ার যুগের এক কথোপকথন কুরতুবী ধরে রেখেছেন। আবু ওয়াইল শাকীক ইবন সালামা বর্ণনা করেন, আবদুল্লাহ, অর্থাৎ ইবন মাসউদ (রাঃ), পড়তেন 'বাল আজিবতু'। শুরাইহ তা মানতে চাননি। তিনি বললেন, আল্লাহ কোনো কিছুতে বিস্মিত হন না, বিস্মিত হয় সে-ই যে জানে না। আমাদের নিজের কথায়, তাঁর ভাবনাটা ছিল জ্ঞান নিয়ে। মানুষ সাধারণত চমকে ওঠে এমন কিছুতে, যা সে আগে টের পায়নি। আল্লাহর ব্যাপারে এমন কথা বলা হোক, তা তিনি চাননি।"
+          },
+          {
+            "en": "Al-A'mash carried this to Ibrahim. In the part of his reply that concerns the recitation, he pointed to its source: 'Abdullah (RA) knew more than Shurayh, and 'Abdullah recited it so. Al-Farra', whom al-Qurtubi also quotes, turned to the meaning. When wonder is ascribed to Allah, he said, its meaning from Him is not like its meaning from His servants, just as Allah mocks them, in 2:15, does not mean from Him what it means from them. Al-Qurtubi's text adds that these words answer Shurayh's objection. Shurayh's own recitation, 'ajibta, is one of the two that at-Tabari calls well known.",
+            "bn": "আ'মাশ কথাটা ইবরাহীমকে জানালেন। ইবরাহীমের জবাবের যে অংশ কিরাআত নিয়ে, তাতে তিনি দেখালেন পাঠটি কার কাছ থেকে এসেছে: আবদুল্লাহ (রাঃ) শুরাইহের চেয়ে বেশি জানতেন, আর আবদুল্লাহ এভাবেই পড়তেন। ফাররার কথাও কুরতুবী উদ্ধৃত করেন। ফাররা গেলেন অর্থের দিকে। তিনি বলেন, বিস্ময় যখন আল্লাহর শানে বলা হয়, তখন তার অর্থ বান্দার বিস্ময়ের মতো নয়। যেমন ২:১৫ আয়াতে 'আল্লাহ তাদের সঙ্গে উপহাস করেন' কথাটির অর্থও বান্দার উপহাসের মতো নয়। কুরতুবীর লেখায় এরপর আছে, এ কথাতেই শুরাইহের আপত্তির জবাব মেলে। শুরাইহের নিজের পাঠ 'আজিবতা'-ও সেই দুই কিরাআতের একটি, যেগুলোকে তাবারী সুপরিচিত বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wonder, Said of Allah",
+          "bn": "আল্লাহর শানে বিস্ময়"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi begins from the same place. Wonder from Allah, he says, is not like the wonder of human beings, and he sets two verses beside it: 'Allah ridiculed them', in 9:79, and 'they forgot Allah, so He forgot them', in 9:67. From people, wonder is to find a thing strange and count it great. From Allah it may carry disapproval and blame, or approval and pleasure. At-Tabari explains this reading as: it was great and grave in My sight that they took a partner for Me and denied what I sent down, while they mock.",
+            "bn": "বাগাভীও একই জায়গা থেকে শুরু করেন। তিনি বলেন, আল্লাহর বিস্ময় মানুষের বিস্ময়ের মতো নয়। পাশে রাখেন দুটি আয়াত: ৯:৭৯ আয়াতের 'আল্লাহ তাদের বিদ্রূপ করেছেন', আর ৯:৬৭ আয়াতের 'তারা আল্লাহকে ভুলেছে, তাই তিনিও তাদের ভুলেছেন'। মানুষের বেলায় বিস্ময় মানে কোনো কিছুকে অদ্ভুত ঠেকা আর বড় করে দেখা। আল্লাহর বেলায় তার অর্থ হতে পারে অপছন্দ ও নিন্দা, আবার হতে পারে পছন্দ ও সন্তুষ্টি। তাবারী এ পাঠের ব্যাখ্যা করেন এভাবে: তারা যে আমার শরীক বানিয়েছে আর আমার নাযিল করা বাণীকে মিথ্যা বলেছে, তা আমার কাছে গুরুতর ও বিরাট ব্যাপার, আর তারা বিদ্রূপ করে চলেছে।"
+          },
+          {
+            "en": "Al-Qurtubi gathers other wordings. For al-Husayn ibn al-Fadl, wonder from Allah is to reject a thing and hold it to be grave, and that is how the Arabs speak. An-Naqqash passes on: I disapproved. Al-Harawi quotes one of the imams: I repaid them for their wonder, since Allah tells elsewhere, in 38:4, 38:5 and 10:2, how they wondered at the truth. Al-Mahdawi allows that Allah displayed, towards those who disbelieved in Him, an anger that stands where wonder stands among creatures.",
+            "bn": "কুরতুবী আরও কয়েকজনের ভাষ্য জড়ো করেন। হুসাইন ইবনুল ফাদল বলেন, আল্লাহর বিস্ময় মানে কোনো কিছুকে প্রত্যাখ্যান করা ও গুরুতর গণ্য করা, আরবদের ভাষায় এমন ব্যবহার আছে। নাক্কাশের বর্ণনায় অর্থটি হলো: আমি অপছন্দ করলাম। হারাবী একজন ইমামের কথা আনেন: আমি তাদের বিস্ময়ের প্রতিফল দিলাম। কারণ সত্য দেখে তারা কেমন বিস্মিত হয়েছিল, আল্লাহ তা অন্য জায়গায় জানিয়েছেন, ৩৮:৪, ৩৮:৫ ও ১০:২ আয়াতে। মাহদাবীর মতে এমনও হতে পারে যে, যারা তাঁকে অস্বীকার করেছে তাদের উপর আল্লাহ এমন ক্রোধ প্রকাশ করেছেন, যা সৃষ্টির বেলায় বিস্ময়ের জায়গা নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Readings Drawn Together",
+          "bn": "দুই পাঠ যেখানে মেলে"
+        },
+        "p": [
+          {
+            "en": "Two further views bring the recitations close to each other. 'Ali ibn Sulayman held that they mean the same thing: an unspoken word of saying is understood before the verb, addressed to Muhammad ﷺ, because he is the one the Qur'an speaks to. The wonder would then be his on either reading. An-Nahhas called this a good view and noted that such an unspoken word is common. Al-Bayhaqi judged the earlier explanation sounder; al-Qurtubi had already reported that al-Bayhaqi chose the view that Allah repaid them for their wonder.",
+            "bn": "আরও দুটি মত দুই কিরাআতকে কাছাকাছি আনে। আলী ইবন সুলাইমান বলতেন, দুটির অর্থ একই। ক্রিয়ার আগে 'বলা' অর্থের একটি শব্দ উহ্য আছে, আর তা মুহাম্মাদ ﷺ-কে উদ্দেশ্য করে, কারণ কুরআনে সম্বোধন তাঁকেই। তাহলে দুই পাঠেই বিস্ময়টা তাঁর। নাহহাস একে ভালো মত বলেছেন, আর জানিয়েছেন, এমন শব্দ উহ্য থাকা খুবই প্রচলিত। বায়হাকীর বিচারে আগের ব্যাখ্যাটি বেশি সঠিক। কুরতুবী এর আগেই জানিয়েছেন, বায়হাকীর পছন্দ ছিল এই মত যে, আল্লাহ তাদের বিস্ময়ের প্রতিফল দিয়েছেন।"
+          },
+          {
+            "en": "Al-Baghawi relays al-Junayd, who was asked about this verse. Allah does not wonder at anything, he answered, but Allah agreed with His Messenger when His Messenger wondered, and said in 13:5: and if you wonder, then wondrous is their saying. That is, it is as you say. So the views stand side by side. Some keep the word for Allah and deny any likeness to creatures; some explain it as blame, recompense or agreement. Each is reported here as its owner's, and none is ruled on.",
+            "bn": "বাগাভী জুনাইদের একটি জবাবও বর্ণনা করেন। এ আয়াত নিয়ে তাঁকে প্রশ্ন করা হলে তিনি বলেন, আল্লাহ কোনো কিছুতে বিস্মিত হন না। তবে তাঁর রাসূল যখন বিস্মিত হলেন, আল্লাহ তাঁর সঙ্গে একমত হলেন, আর ১৩:৫ আয়াতে বললেন: আপনি যদি বিস্মিত হন, তবে তাদের কথাই বিস্ময়কর। অর্থাৎ আপনি যেমন বলছেন, ব্যাপারটা তেমনই। মতগুলো তাই পাশাপাশিই থাকল। কেউ শব্দটি আল্লাহর শানে বহাল রাখেন, আর সৃষ্টির সঙ্গে যেকোনো মিল অস্বীকার করেন। কেউ এর ব্যাখ্যা করেন নিন্দা, প্রতিফল বা একমত হওয়া দিয়ে। যাঁর মত তাঁর নামেই এখানে বলা হলো, কোনোটির পক্ষে রায় দেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Keeps Both",
+          "bn": "তাবারী দুটোই রাখেন"
+        },
+        "p": [
+          {
+            "en": "On the recitations themselves at-Tabari is brief. Both are well known among the reciters of the great cities, and whichever of them a reciter reads, he is right. Then he raises the objection himself: how can he be right with both, when the meanings differ? Because each of the two meanings is true, he answers. Muhammad ﷺ did wonder at the favour Allah gave him, and the idolaters mocked him. And our Lord, he says, did wonder at the enormity of what the idolaters said about Him, while they mocked.",
+            "bn": "কিরাআত দুটি নিয়ে তাবারীর কথা সংক্ষিপ্ত। বড় বড় শহরের কারীদের মধ্যে দুটিই সুপরিচিত, আর কারী যেটিই পড়ুন, তিনি ঠিকই পড়েন। এরপর আপত্তিটা তিনি নিজেই তোলেন: অর্থ যখন আলাদা, তখন দুটি পড়েই মানুষ ঠিক হয় কী করে? তাঁর জবাব, কারণ দুটি অর্থই সত্য। আল্লাহর দেওয়া অনুগ্রহে মুহাম্মাদ ﷺ সত্যিই বিস্মিত হয়েছিলেন, আর মুশরিকরা তাঁকে বিদ্রূপ করেছিল। আবার তাবারীর কথায়, মুশরিকরা আল্লাহ সম্পর্কে যে গুরুতর কথা বলেছিল তাতে আমাদের রবও বিস্মিত হয়েছেন, আর তারা বিদ্রূপ করেছে।"
+          },
+          {
+            "en": "A second question follows: was it sent down with one of them or with both? With both, he says. Was one word then sent down twice? No, it was sent down once, but the Prophet ﷺ was commanded to recite it in both ways. What follows is our own reflection. On at-Tabari's account it is no crack that someone must repair. One short sentence was given to carry two true statements, and hearing a reciter from elsewhere pronounce it differently is a reason to learn, not to argue.",
+            "bn": "এরপর দ্বিতীয় প্রশ্ন: নাযিল হয়েছে কোনটি, একটি না দুটিই? তাঁর জবাব, দুটিই। তাহলে কি একই শব্দ দুবার নাযিল হয়েছে? না, নাযিল হয়েছে একবারই, তবে নবী ﷺ-কে আদেশ করা হয়েছিল দুইভাবেই পড়তে। এরপরের কথাটুকু আমাদের নিজের ভাবনা। তাবারীর বিবরণে এটা এমন কোনো ফাটল নয় যা কাউকে জোড়া দিতে হবে। ছোট্ট একটি বাক্যকে দুটি সত্য কথা বহন করতে দেওয়া হয়েছে। তাই অন্য কোনো এলাকার কারীকে ভিন্নভাবে পড়তে শুনলে সেটা শেখার সুযোগ, তর্কের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Narration Al-Qurtubi Cites",
+          "bn": "কুরতুবীর আনা একটি হাদীস"
+        },
+        "p": [
+          {
+            "en": "While discussing the second reading, al-Qurtubi cites a narration of Abu Hurayrah (RA) that al-Bukhari records in his Sahih (3010): \"The Prophet (ﷺ) said, 'Allah wonders at those people who will enter Paradise in chains.'\" It speaks of Allah's wonder in general and was not said about this verse. Heard alone, the mention of chains can be misunderstood, so the explanation al-Qurtubi passes on belongs beside it. The words tell where these people will arrive. They give no instruction to bind anyone or to force anyone.",
+            "bn": "দ্বিতীয় পাঠের আলোচনায় কুরতুবী একটি হাদীস আনেন, যা বুখারী তাঁর সহীহ গ্রন্থে এনেছেন (৩০১০)। আবু হুরায়রা (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: \"আল্লাহ এমন এক দল মানুষের ব্যাপারে বিস্মিত হয়েছেন, যারা শিকলে বাঁধা অবস্থায় জান্নাতে প্রবেশ করবে।\" (আমাদের অনুবাদ) হাদীসটি আল্লাহর বিস্ময় নিয়ে সাধারণভাবে বলা, এ আয়াত প্রসঙ্গে নয়। শুধু এটুকু শুনলে শিকলের কথাটি ভুল বোঝা হতে পারে। তাই কুরতুবী যে ব্যাখ্যা এনেছেন, তা এর পাশে রাখা দরকার। হাদীসটি জানায় এই মানুষেরা কোথায় পৌঁছাবে। কাউকে বাঁধতে বা জোর করতে এতে বলা হয়নি।"
+          },
+          {
+            "en": "Al-Qurtubi gives two explanations from al-Bayhaqi. One is that the matter is great in Allah's sight. The other is that He makes His angels wonder at His generosity and compassion, since He brought these servants to faith by way of battle and captivity in chains, and, once they believed, admitted them to Paradise. In that explanation the wonder is at His mercy, and they enter Paradise after believing. The report does not praise captivity and gives no one leave to force belief; 2:256 says there is no compulsion in religion. Another narration in which Allah wonders, at an Ansari couple and their guest, is in the reflection on 59:9.",
+            "bn": "বায়হাকী থেকে কুরতুবী দুটি ব্যাখ্যা আনেন। একটি হলো, ব্যাপারটি আল্লাহর কাছে বিরাট। অন্যটি হলো, আল্লাহ নিজের উদারতা ও দয়া দেখিয়ে ফেরেশতাদের বিস্মিত করেন। কারণ এই বান্দাদের তিনি ঈমানের পথে এনেছেন যুদ্ধ আর শিকলবন্দি দশার ভেতর দিয়ে, তারপর ঈমান আনলে তাদের জান্নাতে প্রবেশ করিয়েছেন। এ ব্যাখ্যায় বিস্ময় তাঁর দয়া নিয়ে, আর তারা জান্নাতে যায় ঈমান আনার পর। হাদীসটি বন্দিত্বের প্রশংসা করে না, কাউকে জোর করে ঈমান আনানোর অনুমতিও দেয় না। ২:২৫৬ আয়াতে আছে, দ্বীনে কোনো জবরদস্তি নেই। আরেক হাদীসে আল্লাহ বিস্মিত হয়েছেন এক আনসারী দম্পতি ও তাঁদের মেহমানের ঘটনায়। সেটি আছে ৫৯:৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mockery Beside the Wonder",
+          "bn": "বিস্ময়ের পাশে বিদ্রূপ"
+        },
+        "p": [
+          {
+            "en": "Wa yaskharun: and they mock. Al-Qurtubi reports two ways of joining it to what comes before. The wa may describe a state, so that you wondered at them while they were mocking. Or the sentence is complete at 'ajibta and a new sentence begins. What they mock is also told differently. Al-Qurtubi has what you brought, when you recite it to them, or you yourself, when you call them. At-Tabari has this Qur'an, Ibn Kathir what you tell them about the raising, and al-Baghawi your very wonder.",
+            "bn": "ওয়া ইয়াসখারূন: আর তারা বিদ্রূপ করে। আগের কথার সঙ্গে এর সম্পর্ক কুরতুবী দুইভাবে দেখান। 'ওয়া' এখানে অবস্থা বোঝাতে পারে, তখন অর্থ হয়: তারা বিদ্রূপ করছে, এমন অবস্থায় আপনি তাদের দেখে বিস্মিত হলেন। অথবা 'আজিবতা' শব্দেই কথা শেষ, তারপর নতুন বাক্য। কী নিয়ে বিদ্রূপ, তা নিয়েও নানা বর্ণনা। কুরতুবীতে আছে, আপনি যা নিয়ে এসেছেন তা পড়ে শোনালে তারা তা নিয়ে বিদ্রূপ করে, অথবা আপনি ডাকলে আপনাকে নিয়েই করে। তাবারী বলেন, এই কুরআন নিয়ে। ইবন কাসীর বলেন, পুনরুত্থান নিয়ে আপনার কথায়। বাগাভী বলেন, আপনার বিস্ময় নিয়েই।"
+          },
+          {
+            "en": "As-Sa'di and the Muyassar both call the mockery stranger than the denial. Denial alone was not enough for them, as-Sa'di says, until they added ridicule of a true word. Our own observation on that step: someone who denies may still be answering, while someone who laughs has stopped. The verse describes people who met the Prophet ﷺ in this way. It licenses nothing against any living person or community, and a neighbour with doubts or a classmate who jokes is not named in it.",
+            "bn": "সা'দী ও মুয়াসসার দুজনেই বলেন, অস্বীকারের চেয়ে বিদ্রূপ আরও বিস্ময়কর। সা'দীর কথায়, শুধু অস্বীকার করে তাদের মন ভরেনি, সত্য কথা নিয়ে ঠাট্টাও তারা যোগ করেছে। এ ধাপ নিয়ে আমাদের নিজের পর্যবেক্ষণ: যে অস্বীকার করে সে হয়তো তখনো জবাব দিচ্ছে, কিন্তু যে হেসে ওঠে সে কথাটাই থামিয়ে দিয়েছে। যারা নবী ﷺ-এর সঙ্গে এমন আচরণ করেছিল, আয়াতটি তাদের বর্ণনা। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। সংশয়ে থাকা প্রতিবেশী বা ঠাট্টা করা সহপাঠীর নাম এতে নেই।"
+          },
+          {
+            "en": "Two habits can begin here. The first is to protect wonder. Read one page slowly enough to be stopped by it, and when a verse stops you, stay there before moving on. The second is to watch the quick laugh, your own first. When a claim about Allah or the life to come sounds odd to you, ask what it says and what supports it before you smile at it. And if others laugh at what you hold dear, remember that the Prophet ﷺ met the same when he recited to people and called them.",
+            "bn": "এখান থেকে দুটি অভ্যাস শুরু করা যায়। প্রথমটি হলো বিস্ময়কে বাঁচিয়ে রাখা। একটা পৃষ্ঠা এমন ধীরে পড়ুন, যাতে তা আপনাকে থামাতে পারে। কোনো আয়াতে থেমে গেলে তাড়াহুড়া না করে সেখানেই একটু থাকুন। দ্বিতীয়টি হলো চট করে হেসে ফেলার দিকে নজর রাখা, আর তা নিজের হাসি দিয়েই শুরু। আল্লাহ বা আখিরাতের কোনো কথা অদ্ভুত ঠেকলে হাসার আগে দেখুন, কথাটা কী বলছে আর তার পক্ষে কী আছে। আর আপনার প্রিয় বিশ্বাস নিয়ে কেউ হাসলে মনে রাখুন, মানুষকে কুরআন পড়ে শোনাতে আর ডাকতে গিয়ে নবী ﷺ-ও এমন বিদ্রূপের মুখে পড়েছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "37:13": {
     "sections": [
       {

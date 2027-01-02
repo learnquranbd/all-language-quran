@@ -80499,6 +80499,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No one's ill will can hold back what Allah sends, and no one's wishing earns it; so ask Him for His mercy, and be glad when it reaches someone else.",
     "lessonBn": "আল্লাহ যা পাঠান, কারও অনিচ্ছা তা আটকাতে পারে না, আবার শুধু আশা করে কেউ তা আদায়ও করতে পারে না। তাই তাঁর কাছে রহমত চান, আর তা অন্যের কাছে পৌঁছালে খুশি হন।"
+  },
+  "37:12": {
+    "reflectionEn": "One message, and two things happen around it: wonder on one side, mockery on the other. This verse has been handed down in two recitations. In one the wonder is the Prophet's ﷺ. In the other it is said of Allah, and commentators add that it is not like human wonder. I can leave both standing and still hear what sits beside the wonder: people laughing at news they never stopped to weigh. Mockery is quick. It lets me feel I have answered something I have not even listened to. The verse describes those people and gives me no name to call anyone. So the question comes to me. When a truth I did not expect arrives, do I stop before it, or smile and move on?",
+    "reflectionBn": "বার্তা একটাই, অথচ তাকে ঘিরে ঘটে দুটো জিনিস। এক দিকে বিস্ময়, অন্য দিকে বিদ্রূপ। আয়াতটি দুই কিরাআতে আমাদের কাছে পৌঁছেছে। একটিতে বিস্ময় নবী ﷺ-এর। অন্যটিতে তা আল্লাহর শানে বলা, আর তাফসীরকাররা যোগ করেন, তা মানুষের বিস্ময়ের মতো নয়। দুটোকেই নিজের জায়গায় রেখে আমি শুনতে পারি বিস্ময়ের পাশে কী দাঁড়িয়ে আছে: একদল মানুষ এমন খবর নিয়ে হাসছে, যা তারা একবার ভেবেও দেখেনি। বিদ্রূপ করতে সময় লাগে না। যে কথা কান পেতে শুনিইনি, মনে হয় তারও জবাব দিয়ে ফেলেছি। আয়াতটি সেই মানুষদের বর্ণনা, কাউকে দাগিয়ে দেওয়ার নাম আমার হাতে তুলে দেয় না। তাই প্রশ্নটা আমার দিকেই ফেরে। অপ্রত্যাশিত কোনো সত্য সামনে এলে আমি কি থামি, নাকি একটু হেসে পাশ কাটিয়ে যাই?",
+    "pointsEn": [
+      "When did a verse of the Qur'an last make me stop in wonder, and what has dulled that since?",
+      "Which truth have I been treating as a joke so that I would not have to answer it?",
+      "When people laugh at what I believe, do I stay steady, or do I start to hide it?",
+      "Have I ever laughed at someone's sincere question about faith instead of listening to it?",
+      "When I learn that a verse is recited in more than one way, does it unsettle me, or make me want to learn?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কুরআনের কোনো আয়াত আমাকে বিস্ময়ে থামিয়ে দিয়েছিল? তারপর কিসে সেই অনুভূতি ভোঁতা হয়ে গেল?",
+      "কোন সত্যকে আমি হাসির কথা বানিয়ে রেখেছি, যাতে তার জবাব দিতে না হয়?",
+      "আমার বিশ্বাস নিয়ে লোকে হাসলে আমি কি স্থির থাকি, নাকি তা লুকাতে শুরু করি?",
+      "দ্বীন নিয়ে কারও আন্তরিক প্রশ্ন মন দিয়ে না শুনে আমি কি কখনো হেসে উড়িয়ে দিয়েছি?",
+      "কোনো আয়াত একাধিক কিরাআতে পড়া হয় জানলে আমি কি অস্থির হই, নাকি আরও শিখতে চাই?"
+    ],
+    "lessonEn": "Meet the truth with wonder and a willingness to weigh it. A laugh can push it away for a moment, but it has answered nothing.",
+    "lessonBn": "সত্য সামনে এলে বিস্ময় নিয়ে থামুন, কথাটা ভেবে দেখুন। হেসে তাকে কিছুক্ষণের জন্য দূরে সরানো যায়, কিন্তু তাতে কোনো জবাব দেওয়া হয় না।"
   }
 };
 
