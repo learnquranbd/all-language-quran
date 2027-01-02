@@ -80199,6 +80199,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not call a thing meaningless because you cannot explain it. Say honestly that you do not know, and point people to someone who does.",
     "lessonBn": "বোঝাতে পারছেন না বলে কোনো কিছুকে অর্থহীন বলবেন না। সোজাসুজি বলুন যে আপনি জানেন না, আর যিনি জানেন তাঁর পথ দেখিয়ে দিন।"
+  },
+  "7:102": {
+    "reflectionEn": "The stories of the ruined towns have just ended, and this is the line drawn under them. It could have listed their crimes again. It names something missing instead: for most of them, no covenant was found. A promise takes a moment to make; what matters is whether it is still there later. And the verse is careful. It says most, not all, so nobody is swept in by the company around them. It speaks of peoples long gone, and gives me no right to measure anyone living. What it does give me is a question about my own word. The things I promised Allah when I was frightened, or grateful, or sorry: if they were looked for today, what would be found?",
+    "reflectionBn": "ধ্বংস হয়ে যাওয়া জনপদগুলোর কাহিনি এইমাত্র শেষ হলো, আর তার নিচে টানা হলো এই শেষ দাগ। তাদের অপরাধের তালিকা আবার পড়ে শোনানো যেত। আয়াতটি বরং বলছে কী ছিল না: তাদের অধিকাংশের মধ্যে কোনো অঙ্গীকার পাওয়া যায়নি। কথা দিতে এক মুহূর্ত লাগে। আসল ব্যাপার হলো, পরে সেই কথা টিকে আছে কি না। আয়াতটি হিসাব করে কথা বলে। বলছে অধিকাংশ, সবাই নয়। আশপাশের লোকের দোষে কাউকে তাই এক কাতারে ফেলা হয়নি। বলছে বহু আগে চলে যাওয়া মানুষদের কথা, আজকের কাউকে মাপার অধিকার আমাকে দেয়নি। আমাকে দিয়েছে নিজের কথা নিয়ে একটা প্রশ্ন। ভয়ে, কৃতজ্ঞতায় বা অনুতাপে আল্লাহকে যা যা বলেছিলাম, আজ খুঁজলে তার কতটুকু পাওয়া যাবে?",
+    "pointsEn": [
+      "What did I promise Allah the last time I was truly afraid, and where is that promise now?",
+      "Is there someone still waiting for a thing I said I would do, and what stops me from doing it this week?",
+      "Do I keep my word only with people I like, or also with those who have treated me badly?",
+      "When I say that most people cannot be trusted, do I ever count myself among the most?",
+      "If I have broken a promise to Allah, have I gone back to Him with it, or only stopped thinking about it?"
+    ],
+    "pointsBn": [
+      "শেষবার সত্যিকারের ভয় পেয়ে আল্লাহকে কী কথা দিয়েছিলাম? সেই কথা এখন কোথায়?",
+      "করে দেব বলেছিলাম, এমন কোনো কাজের আশায় কি কেউ এখনো বসে আছে? এ সপ্তাহেই তা করতে আমার বাধা কোথায়?",
+      "কথা কি শুধু পছন্দের মানুষের সঙ্গেই রাখি, নাকি যারা আমার সঙ্গে খারাপ করেছে তাদের সঙ্গেও?",
+      "যখন বলি, বেশির ভাগ মানুষকে বিশ্বাস করা যায় না, তখন নিজেকে কি কখনো সেই বেশির ভাগের মধ্যে ধরি?",
+      "আল্লাহকে দেওয়া কোনো কথা ভেঙে থাকলে তা নিয়ে কি তাঁর কাছে ফিরেছি, নাকি শুধু ভাবা বন্ধ করে দিয়েছি?"
+    ],
+    "lessonEn": "A promise is measured by whether it can still be found later. Go back to one you made, to Allah or to a person, and keep it, and leave other people's promises to Allah.",
+    "lessonBn": "কথার দাম বোঝা যায় পরে, তা টিকে আছে কি না দেখে। আল্লাহকে বা কোনো মানুষকে দেওয়া একটা কথার কাছে ফিরে যান, সেটা রাখুন। আর অন্যের অঙ্গীকারের হিসাব আল্লাহর উপর ছেড়ে দিন।"
   }
 };
 

@@ -10787,6 +10787,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:102": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Towns, One Finding",
+          "bn": "জনপদের পরে একটি কথা"
+        },
+        "p": [
+          {
+            "en": "The verse is two short clauses, nine words in Arabic. Wa-ma wajadna li-aktharihim min 'ahd: and We did not find for most of them any covenant. Wa-in wajadna aktharahum la-fasiqin: and We found most of them fasiqin, gone out of obedience. The same verb stands in both clauses, and so does the word most. The first clause says what was missing, the second what was there instead. Here the general statements that began at 7:94 come to an end, and 7:103 sends Musa (AS) to Pharaoh.",
+            "bn": "আয়াতটি ছোট দুটি বাক্য, আরবিতে নয়টি শব্দ। ওয়া মা ওয়াজাদনা লিআকসারিহিম মিন আহদ: আর তাদের অধিকাংশের মধ্যে আমি কোনো অঙ্গীকার পাইনি। ওয়া ইন ওয়াজাদনা আকসারাহুম লাফাসিকীন: আর তাদের অধিকাংশকে আমি পেয়েছি ফাসিক, অর্থাৎ আনুগত্যের বাইরে চলে যাওয়া মানুষ। দুই বাক্যেই একই ক্রিয়া, আর অধিকাংশ শব্দটিও দুবার। প্রথম বাক্য জানায় কী ছিল না, দ্বিতীয়টি জানায় তার জায়গায় কী ছিল। ৭:৯৪ থেকে যে সাধারণ কথাগুলো শুরু হয়েছিল, তা এখানে এসে শেষ হয়। এরপর ৭:১০৩ আয়াতে মূসা (আঃ) প্রেরিত হন ফেরাউনের কাছে।"
+          },
+          {
+            "en": "Who are they? At-Tabari keeps to the stories just told: most of the people of these towns that We destroyed, whose news We have related to you, Muhammad. From Mujahid he reports a wider phrase, the past generations, and Ibn Kathir and al-Muyassar likewise say most of the past nations. As-Sa'di says most of the nations to whom Allah sent messengers. All of them look back in time. What those peoples denied, and why, is the subject of the reflection on 7:101. This verse turns from their denial to their word.",
+            "bn": "এই 'তারা' কারা? তাবারী সদ্য বলা কাহিনির ভেতরেই থাকেন: হে মুহাম্মাদ, যেসব জনপদ আমি ধ্বংস করেছি আর যাদের খবর আপনাকে শুনিয়েছি, তাদের অধিকাংশ লোক। মুজাহিদ থেকে তিনি আরও প্রশস্ত একটি কথা আনেন: অতীতের প্রজন্মগুলো। ইবন কাসীর ও মুয়াসসারও বলেন, অতীত জাতিগুলোর অধিকাংশ। সা'দীর কথায়, যেসব জাতির কাছে আল্লাহ রাসূল পাঠিয়েছিলেন তাদের অধিকাংশ। সবার দৃষ্টিই পেছনের দিকে। ওই মানুষগুলো কী অস্বীকার করেছিল আর কেন, তা আছে ৭:১০১ আয়াতের আলোচনায়। এ আয়াত তাদের অস্বীকার থেকে চোখ সরিয়ে তাকায় তাদের দেওয়া কথার দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Given One, Counted as None",
+          "bn": "থেকেও যেন ছিল না"
+        },
+        "p": [
+          {
+            "en": "How can people who are blamed over a covenant be said to have none? The commentators answer by explaining the word. At-Tabari reads min 'ahd as any fulfilment of what We enjoined on them: Allah's oneness, following His messengers, obeying Him, avoiding disobedience and abandoning the worship of idols. Al-Baghawi says fulfilment of the covenant. Al-Muyassar says neither trustworthiness nor fulfilment, and as-Sa'di says firmness and commitment. What was not found, then, is the keeping. The charge itself had been given to them.",
+            "bn": "অঙ্গীকার নিয়েই যাদের দোষ ধরা হচ্ছে, তাদের কোনো অঙ্গীকারই নেই, এ কথা কীভাবে হয়? তাফসীরকারেরা জবাব দেন শব্দটির ব্যাখ্যা দিয়ে। তাবারীর কাছে এখানে আহদ মানে আল্লাহ তাদের যা আদেশ করেছিলেন তা পূরণ করা: আল্লাহর একত্ব মানা, তাঁর রাসূলদের অনুসরণ, তাঁর আনুগত্য, নাফরমানি থেকে দূরে থাকা, মূর্তিপূজা ছেড়ে দেওয়া। বাগাভী বলেন, অঙ্গীকার পূরণ। মুয়াসসার বলে, আমানতদারিও না, অঙ্গীকার পূরণও না। আর সা'দীর কথায়, দৃঢ়তা ও লেগে থাকা। পাওয়া যায়নি তাহলে কথা রাখাটা। আদেশ তাদের কাছে ঠিকই দেওয়া হয়েছিল।"
+          },
+          {
+            "en": "Al-Qurtubi adds how people speak. Whoever breaks a covenant is told that he has no covenant, as if none had ever been made with him. A word given and then dropped is counted as no word at all. He also explains the small min before 'ahd. He calls it extra in grammar, yet it points to the whole kind; without it, a listener might imagine that one single covenant was meant.",
+            "bn": "কুরতুবী মানুষের মুখের ভাষা থেকে একটা কথা যোগ করেন। যে অঙ্গীকার ভাঙে তাকে বলা হয়, তার কোনো অঙ্গীকার নেই, যেন তার সঙ্গে কখনো কোনো অঙ্গীকার হয়ইনি। যে কথা দিয়ে পরে ফেলে দেওয়া হয়েছে, তার হিসাব দাঁড়ায় শূন্য। আহদ শব্দের আগে ছোট্ট 'মিন' কেন, তাও তিনি বুঝিয়ে দেন। ব্যাকরণের বিচারে একে তিনি অতিরিক্ত বলেন, তবু এটি গোটা শ্রেণিকে বোঝায়। 'মিন' না থাকলে কেউ ভেবে বসতে পারত, বুঝি নির্দিষ্ট একটিমাত্র অঙ্গীকারের কথা হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The First Day, or the Messengers",
+          "bn": "সেই প্রথম দিন, নাকি রাসূলগণ"
+        },
+        "p": [
+          {
+            "en": "Which covenant was it? One answer goes back before this life. At-Tabari reports from Ubayy ibn Ka'b (RA) that it is the pledge Allah took in the back of Adam (AS), and the report he gives from Mujahid says the same, adding that they did not fulfil it. Al-Qurtubi has this answer from Ibn 'Abbas (RA), and al-Baghawi gives it as his own gloss. Whether that day was an event or is another name for human nature is set out in the reflection on 7:172.",
+            "bn": "কোন অঙ্গীকার? একটি উত্তর চলে যায় এই জীবনেরও আগে। উবাই ইবন কা'ব (রাঃ) থেকে তাবারী বর্ণনা করেন, এ হলো সেই অঙ্গীকার যা আল্লাহ আদম (আঃ)-এর পিঠে থাকতে নিয়েছিলেন। মুজাহিদ থেকে তাঁর আনা বর্ণনাতেও একই কথা, সঙ্গে এটুকু যে তারা তা পূরণ করেনি। কুরতুবী এই উত্তর আনেন ইবন আব্বাস (রাঃ) থেকে, আর বাগাভী একে নিজের ব্যাখ্যা হিসেবেই লেখেন। সেই দিনটি কি একটি ঘটনা, নাকি মানুষের স্বভাবেরই আরেক নাম, তা বিস্তারিত আছে ৭:১৭২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "A second answer places it within this life. At-Tabari explains 'ahd here as wasiyya, a charge, and ends with a report from Ibn 'Abbas (RA): Allah destroyed the towns only because they had not kept what He charged them with. Al-Hasan, in al-Qurtubi, says it is what was enjoined on them with the prophets, to worship Allah and associate nothing with Him. As-Sa'di is close to this: the charge Allah gave to all the worlds. So the name of Ibn 'Abbas (RA) stands beside both answers, in different reports.",
+            "bn": "দ্বিতীয় উত্তর অঙ্গীকারটিকে রাখে এই জীবনের ভেতরেই। তাবারী এখানে আহদের অর্থ করেন ওসিয়ত, অর্থাৎ জোর দিয়ে দেওয়া আদেশ। শেষে তিনি ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আনেন: আল্লাহ জনপদগুলো ধ্বংস করেছেন এ কারণেই যে তাদের যা আদেশ করা হয়েছিল, তারা তা রক্ষা করেনি। কুরতুবীর কিতাবে হাসান বলেন, নবীদের মাধ্যমে তাদের যা বলা হয়েছিল সেটাই এই অঙ্গীকার: আল্লাহর ইবাদত করবে, তাঁর সঙ্গে কিছু শরিক করবে না। সা'দীর কথাও এর কাছাকাছি: সারা জগতের প্রতি আল্লাহর আদেশ। ইবন আব্বাস (রাঃ)-এর নাম তাই দুই উত্তরের পাশেই আছে, আলাদা আলাদা বর্ণনায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an adds a third from 'Abdullah ibn Mas'ud (RA): the covenant of faith, as in 19:87. Ibn Kathir joins two ideas. It is the nature Allah formed them upon, and it is what He took from them in the loins: that He is their Lord and there is no god but Him. Beside this he cites two hadiths, Muslim 2865 and the one in al-Bukhari (1385); their wording is in the reflections on 7:173 and 7:172. None of these commentaries argues here against the other answers, and this page does not choose between them.",
+            "bn": "মাআরিফুল কুরআন তৃতীয় একটি উত্তর আনে আবদুল্লাহ ইবন মাসঊদ (রাঃ) থেকে: এ হলো ঈমানের অঙ্গীকার, যেমন আছে ১৯:৮৭ আয়াতে। ইবন কাসীর দুটি কথা মিলিয়ে দেন। এ হলো সেই স্বভাব যার উপর আল্লাহ তাদের গড়েছেন, আবার এ সেই স্বীকৃতিও যা তিনি পিঠে থাকতেই তাদের কাছ থেকে নিয়েছেন: তিনিই তাদের রব, তিনি ছাড়া কোনো ইলাহ নেই। এর পাশে তিনি দুটি হাদীস আনেন, মুসলিম ২৮৬৫ আর বুখারীর একটি (১৩৮৫)। সেগুলোর ভাষ্য আছে ৭:১৭৩ ও ৭:১৭২ আয়াতের আলোচনায়। এ আয়াতে এসব তাফসীরের কোনোটিই অন্য উত্তরের বিরুদ্ধে যুক্তি তোলে না। এই লেখাও কোনো একটিকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Small Particle, Two Accounts",
+          "bn": "ছোট্ট 'ইন', দুই ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "The second clause opens with the particle in and puts a lam on its last word: wa-in wajadna aktharahum la-fasiqin. What do the two do together? At-Tabari paraphrases with a denial and an exception: We did not find most of them anything but fasiqin. Al-Baghawi and al-Muyassar word it the same way. Ibn Kathir paraphrases with emphasis instead: wa-laqad wajadna, We certainly did find most of them fasiqin.",
+            "bn": "দ্বিতীয় বাক্য শুরু হয় 'ইন' দিয়ে, আর শেষ শব্দের গায়ে বসে একটি লাম: ওয়া ইন ওয়াজাদনা আকসারাহুম লাফাসিকীন। দুটি মিলে কী অর্থ দেয়? তাবারী কথাটা বলেন না-বাচক আর ব্যতিক্রম দিয়ে: তাদের অধিকাংশকে আমি ফাসিক ছাড়া আর কিছু পাইনি। বাগাভী ও মুয়াসসারের ভাষ্যও তেমনই। ইবন কাসীর বলেন জোর দিয়ে: ওয়া লাকাদ ওয়াজাদনা, তাদের অধিকাংশকে আমি অবশ্যই ফাসিক পেয়েছি।"
+          },
+          {
+            "en": "Al-Qurtubi names the two sides of the grammar at 2:143, where the same construction stands: wa-in kanat la-kabira. Al-Farra' held that in and the lam carry the meaning of not and except. The Basrans say that it is the heavy inna made light. At-Tabari's paraphrase of our verse sits well with the first account and Ibn Kathir's with the second, though that matching is made here and not by them. On either account, what was found in most of them was fisq.",
+            "bn": "ব্যাকরণের দুই পক্ষের নাম কুরতুবী বলেন ২:১৪৩ আয়াতে। সেখানেও একই গঠন: ওয়া ইন কানাত লাকাবীরাহ। ফাররার মতে 'ইন' আর লাম মিলে অর্থ দেয় 'নয়' আর 'ছাড়া'। বসরার ব্যাকরণবিদেরা বলেন, এ আসলে ভারী 'ইন্না', হালকা করে বলা। আমাদের আয়াতে তাবারীর ভাষ্য প্রথম মতের সঙ্গে মেলে, ইবন কাসীরের ভাষ্য দ্বিতীয়টির সঙ্গে। তবে এই মিলটা এ লেখার দেখানো, তাঁদের নয়। যে মতই ধরা হোক, তাদের অধিকাংশের মধ্যে যা পাওয়া গেল তা ফিসক।"
+          },
+          {
+            "en": "And fisq is explained by the clause before it. At-Tabari: they had gone out of their Lord's obedience, leaving His covenant and His charge. Al-Baghawi: they were breakers of the covenant. So the second clause opens no new case; it says outright what the first said by absence. As-Sa'di adds what filled the gap: they followed their own desires, without guidance from Allah. The word's older picture is told at 2:27.",
+            "bn": "ফিসক কী, তা বোঝা যায় আগের বাক্য থেকেই। তাবারী বলেন, তারা রবের আনুগত্য থেকে বেরিয়ে গিয়েছিল, ছেড়ে দিয়েছিল তাঁর অঙ্গীকার ও আদেশ। বাগাভী বলেন, তারা অঙ্গীকার ভঙ্গকারী। দ্বিতীয় বাক্য তাই নতুন কোনো অভিযোগ তোলে না। প্রথমটি যা বলেছিল 'নেই' বলে, এটি তা-ই বলে সোজাসুজি। খালি জায়গাটা কী দিয়ে ভরেছিল, সা'দী তা যোগ করেন: আল্লাহর কোনো হিদায়াত ছাড়াই তারা চলেছিল নিজেদের খেয়ালখুশির পেছনে। শব্দটির ভেতরের পুরোনো ছবিটা আছে ২:২৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ayyub Found Patient, These Found Otherwise",
+          "bn": "যাঁকে পাওয়া গেল ধৈর্যশীল"
+        },
+        "p": [
+          {
+            "en": "Wajadna, We found, is a verb Allah uses elsewhere of a servant. Of Ayyub (AS) He says, inna wajadnahu sabiran, We found him patient (38:44). At-Tabari explains there that he was patient under the trial, and that it did not carry him out of obedience to Allah. In our verse most of those peoples are found outside that obedience. The pairing is this reflection's own. And finding does not mean that Allah learned something late: at-Tabari, on 2:143, says He knows all things before they come to be.",
+            "bn": "ওয়াজাদনা, আমি পেয়েছি। এই ক্রিয়া আল্লাহ অন্য জায়গায় এক বান্দার বেলায়ও বলেছেন। আইয়ুব (আঃ) সম্পর্কে তাঁর কথা, ইন্না ওয়াজাদনাহু সাবিরা: আমি তাঁকে ধৈর্যশীল পেয়েছি (৩৮:৪৪)। তাবারী সেখানে বলেন, তিনি পরীক্ষায় ধৈর্য ধরেছিলেন, সে পরীক্ষা তাঁকে আল্লাহর আনুগত্য থেকে বের করে নিতে পারেনি। আমাদের আয়াতে ওই জাতিগুলোর অধিকাংশকে পাওয়া গেল সেই আনুগত্যের বাইরে। এই দুই 'পাওয়া' পাশাপাশি রাখা এ লেখার নিজের কাজ। আর পাওয়া মানে এই নয় যে আল্লাহ কিছু দেরিতে জানলেন। ২:১৪৩ আয়াতের আলোচনায় তাবারী বলেন, সবকিছু ঘটার আগেই আল্লাহ তা জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Most of Them, Not Everyone",
+          "bn": "অধিকাংশ, কিন্তু সবাই নয়"
+        },
+        "p": [
+          {
+            "en": "Twice the verse says most. Ma'arif al-Qur'an stops at it: most of them, and not all of them. As-Sa'di also keeps an exception, the few people who did carry out His command. The stories had already shown such people: those saved with Nuh (AS) in the ship (7:64), those saved with Hud (AS) (7:72), and the group in Madyan that believed (7:87). The sentence that closes the account of the towns leaves room for every one of them.",
+            "bn": "আয়াতটি দুবার বলে অধিকাংশ। মাআরিফুল কুরআন এখানে থেমে খেয়াল করায়: তাদের অধিকাংশ, তাদের সবাই নয়। সা'দীও একটা ব্যতিক্রম রাখেন, সেই অল্প কিছু মানুষ যারা আল্লাহর আদেশ পালন করেছিল। এমন মানুষ কাহিনিগুলোতে আগেই দেখা গেছে: নৌকায় নূহ (আঃ)-এর সঙ্গে যারা বেঁচেছিল (৭:৬৪), হূদ (আঃ)-এর সঙ্গে যারা রক্ষা পেয়েছিল (৭:৭২), আর মাদইয়ানের যে দলটি ঈমান এনেছিল (৭:৮৭)। জনপদগুলোর হিসাব যে বাক্যে শেষ হচ্ছে, সে বাক্যে তাদের প্রত্যেকের জন্য জায়গা রাখা আছে।"
+          },
+          {
+            "en": "Al-Qurtubi passes on one more reading, related from Abu 'Ubayda, which draws the line elsewhere. The disbelievers themselves are of two kinds: most have neither trustworthiness nor fulfilment, and some are trustworthy in spite of their disbelief, though they are few. Here 'ahd seems to reach the ordinary word given between people. 3:75 makes a comparable distinction, between one who returns a great sum entrusted to him and one who will not return a single coin unless someone stands over him. That link is made here.",
+            "bn": "কুরতুবী আরও একটি ব্যাখ্যা পৌঁছে দেন, যা আবু উবাইদা থেকে বর্ণিত। সেখানে রেখাটা টানা হয় অন্য জায়গায়। কাফিররা নিজেরাই দুই রকম। অধিকাংশের মধ্যে আমানতদারিও নেই, কথা রাখাও নেই। আর কেউ কেউ কুফর সত্ত্বেও আমানতদার, যদিও তারা সংখ্যায় কম। এ ব্যাখ্যায় আহদ যেন মানুষে মানুষে দেওয়া সাধারণ কথাকেও ছুঁয়ে যায়। ৩:৭৫ আয়াতেও এমন একটা পার্থক্য আছে: একজন গচ্ছিত রাখা বিপুল সম্পদ ফেরত দেয়, আরেকজনের পেছনে লেগে না থাকলে সে একটিমাত্র দিনারও ফেরত দেয় না। মিলটা এ লেখার দেখানো।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes peoples of the past, and the finding in it is Allah's, who knows what each soul promised and what it kept. It licenses nothing against any living person or community. Nobody may use it to call a neighbour, a nation or the followers of another religion faithless, or to treat their word as worthless. Nor does it excuse breaking a promise made to them. We were not given that knowledge. We were told to fulfil our own covenants (17:34).",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি অতীতের জাতিগুলোর বর্ণনা দেয়। আর যিনি পেয়েছেন তিনি আল্লাহ, কে কী কথা দিয়েছিল আর কতটা রেখেছিল, তা তিনিই জানেন। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এ আয়াত দেখিয়ে কোনো প্রতিবেশী, জাতি বা অন্য ধর্মের মানুষকে বিশ্বাসঘাতক বলা যাবে না, তাদের কথাকে মূল্যহীন ভাবাও যাবে না। তাদের সঙ্গে করা অঙ্গীকার ভাঙার অজুহাতও এতে নেই। ওই জ্ঞান আমাদের দেওয়া হয়নি। আমাদের বলা হয়েছে নিজেদের অঙ্গীকার পূরণ করতে (১৭:৩৪)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turned Back Before Badr",
+          "bn": "বদরের আগে ফিরে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here brings, under this verse, a hadith about keeping one's word to people. A general narration in Sahih Muslim (1787) shows what it looks like when a covenant is found. Hudhayfa ibn al-Yaman (RA) explains in it why he was absent from Badr. It is told here as one example of a word kept, not as an explanation of this verse, nor as a ruling on every promise taken under pressure.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের নিচে মানুষকে দেওয়া কথা রাখা নিয়ে কোনো হাদীস আনে না। তবে অঙ্গীকার যেখানে পাওয়া যায়, সেখানে ছবিটা কেমন হয়, তা দেখায় সহীহ মুসলিমের একটি সাধারণ বর্ণনা (১৭৮৭)। বদরে কেন তিনি ছিলেন না, হুযাইফা ইবনুল ইয়ামান (রাঃ) সেখানে তা বলেন। কথা রাখার একটা নমুনা হিসেবেই এটি আনা হলো। এ আয়াতের ব্যাখ্যা হিসেবে নয়, চাপের মুখে নেওয়া সব প্রতিশ্রুতির বিধান হিসেবেও নয়।"
+          },
+          {
+            "en": "He said: \"Nothing kept me from being present at Badr except that I set out, I and my father Husayl, and the disbelievers of Quraysh seized us. They said: You are making for Muhammad. We said: We are not making for him; we are making only for Madinah. So they took from us Allah's covenant and His pledge that we would turn away to Madinah and not fight beside him. We came to the Messenger of Allah ﷺ and told him the news, and he said: Turn away, both of you. We will keep their covenant with them, and we seek Allah's help against them.\" (our translation)",
+            "bn": "তিনি বলেন: \"বদরে উপস্থিত থাকতে আমাকে আর কিছুই বাধা দেয়নি, শুধু এটুকু যে আমি ও আমার বাবা হুসাইল বের হয়েছিলাম, তখন কুরাইশের কাফিররা আমাদের ধরে ফেলল। তারা বলল: তোমরা মুহাম্মাদের কাছে যেতে চাও। আমরা বললাম: আমরা তাঁর কাছে যেতে চাই না, আমরা শুধু মদীনায় যেতে চাই। তখন তারা আমাদের কাছ থেকে আল্লাহর অঙ্গীকার ও তাঁর প্রতিশ্রুতি নিল যে আমরা মদীনায় ফিরে যাব, তাঁর সঙ্গে থেকে যুদ্ধ করব না। আমরা রাসূলুল্লাহ ﷺ-এর কাছে এসে তাঁকে ঘটনাটা জানালাম। তিনি বললেন: তোমরা দুজন ফিরে যাও। আমরা তাদের সঙ্গে করা অঙ্গীকার পূরণ করব, আর তাদের বিরুদ্ধে আল্লাহর সাহায্য চাইব।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Look at where that word was given. Opponents took it, from two men they had seized, with a battle ahead. The report does not show the Prophet ﷺ asking whether Quraysh deserved it. He sends the two away and turns to Allah for the help he is giving up in men. With most of those earlier peoples no covenant was found. Here one is found, at a cost, where breaking it would have been easy to defend.",
+            "bn": "কথাটা কোথায় দেওয়া হয়েছিল, খেয়াল করুন। নিয়েছিল প্রতিপক্ষ, নিজেদের হাতে ধরা পড়া দুজন মানুষের কাছ থেকে, সামনে তখন যুদ্ধ। কুরাইশ এর যোগ্য কি না, রাসূলুল্লাহ ﷺ এমন প্রশ্ন তুলেছেন বলে বর্ণনায় নেই। তিনি দুজনকে ফিরিয়ে দেন। লোকবলে যে সাহায্য ছেড়ে দিলেন, তা চাইলেন আল্লাহর কাছে। আগের ওই জাতিগুলোর অধিকাংশের মধ্যে কোনো অঙ্গীকার পাওয়া যায়নি। এখানে একটি পাওয়া গেল, দাম দিয়ে, এমন জায়গায় যেখানে ভাঙলে অজুহাতের অভাব হতো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said in Fear, Lost in Ease",
+          "bn": "ভয়ে বলা, স্বস্তিতে হারানো"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an brings the verse close to home. Nearly every person caught in distress, it says, however sinful, turns to Allah and promises, aloud or in the heart, to obey Him if the trouble is lifted; once out of it, people sink back into their desires with no regard for that covenant. Some do not turn to Him even in distress, and others keep their promise, and that is how it explains the word most. The travellers of 10:22 and 10:23, sincere in the storm and unjust on land, are the same picture in the Qur'an's own words.",
+            "bn": "মাআরিফুল কুরআন আয়াতটিকে নিয়ে আসে আমাদের ঘরের কাছে। তার ভাষ্যে, বিপদে আটকা পড়লে প্রায় প্রতিটি মানুষ, সে যত গুনাহগারই হোক, আল্লাহর দিকে ফেরে। মুখে বা মনে মনে কথা দেয়, বিপদ কাটলে তাঁর আনুগত্য করবে। তারপর বিপদ কেটে গেলে নিজের খেয়ালখুশিতে ডুবে যায়, সেই অঙ্গীকারের পরোয়া থাকে না। কেউ কেউ বিপদেও আল্লাহর দিকে ফেরে না, আবার কেউ কেউ কথা রাখে। অধিকাংশ শব্দটির ব্যাখ্যা সে এভাবেই দেয়। ১০:২২ ও ১০:২৩ আয়াতের যাত্রীরা, ঝড়ের মধ্যে একনিষ্ঠ আর ডাঙায় উঠে সীমালঙ্ঘনকারী, কুরআনের নিজের ভাষায় এই একই ছবি।"
+          },
+          {
+            "en": "Whoever recognises himself there should know another general narration. In Sahih Muslim (187), from Ibn Mas'ud (RA), the Prophet ﷺ tells of the last man to enter Paradise. He keeps promising his Lord that he will ask for nothing more, and he keeps asking. His Lord reminds him of the promise, and excuses him, because He sees what the man cannot bear to go without. In the end the man is offered the world and its like with it. This is no permission to break one's word. It shows a man who failed his promises and still turned to no one else.",
+            "bn": "এ ছবিতে যে নিজেকে চিনতে পারে, তার আরেকটি সাধারণ বর্ণনাও জানা থাকা দরকার। সহীহ মুসলিমে (১৮৭) ইবন মাসঊদ (রাঃ) থেকে বর্ণিত, নবী ﷺ জান্নাতে প্রবেশকারী শেষ মানুষটির কথা শোনান। সে বারবার রবকে কথা দেয়, আর কিছু চাইবে না। তারপর আবার চায়। রব তাকে সেই কথা মনে করিয়ে দেন, আবার ছাড়ও দেন, কারণ তিনি দেখেন, মানুষটা কী সামনে রেখে সবর করতে পারছে না। শেষে তাকে দেওয়ার কথা বলা হয় গোটা দুনিয়া, সঙ্গে তার সমান আরও। কথা ভাঙার অনুমতি এটা নয়। এ এমন একজনের ছবি, যে কথা রাখতে পারেনি, তবু অন্য কারও দিকে ফেরেনি।"
+          },
+          {
+            "en": "So begin with what can still be recovered. Name one promise you made to Allah in a hospital corridor, before an examination or after a sin, and do the first part of it today, however late. Then name one you made to a person: return the call, pay the sum, or say honestly that you cannot. The firmness and commitment as-Sa'di found missing are mostly small acts of keeping, repeated.",
+            "bn": "তাই শুরু করুন সেখান থেকে, যা এখনো ফিরিয়ে আনা যায়। হাসপাতালের বারান্দায়, পরীক্ষার আগে বা কোনো গুনাহের পরে আল্লাহকে দেওয়া একটা কথা মনে করুন। যত দেরিই হোক, তার প্রথম অংশটুকু আজ করুন। তারপর মনে করুন কোনো মানুষকে দেওয়া একটা কথা: ফোনটা করুন, টাকাটা দিন, না পারলে সৎভাবে বলুন যে পারছেন না। সা'দী যে দৃঢ়তা আর লেগে থাকার অভাবের কথা বলেন, জীবনে তা আসলে ছোট ছোট কথা রাখা, বারবার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If My Word Were Looked For",
+          "bn": "আমার দেওয়া কথা খুঁজলে"
+        },
+        "p": [
+          {
+            "en": "Somewhere between those peoples and the men of 33:23, true to what they promised Allah, stands the reader. If my word were looked for today, with Allah and with people, what would be there? Which promise have I dropped so quietly that I now speak as if I had never made it? A short prayer, composed here and not narrated: O Allah, You know what I promised and what I kept. Forgive what I broke, help me mend what I can, and let me be found among those who kept their word.",
+            "bn": "একদিকে ওই জাতিগুলো, অন্যদিকে ৩৩:২৩ আয়াতের সেই মানুষেরা, যারা আল্লাহকে দেওয়া কথায় সত্য ছিলেন। পাঠক দাঁড়িয়ে আছেন এ দুয়ের মাঝে কোথাও। আল্লাহর কাছে আর মানুষের কাছে আমার দেওয়া কথা আজ খুঁজলে কী পাওয়া যাবে? কোন কথাটা এত চুপচাপ ফেলে দিয়েছি যে এখন এমনভাবে চলি, যেন কখনো দিইইনি? ছোট একটা দোয়া, এখানেই লেখা, বর্ণিত কোনো দোয়া নয়: হে আল্লাহ, কী কথা দিয়েছিলাম আর কতটা রেখেছি, তা আপনি জানেন। যা ভেঙেছি তা মাফ করুন, যা জোড়া লাগানো যায় তা জোড়া লাগাতে সাহায্য করুন, আর আমাকে তাদের মধ্যে রাখুন যারা কথা রেখেছে।"
+          }
+        ]
+      }
+    ]
+  },
   "7:104": {
     "sections": [
       {
