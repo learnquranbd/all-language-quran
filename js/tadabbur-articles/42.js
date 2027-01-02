@@ -4611,6 +4611,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "42:44": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Turn After Pardon",
+          "bn": "ক্ষমার পরেই কথার মোড়"
+        },
+        "p": [
+          {
+            "en": "Wa man yudlili llahu fa-ma lahu min waliyyin min ba'dih: and whoever Allah sends astray, for him there is no protector after Him, or after that. Wa tara z-zalimina lamma ra'awu l-'adhaba yaquluna hal ila maraddin min sabil: and you will see the wrongdoers, when they see the punishment, saying, is there any way to return, or to turn it back? The verse before, 42:43, praised whoever is patient and forgives. At-Tantawi marks the turn. After the believers, their noble qualities and their reward, the speech comes to the wrongdoers, and then to a command to answer the call of truth before the Day of Reckoning.",
+            "bn": "ওয়া মাই ইউদলিলিল্লাহু ফামা লাহূ মিন ওয়ালিয়্যিম মিম বা'দিহ: আর আল্লাহ যাকে পথভ্রষ্ট করেন, তাঁর পরে, বা এর পরে, তার কোনো অভিভাবক নেই। ওয়া তারায যালিমীনা লাম্মা রাআউল আযাবা ইয়াকূলূনা হাল ইলা মারাদ্দিম মিন সাবীল: আর আপনি যালিমদের দেখবেন, শাস্তি দেখে তারা বলছে, ফিরে যাওয়ার, বা একে ফেরানোর, কোনো পথ আছে কি? আগের আয়াত ৪২:৪৩ প্রশংসা করেছিল তার, যে ধৈর্য ধরে ও ক্ষমা করে। কথার এই মোড়টা তানতাবী ধরিয়ে দেন। মুমিনদের কথা, তাদের সুন্দর গুণ আর পুরস্কারের কথা শেষ হল। এবার এল যালিমদের কথা, আর তারপর হিসাবের দিন আসার আগেই সত্যের ডাকে সাড়া দেওয়ার আদেশ।"
+          },
+          {
+            "en": "Two commentators look for the sentence this one is joined to. Al-Alusi ties it to the end of 42:42, those will have a painful punishment, and takes the praise of patience in between as an aside. Whoever, in his reading, either stands for the wrongdoer of that verse or is left general so as to take him in first of all. Ibn 'Ashur also joins it to 42:42. He then hears the second half of our verse opening out what had been said briefly before it: in 42:35, that those who dispute Allah's signs have no place of escape, and in this verse's own first clause.",
+            "bn": "বাক্যটি আগের কোন কথার সঙ্গে জোড়া, দুজন তাফসীরকার তা খুঁজে দেখেন। আলূসী একে জোড়েন ৪২:৪২ আয়াতের শেষ কথার সঙ্গে: তাদের জন্য আছে যন্ত্রণাদায়ক শাস্তি। মাঝখানে ধৈর্যের যে প্রশংসা, তাঁর কাছে সেটা প্রসঙ্গক্রমে বলা কথা। তাঁর পাঠে 'যাকে' বলতে হয় ওই আয়াতের যালিমকেই বোঝানো হয়েছে, নয়তো কথাটা সাধারণ রাখা হয়েছে, যাতে সবার আগে সে-ই এর মধ্যে পড়ে। ইবন আশূরও একে ৪২:৪২ আয়াতের সঙ্গে জোড়েন। তাঁর মতে আয়াতের দ্বিতীয় অংশ আগে সংক্ষেপে বলা দুটি কথা খুলে বলছে। একটি ৪২:৩৫ আয়াতের কথা, আল্লাহর নিদর্শন নিয়ে যারা তর্ক করে তাদের পালানোর জায়গা নেই। অন্যটি এ আয়াতেরই প্রথম বাক্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Guardian Would Do",
+          "bn": "অভিভাবক থাকলে কী করতেন"
+        },
+        "p": [
+          {
+            "en": "What would a wali, a guardian or protector, have done for such a person? At-Tabari answers: take charge of him, guide him to the right way and set him straight. As-Sa'di says much the same, to take charge of his affair and guide him. Al-Baghawi gives the guardian two tasks, to see to his guidance and to keep Allah's punishment from him. Az-Zamakhshari and al-Baydawi have a helper to take charge of him. In several of these glosses the missing guardian is first of all a guide.",
+            "bn": "এমন মানুষের জন্য একজন ওয়ালী, মানে অভিভাবক, কী করতে পারতেন? তাবারীর উত্তর: তার দায়িত্ব নিতেন, তাকে সঠিক পথ দেখাতেন, সোজা রাখতেন। সা'দীর কথাও প্রায় এক: তার বিষয়টা হাতে নিতেন আর তাকে পথ দেখাতেন। বাগাভী অভিভাবকের দুটি কাজের কথা বলেন, তার হেদায়েতের ভার নেওয়া আর তাকে আল্লাহর শাস্তি থেকে বাঁচানো। যামাখশারী ও বায়যাবী বলেন সাহায্যকারীর কথা, যে তার দায়িত্ব নেবে। এসব ব্যাখ্যার বেশ কয়েকটিতে অনুপস্থিত অভিভাবক সবার আগে একজন পথপ্রদর্শক।"
+          },
+          {
+            "en": "Ibn Kathir and Ibn 'Ashur both set 18:17 beside the verse, where whoever is sent astray finds no wali murshid, no guardian who guides aright. That is the particular kind of guardianship meant at first, Ibn 'Ashur says. Then he hears more in it. It belongs to a guardian to benefit those in his charge, by directing them and by pulling them out of trouble. To say that there is no guardian is to hint that every means of rescue is missing, from the straying itself and from what comes after it.",
+            "bn": "ইবন কাসীর ও ইবন আশূর দুজনেই আয়াতটির পাশে রাখেন ১৮:১৭। সেখানে পথভ্রষ্ট ব্যক্তি কোনো ওয়ালী মুরশিদ পায় না, মানে সঠিক পথ দেখানোর মতো অভিভাবক পায় না। ইবন আশূর বলেন, এখানে প্রথমত এই বিশেষ অভিভাবকত্বই উদ্দেশ্য। এরপর তিনি কথাটার ভেতরে আরও কিছু শোনেন। অভিভাবকের কাজই হল তার দায়িত্বে থাকা মানুষের উপকার করা, তাকে দিশা দেওয়া, বিপদ থেকে টেনে তোলা। তাই অভিভাবক নেই বললে ইঙ্গিতে বলা হয়, উদ্ধারের কোনো উপায়ই নেই, না ভ্রষ্টতা থেকে, না তার পরিণাম থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Ends for One Pronoun",
+          "bn": "এক সর্বনাম, দুই গন্তব্য"
+        },
+        "p": [
+          {
+            "en": "Min ba'dihi, after Him or after it, ends in a small pronoun. After whom, or after what? Ibn 'Ashur refers it to Allah's name and explains ba'd, after, as carrying the sense of besides. He compares 45:23, where it is asked who will guide such a person after Allah. Heard this way, the line says that no one but Allah could be that person's guide.",
+            "bn": "মিম বা'দিহি শেষ হয়েছে ছোট্ট একটি সর্বনাম দিয়ে। কার পরে, নাকি কীসের পরে? ইবন আশূর সর্বনামটি ফেরান আল্লাহর নামের দিকে। বা'দ শব্দের মূল অর্থ পরে, কিন্তু তাঁর মতে এখানে তা এসেছে 'ছাড়া' অর্থে। তুলনা হিসেবে তিনি আনেন ৪৫:২৩, যেখানে প্রশ্ন করা হয়েছে, আল্লাহর পরে কে তাকে পথ দেখাবে? এভাবে শুনলে কথাটা দাঁড়ায়, আল্লাহ ছাড়া আর কেউ তার পথপ্রদর্শক হতে পারে না।"
+          },
+          {
+            "en": "At-Tantawi also gives Allah first, then reports, under it is said, that the pronoun goes back to the forsaking understood from the verb. Al-Alusi gives the same two, and notes that with the first a word has to be supplied: after Allah has forsaken him. At-Tabari, al-Baghawi and ar-Razi spell it out as after Allah's sending him astray. One reading asks who else there is. The other asks what is left once that has happened. This page keeps both.",
+            "bn": "তানতাবীও প্রথমে আল্লাহর কথাই বলেন। তারপর 'বলা হয়' বলে আরেকটি মত আনেন: সর্বনামটি ফিরেছে ক্রিয়ার ভেতরে থাকা খিযলানের দিকে, মানে আল্লাহর সাহায্য তুলে নেওয়ার দিকে। আলূসীও এই দুটি মত দেন। তাঁর মতে প্রথমটি নিলে একটি শব্দ ধরে নিতে হয়: আল্লাহ তাকে সাহায্যহীন ছেড়ে দেওয়ার পর। তাবারী, বাগাভী ও রাযী খুলে বলেন, আল্লাহ তাকে পথভ্রষ্ট করার পর। এক পাঠের প্রশ্ন, আর কে আছে? অন্য পাঠের প্রশ্ন, এরপর আর কী বাকি থাকে? এখানে দুটিই রাখা হল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forsaken, and Because of What",
+          "bn": "সাহায্য উঠে যায় কেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses the verb as khadhalahu: Allah forsook him, leaving him without help towards right direction. Al-Qurtubi, az-Zamakhshari and at-Tantawi use the same verb. Three commentators add a cause, and it lies on the human side. As-Sa'di and al-Muyassar write: because of his wrongdoing. At-Tantawi says: because of his swerving, and his preferring error to right direction. Al-Qurtubi describes the person. He turned away from the Prophet ﷺ in what he was called to, faith in Allah and al-mawadda fi l-qurba, the affection named in 42:23. He did not believe him about the resurrection, or that the enjoyment of this world is little.",
+            "bn": "তাবারী ক্রিয়াটির অর্থ করেন খাযালাহু: আল্লাহ তাকে ছেড়ে দিয়েছেন, সঠিক দিশা পাওয়ার সাহায্য আর দেননি। কুরতুবী, যামাখশারী ও তানতাবীও একই ক্রিয়া আনেন। তিনজন তাফসীরকার এর কারণও বলেন, আর সে কারণ মানুষের দিকেই। সা'দী ও মুয়াসসার লেখেন: তার যুলুমের কারণে। তানতাবী বলেন: তার বেঁকে যাওয়ার কারণে, আর হেদায়েতের বদলে ভ্রান্তিকে বেছে নেওয়ার কারণে। কুরতুবী মানুষটির পরিচয় দেন। নবী ﷺ তাকে ডেকেছিলেন আল্লাহর প্রতি ঈমানের দিকে আর আল-মাওয়াদ্দাতা ফিল কুরবার দিকে, যে ভালোবাসার কথা আছে ৪২:২৩ আয়াতে। সে মুখ ফিরিয়ে নিয়েছে। পুনরুত্থানের কথায় সে তাঁকে বিশ্বাস করেনি, দুনিয়ার ভোগ যে সামান্য, সে কথাতেও না।"
+          },
+          {
+            "en": "The person al-Qurtubi describes was called first, and refused. Ibn 'Ashur makes the calling explicit: Allah invited people to guidance through His messengers and His laws, and he cites 10:25, Allah calls to the home of peace and guides whom He wills to a straight path. How His will and a person's own choice meet is a question the reflection on 42:46 leaves open, and this one does too. One thing can be said simply. None of the commentaries read here tells a reader to conclude that he himself is the one meant.",
+            "bn": "কুরতুবী যার কথা বলছেন, তাকে আগে ডাকা হয়েছিল, তারপর সে ফিরিয়ে দিয়েছে। এই ডাকের কথা ইবন আশূর স্পষ্ট করেই বলেন: আল্লাহ তাঁর রাসূলদের ও শরীআতের মাধ্যমে মানুষকে হেদায়েতের দিকে ডেকেছেন। দলিল হিসেবে তিনি আনেন ১০:২৫, আল্লাহ শান্তির ঘরের দিকে ডাকেন, আর যাকে চান সরল পথ দেখান। আল্লাহর ইচ্ছা আর মানুষের নিজের বেছে নেওয়া কোথায় গিয়ে মেলে, ৪২:৪৬ আয়াতের আলোচনা সে প্রশ্ন খোলা রেখেছে, এখানেও তা খোলা থাকল। তবে একটা কথা সোজাসুজি বলা যায়। এখানে পড়া কোনো তাফসীরই পাঠককে বলে না যে, ধরে নিন আয়াতটা আপনাকে নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Eyes Are Called On",
+          "bn": "কার চোখকে ডাকা হচ্ছে"
+        },
+        "p": [
+          {
+            "en": "Wa tara, and you will see. Who is spoken to? At-Tabari supplies the name, O Muhammad, and al-Muyassar has O Messenger. At-Tantawi hears any person of understanding. Ibn 'Ashur allows two answers. The words may be addressed to no one in particular, because the state of these people will be so plain that no single viewer has it to himself. Or they may be addressed to the Prophet ﷺ, to console him for the denial he had met from them.",
+            "bn": "ওয়া তারা, আর আপনি দেখবেন। কাকে বলা হচ্ছে? তাবারী নামটাই বসিয়ে দেন, হে মুহাম্মাদ। মুয়াসসারে আছে, হে রাসূল। তানতাবীর কাছে কথাটা বিবেকবান যে কোনো মানুষকে বলা। ইবন আশূর দুটি উত্তরের সুযোগ রাখেন। হতে পারে নির্দিষ্ট কাউকে বলা হয়নি, কারণ এদের অবস্থা সেদিন এতই প্রকাশ্য হবে যে তা কোনো একজনের একার দেখার বিষয় থাকবে না। আবার হতে পারে কথাটা নবী ﷺ-কে বলা, এদের কাছ থেকে তিনি যে অস্বীকৃতি পেয়েছেন, তার জন্য তাঁকে সান্ত্বনা দিতে।"
+          },
+          {
+            "en": "Why does the verse not simply say, and the wrongdoers will say? Ibn 'Ashur asks this too. Telling their state comes first, he answers, and causing wonder at it second, and you will see is there so that people take a lesson from it. As-Sa'di calls the sight dreadful and hard, with great remorse showing on them and grief over what they had done before. Nothing in these comments invites anyone to enjoy the scene.",
+            "bn": "আয়াতটি সরাসরি কেন বলল না, যালিমরা বলবে? ইবন আশূর এ দিকটাও ধরেন। তাঁর কথায়, প্রথম উদ্দেশ্য এদের অবস্থা জানানো, দ্বিতীয় উদ্দেশ্য তা দেখে বিস্ময় জাগানো। আর 'আপনি দেখবেন' বলা হয়েছে, যাতে মানুষ এদের অবস্থা থেকে শিক্ষা নেয়। সা'দী দৃশ্যটিকে বলেন ভয়াবহ ও কঠিন। এদের চেহারায় ফুটে ওঠে গভীর অনুতাপ, আর আগে যা করে এসেছে তার জন্য দুঃখ। এসব ব্যাখ্যার কোথাও দৃশ্যটা উপভোগ করার ডাক নেই।"
+          },
+          {
+            "en": "And who are the wrongdoers? At-Tabari, al-Qurtubi and al-Muyassar say the disbelievers. Ibn Kathir says those who associate partners with Allah, and ash-Shawkani adds that they deny the resurrection. The same root was used two verses earlier of those who wrong people and overstep on the earth, and al-Alusi's way of joining the verses keeps that oppressor in view. This page therefore hears the word twice: as a name for a state of disbelief, and as a reminder of harm done to others.",
+            "bn": "আর এই যালিম কারা? তাবারী, কুরতুবী ও মুয়াসসার বলেন, কাফিররা। ইবন কাসীর বলেন, যারা আল্লাহর সঙ্গে শরিক করে। শাওকানী যোগ করেন, যারা পুনরুত্থান অস্বীকার করে। দুই আয়াত আগে এই একই ধাতু এসেছে তাদের জন্য, যারা মানুষের উপর যুলুম করে আর যমীনে সীমা ছাড়িয়ে যায়। আলূসী যেভাবে আয়াতগুলো জোড়েন, তাতে সেই অত্যাচারীও চোখের সামনে থেকে যায়। আমাদের কানে তাই শব্দটা দুভাবে বাজে: কুফরের অবস্থার নাম হিসেবে, আবার মানুষের উপর করা অন্যায়ের কথা মনে করিয়ে দেওয়া হিসেবেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Yet Seen, Already Certain",
+          "bn": "এখনো আসেনি, তবু নিশ্চিত"
+        },
+        "p": [
+          {
+            "en": "Lamma ra'aw, when they saw: the verb is past, though the sight still lies ahead. Al-Baydawi and al-Alusi give the reason briefly: it marks the thing as certain. Ibn 'Ashur explains more fully. What is to come is likened to what has passed because it is just as sure to happen, and you will see, standing beside it, shows that the future is meant. So the reader is told of it as something settled, while still living on the near side of it.",
+            "bn": "লাম্মা রাআউ, যখন তারা দেখল। ক্রিয়াটি অতীতের, অথচ দেখাটা এখনো সামনে। বায়যাবী ও আলূসী সংক্ষেপে কারণ বলেন: ঘটনাটা যে নিশ্চিত, এতে তা-ই বোঝানো হয়েছে। ইবন আশূর আরেকটু খুলে বলেন। যা আসছে, তাকে যা ঘটে গেছে তার মতো করে বলা হয়েছে, কারণ তা ঘটা ততটাই নিশ্চিত। আর পাশেই থাকা 'আপনি দেখবেন' কথাটা বুঝিয়ে দেয় যে ভবিষ্যৎই উদ্দেশ্য। পাঠক তাই শোনেন স্থির হয়ে যাওয়া এক ঘটনার কথা, অথচ তিনি নিজে এখনো তার এপারেই আছেন।"
+          },
+          {
+            "en": "When does the sight come? At-Tabari, Ibn Kathir, al-Baghawi, al-Muyassar and at-Tantawi say on the Day of Resurrection. Al-Qurtubi explains the punishment as Jahannam, then records, under it is said, that they saw it at death. Ash-Shawkani has a similar pair. The plea of a dying person is the subject of the reflection on 23:99. Whoever is grieving for someone need not place them in this scene, for the verse does not say what any particular person saw.",
+            "bn": "দেখাটা কখন? তাবারী, ইবন কাসীর, বাগাভী, মুয়াসসার ও তানতাবী বলেন, কিয়ামতের দিন। কুরতুবী শাস্তির ব্যাখ্যা করেন জাহান্নাম, তারপর 'বলা হয়' বলে আরেকটি মত আনেন: তারা তা দেখেছে মৃত্যুর সময়। শাওকানীর কাছেও এমন দুটি মত আছে। মৃত্যুপথযাত্রীর আকুতির কথা আছে ২৩:৯৯ আয়াতের আলোচনায়। প্রিয়জন হারিয়ে যিনি শোকে আছেন, তাঁর এ দৃশ্যে সেই মানুষটিকে বসানোর দরকার নেই। নির্দিষ্ট কোনো মানুষ কী দেখেছে, আয়াতটি তা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Maradd May Mean",
+          "bn": "মারাদ্দ শব্দের দুই অর্থ"
+        },
+        "p": [
+          {
+            "en": "Hal ila maraddin min sabil. Maradd is a noun from radd, sending back. As-Suddi, in at-Tabari's report, completes the question: to the world. Ibn Kathir, al-Baghawi, al-Qurtubi and most of the others read it so, and as-Sa'di widens sabil to any road or device by which they might return. Ibn 'Ashur and al-Alusi allow a second sense beside the first: pushing back. Is there any way to turn this punishment from us? Ibn 'Ashur compares 52:7 and 52:8, where the punishment of your Lord will surely fall and nothing can repel it.",
+            "bn": "হাল ইলা মারাদ্দিম মিন সাবীল। মারাদ্দ এসেছে রাদ্দ থেকে, যার অর্থ ফেরত পাঠানো। তাবারীর বর্ণনায় সুদ্দী প্রশ্নটা পূর্ণ করেন: দুনিয়ার দিকে। ইবন কাসীর, বাগাভী, কুরতুবী আর বাকিদের বেশির ভাগই এভাবে পড়েন। সা'দী সাবীল শব্দকে আরও ছড়িয়ে দেন: ফিরে যাওয়ার যে কোনো পথ বা কৌশল। ইবন আশূর ও আলূসী এর পাশে দ্বিতীয় একটি অর্থেরও সুযোগ রাখেন, ঠেকিয়ে দেওয়া। তখন প্রশ্নটা হয়, এই শাস্তি আমাদের থেকে সরানোর কোনো পথ আছে কি? ইবন আশূর তুলনা করেন ৫২:৭ ও ৫২:৮ আয়াতের সঙ্গে: আপনার রবের শাস্তি অবশ্যই আসবে, তা ঠেকানোর কেউ নেই।"
+          },
+          {
+            "en": "Is it a request at all? At-Tabari hears one, spoken to their Lord: have we, O Lord, any way? Ibn 'Ashur hears the question word hal as a denial, and points to the extra min before sabil, which Arabic uses after a negative. On his reading they are saying, in the form of a question, that there is no way. Al-Alusi notes that both nouns are left indefinite for emphasis. As this page hears it, any return would do for them, by any road. In 40:11 nearly the same question asks for a way out; the reflection there takes it up.",
+            "bn": "এটা কি আদৌ কোনো আবেদন? তাবারীর কানে আবেদনই, রবের কাছে: হে রব, আমাদের কি কোনো পথ আছে? ইবন আশূর 'হাল' শব্দটিকে শোনেন অস্বীকার হিসেবে। তিনি দেখান, সাবীলের আগে একটি বাড়তি 'মিন' এসেছে, আরবিতে যা না-বোধক কথার পরে বসে। তাঁর পাঠে তারা প্রশ্নের ভঙ্গিতে আসলে বলছে, কোনো পথ নেই। আলূসী খেয়াল করেন, দুটি বিশেষ্যই অনির্দিষ্ট রাখা হয়েছে কথাটায় জোর দিতে। আমাদের কানে কথাটা এমন শোনায়: যে কোনো ফেরা হলেই তাদের চলে, যে কোনো পথে। ৪০:১১ আয়াতে প্রায় একই প্রশ্ন আসে বেরিয়ে যাওয়ার পথ নিয়ে, সে আলোচনা সেখানে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Amends Out of Season",
+          "bn": "শোধরানোর মৌসুম পেরিয়ে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets 32:12 beside the verse, where the guilty hang their heads before their Lord and say that now they have seen and heard. His comment is brief: these wretched ones, al-masakin, asked to make amends at a time that is not the time for amends. To our ear there is pity in the word he chose. As-Sa'di calls it a request for something impossible. Al-Qurtubi and al-Muyassar add that they are not answered.",
+            "bn": "তাবারী আয়াতটির পাশে রাখেন ৩২:১২। সেখানে অপরাধীরা রবের সামনে মাথা নিচু করে বলে, এবার আমরা দেখলাম, শুনলাম। তাঁর মন্তব্য ছোট: এই মিসকীনরা নিজেদের শোধরানোর সুযোগ চাইল এমন সময়ে, যা শোধরানোর সময় নয়। তাঁর বেছে নেওয়া মিসকীন শব্দে আমাদের কানে একটু মায়াই বাজে। সা'দী বলেন, এটা অসম্ভব জিনিস চাওয়া। কুরতুবী ও মুয়াসসার জানান, তাদের এই চাওয়া কবুল করা হয় না।"
+          },
+          {
+            "en": "What would they do with a return? Act in obedience to Allah, say al-Qurtubi and al-Muyassar. Believe and do good, says al-Alusi. Do other than what we used to do, say as-Sa'di and at-Tantawi, close to the plea of 35:37. Ibn Kathir reads on to 6:27 and 6:28, where such a promise is not taken as true; the reflection on 6:28 explains why. Nothing on that list, this page would add, needs a second life. Faith, obedience and one changed habit are open to anyone who is alive today.",
+            "bn": "ফিরতে পারলে তারা কী করত? কুরতুবী ও মুয়াসসার বলেন, আল্লাহর আনুগত্যে আমল করত। আলূসী বলেন, ঈমান আনত আর নেক কাজ করত। সা'দী ও তানতাবীর ভাষায়, আগে যা করতাম তার বদলে অন্য কিছু করতাম। ৩৫:৩৭ আয়াতের আকুতিও এর কাছাকাছি। ইবন কাসীর এখান থেকে যান ৬:২৭ ও ৬:২৮ আয়াতে, যেখানে এমন প্রতিশ্রুতিকে সত্য বলে ধরা হয়নি। কেন হয়নি, তা আছে ৬:২৮ আয়াতের আলোচনায়। আমরা শুধু এটুকু যোগ করি: এই তালিকার কোনো কিছুর জন্যই দ্বিতীয় জীবন লাগে না। ঈমান, আনুগত্য, একটা অভ্যাস বদলানো, আজ যে বেঁচে আছে তার জন্য সবই খোলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Someone Who Feels Lost",
+          "bn": "নিজেকে হারানো মনে হলে"
+        },
+        "p": [
+          {
+            "en": "Someone may read the opening words and fear that they have been written about him. The verse does not tell him so, and he has no way of knowing it. The people in it have already seen the punishment; he has not. This same surah says that Allah accepts repentance from His servants, in 42:25, and that He guides to Himself whoever turns back to Him, in 42:13. In 42:47 it calls out: respond to your Lord before a Day comes. If the fear of being astray makes a person ask for guidance, the fear has done him good.",
+            "bn": "প্রথম কথাগুলো পড়ে কারও ভয় হতে পারে, এ বুঝি আমাকে নিয়েই লেখা। আয়াতটি তাকে এমন কথা বলে না, আর তার নিজেরও তা জানার উপায় নেই। আয়াতের মানুষগুলো শাস্তি দেখে ফেলেছে, সে দেখেনি। এই সূরাই ৪২:২৫ আয়াতে বলে, আল্লাহ তাঁর বান্দাদের তওবা কবুল করেন। ৪২:১৩ আয়াতে বলে, যে তাঁর দিকে ফেরে, তিনি তাকে নিজের দিকে পথ দেখান। আর ৪২:৪৭ ডাক দেয়: সেই দিন আসার আগেই তোমাদের রবের ডাকে সাড়া দাও। পথ হারানোর ভয় যদি কাউকে হেদায়েত চাইতে শেখায়, তবে সে ভয় তার উপকারই করেছে।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. Two general narrations in Sahih Muslim, not tied to it, speak to the same fear. In one (2577), from Abu Dharr (RA), Allah tells His servants that all of them are astray except those He has guided, and that they should ask Him for guidance and He will guide them; the reflection on 10:44 gives the words. In the other (2759), from Abu Musa (RA), Allah holds out His hand by night and by day so that those who did wrong may repent, until the sun rises from the west. Its wording is in the reflection on 28:67.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জোড়ে না। তবে সহীহ মুসলিমের দুটি সাধারণ হাদীস এই ভয়েরই জবাব দেয়, যদিও সেগুলো এ আয়াতের সঙ্গে বাঁধা নয়। একটি (২৫৭৭) আবু যার (রাঃ)-এর বর্ণনা। সেখানে আল্লাহ বান্দাদের জানান, তিনি যাদের পথ দেখিয়েছেন তারা ছাড়া সবাই পথহারা, তাই তারা যেন তাঁর কাছেই হেদায়েত চায়, তিনি তাদের পথ দেখাবেন। কথাগুলো আছে ১০:৪৪ আয়াতের আলোচনায়। অন্যটি (২৭৫৯) আবু মূসা (রাঃ)-এর বর্ণনা। আল্লাহ রাতে ও দিনে তাঁর হাত বাড়িয়ে রাখেন, যাতে গুনাহগার তওবা করে, সূর্য পশ্চিম দিক থেকে ওঠা পর্যন্ত। এর ভাষ্য আছে ২৮:৬৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The verse describes the wrongdoers at the sight of the punishment. It names no one, and it licenses nothing against any living person or community. Nobody may say of a child who has drifted, a friend who has stopped praying, or a whole people, that Allah has sent them astray for good. Nobody may say it of himself either. Ask the verse's question tonight, in one plain sentence to Allah, and then take a first step: give back what was taken, leave one wrong, pray the next prayer.",
+            "bn": "আয়াতটি যালিমদের সেই মুহূর্তের কথা বলে, যখন শাস্তি তাদের চোখের সামনে। এখানে কারও নাম নেই, আর জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। যে সন্তান দূরে সরে গেছে, যে বন্ধু নামায ছেড়ে দিয়েছে, কিংবা গোটা কোনো জাতি, কারও সম্পর্কেই বলা চলে না যে আল্লাহ তাকে চিরদিনের জন্য পথভ্রষ্ট করেছেন। নিজের সম্পর্কেও না। আয়াতের প্রশ্নটা আপনি আজ রাতেই করুন, আল্লাহর কাছে সোজা একটি বাক্যে। তারপর প্রথম পা ফেলুন: যা নিয়েছিলেন ফিরিয়ে দিন, একটা অন্যায় ছাড়ুন, পরের ওয়াক্তের নামাযটা পড়ুন।"
+          }
+        ]
+      }
+    ]
+  },
   "42:45": {
     "sections": [
       {

@@ -82137,6 +82137,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not make your obedience wait for a sign; act on what you have already been shown, and when a request goes unanswered, allow that you may have been spared.",
     "lessonBn": "আনুগত্যকে কোনো নিদর্শনের অপেক্ষায় ঝুলিয়ে রাখবেন না। যা দেখানো হয়ে গেছে তা মেনে কাজ শুরু করুন। আর কোনো চাওয়া পূরণ না হলে ভাবুন, হয়তো আপনাকে কিছু থেকে বাঁচানো হয়েছে।"
+  },
+  "42:44": {
+    "reflectionEn": "One verse ago, a person who had been hurt was free to forgive. Now a hard sentence stands by itself: whoever Allah sends astray is left with no guardian to take him in hand. Then come the wrongdoers, in sight of the punishment, asking whether there is any way. A way back to life, many hear; a way to push the punishment off, some allow. Either way, the question comes when the time for asking is over. I read it on an ordinary day. I may feel far from Allah, with years behind me that I would undo. But I have not reached that hour, and nobody may tell me that I have. What they ask too late, I can still ask Him tonight.",
+    "reflectionBn": "এক আয়াত আগেও কষ্ট পাওয়া মানুষের সামনে ক্ষমা করার সুযোগ খোলা ছিল। এবার একটি কঠিন বাক্য একাই দাঁড়িয়ে আছে: আল্লাহ যাকে পথভ্রষ্ট করেন, তার হাত ধরার মতো কোনো অভিভাবক থাকে না। তারপর আসে যালিমদের কথা। শাস্তি চোখের সামনে, আর তারা জিজ্ঞেস করছে, কোনো পথ আছে কি? অনেকে এর অর্থ বোঝেন দুনিয়ায় ফেরার পথ। কেউ কেউ শাস্তি ঠেকানোর পথ অর্থটিরও সুযোগ রাখেন। যেটাই হোক, প্রশ্নটা আসে চাওয়ার সময় ফুরিয়ে যাওয়ার পর। আমি আয়াতটি পড়ছি সাধারণ এক দিনে। হয়তো নিজেকে আল্লাহর থেকে অনেক দূরে মনে হয়, হয়তো পেছনে এমন সব বছর পড়ে আছে যা মুছে ফেলতে পারলে বাঁচতাম। কিন্তু সেই মুহূর্ত আমার আসেনি, এসে গেছে বলার অধিকারও কারও নেই। তারা যা চায় দেরি করে, আমি তা আজ রাতেই তাঁর কাছে চাইতে পারি।",
+    "pointsEn": [
+      "If I could go back and live one year again, what would I do differently, and which part of that can I begin this week?",
+      "When I feel far from Allah, do I ask Him for the way, or do I decide for myself that it has closed?",
+      "Is there someone I have quietly given up on, as if I knew how their story with Allah will end?",
+      "Whose hand do I reach for first when I have lost my direction, and do I ask Allah before I ask them?",
+      "What have I wronged someone in that I could still put right while both of us are here?"
+    ],
+    "pointsBn": [
+      "জীবনের একটা বছর আবার ফিরে পেলে আমি কী অন্যভাবে করতাম? তার কোন অংশটা এ সপ্তাহেই শুরু করা যায়?",
+      "আল্লাহর থেকে দূরে সরে গেছি মনে হলে আমি কি তাঁর কাছেই পথ চাই, নাকি নিজেই ধরে নিই যে পথ বন্ধ হয়ে গেছে?",
+      "এমন কেউ কি আছে যার ব্যাপারে আমি মনে মনে হাল ছেড়ে দিয়েছি, যেন আল্লাহর সঙ্গে তার সম্পর্কের শেষটা আমার জানা?",
+      "দিশা হারালে আমি প্রথমে কার হাত খুঁজি? মানুষের কাছে যাওয়ার আগে কি আল্লাহর কাছে চাই?",
+      "কার প্রতি এমন কোনো অন্যায় করেছি, যা দুজনেই বেঁচে থাকতে এখনো শুধরে নেওয়া যায়?"
+    ],
+    "lessonEn": "Ask Allah for the way back today, while there is still time to walk it, and never decide for yourself or for anyone living that the door has already closed.",
+    "lessonBn": "ফেরার পথ আল্লাহর কাছে আজই চেয়ে নিন, হাঁটার সময় এখনো আছে। আর নিজের বা জীবিত কারও ব্যাপারে কখনো ধরে নেবেন না যে দরজা বন্ধ হয়ে গেছে।"
   }
 };
 
