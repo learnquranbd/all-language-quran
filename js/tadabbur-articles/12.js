@@ -5827,6 +5827,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:44": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Verdict, Then an Admission",
+          "bn": "আগে রায়, পরে স্বীকারোক্তি"
+        },
+        "p": [
+          {
+            "en": "In 12:43 the king put his dream before his council and asked them to explain it, if they could explain visions. This verse is their whole reply, eight words in Arabic. After qalu, they said, come two words of verdict: adghathu ahlam, a jumble of dreams. Then come five about themselves: wa-ma nahnu bi-ta'wili al-ahlami bi-'alimin, and we are not learned in the interpretation of dreams. He had asked what the dream meant. They told him what sort of thing it was, and what sort of knowledge they did not have.",
+            "bn": "১২:৪৩ আয়াতে রাজা সভাসদদের সামনে তাঁর স্বপ্ন তুলে ধরেছিলেন। বলেছিলেন, পারলে এর ব্যাখ্যা দাও। এ আয়াত তাদের পুরো জবাব, আরবিতে মাত্র আটটি শব্দ। 'কালূ', তারা বলল, এর পরে দুই শব্দে রায়: আদগাসু আহলাম, এলোমেলো স্বপ্নের জট। তারপর পাঁচ শব্দে নিজেদের কথা: ওয়ামা নাহনু বিতা'বীলিল আহলামি বিআলিমীন, স্বপ্নের ব্যাখ্যায় আমরা জ্ঞানী নই। রাজা জানতে চেয়েছিলেন স্বপ্নটির মানে কী। তারা জানাল জিনিসটা কেমন, আর কোন জ্ঞান তাদের নেই।"
+          },
+          {
+            "en": "The first half leaves its subject unsaid, and the commentators supply it. At-Tabari writes: this dream of yours is a jumble. He accounts for the case ending in the same way, for the sense is that this vision is nothing, it is only a jumble of dreams. Al-Qurtubi has nearly the same from an-Nahhas: you have not seen anything that has an interpretation. In the second half, at-Tabari says, the ba on 'alimin is the one that enters a predicate after the ma of denial. So each half, on its face, denies something: meaning in the dream, learning in the speakers.",
+            "bn": "প্রথম অংশে কার কথা বলা হচ্ছে তা উহ্য, তাফসীরকারেরা সেটা পূরণ করে দেন। তাবারী লেখেন: আপনার এই স্বপ্ন এলোমেলো জট। শব্দের শেষের পেশ কেন, তার ব্যাখ্যাও তিনি এভাবেই দেন। কারণ কথাটার মানে হলো, এ স্বপ্ন কিছুই না, এ কেবল এলোমেলো স্বপ্ন। কুরতুবী নাহহাস থেকে প্রায় একই কথা আনেন: আপনি এমন কিছু দেখেননি যার ব্যাখ্যা আছে। দ্বিতীয় অংশে আলিমীন শব্দের আগের 'বা' সম্পর্কে তাবারী বলেন, না-বোধক 'মা'-এর পরে খবরের সঙ্গে এমন 'বা' বসে। এভাবে শুনলে দুই অংশেই কিছু না কিছু অস্বীকার করা হচ্ছে: স্বপ্নের অর্থ, আর বক্তাদের জ্ঞান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grass Gathered Any Old Way",
+          "bn": "মিশেল ঘাসের এক আঁটি"
+        },
+        "p": [
+          {
+            "en": "Adghath is the plural of dighth. At-Tabari says its root sense is a bundle of grass, to which mixed-up dreams with no interpretation are likened, and he cites a line of Ibn Muqbil that speaks of bundles of sweet-smelling herbs. Al-Baghawi says a bundle of various kinds of grass. Al-Qurtubi goes wider: anything mixed, whether greens, grass or something else, is called dighth. Ma'arif al-Qur'an pictures the chaff or husk parted from grain in threshing, a heap of different kinds of waste. The singular itself stands in 38:44, and the bundle there is described in the reflection on that verse.",
+            "bn": "আদগাস হলো দিগস শব্দের বহুবচন। তাবারী বলেন, এর মূল অর্থ ঘাসের আঁটি। যে মেশানো স্বপ্নের কোনো ব্যাখ্যা নেই, তাকে এর সঙ্গে তুলনা করা হয়। তিনি ইবন মুকবিলের একটি পঙ্‌ক্তিও আনেন, যেখানে সুগন্ধি লতাপাতার আঁটির কথা আছে। বাগাভীর ভাষায়, নানা জাতের ঘাসের আঁটি। কুরতুবীর সংজ্ঞা আরও চওড়া: শাক, ঘাস বা অন্য যা কিছু মিশে একাকার, তা-ই দিগস। মাআরিফুল কুরআন ছবি আঁকে মাড়াইয়ের সময় শস্য থেকে আলাদা হওয়া তুষ আর খোসার, নানা রকম আবর্জনার এক স্তূপ। শব্দটির একবচন আছে ৩৮:৪৪ আয়াতে, আর সেখানকার আঁটির বর্ণনা আছে সেই আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "That last picture is worth holding beside the dream. The king had seen ears of grain, green and dry, and in Ma'arif's image the answer he got back was chaff. Yet there was grain in it: in 12:47 the advice that comes out of this dream is to leave the harvest in its ears. The link is our own observation; the commentaries read here do not draw it. What was called a jumble held, for a man whom his Lord had taught, the food of a whole land.",
+            "bn": "শেষ ছবিটা স্বপ্নের পাশে রেখে দেখার মতো। রাজা দেখেছিলেন শস্যের শীষ, কিছু সবুজ, কিছু শুকনো। মাআরিফের ছবি ধরলে উত্তরে তিনি ফিরে পেলেন তুষ। অথচ ভেতরে দানা ছিল। ১২:৪৭ আয়াতে এ স্বপ্ন থেকেই পরামর্শ আসে, কাটা ফসল শীষের মধ্যেই রেখে দাও। যোগসূত্রটি আমাদের নিজেদের পর্যবেক্ষণ, এখানে পড়া তাফসীরগুলো তা টানে না। যাকে এলোমেলো জট বলা হলো, তার মধ্যেই ছিল গোটা দেশের খাবার। সেটা দেখতে পেলেন সেই মানুষ, যাঁকে তাঁর রব শিখিয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Muddled, False or Frightening",
+          "bn": "ঘোলাটে, মিথ্যা, না ভয়ের"
+        },
+        "p": [
+          {
+            "en": "The early glosses in at-Tabari lean two ways. By one chain Ibn 'Abbas (RA) explains adghathu ahlam as confused, one thing resembling another; by another chain he says false. Ad-Dahhak, in three reports, says false or lying dreams. Qatada says in one report the doing of dreams, and in another, mixtures of dreams. At-Tabari's own paraphrase holds both sides together: mixtures, a false vision with no reality to it. Al-Baghawi keeps to confusion and adds fright: confused mixtures of dreams, terrors.",
+            "bn": "তাবারীর কিতাবে আগের যুগের ব্যাখ্যাগুলো দুই দিকে ঝোঁকে। এক সূত্রে ইবন আব্বাস (রাঃ) আদগাসু আহলামের অর্থ করেন ঘোলাটে, যেখানে একটা আরেকটার সঙ্গে গুলিয়ে যায়। অন্য সূত্রে তিনি বলেন, মিথ্যা। দাহহাক তিনটি বর্ণনাতেই বলেন মিথ্যা, বা মিথ্যা স্বপ্ন। কাতাদা এক বর্ণনায় বলেন স্বপ্নের কাণ্ড, আরেক বর্ণনায় স্বপ্নের মিশেল। তাবারীর নিজের ভাষ্যে দুটোই আছে: মিশেল, এমন মিথ্যা স্বপ্ন যার কোনো বাস্তবতা নেই। বাগাভী ঘোলাটে ভাবটাই ধরে রাখেন, সঙ্গে যোগ করেন ভয়: স্বপ্নের গুলিয়ে যাওয়া মিশেল, ভয়ংকর সব দৃশ্য।"
+          },
+          {
+            "en": "Ahlam is the plural of hulm. For at-Tabari a hulm is a vision that does not prove true. Al-Baghawi simply equates it with ru'ya, vision, and al-Qurtubi calls it whatever a sleeper sees. He traces it to a sense of unhurried calm, from which comes hilm, forbearance, the opposite of rashness, because sleep is a state of stillness and rest. If at-Tabari's sense is followed, the change of word is itself an answer: in 12:43 the king said ru'ya twice, and his council replied with ahlam.",
+            "bn": "আহলাম হলো হুলম শব্দের বহুবচন। তাবারীর কাছে হুলম সেই স্বপ্ন, যা সত্য হয় না। বাগাভী একে সোজা রু'ইয়া বা স্বপ্নের সমান ধরেন, আর কুরতুবী বলেন, ঘুমন্ত মানুষ যা-ই দেখে তা-ই হুলম। তিনি শব্দটির গোড়ায় দেখেন ধীরস্থির ভাব। সেখান থেকেই আসে হিলম, সহনশীলতা, যা হঠকারিতার উল্টো। কারণ ঘুম হলো শান্ত হয়ে জিরিয়ে নেওয়ার অবস্থা। তাবারীর অর্থ ধরলে শব্দ বদলানোটাই একটা জবাব। ১২:৪৩ আয়াতে রাজা দুবার বলেছেন রু'ইয়া, আর সভাসদেরা উত্তর দিল আহলাম বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Much Did They Disclaim?",
+          "bn": "না-জানার সীমা কতটুকু?"
+        },
+        "p": [
+          {
+            "en": "One reading limits the admission to dreams of this kind. Al-Qurtubi gives it from az-Zajjaj: the meaning is the interpretation of mixed-up dreams, so they disclaimed knowledge of something that has no interpretation, and did not disclaim the knowledge of interpretation. At-Tabari's paraphrase runs the same way: we do not know what false dreams come to. As-Sa'di has them say that they interpret only visions (ru'ya), while dreams from Satan or from the soul's own talk they do not interpret. Ma'arif al-Qur'an adds that had it been a regular dream, they would have interpreted it.",
+            "bn": "এক মতে এই না-জানা কেবল এ জাতের স্বপ্নের বেলায়। কুরতুবী মতটি আনেন যাজ্জাজ থেকে: কথাটার মানে মেশানো স্বপ্নের ব্যাখ্যা। যে জিনিসের ব্যাখ্যাই নেই, তার জ্ঞান তারা অস্বীকার করেছে, স্বপ্নব্যাখ্যার জ্ঞান অস্বীকার করেনি। তাবারীর ভাষ্যও একই দিকে যায়: মিথ্যা স্বপ্নের পরিণতি কী, তা আমরা জানি না। সা'দীর বর্ণনায় তাদের কথা হলো, আমরা কেবল রু'ইয়ার ব্যাখ্যা দিই, আর যে স্বপ্ন শয়তানের দিক থেকে বা মনের নিজের কথাবার্তা থেকে আসে, তার ব্যাখ্যা দিই না। মাআরিফুল কুরআন যোগ করে, স্বাভাবিক স্বপ্ন হলে তারা ব্যাখ্যা দিত।"
+          },
+          {
+            "en": "A second reading makes the admission complete. Ibn Kathir words it so: even if it were a sound vision and no jumble, we would have no knowledge of its interpretation. Al-Qurtubi records this view as well, without a name: they disclaimed the knowledge of interpretation. Adghath would then mean a mass of visions, some sound and some false. The support given is the next speaker, the cupbearer, who says in 12:45 that he will inform them of its interpretation. He understood that the council was unable to interpret it, not that they claimed it had no interpretation.",
+            "bn": "দ্বিতীয় মতে এই স্বীকারোক্তি পুরোপুরি। ইবন কাসীর কথাটা বলেন এভাবে: এটা জট না হয়ে সঠিক স্বপ্ন হলেও এর ব্যাখ্যার জ্ঞান আমাদের থাকত না। কুরতুবীও কারও নাম না নিয়ে এ মত লিখেছেন: তারা স্বপ্নব্যাখ্যার জ্ঞানই অস্বীকার করেছে। তখন আদগাস মানে দাঁড়ায় একরাশ স্বপ্ন, যার কিছু সঠিক, কিছু বাতিল। এর সমর্থনে আনা হয় পরের বক্তার কথা। ১২:৪৫ আয়াতে সাকী বলে, সে তাদের এর ব্যাখ্যা জানিয়ে দেবে। অর্থাৎ সে বুঝেছিল, সভাসদেরা ব্যাখ্যা দিতে পারেনি। স্বপ্নটির ব্যাখ্যাই নেই, এমন দাবি তারা করেছে বলে সে বোঝেনি।"
+          },
+          {
+            "en": "A third view, also given by al-Qurtubi without a name, turns to motive. They did not mean to interpret anything; they wanted to wipe the dream from the king's heart so that it would not occupy his mind. On this view too, he says, they had knowledge. So we have three councils: one that knows its craft and rejects this dream, one that does not know, and one trying to calm a worried man. The verse reports their words and leaves their motives unstated, and the three are left side by side here.",
+            "bn": "তৃতীয় মতটিও কুরতুবী আনেন কারও নাম ছাড়া, আর সেটা উদ্দেশ্য নিয়ে। ব্যাখ্যা দেওয়া তাদের লক্ষ্যই ছিল না। তারা চেয়েছিল রাজার মন থেকে স্বপ্নটা মুছে দিতে, যাতে তিনি এ নিয়ে ব্যস্ত না থাকেন। তাঁর কথায়, এ মতেও তাদের জ্ঞান ছিল। তাহলে তিনটি মতে আমরা পাই তিন রকম সভা। একটি দল নিজের বিদ্যা জানে, কিন্তু এ স্বপ্নকে বাতিল করে। একটি দল জানে না। আরেকটি দল চিন্তিত এক মানুষকে শান্ত করতে চায়। আয়াত তাদের কথা জানায়, মনের উদ্দেশ্য বলে না। মতগুলো এখানে পাশাপাশিই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Excusing Themselves, or Pleased With Themselves",
+          "bn": "ওজর, নাকি নিজেদের নিয়ে মুগ্ধতা?"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir introduces the reply with a mild verb: they excused themselves to him. As-Sa'di hears something harder in it. This, he says, was a firm statement about what they did not know. He finds three things joined in it: ignorance, certainty that the dream was a mere jumble, and being pleased with themselves, since they did not say, we do not know its interpretation. Such a thing, he writes, does not befit people of religion and good sense. Each judgement seems to follow from how its holder read the last five words, as a full confession or as one limited to worthless dreams.",
+            "bn": "ইবন কাসীর জবাবটির পরিচয় দেন নরম একটা ক্রিয়ায়: তারা রাজার কাছে ওজর পেশ করল। সা'দী এতে শোনেন আরও কঠিন কিছু। তাঁর মতে, যা তারা জানত না, তা নিয়েই তারা জোর দিয়ে কথা বলেছে। এখানে তিনি তিনটি জিনিস একসঙ্গে দেখেন: অজ্ঞতা, স্বপ্নটা নিছক জট বলে নিশ্চিত রায়, আর নিজেদের নিয়ে মুগ্ধতা। কারণ তারা বলেনি, এর ব্যাখ্যা আমরা জানি না। তিনি লেখেন, দ্বীনদার ও বুদ্ধিমান মানুষের এটা সাজে না। মনে হয়, শেষ পাঁচ শব্দকে কে কীভাবে পড়েছেন, রায়ও এসেছে সে অনুযায়ী: পুরো স্বীকারোক্তি, নাকি কেবল মূল্যহীন স্বপ্নের বেলায়।"
+          },
+          {
+            "en": "As-Sa'di aims at a habit, and the habit is the reader's business. The people are not. The verse describes one council in one old story, gives no names, and quotes one sentence from them. It licenses nothing against any living person or community, and no contempt for experts who admit a limit. What can be carried away is the order of the words. The ruling on the dream came first, and the speakers' own knowledge was mentioned only after it.",
+            "bn": "সা'দীর লক্ষ্য একটা অভ্যাস, আর সে অভ্যাস নিয়ে ভাবার দায় পাঠকের। ওই মানুষগুলো লক্ষ্য নয়। আয়াতটি পুরোনো এক কাহিনির একটিমাত্র সভার কথা বলে, কারও নাম নেয় না, তাদের একটি বাক্য শুধু তুলে ধরে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। যে বিশেষজ্ঞ নিজের সীমা স্বীকার করেন, তাঁকে তুচ্ছ করার অনুমতিও নেই। সঙ্গে নেওয়ার মতো হলো কথার ক্রমটা। স্বপ্ন নিয়ে রায় এসেছে আগে, আর নিজেরা কতটুকু জানে সে কথা এসেছে তার পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Every Dream Has One Source",
+          "bn": "সব স্বপ্নের উৎস এক নয়"
+        },
+        "p": [
+          {
+            "en": "No commentary read here attaches a hadith to the council's answer. A general narration, not tied to this verse, does touch the distinction in as-Sa'di's wording of it. In Sahih Muslim (2263), Abu Hurayra (RA) reports from the Prophet ﷺ that dreams are of three kinds: good news from Allah, a distressing one from Satan, and what comes from a person's own mind. In al-Bukhari (7017) Ibn Sirin passes on the same division as something that used to be said, and does not ascribe it there to the Prophet ﷺ. Both add that whoever sees what he dislikes should get up and pray, and not tell people of it.",
+            "bn": "এখানে পড়া কোনো তাফসীর সভাসদদের জবাবের সঙ্গে কোনো হাদীস যুক্ত করেনি। তবে সা'দীর ভাষ্যে যে পার্থক্য আছে, একটি সাধারণ বর্ণনা সেটাকে ছুঁয়ে যায়, যদিও তা এ আয়াতের সঙ্গে যুক্ত নয়। সহীহ মুসলিমে (২২৬৩) আবু হুরায়রা (রাঃ) নবী ﷺ থেকে বর্ণনা করেন, স্বপ্নের ধরন তিনটি: আল্লাহর পক্ষ থেকে সুসংবাদ, শয়তানের দিক থেকে দুঃখ দেওয়া স্বপ্ন, আর মানুষের নিজের মনের কথা। বুখারীতে (৭০১৭) ইবন সীরীন একই ভাগের কথা বলেন আগে থেকে বলা হয়ে আসা কথা হিসেবে, সেখানে নবী ﷺ-এর নামে বলেন না। দুই জায়গাতেই আছে, কেউ অপছন্দের কিছু দেখলে উঠে নামায পড়বে, আর তা মানুষকে বলবে না।"
+          },
+          {
+            "en": "None of this is a key for reading our own dreams, and this reflection explains no one's dream. The king's dream was read by a prophet, and Yusuf (AS) himself says in 12:37 that such knowledge was among the things his Lord had taught him. The narration quoted in the reflection on 12:5 to 12:6 says what to do with a dream one likes and with one that upsets, and that the upsetting one, met in that way, will do no harm. A muddled night does not have to be decoded, and it is no sentence passed on anybody.",
+            "bn": "এর কোনোটাই আমাদের নিজেদের স্বপ্ন পড়ার চাবি নয়, আর এ লেখা কারও স্বপ্নের ব্যাখ্যা দেয় না। রাজার স্বপ্নের অর্থ বলেছিলেন একজন নবী। ১২:৩৭ আয়াতে ইউসুফ (আঃ) নিজেই জানান, এ জ্ঞান তাঁর রবের শেখানো জিনিসগুলোর একটি। পছন্দের স্বপ্ন দেখলে কী করতে হয়, মন খারাপ করা স্বপ্ন দেখলে কী করতে হয়, তা বলা আছে ১২:৫ ও ১২:৬ আয়াতের আলোচনায় উদ্ধৃত বর্ণনায়। সেভাবে চললে মন খারাপ করা স্বপ্ন কোনো ক্ষতি করবে না, এ কথাও সেখানে আছে। এলোমেলো স্বপ্নের এক রাত পার হলে তার রহস্য ভেদ করা জরুরি নয়, আর তা কারও উপর কোনো রায়ও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Does the First Answer Stick?",
+          "bn": "প্রথম ব্যাখ্যাই কি টিকে যায়?"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's second point on the verse concerns dreams in general. The verse, he says, is evidence against the view that a dream follows the first interpretation given to it. These people called it a jumble, and it did not turn out so. Yusuf (AS) explained it by the years of drought and plenty, and it was as he had said. Al-Qurtubi also finds in it evidence against the saying that a dream is on the leg of a bird, and comes to pass once it is interpreted.",
+            "bn": "এ আয়াতে কুরতুবীর দ্বিতীয় আলোচনাটি সাধারণভাবে স্বপ্ন নিয়ে। কেউ কেউ বলেন, স্বপ্নের প্রথম যে ব্যাখ্যা দেওয়া হয়, স্বপ্ন সেভাবেই ফলে। তাঁর মতে এ আয়াত সেই মতের বিপক্ষে দলিল। এই লোকেরা একে এলোমেলো জট বলেছিল, অথচ তা হয়নি। ইউসুফ (আঃ) এর ব্যাখ্যা দিলেন অনাবৃষ্টি আর প্রাচুর্যের বছর দিয়ে, আর তিনি যেমন বলেছিলেন তেমনই হলো। আরেকটি কথার বিপক্ষেও কুরতুবী এখানে দলিল পান। সে কথাটি হলো, স্বপ্ন থাকে পাখির পায়ে, ব্যাখ্যা করা হলেই তা ঘটে যায়।"
+          },
+          {
+            "en": "That image also stands in a hadith. At-Tirmidhi (2279) records it from the Prophet ﷺ and grades it hasan sahih; there the dream is on the leg of a bird until it is spoken of. The reflection on 12:41 quotes it in full, and Ibn Kathir rests his own view there on a similar report. Al-Qurtubi mentions no narration here and no grading. He argues only from how this story went, so his words are reported as his argument, not as a verdict on the hadith. We do not judge between the two commentators, and the verse itself does not raise the question.",
+            "bn": "এই ছবিটি একটি হাদীসেও আছে। তিরমিযী (২২৭৯) তা নবী ﷺ থেকে বর্ণনা করেছেন এবং একে হাসান সহীহ বলেছেন। সেখানে কথাটা হলো, স্বপ্ন পাখির পায়ে থাকে, যতক্ষণ না তা কাউকে বলা হয়। ১২:৪১ আয়াতের আলোচনায় হাদীসটি পুরো উদ্ধৃত হয়েছে, আর ইবন কাসীর সেখানে কাছাকাছি একটি বর্ণনার উপর নিজের মত দাঁড় করান। কুরতুবী এখানে কোনো বর্ণনা বা তার মানের কথা তোলেন না। কাহিনিটা যেভাবে গড়িয়েছে, কেবল তা থেকেই যুক্তি দেন। তাই কথাটা এখানে তাঁর যুক্তি হিসেবেই জানানো হলো, হাদীসটির উপর কোনো রায় হিসেবে নয়। দুই তাফসীরকারের মধ্যে আমরা ফায়সালা করছি না, আর আয়াত নিজে এ প্রশ্ন তোলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Room Left for a Prisoner",
+          "bn": "এক বন্দির জন্য খালি জায়গা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di sees in this failed answer a kindness of Allah to Yusuf (AS). Had he interpreted the dream at the outset, before it was put to the chiefs and the learned and they proved unable, it would not have made the same impression. But it was put to them, they could not answer, and the king was deeply concerned about it. When Yusuf then interpreted it, it had an immense effect on them. The sentence that seemed to end the matter was what gave the next voice its weight.",
+            "bn": "এই ব্যর্থ জবাবের মধ্যে সা'দী ইউসুফ (আঃ)-এর প্রতি আল্লাহর সূক্ষ্ম অনুগ্রহ দেখেন। নেতা আর আলেমদের সামনে স্বপ্নটি তোলার আগেই, তাদের অক্ষমতা ধরা পড়ার আগেই যদি তিনি এর ব্যাখ্যা দিতেন, তাহলে তার এমন প্রভাব পড়ত না। কিন্তু স্বপ্নটি আগে তাদের সামনে রাখা হলো, তারা জবাব দিতে পারল না, আর রাজা এ নিয়ে ভীষণ চিন্তিত ছিলেন। তারপর ইউসুফ (আঃ) ব্যাখ্যা দিলে তা তাদের মনে গভীর দাগ কাটল। যে কথায় ব্যাপারটা শেষ বলে মনে হয়েছিল, সেই কথাই পরের কণ্ঠকে ওজন দিল।"
+          },
+          {
+            "en": "He sets two scenes beside it. Allah showed Adam's (AS) merit over the angels through knowledge: He asked them first and they did not know, then Adam told them the names. And at the Resurrection people will turn for intercession to one prophet after another, each will excuse himself, and then they will come to Muhammad ﷺ; a narration of that Day (al-Bukhari 7510) is described in the reflection on 39:44. In 2:32 the angels reply: we have no knowledge except what You have taught us.",
+            "bn": "এর পাশে তিনি আরও দুটি দৃশ্য রাখেন। আল্লাহ জ্ঞান দিয়ে ফেরেশতাদের উপর আদম (আঃ)-এর মর্যাদা প্রকাশ করেছিলেন। আগে তাদের জিজ্ঞেস করলেন, তারা জানত না, তারপর আদম (আঃ) তাদের নামগুলো জানিয়ে দিলেন। আর কিয়ামতের দিন মানুষ শাফাআতের জন্য একের পর এক নবীর কাছে যাবে, প্রত্যেকে ওজর জানাবেন, শেষে তারা আসবে মুহাম্মাদ ﷺ-এর কাছে। সেদিনের একটি বর্ণনার কথা (বুখারী ৭৫১০) আছে ৩৯:৪৪ আয়াতের আলোচনায়। ২:৩২ আয়াতে ফেরেশতারা বলে: আপনি যা শিখিয়েছেন তা ছাড়া আমাদের কোনো জ্ঞান নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Giving the Honest Half First",
+          "bn": "সৎ কথাটা আগে বলা"
+        },
+        "p": [
+          {
+            "en": "A child describes a fear, a friend a pain, a student a doubt, and we have no answer. \"It is nothing\" and \"I do not know\" will both end the conversation, but only the second is something we know to be true. We may mean the first kindly, as one of the readings above supposes of the council. Kindness can manage without a false certainty, though: I cannot tell you what this is, so let us find someone who can. 17:36 forbids following what we have no knowledge of, and a dismissal is a claim to knowledge like any other.",
+            "bn": "কোনো শিশু ভয়ের কথা বলে, বন্ধু বলে ব্যথার কথা, ছাত্র বলে সন্দেহের কথা, আর আমাদের কাছে উত্তর নেই। 'ও কিছু না' আর 'আমি জানি না', দুটোতেই আলাপ থেমে যায়, তবে সত্য বলে আমরা জানি কেবল দ্বিতীয়টা। প্রথমটা আমরা হয়তো দরদ থেকেই বলি, উপরের একটি মতে সভাসদেরাও তা-ই করেছিল। তবে দরদ দেখাতে মিথ্যা নিশ্চয়তা লাগে না। বলা যায়, এটা কী আমি বলতে পারছি না, চলুন এমন কাউকে খুঁজি যিনি পারবেন। যে বিষয়ে জ্ঞান নেই তার পিছু নিতে ১৭:৩৬ আয়াত নিষেধ করে। আর উড়িয়ে দেওয়াও তো এক রকম জানার দাবি।"
+          },
+          {
+            "en": "And if you are the one who was waved away, there is comfort here. A room full of important people set the matter aside, and its answer was alive in a place none of them had mentioned. Keep asking, patiently, and ask someone who knows. Not every worry hides a great meaning, and some of what we carry really is chaff, but that is found out by asking. This is about our questions and pains, not a call to search our dreams for messages. When your own turn comes to answer, say first what you do not know. Then, like the man in 12:45, point towards the one who does.",
+            "bn": "আর আপনার কথাই যদি কেউ উড়িয়ে দিয়ে থাকে, তবে এখানে সান্ত্বনা আছে। গণ্যমান্য লোকে ভরা একটা দরবার ব্যাপারটা সরিয়ে রেখেছিল, অথচ তার উত্তর বেঁচে ছিল এমন এক জায়গায়, যার কথা তাদের কেউ তোলেইনি। ধৈর্য ধরে জিজ্ঞেস করতে থাকুন, আর জিজ্ঞেস করুন এমন কাউকে যিনি জানেন। সব দুশ্চিন্তার ভেতরে বড় কোনো অর্থ লুকিয়ে থাকে না, কিছু সত্যিই তুষ। তবে সেটা জানা যায় জিজ্ঞেস করেই। কথাটা আমাদের প্রশ্ন আর কষ্ট নিয়ে, নিজেদের স্বপ্নে বার্তা খোঁজার ডাক এটা নয়। উত্তর দেওয়ার পালা আপনার এলে আগে বলুন আপনি কী জানেন না। তারপর ১২:৪৫ আয়াতের লোকটির মতো দেখিয়ে দিন, কে জানেন।"
+          }
+        ]
+      }
+    ]
+  },
   "12:45": {
     "sections": [
       {

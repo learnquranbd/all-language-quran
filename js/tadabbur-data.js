@@ -80179,6 +80179,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your love and zeal in religion stop where the truth stops, and look carefully at whom you follow, because someone may be following you.",
     "lessonBn": "দ্বীনের ভালোবাসা আর জোশ সত্যের সীমানাতেই থামুক। কাকে অনুসরণ করছেন ভালো করে দেখে নিন, কারণ আপনার পেছনেও হয়তো কেউ হাঁটছে।"
+  },
+  "12:44": {
+    "reflectionEn": "A king has told his council a dream that troubles him, and he waits. The answer comes in two short sentences. First a verdict: it is only a jumble of dreams. Then a word about themselves: we are not learned in interpreting dreams. I notice the order. The thing is called meaningless before anyone says what they do not know. Yet there was meaning in it, and a man sitting in prison would give it. I recognise this in myself. Someone brings me a worry I cannot explain, and it is easier to call it nothing than to say I do not know. How often has my quick answer closed a door that an honest one would have left open?",
+    "reflectionBn": "এক রাজা তাঁর সভাসদদের এমন এক স্বপ্ন শুনিয়েছেন, যা তাঁকে অস্থির করে রেখেছে। এখন তিনি উত্তরের অপেক্ষায়। উত্তর এল ছোট দুটি কথায়। প্রথমে রায়: এ তো এলোমেলো স্বপ্নের জট। তারপর নিজেদের কথা: স্বপ্নের ব্যাখ্যা আমাদের জানা নেই। ক্রমটা আমার চোখে লাগে। কে কী জানে না, তা বলার আগেই জিনিসটাকে অর্থহীন বলে দেওয়া হলো। অথচ অর্থ তার ছিল, আর সে অর্থ বলে দেবেন কারাগারে বসে থাকা একজন মানুষ। নিজের মধ্যেও আমি এ অভ্যাস দেখতে পাই। কেউ এমন দুশ্চিন্তা নিয়ে আসে, যার ব্যাখ্যা আমার কাছে নেই। তখন 'জানি না' বলার চেয়ে 'ও কিছু না' বলা সহজ লাগে। আমার তাড়াহুড়োর উত্তর কতবার এমন দরজা বন্ধ করেছে, যা একটা সৎ উত্তর খোলা রাখত?",
+    "pointsEn": [
+      "When did I last say \"it is nothing\" about something I simply did not understand?",
+      "Which comes out of my mouth first: a judgement on the question, or the truth about what I know?",
+      "If I want to calm someone who is afraid, can I do it without claiming a certainty I do not have?",
+      "Whom could I send people to when their question is beyond me, and do I tell them so?",
+      "Has a concern of mine been waved away, and have I stopped asking too soon?"
+    ],
+    "pointsBn": [
+      "যা আসলে বুঝিনি, তাকে 'ও কিছু না' বলে উড়িয়ে দিয়েছি শেষ কবে?",
+      "আমার মুখে আগে কী আসে: প্রশ্নটা নিয়ে রায়, নাকি আমি কতটুকু জানি সেই সত্য?",
+      "ভয় পাওয়া কাউকে শান্ত করতে গিয়ে আমি কি এমন নিশ্চয়তার দাবি এড়াতে পারি, যা আমার কাছে নেই?",
+      "প্রশ্ন আমার সাধ্যের বাইরে হলে মানুষকে কার কাছে পাঠাতে পারি? সে কথা কি তাদের বলি?",
+      "আমার কোনো উদ্বেগ কি কেউ উড়িয়ে দিয়েছে, আর আমিও কি বড় তাড়াতাড়ি জিজ্ঞেস করা ছেড়ে দিয়েছি?"
+    ],
+    "lessonEn": "Do not call a thing meaningless because you cannot explain it. Say honestly that you do not know, and point people to someone who does.",
+    "lessonBn": "বোঝাতে পারছেন না বলে কোনো কিছুকে অর্থহীন বলবেন না। সোজাসুজি বলুন যে আপনি জানেন না, আর যিনি জানেন তাঁর পথ দেখিয়ে দিন।"
   }
 };
 
