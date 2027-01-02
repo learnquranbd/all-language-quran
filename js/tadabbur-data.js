@@ -79461,6 +79461,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "One Lord made everyone you meet, and He sees what each of them does. Tend your own faith and deeds, and leave what is hidden and what is final to Him.",
     "lessonBn": "যার সঙ্গেই আপনার দেখা হয়, তাকে বানিয়েছেন একই রব, আর প্রত্যেকের কাজ তিনি দেখছেন। নিজের ঈমান ও আমলের যত্ন নিন। যা গোপন আর যা শেষে ঘটবে, তা তাঁর উপর ছেড়ে দিন।"
+  },
+  "18:98": {
+    "reflectionEn": "The wall is standing. Nobody can climb it and nobody can dig through it, and everyone on the near side is safe. It is the moment for a speech about the builder. Dhul-Qarnayn gives a short one, and he is hardly in it. This is a mercy from my Lord, he says. Then he says what few people say at an opening: one day it will be flat ground. He is not being gloomy. He has done good work and calls it a mercy, but he leans on something firmer than iron, the promise of his Lord, which is true. I notice how differently I speak when something of mine succeeds. Whose name comes first? And could I speak calmly about the day it ends?",
+    "reflectionBn": "প্রাচীর দাঁড়িয়ে গেছে। কেউ তা বেয়ে উঠতে পারে না, কেউ খুঁড়ে পার হতেও পারে না। এপারের সবাই নিরাপদ। নির্মাতার গুণগান শোনার এটাই তো সময়। যুলকারনাইন কথা বলেন অল্প, আর সে কথায় তিনি নিজে প্রায় নেই। বলেন, এ আমার রবের রহমত। তারপর এমন কথা বলেন, যা উদ্বোধনের দিনে কেউ সহজে বলে না: একদিন এটা সমান মাটি হয়ে যাবে। এ কোনো হতাশার কথা নয়। কাজটা তিনি ভালোভাবে করেছেন, একে রহমতও বলেছেন। কিন্তু তাঁর ভরসা লোহার চেয়ে শক্ত কিছুর উপর, তাঁর রবের ওয়াদার উপর, যা সত্য। আমার কোনো কাজ সফল হলে আমি কত আলাদা সুরে কথা বলি, তা টের পাই। কার নাম আগে আসে? আর যেদিন এর শেষ হবে, সেদিনের কথা কি আমি শান্ত মনে বলতে পারি?",
+    "pointsEn": [
+      "When something I worked hard on goes well, what is the first sentence out of my mouth?",
+      "Which ability of mine might really be Allah's mercy to someone else, passing through my hands?",
+      "What am I holding as if it could never end, and how would I hold it if I remembered that it will?",
+      "Where do I speak with certainty about things I should simply say I do not know?",
+      "What good work have I put off because it will not last, though people need it now?"
+    ],
+    "pointsBn": [
+      "অনেক খেটে করা কোনো কাজ ভালো হলে আমার মুখ থেকে প্রথম কোন কথাটা বের হয়?",
+      "আমার কোন সামর্থ্যটা হয়তো আসলে অন্য কারও জন্য আল্লাহর রহমত, যা কেবল আমার হাত দিয়ে পৌঁছাচ্ছে?",
+      "কোন জিনিসটা আমি এমনভাবে আঁকড়ে আছি যেন তার শেষ নেই? শেষ আছে মনে রাখলে কীভাবে ধরতাম?",
+      "কোন কোন বিষয়ে আমি নিশ্চিত সুরে কথা বলি, অথচ সোজা বলা উচিত ছিল, আমি জানি না?",
+      "বেশিদিন টিকবে না ভেবে কোন ভালো কাজটা ফেলে রেখেছি, যদিও মানুষের তা এখনই দরকার?"
+    ],
+    "lessonEn": "When your work succeeds, say first whose mercy it was, accept that it will one day end, and lean on the promise of your Lord, which is always true.",
+    "lessonBn": "কাজ সফল হলে আগে বলুন এ কার রহমত। মেনে নিন, একদিন এর শেষ আছে। আর ভরসা রাখুন আপনার রবের ওয়াদার উপর, যা সব সময় সত্য।"
   }
 };
 

@@ -11247,6 +11247,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:98": {
+    "sections": [
+      {
+        "h": {
+          "en": "Spoken at the Finished Wall",
+          "bn": "গড়া শেষে নির্মাতার কথা"
+        },
+        "p": [
+          {
+            "en": "Qala hadha rahmatun min rabbi, fa-idha ja'a wa'du rabbi ja'alahu dakka'a, wa-kana wa'du rabbi haqqa: he said, this is a mercy from my Lord; when the promise of my Lord comes, He will make it level; and the promise of my Lord is true. At-Tabari sets the moment. Dhul-Qarnayn said this when he saw that Ya'juj and Ma'juj (Gog and Magog) could neither climb the barrier nor pierce it. The building is told in 18:96 and the wall's strength in 18:97. What is left is the builder's own word on it.",
+            "bn": "কালা হাযা রাহমাতুম মির রাব্বী, ফাইযা জাআ ওয়া'দু রাব্বী জাআলাহূ দাক্কাআ, ওয়াকানা ওয়া'দু রাব্বী হাক্কা: তিনি বললেন, এ আমার রবের রহমত। যখন আমার রবের ওয়াদা আসবে, তিনি একে সমান করে দেবেন। আর আমার রবের ওয়াদা সত্য। কথাটা কখন বলা, তাবারী তা জানিয়ে দেন। যুলকারনাইন যখন দেখলেন ইয়াজুজ ও মাজুজ বাঁধের উপরে উঠতেও পারছে না, তাতে ছিদ্রও করতে পারছে না, তখনই তিনি এ কথা বলেন। গড়ার কাহিনি আছে ১৮:৯৬ আয়াতে, দেয়ালের শক্তির কথা ১৮:৯৭ আয়াতে। বাকি আছে শুধু এটুকু: নির্মাতা নিজে এ নিয়ে কী বলেন।"
+          },
+          {
+            "en": "The verse has fifteen Arabic words, he said included, and they hold three statements: where the wall came from, how it will end, and whose word is certain. Rabbi, my Lord, stands in every one of them. There is also an echo from 18:95. There he had promised the people aj'al, I will make a barrier. Here the same verb returns with another subject: ja'alahu, He will make it level. The iron, the workers and his own skill go unmentioned. This comparison is ours, not the commentators'.",
+            "bn": "'তিনি বললেন' কথাটি ধরে আয়াতে আরবি শব্দ পনেরোটি, আর তাতে আছে তিনটি কথা: প্রাচীরটা এল কোথা থেকে, এর শেষ কীভাবে, আর কার কথা নিশ্চিত। তিনটি কথাতেই আছে রাব্বী, আমার রব। ১৮:৯৫ আয়াতের একটা প্রতিধ্বনিও শোনা যায়। সেখানে তিনি লোকদের কথা দিয়েছিলেন, আজআল, আমি বাঁধ বানিয়ে দেব। এখানে একই ক্রিয়া ফিরে এসেছে, কিন্তু কর্তা বদলে গেছে: জাআলাহূ, তিনি একে সমান করে দেবেন। লোহা, শ্রমিক বা নিজের দক্ষতার কথা তিনি তোলেনই না। এ তুলনা আমাদের নিজেদের, তাফসীরকারদের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Much 'This' Takes In",
+          "bn": "'এ' বলতে কতটুকু"
+        },
+        "p": [
+          {
+            "en": "What does hadha, this, point to? Al-Baghawi answers in a word: the barrier; and by mercy he understands ni'ma, a blessing. Al-Qurtubi makes it wider. Dhul-Qarnayn points to the barrier, to the strength he had for building it, and to the benefit people had from it in keeping off the harm of Ya'juj and Ma'juj. So the thing, the ability and the use are all counted as gift. On this reading, thanks for a finished house should cover the hands that built it.",
+            "bn": "হাযা, মানে এ, বলতে কী বোঝানো হলো? বাগাভীর জবাব এক শব্দে: বাঁধটা। আর রহমত বলতে তিনি বোঝেন নিয়ামত। কুরতুবী পরিধিটা বড় করেন। তাঁর মতে যুলকারনাইন ইঙ্গিত করছেন বাঁধের দিকে, তা গড়ার শক্তির দিকে, আর ইয়াজুজ ও মাজুজের ক্ষতি ঠেকাতে মানুষ এ থেকে যে উপকার পেল তার দিকেও। অর্থাৎ জিনিসটা, সামর্থ্যটা আর তার কাজে লাগা, সবই দান। এভাবে পড়লে নতুন বাড়ির শোকরের মধ্যে সেই হাত দুটোকেও রাখতে হয়, যা বাড়িটা বানিয়েছে।"
+          },
+          {
+            "en": "And a mercy to whom? At-Tabari, Ibn Kathir and al-Muyassar say: to the people. Ibn Kathir explains that Allah set between them and Ya'juj and Ma'juj a barrier that stops them from spreading ruin in the land. As-Sa'di puts it in the builder's own voice: of His favour and kindness to me. At-Tabari's wording lets these meet. My Lord had mercy by this on the people on the near side, he paraphrases, so He helped me, in His mercy to them, until I built it. On that reading the builder was helped because others needed shelter.",
+            "bn": "রহমতটা কার উপর? তাবারী, ইবন কাসীর ও মুয়াসসার বলেন, মানুষের উপর। ইবন কাসীরের ব্যাখ্যায় আল্লাহ তাদের আর ইয়াজুজ ও মাজুজের মাঝে এমন এক আড়াল দিয়েছেন, যা ওদের জমিনে বিপর্যয় ছড়ানো থেকে ঠেকিয়ে রাখে। সা'দী কথাটা শোনেন নির্মাতার নিজের দিক থেকে: আমার উপর তাঁর অনুগ্রহ ও দয়া। তাবারীর ভাষ্যে দুটো এক জায়গায় মেলে। তাঁর কথায়, আমার রব এ দিয়ে এপারের মানুষকে রহম করেছেন, আর তাদের প্রতি সেই রহমতেই আমাকে সাহায্য করেছেন, তাই আমি এটা গড়তে পেরেছি। এভাবে পড়লে নির্মাতা সাহায্য পেয়েছেন, কারণ অন্যদের আশ্রয় দরকার ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sulayman's Sentence and Qarun's",
+          "bn": "সুলাইমানের কথা, কারূনের কথা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the first clause as a portrait. After this beautiful deed, he says, Dhul-Qarnayn ascribed the favour to the One who gave it, and righteous rulers are like this: when Allah gives them great blessings, their thanks and their admission of it grow. His example is Sulayman (AS) when the throne was set before him (27:40). The arrogant go the other way, for great blessings only add to their insolence, and there his example is Qarun (28:78). The reflection on 18:83 mentions this pairing, and both verses have studies of their own.",
+            "bn": "প্রথম বাক্যটিতে সা'দী একটা চরিত্রের ছবি দেখেন। তাঁর কথায়, এমন সুন্দর কাজের পর যুলকারনাইন নিয়ামতটা ফিরিয়ে দিলেন তার দাতার দিকে। নেককার শাসকেরা এমনই: আল্লাহ বড় নিয়ামত দিলে তাঁদের শোকর আর স্বীকৃতি বাড়ে। উদাহরণ সুলাইমান (আঃ), যখন সিংহাসন তাঁর সামনে হাজির হলো (২৭:৪০)। অহংকারীরা চলে উল্টো পথে। বড় নিয়ামত তাদের ঔদ্ধত্যই বাড়ায়। সেখানে উদাহরণ কারূন (২৮:৭৮)। ১৮:৮৩ আয়াতের লেখায় এ তুলনার উল্লেখ আছে, আর আয়াত দুটির নিজস্ব আলোচনাও আছে।"
+          },
+          {
+            "en": "Lay the three Arabic sentences side by side, and something shows that as-Sa'di does not spell out. Sulayman says hadha min fadli rabbi, this is from the favour of my Lord. Dhul-Qarnayn says hadha rahmatun min rabbi. Qarun says he was given it 'ala 'ilmin 'indi, for knowledge that I have. Each phrase closes on a small ending that means my or me. In the first two it is fastened to the Lord; in the third it is fastened to the self. Much of gratitude lies in where that little word is placed.",
+            "bn": "আরবি বাক্য তিনটি পাশাপাশি রাখলে একটা জিনিস চোখে পড়ে, যা সা'দী নিজে বলে দেননি। সুলাইমান (আঃ) বলেন, হাযা মিন ফাদলি রাব্বী, এ আমার রবের অনুগ্রহ। যুলকারনাইন বলেন, হাযা রাহমাতুম মির রাব্বী। আর কারূন বলে, সে তা পেয়েছে আলা ইলমিন ইনদী, আমার কাছে থাকা জ্ঞানের জোরে। তিনটি কথাই শেষ হয় ছোট্ট একটা ধ্বনিতে, যার মানে আমার। প্রথম দুটিতে সেটা জুড়ে আছে রবের সঙ্গে, শেষেরটিতে নিজের সঙ্গে। এই ছোট্ট 'আমার' কোথায় বসছে, শোকরের অনেকটাই সেখানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Promise He Meant",
+          "bn": "কোন ওয়াদার অপেক্ষা"
+        },
+        "p": [
+          {
+            "en": "The sentence then turns to the end: when the promise of my Lord comes. Which promise? At-Tabari takes it as the time Allah has appointed for Ya'juj and Ma'juj to come out from behind the barrier, and al-Muyassar and as-Sa'di say the same. Al-Qurtubi puts another answer first, the Day of Resurrection, and then adds, under it is said, the time of their coming out. Al-Baghawi lists the same two, each under it is said. Ibn Kathir writes only: when the true promise draws near.",
+            "bn": "এরপর কথা ঘুরে যায় শেষের দিকে: যখন আমার রবের ওয়াদা আসবে। কোন ওয়াদা? তাবারীর মতে, ইয়াজুজ ও মাজুজের বাঁধের আড়াল থেকে বেরিয়ে আসার জন্য আল্লাহ যে সময় ঠিক করে রেখেছেন, সেটা। মুয়াসসার ও সা'দীও তা-ই বলেন। কুরতুবী আগে রাখেন অন্য জবাব, কিয়ামতের দিন। তারপর 'বলা হয়' বলে যোগ করেন তাদের বেরোনোর সময়। বাগাভীও এ দুটিই দেন, দুটির আগেই 'বলা হয়' কথাটি রেখে। ইবন কাসীর শুধু লেখেন: যখন সত্য ওয়াদা কাছে এসে যাবে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains why the question stays open. The words of the verse, it says, are not definite and categorical for the Last Day, and it cites al-Bahr al-Muhit, which allows both meanings. The Qur'an and the Sunnah do not let us give an absolute verdict that the barrier has already given way, nor that it must stand until the Day; both are possible, and Allah knows best. This article settles neither and offers no date. The scene of the coming out itself belongs to 18:99 and 21:96.",
+            "bn": "প্রশ্নটা কেন খোলা থাকে, মাআরিফুল কুরআন তা বোঝায়। তাদের কথায়, আয়াতের শব্দগুলো শেষ দিনের জন্য চূড়ান্ত ও অকাট্য নয়। তারা আল-বাহরুল মুহীতের উদ্ধৃতি দেয়, যেখানে দুটো অর্থেরই জায়গা আছে। বাঁধ এরই মধ্যে ভেঙে গেছে, কুরআন-সুন্নাহ থেকে এমন চূড়ান্ত রায় দেওয়া যায় না। শেষ দিন পর্যন্ত তা টিকে থাকতেই হবে, এমন রায়ও না। দুটোই সম্ভব, আর আল্লাহই ভালো জানেন। এ লেখাও কোনোটা চূড়ান্ত করে না, কোনো তারিখও দেয় না। বেরিয়ে আসার দৃশ্যটা আছে ১৮:৯৯ ও ২১:৯৬ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Back With No Hump",
+          "bn": "কুঁজহীন পিঠের মতো"
+        },
+        "p": [
+          {
+            "en": "Ja'alahu dakka'a: He will make it dakka'. At-Tabari says that He levels it and presses it to the ground, and he takes the word from naqa dakka', a she-camel whose back is flat and has no hump. Ibn Kathir explains it by the same animal and points to 7:143, where the mountain was levelled. Al-Qurtubi gathers the language scholars. Ibn 'Arafa, on the earth in 89:21, and al-Yazidi say level, al-Qutabi pounded and stuck to the earth. Al-Kalbi says broken pieces, and al-Azhari explains the verb as crushing. Most hear flatness, some hear breaking.",
+            "bn": "জাআলাহূ দাক্কাআ: তিনি একে দাক্কা করে দেবেন। তাবারী বলেন, আল্লাহ একে জমিনের সমান করে মাটির সঙ্গে মিশিয়ে দেবেন। শব্দটা তিনি মেলান আরবদের নাকা দাক্কা কথার সঙ্গে, মানে সমান পিঠের উটনী, যার কুঁজ নেই। ইবন কাসীরও এই উটনীর কথাই আনেন, আর দেখান ৭:১৪৩ আয়াত, যেখানে পাহাড় সমান হয়ে গিয়েছিল। কুরতুবী ভাষাবিদদের মত জড়ো করেন। ৮৯:২১ আয়াতের পৃথিবী প্রসঙ্গে ইবন আরাফা বলেন সমতল, ইয়াযীদীও তা-ই বলেন, কুতাবী বলেন গুঁড়িয়ে মাটির সঙ্গে লাগানো। কালবীর মতে ভাঙা ভাঙা টুকরো, আর আযহারী ক্রিয়াটি বোঝান গুঁড়ো করা বলে। বেশির ভাগ শোনেন সমান হওয়া, কেউ কেউ শোনেন ভাঙা।"
+          },
+          {
+            "en": "The picture suits a wall. In 18:97 nobody could climb over it, and its end is the loss of that height. Ibn Kathir keeps a short gloss from 'Ikrima: a road, as it was. The gap between the mountains becomes a gap again. The root d-k-k also comes in 7:143, 69:14 and 89:21, and there it happens to a mountain, to the earth with its mountains, and to the earth. Only here does it happen to something people built, a comparison that is our own.",
+            "bn": "দেয়ালের বেলায় ছবিটা বেশ মানায়। ১৮:৯৭ আয়াতে কেউ এটা বেয়ে উঠতে পারেনি, আর এর শেষ মানে সেই উচ্চতা হারানো। ইকরিমার একটা ছোট্ট ব্যাখ্যা ইবন কাসীর ধরে রেখেছেন: আগের মতোই এক রাস্তা। দুই পাহাড়ের মাঝের ফাঁকটা আবার ফাঁক হয়ে যাবে। দ-ক-ক ধাতুটি আরও এসেছে ৭:১৪৩, ৬৯:১৪ ও ৮৯:২১ আয়াতে। সেখানে এমনটা ঘটে পাহাড়ের সঙ্গে, পাহাড়সহ পৃথিবীর সঙ্গে, আর পৃথিবীর সঙ্গে। শুধু এখানেই ঘটে মানুষের গড়া কিছুর সঙ্গে। এ তুলনাটা আমাদের নিজেদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read Long, Read Short",
+          "bn": "টেনে পড়া, হ্রস্ব পড়া"
+        },
+        "p": [
+          {
+            "en": "The word is recited in two ways. Al-Qurtubi names Hamza, 'Asim and al-Kisa'i for dakka'a, drawn out and ending in a hamza; al-Baghawi calls them the people of Kufa, and says the others read it without the lengthening, dakkan. He gives each a sense. The long form is smooth ground; the short form is pounded down until it is even with the face of the earth. Both are accepted recitations. The same pair of readings is followed for the mountain in the reflection on 7:143.",
+            "bn": "শব্দটি দুইভাবে পড়া হয়। কুরতুবী জানান, হামযা, আসিম ও কিসাঈ পড়েছেন দাক্কাআ, টেনে, শেষে হামযা দিয়ে। বাগাভী তাঁদের বলেন কূফার কারী, আর জানান অন্যরা না টেনে পড়েছেন দাক্কান। দুটোর অর্থও তিনি আলাদা করে দেন। দীর্ঘ রূপে মানে মসৃণ জমি, হ্রস্ব রূপে মানে এমনভাবে গুঁড়ানো যে তা মাটির সঙ্গে একেবারে সমান। দুটোই স্বীকৃত কিরাআত। ৭:১৪৩ আয়াতের লেখায় পাহাড় প্রসঙ্গে এই জোড়া কিরাআতের আলোচনা আছে।"
+          },
+          {
+            "en": "Al-Qurtubi also works out the grammar. With the long form something is left unsaid, He made it like a dakka' camel, and he says it must be supplied, because sadd is a masculine word and dakka' cannot describe it. The short form is a verbal noun, from a verb used when a thing is torn down and crushed. So one reading shows how the place will look afterwards, and the other what will be done to it. At-Tabari does not mention the two readings here, but his gloss brings them close: the sense of the words, he says, is that He made it pounded, and so it was called dakka'.",
+            "bn": "কুরতুবী ব্যাকরণের দিকটাও খুলে দেন। দীর্ঘ রূপে একটা কথা উহ্য আছে: তিনি একে দাক্কা উটনীর মতো করে দিলেন। এটুকু ধরে নিতেই হবে, কারণ সাদ্দ শব্দটি পুংলিঙ্গ, দাক্কা দিয়ে তার বর্ণনা চলে না। হ্রস্ব রূপটি ক্রিয়ামূল, আর সে ক্রিয়া বসে কোনো কিছু ভেঙে গুঁড়িয়ে দিলে। তাই এক কিরাআতে দেখা যায় পরে জায়গাটা কেমন হবে, অন্যটিতে দেখা যায় দেয়ালটার সঙ্গে কী করা হবে। তাবারী এখানে দুই কিরাআতের কথা তোলেননি, তবে তাঁর ব্যাখ্যায় দুটো কাছাকাছি আসে। তাঁর কথায়, মূল অর্থ হলো তিনি একে গুঁড়িয়ে দিলেন, তাই দাক্কা বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qatada Says 'I Don't Know'",
+          "bn": "কাতাদা বললেন, জানি না"
+        },
+        "p": [
+          {
+            "en": "What exactly will be levelled? The answer seems plain, and al-Muyassar and as-Sa'di give it: the barrier. At-Tabari, whose own words also speak of the levelling of this barrier, still keeps a quieter voice. Qatada says of this clause: 'I do not know whether He means by it the two mountains, or what is between them' (our translation). The pronoun in ja'alahu is one letter long. He could have guessed, and guessed well. He said that he did not know.",
+            "bn": "ঠিক কোনটা সমান হয়ে যাবে? জবাবটা সোজা মনে হয়, আর মুয়াসসার ও সা'দী সেটাই দেন: বাঁধটা। তাবারীর নিজের কথাতেও এই বাঁধ সমান হওয়ার কথাই আছে। তবু তিনি একটা নিচু গলা ধরে রাখেন। এ অংশ নিয়ে কাতাদা বলেছেন: 'আমি জানি না, এ দিয়ে তিনি দুই পাহাড় বোঝাচ্ছেন, নাকি দুটোর মাঝে যা আছে তা' (আমাদের অনুবাদ)। জাআলাহূ শব্দের শেষে সর্বনামটা আরবিতে মাত্র এক অক্ষর। তিনি অনুমান করে বলতে পারতেন, আর অনুমানটা ভালোই হতো। তিনি বললেন, জানি না।"
+          },
+          {
+            "en": "That restraint belongs to this subject. About the days ahead the verse tells us what is certain, not everything we might like to ask. Al-Baghawi brings here a report from Abu Hurayra (RA), raised to the Prophet ﷺ, about Ya'juj and Ma'juj digging at the wall. At-Tirmidhi, who has it at 3153, calls it hasan gharib, so it is only mentioned, and the reflection on 18:97 sets out what scholars said about it. Talk about the end of time goes wrong most easily where somebody cannot bear to say what Qatada said.",
+            "bn": "এ বিষয়ে এমন সংযমই মানায়। সামনের দিন নিয়ে আয়াত আমাদের জানায় কোনটা নিশ্চিত। যা যা জানতে ইচ্ছা করে, তার সব জানায় না। ইয়াজুজ ও মাজুজের প্রাচীর খোঁড়া নিয়ে বাগাভী এখানে আবু হুরায়রা (রাঃ) থেকে একটি বর্ণনা আনেন, যা নবী ﷺ পর্যন্ত পৌঁছানো। তিরমিযীতে এটি আছে ৩১৫৩ নম্বরে, আর তিনি একে হাসান গরীব বলেন। তাই এখানে শুধু উল্লেখ করা হলো। আলেমরা এ নিয়ে কী বলেছেন, তা আছে ১৮:৯৭ আয়াতের লেখায়। শেষ যুগের আলোচনা সবচেয়ে সহজে পথ হারায় সেখানে, যেখানে কেউ কাতাদার মতো 'আমি জানি না' বলতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brought Here, Not Said Here",
+          "bn": "এখানে আনা, এখানে বলা নয়"
+        },
+        "p": [
+          {
+            "en": "Two commentators also place reports beside this verse. At-Tabari writes wa-dhukira, it has been mentioned, that the levelling will come after 'Isa son of Maryam (AS) has killed the Dajjal. He then brings a report from Ibn Mas'ud (RA) about Ibrahim, Musa and 'Isa (AS) and the Hour. Ibn Majah records it too (4081). Neither of them grades it there, so it is only mentioned, and nothing in this article rests on it. The reflection on 7:187 treats the same report in the same way.",
+            "bn": "দুজন তাফসীরকার এ আয়াতের পাশে কিছু বর্ণনাও রাখেন। তাবারী লেখেন ওয়া যুকিরা, মানে উল্লেখ করা হয়েছে, এই সমান হওয়াটা ঘটবে ঈসা ইবন মারইয়াম (আঃ) দাজ্জালকে হত্যা করার পর। এরপর তিনি ইবন মাসঊদ (রাঃ) থেকে একটি বর্ণনা আনেন, যার বিষয় ইবরাহীম, মূসা ও ঈসা (আঃ) এবং কিয়ামত। ইবন মাজাহও এটি এনেছেন (৪০৮১)। দুজনের কেউই সেখানে এর মান বলেননি। তাই এখানে শুধু উল্লেখ করা হলো, এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই। ৭:১৮৭ আয়াতের লেখাতেও একই বর্ণনা এভাবেই এসেছে।"
+          },
+          {
+            "en": "Al-Baghawi brings Muslim's long hadith from an-Nawwas ibn Sam'an (RA) on the Dajjal, 'Isa (AS) and Ya'juj and Ma'juj. It is number 2937, and the reflection on 21:96 gives its wording. What he leaves undone is worth seeing. He has listed two meanings for the promise, and after the narrations he does not come back to say that one of them has won. At-Tabari, who gives only one meaning, calls the promise a miqat, an appointed time, and says that Allah appointed it. He does not say when it is.",
+            "bn": "বাগাভী আনেন নাওয়াস ইবন সামআন (রাঃ) থেকে মুসলিমের দীর্ঘ হাদীসটি, যার বিষয় দাজ্জাল, ঈসা (আঃ) আর ইয়াজুজ ও মাজুজ। এর নম্বর ২৯৩৭, ভাষ্য আছে ২১:৯৬ আয়াতের লেখায়। তিনি কোন কাজটা করেননি, সেটাও দেখার মতো। ওয়াদার দুটি অর্থ তিনি আগে দিয়েছেন, কিন্তু বর্ণনাগুলোর পর ফিরে এসে বলেননি যে একটাই ঠিক। তাবারী একটি অর্থই দেন। ওয়াদাটিকে তিনি বলেন মীকাত, মানে ঠিক করে রাখা সময়, আর বলেন, আল্লাহই তা ঠিক করেছেন। সেটা কখন, তা তিনি বলেন না।"
+          },
+          {
+            "en": "Near the end of his comment al-Baghawi brings something gentler. It is the hadith of Abu Sa'id al-Khudri (RA), found in Sahih al-Bukhari (1593), that Hajj and 'Umra to the House will still be made after Gog and Magog have come out. Its wording too is in the reflection on 21:96. Neither this hadith nor Muslim's says that it was spoken about this verse. Yet set beside it, this one is a comfort: the wall goes flat, and people are still on their way to worship.",
+            "bn": "বাগাভীর আলোচনার শেষ দিকে আছে কোমল একটা কথা। সেটি আবু সাঈদ খুদরী (রাঃ)-এর হাদীস, যা সহীহ বুখারীতে আছে (১৫৯৩): ইয়াজুজ ও মাজুজ বেরিয়ে আসার পরও বাইতুল্লাহর হজ ও উমরা চলবে। এর ভাষ্যও আছে ২১:৯৬ আয়াতের লেখায়। এ হাদীসে বা মুসলিমের হাদীসে বলা নেই যে তা এ আয়াত প্রসঙ্গে বলা। তবু পাশাপাশি রাখলে এটি মনে সাহস দেয়: দেয়াল মাটিতে মিশে যায়, আর মানুষ তখনো চলেছে ইবাদতের পথে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "True, Whatever Falls",
+          "bn": "যা-ই ভাঙুক, ওয়াদা সত্য"
+        },
+        "p": [
+          {
+            "en": "Wa-kana wa'du rabbi haqqa: and the promise of my Lord is true. Ibn Kathir explains, it will be, without escape. At-Tabari fills it in: what my Lord promised His creation about the levelling of this barrier, the coming out of these people and the rest of His promise is true, because He does not break His word, and nothing happens other than what He promised. Notice what gets the last place in the speech. The wall was given an end. The promise is simply called true.",
+            "bn": "ওয়াকানা ওয়া'দু রাব্বী হাক্কা: আর আমার রবের ওয়াদা সত্য। ইবন কাসীরের ব্যাখ্যা: তা হবেই, এড়ানোর উপায় নেই। তাবারী কথাটা ভরে দেন। এই বাঁধ সমান হওয়া, এই লোকদের বেরিয়ে আসা, আর তাঁর বাকি সব ওয়াদা, যা আমার রব তাঁর সৃষ্টিকে দিয়েছেন, সবই সত্য। কারণ তিনি ওয়াদা ভাঙেন না, আর তিনি যা ওয়াদা করেছেন তার বাইরে কিছু ঘটে না। কথার শেষ জায়গাটা কে পেল, খেয়াল করুন। দেয়ালের বেলায় বলা হলো তার শেষের কথা। ওয়াদার বেলায় শুধু বলা হলো, তা সত্য।"
+          },
+          {
+            "en": "One thing must be said plainly. The verse speaks of one barrier and of the people the Qur'an itself names behind it. It describes what it describes, and it licenses nothing against any nation, community or person living today. It gives no map, and no reader may pin these names on a neighbour. Nor does it excuse neglect. The man who said the wall would one day be flat had just seen it raised to the full height of the mountains, because the people in front of him needed to be safe now.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি বলছে একটি বাঁধের কথা, আর তার ওপারের সেই লোকদের কথা, কুরআন নিজে যাদের নাম নিয়েছে। যা বর্ণনা করার, তা-ই সে বর্ণনা করে। আজকের কোনো জাতি, সম্প্রদায় বা ব্যক্তির বিরুদ্ধে কোনো কিছুর অনুমতি সে দেয় না। কোনো মানচিত্রও দেয় না, আর প্রতিবেশীর গায়ে এ নাম লাগানোর অধিকার কোনো পাঠকের নেই। অবহেলার অজুহাতও এখানে নেই। যিনি বললেন দেয়ালটা একদিন মাটির সমান হবে, তিনিই এইমাত্র তা পাহাড়ের সমান উঁচু করে তুলেছেন। কারণ সামনের মানুষগুলোর নিরাপত্তা দরকার ছিল এখনই।"
+          },
+          {
+            "en": "So take something you have finished and are quietly proud of: a child raised, a business that stands, a class taught well. Say his three sentences over it. This is a mercy from my Lord: that keeps me from boasting. It will last as long as He has set: that loosens my grip. His promise is true: that leaves me somewhere to stand on the day it goes. Dhul-Qarnayn said all three while the wall was new. It is easier to learn them then than in the dust.",
+            "bn": "এবার এমন কিছুর কথা ভাবুন, যা আপনি শেষ করেছেন আর যা নিয়ে মনে মনে গর্ব হয়। হয়তো সন্তানকে বড় করা, দাঁড়িয়ে যাওয়া একটা ব্যবসা, কিংবা ভালো করে পড়ানো একটা ক্লাস। তার উপর যুলকারনাইনের তিনটি কথা বলে দেখুন। এ আমার রবের রহমত: এতে বড়াই থামে। তিনি যতদিন ঠিক করেছেন, ততদিনই এটা থাকবে: এতে মুঠি একটু আলগা হয়। তাঁর ওয়াদা সত্য: যেদিন জিনিসটা চলে যাবে, সেদিন দাঁড়ানোর একটা জায়গা থাকে। তিনটি কথাই তিনি বলেছিলেন দেয়াল যখন নতুন। ধুলোর মধ্যে বসে শেখার চেয়ে তখনই শেখা সহজ।"
+          }
+        ]
+      }
+    ]
+  },
   "18:99": {
     "sections": [
       {
