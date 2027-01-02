@@ -83715,6 +83715,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let the other side choose and speak before you press your own case; check that your courtesy is honest, and do not claim to know what lies behind theirs.",
     "lessonBn": "নিজের যুক্তি চাপানোর আগে অন্য পক্ষকে বেছে নিতে ও বলতে দিন। নিজের সৌজন্যটা খাঁটি কি না দেখে নিন, আর তাদের সৌজন্যের পেছনে কী আছে তা জানার দাবি করবেন না।"
+  },
+  "20:81": {
+    "reflectionEn": "The Children of Israel already have the food before them when the command comes: eat of the good things We have provided you. Nothing in the verse is suspicious of the pleasure of eating. It asks for one thing, that the gift should not become the place where I go too far. Going too far can look like forgetting who gave it, taking a share that was someone else's, or using the strength it gives me for something He dislikes. Then the tone turns grave. Whoever His anger comes upon has fallen. Plenty can make a person forget where the edges are. So I want to check my hands while they are still full. And the very next verse keeps the way back open.",
+    "reflectionBn": "বনী ইসরাঈলের সামনে খাবার আগেই এসে গেছে, তারপর হুকুম: আমি তোমাদের যে রিজিক দিয়েছি, তার ভালো জিনিস খাও। খাওয়ার আনন্দকে এ আয়াত কোথাও সন্দেহের চোখে দেখে না। শুধু একটা জিনিস চায়, দানটা যেন আমার সীমা ছাড়ানোর জায়গা হয়ে না ওঠে। সীমা ছাড়ানো নানা চেহারায় আসে। কে দিয়েছেন তা ভুলে যাওয়া। অন্যের ভাগে হাত দেওয়া। খাবার থেকে পাওয়া শক্তি এমন কাজে লাগানো, যা তিনি অপছন্দ করেন। এরপর কথার সুর ভারী হয়ে যায়। যার উপর তাঁর গজব এসে পড়ে, সে তো পড়েই গেল। প্রাচুর্যের মধ্যে থাকলে কিনারাটা কোথায়, মানুষ তা ভুলে যেতে পারে। তাই হাত ভরা থাকতে থাকতেই নিজের হাতের দিকে একবার তাকাতে চাই। আর ঠিক পরের আয়াতেই ফেরার পথ খোলা।",
+    "pointsEn": [
+      "Which good thing in my life do I enjoy every day without once connecting it to the One who provided it?",
+      "Is there something on my table, in my account or in my house that is really another person's right?",
+      "When life became easier for me, did I become more obedient or more careless?",
+      "Is there something I have more than enough of that someone near me could use today?",
+      "If I have already gone too far with a gift, what would one honest step back look like this week?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন ভালো জিনিসটা আমি প্রতিদিন ভোগ করি, অথচ একবারও মনে করি না এটা কে দিয়েছেন?",
+      "আমার খাবারে, টাকায় বা ঘরে এমন কিছু কি আছে, যা আসলে অন্য কারও হক?",
+      "জীবন যখন সহজ হলো, আমি কি আরও অনুগত হয়েছি, নাকি আরও বেপরোয়া?",
+      "আমার কাছে দরকারের চেয়ে বেশি এমন কিছু কি আছে, যা কাছের কারও আজই কাজে লাগতে পারে?",
+      "কোনো নিয়ামত নিয়ে যদি আগেই সীমা ছাড়িয়ে থাকি, এ সপ্তাহে ফিরে আসার একটা সৎ পদক্ষেপ কী হতে পারে?"
+    ],
+    "lessonEn": "Enjoy the good things Allah has provided, and guard the limits that come with them: thank Him, wrong no one, and do not spend His gifts on disobeying Him.",
+    "lessonBn": "আল্লাহর দেওয়া ভালো জিনিস উপভোগ করুন, সঙ্গে তার সীমাগুলোও রক্ষা করুন: তাঁর শুকরিয়া আদায় করুন, কারও হক মারবেন না, আর তাঁর দান দিয়ে তাঁরই নাফরমানি করবেন না।"
   }
 };
 

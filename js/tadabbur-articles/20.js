@@ -8375,6 +8375,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:81": {
+    "sections": [
+      {
+        "h": {
+          "en": "Permission Comes Before Warning",
+          "bn": "সতর্কতার আগে অনুমতি"
+        },
+        "p": [
+          {
+            "en": "Kulu min tayyibati ma razaqnakum: eat of the good things We have provided you. The words are addressed to the Children of Israel, after a rescue, an appointment at the Mount, manna and quails; the reflection on 20:80 tells of those gifts and of how the address is read. They describe what the text describes, and license nothing against any living person or community. Ash-Shawkani and Ibn Ashur both supply a phrase left unspoken before the verb: and We said to them, eat.",
+            "bn": "কুলূ মিন তাইয়িবাতি মা রাযাকনাকুম: আমি তোমাদের যে রিজিক দিয়েছি, তার ভালো জিনিস খাও। কথাগুলো বলা হচ্ছে বনী ইসরাঈলকে, শত্রুর হাত থেকে উদ্ধার, তুর পাহাড়ে সাক্ষাতের সময়, মান্না আর সালওয়ার পরে। সেই নিয়ামতের কথা, আর সম্বোধনটা কীভাবে বোঝা হয়েছে সে আলোচনা আছে ২০:৮০ আয়াতের লেখায়। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে; জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। শাওকানী আর ইবন আশূর দুজনেই দেখান, ক্রিয়াটার আগে একটা কথা উহ্য আছে: আর আমি তাদের বললাম, খাও।"
+          },
+          {
+            "en": "Is eating an order, then? Ar-Razi answers that this is not a command of obligation but of permission, like 5:2, when you leave the state of ihram, then hunt. Abu as-Su'ud says the sentence is there to declare the food allowed to them and to complete the favour. So the first thing this verse does is open a hand. The limit that follows is set around something already given and already allowed.",
+            "bn": "তাহলে খাওয়া কি ফরয হুকুম? রাযীর জবাব, এটা বাধ্যতার আদেশ নয়, অনুমতির আদেশ। যেমন ৫:২ আয়াতে আছে, ইহরাম থেকে বের হলে শিকার করো। আবুস সুঊদ বলেন, বাক্যটা এসেছে খাবার তাদের জন্য বৈধ এ কথা জানাতে আর নিয়ামতটা পূর্ণ করতে। কাজেই এ আয়াত প্রথমে হাত খুলে দেয়। এরপর যে সীমা আসে, তা এমন জিনিসের চারপাশে টানা, যা আগেই দেওয়া হয়েছে, আগেই হালাল করা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Delicious, Lawful, or Both",
+          "bn": "সুস্বাদু, হালাল, নাকি দুটোই"
+        },
+        "p": [
+          {
+            "en": "What makes these things tayyibat, good? At-Tabari gives two answers together: the provision you find appetising, and the lawful part of it that We made good for you. Al-Qurtubi starts with the delicious, then adds, under the words it is said, the lawful, since no human being had a hand in this food through which a doubt could enter. Ar-Razi gives the lawful reading to al-Kalbi and Muqatil, and says the two can be combined.",
+            "bn": "এ জিনিসগুলো তাইয়িবাত, অর্থাৎ ভালো, কোন অর্থে? তাবারী একসঙ্গে দুটি জবাব রাখেন: যে রিজিক খেতে তোমাদের মন চায়, আর তার হালাল অংশ, যা আমি তোমাদের জন্য ভালো করে দিয়েছি। কুরতুবী শুরু করেন সুস্বাদু দিয়ে। তারপর 'বলা হয়' বলে যোগ করেন হালাল অর্থটা, কারণ এ খাবারে কোনো মানুষের হাত লাগেনি, যা দিয়ে সন্দেহ ঢুকতে পারে। রাযী হালাল অর্থটা কালবী আর মুকাতিলের নামে আনেন, আর বলেন দুটো অর্থ একসঙ্গে নেওয়া চলে।"
+          },
+          {
+            "en": "Ibn 'Atiyya joins them as well: the lawful that is also pleasant, because the sense in this place gathers both. He adds that scholars differed over which meaning comes first when the Qur'an says tayyib; Malik said the lawful, ash-Shafi'i said what people find agreeable. The same five words stand in 2:57, and the reflection there follows the discussion further. One remark of our own: in none of these readings is enjoying the food the fault.",
+            "bn": "ইবন আতিয়্যাও দুটোকে মেলান: এমন হালাল, যা খেতেও ভালো, কারণ এ জায়গায় অর্থটা দুটোকেই ধারণ করে। তিনি আরও জানান, কুরআনে তাইয়িব শব্দের প্রথম অর্থ কোনটা, তা নিয়ে আলিমদের মতভেদ আছে। মালিক বলেছেন হালাল, শাফিঈ বলেছেন মানুষের মনে যা ভালো লাগে। এই পাঁচটি শব্দ ২:৫৭ আয়াতেও আছে, সেখানকার লেখায় আলোচনাটা আরও এগিয়েছে। একটা কথা আমাদের নিজেদের: এসব ব্যাখ্যার কোনোটাতেই খাবার উপভোগ করা দোষ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Overstepping Could Mean",
+          "bn": "সীমা ছাড়ানো মানে কী কী"
+        },
+        "p": [
+          {
+            "en": "Wa la tatghaw fihi: and do not overstep in it. Al-Qurtubi defines tughyan as passing beyond, into what is not allowed. One gloss is about other people. Ibn 'Abbas (RA), in at-Tabari and al-Baghawi, says: do not wrong. At-Tabari spells it out, let no person among you wrong another in it, and al-Muyassar says the same. Abu Hayyan passes on a fuller wording from Ibn 'Abbas, in which the wrong is to take the food from a companion without right.",
+            "bn": "ওয়ালা তাতগাও ফীহি: আর এতে সীমা ছাড়িয়ো না। কুরতুবী তুগইয়ানের সংজ্ঞা দেন, যা বৈধ নয় সেদিকে পেরিয়ে যাওয়া। একটা ব্যাখ্যা অন্য মানুষকে নিয়ে। তাবারী ও বাগাভীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন: জুলুম কোরো না। তাবারী খুলে বলেন, এ নিয়ে তোমরা একে অন্যের উপর জুলুম কোরো না। মুয়াসসারও তা-ই বলে। আবু হাইয়ান ইবন আব্বাস থেকে আরেকটু লম্বা কথা আনেন। সেখানে জুলুমটা হলো হক ছাড়াই সঙ্গীর কাছ থেকে খাবার নিয়ে নেওয়া।"
+          },
+          {
+            "en": "A second group hears ingratitude, or misuse of the gift. Al-Kalbi, in al-Baghawi: do not deny the favour and so become transgressors. Ibn Ashur calls tughyan the severest pride, and explains that to be forbidden it in provision is to be forbidden leaving off thanks and caring little for the worship of the Giver. As-Sa'di names two things: using His provision in acts of disobedience, and growing insolent with the favour. Al-Qurtubi's first gloss is close to this: do not let plenty and well-being carry you into disobeying.",
+            "bn": "দ্বিতীয় দল এখানে শোনেন অকৃতজ্ঞতা বা নিয়ামতের অপব্যবহারের কথা। বাগাভীর বর্ণনায় কালবী বলেন: নিয়ামত অস্বীকার কোরো না, তাহলে সীমালঙ্ঘনকারী হয়ে যাবে। ইবন আশূরের মতে তুগইয়ান হলো চরম অহংকার। রিজিকের বেলায় তা নিষেধ করার মানে, শুকরিয়া ছেড়ে দেওয়া আর নিয়ামতদাতার ইবাদতকে হালকা করে দেখা নিষেধ। সা'দী দুটি জিনিসের নাম নেন: তাঁর রিজিক নাফরমানিতে খরচ করা, আর নিয়ামত পেয়ে উদ্ধত হওয়া। কুরতুবীর প্রথম ব্যাখ্যাও এর কাছাকাছি: সচ্ছলতা আর ভালো থাকা যেন তোমাদের নাফরমানির দিকে টেনে না নেয়।"
+          },
+          {
+            "en": "A third group hears quantity. Ibn Kathir: do not take it without need and so go against what I order you. Muqatil says they had been told not to put any of the manna and quails aside for the next day. Al-Qurtubi and al-Mawardi list, among other views, not storing more than a day and a night's worth. The verse itself never mentions storing, and that rule, as Muqatil tells it, was about this particular food. We would add that it is no measure for anyone's plate or cupboard today. The reflection on 2:57 gives the reports.",
+            "bn": "তৃতীয় দল শোনেন পরিমাণের কথা। ইবন কাসীর: দরকার ছাড়া নিয়ে আমার হুকুমের বিরুদ্ধে যেয়ো না। মুকাতিল বলেন, মান্না আর সালওয়া পরের দিনের জন্য তুলে রাখতে তাদের নিষেধ করা হয়েছিল। কুরতুবী ও মাওয়ার্দী অন্য মতের সঙ্গে এ মতটাও আনেন: এক দিন এক রাতের বেশি জমিয়ো না। আয়াত নিজে কিন্তু জমানোর কথা বলেনি। আর মুকাতিল যেভাবে বলেন, তাতে নিয়মটা ছিল বিশেষ ওই খাবার নিয়ে। আমরা যোগ করি, আজ কারও থালা বা ভাঁড়ার মাপার মাপকাঠি এটা নয়। বর্ণনাগুলো আছে ২:৫৭ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Gift Like a Vessel",
+          "bn": "পাত্রের মতো ঘিরে থাকা দান"
+        },
+        "p": [
+          {
+            "en": "Must one of these be chosen? Az-Zamakhshari gathers many into a single list: being ungrateful for the favour, letting amusement and comfort distract from thanking for it, spending it on sins, holding back what the poor are owed from it, squandering it, and turning vain and proud. Ash-Shawkani, after his own list, says nothing prevents taking the word in all these senses, since each of them can truly be called overstepping. Ibn Kathir and at-Tabari, by contrast, each settle on a narrower sense.",
+            "bn": "এর মধ্যে একটাকেই কি বেছে নিতে হবে? যামাখশারী অনেকগুলোকে এক তালিকায় আনেন: নিয়ামতের প্রতি অকৃতজ্ঞ হওয়া, আমোদ আর আরামে ডুবে শুকরিয়া ভুলে যাওয়া, তা গুনাহের কাজে খরচ করা, গরিবের হক আটকে রাখা, অপচয় করা, আর দম্ভ ও অহংকারে ফুলে ওঠা। শাওকানী নিজের তালিকা দেওয়ার পর বলেন, শব্দটাকে এই সব অর্থে নিতে কোনো বাধা নেই, কারণ এর প্রতিটাকেই সীমা ছাড়ানো বলা যায়। অন্যদিকে ইবন কাসীর ও তাবারী দুজনেই থামেন তুলনায় সরু একটা অর্থে।"
+          },
+          {
+            "en": "The small word fihi, in it, draws a comment from Ibn Ashur. He reads it as an image: abundant favour is like a vessel that surrounds the person who enjoys it, and overstepping is pictured as settling inside that vessel. Our own observation follows from his. Someone surrounded by a thing on every side stops seeing its edges. That may be why plenty needs a warning that hunger does not, and why the warning is spoken while the food is still being given.",
+            "bn": "ফীহি, অর্থাৎ 'এতে', এই ছোট্ট শব্দটা নিয়ে ইবন আশূর কথা বলেন। তিনি এতে একটা ছবি দেখেন: প্রচুর নিয়ামত যেন একটা পাত্র, যে ভোগ করে তাকে চারদিক থেকে ঘিরে রেখেছে, আর সীমা ছাড়ানোটা যেন সেই পাত্রের ভেতরে এসে বসে। এর পরের কথাটা আমাদের নিজেদের। চারপাশ থেকে যা ঘিরে থাকে, তার কিনারা আর চোখে পড়ে না। হয়তো এ কারণেই প্রাচুর্যের যে সতর্কতা লাগে, ক্ষুধার তা লাগে না। আর হয়তো এ কারণেই খাবার দেওয়া চলতে থাকা অবস্থাতেই সতর্কবাণীটা শোনানো হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Falling Due, or Coming Down",
+          "bn": "পাওনা হওয়া, নাকি নেমে আসা"
+        },
+        "p": [
+          {
+            "en": "Fa-yahilla 'alaykum ghadabi: lest My anger come upon you. Two readings are recorded. Al-Kisa'i, and with him, in al-Qurtubi, al-A'mash and Yahya ibn Waththab, read yahulla and then yahlul, with u; the rest read yahilla and yahlil, with i. At-Tabari explains the difference. With i, the anger becomes due upon you; with u, it falls and comes down on you. He gives the first to the general body of readers in the Hijaz, Basra and Kufa, and the second to a group of Kufans.",
+            "bn": "ফাইয়াহিল্লা আলাইকুম গাদাবী: তাহলে তোমাদের উপর আমার গজব এসে পড়বে। এখানে দুটি কিরাআত আছে। কিসাঈ, আর কুরতুবীর বর্ণনায় তাঁর সঙ্গে আ'মাশ ও ইয়াহইয়া ইবন ওয়াসসাব পেশ দিয়ে পড়েন, ইয়াহুল্লা ও ইয়াহলুল। বাকিরা যের দিয়ে পড়েন, ইয়াহিল্লা ও ইয়াহলিল। তাবারী পার্থক্যটা বোঝান। যের দিয়ে অর্থ, গজব তোমাদের উপর পাওনা হয়ে যাবে। পেশ দিয়ে অর্থ, তা তোমাদের উপর ঘটবে, নেমে আসবে। প্রথমটা তিনি হিজায, বসরা ও কুফার সাধারণ কারীদের পাঠ বলেন, দ্বিতীয়টা কুফার একদলের।"
+          },
+          {
+            "en": "Each vowel carries a picture. For the i, az-Zamakhshari and Ibn Ashur point to a debt: the Arabs use this verb when the time for payment has arrived. The anger is then like something owed that has reached its date. For the act of coming down, Ibn Ashur offers another image, an army that descends on a people's homes and stays there. Both are pictures for the verb, not descriptions of Allah.",
+            "bn": "প্রতিটা হরকতের সঙ্গে আছে একটা ছবি। যেরের বেলায় যামাখশারী ও ইবন আশূর দেখান ঋণের দিকে: পরিশোধের সময় এসে গেলে আরবরা এই ক্রিয়াই ব্যবহার করে। গজব তখন যেন এমন এক দেনা, যার তারিখ এসে গেছে। নেমে আসার অর্থের জন্য ইবন আশূর আনেন আরেক ছবি: কোনো জাতির বসতিতে একটা বাহিনী এসে নামল, আর সেখানেই থেকে গেল। দুটোই ক্রিয়াটা বোঝানোর ছবি, আল্লাহর বর্ণনা নয়।"
+          },
+          {
+            "en": "Scholars weighed the two differently. Al-Farra' says the i is dearer to him, because the explanation handed down was becoming due, and then adds that each is right, God willing. Al-Qurtubi, calling the meanings close, holds the i worthier, since the readers agree on it in the words and a lasting punishment comes upon him, which stand in 11:39 and 39:40. At-Tabari will not rank them: both are well-known readings, and these people had been warned of both meanings. The article leaves the matter with them.",
+            "bn": "দুটোর ওজন সবাই একভাবে মাপেননি। ফাররা বলেন, যের তাঁর কাছে বেশি পছন্দের, কারণ তাফসীরে পাওনা হওয়ার অর্থটাই এসেছে। এরপর যোগ করেন, ইনশাআল্লাহ দুটোই ঠিক। কুরতুবী অর্থ দুটোকে কাছাকাছি বলেও যেরকে বেশি উপযুক্ত মনে করেন, কারণ 'আর তার উপর এসে পড়বে স্থায়ী আযাব' কথাটিতে কারীরা যেরেই একমত। কথাটি আছে ১১:৩৯ ও ৩৯:৪০ আয়াতে। তাবারী কোনোটাকে উপরে রাখেন না: দুটোই প্রসিদ্ধ কিরাআত, আর ওই মানুষদের দুই অর্থেই সতর্ক করা হয়েছিল। এ লেখা বিষয়টা তাঁদের কাছেই রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Anger Not Like Human Anger",
+          "bn": "এ গজব মানুষের রাগ নয়"
+        },
+        "p": [
+          {
+            "en": "What is meant by My anger? The commentaries word it in two ways. At-Tabari writes, My punishment will come down on you, though he also reports Qatada saying simply, My anger will come down on you. Al-Qurtubi says that Allah's anger is His punishment, His retribution and His torment. Ibn Kathir keeps the verb of the verse: I will be angry with you. As-Sa'di does too, and lists two steps: I will be angry with you, and then I will punish you. Both wordings are reported here as they stand.",
+            "bn": "আমার গজব বলতে কী বোঝায়? তাফসীরগুলো দুভাবে কথাটা বলে। তাবারী লেখেন, তোমাদের উপর আমার শাস্তি নেমে আসবে। আবার কাতাদা থেকে সোজা কথাটাও আনেন, তোমাদের উপর আমার গজব নেমে আসবে। কুরতুবী বলেন, আল্লাহর গজব মানে তাঁর শাস্তি, তাঁর প্রতিশোধ, তাঁর আযাব। ইবন কাসীর আয়াতের কথাটাই রাখেন: আমি তোমাদের উপর রাগান্বিত হব। সা'দীও তা-ই রাখেন, আর দুটো ধাপ দেখান: আমি তোমাদের উপর রাগান্বিত হব, তারপর তোমাদের শাস্তি দেব। দুই রকম কথাই এখানে যেমন আছে তেমন রাখা হলো।"
+          },
+          {
+            "en": "Al-Alusi adds a caution that keeps the mind from a wrong picture. In human beings, he says, anger is the blood of the heart boiling when a person wants to retaliate; when Allah is described with it, that is certainly not what is meant, but a meaning that befits Him. The verse also ties the anger to a cause. Al-Qurtubi notes that the verb comes as the answer to the prohibition: do not overstep, for then it would come. Nobody is told that it arrives without reason, and hunger, debt, illness or poverty is nowhere in the verse called a sign of it.",
+            "bn": "আলূসী একটা সতর্কতা যোগ করেন, যাতে মনে ভুল ছবি না আসে। মানুষের বেলায় রাগ হলো বদলা নিতে চাইলে হৃদয়ের রক্ত টগবগ করে ওঠা। আল্লাহর বেলায় শব্দটা এলে নিশ্চিতভাবেই সে অর্থ নয়, বরং এমন অর্থ, যা তাঁর শানের উপযুক্ত। আয়াতটা গজবকে একটা কারণের সঙ্গেও বাঁধে। কুরতুবী দেখান, ক্রিয়াটা এসেছে নিষেধের জবাব হয়ে: সীমা ছাড়িয়ো না, ছাড়ালে তা এসে পড়বে। বিনা কারণে তা আসে, এমন কথা কাউকে বলা হয়নি। ক্ষুধা, ঋণ, অসুখ বা দারিদ্র্যকেও আয়াতের কোথাও গজবের চিহ্ন বলা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hawa, a Fall From Height",
+          "bn": "উঁচু জায়গা থেকে পতন"
+        },
+        "p": [
+          {
+            "en": "Wa man yahlil 'alayhi ghadabi fa-qad hawa: and whoever My anger comes upon has fallen. Al-Qurtubi explains hawa as dropping from high to low, and passes on az-Zajjaj's gloss: he has perished, that is, gone to al-Hawiya, the bottom of the Fire. Ibn 'Abbas (RA), in at-Tabari and Ibn Kathir, says: he has become wretched. Al-Mawardi sets out two views, that he has fallen into the Fire, or that he has perished in this world. The name al-Hawiya is studied at 101:9.",
+            "bn": "ওয়া মান ইয়াহলিল আলাইহি গাদাবী ফাকাদ হাওয়া: আর যার উপর আমার গজব এসে পড়ে, সে তো পড়েই গেল। কুরতুবীর ব্যাখ্যায় 'হাওয়া' ক্রিয়াটার মানে উঁচু জায়গা থেকে নিচে পড়া। যাজ্জাজের কথাও তিনি আনেন: সে ধ্বংস হলো, অর্থাৎ হাবিয়ায় গেল, যা আগুনের তলদেশ। তাবারী ও ইবন কাসীরের বর্ণনায় ইবন আব্বাস (রাঃ) বলেন: সে হতভাগা হলো। মাওয়ার্দী দুটি মত রাখেন: সে আগুনে পড়ল, অথবা দুনিয়াতেই ধ্বংস হলো। হাবিয়া নামটা নিয়ে আলোচনা আছে ১০১:৯ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Ibn 'Atiyya asks what sort of fall this is. A person who lands in a calamity after having been clear of it, he says, is likened to someone who drops. Ibn Ashur makes it a fall from a mountain or a roof, used for a ruin after which there is no getting up. Our own remark is that falling needs a height. The people addressed had been lifted out of bondage and fed from above, so the image fits those who have much to lose.",
+            "bn": "এ কেমন পড়া, ইবন আতিয়্যা তা খুলে বলেন। বিপদ থেকে মুক্ত থাকার পর যে তাতে গিয়ে পড়ে, তাকে তুলনা করা হয়েছে উপর থেকে পড়ে যাওয়া মানুষের সঙ্গে। ইবন আশূরের কাছে এটা পাহাড় বা ছাদ থেকে পড়া, এমন ধ্বংসের জন্য বলা, যার পরে আর উঠে দাঁড়ানো নেই। আমাদের নিজেদের একটা কথা: পড়তে হলে আগে উঁচুতে থাকতে হয়। যাদের বলা হচ্ছে, তাদের দাসত্ব থেকে তুলে আনা হয়েছিল, উপর থেকে খাবার দেওয়া হয়েছিল। যার হারানোর অনেক কিছু আছে, ছবিটা তাকেই মানায়।"
+          },
+          {
+            "en": "The passage does not end at the fall. Abu Hayyan says that once Allah had warned of overstepping and of His anger, He opened the door of hope to those who repent. Ibn Ashur says 20:82 guides to what repairs overstepping if it has happened: repentance and good work. The warning names no living person, and no reader is told here that Allah is angry with them. A frightened reader should not stop at fallen; the next verse speaks of forgiveness, and has its own page.",
+            "bn": "কথাটা পতনে এসে শেষ হয় না। আবু হাইয়ান বলেন, সীমা ছাড়ানো আর গজব নিয়ে সতর্ক করার পর আল্লাহ তওবাকারীদের জন্য আশার দরজা খুলে দিলেন। ইবন আশূরের মতে সীমা ছাড়ানো হয়ে গেলে কী করলে তা শোধরায়, ২০:৮২ সে পথ দেখায়: তওবা আর নেক আমল। সতর্কবাণীতে জীবিত কারও নাম নেই, আর আল্লাহ তার উপর রাগ করে আছেন, এমন কথা এখানে কোনো পাঠককে বলা হয়নি। ভয় পাওয়া পাঠক যেন 'পড়ে গেল' কথাটায় থেমে না যান। পরের আয়াত ক্ষমার কথা বলে, তার আলাদা লেখা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taken Without Greed",
+          "bn": "লোভ ছাড়া নেওয়া"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here brings a hadith about how provision should be taken. This narration is general, and its link to the verse is ours. In Sahih al-Bukhari (1472), Hakim ibn Hizam (RA) tells how he asked the Prophet ﷺ for something three times and was given each time. Then came advice, in gist: wealth is attractive; whoever takes it with a generous heart is blessed in it, whoever takes it with greed is not, and is never satisfied; and the hand that gives is better than the hand that receives.",
+            "bn": "রিজিক কীভাবে নিতে হয়, এ নিয়ে কোনো হাদীস এখানে পড়া তাফসীরগুলো আনেনি। নিচের হাদীসটা সাধারণ, এ আয়াতের সঙ্গে জুড়েছি আমরা। সহীহ বুখারীতে (১৪৭২) হাকীম ইবন হিযাম (রাঃ) বলেন, তিনি নবী ﷺ-এর কাছে তিনবার চেয়েছিলেন, তিনবারই পেয়েছিলেন। এরপর এল উপদেশ, এখানে শুধু সারকথা: সম্পদ মন টানে। যে উদার মনে নেয়, তার জন্য তাতে বরকত হয়। যে লোভ নিয়ে নেয়, তার জন্য হয় না, তার তৃপ্তিও আসে না। আর যে হাত দেয়, তা যে হাত নেয় তার চেয়ে ভালো।"
+          },
+          {
+            "en": "The hadith does not call wealth foul, and the verse calls the food good. Set beside 20:81, and only as our reflection, it suggests one way to notice overstepping early: the getting goes on, and contentment does not come. It speaks of greed, not of appetite or need. Hakim was given each time he asked, before any advice came, so we do not read it as shaming anyone who asks in hardship or lives on another's help. The reflection on 2:273 turns to the needy person whom nobody notices.",
+            "bn": "হাদীসটা সম্পদকে খারাপ বলে না, আর আয়াতটা খাবারকে বলে ভালো। ২০:৮১ আয়াতের পাশে রাখলে, আর এটা শুধু আমাদেরই ভাবনা, সীমা ছাড়ানো আগেভাগে টের পাওয়ার একটা উপায় মেলে: পাওয়া চলছে, অথচ মন ভরছে না। কথাটা লোভ নিয়ে, খিদে বা অভাব নিয়ে নয়। হাকীম যতবার চেয়েছেন, ততবারই পেয়েছেন, উপদেশ এসেছে তার পরে। তাই কষ্টে পড়ে যে চায়, বা অন্যের সাহায্যে যার দিন চলে, হাদীসটা তাকে লজ্জা দেয় বলে আমরা মনে করি না। যে অভাবীকে কেউ লক্ষ করে না, তার কথা আছে ২:২৭৩ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Checking My Own Full Hands",
+          "bn": "নিজের ভরা হাতের হিসাব"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The warning was spoken to the Children of Israel about the food they were given. It licenses nothing against any Jewish person or community living today, and it gives nobody the right to point at hardship or comfort, another's or their own, and call it Allah's anger. Al-Biqa'i hears the last clause as open to everyone: whoever it comes upon, from among you or from others. So each reader looks to their own hands, and leaves other people to Allah.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। সতর্কবাণীটা বলা হয়েছিল বনী ইসরাঈলকে, তাদের দেওয়া খাবার নিয়ে। আজ বেঁচে থাকা কোনো ইহুদি ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। অন্যের হোক বা নিজের, কষ্ট বা আরাম দেখিয়ে সেটাকে আল্লাহর গজব বলার অধিকারও কাউকে দেয় না। বিকাঈ শেষ কথাটা সবার জন্য খোলা দেখেন: যার উপরই তা আসে, তোমাদের মধ্য থেকে হোক বা অন্যদের। তাই প্রত্যেক পাঠক দেখবেন নিজের হাত, অন্যদের ছেড়ে দেবেন আল্লাহর কাছে।"
+          },
+          {
+            "en": "The glosses turn easily into questions for an evening. Did I thank Him for what I ate today? Is any of it owed to someone else, a worker, a relative, a poor neighbour? Did the strength it gave me go into something He dislikes? None of these asks me to enjoy the meal less, or to count what I eat. A reader for whom food is already a worry, through illness, want or scruple, can begin with the first word of the verse: eat. The rest is to remember whose provision it is, and who else has a right in it.",
+            "bn": "ব্যাখ্যাগুলো সহজেই এক সন্ধ্যার কয়েকটা প্রশ্ন হয়ে যায়। আজ যা খেলাম, তার জন্য কি তাঁর শুকরিয়া আদায় করেছি? এর কিছু কি অন্য কারও পাওনা, কোনো শ্রমিকের, আত্মীয়ের, গরিব প্রতিবেশীর? খাবার থেকে পাওয়া শক্তি কি এমন কাজে গেছে, যা তিনি অপছন্দ করেন? কোনো প্রশ্নই খাবারটা কম উপভোগ করতে বলে না, কতটুকু খেলাম তা গুনতেও বলে না। অসুখ, অভাব বা খুঁতখুঁতে ভয়ের কারণে খাবারই যাঁর দুশ্চিন্তা, তিনি শুরু করতে পারেন আয়াতের প্রথম শব্দটা দিয়ে: খাও। বাকিটা শুধু মনে রাখা, এ রিজিক কার, আর এতে আর কার হক আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "20:82": {
     "sections": [
       {
