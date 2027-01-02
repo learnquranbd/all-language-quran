@@ -79561,6 +79561,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You will be helpless at your birth, your death and your rising. Live now in a way that turns to Allah, for peace on those days is His to give.",
     "lessonBn": "জন্ম, মৃত্যু আর পুনরুত্থান, তিন সময়েই মানুষ অসহায়। এখন থেকেই আল্লাহমুখী হয়ে বাঁচুন, কারণ সেই দিনগুলোর শান্তি কেবল তাঁরই হাতে।"
+  },
+  "27:89": {
+    "reflectionEn": "The mountains have passed like clouds, and dread is everywhere. Into that fear comes a short, calm sentence: whoever comes with the good deed has better than it, and such people are safe from the terror of that Day. It does not say how large the deed was, or who noticed it. It says only that the person arrived with it. So much of what I do slips through my fingers on the way: done for praise, spoiled by a boast, dropped when it grew dull. What will still be with me when I arrive? I cannot make that Day less frightening. I can say today, and mean it, that there is no god but Allah, and then live as someone who meant it.",
+    "reflectionBn": "পাহাড় মেঘের মতো সরে গেছে, চারদিকে আতঙ্ক। সেই ভয়ের ভেতর নেমে আসে ছোট্ট, শান্ত এক বাক্য: যে নেক আমল নিয়ে আসবে, সে পাবে তার চেয়েও উত্তম, আর তারা সেদিনের আতঙ্ক থেকে নিরাপদ থাকবে। আমলটা কত বড় ছিল, কে তা দেখেছিল, আয়াত সে কথা তোলে না। শুধু বলে, মানুষটি তা সঙ্গে নিয়ে পৌঁছেছে। আমার কত কাজ তো পথেই হাত গলে পড়ে যায়। কোনোটা করি বাহবার জন্য, কোনোটা নষ্ট করি বড়াই করে, কোনোটা একঘেয়ে লাগলেই ছেড়ে দিই। পৌঁছানোর সময় আমার সঙ্গে কী থাকবে? সেই দিনের ভয় কমানোর সাধ্য আমার নেই। তবে আজ মন থেকে বলতে পারি, আল্লাহ ছাড়া কোনো ইলাহ নেই। তারপর এমনভাবে বাঁচতে পারি, যেন কথাটা সত্যিই মন থেকে বলেছি।",
+    "pointsEn": [
+      "If I arrived today, which of my good deeds would still be in my hands, and which did I lose on the way?",
+      "When I say there is no god but Allah, is my heart sure of it, or has my tongue grown used to the words?",
+      "What frightens me most about this week, and how does it look beside the terror of that Day?",
+      "Do I treat Allah's promise of safety as a reason to do more, or as an excuse to do less?",
+      "What good could I do today that nobody but Allah will ever know about?"
+    ],
+    "pointsBn": [
+      "আজই যদি পৌঁছে যাই, আমার কোন নেক আমলগুলো তখনো হাতে থাকবে, আর কোনগুলো পথেই হারিয়েছি?",
+      "যখন বলি আল্লাহ ছাড়া কোনো ইলাহ নেই, তখন আমার অন্তর কি তাতে নিশ্চিত, নাকি জিভ শুধু কথাটায় অভ্যস্ত হয়ে গেছে?",
+      "এ সপ্তাহে কোন জিনিস আমাকে সবচেয়ে বেশি ভয় দেখাচ্ছে? সেদিনের আতঙ্কের পাশে রাখলে সেটাকে কেমন দেখায়?",
+      "আল্লাহর দেওয়া নিরাপত্তার ওয়াদা কি আমাকে আরও আমল করতে টানে, নাকি কম করার অজুহাত হয়ে দাঁড়ায়?",
+      "আজ এমন কোন ভালো কাজ করতে পারি, যার কথা আল্লাহ ছাড়া আর কেউ কোনোদিন জানবে না?"
+    ],
+    "lessonEn": "Live so that you arrive with a good deed still in your hands, beginning with sincere faith in Allah alone; He repays with better than it, and with safety on that Day of terror.",
+    "lessonBn": "এমনভাবে বাঁচুন, যেন নেক আমল হাতে নিয়েই পৌঁছাতে পারেন। শুরুটা হোক এক আল্লাহর প্রতি খাঁটি ঈমান দিয়ে। তিনি দেবেন তার চেয়েও উত্তম প্রতিদান, আর আতঙ্কের সেই দিনে নিরাপত্তা।"
   }
 };
 

@@ -8843,6 +8843,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:89": {
+    "sections": [
+      {
+        "h": {
+          "en": "Good News After the Horn",
+          "bn": "শিঙ্গার পরে সুসংবাদ"
+        },
+        "p": [
+          {
+            "en": "Man ja'a bil-hasanati fa-lahu khayrun minha, wa hum min faza'in yawma'idhin aminun: whoever comes with the good deed has better than it, and they, from the terror of that Day, are safe. The Horn of 27:87 has sounded and the mountains of 27:88 have begun to move. Ibn Kathir says that Allah now makes clear the state of the blessed and the wretched on that Day. This verse speaks of the first group, and 27:90 of the second.",
+            "bn": "মান জাআ বিল-হাসানাতি ফালাহূ খাইরুম মিনহা, ওয়া হুম মিন ফাযাইন ইয়াওমাইযিন আমিনূন: যে নেক আমল নিয়ে আসবে, সে পাবে তার চেয়েও উত্তম, আর সেদিনের আতঙ্ক থেকে তারা থাকবে নিরাপদ। ২৭:৮৭ আয়াতের শিঙ্গা বেজে গেছে, ২৭:৮৮ আয়াতের পাহাড় চলতে শুরু করেছে। ইবন কাসীর বলেন, আল্লাহ এবার জানিয়ে দিচ্ছেন সেদিন সৌভাগ্যবান আর হতভাগাদের কী অবস্থা হবে। প্রথম দলের কথা এ আয়াতে, দ্বিতীয় দলের কথা ২৭:৯০ আয়াতে।"
+          },
+          {
+            "en": "Eleven Arabic words carry two promises: a return better than what was brought, and safety from fear. Three questions hang on them. What is the good deed? In what sense is the return better than it? And from which terror are these people safe? The commentaries read here answer all three, and not always with one voice. That one must arrive with a deed, and not merely have done it, is taken up in the reflection on 6:160.",
+            "bn": "আরবি ১১টি শব্দে দুটি ওয়াদা: যা আনা হলো তার চেয়ে উত্তম প্রতিদান, আর ভয় থেকে নিরাপত্তা। এর সঙ্গে জড়িয়ে আছে তিনটি প্রশ্ন। নেক আমলটি কী? প্রতিদান কোন অর্থে তার চেয়ে উত্তম? আর কোন আতঙ্ক থেকে এরা নিরাপদ? এখানে যে তাফসীরগুলো পড়া হয়েছে, সেগুলোতে তিনটিরই জবাব আছে, তবে সব জায়গায় একই সুরে নয়। আমল শুধু করা আর তা সঙ্গে নিয়ে পৌঁছানো যে এক কথা নয়, সে আলোচনা আছে ৬:১৬০ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Sentence, or Every Obedience",
+          "bn": "একটি বাক্য, নাকি সব আনুগত্য"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains the opening as whoever comes to Allah with His oneness, with faith in Him, and with the words la ilaha illa Allah, his heart certain of them. He reports the same gloss from Ibn 'Abbas (RA), and al-Qurtubi adds the name of Ibn Mas'ud (RA). Ibn Kathir gives it from Zayn al-'Abidin. Al-Baghawi calls it the word of sincerity, the testimony that there is no god but Allah. Qatada's answer, in al-Baghawi and Ibn Kathir, is a single word: sincerity.",
+            "bn": "তাবারী শুরুর কথাটি ব্যাখ্যা করেন এভাবে: যে আল্লাহর কাছে আসবে তাঁর তাওহীদ নিয়ে, তাঁর প্রতি ঈমান নিয়ে, আর অন্তরের ইয়াকীনসহ লা ইলাহা ইল্লাল্লাহ কথাটি নিয়ে। একই ব্যাখ্যা তিনি বর্ণনা করেন ইবন আব্বাস (রাঃ) থেকে। কুরতুবী এর সঙ্গে ইবন মাসঊদ (রাঃ)-এর নামও জোড়েন। ইবন কাসীর এটি আনেন যাইনুল আবিদীন থেকে। বাগাভীর ভাষায় এ হলো ইখলাসের কালিমা, অর্থাৎ আল্লাহ ছাড়া কোনো ইলাহ নেই এই সাক্ষ্য। বাগাভী ও ইবন কাসীরে কাতাদার জবাব একটিমাত্র শব্দ: ইখলাস।"
+          },
+          {
+            "en": "Others leave the word open. Al-Baghawi records, under it is said, that it means every act of obedience, and al-Qurtubi, in the same way, the performing of all the obligations. As-Sa'di calls al-hasanah a generic noun that takes in every good deed, whether of the tongue, the limbs or the heart. The Muyassar puts faith and deeds side by side: whoever comes with Allah's oneness, with faith in Him and worship of Him alone, and with righteous works.",
+            "bn": "অন্যরা শব্দটিকে খোলা রাখেন। বাগাভী 'বলা হয়' বলে আনেন, এর অর্থ আনুগত্যের প্রতিটি কাজ। কুরতুবীও একইভাবে আনেন, সব ফরয আদায় করা। সা'দী বলেন, আল-হাসানাহ এমন এক জাতিবাচক শব্দ, যা মুখের, অঙ্গের বা অন্তরের প্রতিটি নেক আমলকে ধরে। মুয়াসসার ঈমান আর আমলকে পাশাপাশি রাখে: যে আসবে আল্লাহর তাওহীদ নিয়ে, তাঁর প্রতি ঈমান ও একমাত্র তাঁরই ইবাদত নিয়ে, আর সেই সঙ্গে সৎকর্ম নিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi then shows how close the answers stand. If a person brings la ilaha illa Allah in its full reality, he writes, with all that it makes binding, then he has already brought tawhid, sincerity and the obligations. Ma'arif al-Qur'an comes to the same place from the other side: every good deed will be repaid with better than itself, but a deed counts as good only when its first condition, faith in Allah, is met. The sentence and the life are not rivals here.",
+            "bn": "এরপর কুরতুবী দেখিয়ে দেন, জবাবগুলো আসলে কত কাছাকাছি। তিনি লেখেন, কেউ যদি লা ইলাহা ইল্লাল্লাহ নিয়ে আসে তার পুরো হাকীকতসহ, আর এ কালিমা যা যা ওয়াজিব করে তা-সহ, তবে সে তাওহীদ, ইখলাস ও ফরয সবই নিয়ে এসেছে। মাআরিফুল কুরআন উল্টো দিক থেকে একই জায়গায় পৌঁছায়। প্রতিটি নেক আমলের প্রতিদান আমলের চেয়ে উত্তম হবে, তবে আমল নেক বলে গণ্য হয় তার প্রথম শর্ত পূরণ হলে, আর সে শর্ত আল্লাহর প্রতি ঈমান। মুখের কালিমা আর যাপিত জীবন এখানে পরস্পরের প্রতিদ্বন্দ্বী নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Voice Raised Far From Home",
+          "bn": "দূর প্রান্তরে একটি কণ্ঠ"
+        },
+        "p": [
+          {
+            "en": "An early story carries the same gloss. Al-Qurtubi has it from 'Ali ibn al-Husayn. A man on campaign used to say, whenever he was alone, la ilaha illa Allah, alone, without partner. Once, in Byzantine country, he raised his voice with it. A rider dressed in white came out to him and swore by Him in whose hand was his soul that this was the word of which Allah said: whoever comes with the good deed has better than it.",
+            "bn": "একই ব্যাখ্যা মেলে প্রথম যুগের এক কাহিনিতে। কুরতুবী তা আনেন আলী ইবনুল হুসাইন থেকে। এক ব্যক্তি অভিযানে বেরিয়ে যখনই একা হতেন, বলতেন: লা ইলাহা ইল্লাল্লাহ, তিনি এক, তাঁর কোনো শরীক নেই। একবার রোমানদের দেশে তিনি গলা তুলে কথাটি বললেন। সাদা পোশাক পরা এক ঘোড়সওয়ার তাঁর সামনে বেরিয়ে এলেন। যাঁর হাতে তাঁর প্রাণ, তাঁর কসম করে বললেন, এ-ই সেই কালিমা, যার ব্যাপারে আল্লাহ বলেছেন: যে নেক আমল নিয়ে আসবে, সে পাবে তার চেয়েও উত্তম।"
+          },
+          {
+            "en": "At-Tabari's version is plainer. There is no horse and no white clothing, only a man who asks, what are you saying, servant of Allah? The other answers, I am saying what you hear, and is told that this is the word meant in the verse. Neither book names the stranger or calls the story a proof, and it is not a saying of the Prophet ﷺ. What stays with a reader is the setting: words said in private, when there was no one to impress.",
+            "bn": "তাবারীর বর্ণনা আরও সাদামাটা। সেখানে ঘোড়া নেই, সাদা পোশাকও নেই। আছে শুধু একজন মানুষ, যে জিজ্ঞেস করে: আল্লাহর বান্দা, আপনি কী বলছেন? জবাব আসে: যা শুনছেন, তা-ই বলছি। তখন তাঁকে জানানো হয়, আয়াতে এ কালিমার কথাই বলা হয়েছে। আগন্তুকের নাম কোনো কিতাবেই নেই, কাহিনিটিকে কেউ দলিলও বলেননি, আর এটি নবী ﷺ-এর বাণী নয়। পাঠকের মনে গেঁথে থাকে পরিবেশটুকু: একান্তে বলা কথা, যখন মুগ্ধ করার মতো কেউ পাশে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better Than, or Good From",
+          "bn": "চেয়ে উত্তম, নাকি তা থেকে"
+        },
+        "p": [
+          {
+            "en": "Khayrun minha can be heard in two ways, because min may mean than or from. Many early voices heard from. Ibn 'Abbas (RA), in at-Tabari: from it the good reached him. Al-Hasan said, he has from it; Qatada, he has a share from it. 'Ikrima gave the reason: nothing is better than la ilaha illa Allah, but its bearer has good from it. Al-Qurtubi also records that khayr here is not a word of comparison: it is the fine reward, the Garden.",
+            "bn": "খাইরুম মিনহা কথাটি দুই ভাবে শোনা যায়, কারণ 'মিন' মানে চেয়েও হতে পারে, থেকেও হতে পারে। প্রথম যুগের অনেকে শুনেছেন 'থেকে'। তাবারীতে ইবন আব্বাস (রাঃ)-এর কথা: তা থেকেই তার কাছে কল্যাণ পৌঁছেছে। হাসান বলেন, তা থেকে তার জন্য আছে। কাতাদা বলেন, তা থেকে তার একটা অংশ আছে। কারণটা বলেন ইকরিমা: লা ইলাহা ইল্লাল্লাহর চেয়ে উত্তম কিছু নেই, তবে যে তা নিয়ে আসে সে তা থেকে কল্যাণ পায়। কুরতুবী এ মতও আনেন যে 'খাইর' এখানে তুলনার শব্দই নয়। এর অর্থ সুন্দর প্রতিদান, অর্থাৎ জান্নাত।"
+          },
+          {
+            "en": "Others kept the comparison and asked what is being compared. Al-Qurtubi records their answer: Allah's reward is better than the servant's deed, his words and his remembrance, and in the same way Allah's good pleasure is better for the servant than anything the servant does. He names Ibn 'Abbas (RA) for this too, so that name stands on both sides. Al-Baghawi, under it is said, gives the good pleasure of Allah as the meaning and recites from 9:72: approval from Allah is greater.",
+            "bn": "অন্যরা তুলনার অর্থটাই রেখেছেন, আর প্রশ্ন করেছেন: কিসের সঙ্গে কিসের তুলনা? তাঁদের জবাব কুরতুবী লিখে রাখেন। বান্দার আমল, কথা আর জিকিরের চেয়ে আল্লাহর প্রতিদান উত্তম। তেমনি বান্দা যা-ই করুক, তার চেয়ে আল্লাহর সন্তুষ্টি তার জন্য উত্তম। এ কথাতেও তিনি ইবন আব্বাস (রাঃ)-এর নাম নেন, তাই নামটি আছে দুই পক্ষেই। বাগাভী 'বলা হয়' বলে অর্থ দেন আল্লাহর সন্তুষ্টি, আর ৯:৭২ থেকে পড়েন: আল্লাহর সন্তুষ্টিই সবচেয়ে বড়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Increase Beyond Anyone's Reach",
+          "bn": "যে বাড়তি কারও নাগালে নেই"
+        },
+        "p": [
+          {
+            "en": "A third reading counts. Muhammad ibn Ka'b and 'Abd ar-Rahman ibn Zayd took better than it as the multiplying: Allah gives ten for one. Al-Qurtubi adds the other half of their thought, that for faith held through a short span He gives a reward without end. Ibn Kathir points to the other place where Allah explained that the doer has ten like it, and Ma'arif al-Qur'an passes on a range from ten to 700. How that count works is set out in the reflection on 6:160.",
+            "bn": "তৃতীয় পাঠটি গুনে দেখে। মুহাম্মাদ ইবন কা'ব ও আবদুর রহমান ইবন যায়দ 'তার চেয়ে উত্তম' বলতে বুঝেছেন বাড়িয়ে দেওয়া: আল্লাহ একটির বদলে দেন দশটি। কুরতুবী তাঁদের কথার বাকি অর্ধেকও আনেন: অল্প কিছুদিনের ঈমানের বদলে তিনি দেন এমন সওয়াব, যার শেষ নেই। ইবন কাসীরও মনে করিয়ে দেন, আল্লাহ অন্য জায়গায় জানিয়েছেন যে এর বদলে আছে দশ গুণ। মাআরিফুল কুরআন দশ থেকে ৭০০ গুণ পর্যন্ত একটি মত উল্লেখ করে। এই হিসাবের খুঁটিনাটি আছে ৬:১৬০ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Al-Baghawi calls this reading good, and says why. A servant is asked about his deed but not about the increase. Shaytan has a way to the deed but none to the increase. Opponents can have no hope of claiming it. And the deed is as the servant merits, while the multiplying is as befits the generosity of the Lord. He gives these reasons without a narration, and they are tender: the part we do can be damaged, and the part He adds is out of reach.",
+            "bn": "বাগাভী এ পাঠকে সুন্দর বলেন, কারণও দেখান। বান্দাকে তার আমল নিয়ে প্রশ্ন করা হবে, বাড়তিটুকু নিয়ে নয়। আমল পর্যন্ত শয়তানের পথ আছে, বাড়তি পর্যন্ত নেই। প্রতিপক্ষেরাও সেই বাড়তির আশা করতে পারে না। আর আমল হয় বান্দার যোগ্যতামতো, কিন্তু বাড়িয়ে দেওয়াটা হয় রবের দয়া ও উদারতার শান মতো। এগুলো তাঁর নিজের যুক্তি, কোনো হাদীসের বরাত তিনি দেননি। তবু কথাটা মন ছুঁয়ে যায়: আমাদের করা অংশে আঁচড় লাগতে পারে, তাঁর বাড়িয়ে দেওয়া অংশ থাকে সব নাগালের বাইরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Terror, or All of Them",
+          "bn": "একটি আতঙ্ক, নাকি সবগুলো"
+        },
+        "p": [
+          {
+            "en": "Which terror is meant? At-Tabari says the great cry, the blowing of the Horn, and he leans on 27:87, where the same word has just been used. Ma'arif al-Qur'an takes the word broadly, as any great calamity or distress. The Muyassar speaks of the day of the greatest terror, and Ibn Kathir sets beside the verse 21:103: they will not be grieved by the greatest terror. Al-Baghawi, on that verse, has Ibn 'Abbas (RA) explain it as the last blast, with 27:87 given as the evidence.",
+            "bn": "কোন আতঙ্কের কথা বলা হচ্ছে? তাবারী বলেন, সেই মহা আওয়াজ, শিঙ্গায় ফুঁ। তাঁর ভরসা ২৭:৮৭ আয়াত, যেখানে এই শব্দটিই একটু আগে এসেছে। মাআরিফুল কুরআন শব্দটিকে নেয় ব্যাপক অর্থে: যেকোনো বড় বিপদ বা অস্থিরতা। মুয়াসসার বলে সবচেয়ে বড় আতঙ্কের দিনের কথা। ইবন কাসীর আয়াতটির পাশে রাখেন ২১:১০৩: সবচেয়ে বড় আতঙ্ক তাদের দুঃখ দেবে না। সেই আয়াতে বাগাভী ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা আনেন, এটি শেষ ফুঁ, আর এর প্রমাণ হিসেবে আসে এই ২৭:৮৭ আয়াত।"
+          },
+          {
+            "en": "The reciters differ here as well. Some read min faza'in yawma'idhin, with tanwin, from a terror, that Day; so it is printed here. Others join the words, from the terror of that Day, and Abu 'Ubayd, in al-Qurtubi, hears in this safety from all the terror of that Day. At-Tabari says that both are well known among the reciters of the great cities and close in meaning, and that whichever of the two a person recites, he is right.",
+            "bn": "এখানে কারীদের পাঠেও ভিন্নতা আছে। কেউ পড়েন মিন ফাযাইন ইয়াওমাইযিন, তানবীনসহ, অর্থাৎ সেদিন কোনো আতঙ্ক থেকে। এখানে সেভাবেই ছাপা আছে। অন্যরা শব্দ দুটি জুড়ে পড়েন: সেদিনের আতঙ্ক থেকে। কুরতুবীতে আবু উবাইদ এই জোড়া পাঠে বোঝেন সেদিনের সব আতঙ্ক থেকে নিরাপত্তা। তাবারী বলেন, বড় বড় শহরের কারীদের মধ্যে দুটি পাঠই সুপরিচিত, অর্থেও কাছাকাছি, আর দুটির যেটিই কেউ পড়ুক, সে সঠিক।"
+          },
+          {
+            "en": "Al-Qushayri, in al-Qurtubi, records two ways to hear the tanwin. It may mean a single terror, like the greatest terror of 21:103. Or it may mean many, because the word is a verbal noun, and such a noun can carry plenty. On that second hearing, al-Qurtubi remarks, the two recitations come to one meaning. So the promise is never smaller than safety from the worst of that Day, and on several of these readings it covers every fright the Day holds.",
+            "bn": "কুশাইরীর কথাও কুরতুবী আনেন: তানবীনের পাঠ দুভাবে বোঝা হয়েছে। এর অর্থ হতে পারে একটিমাত্র আতঙ্ক, যেমন ২১:১০৩ আয়াতের সবচেয়ে বড় আতঙ্ক। আবার অর্থ হতে পারে বহু আতঙ্ক, কারণ শব্দটি ক্রিয়ামূল, আর এমন শব্দে আধিক্যের অর্থও ধরে। কুরতুবী বলেন, দ্বিতীয়ভাবে বুঝলে দুই পাঠের অর্থ একই দাঁড়ায়। তাহলে এ ওয়াদা কখনোই সেদিনের সবচেয়ে ভয়াবহ আতঙ্ক থেকে নিরাপত্তার চেয়ে ছোট নয়। আর কয়েকটি পাঠে তা ঢেকে নেয় সেদিনের প্রতিটি ভয়কে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Frightened, and Still Secure",
+          "bn": "ভয় পেয়েও নিরাপদ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di adds a clause that is easy to miss. They are safe, he says, from the thing for which creation was terrified, even though they are frightened along with everyone else. On his reading the promise is not that a believer's heart will feel nothing when the Horn sounds. It is that what the others dread will not reach him. Fear may pass through a person who is in no danger. Al-Baghawi, on the good that comes from the deed, is near to this: reward, and security from the punishment.",
+            "bn": "সা'দী এমন একটি কথা যোগ করেন, যা সহজেই চোখ এড়িয়ে যায়। তিনি বলেন, যে জিনিসের জন্য সৃষ্টিকুল আতঙ্কিত, তা থেকে এরা নিরাপদ, যদিও সবার সঙ্গে এরাও ভয় পাবে। তাঁর পাঠে ওয়াদাটা এমন নয় যে শিঙ্গা বাজলে মুমিনের অন্তরে কিছুই লাগবে না। ওয়াদা হলো, অন্যরা যাকে ভয় পাচ্ছে তা তার কাছে পৌঁছাবে না। যার কোনো বিপদ নেই, ভয় তাকেও একবার ছুঁয়ে যেতে পারে। আমল থেকে পাওয়া কল্যাণের ব্যাখ্যায় বাগাভীর কথাও এর কাছাকাছি: সওয়াব, আর আযাব থেকে নিরাপত্তা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an sets the safety after the reckoning and looks back at the life before it. Here every pious person is afraid for his end, and should be, since 70:28 says the punishment of their Lord is not a thing to feel safe from. Ibn Kathir's other parallels look forward: 41:40, with its question about who comes secure on the Day of Resurrection, and 34:37, where people rest secure in the upper chambers.",
+            "bn": "মাআরিফুল কুরআন এই নিরাপত্তাকে রাখে হিসাবের পরে, আর ফিরে তাকায় তার আগের জীবনের দিকে। এখানে প্রত্যেক নেককার নিজের পরিণাম নিয়ে ভয়ে থাকেন, থাকা উচিতও। কারণ ৭০:২৮ আয়াত বলছে, তাদের রবের আযাব এমন নয় যা থেকে নিশ্চিন্ত থাকা যায়। ইবন কাসীরের আনা অন্য আয়াতগুলো তাকায় সামনের দিকে। ৪১:৪০ আয়াতে প্রশ্ন, কিয়ামতের দিন কে নিরাপদ হয়ে আসবে। ৩৪:৩৭ আয়াতে মানুষ উঁচু কক্ষে নিশ্চিন্তে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent Out With the Sandals",
+          "bn": "জুতা হাতে সুসংবাদের পথে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari relays, through Abu Hurayra (RA), a report on the two deeds which one of its narrators only supposed to be from the Prophet ﷺ, and al-Qurtubi brings from al-Bayhaqi an exchange with Abu Dharr (RA) about the place of la ilaha illa Allah among good deeds. Neither book grades them, so they are only named. The counsel to follow an evil deed with a good one, which wipes it out, is in at-Tirmidhi (1987), also from Abu Dharr (RA). He grades it hasan sahih, and it is quoted in the reflection on 5:94.",
+            "bn": "তাবারী আবু হুরায়রা (রাঃ)-এর সূত্রে এই দুই আমল নিয়ে একটি বর্ণনা আনেন। সেটি নবী ﷺ-এর কথা কি না, তা নিয়ে একজন বর্ণনাকারী শুধু ধারণার কথা বলেছেন। কুরতুবী বায়হাকী থেকে আবু যর (রাঃ)-এর সঙ্গে একটি কথোপকথন আনেন, যার বিষয় নেক আমলের মধ্যে লা ইলাহা ইল্লাল্লাহর স্থান। কোনো কিতাবেই এগুলোর মান বলা নেই, তাই শুধু উল্লেখ করা হলো। মন্দ কাজের পরেই ভালো কাজ করা, যা মন্দটিকে মুছে দেয়, এ উপদেশ তিরমিযীতে (১৯৮৭) আছে, সেটিও আবু যর (রাঃ) থেকে। তিরমিযী একে হাসান সহীহ বলেছেন। কথাগুলো উদ্ধৃত আছে ৫:৯৪ আয়াতের লেখায়।"
+          },
+          {
+            "en": "A general narration, not attached to this verse, stands close to at-Tabari's certain heart. In Sahih Muslim (31), in a long report quoted here only in part, Abu Hurayra (RA) tells how the Companions grew alarmed when the Prophet ﷺ was long in returning; the Arabic verb is from the same root as faza'. Abu Hurayra found him in a garden, and was told: \"Take away these sandals of mine, and when you meet anyone outside this garden who testifies that there is no god but Allah, being assured of it in his heart, gladden him by announcing that he shall go to Paradise.\"",
+            "bn": "এ আয়াতের সঙ্গে যুক্ত নয়, এমন একটি সাধারণ হাদীস তাবারীর বলা সেই ইয়াকীনভরা অন্তরের খুব কাছাকাছি। সহীহ মুসলিমে (৩১) একটি দীর্ঘ বর্ণনা আছে, এখানে তার শুধু কিছু অংশ উদ্ধৃত। আবু হুরায়রা (রাঃ) জানান, নবী ﷺ-এর ফিরতে দেরি দেখে সাহাবীরা শঙ্কিত হয়ে পড়েন। আরবিতে সেখানকার ক্রিয়াটি এ আয়াতের 'ফাযা' শব্দের ধাতু থেকেই। আবু হুরায়রা তাঁকে একটি বাগানে খুঁজে পান, আর তাঁকে বলা হয়: \"আমার এই জুতা দুটি নিয়ে যাও। এ বাগানের বাইরে যার সঙ্গেই তোমার দেখা হবে, সে যদি অন্তরের ইয়াকীন নিয়ে সাক্ষ্য দেয় যে আল্লাহ ছাড়া কোনো ইলাহ নেই, তাকে জান্নাতের সুসংবাদ দাও।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "What came next is only summed up here. 'Umar (RA), the first he met, stopped him forcefully, told him to go back, and followed close behind. The Prophet ﷺ asked him why. 'Umar asked whether he had sent that message, heard him say yes, and gave his worry: \"I am afraid that people will trust in it alone; let them go on doing (good) deeds.\" The Prophet ﷺ agreed to let them. So the promise stands confirmed, and both readings of the good deed meet in the same scene: the sentence the heart is sure of, and the deeds that must not stop because of it.",
+            "bn": "এর পরের ঘটনা এখানে শুধু সংক্ষেপে বলা হলো। তাঁর সঙ্গে প্রথম দেখা হয় উমর (রাঃ)-এর। উমর তাঁকে জোরের সঙ্গে থামান, ফিরে যেতে বলেন, আর নিজেও ঠিক পেছনে পেছনে আসেন। নবী ﷺ তাঁর কাছে কারণ জানতে চান। উমর জিজ্ঞেস করেন, বার্তাটি নবী ﷺ পাঠিয়েছেন কি না। হ্যাঁ শুনে তিনি নিজের আশঙ্কা জানান: \"আমার ভয় হয়, মানুষ শুধু এর ওপরই ভরসা করে বসে থাকবে। তাদের আমল করতে দিন।\" (আমাদের অনুবাদ) নবী ﷺ তাতে সায় দেন। ওয়াদাটি তাই নিশ্চিতই রইল, আর নেক আমলের দুটি পাঠই একই দৃশ্যে এসে মেলে: যে কালিমায় অন্তর নিশ্চিত, আর যে আমল সেই কালিমার অজুহাতে থেমে যাওয়ার নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Will Still Be in Hand",
+          "bn": "শেষ পর্যন্ত হাতে যা থাকবে"
+        },
+        "p": [
+          {
+            "en": "28:84 opens with these same words, and there as-Sa'di sets a condition: the doer must actually bring the deed. Someone may do it and join to it what keeps it from being accepted, or what cancels it, and then he has not come with it. So the verse asks for care after the deed as well as before it. A gift can be lost to a reminder, a prayer to the wish to be seen praying. Guarding a good deed is part of doing it.",
+            "bn": "২৮:৮৪ আয়াতের শুরুও এই একই শব্দে। সেখানে সা'দী একটি শর্তের কথা বলেন: আমলকারীকে আমলটা সত্যিই নিয়ে আসতে হবে। কেউ হয়তো কাজটা করল, কিন্তু তার সঙ্গে এমন কিছু জুড়ে দিল যাতে তা কবুল হয় না, কিংবা বাতিল হয়ে যায়। তাহলে সে তা নিয়ে আসেনি। আয়াতটি তাই আমলের আগে যেমন, পরেও তেমন যত্ন চায়। দান নষ্ট হতে পারে খোঁটায়, নামায নষ্ট হতে পারে লোক দেখানোর ইচ্ছায়। নেক আমল আগলে রাখাও সেই আমলেরই অংশ।"
+          },
+          {
+            "en": "The verse describes what Allah will give on that Day to those who come with the good deed. It licenses no one to announce who is safe and who is not, or to judge the faith of any living person or community. Nor does it tell me that my own deed is already accepted; it gives me hope in Allah's generosity. When the Horn sounds and every prop has fallen away, what will I have brought? Today there is still time to say the word and mean it, and to add one deed that only Allah sees.",
+            "bn": "যারা নেক আমল নিয়ে আসবে, আল্লাহ সেদিন তাদের কী দেবেন, আয়াতটি সে কথাই জানায়। কে নিরাপদ আর কে নয়, তা ঘোষণা করার অনুমতি এ আয়াত কাউকে দেয় না। জীবিত কোনো মানুষ বা সম্প্রদায়ের ঈমান বিচার করার অনুমতিও দেয় না। আমার নিজের আমল কবুল হয়ে গেছে, এ কথাও আয়াত আমাকে বলে না। তবে আল্লাহর উদারতার আশা আমাকে দেয়। শিঙ্গা বাজার পর সব অবলম্বন যখন খসে পড়বে, আমি তখন কী নিয়ে এসেছি? আজ এখনো সময় আছে কালিমাটা মন থেকে বলার, আর এমন একটা আমল যোগ করার, যা শুধু আল্লাহ দেখেন।"
+          }
+        ]
+      }
+    ]
+  },
   "27:90": {
     "sections": [
       {
