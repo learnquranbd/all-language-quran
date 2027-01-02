@@ -7643,6 +7643,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:62": {
+    "sections": [
+      {
+        "h": {
+          "en": "Death Was Not the End",
+          "bn": "মৃত্যুতেই কথা শেষ নয়"
+        },
+        "p": [
+          {
+            "en": "Verse 6:61 ended with the messengers who take a person and do not fall short. This verse opens with thumma, then: thumma ruddu ila Allahi mawlahumu al-haqq, then they are returned to Allah, their true Master. A second sentence follows: a-la lahu al-hukmu wa huwa asra'u al-hasibin, listen: His is the judgement, and He is the swiftest of reckoners. The whole verse is twelve Arabic words. Ma'arif al-Qur'an puts the turn simply: \"death is not all, for the matter is still not closed.\"",
+            "bn": "৬:৬১ আয়াত শেষ হয়েছিল সেই প্রেরিতদের কথায়, যাঁরা মানুষকে নিয়ে নেন আর কোনো ত্রুটি করেন না। এ আয়াত শুরু হয় সুম্মা দিয়ে, অর্থাৎ তারপর: সুম্মা রুদ্দূ ইলাল্লাহি মাওলাহুমুল হাক্ক, তারপর তাদের ফিরিয়ে নেওয়া হয় আল্লাহর কাছে, যিনি তাদের প্রকৃত মাওলা। এরপর আরেকটি বাক্য: আলা লাহুল হুকমু ওয়া হুয়া আসরাউল হাসিবীন, শোনো, হুকুম তাঁরই, আর তিনিই সবচেয়ে দ্রুত হিসাব গ্রহণকারী। পুরো আয়াতে আরবি শব্দ বারোটি। মাআরিফুল কুরআন মোড়টা সহজ করে বলে: মৃত্যুই সব নয়, ব্যাপারটা এখনো চুকে যায়নি।"
+          },
+          {
+            "en": "How far does that small then reach? The answers differ. Al-Baghawi passes on a view in which people are returned by death itself. As-Sa'di places the return after death and after the life of the barzakh, the stage between dying and rising. Al-Qurtubi says Allah returns them by raising them for the reckoning. Abu Hayyan finds the Day of Resurrection the more apparent sense, because of how the verse ends. The verse itself gives an order, and no measure of the time between.",
+            "bn": "ছোট্ট এই তারপর কত দূর পর্যন্ত যায়? উত্তর একরকম নয়। বাগাভী একটা মত জানান, যেখানে মৃত্যুর মাধ্যমেই মানুষকে ফিরিয়ে নেওয়া হয়। সা'দী এই ফেরাকে রাখেন মৃত্যুর পরে, বারযাখের জীবনেরও পরে। বারযাখ হলো মৃত্যু আর পুনরুত্থানের মাঝখানের সময়টা। কুরতুবী বলেন, হিসাবের জন্য আবার জীবিত করে আল্লাহ তাদের ফিরিয়ে নেন। আয়াতের শেষটা দেখে আবু হাইয়ানের কাছে কিয়ামতের দিনের অর্থটাই বেশি স্পষ্ট। আয়াত নিজে শুধু একটা ক্রম জানায়, মাঝখানে কত সময় তা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Angels, or the Servants",
+          "bn": "ফেরেশতা, না বান্দা"
+        },
+        "p": [
+          {
+            "en": "They are returned: who? One answer is the angels. At-Tabari's line can, as we read it, be taken two ways: the angels who seized people's souls are returned, or those angels return the people they took. Ibn Kathir reports him in the first way: the word means the angels. Al-Baghawi gives the same answer first. Ar-Razi records it as something said: as the children of Adam die, those angels die too.",
+            "bn": "ফিরিয়ে নেওয়া হয় কাদের? একটা উত্তর হলো, ফেরেশতাদের। তাবারীর বাক্যটা, আমরা যেমন পড়ি, দুই ভাবে বোঝা যায়: যে ফেরেশতারা মানুষের রূহ কবজ করেছেন তাঁদেরই ফিরিয়ে নেওয়া হয়, অথবা সেই ফেরেশতারা যাদের নিয়ে নিয়েছেন তাদের ফিরিয়ে দেন। ইবন কাসীর তাবারীর মত জানান প্রথম অর্থে: এখানে তারা মানে ফেরেশতারা। বাগাভীও প্রথমে এই উত্তরই দেন। রাযী এটি আনেন 'বলা হয়' বলে: আদমসন্তান যেমন মারা যায়, সেই ফেরেশতারাও তেমনি মারা যান।"
+          },
+          {
+            "en": "The other answer is the servants, all of them. Ibn Kathir allows it beside the first: every creature is returned to Allah on the Day of Resurrection, and He judges among them by His justice. He cites 56:49, 56:50 and 18:49: your Lord wrongs no one. Ibn 'Atiyya and Abu Hayyan find the servants more apparent, and al-Alusi says most commentators hold this view. Ibn 'Ashur reaches it through grammar: the word points back to one of you in 6:61, which is true of everyone.",
+            "bn": "অন্য উত্তর হলো, বান্দাদের, সবাইকেই। প্রথম মতের পাশে ইবন কাসীর এটিকেও সম্ভব বলেন: কিয়ামতের দিন সব সৃষ্টিকে আল্লাহর কাছে ফিরিয়ে নেওয়া হবে, আর তিনি ইনসাফের সঙ্গে তাদের বিচার করবেন। পাশে তিনি রাখেন ৫৬:৪৯, ৫৬:৫০ ও ১৮:৪৯ আয়াত: আপনার রব কারও উপর যুলুম করেন না। ইবন আতিয়্যা ও আবু হাইয়ানের কাছে বান্দাদের অর্থটাই বেশি স্পষ্ট। আলূসী বলেন, বেশির ভাগ তাফসীরকারের মত এটাই। ইবন আশূর এখানে পৌঁছান ব্যাকরণ ধরে: শব্দটা ফিরে যায় ৬:৬১ আয়াতের 'তোমাদের কোনো একজন' কথাটার দিকে, আর তা প্রত্যেকের বেলায় খাটে।"
+          },
+          {
+            "en": "Something changes between the two verses. 6:61 spoke to you: guardians over you, death to one of you. Here it is they. Ibn 'Atiyya says the earlier you was there to bring the admonition close to those listening. Abu as-Su'ud notices a change of number as well. Death came to one, in the singular; the return is in the plural. Taking happens to people one by one, he says, and returning happens to them together. In our own words: we leave one at a time, and none of us is gathered alone.",
+            "bn": "দুই আয়াতের মাঝখানে একটা বদল ঘটে। ৬:৬১ কথা বলছিল সরাসরি তোমাদের সঙ্গে: তোমাদের উপর রক্ষক, তোমাদের কারও কাছে মৃত্যু। এখানে এল তারা। ইবন আতিয়্যা বলেন, আগের 'তোমাদের' এসেছিল উপদেশটাকে শ্রোতার মনের কাছে আনতে। আবুস সুঊদ সংখ্যার বদলটাও খেয়াল করেন। মৃত্যু এসেছিল একজনের কাছে, একবচনে। ফেরানোটা বহুবচনে। কারণ, তিনি বলেন, মানুষকে নিয়ে নেওয়া হয় একজন একজন করে, আর ফেরানো হয় সবাইকে একসঙ্গে। আমাদের নিজেদের কথায়: বিদায় নিতে হয় একে একে, কিন্তু একা কাউকেই জড়ো করা হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brought Back to What",
+          "bn": "কিসের কাছে এই ফেরা"
+        },
+        "p": [
+          {
+            "en": "The verb is passive: they are returned, and no one is named as doing it. Al-Mawardi and Ibn al-Jawzi list two answers. The angels return people to Allah by death, or Allah returns them by raising them. Al-Biqa'i writes that someone from Him brings them back, and they have no power at all to push it away; the passive form calls His greatness and His power to mind.",
+            "bn": "ক্রিয়াটিতে বলা আছে তাদের ফিরিয়ে নেওয়া হয়, কে ফেরায় তা বলা নেই। মাওয়ার্দী ও ইবনুল জাওযী দুটি উত্তর লেখেন। ফেরেশতারা মৃত্যুর মাধ্যমে মানুষকে আল্লাহর কাছে ফিরিয়ে দেন, অথবা আল্লাহ নিজেই আবার জীবিত করে তাদের ফিরিয়ে নেন। বিকাঈ লেখেন, আল্লাহর পক্ষ থেকে কেউ একজন তাদের ফিরিয়ে আনে, তা ঠেকানোর কোনো সাধ্যই তাদের নেই। কর্তার নাম না নেওয়ায় আল্লাহর মহত্ত্ব আর ক্ষমতার কথাই মনে জাগে।"
+          },
+          {
+            "en": "Returned to what? Az-Zamakhshari and Abu as-Su'ud answer: to His judgement and recompense. Al-Mawardi and Ibn al-Jawzi give two more. One is the place where no one but Allah holds any judgement. The other looks back to our beginning. When He first made people, Allah alone directed them. Then He let them act, and they had a hand in directing themselves. At death that is withdrawn, and they are under His direction alone.",
+            "bn": "ফেরা কিসের কাছে? যামাখশারী ও আবুস সুঊদের উত্তর: তাঁর হুকুম আর প্রতিদানের কাছে। মাওয়ার্দী ও ইবনুল জাওযী আরও দুটি কথা আনেন। একটি হলো এমন এক জায়গা, যেখানে আল্লাহ ছাড়া কারও হাতে কোনো হুকুম নেই। অন্যটি ফিরে তাকায় আমাদের শুরুর দিকে। প্রথম যখন মানুষকে সৃষ্টি করা হলো, তাদের সবকিছু চালাতেন একা আল্লাহ। তারপর তিনি তাদের কাজ করার ক্ষমতা দিলেন, নিজেদের ব্যাপার চালানোয় তাদেরও একটা হাত রইল। মৃত্যুতে সেই ক্ষমতা তুলে নেওয়া হয়, আর তারা আবার শুধু তাঁরই পরিচালনায় চলে যায়।"
+          },
+          {
+            "en": "Al-Alusi passes on a remark from a scholar he does not name. It is not a return in the literal sense, for they never left the grasp of His rule for the blink of an eye. The rest is our own thought. A person may feel that his life is his own to run, yet he has been in that grasp all along. What could look like being sent away to somewhere unknown is, in the verse's word, a return.",
+            "bn": "আলূসী একজন আলেমের একটা কথা জানান, তবে তাঁর নাম বলেন না। আক্ষরিক অর্থে এ ফেরা নয়, কারণ চোখের পলকের জন্যও তারা তাঁর হুকুমের মুঠো থেকে বের হয়নি। বাকিটা আমাদের নিজেদের ভাবনা। মানুষের মনে হতে পারে, জীবনটা সে নিজেই চালায়, অথচ আগাগোড়া সে ওই মুঠোতেই ছিল। যাকে অচেনা কোথাও পাঠিয়ে দেওয়া মনে হতে পারত, আয়াতের শব্দে তা ফিরে আসা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Theirs Before They Arrived",
+          "bn": "মাওলা আগে থেকেই"
+        },
+        "p": [
+          {
+            "en": "Mawlahum: their Mawla. At-Tabari glosses it as sayyid, master. Al-Qurtubi opens it into four: the One who created them, provides for them, raises them and owns them. For Ibn 'Atiyya it is a wide word for the kinds of guardianship between Allah and His servants, and he names provision, help, reckoning and ownership. As-Sa'di hears a history in it. Allah took charge of them by His decree, then by His command and prohibition, sending them messengers and books. Now they are returned so that He may take charge of judging them.",
+            "bn": "মাওলাহুম: তাদের মাওলা। তাবারী এর অর্থ করেন সাইয়িদ, অর্থাৎ মনিব। কুরতুবী শব্দটা খুলে চারটি কথা বের করেন: যিনি তাদের সৃষ্টি করেছেন, রিযিক দেন, আবার জীবিত করেন, আর যিনি তাদের মালিক। ইবন আতিয়্যার কাছে শব্দটা ব্যাপক, আল্লাহ ও বান্দার মধ্যকার নানা রকম অভিভাবকত্ব এতে আছে। তিনি নাম নেন রিযিক, সাহায্য, হিসাব আর মালিকানার। সা'দী এতে শোনেন একটা ধারাবাহিক কাহিনি। আল্লাহ তাদের দায়িত্ব নিয়েছেন তাকদীরের ফয়সালায়, তারপর আদেশ ও নিষেধে, রাসূল পাঠিয়ে আর কিতাব নাযিল করে। এখন তাদের ফিরিয়ে নেওয়া হলো, যাতে তাদের বিচারের ভারও তিনিই নেন।"
+          },
+          {
+            "en": "Ibn 'Ashur notes that the word serves for a master and for a slave. A general hadith in Muslim (2249) guards how each speaks of the other. A master is not to say my bondman, for all are servants of Allah. May a servant say my mawla? One route allows it, quoted at 12:42; another does not, for their Mawla is Allah. Then there is 47:11, where the disbelievers have no mawla. Al-Baghawi passes on two answers. There it means helper, and here the owner who runs their affairs, as told at 10:30; or this verse means the believers, and the disbelievers only follow them.",
+            "bn": "ইবন আশূর জানান, মনিব আর দাস দুজনকেই মাওলা বলা হয়। সহীহ মুসলিমের একটি হাদীস (২২৪৯) শেখায়, একে অন্যের ব্যাপারে মুখের ভাষা কেমন হবে। হাদীসটি সাধারণ, এ আয়াত নিয়ে নয়। মনিব 'আমার দাস' বলবে না, কারণ সবাই আল্লাহর বান্দা। আর অধীন মানুষটি কি মনিবকে 'আমার মাওলা' বলতে পারে? এক সূত্রে অনুমতি আছে, সেটা ১২:৪২ আয়াতের আলোচনায় উদ্ধৃত। আরেক সূত্রে মানা, কারণ তাদের মাওলা আল্লাহ। আবার ৪৭:১১ আয়াতে আছে, কাফিরদের কোনো মাওলা নেই। বাগাভী দুটি জবাব জানান। সেখানে মাওলা মানে সাহায্যকারী, আর এখানে মালিক, যিনি তাদের সব ব্যাপার চালান। কথাটা ১০:৩০ আয়াতের আলোচনায় আছে। অথবা এ আয়াতে মুমিনদেরই বোঝানো হয়েছে, কাফিররা এতে এসেছে শুধু তাদের অনুগামী হিসেবে।"
+          },
+          {
+            "en": "Some heard tenderness in the small ending hum, their. Abu Hayyan says that joining Mawla to them hints at His mercy to them. Ar-Razi goes further: Allah attached Himself to the servants, and that is the utmost of mercy. Ma'arif al-Qur'an explains why such a word is needed just here. At the thought of standing before the greatest Judge with a whole lifetime to account for, a person could hardly imagine coming out unscathed. So the verse says that He is also the Master and Guardian of His servants, who reaches out to help them whenever they are in need.",
+            "bn": "হুম, মানে তাদের, এই ছোট্ট শব্দাংশে কেউ কেউ মমতা শুনেছেন। আবু হাইয়ান বলেন, মাওলাকে তাদের সঙ্গে জুড়ে দেওয়ায় তাদের প্রতি আল্লাহর রহমতের ইশারা আছে। রাযী আরও এগিয়ে যান: আল্লাহ নিজেকে বান্দাদের সঙ্গে সম্পর্কিত করে বলেছেন, আর এটাই রহমতের চূড়ান্ত। ঠিক এখানে এমন একটা শব্দ কেন দরকার, মাআরিফুল কুরআন তা বুঝিয়ে দেয়। সবচেয়ে বড় বিচারকের সামনে দাঁড়িয়ে গোটা জীবনের হিসাব দিতে হবে, এ কথা ভাবলে মানুষ অক্ষত বেরিয়ে আসার কল্পনাও করতে পারে না। তাই আয়াত জানিয়ে দেয়, তিনি বান্দাদের মাওলা ও অভিভাবকও, প্রয়োজনের সব সময়ে যিনি তাদের সাহায্যে এগিয়ে আসেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mastery With Nothing False",
+          "bn": "যে মালিকানায় খাদ নেই"
+        },
+        "p": [
+          {
+            "en": "Al-haqq, the true. Ibn 'Ashur explains: their owner, whose ownership has nothing false mixed into it to weaken it. At root, he says, haqq is what stands firm. Any ownership other than the Creator's is mixed, because what is owned keeps some independence from its owner, more or less. Az-Zamakhshari takes it as the Just, who judges only by the truth. Al-Alusi adds another sense, true to His promise.",
+            "bn": "আল-হাক্ক, প্রকৃত বা সত্য। ইবন আশূরের ব্যাখ্যা: তাদের এমন মালিক, যাঁর মালিকানায় দুর্বল করে দেওয়ার মতো কোনো মিথ্যা মিশে নেই। তিনি বলেন, হাক্ক শব্দের মূল অর্থ যা স্থির ও প্রতিষ্ঠিত। স্রষ্টার মালিকানা ছাড়া আর সব মালিকানাতেই খাদ আছে, কারণ যার মালিক হওয়া হলো, সে কমবেশি খানিকটা স্বাধীন থেকেই যায়। যামাখশারীর কাছে এর মানে ন্যায়বিচারক, যিনি সত্য ছাড়া বিচার করেন না। আলূসী আরেকটা অর্থ যোগ করেন: যিনি ওয়াদায় সত্যবাদী।"
+          },
+          {
+            "en": "Al-Biqa'i sets the word against 6:61. Beside this guardianship, he says, every other is as nothing, even that of the guardian angels, for they know only what shows to them, and He knows the secret and what is more hidden. Ar-Razi turns it toward the inner life: in this world people come under the sway of false masters, the self, desire and anger, and he cites 45:23. Against these he sets the true Master. Abu Hayyan objects that his explanation lies outside the ways of Arabic speech. Our own remark is only practical: those masters can be disobeyed today.",
+            "bn": "বিকাঈ শব্দটাকে রাখেন ৬:৬১ আয়াতের পাশে। তিনি বলেন, এই অভিভাবকত্বের সামনে আর সব অভিভাবকত্ব না থাকারই মতো, রক্ষক ফেরেশতাদেরটাও। কারণ তাঁরা জানেন শুধু যেটুকু তাঁদের সামনে প্রকাশ পায়, আর আল্লাহ জানেন গোপন কথা, তার চেয়েও গোপন যা তা-ও। রাযী কথাটা ঘুরিয়ে দেন মনের ভেতরের দিকে। দুনিয়ায় মানুষ মিথ্যা মনিবদের কথায় চলে: নফস, কামনা আর রাগ। দলিল হিসেবে তিনি আনেন ৪৫:২৩। এদের বিপরীতে তিনি রাখেন প্রকৃত মাওলাকে। আবু হাইয়ানের আপত্তি, তাঁর এ ব্যাখ্যা আরবি ভাষার রীতির বাইরে। আমাদের নিজেদের কথাটা শুধু কাজের: ওই মনিবদের অবাধ্য হওয়া যায় আজই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Listen, the Judgement Is His",
+          "bn": "শোনো, হুকুম তাঁরই"
+        },
+        "p": [
+          {
+            "en": "A-la is a call to attention; Ibn 'Ashur says it marks what follows as weighty. Then lahu al-hukm, with His placed first, so that it means His and no one else's. Al-Qurtubi turns it into something to be said: know, and say, that the judgement is His alone on the Day of Resurrection. At-Tabari names no day: the judgement and the decree are His, and not any of His creatures'.",
+            "bn": "আলা শব্দটা মনোযোগ কাড়ার ডাক। ইবন আশূর বলেন, সামনের কথাটা যে গুরুত্বপূর্ণ, এটি তার জানান। তারপর লাহুল হুকম। এখানে 'তাঁরই' আগে এসেছে, ফলে অর্থ দাঁড়ায়, হুকুম তাঁর, আর কারও নয়। কুরতুবী একে মুখে বলার মতো কথা বানিয়ে দেন: জেনে রাখো আর বলো, কিয়ামতের দিন হুকুম একমাত্র তাঁর। তাবারী কোনো দিনের নাম নেন না: হুকুম ও ফয়সালা তাঁরই, তাঁর সৃষ্টির আর কারও নয়।"
+          },
+          {
+            "en": "Al-Mawardi raises a question. Has Allah not let others judge too? He gives two answers: on that Day the judgement is His alone; or others judge by His command, so it is still His. Ibn 'Atiyya takes it as every kind of disposal over the servants. Ibn 'Ashur leaves two senses open, judgement of every kind or the reckoning of that Day, and says the closing words may favour the second. None of the commentaries read here makes it a slogan against a ruler or fellow believers (see 6:57).",
+            "bn": "মাওয়ার্দী একটা প্রশ্ন তোলেন। আল্লাহ কি অন্যদেরও বিচার করতে দেননি? তাঁর জবাব দুটি। সেই দিন হুকুম একমাত্র আল্লাহর। অথবা, অন্যেরা বিচার করে তাঁরই আদেশে, তাই হুকুম শেষ পর্যন্ত তাঁরই থাকে। ইবন আতিয়্যার কাছে এর মানে বান্দাদের ব্যাপারে সব রকম কর্তৃত্ব। ইবন আশূর দুটি অর্থ খোলা রাখেন: সব রকম হুকুম, অথবা সেই দিনের হিসাব। তিনি বলেন, আয়াতের শেষ কথাটা হয়তো দ্বিতীয় অর্থের দিকেই ঝোঁকে। এখানে পড়া কোনো তাফসীরই একে শাসক বা মুমিন ভাইদের বিরুদ্ধে স্লোগান বানায়নি। ৬:৫৭ আয়াতের আলোচনাও একই কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Your Number, Deeds and Terms",
+          "bn": "তোমাদের সংখ্যা, আমল, মেয়াদ"
+        },
+        "p": [
+          {
+            "en": "Eight verses end by calling Allah swift in reckoning; this verse says swiftest. At-Tabari reads it as an address: He is the swiftest of any who have counted your number, your deeds, your terms and your other affairs, O people. So, as we hear it, the count is not of sins alone. How many we are and how long each of us has are in it too. He does not count on the fingers, at-Tabari adds; He knows it, and nothing of it is hidden from Him. Then he weaves in the words of 34:3, where not even an atom's weight escapes Him.",
+            "bn": "আটটি আয়াত শেষ হয় আল্লাহকে দ্রুত হিসাব গ্রহণকারী বলে। এ আয়াত বলে সবচেয়ে দ্রুত। তাবারী কথাটা পড়েন সম্বোধন হিসেবে: হে মানুষ, তোমাদের সংখ্যা, তোমাদের আমল, তোমাদের মেয়াদ আর তোমাদের অন্য সব বিষয় যে-ই গুনে থাকুক, তাদের সবার চেয়ে তিনি দ্রুত। তাই, আমরা যেমন বুঝি, এ হিসাব শুধু গুনাহের নয়। আমরা কতজন, কার হাতে কত সময়, তা-ও এতে আছে। তাবারী যোগ করেন, তিনি আঙুলে গোনেন না। তিনি জানেন, কিছুই তাঁর কাছে লুকানো থাকে না। এরপর তাবারী কথার ভেতরে বুনে দেন ৩৪:৩ আয়াতের শব্দ, যেখানে অণু পরিমাণ জিনিসও তাঁর অগোচর নয়।"
+          },
+          {
+            "en": "What makes it swift? Ibn 'Atiyya says the reckoning comes out of His knowledge of His servants, so it needs no preparing and costs no effort. Al-Mawardi offers two senses: quick to decide between people, or, more apparent to him, quick in taking their account. Ma'arif al-Qur'an answers anyone who wonders how so many could be dealt with: to measure what Allah does by what people do is ignorance. More on the speed is at 14:51 and 40:17.",
+            "bn": "এত দ্রুত কীভাবে? ইবন আতিয়্যা বলেন, এ হিসাব আসে বান্দাদের সম্পর্কে তাঁর জ্ঞান থেকে, তাই কোনো প্রস্তুতি লাগে না, কষ্টও লাগে না। মাওয়ার্দী দুটি অর্থ দেন: মানুষের মধ্যে ফয়সালা করায় দ্রুত, অথবা তাদের হিসাব নেওয়ায় দ্রুত। দ্বিতীয়টাই তাঁর কাছে বেশি স্পষ্ট। এত মানুষের হিসাব কীভাবে হবে, এ কথা যে ভাবে তাকে মাআরিফুল কুরআন বলে, আল্লাহর কাজকে মানুষের কাজ দিয়ে মাপা অজ্ঞতা। এই দ্রুততা নিয়ে আরও কথা আছে ১৪:৫১ ও ৪০:১৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn 'Ashur asks what the word does to its listeners. The sentences just before kept saying then, and each then carries some delay with it. The righteous do not love the waiting, and the deniers do. So the swiftest brings gladness forward for one and dismay for the other. It is a promise and a warning together.",
+            "bn": "শব্দটা শ্রোতাদের মনে কী করে, ইবন আশূর তা দেখান। আগের বাক্যগুলোতে বারবার এসেছে তারপর, আর তারপর মানেই খানিকটা দেরি। নেককার মানুষ এই দেরি পছন্দ করে না, অস্বীকারকারীরা করে। তাই সবচেয়ে দ্রুত কথাটা একদলের খুশি এগিয়ে আনে, অন্যদলের দুশ্চিন্তা। একই কথায় ওয়াদাও আছে, হুঁশিয়ারিও আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If You Are Grieving, or Afraid",
+          "bn": "মন যদি শোকে বা ভয়ে থাকে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here names al-Bukhari or Muslim for this verse. The long narration Ibn Kathir brings from Ahmad, about the angels and the departing soul, is described at 6:61. It tells of two endings, and nobody can say of a named person which was his. This verse says to whom they are returned, and that the judgement is His. What it describes licenses nothing against any living person or community, and it hands us no verdict to speak over a grave.",
+            "bn": "এখানে পড়া কোনো তাফসীরই এ আয়াতে বুখারী বা মুসলিমের নাম নেয়নি। ইবন কাসীর আহমাদ থেকে একটা দীর্ঘ বর্ণনা আনেন, ফেরেশতা আর বিদায়ী রূহ নিয়ে। তার পরিচয় ৬:৬১ আয়াতের আলোচনায় দেওয়া আছে। সেখানে দুটি পরিণতির কথা আছে, আর নাম ধরে কারও ব্যাপারে কেউ বলতে পারে না কোনটা তার হয়েছে। এ আয়াত শুধু জানায় কার কাছে ফেরানো হয়, আর জানায় হুকুম তাঁরই। আয়াত যা বর্ণনা করে, তা জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। কবরের পাশে দাঁড়িয়ে শোনানোর মতো কোনো রায়ও আমাদের হাতে তুলে দেয় না।"
+          },
+          {
+            "en": "As-Sa'di ends with the idolaters, who turn from such a Lord to what has no power to help. If they knew His forbearance, His pardon and His mercy toward them, he writes, while they defy Him and He keeps them well and provides for them, they would be drawn to know Him, and their minds would be lost in love of Him. Our own word to anyone afraid of this return: the Lord we are going back to has been patient with us already, and whatever frightens us in the account can be brought to Him today, in repentance.",
+            "bn": "সা'দী শেষ করেন মুশরিকদের কথা দিয়ে, যারা এমন রবকে ছেড়ে এমন কিছুর দিকে যায় যার উপকার করার কোনো ক্ষমতা নেই। তিনি লেখেন, তারা তাঁর অবাধ্যতা করে চলে, আর তিনি তাদের সুস্থ রাখেন, রিযিক দেন। তাদের প্রতি তাঁর এই সহনশীলতা, ক্ষমা আর রহমতের কথা যদি তারা জানত, তাহলে তাঁকে চেনার দিকেই তাদের মন ছুটত, তাঁর ভালোবাসায় তারা আত্মহারা হতো। এই ফেরা নিয়ে যার ভয় হয়, তার জন্য আমাদের নিজেদের কথা: যাঁর কাছে ফিরছি, তিনি এত দিন আমাদের সঙ্গে সবর করেই এসেছেন। হিসাবের যে ব্যাপারটা আমাদের ভয় দেখায়, তা আজই তওবা করে তাঁর কাছে নিয়ে যাওয়া যায়।"
+          },
+          {
+            "en": "If you are grieving, this verse is close to words you may already have said: to Him we return (2:156). When his daughter's child was dying, the Prophet ﷺ sent her word that what Allah takes is His. Then he came, and wept, and called the tears mercy (al-Bukhari 1284). In the graveyard he would greet the dead and ask forgiveness for them. He told us not to ask for death, and said that a believer's life is lengthened only for good. These are general narrations; his words are quoted at 13:8, 60:13 and 3:178. Whoever you miss was Allah's before being yours, and so are you.",
+            "bn": "আপনি যদি শোকে থাকেন, এ আয়াত এমন এক কথার কাছাকাছি যা হয়তো আপনি আগেই মুখে বলেছেন: আমরা তাঁরই কাছে ফিরে যাব (২:১৫৬)। মেয়ের সন্তান যখন মৃত্যুপথে, নবী ﷺ তাঁকে খবর পাঠিয়েছিলেন, আল্লাহ যা নেন তা তাঁরই। তারপর তিনি এলেন, কাঁদলেন, আর সেই চোখের পানিকে বললেন রহমত (বুখারী ১২৮৪)। কবরস্থানে গিয়ে তিনি কবরবাসীদের সালাম দিতেন, তাদের জন্য ক্ষমা চাইতেন। মৃত্যু চাইতে তিনি মানা করেছেন, আর বলেছেন, মুমিনের আয়ু বাড়ে কেবল কল্যাণের জন্যই। এগুলো সাধারণ হাদীস। তাঁর কথাগুলো উদ্ধৃত আছে ১৩:৮, ৬০:১৩ ও ৩:১৭৮ আয়াতের আলোচনায়। যার জন্য আপনার মন কাঁদে, সে আপনার হওয়ার আগে আল্লাহর ছিল। আপনিও তাঁরই।"
+          }
+        ]
+      }
+    ]
+  },
   "6:63": {
     "sections": [
       {

@@ -82397,6 +82397,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What you think is far off may be nearer than you know. Do not dare Allah's warning to hurry; hurry to His forgiveness, and put right today what you have been leaving for later.",
     "lessonBn": "যাকে দূরের ভাবছেন, তা হয়তো আপনার জানার চেয়েও কাছে। আল্লাহর সতর্কবাণীকে তাড়া দেবেন না, তাড়াতাড়ি করুন তাঁর ক্ষমার দিকে যেতে। যা পরের জন্য ফেলে রেখেছেন, আজই তা শুধরে নিন।"
+  },
+  "6:62": {
+    "reflectionEn": "The angels come for a person, and the passage does not stop there. Then they are returned to Allah, their true Master. Who they are has been heard in more than one way, the angels or the servants, yet every road in the sentence has the same end. I notice the name it chooses. He is not met there as a stranger. He is their Mawla, and they were already His. Those I miss were His before they were mine. Then comes a word that makes me listen: the judgement is His, and no one is swifter to take account. That sobers me, because nothing I did is lost. It also steadies me, because nothing done to me is lost either. Whose verdict have I been living for?",
+    "reflectionBn": "মানুষের কাছে ফেরেশতারা আসেন, কিন্তু কথা সেখানে থামে না। তারপর তাদের ফিরিয়ে নেওয়া হয় আল্লাহর কাছে, যিনি তাদের প্রকৃত মাওলা। এই তারা কারা, তা একাধিকভাবে বোঝা হয়েছে: ফেরেশতারা, অথবা বান্দারা। তবে বাক্যের সব পথ গিয়ে মেলে একই জায়গায়। আমার চোখ আটকে যায় নামটায়। সেখানে তিনি অচেনা কেউ নন। তিনি তাদের মাওলা, তারা আগে থেকেই তাঁর। যাদের জন্য আমার মন কাঁদে, তারা আমার হওয়ার আগে তাঁরই ছিল। তারপর আসে কান খাড়া করার মতো একটা কথা: হুকুম তাঁরই, আর হিসাব নিতে তাঁর চেয়ে দ্রুত কেউ নেই। শুনে আমি সাবধান হই, কারণ আমি যা করেছি তার কিছুই হারায়নি। আবার ভরসাও পাই, কারণ আমার সঙ্গে যা করা হয়েছে তা-ও হারায়নি। এত দিন আমি কার রায়ের দিকে তাকিয়ে বেঁচেছি?",
+    "pointsEn": [
+      "If I am already His, what am I still holding as though it were only mine?",
+      "Whose opinion of me weighs more in my day than the judgement that belongs to Allah?",
+      "What would I rather put right today than meet again in the account?",
+      "Which wrong done to me can I leave with the One who forgets nothing, while still seeking what is fair?",
+      "When I think of someone I have lost, what prayer can I make for them tonight?"
+    ],
+    "pointsBn": [
+      "আমি যদি আগে থেকেই তাঁর হই, তবে কোন জিনিসটা এখনো এমনভাবে আঁকড়ে আছি, যেন তা শুধুই আমার?",
+      "হুকুম তো আল্লাহর। তবু আমার দিনের কাজে কার মতামত তার চেয়ে ভারী হয়ে ওঠে?",
+      "কোন ব্যাপারটা হিসাবের সময় আবার সামনে দেখার চেয়ে আজই ঠিক করে ফেলা ভালো?",
+      "আমার উপর হওয়া কোন অন্যায়টা আমি তাঁর হাতে ছেড়ে দিতে পারি, যিনি কিছুই ভোলেন না, আর সেই সঙ্গে ন্যায্য পাওনাটুকুও চাইতে পারি?",
+      "যাকে হারিয়েছি তার কথা মনে পড়লে আজ রাতে তার জন্য কী দোয়া করতে পারি?"
+    ],
+    "lessonEn": "Live as someone who belongs to Allah and is on the way back to Him: leave those you miss with Him, and mend today what you would not want to meet in the account.",
+    "lessonBn": "এমনভাবে বাঁচুন যেন আপনি এখনই আল্লাহর, আর তাঁর কাছেই ফিরছেন। যাদের হারিয়েছেন তাদের তাঁর হাতেই সঁপে দিন। আর হিসাবে যা দেখতে চান না, তা আজই ঠিক করে নিন।"
   }
 };
 
