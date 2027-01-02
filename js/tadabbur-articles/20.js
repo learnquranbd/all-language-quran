@@ -9095,6 +9095,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:93": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words, Two Questions",
+          "bn": "চার শব্দে দুই প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Alla tattabi'ani, a-fa-'asayta amri: that you did not follow me? Have you then disobeyed my order? Four Arabic words hold the end of one question and the whole of another. Musa (AS) began the first in 20:92, and the reflection there lays out what following him may mean: joining him, bringing him word, or dealing with the people as he would have. This one stays with the shape of the two questions and what they do not say about Harun (AS). The calf's worshippers were one group at one time. The verse matches them to no people today and licenses nothing against any living person or community.",
+            "bn": "আল্লা তাত্তাবিআনি, আফাআসাইতা আমরী: যে তুমি আমার অনুসরণ করলে না? তবে কি তুমি আমার আদেশ অমান্য করলে? আরবি চারটি শব্দে আছে একটি প্রশ্নের শেষটুকু, আর অন্য এক প্রশ্নের পুরোটা। প্রথম প্রশ্নটা মূসা (আঃ) শুরু করেছিলেন ২০:৯২ আয়াতে। তাঁকে অনুসরণ করা বলতে তাফসীরকারেরা কী বুঝেছেন, সে আয়াতের আলোচনায় তা বলা আছে: পাহাড়ে গিয়ে তাঁর সঙ্গে মেলা, তাঁকে খবর দেওয়া, কিংবা তিনি যেভাবে মানুষগুলোকে সামলাতেন সেভাবে সামলানো। এখানে কথা হবে প্রশ্ন দুটির গড়ন নিয়ে, আর হারূন (আঃ) সম্পর্কে প্রশ্ন দুটি যা বলে না, তা নিয়ে। যারা বাছুরের পূজা করেছিল, তারা ছিল এক সময়ের একটি দল। এ আয়াত আজকের কোনো জাতিকে তাদের সঙ্গে মেলায় না, জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতিও দেয় না।"
+          },
+          {
+            "en": "Ibn 'Ashur calls the second question a second expression of disapproval, branching from the one before. Abu as-Su'ud explains the small fa in a-fa-'asayta: it joins the verb to something left unsaid, so that the full thought runs, did you not follow me, or did you oppose me, and so disobey my order? The opening hamza, he says, carries reproof. Read that way, disobedience is named only as the possible result of something else, and that is still being asked about.",
+            "bn": "ইবন আশূর পরের প্রশ্নটাকে বলেন দ্বিতীয় একটি আপত্তি, যা আগেরটার শাখা। আফাআসাইতার ভেতরের ছোট্ট ফা নিয়ে আবুস সুঊদের ব্যাখ্যা: এটি ক্রিয়াটিকে জুড়ে দেয় না-বলা এক কথার সঙ্গে। পুরো ভাবটা তখন দাঁড়ায়, তুমি কি আমার অনুসরণ করোনি, নাকি আমার বিরোধিতা করেছ, আর তাতে আমার আদেশ অমান্য হলো? শুরুর হামযায় তিনি ভর্ৎসনা শোনেন। এভাবে পড়লে অমান্য করার কথাটা এসেছে কেবল অন্য কিছুর সম্ভাব্য ফল হিসেবে, আর সেই অন্য কিছু নিয়ে জিজ্ঞাসা তখনো চলছে।"
+          },
+          {
+            "en": "The reciters differ over one letter. Ibn al-Jawzi reports that Ibn Kathir, the Makkan reciter, and Abu 'Amr sound a final ya' in tattabi'ani when they read on; if they stop there, Ibn Kathir keeps it and Abu 'Amr drops it. 'Asim, Ibn 'Amir, Hamza and al-Kisa'i read without it in both cases. The ya' means 'me', and the commentators who record these readings mention no change of meaning with them.",
+            "bn": "একটি হরফ নিয়ে কারীদের পাঠে পার্থক্য আছে। ইবনুল জাওযী জানান, মক্কার কারী ইবন কাসীর আর আবু আমর পরের শব্দের সঙ্গে মিলিয়ে পড়ার সময় তাত্তাবিআনির শেষে ইয়া উচ্চারণ করেন। সেখানে থামলে ইবন কাসীর ইয়া রাখেন, আবু আমর রাখেন না। আসিম, ইবন আমির, হামযা আর কিসাঈ দুই অবস্থাতেই ইয়া ছাড়া পড়েন। এই ইয়ার অর্থ 'আমাকে'। যে তাফসীরকারেরা পাঠগুলো লিখেছেন, তাঁরা এতে অর্থ বদলানোর কথা বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Stopped, What Moved",
+          "bn": "কী আটকাল, কী টানল"
+        },
+        "p": [
+          {
+            "en": "The la in alla looks like a 'not' too many. Several commentators call it additional, as the reflection on 20:92 tells. Others give it work to do. Abu Hayyan quotes 'Ali ibn 'Isa: it enters because the meaning is, what called you, what carried you, to not following me with the believers who were with you? An-Nasafi puts this reading first and gives the reason: whatever turns a person away from an act is tied to whatever calls him to leave it.",
+            "bn": "আল্লার ভেতরের লা শুনলে মনে হয় একটা 'না' যেন বেশি পড়ে গেছে। কয়েকজন তাফসীরকার একে অতিরিক্ত বলেন, ২০:৯২-এর আলোচনায় তা আছে। অন্যরা একে কাজে লাগান। আবু হাইয়ান আলী ইবন ঈসার কথা তুলে দেন: লা এসেছে কারণ অর্থটা হলো, তোমার সঙ্গের মুমিনদের নিয়ে আমার অনুসরণ না করার দিকে কী তোমাকে ডাকল, কী তোমাকে নিয়ে গেল? নাসাফী এই ব্যাখ্যাটাই আগে আনেন, কারণও বলেন: যা মানুষকে কোনো কাজ থেকে ফেরায়, আর যা তাকে কাজটা ছেড়ে দিতে ডাকে, দুটো একসঙ্গে বাঁধা।"
+          },
+          {
+            "en": "Ibn 'Atiyya credits a similar view to the most skilled grammarians: the la gives emphasis, and a verb is understood before it. Ibn 'Ashur takes la as a true negative and hears two questions folded together: what prevented you from following me, and what forced you not to follow me? The aim, he says, is to press from both sides: nothing barred you from coming, and nothing required you to stay.",
+            "bn": "কাছাকাছি একটা মত ইবন আতিয়্যা সবচেয়ে দক্ষ ব্যাকরণবিদদের নামে বলেন: লা এখানে জোর দেয়, আর তার আগে একটা ক্রিয়া বুঝে নিতে হয়। ইবন আশূরের কাছে লা আসলেই না-বোধক। তিনি এখানে ভাঁজ করা দুটি প্রশ্ন শোনেন: আমার অনুসরণ করতে কী তোমাকে বাধা দিল, আর অনুসরণ না করতে কী তোমাকে বাধ্য করল? তাঁর মতে উদ্দেশ্য হলো দুদিক থেকেই কথাটায় চাপ দেওয়া: তোমার আসায় বাধা ছিল না, থেকে যাওয়াও জরুরি ছিল না।"
+          },
+          {
+            "en": "Ibn 'Ashur, al-Baydawi and al-Alusi point to the same construction in 7:12, where Allah asks Iblis what prevented him from prostrating. The likeness is one of grammar only. Nothing in it sets Harun (AS) beside Iblis, and the replies show how far apart they stand; that comparison is this article's own. In 7:12 the answer is, I am better than him. In 20:94 it is, I feared, and the fear is for a people coming apart.",
+            "bn": "একই গড়নের বাক্য আছে ৭:১২ আয়াতে, যেখানে আল্লাহ ইবলীসকে জিজ্ঞেস করেন সিজদা করতে কী তাকে বাধা দিল। ইবন আশূর, বায়যাবী আর আলূসী সেদিকে ইশারা করেন। মিলটা শুধু ব্যাকরণের। এতে হারূন (আঃ)-কে ইবলীসের পাশে দাঁড় করানোর কিছু নেই। জবাব দুটিই দেখায় দুজনের দূরত্ব কত, আর এই তুলনাটা এ লেখার নিজের। ৭:১২ আয়াতের জবাব: আমি তার চেয়ে উত্তম। ২০:৯৪ আয়াতের জবাব: আমি ভয় করেছিলাম। সে ভয় ভেঙে যেতে বসা এক জাতির জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Reading Finds Its Reply",
+          "bn": "যেমন প্রশ্ন, তেমন জবাব"
+        },
+        "p": [
+          {
+            "en": "Follow me, but where, or in what? Musa (AS) does not say. Ibn 'Atiyya tests each answer against the reply Harun (AS) gives in 20:94. Suppose the sense is, follow me with the Children of Israel towards Mount Tur. Then the reply means: had I done that, one group would have walked with me and another would have stayed to worship the calf. The gathering would have split, and I feared your blame for splitting it. Here the danger lies in leaving.",
+            "bn": "আমার অনুসরণ করো, কিন্তু কোথায়, কিংবা কীসে? মূসা (আঃ) তা খুলে বলেননি। ২০:৯৪ আয়াতে হারূন (আঃ) যে জবাব দেন, ইবন আতিয়্যা প্রতিটি ব্যাখ্যা তার সঙ্গে মিলিয়ে দেখেন। ধরা যাক অর্থটা হলো, বনী ইসরাঈলকে নিয়ে তূর পাহাড়ের দিকে আমার পিছে এসো। জবাবটা তখন দাঁড়ায়: তা করলে একটি দল আমার সঙ্গে হাঁটত, আরেক দল থেকে যেত বাছুরের ইবাদতে। জমায়েত ভেঙে যেত, আর সেই ভাঙনের জন্য আপনি আমাকে দোষ দেবেন, এ ভয় আমার ছিল। এখানে বিপদটা চলে যাওয়ার মধ্যে।"
+          },
+          {
+            "en": "Suppose instead the sense is, walk as I walk, in setting things right. Then, says Ibn 'Atiyya, the reply means: the matter had grown grave, and had I pressed hard against it there would have been fighting and broken unity, so I was as gentle as I could be. Here the danger lies in force.",
+            "bn": "আবার ধরা যাক অর্থটা হলো, সংশোধনের কাজে আমি যেভাবে চলি সেভাবে চলো। ইবন আতিয়্যা বলেন, জবাবটা তখন এমন: ব্যাপারটা গুরুতর হয়ে উঠেছিল। আমি জোর খাটালে লড়াই বাধত, ঐক্য ভাঙত, তাই যতটা পারি নরম থেকেছি। এখানে বিপদটা জোর খাটানোর মধ্যে।"
+          },
+          {
+            "en": "Abu Hayyan does weigh the two. Since the verse leaves the verb without saying what the following concerns, he finds the journey to Mount Tur the more apparent sense, though he allows the second as possible. Ibn al-Jawzi relays both leaving and fighting from Ibn 'Abbas (RA), through two different transmitters. The readings stay side by side here.",
+            "bn": "আবু হাইয়ান দুটিকে ওজন করেন। অনুসরণটা কী নিয়ে, আয়াত তা বলেনি। তাই তূর পাহাড়ের দিকে যাওয়ার অর্থটাই তাঁর কাছে বেশি স্পষ্ট। তবে দ্বিতীয় অর্থটাও সম্ভব বলে তিনি মানেন। ইবনুল জাওযী ইবন আব্বাস (রাঃ) থেকে দুই আলাদা বর্ণনাকারীর সূত্রে দুটোই আনেন, ছেড়ে যাওয়া আর লড়াই করা। মতগুলো এখানে পাশাপাশিই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Would Leaving Have Moved Them?",
+          "bn": "চলে গেলে কি ওরা থামত"
+        },
+        "p": [
+          {
+            "en": "One reading has Musa (AS) ask why his brother did not leave, so that his parting would be a rebuke. Abu as-Su'ud doubts that it would have worked. If the counsel of Harun (AS) did not hold the people back, his absence was even less likely to. Someone might answer that they would have feared his telling Musa (AS), and stopped. He does not accept that either. In 20:91 they say openly that they will stay devoted to the calf until Musa returns.",
+            "bn": "একটি ব্যাখ্যায় মূসা (আঃ) জানতে চান, ভাই কেন চলে গেলেন না, তাঁর সরে যাওয়াটাই তো হতো এক তিরস্কার। তাতে কাজ হতো কি না, আবুস সুঊদের সন্দেহ আছে। হারূন (আঃ)-এর নসীহত যাদের থামাতে পারেনি, তাঁর অনুপস্থিতি তাদের থামাবে, এ সম্ভাবনা আরও কম। কেউ বলতে পারে, তিনি গিয়ে মূসা (আঃ)-কে জানাবেন, এই ভয়ে ওরা থেমে যেত। আবুস সুঊদ এটাও মানেন না। ওরা তো খোলাখুলি বলেছিল, মূসা না ফেরা পর্যন্ত বাছুরের কাছেই পড়ে থাকবে। ২০:৯১ আয়াতে সে কথা আছে।"
+          },
+          {
+            "en": "Al-Alusi takes up the same argument and is not persuaded. Harun (AS), he writes, was a leader among them and loved by them, and Musa (AS) knew it. When a loved leader walks away because he hates what is being done, it weighs very heavily on people, and it calls them to give up the thing that drove him off. So Musa, he says, judged that leaving would restrain them more than advice alone.",
+            "bn": "আলূসী একই যুক্তি তুলে আনেন, তবে তাতে সন্তুষ্ট হন না। তিনি লেখেন, হারূন (আঃ) ছিলেন ওদের নেতা, ওদের ভালোবাসার মানুষ, আর মূসা (আঃ) তা জানতেন। কোনো কাজ ঘৃণা করেন বলে প্রিয় নেতা যখন সরে যান, মানুষের মনে তা খুব ভারী হয়ে বাজে। যে কাজ তাঁকে দূরে ঠেলল, সেটা ছাড়ার ডাকও তাতে থাকে। তাই, তিনি বলেন, মূসার বিচারে কেবল নসীহতের চেয়ে চলে যাওয়াটাই ওদের বেশি থামাত।"
+          },
+          {
+            "en": "This article's own point here is modest. Whether to stay near people who are doing wrong or to step away is often a real question, and choosing one way does not prove a person faithless because the other can be argued well. Anyone who is unsafe where they are is in another case altogether: this passage is no reason to delay getting to safety.",
+            "bn": "এখান থেকে এ লেখা নিজের পক্ষ থেকে ছোট একটা কথা বলে। যারা ভুল করছে তাদের কাছে থাকা ভালো, নাকি সরে যাওয়া, এ প্রশ্ন অনেক সময় সত্যিই কঠিন। একজন এক পথ বেছে নিয়েছে, আর অন্য পথের পক্ষেও ভালো যুক্তি আছে, তাতে সে বিশ্বাসভঙ্গকারী হয়ে যায় না। তবে যে মানুষ যেখানে আছে সেখানে নিরাপদ নয়, তার কথা একেবারে আলাদা। নিরাপদ জায়গায় যেতে দেরি করার কোনো কারণ এই আয়াতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Deputy Takes On",
+          "bn": "প্রতিনিধির কাঁধে যা আসে"
+        },
+        "p": [
+          {
+            "en": "A-fa-'asayta amri. As-Samarqandi glosses it, have you left my charge? Most of the commentaries read here tie the order to the parting words kept in 7:142, take my place among my people, and set things right. Abu as-Su'ud finds the command already in the first phrase, because deputyship is only real when the deputy does what his appointer would have done if present. For him the order is firmness in the religion and standing up for it. An-Nasafi takes it as looking after the people's interests.",
+            "bn": "আফাআসাইতা আমরী। সামারকান্দীর ব্যাখ্যা: তুমি কি আমার অসিয়ত ছেড়ে দিলে? এখানে পড়া বেশির ভাগ তাফসীর আদেশটিকে ৭:১৪২ আয়াতের বিদায়ের কথার সঙ্গে মেলায়: আমার কওমের মধ্যে আমার জায়গা নাও, আর সংশোধন করো। আবুস সুঊদ আদেশটা পান প্রথম কথাটুকুতেই, কারণ প্রতিনিধিত্ব তখনই সত্যি হয়, যখন প্রতিনিধি সেই কাজটা করেন, যা নিয়োগকারী উপস্থিত থাকলে নিজে করতেন। তাঁর কাছে আদেশটা হলো দ্বীনে দৃঢ় থাকা আর দ্বীনের পক্ষে দাঁড়ানো। নাসাফীর কাছে তা মানুষগুলোর ভালো-মন্দ দেখা।"
+          },
+          {
+            "en": "The word amri comes four times in this surah; what follows is this article's own observation. In 20:26 Musa (AS) prays, ease my task for me; in 20:32 he prays that Harun (AS) be given a share in it. In 20:90 Harun tells the people, follow me and obey my order. In 20:93 Musa asks him about following and about an order. So the man now questioned had asked those same two things of a crowd, and been refused. And his questioner had once begged Allah for his company in this work.",
+            "bn": "আমরী শব্দটি এ সূরায় আছে চারটি জায়গায়। এখানকার কথাটুকু এ লেখার নিজের পর্যবেক্ষণ। ২০:২৬ আয়াতে মূসা (আঃ) দোয়া করেন, আমার কাজ আমার জন্য সহজ করে দিন। ২০:৩২ আয়াতে তাঁর দোয়া, হারূন (আঃ)-কে যেন এ কাজে শরিক করা হয়। ২০:৯০ আয়াতে হারূন মানুষকে বলেন, আমার অনুসরণ করো, আমার আদেশ মানো। আর ২০:৯৩ আয়াতে মূসা তাঁকে জিজ্ঞেস করেন অনুসরণ আর আদেশ নিয়েই। আজ যাঁকে প্রশ্ন করা হচ্ছে, তিনিও মানুষের কাছে ঠিক এ দুটি জিনিস চেয়েছিলেন, পাননি। আর যিনি প্রশ্ন করছেন, তিনিই একদিন এই কাজে তাঁর সঙ্গ চেয়ে আল্লাহর কাছে দোয়া করেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question, Not a Conviction",
+          "bn": "প্রশ্ন মানেই রায় নয়"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi knows that some use this passage against the prophets. Either Harun (AS) had been told to follow and did not, they argue, or he was blamed for nothing; so one of the two must have sinned. He rejects it: clear proofs, he says, show that prophets do not commit sin, and wording open to interpretation cannot overturn them. One explanation he offers is that the two courses were perhaps the better and the less preferred, each prophet taking his own. He does not say which was which.",
+            "bn": "রাযী জানেন, কেউ কেউ এ আয়াতগুলো নবীদের বিরুদ্ধে দাঁড় করায়। তাদের যুক্তিটা তিনি এভাবে তুলে ধরেন: হয় হারূন (আঃ)-কে অনুসরণ করতে বলা হয়েছিল আর তিনি করেননি, নয়তো বলা হয়নি, তবু তাঁকে দোষ দেওয়া হলো। কাজেই দুজনের একজন গুনাহ করেছেন। রাযী এ যুক্তি মানেন না। তাঁর কথা, নবীরা যে গুনাহ করেন না তার দলিল স্পষ্ট, আর যে কথার ব্যাখ্যা হতে পারে তা দিয়ে সেই দলিল উল্টানো যায় না। তাঁর একটি ব্যাখ্যা: পথ দুটির একটি হয়তো ছিল বেশি ভালো, অন্যটি তার চেয়ে কম পছন্দের, আর দুই নবী দুটির একেকটি নিয়েছেন। কোনটি কার, তা তিনি বলেন না।"
+          },
+          {
+            "en": "As-Sam'ani asks the question outright: did Harun (AS) go against what was asked of him, and go easy on the calf's worshippers? He answers that Musa (AS) had asked only that his brother stand in his place and be kind to the people. Harun judged that holding back from fighting was better; Musa judged that fighting was better. \"This is the view of one mujtahid that differed from the view of another, and there is no fault in it\" (our translation). The reproach, he says, means: in your place I would have fought them.",
+            "bn": "সামআনী প্রশ্নটা সোজাসুজি তোলেন: হারূন (আঃ) কি তাঁর কাছে যা চাওয়া হয়েছিল তার বিরুদ্ধে গেছেন, বাছুরপূজারিদের সঙ্গে নরম হয়েছেন? তাঁর জবাব: মূসা (আঃ) চেয়েছিলেন শুধু এটুকু যে ভাই তাঁর জায়গায় থাকবেন, মানুষের সঙ্গে কোমল হবেন। হারূন ভাবলেন লড়াই থেকে বিরত থাকাই ভালো, মূসা ভাবলেন লড়াই করাই ভালো। \"এ হলো একজন মুজতাহিদের মত, যা আরেক মুজতাহিদের মত থেকে আলাদা, আর এতে কোনো দোষ নেই\" (আমাদের অনুবাদ)। তাঁর মতে ভর্ৎসনাটার অর্থ: তোমার জায়গায় আমি হলে ওদের সঙ্গে লড়তাম।"
+          },
+          {
+            "en": "Ibn 'Ashur too calls the choice of Harun (AS) ijtihad between two goods: guarding the creed, and guarding the community from turmoil, with the lives, property and brotherhood in it. He goes on to weigh them; this article leaves that weighing with him. Ma'arif al-Qur'an, set out in the reflections on 20:92 and 20:94, finds merit in both views and passes no final judgment. None of this is leave for bloodshed or division today. The verse holds a prophet's question to a prophet, not a statement about Harun (AS). The next words are his, in 20:94, and in 7:151 Musa (AS) asks forgiveness for them both.",
+            "bn": "ইবন আশূরও হারূন (আঃ)-এর সিদ্ধান্তকে ইজতিহাদ বলেন। বাছাইটা ছিল দুটি ভালোর মধ্যে: আকীদা রক্ষা, আর সমাজকে বিশৃঙ্খলা থেকে রক্ষা, যার ভেতরে আছে মানুষের জান, মাল আর ভ্রাতৃত্ব। এরপর তিনি দুটিকে ওজন করেন। সেই ওজন এ লেখা তাঁর কাছেই রেখে দিল। মাআরিফুল কুরআনের কথা আছে ২০:৯২ আর ২০:৯৪-এর আলোচনায়। সেখানে দুই মতেই ভালো দিক দেখা হয়েছে, শেষ কোনো রায় দেওয়া হয়নি। এর কোনোটিই আজ রক্তপাত বা বিভেদের অনুমতি নয়। আয়াতটি আমাদের সামনে রাখে এক নবীর কাছে আরেক নবীর প্রশ্ন, হারূন (আঃ) সম্পর্কে কোনো বিবৃতি নয়। পরের কথাগুলো তাঁরই, ২০:৯৪ আয়াতে, আর ৭:১৫১ আয়াতে মূসা (আঃ) দুজনের জন্যই ক্ষমা চান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Instruction, Two Honest Hearings",
+          "bn": "এক নির্দেশ, দুই সৎ বুঝ"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here explains this verse's words by a saying of the Prophet ﷺ. A general narration, which none of them attaches to it, shows sincere Companions hearing one instruction in two ways. Ibn 'Umar (RA) tells it in Sahih al-Bukhari (946); the reflection on 2:239 mentions it for prayer times. The place named is only where they were heading.",
+            "bn": "এখানে পড়া কোনো তাফসীরই এ আয়াতের কথাগুলো নবী ﷺ-এর কোনো হাদীস দিয়ে ব্যাখ্যা করেনি। তবে একটি সাধারণ বর্ণনায় দেখা যায়, একটাই নির্দেশ আন্তরিক সাহাবীরা বুঝেছেন দুই ভাবে। কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি। সহীহ বুখারীতে (৯৪৬) ইবন উমর (রাঃ) তা বর্ণনা করেন, আর ২:২৩৯-এর আলোচনায় নামাযের সময়ের প্রসঙ্গে এর উল্লেখ আছে। এতে যে জায়গার নাম আছে, তা শুধু যাত্রীদের গন্তব্য।"
+          },
+          {
+            "en": "\"When the Prophet (ﷺ) returned from the battle of Al-Ahzab (The confederates), he said to us, 'None should offer the 'Asr prayer but at Bani Quraiza.' The 'Asr prayer became due for some of them on the way. Some of them decided not to offer the Salat but at Bani Quraiza while others decided to offer the Salat on the spot and said that the intention of the Prophet (ﷺ) was not what the former party had understood. And when that was told to the Prophet (ﷺ) he did not blame anyone of them.\"",
+            "bn": "\"নবী ﷺ আহযাবের যুদ্ধ থেকে ফিরে আমাদের বললেন, 'বনু কুরাইযায় না পৌঁছে কেউ যেন আসরের নামায না পড়ে।' পথেই কারও কারও আসরের সময় হয়ে গেল। তাঁদের কেউ কেউ বললেন, সেখানে না পৌঁছা পর্যন্ত আমরা নামায পড়ব না। আর কেউ কেউ বললেন, আমরা বরং পড়ে নেব, আমাদের কাছে এটা চাওয়া হয়নি। পরে নবী ﷺ-কে কথাটা জানানো হলো। তিনি তাঁদের কাউকেই তিরস্কার করলেন না।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The two scenes are not the same. Musa (AS) did question his brother, and he came back to the worship of a calf, not to the timing of a prayer. The likeness is narrow, and it is this article's own. An instruction can meet a situation its giver did not describe, and people who love him may then part over what he wanted, each trying to keep his word.",
+            "bn": "দুটি দৃশ্য এক নয়। মূসা (আঃ) ভাইকে সত্যিই প্রশ্ন করেছিলেন। আর তিনি ফিরে যা দেখলেন তা নামাযের সময় নিয়ে মতভেদ নয়, বাছুরের পূজা। মিলটা ছোট, আর তা এ লেখার নিজের। নির্দেশ দেওয়ার পর এমন অবস্থা সামনে আসতে পারে, যার কথা নির্দেশদাতা বলে যাননি। তখন তাঁকে যাঁরা ভালোবাসেন, তাঁরাই হয়তো তিনি কী চেয়েছিলেন তা নিয়ে দুদিকে যান, দুদলই তাঁর কথা রাখতে চান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Sentence This Is",
+          "bn": "এ কথা যাঁর মুখে মানায়"
+        },
+        "p": [
+          {
+            "en": "Have you disobeyed my order? It is a prophet's question about the worship of Allah. Ibn al-Jawzi says that the anger was for Allah, not for himself. No parent, spouse, teacher or employer stands where Musa (AS) stood. The verse does not teach anger at a brother, still less laying hands on him, and it hands no one a sentence for frightening a household.",
+            "bn": "তুমি কি আমার আদেশ অমান্য করলে? প্রশ্নটা একজন নবীর, আর বিষয়টা আল্লাহর ইবাদত। ইবনুল জাওযী বলেন, এ রাগ ছিল আল্লাহর জন্য, নিজের জন্য নয়। কোনো মা-বাবা, স্বামী-স্ত্রী, শিক্ষক বা মালিক মূসা (আঃ)-এর জায়গায় দাঁড়িয়ে নেই। ভাইয়ের উপর রাগ করা এ আয়াত শেখায় না, গায়ে হাত তোলা তো নয়ই। ঘরের মানুষকে ভয় দেখানোর কোনো বাক্যও এ আয়াত কারও হাতে তুলে দেয় না।"
+          },
+          {
+            "en": "These last lines are this article's own, about our homes and work, not a judgment on the two prophets. If you leave a house, a class or a sick parent in someone's care, say what to do when the plan fails, and when to call you. If you come back to trouble, ask both halves of the question: what stood in your way, and what moved you?",
+            "bn": "শেষের এই কথাগুলো এ লেখার নিজের। এগুলো আমাদের ঘর আর কাজ নিয়ে, দুই নবী সম্পর্কে কোনো রায় নয়। ঘর, ক্লাস কিংবা অসুস্থ মা-বাবাকে কারও হাতে রেখে গেলে বলে যান পরিকল্পনা না খাটলে কী করতে হবে, আর কখন আপনাকে ডাকতে হবে। ফিরে এসে গোলমাল দেখলে প্রশ্নের দুটো অর্ধেকই জিজ্ঞেস করুন: কী তোমার পথ আটকাল, আর কী তোমাকে এদিকে আনল?"
+          },
+          {
+            "en": "If the question comes to you, and it is safe to speak, give the true reason, as Harun (AS) did in 20:94. If people have blamed you unfairly, their blame did not make you guilty; Allah knows what you did and why. If you blamed someone too quickly, you can still go back and say so. Then, when the heart is ready, end where the brothers ended, with a prayer for both.",
+            "bn": "প্রশ্নটা যদি আপনাকেই করা হয়, আর কথা বলা নিরাপদ হয়, তবে সত্যি কারণটা বলুন, যেমন ২০:৯৪ আয়াতে হারূন (আঃ) বলেছেন। মানুষ যদি আপনাকে অন্যায়ভাবে দোষ দিয়ে থাকে, তাদের দোষারোপে আপনি দোষী হয়ে যাননি। আপনি কী করেছেন আর কেন করেছেন, আল্লাহ জানেন। আর আপনি যদি কাউকে তাড়াহুড়ো করে দোষ দিয়ে থাকেন, এখনো ফিরে গিয়ে তা বলা যায়। তারপর মন যখন তৈরি হবে, শেষটা হোক দুই ভাইয়ের মতো, দুজনের জন্য দোয়ায়।"
+          }
+        ]
+      }
+    ]
+  },
   "20:94": {
     "sections": [
       {

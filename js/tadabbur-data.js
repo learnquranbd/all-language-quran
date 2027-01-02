@@ -83475,6 +83475,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give good advice without sending a bill. If people turn away, your reward is still with Allah, and your own obedience is still yours to keep.",
     "lessonBn": "ভালো উপদেশ দিন, বিনিময়ের হিসাব না রেখে। মানুষ মুখ ফিরিয়ে নিলেও আপনার পুরস্কার আল্লাহর কাছেই আছে, আর নিজের আনুগত্য ধরে রাখার দায়িত্ব আপনারই।"
+  },
+  "20:93": {
+    "reflectionEn": "Two short questions, one after the other. Did something keep you from following me? Did you go against my order? The man asking is a prophet who loves Allah's honour. The man being asked is a prophet too, and he had already warned the people with all the strength he had. Both wanted the same thing: that nobody should bow to a calf. They had weighed a terrible day differently. I know smaller versions of that day. I leave someone in charge, things go wrong, and I come back with my order in my hand. Before I use it, I could ask two things: what stood in your way, and what made you choose as you did? Then I could stay quiet long enough to hear.",
+    "reflectionBn": "পরপর ছোট দুটি প্রশ্ন। আমার পথে চলতে কি কিছু তোমাকে আটকেছিল? তুমি কি আমার আদেশের বাইরে গেলে? যিনি জিজ্ঞেস করছেন তিনি নবী, আল্লাহর মর্যাদা তাঁর কাছে সবচেয়ে বড়। যাঁকে জিজ্ঞেস করছেন তিনিও নবী, সাধ্যের সবটুকু দিয়ে তিনি আগেই মানুষকে সাবধান করেছেন। দুজনের চাওয়া একই: কেউ যেন বাছুরের সামনে মাথা না নোয়ায়। শুধু ভয়াবহ এক দিনের হিসাব দুজন দুভাবে করেছিলেন। এমন দিনের ছোট সংস্করণ আমিও চিনি। কাউকে দায়িত্ব দিয়ে যাই, কিছু একটা বিগড়ে যায়, আর আমি ফিরে আসি নিজের আদেশটা হাতে নিয়ে। সেটা ব্যবহার করার আগে দুটো কথা জিজ্ঞেস করা যায়: কী তোমার পথ আটকাল, আর কী ভেবে তুমি এটা বেছে নিলে? তারপর উত্তরটা শোনার মতো সময় চুপ থাকা যায়।",
+    "pointsEn": [
+      "When I last handed a duty to someone, did I say what to do if it went wrong, or only what to do if it went well?",
+      "Whose choice am I still calling disobedience, when it may have been an honest reading of what I asked?",
+      "Do I ask only what stopped a person, or also what moved them?",
+      "When someone questions me sharply over a trust, can I give my reason without a counter-attack?",
+      "Is my anger right now for Allah's sake, or because my own word was not followed?"
+    ],
+    "pointsBn": [
+      "শেষবার কাউকে দায়িত্ব দেওয়ার সময় আমি কি বলেছিলাম গোলমাল হলে কী করতে হবে, নাকি শুধু সব ঠিক থাকলে কী করতে হবে?",
+      "কার সিদ্ধান্তকে আমি এখনো অবাধ্যতা বলছি, অথচ সেটা হয়তো ছিল আমার কথারই সৎ এক বুঝ?",
+      "আমি কি শুধু জানতে চাই কী তাকে আটকাল, নাকি কী তাকে এদিকে টানল সেটাও?",
+      "আমানত নিয়ে কেউ কড়া প্রশ্ন করলে আমি কি পাল্টা আক্রমণ না করে নিজের কারণটা বলতে পারি?",
+      "এই মুহূর্তে আমার রাগটা কি আল্লাহর জন্য, নাকি আমার কথা মানা হয়নি বলে?"
+    ],
+    "lessonEn": "When you leave a trust with someone, say what to do if things go wrong; and if they chose otherwise, learn what moved them before you call it disobedience.",
+    "lessonBn": "কারও হাতে আমানত দিলে বলে যান গোলমাল হলে কী করতে হবে। আর সে অন্য পথ বেছে নিলে, সেটাকে অবাধ্যতা বলার আগে জেনে নিন কী তাকে সেদিকে নিয়েছিল।"
   }
 };
 
