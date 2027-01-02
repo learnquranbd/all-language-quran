@@ -81657,6 +81657,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you have seen where a wrong road ends, let that be enough to keep you off it, and answer for your own steps while they can still be changed.",
     "lessonBn": "ভুল পথ কোথায় গিয়ে শেষ হয় তা যখন দেখেছেন, সে পথে পা না দেওয়ার জন্য সেটুকুই যথেষ্ট হোক। আর নিজের পদক্ষেপের দায় নিজে নিন, যতক্ষণ তা বদলানো যায়।"
+  },
+  "4:144": {
+    "reflectionEn": "A few verses earlier, some people were described: they kept their loyalty for those working against the believers they lived among. Now the call is: O you who have believed, do not do the same. The setting is open hostility, so this is about taking a side against your own people. It gives no leave to be cold, rude or unfair to a neighbour, relative, colleague or friend of another faith, and 60:8 keeps kindness and justice open. Then comes a question I can carry anywhere: do you want to hand Allah a clear case against yourselves? I was told beforehand. Nobody else builds that case. I do, by what I choose after I know. What am I adding to it today, and what could I still take out?",
+    "reflectionBn": "কয়েক আয়াত আগে কিছু মানুষের বর্ণনা এসেছে। তারা থাকত মুমিনদের মধ্যে, অথচ আনুগত্য তুলে রেখেছিল তাদের জন্য, যারা সেই মুমিনদেরই বিরুদ্ধে কাজ করছিল। এবার ডাক এল: হে ঈমানদারগণ, তোমরা এমন কোরো না। প্রেক্ষাপট প্রকাশ্য শত্রুতার। তাই কথাটা নিজের লোকদের বিরুদ্ধে পক্ষ নেওয়া নিয়ে। অন্য ধর্মের প্রতিবেশী, আত্মীয়, সহকর্মী বা বন্ধুর সঙ্গে শীতল, রূঢ় বা অন্যায় আচরণের কোনো অনুমতি এতে নেই। সদাচার আর ইনসাফের পথ ৬০:৮ আয়াত খোলাই রেখেছে। তারপর আসে এমন এক প্রশ্ন, যা আমি সবখানে সঙ্গে রাখতে পারি: তোমরা কি নিজেদের বিরুদ্ধে আল্লাহর হাতে স্পষ্ট মামলা তুলে দিতে চাও? আমাকে তো আগেই জানিয়ে দেওয়া হয়েছে। সেই মামলা অন্য কেউ দাঁড় করায় না। জেনেশুনে যা বেছে নিই, তা দিয়ে আমিই দাঁড় করাই। আজ তাতে আমি কী যোগ করছি? আর কী এখনো সরিয়ে নেওয়া যায়?",
+    "pointsEn": [
+      "What do I already know I should stop, and how long have I been carrying on as if nobody had told me?",
+      "Has someone trusted me with a confidence that I passed on to a person who wished them harm?",
+      "When the people I belong to are in difficulty, do I stand with them, or start looking for a safer side?",
+      "Is there a neighbour, relative or colleague of another faith I have been cold to, and what kindness could I offer this week?",
+      "If I had to explain today's choices to Allah tonight, which one would leave me with nothing to say?"
+    ],
+    "pointsBn": [
+      "কোন কাজটা ছাড়া দরকার, তা আমি আগে থেকেই জানি? আর কতদিন ধরে এমনভাবে চলছি, যেন কেউ আমাকে কিছু বলেইনি?",
+      "কেউ কি আমাকে বিশ্বাস করে মনের কথা বলেছিল, আর আমি তা এমন কাউকে বলে দিয়েছি যে তার ক্ষতি চায়?",
+      "আমি যাদের একজন, তারা কষ্টে পড়লে আমি কি তাদের পাশে দাঁড়াই, নাকি নিরাপদ কোনো পক্ষ খুঁজতে শুরু করি?",
+      "অন্য ধর্মের কোনো প্রতিবেশী, আত্মীয় বা সহকর্মীর সঙ্গে কি আমি শীতল আচরণ করে আসছি? এ সপ্তাহে তাঁর জন্য ভালো কী করতে পারি?",
+      "আজকের সিদ্ধান্তগুলোর হিসাব যদি আজ রাতেই আল্লাহর কাছে দিতে হতো, কোনটার বেলায় আমার বলার কিছু থাকত না?"
+    ],
+    "lessonEn": "Do not side with those working against your own people, stay kind and fair to all who live in peace with you, and do not build a case against yourself.",
+    "lessonBn": "নিজের লোকদের বিরুদ্ধে যারা কাজ করছে, তাদের পক্ষ নেবেন না। যারা আপনার সঙ্গে শান্তিতে থাকে, তাদের সবার সঙ্গে সদয় ও ন্যায্য থাকুন। আর নিজের বিরুদ্ধে নিজেই মামলা দাঁড় করাবেন না।"
   }
 };
 

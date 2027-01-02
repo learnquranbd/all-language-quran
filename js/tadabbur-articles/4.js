@@ -15519,6 +15519,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:144": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Talk Turns to Us",
+          "bn": "এবার কথা আমাদের সঙ্গে"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha alladhina amanu la tattakhidhu al-kafirina awliya'a min duni al-mu'minin: O you who have believed, do not take the disbelievers as allies instead of the believers. The wording is almost that of 4:139, where it described what the hypocrites did. Ibn 'Ashur notes the change of direction. The passage had been telling about the hypocrites as people absent from the conversation; here a new sentence begins and turns to the believers face to face. What was a portrait a moment ago has become an instruction.",
+            "bn": "ইয়া আইয়ুহাল্লাযীনা আমানূ লা তাত্তাখিযুল কাফিরীনা আওলিয়াআ মিন দূনিল মু'মিনীন: হে ঈমানদারগণ, মুমিনদের বাদ দিয়ে কাফিরদের মিত্র বানিয়ো না। ৪:১৩৯ আয়াতে প্রায় এই কথাগুলোই ছিল মুনাফিকদের কাজের বিবরণ। ইবন আশূর এই দিকবদলটা ধরিয়ে দেন। এতক্ষণ মুনাফিকদের কথা বলা হচ্ছিল এমনভাবে, যেন তারা সামনে নেই। এখানে নতুন বাক্য শুরু হলো, আর মুখ ফেরানো হলো সরাসরি মুমিনদের দিকে। একটু আগে যা ছিল ছবি, এখন তা নির্দেশ।"
+          },
+          {
+            "en": "At-Tabari says why it was needed. Allah is forbidding His believing servants to take on the character of the hypocrites and so become like them in doing what He has prohibited. As-Sa'di says the same: the trait was mentioned among theirs, then the believers were told not to resemble them in it. Ar-Razi ties the sentence to 4:143. The hypocrites were blamed for going now to this company, now to that, without settling in either, and the believers are told not to do likewise. So, as we read it, the fault is looked for among those listening, not among strangers.",
+            "bn": "কেন এই নির্দেশ, তা বলেন তাবারী। আল্লাহ তাঁর মুমিন বান্দাদের নিষেধ করছেন মুনাফিকদের স্বভাব গায়ে মাখতে, পাছে নিষিদ্ধ কাজটা করে তারাও ওদের মতো হয়ে যায়। সা'দীর কথাও তা-ই: স্বভাবটা মুনাফিকদের বলে জানানো হলো, তারপর মুমিনদের বলা হলো এতে ওদের মতো না হতে। রাযী বাক্যটিকে জোড়েন ৪:১৪৩ আয়াতের সঙ্গে। মুনাফিকদের দোষ ছিল, একবার এ দলে আরেকবার ও দলে যাওয়া, কোথাও স্থির না হওয়া। মুমিনদের বলা হলো, তোমরা এমন কোরো না। আমরা যেভাবে পড়ি, দোষটা তাই খোঁজা হচ্ছে শ্রোতাদের নিজেদের মধ্যে, অচেনা কারও মধ্যে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Told, and About Whom",
+          "bn": "কাকে বলা, কাদের নিয়ে বলা"
+        },
+        "p": [
+          {
+            "en": "Al-Alusi gathers the answers. On the first, sincere believers are forbidden to ally with disbelievers; one view limits these to a single community, while he finds the general sense more apparent. On a second, those who have believed are the hypocrites, believers by their own claim, and the believers they pass over are the sincere ones. On a third, held by al-Qaffal, the sincere are warned about the hypocrites themselves: their ways have been made clear, so do not take allies from among them. Al-Alusi finds the last two unlikely. Ar-Razi reports al-Qaffal's view without that remark.",
+            "bn": "উত্তরগুলো এক জায়গায় আনেন আলূসী। প্রথম মতে, খাঁটি মুমিনদের নিষেধ করা হচ্ছে কাফিরদের সঙ্গে মৈত্রী করতে। একটি মতে এখানে কাফির বলতে শুধু একটি সম্প্রদায়, তবে আলূসীর কাছে ব্যাপক অর্থটাই বেশি স্পষ্ট। দ্বিতীয় মতে, 'যারা ঈমান এনেছ' বলে ডাকা হয়েছে মুনাফিকদের, কারণ মুখে তারা মুমিন; আর যে মুমিনদের তারা পাশ কাটায়, তাঁরা খাঁটি মুমিন। তৃতীয় মতটি কাফফালের। এতে খাঁটি মুমিনদের সাবধান করা হচ্ছে মুনাফিকদের ব্যাপারেই: ওদের স্বভাব তো জানিয়ে দেওয়া হলো, ওদের মধ্য থেকে মিত্র নিয়ো না। শেষের দুটিকে আলূসী দূরবর্তী বলেন। রাযী কাফফালের মতটি আনেন এমন কোনো মন্তব্য ছাড়াই।"
+          },
+          {
+            "en": "Ibn 'Ashur speaks about that time and place. He says the disbelievers meant here appear to be the idolaters of Makkah and the People of the Book in Madinah, since most of the hypocrites' alliances were with the latter. Ar-Razi also gives an account of why the verse came down, about some of the Ansar and their old ties with a tribe of Madinah. He gives no chain or grading, so it is only mentioned. No other commentary read here brings a report from the Prophet ﷺ on this verse.",
+            "bn": "ইবন আশূর কথা বলেন সেই সময় আর সেই জায়গা নিয়ে। তাঁর মতে, এখানে কাফির বলতে বাহ্যত মক্কার মুশরিকরা আর মদীনার আহলে কিতাব, কারণ মুনাফিকদের বেশির ভাগ মৈত্রী ছিল এই দ্বিতীয় দলের সঙ্গে। আয়াতটি কেন নাযিল হলো, রাযী তারও একটি বিবরণ দেন। তা আনসারদের কয়েকজন আর মদীনার এক গোত্রের সঙ্গে তাঁদের পুরোনো সম্পর্ক নিয়ে। তিনি কোনো সনদ দেননি, মানও বলেননি। তাই এখানে শুধু উল্লেখটুকুই থাকল। এখানে পড়া আর কোনো তাফসীর এ আয়াতে নবী ﷺ থেকে কোনো বর্ণনা আনেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Meant by Alliance",
+          "bn": "মৈত্রী বলতে তাঁরা কী বুঝিয়েছেন"
+        },
+        "p": [
+          {
+            "en": "Everything hangs on awliya'. At-Tabari explains the forbidden act as giving them your support, tu'aziruhum, and leaving aside the people of your own faith. Tantawi, in al-Wasit, says helpers and friends, while abandoning alliance with your believing brothers, and then spells it out: aiding them, giving away the believers' secrets to them, and anything that would harm the believers. Al-Qurtubi has the inner circle in mind: do not make your special confidants, your bitana, from among them. The article on 3:118 is about that word.",
+            "bn": "সবকিছু নির্ভর করে আওলিয়া শব্দটির উপর। তাবারীর ব্যাখ্যায় নিষিদ্ধ কাজটি হলো নিজ দীনের মানুষদের ছেড়ে ওদের শক্তি জোগানো, তুআযিরূহুম। তানতাবী আল-ওয়াসীতে বলেন, সাহায্যকারী ও বন্ধু বানানো, আর সেই সঙ্গে মুমিন ভাইদের মৈত্রী ছেড়ে দেওয়া। তারপর খুলে বলেন: ওদের সাহায্য করা, মুমিনদের গোপন কথা ওদের কাছে ফাঁস করা, আর এমন সবকিছু যাতে মুমিনদের ক্ষতি হয়। কুরতুবীর চোখ ভেতরের মহলের দিকে: ওদের মধ্য থেকে নিজের একান্ত আস্থাভাজন, নিজের বিতানা বানিয়ো না। শব্দটি নিয়ে আলোচনা আছে ৩:১১৮ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Ibn Kathir's list is the widest: keeping their company, befriending them, giving them sincere counsel, secret affection for them, and disclosing to them the believers' hidden affairs. Its first items are plain companionship and friendship, and he sets them no limit here. As we read it, the list belongs with its last item, where secrets leak, and with the verse's own condition, instead of the believers. On 60:8 he says Allah does not forbid doing good to disbelievers who do not fight you over religion, such as women and the weak among them. The Muyassar keeps both halves: allying with them, and abandoning alliance and affection with the believers.",
+            "bn": "ইবন কাসীরের তালিকাটি সবচেয়ে বড়: ওদের সাহচর্য, ওদের সঙ্গে বন্ধুত্ব, ওদের আন্তরিক পরামর্শ দেওয়া, গোপনে ওদের প্রতি ভালোবাসা, আর মুমিনদের ভেতরের খবর ওদের জানিয়ে দেওয়া। প্রথম কথাগুলো সাধারণ সাহচর্য আর বন্ধুত্বেরই কথা, আর এখানে তিনি এর কোনো সীমা টানেননি। আমরা যেভাবে পড়ি, তালিকাটি পড়তে হবে এর শেষ কথাটির সঙ্গে মিলিয়ে, যেখানে গোপন কথা ফাঁস হচ্ছে। মিলিয়ে পড়তে হবে আয়াতের নিজের শর্তের সঙ্গেও: মুমিনদের বাদ দিয়ে। ৬০:৮ আয়াতের ব্যাখ্যায় তিনি নিজেই বলেন, যে কাফিররা দীনের কারণে তোমাদের সঙ্গে লড়ে না, যেমন তাদের নারী ও দুর্বলরা, তাদের প্রতি সদাচার করতে আল্লাহ নিষেধ করেন না। মুয়াসসার দুই দিকই ধরে রাখে: ওদের সঙ্গে মৈত্রী, আর মুমিনদের মৈত্রী ও ভালোবাসা ছেড়ে দেওয়া।"
+          },
+          {
+            "en": "One limit is stated in the commentary itself. Tantawi quotes a scholar he calls al-Hakim on what is forbidden here: \"It is alliance in religion and support in it, not good manners and kindness.\" (our translation) Ibn 'Ashur supplies the setting: the warning comes after the passage has laid bare those who were using the hypocrites in order to injure the Muslims. So the picture is of a community with open enemies, and of someone inside it lending them a hand. Reading the two remarks together, we take the danger to be harm done to one's own people; courtesy is not what is forbidden.",
+            "bn": "একটা সীমা তাফসীরের ভেতরেই বলা আছে। এখানে ঠিক কী নিষেধ, তা নিয়ে তানতাবী এক আলিমের কথা আনেন, যাঁকে তিনি আল-হাকিম বলেন: \"তা হলো দীনের ব্যাপারে মৈত্রী ও তাতে সাহায্য করা; সুন্দর ব্যবহার ও সদাচার নয়।\" (আমাদের অনুবাদ) প্রেক্ষাপট জানান ইবন আশূর: মুসলিমদের ক্ষতি করতে যারা মুনাফিকদের কাজে লাগাচ্ছিল, তাদের ভেতরের কথা খুলে দেওয়ার পরেই এই সাবধানবাণী। ছবিটা তাই এমন এক সমাজের, যার প্রকাশ্য শত্রু আছে, আর ভেতরের কেউ সেই শত্রুর দিকে হাত বাড়িয়ে দিচ্ছে। দুটি কথা মিলিয়ে আমরা বুঝি, বিপদ হলো নিজের লোকদের ক্ষতি করা। সৌজন্য এখানে নিষেধের বিষয় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Word Against a Neighbour",
+          "bn": "প্রতিবেশীর বিরুদ্ধে একটি কথাও নয়"
+        },
+        "p": [
+          {
+            "en": "This has to be said plainly. As we read it in that setting, the verse speaks of siding with open enemies against the believers. It licenses nothing against any living person or community. It gives no leave to cut off, insult, distrust or harm a neighbour, a parent or other relative, a colleague or a friend of another faith. Nor does it let anyone call a fellow Muslim a hypocrite or sit in judgement on his loyalty or belief. Whoever uses it to break a peaceful tie has dropped both its setting and its condition.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। সেই প্রেক্ষাপটে আমরা যেভাবে পড়ি, আয়াতটি বলছে মুমিনদের বিরুদ্ধে প্রকাশ্য শত্রুর পক্ষ নেওয়ার কথা। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। অন্য ধর্মের প্রতিবেশী, মা-বাবা বা অন্য আত্মীয়, সহকর্মী বা বন্ধুর সঙ্গে সম্পর্ক কাটা, তাঁকে অপমান করা, অবিশ্বাস করা বা তাঁর ক্ষতি করার অনুমতিও নেই। কোনো মুসলিমকে মুনাফিক বলার কিংবা তাঁর আনুগত্য বা ঈমানের বিচারক হয়ে বসার অধিকারও এ আয়াত কাউকে দেয় না। শান্তির সম্পর্ক ভাঙতে যে একে কাজে লাগায়, সে এর প্রেক্ষাপট আর শর্ত দুটোই ফেলে দিয়েছে।"
+          },
+          {
+            "en": "The same Book says: \"Allāh does not forbid you from those who do not fight you because of religion and do not expel you from your homes - from being righteous toward them and acting justly toward them. Indeed, Allāh loves those who act justly.\" (60:8) At-Tabari applies it to people of every religion who fit the description, and rejects some early authorities' view that it was abrogated; the article on 60:8 has the discussion. As-Sa'di says some believers had felt it a sin to keep ties with polytheist relatives, until Allah told them it was not. On 60:9 he adds: kindness that is not alliance was not forbidden.",
+            "bn": "এই একই কিতাব বলে: \"দীনের ব্যাপারে যারা তোমাদের সাথে যুদ্ধ করেনি, আর তোমাদেরকে তোমাদের ঘর-বাড়ী থেকে বের ক’রে দেয়নি তাদের সঙ্গে সদয় ব্যবহার করতে আর ন্যায়নিষ্ঠ আচরণ করতে আল্লাহ নিষেধ করেন নি। আল্লাহ ন্যায়পরায়ণদেরকে ভালবাসেন।\" (৬০:৮) তাবারীর মতে, এই বর্ণনা যাদের সঙ্গে মেলে, সব ধর্মের তেমন মানুষ এর আওতায়। প্রথম যুগের কেউ কেউ আয়াতটিকে রহিত বলেছেন, তাবারী তা মানেন না। পুরো আলোচনা আছে ৬০:৮ আয়াতের লেখায়। সা'দী বলেন, কোনো কোনো মুমিন মুশরিক আত্মীয়দের সঙ্গে সম্পর্ক রাখাকে গুনাহ মনে করেছিলেন, শেষে আল্লাহ জানিয়ে দিলেন, তা গুনাহ নয়। ৬০:৯ আয়াতে তিনি আরও বলেন, যে সদাচার মৈত্রী নয়, তা নিষেধ করা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Cloak for a Brother",
+          "bn": "এক ভাইয়ের জন্য পোশাক"
+        },
+        "p": [
+          {
+            "en": "A general narration, which no commentary read here attaches to this verse, shows such a tie inside a Companion's family. Al-Bukhari records it in his Sahih (2619) from Ibn 'Umar (RA), about his father 'Umar (RA): \"`Umar saw a silken cloak over a man for sale and requested the Prophet (ﷺ) to buy it in order to wear it on Fridays and while meeting delegates. The Prophet (ﷺ) said, 'This is worn by the one who will have no share in the Hereafter.'\"",
+            "bn": "একটি সাধারণ বর্ণনায় এমন সম্পর্কের দেখা মেলে এক সাহাবীর পরিবারেই। এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি। বুখারী তাঁর সহীহ গ্রন্থে (২৬১৯) এটি এনেছেন ইবন উমর (রাঃ) থেকে, তাঁর বাবা উমর (রাঃ)-কে নিয়ে: \"উমর দেখলেন এক লোকের গায়ে একটি রেশমি পোশাক, সেটি বিক্রি হচ্ছে। তিনি নবী ﷺ-কে বললেন, এটি কিনে নিন, জুমার দিনে পরবেন, আর যখন আপনার কাছে প্রতিনিধিদল আসে তখনও। নবী ﷺ বললেন, 'এটি সে-ই পরে, আখিরাতে যার কোনো অংশ নেই।'\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "It continues: \"Later on Allah's Messenger (ﷺ) got some silken cloaks similar to that one, and he sent one to `Umar. `Umar said to the Prophet (ﷺ) 'How can I wear it, while you said about it what you said?' The Prophet (ﷺ) said, 'I have not given it to you to wear, but to sell or to give to someone else.' So, `Umar sent it to his brother at Mecca before he embraced Islam.\"",
+            "bn": "বর্ণনাটি এগোয় এভাবে: \"পরে আল্লাহর রাসূল ﷺ-এর কাছে সে রকম কিছু পোশাক এল। তিনি তার একটি উমরের কাছে পাঠালেন। উমর বললেন, 'আমি এটি কীভাবে পরব? এ নিয়ে আপনি যা বলার তা তো বলেছেন।' তিনি বললেন, 'পরার জন্য আমি এটি তোমাকে দিইনি। তুমি এটি বিক্রি করবে, কিংবা কাউকে পরতে দেবে।' তখন উমর সেটি পাঠিয়ে দিলেন মক্কাবাসী তাঁর এক ভাইয়ের কাছে, সেই ভাইয়ের ইসলাম গ্রহণের আগে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "When a fine garment came to him with leave to give it away, the person 'Umar (RA) chose was a brother in Makkah who had not yet accepted Islam. The narration gives no date for the gift and records no objection to it. We draw no ruling from it. As we read it, it lets us see, in the same man, loyalty to the believers and a present sent to someone who did not share his faith. He had not taken a side against his own people. He had remembered his brother.",
+            "bn": "দামি একটি পোশাক হাতে এল, অন্যকে দেওয়ার অনুমতিও সঙ্গে। উমর (রাঃ) বেছে নিলেন মক্কার এক ভাইকে, যিনি তখনো ইসলাম গ্রহণ করেননি। উপহারটি কবেকার, বর্ণনায় তা নেই। এতে কেউ আপত্তি করেছেন, এমন কথাও নেই। আমরা এখান থেকে কোনো বিধান টানছি না। তবে আমরা যেভাবে পড়ি, একই মানুষের মধ্যে এখানে দুটি জিনিস দেখা যায়: মুমিনদের প্রতি আনুগত্য, আর যিনি তাঁর ঈমানের সঙ্গী নন, তাঁর জন্য পাঠানো উপহার। নিজের লোকদের বিরুদ্ধে তিনি কোনো পক্ষ নেননি। তিনি তাঁর ভাইকে মনে রেখেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Ask What They Want?",
+          "bn": "চাওয়ার কথা জিজ্ঞেস কেন"
+        },
+        "p": [
+          {
+            "en": "A-turiduna an taj'alu lillahi 'alaykum: do you want to give Allah, against yourselves? Al-Alusi and Tantawi notice that the question is put to the wanting. It could have been, are you giving? Asking about the wish, they say, makes the matter more alarming, since a person of sense would not even want such a thing, let alone do it. Ibn 'Ashur hears warning in the question, and at-Tabari hears a threat to whoever will not give the alliance up. He puts it as advice too: do not expose yourselves to Allah's anger by establishing the case against yourselves.",
+            "bn": "আতুরীদূনা আন তাজআলূ লিল্লাহি আলাইকুম: তোমরা কি চাও, নিজেদের বিরুদ্ধে আল্লাহকে দিয়ে দেবে? আলূসী ও তানতাবী খেয়াল করেন, প্রশ্নটা করা হয়েছে চাওয়া নিয়ে। বলা যেত, তোমরা কি দিচ্ছ? তাঁদের কথায়, ইচ্ছাটা নিয়ে প্রশ্ন করায় ব্যাপারটা আরও ভয়ের হয়ে ওঠে। কারণ বুদ্ধিমান মানুষ এমন জিনিস করা তো দূরের কথা, চাইবেও না। ইবন আশূর প্রশ্নটিতে শোনেন সাবধানবাণী। তাবারী শোনেন হুমকি, যে এই মৈত্রী ছাড়বে না তার জন্য। আবার তিনি উপদেশের মতো করেও বলেন: নিজেদের বিরুদ্ধে প্রমাণ দাঁড় করিয়ে আল্লাহর ক্রোধের সামনে নিজেদের এগিয়ে দিয়ো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Proof, or an Excuse",
+          "bn": "প্রমাণ, নাকি ওজর"
+        },
+        "p": [
+          {
+            "en": "Sultanan mubina: what would they be handing over? At-Tabari says hujja, a proof, and explains mubin as showing its own soundness and truth. He reports hujja from Mujahid, and from 'Ikrimah the wider remark that sultan, wherever it comes in the Qur'an, is hujja. Ibn Kathir carries that remark from Ibn 'Abbas (RA), and names Sa'id ibn Jubayr, ad-Dahhak, as-Suddi and others who said the like. Proof of what? For al-Baghawi and as-Sa'di, it is a proof for punishing you. For the Muyassar, it is a proof that you are not truthful in your faith.",
+            "bn": "সুলতানাম মুবীনা: তারা তাহলে হাতে তুলে দিচ্ছে কী? তাবারী বলেন হুজ্জাহ, অর্থাৎ প্রমাণ। আর মুবীন মানে, যা নিজের সঠিকতা ও সত্যতা নিজেই স্পষ্ট করে। মুজাহিদ থেকেও তিনি হুজ্জাহ অর্থটি আনেন। ইকরিমা থেকে আনেন আরও ব্যাপক কথা: কুরআনে যেখানেই সুলতান এসেছে, তা হুজ্জাহ। ইবন কাসীর এই কথাটি আনেন ইবন আব্বাস (রাঃ) থেকে, আর একই মতের লোক হিসেবে সাঈদ ইবন জুবাইর, দাহহাক, সুদ্দী ও আরও কয়েকজনের নাম করেন। কিসের প্রমাণ? বাগাভী ও সা'দীর কাছে, তোমাদের শাস্তি দেওয়ার পক্ষে প্রমাণ। মুয়াসসারের কাছে, ঈমানে তোমরা যে সত্যবাদী নও তার প্রমাণ।"
+          },
+          {
+            "en": "Qatada's words, in at-Tabari, run differently: \"Allah has authority over His creation, but He says: a clear excuse.\" (our translation) They meet a question the wording can raise: what could anyone give to the One who already rules? At-Tabari files the saying among those that agree with his own. Al-Alusi mentions people who kept sultan in its familiar sense, then sets the saying of Ibn 'Abbas (RA) against them. In 27:21 Sulayman (AS) uses the same two words of the absent hoopoe, and the article there has both glosses, proof and excuse. We leave them side by side.",
+            "bn": "তাবারীর কিতাবে কাতাদার কথাটা একটু অন্য রকম: \"সৃষ্টির উপর কর্তৃত্ব তো আল্লাহরই; তবে তিনি বলছেন: স্পষ্ট ওজর।\" (আমাদের অনুবাদ) আয়াতের শব্দ থেকে একটা প্রশ্ন উঠতে পারে, কথাটা তার জবাব দেয়: যিনি আগে থেকেই সবকিছুর মালিক, তাঁকে আবার কে কী দেবে? তাবারী একে নিজের মতের সঙ্গে মেলে এমন উক্তির মধ্যেই রাখেন। আলূসী জানান, কেউ কেউ সুলতানকে তার চেনা অর্থেই রেখেছেন; তারপর তাঁদের বিপরীতে আনেন ইবন আব্বাস (রাঃ)-এর কথাটি। ২৭:২১ আয়াতে অনুপস্থিত হুদহুদের কাছে সুলাইমান (আঃ) যা চান, তা-ও বলা হয়েছে এই দুটি শব্দেই। সেখানকার লেখায় দুই অর্থই আছে, প্রমাণ আর ওজর। আমরাও দুটোকে পাশাপাশি রেখে দিলাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told Before Being Held to It",
+          "bn": "ধরার আগে জানিয়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "How does the proof come to stand? Al-Qurtubi answers in a clause: since He has already forbidden you. As-Sa'di says Allah warned us of this and told us what harm lies in it, so walking into it afterwards calls for punishment. Then he draws out something larger: \"In this verse is evidence of the perfection of Allah's justice, and that Allah does not punish anyone before the proof has been established against him.\" (our translation) Al-Alusi takes the same point from it and says that many verses suggest it. The articles on 17:15 and 4:165 follow it further.",
+            "bn": "প্রমাণটা দাঁড়ায় কীভাবে? কুরতুবীর উত্তর এক টুকরো কথায়: কারণ তিনি তো তোমাদের আগেই নিষেধ করেছেন। সা'দী বলেন, আল্লাহ আমাদের এ থেকে সাবধান করেছেন, এতে কী ক্ষতি তা-ও জানিয়েছেন। এরপরও যে এ পথে হাঁটে, সে শাস্তি ডেকে আনে। তারপর তিনি আরও বড় একটা কথা বের করেন: \"এ আয়াতে আল্লাহর ইনসাফের পূর্ণতার দলিল আছে, আর এ কথারও যে, কারও বিরুদ্ধে প্রমাণ প্রতিষ্ঠিত হওয়ার আগে আল্লাহ তাকে শাস্তি দেন না।\" (আমাদের অনুবাদ) আলূসীও আয়াত থেকে এ কথাই নেন, আর বলেন, অনেক আয়াতেই এর ইঙ্গিত আছে। ১৭:১৫ ও ৪:১৬৫ আয়াতের লেখায় এর আরও আলোচনা আছে।"
+          },
+          {
+            "en": "Ibn 'Ashur allows more than one sense for the proof. Among them is the exposure, on the Day of Reckoning, of those who did this. Another is that the verse removes the excuse of anyone who does this, and gives him fair notice. On that last sense, the question is itself part of the warning. That is where we find its kindness. A person is asked, do you want this, while the answer can still be no. He is shown where the road ends before he has walked it, and nobody is taken by surprise.",
+            "bn": "প্রমাণ কথাটির একাধিক অর্থের সুযোগ রাখেন ইবন আশূর। তার একটি হলো, যারা এ কাজ করেছে, হিসাবের দিনে তাদের মুখোশ খুলে যাওয়া। আরেকটি হলো, এ কাজ যে করবে, আয়াতটি তার ওজরের পথ বন্ধ করছে, তাকে আগেভাগে জানিয়ে দিচ্ছে। শেষের অর্থটি ধরলে প্রশ্নটা নিজেই সাবধানবাণীর অংশ। এর ভেতরের দয়াটুকু আমরা এখানেই দেখি। মানুষকে জিজ্ঞেস করা হচ্ছে, তুমি কি এটা চাও? আর তা এমন সময়ে, যখন 'না' বলার সুযোগ এখনো আছে। পথে পা ফেলার আগেই দেখিয়ে দেওয়া হচ্ছে পথটা কোথায় গিয়ে শেষ। কাউকে অপ্রস্তুত অবস্থায় ধরা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The File I Keep on Myself",
+          "bn": "নিজের নামে নিজের লেখা নথি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends by widening the verse to every sin: whoever commits one gives Allah a clear proof against himself. So a reader far from any battle line still has a place in it. A confidence I was asked to keep and passed on. A friend I left alone once standing by him became costly. A habit I have called wrong aloud, and kept. In each of these I had been told. No enemy gathered that evidence, and no stranger has to be found to blame for it.",
+            "bn": "শেষে সা'দী আয়াতটিকে সব গুনাহ পর্যন্ত ছড়িয়ে দেন: যে গুনাহ করে, সে নিজের বিরুদ্ধে আল্লাহর হাতে স্পষ্ট প্রমাণ তুলে দেয়। তাই যে পাঠক যুদ্ধের ময়দান থেকে বহু দূরে, তার জন্যও এখানে জায়গা আছে। কেউ একটা কথা গোপন রাখতে বলেছিল, আমি বলে দিয়েছি। বন্ধুর পাশে দাঁড়াতে গিয়ে যখন দাম দিতে হলো, তাকে একা ফেলে সরে এসেছি। যে অভ্যাসকে নিজের মুখে ভুল বলেছি, তা আজও ছাড়িনি। এর প্রতিটিতেই আমার জানা ছিল। এই প্রমাণ কোনো শত্রু জোগাড় করেনি, আর দোষ চাপানোর জন্য অচেনা কাউকে খুঁজতেও হয় না।"
+          },
+          {
+            "en": "The passage does not leave anyone there. After the warning of 4:145 comes 4:146, with its exception for those who repent, mend, hold fast to Allah and make their religion sincere for Him: they will be with the believers. So what I have put in the file is not the last thing that can be said about me. What did I do this week after I already knew better? And which of it can I undo before tonight? O Allah, You told me in time. Help me to answer no while I can.",
+            "bn": "আলোচনা কাউকে সেখানে ফেলে রাখে না। ৪:১৪৫ আয়াতের সাবধানবাণীর পরেই আসে ৪:১৪৬। সেখানে বাদ রাখা হয়েছে তাদের, যারা তওবা করে, নিজেদের শুধরে নেয়, আল্লাহকে আঁকড়ে ধরে আর নিজেদের দীনকে তাঁর জন্য খাঁটি করে: তারা থাকবে মুমিনদের সঙ্গে। নথিতে আমি যা জমা করেছি, আমার ব্যাপারে তা-ই তাহলে শেষ কথা নয়। এ সপ্তাহে কোন কাজটা আমি জেনেবুঝেই করেছি? আজ রাতের আগে তার কোনটা শুধরে নেওয়া যায়? হে আল্লাহ, আপনি আমাকে সময় থাকতেই জানিয়ে দিয়েছেন। যতক্ষণ সুযোগ আছে, 'না' বলতে আমাকে সাহায্য করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "4:145": {
     "sections": [
       {
