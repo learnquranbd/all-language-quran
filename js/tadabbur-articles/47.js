@@ -151,6 +151,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "47:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "The People Who Stand Opposite",
+          "bn": "বিপরীত দিকে যারা দাঁড়িয়ে"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhina amanu wa-'amilu s-salihati wa-amanu bima nuzzila 'ala Muhammadin wa-huwa l-haqqu min rabbihim, kaffara 'anhum sayyi'atihim wa-aslaha balahum: and those who believe and do righteous deeds and believe in what was sent down to Muhammad, and it is the truth from their Lord, He covers over their misdeeds and sets their bal right. One word is left in Arabic, because the commentators explain it in more than one way. 47:1 named those who disbelieve and bar from Allah's way; eighteen Arabic words now describe the people opposite them.",
+            "bn": "ওয়াল্লাযীনা আমানূ ওয়া আমিলুস সালিহাতি ওয়া আমানূ বিমা নুযযিলা আলা মুহাম্মাদিন ওয়া হুওয়াল হাক্কু মির রাব্বিহিম, কাফফারা আনহুম সায়্যিআতিহিম ওয়া আসলাহা বালাহুম: আর যারা ঈমান আনে, নেক আমল করে, আর মুহাম্মাদের উপর যা নাযিল হয়েছে তাতে বিশ্বাস রাখে, আর সেটাই তাদের রবের কাছ থেকে আসা সত্য, তিনি তাদের মন্দ কাজগুলো ঢেকে দেন আর তাদের 'বাল' ঠিক করে দেন। একটি শব্দ আরবিতেই রাখা হলো, কারণ মুফাসসিরগণ একে একাধিকভাবে ব্যাখ্যা করেন। ৪৭:১ আয়াতে ছিল তারা, যারা কুফরি করে আর আল্লাহর পথ আটকায়। এখানে ১৮টি আরবি শব্দে তাদের বিপরীতে দাঁড়ানো মানুষদের কথা।"
+          },
+          {
+            "en": "Ibn 'Ashur matches the two verses part by part. Faith answers disbelief. Belief in what was sent down to Muhammad ﷺ answers the barring of Allah's way. The righteous deeds, the covering of misdeeds and the setting right of the bal each answer something within the words He sent their deeds astray. Ar-Razi draws the contrast at the centre. Those people turned themselves away from the Prophet's ﷺ path, and these urged themselves along it. So Allah sent the good deeds of the first astray, and veiled the bad deeds of the second.",
+            "bn": "ইবন আশূর আয়াত দুটিকে অংশে অংশে মেলান। কুফরির জবাবে ঈমান। আল্লাহর পথ আটকানোর জবাবে মুহাম্মাদ ﷺ-এর উপর নাযিল হওয়া বাণীতে বিশ্বাস। আর 'তিনি তাদের আমল বিপথে দিলেন', এ কথার ভেতরে যা যা আছে, তার একেকটির জবাবে নেক আমল, মন্দ কাজ ঢেকে দেওয়া আর 'বাল' ঠিক করে দেওয়া। রাযী বৈপরীত্যটা দেখান একেবারে মাঝখানে। ওরা নবী ﷺ-এর পথ থেকে নিজেদের ফিরিয়ে রেখেছিল, এরা সে পথে নিজেদের এগিয়ে নিয়েছে। তাই আল্লাহ ওদের ভালো কাজ বিপথে দিলেন, আর এদের মন্দ কাজের উপর পর্দা টেনে দিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hosts, Emigrants, or Everyone",
+          "bn": "আশ্রয়দাতা, মুহাজির, নাকি সবাই"
+        },
+        "p": [
+          {
+            "en": "Who are they? At-Tabari gives, with his chain, the answer of Ibn 'Abbas (RA): the Ansar, the Helpers of Madinah. Al-Qurtubi has it from Ibn 'Abbas and Mujahid. Muqatil said the verse came down about certain people of Quraysh in particular. Ibn al-Jawzi writes simply, the Companions of the Messenger of Allah ﷺ. Az-Zamakhshari and al-Alusi also list two views without naming who held them: that these are the believers among the People of the Book, and that the words are general.",
+            "bn": "এরা কারা? তাবারী নিজের সনদে ইবন আব্বাস (রাঃ)-এর উত্তর আনেন: মদিনার আনসার। কুরতুবীতে একই কথা আছে ইবন আব্বাস ও মুজাহিদের নামে। মুকাতিল বলেন, আয়াতটি নাযিল হয়েছে বিশেষভাবে কুরাইশের কিছু মানুষকে নিয়ে। ইবনুল জাওযী শুধু লেখেন, রাসূলুল্লাহ ﷺ-এর সাহাবীগণ। যামাখশারী ও আলূসী আরও দুটি মত উল্লেখ করেন, তবে কার মত তা বলেন না। একটিতে এরা আহলে কিতাবের ঈমানদারগণ, অন্যটিতে কথাটি সবার জন্য।"
+          },
+          {
+            "en": "The answer changes the next phrase, as al-Qurtubi shows. If these are the Ansar, the righteous deeds are their sharing of homes and wealth. If they are of Quraysh, the deed is the hijrah. If the verse is general, it means every deed that pleases Allah. Ibn 'Atiyya reports the view about the Ansar and then adds that the words afterwards take in everyone who comes under them. Al-Alusi gives the general view its reason: nothing calls for restricting the wording.",
+            "bn": "উত্তর বদলালে পরের কথাটির অর্থ কীভাবে বদলায়, কুরতুবী তা দেখান। এরা আনসার হলে নেক আমল মানে নিজেদের ঘর আর সম্পদে অন্যকে শরিক করা। কুরাইশের মানুষ হলে তা হিজরত। আর আয়াত সবার জন্য হলে, আল্লাহ খুশি হন এমন প্রতিটি কাজ। ইবন আতিয়্যা আনসারের মতটি এনে যোগ করেন, এরপর শব্দগুলো তাদের সবাইকে ধরে, যারা এর আওতায় আসে। সবার জন্য হওয়ার মতটির যুক্তি আলূসী এভাবে দেন: শব্দগুলোকে সীমিত করার কোনো দরকার নেই।"
+          },
+          {
+            "en": "No commentary read here joins a hadith about that sharing to the verse. A general narration from Abu Hurayrah (RA) shows one form of it. In the published English of Sahih al-Bukhari (3782): \"The Ansar said (to the Prophet (ﷺ) ), 'Please divide the date-palm trees between us and them (i.e. emigrants).' The Prophet (ﷺ) said, 'No.' The Ansar said, 'Let them (i.e. the emigrants) do the labor for us in the gardens and share the date-fruits with us.' The emigrants said, 'We accepted this.'\" The reflection on 59:9 has a related report of shared fruit.",
+            "bn": "এখানে পড়া কোনো তাফসীর সেই ভাগাভাগি নিয়ে কোনো হাদীস এ আয়াতের সঙ্গে জোড়েনি। তবে একটি সাধারণ বর্ণনায় তার একটা চেহারা দেখা যায়। সহীহ বুখারীতে (৩৭৮২) আবু হুরায়রা (রাঃ) বলেন: \"আনসাররা (নবী ﷺ-কে) বললেন, 'আমাদের আর তাঁদের মধ্যে খেজুরগাছগুলো ভাগ করে দিন।' তিনি বললেন, 'না।' আনসাররা বললেন, 'তাহলে তাঁরা আমাদের হয়ে খাটুনিটা করে দিন, আর খেজুরে আমাদের সঙ্গে শরিক হোন।' তাঁরা বললেন, 'আমরা শুনলাম ও মেনে নিলাম।'\" (আমাদের অনুবাদ) ফল ভাগ করে নেওয়ার কাছাকাছি আরেকটি বর্ণনা আছে ৫৯:৯ আয়াতের ভাবনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Believe Is Said Twice",
+          "bn": "ঈমানের কথা দুবার কেন"
+        },
+        "p": [
+          {
+            "en": "The verse has already said amanu, they believed. Why say it again? Ibn Kathir calls it a specific thing joined to a general one; the reflection on 47:3 follows his point. Ar-Razi's first answer runs the other way. The first belief is in Allah, His Messenger and the Last Day, and the second in everything that came in the words of Allah and His Messenger, the general after the particular. He also allows that the second clause simply explains the first.",
+            "bn": "আমানূ, তারা ঈমান এনেছে, এ কথা তো আগেই বলা হয়ে গেছে। আবার কেন? ইবন কাসীরের মতে এখানে সাধারণ কথার সঙ্গে বিশেষ একটি কথা যোগ হলো। তাঁর এ কথার আলোচনা আছে ৪৭:৩ আয়াতের ভাবনায়। রাযীর প্রথম উত্তর চলে উল্টো দিকে। প্রথম ঈমান আল্লাহ, তাঁর রাসূল আর শেষ দিনের উপর। দ্বিতীয়টি আল্লাহ ও তাঁর রাসূলের কথায় যা কিছু এসেছে তার সবটার উপর, অর্থাৎ বিশেষের পরে সাধারণ। আরেকটি সম্ভাবনাও তিনি খোলা রাখেন: দ্বিতীয় কথাটি প্রথমটিরই ব্যাখ্যা।"
+          },
+          {
+            "en": "Others hear honour in the repetition. Az-Zamakhshari says that, out of all that must be believed, what was sent down to the Messenger of Allah ﷺ is singled out as an honour, and to teach that faith is neither sound nor complete without it. Al-Alusi calls it the root of everything else that must be believed. And what does this belief look like in a life? Sufyan ath-Thawri, quoted by al-Qurtubi and al-Baghawi, answers in a few words: they did not oppose him in anything.",
+            "bn": "অন্যরা এই পুনরুক্তিতে সম্মান শুনতে পান। যামাখশারী বলেন, যা কিছুতে ঈমান আনা জরুরি, তার মধ্য থেকে আল্লাহর রাসূল ﷺ-এর উপর নাযিল হওয়া বিষয়টি আলাদা করে বলা হয়েছে মর্যাদা বোঝাতে, আর এ কথা শেখাতে যে এটি ছাড়া ঈমান শুদ্ধও হয় না, পূর্ণও হয় না। আলূসী একে বলেন ঈমানের বাকি সব বিষয়ের মূল। আর জীবনে এই ঈমান দেখতে কেমন? কুরতুবী ও বাগাভী সুফিয়ান সাওরীর ছোট্ট উত্তরটি আনেন: তারা কোনো কিছুতেই তাঁর বিরোধিতা করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "True, and From Their Lord",
+          "bn": "সত্য, আর তাদের রবের কাছ থেকে"
+        },
+        "p": [
+          {
+            "en": "Wa-huwa l-haqqu min rabbihim, and it is the truth from their Lord. What is it? Al-Mawardi allows two answers, that their faith is the truth or that the Qur'an is. Al-Qurtubi has both, and with the second he adds that the Qur'an abrogated what came before it. Az-Zamakhshari relays a view that it is the religion of Muhammad ﷺ. Ar-Razi looks at the last two words. Everything from Allah is true, he says, so he first takes them as a second statement: it is the truth, and it is from their Lord.",
+            "bn": "ওয়া হুওয়াল হাক্কু মির রাব্বিহিম, আর সেটাই তাদের রবের কাছ থেকে আসা সত্য। 'সেটা' কী? মাওয়ারদী দুটি উত্তরের সুযোগ রাখেন: তাদের ঈমান সত্য, অথবা কুরআন সত্য। কুরতুবীতে দুটোই আছে, আর দ্বিতীয়টির সঙ্গে তিনি যোগ করেন, কুরআন তার আগে যা এসেছিল তা রহিত করেছে। যামাখশারী একটি মত আনেন যে সেটা মুহাম্মাদ ﷺ-এর দ্বীন। রাযী তাকান শেষ দুটি শব্দের দিকে। তিনি বলেন, আল্লাহর কাছ থেকে যা আসে তার সবই তো সত্য। তাই প্রথমে তিনি এ দুই শব্দকে ধরেন আলাদা আরেকটি খবর হিসেবে: এটি সত্য, আর এটি তাদের রবের কাছ থেকে।"
+          },
+          {
+            "en": "Why their Lord, and not Allah, as in the verse before? Ibn 'Ashur says the name honours the believers further, and that 47:1 for its part did not say the way of their Lord. As-Sa'di dwells on what the name holds. He is the Lord who raised them with His favour and managed their lives with His gentleness. He raised them upon the truth, they followed it, and so their affairs became sound.",
+            "bn": "আগের আয়াতের মতো 'আল্লাহ' না বলে এখানে 'তাদের রব' কেন? ইবন আশূর বলেন, এ নামে মুমিনদের সম্মান আরও বাড়ানো হয়েছে। আর ৪৭:১ আয়াতেও তো 'তাদের রবের পথ' বলা হয়নি। সা'দী থামেন নামটির ভেতরের অর্থে। তিনি সেই রব, যিনি নিজের নিয়ামত দিয়ে তাদের বড় করেছেন, কোমলতায় তাদের জীবন চালিয়েছেন। তিনি তাদের গড়ে তুলেছেন সত্যের উপর, তারা সত্যের পেছনে চলেছে, আর তাতেই তাদের সব কিছু ঠিক হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Covered, and Not Charged",
+          "bn": "ঢেকে দেওয়া, আর হিসাবে না ধরা"
+        },
+        "p": [
+          {
+            "en": "Kaffara 'anhum sayyi'atihim. Tantawi goes back to the root, which means to veil and to cover: a farmer is said to do it when he covers what he has sown, to shield it from harm. Here, he says, the word is a figure for wiping out and removing. The Muyassar puts pardon and covering together and adds the result: He did not punish them for what they had done.",
+            "bn": "কাফফারা আনহুম সায়্যিআতিহিম। তানতাবী ফিরে যান শব্দের মূলে, যার অর্থ আড়াল করা, ঢেকে দেওয়া। কৃষক যখন ক্ষতি থেকে বাঁচাতে নিজের বোনা ফসল ঢেকে দেয়, তখনও এ শব্দ চলে। তাঁর মতে এখানে শব্দটি রূপক, উদ্দেশ্য মুছে ফেলা, সরিয়ে দেওয়া। মুয়াসসার মাফ করা আর ঢেকে দেওয়া একসঙ্গে রাখে, সঙ্গে ফলটাও জানায়: যা করেছিল সেজন্য তিনি তাদের শাস্তি দেননি।"
+          },
+          {
+            "en": "Which misdeeds? For al-Qurtubi, those that had passed before they believed. Az-Zamakhshari includes disbelief itself and the sins that went with it, covered because they turned back from them and repented. As-Sa'di says the small and the great. Ibn 'Ashur sorts them: what they did before faith, then the small sins, then some of the great, in a measure Allah knows, when these are few beside their good deeds. He cites 9:102, about people who mixed a righteous deed with another that was bad.",
+            "bn": "কোন মন্দ কাজগুলো? কুরতুবীর মতে, ঈমান আনার আগে যা হয়ে গেছে। যামাখশারী খোদ কুফরিকেও ধরেন, সঙ্গে সে সময়ের গুনাহগুলোকেও। এগুলো ঢেকে দেওয়া হলো, কারণ তারা তা থেকে ফিরে এসেছে, তওবা করেছে। সা'দী বলেন ছোট-বড় সবই। ইবন আশূর ভাগ করে দেখান: ঈমানের আগের কাজ, তারপর ছোট গুনাহ, তারপর বড় গুনাহের কিছু অংশ, যার পরিমাণ আল্লাহ জানেন, যখন নেক আমলের পাশে সেগুলো অল্প। তিনি ৯:১০২ আয়াত আনেন, যেখানে মানুষ ভালো কাজের সঙ্গে মন্দ কাজ মিশিয়ে ফেলেছে।"
+          },
+          {
+            "en": "Ar-Razi reads the two gifts as two replies. The covering of misdeeds is the reward of faith, and the setting right of the bal is the reward of righteous work. He then asks a disarming question. What believer can be imagined from whom no prayer, no fast, no charity and no feeding of anyone ever comes? Our own thought: whoever feels that little good has come from them can start counting there.",
+            "bn": "রাযী দুটি উপহারকে পড়েন দুটি জবাব হিসেবে। মন্দ কাজ ঢেকে দেওয়া ঈমানের প্রতিদান, আর 'বাল' ঠিক করে দেওয়া নেক আমলের প্রতিদান। এরপর একটি প্রশ্ন করেন, যা মন নরম করে দেয়। এমন মুমিন কি ভাবা যায়, যার কাছ থেকে একটি নামায, একটি রোজা, একটু সদকা, কাউকে একবেলা খাওয়ানো, কিছুই কখনো আসে না? আমাদের নিজেদের একটি কথা: যার মনে হয় তার হাতে ভালো কাজ প্রায় কিছুই হয়নি, সে এই প্রশ্ন থেকেই গোনা শুরু করতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bal as Affairs and State",
+          "bn": "বাল মানে বিষয়, বাল মানে হাল"
+        },
+        "p": [
+          {
+            "en": "Going by the text itself, the word bal comes in four places in the Qur'an. In 12:50 and 20:51 someone asks about the bal of other people: what of the women, what of the earlier generations? The other two are here and in 47:5, where the promise looks ahead to those killed in Allah's way. At-Tabari compares it to sha'n, a person's affair.",
+            "bn": "কুরআনের পাঠ ধরে গুনলে 'বাল' শব্দটি আছে ৪টি জায়গায়। ১২:৫০ ও ২০:৫১ আয়াতে কেউ অন্যদের 'বাল' জানতে চায়: সেই নারীদের কী খবর, আগের প্রজন্মগুলোর কী হলো? বাকি দুটি এখানে আর ৪৭:৫ আয়াতে, যেখানে আল্লাহর পথে নিহতদের জন্য সামনের দিনের ওয়াদা। তাবারী শব্দটির তুলনা করেন শা'ন-এর সঙ্গে, মানে মানুষের বিষয় বা ব্যাপার।"
+          },
+          {
+            "en": "The earliest glosses, from Ibn 'Abbas (RA), Mujahid, Qatada and Ibn Zayd, are matter, affair and state; the reflection on 47:3 sets them out, and Ibn Kathir finds them all close. Al-Mawardi takes these three as speaking of what concerns their life in this world. Az-Zamakhshari fills in both sides: success granted in matters of religion, and in this world the upper hand, through the help and support He gave them. As we read him, this describes those people and forecasts no one's fortune today.",
+            "bn": "সবচেয়ে পুরোনো ব্যাখ্যাগুলো ইবন আব্বাস (রাঃ), মুজাহিদ, কাতাদা ও ইবন যায়দের: বিষয়, ব্যাপার, অবস্থা। ৪৭:৩ আয়াতের ভাবনায় এগুলো সাজানো আছে, আর ইবন কাসীরের কাছে সবগুলোই কাছাকাছি। মাওয়ারদী এ তিনটিকে ধরেন তাদের দুনিয়ার জীবনের কথা হিসেবে। যামাখশারী দুই দিকই ভরে দেন: দ্বীনের কাজে তাওফীক, আর দুনিয়ায় আল্লাহর দেওয়া সাহায্য ও সমর্থনে প্রাধান্য। আমরা যতটুকু বুঝি, ওই মানুষদের কী দেওয়া হয়েছিল, তিনি তা-ই বলছেন। আজ কার ভাগ্যে কী আছে, এ তার আগাম খবর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bal as Mind and Heart",
+          "bn": "বাল মানে মন, বাল মানে দিল"
+        },
+        "p": [
+          {
+            "en": "Others hear the word further in. Ibn 'Atiyya says its exact sense is thought, and the place where a person's thinking happens, the heart; when that is sound, his state is sound. So the word seems to him to point to the soundness of their creed, with the rest following. Ibn 'Ashur holds that bal is used most often for the mind and what passes through it. People act according to how they see, he writes, and Allah set their outlook and their minds straight, so that they think only what is good.",
+            "bn": "অন্যরা শব্দটি শোনেন আরও ভেতরে। ইবন আতিয়্যা বলেন, এর যথাযথ অর্থ চিন্তা, আর মানুষের চিন্তা যেখানে চলে সেই জায়গা, অর্থাৎ অন্তর। সেটা ঠিক হলে তার অবস্থাও ঠিক। তাই তাঁর মনে হয়, শব্দটি তাদের আকীদা ঠিক হওয়ার দিকে ইশারা করে, বাকি সব আসে তার পিছু পিছু। ইবন আশূরের মতে 'বাল' সবচেয়ে বেশি চলে মন আর মনে যা আসে তা বোঝাতে। তিনি লেখেন, মানুষ কাজ করে নিজের দেখার ধরন অনুযায়ী। আল্লাহ তাদের দৃষ্টি আর বুদ্ধি সোজা করে দিয়েছেন, তাই তারা ভালো ছাড়া ভাবে না।"
+          },
+          {
+            "en": "An-Naqqash, as al-Qurtubi and al-Mawardi report him, read it as their intentions, and both writers say that this reading is about the soundness of their religion. Al-Qurtubi also passes on al-Jawhari's note that bal can mean ease of soul. Al-Baghawi glosses it as state, then reports from Ibn 'Abbas (RA) that Allah protected them all the days of their lives. He explains that the mending comes back to their deeds, so that they would not disobey.",
+            "bn": "কুরতুবী ও মাওয়ারদীর বর্ণনায় নাক্কাশ এর অর্থ নিয়েছেন তাদের নিয়ত। দুজনেই বলেন, এভাবে পড়লে কথাটি তাদের দ্বীন ঠিক হওয়া নিয়ে। কুরতুবী জাওহারীর একটি কথাও পৌঁছে দেন, 'বাল' মানে মনের স্বস্তিও হতে পারে। বাগাভী অর্থ করেন অবস্থা, তারপর ইবন আব্বাস (রাঃ) থেকে আনেন যে আল্লাহ তাদের জীবনভর রক্ষা করেছেন। তিনি বুঝিয়ে দেন, এই মেরামত ফিরে যায় তাদের আমলের দিকে, যাতে তারা নাফরমানি না করে।"
+          },
+          {
+            "en": "Some commentators do not divide it. Ma'arif al-Qur'an lets the word carry both affairs and heart, as the reflection on 47:3 explains. As-Sa'di lists their religion and their worldly life, their hearts and their deeds, their reward, which Allah makes grow, and then every state they are in. The Muyassar has their affair in this world and the Hereafter. Tantawi gives each world its share: here they are enabled to repent sincerely, and there they are granted an ample reward.",
+            "bn": "কেউ কেউ শব্দটিকে ভাগ করেন না। মাআরিফুল কুরআন একে বিষয়আশয় আর অন্তর দুই অর্থই বইতে দেয়, ৪৭:৩ আয়াতের ভাবনায় তা বলা আছে। সা'দী একে একে গোনেন তাদের দ্বীন ও দুনিয়া, তাদের অন্তর ও আমল, তাদের সওয়াব যা আল্লাহ বাড়িয়ে দেন, তারপর তাদের সব অবস্থা। মুয়াসসার বলে দুনিয়া ও আখিরাতে তাদের ব্যাপার। তানতাবী দুই জগতকে যার যার অংশ দেন: এখানে তারা খাঁটি তওবার তাওফীক পায়, আর সেখানে পায় বিপুল প্রতিদান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Gift Asked for One Another",
+          "bn": "যে উপহার একে অন্যের জন্য চাওয়া"
+        },
+        "p": [
+          {
+            "en": "The verse's verb and noun meet again in a prayer, as Ibn Kathir recalls: the reply a sneezer gives to the one who has just asked Allah's mercy for them. The reflection on 47:3 tells it from al-Bukhari (6224). Ibn 'Atiyya brings a shorter form, may Allah set your bal right, and puts it beside the phrase it crossed my bal. The word means the same in both, he says after al-Mubarrad. So the gift this verse speaks of is also something people ask for one another.",
+            "bn": "ইবন কাসীর মনে করিয়ে দেন, আয়াতের এই ক্রিয়া আর এই শব্দ আবার একসঙ্গে আসে একটি দোয়ায়। হাঁচিদাতার জন্য কেউ আল্লাহর রহমত চাইলে জবাবে সে এই দোয়া করে। বুখারী (৬২২৪) থেকে সেটি বলা আছে ৪৭:৩ আয়াতের ভাবনায়। ইবন আতিয়্যা আনেন আরও ছোট একটি রূপ, 'আল্লাহ আপনার বাল ঠিক করে দিন'। পাশে রাখেন আরেকটি কথা, 'আমার বালে এল', মানে মনে পড়ল। তাঁর মতে দুই জায়গায় শব্দটির অর্থ একই, আর এ কথা তিনি নিয়েছেন মুবাররাদ থেকে। তাহলে এ আয়াতে যে উপহারের কথা, মানুষ তা একে অন্যের জন্যও চায়।"
+          },
+          {
+            "en": "What follows is our own reflection. The verse describes what Allah does for those who believe, and that is no ground for contempt. It asks for belief in what was sent down to Muhammad ﷺ without a word here against the people of earlier scriptures; one view listed above even finds believers from among them in it. It licenses nothing against any living person or community. Nor does it tell us whose inner state has been mended and whose has not. That knowledge is Allah's. What we can do is want this gift for the person beside us, and ask.",
+            "bn": "এরপরের কথাটুকু আমাদের নিজেদের ভাবনা। যারা ঈমান আনে, আল্লাহ তাদের জন্য কী করেন, আয়াত সেটাই বলে। কাউকে তুচ্ছ করার ভিত্তি এটা নয়। মুহাম্মাদ ﷺ-এর উপর যা নাযিল হয়েছে তাতে বিশ্বাসের কথা এখানে আছে, কিন্তু আগের কিতাবের মানুষদের বিরুদ্ধে একটি শব্দও নেই। উপরে বলা একটি মতে তো তাঁদের মধ্যকার ঈমানদারগণই এ আয়াতে আছেন। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। কার ভেতরটা ঠিক হয়েছে আর কারটা হয়নি, তাও এ আয়াত আমাদের জানায় না। সে খবর আল্লাহর কাছে। আমরা যা পারি তা হলো, পাশের মানুষটির জন্য এ উপহার চাওয়া, মনে আর মুখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Life Lies in Pieces",
+          "bn": "জীবন যখন টুকরো হয়ে আছে"
+        },
+        "p": [
+          {
+            "en": "Tantawi calls these last words an immense favour, felt only by those to whom Allah grants it. The treasures of the earth do not help a person whose heart is scattered and whose soul is torn; what helps is a mind at rest and a contented heart. We would add that an anxious or ill mind, a debt or a broken home is no sign here that someone's faith is at fault, even when bal is read as mind or heart. No commentary read here promises a life without hardship, and in 47:31 the surah itself tells the believers that Allah will test them.",
+            "bn": "তানতাবী শেষের এই কথাটুকুকে বলেন বিরাট নিয়ামত, যা কেবল সে-ই টের পায় যাকে আল্লাহ তা দিয়েছেন। যার অন্তর ছড়িয়ে-ছিটিয়ে আছে, ভেতরটা ছিঁড়ে গেছে, পৃথিবীর সব ধনভান্ডারেও তার কাজ হয় না। কাজে লাগে শান্ত মন আর সন্তুষ্ট অন্তর। আমাদের নিজেদের একটি কথা যোগ করি: দুশ্চিন্তায় ভোগা বা অসুস্থ মন, ঋণ কিংবা ভাঙা সংসার, এর কোনোটিই এখানে কারও ঈমানে দোষ থাকার চিহ্ন নয়। 'বাল' মানে মন বা অন্তর ধরলেও তা-ই। এখানে পড়া কোনো তাফসীর কষ্টহীন জীবনের কথা দেয় না। আর ৪৭:৩১ আয়াতে সূরা নিজেই মুমিনদের জানায়, আল্লাহ তাদের পরীক্ষা করবেন।"
+          },
+          {
+            "en": "What the verse gives is an order of things. Faith, good work and belief in what was sent down are ours to hold to; the covering and the mending are Allah's. In a supplication for the distressed that Abu Dawud records (5090), a person asks Him to set right all his sha'n, Mujahid's own word for bal. No commentary read here ties it to this verse; its wording is in the reflection on 27:62. So name to Him the thing that is out of order. Then do one good deed near at hand, perhaps like the sharing in that narration about the Ansar, and make room for someone.",
+            "bn": "আয়াত যা দেয় তা হলো কোনটা কার কাজ, তার একটা ধারা। ঈমান, নেক আমল আর নাযিল হওয়া বাণীতে বিশ্বাস, এগুলো ধরে রাখা আমাদের কাজ। ঢেকে দেওয়া আর মেরামত করা আল্লাহর। আবু দাউদ (৫০৯০) বিপদগ্রস্তের একটি দোয়া এনেছেন, যেখানে মানুষ নিজের সব শা'ন ঠিক করে দিতে বলে। মুজাহিদ 'বাল' বোঝাতে এই শব্দটিই বলেছিলেন। এখানে পড়া কোনো তাফসীর দোয়াটিকে এ আয়াতের সঙ্গে জোড়েনি। এর কথাগুলো আছে ২৭:৬২ আয়াতের ভাবনায়। তাই যা এলোমেলো হয়ে আছে, তার নাম ধরে তাঁকে বলুন। তারপর হাতের কাছের একটি নেক আমল করুন। হতে পারে আনসারদের ওই বর্ণনার মতো ভাগ করে নেওয়া, কারও জন্য একটু জায়গা করে দেওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "47:3": {
     "sections": [
       {

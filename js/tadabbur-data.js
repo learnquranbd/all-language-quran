@@ -81877,6 +81877,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah knows why you left what you left, and He is forbearing with your faults. Set your intention right, keep going, and hope in Him for a welcome that will please you.",
     "lessonBn": "আপনি কী ছেড়েছেন আর কেন ছেড়েছেন, আল্লাহ জানেন। আপনার দোষত্রুটির ব্যাপারেও তিনি সহনশীল। নিয়ত ঠিক করে পথ চলতে থাকুন, আর এমন অভ্যর্থনার আশা রাখুন যাতে আপনার মন ভরে যাবে।"
+  },
+  "47:2": {
+    "reflectionEn": "Three things are said of these people: they believe, they do good, and they believe in what was sent down to Muhammad ﷺ, the truth from their Lord. Two gifts follow. What they did wrong is covered over, and their bal is set right. That small word has been heard in several ways: their affairs, their state, their intentions, their heart. I need not choose between them to know how much I want the gift. Some mornings my work is in order and my thoughts are not; on others it is the reverse. The verse does not say the mending will be quick, or that trouble will stop. It says Who does it. So I bring Him what is broken, with faith and one good deed, and I ask.",
+    "reflectionBn": "এই মানুষদের নিয়ে তিনটি কথা বলা হলো। তারা ঈমান আনে, নেক আমল করে, আর মুহাম্মাদ ﷺ-এর উপর যা নাযিল হয়েছে তাতে বিশ্বাস রাখে, যা তাদের রবের কাছ থেকে আসা সত্য। এরপর আসে দুটি উপহার। তাদের মন্দ কাজ ঢেকে দেওয়া হয়, আর তাদের 'বাল' ঠিক করে দেওয়া হয়। ছোট্ট এই শব্দটির অর্থ নানাজন নানাভাবে বুঝেছেন: তাদের বিষয়আশয়, তাদের অবস্থা, তাদের নিয়ত, তাদের অন্তর। উপহারটা আমার কতখানি দরকার, তা বুঝতে এর কোনো একটি বেছে নিতে হয় না। কোনো সকালে কাজকর্ম গোছানো থাকে, মন থাকে এলোমেলো। কোনো সকালে ঠিক উল্টো। আয়াত বলে না যে মেরামত তাড়াতাড়ি হয়ে যাবে, বা কষ্ট থেমে যাবে। বলে দেয় কাজটা কার। তাই যা ভেঙে আছে তা নিয়েই তাঁর কাছে আসি, সঙ্গে ঈমান আর একটি নেক আমল, আর চাই।",
+    "pointsEn": [
+      "Which part of my life is most out of order just now, and have I asked Allah for it by name?",
+      "Is there something in what was sent down to Muhammad ﷺ that I accept in words and avoid in practice?",
+      "Which old wrong do I keep reopening, although I have turned back from it and asked Allah to cover it?",
+      "When my outward affairs go well, do I notice the state of my intentions and my thoughts?",
+      "For whom could I ask today that Allah guide them and set their state right, even someone I find difficult?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে আমার জীবনের কোন দিকটা সবচেয়ে এলোমেলো? সেটার নাম ধরে কি আল্লাহর কাছে চেয়েছি?",
+      "মুহাম্মাদ ﷺ-এর উপর যা নাযিল হয়েছে, তার কোন কথাটা আমি মুখে মানি কিন্তু কাজে এড়িয়ে চলি?",
+      "কোন পুরোনো ভুল আমি বারবার খুঁচিয়ে তুলি, অথচ তা থেকে ফিরে এসেছি, আল্লাহর কাছে ঢেকে দেওয়ার দোয়াও করেছি?",
+      "বাইরের সব কিছু যখন ভালো চলে, তখন কি নিজের নিয়ত আর চিন্তার অবস্থা খেয়াল করি?",
+      "আজ কার জন্য চাইতে পারি, আল্লাহ যেন তাকে পথ দেখান আর তার অবস্থা ঠিক করে দেন, মানুষটা আমার কাছে কঠিন হলেও?"
+    ],
+    "lessonEn": "Hold to faith, good deeds and what was sent down to Muhammad ﷺ, and leave to Allah what only He can do: covering your wrongs and setting you right.",
+    "lessonBn": "ঈমান, নেক আমল আর মুহাম্মাদ ﷺ-এর উপর যা নাযিল হয়েছে, তা আঁকড়ে থাকুন। আর যা শুধু আল্লাহই পারেন, আপনার ভুল ঢেকে দেওয়া আর আপনাকে ঠিক করে দেওয়া, তা তাঁর হাতে ছেড়ে দিন।"
   }
 };
 
