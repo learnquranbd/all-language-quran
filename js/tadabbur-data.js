@@ -83275,6 +83275,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Name what stands between you and a fuller faith, and answer the Messenger's call today, because he is calling you to your own Lord, and the verse speaks of a covenant already taken.",
     "lessonBn": "পূর্ণ ঈমান আর আপনার মাঝখানে কী দাঁড়িয়ে আছে, তার নাম দিন। আর আজই রাসূল ﷺ-এর ডাকে সাড়া দিন। তিনি আপনাকে আপনার রবের দিকেই ডাকছেন, আর আয়াত আগেই নেওয়া এক অঙ্গীকারের কথা বলে।"
+  },
+  "10:18": {
+    "reflectionEn": "The idolaters of Makkah bowed to things that could not hurt them and could not help them, and they had a reason ready: these will speak for us before Allah. Wanting someone to speak for us is human; anyone who knows his own faults has felt it. But who told them so? Can there be a helper in the heavens or on the earth that Allah does not know of? There is none, for nothing is hidden from Him. Pleading by His leave is real; this claim had no leave behind it. So I look at what I lean on without ever asking whether it can carry me. He already knows my need, and the door to Him is not closed. What have I been taking elsewhere?",
+    "reflectionBn": "মক্কার মুশরিকরা মাথা নোয়াত এমন কিছুর সামনে, যা তাদের ক্ষতিও করতে পারে না, উপকারও না। কারণও তৈরি ছিল মুখে: এরা আল্লাহর কাছে আমাদের হয়ে বলবে। কেউ আমার হয়ে দুটো কথা বলুক, এ চাওয়া মানুষেরই। নিজের দোষ যে জানে, সে-ই এমনটা চেয়েছে। কিন্তু কে বলেছে তাদের এ কথা? আসমানে বা জমিনে এমন কোনো সাহায্যকারী কি থাকতে পারে, যার কথা আল্লাহ জানেন না? তেমন কেউ নেইই, কারণ তাঁর কাছে কিছুই গোপন নয়। তাঁর অনুমতিতে যে সুপারিশ, তা সত্য। কিন্তু এই দাবির পেছনে কোনো অনুমতি ছিল না। তাই আমি তাকাই সেসবের দিকে, যেগুলোর উপর ভর দিয়ে আছি, অথচ ভার নিতে পারে কি না কখনো জিজ্ঞেস করিনি। আমার অভাব তাঁর আগে থেকেই জানা, আর তাঁর দরজা বন্ধ নয়। এতদিন কোন কথাটা আমি অন্য কোথাও নিয়ে গেছি?",
+    "pointsEn": [
+      "What do I lean on every day without ever having asked whether it can really help or harm me?",
+      "Is there something I say about Allah only because I have always heard it, and never checked?",
+      "Which fear keeps me loyal to a thing that has no power over me?",
+      "What need have I described to everyone I know, and not yet to Allah, who knew it first?",
+      "Whom could I pray for today, asking Allah to forgive and help them?"
+    ],
+    "pointsBn": [
+      "প্রতিদিন কিসের উপর ভর দিয়ে চলি, অথচ কখনো ভেবে দেখিনি তা সত্যিই আমার উপকার বা ক্ষতি করতে পারে কি না?",
+      "আল্লাহ সম্পর্কে এমন কোনো কথা কি বলি, যা কেবল শুনে আসছি বলেই বলি, কখনো যাচাই করিনি?",
+      "কোন ভয় আমাকে এমন কিছুর অনুগত করে রেখেছে, আমার উপর যার কোনো ক্ষমতাই নেই?",
+      "কোন অভাবের কথা চেনা সবাইকে বলেছি, অথচ আল্লাহকে এখনো বলিনি, যিনি সবার আগে তা জানতেন?",
+      "আজ কার জন্য দোয়া করতে পারি, আল্লাহ যেন তাকে মাফ করেন, সাহায্য করেন?"
+    ],
+    "lessonEn": "An idol can neither harm nor help, and no one pleads with Allah except by His leave. Take your need to Him, who knew it before you spoke.",
+    "lessonBn": "মূর্তি ক্ষতিও করতে পারে না, উপকারও না, আর আল্লাহর অনুমতি ছাড়া তাঁর কাছে কেউ সুপারিশ করে না। অভাবের কথা তাঁকেই বলুন, আপনি বলার আগেই তিনি তা জানেন।"
   }
 };
 

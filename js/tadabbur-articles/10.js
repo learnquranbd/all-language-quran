@@ -2339,6 +2339,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Book, the Idols",
+          "bn": "কিতাবের পর মূর্তির কথা"
+        },
+        "p": [
+          {
+            "en": "In 10:15, people who did not expect to meet Allah asked the Prophet ﷺ for another Qur'an, or for this Qur'an to be changed. Ibn 'Ashur and at-Tantawi both join our verse to that demand, as a second story told beside the first. Ar-Razi explains why it comes here. They wanted a different Book because this Book spoke against their idols, so the surah now shows that what it said of the idols was true. Ibn 'Ashur allows a second link, to 10:17: worshipping such things is itself part of inventing lies about Allah.",
+            "bn": "আল্লাহর সঙ্গে সাক্ষাতের আশা যারা রাখে না, ১০:১৫ আয়াতে তারা নবী ﷺ-এর কাছে চেয়েছিল অন্য কোনো কুরআন, নয়তো এই কুরআনই বদলে দেওয়া হোক। ইবন আশূর ও তানতাবী দুজনেই আমাদের আয়াতকে সেই দাবির সঙ্গে জোড়েন, প্রথম কাহিনির পাশে দ্বিতীয় কাহিনি হিসেবে। কথাটা এখানে কেন এলো, রাযী তা বুঝিয়ে দেন। এই কিতাব তাদের মূর্তির বিরুদ্ধে বলত বলেই তারা অন্য কিতাব চেয়েছিল। সূরা তাই দেখিয়ে দেয়, মূর্তি নিয়ে যা বলা হয়েছে তা সত্য। ইবন আশূর আরেকটি যোগসূত্রও সম্ভব মনে করেন, ১০:১৭ আয়াতের সঙ্গে: এমন জিনিসের ইবাদত করাও আল্লাহর নামে মিথ্যা রচনারই অংশ।"
+          },
+          {
+            "en": "The verse has 29 Arabic words, and by our own count they fall into four parts. Nine say what these people did: they worship, besides Allah, what neither harms them nor benefits them. Five give what they said for themselves: these are our intercessors with Allah. Eleven carry the reply the Prophet ﷺ is told to give, a single question. The last four lift Allah above what they associate with Him. Ibn 'Ashur notes that both verbs, they worship and they say, are in the present form, which sets the strange scene before the listener as something still going on.",
+            "bn": "আয়াতে আরবি শব্দ ২৯টি। আমাদের নিজের হিসাবে সেগুলো চার ভাগে পড়ে। ৯টি শব্দে আছে তাদের কাজ: আল্লাহকে ছেড়ে তারা এমন কিছুর ইবাদত করে, যা তাদের ক্ষতিও করে না, উপকারও করে না। ৫টিতে তাদের নিজেদের সাফাই: এরা আল্লাহর কাছে আমাদের সুপারিশকারী। ১১টিতে সেই জবাব, যা নবী ﷺ-কে দিতে বলা হলো, একটিমাত্র প্রশ্ন। শেষ ৪টি শব্দ আল্লাহকে তাদের শিরকের ঊর্ধ্বে ঘোষণা করে। ইবন আশূর লক্ষ করেন, তারা ইবাদত করে আর তারা বলে, দুটি ক্রিয়াই বর্তমান কালের রূপে। তাতে অদ্ভুত দৃশ্যটা শ্রোতার চোখের সামনে ভেসে ওঠে, যেন এখনো চলছে।"
+          },
+          {
+            "en": "One thing needs saying early. The verse speaks of the idolaters of Makkah: Ibn 'Atiyya names the disbelievers of Quraysh, and al-Wahidi the people of Makkah. It licenses nothing against any living person or community, and it gives no reader a name to pin on a fellow Muslim. Nor does it deny all pleading. Intercession by Allah's leave is affirmed in the Qur'an, and we return to it below. What stands here is an argument, put to people who could still listen and turn.",
+            "bn": "একটা কথা শুরুতেই বলা দরকার। এ আয়াত বলছে মক্কার মুশরিকদের কথা: ইবন আতিয়্যা নাম নেন কুরাইশের কাফিরদের, ওয়াহিদী মক্কাবাসীর। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কোনো মুসলিম ভাই বা বোনের গায়ে সেঁটে দেওয়ার মতো কোনো নামও পাঠকের হাতে তুলে দেয় না। সব সুপারিশও এখানে নাকচ হয়নি। আল্লাহর অনুমতিতে সুপারিশের কথা কুরআনেই আছে, সে কথায় আমরা পরে ফিরব। এখানে যা আছে তা একটি যুক্তি, এমন মানুষের সামনে রাখা, যারা তখনো শুনতে পারত, ফিরেও আসতে পারত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Punishes nor Rewards",
+          "bn": "সাজাও দেয় না, পুরস্কারও না"
+        },
+        "p": [
+          {
+            "en": "What does it mean that an idol does not harm? As-Sam'ani raises the objection himself: surely it did harm them. His answer is that it does them no harm if they stop worshipping it, and no good if they worship it. Al-Baghawi reads the words in the same way, and ar-Razi has this from az-Zajjaj. At-Tabari keeps the phrase wide: it can do nothing to them either way, in this world or in the Hereafter. Why 22:13 still speaks of an idol's harm as near is explained in the reflection on that verse.",
+            "bn": "মূর্তি ক্ষতি করে না, এ কথার মানে কী? আপত্তিটা সামআনী নিজেই তোলেন: ক্ষতি তো নিশ্চয়ই করেছে। তাঁর জবাব, ইবাদত ছেড়ে দিলে তা তাদের কোনো ক্ষতি করে না, আর ইবাদত করলে কোনো উপকার করে না। বাগাভীও কথাটা এভাবেই পড়েন, আর রাযী একই কথা আনেন যাজ্জাজ থেকে। তাবারী অর্থটা খোলা রাখেন: দুনিয়ায় হোক বা আখিরাতে, ক্ষতি বা উপকার কোনোটাই করার সাধ্য তার নেই। তাহলে ২২:১৩ আয়াতে মূর্তির ক্ষতিকে কাছের বলা হলো কেন, তার জবাব আছে ওই আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Behind the phrase lies a measure. Whoever is worshipped, az-Zamakhshari says, ought to be one who rewards obedience and punishes disobedience; at-Tantawi repeats it. A thing that can do neither has no claim to be served. Ar-Razi adds a plainer argument. The worshipped must be more able than the worshipper, yet these people could repair their idols or break them, and the idols could do nothing to them. An old memory of stones being swapped for better stones is told in the reflection on 53:20.",
+            "bn": "কথাটার পেছনে একটা মাপকাঠি আছে। যামাখশারী বলেন, যাঁর ইবাদত করা হবে, তাঁর তো আনুগত্যে পুরস্কার আর অবাধ্যতায় শাস্তি দেওয়ার কথা। তানতাবীও কথাটা বলেন। যে দুটোর একটাও পারে না, ইবাদত পাওয়ার কোনো হক তার নেই। রাযী আরও সোজা একটা যুক্তি দেন। যার ইবাদত করা হয়, ক্ষমতায় তাকে ইবাদতকারীর চেয়ে বড় হতে হবে। অথচ এরাই মূর্তিগুলো সারাতে পারত, ভাঙতেও পারত, আর মূর্তি তাদের কিছুই করতে পারত না। ভালো পাথর পেলে আগের পাথর ফেলে দেওয়ার এক পুরোনো স্মৃতি আছে ৫৩:২০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Harm Is Denied First",
+          "bn": "আগে কেন ক্ষতির কথা"
+        },
+        "p": [
+          {
+            "en": "The verse denies harm before it denies benefit, and three commentators give a reason. Ibn 'Ashur looks at what held people back. The keepers of the idols used to frighten their worshippers, saying the idols would bring harm on them and on their children. He recalls, without giving a source, a woman of that time who was invited to Islam and feared first for the little ones. So the verse begins by removing the fear that kept many from walking away.",
+            "bn": "আয়াত আগে ক্ষতির কথা নাকচ করে, পরে উপকারের। তিনজন তাফসীরকার এর কারণ দেখান। ইবন আশূর দেখেন, মানুষকে কী আটকে রাখত। মূর্তির সেবায়েতরা উপাসকদের ভয় দেখাত, মূর্তি তাদের আর তাদের বাচ্চাদের ক্ষতি করবে। সূত্র না দিয়ে তিনি সে যুগের এক নারীর কথা স্মরণ করেন, ইসলামের ডাক পেয়ে যাঁর প্রথম ভয় ছিল ছোট বাচ্চাগুলোকে নিয়ে। যে ভয় অনেককে মূর্তি ছেড়ে আসতে দিত না, আয়াত তাই সেই ভয়টাই আগে সরায়।"
+          },
+          {
+            "en": "Abu as-Su'ud reasons from worship itself: the least a person expects of it is to be kept from harm, and that comes before any gain. Al-Biqa'i reasons from the passage, which is one of warning, so harm is named first. The order is not fixed in the Qur'an. In 10:106, near the end of this same surah, benefit comes first, and the reflection on 10:49 looks at another such pair. It is our own remark, not theirs, that fear often outlives hope: people stay with what no longer helps them because they are afraid to leave.",
+            "bn": "আবুস সুঊদ যুক্তি টানেন ইবাদতের স্বভাব থেকে: ইবাদতের কাছে মানুষের সবচেয়ে কম চাওয়াটা হলো ক্ষতি থেকে বাঁচা, লাভের কথা আসে তার পরে। বিকাঈ তাকান প্রসঙ্গের দিকে। এখানে কথা চলছে সতর্ক করার সুরে, তাই ক্ষতির নাম আগে। কুরআনে এই ক্রম অবশ্য বাঁধা নয়। এ সূরারই শেষ দিকে ১০:১০৬ আয়াতে উপকার আগে এসেছে, আর এমন আরেকটি জোড়ার কথা আছে ১০:৪৯ আয়াতের আলোচনায়। একটা কথা তাঁদের নয়, আমাদের নিজের: আশা ফুরোলেও ভয় অনেক সময় থেকে যায়। যা আর কোনো কাজে আসে না, ছাড়তে ভয় লাগে বলেই মানুষ তা আঁকড়ে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Besides Him, or Without Him",
+          "bn": "তাঁকে ছেড়ে, নাকি তাঁর পাশাপাশি"
+        },
+        "p": [
+          {
+            "en": "Min dun Allah is usually put into English as other than Allah or besides Allah. Had these people stopped worshipping Him altogether? Abu Hayyan hears that in the words: they worshipped the idols and did not worship Allah. At-Tantawi's gloss is near to it: passing beyond Allah and leaving obedience to Him. Abu as-Su'ud disagrees. They passed beyond Him in the sense that worshipping Him did not content them, and they set the worship of idols next to it. Al-Alusi records both, and gives a reason for the first: worship mixed with partnership does not count as worship of Him at all.",
+            "bn": "মিন দূনিল্লাহ কথাটা বাংলায় হয় আল্লাহকে ছেড়ে, কিংবা আল্লাহ ছাড়া। তারা কি তবে আল্লাহর ইবাদত একেবারেই ছেড়ে দিয়েছিল? আবু হাইয়ান শব্দগুলোতে সেটাই শোনেন: তারা মূর্তির ইবাদত করত, আল্লাহর ইবাদত করত না। তানতাবীর ব্যাখ্যাও এর কাছাকাছি: আল্লাহকে ডিঙিয়ে, তাঁর আনুগত্য ছেড়ে। আবুস সুঊদের মত আলাদা। তাঁর কাছে ডিঙিয়ে যাওয়ার মানে, শুধু আল্লাহর ইবাদতে তাদের মন ভরেনি, তার পাশে তারা মূর্তির ইবাদতও বসিয়েছিল। আলূসী দুটো অর্থই লেখেন, আর প্রথমটির কারণ দেখান এভাবে: শরিক মেশানো ইবাদত আদতে তাঁর ইবাদত বলে গণ্যই হয় না।"
+          },
+          {
+            "en": "Either way, their own sentence gives something away. By calling the idols intercessors with Allah, Ibn 'Ashur says, they admitted that the One who decides is Allah. The pilgrims' call of those days made a like admission (see the reflection on 30:28). So their mistake was not that they had never heard of Him. They knew who decides, and still carried their worship to what decides nothing.",
+            "bn": "যেভাবেই পড়ি, তাদের নিজেদের কথাতেই একটা স্বীকারোক্তি লুকিয়ে আছে। ইবন আশূর বলেন, মূর্তিকে আল্লাহর কাছে সুপারিশকারী বলে তারা আসলে মেনেই নিল যে ফয়সালার মালিক আল্লাহ। সে যুগের হাজীদের তালবিয়াতেও এমন এক স্বীকারোক্তি ছিল, তার কথা আছে ৩০:২৮ আয়াতের আলোচনায়। তাদের ভুলটা তাই এই নয় যে তারা আল্লাহর নাম শোনেনি। ফয়সালা কার হাতে, তা তারা জানত। তবু ইবাদত নিয়ে যেত তার কাছে, যার হাতে কোনো ফয়সালাই নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Help Now, or That Day",
+          "bn": "সাহায্যটা এখন, নাকি সেদিন"
+        },
+        "p": [
+          {
+            "en": "When did they expect this pleading? Ibn al-Jawzi sets out two answers. Abu Salih from Ibn 'Abbas (RA), and Muqatil, say in the Hereafter. Al-Hasan says in this world, to put their livelihood right, because they did not accept that anyone would be raised. Al-Baydawi allows both: their worldly concerns, or the Hereafter if it should come, as though they were in doubt. Al-Alusi says most hold the first view. Both are left here as they stand.",
+            "bn": "এই সুপারিশ তারা কখন আশা করত? ইবনুল জাওযী দুটি জবাব তুলে ধরেন। ইবন আব্বাস (রাঃ) থেকে আবু সালিহ, এবং মুকাতিল বলেন, আখিরাতে। হাসান বসরী বলেন, এই দুনিয়াতেই, রুজি-রোজগার ঠিক করে দেওয়ার জন্য, কারণ মৃত্যুর পর আবার ওঠানো হবে বলে তারা মানত না। বায়যাবী দুটোকেই জায়গা দেন: দুনিয়ার দরকার, নয়তো আখিরাত, যদি তা আসে, যেন তারা দোটানায় ছিল। আলূসী বলেন, বেশির ভাগের মত প্রথমটি। আমরা দুটি মতই যার যার জায়গায় রেখে দিলাম।"
+          },
+          {
+            "en": "Who made this claim? Ibn Abi Hatim has a report that ties it to one man. It stops at 'Ikrima and no grading is given; the reflection on 10:3 meets the same claim. Al-Alusi thinks it likely that the rest of the idolaters said it too. Al-Qurtubi looks past the speakers to the reasoning. They wait for a plea at the end from something in which no benefit or harm is found now. Ibn 'Ashur says likewise that what has no power in this world is weaker still in the next.",
+            "bn": "এ দাবি কার মুখের? ইবন আবী হাতিমের একটি বর্ণনা দাবিটাকে একজন মানুষের সঙ্গে জোড়ে। তার সনদ ইকরিমা পর্যন্ত গিয়ে থেমেছে, মানও বলা হয়নি। একই দাবির কথা আছে ১০:৩ আয়াতের আলোচনায়। আলূসীর মনে হয়, বাকি মুশরিকরাও এ কথাই বলত। কারা বলেছে তা ছাড়িয়ে কুরতুবী তাকান যুক্তিটার দিকে। আজ যার কাছে লাভ-ক্ষতির কিছুই মেলে না, শেষ দিনে তারই সুপারিশের আশায় তারা বসে আছে। ইবন আশূরও বলেন, দুনিয়ায় যার ক্ষমতা নেই, আখিরাতে সে আরও দুর্বল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Known Means Not There",
+          "bn": "তাঁর জানায় নেই মানে, নেইই"
+        },
+        "p": [
+          {
+            "en": "Do you inform Allah of what He does not know? It cannot mean that anything is hidden from Him. At-Tabari puts it so: are you telling Allah of what is not so in the heavens or on the earth? Ar-Razi says the commentators settled on one explanation: to say He does not know it is to say it does not exist, since if it existed He would know it. People talk this way, he adds. A man clearing himself says, Allah knows no such thing of me, and means it never happened.",
+            "bn": "তোমরা কি আল্লাহকে এমন কিছুর খবর দিচ্ছ, যা তিনি জানেন না? তাঁর কাছে কিছু গোপন আছে, এমন অর্থ হতেই পারে না। তাবারী কথাটা এভাবে বলেন: আসমানে বা জমিনে যা আদৌ নেই, তোমরা কি আল্লাহকে তার খবর দিচ্ছ? রাযী বলেন, তাফসীরকারেরা একটি ব্যাখ্যাই স্থির করেছেন: তিনি জানেন না বলার মানে জিনিসটাই নেই, কারণ থাকলে তিনি অবশ্যই জানতেন। মানুষের মুখেও এমন কথা চলে। নিজেকে নির্দোষ বোঝাতে কেউ বলে, আল্লাহ আমার সম্পর্কে এমন কিছু জানেন না। মানে, এমনটা কখনো ঘটেইনি।"
+          },
+          {
+            "en": "Abu Hayyan offers another reading as the one that seems right to him. The one who does not know is the idol. How can a thing plead when it knows neither whom it pleads for, nor what about, nor before Whom? On his account the verse answers twice: having no harm or benefit undoes the worship, and having no knowledge undoes the plea. Al-Mawardi also lists, without a name, the view that the words speak of worshipping something that does not know what is in the heavens or the earth. Al-Alusi mentions a view close to this and rejects it.",
+            "bn": "আবু হাইয়ান আরেকটি অর্থ দেন, তাঁর নিজের কাছে যেটা ঠিক মনে হয়। যে জানে না, সে হলো মূর্তি। কার জন্য সুপারিশ, কী নিয়ে সুপারিশ, কার সামনে সুপারিশ, এর কিছুই যে জানে না, সে সুপারিশ করবে কীভাবে? তাঁর হিসাবে আয়াতের জবাব তাহলে দুটি: ক্ষতি-উপকারের ক্ষমতা নেই, তাই ইবাদত টেকে না, আর জ্ঞান নেই, তাই সুপারিশের দাবিও টেকে না। মাওয়ারদীও কারও নাম না করে একটি মত লেখেন: কথাটা এমন কিছুর ইবাদত নিয়ে, যে আসমান-জমিনে কী আছে তা জানেই না। এর কাছাকাছি একটি মত আলূসী উল্লেখ করে বাতিল করে দেন।"
+          },
+          {
+            "en": "Who told them that these were intercessors? As-Sa'di says the claim came with no proof; they made it up themselves. Then he lets the question press: do you know better, or does Allah? The Muyassar reasons: had there been any such intercessors, He would have known them better than you do. Az-Zamakhshari hears irony in the question: the news they bring is itself false, so there is nothing to tell. 13:33 puts a sister question about the earth alone, and its reflection follows it.",
+            "bn": "এরা যে সুপারিশকারী, তা তাদের কে বলেছে? সা'দী বলেন, দাবিটার সঙ্গে কোনো প্রমাণ ছিল না, কথাটা তাদের নিজেদেরই বানানো। এরপর তিনি প্রশ্নটা সামনে রাখেন: তোমরা বেশি জানো, নাকি আল্লাহ? মুয়াসসারের যুক্তি: তেমন কোনো সুপারিশকারী থাকলে তোমাদের চেয়ে তিনিই তো তাদের ভালো জানতেন। যামাখশারী প্রশ্নটায় শ্লেষ শুনতে পান: যে খবর তারা দিচ্ছে সেটাই মিথ্যা, জানানোর মতো কিছু আসলে নেই। ১৩:৩৩ আয়াতেও এমন একটি প্রশ্ন আছে, তবে সেখানে শুধু জমিনের কথা। সে আলোচনা ওই আয়াতের সঙ্গেই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Place Searched, None Found",
+          "bn": "আসমান-জমিন খুঁজেও কেউ নেই"
+        },
+        "p": [
+          {
+            "en": "Why name the heavens, when idols stand on the ground? Ibn 'Atiyya answers that some of the Arabs worshipped the angels and the star Sirius. Al-Baydawi widens it: whatever is worshipped besides Allah is either in the heavens or on the earth, and all that is there came into being and is under His power, just as they are. Ibn 'Ashur hears the pair as every place at once, the way people say east and west, with the word for not repeated to make the denial plainer.",
+            "bn": "মূর্তি তো থাকে মাটিতে, তাহলে আসমানের নাম কেন? ইবন আতিয়্যার জবাব, আরবদের কেউ কেউ ফেরেশতা আর শি'রা নক্ষত্রের ইবাদত করত। বায়যাবী কথাটা আরও ছড়িয়ে দেন: আল্লাহ ছাড়া যা কিছুর ইবাদত হয়, তা হয় আসমানের, নয় জমিনের। আর সেখানে যা আছে তার সবই একদিন ছিল না, পরে হয়েছে, আর ওদের মতোই তাঁর ক্ষমতার অধীন। ইবন আশূর শব্দজোড়ায় শোনেন একসঙ্গে সব জায়গার কথা, লোকে যেমন বলে পূর্ব-পশ্চিম। 'না' কথাটা দ্বিতীয়বার এসেছে, নাকচটা আরও স্পষ্ট করতে।"
+          },
+          {
+            "en": "Then comes subhanahu wa ta'ala: glory to Him, high above what they associate. At-Tabari explains it as declaring Allah free of what they do, both the partners they give Him and the lie they invent about Him. Hamza and al-Kisa'i read tushrikun, you associate; the other reading is yushrikun, they associate. Al-Wahidi explains that with you, the words continue the question put to them. With they, either the Prophet ﷺ is told to say this as well, or Allah Himself declares how far He is above it.",
+            "bn": "এরপর আসে সুবহানাহু ওয়া তা'আলা: তিনি পবিত্র, তাদের শিরকের বহু ঊর্ধ্বে। তাবারীর ব্যাখ্যায় এ হলো তাদের কাজ থেকে আল্লাহর পবিত্রতা ঘোষণা: তাঁর সঙ্গে যে শরিক তারা বসায় তা থেকে, আর তাঁর নামে যে মিথ্যা তারা রচনা করে তা থেকেও। হামযা ও কিসাঈ পড়েন তুশরিকূন, তোমরা শরিক করো। অন্য পাঠটি ইউশরিকূন, তারা শরিক করে। ওয়াহিদী বুঝিয়ে বলেন, 'তোমরা' পড়লে তাদের করা প্রশ্নটারই জের চলতে থাকে। 'তারা' পড়লে হয় নবী ﷺ-কে এটাও বলতে বলা হচ্ছে, নয়তো আল্লাহ নিজেই জানাচ্ছেন তিনি এসবের কত ঊর্ধ্বে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pleading That Waits for Leave",
+          "bn": "যে সুপারিশ অনুমতির অপেক্ষায়"
+        },
+        "p": [
+          {
+            "en": "Is all intercession denied here? No. Al-Qurtubi and al-Baghawi word it with care: do you tell Allah that He has a partner, or an intercessor without His leave? What is refused is the plea that needs no permission. Al-Wahidi passes on the same point: no one pleads before Allah except one He has allowed to plead. This surah said so at its start (10:3). 2:255 asks who could intercede with Him except by His leave, and 20:109 speaks of one whom the Most Merciful has permitted. Intercession by His leave is real, then, and it is His to give.",
+            "bn": "এখানে কি সব সুপারিশই নাকচ হলো? না। কুরতুবী ও বাগাভী কথাটা মেপে বলেন: তোমরা কি আল্লাহকে জানাচ্ছ যে তাঁর কোনো শরিক আছে, কিংবা তাঁর অনুমতি ছাড়া কোনো সুপারিশকারী আছে? যা নাকচ হলো, তা অনুমতির তোয়াক্কা না করা সুপারিশ। ওয়াহিদীও একই কথা তুলে আনেন: আল্লাহ যাকে সুপারিশের অনুমতি দিয়েছেন, সে ছাড়া কেউ তাঁর কাছে সুপারিশ করে না। এ সূরা শুরুতেই তা বলে দিয়েছে (১০:৩)। ২:২৫৫ আয়াত জিজ্ঞেস করে, তাঁর অনুমতি ছাড়া কে তাঁর কাছে সুপারিশ করবে? আর ২০:১০৯ আয়াতে আছে তার কথা, যাকে দয়াময় অনুমতি দিয়েছেন। তাঁর অনুমতিতে সুপারিশ তাহলে সত্য, আর সে অনুমতি দেওয়া তাঁরই হাতে।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a saying of the Prophet ﷺ to this verse. A general report in Sahih Muslim (947), from 'A'isha (RA) and not about this verse, shows a plea that is welcome: when a large company of Muslims prays over someone who has died, all of them interceding, their plea is accepted. Such pleading is simply prayer, made to Allah Himself. It claims no power of its own, and it waits on His answer. Prayer like that is open to anyone, tonight as well.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি। সহীহ মুসলিমে (৯৪৭) আয়েশা (রাঃ) থেকে একটি সাধারণ বর্ণনা আছে, এ আয়াত নিয়ে নয়, তবে তাতে দেখা যায় কোন সুপারিশ কবুল হয়: মৃত কারও জানাযায় মুসলিমদের বড় একটি দল যখন নামায পড়ে আর সবাই তার জন্য সুপারিশ করে, তাদের সুপারিশ কবুল করা হয়। এই সুপারিশ আসলে দোয়াই, স্বয়ং আল্লাহর কাছে করা। তার নিজের কোনো ক্ষমতার দাবি নেই, সে তাঁর সাড়ার অপেক্ষায় থাকে। এমন দোয়ার দরজা সবার জন্য খোলা, আজ রাতেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saying It to Him Directly",
+          "bn": "কথাটা সরাসরি তাঁকেই বলা"
+        },
+        "p": [
+          {
+            "en": "What follows is our own reflection. Few of us keep an idol, but many of us keep an unasked question. I may trust a habit or a person's influence to keep harm away, and never ask who said it could. The verse teaches me to ask two things of whatever I lean on: can it harm or help me by itself, and did Allah ever say so? Using lawful means, a doctor, a friend's good word, is no fault. The heart's last reliance is for Him alone.",
+            "bn": "এবার যা বলছি তা আমাদের নিজের ভাবনা। মূর্তি আমাদের কম জনেরই আছে, কিন্তু না-করা প্রশ্ন আছে অনেকেরই। কোনো অভ্যাস বা কারও প্রভাব আমাকে বিপদ থেকে বাঁচাবে বলে ধরে নিই, অথচ জিজ্ঞেস করি না, কে বলেছে এ কথা। যার উপর ভর দিই, তাকে নিয়ে দুটি প্রশ্ন করতে এ আয়াত আমাকে শেখায়: নিজের ক্ষমতায় তা কি আমার ক্ষতি বা উপকার করতে পারে, আর আল্লাহ কি কখনো তা বলেছেন? ডাক্তার দেখানো, বন্ধুর একটু সুপারিশ, এমন বৈধ উপায় নেওয়ায় কোনো দোষ নেই। তবে মনের শেষ ভরসাটুকু শুধু তাঁরই জন্য।"
+          },
+          {
+            "en": "There is comfort in the question too, and this is again our own thought. Had there been such intercessors, He would have known of them. And all that does exist, He knows: the fear I have told nobody, the fault I am ashamed of, the need I cannot put into words. I do not have to inform Him before He can help. Someone who feels too stained to speak to Him should speak all the same. He is not far, and He already knows.",
+            "bn": "প্রশ্নটার ভেতরে সান্ত্বনাও আছে, এটাও আমাদের নিজের কথা। তেমন সুপারিশকারী থাকলে তিনি অবশ্যই জানতেন। আর যা কিছু আছে, তার সবই তাঁর জানা: যে ভয়ের কথা কাউকে বলিনি, যে দোষ নিয়ে লজ্জায় আছি, যে অভাব ভাষায় আনতে পারি না। তিনি সাহায্য করবেন বলে আগে তাঁকে খবর দিতে হয় না। যার মনে হয় এত গুনাহ নিয়ে তাঁর সঙ্গে কথা বলা যায় না, সে-ও বলুক। তিনি দূরে নন, আর তিনি সবই জানেন।"
+          }
+        ]
+      }
+    ]
+  },
   "10:19": {
     "sections": [
       {
