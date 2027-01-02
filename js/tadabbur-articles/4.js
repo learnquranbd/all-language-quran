@@ -1847,6 +1847,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Garden, a Warning",
+          "bn": "জান্নাতের পরে সতর্কবাণী"
+        },
+        "p": [
+          {
+            "en": "Wa man ya'si Allaha wa rasulahu wa yata'adda hududahu yudkhilhu naran khalidan fiha wa lahu 'adhabun muhin: and whoever disobeys Allah and His Messenger and oversteps His limits, He will admit him to a Fire, abiding in it, and for him is a humiliating punishment. It closes the verses of inheritance. 4:13 gave the promise, and its reflection explains the word hudud; here the gaze moves to the person on the wrong side of the line. At-Tabari reads it so: whoever goes against Allah and His Messenger in dividing inheritance as they commanded, and in other obligations of Allah.",
+            "bn": "ওয়া মাই ইয়া'সিল্লাহা ওয়া রাসূলাহূ ওয়া ইয়াতাআদ্দা হুদূদাহূ ইউদখিলহু নারান খালিদান ফীহা ওয়া লাহূ আযাবুম মুহীন: যে আল্লাহ ও তাঁর রাসূলের নাফরমানি করে আর তাঁর সীমা পেরিয়ে যায়, তাকে তিনি আগুনে প্রবেশ করাবেন, সেখানে সে থাকবে, আর তার জন্য আছে অপমানকর শাস্তি। মিরাসের আয়াতগুলো এখানেই শেষ। সুসংবাদ ছিল ৪:১৩ আয়াতে, হুদূদ শব্দের ব্যাখ্যাও সেখানকার আলোচনায় আছে। এ আয়াত তাকায় দাগের ওপারে দাঁড়ানো মানুষটির দিকে। তাবারীর কথায়, আল্লাহ ও রাসূল যেভাবে মিরাস ভাগ করতে বলেছেন, যে তার বিরুদ্ধে যায়, আর আল্লাহর অন্য ফরজগুলোতেও।"
+          },
+          {
+            "en": "Why does the promise come first? Abu Hayyan answers that obedience is what mostly marks those who believe in Allah, and that the good half deserves to lead. Al-Biqa'i says that once pure hearts had drunk in the love of that winning, the warning followed it. The verse names a deed and no person, so it licenses nothing against any living person, relative or community. And whoever was once denied a share is not its target; it speaks up for them.",
+            "bn": "সুসংবাদ আগে কেন? আবু হাইয়ান বলেন, আল্লাহর উপর যারা ঈমান রাখে, তাদের মধ্যে আনুগত্যই বেশি দেখা যায়। তা ছাড়া ভালো দিকটারই আগে আসা মানায়। বিকাঈ বলেন, পবিত্র হৃদয়গুলো যখন সেই সাফল্যের ভালোবাসায় ভরে উঠল, তার পরেই এল ভয়ের কথা। আয়াতটি একটা কাজের কথা বলে, কোনো মানুষের নাম নেয় না। তাই জীবিত কোনো মানুষ, আত্মীয় বা জনগোষ্ঠীর বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। আর যিনি কখনো নিজের অংশ থেকে বঞ্চিত হয়েছেন, এ সতর্কতা তাঁর দিকে নয়, তাঁর পক্ষে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Inheritance Alone, or Everything?",
+          "bn": "শুধু মিরাস, নাকি সবকিছু?"
+        },
+        "p": [
+          {
+            "en": "How wide is disobeys? The early reports begin with the subject at hand. Ibn 'Abbas (RA), in at-Tabari, says the verse is about the inheritances mentioned before it, and Mujahid, in Ibn Abi Hatim, says: in the inheritances He made obligatory. Ibn Jurayj is reported in different ways: at-Tabari has, whoever commits sins for which Allah punishes; as-Suyuti relays, whoever does not believe in these obligatory shares. So the clause was heard narrowly and broadly from the start.",
+            "bn": "নাফরমানি কথাটার পরিধি কত বড়? গোড়ার দিকের বর্ণনাগুলো শুরু হয় হাতের বিষয়টা দিয়েই। তাবারীতে ইবন আব্বাস (রাঃ) বলেন, আয়াতটি এর আগে বলা মিরাস নিয়ে। ইবন আবী হাতিমের বর্ণনায় মুজাহিদ বলেন: তিনি যেসব মিরাস ফরজ করেছেন, সেগুলোতে। ইবন জুরাইজের কথা এসেছে ভিন্ন ভিন্ন রূপে। তাবারীতে তাঁর কথা: যে এমন গুনাহ করে, যার জন্য আল্লাহ শাস্তি দেন। আর সুয়ূতী তাঁর থেকে আনেন: যে এই ফরজ অংশগুলোতে বিশ্বাস করে না। ছোট্ট এই বাক্যাংশ শুরু থেকেই কেউ সংকীর্ণ অর্থে শুনেছেন, কেউ ব্যাপক অর্থে।"
+          },
+          {
+            "en": "Ar-Razi sets out both sides. Some limited the two clauses, whoever obeys and whoever disobeys, to the duties laid down in this surah. The exacting scholars, he says, take them as general, because the wording is general, and arriving after particular duties does not narrow it. His picture is a father who scolds his son over one matter and then says: beware of disobeying me. He means every matter. Abu as-Su'ud joins the two: the disobedience may be in only some commands, and the limits are all of Allah's laws, with inheritance the first to enter.",
+            "bn": "রাযী দুই পক্ষের কথাই তুলে ধরেন। কেউ কেউ 'যে আনুগত্য করে' আর 'যে নাফরমানি করে', দুটোকেই এ সূরায় দেওয়া দায়িত্বগুলোর মধ্যে সীমিত রেখেছেন। তাঁর ভাষায় মুহাক্কিক আলেমরা একে ব্যাপক ধরেন, কারণ শব্দটাই ব্যাপক। বিশেষ কিছু বিধানের পরে এসেছে বলে তা ছোট হয়ে যায় না। তিনি উদাহরণ দেন এক বাবার, যিনি একটা বিষয়ে ছেলেকে বকেন, তারপর বলেন: আমার অবাধ্য হওয়া থেকে সাবধান। তিনি তখন সব বিষয়ই বোঝান। আবুস সুঊদ দুটোকে মেলান: নাফরমানি কিছু আদেশ-নিষেধে হলেও তা নাফরমানি, আর সীমা বলতে আল্লাহর সব বিধান, যার মধ্যে মিরাস ঢোকে সবার আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Falling Short, or Stepping Across",
+          "bn": "পিছিয়ে পড়া, নাকি ডিঙিয়ে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "The verse could have stopped at disobeys. It adds wa yata'adda hududahu, and oversteps His limits. Abu Hayyan says it was not content to mention disobedience but pressed the point with a second clause. Others hear a distinct act in it. Ibn 'Abbas (RA), in Ibn Abi Hatim, explains it as the one who is not content with Allah's division and goes past what He said. The Muyassar divides the pair: disobeying is denying Allah's rulings, and overstepping is going beyond what He legislated by altering it, or by leaving it out of use.",
+            "bn": "আয়াত 'নাফরমানি করে' বলেই থামতে পারত। থামেনি, যোগ করেছে ওয়া ইয়াতাআদ্দা হুদূদাহূ: আর তাঁর সীমা পেরিয়ে যায়। আবু হাইয়ানের মতে, শুধু নাফরমানির কথা বলাই যথেষ্ট ধরা হয়নি, দ্বিতীয় বাক্যাংশে কথাটা আরও জোরালো করা হয়েছে। অন্যরা এতে আলাদা একটা কাজ দেখেন। ইবন আবী হাতিমে ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা: যে আল্লাহর বণ্টনে সন্তুষ্ট নয়, আর তিনি যা বলেছেন তা ছাড়িয়ে যায়। মুয়াসসার জোড়াটা ভাগ করে দেয়: নাফরমানি মানে আল্লাহর বিধান অস্বীকার করা, আর সীমা পেরোনো মানে তাঁর দেওয়া বিধান বদলে ফেলা কিংবা অচল করে রাখা।"
+          },
+          {
+            "en": "Ar-Razi builds an argument on the addition. If overstepping meant no more than disobeying, he says, the verse would be repeating itself. So he separates two people. One believes the shares are true and binding, and yet fails to carry them out. The other believes they were not set down with wisdom and rightness, and that, in his words, is the furthest point of crossing. He holds that the threat as worded here belongs to the second. That is his reading. It gives the first person no excuse, we would add, and leaves a sin to answer for.",
+            "bn": "এই বাড়তি অংশের উপর রাযী একটা যুক্তি দাঁড় করান। সীমা পেরোনো মানে যদি শুধু নাফরমানিই হতো, তবে আয়াতে একই কথা দুবার বলা হতো। তাই তিনি দুজন মানুষকে আলাদা করেন। একজন বিশ্বাস করে অংশগুলো সত্য এবং মানা জরুরি, তবু তা পালন করে না। আরেকজন মনে করে, এ ভাগ প্রজ্ঞা ও ন্যায় মেনে হয়নি। রাযীর কথায়, সীমা পেরোনোর শেষ মাথা এটাই। তাঁর মতে এখানকার হুমকি দ্বিতীয়জনের জন্য। এটি তাঁর নিজের ব্যাখ্যা। আমরা শুধু এটুকু যোগ করব: এতে প্রথমজনের হাতে কোনো অজুহাত আসে না, জবাবদিহির গুনাহ থেকেই যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Girl Who Rides No Horse",
+          "bn": "যে মেয়ে ঘোড়ায় চড়ে না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari stops to ask what many readers ask: does someone abide in the Fire for disobeying over the division of an estate? Yes, he answers, when he adds to it doubt that Allah made these shares binding, or knows it and sets himself against Allah and His Messenger in the matter. He points to what Ibn 'Abbas (RA) related about the time these shares came down. Some said: shall someone who rides no horse, fights no enemy and gathers no spoils inherit half the wealth, or all of it?",
+            "bn": "অনেক পাঠকের মনে যে প্রশ্ন জাগে, তাবারী থেমে সেটাই তোলেন: সম্পত্তি ভাগে নাফরমানি করলে কি কেউ আগুনে চিরকাল থাকবে? তাঁর উত্তর: হ্যাঁ, যদি এর সঙ্গে যোগ হয় এই সন্দেহ যে আল্লাহ এ অংশগুলো ফরজ করেছেন কি না, অথবা জেনেশুনে সে এ ব্যাপারে আল্লাহ ও তাঁর রাসূলের বিরুদ্ধে দাঁড়ায়। তিনি মনে করিয়ে দেন এই অংশগুলো নাযিলের সময়কার কথা, যা ইবন আব্বাস (রাঃ) বর্ণনা করেছেন। কেউ কেউ বলেছিল: যে ঘোড়ায় চড়ে না, শত্রুর সঙ্গে লড়ে না, গনীমত আনে না, সে পাবে অর্ধেক সম্পদ, কিংবা পুরোটা?"
+          },
+          {
+            "en": "So the objection was to a daughter, a widow and a small child being counted at all. 4:7 tells how that custom shut them out. At-Tabari says the verse came down about hypocrites of that time who rejected this division, and those like them; by rejecting Allah's ruling, in his view, such a person leaves Islam. Sa'id ibn Jubayr, in Ibn Abi Hatim, says they did not reckon that women and small children had any share. These are reported as history, about people Allah knew. No relative, heir or anyone living may be called by that name, or judged outside the faith, over a quarrel about property.",
+            "bn": "অর্থাৎ আপত্তিটা ছিল মেয়ে, বিধবা আর ছোট শিশুকে আদৌ গোনায় ধরা নিয়ে। পুরোনো প্রথা কীভাবে তাদের বাদ রাখত, সে কথা ৪:৭ আয়াতের আলোচনায় আছে। তাবারী বলেন, আয়াতটি নাযিল হয়েছে সে সময়ের সেই মুনাফিকদের নিয়ে, যারা এ বণ্টন মানতে চায়নি, আর তাদের মতো যারা তাদের নিয়ে। তাঁর মতে, আল্লাহর ফয়সালা প্রত্যাখ্যান করার কারণে এমন লোক ইসলাম থেকে বেরিয়ে যায়। ইবন আবী হাতিমে সাঈদ ইবন জুবাইর বলেন, নারী ও ছোট শিশুদের মিরাসে কোনো অংশ আছে বলে তারা গণ্যই করত না। এসব কথা এখানে বলা হলো ইতিহাস হিসেবে, এমন লোকদের নিয়ে, যাদের আল্লাহ চিনতেন। সম্পত্তির ঝগড়ায় আজকের কোনো আত্মীয়, ওয়ারিশ বা জীবিত কাউকে ওই নামে ডাকা চলে না, ঈমানের বাইরে বলে রায় দেওয়াও চলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Long Is Khalidan?",
+          "bn": "খালিদান: কতকাল?"
+        },
+        "p": [
+          {
+            "en": "Khalidan fiha: abiding in it. At-Tabari explains it as remaining there always, neither dying nor coming out, and ties it to the defiance just described. Al-Qurtubi makes the word depend on the one before it. If disobedience here means disbelief, abiding keeps its full sense. If it means major sins and crossing Allah's commands, abiding is borrowed for a stretch of time, as people say of a king, may Allah make his reign abide. Tantawi applies both halves: without end for people of disbelief, and for believers who sinned, a term known only to Allah.",
+            "bn": "খালিদান ফীহা: সেখানে সে থাকবে। তাবারীর ব্যাখ্যায় এর মানে সব সময় সেখানে থাকা, মরবেও না, বেরও হবে না। একটু আগে বলা সেই বিরুদ্ধাচরণের সঙ্গেই তিনি একে জোড়েন। কুরতুবী শব্দটার অর্থ ছেড়ে দেন আগের শব্দের উপর। নাফরমানি বলতে যদি কুফর বোঝায়, তবে খুলূদ, মানে চিরকাল থাকা, তার পুরো অর্থেই থাকে। আর যদি কবীরা গুনাহ ও আল্লাহর আদেশ লঙ্ঘন বোঝায়, তবে শব্দটা ধার নেওয়া হয়েছে একটা লম্বা সময় বোঝাতে। যেমন রাজার জন্য বলা হয়, আল্লাহ তাঁর রাজত্ব স্থায়ী করুন। তানতাবী দুটো দিকই রাখেন: কাফিরদের জন্য অন্তহীন, আর গুনাহগার মুমিনদের জন্য এমন এক মেয়াদ, যা কেবল আল্লাহ জানেন।"
+          },
+          {
+            "en": "As-Sa'di reasons from the two verses together. Allah tied the Garden to obedience and the Fire to disobedience. Whoever obeys completely enters the Garden without punishment; whoever disobeys completely, shirk included, enters the Fire and abides there; and whoever carries both has in him what calls for reward and what calls for punishment, in proportion. Texts passed on by very many narrators show, he says, that people of tawhid do not abide in the Fire, because their tawhid prevents it. Ibn 'Ashur likewise offers two ways: a long duration, or a disobedience so complete that it throws faith away.",
+            "bn": "সা'দী দুই আয়াত একসঙ্গে রেখে ভাবেন। আল্লাহ জান্নাতকে বেঁধেছেন আনুগত্যের সঙ্গে, আগুনকে নাফরমানির সঙ্গে। যার আনুগত্য পূর্ণ, সে শাস্তি ছাড়াই জান্নাতে যায়। যার নাফরমানি পূর্ণ, শিরকসহ, সে আগুনে ঢোকে এবং সেখানেই থাকে। আর যার মধ্যে দুটোই আছে, তার ভেতরে সওয়াবের কারণও আছে, শাস্তির কারণও আছে, যার যতটুকু। তিনি বলেন, অসংখ্য সূত্রে আসা দলিল থেকে জানা যায়, তাওহীদের অনুসারীরা আগুনে চিরকাল থাকবে না। তাদের তাওহীদই তা ঠেকায়। ইবন আশূরও দুটি পথ রাখেন: হয় দীর্ঘ সময়, নয়তো এমন পূর্ণ নাফরমানি, যা ঈমানকেই ছুড়ে ফেলে।"
+          },
+          {
+            "en": "Ar-Razi adds a point on which, he says, both sides of the old debate agree: the threat holds only where there is no repentance. Then it may equally, he argues, depend on there being no pardon. A general narration in al-Bukhari (7450), which the commentaries read here do not attach to this verse, speaks of people scorched for sins they committed and then admitted to the Garden by Allah's mercy; the reflection on 3:192 has its wording. This reflection passes no verdict on any person's end, and none of these readings makes the Fire a light matter. A frightened reader can start with the word both sides accepted: repentance.",
+            "bn": "রাযী এমন একটা কথা যোগ করেন, যাতে তাঁর মতে পুরোনো এ বিতর্কের দুই পক্ষই একমত: হুমকিটা কেবল তখনই খাটে, যখন তওবা নেই। তাহলে, তাঁর যুক্তি, এটা একইভাবে ক্ষমা না থাকার শর্তেও বাঁধা হতে পারে। বুখারীর একটি সাধারণ বর্ণনা (৭৪৫০) এমন লোকদের কথা বলে, যারা নিজেদের গুনাহের কারণে আগুনে ঝলসে যাবে, তারপর আল্লাহর রহমতে জান্নাতে ঢুকবে। এখানে পড়া তাফসীরগুলো একে এ আয়াতের সঙ্গে জোড়েনি। এর পুরো ভাষ্য আছে ৩:১৯২ আয়াতের আলোচনায়। কার শেষ কোথায়, সে রায় এ লেখা দেয় না। আর এসব ব্যাখ্যার কোনোটিই আগুনকে হালকা করে দেখায় না। যে পাঠক ভয় পাচ্ছেন, তিনি শুরু করতে পারেন সেই শব্দটি দিয়ে, যা দুই পক্ষই মেনেছে: তওবা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many in the Garden, One Here",
+          "bn": "জান্নাতে অনেকে, এখানে একা"
+        },
+        "p": [
+          {
+            "en": "Set the two verses side by side and a small difference shows. 4:13 says khalidina, abiding, in the plural; 4:14 says khalidan, in the singular. Grammar allows both, ar-Razi explains, since man, whoever, is single in form and many in meaning. Why each in its place? Abu as-Su'ud suggests that staying in the home of reward together brings more companionship, while staying in the home of punishment alone deepens the desolation. Al-Biqa'i too ties the singular to loneliness. Al-Alusi and Tantawi add another reason: the obedient may intercede and bring others in with them, and the disobedient bring no one.",
+            "bn": "দুই আয়াত পাশাপাশি রাখলে ছোট্ট একটা পার্থক্য চোখে পড়ে। ৪:১৩ আয়াতে খালিদীনা, বহুবচন। ৪:১৪ আয়াতে খালিদান, একবচন। রাযী বোঝান, ব্যাকরণে দুটোই চলে, কারণ 'মান' অর্থাৎ 'যে' শব্দটা রূপে একজন, অর্থে অনেক। তাহলে কোথাও একটা, কোথাও আরেকটা কেন? আবুস সুঊদের ভাবনা: পুরস্কারের ঘরে সবাই মিলে থাকায় আপনজনের সঙ্গ বেশি, আর শাস্তির ঘরে একা থাকায় নিঃসঙ্গতা আরও গভীর। বিকাঈও একবচনকে একাকিত্বের সঙ্গে জোড়েন। আলূসী ও তানতাবী আরেকটা কারণ যোগ করেন: অনুগতরা সুপারিশ করে অন্যকে সঙ্গে নিয়ে ঢুকতে পারে, নাফরমান কাউকে সঙ্গে আনে না।"
+          },
+          {
+            "en": "An observation of this article's own: in the text of the Qur'an this singular, khalidan fiha, occurs only here, in 4:93 and in 9:63, each time about the Fire. It is no fixed rule, for 72:23 also says whoever disobeys Allah and His Messenger, and there the abiding is plural. So the commentators' reasons are best held as reflections on this pair of verses. A person who pushes the family aside to keep an estate may, in the end, be left with it alone. That last thought is ours as well.",
+            "bn": "একটি পর্যবেক্ষণ এ লেখার নিজের। কুরআনে একবচনে 'খালিদান ফীহা' এসেছে কেবল এখানে, ৪:৯৩ আয়াতে আর ৯:৬৩ আয়াতে, প্রতিবারই আগুনের প্রসঙ্গে। তবে এটা বাঁধা নিয়ম নয়। ৭২:২৩ আয়াতেও আছে, যে আল্লাহ ও তাঁর রাসূলের নাফরমানি করে, অথচ সেখানে থাকার কথাটা বহুবচনে। তাই মুফাসসিরদের দেওয়া কারণগুলো এই দুই আয়াতের জোড়া নিয়ে তাঁদের ভাবনা হিসেবেই নেওয়া ভালো। সম্পত্তি আঁকড়ে রাখতে যে মানুষ পরিবারকে সরিয়ে দেয়, শেষে হয়তো সম্পত্তিটা নিয়ে সে একাই পড়ে থাকে। এই শেষ ভাবনাটিও আমাদের নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They Belittled, So Humiliation",
+          "bn": "ছোট করার জবাব অপমান"
+        },
+        "p": [
+          {
+            "en": "The last word is muhin. At-Tabari glosses it as abasing and disgracing the one punished by it. Why this adjective, here? Al-Biqa'i answers: their keeping women and children from inheritance was a way of belittling them, so the verse is sealed with a humiliating punishment. Ibn Kathir reaches the same word from the wrongdoer's side. Such conduct comes only from discontent with what Allah divided and judged, he says, and so it is repaid with humiliation. A widow told to be grateful for scraps can, we would add, hear her dignity being defended in that word.",
+            "bn": "শেষ শব্দটা মুহীন। তাবারীর ব্যাখ্যায়, এমন শাস্তি যা ভোগকারীকে হেয় করে, লাঞ্ছিত করে। কিন্তু এখানে এই বিশেষণ কেন? বিকাঈর উত্তর: নারী ও শিশুদের মিরাস থেকে বঞ্চিত করা ছিল তাদের তুচ্ছ করা, তাই আয়াতের শেষে মোহর পড়ল অপমানকর শাস্তির। ইবন কাসীর একই শব্দে পৌঁছান অন্যায়কারীর দিক থেকে। তাঁর কথায়, এমন আচরণ আসে কেবল আল্লাহর বণ্টন ও ফয়সালায় অসন্তুষ্টি থেকে, তাই এর বদলা অপমান। আমরা যোগ করব, যে বিধবাকে বলা হয়েছে সামান্য যা পেয়েছেন তাতেই খুশি থাকুন, তিনি এ শব্দে শুনতে পারেন তাঁর মর্যাদার পক্ষে কথা বলা হচ্ছে।"
+          },
+          {
+            "en": "Others explain why shame is added to fire. Abu Hayyan says hardship may trouble people little until humiliation joins it. Ibn 'Ashur recalls an old proverb, the Fire and not disgrace, since the Arabs refused to be demeaned and might dread it more than burning. He first offers another possibility, that the verse lists two outcomes for two kinds of disobedience, one bringing the abiding and one the humiliation. Abu as-Su'ud hears two pains, of the body and of the spirit. On why a punishment that cleanses a believer is not called muhin, see 2:90.",
+            "bn": "আগুনের সঙ্গে লাঞ্ছনা যোগ হলো কেন, অন্যরা তা ব্যাখ্যা করেন। আবু হাইয়ান বলেন, কষ্টকে মানুষ অনেক সময় গায়ে মাখে না, যতক্ষণ না তার সঙ্গে অপমান মেশে। ইবন আশূর পুরোনো এক প্রবাদ মনে করান: আগুন সই, কলঙ্ক নয়। আরবরা হেয় হওয়া সইত না, আগুনের চেয়েও হয়তো তাকে বেশি ভয় পেত। এর আগে তিনি আরেকটা সম্ভাবনা রাখেন: দুই ধরনের নাফরমানির দুই পরিণতি বলা হয়েছে, একটিতে খুলূদ, অন্যটিতে অপমান। আবুস সুঊদ শোনেন দুই রকম যন্ত্রণা, দেহের আর মনের। যে শাস্তি মুমিনকে পবিত্র করে, তাকে কেন মুহীন বলা হয় না, তা আছে ২:৯০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Pen in a Dying Hand",
+          "bn": "মৃত্যুশয্যায় হাতে কলম"
+        },
+        "p": [
+          {
+            "en": "The line can be crossed before anyone has died. Ibn Abi Hatim records that Ibn 'Abbas (RA) said harm in a bequest is among the major sins, and then recited this verse, whoever disobeys Allah and His Messenger; in a second report he says simply that it is about the bequest. 4:12 already carries his first sentence and explains what such harm looks like. The report from Abu Hurayra (RA) on an unjust will, which Ibn Kathir places here, is weighed at 4:13, and nothing is built on it.",
+            "bn": "কেউ মারা যাওয়ার আগেও এ সীমা পেরোনো যায়। ইবন আবী হাতিমের বর্ণনায় ইবন আব্বাস (রাঃ) বলেছেন, ওসিয়তে ক্ষতি করা কবীরা গুনাহের একটি। তারপর তিনি এই আয়াতটিই পড়েছেন: যে আল্লাহ ও তাঁর রাসূলের নাফরমানি করে। আরেক বর্ণনায় তিনি শুধু বলেন, এ কথা ওসিয়ত নিয়ে। তাঁর প্রথম কথাটি ৪:১২ আয়াতের আলোচনায় আগেই এসেছে, এমন ক্ষতি কেমন হয় তাও সেখানে আছে। অন্যায় ওসিয়ত নিয়ে আবু হুরায়রা (রাঃ)-এর যে বর্ণনা ইবন কাসীর এখানে আনেন, তার মান নিয়ে কথা হয়েছে ৪:১৩ আয়াতে। এর উপর কিছু দাঁড় করানো হচ্ছে না।"
+          },
+          {
+            "en": "Al-Alusi looks at the placing. Ending the verses of inheritance with this one, he says, points to how weighty the matter is, and to the need for caution, careful checking and no injustice in it. That list suits the day the papers come out. This article gives no ruling on any estate. The shares, the debts and the will in a real case belong with a qualified scholar.",
+            "bn": "আলূসী নজর দেন আয়াতটির জায়গার দিকে। তাঁর মতে, মিরাসের আয়াতগুলো এই একটি আয়াত দিয়ে শেষ করার মধ্যে ইশারা আছে বিষয়টা কত ভারী, আর এতে সাবধানতা, ভালো করে যাচাই আর জুলুম না করা কত জরুরি। যেদিন দলিলপত্র নিয়ে সবাই বসবে, সেদিনের জন্য এ কথাগুলোই ভালো তালিকা। এ লেখা কোনো সম্পত্তি নিয়ে ফতোয়া দেয় না। বাস্তব ক্ষেত্রে অংশ, ঋণ আর ওসিয়তের হিসাব নিয়ে যেতে হবে যোগ্য আলেমের কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Withheld From You, or By You",
+          "bn": "বঞ্চিত আপনি, নাকি বঞ্চনাকারী"
+        },
+        "p": [
+          {
+            "en": "What follows is this article's own counsel, drawn from the readings above. If your share was kept from you, asking for it is not greed; Allah Himself named it. You may pursue it, or freely let it go, but no one should press you into silence, and your worth was never the figure on the paper. Bring in someone fair whom you trust, and a scholar who knows the calculation. Leave the verse out of the argument as a weapon: telling a brother that he is bound for the Fire claims a knowledge that belongs to Allah.",
+            "bn": "এবারের কথাগুলো এ লেখার নিজের পরামর্শ, উপরের ব্যাখ্যাগুলো থেকে নেওয়া। আপনার অংশ যদি কেউ আটকে রেখে থাকে, তা চাওয়া লোভ নয়। অংশটা ঠিক করে দিয়েছেন আল্লাহ নিজেই। আপনি দাবি করতে পারেন, চাইলে খুশিমনে ছেড়েও দিতে পারেন। তবে আপনাকে চাপ দিয়ে চুপ করানো কারও উচিত নয়। কোনো অবস্থাতেই কাগজে লেখা অঙ্কটা আপনার দাম নয়। যাঁকে ভরসা করেন এমন ন্যায়পরায়ণ কাউকে সঙ্গে নিন, আর হিসাব জানেন এমন আলেমকে। ঝগড়ায় এ আয়াতকে অস্ত্র বানাবেন না। ভাইকে জাহান্নামি বলে দেওয়া মানে এমন জ্ঞান দাবি করা, যা কেবল আল্লাহর।"
+          },
+          {
+            "en": "If you are the one who kept it, turn to Allah, work out what was due, return it, and ask the person's pardon. In a general narration in al-Bukhari (2449), quoted in full at 2:123, the Prophet ﷺ tells whoever has wronged another to seek that person's pardon before a Day when there will be no money to settle with. Years may have passed; at 4:17 some early voices call everything before death near enough to repent. An heir who has died may have heirs of their own, so ask before assuming it is too late. The verse warns now because now is when a share can still change hands.",
+            "bn": "আর আটকে রাখা মানুষটি যদি আপনি হন, তবে আল্লাহর দিকে ফিরুন, কার কত পাওনা ছিল হিসাব করুন, ফেরত দিন, আর তার কাছে মাফ চান। বুখারীর একটি সাধারণ বর্ণনায় (২৪৪৯), যার পুরো ভাষ্য ২:১২৩ আয়াতের আলোচনায় আছে, নবী ﷺ বলেন: কেউ কারও উপর জুলুম করে থাকলে সে যেন তার কাছে মাফ চেয়ে নেয় সেই দিনের আগে, যেদিন মেটানোর মতো টাকা থাকবে না। হয়তো বহু বছর কেটে গেছে। তবু ৪:১৭ আয়াতের আলোচনায় পূর্বসূরিদের কারও কারও কথা আছে, যাঁদের মতে মৃত্যুর আগের সবটুকু সময়ই তওবার জন্য কাছের সময়। যে ওয়ারিশ মারা গেছেন, তাঁরও ওয়ারিশ থাকতে পারে। তাই দেরি হয়ে গেছে ধরে নেওয়ার আগে জিজ্ঞেস করুন। আয়াত আজ সতর্ক করছে, কারণ অংশটা আজও হাতবদল হতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "4:15-16": {
     "sections": [
       {

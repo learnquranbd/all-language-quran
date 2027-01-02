@@ -82895,6 +82895,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold on to the share of Allah's Book you have been given: act on it, do not trade it for money or standing, and never wish anyone to lose the way with you.",
     "lessonBn": "আল্লাহর কিতাবের যেটুকু আপনি পেয়েছেন তা আঁকড়ে ধরুন: সে অনুযায়ী আমল করুন, টাকা বা সম্মানের বদলে তা বিকিয়ে দেবেন না, আর কেউ আপনার সঙ্গে পথ হারাক তা কখনো চাইবেন না।"
+  },
+  "4:14": {
+    "reflectionEn": "The shares have been named, and the promise given to whoever keeps them. Now one short verse looks at the person who steps over the line: the relative who decides that a daughter needs less, that a widow will not ask, that a child need not be told. It speaks of Fire, and then of humiliation, as if the small shame put on a weak heir had been seen all along. If your share was kept from you, this verse says your right was never a small matter with Allah. If you are the one who kept it, the warning has reached you while you can still act. A number can be corrected and a share can be returned. Whose portion is still sitting among my things?",
+    "reflectionBn": "কার কত অংশ, তা বলা হয়ে গেছে। যে মেনে চলবে, তার জন্য সুসংবাদও এসে গেছে। এবার ছোট্ট এক আয়াত তাকায় সেই মানুষটির দিকে, যে দাগ পেরিয়ে যায়। সে ঠিক করে নেয়, মেয়ের অত দরকার নেই, বিধবা তো চাইবে না, বাচ্চাটাকে না জানালেও চলে। আয়াত আগুনের কথা বলে, তারপর অপমানের কথা। দুর্বল ওয়ারিশকে যে ছোট করা হয়েছিল, তা যেন শুরু থেকেই দেখা হচ্ছিল। আপনার অংশ যদি কেউ আটকে রেখে থাকে, এ আয়াত বলছে, আল্লাহর কাছে আপনার হক কখনো তুচ্ছ ছিল না। আর আটকে রাখা মানুষটি যদি আপনি হন, তবে সতর্কবার্তা পৌঁছেছে এমন সময়ে, যখন এখনো কিছু করা যায়। হিসাব শুধরানো যায়, অংশ ফেরত দেওয়া যায়। কার পাওনা এখনো আমার জিনিসপত্রের মধ্যে পড়ে আছে?",
+    "pointsEn": [
+      "Is there an estate in my family that was divided by habit or pressure, and have I ever asked how it was done?",
+      "When a rule of Allah costs me money, do I admit that I am falling short, or do I start explaining why the rule should not apply?",
+      "Who in my family would be too shy to ask for a share, and what have I done to make asking easier?",
+      "If something in my house belongs by right to another heir, what is the first step I can take this week to return it?",
+      "When I was wronged over money, did I let it convince me that I was worth less?"
+    ],
+    "pointsBn": [
+      "আমাদের পরিবারে কি এমন কোনো সম্পত্তি আছে, যা অভ্যাস বা চাপের মুখে ভাগ হয়েছিল? কীভাবে হয়েছিল, কখনো কি জানতে চেয়েছি?",
+      "আল্লাহর কোনো বিধান মানতে গেলে যখন টাকা হাতছাড়া হয়, আমি কি নিজের ঘাটতি মেনে নিই, নাকি বিধানটা কেন আমার বেলায় খাটে না তার ব্যাখ্যা খুঁজি?",
+      "পরিবারের কে নিজের অংশ চাইতে লজ্জা পাবে? তার চাওয়াটা সহজ করতে আমি কী করেছি?",
+      "আমার ঘরের কোনো জিনিস যদি আসলে অন্য ওয়ারিশের হয়, তা ফেরাতে এ সপ্তাহে প্রথম কোন কাজটা করতে পারি?",
+      "সম্পদ নিয়ে যখন আমার উপর অন্যায় হয়েছে, তখন কি আমি মেনে নিয়েছিলাম যে আমার দামই কম?"
+    ],
+    "lessonEn": "Never shrink another heir's share or make them feel small for asking; if you have, put it right while you can, for Allah Himself drew these lines.",
+    "lessonBn": "কোনো ওয়ারিশের অংশ কমাবেন না, চাইলে তাকে ছোটও করবেন না। করে থাকলে সময় থাকতে শুধরে নিন, কারণ এ সীমা আল্লাহ নিজেই টেনেছেন।"
   }
 };
 
