@@ -79281,6 +79281,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Being forgiven does not prove that nothing was at stake: guard the sight you were given back, and never reckon yourself beyond being tested.",
     "lessonBn": "মাফ পাওয়া মানে এ নয় যে ব্যাপারটা তুচ্ছ ছিল। ফিরে পাওয়া দৃষ্টিটুকু আগলে রাখুন, আর নিজেকে কখনো পরীক্ষার ঊর্ধ্বে ভাববেন না।"
+  },
+  "13:25": {
+    "reflectionEn": "A few lines earlier the surah drew people who keep their covenant with Allah and hold close those He told them to hold close. Angels come in to greet them from every gate. Now the same words return, turned over. What was kept is broken. What was joined is cut. What spreads is harm. At the end there is no greeting, only distance from mercy and a home that grieves. It would be easy to hear this and think of someone else. But the verse names acts, not faces, and acts begin small: a promise to Allah let slip, a brother's call never returned. Which thread am I pulling loose today, while I can still tie it again?",
+    "reflectionBn": "কয়েক আয়াত আগে সূরাটি এমন মানুষের ছবি এঁকেছে, যারা আল্লাহর সঙ্গে করা অঙ্গীকার রাখে, আর যাদের কাছে রাখতে বলা হয়েছে তাদের কাছে রাখে। প্রতিটি দরজা দিয়ে ফেরেশতারা এসে তাদের সালাম জানান। এবার সেই কথাগুলোই ফিরে আসে উল্টো হয়ে। যা রাখার কথা ছিল, তা ভাঙা। যা জোড়ার কথা ছিল, তা কাটা। ছড়ায় শুধু ক্ষতি। শেষে কোনো সালাম নেই, আছে রহমত থেকে দূরত্ব আর কষ্টের এক ঘর। শুনে অন্য কারও কথা ভাবা খুব সহজ। কিন্তু আয়াত কাজের নাম নিয়েছে, কারও মুখের নয়। আর কাজ শুরু হয় ছোট থেকে: আল্লাহকে দেওয়া কোনো কথা ভুলে যাওয়া, ভাইয়ের ফোনের জবাব না দেওয়া। আজ আমি কোন সুতোটা টেনে আলগা করছি, যা এখনো আবার বেঁধে নেওয়া যায়?",
+    "pointsEn": [
+      "What did I once promise Allah, in fear or in gratitude, that I have quietly stopped keeping?",
+      "Which relative have I let go of by simply doing nothing, and what would one small step back towards them look like?",
+      "Whose right am I holding back while telling myself that no harm is being done?",
+      "When a broken promise of mine spreads, who else ends up paying for it?",
+      "Do I read warnings like this one to measure myself, or to label somebody else?"
+    ],
+    "pointsBn": [
+      "ভয়ে বা কৃতজ্ঞতায় আল্লাহকে একদিন কী কথা দিয়েছিলাম, যা চুপচাপ রাখা ছেড়ে দিয়েছি?",
+      "কিছু না করেই কোন আত্মীয়কে আমি দূরে সরে যেতে দিয়েছি? তাঁর দিকে ছোট এক পা ফেরা মানে কী হতে পারে?",
+      "কারও তো ক্ষতি হচ্ছে না, এ কথা নিজেকে বুঝিয়ে আমি কার হক আটকে রেখেছি?",
+      "আমার ভাঙা কথার জের যখন ছড়ায়, তার দাম আর কাকে কাকে দিতে হয়?",
+      "এমন সতর্কবাণী আমি কি নিজেকে মাপতে পড়ি, নাকি অন্য কারও গায়ে নাম সেঁটে দিতে?"
+    ],
+    "lessonEn": "Keep your word to Allah and mend one tie you have let go, before a small break grows into harm that reaches others.",
+    "lessonBn": "আল্লাহকে দেওয়া কথা রাখুন, আর ছেড়ে দেওয়া একটা সম্পর্ক জোড়া দিন, ছোট ভাঙন বড় হয়ে অন্যদের ক্ষতি করার আগেই।"
   }
 };
 

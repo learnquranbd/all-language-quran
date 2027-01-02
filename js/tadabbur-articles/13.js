@@ -3027,6 +3027,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "13:25": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Same Words, Turned Over",
+          "bn": "একই কথা, উল্টো পিঠে"
+        },
+        "p": [
+          {
+            "en": "Wa-alladhina yanqudun 'ahd Allah min ba'di mithaqih: and those who break the covenant of Allah after its firm making. This second portrait borrows its words from the first. In 13:20 they fulfil the covenant of Allah and do not break the pledge; here they break it. In 13:21 they join ma amara Allahu bihi an yusal, what Allah ordered to be joined; here they cut it, in the same phrase word for word. Al-Qurtubi explains the placing: having mentioned those who keep His covenant and what is theirs, He mentioned their opposite.",
+            "bn": "ওয়াল্লাযীনা ইয়ানকুদূনা আহদাল্লাহি মিন বা'দি মীসাকিহ: আর যারা আল্লাহর অঙ্গীকার পাকা করার পর তা ভেঙে ফেলে। এখানে শুরু হলো দ্বিতীয় ছবি, আর তার শব্দগুলো ধার নেওয়া প্রথম ছবি থেকে। ১৩:২০ আয়াতে তারা আল্লাহর অঙ্গীকার পূর্ণ করে, প্রতিশ্রুতি ভাঙে না। এখানে তারা তা ভাঙে। ১৩:২১ আয়াতে তারা জুড়ে রাখে মা আমারাল্লাহু বিহী আন ইউসাল, আল্লাহ যা জুড়ে রাখতে বলেছেন। এখানে হুবহু সেই কথাটাই এসেছে, কিন্তু তারা তা কাটে। কুরতুবী এই বিন্যাসের কারণ বলে দেন: যারা অঙ্গীকার রাখে তাদের কথা ও তাদের প্রাপ্য বলার পর তিনি তাদের বিপরীত দলের কথা বললেন।"
+          },
+          {
+            "en": "This, says Ibn Kathir, is the condition of the wretched, with their traits and where they end up in the Hereafter. Their end runs opposite to the believers' end, just as their traits ran opposite in this life. The three acts also stand in 2:27, where the sentence closes with loss rather than a curse. The reflection on 2:27 sets out the wider debate over which covenant is meant; this page keeps to what the commentaries say here.",
+            "bn": "ইবন কাসীরের কথায়, এ হলো হতভাগাদের অবস্থা, তাদের স্বভাব আর আখেরাতে তাদের পরিণতি। মুমিনরা যেখানে পৌঁছান, এরা পৌঁছায় তার উল্টো জায়গায়, ঠিক যেমন দুনিয়াতে এদের স্বভাব ছিল তাঁদের স্বভাবের উল্টো। কাজ তিনটি ২:২৭ আয়াতেও আছে, তবে সেখানে বাক্য শেষ হয়েছে ক্ষতির কথায়, লানতে নয়। কোন অঙ্গীকার বোঝানো হয়েছে তা নিয়ে বড় আলোচনাটা আছে ২:২৭ আয়াতের আলোচনায়। এই পাতা থাকছে তাফসীরগুলো এ আয়াতে যা বলেছে তা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Tied This Knot",
+          "bn": "গিঁটটা বাঁধল কে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains the breaking by conduct: going against Allah's command and acting in disobedience to Him. Al-Muyassar names the heart of the covenant, singling Allah out in worship. Ma'arif al-Qur'an begins there too, with the pledge all spirits gave about His lordship and oneness, which disbelievers and polytheists broke when they took other objects of worship. Then it widens: the words la ilaha illa Allah are themselves a great pledge, and under them fall all the rules taught by Allah and His Messenger ﷺ. Departing from a binding command is a breach of that trust.",
+            "bn": "তাবারী অঙ্গীকার ভাঙাকে বোঝান আচরণ দিয়ে: আল্লাহর আদেশের বিরুদ্ধে যাওয়া আর তাঁর নাফরমানির কাজ করা। মুয়াসসার অঙ্গীকারের মূল কথাটা বলে: ইবাদতে আল্লাহকে এক রাখা। মাআরিফুল কুরআনও সেখান থেকেই শুরু করে। সব রূহ আল্লাহর রব হওয়া ও একত্ব নিয়ে যে কথা দিয়েছিল, কাফির ও মুশরিকরা অন্য কিছুর ইবাদত ধরে তা ভেঙেছে। এরপর পরিধি বাড়ে: লা ইলাহা ইল্লাল্লাহ কথাটাই এক বড় অঙ্গীকার, আর আল্লাহ ও তাঁর রাসূল ﷺ যত বিধান শিখিয়েছেন সবই তার ভেতরে। অবশ্যপালনীয় কোনো আদেশ থেকে সরে যাওয়া তাই সেই আমানতের খেলাফ।"
+          },
+          {
+            "en": "Min ba'di mithaqih, after its firm making, raises a quieter question: who made it firm? At-Tabari says they did. It is after they had bound themselves to Allah to act on what He charged them with, and al-Muyassar agrees that they had confirmed it upon themselves. As-Sa'di looks from the other side: it is after Allah had confirmed it upon them at the hands of His messengers, and pressed it on them strongly. Read together, they describe a knot pulled tight from both ends, by the One who asked and by those who agreed.",
+            "bn": "মিন বা'দি মীসাকিহ, পাকা করার পর। এতে একটা নীরব প্রশ্ন আছে: পাকা করল কে? তাবারী বলেন, তারা নিজেরাই। আল্লাহ যে দায়িত্ব দিয়েছেন তা পালন করবে বলে তারা তাঁর কাছে নিজেদের বেঁধে ফেলেছিল, তারপর ভেঙেছে। মুয়াসসারও বলে, তারা নিজেদের উপর তা পাকা করে নিয়েছিল। সা'দী দেখেন অন্য দিক থেকে: আল্লাহ তাঁর রাসূলদের হাতে তাদের উপর তা পাকা করেছিলেন, জোর দিয়ে চাপিয়েছিলেন। একসঙ্গে পড়লে মনে হয়, গিঁটটা টানা হয়েছে দুই দিক থেকে: যিনি চেয়েছেন তাঁর দিক থেকে, আর যারা রাজি হয়েছে তাদের দিক থেকে।"
+          },
+          {
+            "en": "As-Sa'di then describes their answer: not compliance and surrender, but turning away and falling short. Al-Qurtubi says that breaking the pledge is leaving what it commands, and adds a second view, introduced with qila, it is said: it is neglecting their minds, not using them to reflect so as to come to know Allah. That view puts the first break inside a person, before any visible act, and it sits well beside 13:19, where only people of understanding take heed.",
+            "bn": "তারা কীভাবে সাড়া দিল, সা'দী তা-ও বলেন। মেনে নেওয়া আর আত্মসমর্পণ দিয়ে নয়, তারা অঙ্গীকারের জবাব দিয়েছে মুখ ফিরিয়ে আর ঘাটতি রেখে। কুরতুবীর কথায়, প্রতিশ্রুতি ভাঙা মানে তার আদেশ ছেড়ে দেওয়া। সঙ্গে 'কীলা', অর্থাৎ 'বলা হয়', বলে তিনি আরেকটি মত আনেন: নিজেদের বুদ্ধিকে অবহেলা করা, আল্লাহকে চেনার জন্য তা দিয়ে চিন্তা না করা। এই মতে প্রথম ভাঙনটা ঘটে মানুষের ভেতরে, চোখে পড়ার মতো কোনো কাজের আগেই। ১৩:১৯ আয়াতের সঙ্গে কথাটা ভালো মেলে, যেখানে উপদেশ নেয় কেবল বুদ্ধিমানরা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kin, Prophets and Every Right",
+          "bn": "আত্মীয়, নবীগণ আর সব হক"
+        },
+        "p": [
+          {
+            "en": "Wa-yaqta'una ma amara Allahu bihi an yusal: and they cut what Allah ordered to be joined. The verse does not name the thing cut, and the commentators fill it differently. At-Tabari says it is the rahm, the kinship Allah commanded them to join. Al-Baghawi puts another reading first: they believe in some of the prophets and deny others; then, as a second view, they cut kinship. Al-Qurtubi sets the two side by side without choosing, ties of kinship and faith in all the prophets. Al-Muyassar says ties of kinship and other things besides.",
+            "bn": "ওয়া ইয়াকতাঊনা মা আমারাল্লাহু বিহী আন ইউসাল: আর আল্লাহ যা জুড়ে রাখতে বলেছেন, তারা তা কাটে। কী কাটা হলো, আয়াত তার নাম নেয়নি, আর তাফসীরকারেরা জায়গাটা ভরেন ভিন্নভাবে। তাবারী বলেন, এ হলো রেহেম, যে আত্মীয়তা জুড়ে রাখার আদেশ আল্লাহ তাদের দিয়েছেন। বাগাভী আগে আনেন অন্য ব্যাখ্যা: তারা কোনো নবীকে মানে, কোনো নবীকে অস্বীকার করে। আত্মীয়তা কাটার কথা আসে তাঁর দ্বিতীয় মত হিসেবে। কুরতুবী বাছাই না করে দুটি পাশাপাশি রাখেন: আত্মীয়তা, আর সব নবীর উপর ঈমান। মুয়াসসার বলে আত্মীয়তার সম্পর্ক এবং আরও অন্য কিছু।"
+          },
+          {
+            "en": "As-Sa'di starts higher. They did not join what lies between them and their Lord by faith and good deeds, nor did they join their kin, nor discharge people's rights. Every item on his list is something left undone. Ma'arif al-Qur'an likewise begins with the bond to Allah and His Messenger ﷺ, which is cut by going against their commands, and then counts the people whose rights are owed: mother, father, brother, sister, neighbour. Cutting, on this account, need not be a quarrel. A right that is never paid and a visit that is never made can do it in silence.",
+            "bn": "সা'দী শুরু করেন আরও উপর থেকে। ঈমান আর নেক আমল দিয়ে তারা নিজেদের ও রবের মাঝের সম্পর্ক জোড়েনি, আত্মীয়তাও জোড়েনি, মানুষের হকও আদায় করেনি। তাঁর তালিকার প্রতিটি জিনিসই না-করা কাজ। মাআরিফুল কুরআনও প্রথমে আনে আল্লাহ ও তাঁর রাসূল ﷺ-এর সঙ্গে সম্পর্ক, যা কাটে তাঁদের আদেশের বিরুদ্ধে গেলে। তারপর গোনে যাদের হক পাওনা: মা, বাবা, ভাই, বোন, প্রতিবেশী। এই হিসাবে সম্পর্ক কাটতে ঝগড়া লাগে না। যে হক কোনোদিন দেওয়া হলো না, যে বাড়িতে কোনোদিন যাওয়া হলো না, নিঃশব্দে তাতেই সম্পর্ক কেটে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Two Breaks Let Loose",
+          "bn": "দুই ভাঙন থেকে যা ছড়ায়"
+        },
+        "p": [
+          {
+            "en": "Wa-yufsiduna fi al-ard: and they spread corruption on earth. At-Tabari explains their corruption as acting in disobedience to Allah, and al-Baghawi and al-Muyassar say the same. Al-Qurtubi has disbelief and the committing of sins. As-Sa'di lists the same pair, then adds barring others from the path of Allah and wanting that path to be crooked. His addition shows the damage reaching others who were trying to walk straight.",
+            "bn": "ওয়া ইউফসিদূনা ফিল আরদ: আর তারা যমীনে ফাসাদ ছড়ায়। তাবারীর ব্যাখ্যায় তাদের ফাসাদ হলো আল্লাহর নাফরমানির কাজ করা। বাগাভী ও মুয়াসসারও তা-ই বলেন। কুরতুবী বলেন কুফর ও গুনাহে জড়ানোর কথা। সা'দী এ দুটির সঙ্গে আরও যোগ করেন আল্লাহর পথ থেকে অন্যদের আটকানো আর সেই পথকে বাঁকা দেখতে চাওয়া। তাঁর বাড়তি কথাটা দেখায়, ক্ষতিটা গিয়ে লাগে সেই মানুষদের গায়েও যারা সোজা পথে হাঁটতে চাইছিল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an asks how the three traits relate, and answers that the third is really the outcome of the first two. People who disregard the pledges they give, whether to Allah or to His servants, and who take no account of anyone's rights or relationships, will plainly cause others pain and loss. It can go as far as mutual fighting and killing, and that, it says, is the worst corruption they inflict on this earth. So the verse can be read as a sequence: a word broken, then a bond, then the peace of everyone living nearby.",
+            "bn": "তিনটি স্বভাবের পরস্পর সম্পর্ক কী, মাআরিফুল কুরআন তা নিয়ে কথা বলে। তার উত্তর: তৃতীয়টি আসলে প্রথম দুটির ফল। যারা আল্লাহকে বা তাঁর বান্দাদের দেওয়া কথার তোয়াক্কা করে না, কারও হক বা সম্পর্কের হিসাব রাখে না, তাদের হাতে অন্যেরা কষ্ট পাবে, লোকসান গুনবে, এটা জানা কথা। ব্যাপারটা পরস্পর মারামারি আর খুনোখুনি পর্যন্ত গড়াতে পারে। যমীনে তাদের ছড়ানো সবচেয়ে খারাপ ফাসাদ সেটাই। আয়াতটা তাই ধাপে ধাপেও পড়া যায়: আগে ভাঙে কথা, তারপর সম্পর্ক, তারপর আশপাশের সবার শান্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn 'Abbas Names Three Sins",
+          "bn": "ইবন আব্বাসের গোনা তিন গুনাহ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reports with his chain a saying of Ibn 'Abbas (RA) that rests partly on this verse. The gravest of the major sins, he said, is associating partners with Allah, and he recited 22:31, where whoever does so is as though he had fallen from the sky and the birds had snatched him away. To it he joined breaking the covenant and cutting kinship, because Allah says: theirs is the curse, and theirs the evil home. He glossed that last phrase as the evil outcome. At-Tabari gives this as Ibn 'Abbas's own words, not a saying of the Prophet ﷺ, and adds no grading.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর একটি কথা তাবারী নিজের সনদে এনেছেন, যার একটা ভিত্তি এই আয়াত। তিনি বলেন, কবীরা গুনাহের মধ্যে সবচেয়ে বড় আল্লাহর সঙ্গে শরিক করা। প্রমাণ হিসেবে তিনি পড়েন ২২:৩১: যে তা করে, সে যেন আসমান থেকে পড়ে গেল আর পাখি তাকে ছোঁ মেরে নিয়ে গেল। এর সঙ্গে তিনি জুড়ে দেন অঙ্গীকার ভাঙা ও আত্মীয়তা কাটাকে, কারণ আল্লাহ বলেন: তাদের জন্য লানত, আর তাদের জন্য মন্দ ঘর। শেষ কথাটির অর্থ তিনি করেন মন্দ পরিণতি। তাবারী এটি এনেছেন ইবন আব্বাসের নিজের কথা হিসেবে, নবী ﷺ-এর বাণী হিসেবে নয়। সনদের মান নিয়ে তিনি কিছু বলেননি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an closes its notes on the passage with a similar inference: breaking pledges and severing the bonds of kinship bring on the divine curse and the evil abode. Two failures that many people would call private are set in one sentence with corruption across the earth, and Ibn 'Abbas (RA) set them in one breath with the sin he called the gravest.",
+            "bn": "এ অংশের আলোচনা মাআরিফুল কুরআন শেষ করে কাছাকাছি এক সিদ্ধান্তে: কথা দিয়ে ভাঙা আর আত্মীয়তার বন্ধন কাটা আল্লাহর লানত ও মন্দ আবাস ডেকে আনে। অনেকে যে দুটি ত্রুটিকে একান্ত ব্যক্তিগত ভাবেন, এ আয়াতে তা এক বাক্যে বসেছে যমীনজুড়ে ফাসাদের সঙ্গে। আর ইবন আব্বাস (রাঃ) যে গুনাহকে সবচেয়ে বড় বলেছেন, তার সঙ্গে একই নিঃশ্বাসে এ দুটির নাম নিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Described by Acts, Not Names",
+          "bn": "নাম নয়, কাজের বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi says of the covenant-breakers: this is about the disbelievers. Ibn Kathir turns to the hypocrites. Beside the verse he sets the hadith of the hypocrite's three signs, with another narration that adds betraying a covenant and quarrelling without restraint; the first stands in the reflection on 63:1, and a fuller hadith of four traits under 13:20. He closes with Abu al-'Aliyah's six traits of the hypocrites, told in the reflection on 2:27.",
+            "bn": "অঙ্গীকার ভঙ্গকারীদের নিয়ে বাগাভী বলেন, কথাটা কাফিরদের সম্পর্কে। ইবন কাসীর তাকান মুনাফিকদের দিকে। আয়াতের পাশে তিনি রাখেন মুনাফিকের তিনটি আলামতের হাদীস, সঙ্গে আরেক বর্ণনা, যেখানে যোগ হয়েছে চুক্তি করে বিশ্বাসঘাতকতা আর ঝগড়ায় সীমা ছাড়ানো। প্রথমটির ভাষ্য আছে ৬৩:১ আয়াতের আলোচনায়, আর চারটি স্বভাবের পূর্ণতর হাদীসটি ১৩:২০ আয়াতের আলোচনায়। শেষে তিনি আনেন আবুল আলিয়ার গোনা মুনাফিকদের ছয়টি স্বভাব, যা বলা হয়েছে ২:২৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "At-Tabari and al-Qurtubi also relay that Sa'd ibn Abi Waqqas (RA) applied these words to a group of his own day. That is a Companion's own judgement, not a saying of the Prophet ﷺ. The verse describes what it describes, and it licenses nothing against any living person or community. Nobody may take its curse and pin it on a relative who has stopped calling, a neighbour, or a group he dislikes. A reader can honestly test only himself against it.",
+            "bn": "তাবারী ও কুরতুবী আরও জানান, সা'দ ইবন আবী ওয়াক্কাস (রাঃ) কথাগুলো প্রয়োগ করেছিলেন তাঁর সময়ের এক দলের উপর। সেটা এক সাহাবীর নিজের বিচার, নবী ﷺ-এর বাণী নয়। আয়াত যা বর্ণনা করে তা-ই বর্ণনা করে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। যে আত্মীয় খোঁজ নেওয়া ছেড়ে দিয়েছে, যে প্রতিবেশী বা যে দলকে ভালো লাগে না, তাদের কারও গায়ে এর লানত সেঁটে দেওয়া চলে না। পাঠক সততার সঙ্গে এ দিয়ে যাকে মাপতে পারেন, সে তিনি নিজে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent Far From Mercy",
+          "bn": "রহমত থেকে দূরে"
+        },
+        "p": [
+          {
+            "en": "Ula'ika lahumu al-la'na: for those is the curse. The commentators explain it as a distance. Ibn Kathir: being put far from mercy. Al-Qurtubi: being driven off and removed from mercy. At-Tabari adds a place to it, distance from Allah's mercy and removal from His gardens. As-Sa'di hears other voices in it as well: distance and blame from Allah, from His angels and from His believing servants. Ma'arif al-Qur'an calls being far from His mercy the most punishing of all punishments and the hardest of all hardships.",
+            "bn": "উলাইকা লাহুমুল লা'নাহ: তাদের জন্য আছে লানত। তাফসীরকারেরা একে বোঝান দূরত্ব দিয়ে। ইবন কাসীর: রহমত থেকে দূরে সরিয়ে দেওয়া। কুরতুবী: রহমত থেকে তাড়িয়ে দেওয়া ও দূর করে দেওয়া। তাবারী এর সঙ্গে একটি জায়গার কথাও বলেন: আল্লাহর রহমত থেকে দূরত্ব, আর তাঁর জান্নাতগুলো থেকে সরিয়ে রাখা। সা'দী এতে আরও কণ্ঠ শোনেন: আল্লাহর, তাঁর ফেরেশতাদের ও তাঁর মুমিন বান্দাদের পক্ষ থেকে দূরত্ব ও নিন্দা। মাআরিফুল কুরআন বলে, তাঁর রহমত থেকে দূরে থাকার চেয়ে বড় শাস্তি নেই, কঠিনতর কষ্টও নেই।"
+          },
+          {
+            "en": "Wa-lahum su'u ad-dar: and theirs is the evil of the home. At-Tabari keeps close to the word: what will grieve them in the home of the Hereafter. Ibn Kathir says an evil outcome, with Hell as their refuge, and al-Qurtubi an evil return, which is Hell. As-Sa'di names the blazing Fire with its painful punishment. Al-Baghawi gives the Fire first and then a second view, the evil return, with its reason: what people return to is their homes.",
+            "bn": "ওয়া লাহুম সূউদ দার: আর তাদের জন্য ঘরের মন্দটা। তাবারী শব্দের কাছাকাছি থাকেন: আখেরাতের ঘরে যা তাদের কষ্ট দেবে। ইবন কাসীর বলেন মন্দ পরিণতি, জাহান্নাম যাদের আশ্রয়। কুরতুবী বলেন মন্দ প্রত্যাবর্তন, আর তা জাহান্নাম। সা'দী নাম নেন জ্বলন্ত আগুনের, তার যন্ত্রণাদায়ক আযাবসহ। বাগাভী প্রথমে বলেন আগুন, তারপর দ্বিতীয় মত হিসেবে মন্দ প্রত্যাবর্তন। কারণও বলে দেন: মানুষ ফিরে যায় নিজের ঘরেই।"
+          },
+          {
+            "en": "The word dar ties the two portraits together. In 13:22 it is said of the keepers: ula'ika lahum 'uqba ad-dar, for those is the outcome of the home, and in 13:24 the angels call that outcome excellent. Here the sentence begins the same way, ula'ika lahum, and ends with the same dar, but what stands between has changed. Ma'arif al-Qur'an sets the scenes side by side: angels greeting one people with salam and telling them their blessings came from patience and obedience, and another people far removed from His mercy, with an evil abode waiting.",
+            "bn": "দার শব্দটি দুই ছবিকে এক সুতোয় গাঁথে। ১৩:২২ আয়াতে অঙ্গীকার রক্ষাকারীদের সম্পর্কে বলা হয়েছে: উলাইকা লাহুম উকবাদ দার, তাদের জন্য সেই ঘরের পরিণাম। ১৩:২৪ আয়াতে ফেরেশতারা সেই পরিণামকে বলেন চমৎকার। এখানেও বাক্য শুরু হয় একই উলাইকা লাহুম দিয়ে, শেষ হয় একই দার দিয়ে, কিন্তু মাঝের কথা বদলে গেছে। মাআরিফুল কুরআন দৃশ্য দুটি পাশাপাশি রাখে। একদল মানুষকে ফেরেশতারা সালাম দিচ্ছেন, বলছেন এসব নেয়ামত তাদের সবর ও আনুগত্যের ফল। আরেক দল তাঁর রহমত থেকে বহু দূরে, সামনে মন্দ এক আবাস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Only One Side Holds On",
+          "bn": "যখন ধরে রাখে শুধু একজন"
+        },
+        "p": [
+          {
+            "en": "In a general narration, not on this verse, a person said (Sahih Muslim 2558, from Abu Hurayrah (RA)): \"Allah's Messenger, I have relatives with whom I try, to have close relationship, but they sever (this relation). I treat them well, but they treat me ill. I am sweet to them but they are harsh towards me.\" The Prophet ﷺ answered: \"If it is so as you say, then you in fact throw hot ashes (upon their faces) and there would always remain with you on behalf of Allah (an Angel to support you) who would keep you dominant over them so long as you adhere to this (path of righteousness).\"",
+            "bn": "সহীহ মুসলিমে (২৫৫৮) আবু হুরায়রা (রাঃ) থেকে একটি সাধারণ বর্ণনা আছে, এ আয়াতের সঙ্গে তা যুক্ত নয়। এক ব্যক্তি বলল: \"হে আল্লাহর রাসূল, আমার কিছু আত্মীয় আছে। আমি তাদের সঙ্গে সম্পর্ক জুড়ে রাখি, তারা তা কেটে দেয়। আমি তাদের সঙ্গে ভালো ব্যবহার করি, তারা আমার সঙ্গে মন্দ ব্যবহার করে। আমি তাদের প্রতি সহনশীল থাকি, তারা আমার সঙ্গে রূঢ় আচরণ করে।\" (আমাদের অনুবাদ) নবী ﷺ বললেন: \"তুমি যেমন বললে তেমনই যদি হয়ে থাকো, তবে তুমি যেন তাদের মুখে গরম ছাই দিচ্ছ। আর যতদিন তুমি এর উপর থাকবে, তাদের বিপরীতে আল্লাহর পক্ষ থেকে একজন সাহায্যকারী তোমার সঙ্গে থাকবেই।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The words in brackets are the translator's; the Arabic speaks of a helper from Allah. The man is not told to cut back. Nor is the harm done to him called acceptable, for the burning falls on those who repay him with harshness. This page adds in its own words: a reader who keeps some distance from a relative who harms them is not condemned here. On this passage Ma'arif al-Qur'an cites another report, from Abu Ayyub al-Ansari (RA). In Sahih al-Bukhari's form (5983), a man asked for a deed to bring him into Paradise, and keeping ties of kinship was listed with worshipping Allah alone, prayer and zakah.",
+            "bn": "ইংরেজি অনুবাদে বন্ধনীর কথাগুলো অনুবাদকের। আরবিতে আছে আল্লাহর পক্ষ থেকে একজন সাহায্যকারীর কথা। লোকটিকে পাল্টা সম্পর্ক কাটতে বলা হয়নি। তার সঙ্গে করা অন্যায়কেও মেনে নেওয়ার মতো বলা হয়নি, কারণ ভালোর জবাবে যারা রূঢ়তা দেয়, জ্বালাটা তাদেরই। এই পাতা নিজের ভাষায় একটি কথা যোগ করছে: যে আত্মীয় ক্ষতি করে, তার থেকে যে পাঠক কিছুটা দূরত্ব রাখেন, এখানে তাঁকে দোষী করা হচ্ছে না। এ অংশের আলোচনায় মাআরিফুল কুরআন আবু আইয়ুব আনসারী (রাঃ) থেকে আরেকটি বর্ণনা আনে। সহীহ বুখারীতে (৫৯৮৩) তা যেভাবে এসেছে, এক ব্যক্তি এমন আমলের কথা জানতে চেয়েছিল যা তাকে জান্নাতে নেবে। উত্তরে এক আল্লাহর ইবাদত, নামায ও যাকাতের সঙ্গে একই তালিকায় এসেছে আত্মীয়তার সম্পর্ক রাখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While It Can Be Retied",
+          "bn": "যতক্ষণ আবার বাঁধা যায়"
+        },
+        "p": [
+          {
+            "en": "The commentaries read here say nothing about repentance at this verse, but the surah does not leave the reader at a shut door. Two verses on, 13:27 says that Allah leaves astray whom He wills and guides to Himself whoever turns back. Elsewhere, 3:87 pronounces a curse on people who disbelieved after believing, and 3:89 excepts those who repent after that and put things right, as the reflection on 3:89 sets out. And Ma'arif al-Qur'an, on 13:22, draws a habit from repelling evil with good: if you slip into a sin, repent at once and follow it with an act of obedience.",
+            "bn": "এ আয়াতে তওবা নিয়ে এখানে পড়া তাফসীরগুলো কিছু বলেনি। তবে সূরাটি পাঠককে বন্ধ দরজার সামনে ফেলে রাখে না। দুই আয়াত পরেই ১৩:২৭ বলে, আল্লাহ যাকে চান পথহারা করেন, আর যে ফিরে আসে তাকে নিজের দিকে পথ দেখান। অন্য জায়গায়, ৩:৮৭ আয়াতে লানতের কথা আসে তাদের উপর, যারা ঈমান আনার পর কুফরী করেছে। আর ৩:৮৯ সেখান থেকে বাদ রাখে তাদের, যারা এরপর তওবা করে ও নিজেদের শুধরে নেয়। সেই খোলা পথের কথা আছে ৩:৮৯ আয়াতের আলোচনায়। ১৩:২২ আয়াতে ভালো দিয়ে মন্দ সরানোর কথা থেকে মাআরিফুল কুরআন একটি অভ্যাসও শেখায়: গুনাহ হয়ে গেলে সঙ্গে সঙ্গে তওবা করুন, তারপর কোনো নেক আমলে লেগে যান।"
+          },
+          {
+            "en": "So the verse can be kept as three questions. On the covenant: which command of Allah have I accepted with my tongue and set aside in practice? On the tie: whose right among my parents, brothers, sisters and neighbours has gone unpaid, perhaps with no quarrel at all? On the harm: who else is carrying the cost of what I let go? Each has an answer small enough for today: one prayer on time, one debt returned, one call made first. The knot was tied from both ends, and my end is still in my hand.",
+            "bn": "আয়াতটা তাই তিনটি প্রশ্ন হিসেবে মনে রাখা যায়। অঙ্গীকার নিয়ে: আল্লাহর কোন আদেশ আমি মুখে মেনেছি, কিন্তু কাজে সরিয়ে রেখেছি? সম্পর্ক নিয়ে: মা-বাবা, ভাইবোন আর প্রতিবেশীদের মধ্যে কার হক বাকি পড়ে আছে, হয়তো কোনো ঝগড়া ছাড়াই? ক্ষতি নিয়ে: আমি যা ছেড়ে দিয়েছি, তার দাম আর কে দিচ্ছে? প্রতিটির এমন উত্তর আছে যা আজই দেওয়া যায়: সময়মতো এক ওয়াক্ত নামায, ফেরত দেওয়া একটা ঋণ, নিজে থেকে আগে করা একটা ফোন। গিঁট বাঁধা হয়েছিল দুই দিক থেকে। আমার দিকের মাথাটা এখনো আমার হাতে।"
+          }
+        ]
+      }
+    ]
+  },
   "13:26": {
     "sections": [
       {
