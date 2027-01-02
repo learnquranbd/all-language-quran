@@ -1227,6 +1227,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "87:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words, Two Denials",
+          "bn": "ছয় শব্দে দুটি না"
+        },
+        "p": [
+          {
+            "en": "Thumma la yamutu fiha wa la yahya: then he neither dies in it nor lives. The \"he\" is the most wretched of 87:11, who steps around the reminder, and \"it\" is the greatest Fire of 87:12. The verse describes him, and it licenses nothing against any living person or community. Ibn 'Ashur reads it as a second description hung on the same \"the one who\": he who burns in the greatest Fire, and who then neither dies there nor lives. With it the surah's warning ends. The next words, in 87:14, already speak of success.",
+            "bn": "ছুম্মা লা ইয়ামূতু ফীহা ওয়া লা ইয়াহইয়া: তারপর সে সেখানে মরবেও না, বাঁচবেও না। এই 'সে' হলো ৮৭:১১ আয়াতের সবচেয়ে হতভাগা মানুষটি, যে উপদেশকে পাশ কাটিয়ে যায়। আর 'সেখানে' মানে ৮৭:১২ আয়াতের সবচেয়ে বড় আগুনে। আয়াতটি তারই বর্ণনা দেয়। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। ইবন আশূর আয়াতটিকে পড়েন একই মানুষের দ্বিতীয় পরিচয় হিসেবে: যে সবচেয়ে বড় আগুনে জ্বলবে, আর তারপর সেখানে মরবেও না, বাঁচবেও না। এখানেই এ সূরার সতর্কবাণী শেষ। ৮৭:১৪ আয়াতের প্রথম কথাটাই সাফল্যের।"
+          },
+          {
+            "en": "The same denial closes 20:74, about whoever comes to his Lord as a criminal, and the reflection there explains its two halves, with a poet's line and the picture of a soul held at the throat. This verse has something 20:74 does not have: it opens with thumma, then. It also stands in another place, between a command to remind and a promise of success. This page stays with those two things, and with what the commentators say about this verse in particular.",
+            "bn": "২০:৭৪ আয়াতের শেষেও এই একই কথা আছে, যে অপরাধী হয়ে রবের কাছে আসে তার ব্যাপারে। কথাটির দুই অংশের ব্যাখ্যা, এক কবির পঙ্‌ক্তি আর কণ্ঠনালিতে আটকে থাকা প্রাণের ছবি, সবই আছে সেই আয়াতের আলোচনায়। তবে এ আয়াতে এমন কিছু আছে, যা ২০:৭৪ আয়াতে নেই। এর শুরু 'ছুম্মা' দিয়ে, মানে তারপর। এর জায়গাটাও আলাদা: এক পাশে উপদেশ দেওয়ার হুকুম, অন্য পাশে সাফল্যের সুসংবাদ। এ লেখা থাকবে এই দুটি বিষয় নিয়ে, আর বিশেষ করে এ আয়াত নিয়ে তাফসীরকারেরা যা বলেছেন, তা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If You Are Hurting Today",
+          "bn": "আজ যদি আপনার মন ভেঙে থাকে"
+        },
+        "p": [
+          {
+            "en": "If thoughts of ending your life are near you, please do not stay alone with them. Such thoughts are not a sin to be ashamed of, and they are no sign that Allah has left you. This verse is not about your pain. Tell someone close to you now, in plain words, and stay with that person until you feel safe. Contact a doctor, your local emergency service or a crisis line. Pain that seems fixed can change, and people can help you through it. Asking them for help does not take you away from Allah's mercy.",
+            "bn": "নিজের জীবন শেষ করার চিন্তা যদি আপনার মনে আসে, দয়া করে তা নিয়ে একা থাকবেন না। এমন চিন্তা আসা লজ্জা পাওয়ার মতো কোনো গুনাহ নয়। আল্লাহ আপনাকে ছেড়ে গেছেন, এটা তার লক্ষণও নয়। এ আয়াত আপনার কষ্টের কথা বলছে না। কাছের কাউকে এখনই সোজা কথায় জানান, আর নিরাপদ বোধ না করা পর্যন্ত তাঁর সঙ্গেই থাকুন। ডাক্তার, আপনার এলাকার জরুরি সেবা বা সংকটকালীন হেল্পলাইনে যোগাযোগ করুন। যে কষ্ট অনড় মনে হয়, তাও বদলাতে পারে, আর তা পার হতে মানুষ আপনাকে সাহায্য করতে পারে। তাদের কাছে সাহায্য চাইলে আল্লাহর রহমত থেকে দূরে সরে যাওয়া হয় না।"
+          },
+          {
+            "en": "And if you have lost someone this way, nothing here passes judgement on them. No reader can speak for their end, and this page does not try. Allah knows what they were carrying, and His mercy embraces all things (7:156). Please be gentle with yourself, and let others keep you company in your grief. The commentators' explanations begin in the next section, and they can wait until you are ready.",
+            "bn": "আর এভাবে যদি আপনি কাউকে হারিয়ে থাকেন, এখানে তাঁর সম্পর্কে কোনো রায় নেই। তাঁর শেষ কেমন হলো, তা কোনো পাঠক বলতে পারে না, এ লেখাও সে চেষ্টা করে না। তিনি কী কষ্ট বয়ে বেড়াচ্ছিলেন, আল্লাহ তা জানেন, আর তাঁর রহমত সব কিছুকে ঘিরে আছে (৭:১৫৬)। নিজের প্রতি কোমল থাকুন, শোকের সময়টায় অন্যদের পাশে থাকতে দিন। তাফসীরকারদের ব্যাখ্যা শুরু হচ্ছে পরের অংশে। আপনি তৈরি না হওয়া পর্যন্ত তা অপেক্ষা করতে পারে।"
+          },
+          {
+            "en": "There you will read that the man in this verse does not die and so find rest. The commentators are saying what is withheld from the most wretched, in the Fire, in the next life. They are not describing anyone's illness, grief or exhaustion now, and they do not teach that dying brings peace. If someone says of a hard month that they were neither living nor dead, they are not the person in this verse, and nobody should quote it at them.",
+            "bn": "সেখানে পাবেন, আয়াতের মানুষটি মরবে না যে আরাম পাবে। তাফসীরকারেরা বোঝাচ্ছেন, আখিরাতের জাহান্নামে সবচেয়ে হতভাগা মানুষটিকে কী দেওয়া হবে না। এখন কারও অসুখ, শোক বা ক্লান্তির বর্ণনা তাঁরা দিচ্ছেন না। মরলে শান্তি মেলে, এমন শিক্ষাও দিচ্ছেন না। কঠিন একটা মাস পার করে কেউ যদি বলে, না বেঁচে ছিলাম, না মরে, সে এ আয়াতের মানুষ নয়। তাকে এ আয়াত শোনানোও কারও উচিত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Then: In Time or Degree?",
+          "bn": "'তারপর' কি সময়ে, না মাত্রায়?"
+        },
+        "p": [
+          {
+            "en": "Thumma usually puts one event after another in time. Many commentators hear something else in it here. Ar-Razi says the word is used because this state is more dreadful and greater than the burning itself, so it comes after the burning in degrees of severity. Abu as-Su'ud gives the reason in a few words: wavering between death and life is more dreadful than the burning. Abu Hayyan, as-Samin and al-Alusi read it the same way, while az-Zamakhshari and an-Nasafi pass it on with \"it is said\".",
+            "bn": "'ছুম্মা' সাধারণত সময়ের হিসাবে একটা ঘটনার পরে আরেকটাকে বসায়। এখানে অনেক তাফসীরকার তাতে অন্য কিছু শোনেন। রাযী বলেন, শব্দটা আনা হয়েছে কারণ এই অবস্থা আগুনে জ্বলার চেয়েও ভয়াবহ, আরও বড়। তাই কঠোরতার ধাপে এটি জ্বলার পরের ধাপ। আবুস সুঊদ কারণটা বলেন অল্প কথায়: মরা আর বাঁচার মাঝে দুলতে থাকা জ্বলার চেয়েও ভয়াবহ। আবু হাইয়ান, সামীন ও আলূসীও এভাবেই পড়েন। যামাখশারী ও নাসাফী কথাটা আনেন 'বলা হয়েছে' বলে।"
+          },
+          {
+            "en": "Ibn 'Ashur works it out more slowly. The burning is already taking place, he says, and a further degree is added to it: no rest from it through death, and no way out of it through life. Al-Biqa'i hears awe in the same small word. A fire like this would, in the ordinary way of things, destroy very quickly. That it does not, he says, shows that no one knows how great its Ordainer's might is except Allah, and no one but Him knows how far this stage rises above the burning.",
+            "bn": "ইবন আশূর কথাটা আরও ধীরে খোলেন। তিনি বলেন, জ্বলা তো চলছেই, তার উপর যোগ হলো আরও এক ধাপ: মরে গিয়ে সেখান থেকে আরাম নেই, বেঁচে থেকেও বেরোনোর পথ নেই। ছোট্ট এই শব্দেই বিকাঈ শোনেন বিস্ময়। সাধারণ নিয়মে এমন আগুন খুব দ্রুত সব শেষ করে দেয়। অথচ এখানে তা হয় না। তিনি বলেন, এতে বোঝা যায়, যিনি এটি নির্ধারণ করেছেন তাঁর মহত্ত্ব কত, তা আল্লাহ ছাড়া কেউ জানে না। আর এই ধাপ জ্বলার কত উপরে, সেটাও জানেন কেবল তিনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Each Half Withholds",
+          "bn": "কোন 'না' কী আটকে রাখে"
+        },
+        "p": [
+          {
+            "en": "On the plain sense the commentaries agree closely. He does not die and so find rest: al-Baghawi, al-Qurtubi, Ibn Kathir and al-Muyassar all say so. Nor does he live, they continue, a life that benefits him. Others change one word. Al-Jalalayn has a pleasant life, as-Sam'ani a life with rest in it, at-Tantawi a good life with some ease in it. So what \"nor lives\" denies is not every kind of life, but a life with some good in it. As-Sa'di and ar-Razi set 35:36 beside the verse, and it has its own reflection.",
+            "bn": "সোজা অর্থটায় তাফসীরগুলো প্রায় একমত। সে মরবে না যে আরাম পাবে: এ কথা বলেন বাগাভী, কুরতুবী, ইবন কাসীর, আর মুয়াসসারেও তা-ই আছে। তাঁরা সঙ্গে যোগ করেন, এমন জীবনও সে পাবে না যা তার কাজে আসে। অন্যরা একটা শব্দ বদলান। জালালাইনে আছে তৃপ্তির জীবন, সামআনী বলেন আরাম আছে এমন জীবন, তানতাবী বলেন কিছুটা স্বস্তি আছে এমন ভালো জীবন। তাই 'বাঁচবেও না' কথাটায় সব রকম জীবন নাকচ হয়নি, নাকচ হয়েছে এমন জীবন, যাতে কিছু ভালো আছে। সা'দী ও রাযী আয়াতটির পাশে ৩৫:৩৬ রাখেন, সে আয়াতের আলাদা আলোচনা আছে।"
+          },
+          {
+            "en": "Is he alive, then? Ibn 'Atiyya answers directly: he is without doubt alive, but his is neither a death that gives rest nor a life that is pleasant. Ibn Kathir adds why even the life he has does him harm: through it he feels what he is punished with. Ibn 'Ashur says much the same from the other side. On his reading, \"he does not die\" means that feeling does not leave him. There is no need for us to dwell on the scene.",
+            "bn": "তাহলে সে কি জীবিত? ইবন আতিয়্যা সরাসরি জবাব দেন: নিঃসন্দেহে সে জীবিত। তবে তার কপালে আরামের মৃত্যুও নেই, তৃপ্তির জীবনও নেই। যে জীবনটুকু তার আছে তাও কেন ক্ষতি, ইবন কাসীর তা বলে দেন: সেই জীবন দিয়েই সে শাস্তিটা টের পায়। ইবন আশূর একই কথা বলেন উল্টো দিক থেকে। তাঁর ব্যাখ্যায় 'মরবে না' মানে অনুভূতি তাকে ছেড়ে যাবে না। দৃশ্যটা নিয়ে আমাদের কথা বাড়ানোর দরকার নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Nor Lives Was Needed",
+          "bn": "'বাঁচবেও না' কেন বলতে হলো"
+        },
+        "p": [
+          {
+            "en": "If he does not die, why add that he does not live? Ibn 'Ashur calls the addition a safeguard. Everyone knows that burning kills. Told only that this man does not die, listeners might suppose that the fire was a mild one, and people who were being warned could take comfort from that. The words \"nor lives\" close that door. He adds that this is not the Arabic habit of denying two things to describe a middle state, as in 24:35, \"neither of the east nor of the west\".",
+            "bn": "সে যদি না-ই মরে, তবে 'বাঁচবেও না' বলার দরকার কী? ইবন আশূর বলেন, কথাটা যোগ হয়েছে ভুল ধারণা ঠেকাতে। সবাই জানে, আগুনে পুড়লে মানুষ মরে। শুধু 'সে মরবে না' শুনলে শ্রোতারা ভাবতে পারত, আগুনটা তাহলে হালকা। যাদের সতর্ক করা হচ্ছে তারা তাতে সান্ত্বনাও খুঁজে নিতে পারত। 'বাঁচবেও না' কথাটা সেই দরজা বন্ধ করে দেয়। তিনি আরও বলেন, দুটি জিনিস নাকচ করে মাঝামাঝি একটা অবস্থা বোঝানোর যে রীতি আরবিতে আছে, যেমন ২৪:৩৫ আয়াতে 'পূর্বেরও নয়, পশ্চিমেরও নয়', এখানে তা উদ্দেশ্য নয়।"
+          },
+          {
+            "en": "Al-Biqa'i sees a different misunderstanding being shut out. When someone enters a fire and it does not kill him, that might be an honour, a break in the usual order of things made for his sake. \"Nor lives\" says that it is no such honour. Al-Biqa'i names no example, but a reader may think of Ibrahim (AS), for whom the fire was told to be coolness and safety in 21:69. That link is our own. There, being kept from harm was an honour. Here, on al-Biqa'i's reading, the words tell us that nothing of that kind is meant.",
+            "bn": "বিকাঈ দেখেন, এখানে আরেকটা ভুল বোঝার পথ বন্ধ হচ্ছে। কেউ আগুনে ঢুকল অথচ মরল না, এটা তার সম্মানও হতে পারে, হতে পারে তার জন্যই সাধারণ নিয়ম ভাঙা হয়েছে। 'বাঁচবেও না' জানিয়ে দেয়, এখানে তেমন কোনো সম্মান নেই। বিকাঈ কোনো উদাহরণ দেন না। তবে পাঠকের মনে পড়তে পারে ইবরাহীম (আঃ)-এর কথা, ২১:৬৯ আয়াতে যাঁর জন্য আগুনকে শীতল ও নিরাপদ হতে বলা হয়েছিল। এই মিলটা আমাদের নিজেদের। সেখানে ক্ষতি থেকে বেঁচে যাওয়াটা ছিল সম্মান। এখানে, বিকাঈর ব্যাখ্যায়, কথাটা জানিয়ে দেয় যে তেমন কিছু বোঝানো হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Saying Already in Use",
+          "bn": "আরবদের মুখের চেনা কথা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own explanation is the soul caught in the throat, which the reflection on 20:74 describes. But on this verse he records another view, held by people he does not name. When the Arabs spoke of a man who had fallen into severe hardship, they would say: he is neither alive nor dead. So Allah addressed them, on this view, in the way their own speech already ran. Makki ibn Abi Talib passes on the same explanation, and ar-Razi joins the idiom to the plain sense about rest and benefit.",
+            "bn": "তাবারীর নিজের ব্যাখ্যা হলো কণ্ঠনালিতে আটকে থাকা প্রাণ, ২০:৭৪ আয়াতের আলোচনায় তা আছে। তবে এ আয়াতে তিনি আরেকটি মতও লিখে রাখেন, কাদের মত তা বলেন না। কেউ কঠিন বিপদে পড়লে আরবরা তার সম্পর্কে বলত: সে জীবিতও নয়, মৃতও নয়। এই মতে, তাদের মুখে যেভাবে কথাটা চলত, আল্লাহ সেভাবেই তাদের সঙ্গে কথা বলেছেন। মাক্কী ইবন আবী তালিবও এই ব্যাখ্যা বর্ণনা করেন। আর আরাম ও উপকারের যে সোজা অর্থ, রাযী এই বাগ্‌ধারাকে তার সঙ্গেই জুড়ে দেন।"
+          },
+          {
+            "en": "Al-Alusi relays one more suggestion, from 'Isam ad-Din: the words may be a way of saying that there is no escape. Deliverance from punishment comes through deeds, he argues, and deeds belong to an abode in which the doer dies and lives. Al-Alusi is not convinced and finds the hint hard to see. The suggestion stays a suggestion, yet it leaves a useful thought: the place where one dies and lives is the place where one can still act.",
+            "bn": "আলূসী আরেকটি সম্ভাবনার কথা আনেন ইসামুদ্দীন থেকে: এ কথায় হয়তো বোঝানো হচ্ছে, মুক্তির কোনো উপায় নেই। তাঁর যুক্তি, শাস্তি থেকে মুক্তি মেলে আমল দিয়ে, আর আমলের জায়গা সেই ঘর, যেখানে মানুষ মরে ও বাঁচে। আলূসী এতে সন্তুষ্ট নন, ইঙ্গিতটা তাঁর কাছে স্পষ্ট লাগে না। সম্ভাবনাটা সম্ভাবনাই থাকল। তবু তা একটা কাজের ভাবনা দিয়ে যায়: যেখানে মানুষ মরে ও বাঁচে, সেখানেই এখনো কিছু করার সুযোগ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said of Whom, Exactly",
+          "bn": "কথাটা ঠিক কাদের নিয়ে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains the verse with a hadith of Abu Sa'id al-Khudri (RA), which Muslim records in his Sahih (185). In it the Prophet ﷺ uses these very words of the people of the Fire who are truly its people. Then he speaks of others, whom the Fire touches for their sins. They are made to die in it, and later, when intercession is permitted, they are brought out and given life again by the rivers of Paradise. The full wording is in the reflection on 20:74. As the hadith words it, then, the sentence is not said of everyone who enters the Fire.",
+            "bn": "ইবন কাসীর আয়াতটি বোঝান আবু সাঈদ খুদরী (রাঃ)-এর একটি হাদীস দিয়ে। মুসলিম তাঁর সহীহ গ্রন্থে এটি এনেছেন (১৮৫)। তাতে নবী ﷺ ঠিক এই কথাগুলোই বলেছেন জাহান্নামের আসল বাসিন্দাদের সম্পর্কে। এরপর বলেছেন অন্যদের কথা, গুনাহের কারণে আগুন যাদের স্পর্শ করবে। সেখানে তাদের মৃত্যু দেওয়া হবে। পরে যখন শাফাআতের অনুমতি মিলবে, তাদের বের করে আনা হবে, আর জান্নাতের নহরের পাশে তারা আবার জীবন পাবে। পুরো হাদীসটি আছে ২০:৭৪ আয়াতের আলোচনায়। তাহলে হাদীসের ভাষায়, আগুনে যে-ই ঢুকবে, এ কথা তাদের সবার ব্যাপারে বলা হয়নি।"
+          },
+          {
+            "en": "Al-Qurtubi draws the same line from the same hadith, and al-Alusi says that more than one scholar has stated it plainly. Al-Qurtubi also reports an unnamed view that looks back to the word al-ashqa, the most wretched, in 87:11. People differ in their wretchedness, it says, and this threat is for the most wretched, even if there are others who are wretched and do not reach that degree. Both remarks narrow the sentence. Neither of them tells us which living person it will be true of.",
+            "bn": "কুরতুবীও একই হাদীস থেকে একই সীমারেখা টানেন। আলূসী জানান, একাধিক আলেম কথাটা স্পষ্ট করেই বলেছেন। কুরতুবী নাম না বলে আরেকটি মতও আনেন, যার নজর ৮৭:১১ আয়াতের আল-আশকা, মানে সবচেয়ে হতভাগা, শব্দটির দিকে। এই মতে, হতভাগ্যেরও কমবেশি আছে। এই ভয় দেখানো হয়েছে সবচেয়ে হতভাগাকে, যদিও এমন হতভাগাও থাকতে পারে যে ওই স্তরে পৌঁছায় না। দুটি কথাই আয়াতের পরিধি ছোট করে আনে। জীবিত কোন মানুষটির বেলায় তা সত্যি হবে, তা কোনোটিই বলে না।"
+          },
+          {
+            "en": "So the verse is not a tool for judging anyone. No one may tell a neighbour, a relative or a stranger that this will be their state, or say it of someone who has died, or treat anyone harshly as though carrying the verse out. Who belongs to which group in the hadith is known to Allah alone.",
+            "bn": "তাই এ আয়াত কাউকে বিচার করার হাতিয়ার নয়। প্রতিবেশী, আত্মীয় বা অচেনা কাউকে কেউ বলতে পারে না যে তার এই দশা হবে। মারা গেছেন এমন কারও সম্পর্কেও তা বলা যায় না। আয়াত কার্যকর করছি ভেবে কারও সঙ্গে রূঢ় আচরণও করা যায় না। হাদীসের কোন দলে কে পড়বে, তা একা আল্লাহ জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Life One Was Made For",
+          "bn": "যে জীবনের জন্য সৃষ্টি"
+        },
+        "p": [
+          {
+            "en": "Why should the recompense take this shape? In the remarks collected from Ibn al-Qayyim on this passage, the answer is that recompense is of the same kind as the deed. In the world this person did not live the true and beneficial life for which he was created, though he was not dead and without feeling either. His life in the Hereafter is then like that. It is one scholar's reflection, and he speaks of the person in the verse. It gives us no measure for guessing how alive another person's heart is.",
+            "bn": "প্রতিদানটা এমন কেন? এ আয়াতগুলো নিয়ে ইবনুল কাইয়্যিমের যে কথাগুলো সংকলিত আছে, তাতে জবাবটা এই: প্রতিদান হয় আমলেরই ধরনের। যে সত্যিকারের উপকারী জীবনের জন্য তাকে সৃষ্টি করা হয়েছিল, দুনিয়ায় সে তা যাপন করেনি। আবার সে অনুভূতিহীন মৃতও ছিল না। তাই আখিরাতে তার জীবনও তেমনই। এ একজন আলেমের ভাবনা, আর তিনি বলছেন আয়াতের মানুষটির কথা। অন্য কারও মন কতটা জীবন্ত, তা আন্দাজ করার মাপকাঠি এতে নেই।"
+          },
+          {
+            "en": "A general narration speaks of life in this sense. No commentary read here attaches it to 87:13; we set it here ourselves. Al-Bukhari records in his Sahih (6407), from Abu Musa (RA), that the Prophet ﷺ said: \"The example of the one who celebrates the Praises of his Lord (Allah) in comparison to the one who does not celebrate the Praises of his Lord, is that of a living creature compared to a dead one.\" It invites us to remember, and gives us no leave to call any living person dead. Two verses on, 87:15 praises the one who remembers the name of his Lord and prays.",
+            "bn": "এই অর্থে জীবনের কথা আছে একটি সাধারণ হাদীসে। এখানে দেখা কোনো তাফসীর হাদীসটিকে ৮৭:১৩ আয়াতের সঙ্গে জোড়েনি, পাশে রাখছি আমরা নিজেরাই। বুখারী তাঁর সহীহ গ্রন্থে (৬৪০৭) আবু মূসা (রাঃ) থেকে এনেছেন, নবী ﷺ বলেছেন: \"যে তার রবকে স্মরণ করে আর যে স্মরণ করে না, তাদের উপমা জীবিত ও মৃতের মতো।\" (আমাদের অনুবাদ) হাদীসটি আমাদের স্মরণের দিকে ডাকে। জীবিত কাউকে মৃত বলার অনুমতি দেয় না। ঠিক দুই আয়াত পরে, ৮৭:১৫ আয়াতে, প্রশংসা করা হয়েছে সেই মানুষের, যে রবের নাম স্মরণ করে আর নামায পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Next Verse Speaks of Success",
+          "bn": "পরের কথাটাই সাফল্যের"
+        },
+        "p": [
+          {
+            "en": "The surah does not leave its listener at \"nor lives\". Ar-Razi explains the turn to 87:14 in one view: having mentioned the threat to those who turn away, Allah followed it with the promise to those who purify themselves. Al-Biqa'i ties the two even closer. This man has no life that benefits him, he writes, because he did not purify himself, and so he neither affirmed the truth nor prayed. The next two verses name the other road: purifying oneself, remembering the Lord's name, praying. Their own reflection, on 87:14 to 87:17, tells more.",
+            "bn": "'বাঁচবেও না' কথাটায় এসে সূরা শ্রোতাকে ফেলে রাখে না। ৮৭:১৪ আয়াতের দিকে এই মোড় ফেরাকে রাযী একটি মতে এভাবে বোঝান: যারা মুখ ফিরিয়ে নেয় তাদের সতর্ক করার পর আল্লাহ সুসংবাদ দিলেন তাকে, যে নিজেকে পবিত্র করে। বিকাঈ দুটোকে আরও কাছাকাছি আনেন। তিনি লেখেন, উপকারে আসে এমন জীবন এই মানুষটির নেই, কারণ সে নিজেকে পবিত্র করেনি, তাই সত্য বলে মানেনি, নামাযও পড়েনি। পরের দুই আয়াতে আছে অন্য পথটির কথা: নিজেকে পবিত্র করা, রবের নাম স্মরণ করা, নামায পড়া। ৮৭:১৪ থেকে ৮৭:১৭ আয়াতের আলোচনায় আরও আছে।"
+          },
+          {
+            "en": "One more echo is our own observation. The verb yahya, he lives, closes this verse, and a noun from the same root comes in 87:16: you prefer al-hayat ad-dunya, the life of this world. The surah then calls the Hereafter better and more lasting. Heard together, the verses ask what we have been calling life. The answer can start very small. Before sleeping tonight, say His name slowly and mean it, put right one thing that has dirtied the heart, and pray the next prayer as someone who has been given time.",
+            "bn": "আরেকটা প্রতিধ্বনি আমাদের নিজেদের চোখে পড়া। এ আয়াতের শেষ শব্দ ইয়াহইয়া, সে বাঁচে। একই মূলের একটি বিশেষ্য আসে ৮৭:১৬ আয়াতে: তোমরা আল-হায়াতাদ দুনিয়া, দুনিয়ার জীবনকে বেশি পছন্দ করো। এরপরই সূরা বলে, আখিরাত আরও ভালো, আরও স্থায়ী। একসঙ্গে শুনলে আয়াতগুলো জিজ্ঞেস করে, আমরা এতদিন কাকে জীবন বলে এসেছি? জবাবটা শুরু হতে পারে খুব ছোট করে। আজ ঘুমানোর আগে ধীরে ধীরে, মন দিয়ে তাঁর নাম নিন। মনকে ময়লা করেছে এমন একটা জিনিস শুধরে নিন। আর পরের নামাযটা পড়ুন এমন মানুষের মতো, যাকে এখনো সময় দেওয়া হয়েছে।"
+          }
+        ]
+      }
+    ]
+  },
   "87:14-17": {
     "sections": [
       {

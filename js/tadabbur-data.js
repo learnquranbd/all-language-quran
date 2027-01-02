@@ -83755,6 +83755,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A good family is a gift to be thankful for, not a place to hide. Add your own good to what you were given, and blame no parent for a grown child's choice.",
     "lessonBn": "ভালো পরিবার শোকর করার মতো দান, আড়াল নেওয়ার জায়গা নয়। যা পেয়েছেন তার সঙ্গে নিজের নেক আমল যোগ করুন, আর বড় হওয়া সন্তানের সিদ্ধান্তের জন্য মা-বাবাকে দোষ দেবেন না।"
+  },
+  "87:13": {
+    "reflectionEn": "A short verse completes the warning: in that Fire he neither dies nor lives. Two denials stand side by side. No ending comes to him, and no life that helps him. I do not read this to decide anyone's end, for that belongs to Allah alone. And if my own heart is heavy today, this verse is not about my pain. It speaks of another world; in this one, help can be asked for and relief can come. What it leaves me with is a question: am I alive in the way that counts? The very next words speak of success, of someone who purifies himself, remembers his Lord's name and prays. That life is open to me tonight, and it can begin with His name on my tongue.",
+    "reflectionBn": "ছোট্ট একটা আয়াতে সতর্কবাণীটা শেষ হলো: সেই আগুনে সে মরবেও না, বাঁচবেও না। পাশাপাশি দুটি 'না'। শেষ হয়ে যাওয়াও নেই, আবার কাজে আসে এমন জীবনও নেই। কার শেষ কেমন হবে, তা ঠিক করতে আমি এ আয়াত পড়ি না, সে ফয়সালা একা আল্লাহর। আর আজ যদি আমার নিজের মন ভারী থাকে, এ আয়াত আমার সেই কষ্টের কথা বলছে না। এ আরেক জগতের কথা। এই জগতে সাহায্য চাওয়া যায়, কষ্ট হালকাও হয়। আয়াতটা আমার কাছে রেখে যায় একটা প্রশ্ন: যে বাঁচা আসল বাঁচা, আমি কি সেভাবে বেঁচে আছি? ঠিক পরের কথাগুলোই সাফল্যের, সেই মানুষের কথা, যে নিজেকে পবিত্র করে, রবের নাম স্মরণ করে, নামায পড়ে। সে জীবনের দরজা আজ রাতেও আমার জন্য খোলা। মুখে তাঁর নাম নিয়েই তা শুরু হতে পারে।",
+    "pointsEn": [
+      "Which part of my day feels most alive to me, and is Allah remembered anywhere in it?",
+      "What have I been calling living that leaves my heart no better for it?",
+      "When I hear a warning like this one, do I turn it towards myself, or towards somebody I am angry with?",
+      "If I am carrying something heavy, whom can I tell today, and what help have I not yet asked for?",
+      "What one small act of remembrance could I keep every day, even on a tired day?"
+    ],
+    "pointsBn": [
+      "দিনের কোন সময়টায় নিজেকে সবচেয়ে জীবন্ত লাগে? সেখানে কোথাও কি আল্লাহর স্মরণ আছে?",
+      "কোন জিনিসকে আমি 'বেঁচে থাকা' বলে চালাচ্ছি, অথচ তাতে আমার মনের কোনো ভালো হচ্ছে না?",
+      "এমন সতর্কবাণী শুনলে আমি কি তা নিজের দিকে ফেরাই, নাকি যার উপর রাগ আছে তার দিকে?",
+      "ভারী কিছু যদি বয়ে বেড়াই, আজ কাকে তা বলতে পারি? কোন সাহায্যটা এখনো চাওয়া হয়নি?",
+      "কোন ছোট একটা যিকির আমি রোজ ধরে রাখতে পারি, ক্লান্ত দিনেও?"
+    ],
+    "lessonEn": "Seek the life that is truly alive: purify your heart, remember your Lord's name and pray, and leave every other person's end to Allah.",
+    "lessonBn": "যে জীবন সত্যিই জীবন, তা-ই খুঁজুন: মনকে পবিত্র করুন, রবের নাম স্মরণ করুন, নামায পড়ুন। আর অন্য কার শেষ কেমন হবে, তা আল্লাহর হাতে ছেড়ে দিন।"
   }
 };
 
