@@ -80099,6 +80099,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No strength and no distance puts you beyond Allah's reach; stop looking for a way around Him, and turn towards Him while you still can.",
     "lessonBn": "কোনো শক্তি, কোনো দূরত্ব আপনাকে আল্লাহর নাগালের বাইরে নেয় না; তাঁকে এড়ানোর পথ খোঁজা ছেড়ে সময় থাকতেই তাঁর দিকে ফিরুন।"
+  },
+  "4:96": {
+    "reflectionEn": "The verse before this one compared believers and ended with a great reward. This one opens the gift and shows what is in it: degrees from Him, and forgiveness, and mercy. The words from Him come right after the degrees, and they remind whoever has climbed that the stairs were not their own work. Then come two gifts that only a person in need receives. Those whom Allah raises are still given pardon, and they still live on mercy. So the verse lifts and humbles in one breath. It leaves me asking what I do with whatever good I have done. Do I stand on it and look down at others, or do I bring it to Allah and still ask to be forgiven?",
+    "reflectionBn": "আগের আয়াতে মুমিনদের মধ্যে তুলনা ছিল, শেষ হয়েছিল মহাপুরস্কারের কথায়। এ আয়াত সেই উপহার খুলে দেখায় ভেতরে কী আছে: তাঁর পক্ষ থেকে মর্যাদার নানা স্তর, মাগফিরাত আর রহমত। স্তরের কথার ঠিক পরেই আসে 'তাঁর পক্ষ থেকে'। যে উপরে উঠেছে, তাকে কথাটা মনে করিয়ে দেয়, সিঁড়িটা তার নিজের বানানো নয়। তারপর এমন দুটি দান, যা শুধু অভাবী মানুষই পায়। আল্লাহ যাঁদের উঁচু করেন, তাঁদেরও তিনি ক্ষমা দেন, তাঁরাও তাঁর রহমতেই বাঁচেন। একই নিঃশ্বাসে আয়াতটি মানুষকে উপরে তোলে, আবার বিনয়ীও করে। আমার কাছে প্রশ্ন রেখে যায়: যেটুকু ভালো কাজ করেছি, তা নিয়ে আমি কী করি? তার উপর দাঁড়িয়ে অন্যদের ছোট করে দেখি, নাকি তা আল্লাহর কাছে এনে তারপরও মাফ চাই?",
+    "pointsEn": [
+      "Which good thing in my life do I speak of as my own achievement, when it was given to me?",
+      "After a good deed, do I ask for forgiveness, or do I feel that I no longer need to?",
+      "Whom have I quietly placed below me because they do less than I do, and what do I not know about them?",
+      "What small, steady act could bring me one step nearer to Allah this month?",
+      "If illness or duty keeps me from a good work, can I be at peace with what Allah has excused?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন ভালো জিনিসটাকে আমি নিজের কৃতিত্ব বলে বেড়াই, অথচ সেটা আমাকে দেওয়া হয়েছে?",
+      "একটা নেক কাজ করার পর আমি কি ইস্তিগফার করি, নাকি মনে হয় এখন আর দরকার নেই?",
+      "আমার চেয়ে কম আমল করে বলে কাকে আমি মনে মনে নিচে নামিয়ে রেখেছি? তার সম্পর্কে কতটুকুই বা জানি?",
+      "এ মাসে ছোট কিন্তু নিয়মিত কোন আমল আমাকে আল্লাহর দিকে এক ধাপ এগিয়ে নিতে পারে?",
+      "অসুখ বা কোনো দায়িত্ব যদি আমাকে একটা নেক কাজ থেকে আটকে রাখে, আল্লাহ যে ছাড় দিয়েছেন তা কি আমি শান্ত মনে মেনে নিতে পারি?"
+    ],
+    "lessonEn": "Do the good you are able to do, take any rank as a gift from Allah, and keep asking for His forgiveness and mercy however far you have come.",
+    "lessonBn": "যতটুকু পারেন নেক কাজ করুন, মর্যাদা পেলে তা আল্লাহর দান বলে জানুন, আর যত দূরই এগিয়ে থাকুন, তাঁর মাগফিরাত ও রহমত চাইতে থাকুন।"
   }
 };
 

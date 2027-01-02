@@ -10355,6 +10355,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:96": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Great Reward, Opened Up",
+          "bn": "মহাপুরস্কারের ভেতরে কী আছে"
+        },
+        "p": [
+          {
+            "en": "This verse is eight Arabic words long, and it has no beginning of its own. It completes 4:95, where Allah prefers those who strive over those who stay back with ajran 'azima, a great reward. Then comes darajatin minhu wa-maghfiratan wa-rahma: degrees from Him, and forgiveness, and mercy. The close follows: and Allah is ever Forgiving, Merciful. The article on 4:95 tells how that verse came down, and why it speaks of one degree and then of many. Here the question is what the reward holds.",
+            "bn": "আরবিতে আয়াতটি মাত্র আটটি শব্দের, আর এর নিজের কোনো আলাদা শুরু নেই। এটি ৪:৯৫ আয়াতের বাকি অংশ। সেখানে আল্লাহ জিহাদকারীদের বসে থাকা লোকদের উপর মর্যাদা দিয়েছেন আজরান আযীমা দিয়ে, মানে মহাপুরস্কার। তারপরই আসে দারাজাতিম মিনহু ওয়া মাগফিরাতাঁও ওয়া রাহমাহ: তাঁর পক্ষ থেকে নানা স্তর, মাগফিরাত ও রহমত। শেষে আছে: আর আল্লাহ ক্ষমাশীল, পরম দয়ালু। আগের আয়াতটি কীভাবে নাযিল হলো, আর সেখানে প্রথমে এক স্তর, পরে বহু স্তরের কথা কেন, তা ৪:৯৫ আয়াতের আলোচনায় আছে। এখানে প্রশ্ন একটাই: পুরস্কারটির ভেতরে কী আছে?"
+          },
+          {
+            "en": "Al-Qurtubi, who treats these words under 4:95, explains their grammar in several ways. Degrees may stand in place of reward and explain it. Or the word may tell how Allah preferred them, that is, by degrees. Or it may stress the great reward, because that reward is the degrees, the forgiveness and the mercy. At-Tabari likewise calls the three gifts an explanation of the great reward. On each of these views, a reader who wondered what such a reward could be is now being told.",
+            "bn": "কুরতুবী এ শব্দগুলোর আলোচনা করেন ৪:৯৫ আয়াতের অধীনে, আর ব্যাকরণের দিক থেকে একাধিক ব্যাখ্যা দেন। হতে পারে, দারাজাত শব্দটি 'পুরস্কার' শব্দের জায়গায় বসে তার ব্যাখ্যা দিচ্ছে। হতে পারে, শব্দটি বলছে আল্লাহ কীভাবে তাঁদের এগিয়ে দিলেন, অর্থাৎ বহু স্তরে। আবার হতে পারে, শব্দটি মহাপুরস্কারের কথাকেই জোরালো করছে, কারণ সেই পুরস্কার তো এই স্তর, মাগফিরাত আর রহমতই। তাবারীও এ তিনটি দানকে মহাপুরস্কারের ব্যাখ্যা বলেন। যে দিক থেকেই দেখা হোক, মহাপুরস্কার জিনিসটা কী, পাঠক এখন তার জবাব পাচ্ছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Degrees Found Within a Life",
+          "bn": "জীবনের ভেতরেই যে স্তর"
+        },
+        "p": [
+          {
+            "en": "At-Tabari first gives his own gloss: merits from Him, and stations among the stations of honour. Then he reports that the commentators differed over what these degrees are. One answer finds them within a believer's life. Qatada said that it used to be said: Islam is a degree, emigration within Islam is a degree, striving within emigration is a degree, and being killed while striving is a degree. Al-Baghawi passes on the same four without a name, and says that those who strove attained them.",
+            "bn": "তাবারী প্রথমে নিজের ব্যাখ্যা দেন: তাঁর পক্ষ থেকে নানা ফযীলত, আর সম্মানের মনযিলগুলোর মধ্য থেকে নানা মনযিল। তারপর জানান, এই স্তরগুলো কী, তা নিয়ে তাফসীরকারদের মতভেদ আছে। একটি জবাব স্তরগুলো খুঁজে পায় মুমিনের জীবনের ভেতরেই। কাতাদা বলেন, বলা হতো: ইসলাম এক স্তর, ইসলামের ভেতরে হিজরত এক স্তর, হিজরতের ভেতরে জিহাদ এক স্তর, আর জিহাদে নিহত হওয়া এক স্তর। বাগাভী কারও নাম না নিয়ে এ চারটির কথাই আনেন, আর বলেন, জিহাদকারীরা এগুলো অর্জন করেছেন।"
+          },
+          {
+            "en": "Ibn Zayd gave another answer. The degrees, he said, are the seven that Surah at-Tawba mentions, in 9:120 and 9:121. Those two verses name thirst, weariness, hunger, ground trodden, something gained from an enemy, spending small or great, and a valley crossed, and they say that it is written down for the people who did it. The articles on 9:120 and 9:121 go through them one by one. On this view a degree may be as plain as a dry mouth on a long road.",
+            "bn": "ইবন যায়দের জবাব অন্য রকম। তিনি বলেন, এ হলো সেই সাতটি স্তর, সূরা তাওবার ৯:১২০ ও ৯:১২১ আয়াতে যেগুলোর কথা আছে। ওই দুই আয়াতে আছে পিপাসা, ক্লান্তি, ক্ষুধা, মাটিতে পা ফেলা, শত্রুর কাছ থেকে কিছু অর্জন, ছোট বা বড় খরচ আর উপত্যকা পার হওয়া। আয়াত দুটি বলে, যারা এসব করেছে, তাদের জন্য তা লিখে রাখা হয়। একটি একটি করে এগুলোর আলোচনা আছে ৯:১২০ ও ৯:১২১ আয়াতের লেখায়। এ মতে একটা স্তর হতে পারে খুবই সাদামাটা কিছু, যেমন লম্বা পথে শুকিয়ে যাওয়া গলা।"
+          },
+          {
+            "en": "He also saw an order in how this came. At first, he says, the degree of striving was stated in general terms, and whoever strove with his wealth had a name in it. When the degrees came in detail, only the spending was left to such a person. Ibn Zayd recited the words about thirst and weariness and said that this is not for the one who spends. Then he recited the words about spending and said: this is the spending of the one who sits. So in his reading the giver who stays behind still has a share.",
+            "bn": "কথাগুলো কোন ধারায় এসেছে, তা-ও তিনি বলেন। শুরুতে জিহাদের স্তরের কথা ছিল মোটা দাগে, আর যে নিজের সম্পদ দিয়ে জিহাদ করত, তাতে তারও নাম ছিল। পরে যখন স্তরগুলো খুলে বলা হলো, তার ভাগে রইল শুধু খরচটুকু। ইবন যায়দ পিপাসা ও ক্লান্তির অংশ তিলাওয়াত করে বলেন, এটা খরচকারীর জন্য নয়। তারপর খরচের অংশ তিলাওয়াত করে বলেন, এ হলো বসে থাকা মানুষের খরচ। তাই তাঁর ব্যাখ্যায় যে দান করে কিন্তু ঘরে থেকে যায়, তারও একটা অংশ থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Stations in the Garden",
+          "bn": "নাকি জান্নাতের নানা মনযিল"
+        },
+        "p": [
+          {
+            "en": "Others took the degrees to be those of Paradise. At-Tabari reports this from Ibn Muhayriz, who counted seventy degrees, with seventy years between each two at the gallop of a swift horse trained lean for racing. The number is given as his own saying; neither at-Tabari nor al-Baghawi, who also brings it, raises it to the Prophet ﷺ here. The Muyassar reads the words in the same direction: high stations in the gardens, from Allah Most High, for His chosen servants who strive in His way.",
+            "bn": "অন্যদের মতে এগুলো জান্নাতের স্তর। তাবারী এ মত আনেন ইবন মুহাইরিয থেকে। তিনি গুনেছেন সত্তরটি স্তর, আর প্রতি দুই স্তরের মাঝে দৌড়ের জন্য তৈরি করা ছিপছিপে দ্রুতগামী ঘোড়ার সত্তর বছরের দৌড়। সংখ্যাটি তাঁর নিজের কথা হিসেবেই এসেছে। তাবারী এখানে একে নবী ﷺ পর্যন্ত পৌঁছান না, বাগাভীও কথাটা আনেন, তিনিও না। মুয়াসসারের ব্যাখ্যাও এ দিকেই: আল্লাহ তাআলার পক্ষ থেকে জান্নাতের উঁচু উঁচু মনযিল, তাঁর সেই বিশেষ বান্দাদের জন্য যাঁরা তাঁর পথে জিহাদ করেন।"
+          },
+          {
+            "en": "At-Tabari prefers this reading, and he argues from the wording. Degrees, forgiveness and mercy explain the great reward of 4:95, and a reward is a recompense. So he sees no ground for taking the degrees to be deeds in which those who strive exceed those who stay, as Qatada and Ibn Zayd had taken them. That is his judgement, and he leaves the other answers on record beside it. Both sides keep deed and rank close together: some hear in the word the deed itself, others what the deed receives.",
+            "bn": "তাবারী এ মতটিই বেছে নেন, আর যুক্তি দেন আয়াতের শব্দ থেকে। স্তর, মাগফিরাত ও রহমত হলো ৪:৯৫ আয়াতের মহাপুরস্কারের ব্যাখ্যা, আর পুরস্কার মানে প্রতিদান। তাই কাতাদা ও ইবন যায়দ যেভাবে স্তর বলতে সেই আমলগুলো বুঝেছেন, যাতে জিহাদকারীরা বসে থাকা লোকদের ছাড়িয়ে যান, তাবারী তার ভিত্তি দেখেন না। এটি তাঁর বিচার, আর অন্য জবাবগুলোও তিনি পাশে লিখে রেখেছেন। দুই পক্ষই আমল ও মর্যাদাকে কাছাকাছি রাখে। কেউ শব্দটিতে আমলকেই শোনেন, কেউ শোনেন আমলের বিনিময়ে যা মেলে তার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Abu Sa'id Asks to Hear Again",
+          "bn": "আবু সাঈদ আবার শুনতে চাইলেন"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi brings a hadith here through his own chain, from Abu Sa'id al-Khudri (RA). Muslim records it in his Sahih (1884), from the same Companion, without tying it to this verse. Its sense is this. Paradise is assured for whoever is pleased with Allah as Lord, with Islam as religion and with Muhammad ﷺ as Prophet. Abu Sa'id (RA) marvelled and asked to hear that again, and the Prophet ﷺ repeated it. Then he spoke of something further, by which a servant is raised a hundred degrees in Paradise, each two as far apart as heaven and earth. Asked what it was, he named striving in the way of Allah.",
+            "bn": "বাগাভী এখানে নিজের সনদে আবু সাঈদ খুদরী (রাঃ) থেকে একটি হাদীস আনেন। মুসলিম তাঁর সহীহ গ্রন্থে (১৮৮৪) একই সাহাবী থেকে এটি এনেছেন, তবে এ আয়াতের সঙ্গে জুড়ে দেননি। হাদীসটির মূল কথা এই: যে আল্লাহকে রব, ইসলামকে দ্বীন আর মুহাম্মাদ ﷺ-কে নবী হিসেবে পেয়ে সন্তুষ্ট, তার জন্য জান্নাত অবধারিত। আবু সাঈদ (রাঃ) অবাক হয়ে কথাটা আবার শুনতে চান, নবী ﷺ আবার বলেন। তারপর তিনি আরও একটি বিষয়ের কথা বলেন, যা দিয়ে জান্নাতে বান্দাকে একশ স্তর উঁচু করা হয়, আর প্রতি দুই স্তরের মাঝে আসমান ও যমীনের মাঝের সমান দূরত্ব। সেটা কী, জানতে চাইলে তিনি আল্লাহর পথে জিহাদের নাম নেন।"
+          },
+          {
+            "en": "So Paradise comes first here, for a faith that is content, and that was what Abu Sa'id (RA) wanted to hear again. The degrees come after it. The hadith is mentioned for what it says of reward, and it summons nobody today to fight. Ibn Kathir also cites the hundred degrees from Abu Sa'id (RA), as a hadith of the two Sahihs. Al-Bukhari's report (2790), from Abu Hurayra (RA), is in the article on 4:95. It too puts Paradise first, for the believer who prays and fasts, whether he strives or stays in the land of his birth.",
+            "bn": "জান্নাতের কথা তাই এখানে আগে, সন্তুষ্ট ঈমানের জন্য। আবু সাঈদ (রাঃ) এ কথাটাই আবার শুনতে চেয়েছিলেন। স্তরের কথা আসে তার পরে। হাদীসটির উল্লেখ এখানে পুরস্কারের বর্ণনা হিসেবে, আজকের কাউকে এটি যুদ্ধে ডাকে না। ইবন কাসীরও একশ স্তরের হাদীস আনেন আবু সাঈদ (রাঃ) থেকে, দুই সহীহ গ্রন্থ বুখারী ও মুসলিমের হাদীস হিসেবে। বুখারীর বর্ণনাটি (২৭৯০) আবু হুরায়রা (রাঃ) থেকে, তা আছে ৪:৯৫ আয়াতের আলোচনায়। সেখানেও জান্নাতের কথা আগে, এমন মুমিনের জন্য যে নামায পড়ে ও রোযা রাখে, সে জিহাদ করুক বা নিজের জন্মভূমিতেই থাকুক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How High Is One Degree?",
+          "bn": "একটা স্তর কতখানি উঁচু?"
+        },
+        "p": [
+          {
+            "en": "Someone once asked the Prophet ﷺ what a degree is. Ibn Kathir relays the question here in a report from 'Abdullah ibn Mas'ud (RA) about an arrow, and he gives no grading. An-Nasa'i records a similar report from Ka'b ibn Murra (RA) in his Sunan (3144), and he gives no grading there either, nor does he tie it to this verse. The answer in his text reads: \"It is not the doorstep of your mother; rather, between the two degrees is a hundred years\" (our translation).",
+            "bn": "একবার একজন নবী ﷺ-কে জিজ্ঞেস করেছিলেন, স্তর কী? ইবন কাসীর এখানে প্রশ্নটি আনেন আবদুল্লাহ ইবন মাসউদ (রাঃ)-এর একটি বর্ণনায়, যেখানে তীরের কথা আছে। বর্ণনাটির মান তিনি বলেননি। নাসাঈ তাঁর সুনানে (৩১৪৪) কা'ব ইবন মুররা (রাঃ) থেকে কাছাকাছি একটি বর্ণনা এনেছেন, সেখানে তিনিও মান উল্লেখ করেননি, এ আয়াতের সঙ্গেও জুড়ে দেননি। তাঁর বর্ণনায় জবাবটা এই: \"শোনো, সেটা তোমার মায়ের ঘরের চৌকাঠ নয়। দুই স্তরের মাঝে বরং একশ বছরের ব্যবধান।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "A mother's doorstep is a rise a child crosses all day without thinking. The answer takes the smallest step we know and says: not like that. The measures we have read are not the same: as between heaven and earth, a hundred years in an-Nasa'i's report, and, in Ibn Muhayriz's own saying, seventy years of a horse's gallop. The commentators read here set them down without trying to make one figure of them, and this article does not try either. They agree on this much, that a single degree is far more than we would picture.",
+            "bn": "মায়ের ঘরের চৌকাঠ শিশু সারা দিনে কতবার পার হয়, ভাবেও না। জবাবটা আমাদের চেনা সবচেয়ে ছোট ধাপটিকে সামনে এনে বলে: ও রকম নয়। যে মাপগুলো আমরা পড়লাম, সেগুলো এক নয়। কোথাও আসমান ও যমীনের মাঝের দূরত্ব, নাসাঈর বর্ণনায় একশ বছর, আর ইবন মুহাইরিযের নিজের কথায় ঘোড়ার সত্তর বছরের দৌড়। যে তাফসীরগুলো এখানে পড়া হয়েছে, সেগুলো মাপগুলোকে মিলিয়ে এক অঙ্ক বানানোর চেষ্টা করেনি, এ লেখাও করছে না। একটা জায়গায় সব কটির মিল: একটিমাত্র স্তরও আমাদের কল্পনার চেয়ে অনেক বড়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Minhu: Whose Gift It Is",
+          "bn": "মিনহু: দানটা কার"
+        },
+        "p": [
+          {
+            "en": "Between the degrees and the forgiveness stands one small word, minhu, from Him. At-Tabari keeps it in his gloss: merits from Him. Ibn Kathir, closing his comment on 4:95 and leading into this verse, lists what Allah gave them: degrees in the high chambers of the gardens, forgiveness of sins and slips, and the coming down of mercy and blessings. Then he says why: as goodness from Him, and to honour them. As-Sa'di, on 4:95, speaks of a forgiveness that comes from their Lord, and of a mercy that takes in every good gained and every evil kept away.",
+            "bn": "স্তর আর মাগফিরাতের মাঝখানে ছোট্ট একটি শব্দ, মিনহু: তাঁর পক্ষ থেকে। তাবারী নিজের ব্যাখ্যায় শব্দটি ধরে রাখেন: তাঁর পক্ষ থেকে নানা ফযীলত। ইবন কাসীর ৪:৯৫ আয়াতের আলোচনার শেষে, এ আয়াতে ঢোকার মুখে, আল্লাহর দানগুলো গুনে দেন: জান্নাতের উঁচু কক্ষগুলোতে নানা স্তর, গুনাহ ও পদস্খলনের ক্ষমা, রহমত ও বরকতের অবতরণ। কারণটাও বলেন: তাঁর পক্ষ থেকে অনুগ্রহ হিসেবে, তাঁদের সম্মান দিতে। সা'দী ৪:৯৫ আয়াতের আলোচনায় বলেন সেই মাগফিরাতের কথা, যা আসে তাঁদের রবের কাছ থেকে, আর সেই রহমতের কথা, যার ভেতরে আছে সব কল্যাণ পাওয়া আর সব অকল্যাণ দূর হওয়া।"
+          },
+          {
+            "en": "Under 4:95 al-Qurtubi gives a view on the believer held back by an excuse, and prefers it. In it stands the line that Allah's reward is a bounty and not a thing owed. The thought suits minhu. The reward is tied to what people did, and at-Tabari says Allah raised them for how they proved themselves for His sake. Still, the verse does not say degrees from their striving. It says degrees from Him. Anyone who has been allowed to do some good can keep this word close, as a guard against being pleased with himself.",
+            "bn": "৪:৯৫ আয়াতের অধীনে কুরতুবী ওজরে আটকে থাকা মুমিনকে নিয়ে একটি মত আনেন, নিজেও সেটিকেই বেছে নেন। তাতে এ কথাটি আছে: আল্লাহর সওয়াব তাঁর অনুগ্রহ, কারও পাওনা নয়। মিনহু শব্দের পাশে কথাটা সুন্দর মানায়। পুরস্কারের সঙ্গে মানুষের কাজের সম্পর্ক আছে ঠিকই। তাবারী বলেন, আল্লাহর জন্য তাঁরা যে চেষ্টা ও ত্যাগের প্রমাণ দিয়েছেন, তার কারণেই তিনি তাঁদের উঁচু করেছেন। তবু আয়াত বলেনি, তাঁদের পরিশ্রমের পক্ষ থেকে স্তর। বলেছে, তাঁর পক্ষ থেকে। যাকে সামান্য কোনো নেক কাজের সুযোগ দেওয়া হয়েছে, সে এ শব্দটি মনের কাছে রাখতে পারে। নিজেকে নিয়ে মুগ্ধ হওয়া থেকে তা বাঁচাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised High, and Still Forgiven",
+          "bn": "উঁচু মর্যাদার সঙ্গেও মাগফিরাত"
+        },
+        "p": [
+          {
+            "en": "Why is forgiveness in the gift of people who strove with their wealth and their lives? The verse does not explain; it simply gives it. At-Tabari explains maghfira as pardon for their sins, a favour by which Allah leaves off punishing for them, and rahma as tenderness towards them. On the closing name, Merciful, he speaks of Allah's believing servants: He favours them with His blessings even though they go against His command and prohibition. Nobody in that sentence has climbed past the need for mercy.",
+            "bn": "যাঁরা নিজেদের সম্পদ ও জীবন দিয়ে জিহাদ করলেন, তাঁদের উপহারে মাগফিরাত কেন? আয়াত থেমে তার কারণ বলে না, শুধু দিয়ে দেয়। তাবারীর ব্যাখ্যায় মাগফিরাত মানে তাঁদের গুনাহ মাফ করা, শাস্তি না দিয়ে অনুগ্রহ করা। আর রহমত মানে তাঁদের প্রতি মমতা। শেষের রাহীম নামটির ব্যাখ্যায় তিনি আল্লাহর মুমিন বান্দাদের কথা বলেন: তারা তাঁর আদেশ-নিষেধের খেলাফ করে, তবু তিনি নেয়ামত দিয়ে তাদের উপর অনুগ্রহ করেন। এ কথার ভেতরে এমন কেউ নেই, যে এত উপরে উঠেছে যে আর রহমত লাগে না।"
+          },
+          {
+            "en": "As-Sa'di notices how the verse is built. Allah promised forgiveness and mercy, which come from His two noble names, al-Ghafur and ar-Rahim, and so He sealed the verse with those names. First the gifts are handed over, and then the Giver is named by them. 8:4 runs close to this: degrees with their Lord, forgiveness and a noble provision. There too forgiveness follows directly after rank. The article on 8:2 to 8:4 sets out what the commentators said about the degrees of that verse.",
+            "bn": "আয়াতটির গাঁথুনি সা'দীর নজরে পড়ে। আল্লাহ ওয়াদা দিলেন মাগফিরাত ও রহমতের, যা আসে তাঁর দুই সম্মানিত নাম আল-গাফুর ও আর-রাহীম থেকে। তাই আয়াতটি তিনি শেষ করলেন ওই দুই নাম দিয়েই। আগে দান তুলে দেওয়া হলো, তারপর সেই দান দিয়েই দাতার পরিচয়। ৮:৪ আয়াত এর খুব কাছাকাছি: রবের কাছে নানা স্তর, মাগফিরাত আর সম্মানের রিজিক। সেখানেও মর্যাদার ঠিক পরেই আসে মাগফিরাত। ওই আয়াতের স্তর নিয়ে তাফসীরকারেরা কী বলেছেন, তা আছে ৮:২ থেকে ৮:৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "On whom do the two names rest? At-Tabari says Allah has never ceased to forgive the sins of His believing servants. The Muyassar says He is Forgiving to whoever repents and turns back to Him, and Merciful to those who obey Him and strive in His way. One points to how it has always been, the other to the way in. A name of forgiveness also closes 4:99, on those who truly could not leave, and 4:100, on the one who dies on the road. The able, the unable and the unfinished all meet it.",
+            "bn": "নাম দুটির ছায়া কাদের উপর? তাবারী বলেন, আল্লাহ চিরকালই তাঁর মুমিন বান্দাদের গুনাহ মাফ করে আসছেন। মুয়াসসার বলে, যে তওবা করে তাঁর দিকে ফেরে, তার প্রতি তিনি ক্ষমাশীল। আর যারা তাঁর আনুগত্য করে, তাঁর পথে জিহাদ করে, তাদের প্রতি দয়ালু। একজন দেখান, ব্যাপারটা সব সময়ই এমন ছিল। অন্যজন দেখান ভেতরে ঢোকার পথ। ক্ষমার নাম দিয়ে শেষ হয় ৪:৯৯ আয়াতও, যেখানে আছে সত্যিই যারা বেরোতে পারেনি তাদের কথা। আর ৪:১০০ আয়াতও, যেখানে আছে পথেই যার মৃত্যু হলো তার কথা। যে পেরেছে, যে পারেনি, যার পথ শেষ হয়নি, সবাই এ নামের দেখা পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rising Without Looking Down",
+          "bn": "কাউকে ছোট না করে ওপরে ওঠা"
+        },
+        "p": [
+          {
+            "en": "Some people stand outside the comparison made in this verse. Summing up, at-Tabari says the reward sets those who strive above those who stayed back without being people of harm. Ma'arif al-Qur'an, on this group of verses, says the duty does not bind people with a disability, the blind, the sick and others whom Islamic law excuses. Under 4:95 it says that Allah's promise of good to each brings peace of mind to those busy with other religious duties. A body that cannot go is no fault, and the verse blames nobody for it. How near the excused come to those who went is discussed in the article on 4:95.",
+            "bn": "কিছু মানুষ এ আয়াতের তুলনার বাইরে। আয়াতটির সারকথা বলতে গিয়ে তাবারী জানান, এ পুরস্কার জিহাদকারীদের উপরে রাখে সেই বসে থাকা লোকদের, যাদের কোনো ক্ষতি বা অক্ষমতা ছিল না। মাআরিফুল কুরআন এই আয়াতগুচ্ছের আলোচনায় বলে, প্রতিবন্ধী, অন্ধ, অসুস্থ আর শরীয়ত যাদের ওজর মেনে নিয়েছে, তাদের উপর এ দায়িত্ব ফরজ নয়। ৪:৯৫ আয়াতের অধীনে এ তাফসীর আরও বলে, প্রত্যেকের জন্য আল্লাহর কল্যাণের ওয়াদা অন্য দ্বীনি দায়িত্বে ব্যস্ত মানুষদের মনে শান্তি দেয়। যে শরীর যেতে পারে না, তা কোনো দোষ নয়, আর আয়াত সে জন্য কাউকে দোষ দেয় না। ওজরওয়ালারা মর্যাদায় জিহাদকারীদের কতটা কাছে, সে আলোচনা ৪:৯৫ আয়াতের লেখায় আছে।"
+          },
+          {
+            "en": "One thing needs saying plainly. This verse describes a reward that Allah gives. It came down among the believers of the Prophet's ﷺ time. Quoting it calls nobody to fight, to join a group, or to travel or give money for fighting, and no violence by any person or group today may be passed off as what it praises. It licenses nothing against any living person or community. Nor does it let one believer despise another for doing less. The ranks are from Him, and He knows who holds them. What a reader can take from it is the wish to come nearer, through deeds that are open to all.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। এ আয়াত আল্লাহর দেওয়া এক পুরস্কারের বর্ণনা। এটি নাযিল হয়েছিল নবী ﷺ-এর যুগের মুমিনদের মাঝে। আয়াতটির উল্লেখ কাউকে লড়াই করতে, কোনো দলে যোগ দিতে, কিংবা লড়াইয়ের জন্য সফর করতে বা টাকা দিতে ডাকে না। আজকের কোনো ব্যক্তি বা দলের সহিংসতাকে এ আয়াতের প্রশংসিত কাজ বলে চালানোও যাবে না। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতিও এ আয়াত দেয় না। কম আমল করে বলে এক মুমিন আরেক মুমিনকে তুচ্ছ করবে, সে সুযোগও নেই। মর্যাদা আসে তাঁর পক্ষ থেকে, কে তা পেয়েছে তিনিই জানেন। পাঠক এখান থেকে নিতে পারেন আরও কাছে যাওয়ার ইচ্ছা, এমন আমল দিয়ে যা সবার জন্য খোলা।"
+          },
+          {
+            "en": "Sahih Muslim (251) names a few: washing well for prayer when it is hard, many steps to the mosque, waiting for the next prayer after praying. By these, it says, Allah wipes out sins and raises degrees. It is a general hadith, not tied to this verse, and its wording is in the article on 3:200. Pardon and rank stand side by side there as they do here. So a prayer from this verse might be: O Allah, raise us by Your favour, forgive us what we did along the way, and hold us in Your mercy.",
+            "bn": "সহীহ মুসলিমে (২৫১) এমন কয়েকটির নাম আছে: কষ্টের সময়ও ভালোভাবে অজু করা, মসজিদের দিকে বেশি বেশি পা ফেলা, এক নামাযের পর আরেক নামাযের অপেক্ষায় থাকা। হাদীসটি বলে, এসব দিয়ে আল্লাহ গুনাহ মুছে দেন, মর্যাদার স্তর বাড়িয়ে দেন। এটি সাধারণ হাদীস, এ আয়াতের সঙ্গে জোড়া নয়। এর পুরো কথা আছে ৩:২০০ আয়াতের আলোচনায়। ক্ষমা ও মর্যাদা সেখানেও পাশাপাশি, যেমন এখানে। এ আয়াত থেকে তাই এভাবে দোয়া করা যায়: হে আল্লাহ, আপনার অনুগ্রহে আমাদের উঁচু করুন, পথ চলতে যা ভুল করেছি তা মাফ করুন, আর আমাদের আপনার রহমতে রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "4:97-99": {
     "sections": [
       {
