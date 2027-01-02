@@ -81157,6 +81157,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before any title or talent, know whose you are. Let servant of Allah be the first true thing about you, and count all the rest as given.",
     "lessonBn": "পদবি বা প্রতিভার আগে জেনে নিন আপনি কার। আল্লাহর বান্দা, এটাই হোক আপনার প্রথম পরিচয়। বাকি সবকিছুকে তাঁর দান বলে গুনুন।"
+  },
+  "78:34": {
+    "reflectionEn": "After gardens, grapevines and companions, the reward of the God-fearing adds one more gift, in two Arabic words: a cup, and a single word to describe it. The early readers did not all hear that word alike. Some heard a cup filled to the brim. Some heard cups that keep coming, one behind another. Some heard a drink that is pure and clear. I do not have to choose between them to be moved by them. My own cups here are seldom like that: half full, soon finished, often mixed with some worry. And there are cups I am asked to leave alone for now. This verse lets me set one down without feeling poor, because the One who asks me to wait has described what He keeps.",
+    "reflectionBn": "বাগান, আঙুরলতা আর সঙ্গিনীদের পর মুত্তাকীদের পুরস্কারে যোগ হলো আরও এক উপহার, আরবিতে মাত্র দুটি শব্দে: পানপাত্র, আর তার বর্ণনায় একটিমাত্র শব্দ। সেই শব্দ প্রথম যুগের সবাই একভাবে শোনেননি। কেউ শুনেছেন কানায় কানায় ভরা পেয়ালা। কেউ শুনেছেন একটার পর একটা আসতে থাকা পেয়ালা। কেউ শুনেছেন নির্মল, স্বচ্ছ পানীয়। মন ছুঁয়ে যাওয়ার জন্য এর কোনো একটা আমাকে বেছে নিতে হয় না। দুনিয়ায় আমার পেয়ালাগুলো তেমন হয় কমই: আধভরা, অল্পেই শেষ, প্রায়ই কোনো দুশ্চিন্তা মেশানো। আবার কিছু পেয়ালা আছে, যা আপাতত ছুঁতে মানা। এ আয়াত পড়ে তেমন পেয়ালা নামিয়ে রাখলেও নিজেকে বঞ্চিত লাগে না। কারণ যিনি অপেক্ষা করতে বলেছেন, কী রেখে দিয়েছেন তা তিনিই জানিয়ে দিয়েছেন।",
+    "pointsEn": [
+      "Full, unbroken, or pure: which of these do I most miss in the good things I have now, and have I told Allah so?",
+      "What am I being asked to leave alone for His sake, and does it feel like a loss or like waiting?",
+      "When did I last finish a simple glass of water and thank Allah before putting it down?",
+      "If someone near me is struggling with drink or another habit, do my words make it easier or harder for them to turn back?",
+      "The gift is promised to those who fear their Lord. What one act of that fear can I carry out today?"
+    ],
+    "pointsBn": [
+      "ভরপুর, নিরবচ্ছিন্ন, নাকি নির্মল: আমার এখনকার ভালো জিনিসগুলোতে কোনটার অভাব সবচেয়ে বেশি টের পাই? আল্লাহকে কি তা বলেছি?",
+      "আল্লাহর জন্য এখন কোন জিনিসটা আমাকে ছেড়ে থাকতে হচ্ছে? সেটা কি হারানো মনে হয়, নাকি অপেক্ষা?",
+      "সাধারণ এক গ্লাস পানি শেষ করে, গ্লাস নামানোর আগে শেষ কবে আল্লাহর শোকর করেছি?",
+      "কাছের কেউ যদি মদ বা অন্য কোনো অভ্যাসের সঙ্গে লড়াই করে, আমার কথায় তার ফিরে আসা কি সহজ হয়, নাকি আরও কঠিন?",
+      "এ উপহারের ওয়াদা তাদের জন্য, যারা রবকে ভয় করে। সেই ভয় থেকে আজ কোন একটা কাজ আমি করতে পারি?"
+    ],
+    "lessonEn": "A cup is being kept for those who fear their Lord. Leave what He has forbidden now, thank Him for what He allows, and wait for His gift with hope.",
+    "lessonBn": "যারা রবকে ভয় করে, তাদের জন্য পানপাত্র রাখা আছে। তিনি যা হারাম করেছেন তা এখন ছেড়ে দিন, যা হালাল করেছেন তার শোকর করুন, আর আশা নিয়ে তাঁর উপহারের অপেক্ষায় থাকুন।"
   }
 };
 

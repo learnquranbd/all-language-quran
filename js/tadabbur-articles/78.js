@@ -2491,6 +2491,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "78:34": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Noun, One Rare Word",
+          "bn": "একটি বিশেষ্য, একটি বিরল শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-ka'san dihaqa: and a cup, dihaq. The verse is two Arabic words long and closes the short run of gifts that opened after 78:31 promised the God-fearing a winning. Gardens and grapevines came in 78:32, companions in 78:33, and now something to drink. The first word, ka's, is familiar from other descriptions of the Garden: 37:45, 52:23, 56:18, 76:5 and 76:17 all have it. The second word is not familiar at all. Dihaq, and the root it comes from, appear in the Qur'an only here.",
+            "bn": "ওয়া কা'সান দিহাকা: আর পানপাত্র, যা দিহাক। আরবিতে আয়াতটি মাত্র দুই শব্দের। ৭৮:৩১ মুত্তাকীদের সাফল্যের ওয়াদা দেওয়ার পর উপহারের যে ছোট তালিকা শুরু হয়েছিল, তা শেষ হয় এখানে। ৭৮:৩২ আয়াতে এসেছে বাগান আর আঙুরলতা, ৭৮:৩৩ আয়াতে সঙ্গিনী, এবার পানীয়। প্রথম শব্দ কা'স জান্নাতের অন্য বর্ণনা থেকেও চেনা: ৩৭:৪৫, ৫২:২৩, ৫৬:১৮, ৭৬:৫ আর ৭৬:১৭, সবখানেই তা আছে। দ্বিতীয় শব্দটি মোটেও চেনা নয়। দিহাক, আর যে ধাতু থেকে তা এসেছে, কুরআনে আছে শুধু এখানেই।"
+          },
+          {
+            "en": "So the early readers were asked about it, and their answers fall into three groups: a cup that is full, cups in succession, and a drink that is pure. Al-Baghawi sets out all three in a line or two and stops. At-Tabari gives the chains behind them, and al-Qurtubi adds what the Arabs did with the word in their poems and daily speech. This page follows the three in turn. What a ka's is, and why it loses the name when empty, has been told at 37:45 and 76:5.",
+            "bn": "তাই প্রথম যুগের আলেমদের কাছে শব্দটি নিয়ে প্রশ্ন এসেছে। তাঁদের উত্তর তিন দলে ভাগ হয়: ভরা পেয়ালা, একের পর এক আসা পেয়ালা, আর নির্মল পানীয়। বাগাভী এক-দুই লাইনেই তিনটি বলে থেমে যান। তাবারী দেন সেগুলোর সনদ। আরবরা কবিতায় আর রোজকার কথায় শব্দটি কীভাবে বলত, কুরতুবী তা যোগ করেন। এখানে তিনটি অর্থই একে একে দেখা হবে। কা'স আসলে কী, আর খালি হলে কেন তার সেই নাম থাকে না, সে কথা ৩৭:৪৫ ও ৭৬:৫ আয়াতের আলোচনায় বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Servant Brings It Full",
+          "bn": "খাদেম আনল ভরা পেয়ালা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's first report is not a definition but a small scene. Ibn 'Abbas (RA) said to his servant: give me a drink, dihaq. The boy came back with it full. This, said Ibn 'Abbas, is the dihaq. Nobody in the story explains a root or quotes a poet. The servant understood the word well enough to act on it, and the vessel in his hand became the explanation. Two further chains in at-Tabari give the same sense from Ibn 'Abbas in a single word each, one saying full and the other filled up.",
+            "bn": "তাবারীর প্রথম বর্ণনা কোনো সংজ্ঞা নয়, ছোট এক দৃশ্য। ইবন আব্বাস (রাঃ) তাঁর খাদেমকে বললেন: আমাকে পান করাও, দিহাক। ছেলেটি পেয়ালা ভরে নিয়ে এল। ইবন আব্বাস (রাঃ) বললেন, এটাই দিহাক। এ ঘটনায় কেউ ধাতু বিশ্লেষণ করেনি, কোনো কবির নামও নেয়নি। শব্দটা খাদেম এতটাই বুঝত যে শুনেই কাজ করেছে, আর তার হাতের পাত্রটাই হয়ে গেছে ব্যাখ্যা। তাবারীর আরও দুটি সনদে ইবন আব্বাস (রাঃ) থেকে একই অর্থ এসেছে এক শব্দ করে: একটিতে ভরা, অন্যটিতে পরিপূর্ণ।"
+          },
+          {
+            "en": "Others say the same. Al-Hasan says full, and Ibn Zayd says filled. Qatada chooses a stronger word, mutra'a, brimming, and puts it beside full. Mujahid, in two of at-Tabari's chains, also says full. Ibn Kathir gathers four of these names, Mujahid, al-Hasan, Qatada and Ibn Zayd, under one gloss: the full and brimming cup. Al-Qurtubi lists al-Hasan, Qatada, Ibn Zayd and Ibn 'Abbas (RA) for it, and as-Sa'di and al-Muyassar, in their short retellings, both simply write filled.",
+            "bn": "অন্যরাও একই কথা বলেন। হাসান বলেন ভরা, ইবন যায়দ বলেন পূর্ণ করা। কাতাদা আরও জোরালো শব্দ নেন, মুতরাআ, মানে কানায় কানায় ভরা, আর তার পাশেই রাখেন ভরা শব্দটি। তাবারীর দুটি সনদে মুজাহিদও বলেন ভরা। ইবন কাসীর এঁদের চারজনকে, মুজাহিদ, হাসান, কাতাদা ও ইবন যায়দকে, এক ব্যাখ্যার নিচে আনেন: ভরা, উপচে পড়ার মতো পেয়ালা। কুরতুবী এ মতে নাম নেন হাসান, কাতাদা, ইবন যায়দ ও ইবন আব্বাস (রাঃ)-এর। সা'দী আর মুয়াসসার সংক্ষেপে আয়াতটি বলতে গিয়ে দুজনেই লেখেন, পূর্ণ।"
+          },
+          {
+            "en": "Al-Qurtubi shows the word at work. One says adhaqtu al-ka's, he writes, meaning I filled the cup. He then quotes Khidash ibn Zuhayr, whose line describes a man named 'Amir arriving in search of hospitality, and the hosts filling for him a cup dihaq. In that line the full cup is a courtesy. It is what a generous house puts before a guest, and a half measure would have said something about the host. Al-Qurtubi quotes it for the word alone; that thought about the host, and the link with the Garden's welcome, are this page's own.",
+            "bn": "শব্দটি মুখে মুখে কীভাবে চলত, কুরতুবী তা দেখান। তিনি লেখেন, আদহাকতুল কা'স বলা হয় পেয়ালা ভরে দিয়েছি বোঝাতে। এরপর আনেন খিদাশ ইবন যুহাইরের এক পঙ্‌ক্তি। সেখানে আমির নামে একজন মেহমান হতে আসে, আর গৃহকর্তারা তার জন্য দিহাক পেয়ালা ভরে দেয়। ওই পঙ্‌ক্তিতে ভরা পেয়ালা মানে আপ্যায়ন। উদার ঘর মেহমানের সামনে এটাই রাখে, আধভরা দিলে কথা উঠত গৃহকর্তাকে নিয়েই। কুরতুবী পঙ্‌ক্তিটি এনেছেন কেবল শব্দের অর্থ দেখাতে। গৃহকর্তাকে নিয়ে কথাটা আর জান্নাতের আপ্যায়নের সঙ্গে মিলটা এই লেখার নিজের ভাবনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Cup Behind Another",
+          "bn": "এক পেয়ালার পেছনে আরেক পেয়ালা"
+        },
+        "p": [
+          {
+            "en": "The second answer looks past the single vessel. Sa'id ibn Jubayr says dihaq means successive, cups that follow on from each other, and Mujahid says the same in at-Tabari, in Ibn Kathir and in al-Baghawi. 'Amr ibn Dinar heard Ibn 'Abbas (RA) being asked about the verse, and the answer he heard was dirakan. Ibn Wahb, who passes the report on, explains that rare word: that of which one part follows another. Here the gift is not measured by how high the drink stands in the cup but by the absence of a gap.",
+            "bn": "দ্বিতীয় উত্তরটি একটিমাত্র পাত্রে আটকে থাকে না। সাঈদ ইবন জুবাইর বলেন, দিহাক মানে ধারাবাহিক, একটার পর একটা আসতে থাকা পেয়ালা। তাবারী, ইবন কাসীর ও বাগাভী তিনজনের কিতাবেই মুজাহিদও একই কথা বলেন। আমর ইবন দীনার শুনেছেন, ইবন আব্বাস (রাঃ)-কে আয়াতটি নিয়ে জিজ্ঞেস করা হচ্ছে, আর তিনি জবাব দিচ্ছেন: দিরাকান। বিরল এই শব্দের মানে খুলে বলেন বর্ণনাকারী ইবন ওয়াহব: যার এক অংশ আরেক অংশের পিছু পিছু আসে। পেয়ালায় পানীয় কতটা উঁচু, এখানে উপহারের মাপ তা নয়। মাপ হলো, মাঝখানে কোনো ফাঁক নেই।"
+          },
+          {
+            "en": "Mujahid and Ibn 'Abbas (RA) therefore stand on both lists, full and successive, and some reports simply join the two. Ibn Kathir gives Ibn 'Abbas's gloss as filled, successive, which the published English renders 'Continuously filled.' At-Tabari's own opening does the same: a cup that is full and keeps coming to its drinkers, in abundance and fullness. Yet when he lists the reports he still gives successive a heading of its own, introduced with 'others said'. He also keeps a one-word answer from Abu Hurayra (RA), damadim, among the earlier reports and does not explain it.",
+            "bn": "তাই মুজাহিদ আর ইবন আব্বাস (রাঃ)-এর নাম দুই তালিকাতেই আছে, ভরা আর ধারাবাহিক। কিছু বর্ণনা আবার দুটিকে জুড়েই দেয়। ইবন কাসীর ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা লেখেন এভাবে: পূর্ণ, একের পর এক। প্রকাশিত ইংরেজিতে তা হয়েছে 'অবিরাম ভরা'। তাবারীর নিজের প্রথম কথাটিও এমন: ভরা পেয়ালা, যা পানকারীদের কাছে আসতেই থাকে, প্রাচুর্যে আর পূর্ণতায়। তবু বর্ণনা সাজানোর সময় তিনি ধারাবাহিক অর্থটিকে আলাদা শিরোনাম দেন, 'অন্যরা বলেছেন' বলে। আবু হুরায়রা (রাঃ)-এর এক শব্দের একটি উত্তরও তিনি আগের বর্ণনাগুলোর মধ্যে রাখেন, দামাদিম। তার কোনো ব্যাখ্যা দেন না।"
+          },
+          {
+            "en": "Al-Qurtubi offers a picture for this sense, and it comes from stones. The Arabs used a verb of the same root, iddahaqat, for stones that cling hard together, each one set into the next. What comes in succession, he says, is like what is interlocked. Think of a wall with no daylight between its stones, and then of a kindness with no empty stretch between one giving and the next. The stones are his comparison; the kindness is how this page hears it.",
+            "bn": "এ অর্থের জন্য কুরতুবী যে ছবি দেন, তা পাথরের। একই ধাতুর একটি ক্রিয়া, ইদ্দাহাকাত, আরবরা বলত এমন পাথর নিয়ে, যেগুলো শক্ত হয়ে গায়ে গায়ে লেগে থাকে, একটা আরেকটার ভেতরে বসানো। তিনি বলেন, যা একের পর এক আসে, তা যেন পরস্পর গেঁথে থাকা জিনিসেরই মতো। এমন এক দেয়ালের কথা ভাবুন, যার পাথরের ফাঁকে আলোও ঢোকে না। এবার ভাবুন এমন অনুগ্রহের কথা, যার এক দান আর পরের দানের মাঝে কোনো শূন্য সময় নেই। পাথরের তুলনাটা তাঁর, অনুগ্রহের কথাটা এই লেখার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pressed Until It Ran Clear",
+          "bn": "নিংড়ে স্বচ্ছ করা পানীয়"
+        },
+        "p": [
+          {
+            "en": "The third answer is about what is in the cup rather than how much. 'Ikrima, in a report at-Tabari carries through Ibn Jurayj, says dihaq means safiya, pure or clear. Ibn Kathir and al-Baghawi record the same from him, and al-Qurtubi adds a second name, Zayd ibn Aslam. This is the smallest group, yet none of the commentaries read here dismisses it. At-Tabari, whose own opening spoke of fullness and succession, gives it a heading of its own and adds no word against it.",
+            "bn": "তৃতীয় উত্তরটি পেয়ালায় কতটা আছে তা নিয়ে নয়, কী আছে তা নিয়ে। ইবন জুরাইজের সূত্রে তাবারীর আনা এক বর্ণনায় ইকরিমা বলেন, দিহাক মানে সাফিয়া, অর্থাৎ নির্মল বা স্বচ্ছ। ইবন কাসীর আর বাগাভীও তাঁর থেকে এটাই লেখেন। কুরতুবী আরেকটি নাম যোগ করেন, যায়দ ইবন আসলাম। এ দলটিই সবচেয়ে ছোট। তবু এখানে দেখা কোনো তাফসীর একে বাতিল করে না। তাবারীর নিজের প্রথম কথাটি ছিল পূর্ণতা আর ধারাবাহিকতা নিয়ে। তবু এ মতকে তিনি আলাদা শিরোনাম দেন, এর বিরুদ্ধে কিছুই বলেন না।"
+          },
+          {
+            "en": "How would a word for fullness come to mean clarity? Al-Qurtubi gives an explanation from al-Qushayri. Dihaq, on this account, is the plural of dahaq, two pieces of wood between which a leg is squeezed. The cup stands for the wine in it, so the phrase would mean a wine that has been through the press, squeezed out and then made clear. Al-Qurtubi also quotes an unnamed poet who tells someone that they are dearer to his heart than a cup dihaq is to the thirsty.",
+            "bn": "যে শব্দে ভরা বোঝায়, তাতে স্বচ্ছতা আসে কীভাবে? কুরতুবী কুশাইরীর একটি ব্যাখ্যা আনেন। এ মতে দিহাক হলো দাহাক শব্দের বহুবচন। দাহাক মানে দুটি কাঠ, যার মাঝখানে পা চেপে ধরা হয়। আর পেয়ালা বলতে এখানে বোঝানো হচ্ছে ভেতরের শরাব। তাহলে অর্থ দাঁড়ায় এমন শরাব, যা চাপের ভেতর দিয়ে গেছে, নিংড়ে বের করে তারপর স্বচ্ছ করা হয়েছে। কুরতুবী নাম না বলে এক কবির পঙ্‌ক্তিও আনেন। কবি একজনকে বলছেন, পিপাসার্তের কাছে দিহাক পেয়ালা যতটা প্রিয়, আমার অন্তরে তুমি তার চেয়েও প্রিয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Phrase From His Father",
+          "bn": "পিতার মুখে শোনা কথা"
+        },
+        "p": [
+          {
+            "en": "Two short reports on this very phrase stand side by side in Sahih al-Bukhari. The second (3840), given here only in gist, is a memory of Ibn 'Abbas (RA): in the time before Islam he had heard his father, al-'Abbas (RA), ask for a cup in these same two words, ka'san dihaqa. So the phrase was already in use as a request before the verse came down. The report does not say what was poured. It is a witness to living speech, and this page takes nothing more from it.",
+            "bn": "ঠিক এই কথাটি নিয়েই সহীহ বুখারীতে পাশাপাশি দুটি ছোট বর্ণনা আছে। দ্বিতীয়টি (৩৮৪০) এখানে শুধু সারকথায় বলা হলো। সেটি ইবন আব্বাস (রাঃ)-এর একটি স্মৃতি: ইসলামের আগের যুগে তিনি নিজের পিতা আব্বাস (রাঃ)-কে ঠিক এই দুটি শব্দে, কা'সান দিহাকা বলে, পেয়ালা চাইতে শুনেছেন। অর্থাৎ আয়াত নাযিলের আগেই কথাটি ফরমায়েশ হিসেবে চালু ছিল। কী ঢালা হয়েছিল, বর্ণনায় তা নেই। এটি জীবন্ত মুখের ভাষার একটি প্রমাণ, এই লেখা এখান থেকে এর বেশি কিছু নেয় না।"
+          },
+          {
+            "en": "The first of the two (3839) belongs to 'Ikrima. Husain narrated that 'Ikrima said: \"Kasan Dihaqa means glass full (of something) followed successively with other full glasses.\" The published English is longer than the Arabic, which has only two words of explanation, full and successive. Neither report is a saying of the Prophet ﷺ: one is 'Ikrima explaining a phrase, the other Ibn 'Abbas (RA) remembering how it was used.",
+            "bn": "দুটির প্রথমটি (৩৮৩৯) ইকরিমার। হুসাইন বর্ণনা করেন, কা'সান দিহাকা সম্পর্কে ইকরিমা বলেছেন: \"ভরা, একের পর এক।\" (আমাদের অনুবাদ) প্রকাশিত ইংরেজি অনুবাদটি আরবির চেয়ে লম্বা। আরবিতে ব্যাখ্যা মাত্র দুটি শব্দ: ভরা আর ধারাবাহিক। দুটি বর্ণনার কোনোটিই নবী ﷺ-এর বাণী নয়। একটিতে ইকরিমা কথাটির মানে বলছেন, অন্যটিতে ইবন আব্বাস (রাঃ) মনে করছেন তা কীভাবে বলা হতো।"
+          },
+          {
+            "en": "So the reports about 'Ikrima differ. At-Tabari, Ibn Kathir and al-Baghawi give his answer as pure; al-Bukhari gives it as full and successive; al-Qurtubi names him under successive and again under pure. At-Tabari also has the words full and successive through Husain from 'Ikrima, but there they go back to Ibn 'Abbas (RA). None of these books explains the difference, and this page does not decide it for them. It is another reason to hold the three meanings with an open hand.",
+            "bn": "তাই ইকরিমা থেকে আসা বর্ণনাগুলো এক রকম নয়। তাবারী, ইবন কাসীর ও বাগাভী তাঁর উত্তর লেখেন নির্মল। বুখারীতে তাঁর উত্তর ভরা ও ধারাবাহিক। কুরতুবী তাঁর নাম রাখেন ধারাবাহিক অর্থের নিচে, আবার নির্মল অর্থের নিচেও। ভরা আর ধারাবাহিক, এই কথাটি তাবারীও আনেন, হুসাইন থেকে, ইকরিমার সূত্রে। তবে সেখানে তা পৌঁছায় ইবন আব্বাস (রাঃ) পর্যন্ত। এ পার্থক্যের কারণ এসব কিতাবের কোনোটি বলে না, এই লেখাও তাদের হয়ে রায় দেয় না। তিনটি অর্থের কোনোটিকেই চূড়ান্ত বলে আঁকড়ে না ধরার এটি আরও এক কারণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hard Root, Gently Used",
+          "bn": "কঠিন ধাতু, কোমল ব্যবহার"
+        },
+        "p": [
+          {
+            "en": "The family this word comes from is rough. At-Tabari traces dihaq to dahq, which he explains as pressing on a person again and again, with force and harshness. From Abu 'Amr, al-Qurtubi has dahaq as a kind of torment, and from al-Mubarrad the madhuq is someone tormented in every way, with no opening for relief. It is a surprising place to find the name of a gift, yet at-Tabari builds his explanation on it.",
+            "bn": "শব্দটি যে পরিবার থেকে এসেছে, তা বেশ রুক্ষ। তাবারী দিহাকের মূল খুঁজে পান দাহ্‌ক শব্দে। তাঁর ব্যাখ্যায় এর মানে কারও ওপর বারবার চাপ দিতে থাকা, জোরে আর কঠোরভাবে। কুরতুবী আবু আমর থেকে লেখেন, দাহাক এক ধরনের শাস্তি। আর মুবাররাদ থেকে লেখেন, মাদহূক সেই ব্যক্তি, যাকে সব রকমে কষ্ট দেওয়া হচ্ছে, স্বস্তির কোনো ফাঁকও নেই। উপহারের নাম এমন জায়গায় পাওয়া অবাক করার মতো। অথচ তাবারী নিজের ব্যাখ্যা দাঁড় করান এর ওপরেই।"
+          },
+          {
+            "en": "What crosses over, in his account, is not the pain but the persistence. Pressure that does not let up becomes a cup that does not let up: so too, he says, the dihaq cup keeps coming to those who drink from it, in abundance and fullness. The surah itself gives this a setting. A few verses earlier, in 78:30, those who denied were told that nothing would be added for them but torment. Here the thing that keeps arriving is a drink. That pairing is this page's observation; the commentators do not draw it, and it licenses nothing against any living person or community.",
+            "bn": "তাঁর ব্যাখ্যায় এক অর্থ থেকে আরেক অর্থে যা পার হয়ে আসে, তা কষ্ট নয়, লেগে থাকা। যে চাপ থামে না, তা হয়ে যায় এমন পেয়ালা, যা আসা থামে না। তিনি বলেন, দিহাক পেয়ালাও তেমনি পানকারীদের কাছে আসতে থাকে, প্রাচুর্যে আর পূর্ণতায়। সূরাটি নিজেই এর একটি পটভূমি দেয়। কয়েক আয়াত আগে, ৭৮:৩০ আয়াতে, অস্বীকারকারীদের বলা হয়েছিল, তাদের জন্য শাস্তি ছাড়া আর কিছুই বাড়ানো হবে না। আর এখানে যা আসতেই থাকে, তা পানীয়। এই জোড়া এই লেখার নিজের চোখে দেখা, তাফসীরকারেরা তা টানেন না। আর তা জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Drink That Does No Harm",
+          "bn": "যে পানীয়ে কোনো ক্ষতি নেই"
+        },
+        "p": [
+          {
+            "en": "What fills the cup? The verse does not say, and the commentators are brief. Al-Muyassar writes a cup filled with wine, and al-Qurtubi's explanation from al-Qushayri takes the cup to mean wine. As-Sa'di prefers rahiq, the word of 83:25, a delight to those who drink, a phrase found in 37:46 and 47:15. It is not like the wine of this world: 37:47 and 56:19 clear the Garden's drink of harm, headache and lost senses, and on 78:35 al-Qurtubi says its drinkers' minds do not change, unlike the people of this world. The reflection on 47:15 tells more of that difference.",
+            "bn": "পেয়ালায় কী আছে? আয়াত তা বলে না, আর তাফসীরকারেরা উত্তর দেন অল্প কথায়। মুয়াসসার লেখে, শরাবে ভরা পেয়ালা। কুরতুবী কুশাইরীর যে ব্যাখ্যা আনেন, তাতেও পেয়ালা মানে শরাব। সা'দী বেছে নেন রাহীক, ৮৩:২৫ আয়াতের শব্দ, যা পানকারীদের জন্য তৃপ্তি। এই কথাটি আছে ৩৭:৪৬ ও ৪৭:১৫ আয়াতে। তা দুনিয়ার মদের মতো নয়: ৩৭:৪৭ ও ৫৬:১৯ জানায়, জান্নাতের পানীয়ে ক্ষতি নেই, মাথাব্যথা নেই, হুঁশ হারানোও নেই। আর ৭৮:৩৫ নিয়ে কুরতুবী বলেন, তা পান করে জান্নাতবাসীদের বিবেকবুদ্ধি বদলে যায় না; দুনিয়ার মানুষের কথা আলাদা। এ পার্থক্যের আরও কথা আছে ৪৭:১৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Beyond that the sources are quiet, and so is this page. None of the commentaries read here attaches a saying of the Prophet ﷺ to this verse, and none gives an occasion for its coming down. They do not say what the cup is made of, how large it is or who carries it. The early readers, when asked, answered with a word or two. Whatever lies beyond those words is known to Allah, who promised it.",
+            "bn": "এর বাইরে উৎসগুলো চুপ, এই লেখাও তাই। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো বাণী যুক্ত করে না, নাযিলের কোনো প্রেক্ষাপটও বলে না। পেয়ালা কিসের তৈরি, কত বড়, কে তা নিয়ে আসে, সে কথাও তাঁরা বলেন না। প্রথম যুগের আলেমরাও জিজ্ঞেস করলে জবাব দিয়েছেন এক-দুই শব্দে। সেই শব্দগুলোর ওপারে যা আছে, তা আল্লাহই জানেন, যিনি এর ওয়াদা করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cups Set Down for Now",
+          "bn": "আপাতত নামিয়ে রাখা পেয়ালা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi ends his notes on a neighbouring word, dahmaqa, food made soft and fine, and with it a saying of 'Umar (RA), given without a chain or a grading. 'Umar says he could have had his food prepared that way if he wished, but Allah had faulted a people for using up their good things in this life. The verse he quotes is 46:20, and the reflection there tells more of his caution and explains that lawful food stays lawful.",
+            "bn": "কুরতুবী তাঁর আলোচনা শেষ করেন কাছাকাছি একটি শব্দ দিয়ে, দাহমাকা, মানে নরম আর উৎকৃষ্ট করে তৈরি খাবার। তার সঙ্গে আনেন উমর (রাঃ)-এর একটি কথা, সনদ বা মান উল্লেখ না করে। উমর (রাঃ) বলেন, চাইলে তিনিও নিজের খাবার ওভাবে তৈরি করাতে পারতেন। কিন্তু দুনিয়ার জীবনেই ভালো জিনিস শেষ করে ফেলায় আল্লাহ এক দলের দোষ ধরেছেন। যে আয়াতটি তিনি পড়েন, তা ৪৬:২০। সেখানকার আলোচনায় তাঁর সাবধানতার আরও কথা আছে, আর এটাও বলা আছে যে হালাল খাবার হালালই থাকে।"
+          },
+          {
+            "en": "Some readers will not find the word cup easy. If drink has hurt you, or someone you love, or you are still struggling to leave it, this verse is not spoken against you. Wine is forbidden in this life, as 5:90 makes plain, and the way back is as plain: in 39:53 Allah calls those who have gone to excess against themselves His servants and tells them not to despair of His mercy. A slip is a reason to turn to Him again, not to stop turning. Asking for help, from family, someone you trust or a doctor, is part of that effort. This counsel is this page's own.",
+            "bn": "পেয়ালা শব্দটা সব পাঠকের কাছে সহজ নয়। মদ যদি আপনাকে বা আপনার প্রিয় কাউকে কষ্ট দিয়ে থাকে, কিংবা আপনি যদি এখনো তা ছাড়ার লড়াইয়ে থাকেন, এ আয়াত আপনার বিরুদ্ধে বলা হয়নি। দুনিয়ার জীবনে মদ হারাম, ৫:৯০ তা পরিষ্কার জানিয়ে দেয়। ফেরার পথও ঠিক ততটাই পরিষ্কার। ৩৯:৫৩ আয়াতে আল্লাহ নিজেদের ওপর বাড়াবাড়ি করা মানুষদের ডাকেন তাঁর বান্দা বলে, আর বলেন তাঁর রহমত থেকে নিরাশ না হতে। পা পিছলে গেলে আবার তাঁর দিকেই ফিরতে হয়, ফেরা থামিয়ে দিতে নেই। পরিবার, বিশ্বস্ত কেউ বা ডাক্তারের কাছে সাহায্য চাওয়াও সেই চেষ্টারই অংশ। এ পরামর্শ এই লেখার নিজের।"
+          },
+          {
+            "en": "The cup is promised to al-muttaqin, those who fear their Lord, and part of that fear is leaving some things alone while waiting for better. Each of the early answers can keep a person company in the waiting. Full: what Allah gives there is not rationed. Successive: it does not come once and end. Pure: nothing in it has to be regretted. This page does not say which of them the word means. It only asks what each of us is holding now, and whether it is worth putting down.",
+            "bn": "এ পেয়ালার ওয়াদা আল-মুত্তাকীনের জন্য, যারা রবকে ভয় করে। সেই ভয়ের একটা অংশ হলো আরও ভালো কিছুর অপেক্ষায় কিছু জিনিস ছেড়ে থাকা। প্রথম যুগের প্রতিটি উত্তরই এ অপেক্ষায় সঙ্গী হতে পারে। ভরা: আল্লাহ সেখানে যা দেন, তা মেপে মেপে দেওয়া নয়। ধারাবাহিক: একবার এসেই তা ফুরিয়ে যায় না। নির্মল: তার কিছু নিয়েই পরে আফসোস করতে হয় না। শব্দটির আসল অর্থ এর কোনটি, এই লেখা তা বলে না। শুধু জানতে চায়, এখন আমাদের কার হাতে কী আছে, আর তা নামিয়ে রাখা উচিত কি না।"
+          }
+        ]
+      }
+    ]
+  },
   "78:35": {
     "sections": [
       {
