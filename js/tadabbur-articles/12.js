@@ -8539,6 +8539,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:69": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Second Visit Begins",
+          "bn": "দ্বিতীয়বার ইউসুফের দরবারে"
+        },
+        "p": [
+          {
+            "en": "Wa-lamma dakhalu 'ala Yusufa: and when they entered upon Yusuf. In 12:68 the brothers entered a city by separate gates, as their father had told them; here the same verb brings them before one man. This is their second visit. On the first, in 12:59 and 12:60, he had asked for the brother they had left at home and warned them that without him there would be no grain. Now that brother stands among them, and the whole meeting is told in sixteen Arabic words.",
+            "bn": "ওয়া লাম্মা দাখালূ আলা ইউসুফা: আর তারা যখন ইউসুফের কাছে প্রবেশ করল। ১২:৬৮ আয়াতে ভাইয়েরা শহরে ঢুকেছিল বাবার কথামতো আলাদা আলাদা দরজা দিয়ে। এখানে সেই একই ক্রিয়া তাদের নিয়ে আসে একজন মানুষের সামনে। এটি তাদের দ্বিতীয় সফর। প্রথমবার, ১২:৫৯ ও ১২:৬০ আয়াতে, তিনি ঘরে রেখে আসা ভাইটিকে আনতে বলেছিলেন, আর জানিয়ে দিয়েছিলেন যে তাকে না আনলে শস্য মিলবে না। এবার সেই ভাই তাদের মাঝেই দাঁড়িয়ে। গোটা সাক্ষাতের কথা বলা হয়েছে আরবির ষোলোটি শব্দে।"
+          },
+          {
+            "en": "At-Tabari says who came in: the sons of Ya'qub (AS). In Ibn Ishaq's report, which he carries, they announce: this is our brother whom you ordered us to bring you, and we have brought him. He tells them they have done well, and that they will find it with him. Al-Baghawi has nearly the same exchange. Ibn Kathir says he brought them into his house of honour and hospitality and poured out gifts, kindness and good treatment on them. The welcome covers them all, even those who had wronged him.",
+            "bn": "কারা এসেছিল, তাবারী তা বলে দেন: ইয়াকুব (আঃ)-এর ছেলেরা। তিনি ইবন ইসহাকের যে বর্ণনা আনেন, তাতে তারা জানায়: এই আমাদের সেই ভাই, যাকে আনতে আপনি আদেশ করেছিলেন, আমরা তাকে নিয়ে এসেছি। তিনি বলেন, তোমরা ভালো করেছ, এর ফল আমার কাছে পাবে। বাগাভীর বর্ণনাতেও কথাগুলো প্রায় একই। ইবন কাসীর বলেন, তিনি তাদের নিজের সম্মান ও মেহমানদারির ঘরে তুললেন, আর উপহার, মমতা ও সদাচারে ভরিয়ে দিলেন। এই আপ্যায়ন সবার জন্যই ছিল, যারা তাঁর উপর জুলুম করেছিল তাদের জন্যও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Awa Ilayhi: Brought Close",
+          "bn": "আওয়া ইলাইহি: কাছে টানা ভাই"
+        },
+        "p": [
+          {
+            "en": "Awa ilayhi akhahu: he took his brother to himself. At-Tabari explains it as damma ilayhi, he drew him close, and says that this is his brother by both father and mother. From Qatada he reports: he drew him to himself and gave him lodging, and he is Binyamin. As-Sa'di gives the same name, and adds that Yusuf (AS) singled him out from among his brothers. The verse itself uses no name. It says only akhahu, his brother, and lets that one word carry the meeting.",
+            "bn": "আওয়া ইলাইহি আখাহু: তিনি নিজের ভাইকে কাছে টেনে নিলেন। তাবারী এর অর্থ করেন দাম্মা ইলাইহি, অর্থাৎ নিজের সঙ্গে জড়িয়ে নিলেন। তিনি জানান, ইনি বাবা ও মা দুদিক থেকেই তাঁর আপন ভাই। কাতাদা থেকে তিনি আনেন: তাকে কাছে টেনে নিলেন, থাকার জায়গা দিলেন, আর সে হল বিনইয়ামীন। সা'দীও একই নাম বলেন, সঙ্গে যোগ করেন যে ইউসুফ (আঃ) ভাইদের মধ্য থেকে তাকে আলাদা করে নিয়েছিলেন। আয়াতে কিন্তু কোনো নাম নেই। আছে শুধু আখাহু, তাঁর ভাই। ওই একটি শব্দই গোটা সাক্ষাতের ভার বয়।"
+          },
+          {
+            "en": "The same words return in 12:99, where he takes his parents to himself, awa ilayhi abawayhi, and the reflection there sets out what the commentators hear in the verb. It appears again in 93:6, where Allah reminds His Prophet ﷺ that He found him an orphan and gave him shelter. No commentary read for this verse draws that link; it is only a reader's observation: the verb used for Allah's care of an orphan is used here for what one brother does for another.",
+            "bn": "একই কথা ফিরে আসে ১২:৯৯ আয়াতে। সেখানে তিনি বাবা-মাকে কাছে টেনে নেন, আওয়া ইলাইহি আবাওয়াইহি। এ ক্রিয়ায় মুফাসসিরেরা কী কী অর্থ পান, তা ওই আয়াতের আলোচনায় আছে। ক্রিয়াটি আবার আসে ৯৩:৬ আয়াতে। আল্লাহ সেখানে তাঁর নবী ﷺ-কে মনে করিয়ে দেন, তিনি আপনাকে ইয়াতীম পেয়েছিলেন, তারপর আশ্রয় দিয়েছেন। এ আয়াতের জন্য পড়া তাফসীরগুলোর কোনোটি এই যোগসূত্র টানে না, তাই এটি একজন পাঠকের নজরে পড়া কথা মাত্র: ইয়াতীমের প্রতি আল্লাহর যত্ন বোঝাতে যে ক্রিয়া, এক ভাইয়ের প্রতি আরেক ভাইয়ের আচরণ বোঝাতেও এখানে সেই ক্রিয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Guest Without a Pair",
+          "bn": "জোড়াহীন মেহমান"
+        },
+        "p": [
+          {
+            "en": "How did the two come to be alone? The verse does not say, and the reports try to fill the gap. In as-Suddi's account, carried by at-Tabari, Yusuf (AS) recognised his brother, lodged them all, and had food and drink brought to them. At night bedding was laid out, and he said that every two brothers should share. One was left over. This one, said Yusuf, will stay with me. He kept him at his side until morning, holding him close and breathing in his scent.",
+            "bn": "দুজন একান্তে হলেন কীভাবে? আয়াত তা বলে না, বর্ণনাগুলো ফাঁকটা ভরতে চায়। তাবারীর আনা সুদ্দীর বর্ণনায় আছে, ইউসুফ (আঃ) ভাইকে চিনতে পারলেন, সবাইকে থাকার জায়গা দিলেন, তাদের জন্য খাবার ও পানীয়ের ব্যবস্থা করলেন। রাতে বিছানা এল। তিনি বললেন, দুই ভাই মিলে একেকটা বিছানায় থাকবে। একজন বাকি রয়ে গেল। ইউসুফ বললেন, এ আমার সঙ্গে থাকবে। ভোর পর্যন্ত তিনি তাকে পাশে রাখলেন, বুকে জড়িয়ে ধরলেন, তার গায়ের ঘ্রাণ নিলেন।"
+          },
+          {
+            "en": "Ibn Ishaq tells it through guest rooms. Every two men were lodged apart and treated well, and then Yusuf said: I see that the man you brought has no second with him, so I will take him in, and his lodging will be with me. Al-Qurtubi gives the arrangement under qila, it is said, with a line of its own: I felt for him, being alone. Ma'arif al-Qur'an credits the pairing to Qatada; what at-Tabari and al-Qurtubi give from Qatada is only that he drew him close and lodged him.",
+            "bn": "ইবন ইসহাক ঘটনাটি বলেন মেহমানখানার ঘর দিয়ে। প্রতি দুজনকে আলাদা জায়গায় রেখে আদর-আপ্যায়ন করা হল। তারপর ইউসুফ বললেন, তোমরা যাকে এনেছ, দেখছি তার কোনো সঙ্গী নেই। তাকে আমিই কাছে নিচ্ছি, সে আমার সঙ্গেই থাকবে। কুরতুবী ব্যবস্থাটির কথা আনেন 'বলা হয়' দিয়ে, সঙ্গে নতুন একটি বাক্য: সে একা পড়ে গেছে দেখে তার জন্য মায়া হল। মাআরিফুল কুরআন জোড়ায় জোড়ায় রাখার কথাটি কাতাদার বলে জানায়। তাবারী ও কুরতুবী কাতাদা থেকে আনেন শুধু এটুকু যে তিনি তাকে কাছে টেনে নিলেন আর থাকতে দিলেন।"
+          },
+          {
+            "en": "Al-Baghawi, who gives no chain here, adds a scene at a meal. The brothers are seated two to a table and Binyamin sits by himself. He weeps and says: if my brother Yusuf were alive, he would have seated me with him. The host remarks that this brother of theirs has been left alone, and seats him at his own table. This is storytelling around the verse, not the verse, and no one here raises it to the Prophet ﷺ. Still, the versions share one thing: somebody noticed who had no company.",
+            "bn": "বাগাভী এখানে কোনো সনদ দেন না, তবে খাওয়ার একটি দৃশ্য যোগ করেন। ভাইদের দুজন দুজন করে এক দস্তরখানে বসানো হল, বিনইয়ামীন বসে রইল একা। সে কেঁদে ফেলে বলল, আমার ভাই ইউসুফ বেঁচে থাকলে আমাকে নিজের সঙ্গে বসাত। মেজবান তখন বললেন, তোমাদের এই ভাই তো একা পড়ে গেল, আর তাকে নিজের দস্তরখানে বসালেন। এসব আয়াতকে ঘিরে বলা কাহিনি, আয়াতের কথা নয়। এখানে কেউ একে নবী ﷺ-এর কথা বলেও বর্ণনা করেননি। তবু সব বর্ণনায় একটা মিল আছে: কার সঙ্গী নেই, তা কারও চোখে পড়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Words, Spoken Low",
+          "bn": "নিচু স্বরে বলা পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Qala inni ana akhuka: he said, indeed I am your brother. Al-Qurtubi and the Muyassar both say he told him this in secret from the others. Ibn Kathir says that he took his brother aside, let him know who he was and what had happened to him, and told him that he was his brother. In Ibn Ishaq's report the name is spoken as well: I am your brother, I am Yusuf. As-Sa'di puts it in a phrase: he informed him of the truth of the matter.",
+            "bn": "কালা ইন্নী আনা আখূকা: তিনি বললেন, আমিই তোমার ভাই। কুরতুবী ও মুয়াসসার দুজনেই বলেন, কথাটি তিনি অন্যদের আড়ালে গোপনে বলেছিলেন। ইবন কাসীর বলেন, তিনি ভাইকে একান্তে নিলেন, নিজের অবস্থা আর নিজের উপর দিয়ে যা গেছে তা জানালেন, আর পরিচয় দিলেন যে তিনিই তার ভাই। ইবন ইসহাকের বর্ণনায় নামটিও উচ্চারিত হয়: আমি তোমার ভাই, আমিই ইউসুফ। সা'দী এক কথায় বলেন, তিনি তাকে আসল ব্যাপারটা জানিয়ে দিলেন।"
+          },
+          {
+            "en": "Later, in 12:90, he will tell them all: I am Yusuf, and this is my brother. There the name comes first. Here, with one listener, the verse gives no name at all, only the tie: your brother. Taken as a disclosure, it reaches him before anyone else in the family. The ones who wronged him must wait, and so, for now, must their father. The verse does not record what Binyamin answered. It moves straight on to his sorrow.",
+            "bn": "পরে, ১২:৯০ আয়াতে, তিনি সবাইকে বলবেন: আমি ইউসুফ, আর এ আমার ভাই। সেখানে আগে আসে নাম। এখানে শ্রোতা একজন, আর আয়াতে নামের উল্লেখই নেই, আছে শুধু সম্পর্ক: তোমার ভাই। কথাটিকে পরিচয় দেওয়া হিসেবে নিলে, পরিবারের মধ্যে তা সবার আগে শোনে এই ভাই। যারা জুলুম করেছিল, তাদের আরও অপেক্ষা করতে হবে। আপাতত বাবাকেও। বিনইয়ামীন কী জবাব দিয়েছিল, আয়াত তা জানায় না। কথা সোজা চলে যায় তার দুঃখের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wahb Hears an Offer",
+          "bn": "ওয়াহবের কানে এক প্রস্তাব"
+        },
+        "p": [
+          {
+            "en": "One early voice hears the sentence differently. At-Tabari reports that Wahb ibn Munabbih was asked about it: Yusuf (AS) had told Binyamin that he was his brother, yet people say he stayed unknown to them, working his plan, until they went home. How do these fit? Wahb answered that he had not acknowledged the kinship to him. He said only, I am your brother, in place of your brother who perished. On this reading the words are an offer of brotherhood, and the recognition belongs to a later day.",
+            "bn": "প্রথম যুগের একজন বাক্যটি অন্যভাবে শোনেন। তাবারী জানান, ওয়াহব ইবন মুনাব্বিহকে এ নিয়ে প্রশ্ন করা হয়েছিল। ইউসুফ (আঃ) তো বিনইয়ামীনকে বলে দিয়েছিলেন যে তিনি তার ভাই। অথচ বলা হয়, তারা ফিরে যাওয়া পর্যন্ত তিনি অচেনা থেকেই তাদের সঙ্গে কৌশল করে গেছেন। দুটো মেলে কীভাবে? ওয়াহব জবাব দেন, বংশের পরিচয় তিনি তাকে দেননি। শুধু বলেছিলেন, তোমার যে ভাই মারা গেছে তার জায়গায় আমি তোমার ভাই। এভাবে পড়লে কথাটি ভাই হওয়ার প্রস্তাব, আর চিনতে পারার সময় আসে আরও পরে।"
+          },
+          {
+            "en": "Al-Baghawi's story holds both, one after the other. The host asks his guest his name, his mother's name, and whether he had a brother by her. I had one, he says, and he perished. Would you like me to be your brother in his place? Who could find a brother like you, O king, says Binyamin; but Ya'qub did not father you, nor did Rahil bear you. At that Yusuf (AS) wept, rose, embraced him and said: I am your brother.",
+            "bn": "বাগাভীর কাহিনিতে দুটোই আছে, একটির পর আরেকটি। মেজবান তার নাম জানতে চান, মায়ের নাম জানতে চান, আর জিজ্ঞেস করেন সেই মায়ের ঘরে তার কোনো ভাই ছিল কি না। সে বলে, একজন ছিল, মারা গেছে। তার জায়গায় আমি তোমার ভাই হলে কি তুমি খুশি হবে? বিনইয়ামীন বলে, হে বাদশাহ, আপনার মতো ভাই কে পায়! কিন্তু আপনি তো ইয়াকুবের সন্তান নন, রাহীলও আপনাকে জন্ম দেননি। তখন ইউসুফ (আঃ) কেঁদে ফেললেন, উঠে তাকে জড়িয়ে ধরলেন আর বললেন, আমিই তোমার ভাই।"
+          },
+          {
+            "en": "Ibn Ishaq, Ibn Kathir, the Muyassar and as-Sa'di all take the words as a true disclosure: he told him who he was. At-Tabari sets Wahb's answer beside the other reports without a verdict. So disclosure has most of the voices read here, Wahb's reading stays on record as his, and both are left side by side. The question behind it, how much Binyamin knew when the cup was found in his bag, is taken up in the reflection on 12:70.",
+            "bn": "ইবন ইসহাক, ইবন কাসীর, মুয়াসসার ও সা'দী সবাই কথাটিকে সত্যিকারের পরিচয় দেওয়া হিসেবেই নেন: তিনি কে, তা তাকে জানিয়ে দিলেন। তাবারী ওয়াহবের জবাবটি অন্য বর্ণনাগুলোর পাশে রেখে দেন, তার উপর কোনো রায় দেন না। এখানে পড়া বেশির ভাগ কণ্ঠ তাই পরিচয় দেওয়ার পক্ষে, ওয়াহবের পাঠ থাকে তাঁর নিজের মত হিসেবে, আর দুটোই পাশাপাশি রেখে দেওয়া হল। এর পেছনের প্রশ্নটি হল, পেয়ালা যখন তার মালপত্রে পাওয়া গেল, বিনইয়ামীন তখন কতটুকু জানত। সে আলোচনা আছে ১২:৭০ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Do Not Be Bowed by It",
+          "bn": "দুঃখে নুয়ে পড়ো না"
+        },
+        "p": [
+          {
+            "en": "Fa-la tabta'is: so do not grieve. At-Tabari gives two verbs for it, do not be brought low and do not sorrow, and derives the word from al-bu's, hardship. Qatada, in his report, says: do not grieve and do not despair. Al-Qurtubi, al-Baghawi and as-Sa'di say simply: do not grieve. Ibn Kathir has do not be sorry, and the Muyassar, do not grieve and do not be distressed. Wahb fits the phrase to his own reading: do not let his place sadden you, apparently that of the lost brother.",
+            "bn": "ফালা তাবতাইস: তাই দুঃখ করো না। তাবারী এর জন্য দুটি ক্রিয়া আনেন, ভেঙে পড়ো না আর দুঃখ করো না। শব্দটি তিনি বের করেন আল-বু'স থেকে, যার অর্থ দুর্দশা। তাঁর আনা বর্ণনায় কাতাদা বলেন, দুঃখ করো না, নিরাশও হয়ো না। কুরতুবী, বাগাভী ও সা'দী শুধু বলেন, দুঃখ করো না। ইবন কাসীরের কথায়, আফসোস করো না। মুয়াসসার বলে, দুঃখ করো না, মন ভারও করো না। ওয়াহব কথাটি মেলান নিজের পাঠের সঙ্গে: তার জায়গাটা যেন তোমাকে দুঃখ না দেয়। মনে হয়, হারিয়ে যাওয়া ভাইয়ের জায়গার কথাই বলছেন।"
+          },
+          {
+            "en": "The form tabta'is stands in only one other verse of the Qur'an, 11:36, where Nuh (AS) is told not to grieve over what his people were doing; the reflection there follows the word through its roots. In that verse the comfort comes from Allah to a prophet. In this one a prophet passes comfort to his brother. Both times the grief is given its cause in the same breath, bima kanu, over what they used to do.",
+            "bn": "তাবতাইস রূপটি কুরআনের আর একটিমাত্র আয়াতে আছে, ১১:৩৬। সেখানে নূহ (আঃ)-কে বলা হয়, তাঁর জাতি যা করত তা নিয়ে দুঃখ না করতে। শব্দটির মূল নিয়ে বিস্তারিত কথা আছে ওই আয়াতের আলোচনায়। সেখানে সান্ত্বনা আসে আল্লাহর কাছ থেকে একজন নবীর কাছে। এখানে একজন নবী সান্ত্বনা দিচ্ছেন নিজের ভাইকে। দুই জায়গাতেই দুঃখের কারণটা একই নিঃশ্বাসে বলা আছে, বিমা কানূ, ওরা যা করত তা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Done to Me, or to Us?",
+          "bn": "কষ্টটা কার, আমার না আমাদের?"
+        },
+        "p": [
+          {
+            "en": "Bima kanu ya'malun: over what they used to do. To whom? The verse leaves it open. Ibn Kathir and the Muyassar fill it in as what they did to me. Ibn Ishaq and al-Baghawi have anything they did to us in the past. At-Tabari spreads it widest: whatever went before from your brothers towards you yourself, and towards your brother by your mother, and what they used to do to you before today. Later, in 12:89, Yusuf (AS) will ask them what they did to Yusuf and his brother.",
+            "bn": "বিমা কানূ ইয়ামালূন: ওরা যা করত তা নিয়ে। কার সঙ্গে করত? আয়াত তা খোলা রাখে। ইবন কাসীর ও মুয়াসসার পূরণ করেন এভাবে: ওরা আমার সঙ্গে যা করেছে। ইবন ইসহাক ও বাগাভীতে আছে: অতীতে ওরা আমাদের সঙ্গে যা-ই করেছে। তাবারীর কথা সবচেয়ে ব্যাপক: তোমার ভাইদের তরফ থেকে তোমার নিজের উপর আর তোমার মায়ের পেটের ভাইয়ের উপর আগে যা গেছে, আর আজকের আগে তারা তোমার সঙ্গে যা করত। পরে ১২:৮৯ আয়াতে ইউসুফ (আঃ) তাদের জিজ্ঞেস করবেন, ইউসুফ আর তার ভাইয়ের সঙ্গে তোমরা কী করেছিলে।"
+          },
+          {
+            "en": "Why should he not grieve? The commentaries offer two reasons. In Ibn Ishaq's report, and in al-Baghawi, it is that Allah has been good to us. As-Sa'di looks ahead instead: the outcome is good for us. Neither reason makes the old wrong small, and neither speaks of paying it back. Each turns the brother's eyes from what people did towards what Allah has done, or will bring about. The reasons are the commentators' words, not the verse's.",
+            "bn": "দুঃখ করবে না কেন? তাফসীরে দুটি কারণ পাওয়া যায়। ইবন ইসহাকের বর্ণনায় ও বাগাভীতে কারণটি হল, আল্লাহ আমাদের উপর অনুগ্রহ করেছেন। সা'দী তাকান সামনের দিকে: শেষ পরিণতি আমাদের জন্য ভালো। কোনো কারণই পুরোনো অন্যায়কে ছোট করে দেখায় না, কোনোটিতে বদলা নেওয়ার কথাও নেই। মানুষ কী করেছে সেখান থেকে ভাইয়ের চোখ ফেরানো হচ্ছে আল্লাহ কী করেছেন বা কী করবেন সেদিকে। কারণগুলো মুফাসসিরদের কথা, আয়াতের শব্দ নয়।"
+          },
+          {
+            "en": "The verse speaks of particular brothers in one story, who own their fault in 12:91 and are forgiven in 12:92. It licenses nothing against any living person, family or community. Nor is it a sentence for hushing someone who has been hurt by relatives. Yusuf (AS) had suffered the wrong himself, and he named it while he comforted. Anyone who is being harmed today may speak of it and seek help; nothing here asks them to return to whoever harms them. Grief that takes long to lift is no failure of faith.",
+            "bn": "আয়াতটি বলছে একটি কাহিনির নির্দিষ্ট কয়েকজন ভাইয়ের কথা। ১২:৯১ আয়াতে তারা দোষ স্বীকার করে, ১২:৯২ আয়াতে ক্ষমা পায়। জীবিত কোনো মানুষ, পরিবার বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। আপনজনের হাতে কষ্ট পাওয়া মানুষকে চুপ করিয়ে দেওয়ার বাক্যও এটি নয়। ইউসুফ (আঃ) নিজেই সেই জুলুমের শিকার ছিলেন, আর সান্ত্বনা দেওয়ার সময় তিনি সেটার কথা তুলেছেন। আজ যার উপর জুলুম হচ্ছে, সে তা বলতে পারে, সাহায্যও চাইতে পারে। যে তার ক্ষতি করে, তার কাছে ফিরে যেতে এখানে বলা হচ্ছে না। দুঃখ কাটতে সময় লাগলে তা ঈমানের ব্যর্থতা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Told, Others Not Yet",
+          "bn": "একজন জানল, বাকিরা এখনো নয়"
+        },
+        "p": [
+          {
+            "en": "The secret was to stay a secret. Ibn Kathir and the Muyassar say he ordered his brother to hide it from the others, and in Ibn Ishaq's report the words are: tell them nothing of what I have told you. Ibn Kathir adds that the two agreed he would find a way to keep him there, honoured and esteemed. As-Sa'di likewise says he told him what he meant to do so that he could stay with him until the matter reached its end. The plan itself begins in 12:70.",
+            "bn": "গোপন কথাটি গোপনই থাকার কথা। ইবন কাসীর ও মুয়াসসার বলেন, তিনি ভাইকে আদেশ করেছিলেন অন্যদের কাছে তা লুকিয়ে রাখতে। ইবন ইসহাকের বর্ণনায় কথাটা এমন: আমি তোমাকে যা জানালাম, তার কিছুই ওদের জানাবে না। ইবন কাসীর আরও বলেন, দুজনে একমত হলেন যে তিনি কোনো উপায়ে তাকে সম্মান ও মর্যাদার সঙ্গে নিজের কাছে রেখে দেবেন। সা'দীও বলেন, ব্যাপারটা শেষ হওয়া পর্যন্ত তাকে কাছে রাখতে তিনি কী করতে চান, তা তাকে জানিয়ে দিলেন। সেই পরিকল্পনার শুরু ১২:৭০ আয়াতে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an raises what many readers feel here. He sent for his brother and made himself known to him; why, then, send no word to their father? Its answer is that in those long years he had many chances to do so, but the matter was a divine decree, made known to him through revelation. Allah had not given him leave, because Ya'qub (AS) was yet to be tested once more by parting from Binyamin. That is the commentary's explanation, not the verse's wording. It lays no blame on Yusuf (AS) or Ya'qub (AS).",
+            "bn": "অনেক পাঠকের মনে এখানে যে প্রশ্ন জাগে, মাআরিফুল কুরআন সেটাই তোলে। ভাইকে তিনি ডেকে আনালেন, তাকে নিজের পরিচয়ও দিলেন। তাহলে বাবাকে খবর পাঠালেন না কেন? জবাবে বলা হয়, দীর্ঘ ওই বছরগুলোতে সুযোগ তাঁর অনেক ছিল। কিন্তু ব্যাপারটা ছিল আল্লাহর ফয়সালা, যা তাঁকে ওহীর মাধ্যমে জানানো হয়েছিল। আল্লাহ তাঁকে অনুমতি দেননি, কারণ বিনইয়ামীনের বিচ্ছেদ দিয়ে ইয়াকুব (আঃ)-এর আরেকবার পরীক্ষা বাকি ছিল। এটি তাফসীরের ব্যাখ্যা, আয়াতের শব্দ নয়। এতে ইউসুফ (আঃ) বা ইয়াকুব (আঃ) কারও উপরই কোনো দোষ আসে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nearness Before the Words",
+          "bn": "আগে কাছে টানা, পরে কথা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse, and none gives an occasion of revelation. A general saying of the Prophet ﷺ, about Muslims and not about this story, runs the same way. Al-Bukhari (2442) records from 'Abdullah ibn 'Umar (RA) that whoever brings a Muslim out of a distress, Allah will bring him out of a distress of the Day of Resurrection; the reflection on 49:10 gives the wording.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে হাদীস জুড়ে দেয় না, নাযিলের কোনো উপলক্ষও জানায় না। নবী ﷺ-এর একটি সাধারণ হাদীস একই দিকে ইশারা করে, যা মুসলিমদের নিয়ে বলা, এ কাহিনি নিয়ে নয়। বুখারী (২৪৪২) আবদুল্লাহ ইবন উমর (রাঃ) থেকে বর্ণনা করেন: কেউ কোনো মুসলিমের একটি কষ্ট দূর করলে আল্লাহ কিয়ামতের দিন তার একটি কষ্ট দূর করে দেবেন। হাদীসটির শব্দ আছে ৪৯:১০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Look at the order the verse keeps. He drew his brother near, then told him who he was to him, and only then spoke about the grief. We often start from the last step, with do not be sad sent from a distance. Most of us cannot give back what a person has lost. We can see who is sitting without company at a wedding, at iftar or in a new city, make a place beside us, and let them know they belong with us.",
+            "bn": "আয়াতের ধারাটা লক্ষ করুন। আগে তিনি ভাইকে কাছে টানলেন, তারপর জানালেন তিনি তার কে হন, তারও পরে দুঃখের কথা তুললেন। আমরা প্রায়ই শুরু করি শেষ ধাপ থেকে, দূর থেকে 'মন খারাপ কোরো না' লিখে পাঠিয়ে। কারও হারানো জিনিস ফিরিয়ে দেওয়া আমাদের বেশির ভাগের পক্ষে সম্ভব নয়। তবে বিয়েবাড়িতে, ইফতারে বা অচেনা শহরে কে একা বসে আছে, তা আমরা দেখতে পারি। পাশে একটু জায়গা করে দিতে পারি, আর বুঝিয়ে দিতে পারি যে সে আমাদেরই একজন।"
+          }
+        ]
+      }
+    ]
+  },
   "12:70": {
     "sections": [
       {

@@ -79481,6 +79481,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When your work succeeds, say first whose mercy it was, accept that it will one day end, and lean on the promise of your Lord, which is always true.",
     "lessonBn": "কাজ সফল হলে আগে বলুন এ কার রহমত। মেনে নিন, একদিন এর শেষ আছে। আর ভরসা রাখুন আপনার রবের ওয়াদার উপর, যা সব সময় সত্য।"
+  },
+  "12:69": {
+    "reflectionEn": "They come before a powerful man in a hungry year, one of them carrying an old absence. His brother was lost to him long ago. The man of rank draws him close and says a few quiet words: I am your brother, so do not grieve over what they used to do. He does not pretend that nothing happened. He names it, and asks that it weigh no longer. I think of those who sit at a full table with a hurt nobody mentions. Who in my family is standing a little apart? The comfort here is no long speech. First comes nearness, then the tie, and only then a gentle word about the pain. I can learn that order, even when I cannot give back what was lost.",
+    "reflectionBn": "অভাবের বছরে তারা এসেছে এক ক্ষমতাবান মানুষের সামনে। তাদের একজনের বুকে পুরোনো এক শূন্যতা। বহুদিন আগে সে ভাই হারিয়েছে। উঁচু পদের মানুষটি তাকে কাছে টেনে নেন, আর নিচু স্বরে অল্প কটি কথা বলেন: আমিই তোমার ভাই, তাই ওরা যা করত তা নিয়ে দুঃখ করো না। কিছুই হয়নি, এমন ভান তিনি করেন না। যা ঘটেছে তার কথা তোলেন, আর চান সেই ভার যেন আর বুকে চেপে না থাকে। আমার মনে পড়ে তাদের কথা, যারা ভরা দস্তরখানে বসেও এমন এক কষ্ট বয়ে বেড়ায়, যার কথা কেউ তোলে না। আমার নিজের পরিবারে কে একটু আলাদা হয়ে দাঁড়িয়ে আছে? এখানে সান্ত্বনা মানে লম্বা বক্তৃতা নয়। আগে কাছে টানা, তারপর সম্পর্কের কথা, তারও পরে কষ্ট নিয়ে একটা নরম কথা। যা হারিয়ে গেছে তা হয়তো ফিরিয়ে দিতে পারব না, তবু এই ধারাটা শিখতে পারি।",
+    "pointsEn": [
+      "Who in my family or circle tends to be left without company, and what would it take to bring them close this week?",
+      "When someone is hurting, do I come near first, or do I start with advice?",
+      "Is there an old wrong between relatives that everyone avoids, so that the one who was hurt carries it alone?",
+      "What good has Allah placed in my life since a painful time, and have I thanked Him for it?",
+      "When a person trusts me with something private, can I keep it until they are ready for others to know?"
+    ],
+    "pointsBn": [
+      "আমার পরিবারে বা চেনাজানার মধ্যে কে প্রায়ই সঙ্গীহীন থেকে যায়? এ সপ্তাহে তাকে কাছে টানতে আমার কী করা দরকার?",
+      "কেউ কষ্টে থাকলে আমি কি আগে তার কাছে যাই, নাকি শুরুতেই উপদেশ দিতে বসি?",
+      "আত্মীয়দের মধ্যে কি এমন কোনো পুরোনো অন্যায় আছে, যার কথা সবাই এড়িয়ে যায়, আর যে কষ্ট পেয়েছে সে একাই তা বয়ে বেড়ায়?",
+      "কষ্টের একটা সময়ের পর আল্লাহ আমার জীবনে কী কী ভালো দিয়েছেন? আমি কি সেজন্য তাঁর শুকরিয়া আদায় করেছি?",
+      "কেউ ভরসা করে নিজের গোপন কথা বললে, সে নিজে অন্যদের জানাতে চাওয়ার আগ পর্যন্ত আমি কি তা আগলে রাখতে পারি?"
+    ],
+    "lessonEn": "Notice the one who has been left alone, draw them close before you advise them, and when they are ready, help them see the good Allah has given beside the old hurt.",
+    "lessonBn": "যে একা পড়ে গেছে তার দিকে খেয়াল করুন, উপদেশের আগে তাকে কাছে টানুন, আর সে প্রস্তুত হলে পুরোনো কষ্টের পাশে আল্লাহর দেওয়া ভালোটুকুও দেখতে তাকে সাহায্য করুন।"
   }
 };
 
