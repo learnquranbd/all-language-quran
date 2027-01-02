@@ -82975,6 +82975,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you have done wrong, stop polishing the explanation: admit it to Allah, leave it, and ask for the pardon that wipes away what no excuse can.",
     "lessonBn": "ভুল করে ফেললে ব্যাখ্যা সাজানো থামান। আল্লাহর কাছে তা স্বীকার করুন, কাজটা ছাড়ুন, আর তাঁর ক্ষমা চান। ওজর যা মুছতে পারে না, তাঁর ক্ষমা তা মুছে দেয়।"
+  },
+  "48:12": {
+    "reflectionEn": "They had said they were busy. The answer goes behind the words: you thought the Messenger and the believers would never come home. Then it says that this was made pleasing in their hearts. I know how such a thing can happen. A dark guess arrives, I give it a chair, and soon nothing else seems possible and I am calling it realism. Here the guess was about Allah as well, that He would leave His Messenger without help. And the travellers came home. A passing fear is not what this verse blames, and I may not point it at anyone else. I only ask which forecast I have been keeping comfortable, and what it assumes about my Lord.",
+    "reflectionBn": "তারা বলেছিল, ব্যস্ত ছিলাম। জবাব যায় কথার পেছনে: তোমরা ভেবেছিলে, রাসূল আর মুমিনরা আর কোনোদিন ঘরে ফিরবেন না। তারপর বলা হয়, তাদের মনে সেটা সুন্দর করে সাজানো হয়েছিল। এমনটা কীভাবে হয়, তা আমার চেনা। মনে একটা অন্ধকার আন্দাজ আসে, আমি তাকে বসতে দিই, কদিন পরে আর কিছু যে ঘটতে পারে তা মাথাতেই আসে না, আর আমি তার নাম দিই বাস্তববুদ্ধি। এখানে আন্দাজটা ছিল আল্লাহকে নিয়েও: তিনি তাঁর রাসূলকে সাহায্য ছাড়া ফেলে রাখবেন। অথচ সেই মুসাফিররা ঘরে ফিরেছিলেন। হঠাৎ আসা ভয়কে এ আয়াত দোষ দেয় না, আর আয়াতটি অন্য কারও দিকে তাক করার অধিকারও আমার নেই। আমি শুধু নিজেকে জিজ্ঞেস করি: কোন অশুভ আন্দাজকে এতদিন আরামে পুষে রেখেছি, আর তাতে আমার রবকে নিয়ে কী ধরে নেওয়া আছে?",
+    "pointsEn": [
+      "What have I decided will never happen, and did I ever seriously picture the other outcome?",
+      "Which gloomy guess have I repeated so often that it now feels like a fact?",
+      "When I count what is against me, do I leave Allah's help out of the count?",
+      "Have I ever been a little pleased to expect the worst for someone who did the right thing while I stayed back?",
+      "When a fear comes that I did not ask for, what short du'a could I set beside it?"
+    ],
+    "pointsBn": [
+      "কোন জিনিসটা আমি ধরেই নিয়েছি যে কোনোদিন হবে না? উল্টোটা ঘটলে কেমন হতো, তা কি একবারও মন দিয়ে ভেবেছি?",
+      "কোন অশুভ আন্দাজটা বারবার বলতে বলতে এখন আমার কাছে সত্যি বলেই মনে হয়?",
+      "আমার বিপক্ষে কী কী আছে, তা গোনার সময় আল্লাহর সাহায্যের কথাটা কি হিসাব থেকে বাদ পড়ে যায়?",
+      "কেউ ঠিক কাজে এগিয়ে গেছে আর আমি পিছিয়ে থেকেছি, তখন তার খারাপ কিছু হবে ভেবে কি আমার মনে একটু হলেও স্বস্তি এসেছে?",
+      "না চাইতেই যখন মনে ভয় আসে, তার পাশে কোন ছোট্ট দোয়াটি রাখতে পারি?"
+    ],
+    "lessonEn": "Do not let a dark guess settle until it feels certain; leave room for the good Allah can bring, and never leave His help out of the count.",
+    "lessonBn": "অশুভ আন্দাজকে মনে এমনভাবে গেড়ে বসতে দেবেন না যে তা নিশ্চিত সত্য বলে মনে হয়। আল্লাহ যে ভালোটা আনতে পারেন, তার জন্য জায়গা রাখুন, আর হিসাব থেকে তাঁর সাহায্যকে কখনো বাদ দেবেন না।"
   }
 };
 

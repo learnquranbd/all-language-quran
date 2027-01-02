@@ -1231,6 +1231,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "48:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Excuse Left Unsaid",
+          "bn": "অজুহাতে যে কথাটা ছিল না"
+        },
+        "p": [
+          {
+            "en": "Bal zanantum an lan yanqaliba r-rasulu wa-l-mu'minuna ila ahlihim abada: no, you thought that the Messenger and the believers would never return to their families. In 48:11 the bedouins who stayed behind had named their property and their families. Here the word bal sets that aside. At-Tabari paraphrases: it was not because you were busy with your property and your families that you stayed back from the Messenger of Allah ﷺ; you stayed at home because you thought that he and those with him would perish.",
+            "bn": "বাল যানানতুম আন লান ইয়ানকালিবার রাসূলু ওয়াল মু'মিনূনা ইলা আহলীহিম আবাদা: না, বরং তোমরা ভেবেছিলে, রাসূল আর মুমিনরা আর কখনো তাঁদের পরিবারের কাছে ফিরবেন না। পিছিয়ে থাকা বেদুঈনরা ৪৮:১১ আয়াতে নিজেদের সম্পদ আর পরিবারের কথা বলেছিল। এখানে 'বাল' শব্দটি সে কথা সরিয়ে দেয়। তাবারী অর্থটা খুলে বলেন: সম্পদ আর পরিবার নিয়ে ব্যস্ত ছিলে বলে তোমরা রাসূলুল্লাহ ﷺ-এর সঙ্গ ছেড়ে পেছনে থাকোনি। ঘরে বসে ছিলে এই ভেবে যে তিনি ও তাঁর সঙ্গীরা ধ্বংস হয়ে যাবেন।"
+          },
+          {
+            "en": "Ibn 'Ashur ties the sentence to what comes just before it, the words that ended with Allah aware of what you do. This verse, he says, opens up that awareness: He knew what you did, and your thought was part of it. Abu as-Su'ud fills in the calculation behind the thought. You feared that if you were with them, what struck them would strike you as well; that is why you stayed, and not for the excuses you gave. How the excuse was worded, and what asking forgiveness should have meant, is told in the reflection on 48:11.",
+            "bn": "ইবন আশূর বাক্যটিকে জোড়েন ঠিক আগের কথার সঙ্গে, যার শেষে ছিল: তোমরা যা করো আল্লাহ তার খবর রাখেন। তাঁর মতে এ আয়াত সেই খবরটাই খুলে দেখায়: তোমরা কী করেছ তা তিনি জানতেন, আর তোমাদের এই ভাবনাও তার মধ্যে পড়ে। ভাবনার পেছনের হিসাবটা দেখান আবুস সুঊদ। তোমরা ভয় পেয়েছিলে, সঙ্গে গেলে তাঁদের যা হবে তোমাদেরও তা-ই হবে। পেছনে থাকার কারণ এটাই, মুখে বলা অজুহাতগুলো নয়। অজুহাতটা কোন ভাষায় দেওয়া হয়েছিল, আর মাগফিরাত চাওয়ার মানে কী হওয়ার কথা ছিল, তা আছে ৪৮:১১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "One thing needs saying before going further. The people addressed are those bedouins who stayed behind from one journey, to al-Hudaybiya, and what was in their hearts is known here only because Allah disclosed it. The verse passes no judgement on desert people or village people as such, and it licenses nothing against any living person, tribe or community. The words that follow are heavy, and this limit goes with them to the end.",
+            "bn": "আর এগোনোর আগে একটা কথা বলে রাখা দরকার। এখানে সম্বোধন করা হয়েছে সেই বেদুঈনদের, যারা একটি সফরে, হুদাইবিয়ার সফরে, পিছিয়ে ছিল। তাদের মনে কী ছিল, তা এখানে জানা যায় শুধু আল্লাহ জানিয়েছেন বলে। মরুভূমির মানুষ বা গ্রামের মানুষ বলেই কাউকে এ আয়াত বিচার করে না। জীবিত কোনো মানুষ, গোত্র বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। সামনের কথাগুলো ভারী, আর এই সীমাটা শেষ পর্যন্ত সেগুলোর সঙ্গে থাকবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never, and Then Ever",
+          "bn": "'কখনো না', তার উপর আরও জোর"
+        },
+        "p": [
+          {
+            "en": "The thought is reported in strong words. Ibn 'Ashur explains the verb yanqalib as going back to the place of dwelling. He notes that lan gives a lasting negation, and that abada, ever, is added to strengthen it, because their thought was strong. They did not merely worry that the journey might go badly. At-Tabari gives the content: the enemy would wipe them out, so they would not come back to you, ever. Ibn Kathir adds a detail: that nobody would return even to bring the news.",
+            "bn": "ভাবনাটা জানানো হয়েছে জোরালো শব্দে। ইবন আশূর বলেন, ইয়ানকালিব মানে মানুষ যেখানে থাকে সেখানে ফিরে যাওয়া। তিনি আরও জানান, 'লান' এমন 'না' বোঝায় যা চলতেই থাকে। তার উপর 'আবাদা' এসে জোর বাড়িয়েছে, কারণ তাদের ধারণাটাও ছিল জোরালো। সফরটা খারাপ হতে পারে, এমন সাধারণ দুশ্চিন্তা এ নয়। ভাবনাটা কী ছিল, তাবারী তা বলেন: শত্রু তাঁদের সমূলে শেষ করে দেবে, তাই তাঁরা আর কখনো তোমাদের কাছে ফিরবেন না। ইবন কাসীর আরেকটু যোগ করেন: খবরটা এনে দেওয়ার মতো কেউও ফিরবে না।"
+          },
+          {
+            "en": "Al-Biqa'i stops at the title. The verse does not say Muhammad; it says the Messenger. Someone who sends a messenger towards a goal and cannot help him reach it, he reasons, would be unable to do what he wants. So the word itself shows what was wrong with the thought: it was a thought about Him who sent him. He also remarks that those who went are honoured here with the name the believers, a description that speaks of firmness. The people written off as lost are named in the same breath as the Messenger ﷺ.",
+            "bn": "বিকাঈ থামেন উপাধিটির কাছে। আয়াতে 'মুহাম্মাদ' বলা হয়নি, বলা হয়েছে 'রাসূল'। তাঁর যুক্তি এরকম: কেউ যদি কোনো লক্ষ্যে দূত পাঠায় অথচ সেখানে পৌঁছাতে তাকে সাহায্য করতে না পারে, তবে সে নিজের ইচ্ছা পূরণেই অক্ষম। ভাবনাটার গলদ কোথায়, শব্দটা নিজেই তা দেখিয়ে দেয়: যিনি পাঠিয়েছেন, ভাবনাটা আসলে তাঁকে নিয়েই। বিকাঈ আরও বলেন, যাঁরা গিয়েছিলেন তাঁদের এখানে সম্মান করে 'মুমিন' বলা হয়েছে, আর এই পরিচয় দৃঢ়তার কথা বলে। যাঁদের শেষ বলে ধরে নেওয়া হয়েছিল, রাসূল ﷺ-এর নামের পাশেই তাঁদের নাম এল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Camel's Head to Eat",
+          "bn": "এক উটের মাথাতেই যাদের পেট ভরে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi pass on a saying of these people, without giving a chain for it: Muhammad and his Companions are akalat ra's, eaters of a single head, and they will not return. In al-Baghawi they go on: so where are you going with him? Wait and see what becomes of them. Ibn 'Ashur explains the idiom. It is a way of saying few, a party that the head of one camel would feed, few beside Quraysh and those allied with it.",
+            "bn": "কুরতুবী ও বাগাভী এদের একটি কথা পৌঁছে দেন, তবে কোনো সনদ দেন না: মুহাম্মাদ আর তাঁর সঙ্গীরা তো 'আকালাতু রা'স', একটা মাথা খেয়েই যাদের হয়ে যায়, ওরা আর ফিরবে না। বাগাভীর বর্ণনায় কথা আরও এগোয়: তাহলে তাঁর সঙ্গে তোমরা যাচ্ছ কোথায়? অপেক্ষা করো, দেখো ওদের কী হয়। বাগধারাটির অর্থ বলেন ইবন আশূর। এ হলো অল্প বোঝানোর একটা ধরন: এমন ছোট দল, এক উটের মাথাতেই যাদের পেট ভরে। কুরাইশ আর তাদের মিত্রদের পাশে তাঁরা ছিলেন সামান্য কজন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an puts the party at 1,400. Al-Biqa'i says what lay under the joke: in those hearts the idolaters loomed large and the believers looked small. Our own observation is that the count was not absurd, for they really were few, but the sum had a missing line. It counted men and allies on both sides, and it did not count the One who had sent the Messenger ﷺ. At-Tabari's gloss of the evil thought names exactly that gap: you thought that Allah would not help Muhammad ﷺ and his believing Companions against their enemies.",
+            "bn": "মাআরিফুল কুরআন দলটির সংখ্যা বলে ১,৪০০। ঠাট্টাটার তলায় কী ছিল, বিকাঈ তা বলেন: ওই মনগুলোতে মুশরিকরা ছিল মস্ত বড়, আর মুমিনরা তুচ্ছ। আমাদের নিজেদের পর্যবেক্ষণ হলো, গোনাটা আজগুবি ছিল না, তাঁরা সত্যিই অল্প ছিলেন, তবে হিসাবটায় একটা ঘর ফাঁকা ছিল। দুই পক্ষের লোক আর মিত্র গোনা হয়েছে, কিন্তু রাসূল ﷺ-কে যিনি পাঠিয়েছেন, তাঁকে ধরা হয়নি। মন্দ ধারণাটির ব্যাখ্যায় তাবারী ঠিক এই ফাঁকটার কথাই বলেন: তোমরা ভেবেছিলে, শত্রুর বিরুদ্ধে আল্লাহ মুহাম্মাদ ﷺ ও তাঁর মুমিন সাহাবীদের সাহায্য করবেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Did the Decorating?",
+          "bn": "মনে সাজিয়ে দিল কে?"
+        },
+        "p": [
+          {
+            "en": "Wa-zuyyina dhalika fi qulubikum: and that was made pleasing in your hearts. The verb is passive and names no one. At-Tabari, al-Baghawi and al-Muyassar say Shaytan did it. Al-Qurtubi leaves two answers open: this adorning is from Shaytan, or Allah creates it in their hearts. Az-Zamakhshari also allows both, and says both are found in the Qur'an; 27:24 and 27:4 are examples. Abu Hayyan says the doer is Allah, and records another view, that it is someone to whom adorning is ascribed as a figure of speech. We report the answers and take no side.",
+            "bn": "ওয়া যুয়্যিনা যালিকা ফী কুলূবিকুম: আর তোমাদের মনে সেটাকে সুন্দর করে সাজানো হয়েছিল। কে সাজাল, ক্রিয়াটি তা বলে না। তাবারী, বাগাভী ও মুয়াসসার বলেন, কাজটা শয়তানের। কুরতুবী দুটি জবাব খোলা রাখেন: এ সাজানো শয়তানের পক্ষ থেকে, অথবা আল্লাহই তা তাদের মনে সৃষ্টি করেন। যামাখশারীও দুটোই মানেন, আর বলেন কুরআনে দুটোই এসেছে। ২৭:২৪ ও ২৭:৪ তার উদাহরণ। আবু হাইয়ান বলেন, কর্তা আল্লাহ। সঙ্গে আরেকটি মতও জানান: কর্তা অন্য কেউ, যার দিকে সাজানোর কাজটা ফেরানো হয় রূপক অর্থে। আমরা জবাবগুলো জানালাম, কোনো পক্ষ নিলাম না।"
+          },
+          {
+            "en": "What was it that became pleasing? Al-Baghawi says the thought itself. Al-Qurtubi says hypocrisy. As-Samarqandi says staying behind. At-Tabari links two of these: Shaytan made the thought look good and sound to you, until staying away from him looked good as well. Al-Alusi records another view, that the outcome itself was made lovely to them, so that they liked the idea of the believers not returning. He thinks the thought suits the context better. Whichever it was, we ourselves hear in the word something liked, and not only something believed.",
+            "bn": "কোন জিনিসটা সুন্দর ঠেকল? বাগাভী বলেন, সেই ধারণাটাই। কুরতুবী বলেন, নিফাক। সামারকান্দী বলেন, পেছনে থেকে যাওয়া। তাবারী এর দুটিকে এক সুতোয় গাঁথেন: শয়তান ধারণাটাকে তোমাদের কাছে সুন্দর আর সঠিক বানিয়ে দেখাল, শেষে তাঁর সঙ্গ ছেড়ে থাকাটাও সুন্দর লাগল। আলূসী আরেকটি মত জানান: পরিণতিটাই তাদের কাছে মধুর হয়ে উঠেছিল, মুমিনরা আর ফিরবেন না ভাবতে তাদের ভালো লাগছিল। তবে তাঁর মতে প্রসঙ্গের সঙ্গে ধারণার কথাটাই বেশি মেলে। যেভাবেই পড়া হোক, আমাদের নিজেদের কানে শব্দটা শুধু বিশ্বাস করার কথা বলে না, ভালো লাগার কথাও বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The First Picture That Arrives",
+          "bn": "যে ছবিটা সবার আগে ভাসে"
+        },
+        "p": [
+          {
+            "en": "How does a guess turn into a certainty? Ar-Razi reads the verse as giving the order: first you thought, then Shaytan made your thought pleasing to you, until you were sure of it. A doubtful idea, he says, may be dressed up in this way and have fancies added to it, until a heedless person takes it as settled. As-Sa'di describes the same slow movement, a thought that went on being adorned until it took firm hold; the reflection on 48:13 gives his words and the causes he names.",
+            "bn": "একটা আন্দাজ কী করে নিশ্চয়তা হয়ে ওঠে? রাযীর পাঠে আয়াতটি ধাপগুলো দেখায়: প্রথমে তোমরা ধারণা করলে, তারপর শয়তান সেই ধারণাকে তোমাদের কাছে সুন্দর করে তুলল, শেষে তোমরা নিশ্চিত হয়ে গেলে। তিনি বলেন, সন্দেহের কথাকেও এভাবে সাজানো যায়, তার সঙ্গে জুড়ে দেওয়া যায় নানা কল্পনা, আর অসতর্ক মানুষ তাকেই পাকা কথা ধরে নেয়। সা'দীও এই ধীর গতির কথা বলেন: ধারণাটা সাজতেই থাকল, শেষে মনে শক্ত হয়ে বসে গেল। তাঁর কথাগুলো আর তিনি যে কারণগুলো দেখান, তা আছে ৪৮:১৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn 'Ashur looks closer. The thought pleased them, he says, because they never supposed the other possibility, that the Messenger ﷺ might come back safe. Feeble judgement, in his account, takes from the pictures of what may happen only the one that shows itself first, and it shows itself first because it is already loved. Then it is adorned, the mind is absorbed in it, and nothing is ready when something else happens. On his reading, the gloomy forecast began as a wish. A mind that sees the worst because it is afraid is another matter. That distinction is ours, and the last section returns to it.",
+            "bn": "ইবন আশূর আরও কাছে গিয়ে দেখেন। তাঁর মতে, ধারণাটা তাদের ভালো লেগেছিল, কারণ অন্য সম্ভাবনাটা তারা কখনো ভেবেই দেখেনি: রাসূল ﷺ নিরাপদে ফিরেও আসতে পারেন। সামনে কী ঘটতে পারে, তার অনেক ছবির মধ্যে, তাঁর ভাষ্যে, দুর্বল বিচারবুদ্ধি শুধু সেটাই নেয়, যা প্রথমে চোখে ভাসে। আর সেটা প্রথমে ভাসে, কারণ ছবিটা আগে থেকেই প্রিয়। এরপর ছবিটা সাজে, মন তাতেই মজে থাকে, তাই অন্য কিছু ঘটলে তার জন্য কোনো প্রস্তুতি থাকে না। তাঁর পাঠে অশুভ এই আন্দাজের শুরু একটা ইচ্ছা থেকে। ভয় পেয়ে যে মন সবচেয়ে খারাপটাই দেখে, তার কথা আলাদা। এই পার্থক্যটা আমাদের করা, শেষ অংশে এ কথায় আবার ফেরা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Repeated, or a Second Thought?",
+          "bn": "একই ধারণা, নাকি আরেকটা?"
+        },
+        "p": [
+          {
+            "en": "Wa-zanantum zanna s-saw': and you thought an evil thought. Is this the thought already named, or another? Ar-Razi sets out both. If it is the same, the verse returns to it to say that it was corrupt. If it is another, it may be that Allah would break His promise, or that the Messenger ﷺ was not truthful in what he said. Abu as-Su'ud also allows both: a repetition that sharpens the rebuke and stamps the thought as evil, or a wider phrase that takes in their other corrupt thoughts too.",
+            "bn": "ওয়া যানানতুম যান্নাস সাও': আর তোমরা মন্দ ধারণা করেছিলে। এটা কি আগের ধারণাটাই, নাকি আরেকটা? রাযী দুই পথই দেখান। একই হলে আয়াত তার কাছে ফিরে এসেছে এ কথা বলতে যে ধারণাটা ছিল নষ্ট। আলাদা হলে তা হতে পারে এই যে আল্লাহ তাঁর ওয়াদা ভাঙবেন, কিংবা রাসূল ﷺ যা বলেছেন তা সত্য নয়। আবুস সুঊদও দুটোই মানেন: হয় কথাটা আবার বলে তিরস্কার কড়া করা হয়েছে আর ধারণাটার গায়ে মন্দের ছাপ মারা হয়েছে, নয়তো কথাটা আরও ব্যাপক, তাদের অন্য সব নষ্ট ধারণাও এর ভেতরে পড়ে।"
+          },
+          {
+            "en": "Ibn 'Ashur takes it as wider. They were sure the travellers would be wiped out, he says, and then that the idolaters would march on Madinah with other tribes, and that the believers left there would lose heart and give up the religion. Abu Hayyan offers a different shade. If it is the first thought, it may be called evil because it ended by grieving them, once what they expected had failed. The same phrase is discussed in the reflection on 48:6.",
+            "bn": "ইবন আশূর একে আরও ব্যাপক অর্থে নেন। তাঁর ভাষ্যে, তারা নিশ্চিত ছিল যে সফরকারীরা সমূলে শেষ হয়ে যাবেন। তারপর মুশরিকরা আরও গোত্র জুটিয়ে মদীনার দিকে আসবে, আর সেখানে থেকে যাওয়া মুমিনরা মনোবল হারিয়ে দ্বীন ছেড়ে দেবেন। আবু হাইয়ান অন্য এক দিক দেখান। এটা প্রথম ধারণাটাই হলে তাকে মন্দ বলা যায় এ জন্য যে শেষে তা তাদেরই দুঃখ দিয়েছে, কারণ যা ভেবেছিল তা ঘটেনি। একই শব্দবন্ধের কথা আছে ৪৮:৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ruined Before, or Ruined By It?",
+          "bn": "আগেই ধ্বংস, নাকি এই ধারণায়?"
+        },
+        "p": [
+          {
+            "en": "Wa-kuntum qawman bura: the verse ends by calling them a people bur. Ibn Kathir gives the word as perished, from Ibn 'Abbas (RA), Mujahid and others. Qatada says corrupt. Ibn Zayd, in at-Tabari, says bur describes people in whom there is nothing of good, and Ibn Bahr, in al-Qurtubi, says wicked. At-Tabari's own gloss joins two of these: perished people, fit for no good. Ibn 'Ashur explains that the ruin meant belongs to the inner life, an absence of good in religion and for the Hereafter. Pictures from the market and the field that explain the word are in the reflection on 25:17 and 25:18.",
+            "bn": "ওয়া কুনতুম কাওমান বূরা: আয়াতের শেষে তাদের বলা হলো 'বূর' এক দল মানুষ। ইবন কাসীর শব্দটির অর্থ দেন ধ্বংসপ্রাপ্ত, আর তা আনেন ইবন আব্বাস (রাঃ), মুজাহিদ ও আরও কয়েকজন থেকে। কাতাদা বলেন, নষ্ট। তাবারীর বর্ণনায় ইবন যায়দ বলেন, বূর সে-ই, যার মধ্যে ভালোর কিছুই নেই। কুরতুবীর বর্ণনায় ইবন বাহর বলেন, মন্দ লোক। তাবারীর নিজের ব্যাখ্যায় দুটি অর্থ মিলে যায়: ধ্বংস হয়ে যাওয়া মানুষ, কোনো ভালো কাজের যোগ্য নয়। ইবন আশূর বলেন, এখানে ধ্বংস মানে ভেতরের ধ্বংস: দ্বীন আর আখিরাতের জন্য কোনো কল্যাণ না থাকা। হাটবাজার আর খেতের যে ছবি দিয়ে শব্দটা বোঝানো হয়, তা আছে ২৫:১৭ ও ২৫:১৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Which came first? Ar-Razi leaves both open: by that thought you became ruined, or you were ruined at root and so you thought it. Al-Jalalayn takes the first way, ruined before Allah by this thought. As-Sa'di takes the second and makes it a cause: had there been good in them, this would not have been in their hearts. One thing we notice ourselves. At-Tabari uses the same Arabic root, to perish, for what they expected to befall the travellers and for what they themselves had become.",
+            "bn": "কোনটা আগে? রাযী দুটোই খোলা রাখেন: এই ধারণার কারণে তোমরা ধ্বংস হয়ে গেলে, অথবা গোড়াতেই তোমরা ধ্বংস ছিলে, তাই এমন ধারণা করলে। জালালাইন প্রথম পথে যায়: এই ধারণার কারণেই আল্লাহর কাছে ধ্বংসপ্রাপ্ত। সা'দী নেন দ্বিতীয়টি, আর একেই কারণ বানান: তাদের মধ্যে ভালো কিছু থাকলে এ জিনিস তাদের মনে জায়গা পেত না। একটা ব্যাপার আমাদের নিজেদের চোখে পড়ে। সফরকারীদের কী হবে বলে তারা ভেবেছিল, আর তারা নিজেরা কী হয়ে গিয়েছিল, দুটোই বলতে তাবারী একই আরবি ধাতুর শব্দ আনেন, যার অর্থ ধ্বংস হওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not the Last Word on Them",
+          "bn": "তাদের নিয়ে এটাই শেষ কথা নয়"
+        },
+        "p": [
+          {
+            "en": "These are heavy words, and they have limits. Ibn Kathir says this staying behind was not that of someone excused, nor of someone merely disobedient, but of hypocrisy. That is his reading of what Allah disclosed about certain people on one journey. Al-Biqa'i is severe as well: in his view they had been formed upon that corruption. Yet he adds at once that this looks at the group as a group and not at every individual, because many of them afterwards became sincere and stood firm. Ma'arif al-Qur'an puts it in narrower words: according to some versions, some of them later repented and became sincere Muslims.",
+            "bn": "কথাগুলো ভারী, তবে এর সীমাও আছে। ইবন কাসীর বলেন, এই পেছনে থাকা কোনো ওজরওয়ালা মানুষের পেছনে থাকা নয়, শুধু গুনাহগারেরও নয়, এ ছিল নিফাকের। একটি সফরের কিছু নির্দিষ্ট মানুষ সম্পর্কে আল্লাহ যা জানিয়েছেন, এ তাঁর সেই কথার পাঠ। বিকাঈর কথাও কড়া: তাঁর মতে, ওই নষ্ট অবস্থার উপরেই তারা গড়া ছিল। তবে সঙ্গে সঙ্গেই তিনি যোগ করেন, কথাটা গোটা দলের দিকে তাকিয়ে, প্রত্যেকের দিকে আলাদা করে নয়। কারণ পরে তাদের অনেকেই খাঁটি মুমিন হয়েছিলেন আর অটল ছিলেন। মাআরিফুল কুরআনের কথা আরও সীমিত: কোনো কোনো বর্ণনামতে তাদের কেউ কেউ পরে তওবা করে খাঁটি মুসলিম হয়েছিলেন।"
+          },
+          {
+            "en": "So the limit stated at the start holds here too. The verse gives no one the right to call a Muslim a hypocrite, or to treat someone who stayed at home, or who is worried, as the people of this verse. Allah told what was in those hearts; nobody has told us what is in our neighbour's. And the surah does not close the door on those it rebukes: 48:14 speaks of forgiveness, and in 48:16 the same people are called again.",
+            "bn": "তাই শুরুতে যে সীমার কথা বলা হয়েছে, এখানেও তা খাটে। কোনো মুসলিমকে মুনাফিক বলার অধিকার এ আয়াত কাউকে দেয় না। যে ঘরে রয়ে গেছে বা যে দুশ্চিন্তায় আছে, তাকে এ আয়াতের মানুষ ভাবার অধিকারও দেয় না। ওই মনগুলোতে কী ছিল, তা জানিয়েছেন আল্লাহ। আমাদের প্রতিবেশীর মনে কী আছে, তা আমাদের কেউ জানায়নি। আর যাদের তিরস্কার করা হলো, এ সূরা তাদের জন্যও দরজা বন্ধ করে না: ৪৮:১৪ আয়াতে আসে মাগফিরাতের কথা, আর ৪৮:১৬ আয়াতে এদেরই আবার ডাকা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fear That Only Passes Through",
+          "bn": "যে ভয় আসে আবার চলে যায়"
+        },
+        "p": [
+          {
+            "en": "An anxious reader may ask: I often fear the worst; is that this evil thought? The commentaries describe something else. These people, ash-Shawkani says, accepted the thought. Al-Alusi says they made no effort to remove it, so it took hold. So, gently and in our own words: what is blamed is a guess about Allah that was welcomed and then acted on. A fear or a dark thought that comes unbidden, and that you do not want, is not that, however often it returns. Asking someone for help with it is no failure of trust. See 2:284 on passing thoughts, and 33:10 on believers whose hearts reached their throats.",
+            "bn": "দুশ্চিন্তায় ভোগা কোনো পাঠক হয়তো জিজ্ঞেস করবেন: আমার তো প্রায়ই মনে হয় সবচেয়ে খারাপটাই ঘটবে, এটাই কি সেই মন্দ ধারণা? তাফসীরগুলো অন্য জিনিসের কথা বলে। শাওকানী বলেন, তারা ধারণাটা মেনে নিয়েছিল। আলূসী বলেন, তা দূর করার কোনো চেষ্টাই তারা করেনি, তাই তা মনে গেড়ে বসেছিল। তাই নরম করে, আমাদের নিজেদের কথায় বলি: দোষ হলো আল্লাহকে নিয়ে এমন এক আন্দাজের, যাকে স্বাগত জানানো হয়েছে, তারপর সেই মতো চলা হয়েছে। যে ভয় বা অন্ধকার ভাবনা না ডাকতেই আসে, যা আপনি চান না, তা এ জিনিস নয়, যতবারই ফিরে আসুক। এ নিয়ে কারও সাহায্য চাইলে তাতে ভরসার কমতি হয় না। মনে আসা-যাওয়া করা ভাবনার কথা আছে ২:২৮৪ আয়াতের আলোচনায়। আর ৩৩:১০ আয়াতের আলোচনায় আছে সেই মুমিনদের কথা, ভয়ে যাঁদের হৃদয় গলায় উঠে এসেছিল।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith from the major collections to this verse. A general narration on what a servant thinks of Allah, not tied to this verse, is quoted in the reflection on 2:152. The verse holds its own answer, and this too is our observation. At-Tabari says it is addressed to those who came with excuses when the Messenger ﷺ returned from his journey. They had thought he would never come home, and the answer reached them through him, after he had come home. When the next dark forecast comes, leave room beside it for what Allah may do.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই প্রধান হাদীসগ্রন্থের কোনো হাদীস এ আয়াতের সঙ্গে যুক্ত করেনি। বান্দা আল্লাহ সম্পর্কে কেমন ধারণা রাখে, তা নিয়ে একটি সাধারণ বর্ণনা আছে ২:১৫২ আয়াতের আলোচনায়, সেটি এ আয়াতের সঙ্গে যুক্ত নয়। আয়াতের জবাব আয়াতের ভেতরেই আছে, আর এটিও আমাদের নিজেদের পর্যবেক্ষণ। তাবারী বলেন, কথাটা তাদের উদ্দেশে, যারা রাসূল ﷺ সফর থেকে ফেরার পর অজুহাত নিয়ে এসেছিল। তারা ভেবেছিল তিনি আর ঘরে ফিরবেন না, অথচ জবাবটা তারা শুনল তাঁরই মুখে, তাঁর ঘরে ফেরার পর। পরেরবার মনে কোনো অশুভ আন্দাজ এলে তার পাশে একটু জায়গা রাখুন, আল্লাহ কী করতে পারেন তার জন্য।"
+          }
+        ]
+      }
+    ]
+  },
   "48:13": {
     "sections": [
       {
