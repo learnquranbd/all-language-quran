@@ -899,6 +899,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "31:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "Wisdom Passed to a Child",
+          "bn": "সন্তানের হাতে তুলে দেওয়া প্রজ্ঞা"
+        },
+        "p": [
+          {
+            "en": "Wa idh qala Luqmanu li-bnihi: and when Luqman said to his son. At-Tabari hears an unspoken command in front of it, addressed to the Prophet ﷺ: remember, Muhammad, when Luqman said this. Az-Zajjaj, whom al-Qurtubi quotes, ties the clause to 31:12 instead: We gave Luqman wisdom when he said to his son. An-Nahhas thought this a mistake, because the sentence has an and in it that prevents the join. One reading opens a new scene. The other keeps the scene inside the gift.",
+            "bn": "ওয়া ইয কালা লুকমানু লিবনিহী: আর যখন লুকমান তাঁর ছেলেকে বললেন। তাবারীর মতে এর আগে একটি আদেশ উহ্য আছে, নবী ﷺ-কে লক্ষ্য করে: হে মুহাম্মাদ, স্মরণ করুন, যখন লুকমান এ কথা বলেছিলেন। কুরতুবী যাজ্জাজের কথা আনেন। তিনি অংশটি জুড়ে দেন ৩১:১২ আয়াতের সঙ্গে: আমি লুকমানকে প্রজ্ঞা দিলাম, যখন তিনি ছেলেকে বললেন। নাহহাস একে ভুল মনে করেন, কারণ বাক্যে একটি 'আর' আছে, যা এভাবে জোড়া দিতে বাধা দেয়। এক পাঠে নতুন দৃশ্য শুরু হয়। অন্য পাঠে দৃশ্যটা সেই দানের ভেতরেই থাকে।"
+          },
+          {
+            "en": "The verse names an act and calls it a great wrong. It licenses nothing against any living person or community, and this article gives that name to no person and no faith. Ibn 'Ashur's first reading also keeps the scene inside the gift: Allah gave Luqman wisdom when he spoke to his son, so the counsel explains part of that wisdom. Ar-Razi sees a rise between the verses. Be grateful, in 31:12, points to a man complete in himself; this verse points to one who helps complete others. Who Luqman was, and whether he was a prophet, is told in the reflection on 31:12.",
+            "bn": "আয়াতটি একটি কাজের নাম নেয় আর তাকে মহা জুলুম বলে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই, আর এ লেখা কোনো মানুষ বা কোনো ধর্মকে সেই নাম দেয় না। ইবন আশূরের প্রথম পাঠেও দৃশ্যটা সেই দানের ভেতরেই থাকে: লুকমান যখন ছেলেকে এ কথা বললেন, তখন আল্লাহ তাঁকে প্রজ্ঞা দিয়েছেন। তাই এই নসিহত সেই প্রজ্ঞারই কিছুটা খুলে দেখায়। রাযী দুই আয়াতের মাঝে একটা উপরে ওঠা দেখেন। ৩১:১২ আয়াতের 'কৃতজ্ঞ হও' ইঙ্গিত করে নিজে পূর্ণ হওয়ার দিকে, আর এ আয়াত ইঙ্গিত করে অন্যকে পূর্ণ করার দিকে। লুকমান কে ছিলেন, নবী ছিলেন কি না, সে কথা ৩১:১২ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While He Was Admonishing Him",
+          "bn": "নসিহত করার মুহূর্তে"
+        },
+        "p": [
+          {
+            "en": "Wa huwa ya'izuhu: while he was admonishing him. Al-Alusi passes on two definitions of the word wa'z. Ar-Raghib calls it restraint joined with a warning. Al-Khalil calls it reminding someone of what is good, in a way that softens the heart. As-Sa'di describes what Luqman did in words that hold the two together: he commanded and he forbade, and he joined that to encouragement and to warning.",
+            "bn": "ওয়া হুয়া ইয়াইযুহূ: তখন তিনি তাকে নসিহত করছিলেন। আলূসী ওয়ায শব্দটির দুটি সংজ্ঞা আনেন। রাগিবের মতে এ হলো সতর্কবাণী মিশিয়ে বারণ করা। খলীলের মতে এ হলো ভালো কথা এমনভাবে মনে করিয়ে দেওয়া, যাতে মন নরম হয়। লুকমান কী করেছিলেন, সা'দী তা এমন কথায় বলেন যাতে দুটোই ধরা থাকে: তিনি আদেশ করেছেন, নিষেধও করেছেন, আর তার সঙ্গে জুড়েছেন উৎসাহ ও সতর্কতা।"
+          },
+          {
+            "en": "Al-Biqa'i hears repetition in the clause: the wording shows that the admonishing happened again and again. He glosses it as advising the son with what benefits him, softening his heart and refining his soul, and he finds in the verse an urging to teach one's own child. This article adds an observation of its own: the verse tells us how the father was speaking before it tells us what he said.",
+            "bn": "বিকাঈ এ অংশে পুনরাবৃত্তি শোনেন। তাঁর মতে বলার ধরনটাই দেখায়, নসিহতটা বারবার হয়েছে। অর্থ করতে গিয়ে তিনি বলেন, লুকমান ছেলেকে এমন উপদেশ দিচ্ছিলেন যা তার কাজে লাগে, তার মন নরম করে, তার স্বভাবকে মার্জিত করে। নিজের সন্তানকে শেখানোর তাগিদও তিনি এ আয়াতে পান। এ লেখার নিজের একটি পর্যবেক্ষণ: বাবা কী বললেন, তার আগে আয়াত জানায় তিনি কীভাবে বলছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Son With Many Names",
+          "bn": "এক ছেলের নানা নাম"
+        },
+        "p": [
+          {
+            "en": "The verse does not name the son. The commentaries offer names, and they do not agree. As-Suhayli, in al-Qurtubi and Ibn Kathir, says Tharan. Al-Kalbi says Mishkam, and an-Naqqash relays An'am. Ibn 'Ashur notes the disagreement and says there is no call to go into it. These are reports, and nothing in the counsel depends on them. What the verse keeps is the tie itself: his son.",
+            "bn": "আয়াত ছেলেটির নাম বলে না। তাফসীরগুলো নাম দেয়, আর সেগুলো মেলে না। কুরতুবী ও ইবন কাসীরে সুহাইলীর কথা: নাম ছিল সারান। কালবী বলেন মিশকাম, নাক্কাশ আনেন আনআম। ইবন আশূর মতভেদের কথা জানিয়ে বলেন, এর ভেতরে যাওয়ার দরকার নেই। এগুলো বর্ণনা মাত্র, নসিহতের কোনো কিছু এর উপর দাঁড়িয়ে নেই। আয়াত ধরে রেখেছে শুধু সম্পর্কটা: তাঁর ছেলে।"
+          },
+          {
+            "en": "They differ also about where he stood in faith. Al-Qushayri, in al-Qurtubi, reports that the son and Luqman's wife were both disbelievers, and that Luqman kept admonishing them until both accepted Islam. Ibn 'Ashur ascribes to most commentators the view that the son associated others with Allah until he came to believe in Him alone. Tantawi and al-Alusi give both views under the words it is said; in the second, he was already a Muslim. Tantawi then explains the prohibition as holding to the faith he had, and al-Alusi as a warning against falling into shirk later.",
+            "bn": "ছেলেটির ঈমানের অবস্থা নিয়েও মতভেদ আছে। কুরতুবীতে কুশাইরীর বর্ণনা: ছেলে ও লুকমানের স্ত্রী দুজনেই কাফির ছিলেন, আর লুকমান তাঁদের নসিহত করতে থাকেন, শেষে দুজনেই ইসলাম গ্রহণ করেন। ইবন আশূর অধিকাংশ মুফাসসিরের মত হিসেবে জানান, ছেলেটি শিরকে ছিল, পরে এক আল্লাহর উপর ঈমান আনে। তানতাবী ও আলূসী দুটি মতই আনেন 'বলা হয়' কথাটি দিয়ে। দ্বিতীয় মতে সে আগে থেকেই মুসলিম ছিল। তখন তানতাবীর কাছে নিষেধের মানে, যে ঈমানে আছ তাতে অটল থাকো। আলূসীর কাছে এ হলো সতর্কবাণী, সামনে যেন শিরকে না পড়ে।"
+          },
+          {
+            "en": "The first side argues from the verse. Al-Qurtubi says the words do not associate point that way. Ibn 'Ashur gives the rule behind it: in principle, a person is forbidden something while he is doing it or is close to doing it, and not something absent from him. The second side reads a prohibition that guards what is already there. The verse itself, as this article reads it, leaves both the son's state and his answer untold.",
+            "bn": "প্রথম পক্ষ যুক্তি আনে আয়াত থেকেই। কুরতুবী বলেন, 'শিরক কোরো না' কথাটাই সেদিকে ইঙ্গিত করে। ইবন আশূর পেছনের নিয়মটা জানান: মূলত মানুষকে সেই কাজ থেকেই নিষেধ করা হয়, যা সে করছে বা করার কাছাকাছি আছে। যা তার মধ্যে নেই, তা থেকে নয়। দ্বিতীয় পক্ষের কাছে এ নিষেধ যা আছে তাকেই পাহারা দেয়। এ লেখার পাঠে আয়াত নিজে ছেলের অবস্থাও বলে না, তার জবাবও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Small Word, Grown Son",
+          "bn": "বড় ছেলেকে ছোট্ট ডাক"
+        },
+        "p": [
+          {
+            "en": "Ya bunayya: my dear son. Bunayy is the small form of ibn, son. Al-Qurtubi says it has the shape of a diminutive without its literal sense; it is there for tenderness, as people say to a man, my little brother. Tantawi hears compassion and love in it, and eagerness for the son's good. Ibn 'Ashur says it puts a grown listener in a small child's place to express affection. In a moment of counsel, he adds, it hints that the advice is pure, and so it urges the son to follow it.",
+            "bn": "ইয়া বুনাইয়্যা: হে আমার বাছা। বুনাই হলো ইবন, অর্থাৎ ছেলে শব্দের ছোট রূপ। কুরতুবী বলেন, শব্দের গড়নটা ছোট করার, কিন্তু আসল অর্থে ছোট করা নয়। এটি এসেছে মমতার জন্য, যেমন বড় মানুষকেও আদর করে বলা হয়, ভাইটি আমার। তানতাবী এতে শোনেন দরদ আর ভালোবাসা, ছেলের ভালোর জন্য ব্যাকুলতা। ইবন আশূর বলেন, স্নেহ বোঝাতে বড় শ্রোতাকে এখানে ছোটর জায়গায় বসানো হয়েছে। নসিহতের সময় এ ডাক আরও জানায় যে উপদেশটা খাঁটি, আর তাতে ছেলে তা মানতে উৎসাহ পায়।"
+          },
+          {
+            "en": "The son was right there, so why call him at all? Ibn 'Ashur answers that the call asks for his mind to be present, because what follows matters. Al-Biqa'i says Luqman used the dearest form of address, with mercy and tenderness, so that the advice would be more readily accepted. How the word is built, and how its last vowel is recited, is explained in the reflection on 11:42.",
+            "bn": "ছেলে তো সামনেই ছিল, তবে ডাকা কেন? ইবন আশূরের জবাব: এ ডাক তার মনটাকে হাযির হতে বলে, কারণ সামনের কথাটা জরুরি। বিকাঈ বলেন, লুকমান দয়া আর মমতা দেখিয়ে সবচেয়ে প্রিয় সম্বোধনটিই বেছে নেন, যাতে উপদেশ সহজে কবুল হয়। শব্দটি কীভাবে গড়া, আর এর শেষ স্বর কীভাবে পড়া হয়, তা ১১:৪২ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The First Thing He Said",
+          "bn": "সবার আগে যা বললেন"
+        },
+        "p": [
+          {
+            "en": "La tushrik bi-llah: do not associate anything with Allah. Ibn Kathir explains why this comes first. Luqman was advising the person dearest to him, who had the most right to the best he knew, so he began by telling him to worship Allah alone. For ar-Razi too, he started with what matters most. Ibn 'Ashur thinks of a soul being prepared for growth: it must first be emptied of what corrupts it, because sound belief is the root of sound action. What he builds on that root follows in 31:16 to 31:19.",
+            "bn": "লা তুশরিক বিল্লাহ: আল্লাহর সঙ্গে কোনো কিছুকে শরিক কোরো না। এ কথা আগে কেন, ইবন কাসীর তা বোঝান। লুকমান উপদেশ দিচ্ছিলেন তাঁর সবচেয়ে প্রিয় মানুষকে, যে তাঁর জানা সেরা জিনিসটির সবচেয়ে বড় হকদার। তাই শুরু করলেন এক আল্লাহর ইবাদতের কথা দিয়ে। রাযী বলেন, তিনি শুরু করেছেন সবচেয়ে জরুরি কথা দিয়ে। ইবন আশূর ভাবেন এমন এক মনের কথা, যাকে গড়ে তোলা হবে। যা তাকে নষ্ট করে, আগে তা থেকে তাকে খালি করতে হয়, কারণ সঠিক বিশ্বাসই সঠিক আমলের মূল। সেই মূলের উপর তিনি যা গড়েন, তা আছে ৩১:১৬ থেকে ৩১:১৯ আয়াতে।"
+          },
+          {
+            "en": "How far does the prohibition reach? As-Sam'ani says: do not make anyone equal to Allah in lordship. Tantawi spreads it over the whole of life, not in your worship, nor in your words, nor in your deeds. Al-Biqa'i includes what is open and what is hidden. Abu as-Su'ud and al-Alusi mention that some paused after do not associate and read bi-llahi as an oath: by Allah, shirk is a great wrong. Al-Alusi finds the familiar reading evident.",
+            "bn": "নিষেধটা কত দূর যায়? সামআনী বলেন, রব হওয়ার ব্যাপারে কাউকে আল্লাহর সমান কোরো না। তানতাবী একে ছড়িয়ে দেন গোটা জীবনের উপর: ইবাদতে নয়, কথায় নয়, কাজেও নয়। বিকাঈ এতে প্রকাশ্য আর গোপন দুটোই ধরেন। আবুস সুঊদ ও আলূসী জানান, কেউ কেউ 'শিরক কোরো না' বলে থেমে বিল্লাহি শব্দটিকে কসম হিসেবে পড়েছেন: আল্লাহর কসম, শিরক মহা জুলুম। আলূসীর কাছে পরিচিত পাঠটিই স্পষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Wronged by It",
+          "bn": "জুলুমটা হয় কার উপর"
+        },
+        "p": [
+          {
+            "en": "Inna sh-shirka la-zulmun 'azim: shirk is a great wrong. Tantawi and Abu as-Su'ud read this as the reason for the prohibition, so it does not stand as a bare order. Why wrong? As-Sam'ani defines zulm as putting a thing where it does not belong, and whoever associates another with Allah has done that. At-Tabari's gloss is brief and looks at the tongue: a grave error in speech.",
+            "bn": "ইন্নাশ শিরকা লাযুলমুন আযীম: শিরক এক মহা জুলুম। তানতাবী ও আবুস সুঊদ একে পড়েন নিষেধের কারণ হিসেবে। অর্থাৎ নিষেধটা শুধু একটা হুকুম হয়ে থাকেনি। জুলুম কেন? সামআনীর সংজ্ঞায় জুলুম হলো কোনো জিনিসকে এমন জায়গায় রাখা, যা তার জায়গা নয়। যে আল্লাহর সঙ্গে অন্যকে শরিক করে, সে ঠিক তা-ই করে। তাবারীর ব্যাখ্যা ছোট, আর তা তাকায় মুখের কথার দিকে: কথার এক গুরুতর ভুল।"
+          },
+          {
+            "en": "And who is wronged? The Muyassar answers inside its paraphrase: do not associate anything with Allah, for then you wrong yourself. Al-Mawardi says the same. As-Sa'di explains the hurt. Allah created a person to worship Him alone, and he takes his own noble self and makes it serve what is worth nothing. Ibn 'Ashur counts four who are wronged: the Creator, in His rights; the person himself; the people of true faith, since it leads to their being persecuted; and the truth of things, which it turns upside down.",
+            "bn": "আর জুলুমটা হয় কার উপর? মুয়াসসার অর্থ বলতে গিয়েই জবাব দেয়: আল্লাহর সঙ্গে শরিক কোরো না, তাহলে নিজের উপরই জুলুম করবে। মাওয়ার্দীও তা-ই বলেন। ক্ষতিটা সা'দী খুলে বলেন। আল্লাহ মানুষকে সৃষ্টি করেছেন শুধু তাঁর ইবাদতের জন্য, অথচ সে নিজের সম্মানিত সত্তাটাকে এমন কিছুর গোলাম বানায় যার কোনো মূল্য নেই। ইবন আশূর চারটি দিক গোনেন: স্রষ্টার হকের উপর জুলুম, মানুষের নিজের উপর জুলুম, সত্যিকার ঈমানদারদের উপর জুলুম, কারণ এর জেরে তাঁরা নির্যাতিত হন, আর জিনিসের সত্যতার উপর জুলুম, কারণ শিরক তা উল্টে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Worship Could Never Belong",
+          "bn": "ইবাদত যেখানে কখনো মানায় না"
+        },
+        "p": [
+          {
+            "en": "Why great? Ar-Razi answers with two ordinary men. Take Zayd's money and give it to 'Amr, and you have done wrong, because the money is in the wrong hand. Yet it is possible for that money to be 'Amr's, through an earlier sale or a later transfer. Worship is different. To give it to anyone besides Allah puts it where it does not belong and never could belong, since no one else can ever be a true object of worship. That, for him, is what the word great adds.",
+            "bn": "মহা কেন? রাযী জবাব দেন দুজন সাধারণ মানুষের উদাহরণে। যায়দের টাকা নিয়ে আমরকে দিলে তা জুলুম, কারণ টাকাটা ভুল হাতে গেছে। তবু সেই টাকা আমরের হওয়া সম্ভব, আগের কোনো বিক্রিতে বা পরে মালিকানা বদলে। ইবাদত তেমন নয়। আল্লাহ ছাড়া অন্য কাউকে তা দেওয়া মানে এমন জায়গায় রাখা, যা তার জায়গা নয়, কোনোদিন হতেও পারে না। কারণ সত্যিকার মাবুদ আর কেউ কখনো হতে পারে না। রাযীর কাছে 'মহা' শব্দটি এ কথাই যোগ করে।"
+          },
+          {
+            "en": "Others measure the greatness by the gap. Az-Zamakhshari says shirk levels the One from whom every blessing comes with one from whom none comes or could come, a wrong whose enormity cannot be fathomed. As-Sa'di makes a similar list; the reflection on 4:48 gives some of it, and shows that the door of repentance stays open to everyone alive. Ibn Kathir's gloss is simply: the greatest wrong. Commentators often carry this sentence to other verses where the word wrong appears, as the reflections on 6:47, 20:111 and 37:22 show. None of this, we add, makes any other wrong small.",
+            "bn": "অন্যরা বিশালতা মাপেন ব্যবধান দিয়ে। যামাখশারী বলেন, যাঁর কাছ থেকে সব নিয়ামত আসে, শিরক তাঁকে সমান করে দেয় এমন কারও সঙ্গে, যার কাছ থেকে কোনো নিয়ামত আসে না, আসা কল্পনাও করা যায় না। এ জুলুমের বিশালতার তল পাওয়া যায় না। সা'দীও এমন একটি তালিকা দেন। তার কিছুটা ৪:৪৮ আয়াতের আলোচনায় আছে। সেখানে এ কথাও আছে যে জীবিত প্রত্যেক মানুষের জন্য তাওবার দরজা খোলা। ইবন কাসীরের ব্যাখ্যা সোজা: সবচেয়ে বড় জুলুম। অন্য আয়াতে জুলুম শব্দটি এলে মুফাসসিররা প্রায়ই এই বাক্য সেখানে নিয়ে যান, যেমন ৬:৪৭, ২০:১১১ ও ৩৭:২২ আয়াতের আলোচনায় দেখা যায়। আমাদের তরফে একটা কথা যোগ করি: এতে অন্য কোনো জুলুম ছোট হয়ে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Luqman's Sentence, or Allah's?",
+          "bn": "বাক্যটা লুকমানের, নাকি আল্লাহর?"
+        },
+        "p": [
+          {
+            "en": "Who says that shirk is a great wrong? Ibn 'Atiyya finds the evident sense to be that Luqman is still speaking. Abu Hayyan, al-Alusi and Ibn 'Ashur agree. Ibn 'Atiyya also allows a second reading: it is a statement from Allah, separate from Luqman's words yet joined to them in strengthening the meaning. Al-Qurtubi sets the two side by side, each under the words it is said, and does not state a choice. Both readings lean on what happened when 6:82 came down, promising safety to those who do not mix their faith with wrong.",
+            "bn": "শিরক মহা জুলুম, এ কথা কে বলছেন? ইবন আতিয়্যার কাছে স্পষ্ট অর্থ হলো, লুকমানই তখনো বলছেন। আবু হাইয়ান, আলূসী ও ইবন আশূর একমত। ইবন আতিয়্যা আরেকটি পাঠের সুযোগও রাখেন: এটি আল্লাহর দেওয়া সংবাদ, লুকমানের কথা থেকে আলাদা, তবে অর্থ জোরালো করায় তার সঙ্গে যুক্ত। কুরতুবী দুটিকে পাশাপাশি রাখেন, দুটিই 'বলা হয়' কথাটি দিয়ে, কোনোটি বেছে নেন না। দুই পাঠই ভর দেয় একটি ঘটনার উপর। ৬:৮২ আয়াত নাযিল হলো, যারা ঈমানের সঙ্গে জুলুম মেশায় না তাদের জন্য নিরাপত্তার ওয়াদা নিয়ে।"
+          },
+          {
+            "en": "The Companions were troubled, for who has never wronged himself? 'Abdullah ibn Mas'ud (RA) narrates it, and the answer reaches us in two forms. In Muslim (124) and al-Bukhari (3429), the Prophet ﷺ tells them it is not as they feared: the wrong meant there is shirk, as Luqman told his son. The reflection on 6:80 to 6:83 stays longer with this. In al-Bukhari (32, 3428 and 4629), the words that shirk is a great wrong were then revealed. Both collectors placed these in their Sahih, with no separate grading. The first form supports the view that the words are Luqman's, and the second is used for the other.",
+            "bn": "সাহাবীরা চিন্তায় পড়লেন, কারণ নিজের উপর জুলুম করেনি এমন কে আছে? আবদুল্লাহ ইবন মাসউদ (রাঃ) ঘটনাটি বর্ণনা করেন, আর জবাবটা আমাদের কাছে পৌঁছেছে দুভাবে। মুসলিম (১২৪) ও বুখারীতে (৩৪২৯) নবী ﷺ তাঁদের জানান, তাঁরা যা ভয় করছেন ব্যাপারটা তা নয়। সেখানে জুলুম মানে শিরক, যেমন লুকমান তাঁর ছেলেকে বলেছিলেন। ৬:৮০ থেকে ৬:৮৩ আয়াতের আলোচনায় এ নিয়ে আরও কথা আছে। বুখারীর অন্য বর্ণনায় (৩২, ৩৪২৮ ও ৪৬২৯) আছে, এরপর নাযিল হলো এই কথা যে শিরক মহা জুলুম। দুই ইমামই এগুলো তাঁদের সহীহ গ্রন্থে রেখেছেন, আলাদা কোনো মান বলেননি। প্রথম রূপটি লুকমানের কথা হওয়ার পক্ষে যায়, দ্বিতীয়টি আনা হয় অন্য মতের পক্ষে।"
+          },
+          {
+            "en": "Ibn 'Atiyya, and al-Qurtubi after him, relate the second form with one more detail, which those three narrations do not have: the Companions' fear then settled. It settled, they reason, because the news came from Allah. Then they give the other side its due: it may also settle because Allah reports the words from a servant He has described as wise. We leave the question open. On either reading, the sentence stands in the Book of Allah.",
+            "bn": "ইবন আতিয়্যা, আর তাঁর পরে কুরতুবী, দ্বিতীয় রূপটি আনেন বাড়তি একটি কথাসহ, যা বুখারীর ওই তিনটি বর্ণনায় নেই: এরপর সাহাবীদের ভয় শান্ত হলো। তাঁদের যুক্তি, ভয় শান্ত হলো কারণ সংবাদটা এসেছে আল্লাহর পক্ষ থেকে। তারপর অন্য পক্ষকেও তাঁরা জায়গা দেন: ভয় এ কারণেও শান্ত হতে পারে যে আল্লাহ কথাটি জানাচ্ছেন এমন এক বান্দার কাছ থেকে, যাঁকে তিনি প্রজ্ঞাবান বলেছেন। আমরা প্রশ্নটা খোলা রাখি। যেভাবেই পড়া হোক, বাক্যটা আল্লাহর কিতাবেই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saying It in Our Own Homes",
+          "bn": "নিজের ঘরে এ কথা বলা"
+        },
+        "p": [
+          {
+            "en": "A word this heavy is easily misused. The verse gives no one leave to pin it on a neighbour or a fellow Muslim. Luqman gave this warning to his own child, with love. Two verses later, in 31:15, even parents who press their child towards shirk are not obeyed in that, yet are kept company with kindness. The sentence is best used, in our view, as the son was asked to use it: on oneself.",
+            "bn": "এত ভারী শব্দ সহজেই ভুলভাবে ব্যবহার হয়ে যায়। প্রতিবেশী বা কোনো মুসলিম ভাইবোনের গায়ে শব্দটা সেঁটে দেওয়ার অনুমতি এ আয়াত কাউকে দেয় না। লুকমান এই সতর্কবাণী দিয়েছেন নিজের সন্তানকে, ভালোবেসে। দুই আয়াত পরে, ৩১:১৫ আয়াতে, যে মা-বাবা সন্তানকে শিরকের দিকে চাপ দেন, সে ব্যাপারে তাঁদের কথা মানতে নিষেধ করা হয়েছে, তবু তাঁদের সঙ্গে সদ্ভাবে থাকতে বলা হয়েছে। আমাদের মতে বাক্যটা কাজে লাগানোর সেরা জায়গা সেটাই, যেখানে ছেলেকে লাগাতে বলা হয়েছিল: নিজের উপর।"
+          },
+          {
+            "en": "What follows is our own reflection. You may be a parent whose child no longer listens, or no longer shares your faith. The verse does not tell how the son answered, and it does not measure the father by it. Nor does it give anyone leave to preach harshly at home or to wear a child down: this father called his child dear while he warned him. The words were said to a son, and they are just as much for a daughter. A mother can speak this way too, and so can anyone without children who has someone to care for.",
+            "bn": "এরপরের কথাগুলো আমাদের নিজেদের ভাবনা। হতে পারে আপনি এমন মা বা বাবা, যাঁর সন্তান এখন আর কথা শোনে না, কিংবা আপনার ঈমানে আর নেই। ছেলে কী জবাব দিয়েছিল আয়াত তা বলে না, আর তা দিয়ে বাবাকে মাপেও না। ঘরে রূঢ়ভাবে উপদেশ দেওয়ার বা বলে বলে সন্তানকে ক্লান্ত করে ফেলার অনুমতিও আয়াত কাউকে দেয় না। এই বাবা সতর্ক করতে করতেও সন্তানকে বাছা বলে ডেকেছেন। কথাগুলো বলা হয়েছিল এক ছেলেকে, তবে মেয়ের জন্যও তা সমান। মা-ও এভাবে বলতে পারেন। যাঁর সন্তান নেই কিন্তু স্নেহ করার মতো কেউ আছে, তিনিও পারেন।"
+          },
+          {
+            "en": "Others never had a father who spoke like this, or were taught about Allah only through fear or blows. That harshness is not in Luqman's words here, and a child who was hurt is not to blame for it. Allah has kept this gentle address in His Book, where anyone may hear it. You can begin from where Luqman began, with yourself or with someone you love: a tender name, the truth about Allah, and the reason for it.",
+            "bn": "আবার কেউ এমন বাবা কখনো পাননি, যিনি এভাবে কথা বলেন। কাউকে আল্লাহর কথা শেখানো হয়েছে শুধু ভয় দেখিয়ে বা মারধর করে। সেই রূঢ়তা লুকমানের এই কথায় নেই, আর যে শিশু কষ্ট পেয়েছে, দোষ তার নয়। আল্লাহ এই কোমল ডাক তাঁর কিতাবে রেখে দিয়েছেন, যেখানে যে কেউ তা শুনতে পারে। লুকমান যেখান থেকে শুরু করেছিলেন, আপনিও সেখান থেকে শুরু করতে পারেন, নিজের সঙ্গে বা প্রিয় কারও সঙ্গে: মমতার একটা ডাক, আল্লাহ সম্পর্কে সত্য কথাটা, আর তার কারণ।"
+          }
+        ]
+      }
+    ]
+  },
   "31:14": {
     "sections": [
       {

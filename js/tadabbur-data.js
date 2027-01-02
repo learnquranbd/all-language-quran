@@ -83415,6 +83415,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Thanks and return are open to you in this life: name the favours you have been given, turn back to Allah while you can, and leave the verdict on others to Him.",
     "lessonBn": "শুকরিয়া আর ফিরে আসার পথ এ জীবনে খোলা। পাওয়া নিয়ামতগুলোর নাম নিন, সময় থাকতে আল্লাহর দিকে ফিরুন, আর অন্যের ব্যাপারে রায় দেওয়ার ভার তাঁর হাতেই ছেড়ে দিন।"
+  },
+  "31:13": {
+    "reflectionEn": "A father has wisdom to hand on and a child in front of him. He could begin with money or manners. He begins with a tender word, my dear son, and then with the one thing everything else stands on: do not set anything beside Allah. And the reason is given: it is a great wrong. What belongs to the Giver of everything is being handed to something that never gave anything, and the person doing it is the first to be hurt. I may say that I worship Allah alone. Still, I can ask where my fear goes first, and my hope, and whose approval I would trade my prayer for. And when I correct someone I love, do they hear the love before the warning?",
+    "reflectionBn": "এক বাবার হাতে আছে প্রজ্ঞা, সামনে তাঁর সন্তান। তিনি টাকাপয়সা বা আদবকায়দার কথা দিয়ে শুরু করতে পারতেন। শুরু করলেন মমতার এক ডাকে, হে আমার বাছা। তারপর বললেন সেই কথা, যার উপর বাকি সব দাঁড়ায়: আল্লাহর পাশে কাউকে বসিয়ো না। কারণটাও বলা আছে: এ এক মহা জুলুম। যিনি সব দিয়েছেন তাঁর হক তুলে দেওয়া হচ্ছে এমন কিছুর হাতে, যে কোনোদিন কিছুই দেয়নি। আর এতে প্রথম ক্ষতি হয় যে করে তার নিজের। আমি হয়তো বলি, আমি শুধু আল্লাহর ইবাদত করি। তবু নিজেকে জিজ্ঞেস করতে পারি, আমার ভয় আর আশা সবার আগে কার কাছে যায়? কার খুশির জন্য আমি নামায ছেড়ে দিতে রাজি হই? আর প্রিয় কাউকে যখন শুধরে দিই, সতর্কবাণীর আগে সে কি ভালোবাসাটা শুনতে পায়?",
+    "pointsEn": [
+      "If I could leave someone I love only one sentence of advice, what would it be, and does my own day agree with it?",
+      "When I am frightened, whom do I turn to first, and how long does it take me to turn to Allah?",
+      "Whose praise or anger has lately made me bend something I owe to Allah alone?",
+      "What do I call the people I correct, and would they say they felt loved while I was speaking?",
+      "When I ask something of a child or anyone in my care, do I give reasons, or only orders?"
+    ],
+    "pointsBn": [
+      "প্রিয় কাউকে যদি একটামাত্র নসিহত দিয়ে যেতে পারতাম, সেটা কী হতো? আমার নিজের দিনটা কি সেই কথার সঙ্গে মেলে?",
+      "ভয় পেলে আমি সবার আগে কার কাছে ছুটি? আল্লাহর দিকে ফিরতে আমার কতক্ষণ লাগে?",
+      "যা শুধু আল্লাহর পাওনা, কার প্রশংসা বা রাগের কারণে সম্প্রতি আমি তাতে ছাড় দিয়েছি?",
+      "যাদের ভুল ধরিয়ে দিই, তাদের আমি কী বলে ডাকি? তারা কি বলবে যে আমার কথার সময় তারা ভালোবাসা টের পেয়েছে?",
+      "সন্তান বা আমার দায়িত্বে থাকা কারও কাছে কিছু চাইলে আমি কি কারণটাও বলি, নাকি শুধু হুকুম দিই?"
+    ],
+    "lessonEn": "Keep worship, fear and hope for Allah alone, and when you teach this to someone you love, let tenderness come first and give the reason.",
+    "lessonBn": "ইবাদত, ভয় আর আশা শুধু আল্লাহর জন্য রাখুন। প্রিয় কাউকে এ কথা শেখালে আগে মমতা দিন, সঙ্গে কারণটাও বলুন।"
   }
 };
 
