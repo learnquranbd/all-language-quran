@@ -1463,6 +1463,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "69:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Scene Says 'You'",
+          "bn": "দৃশ্যের ভেতর হঠাৎ ‘তোমরা’"
+        },
+        "p": [
+          {
+            "en": "Yawma'idhin tu'raduna la takhfa minkum khafiya: that Day you will be presented; nothing hidden of you will stay hidden. For five verses no human being has come into view. The Horn sounds, the earth and mountains are crushed, the Event occurs, the sky splits, the angels stand at its edges. Then people arrive, and they arrive as 'you'. At-Tabari hears a call in it: on that Day, O people, you are presented to your Lord. Al-Muyassar calls out to the same listeners and adds the purpose, for reckoning and recompense.",
+            "bn": "ইয়াওমাইযিন তু'রাদূনা লা তাখফা মিনকুম খাফিয়া: সেদিন তোমাদের হাজির করা হবে, তোমাদের কোনো গোপন জিনিসই গোপন থাকবে না। আগের পাঁচটি আয়াতে একজন মানুষও চোখে পড়েনি। শিঙ্গা বাজে, জমিন আর পাহাড় চুরমার হয়, মহাঘটনা ঘটে যায়, আকাশ ফাটে, ফেরেশতারা দাঁড়ান তার কিনারায়। তারপর মানুষ আসে, আর আসে ‘তোমরা’ হয়ে। তাবারী এখানে একটা ডাক শোনেন: হে মানুষ, সেদিন তোমাদের পেশ করা হবে তোমাদের রবের কাছে। মুয়াসসারও একই শ্রোতাদের ডেকে উদ্দেশ্যটা বলে দেয়, হিসাব আর প্রতিদানের জন্য।"
+          },
+          {
+            "en": "By our own count, the word yawma'idhin, that Day, stands in four verses running, from 69:15 to 69:18. In the first three it dates the Event, the weakness of the sky and the bearing of the Throne. In the fourth it dates something that happens to us. To whom are we presented? The verse leaves it unsaid, and al-Qurtubi, al-Baghawi and as-Sa'di all supply the same short answer: to Allah. Where the angels stand is told in the reflection on 69:17, and what is handed out afterwards in the one on 69:19.",
+            "bn": "আমাদের গণনায় ইয়াওমাইযিন, অর্থাৎ সেদিন, শব্দটি পরপর চারটি আয়াতে এসেছে, ৬৯:১৫ থেকে ৬৯:১৮ পর্যন্ত। প্রথম তিনবার তা মহাঘটনার, আকাশ দুর্বল হওয়ার আর আরশ বহনের দিনক্ষণ জানায়। চতুর্থবার জানায় এমন কিছুর, যা ঘটবে আমাদের সঙ্গে। হাজির করা হবে কার কাছে? আয়াতে তা বলা নেই। কুরতুবী, বাগাভী আর সা'দী তিনজনই একই ছোট উত্তর জুড়ে দেন: আল্লাহর কাছে। ফেরেশতারা কোথায় দাঁড়াবেন তা আছে ৬৯:১৭ আয়াতের আলোচনায়, আর এরপর হাতে কী দেওয়া হবে তা আছে ৬৯:১৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing New for Him to Learn",
+          "bn": "তাঁর নতুন করে জানার কিছু নেই"
+        },
+        "p": [
+          {
+            "en": "We usually present a thing so that somebody can find out about it: goods to a buyer, papers to an official. Al-Qurtubi closes that door at once. This is not a presenting by which Allah comes to know what He did not know. Its meaning, he says, is the reckoning, and the confirming of people's deeds to them so that they can be repaid. As evidence that the presenting is to Allah he quotes 18:48, and they are presented before your Lord in rows.",
+            "bn": "আমরা সাধারণত কিছু পেশ করি যাতে কেউ তা জেনে নিতে পারে: ক্রেতার সামনে পণ্য, কর্মকর্তার সামনে কাগজপত্র। কুরতুবী এ ধারণার দরজা শুরুতেই বন্ধ করে দেন। এ হাজিরা এমন নয় যে আল্লাহ আগে যা জানতেন না তা এখন জানবেন। তাঁর মতে এর অর্থ হিসাব, আর মানুষের আমল তাদের সামনে সাব্যস্ত করা, যাতে প্রতিদান দেওয়া যায়। হাজিরা যে আল্লাহরই কাছে, তার দলিল হিসেবে তিনি ১৮:৪৮ আয়াত আনেন: আর তাদের পেশ করা হবে আপনার রবের সামনে সারি বেঁধে।"
+          },
+          {
+            "en": "Ibn Kathir writes: you are presented to the Knower of the secret and the private talk, from whom nothing in your affairs is hidden. He knows what shows, what is kept secret and what lies in the conscience. That, he says, is why the verse goes on to say that nothing will stay hidden. At-Tabari's reason is close to it: He knows all of you and encompasses you all. Ma'arif al-Qur'an adds that nothing is concealed from His knowledge and sight even today.",
+            "bn": "ইবন কাসীর লেখেন, তোমাদের পেশ করা হবে তাঁর কাছে, যিনি গোপন কথা আর কানাকানি জানেন, তোমাদের কোনো ব্যাপারই যাঁর অজানা নয়। যা প্রকাশ্য, যা গোপন, যা মনের গভীরে, সবই তিনি জানেন। তাঁর কথায়, এ কারণেই আয়াত এরপর বলছে, কোনো গোপন জিনিস গোপন থাকবে না। তাবারীর দেওয়া কারণও এ রকম: তিনি তোমাদের সবাইকে জানেন, সবাইকে ঘিরে আছেন। আর মাআরিফুল কুরআন মনে করিয়ে দেয়, তাঁর জ্ঞান আর দৃষ্টি থেকে আজও কিছু গোপন নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deeds, Persons, or Coverings",
+          "bn": "আমল, মানুষ, নাকি আবরণ"
+        },
+        "p": [
+          {
+            "en": "What exactly is the khafiya, the hidden thing? One answer is deeds. Al-Qurtubi opens with it: He knows everything of what you did. He then names Ibn Shajara, for whom khafiya here carries the sense of khafiyya, something concealed, meaning what people used to conceal of their deeds. Al-Baghawi fills in the missing noun the same way and reads it as a hidden act. On this answer the word covers whatever was done behind a closed door, and by itself it does not say whether the act was good or bad.",
+            "bn": "খাফিয়া, অর্থাৎ গোপন জিনিসটা, আসলে কী? এক উত্তর: আমল। কুরতুবী এটা দিয়েই শুরু করেন: তোমরা যা করেছ তার সবই তিনি জানেন। তারপর তিনি ইবন শাজারার নাম নেন। তাঁর কাছে এখানে খাফিয়া মানে খাফিয়্যা, লুকানো জিনিস, অর্থাৎ মানুষ তাদের আমলের যা কিছু লুকাত। বাগাভীও উহ্য শব্দটি একইভাবে পূরণ করেন, পড়েন গোপন কাজ বলে। এ উত্তরে শব্দটির ভেতরে বন্ধ দরজার আড়ালে করা সব কাজই পড়ে। কাজটা ভালো ছিল না মন্দ, শব্দটি নিজে তা বলে না।"
+          },
+          {
+            "en": "Another answer is persons. Under 'it is said', al-Qurtubi has: no human being is hidden from Him, so nobody is left who is not called to account. Al-Kalbi, in al-Baghawi, keeps it broad: nothing of you is hidden from Allah. As-Sa'di joins the two answers, for he says that nothing stays hidden, neither of your bodies nor of your deeds, since Allah knows the unseen and the seen. Read this way, the verse is also about being found: no one is overlooked in that crowd.",
+            "bn": "আরেক উত্তর: মানুষ নিজে। কুরতুবী ‘বলা হয়েছে’ বলে আনেন: কোনো মানুষই তাঁর কাছে গোপন নয়, তাই হিসাবের বাইরে কেউ থেকে যাবে না। বাগাভীর উদ্ধৃতিতে কালবী কথাটা খোলা রাখেন: তোমাদের কিছুই আল্লাহর কাছে গোপন নয়। সা'দী দুই উত্তরকে এক করেন। তিনি বলেন, কিছুই গোপন থাকবে না, না তোমাদের শরীরের, না তোমাদের আমলের, কারণ আল্লাহ দৃশ্য-অদৃশ্য সবই জানেন। এভাবে পড়লে আয়াতটি খুঁজে পাওয়ার কথাও বলে। সেই ভিড়ে কেউ নজর এড়িয়ে যায় না।"
+          },
+          {
+            "en": "Al-Qurtubi has two more. 'Abdullah ibn 'Amr ibn al-'As (RA) said that the believer will not be hidden from the disbeliever, nor the righteous from the wicked; what comes into the open, as we understand it, is who is who. Others say that no nakedness of yours will be covered, and al-Qurtubi sets beside this the Prophet's ﷺ words about people being gathered barefoot and naked. 'A'isha's (RA) question about that gathering, and the answer she was given, are in the reflection on 80:37. Al-Qurtubi lists these views without choosing, and no choice is made here.",
+            "bn": "কুরতুবীর কাছে আরও দুটি মত আছে। আবদুল্লাহ ইবন আমর ইবনুল আস (রাঃ) বলেন, মুমিন কাফিরের কাছ থেকে আড়ালে থাকবে না, নেককারও পাপাচারীর কাছ থেকে না। আমরা যেমন বুঝি, এ মতে প্রকাশ পাবে কার পরিচয় কী। অন্যরা বলেন, তোমাদের কোনো সতর ঢাকা থাকবে না। এর পাশে কুরতুবী নবী ﷺ-এর সেই কথা রাখেন, মানুষকে খালি পায়ে, বস্ত্রহীন অবস্থায় জড়ো করা হবে। সেই সমাবেশ নিয়ে আয়েশা (রাঃ)-এর প্রশ্ন আর তার উত্তর আছে ৮০:৩৭ আয়াতের আলোচনায়। কুরতুবী মতগুলো পরপর রাখেন, একটিও বেছে নেন না। এখানেও বাছা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Takhfa and Yakhfa",
+          "bn": "তাখফা আর ইয়াখফা"
+        },
+        "p": [
+          {
+            "en": "The verb is recited in two ways. Hamza and al-Kisa'i read la yakhfa, with the letter ya; the other readers read la takhfa, with ta. Al-Baghawi gives those two names; al-Qurtubi says the Kufans apart from 'Asim. The question behind it is grammatical. Khafiya is a feminine noun in Arabic, so should its verb carry the feminine mark? Neither commentator draws any difference of meaning from the two readings. In both, what was hidden does not stay so.",
+            "bn": "ক্রিয়াটি দুভাবে পড়া হয়। হামযা আর কিসাঈ পড়েন লা ইয়াখফা, শুরুতে ‘ইয়া’। বাকি কারীরা পড়েন লা তাখফা, শুরুতে ‘তা’। নাম দুটি বাগাভী দেন, কুরতুবী বলেন আসিম ছাড়া কুফার কারীরা। পেছনের প্রশ্নটা ব্যাকরণের। আরবিতে খাফিয়া স্ত্রীবাচক শব্দ, তাহলে তার ক্রিয়াতেও কি স্ত্রীবাচক চিহ্ন থাকবে? দুই পাঠ থেকে অর্থের কোনো তফাত দুই মুফাসসিরের কেউই বের করেন না। দুটিতেই যা লুকানো ছিল, তা আর লুকানো থাকে না।"
+          },
+          {
+            "en": "Al-Qurtubi records who preferred what, and why. For the ya he explains that the word is feminine only in grammar, not in nature, and compares 11:67, where the verb before as-sayha, the Cry, also comes without the feminine mark. Abu 'Ubayd chose this reading, because the word minkum stands between the verb and its noun. Abu Hatim chose the ta, because khafiya is feminine. Al-Qurtubi sets the two preferences side by side and leaves them there.",
+            "bn": "কে কোনটি পছন্দ করেছেন আর কেন, কুরতুবী তা লিখে রাখেন। ‘ইয়া’র পক্ষে তাঁর ব্যাখ্যা: শব্দটি স্ত্রীবাচক শুধু ব্যাকরণে, বাস্তবে নয়। তুলনায় তিনি আনেন ১১:৬৭, যেখানে আস-সাইহা, অর্থাৎ বিকট আওয়াজ, শব্দটির আগের ক্রিয়াতেও স্ত্রীবাচক চিহ্ন নেই। আবু উবাইদ এই পাঠ বেছে নেন, কারণ ক্রিয়া আর তার বিশেষ্যের মাঝখানে মিনকুম শব্দটি এসে গেছে। আবু হাতিম বেছে নেন ‘তা’, কারণ খাফিয়া স্ত্রীবাচক। কুরতুবী দুটি পছন্দ পাশাপাশি রেখে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ground With No Hiding Place",
+          "bn": "লুকানোর জায়গা নেই যে মাটিতে"
+        },
+        "p": [
+          {
+            "en": "If nothing is hidden from Allah today, why does the verse speak of that Day? Ma'arif al-Qur'an raises the point and answers with a 'probably'. The whole ground of the gathering will be levelled into one plain surface. There will be no caves or mountains, buildings or houses, no screen of trees, and these are what people hide behind in this world. Earlier, in 69:14, the earth and the mountains were crushed with a single blow. On this explanation the surah has already cleared away the hiding places before it says that nobody can hide.",
+            "bn": "আজও যদি আল্লাহর কাছে কিছু গোপন না থাকে, তাহলে আয়াত আলাদা করে সেদিনের কথা বলে কেন? মাআরিফুল কুরআন প্রশ্নটা তোলে, আর উত্তর দেয় ‘সম্ভবত’ বলে। হাশরের পুরো মাঠ সমান করে দেওয়া হবে। সেখানে গুহা নেই, পাহাড় নেই, দালান বা ঘর নেই, গাছের আড়ালও নেই। দুনিয়ায় মানুষ তো এসবের পেছনেই লুকায়। এর আগে, ৬৯:১৪ আয়াতে, জমিন আর পাহাড় একটি আঘাতে চুরমার হয়েছে। এ ব্যাখ্যা ধরলে, কেউ লুকাতে পারবে না বলার আগেই সূরাটি লুকানোর জায়গাগুলো সরিয়ে ফেলেছে।"
+          },
+          {
+            "en": "As-Sa'di paints the same plain with people on it. The servants are gathered barefoot, naked and uncircumcised on level ground, where the caller makes them hear and sight passes through them all; then Allah repays them for what they did. That, he says, is why the next verses turn to how the repayment takes place. A similar plain is pictured at 20:107 and at 40:16, and each has its own reflection. What our verse adds is the order: first the presenting, and then, in 69:19, the book in the hand.",
+            "bn": "সা'দী সেই একই মাঠ আঁকেন, এবার মানুষসহ। বান্দাদের জড়ো করা হবে খালি পায়ে, বস্ত্রহীন, খতনাবিহীন অবস্থায়, সমতল এক জমিনে। সেখানে আহ্বানকারীর ডাক সবার কানে পৌঁছাবে, দৃষ্টি সবাইকে ভেদ করে যাবে। তারপর আল্লাহ তাদের কাজের প্রতিদান দেবেন। তিনি বলেন, এ জন্যই পরের আয়াতগুলোতে প্রতিদান কীভাবে দেওয়া হবে সে কথা আসে। এ রকম মাঠের ছবি আছে ২০:১০৭ আর ৪০:১৬ আয়াতেও, দুটিরই আলাদা আলোচনা আছে। আমাদের আয়াত জানায় ক্রমটা: আগে হাজিরা, তারপর ৬৯:১৯ আয়াতে হাতে আমলনামা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report Its Collector Questioned",
+          "bn": "যে বর্ণনা নিয়ে সংকলকেরই আপত্তি"
+        },
+        "p": [
+          {
+            "en": "Most of the commentaries read here bring one report to this verse, about people being presented three times on that Day. At-Tirmidhi records it (2425) through al-Hasan from Abu Hurayra (RA), and says in the same place that it is not sound, because al-Hasan did not hear from Abu Hurayra. He then mentions the route through al-Hasan from Abu Musa (RA) and says the same of that one. Ibn Majah has the Abu Musa route (4277) and adds no grading. So the report is only mentioned here, and its details are left out.",
+            "bn": "এখানে পড়া বেশির ভাগ তাফসীর এ আয়াতে একটি বর্ণনা আনে, সেদিন মানুষকে তিনবার হাজির করার কথা। তিরমিযী এটি এনেছেন (২৪২৫) হাসানের সূত্রে আবু হুরায়রা (রাঃ) থেকে। সেখানেই তিনি বলে দেন, এটি সহীহ নয়, কারণ হাসান আবু হুরায়রা থেকে শোনেননি। এরপর তিনি হাসানের সূত্রে আবু মূসা (রাঃ)-এর বর্ণনাটির উল্লেখ করেন, আর সেটি নিয়েও একই কথা বলেন। ইবন মাজাহ আবু মূসার সূত্রটি এনেছেন (৪২৭৭), কোনো মান উল্লেখ করেননি। তাই এখানে বর্ণনাটির শুধু উল্লেখ রইল, খুঁটিনাটি বাদ থাকল।"
+          },
+          {
+            "en": "The commentators handle it in different ways. Al-Qurtubi quotes it and passes on at-Tirmidhi's verdict with it. At-Tabari introduces it with 'it is said'. He gives it as the words of Abu Musa (RA) and of 'Abdullah (RA), not raised to the Prophet ﷺ, and then from Qatada, who says only that it was mentioned to them from the Prophet ﷺ. The verse itself says that we will be presented and nothing will be hidden; it does not say how many times.",
+            "bn": "মুফাসসিরেরা একে নিয়েছেন নানাভাবে। কুরতুবী বর্ণনাটি উদ্ধৃত করে সঙ্গে তিরমিযীর রায়ও জানিয়ে দেন। তাবারী শুরু করেন ‘বলা হয়েছে’ বলে। তিনি এটি আনেন আবু মূসা (রাঃ) ও আবদুল্লাহ (রাঃ)-এর নিজের কথা হিসেবে, নবী ﷺ পর্যন্ত না তুলে। তারপর আনেন কাতাদা থেকে, যিনি শুধু বলেন, নবী ﷺ থেকে তাঁদের কাছে এ কথা উল্লেখ করা হয়েছে। আয়াত নিজে বলে, আমাদের হাজির করা হবে, কিছুই গোপন থাকবে না। কতবার, তা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dress for the Greatest Presenting",
+          "bn": "সবচেয়ে বড় হাজিরার জন্য সাজ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir brings a saying of 'Umar ibn al-Khattab (RA) that ends by reciting this very verse. He cites it from Ibn Abi ad-Dunya with its chain and does not grade it: \"Call yourselves to account before you are called to account, and weigh yourselves before you are weighed, for it will be lighter on you in the reckoning tomorrow that you call yourselves to account today; and adorn yourselves for the greatest presenting: that Day you will be presented, nothing hidden of you will stay hidden.\" (our translation) These are 'Umar's own words, not a hadith of the Prophet ﷺ.",
+            "bn": "ইবন কাসীর উমর ইবনুল খাত্তাব (রাঃ)-এর একটি কথা আনেন, যা শেষ হয় ঠিক এই আয়াত পড়ে। তিনি এটি নেন ইবন আবিদ দুনিয়া থেকে, সনদসহ, কোনো মান না জানিয়ে: \"তোমাদের হিসাব নেওয়ার আগে নিজেরাই নিজেদের হিসাব নাও, তোমাদের ওজন করার আগে নিজেরাই নিজেদের ওজন করো। কারণ আজ নিজেদের হিসাব নিলে কাল হিসাব তোমাদের জন্য হালকা হবে। আর সবচেয়ে বড় হাজিরার জন্য নিজেদের সাজাও: সেদিন তোমাদের হাজির করা হবে, তোমাদের কোনো গোপন জিনিসই গোপন থাকবে না।\" (আমাদের অনুবাদ) এ উমরের নিজের কথা, নবী ﷺ-এর হাদীস নয়।"
+          },
+          {
+            "en": "At-Tirmidhi also mentions a shorter form of it in his collection, after hadith 2459, with the words 'it is related from 'Umar' and no chain. People dress with care for a day when they will be looked at, and 'Umar (RA) tells them to dress for this one. He does not say with what. Since he has just spoken of accounts and weighing, we take him to mean deeds put in order. Its opening words are also in the reflection on 59:18 and 59:19, where Ibn Kathir names no one for them.",
+            "bn": "তিরমিযীও তাঁর সংকলনে ২৪৫৯ নম্বর হাদীসের পর কথাটির একটি ছোট রূপ উল্লেখ করেন, ‘উমর থেকে বর্ণিত আছে’ বলে, সনদ ছাড়া। যেদিন লোকে তাকাবে, সেদিনের জন্য মানুষ যত্ন করে সাজে। উমর (রাঃ) বলছেন এই দিনটির জন্য সাজতে। কী দিয়ে, তা তিনি বলেননি। ঠিক আগেই তিনি হিসাব আর ওজনের কথা বলেছেন, তাই আমরা বুঝি, আমল গুছিয়ে নেওয়ার কথাই বলছেন। কথাটির শুরুর অংশ ৫৯:১৮ ও ৫৯:১৯ আয়াতের আলোচনাতেও আছে, সেখানে ইবন কাসীর কারও নাম বলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Secret Sin, Secret Good, Secret Hurt",
+          "bn": "গোপন গুনাহ, গোপন নেকি, গোপন কষ্ট"
+        },
+        "p": [
+          {
+            "en": "Someone carrying a secret sin may find this verse hard to read. Two general narrations in Sahih al-Bukhari, which do not mention it, belong beside it. In one (4939), 'A'isha (RA) asks about the easy reckoning, and the Prophet ﷺ explains it as the presenting, in Arabic al-'ard, from the same root as our verb; the wording, warning included, is in the reflection on 84:6. In the other (2441), from Ibn 'Umar (RA), Allah screens a believer, has him own his sins, and forgives what He had covered in the world; the wording is at 69:19. To be known completely and still be forgiven is possible.",
+            "bn": "যিনি গোপন কোনো গুনাহ বয়ে বেড়াচ্ছেন, তাঁর কাছে এ আয়াত কঠিন লাগতে পারে। সহীহ বুখারীর দুটি সাধারণ বর্ণনা এর পাশে রাখা যায়, যদিও সেগুলোতে এ আয়াতের উল্লেখ নেই। একটিতে (৪৯৩৯) আয়েশা (রাঃ) সহজ হিসাব নিয়ে প্রশ্ন করেন। নবী ﷺ বুঝিয়ে দেন, তা হলো হাজিরা, আরবিতে আল-আরদ, আমাদের ক্রিয়াটির একই ধাতুর শব্দ। সতর্কবাণীসহ ভাষ্যটি আছে ৮৪:৬ আয়াতের আলোচনায়। অন্যটিতে (২৪৪১), ইবন উমর (রাঃ)-এর বর্ণনায়, আল্লাহ এক মুমিনকে আড়াল করে তার গুনাহ স্বীকার করান, আর দুনিয়ায় যা ঢেকে রেখেছিলেন তা মাফ করে দেন। ভাষ্যটি আছে ৬৯:১৯ আয়াতে। সবটুকু জানা থাকার পরও মাফ পাওয়া সম্ভব।"
+          },
+          {
+            "en": "Good can be hidden too. In Sahih Muslim (2965), Sa'd ibn Abi Waqqas (RA) reports that he heard the Messenger of Allah ﷺ say: \"Allah loves the servant who is God-conscious and is free from want and is hidden (from the view of people).\" The last word in the Arabic is al-khafiyy, from the same root as khafiya. This too is general, and no commentary read here attaches it to our verse. Setting the two together is our own step: a person whose good work nobody notices is not hidden from the One who loves him.",
+            "bn": "নেকিও গোপন হতে পারে। সহীহ মুসলিমে (২৯৬৫) সা'দ ইবন আবী ওয়াক্কাস (রাঃ) জানান, তিনি আল্লাহর রাসূল ﷺ-কে বলতে শুনেছেন: \"আল্লাহ ভালোবাসেন সেই বান্দাকে, যে মুত্তাকী, অভাবমুক্ত আর (লোকচক্ষুর) আড়ালে থাকা।\" (আমাদের অনুবাদ) আরবিতে শেষ শব্দটি আল-খাফিয়্যু, খাফিয়ার একই ধাতু থেকে। এটিও সাধারণ বর্ণনা, এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি। দুটিকে পাশাপাশি রেখেছি আমরা নিজেরাই। যার ভালো কাজ কেউ খেয়াল করে না, সে তাঁর কাছে গোপন নয়, যিনি তাকে ভালোবাসেন।"
+          },
+          {
+            "en": "And some people hide a hurt: something done to them, a grief, an illness they cannot explain. Ibn Kathir's sentence, that nothing in your affairs is hidden from Him, takes in that as well, as we read it, and so does at-Tabari's, that He encompasses all of you. You do not have to prove to Allah that it happened. If someone is harming you now, tell a person who can protect you. There is nothing shameful in that, and the reflection on 86:9 says more about it.",
+            "bn": "কেউ কেউ লুকিয়ে রাখেন কষ্ট: তাঁর সঙ্গে করা কোনো অন্যায়, কোনো শোক, এমন অসুখ যা বোঝানো যায় না। ইবন কাসীরের কথা, তোমাদের কোনো ব্যাপারই তাঁর অজানা নয়, আমরা যেমন পড়ি, এসবকেও ধরে। তাবারীর কথাও ধরে, তিনি তোমাদের সবাইকে ঘিরে আছেন। ঘটনাটা যে ঘটেছিল, আল্লাহর কাছে তা প্রমাণ করতে হয় না। এখনো যদি কেউ আপনার ক্ষতি করতে থাকে, তবে রক্ষা করতে পারেন এমন কাউকে বলুন। এতে লজ্জার কিছু নেই, ৮৬:৯ আয়াতের আলোচনায় এ নিয়ে আরও কথা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Presented to Him, Not to Us",
+          "bn": "হাজিরা তাঁর কাছে, আমাদের কাছে নয়"
+        },
+        "p": [
+          {
+            "en": "The verse describes what Allah will do on that Day, and it licenses nothing against any living person or community. The presenting, in the commentaries, is to Allah. So nobody has been given the work of bringing that Day forward for someone else, as the reflection on 86:9 also says. 'Umar's (RA) saying points each listener the other way, for it speaks of calling yourselves to account. Someone else's secret that has reached me is in my keeping; it is not evidence I was asked to collect. Getting help to stop a harm is another matter.",
+            "bn": "সেদিন আল্লাহ যা করবেন, আয়াতটি তারই বর্ণনা। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। তাফসীরগুলোতে এ হাজিরা আল্লাহর কাছে। তাই অন্যের জন্য সেদিনটাকে এগিয়ে আনার দায়িত্ব কাউকে দেওয়া হয়নি, ৮৬:৯ আয়াতের আলোচনাতেও এ কথা আছে। উমর (রাঃ)-এর কথা বরং উল্টো দিকে ফেরায়, কারণ তিনি নিজের হিসাব নিতে বলেছেন। অন্যের যে গোপন কথা আমার কাছে এসে গেছে, তা আমার কাছে আমানত। তা এমন কোনো প্রমাণ নয়, যা জোগাড় করতে আমাকে বলা হয়েছে। তবে কোনো ক্ষতি থামাতে সাহায্য চাওয়া আলাদা কথা।"
+          },
+          {
+            "en": "Tonight, before sleep, take one thing from the day that nobody saw, and say it to Allah plainly. If it was wrong, ask forgiveness and decide what will be different tomorrow; if it took something from another person, plan how to give it back. If it was good, thank Him and leave it unannounced. If it hurt, tell Him so. None of this informs Him of anything. It is only a way of coming forward by choice, while coming forward is still a choice.",
+            "bn": "আজ রাতে ঘুমানোর আগে দিনের এমন একটা জিনিস বেছে নিন, যা কেউ দেখেনি। সেটা আল্লাহকে সোজাসুজি বলুন। অন্যায় হলে মাফ চান, আর কাল কী বদলাবেন তা ঠিক করুন। তাতে কারও কিছু নেওয়া হয়ে থাকলে, কীভাবে ফেরত দেবেন ভেবে রাখুন। ভালো কাজ হলে শুকরিয়া করুন, কাউকে না জানিয়েই রেখে দিন। কষ্টের হলে সে কথাও তাঁকে বলুন। এতে তিনি নতুন কিছু জানবেন না। এ কেবল নিজের ইচ্ছায় সামনে আসা, যত দিন আসাটা নিজের ইচ্ছায় আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "69:19": {
     "sections": [
       {

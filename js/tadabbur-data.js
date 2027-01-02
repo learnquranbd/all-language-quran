@@ -81537,6 +81537,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Believe in Allah and in every messenger He sent, without parting one from another; and when you catch yourself picking and choosing, ask whether a proof is deciding or only your liking.",
     "lessonBn": "ঈমান আনুন আল্লাহর উপর, আর তাঁর পাঠানো প্রত্যেক রাসূলের উপর, কাউকে আলাদা না করে। নিজেকে বেছে বেছে মানতে দেখলে জিজ্ঞেস করুন, এটা দলিলের সিদ্ধান্ত, নাকি শুধু নিজের ভালো লাগার।"
+  },
+  "69:18": {
+    "reflectionEn": "The sky has split, the angels are in their places, and now the verse turns and says 'you'. That Day you will be presented, and nothing hidden of you will stay hidden. I put real effort into being seen well: which photo to share, which half of a story to tell. On that Day there is no choosing. Yet the One I will stand before will learn nothing new about me. He knew it all last night. He knows the sin I am ashamed of, the kindness I told nobody about, and the hurt I have never found words for. So my hiding only ever worked on people. What can I say to Him tonight about what He already knows, while there is still time to put it right?",
+    "reflectionBn": "আকাশ ফেটে গেছে, ফেরেশতারা যার যার জায়গায়, আর ঠিক তখনই আয়াত ঘুরে দাঁড়িয়ে বলে ‘তোমরা’। সেদিন তোমাদের হাজির করা হবে, তোমাদের কোনো গোপন জিনিসই গোপন থাকবে না। লোকের চোখে ভালো দেখাতে আমি কম খাটি না: কোন ছবিটা দেব, ঘটনার কোন অর্ধেকটা বলব। সেদিন বেছে দেখানোর সুযোগ নেই। অথচ যাঁর সামনে দাঁড়াব, তিনি আমার সম্পর্কে নতুন কিছুই জানবেন না। গত রাতেও তিনি সব জানতেন। যে গুনাহের জন্য আমি লজ্জিত, যে উপকারের কথা কাউকে বলিনি, যে কষ্ট বোঝানোর ভাষা আজও খুঁজে পাইনি, সবই তাঁর জানা। আমার লুকানো তাহলে কাজ করেছে শুধু মানুষের বেলায়। তিনি যা আগেই জানেন, তা নিয়ে আজ রাতে তাঁকে আমি কী বলতে পারি, শুধরে নেওয়ার সময় থাকতে থাকতেই?",
+    "pointsEn": [
+      "What do I hide most carefully from people, and have I ever spoken about it honestly to Allah?",
+      "Which good deed of mine would I still do if I knew that no one would ever hear of it?",
+      "If today's messages, searches and private remarks were set before me tonight, which one would I want to put right first?",
+      "Is there a hurt I carry alone, and does it ease anything to know that Allah has seen all of it?",
+      "When I come across someone else's secret, do I guard it, or do I behave as if they had to be presented to me?"
+    ],
+    "pointsBn": [
+      "মানুষের কাছ থেকে কোন জিনিসটা আমি সবচেয়ে যত্ন করে লুকাই? আল্লাহর কাছে কি কখনো সে কথা খোলাখুলি বলেছি?",
+      "কেউ কোনো দিন জানবে না, এ কথা জানলেও আমার কোন ভালো কাজটা আমি করে যেতাম?",
+      "আজকের মেসেজ, সার্চ আর আড়ালে বলা কথাগুলো যদি আজ রাতেই আমার সামনে রাখা হয়, কোনটা আমি সবার আগে শুধরে নিতে চাইব?",
+      "এমন কোনো কষ্ট কি আমি একা বয়ে চলেছি? আল্লাহ তার পুরোটাই দেখেছেন, এ কথা জেনে মন কি একটু হালকা হয়?",
+      "অন্যের গোপন কিছু জেনে ফেললে আমি কি তা আগলে রাখি, নাকি এমন আচরণ করি যেন তাকে আমার সামনেই হাজির হতে হবে?"
+    ],
+    "lessonEn": "You will be presented to the One who already knows everything you hide. Bring it to Him yourself today, and leave other people's secrets to Him.",
+    "lessonBn": "আপনি যা কিছু লুকান, সবই যাঁর জানা, তাঁর সামনেই একদিন হাজির হতে হবে। আজ নিজেই তা নিয়ে তাঁর কাছে যান, আর অন্যের গোপন কথা তাঁর উপর ছেড়ে দিন।"
   }
 };
 
