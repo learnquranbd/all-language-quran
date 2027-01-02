@@ -4758,5 +4758,157 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "52:49": {
+    "sections": [
+      {
+        "h": {
+          "en": "At-Tur's Last Five Words",
+          "bn": "সূরা তূরের শেষ পাঁচ শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa mina l-layli fa-sabbihhu wa idbara n-nujum: and in part of the night glorify Him, and at the retreat of the stars. With these five Arabic words Surah at-Tur ends. The sentence does not start afresh. In 52:48 the Prophet ﷺ was told to be patient for his Lord's ruling, was assured that he is before Allah's eyes, and was told to glorify his Lord with praise when he rises. This verse carries that same glorifying into two more times, the night and the hour when the night is leaving.",
+            "bn": "ওয়া মিনাল লাইলি ফাসাব্বিহহু ওয়া ইদবারান নুজূম: আর রাতের কিছু অংশে তাঁর পবিত্রতা ঘোষণা করুন, আর তারাদের বিদায় নেওয়ার সময়ও। এই পাঁচটি আরবি শব্দে সূরা তূর শেষ হয়। কথাটা নতুন করে শুরু হয়নি। ৫২:৪৮ আয়াতে নবী ﷺ-কে বলা হয়েছে রবের ফয়সালার জন্য ধৈর্য ধরতে। আশ্বাস দেওয়া হয়েছে, আপনি আল্লাহর চোখের সামনে আছেন। আর বলা হয়েছে, যখন ওঠেন, প্রশংসাসহ রবের তাসবীহ করুন। এ আয়াত সেই একই তাসবীহকে আরও দুটি সময়ে নিয়ে যায়: রাতে, আর রাত যখন ফুরিয়ে আসে তখন।"
+          },
+          {
+            "en": "The commentaries keep the two verses close. Al-Muyassar explains them as one instruction: glorify Him when you rise for prayer and when you rise from sleep, then in the night glorify and magnify your Lord and pray to Him, and do so at the dawn prayer as the stars retreat. As-Sa'di uses this verse to explain 52:48. He finds there a command to pray at night, or to glorify on rising for the five prayers, and his evidence is the wording of 52:49. What that rising means is told in the reflection on 52:48.",
+            "bn": "তাফসীরগুলো আয়াত দুটিকে পাশাপাশি রাখে। মুয়াসসার দুটিকে একটি নির্দেশ হিসেবে বোঝায়: নামাযে দাঁড়ানোর সময় ও ঘুম থেকে ওঠার সময় তাসবীহ করুন, তারপর রাতে রবের তাসবীহ করুন, তাঁর মহিমা ঘোষণা করুন, তাঁর জন্য নামায পড়ুন, আর তা করুন ফজরের নামাযেও, যখন তারারা বিদায় নেয়। সা'দী এ আয়াত দিয়ে আগের আয়াতটি বোঝান। তাঁর মতে ৫২:৪৮ আয়াতে আছে রাত জেগে নামাযের আদেশ, অথবা পাঁচ ওয়াক্ত নামাযে দাঁড়ানোর সময়কার তাসবীহের আদেশ। প্রমাণ হিসেবে তিনি আনেন ৫২:৪৯ আয়াতের কথাগুলো। সেই ওঠা বলতে কী বোঝায়, তার আলোচনা আছে ৫২:৪৮ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Night Is Asked For",
+          "bn": "রাতের কাছে যা চাওয়া হলো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains the first clause as a command to magnify the Lord in the night with prayer and worship, addressed to the Prophet ﷺ by name, and he says which prayer he has in mind: Maghrib and 'Isha. Al-Baghawi glosses it as pray to Him, and passes on the same two prayers from Muqatil. Ibn Zayd, whom at-Tabari also quotes, names 'Isha alone. For these voices the night's glorifying is found first of all in the evening prayers that every believer already owes.",
+            "bn": "প্রথম অংশের ব্যাখ্যায় তাবারী বলেন, এ হলো রাতে নামায ও ইবাদত দিয়ে রবের মহিমা ঘোষণার আদেশ। তিনি কথাটা বলেন নবী ﷺ-কে নাম ধরে সম্বোধন করে। কোন নামায, তা-ও জানিয়ে দেন: মাগরিব ও এশা। বাগাভী অর্থ করেন, তাঁর জন্য নামায পড়ুন, আর মুকাতিল থেকে ওই দুই নামাযের কথাই আনেন। তাবারী ইবন যায়দের কথাও এনেছেন, তিনি নাম নেন শুধু এশার। এঁদের কাছে রাতের তাসবীহ সবার আগে সন্ধ্যা আর রাতের সেই ফরজ নামাযেই, যা প্রত্যেক মুমিনের উপর এমনিতেই আছে।"
+          },
+          {
+            "en": "Ibn Kathir opens the clause wider: remember Him and worship Him at night with recitation and with prayer. Beside it he sets 17:79, and in part of the night keep vigil with it, as an extra for you; perhaps your Lord will raise you to a praised station. Ma'arif al-Qur'an holds both together, counting Maghrib, 'Isha and the general words of glorification. Al-Qurtubi sends the reader back to Surah Qaf, where the opening words of this verse occur before; the four sayings he lists there are in the reflection on 50:40.",
+            "bn": "ইবন কাসীর অর্থটা আরও খুলে দেন: রাতে তিলাওয়াত আর নামায দিয়ে তাঁকে স্মরণ করুন, তাঁর ইবাদত করুন। পাশে রাখেন ১৭:৭৯ আয়াত: আর রাতের কিছু অংশে তা নিয়ে তাহাজ্জুদ পড়ুন, এ আপনার জন্য অতিরিক্ত; আশা করা যায় আপনার রব আপনাকে প্রশংসিত মর্যাদায় পৌঁছে দেবেন। মাআরিফুল কুরআন দুটোই একসঙ্গে ধরে: মাগরিব ও এশা, সঙ্গে সাধারণ তাসবীহ-জিকিরও। কুরতুবী পাঠককে ফিরিয়ে নেন সূরা কাফে, যেখানে এ আয়াতের শুরুর কথাগুলো আগেও এসেছে। সেখানে তাঁর গোনা চারটি মত ৫০:৪০ আয়াতের লেখায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How the Stars Take Leave",
+          "bn": "তারারা যেভাবে বিদায় নেয়"
+        },
+        "p": [
+          {
+            "en": "The second time is named by a word of departure. Idbar, al-Qurtubi says, is a verbal noun, and on 50:40 he explains it from adbara, used of a thing when it turns and goes. He notes that the seven reciters all read it here with a kasra, idbar. In 50:40 they divided between that form and adbar, the plural that means the backs or ends of things. So where Surah Qaf leaves two shades open, the seven leave one here: the stars turning to go.",
+            "bn": "দ্বিতীয় সময়টির নাম রাখা হয়েছে চলে যাওয়ার এক শব্দে। কুরতুবী বলেন, ইদবার শব্দটি মাসদার, অর্থাৎ কাজের নাম। ৫০:৪০ আয়াতে তিনি এর ব্যাখ্যা দেন আদবারা থেকে, কোনো কিছু মুখ ফিরিয়ে চলে গেলে এ কথা বলা হয়। তিনি জানান, সাতজন কারীর সবাই এখানে কাসরা দিয়ে ইদবার পড়েছেন। ৫০:৪০ আয়াতে তাঁরা দুই ভাগ হয়েছিলেন: কেউ পড়েছেন ইদবার, কেউ আদবার। আদবার বহুবচন, মানে কোনো কিছুর পেছন বা শেষ ভাগ। সূরা কাফে তাই অর্থের দুটি ছায়া খোলা থাকে, আর এখানে সাত কারীর পাঠে একটিই: তারারা ফিরে চলেছে।"
+          },
+          {
+            "en": "What does their leaving look like? At-Tabari says the stars turn to set as the day comes on. Ibn Kathir speaks of them leaning towards disappearance. Al-Baghawi says they vanish in the light of the morning, and al-Qurtubi, on 50:40, calls it the passing of their light when the second dawn rises, the whiteness that splits from the blackness of the night. In some of these descriptions the stars sink; in others the light simply outshines them. All of them bring the listener to the same hour, the edge of daybreak.",
+            "bn": "এই বিদায় দেখতে কেমন? তাবারী বলেন, দিন এগিয়ে আসতে থাকে আর তারারা অস্তের দিকে ফেরে। ইবন কাসীর বলেন, তারা মিলিয়ে যাওয়ার দিকে ঝুঁকে পড়ে। বাগাভীর কথায়, ভোরের আলোয় তারা হারিয়ে যায়। আর কুরতুবী ৫০:৪০ আয়াতে বলেন, এ হলো দ্বিতীয় ফজর উদিত হলে তারাদের আলো মুছে যাওয়া, যে ফজর রাতের কালো চিরে বেরিয়ে আসা শুভ্রতা। কোনো বর্ণনায় তারারা ডুবে যায়, কোনোটিতে আলোই তাদের ঢেকে দেয়। তবে সব বর্ণনা শ্রোতাকে পৌঁছে দেয় একই প্রহরে, ভোর ফোটার কিনারায়।"
+          },
+          {
+            "en": "A reader may notice where the surah has travelled. In 52:44 it described people who would see a piece of the sky falling and call it heaped-up cloud. Five verses later it ends with the sky doing nothing unusual at all, only what it does every morning. The same heaven that would not persuade the stubborn becomes a clock for someone who wants to pray. This is an observation on the order of the verses, not a commentator's saying.",
+            "bn": "সূরাটি কোথা থেকে কোথায় এলো, পাঠকের চোখে তা পড়তে পারে। ৫২:৪৪ আয়াতে ছিল এমন মানুষের কথা, যারা আকাশের টুকরো ভেঙে পড়তে দেখেও বলত, এ তো জমাট মেঘ। পাঁচ আয়াত পরে সূরা শেষ হচ্ছে এমন এক আকাশ দিয়ে, যেখানে আশ্চর্য কিছুই ঘটছে না, রোজ ভোরে যা হয় তা-ই হচ্ছে। যে আকাশ একগুঁয়ে লোকদের মন গলাতে পারত না, নামায পড়তে চায় এমন মানুষের কাছে সেটাই হয়ে গেল ঘড়ি। এটি আয়াতের বিন্যাস দেখে করা মন্তব্য, তাফসীরকারদের উক্তি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Rak'as Before the Fajr",
+          "bn": "ফজরের আগের দুই রাকাত"
+        },
+        "p": [
+          {
+            "en": "Which act of worship belongs to that hour? The first answer is the two voluntary rak'as before the Fajr prayer. At-Tabari transmits it from Ibn 'Abbas (RA) and from 'Ali (RA), and from Qatada, who says: we used to be told that they are the two rak'as at the break of dawn. Al-Qurtubi adds the names of Jabir (RA) and Anas (RA). Al-Baghawi calls this the view of most commentators. Ibn Kathir holds it too, and gives a reason: these two rak'as were prescribed for the very time when the stars lean away.",
+            "bn": "ওই প্রহরের ইবাদত কোনটি? প্রথম উত্তর: ফজরের ফরজের আগের দুই রাকাত নফল। তাবারী এটি বর্ণনা করেন ইবন আব্বাস (রাঃ) ও আলী (রাঃ) থেকে। কাতাদার কথাও আনেন: আমাদের বলা হতো, এ হলো ফজর উদয়ের সময়ের দুই রাকাত। কুরতুবী যোগ করেন জাবির (রাঃ) ও আনাস (রাঃ)-এর নাম। বাগাভী বলেন, এটিই অধিকাংশ তাফসীরকারের মত। ইবন কাসীরও এ মতে আছেন, কারণও দেন: তারারা যখন মিলিয়ে যাওয়ার দিকে ঝোঁকে, এই দুই রাকাতের বিধান ঠিক সেই সময়ের জন্য।"
+          },
+          {
+            "en": "Qatada hands on something more, with the words it was mentioned to us: that 'Umar ibn al-Khattab (RA) used to say of these two rak'as that they were dearer to him than red camels. At-Tabari relays the saying without grading it. It is a Companion's remark, not a hadith of the Prophet ﷺ. Still, the comparison is easy to follow. On one side stands property that people can see and count, and on the other a few quiet minutes before dawn.",
+            "bn": "কাতাদা আরও একটি কথা পৌঁছে দেন, 'আমাদের কাছে উল্লেখ করা হয়েছে' বলে। উমর ইবনুল খাত্তাব (রাঃ) এই দুই রাকাত সম্পর্কে বলতেন, লাল উটের চেয়েও এ দুটি তাঁর কাছে বেশি প্রিয়। তাবারী কথাটি এনেছেন, মান নিয়ে কিছু বলেননি। এটি একজন সাহাবীর উক্তি, নবী ﷺ-এর হাদীস নয়। তবু তুলনাটা বুঝতে কষ্ট হয় না। এক পাশে এমন সম্পদ যা চোখে দেখা যায়, গোনা যায়। অন্য পাশে ভোরের আগের নিরিবিলি কয়েকটা মিনিট।"
+          },
+          {
+            "en": "There is also a report raised to the Prophet ﷺ himself, which explains this phrase together with the one in 50:40. At-Tirmidhi records it (3275) and calls it gharib, known to him as the Prophet's own words by this one route only. So it is mentioned here and not quoted, and nothing is built on it; the reflection on 50:40 does not rely on it either. The explanations set out in this article come from the Companions, early teachers and commentators named in it.",
+            "bn": "নবী ﷺ-এর নিজের কথা হিসেবেও একটি বর্ণনা আছে, যা এ আয়াতের কথাটি আর ৫০:৪০ আয়াতের কথাটি একসঙ্গে ব্যাখ্যা করে। তিরমিযী এটি এনেছেন (৩২৭৫) এবং গরীব বলেছেন। নবী ﷺ-এর উক্তি হিসেবে তিনি এটি জানেন শুধু এই একটি সূত্রে। তাই এখানে বর্ণনাটির উল্লেখটুকুই রইল, উদ্ধৃতি দেওয়া হলো না, এর উপর কোনো কথাও দাঁড় করানো হলো না। ৫০:৪০ আয়াতের লেখাও এর উপর নির্ভর করে না। এ লেখার ব্যাখ্যাগুলো এসেছে এতে নাম আসা সাহাবী, প্রথম যুগের শিক্ষক আর তাফসীরকারদের কাছ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or the Dawn Prayer Itself",
+          "bn": "নাকি ফজরের ফরজ নামাযই"
+        },
+        "p": [
+          {
+            "en": "The second answer is the obligatory Fajr prayer. At-Tabari transmits it from ad-Dahhak and from Ibn Zayd, and al-Baghawi and al-Qurtubi report it too. Al-Muyassar places the glorifying at the dawn prayer, when the stars retreat, and Ma'arif al-Qur'an names the Fajr prayer along with the glorification recited at that time. At-Tabari, having set out both groups, chooses this answer in plain words: the prescribed prayer, the prayer of Fajr, is what the verse means.",
+            "bn": "দ্বিতীয় উত্তর: ফজরের ফরজ নামায। তাবারী এটি বর্ণনা করেন দাহহাক ও ইবন যায়দ থেকে, বাগাভী আর কুরতুবীও এ মত জানান। মুয়াসসার এই তাসবীহকে রাখে ফজরের নামাযে, তারাদের বিদায়ের সময়। মাআরিফুল কুরআন বলে ফজরের নামাযের কথা, সঙ্গে ওই সময়ে পড়া তাসবীহও। দুই দলের কথা সাজিয়ে দেওয়ার পর তাবারী সোজা ভাষায় এ মতটিই বেছে নেন: আয়াতের উদ্দেশ্য ফরজ নামায, অর্থাৎ ফজরের নামায।"
+          },
+          {
+            "en": "His reason is about the form of the sentence. Allah gave a command, glorify Him, and the two rak'as before the prescribed prayer are not obligatory. No binding proof, he says, shows that this command is only an encouragement, and his rule is that a command of Allah means duty until such proof appears. Under 52:48 he had called the glorifying meant here the two rak'as of Fajr, in a passage about the obligatory prayers that follow sleep. Here he names the prescribed prayer outright.",
+            "bn": "তাঁর যুক্তি বাক্যের গড়ন নিয়ে। আল্লাহ আদেশ দিয়েছেন, তাঁর তাসবীহ করুন। অথচ ফরজের আগের দুই রাকাত ফরজ নয়। এ আদেশ যে কেবল উৎসাহ দেওয়ার জন্য, তার কোনো অকাট্য প্রমাণ নেই, তিনি বলেন। তাঁর নীতি হলো, তেমন প্রমাণ না আসা পর্যন্ত আল্লাহর আদেশ মানে ফরজ। ৫২:৪৮ আয়াতে তিনি এখানকার তাসবীহকে বলেছিলেন ফজরের দুই রাকাত। সেখানে কথা চলছিল ঘুমের পর যে ফরজ নামায আসে, তা নিয়ে। এখানে তিনি সরাসরি ফরজ নামাযের নামই নেন।"
+          },
+          {
+            "en": "Those who hear the two voluntary rak'as answer the same question differently. Al-Qurtubi says some scholars, reading it so, took the command as a recommendation and held it abrogated by the five prayers. Ibn Kathir mentions a view that the two rak'as are a duty and calls it weak, because a man who was told of five prayers and asked whether he owed more was told no, unless he volunteers; the reflection on 73:20 describes that narration. These are the commentators' arguments, reported here without a ruling.",
+            "bn": "যাঁরা দুই রাকাত নফলের কথা বোঝেন, তাঁরা একই প্রশ্নের জবাব দেন অন্যভাবে। কুরতুবী জানান, এ অর্থ ধরে কিছু আলেম আদেশটিকে মুস্তাহাব হিসেবে নিয়েছেন, আর বলেছেন পাঁচ ওয়াক্ত নামায দিয়ে তা রহিত হয়েছে। ইবন কাসীর এমন একটি মতের উল্লেখ করেন, যাতে এই দুই রাকাত ওয়াজিব। তিনি একে দুর্বল বলেন। কারণ এক ব্যক্তিকে পাঁচ ওয়াক্ত নামাযের কথা জানানো হলে সে জিজ্ঞেস করেছিল, এর বাইরে তার উপর আর কিছু আছে কি না। জবাব এসেছিল: না, তবে স্বেচ্ছায় নফল পড়তে পারে। বর্ণনাটির বিবরণ আছে ৭৩:২০ আয়াতের লেখায়। এগুলো তাফসীরকারদের যুক্তি, এখানে কোনো হুকুম দেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praise When the Prayer Ends",
+          "bn": "নামায শেষের তাসবীহ"
+        },
+        "p": [
+          {
+            "en": "A third answer is short. Al-Qurtubi reports from Ibn 'Abbas (RA) that the phrase means tasbih, glorification, at the ends of the prayers. So his name stands beside two explanations of one verse, since at-Tabari has him saying the two rak'as, and the same thing happened with the closing words of 50:40. As-Sa'di gives the broadest gloss of all. He takes the words as the last part of the night, says that the Fajr prayer enters into it, and ends with: and Allah knows best.",
+            "bn": "তৃতীয় উত্তরটি ছোট। কুরতুবী ইবন আব্বাস (রাঃ) থেকে জানান, কথাটির অর্থ নামাযগুলোর শেষে তাসবীহ পড়া। একই আয়াতের দুটি ব্যাখ্যার পাশে তাই তাঁর নাম, কারণ তাবারীর বর্ণনায় তিনি বলছেন দুই রাকাতের কথা। ৫০:৪০ আয়াতের শেষ কথাগুলোতেও এমনই হয়েছিল। সবচেয়ে খোলা অর্থটি দেন সা'দী। তিনি কথাটিকে ধরেন রাতের শেষ ভাগ হিসেবে, বলেন ফজরের নামাযও এর মধ্যে পড়ে, আর শেষ করেন এই বলে: আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "These answers differ, and the difference is not settled here. Yet look at where they lead a person in practice. Someone who wakes before daylight, prays the two rak'as, then prays Fajr, then stays a while with words of glorification has done something that each of the explanations names. The commentators were asking which act the verse intends. Whoever rises for all of them need not wait for the answer.",
+            "bn": "উত্তরগুলো আলাদা, আর এ লেখা সেই মতভেদের মীমাংসা করছে না। তবে কাজের বেলায় এগুলো মানুষকে কোথায় নিয়ে যায়, সেটা দেখার মতো। কেউ আলো ফোটার আগে উঠল, দুই রাকাত পড়ল, তারপর ফজর পড়ল, তারপর কিছুক্ষণ বসে তাসবীহ পড়ল। প্রতিটি ব্যাখ্যায় যে কাজের নাম আছে, তা তার করা হয়ে গেল। তাফসীরকারেরা খুঁজছিলেন, আয়াতের উদ্দেশ্য কোন আমল। যে সবগুলোর জন্য ওঠে, শুরু করতে তাকে সেই উত্তরের অপেক্ষায় বসে থাকতে হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What 'A'isha Saw at Dawn",
+          "bn": "আয়েশা (রাঃ)-এর দেখা ভোর"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and al-Qurtubi bring two narrations from 'A'isha (RA) under this verse. Neither narration mentions the verse; both speak of the two rak'as that many heard in it. The first is what she herself observed. In al-Bukhari's wording (1163) she says: \"The Prophet (ﷺ) was never more regular and particular in offering any Nawafil than the two rak`at (Sunna) of the Fajr prayer.\" Nawafil are the voluntary prayers, and these two rak'as were what she saw him guard most closely.",
+            "bn": "এ আয়াতে ইবন কাসীর ও কুরতুবী আয়েশা (রাঃ)-এর দুটি বর্ণনা আনেন। কোনোটিতেই আয়াতটির উল্লেখ নেই। দুটিই সেই দুই রাকাত নিয়ে, অনেকে যা এ আয়াতে শুনেছেন। প্রথমটি তাঁর নিজের চোখে দেখা। বুখারীর বর্ণনায় (১১৬৩) তিনি বলেন: \"নবী ﷺ কোনো নফলের প্রতি এত বেশি যত্নবান ছিলেন না, যতটা ছিলেন ফজরের দুই রাকাতের প্রতি।\" (আমাদের অনুবাদ) নফল নামাযের মধ্যে এটিকেই তিনি সবচেয়ে বেশি আগলে রাখতেন, আয়েশা (রাঃ) তা দেখেছেন।"
+          },
+          {
+            "en": "The second is the Prophet's ﷺ own saying, which Muslim records from her (725): \"The two rak'ahs at dawn are better than this world and what it contains.\" At-Tabari carries a close wording through his own chain, among the reports on this verse. Muslim also records from her (724) that he kept these two rak'as short, so short that she wondered whether he had recited only al-Fatiha. What he is reported to have recited in them is told in the reflections on 2:135 to 2:138 and 109:1.",
+            "bn": "দ্বিতীয়টি নবী ﷺ-এর নিজের কথা। মুসলিম তা আয়েশা (রাঃ) থেকে বর্ণনা করেছেন (৭২৫): \"ফজরের দুই রাকাত দুনিয়া ও দুনিয়ায় যা কিছু আছে, তার চেয়ে উত্তম।\" (আমাদের অনুবাদ) তাবারীও এ আয়াতের বর্ণনাগুলোর মধ্যে নিজের সনদে কাছাকাছি শব্দে এটি এনেছেন। মুসলিম তাঁর থেকে আরও জানান (৭২৪), নবী ﷺ এই দুই রাকাত সংক্ষেপে পড়তেন, এত সংক্ষেপে যে তিনি ভাবতেন, শুধু সূরা ফাতিহাই কি পড়লেন? তিনি এতে কী পড়তেন বলে বর্ণনা আছে, তা পাওয়া যাবে ২:১৩৫ থেকে ২:১৩৮ আয়াতের লেখায়, আর ১০৯:১ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Two more reports stand at the edge of the commentaries. Ibn Kathir mentions one from Abu Hurayrah (RA), recorded by Abu Dawud (1258), about these two rak'as; Abu Dawud's text gives no grading beside it, so it is only noted. Al-Baghawi closes his commentary on the surah with Jubayr ibn Mut'im (RA), who heard the Prophet ﷺ recite at-Tur in the Maghrib prayer, quoted in the reflection on 52:1. The surah that ends with stars leaving was recited aloud just after sunset.",
+            "bn": "তাফসীরগুলোর কিনারায় আরও দুটি বর্ণনা আছে। একটি ইবন কাসীর উল্লেখ করেন আবু হুরাইরা (রাঃ) থেকে, আবু দাউদ তা এনেছেন (১২৫৮)। সেটিও এই দুই রাকাত নিয়ে। আবু দাউদের পাঠে এর মান নিয়ে কিছু বলা নেই, তাই এখানে শুধু উল্লেখ করা হলো। অন্যটি দিয়ে বাগাভী সূরার তাফসীর শেষ করেন। জুবাইর ইবন মুতইম (রাঃ) নবী ﷺ-কে মাগরিবের নামাযে সূরা তূর পড়তে শুনেছিলেন। তাঁর কথাটি উদ্ধৃত আছে ৫২:১ আয়াতের লেখায়। যে সূরা শেষ হয় তারাদের বিদায় দিয়ে, তা জোরে পড়া হয়েছিল সূর্য ডোবার ঠিক পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Sky Turns Pale",
+          "bn": "আকাশ ফর্সা হওয়ার আগে"
+        },
+        "p": [
+          {
+            "en": "The Prophet ﷺ, first addressed here, had been called a soothsayer, a madman and a poet, in 52:29 and 52:30, and was told in 52:45 to leave those people to their Day. The surah's last words to him are not about them at all. They give him times to be with his Lord. Anyone who lies awake with a hurtful sentence going round in the mind can learn from that order: the reply has been given, the outcome is Allah's, and what is left of the night is for glorifying Him.",
+            "bn": "এ কথা প্রথম যাঁকে বলা হলো, তাঁকে গণক, পাগল আর কবি বলা হয়েছিল, ৫২:২৯ ও ৫২:৩০ আয়াতে তা আছে। ৫২:৪৫ আয়াতে তাঁকে বলা হয়েছে, ওদের ওদের দিনের জন্য ছেড়ে দিন। তাঁর ﷺ উদ্দেশে সূরার শেষ কথায় ওরা আর নেই। আছে রবের সঙ্গে থাকার কয়েকটি সময়। কারও কষ্ট দেওয়া কথা মাথায় ঘুরছে বলে যার চোখে ঘুম নেই, এই ধারা থেকে সে শিখতে পারে। জবাব দেওয়া হয়ে গেছে, পরিণাম আল্লাহর হাতে, আর রাতের যেটুকু বাকি তা তাঁর তাসবীহের জন্য।"
+          },
+          {
+            "en": "The beginning can be modest. For some of the commentators, Maghrib and 'Isha prayed with care already answer the first clause. From there a person might add a few minutes at night, or set the alarm early enough for two rak'as before Fajr. Illness, night shifts and small children make dawn harder for some than for others, and nobody's sleep is ours to judge. Anyone with a question about missing these rak'as, or making them up, should take it to a scholar.",
+            "bn": "শুরুটা ছোট হতে পারে। কয়েকজন তাফসীরকারের মতে, যত্ন নিয়ে পড়া মাগরিব আর এশাতেই আয়াতের প্রথম অংশের সাড়া দেওয়া হয়ে যায়। সেখান থেকে কেউ রাতে কয়েকটা মিনিট যোগ করতে পারে, কিংবা অ্যালার্ম একটু আগে দিয়ে রাখতে পারে, যাতে ফজরের আগে দুই রাকাত পড়া যায়। অসুখ, রাতের ডিউটি বা ছোট বাচ্চার কারণে কারও কারও জন্য ভোর বেশি কঠিন। কার ঘুম কেমন, সে বিচার আমাদের কাজ নয়। এই দুই রাকাত ছুটে গেলে বা পরে পড়া নিয়ে প্রশ্ন থাকলে কোনো আলেমের কাছে জেনে নেওয়া উচিত।"
+          },
+          {
+            "en": "At-Tabari's word for the setting of the stars, uful, comes from the verb in 6:76, where a star set and Ibrahim (AS) said that he does not love things that set. The two verses can be held together, though no commentary read here joins them. The stars go every morning, and the night goes with them. The One being glorified does not go. Whoever is standing when the last of them fades is left with the Lord they were praising all along.",
+            "bn": "তারাদের অস্ত যাওয়া বোঝাতে তাবারী যে শব্দ নিয়েছেন, উফূল, তা এসেছে ৬:৭৬ আয়াতের ক্রিয়া থেকে। সেখানে একটি তারা অস্ত গেলে ইবরাহীম (আঃ) বলেছিলেন, যা অস্ত যায় তা তিনি ভালোবাসেন না। এখানে পড়া কোনো তাফসীর আয়াত দুটিকে জোড়েনি, তবু পাশাপাশি রেখে ভাবা যায়। রোজ ভোরে একে একে তারারা চলে যায়, সঙ্গে নিয়ে যায় রাতটাকেও। যাঁর তাসবীহ করা হচ্ছে, তিনি যান না। শেষ তারাটি মিলিয়ে যাওয়ার সময় যে দাঁড়িয়ে আছে, তার কাছে রয়ে যান সেই রব, এতক্ষণ সে যাঁর প্রশংসা করছিল।"
+          }
+        ]
+      }
+    ]
   }
 });

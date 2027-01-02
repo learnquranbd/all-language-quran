@@ -79241,6 +79241,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A covered heart does not leave the hands idle. Let the Qur'an reach you today, before habit decides your next deed, and never take a delay as approval.",
     "lessonBn": "অন্তর ঢাকা পড়লেও হাত থেমে থাকে না। অভ্যাস আপনার পরের কাজটা ঠিক করে দেওয়ার আগেই, আজই কুরআনকে অন্তরে পৌঁছাতে দিন। আর শাস্তি আসতে দেরি হচ্ছে বলে ভাববেন না, আল্লাহ সন্তুষ্ট।"
+  },
+  "52:49": {
+    "reflectionEn": "The surah has answered every charge thrown at the Prophet ﷺ, and now it closes very quietly: glorify Him in part of the night, and as the stars withdraw. The last word is not about his opponents. It is about two meetings with his Lord, one in the dark and one when the dark is ending. Nobody claps at that hour. The sky changes slowly, star after star fades, and a few people are already standing, bowing, whispering praise. I know how my own nights end: with a screen, or with worry, or with sleep that swallows the dawn. The stars will leave tomorrow morning whether I notice or not. What would change in my day if, as they left, I were already awake and speaking to Him?",
+    "reflectionBn": "নবী ﷺ-এর দিকে ছুড়ে দেওয়া প্রতিটি অপবাদের জবাব এ সূরা দিয়েছে। এবার সে শেষ হচ্ছে খুব নিচু গলায়: রাতের কিছু অংশে তাঁর পবিত্রতা ঘোষণা করুন, আর তারারা যখন বিদায় নেয় তখনো। শেষ কথাটা বিরোধীদের নিয়ে নয়। শেষ কথা রবের সঙ্গে দুটি সাক্ষাৎ নিয়ে, একটি আঁধারে, অন্যটি আঁধার ফুরানোর সময়। ওই প্রহরে বাহবা দেওয়ার কেউ থাকে না। আকাশ ধীরে ধীরে বদলায়, একটার পর একটা তারা মিলিয়ে যায়, আর অল্প কিছু মানুষ তখনই দাঁড়িয়ে গেছে, রুকুতে ঝুঁকছে, ফিসফিস করে তাঁর প্রশংসা করছে। আমার রাত কীভাবে শেষ হয়, তা আমি জানি: মোবাইলের পর্দায়, নয়তো দুশ্চিন্তায়, নয়তো এমন ঘুমে যা ভোরটাকেই গিলে ফেলে। আমি খেয়াল করি বা না করি, কাল ভোরেও তারারা চলে যাবে। ওদের যাওয়ার সময় আমি যদি জেগে থাকি, তাঁর সঙ্গে কথা বলি, আমার দিনটা তাহলে কেমন বদলে যেত?",
+    "pointsEn": [
+      "Which part of my night could I honestly give to Allah this week, even if it is only a few minutes?",
+      "What usually has the last hour before my sleep, and what would I have to put down to change that?",
+      "When did I last see the sky turn from dark to light, and was my heart awake too?",
+      "When people's words hurt me, do I carry them through the night, or do I carry them to prayer?",
+      "Is there a small act before dawn that I once kept and quietly let go?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে আমার রাতের কোন সময়টুকু আমি সত্যিই আল্লাহকে দিতে পারি, হোক তা মাত্র কয়েক মিনিট?",
+      "ঘুমের আগের শেষ সময়টা সাধারণত কিসে যায়? তা বদলাতে চাইলে হাত থেকে কী নামিয়ে রাখতে হবে?",
+      "আঁধার কেটে আকাশ ফর্সা হতে শেষ কবে দেখেছি? তখন আমার মনটাও কি জেগে ছিল?",
+      "মানুষের কথায় কষ্ট পেলে আমি কি সারা রাত তা বয়ে বেড়াই, নাকি জায়নামাযে নিয়ে যাই?",
+      "ভোরের আগের এমন কোনো ছোট আমল কি আছে, যা একসময় ধরে রেখেছিলাম, পরে চুপচাপ ছেড়ে দিয়েছি?"
+    ],
+    "lessonEn": "Give Allah a part of your night and the last moments before daylight; a day that begins with His praise does not begin with other people's words.",
+    "lessonBn": "রাতের একটু অংশ আর ভোরের আলো ফোটার ঠিক আগের সময়টুকু আল্লাহকে দিন। যে দিন তাঁর প্রশংসায় শুরু হয়, মানুষের কথায় তার শুরু হয় না।"
   }
 };
 
