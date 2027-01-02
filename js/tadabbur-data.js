@@ -83875,6 +83875,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Satan has misled many before you, and where his road ends is no secret. Use the mind Allah gave you, and stop to look before you follow.",
     "lessonBn": "আপনার আগে বহু মানুষকে শয়তান পথ ভুলিয়েছে, তার পথের শেষ কোথায় তা আর গোপন নেই। আল্লাহর দেওয়া বুদ্ধি কাজে লাগান, পিছু নেওয়ার আগে থেমে দেখে নিন।"
+  },
+  "81:5": {
+    "reflectionEn": "Picture the animals that never come near us: a leopard on a ridge, a deer that bolts at the snap of a twig, a wolf no hand has ever fed. No owner calls them and no pen holds them. Then comes one short line: and when the wild beasts are gathered. The ones who always ran are brought together. The verse does not say how, or what happens next. It leaves me with this: nothing alive is outside Allah's reach, not even what no human hand could ever collect. I do my own running, from a debt, from an apology, from a prayer I keep putting off. If even the wild ones are gathered, where did I think I was going?",
+    "reflectionBn": "যেসব প্রাণী কখনো আমাদের কাছে ঘেঁষে না, তাদের কথা ভাবুন। পাহাড়ের চূড়ায় একটা চিতাবাঘ, ডাল ভাঙার শব্দেই ছুটে পালানো হরিণ, কোনোদিন কারও হাতে না খাওয়া নেকড়ে। কোনো মালিক তাদের ডাকে না, কোনো খোঁয়াড় তাদের আটকে রাখে না। তারপর আসে ছোট্ট একটা কথা: আর যখন বুনো পশুদের একত্র করা হবে। যারা সারাজীবন পালিয়েছে, তাদেরই একত্র করা হচ্ছে। কীভাবে, এরপর কী হবে, আয়াত তা বলে না। শুধু এটুকু মনে গেঁথে দেয়: প্রাণ আছে এমন কিছুই আল্লাহর নাগালের বাইরে নয়, মানুষের হাত যাকে কোনোদিন ধরতে পারেনি, সে-ও নয়। আমিও তো পালাই। কারও পাওনা থেকে, মাফ চাওয়া থেকে, বারবার পিছিয়ে দেওয়া নামায থেকে। বুনো পশুরাও যদি একত্র হয়, তবে আমি কোথায় পালাব ভেবেছিলাম?",
+    "pointsEn": [
+      "What am I running from at the moment, and what would it take to turn round and face it this week?",
+      "Is there a person, or an animal, that I have treated roughly because nobody was there to see it?",
+      "When did I last look at a wild creature and remember that it has a Lord who knows where it is tonight?",
+      "If someone weaker than me could speak about how I treat them, what would I hear?",
+      "Which right that I owe could I give back now, while giving it back is still my own choice?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে আমি কী থেকে পালাচ্ছি? এ সপ্তাহেই ঘুরে দাঁড়িয়ে তার মুখোমুখি হতে কী লাগবে?",
+      "দেখার কেউ ছিল না বলে কোনো মানুষ বা কোনো পশুর সঙ্গে কি আমি রূঢ় আচরণ করেছি?",
+      "শেষ কবে কোনো বুনো প্রাণীর দিকে তাকিয়ে মনে হয়েছে, এরও একজন রব আছেন, আজ রাতে সে কোথায় থাকবে তা তিনি জানেন?",
+      "আমার চেয়ে দুর্বল কেউ যদি আমার আচরণের কথা বলতে পারত, আমি কী শুনতাম?",
+      "কারও কোন হক আমি এখনই ফিরিয়ে দিতে পারি, যখন ফিরিয়ে দেওয়াটা এখনো আমার নিজের ইচ্ছার ব্যাপার?"
+    ],
+    "lessonEn": "Nothing that lives is beyond Allah's gathering. Stop running from what you owe, and be gentle with every creature weaker than you, for its Lord sees it.",
+    "lessonBn": "প্রাণ আছে এমন কিছুই আল্লাহর একত্র করার বাইরে নয়। তাই যার যা পাওনা, তা থেকে আর পালাবেন না। আপনার চেয়ে দুর্বল প্রতিটি প্রাণীর সঙ্গে কোমল হোন, কারণ তার রব তাকে দেখছেন।"
   }
 };
 

@@ -607,6 +607,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "81:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "Creatures That Keep Their Distance",
+          "bn": "যারা দূরে দূরে থাকে"
+        },
+        "p": [
+          {
+            "en": "Wa-idha al-wuhushu hushirat: and when the wild beasts are gathered. Three Arabic words make the fifth of the clauses that open this surah with 'when'. Al-wuhush is the plural of wahsh. Ar-Razi says that every land animal that does not grow tame is a wahsh, and Ibn 'Ashur says nearly the same: the animal of the open country that is not at ease with people. At-Tantawi gives the lion and the leopard as examples. In the Qur'an the word stands in this verse alone.",
+            "bn": "ওয়া ইযাল উহূশু হুশিরাত: আর যখন বুনো পশুদের একত্র করা হবে। আরবিতে তিনটি শব্দ। এ সূরা শুরু হয়েছে পরপর কয়েকটি 'যখন' দিয়ে, এটি তার পঞ্চমটি। উহূশ হলো ওয়াহশ শব্দের বহুবচন। রাযী বলেন, ডাঙার যে প্রাণী পোষ মানে না, সে-ই ওয়াহশ। ইবন আশূরের কথাও প্রায় একই: খোলা প্রান্তরের প্রাণী, মানুষের কাছে যে স্বস্তি পায় না। তানতাবী উদাহরণ দেন সিংহ ও চিতাবাঘের। গোটা কুরআনে শব্দটি আছে শুধু এই আয়াতে।"
+          },
+          {
+            "en": "The verse before looked at the pregnant she-camel, the animal an owner never let out of sight (81:4). This one turns to animals nobody owns. Al-Biqa'i explains the choice: people suppose that these creatures count for nothing and deserve no attention, so if they are gathered, what do you think of the rest? Al-Alusi takes the word to cover all beasts without exception. Our own remark is that the two verses pass each other: what was always guarded is let go, and what always ran away is brought in.",
+            "bn": "আগের আয়াতে ছিল গর্ভবতী উটনি, মালিক যাকে চোখের আড়াল করত না (৮১:৪)। এবার কথা সেই প্রাণীদের, যাদের কোনো মালিকই নেই। কেন এদের কথা? বিকাঈ বলেন, মানুষ মনে করে এরা কোনো হিসাবের মধ্যে পড়ে না, এদের দিকে তাকানোরও দরকার নেই। এদেরই যদি একত্র করা হয়, তবে বাকিদের ব্যাপারে আপনার কী ধারণা? আলূসীর মতে শব্দটি এখানে সব পশুকেই বোঝায়, কেউ বাদ নেই। আমাদের নিজেদের একটা কথা: আয়াত দুটি যেন উল্টো দুই দিকে চলে। যাকে সব সময় আগলে রাখা হতো, তাকে ছেড়ে দেওয়া হচ্ছে। আর যে সব সময় পালাত, তাকে কাছে আনা হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb for Bringing Together",
+          "bn": "একত্র করার ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Hushirat is passive: they are gathered, and the verse names neither who gathers them nor where. At-Tabari says that the meaning of hashr known in the speech of the Arabs is gathering, and he brings two verses for it: 38:19, where the birds are gathered, and 79:23, where Pharaoh gathers and calls out. Neither of those scenes is the Day of Resurrection. So the verb alone, we would note, does not tell a reader when this gathering takes place, and that is where the commentators begin to differ.",
+            "bn": "হুশিরাত কর্মবাচ্যের ক্রিয়া: তাদের একত্র করা হবে। কে করবেন, কোথায় করবেন, আয়াত তা বলে না। তাবারী বলেন, আরবদের কথায় হাশরের পরিচিত অর্থ হলো একত্র করা। প্রমাণ হিসেবে তিনি দুটি আয়াত আনেন: ৩৮:১৯, যেখানে পাখিদের একত্র করা হয়েছে, আর ৭৯:২৩, যেখানে ফেরাউন লোক জড়ো করে ডাক দেয়। দুটি দৃশ্যের কোনোটিই কিয়ামতের দিনের নয়। তাই আমাদের মনে হয়, শুধু ক্রিয়াটি দেখে বলা যায় না এই একত্র হওয়া কখন ঘটবে। তাফসীরকারদের মতভেদ শুরু হয় ঠিক এখান থেকেই।"
+          },
+          {
+            "en": "Muqatil's whole comment is that it means gathered, and az-Zamakhshari adds: from every side. Ibn 'Atiyya agrees that the word means their being gathered, then says that people differed about what this gathering is. Al-Mawardi counts four answers among the early authorities: that they are gathered, that they are mixed together, that they are gathered to the Resurrection for judgement, and that their gathering is their death. The next three sections take the last three in turn, beginning with death. This article does not choose between them.",
+            "bn": "মুকাতিলের পুরো মন্তব্য একটাই কথা: অর্থাৎ একত্র করা হলো। যামাখশারী যোগ করেন: সব দিক থেকে। ইবন আতিয়্যাও মানেন, শব্দটির অর্থ তাদের একত্র করা। তারপর বলেন, এই একত্র করাটা আসলে কী, তা নিয়ে মানুষের মধ্যে মতভেদ হয়েছে। মাওয়ার্দী প্রথম যুগের মনীষীদের চারটি উত্তর গোনেন: তাদের একত্র করা হবে, তারা মিলেমিশে যাবে, বিচারের জন্য কিয়ামতে জড়ো করা হবে, আর তাদের হাশর মানে তাদের মৃত্যু। পরের তিনটি অংশে শেষ তিনটি মত একে একে আসছে, শুরু মৃত্যু দিয়ে। কোনটি ঠিক, এ লেখা তা বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Collected by Death",
+          "bn": "মৃত্যুই যখন জড়ো করে"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Abbas (RA), as 'Ikrima relates from him in at-Tabari, said that the gathering of the beasts is their death, and that the gathering of everything is death, except for jinn and humankind, since those two are made to stand on the Day of Resurrection. At-Tabari also keeps a small exchange. Ar-Rabi' ibn Khuthaym had said of this verse: the command of Allah came upon them. Sufyan's father mentioned this to 'Ikrima, and 'Ikrima answered with the saying of Ibn 'Abbas: their gathering is their death.",
+            "bn": "তাবারীর কিতাবে ইকরিমা ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: পশুদের হাশর হলো তাদের মৃত্যু। সবকিছুরই হাশর মৃত্যু, শুধু জিন ও মানুষ ছাড়া, কারণ এ দুই দলকে কিয়ামতের দিন দাঁড় করানো হবে। তাবারী ছোট একটি আলাপও ধরে রেখেছেন। রাবী' ইবন খুসাইম এ আয়াত নিয়ে বলেছিলেন: তাদের উপর আল্লাহর হুকুম এসে পড়েছে। সুফিয়ানের পিতা কথাটা ইকরিমাকে শোনান। ইকরিমা জবাব দেন ইবন আব্বাসের কথা দিয়ে: তাদের হাশর হলো তাদের মৃত্যু।"
+          },
+          {
+            "en": "How can gathering mean dying? As-Sam'ani answers that hashr is gathering, so it is as if they were gathered in death. Az-Zamakhshari, with ar-Razi in similar words, points to a usage: when a year of drought ruins people and their wealth, it is said that the year has gathered them. At-Tabari's own preference is worded so that it holds both: they were gathered, and so made to die. His reason is a rule: the Qur'an is to be explained by its most common and apparent sense, not by what is strange and unknown.",
+            "bn": "একত্র করার অর্থ মৃত্যু হয় কীভাবে? সামআনীর জবাব: হাশর মানে একত্র করা, কাজেই মৃত্যুর মধ্যে তারা যেন একত্র হলো। যামাখশারী একটি ব্যবহার দেখান, রাযীর কথাও কাছাকাছি: খরার বছর যখন মানুষ ও তাদের সম্পদ শেষ করে দেয়, তখন বলা হয়, বছরটা তাদের হাশর করেছে। তাবারীর নিজের পছন্দের কথাটিতে দুটোই আছে: তাদের একত্র করা হলো, তারপর মৃত্যু দেওয়া হলো। তাঁর যুক্তি একটি নীতি। কুরআনের ব্যাখ্যা হবে সবচেয়ে প্রচলিত ও স্পষ্ট অর্থ ধরে, অচেনা ও অজানা অর্থ ধরে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mixed In Among People",
+          "bn": "মানুষের ভিড়ে মিশে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Ubayy ibn Ka'b (RA), through Abu al-'Aliya in at-Tabari, explained the verb with a single word: ikhtalatat, they were mixed together. Ibn 'Atiyya gives his meaning more fully. They are gathered in this world, at the first terror of the Day, when they flee across the earth and come together around the children of Adam, seeking company in them. Al-Qurtubi has the sense from him too: animals that shy from people today and scatter in the deserts will press close to them tomorrow. Ubayy's longer statement is taken up at 81:2 and 81:3.",
+            "bn": "তাবারীর কিতাবে আবুল আলিয়ার সূত্রে উবাই ইবন কা'ব (রাঃ) ক্রিয়াটির ব্যাখ্যা দেন এক শব্দে: ইখতালাতাত, তারা মিলেমিশে গেল। ইবন আতিয়্যা তাঁর কথাটা আরেকটু খুলে বলেন। ঘটনাটি এই দুনিয়াতেই, কিয়ামতের প্রথম আতঙ্কের সময়। পশুরা তখন মাটির বুকে ছুটতে থাকবে আর মানুষের কাছে এসে জড়ো হবে, তাদের সঙ্গ খুঁজবে। কুরতুবীও তাঁর থেকে এ অর্থ আনেন: আজ যারা মানুষ দেখলে পালায় আর মরুভূমিতে ছড়িয়ে থাকে, কাল তারাই মানুষের গা ঘেঁষে দাঁড়াবে। উবাইয়ের দীর্ঘ বর্ণনাটির কথা আছে ৮১:২ ও ৮১:৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn 'Ashur follows this line. This is not the gathering by which people are brought to the account, he says, but one that takes place on the earth as the end of the world draws near. Its cause, he suggests, may be a flood from the overflowing seas: as each stretch of land goes under, its animals flee, until they stand in one place looking for escape. He finds a hint of it in the next verse, 81:6. Al-Alusi also puts it in this world, shortly before the first blast, but names a fire that people and cattle flee.",
+            "bn": "ইবন আশূর এই পথেই হাঁটেন। তিনি বলেন, হিসাবের জন্য মানুষকে যে হাশরে আনা হবে, এটা সেই হাশর নয়। এটা ঘটবে পৃথিবীতেই, দুনিয়ার শেষ যখন ঘনিয়ে আসবে। কারণ হিসেবে তিনি একটা সম্ভাবনার কথা বলেন: সমুদ্র উপচে ওঠা প্লাবন। এক এক করে জমি ডুবতে থাকবে, সেখানকার পশুরা পালাতে থাকবে, শেষে বাঁচার আশায় সবাই এক জায়গায় এসে দাঁড়াবে। পরের আয়াত ৮১:৬-এ তিনি এর ইঙ্গিত পান। আলূসীও ঘটনাটিকে দুনিয়াতেই রাখেন, প্রথম ফুঁৎকারের অল্প আগে। তবে তিনি বলেন এক আগুনের কথা, যা থেকে মানুষ ও গবাদিপশু পালাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised, Down to the Fly",
+          "bn": "মাছিটিও বাদ যাবে না"
+        },
+        "p": [
+          {
+            "en": "The third answer is the Resurrection itself. Qatada, in at-Tabari, said of this verse that these creatures will arrive on the Day of Resurrection, and Allah will judge concerning them as He wills. Everything will be gathered, even the flies: Ibn Kathir relays that from Ibn 'Abbas (RA), and az-Zamakhshari from Qatada. As-Sam'ani says it is more apparent that their gathering means being brought to life on that Day. Al-Baghawi opens with this view, and as-Sa'di gives no other.",
+            "bn": "তৃতীয় উত্তর হলো সরাসরি পুনরুত্থান। তাবারীর কিতাবে কাতাদা এ আয়াত নিয়ে বলেন, এই সৃষ্টিরা কিয়ামতের দিন হাজির হবে, আর আল্লাহ তাদের ব্যাপারে যা চান ফয়সালা করবেন। সবকিছুরই হাশর হবে, এমনকি মাছিরও: ইবন কাসীর কথাটি ইবন আব্বাস (রাঃ) থেকে আনেন, আর যামাখশারী আনেন কাতাদা থেকে। সামআনীর মতে তাদের হাশর মানে সেদিন তাদের জীবিত করা, আর এ মতটিই বেশি স্পষ্ট। বাগাভী এ মত দিয়েই শুরু করেন, আর সা'দী অন্য কোনো মত আনেন না।"
+          },
+          {
+            "en": "Ibn Kathir's evidence is 6:38: every creature on the earth and every bird on its two wings belongs to communities like you, and then to their Lord they are gathered. It has the same verb, and its own reflection tells of the same debate. At-Tabari's two comments make an interesting pair. On 6:38 he leaves it open: the gathering may be that of the Resurrection, or that of death, or both. On our verse he does state a preference, the one given above, that they were gathered and so made to die.",
+            "bn": "ইবন কাসীরের দলিল ৬:৩৮ আয়াত: মাটির প্রতিটি প্রাণী আর দুই ডানায় ওড়া প্রতিটি পাখি তোমাদেরই মতো একেকটি উম্মত, তারপর তাদের রবের কাছেই তাদের একত্র করা হবে। সেখানেও একই ক্রিয়া, আর সে আয়াতের আলোচনায় একই বিতর্কের কথা আছে। তাবারীর দুটি মন্তব্য পাশাপাশি রাখলে খেয়াল করার মতো একটা ব্যাপার চোখে পড়ে। ৬:৩৮ আয়াতে তিনি পথ খোলা রাখেন: এ হাশর কিয়ামতের হতে পারে, মৃত্যুর হতে পারে, দুটোই হতে পারে। আমাদের আয়াতে কিন্তু তিনি একটা পছন্দ জানান, যা উপরে এসেছে: একত্র করা হলো, তারপর মৃত্যু দেওয়া হলো।"
+          },
+          {
+            "en": "Ibn 'Abbas (RA) now stands on two sides, and al-Qurtubi notices it. He has from him, besides 'Ikrima's report, that the beasts are gathered tomorrow so that they may be given their due from each other, and are then told to be dust, and die. He calls this sounder than what 'Ikrima related from him. That judgement is al-Qurtubi's. At-Tabari, on this verse, gives only 'Ikrima's report from Ibn 'Abbas. The reports about dust are gathered in the reflection on 78:40.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর নাম তাহলে দুই পক্ষেই এসে গেল, আর কুরতুবী তা খেয়াল করেছেন। ইকরিমার বর্ণনা ছাড়াও তিনি ইবন আব্বাস থেকে আনেন: কাল পশুদের একত্র করা হবে, যাতে তাদের পরস্পরের পাওনা আদায় হয়। তারপর তাদের বলা হবে মাটি হয়ে যেতে, আর তারা মারা যাবে। কুরতুবীর মতে ইকরিমার বর্ণনার চেয়ে এটি বেশি সহীহ। এ রায় কুরতুবীর নিজের। তাবারী এ আয়াতে ইবন আব্বাস থেকে শুধু ইকরিমার বর্ণনাটিই দেন। মাটি হয়ে যাওয়ার বর্ণনাগুলো একসঙ্গে আছে ৭৮:৪০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Sheep and a Debate",
+          "bn": "দুই ভেড়া, এক বিতর্ক"
+        },
+        "p": [
+          {
+            "en": "A hadith in Muslim's Sahih (2582) sits behind the third view. Abu Hurayra (RA) relates that the Prophet ﷺ spoke of every right being returned to its owner on the Day of Resurrection, as far as a hornless sheep's claim on a horned one. The wording is in the reflection on 20:111. At-Tantawi and al-Alusi bring it under our verse, and as-Sam'ani recalls its sheep there as well. The entry in Muslim, as we read it, does not mention the verse, so we give it as a general narration.",
+            "bn": "তৃতীয় মতের পেছনে আছে সহীহ মুসলিমের একটি হাদীস (২৫৮২)। আবু হুরায়রা (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন কিয়ামতের দিন প্রতিটি হক তার মালিককে ফিরিয়ে দেওয়ার কথা, এমনকি শিংওয়ালা ভেড়ার কাছে শিংহীন ভেড়ার পাওনাও। পুরো ভাষ্য আছে ২০:১১১ আয়াতের আলোচনায়। তানতাবী ও আলূসী হাদীসটিকে আমাদের আয়াতের নিচে আনেন, সামআনীও সেখানে এই ভেড়ার কথা মনে করান। তবে মুসলিমের বর্ণনায় আমরা যা পড়েছি, তাতে এ আয়াতের উল্লেখ নেই। তাই এটিকে আমরা সাধারণ একটি হাদীস হিসেবেই আনছি।"
+          },
+          {
+            "en": "Al-Alusi then weighs it. Al-Ghazali and a group, he says, inclined to the view that none but jinn and humankind are gathered, since the other creatures are not accountable. The hadith is sound, he grants, but it was not given as an explanation of this verse, and it may be a way of expressing complete justice. He leans towards that himself. Then comes a sentence worth imitating: he does not declare those who hold the other view mistaken, because they have something fit to rest on.",
+            "bn": "এরপর আলূসী হাদীসটি ওজন করে দেখেন। তিনি বলেন, গাযালী ও একদল আলিম ঝুঁকেছেন এ মতের দিকে যে জিন ও মানুষ ছাড়া আর কারও হাশর হবে না, কারণ অন্য সৃষ্টিদের উপর দায়িত্ব চাপানো হয়নি। হাদীসটি সহীহ, এ কথা তিনি মানেন। তবে তাঁর মতে এটি এ আয়াতের ব্যাখ্যা হিসেবে বলা হয়নি, আর হতে পারে এ হলো পূর্ণ ইনসাফ বোঝানোর একটা ভঙ্গি। তাঁর নিজের ঝোঁক এদিকেই। তারপর তিনি এমন একটা কথা বলেন, যা শেখার মতো: অন্য মতের লোকদের তিনি ভুল বলে রায় দেন না, কারণ তাঁদের হাতেও ভর দেওয়ার মতো দলিল আছে।"
+          },
+          {
+            "en": "Al-Qurtubi, writing on 6:38, knows this argument and answers it. The pen does not run over animals in matters of law, he says, yet they are held to account for what passes between them, and he calls the first view, that they are gathered on the Day, the correct one. Ibn 'Atiyya describes Qatada's side in the same way: they took the words of the hadith as literal, not as a figure for justice. Two careful readings of one report, then, and on both of them, we would add, no right is lost.",
+            "bn": "কুরতুবী ৬:৩৮ আয়াতের আলোচনায় এ যুক্তির কথা জানেন এবং জবাবও দেন। তিনি বলেন, বিধানের ব্যাপারে পশুদের উপর কলম চলে না, কিন্তু নিজেদের মধ্যে যা ঘটে তার জন্য তাদের ধরা হবে। কিয়ামতের দিন তাদের হাশর হবে, এই প্রথম মতটিকেই তিনি সঠিক বলেন। ইবন আতিয়্যাও কাতাদার পক্ষের কথা এভাবেই বলেন: তাঁরা হাদীসের শব্দকে আক্ষরিক অর্থে নিয়েছেন, ইনসাফের রূপক হিসেবে নয়। একটি বর্ণনা, যত্ন নিয়ে করা দুটি পাঠ। আমরা শুধু যোগ করি, দুটির কোনোটিতেই কারও হক হারিয়ে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Predator Beside Prey",
+          "bn": "শিকারির পাশে শিকার"
+        },
+        "p": [
+          {
+            "en": "Why mention the beasts at all? Ar-Razi gives three reasons. If Allah gathers every animal to make His justice plain, how could accountable humans and jinn be left ungathered? Next, these animals shun people and scatter in the deserts, so only the terror of that Day could bring them in among us. And last, some of them are food for others, yet on that Day they stand together and none goes near another to harm it. That too, he says, is from nothing but the severity of its terror.",
+            "bn": "পশুদের কথা বলাই বা কেন? রাযী তিনটি কারণ দেন। আল্লাহ যদি তাঁর ইনসাফ প্রকাশ করতে সব পশুকে একত্র করেন, তবে দায়িত্বপ্রাপ্ত মানুষ ও জিনকে একত্র না করে ছেড়ে দেওয়া হবে কীভাবে? দ্বিতীয়ত, এসব পশু মানুষকে এড়িয়ে চলে, মরুভূমিতে ছড়িয়ে থাকে। সেদিনের আতঙ্ক ছাড়া আর কিছুই তাদের আমাদের মাঝে আনতে পারত না। শেষ কথা, এদের কেউ কেউ অন্যদের খাবার। অথচ সেদিন তারা একসঙ্গে দাঁড়াবে, কেউ কারও ক্ষতি করতে যাবে না। তিনি বলেন, এর কারণও সেদিনের আতঙ্কের তীব্রতা ছাড়া আর কিছু নয়।"
+          },
+          {
+            "en": "At-Tantawi describes the same sight: they come out dazed from their scattered places and meet without one attacking another, against the nature they were given. Ibn 'Ashur says that fright has made them forget to attack and to prey. He sets the scene in this world and ar-Razi sets it on the Day, so this point, we notice, holds wherever the gathering is placed. Al-Qurtubi turns it on the listener in one line: if this is how it is with the beasts, then how will it be with the children of Adam?",
+            "bn": "তানতাবীর বর্ণনাতেও একই দৃশ্য: ছড়ানো-ছিটানো আস্তানা থেকে তারা হতবিহ্বল হয়ে বেরিয়ে আসবে, মুখোমুখি হবে, অথচ কেউ কারও উপর ঝাঁপাবে না, যা তাদের স্বভাবের উল্টো। ইবন আশূর বলেন, ভয় তাদের আক্রমণ আর শিকারের কথা ভুলিয়ে দিয়েছে। তিনি দৃশ্যটিকে রাখেন এ দুনিয়ায়, রাযী রাখেন কিয়ামতের দিনে। তাই আমরা লক্ষ করি, হাশরকে যেখানেই রাখা হোক, কথাটা খাটে। কুরতুবী এক বাক্যে কথাটা শ্রোতার দিকে ঘুরিয়ে দেন: পশুদেরই যদি এই দশা হয়, তবে আদমসন্তানের কী হবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gentle While There Is Time",
+          "bn": "সময় থাকতে কোমল হওয়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di says the beasts are gathered so that Allah may settle what is between them, and so that His servants may see the perfection of His justice. That second purpose is aimed at us. Someone who was wronged and never believed can take comfort in it. Someone who has wronged another, and was never caught, can take it as a reason to go and put things right today. This application is our own, and it asks readers about their own conduct. The verse licenses nothing against any living person or community.",
+            "bn": "সা'দী বলেন, পশুদের একত্র করা হবে যাতে আল্লাহ তাদের নিজেদের মধ্যকার পাওনা মিটিয়ে দেন, আর যাতে বান্দারা দেখে তাঁর ইনসাফ কত পূর্ণ। দ্বিতীয় উদ্দেশ্যটা আমাদের জন্য। যার উপর অন্যায় হয়েছে অথচ কেউ বিশ্বাস করেনি, সে এখানে সান্ত্বনা পেতে পারে। যে অন্যের উপর অন্যায় করেছে আর কখনো ধরা পড়েনি, সে আজই গিয়ে তা শুধরে নেওয়ার তাগিদ পেতে পারে। এ প্রয়োগ আমাদের নিজেদের। এটি প্রত্যেক পাঠককে তার নিজের আচরণ নিয়ে প্রশ্ন করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না।"
+          },
+          {
+            "en": "A child who has buried a cat, or anyone missing an animal they loved, may ask what becomes of it. The verse does not say, and the commentators differ, so we promise nothing we cannot show. What can be said is gentle. That animal belonged to a community like ours, and it too is gathered to its Lord (6:38). Care given to an animal is not wasted either: a hadith in al-Bukhari, told in the reflection on 6:38, says that Allah forgave a man who brought water up from a well for a thirsty dog. What we do not know, we can leave with the One who made it.",
+            "bn": "কোনো শিশু হয়তো তার বিড়ালটিকে মাটি দিয়েছে, কারও হয়তো আদরের কোনো প্রাণীর কথা খুব মনে পড়ে। প্রশ্ন আসতে পারে, ওর এখন কী হবে? আয়াত তা বলে না, তাফসীরকারদের মতও এক নয়। তাই যা দেখাতে পারব না, এমন কোনো আশ্বাস আমরা দিচ্ছি না। তবে যেটুকু বলা যায়, তা-ও কোমল। প্রাণীটি ছিল আমাদেরই মতো এক উম্মতের একজন, আর তাকেও তার রবের কাছে একত্র করা হবে (৬:৩৮)। প্রাণীর যত্নও বৃথা যায় না। ৬:৩৮ আয়াতের আলোচনায় বুখারীর একটি হাদীসের কথা আছে: এক ব্যক্তি তৃষ্ণার্ত একটি কুকুরের জন্য কূপ থেকে পানি তুলে এনেছিলেন, আর আল্লাহ তাঁকে মাফ করে দেন। যা আমরা জানি না, তা তার স্রষ্টার উপরই ছেড়ে দিতে পারি।"
+          },
+          {
+            "en": "On 6:38 al-Qurtubi draws a duty from the likeness between animals and us: we should not wrong them, nor go beyond what we were commanded concerning them. And a narration in Muslim (2752), given in the reflection on 20:108, says that the wild beast's tenderness to its young comes from one part of Allah's mercy, while ninety-nine parts are kept for His servants on the Day of Resurrection. The word there is al-wahsh once more. So be kind to the creature that cannot speak for itself, and hope for that mercy yourself.",
+            "bn": "৬:৩৮ আয়াতে পশু আর আমাদের মিল থেকে কুরতুবী একটা দায়িত্ব বের করেন: তাদের উপর জুলুম করা যাবে না, তাদের ব্যাপারে যা হুকুম করা হয়েছে তার সীমা ছাড়ানোও যাবে না। আর মুসলিমের একটি হাদীস (২৭৫২), যা ২০:১০৮ আয়াতের আলোচনায় আছে, বলে: বুনো পশু যে তার বাচ্চাকে মমতা করে, তা আল্লাহর রহমতের একটি ভাগ থেকে। বাকি ৯৯ ভাগ কিয়ামতের দিন তাঁর বান্দাদের জন্য তোলা আছে। সেখানেও শব্দটি আল-ওয়াহশ। তাই যে প্রাণী নিজের কষ্টের কথা বলতে পারে না, তার প্রতি দয়া করুন, আর নিজের জন্য সেই রহমতের আশা রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "81:6": {
     "sections": [
       {
