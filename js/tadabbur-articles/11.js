@@ -7875,6 +7875,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:72": {
+    "sections": [
+      {
+        "h": {
+          "en": "The First Thing She Says",
+          "bn": "তাঁর মুখের প্রথম কথা"
+        },
+        "p": [
+          {
+            "en": "In 11:71 she stands, she laughs, and the tidings of Ishaq (AS) and Ya'qub (AS) are given to her. She has not yet spoken. This verse is her voice: qalat ya waylata a-alidu wa-ana 'ajuzun wa-hadha ba'li shaykha, inna hadha la-shay'un 'ajib. She said: oh, woe! Shall I give birth when I am an old woman, and this husband of mine is an old man? Truly this is an amazing thing. At-Tabari, al-Qurtubi and al-Muyassar name her here as Sarah, the wife of Ibrahim (AS); the verse itself gives no name.",
+            "bn": "১১:৭১ আয়াতে তিনি দাঁড়িয়ে আছেন, হাসছেন, আর তাঁকে শোনানো হচ্ছে ইসহাক (আঃ) ও ইয়াকুব (আঃ)-এর সুসংবাদ। কিন্তু তখনো তাঁর মুখে কোনো কথা নেই। এ আয়াতে এসে শোনা যায় তাঁর গলা: কালাত ইয়া ওয়াইলাতা আ-আলিদু ওয়া আনা আজূযুন ওয়া হাযা বা'লী শাইখা, ইন্না হাযা লাশাইউন আজীব। তিনি বললেন, হায়! আমি সন্তান জন্ম দেব? আমি তো বৃদ্ধা, আর এই আমার স্বামী, তিনিও বৃদ্ধ। এ তো বড় আশ্চর্য ব্যাপার। তাবারী, কুরতুবী আর মুয়াসসার এখানে তাঁর নাম বলেন সারা, ইবরাহীম (আঃ)-এর স্ত্রী। আয়াতে অবশ্য কোনো নাম নেই।"
+          },
+          {
+            "en": "The verse is twelve Arabic words, and all but the first are hers. They move in three steps: a cry, a question carrying two facts, and a closing remark on the whole matter. What she laughed at is a separate discussion, and the reflection on 11:71 sets out the views. How the messengers answer belongs to 11:73. Between the two stands this one sentence, which the Qur'an could have passed over and did not. None of the commentaries read here attaches a hadith or an occasion of revelation to it.",
+            "bn": "আয়াতে আরবি শব্দ বারোটি। প্রথমটি বাদে সবই তাঁর নিজের কথা। কথাটা এগোয় তিনটি ধাপে: একটি ডাক, দুটি বাস্তবতা নিয়ে একটি প্রশ্ন, আর পুরো ব্যাপারটি নিয়ে শেষ মন্তব্য। তিনি কেন হেসেছিলেন, সে আলাদা আলোচনা; মতগুলো আছে ১১:৭১ আয়াতের আলোচনায়। বার্তাবাহকেরা কী জবাব দিলেন, তা ১১:৭৩ আয়াতের বিষয়। মাঝখানে রয়েছে এই একটি বাক্য। কুরআন চাইলে এটি না বলেও এগিয়ে যেতে পারত, কিন্তু যায়নি। এখানে দেখা তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস বা শানে নুযুল জুড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Woe Without a Curse",
+          "bn": "হায় আছে, বদদুআ নেই"
+        },
+        "p": [
+          {
+            "en": "Taken word by word, ya waylata sounds dark: O my woe. Al-Qurtubi closes that door at once. She did not mean to call down woe upon herself, he writes; it is a word that comes lightly to women's tongues when something happens that makes them marvel. Al-Baghawi describes the same expression without limiting it to women: a word a person says on seeing something to wonder at. His paraphrase is two words long, ya 'ajaba, how amazing!",
+            "bn": "শব্দ ধরে ধরে নিলে ইয়া ওয়াইলাতা শুনতে ভারী লাগে: হায় আমার দুর্ভোগ! কুরতুবী শুরুতেই সেই ভুল বোঝার পথ বন্ধ করে দেন। তিনি লেখেন, নিজের উপর দুর্ভোগ ডেকে আনা তাঁর উদ্দেশ্য ছিল না। অবাক হওয়ার মতো কিছু ঘটলে মেয়েদের মুখে কথাটা সহজেই চলে আসে। বাগাভী একই কথার পরিচয় দেন, তবে শুধু নারীদের মধ্যে আটকে রাখেন না: বিস্ময়ের কিছু দেখলে মানুষ এ কথা বলে। তাঁর ব্যাখ্যা দুই শব্দের, ইয়া আজাবা, কী আশ্চর্য!"
+          },
+          {
+            "en": "At-Tabari widens it further. It is a word the Arabs say, he writes, when they marvel at a thing and when they find a thing strange. He gives a sample from ordinary speech: waylu ummihi rajulan ma arjalah, literally woe to his mother, what a man he is! Nobody saying that wishes harm on anyone's mother; on his account it is how amazement talks. So the harshest-looking word in the verse is, in the ears of these three commentators, a startled exclamation.",
+            "bn": "তাবারী পরিধিটা আরও বাড়ান। তিনি লেখেন, কোনো কিছু দেখে বিস্মিত হলে কিংবা কোনো কিছু অচেনা ঠেকলে আরবেরা এ কথা বলে। রোজকার কথা থেকে একটি নমুনাও দেন: ওয়াইলু উম্মিহি রাজুলান মা আরজালাহ। শব্দে শব্দে দাঁড়ায়, তার মায়ের দুর্ভোগ, কী এক পুরুষ সে! এ কথা যে বলে সে কারও মায়ের অমঙ্গল চায় না। তাবারীর বিবরণে বিস্ময় এভাবেই কথা বলে। তাই আয়াতের যে শব্দটি দেখতে সবচেয়ে কঠিন, এই তিনজন তাফসীরকারের কানে তা চমকে ওঠা মানুষের ডাক।"
+          },
+          {
+            "en": "The next step is this reflection's own, not the commentators'. The same cry, in the same form, comes from two other mouths in the Qur'an. In 5:31 the son of Adam (AS) says it beside his dead brother, and the reflection there keeps its grief. In 25:28 the wrongdoer says it on the Last Day, wishing he had not taken a certain person as a friend. Only the word is shared; the speakers are not alike, and neither are their moments. Her moment is the arrival of good news, and what the commentators hear in her cry is wonder.",
+            "bn": "পরের তুলনাটি এই আলোচনার নিজের, তাফসীরকারদের নয়। কুরআনে ঠিক এই রূপে এই ডাক আরও দুজনের মুখে এসেছে। ৫:৩১ আয়াতে আদম (আঃ)-এর ছেলে তা বলে মৃত ভাইয়ের পাশে, আর সেখানকার আলোচনায় আছে তার শোকের কথা। ২৫:২৮ আয়াতে জালিম তা বলবে কিয়ামতের দিন, আফসোস করবে কেন অমুককে বন্ধু বানিয়েছিল। মিল শুধু শব্দে। যাঁরা বলছেন তাঁরা এক রকম নন, বলার মুহূর্তও এক নয়। তাঁর মুহূর্তটি সুসংবাদ পাওয়ার, আর তাফসীরকারেরা তাঁর ডাকে শোনেন বিস্ময়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Alif That Lengthens the Cry",
+          "bn": "যে আলিফ ডাককে লম্বা করে"
+        },
+        "p": [
+          {
+            "en": "The last sound of waylata drew its own discussion. Al-Qurtubi quotes az-Zajjaj: the origin is ya waylati, my woe, and the final ya was exchanged for an alif because an alif is lighter than the ya and the kasra. Al-Baghawi calls the phrase a nida' nudba, the kind of call used in lament, and gives its origin as ya waylatah. The first note explains the ending by ease of sound. The second names the kind of call it belongs to, and al-Baghawi says in the same breath that people use it for something to wonder at.",
+            "bn": "ওয়াইলাতা শব্দের শেষ ধ্বনিটি নিয়েও আলাদা আলোচনা আছে। কুরতুবী যাজ্জাজের কথা তুলে দেন: মূলে ছিল ইয়া ওয়াইলাতী, আমার দুর্ভোগ। শেষের ইয়া বদলে আলিফ হয়েছে, কারণ ইয়া আর কাসরার চেয়ে আলিফ হালকা। বাগাভী একে বলেন নিদা নুদবা, বিলাপের সময় যেভাবে ডাকা হয় তেমন ডাক। তাঁর মতে মূল রূপ ইয়া ওয়াইলাতাহ। প্রথম কথাটি শেষ ধ্বনির কারণ দেখায় উচ্চারণের সহজতায়। দ্বিতীয়টি বলে এ কোন ধরনের ডাক, আর বাগাভী সঙ্গে সঙ্গেই জানান, বিস্ময়ের কিছু দেখলে মানুষ এটি বলে।"
+          },
+          {
+            "en": "At-Tabari reports a disagreement among the scholars of Arabic. Some grammarians of Basra compared this alif to the alif of lament and said that in pausing a speaker says ya waylatah, the added ha' making the alif clearer and carrying the sound farther. Another said it is the alif of lament itself, and the pause may come with the ha' or without it. At-Tabari judges that second view correct, because the Arabs use both in their speech. The dispute is about sound, and neither side changes what she meant.",
+            "bn": "তাবারী জানান, আরবি ভাষাবিদদের মধ্যে এখানে মতভেদ আছে। বসরার কয়েকজন ব্যাকরণবিদ এই আলিফকে বিলাপের আলিফের সঙ্গে তুলনা করেন। তাঁদের মতে থামার সময় বলতে হয় ইয়া ওয়াইলাতাহ; বাড়তি হা আলিফকে স্পষ্ট করে, আওয়াজকে আরও দূরে নেয়। আরেকজন বলেন, এ বিলাপেরই আলিফ, আর হা দিয়ে বা হা ছাড়া দুভাবেই থামা যায়। তাবারী এই দ্বিতীয় মতকে সঠিক বলেন, কারণ আরবেরা কথায় দুটোই ব্যবহার করে। বিতর্কটা ধ্বনি নিয়ে। কোনো পক্ষের কথাতেই তাঁর বক্তব্যের অর্থ বদলায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Meaning Wonder",
+          "bn": "প্রশ্নের ভেতরে বিস্ময়"
+        },
+        "p": [
+          {
+            "en": "A-alidu, shall I give birth? What kind of question is this? The commentators who describe her state all come back to one root for it. Al-Qurtubi says the form is a question and its meaning is ta'ajjub, wonder. At-Tabari opens by saying that she spoke ta'ajjuban, in wonder at what she had been told. Al-Muyassar has her speak muta'ajjibatan, marvelling. Ibn Kathir explains her words by how women speak when they are amazed. None of them calls it denial, and none says she doubted the power of Allah.",
+            "bn": "আ-আলিদু, আমি সন্তান জন্ম দেব? এ কেমন প্রশ্ন? যে তাফসীরকারেরা তাঁর মনের অবস্থা বলেছেন, তাঁদের সবার কথা ফিরে আসে একই মূলের শব্দে। কুরতুবী বলেন, গড়নে এটি প্রশ্ন, অর্থে তাআজ্জুব, মানে বিস্ময়। তাবারী শুরুতেই বলেন, তাঁকে যা জানানো হলো তাতে অবাক হয়ে, তাআজ্জুবান, তিনি এ কথা বলেছেন। মুয়াসসারের ভাষায় তিনি বলছেন মুতাআজ্জিবাতান, বিস্মিত হয়ে। ইবন কাসীর তাঁর কথার ব্যাখ্যা দেন নারীরা অবাক হলে যেভাবে বলে তা দিয়ে। কেউ একে অস্বীকার বলেননি। আল্লাহর ক্ষমতায় তাঁর সন্দেহ ছিল, এ কথাও কেউ বলেননি।"
+          },
+          {
+            "en": "Al-Qurtubi also gives the reason for the wonder. She marvelled at her giving birth, and at her husband's being an old man, because this departed from the 'ada, the usual course of things, and what departs from the usual course is found strange and unfamiliar. Read that way, the strangeness lies between the news and everything she had ever seen happen, not between the news and its Sender. A person can be sure of Allah and still be unprepared for what He gives.",
+            "bn": "বিস্ময়ের কারণটাও কুরতুবী বলে দেন। নিজের সন্তান হবে, আবার স্বামীও বৃদ্ধ, এতে তিনি অবাক হয়েছেন, কারণ ব্যাপারটা আদত বা স্বাভাবিক নিয়মের বাইরে। আর যা নিয়মের বাইরে, তা অদ্ভুত ও অচেনা লাগে। এভাবে পড়লে অচেনা ভাবটা আছে খবরটি আর তাঁর সারা জীবনের দেখা ঘটনার মাঝখানে। খবর আর খবর যিনি পাঠিয়েছেন, তাঁর মাঝখানে নয়। আল্লাহর উপর পুরো ভরসা রেখেও মানুষ তাঁর দানের সামনে অপ্রস্তুত হয়ে যেতে পারে।"
+          },
+          {
+            "en": "She is in good company. Ibrahim (AS) asks his own question of the same guests in 15:54, Zakariyya (AS) asks about his old age in 19:8, and Maryam (AS) asks in 3:47 how she could have a child. The reflections on those verses show the commentators explaining each question with care. We may set hers in that row: the question of someone who has heard the promise and is measuring, aloud, how far it reaches beyond her own life.",
+            "bn": "এমন প্রশ্ন তিনি একা করেননি। একই অতিথিদের কাছে ইবরাহীম (আঃ) নিজের প্রশ্ন রাখেন ১৫:৫৪ আয়াতে। যাকারিয়া (আঃ) ১৯:৮ আয়াতে নিজের বার্ধক্যের কথা তুলে জিজ্ঞেস করেন। মারইয়াম (আঃ) ৩:৪৭ আয়াতে জানতে চান, তাঁর সন্তান হবে কীভাবে। তাফসীরকারেরা প্রতিটি প্রশ্ন কত যত্নে বুঝিয়েছেন, ওই আয়াতগুলোর আলোচনায় তা আছে। তাঁর প্রশ্নকেও আমরা সেই সারিতে রাখতে পারি। প্রতিশ্রুতি তিনি শুনেছেন, আর তা তাঁর নিজের জীবন ছাড়িয়ে কত দূর গেছে, মুখে মুখে সেটাই মাপছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ninety, or Ninety-Nine",
+          "bn": "নব্বই, নাকি নিরানব্বই"
+        },
+        "p": [
+          {
+            "en": "The verse says 'ajuz, an old woman, and gives no number. The commentators pass on reports. Al-Baghawi and al-Qurtubi have her at ninety according to Ibn Ishaq and ninety-nine according to Mujahid. For Ibrahim (AS), al-Baghawi gives a hundred and twenty from Ibn Ishaq and a hundred from Mujahid. Al-Qurtubi passes on the same two figures without naming who gave them, and reckons that on Mujahid's account he was a year older than she was. Al-Baghawi adds that a year passed between the tidings and the birth.",
+            "bn": "আয়াতে আছে আজূয, বৃদ্ধা। কোনো সংখ্যা নেই। সংখ্যা আসে তাফসীরকারদের তুলে দেওয়া বর্ণনায়। বাগাভী ও কুরতুবীতে আছে, তাঁর বয়স ইবন ইসহাকের মতে নব্বই, মুজাহিদের মতে নিরানব্বই। ইবরাহীম (আঃ)-এর বেলায় বাগাভী ইবন ইসহাক থেকে একশ বিশ আর মুজাহিদ থেকে একশ বছরের কথা আনেন। কুরতুবী কারও নাম না করে একই দুটি সংখ্যা আনেন, আর হিসাব করে বলেন, মুজাহিদের মতে তিনি স্ত্রীর চেয়ে এক বছরের বড় ছিলেন। বাগাভী আরও জানান, সুসংবাদ আর জন্মের মাঝখানে ছিল এক বছর।"
+          },
+          {
+            "en": "At-Tabari shows how lightly such figures are held. He introduces ninety-nine and a hundred with qila, it was said, recalling a report from Mujahid he gave earlier. He quotes Ibn Ishaq giving ninety and a hundred and twenty as something some people of knowledge had mentioned to him. Al-Qurtubi notes that other numbers were also given. None of the three traces a figure to the Prophet ﷺ. What at-Tabari states in his own voice needs no number: she had reached the age at which men and women no longer have children.",
+            "bn": "এসব সংখ্যা কতটা হালকা হাতে ধরা, তাবারীর ভাষায় তা বোঝা যায়। নিরানব্বই আর একশর কথা তিনি শুরু করেন কীলা দিয়ে, মানে 'বলা হয়েছে', আর মনে করিয়ে দেন মুজাহিদের সেই বর্ণনা, যা তিনি আগে এনেছেন। ইবন ইসহাকের উদ্ধৃতিতে নব্বই আর একশ বিশ এসেছে এভাবে: আলিমদের কেউ কেউ তাঁকে এ কথা জানিয়েছেন। কুরতুবী বলে রাখেন, অন্য সংখ্যাও বলা হয়েছে। তিনজনের কেউই কোনো সংখ্যা নবী ﷺ পর্যন্ত পৌঁছান না। তাবারী নিজের ভাষায় যা বলেন, তাতে সংখ্যা লাগে না: তিনি এমন বয়সে পৌঁছেছিলেন, যে বয়সে নারী-পুরুষ কারোরই আর সন্তান হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ba'li, This Husband of Mine",
+          "bn": "বা'লী: এই আমার স্বামী"
+        },
+        "p": [
+          {
+            "en": "Wa-hadha ba'li shaykha: and this is my husband, an old man. Al-Qurtubi and al-Baghawi both gloss ba'li as zawji, my husband. The word is used of husbands in 2:228, 4:128 and 24:31 as well. At-Tabari and al-Baghawi give the reason for the name: he is the one who looks after her affairs. At-Tabari adds a picture from the orchard. Palms that need no river or spring are also called ba'l, because rain from the sky keeps them alive.",
+            "bn": "ওয়া হাযা বা'লী শাইখা: আর এই আমার স্বামী, বৃদ্ধ। কুরতুবী ও বাগাভী দুজনেই বা'লী শব্দের অর্থ করেন যাওজী, আমার স্বামী। ২:২২৮, ৪:১২৮ ও ২৪:৩১ আয়াতেও শব্দটি স্বামী অর্থে এসেছে। নামটির কারণ তাবারী ও বাগাভী বলেন এভাবে: স্ত্রীর ভালোমন্দের দেখাশোনা তিনিই করেন। তাবারী বাগান থেকে একটি ছবিও যোগ করেন। যে খেজুরগাছের নদী বা ঝরনার পানি লাগে না, তাকেও বা'ল বলে, কারণ আকাশের বৃষ্টিই তাকে বাঁচিয়ে রাখে।"
+          },
+          {
+            "en": "The grammar lets us see her gesture. Al-Qurtubi and al-Baghawi explain that shaykhan is in the accusative as a hal, a description of state. Al-Qurtubi adds that what governs it is the sense of drawing attention, or of pointing, carried by hadha, this. She is not telling the guests who he is; she is pointing to the condition he is in: look, here is my husband, grown old. The man she points to had just served them a roasted calf.",
+            "bn": "বাক্যের গড়নে তাঁর হাতের ইশারাটুকু যেন দেখা যায়। কুরতুবী ও বাগাভী বলেন, শাইখান শব্দে যবর এসেছে হাল হিসেবে, মানে অবস্থার বিবরণ। কুরতুবী যোগ করেন, এই যবরের পেছনে আছে হাযা বা 'এই' শব্দের মনোযোগ টানার, কিংবা ইশারার, অর্থ। অতিথিদের তিনি স্বামীর পরিচয় দিচ্ছেন না। দেখাচ্ছেন স্বামীর অবস্থা: দেখুন, এই আমার স্বামী, বয়স হয়ে গেছে। যাঁর দিকে ইশারা, একটু আগে তিনিই তাঁদের সামনে ভুনা বাছুর এনে রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words Here, a Gesture There",
+          "bn": "এখানে কথা, ওখানে হাতের ভঙ্গি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's comment on the verse is a single clause. After quoting her question he writes: these are two things that stand in the way of a child. Her age is one, her husband's age the other. He does not blame her for naming them. Ibn Kathir looks across to another surah. Allah has told us here what she said, he writes, as He told us in the other verse what she did, and he quotes 51:29, where she cries out and strikes her face.",
+            "bn": "এ আয়াতে সা'দীর মন্তব্য মাত্র এক বাক্যের। তাঁর প্রশ্নটি তুলে দিয়ে সা'দী লেখেন, সন্তান হওয়ার পথে এ হলো দুটি বাধা। একটি তাঁর নিজের বয়স, অন্যটি স্বামীর। বাধা দুটির কথা বলায় সা'দী তাঁকে দোষ দেন না। ইবন কাসীর তাকান আরেক সূরার দিকে। তিনি লেখেন, আল্লাহ এখানে তাঁর কথা জানিয়েছেন, যেমন অন্য আয়াতে জানিয়েছেন তাঁর কাজ। তারপর তিনি তুলে আনেন ৫১:২৯, যেখানে তিনি চিৎকার করে ওঠেন আর নিজের মুখে হাত মারেন।"
+          },
+          {
+            "en": "The two tellings divide the scene between them. There she says only two words, an old woman, barren, and the commentators supply the missing question. Here the question is spoken in full, a-alidu, and her husband is brought into it, but the word barren does not appear. What sakkat wajhaha means, and how the cry is understood, is set out in the reflection on 51:29. Read together, they give one woman's astonishment twice, once through her hand and once through her sentence.",
+            "bn": "দুই বর্ণনা দৃশ্যটাকে ভাগ করে নিয়েছে। ওখানে তিনি বলেন মাত্র দুটি শব্দ, বৃদ্ধা, বন্ধ্যা; না-বলা প্রশ্নটা তাফসীরকারেরা জুড়ে দেন। এখানে প্রশ্নটা পুরোই উচ্চারিত, আ-আলিদু, আর তাতে স্বামীর কথাও আছে। তবে বন্ধ্যা শব্দটি নেই। সাক্কাত ওয়াজহাহা বলতে কী বোঝায়, চিৎকারটাই বা কেমন, সে আলোচনা ৫১:২৯ আয়াতে। একসঙ্গে পড়লে একই নারীর বিস্ময় দুবার ধরা পড়ে, একবার তাঁর হাতে, একবার তাঁর কথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What She Called Amazing",
+          "bn": "আশ্চর্য বললেন কোন জিনিসকে"
+        },
+        "p": [
+          {
+            "en": "Inna hadha la-shay'un 'ajib: truly this is an amazing thing. What is this? At-Tabari fills it in: that a child should come from someone like me and someone like my husband, at the age we have reached. Al-Muyassar says nearly the same. Al-Qurtubi points instead to the message: what you have given me good news of is an amazing thing. She is not calling the messengers strange, nor the promise false. Her remark rests on the event itself.",
+            "bn": "ইন্না হাযা লাশাইউন আজীব: এ তো বড় আশ্চর্য ব্যাপার। 'এ' মানে কী? তাবারী খুলে বলেন: আমরা যে বয়সে পৌঁছেছি, সে বয়সে আমার মতো আর আমার স্বামীর মতো মানুষের সন্তান হওয়া। মুয়াসসারের কথাও প্রায় একই। কুরতুবী আঙুল তোলেন খবরটির দিকে: তোমরা আমাকে যে সুসংবাদ দিলে, সেটাই আশ্চর্য। বার্তাবাহকদের তিনি অদ্ভুত বলছেন না, প্রতিশ্রুতিকে মিথ্যাও বলছেন না। তাঁর মন্তব্য ঘটনাটিকে নিয়ে।"
+          },
+          {
+            "en": "One more comparison is this reflection's own, not the commentators'. The same two words, shay'un 'ajib, are spoken in 50:2 by people who disbelieved when a warner came to them from among themselves, and in 38:5 deniers say la-shay'un 'ujab about the call to one God. Only the wording is close, and it does not place her beside them. They were refusing a message; she was marvelling at a gift. In 11:73 she is asked about Allah's command, and then mercy and blessings are spoken over her household.",
+            "bn": "আরও একটি তুলনা এই আলোচনার নিজের, তাফসীরকারদের নয়। ঠিক এই দুটি শব্দ, শাইউন আজীব, ৫০:২ আয়াতে বলে সেইসব লোক, যারা নিজেদের মধ্য থেকে একজন সতর্ককারী আসায় অবিশ্বাস করেছিল। ৩৮:৫ আয়াতে এক আল্লাহর ডাক শুনে অস্বীকারকারীরা বলে, লাশাইউন উজাব। মিল শুধু শব্দে, আর সেই মিল তাঁকে তাদের পাশে দাঁড় করায় না। তারা একটি বার্তা ফিরিয়ে দিচ্ছিল; তিনি অবাক হচ্ছিলেন একটি দান পেয়ে। ১১:৭৩ আয়াতে তাঁকে আল্লাহর হুকুম নিয়ে প্রশ্ন করা হয়, তারপর তাঁর পরিবারের উপর উচ্চারিত হয় রহমত ও বরকতের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Beside Homes That Are Waiting",
+          "bn": "অপেক্ষায় থাকা ঘরের পাশে"
+        },
+        "p": [
+          {
+            "en": "This needs saying gently. The verse tells of one household and one promise, given by Allah through His messengers. It does not promise a child to everyone who waits. Nor does it say that those who have none, or who have lost one, prayed badly or believed too little. The commentators' remarks about how women speak describe a habit they knew; they are no verdict on women. The verse describes what it describes, and it licenses nothing against any living person or community: no blame and no ridicule over age, marriage or children.",
+            "bn": "কথাটা নরম করে বলা দরকার। আয়াতটি একটি পরিবারের আর একটি প্রতিশ্রুতির কথা বলে, যা আল্লাহ দিয়েছেন তাঁর বার্তাবাহকদের মাধ্যমে। যাঁরা অপেক্ষায় আছেন তাঁদের প্রত্যেকের সন্তান হবে, এমন ওয়াদা এতে নেই। যাঁদের সন্তান হয়নি, বা যাঁরা সন্তান হারিয়েছেন, তাঁদের দুআয় কমতি ছিল বা ঈমান দুর্বল ছিল, সে কথাও নেই। নারীদের কথা বলার ধরন নিয়ে তাফসীরকারদের মন্তব্য তাঁদের চেনা এক অভ্যাসের বিবরণ, নারীদের উপর রায় নয়। আয়াত যা বর্ণনা করে তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না: বয়স, বিয়ে বা সন্তান নিয়ে দোষ দেওয়ার নয়, উপহাসেরও নয়।"
+          },
+          {
+            "en": "What anyone can take from her is a way of receiving news. She did not hide the facts of her life to sound more faithful, and she did not use them to send the news away. She said both things, how old we are and how amazing this is, and let the answer come. When something you have been given looks too large for your circumstances, you may say so honestly and still receive it from Allah. The verse shows a manner of receiving. It does not tell you what you will be given; that stays with your Lord.",
+            "bn": "তাঁর কাছ থেকে সবাই যা নিতে পারে তা হলো খবর গ্রহণ করার ধরন। ঈমানদার শোনাতে গিয়ে তিনি জীবনের সত্যগুলো লুকাননি। আবার সেই সত্য দেখিয়ে খবরটা ফিরিয়েও দেননি। আমাদের বয়স কত, আর ব্যাপারটা কত আশ্চর্য, দুটো কথাই বলেছেন, তারপর জবাব আসতে দিয়েছেন। আপনার পাওয়া কোনো কিছু যদি নিজের অবস্থার তুলনায় বেশি বড় মনে হয়, সৎভাবে তা বলতে পারেন, আবার আল্লাহর কাছ থেকে তা গ্রহণও করতে পারেন। আয়াতটি গ্রহণ করার একটি ধরন দেখায়। আপনাকে কী দেওয়া হবে, তা বলে না; সেটা আপনার রবের কাছে।"
+          }
+        ]
+      }
+    ]
+  },
   "11:73": {
     "sections": [
       {

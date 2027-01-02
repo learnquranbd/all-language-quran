@@ -79781,6 +79781,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When talk turns ugly or empty, leave it without returning it. Keep to your own deeds, let your word to them be peace, and do not go looking for the quarrel again.",
     "lessonBn": "কথা কুৎসিত বা অসার হয়ে উঠলে পাল্টা কিছু না বলে সরে আসুন। নিজের আমল নিয়ে থাকুন, মুখের কথাটা হোক শান্তির, আর সেই ঝগড়া আবার খুঁজতে যাবেন না।"
+  },
+  "11:72": {
+    "reflectionEn": "The news is a son, and she answers out loud. Shall I give birth, when I am an old woman, and this husband of mine is an old man? This is an amazing thing! She does not say it cannot happen. She does not turn the messengers away. She sets two plain facts beside a promise and marvels at the distance between them. The Qur'an keeps her words, and the reply in the next verse lays mercy and blessing on her house. So being astonished is not the same as refusing. When something from Allah is larger than my experience, can I say honestly how strange it looks to me, and still leave the door of my heart open to it?",
+    "reflectionBn": "খবর এল, ছেলে হবে। শুনে তিনি মুখ ফুটে বলে উঠলেন: আমি সন্তান জন্ম দেব? আমি তো বৃদ্ধা, আর এই যে আমার স্বামী, তিনিও বৃদ্ধ। এ তো বড় আশ্চর্য ব্যাপার! এমন হতে পারে না, এ কথা তিনি বলেননি। বার্তাবাহকদের ফিরিয়েও দেননি। একটি প্রতিশ্রুতির পাশে দুটি সোজা সত্য রেখেছেন, আর মাঝখানের দূরত্ব দেখে অবাক হয়েছেন। কুরআন তাঁর কথাগুলো তুলে রেখেছে। পরের আয়াতের জবাবে তাঁর ঘরের উপর নেমে আসে রহমত আর বরকতের কথা। তাই অবাক হওয়া আর ফিরিয়ে দেওয়া এক কথা নয়। আল্লাহর কোনো কিছু যখন আমার অভিজ্ঞতার চেয়ে বড় হয়ে আসে, আমি কি সৎভাবে বলতে পারি এটা আমার কাছে কত আশ্চর্য লাগছে, আবার মনের দরজাটাও খোলা রাখতে পারি?",
+    "pointsEn": [
+      "What was the last thing that made me say, this is amazing, and did I remember Allah when I said it?",
+      "Can I name the hard facts of my life without turning them into a limit on what Allah can do?",
+      "When someone near me reacts to news with shock, do I give them room, or do I judge their faith by their first words?",
+      "How do I speak to people who are waiting for a child, or who never had one? Do my words make their day lighter?",
+      "Is there something I call impossible, when all I really know is that it is not usual?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কোনো কিছু দেখে বলেছি, কী আশ্চর্য! তখন কি আল্লাহর কথা মনে পড়েছিল?",
+      "জীবনের কঠিন সত্যগুলো কি এমনভাবে বলতে পারি, যাতে সেগুলো আল্লাহর ক্ষমতার সীমা হয়ে না দাঁড়ায়?",
+      "কাছের কেউ কোনো খবরে হতবাক হলে আমি কি তাঁকে একটু সময় দিই, নাকি প্রথম কথাটা শুনেই তাঁর ঈমান মাপতে বসি?",
+      "যাঁরা সন্তানের অপেক্ষায় আছেন, বা যাঁদের সন্তান হয়নি, তাঁদের সঙ্গে আমি কীভাবে কথা বলি? আমার কথায় কি তাঁদের দিনটা হালকা হয়?",
+      "এমন কিছু কি আছে যাকে আমি অসম্ভব বলি, অথচ আসলে শুধু এটুকু জানি যে তা সচরাচর ঘটে না?"
+    ],
+    "lessonEn": "Wonder is not unbelief. Say honestly how far a promise lies beyond what you have seen, and do not make your own experience the measure of what Allah can do.",
+    "lessonBn": "বিস্ময় মানে অবিশ্বাস নয়। কোনো প্রতিশ্রুতি আপনার দেখা জগৎ থেকে কত দূরে, তা সৎভাবে বলুন। তবে নিজের অভিজ্ঞতা দিয়ে আল্লাহর ক্ষমতা মাপতে যাবেন না।"
   }
 };
 
