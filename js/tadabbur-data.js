@@ -80619,6 +80619,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a verse stirs dislike in you, stop before it reaches your tongue or hand. Ask what it touched, and do not turn on the one who read it to you.",
     "lessonBn": "কোনো আয়াত শুনে মনে বিরক্তি জাগলে তা জিহ্বা বা হাত পর্যন্ত যাওয়ার আগেই থামুন। কোথায় লাগল, নিজেকে জিজ্ঞেস করুন। যে পড়ে শোনাল, তার উপর চড়াও হবেন না।"
+  },
+  "4:111": {
+    "reflectionEn": "We say that people earn a wage or a good name. This verse uses the same kind of word for a sin: whoever earns one earns it only against himself. He reached for something he wanted, and what he brought home was a debt in his own name. It cannot be charged to his parents, his children or his town, and they cannot pay it for him. That is heavy when the fault is mine, and a relief when someone tries to hang another person's fault on me. The verse just before it keeps the door of forgiveness open. So the question is simple. What have I been calling a gain that is really written against me, and when will I bring it to Allah?",
+    "reflectionBn": "মানুষ বেতন কামায়, সুনাম কামায়। এ আয়াত গুনাহর বেলাতেও তেমনই একটা শব্দ বলেছে: যে গুনাহ কামায়, সে তা কামায় কেবল নিজেরই বিরুদ্ধে। সে হাত বাড়িয়েছিল পছন্দের কিছুর দিকে, আর ঘরে নিয়ে ফিরল নিজের নামে লেখা এক দেনা। সেই দেনা তার বাবা-মা, সন্তান বা এলাকার মানুষের নামে লেখা যায় না, তারা তার হয়ে শোধও করতে পারে না। দোষ যখন আমার, কথাটা তখন ভারী। আর কেউ যখন অন্যের দোষ আমার উপর চাপাতে চায়, তখন এতেই স্বস্তি। ঠিক আগের আয়াতে ক্ষমার দরজা খোলা। তাই প্রশ্নটা সোজা। কোন জিনিসকে আমি লাভ ভেবে বসে আছি, অথচ তা লেখা হচ্ছে আমারই বিরুদ্ধে? আর কবে তা নিয়ে আমি আল্লাহর কাছে যাব?",
+    "pointsEn": [
+      "What did I gain this month that I would not want to see written beside my name?",
+      "Whom do I still hold responsible for something only their relative, or their people, did?",
+      "Is there someone I love whose wrong I am helping to explain away?",
+      "When did I last stay quiet although a word from me was due?",
+      "Which fault of mine have I admitted to myself but not yet brought to Allah?"
+    ],
+    "pointsBn": [
+      "এ মাসে এমন কী পেয়েছি, যা নিজের নামের পাশে লেখা দেখতে আমার ভালো লাগবে না?",
+      "দোষ করেছে কারও আত্মীয় বা তার গোষ্ঠীর কেউ, অথচ আমি এখনো কাকে দায়ী করে রেখেছি?",
+      "ভালোবাসি বলে কার অন্যায়কে আমি যুক্তি দিয়ে হালকা করে দিচ্ছি?",
+      "শেষ কবে আমি চুপ থেকেছি, যখন আমার একটা কথা বলা জরুরি ছিল?",
+      "নিজের কোন দোষটা মনে মনে মেনে নিয়েছি, কিন্তু এখনো আল্লাহর কাছে নিয়ে যাইনি?"
+    ],
+    "lessonEn": "A sin you earn stays in your own name: do not put it on others, do not blame one person for another's, and bring yours to Allah while the door is open.",
+    "lessonBn": "যে গুনাহ আপনি কামান, তা আপনার নামেই থাকে। তাই নিজের দোষ অন্যের উপর চাপাবেন না, একজনের দোষে আরেকজনকে দুষবেন না, আর দরজা খোলা থাকতেই নিজেরটা নিয়ে আল্লাহর কাছে ফিরুন।"
   }
 };
 

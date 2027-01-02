@@ -11723,6 +11723,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:111": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between Turning Back and Passing On",
+          "bn": "ফিরে আসা আর গছিয়ে দেওয়ার মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Wa man yaksib ithman fa-innama yaksibuhu 'ala nafsihi, wa kana Allahu 'aliman hakima: whoever earns a sin earns it only against himself, and Allah is ever Knowing, Wise. The verses on either side also begin with wa man, and whoever. 4:110 promises that whoever does wrong and then seeks Allah's forgiveness will find Him forgiving. 4:112 describes someone who takes his sin and throws it at an innocent person. This verse says where the sin is while he makes up his mind: on him.",
+            "bn": "ওয়া মান ইয়াকসিব ইসমান ফাইন্নামা ইয়াকসিবুহূ আলা নাফসিহী, ওয়া কানাল্লাহু আলীমান হাকীমা: যে কেউ গুনাহ কামায়, সে তা কামায় কেবল নিজেরই বিরুদ্ধে, আর আল্লাহ সর্বজ্ঞ, প্রজ্ঞাময়। আগের ও পরের আয়াতও শুরু হয়েছে ওয়া মান দিয়ে, মানে 'আর যে কেউ'। ৪:১১০ কথা দেয়, অন্যায় করে যে আল্লাহর কাছে ক্ষমা চায়, সে তাঁকে ক্ষমাশীল পাবে। ৪:১১২ বলে সেই লোকের কথা, যে নিজের গুনাহ ছুড়ে দেয় নির্দোষ কারও দিকে। আর এ আয়াত বলে দেয়, সে মন স্থির করার আগ পর্যন্ত গুনাহটা কোথায় থাকে: তার নিজেরই উপর।"
+          },
+          {
+            "en": "The passage answered a theft in Madinah and the people who argued for the thief; the reflection on 4:105 to 4:107 tells that story. At-Tabari notes, under 'it was said', that this verse came down about the Banu Ubayriq, the household in the case. Ma'arif al-Qur'an ties it to the offer just made in 4:110. If these people choose not to repent, though the option was given to them, what they do brings no harm to Allah, to His Messenger or to the Muslims. Each person faces the result of his own evil deed.",
+            "bn": "মদীনার এক চুরি আর চোরের পক্ষে তর্ক করা কিছু মানুষকে ঘিরে এই আয়াতগুলো। সে কাহিনি বলা আছে ৪:১০৫ থেকে ৪:১০৭-এর আলোচনায়। তাবারী 'বলা হয়েছে' বলে উল্লেখ করেন, আয়াতটি নেমেছে বনু উবাইরিককে নিয়ে, অর্থাৎ ওই ঘটনার পরিবারটিকে নিয়ে। মাআরিফুল কুরআন একে জুড়ে দেয় ৪:১১০-এর সদ্য দেওয়া সুযোগের সঙ্গে। সুযোগ পেয়েও এরা যদি তওবা না করে, তাতে আল্লাহর, তাঁর রাসূলের বা মুসলিমদের কোনো ক্ষতি নেই। মন্দ কাজের ফল ভোগ করবে সে-ই, যে কাজটা করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why a Sin Is Earned",
+          "bn": "গুনাহকে কামাই বলা কেন"
+        },
+        "p": [
+          {
+            "en": "The verb is kasaba, to earn, and this short verse uses it twice. Al-Qurtubi defines kasb as that by which a person draws some benefit to himself or pushes some harm away from himself. For this reason, he adds, the act of the Lord is not called kasb. A reader can finish the thought: earning belongs to someone who lacks a thing and wants it, or fears a thing and wants to be rid of it. Allah is in need of nothing.",
+            "bn": "ক্রিয়াটি কাসাবা, কামাই করা। ছোট এ আয়াতে সেটি এসেছে দুবার। কুরতুবী কাসবের সংজ্ঞা দেন এভাবে: যা দিয়ে মানুষ নিজের জন্য কোনো উপকার টেনে আনে, কিংবা নিজের উপর থেকে কোনো ক্ষতি সরায়। তিনি যোগ করেন, এ কারণেই রবের কাজকে কাসব বলা হয় না। বাকিটা পাঠক নিজেই বুঝে নিতে পারেন। কামাই করে সে-ই, যার কিছু নেই বলে তা চায়, বা কিছুকে ভয় পায় বলে তা থেকে বাঁচতে চায়। আল্লাহর তো কিছুরই প্রয়োজন নেই।"
+          },
+          {
+            "en": "Tantawi, in al-Wasit, takes his definition from ar-Raghib, and it has a second half. Kasb is what a person goes after because it brings benefit or a share of something good, as in earning money. It can also be used where he thinks he is bringing himself a benefit and ends by bringing himself harm. The Qur'an, he says, has it for good deeds and for bad ones. For the good he cites words from 6:158, or earned some good through its faith. For the bad he cites 6:120, those who earn sin, and then this verse.",
+            "bn": "তানতাবী আল-ওয়াসীতে সংজ্ঞাটা নেন রাগিবের কাছ থেকে, আর সেখানে দ্বিতীয় একটা অংশও আছে। কাসব হলো তা-ই, উপকার বা ভালো কিছুর ভাগ মিলবে বলে মানুষ যার পেছনে ছোটে, যেমন টাকা কামানো। আবার মানুষ যখন ভাবে সে নিজের লাভ আনছে, অথচ শেষে ডেকে আনে নিজের ক্ষতি, তখনো শব্দটা চলে। তিনি বলেন, কুরআনে শব্দটি নেক আমল আর বদ আমল দুয়ের জন্যই এসেছে। নেক আমলের উদাহরণ দেন ৬:১৫৮ থেকে: কিংবা নিজের ঈমানে কোনো কল্যাণ কামাই করেছে। বদ আমলের উদাহরণ ৬:১২০: যারা গুনাহ কামায়। তারপর আনেন এই আয়াত।"
+          },
+          {
+            "en": "So the word keeps the sinner's own hope in view. He was reaching for something: money, a way out, a clean name in front of his people. Nobody sets out to earn a loss. The verse lets the word for gain stand and then adds 'ala nafsihi, against himself, and the account turns over. What he carried home as profit is entered as a debt. The picture of an account is ours; the reflection on 2:286 has al-Qurtubi's own comparison of 'ala with a debt.",
+            "bn": "শব্দটা তাই গুনাহগারের নিজের আশাটুকুও চোখের সামনে রাখে। সে কিছু একটা চেয়েছিল: টাকা, রেহাই, নিজের লোকদের সামনে পরিষ্কার একটা নাম। লোকসান কামাতে তো কেউ বেরোয় না। আয়াত লাভের শব্দটা রেখেই দেয়, তারপর জুড়ে দেয় আলা নাফসিহী, নিজেরই বিরুদ্ধে। অমনি হিসাবটা উল্টে যায়। যা সে লাভ ভেবে ঘরে এনেছিল, তা লেখা হয় দেনার ঘরে। হিসাবের এই ছবি আমাদের। 'আলা' শব্দটিকে দেনার সঙ্গে কুরতুবীর নিজের তুলনা আছে ২:২৮৬-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A False Oath, or Every Sin",
+          "bn": "মিথ্যা শপথ, নাকি যেকোনো গুনাহ"
+        },
+        "p": [
+          {
+            "en": "Which sin is meant? The commentators differ. Al-Baghawi keeps to the case in front of him. The sin is the false oath of Tu'mah, the man he names as the thief, who swore that he had not stolen the thing and that the Jewish man had. On this reading the verse is looking past the theft itself, at the sworn lie laid over it. And the man whose name was put into that oath had done nothing.",
+            "bn": "কোন গুনাহর কথা বলা হচ্ছে? তাফসীরকারেরা এখানে একমত নন। বাগাভী থাকেন সামনের ঘটনাটুকুর ভেতরেই। তাঁর কাছে এ গুনাহ হলো তু'মার মিথ্যা শপথ। তু'মাকেই তিনি চোর বলে নাম দেন। সে শপথ করে বলেছিল, জিনিসটা সে চুরি করেনি, করেছে ওই ইহুদি লোকটি। এভাবে পড়লে আয়াতের নজর চুরি পেরিয়ে তার উপর চাপানো শপথ করা মিথ্যাটার দিকে। আর সেই শপথে যার নাম টেনে আনা হলো, সে কিছুই করেনি।"
+          },
+          {
+            "en": "At-Tabari reads more widely, with one condition: whoever commits a sin on purpose, knowing it for what it is. Al-Muyassar likewise speaks of someone who sets out to commit a sin. Al-Qurtubi glosses the word simply as dhanb, a sin, and adds no condition. As-Sa'di opens it fully: this covers everything that is sinful, small and great. No side is taken here.",
+            "bn": "তাবারীর পাঠ আরও চওড়া, তবে একটা শর্ত আছে: যে ইচ্ছা করে গুনাহ করে, আর জানে যে এটা গুনাহ। মুয়াসসারও বলে এমন একজনের কথা, যে গুনাহ করার উদ্দেশ্য নিয়েই এগোয়। কুরতুবী শব্দটার অর্থ দেন সোজা এক কথায়, যাম্ব, মানে গুনাহ। কোনো শর্ত জোড়েন না। সা'দী দরজাটা পুরো খুলে দেন: ছোট হোক বড় হোক, যা কিছু গুনাহ তার সবই এর ভেতরে। এখানে কোনো পক্ষ নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Comes Back to Him",
+          "bn": "যা ফিরে আসে তারই কাছে"
+        },
+        "p": [
+          {
+            "en": "Fa-innama narrows the sentence: only. At-Tabari lists what the sinner brings on himself: the evil outcome of that sin, its harm, its disgrace and its shame, on himself and on no one else in all Allah's creation. Al-Qurtubi says its consequence returns to him. Al-Muyassar says he harms himself alone. As-Sa'di counts the punishment in both worlds: it is on the person who earned it and does not pass over to anyone else. Tantawi concludes that a sensible person keeps away from sins.",
+            "bn": "ফাইন্নামা বাক্যটাকে সরু করে আনে: কেবল। গুনাহগার নিজের উপর কী কী ডেকে আনে, তাবারী তা গুনে দেন: সেই গুনাহর মন্দ পরিণাম, তার ক্ষতি, তার লাঞ্ছনা, তার কলঙ্ক। সবটাই তার নিজের উপর, আল্লাহর সৃষ্টির আর কারও উপর নয়। কুরতুবী বলেন, এর পরিণতি ফেরে তারই দিকে। মুয়াসসার বলে, সে ক্ষতি করে একা নিজেরই। সা'দী দুই জগতের শাস্তিই ধরেন: যে কামিয়েছে তার উপরই থাকে, তাকে ছাড়িয়ে আর কারও কাছে যায় না। তানতাবীর সিদ্ধান্ত, বুদ্ধিমান মানুষ গুনাহ থেকে দূরে থাকে।"
+          },
+          {
+            "en": "Does 'only' mean that nobody else was hurt? The passage itself rules that out. A man had been robbed, another had been falsely blamed, and the next verse calls that a slander. What rests on the doer alone is the guilt and the answering for it. So, as we read it, nobody can take this verse to someone he has wronged and say: this is between me and Allah, leave it alone. What he took is still owed. Nor does the verse say that whoever suffers has earned it: the accused man had done nothing, and it gives nobody leave to call illness or hardship a punishment.",
+            "bn": "'কেবল' মানে কি আর কারও কোনো ক্ষতি হয়নি? আয়াতগুলো নিজেরাই তা নাকচ করে। একজনের ঘরে চুরি হয়েছিল, আরেকজনের উপর মিথ্যা দোষ পড়েছিল, আর পরের আয়াত সেটিকে বলেছে অপবাদ। অপরাধীর একার উপর যা থাকে, তা হলো দোষ আর তার জবাবদিহি। আমরা তাই এভাবে বুঝি: যার উপর অন্যায় করেছি, তাকে এ আয়াত শুনিয়ে বলা চলে না যে ব্যাপারটা আমার আর আল্লাহর, আপনি এ নিয়ে কথা তুলবেন না। যা নেওয়া হয়েছে তা এখনো পাওনা। যে কষ্ট পাচ্ছে সে তা নিজেই কামিয়েছে, এমন কথাও আয়াতটি বলে না। যাকে দোষ দেওয়া হয়েছিল, সে তো কিছুই করেনি। কারও অসুখ বা বিপদকে শাস্তি বলার অনুমতি এখানে কাউকে দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cousins Are Not Accomplices",
+          "bn": "আত্মীয় মানেই সহযোগী নয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari hears the verse speaking also to those who had argued for the traitors, as the reflection on 4:110 notes. He paraphrases: do not argue for them. You may be their clan, their relatives and their neighbours, yet you are clear of the sin they committed and of whatever they will be pursued for. But once you defend them, or dispute on their account, you are like them.",
+            "bn": "তাবারী এ আয়াতে বিশ্বাসঘাতকদের হয়ে তর্ক করা লোকদের প্রতিও একটা কথা শোনেন, ৪:১১০-এর আলোচনাতেও যার উল্লেখ আছে। তাঁর ব্যাখ্যা এরকম: তোমরা ওদের হয়ে তর্ক কোরো না। তোমরা ওদের গোত্রের লোক, আত্মীয়, প্রতিবেশী হতে পারো, তবু ওরা যে গুনাহ করেছে আর তার জন্য ওদের যে দায়, তা থেকে তোমরা মুক্ত। কিন্তু যখনই ওদের বাঁচাতে নামবে বা ওদের কারণে ঝগড়া করবে, তখন তোমরাও ওদের মতো।"
+          },
+          {
+            "en": "Kinship, on this reading, makes nobody guilty: the cousins and neighbours of a thief are not thieves. And kinship excuses nobody who helps him deny it, because the defence is a deed of their own and would be earned against them. Loyalty still has honest forms. A person can go with him to return what he took, or sit beside him while he admits it. Helping the lie to stand is not among them.",
+            "bn": "এভাবে পড়লে আত্মীয়তা কাউকে দোষী বানায় না: চোরের চাচাতো ভাই বা পাশের বাড়ির লোক চোর নয়। আবার চোরকে অস্বীকার করতে যে সাহায্য করে, আত্মীয়তা তাকে রেহাইও দেয় না। ওই পক্ষ নেওয়াটা তার নিজের কাজ, তা কামাই হবে তারই বিরুদ্ধে। আত্মীয়ের পাশে থাকার সৎ পথও আছে। যা সে নিয়েছে তা ফেরত দিতে সঙ্গে যাওয়া যায়, দোষ স্বীকারের সময় তার পাশে বসা যায়। মিথ্যাটাকে দাঁড় করিয়ে রাখতে সাহায্য করা সেসবের মধ্যে পড়ে না।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes one wrongdoer and the people around him, in one city, long ago. It licenses nothing against any living person or community: not against that household or anyone who shares its name, not against the Ansar, and not against Jews, whose man in al-Baghawi's telling was the innocent one. A verse that leaves the sin with the one who did it cannot be used to blame a family, a town or a faith for what one person did.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলছে বহুকাল আগের এক শহরের একজন অন্যায়কারী আর তার চারপাশের মানুষের কথা। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। ওই পরিবার বা সেই নামের কারও বিরুদ্ধে নয়, আনসারদের বিরুদ্ধে নয়, ইহুদিদের বিরুদ্ধেও নয়, বাগাভীর বর্ণনায় যাদের লোকটিই ছিল নির্দোষ। যে আয়াত গুনাহকে তার কর্তার কাছেই রেখে দেয়, একজনের কাজের জন্য গোটা পরিবার, শহর বা ধর্মকে দুষতে সেই আয়াত ব্যবহার করা যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Father's Crime, No Child's",
+          "bn": "বাবার অপরাধ, সন্তানের অপরাধ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains the verse through another, 35:18: no bearer of burdens bears the burden of another. His gloss: no one's offence falls on someone else; each soul has only what it did, and no other carries it. As-Sa'di cites the same words here. The reflection on 35:18 follows that sentence to the Day itself, where a parent asks a child to take some of the load. 4:111 states the rule earlier, at the moment the sin is earned. A sister clause, no soul earns except against itself, is read in the reflection on 6:164.",
+            "bn": "ইবন কাসীর আয়াতটি বোঝান আরেকটি আয়াত দিয়ে, ৩৫:১৮: কোনো বোঝা বহনকারী অন্যের বোঝা বহন করবে না। তাঁর ব্যাখ্যা, একজনের অপরাধ আরেকজনের উপর বর্তায় না। প্রত্যেকের জন্য আছে কেবল তার নিজের কাজ, তার হয়ে অন্য কেউ তা বইবে না। সা'দীও এখানে একই কথা আনেন। ৩৫:১৮-এর আলোচনা সেই বাক্যকে নিয়ে যায় কিয়ামতের দিন পর্যন্ত, যেখানে মা-বাবা সন্তানকে বলে কিছুটা বোঝা নিতে। ৪:১১১-এ একই নিয়ম বলা হয়েছে আরও আগে, গুনাহ কামাইয়ের মুহূর্তেই। এর কাছাকাছি আরেকটি বাক্য, প্রত্যেকে যা কামায় তা কেবল নিজেরই বিরুদ্ধে, পড়া হয়েছে ৬:১৬৪-এর আলোচনায়।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. Ibn Kathir's phrase is close, though, to a sentence from the Farewell Pilgrimage, and the comparison is ours. Ibn Majah (2669) records from 'Amr ibn al-Ahwas (RA), through his son Sulayman, that he heard the Messenger of Allah ﷺ say there: \"Truly, no offender offends except against himself. No father's offence falls on his child, and no child's on his father\" (our translation). Ibn Majah gives no grading. At-Tirmidhi (2159) has a longer wording from the same Companion and calls it hasan sahih, adding that he knows it only through Shabib ibn Gharqadah.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি। তবে ইবন কাসীরের কথাটা বিদায় হজের একটি বাক্যের খুব কাছাকাছি। এই মিল আমরাই দেখাচ্ছি। ইবন মাজাহ (২৬৬৯) এনেছেন, আমর ইবনুল আহওয়াস (রাঃ) সেখানে রাসূলুল্লাহ ﷺ-কে বলতে শুনেছেন। তাঁর ছেলে সুলাইমান তা বর্ণনা করেন: \"শুনে রাখো, অপরাধী অপরাধ করে কেবল নিজেরই বিরুদ্ধে। বাবার অপরাধ সন্তানের উপর বর্তায় না, সন্তানের অপরাধও বাবার উপর বর্তায় না\" (আমাদের অনুবাদ)। ইবন মাজাহ কোনো মান উল্লেখ করেননি। তিরমিযী (২১৫৯) একই সাহাবীর সূত্রে আরও লম্বা বর্ণনা এনে বলেছেন হাসান সহীহ, আর জানিয়েছেন যে শাবীব ইবন গারকাদা ছাড়া আর কারও সূত্রে তিনি এটি জানেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Silence Is Also Earned",
+          "bn": "চুপ থাকাও যখন কামাই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di stops at what looks like an exception. When evil deeds appear in the open and nobody objects, their punishment becomes general and their sin takes in others. Has the rule then been broken, with people paying for what someone else did? No, he says: this too stays within the ruling of this noble verse, because whoever leaves out an objection that was obligatory has himself earned a bad deed. The silent man is not carrying his neighbour's sin. He is carrying his own.",
+            "bn": "সা'দী থামেন এমন এক জায়গায়, যেটাকে ব্যতিক্রম বলে মনে হয়। মন্দ কাজ যখন প্রকাশ্যে ঘটে আর কেউ আপত্তি করে না, তখন তার শাস্তি ছড়িয়ে পড়ে, তার গুনাহ অন্যদেরও ধরে। তাহলে কি নিয়মটা ভেঙে গেল, একজনের কাজের দাম দিচ্ছে আরেকজন? তিনি বলেন, না, এটিও এই মহান আয়াতের বিধানের বাইরে নয়। কারণ যে আপত্তি করা তার উপর ওয়াজিব ছিল, তা যে ছেড়ে দিল, সে নিজেই একটা মন্দ কাজ কামাই করল। চুপ থাকা লোকটি প্রতিবেশীর গুনাহ বইছে না। বইছে তার নিজেরটা।"
+          },
+          {
+            "en": "His word is 'obligatory', and he does not say here who owes the objection, or when. The reflection on 8:25 gives the condition other commentators state, that a person was able to object, and that on 5:105 has Abu Bakr's (RA) warning on the subject. Set as-Sa'di beside at-Tabari and two opposite ways into a sin appear: speaking up for it, and saying nothing when a word was due. In both, by this verse, what a person answers for is his own act.",
+            "bn": "তাঁর শব্দটা 'ওয়াজিব'। সেই আপত্তি কার উপর, কখন, তা তিনি এখানে বলেন না। অন্য তাফসীরকারেরা যে শর্ত দেন, মানে আপত্তি করার সামর্থ্য থাকা, তা আছে ৮:২৫-এর আলোচনায়। এ বিষয়ে আবু বকর (রাঃ)-এর সতর্কবাণী আছে ৫:১০৫-এর আলোচনায়। সা'দীর কথাকে তাবারীর পাশে রাখলে গুনাহে ঢোকার দুটো উল্টো পথ দেখা যায়: তার পক্ষে মুখ খোলা, আর কথা বলা যখন জরুরি তখন চুপ থাকা। দুই জায়গাতেই, এ আয়াতের হিসাবে, মানুষ জবাব দেয় নিজের কাজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Knowledge Behind the Rule",
+          "bn": "নিয়মটির পেছনে যে জ্ঞান"
+        },
+        "p": [
+          {
+            "en": "The verse ends with two names. At-Tabari turns them toward the arguers: Allah knows what you do in arguing for those who betray themselves, and your other deeds and everyone else's, and He keeps count of it all until He repays you all; and He is wise in governing you and all His creation. Al-Baghawi keeps to the case: He knew who had stolen the armour, and was wise in what He ruled on the thief. Al-Muyassar: He knows the truth of His servants' affair and is wise in what He decides among them. Tantawi hears a warning in the ending.",
+            "bn": "আয়াত শেষ হয় দুটি নামে। তাবারী সেগুলো ফেরান তর্ককারীদের দিকে: যারা নিজেদের সঙ্গে খিয়ানত করে তাদের হয়ে তোমাদের তর্ক, তোমাদের অন্য সব কাজ আর অন্যদের কাজ, সবই আল্লাহ জানেন। সবাইকে প্রতিদান দেওয়া পর্যন্ত তিনি তা গুনে রাখেন। আর তোমাদের ও গোটা সৃষ্টির পরিচালনায় তিনি প্রজ্ঞাময়। বাগাভী থাকেন ঘটনার ভেতরে: বর্মটা কে চুরি করেছে তা তিনি জানতেন, আর চোরের ব্যাপারে যে ফয়সালা দিয়েছেন তাতে তিনি প্রজ্ঞাময়। মুয়াসসার বলে, বান্দাদের আসল অবস্থা তিনি জানেন, আর তাদের মাঝে যা ফয়সালা করেন তাতে তিনি প্রজ্ঞাময়। তানতাবী এই সমাপ্তিতে শোনেন সতর্কবার্তা।"
+          },
+          {
+            "en": "Ibn Kathir ties the names to the rule itself. That each soul carries its own came from Allah's knowledge and wisdom, and from His justice and mercy. The mercy is worth a pause: nobody is charged with a sin he had no part in. As-Sa'di gives the rule two edges. Allah does not punish anyone for another's sin, and He does not punish anyone beyond the punishment that arises from his own.",
+            "bn": "ইবন কাসীর নাম দুটিকে জোড়েন নিয়মটির সঙ্গেই। প্রত্যেকে নিজের বোঝা বইবে, এ নিয়ম এসেছে আল্লাহর জ্ঞান ও প্রজ্ঞা থেকে। আর তাঁর ইনসাফ ও রহমত থেকেও। রহমতের কথায় একটু থামা দরকার: যে গুনাহে কারও কোনো হাত নেই, তার দায় তার উপর চাপে না। সা'দী নিয়মটির দুটো দিক দেখান। আল্লাহ একজনের গুনাহর জন্য আরেকজনকে শাস্তি দেন না। আর কাউকে তার নিজের গুনাহর প্রাপ্য শাস্তির চেয়ে বেশিও দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Same Sin, Two Different Hearts",
+          "bn": "একই গুনাহ, দুই রকম অন্তর"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's longest comment is on what that knowledge takes in: the sin, the motive that led to it, the penalty it carries, and the state of the one who sinned. One person sins because the urges of his soul overcame him, though he turns back to his Lord much of the time. Allah, he says, will forgive him and help him to repent. Another sins out of boldness, making light of his Lord's sight and of His punishment. That one, he says, is far from forgiveness and far from being helped to repent.",
+            "bn": "সা'দীর সবচেয়ে লম্বা কথাটা সেই জ্ঞানের বিস্তার নিয়ে: গুনাহটা, যে কারণ তাকে সেদিকে টেনেছে, তার শাস্তি, আর গুনাহগারের নিজের অবস্থা। একজন গুনাহ করে নফসের টানে হেরে গিয়ে, অথচ অনেক সময়ই সে রবের দিকেই ফেরে। সা'দী বলেন, আল্লাহ তাকে মাফ করবেন, তওবার তাওফীকও দেবেন। আরেকজন গুনাহ করে দুঃসাহসে, রব যে দেখছেন তা তুচ্ছ করে, তাঁর শাস্তিকে হালকা ভেবে। সা'দীর কথায়, সে মাফ থেকে দূরে, তওবার তাওফীক থেকেও দূরে।"
+          },
+          {
+            "en": "Far is not the same as shut out. The verse just before makes its promise to whoever does wrong and then seeks forgiveness, and it was spoken in the middle of this very affair. Nor is as-Sa'di handing us a way to sort other people, for the knowledge he describes is Allah's. What a reader can do with the two portraits is hold them up to himself: after my last sin, which way was I facing, and how long did I stay there?",
+            "bn": "দূরে থাকা মানে দরজা বন্ধ হয়ে যাওয়া নয়। ঠিক আগের আয়াত কথা দিয়েছে তাকে, যে অন্যায় করে তারপর ক্ষমা চায়। আর সে কথা বলা হয়েছে এই ঘটনারই মাঝখানে। সা'দী আমাদের হাতে অন্য মানুষকে বাছাই করার মাপকাঠিও তুলে দেননি, কারণ যে জ্ঞানের কথা তিনি বলছেন তা আল্লাহর। পাঠক এই দুই ছবি ধরতে পারেন কেবল নিজের সামনে: শেষ গুনাহটার পর আমার মুখ ছিল কোন দিকে, আর সেখানে আমি কতক্ষণ ছিলাম?"
+          },
+          {
+            "en": "So when the fault is mine, the first thing to give up is the search for somewhere else to put it. A loan I have let the lender forget. A figure I changed in a report. A cruel message sent late at night. It is mine, and that is hard to hear, but it also means nobody else has to act before I can begin. I can return the money, correct the figure, apologise for the message, and ask Allah to forgive what I earned.",
+            "bn": "দোষটা যখন আমার, সবার আগে ছাড়তে হবে সেটা রাখার অন্য জায়গা খোঁজা। ধারের যে টাকার কথা পাওনাদার ভুলে গেছে আর আমি মনে করিয়ে দিইনি। প্রতিবেদনে যে সংখ্যাটা বদলে দিয়েছি। গভীর রাতে পাঠানো নিষ্ঠুর একটা বার্তা। এসব আমার। শুনতে কঠিন, তবে এর আরেকটা মানে আছে: শুরু করার জন্য আমাকে আর কারও অপেক্ষায় থাকতে হবে না। টাকাটা ফেরত দিতে পারি, সংখ্যাটা শুধরে দিতে পারি, বার্তাটার জন্য মাফ চাইতে পারি। আর যা কামিয়েছি, তা মাফ করে দিতে আল্লাহর কাছে চাইতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "4:112": {
     "sections": [
       {
