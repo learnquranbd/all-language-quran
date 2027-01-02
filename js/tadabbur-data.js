@@ -82257,6 +82257,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not wait for a wonder before you move: turn back to Allah today with one small act, ask Him for guidance, and never count anyone, yourself included, as beyond it.",
     "lessonBn": "অলৌকিক কিছুর অপেক্ষায় বসে থাকবেন না। আজই ছোট একটা আমল নিয়ে আল্লাহর দিকে ফিরুন, তাঁর কাছে হিদায়াত চান, আর কাউকেই, নিজেকেও, হিদায়াতের বাইরে ধরে নেবেন না।"
+  },
+  "57:24": {
+    "reflectionEn": "The verse before this one closed with people puffed up over what they were given. Straight after it come people whose own hands are closed, and who tell others to close theirs. The verse names no group and no amount. Someone who has nothing to spare is not being blamed here. It looks at the one who has something and keeps it back, and whose advice leaves others less willing to give. Then it turns: whoever turns away, Allah is in no need of him. So when He asks me to give, He is not short of anything, and I am the one who stands to gain or lose. What do people learn about giving from living near me?",
+    "reflectionBn": "আগের আয়াত শেষ হয়েছিল এমন মানুষের কথায়, যারা পাওয়া জিনিস নিয়ে ফুলে ওঠে। ঠিক তার পরেই এল তাদের কথা, যাদের নিজেদের হাত বন্ধ, আবার অন্যকেও বলে হাত গুটিয়ে রাখতে। আয়াতটি কোনো দলের নাম নেয়নি, কোনো পরিমাণও বলেনি। যার দেওয়ার মতো বাড়তি কিছু নেই, তাকে এখানে দোষ দেওয়া হচ্ছে না। কথা হচ্ছে তাকে নিয়ে, যার আছে অথচ আটকে রাখে, আর যার পরামর্শ শুনে অন্যের দেওয়ার ইচ্ছাটাও কমে যায়। তারপর কথা ঘুরে যায়: যে মুখ ফিরিয়ে নেয়, তাকে আল্লাহর কোনো দরকার নেই। তাই তিনি যখন আমাকে দিতে বলেন, তাঁর কোনো কিছুর অভাব পড়েনি। লাভ হোক বা ক্ষতি, তা আমারই। আমার কাছাকাছি থেকে মানুষ দেওয়া সম্পর্কে কী শেখে?",
+    "pointsEn": [
+      "What is due from me right now that I am able to give but keep putting off, whether it is money, help or something I know?",
+      "When someone at home was about to give, what did I last say, and did it open the hand or close it?",
+      "Do I usually give only after being asked, and whose need have I noticed but left unmentioned?",
+      "When something good comes to me, does it make me more generous or more guarded?",
+      "If I have little, do I blame myself for what Allah has not asked of me, and what small good is still within my reach?"
+    ],
+    "pointsBn": [
+      "এ মুহূর্তে আমার কাছে কার কী পাওনা আছে, যা দেওয়ার সাধ্য আছে অথচ আমি কেবল পিছিয়ে দিচ্ছি? সেটা টাকা হতে পারে, সাহায্য হতে পারে, আমার জানা কোনো কথাও হতে পারে।",
+      "ঘরের কেউ যখন কিছু দিতে যাচ্ছিল, শেষবার আমি কী বলেছিলাম? কথাটা কি তার হাত খুলে দিয়েছিল, নাকি গুটিয়ে দিয়েছিল?",
+      "আমি কি সাধারণত কেউ চাইলে তবেই দিই? কার অভাব আমার চোখে পড়েছে, অথচ মুখে কিছু বলিনি?",
+      "ভালো কিছু হাতে এলে আমার মন কি বড় হয়, নাকি আরও আগলে রাখতে চায়?",
+      "আমার যদি অল্পই থাকে, আল্লাহ যা আমার কাছে চাননি তার জন্য কি আমি নিজেকে দোষ দিই? কোন ছোট ভালো কাজটা এখনো আমার সাধ্যের ভেতরে?"
+    ],
+    "lessonEn": "Hand over what is due from you without waiting to be asked, and let your words make others readier to give, because Allah needs nothing and the gain is yours.",
+    "lessonBn": "যা আপনার দেওয়ার কথা, কেউ চাওয়ার আগেই দিয়ে দিন। আপনার কথায় যেন অন্যের দেওয়ার ইচ্ছা বাড়ে। আল্লাহর কিছুরই দরকার নেই, লাভটা আপনার।"
   }
 };
 

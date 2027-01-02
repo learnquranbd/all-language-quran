@@ -2555,6 +2555,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "57:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "Carried Over, or Begun Afresh",
+          "bn": "আগের কথার জের, নাকি নতুন শুরু"
+        },
+        "p": [
+          {
+            "en": "Alladhina yabkhaluna wa-ya'muruna n-nasa bil-bukhl: those who are stingy and tell people to be stingy. Grammar gives the opening word, alladhina, more than one place to stand. Al-Qurtubi first takes it as a description of the vain person in 57:23, so that the sense is: He does not love the vain who are stingy. Az-Zamakhshari, in al-Kashshaf, makes it a substitute for the whole phrase \"every vain boaster\", as if the verse said that Allah does not love those who are stingy. On this view one sentence runs across two verses.",
+            "bn": "আল্লাযীনা ইয়াবখালূনা ওয়া ইয়ামুরূনান নাসা বিল-বুখল: যারা কৃপণতা করে আর মানুষকেও কৃপণ হতে বলে। শুরুর আল্লাযীনা, মানে যারা, শব্দটি বাক্যে কোথায় বসবে, তার একাধিক উত্তর আছে। কুরতুবী প্রথমে একে ৫৭:২৩ আয়াতের দাম্ভিক মানুষটির বর্ণনা ধরেন। তখন অর্থ হয়, যে দাম্ভিকেরা কৃপণতা করে আল্লাহ তাদের ভালোবাসেন না। যামাখশারী আল-কাশশাফে একে 'প্রত্যেক দাম্ভিক বড়াইকারী' কথাটির বদলে বসান, যেন বলা হলো: যারা কৃপণতা করে আল্লাহ তাদের ভালোবাসেন না। এভাবে পড়লে একটি বাক্যই দুই আয়াত জুড়ে চলে।"
+          },
+          {
+            "en": "Others let a new sentence begin. Al-Qurtubi records this with the words \"it is said\" and supplies the sense: those who are stingy, Allah has no need of them. Ibn 'Ashur allows both, noting that 57:23 had already closed with a summing-up. At-Tabari reports a dispute among scholars of Arabic over where the rest of the sentence is. Some said it was left out, since the Qur'an tells elsewhere of such people and their like, just as 13:31 leaves its own \"if\" unanswered. Others said nothing was left out: two conditions share one answer, as in \"if you stand, and if you do well, I will come to you\".",
+            "bn": "অন্যরা এখান থেকে নতুন বাক্য শুরু করেন। কুরতুবী 'বলা হয়' কথাটি দিয়ে এ মত আনেন, অর্থটাও বলে দেন: যারা কৃপণতা করে, তাদের আল্লাহর কোনো দরকার নেই। ইবন আশূর দুটো পথই খোলা রাখেন। তিনি খেয়াল করান, ৫৭:২৩ তো নিজেই একটা সমাপ্তি টেনে দিয়েছিল। বাক্যের বাকি অংশ কোথায়, তা নিয়ে আরবি ভাষাবিদদের মতভেদ তুলে ধরেন তাবারী। একদল বলেন, তা উহ্য। এদের আর এদের মতো লোকদের কথা কুরআনে অন্যখানে আছে, তাই আর বলা হয়নি, যেমন ১৩:৩১ আয়াতের 'যদি'-র জবাবও বলা নেই। আরেক দল বলেন, কিছুই বাদ পড়েনি। দুটি শর্তের জবাব একটাই, যেমন কেউ বলে: তুমি যদি দাঁড়াও আর যদি ভালো করো, আমি তোমার কাছে আসব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Swagger to a Closed Hand",
+          "bn": "বড়াই থেকে বন্ধ মুঠো"
+        },
+        "p": [
+          {
+            "en": "Read as one sentence, the two verses describe one person. At-Tabari explains it that way: Allah does not love the vain boasters who, on top of their vanity and their boasting over people, are stingy with what they were given in this world. What they hold back, he says, is the right that Allah made binding on them in that wealth. The two words for vanity and boasting are explained in the reflection on 57:22 and 57:23. On this reading, as this page sees it, 57:24 shows where the vanity goes next: to the hand, and then to the tongue.",
+            "bn": "এক বাক্য ধরে পড়লে দুই আয়াতে একজন মানুষেরই ছবি। তাবারীর ব্যাখ্যা এমনই। মানুষের উপর দম্ভ আর বড়াই তো আছেই, তার উপর দুনিয়ায় পাওয়া জিনিস নিয়ে যারা কৃপণতাও করে, সেই দাম্ভিক বড়াইকারীদের আল্লাহ ভালোবাসেন না। তারা আটকে রাখে কী? তাবারী বলেন, ওই সম্পদে আল্লাহ তাদের উপর যে হক ওয়াজিব করেছেন, সেটাই। দম্ভ আর বড়াই বোঝানো শব্দ দুটির ব্যাখ্যা আছে ৫৭:২২ ও ৫৭:২৩ আয়াতের লেখায়। এ পাতার চোখে, এই পাঠে ৫৭:২৪ দেখায় দম্ভ এরপর কোথায় গিয়ে পৌঁছায়: আগে হাতে, তারপর জিভে।"
+          },
+          {
+            "en": "Why should the one lead to the other? Az-Zamakhshari traces a chain. These are people whose joy over a gift has overrun its bounds. They love the wealth, it is precious to them and looms large in their eyes, so they keep it back from what is due to Allah. Even that is not enough for them until they have pushed others to do the same. All of it, he says, comes from their exulting when the gift arrived. Abu as-Su'ud puts it briefly: someone vain about money usually clings to it.",
+            "bn": "একটা থেকে আরেকটা আসে কী করে? যামাখশারী ধাপগুলো দেখিয়ে দেন। পাওয়ার আনন্দ এদের বেলায় সীমা ছাড়িয়ে গেছে। সম্পদকে তারা ভালোবাসে, তাদের কাছে তা বড় দামি, চোখে বিরাট কিছু। তাই আল্লাহর হক থেকে তা সরিয়ে রাখে। নিজেরা আটকে রেখেও তাদের মন ভরে না, অন্যদেরও সে পথে ঠেলে দেয়। তাঁর কথায়, এ সবকিছুর গোড়ায় আছে পাওয়ার সময়কার সেই উল্লাস। আবুস সুঊদ কথাটা ছোট করে বলেন: সম্পদ নিয়ে যে দম্ভ করে, সে সাধারণত তা আঁকড়ে ধরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Holding Back, but What?",
+          "bn": "আটকে রাখে, কিন্তু কী?"
+        },
+        "p": [
+          {
+            "en": "The verse does not name what is held back. Al-Qurtubi and al-Mawardi list the early answers. Zayd ibn Aslam said: paying what is due to Allah. 'Amir ibn 'Abdullah al-Ash'ari said: charity and dues. Tawus said: whatever is in a person's hands. Al-Qurtubi remarks that these three are close in meaning. As-Sa'di defines this stinginess as withholding dues that are binding, and al-Jalalayn likewise speaks of what is obligatory on them. On that reading the verse is about something owed and left unpaid, not about every gift a person did not make.",
+            "bn": "কী আটকে রাখা হলো, আয়াত তা বলেনি। প্রথম যুগের উত্তরগুলো কুরতুবী ও মাওয়ার্দী সাজিয়ে দেন। যায়দ ইবন আসলাম বলেন, আল্লাহর হক আদায় না করা। আমির ইবন আবদুল্লাহ আশআরী বলেন, সদকা আর পাওনা হক। তাউস বলেন, হাতে যা আছে তা-ই। কুরতুবীর মন্তব্য, এই তিনটি কথার অর্থ কাছাকাছি। সা'দী এখানকার কৃপণতার সংজ্ঞা দেন এভাবে: যেসব হক আদায় করা ওয়াজিব, তা আটকে রাখা। জালালাইনও বলে, তাদের উপর যা ওয়াজিব তার কথা। এ পাঠে আয়াতের বিষয় হলো পাওনা থেকেও শোধ না করা। কে কোন দানটা করেনি, তার সব হিসাব এখানে নেওয়া হচ্ছে না।"
+          },
+          {
+            "en": "Sa'id ibn Jubayr answered differently: they are stingy with knowledge, and telling people to be stingy means telling them not to teach others anything. The same opening clause stands, word for word, in 4:37, and the reflection there shows how the commentators weigh wealth against knowledge and how they define stinginess. The views stay side by side here as well, and this page does not choose between them. A reader can put both questions to himself: what have I not paid, and what do I know that I have not passed on?",
+            "bn": "সাঈদ ইবন জুবাইরের উত্তর আলাদা: তারা কৃপণতা করে জ্ঞান নিয়ে। আর মানুষকে কৃপণ হতে বলা মানে, কাউকে কিছু শেখাতে মানা করা। আয়াতের শুরুর এই কথাটুকু হুবহু আছে ৪:৩৭ আয়াতেও। সম্পদ আর জ্ঞান, এ দুই মতকে মুফাসসিররা কীভাবে ওজন করেন আর কৃপণতা বলতে কী বোঝেন, তা ওই আয়াতের লেখায় আছে। এখানেও মতগুলো পাশাপাশি রইল, এ পাতা কোনোটা বেছে নেয় না। পাঠক নিজেকে দুটো প্রশ্নই করতে পারেন। কোন পাওনা আমি শোধ করিনি? আর কোন জানা কথা কাউকে জানাইনি?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Groups Named, None Today",
+          "bn": "সেকালের দুই দল, আজকের কেউ নয়"
+        },
+        "p": [
+          {
+            "en": "Some commentators attach the verse to people of the Prophet's ﷺ own time. Al-Qurtubi relays, with the words \"it is said\", the view of as-Suddi and al-Kalbi that certain Jewish leaders of that day are meant, who kept back what their books said of Muhammad ﷺ. Ibn 'Ashur says the hypocrites are meant, and hears their telling others to be stingy in 63:7, where they say not to spend on those who are with Allah's Messenger. Tantawi takes the words of everyone who withholds, and puts the hypocrites at the head of them.",
+            "bn": "কয়েকজন মুফাসসির আয়াতটিকে নবী ﷺ-এর সময়কার কিছু মানুষের সঙ্গে জোড়েন। কুরতুবী 'বলা হয়' কথাটি দিয়ে সুদ্দী ও কালবীর মত আনেন: উদ্দেশ্য সে সময়ের কয়েকজন ইহুদি নেতা, নিজেদের কিতাবে মুহাম্মাদ ﷺ সম্পর্কে যা ছিল তা যারা জানায়নি। ইবন আশূর বলেন, উদ্দেশ্য মুনাফিকরা। মানুষকে কৃপণ হতে বলার কথাটা তিনি পান ৬৩:৭ আয়াতে, যেখানে তারা বলে, আল্লাহর রাসূলের সঙ্গে যারা আছে তাদের জন্য খরচ কোরো না। তানতাবীর পাঠে কথাটি এমন প্রত্যেকের, যে আটকে রাখে। মুনাফিকদের তিনি রাখেন তাদের সবার আগে।"
+          },
+          {
+            "en": "These are their views. The verse itself names no one, and at-Tabari, Ibn Kathir, as-Sa'di and the Muyassar explain it without naming any group. It blames an act. It licenses nothing against any living person or community: no insult, no suspicion, and no claim that a people or the followers of a faith are stingy or hide the truth. Nor does it hand anyone the right to call a tight-fisted relative a hypocrite. What a reader is given to examine is his own hand, and the advice he gives.",
+            "bn": "এগুলো ওই মুফাসসিরদের মত। আয়াত নিজে কারও নাম নেয়নি। তাবারী, ইবন কাসীর, সা'দী আর মুয়াসসারও কোনো দলের নাম ছাড়াই এর ব্যাখ্যা করেন। আয়াত দোষ ধরে একটা কাজের। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। অপমানের নয়, সন্দেহেরও নয়। কোনো জাতি বা কোনো ধর্মের মানুষ কৃপণ বা সত্য গোপনকারী, এমন দাবিরও নয়। কৃপণ স্বভাবের কোনো আত্মীয়কে মুনাফিক বলার অধিকারও এটি কাউকে দেয় না। পাঠকের সামনে পরখ করার জন্য আছে তার নিজের হাত, আর অন্যকে দেওয়া তার পরামর্শ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Stinginess Is Passed On",
+          "bn": "কৃপণতা যেভাবে ছড়ায়"
+        },
+        "p": [
+          {
+            "en": "Wa-ya'muruna n-nas: and they tell people. As-Sa'di counts two blameworthy things here, each of them evil enough by itself. They withhold, and, as though that were not enough, they urge it on others. How is it urged? Az-Zamakhshari says they make people want to hold on and dress it up for them, and the Muyassar too speaks of making it look good. Al-Alusi takes the telling as real telling, then records another view: they were people whom others followed, so it was as if they gave the order.",
+            "bn": "ওয়া ইয়ামুরূনান নাস: আর তারা মানুষকে বলে। সা'দী এখানে দুটি নিন্দনীয় কাজ গোনেন, মন্দ হিসেবে যার একটিই যথেষ্ট। তারা নিজেরা আটকে রাখে। তাতেও যেন হলো না, অন্যকেও সে পথে ডাকে। ডাকে কীভাবে? যামাখশারী বলেন, তারা মানুষের মনে আটকে রাখার ইচ্ছা জাগায় আর জিনিসটাকে সাজিয়ে দেখায়। মুয়াসসারও বলে, তারা একে মানুষের চোখে সুন্দর করে তোলে। আলূসীর মতে, তারা সত্যি সত্যিই মানুষকে এ কথা বলত। এরপর তিনি আরেকটি মত জানান: লোকে তাদের দেখে চলত, তাই ব্যাপারটা দাঁড়াত আদেশ দেওয়ার মতোই।"
+          },
+          {
+            "en": "Ibn Kathir hears something wider: they do what is wrong and urge people to it. The opposite also exists, a voice that opens hands. When someone came with a need, the Prophet ﷺ would tell those around him to speak up for that person and be rewarded for it. The wording, from Sahih al-Bukhari (1432), is in the reflection on 4:85; it is a general narration, which no commentary read here ties to this verse. Nor is all careful advice blamed: the reflection on 4:37 explains this with 17:29.",
+            "bn": "ইবন কাসীর আরও ব্যাপক অর্থ শোনেন: তারা মন্দ কাজ করে, মানুষকেও তাতে উসকে দেয়। এর উল্টোটাও আছে, এমন কণ্ঠ যা মানুষের হাত খুলে দেয়। কেউ প্রয়োজন নিয়ে এলে নবী ﷺ পাশের লোকদের বলতেন তার হয়ে সুপারিশ করতে, তাতে তারা সওয়াব পাবে। সহীহ বুখারীর (১৪৩২) সেই ভাষ্য আছে ৪:৮৫ আয়াতের লেখায়। এটি সাধারণ হাদীস, এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি। সাবধানী পরামর্শ মাত্রই দোষের, তা-ও নয়। ১৭:২৯ আয়াত ধরে সে কথা বুঝিয়ে বলা আছে ৪:৩৭ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning Away From What?",
+          "bn": "মুখ ফেরানো, কিন্তু কী থেকে?"
+        },
+        "p": [
+          {
+            "en": "Wa-man yatawalla: and whoever turns away. From what is left unsaid, and the commentators fill it in differently. Al-Baghawi and al-Qurtubi say: from faith. Ibn Kathir says: from Allah's command and from obeying Him. At-Tabari says: from Allah's admonition, leaving undone the spending he was called to. Abu as-Su'ud says simply: from spending, and al-Qurtubi allows a sense close to this. Az-Zamakhshari says: from Allah's commands and prohibitions, and he looks back to 57:23 to include the person who will not give up the forbidden grief over what was lost and the forbidden joy over what came.",
+            "bn": "ওয়া মাইঁ ইয়াতাওয়াল্লা: আর যে মুখ ফিরিয়ে নেয়। কী থেকে, তা বলা হয়নি, তাই মুফাসসিরদের উত্তর নানা রকম। বাগাভী ও কুরতুবী বলেন, ঈমান থেকে। ইবন কাসীর বলেন, আল্লাহর হুকুম আর তাঁর আনুগত্য থেকে। তাবারী বলেন, আল্লাহর নসিহত থেকে, যে খরচের ডাক তাকে দেওয়া হয়েছিল তা না করে। আবুস সুঊদ সোজা বলেন, খরচ করা থেকে। কুরতুবীও এর কাছাকাছি একটা অর্থের সুযোগ রাখেন। যামাখশারীর উত্তর, আল্লাহর আদেশ আর নিষেধ থেকে। তিনি ৫৭:২৩ আয়াতের দিকেও তাকান। হারানো জিনিসের জন্য যে দুঃখ আর পাওয়া জিনিস নিয়ে যে উল্লাস নিষেধ করা হয়েছে, তা যে ছাড়ে না, সে-ও তাঁর মতে এর ভেতরে।"
+          },
+          {
+            "en": "Ibn 'Ashur notices how wide the sentence is: \"whoever\" takes in the stingy and everyone else who turns away, so the verse ends on a general rule and not on one group's fault. As-Sa'di adds that such a person harms only himself and does Allah no harm at all. Abu as-Su'ud hears a threat in the words, and together with it a hint that the command to spend is there for the benefit of the one who spends. This page would put it in the first person: if the One who asks needs nothing, then the asking is for my sake.",
+            "bn": "বাক্যটি কত ব্যাপক, ইবন আশূর তা ধরিয়ে দেন। 'যে' শব্দের ভেতরে কৃপণেরা আছে, আবার মুখ ফেরানো আর সবাইও আছে। আয়াত তাই শেষ হয় সবার জন্য এক সাধারণ নিয়ম দিয়ে, কোনো একটা দলের দোষ দিয়ে নয়। সা'দী যোগ করেন, এমন মানুষ ক্ষতি করে শুধু নিজের, আল্লাহর সে কোনো ক্ষতিই করতে পারে না। আবুস সুঊদ কথাটিতে হুমকি শোনেন। সেই সঙ্গে পান একটা ইশারাও: খরচ করার হুকুম এসেছে যে খরচ করে তারই উপকারের জন্য। এ পাতা কথাটা নিজের দিকে ঘুরিয়ে বলতে চায়। যিনি চাইছেন তাঁর যদি কিছুরই দরকার না থাকে, তবে চাওয়াটা আমারই জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pronoun Some Do Not Recite",
+          "bn": "একটি সর্বনাম, দুই পাঠ"
+        },
+        "p": [
+          {
+            "en": "The ending is recited in two ways. Nafi' and Ibn 'Amir, al-Qurtubi reports, read fa-inna Allaha l-Ghaniyyu l-Hamid, without huwa, and the others read it with huwa. Ibn 'Ashur adds Abu Ja'far to the first group. The early written copies differ in the same way. Al-Baghawi notes that huwa is absent from the copies of Madinah and Syria, and Ibn 'Ashur says it is present in those of Makkah, Basra and Kufa. At-Tabari calls both readings well known, and whichever of them a reciter uses, he is right.",
+            "bn": "আয়াতের শেষটুকু পড়া হয় দুইভাবে। কুরতুবী জানান, নাফি ও ইবন আমির পড়েছেন ফাইন্নাল্লাহাল গানিয়্যুল হামীদ, হুওয়া ছাড়া। বাকিরা পড়েছেন হুওয়া সহ। ইবন আশূর প্রথম দলে আবু জাফরের নামও যোগ করেন। প্রথম যুগের লেখা মুসহাফগুলোতেও একই তফাত। বাগাভী জানান, মদীনা ও শামের মুসহাফে হুওয়া নেই। ইবন আশূর বলেন, মক্কা, বসরা ও কূফার মুসহাফে তা আছে। তাবারীর কথায় দুটোই সুপরিচিত কিরাআত, আর পাঠক যেটিই পড়ুন, ঠিক পড়েন।"
+          },
+          {
+            "en": "Does the meaning shift? Ibn 'Ashur says both wordings already confine the description to Allah: He, and no one besides Him, is the One free of need. Huwa adds emphasis to that. Abu 'Ali al-Farisi, as ar-Razi quotes him, takes it as a separating pronoun, which may be dropped without harm to the sense. Al-Qurtubi allows that it may also be the subject of a small sentence of its own. The word for stinginess in this verse also has two well-known recited forms, and the reflection on 4:37 has them.",
+            "bn": "এতে কি অর্থ বদলায়? ইবন আশূর বলেন, দুই পাঠেই গুণটি কেবল আল্লাহর জন্য: কারও মুখাপেক্ষী নন শুধু তিনি, আর কেউ নয়। হুওয়া থাকলে কথাটায় জোর বাড়ে। রাযী আবু আলী আল-ফারিসীর কথা আনেন। তাঁর মতে হুওয়া এখানে দুই শব্দের মাঝের আলাদা করার সর্বনাম, বাদ দিলেও অর্থের ক্ষতি হয় না। কুরতুবী বলেন, হুওয়া দিয়ে ছোট আলাদা একটা বাক্যও শুরু হতে পারে। এ আয়াতে কৃপণতা বোঝানো শব্দটিরও দুটি পরিচিত পাঠ আছে, সে কথা ৪:৩৭ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Two Names Point",
+          "bn": "শেষের দুই নাম যা বলে"
+        },
+        "p": [
+          {
+            "en": "Al-Ghani means free of need. At-Tabari says Allah has no need of that person's wealth and spending, nor of anyone else in His creation. As-Sa'di says His being free of need is inseparable from His essence, and it is He who made His servants rich. Ibn Kathir recalls the words of Musa (AS) in 14:8: if you and everyone on earth were to disbelieve, Allah is still Free of need, Praiseworthy. Ibn 'Ashur adds that whoever turns away does not harm the poor either, because Allah has other servants who obey His command.",
+            "bn": "আল-গানী মানে যিনি কারও মুখাপেক্ষী নন। তাবারী বলেন, ওই লোকের সম্পদ আর খরচের কোনো দরকার আল্লাহর নেই, সৃষ্টির আর কাউকেও তাঁর দরকার নেই। সা'দী বলেন, অভাবহীনতা তাঁর সত্তার অবিচ্ছেদ্য গুণ, আর বান্দাদের সচ্ছল করেছেন তিনিই। ইবন কাসীর ১৪:৮ আয়াত থেকে মূসা (আঃ)-এর কথা মনে করান: তোমরা আর পৃথিবীর সবাই মিলে কুফরি করলেও আল্লাহ অমুখাপেক্ষী, প্রশংসিত। ইবন আশূর যোগ করেন, যে মুখ ফেরায় সে গরিবেরও ক্ষতি করতে পারে না। কারণ আল্লাহর এমন আরও বান্দা আছে, যারা তাঁর হুকুম মানে।"
+          },
+          {
+            "en": "Al-Hamid, the Praiseworthy, is read in more than one direction. At-Tabari explains it by the blessings Allah has given His creation. Ar-Razi hears an answer to a question: if Allah knew this person would withhold the wealth, why give it to him? He deserves praise for that giving, since by it He opened to the person the doors of His mercy. Ibn 'Ashur says the name can also mean the One who praises much, here those who spend, just as 64:17 calls Him Shakur, Appreciative. He mentions that al-Ghazali kept to the sense \"praised\", and himself accepts both.",
+            "bn": "আল-হামীদ নামটির ব্যাখ্যা গেছে একাধিক দিকে। তাবারী একে বোঝান সৃষ্টিকে দেওয়া আল্লাহর নিয়ামত দিয়ে। রাযী এতে একটা প্রশ্নের জবাব শোনেন। এ লোক সম্পদ আটকে রাখবে, আল্লাহ তো জানতেন, তবে দিলেন কেন? ওই দেওয়ার জন্যও তিনি প্রশংসার যোগ্য, কারণ তা দিয়ে তিনি লোকটির সামনে নিজের রহমতের দরজা খুলে দিয়েছিলেন। ইবন আশূর বলেন, নামটির আরেক অর্থ হতে পারে, যিনি অনেক প্রশংসা করেন। এখানে সেই প্রশংসা পায় যারা খরচ করে, যেমন ৬৪:১৭ আয়াতে তাঁর নাম শাকূর, গুণগ্রাহী। তিনি জানান, গাযালী শুধু 'প্রশংসিত' অর্থটিই রেখেছেন। নিজে তিনি দুটোই মানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When There Is Little to Give",
+          "bn": "যার হাতে অল্পই আছে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Mawardi pass on two distinctions from those who studied the stirrings of the heart. First: the stingy person enjoys holding on, and the generous person enjoys giving. Second: the stingy person gives when he is asked, and the generous person gives without being asked. Neither distinction, this page notices, mentions an amount. The first is about what goes on inside a person, and the second about who has to speak first. By that measure someone with very little can be generous. Both are questions to put to oneself, not labels for other people.",
+            "bn": "মনের ভেতরের ওঠানামা নিয়ে যাঁরা ভাবতেন, কুরতুবী ও মাওয়ার্দী তাঁদের কাছ থেকে দুটি তফাত তুলে আনেন। এক, কৃপণের আনন্দ ধরে রাখায়, দানশীলের আনন্দ দেওয়ায়। দুই, কৃপণ দেয় চাইলে, দানশীল দেয় না চাইতেই। এ পাতা খেয়াল করে, কোনো তফাতেই পরিমাণের কথা নেই। প্রথমটি মনের ভেতরের ব্যাপার, দ্বিতীয়টি হলো আগে মুখ খুলতে হয় কাকে। এই মাপে খুব অল্প আছে এমন মানুষও দানশীল হতে পারেন। দুটোই নিজেকে করার প্রশ্ন, অন্যের গায়ে লাগানোর তকমা নয়।"
+          },
+          {
+            "en": "So a person with nothing to spare should not read himself into this verse. As-Sa'di spoke of withholding what is binding, and at-Tabari, on 4:37, of refusing although one has something to spare. Someone keeping back what the family needs, or paying off a debt, is not being described. Nor, this page would add, does the verse let any person or body press people for money in the name of religion. No commentary read here brings a hadith on this verse. A general one, in Sahih al-Bukhari (1445), tells what a person who finds nothing to give can still do, and the reflection on 57:11 goes through its steps.",
+            "bn": "তাই যাঁর দেওয়ার মতো বাড়তি কিছু নেই, তিনি যেন নিজেকে এ আয়াতের ভেতরে না দেখেন। সা'দী বলেছেন ওয়াজিব হক আটকে রাখার কথা। তাবারী ৪:৩৭ আয়াতে বলেছেন, বাড়তি থাকার পরও ফিরিয়ে দেওয়ার কথা। পরিবারের প্রয়োজনের টাকা যিনি হাতে রাখছেন বা ঋণ শোধ করছেন, এ বর্ণনা তাঁর নয়। এ পাতা আরও বলতে চায়, ধর্মের নামে মানুষের কাছে চাপ দিয়ে টাকা আদায়ের সুযোগও এ আয়াত কোনো ব্যক্তি বা সংগঠনকে দেয় না। এখানে পড়া কোনো তাফসীর এ আয়াতে কোনো হাদীস আনেনি। সহীহ বুখারীর (১৪৪৫) একটি সাধারণ হাদীস জানায়, দেওয়ার মতো কিছু না পেলেও মানুষ কী করতে পারে। ৫৭:১১ আয়াতের লেখায় তার ধাপগুলো আছে।"
+          },
+          {
+            "en": "For the one who does have something, this page suggests a plan for one week. Give one thing before being asked for it. Share something useful you know. The reflection on 4:37 ends with a step about the word you say when someone near you is about to give; take that too. And when something good arrives, thank Allah for it before telling anyone about it, because that moment of exulting is where az-Zamakhshari saw the hand begin to close. Allah needs none of this. The gain is ours.",
+            "bn": "যার কাছে কিছু আছে, তার জন্য এ পাতার প্রস্তাব এক সপ্তাহের ছোট একটা কাজ। কেউ চাওয়ার আগেই একটা জিনিস দিন। নিজের জানা একটা উপকারী কথা কাউকে জানান। কাছের কেউ কিছু দিতে গেলে নিজের মুখের কথা কেমন হবে, সে ধাপটি আছে ৪:৩৭ আয়াতের লেখার শেষে, সেটিও সঙ্গে নিন। আর ভালো কিছু হাতে এলে কাউকে বলার আগে আল্লাহর শোকর করুন। পাওয়ার ওই উল্লাসের মুহূর্তেই তো যামাখশারী হাত বন্ধ হওয়ার শুরু দেখেছিলেন। এর কোনো কিছুই আল্লাহর দরকার নেই। লাভটা আমাদের।"
+          }
+        ]
+      }
+    ]
+  },
   "57:25": {
     "sections": [
       {
