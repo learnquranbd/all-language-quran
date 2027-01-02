@@ -1679,6 +1679,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Portrait Is Sealed",
+          "bn": "ছবির শেষ আঁচড়"
+        },
+        "p": [
+          {
+            "en": "Wa-salamun 'alayhi yawma wulida wa-yawma yamutu wa-yawma yub'athu hayya: and peace upon him the day he was born, the day he dies, and the day he is raised alive. These nine Arabic words end what the surah has to say about Yahya (AS). Since 19:12 it has been adding to his portrait: the Book taken with strength, judgement in boyhood, tenderness, purity, mindfulness of Allah, goodness to his parents. Nothing in this last verse describes his character. It tells what was placed upon him.",
+            "bn": "ওয়া সালামুন আলাইহি ইয়াওমা উলিদা ওয়া ইয়াওমা ইয়ামূতু ওয়া ইয়াওমা ইউব'আসু হাইয়্যা: আর তাঁর উপর শান্তি, যেদিন তিনি জন্মেছেন, যেদিন তাঁর মৃত্যু হবে, আর যেদিন তাঁকে জীবিত করে ওঠানো হবে। ইয়াহইয়া (আঃ)-কে নিয়ে এ সূরার কথা শেষ হয় এই নয়টি আরবি শব্দে। ১৯:১২ থেকে তাঁর ছবিটা একটু একটু করে পূর্ণ হচ্ছিল: শক্ত হাতে কিতাব ধরা, শৈশবেই হুকম, কোমলতা, পবিত্রতা, আল্লাহভীতি, মা-বাবার প্রতি সদাচার। শেষ আয়াতে তাঁর স্বভাবের কোনো কথা নেই। আছে তাঁর উপর কী রাখা হলো সেই কথা।"
+          },
+          {
+            "en": "The commentators see a link between the two. Ibn Kathir introduces the verse by saying that after these beautiful descriptions Allah spoke of it as a recompense to him for them. As-Sa'di draws the same line from the other side. At the end of his comment on 19:14 he says that Yahya (AS) joined two duties, what is owed to Allah and what is owed to His creation, and that for this reason safety from Allah came to him in all his states, in their beginnings and in their outcomes. Worship alone is not the whole of that reason. How he treated people is in it as well.",
+            "bn": "দুইয়ের মধ্যে একটা যোগসূত্র দেখেন তাফসীরকারেরা। ইবন কাসীর আয়াতটি শুরু করেন এই বলে যে সুন্দর গুণগুলোর কথা বলার পর আল্লাহ সেগুলোর প্রতিদান হিসেবে এ কথা বলেছেন। সা'দী একই কথা বলেন অন্য দিক থেকে। ১৯:১৪ আয়াতের আলোচনার শেষে তিনি লেখেন, ইয়াহইয়া (আঃ) দুটি হক একসঙ্গে আদায় করেছেন, আল্লাহর হক আর সৃষ্টির হক। এ কারণেই তাঁর সব অবস্থায়, শুরুতে ও পরিণামে, আল্লাহর পক্ষ থেকে নিরাপত্তা এসেছে। কারণটা তাহলে শুধু ইবাদত নয়। মানুষের সঙ্গে তাঁর আচরণও এর ভেতরে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Shelter or a Salutation",
+          "bn": "আশ্রয়, নাকি সম্ভাষণ"
+        },
+        "p": [
+          {
+            "en": "What is the salam in this verse? The first answer is safety. At-Tabari explains it as aman, security from Allah, and repeats that word for each of the three days. Ibn Kathir says that he has security in these three states, and al-Baghawi has salama, soundness and safety for him. Al-Muyassar sets two words side by side: peace from Allah upon Yahya, and security for him. Heard this way, the verse is a shelter. On each of those days something could have harmed or frightened him, and Allah's protection stands in between.",
+            "bn": "এ আয়াতে সালাম মানে কী? প্রথম জবাব: নিরাপত্তা। তাবারী এর অর্থ করেন আমান, আল্লাহর পক্ষ থেকে নিরাপত্তা, আর তিনটি দিনের প্রতিটির বেলায় শব্দটি আবার বলেন। ইবন কাসীর বলেন, এই তিন অবস্থায় তাঁর জন্য রয়েছে নিরাপত্তা। বাগাভীর শব্দ সালামাহ, অর্থাৎ অক্ষত ও নিরাপদ থাকা। মুয়াসসার দুটি শব্দ পাশাপাশি রাখে: ইয়াহইয়ার উপর আল্লাহর পক্ষ থেকে শান্তি, আর তাঁর জন্য নিরাপত্তা। এভাবে শুনলে আয়াতটি এক আশ্রয়। ওই দিনগুলোর প্রতিটিতে তাঁর ক্ষতি বা ভয়ের কিছু থাকতে পারত, আর মাঝখানে দাঁড়িয়ে আছে আল্লাহর হেফাজত।"
+          },
+          {
+            "en": "The second answer is a greeting. Al-Qurtubi first gives the view of at-Tabari and others, then quotes Ibn 'Atiyya, who finds another reading clearer: this is the salutation people know, and it is nobler than security. His reasoning is careful. Security was already his, once the verse before had denied that he was disobedient, and it is the least of his ranks. The honour lies in Allah greeting him, in the very places where a human being is at the limit of weakness, need and helplessness. Al-Qurtubi's verdict on this is short: a good saying.",
+            "bn": "দ্বিতীয় জবাব: সম্ভাষণ। কুরতুবী আগে তাবারী ও অন্যদের মতটি জানান, তারপর আনেন ইবন আতিয়্যার কথা। ইবন আতিয়্যার কাছে বেশি স্পষ্ট হলো, এ সেই চেনা সালাম, মানুষ যা একে অন্যকে দেয়, আর তা নিরাপত্তার চেয়েও সম্মানের। তাঁর যুক্তিটা মাপা। আগের আয়াতে তাঁর অবাধ্যতা নাকচ হতেই নিরাপত্তা তো তাঁর পাওয়া হয়ে গেছে, আর সেটা তাঁর মর্যাদার সবচেয়ে নিচের ধাপ। আসল সম্মান এখানে যে আল্লাহ তাঁকে সালাম দিয়েছেন, তাও এমন সব জায়গায় যেখানে মানুষ দুর্বলতা, অভাব আর অসহায়ত্বের শেষ সীমায় থাকে। কুরতুবীর রায় ছোট: কথাটি সুন্দর।"
+          },
+          {
+            "en": "The two answers are left side by side here. This reflection notices only that an ordinary greeting already holds both. To say salam to someone is to honour them by speaking to them, and to tell them that they are safe. A frightened person needs both things, the safety and the voice. On either reading the peace comes from Allah. Yahya (AS) did not produce it for himself, and the verse does not show him asking for it.",
+            "bn": "দুটি জবাব এখানে পাশাপাশিই থাকল। এ আলোচনা শুধু একটা কথা খেয়াল করে: আমাদের রোজকার সালামের ভেতরেই দুটো একসঙ্গে আছে। কাউকে সালাম দেওয়া মানে তাকে সম্ভাষণ করে সম্মান দেওয়া, আবার জানিয়ে দেওয়া যে সে নিরাপদ। ভয় পাওয়া মানুষের দুটোই লাগে, নিরাপত্তাও, কারও কণ্ঠও। যে অর্থই নেওয়া হোক, শান্তিটা আসে আল্লাহর কাছ থেকে। ইয়াহইয়া (আঃ) নিজে তা তৈরি করেননি, আর তিনি তা চেয়েছেন এমন কথাও আয়াতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Places of Utter Strangeness",
+          "bn": "যে তিন জায়গায় সবই অচেনা"
+        },
+        "p": [
+          {
+            "en": "Why these three days? At-Tabari, al-Baghawi and Ibn Kathir all carry an answer from Sufyan ibn 'Uyayna. A human being, he says, is never more desolate than in three places. On the day of birth he sees himself brought out of what he was in. On the day of death he sees people he had never set eyes on before. On the day he is raised he sees himself in an immense gathering. In those places, Sufyan says, Allah honoured Yahya (AS) and singled him out with peace.",
+            "bn": "কেন এই তিন দিন? তাবারী, বাগাভী ও ইবন কাসীর তিনজনই সুফিয়ান ইবন উয়াইনার একটি জবাব আনেন। তিনি বলেন, তিন জায়গায় মানুষ যতটা একা আর দিশেহারা হয়, ততটা আর কোথাও নয়। জন্মের দিন সে দেখে, যেখানে ছিল সেখান থেকে তাকে বের করে আনা হয়েছে। মৃত্যুর দিন সে এমন সব মানুষ দেখে, যাদের আগে কখনো দেখেনি। আর পুনরুত্থানের দিন সে নিজেকে দেখে বিশাল এক সমাবেশে। সুফিয়ান বলেন, এ জায়গাগুলোতেই আল্লাহ ইয়াহইয়া (আঃ)-কে সম্মান দিয়েছেন, শান্তি দিয়ে তাঁকে আলাদা করেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi points his reader to the same saying in an earlier surah, and there, under 17:7, its wording is a little different. The newborn comes out into a house of worry. The dead person spends a night among the dead, beside neighbours whose like he has never seen. The one who is raised attends a scene whose like he has never seen. What joins the three, in either wording, is strangeness. Each time a person is moved, without being asked, into a world he does not know, with nobody familiar at his side.",
+            "bn": "কুরতুবী একই কথার জন্য পাঠককে আগের এক সূরার দিকে পাঠান। সেখানে ১৭:৭ আয়াতের আলোচনায় শব্দগুলো একটু আলাদা। নবজাতক বেরিয়ে আসে দুশ্চিন্তার এক ঘরে। মৃত মানুষ রাত কাটায় মৃতদের মাঝে, এমন প্রতিবেশীদের পাশে যাদের মতো কাউকে সে কখনো দেখেনি। আর যাকে ওঠানো হয়, সে হাজির হয় এমন এক দৃশ্যে যার মতো কিছু সে দেখেনি। দুই বর্ণনাতেই তিনটি জায়গাকে এক সুতোয় বাঁধে অচেনা ভাবটা। প্রতিবারই মানুষকে না জিজ্ঞেস করে সরিয়ে নেওয়া হয় অজানা এক জগতে, পাশে চেনা কেউ থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Day and Its Danger",
+          "bn": "যে দিনের যে ভয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari goes day by day and names what the security was from. On the day of birth, it was from Satan reaching him with the harm by which he reaches the children of Adam. That is at-Tabari's own explanation for Yahya (AS). On Satan's touch at birth there is also a narration from Abu Hurayrah (RA) in Sahih al-Bukhari (3431), which names Maryam and her son as the exception; its wording is in the reflection that runs from 3:33 to 3:37. At-Tabari's words are passed on here as his view, and nothing further is drawn from them.",
+            "bn": "তাবারী একেকটি দিন ধরে বলেন, নিরাপত্তা ছিল কীসের থেকে। জন্মের দিন এ নিরাপত্তা শয়তানের অনিষ্ট থেকে, যে অনিষ্ট সে আদমসন্তানদের কাছে পৌঁছায়। ইয়াহইয়া (আঃ)-এর বেলায় এ ব্যাখ্যা তাবারীর নিজের। জন্মের সময় শয়তানের স্পর্শ নিয়ে সহীহ বুখারীতে (৩৪৩১) আবু হুরায়রা (রাঃ) থেকে একটি বর্ণনাও আছে। তাতে ব্যতিক্রম হিসেবে আছেন মারইয়াম ও তাঁর ছেলে। সে হাদীসের কথাগুলো আছে ৩:৩৩ থেকে ৩:৩৭ আয়াতের আলোচনায়। তাবারীর কথা এখানে তাঁর মত হিসেবেই জানানো হলো, তা থেকে আর কিছু টানা হলো না।"
+          },
+          {
+            "en": "On the day of death, at-Tabari says, it is security from the two who try people in the grave, and from the dread of what then comes into view. On the day of rising, it is security from Allah's punishment on the Day of Resurrection, the day of the greatest terror, so that nothing alarms him and he is not frightened by what frightens the rest of creation. His phrase, the greatest terror, is also the phrase of 21:103, where those for whom good has gone ahead are told that it will not grieve them.",
+            "bn": "মৃত্যুর দিন, তাবারী বলেন, এ নিরাপত্তা কবরে যে দুজন মানুষকে পরীক্ষা করেন তাঁদের পরীক্ষা থেকে, আর তখন যা চোখের সামনে এসে পড়ে তার আতঙ্ক থেকে। পুনরুত্থানের দিন এ নিরাপত্তা কিয়ামতের আযাব থেকে। সে দিন সবচেয়ে বড় আতঙ্কের দিন, তবু কিছুই তাঁকে চমকে দেবে না, আর সব সৃষ্টি যাতে ভয় পায় তিনি তাতে ভয় পাবেন না। তাবারীর এই 'সবচেয়ে বড় আতঙ্ক' কথাটি ২১:১০৩ আয়াতেও আছে। যাঁদের জন্য আগেই কল্যাণ লেখা হয়ে গেছে, সেখানে বলা হয়েছে তা তাঁদের দুঃখ দেবে না।"
+          },
+          {
+            "en": "As-Sa'di gathers the dangers into three, Satan, evil and punishment, and then adds something the other commentaries read here do not say. Yahya (AS) is safe from them in these three states and in what lies between them. The verse names a beginning, an end and a second beginning, and as-Sa'di hears the whole road in those markers. He goes on to say that Yahya is safe from the Fire and from the terrors, and is one of the people of Dar as-Salam, the Home of Peace. The word spoken over his birth is in the name of the place where he arrives.",
+            "bn": "সা'দী বিপদগুলোকে তিনটি শব্দে গুছিয়ে নেন: শয়তান, অনিষ্ট আর শাস্তি। তারপর এমন একটা কথা যোগ করেন, এখানে পড়া অন্য তাফসীরগুলোতে যা নেই। ইয়াহইয়া (আঃ) এসব থেকে নিরাপদ এই তিন অবস্থায়, আর এগুলোর মাঝখানে যা আছে তাতেও। আয়াতে আছে একটি শুরু, একটি শেষ, আর আরেকটি শুরু। সা'দী তাতে গোটা পথটাই শুনতে পান। তিনি আরও বলেন, ইয়াহইয়া জাহান্নাম থেকে ও সব বিভীষিকা থেকে নিরাপদ, আর তিনি দারুস সালামের, শান্তির ঘরের, মানুষ। জন্মের দিনে যে শব্দটি তাঁর উপর উচ্চারিত, গন্তব্যের নামেও সেই শব্দ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Spoken Of, One Speaking",
+          "bn": "একজনের কথা, আরেকজনের কণ্ঠ"
+        },
+        "p": [
+          {
+            "en": "Eighteen verses later the same three days return in the same order. In 19:33 the speaker is 'Isa (AS), and the peace is upon me: the day I was born, the day I die, the day I am raised alive. Here Allah speaks about Yahya; there a prophet speaks about himself. One small change in the word marks the second. Al-Qurtubi, on that verse, quotes az-Zajjaj: the word salam had already come once without the definite article, so it was good for the article to appear the second time. What 'Isa (AS) means by these words is a subject for that verse, not this one.",
+            "bn": "আঠারো আয়াত পরে একই তিনটি দিন একই ক্রমে ফিরে আসে। ১৯:৩৩ আয়াতে কথা বলছেন ঈসা (আঃ), শান্তি সেখানে আমার উপর: যেদিন আমি জন্মেছি, যেদিন আমার মৃত্যু হবে, যেদিন আমাকে জীবিত করে ওঠানো হবে। এখানে আল্লাহ বলছেন ইয়াহইয়ার কথা, সেখানে একজন নবী বলছেন নিজের কথা। দ্বিতীয়বার শব্দটিতে ছোট্ট একটা বদলও আছে। ওই আয়াতের আলোচনায় কুরতুবী যাজ্জাজের কথা আনেন: সালাম শব্দটি আগে একবার আলিফ-লাম ছাড়া এসে গেছে, তাই দ্বিতীয়বার আলিফ-লামসহ আসাটাই সুন্দর। ঈসা (আঃ) এ কথায় কী বোঝান, তা ওই আয়াতের বিষয়, এ আয়াতের নয়।"
+          },
+          {
+            "en": "The likeness brings the two prophets close together in the commentaries too. At-Tabari, Ibn Kathir and al-Qurtubi relay from al-Hasan a report that Yahya and 'Isa (AS) met, and that each asked the other to pray for him. It is a Successor's report and comes without a grading, so it is mentioned for its topic only, and nothing is built on it. As in the reflection on 19:7, no prophet is measured against another here. What the verses themselves show is what the two share: the same three days, and the peace of Allah over each of them.",
+            "bn": "এই মিলের সূত্রে তাফসীরেও দুই নবীর কথা পাশাপাশি আসে। তাবারী, ইবন কাসীর ও কুরতুবী হাসানের সূত্রে একটি বর্ণনা আনেন: ইয়াহইয়া ও ঈসা (আঃ)-এর দেখা হয়েছিল, আর দুজনেই অন্যজনকে নিজের জন্য দোয়া করতে বলেছিলেন। এটি একজন তাবেয়ীর বর্ণনা, কোনো মান উল্লেখ ছাড়াই এসেছে। তাই এখানে শুধু বিষয়টুকু উল্লেখ থাকল, এর উপর কিছু দাঁড় করানো হলো না। ১৯:৭ আয়াতের আলোচনার মতো এখানেও কোনো নবীকে অন্য নবীর সঙ্গে মাপা হয়নি। আয়াত দুটি নিজেরা যা দেখায় তা হলো দুজনের মিল: একই তিনটি দিন, আর দুজনের উপরই আল্লাহর শান্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Greeted in the Second Heaven",
+          "bn": "দ্বিতীয় আসমানে সালাম"
+        },
+        "p": [
+          {
+            "en": "Beside this verse at-Tabari and Ibn Kathir bring narrations raised to the Prophet ﷺ on the subject of Yahya (AS) and sin, and at-Tabari leans on one of them for his reading of the day of birth. Ibn Kathir sets out three chains and has a reservation about each. The first stops at a Successor. In the second, a narrator known for leaving gaps unmentioned does not say that he heard it directly. The third he calls weak. Their words are therefore left out here, and nothing in this reflection is built on them. What the Qur'an itself says of him, in 19:13 and 19:14, is praise enough.",
+            "bn": "এ আয়াতের পাশে তাবারী ও ইবন কাসীর নবী ﷺ থেকে বর্ণিত বলে কিছু বর্ণনা আনেন, বিষয় ইয়াহইয়া (আঃ) ও গুনাহের প্রসঙ্গ। জন্মের দিনের ব্যাখ্যায় তাবারী তার একটির উপর ভর করেন। ইবন কাসীর তিনটি সনদ তুলে ধরেন, আর প্রতিটি নিয়েই তাঁর আপত্তি আছে। প্রথমটি একজন তাবেয়ীতে এসে থেমে গেছে। দ্বিতীয়টিতে এমন এক বর্ণনাকারী আছেন যিনি সনদের ফাঁক উল্লেখ না করার জন্য পরিচিত, আর তিনি সরাসরি শুনেছেন বলে জানাননি। তৃতীয়টিকে তিনি দুর্বল বলেন। তাই সেগুলোর কথা এখানে বাদ থাকল, আর এ আলোচনার কিছুই সেগুলোর উপর দাঁড়িয়ে নেই। ১৯:১৩ ও ১৯:১৪ আয়াতে কুরআন নিজে তাঁর সম্পর্কে যা বলেছে, প্রশংসা হিসেবে তা-ই যথেষ্ট।"
+          },
+          {
+            "en": "A narration on another subject shows him being greeted. In Sahih al-Bukhari (3430), from Malik ibn Sa'sa'a (RA), the Prophet ﷺ tells of the night of his Ascension. One part of that longer hadith reads: \"When we reached over the second heaven, I saw Yahya (i.e. John) and Jesus who were cousins. Gabriel said, 'These are John (Yahya) and Jesus, so greet them.' I greeted them and they returned the greeting saying, 'Welcome, O Pious Brother and Pious Prophet!'\" It is not a comment on 19:15. From al-Bukhari's longer account (3887), the reflections on 19:57 and 37:120 quote the meetings with Idris and Harun (AS).",
+            "bn": "অন্য প্রসঙ্গের একটি বর্ণনায় অবশ্য তাঁকে সালাম দেওয়ার দৃশ্য আছে। সহীহ বুখারীতে (৩৪৩০) মালিক ইবন সা'সাআ (রাঃ) থেকে এসেছে, নবী ﷺ তাঁর মি'রাজের রাতের কথা বলছেন। দীর্ঘ সেই হাদীসের একটি অংশ এমন: \"যখন আমি দ্বিতীয় আসমানে পৌঁছলাম, দেখলাম সেখানে ইয়াহইয়া ও ঈসা, তাঁরা দুজন খালাতো ভাই। জিবরীল বললেন, 'এঁরা ইয়াহইয়া ও ঈসা, আপনি তাঁদের সালাম দিন।' আমি সালাম দিলাম, তাঁরা জবাব দিলেন, তারপর বললেন, 'স্বাগতম, হে নেককার ভাই ও নেককার নবী'\" (আমাদের অনুবাদ)। এটি ১৯:১৫ আয়াতের ব্যাখ্যা নয়। সে রাতের আরও দীর্ঘ বিবরণ আছে বুখারীর ৩৮৮৭ নম্বরে। সেখান থেকে ইদরীস ও হারূন (আঃ)-এর সঙ্গে সাক্ষাতের অংশ এসেছে ১৯:৫৭ ও ৩৭:১২০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Middle Day Is Included",
+          "bn": "মাঝের দিনটিও বাদ নয়"
+        },
+        "p": [
+          {
+            "en": "It is easy to attach peace to a birth and to a resurrection into safety. The verse attaches it to the day he dies as well. Al-Qurtubi, commenting here, points back to Sufyan's saying, which he had placed where he writes of the killing of Yahya (AS). The verse itself gives no manner of death, no place and no hand, and this reflection adds none. What it does say is that on that day too peace was upon him. It names the gift and leaves the rest unsaid. To stop where the verse stops, and this step is the reflection's own, is also a way of honouring him.",
+            "bn": "জন্মের সঙ্গে শান্তি মেলানো সহজ, নিরাপদ পুনরুত্থানের সঙ্গেও। আয়াত শান্তি রেখেছে তাঁর মৃত্যুর দিনেও। এ কথার আলোচনায় কুরতুবী পাঠককে ফিরিয়ে নেন সুফিয়ানের সেই কথায়, যা তিনি এনেছিলেন ইয়াহইয়া (আঃ)-এর নিহত হওয়ার আলোচনায়। আয়াত নিজে বলেনি কীভাবে মৃত্যু, কোথায়, কার হাতে, আর এ আলোচনাও তাতে কিছু যোগ করে না। আয়াত যা বলে তা হলো, সে দিনও তাঁর উপর শান্তি ছিল। দানটির নাম বলে বাকিটা সে না-বলা রেখে দেয়। আয়াত যেখানে থামে সেখানে থেমে যাওয়া, আর এ ধাপটি এ আলোচনার নিজের, তাঁকে সম্মান জানানোরও একটি পথ।"
+          },
+          {
+            "en": "Two things follow, and both need care. The verse tells of a prophet who is honoured; it charges no people, and it licenses nothing against any living person or community. Nor does it give a measure for judging anyone by how they died. A family that has lost someone suddenly or painfully will find no verdict here on the person they miss. It also does not promise every reader what it gives Yahya (AS). It shows whose gift such peace is, and that is a reason to ask Him for it.",
+            "bn": "এ থেকে দুটি কথা আসে, দুটোতেই সাবধান থাকা দরকার। আয়াতে আছে সম্মান পাওয়া এক নবীর কথা। আয়াত কোনো জাতিকে অভিযুক্ত করে না, আর জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও দেয় না। মৃত্যু কীভাবে হলো তা দেখে কাউকে বিচার করার কোনো মাপকাঠিও আয়াত দেয়নি। যে পরিবার হঠাৎ বা কষ্টের মধ্য দিয়ে কাউকে হারিয়েছে, তাদের প্রিয় মানুষটি সম্পর্কে এখানে কোনো রায় নেই। ইয়াহইয়া (আঃ) যা পেয়েছেন, প্রত্যেক পাঠক তা পাবেন, এমন কথাও আয়াত দেয় না। আয়াত দেখায়, এ শান্তি কার দান। তাঁর কাছে চাওয়ার কারণ তো সেটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sending Him Peace Today",
+          "bn": "আজ তাঁর জন্য সালাম"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not leave the verse as information. He ends with a prayer: may Allah's blessings and peace be upon Yahya, upon his father and upon all the messengers, and may He make us among those who follow them. A worshipper can join in every day. The tashahhud asks peace for Allah's righteous servants, and in Sahih al-Bukhari (831) the Prophet ﷺ says that these words reach every one of them in heaven and on earth; the reflection on 27:59 tells more. That narration is about the prayer, not this verse. Yahya (AS) is named among the righteous in 6:85.",
+            "bn": "সা'দী আয়াতটিকে শুধু জানার বিষয় করে রাখেন না। তিনি শেষ করেন দোয়া দিয়ে: ইয়াহইয়া, তাঁর পিতা আর সব রাসূলের উপর আল্লাহর রহমত ও শান্তি হোক, আর তিনি আমাদের তাঁদের অনুসারী করুন। একজন নামাযী প্রতিদিন এতে শরিক হতে পারেন। তাশাহহুদে আমরা আল্লাহর নেক বান্দাদের জন্য শান্তি চাই। সহীহ বুখারীর (৮৩১) বর্ণনায় নবী ﷺ জানান, এ কথা আসমান ও যমীনের প্রত্যেক নেক বান্দার কাছে পৌঁছে যায়। ২৭:৫৯ আয়াতের আলোচনায় এ নিয়ে আরও আছে। বর্ণনাটি নামায নিয়ে, এ আয়াত নিয়ে নয়। আর ৬:৮৫ আয়াত নেক বান্দাদের মধ্যে ইয়াহইয়া (আঃ)-এর নাম নিয়েছে।"
+          },
+          {
+            "en": "The three days can also teach us how to stand near other people. A newborn, a dying person and someone in grief are all in strange places, and a calm voice at their side is a small share of salam that is in our power to give. For ourselves, the order of the surah is the guide. The peace at the end came after a life of holding the Book, a soft heart, and kindness to parents. None of us can arrange those three days. This one, the day between them, is still open.",
+            "bn": "এই তিনটি দিন আমাদের আরও শেখায়, অন্যের পাশে কীভাবে দাঁড়াতে হয়। নবজাতক, মৃত্যুপথের মানুষ আর শোকে ভেঙে পড়া মানুষ, প্রত্যেকেই আছেন অচেনা এক জায়গায়। তাঁদের পাশে একটি শান্ত কণ্ঠ, সালামের এটুকু ভাগ দেওয়া আমাদের সাধ্যের মধ্যেই। আর নিজেদের জন্য পথ দেখায় সূরার ক্রমটাই। শেষের শান্তি এসেছে এমন এক জীবনের পরে, যেখানে ছিল কিতাব আঁকড়ে ধরা, নরম মন আর মা-বাবার প্রতি সদাচার। ওই তিন দিন সাজানোর সাধ্য আমাদের কারও নেই। কিন্তু মাঝখানের এই দিনটি, আজকের দিনটি, এখনো খোলা আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "19:16": {
     "sections": [
       {

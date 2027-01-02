@@ -79541,6 +79541,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take the Qur'an in portions you can learn and live by, and let each one steady your heart before you reach for the next.",
     "lessonBn": "কুরআন ততটুকু করে নিন, যতটুকু শিখে জীবনে ধরে রাখতে পারেন। পরের অংশে যাওয়ার আগে প্রতিটি অংশকে মন মজবুত করার সময় দিন।"
+  },
+  "19:15": {
+    "reflectionEn": "Three days come to every human being, and nobody is in charge on any of them. I did not manage my own birth. I will not manage my own death. And when the graves open, I will stand where I am made to stand. On exactly those three days, Allah placed peace upon Yahya (AS). The verses before this one mention no wealth of his and no throne; they remember his tenderness, his purity and his goodness to his parents. Then comes this quiet seal over his whole life, its start, its end and its new beginning. I spend much of my strength guarding the days I think I control. What am I sending ahead for the days when only Allah's peace will hold me?",
+    "reflectionBn": "তিনটি দিন প্রতিটি মানুষের জীবনে আসে, আর তার কোনোটিই মানুষের হাতে থাকে না। নিজের জন্ম আমি নিজে সামলাইনি। নিজের মৃত্যুও সামলাতে পারব না। আর কবর যেদিন খুলে যাবে, আমাকে যেখানে দাঁড় করানো হবে সেখানেই দাঁড়াব। ঠিক এই তিন দিনেই আল্লাহ ইয়াহইয়া (আঃ)-এর উপর শান্তি রেখেছেন। আগের আয়াতগুলোতে তাঁর ধনসম্পদ বা সিংহাসনের কোনো কথা নেই। সেখানে আছে তাঁর কোমলতা, তাঁর পবিত্রতা, মা-বাবার প্রতি তাঁর ভালো আচরণ। তারপর গোটা জীবনের উপর এই নীরব সিলমোহর: শুরুতে, শেষে, আবার নতুন শুরুতে। যে দিনগুলো নিজের হাতে আছে বলে ভাবি, সেগুলো আগলে রাখতেই আমার বেশির ভাগ শক্তি যায়। আর যেদিন আল্লাহর দেওয়া শান্তি ছাড়া ধরার কিছু থাকবে না, সেদিনের জন্য আমি কী পাঠাচ্ছি?",
+    "pointsEn": [
+      "Which of the three days do I think about least, and why do I keep away from it?",
+      "If my life were summed up in a few lines, would kindness to my parents be one of them?",
+      "When I say salam to someone, do I mean safety for them, from my tongue and my hands too?",
+      "Who near me is at a helpless moment now, newly born, gravely ill or grieving, and how can I bring them some peace?",
+      "What one habit could I begin this week that I would be glad to find waiting for me on the day I am raised?"
+    ],
+    "pointsBn": [
+      "তিন দিনের কোনটির কথা আমি সবচেয়ে কম ভাবি? কেন সেটা এড়িয়ে চলি?",
+      "আমার জীবন যদি কয়েকটি লাইনে লেখা হতো, মা-বাবার প্রতি ভালো আচরণের কথা কি তাতে থাকত?",
+      "কাউকে সালাম দেওয়ার সময় আমি কি সত্যিই তার নিরাপত্তা চাই, আমার জিভ আর হাত থেকেও?",
+      "আমার কাছের কে এখন অসহায় এক সময় পার করছে: সদ্যোজাত শিশু, গুরুতর অসুস্থ কেউ, কিংবা শোকে ডুবে থাকা মানুষ? তার কাছে একটু শান্তি কীভাবে পৌঁছে দিতে পারি?",
+      "এ সপ্তাহে কোন একটি অভ্যাস শুরু করতে পারি, পুনরুত্থানের দিন যা সামনে পেলে আমি খুশি হব?"
+    ],
+    "lessonEn": "You will be helpless at your birth, your death and your rising. Live now in a way that turns to Allah, for peace on those days is His to give.",
+    "lessonBn": "জন্ম, মৃত্যু আর পুনরুত্থান, তিন সময়েই মানুষ অসহায়। এখন থেকেই আল্লাহমুখী হয়ে বাঁচুন, কারণ সেই দিনগুলোর শান্তি কেবল তাঁরই হাতে।"
   }
 };
 
