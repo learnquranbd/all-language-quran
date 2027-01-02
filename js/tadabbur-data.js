@@ -83215,6 +83215,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The straight road belongs to Allah, not to the one who whispers beside it: learn it from Him, stay on it, and live as someone who will end before Him.",
     "lessonBn": "সোজা পথ আল্লাহর, পাশে বসে যে কুমন্ত্রণা দেয় তার নয়। তাই পথটা তাঁর কাছ থেকেই শিখুন, সে পথেই থাকুন, আর এমনভাবে বাঁচুন যেন শেষে তাঁরই সামনে দাঁড়াতে হবে।"
+  },
+  "32:26": {
+    "reflectionEn": "People were passing through places whose owners were gone, and they had been told many times how it ended. Yet the verse ends by asking: do they not hear? I know how a reminder wears smooth. The first time, it stops me. By the tenth I can finish the sentence, and no longer take it in. The hearing asked for here does not depend on ears; it is letting a word in until something in me changes. Nothing here lets me judge anyone who has lost a home; another person's pain is not a verdict for me to read. The question is for me, and I still have time to answer. What have I been told again and again, and when will I let it in?",
+    "reflectionBn": "যাদের ঘর, তারা আর নেই। সেসব জায়গার ভেতর দিয়ে মানুষ যাতায়াত করত, আর শেষটা কেমন হয়েছিল, তা তাদের বহুবার বলা হয়েছে। তবু আয়াতটি শেষ হয় এই প্রশ্নে: তারা কি শোনে না? উপদেশ কীভাবে পুরোনো হয়ে যায়, আমি জানি। প্রথমবার তা আমাকে থামিয়ে দেয়। দশমবারে বাকি কথাটুকু আমি নিজেই বলে দিতে পারি, কিন্তু মনে আর নিই না। এখানে যে শোনার কথা, তা কানের ওপর নির্ভর করে না। একটা কথাকে ভেতরে আসতে দেওয়া, যতক্ষণ না আমার কিছু একটা বদলায়, সেটাই এই শোনা। যে মানুষ ঘর হারিয়েছে, তার বিচার করার কোনো সুযোগ এখানে নেই। অন্যের কষ্ট দেখে রায় দেওয়া আমার কাজ নয়। প্রশ্নটা আমার জন্য, আর জবাব দেওয়ার সময় এখনো আছে। কোন কথাটা আমাকে বারবার বলা হয়েছে, আর কবে আমি তা মনে জায়গা দেব?",
+    "pointsEn": [
+      "Which warning have I heard so many times that it no longer moves me?",
+      "Whose kind advice do I answer with 'I know' before it is finished?",
+      "When did a familiar verse last reach me as if it were new, and what was different that day?",
+      "When I hear that people have lost their homes, is my first thought to explain it or to help?",
+      "What is one thing I already know is right, and could begin today?"
+    ],
+    "pointsBn": [
+      "কোন সতর্কবাণী এতবার শুনেছি যে এখন আর তা মনে নাড়া দেয় না?",
+      "কার মমতাভরা উপদেশ শেষ হওয়ার আগেই আমি বলে দিই, 'জানি'?",
+      "চেনা কোনো আয়াত শেষ কবে নতুন করে মনে পৌঁছেছিল, আর সেদিন কী আলাদা ছিল?",
+      "মানুষ ঘর হারিয়েছে শুনলে আমার প্রথম চিন্তা কী হয়, কারণ খোঁজা, নাকি পাশে দাঁড়ানো?",
+      "কোন ভালো কাজটা ঠিক বলে জানিই, আর আজ থেকেই শুরু করতে পারি?"
+    ],
+    "lessonEn": "Do not let a warning become just something you know; hear it as meant for you, and let it change one thing while you can still change.",
+    "lessonBn": "সতর্কবাণীকে কেবল জানা একটা কথা হয়ে যেতে দেবেন না। সেটা নিজের জন্য বলা বলে শুনুন, আর বদলানোর সময় থাকতেই অন্তত একটা জিনিস বদলান।"
   }
 };
 

@@ -2691,6 +2691,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "32:26": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Denials, Two Questions",
+          "bn": "দুই অস্বীকার, দুই প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "A-wa-lam yahdi lahum: has it not been made clear to them? The passage has just spoken of Musa (AS) and his Book, of leaders who were patient, and of the Day when Allah will judge between people (32:23 to 32:25). Now it returns to those who were refusing the message. Al-Biqa'i looks back over the surah. Two sayings of the deniers were reported in it, one rejecting the Qur'an and one rejecting resurrection; the reader can find them in 32:3 and 32:10. Two questions now answer them, he says, and our verse is the first.",
+            "bn": "আওয়ালাম ইয়াহদি লাহুম: তাদের কাছে কি স্পষ্ট হয়নি? একটু আগেই কথা হচ্ছিল মূসা (আঃ) ও তাঁর কিতাব নিয়ে, সবরকারী নেতাদের নিয়ে, আর সেই দিন নিয়ে যেদিন আল্লাহ মানুষের মধ্যে ফয়সালা করবেন (৩২:২৩ থেকে ৩২:২৫)। এবার কথা ফিরে এল তাদের দিকে, যারা বার্তাটি মানছিল না। বিকাঈ গোটা সূরার দিকে ফিরে তাকান। অস্বীকারকারীদের দুটি কথা এ সূরায় এসেছে। একটিতে তারা কুরআনকে মানেনি, অন্যটিতে মানেনি পুনরুত্থানকে। পাঠক কথা দুটি পাবেন ৩২:৩ ও ৩২:১০ আয়াতে। বিকাঈ বলেন, এবার দুটি প্রশ্ন এসেছে তার জবাবে। আমাদের আয়াতটি তার প্রথমটি।"
+          },
+          {
+            "en": "Ibn 'Ashur ties the verse to 32:22, where someone is reminded of his Lord's verses and then turns away. So the guidance asked about here, he says, covers two things: the evidence that the dead will be raised, and the evidence that turning away from a reminder is punished. \"Them\" are those same guilty people, or those who were reminded. At-Tabari identifies the deniers as Quraysh, and az-Zamakhshari as the people of Makkah. None of the commentaries read here reports an occasion on which the verse came down.",
+            "bn": "ইবন আশূর আয়াতটিকে জুড়ে দেন ৩২:২২ আয়াতের সঙ্গে, যেখানে একজনকে তার রবের আয়াত দিয়ে উপদেশ দেওয়া হয়, আর সে মুখ ফিরিয়ে নেয়। তাই তাঁর মতে এখানে যে হেদায়াতের কথা জিজ্ঞেস করা হচ্ছে, তার ভেতরে দুটি জিনিস আছে: মৃতদের আবার ওঠানো হবে তার প্রমাণ, আর উপদেশ থেকে মুখ ফেরালে শাস্তি আছে তার প্রমাণ। 'তাদের' বলতে সেই অপরাধীরাই, অথবা যাদের উপদেশ দেওয়া হয়েছিল তারা। তাবারী এই অস্বীকারকারীদের কুরাইশ বলে চিহ্নিত করেন, যামাখশারী বলেন মক্কাবাসী। এখানে পড়া কোনো তাফসীরেই আয়াতটি নাযিলের আলাদা কোনো উপলক্ষের কথা নেই।"
+          },
+          {
+            "en": "Before the ruins come into view, one thing has to be said. The verse describes peoples of the past who rejected their messengers, and listeners in Makkah who were rejecting theirs. It licenses nothing against any living person or community. Nobody may use it, or this article, to call a flood, an earthquake, an illness or a war of our own time a punishment of the people it struck. If you have lived through such a day, you are not the one being accused here.",
+            "bn": "ধ্বংসস্তূপের কথায় যাওয়ার আগে একটি কথা বলে নেওয়া দরকার। আয়াতটি বলছে অতীতের সেসব জাতির কথা, যারা তাদের রাসূলদের মানেনি, আর মক্কার সেই শ্রোতাদের কথা, যারা নিজেদের রাসূলকে মানছিল না। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। আমাদের সময়ের কোনো বন্যা, ভূমিকম্প, রোগ বা যুদ্ধকে আক্রান্ত মানুষের শাস্তি বলার জন্য কেউ এ আয়াত বা এ লেখা ব্যবহার করতে পারেন না। এমন কোনো দিন যদি আপনার জীবনে এসে থাকে, এখানে অভিযোগটা আপনার বিরুদ্ধে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Small Word Brings Them Near",
+          "bn": "ছোট্ট একটি শব্দে কাছে আনা"
+        },
+        "p": [
+          {
+            "en": "Abu Hayyan sends his reader back to Ta Ha for most of what could be said here, and the reflection on 20:128 covers that ground. He stops only for what is different. There the words were qablahum, before them; here they are min qablihim, with the small word min added. There the verse closed with people of understanding; here it closes with hearing. Both closing words, he notes, are verse-endings.",
+            "bn": "এ আয়াত নিয়ে যা বলার, তার বেশির ভাগের জন্য আবু হাইয়ান পাঠককে সূরা ত্ব-হায় ফিরে যেতে বলেন। ২০:১২৮ আয়াতের আলোচনায় সে কথাগুলো আছে। তিনি থামেন কেবল অমিলের জায়গায়। সেখানে ছিল কাবলাহুম, তাদের আগে। এখানে মিন কাবলিহিম, ছোট্ট মিন শব্দটি বাড়তি। সেখানে আয়াত শেষ হয়েছিল বিবেকবানদের কথা দিয়ে, এখানে শেষ হয়েছে শোনার কথা দিয়ে। তিনি জানান, শেষের শব্দ দুটিই আয়াতের অন্ত্যমিলের অংশ।"
+          },
+          {
+            "en": "Al-Biqa'i gives min a job to do. The nearer a thing is in time or in place, he says, the more clearly it points, so the preposition is there to show how near those generations were. Nearness in place, he adds, can stand in for nearness in time, because the traces kept reminding these people and they kept going to and fro among the homes. As we understand him, a ruin beside your own road does not let its people become ancient history.",
+            "bn": "বিকাঈর চোখে মিন শব্দটির একটা কাজ আছে। তিনি বলেন, সময়ে বা জায়গায় কোনো জিনিস যত কাছের, তার ইশারা তত স্পষ্ট। সেই প্রজন্মগুলো কত কাছের, তা বোঝাতেই শব্দটি এসেছে। তিনি আরও বলেন, জায়গার নৈকট্য সময়ের নৈকট্যের কাজ করতে পারে। কারণ চিহ্নগুলো তাদের বারবার মনে করিয়ে দিত, আর তারা সেসব ঘরবাড়ির মাঝখান দিয়ে বারবার যাতায়াত করত। আমরা তাঁর কথা যেভাবে বুঝি: নিজের পথের ধারে ধ্বংসস্তূপ থাকলে তার মানুষগুলো আর দূর অতীতের কেউ থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Plain Enough to Follow",
+          "bn": "পথ চেনার মতো স্পষ্ট"
+        },
+        "p": [
+          {
+            "en": "At-Tabari relays from Ibn 'Abbas (RA) that yahdi here means to make clear. Ibn 'Ashur keeps both senses. The verb comes from guidance, he says, which is showing someone the way, and the sense of making clear has been folded into it; that is why it is followed by the letter lam in lahum. The result is a guidance that is clear and plain. In at-Tabari's words, what should have become clear is Allah's way with those who took the road of rejecting His signs, so that these people would take heed and hold back.",
+            "bn": "তাবারী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, এখানে ইয়াহদি মানে স্পষ্ট করে দেওয়া। ইবন আশূর দুটি অর্থই রাখেন। তিনি বলেন, ক্রিয়াটি হেদায়াত থেকে, অর্থাৎ পথ দেখানো। তার ভেতরেই স্পষ্ট করে দেওয়ার অর্থটি মিশে আছে, আর সে জন্যই এর পরে লাহুম শব্দে লাম অক্ষরটি এসেছে। ফলে অর্থ দাঁড়ায় এমন হেদায়াত, যা পরিষ্কার ও খোলাসা। কোন কথাটা স্পষ্ট হওয়ার ছিল? তাবারীর ভাষায়, যারা আল্লাহর নিদর্শন অস্বীকারের পথ ধরেছিল, তাদের সঙ্গে আল্লাহর যে নিয়ম চলে এসেছে সেটাই। তা জেনে এরা যেন উপদেশ নেয় আর নিজেদের সামলায়।"
+          },
+          {
+            "en": "Who does the showing? Ibn 'Atiyya reports three answers from three groups: Allah, the Messenger ﷺ, or guidance itself. As-Sam'ani has Muhammad ﷺ or the Book. Ibn 'Ashur finds it in the great number the verse mentions, and allows that it may be Allah, who made this clear to them and reminded them how earlier deniers had ended. We leave these answers side by side. What the grammarians argued over the sentence is told in the reflection on 20:128.",
+            "bn": "স্পষ্ট করে দিচ্ছেন কে? ইবন আতিয়্যা তিন দলের তিনটি উত্তর জানান: আল্লাহ, রাসূল ﷺ, অথবা হেদায়াত নিজেই। সামআনী বলেন মুহাম্মাদ ﷺ, অথবা কিতাব। ইবন আশূর উত্তর পান আয়াতে বলা সেই বিপুল সংখ্যার মধ্যে, তবে আল্লাহ হওয়ার সম্ভাবনাও রাখেন, কারণ তিনিই তাদের কাছে এটি স্পষ্ট করেছেন আর আগের অস্বীকারকারীদের পরিণতি মনে করিয়ে দিয়েছেন। উত্তরগুলো আমরা পাশাপাশি রেখে দিলাম। বাক্যটির গঠন নিয়ে ব্যাকরণবিদদের তর্ক আছে ২০:১২৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Not Just One Ruin?",
+          "bn": "একটি ধ্বংসস্তূপ কেন যথেষ্ট নয়?"
+        },
+        "p": [
+          {
+            "en": "Kam ahlakna: how many We destroyed. At-Tantawi explains that kam here means many; it is not asking for a figure. Ibn 'Ashur asks why the argument rests on the many. Generations arising and passing away, over and over, he answers, are stronger evidence than the sight of what one nation left behind. And a number like that is not grasped all at once, as a sight is. It is gathered in order, as report follows report. This is part of why, he says, the verb of guidance was chosen; it also takes in both what is seen and what is heard.",
+            "bn": "কাম আহলাকনা: কত যে ধ্বংস করেছি। তানতাবী বুঝিয়ে বলেন, কাম এখানে 'অনেক' অর্থে। সংখ্যা জানতে চাওয়া হচ্ছে না। যুক্তিটা এত 'অনেক'-এর ওপর দাঁড়াল কেন? ইবন আশূরের উত্তর: একের পর এক প্রজন্ম আসছে আর মিলিয়ে যাচ্ছে, একটিমাত্র জাতির ফেলে যাওয়া চিহ্ন দেখার চেয়ে এ অনেক জোরালো প্রমাণ। আর এমন সংখ্যা চোখের দেখার মতো এক পলকে ধরা দেয় না। খবরের পর খবর মিলিয়ে তা একটু একটু করে জমে। তাঁর মতে এখানে হেদায়াতের ক্রিয়াটি বেছে নেওয়ার এটিও এক কারণ। তা ছাড়া যা দেখা যায় আর যা শোনা যায়, দুটোই এ ক্রিয়ার ভেতরে পড়ে।"
+          },
+          {
+            "en": "He also hears two messages in this destruction. One is a warning: nations who denied their messengers met their end, and those who copy them may meet something like it. The other is less expected. Peoples perished, and these people came after them. That, he says, is a likeness of resurrection, and it brings the possibility nearer to the mind. He cites 56:60 and 56:61, where Allah is not prevented from replacing people and making them anew. We may add that those who asked in 32:10 how they could be created again were themselves newcomers on an old earth.",
+            "bn": "এই ধ্বংসের ভেতরে তিনি দুটি বার্তা পান। একটি সতর্কবাণী: যেসব জাতি রাসূলদের অস্বীকার করেছিল তাদের শেষ হয়েছে, যারা তাদের পথ ধরবে তাদেরও তেমন কিছু হতে পারে। অন্যটি সহজে মাথায় আসে না। অনেক জাতি বিলীন হলো, তারপর এরা এল। তাঁর মতে এটি পুনরুত্থানেরই এক নমুনা, যা সেই সম্ভাবনাকে মনের কাছে আনে। তিনি ৫৬:৬০ ও ৫৬:৬১ আয়াত টানেন, যেখানে মানুষকে বদলে দিতে আর নতুন করে সৃষ্টি করতে আল্লাহ অক্ষম নন। আমরা এর সঙ্গে যোগ করতে পারি: ৩২:১০ আয়াতে যারা জিজ্ঞেস করেছিল আবার কীভাবে সৃষ্টি হবে, পুরোনো এই পৃথিবীতে তারা নিজেরাও তো নবাগত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Footsteps Are These?",
+          "bn": "এই পায়ের শব্দ কাদের?"
+        },
+        "p": [
+          {
+            "en": "Yamshuna fi masakinihim: they walk in their dwellings. Who is walking? Al-Qurtubi sets out two possibilities and prefers neither; Ibn 'Atiyya does the same. In the first, the walkers are the living, who pass through the homes of the destroyed and take no lesson. Most of the commentaries read here understand it so. Az-Zamakhshari has the people of Makkah passing those homes and lands on their trading journeys, and at-Tantawi has them pass morning and evening; the reflection on 20:128 follows their route. At-Tabari names 'Ad and Thamud; al-Muyassar names the peoples of Hud, Salih and Lut (AS).",
+            "bn": "ইয়ামশূনা ফী মাসাকিনিহিম: তারা হাঁটে তাদের ঘরবাড়িতে। হাঁটছে কারা? কুরতুবী দুটি সম্ভাবনা সামনে রাখেন, কোনোটিকে এগিয়ে দেন না। ইবন আতিয়্যাও তা-ই করেন। প্রথমটিতে হাঁটছে জীবিতরা। ধ্বংস হয়ে যাওয়া মানুষের ঘরবাড়ির ভেতর দিয়ে তারা যায়, অথচ শিক্ষা নেয় না। এখানে পড়া বেশির ভাগ তাফসীর এভাবেই বোঝে। যামাখশারী বলেন, মক্কার লোকেরা ব্যবসার সফরে সেসব ঘর আর এলাকা পার হতো। তানতাবীর কথায়, পার হতো সকালে ও সন্ধ্যায়। সে পথের কথা আছে ২০:১২৮ আয়াতের আলোচনায়। তাবারী আদ ও সামূদের নাম নেন। মুয়াসসার নাম নেয় হূদ, সালিহ ও লূত (আঃ)-এর জাতির।"
+          },
+          {
+            "en": "In the second, the walkers are the destroyed themselves: We destroyed them while they were walking in their dwellings. Al-Alusi passes this on as something that has been said, and explains it as their being overtaken in heedlessness. Ash-Shawkani records both and calls the first better; that preference is his. On the second reading, as we picture it, the verse shows an ordinary day, people in their own lanes with no thought that it was the last. One reading makes the place a road for strangers. The other remembers that it was somebody's home.",
+            "bn": "দ্বিতীয়টিতে হাঁটছে ধ্বংস হয়ে যাওয়া মানুষগুলো নিজেরাই: তারা নিজেদের ঘরবাড়িতে হাঁটছিল, এমন সময় আমি তাদের ধ্বংস করেছি। আলূসী কথাটি আনেন 'বলা হয়েছে' বলে, আর এর ব্যাখ্যা দেন: গাফেল অবস্থায় তারা ধরা পড়েছিল। শাওকানী দুটিই উল্লেখ করে প্রথমটিকে বেশি ভালো বলেন। এ পছন্দ তাঁর নিজের। দ্বিতীয় অর্থ ধরলে আমাদের চোখে ভাসে সাধারণ একটা দিন। মানুষ নিজের গলিতে হাঁটছে, এটাই যে শেষ দিন, কারও মাথায় নেই। এক অর্থে জায়গাটা অচেনা পথিকের রাস্তা। অন্য অর্থে মনে পড়ে, এটা একদিন কারও ঘর ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Passing Through, Bringing Nothing Back",
+          "bn": "গেল, কিন্তু কিছু নিয়ে ফিরল না"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi calls the walking an added clarification: the homes themselves tell what became of their owners, and you walk in them and see them. Al-Biqa'i hears a reproach in it. Absorption in a passing world, he says, had kept these people from thinking about what would benefit them. So they are pictured as people who reflect only while they are walking, so tightly were they bound to what the senses can touch. As we read him, the fault is not in the journey. It is in coming home with the goods and without the lesson.",
+            "bn": "রাযীর মতে হাঁটার কথাটি এসেছে বিষয়টি আরও খুলে বলতে। ঘরগুলো নিজেরাই মালিকদের পরিণতি জানিয়ে দেয়, আর তোমরা তার ভেতরে হাঁটো, চোখে দেখো। বিকাঈ এতে তিরস্কারের সুর শোনেন। তিনি বলেন, ফুরিয়ে যাওয়া দুনিয়ায় ডুবে থাকায় এরা নিজেদের উপকারের কথা ভাবার ফুরসত পায়নি। তাই ছবিটা এমন মানুষের, যারা হাঁটার সময়টুকু ছাড়া ভাবেই না। ইন্দ্রিয়ে যা ধরা যায়, তার সঙ্গেই তারা এত শক্ত করে বাঁধা। তাঁর কথা আমরা যেভাবে বুঝি, দোষটা সফরের নয়। দোষ হলো মালপত্র নিয়ে ঘরে ফেরা, আর শিক্ষাটা পথেই ফেলে আসা।"
+          },
+          {
+            "en": "Ibn Kathir describes what met them there. They walk through the homes of earlier deniers and see no one of those who used to live in them and fill them with life. He sets other verses beside this one: 7:92, as though they had never lived there; 27:52, those houses of theirs, empty; 22:45 and 22:46, with a well left unused. And he quotes 19:98, which asks whether you perceive a single one of them, or hear from them a whisper. Yet our verse is about to ask the visitors whether they hear.",
+            "bn": "সেখানে তারা কী দেখত, ইবন কাসীর তার ছবি আঁকেন। আগের অস্বীকারকারীদের ঘরের ভেতর দিয়ে তারা হাঁটে, অথচ যারা সেখানে থাকত, ঘরগুলো আবাদ রাখত, তাদের একজনকেও দেখে না। পাশে তিনি আরও কয়েকটি আয়াত রাখেন। ৭:৯২, যেন তারা সেখানে কখনো থাকেইনি। ২৭:৫২, ওই তো তাদের খালি ঘরবাড়ি। ২২:৪৫ ও ২২:৪৬, যেখানে আছে এক পরিত্যক্ত কুয়া। আর আনেন ১৯:৯৮, যা জিজ্ঞেস করে: তাদের একজনকেও কি টের পান, কিংবা শোনেন তাদের ক্ষীণ কোনো শব্দ? অথচ আমাদের আয়াত এখনই পথিকদের জিজ্ঞেস করবে, তারা শোনে কি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why It Ends With Hearing",
+          "bn": "শেষে শোনার কথা কেন"
+        },
+        "p": [
+          {
+            "en": "After so much walking and looking, a reader might expect: do they not see? The verse says a-fa-la yasma'un, do they not hear? Abu Hayyan gives a reason: this verse points to things heard, the next to things seen. Ibn Kathir supplies what there is to hear: news of those who went before, and how things ended for them. Ibn 'Ashur says that what is handed down about those nations, their changes of fortune and the loss of their strength and comfort, is the stronger evidence and admonition for them. The present tense, he adds, shows they were hearing such reports again and again, so the rebuke lands harder.",
+            "bn": "এত হাঁটা, এত দেখার পর পাঠক হয়তো ভাববেন প্রশ্নটা হবে: তারা কি দেখে না? আয়াত বলছে আফালা ইয়াসমাঊন, তারা কি শোনে না? আবু হাইয়ান কারণ জানান: এ আয়াত যা সামনে আনে তা শোনার জিনিস, আর পরের আয়াত যা সামনে আনে তা দেখার। শোনার জিনিসটা কী, ইবন কাসীর তা বলে দেন: আগে যারা চলে গেছে তাদের খবর, আর তাদের পরিণতি। ইবন আশূর বলেন, সেসব জাতির যে কথা মুখে মুখে চলে এসেছে, তাদের অবস্থার ওঠানামা, শক্তি ও আরাম হারানো, এদের জন্য সেটাই বেশি জোরালো প্রমাণ ও উপদেশ। তিনি আরও বলেন, ক্রিয়াটি বর্তমান কালের। তার মানে এসব খবর তারা শুনেই চলেছে, বারবার। তিরস্কারটা তাই আরও জোরে বাজে।"
+          },
+          {
+            "en": "Al-Biqa'i calls hearing the greatest pillar, and finds signs of both kinds here: seen in the homes and the traces, heard in the reports. Ar-Razi says hearing is named because these people could not work the matter out for themselves, and did not reach even the rank of a learner who hears a thing and understands it. What hearing is meant? As-Sam'ani says acceptance. Abu as-Su'ud says reflecting and taking warning. As-Sa'di says taking the verses in and benefiting from them. None of this, as we read it, depends on the ear or on quickness of mind. A deaf reader can have all of it.",
+            "bn": "বিকাঈ শোনাকে বলেন সবচেয়ে বড় স্তম্ভ। দুই রকম নিদর্শনই তিনি এখানে পান: ঘরবাড়ি আর চিহ্নে যা দেখা যায়, আর খবরে যা শোনা যায়। রাযী বলেন, শোনার কথা এসেছে কারণ এরা নিজের বুদ্ধিতে ব্যাপারটা বের করতে পারেনি। এমনকি যে ছাত্র শুনে বুঝে নেয়, তার স্তরেও তারা পৌঁছায়নি। এ কেমন শোনা? সামআনী বলেন, মেনে নেওয়ার শোনা। আবুস সুঊদ বলেন, ভেবে দেখা ও উপদেশ নেওয়ার শোনা। সা'দী বলেন, আয়াতগুলো মনে ধারণ করা আর তা থেকে উপকার নেওয়া। আমরা যেভাবে বুঝি, এর কোনোটাই কানের ওপর বা বুদ্ধির ধারের ওপর নির্ভর করে না। যিনি কানে শোনেন না, তিনিও এর পুরোটা পেতে পারেন।"
+          },
+          {
+            "en": "There is an echo inside the surah; the commentaries read here do not point it out, so take it as our own observation. In 32:12 the guilty hang their heads before their Lord, say that they have seen and heard, and ask to be sent back. Here the living are asked, do they not hear, and in 32:27, do they not see; the reflection on 32:27 sets those two questions side by side. What is confessed too late in that scene can still be done in this one. At-Tantawi reads our closing question as an urging to listen and to turn from falsehood to truth in time.",
+            "bn": "সূরার ভেতরেই একটা প্রতিধ্বনি আছে। এখানে পড়া তাফসীরগুলো সেটি ধরিয়ে দেয় না, তাই একে আমাদের নিজেদের পর্যবেক্ষণ হিসেবে নিন। ৩২:১২ আয়াতে অপরাধীরা রবের সামনে মাথা নিচু করে বলে, তারা দেখেছে ও শুনেছে, এবার তাদের ফেরত পাঠানো হোক। এখানে জীবিতদের জিজ্ঞেস করা হচ্ছে, তারা কি শোনে না; আর ৩২:২৭ আয়াতে, তারা কি দেখে না। ৩২:২৭ আয়াতের আলোচনায় এ দুটি প্রশ্ন পাশাপাশি রাখা আছে। ওই দৃশ্যে যে স্বীকারোক্তি আসে সময় ফুরানোর পর, এখানে সে কাজ এখনো করা যায়। তানতাবী শেষের প্রশ্নটিকে পড়েন তাগিদ হিসেবে: শোনো, আর সময় থাকতে বাতিল ছেড়ে হকের দিকে ফেরো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Empty Homes Establish",
+          "bn": "খালি ঘরগুলো যা প্রমাণ করে"
+        },
+        "p": [
+          {
+            "en": "Inna fi dhalika la-ayat: in that are signs. In what? Abu as-Su'ud allows two answers, the many destructions or the dwellings, and calls the signs great in themselves and many in number. As-Sa'di lists what they prove: that the messengers told the truth, that associating others with Allah is false, that whoever does as those people did is dealt with as they were, and that Allah repays His servants and will raise them. Ibn Kathir counts among the signs the rescue of those who believed. None of these commentaries attaches a hadith to the verse.",
+            "bn": "ইন্না ফী যালিকা লাআয়াত: নিশ্চয়ই তাতে নিদর্শন আছে। কিসে? আবুস সুঊদ দুটি উত্তরের সুযোগ রাখেন, এত জাতির ধ্বংস, অথবা তাদের ঘরবাড়ি। নিদর্শনগুলোকে তিনি বলেন নিজ গুণে বিরাট, সংখ্যায়ও অনেক। এগুলো কী প্রমাণ করে, সা'দী তার তালিকা দেন: রাসূলরা সত্য বলেছেন, আল্লাহর সঙ্গে শরীক করা বাতিল, যে তাদের মতো কাজ করে তার সঙ্গেও তেমনই করা হয়, আর আল্লাহ বান্দাদের প্রতিদান দেবেন ও আবার ওঠাবেন। যারা ঈমান এনেছিল তাদের বেঁচে যাওয়াকেও ইবন কাসীর এসব নিদর্শনের মধ্যে গোনেন। এসব তাফসীরের কোনোটিই আয়াতটির সঙ্গে কোনো হাদীস জুড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question, Not a Stone",
+          "bn": "এ প্রশ্ন, ছোড়ার পাথর নয়"
+        },
+        "p": [
+          {
+            "en": "What was said at the beginning belongs here too. When a disaster empties a street, we have no knowledge that lets us call its people one of these generations or explain their loss as a punishment. If it is your own home that is gone, or the people who filled it, this verse is not a verdict on you, and your grief is not the heedlessness it speaks of. What people in ruins are owed is help and prayer. The question at the end is for each listener to answer about himself or herself.",
+            "bn": "শুরুতে যে কথাটি বলা হয়েছে, এখানেও তা মনে রাখতে হবে। কোনো দুর্যোগে একটা পাড়া খালি হয়ে গেলে সেখানকার মানুষকে এসব প্রজন্মের একটি বলার, বা তাদের ক্ষতিকে শাস্তি বলে ব্যাখ্যা করার মতো জ্ঞান আমাদের নেই। হারানো ঘরটা যদি আপনার নিজের হয়, কিংবা হারিয়ে থাকেন সে ঘরের মানুষগুলোকে, তবে এ আয়াত আপনার বিরুদ্ধে কোনো রায় নয়। এ আয়াত যে গাফলতির কথা বলে, আপনার শোক তা নয়। বিপন্ন মানুষের পাওনা হলো সাহায্য আর দোয়া। শেষের প্রশ্নটির জবাব প্রত্যেক শ্রোতা দেবেন নিজের ব্যাপারে।"
+          },
+          {
+            "en": "What follows is our own application of Ibn 'Ashur's remark about repeated hearing. A reminder given often enough becomes one we can finish for the speaker, and then we may stop receiving it. This week, choose one: a verse you have long known by heart, or a kind word of advice from someone who wishes you well. Read it slowly, or listen to it, or have it signed to you, as though it had come for the first time and come to you. Then do one small thing it asks. The question in this verse was put to people who still had time to answer. So do you.",
+            "bn": "বারবার শোনা নিয়ে ইবন আশূরের কথাটি নিজেদের জীবনে মিলিয়ে দেখা যায়। এ প্রয়োগ আমাদের, তাঁর নয়। একই উপদেশ বহুবার পেলে বক্তার বাকি কথাটুকু আমরাই বলে দিতে পারি, আর তখন থেকে হয়তো তা আর মনে নিই না। এ সপ্তাহে তেমন একটি উপদেশ বেছে নিন: বহুদিনের মুখস্থ কোনো আয়াত, কিংবা আপনার ভালো চান এমন কারও মমতার একটি কথা। ধীরে পড়ুন, বা শুনুন, বা কাউকে ইশারা ভাষায় বুঝিয়ে দিতে বলুন, যেন তা প্রথমবার এসেছে, আর এসেছে আপনারই কাছে। তারপর তা যা চায়, তার ছোট একটি কাজ করুন। এ আয়াতের প্রশ্নটি করা হয়েছিল এমন মানুষদের, যাদের তখনো জবাব দেওয়ার সময় ছিল। সে সময় আপনারও আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "32:27": {
     "sections": [
       {
