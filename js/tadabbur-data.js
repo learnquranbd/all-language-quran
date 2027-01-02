@@ -83395,6 +83395,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Think of where you will finally live as seriously as you think of where you live now: ask Allah to keep you from the worst home, and turn towards the best one.",
     "lessonBn": "এখনকার ঠিকানা নিয়ে যতটা ভাবেন, শেষ ঠিকানা নিয়েও ততটাই ভাবুন: সবচেয়ে মন্দ বাড়ি থেকে আল্লাহর কাছে আশ্রয় চান, আর সবচেয়ে ভালো বাড়ির দিকে ফিরুন।"
+  },
+  "35:36": {
+    "reflectionEn": "The people of the Garden have just finished speaking: no tiredness touches us here. Then the page turns. For those who disbelieve there is the fire of Hell, where no death is decreed to end it and nothing of it is made lighter. The verse closes on one word, kafur, heard by some as a person deep in disbelief, by others as one who denies the favours of his Lord. I have no right to hang that word on anyone. I can only ask where it brushes against me: the meal I ate without a thought, the relief I was given and never named. Here, ease can still come and a heart can still turn. What will I do with an evening in which both are possible?",
+    "reflectionBn": "জান্নাতের মানুষেরা এইমাত্র কথা শেষ করলেন: এখানে কোনো ক্লান্তি আমাদের ছোঁয় না। তারপরই দৃশ্য বদলে যায়। যারা কুফরি করেছে তাদের জন্য জাহান্নামের আগুন। সেখানে এমন কোনো মৃত্যুর ফয়সালা নেই যা এর ইতি টানবে, আর এর কিছুই হালকা করা হয় না। আয়াত শেষ হয় একটা শব্দে, কাফূর। কেউ এ শব্দে পেয়েছেন কুফরিতে ডুবে থাকা মানুষকে, কেউ পেয়েছেন তাকে, যে তার রবের নিয়ামত অস্বীকার করে। এ শব্দ কারও গায়ে সেঁটে দেওয়ার অধিকার আমার নেই। আমি শুধু দেখতে পারি, কথাটা আমাকে কোথায় ছুঁয়ে যায়: যে খাবার খেয়েছি কিছু না ভেবেই, যে স্বস্তি পেয়েছি অথচ কখনো মুখে আনিনি। এখানে এখনো স্বস্তি আসতে পারে, মনও ফিরতে পারে। যে সন্ধ্যায় দুটোই সম্ভব, সে সন্ধ্যা আমি কীভাবে কাটাব?",
+    "pointsEn": [
+      "Which favour did I use today without once thinking of who gave it?",
+      "When did something heavy last become lighter for me, and did I thank Allah for it?",
+      "Is there someone about whose end I have passed a verdict that was never mine to pass?",
+      "What would I most regret leaving unchanged, and what part of it can I begin on tonight?",
+      "Who near me is in pain and needs my company more than my explanations?"
+    ],
+    "pointsBn": [
+      "আজ কোন নিয়ামতটা কাজে লাগিয়েছি, অথচ কে দিয়েছেন তা একবারও ভাবিনি?",
+      "শেষ কবে আমার কোনো ভারী বোঝা হালকা হয়েছিল, আর সেজন্য কি আল্লাহর শুকরিয়া আদায় করেছি?",
+      "এমন কেউ কি আছে, যার শেষ পরিণতি নিয়ে আমি রায় দিয়ে বসেছি, যে রায় দেওয়ার অধিকার আমার ছিলই না?",
+      "কোন জিনিসটা না বদলে গেলে আমার সবচেয়ে বেশি আফসোস হবে, আর তার কোন অংশটা আজ রাতেই শুরু করা যায়?",
+      "আমার কাছের কে কষ্টে আছে, যার এখন আমার ব্যাখ্যার চেয়ে আমার সঙ্গটা বেশি দরকার?"
+    ],
+    "lessonEn": "Thanks and return are open to you in this life: name the favours you have been given, turn back to Allah while you can, and leave the verdict on others to Him.",
+    "lessonBn": "শুকরিয়া আর ফিরে আসার পথ এ জীবনে খোলা। পাওয়া নিয়ামতগুলোর নাম নিন, সময় থাকতে আল্লাহর দিকে ফিরুন, আর অন্যের ব্যাপারে রায় দেওয়ার ভার তাঁর হাতেই ছেড়ে দিন।"
   }
 };
 

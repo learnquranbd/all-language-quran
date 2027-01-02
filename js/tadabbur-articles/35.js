@@ -3303,6 +3303,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "35:36": {
+    "sections": [
+      {
+        "h": {
+          "en": "Facing the Heirs of the Book",
+          "bn": "কিতাবের ওয়ারিসদের মুখোমুখি"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhina kafaru lahum naru jahannam: and those who disbelieve, for them is the fire of Hell. The verse comes straight after the people of the Garden have finished speaking. Ibn Kathir marks the turn: having told of the happy, Allah begins to tell where the wretched end. To what does the opening 'and' join it? Ar-Razi reaches back to 35:29, those who recite the Book of Allah. Ibn 'Ashur joins it to 35:33, the gardens of lasting residence.",
+            "bn": "ওয়াল্লাযীনা কাফারূ লাহুম নারু জাহান্নাম: আর যারা কুফরি করেছে, তাদের জন্য জাহান্নামের আগুন। আয়াতটি আসে জান্নাতবাসীদের কথা শেষ হওয়ার ঠিক পরেই। মোড়টা ধরিয়ে দেন ইবন কাসীর: সৌভাগ্যবানদের কথা বলার পর আল্লাহ জানাতে শুরু করলেন হতভাগাদের শেষ কোথায়। শুরুর 'আর' একে কিসের সঙ্গে জোড়ে? রাযী ফিরে যান ৩৫:২৯ আয়াতে, যারা আল্লাহর কিতাব তিলাওয়াত করে তাদের কাছে। ইবন আশূর জোড়েন ৩৫:৩৩ আয়াতের সঙ্গে, যেখানে স্থায়ী বসবাসের বাগানের কথা।"
+          },
+          {
+            "en": "That placing matters for a dispute in this surah. 35:32 divides the heirs of the Book into one who wrongs himself, one who keeps to the middle and one who races ahead, and the commentators differ over whether all three enter the Garden. The reflection there sets out the sides. For Ibn 'Ashur, setting the disbelievers opposite the three adds to our certainty that they are kinds of believers. Ibn 'Atiyya says it supports those who place all three in the Garden, and Abu Hayyan says it points to that. We report their argument and choose no side.",
+            "bn": "এ সূরার ভেতরের একটা মতভেদে আয়াতটির এই অবস্থান কাজে লাগে। ৩৫:৩২ আয়াত কিতাবের ওয়ারিসদের ভাগ করেছে তিন দলে: নিজের উপর জুলুমকারী, মাঝামাঝি পথের মানুষ আর নেক কাজে এগিয়ে থাকা মানুষ। তিন দলই জান্নাতে যাবে কি না, তা নিয়ে তাফসীরকারেরা একমত নন। পক্ষগুলো সাজানো আছে ওই আয়াতের আলোচনায়। ইবন আশূরের মতে, ওই তিন দলের বিপরীতে কাফিরদের কথা আসায় আমাদের এই বিশ্বাস আরও পোক্ত হয় যে তিনটিই মুমিনদের দল। ইবন আতিয়্যা বলেন, যাঁরা তিন দলকেই জান্নাতে রাখেন, এতে তাঁদের মত জোর পায়। আবু হাইয়ান বলেন, আয়াতটি সেদিকেই ইঙ্গিত করে। আমরা তাঁদের যুক্তিটা শুধু জানালাম, কোনো পক্ষ নিলাম না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why It Says For Them",
+          "bn": "'তাদের জন্য' বলা কেন"
+        },
+        "p": [
+          {
+            "en": "Who are they? At-Tabari says: those who disbelieved in Allah and His Messenger, and they stay in that fire always, with no share in the Garden or its delight. As-Sa'di describes what they did: they denied the signs their messengers brought them and rejected the meeting with their Lord. Al-Biqa'i hears the sense of covering in the verb: they veiled the suns of the signs to which their own minds had pointed. The verse describes those who disbelieved and their recompense in the next life. It licenses nothing against any living person or community, and it marks nobody now alive as belonging to the Fire.",
+            "bn": "তারা কারা? তাবারী বলেন, যারা আল্লাহ ও তাঁর রাসূলকে অস্বীকার করেছে। তারা সে আগুনে সব সময় থাকবে, জান্নাত ও তার নিয়ামতে তাদের কোনো ভাগ নেই। সা'দী বলেন তারা কী করেছিল: রাসূলগণ যে নিদর্শন এনেছিলেন তা তারা অস্বীকার করেছে, রবের সঙ্গে সাক্ষাৎ হবে এ কথাও মানেনি। বিকাঈ ক্রিয়াটির ভেতরে ঢেকে রাখার অর্থ শোনেন: নিদর্শনের যে সূর্যগুলোর দিকে তাদের নিজেদের বুদ্ধিই পথ দেখিয়েছিল, সেগুলো তারা ঢেকে দিয়েছে। যারা কুফরি করেছে, আখিরাতে তাদের প্রতিফল কী, আয়াতটি শুধু তারই বর্ণনা দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এখন বেঁচে আছে এমন কাউকে এটি জাহান্নামের লোক বলে চিহ্নিতও করে না।"
+          },
+          {
+            "en": "Ibn 'Ashur stops on lahum, for them. He calls its lam the lam of entitlement: it shows that this fire was made ready as the recompense of their deeds, and he cites 2:24 and 3:131, where the Fire is said to be prepared for the disbelievers. From this he reasons about believers who may be punished for their sins: either theirs is a different fire, or this fire was prepared for the disbelievers, and such believers are brought into it for evil deeds of a kind that belongs to disbelievers. That is his own inference; the verse does not say it.",
+            "bn": "ইবন আশূর থামেন লাহুম, অর্থাৎ 'তাদের জন্য' শব্দে। এর লাম হরফটিকে তিনি বলেন প্রাপ্য বোঝানোর লাম। এতে বোঝা যায়, আগুনটি তৈরি রাখা হয়েছে তাদের কাজের প্রতিফল হিসেবে। তিনি আনেন ২:২৪ ও ৩:১৩১ আয়াত, যেখানে বলা হয়েছে আগুন প্রস্তুত রাখা হয়েছে কাফিরদের জন্য। এখান থেকে তিনি সেই মুমিনদের কথা ভাবেন, গুনাহের জন্য যাদের শাস্তি হতে পারে: হয় তাদের আগুন আলাদা, নয়তো এ আগুন কাফিরদের জন্যই তৈরি, আর তাদের সেখানে ঢোকানো হয় এমন মন্দ কাজের জন্য, যা আসলে কাফিরদেরই কাজ। এটি তাঁর নিজের অনুমান, আয়াতে এ কথা বলা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Decree That Does Not Come",
+          "bn": "যে ফয়সালা আসে না"
+        },
+        "p": [
+          {
+            "en": "La yuqda 'alayhim fa-yamutu: it is not decreed for them, so that they might die. Al-Baghawi offers two senses. They are not destroyed; the same phrase stands in 28:15, where a blow from Musa (AS), not meant to kill, ended a man's life. Or, as it is also said, death is not decreed for them, as in the plea of 43:77. Abu as-Su'ud and al-Baydawi write that no second death is decreed. Tantawi explains: they died once already, when their terms in the world ran out.",
+            "bn": "লা ইউকদা আলাইহিম ফাইয়ামূতূ: তাদের ব্যাপারে এমন ফয়সালা হবে না যে তারা মরে যাবে। বাগাভী দুটি অর্থ দেন। এক, তাদের শেষ করে দেওয়া হবে না। একই শব্দবন্ধ আছে ২৮:১৫ আয়াতে, যেখানে মূসা (আঃ)-এর একটি ঘুষিতে এক লোকের প্রাণ যায়, যদিও মেরে ফেলার ইচ্ছা তাঁর ছিল না। দুই, আরেকটি কথাও বলা হয়েছে: তাদের জন্য মৃত্যুর ফয়সালা হবে না, যেমন ৪৩:৭৭ আয়াতের আবেদনে। আবুস সুঊদ ও বায়যাবী লেখেন, দ্বিতীয় কোনো মৃত্যুর ফয়সালা হবে না। তানতাবী বুঝিয়ে বলেন, দুনিয়ায় মেয়াদ ফুরালে তারা একবার তো মরেছেই।"
+          },
+          {
+            "en": "Ibn 'Ashur keeps both senses open. Qada', he says, is in its first meaning a judgement, so the words may mean that Allah does not ordain their death. The verb is also used for causing death, and then what is denied is the real death, at which feeling stops. On fa-yamutu, so that they die, al-Alusi reasons: there is no ruling of death, so how could there be a dying?",
+            "bn": "ইবন আশূর দুটি অর্থই খোলা রাখেন। তিনি বলেন, কাদা শব্দের আসল অর্থ হুকুম বা রায়। তাই কথাটির মানে হতে পারে, আল্লাহ তাদের মৃত্যু নির্ধারণ করেন না। আবার ক্রিয়াটি মৃত্যু ঘটানো অর্থেও চলে। তখন যা নাকচ হচ্ছে তা হলো আসল মৃত্যু, যাতে অনুভূতি থেমে যায়। ফাইয়ামূতূ, অর্থাৎ 'যাতে তারা মরে', কথাটিতে আলূসীর যুক্তি: মৃত্যুর হুকুমই যখন নেই, তখন মরা হবে কী করে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Here Praises Dying",
+          "bn": "মৃত্যুর গুণগান এখানে নেই"
+        },
+        "p": [
+          {
+            "en": "Why say that they do not die? Several commentators answer that death would have brought them rest. At-Tabari relays it, through Qatada, from Abu as-Sawda', who calls the people of the Fire masakin, poor wretches, which we hear as a word of pity. Ibn Kathir says that in that state they see their own death as a rest, but there is no way to it. He sets 20:74 and 43:77 beside the verse. He cites the opening, and at-Tabari more, of a hadith of Abu Sa'id (RA) in Muslim (185), on the Fire's own people and on others who are brought out of it. The reflection on 20:74 quotes it.",
+            "bn": "তারা মরবে না, এ কথা বলা কেন? কয়েকজন তাফসীরকারের জবাব, মরতে পারলে তারা আরাম পেত। তাবারী কথাটা কাতাদার মাধ্যমে আবুস সাওদা থেকে বর্ণনা করেন। তিনি জাহান্নামবাসীদের বলেন মাসাকীন, বেচারা, আমাদের কানে শব্দটিতে মায়া আছে। ইবন কাসীর বলেন, সে অবস্থায় তারা নিজেদের মৃত্যুকে আরাম মনে করবে, কিন্তু তার কোনো পথ নেই। পাশে তিনি রাখেন ২০:৭৪ ও ৪৩:৭৭ আয়াত। আবু সাঈদ (রাঃ)-এর একটি হাদীস মুসলিম সংকলন করেছেন (১৮৫)। ইবন কাসীর তার শুরুটুকু আনেন, তাবারী আনেন আরও বেশি। তাতে আছে জাহান্নামের আসল বাসিন্দাদের কথা, আর অন্যদের কথা, যাদের সেখান থেকে বের করে আনা হবে। হাদীসটির ভাষা আছে ২০:৭৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "All of that is said of the Fire and its people in the next life. None of it is said of anyone in pain in this world. When a commentator calls death a rest, he is explaining what these words deny; he is not offering death to the living, and neither does this article. If this is hard for you to read today, you can stop here and talk to someone you trust. The end of the section 'Hardship Here Can Open' is written for you.",
+            "bn": "এসব কথাই আখিরাতের জাহান্নাম আর তার বাসিন্দাদের নিয়ে। এ দুনিয়ায় কষ্টে থাকা কোনো মানুষকে নিয়ে এর একটিও বলা হয়নি। কোনো তাফসীরকার যখন মৃত্যুকে আরাম বলেন, তিনি শুধু বোঝান এ কথায় কী নাকচ করা হয়েছে। জীবিত কাউকে তিনি মৃত্যুর দিকে ডাকেন না, এ লেখাও ডাকে না। আজ যদি এসব পড়তে আপনার কষ্ট হয়, এখানেই থামতে পারেন, বিশ্বাস করেন এমন কারও সঙ্গে কথা বলতে পারেন। 'এখানকার কষ্টে পথ খোলে' অংশের শেষ কথাগুলো আপনার জন্যই লেখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Ended Nor Slackened",
+          "bn": "থামাও নেই, ঢিলেও নেই"
+        },
+        "p": [
+          {
+            "en": "Wa-la yukhaffafu 'anhum min 'adhabiha: nor is any of its torment lightened for them. Ar-Razi admires the order of the two denials. A punishment might stop, or it might slacken. The verse first says that it does not stop, not even by the strongest of causes, which is death, and then that it does not slacken. As-Sa'di says its severity continues upon them at every moment. At-Tabari ties the clauses together more closely: it is not lightened by their being made to die, for that would have lightened it.",
+            "bn": "ওয়ালা ইউখাফফাফু আনহুম মিন আযাবিহা: এর আযাবের কিছুই তাদের থেকে হালকা করা হবে না। দুটি না-এর ক্রম রাযীর ভালো লাগে। শাস্তি থেমে যেতে পারে, আবার ঢিলেও হতে পারে। আয়াত আগে জানায়, এ শাস্তি থামে না, থামার সবচেয়ে জোরালো কারণ যে মৃত্যু, তা দিয়েও না। তারপর জানায়, তা ঢিলেও হয় না। সা'দী বলেন, এর তীব্রতা প্রতিটি মুহূর্তে তাদের উপর চলতে থাকে। তাবারী বাক্য দুটিকে আরও কাছাকাছি বাঁধেন: মৃত্যু দিয়ে তাদের আযাব হালকা করা হবে না, কারণ মৃত্যু হলে তা হালকা হয়ে যেত।"
+          },
+          {
+            "en": "The words la yukhaffafu 'anhum, it is not lightened for them, stand in five verses: 2:86, 2:162, 3:88, 16:85 and here. Only in our verse are they followed by min 'adhabiha, of its torment. The count is this article's own. Al-Biqa'i remarks on the addition, saying that it drives the denial deeper. Ibn 'Ashur looks at the small pronoun in it. 'Its' goes back to Jahannam, he says, so that it takes in what is reported of punishment by fire and also by zamharir, which is extreme cold.",
+            "bn": "লা ইউখাফফাফু আনহুম, 'তাদের থেকে হালকা করা হবে না', কথাটি আছে পাঁচটি আয়াতে: ২:৮৬, ২:১৬২, ৩:৮৮, ১৬:৮৫ আর এই আয়াতে। এর পরে মিন আযাবিহা, 'এর আযাবের কিছুই', এসেছে শুধু এখানে। গোনাটা এ লেখার নিজের। বাড়তি এই অংশটুকু বিকাঈর চোখে পড়ে। তিনি বলেন, এতে না বলাটা আরও গভীরে পৌঁছায়। ইবন আশূর তাকান এর ভেতরের ছোট্ট সর্বনামের দিকে। তাঁর মতে 'এর' বলতে জাহান্নাম বোঝানো হয়েছে। ফলে আগুনের শাস্তি নিয়ে যা বর্ণিত হয়েছে তা যেমন এতে আসে, তেমনি আসে যামহারীরের, মানে প্রচণ্ড ঠান্ডার শাস্তিও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "But Does It Not Subside?",
+          "bn": "কিন্তু আগুন তো স্তিমিত হয়?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari lets a questioner speak. How can it be said that nothing is lightened, when 17:97 says that each time it subsides, We increase them in blazing fire? His answer is brief: this kind of torment is not lightened for them. Ibn 'Atiyya gives the same answer with a reason. The kind is not lightened, he says, while within the kind there is room for the fire to sink or to be made to blaze. What subsiding means there is told in the reflection on 17:97.",
+            "bn": "তাবারী একজন প্রশ্নকারীকে কথা বলতে দেন। কিছুই হালকা করা হবে না, এ কথা কীভাবে বলা যায়, যখন ১৭:৯৭ আয়াতে আছে, যতবার আগুন স্তিমিত হবে, ততবার তাদের জন্য তা আরও জ্বালিয়ে দেওয়া হবে? তাঁর জবাব ছোট: এই ধরনের আযাব তাদের থেকে হালকা করা হবে না। ইবন আতিয়্যা একই জবাব দেন কারণসহ। হালকা হয় না আযাবের ধরনটা, আর সে ধরনের ভেতরে আগুনের স্তিমিত হওয়া বা জ্বলে ওঠা দুটোরই জায়গা আছে। স্তিমিত হওয়া বলতে কী বোঝায়, তা আছে ১৭:৯৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Alusi adds that what is meant is the lasting of the punishment, so the verse does not clash with reports of punishment by cold. Ar-Razi notices something the verse leaves out. About the punished, it is content to say that their torment does not decrease; it does not say, We increase it. About the rewarded, increase was mentioned: He gives them more from His bounty. He gives no reference; in this surah those words are in 35:30. His remark is about this verse; 17:97 and 78:30 do speak of an increase in punishment.",
+            "bn": "আলূসী যোগ করেন, এখানে উদ্দেশ্য আযাবের স্থায়িত্ব। তাই ঠান্ডা দিয়ে শাস্তির যে বর্ণনা আছে, তার সঙ্গে এ আয়াতের বিরোধ নেই। আয়াতে যা বলা হয়নি, রাযী তা খেয়াল করেন। শাস্তি পাওয়া মানুষদের বেলায় এটুকু বলেই থামা হয়েছে যে তাদের আযাব কমবে না, 'আমি তা বাড়িয়ে দিই' বলা হয়নি। অথচ পুরস্কার পাওয়া মানুষদের বেলায় বাড়ানোর কথা এসেছে: তিনি নিজ অনুগ্রহে তাদের আরও দেন। কোন আয়াতের কথা, তা তিনি বলেননি, তবে এ সূরায় কথাটি আছে ৩৫:৩০ আয়াতে। তাঁর মন্তব্য শুধু এ আয়াত নিয়ে; ১৭:৯৭ ও ৭৮:৩০ আয়াতে আযাব বাড়ানোর কথা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hardship Here Can Open",
+          "bn": "এখানকার কষ্টে পথ খোলে"
+        },
+        "p": [
+          {
+            "en": "Two commentators set the verse against the life we know. Ar-Razi says that a torment in this world, if it goes on long enough, kills; and if it does not kill, the body grows used to it and stops feeling it. The punishment of the next life does neither: it stays severe at every time. Al-Biqa'i turns to the second clause. The hardships of this world open up, he writes, even when their time is long, and so Allah says of that other punishment that it is not lightened.",
+            "bn": "দুজন তাফসীরকার আয়াতটি বোঝান আমাদের চেনা জীবনের পাশে রেখে। রাযী বলেন, দুনিয়ার শাস্তি অনেক দিন চললে মানুষকে মেরে ফেলে। আর মেরে না ফেললে শরীর তাতে অভ্যস্ত হয়ে যায়, তখন আর টের পায় না। আখিরাতের শাস্তিতে এর কোনোটিই হয় না, সব সময় তা কঠিনই থাকে। বিকাঈ তাকান দ্বিতীয় কথাটির দিকে। তিনি লেখেন, দুনিয়ার বিপদ যত লম্বাই হোক, একসময় তা কেটে যায়। তাই আল্লাহ ওই শাস্তির ব্যাপারে জানিয়ে দিলেন, তা হালকা করা হবে না।"
+          },
+          {
+            "en": "Ar-Razi is drawing a contrast, not measuring anyone's illness. Many who live with long pain know that it does not always grow dull, and nothing here calls their pain small. Nor does anything here liken it to that punishment, or make it a sign of Allah's anger. The verse speaks of the next life and gives no reason why anyone is ill, poor or grieving. What follows is our own reflection. Each easing here is a gift: an hour of sleep, a medicine that works, a friend who stays. It is right to look for such relief, and to ask others for it.",
+            "bn": "রাযী এখানে দুই জীবনের তফাত দেখাচ্ছেন, কারও অসুখ মাপছেন না। দীর্ঘদিন ব্যথা নিয়ে বাঁচা অনেকেই জানেন, ব্যথা সব সময় ভোঁতা হয়ে আসে না। এখানে কেউ তাঁদের ব্যথাকে ছোট বলছে না। সে ব্যথাকে ওই শাস্তির সঙ্গে তুলনাও করা হচ্ছে না, আল্লাহর রাগের চিহ্নও বলা হচ্ছে না। আয়াতটি আখিরাতের কথা বলে; কেউ কেন অসুস্থ, গরিব বা শোকে কাতর, তার কারণ এতে নেই। এর পরের কথাটা আমাদের নিজেদের ভাবনা। এখানকার প্রতিটি স্বস্তি একেকটা উপহার: এক ঘণ্টার ঘুম, কাজে লাগা একটা ওষুধ, পাশে থেকে যাওয়া এক বন্ধু। এমন স্বস্তি খোঁজা ঠিক কাজ, অন্যের কাছে চাওয়াও।"
+          },
+          {
+            "en": "If thoughts of ending your life come to you, please do not stay alone with them. This verse is not about you, and having such thoughts is no verdict on you or on your faith. Tell someone you trust now, in plain words. Contact a doctor, your local emergency service or a helpline, and ask someone to stay with you until you feel safe. You deserve that care. Pain this heavy can ease, even when that is hard to believe. Allah's mercy embraces all things (7:156), and there is room in it for you.",
+            "bn": "নিজের জীবন শেষ করার চিন্তা যদি আপনার মনে আসে, দয়া করে তা নিয়ে একা থাকবেন না। এ আয়াত আপনাকে নিয়ে নয়, আর এমন চিন্তা আসা আপনার বা আপনার ঈমানের ব্যাপারে কোনো রায়ও নয়। বিশ্বাস করেন এমন কাউকে এখনই জানান, সোজা কথায় বলুন। ডাক্তার, আপনার এলাকার জরুরি সেবা বা কোনো হেল্পলাইনে যোগাযোগ করুন। নিরাপদ বোধ না করা পর্যন্ত কাউকে আপনার পাশে থাকতে বলুন। এ যত্ন আপনার প্রাপ্য। এখন বিশ্বাস করা কঠিন লাগলেও এত ভারী কষ্টও হালকা হতে পারে। আল্লাহর রহমত সবকিছুকে ঘিরে আছে (৭:১৫৬), সেখানে আপনার জন্যও জায়গা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deep in Denial, or Ungrateful",
+          "bn": "ঘোর অস্বীকারকারী, না অকৃতজ্ঞ"
+        },
+        "p": [
+          {
+            "en": "Kadhalika najzi kulla kafur: thus do We recompense every kafur. What does the last word mean? At-Tabari says everyone who stubbornly denies the favours of his Lord, and as-Sam'ani says ungrateful for the favour. Al-Qurtubi says a disbeliever in Allah and His Messenger; Ibn Kathir, everyone who disbelieved in his Lord and denied the truth. Al-Baydawi and Abu as-Su'ud leave room for both: a person who goes to extremes in disbelief, or in ingratitude. Ibn 'Ashur says the word is for intense disbelief and means the idolater. The same word is weighed in the reflection on 34:17.",
+            "bn": "কাযালিকা নাজযী কুল্লা কাফূর: এভাবেই আমি প্রত্যেক কাফূরকে প্রতিফল দিই। শেষ শব্দটির মানে কী? তাবারী বলেন, যে জেদ করে নিজের রবের নিয়ামত অস্বীকার করে। সামআনী বলেন, নিয়ামতের প্রতি অকৃতজ্ঞ। কুরতুবীর কাছে সে আল্লাহ ও তাঁর রাসূলকে অস্বীকারকারী। ইবন কাসীরের কাছে, যে-ই তার রবকে অস্বীকার করেছে আর সত্যকে মিথ্যা বলেছে। বায়যাবী ও আবুস সুঊদ দুটোরই জায়গা রাখেন: কুফরিতে সীমা ছাড়ানো মানুষ, অথবা অকৃতজ্ঞতায়। ইবন আশূর বলেন, শব্দটি তীব্র কুফরি বোঝায়, আর উদ্দেশ্য মুশরিক। শব্দটি নিয়ে আরও কথা আছে ৩৪:১৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Abu 'Amr recited the verb as yujza, so that every kafur is recompensed; the others recited najzi, We recompense. As-Samarqandi says the two come back to one meaning. Al-Biqa'i meets a thought someone might have, that this was only for those who disbelieved in the Prophet's ﷺ own time, and finds the answer in kadhalika, thus. One more thing can be heard in the surah itself, and the observation is ours. Two verses earlier, in 35:34, and before that in 35:30, Allah is called Shakur, Appreciative. Opposite a Lord who appreciates what His servants do, the surah sets the kafur, whichever sense the word is given.",
+            "bn": "আবু আমর ক্রিয়াটি পড়েছেন ইউজযা, অর্থাৎ প্রত্যেক কাফূরকে প্রতিফল দেওয়া হয়। বাকিরা পড়েছেন নাজযী, আমি প্রতিফল দিই। সামারকান্দী বলেন, দুটি কিরাআত একই অর্থে গিয়ে মেলে। কেউ ভাবতে পারে, এ শাস্তি শুধু নবী ﷺ-এর যুগের অস্বীকারকারীদের জন্য। বিকাঈ সে ভাবনার জবাব পান কাযালিকা, 'এভাবেই', শব্দে। সূরার ভেতরে আরও একটা জিনিস শোনা যায়, এ পর্যবেক্ষণ আমাদের নিজেদের। দুই আয়াত আগে, ৩৫:৩৪-এ, আর তারও আগে ৩৫:৩০-এ আল্লাহর নাম এসেছে শাকূর, যিনি আমলের কদর করেন। যে রব বান্দার কাজের কদর করেন, তাঁর বিপরীতে এখানে এসেছে কাফূর, শব্দটির যে অর্থই ধরা হোক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Word to Pin",
+          "bn": "কারও গায়ে সাঁটার শব্দ নয়"
+        },
+        "p": [
+          {
+            "en": "What was said at the start comes closer to home here. The verb is We recompense, and that work belongs to Allah alone. Kafur is not a word for us to pin on a neighbour, on a relative who does not pray, or on someone who has died. If you have lost someone, however they died, and are afraid for them, this verse does not name them, and no reader can speak for their end. Allah knows what was in them, and He does not wrong anyone by the weight of an atom (4:40).",
+            "bn": "শুরুতে বলা কথাটা এখানে আমাদের আরও কাছে আসে। ক্রিয়াটি হলো 'আমি প্রতিফল দিই', আর সে কাজ একমাত্র আল্লাহর। কোনো প্রতিবেশী, নামায না পড়া কোনো আত্মীয় বা কোনো মৃত মানুষের গায়ে কাফূর শব্দটি সেঁটে দেওয়া আমাদের কাজ নয়। আপনি যদি কাউকে হারিয়ে থাকেন, তার মৃত্যু যেভাবেই হয়ে থাকুক, আর তার জন্য ভয়ে থাকেন, জেনে রাখুন, এ আয়াতে তার নাম নেই। তার শেষ নিয়ে কোনো পাঠক কিছু বলতে পারে না। তার ভেতরে কী ছিল আল্লাহ জানেন, আর তিনি কারও উপর অণু পরিমাণ জুলুমও করেন না (৪:৪০)।"
+          },
+          {
+            "en": "In the next verse, 35:37, the people of the Fire beg to be brought out so that they can do good. The reader still has what they ask for. 39:53 tells those who have wronged themselves not to despair of Allah's mercy. Gratitude, the opposite of one sense of kafur, can begin very small. In a general narration in Muslim (2734), Allah is pleased with a servant who praises Him over food and drink; the reflection on 36:34 tells more. So tonight, name one favour aloud, say al-hamdu lillah for it, and turn back to Him over one thing you already know needs changing.",
+            "bn": "পরের আয়াত ৩৫:৩৭-এ জাহান্নামবাসীরা মিনতি করে, তাদের যেন বের করে আনা হয়, তারা ভালো কাজ করবে। তারা যা চাইছে, পাঠকের হাতে তা এখনো আছে। যারা নিজেদের উপর জুলুম করেছে, ৩৯:৫৩ আয়াত তাদের বলে আল্লাহর রহমত থেকে নিরাশ না হতে। কাফূর শব্দের এক অর্থের উল্টো হলো শুকরিয়া, আর তা খুব ছোট করেই শুরু করা যায়। মুসলিমের একটি সাধারণ হাদীসে (২৭৩৪) আছে, যে বান্দা খাবার ও পানীয়ের জন্য আল্লাহর প্রশংসা করে, তার উপর তিনি খুশি হন। আরও কথা আছে ৩৬:৩৪ আয়াতের আলোচনায়। তাই আজ রাতে একটা নিয়ামতের নাম মুখে আনুন, তার জন্য আলহামদুলিল্লাহ বলুন, আর যে একটা জিনিস বদলানো দরকার বলে আপনি জানেনই, তা নিয়ে তাঁর দিকে ফিরুন।"
+          }
+        ]
+      }
+    ]
+  },
   "35:37": {
     "sections": [
       {
