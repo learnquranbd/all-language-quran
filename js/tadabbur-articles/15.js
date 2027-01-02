@@ -1927,6 +1927,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:21": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eleven Words, Two Denials",
+          "bn": "এগারো শব্দ, দুটি না"
+        },
+        "p": [
+          {
+            "en": "Wa-in min shay'in illa 'indana khaza'inuhu wa-ma nunazziluhu illa bi-qadar ma'lum: and there is not a thing but that its treasuries are with Us, and We do not send it down except in a known measure. In Arabic it is eleven words. Two denials carry them, each followed by an exception: no thing, except that its stores are with Him; no sending down, except by a measure. At-Tabari and the Muyassar both unfold the opening as wa-ma min shay', there is not any thing.",
+            "bn": "ওয়া ইম মিন শাইইন ইল্লা ইনদানা খাযাইনুহূ ওয়া মা নুনাযযিলুহূ ইল্লা বিকাদার মা'লূম: এমন কোনো জিনিস নেই যার ভান্ডার আমার কাছে নেই, আর আমি তা নামাই কেবল জানা এক পরিমাণে। আরবিতে ১১টি শব্দ। দুটি 'না' দিয়ে কথাটা গড়া, আর প্রতিটি 'না'-এর পরে একটি ব্যতিক্রম, ইল্লা। এমন কোনো জিনিস নেই, যার ভান্ডার তাঁর কাছে নয়। এমন কোনো নামানোও নেই, যা মাপ ছাড়া। শুরুর শব্দগুলো তাবারী ও মুয়াসসার দুজায়গাতেই খুলে বলা হয়েছে এভাবে: ওয়া মা মিন শাই, কোনো জিনিসই নেই।"
+          },
+          {
+            "en": "The verses around it are a long look at provision. 15:19 spoke of growth that was weighed, and 15:20 of a living placed in the earth for us and for those we do not feed. This verse says where all of it is kept and how it comes. Then 15:22 goes on to the winds and the water, and closes by telling people that they are not its keepers. So the idea of keeping stands on both sides, first for what Allah has, then for what we do not have. Each neighbour has its own reflection.",
+            "bn": "আশপাশের আয়াতগুলো মিলে রিযিকের উপর এক লম্বা দৃষ্টি। ১৫:১৯ বলেছে মেপে দেওয়া ফসলের কথা। ১৫:২০ বলেছে সেই জীবিকার কথা, যা জমিনে রাখা আছে আমাদের জন্য, আর তাদের জন্যও যাদের আমরা খাওয়াই না। এ আয়াত বলে, সেসব জমা থাকে কোথায় আর আসে কীভাবে। এরপর ১৫:২২ যায় বাতাস আর পানির কথায়, আর শেষে মানুষকে জানিয়ে দেয়, তোমরা এর ভান্ডাররক্ষী নও। জমা রাখার কথাটা তাই দুদিকেই আছে: আগে আল্লাহর যা আছে, পরে আমাদের যা নেই। পাশের প্রতিটি আয়াতের আলাদা আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rain Alone, or Every Thing",
+          "bn": "শুধু বৃষ্টি, নাকি সবকিছু"
+        },
+        "p": [
+          {
+            "en": "What is the \"thing\"? The commentators do not answer alike. At-Tabari explains: there is nothing of the rains except that its treasuries are with Us. He cites Ibn Jurayj, whose comment is two words in Arabic, al-matar khassatan, rain in particular. Al-Qurtubi opens wider, with the provisions of creatures and the things that benefit them, and then says that this means the rain sent down from the sky, because through it comes the growth of every thing. He quotes al-Hasan: rain is the treasuries of every thing.",
+            "bn": "এখানে 'জিনিস' বলতে কী? তাফসীরকারদের জবাব এক নয়। তাবারীর ব্যাখ্যা: বৃষ্টির এমন কিছু নেই যার ভান্ডার আমার কাছে নেই। তিনি ইবন জুরাইজের কথা আনেন, আরবিতে মাত্র দুটি শব্দ, আল-মাতারু খাসসাতান, বিশেষভাবে বৃষ্টি। কুরতুবী শুরু করেন আরও চওড়া করে: সৃষ্টির রিযিক আর তাদের উপকারের যত জিনিস। তারপর বলেন, এর মানে আকাশ থেকে নামা বৃষ্টি, কারণ সবকিছু জন্মায় তা দিয়েই। তিনি হাসানের একটি কথাও আনেন: বৃষ্টিই সবকিছুর ভান্ডার।"
+          },
+          {
+            "en": "Others leave the word as wide as it sounds. Ibn Kathir says Allah is telling us that He owns every thing, that every thing is easy for Him, and that with Him are the treasuries of things of all kinds. As-Sa'di speaks of all provisions and all kinds of decreed things, and names rain \"and other than it\". The Muyassar has whatever benefits the servants, of every kind. Al-Baghawi mentions rain only as something that was said. No side is taken here. Even the narrow reading does not stay small, since in al-Hasan's sentence rain opens onto everything else.",
+            "bn": "অন্যরা শব্দটিকে ততটাই চওড়া রাখেন, যতটা কানে শোনায়। ইবন কাসীর বলেন, আল্লাহ জানাচ্ছেন যে সবকিছুর মালিক তিনি, সবকিছু তাঁর জন্য সহজ, আর সব ধরনের জিনিসের ভান্ডার তাঁর কাছে। সা'দী বলেন সব রিযিক আর তাকদীরে রাখা সব রকম জিনিসের কথা, আর নাম নেন বৃষ্টি 'ও অন্য কিছুর'। মুয়াসসারে আছে বান্দাদের উপকারে আসে এমন সব ধরনের জিনিস। বাগাভী বৃষ্টির কথা আনেন শুধু 'বলা হয়েছে' বলে। এখানে কোনো পক্ষ নেওয়া হলো না। সরু ব্যাখ্যাটাও অবশ্য ছোট থাকে না, কারণ হাসানের কথায় বৃষ্টি থেকেই খুলে যায় বাকি সবকিছুর দরজা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Storeroom Is For",
+          "bn": "ভান্ডার কীসের জন্য"
+        },
+        "p": [
+          {
+            "en": "Khaza'in is the plural of khizana, which al-Qurtubi defines as the place where a person puts his wealth out of sight. He then relays al-Qushayri on how such a word suits Allah: whatever is in a person's store is ready for him, and likewise whatever the Lord has power over is as if it were prepared with Him. On this account the word speaks of readiness and power. Al-Qurtubi also reports al-Kalbi, for whom the treasuries are keys, the keys of provision in the sky, and adds that the meaning is one. Al-Baghawi opens with keys as well.",
+            "bn": "খাযাইন হলো খিযানার বহুবচন। কুরতুবীর সংজ্ঞায় খিযানা সেই জায়গা, যেখানে মানুষ নিজের সম্পদ চোখের আড়ালে রাখে। আল্লাহর বেলায় এমন শব্দ কীভাবে খাটে, সে কথা তিনি আনেন কুশাইরী থেকে। মানুষের ভান্ডারে যা থাকে, তা তার জন্য তৈরি থাকে। তেমনি রব যা কিছুর ক্ষমতা রাখেন, তা যেন তাঁর কাছে তৈরিই আছে। এই ব্যাখ্যায় শব্দটি বলে প্রস্তুত থাকা আর ক্ষমতার কথা। কুরতুবী কালবীর মতও আনেন: ভান্ডার মানে চাবি, আসমানে আছে রিযিকের চাবি। সঙ্গে বলেন, অর্থ একই। বাগাভীও শুরু করেন চাবির কথা দিয়ে।"
+          },
+          {
+            "en": "Two reports stand beside this. Al-Baghawi and al-Qurtubi pass on a saying from Ja'far ibn Muhammad, from his father, from his grandfather, which ties the verse to the Throne. Ibn Kathir brings from al-Bazzar a report, raised to the Prophet ﷺ, about Allah's treasuries. The first concerns the unseen and comes without a full chain in either book; the second is known here only through Ibn Kathir. So both are mentioned by topic only, and nothing is built on them. As-Sa'di's plain sentence is enough: no one owns these things except Allah, and their treasuries are in His hand.",
+            "bn": "এর পাশে দুটি বর্ণনা আছে। বাগাভী ও কুরতুবী আনেন জাফর ইবন মুহাম্মাদের একটি কথা, তাঁর পিতা থেকে, তাঁর দাদা থেকে। কথাটি আয়াতকে জুড়ে দেয় আরশের সঙ্গে। আর ইবন কাসীর বাযযার থেকে আনেন আল্লাহর ভান্ডার নিয়ে একটি বর্ণনা, যা নবী ﷺ পর্যন্ত পৌঁছানো। প্রথমটি গায়েবের বিষয়, আর দুই কিতাবের কোনোটিতেই তার পুরো সনদ নেই। দ্বিতীয়টি এখানে জানা গেছে শুধু ইবন কাসীরের মাধ্যমে। তাই দুটিরই শুধু বিষয় বলা হলো, এর উপর কিছু দাঁড় করানো হলো না। সা'দীর সোজা কথাটাই যথেষ্ট: এসবের মালিক আল্লাহ ছাড়া কেউ নয়, এর ভান্ডার তাঁরই হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent Down Without Falling",
+          "bn": "আকাশ থেকে না পড়েও নামা"
+        },
+        "p": [
+          {
+            "en": "Wa-ma nunazziluhu: and We do not send it down. With rain the verb is easy to picture. If the \"thing\" is wider than rain, what does it mean for it to be sent down? Al-Qurtubi gives two answers. In the first, sending down means originating a thing and bringing it into being, and he cites 39:6, where eight mates of livestock are sent down, and 57:25, where iron is. In the second, which he introduces with \"it is said\", it means giving, and it is called sending down because Allah's rulings come down only from the sky.",
+            "bn": "ওয়া মা নুনাযযিলুহূ: আর আমি তা নামাই না। বৃষ্টির বেলায় ক্রিয়াটির ছবি সহজেই চোখে ভাসে। কিন্তু 'জিনিস' যদি বৃষ্টির চেয়ে বড় কিছু হয়, তবে তা নামানোর মানে কী? কুরতুবী দুটি জবাব দেন। প্রথমটিতে নামানো মানে নতুন করে সৃষ্টি করা, অস্তিত্বে আনা। দলিল হিসেবে তিনি আনেন ৩৯:৬, যেখানে নর ও মাদি মিলিয়ে আটটি গবাদি পশু নামানোর কথা আছে, আর ৫৭:২৫, যেখানে লোহা নামানোর কথা। দ্বিতীয়টি আনেন 'বলা হয়েছে' বলে: নামানো মানে দেওয়া। একে নামানো বলা হয়, কারণ আল্লাহর হুকুম আসে আসমান থেকেই।"
+          },
+          {
+            "en": "How cattle and iron are said to be sent down is set out in the reflections on 39:6 and 57:25, so it is not repeated. What matters here is what the verb does to the picture of the stores. A storeroom can be full and stay locked. This store is spoken of, in the very next breath, with a verb of giving: with Us are its treasuries, and We send it down. The measure describes the sending; it does not cancel it. That last remark is a reader's own, and none of the commentaries is claimed for it.",
+            "bn": "পশু আর লোহা কোন অর্থে নামানো, তা আছে ৩৯:৬ ও ৫৭:২৫ আয়াতের আলোচনায়, এখানে আর বলা হলো না। এখানে দেখার বিষয়, ভান্ডারের ছবিটাকে এই ক্রিয়া কীভাবে বদলে দেয়। ভান্ডার ভরা থেকেও তালাবন্ধ থাকতে পারে। অথচ এ ভান্ডারের কথা বলতে বলতেই এসে যায় দেওয়ার ক্রিয়া: ভান্ডার আমার কাছে, আর আমি তা নামাই। পরিমাণের কথাটা বলে নামানোটা কেমন, নামানোকে বাতিল করে না। শেষের এ মন্তব্য পাঠক হিসেবে আমাদের নিজের, কোনো তাফসীরের নামে চালানো হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Amount Known With Him",
+          "bn": "যে পরিমাণ তাঁর জানা"
+        },
+        "p": [
+          {
+            "en": "Illa bi-qadar ma'lum: except in a known measure. At-Tabari has a measure for each land, its limit and its amount known with Us. Al-Baghawi likewise gives each land a limit decreed for it. As-Sa'di says it neither goes beyond what Allah has decreed nor falls short of it. Al-Qurtubi names two things the measure follows, Allah's will and the creatures' need of it, and he cites 42:27, where provision comes down in a measure as He wills; the reflection there takes up why. The pair qadar ma'lum returns once, of the womb, in 77:22.",
+            "bn": "ইল্লা বিকাদার মা'লূম: কেবল জানা এক পরিমাণে। তাবারীর ব্যাখ্যায় প্রতিটি জমিনের জন্য একটি পরিমাণ আছে, যার সীমা ও মাপ আল্লাহর কাছে জানা। বাগাভীও বলেন, প্রতিটি জমিনের জন্য একটি নির্ধারিত সীমা আছে। সা'দী বলেন, আল্লাহ যা ঠিক করেছেন, তা থেকে বাড়েও না, কমেও না। পরিমাণ কীসের অনুসারে হয়, কুরতুবী তার দুটি কথা বলেন: আল্লাহর ইচ্ছা, আর সৃষ্টির প্রয়োজন। তিনি আনেন ৪২:২৭, যেখানে রিযিক নামে মেপে, যেমন তিনি চান। কেন, সে কথা ওই আয়াতের আলোচনায়। কাদার মা'লূম জোড়াটি আরেকবার এসেছে ৭৭:২২ আয়াতে, মাতৃগর্ভের প্রসঙ্গে।"
+          },
+          {
+            "en": "Known to whom? At-Tabari answers in one word, 'indana, with Us. The verse does not say that we know it. Ibn Kathir adds what lies behind the amount: it is as He wills, for the far-reaching wisdom He has in it and the mercy to His servants. Then he guards the sentence. None of this is an obligation upon Allah; rather, He has prescribed mercy for Himself, as 6:12 and 6:54 say. So I learn two things about my measure, that it is known and that the One who knows it is merciful. I do not learn the figure.",
+            "bn": "জানা, কিন্তু কার? তাবারীর জবাব এক শব্দে, ইনদানা, আমার কাছে। আমরাও তা জানি, এমন কথা আয়াতে নেই। পরিমাণের পেছনে কী আছে, ইবন কাসীর তা যোগ করেন: তা হয় যেমন তিনি চান, তাতে থাকে তাঁর গভীর হিকমত আর বান্দাদের প্রতি রহমত। এরপর তিনি কথাটায় একটা সীমা টানেন। এসবের কিছুই আল্লাহর উপর বাধ্যতামূলক নয়, বরং রহমতকে তিনি নিজেই নিজের উপর লিখে নিয়েছেন, যেমন আছে ৬:১২ ও ৬:৫৪ আয়াতে। নিজের ভাগ নিয়ে তাই দুটি কথা জানলাম: তা জানা আছে, আর যিনি জানেন তিনি দয়াময়। অঙ্কটা জানলাম না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Year Here, Another There",
+          "bn": "এক বছর এখানে, আরেক বছর ওখানে"
+        },
+        "p": [
+          {
+            "en": "An early saying is told with this verse. At-Tabari brings it from 'Abdullah ibn Mas'ud (RA), through Abu Juhayfah (RA). In gist, no year is rainier than another; Allah shares the rain out where He wills, now here, now there. Then he recited our verse. The reflection on 15:22 mentions it, and 25:50 quotes Ibn 'Abbas (RA) saying almost the same. Another of at-Tabari's chains, through an unnamed man, has land in place of year. Al-Hakam ibn 'Utaybah says much the same, adding that one people is given rain while others go without, and that at times it falls on the sea.",
+            "bn": "এ আয়াতের সঙ্গে শুরুর যুগের একটি কথা বর্ণিত আছে। তাবারী তা আনেন আবু জুহাইফা (রাঃ)-এর সূত্রে আবদুল্লাহ ইবন মাসঊদ (রাঃ) থেকে। সারকথা হলো, বৃষ্টির হিসাবে এক বছর আরেক বছরের চেয়ে এগিয়ে নয়। আল্লাহ যেখানে চান তা ভাগ করে দেন, কখনো এখানে, কখনো ওখানে। তারপর তিনি এ আয়াত পড়লেন। ১৫:২২ আয়াতের আলোচনায়ও কথাটির উল্লেখ আছে, আর ২৫:৫০ আয়াতের আলোচনায় উদ্ধৃত আছে ইবন আব্বাস (রাঃ)-এর প্রায় হুবহু একই কথা। তাবারীর আরেকটি সনদে একজন বর্ণনাকারীর নাম নেই, সেখানে বছরের জায়গায় আছে জমিনের কথা। হাকাম ইবন উতাইবাও প্রায় একই কথা বলেন। তিনি যোগ করেন, এক দল বৃষ্টি পায়, অন্যরা পায় না, আর কখনো তা পড়ে সমুদ্রে।"
+          },
+          {
+            "en": "This is their explanation of the verse, not a measurement, and the reflection on 25:50 treats it in the same way. Al-Hakam also speaks of angels who come down with the rain, as something that had reached him, and al-Baghawi has a similar line under \"it is said\". Neither traces it to the Prophet ﷺ, so it is only mentioned. Notice the verb in the saying: Allah divides. It is told as a sharing out, and none of the commentaries read here on this verse turns a dry year into a judgement on the people who live through it.",
+            "bn": "এটি আয়াতের ব্যাখ্যা হিসেবে তাঁদের কথা, মাপজোখের হিসাব নয়। ২৫:৫০ আয়াতের আলোচনায়ও একে এভাবেই দেখা হয়েছে। হাকাম বৃষ্টির সঙ্গে নামা ফেরেশতাদের কথাও বলেন, 'আমাদের কাছে পৌঁছেছে' বলে। বাগাভীও 'বলা হয়' বলে এমন একটি কথা আনেন। কেউই তা নবী ﷺ পর্যন্ত পৌঁছান না, তাই শুধু উল্লেখ রইল। কথাটির ক্রিয়াটা খেয়াল করার মতো: আল্লাহ ভাগ করে দেন। বলা হচ্ছে বণ্টনের কথা। এ আয়াতের যেসব তাফসীর এখানে পড়া হয়েছে, তার কোনোটিই খরার বছরকে সেই বছরের মানুষদের বিরুদ্ধে রায় বানায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Rain Falls, Yet Nothing Grows",
+          "bn": "বৃষ্টি নামে, তবু ফসল নেই"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith of confirmed soundness to this verse. One general narration, which does not mention it, bears on the question of rain and everything else. In Sahih Muslim (2904), Abu Hurayrah (RA) reports that the Messenger of Allah ﷺ said: \"Famine is not that you are given no rain; rather, famine is that you are given rain, and given rain, and the earth grows nothing\" (our translation). Muslim includes it in his Sahih and adds no separate comment on it.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে এমন হাদীস জুড়ে দেয় না, যার সহীহ হওয়া নিশ্চিত করা গেছে। তবে একটি সাধারণ হাদীস আছে, যাতে এ আয়াতের উল্লেখ নেই, কিন্তু বৃষ্টি আর বাকি সবকিছুর প্রশ্নে তা কাজে আসে। সহীহ মুসলিমে (২৯০৪) আবু হুরায়রা (রাঃ) বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"তোমাদের উপর বৃষ্টি না হওয়াটা দুর্ভিক্ষ নয়। বরং দুর্ভিক্ষ হলো, তোমাদের উপর বৃষ্টি হবে, আবার বৃষ্টি হবে, অথচ জমিন কিছুই ফলাবে না\" (আমাদের অনুবাদ)। মুসলিম এটি তাঁর সহীহে এনেছেন, আলাদা কোনো মন্তব্য করেননি।"
+          },
+          {
+            "en": "Setting the hadith beside our verse is our own step. Water can arrive and the bread still not come, because growth is a gift of its own, with its own store. So no single cause is the treasury, though causes still matter: the farmer prays for rain and also sows. The hadith names no people and explains no hunger today. And giving does not empty the stores. The reflection on 38:5 has the gist of Muslim 2577, where every human and jinn asks at once and is given it all, and what He has lessens only as the sea does when a needle is dipped in it.",
+            "bn": "হাদীসটিকে আয়াতের পাশে রাখা আমাদের নিজের কাজ। পানি এল, তবু রুটি এল না, এমন হতে পারে। কারণ ফলনও আলাদা এক দান, তারও আলাদা ভান্ডার। তাই কোনো একটা উপায়কে ভান্ডার ভাবা চলে না, যদিও উপায়ের দরকার ফুরায় না। কৃষক বৃষ্টির জন্য দোয়া করেন, আবার বীজও বোনেন। হাদীসটি কোনো জাতির নাম নেয় না, আজকের কোনো ক্ষুধার কারণও বলে না। আর দিলে ভান্ডার কমে না। মুসলিমের ২৫৭৭ নম্বর হাদীসের সারকথা আছে ৩৮:৫ আয়াতের আলোচনায়: সব মানুষ ও জিন একসঙ্গে চাইলে আর প্রত্যেকে তার চাওয়া জিনিস পেলেও তাঁর কাছে যা আছে তা কমে ততটুকুই, সমুদ্রে ডোবানো একটা সুঁই সমুদ্রকে যতটুকু কমায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Your Portion Is Not Your Worth",
+          "bn": "ভাগ দিয়ে মানুষের দাম হয় না"
+        },
+        "p": [
+          {
+            "en": "The treasuries are in Allah's hand, says the Muyassar; He gives to whom He wills and withholds from whom He wills, according to His wide mercy and His far-reaching wisdom. As-Sa'di says almost the same, with the same two words, wisdom and mercy. Neither makes the size of a share a sign of anyone's worth, and the verse does not speak of worth at all. It speaks of a thing and a measure. It does not say why a household has less than its neighbour. To a person short of food or money it never says: this is what you deserve.",
+            "bn": "মুয়াসসার বলে, ভান্ডার আল্লাহর হাতে। যাকে চান দেন, যার কাছ থেকে চান আটকে রাখেন, নিজের প্রশস্ত রহমত আর গভীর হিকমত অনুযায়ী। সা'দীর কথাও প্রায় এক, সেখানেও সেই দুটি শব্দ, হিকমত আর রহমত। ভাগের মাপকে দুজনের কেউই কারও মর্যাদার চিহ্ন বানান না। আর আয়াত তো মর্যাদার প্রসঙ্গই তোলে না, বলে জিনিস আর পরিমাণের কথা। এক ঘরে কেন আরেক ঘরের চেয়ে কম, তা বলে না। যার খাবার বা টাকায় টান, তাকে কখনো বলে না: এটাই তোমার পাওনা ছিল।"
+          },
+          {
+            "en": "The verse licenses nothing against any living person or community. It gives no one leave to explain a neighbour's poverty or a country's drought, or to answer hunger with a lecture about measures. A small share is no disgrace. Nor is the verse an order to sit still: 62:10 sends people out to seek Allah's bounty, as 42:27's reflection recalls. And 70:24 and 70:25 speak of a known right, haqqun ma'lum, in the wealth of those who pray, for the one who asks and the one deprived. The measure is called known, and so is the share to be passed on; that echo is our own observation.",
+            "bn": "জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। প্রতিবেশীর অভাব বা কোনো দেশের খরার কারণ বলে দেওয়ার অধিকারও কাউকে দেয় না। ক্ষুধার জবাবে পরিমাণের ওয়াজ শোনানোর অধিকারও নয়। ভাগ ছোট হওয়া কোনো লজ্জা নয়। হাত গুটিয়ে বসে থাকার হুকুমও এখানে নেই: ৬২:১০ মানুষকে পাঠায় আল্লাহর অনুগ্রহ খুঁজতে, ৪২:২৭ আয়াতের আলোচনায়ও তা আছে। আর ৭০:২৪ ও ৭০:২৫ বলে, নামাযীদের সম্পদে একটি জানা হক আছে, হাক্কুম মা'লূম, যে চায় তার জন্য আর যে বঞ্চিত তার জন্য। পরিমাণটা জানা, আবার অন্যকে পৌঁছে দেওয়ার হকটাও জানা। এ মিলটুকু আমাদের নিজের চোখে পড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking Where the Stores Are",
+          "bn": "ভান্ডার যেখানে, চাওয়া সেখানে"
+        },
+        "p": [
+          {
+            "en": "If the stores are with Him, that is where the asking goes. After every prescribed prayer the Prophet ﷺ used to say, in Sahih al-Bukhari (844), that no one can withhold what Allah gives and no one can give what He withholds; the wording is in the reflection on 5:64. Said with this verse in mind, it steadies a person in two directions. No employer, buyer or relative holds the key to what I need. And when I give, I am not the owner of the store either. 63:7 tells of people who did not understand that, and thought that their spending held others together.",
+            "bn": "ভান্ডার যদি তাঁর কাছে থাকে, চাওয়াও যাবে সেখানেই। সহীহ বুখারীতে (৮৪৪) আছে, নবী ﷺ প্রতিটি ফরয নামাযের পর বলতেন, আল্লাহ যা দেন তা কেউ আটকাতে পারে না, আর তিনি যা আটকান তা কেউ দিতে পারে না। পুরো দোয়াটি আছে ৫:৬৪ আয়াতের আলোচনায়। এ আয়াত মনে রেখে দোয়াটি পড়লে মন দুই দিক থেকে স্থির হয়। আমার যা দরকার, তার চাবি কোনো মালিক, ক্রেতা বা আত্মীয়ের হাতে নেই। আবার আমি যখন দিই, তখন আমিও ভান্ডারের মালিক নই। ৬৩:৭ এমন কিছু লোকের কথা বলে, যারা এটা বোঝেনি। ভেবেছিল, অন্যরা একসঙ্গে আছে তাদের খরচের জোরেই।"
+          },
+          {
+            "en": "A small habit can come out of this. Before worrying about next month, name the thing: rent, medicine, work, patience. Remember where its store is. Ask for it by name, then do the day's work, and take the help that is offered without feeling lowered by it. When something arrives, notice that it came in an amount, and use it without waste. Then look around, because someone else's share may have been sent by way of my hands. I do not know the measure of tomorrow. I do know with whom it is kept.",
+            "bn": "এখান থেকে ছোট্ট একটা অভ্যাস গড়ে নেওয়া যায়। আগামী মাসের দুশ্চিন্তায় ডুবে যাওয়ার আগে জিনিসটার নাম নিই: ভাড়া, ওষুধ, কাজ, ধৈর্য। মনে করি, এর ভান্ডার কোথায়। নাম ধরে চাই, তারপর দিনের কাজে নামি। কেউ সাহায্যের হাত বাড়ালে তা নিই, নিজেকে ছোট না ভেবে। কিছু হাতে এলে খেয়াল করি, তা এসেছে এক পরিমাণে, আর অপচয় না করে কাজে লাগাই। তারপর চারপাশে তাকাই, কারণ আমার হাত দিয়ে হয়তো অন্য কারও ভাগ পাঠানো হয়েছে। কালকের পরিমাণ আমার জানা নেই। তা কার কাছে জমা আছে, সেটুকু জানি।"
+          }
+        ]
+      }
+    ]
+  },
   "15:22": {
     "sections": [
       {

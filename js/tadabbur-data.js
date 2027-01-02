@@ -79979,6 +79979,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Be an ally to other believers and not only an acquaintance: help them, let them help you, and begin with yourself the good you call others to.",
     "lessonBn": "মুমিনদের শুধু চেনা মানুষ হয়ে থাকবেন না, তাদের মিত্র হোন। তাদের সাহায্য করুন, তাদের সাহায্যও নিন, আর যে ভালোর দিকে অন্যকে ডাকেন তা নিজেকে দিয়েই শুরু করুন।"
+  },
+  "15:21": {
+    "reflectionEn": "When money runs short or the rain is late, I look to the shelf, the bank, the cloud. This verse goes behind all of them. There is not a thing, Allah says, but that its treasuries are with Us, and We send it down only in a known measure. Some early voices heard rain in these words above all; others heard every kind of provision. Either way the store is not mine, and I do not know the figure on my share. A small share is no disgrace, and a large one is no medal; the verse gives no reason for either. It tells me where to ask. What would change today if I asked there first, and then went to work, gave, and accepted help without shame?",
+    "reflectionBn": "টাকায় টান পড়লে বা বৃষ্টি আসতে দেরি হলে মন ছোটে তাকের দিকে, ব্যাংকের দিকে, মেঘের দিকে। এ আয়াত যায় এসবের পেছনে। আল্লাহ বলছেন, এমন কোনো জিনিস নেই যার ভান্ডার আমার কাছে নেই, আর আমি তা নামাই কেবল জানা এক পরিমাণে। শুরুর যুগের কেউ কেউ এ কথায় বিশেষ করে বৃষ্টির কথা শুনেছেন, অন্যরা শুনেছেন সব রকম রিযিকের কথা। যেভাবেই পড়ি, ভান্ডার আমার নয়, আর আমার ভাগের অঙ্কটাও আমার জানা নেই। ভাগ ছোট হলে তাতে লজ্জা নেই, বড় হলে তা কোনো পদক নয়। কোনোটিরই কারণ আয়াত বলে দেয় না। বলে দেয়, চাইতে হবে কোথায়। আজ যদি আগে সেখানেই চাই, তারপর কাজে বেরোই, অন্যকে দিই, আর দরকারে লজ্জা না পেয়ে সাহায্য নিই, তাহলে কী বদলাবে?",
+    "pointsEn": [
+      "What am I most afraid of running out of, and have I asked Allah for it by name this week?",
+      "Whom do I quietly treat as the holder of my livelihood, and how does that change the way I speak to them?",
+      "Have I ever read someone's small share, or my own, as a sign of what they are worth?",
+      "Which gift reached me lately in just the amount I needed, and did I notice it?",
+      "What do I have more of than I need, and whose share might be passing through my hands?"
+    ],
+    "pointsBn": [
+      "কোন জিনিস ফুরিয়ে যাওয়ার ভয় আমার সবচেয়ে বেশি? এ সপ্তাহে কি নাম ধরে সেটা আল্লাহর কাছে চেয়েছি?",
+      "মনে মনে কাকে আমি আমার রুজির মালিক ধরে বসে আছি? তাতে তার সঙ্গে আমার কথা বলার ধরন কতটা বদলে যায়?",
+      "কারও ছোট ভাগ দেখে, কিংবা নিজেরটা দেখে, আমি কি কখনো মানুষটার দাম ঠিক করে ফেলেছি?",
+      "সম্প্রতি কোন নিয়ামত ঠিক দরকারমতো পরিমাণে আমার কাছে এসেছে? আমি কি তা খেয়াল করেছি?",
+      "দরকারের চেয়ে বেশি আমার কী আছে? আমার হাত হয়ে কার ভাগ যাওয়ার কথা?"
+    ],
+    "lessonEn": "There is not a thing but its treasuries are with Allah, sent down in a measure He knows: ask Him first, work and share, and never read a small portion as a disgrace.",
+    "lessonBn": "এমন কোনো জিনিস নেই যার ভান্ডার আল্লাহর কাছে নেই, আর তা নামে তাঁর জানা পরিমাণে। তাই আগে তাঁর কাছে চান, খাটুন, ভাগ করে নিন, আর ছোট ভাগকে কখনো অপমান ভাববেন না।"
   }
 };
 
