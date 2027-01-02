@@ -11287,6 +11287,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:87": {
+    "sections": [
+      {
+        "h": {
+          "en": "Content, of All Things",
+          "bn": "থেকে গিয়েও মনে খেদ নেই"
+        },
+        "p": [
+          {
+            "en": "Radu bi-an yakunu ma'a l-khawalif: they were content to be with those who stay behind. In 9:86, within the passage on Tabuk, men of means asked leave to remain with those who sit, and its reflection tells of that request. This verse, eleven Arabic words in all, looks behind the request at the mood of the people who made it. At-Tabari says who they are: these hypocrites, whose wealthy men asked to stay back when they were told to believe in Allah and strive with His Messenger ﷺ.",
+            "bn": "রাদূ বিআন ইয়াকূনূ মাআল খাওয়ালিফ: যারা পেছনে থেকে যায়, তাদের সঙ্গে থাকাতেই তারা খুশি ছিল। তাবুক অভিযান নিয়ে এ সূরার যে অংশ, তার ৯:৮৬ আয়াতে সামর্থ্যবান লোকেরা বসে থাকা মানুষদের সঙ্গে থেকে যাওয়ার অনুমতি চেয়েছিল। সেই আবেদনের কথা ওই আয়াতের আলোচনায় আছে। মোট ১১টি আরবি শব্দের এ আয়াত আবেদনের পেছনে গিয়ে আবেদনকারীদের মনের অবস্থাটা দেখায়। তাবারী জানান তারা কারা: এই মুনাফিকরা, যাদের ধনীরা ছুটি চেয়েছিল, যখন তাদের বলা হলো আল্লাহর প্রতি ঈমান আনো আর তাঁর রাসূল ﷺ-এর সঙ্গে জিহাদ করো।"
+          },
+          {
+            "en": "One thing needs saying plainly before going further. The verse speaks of certain people of the Prophet's ﷺ own time, whose hearts Allah knew. It licenses nothing against any living person or community. Nobody may use it to call a living person a hypocrite, or to say that someone's heart is sealed. It is no measure of anyone's courage, and it calls nobody to fight today. The commentaries read here attach no hadith of the Prophet ﷺ to this verse, and give it no occasion of its own.",
+            "bn": "সামনে এগোনোর আগে একটা কথা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর নিজের যুগের নির্দিষ্ট কিছু মানুষের কথা বলে, যাদের অন্তর আল্লাহ জানতেন। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটা কোনো কিছুরই অনুমতি দেয় না। এ আয়াত দেখিয়ে জীবিত কাউকে মুনাফিক বলা যাবে না, কারও অন্তরে মোহর পড়েছে এমন কথাও বলা যাবে না। এটা কারও সাহস মাপার কাঠি নয়, আজ কাউকে যুদ্ধে নামার ডাকও দেয় না। এখানে পড়া তাফসীরগুলো এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি, নাযিলের আলাদা কোনো প্রেক্ষাপটও দেয়নি।"
+          },
+          {
+            "en": "Ibn Ashur hears astonishment in the verse's opening. The verb radu, he says, hints that the state they took on is one a sensible person would hesitate to accept. He compares 9:38, are you content with the life of this world, and 9:83, you were content with sitting the first time. As-Sa'di turns the same surprise into a question: how could they be content with this for themselves? Was there any understanding or reason in them that led them to it? Al-Biqa'i dwells on the words to be: it was as though being there were their nature.",
+            "bn": "ইবন আশূর আয়াতের শুরুটায় বিস্ময়ের সুর শোনেন। তাঁর মতে রাদূ ক্রিয়াটি ইঙ্গিত দেয়, তারা এমন এক অবস্থা মেনে নিয়েছে যা মেনে নিতে বুদ্ধিমান মানুষ দ্বিধা করত। তিনি পাশে রাখেন ৯:৩৮, তোমরা কি দুনিয়ার জীবনেই খুশি, আর ৯:৮৩, প্রথমবার তোমরা বসে থাকাতেই খুশি ছিলে। সা'দী একই বিস্ময়কে প্রশ্ন বানান: নিজেদের জন্য এতে তারা খুশি হলো কীভাবে? তাদের কি এমন কোনো বুঝ বা বুদ্ধি ছিল, যা তাদের এ পথ দেখাল? বিকাঈ জোর দেন থাকা কথাটির উপর: সেখানে থাকাটা যেন তাদের স্বভাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who the Khawalif Were",
+          "bn": "খাওয়ালিফ বলতে কারা"
+        },
+        "p": [
+          {
+            "en": "Who are al-khawalif? Every early voice at-Tabari records on this verse gives one answer: the women. He has it from Ibn 'Abbas (RA), and from Mujahid, Qatada, al-Hasan, ad-Dahhak, Shimr ibn 'Atiyya and Ibn Zayd. His own explanation adds the reason: these men were content to be in their homes like the women, on whom the duty of jihad does not lie, and who therefore stay in their houses. Abu Hayyan calls this the view of the majority.",
+            "bn": "খাওয়ালিফ কারা? এ আয়াতে তাবারী প্রথম যুগের যাঁদের কথা এনেছেন, তাঁদের সবার উত্তর একটাই: নারীরা। তিনি তা বর্ণনা করেন ইবন আব্বাস (রাঃ) থেকে, আর মুজাহিদ, কাতাদা, হাসান, দাহহাক, শিমর ইবন আতিয়্যা ও ইবন যায়দ থেকে। নিজের ব্যাখ্যায় তিনি কারণটাও বলে দেন: এই লোকেরা নারীদের মতো ঘরে থাকাতেই খুশি ছিল, অথচ নারীদের উপর জিহাদের ফরয নেই, তাই তাঁরা ঘরে থাকেন। আবু হাইয়ান একে অধিকাংশের মত বলেছেন।"
+          },
+          {
+            "en": "What kind of word is it? Al-Farra', as al-Wahidi quotes him, says the khawalif are the women who remain in the house and do not leave it. Ibn Ashur is more exact: a khalifa is the woman who stays at home after her husband has set out, and if she travels with him she is called a za'ina. In his account, then, we may add, the word describes a place during a journey and not a rank. Al-Qurtubi and al-Muyassar do not stop at women. Both also name the children and those who have an excuse.",
+            "bn": "শব্দটা কেমন? ওয়াহিদীর উদ্ধৃতিতে ফাররা বলেন, খাওয়ালিফ সেই নারীরা, যাঁরা ঘরে থেকে যান, ঘর ছেড়ে বের হন না। ইবন আশূর আরও নির্দিষ্ট করে বলেন: স্বামী সফরে বেরিয়ে যাওয়ার পর যে নারী ঘরে থাকেন তিনি খালিফা, আর স্বামীর সঙ্গে সফরে গেলে তাঁর নাম যাইনা। আমরা যোগ করতে পারি, তাঁর এই বর্ণনায় শব্দটা সফরের সময় কে কোথায় আছে তা জানায়, কার মর্যাদা কত তা নয়। কুরতুবী ও মুয়াসসার শুধু নারীতে থামেন না। দুজায়গাতেই শিশুদের আর ওজর আছে এমন মানুষদের কথাও আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Second Sense of Khalifa",
+          "bn": "খালিফা শব্দের আরেক অর্থ"
+        },
+        "p": [
+          {
+            "en": "Another reading runs beside the first. Al-Baghawi gives it under it is said: with the low and base among people, for so-and-so is called the khalifa of his people when he falls short of them. Al-Mawardi and Ibn al-Jawzi name Ibn Qutayba for it. Abu Hayyan reports from an-Nadr ibn Shumayl that the khawalif are those in whom there is no good. Tantawi makes room for both senses at once: these men were content to remain in Madinah with the women, and also with any people in whom there is no good.",
+            "bn": "প্রথমটির পাশে আরেকটি ব্যাখ্যা চলে। বাগাভী 'বলা হয়' বলে সেটি আনেন: নিচু ও হীন লোকদের সঙ্গে। কারণ কেউ নিজের লোকজনের তুলনায় খাটো হলে তাকে বলা হয় তার কওমের খালিফা। মাওয়ারদী ও ইবনুল জাওযী এ মতে ইবন কুতাইবার নাম নেন। আবু হাইয়ান নাদর ইবন শুমাইলের কথা আনেন, যাঁর মতে খাওয়ালিফ তারা, যাদের মধ্যে কোনো কল্যাণ নেই। তানতাবী দুই অর্থকেই একসঙ্গে জায়গা দেন: এই লোকেরা মদীনায় থেকে যেতে খুশি ছিল নারীদের সঙ্গে, আবার যেসব লোকের মধ্যে কোনো কল্যাণ নেই তাদের সঙ্গেও।"
+          },
+          {
+            "en": "Al-Qurtubi notes that fawa'il is the plural of the feminine fa'ila, and that a describing word of the pattern fa'il does not take it outside poetry, apart from two: faris, a horseman, and halik, perishing. Ibn al-Anbari, in Ibn al-Jawzi, therefore says that khawalif is used only of women. Al-Alusi shows how the second sense can still stand, since the word khalifa is feminine in its form. Ar-Razi prefers the first reading, while az-Zajjaj, in al-Wahidi, allows the second beside it. This article leaves both where they are.",
+            "bn": "কুরতুবী বলেন, ফাওয়াইল ছাঁচটা স্ত্রীবাচক ফাইলা শব্দের বহুবচন। ফাইল ছাঁচের গুণবাচক শব্দ কবিতার বাইরে এই বহুবচন নেয় না, কেবল দুটি ছাড়া: ফারিস, অর্থাৎ ঘোড়সওয়ার, আর হালিক, অর্থাৎ ধ্বংসশীল। ইবনুল জাওযীর উদ্ধৃতিতে ইবনুল আনবারী তাই বলেন, খাওয়ালিফ কেবল নারীদের বেলায় চলে। আলূসী দেখান দ্বিতীয় অর্থটাও কীভাবে টিকতে পারে, কারণ খালিফা শব্দটির গড়ন স্ত্রীবাচক। রাযী প্রথম ব্যাখ্যাকে এগিয়ে রাখেন। ওয়াহিদীর উদ্ধৃতিতে যাজ্জাজ তার পাশে দ্বিতীয়টিরও অবকাশ দেন। এই লেখা দুটিকেই যার যার জায়গায় রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Umm 'Atiyya in the Camp",
+          "bn": "শিবিরে উম্মু আতিয়্যা"
+        },
+        "p": [
+          {
+            "en": "None of this lowers a woman, or anyone who is ill, disabled or at home caring for others. At-Tabari's own reason shows it: the duty was not laid on the women, so their staying was no failing. Some commentators, Abu Hayyan and ar-Razi among them, find the rebuke sharper because these men are set beside women; that is the speech of their time. As we read the verse, the fault is that of able men who took a place that was not theirs, and the women were where they had every right to be. The weak and the sick are cleared by name in 9:91.",
+            "bn": "এর কোনোটিই কোনো নারীকে ছোট করে না, অসুস্থ বা প্রতিবন্ধী কাউকেও না, ঘরে থেকে অন্যের সেবা করেন এমন কাউকেও না। তাবারীর দেওয়া কারণেই তা বোঝা যায়: নারীদের উপর দায়িত্বটা ছিলই না, তাই তাঁদের ঘরে থাকা কোনো ত্রুটি নয়। আবু হাইয়ান ও রাযীসহ কোনো কোনো মুফাসসিরের চোখে ভর্ৎসনাটা আরও কড়া, কারণ এই পুরুষদের রাখা হয়েছে নারীদের পাশে; সেটা তাঁদের যুগের ভাষা। আমরা আয়াতটি যেভাবে পড়ি, দোষ সেই সক্ষম পুরুষদের, যারা এমন জায়গা নিয়েছিল যা তাদের নয়। নারীরা ছিলেন সেখানেই, যেখানে থাকার পুরো হক তাঁদের ছিল। দুর্বল ও অসুস্থদের তো ৯:৯১ আয়াত নাম ধরেই দোষমুক্ত করেছে।"
+          },
+          {
+            "en": "A general narration, not attached to this verse, shows another face of staying behind. In Sahih Muslim (1812) Umm 'Atiyya (RA), a woman of the Ansar, says: \"I took part with the Messenger of Allah (ﷺ) in seven battles. I would stay behind in the camp of men, cook their food, treat the wounded and nurse the sick.\" In the Arabic, I would stay behind is akhlufuhum, from the same root letters as khawalif. That link is ours and not the commentators'. Because she stayed, the hungry, the wounded and the sick had someone to turn to. No woman's worth rests on such service.",
+            "bn": "একটি সাধারণ হাদীস, যা এ আয়াতের সঙ্গে যুক্ত নয়, পেছনে থাকার আরেক চেহারা দেখায়। সহীহ মুসলিমে (১৮১২) আনসারদের একজন নারী উম্মু আতিয়্যা (রাঃ) বলেন: \"আমি আল্লাহর রাসূল ﷺ-এর সঙ্গে সাতটি যুদ্ধে অংশ নিয়েছি। আমি তাঁদের শিবিরে পেছনে থাকতাম, তাঁদের জন্য খাবার রান্না করতাম, আহতদের চিকিৎসা করতাম আর অসুস্থদের সেবা করতাম।\" (আমাদের অনুবাদ) আরবিতে 'পেছনে থাকতাম' হলো আখলুফুহুম, খাওয়ালিফ শব্দটিও একই মূল অক্ষর থেকে এসেছে। এই যোগসূত্র আমাদের, মুফাসসিরদের নয়। তিনি থাকতেন বলেই ক্ষুধার্ত, আহত ও অসুস্থরা পাশে পেতেন একজন মানুষকে। তবে কোনো নারীর মর্যাদা এমন সেবার উপর নির্ভর করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Seal With No Doer Named",
+          "bn": "মোহর, তবে কর্তার নাম নেই"
+        },
+        "p": [
+          {
+            "en": "Wa tubi'a 'ala qulubihim: and a seal was set on their hearts. The verb is passive. At-Tabari supplies the doer, Allah sealed the hearts of these hypocrites, and sends his reader back to where he had explained such sealing; the reflection on 2:7 sets that discussion out. One reason Ibn Ashur gives for the passive is that the doer is known, and He is Allah. The seal, he says, is a likeness: hearts that do not take in guidance are compared to a vessel or a letter closed with a seal.",
+            "bn": "ওয়া তুবিআ আলা কুলূবিহিম: আর তাদের অন্তরে মোহর মেরে দেওয়া হয়েছে। ক্রিয়াটি কর্মবাচ্যে। তাবারী কর্তাকে বসিয়ে দেন: আল্লাহ এই মুনাফিকদের অন্তরে মোহর মেরেছেন। তারপর মোহরের ব্যাখ্যা আগে যেখানে করেছেন, পাঠককে সেখানে ফিরে যেতে বলেন। ২:৭ আয়াতের আলোচনায় সে কথা আছে। কর্মবাচ্যের একটি কারণ হিসেবে ইবন আশূর বলেন, কর্তা কে তা জানাই আছে, তিনি আল্লাহ। তাঁর মতে মোহর এখানে একটি উপমা: এই অন্তরগুলো হিদায়াত গ্রহণ করে না, তাই এদের তুলনা মোহর দিয়ে বন্ধ করা পাত্র বা চিঠির সঙ্গে।"
+          },
+          {
+            "en": "What came first, the staying or the seal? Ibn Kathir puts the staying first: their hearts were sealed because they held back from going out with the Messenger ﷺ. Al-Muyassar names their hypocrisy and their staying behind, an-Nasafi their own choice of disbelief and hypocrisy. Tantawi says it followed from their persisting in hypocrisy and not turning back to the truth. Al-Biqa'i puts it the other way round: the seal lay on their hearts, until they became content to stay behind. As-Sa'di leaves it inside his question: or has Allah sealed their hearts, so that they take in no good? This article does not settle the order.",
+            "bn": "আগে কোনটা, থেকে যাওয়া নাকি মোহর? ইবন কাসীর থেকে যাওয়াকে আগে রাখেন: রাসূল ﷺ-এর সঙ্গে বের হতে পিছিয়ে যাওয়ার কারণেই তাদের অন্তরে মোহর পড়েছে। মুয়াসসার বলে তাদের নিফাক ও পেছনে থেকে যাওয়ার কথা। নাসাফী বলেন, কুফর ও নিফাক তারা নিজেরাই বেছে নিয়েছিল। তানতাবীর মতে এটা এসেছে নিফাকে তাদের অটল থাকা আর সত্যের পথে না ফেরার ফলে। বিকাঈ সাজান উল্টো দিক থেকে: মোহর পড়েছিল তাদের অন্তরে, শেষে তারা পেছনে থাকাতেই খুশি হয়ে গেল। সা'দী কথাটা প্রশ্নের ভেতরেই রেখে দেন: নাকি আল্লাহ তাদের অন্তরে মোহর মেরে দিয়েছেন, তাই তা কোনো কল্যাণ ধরে না? কোনটা আগে, এই লেখা তার মীমাংসা করে না।"
+          },
+          {
+            "en": "9:93 says almost the same thing with two changes: there Allah is named as the One who sealed, and the ending is they do not know. Its reflection sets the two endings side by side. Ibn Ashur offers a reason, with a perhaps. Naming Allah may point to a further seal laid over the first, out of His anger at them, and for that reason what is denied at the end is knowledge itself. Read together, we would say, the two verses warn that a loss like this can deepen.",
+            "bn": "৯:৯৩ আয়াত প্রায় একই কথা বলে, বদল শুধু দুটি: সেখানে মোহর যিনি মেরেছেন সেই আল্লাহর নাম আছে, আর শেষ কথাটা হলো তারা জানে না। ওই আয়াতের আলোচনায় দুটি শেষ কথা পাশাপাশি রাখা আছে। ইবন আশূর একটা কারণ বলেন, 'হয়তো' কথাটি রেখে। আল্লাহর নাম নেওয়া হয়তো ইঙ্গিত করে প্রথম মোহরের উপর আরেক মোহরের দিকে, যা এসেছে তাদের প্রতি তাঁর ক্রোধ থেকে। সে কারণেই শেষে খোদ জ্ঞানটাই নাকচ করা হয়েছে। আমাদের কথায়, দুই আয়াত একসঙ্গে পড়লে সতর্কবার্তাটা এই: এমন ক্ষতি আরও গভীর হতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Beneath What the Senses Report",
+          "bn": "চোখে দেখার আড়ালে যা থাকে"
+        },
+        "p": [
+          {
+            "en": "Fa-hum la yafqahun: so they do not understand. Understand what? At-Tabari: Allah's admonitions, so that they might take heed of them. Ibn Kathir: neither what holds good for them, so as to do it, nor what holds harm for them, so as to avoid it. Al-Muyassar: where their own good and right course lie. Tantawi: the good there is in faith and striving, and the ruin there is in hypocrisy. Ar-Razi: the secrets of Allah's wisdom in commanding the striving. Muqatil: the oneness of Allah. The verse itself names no object, and these answers stand side by side.",
+            "bn": "ফাহুম লা ইয়াফকাহূন: তাই তারা বোঝে না। কী বোঝে না? তাবারী: আল্লাহর উপদেশ, যা বুঝলে তারা শিক্ষা নিত। ইবন কাসীর: কিসে তাদের ভালো তা বোঝে না যে সেটা করবে, কিসে ক্ষতি তা-ও বোঝে না যে সেটা এড়াবে। মুয়াসসার: কোথায় তাদের কল্যাণ আর সঠিক পথ। তানতাবী: ঈমান ও জিহাদে কী কল্যাণ আছে, আর নিফাকে কী ধ্বংস। রাযী: জিহাদের আদেশের পেছনে আল্লাহর হিকমতের রহস্য। মুকাতিল: আল্লাহর একত্ব। আয়াত নিজে কোনো কিছুর নাম নেয়নি, তাই উত্তরগুলো পাশাপাশি থাকে।"
+          },
+          {
+            "en": "Ibn Ashur asks what kind of knowing this is. Fiqh, he says, is grasping things that are hidden, and these men perceived only what the senses report. So they preferred the blessing of ease to a name for courage and to the reward of striving. As-Sa'di ties the end of the verse to its beginning: had they truly understood, they would not have been content with this state for themselves. Al-Wahidi quotes al-Hasan, without a chain, to similar effect: they were not people of understanding or knowledge, and had they been, they would not have stayed behind.",
+            "bn": "ইবন আশূর জানতে চান, এ কেমন জানা। তাঁর মতে ফিকহ হলো আড়ালে থাকা জিনিস ধরতে পারা, আর এই লোকেরা ধরতে পেরেছিল কেবল ইন্দ্রিয় যা জানায় ততটুকু। তাই সাহসের সুনাম আর জিহাদের সওয়াবের চেয়ে তারা আরামের নিয়ামতকেই বড় করে দেখল। সা'দী আয়াতের শেষকে শুরুর সঙ্গে বেঁধে দেন: সত্যিকারের বুঝ থাকলে নিজেদের জন্য এই অবস্থায় তারা খুশি থাকত না। ওয়াহিদী সনদ ছাড়াই হাসানের কাছাকাছি একটি কথা আনেন: তারা বুঝের মানুষও ছিল না, জ্ঞানের মানুষও না। হলে তারা পেছনে থেকে যেত না।"
+          },
+          {
+            "en": "Another verse of this surah stands close to this one, and the comparison is ours. 9:122 gives a party of believers the task of li-yatafaqqahu, gaining understanding of the religion, a word from the same root as la yafqahun. Its reflection sets out a dispute over who they are; on Qatada's reading, they are the ones who stay behind with the Prophet ﷺ while others march. On that reading one group stays and comes to understand, and here another group stays and does not. What divides them is what each one stayed for.",
+            "bn": "এ সূরার আরেকটি আয়াত এর খুব কাছাকাছি দাঁড়ায়, আর তুলনাটা আমাদের। ৯:১২২ আয়াত মুমিনদের একটি দলকে দায়িত্ব দেয় লিইয়াতাফাক্কাহূ, অর্থাৎ দীনের বুঝ অর্জন করার। শব্দটা লা ইয়াফকাহূন-এর একই মূল থেকে। তারা কারা, তা নিয়ে মতভেদ আছে, ওই আয়াতের আলোচনায় তা বলা হয়েছে। কাতাদার ব্যাখ্যায় তারা সেই দল, যারা অন্যরা অভিযানে গেলে নবী ﷺ-এর কাছে থেকে যায়। এ ব্যাখ্যা ধরলে একদল থেকে গিয়ে বুঝ অর্জন করে, আর এখানে আরেক দল থেকে যায়, কিন্তু বোঝে না। দুইয়ের তফাত হলো, কে কিসের জন্য থেকে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Contentment Across the Surah",
+          "bn": "কে কিসে খুশি, সূরাজুড়ে"
+        },
+        "p": [
+          {
+            "en": "The verb radiya, to be content or pleased, keeps returning in this surah; following it is our own observation. 9:38 asks believers whether they are content with the life of this world in place of the Hereafter. 9:58 describes people who are content when they are given a share of the charity, and angry when they are not. 9:59 holds up a different contentment, with what Allah and His Messenger gave them. Then come 9:83, this verse and 9:93, with people content to sit.",
+            "bn": "রাদিয়া, অর্থাৎ খুশি বা সন্তুষ্ট হওয়া, এ সূরায় ক্রিয়াটি বারবার ফিরে আসে। এর পিছু নেওয়াটা আমাদের নিজেদের পর্যবেক্ষণ। ৯:৩৮ আয়াত মুমিনদের জিজ্ঞেস করে, আখিরাতের বদলে তারা কি দুনিয়ার জীবনেই খুশি। ৯:৫৮ এমন লোকদের কথা বলে, সদকার ভাগ পেলে যারা খুশি, না পেলে নারাজ। ৯:৫৯ তুলে ধরে আরেক রকম খুশি: আল্লাহ ও তাঁর রাসূল ﷺ যা দিয়েছেন তাতে সন্তুষ্ট থাকা। তারপর আসে ৯:৮৩, এই আয়াত আর ৯:৯৩, যেখানে মানুষ বসে থাকাতেই খুশি।"
+          },
+          {
+            "en": "In 9:100 the same verb runs both ways: Allah is pleased with the first Emigrants and Helpers and those who followed them in goodness, and they are pleased with Him. So, as we read the surah, a contented heart is not the fault. The question is what it is content with. Someone at peace with a small income, a long illness or years spent caring for others is not being reproached. The reproach falls on being at ease with leaving undone what one was able to do.",
+            "bn": "৯:১০০ আয়াতে একই ক্রিয়া দুই দিক থেকেই আসে: প্রথম দিকের মুহাজির ও আনসার, আর যারা সুন্দরভাবে তাঁদের অনুসরণ করেছে, আল্লাহ তাঁদের প্রতি সন্তুষ্ট, তাঁরাও তাঁর প্রতি সন্তুষ্ট। তাই আমরা সূরাটিকে যেভাবে পড়ি, মন খুশি থাকাটা দোষ নয়। প্রশ্ন হলো, কী নিয়ে খুশি। অল্প আয়, দীর্ঘ অসুখ, বা বছরের পর বছর অন্যের সেবায় কাটানো জীবন যিনি শান্ত মনে মেনে নিয়েছেন, তাঁকে এখানে কিছু বলা হচ্ছে না। ভর্ৎসনা সেই আরামের, যা করতে পারতাম তা ফেলে রেখেও যা পাওয়া যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Ease Sets In",
+          "bn": "আরাম জেঁকে বসার আগেই"
+        },
+        "p": [
+          {
+            "en": "What this verse names first is easy to miss, because contentment does not ache. So the question to ask is quiet: which duty did I once feel sorry to miss, and now miss without a thought? It may be a prayer that slid later and later, an old neighbour I stopped visiting, a wrong I no longer mention, or help I could have given. I need no verdict on my heart in order to begin. I can do the smallest of these today, while leaving it still feels like a loss.",
+            "bn": "এ আয়াত প্রথমে যার নাম নেয়, তা সহজেই চোখ এড়িয়ে যায়, কারণ খুশি থাকলে তো ব্যথা লাগে না। তাই জিজ্ঞেস করার মতো প্রশ্নটা নিরিবিলি: কোন দায়িত্ব ছুটে গেলে একসময় মন খারাপ হতো, আর এখন ছুটে গেলে টেরও পাই না? হতে পারে একটু একটু করে পিছিয়ে যাওয়া কোনো নামায, কোনো বয়স্ক প্রতিবেশী যাঁর খোঁজ আর নিই না, যে অন্যায়ের কথা আর মুখে আনি না, বা যে সাহায্য আমি করতে পারতাম। শুরু করতে নিজের অন্তর নিয়ে কোনো রায়ের দরকার নেই। এর সবচেয়ে ছোটটা আজই করা যায়, ফেলে রাখাটা যতক্ষণ ক্ষতি বলে মনে হয়।"
+          },
+          {
+            "en": "If you fear your own heart has hardened, this verse does not tell you that it is sealed; no person can know that of you. The way back is open: 9:104 says that Allah accepts repentance from His servants. 9:118 tells of three men who had stayed behind, grieved over it, and were turned to in mercy, and its reflection tells their story. Their grief, we would say, is the opposite of the contentment here. A prayer in our own words, not a narrated one: O Allah, let me feel the loss of the good I leave undone. Give me understanding, and help me get up and do it.",
+            "bn": "নিজের অন্তর শক্ত হয়ে গেছে বলে যদি ভয় হয়, এ আয়াত আপনাকে বলছে না যে তাতে মোহর পড়েছে। আপনার ব্যাপারে এ কথা কোনো মানুষের জানার উপায় নেই। ফেরার পথ খোলা: ৯:১০৪ আয়াত বলে, আল্লাহ তাঁর বান্দাদের তওবা কবুল করেন। ৯:১১৮ আয়াত তিনজন মানুষের কথা বলে, যাঁরা পেছনে থেকে গিয়েছিলেন, তা নিয়ে কষ্টে ভেঙে পড়েছিলেন, আর আল্লাহ দয়া করে তাঁদের তওবা কবুল করেছিলেন। সে আয়াতের আলোচনায় তাঁদের কাহিনি আছে। আমরা বলব, তাঁদের সেই দুঃখ এখানকার খুশির ঠিক উল্টো। আমাদের নিজেদের ভাষায় একটি দোয়া, কোনো বর্ণিত দোয়া নয়: হে আল্লাহ, যে ভালো কাজ ফেলে রাখি, তার ক্ষতিটা আমাকে অনুভব করতে দিন। আমাকে বুঝ দিন, আর উঠে তা করার তাওফীক দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "9:88": {
     "sections": [
       {

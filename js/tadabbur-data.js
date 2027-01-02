@@ -83935,6 +83935,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep to the way Allah has laid down, and before you follow what you or others happen to like, ask what He has taught about it.",
     "lessonBn": "আল্লাহ যে পথ ঠিক করে দিয়েছেন তাতেই থাকুন। নিজের বা অন্যের ভালো লাগার পেছনে চলার আগে জেনে নিন, এ বিষয়ে তিনি কী শিখিয়েছেন।"
+  },
+  "9:87": {
+    "reflectionEn": "The army is leaving, and some who could have gone are still at home. The verse does not begin by saying that they stayed. It says that they were content. Something that should have troubled them did not trouble them. A seal was set on their hearts, it says, and they do not understand. Others were at home that day without any blame: women, the sick, people with nothing to travel on. Nothing here looks down on them. The warning I take for myself is about being able to help and growing comfortable not helping. That comfort is hard to notice, because it does not hurt. So I ask myself: what did I once feel sorry to miss, and now miss without a thought?",
+    "reflectionBn": "বাহিনী রওনা হচ্ছে, অথচ যেতে পারত এমন কিছু মানুষ এখনো ঘরে। আয়াত শুরুতেই বলে না যে তারা থেকে গেল। বলে, তারা তাতে খুশি ছিল। যে ব্যাপারে মন খচখচ করার কথা, সেখানে আর কোনো খচখচানি নেই। আয়াত আরও বলে, তাদের অন্তরে মোহর পড়েছে, তারা বোঝে না। সেদিন আরও অনেকে ঘরে ছিলেন, তাঁদের কোনো দোষ নেই: নারী, অসুস্থ মানুষ, পথের খরচ জোটেনি এমন মানুষ। তাঁদের ছোট করার মতো কিছু এখানে নেই। আমি নিজের জন্য যে সতর্কতা নিই তা হলো, সাহায্য করতে পারি, অথচ না করাতেই আরাম পেয়ে যাচ্ছি কি না। এই আরাম সহজে ধরা পড়ে না, কারণ তাতে ব্যথা লাগে না। তাই নিজেকে জিজ্ঞেস করি: একসময় কোন জিনিসটা বাদ পড়লে মন খারাপ হতো, আর এখন বাদ গেলে টেরও পাই না?",
+    "pointsEn": [
+      "Which good deed did I once grieve to miss, and when did missing it become easy?",
+      "Is there somewhere I am able to help, and have quietly arranged not to be asked?",
+      "Do I look down on someone who stays at home to care for others, to recover, or because they have no choice?",
+      "What am I content with today that I would not want to be found content with at the end?",
+      "What is one small thing I can get up and do before the comfort of leaving it settles again?"
+    ],
+    "pointsBn": [
+      "কোন নেক কাজ ছুটে গেলে একসময় কষ্ট পেতাম? সেটা ছুটে যাওয়া কবে থেকে এত সহজ হয়ে গেল?",
+      "এমন কোনো জায়গা কি আছে, যেখানে আমি সাহায্য করতে পারি, অথচ কেউ যেন না ডাকে সেই ব্যবস্থা চুপচাপ করে রেখেছি?",
+      "কেউ অন্যের সেবায়, সেরে ওঠার জন্য বা নিরুপায় হয়ে ঘরে থাকলে আমি কি তাঁকে ছোট চোখে দেখি?",
+      "আজ আমি কিসে খুশি হয়ে আছি, যা নিয়ে খুশি থাকা অবস্থায় জীবনের শেষে ধরা পড়তে চাই না?",
+      "ফেলে রাখার আরামটা আবার জেঁকে বসার আগে এখনই উঠে কোন ছোট কাজটা করে ফেলতে পারি?"
+    ],
+    "lessonEn": "Watch what you have grown content to leave undone. While missing a good deed still troubles you, do it, and never look down on those who stay behind for a true reason.",
+    "lessonBn": "কোন কাজ ফেলে রেখেও আপনি আরামে আছেন, সেদিকে নজর রাখুন। নেক কাজ ছুটে গেলে যতক্ষণ মনে বাধে, উঠে সেটা করে ফেলুন। আর সত্যিকারের কারণে যাঁরা পেছনে থাকেন, তাঁদের কখনো ছোট ভাববেন না।"
   }
 };
 
