@@ -7855,6 +7855,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:63": {
+    "sections": [
+      {
+        "h": {
+          "en": "Why His Pleasure Came First",
+          "bn": "আগে তাঁর সন্তুষ্টি কেন"
+        },
+        "p": [
+          {
+            "en": "Alam ya'lamu annahu man yuhadidi llaha wa-rasulahu fa-anna lahu nara jahannama khalidan fiha, dhalika l-khizyu l-'azim: do they not know that whoever sets himself against Allah and His Messenger, for him is the fire of Hell, abiding in it? That is the great disgrace. The people in view are still those of 9:62, whose oath is told in the reflection there. At-Tabari picks up the thread: these are the hypocrites who swear falsely by Allah to the believers in order to please them, while they stay settled in their hypocrisy.",
+            "bn": "আলাম ইয়ালামূ আন্নাহু মাইঁ ইউহাদিদিল্লাহা ওয়া রাসূলাহু ফাআন্না লাহু নারা জাহান্নামা খালিদান ফীহা, যালিকাল খিযইউল আযীম: তারা কি জানে না, যে আল্লাহ ও তাঁর রাসূলের বিপক্ষে দাঁড়ায়, তার জন্য আছে জাহান্নামের আগুন, সেখানে সে চিরকাল থাকবে? সেটাই বড় লাঞ্ছনা। কথা এখনো ৯:৬২ আয়াতের সেই লোকদের নিয়েই। তাদের কসমের ঘটনা আছে সেখানকার আলোচনায়। তাবারী সুতোটা ধরে রাখেন: এরা সেই মুনাফিক, যারা মুমিনদের খুশি করতে আল্লাহর নামে মিথ্যা কসম খায়, অথচ মুনাফিকিতেই গেড়ে বসে আছে।"
+          },
+          {
+            "en": "The verse before said that Allah and His Messenger have more right to be pleased. Ibn 'Ashur reads this verse as the reason: nobody with sense accepts for himself a deed that leads to such a punishment. Al-Biqa'i also hears a proof being set up for the verse before. He adds a picture worth remembering: they fled from a disgrace that passes, and fell into a disgrace that lasts. Before going further: the verse describes those hypocrites of Madinah in the Prophet's ﷺ time, and it licenses nothing against any living person or community.",
+            "bn": "আগের আয়াত বলেছিল, সন্তুষ্ট করার বেশি হকদার আল্লাহ ও তাঁর রাসূল। ইবন আশূর এ আয়াতকে পড়েন তার কারণ হিসেবে: যে কাজের শেষ এমন আযাবে, বুদ্ধিমান কেউ নিজের জন্য তা মেনে নেয় না। বিকাঈও এখানে আগের আয়াতের পক্ষে দলিল শুনতে পান। সঙ্গে তিনি এমন এক ছবি আঁকেন, যা মনে রাখার মতো: তারা পালিয়েছিল এমন লাঞ্ছনা থেকে যা কেটে যায়, আর গিয়ে পড়ল এমন লাঞ্ছনায় যা থেকেই যায়। এগোনোর আগে একটা কথা: আয়াতটি নবী ﷺ-এর সময়কার মদীনার সেই মুনাফিকদের বর্ণনা, আর জীবিত কোনো মানুষ বা সমাজের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unaware, or Unwilling to Learn",
+          "bn": "জানত না, নাকি শিখতে চায়নি"
+        },
+        "p": [
+          {
+            "en": "The question is not asked to gain information. Ibn Kathir opens it up as: have they not made sure of this and known it? Abu as-Su'ud hears a rebuke for daring something so grave while they knew how badly it ends, since they had heard warnings of many kinds from the Messenger of Allah ﷺ. At-Tantawi hears rebuke, reproach and the setting up of the argument against them. Then he adds a supposition: if, for argument's sake, they do not know it, let Muhammad ﷺ inform them.",
+            "bn": "এ প্রশ্ন কিছু জানার জন্য করা হয়নি। ইবন কাসীর এর অর্থ খুলে বলেন: তারা কি বিষয়টা নিশ্চিত করে জেনে নেয়নি? আবুস সুঊদ এতে ধমক শোনেন। পরিণতি কত খারাপ তা জেনেও তারা এত গুরুতর কাজে সাহস করেছে, কারণ রাসূলুল্লাহ ﷺ-এর মুখে নানা রকম হুঁশিয়ারি তারা শুনেছিল। তানতাবীর মতে এতে আছে ধমক, তিরস্কার আর তাদের বিপক্ষে দলিল দাঁড় করানো। তারপর তিনি একটা কথা ধরে নিয়ে বলেন: যদি তর্কের খাতিরে মানি তারা জানে না, তবে মুহাম্মাদ ﷺ তাদের জানিয়ে দিন।"
+          },
+          {
+            "en": "Ibn 'Ashur starts from the other end. That they did not know it is certain, he says, because they denied the Messenger. What is strange is that this should be so, when the evidence made it something they ought to have known; so the question condemns their not knowing, and its sense is, let them know. The first reading faults people who knew and went ahead; the second, people who had every means of knowing and did not. This page does not choose between them.",
+            "bn": "ইবন আশূর শুরু করেন উল্টো দিক থেকে। তিনি বলেন, তারা যে জানত না তা নিশ্চিত, কারণ রাসূলকে তারা মানেইনি। অবাক করা ব্যাপার হলো, দলিলগুলো এমন ছিল যে কথাটা তাদের জানা থাকা উচিত ছিল। তাই প্রশ্নটা তাদের এই না জানাকেই ধিক্কার দেয়, আর এর মর্ম হলো: তারা জেনে নিক। প্রথম ব্যাখ্যায় দোষ তাদের, যারা জেনেও এগিয়েছে। দ্বিতীয় ব্যাখ্যায় দোষ তাদের, যাদের জানার সব উপায় ছিল, তবু জানেনি। আমরা কোনোটি বেছে নিচ্ছি না।"
+          },
+          {
+            "en": "Ar-Razi passes on a remark from scholars of the Qur'an's meanings. Have you not learned is said to someone whom a teacher has taught for a long time, with great effort, and who still has not learned. It suits this place, he says, because the Messenger of Allah ﷺ had stayed long among them, warning often against disobeying Allah and urging them to obey Him. To this we add a thought of our own: heard that way, the question remembers how long they were taught before it mentions the Fire.",
+            "bn": "কুরআনের অর্থ নিয়ে যাঁরা কাজ করেছেন, রাযী তাঁদের একটি কথা পৌঁছে দেন। 'তুমি কি জানলে না' বলা হয় এমন কাউকে, যাকে শিক্ষক বহুদিন ধরে অনেক খেটে শিখিয়েছেন, তবু সে শেখেনি। তাঁর মতে কথাটা এখানে মানায়, কারণ রাসূলুল্লাহ ﷺ দীর্ঘদিন তাদের মাঝে ছিলেন, আল্লাহর নাফরমানি থেকে বারবার সাবধান করেছেন, আনুগত্যের দিকে ডেকেছেন। এর সঙ্গে আমাদের নিজেদের একটি ভাবনা যোগ করি: এভাবে শুনলে প্রশ্নটা আগুনের কথা তোলার আগে মনে করিয়ে দেয়, কত দিন ধরে তাদের শেখানো হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Border, Two Sides",
+          "bn": "এক সীমানা, দুই পাশ"
+        },
+        "p": [
+          {
+            "en": "Yuhadid is built on hadd, a boundary. Al-Qurtubi explains muhadda as two parties standing in separate boundaries, like mushaqqa, where each takes a separate side. Ibn Kathir says such a person broke with Allah, fought Him and went against Him, and stood in a boundary apart from Allah and His Messenger. Ar-Razi says he comes to stand, by his opposition, in a boundary other than that of the friends of Allah. The reflection on 58:5 follows the root further.",
+            "bn": "ইউহাদিদ শব্দটি গড়া হদ্দ থেকে, মানে সীমানা। কুরতুবী মুহাদ্দাহ শব্দের ব্যাখ্যা দেন এভাবে: দুই পক্ষ আলাদা দুই সীমানায় দাঁড়ানো। মুশাক্কাহ শব্দটিও এমন, যেখানে দুজন দুই পাশ নেয়। ইবন কাসীর বলেন, এমন লোক আল্লাহর সঙ্গে সম্পর্ক ছিঁড়েছে, তাঁর বিরুদ্ধে লড়েছে, তাঁর বিরোধিতা করেছে। আল্লাহ ও তাঁর রাসূল থেকে আলাদা এক সীমানায় সে দাঁড়িয়েছে। রাযী বলেন, বিরোধিতার কারণে সে এমন সীমানায় গিয়ে দাঁড়ায়, যা আল্লাহর বন্ধুদের সীমানা নয়। মূল ধাতুটি নিয়ে আরও কথা আছে ৫৮:৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Biqa'i turns the word into a scene. Such a person behaves like someone in a dispute over the boundary of a piece of land, who wants to overrun his opponent's line, and who must then be standing in a boundary that is not his opponent's. Ar-Razi also reports a different origin from Abu Muslim, who took the word from hadid, iron, meaning the iron of weapons.",
+            "bn": "বিকাঈ শব্দটিকে দৃশ্য বানিয়ে তোলেন। এমন লোকের আচরণ সেই মানুষের মতো, যে জমির সীমানা নিয়ে ঝগড়ায় নেমেছে, প্রতিপক্ষের দাগ ঠেলে দখল করতে চায়। ফলে তাকে দাঁড়াতেই হয় এমন সীমানায়, যা প্রতিপক্ষের নয়। রাযী আবু মুসলিমের বরাতে অন্য এক উৎসের কথাও জানান। তাঁর মতে শব্দটি এসেছে হাদীদ থেকে, মানে লোহা, অর্থাৎ অস্ত্রের লোহা।"
+          },
+          {
+            "en": "The two d's are written apart here, where Arabic could have joined them. Ibn 'Ashur says both are allowed: the open form belongs to the speech of the Hijaz and is more common in the Qur'an, and the joined form, as in yushaqqi in 59:4, belongs to Tamim. Al-Biqa'i hears in the open spelling a hint of opposition made open. We notice that these people had hidden theirs behind an oath.",
+            "bn": "এখানে দুটি দাল আলাদা করে লেখা, অথচ আরবীতে এদের জুড়ে দেওয়াও যেত। ইবন আশূর বলেন, দুটোই চলে। আলাদা রূপটি হিজাযের ভাষা, কুরআনে এটিই বেশি আসে। আর জোড়া রূপটি তামীমের ভাষা, যেমন ৫৯:৪ আয়াতের ইউশাক্কি। বিকাঈ এই খোলা বানানে খোলাখুলি বিরোধিতার ইশারা শোনেন। আমাদের চোখে পড়ে: এই লোকেরা নিজেদের বিরোধিতা লুকিয়ে রেখেছিল কসমের আড়ালে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Making War, or Taking It Lightly",
+          "bn": "লড়াই করা, নাকি হালকাভাবে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "How much does the word cover? At-Tabari explains it as making war on Allah and His Messenger, going against them and defying them. Al-Muyassar also says making war, and counts under it hurting the Messenger of Allah ﷺ by insulting him and finding fault with him. Muqatil says showing enmity. Ibn al-Jawzi gives a broader gloss from Ibn 'Abbas (RA): whoever goes against Allah. Abu Hayyan lists several such glosses and remarks that they lie close to one another.",
+            "bn": "শব্দটির আওতায় কতটা পড়ে? তাবারীর ব্যাখ্যায় এ হলো আল্লাহ ও তাঁর রাসূলের বিরুদ্ধে যুদ্ধে নামা, তাঁদের বিরোধিতা করা, তাঁদের অমান্য করে রুখে দাঁড়ানো। মুয়াসসারও যুদ্ধের কথা বলে। রাসূলুল্লাহ ﷺ-কে গালি দিয়ে বা তাঁর দোষ ধরে কষ্ট দেওয়াকেও সেখানে এর মধ্যে ধরা হয়েছে। মুকাতিল বলেন শত্রুতা করা। ইবনুল জাওযী ইবন আব্বাস (রাঃ) থেকে আরও ব্যাপক অর্থ আনেন: যে আল্লাহর বিরোধিতা করে। আবু হাইয়ান এ ধরনের একটি তালিকা দিয়ে মন্তব্য করেন, কথাগুলো একটি আরেকটির কাছাকাছি।"
+          },
+          {
+            "en": "As-Sa'di reaches furthest into ordinary life. To be in a boundary far from Allah and His Messenger, he writes, comes about by treating Allah's commands lightly and being bold with what He has forbidden. Still, the people of this verse are the ones at-Tabari described, settled in hypocrisy, and both of as-Sa'di's words name an attitude. In our own reading, someone who slips, grieves over it and turns back fits neither word. Nor does any commentary read here count an unwanted doubt or a passing thought as this opposition. What abiding means for a believer who sinned is discussed under 4:14 and 3:192.",
+            "bn": "রোজকার জীবনের সবচেয়ে কাছে আসেন সা'দী। তিনি লেখেন, আল্লাহ ও তাঁর রাসূল থেকে দূরের এক সীমানায় মানুষ গিয়ে পড়ে আল্লাহর হুকুমকে হালকাভাবে নিলে আর তাঁর হারাম করা কাজে সাহস দেখালে। তবু এ আয়াতের লোকেরা তারাই, তাবারী যাদের কথা বলেছেন, মুনাফিকিতে যারা গেড়ে বসেছে। আর সা'দীর দুটি কথাই মনোভাবের নাম। আমাদের নিজেদের পাঠ হলো, যে পা পিছলে পড়ে, তা নিয়ে কষ্ট পায় আর ফিরে আসে, তার সঙ্গে এ দুটির কোনোটিই মেলে না। অনিচ্ছায় আসা সন্দেহ বা মনে উঁকি দেওয়া কোনো চিন্তাকেও এখানে পড়া কোনো তাফসীর এই বিরোধিতার মধ্যে ধরেনি। গুনাহগার মুমিনের বেলায় চিরকাল থাকার অর্থ কী, সে আলোচনা আছে ৪:১৪ ও ৩:১৯২ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sentence That Gathers Weight",
+          "bn": "যে বাক্যে ওজন জমতে থাকে"
+        },
+        "p": [
+          {
+            "en": "The hu in annahu points to no person. It stands for the matter itself: the matter is this. Ar-Razi explains what it is for. Had the statement come bare, it would not have landed with much force; say first that the matter is thus and so, and the words that follow grow in gravity and dread. Ibn 'Ashur paraphrases the opening so: do they not know a tremendous matter?",
+            "bn": "আন্নাহু শব্দের শেষের হু কোনো মানুষকে বোঝায় না। এ হলো খোদ বিষয়টার জায়গায় বসা সর্বনাম: ব্যাপারটা হলো এই। এর কাজ কী, রাযী তা বুঝিয়ে দেন। কথাটা সরাসরি বললে তেমন দাগ কাটত না। কিন্তু আগে যদি বলা হয় 'ব্যাপারটা এমন', তবে পরের কথাগুলোর গুরুত্ব আর ভয় বেড়ে যায়। ইবন আশূর শুরুটা নিজের ভাষায় সাজান এভাবে: তারা কি এক বিরাট বিষয় জানে না?"
+          },
+          {
+            "en": "Then anna, that, is said a second time: fa-anna lahu. Al-Qurtubi cites al-Jarmi, whose view al-Mubarrad called the sound one: it is repeated for emphasis because the sentence had grown long, as hum is repeated in 27:5. Az-Zamakhshari first supplies an unspoken word, fa-haqqun, then it is due that the Fire is his. The same repetition is met in 23:35, where its reflection explains it. On either account, as we hear it, the sentence arrives more firmly than it set out.",
+            "bn": "তারপর আন্না, অর্থাৎ 'যে', আবার আসে: ফাআন্না লাহু। কুরতুবী জারমীর মত আনেন, যেটিকে মুবাররাদ সঠিক বলেছেন: বাক্য লম্বা হয়ে গেছে, তাই জোর দিতে শব্দটি ফিরে এসেছে, যেমন ২৭:৫ আয়াতে হুম দুবার এসেছে। যামাখশারী আগে একটি উহ্য শব্দ ধরেন, ফাহাক্কুন: তবে প্রাপ্য এটাই যে আগুন তার জন্য। ২৩:৩৫ আয়াতেও এমন পুনরুক্তি আছে, সেখানকার আলোচনায় তার ব্যাখ্যা মিলবে। দুই ব্যাখ্যার যেটিই নিই, আমাদের কানে বাক্যটি শুরুর চেয়ে শেষে গিয়ে বেশি দৃঢ় শোনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No End, Unless He Turns",
+          "bn": "শেষ নেই, যদি না সে ফেরে"
+        },
+        "p": [
+          {
+            "en": "Khalidan fiha: abiding in it. At-Tabari explains, staying in it, remaining there without end. Muqatil says briefly, he does not die. Al-Biqa'i adds a comparison to the sense: it lasts always, with nothing to cut it off, just as his intention to oppose was for always. The word is singular here, one person abiding, and the commentators' thoughts about that singular are gathered in the reflection on 4:14.",
+            "bn": "খালিদান ফীহা: তাতে সে চিরকাল থাকবে। তাবারীর ব্যাখ্যা: সে সেখানে থাকবে, থেকেই যাবে, যার কোনো শেষ নেই। মুকাতিল ছোট করে বলেন, সে মরবে না। বিকাঈ অর্থের সঙ্গে একটা তুলনাও জুড়ে দেন: এ চলবে সব সময়, কোথাও ছেদ পড়বে না, যেমন তার বিরোধিতার নিয়তও ছিল সব সময়ের জন্য। শব্দটি এখানে একবচন, একজন মানুষ থাকছে। এই একবচন নিয়ে তাফসীরকারদের ভাবনা জড়ো করা আছে ৪:১৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "At-Tantawi attaches a condition that matters. The evil end is theirs, he writes, if they continue in their hypocrisy and their enmity to Allah and His Messenger. The Qur'an says the same elsewhere. 4:145 puts the hypocrites in the lowest depth of the Fire, and 4:146 at once makes an exception of those who repent, put things right, hold fast to Allah and make their religion purely His. In this surah 9:74 tells men who had sworn falsely that repenting would be better for them. A warning given beforehand, we would add, still leaves time to answer it.",
+            "bn": "তানতাবী একটি দরকারি শর্ত জুড়ে দেন। তিনি লেখেন, মন্দ পরিণতি তাদের, যদি তারা মুনাফিকি আর আল্লাহ ও তাঁর রাসূলের সঙ্গে শত্রুতা চালিয়ে যায়। কুরআন অন্য জায়গাতেও এ কথা বলে। ৪:১৪৫ আয়াত মুনাফিকদের রাখে আগুনের সবচেয়ে নিচের স্তরে। আর ঠিক পরেই ৪:১৪৬ আয়াত আলাদা করে দেয় তাদের, যারা তওবা করে, নিজেকে শুধরে নেয়, আল্লাহকে আঁকড়ে ধরে আর দ্বীনকে খাঁটি করে তাঁরই জন্য। এ সূরাতেই ৯:৭৪ আয়াত মিথ্যা কসম খাওয়া লোকদের বলে, তওবা করলে তাদের জন্যই ভালো। আমরা যোগ করব, আগেভাগে দেওয়া হুঁশিয়ারি সাড়া দেওয়ার সময়টুকু রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Shame They Ran Into",
+          "bn": "যে লজ্জায় গিয়ে তারা পড়ল"
+        },
+        "p": [
+          {
+            "en": "Dhalika l-khizyu l-'azim: that is the great disgrace. At-Tabari says his staying in the fire of Hell for ever is itself the humiliation and the great abasement. Ibn Kathir says great abasement and great misery. Al-Baghawi chooses a different side of the word, fadiha, a great exposure. Abu as-Su'ud joins both senses: khizy is abasement that comes together with exposure and regret. These, he says, are the fruits of their hypocrisy, for they are exposed before all the witnesses when those fruits come to light.",
+            "bn": "যালিকাল খিযইউল আযীম: সেটাই বড় লাঞ্ছনা। তাবারী বলেন, জাহান্নামের আগুনে তার চিরকাল পড়ে থাকাটাই অপমান, সেটাই বিরাট হীনতা। ইবন কাসীর বলেন বিরাট হীনতা আর বড় দুর্ভাগ্যের কথা। বাগাভী শব্দটির অন্য দিক ধরেন, ফাদীহা, অর্থাৎ সবার সামনে বড় করে ধরা পড়ে যাওয়া। আবুস সুঊদ দুটোকে মেলান: খিযই এমন হীনতা, যার সঙ্গে থাকে ফাঁস হয়ে যাওয়া আর অনুশোচনা। তাঁর কথায় এগুলো তাদের মুনাফিকির ফল। সেই ফল যখন প্রকাশ পাবে, সব সাক্ষীর সামনে তারা ধরা পড়বে।"
+          },
+          {
+            "en": "Ar-Razi says khizy can mean regret or shame, and that regret fits better here; he cites 10:54, where people hide their remorse on seeing the punishment. As-Sa'di looks at the loss: no disgrace is uglier, since lasting bliss has passed them by and the torment is what they gained. At-Tantawi says every disgrace of this world shrinks before it. By our own count the noun khizy comes eleven times in the Qur'an, and only here is it called al-khizy al-'azim, the great disgrace.",
+            "bn": "রাযী বলেন, খিযই মানে অনুশোচনাও হতে পারে, লজ্জাও হতে পারে, তবে এখানে অনুশোচনাই বেশি মানায়। দলিল আনেন ১০:৫৪ আয়াত থেকে, যেখানে মানুষ আযাব দেখে নিজেদের অনুতাপ লুকায়। সা'দী তাকান হারানোর দিকে: এর চেয়ে কুৎসিত লাঞ্ছনা নেই, কারণ চিরস্থায়ী নেয়ামত তাদের হাতছাড়া হলো, আর জুটল আযাব। তানতাবী বলেন, দুনিয়ার সব লাঞ্ছনা এর সামনে ছোট হয়ে যায়। আমাদের নিজেদের গণনায় খিযই বিশেষ্যটি কুরআনে এসেছে ১১ বার, আর কেবল এখানেই তার নাম আল-খিযইউল আযীম, বড় লাঞ্ছনা।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. A general narration touches the same subject. In Sahih al-Bukhari (4685) Ibn 'Umar (RA) reports from the Prophet ﷺ that on the Day of Judgement a believer's sins are kept under cover and forgiven, while the others, or the disbelievers, are announced in front of the witnesses; its wording is in the reflection on 11:18. Setting it here is our own choice. It shows who can truly keep a person from being shamed.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয় না। তবে একটি সাধারণ বর্ণনা এ বিষয়টি ছুঁয়ে যায়। সহীহ বুখারীতে (৪৬৮৫) ইবন উমর (রাঃ) নবী ﷺ থেকে জানান, বিচারের দিন মুমিনের গুনাহ আড়ালে রেখে মাফ করা হবে, আর অন্যদের, অথবা কাফিরদের, কথা ঘোষণা হবে সাক্ষীদের সামনে। এর পুরো ভাষ্য আছে ১১:১৮ আয়াতের আলোচনায়। এখানে একে রাখা আমাদের নিজেদের সিদ্ধান্ত। মানুষকে লজ্জা থেকে সত্যিই কে বাঁচাতে পারেন, বর্ণনাটি তা দেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "My Quarrel Is Not His Border",
+          "bn": "আমার ঝগড়া আল্লাহর সীমানা নয়"
+        },
+        "p": [
+          {
+            "en": "The verse says whoever, and it names nobody; the reports with names belong to 9:62. What those people hid was made known by revelation, and no reader has that. So nobody today may be called an opponent of Allah on the strength of this verse, whether he argues with us, prays differently from us or sins in front of us. Nor does the verse hand a punishment to any human being: the punishment it names is the Fire, and that belongs to Allah.",
+            "bn": "আয়াত বলে 'যে কেউ', কারও নাম নেয় না। নামওয়ালা বর্ণনাগুলো ৯:৬২ আয়াতের। ওই লোকেরা যা লুকিয়েছিল তা জানা গেছে ওহির মাধ্যমে, কোনো পাঠকের কাছে ওহি আসে না। তাই এ আয়াতের জোরে আজ কাউকে আল্লাহর বিরোধী বলা যাবে না, সে আমাদের সঙ্গে তর্ক করুক, আমাদের চেয়ে আলাদাভাবে নামায পড়ুক কিংবা আমাদের চোখের সামনে গুনাহ করুক। কোনো মানুষের হাতে শাস্তি দেওয়ার ভারও এ আয়াত তুলে দেয় না। যে শাস্তির কথা এখানে আছে তা জাহান্নামের আগুন, আর তা আল্লাহরই হাতে।"
+          },
+          {
+            "en": "One confusion is easy to fall into, and naming it is our own addition. When someone crosses me, I feel that a line has been crossed, and I may start to speak as if the line were Allah's. Al-Biqa'i's picture of a land dispute helps here. The boundary in this verse is the one Allah set through His Messenger ﷺ. My pride, my group and my opinion have boundaries too, but those are mine. A person can stand outside all of them and still be inside His.",
+            "bn": "একটা ভুলে সহজেই জড়িয়ে পড়া যায়। সেটা ধরিয়ে দেওয়া আমাদের নিজেদের সংযোজন। কেউ আমার বিরুদ্ধে গেলে মনে হয় একটা সীমা পেরোনো হলো। তখন আমি এমনভাবে কথা বলতে শুরু করি, যেন সীমাটা আল্লাহর। জমির ঝগড়া নিয়ে বিকাঈর ছবিটা এখানে কাজে লাগে। এ আয়াতের সীমানা সেটাই, যা আল্লাহ তাঁর রাসূল ﷺ-এর মাধ্যমে টেনেছেন। আমার অহংকার, আমার দল, আমার মতেরও সীমানা আছে, কিন্তু সেগুলো আমার। একজন মানুষ সেসবের বাইরে দাঁড়িয়েও আল্লাহর সীমানার ভেতরে থাকতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked Again, With a Door Open",
+          "bn": "আবার সেই প্রশ্ন, দরজা খোলা"
+        },
+        "p": [
+          {
+            "en": "Alam ya'lamu, do they not know, is found in this exact form three times in the Qur'an by our count, and all three are in this surah. Ibn 'Ashur cites the other two as the same usage, a way of announcing something important. In 9:78 the question is whether they do not know that Allah knows their secret and their private talk. In 9:104 it is whether they do not know that it is Allah who accepts repentance from His servants. Read in order, and this is our reading, the three tell where opposition ends, that nothing is hidden, and that one may still come back.",
+            "bn": "আলাম ইয়ালামূ, 'তারা কি জানে না', আমাদের গণনায় হুবহু এই রূপে কুরআনে এসেছে তিনবার, আর তিনটিই এ সূরায়। ইবন আশূর বাকি দুটিকে একই ব্যবহারের নমুনা হিসেবে আনেন, যা দিয়ে গুরুত্বপূর্ণ কিছু জানানো হয়। ৯:৭৮ আয়াতে প্রশ্ন: তারা কি জানে না যে আল্লাহ তাদের গোপন কথা ও কানাকানি জানেন? ৯:১০৪ আয়াতে প্রশ্ন: তারা কি জানে না যে আল্লাহই তাঁর বান্দাদের তওবা কবুল করেন? পরপর পড়লে, আর এ পাঠ আমাদের নিজেদের, তিনটি প্রশ্ন জানায় বিরোধিতার শেষ কোথায়, কিছুই যে গোপন নেই, আর এখনো যে ফিরে আসা যায়।"
+          },
+          {
+            "en": "So the verse can be carried home as a check on a small moment. We mean only an untruth told to someone, not old sins that Allah has kept covered. I have said something untrue, someone has asked about it, and my face is growing warm. The easy way is one more sentence to cover it. What would it cost to say, I was wrong? A minute of embarrassment, perhaps, before people who will soon forget. The prayer in 3:194 asks for safety from the other kind: do not disgrace us on the Day of Resurrection. Whoever makes that prayer can begin today by telling the truth.",
+            "bn": "আয়াতটি তাই ছোট একটা মুহূর্তের পাহারা হিসেবে ঘরে নিয়ে যাওয়া যায়। আমরা শুধু কাউকে বলা মিথ্যার কথা বলছি, আল্লাহ যে পুরোনো গুনাহ ঢেকে রেখেছেন তার কথা নয়। আমি একটা মিথ্যা বলেছি, কেউ সে কথা জিজ্ঞেস করেছে, আমার মুখ গরম হয়ে উঠছে। সহজ পথ হলো আরেকটা কথা বলে সেটা ঢেকে দেওয়া। 'আমার ভুল হয়েছে' বলতে কতটুকু খরচ হবে? হয়তো এক মিনিটের লজ্জা, এমন মানুষের সামনে যারা একটু পরেই ভুলে যাবে। ৩:১৯৪ আয়াতের দোয়া অন্য লাঞ্ছনাটা থেকে বাঁচতে চায়: কিয়ামতের দিন আমাদের লাঞ্ছিত করবেন না। এ দোয়া যে করে, সে আজই শুরু করতে পারে সত্যটা বলে।"
+          }
+        ]
+      }
+    ]
+  },
   "9:64": {
     "sections": [
       {

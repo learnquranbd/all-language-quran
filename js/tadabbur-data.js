@@ -83655,6 +83655,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah gives to each thing and then shows it its way; thank Him for both, respect the way He made others, and ask Him for your next step.",
     "lessonBn": "আল্লাহ প্রতিটি জিনিসকে দান করেন, তারপর পথ দেখান; দুটোর জন্যই তাঁর শুকরিয়া করুন, অন্যকে তিনি যেভাবে গড়েছেন তার সম্মান করুন, আর সামনের পদক্ষেপ তাঁর কাছেই চান।"
+  },
+  "9:63": {
+    "reflectionEn": "Someone swears to a lie and the listeners nod. The moment passes, and he thinks the shame has passed with it. This verse asks what he did not stop to ask himself: on whose side of the line am I standing now? Whoever sets himself against Allah and His Messenger has the Fire, and that, it says, is the great disgrace. A red face in front of people is a small thing beside it. The verse describes a stance, and it gives me no right to pin that stance on anyone I know. For myself it is a reminder: if I have begun to drift toward that line, the way back is open. What embarrassment am I running from today, and where is the running taking me?",
+    "reflectionBn": "কেউ মিথ্যা কসম খেল, আর শ্রোতারা মাথা নেড়ে মেনে নিল। মুহূর্তটা কেটে গেল। সে ভাবল, লজ্জাটাও বুঝি কেটে গেছে। যে প্রশ্ন সে থেমে নিজেকে করেনি, এ আয়াত সেটাই করে: আমি এখন সীমারেখার কোন পাশে দাঁড়িয়ে আছি? যে আল্লাহ ও তাঁর রাসূলের বিপক্ষে দাঁড়ায়, তার জন্য আগুন। আয়াত বলছে, বড় লাঞ্ছনা সেটাই। মানুষের সামনে মুখ লাল হওয়া তার পাশে সামান্য ব্যাপার। আয়াতটি একটা অবস্থানের কথা বলে। চেনা কারও গায়ে সেই অবস্থান সেঁটে দেওয়ার অধিকার আমাকে দেয় না। আমার নিজের জন্য এটি মনে করিয়ে দেয়: ওই রেখার দিকে সরতে শুরু করে থাকলেও ফেরার পথ খোলা। আজ আমি কোন লজ্জা থেকে পালাচ্ছি, আর সেই দৌড় আমাকে কোথায় নিয়ে যাচ্ছে?",
+    "pointsEn": [
+      "What small untruth have I been covering lately, and what has the covering already cost me?",
+      "Is there a command of Allah I have started to treat lightly, without ever deciding to?",
+      "What have I been taught for years and still live as though nobody had told me?",
+      "Do I call someone an enemy of Allah when what he really opposed was me?",
+      "If I have an untruth to put right today, who would I have to speak to first?"
+    ],
+    "pointsBn": [
+      "ইদানীং কোন ছোট মিথ্যাটা আমি ঢেকে চলেছি, আর ঢাকতে গিয়ে এর মধ্যেই কী কী খুইয়েছি?",
+      "আল্লাহর এমন কোনো হুকুম কি আছে, যা আমি কখনো ভেবেচিন্তে ঠিক না করেই হালকাভাবে নিতে শুরু করেছি?",
+      "বছরের পর বছর কোন কথাটা আমাকে শেখানো হয়েছে, অথচ আমি চলি যেন কেউ কোনোদিন বলেইনি?",
+      "কেউ আসলে আমার বিরোধিতা করেছে, অথচ আমি কি তাকে আল্লাহর দুশমন বলে বসি?",
+      "আজই যদি কোনো মিথ্যা শুধরে নিতে চাই, সবার আগে কার সঙ্গে কথা বলতে হবে?"
+    ],
+    "lessonEn": "Do not buy relief from a passing embarrassment by stepping away from Allah; the disgrace to fear is the one that lasts, so turn back while you can.",
+    "lessonBn": "ক্ষণিকের লজ্জা এড়াতে গিয়ে আল্লাহর কাছ থেকে সরে যাবেন না। যে লাঞ্ছনা শেষ হয় না, ভয়টা তাকেই করুন, আর সময় থাকতে ফিরে আসুন।"
   }
 };
 
