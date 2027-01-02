@@ -2367,6 +2367,174 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "32:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Among Them, Leaders",
+          "bn": "তাদের ভেতর থেকেই নেতা"
+        },
+        "p": [
+          {
+            "en": "Wa-ja'alna minhum a'immatan yahduna bi-amrina: and We made from among them leaders who guide by Our command. Then comes their patience, and then wa-kanu bi-ayatina yuqinun, and they were certain of Our signs. The verse just before, 32:23, spoke of the Book given to Musa (AS) and of guidance for the Children of Israel. At-Tabari, al-Baghawi and al-Muyassar explain from among them as from the Children of Israel.",
+            "bn": "ওয়া জাআলনা মিনহুম আইম্মাতাই ইয়াহদূনা বিআমরিনা: আর আমি তাদের মধ্য থেকে এমন নেতা বানিয়েছিলাম, যারা আমার নির্দেশে পথ দেখাত। এরপর আসে তাদের সবরের কথা। তারপর ওয়া কানূ বিআয়াতিনা ইউকিনূন: আর আমার আয়াতসমূহে তাদের ইয়াকীন ছিল। ঠিক আগের আয়াত ৩২:২৩-এ ছিল মূসা (আঃ)-কে দেওয়া কিতাব আর বনী ইসরাঈলের হেদায়েতের কথা। তাবারী, বাগাভী ও মুয়াসসার তিনটিতেই 'তাদের মধ্য থেকে' মানে বনী ইসরাঈলের মধ্য থেকে।"
+          },
+          {
+            "en": "As-Sa'di reads the two verses as one picture. The Book sent down to them was guidance, he says, and those of them who believed in it were of two kinds: leaders who guide by Allah's command, and followers who are guided through them. The first kind he places in the rank of the siddiqin, the highest after prophethood and messengership. The second kind he calls muhtadun, guided. Someone who leads nobody and follows good guidance faithfully is already inside this picture.",
+            "bn": "সা'দী দুই আয়াতকে একটি ছবি হিসেবে পড়েন। তিনি বলেন, তাদের কাছে নাযিল হওয়া কিতাবটি ছিল হেদায়েত, আর তাদের মধ্যে যারা তাতে ঈমান এনেছিল তারা দুই দলের। একদল নেতা, যারা আল্লাহর নির্দেশে পথ দেখায়। আরেক দল অনুসারী, যারা তাদের মাধ্যমে পথ পায়। প্রথম দলকে তিনি রাখেন সিদ্দীকদের মর্যাদায়, নবুওয়াত ও রিসালাতের পরেই যার স্থান। দ্বিতীয় দলকে তিনি বলেন মুহতাদূন, হেদায়েতপ্রাপ্ত। যে কাউকে নেতৃত্ব দেয় না, শুধু ভালো পথনির্দেশ মন দিয়ে মেনে চলে, সেও এই ছবির ভেতরেই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Followed in Good or Ill",
+          "bn": "ভালোতেও ইমাম, মন্দেও ইমাম"
+        },
+        "p": [
+          {
+            "en": "A'immah is the plural of imam, and at-Tabari begins with the plain sense: an imam is whoever is followed, in good or in evil. Here, he explains, it means that Allah made from among them leaders in good, who are followed and by whose guidance people are guided. He supports this with Qatada's gloss, heads in good. Al-Qurtubi says leaders and models whom people follow in their religion.",
+            "bn": "আইম্মাহ শব্দটি ইমামের বহুবচন। তাবারী শুরু করেন সোজা অর্থ দিয়ে: ইমাম সে-ই, যার অনুসরণ করা হয়, ভালো কাজে হোক বা মন্দ কাজে। তাঁর ব্যাখ্যায় এখানে উদ্দেশ্য হলো, আল্লাহ তাদের মধ্য থেকে কল্যাণের নেতা বানিয়েছিলেন, যাদের অনুসরণ করা হয় এবং যাদের দেখানো পথে মানুষ চলে। এর সমর্থনে তিনি কাতাদার ব্যাখ্যা আনেন: কল্যাণের কাজে প্রধান। কুরতুবী বলেন, এমন নেতা ও আদর্শ, দ্বীনের ব্যাপারে মানুষ যাদের অনুসরণ করে।"
+          },
+          {
+            "en": "The Qur'an uses the word both ways. In 28:41 there are imams who call to the Fire, and the reflection on 28:41 and 28:42 sets the two kinds side by side. In 21:73 the same three words as here, a'immatan yahduna bi-amrina, describe Ibrahim, Ishaq and Ya'qub (AS), and there the verse goes on to the good deeds revealed to them. Here it goes on to patience and certainty.",
+            "bn": "কুরআনে শব্দটি দুভাবেই এসেছে। ২৮:৪১ আয়াতে আছে এমন ইমাম, যারা আগুনের দিকে ডাকে। ২৮:৪১ ও ২৮:৪২ আয়াতের আলোচনায় দুই রকম ইমামকে পাশাপাশি রাখা হয়েছে। আবার ২১:৭৩ আয়াতে হুবহু এখানকার তিনটি শব্দ, আইম্মাতাই ইয়াহদূনা বিআমরিনা, এসেছে ইবরাহীম, ইসহাক ও ইয়াকূব (আঃ)-এর বেলায়। সেখানে এর পরে আছে তাঁদের কাছে ওহী করা নেক আমলের কথা, আর এখানে আছে সবর ও ইয়াকীন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Prophets, or Those Who Followed",
+          "bn": "নবীগণ, নাকি তাঁদের অনুসারী"
+        },
+        "p": [
+          {
+            "en": "Who were they? Al-Baghawi says the prophets who were among them, and then reports that Qatada said the followers of the prophets. Al-Qurtubi reports it the other way round: it was said that the prophets are meant, and Qatada said so; and it was said that the jurists and scholars are meant. So the reports about Qatada differ, and he is named on both sides. The report at-Tabari gives from Qatada through his own chain says only heads in good, and does not say which. The question stays open here.",
+            "bn": "কারা ছিলেন তাঁরা? বাগাভী বলেন, তাদের মধ্যে যে নবীগণ ছিলেন তাঁরা। এরপর জানান, কাতাদা বলেছেন নবীদের অনুসারীরা। কুরতুবীর বর্ণনা উল্টো: বলা হয়েছে, উদ্দেশ্য নবীগণ, আর কাতাদা এ কথাই বলেছেন। আবার বলা হয়েছে, উদ্দেশ্য ফকীহ ও আলেমগণ। অর্থাৎ কাতাদার মত নিয়ে বর্ণনা দুই রকম, তাঁর নাম দুই পক্ষেই পাওয়া যাচ্ছে। তাবারী নিজের সনদে কাতাদা থেকে যা এনেছেন তাতে আছে শুধু 'কল্যাণের কাজে প্রধান', কারা তা বলা নেই। প্রশ্নটি তাই এখানে খোলাই রইল।"
+          },
+          {
+            "en": "As-Sa'di says scholars of the revealed law and of the ways of guidance, guided in themselves, who guide others with that same guidance. Ma'arif al-Qur'an, whose comment covers 32:24 to 32:26, speaks of religious leadership given to some of the sages of the Children of Israel. Al-Muyassar says guides and callers to good. Ibn Kathir says they guided to the truth, called to good, enjoined right and forbade wrong.",
+            "bn": "সা'দী বলেন, তাঁরা শরীয়ত ও হেদায়েতের পথ জানা আলেম। তাঁরা নিজেরা হেদায়েতপ্রাপ্ত, আর সেই হেদায়েত দিয়েই অন্যকে পথ দেখান। মাআরিফুল কুরআনের আলোচনাটি ৩২:২৪ থেকে ৩২:২৬ পর্যন্ত একসঙ্গে। সেখানে আছে, বনী ইসরাঈলের কিছু মনীষীকে দ্বীনি নেতৃত্ব দেওয়া হয়েছিল। মুয়াসসার বলে, তাঁরা পথপ্রদর্শক ও কল্যাণের দিকে আহ্বানকারী। ইবন কাসীর বলেন, তাঁরা সত্যের পথ দেখাতেন, ভালোর দিকে ডাকতেন, সৎ কাজের আদেশ দিতেন আর অসৎ কাজে নিষেধ করতেন।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse itself. A general narration in Sahih al-Bukhari (3455), from Abu Hurayra (RA), says that prophets led the Children of Israel one after another, and that there is none after him ﷺ; its wording is in the reflection on 2:40. It does not tell us whom this verse means, so both views stand.",
+            "bn": "এখানে পড়া কোনো তাফসীরে এই আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেওয়া হয়নি। সহীহ বুখারীতে (৩৪৫৫) আবু হুরায়রা (রাঃ) থেকে একটি সাধারণ বর্ণনা আছে: বনী ইসরাঈলকে একের পর এক নবী নেতৃত্ব দিয়েছেন, আর নবী ﷺ-এর পরে কোনো নবী নেই। তার শব্দগুলো আছে ২:৪০ আয়াতের আলোচনায়। তবে এই আয়াতে কারা উদ্দেশ্য, তা এ থেকে জানা যায় না। তাই দুটি মতই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Permission and Support to Guide",
+          "bn": "পথ দেখানোর অনুমতি ও শক্তি"
+        },
+        "p": [
+          {
+            "en": "Yahduna bi-amrina, they guide by Our command. At-Tabari explains it as guiding their followers, and those who accept from them, by Our leave to them for that and by Our strengthening them for it. Al-Qurtubi explains guiding as calling people to Our obedience, and by Our command as meaning that We commanded them to do so. Then he adds a second reading under it was said: they guide people to Our religion.",
+            "bn": "ইয়াহদূনা বিআমরিনা: তারা আমার নির্দেশে পথ দেখায়। তাবারীর ব্যাখ্যায়, তারা পথ দেখায় নিজেদের অনুসারীদের আর যারা তাদের কথা গ্রহণ করে তাদের। সেটা করে আল্লাহর দেওয়া অনুমতিতে এবং এ কাজে তাঁর জোগানো শক্তিতে। কুরতুবীর মতে পথ দেখানো মানে মানুষকে আল্লাহর আনুগত্যের দিকে ডাকা, আর 'আমার নির্দেশে' মানে আমি তাদের এ কাজের হুকুম দিয়েছি। এরপর 'বলা হয়েছে' বলে তিনি আরেকটি অর্থ আনেন: তারা মানুষকে আমার দ্বীনের পথ দেখায়।"
+          },
+          {
+            "en": "The reflection on 21:73 shows at-Tabari reading the same phrase there as Allah's commanding them to guide. Here he dwells on the help that comes with the task, leave to begin it and strength to carry it. His words those who accept from them hold a quiet limit too, as we read them: whether another heart accepts is not in the guide's hands.",
+            "bn": "২১:৭৩ আয়াতের আলোচনায় দেখা যায়, একই কথাকে তাবারী সেখানে পড়েছেন পথ দেখানোর জন্য আল্লাহর হুকুম হিসেবে। এখানে তিনি জোর দেন কাজের সঙ্গে আসা সাহায্যের ওপর: শুরু করার অনুমতি, আর চালিয়ে যাওয়ার শক্তি। আর তাঁর 'যারা তাদের কথা গ্রহণ করে' কথাটিতে আমরা একটা নীরব সীমারেখাও দেখি। আরেকজনের মন তা নেবে কি না, সেটা পথপ্রদর্শকের হাতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lamma Sabaru, Lima Sabaru",
+          "bn": "লাম্মা সাবারূ, লিমা সাবারূ"
+        },
+        "p": [
+          {
+            "en": "The clause on patience has two recitations. At-Tabari gives lamma sabaru, with a doubled mim, to the reciters of Madinah and Basra in general and some of Kufa; it means when they were patient. He gives lima sabaru to the reciters of Kufa in general; it means for their patience, because of it. Al-Baghawi names Hamza and al-Kisa'i for lima and says the rest read lamma. Al-Qurtubi, for lima, names Yahya, Hamza, al-Kisa'i, Khalaf, and Ruways from Ya'qub, and says Abu 'Ubayd chose it. Both explain the two forms as at-Tabari does.",
+            "bn": "সবরের অংশটির দুটি কিরাআত আছে। তাবারী জানান, মদীনা ও বসরার সাধারণ কারীগণ আর কুফার কেউ কেউ পড়েছেন লাম্মা সাবারূ, মীমে তাশদীদ দিয়ে। অর্থ: যখন তারা সবর করেছিল। আর কুফার সাধারণ কারীগণ পড়েছেন লিমা সাবারূ। অর্থ: তাদের সবরের জন্য, সবরের কারণে। বাগাভী লিমা পাঠে নাম নেন হামযা ও কিসাঈর, আর বলেন বাকিরা পড়েছেন লাম্মা। কুরতুবী লিমা পাঠে নাম নেন ইয়াহইয়া, হামযা, কিসাঈ, খালাফ আর ইয়াকূব থেকে রুওয়াইসের, এবং জানান যে আবু উবাইদ এটি বেছে নিয়েছেন। দুই পাঠের অর্থ দুজনই তাবারীর মতোই বলেন।"
+          },
+          {
+            "en": "At-Tabari does not choose. They are two well-known recitations, he says, close in meaning, and whoever recites either one is correct. One points to a time and the other to a cause. Heard together they answer when these people were raised, and why; that is our own reflection, not a commentator's. Whoever hears the less familiar form in prayer has heard the Qur'an, not a mistake.",
+            "bn": "তাবারী দুটির একটিকে বেছে নেন না। তিনি বলেন, দুটিই সুপরিচিত কিরাআত, অর্থে কাছাকাছি, আর যে যেটিই পড়ুক সে ঠিক পড়েছে। একটি বোঝায় সময়, অন্যটি কারণ। পাশাপাশি শুনলে দুটি পাঠ একই মানুষদের নিয়ে দুটি প্রশ্নের জবাব দেয়: কখন তাঁদের ওপরে তোলা হলো, আর কেন। এটা অবশ্য আমাদের ভাবনা, কোনো তাফসীরকারের সিদ্ধান্ত নয়। কারও নামাযে কম চেনা পাঠটি কানে এলে বুঝবেন, কুরআনই শুনছেন, ভুল কিছু নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Held to Duty, Held From Dunya",
+          "bn": "হুকুমে অটল, দুনিয়ার টানে সংযত"
+        },
+        "p": [
+          {
+            "en": "Patient with what? The verse leaves it unsaid, and the commentators fill it in. Ibn Kathir: with Allah's commands, with leaving what He forbade, and with believing His messengers and following what they brought. Al-Muyassar adds calling to Allah and bearing harm in His path. Al-Baghawi says patient upon their religion and upon the affliction from their enemy in Egypt; al-Qurtubi, upon religion and affliction. As-Sa'di's list begins somewhere quieter: patience with learning and with teaching, then with calling to Allah and the harm met there.",
+            "bn": "সবর কিসের ওপর? আয়াত তা বলে দেয়নি, তাফসীরকারেরা বলেছেন। ইবন কাসীর: আল্লাহর হুকুম মানায়, তাঁর নিষেধ করা কাজ ছাড়ায়, আর রাসূলদের বিশ্বাস করে তাঁদের আনা বিষয় মেনে চলায়। মুয়াসসার যোগ করে আল্লাহর দিকে ডাকা আর তাঁর পথে কষ্ট সওয়ার কথা। বাগাভী বলেন, নিজেদের দ্বীনের ওপর এবং মিসরে শত্রুর দেওয়া বিপদের ওপর সবর। কুরতুবী বলেন, দ্বীন ও বিপদের ওপর। সা'দীর তালিকা শুরু হয় আরও নিরিবিলি জায়গা থেকে: শেখা ও শেখানোয় সবর, তারপর আল্লাহর দিকে ডাকা আর সে পথে পাওয়া কষ্টে সবর।"
+          },
+          {
+            "en": "A second line of readings looks at what they held back from. Ibn Kathir reports from Qatada and Sufyan, and likewise from al-Hasan ibn Salih, that they were patient in keeping away from the world. Al-Qurtubi carries that meaning as a second view. At-Tabari joins the two in his paraphrase: they were patient in Our obedience and turned themselves away from the pleasures and desires of the world. Sufyan drew the lesson: that is how these people were, and a man should not be an imam who is followed until he guards himself from the world.",
+            "bn": "আরেক ধারার ব্যাখ্যা দেখে, তারা কী থেকে নিজেদের সামলে রেখেছিল। ইবন কাসীর কাতাদা ও সুফিয়ান থেকে, আর একইভাবে হাসান ইবন সালিহ থেকে বর্ণনা করেন: তারা দুনিয়া থেকে দূরে থাকায় সবর করেছিল। কুরতুবী এ অর্থটি দ্বিতীয় মত হিসেবে আনেন। তাবারী নিজের ভাষ্যে দুটিকে মেলান: তারা আল্লাহর আনুগত্যে সবর করেছিল এবং দুনিয়ার ভোগ আর কামনা থেকে মন ফিরিয়ে নিয়েছিল। সুফিয়ান এখান থেকে শিক্ষাটা টানেন: এই মানুষগুলো এমনই ছিলেন, আর কোনো লোক নিজেকে দুনিয়া থেকে বাঁচিয়ে না চলা পর্যন্ত অনুসরণীয় ইমাম হওয়ার যোগ্য নয়।"
+          },
+          {
+            "en": "Ibn Kathir also relates that Sufyan was asked about a saying of 'Ali (RA), that patience stands to faith as the head stands to the body. This verse is quoted there, and his answer plays on the word: since they took hold of the head of the matter, they became heads. Ma'arif al-Qur'an explains patience here as staying firm on Allah's injunctions and holding the desiring self in check.",
+            "bn": "ইবন কাসীর আরও বর্ণনা করেন, সুফিয়ানকে জিজ্ঞেস করা হলো আলী (রাঃ)-এর একটি কথা নিয়ে: দেহের জন্য মাথা যেমন, ঈমানের জন্য সবর তেমন। সেখানে এই আয়াতটি পড়া হয়, আর তাঁর জবাবে আছে 'মাথা' শব্দের খেলা: তারা যখন আসল বিষয়ের মাথাটা ধরল, তখন নিজেরাই হয়ে গেল মাথা। মাআরিফুল কুরআনের ব্যাখ্যায় এখানে সবর মানে আল্লাহর বিধানে অটল থাকা আর নফসের চাওয়াকে লাগাম দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sure Because They Had Learned",
+          "bn": "শিখেছিল বলেই এত নিশ্চিত"
+        },
+        "p": [
+          {
+            "en": "Wa-kanu bi-ayatina yuqinun. At-Tabari: they were people of certainty in what Our proofs had pointed them to, people who affirmed the truth that had become clear to them, and who believed in Our messengers and the verses of Our Book. As-Sa'di defines the certainty itself as complete knowledge that makes action necessary. They learned soundly, took each question from its evidence, and kept learning and weighing many proofs until they reached it. On his account, the road to certainty is study.",
+            "bn": "ওয়া কানূ বিআয়াতিনা ইউকিনূন। তাবারী বলেন, আল্লাহর প্রমাণগুলো যেদিকে পথ দেখিয়েছিল তাতে তাদের ইয়াকীন ছিল, যে সত্য তাদের কাছে স্পষ্ট হয়েছিল তা তারা মেনে নিয়েছিল, আর ঈমান রেখেছিল তাঁর রাসূলদের ওপর ও তাঁর কিতাবের আয়াতের ওপর। সা'দী ইয়াকীনের সংজ্ঞা দেন: পূর্ণ জ্ঞান, যা আমল করতে বাধ্য করে। তারা সঠিকভাবে শিখেছে, প্রতিটি বিষয় নিয়েছে তার দলীল থেকে, আর শিখতে শিখতে, একের পর এক দলীল যাচাই করতে করতে সেখানে পৌঁছেছে। তাঁর কথায় ইয়াকীনের রাস্তা হলো শেখা।"
+          },
+          {
+            "en": "He closes with a line that Ibn Kathir also carries, from some of the scholars: through patience and certainty, leadership in the religion is reached. Ibn Kathir passes on another saying, from Sufyan through Waki': the religion cannot do without knowledge, as the body cannot do without bread. Bread is a daily need, so to us the image suggests small portions taken regularly: a verse understood today, a doubt taken to someone who knows. Having doubts, or losing patience, shuts nobody out; as-Sa'di's leaders arrived by learning.",
+            "bn": "শেষে তিনি এমন একটি কথা বলেন, যা ইবন কাসীরও কিছু আলেমের বরাতে এনেছেন: সবর ও ইয়াকীন দিয়েই দ্বীনের নেতৃত্বে পৌঁছা যায়। এর পাশে ইবন কাসীর ওয়াকী'র সূত্রে সুফিয়ানের আরেকটি কথা আনেন: দেহের যেমন রুটি ছাড়া চলে না, দ্বীনের তেমনি জ্ঞান ছাড়া চলে না। রুটি রোজকার দরকার। ছবিটা তাই আমাদের মনে করিয়ে দেয় নিয়মিত অল্প অল্প নেওয়ার কথা: আজ একটি আয়াত বোঝা, মনের খটকাটা জানেন এমন কারও কাছে নিয়ে যাওয়া। মনে সন্দেহ এলে বা সবর হারালে কারও জন্য দরজা বন্ধ হয়ে যায় না। সা'দীর বর্ণনার নেতারাও শিখতে শিখতেই পৌঁছেছিলেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an pairs the two qualities with practice and knowledge: patience is perfection in deeds, certainty is perfection in knowing. It then notices the order: patience is named first, though knowledge usually comes before practice. It takes a strong hint from that: knowledge with no matching practice carries no weight with Allah. As-Sa'di's definition of certainty, knowledge that makes action necessary, points the same way.",
+            "bn": "মাআরিফুল কুরআন গুণ দুটিকে মেলায় আমল আর ইলমের সঙ্গে: সবর হলো আমলের পূর্ণতা, ইয়াকীন ইলমের পূর্ণতা। তারপর নজর দেয় ক্রমের দিকে। সাধারণত আগে আসে ইলম, পরে আমল, অথচ এখানে সবরের নামই আগে। এতে মাআরিফুল কুরআন জোরালো ইঙ্গিত দেখে: যে ইলমের সঙ্গে আমল নেই, আল্লাহর কাছে তার কোনো মূল্য নেই। সা'দীর সংজ্ঞাও সেদিকেই যায়: ইয়াকীন এমন জ্ঞান, যা আমল করতে বাধ্য করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Station Kept by Keeping On",
+          "bn": "যে মর্যাদা ধরে রাখতে হয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads a warning in the same clause. When they were patient there were leaders among them; then, when they altered and twisted the words, that station was taken from them and their hearts became hard. He then recalls 45:16 and 45:17, the favours given to the Children of Israel and the differing that came only after knowledge. The reflection on 45:17 follows that story. On his reading the rank rested on qualities, and did not outlast them.",
+            "bn": "ইবন কাসীর একই অংশে একটি সতর্কবার্তাও পড়েন। যখন তারা সবর করেছিল, তখন তাদের মধ্যে নেতা ছিলেন। পরে যখন তারা কালামকে বদলাল ও বিকৃত করল, তখন সেই মর্যাদা তাদের কাছ থেকে নিয়ে নেওয়া হলো, আর তাদের অন্তর শক্ত হয়ে গেল। এরপর তিনি মনে করান ৪৫:১৬ ও ৪৫:১৭: বনী ইসরাঈলকে দেওয়া নেয়ামত, আর জ্ঞান আসার পরেই তাদের মতভেদ। সেই কাহিনি আছে ৪৫:১৭ আয়াতের আলোচনায়। তাঁর ব্যাখ্যায় মর্যাদা দাঁড়িয়ে ছিল কিছু গুণের ওপর, গুণ চলে যাওয়ার পর তা আর থাকেনি।"
+          },
+          {
+            "en": "The verse itself is praise: it honours people from the Children of Israel. What Ibn Kathir adds describes some people of a past age. Neither licenses insult, suspicion or harm against any living person or community, Jews today included, and the verse names no living person or group as leaders. The warning is for whoever holds a Book now: having once been worth following does not keep anyone so for ever.",
+            "bn": "আয়াতটি নিজে প্রশংসা। এটি বনী ইসরাঈলেরই কিছু মানুষকে সম্মান দেয়। ইবন কাসীর যা যোগ করেন, তা অতীত যুগের কিছু মানুষের বর্ণনা। এর কোনোটিই আজকের কোনো মানুষ বা সম্প্রদায়কে অপমান, সন্দেহ বা ক্ষতি করার অনুমতি দেয় না, আজকের ইহুদিদেরও নয়। আর আজকের কোনো ব্যক্তি বা দলকে আয়াতটি নেতা বলে ঘোষণাও করে না। সতর্কবার্তাটা তার জন্য, যার হাতে এখন কিতাব আছে। একসময় অনুসরণের যোগ্য ছিলেন বলেই কেউ চিরকাল যোগ্য থাকেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Patient, and Free to Leave",
+          "bn": "সবর মানে পড়ে থাকা নয়"
+        },
+        "p": [
+          {
+            "en": "Nothing here tells anyone to stay where they are being harmed. This is our own reflection, drawn from two other verses. Al-Baghawi's reading places the patience in Egypt, under an enemy's affliction. Yet Musa and Harun (AS) were sent to ask that the Children of Israel be let go and not tormented (20:47), and Musa (AS) was told to travel with them by night (20:77). They were patient, and they left. So this verse must not be used to hold a person in a violent home or a cruel job. Seeking help, safety and a lawful remedy can itself be done patiently.",
+            "bn": "যেখানে ক্ষতি হচ্ছে সেখানেই থেকে যেতে এ আয়াত কাউকে বলে না। এটি আমাদের নিজেদের ভাবনা, অন্য দুটি আয়াত থেকে নেওয়া। বাগাভীর ব্যাখ্যায় এই সবর ছিল মিসরে, শত্রুর দেওয়া বিপদের মধ্যে। অথচ মূসা ও হারূন (আঃ)-কে পাঠানো হয়েছিল এই দাবি নিয়ে যে বনী ইসরাঈলকে যেতে দেওয়া হোক, তাদের যেন কষ্ট দেওয়া না হয় (২০:৪৭)। আর মূসা (আঃ)-কে বলা হয়েছিল তাদের নিয়ে রাতে বেরিয়ে পড়তে (২০:৭৭)। তারা সবরও করেছে, চলেও গেছে। তাই মারধরের সংসারে বা নিষ্ঠুর কাজের জায়গায় কাউকে আটকে রাখতে এ আয়াত ব্যবহার করা চলবে না। সাহায্য চাওয়া, নিরাপদ জায়গায় যাওয়া, বৈধ প্রতিকার খোঁজা, এসবও সবরের সঙ্গেই করা যায়।"
+          },
+          {
+            "en": "Two general narrations, not attached to this verse, touch its two qualities. Al-Bukhari (1469) has patience called the best and widest of gifts; the wording is in the reflection on 11:115. Ibn Majah (3849), who gives no grading there, records from Awsat al-Bajali that Abu Bakr (RA), after the Prophet ﷺ had passed away, recalled him standing in that same place a year before. Abu Bakr wept, and then came the counsel quoted next.",
+            "bn": "দুটি সাধারণ বর্ণনা এ আয়াতের দুই গুণের কথা বলে, যদিও কোনোটিই এ আয়াতের সঙ্গে জোড়া নয়। বুখারীতে (১৪৬৯) সবরকে বলা হয়েছে সবচেয়ে ভালো ও প্রশস্ত দান। তার শব্দগুলো আছে ১১:১১৫ আয়াতের আলোচনায়। আরেকটি আছে ইবন মাজাহতে (৩৮৪৯), আওসাত আল-বাজালী থেকে। ইবন মাজাহ সেখানে হাদীসটির কোনো মান উল্লেখ করেননি। নবী ﷺ-এর ইন্তেকালের পর আবু বকর (রাঃ) স্মরণ করলেন, এক বছর আগে নবী ﷺ ঠিক এই জায়গাতেই দাঁড়িয়েছিলেন। আবু বকর (রাঃ) কাঁদলেন, তারপর এল নিচের উপদেশ।"
+          },
+          {
+            "en": "\"You must adhere to the truth, for with it comes righteousness and they both lead to Paradise. And you must beware of lying for with it comes immorality, and they both lead to Hell. Ask Allah for Al-Mu'afah, for no one is given anything after certainty that is better than Mu'afah. Do not envy one another, do not hate one another, do not sever ties with one another, do not turn your backs on one another and be, O slaves of Allah, brothers.\" Mu'afah is being kept safe and well.",
+            "bn": "\"তোমরা সত্যকে আঁকড়ে ধরো, কারণ সত্য থাকে নেকির সঙ্গে, আর দুটোই জান্নাতে। মিথ্যা থেকে দূরে থাকো, কারণ মিথ্যা থাকে পাপাচারের সঙ্গে, আর দুটোই জাহান্নামে। আল্লাহর কাছে মুআফাত চাও, কারণ ইয়াকীনের পরে মুআফাতের চেয়ে ভালো একটি জিনিসও কাউকে দেওয়া হয়নি। তোমরা একে অন্যকে হিংসা কোরো না, ঘৃণা কোরো না, সম্পর্ক ছিন্ন কোরো না, একে অন্যের দিক থেকে মুখ ফিরিয়ে নিয়ো না। আল্লাহর বান্দারা, ভাই ভাই হয়ে থাকো।\" (আমাদের অনুবাদ) মুআফাত মানে বিপদ থেকে নিরাপদ ও সুস্থ থাকা।"
+          },
+          {
+            "en": "So certainty and safety can be asked for in one breath, and wanting to be safe is no crack in anyone's patience. Most of us will lead only a few people: a child, a colleague, a friend who asks. Before the next piece of advice: am I holding to this myself, and am I sure of it? A supplication composed here from the verse: O Allah, make us patient upon Your command, certain of Your signs, and a means of guidance for those near us.",
+            "bn": "তাহলে ইয়াকীন আর নিরাপত্তা একই সঙ্গে চাওয়া যায়, আর নিরাপদ থাকতে চাওয়া কারও সবরে ফাটল নয়। আমাদের বেশির ভাগের নেতৃত্ব অল্প কজনের ওপর: একটি সন্তান, কোনো সহকর্মী, পরামর্শ চাইতে আসা বন্ধু। পরের পরামর্শটা দেওয়ার আগে নিজেকে জিজ্ঞেস করি: আমি নিজে কি এটা ধরে আছি? এ নিয়ে আমি কি সত্যিই নিশ্চিত? আয়াতের শব্দ ধরে এখানে সাজানো একটি দোয়া: হে আল্লাহ, আমাদের আপনার হুকুমের ওপর ধৈর্যশীল করুন, আপনার আয়াতসমূহে ইয়াকীন দিন, আর কাছের মানুষদের জন্য আমাদের হেদায়েতের মাধ্যম বানান।"
+          }
+        ]
+      }
+    ]
+  },
   "32:27": {
     "sections": [
       {

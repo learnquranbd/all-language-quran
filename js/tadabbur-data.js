@@ -81097,6 +81097,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No one can hold back what Allah opens or release what He holds back: ask Him first, and never read another person's closed door as a verdict on them.",
     "lessonBn": "আল্লাহ যে রহমত খোলেন তা কেউ আটকাতে পারে না, তিনি যা আটকে রাখেন তা কেউ ছাড়াতে পারে না। তাই আগে তাঁর কাছেই চান, আর কারও বন্ধ দরজা দেখে তার ব্যাপারে রায় দেবেন না।"
+  },
+  "32:24": {
+    "reflectionEn": "A Book had been given to guide a whole people, and then the verse looks at the people themselves. From among them Allah raised leaders who guided by His command. It does not mention their families, their wealth or their voices. It names two things: they were patient, and they were certain of His signs. Neither can be seen from the back of a crowd. Patience is mostly private, a duty kept or a wish refused. Certainty grows slowly, one sign understood and lived by. This is no order to stay where I am being harmed; patience can hold on to Allah and still walk towards safety. So before I ask who listens to me, I can ask what I am holding on to, and how sure I am.",
+    "reflectionBn": "গোটা এক জাতিকে পথ দেখাতে একটি কিতাব দেওয়া হয়েছিল। তারপর আয়াতের চোখ পড়ে মানুষগুলোর ওপর। তাদের ভেতর থেকেই আল্লাহ এমন নেতা বানালেন, যারা তাঁর নির্দেশে পথ দেখাত। তাদের বংশ, সম্পদ বা গলার জোরের কথা এখানে নেই। আছে দুটি কথা: তারা সবর করেছিল, আর আল্লাহর আয়াতে তাদের ইয়াকীন ছিল। ভিড়ের পেছন থেকে এর কোনোটাই চোখে পড়ে না। সবরের বেশির ভাগটাই আড়ালের ব্যাপার, কোনো দায়িত্ব ধরে রাখা, কোনো ইচ্ছাকে না বলা। ইয়াকীনও বাড়ে ধীরে, একেকটা নিদর্শন বুঝে, তারপর সেই মতো চলে। যেখানে আমার ক্ষতি হচ্ছে সেখানে পড়ে থাকার হুকুম এটি নয়। আল্লাহকে আঁকড়ে ধরেও নিরাপদ জায়গার দিকে হাঁটা যায়। তাই কে আমার কথা শোনে, সে প্রশ্নের আগে নিজেকে জিজ্ঞেস করি: আমি কী ধরে আছি, আর তাতে আমার বিশ্বাস কতটা পাকা?",
+    "pointsEn": [
+      "Who takes their direction from me, at home, at work or among friends, and where is it taking them?",
+      "Which duty do I keep only while it is easy, and what would patience with it look like this week?",
+      "What do I say I am certain of that my daily choices do not yet show?",
+      "Which sign or verse could I study properly, until I understand it well enough to live by it?",
+      "Have I ever told someone to be patient when what they needed from me was help to reach safety?"
+    ],
+    "pointsBn": [
+      "ঘরে, কাজে বা বন্ধুদের মধ্যে কে আমাকে দেখে পথ ঠিক করে? সেই পথ তাকে কোথায় নিয়ে যাচ্ছে?",
+      "কোন দায়িত্বটা আমি কেবল সহজ থাকলেই পালন করি? এ সপ্তাহে সেটাতে সবর করলে তা দেখতে কেমন হবে?",
+      "কোন বিষয়ে মুখে বলি আমার পাকা বিশ্বাস আছে, অথচ রোজকার সিদ্ধান্তে তার ছাপ পড়ে না?",
+      "কোন আয়াত বা নিদর্শন আমি ভালো করে শিখতে পারি, যাতে সেটা বুঝে সেই মতো চলা যায়?",
+      "কাউকে কি কখনো সবর করতে বলেছি, যখন আমার কাছে তার দরকার ছিল নিরাপদ জায়গায় পৌঁছার সাহায্য?"
+    ],
+    "lessonEn": "Before you seek to lead anyone, hold firmly to what Allah has commanded and learn His signs until you are sure of them; guiding others grows from patience and certainty.",
+    "lessonBn": "কাউকে পথ দেখানোর আগে আল্লাহর হুকুম শক্ত করে ধরুন, আর তাঁর আয়াতগুলো শিখুন যতক্ষণ না মনে ইয়াকীন আসে। অন্যকে পথ দেখানোর যোগ্যতা গড়ে ওঠে সবর আর ইয়াকীন থেকে।"
   }
 };
 
