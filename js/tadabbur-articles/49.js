@@ -607,6 +607,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "49:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Better Way, Pointed Out",
+          "bn": "ভালো পথটা দেখিয়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa law annahum sabaru hatta takhruja ilayhim la-kana khayran lahum, wallahu ghafurun rahim: and if they had been patient until you came out to them, it would have been better for them; and Allah is Forgiving, Merciful. They are the visitors of 49:4, who stood outside the rooms of the Prophet ﷺ and called him. Who they were, and what the reports say of them, is told in the reflection on that verse. Here the subject is what comes after a rebuke.",
+            "bn": "ওয়া লাও আন্নাহুম সাবারূ হাত্তা তাখরুজা ইলাইহিম লাকানা খাইরাল লাহুম, ওয়াল্লাহু গাফূরুর রাহীম: আপনি তাদের কাছে বেরিয়ে আসা পর্যন্ত তারা যদি সবর করত, তবে তা তাদের জন্য ভালো হতো। আর আল্লাহ ক্ষমাশীল, দয়ালু। এরা ৪৯:৪ আয়াতের সেই মেহমানেরা, যারা নবী ﷺ-এর কামরার বাইরে দাঁড়িয়ে তাঁকে ডেকেছিল। তারা কারা, বর্ণনাগুলো কী বলে, তা ওই আয়াতের আলোচনায় আছে। এ আয়াতের বিষয় তিরস্কারের পরের কথা।"
+          },
+          {
+            "en": "Ibn Kathir introduces it with a change of direction: then He guided them to good manners in the matter. At-Tabari restates it simply. Had those who call you from behind the rooms been patient, and not called you until you came out to them, it would have been better for them with Allah, because He had commanded them to honour and revere you. Blame names what went wrong. This sentence names the thing that could have stood in its place, and it is a small thing: to wait.",
+            "bn": "ইবন কাসীর আয়াতটি শুরু করেন দিক বদলের কথা বলে: এরপর তিনি এ ব্যাপারে আদবের পথ দেখালেন। তাবারী কথাটা সহজ করে বলেন। যারা কামরার পেছন থেকে আপনাকে ডাকে, তারা যদি সবর করত, আপনি বেরিয়ে না আসা পর্যন্ত না ডাকত, তবে আল্লাহর কাছে তা তাদের জন্য ভালো হতো। কারণ আল্লাহ তাদের আদেশ করেছেন আপনাকে সম্মান ও শ্রদ্ধা করতে। তিরস্কার জানায় ভুলটা কোথায়। এ বাক্য জানায় তার জায়গায় কী হতে পারত। জিনিসটা ছোট: অপেক্ষা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Patience Has a Bitter Taste",
+          "bn": "সবরের স্বাদ তেতো"
+        },
+        "p": [
+          {
+            "en": "Sabaru: had they been patient. Az-Zamakhshari stops at the verb and defines it: sabr is to hold the self back from being pulled towards what it desires. He sends the reader to 18:28, where the Prophet ﷺ is told to keep himself, wa-sbir nafsaka, with those who call upon their Lord. It is a kind of confinement, he says, and one that is hard and heavy on whoever is confined. He adds a saying he found in someone's words: patience is bitter, and only a free person can swallow it.",
+            "bn": "সাবারূ: তারা যদি সবর করত। যামাখশারী ক্রিয়াটির কাছে থেমে তার সংজ্ঞা দেন। মন যা চায়, তার টান থেকে মনকে আটকে রাখাই সবর। তিনি পাঠককে ১৮:২৮ আয়াতে নিয়ে যান, যেখানে নবী ﷺ-কে বলা হয়েছে, যারা তাদের রবকে ডাকে তাদের সঙ্গে নিজেকে ধরে রাখুন, ওয়াসবির নাফসাকা। তাঁর কথায়, এ এক রকম আটকে থাকা, আর যে আটকে থাকে তার জন্য তা কঠিন ও ভারী। কারও মুখের একটি কথাও তিনি যোগ করেন: সবর তেতো, স্বাধীন মানুষ ছাড়া কেউ তা গিলতে পারে না।"
+          },
+          {
+            "en": "That definition fits the scene. No one was asking the visitors to give up what they came for. They were asked to hold back the voice, for a time, while the wish behind it pulled hard. We usually keep the word patience for illness and loss. Here it is used for something most days contain: standing outside, needing an answer, and not knowing how long it will take. This widening is our reflection, but the word is the verse's own, and it treats that short wait as sabr.",
+            "bn": "দৃশ্যটার সঙ্গে এ সংজ্ঞা মিলে যায়। যে কাজে এসেছে তা ছেড়ে দিতে মেহমানদের কেউ বলেনি। বলা হয়েছে কিছুক্ষণ গলাটা ধরে রাখতে, যখন ভেতরের চাওয়াটা জোরে টানছে। সবর শব্দটা আমরা সাধারণত রোগ আর শোকের জন্য তুলে রাখি। এখানে তা এসেছে এমন কিছুর জন্য, যা প্রায় প্রতিদিনই ঘটে: বাইরে দাঁড়িয়ে থাকা, একটা জবাবের দরকার, আর কতক্ষণ লাগবে তা না জানা। এভাবে মিলিয়ে দেখাটা আমাদের ভাবনা। তবে শব্দটা আয়াতেরই, আর ওই অল্প সময়ের অপেক্ষাকেও আয়াত সবর বলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fixed End to Waiting",
+          "bn": "অপেক্ষার বাঁধা সীমা"
+        },
+        "p": [
+          {
+            "en": "Hatta takhruja: until you come out. Arabic has another word for until, ila, and az-Zamakhshari asks what the difference is. Hatta, he answers, is for a limit that has been set. You may say, I ate the fish, hatta its head, but not hatta its half. So his coming out was the end appointed for their patience, and they had no business settling anything before it. Ibn 'Ashur accounts for the choice differently: hatta was preferred for brevity, since it lets a particle be dropped that ila would require.",
+            "bn": "হাত্তা তাখরুজা: আপনি বেরিয়ে আসা পর্যন্ত। আরবিতে 'পর্যন্ত' বোঝাতে আরেকটি শব্দ আছে, ইলা। যামাখশারী প্রশ্ন তোলেন, তফাতটা কোথায়? তাঁর জবাব, হাত্তা আসে বেঁধে দেওয়া সীমার জন্য। বলা যায়, মাছটা খেয়েছি, হাত্তা তার মাথা। কিন্তু হাত্তা তার অর্ধেক, এমন বলা চলে না। তাই তাঁর বেরিয়ে আসাই ছিল তাদের সবরের ঠিক করে দেওয়া শেষ সীমা, তার আগে কিছু চুকিয়ে ফেলার অধিকার তাদের ছিল না। ইবন আশূর কারণটা দেখেন অন্যভাবে: হাত্তা বেছে নেওয়া হয়েছে সংক্ষেপের জন্য, কারণ এতে এমন একটি অব্যয় বাদ দেওয়া যায়, যা ইলার সঙ্গে রাখতেই হতো।"
+          },
+          {
+            "en": "Then ilayhim, to them. It looks like a word the sentence could spare. Az-Zamakhshari says it is there for a reason: had he come out, but not to them and not on their account, they would still have had to wait until they knew that his coming was for them. Al-Alusi says, until he opened the conversation or turned towards them. Ma'arif al-Qur'an draws the same rule from the word. If he came out for some other purpose, it was still not the time to speak; that came when he gave them his attention.",
+            "bn": "তারপর ইলাইহিম, তাদের কাছে। মনে হতে পারে, শব্দটা না থাকলেও বাক্য চলত। যামাখশারী বলেন, এর কাজ আছে। তিনি যদি বের হতেন, কিন্তু তাদের কাছে নয়, তাদের জন্য নয়, তবু তাদের অপেক্ষা করতে হতো, যতক্ষণ না তারা বুঝত যে তিনি তাদের জন্যই বেরিয়েছেন। আলূসী বলেন, যতক্ষণ না তিনি নিজে কথা শুরু করেন বা তাদের দিকে ফেরেন। মাআরিফুল কুরআনও শব্দটি থেকে একই নিয়ম বের করে। তিনি অন্য কাজে বের হলে তখনো কথা বলার সময় হয়নি। সময় হতো যখন তিনি তাদের দিকে মনোযোগ দিতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Did Not Hide From People",
+          "bn": "তিনি মানুষ থেকে আড়ালে থাকতেন না"
+        },
+        "p": [
+          {
+            "en": "Were they being asked to wait for someone hard to reach? Al-Qurtubi answers that before anyone can wonder. The Prophet ﷺ did not seclude himself from people, he writes, except at times when he was occupied with matters of his own, and so to disturb him in that state was bad manners. The sentence holds two facts side by side. He was a man whom people could find. And there were some hours, as there are in any life, that belonged to what he had to do for himself.",
+            "bn": "তাদের কি এমন কারও জন্য অপেক্ষা করতে বলা হচ্ছিল, যাঁর নাগাল পাওয়া ভার? প্রশ্নটা ওঠার আগেই কুরতুবী জবাব দিয়ে রাখেন। তিনি লেখেন, নবী ﷺ মানুষের কাছ থেকে নিজেকে আড়াল করতেন না, কেবল সেই সময়টুকু ছাড়া যখন তিনি নিজের জরুরি কাজে ব্যস্ত থাকতেন। তাই ওই অবস্থায় তাঁকে বিরক্ত করা ছিল আদবের খেলাফ। এক বাক্যে দুটি কথা পাশাপাশি আছে। মানুষ তাঁকে কাছে পেত। আবার কিছু সময়, যেমন সবার জীবনেই থাকে, ছিল তাঁর নিজের কাজের জন্য।"
+          },
+          {
+            "en": "Ar-Razi looks at what those hours might hold. Since you do come out to them, he writes, it is not right to come to you at the time when you are alone with yourself, or with your family, or with your Lord; for the self has a right, and the family has a right. It is, to our eyes, a tender list. The time behind the curtain was not idle, and it was not stolen from the people outside. Someone else had a claim on it, and the first to be named is the man himself.",
+            "bn": "সেই সময়টায় কী থাকতে পারে, রাযী সেদিকে তাকান। তিনি লেখেন, আপনি যখন তাদের কাছে বেরিয়েই আসেন, তখন এমন সময়ে আপনার কাছে আসা ঠিক নয়, যখন আপনি একান্তে আছেন নিজের সঙ্গে, বা পরিবারের সঙ্গে, বা আপনার রবের সঙ্গে। কারণ নিজের একটা হক আছে, পরিবারেরও হক আছে। আমাদের চোখে তালিকাটা বড় মমতার। পর্দার ওপাশের সময়টা অলস সময় ছিল না, বাইরের মানুষের পাওনা থেকে কেটে নেওয়াও নয়। তাতে অন্য কারও দাবি ছিল, আর সে তালিকায় সবার আগে আছেন তিনি নিজে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better in Which Way?",
+          "bn": "কোন দিক থেকে ভালো?"
+        },
+        "p": [
+          {
+            "en": "La-kana khayran lahum: it would have been better for them. At-Tabari and the Muyassar say, with Allah. Ibn Kathir says there would have been good and benefit for them in this world and the next, and al-Qurtubi says it would have been sounder for their religion and their worldly life. Ibn 'Ashur describes what they would have gained that very day. Patience would have given them dignity among the people of Madinah, and would have drawn the Prophet ﷺ to turn towards them, coming out with no dislike of their calling.",
+            "bn": "লাকানা খাইরাল লাহুম: তা তাদের জন্য ভালো হতো। তাবারী ও মুয়াসসার বলেন, আল্লাহর কাছে। ইবন কাসীর বলেন, দুনিয়া ও আখিরাতে এতে তাদের কল্যাণ ও উপকার থাকত। কুরতুবী বলেন, তাদের দীন ও দুনিয়া দুটোর জন্যই তা বেশি ভালো হতো। সেদিনই তারা কী পেত, ইবন আশূর সেটা দেখান। সবর করলে মদীনার মানুষের চোখে তাদের মর্যাদা বাড়ত। নবী ﷺ-ও তাদের দিকে মন দিয়ে এগিয়ে আসতেন, আর তাদের ডাকাডাকিতে বিরক্ত না হয়েই বেরোতেন।"
+          },
+          {
+            "en": "Better than what? Ibn 'Ashur leaves two readings open. Khayr may be a comparison: patience would have been better than haste. Or it may be simply the opposite of bad: patience would have been a good thing, as what they did was not. Ar-Razi also gives two. Either it means that this is what is good and right, or it grants that calling out does gain something, since it gets the business done at once; yet honouring the Prophet ﷺ is better than that, because it meets the deeper need, the one in the Hereafter.",
+            "bn": "কীসের চেয়ে ভালো? ইবন আশূর দুটি অর্থই খোলা রাখেন। খাইর হতে পারে তুলনা: তাড়াহুড়োর চেয়ে সবর ভালো হতো। আবার হতে পারে কেবল মন্দের বিপরীত: সবর হতো একটা ভালো কাজ, যা তাদের কাজটা ছিল না। রাযীও দুটি অর্থ দেন। হয় কথাটা এই যে, এটাই ভালো ও সুন্দর। নয়তো মেনে নেওয়া হচ্ছে, ডাকাডাকিতেও কিছু লাভ আছে, কাজটা তখনই হয়ে যায়। তবু নবী ﷺ-কে সম্মান করা তার চেয়ে ভালো, কারণ তাতে মেটে আরও গভীর দরকার, আখিরাতের দরকার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Waiting Might Have Won",
+          "bn": "অপেক্ষায় কী মিলতে পারত"
+        },
+        "p": [
+          {
+            "en": "Some commentators give the word better a very concrete meaning. Muqatil ibn Sulayman explains it as release without ransom, and al-Baghawi relays him: you would have set them all free. Al-Qurtubi tells it under the words it was said. The visitors had come to intercede for captives; the Messenger of Allah ﷺ freed half of them and took ransom for the other half, and had they been patient he would have freed them all for nothing. None of the three gives a chain for this, or a grading.",
+            "bn": "কোনো কোনো তাফসীরকার 'ভালো' কথাটাকে একেবারে হাতে ধরা যায় এমন অর্থ দেন। মুকাতিল ইবন সুলাইমান বলেন, এর মানে মুক্তিপণ ছাড়াই ছাড়া পাওয়া। বাগাভী তাঁর কথা আনেন এভাবে: আপনি তাদের সবাইকে মুক্ত করে দিতেন। কুরতুবী ঘটনাটা বলেন 'বলা হয়' কথাটি দিয়ে। মেহমানেরা এসেছিল বন্দিদের জন্য সুপারিশ করতে। আল্লাহর রাসূল ﷺ অর্ধেককে এমনিই মুক্ত করে দিলেন, বাকি অর্ধেকের জন্য মুক্তিপণ নিলেন। তারা সবর করলে তিনি সবাইকে বিনা পণে ছেড়ে দিতেন। এ তিনজনের কেউই এর কোনো সনদ দেননি, মানও বলেননি।"
+          },
+          {
+            "en": "Others place the good elsewhere. Al-Mawardi sets two views side by side: it would have been better for their manners in obeying Allah and His Messenger ﷺ, or their captives would have been released without ransom. Ibn al-Jawzi lists the same two and traces the second to Muqatil. Ar-Razi mentions the story of the captives as well, and holds it sounder that the thing called better is the patience itself. We leave the question open. The account of the captives comes in these books without a chain, so nothing in this reflection is built on it.",
+            "bn": "অন্যরা ভালোটা দেখেন আরেক জায়গায়। মাওয়ার্দী দুটি মত পাশাপাশি রাখেন: আল্লাহ ও তাঁর রাসূল ﷺ-এর আনুগত্যে তাদের আদবের জন্য তা বেশি ভালো হতো, অথবা তাদের বন্দিরা মুক্তিপণ ছাড়াই ছাড়া পেত। ইবনুল জাওযীও এ দুটিই উল্লেখ করেন, আর দ্বিতীয়টির সূত্র হিসেবে মুকাতিলের নাম বলেন। রাযী বন্দিদের ঘটনাটা আনেন, তবে তাঁর কাছে বেশি সঠিক এই যে, যাকে ভালো বলা হয়েছে তা সবর নিজেই। প্রশ্নটা আমরা খোলাই রাখি। বন্দিদের ঘটনাটা এ কিতাবগুলোতে এসেছে সনদ ছাড়া, তাই এ আলোচনার কোনো কথা তার উপর দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pardoned, or Never Counted?",
+          "bn": "মাফ হলো, নাকি ধরাই হয়নি?"
+        },
+        "p": [
+          {
+            "en": "Wallahu ghafurun rahim: and Allah is Forgiving, Merciful. What is being forgiven? At-Tabari reads it with a condition. Allah pardons the one who called you from behind the barrier, if he repents of having disobeyed Allah by calling you that way and returns to Allah's command in this and in other things; and He is merciful, not punishing him for it after his repentance. Ibn Kathir hears an invitation in the two names: Allah is calling them to repent and turn back to Him. Az-Zamakhshari says His forgiveness is not too narrow for them if they repent.",
+            "bn": "ওয়াল্লাহু গাফূরুর রাহীম: আর আল্লাহ ক্ষমাশীল, দয়ালু। ক্ষমা করা হচ্ছে কী? তাবারী একটা শর্তসহ পড়েন। পর্দার আড়াল থেকে যে আপনাকে ডেকেছে, আল্লাহ তাকে মাফ করেন, যদি সে এভাবে ডেকে আল্লাহর যে নাফরমানি করেছে তা থেকে তওবা করে, আর এ ব্যাপারে ও অন্য সব ব্যাপারে আল্লাহর আদেশে ফিরে আসে। আর তিনি দয়ালু, তওবার পর এর জন্য তাকে শাস্তি দেন না। ইবন কাসীর নাম দুটিতে দাওয়াত শোনেন: আল্লাহ তাদের তওবা করতে ও তাঁর দিকে ফিরতে ডাকছেন। যামাখশারী বলেন, তারা তওবা করলে তাঁর ক্ষমা তাদের জন্য সংকীর্ণ হবে না।"
+          },
+          {
+            "en": "Ibn 'Ashur reads the same ending another way. That forgiveness follows the blame is, for him, a sign that Allah did not count a sin against them for what they did, and did not hint that they should repent. Passing over such things is His way, out of mercy for people, because these were people who did not know. As-Sa'di and the Muyassar stand at another point: He forgives the sins and the lapses in manners that came from them, and is merciful in that He did not hurry the punishment.",
+            "bn": "একই সমাপ্তি ইবন আশূর পড়েন অন্যভাবে। তিরস্কারের পরপরই ক্ষমার কথা আসা তাঁর কাছে একটা ইশারা: তারা যা করেছে, তার জন্য আল্লাহ তাদের নামে কোনো গুনাহ গোনেননি, তওবার ইঙ্গিতও দেননি। মানুষের প্রতি দয়া করে এমন জিনিস এড়িয়ে যাওয়াই তাঁর শান, কারণ তারা জানত না। সা'দী ও মুয়াসসার দাঁড়ান আরেক জায়গায়। তাদের দিক থেকে যে গুনাহ ও আদবের যে ত্রুটি হয়েছে, আল্লাহ তা মাফ করেন। আর তিনি দয়ালু, কারণ শাস্তি দিতে তিনি তাড়াহুড়ো করেননি।"
+          },
+          {
+            "en": "The difference is real, and it need not be settled here: a sin that waits for repentance, sins and lapses forgiven with no haste to punish, or a roughness passed over in people who did not know. Ar-Razi allows one more possibility, that the closing words encourage the Prophet ﷺ himself to pardon them, and he says that most of them do not understand, in 49:4, is something like an excuse made for them. On every one of these readings the last word here is not about how they called. It is two names of Allah.",
+            "bn": "পার্থক্যটা সত্যিকারের, আর এখানে তার ফয়সালা করা জরুরি নয়। এক মতে এ এমন গুনাহ, যা তওবার অপেক্ষায়। আরেক মতে গুনাহ ও ত্রুটি, যা মাফ করা হয়েছে, শাস্তিতে তাড়াহুড়ো করা হয়নি। আবার কারও মতে এ এমন রুক্ষতা, যা এড়িয়ে যাওয়া হয়েছে, কারণ মানুষগুলো জানত না। রাযী আরও একটি সম্ভাবনা রাখেন: শেষের কথাগুলো হয়তো নবী ﷺ-কেই উৎসাহ দিচ্ছে তাদের মাফ করে দিতে। তিনি বলেন, ৪৯:৪ আয়াতের 'তাদের বেশির ভাগই বোঝে না' কথাটাও যেন তাদের পক্ষে একটা ওজর। এর যেটাই ধরা হোক, এখানে শেষ কথা তাদের ডাকার ধরন নিয়ে নয়। শেষ কথা আল্লাহর দুটি নাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Students Who Did Not Knock",
+          "bn": "যাঁরা কড়া নাড়তেন না"
+        },
+        "p": [
+          {
+            "en": "Some are said to have carried this verse to other doors. Al-Alusi says he saw in some books that Ibn 'Abbas (RA) would go to the house of Ubayy (RA) to learn the Qur'an from him, and stand at the door without knocking until he came out. Ubayy (RA) thought this too much and asked why he had not knocked, and Ibn 'Abbas (RA) answered with this verse. Al-Alusi gives no chain. He adds that he met the story as a child and acted on it with his own teachers. A similar account, of Ibn 'Abbas (RA) at the doors of the Ansar, is told at 24:28.",
+            "bn": "কারও কারও সম্পর্কে বলা হয়, এ আয়াত তাঁরা সঙ্গে নিয়ে গেছেন অন্য দরজাতেও। আলূসী বলেন, কোনো কোনো কিতাবে তিনি দেখেছেন, ইবন আব্বাস (রাঃ) কুরআন শিখতে উবাই (রাঃ)-এর বাড়ি যেতেন। কড়া না নেড়ে দরজায় দাঁড়িয়ে থাকতেন, যতক্ষণ না তিনি বের হন। উবাই (রাঃ)-এর কাছে এটা বেশি মনে হলো। তিনি জানতে চাইলেন, কড়া নাড়লেন না কেন? ইবন আব্বাস (রাঃ) জবাবে এ আয়াতটিই শোনালেন। আলূসী এর সনদ দেননি। তিনি যোগ করেন, ঘটনাটা তিনি ছোটবেলায় পেয়েছিলেন, আর নিজের উস্তাদদের সঙ্গে সেভাবেই চলেছেন। কাছাকাছি একটি বর্ণনা, আনসারদের দরজায় ইবন আব্বাস (রাঃ)-এর কথা, আছে ২৪:২৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Az-Zamakhshari and Tantawi relate the same habit from Abu 'Ubayd, who said he never knocked at a scholar's door, but waited until the scholar came out at his own time. None of this makes knocking wrong; 24:27 teaches how to ask leave at a door, and these are stories of extra courtesy. For us the nearest case may be a message marked as seen and not yet answered, or a teacher, a nurse or a parent who has shut a door for an hour. That comparison is ours, not the commentators'.",
+            "bn": "যামাখশারী ও তানতাবী একই অভ্যাসের কথা বলেন আবু উবাইদ সম্পর্কে। তিনি বলেছেন, কোনো আলেমের দরজায় তিনি কখনো কড়া নাড়েননি, অপেক্ষা করেছেন যতক্ষণ না আলেম নিজের বেরোনোর সময়ে বের হন। তার মানে এ নয় যে কড়া নাড়া দোষের। দরজায় অনুমতি চাওয়ার নিয়ম ২৪:২৭ আয়াতই শেখায়। এগুলো বাড়তি সৌজন্যের কথা। আমাদের বেলায় সবচেয়ে কাছের উদাহরণ হয়তো একটা মেসেজ, যা দেখা হয়েছে কিন্তু জবাব আসেনি। কিংবা কোনো শিক্ষক, নার্স বা মা-বাবা, যিনি ঘণ্টাখানেকের জন্য দরজা বন্ধ করেছেন। এ তুলনা আমাদের, তাফসীরকারদের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After a Loud Word",
+          "bn": "চড়া গলায় বলে ফেলার পর"
+        },
+        "p": [
+          {
+            "en": "No commentary read here attaches to this verse a hadith of the Prophet ﷺ that its collector calls sound. A general narration, not tied to it, shows how he met a blunt questioner. In Sahih al-Bukhari (63), Anas (RA) tells of a rider who came into the mosque, warned the Prophet ﷺ that his questions would be hard, and asked him not to be angry. He was told to ask what he liked. Hearing the answers, he declared his belief, and said that his people had sent him. The Seerah section, under 'As He Was', tells it more fully.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর এমন কোনো হাদীস জুড়ে দেয়নি, যাকে তার সংকলক সহীহ বলেছেন। আয়াতের সঙ্গে যুক্ত নয়, এমন একটি সাধারণ বর্ণনা দেখায়, সোজাসাপটা এক প্রশ্নকর্তাকে তিনি কীভাবে গ্রহণ করেছিলেন। সহীহ বুখারীতে (৬৩) আনাস (রাঃ) এক আরোহীর কথা বলেন। তিনি মসজিদে এসে নবী ﷺ-কে আগেই জানিয়ে দিলেন যে তাঁর প্রশ্ন হবে কড়া, আর অনুরোধ করলেন রাগ না করতে। তাঁকে বলা হলো, যা ইচ্ছা জিজ্ঞেস করতে। জবাব শুনে তিনি ঈমানের ঘোষণা দিলেন, আর জানালেন, তাঁর গোত্র তাঁকে পাঠিয়েছে। ঘটনাটা আরও বিস্তারিত আছে সীরাত অংশের 'যেমন ছিলেন তিনি' ভাগে।"
+          },
+          {
+            "en": "So the verse should not be turned into a stone to throw. It describes what some visitors did once in Madinah, and it licenses nothing against any living person or community, nor against a tribe named in the reports or its descendants. Its use is nearer home. Someone reading it may remember a door they banged on, or a parent they shouted at this morning. The better way is still there to be taken next time. And for what has already been said, there is Allah, Forgiving, Merciful, and perhaps a person waiting to hear sorry.",
+            "bn": "তাই এ আয়াতকে কারও দিকে ছোড়ার ঢিল বানানো চলে না। মদীনায় একবার কিছু মেহমান কী করেছিল, আয়াত সে কথাই বলে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এতে কোনো কিছুর অনুমতি নেই, বর্ণনায় নাম আসা কোনো গোত্র বা তার বংশধরদের বিরুদ্ধেও নয়। এর কাজ আরও কাছের। পড়তে পড়তে কারও মনে পড়তে পারে একটা দরজা, যেখানে সে জোরে জোরে ধাক্কা দিয়েছিল। কিংবা মা বা বাবা, যাঁর উপর আজ সকালেই চেঁচিয়েছে। পরের বার ভালো পথটা নেওয়ার সুযোগ এখনো আছে। আর যা বলা হয়ে গেছে তার জন্য আছেন আল্লাহ, ক্ষমাশীল, দয়ালু। হয়তো একজন মানুষও আছেন, 'মাফ করবেন' কথাটা শোনার অপেক্ষায়।"
+          }
+        ]
+      }
+    ]
+  },
   "49:6": {
     "sections": [
       {

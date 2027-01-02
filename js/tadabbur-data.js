@@ -81957,6 +81957,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Garden's fruit is called abundant; thank Allah for whatever fruit reaches you now, let someone with less taste it too, and work for the place where nothing runs short.",
     "lessonBn": "জান্নাতের ফলকে বলা হয়েছে প্রচুর। এখন যেটুকু ফল হাতে আসে তার জন্য আল্লাহর শুকরিয়া আদায় করুন, যার কম আছে তাকেও ভাগ দিন, আর আমল করুন সেই জায়গার জন্য যেখানে কিছুই কম পড়ে না।"
+  },
+  "49:5": {
+    "reflectionEn": "They had a need, and the one they needed was behind a wall, in his own rooms. So they called. Allah does not tell them that their need was foolish. He tells them what would have been better: to wait until he came out to them. Waiting feels like losing time, and a raised voice feels like getting something done. This verse turns that around. What was better for them lay on the far side of a little patience. Then, before the passage moves on, come two names: Forgiving, Merciful. They are set beside the very people who had just been corrected. If I have been loud with someone who deserved gentleness, I have not been shut out. I have been shown the better way, and it is still open.",
+    "reflectionBn": "তাদের একটা দরকার ছিল। যাঁকে দরকার, তিনি দেয়ালের ওপাশে, নিজের কামরায়। তাই তারা ডাকতে লাগল। আল্লাহ বলেননি যে তাদের দরকারটা বাজে ছিল। বলেছেন কোনটা ভালো হতো: তিনি তাদের কাছে বেরিয়ে আসা পর্যন্ত অপেক্ষা করা। অপেক্ষা করলে মনে হয় সময় নষ্ট হচ্ছে, আর গলা চড়ালে মনে হয় কাজ এগোচ্ছে। এ আয়াত হিসাবটা উল্টে দেয়। তাদের জন্য যা ভালো, তা ছিল একটুখানি সবরের ওপারে। তারপর প্রসঙ্গ বদলানোর আগেই আসে দুটি নাম: ক্ষমাশীল, দয়ালু। এইমাত্র যাদের শুধরে দেওয়া হলো, নাম দুটি রাখা হয়েছে তাদেরই পাশে। যাঁর সঙ্গে নরম হওয়ার কথা ছিল, তাঁর সঙ্গে আমি যদি গলা চড়িয়ে থাকি, আমাকে তাড়িয়ে দেওয়া হয়নি। ভালো পথটা দেখিয়ে দেওয়া হয়েছে, আর সে পথ এখনো খোলা।",
+    "pointsEn": [
+      "When an answer is slow to come, what do I usually do in the first few minutes, and would I be content to have it described aloud?",
+      "Whose rest or privacy have I broken into lately because my need felt bigger than their hour?",
+      "Is there something I am pushing for now that might reach me in a better way if I waited a little longer?",
+      "Who have I been loud or rude with, and what would a small, honest apology to that person sound like?",
+      "When someone is rude to me, do I leave them a way back, as this verse does?"
+    ],
+    "pointsBn": [
+      "জবাব আসতে দেরি হলে প্রথম কয়েক মিনিটে আমি সাধারণত কী করি? সে কথা কেউ জোরে পড়ে শোনালে কি আমার ভালো লাগবে?",
+      "নিজের দরকারকে বড় মনে করে সম্প্রতি কার বিশ্রাম বা একান্ত সময়ে আমি ঢুকে পড়েছি?",
+      "এখন যেটার জন্য চাপ দিচ্ছি, আরেকটু অপেক্ষা করলে সেটা কি আরও সুন্দরভাবে আমার কাছে আসতে পারে?",
+      "কার সঙ্গে আমি চড়া গলায় বা রূঢ়ভাবে কথা বলেছি? ছোট একটা খাঁটি ক্ষমা চাওয়া তাঁর কাছে কেমন শোনাবে?",
+      "কেউ আমার সঙ্গে রূঢ় হলে আমি কি তার ফেরার পথ রাখি, যেমন এ আয়াত রেখেছে?"
+    ],
+    "lessonEn": "When you need someone, let patience do what a raised voice cannot; and if you have already been rude, turn back to Allah, who is Forgiving and Merciful.",
+    "lessonBn": "কাউকে দরকার হলে চড়া গলার বদলে সবরকে কাজ করতে দিন। আর রূঢ় আচরণ হয়েই গেলে আল্লাহর দিকে ফিরে আসুন, তিনি ক্ষমাশীল, দয়ালু।"
   }
 };
 
