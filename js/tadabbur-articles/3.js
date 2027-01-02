@@ -4999,6 +4999,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:54": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Times in Six Words",
+          "bn": "ছয় শব্দে তিনবার"
+        },
+        "p": [
+          {
+            "en": "Wa-makaru wa-makara Allah, wallahu khayru l-makirin: and they planned, and Allah planned, and Allah is the best of planners. The verse has six Arabic words, and three of them come from one root, m-k-r: a verb for them, a verb for Allah, and then the noun for those who plan. No plan is described, no place is given, and nobody is named except Allah. The same closing words stand in only one other verse, 8:30, about the plot in Makkah against the Prophet ﷺ.",
+            "bn": "ওয়া মাকারূ ওয়া মাকারাল্লাহ, ওয়াল্লাহু খাইরুল মাকিরীন: তারা কৌশল করল, আল্লাহও কৌশল করলেন, আর আল্লাহই শ্রেষ্ঠ কৌশলী। আয়াতটিতে আরবি শব্দ ছয়টি, তার তিনটিই এসেছে এক ধাতু থেকে, ম-ক-র। একটি ক্রিয়া তাদের জন্য, একটি আল্লাহর জন্য, শেষেরটি কৌশলকারীদের বোঝানোর বিশেষ্য। কী ফন্দি তার বিবরণ নেই, জায়গার নাম নেই, আল্লাহ ছাড়া কারও নামও নেই। শেষের কথাটি হুবহু আছে আর একটিমাত্র আয়াতে, ৮:৩০, যেখানে মক্কায় নবী ﷺ-এর বিরুদ্ধে চক্রান্তের কথা।"
+          },
+          {
+            "en": "Who are they? At-Tabari fills the pronoun from what came before: those of the Children of Israel who disbelieved, the ones from whom, as Allah had mentioned, 'Isa (AS) sensed disbelief (see the reflection on 3:52). Al-Qurtubi and al-Baghawi identify them in the same way. Between that verse and this one the disciples have spoken, and the last thing heard was their prayer in 3:53 to be written down with the witnesses. So the plotting is told straight after a du'a.",
+            "bn": "এই 'তারা' কারা? তাবারী উত্তর নেন আগের কথা থেকে: বানী ইসরাঈলের যারা কুফরি করেছিল, যাদের মধ্যে ঈসা (আঃ) কুফর টের পেয়েছিলেন বলে আল্লাহ জানিয়েছেন (৩:৫২ আয়াতের আলোচনা দেখুন)। কুরতুবী ও বাগাভীও তাদের এভাবেই চেনান। সেই আয়াত আর এই আয়াতের মাঝখানে কথা বলেছেন হাওয়ারীরা। সবশেষে শোনা গেছে ৩:৫৩ আয়াতে তাঁদের দোয়া, সাক্ষ্যদাতাদের সঙ্গে যেন তাঁদের নাম লেখা হয়। চক্রান্তের কথা তাই আসে ঠিক একটি দোয়ার পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Driven Out, He Came Back",
+          "bn": "তাড়ানোর পরও ফিরে এলেন"
+        },
+        "p": [
+          {
+            "en": "How did it begin? Al-Qurtubi and al-Baghawi tell it in nearly the same words. His people had driven 'Isa (AS) and his mother out from among them. He came back to them with the disciples and called out his message in their midst, so the disbelievers among them resolved to kill him and agreed together on taking his life. That, both say, was their makr, and at-Tabari describes it alike. A report he carries from as-Suddi has him arriving by night.",
+            "bn": "শুরুটা কীভাবে? কুরতুবী ও বাগাভী প্রায় একই ভাষায় বলেন। ঈসা (আঃ) ও তাঁর মাকে তাঁর কওম নিজেদের মধ্য থেকে বের করে দিয়েছিল। তিনি হাওয়ারীদের নিয়ে আবার তাদের কাছে ফিরে এলেন, তাদের মাঝে দাঁড়িয়ে উঁচু গলায় দাওয়াত দিলেন। তখন তাদের মধ্যে যারা কাফির, তারা তাঁকে হত্যা করার সংকল্প করল, এ নিয়ে একজোট হলো। দুজনেই বলেন, এটাই ছিল তাদের মাকর। তাবারীর বর্ণনাও এমন। সুদ্দী থেকে আনা তাঁর এক বর্ণনায় আছে, তিনি তাদের কাছে এসেছিলেন রাতের বেলায়।"
+          },
+          {
+            "en": "Ibn Kathir puts the weight on what was said about him. They joined forces and informed on him to the king of that time, a disbeliever: here was a man who misled people, turned them from obeying the king, and split a father from his son. Ibn Kathir calls this lying, a load they hung on their own necks. The king was angered and sent men to seize him. As-Sa'di names the aim, to kill Allah's prophet and put out his light.",
+            "bn": "ইবন কাসীর জোর দেন তাঁর নামে কী বলা হয়েছিল তার উপর। তারা দল বেঁধে সে সময়ের বাদশাহর কান ভারী করল, আর সে বাদশাহ ছিল কাফির। তারা বলল, এখানে এক লোক আছে, সে মানুষকে পথভ্রষ্ট করে, বাদশাহর আনুগত্য থেকে ফেরায়, বাবার কাছ থেকে ছেলেকে আলাদা করে। ইবন কাসীর একে মিথ্যা বলেন, এমন এক বোঝা যা তারা নিজেদের ঘাড়ে ঝুলিয়েছে। বাদশাহ রেগে গিয়ে তাঁকে ধরতে লোক পাঠাল। সা'দী উদ্দেশ্যটা বলে দেন: আল্লাহর নবীকে হত্যা করা, তাঁর নূর নিভিয়ে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Can a Secret Plan Be Good?",
+          "bn": "গোপন পরিকল্পনা কি ভালো হয়?"
+        },
+        "p": [
+          {
+            "en": "What does makr mean? Al-Qurtubi gives its root sense in the language as contriving and deceiving. Ma'arif al-Qur'an defines it more widely: in Arabic it is a subtle and secret move or plan, good if the purpose is good and bad if the purpose is bad. Its evidence is another verse. In 35:43 the Qur'an speaks of al-makr al-sayyi', the evil plan, and Ma'arif says the word evil was placed there for exactly this reason.",
+            "bn": "মাকর মানে কী? কুরতুবীর মতে ভাষায় এর মূল অর্থ ফন্দি করা ও ধোঁকা দেওয়া। মাআরিফুল কুরআনের সংজ্ঞা আরও প্রশস্ত: আরবিতে মাকর হলো সূক্ষ্ম ও গোপন চাল বা পরিকল্পনা। উদ্দেশ্য ভালো হলে তা ভালো, উদ্দেশ্য মন্দ হলে মন্দ। এর প্রমাণ সে আনে আরেক আয়াত থেকে। ৩৫:৪৩ আয়াতে কুরআন বলেছে আল-মাকরুস সাইয়ি, মন্দ চক্রান্ত। মাআরিফ বলে, ঠিক এ কারণেই সেখানে 'মন্দ' শব্দটি বসানো হয়েছে।"
+          },
+          {
+            "en": "So Ma'arif warns its own readers. In Urdu, the language it was written in, the word is used only for conspiracy and evil scheming, and that everyday sense should not be read back into the Arabic (the reflection on 10:21 meets the same caution). Al-Baghawi draws the line by who is acting. From created beings, he says, makr is malice, deception and trickery. From Allah it is drawing a servant on, then seizing him suddenly from where he does not know.",
+            "bn": "তাই মাআরিফ নিজের পাঠকদের সাবধান করে। সে তাফসীর উর্দুতে লেখা, আর উর্দুতে শব্দটি চলে শুধু ষড়যন্ত্র ও কুমতলবের অর্থে। সেই চলতি অর্থ আরবির উপর চাপানো ঠিক নয় (১০:২১ আয়াতের আলোচনায়ও এই সতর্কতা আছে)। বাগাভী সীমারেখা টানেন কাজটা কার, তা দেখে। তিনি বলেন, সৃষ্টির মাকর হলো কুটিলতা, ধোঁকা ও চালাকি। আর আল্লাহর মাকর হলো বান্দাকে ধীরে ধীরে এগিয়ে নেওয়া, তারপর এমন দিক থেকে হঠাৎ পাকড়াও করা, যা সে জানে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Event, or a Way",
+          "bn": "একটি ঘটনা, নাকি একটি রীতি"
+        },
+        "p": [
+          {
+            "en": "What, then, did Allah do? One answer points to an event. Allah's makr against them, at-Tabari says, following as-Suddi, was casting the likeness of 'Isa (AS) on one of his followers, so that the plotters killed that man thinking he was 'Isa, whom Allah had already raised. Al-Baghawi calls the casting of the likeness Allah's makr against them in this verse in particular. Ibn Kathir tells it as a rescue: He saved His prophet, raised him from among them, and left them believing that they had got what they wanted.",
+            "bn": "তাহলে আল্লাহ কী করলেন? একটি উত্তর দেখায় একটি ঘটনার দিকে। তাবারী সুদ্দীর কথা ধরে বলেন, তাদের বিরুদ্ধে আল্লাহর মাকর ছিল ঈসা (আঃ)-এর এক অনুসারীর উপর তাঁর চেহারার সাদৃশ্য ফেলে দেওয়া। চক্রান্তকারীরা সেই লোককেই ঈসা ভেবে হত্যা করল, অথচ আল্লাহ তার আগেই ঈসাকে তুলে নিয়েছেন। বাগাভী বলেন, এ আয়াতে তাদের বেলায় আল্লাহর মাকর বিশেষ করে এই সাদৃশ্য ফেলে দেওয়াই। ইবন কাসীর একে বলেন উদ্ধারের কাহিনি হিসেবে: আল্লাহ তাঁর নবীকে বাঁচালেন, তাদের মধ্য থেকে তুলে নিলেন, আর তাদের রেখে দিলেন এই ধারণায় যে তারা যা চেয়েছিল তা পেয়ে গেছে।"
+          },
+          {
+            "en": "The other answer points to a way of dealing. At-Tabari adds that the phrase may mean istidraj, Allah's drawing them on until what is decreed reaches its term. Al-Qurtubi puts this first, from al-Farra' and others: He draws His servants on from where they do not know. Beside it he sets a saying of Ibn 'Abbas (RA): whenever they commit a new sin, We renew a blessing for them. On this reading the plotters' own ease belongs to what is overtaking them. Al-Baghawi cites 7:182 for it, and the reflection there explains istidraj more fully.",
+            "bn": "অন্য উত্তরটি দেখায় আল্লাহর এক রীতির দিকে। তাবারী যোগ করেন, কথাটির অর্থ ইসতিদরাজও হতে পারে: নির্ধারিত মেয়াদ পূর্ণ হওয়া পর্যন্ত আল্লাহ তাদের একটু একটু করে এগিয়ে নেন। কুরতুবী এ অর্থটিই আগে আনেন, ফাররা ও অন্যদের থেকে: তিনি বান্দাদের এগিয়ে নেন এমন দিক থেকে, যা তারা জানে না। পাশে রাখেন ইবন আব্বাস (রাঃ)-এর একটি কথা: তারা যখনই নতুন কোনো গুনাহ করে, আমি তাদের জন্য নতুন নিয়ামত দিই। এ পাঠে চক্রান্তকারীদের আরামটাও তাদের পরিণতিরই অংশ। বাগাভী এর পক্ষে ৭:১৮২ আনেন, আর সে আয়াতের আলোচনায় ইসতিদরাজের কথা আরও খুলে বলা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Same Word, Different Deed",
+          "bn": "শব্দ এক, কাজ আলাদা"
+        },
+        "p": [
+          {
+            "en": "A third explanation looks at the wording. Az-Zajjaj, quoted by al-Qurtubi and al-Baghawi, says Allah's makr is His requiting them for their own; the recompense was called by the name of the act that began it. Both commentators set beside it 2:15, where Allah mocks the mockers, and 4:142, where those who would deceive Him meet His answer in their own word. As-Sa'di reads our verse in this light: a recompense for their plotting, in which Allah turned their scheme back on them.",
+            "bn": "তৃতীয় ব্যাখ্যাটি শব্দের ব্যবহার নিয়ে। কুরতুবী ও বাগাভী যাজ্জাজের কথা আনেন: আল্লাহর মাকর মানে তাদের মাকরের প্রতিফল দেওয়া। যে কাজ থেকে শুরু, প্রতিফলটাকেও ডাকা হয়েছে সেই কাজের নামে। দুজনেই এর পাশে রাখেন ২:১৫, যেখানে আল্লাহ উপহাসকারীদের উপহাস করেন, আর ৪:১৪২, যেখানে যারা আল্লাহকে ধোঁকা দিতে চায় তারা নিজেদের শব্দেই জবাব পায়। সা'দী আমাদের আয়াতটি এই আলোতেই পড়েন: এ ছিল তাদের চক্রান্তের প্রতিফল। আল্লাহ তাদের ফন্দি তাদের দিকেই ফিরিয়ে দিলেন।"
+          },
+          {
+            "en": "Is the word, then, only an echo of theirs? Here the commentators part. At 2:15 al-Qurtubi lists our verse among his examples and says there is no makr from Allah, only recompense for their makr. At-Tabari, at the same place, reports people who quoted our verse and said the wording is a mere reply, and he refuses it: they are denying of Allah what He has affirmed of Himself. We believe Him, he argues, when He says that He drowned some peoples and made the earth swallow others, and we make no distinction here.",
+            "bn": "তাহলে শব্দটি কি শুধু তাদের শব্দেরই প্রতিধ্বনি? এখানে তাফসীরকারদের পথ আলাদা হয়। ২:১৫ আয়াতের আলোচনায় কুরতুবী আমাদের আয়াতটিকে উদাহরণের মধ্যে গোনেন, আর বলেন, আল্লাহর পক্ষ থেকে মাকর নেই, আছে কেবল তাদের মাকরের প্রতিফল। একই জায়গায় তাবারী এমন কিছু লোকের কথা বলেন, যারা আমাদের আয়াতটি এনে বলত, কথাটা নিছক জবাব হিসেবে বলা। তিনি তা মানেন না। তাঁর কথা, আল্লাহ নিজের জন্য যা সাব্যস্ত করেছেন, তারা তা অস্বীকার করছে। তাঁর যুক্তি: আল্লাহ যখন বলেন তিনি কোনো জাতিকে ডুবিয়েছেন, কোনো জাতিকে মাটিতে ধসিয়ে দিয়েছেন, আমরা তা বিশ্বাস করি; এখানেও আমরা কোনো পার্থক্য করি না।"
+          },
+          {
+            "en": "Al-Muyassar, on 3:54 itself, affirms makr for Allah in the way that befits His majesty and perfection, because it is planning by right, set against the planning of plotters. Ibn Kathir, closing at-Tabari's discussion at 2:15 (see the reflection there), says that such things are denied of Allah by consensus if they mean play and idleness, but not if they mean requital and answering with justice. The difference is left here as it stands; all four describe what He does as just.",
+            "bn": "মুয়াসসার খোদ ৩:৫৪ আয়াতেই আল্লাহর জন্য মাকর সাব্যস্ত করে, তাঁর মহিমা ও পূর্ণতার সঙ্গে যেভাবে মানায় সেভাবে। কারণ তা ন্যায়ের পরিকল্পনা, চক্রান্তকারীদের চক্রান্তের মোকাবিলায়। ইবন কাসীর ২:১৫ আয়াতে তাবারীর আলোচনা শেষ করেন এভাবে (সে আয়াতের আলোচনাও দেখুন): এসব কথার মানে যদি খেলা ও অনর্থক কাজ হয়, তবে সবার ঐকমত্যে আল্লাহ তা থেকে মুক্ত। কিন্তু মানে যদি হয় প্রতিফল ও ইনসাফের সঙ্গে জবাব, তবে তাতে বাধা নেই। শব্দটি নিয়ে মতভেদ এখানে যেমন আছে তেমনই থাকল। তবে চারটি তাফসীরই আল্লাহর কাজকে ন্যায় বলে বর্ণনা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Upon Whom the Likeness Fell",
+          "bn": "কার উপর পড়েছিল সেই সাদৃশ্য"
+        },
+        "p": [
+          {
+            "en": "On how this came about, the reports do not agree. As-Suddi, in at-Tabari, has nineteen disciples shut in a house with 'Isa (AS), one of whom takes on his likeness and is promised Paradise. Qatada, in al-Baghawi, also tells of a companion who offers himself. As-Suddi again, this time in al-Baghawi, counts ten disciples, and the likeness falls on a man from the other side who came in to them. Al-Qurtubi relays that it was the man sent in to kill him; al-Muyassar says it was one who had led them to him.",
+            "bn": "এটা কীভাবে ঘটেছিল, সে বিষয়ে বর্ণনাগুলো এক নয়। তাবারীতে সুদ্দীর বর্ণনায় ঈসা (আঃ)-এর সঙ্গে এক ঘরে আটকা পড়েন উনিশজন হাওয়ারী। তাঁদের একজন তাঁর চেহারা গ্রহণ করেন, আর জান্নাতের প্রতিশ্রুতি পান। বাগাভীতে কাতাদাও এমন এক সঙ্গীর কথা বলেন, যিনি নিজেই এগিয়ে আসেন। বাগাভীতেই আবার সুদ্দীর বর্ণনায় হাওয়ারী দশজন, আর সাদৃশ্য পড়ে বিপক্ষের এক লোকের উপর, যে তাঁদের ঘরে ঢুকেছিল। কুরতুবী আনেন, সে ছিল তাঁকে হত্যা করতে পাঠানো লোকটি। মুয়াসসার বলে, সে ছিল এমন একজন, যে তাদের পথ দেখিয়ে তাঁর কাছে এনেছিল।"
+          },
+          {
+            "en": "The commentaries read here on this verse trace none of these accounts to the Prophet ﷺ and give no grading with them, so they are only outlined. At-Tabari, when he reaches 4:157, weighs several and prefers one or other of two that come from Wahb ibn Munabbih. The Qur'an names no one and describes no method. What it does say is in 4:157 and 4:158: they did not kill him, nor did they crucify him, but it was made to appear so to them, and Allah raised him to Himself. The reflection on those verses goes further.",
+            "bn": "এ আয়াতের যে তাফসীরগুলো এখানে পড়া হয়েছে, সেগুলোর কোনোটি এসব বর্ণনাকে নবী ﷺ পর্যন্ত পৌঁছায় না, কোনো মানও জানায় না। তাই এখানে শুধু সারকথাটুকু দেওয়া হলো। তাবারী ৪:১৫৭ আয়াতে এসে কয়েকটি বিবরণ যাচাই করেন, আর ওয়াহব ইবন মুনাব্বিহ থেকে আসা দুটির যেকোনো একটিকে এগিয়ে রাখেন। কুরআন কারও নাম বলে না, কীভাবে হলো তা-ও বলে না। যা বলে তা আছে ৪:১৫৭ ও ৪:১৫৮ আয়াতে: তারা তাঁকে হত্যা করেনি, ক্রুশেও চড়ায়নি, তাদের কাছে বিষয়টি সেরকম দেখানো হয়েছিল, আর আল্লাহ তাঁকে নিজের কাছে তুলে নিয়েছেন। সেই আয়াতগুলোর আলোচনায় এ নিয়ে আরও কথা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Plan for Me, Not Against",
+          "bn": "আমার পক্ষে, আমার বিপক্ষে নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi notes that some scholars counted khayr al-makirin among Allah's names and called on Him by it; the reflection on 7:180 gives that question with its other side. He then recalls a du'a in which the Prophet ﷺ asked Allah to plan for him. At-Tirmidhi (3551) records a full supplication with that request in it, and grades it hasan sahih. It is general; none of the commentaries read here says it was spoken about 3:54.",
+            "bn": "কুরতুবী জানান, কোনো কোনো আলেম খাইরুল মাকিরীন কথাটিকে আল্লাহর নামের মধ্যে গুনেছেন এবং সে নামে তাঁকে ডেকেছেন। এ প্রশ্নের দুই দিকই আছে ৭:১৮০ আয়াতের আলোচনায়। এরপর তিনি এমন এক দোয়ার কথা মনে করিয়ে দেন, যেখানে নবী ﷺ আল্লাহর কাছে চেয়েছেন, তিনি যেন তাঁর পক্ষে কৌশল করেন। তিরমিযী (৩৫৫১) সে আবেদনসহ একটি পূর্ণ দোয়া বর্ণনা করেছেন এবং একে হাসান সহীহ বলেছেন। দোয়াটি সাধারণ। এখানে পড়া কোনো তাফসীর বলে না যে এটি ৩:৫৪ প্রসঙ্গে বলা হয়েছিল।"
+          },
+          {
+            "en": "Ibn 'Abbas (RA) says the Prophet ﷺ used to supplicate, saying: \"My Lord, aid me and do not aid against me, and grant me victory and do not grant victory over me, plot for me and do not plot against me, guide me and facilitate guidance for me, grant me victory over those who transgress against me. My Lord, make me ever-grateful to You, ever-remembering of You, ever-fearful of You, ever-obedient to You, ever-humble to You, oft-turning and returning to You. My Lord, accept my repentance, wash my sin, answer my call, make firm my proof, make firm my tongue, guide my heart, and remove the treachery of my chest.\"",
+            "bn": "ইবন আব্বাস (রাঃ) বলেন, নবী ﷺ এই দোয়া করতেন: \"হে আমার রব, আমাকে সাহায্য করুন, আমার বিরুদ্ধে সাহায্য করবেন না। আমাকে বিজয় দিন, আমার উপর কাউকে বিজয় দেবেন না। আমার পক্ষে কৌশল করুন, আমার বিপক্ষে কৌশল করবেন না। আমাকে হেদায়েত দিন, হেদায়েতকে আমার জন্য সহজ করে দিন। যে আমার উপর যুলুম করে, তার বিরুদ্ধে আমাকে সাহায্য করুন। হে আমার রব, আমাকে বানিয়ে দিন আপনার প্রতি অনেক কৃতজ্ঞ, আপনার অনেক জিকিরকারী, আপনাকে অনেক ভয়কারী, আপনার খুব অনুগত, আপনার সামনে বিনয়ী, আপনার দিকে আকুল হয়ে ফিরে আসা বান্দা। হে আমার রব, আমার তওবা কবুল করুন, আমার গুনাহ ধুয়ে দিন, আমার ডাকে সাড়া দিন, আমার প্রমাণ মজবুত করুন, আমার জবান সোজা রাখুন, আমার অন্তরকে হেদায়েত দিন, আর আমার বুকের বিদ্বেষ বের করে দিন।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Beside our verse, one request stands out. The word that should trouble a schemer has become something a believer asks for. Yet most of the du'a's lines ask Allah to work on the one who is praying: to make him grateful and humble, accept his repentance, steady his tongue, guide his heart and clear his chest. Whoever asks Allah to plan for him also hands himself over to be changed.",
+            "bn": "আমাদের আয়াতের পাশে রেখে শুনলে একটি আবেদন আলাদা করে কানে বাজে। যে শব্দ চক্রান্তকারীর ঘুম কেড়ে নেওয়ার কথা, মুমিন সেটিই নিজের জন্য চাইছে। তবু দোয়াটির বেশির ভাগ কথায় দোয়াকারী নিজেকেই আল্লাহর হাতে তুলে দেয়: তিনি যেন তাকে কৃতজ্ঞ ও বিনয়ী করেন, তার তওবা কবুল করেন, জবান ঠিক রাখেন, অন্তরকে পথ দেখান, বুক পরিষ্কার করেন। যে চায় আল্লাহ তার পক্ষে পরিকল্পনা করুন, সে নিজেও বদলে যেতে রাজি হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Plotters, Nobody Else",
+          "bn": "দায় শুধু সেই চক্রান্তকারীদের"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks of particular people in the lifetime of 'Isa (AS), who agreed to kill him. It accuses no community as a whole. As-Sa'di's own comment here says that once the disciples stood up with him, a party of the Children of Israel believed and a party disbelieved, so his helpers and his enemies came from one people. The verse describes what it describes. It licenses nothing against any living person or community, Jewish, Christian or other, and no one alive today carries the guilt of that agreement.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলছে ঈসা (আঃ)-এর জীবদ্দশার নির্দিষ্ট কিছু লোকের কথা, যারা তাঁকে হত্যা করতে একজোট হয়েছিল। গোটা কোনো সম্প্রদায়কে সে দোষী করে না। সা'দী এখানেই বলেন, হাওয়ারীরা তাঁর পাশে দাঁড়ানোর পর বানী ইসরাঈলের একদল ঈমান আনল, আরেকদল কুফরি করল। অর্থাৎ তাঁর সাহায্যকারী আর তাঁর শত্রু এসেছিল একই জাতি থেকে। আয়াতটি যা ঘটেছিল তারই বর্ণনা। ইহুদি, খ্রিষ্টান বা অন্য কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। সেই ষড়যন্ত্রের দায় আজকের কারও ঘাড়ে নেই।"
+          },
+          {
+            "en": "Christians hold that 'Isa (AS), whom they call Jesus, was crucified, and that belief is dear to them; Muslims hold otherwise from the Qur'an, and the reflection on 3:55 shows how both can be stated with respect. And khayru l-makirin is said of Allah alone. It gives no person leave to deceive others in His name, or to call his own trick a part of Allah's planning. Someone who has been wronged may defend himself openly and fairly.",
+            "bn": "খ্রিষ্টানরা বিশ্বাস করেন, ঈসা (আঃ), তাঁদের ভাষায় যিশু, ক্রুশবিদ্ধ হয়েছিলেন, আর এ বিশ্বাস তাঁদের কাছে খুব প্রিয়। মুসলিমরা কুরআন থেকে ভিন্ন কথা বিশ্বাস করেন। দুই বিশ্বাসই কীভাবে সম্মান রেখে বলা যায়, তা আছে ৩:৫৫ আয়াতের আলোচনায়। আর খাইরুল মাকিরীন বলা হয়েছে কেবল আল্লাহর বেলায়। তাঁর নাম নিয়ে কাউকে ধোঁকা দেওয়ার, কিংবা নিজের চালাকিকে আল্লাহর পরিকল্পনা বলে চালানোর অনুমতি এতে কারও নেই। যার উপর যুলুম হয়েছে, সে প্রকাশ্যে ও ন্যায়ের পথে নিজেকে রক্ষা করতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If They Read My Plan",
+          "bn": "আমার পরিকল্পনা যদি তারা পড়ত"
+        },
+        "p": [
+          {
+            "en": "In Ma'arif's sense of the word, makr is part of an ordinary week. A surprise gift is a secret plan. So is a quiet word to a manager that will cost a colleague her good name. The purpose is what divides them, and a simple test brings it out: if the person concerned walked in and read the whole plan, would I be glad or ashamed? Allah has read it already.",
+            "bn": "মাআরিফের অর্থে ধরলে মাকর আমাদের প্রতি সপ্তাহের ব্যাপার। কাউকে চমকে দিতে লুকিয়ে উপহার কেনা গোপন পরিকল্পনা। আবার বসের কানে আস্তে করে এমন কথা তোলাও গোপন পরিকল্পনা, যাতে এক সহকর্মীর সুনাম নষ্ট হয়। দুটোকে আলাদা করে উদ্দেশ্য। ধরার সহজ উপায় আছে: যাকে নিয়ে পরিকল্পনা, সে যদি ঘরে ঢুকে সবটা পড়ে ফেলত, আমি খুশি হতাম, না লজ্জা পেতাম? আল্লাহ তো তা আগেই পড়ে নিয়েছেন।"
+          },
+          {
+            "en": "The other half is for whoever is planned against. Ibn Kathir's picture is worth keeping: men sure of their success, while the prophet they wanted was already safe. The verse does not promise every servant such a rescue, or a sight of how it was done. It says whose planning is best. That does not ask me to see schemes everywhere, or to sit still when a plot is real. I can ask for help, seek justice, lock the door and sleep.",
+            "bn": "বাকি অর্ধেক তার জন্য, যার বিরুদ্ধে ফন্দি আঁটা হচ্ছে। ইবন কাসীরের আঁকা ছবিটা মনে রাখার মতো: লোকগুলো নিজেদের সাফল্যে নিশ্চিত, অথচ যে নবীকে তারা ধরতে চেয়েছিল তিনি ততক্ষণে নিরাপদ। প্রতিটি বান্দাকে ঠিক সেভাবে উদ্ধার করা হবে, কিংবা কীভাবে হলো তা দেখানো হবে, এমন কথা আয়াতটি দেয় না। সে শুধু বলে, কার পরিকল্পনা শ্রেষ্ঠ। এর মানে সবখানে চক্রান্ত খুঁজে বেড়ানো নয়, আর সত্যিই চক্রান্ত হলে হাত গুটিয়ে বসে থাকাও নয়। আমি সাহায্য চাইতে পারি, ন্যায়বিচার চাইতে পারি, দরজায় তালা দিয়ে ঘুমাতে পারি।"
+          },
+          {
+            "en": "And when things go well for me while I am wronging someone, the reading al-Qurtubi put first is a warning to take to myself, not to hand to others. Ease is not approval. Which of my present comforts have I been counting as a sign that Allah is pleased? Whom have I spoken against to someone with power over them, and can I still put it right? When did I last ask Him to plan for me, and to clear my own chest in the same prayer?",
+            "bn": "আর কারও উপর অন্যায় করছি, তবু আমার দিন ভালো যাচ্ছে, এমন সময় কুরতুবীর আগে আনা অর্থটি আমার নিজের জন্যই সতর্কবার্তা, অন্যের দিকে ছুড়ে দেওয়ার জন্য নয়। আরাম মানেই সন্তুষ্টি নয়। আমার এখনকার কোন স্বস্তিকে আমি আল্লাহর খুশির চিহ্ন বলে ধরে বসে আছি? কার বিরুদ্ধে আমি এমন কারও কাছে কথা বলেছি, যার হাতে তার ক্ষতি করার ক্ষমতা আছে, আর তা শোধরানোর পথ কি এখনো খোলা? শেষ কবে আল্লাহকে বলেছি, আমার পক্ষে পরিকল্পনা করুন, আর সেই একই দোয়ায় চেয়েছি, আমার বুকটাও পরিষ্কার করে দিন?"
+          }
+        ]
+      }
+    ]
+  },
   "3:55": {
     "sections": [
       {

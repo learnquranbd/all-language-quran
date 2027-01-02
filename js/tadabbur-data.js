@@ -79859,6 +79859,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Everything belongs to Allah, and He knows the state you are in right now; set it right today, before the Day of return, when deeds will be told.",
     "lessonBn": "সবকিছুর মালিক আল্লাহ, আর এই মুহূর্তে আপনি কোন অবস্থায় আছেন তা তিনি জানেন। ফেরার দিনে আমল জানিয়ে দেওয়া হবে, তার আগে আজই নিজেকে শুধরে নিন।"
+  },
+  "3:54": {
+    "reflectionEn": "Some people agreed among themselves what would be done to a man who had called them to Allah. They kept it quiet, and they expected it to work. Six words tell the whole of it: they planned, and Allah planned, and Allah is the best of planners. I notice that the verse does not laugh at their plan or call it small. It simply puts a better one beside it. I have lain awake over things decided about me in rooms I was not in. I have also sat in such rooms myself and lowered my voice. This verse was with me both times. In the first it tells me who else was planning. In the second it asks whether I remembered that He was.",
+    "reflectionBn": "একজন মানুষ তাদের আল্লাহর দিকে ডাকছিলেন। কিছু লোক নিজেদের মধ্যে ঠিক করে ফেলল, তাঁর কী করা হবে। কথাটা তারা গোপন রাখল, আর ধরে নিল কাজ হয়ে যাবে। ছয়টি শব্দে পুরো ঘটনা: তারা কৌশল করল, আল্লাহও কৌশল করলেন, আর আল্লাহই শ্রেষ্ঠ কৌশলী। খেয়াল করি, আয়াতটি তাদের ফন্দি নিয়ে হাসে না, তাকে ছোটও বলে না। শুধু তার পাশে রেখে দেয় এর চেয়ে ভালো এক পরিকল্পনা। যে ঘরে আমি ছিলাম না, সেখানে আমাকে নিয়ে কী ঠিক হলো, তা ভেবে আমি রাত জেগেছি। আবার তেমন ঘরে নিজেও বসেছি, গলা নামিয়ে কথা বলেছি। দুই সময়েই এ আয়াত আমার সঙ্গে ছিল। প্রথমবার সে বলে, আরও একজন পরিকল্পনা করছিলেন। দ্বিতীয়বার সে জিজ্ঞেস করে, কথাটা কি আমার মনে ছিল?",
+    "pointsEn": [
+      "What am I arranging quietly at the moment, and would I be at ease if the person it concerns could read all of it?",
+      "Whose plan against me have I been treating as if it were the last word?",
+      "Have I ever passed on a half-truth about someone to a person who had the power to hurt them?",
+      "When life goes smoothly while I am doing wrong, what do I tell myself that it means?",
+      "What would it look like this week to protect myself honestly and leave the rest to Allah?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে আমি চুপচাপ কী গোছাচ্ছি? যাকে নিয়ে গোছাচ্ছি, সে সবটা পড়ে ফেললে আমি কি স্বস্তিতে থাকতাম?",
+      "আমার বিরুদ্ধে কার কৌশলকে আমি এমনভাবে দেখছি, যেন সেটাই শেষ কথা?",
+      "কারও সম্পর্কে আধা-সত্য কি কখনো এমন কারও কানে তুলেছি, যার হাতে তার ক্ষতি করার ক্ষমতা ছিল?",
+      "অন্যায় করার পরও যখন দিন ভালো কাটে, তখন নিজেকে আমি কী বুঝ দিই?",
+      "সৎ পথে নিজেকে রক্ষা করে বাকিটা আল্লাহর উপর ছেড়ে দিলে, আমার এ সপ্তাহটা কেমন হতো?"
+    ],
+    "lessonEn": "Make no private plan you would be ashamed for Allah to see, and when others plan against you, take honest steps, seek help, and trust that His planning is better.",
+    "lessonBn": "এমন কোনো গোপন পরিকল্পনা করবেন না, যা আল্লাহ দেখছেন ভাবলে লজ্জা লাগে। আর কেউ আপনার বিরুদ্ধে ফন্দি আঁটলে সৎ পথে যা করার করুন, সাহায্য চান, আর ভরসা রাখুন: তাঁর পরিকল্পনাই শ্রেষ্ঠ।"
   }
 };
 
