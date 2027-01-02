@@ -12915,6 +12915,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:129": {
+    "sections": [
+      {
+        "h": {
+          "en": "Harmed Before, Harmed After",
+          "bn": "আগেও কষ্ট, পরেও কষ্ট"
+        },
+        "p": [
+          {
+            "en": "In 7:128 Musa (AS) told his people to seek Allah's help and be patient, and that the earth belongs to Allah. Now they answer him. Qalu udhina: they said, we have been harmed. Min qabli an ta'tiyana: before you came to us. Wa min ba'di ma ji'tana: and after you came to us. After they said, nine Arabic words hold the whole complaint, and not one of them is a request. They do not say, do something. They say how long it has been.",
+            "bn": "৭:১২৮ আয়াতে মূসা (আঃ) তাঁর লোকদের বলেছিলেন আল্লাহর কাছে সাহায্য চাইতে আর সবর করতে, জানিয়েছিলেন যমীন আল্লাহরই। এবার তারা জবাব দেয়। কালূ ঊযীনা: তারা বলল, আমাদের কষ্ট দেওয়া হয়েছে। মিন কাবলি আন তা'তিয়ানা: আপনি আমাদের কাছে আসার আগে। ওয়া মিম বা'দি মা জি'তানা: আর আপনি আমাদের কাছে আসার পরেও। 'তারা বলল'-এর পর পুরো অভিযোগটা ধরে গেছে নয়টি আরবি শব্দে, আর তার একটিও আবদার নয়। তারা বলে না, কিছু একটা করুন। তারা শুধু জানায়, কতদিন ধরে এমন চলছে।"
+          },
+          {
+            "en": "The Arabic uses two different verbs for his coming, and at-Tabari explains both in the same way: before you came to us with Allah's message, and after you came to us with Allah's message. Mujahid, in at-Tabari's report, says it as briefly as the people did: before Allah sent you, and after it. So the line they draw through their own history is the arrival of a prophet. What troubles them is that the line changed so little of what they could feel.",
+            "bn": "তাঁর আসার কথা বলতে আরবিতে দুটি আলাদা ক্রিয়া এসেছে। তাবারী দুটিরই ব্যাখ্যা করেন একভাবে: আপনি আল্লাহর রিসালাত নিয়ে আমাদের কাছে আসার আগে, আর আল্লাহর রিসালাত নিয়ে আসার পরে। তাবারীর আনা বর্ণনায় মুজাহিদ কথাটা বলেন ওই লোকদের মতোই সংক্ষেপে: আল্লাহ আপনাকে পাঠানোর আগে, আর তার পরে। তাহলে নিজেদের ইতিহাসে তারা যে দাগটা টানে, তা একজন নবীর আগমন। তাদের কষ্ট এখানেই যে, দাগের এপারে এসেও গায়ে লাগা জীবনটা প্রায় আগের মতোই রয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Each Harm Was",
+          "bn": "কোন কষ্টটা কী ছিল"
+        },
+        "p": [
+          {
+            "en": "Most of the commentaries read here name the first harm as the killing of sons. At-Tabari says Pharaoh was killing their male children when the time of Musa (AS) drew near. Al-Qurtubi places it at the beginning, when Musa was born, and adds the enslaving of the women. As-Sa'di lets the people speak for themselves: they were putting us through the worst of torment, slaughtering our sons and keeping our women alive. 14:6 uses words like these when Musa later reminds them of their rescue.",
+            "bn": "এখানে দেখা বেশিরভাগ তাফসীরে প্রথম কষ্টটা হলো ছেলেদের হত্যা। তাবারী বলেন, মূসা (আঃ)-এর সময় যখন ঘনিয়ে আসে, ফেরাউন তখন তাদের ছেলেসন্তানদের মেরে ফেলত। কুরতুবী একে রাখেন একেবারে শুরুতে, মূসার জন্মের সময়ে, আর সঙ্গে যোগ করেন নারীদের দাসী বানানোর কথা। সা'দী কথাটা তুলে দেন ওই মানুষগুলোর মুখেই: ওরা আমাদের নিকৃষ্ট শাস্তি দিত, ছেলেদের জবাই করত আর নারীদের বাঁচিয়ে রাখত। ১৪:৬ আয়াতে মূসা যখন পরে তাদের উদ্ধারের কথা মনে করিয়ে দেন, সেখানেও এমন শব্দই আসে।"
+          },
+          {
+            "en": "On the second harm the wording is not all the same. At-Tabari says that when the magicians were beaten, Pharaoh wanted to renew the torment: he meant to kill the sons again and keep the women alive. Al-Qurtubi likewise explains it as the threat that had come from Pharaoh. Al-Baghawi words it as something already under way, the killing brought back upon us. So either the blow had fallen again or it had been announced. Parents who had lived through the first round hardly needed to wait for the second to be hurt by it.",
+            "bn": "দ্বিতীয় কষ্টের বেলায় ভাষাগুলো এক নয়। তাবারী বলেন, যাদুকরেরা হেরে গেলে ফেরাউন শাস্তিটা নতুন করে শুরু করতে চাইল: আবার ছেলেদের হত্যা, আবার নারীদের বাঁচিয়ে রাখা। কুরতুবীও একে বোঝেন ফেরাউনের দেওয়া হুমকি হিসেবে। বাগাভীর ভাষায় ব্যাপারটা যেন শুরু হয়েই গেছে: আমাদের উপর হত্যা আবার ফিরিয়ে আনা হলো। তাহলে হয় আঘাতটা আবার নেমেছিল, নয়তো তার ঘোষণা এসেছিল। প্রথমবার যারা সয়েছে, দ্বিতীয়বারের খবরটুকুই সেই মা-বাবাদের কষ্ট দেওয়ার জন্য যথেষ্ট।"
+          },
+          {
+            "en": "Other early voices speak of labour instead. Juwaybir, in al-Qurtubi, says that before, they were made to work until midday and then released to earn for themselves; afterwards they worked the whole day with no food and no drink. Al-Baghawi passes on much the same, without pay. Al-Kalbi, in the same book, speaks of bricks: first made with Pharaoh's straw, later with straw they had to find themselves. Al-Hasan says the harm before and the harm after were one thing, the taking of a tribute. These are reports, and the verse itself names no single harm.",
+            "bn": "প্রাচীনদের কেউ কেউ বলেন খাটুনির কথা। কুরতুবীতে জুওয়াইবির বলেন, আগে তাদের দুপুর পর্যন্ত খাটানো হতো, তারপর ছেড়ে দেওয়া হতো নিজেদের রুজির জন্য। পরে খাটানো হতো সারাদিন, খাবার নেই, পানিও নেই। বাগাভীও প্রায় একই কথা আনেন, সেখানে আছে বিনা মজুরিতে। একই বইয়ে কালবী বলেন ইটের কথা: আগে ইট বানাত ফেরাউনের খড় দিয়ে, পরে খড়টাও জোগাড় করতে হতো নিজেদের। হাসান বলেন, আগের আর পরের কষ্ট একই জিনিস, তাদের কাছ থেকে কর আদায়। এগুলো বর্ণনা। আয়াত নিজে কোনো একটি কষ্টের নাম বলে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In Egypt, or at the Shore",
+          "bn": "মিসরে, নাকি সাগরের পাড়ে"
+        },
+        "p": [
+          {
+            "en": "When did they say this? At-Tabari begins with the order of the surah: it was their reply when Musa (AS) told them to seek help and be patient. Al-Baghawi, citing Ibn 'Abbas (RA), sets it after the magicians believed and a great number of the Children of Israel followed Musa. On this reading the words belong to Egypt. The lean years of 7:130 and the signs of 7:133 have not yet been told, and nobody knows how long the waiting will last.",
+            "bn": "কথাটা তারা কখন বলেছিল? তাবারী শুরু করেন সূরার ধারা ধরে: মূসা (আঃ) যখন তাদের সাহায্য চাইতে আর সবর করতে বলেন, এটা তারই জবাব। বাগাভী ইবন আব্বাস (রাঃ)-এর কথা এনে একে রাখেন যাদুকরদের ঈমান আনার পরে, যখন বানী ইসরাঈলের বহু মানুষ মূসার অনুসারী হয়েছে। এভাবে পড়লে কথাগুলো মিসরের। ৭:১৩০ আয়াতের দুর্ভিক্ষ আর ৭:১৩৩ আয়াতের নিদর্শনগুলোর কথা তখনও আসেনি, আর অপেক্ষা কতদিনের তা কেউ জানে না।"
+          },
+          {
+            "en": "At-Tabari then records another setting under the words it was said, and al-Qurtubi mentions it as something narrated: they spoke at the sea, with Pharaoh's army behind them. As-Suddi has them say, today Pharaoh will catch us and kill us. In the report of 'Ikrimah from Ibn 'Abbas (RA), Musa answers that cry with the very words of our verse. If so, the enemy's end was very near when he said perhaps. The reflection on 26:61 tells the scene at the shore; neither setting is settled here.",
+            "bn": "এরপর তাবারী 'বলা হয়েছে' কথাটি দিয়ে আরেকটি জায়গার কথা জানান, কুরতুবীও তা আনেন বর্ণিত বিষয় হিসেবে: কথাটা তারা বলেছিল সাগরের পাড়ে, পেছনে তখন ফেরাউনের বাহিনী। সুদ্দীর বর্ণনায় তারা বলে, আজ ফেরাউন আমাদের ধরে ফেলবে, মেরে ফেলবে। ইবন আব্বাস (রাঃ) থেকে ইকরিমার বর্ণনায় মূসা সেই আর্তনাদের জবাব দেন আমাদের আয়াতের এই কথাগুলো দিয়েই। তা হলে তিনি যখন 'হয়তো' বলছেন, শত্রুর শেষ তখন খুব কাছে। পাড়ের দৃশ্যটা আছে ২৬:৬১ আয়াতের আলোচনায়। দুই মতের কোনোটিকে এখানে চূড়ান্ত বলা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tired Voices, No Scolding",
+          "bn": "ক্লান্ত কণ্ঠ, ধমক নেই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di hears weariness: they spoke worn out by how long they had stayed under Pharaoh's torment and harm. Ibn Kathir has them point at what Musa (AS) could see for himself: humiliation like this came on us before you, and after you too. Ma'arif al-Qur'an hears them blaming him, and then explains what they perhaps meant: they had been looking for a prophet to deliver them, and even after he came their fate had not changed. Tired or blaming, the people speaking were the ones being hurt.",
+            "bn": "সা'দী এ কথায় শোনেন ক্লান্তি: ফেরাউনের শাস্তি আর নির্যাতনে এত দীর্ঘ দিন কাটিয়ে তারা অতিষ্ঠ হয়ে কথাটা বলেছে। ইবন কাসীরের ব্যাখ্যায় তারা এমন কিছু দেখায়, যা মূসা (আঃ) নিজের চোখেই দেখছেন: এই লাঞ্ছনা আপনি আসার আগেও আমাদের উপর গেছে, পরেও যাচ্ছে। মাআরিফুল কুরআন এতে দোষারোপের সুর শোনে, তারপর বলে তারা সম্ভবত কী বোঝাতে চেয়েছিল: তারা এমন এক নবীর অপেক্ষায় ছিল যিনি তাদের উদ্ধার করবেন, অথচ তিনি আসার পরেও তাদের ভাগ্য বদলায়নি। সুর ক্লান্তির হোক বা দোষারোপের, কথাটা বলছিল তারাই, যাদের উপর মার পড়ছিল।"
+          },
+          {
+            "en": "The verse records no rebuke in the answer. Companions of the Prophet ﷺ once brought him a complaint of their own. Al-Bukhari records it from Khabbab ibn al-Aratt (RA), number 3612, and it is not tied to this verse. They were being persecuted in Makkah and asked him to pray for help. He told them what believers before them had endured, assured them that this matter would be completed, and said that they were being hasty. The wording is in the reflection on 29:2 and 29:3. There too, hope came without a date.",
+            "bn": "জবাবে কোনো ধমকের কথা আয়াতে নেই। নবী ﷺ-এর সাহাবীরাও একবার তাঁর কাছে নিজেদের কষ্টের কথা নিয়ে গিয়েছিলেন। বুখারী তা এনেছেন খাব্বাব ইবনুল আরাত (রাঃ) থেকে, নম্বর ৩৬১২। বর্ণনাটি এ আয়াতের সঙ্গে যুক্ত নয়। মক্কায় তাঁদের উপর নির্যাতন চলছিল, তাঁরা নবীজিকে সাহায্যের জন্য দোয়া করতে বলেন। তিনি জানালেন আগের যুগের মুমিনেরা কী সয়েছেন, আশ্বাস দিলেন এ কাজ পূর্ণ হবেই, আর বললেন যে তাঁরা তাড়াহুড়া করছেন। পুরো কথাটা আছে ২৯:২ ও ২৯:৩ আয়াতের আলোচনায়। সেখানেও আশা এসেছিল, দিনতারিখ আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Firm Is This Perhaps",
+          "bn": "এই 'হয়তো' কতটা পাকা"
+        },
+        "p": [
+          {
+            "en": "'Asa rabbukum an yuhlika 'aduwwakum: perhaps your Lord will destroy your enemy. At-Tabari and the Muyassar both explain 'asa with la'alla, perhaps, and both say the enemy is Pharaoh and his people. As-Sa'di describes what the word was doing: Musa (AS) was giving them hope of relief and of release from their harm. Ibn Kathir says he was drawing their attention to the state they were in and the state they would come to.",
+            "bn": "আসা রব্বুকুম আন ইউহলিকা আদুওয়াকুম: হয়তো তোমাদের রব তোমাদের শত্রুকে ধ্বংস করবেন। তাবারী আর মুয়াসসার দুজায়গাতেই 'আসা'র অর্থ করা হয়েছে লাআল্লা, মানে হয়তো। শত্রু বলতে দুটিতেই ফেরাউন আর তার লোকেরা। শব্দটা কী কাজ করছিল, তা বলেন সা'দী: মূসা (আঃ) তাদের মনে আশা জাগাচ্ছিলেন, ওদের অনিষ্ট থেকে স্বস্তি আর মুক্তির আশা। ইবন কাসীর বলেন, তারা এখন যে অবস্থায় আছে আর সামনে যে অবস্থায় পৌঁছাবে, তিনি তাদের সেদিকে সজাগ করছিলেন।"
+          },
+          {
+            "en": "Al-Qurtubi leans on it harder. 'Asa from Allah, he says, is binding, it is sure to happen; the promise was being renewed for them and made certain. As-Sa'di reaches the same end by another way: this was a promise, and Allah carried it out when the time He had willed arrived. So one explanation keeps the word as hope, and another hears a guarantee inside it. They need not cancel each other, but each belongs to the one who said it.",
+            "bn": "কুরতুবী শব্দটার উপর আরও বেশি ভর দেন। তাঁর কথা: আল্লাহর পক্ষ থেকে 'আসা' মানে অবধারিত, তা ঘটবেই। এখানে তাদের জন্য ওয়াদাটা নতুন করে দেওয়া হলো, পাকা করা হলো। সা'দী অন্য পথে একই জায়গায় পৌঁছান: এ ছিল ওয়াদা, আর আল্লাহ যে সময় চেয়েছিলেন তা এলে তিনি তা পূরণ করেছেন। তাহলে এক ব্যাখ্যায় শব্দটা আশাই থাকে, আরেক ব্যাখ্যায় তার ভেতরে শোনা যায় নিশ্চয়তা। দুটি একে অন্যকে বাতিল করে না, তবে যার কথা তার নামেই থাকুক।"
+          },
+          {
+            "en": "Two small things can be seen in the wording itself. He says your Lord and your enemy, so people who may feel forgotten are told whose they are before they are told what may happen. And he gives no day. A prophet who knew his Lord well still spoke of what his Lord would do with the manners of hope. On an earlier road he had said perhaps my Lord about himself, in 28:22. Here he gives the same word to people who are worn out.",
+            "bn": "আয়াতের ভাষাতেই দুটি ছোট জিনিস চোখে পড়ে। তিনি বলেন 'তোমাদের রব', 'তোমাদের শত্রু'। যাদের হয়তো মনে হচ্ছে কেউ তাদের মনে রাখেনি, তারা কী পেতে পারে তার আগে শোনে তারা কার। আর তিনি কোনো দিন ঠিক করে দেন না। রবকে এত ভালো করে চেনেন যে নবী, তিনিও রব কী করবেন সে কথা বলেন আশার আদব রেখে। এর আগে এক সফরে নিজের বেলায় তিনি বলেছিলেন 'হয়তো আমার রব', ২৮:২২ আয়াতে। এখানে সেই শব্দটাই তিনি তুলে দেন ক্লান্ত হয়ে পড়া মানুষদের হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Coming After, Without Fear",
+          "bn": "তাদের পরে, ভয় ছাড়া"
+        },
+        "p": [
+          {
+            "en": "Wa yastakhlifakum fi l-ard: and make you successors in the land. At-Tabari explains it as coming after: He will make you follow them in their land once they have perished, and you will fear neither them nor any other people. As-Sa'di says: He will establish you in it and put its management in your hands. For parents who had listened for soldiers at the door, at-Tabari's last words may have been the sweetest part.",
+            "bn": "ওয়া ইয়াসতাখলিফাকুম ফিল আরদ: আর যমীনে তোমাদের স্থলাভিষিক্ত করবেন। তাবারী ব্যাখ্যা করেন 'পরে আসা'র অর্থ ধরে: ওরা ধ্বংস হলে তিনি তোমাদের ওদের যমীনে ওদের জায়গায় আনবেন, তখন তোমরা ওদেরও ভয় পাবে না, অন্য কোনো মানুষকেও না। সা'দী বলেন: তিনি সেখানে তোমাদের প্রতিষ্ঠিত করবেন, তার দেখাশোনার ভার তোমাদের হাতে দেবেন। যে মা-বাবারা দরজায় সৈন্যের পায়ের শব্দ শোনার ভয়ে কান পেতে থাকতেন, তাবারীর শেষ কথাটাই হয়তো তাঁদের কাছে সবচেয়ে মিষ্টি লাগত।"
+          },
+          {
+            "en": "When and where did it happen? Al-Baghawi reads it as Egypt: Allah settled them there after Pharaoh's people and brought the promise about by drowning Pharaoh. Al-Qurtubi also names Egypt, but places the succession much later, in the time of Dawud (AS) and Sulayman (AS). The commentators differ further over which land was inherited, and the reflection on 7:137 lays those views side by side. The verse itself says only the land, and goes straight on to how they will act in it.",
+            "bn": "কবে আর কোথায় তা ঘটল? বাগাভীর পাঠে জায়গাটা মিসর: ফেরাউনের লোকদের পরে আল্লাহ তাদের সেখানে থাকতে দিলেন, আর ফেরাউনকে ডুবিয়ে ওয়াদাটা বাস্তব করলেন। কুরতুবীও মিসরের নাম নেন, তবে সময়টা রাখেন অনেক পরে, দাঊদ (আঃ) আর সুলাইমান (আঃ)-এর যুগে। উত্তরাধিকারে পাওয়া যমীন কোনটি, তা নিয়ে তাফসীরকারদের আরও মত আছে, ৭:১৩৭ আয়াতের আলোচনায় সেগুলো পাশাপাশি রাখা হয়েছে। আয়াত নিজে শুধু বলে 'যমীন', তারপর সোজা চলে যায় সেখানে তারা কেমন আমল করবে সেই কথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Judged on What Actually Happens",
+          "bn": "যা করা হলো, হিসাব তারই"
+        },
+        "p": [
+          {
+            "en": "Fa-yanzura kayfa ta'malun: then see how you act. At-Tabari says your Lord will see what you do after them, whether you hurry to obey Him or drag your feet. As-Sa'di and the Muyassar put it as a question: will you be thankful or ungrateful? Ibn Kathir hears encouragement in it. Musa (AS) is urging them to make up their minds now to be thankful, for the day when blessings arrive and troubles go.",
+            "bn": "ফা-ইয়ানযুরা কাইফা তা'মালূন: তারপর দেখবেন তোমরা কেমন আমল কর। তাবারী বলেন, ওদের পরে তোমরা কী কর তোমাদের রব তা দেখবেন, তাঁর আনুগত্যে ছুটে যাও নাকি গড়িমসি কর। সা'দী আর মুয়াসসার কথাটা রাখেন প্রশ্ন করে: তোমরা কি শোকর করবে, নাকি অকৃতজ্ঞ হবে? ইবন কাসীর এতে শোনেন উৎসাহ। নিয়ামত যেদিন আসবে আর বিপদ যেদিন সরবে, সেদিন শোকর করার সংকল্পটা মূসা (আঃ) তাদের এখনই করে নিতে বলছেন।"
+          },
+          {
+            "en": "Does Allah need to wait and see? Al-Qurtubi answers that the seeing here is of the deed for which recompense falls due. Allah does not repay people for what He knows of them; He repays them for what actually comes from them. His knowledge was never in question. There is fairness in that: no one is charged with a deed that never happened.",
+            "bn": "আল্লাহকে কি দেখার জন্য অপেক্ষা করতে হয়? কুরতুবীর জবাব: এখানে দেখা মানে সেই কাজটা দেখা, যার উপর প্রতিদান সাব্যস্ত হয়। মানুষ সম্পর্কে আল্লাহ যা জানেন, তার উপর তিনি প্রতিদান দেন না। দেন তার উপর, যা তাদের থেকে সত্যিই ঘটে। তাঁর জ্ঞান নিয়ে কোনো প্রশ্নই ছিল না। এখানেই ইনসাফ: যে কাজ ঘটেইনি, তা কারও নামে ধরা হয় না।"
+          },
+          {
+            "en": "The phrase how you act, joined to Allah's seeing, comes in one other verse, 10:14, and there it is said to those who came after the destroyed generations. So the sentence did not stay with one people. In Sahih Muslim (2742), Abu Sa'id al-Khudri (RA) reports the Prophet ﷺ telling his listeners that Allah makes them successors in this world and looks at how they act. None of the commentaries read here ties it to our verse. Its wording is in the reflection on 10:13.",
+            "bn": "আল্লাহর দেখার সঙ্গে 'তোমরা কেমন আমল কর' কথাটি এসেছে আর একটি আয়াতে, ১০:১৪। সেখানে তা বলা হয়েছে ধ্বংস হয়ে যাওয়া প্রজন্মগুলোর পরে যারা এসেছে তাদের। কথাটা তাই এক জাতির মধ্যে আটকে থাকেনি। সহীহ মুসলিমে (২৭৪২) আবু সাঈদ খুদরী (রাঃ) বর্ণনা করেন, নবী ﷺ তাঁর শ্রোতাদের বলেছেন যে আল্লাহ এ দুনিয়ায় তাদের স্থলাভিষিক্ত করেন আর দেখেন তারা কেমন আমল করে। এখানে দেখা কোনো তাফসীর হাদীসটিকে আমাদের আয়াতের সঙ্গে জোড়েনি। এর পুরো কথাটা আছে ১০:১৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Half Still Waiting",
+          "bn": "যে অর্ধেক এখনো বাকি"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an says the words were spoken to the Children of Israel but warn everyone who is given authority: power is a trust from Allah, a means to justice and peace, and it can be taken back, as 3:26 says. It also passes on, from Abu Hayyan, a story of a visitor who recited this verse to a man not yet in power; reminded of it afterwards, the visitor answered that the second part still remained: then He will see how you act. It is kept here only as a story that book relays, with no judgement on anyone in it.",
+            "bn": "মাআরিফুল কুরআন বলে, কথাটা বলা হয়েছিল বানী ইসরাঈলকে, কিন্তু এতে সতর্কবার্তা আছে ক্ষমতা পাওয়া সবার জন্য। ক্ষমতা আল্লাহর আমানত, ইনসাফ আর শান্তি কায়েমের উপায়। তা ফিরিয়েও নেওয়া হতে পারে, যেমন বলা আছে ৩:২৬ আয়াতে। আবু হাইয়ান থেকে সেখানে একটি ঘটনাও আনা হয়েছে: এক আগন্তুক একজনকে এ আয়াত পড়ে শুনিয়েছিলেন, যিনি তখনও ক্ষমতায় আসেননি। পরে কথাটা মনে করিয়ে দেওয়া হলে আগন্তুক জবাব দেন, দ্বিতীয় অংশটা এখনো বাকি: তারপর তিনি দেখবেন তোমরা কেমন আমল কর। ওই বইয়ের বলা একটি ঘটনা হিসেবেই এটি এখানে রাখা হলো, এর কারও সম্পর্কে কোনো রায় নয়।"
+          },
+          {
+            "en": "One thing needs saying plainly. The verse describes what the text describes: a people harmed under Pharaoh long ago, and the hope their prophet gave them. It licenses nothing against any living person or community. It gives no one a reason to name somebody the enemy and wait for their ruin. Nor does their complaint give anyone a reason to look down on a people, then or now. Hurt people said that they were hurt.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে কেবল সেটুকুই, যা এর ভাষায় আছে: বহু আগে ফেরাউনের হাতে কষ্ট পাওয়া এক জাতি, আর তাদের নবীর দেওয়া আশা। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। কাউকে শত্রু নাম দিয়ে তার ধ্বংসের অপেক্ষায় বসে থাকার কারণও এতে নেই। ওই অভিযোগের কারণে কোনো জাতিকে ছোট করে দেখার সুযোগও নেই, তখনও না, এখনও না। কষ্ট পাওয়া মানুষ বলেছিল, তারা কষ্টে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Getting Ready for Relief",
+          "bn": "স্বস্তির দিনের প্রস্তুতি"
+        },
+        "p": [
+          {
+            "en": "Many of us know a hardship with a before and an after. I began to pray, and the debt was still there. I came back to Allah, and the illness stayed. This verse lets that sentence be said. And if a person is hurting you now, patience does not mean hiding it: tell someone who can help, and get to safety if you need to. Then the verse asks me to look past the day of relief. If the debt clears, will I be gentle with someone who owes me? If I get well, whom will I visit? The plan for that day can be made today.",
+            "bn": "আগে-পরে মেলানো এমন কষ্ট আমাদের অনেকেরই চেনা। নামায ধরলাম, ঋণটা রয়েই গেল। আল্লাহর দিকে ফিরলাম, অসুখটা গেল না। এ আয়াত কথাটা মুখ ফুটে বলতে দেয়। আর এখন যদি কোনো মানুষ আপনাকে কষ্ট দিতে থাকে, সবর মানে তা লুকিয়ে রাখা নয়: সাহায্য করতে পারেন এমন কাউকে জানান, দরকার হলে নিরাপদ জায়গায় সরে যান। তারপর আয়াতটি আমাকে তাকাতে বলে স্বস্তির দিনটারও ওপারে। ঋণ শোধ হয়ে গেলে, যে আমার কাছে ঋণী তার সঙ্গে কি নরম হব? সেরে উঠলে কাকে দেখতে যাব? সেই দিনের পরিকল্পনাটা আজই করে রাখা যায়।"
+          },
+          {
+            "en": "A short prayer can be made on the verse's theme; it is composed here and is not a transmitted du'a. O Allah, You know what hurt us before and what hurts us still. Lift it when You will, and do not let our hope in You wear out first. When You bring us into ease, let what You see from us be thanks. And a question to carry away: what did I promise Allah in my last hard season, and has He seen me do it?",
+            "bn": "এ আয়াতের ভাব নিয়ে ছোট একটি দোয়া করা যায়। দোয়াটি এখানেই সাজানো, হাদীসে বর্ণিত নয়। হে আল্লাহ, আগে কী আমাদের কষ্ট দিয়েছে আর এখনো কী দিচ্ছে, আপনি জানেন। আপনি যখন চান তা সরিয়ে দিন, তার আগে আপনার উপর আমাদের আশা যেন ফুরিয়ে না যায়। যখন আমাদের সহজ দিনে পৌঁছে দেবেন, তখন আমাদের থেকে আপনি যেন শোকরই দেখেন। আর সঙ্গে নেওয়ার প্রশ্ন: গতবারের কঠিন সময়ে আল্লাহকে কী কথা দিয়েছিলাম, আর তিনি কি আমাকে তা করতে দেখেছেন?"
+          }
+        ]
+      }
+    ]
+  },
   "7:130": {
     "sections": [
       {

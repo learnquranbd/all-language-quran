@@ -80259,6 +80259,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask of what you believe and repeat where it came from and who carried it to you, and hold to what reached you by a clear road.",
     "lessonBn": "যা বিশ্বাস করেন আর যা অন্যকে বলেন, তা কোথা থেকে এল আর কে পৌঁছে দিল, সে খোঁজ নিন। যে কথা পরিষ্কার পথে আপনার কাছে এসেছে, তা আঁকড়ে ধরুন।"
+  },
+  "7:129": {
+    "reflectionEn": "They tell Musa (AS) the plain truth: we were hurt before you came to us, and we have been hurt since you came. A prophet had arrived, and the pain had not left. The verse records no scolding in his answer. He says: perhaps your Lord will destroy your enemy and let you come after him in the land. Then he adds the part we seldom ask for: and He will see how you act. So the easier day is not the end of the story. Another test begins there. I know how to ask when my hardship will stop. Do I ask what kind of person I will be when it does, and who will be safe with me then?",
+    "reflectionBn": "মূসা (আঃ)-কে তারা সোজা কথাটাই বলে: আপনি আসার আগেও আমরা কষ্ট পেয়েছি, আপনি আসার পরেও পাচ্ছি। নবী এসে গেছেন, অথচ কষ্ট যায়নি। তাঁর জবাবে কোনো ধমকের কথা আয়াতে নেই। তিনি বলেন: তোমাদের রব হয়তো তোমাদের শত্রুকে ধ্বংস করবেন, আর তার পরে যমীনে তোমাদের জায়গা দেবেন। তারপর যোগ করেন সেই কথাটা, যা আমরা সচরাচর জানতে চাই না: এরপর তিনি দেখবেন তোমরা কেমন আমল কর। তাহলে সুদিন এলেই কাহিনি শেষ হয় না, সেখান থেকে শুরু হয় আরেক পরীক্ষা। আমার কষ্ট কবে ফুরাবে, সে প্রশ্ন করতে আমি জানি। কষ্ট ফুরালে আমি কেমন মানুষ হব, তখন আমার কাছে কে নিরাপদ থাকবে, সে প্রশ্ন কি করি?",
+    "pointsEn": [
+      "What have I prayed about for so long that I am tired of saying it, and have I told Allah that I am tired?",
+      "When someone says to me, it still hurts, do I let them finish, or do I correct how they said it?",
+      "Which hardship did Allah already lift from me, and what have I done with the ease since?",
+      "If the door I am waiting for opened tomorrow, who would feel the change in me first, and would they be glad of it?",
+      "What habit can I begin now, while things are hard, that I would want Allah to see in me when they are not?"
+    ],
+    "pointsBn": [
+      "কোন বিষয়ে এতদিন ধরে দোয়া করছি যে বলতে বলতে ক্লান্ত হয়ে গেছি? সেই ক্লান্তির কথা কি আল্লাহকে জানিয়েছি?",
+      "কেউ যখন আমাকে বলে, কষ্টটা এখনো যায়নি, আমি কি তাকে কথা শেষ করতে দিই, নাকি তার বলার ধরন শুধরাতে বসি?",
+      "কোন কষ্ট আল্লাহ আমার উপর থেকে আগেই সরিয়ে দিয়েছেন? তারপরের সহজ দিনগুলো দিয়ে আমি কী করেছি?",
+      "যে দরজার অপেক্ষায় আছি তা কাল খুলে গেলে আমার বদলে যাওয়াটা সবার আগে কে টের পাবে? সে কি তাতে খুশি হবে?",
+      "এই কঠিন সময়েই কোন অভ্যাসটা শুরু করতে পারি, যা সহজ দিনেও আল্লাহ আমার মধ্যে দেখুন বলে চাই?"
+    ],
+    "lessonEn": "Tell the truth about your pain and keep hoping in your Lord, and prepare now for the day it lifts, because He will see what you do with the ease.",
+    "lessonBn": "নিজের কষ্টের কথা সত্য করেই বলুন, আর রবের উপর আশা রাখুন। কষ্ট সরে যাওয়ার দিনটির জন্য এখনই তৈরি হোন, কারণ সহজ সময়ে আপনি কী করেন, তিনি তা দেখবেন।"
   }
 };
 
