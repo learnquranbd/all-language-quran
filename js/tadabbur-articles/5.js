@@ -1255,6 +1255,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Orders, a Promise",
+          "bn": "হুকুমের পরে এল ওয়াদা"
+        },
+        "p": [
+          {
+            "en": "Wa'ada Allahu alladhina amanu wa-'amilu s-salihati, lahum maghfiratun wa-ajrun 'azim: Allah has promised those who believe and do righteous deeds, for them is forgiveness and a great reward. In Arabic it is ten words. The two verses before it are full of commands: remember Allah's favour, fear Allah, stand firm for Him, be just, fear Allah again. This verse commands nothing. It tells the same listeners what Allah has promised those who believe and act.",
+            "bn": "ওয়াআদাল্লাহুল্লাযীনা আমানূ ওয়া আমিলুস সালিহাতি লাহুম মাগফিরাতুওঁ ওয়া আজরুন আযীম: যারা ঈমান এনেছে ও নেক আমল করেছে, আল্লাহ তাদের ওয়াদা দিয়েছেন, তাদের জন্য আছে মাগফিরাত ও মহা পুরস্কার। আরবিতে মাত্র দশটি শব্দ। এর আগের দুই আয়াত হুকুমে ভরা: আল্লাহর নিআমত স্মরণ করো, আল্লাহকে ভয় করো, তাঁর জন্য অবিচল থাকো, ইনসাফ করো, আবারও আল্লাহকে ভয় করো। এ আয়াতে কোনো হুকুম নেই। যারা ঈমান আনে ও আমল করে, তাদের জন্য আল্লাহ নিজে কী কথা দিয়েছেন, একই শ্রোতাদের সে খবরই এখানে দেওয়া হচ্ছে।"
+          },
+          {
+            "en": "Ibn Kathir links the promise to the closing words of 5:8, Allah is aware of what you do; the reflection on 5:10 follows that link across both verses. The command just given was justice towards people one dislikes, and such fairness is often seen by nobody, or resented by one's own side. We may notice, as a reader's remark and not a commentator's, how well a promise fits that place. Ma'arif al-Qur'an, whose comment here covers a group of verses, spends it on justice and testimony and does not reach 5:9.",
+            "bn": "ইবন কাসীর এ ওয়াদাকে জুড়ে দেন ৫:৮ আয়াতের শেষ কথার সঙ্গে: তোমরা যা কর, আল্লাহ সে সম্পর্কে অবগত। দুই আয়াত জুড়ে সেই যোগসূত্র কীভাবে চলে, তা আছে ৫:১০ আয়াতের আলোচনায়। একটু আগেই হুকুম এসেছে অপছন্দের মানুষের সঙ্গেও ইনসাফ করার। এমন ইনসাফ অনেক সময় কারও চোখে পড়ে না, কখনো নিজের লোকেরাই তাতে নাখোশ হয়। ঠিক সে জায়গায় একটি ওয়াদা কত মানানসই, তা চোখে পড়ে। কথাটা পাঠক হিসেবে আমাদের, কোনো মুফাসসিরের নয়। মাআরিফুল কুরআন এখানে কয়েকটি আয়াতের আলোচনা একসঙ্গে করেছে। সে আলোচনা ইনসাফ ও সাক্ষ্য নিয়েই, ৫:৯ পর্যন্ত তা পৌঁছায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "People Who Kept an Agreement",
+          "bn": "যারা চুক্তির মান রেখেছে"
+        },
+        "p": [
+          {
+            "en": "Who are the people promised? At-Tabari answers with the surah's own vocabulary. They are those who held Allah and His Messenger ﷺ to be true and acknowledged what he brought them from their Lord. They acted on what Allah had bound them to, and were faithful to the contracts He made with them when they said that they would surely hear and obey Allah and His Messenger. So they heard His command and His prohibition and obeyed, doing what He ordered and stopping where He forbade.",
+            "bn": "ওয়াদাটা কাদের জন্য? তাবারী জবাব দেন এ সূরারই শব্দ দিয়ে। এরা তারা, যারা আল্লাহ ও তাঁর রাসূল ﷺ-কে সত্য বলে মেনেছে, আর রবের কাছ থেকে তিনি যা এনেছেন তা স্বীকার করেছে। আল্লাহ তাদের যে অঙ্গীকারে বেঁধেছেন, সে অনুযায়ী তারা আমল করেছে। তারা বলেছিল, আল্লাহ ও তাঁর রাসূলের কথা অবশ্যই শুনব, অবশ্যই মানব; সে কথায় যে চুক্তি হয়েছিল, তা তারা পূর্ণ করেছে। তাই তারা তাঁর আদেশ-নিষেধ শুনেছে ও মেনেছে। যা করতে বলেছেন করেছে, যেখানে মানা করেছেন সেখানে থেমেছে।"
+          },
+          {
+            "en": "Two threads of al-Ma'idah meet in that sentence. The surah opens with fulfil the contracts (5:1), and 5:7 recalls the covenant taken when the believers said, we hear and we obey. Which covenant that was is discussed in the reflection on 5:7. At-Tabari's wording brings both into our verse, so that righteous deeds are here the keeping of an agreement already made. On his reading, people who kept their word to Allah are now told of His word to them.",
+            "bn": "এই এক বাক্যে সূরা মায়িদার দুটি সুতা এসে মেলে। সূরাটি শুরু হয়েছে চুক্তি পূর্ণ করার হুকুম দিয়ে (৫:১)। আর ৫:৭ মনে করিয়ে দেয় সেই অঙ্গীকার, যখন মু'মিনরা বলেছিল: আমরা শুনলাম ও মানলাম। সেটি কোন অঙ্গীকার, তা আছে ৫:৭ আয়াতের আলোচনায়। তাবারীর কথায় দুটি সুতাই চলে আসে আমাদের আয়াতে। ফলে নেক আমল এখানে আগে থেকে করা এক চুক্তি রক্ষারই নাম। তাঁর ব্যাখ্যা ধরলে, যারা আল্লাহকে দেওয়া কথা রেখেছে, এবার তাদের জানানো হচ্ছে তাদের প্রতি আল্লাহর দেওয়া কথা।"
+          },
+          {
+            "en": "As-Sa'di draws the two descriptions more widely. Belief, he says, is in Allah, His Books, His messengers and the Last Day; righteous deeds are both the obligatory and the recommended. Al-Muyassar stays brief: they held Allah and His Messenger ﷺ to be true and did righteous deeds. None of them narrows the verse to a single tribe or generation, and no commentary read here reports an occasion for its coming down. What marks these people is what they believe and what they do.",
+            "bn": "সা'দী দুটি পরিচয়কেই আরও ছড়িয়ে ধরেন। তাঁর ভাষায় ঈমান মানে আল্লাহ, তাঁর কিতাবসমূহ, তাঁর রাসূলগণ ও শেষ দিবসের উপর ঈমান। আর নেক আমলের মধ্যে ফরয-ওয়াজিব যেমন আছে, মুস্তাহাবও তেমনি আছে। মুয়াসসার অল্প কথায় সারে: তারা আল্লাহ ও তাঁর রাসূল ﷺ-কে সত্য বলে মেনেছে এবং নেক আমল করেছে। আয়াতটিকে কেউই কোনো বিশেষ গোত্র বা প্রজন্মের ভেতরে আটকে রাখেননি। এখানে পড়া তাফসীরগুলোর কোনোটিতে এ আয়াত নাযিলের আলাদা কোনো উপলক্ষও নেই। এদের চেনা যায় তাদের বিশ্বাস আর তাদের কাজ দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Is the Promised Thing?",
+          "bn": "ওয়াদার জিনিসটা কোথায়?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then imagines someone raising a difficulty. The verse says Allah has promised these people, the objector argues, but does it say what He promised? Yes, at-Tabari replies: the thing promised is the words for them is forgiveness and a great reward. The objector presses on. Those words begin a new statement. Had they been the thing promised, the verse would have said that Allah promised them forgiveness and a great reward, with no for them in between. The little word lahum seems to close the promise and start again.",
+            "bn": "তাবারী এরপর একজন প্রশ্নকারীকে দাঁড় করান। প্রশ্নকারী বলে, আয়াতে আছে আল্লাহ এদের ওয়াদা দিয়েছেন, কিন্তু কী ওয়াদা দিয়েছেন তা কি বলা আছে? তাবারীর জবাব: হ্যাঁ, আছে। তাদের জন্য মাগফিরাত ও মহা পুরস্কার, এ কথাটাই ওয়াদার জিনিস। প্রশ্নকারী থামে না। তার যুক্তি, এ তো নতুন একটি বাক্যের শুরু। এটাই ওয়াদার জিনিস হলে বলা হতো, আল্লাহ তাদের মাগফিরাত ও মহা পুরস্কারের ওয়াদা দিয়েছেন; মাঝখানে 'তাদের জন্য' কথাটা থাকত না। লাহুম শব্দটি যেন ওয়াদার কথা শেষ করে নতুন কথা শুরু করছে।"
+          },
+          {
+            "en": "At-Tabari grants that this is how the words look on the surface, then explains what they carry beneath it. The sense is: Allah has promised those who believe and do righteous deeds that He will forgive them and give them a great reward. Arabs usually follow a promise with an, that, and here it has been left out, because a promise is itself a kind of saying. What follows a saying stands as a full statement of its own. So it is as if the verse read: Allah said, for those who believe and do righteous deeds is forgiveness and a great reward.",
+            "bn": "তাবারী মেনে নেন, বাইরে থেকে কথাটা তেমনই দেখায়। তারপর খুলে দেখান ভেতরের অর্থ: যারা ঈমান এনেছে ও নেক আমল করেছে, আল্লাহ তাদের ওয়াদা দিয়েছেন যে তিনি তাদের ক্ষমা করবেন এবং মহা পুরস্কার দেবেন। আরবরা সাধারণত ওয়াদার কথার পরে 'আন' অর্থাৎ 'যে' শব্দটি আনে। এখানে তা বাদ গেছে, কারণ ওয়াদা নিজেই এক ধরনের বলা। আর কারও বলা কথা তো নিজেই পুরো একটি বাক্য হয়ে আসে। তাই ব্যাপারটা যেন এমন: আল্লাহ বলেছেন, যারা ঈমান এনেছে ও নেক আমল করেছে তাদের জন্য আছে মাগফিরাত ও মহা পুরস্কার।"
+          },
+          {
+            "en": "Elsewhere the Qur'an comes very close to the sentence the objector expected. In 48:29 the promise opens with the same six words. Then comes minhum, of them, where our verse has lahum, and after it maghfiratan wa-ajran 'azima, forgiveness and a great reward, with the same word endings as in his sentence. No commentary read here makes this comparison; it is ours, for a reader to check, and it shows only that the Qur'an uses both wordings. What minhum means is discussed in the reflection on 48:29.",
+            "bn": "প্রশ্নকারী যে বাক্য আশা করেছিল, কুরআনের আরেক জায়গায় তার খুব কাছাকাছি কথা আছে। ৪৮:২৯ আয়াতে ওয়াদা শুরু হয়েছে একই ছয়টি শব্দে। তারপর আমাদের আয়াতে যেখানে লাহুম, সেখানে আছে মিনহুম, অর্থাৎ তাদের মধ্য থেকে। এরপর আসে মাগফিরাতাওঁ ওয়া আজরান আযীমা, মাগফিরাত ও মহা পুরস্কার। শব্দগুলোর শেষটা ঠিক প্রশ্নকারীর বাক্যের মতোই। এখানে পড়া কোনো তাফসীর এ তুলনা করেনি। তুলনাটা আমাদের, পাঠক মিলিয়ে দেখতে পারেন। এতে শুধু এটুকুই দেখা যায় যে, কুরআনে দুই রকম বাক্যই এসেছে। মিনহুম কী বোঝায়, তা আছে ৪৮:২৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise Is Something Said",
+          "bn": "ওয়াদা মানেই তো বলা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi works at the same joint and gives two answers. In the first, the whole sentence, for them is forgiveness, sits where a single word could have sat, as the thing promised: He promised them that forgiveness is theirs, or simply, He promised them forgiveness. He supports this with a line of poetry in which the poet finds that the righteous have a recompense, and gardens, and a flowing spring. Since promising belongs to the family of saying, he adds, it was good to bring in the lam of lahum.",
+            "bn": "কুরতুবী একই জোড়ের জায়গাটা নিয়ে কাজ করেন এবং দুটি জবাব দেন। প্রথম জবাবে, 'তাদের জন্য মাগফিরাত' পুরো বাক্যটাই বসেছে ওয়াদার জিনিসের জায়গায়, যেখানে একটি শব্দও বসতে পারত। অর্থাৎ, তিনি তাদের ওয়াদা দিয়েছেন যে মাগফিরাত তাদের, কিংবা সোজা কথায়, তিনি তাদের মাগফিরাতের ওয়াদা দিয়েছেন। এর পক্ষে তিনি কবিতার একটি চরণ আনেন। সেখানে কবি বলছেন, নেককারদের তিনি পেয়েছেন এমন যে তাদের জন্য আছে প্রতিদান, আছে বাগান আর বহমান ঝরনা। কুরতুবী আরও বলেন, ওয়াদা করা যেহেতু বলারই এক রূপ, তাই লাহুমের লাম এখানে সুন্দর মানিয়ে গেছে।"
+          },
+          {
+            "en": "His second answer, introduced with it is said, treats the thing promised as left unspoken: for them is forgiveness and a great reward, in what He promised them. He says this meaning comes from al-Hasan. At-Tabari reports something close from a grammarian of Basra, without naming him, and passes no verdict on it. Al-Baghawi takes a shorter road. The act of promising falls upon the forgiveness, he says, and the words stand as they do because a phrase is understood before them: and He said. On every route, what Allah has promised is the same: forgiveness and a great reward.",
+            "bn": "দ্বিতীয় জবাবটি তিনি আনেন 'বলা হয়' বলে। সে মতে ওয়াদার জিনিসটা মুখে বলা হয়নি, উহ্য আছে: তিনি তাদের যা ওয়াদা করেছেন, তাতে তাদের জন্য আছে মাগফিরাত ও মহা পুরস্কার। কুরতুবী জানান, এ অর্থ এসেছে হাসান থেকে। এর কাছাকাছি একটি কথা তাবারী আনেন বসরার এক ব্যাকরণবিদের কাছ থেকে। তাঁর নাম বলেন না, কোনো রায়ও দেন না। বাগাভীর পথ আরও ছোট। তাঁর কথায়, ওয়াদাটা মাগফিরাতের উপরেই পড়েছে। শব্দগুলো এভাবে এসেছে, কারণ এর আগে একটি কথা ধরে নেওয়া আছে: 'আর তিনি বলেছেন'। যে পথেই যাওয়া হোক, আল্লাহর ওয়াদা একই থাকে: মাগফিরাত ও মহা পুরস্কার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Covered, Unpunished, Not Disgraced",
+          "bn": "ঢাকা গুনাহ, শাস্তি নেই, লাঞ্ছনাও নেই"
+        },
+        "p": [
+          {
+            "en": "Maghfirah comes first. At-Tabari explains it here as Allah covering over their past sins, by pardoning them for these, and leaving off both their punishment and their disgrace because of them. Those are two separate mercies. A debt can be cancelled in front of a crowd, so that the debtor goes home free and ashamed. In at-Tabari's account nothing of the kind happens: the sin is not punished, and it is not held up to view. As-Sa'di puts it as pardon for the sins and for what follows from them.",
+            "bn": "মাগফিরাতের কথা আগে। তাবারী এখানে এর ব্যাখ্যা দেন: আল্লাহ মাফ করে দিয়ে তাদের আগের গুনাহ ঢেকে দেবেন, সে জন্য শাস্তি দেবেন না, লাঞ্ছিতও করবেন না। এ দুটো আলাদা দুই রহমত। ভরা মজলিসে কারও ঋণ মাফ করে দিলে সে মুক্ত হয়ে ঘরে ফেরে বটে, তবে মাথা নিচু করে। তাবারীর ব্যাখ্যায় তেমন কিছু ঘটে না। গুনাহের শাস্তি হয় না, গুনাহ সবার সামনে তুলেও ধরা হয় না। সা'দীর ভাষায়, এ হলো গুনাহের মাফ, সঙ্গে গুনাহের পরিণামেরও মাফ।"
+          },
+          {
+            "en": "Notice also to whom it is promised. These are the same people at-Tabari has just described as faithful to their covenant, who heard and obeyed, and still the first thing promised to them is forgiveness for sins that went before. Ibn Kathir's gloss agrees: li-dhunubihim, for their sins. So the verse does not picture believers without faults. Past wrongs, then, are no reason to stay away from doing good. The promise itself begins by speaking of forgiveness for sins.",
+            "bn": "কাদের জন্য এ ওয়াদা, তাও খেয়াল করুন। একটু আগেই তাবারী এদের কথা বলেছেন অঙ্গীকার রক্ষাকারী হিসেবে, যারা শুনেছে ও মেনেছে। তবু তাদের প্রথম ওয়াদা হলো আগের গুনাহের ক্ষমা। ইবন কাসীরও ছোট্ট করে একই কথা বলেন, লিযুনূবিহিম, তাদের গুনাহের জন্য। তার মানে আয়াতটি এমন মু'মিনের ছবি আঁকে না যার কোনো দোষ নেই। তাই অতীতের ভুল ভালো কাজ থেকে দূরে থাকার কারণ হতে পারে না। ওয়াদাটি তো শুরুই হয়েছে গুনাহের ক্ষমার কথা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Greatness Left Unmeasured",
+          "bn": "যে বিশালতার মাপ দেওয়া হয়নি"
+        },
+        "p": [
+          {
+            "en": "Then comes ajrun 'azim, a great reward. At-Tabari calls it recompense for the deeds they did and for keeping their contracts with their Lord, given along with the pardon. On the word great he says that the good Allah calls great has no limit set to how far it reaches, and no one knows its end but He. Al-Muyassar and Ibn Kathir name the reward: it is Paradise. Naming it does not measure it, and the verse itself leaves the size open.",
+            "bn": "তারপর আজরুন আযীম, মহা পুরস্কার। তাবারীর ব্যাখ্যায়, তারা যে আমল করেছে আর রবের সঙ্গে করা চুক্তি যেভাবে পূর্ণ করেছে, এ তারই প্রতিদান। ক্ষমার সঙ্গে এটিও তাদের দেওয়া হয়। 'মহা' শব্দটি নিয়ে তিনি বলেন, আল্লাহ যে কল্যাণকে মহা বলেন তা কতদূর যায় তার কোনো সীমা বাঁধা নেই, আর তার শেষ কোথায় তা তিনি ছাড়া কেউ জানে না। মুয়াসসার ও ইবন কাসীর পুরস্কারটির নাম বলে দেন: জান্নাত। তবে নাম বলা আর মাপ বলা এক কথা নয়। আয়াতটিও মাপ খোলা রেখেছে।"
+          },
+          {
+            "en": "Al-Qurtubi asks the question outright. When Allah Himself says a great reward, a generous reward, a large reward, who could estimate its worth? The understanding of created beings, he says, does not reach its true nature, and he recites 32:17: no soul knows what has been hidden for them of coolness of eyes. As-Sa'di ends his note on our verse with those same words, continuing to the end of 32:17, as a recompense for what they used to do. The reflection on 32:17 takes up that hidden joy.",
+            "bn": "কুরতুবী প্রশ্নটা সোজাসুজিই তোলেন। আল্লাহ নিজে যখন বলেন মহা পুরস্কার, সম্মানজনক পুরস্কার, বড় পুরস্কার, তখন কে আছে যে তার কদর মাপবে? তাঁর কথায়, এর আসল রূপ সৃষ্টির বুঝে ধরে না। তিনি পড়েন ৩২:১৭: চোখ জুড়ানো কী কী তাদের জন্য লুকিয়ে রাখা হয়েছে, কেউ তা জানে না। আমাদের আয়াতের আলোচনা সা'দীও শেষ করেন ওই একই কথায়, আর পড়েন ৩২:১৭ আয়াতের শেষ পর্যন্ত: তারা যা করত তার প্রতিদান হিসেবে। সেই লুকানো আনন্দ নিয়ে কথা আছে ৩২:১৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Also Made the Road",
+          "bn": "পথটাও তাঁরই বানানো"
+        },
+        "p": [
+          {
+            "en": "If reward answers deeds, have the deeds bought it? Ibn Kathir guards this point. Paradise, he writes, is part of Allah's mercy to His servants; they do not attain it by their deeds but by mercy and bounty from Him, even though their deeds are the cause by which that mercy reaches them. And it is He who made deeds into causes. Everything, then, is from Him and for Him; the praise is His, and the favour is His. We may add that whoever feels his deeds are few can hope in that mercy, and still has every reason to go on with them.",
+            "bn": "পুরস্কার যদি আমলের বিনিময়ে আসে, তবে কি আমল দিয়ে তা কেনা হয়ে গেল? ইবন কাসীর ঠিক এখানেই সতর্ক করেন। তিনি লেখেন, জান্নাত বান্দাদের প্রতি আল্লাহর রহমতের অংশ। তারা তা আমলের জোরে পায় না, পায় তাঁর রহমত ও অনুগ্রহে, যদিও সেই রহমত তাদের কাছে পৌঁছানোর উপায় তাদের আমল। আর আমলকে উপায় বানিয়েছেন তিনিই। তাই সবকিছু তাঁর থেকে এবং তাঁরই জন্য; প্রশংসা তাঁর, অনুগ্রহও তাঁর। এখান থেকে পাঠক হিসেবে আমরা বলতে পারি, যার মনে হয় তার আমল খুব কম, সে ওই রহমতের আশা রাখতে পারে। আর আমল চালিয়ে যাওয়ার কারণও তার পুরোপুরি থেকে যায়।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. Two general narrations stand close to its meaning, and both are quoted whole elsewhere. In Sahih al-Bukhari (6463), from Abu Hurayrah (RA), the Prophet ﷺ tells his Companions that no one's deeds will save him, his own included, without Allah's mercy, and still urges steady work; its wording is in the reflection on 5:10. In Sahih Muslim (2687), from Abu Dharr (RA), Allah speaks of good deeds multiplied, and of immense forgiveness for whoever meets Him associating nothing with Him; that wording is in the reflection on 6:160.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি। তবে সাধারণ দুটি বর্ণনা এর অর্থের কাছাকাছি, আর দুটোই অন্য জায়গায় পুরো উদ্ধৃত আছে। সহীহ বুখারীতে (৬৪৬৩) আবু হুরায়রা (রাঃ)-এর বর্ণনায় নবী ﷺ সাহাবীদের জানান, আল্লাহর রহমত ছাড়া কারও আমল তাকে বাঁচাবে না, তাঁর নিজের আমলও না। তবু তিনি নিয়মিত আমল করে যেতে বলেন। পুরো কথাগুলো আছে ৫:১০ আয়াতের আলোচনায়। সহীহ মুসলিমে (২৬৮৭) আবু যার (রাঃ)-এর বর্ণনায় আল্লাহ বলেন নেকি বহুগুণ করার কথা। আরও বলেন বিশাল ক্ষমার কথা, তার জন্য যে তাঁর সঙ্গে কিছুকে শরীক না করে তাঁর সামনে হাজির হয়। সে কথাগুলো আছে ৬:১৬০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Described, Never Listed",
+          "bn": "গুণ বলা আছে, নাম নেই"
+        },
+        "p": [
+          {
+            "en": "The promise is certain. As-Sa'di introduces it as coming from the One who does not break His appointed word and is the most truthful of speakers, and al-Muyassar closes with the same assurance: Allah does not break His promise. What the verse gives beside that certainty is a description, belief and righteous deeds, and no list of persons. So a believer can be entirely sure of the promise and hope to be among its people, and still not announce that he, or anyone he knows, certainly is.",
+            "bn": "ওয়াদাটি নিশ্চিত। সা'দী শুরুতেই বলে দেন, এ ওয়াদা তাঁর, যিনি কথার খেলাফ করেন না, যাঁর চেয়ে সত্যবাদী কেউ নেই। মুয়াসসারও শেষ করে একই আশ্বাসে: আল্লাহ তাঁর ওয়াদা ভাঙেন না। এই নিশ্চয়তার পাশে আয়াতটি দেয় একটি পরিচয়, ঈমান ও নেক আমল। কোনো নামের তালিকা দেয় না। তাই মু'মিন ওয়াদাটির ব্যাপারে পুরোপুরি নিশ্চিত থাকতে পারে, এদের একজন হওয়ার আশাও রাখতে পারে। তবু সে ঘোষণা করে না যে সে নিজে, কিংবা তার চেনা কেউ, নিশ্চিতভাবেই এদের একজন।"
+          },
+          {
+            "en": "The opposite announcement is closed to us as well. The next verse, 5:10, speaks of those who disbelieve and deny the signs, and the reflection on it says why a reader has no verdict to pass. This verse describes what it describes: a promise, and the people it is made to. It licenses nothing against any living person or community, and it gives no one grounds to look down on a neighbour whose end is unknown to him.",
+            "bn": "উল্টো ঘোষণার পথও আমাদের জন্য বন্ধ। পরের আয়াত ৫:১০ বলে তাদের কথা, যারা কুফরী করে ও নিদর্শন অস্বীকার করে। সেখানে পাঠকের হাতে কেন কোনো রায় নেই, তা আছে ওই আয়াতের আলোচনায়। এ আয়াত যা বলে তা-ই বলে: একটি ওয়াদা, আর যাদের সে ওয়াদা দেওয়া হলো তাদের পরিচয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই। যে প্রতিবেশীর পরিণতি আমার জানা নেই, তাকে ছোট করে দেখার সুযোগও এ আয়াত দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Working on a Given Word",
+          "bn": "দেওয়া কথার ভরসায় কাজ"
+        },
+        "p": [
+          {
+            "en": "There is a prayer that holds both sides of this agreement. In Sahih al-Bukhari (6306), from Shaddad ibn Aws (RA), the Prophet ﷺ teaches what he calls the best way of asking forgiveness. In it the servant says he keeps to Allah's covenant and promise as far as he is able, admits his sin, and asks to be forgiven. The wording is in the reflection on 2:40. It is a general narration, not tied to this verse, and it suits a person who has kept some of his word and dropped some of it.",
+            "bn": "একটি দোয়ায় এ চুক্তির দুই দিকই ধরা আছে। সহীহ বুখারীতে (৬৩০৬) শাদ্দাদ ইবন আউস (রাঃ)-এর বর্ণনায় নবী ﷺ এমন একটি দোয়া শেখান, যাকে তিনি বলেছেন ক্ষমা চাওয়ার সেরা উপায়। তাতে বান্দা বলে, সে সাধ্যমতো আল্লাহর অঙ্গীকার ও ওয়াদার উপর আছে। নিজের গুনাহ মেনে নেয়, তারপর ক্ষমা চায়। দোয়াটির কথাগুলো আছে ২:৪০ আয়াতের আলোচনায়। বর্ণনাটি সাধারণ, এ আয়াতের সঙ্গে বাঁধা নয়। যে মানুষ আল্লাহকে দেওয়া কথার কিছু রেখেছে আর কিছু ফেলে দিয়েছে, তার মুখে এ দোয়া খুব মানায়।"
+          },
+          {
+            "en": "To live on a promise is to act before the gift is in the hand. Choose one deed that nobody will thank you for: a fair word about someone you dislike, a debt returned quietly, a prayer in an empty room. Do it because Allah has spoken. If an old sin comes to mind and says it is no use, remember which half of the promise was named first. And when the deed is done, give thanks that the road was there to walk on at all.",
+            "bn": "ওয়াদার ভরসায় বাঁচা মানে জিনিসটা হাতে আসার আগেই কাজে নামা। এমন একটা কাজ বেছে নিন যার জন্য কেউ ধন্যবাদ দেবে না: অপছন্দের মানুষটিকে নিয়ে একটা ন্যায্য কথা, চুপচাপ ফেরত দেওয়া একটা ঋণ, ফাঁকা ঘরে একটু নামায। কাজটা করুন আল্লাহ কথা দিয়েছেন বলে। পুরোনো কোনো গুনাহ মনে পড়ে যদি বলে, এসবে লাভ নেই, তখন মনে করুন ওয়াদার কোন অর্ধেকটা আগে বলা হয়েছে। আর কাজ শেষ হলে শোকর করুন, হাঁটার মতো একটা পথ যে ছিল, সে জন্যও।"
+          }
+        ]
+      }
+    ]
+  },
   "5:10": {
     "sections": [
       {

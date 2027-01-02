@@ -79421,6 +79421,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Seeing what others miss is no proof of being right. Question your own soul when a deed looks beautiful to it, and do so before your hand lets go.",
     "lessonBn": "অন্যরা যা দেখে না তা দেখতে পাওয়া সঠিক হওয়ার প্রমাণ নয়। কোনো কাজ মনের কাছে সুন্দর লাগলে মনকেই আগে প্রশ্ন করুন, হাত থেকে কাজটা বেরিয়ে যাওয়ার আগেই।"
+  },
+  "5:9": {
+    "reflectionEn": "One verse ago I was asked to be fair, even to people I dislike. That is hard, and nobody may ever thank me for it. Then come ten words, and they are not another command. They are a promise. Allah has given His word to those who believe and do good: forgiveness first, then a reward He calls great. Forgiveness comes first, and He knows what I am carrying before I begin. Good people still need to be forgiven, and the verse says so without shaming them. I cannot read my own name in this promise, and I cannot read anyone else's out of it. What I can do is live near the two things it names, and trust the One who spoke.",
+    "reflectionBn": "এক আয়াত আগে আমাকে বলা হয়েছে ইনসাফ করতে, যাদের পছন্দ করি না তাদের সঙ্গেও। কাজটা কঠিন, আর এর জন্য হয়তো কেউ কোনোদিন ধন্যবাদও দেবে না। তারপর আসে দশটি শব্দ। এবার আর হুকুম নয়, ওয়াদা। যারা ঈমান আনে আর নেক কাজ করে, আল্লাহ তাদের কথা দিয়েছেন: আগে মাগফিরাত, তারপর এমন পুরস্কার যাকে তিনি নিজেই মহা বলেছেন। মাগফিরাতের কথাই আগে। আর পথে নামার আগেই তিনি জানেন আমার কাঁধে কী বোঝা। নেক মানুষেরও ক্ষমা লাগে, আয়াতটি তা বলে দেয় কাউকে লজ্জা না দিয়ে। এ ওয়াদায় নিজের নাম আমি পড়ে নিতে পারি না, অন্য কারও নাম কেটেও দিতে পারি না। পারি শুধু এতে বলা দুটো জিনিসের কাছাকাছি থেকে বাঁচতে, আর যিনি কথা দিয়েছেন তাঁর উপর ভরসা রাখতে।",
+    "pointsEn": [
+      "Which good deed have I stopped doing because no one noticed it, and would this promise be enough for me to start again?",
+      "When I picture standing before Allah, do I picture being forgiven, or do I expect only to be paid?",
+      "What have I promised Allah that I am still keeping, and what have I let slip?",
+      "Is there someone I have quietly counted out of Allah's mercy, though I was never given that list?",
+      "What would I do differently today if I truly believed that this word will be kept?"
+    ],
+    "pointsBn": [
+      "কেউ খেয়াল করেনি বলে কোন নেক কাজটা আমি ছেড়ে দিয়েছি? আবার শুরু করার জন্য এই ওয়াদাটুকু কি আমার কাছে যথেষ্ট?",
+      "আল্লাহর সামনে দাঁড়ানোর কথা ভাবলে আমি কি ক্ষমা পাওয়ার কথা ভাবি, নাকি শুধু পাওনা বুঝে নেওয়ার কথা?",
+      "আল্লাহকে দেওয়া কোন কথাটা আমি এখনো রেখে চলেছি, আর কোনটা হাত ফসকে গেছে?",
+      "এমন কেউ কি আছে যাকে মনে মনে আমি আল্লাহর রহমতের বাইরে ধরে রেখেছি, অথচ সে তালিকা আমাকে কখনো দেওয়াই হয়নি?",
+      "এ ওয়াদা রাখা হবেই, কথাটা মন থেকে বিশ্বাস করলে আজ আমি কোন কাজটা অন্যভাবে করতাম?"
+    ],
+    "lessonEn": "Do good on the strength of Allah's word: forgiveness comes first and the reward is beyond measure, so hope for it humbly and leave the names to Him.",
+    "lessonBn": "আল্লাহর কথার উপর ভরসা করে নেক কাজ করে যান। আগে আছে মাগফিরাত, তারপর মাপহীন পুরস্কার। বিনয়ের সঙ্গে তার আশা রাখুন, আর কে তা পাবে সে হিসাব তাঁর হাতেই ছেড়ে দিন।"
   }
 };
 
