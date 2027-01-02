@@ -83675,6 +83675,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not buy relief from a passing embarrassment by stepping away from Allah; the disgrace to fear is the one that lasts, so turn back while you can.",
     "lessonBn": "ক্ষণিকের লজ্জা এড়াতে গিয়ে আল্লাহর কাছ থেকে সরে যাবেন না। যে লাঞ্ছনা শেষ হয় না, ভয়টা তাকেই করুন, আর সময় থাকতে ফিরে আসুন।"
+  },
+  "3:108": {
+    "reflectionEn": "Two faces have just been shown, one bright with mercy and one clouded with regret. A heart that has looked at both may feel afraid, and may wonder whether anyone there is treated unfairly. The Book does not hurry on. It stops and says: these are the verses of Allah, We recite them to you in truth, and Allah wants no wrong for the worlds. It does not say only that He does no wrong. It says He does not even want it, not a little of it, not for anyone. I can rest my fear on that sentence. Then it turns round and looks at me. I ask to be judged by One who wants no wrong. What do I want for the people who are in my hands?",
+    "reflectionBn": "একটু আগেই দুই রকম মুখ দেখানো হলো। একটা রহমতে উজ্জ্বল, আরেকটা আফসোসে মলিন। দুটোই যে দেখেছে, তার মনে ভয় জাগতে পারে। মনে প্রশ্নও আসতে পারে, সেখানে কারও উপর অবিচার হচ্ছে না তো? কিতাব তাড়াহুড়া করে এগিয়ে যায় না। থেমে বলে: এগুলো আল্লাহর আয়াত, আমি তা আপনাকে সত্যসহ পড়ে শোনাই, আর আল্লাহ বিশ্বজগতের কারও উপর জুলুম চান না। তিনি জুলুম করেন না, কথাটা শুধু এটুকু নয়। তিনি তা চানই না, এতটুকুও না, কারও জন্যই না। এই বাক্যের উপর আমি আমার ভয়টুকু নামিয়ে রাখতে পারি। তারপর বাক্যটা ঘুরে আমার দিকেই তাকায়। আমি এমন একজনের কাছে বিচার চাই, যিনি কোনো জুলুম চান না। কিন্তু যারা আমার হাতের নিচে আছে, তাদের জন্য আমি কী চাই?",
+    "pointsEn": [
+      "When I read about the Last Day, do I stop long enough to hear that the Judge wants no wrong for anyone?",
+      "Is there someone I have not wronged yet, but would quietly like to see wronged?",
+      "Who depends on my decision this week, and would they call it fair if they could see all my reasons?",
+      "When someone wrongs me, can I hold on to this: Allah does not want to wrong me?",
+      "How much of today's recitation did I hear as words read out to me?"
+    ],
+    "pointsBn": [
+      "আখিরাতের কথা পড়ার সময় আমি কি একটু থেমে শুনি যে, বিচারক কারও উপরই জুলুম চান না?",
+      "এমন কেউ কি আছে, যার উপর আমি এখনো জুলুম করিনি, কিন্তু মনে মনে চাই তার ক্ষতি হোক?",
+      "এ সপ্তাহে কে আমার সিদ্ধান্তের উপর নির্ভর করে আছে? আমার সব কারণ জানতে পারলে সে কি একে ইনসাফ বলত?",
+      "কেউ যখন আমার উপর জুলুম করে, আমি কি এ কথাটা ধরে রাখতে পারি যে, আল্লাহ আমার উপর জুলুম করতে চান না?",
+      "আজকের তিলাওয়াতের কতটুকু আমি এভাবে শুনেছি, যেন কথাগুলো আমাকেই পড়ে শোনানো হচ্ছে?"
+    ],
+    "lessonEn": "Allah wants no wrong for anyone, so trust His judgement when you are afraid or hurt, and clear your own heart of wanting wrong for others.",
+    "lessonBn": "আল্লাহ কারও উপরই জুলুম চান না। তাই ভয় পেলে বা কষ্ট পেলে তাঁর বিচারের উপর ভরসা রাখুন, আর অন্যের ক্ষতি চাওয়া থেকে নিজের মনটাকেও পরিষ্কার রাখুন।"
   }
 };
 

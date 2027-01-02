@@ -10603,6 +10603,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:108": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Pause After Two Faces",
+          "bn": "দুই মুখের পরে একটু থামা"
+        },
+        "p": [
+          {
+            "en": "Tilka ayatu Allahi natluha 'alayka bil-haqq, wa ma Allahu yuridu zulman lil-'alamin: these are the verses of Allah; We recite them to you in truth, and Allah wants no wrong for the worlds. The eleven Arabic words fall into two halves. The first says what has just been heard, and the second says something about Him who said it. Between the faces of 3:106 and 3:107 and the ownership of 3:109, both with their own articles, the passage stops here to look back. Those bright and dark faces show how people had lived, never anyone's skin colour or race.",
+            "bn": "তিলকা আয়াতুল্লাহি নাতলূহা আলাইকা বিল হাক্ক, ওয়া মাল্লাহু ইউরীদু যুলমাল লিল আলামীন: এগুলো আল্লাহর আয়াত, আমি তা আপনাকে সত্যসহ পড়ে শোনাই, আর আল্লাহ বিশ্বজগতের কারও উপর জুলুম চান না। ১১টি আরবি শব্দ দুই ভাগে ভাগ হয়ে যায়। প্রথম ভাগ জানায়, এইমাত্র কী শোনা হলো। দ্বিতীয় ভাগ কথা বলে তাঁকে নিয়ে, যিনি তা শোনালেন। আগে আছে ৩:১০৬ ও ৩:১০৭ আয়াতের দুই রকম মুখ, পরে ৩:১০৯ আয়াতের মালিকানা। দুটোরই আলাদা নিবন্ধ আছে। মাঝখানে এসে আলোচনা একটু থামে, পেছনে ফিরে তাকায়। ওই উজ্জ্বল ও অন্ধকার মুখ জানায় মানুষ কেমন জীবন কাটিয়েছে। কারও গায়ের রং বা জাতির কথা সেখানে নেই।"
+          },
+          {
+            "en": "Why speak of wrong at all at this point? Ibn 'Atiyya answers simply: punishment has been mentioned in these verses, so Allah tells us that He does not want any wrong from Him to reach any of His servants. Al-Wahidi gives the same reason in al-Basit. The sentence meets a question before the listener has asked it. Tantawi takes a wider view. After a long passage on the happy and the wretched, and after much guidance, Allah turns to address His Prophet ﷺ.",
+            "bn": "ঠিক এখানে জুলুমের কথা উঠল কেন? ইবন আতিয়্যা সোজা জবাব দেন। এ আয়াতগুলোতে শাস্তির কথা এসেছে, তাই আল্লাহ জানিয়ে দিলেন, তাঁর দিক থেকে কোনো বান্দার উপর জুলুম হোক, তা তিনি চান না। আল-বাসীত গ্রন্থে ওয়াহিদীও একই কারণ বলেন। শ্রোতা প্রশ্নটা মুখে আনার আগেই বাক্যটি তার জবাব দিয়ে দেয়। তানতাবী দেখেন আরও বড় পরিসরে। সৌভাগ্যবান ও হতভাগাদের নিয়ে দীর্ঘ আলোচনা হলো, অনেক দিকনির্দেশনাও দেওয়া হলো। তারপর আল্লাহ তাঁর নবী ﷺ-কে সম্বোধন করলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "That, Though Just Recited",
+          "bn": "কাছের কথা, তবু তিলকা"
+        },
+        "p": [
+          {
+            "en": "The verse opens with tilka, those, a word for something at a distance, although the verses it points to have only just been spoken. At-Tabari says it means hadhihi, these, and refers to an earlier place in his work where he showed how Arabs put one in place of the other. Ibn Kathir also glosses it as these. Ar-Razi explains how the exchange works: once the verses had been mentioned they were over, so it was as if they had moved away.",
+            "bn": "আয়াতের শুরু তিলকা দিয়ে, অর্থাৎ 'ওগুলো'। দূরের জিনিস দেখাতে শব্দটি আসে, অথচ যে আয়াতগুলোর দিকে ইশারা, সেগুলো এইমাত্র বলা হলো। তাবারী বলেন, এখানে এর অর্থ হাযিহি, মানে 'এগুলো'। আরবরা একটির জায়গায় অন্যটি কীভাবে বসায়, তা তিনি তাঁর কিতাবে আগেই দেখিয়েছেন, সেদিকেই পাঠককে ফিরিয়ে দেন। ইবন কাসীরও অর্থ করেন 'এগুলো'। এই অদলবদল কীভাবে হয়, রাযী তা বুঝিয়ে বলেন। আয়াতগুলো বলা শেষ হয়ে গেছে, তাই যেন সেগুলো একটু দূরে সরে গেছে।"
+          },
+          {
+            "en": "Others hear honour in the distance. Abu as-Su'ud says the far word announces how high these verses stand, and al-Biqa'i and Tantawi say much the same. Ar-Razi adds one more possibility: Allah had promised His Prophet ﷺ a Book holding all that the religion needs, and when these verses came down He said, those promised verses are what We recite to you. So one small word may mark an ending, a rank or a kept promise. The commentaries read here set out these answers without arguing over them.",
+            "bn": "অন্যরা এই দূরত্বের মধ্যে মর্যাদা শুনতে পান। আবুস সুঊদ বলেন, দূরের শব্দটি জানিয়ে দেয় এ আয়াতগুলোর অবস্থান কত উঁচুতে। বিকাঈ ও তানতাবীও প্রায় একই কথা বলেন। রাযী আরও একটি সম্ভাবনা যোগ করেন। আল্লাহ তাঁর নবী ﷺ-কে এমন এক কিতাবের ওয়াদা দিয়েছিলেন, যাতে দ্বীনের প্রয়োজনীয় সবকিছু থাকবে। এ আয়াতগুলো নাযিল করে তিনি বললেন, ওয়াদা করা সেই আয়াতগুলোই আমি আপনাকে পড়ে শোনাচ্ছি। ছোট একটা শব্দ তাহলে সমাপ্তি, মর্যাদা বা পূরণ হওয়া ওয়াদা, যেকোনোটির চিহ্ন হতে পারে। এখানে দেখা তাফসীরগুলো উত্তরগুলো জানায়, এ নিয়ে তর্কে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far Back It Points",
+          "bn": "ইশারাটা কত দূর যায়"
+        },
+        "p": [
+          {
+            "en": "Which verses are these? Al-Qurtubi says the Qur'an, and Ibn Abi Hatim reports that answer from Qatada. At-Tabari points to the verses that spoke of the believers among the Ansar, of the Jews of the Children of Israel and the People of the Book, and of what Allah will do with those who keep His covenant and those who break it. Ibn 'Atiyya keeps to the verses just before, which hold the punishment of some and the bliss of others.",
+            "bn": "কোন আয়াতগুলোর কথা বলা হচ্ছে? কুরতুবী বলেন, কুরআন। ইবন আবী হাতিম এ উত্তর বর্ণনা করেন কাতাদা থেকে। তাবারীর মতে, সেই আয়াতগুলো, যেখানে আনসারদের মধ্যকার মুমিনদের কথা এসেছে, বনী ইসরাঈলের ইহুদি ও আহলে কিতাবের কথা এসেছে। আরও এসেছে, যারা আল্লাহর অঙ্গীকার রাখে আর যারা ভাঙে, তাদের সঙ্গে তিনি কী করবেন। ইবন আতিয়্যা থাকেন ঠিক আগের আয়াতগুলোতে, যেখানে কারও শাস্তি আর কারও নেয়ামতের কথা আছে।"
+          },
+          {
+            "en": "Ibn 'Ashur finds a boundary. An earlier part of this surah closed in 3:58 with a line much like this one, so he takes tilka to cover everything from 3:59 up to here. Each closing line then belongs to its own set of verses, and he lists the arguments this set contains. Whichever range is right, these verses describe what the text describes, about people of that time and about a Day still to come. They license nothing against any living person or community.",
+            "bn": "ইবন আশূর একটা সীমারেখা খুঁজে পান। এ সূরার আগের একটা অংশ ৩:৫৮ আয়াতে প্রায় একই রকম কথা দিয়ে শেষ হয়েছিল। তাই তাঁর মতে তিলকা বোঝায় ৩:৫৯ থেকে এ পর্যন্ত সবটুকু। প্রতিটি সমাপ্তি-বাক্য তখন নিজের অংশের সঙ্গে বাঁধা থাকে, আর এ অংশে কী কী যুক্তি আছে তা তিনি একে একে দেখান। পরিধি যেটাই হোক, আয়াতগুলো তা-ই বর্ণনা করে যা পাঠে আছে: সে সময়ের কিছু মানুষের কথা, আর সামনে আসবে এমন এক দিনের কথা। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই।"
+          },
+          {
+            "en": "And what makes them ayat, signs? At-Tabari lists admonitions, lessons and proofs. Az-Zajjaj says the proofs of Allah and His marks. Ibn Kathir has verses, proofs and clear evidence. None of them treats the scene of the faces as a picture meant only to frighten. In their words it is also an argument and a piece of advice, given while there is still time to use it. These last two remarks are our own inference from their glosses.",
+            "bn": "এগুলো আয়াত বা নিদর্শন হলো কী অর্থে? তাবারী বলেন উপদেশ, শিক্ষা ও প্রমাণ। যাজ্জাজ বলেন আল্লাহর প্রমাণ ও তাঁর চিহ্ন। ইবন কাসীর বলেন আয়াত, প্রমাণ ও স্পষ্ট দলিল। ওই মুখগুলোর দৃশ্যটাকে তাঁরা কেউই শুধু ভয় দেখানোর ছবি বলে ধরেন না। তাঁদের ভাষায় এটা প্রমাণ, আবার নসিহতও, কাজে লাগানোর সময় থাকতেই যা দেওয়া হলো। শেষ দুটি কথা তাঁদের ব্যাখ্যা থেকে আমাদের নিজস্ব অনুমান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read Out, Bit by Bit",
+          "bn": "একটু একটু করে পড়ে শোনানো"
+        },
+        "p": [
+          {
+            "en": "Natluha 'alayka: We recite them to you. At-Tabari explains it as We read them to you and relate them. Az-Zajjaj says: We make you know them. Al-Qurtubi fills in the scene: We send Jibril (AS) down to you, and he reads them to you. Abu Hayyan and al-Alusi add that the word means reading one thing after another. Jibril (AS) was the one reciting, by Allah's command, and yet the verse says We. Abu Hayyan hears grandeur and honour in that, and al-Alusi hears care for the recitation and its receiver. The reflection on 3:58 covers the same verb there.",
+            "bn": "নাতলূহা আলাইকা: আমি তা আপনাকে পড়ে শোনাই। তাবারী অর্থ করেন, আমি তা আপনার কাছে পড়ি ও বর্ণনা করি। যাজ্জাজ বলেন, আমি আপনাকে তা জানিয়ে দিই। কুরতুবী দৃশ্যটা পুরো করেন: আমি আপনার কাছে জিবরীল (আঃ)-কে পাঠাই, আর তিনি তা আপনাকে পড়ে শোনান। আবু হাইয়ান ও আলূসী যোগ করেন, শব্দটির অর্থ একটার পর একটা পড়ে যাওয়া। আল্লাহর হুকুমে পড়ছিলেন জিবরীল (আঃ), তবু বলা হলো 'আমি'। এতে আবু হাইয়ান শোনেন মহিমা ও মর্যাদা। আলূসী শোনেন যত্ন, তিলাওয়াতের প্রতি, আর যাঁকে পড়ে শোনানো হচ্ছে তাঁর প্রতিও। ৩:৫৮ আয়াতে একই ক্রিয়ার আলোচনা সেখানকার নিবন্ধে আছে।"
+          },
+          {
+            "en": "None of the commentaries read here cites a narration about Jibril's (AS) recitation, but a general report from Abu Hurayrah (RA) in Sahih al-Bukhari (4998) helps us picture it: \"Gabriel used to repeat the recitation of the Qur'an with the Prophet (ﷺ) once a year, but he repeated it twice with him in the year he died. The Prophet (ﷺ) used to stay in I`tikaf for ten days every year (in the month of Ramadan), but in the year of his death, he stayed in I`tikaf for twenty days.\" It describes a yearly review in general and is not attached to 3:108.",
+            "bn": "জিবরীল (আঃ)-এর এই পড়ে শোনানো নিয়ে এখানে দেখা তাফসীরগুলো কোনো বর্ণনা আনেনি। তবে সহীহ বুখারীর একটি সাধারণ বর্ণনা (৪৯৯৮) ছবিটা বুঝতে সাহায্য করে। আবু হুরায়রা (রাঃ) বলেন: \"প্রতি বছর একবার (জিবরীল) নবী ﷺ-এর সামনে কুরআন পেশ করতেন। যে বছর তাঁর ওফাত হয়, সে বছর পেশ করেন দুবার। তিনি প্রতি বছর ১০ দিন ইতিকাফ করতেন। যে বছর তাঁর ওফাত হয়, সে বছর ইতিকাফ করেন ২০ দিন।\" (আমাদের অনুবাদ) বর্ণনাটি সাধারণভাবে প্রতি বছরের সেই পেশ করার কথা বলে, ৩:১০৮ আয়াতের সঙ্গে এটি যুক্ত নয়।"
+          },
+          {
+            "en": "Tantawi draws the purpose out of the slowness. The verses are read clearly and little by little, he says, so that the Prophet ﷺ may convey them to people unhurriedly, with reflection. He also notices that Allah's name appears where Our verses might have been said, and that hearing the Name itself raises awe in the heart. A reader can borrow both habits today: take fewer verses at a time, and remember, before the meaning, whose they are.",
+            "bn": "এই ধীরতার উদ্দেশ্যটা তানতাবী খুলে বলেন। আয়াতগুলো পড়া হয় স্পষ্ট করে, অল্প অল্প করে, যাতে নবী ﷺ মানুষের কাছে তা ধীরেসুস্থে, চিন্তাভাবনার সঙ্গে পৌঁছে দিতে পারেন। তিনি আরও খেয়াল করেন, 'আমার আয়াত' না বলে এখানে আল্লাহর নামটাই নেওয়া হয়েছে। নামটি কানে এলেই অন্তরে ভয় ও সম্মান জাগে। আজকের পাঠক দুটো অভ্যাসই নিতে পারেন। একবারে অল্প আয়াত পড়া, আর অর্থে যাওয়ার আগে মনে করা, কথাগুলো কার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truth in Report, Truth in Deed",
+          "bn": "কথায় হক, কাজেও হক"
+        },
+        "p": [
+          {
+            "en": "Bil-haqq: in truth. At-Tabari hears truthfulness and certainty. Ibn Kathir says the words lay open how matters really stand in this world and the next. Az-Zamakhshari and Abu as-Su'ud add justice, since good and evil are each repaid as they deserve. Ibn 'Atiyya sets two meanings side by side. The report itself is true, or else the verses contain acts that are right in themselves: honour for some and punishment for others.",
+            "bn": "বিল হাক্ক: সত্যসহ। তাবারী এতে শোনেন সত্যতা ও নিশ্চয়তা। ইবন কাসীর বলেন, দুনিয়া ও আখিরাতে আসল ব্যাপারটা কী, কথাগুলো তা খুলে দেয়। যামাখশারী ও আবুস সুঊদ এর সঙ্গে ইনসাফ যোগ করেন, কারণ ভালো ও মন্দ দুয়েরই বদলা মেলে প্রাপ্য অনুযায়ী। ইবন আতিয়্যা দুটি অর্থ পাশাপাশি রাখেন। হয় খবরটাই সত্য, নয়তো আয়াতগুলোতে এমন কাজের কথা আছে যা নিজেই ন্যায্য: কারও জন্য সম্মান, কারও জন্য শাস্তি।"
+          },
+          {
+            "en": "We can hear this word as the hinge between the two halves. Part of the truth, says Ibn 'Ashur, is that both groups deserved what they were given, in justice from Allah, and that is why the next words follow. As-Sa'di reaches the same place by another road: Allah's commands and prohibitions hold wisdom and mercy, and so do His reward and punishment, which hold a justice free of any wrong; for this reason He said it. Abu Hayyan lists haqq and zulm here among the passage's paired opposites.",
+            "bn": "আমাদের কাছে মনে হয়, আয়াতের দুই ভাগকে জুড়ে রেখেছে এই শব্দটিই। ইবন আশূর বলেন, দুই দল যা পেয়েছে তা যে আল্লাহর ইনসাফে তাদের প্রাপ্যই ছিল, এটাও হকের অংশ। পরের কথাটি এসেছে সে কারণেই। সা'দী একই জায়গায় পৌঁছান অন্য পথে। আল্লাহর আদেশ-নিষেধে আছে হিকমত ও রহমত। তাঁর সওয়াব ও শাস্তিতেও তা-ই আছে, সঙ্গে আছে জুলুমমুক্ত ইনসাফ। এ কারণেই তিনি কথাটি বলেছেন। এ অংশের বিপরীত শব্দের জোড়াগুলোর মধ্যে আবু হাইয়ান হক ও যুলমকেও গোনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not the Smallest Wrong Wanted",
+          "bn": "এতটুকু জুলুমও চাওয়া নয়"
+        },
+        "p": [
+          {
+            "en": "What would wrong mean here? At-Tabari says it would be putting something in a place that is not its place. Tantawi quotes ar-Raghib, who adds that a thing may be misplaced by excess, by shortage, or by coming at the wrong time. Arabs said they wronged a skin bag when they drank from it at the wrong time, and wronged the ground when they dug where no digging belonged. An-Nasafi names three cases: seizing someone who did no crime, adding to a guilty person's punishment, or cutting a good person's reward.",
+            "bn": "এখানে জুলুম বলতে কী বোঝাত? তাবারী বলেন, কোনো জিনিসকে এমন জায়গায় রাখা, যা তার জায়গা নয়। তানতাবী রাগিবের কথা আনেন। তিনি যোগ করেন, কোনো কিছু বেশি হলে, কম হলে কিংবা অসময়ে হলেও তা বেজায়গায় পড়ে। মশক থেকে অসময়ে পান করলে আরবরা বলত, মশকের উপর জুলুম করেছি। যে মাটি খোঁড়ার নয় তা খুঁড়লে বলত, মাটির উপর জুলুম করেছি। নাসাফী তিনটি অবস্থার নাম বলেন: নিরপরাধকে পাকড়াও করা, অপরাধীর শাস্তি বাড়িয়ে দেওয়া, কিংবা নেককারের সওয়াব কমিয়ে দেওয়া।"
+          },
+          {
+            "en": "The grammar closes every gap. Zulman is indefinite under a negation, so az-Zamakhshari reads it as not anything of wrong, for anyone He created. Abu as-Su'ud spells it out: not one instance of wrong, for a single one of the worlds, at any time. Al-Biqa'i adds, be it little or great. And what is denied is the wanting itself, a point the reflection on 3:109 takes up from as-Sa'di. We may add that 40:31 has almost the same sentence, with the servants where ours has the worlds.",
+            "bn": "বাক্যের গড়ন কোনো ফাঁক রাখে না। যুলমান শব্দটি অনির্দিষ্ট, আর বাক্যটি না-বোধক। তাই যামাখশারীর পাঠে অর্থ দাঁড়ায়, সৃষ্টির কারও জন্য জুলুমের কিছুই তিনি চান না। আবুস সুঊদ ভেঙে বলেন: একটিমাত্র জুলুমও নয়, বিশ্বজগতের একজনের জন্যও নয়, কোনো সময়েই নয়। বিকাঈ যোগ করেন, কম হোক বা বেশি। এখানে নাকচ হয়েছে চাওয়াটাই, সা'দীর সূত্রে সে আলোচনা আছে ৩:১০৯ আয়াতের নিবন্ধে। আমাদের তরফে এটুকু যোগ করা যায়, ৪০:৩১ আয়াতে প্রায় একই বাক্য এসেছে। এখানে যেখানে 'বিশ্বজগৎ', সেখানে আছে 'বান্দারা'।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Wrong Is Denied?",
+          "bn": "কার জুলুমের কথা নাকচ হলো?"
+        },
+        "p": [
+          {
+            "en": "Most of the commentaries read here take the clause to mean that Allah does not want to wrong anyone. Abu Hayyan and al-Alusi also record another reading, without a name: that He does not want people to wrong each other. Abu Hayyan finds the wording unsuited to it, because Arabic would then have said wrong from the worlds, not wrong for them. Al-Alusi also leaves it with a reservation. Theologians later argued from this clause about Allah's will and human acts. Ar-Razi sets out that debate, and this article takes no side in it.",
+            "bn": "এখানে দেখা বেশির ভাগ তাফসীরে কথাটির অর্থ, আল্লাহ কারও উপর জুলুম করতে চান না। আবু হাইয়ান ও আলূসী কারও নাম না নিয়ে আরেকটি পাঠও উল্লেখ করেন: মানুষ একে অন্যের উপর জুলুম করুক, তা তিনি চান না। আবু হাইয়ানের মতে শব্দের সঙ্গে এ অর্থ খাপ খায় না। তেমন হলে আরবিতে বলা হতো বিশ্বজগতের 'পক্ষ থেকে' জুলুম, বিশ্বজগতের 'জন্য' নয়। আলূসীও পাঠটি নিয়ে আপত্তির ইঙ্গিত রাখেন। আল্লাহর ইচ্ছা ও মানুষের কাজ নিয়ে পরের যুগের আকীদাবিদরা এ বাক্য থেকে তর্ক করেছেন। রাযী সে বিতর্ক তুলে ধরেন, এ নিবন্ধ তাতে কোনো পক্ষ নেয় না।"
+          },
+          {
+            "en": "That people must not wrong each other does not depend on that second reading. Abu Hayyan himself brings two narrations to this verse. One is the saying Abu Dharr (RA) reports, in which Allah forbids wrong to Himself and forbids it among His servants (Muslim 2577); its wording is in the reflection on 41:46. The other, from Anas (RA), says that Allah does not wrong a believer over a single good deed (Muslim 2808), and it is quoted in the reflection on 11:15.",
+            "bn": "মানুষ একে অন্যের উপর জুলুম করবে না, এ কথা ওই দ্বিতীয় পাঠের উপর নির্ভর করে না। আবু হাইয়ান নিজেই এ আয়াতে দুটি বর্ণনা আনেন। একটি আবু যার (রাঃ)-এর বর্ণনা, যেখানে আল্লাহ নিজের জন্য জুলুম হারাম করেছেন, বান্দাদের মধ্যেও তা হারাম করেছেন (মুসলিম ২৫৭৭)। এর ভাষ্য আছে ৪১:৪৬ আয়াতের নিবন্ধে। অন্যটি আনাস (রাঃ)-এর। তাতে আছে, আল্লাহ কোনো মুমিনের একটি নেকির বেলায়ও জুলুম করেন না (মুসলিম ২৮০৮)। সেটি উদ্ধৃত হয়েছে ১১:১৫ আয়াতের নিবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy Spoken First and Last",
+          "bn": "শুরুতে রহমত, শেষেও রহমত"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi looks back over 3:106 and 3:107 and finds signs that mercy has the upper hand. The scene opens with the people of mercy and closes with them. Mercy is joined to Allah's own name, the mercy of Allah, while the punishment is only called the punishment. The punishment is explained by what people did; the reward is explained by His mercy. Then comes our sentence. He reads it as giving the reason for the warning: those punished fell into it only through their own deeds.",
+            "bn": "রাযী ৩:১০৬ ও ৩:১০৭ আয়াতের দিকে ফিরে তাকান, আর রহমতের পাল্লা ভারী হওয়ার কয়েকটা চিহ্ন খুঁজে পান। দৃশ্যটি শুরু হয় রহমতের মানুষদের দিয়ে, শেষও হয় তাদের দিয়ে। রহমতকে জোড়া হয়েছে আল্লাহর নামের সঙ্গে, 'আল্লাহর রহমত', অথচ শাস্তিকে বলা হয়েছে শুধুই 'শাস্তি'। শাস্তির কারণ বলা হয়েছে মানুষের কাজ, আর পুরস্কারের কারণ তাঁর রহমত। এরপর আসে আমাদের বাক্যটি। রাযীর পাঠে এতে সতর্কবাণীর কারণ জানানো হয়েছে: যারা শাস্তি পেল, তারা এতে পড়েছে কেবল নিজেদের কাজের দরুন।"
+          },
+          {
+            "en": "At-Tabari hears two messages for two kinds of listener. By these words, he says, Allah tells His servants that nothing else would suit His wisdom except what He promised those who obey Him and what He warned those who disobey; it is a warning to some and good news to others. None of us can say for certain which group we will stand in. So the same sentence can be heard both ways by one person, on the same evening. These last two thoughts are ours, not at-Tabari's.",
+            "bn": "তাবারী এতে দুই রকম শ্রোতার জন্য দুটি বার্তা শোনেন। তাঁর মতে, এ কথা দিয়ে আল্লাহ বান্দাদের জানিয়ে দেন, অনুগতদের তিনি যে ওয়াদা দিয়েছেন আর অবাধ্যদের যে সতর্কবাণী শুনিয়েছেন, তার বাইরে কিছুই তাঁর হিকমতের সঙ্গে মানায় না। কারও জন্য এ সতর্কতা, কারও জন্য সুসংবাদ। আমরা কেউ নিশ্চিত করে বলতে পারি না, কোন দলে দাঁড়াব। তাই একই মানুষ একই সন্ধ্যায় বাক্যটি দুভাবেই শুনতে পারে। শেষ দুটি ভাবনা আমাদের, তাবারীর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If You Have Been Wronged",
+          "bn": "আপনার উপর যদি জুলুম হয়ে থাকে"
+        },
+        "p": [
+          {
+            "en": "Someone who has been cheated, slandered or hurt may read this verse with a lump in the throat. It does not say that wrong never happens, or why it happened to you, and it gives no date on which a loss will be made good in this world. It says that Allah does not want to wrong you, and as-Sa'di adds here that He takes nothing away from anyone's good deeds. What a person did to you is that person's wrong. Seeking your right, telling someone you trust and asking for help all remain open to you. The advice in this section is ours.",
+            "bn": "যাকে ঠকানো হয়েছে, যার নামে অপবাদ রটেছে বা যে আঘাত পেয়েছে, এ আয়াত পড়তে গিয়ে তার গলা ধরে আসতে পারে। আয়াতটি বলে না যে দুনিয়ায় জুলুম হয় না। আপনার সঙ্গেই কেন এমন হলো, তা-ও বলে না। দুনিয়াতেই কবে ক্ষতি পূরণ হবে, তারও কোনো তারিখ দেয় না। বলে, আল্লাহ আপনার উপর জুলুম করতে চান না। সা'দী এখানে যোগ করেন, তিনি কারও নেকি থেকে কিছুই কমান না। মানুষ আপনার সঙ্গে যা করেছে, তা সেই মানুষেরই জুলুম। নিজের হক চাওয়া, বিশ্বস্ত কাউকে জানানো, সাহায্য চাওয়া, সব পথই আপনার জন্য খোলা। এ অংশের পরামর্শগুলো আমাদের।"
+          },
+          {
+            "en": "Nor should anyone turn the verse on a suffering person and say, you must have earned this. The commentaries read here explain it by the recompense of that Day, not by somebody's illness or poverty now. Its better use is as a mirror. Before the next decision about a worker, a child or a rival, I can ask whether I want any wrong for them, even so small that nobody would notice. If I do, the place to begin is the wanting.",
+            "bn": "কষ্টে থাকা মানুষের দিকে আয়াতটি ঘুরিয়ে ধরে কেউ যেন না বলে, এ নিশ্চয়ই তোমার কাজেরই ফল। এখানে দেখা তাফসীরগুলো একে ব্যাখ্যা করে সেই দিনের বদলা দিয়ে, কারও আজকের অসুখ বা অভাব দিয়ে নয়। আয়াতটি বরং আয়না হিসেবে বেশি কাজে লাগে। কোনো কর্মচারী, সন্তান বা প্রতিদ্বন্দ্বীকে নিয়ে পরের সিদ্ধান্তটা নেওয়ার আগে নিজেকে জিজ্ঞেস করতে পারি: আমি কি তার জন্য কোনো জুলুম চাই, এত ছোট হলেও যা কেউ টের পাবে না? যদি চাই, তবে শুরু করতে হবে ওই চাওয়াটা থেকেই।"
+          }
+        ]
+      }
+    ]
+  },
   "3:109": {
     "sections": [
       {
