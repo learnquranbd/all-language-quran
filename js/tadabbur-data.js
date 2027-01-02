@@ -82217,6 +82217,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "That Day lowers and raises, and no height we have now holds by itself; look down on no one, and seek your standing with Allah while there is time.",
     "lessonBn": "সেই দিন নামাবে, তুলবেও; আজকের কোনো উচ্চতাই নিজের জোরে টিকবে না। তাই কাউকে ছোট চোখে দেখবেন না, আর সময় থাকতে আল্লাহর কাছে মর্যাদা খুঁজুন।"
+  },
+  "32:12": {
+    "reflectionEn": "The verse opens with 'if you could but see' and leaves the rest unsaid. Two verses earlier came a question: how could anyone lost in the earth be created again? Now the guilty stand before their Lord with lowered heads. They call Him our Lord. They say that they have seen and heard, that they are certain now, and they ask for one thing: to go back and do good. The good they name is real good. Only the time for doing it has gone. I am reading their words on an ordinary day, with eyes that see and ears that hear. What they beg for, I was given this morning without asking. Which good deed am I still leaving for a later that nobody promised me?",
+    "reflectionBn": "আয়াতটি শুরু হয় 'যদি দেখতেন' বলে, আর বাকি কথাটা না বলেই থেমে যায়। দুই আয়াত আগে একটা প্রশ্ন ছিল: মাটিতে মিশে যাওয়া মানুষ আবার কীভাবে সৃষ্টি হবে? এবার অপরাধীরা রবের সামনে মাথা নিচু করে দাঁড়িয়ে। তাঁকে ডাকছে 'আমাদের রব' বলে। বলছে, দেখেছি, শুনেছি, এখন আমরা নিশ্চিত। চাইছে একটাই জিনিস: ফিরে গিয়ে নেক কাজ করতে। যে কাজের কথা তারা বলছে তা সত্যিই ভালো, শুধু করার সময়টা আর নেই। আমি তাদের কথা পড়ছি খুব সাধারণ এক দিনে, আমার চোখ দেখছে, কান শুনছে। তারা যা মিনতি করে চাইছে, আজ সকালে আমি তা না চাইতেই পেয়েছি। তাহলে কোন নেক কাজটা এখনো 'পরে করব' বলে ফেলে রেখেছি, যে 'পরে'র কথা কেউ আমাকে দেয়নি?",
+    "pointsEn": [
+      "If I were sent back to this very day to do one good deed, which one would I run to first?",
+      "What have I already seen and heard clearly enough, and still not acted on?",
+      "Is there something I say I will believe or do once I am completely sure, and what am I really waiting for?",
+      "When regret bends my head today, do I let it turn me back to my Lord, or only let it weigh on me?",
+      "Do I read about people like these to look at others, or to look at myself?"
+    ],
+    "pointsBn": [
+      "আমাকে যদি ঠিক আজকের দিনটিতেই ফেরত পাঠানো হতো একটা নেক কাজ করার জন্য, আমি সবার আগে কোনটির দিকে ছুটতাম?",
+      "কোন কথাটা আমি যথেষ্ট পরিষ্কার করে দেখেছি, শুনেছি, অথচ এখনো সে অনুযায়ী কিছু করিনি?",
+      "এমন কিছু কি আছে, যা নিয়ে বলি 'পুরো নিশ্চিত হলে তবেই মানব' বা 'তবেই করব'? আসলে আমি কিসের অপেক্ষায় আছি?",
+      "আজ অনুতাপে যখন মাথা নুয়ে আসে, সেই অনুতাপ কি আমাকে রবের দিকে ফেরায়, নাকি শুধু বুকের ওপর ভার হয়ে থাকে?",
+      "এমন মানুষদের কথা আমি কেন পড়ি, অন্যদের দিকে তাকাতে, নাকি নিজের দিকে?"
+    ],
+    "lessonEn": "Say 'we have seen and heard' today, while it can still become a deed; the chance to go and do good is already in your hands.",
+    "lessonBn": "'দেখেছি, শুনেছি' কথাটা আজই বলুন, যখন তা কাজে পরিণত করা যায়। গিয়ে নেক আমল করার যে সুযোগ তারা চাইবে, তা এখনই আপনার হাতে আছে।"
   }
 };
 

@@ -1047,6 +1047,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "32:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Question Gets Its Scene",
+          "bn": "প্রশ্নের জবাব এবার দৃশ্যে"
+        },
+        "p": [
+          {
+            "en": "Wa-law tara idhi l-mujrimuna nakisu ru'usihim 'inda rabbihim: and if you could see when the criminals hang their heads before their Lord. In 32:10 a question was asked: once we are lost in the earth, shall we really be in a new creation? 32:11 replied that the angel of death would take them and that they would be returned to their Lord. As-Sa'di marks the next step: having mentioned their return to Him, Allah mentions their state as they stand before Him.",
+            "bn": "ওয়া লাও তারা ইযিল মুজরিমূনা নাকিসূ রুঊসিহিম ইনদা রাব্বিহিম: আর আপনি যদি দেখতেন, অপরাধীরা যখন তাদের রবের সামনে মাথা নিচু করে থাকবে। ৩২:১০ আয়াতে একটা প্রশ্ন উঠেছিল: মাটিতে হারিয়ে গেলে আমরা কি সত্যিই আবার নতুন করে সৃষ্টি হব? ৩২:১১ জবাব দিয়েছে, মৃত্যুর ফেরেশতা তাদের প্রাণ নেবেন, তারপর রবের কাছেই তাদের ফেরানো হবে। এর পরের ধাপটা সা'দী ধরিয়ে দেন: তাঁর কাছে তাদের ফেরার কথা বলে আল্লাহ এবার বলছেন, তাঁর সামনে দাঁড়িয়ে তাদের অবস্থা কী হবে।"
+          },
+          {
+            "en": "Who are the criminals? At-Tabari names them: the very people who said, when we are lost in the earth. Ibn 'Ashur agrees, and notices the word. The verse could have gone on saying they; it says al-mujrimun instead, to put on record that in saying what they said they committed a crime, that of belying the Messenger ﷺ and setting the proof aside. Abu as-Su'ud allows a second reading, the whole class of the guilty, with those speakers among them. As-Sa'di describes people who persisted in great sins.",
+            "bn": "এই অপরাধীরা কারা? তাবারী সোজা বলে দেন: যারা বলেছিল 'মাটিতে হারিয়ে গেলে', তারাই। ইবন আশূর একমত, তবে তাঁর নজর পড়ে শব্দটির ওপর। আয়াত আগের মতো 'তারা' বলেই যেতে পারত, কিন্তু বলেছে আল-মুজরিমূন। এতে লিখিত হয়ে রইল যে ওই কথা বলে তারা অপরাধই করেছে: রাসূল ﷺ-কে মিথ্যা বলা আর প্রমাণকে অকেজো করে রাখার অপরাধ। আবুস সুঊদ আরেকটি অর্থের জায়গা রাখেন: অপরাধীদের গোটা শ্রেণি, ওই বক্তারাও যার মধ্যে পড়ে। সা'দীর বর্ণনায় এরা সেই মানুষ যারা বড় বড় গুনাহে অটল ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Eyes Are Called",
+          "bn": "দেখার কথা বলা হচ্ছে কাকে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes the you as the Prophet ﷺ: if you could see, O Muhammad, these people. Az-Zajjaj, quoted by al-Qurtubi, agrees and widens it: to address the Prophet ﷺ is to address his community. Al-Qurtubi then records a different view, from Abu al-'Abbas: the sense is, O Muhammad, say to the criminal, if you could see the criminals hanging their heads before their Lord, you would regret what you have done.",
+            "bn": "তাবারীর মতে কথাটা বলা হচ্ছে নবী ﷺ-কে: হে মুহাম্মাদ, আপনি যদি এদের দেখতেন। কুরতুবী যাজ্জাজের কথা আনেন, তিনিও তা-ই বলেন, তবে পরিধি বাড়িয়ে দেন: নবী ﷺ-কে সম্বোধন মানে তাঁর উম্মতকেও সম্বোধন। এরপর কুরতুবী আবুল আব্বাস থেকে ভিন্ন একটি মত লেখেন। তাতে অর্থ দাঁড়ায়: হে মুহাম্মাদ, অপরাধীকে বলে দিন, রবের সামনে অপরাধীদের নিচু মাথা যদি সে দেখত, তাহলে নিজে যা করেছে তার জন্য অনুতপ্ত হতো।"
+          },
+          {
+            "en": "Others hear no single addressee. Al-Muyassar writes: O you who are addressed. Ibn 'Ashur says the speech is turned to no one in particular, because their state is so plain to see that no one viewer is singled out for it. Abu as-Su'ud also includes everyone who is able to see, but he turns that reason down: what is being shown, he says, is how dreadful their state is, not how visible. Az-Zamakhshari, ar-Razi and Tantawi allow either, the Prophet ﷺ or anyone at all. The views are left side by side here. On several of them, the reader is among those told to look.",
+            "bn": "অন্যরা এখানে নির্দিষ্ট কোনো শ্রোতা দেখেন না। মুয়াসসার লেখে: হে সম্বোধিত ব্যক্তি। ইবন আশূর বলেন, কথাটা বিশেষ কারও দিকে ফেরানো নয়, কারণ তাদের অবস্থা এতই প্রকাশ্য যে তা দেখার জন্য আলাদা করে কাউকে বেছে নিতে হয় না। আবুস সুঊদও দেখতে সক্ষম প্রত্যেককে এর মধ্যে ধরেন, কিন্তু ওই কারণটা তিনি মানেন না। তাঁর কথা, এখানে দেখানো হচ্ছে তাদের অবস্থা কত ভয়াবহ, কত প্রকাশ্য তা নয়। যামাখশারী, রাযী ও তানতাবী দুটোই সম্ভব মনে করেন: নবী ﷺ, অথবা যে কেউ। মতগুলো এখানে পাশাপাশিই থাকল। এর কয়েকটি ধরলে পাঠকও তাদের একজন, যাদের দেখতে বলা হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If, and Then Silence",
+          "bn": "'যদি' বলে থেমে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "The words wa-law tara idh open six other scenes too, in 6:27, 6:30, 6:93, 8:50, 34:31 and 34:51. The reflection on 6:27 explains what the missing then does to a listener, so only what is supplied for this verse is listed here. Al-Baghawi: you would see a wonder. Tantawi: something at which bodies shiver and hearts shake. Ibn al-Jawzi: something to take a lesson from. Ibn 'Atiyya gives the reason in a line: leaving it out is more frightening, since it leaves a person alone with the furthest reach of his own imagining.",
+            "bn": "'ওয়া লাও তারা ইয' কথাটি দিয়ে আরও ছয়টি দৃশ্য শুরু হয়েছে: ৬:২৭, ৬:৩০, ৬:৯৩, ৮:৫০, ৩৪:৩১ ও ৩৪:৫১ আয়াতে। 'তাহলে' কথাটা না থাকলে শ্রোতার মনে কী ঘটে, তা ৬:২৭ আয়াতের আলোচনায় আছে। তাই এ আয়াতের ফাঁকা জায়গায় কে কী বসিয়েছেন, এখানে শুধু সেটুকু। বাগাভী: আপনি দেখতেন এক আশ্চর্য ব্যাপার। তানতাবী: এমন কিছু, যাতে শরীর শিউরে ওঠে আর অন্তর কেঁপে যায়। ইবনুল জাওযী: এমন কিছু, যা থেকে শিক্ষা নিতে হয়। ইবন আতিয়্যা কারণটা বলেন এক কথায়: না বলাটাই বেশি ভয়ের, কারণ মানুষ তখন নিজের কল্পনার শেষ সীমা পর্যন্ত একা একা চলে যায়।"
+          },
+          {
+            "en": "As-Sa'di's completion is the longest, and it nearly sums up the verse: you would see an appalling matter, a distressing state, people who have lost, and a request that is not answered, because the time of respite has passed. The scene is still to come, yet az-Zamakhshari points out that law and idh both belong to the past. They fit, he says, because what is awaited from Allah is as sure as a thing already there.",
+            "bn": "সবচেয়ে লম্বা করে ফাঁকটা পূরণ করেন সা'দী, আর তাতে আয়াতটির সারকথাই প্রায় এসে যায়: আপনি দেখতেন ভয়াবহ এক ব্যাপার, অস্থির করে তোলা এক অবস্থা, সব হারানো একদল মানুষ, আর এমন এক আবেদন যা কবুল হয় না, কারণ অবকাশের সময় পেরিয়ে গেছে। বলার ধরনেও একটা ব্যাপার খেয়াল করার মতো। দৃশ্যটি এখনো আসেনি, অথচ যামাখশারী দেখান, 'লাও' আর 'ইয' দুটোই অতীতের জন্য ব্যবহার হয়। তবু এখানে মানিয়ে যায়, কারণ আল্লাহর কাছ থেকে যা আসার কথা, তা এসে যাওয়া জিনিসের মতোই নিশ্চিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Heads Hang",
+          "bn": "মাথা কেন নিচু"
+        },
+        "p": [
+          {
+            "en": "Nakisu ru'usihim. Tantawi explains naks as turning a thing over onto its head. Ibn 'Ashur says the nakis is someone who puts the top of a thing at the bottom, and that a person is said to do this to his head when he lowers it. Al-Baghawi: lowering their heads. The root is rare in the Qur'an, and the reflection on 21:65 names the other places.",
+            "bn": "নাকিসূ রুঊসিহিম। তানতাবীর ব্যাখ্যায় নাকস মানে কোনো জিনিসকে তার মাথার ওপর উল্টে দেওয়া। ইবন আশূর বলেন, নাকিস হলো সে, যে কোনো জিনিসের ওপরের দিকটা নিচে নামিয়ে দেয়, আর মাথা নোয়ালে মানুষের বেলায়ও এ কথা বলা হয়। বাগাভী সহজ অর্থটাই দেন: তারা মাথা নিচু করে আছে। এ ধাতু কুরআনে খুব কমই এসেছে, বাকি জায়গাগুলোর কথা আছে ২১:৬৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Why are they low? Al-Mawardi lists four answers, each with an earlier scholar's name: grief, abasement, shame, regret. At-Tabari's own gloss is shame before their Lord for the disobedience they had sent ahead in the world, and he cites Ibn Zayd, who joins two: they had grieved, and were ashamed. Ibn 'Atiyya names terror, abasement, despair and worry, as the punishment comes down and their souls still cling to going back. No answer is chosen here. We would only add that one lowered head may carry several of these at once.",
+            "bn": "মাথা নিচু কেন? মাওয়ার্দী চারটি উত্তর দেন, প্রতিটির সঙ্গে আগের যুগের একজন আলিমের নাম: দুশ্চিন্তা, লাঞ্ছনা, লজ্জা, অনুতাপ। তাবারীর নিজের ব্যাখ্যা লজ্জা: দুনিয়ায় যে নাফরমানি তারা করে এসেছে, তার জন্য রবের সামনে লজ্জা। সঙ্গে তিনি আনেন ইবন যায়দের কথা, যেখানে দুটি একসঙ্গে: তারা দুঃখ পেয়েছে আর লজ্জিত হয়েছে। ইবন আতিয়্যা বলেন আতঙ্ক, লাঞ্ছনা, হতাশা আর দুশ্চিন্তার কথা: শাস্তি নেমে আসছে, অথচ মন তখনো ফিরে যাওয়ার আশা আঁকড়ে আছে। এখানে কোনো একটি উত্তর বেছে নেওয়া হচ্ছে না। আমরা শুধু এটুকু যোগ করি, একটি নিচু মাথা একসঙ্গে এর কয়েকটিই বইতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Him, Calling Him Lord",
+          "bn": "রবের সামনে, 'রব' বলেই ডাকা"
+        },
+        "p": [
+          {
+            "en": "'Inda rabbihim: before their Lord. Al-Qurtubi and al-Mawardi explain it as the time when their Lord calls them to account. Ibn 'Ashur reads it as a phrase of authority: they are under their Lord's judgement, as though held in a place from which nobody slips away. Ar-Razi weighs the word Lord. It shows how extreme the shame is, he says: a servant who has wronged his lord and then stands in front of him is as ashamed as a person can be.",
+            "bn": "ইনদা রাব্বিহিম: তাদের রবের সামনে। কুরতুবী ও মাওয়ার্দীর ব্যাখ্যা, রব যখন তাদের হিসাব নেবেন, তখন। ইবন আশূর এর মধ্যে দেখেন কর্তৃত্বের কথা: তারা তাদের রবের হুকুমের অধীন, পাশ কাটানোর কোনো পথ নেই, যেন এমন জায়গায় আছে যেখান থেকে কেউ ছুটে যেতে পারে না। রাযী ভাবেন 'রব' শব্দটি নিয়ে। তাঁর মতে শব্দটি এসেছে লজ্জা কত তীব্র তা বোঝাতে। যিনি কারও রব, তাঁর সঙ্গে অন্যায় করে মানুষ যখন তাঁরই সামনে এসে দাঁড়ায়, তখন তার লজ্জার আর সীমা থাকে না।"
+          },
+          {
+            "en": "Then, with no they say, comes their voice: Rabbana, our Lord. The reflections on 8:50 and 13:24 show the same pattern. Ar-Razi hears a reason in the gap. Someone overwhelmed by shame does not speak, so the word for speaking is dropped as a sign of how deep their shame goes. Ibn 'Ashur says they speak out of regret, admitting that what the Qur'an warned them of is true. We may add what the surah itself shows: 32:10 ended by saying that they disbelieve in the meeting with their Lord. The first word this verse lets us hear from them at that meeting is our Lord.",
+            "bn": "তারপর 'তারা বলে' কথাটা ছাড়াই শোনা যায় তাদের গলা: রাব্বানা, হে আমাদের রব। একই ধরন দেখা যায় ৮:৫০ ও ১৩:২৪ আয়াতের আলোচনায়। এই ফাঁকের মধ্যে রাযী একটা কারণ শুনতে পান। লজ্জায় যে একেবারে নুয়ে পড়েছে, সে কথা বলে না। তাই বলার শব্দটাই বাদ গেছে, তাদের লজ্জা কত গভীর তার ইশারা হিসেবে। ইবন আশূর বলেন, তারা কথাটা বলছে অনুতাপে, আর মেনে নিচ্ছে যে কুরআনের সতর্কবাণী সত্য। সূরাটির ভেতর থেকেই আমরা এখানে একটা কথা যোগ করতে পারি। ৩২:১০ শেষ হয়েছিল এই বলে যে তারা তাদের রবের সাক্ষাৎ মানে না। সেই সাক্ষাতে এ আয়াত তাদের মুখের যে শব্দটি প্রথম শোনায়, তা 'আমাদের রব'।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen What, Heard What",
+          "bn": "কী দেখল, কী শুনল"
+        },
+        "p": [
+          {
+            "en": "Absarna wa-sami'na: we have seen and we have heard. Neither verb is given an object, so the commentators say what was seen and heard. At-Tabari: we have seen the punishment we used to deny, and heard from You the confirmation of what Your messengers commanded us. Al-Baghawi adds a second view that turns the eyes inward: we have seen our own sins, and heard what was said about us. Ibn Kathir takes the hearing as obedience: now we hear what You say and obey Your command.",
+            "bn": "আবসারনা ওয়া সামি'না: আমরা দেখেছি, আমরা শুনেছি। কী দেখেছে, কী শুনেছে, আয়াতে বলা নেই। তাই তাফসীরকারেরা তা বলে দেন। তাবারী: যে শাস্তিকে আমরা মিথ্যা বলতাম তা দেখেছি, আর আপনার রাসূলরা আমাদের যা আদেশ করতেন, তা যে সত্য, আপনার কাছ থেকেই শুনেছি। বাগাভী দ্বিতীয় একটি মত যোগ করেন, যেখানে চোখ ফেরে নিজের দিকে: আমরা নিজেদের গুনাহ দেখেছি, আর আমাদের সম্পর্কে যা বলা হয়েছে তা শুনেছি। ইবন কাসীরের কাছে এ শোনা মানে মেনে নেওয়া: এখন আমরা আপনার কথা শুনছি আর আপনার আদেশ মানছি।"
+          },
+          {
+            "en": "Abu as-Su'ud offers a reading that needs no object: we have become people who see and hear, after being blind and deaf. On it, he says, their closing words, we are certain, lay claim to a sound heart as well, as if to say that before this they had understood nothing. Three verses earlier, 32:9 listed hearing, sight and hearts among Allah's gifts and added: little do you thank. The link to 32:9 is ours, not his. What they announce as new had been in their hands from the beginning.",
+            "bn": "আবুস সুঊদ এমন একটি অর্থ দেন, যাতে 'কী' প্রশ্নটাই ওঠে না: আমরা ছিলাম অন্ধ আর বধির, এখন হয়েছি এমন মানুষ যারা দেখে ও শোনে। তাঁর মতে এ অর্থে শেষের 'আমরা নিশ্চিত' কথাটা সুস্থ অন্তরেরও দাবি, যেন বলছে, এর আগে আমরা কিছুই বুঝতাম না। এর তিনটি আয়াত আগে, ৩২:৯ আয়াতে, আল্লাহ তাঁর দানের মধ্যে গুনেছিলেন কান, চোখ আর অন্তর, তারপর বলেছিলেন: তোমরা সামান্যই শোকর করো। ৩২:৯ আয়াতের সঙ্গে এই মিলটা আমাদের ধরা, তাঁর নয়। যাকে তারা নতুন পাওয়া বলে জানাচ্ছে, তা শুরু থেকেই তাদের হাতে ছিল।"
+          },
+          {
+            "en": "A further view in al-Qurtubi moves the seeing back into this life: our Lord, the argument is Yours; in the world we saw Your messengers and the wonders of Your creation, and heard their words, so we have no argument. He calls it an admission from them, followed by the request. Al-Alusi reports a similar view and leaves it with a remark that sounds like doubt: the state of this saying, he writes, is not hidden.",
+            "bn": "কুরতুবীর আরেকটি মতে এই দেখা-শোনা দুনিয়ার জীবনের: হে আমাদের রব, প্রমাণ আপনার পক্ষেই। দুনিয়ায় আমরা আপনার রাসূলদের দেখেছি, আপনার সৃষ্টির বিস্ময় দেখেছি, তাঁদের কথাও শুনেছি। তাই আমাদের বলার কিছু নেই। তিনি একে বলেন তাদের স্বীকারোক্তি, যার পরে এসেছে আবেদন। আলূসীও কাছাকাছি একটি মত আনেন, তবে সঙ্গে যে মন্তব্য করেন তা সংশয়ের মতোই শোনায়: এ কথার অবস্থা গোপন নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Certain, With No Tomorrow",
+          "bn": "নিশ্চিত, কিন্তু আগামীকাল নেই"
+        },
+        "p": [
+          {
+            "en": "Inna muqinun: we are certain. Of what? At-Tabari: of Your oneness, that none but You should be worshipped, that You give life and death and raise those in the graves. An-Naqqash: of the resurrection. Yahya ibn Sallam: that what Muhammad ﷺ brought is true. Al-Qurtubi, who gives both names, adds another view: our doubts have left us now. As-Sa'di describes the kind of certainty it is. They have seen the matter with their own eyes, so it has become 'ayn yaqin, the certainty of sight. Ibn 'Atiyya reasons back from the word: in the world, then, they were not certain.",
+            "bn": "ইন্না মূকিনূন: আমরা নিশ্চিত। কী নিয়ে নিশ্চিত? তাবারী: আপনার একত্ব নিয়ে, আপনি ছাড়া আর কেউ ইবাদতের যোগ্য নয়, আপনিই জীবন দেন, মৃত্যু দেন, কবরের মানুষকে আবার ওঠান। নাক্কাশ: পুনরুত্থান নিয়ে। ইয়াহইয়া ইবন সাল্লাম: মুহাম্মাদ ﷺ যা এনেছেন তা যে সত্য, তা নিয়ে। দুজনের নামই কুরতুবী দেন, তারপর আরেকটি মত যোগ করেন: আমাদের সন্দেহ এখন কেটে গেছে। এ নিশ্চয়তা কোন ধরনের, তা বলেন সা'দী। ব্যাপারটা তারা নিজের চোখে দেখে ফেলেছে, তাই তা হয়েছে আইনু ইয়াকীন, চোখে দেখা নিশ্চয়তা। ইবন আতিয়্যা শব্দটি থেকে পেছনের দিকে যুক্তি টানেন: তার মানে দুনিয়ায় তারা নিশ্চিত ছিল না।"
+          },
+          {
+            "en": "Ibn 'Ashur reads the sentence as the ground of their promise: no doubt and no denial would now keep us from fulfilling it. Why does it not help? Qatada, in al-Mawardi, says they saw when seeing was of no use to them, and heard when hearing was of no use. Ar-Razi's first explanation is that they think belief is now in hand and only deeds are missing, yet faith is not accepted in the Hereafter, just as deeds are not. We may set beside this 32:24, which speaks of leaders who were certain of Allah's signs while there was still a life to be patient in.",
+            "bn": "ইবন আশূরের মতে এ বাক্য তাদের প্রতিশ্রুতির ভিত্তি: এখন আর কোনো সন্দেহ বা অস্বীকার আমাদের কথা রাখতে বাধা দেবে না। তাহলে তা কাজে আসে না কেন? মাওয়ার্দীর উদ্ধৃতিতে কাতাদা বলেন, তারা দেখল যখন দেখে আর লাভ নেই, শুনল যখন শুনে আর লাভ নেই। রাযীর প্রথম ব্যাখ্যা, তারা ভাবছে ঈমান তো এখন হয়েই গেছে, বাকি শুধু আমল। অথচ আখিরাতে আমল যেমন কবুল হয় না, ঈমানও তেমনি হয় না। এর পাশে আমরা এই সূরারই ৩২:২৪ রাখতে পারি। সেখানে এমন ইমামদের কথা আছে, যাঁরা আল্লাহর নিদর্শনে নিশ্চিত ছিলেন তখনই, যখন সবর করার মতো জীবন হাতে ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise Nobody Takes Up",
+          "bn": "যে প্রতিশ্রুতি নেওয়ার কেউ নেই"
+        },
+        "p": [
+          {
+            "en": "Fa-rji'na na'mal salihan: so return us, and we will do good. At-Tabari: send us back to the world, and we will work there in obedience to You. Al-Muyassar has them say that they have now repented. Ibn 'Ashur sets beside it the plea of 14:44, where people ask for a short delay so that they may answer the call, and the reflection on 23:100 gathers the other verses in which someone asks to go back.",
+            "bn": "ফারজি'না না'মাল সালিহা: তাই আমাদের ফিরিয়ে দিন, আমরা নেক আমল করব। তাবারী: আমাদের দুনিয়ায় ফেরত পাঠান, সেখানে আমরা আপনার আনুগত্যে কাজ করব। মুয়াসসারের ব্যাখ্যায় তারা এ-ও বলে যে এখন তারা তওবা করেছে। ইবন আশূর এর পাশে রাখেন ১৪:৪৪ আয়াতের আবেদন, যেখানে মানুষ ডাকে সাড়া দেওয়ার জন্য অল্প একটু সময় চায়। ফিরে যেতে চাওয়ার অন্য আয়াতগুলো একসঙ্গে আছে ২৩:১০০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The verse ends with no reply in it. Ibn Kathir brings a reply from 6:27 to 6:29: their Lord knows that, returned to the world, they would be as they had been. Sufyan ath-Thawri, in al-Qurtubi, says that Allah declared them untruthful with the words of 6:28: were they returned, they would go back to what they were forbidden. How this can be known of a life never given is weighed in the reflection on 6:28. The next verse opens with another if, had We willed, and the reflection on 32:13 takes up that answer.",
+            "bn": "আয়াতটি শেষ হয়, ভেতরে কোনো জবাব থাকে না। ইবন কাসীর জবাব আনেন ৬:২৭ থেকে ৬:২৯ আয়াত দিয়ে: তাদের রব জানেন, দুনিয়ায় ফেরত পাঠালে তারা আগের মতোই হবে। কুরতুবীর উদ্ধৃতিতে সুফিয়ান সাওরী বলেন, আল্লাহ তাদের কথা মিথ্যা বলে দিয়েছেন ৬:২৮ আয়াতে: ফেরত পাঠানো হলেও তারা নিষিদ্ধ কাজেই ফিরে যেত। যে জীবন দেওয়াই হবে না, তার কথা কীভাবে জানা যায়, সে আলোচনা আছে ৬:২৮ আয়াতে। এখানে এর পরেই ৩২:১৩ শুরু হয় আরেকটি 'যদি' দিয়ে, 'আমি যদি চাইতাম'। সেই জবাবের কথা আছে তার নিজের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said While It Can Be Done",
+          "bn": "করার সময় থাকতেই বলা"
+        },
+        "p": [
+          {
+            "en": "The verse describes people whom Allah Himself calls criminals, on a Day whose judgement is His. It licenses nothing against any living person or community, and it lets no one place a neighbour, or someone who has died, in that row. Nor is their shame a sight to enjoy; Ibn al-Jawzi's word for it was a lesson, and a lesson is for whoever is looking. Whoever is already bent with regret over the past can notice where they stand: still on this side of the scene, where 39:53 forbids despairing of Allah's mercy.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি সেই মানুষদের কথা বলছে, যাদের আল্লাহ নিজে অপরাধী বলেছেন, এমন এক দিনে যেদিনের বিচার শুধু তাঁর। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। পাশের মানুষটিকে, কিংবা যিনি মারা গেছেন তাঁকে, ওই সারিতে দাঁড় করানোর অধিকারও কাউকে দেয় না। তাদের লজ্জা দেখে আনন্দ পাওয়ারও কিছু নেই। ইবনুল জাওযী একে বলেছেন শিক্ষা নেওয়ার জিনিস, আর শিক্ষা তো যে দেখছে তার জন্যই। অতীতের অনুতাপে যাঁর মাথা আগেই নুয়ে আছে, তিনি খেয়াল করুন কোথায় দাঁড়িয়ে আছেন: এখনো এই দৃশ্যের এপারে, যেখানে ৩৯:৫৩ আল্লাহর রহমত থেকে নিরাশ হতে নিষেধ করে।"
+          },
+          {
+            "en": "The commentaries read here bring no hadith on this verse. A general narration, not attached to it, is in al-Bukhari's Sahih (7235): from Abu Hurayra (RA), the Prophet ﷺ asks people not to long for death: someone doing good may yet do more, and someone doing wrong may yet turn back. Its wording is in the reflection on 2:95. If you are in such pain that you have thought of ending your life, neither that hadith nor this scene rebukes you. We read the hadith as saying that your days still hold good. Please stay, tell someone you trust today, and reach a doctor, a helpline or emergency help.",
+            "bn": "এখানে যেসব তাফসীর পড়া হয়েছে, সেগুলো এ আয়াতে কোনো হাদীস আনে না। আয়াতটির সঙ্গে যুক্ত নয়, এমন সাধারণ একটি হাদীস আছে সহীহ বুখারীতে (৭২৩৫)। আবু হুরায়রা (রাঃ) থেকে বর্ণিত, নবী ﷺ মৃত্যু কামনা না করতে বলেছেন: যে ভালো কাজ করছে সে হয়তো আরও করবে, আর যে মন্দ করছে সে হয়তো ফিরে আসবে। এর শব্দগুলো আছে ২:৯৫ আয়াতের আলোচনায়। আপনি যদি এত কষ্টে থাকেন যে নিজের জীবন শেষ করে দেওয়ার কথা মনে এসেছে, তাহলে ওই হাদীস বা এই দৃশ্য, কোনোটিই আপনাকে তিরস্কার করছে না। আমরা হাদীসটি এভাবে বুঝি: আপনার সামনের দিনগুলোতে এখনো কল্যাণ আছে। দয়া করে থেকে যান। আজই বিশ্বস্ত কাউকে কথাটা বলুন, আর চিকিৎসক, হেল্পলাইন বা জরুরি সেবার সাহায্য নিন।"
+          },
+          {
+            "en": "The time those people ask for is still in your hands. The reflections on 32:13 and 32:15 turn their plea towards a living reader, and the second sets beside this scene the people who go down in prostration when they are reminded. A suggestion of our own: think of the one deed you would beg to be sent back for, and do a part of it before you sleep. And if regret has already lowered your head, let it go down in prostration too. Their first word, our Lord, is one you can say tonight, with time still to live by it.",
+            "bn": "ওই মানুষগুলো যে সময় চায়, তা এখনো আপনার হাতে আছে। তাদের আবেদন থেকে জীবিত পাঠকের কী নেওয়ার আছে, সে কথা আছে ৩২:১৩ ও ৩২:১৫ আয়াতের আলোচনায়। দ্বিতীয়টি এই দৃশ্যের পাশে রাখে সেই মানুষদের, মনে করিয়ে দিলে যাঁরা সিজদায় লুটিয়ে পড়েন। আমাদের নিজেদের একটা পরামর্শ: ভাবুন, কোন একটি কাজের জন্য আপনি ফিরে আসার মিনতি করতেন, আর ঘুমানোর আগেই তার একটা অংশ করে ফেলুন। অনুতাপে যদি মাথা আগেই নুয়ে থাকে, তাকে সিজদাতেও নামতে দিন। তাদের মুখের প্রথম শব্দ, 'আমাদের রব', আপনি আজ রাতেই বলতে পারেন, আর সে কথা মেনে বাঁচার সময়ও এখনো আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "32:13": {
     "sections": [
       {
