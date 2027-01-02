@@ -81617,6 +81617,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When something dear is taken from you, keep seeking Allah's bounty and His pleasure, go on helping what is good, and let your deeds show that your words were true.",
     "lessonBn": "প্রিয় কিছু হাতছাড়া হলেও আল্লাহর অনুগ্রহ আর সন্তুষ্টি খুঁজতে থাকুন, ভালো কাজে সাহায্য করে যান, আর আপনার কথা যে সত্য ছিল তা কাজে দেখান।"
+  },
+  "28:43": {
+    "reflectionEn": "The verses before this one close on a drowned army and a curse that follows it. The story could have stopped at the water. Instead Allah speaks of something given: after the former generations had been destroyed, He gave Musa a Book. It came as insights, so that people could see; as guidance, so that they could walk; and as mercy. Ruins show where a road ended. A Book can show where to turn while turning is still possible. The verse closes on a hope: that they might remember. I have a Book within reach too, and I have watched some roads end badly, a few of them my own. Do I open it early? And when I am lost, do I remember it is still there for me?",
+    "reflectionBn": "এর আগের আয়াতগুলো শেষ হয়েছে ডুবে যাওয়া এক বাহিনী আর তাদের পিছু নেওয়া অভিসম্পাতে। কাহিনি পানির কাছেই থেমে যেতে পারত। অথচ আল্লাহ এবার বলছেন এক দানের কথা। আগের প্রজন্মগুলো ধ্বংস হওয়ার পর তিনি মূসা (আঃ)-কে কিতাব দিলেন। সে কিতাব এল অন্তর্দৃষ্টি হয়ে, যাতে মানুষ দেখতে পায়। এল হিদায়াত হয়ে, যাতে পথ চলতে পারে। আর এল রহমত হয়ে। ধ্বংসস্তূপ দেখায় পথটা কোথায় গিয়ে শেষ হয়েছিল। কিতাব দেখাতে পারে কোথায় মোড় নিতে হবে, যখন মোড় নেওয়ার সময় এখনো আছে। আয়াতের শেষে আছে আশা: যাতে তারা স্মরণ করে। আমার হাতের কাছেও একটি কিতাব আছে। কিছু পথের খারাপ শেষ আমিও দেখেছি, তার কয়েকটা আমার নিজেরই। আমি কি সময় থাকতেই তা খুলি? আর পথ হারিয়ে ফেললে কি মনে রাখি, কিতাবটি তখনো আমার জন্য আছে?",
+    "pointsEn": [
+      "What has Allah's Book let me see about myself that I would not have noticed without it?",
+      "Which verse do I already understand well, and have not yet taken a single step by?",
+      "When I read about peoples who perished, do I look for someone else to apply it to, or for what I need to change?",
+      "When did I last thank Allah simply for having been given His words?",
+      "What warning am I waiting to learn from a loss, when I could learn it today from a page?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কিতাব আমাকে নিজের ব্যাপারে এমন কী দেখিয়েছে, যা এ কিতাব ছাড়া আমার চোখেই পড়ত না?",
+      "কোন আয়াতটা আমি ভালো করেই বুঝি, অথচ তা মেনে এখনো এক পা-ও এগোইনি?",
+      "ধ্বংস হয়ে যাওয়া জাতির কথা পড়ে আমি কি অন্য কারও সঙ্গে মিল খুঁজি, নাকি নিজের কী বদলানো দরকার তা খুঁজি?",
+      "আল্লাহ তাঁর কালাম আমাকে দিয়েছেন, শুধু এটুকুর জন্য শেষ কবে তাঁর শুকরিয়া আদায় করেছি?",
+      "কোন সতর্কবাণী আমি ক্ষতির হাতে শেখার অপেক্ষায় আছি, অথচ আজই একটা পাতা খুলে শিখে নিতে পারতাম?"
+    ],
+    "lessonEn": "Allah gives His Book as insight, guidance and mercy. Read it to see clearly, act on what it shows you, and let it remind you before a loss has to.",
+    "lessonBn": "আল্লাহ তাঁর কিতাব দেন অন্তর্দৃষ্টি, হিদায়াত ও রহমত হিসেবে। স্পষ্ট দেখার জন্য তা পড়ুন, যা দেখায় তা মেনে চলুন, আর কোনো ক্ষতি এসে মনে করিয়ে দেওয়ার আগেই কিতাবের কথায় সজাগ হোন।"
   }
 };
 

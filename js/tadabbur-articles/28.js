@@ -4767,6 +4767,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:43": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Curse, a Gift",
+          "bn": "অভিসম্পাতের পরে এক দান"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad atayna Musa l-kitab: and We gave Musa the Book, after We had destroyed the former generations, as insights for people, and guidance and mercy, that they might remember. In Arabic the verse is sixteen words. The two verses before it, 28:41 and 28:42, leave Pharaoh and his soldiers with a curse behind them, and the reflection on those verses stays with that verdict. Here the verb turns (our own observation). The surah has just said We seized, We threw and We made a curse follow. Now it says We gave.",
+            "bn": "ওয়ালাকাদ আতাইনা মূসাল কিতাব: আগের প্রজন্মগুলোকে ধ্বংস করার পর আমি মূসাকে কিতাব দিয়েছি, মানুষের জন্য অন্তর্দৃষ্টি, হিদায়াত ও রহমত হিসেবে, যাতে তারা স্মরণ করে। আরবিতে আয়াতটি ষোলো শব্দের। ঠিক আগের দুই আয়াত, ২৮:৪১ ও ২৮:৪২, ফেরাউন ও তার বাহিনীকে এমন অবস্থায় রেখে আসে যে অভিসম্পাত তাদের পিছু নিয়েছে। সেই রায়ের কথা ওই দুই আয়াতের আলোচনাতেই আছে। এখানে ক্রিয়াটা ঘুরে যায় (এটি আমাদের নিজেদের পর্যবেক্ষণ)। একটু আগেই সূরা বলছিল আমি পাকড়াও করলাম, ছুড়ে ফেললাম, পেছনে অভিসম্পাত লাগিয়ে দিলাম। এবার বলছে, আমি দিলাম।"
+          },
+          {
+            "en": "Ibn Kathir hears the verse first as the account of a favour. Allah, he says, is telling of what He bestowed on His servant and messenger Musa (AS), to whom He spoke: the sending down of the Torah, after He had destroyed Pharaoh and his chiefs. With this the surah's long telling of Musa's life reaches its Book, and 28:44 turns to the Prophet ﷺ, where its own reflection takes over. What follows stays inside the sentence: when the Book came, what it was, whom it was for, and what was hoped from it.",
+            "bn": "ইবন কাসীর আয়াতটিকে প্রথমেই শোনেন এক নিয়ামতের বিবরণ হিসেবে। তিনি বলেন, আল্লাহ এখানে জানাচ্ছেন সেই অনুগ্রহের কথা, যা তিনি করেছেন তাঁর বান্দা ও রাসূল মূসা (আঃ)-এর উপর, যাঁর সঙ্গে তিনি কথা বলেছিলেন: ফেরাউন ও তার পারিষদদের ধ্বংস করার পর তাওরাত নাযিল। এর মধ্য দিয়ে মূসা (আঃ)-এর জীবনের দীর্ঘ কাহিনি এসে পৌঁছায় তাঁর কিতাবে। এরপর ২৮:৪৪ নবী ﷺ-এর দিকে ফেরে, সে কথা ওই আয়াতের আলোচনায় আছে। এ আলোচনা থাকবে এই বাক্যের ভেতরেই: কিতাব কখন এল, কী ছিল, কার জন্য ছিল, আর তা থেকে কী আশা করা হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Book and Two Answers",
+          "bn": "কিতাব নিয়ে দুই উত্তর"
+        },
+        "p": [
+          {
+            "en": "Which Book is this? At-Tabari, as-Sa'di and al-Muyassar all say the Torah. Al-Qurtubi gives the same answer and credits it to Qatada. He then relays a remark from Yahya ibn Sallam: the Torah was the first book in which obligations, limits and rulings were sent down. Only al-Qurtubi has this among the commentaries read here, and he adds no evidence. On that report, what came after the ruin of those nations was more than a warning; it held duties to live by.",
+            "bn": "এ কোন কিতাব? তাবারী, সা'দী ও মুয়াসসার সবাই বলেন, তাওরাত। কুরতুবীও একই উত্তর দেন, আর কথাটি কাতাদার নামে উল্লেখ করেন। এরপর তিনি ইয়াহইয়া ইবন সাল্লামের একটি মন্তব্য আনেন: তাওরাতই প্রথম কিতাব, যাতে ফরজ, সীমারেখা ও বিধান নাযিল হয়েছে। এখানে দেখা তাফসীরগুলোর মধ্যে কথাটি শুধু কুরতুবীতেই আছে, আর তিনি এর পক্ষে কোনো দলিল যোগ করেননি। এ বর্ণনা ধরলে, ওই জাতিগুলোর ধ্বংসের পর যা এল তা কেবল সতর্কবাণী ছিল না, তাতে ছিল মেনে চলার মতো দায়িত্বও।"
+          },
+          {
+            "en": "Al-Qurtubi also records, under it is said, a different view of the Book in this verse. It comes from Ibn 'Abbas (RA), and it looks away from the Torah to part of what was sent down to Muhammad ﷺ. Al-Qurtubi adds that Ibn 'Abbas related it from the Prophet ﷺ as well, but he names no collection for that and gives no grading, so its wording is not repeated here. The other commentaries read for this verse do not mention it. What follows keeps to the reading they give, the Torah, without closing the question al-Qurtubi left open.",
+            "bn": "কুরতুবী 'বলা হয়' কথাটি দিয়ে এ আয়াতের কিতাব সম্পর্কে আরেকটি মতও উল্লেখ করেন। মতটি ইবন আব্বাস (রাঃ)-এর। সেখানে দৃষ্টি তাওরাত থেকে সরে যায় মুহাম্মাদ ﷺ-এর উপর যা নাযিল হয়েছে তার একটি অংশের দিকে। কুরতুবী আরও বলেন, ইবন আব্বাস (রাঃ) কথাটি নবী ﷺ থেকেও বর্ণনা করেছেন। তবে তিনি কোনো হাদীসগ্রন্থের নাম দেননি, মানও জানাননি, তাই এর ভাষা এখানে তুলে ধরা হলো না। এ আয়াতের জন্য দেখা অন্য তাফসীরগুলোতে মতটির উল্লেখ নেই। সামনের আলোচনা চলবে তাদের দেওয়া ব্যাখ্যা, অর্থাৎ তাওরাত ধরে। কুরতুবী যে প্রশ্ন খোলা রেখেছেন, তা খোলাই থাকছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Generations Had Gone?",
+          "bn": "কোন প্রজন্মগুলো গত হয়েছিল?"
+        },
+        "p": [
+          {
+            "en": "Min ba'di ma ahlakna l-quruna l-ula: after We had destroyed the former generations. At-Tabari explains them as the nations before Musa (AS), such as the people of Nuh (AS), 'Ad, Thamud, the people of Lut (AS) and the people of Madyan, and al-Muyassar repeats his list. Al-Baghawi names the people of Nuh (AS), 'Ad, Thamud and others who came before Musa. Ma'arif al-Qur'an, commenting on 28:43 to 28:45 together, names the peoples of Nuh, Hud, Salih and Lut (AS), and gives the cause: they denied the truth. Al-Qurtubi's first answer is the same kind, the people of Nuh (AS), 'Ad and Thamud.",
+            "bn": "মিন বা'দি মা আহলাকনাল কুরূনাল ঊলা: আগের প্রজন্মগুলোকে ধ্বংস করার পর। তাবারীর ব্যাখ্যায় এরা মূসা (আঃ)-এর আগের জাতিগুলো, যেমন নূহ (আঃ)-এর কওম, আদ, সামূদ, লূত (আঃ)-এর কওম আর মাদইয়ানবাসী। মুয়াসসারও এই তালিকাই দেয়। বাগাভী বলেন নূহ (আঃ)-এর কওম, আদ, সামূদ এবং মূসা (আঃ)-এর আগের অন্যদের কথা। মাআরিফুল কুরআন ২৮:৪৩ থেকে ২৮:৪৫ আয়াতের একত্র আলোচনায় নাম নেয় নূহ, হূদ, সালিহ ও লূত (আঃ)-এর কওমের, আর কারণটাও বলে: তারা সত্যকে অস্বীকার করেছিল। কুরতুবীর প্রথম উত্তরও এ ধরনেরই: নূহ (আঃ)-এর কওম, আদ ও সামূদ।"
+          },
+          {
+            "en": "Then al-Qurtubi adds, again under it is said: after We drowned Pharaoh and his people and made the earth swallow Qarun. As-Sa'di also brings Pharaoh in. For him the former generations are those whose line of general destruction ended with Pharaoh and his soldiers. So the sources differ over how far the phrase reaches: only to peoples older than Musa (AS), or also to the king he faced. As-Sa'di's wording takes in both. Al-Qurtubi sets the two side by side and does not say which he prefers.",
+            "bn": "এরপর কুরতুবী আবার 'বলা হয়' দিয়ে যোগ করেন: ফেরাউন ও তার কওমকে ডুবিয়ে দেওয়ার পর, আর কারূনকে মাটিতে ধসিয়ে দেওয়ার পর। সা'দীও ফেরাউনকে এর ভেতরে আনেন। তাঁর কাছে আগের প্রজন্ম মানে তারা, যাদের ব্যাপক ধ্বংসের ধারা শেষ হয়েছে ফেরাউন ও তার বাহিনীতে এসে। কথাটির সীমা কতদূর, তা নিয়ে তাই সূত্রগুলো এক নয়। শুধু মূসা (আঃ)-এর চেয়ে পুরোনো জাতিগুলো, নাকি তিনি যে বাদশাহর মুখোমুখি হয়েছিলেন সেও? সা'দীর কথার ভেতরে দুটোই পড়ে। কুরতুবী দুই মত পাশাপাশি রাখেন, কোনটি তাঁর পছন্দ তা বলেন না।"
+          },
+          {
+            "en": "The phrase al-qurun al-ula, the former generations, occurs in one other verse of the Qur'an, and there Pharaoh is the one who says it. In 20:51 he asks Musa (AS): then what is the case of the former generations? The reflection on that verse weighs what he meant. Here Allah uses the same words in a sentence about what He gave to that same messenger. The link is our own observation; none of the commentaries read here makes it.",
+            "bn": "আল-কুরূনুল ঊলা, আগের প্রজন্মগুলো, এ কথাটি কুরআনে আর একটিমাত্র আয়াতে আছে, আর সেখানে তা ফেরাউনের মুখে। ২০:৫১ আয়াতে সে মূসা (আঃ)-কে জিজ্ঞেস করে: তাহলে আগের প্রজন্মগুলোর অবস্থা কী? সে কী বোঝাতে চেয়েছিল, ওই আয়াতের আলোচনায় তা দেখা হয়েছে। এখানে আল্লাহ একই শব্দ ব্যবহার করেছেন সেই একই রাসূলকে কী দিয়েছেন তা জানানোর বাক্যে। যোগসূত্রটি আমাদের নিজেদের পর্যবেক্ষণ, এখানে দেখা কোনো তাফসীর এটি টানে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Abu Sa'id Drew From It",
+          "bn": "আবু সাঈদ যা বুঝেছিলেন"
+        },
+        "p": [
+          {
+            "en": "Destruction first, then the Book: a Companion took that order as a marker in history. At-Tabari relays, through Abu Nadra, a saying of Abu Sa'id al-Khudri (RA). Once the Torah had been sent down upon the earth, he said, Allah did not destroy a people by a punishment from the sky or from the earth, apart from one town whose people were transformed. For evidence he recited this verse. The Qur'an tells of such a town in 7:163 to 7:166, and the reflections there treat it with care. His exception is a single town and nothing wider.",
+            "bn": "আগে ধ্বংস, তারপর কিতাব। একজন সাহাবী এই ক্রমকে দেখেছেন ইতিহাসের একটি চিহ্ন হিসেবে। তাবারী আবু নাদরার সূত্রে আবু সাঈদ খুদরী (রাঃ)-এর একটি কথা আনেন। তিনি বলেন, পৃথিবীর বুকে তাওরাত নাযিল হওয়ার পর আল্লাহ আকাশ বা জমিনের কোনো আযাব দিয়ে আর কোনো জাতিকে ধ্বংস করেননি, শুধু একটি জনপদ ছাড়া, যার লোকদের রূপ বদলে দেওয়া হয়েছিল। দলিল হিসেবে তিনি এ আয়াতটিই পড়েন। এমন এক জনপদের কথা কুরআনে আছে ৭:১৬৩ থেকে ৭:১৬৬ আয়াতে, সেখানকার আলোচনায় বিষয়টি সাবধানে দেখা হয়েছে। তাঁর ব্যতিক্রম একটিমাত্র জনপদ, এর বাইরে আর কিছু নয়।"
+          },
+          {
+            "en": "Is the saying his own, or the Prophet's ﷺ? At-Tabari's chain stops at Abu Sa'id (RA). Ibn Kathir notes that al-Bazzar recorded it both ways, once stopping at Abu Sa'id and once, in a different wording, raised to the Prophet ﷺ. Al-Qurtubi gives a raised wording from him without a chain. Neither of them grades it, so the raised version is only mentioned here, and the saying is taken as at-Tabari has it: a Companion's understanding of the verse. The commentaries read here attach no other hadith to these words about the destroyed generations, and no occasion of revelation.",
+            "bn": "কথাটি কি তাঁর নিজের, নাকি নবী ﷺ-এর? তাবারীর সনদ আবু সাঈদ (রাঃ)-এ এসে থেমেছে। ইবন কাসীর জানান, বাযযার এটি দুভাবেই লিখেছেন, একবার আবু সাঈদ (রাঃ)-এর কথা হিসেবে, আরেকবার ভিন্ন ভাষায় নবী ﷺ-এর কথা হিসেবে। কুরতুবীও আবু সাঈদ (রাঃ)-এর বরাতে নবী ﷺ-এর কথা হিসেবে একটি বর্ণনা দেন, তবে সনদ ছাড়া। দুজনের কেউই এর মান বলেননি। তাই নবী ﷺ পর্যন্ত পৌঁছানো বর্ণনাটির শুধু উল্লেখই থাকল, আর কথাটি নেওয়া হলো তাবারী যেভাবে এনেছেন সেভাবে: আয়াতটি সম্পর্কে একজন সাহাবীর বুঝ। ধ্বংস হওয়া প্রজন্মের এ কথাগুলোর সঙ্গে এখানে দেখা তাফসীরগুলো আর কোনো হাদীস যুক্ত করেনি, নাযিলের কোনো প্রেক্ষাপটও দেয়নি।"
+          },
+          {
+            "en": "Ibn Kathir and as-Sa'di draw the same conclusion. After the Torah came down, Ibn Kathir says, Allah did not punish a nation with a punishment that took in all of it; as-Sa'di calls the verse a proof that general destruction then ceased. Both go on to mention the fighting that was prescribed for believers, and the reflection on 23:45 reports that reading. That general destruction ceased is their inference. It tells no one why a flood or an earthquake strikes a place today, it lets no one judge the victims, and it permits harm to nobody.",
+            "bn": "ইবন কাসীর ও সা'দী একই সিদ্ধান্তে পৌঁছান। ইবন কাসীর বলেন, তাওরাত নাযিলের পর আল্লাহ আর কোনো জাতিকে এমন আযাব দেননি যা গোটা জাতিকে ঘিরে ফেলে। সা'দী আয়াতটিকে বলেন এর দলিল যে, ব্যাপক ধ্বংস এরপর থেমে গেছে। দুজনেই এরপর মুমিনদের জন্য বিধান হওয়া লড়াইয়ের কথা তোলেন, আর ২৩:৪৫ আয়াতের আলোচনায় সে ব্যাখ্যার কথা আছে। ব্যাপক ধ্বংস থেমে যাওয়ার কথাটি তাঁদের নিজেদের সিদ্ধান্ত। আজ কোথাও বন্যা বা ভূমিকম্প কেন হলো, এ থেকে কেউ তা জানতে পারে না। যারা বিপদে পড়েছে, তাদের বিচার করার অধিকারও এটি কাউকে দেয় না, কারও ক্ষতি করার অনুমতিও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Something to See By",
+          "bn": "যা দিয়ে দেখা যায়"
+        },
+        "p": [
+          {
+            "en": "The first thing the Book is called is basa'ir, the plural of basira. Ma'arif al-Qur'an gives the word's literal sense as insight and discernment, and says that here it means a light Allah places in people's hearts, by which they find the truth and tell right from wrong; it credits Mazhari for this. At-Tabari also says light, but he places it in what was given: a light for the Children of Israel in whatever they needed of the matter of their religion.",
+            "bn": "কিতাবটির প্রথম পরিচয় বাসাইর, যা বাসীরা শব্দের বহুবচন। মাআরিফুল কুরআন এর আভিধানিক অর্থ বলে অন্তর্দৃষ্টি ও বিচারবোধ। এরপর বলে, এখানে উদ্দেশ্য সেই আলো, যা আল্লাহ মানুষের অন্তরে দেন, যা দিয়ে তারা সত্য খুঁজে পায় আর ঠিক-ভুল আলাদা করে। কথাটি সেখানে মাযহারীর বরাতে আছে। তাবারীও আলোর কথা বলেন, তবে তিনি আলোটা দেখেন যা দেওয়া হয়েছে তার মধ্যে: দ্বীনের ব্যাপারে বনী ইসরাঈলের যা কিছু দরকার, তাতে তাদের জন্য আলো।"
+          },
+          {
+            "en": "The others explain the word by what people do with it. Al-Baghawi: so that they may see by that Book and be guided by it. Al-Qurtubi: so that they may gain insight. Ibn Kathir names what is left behind, blindness and error. As-Sa'di and al-Muyassar are the most practical: by it people see what benefits them and what harms them. Set after a clause about nations that perished, that last gloss carries weight. What helps and what harms is exactly what a person needs to see in time. The reflections on 6:104 and 45:20 open the word further.",
+            "bn": "অন্যরা শব্দটি বোঝান মানুষ এ দিয়ে কী করে তা দেখিয়ে। বাগাভী বলেন, যাতে তারা সেই কিতাব দিয়ে দেখে আর তা থেকে পথ পায়। কুরতুবী বলেন, যাতে তারা অন্তর্দৃষ্টি লাভ করে। ইবন কাসীর বলেন কী পেছনে পড়ে থাকে: অন্ধত্ব আর ভ্রান্তি। সবচেয়ে হাতে-কলমে কথাটা সা'দী ও মুয়াসসারের: এ দিয়ে মানুষ দেখে কিসে তাদের উপকার আর কিসে ক্ষতি। ধ্বংস হয়ে যাওয়া জাতির কথার ঠিক পরে বলে এ ব্যাখ্যার ওজন বেড়ে যায়। কিসে ভালো আর কিসে মন্দ, মানুষের তো সময় থাকতে এটাই দেখা দরকার। ৬:১০৪ ও ৪৫:২০ আয়াতের আলোচনায় শব্দটি আরও খোলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which People Were to See?",
+          "bn": "দেখার কথা কোন মানুষের?"
+        },
+        "p": [
+          {
+            "en": "The insights are li-n-nas, for people. Which people? At-Tabari and al-Muyassar say the Children of Israel. Ibn Kathir and as-Sa'di keep the verse's own word, people, and name no group. Ma'arif al-Qur'an sets out both possibilities. If the people of Musa (AS) are meant, it says, the meaning is quite clear, since the Torah was for them a book of wisdom. If all people are meant, the community of Muhammad ﷺ among them, then a question follows about how later readers stand towards an earlier scripture, and it discusses that at some length.",
+            "bn": "অন্তর্দৃষ্টিগুলো লিন্নাস, মানুষের জন্য। কোন মানুষ? তাবারী ও মুয়াসসার বলেন, বনী ইসরাঈল। ইবন কাসীর ও সা'দী আয়াতের নিজের শব্দটিই রাখেন, মানুষ, কোনো দলের নাম করেন না। মাআরিফুল কুরআন দুই সম্ভাবনাই সামনে রাখে। মূসা (আঃ)-এর কওম উদ্দেশ্য হলে অর্থ একেবারে পরিষ্কার, কারণ তাওরাত তাদের জন্য ছিল হিকমতের কিতাব। আর সব মানুষ উদ্দেশ্য হলে, যাদের মধ্যে মুহাম্মাদ ﷺ-এর উম্মতও আছে, প্রশ্ন ওঠে আগের কিতাবের সঙ্গে পরের পাঠকদের সম্পর্ক কী হবে। সেখানে এ নিয়ে বেশ লম্বা আলোচনা আছে।"
+          },
+          {
+            "en": "This sentence can be read without settling that discussion. What it does itself is honour a Book. Allah says We gave it, and calls it insight, guidance and mercy. The surah keeps that tone. In 28:48 it is held against the objectors that what Musa (AS) was given had already been disbelieved. A reader who loves the Qur'an finds no room here for mocking the Torah or the people to whom it was given.",
+            "bn": "সে আলোচনার মীমাংসা না করেও এই বাক্য পড়া যায়। বাক্যটি নিজে যা করে তা হলো একটি কিতাবকে সম্মান দেওয়া। আল্লাহ বলেন, আমি দিয়েছি, আর তাকে বলেন অন্তর্দৃষ্টি, হিদায়াত ও রহমত। সূরার সুরও এরপর একই থাকে। ২৮:৪৮ আয়াতে আপত্তিকারীদের বিপক্ষে এ কথাই তোলা হয় যে, মূসা (আঃ)-কে যা দেওয়া হয়েছিল তা আগেই অস্বীকার করা হয়েছে। কুরআনকে যে ভালোবাসে, তাওরাতকে বা যাদের তা দেওয়া হয়েছিল তাদের বিদ্রূপ করার কোনো জায়গা সে এখানে পায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guidance Taken Up, Mercy Received",
+          "bn": "হিদায়াত মানলে রহমত মেলে"
+        },
+        "p": [
+          {
+            "en": "Two more names follow: wa-hudan wa-rahma, and guidance and mercy. At-Tabari reads guidance as a making plain for the Children of Israel, and mercy as belonging to whoever among them acted by the Book. Al-Muyassar ties mercy to acting in the same way. Al-Baghawi and al-Qurtubi divide it differently: guidance out of error for whoever acted by it, mercy for whoever believed in it. Ibn Kathir has guidance to the truth, and mercy in the sense of direction towards righteous deeds. Each of them ties something in the gift to believing or to acting.",
+            "bn": "এরপর আরও দুটি পরিচয়: ওয়া হুদাওঁ ওয়া রাহমাহ, হিদায়াত ও রহমত। তাবারী হিদায়াতকে পড়েন বনী ইসরাঈলের জন্য স্পষ্ট বর্ণনা হিসেবে, আর রহমত তাদের মধ্যে যে কিতাব অনুযায়ী আমল করেছে তার জন্য। মুয়াসসারও রহমতকে একইভাবে আমলের সঙ্গে বাঁধে। বাগাভী ও কুরতুবী ভাগটা অন্যভাবে করেন: যে আমল করেছে তার জন্য ভ্রান্তি থেকে বের হওয়ার হিদায়াত, আর যে ঈমান এনেছে তার জন্য রহমত। ইবন কাসীরের কাছে হিদায়াত মানে সত্যের দিকে পথ, আর রহমত মানে নেক আমলের দিকে পথ দেখানো। প্রত্যেকেই এই দানের কোনো না কোনো দিককে ঈমান বা আমলের সঙ্গে বেঁধেছেন।"
+          },
+          {
+            "en": "As-Sa'di explains how one Book can do such different work. Through its insights the proof is established against the one who disobeys, and the believer benefits from it, so that for him it becomes a mercy and a guidance to the straight path. That, he says, is why the verse goes on to guidance and mercy. The same pair is used of the Torah in 6:154, with the detail of every thing beside it, and of the writing on the tablets in 7:154.",
+            "bn": "একই কিতাব কীভাবে এত আলাদা কাজ করে, সা'দী তা বুঝিয়ে দেন। এর অন্তর্দৃষ্টি দিয়ে অবাধ্য ব্যক্তির বিরুদ্ধে প্রমাণ দাঁড়িয়ে যায়। আর মুমিন তা থেকে উপকার নেয়, ফলে তার জন্য এটি রহমত হয়ে ওঠে, সরল পথের হিদায়াত হয়ে ওঠে। তিনি বলেন, এ জন্যই আয়াতে এরপর হিদায়াত ও রহমতের কথা এসেছে। ৬:১৫৪ আয়াতে তাওরাতের জন্য এই জোড়া শব্দই আছে, সঙ্গে আছে সবকিছুর বিস্তারিত বিবরণ। ৭:১৫৪ আয়াতে ফলকের লেখা সম্পর্কেও তা-ই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Remember the Gift, or Its Warnings",
+          "bn": "নিয়ামত স্মরণ, নাকি উপদেশ"
+        },
+        "p": [
+          {
+            "en": "La'allahum yatadhakkarun: that they might remember. Remember what? At-Tabari says the favours Allah had shown them by this, so that they would thank Him for them and not be ungrateful, and al-Muyassar says the same. Al-Qurtubi also begins from the favour: they would call it to mind, hold firm in their faith in this world, and trust in their reward in the next. Al-Baghawi points instead to the contents, the admonitions and insights the Book holds. Ibn Kathir says people would be reminded by it and find guidance through it.",
+            "bn": "লাআল্লাহুম ইয়াতাযাক্কারূন: যাতে তারা স্মরণ করে। কী স্মরণ করবে? তাবারী বলেন, এর মাধ্যমে আল্লাহ তাদের যে নিয়ামত দিয়েছেন তা, যাতে তারা শুকরিয়া আদায় করে, অকৃতজ্ঞ না হয়। মুয়াসসারও তা-ই বলে। কুরতুবীও শুরু করেন নিয়ামত থেকে: তারা তা মনে করবে, দুনিয়ায় ঈমানের উপর অটল থাকবে, আর আখিরাতের প্রতিদানের উপর ভরসা রাখবে। বাগাভীর নজর বরং ভেতরের কথাগুলোর দিকে, কিতাবে যেসব উপদেশ ও অন্তর্দৃষ্টি আছে। ইবন কাসীর বলেন, মানুষ এর দ্বারা স্মরণ করবে আর এর মাধ্যমে পথ পাবে।"
+          },
+          {
+            "en": "To remember the Giver leads to thanks; to remember what was said leads to taking heed. The commentators do not argue the point among themselves. The surah closes two more verses nearby with these very words, 28:46 about the warning brought to a people to whom no warner had come before, and 28:51 about the word sent to them part after part. The reflections on those verses follow what remembering meant there.",
+            "bn": "দাতাকে মনে রাখলে শুকরিয়া আসে। তিনি যা বলেছেন তা মনে রাখলে উপদেশ নেওয়া হয়। তাফসীরকারেরা এ নিয়ে একে অন্যের সঙ্গে তর্ক করেন না। কাছেই আরও দুটি আয়াত সূরাটি ঠিক এ কথা দিয়েই শেষ করেছে। ২৮:৪৬ আয়াতে আগে কোনো সতর্ককারী পায়নি এমন এক জাতির কাছে সতর্কবাণী আসার কথা। ২৮:৫১ আয়াতে তাদের কাছে একের পর এক বাণী পৌঁছানোর কথা। সেখানে স্মরণ করার মানে কী, তা ওই আয়াতগুলোর আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading Before the Loss",
+          "bn": "ক্ষতির আগেই পড়া"
+        },
+        "p": [
+          {
+            "en": "The verse mentions peoples whom Allah judged, and then a Book He gave. It licenses nothing against any living person, nation or religious community, and it does not ask us to work out who today resembles those generations. Where the commentators give names, they are names of peoples long gone. The clause about destruction sets a time; the verse then moves on to what was given and why, and a reader can move with it.",
+            "bn": "আয়াতটি এমন জাতিগুলোর কথা বলে যাদের বিচার আল্লাহ করেছেন, তারপর বলে তাঁর দেওয়া এক কিতাবের কথা। জীবিত কোনো মানুষ, জাতি বা ধর্মীয় সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। আজ কারা ওই প্রজন্মগুলোর মতো, তা খুঁজে বের করতেও আমাদের বলে না। তাফসীরকারেরা যেখানে নাম নেন, সেগুলো বহু আগে গত হওয়া জাতির নাম। ধ্বংসের কথাটি একটা সময় জানিয়ে দেয়। এরপর আয়াত এগিয়ে যায় কী দেওয়া হলো আর কেন, সেদিকে। পাঠকও তার সঙ্গে এগিয়ে যেতে পারে।"
+          },
+          {
+            "en": "There are two ways to learn that a road is dangerous. One is to reach its end. The other is to be told, and to believe the One who tells you. I have been given a Book that 45:20 describes with the same three words: insight, guidance and mercy. If I feel lost today, I can still open it: guidance is for someone looking for the way. What did today's page let me see? What did I do because of it? Did I thank Allah for having said it to me? One verse, read slowly and acted on before the day ends, is a fair place to start.",
+            "bn": "কোনো পথ বিপজ্জনক, এ কথা দুভাবে জানা যায়। এক, পথের শেষ মাথায় গিয়ে। দুই, কেউ বলে দিলে, আর যিনি বলছেন তাঁকে বিশ্বাস করলে। আমাকেও একটি কিতাব দেওয়া হয়েছে, ৪৫:২০ আয়াত যার পরিচয় দেয় এই তিনটি শব্দেই: অন্তর্দৃষ্টি, হিদায়াত ও রহমত। আজ যদি নিজেকে পথহারা মনে হয়, তবু আমি তা খুলতে পারি: হিদায়াত তো তার জন্যই, যে পথ খুঁজছে। আজকের পাতাটা আমাকে কী দেখাল? সে কারণে আমি কী করলাম? কথাটা আমাকে বলার জন্য আল্লাহর শুকরিয়া আদায় করেছি কি? একটি আয়াত ধীরে পড়া, আর দিন ফুরানোর আগে তা মেনে একটা কাজ করা, শুরু করার জন্য এটুকু মন্দ নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "28:44": {
     "sections": [
       {
