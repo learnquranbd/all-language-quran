@@ -15295,6 +15295,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:131": {
+    "sections": [
+      {
+        "h": {
+          "en": "Why the Messengers Came First",
+          "bn": "রাসূল কেন আগে এলেন"
+        },
+        "p": [
+          {
+            "en": "Dhalika an lam yakun rabbuka muhlika l-qura bi-zulmin wa-ahluha ghafilun: that is because your Lord would not destroy the towns with zulm, wrong, while their people were unaware. The ten Arabic words are a reason, and what they explain stands in 6:130, where jinn and mankind are asked whether messengers came to them, reciting Allah's verses and warning them of that Day. At-Tabari supplies the link: We sent the messengers for this reason, that your Lord was not one to destroy the towns with zulm.",
+            "bn": "যালিকা আল-লাম ইয়াকুর রাব্বুকা মুহলিকাল কুরা বিজুলমিওঁ ওয়া আহলুহা গাফিলূন: তা এ জন্য যে, আপনার রব জুলুমের সঙ্গে কোনো জনপদ ধ্বংস করার নন, যখন তার বাসিন্দারা বেখবর। আরবি দশটি শব্দে একটি কারণ বলা হয়েছে। কীসের কারণ, তা আছে ৬:১৩০ আয়াতে। সেখানে জিন আর মানুষকে জিজ্ঞেস করা হয়, আল্লাহর আয়াত শোনাতে আর ওই দিনের ব্যাপারে সতর্ক করতে তাদের কাছে কি রাসূল আসেননি? মাঝের যোগসূত্রটা তাবারী ধরিয়ে দেন: রাসূল পাঠানো হয়েছে এ কারণেই যে, আপনার রব জুলুমের সঙ্গে জনপদ ধ্বংস করার নন।"
+          },
+          {
+            "en": "None of the commentaries read here gives the verse an occasion of revelation, and none attaches a hadith to it. What does surround it, as this article observes, is the phrase your Lord. In 6:132 your Lord is not unaware of what they do, and in 6:133 your Lord is the Free of need, the possessor of mercy. So the reason given here also describes Him. Ma'arif al-Qur'an says that sending messengers to humans and jinn rests on the dictate of Allah's justice and mercy, for He does not punish a people until they have been awakened through the messengers.",
+            "bn": "এখানে পড়া কোনো তাফসীর আয়াতটি নাযিলের বিশেষ উপলক্ষ বলে না, কোনো হাদীসও এর সঙ্গে জুড়ে দেয় না। এ লেখার নিজের পর্যবেক্ষণ শুধু এটুকু: এর চারপাশে বারবার ফিরে আসে ‘আপনার রব’ কথাটা। ৬:১৩২ আয়াতে আপনার রব তাদের কাজ সম্পর্কে বেখবর নন। ৬:১৩৩ আয়াতে আপনার রব অভাবমুক্ত, দয়ার মালিক। কাজেই এখানে যে কারণ বলা হলো, তাতে তাঁর পরিচয়ও আছে। মাআরিফুল কুরআন বলে, মানুষ ও জিনের কাছে রাসূল পাঠানোর ভিত্তি আল্লাহর ইনসাফ আর রহমত। রাসূলদের মাধ্যমে জাগিয়ে না দিয়ে তিনি কোনো জাতিকে শাস্তি দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Theirs, or a Wrong to Them",
+          "bn": "জুলুম তাদের, নাকি তাদের উপর"
+        },
+        "p": [
+          {
+            "en": "The word that divides the readers is bi-zulm. Whose wrong is it? At-Tabari says the phrase can be taken in two ways. In the first, the wrong is the people's own: the shirk of those among them who associated others with Allah and the disbelief of those who disbelieved, as Luqman said in 31:13 that shirk is a tremendous wrong. Even so, Allah did not hurry the punishment upon them until He had sent messengers to alert them to His proofs and warn them of the Day they return to Him.",
+            "bn": "ব্যাখ্যা দুই দিকে গেছে একটি শব্দকে ঘিরে: বিজুলম। জুলুমটা কার? তাবারী বলেন, কথাটা দুভাবে নেওয়া যায়। প্রথমটিতে জুলুম ওই লোকদেরই: তাদের মধ্যে যারা শিরক করেছে তাদের শিরক, যারা কুফরি করেছে তাদের কুফরি। ৩১:১৩ আয়াতে লুকমান যেমন বলেছেন, শিরক বিরাট জুলুম। তবু আল্লাহ তাড়াহুড়া করে শাস্তি দেননি। আগে রাসূল পাঠিয়েছেন, যাঁরা তাদের সামনে আল্লাহর প্রমাণগুলো তুলে ধরবেন আর তাঁর কাছে ফেরার দিন সম্পর্কে সতর্ক করবেন।"
+          },
+          {
+            "en": "On this reading the last word of the verse carries the weight. Allah was not one to take them unawares, at-Tabari writes, so that they could say no bearer of good news and no warner came to us, the plea of 5:19. Al-Qurtubi opens with the same sense, for their wrong, meaning their shirk, before messengers were sent to them. Al-Baghawi also opens with shirk, and relays from al-Kalbi a wider form: He did not destroy them for their sins before the messengers came to them.",
+            "bn": "এ ব্যাখ্যায় আয়াতের শেষ শব্দটাই আসল ভার বয়। তাবারী লেখেন, আল্লাহ তাদের অসতর্ক অবস্থায় ধরার নন। তেমন হলে তারা ৫:১৯ আয়াতের ওই কথাটা বলতে পারত: আমাদের কাছে কোনো সুসংবাদদাতা আসেননি, কোনো সতর্ককারীও না। কুরতুবীও শুরু করেন এ অর্থ দিয়ে: তাদের কাছে রাসূল পাঠানোর আগে, তাদের জুলুম অর্থাৎ শিরকের কারণে। বাগাভীর প্রথম কথাও শিরক। কালবী থেকে তিনি আরেকটু ব্যাপক একটি কথা আনেন: রাসূল আসার আগে গুনাহের কারণে তিনি তাদের ধ্বংস করেননি।"
+          },
+          {
+            "en": "In the second reading the wrong is what such a destruction would have been. He would not have destroyed them without alerting and reminding them through messengers, signs and lessons, and so have wronged them by it, for Allah is no wronger of His servants. At-Tabari sets this view out without naming who held it, and al-Baghawi brings it in with the words it is said. On this view zulm is not the people's crime. It is what the verse denies of Allah.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় জুলুম হলো খোদ ওই রকম ধ্বংস। রাসূল, নিদর্শন আর শিক্ষণীয় ঘটনা দিয়ে সজাগ না করে, মনে করিয়ে না দিয়ে তিনি তাদের ধ্বংস করতেন না, কারণ তাতে তাদের উপর জুলুম হতো। আর আল্লাহ তাঁর বান্দাদের উপর জুলুম করেন না। এ মত কার, তাবারী তা বলেন না। বাগাভী মতটি আনেন ‘বলা হয়েছে’ কথাটি দিয়ে। এ মতে জুলুম মানে ওই লোকদের অপরাধ নয়। আয়াতটি আল্লাহর বেলায় যা নাকচ করছে, জুলুম সেটাই।"
+          },
+          {
+            "en": "At-Tabari prefers the first, and he argues from position. The verse comes straight after the question did messengers not come to you, so its point, he says, is that Allah does not destroy towns for their shirk without first reminding them. Ibn Kathir reports both views and at-Tabari's preference, says there is no doubt that the first is stronger, and adds, and Allah knows best. The two readings part over one word, and they share the conclusion that ruin does not come before the reminder.",
+            "bn": "তাবারীর পছন্দ প্রথমটি, আর তাঁর যুক্তি আয়াতের অবস্থান থেকে। ঠিক আগেই প্রশ্ন ছিল, তোমাদের কাছে কি রাসূল আসেননি? তাই তাঁর মতে কথাটা হলো, আগে মনে করিয়ে না দিয়ে আল্লাহ শিরকের কারণে জনপদ ধ্বংস করেন না। ইবন কাসীর দুটি মতই আনেন, তাবারীর পছন্দের কথাও জানান। তিনি বলেন, প্রথমটি যে বেশি শক্তিশালী তাতে সন্দেহ নেই, তারপর যোগ করেন: আল্লাহই ভালো জানেন। মতভেদ একটি শব্দ নিয়ে। মূল কথায় দুই পক্ষ এক: মনে করিয়ে দেওয়ার আগে ধ্বংস আসে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Qurtubi Adds, Al-Baghawi Explains",
+          "bn": "কুরতুবীর সংযোজন, বাগাভীর ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi carries one more reading of the wrong, without naming who held it. It is said, he writes, that the meaning is: I would not destroy the towns for the shirk of those among them who associated. He likens it to the words no bearer of burdens bears another's burden, which this surah reaches in 6:164. Heard this way, and the inference is this article's own, the verse also looks after someone who lives beside the guilty and had no share in what they did.",
+            "bn": "জুলুম নিয়ে কুরতুবী আরও একটি ব্যাখ্যা আনেন, তবে মতটি কার তা বলেন না। তিনি লেখেন, বলা হয়েছে, অর্থটা এমন: জনপদের কিছু লোক শিরক করেছে বলে আমি গোটা জনপদ ধ্বংস করি না। তিনি একে মেলান ‘কোনো বোঝা বহনকারী অন্যের বোঝা বইবে না’ কথাটির সঙ্গে, যা এ সূরাতেই আছে ৬:১৬৪ আয়াতে। এভাবে পড়লে আয়াতটি আরেকজনেরও খেয়াল রাখে, যদিও এ অনুমান এ লেখার নিজের। অপরাধীদের পাশে থেকেও যে তাদের কাজে শরিক ছিল না, এ তারও কথা।"
+          },
+          {
+            "en": "Straight after it his text has another sentence. Had Allah destroyed them before sending the messengers, He may do what He wills; and al-Qurtubi recalls the words of 'Isa (AS) in 5:118, if You punish them, they are Your servants. The view relayed by at-Tabari and al-Baghawi is worded differently: to destroy them without a reminder would have been to wrong them, and at-Tabari's text adds that Allah is no wronger of His servants. None of the three weighs one wording against the other here. Both are set down as they stand, and this article adds no view of its own.",
+            "bn": "এর ঠিক পরেই তাঁর লেখায় আরেকটি বাক্য আছে। রাসূল পাঠানোর আগেই যদি আল্লাহ তাদের ধ্বংস করতেন, তবে তিনি যা ইচ্ছা তা-ই করতে পারেন। এখানে কুরতুবী মনে করিয়ে দেন ৫:১১৮ আয়াতে ঈসা (আঃ)-এর কথা: আপনি তাদের শাস্তি দিলে তারা তো আপনারই বান্দা। তাবারী ও বাগাভীর আনা মতটির ভাষা আলাদা: মনে করিয়ে না দিয়ে ধ্বংস করলে তাদের উপর জুলুম হতো। তাবারীর লেখায় সঙ্গে আছে, আল্লাহ তাঁর বান্দাদের উপর জুলুম করেন না। তিনজনের কেউই এখানে একটি কথাকে অন্যটির সঙ্গে ওজন করে দেখেন না। দুটি কথাই যেমন আছে তেমন রাখা হলো, এ লেখা নিজের কোনো মত যোগ করছে না।"
+          },
+          {
+            "en": "After the second reading, al-Baghawi's text goes on to what Allah has made His settled practice. He takes no one to task until there is a sin, and a person becomes a sinner only when he is commanded and does not comply, or forbidden and does not stop; and that comes after the messengers have warned. First the word reaches a person, then he chooses, then there is guilt, and only after that a consequence.",
+            "bn": "দ্বিতীয় ব্যাখ্যাটির পর বাগাভীর লেখা যায় আল্লাহর নির্ধারিত নিয়মের কথায়। গুনাহ না হওয়া পর্যন্ত তিনি কাউকে ধরেন না। আর মানুষ গুনাহগার হয় তখনই, যখন তাকে হুকুম দেওয়া হলো অথচ সে মানল না, কিংবা নিষেধ করা হলো অথচ সে থামল না। সেটা হয় রাসূলেরা সতর্ক করার পরে। আগে কথাটা মানুষের কাছে পৌঁছায়, তারপর সে বেছে নেয়, তারপর আসে দায়, আর সবশেষে পরিণাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unaware Because Never Told",
+          "bn": "বেখবর, কারণ কেউ বলেনি"
+        },
+        "p": [
+          {
+            "en": "Ghafilun can be a reproach or an excuse, and the setting decides. In 7:179 it names people with hearts, eyes and ears that they do not use. Here al-Baghawi explains it as not yet warned, until We send them messengers to warn them. Ibn Kathir describes the same person from outside, as someone whom no call has reached. The reflection on 12:3 follows the word in this gentler sense, unaware because not yet told. The unaware people of this verse have not turned away from a warning, for none has reached them yet.",
+            "bn": "গাফিলূন শব্দটি কখনো তিরস্কার, কখনো ওজর। কোনটা, তা ঠিক করে আশপাশের কথা। ৭:১৭৯ আয়াতে এটি এমন লোকদের নাম, যাদের অন্তর, চোখ ও কান আছে কিন্তু তারা তা কাজে লাগায় না। এখানে বাগাভী অর্থ করেন, যাদের এখনো সতর্ক করা হয়নি, যতক্ষণ না আমি তাদের কাছে সতর্ককারী রাসূল পাঠাই। ইবন কাসীর একই মানুষের কথা বলেন অন্যভাবে: যার কাছে কোনো দাওয়াত পৌঁছায়নি। ১২:৩ আয়াতের আলোচনায় শব্দটির এই কোমল অর্থই এসেছে, জানানো হয়নি বলে বেখবর। এ আয়াতের বেখবর মানুষেরা কোনো সতর্কবার্তা থেকে মুখ ফেরায়নি, কারণ তা তাদের কাছে তখনো পৌঁছায়ইনি।"
+          },
+          {
+            "en": "One verse later the same root returns. Wa-ma rabbuka bi-ghafilin: and your Lord is not unaware of what they do. Setting the two verses side by side is this article's own step. The people might not have known, but He always knew. His knowledge of their deeds was complete before any messenger set out, and He did not let it stand in for telling them. Al-Qurtubi says as much when he explains 28:59: Allah does not make His knowledge of their condition an argument against them. The reflection on 28:59 brings his words too.",
+            "bn": "ঠিক পরের আয়াতেই একই ধাতুর শব্দ ফিরে আসে। ওয়া মা রাব্বুকা বিগাফিলিন: তারা যা করে, আপনার রব সে সম্পর্কে বেখবর নন। দুটি আয়াতকে এভাবে পাশাপাশি রাখা এ লেখার নিজের কাজ। মানুষ হয়তো জানত না, কিন্তু তিনি সব সময়ই জানতেন। কোনো রাসূল রওনা হওয়ার আগেই তাদের কাজের পুরো খবর তাঁর কাছে ছিল। তবু তিনি জানেন বলে তাদের জানানো বাদ দেননি। ২৮:৫৯ আয়াতের ব্যাখ্যায় কুরতুবী প্রায় এ কথাই বলেন: তাদের অবস্থা সম্পর্কে নিজের জানাকে আল্লাহ তাদের বিরুদ্ধে দলিল বানান না। ২৮:৫৯ আয়াতের আলোচনাতেও তাঁর এ কথা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Town That Was Mending",
+          "bn": "যে জনপদ নিজেকে শুধরাচ্ছিল"
+        },
+        "p": [
+          {
+            "en": "Other verses about towns stand close by. In 26:208 no town was destroyed unless it had warners, and in 28:59 it happened only while the people were wrongdoers; the reflections on those verses take them up. 11:117 is built almost like this verse: your Lord would not destroy the towns with zulm while their people were muslihun, putting things right. What changes most is the description of the people, a comparison that is this article's own. Here they had not yet been told. There they were mending their affairs.",
+            "bn": "জনপদ নিয়ে আরও কয়েকটি আয়াত এর খুব কাছাকাছি। ২৬:২০৮ আয়াত বলে, সতর্ককারী ছিল না এমন কোনো জনপদ ধ্বংস করা হয়নি। ২৮:৫৯ আয়াত বলে, তা হয়েছে কেবল বাসিন্দারা জালিম থাকা অবস্থায়। ওই দুই আয়াতের আলোচনায় এসব কথা বিস্তারিত আছে। ১১:১১৭ আয়াতের গড়ন প্রায় এ আয়াতেরই মতো: আপনার রব জুলুমের সঙ্গে জনপদ ধ্বংস করার নন, যখন তার বাসিন্দারা মুসলিহূন, মানে সংশোধনে লেগে আছে। সবচেয়ে বেশি বদলেছে মানুষগুলোর বর্ণনা। এ তুলনা এ লেখার নিজের। এখানে তাদের তখনো জানানো হয়নি। ওখানে তারা নিজেদের শুধরে নিচ্ছিল।"
+          },
+          {
+            "en": "At 11:117 the commentators meet the same question about zulm. At-Tabari first explains it as the wrong that destroying such people would have been, since they were doing right and obeying their Lord, and then reports the reading shirk as something that has been said. Here he prefers the people's own shirk, and his reason is the verse that comes just before. Al-Baghawi puts shirk first in both places.",
+            "bn": "১১:১১৭ আয়াতেও মুফাসসিররা জুলুম নিয়ে একই প্রশ্নের মুখে পড়েন। সেখানে তাবারী আগে জুলুমের অর্থ করেন ওই লোকদের ধ্বংস করার অন্যায়, কারণ তারা ভালো কাজ করছিল, রবের কথা মানছিল। এরপর জানান, কেউ কেউ এর অর্থ শিরকও বলেছেন। অথচ এখানে তাঁর পছন্দ ওই লোকদের নিজেদের শিরক, আর তাঁর যুক্তি ঠিক আগের আয়াতটি। বাগাভী অবশ্য দুই জায়গাতেই শিরক অর্থটি আগে রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left Without a Verdict",
+          "bn": "রায় না দিয়ে রাখা কথা"
+        },
+        "p": [
+          {
+            "en": "The verse leads to a harder question: what of people whom no message ever reached? The commentaries on this verse say only a little about it. Ibn Kathir writes that Allah left jinn and mankind no excuse by sending messengers and sending down books, so that nobody would be punished for his wrong when no call had reached him. The Muyassar says the same in nearly the same words. Ibn Kathir supports it with 35:24, 16:36, 17:15 and 67:8, where the keepers of the Fire ask each group whether a warner had come.",
+            "bn": "আয়াতটি আরও কঠিন এক প্রশ্নের দিকে নিয়ে যায়। যাদের কাছে কোনো বার্তা কখনো পৌঁছায়ইনি, তাদের কী হবে? এ আয়াতের তাফসীরগুলো এ নিয়ে অল্পই বলে। ইবন কাসীর লেখেন, রাসূল পাঠিয়ে আর কিতাব নাযিল করে আল্লাহ মানুষ ও জিনের ওজরের পথ বন্ধ করেছেন, যাতে দাওয়াত পৌঁছায়নি এমন কেউ নিজের জুলুমের জন্য শাস্তি না পায়। মুয়াসসারও প্রায় একই ভাষায় একই কথা বলে। ইবন কাসীর এর সমর্থনে আনেন ৩৫:২৪, ১৬:৩৬, ১৭:১৫ আর ৬৭:৮ আয়াত। শেষেরটিতে জাহান্নামের প্রহরীরা প্রতিটি দলকে জিজ্ঞেস করে, তাদের কাছে সতর্ককারী এসেছিলেন কি না।"
+          },
+          {
+            "en": "They do not go on to name any people, past or present, as untouched by the call, nor do they say how Allah will deal with each of them. Jurists have discussed the matter at 17:15, and the reflection there sets out their positions. This article adds no verdict. Who has truly heard, and with what understanding, is known to the Lord whom 6:132 calls not unaware. A reader who finds the question heavy can leave it with Him. Setting out the second reading, at-Tabari writes that Allah is no wronger of His servants.",
+            "bn": "এর পরে তাঁরা অতীত বা বর্তমানের কোনো জাতির নাম করে বলেন না যে দাওয়াত তাদের কাছে পৌঁছায়নি। কার সঙ্গে আল্লাহ কী করবেন, তাও বলেন না। ১৭:১৫ আয়াতে ফকীহগণ বিষয়টি নিয়ে আলোচনা করেছেন, সেখানকার আলোচনায় তাঁদের মতগুলো আছে। এ লেখা কোনো রায় যোগ করছে না। কে সত্যিই শুনেছে, কতটা বুঝেছে, তা জানেন সেই রব, ৬:১৩২ আয়াতের ভাষায় যিনি বেখবর নন। প্রশ্নটা যাঁর কাছে ভারী লাগে, তিনি তা আল্লাহর উপর ছেড়ে দিতে পারেন। দ্বিতীয় ব্যাখ্যাটি বলতে গিয়ে তাবারী লেখেন, আল্লাহ তাঁর বান্দাদের উপর জুলুম করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Disaster Explained From Here",
+          "bn": "কোনো দুর্যোগের ব্যাখ্যা নয়"
+        },
+        "p": [
+          {
+            "en": "The verse should be read for what it says and no more. It describes how Allah Himself dealt with towns of the past, to which He Himself had sent messengers. It licenses nothing against any living person or community. Nobody may point to a city, a country or a people and announce that it has been warned and now deserves ruin. Sending the warning was His act and so was the judgement, and neither is handed to us.",
+            "bn": "আয়াতে যতটুকু বলা আছে, ততটুকুই পড়া দরকার, তার বেশি নয়। অতীতের যেসব জনপদে আল্লাহ নিজে রাসূল পাঠিয়েছিলেন, তাদের সঙ্গে তাঁর আচরণ কেমন ছিল, আয়াতটি সে কথাই বলে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই। কোনো শহর, দেশ বা জাতির দিকে আঙুল তুলে কেউ বলতে পারে না যে তাদের সতর্ক করা হয়ে গেছে, এখন ধ্বংসই তাদের পাওনা। সতর্কবার্তা পাঠানো ছিল আল্লাহর কাজ, ফয়সালাও তাঁর। এর কোনোটাই আমাদের হাতে তুলে দেওয়া হয়নি।"
+          },
+          {
+            "en": "Nor does it explain the news. When an earthquake, a flood, a fire or an epidemic strikes, this verse does not tell us why, and it should not be recited over the wreckage as though it did. If you have lost your home or someone you love, it is not an accusation against you or against them. What people in such a place are owed is shelter, food, company and du'a. No one among us has been given the knowledge to speak of their guilt.",
+            "bn": "খবরের কাগজের ব্যাখ্যাও এ আয়াতে নেই। ভূমিকম্প, বন্যা, আগুন বা মহামারি এলে কেন এল, আয়াতটি আমাদের তা জানায় না। তাই ধ্বংসস্তূপের সামনে দাঁড়িয়ে এমনভাবে এটি পড়া ঠিক নয়, যেন কারণটা বলে দেওয়া হলো। আপনি যদি ঘর বা প্রিয়জন হারিয়ে থাকেন, এ আয়াত আপনার বিরুদ্ধে অভিযোগ নয়, তাঁদের বিরুদ্ধেও নয়। এমন জায়গার মানুষের পাওনা হলো আশ্রয়, খাবার, পাশে থাকা আর দোয়া। তাদের দোষ নিয়ে কথা বলার মতো জ্ঞান আমাদের কাউকে দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Say It Before You Blame",
+          "bn": "দোষ ধরার আগে বলে দিন"
+        },
+        "p": [
+          {
+            "en": "Most of us carry rules that other people have never heard. A child touches the wrong drawer, a new colleague sends the wrong form, a guest sits in the wrong chair, and the voice rises before anyone has explained. Allah knew everything those towns did, and still He had them told first. Someone who knows far less can manage one sentence of explanation. So before the reproach, ask: did I ever say this clearly, in words this person could follow? If not, what is due today is the telling.",
+            "bn": "আমাদের প্রায় সবারই এমন কিছু নিয়ম আছে, যার কথা অন্যেরা কখনো শোনেনি। বাচ্চা ভুল ড্রয়ারে হাত দেয়, নতুন সহকর্মী ভুল ফরম পাঠায়, মেহমান গিয়ে বসেন ভুল চেয়ারে। কেউ কিছু বুঝিয়ে বলার আগেই গলা চড়ে যায়। ওই জনপদগুলো কী করছিল, আল্লাহ সবই জানতেন, তবু আগে তাদের জানিয়েছেন। যে মানুষ এর চেয়ে কত কম জানে, সে অন্তত একটা বাক্যে বুঝিয়ে বলতে পারে। তাই বকার আগে নিজেকে জিজ্ঞেস করুন: কথাটা কি আমি কখনো পরিষ্কার করে বলেছি, এমন ভাষায় যা সে বোঝে? না বলে থাকলে আজ বলাটাই আমার কাজ।"
+          },
+          {
+            "en": "Here is a general narration, not about this verse or about ruined towns; linking it to the point above is this article's own. In Sahih Muslim (537) Mu'awiya ibn al-Hakam (RA) tells how a man sneezed during the prayer and he himself said, Allah have mercy on you. People stared, and struck their hands on their thighs to quieten him. He was new to Islam, as he goes on to say. After the prayer the Prophet ﷺ did not scold, strike or revile him. He explained that people's talk does not belong in the prayer. The narration is longer; the reflections on 7:131 and 46:4 mention other parts of it.",
+            "bn": "এবার একটি সাধারণ হাদীস, যা এ আয়াত বা ধ্বংস হওয়া জনপদ নিয়ে নয়। উপরের কথার সঙ্গে একে মেলানো এ লেখার নিজের কাজ। সহীহ মুসলিমে (৫৩৭) মুআবিয়া ইবনুল হাকাম (রাঃ) বলেন, নামাযের মধ্যে একজন হাঁচি দিলেন, আর তিনি নিজে বলে উঠলেন, আল্লাহ আপনাকে রহম করুন। সবাই তাঁর দিকে তাকিয়ে রইলেন, উরুতে হাত মেরে তাঁকে চুপ করাতে লাগলেন। একটু পরেই তিনি জানান, ইসলামে তিনি তখন নতুন। নামায শেষে নবী ﷺ তাঁকে ধমক দেননি, মারেননি, গালিও দেননি। বুঝিয়ে বললেন, নামাযে মানুষের কথাবার্তা চলে না। বর্ণনাটি আরও লম্বা। এর অন্য দুটি অংশের কথা আছে ৭:১৩১ ও ৪৬:৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The verse also turns to me. As-Sa'di, commenting on 6:130, says that on that Day everyone will know Allah's justice, even those on whom the judgement falls; the reflection on 6:130 stays with that scene. I cannot claim a place among the unaware. The Book has reached me in a language I read, and the Day has been announced. So let me take one thing I have known for years and still treat as news, a prayer I delay, a debt I have not paid, an apology I owe, and act on it this week, while being told is still a mercy.",
+            "bn": "আয়াতটি আমার দিকেও ফেরে। ৬:১৩০ আয়াতের ব্যাখ্যায় সা'দী বলেন, সেদিন সবাই আল্লাহর ইনসাফ বুঝতে পারবে, এমনকি যাদের বিরুদ্ধে রায় যাবে তারাও। ওই দৃশ্যের কথা আছে ৬:১৩০ আয়াতের আলোচনায়। বেখবরদের দলে জায়গা দাবি করার উপায় আমার নেই। কিতাব আমার কাছে পৌঁছেছে এমন ভাষায়, যা আমি পড়তে পারি। ওই দিনের খবরও দেওয়া হয়ে গেছে। তাই বহু বছর ধরে জানি অথচ আজও নতুন খবরের মতো শুনি, এমন একটা জিনিস বেছে নিই: যে নামায পিছিয়ে দিই, যে ঋণ শোধ করিনি, যে মাফ চাওয়া বাকি। এ সপ্তাহেই তা সেরে ফেলি, জানিয়ে দেওয়াটা যতদিন রহমত হয়ে আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "6:132": {
     "sections": [
       {

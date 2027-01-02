@@ -80877,6 +80877,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a verse of the Qur'an stays closed to you, do not turn away or force a guess; ask, learn and wait, because making it clear is something Allah took upon Himself.",
     "lessonBn": "কুরআনের কোনো আয়াত বুঝতে না পারলে মুখ ফিরিয়ে নেবেন না, জোর করে একটা অর্থও বসাবেন না। জিজ্ঞেস করুন, শিখুন, অপেক্ষা করুন; কারণ তা স্পষ্ট করার দায়িত্ব আল্লাহ নিজে নিয়েছেন।"
+  },
+  "6:131": {
+    "reflectionEn": "Perhaps you have been blamed for something nobody had told you. You remember how it felt: the sentence came first and the explanation afterwards. This verse says your Lord does not deal with towns that way. He knew every deed in them already, and still messengers were sent, verses were recited and a Day was announced, before any ruin. I look at my own house and my own work. How often does my voice rise over a rule I had only ever said inside my head? And then the verse turns to face me. I am not one of the unaware. The Book is on my shelf, in a language I read. So what have I been told, clearly and long ago, that I still treat as news?",
+    "reflectionBn": "এমন দোষের দায় হয়তো আপনার ঘাড়েও কখনো চেপেছে, যার কথা কেউ আপনাকে আগে বলেইনি। কেমন লেগেছিল মনে আছে? আগে রায়, পরে ব্যাখ্যা। এ আয়াত বলছে, আপনার রব কোনো জনপদের সঙ্গে এমন করেন না। সেখানকার প্রতিটি কাজ তাঁর জানাই ছিল। তবু ধ্বংসের আগে রাসূল এসেছেন, আয়াত শোনানো হয়েছে, একটি দিনের খবর দেওয়া হয়েছে। এবার নিজের ঘর আর কাজের জায়গার দিকে তাকাই। যে নিয়ম শুধু মনে মনে রেখেছি, মুখে কখনো বলিনি, তা নিয়ে কতবার গলা চড়িয়েছি? তারপর আয়াতটি আমার দিকেই ফেরে। আমি তো বেখবরদের একজন নই। কিতাব আমার তাকেই আছে, আমার পড়তে পারা ভাষায়। তাহলে কোন কথাটা আমাকে বহু আগেই পরিষ্কার করে বলা হয়েছে, অথচ আজও নতুন খবরের মতো শুনি?",
+    "pointsEn": [
+      "Whom have I blamed lately for breaking a rule I never actually told them?",
+      "When I have to correct someone, do I begin by explaining, or by showing that I am annoyed?",
+      "What has Allah's Book already told me plainly that I keep putting off as if I had not heard?",
+      "When I hear of a disaster somewhere, is my first thought how to help, or whose fault it must be?",
+      "Who near me is waiting for a kind and clear word that I know and have not passed on?"
+    ],
+    "pointsBn": [
+      "যে নিয়মের কথা আমি কাউকে কখনো বলিইনি, তা ভাঙার জন্য সম্প্রতি কাকে দোষ দিয়েছি?",
+      "কাউকে শুধরে দিতে হলে আমি কি বুঝিয়ে বলা দিয়ে শুরু করি, নাকি বিরক্তি দেখানো দিয়ে?",
+      "আল্লাহর কিতাব আমাকে কোন কথাটা আগেই খোলাখুলি জানিয়ে দিয়েছে, অথচ না শোনার ভান করে আমি তা পিছিয়েই যাচ্ছি?",
+      "কোথাও দুর্যোগের খবর শুনলে আমার মাথায় আগে কী আসে: কীভাবে সাহায্য করব, নাকি দোষটা কার?",
+      "আমার কাছের কোন মানুষটি এমন একটা নরম আর পরিষ্কার কথার অপেক্ষায় আছে, যা আমি জানি কিন্তু তাকে বলিনি?"
+    ],
+    "lessonEn": "Your Lord has people told before He holds them to account, so explain before you blame, and act on what has already reached you.",
+    "lessonBn": "আপনার রব মানুষকে আগে জানিয়ে দেন, তারপর হিসাব নেন। তাই দোষ ধরার আগে বুঝিয়ে বলুন, আর যে কথা আপনার কাছে পৌঁছে গেছে তা কাজে লাগান।"
   }
 };
 
