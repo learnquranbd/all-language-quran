@@ -82935,6 +82935,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give what you owe as something you offer to Allah, not as a fine you resent, and never let your own relief depend on another person's fall.",
     "lessonBn": "যা দেওয়ার, তা আল্লাহর কাছে পেশ করার মতো করে দিন, বিরক্তির জরিমানা ভেবে নয়। আর নিজের স্বস্তিকে কখনো অন্যের পতনের উপর ভর করতে দেবেন না।"
+  },
+  "24:54": {
+    "reflectionEn": "They had sworn loudly that they would obey. The reply sets the oaths aside and asks for the thing itself: obey Allah, obey the Messenger. Then it draws a line between two loads. His is to deliver the message clearly, and he delivered it. Ours is to take it in and live by it, and turning our backs does not lift it from our shoulders. After the warning comes a short promise: obey him, and you will be guided. I often get the two loads mixed up. I worry over how other people will answer, which I was never asked to control, and I leave my own part for later. Which load is really mine, and have I picked it up today?",
+    "reflectionBn": "তারা জোর গলায় কসম খেয়েছিল, হুকুম পেলেই মানবে। জবাবে কসম সরিয়ে রেখে আসল জিনিসটাই চাওয়া হলো: আল্লাহকে মানো, রাসূলকে মানো। তারপর দুটি বোঝার মাঝখানে একটা রেখা টানা হলো। তাঁর বোঝা বাণীটি স্পষ্ট করে পৌঁছে দেওয়া, আর তিনি তা পৌঁছে দিয়েছেন। আমাদের বোঝা তা গ্রহণ করে সেই মতো চলা। পিঠ ফিরিয়ে নিলেও সে বোঝা কাঁধ থেকে নামে না। সতর্কতার পরে আসে ছোট্ট এক প্রতিশ্রুতি: তাঁকে মানলে তোমরা পথ পাবে। আমি প্রায়ই দুটি বোঝা গুলিয়ে ফেলি। অন্যেরা কী জবাব দেবে তা নিয়ে অস্থির হই, অথচ সেটা আমার হাতে দেওয়াই হয়নি। আর নিজের অংশটুকু ফেলে রাখি পরের জন্য। কোন বোঝাটা সত্যিই আমার? আজ কি আমি তা তুলে নিয়েছি?",
+    "pointsEn": [
+      "What have I promised Allah in strong words that I could simply start doing today?",
+      "Which duty have I walked away from and then acted as if it were no longer mine?",
+      "Whose choices am I trying to carry, when all I was asked to do was speak kindly and clearly?",
+      "Where in my day do I follow the Prophet's ﷺ way only when it suits what I already wanted?",
+      "If someone turned down my advice this week, could I stay warm towards them and leave the rest to Allah?"
+    ],
+    "pointsBn": [
+      "আল্লাহকে বড় বড় কথায় কী কথা দিয়ে রেখেছি, যা আজই চুপচাপ শুরু করে দেওয়া যায়?",
+      "কোন দায়িত্ব থেকে সরে এসে এমন ভাব করছি, যেন সেটা আর আমার নয়?",
+      "আমার কাজ ছিল শুধু নরম গলায় স্পষ্ট করে বলা। তবু কার সিদ্ধান্তের ভার আমি নিজের কাঁধে টেনে বেড়াচ্ছি?",
+      "দিনের কোন জায়গায় আমি নবী ﷺ-এর পথ মানি কেবল তখনই, যখন তা আমার আগের ইচ্ছার সঙ্গে মিলে যায়?",
+      "এ সপ্তাহে কেউ আমার পরামর্শ না শুনলে আমি কি তার প্রতি আন্তরিক থেকে বাকিটা আল্লাহর হাতে ছেড়ে দিতে পারি?"
+    ],
+    "lessonEn": "Pick up the part Allah laid on you, obeying Him and His Messenger ﷺ; and once you have told others the truth kindly and clearly, leave their answer to Allah.",
+    "lessonBn": "আল্লাহ আপনার কাঁধে যে ভার দিয়েছেন তা তুলে নিন: তাঁকে মানুন, তাঁর রাসূল ﷺ-কে মানুন। আর অন্যকে সত্য কথাটা নরম গলায় স্পষ্ট করে বলা হয়ে গেলে তার জবাবের ভার আল্লাহর হাতে ছেড়ে দিন।"
   }
 };
 

@@ -5851,6 +5851,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "24:54": {
+    "sections": [
+      {
+        "h": {
+          "en": "Say, for a Second Time",
+          "bn": "আরও একবার 'বলুন'"
+        },
+        "p": [
+          {
+            "en": "Qul ati'u llaha wa-ati'u r-rasul: say, obey Allah and obey the Messenger. The verse before gave the Prophet ﷺ something else to say, to people who had sworn to march the moment he ordered it: do not swear (24:53). Now qul, say, comes again. Al-Alusi finds two reasons for the repeat. It shows how much care is given to this sentence, and it signals that the two sayings differ: the first was a prohibition that rebuffed them, the second a command that lays down a duty.",
+            "bn": "কুল আতীউল্লাহা ওয়া আতীউর রাসূল: বলুন, আল্লাহর আনুগত্য করো, আর রাসূলের আনুগত্য করো। ঠিক আগের আয়াতে নবী ﷺ-কে বলতে বলা হয়েছিল অন্য কথা। হুকুম পেলেই বেরিয়ে পড়বে বলে যারা কসম খেয়েছিল, তাদের উদ্দেশে: কসম খেয়ো না (২৪:৫৩)। এবার আবার এল 'কুল', বলুন। আলূসী এই পুনরাবৃত্তির দুটি কারণ দেখেন। এতে বোঝা যায়, কথাটির প্রতি কতটা গুরুত্ব দেওয়া হচ্ছে। আবার এতে ইশারা আছে যে দুটি কথা এক রকম নয়। প্রথমটি ছিল নিষেধ, যা তাদের ফিরিয়ে দিয়েছে। দ্বিতীয়টি আদেশ, যা তাদের উপর দায়িত্ব দিচ্ছে।"
+          },
+          {
+            "en": "Ibn 'Ashur notes that the new sentence is not joined to what came before; it stands apart because it matters in its own right. Abu Hayyan hears the tone change. Having rebuked these people with His knowledge of their secrets, Allah dealt gently with them and ordered them to obey. In our own reading, people whose oaths were refused are not sent away but shown what would be accepted. The verse was first spoken to people of the Prophet's ﷺ time. It licenses nothing against any living person or community: no one may use it to call anyone today disobedient, a hypocrite or misguided, or to force anyone in faith.",
+            "bn": "ইবন আশূর লক্ষ করেন, নতুন বাক্যটি আগেরটির সঙ্গে জুড়ে দেওয়া হয়নি। নিজের গুরুত্বেই তা আলাদা দাঁড়িয়ে আছে। আবু হাইয়ান সুরের বদল শুনতে পান। আল্লাহ তাদের ভেতরের খবর রাখেন, এ কথা বলে তাদের তিরস্কার করার পর তিনি তাদের প্রতি কোমল হলেন, আনুগত্যের আদেশ দিলেন। আমাদের নিজেদের পাঠে, যাদের কসম ফিরিয়ে দেওয়া হলো তাদের তাড়িয়ে দেওয়া হয়নি। কী দিলে কবুল হবে, সেটাই দেখিয়ে দেওয়া হয়েছে। আয়াতটি প্রথমে বলা হয়েছিল নবী ﷺ-এর সময়ের মানুষকে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এটি দেয় না। এ আয়াত দেখিয়ে আজ কাউকে অবাধ্য, মুনাফিক বা পথভ্রষ্ট বলা যায় না, ঈমানের ব্যাপারে কাউকে জোরও করা যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Swearers, and Who Else?",
+          "bn": "কসমকারীরা, আর কারা?"
+        },
+        "p": [
+          {
+            "en": "Who is being told? At-Tabari names those who swore, and others of the Prophet's ﷺ community as well. Ibn 'Atiyyah names those hypocrites, others among the disbelievers, and everyone who defies the command of Muhammad ﷺ. Abu Hayyan calls it a general order to the hypocrites and to others. Tantawi keeps the whole address on the hypocrites, and al-Alusi says the same of the words that follow, if you turn away. They differ over how wide the circle is, but nobody leaves the swearers out.",
+            "bn": "কাদের বলা হচ্ছে? তাবারী বলেন, যারা শক্ত কসম খেয়েছিল তারা, আর তাদের বাইরে নবী ﷺ-এর উম্মতের অন্যরাও। ইবন আতিয়্যা বলেন, ওই মুনাফিকরা, কাফিরদের মধ্যে অন্যরা, আর মুহাম্মাদ ﷺ-এর আদেশের সামনে যে-ই ঔদ্ধত্য দেখায়। আবু হাইয়ানের মতে এ হলো মুনাফিক ও অন্য সবার প্রতি সাধারণ আদেশ। তানতাবী পুরো সম্বোধনটি মুনাফিকদের উপরেই রাখেন। পরের কথা 'যদি তোমরা মুখ ফেরাও' নিয়ে আলূসীও তা-ই বলেন। বৃত্তটা কত বড়, তা নিয়ে তাঁদের কথা আলাদা। তবে কসমকারীদের কেউই বাইরে রাখেননি।"
+          },
+          {
+            "en": "And what is being asked for? Ibn Kathir says: follow the Book of Allah and the Sunnah of His Messenger. Al-Qurtubi says: with sincere obedience, leaving hypocrisy behind. Tantawi asks for obedience outside and inside, joined to true belief. Al-Alusi notices something the verse leaves out. The word obey comes bare, with no 'soundly' or 'sincerely' attached to it. After the sort of obedience described just before, he says, the bare word makes its own point: what those people had offered was not obedience at all.",
+            "bn": "চাওয়া হচ্ছে কী? ইবন কাসীর বলেন, আল্লাহর কিতাব আর তাঁর রাসূলের সুন্নাহর অনুসরণ। কুরতুবী বলেন, ইখলাসের সঙ্গে আনুগত্য, মুনাফিকি ছেড়ে দিয়ে। তানতাবী চান বাইরের ও ভেতরের আনুগত্য, যার সঙ্গে থাকবে সত্যিকারের বিশ্বাস। আলূসীর চোখে পড়ে আয়াতে যা বলা হয়নি সেটি। 'আনুগত্য করো' কথাটি এসেছে একা, সঙ্গে 'ঠিকমতো' বা 'ইখলাসের সঙ্গে' জুড়ে দেওয়া হয়নি। আগের আয়াতে যে ধরনের আনুগত্যের কথা গেছে, তার পরে এই একা শব্দটিই ধরিয়ে দেয়: ওরা যা নিয়ে এসেছিল তা আদৌ আনুগত্য ছিল না।"
+          },
+          {
+            "en": "The verb is spoken for Allah and again for the Messenger ﷺ, a pairing the reflection on 5:92 follows. Al-Alusi adds that the words are obey the Messenger, not obey me, though he himself is told to say them, and hears urging in the choice. Two remarks here are our own. His title carries the reason: he is obeyed because he was sent. And since the verse names the Messenger ﷺ, nobody after him, ruler, teacher or group, stands in his place; we say this for no one and against no one. What the commentators say of obeying those in authority, and its condition, is in the reflection on 4:59.",
+            "bn": "'আনুগত্য করো' কথাটি আল্লাহর জন্য বলার পর রাসূল ﷺ-এর জন্য আবার বলা হয়েছে। এই জোড়া নিয়ে কথা আছে ৫:৯২ আয়াতের আলোচনায়। আলূসী আরেকটি বিষয় যোগ করেন। কথাটি বলতে বলা হয়েছে তাঁকেই, তবু শব্দগুলো 'আমাকে মানো' নয়, 'রাসূলকে মানো'। এর মধ্যে আলূসী শোনেন আনুগত্যের তাগিদ। এরপরের দুটি কথা আমাদের নিজেদের। কারণটা তাঁর উপাধির ভেতরেই আছে: তাঁকে মানা হয়, কারণ তাঁকে পাঠানো হয়েছে। আর আয়াতে নাম এসেছে রাসূলের ﷺ, তাই তাঁর পরে কোনো শাসক, শিক্ষক বা দল তাঁর জায়গায় দাঁড়ায় না। এ কথা কারও পক্ষে নয়, কারও বিপক্ষেও নয়। কর্তৃত্বশীলদের আনুগত্য নিয়ে তাফসীরকাররা কী বলেছেন আর তার শর্ত কী, তা আছে ৪:৫৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Ta or Two?",
+          "bn": "একটি 'তা', নাকি দুটি?"
+        },
+        "p": [
+          {
+            "en": "Fa-in tawallaw: but if you turn away. The Arabic form could also be a past verb about absent people, if they turned away. At-Tabari argues for you. The word stands for tatawallaw, he says, and it addresses the same people who were just told to obey. His proof lies a few words ahead: wa-'alaykum ma hummiltum, and upon you is what you were charged with. Had the verb been a report about people not present, upon you would not be there.",
+            "bn": "ফাইন তাওয়াল্লাও: যদি তোমরা মুখ ফেরাও। আরবি শব্দটির গড়ন এমন যে তা অতীতের ক্রিয়াও হতে পারে, অনুপস্থিত লোকদের নিয়ে: যদি তারা মুখ ফেরায়। তাবারীর যুক্তি 'তোমরা'-র পক্ষে। তিনি বলেন, শব্দটি আসলে তাতাওয়াল্লাও। এইমাত্র যাদের আনুগত্য করতে বলা হলো, সম্বোধন তাদেরই। প্রমাণ আছে কয়েক শব্দ পরে: ওয়া আলাইকুম মা হুম্মিলতুম, আর তোমাদের উপর তা-ই, যে ভার তোমাদের দেওয়া হয়েছে। অনুপস্থিত লোকদের খবর হলে এখানে 'তোমাদের উপর' থাকত না।"
+          },
+          {
+            "en": "Al-Qurtubi says the same in a line: one of the two ta's was dropped, and the sign is that the verse says upon you and not upon them. Ibn 'Atiyyah and Ibn al-Jawzi read it this way too. Ibn 'Ashur explains that the letter goes for lightness, as is common, but he also allows the other parsing. Then the Prophet ﷺ is being told about them: if they turn away after you say this, you bear only what you were charged with. He compares 16:82.",
+            "bn": "কুরতুবী এক লাইনে একই কথা বলেন: দুটি 'তা'-র একটি বাদ পড়েছে, আর তার চিহ্ন হলো আয়াতে 'তাদের উপর' নয়, 'তোমাদের উপর' বলা হয়েছে। ইবন আতিয়্যা ও ইবনুল জাওযীও এভাবেই পড়েন। ইবন আশূর বলেন, উচ্চারণ হালকা করতে হরফটি বাদ যায়, আরবিতে এমন অনেক হয়। তবে তিনি অন্য পাঠটিরও সুযোগ রাখেন। সে পাঠে নবী ﷺ-কে তাদের সম্পর্কে বলা হচ্ছে: আপনি এ কথা বলার পর তারা মুখ ফেরালে আপনার উপর কেবল সেটুকুই, যে ভার আপনাকে দেওয়া হয়েছে। তুলনার জন্য তিনি আনেন ১৬:৮২।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Voice Says You",
+          "bn": "'তোমরা' বলছেন কে"
+        },
+        "p": [
+          {
+            "en": "Another question follows. Is the Messenger ﷺ still repeating what he was told to say, or is Allah now speaking to them Himself? Al-Alusi reports both answers. The author of at-Taqrib and others took the words as Allah's own, outside the command say, and al-Alusi finds that the stronger rebuke. Abu as-Su'ud also hears Allah addressing them directly. Others kept the sentence inside the command. At-Tibi, whom al-Alusi quotes, thinks the plain form would have been upon you and upon them, addressed to the Prophet ﷺ, and that it was turned to face them.",
+            "bn": "এরপর আরেকটি প্রশ্ন। রাসূল ﷺ-কে যা বলতে বলা হয়েছিল এটা কি তারই অংশ, নাকি এবার আল্লাহ নিজেই তাদের সঙ্গে কথা বলছেন? আলূসী দুটি উত্তরই আনেন। 'আত-তাকরীব'-এর লেখক ও আরও কয়েকজন কথাগুলোকে সরাসরি আল্লাহর সম্বোধন ধরেন, 'বলুন' আদেশের বাইরে। আলূসীর মতে তাতে তিরস্কার বেশি জোরালো হয়। আবুস সুঊদও এখানে আল্লাহর সরাসরি সম্বোধনই শোনেন। অন্যরা বাক্যটিকে ওই আদেশের ভেতরেই রাখেন। আলূসী তীবীর কথা আনেন। তীবীর ধারণায় সাদামাটা রূপটি হতো নবী ﷺ-কে বলা: আপনার উপর এই, আর তাদের উপর ওই। পরে কথাটির মুখ ঘুরিয়ে দেওয়া হয়েছে তাদের দিকে।"
+          },
+          {
+            "en": "Ibn 'Ashur gathers a meaning from each side. As the address of Allah, the sentence hints at a threat. As the speech of the Prophet ﷺ, it is counsel, and a peaceable leave-taking from people who will not listen. All of it, he says, is to let them know that by turning away they harm no one but themselves. In our view, whichever voice is heard, the word has become you, and there is no crowd left to stand behind.",
+            "bn": "ইবন আশূর দুই দিক থেকেই একটি করে অর্থ তোলেন। আল্লাহর সম্বোধন হিসেবে বাক্যটিতে শাস্তির হুঁশিয়ারির ইঙ্গিত আছে। নবী ﷺ-এর কথা হিসেবে এ হলো নসীহত, আর যারা শুনবে না তাদের কাছ থেকে শান্তভাবে সরে আসা। তিনি বলেন, সবটার উদ্দেশ্য তাদের জানিয়ে দেওয়া যে মুখ ফিরিয়ে তারা নিজেদের ছাড়া আর কারও ক্ষতি করছে না। আমাদের মতে, কণ্ঠ যাঁরই হোক, শব্দটা এখন 'তোমরা'। পেছনে লুকানোর মতো কোনো ভিড় আর নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Under a Separate Load",
+          "bn": "যার যার কাঁধে তার তার বোঝা"
+        },
+        "p": [
+          {
+            "en": "Fa-innama 'alayhi ma hummila wa-'alaykum ma hummiltum: upon him is only what he was made to carry, and upon you what you were made to carry. His part, al-Baghawi says, is the delivering he was charged with and ordered to do. Ibn Kathir: conveying the message and fulfilling the trust. Ibn 'Atiyyah: facing people with it and spending every effort in warning them. Their part, in al-Qurtubi, is obedience to him, from Ibn 'Abbas (RA) and others. Ibn Kathir: accepting it, honouring it and acting on it.",
+            "bn": "ফাইন্নামা আলাইহি মা হুম্মিলা ওয়া আলাইকুম মা হুম্মিলতুম: তাঁর উপর কেবল সেই ভার যা তাঁকে দেওয়া হয়েছে, আর তোমাদের উপর সেই ভার যা তোমাদের দেওয়া হয়েছে। বাগাভী বলেন, তাঁর অংশ রিসালাত পৌঁছে দেওয়া, যে দায়িত্ব ও আদেশ তিনি পেয়েছেন। ইবন কাসীর: বাণী পৌঁছানো আর আমানত আদায় করা। ইবন আতিয়্যা: বাণী নিয়ে মানুষের মুখোমুখি হওয়া, তাদের সতর্ক করতে সবটুকু চেষ্টা ঢেলে দেওয়া। আর ওদের অংশ? কুরতুবী ইবন আব্বাস (রাঃ) ও অন্যদের সূত্রে বলেন, তাঁর আনুগত্য। ইবন কাসীর: তা গ্রহণ করা, সম্মান করা, সেই মতো আমল করা।"
+          },
+          {
+            "en": "Why speak of a load? Perhaps, al-Alusi says, on his side it tells of the weight of revelation, and on theirs the weight of the command. He passes on another view, which Abu as-Su'ud also puts forward with a perhaps: the word suits them because the burden is still in their keeping. It is as if they were told, since you turned away, you have stayed under that heavy load. Walking off does not set it down. The reflection on 62:5 follows the same verb, used there of those given the Torah to carry.",
+            "bn": "ভারের কথা কেন? আলূসী বলেন, হয়তো তাঁর বেলায় এতে ওহীর ওজনের ইশারা আছে, আর ওদের বেলায় আদেশের ওজনের। তিনি আরেকটি মতও আনেন, যা আবুস সুঊদও 'হয়তো' বলে পেশ করেন। ওদের জন্য শব্দটি মানায়, কারণ বোঝাটা এখনো ওদের জিম্মাতেই রয়ে গেছে। যেন বলা হচ্ছে: তোমরা মুখ ফিরিয়েছ, কাজেই সেই ভারী বোঝার নিচেই রয়ে গেছ। সরে গেলেই বোঝা নামে না। ৬২:৫ আয়াতে একই ক্রিয়া এসেছে তাদের বেলায়, যাদের তাওরাতের ভার দেওয়া হয়েছিল। সেখানকার আলোচনায় তা নিয়ে কথা আছে।"
+          },
+          {
+            "en": "Al-Baydawi sums up where things stand. The Messenger ﷺ has discharged his part, and yours remains: discharge it and the gain is yours, turn away and it counts against you. In our own reading, the verse does not say which load is heavier. It says whose is whose, and it lets neither be handed across.",
+            "bn": "কোন হিসাব কোথায় দাঁড়িয়ে আছে, বায়যাবী তা গুছিয়ে বলেন। রাসূল ﷺ তাঁর অংশ আদায় করেছেন, বাকি আছে তোমাদেরটা। আদায় করলে লাভ তোমাদের, মুখ ফেরালে তা তোমাদের বিপক্ষে যাবে। আমাদের নিজেদের পাঠে, কোন বোঝা বেশি ভারী আয়াত তা বলে না। বলে শুধু কোনটা কার। আর একজনের বোঝা আরেকজনের কাঁধে তুলে দেওয়ার সুযোগ রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guidance Is Not Forced",
+          "bn": "হেদায়াত জোর করে হয় না"
+        },
+        "p": [
+          {
+            "en": "What lies outside his load matters as much. It is not upon him, al-Biqa'i says, to force you into guidance. Beside the verse's closing words Ibn Kathir sets two passages. In 13:40 the Prophet ﷺ is told that his duty is to convey and the reckoning is with Allah. In 88:21 and 88:22 he is told to remind, for he is a reminder and not a controller set over them. As-Sa'di says it directly: it is Allah who will call you to account and repay you.",
+            "bn": "তাঁর বোঝার বাইরে কী আছে, সেটাও কম জরুরি নয়। বিকাঈ বলেন, তোমাদের জোর করে হেদায়াতে আনা তাঁর দায়িত্ব নয়। আয়াতের শেষ কথাটির পাশে ইবন কাসীর দুটি জায়গা রাখেন। ১৩:৪০ আয়াতে নবী ﷺ-কে বলা হয়েছে, আপনার দায়িত্ব পৌঁছে দেওয়া, আর হিসাব আল্লাহর কাছে। ৮৮:২১ ও ৮৮:২২ আয়াতে তাঁকে উপদেশ দিতে বলা হয়েছে, কারণ তিনি উপদেশদাতা, তাদের উপর নিয়ন্ত্রক নন। সা'দী সোজাসুজি বলেন, তোমাদের হিসাব নেবেন আর প্রতিদান দেবেন আল্লাহ।"
+          },
+          {
+            "en": "Was this clause later set aside? Ibn al-Jawzi mentions that some commentators counted it as abrogated by the verse known as the verse of the sword, and he gives his own view in a few words: wa-laysa bi-sahih, and that is not correct. We report both and add no verdict. Our own remark is only about the wording. The clause tells each side what it answers for. Nothing in it invites a believer to threaten, shame or pursue someone who has not listened.",
+            "bn": "কথাটি কি পরে রহিত হয়ে গেছে? ইবনুল জাওযী জানান, কোনো কোনো তাফসীরকার একে 'তরবারির আয়াত' নামে পরিচিত আয়াতটি দিয়ে রহিত ধরেছেন। তাঁর নিজের মত তিনি অল্প কথায় জানান: ওয়া লাইসা বিসাহীহ, এ কথা সঠিক নয়। আমরা দুটিই জানালাম, নিজেরা কোনো রায় দিচ্ছি না। আমাদের নিজেদের কথা শুধু শব্দগুলো নিয়ে। কে কীসের জবাব দেবে, বাক্যটি দুই পক্ষকে তা জানিয়ে দেয়। যে শোনেনি তাকে ভয় দেখানো, লজ্জা দেওয়া বা তার পেছনে লেগে থাকার কোনো ডাক এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Follow Him and Arrive",
+          "bn": "তাঁর পিছু চললে পথ মেলে"
+        },
+        "p": [
+          {
+            "en": "Wa-in tuti'uhu tahtadu: and if you obey him, you will be guided. At-Tabari explains: you will go right and reach the truth in your affairs. As-Sa'di: to the straight path, in word and in deed, and there is no road to guidance except by obeying him. Ibn Kathir gives the cause, that he calls to a straight path, the path of Allah described in 42:53. Ibn al-Jawzi relays one of the early Muslims, who took this clause as his ground: whoever puts the Sunnah in command of himself, in word and deed, speaks wisdom.",
+            "bn": "ওয়া ইন তুতীঊহু তাহতাদূ: তাঁর আনুগত্য করলে তোমরা পথ পাবে। তাবারীর ব্যাখ্যা: তোমরা সঠিক পথে চলবে, নিজেদের সব ব্যাপারে সত্যে পৌঁছাবে। সা'দী: কথায় ও কাজে সরল পথ পাবে, আর তাঁর আনুগত্য ছাড়া হেদায়াতের কোনো রাস্তা নেই। ইবন কাসীর কারণটা বলেন: তিনি ডাকেন সরল পথের দিকে, ৪২:৫৩ আয়াতে যে পথকে আল্লাহর পথ বলা হয়েছে। ইবনুল জাওযী সালাফের একজনের কথা আনেন, যিনি এ বাক্যকেই দলিল করেছেন। যে কথায় ও কাজে সুন্নাহকে নিজের উপর শাসক বানায়, তার মুখে হিকমত ফোটে।"
+          },
+          {
+            "en": "Why does the promise come after the warning? Ibn 'Ashur says the fear carried by upon you is what you were charged with is followed by hope, so that the call to what is right leaves no approach untried. Abu as-Su'ud adds that the warning, coming first, makes the hope firmer and sets it close to the generous promise, by which we understand 24:55. To our eye the order is also kind: the last thing they hear about themselves is that they can still be guided.",
+            "bn": "প্রতিশ্রুতি কেন সতর্কতার পরে? ইবন আশূর বলেন, 'তোমাদের উপর তোমাদের ভার' কথাটিতে যে ভয় আছে, তার পরেই আনা হয়েছে আশা, যাতে সঠিক পথে ডাকার কোনো উপায় বাকি না থাকে। আবুস সুঊদ যোগ করেন, সতর্কতা আগে এলে আশা আরও পোক্ত হয়। আবার এতে তা গিয়ে বসে উদার প্রতিশ্রুতির কাছে। আমরা বুঝি, সে প্রতিশ্রুতি আছে পরের আয়াত ২৪:৫৫-তে। আমাদের চোখে এই ক্রমে মমতাও আছে: নিজেদের সম্পর্কে তারা শেষ যে কথাটি শোনে তা হলো, এখনো তারা পথ পেতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lucid, or Making Lucid",
+          "bn": "নিজে স্পষ্ট, নাকি স্পষ্ট করে দেয়"
+        },
+        "p": [
+          {
+            "en": "Wa-ma 'ala r-rasuli illa l-balaghu l-mubin: nothing is upon the Messenger but the clear delivery. Ibn 'Ashur says this opens up what was left unnamed in what he was charged with. Then, what makes it mubin? For Ibn 'Ashur, it is eloquent and clear. Abu as-Su'ud leaves two senses open: it explains whatever needs explaining, or it is clear in itself. Az-Zamakhshari says it came joined to signs and miracles. As-Sa'di describes the effect: it leaves nobody in doubt, and the Prophet ﷺ did deliver it that way. How the crowd at 'Arafah bore witness to that is told in the reflection on 7:61.",
+            "bn": "ওয়া মা আলার রাসূলি ইল্লাল বালাগুল মুবীন: রাসূলের উপর স্পষ্টভাবে পৌঁছে দেওয়া ছাড়া আর কিছু নেই। ইবন আশূর বলেন, 'যে ভার তাঁকে দেওয়া হয়েছে' কথাটিতে যা নাম না ধরে রাখা ছিল, এখানে তা খুলে দেওয়া হলো। তাহলে মুবীন কীসে? ইবন আশূরের কাছে তা প্রাঞ্জল ও স্পষ্ট। আবুস সুঊদ দুটি অর্থ পাশাপাশি রাখেন: যা কিছু বোঝানো দরকার তা বুঝিয়ে দেয়, অথবা যা নিজেই স্পষ্ট। যামাখশারী বলেন, এর সঙ্গে ছিল নিদর্শন ও মুজিযা। সা'দী বলেন ফলের কথা: কারও মনে কোনো সন্দেহ বাকি রাখে না, আর নবী ﷺ সেভাবেই পৌঁছে দিয়েছেন। আরাফার মানুষেরা কীভাবে তার সাক্ষ্য দিয়েছিলেন, তা আছে ৭:৬১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Az-Zamakhshari says that benefit and harm both come back to the listeners. The Messenger ﷺ is only a sincere counsellor and a guide, he says, and no harm falls on him if they turn away. Tantawi hears the same in the closing sentence. No commentary read here brings a hadith with a grading to this verse. For a narration on obeying the Prophet ﷺ, general and not tied to this verse, see al-Bukhari 7280 in the reflection on 24:52.",
+            "bn": "যামাখশারী বলেন, লাভ ও ক্ষতি দুটোই ফিরে আসে শ্রোতাদের কাছে। তাঁর কথায়, রাসূল ﷺ কেবল একজন আন্তরিক উপদেশদাতা ও পথপ্রদর্শক। তারা মুখ ফেরালে তাঁর কোনো ক্ষতি নেই। শেষ বাক্যটিতে তানতাবীও একই কথা শোনেন। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে মান উল্লেখ করা কোনো হাদীস আনেনি। নবী ﷺ-এর আনুগত্য নিয়ে একটি সাধারণ হাদীস আছে বুখারীতে (৭২৮০), যা এ আয়াতের সঙ্গে বাঁধা নয়। তা পাবেন ২৪:৫২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Load Is Mine",
+          "bn": "কোন বোঝাটা আমার"
+        },
+        "p": [
+          {
+            "en": "What follows is our own application. None of us is a messenger, and no one is bound by our words as they are by his. Still, the line drawn here helps anyone who has tried to advise a grown child, a brother or a friend. We can speak clearly, at a good moment, in a kind tone. After that the answer is theirs. A mother or a teacher who has said it well and been refused has not failed, and need not repeat it every evening in a harder voice. And if the words came out badly once, another person's choice is still not hers to carry.",
+            "bn": "এবার যা বলছি তা আমাদের নিজেদের প্রয়োগ। আমরা কেউ রাসূল নই, তাঁর কথা মানা যেমন বাধ্যতামূলক, আমাদের কথা তেমন নয়। তবু বড় হয়ে যাওয়া সন্তান, ভাই বা বন্ধুকে যে কখনো বোঝাতে গেছে, এখানকার রেখাটা তার কাজে লাগে। আমরা স্পষ্ট করে বলতে পারি, ভালো একটা সময় বেছে নিতে পারি, গলাটা নরম রাখতে পারি। এরপর জবাব দেওয়াটা তার ব্যাপার। যে মা বা শিক্ষক সুন্দর করে বলেছেন অথচ কথাটা শোনা হয়নি, তিনি ব্যর্থ হননি। রোজ সন্ধ্যায় আরও কড়া গলায় একই কথা বলে যাওয়ারও তাঁর দরকার নেই। আর কোনোদিন যদি কথাটা ঠিকমতো বলা না-ও হয়ে থাকে, তবু অন্যের সিদ্ধান্তের বোঝা তাঁর নয়।"
+          },
+          {
+            "en": "The other half of the line is harder. In my own life, turning away rarely looks like a refusal. It looks like later: a prayer pushed to the edge of its time, a debt I could pay and do not mention, an apology waiting for a better week. The load has not gone anywhere, and nobody else will be asked to carry it. So the useful question at night is small. What was mine today, and did I pick it up? The verse does not leave whoever asks this with a threat alone. Obey him, it says, and you will be guided.",
+            "bn": "রেখার অন্য পাশটা বেশি কঠিন। আমার নিজের জীবনে মুখ ফেরানো সচরাচর অস্বীকারের মতো দেখায় না। দেখায় 'পরে করব'-র মতো। নামায ঠেলতে ঠেলতে ওয়াক্তের শেষ মাথায়, শোধ করার সাধ্য আছে তবু দেনার কথা তুলি না, মাফ চাওয়াটা পড়ে থাকে সুবিধাজনক কোনো সপ্তাহের আশায়। বোঝাটা কিন্তু কোথাও যায়নি, আর অন্য কাউকে তা বইতে বলাও হবে না। তাই রাতে নিজেকে করার মতো প্রশ্নটা ছোট: আজ আমার ভাগে কী ছিল, আমি কি তা তুলে নিয়েছি? যে এ প্রশ্ন করে, আয়াত তাকে শুধু ভয়ের মধ্যে রেখে যায় না। বলে, তাঁকে মানো, তোমরা পথ পাবে।"
+          }
+        ]
+      }
+    ]
+  },
   "24:55": {
     "sections": [
       {
