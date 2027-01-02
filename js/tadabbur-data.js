@@ -83515,6 +83515,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah swears by the night as well as the forenoon: do not read a dark or lonely hour as a sign that your Lord has left you.",
     "lessonBn": "আল্লাহ পূর্বাহ্নের যেমন শপথ করেন, রাতেরও তেমনি করেন। তাই অন্ধকার বা একাকী কোনো প্রহরকে এই আলামত ভাববেন না যে রব আপনাকে ছেড়ে গেছেন।"
+  },
+  "20:11": {
+    "reflectionEn": "He had left his family waiting and walked towards a fire, hoping for a burning stick or someone who knew the road. He comes to it, and he is called: O Musa. The verse stops there. It does not yet say who is calling, or why. It gives only an arrival and a name. The next verse will tell him whose call it is, but for now he stands at the fire, known by name, everything else still untold. No one today is called as he was. Still, most of us know the space between reaching a place and understanding why we were brought to it. What do I do in that space? Do I keep asking Allah, or rush to fill it with guesses?",
+    "reflectionBn": "পরিবারকে অপেক্ষায় রেখে তিনি হেঁটে গেলেন আগুনের দিকে। আশা ছিল একটা জ্বলন্ত কাঠ মিলবে, কিংবা পথ চেনে এমন কেউ। তিনি পৌঁছালেন, আর তাঁকে ডাকা হলো: হে মূসা! আয়াত এখানেই থেমে যায়। কে ডাকছেন, কেন ডাকছেন, এখনো বলা হয়নি। আছে শুধু পৌঁছানোর কথা আর একটি নাম। কার ডাক, তা জানা যাবে পরের আয়াতে। কিন্তু এই আয়াতটুকু জুড়ে তিনি আগুনের সামনে দাঁড়িয়ে, তাঁর নাম জানা, বাকি সবই শোনার অপেক্ষায়। তাঁকে যেভাবে ডাকা হয়েছিল, আজ কাউকে সেভাবে ডাকা হয় না। তবু কোথাও পৌঁছানো আর কেন পৌঁছালাম তা বোঝার মাঝখানের সময়টা আমাদের অনেকেরই চেনা। ওই সময়টায় আমি কী করি? আল্লাহর কাছে চাইতে থাকি, নাকি তাড়াহুড়ো করে আন্দাজ দিয়ে ফাঁকটা ভরে ফেলি?",
+    "pointsEn": [
+      "What small, necessary errand am I on this week, and could I do it with more attention to what Allah may open through it?",
+      "Where in my life have I arrived without yet knowing why, and can I keep asking Allah without making up an answer?",
+      "When I do not know something about a story in the Qur'an, do I say so, or do I fill the gap with what sounds good?",
+      "He was known by name before he was told anything else. Does it steady me that Allah knows me just as fully?",
+      "When His words are recited near me, how long does it take before I am really listening?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কোন ছোট অথচ জরুরি কাজে আমি বেরোচ্ছি? এর ভেতর দিয়ে আল্লাহ কী খুলে দিতে পারেন, সেদিকে কি আরেকটু খেয়াল রাখা যায়?",
+      "জীবনের কোন জায়গায় আমি এসে পৌঁছেছি, অথচ কেন এলাম তা এখনো জানি না? নিজে থেকে উত্তর বানিয়ে না নিয়ে আমি কি আল্লাহর কাছে চাইতে থাকতে পারি?",
+      "কুরআনের কোনো কাহিনির কোনো অংশ না জানলে আমি কি বলি যে জানি না, নাকি শুনতে ভালো লাগে এমন কিছু দিয়ে ফাঁকটা ভরে দিই?",
+      "আর কিছু জানানোর আগে তাঁকে নাম ধরে ডাকা হয়েছিল। আল্লাহ আমাকেও ঠিক এমনই পুরোপুরি জানেন, এ কথা কি আমাকে স্থির করে?",
+      "পাশে কোথাও তাঁর কালাম তিলাওয়াত হলে সত্যি সত্যি মন দিয়ে শুনতে আমার কতক্ষণ লাগে?"
+    ],
+    "lessonEn": "Go out for what is needed, and when you do not yet understand what has happened, keep asking Allah; do not fill with guesses what He has not yet made clear.",
+    "lessonBn": "প্রয়োজনের কাজে বেরিয়ে পড়ুন। যা ঘটেছে তা এখনো বুঝে উঠতে না পারলে আল্লাহর কাছে চাইতে থাকুন। তিনি যা এখনো স্পষ্ট করেননি, আন্দাজ দিয়ে তা ভরাট করবেন না।"
   }
 };
 

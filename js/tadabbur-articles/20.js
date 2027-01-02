@@ -927,6 +927,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "From a Hope to an Arrival",
+          "bn": "আশা থেকে পৌঁছানো"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma ataha nudiya ya Musa: so when he came to it, he was called, O Musa. The verse before ended on a hope: a brand for his family, or guidance at the fire (20:10). Now the fire is in front of him, and nothing is said of the walk between. Ibn Kathir adds only that he drew near it, and as-Sa'di that it was the fire he had perceived from far off.",
+            "bn": "ফালাম্মা আতাহা নূদিয়া ইয়া মূসা: তারপর যখন তিনি তার কাছে এলেন, তাঁকে ডাকা হলো, হে মূসা! আগের আয়াত শেষ হয়েছিল আশায়: পরিবারের জন্য একটু আগুন, কিংবা আগুনের কাছে পথের দিশা (২০:১০)। এ আয়াত শুরু হতেই আগুন তাঁর সামনে। মাঝখানে যে পথটুকু তিনি হাঁটলেন, তার কোনো কথা নেই। ইবন কাসীর শুধু যোগ করেন যে তিনি তার কাছাকাছি গেলেন। আর সা'দী বলেন, এ সেই আগুন, যা তিনি দূর থেকে টের পেয়েছিলেন।"
+          },
+          {
+            "en": "The same opening, when he came to it he was called, stands in 28:30, and 27:8 has it with another verb for coming. Those tellings go on at once to a valley bank, a tree, a blessing. This one gives no scenery. It has four Arabic words, and two of them are verbs: he came, and he was called. The first is what Musa (AS) did. The second is what was done to him. That pairing is this article's own observation.",
+            "bn": "'যখন তিনি তার কাছে এলেন, তাঁকে ডাকা হলো', এই একই সূচনা আছে ২৮:৩০ আয়াতে। ২৭:৮ আয়াতেও আছে, শুধু আসার ক্রিয়াটি আলাদা। ওই দুই জায়গায় সঙ্গে সঙ্গেই এসেছে উপত্যকার কিনারা, গাছ, বরকতের কথা। এখানে দৃশ্যের কোনো বর্ণনা নেই। আরবিতে মোটে চারটি শব্দ, তার দুটি ক্রিয়া: তিনি এলেন, আর তাঁকে ডাকা হলো। প্রথমটি মূসা (আঃ)-এর কাজ। দ্বিতীয়টি তাঁর সঙ্গে যা করা হলো। এভাবে জোড়া মিলিয়ে দেখাটা এ লেখার নিজের পর্যবেক্ষণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Soon Did It Come?",
+          "bn": "ডাক এলো কতক্ষণে"
+        },
+        "p": [
+          {
+            "en": "How long did he stand there before the call? Al-Alusi says the plain sense of the verse is that he was called when he came, without delay. Ar-Razi reports that a scholar he names only as al-Qadi pressed this point against the popular accounts, in which the fire keeps drawing back as Musa (AS) approaches. If that had gone on time after time, al-Qadi argued, the words when he came to it he was called would not hold, and the particle fa, which makes one thing follow on another, would be left with no use.",
+            "bn": "পৌঁছানোর কতক্ষণ পর ডাক এলো? আলূসী বলেন, আয়াতের বাহ্যিক অর্থ হলো, তিনি আসতেই তাঁকে ডাকা হয়েছে, দেরি হয়নি। প্রচলিত বর্ণনায় আছে, মূসা (আঃ) যত এগোন, আগুন তত পিছিয়ে যায়। রাযী একজন আলিমের আপত্তি তুলে ধরেন, যাঁকে তিনি শুধু 'কাযী' বলে উল্লেখ করেন। কাযীর যুক্তি: বারবার যদি এমনই ঘটত, তাহলে 'যখন তিনি তার কাছে এলেন, তাঁকে ডাকা হলো' কথাটি খাটত না। আর 'ফা' অব্যয়টি, যা একটির পরপরই আরেকটি ঘটা বোঝায়, তারও কোনো কাজ থাকত না।"
+          },
+          {
+            "en": "Ar-Razi does not accept the objection. A little time passing between the coming and the call, he answers, does no harm to a particle of sequence. Al-Alusi, having stated the plain sense, agrees. So the two of them leave room for the popular accounts of that night, without claiming that the verse itself contains them.",
+            "bn": "রাযী এ আপত্তি মানেননি। তাঁর জবাব, আসা আর ডাকের মাঝখানে অল্প কিছু সময় গেলে পরম্পরা বোঝানো অব্যয়ের কোনো ক্ষতি হয় না। আলূসীও বাহ্যিক অর্থটি জানিয়ে এ কথায় একমত হন। অর্থাৎ প্রচলিত বর্ণনাগুলোর জন্য দুজনেই জায়গা রাখেন, কিন্তু খোদ আয়াতে সেগুলো আছে এমন দাবি করেন না।"
+          },
+          {
+            "en": "What the wording itself gives is closeness: he arrived, and the next thing told is that he was called. Ibn 'Atiyya, telling the whole story, says that Musa (AS) was called and the matter was completed that same night; this is the view of the majority, he adds, and it is the truth. A report of a far longer stay he mentions only with the verdict that it is weak.",
+            "bn": "আয়াতের শব্দ থেকে যা পাওয়া যায়, তা হলো ঘটনা দুটির নৈকট্য: তিনি পৌঁছালেন, আর ঠিক এর পরের কথাই হলো, তাঁকে ডাকা হলো। ইবন আতিয়্যা পুরো কাহিনিটি বলতে গিয়ে জানান, মূসা (আঃ)-কে ডাকা হয়েছে আর ব্যাপারটি সম্পন্ন হয়েছে সেই রাতেই। তাঁর কথায়, এটিই অধিকাংশের মত, আর এটিই সত্য। এর চেয়ে অনেক লম্বা সময় থাকার একটি বর্ণনা তিনি উল্লেখ করেন শুধু এই মন্তব্যসহ যে, সেটি দুর্বল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Green Leaves and White Flame",
+          "bn": "সবুজ পাতা, সাদা আগুন"
+        },
+        "p": [
+          {
+            "en": "What did he find when he came? The verse does not say, and the commentators turn to reports. Abu as-Su'ud relates from Ibn 'Abbas (RA), without a chain, that he saw a green tree ringed from its foot to its top by a white fire, burning as brightly as can be, and that he stood still in wonder. The fire did not change the green of the tree, and the water in the tree did not change the brightness of the fire. Ar-Razi gives much the same from Ibn 'Abbas, and al-Baghawi has a similar picture, unsourced. Ibn Kathir's picture of it is at 27:8.",
+            "bn": "পৌঁছে তিনি কী দেখলেন? আয়াত তা বলে না, তাফসীরকারেরা তাই বর্ণনার দিকে যান। আবুস সুঊদ ইবন আব্বাস (রাঃ) থেকে সনদ ছাড়া আনেন, তিনি দেখলেন একটি সবুজ গাছ। গোড়া থেকে মাথা পর্যন্ত তাকে ঘিরে জ্বলছে সাদা আগুন, যতটা উজ্জ্বল হওয়া সম্ভব ততটাই। দেখে তিনি অবাক হয়ে দাঁড়িয়ে পড়লেন। আগুনে গাছের সবুজ বদলায়নি, গাছের রসেও আগুনের উজ্জ্বলতা বদলায়নি। রাযী ইবন আব্বাস থেকে প্রায় একই কথা আনেন। বাগাভীর ছবিটিও কাছাকাছি, তবে কার কাছ থেকে পাওয়া তা তিনি বলেন না। ইবন কাসীরের আঁকা ছবিটি আছে ২৭:৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The longest account is Wahb ibn Munabbih's. The reflections on 20:12 and 27:8 give parts of it: the fire that withdrew, leaned out and drew close. As-Samarqandi's version begins a step earlier. Musa (AS) stood hoping that something would fall from the fire so that he could take a light from it, and only when that had gone on for long did he reach out with a bundle in his hand. In this telling he is still on his errand, trying to bring his cold family a light.",
+            "bn": "সবচেয়ে লম্বা বর্ণনাটি ওয়াহব ইবন মুনাব্বিহের। আগুন পিছিয়ে গেল, ঝুঁকে এলো, কাছে এলো, এসব কথার কিছু অংশ ২০:১২ ও ২৭:৮ আয়াতের আলোচনায় আছে। সামারকান্দীর আনা ভাষ্যটি শুরু হয় আরও এক ধাপ আগে থেকে। মূসা (আঃ) দাঁড়িয়ে আশা করছিলেন, আগুন থেকে কিছু একটা খসে পড়বে আর তিনি তা থেকে আগুন নেবেন। এভাবে অনেকক্ষণ কাটার পরই তিনি হাতের আঁটিটা বাড়িয়ে দেন। এ বর্ণনায় তিনি তখনো নিজের কাজেই আছেন, শীতে কষ্ট পাওয়া পরিবারের জন্য আগুন নিতে চাইছেন।"
+          },
+          {
+            "en": "How strong are these? Wahb's is his own narration, not traced to the Prophet ﷺ, and in at-Tabari's copy he himself mentions what some of the People of the Book say. Even small details shift: al-Baghawi gives bramble to Wahb and boxthorn to Qatada, Abu Hayyan the reverse. The reflection on 28:30 lists the trees. None of these commentaries grades these accounts of the tree and the fire, so this article repeats them as reports and rests nothing on them.",
+            "bn": "এসব বর্ণনা কতটা মজবুত? ওয়াহবের কথাটি তাঁর নিজের বর্ণনা, নবী ﷺ পর্যন্ত পৌঁছায় না। তাবারীর আনা ভাষ্যে তিনি নিজেই আহলে কিতাবের কারও কারও কথার উল্লেখ করেন। ছোটখাটো কথাও এক থাকে না। বাগাভীর কাছে বুনো কাঁটালতার (উল্লাইক) কথাটি ওয়াহবের আর আওসাজ ঝোপের কথাটি কাতাদার, আবু হাইয়ানের কাছে ঠিক উল্টো। গাছগুলোর তালিকা আছে ২৮:৩০ আয়াতের আলোচনায়। গাছ আর আগুনের এসব বর্ণনার মান এই তাফসীরগুলোর কোনোটিই বলে না। তাই এ লেখা এগুলোকে বর্ণনা হিসেবেই জানাল, এর উপর কিছু দাঁড় করাল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A True Word About the Fire",
+          "bn": "আগুনের কথাটি সত্যই ছিল"
+        },
+        "p": [
+          {
+            "en": "Whether the sight was fire or light is set out at 20:10 and 27:8. Here the question is narrower. Musa (AS) had told his family, I have perceived a fire, and this verse still says he came to it. His word was true, and the commentators explain this in different ways. Ar-Razi takes this up on the verse before. Some said, he reports, that what Musa saw was no fire and only seemed so to him. The correct view, ar-Razi holds, is that he did see a fire, so that what he reported was truthful, because lying is not possible for the prophets.",
+            "bn": "দৃশ্যটি আগুন ছিল না আলো, সে আলোচনা ২০:১০ ও ২৭:৮ আয়াতে আছে। এখানে প্রশ্নটা আরেকটু সূক্ষ্ম। মূসা (আঃ) পরিবারকে বলেছিলেন, আমি আগুন দেখতে পেয়েছি। এ আয়াতও বলছে, তিনি তার কাছেই এলেন। তাঁর কথা সত্যই ছিল, আর তাফসীরকারেরা এর ব্যাখ্যা দেন ভিন্ন ভিন্নভাবে। রাযী বিষয়টি তোলেন আগের আয়াতে। তিনি জানান, কেউ কেউ বলেছেন, মূসা যা দেখেন তা আগুন ছিল না, তাঁর কাছে আগুন মনে হয়েছিল। রাযীর কাছে সঠিক মত হলো, তিনি সত্যিই আগুন দেখেছিলেন, যাতে তাঁর দেওয়া খবর সত্য থাকে। কারণ নবীদের পক্ষে মিথ্যা বলা সম্ভব নয়।"
+          },
+          {
+            "en": "Others keep the light and explain it differently. Al-Baghawi says that, for the commentators, it was light, named fire because Musa (AS) took it for fire. Ibn al-Jawzi, on the verse before, passes on from the commentators that he told what was in his thought. Al-Alusi adds that there is nothing objectionable in his telling it as he supposed it to be. As-Sa'di joins the two words: it was in reality light, and it is a fire that burns and shines. They part over what the sight was. As this article reads them, none of them makes his word to his family untrue.",
+            "bn": "অন্যরা আলোর মতটিই রাখেন, ব্যাখ্যা দেন অন্যভাবে। বাগাভী জানান, তাফসীরবিদদের কথায় তা ছিল আলো। আগুন বলা হয়েছে, কারণ মূসা (আঃ) একে আগুন ভেবেছিলেন। ইবনুল জাওযী আগের আয়াতে তাফসীরকারদের কথা তুলে দেন: তাঁর মনে যা ছিল, তিনি সে খবরই দিয়েছেন। আলূসী যোগ করেন, নিজে যেমন ভেবেছেন তেমন করে খবর দেওয়ায় আপত্তির কিছু নেই। সা'দী দুটি শব্দকেই পাশাপাশি রাখেন: আসলে তা ছিল আলো, আবার তা এমন আগুন যা পোড়ায় ও আলো দেয়। জিনিসটা কী ছিল, তা নিয়ে তাঁরা একমত নন। তবে এ লেখা যেভাবে বোঝে, তাঁদের কারও কথাতেই পরিবারকে বলা মূসা (আঃ)-এর কথাটি অসত্য হয় না।"
+          },
+          {
+            "en": "Al-Baghawi and as-Sa'di also cite here the hadith of the veil in Sahih Muslim (179), where one narrator has the word light and another fire. The reflection on 27:8 gives its wording. It is a general hadith and does not mention Musa (AS) or this night. None of the commentaries read here attaches to this verse a sound hadith about the call itself.",
+            "bn": "বাগাভী ও সা'দী এখানে সহীহ মুসলিমের (১৭৯) পর্দা-সংক্রান্ত হাদীসটিও আনেন। সেখানে একজন রাবীর ভাষ্যে শব্দটি আলো, আরেকজনের ভাষ্যে আগুন। এর পুরো কথাটি আছে ২৭:৮ আয়াতের আলোচনায়। হাদীসটি সাধারণ, তাতে মূসা (আঃ) বা এই রাতের উল্লেখ নেই। যেসব তাফসীর এখানে পড়া হয়েছে, তার কোনোটিই খোদ ডাকটি নিয়ে এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Caller Goes Unnamed",
+          "bn": "কে ডাকলেন, বলা হলো না কেন"
+        },
+        "p": [
+          {
+            "en": "Nudiya, he was called, leaves out who called. Ibn 'Ashur gives two reasons. The first is about us who hear it. An unnamed caller makes the listener long to know him, and when the next verse suddenly says I am your Lord, the knowledge settles in the soul as firmly as it can. Al-Biqa'i says something close to this: to leave a thing vague and then make it plain is to awaken longing and then to show greatness.",
+            "bn": "'নূদিয়া', মানে তাঁকে ডাকা হলো। কে ডাকলেন, ক্রিয়াটি তা বলে না। ইবন আশূর এর দুটি কারণ দেন। প্রথমটি আমরা যারা শুনি, তাদের নিয়ে। আহ্বানকারীর নাম উহ্য থাকলে যে আয়াতটি শোনে, তার মনে জানার টান জাগে। তারপর পরের আয়াতে হঠাৎ যখন আসে 'আমিই তোমার রব', তখন জানাটা মনে গেঁথে যায় সবচেয়ে মজবুতভাবে। বিকাঈ অল্প কথায় এর কাছাকাছিই বলেন: আগে অস্পষ্ট রেখে পরে স্পষ্ট করলে প্রথমে জাগে আগ্রহ, তারপর প্রকাশ পায় মহিমা।"
+          },
+          {
+            "en": "Ibn 'Ashur's second reason concerns Musa (AS). The passive draws the moment as he met it, called by a caller not yet known to him. This article would add that it places the listener beside him. Someone who knows the whole story still hears, for one short verse, only what had reached Musa at the fire. The reflection on 27:8 notes the same pause, which a blessing fills there. Here only his name fills it.",
+            "bn": "ইবন আশূরের দ্বিতীয় কারণটি মূসা (আঃ)-কে নিয়ে। মুহূর্তটি তাঁর কাছে যেমন ছিল, কর্তা উহ্য রেখে ক্রিয়াটি তেমনই এঁকেছে: কে ডাকছেন, মূসা তখনো তা জানেন না। এ লেখার নিজের সংযোজন: এতে শ্রোতাও তাঁর পাশে গিয়ে দাঁড়ায়। পুরো কাহিনি যার জানা, সে-ও ছোট্ট একটি আয়াত জুড়ে ততটুকুই শোনে, যতটুকু আগুনের কাছে মূসার কানে পৌঁছেছিল। ২৭:৮ আয়াতের আলোচনাতেও এই বিরতির কথা আছে। সেখানে ফাঁকটা ভরেছে বরকতের কথায়, এখানে শুধু তাঁর নামে।"
+          },
+          {
+            "en": "The commentators do not leave the reader in doubt. His Lord called him, says at-Tabari. Allah called him, say al-Muyassar and as-Sa'di, who cites 19:52, where Allah says, We called him. Ibn 'Atiyya and Abu Hayyan say that the word stands for Allah's speaking to him. Al-Qurtubi explains from where: from the tree, as in Surah al-Qasas, meaning from its direction and its side. That tells where the call came from; it does not make the tree the caller. How he heard it the verse does not describe, and this article leaves that where the verse leaves it.",
+            "bn": "তাফসীরকারেরা অবশ্য পাঠককে সংশয়ে রাখেন না। তাবারী বলেন, তাঁর রব তাঁকে ডাকলেন। মুয়াসসার ও সা'দী বলেন, আল্লাহ তাঁকে ডাকলেন। সা'দী আনেন ১৯:৫২ আয়াত, যেখানে আল্লাহ নিজেই বলেছেন, আমি তাঁকে ডেকেছিলাম। ইবন আতিয়্যা ও আবু হাইয়ান বলেন, শব্দটি দিয়ে বোঝানো হয়েছে তাঁর সঙ্গে আল্লাহর কথা বলা। কোথা থেকে, তা বলেন কুরতুবী: গাছ থেকে, যেমন সূরা আল-কাসাসে আছে, অর্থাৎ গাছের দিক ও পাশ থেকে। এতে জানা গেল ডাক কোন দিক থেকে এলো, গাছ আহ্বানকারী হয়ে গেল না। তিনি তা কীভাবে শুনলেন, আয়াত তার বর্ণনা দেয় না। আয়াত যেখানে থেমেছে, এ লেখাও সেখানেই থামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verse Closed by His Name",
+          "bn": "তাঁর নামেই আয়াতের শেষ"
+        },
+        "p": [
+          {
+            "en": "Ya Musa: O Musa. Abu as-Su'ud fills in the short step between verb and name: he was called, and it was said, O Musa. Al-Alusi asks what exactly the passive verb rests on. The clearest answer, he says, is Musa himself, he was called; another view makes it the words O Musa that follow. Then the verse ends. Who is speaking comes in 20:12, where the two readings of its first word are explained.",
+            "bn": "ইয়া মূসা: হে মূসা! ক্রিয়া আর নামের মাঝের ছোট্ট ধাপটি পূরণ করেন আবুস সুঊদ: তাঁকে ডাকা হলো, বলা হলো, হে মূসা। আলূসী প্রশ্ন তোলেন, কর্তাহীন ক্রিয়াটি ঠিক কীসের উপর দাঁড়িয়ে। তাঁর মতে সবচেয়ে স্পষ্ট উত্তর, মূসা নিজেই, অর্থাৎ তাঁকে ডাকা হলো। আরেক মতে তা হলো পরের কথাটি, 'হে মূসা'। এখানেই আয়াত শেষ। কে কথা বলছেন, তা আসে ২০:১২ আয়াতে। সে আয়াতের প্রথম শব্দের দুই কিরাআতের কথাও সেখানেই আছে।"
+          },
+          {
+            "en": "This is the first time the words O Musa are heard in Ta-Ha. By this article's count they come in nine verses of the surah, more than in any other. Six are in Allah's speech to him: here, 20:17, 20:19, 20:36, 20:40 and 20:83. Two are Pharaoh's (20:49 and 20:57), and one belongs to the magicians (20:65). When Pharaoh asks, who then is the Lord of you two, O Musa, the listener may remember that at the fire this name was followed at once by I am your Lord.",
+            "bn": "সূরা ত্ব-হা-য় 'হে মূসা' কথাটি এই প্রথম শোনা গেল। এ লেখার নিজের গণনায় সূরাটির নয়টি আয়াতে কথাটি আছে, অন্য যেকোনো সূরার চেয়ে বেশি। ছয়টিতে তা আল্লাহর কথা: এখানে, আর ২০:১৭, ২০:১৯, ২০:৩৬, ২০:৪০ ও ২০:৮৩ আয়াতে। দুটি ফেরাউনের মুখে (২০:৪৯ ও ২০:৫৭), একটি জাদুকরদের (২০:৬৫)। ফেরাউন যখন জিজ্ঞেস করে, হে মূসা, তাহলে তোমাদের দুজনের রব কে, শ্রোতার তখন মনে পড়তে পারে: আগুনের কাছে এই নামের ঠিক পরেই এসেছিল, আমিই তোমার রব।"
+          },
+          {
+            "en": "His name is heard before any command, before he is told that he has been chosen (20:13), and before Pharaoh is mentioned (20:24). Ibn 'Ashur, on the words that follow, says that Allah named Himself as his Lord to calm the awe of being addressed by a speaker he could not see, since it belongs to a lord to be gentle with those in his care. This article hears the beginning of that gentleness already here. Before he knows who is calling, he knows that the call is for him.",
+            "bn": "কোনো আদেশ আসার আগে, তাঁকে বেছে নেওয়ার কথা জানানোর আগে (২০:১৩), ফেরাউনের প্রসঙ্গ ওঠারও আগে (২০:২৪) তিনি শোনেন নিজের নাম। এর পরের কথাগুলো নিয়ে ইবন আশূর বলেন, যাঁকে দেখা যায় না তাঁর সম্বোধনে মনে যে কাঁপন জাগে, তা শান্ত করতেই আল্লাহ নিজেকে তাঁর রব বলে পরিচয় দেন। কারণ রবের শানই হলো, যাকে তিনি পালন করেন তার প্রতি কোমল হওয়া। এ লেখা সেই কোমলতার শুরুটা এখানেই শুনতে পায়। কে ডাকছেন তা জানার আগেই তিনি জেনে যান, ডাকটা তাঁরই জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guidance Without a Limit",
+          "bn": "সীমাহীন হেদায়েত"
+        },
+        "p": [
+          {
+            "en": "He had gone to the fire hoping for guidance, which most take to mean the road. Ibn 'Atiyya, on the verse before, puts what happened in one sentence: Musa (AS) hoped for guidance in the difficulty he was in, and he met with guidance without restriction. As-Sa'di's similar thought is at 20:10. The Muyassar looks ahead: what he was told next was to make him ready for intimate converse with his Lord.",
+            "bn": "আগুনের কাছে তিনি গিয়েছিলেন দিশার আশায়। অধিকাংশের মতে সে দিশা মানে রাস্তার খোঁজ। কী ঘটল, ইবন আতিয়্যা আগের আয়াতে তা একটি বাক্যে বলেন: মূসা (আঃ) আশা করেছিলেন যে সমস্যায় পড়েছেন তার দিশা, আর পেয়ে গেলেন হেদায়েত, কোনো সীমা ছাড়াই। এ ধারায় সা'দীর কথাটি আছে ২০:১০ আয়াতের আলোচনায়। মুয়াসসার তাকায় সামনের দিকে: এর পর তাঁকে যা বলা হলো, তা ছিল রবের সঙ্গে একান্ত আলাপের প্রস্তুতি।"
+          },
+          {
+            "en": "What follows is this article's own reflection. Musa (AS) was called as a prophet is called, and the verse gives no one today grounds to claim that Allah has addressed him in that way. What a reader can carry from it is smaller and still useful. He came. He was doing the next needful thing, for people who were cold, when he was called. Much of a life is made of such errands, and a person can go about them awake.",
+            "bn": "এখান থেকে যা বলা হচ্ছে, তা এ লেখার নিজের ভাবনা। মূসা (আঃ)-কে ডাকা হয়েছিল নবীকে যেভাবে ডাকা হয় সেভাবে। আল্লাহ আমাকেও ওভাবে সম্বোধন করেছেন, আজ কারও এমন দাবি করার ভিত্তি এ আয়াতে নেই। পাঠক এখান থেকে যা নিতে পারে তা আরও ছোট, তবু কাজের। তিনি এসেছিলেন। শীতে কষ্ট পাওয়া আপনজনদের জন্য সামনের জরুরি কাজটুকু করছিলেন, আর তখনই এলো ডাক। জীবনের অনেকখানি তো এমন ছোট ছোট কাজেই কাটে। সজাগ মনে সেগুলো করা যায়।"
+          },
+          {
+            "en": "You may be reading this lost, or cold, or after a long time in which nobody has called you by name. This verse does not ask you to wait for a voice, and hearing none is no sign that you have been passed over. Allah says that He is near and answers the caller who calls on Him (2:186), so you can call on Him tonight, in your own words. Ask people too, for warmth or the road, as Musa (AS) hoped to.",
+            "bn": "হয়তো পথ হারিয়ে, কিংবা শীতে কষ্ট পেতে পেতে এ লেখা পড়ছেন। হয়তো অনেক দিন কেউ আপনাকে নাম ধরে ডাকেনি। এ আয়াত আপনাকে কোনো কণ্ঠস্বরের অপেক্ষায় থাকতে বলে না। কিছু শুনতে না পাওয়াও এর চিহ্ন নয় যে আপনি বাদ পড়ে গেছেন। আল্লাহ বলেন, তিনি কাছেই আছেন, যে তাঁকে ডাকে তার ডাকে তিনি সাড়া দেন (২:১৮৬)। তাই আজ রাতেই আপনি তাঁকে ডাকতে পারেন, নিজের ভাষায়। মানুষের কাছেও চান, একটু উষ্ণতা কিংবা পথের খোঁজ, যেমনটা মূসা (আঃ) আশা করেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Retelling It With Care",
+          "bn": "কাহিনিটি যত্ন করে বলা"
+        },
+        "p": [
+          {
+            "en": "A parent at bedtime will want to describe the green tree and the white flame, and may do so. An extra sentence keeps the matter straight: Allah tells us that he came to the fire and was called by his name, from the tree (28:30); that the tree stayed green in the flame is what people long ago told. A child who hears the two kept apart learns that not knowing is no shame.",
+            "bn": "রাতে ঘুমানোর আগে সন্তানকে শোনাতে গিয়ে মা-বাবার ইচ্ছে হবে সবুজ গাছ আর সাদা আগুনের কথা বলতে। বলতেই পারেন। শুধু একটা বাড়তি বাক্য যোগ করলেই সব ঠিক থাকে: আল্লাহ আমাদের জানিয়েছেন, তিনি আগুনের কাছে এলেন, তাঁকে নাম ধরে ডাকা হলো, আর সে ডাক এলো গাছ থেকে (২৮:৩০)। আগুনের ভেতরেও গাছটি সবুজ ছিল, এ কথা বলেছেন বহু আগের মানুষেরা। যে শিশু দুটি কথা আলাদা করে শোনে, সে শেখে, না জানাটা লজ্জার নয়।"
+          },
+          {
+            "en": "And there is the pause itself. Between his name and the words I am your Lord there is only the end of a verse. A reciter can pause there for a breath and ask a plain question. The Lord who called Musa (AS) by his name knows mine as well, and His words are in front of me. Am I listening, or only getting to the end of the page?",
+            "bn": "আর আছে খোদ বিরতিটুকু। তাঁর নাম আর 'আমিই তোমার রব' কথাটির মাঝখানে আছে শুধু আয়াতের শেষ। তিলাওয়াত করতে করতে সেখানে একটুখানি থেমে নিজেকে একটা সোজা প্রশ্ন করা যায়। যে রব মূসা (আঃ)-কে নাম ধরে ডেকেছিলেন, তিনি আমার নামও জানেন, আর তাঁর কালাম এখন আমার সামনে। আমি কি শুনছি, নাকি শুধু পাতাটা শেষ করছি?"
+          }
+        ]
+      }
+    ]
+  },
   "20:12": {
     "sections": [
       {
