@@ -82777,6 +82777,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Good company is a gift Allah Himself gives, so honour the people He has placed beside you, and never use the promise of Paradise to make anyone feel small.",
     "lessonBn": "ভালো সঙ্গ আল্লাহর নিজের দেওয়া দান। তাই যাঁদের তিনি আপনার পাশে রেখেছেন তাঁদের সম্মান করুন, আর জান্নাতের ওয়াদা শুনিয়ে কাউকে কখনো ছোট করবেন না।"
+  },
+  "47:30": {
+    "reflectionEn": "He could have put a mark on them. One look, and the Prophet ﷺ would have known who was pretending. Then the verse speaks of something quieter: you will know them by the tone of their speech. That ear was given to the Messenger ﷺ. It was not handed down to me. If I start sorting people by their faces, their tone or one clumsy sentence, I am claiming a gift I was never given. And the verse does not end with them. It says: Allah knows your deeds. So I listen to my own speech instead, not to doubt my faith but to mean what I say. Where do my words lean away from what I mean? And what do I do that needs no words at all?",
+    "reflectionBn": "তিনি চাইলে তাদের গায়ে চিহ্ন এঁকে দিতে পারতেন। একবার তাকালেই নবী ﷺ বুঝে যেতেন, কে ভান করছে। তারপর আয়াত বলে আরও নীরব এক চেনার কথা: কথার ধরন থেকেই আপনি তাদের চিনবেন। সেই কান দেওয়া হয়েছিল রাসূল ﷺ-কে। উত্তরাধিকার হিসেবে তা আমার হাতে আসেনি। চেহারা, গলার সুর বা এলোমেলো একটা বাক্য ধরে আমি যদি মানুষ বাছতে বসি, তবে এমন দান দাবি করছি যা আমাকে দেওয়াই হয়নি। কথা তাদের নিয়েই শেষ হয় না। আয়াত বলে: আল্লাহ তোমাদের আমল জানেন। তাই কান পাতি নিজের কথায়। নিজের ঈমানকে সন্দেহ করতে নয়, যা বলি তা মন থেকে বলতে। আমার মুখের কথা মনের কথা থেকে কোথায় সরে যায়? আর এমন কোন আমল আমার আছে, যার জন্য কোনো কথাই লাগে না?",
+    "pointsEn": [
+      "Whom have I quietly judged by a tone of voice or a look?",
+      "Is there a sentence I use so that one person hears one thing and another hears something else?",
+      "Is there a thank-you or an apology I have only hinted at and never said plainly?",
+      "If someone trusted me with a fault they had seen in another person, would it stay with me?",
+      "Which good deed of mine does nobody know about except Allah?"
+    ],
+    "pointsBn": [
+      "গলার সুর বা চাহনি দেখে মনে মনে কার বিচার করে ফেলেছি?",
+      "এমন কোনো বাক্য কি আমি ব্যবহার করি, যা একজন শোনে এক অর্থে আর পাশের জন শোনে অন্য অর্থে?",
+      "এমন কোনো কৃতজ্ঞতা বা ক্ষমা চাওয়া কি আছে, যা শুধু ইঙ্গিতে সেরেছি, স্পষ্ট করে বলিনি?",
+      "কেউ যদি অন্য কারও দোষের কথা বিশ্বাস করে আমাকে জানায়, তা কি আমার কাছেই থেকে যায়?",
+      "আমার কোন নেক আমলের কথা আল্লাহ ছাড়া আর কেউ জানে না?"
+    ],
+    "lessonEn": "Leave other people's hearts to Allah. Listen to how your own words lean, say what you mean, and let your deeds be known to Him.",
+    "lessonBn": "অন্যের অন্তরের হিসাব আল্লাহর কাছে ছেড়ে দিন। নিজের কথা কোন দিকে হেলে আছে তা খেয়াল করুন, মনের কথাই মুখে বলুন, আর আমল তাঁর জানা থাকলেই যথেষ্ট মনে করুন।"
   }
 };
 

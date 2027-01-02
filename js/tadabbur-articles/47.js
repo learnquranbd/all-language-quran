@@ -2971,6 +2971,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "47:30": {
+    "sections": [
+      {
+        "h": {
+          "en": "By His Will Alone",
+          "bn": "কেবল তাঁরই ইচ্ছায়"
+        },
+        "p": [
+          {
+            "en": "The question in 47:29 was whether these people thought their hidden grudges would never be brought out. Ar-Razi hears a second question behind this verse. If Allah brings out what they conceal, someone might say, why has He not done so already? The answer, as he reads it, is wa-law nasha'u: and if We willed. The delay is by His will alone and not from any fear of them, unlike the secrets of powerful men, which people do not spread because they fear them. La-araynakahum, We would have shown them to you, then means that nothing holds Us back.",
+            "bn": "৪৭:২৯ আয়াতের প্রশ্ন ছিল, এই লোকেরা কি ভেবেছে তাদের লুকানো বিদ্বেষ কোনোদিন বের করে আনা হবে না? এ আয়াতের পেছনে রাযী আরেকটি প্রশ্ন শুনতে পান। আল্লাহ যদি তাদের গোপন কথা বের করেই আনেন, তবে এখনো আনলেন না কেন? তাঁর পাঠে জবাব হলো ওয়ালাও নাশাউ: আর আমি যদি চাইতাম। দেরিটা কেবল আল্লাহর ইচ্ছায়, তাদের ভয়ে নয়। ক্ষমতাবানদের গোপন কথা মানুষ ভয়ে ফাঁস করে না, এখানে ব্যাপারটা তেমন নয়। লাআরাইনাকাহুম, আমি অবশ্যই আপনাকে তাদের দেখিয়ে দিতাম, মানে দাঁড়ায়: আমাকে ঠেকানোর কিছু নেই।"
+          },
+          {
+            "en": "Tantawi opens in a similar way: the verse makes plain some of the signs of Allah's power, and nothing defeats that power. The reflection on 47:29 has already told what the showing means, and the covering that Ibn Kathir sees in its being withheld. Here the attention stays on the rest of the wording, and finishes where the verse does, with deeds.",
+            "bn": "তানতাবীর শুরুটাও কাছাকাছি: আয়াতটি আল্লাহর ক্ষমতার কিছু নিদর্শন স্পষ্ট করে, আর সে ক্ষমতাকে কোনো কিছুই হার মানাতে পারে না। দেখানোর অর্থ কী, আর না দেখানোর মধ্যে ইবন কাসীর কোন আড়াল দেখেন, ৪৭:২৯-এর আলোচনায় তা বলা হয়ে গেছে। এখানে নজর থাকবে বাকি শব্দগুলোয়। শেষ হবে আয়াত যেখানে শেষ হয়, আমলের কথায়।"
+          },
+          {
+            "en": "The sentence could have stopped at We would have shown them to you. It goes on: fa-la-'araftahum, and you would have known them. Ar-Razi explains what this second verb adds. Making a thing known does not always end in knowing. People say, I informed him and he did not know; I explained it to him and he did not understand. So the verse speaks of a making-known that carries the knowledge with it, both arriving together. He takes that as a pointer to how strong this showing would have been.",
+            "bn": "বাক্যটি 'আমি আপনাকে তাদের দেখিয়ে দিতাম' বলেই থামতে পারত। কিন্তু এগিয়ে গেল: ফালাআরাফতাহুম, ফলে আপনি তাদের চিনে ফেলতেন। দ্বিতীয় ক্রিয়াটি কী যোগ করল, রাযী তা বুঝিয়ে দেন। জানানো হলেই জানা হয়ে যায় না। লোকে বলে, ওকে জানালাম, তবু সে জানল না। ওকে বোঝালাম, তবু সে বুঝল না। আয়াতটি তাই এমন জানানোর কথা বলছে, যার ভেতরেই জানাটা থাকে। দুটো আসে একসঙ্গে। তাঁর মতে এতে ইশারা আছে, সেই চিনিয়ে দেওয়া কতটা জোরালো হতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mark Like a Brand",
+          "bn": "দাগানো ছাপের মতো চিহ্ন"
+        },
+        "p": [
+          {
+            "en": "What is a sima? Ibn 'Ashur calls it a mark that stays with its owner, and derives it from wasm, putting a mark on something. As-Sa'di is close to him: their marks, he says, which are like a brand on their faces. Ibn 'Ashur recalls the same word in 2:273, where it belongs to the needy who do not press people for help.",
+            "bn": "সীমা কাকে বলে? ইবন আশূরের মতে এ এমন চিহ্ন, যা নিজের মালিকের সঙ্গে লেগেই থাকে। শব্দটি তিনি আনেন ওয়াসম থেকে, যার মানে কোনো কিছুতে চিহ্ন দেওয়া। সা'দীর কথাও কাছাকাছি: তাদের চিহ্ন, যা তাদের মুখে দাগানো ছাপের মতো। ইবন আশূর মনে করিয়ে দেন, ২:২৭৩ আয়াতেও শব্দটি আছে। সেখানে তা সেই অভাবীদের, যারা মানুষের কাছে নাছোড় হয়ে চায় না।"
+          },
+          {
+            "en": "For ar-Razi the apparent sense is that Allah, had He willed, would have put a sign on their faces or changed their form, and he cites 36:67. In the verse itself that visible mark stands under an if, and no reader is told what it would look like. So, before going further: the verse describes hypocrites of the Prophet's ﷺ own time, names none of them, and licenses nothing against any living person or community.",
+            "bn": "রাযীর কাছে বাহ্যিক অর্থ হলো, আল্লাহ চাইলে তাদের মুখে কোনো চিহ্ন দিয়ে দিতেন বা তাদের আকৃতি বদলে দিতেন। এর সঙ্গে তিনি ৩৬:৬৭ উদ্ধৃত করেন। আয়াতের নিজের ভাষায় চোখে দেখা সেই চিহ্নের কথা এসেছে 'যদি'-র অধীনে, আর তা দেখতে কেমন হতো, কোনো পাঠককে তা জানানো হয়নি। তাই এগোনোর আগেই বলে রাখা দরকার: আয়াতটি নবী ﷺ-এর নিজের যুগের মুনাফিকদের বর্ণনা দেয়, কারও নাম নেয় না, আর আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One If, One Oath",
+          "bn": "এক যদি, এক কসম"
+        },
+        "p": [
+          {
+            "en": "Az-Zamakhshari asks what a careful reader would ask. There is a lam in fa-la-'araftahum and a lam in wa-la-ta'rifannahum, and you will surely know them; what is the difference? The first, he answers, belongs to the reply of law, if. It is the lam of la-araynakahum, repeated on the verb joined to it. The second comes with the nun, in reply to an oath that has been left out. Ar-Razi supplies the oath: you will know them, by Allah. Al-Jalalayn and al-Alusi read it the same way. One knowing hangs on an if. The other is sworn.",
+            "bn": "মনোযোগী পাঠক যে প্রশ্ন করবেন, যামাখশারী সেটাই তোলেন। ফালাআরাফতাহুম শব্দে একটি লাম আছে, আবার ওয়ালাতা'রিফান্নাহুম, আর আপনি অবশ্যই তাদের চিনবেন, সেখানেও একটি লাম। ফারাকটা কোথায়? তাঁর জবাব: প্রথমটি এসেছে লাও, অর্থাৎ যদি-র জবাবে। এটি লাআরাইনাকাহুমের সেই লাম, পরের ক্রিয়ায় আবার এসেছে। দ্বিতীয়টি এসেছে নূনের সঙ্গে, উহ্য এক কসমের জবাবে। কসমটা রাযী মুখে এনে দেন: আল্লাহর কসম, আপনি তাদের চিনবেন। জালালাইন ও আলূসীও এভাবেই পড়েন। এক চেনা ঝুলে আছে যদি-র উপর, অন্য চেনার উপর কসম।"
+          },
+          {
+            "en": "Ibn 'Ashur says why the second clause was needed. The if could leave the impression that no such knowledge would come, so the verse guards against it: if We do not show them to you by their marks, you will certainly come to know them from the lahn of their speech. He explains that knowing as inspiration, ilham, which Allah places in His Messenger's ﷺ knowledge. And why through speech and not a mark? To leave Allah's way in the order of creation standing as far as possible, he says, since that way arises from wisdom.",
+            "bn": "দ্বিতীয় বাক্যের দরকার কেন হলো, ইবন আশূর তা বলেন। যদি শুনে মনে হতে পারত, চেনার ব্যাপারটা বুঝি ঘটবেই না। সেই ভুল ধারণা ঠেকাতেই কথাটা এসেছে: চিহ্ন দিয়ে যদি না-ও দেখাই, তাদের কথার লাহন থেকে আপনি তাদের নিশ্চয়ই চিনে নেবেন। এই চেনাকে তিনি ব্যাখ্যা করেন ইলহাম দিয়ে, যা আল্লাহ তাঁর রাসূল ﷺ-এর জ্ঞানে দিয়ে দেন। চিহ্ন না দিয়ে কথার পথ কেন? তাঁর উত্তর, সৃষ্টির শৃঙ্খলায় আল্লাহর যে নিয়ম, তা যতটা সম্ভব বহাল রাখতে। কারণ সে নিয়মের উৎস হিকমত।"
+          },
+          {
+            "en": "Was the mark ever shown? Ibn 'Ashur allows both answers. Perhaps Allah willed it and showed them, for Anas (RA) is reported, without a chain, to have said that the Prophet ﷺ knew them by their mark. Or perhaps He said this to honour His Messenger ﷺ and did not show them. Al-Alusi finds a difficulty in that report, since if appears to mean that it did not happen; it is as though Anas took it as a promise, he says, one later kept. At-Tabari's view is in the reflection on 47:29. No side is taken here.",
+            "bn": "চিহ্নটা কি শেষ পর্যন্ত দেখানো হয়েছিল? ইবন আশূর দুটো উত্তরেরই জায়গা রাখেন। হতে পারে আল্লাহ তা চেয়েছেন এবং দেখিয়েও দিয়েছেন, যেমন আনাস (রাঃ) থেকে সনদ ছাড়া বর্ণিত আছে যে নবী ﷺ তাদের চিহ্ন দেখে চিনতেন। আবার হতে পারে কথাটা বলা হয়েছে রাসূল ﷺ-এর সম্মানে, তাদের দেখানো হয়নি। আনাস (রাঃ)-এর বর্ণনায় আলূসী একটা জটিলতা দেখেন। যদি শব্দের বাহ্যিক ইঙ্গিত হলো, ব্যাপারটা ঘটেনি। তিনি বলেন, আনাস যেন একে ধরেছেন এমন ওয়াদা হিসেবে, যা পরে পূরণ হয়েছে। তাবারীর মত আছে ৪৭:২৯-এর আলোচনায়। এখানে কোনো পক্ষ নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lahn in Three Readings",
+          "bn": "লাহন শব্দের তিন পাঠ"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi lists three ways to take fi lahni l-qawl. First, lahn is the meaning of what is said, and then the question is whose speech. It may be theirs, words whose sense is hypocrisy, such as our houses are exposed (33:13), or what they said about returning to Madinah (63:8). Or it may be Allah's own speech: you will know them through the meaning of what He has said, in verses from which their state can be learned. His examples are 24:62 and 8:2, and both of these describe the believers.",
+            "bn": "ফী লাহনিল কাওল বোঝার তিনটি পথ রাযী সাজিয়ে দেন। প্রথম পথে লাহন মানে কথার অর্থ। তখন প্রশ্ন ওঠে, কার কথা? হতে পারে তাদেরই কথা, যার অর্থ দাঁড়ায় নিফাক। যেমন, আমাদের ঘরবাড়ি অরক্ষিত (৩৩:১৩), কিংবা মদীনায় ফেরা নিয়ে তারা যা বলেছিল (৬৩:৮)। আবার হতে পারে আল্লাহর কথা। তখন মানে হবে, আল্লাহ যা বলেছেন তার অর্থ থেকে আপনি তাদের চিনবেন, কারণ সেসব আয়াতে তাদের অবস্থা জানা যায়। তাঁর উদাহরণ ২৪:৬২ ও ৮:২, আর দুটিতেই আছে মুমিনদের বর্ণনা।"
+          },
+          {
+            "en": "Second, lahn is a leaning of speech away from what is right, because they said what they did not believe. One of his examples is 63:1. There they declare, we bear witness that you are the Messenger of Allah, and the verse replies that Allah knows he is His Messenger, and bears witness that the hypocrites are lying. By the verse's own words the statement is true; the lie is in their claim to mean it. Third, lahn is the hidden side of speech, which the Prophet ﷺ understands and others do not. Ar-Razi sets the three down without choosing one.",
+            "bn": "দ্বিতীয় পথে লাহন মানে সঠিক থেকে কথার হেলে পড়া, কারণ তারা যা বিশ্বাস করত না তা-ই মুখে বলত। তাঁর একটি উদাহরণ ৬৩:১। সেখানে তারা বলে, আমরা সাক্ষ্য দিচ্ছি আপনি আল্লাহর রাসূল। আয়াত জবাব দেয়, আল্লাহ জানেন আপনি তাঁর রাসূল, আর আল্লাহ সাক্ষ্য দিচ্ছেন যে মুনাফিকরা মিথ্যাবাদী। আয়াতের নিজের ভাষাতেই কথাটা সত্য। মিথ্যা হলো মন থেকে বলার দাবিটা। তৃতীয় পথে লাহন হলো কথার আড়ালের দিক, যা নবী ﷺ বোঝেন, অন্যরা বোঝে না। তিনটি মতই রাযী পাশাপাশি রাখেন, কোনো একটি বেছে নেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hinting Is Not the Crime",
+          "bn": "ইশারায় বলা দোষের নয়"
+        },
+        "p": [
+          {
+            "en": "The word itself need not carry guilt. Al-Alusi quotes ar-Raghib: lahn is turning speech from its usual course, and it has two kinds. One spoils the grammar or garbles the word, and is blamed. The other moves from open statement to hint and implication, and as eloquence it is praised; this is the kind he says the verse means. Al-Qurtubi cites a poet for whom the best speech is lahn, known by its sense without being spelled out. Ibn 'Ashur counts among its forms even the technical words of a science.",
+            "bn": "শব্দটা নিজে দোষের না-ও হতে পারে। আলূসী রাগিবের কথা আনেন: লাহন হলো কথাকে তার চেনা পথ থেকে সরিয়ে নেওয়া, আর তা দুই রকম। একটিতে ব্যাকরণ নষ্ট হয় বা শব্দ বিকৃত হয়, সেটা নিন্দার। অন্যটি সোজা কথা ছেড়ে ইশারা আর ইঙ্গিতে যায়, ভাষার সৌন্দর্যের দিক থেকে সেটা প্রশংসার। রাগিব বলেন, আয়াতে এই দ্বিতীয়টিই উদ্দেশ্য। কুরতুবী এক কবির কথা আনেন, যাঁর কাছে সেরা কথা হলো লাহন, যা খুলে না বললেও অর্থে ধরা পড়ে। কোনো শাস্ত্রের পরিভাষাকেও ইবন আশূর এর ভেতর ধরেন।"
+          },
+          {
+            "en": "So a hint is a tool, and what counts is what it carries. Az-Zamakhshari and al-Alusi relay from Ibn 'Abbas (RA), without a chain, an example of how these people spoke. They would say: what reward is there for us if we obey? They would not say: what punishment is upon us if we disobey? To our ear the first question, taken alone, is neither false nor rude, and a believer may well ask it in hope. In their mouths, what tells is the half left out. Al-Jalalayn describe what they said in the Prophet's ﷺ presence as allusions that amounted to an attack on the Muslims.",
+            "bn": "ইশারা তাই একটা হাতিয়ার মাত্র, আসল কথা হলো তা কী বয়ে আনে। এই লোকেরা কীভাবে কথা বলত, তার এক নমুনা যামাখশারী ও আলূসী ইবন আব্বাস (রাঃ) থেকে আনেন, সনদ ছাড়া। তারা বলত: আনুগত্য করলে আমাদের সওয়াব কী? বলত না: নাফরমানি করলে আমাদের শাস্তি কী? আমাদের কানে, আলাদা করে ধরলে প্রথম প্রশ্নে মিথ্যা নেই, বেয়াদবিও নেই। একজন মুমিনও আশা নিয়ে তা করতে পারেন। তাদের মুখে যা ধরিয়ে দেয়, তা হলো বাদ রাখা অর্ধেকটা। জালালাইনের বর্ণনায়, নবী ﷺ-এর সামনে তারা এমন ইঙ্গিত করত যা মুসলমানদের উপর আক্রমণেরই শামিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Knew and Kept Quiet",
+          "bn": "জেনেও প্রকাশ করেননি"
+        },
+        "p": [
+          {
+            "en": "What was done with such knowledge? Ar-Razi says the Prophet ﷺ knew the hypocrite and did not make his case public, until Allah gave him leave to do so and barred him from praying over their dead and standing at their graves (9:84). Ibn 'Ashur mentions what is related from Hudhayfa (RA), which suggests that the Prophet ﷺ had made the hypocrites, or some of them, known to him. If that is sound, Ibn 'Ashur adds, Allah still did not command that they be treated as anything other than Muslims.",
+            "bn": "এই জ্ঞান দিয়ে কী করা হয়েছিল? রাযী বলেন, নবী ﷺ মুনাফিককে চিনতেন, কিন্তু তার ব্যাপার প্রকাশ করতেন না। পরে আল্লাহ প্রকাশের অনুমতি দিলেন, আর তাদের জানাযা পড়তে ও কবরের পাশে দাঁড়াতে নিষেধ করলেন (৯:৮৪)। হুযাইফা (রাঃ) থেকে যা বর্ণিত, ইবন আশূর তা উল্লেখ করেন। তা থেকে বোঝা যায়, নবী ﷺ তাঁকে মুনাফিকদের, অন্তত কয়েকজনের, পরিচয় জানিয়েছিলেন। ইবন আশূর যোগ করেন, এ কথা সহীহ হলেও আল্লাহ তাদের সঙ্গে মুসলমান ছাড়া অন্য কিছু হিসেবে আচরণ করার আদেশ দেননি।"
+          },
+          {
+            "en": "In Sahih al-Bukhari (4658), a general narration no commentary read here attaches to this verse, Zayd ibn Wahb says: \"We were with Hudhayfa and he said: None remain of the people of this verse but three, and none of the hypocrites but four. A bedouin said: You, the Companions of Muhammad ﷺ, tell us things and we do not know. What, then, of these people who break into our houses and steal our valuables? He said: Those are the wrongdoers. Yes, none of them remain but four. One of them is an old man who, if he drank cold water, would not feel its coldness.\" (our translation)",
+            "bn": "সহীহ বুখারীতে (৪৬৫৮) একটি সাধারণ বর্ণনা আছে। এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে জুড়ে দেয়নি। যায়দ ইবন ওয়াহব বলেন: \"আমরা হুযাইফার কাছে ছিলাম। তিনি বললেন: এই আয়াতের লোকদের মধ্যে তিনজন ছাড়া কেউ বাকি নেই, আর মুনাফিকদের মধ্যে চারজন ছাড়া কেউ বাকি নেই। এক বেদুইন বলল: আপনারা, মুহাম্মাদ ﷺ-এর সাহাবীরা, আমাদের নানা কথা বলেন, আর আমরা জানি না। তাহলে এই যারা আমাদের ঘর ভেঙে ঢোকে আর দামি জিনিস চুরি করে, তাদের ব্যাপারটা কী? তিনি বললেন: ওরা ফাসেক। হ্যাঁ, তাদের চারজন ছাড়া কেউ বাকি নেই। তাদের একজন এমন বৃদ্ধ যে ঠান্ডা পানি খেলেও তার শীতলতা টের পায় না।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The published English gives the verse he meant as 9:12. These are a Companion's words, not a saying of the Prophet ﷺ. What strikes us is how closely he guards the label. The bedouin has a real grievance. Hudhayfa (RA) gives the thieves a hard name, but he does not give them that one. Of the four, the hypocrites he began with, he names nobody, and his count belongs to his own day; it gives us nothing to count with. A man reported to have been told more than others was the slower to point.",
+            "bn": "প্রকাশিত ইংরেজি অনুবাদে তাঁর বলা আয়াতটি ৯:১২। এগুলো একজন সাহাবীর কথা, নবী ﷺ-এর বাণী নয়। আমাদের চোখে পড়ে, মুনাফিক নামটা তিনি কত সাবধানে আগলে রাখেন। বেদুইনের অভিযোগটা সত্যিকারের। হুযাইফা (রাঃ) চোরদের কড়া নামই দেন, কিন্তু ওই নামটা দেন না। আর যে চারজন মুনাফিকের কথা দিয়ে শুরু করেছিলেন, তাদের কারও নাম নিলেন না। তাঁর গোনাটাও তাঁর নিজের সময়ের, তা দিয়ে আমাদের গোনার কিছু নেই। যাঁকে অন্যদের চেয়ে বেশি জানানো হয়েছিল বলে বর্ণনা আছে, আঙুল তুলতে তিনিই ছিলেন ধীর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Listener Inherits That Ear",
+          "bn": "সেই কান আর কারও নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. Nobody today may be called a hypocrite for a face, an accent, a clumsy sentence, a joke or a silence. In these commentaries the knowing belongs to the Prophet ﷺ: Ibn 'Ashur calls it inspiration placed in his knowledge, and Ma'arif al-Qur'an an insight Allah gave him. Matters of the heart, Ma'arif adds, are left to Allah, who knows all. The rest of us have what people say and do, and a duty to take it fairly.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। চেহারা, উচ্চারণ, এলোমেলো বাক্য, রসিকতা বা চুপ করে থাকা দেখে আজ কাউকে মুনাফিক বলা যাবে না। এই তাফসীরগুলোতে সেই চেনা নবী ﷺ-এরই। ইবন আশূর একে বলেন তাঁর জ্ঞানে দেওয়া ইলহাম, আর মাআরিফুল কুরআন বলে আল্লাহর দেওয়া অন্তর্দৃষ্টি। মাআরিফ আরও বলে, অন্তরের বিষয় সর্বজ্ঞ আল্লাহর হাতেই ছাড়া থাকে। আমাদের বাকিদের হাতে আছে মানুষের কথা আর কাজ, আর তা ইনসাফের সঙ্গে নেওয়ার দায়িত্ব।"
+          },
+          {
+            "en": "Someone may turn the verse on themselves and worry over what their own words give away. In one of ar-Razi's readings, these people said what they did not believe. A stumbling sentence, or fear for one's own sincerity, is not that; this remark is ours. There is a gentler text to hold. In Sahih Muslim (2590) the servant whose fault Allah covers in this world is promised cover on the Day of Resurrection too. It is general and not tied to this verse; the wording is in the reflection on 2:72.",
+            "bn": "কেউ হয়তো আয়াতটি নিজের দিকে ঘুরিয়ে ভাবতে বসেন, আমার কথায় কী ফাঁস হয়ে যাচ্ছে? রাযীর একটি পাঠে, এই লোকেরা যা বিশ্বাস করত না তা-ই মুখে বলত। কথায় হোঁচট খাওয়া, কিংবা নিজের ইখলাস নিয়ে ভয়, সে জিনিস নয়। এ মন্তব্য আমাদের। ধরে রাখার মতো আরও কোমল এক বাণী আছে। সহীহ মুসলিমে (২৫৯০) আছে, দুনিয়ায় আল্লাহ যে বান্দার দোষ ঢেকে রাখেন, কিয়ামতের দিনেও তার জন্য সেই আড়ালের ওয়াদা। হাদীসটি সাধারণ, এ আয়াতের সঙ্গে যুক্ত নয়। এর পুরো কথা আছে ২:৭২-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words Without Work, Work Without Words",
+          "bn": "কাজহীন কথা, কথাহীন কাজ"
+        },
+        "p": [
+          {
+            "en": "Until here it was them. The last clause says your: wa-llahu ya'lamu a'malakum, and Allah knows your deeds. Ar-Razi takes it as a promise to the believers, and draws a contrast. The hypocrite had words without deeds. The believer had deeds and did not talk about them; his words were glorification, and pleas such as our Lord, do not take us to task if we forget or err (2:286), and our Lord, forgive us our sins (3:193). Allah hears their empty words, ar-Razi says, and knows your good deeds, and He will not let them be lost.",
+            "bn": "এতক্ষণ ছিল 'তাদের'। শেষ বাক্যে এসে হলো 'তোমাদের': ওয়াল্লাহু ইয়া'লামু আ'মালাকুম, আর আল্লাহ তোমাদের আমল জানেন। রাযী একে মুমিনদের প্রতি ওয়াদা হিসেবে নেন, আর পাশাপাশি দুটো ছবি রাখেন। মুনাফিকের ছিল কথা, কাজ ছিল না। মুমিনের ছিল কাজ, তা নিয়ে সে কথা বলত না। তার মুখে থাকত তাসবীহ আর দোয়া: হে আমাদের রব, আমরা ভুলে গেলে বা ভুল করলে আমাদের পাকড়াও করবেন না (২:২৮৬), হে আমাদের রব, আমাদের গুনাহ মাফ করুন (৩:১৯৩)। রাযী বলেন, আল্লাহ তাদের ফাঁকা কথা শোনেন, তোমাদের নেক আমল জানেন, আর তা নষ্ট হতে দেবেন না।"
+          },
+          {
+            "en": "Al-Alusi records that reading, and a second: a warning to the hypocrites that they will be repaid for what they intend, not for what they hint. He also gives the view that the address is general, promise and warning together. Ibn 'Ashur too hears the whole community addressed, in order to teach it, and notes the present tense: ya'lamu, He knows, because this knowing does not stop.",
+            "bn": "আলূসী এ মতটি উল্লেখ করেন, সঙ্গে আরেকটিও: এটা মুনাফিকদের প্রতি সতর্কবাণী, তারা প্রতিফল পাবে মনের উদ্দেশ্যের, মুখের ইশারার নয়। সম্বোধনটা সবার জন্য, ওয়াদা আর সতর্কবাণী একসঙ্গে, এই মতও তিনি আনেন। ইবন আশূরও শোনেন, গোটা উম্মতকে ডাকা হচ্ছে, তাদের শেখানোর জন্য। ক্রিয়ার কালটাও তিনি খেয়াল করেন: ইয়া'লামু, তিনি জানেন। বর্তমানকাল, কারণ এই জানা কখনো থামে না।"
+          },
+          {
+            "en": "This last step is ours. The ear in this verse was given to someone else, but its closing words, on the general reading, reach us too. So let other people's tone alone for a day and listen to your own. Is there a sentence you shape so that one person hears one thing and the next hears another? Finish it, and say the half you usually leave out. Then do one good deed this week that you mention to nobody. The One whose knowing matters already knows of it.",
+            "bn": "শেষ কথাটুকু আমাদের নিজেদের। এ আয়াতের কান দেওয়া হয়েছিল অন্য একজনকে, কিন্তু সম্বোধনটা সবার জন্য ধরলে শেষ বাক্যটা আমাদের কাছেও পৌঁছায়। তাই একটা দিন অন্যের গলার সুর ছেড়ে নিজেরটা শুনুন। এমন কোনো বাক্য কি সাজিয়ে বলেন, যা একজন শোনে এক অর্থে আর পাশের জন অন্য অর্থে? বাক্যটা পুরো করুন, যে অর্ধেক সাধারণত চেপে যান তা-ও বলুন। তারপর এ সপ্তাহে এমন একটা নেক কাজ করুন, যার কথা কাউকে বলবেন না। যাঁর জানাটা আসল, তিনি তো জানেনই।"
+          }
+        ]
+      }
+    ]
+  },
   "47:31": {
     "sections": [
       {
