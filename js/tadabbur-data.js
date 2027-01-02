@@ -81697,6 +81697,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take the lesson of those who went before while you can still change course, and send good ahead of you; the example is given to correct yourself, not to label others.",
     "lessonBn": "পথ বদলানোর সময় থাকতেই আগের মানুষদের থেকে শিক্ষা নিন, আর নিজের আগে ভালো কিছু পাঠিয়ে দিন। দৃষ্টান্তটা দেওয়া হয়েছে নিজেকে শোধরাতে, অন্যের গায়ে তকমা লাগাতে নয়।"
+  },
+  "21:103": {
+    "reflectionEn": "There is a terror so large that Allah calls it the greatest. Those who explained the verse named different moments for it, and the verse itself leaves the moment unnamed. What it does name is the people it will not grieve, and who comes to meet them. Angels, with a sentence that sounds like a welcome: this is your Day, the one you were promised. I know smaller fears well. Some arrive at night without a reason I can give. This verse does not scold me for them. It tells me that Allah can bring a person through the worst of all frights with no grief, and send someone to meet them. Can I hand Him tonight's fear, and keep walking towards that welcome?",
+    "reflectionBn": "এমন এক আতঙ্ক আছে, যাকে আল্লাহ নিজেই বলেছেন সবচেয়ে বড়। আয়াতটি যাঁরা ব্যাখ্যা করেছেন, তাঁরা এর জন্য আলাদা আলাদা মুহূর্তের কথা বলেছেন, আর আয়াত নিজে মুহূর্তটির নাম নেয়নি। আয়াত বলে দিয়েছে অন্য কথা: কাদের তা দুঃখ দেবে না, আর কারা তাদের এগিয়ে নিতে আসবেন। আসবেন ফেরেশতারা, মুখে স্বাগত জানানোর মতো এক বাক্য: এ তোমাদেরই দিন, যার ওয়াদা তোমাদের দেওয়া হয়েছিল। ছোট ছোট ভয় আমার খুব চেনা। কোনো কোনোটা রাতে এসে হাজির হয়, কারণও বলতে পারি না। সেসবের জন্য এ আয়াত আমাকে বকে না। শুধু জানায়, সবচেয়ে বড় ভয়টাও আল্লাহ কাউকে দুঃখ ছাড়াই পার করিয়ে দিতে পারেন, আর তাকে এগিয়ে নিতে কাউকে পাঠাতে পারেন। আজ রাতের ভয়টুকু কি তাঁর হাতে তুলে দিতে পারি, আর সেই অভ্যর্থনার দিকে হাঁটতে থাকতে পারি?",
+    "pointsEn": [
+      "Which fear keeps coming back to me, and have I told Allah about it in plain words?",
+      "If angels were to say to me, this is your Day, what in my life now would make those words feel true?",
+      "Who near me is frightened at the moment, and how could I be a calm face that comes to meet them?",
+      "Do I treat my own anxiety as proof that my faith is weak, when this verse never says so?",
+      "Which promise of Allah do I most need to hear again this week?"
+    ],
+    "pointsBn": [
+      "কোন ভয়টা আমার কাছে বারবার ফিরে আসে? সোজা কথায় আল্লাহকে কি তা জানিয়েছি?",
+      "ফেরেশতারা যদি আমাকে বলেন, এ তোমারই দিন, আমার এখনকার জীবনের কোন জিনিসটা সে কথাকে সত্যি মনে করাবে?",
+      "আমার কাছের কে এই মুহূর্তে ভয়ের মধ্যে আছে? তার দিকে এগিয়ে যাওয়া একটি শান্ত মুখ আমি কীভাবে হতে পারি?",
+      "নিজের দুশ্চিন্তাকে কি আমি দুর্বল ঈমানের প্রমাণ ধরে নিই, অথচ এ আয়াত এমন কথা বলেনি?",
+      "আল্লাহর কোন ওয়াদাটা এ সপ্তাহে আমার আবার শোনা সবচেয়ে বেশি দরকার?"
+    ],
+    "lessonEn": "Bring your fears to Allah, the small ones too, and keep doing the good you can. He can carry His servants through the greatest terror without grief and send angels to welcome them.",
+    "lessonBn": "ছোট-বড় সব ভয় আল্লাহর কাছে নিয়ে যান, আর সাধ্যমতো ভালো কাজ করে যান। সবচেয়ে বড় আতঙ্কও তিনি তাঁর বান্দাদের দুঃখ ছাড়াই পার করিয়ে দিতে পারেন, আর তাদের স্বাগত জানাতে ফেরেশতা পাঠাতে পারেন।"
   }
 };
 

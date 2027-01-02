@@ -10519,6 +10519,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:103": {
+    "sections": [
+      {
+        "h": {
+          "en": "Past the Fire, Past the Fright",
+          "bn": "আগুনের পরে আতঙ্ক থেকেও রেহাই"
+        },
+        "p": [
+          {
+            "en": "La yahzunuhumu l-faza'u l-akbaru wa-tatalaqqahumu l-mala'ikatu hadha yawmukumu lladhi kuntum tu'adun: the greatest terror will not grieve them, and the angels will meet them: this is your Day, which you were promised. The people are still those of 21:101, for whom the best has gone ahead from Allah. In 21:102 they do not hear the Fire and they live inside what their souls desire. Here eleven Arabic words add two more gifts: a terror that brings them no grief, and someone who comes to meet them.",
+            "bn": "লা ইয়াহযুনুহুমুল ফাযাউল আকবারু ওয়া তাতালাক্কাহুমুল মালাইকাতু হাযা ইয়াওমুকুমুল্লাযী কুনতুম তূআদূন: সবচেয়ে বড় আতঙ্ক তাদের দুঃখ দেবে না, আর ফেরেশতারা তাদের অভ্যর্থনা জানাবেন: এ তোমাদেরই দিন, যার ওয়াদা তোমাদের দেওয়া হয়েছিল। কথা চলছে ২১:১০১ আয়াতের সেই মানুষদের নিয়েই, যাদের জন্য আল্লাহর পক্ষ থেকে কল্যাণ আগেই ঠিক হয়ে আছে। ২১:১০২ আয়াতে তারা আগুনের শব্দ শোনে না, থাকে নিজেদের মনের চাওয়ার ভেতরে। এখানে ১১টি আরবি শব্দে যোগ হলো আরও দুটি উপহার: এমন এক আতঙ্ক যা তাদের দুঃখ দেয় না, আর এমন কেউ যিনি তাদের এগিয়ে নিতে আসেন।"
+          },
+          {
+            "en": "Al-Alusi passes on a reason for the order. First they were rescued from the Fire, and now from fright altogether, for a person whom the greatest of terrors does not grieve will not be grieved by anything less. Ar-Razi, who counts five gifts from 21:101 to this verse, is more careful with that step. To deny the greatest terror, he writes, is not by that alone to deny every fear of the Fire, since its punishments have degrees.",
+            "bn": "এই ক্রমের একটি কারণ আলূসী তুলে ধরেন। আগে তারা বাঁচল আগুন থেকে, এবার সব রকম আতঙ্ক থেকেই, কারণ সবচেয়ে বড় আতঙ্ক যাকে দুঃখ দেয় না, তার চেয়ে ছোট কিছু তাকে দুঃখ দেবে না। রাযী ২১:১০১ থেকে এ আয়াত পর্যন্ত পাঁচটি উপহার গোনেন, তবে এই ধাপে তিনি বেশি সাবধানী। তিনি লেখেন, সবচেয়ে বড় আতঙ্ক নেই বললেই আগুনের সব ভয় নেই বলা হয়ে যায় না, কারণ আগুনের শাস্তিরও স্তর আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Terror and Grief, Two Words",
+          "bn": "আতঙ্ক আর দুঃখ, দুটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "What is faza'? Al-Alusi quotes ar-Raghib: a shrinking and a recoil that comes over a person from something frightening, of the same family as jaza', helpless distress. Ibn 'Ashur is close to him. It is the soul drawing back and tightening before a pain it expects. Al-Alusi adds that the word is also used for hurrying away because of something dreadful.",
+            "bn": "ফাযা' কী? আলূসী রাগিবের কথা আনেন: ভয়ংকর কিছু থেকে মানুষের ভেতরে যে সংকোচন আর ছিটকে সরে আসা ঘটে, তা-ই ফাযা'। এটি জাযা'-এর গোত্রের শব্দ, মানে দিশেহারা অস্থিরতা। ইবন আশূর তাঁর কাছাকাছি: যে কষ্ট আসছে বলে মন আশঙ্কা করে, তার সামনে মনের পিছিয়ে যাওয়া আর গুটিয়ে আসা। আলূসী যোগ করেন, ভয়াবহ কিছুর কারণে দ্রুত ছুটে যাওয়াকেও এ শব্দে বোঝানো হয়।"
+          },
+          {
+            "en": "The verb beside it is about grief, la yahzunuhum. As-Sa'di explains it as does not trouble them, and the Muyassar as does not frighten them. As-Sa'di gives the reason: they know what they are going towards, and Allah has made them safe from what they fear. On 27:89 he says that such people may be frightened with everyone else and still be secure. The verb is recited in two forms. Abu Ja'far read yuhzinuhum and the others yahzunuhum, which al-Qurtubi traces to two Arab dialects.",
+            "bn": "এর পাশের ক্রিয়াটি দুঃখের, লা ইয়াহযুনুহুম। সা'দী এর অর্থ করেন, তাদের অস্থির করবে না। মুয়াসসার বলে, তাদের ভয় পাইয়ে দেবে না। কারণটা সা'দীই জানান: তারা কোথায় যাচ্ছে তা তাদের জানা, আর যা তারা ভয় করে তা থেকে আল্লাহ তাদের নিরাপদ করেছেন। ২৭:৮৯ আয়াতে তিনি বলেন, এমন মানুষ সবার সঙ্গে ভয় পেয়েও নিরাপদ থাকতে পারে। ক্রিয়াটি পড়ার দুটি রূপ আছে। আবু জাফর পড়েছেন ইউহযিনুহুম, অন্যরা ইয়াহযুনুহুম। কুরতুবীর বর্ণনায় এ দুটি আরবের দুই গোত্রের ভাষার রূপ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Horn Sounds Last",
+          "bn": "শেষবার শিঙ্গা বাজলে"
+        },
+        "p": [
+          {
+            "en": "Which terror is the greatest? At-Tabari opens by saying that the interpreters differed over it. One answer is the last blast of the Horn, which he reports from Ibn 'Abbas (RA). Ibn Kathir gives the same companion's view as the blowing into the Horn, and puts Abu Sinan ash-Shaybani beside him. Al-Baghawi supplies the evidence: 27:87, where the Horn is blown and those in the heavens and on earth are struck with terror, except whom Allah wills; the verb there, fazi'a, has the root of faza'.",
+            "bn": "সবচেয়ে বড় আতঙ্ক কোনটি? তাবারী শুরুতেই জানান, এ নিয়ে ব্যাখ্যাকারদের মধ্যে মতভেদ আছে। একটি উত্তর হলো শিঙ্গার শেষ ফুঁ। তিনি এটি বর্ণনা করেন ইবন আব্বাস (রাঃ) থেকে। ইবন কাসীর এই সাহাবীরই মত আনেন শিঙ্গায় ফুঁ দেওয়া বলে, আর তাঁর পাশে রাখেন আবু সিনান শাইবানীকে। দলিলটা দেন বাগাভী: ২৭:৮৭ আয়াত। সেখানে শিঙ্গায় ফুঁ দেওয়া হয়, আর আল্লাহ যাদের চান তারা ছাড়া আসমান-জমিনের সবাই আতঙ্কিত হয়। সেখানকার ক্রিয়া ফাযি'আ আর এখানকার ফাযা' একই মূলের।"
+          },
+          {
+            "en": "At-Tabari calls this the answer nearest to what is right, and he argues for it. Whoever is not grieved by that greatest terror, and is safe from it, is all the more likely not to be terrified by what comes after it. Whoever is terrified by it has no guarantee against the terror of what follows. The choice is his; other views have their own holders.",
+            "bn": "তাবারী এই উত্তরকেই সঠিকের সবচেয়ে কাছে বলেন, আর তার পক্ষে যুক্তি দেন। সেই সবচেয়ে বড় আতঙ্ক যাকে দুঃখ দেয় না, যে তা থেকে নিরাপদ, পরে যা আসবে তাতে তার ভয় না পাওয়ারই কথা। আর সেটাই যাকে আতঙ্কিত করে, পরের আতঙ্ক থেকে তার নিরাপত্তার কোনো নিশ্চয়তা নেই। বাছাইটি তাঁর। অন্য মতগুলোরও নিজস্ব প্রবক্তা আছেন।"
+          },
+          {
+            "en": "Even inside this answer there is a question: which blast? Ma'arif al-Qur'an has Ibn 'Abbas (RA) mean the second, when the dead assemble to give account. Some others, it says, meant the first. Ibn al-'Arabi counted three, a blast of terror, a blast of death and a blast of raising, and took the first as the greatest terror. Al-Alusi finds it apparent that the blast meant is the one at which people stand up from their graves. The number of blasts is discussed at 27:87.",
+            "bn": "এই উত্তরের ভেতরেও একটি প্রশ্ন থেকে যায়: কোন ফুঁ? মাআরিফুল কুরআনের বর্ণনায় ইবন আব্বাস (রাঃ) বুঝিয়েছেন দ্বিতীয়টি, যখন মৃতরা হিসাব দিতে জড়ো হবে। সেখানেই আছে, অন্য কেউ কেউ বুঝিয়েছেন প্রথমটি। ইবনুল আরাবী গুনেছেন তিনটি: আতঙ্কের ফুঁ, মৃত্যুর ফুঁ আর পুনরুত্থানের ফুঁ। সবচেয়ে বড় আতঙ্ক বলতে তিনি নিয়েছেন প্রথমটিকে। আলূসীর কাছে স্পষ্ট মনে হয়, এখানে সেই ফুঁয়ের কথা, যাতে মানুষ কবর থেকে উঠে দাঁড়াবে। ফুঁ মোট কয়টি, সে আলোচনা আছে ২৭:৮৭ আয়াতের ভাবনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Later Moments, Other Voices",
+          "bn": "পরের মুহূর্ত, অন্য কণ্ঠ"
+        },
+        "p": [
+          {
+            "en": "Other early voices place the terror later. Al-Hasan said it is when a servant is ordered to the Fire; in at-Tabari's wording, the servant's going off when that order is given. Sa'id ibn Jubayr said it is the Fire when it is shut over its people, and al-Qurtubi and al-Baghawi name ad-Dahhak with him. Al-Baghawi's version adds that this closing comes after Allah has brought out of the Fire those whom He wills to bring out.",
+            "bn": "আগের যুগের অন্য কয়েকজন আতঙ্কটিকে রাখেন আরও পরে। হাসান বলেছেন, এটি সেই সময়, যখন কোনো বান্দাকে আগুনে নেওয়ার হুকুম হয়। তাবারীর ভাষায়, সেই হুকুমের সময় বান্দার চলে যাওয়া। সাঈদ ইবন জুবাইর বলেছেন, এটি আগুন, যখন তা তার অধিবাসীদের উপর বন্ধ করে দেওয়া হয়। কুরতুবী ও বাগাভী তাঁর সঙ্গে দাহহাকের নামও নেন। বাগাভীর বর্ণনায় আরও আছে, এই বন্ধ হওয়া ঘটবে আল্লাহ যাদের বের করতে চান, তাদের আগুন থেকে বের করে আনার পর।"
+          },
+          {
+            "en": "Ibn Jurayj appears twice in at-Tabari: when Hell is shut, and when death is slaughtered. Ibn Kathir gives the slaughter of death from Abu Bakr al-Hudhali. Al-Bukhari records the scene from Abu Sa'id al-Khudri (RA) (4730), and the reflection on 19:39 has its wording; in his report from Ibn 'Umar (RA) (6548), quoted at 37:60, the people of the Garden gain joy upon their joy when it is done. Neither report says that this is the greatest terror of our verse.",
+            "bn": "তাবারীর বর্ণনায় ইবন জুরাইজ আসেন দুবার: যখন জাহান্নাম বন্ধ করা হয়, আর যখন মৃত্যুকে জবাই করা হয়। ইবন কাসীর মৃত্যু জবাইয়ের মতটি আনেন আবু বকর হুযালী থেকে। দৃশ্যটি বুখারী বর্ণনা করেছেন আবু সাঈদ খুদরী (রাঃ) থেকে (৪৭৩০), আর তার ভাষ্য আছে ১৯:৩৯ আয়াতের ভাবনায়। ইবন উমর (রাঃ) থেকে তাঁর আরেক বর্ণনায় (৬৫৪৮), যা ৩৭:৬০ আয়াতের আলোচনায় উদ্ধৃত, আছে: এরপর জান্নাতবাসীদের আনন্দের উপর আরও আনন্দ বাড়বে। তবে এটিই যে এ আয়াতের সবচেয়ে বড় আতঙ্ক, সে কথা কোনোটিতেই নেই।"
+          },
+          {
+            "en": "One more answer is death itself. Ibn Kathir lists it first, from 'Ata' through 'Abd ar-Razzaq. Ar-Razi joins it to the slaughter of death and reports how its holders argued. The verse just before ends with khalidun, they abide for ever, so the two statements should be connected, and the terror that could undo abiding for ever is death.",
+            "bn": "একটি উত্তর হলো মৃত্যু নিজেই। ইবন কাসীর এটি সবার আগে আনেন, আবদুর রাযযাকের সূত্রে আতা থেকে। রাযী একে মৃত্যু জবাইয়ের সঙ্গে মিলিয়ে দেন, আর এ মতের লোকেরা কীভাবে যুক্তি দিতেন তা জানান। ঠিক আগের আয়াত শেষ হয়েছে খালিদূন শব্দে, তারা চিরকাল থাকবে। তাই দুটি কথার মধ্যে যোগ থাকা চাই, আর চিরকাল থাকাকে যে আতঙ্ক মুছে দিতে পারত তা হলো মৃত্যু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or the Day as a Whole",
+          "bn": "নাকি পুরো দিনটাই"
+        },
+        "p": [
+          {
+            "en": "A wider answer does not pick one moment. Al-Qurtubi gives it, also from Ibn 'Abbas (RA): the horrors of the Day of Resurrection and the raising. So one name stands under more than one answer in these books. As-Sa'di speaks of the Day when the Fire is brought near and rages, and people take fright at it. Ibn 'Ashur reads the terror of the gathering, when no one knows how his own affair will end. On his reading these people are safe because the angels put them at ease.",
+            "bn": "আরেকটি উত্তর আরও চওড়া, কোনো এক মুহূর্ত বেছে নেয় না। কুরতুবী এটিও আনেন ইবন আব্বাস (রাঃ) থেকে: কিয়ামতের দিন আর পুনরুত্থানের ভয়াবহতা। অর্থাৎ এসব কিতাবে একই নাম একাধিক উত্তরের নিচে আছে। সা'দী বলেন সেই দিনের কথা, যখন আগুনকে কাছে আনা হবে, তা ফুঁসতে থাকবে, আর মানুষ তা দেখে আতঙ্কিত হবে। ইবন আশূর পড়েন হাশরের আতঙ্ক, যখন কেউ জানবে না তার নিজের পরিণতি কী। তাঁর পাঠে এই মানুষেরা নিরাপদ, কারণ ফেরেশতারা তাদের আশ্বস্ত করবেন।"
+          },
+          {
+            "en": "A few more are on record. Al-Alusi lists, under it is said, the day the heaven is folded, which is where 21:104 goes next, and the moment the people of the Fire are told in 23:108 to stay in it and not to speak. Al-Qurtubi has Dhu n-Nun al-Misri call it severance and parting. No single answer is chosen here. Whichever moment is the greatest, the promise of this verse is attached to it.",
+            "bn": "আরও কয়েকটি মত লেখা আছে। আলূসী 'বলা হয়' বলে উল্লেখ করেন সেই দিনের কথা, যেদিন আকাশ গুটিয়ে নেওয়া হবে, আর ২১:১০৪ আয়াত এর পরেই সেখানে যায়। আরও আনেন সেই মুহূর্ত, যখন ২৩:১০৮ আয়াতে আগুনের অধিবাসীদের বলা হয় সেখানেই থাকতে, আর কথা না বলতে। কুরতুবীর বর্ণনায় যুন-নূন মিসরী একে বলেন সম্পর্ক ছিন্ন হওয়া আর বিচ্ছেদ। এখানে কোনো একটি উত্তর বেছে নেওয়া হলো না। যে মুহূর্তটিই সবচেয়ে বড় আতঙ্ক হোক, এ আয়াতের ওয়াদা তার সঙ্গেই বাঁধা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Comes Out to Meet Them",
+          "bn": "কারা এগিয়ে আসেন তাদের নিতে"
+        },
+        "p": [
+          {
+            "en": "Tatalaqqahum: the angels meet them. Ibn 'Ashur hears honour in this verb, a going out to someone on arrival, and its form suggests the effort of getting ready. Who are the angels? Ad-Dahhak, in ar-Razi, says they are the keepers who wrote down their deeds and their words. Mujahid, whom al-Alusi cites through Ibn Abi Hatim, says they are the angels who were their companions in the world, and who now promise not to part from them until they enter the Garden.",
+            "bn": "তাতালাক্কাহুম: ফেরেশতারা তাদের সঙ্গে দেখা করেন, অভ্যর্থনা জানান। ইবন আশূর এ ক্রিয়ায় সম্মান শোনেন, কেউ এসে পৌঁছালে তার দিকে এগিয়ে যাওয়া। শব্দের গড়নে চেষ্টার আভাসও আছে, প্রস্তুতি নেওয়ার চেষ্টা। ফেরেশতারা কারা? রাযীর বর্ণনায় দাহহাক বলেন, তাঁরা সেই রক্ষক ফেরেশতা, যাঁরা তাদের আমল আর কথা লিখে রাখতেন। ইবন আবী হাতিমের সূত্রে আলূসী আনেন মুজাহিদের কথা: তাঁরা দুনিয়ায় এদেরই সঙ্গী ছিলেন, আর এখন কথা দিচ্ছেন, জান্নাতে ঢোকা পর্যন্ত এদের ছেড়ে যাবেন না।"
+          },
+          {
+            "en": "Where does the meeting happen? Ibn Kathir says when they come out of their graves. As-Sa'di says the same and pictures them arriving as a delegation on fine mounts. Al-Qurtubi has, under it is said, the angels of mercy meeting them as they leave the graves, from Ibn 'Abbas (RA). Al-Alusi finds the graves more apparent, and takes this as a kind of sign that the terror meant is the last blast.",
+            "bn": "দেখাটা হয় কোথায়? ইবন কাসীর বলেন, যখন তারা কবর থেকে বের হবে। সা'দীও তা-ই বলেন, আর ছবি আঁকেন, তারা আসছে উৎকৃষ্ট বাহনে চড়ে, প্রতিনিধিদলের মতো। কুরতুবী 'বলা হয়' বলে ইবন আব্বাস (রাঃ) থেকে আনেন, কবর থেকে বেরোনোর সময় রহমতের ফেরেশতারা তাদের অভ্যর্থনা জানাবেন। আলূসীর কাছে কবরের মতটিই বেশি স্পষ্ট। এতে তিনি এক ধরনের ইঙ্গিত পান যে আতঙ্ক বলতে শেষ ফুঁ বোঝানো হয়েছে।"
+          },
+          {
+            "en": "Others move the scene to the far end of the road. Al-Qurtubi's first statement, al-Baghawi and az-Zamakhshari all say that the angels receive them at the gates of the Garden and congratulate them. Ibn Zayd, in at-Tabari, says only that the words are spoken before they enter the Garden, which, as we read it, would fit either place. The question stays open here. A similar question, about when the angels come down with their do not fear, is set out at 41:30.",
+            "bn": "অন্যরা দৃশ্যটিকে নিয়ে যান পথের শেষ মাথায়। কুরতুবীর প্রথম কথা, বাগাভী আর যামাখশারী, তিনজনের বক্তব্যই এক: ফেরেশতারা তাদের অভ্যর্থনা জানাবেন জান্নাতের দরজায়, আর মোবারকবাদ দেবেন। তাবারীর বর্ণনায় ইবন যায়দ শুধু বলেন, কথাটা বলা হবে তারা জান্নাতে ঢোকার আগে। আমাদের পাঠে এ কথা দুই জায়গার সঙ্গেই মেলে। প্রশ্নটি এখানে খোলাই রইল। ভয় করো না বলে ফেরেশতারা কখন নেমে আসেন, কাছাকাছি সেই প্রশ্নটি আছে ৪১:৩০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yours, and It Is Today",
+          "bn": "দিনটি তোমাদের, আর তা আজই"
+        },
+        "p": [
+          {
+            "en": "The verse goes straight from the angels to their words. Al-Qurtubi notes that and they say to them has been left out. At-Tabari fills the sentence: this is your Day, in which there is honour from Allah, and His gift, and abundant reward for the toil you bore in the world in obeying Him. As-Sa'di turns it into good wishes: may what Allah promised you be a joy to you, and may your gladness be great, since He has made you safe from what you feared and disliked.",
+            "bn": "আয়াত ফেরেশতাদের নাম নিয়েই সোজা চলে যায় তাঁদের কথায়। কুরতুবী খেয়াল করান, 'আর তাঁরা তাদের বলবেন' কথাটা উহ্য রাখা হয়েছে। তাবারী বাক্যটি ভরাট করেন: এ তোমাদের সেই দিন, যাতে আছে আল্লাহর দেওয়া সম্মান, তাঁর দান, আর দুনিয়ায় তাঁর আনুগত্যে তোমরা যে কষ্ট করেছ তার বিপুল প্রতিদান। সা'দীর কাছে এটি শুভেচ্ছা: আল্লাহ তোমাদের যে ওয়াদা দিয়েছেন তা তোমাদের জন্য আনন্দের হোক, তোমাদের খুশি অনেক বড় হোক, কারণ যা তোমরা ভয় আর অপছন্দ করতে তা থেকে তিনি তোমাদের নিরাপদ করেছেন।"
+          },
+          {
+            "en": "Ibn 'Ashur listens to two small words. Hadha, this, points to something near, so that they do not suppose the promise belongs to some other day: it is the day they are standing in. And yawmukum, your Day, makes it theirs in particular, since its benefit comes to them. We can set a contrast beside it. In 21:97 the true promise draws near, and the eyes of the deniers stare. The same Day is a shock to some, and to others a promise they recognise.",
+            "bn": "ইবন আশূর কান পাতেন দুটি ছোট শব্দে। হাযা, এই, কাছের জিনিস দেখায়। ফলে তারা ভাববে না যে ওয়াদাটা অন্য কোনো দিনের জন্য। যে দিনে তারা দাঁড়িয়ে আছে, এটাই সেই দিন। আর ইয়াওমুকুম, তোমাদের দিন, দিনটিকে বিশেষভাবে তাদের করে দেয়, কারণ এর কল্যাণ তাদেরই কাছে আসছে। এর পাশে আমরা একটি বিপরীত ছবিও রাখতে পারি। ২১:৯৭ আয়াতে সত্য ওয়াদা কাছে এসে যায়, আর অস্বীকারকারীদের চোখ স্থির হয়ে থাকে। একই দিন কারও কাছে ধাক্কা, আর কারও কাছে চেনা এক ওয়াদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports About the Unafraid",
+          "bn": "যাদের ভয় নেই, তাদের বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi brings two reports here and grades neither: one on three kinds of people on the Day of Resurrection, one on helping someone in distress. At-Tirmidhi (1986) has a related report on three people, graded hasan gharib. Another, on the martyr, is in Ibn Majah (2799), without a grading, and in at-Tirmidhi (1663), whose grading includes the word gharib. Only the subjects are named here. No commentary read for this verse attaches to it a report that it calls sound.",
+            "bn": "কুরতুবী এখানে দুটি বর্ণনা আনেন, কোনোটিরই মান জানান না। একটি কিয়ামতের দিনের তিন ধরনের মানুষকে নিয়ে, অন্যটি বিপদে পড়া মানুষের সাহায্যে এগিয়ে যাওয়া নিয়ে। তিরমিযীতে (১৯৮৬) তিনজনকে নিয়ে কাছাকাছি একটি বর্ণনা আছে, তিনি তাকে বলেছেন হাসান গরীব। শহীদকে নিয়ে আরেকটি আছে ইবন মাজাহতে (২৭৯৯), মান উল্লেখ ছাড়া, আর তিরমিযীতে (১৬৬৩), যাঁর মূল্যায়নে গরীব শব্দটিও আছে। এখানে শুধু বিষয়গুলোর নাম নেওয়া হলো। এ আয়াতের জন্য পড়া কোনো তাফসীর এর সঙ্গে এমন কোনো বর্ণনা জোড়েনি, যাকে সে নিজে সহীহ বলেছে।"
+          },
+          {
+            "en": "A general narration, not tied to this verse, has its word faza'. Ibn Majah (2767) records, ungraded, from Abu Hurayrah (RA) that the Messenger of Allah ﷺ said: \"Whoever dies keeping ribat in Allah's way, He keeps the reward of the righteous work he used to do running for him, and keeps his provision running for him, and he is safe from the tester, and Allah will raise him on the Day of Resurrection safe from the terror.\" (our translation) Here ribat means guarding a frontier. A separate report from Salman (RA), Muslim 1913, is close but does not mention the terror; 3:200 quotes it, drawing no ruling for today.",
+            "bn": "একটি সাধারণ বর্ণনায় এ আয়াতের ফাযা' শব্দটি আছে, তবে বর্ণনাটি এ আয়াতের সঙ্গে যুক্ত নয়। ইবন মাজাহ (২৭৬৭) এটি এনেছেন আবু হুরায়রা (রাঃ) থেকে, মান উল্লেখ করেননি। রাসূলুল্লাহ ﷺ বলেছেন: \"যে আল্লাহর পথে রিবাতে থাকা অবস্থায় মারা যায়, সে যে নেক আমল করত আল্লাহ তার সওয়াব তার জন্য চালু রাখেন, তার রিযিকও তার জন্য চালু রাখেন, সে পরীক্ষাকারী থেকে নিরাপদ থাকে, আর কিয়ামতের দিন আল্লাহ তাকে আতঙ্ক থেকে নিরাপদ অবস্থায় ওঠাবেন।\" (আমাদের অনুবাদ) এখানে রিবাত মানে সীমান্ত পাহারা দেওয়া। সালমান (রাঃ) থেকে মুসলিমে (১৯১৩) আলাদা একটি কাছাকাছি বর্ণনা আছে, তাতে আতঙ্কের কথাটি নেই। ৩:২০০ আয়াতের আলোচনায় সেটি উদ্ধৃত, আর সেখানে আজকের জন্য কোনো বিধান টানা হয়নি।"
+          },
+          {
+            "en": "Neither report is a call to fight now. Nearer to daily life are people who love one another for Allah's sake, with no tie of blood or money between them. Abu Dawud (3527), from 'Umar (RA) and without a grading, has the Prophet ﷺ say that they will not fear when others fear, nor grieve when others grieve. A version from Abu Hurayrah (RA) is in the reflection on 10:62. It too is a general narration, and we read it as tying safety on that Day to how we treat one another now.",
+            "bn": "দুটি বর্ণনার কোনোটিই আজ লড়াইয়ের ডাক নয়। রোজকার জীবনের আরও কাছে আছে সেই মানুষেরা, যারা একে অন্যকে ভালোবাসে আল্লাহর জন্য, যাদের মধ্যে রক্ত বা টাকার কোনো সম্পর্ক নেই। আবু দাউদ (৩৫২৭) উমর (রাঃ) থেকে, মান উল্লেখ না করে, বর্ণনা করেছেন: নবী ﷺ বলেছেন, অন্যরা যখন ভয় পাবে তখন তারা ভয় পাবে না, অন্যরা যখন দুঃখ করবে তখন তারা দুঃখ করবে না। আবু হুরায়রা (রাঃ) থেকে এর একটি রূপ আছে ১০:৬২ আয়াতের ভাবনায়। এটিও সাধারণ বর্ণনা, আর আমাদের পাঠে তা সেদিনের নিরাপত্তাকে জুড়ে দেয় আজ আমরা একে অন্যের সঙ্গে কেমন আচরণ করি তার সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If You Are Frightened Tonight",
+          "bn": "আজ রাতে যদি ভয় লাগে"
+        },
+        "p": [
+          {
+            "en": "A reader who lives with panic or anxiety should not hear a reproach here. The verse speaks of what Allah will do on a Day that has not come; it does not measure anyone's faith by a racing heart now. In al-Bukhari (1059), quoted at 17:59, the Prophet ﷺ himself rose in alarm at an eclipse, fazi'an, and told people to hurry, ifza'u, to remembering Allah, calling on Him and asking His forgiveness. Both words share the root of faza'. Seeking treatment for fear sits well beside that.",
+            "bn": "যে পাঠকের দিন কাটে তীব্র আতঙ্ক বা দুশ্চিন্তার সঙ্গে, তিনি যেন এখানে কোনো তিরস্কার না শোনেন। আয়াতটি বলছে, যে দিন এখনো আসেনি সেদিন আল্লাহ কী করবেন। আজ কার বুক ধড়ফড় করছে, তা দিয়ে আয়াতটি কারও ঈমান মাপে না। ১৭:৫৯ আয়াতের আলোচনায় উদ্ধৃত বুখারীর হাদীসে (১০৫৯) আছে, সূর্যগ্রহণ দেখে নবী ﷺ নিজেই শঙ্কিত হয়ে উঠে দাঁড়িয়েছিলেন, ফাযি'আন। আর মানুষকে বলেছিলেন আল্লাহর জিকির, দোয়া ও ইস্তিগফারের দিকে ছুটে যেতে, ইফযা'ঊ। দুটি শব্দই ফাযা'-এর মূল থেকে। যাঁরা ভয়ের চিকিৎসা করতে পারেন, তাঁদের সাহায্য নেওয়াও এর সঙ্গে দিব্যি মানায়।"
+          },
+          {
+            "en": "The verse names a kind of people, not a list. It licenses no one to announce who will be safe on that Day and who will not, and it licenses nothing against any living person or community. What it leaves in our hands is smaller and nearer: the toil at-Tabari spoke of, done for Allah; a frightened person we can go out to meet; a prayer said while the heart is still shaking. The greeting is already written in the Qur'an. We can ask Allah to let us hear it said to us.",
+            "bn": "আয়াতটি এক ধরনের মানুষের কথা বলে, কোনো তালিকা দেয় না। সেদিন কে নিরাপদ থাকবে আর কে থাকবে না, তা ঘোষণা করার অনুমতি এ আয়াত কাউকে দেয় না। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধেও কোনো কিছুর অনুমতি দেয় না। আমাদের হাতে যা থাকে তা ছোট, কিন্তু কাছের: আল্লাহর জন্য সেই পরিশ্রম, যার কথা তাবারী বলেছেন। ভয় পাওয়া কোনো মানুষ, যার দিকে আমরা এগিয়ে যেতে পারি। বুক কাঁপতে কাঁপতেই পড়া একটি দোয়া। অভ্যর্থনার কথাটা কুরআনে লেখা হয়েই আছে। আল্লাহর কাছে চাইতে পারি, কথাটা যেন একদিন আমাদেরও শোনানো হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "21:104": {
     "sections": [
       {
