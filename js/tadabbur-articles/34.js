@@ -759,6 +759,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "34:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "Mockers Asked to Look",
+          "bn": "বিদ্রূপের জবাবে তাকানোর ডাক"
+        },
+        "p": [
+          {
+            "en": "A-fa-lam yaraw: have they not, then, looked? The they are the people of the two verses before. In 34:7 they joked about a man who says that scattered bodies will be made anew, and in 34:8 they asked whether he had lied about Allah or lost his mind. At-Tabari carries that question into his comment here: have they not looked, these people who deny the return, who reject being raised after death, and who said this about Our Messenger Muhammad ﷺ?",
+            "bn": "আফালাম ইয়ারাও: তবে কি তারা তাকিয়ে দেখেনি? এই 'তারা' আগের দুই আয়াতের লোকেরা। ৩৪:৭ আয়াতে তারা এমন এক ব্যক্তিকে নিয়ে ঠাট্টা করেছিল, যিনি বলেন ছড়িয়ে পড়া দেহ আবার নতুন করে গড়া হবে। ৩৪:৮ আয়াতে তাদের প্রশ্ন ছিল, তিনি আল্লাহর নামে মিথ্যা বলছেন, নাকি তাঁর মাথা ঠিক নেই। তাবারী সেই প্রশ্নটাই এখানকার ব্যাখ্যায় টেনে আনেন: যারা ফিরে যাওয়াকে অস্বীকার করে, মৃত্যুর পর ওঠানো মানে না, আর আমার রাসূল মুহাম্মাদ ﷺ সম্পর্কে এমন কথা বলেছে, তারা কি তাকিয়ে দেখেনি?"
+          },
+          {
+            "en": "So the reply does not stay with the insult. The reflection on 34:8 follows how that verse turned the charge around; here the subject moves from the speaker to the world. Ibn Kathir says Allah is now drawing their attention to His power in creating the heavens and the earth. As-Sa'di says He is pointing them to a proof that reason itself can follow, showing that the raising they thought far-fetched is not far-fetched at all. They are not told to be silent, but to look.",
+            "bn": "জবাবটা তাই অপমানে আটকে থাকে না। ৩৪:৮ আয়াতের আলোচনায় দেখা যায়, অভিযোগটা কীভাবে তাদের দিকেই ঘুরে গেল। এ আয়াত কথার মোড় ঘুরিয়ে দেয় বক্তার দিক থেকে জগতের দিকে। ইবন কাসীর বলেন, আসমান ও জমিন সৃষ্টিতে আল্লাহর যে কুদরত, এখন তিনি সেদিকে তাদের সজাগ করছেন। সা'দী বলেন, আল্লাহ তাদের এমন দলিল ধরিয়ে দিচ্ছেন যা বিবেক দিয়েই বোঝা যায়। যে পুনরুত্থানকে তারা অসম্ভব ভেবেছিল, এ দলিল দেখায় তা মোটেই অসম্ভব নয়। তাদের চুপ করতে বলা হয়নি, তাকাতে বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whichever Way You Turn",
+          "bn": "যেদিকেই মুখ ফেরাও"
+        },
+        "p": [
+          {
+            "en": "Ma bayna aydihim wa-ma khalfahum mina s-sama'i wa-l-ard: what is before them and what is behind them of the sky and the earth. The verse names two directions, and each commentary explains them in its own words. Ibn Kathir says: wherever they head and wherever they go, the sky is over them, shading them, and the earth is beneath them. He sets 51:47 and 51:48 beside it, where Allah speaks of the sky He built and the earth He spread out.",
+            "bn": "মা বাইনা আইদীহিম ওয়ামা খালফাহুম মিনাস সামাই ওয়াল আরদ: আকাশ ও পৃথিবীর যা কিছু তাদের সামনে আর যা কিছু তাদের পেছনে। আয়াত নাম নিয়েছে দুটি দিকের, আর একেক তাফসীর তা একেক কথায় বোঝায়। ইবন কাসীর বলেন: তারা যেদিকেই মুখ করুক, যেখানেই যাক, আকাশ উপর থেকে তাদের ছায়া দিচ্ছে, আর জমিন আছে পায়ের নিচে। পাশে তিনি রাখেন ৫১:৪৭ ও ৫১:৪৮ আয়াত, যেখানে আল্লাহ তাঁর বানানো আকাশ আর তাঁর বিছিয়ে দেওয়া জমিনের কথা বলেন।"
+          },
+          {
+            "en": "Qatada's words come down in two forms. Ibn Kathir gives them through Ma'mar: if you look to your right or to your left, in front of you or behind you, you see the sky and the earth. At-Tabari gives them through Sa'id: they look to their right and their left, how the sky has encompassed them. The first is almost an instruction. Anyone can test it by turning once around on the spot.",
+            "bn": "কাতাদার কথাটি দুইভাবে পৌঁছেছে। মা'মারের সূত্রে ইবন কাসীর আনেন: তুমি যদি ডানে বা বামে, সামনে বা পেছনে তাকাও, আকাশ আর পৃথিবীই দেখবে। সাঈদের সূত্রে তাবারী আনেন: তারা ডানে-বামে তাকিয়ে দেখে, আকাশ কীভাবে তাদের ঘিরে রেখেছে। প্রথম কথাটা যেন হাতে-কলমে দেখার নির্দেশ। যেকোনো মানুষ এক জায়গায় দাঁড়িয়ে একবার ঘুরে দেখতে পারে।"
+          },
+          {
+            "en": "Others hear something firmer than scenery in this. At-Tabari says they should learn that wherever they are, My earth and My sky surround them, from before and behind, from right and left. Al-Baghawi has almost the same words and adds: they do not get out of its regions, and Mine is the power over them. Al-Qurtubi says the heavens and the earth are His dominion and surround them on every side. On these readings the view that fills the eye is also an enclosure, and it has an Owner.",
+            "bn": "অন্যরা এতে শুধু দৃশ্য দেখেন না, আরও শক্ত কিছু শোনেন। তাবারী বলেন, তারা যেন জেনে নেয়, যেখানেই থাকুক আমার জমিন ও আমার আকাশ তাদের ঘিরে আছে, সামনে-পেছনে, ডানে-বামে। বাগাভী প্রায় একই কথা বলে যোগ করেন: এর সীমানা থেকে তারা বেরোতে পারে না, আর তাদের উপর ক্ষমতা আমারই। কুরতুবী বলেন, আসমান ও জমিন আল্লাহর মালিকানায়, আর এ দুটো সব দিক থেকে তাদের ঘিরে আছে। এসব ব্যাখ্যায় চোখজুড়ানো দৃশ্যটাই আবার এক বেষ্টনী, আর তার মালিক আছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Granting More, Refusing Less",
+          "bn": "বড়টা মেনে ছোটটায় আপত্তি"
+        },
+        "p": [
+          {
+            "en": "How does a look at the sky answer a joke about graves? As-Sa'di lays out the steps. Had they looked, they would have seen in the sky and the earth a power that dazzles minds. Their making, their vastness and all the creatures in them are greater than bringing people back from their graves. What, then, drives them to deny this while they accept what is bigger? Ibn Kathir reasons in the same way: He who could make skies so high and wide, and earths so low, long and broad, is able to restore bodies and revive decayed bones.",
+            "bn": "কবর নিয়ে করা ঠাট্টার জবাব আকাশের দিকে তাকালে মেলে কীভাবে? সা'দী ধাপগুলো সাজিয়ে দেন। তাকালে তারা আসমান ও জমিনে এমন কুদরত দেখত, যাতে বুদ্ধি হতবাক হয়ে যায়। এ দুটোর সৃষ্টি, বিশালতা আর ভেতরের যত মাখলুক, সব মিলিয়ে তা মানুষকে মৃত্যুর পর কবর থেকে ফিরিয়ে আনার চেয়ে বড়। তাহলে বড়টা মেনে নিয়ে ছোটটা অস্বীকার করার কারণ কী? ইবন কাসীরের যুক্তিও একই পথের: এত উঁচু ও প্রশস্ত আকাশ, এত নিচু, লম্বা ও চওড়া জমিন যিনি গড়তে পেরেছেন, তিনি দেহ ফিরিয়ে আনতে আর পচে যাওয়া হাড়ে প্রাণ দিতেও পারেন।"
+          },
+          {
+            "en": "Ibn Kathir cites 36:81 and 40:57 for this, and the reflection on 40:57 takes the comparison further. As-Sa'di then lets an answer be given for the deniers: yes, but this is news of something unseen until now; they have not witnessed it, and so they denied it. One great work stands before their eyes, the other has only been promised, and they measured the promise by their eyes instead of by its Maker.",
+            "bn": "এ কথার পক্ষে ইবন কাসীর আনেন ৩৬:৮১ ও ৪০:৫৭ আয়াত। তুলনাটি আরও বিস্তারে আছে ৪০:৫৭ আয়াতের আলোচনায়। এরপর অস্বীকারকারীদের হয়ে সা'দী একটা উত্তর তুলে ধরেন: হ্যাঁ, কিন্তু এ তো এখন পর্যন্ত গায়েবের খবর। তারা তা চোখে দেখেনি, তাই মানেনি। একটি বিরাট কাজ চোখের সামনে দাঁড়িয়ে আছে, অন্যটির শুধু ওয়াদা এসেছে। ওয়াদাটা তারা মাপল নিজের চোখ দিয়ে, যিনি ওয়াদা করেছেন তাঁকে দিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Blessing Could Turn",
+          "bn": "নিয়ামতই যখন উল্টে যেতে পারে"
+        },
+        "p": [
+          {
+            "en": "Then comes the second half: in nasha' nakhsif bihimu l-arda aw nusqit 'alayhim kisafan mina s-sama', if We will, We make the earth swallow them, or drop on them pieces of the sky. Ma'arif al-Qur'an finds two messages in the verse. One invites: ponder what has been created, and the coming of the Resurrection stops seeming improbable. The other warns: if they hold on to their denial, the very same blessings could be made a punishment for them. The two things named are the very floor and roof just pointed out.",
+            "bn": "এরপর আয়াতের দ্বিতীয় অংশ: ইন নাশা' নাখসিফ বিহিমুল আরদা আও নুসকিত আলাইহিম কিসাফাম মিনাস সামা', আমি চাইলে তাদেরসহ জমিন ধসিয়ে দিই, অথবা তাদের উপর আকাশের টুকরো ফেলে দিই। মাআরিফুল কুরআন এ আয়াতে দুটি বার্তা পায়। একটি ডাকে: সৃষ্টি নিয়ে ভাবো, কিয়ামতের আগমন আর অসম্ভব মনে হবে না। অন্যটি সতর্ক করে: অস্বীকারে অটল থাকলে এই নিয়ামতগুলোকেই তাদের জন্য শাস্তি বানিয়ে দেওয়া যায়। একটু আগে যে মেঝে আর ছাদ দেখানো হলো, নাম এসেছে ঠিক সে দুটোরই।"
+          },
+          {
+            "en": "As-Sa'di explains why such a turn would need no effort: the earth and the sky are under Our direction, and if We commanded them they would not disobey. At-Tabari reads the looking and the warning as one movement. They should see that they are surrounded and hold back from their denial, wary that We might command the earth to sink with them or the sky to fall on them in pieces. Al-Qurtubi turns it into a question: how, then, do they feel safe from the sinking and the falling?",
+            "bn": "এমন উল্টে যেতে কেন কোনো আয়োজন লাগে না, সা'দী তা বুঝিয়ে দেন: জমিন ও আসমান আমার পরিচালনার অধীন, হুকুম দিলে এরা অবাধ্য হতো না। তাবারীর কাছে তাকানো আর সতর্ক হওয়া একটাই কাজ। তারা দেখুক কীভাবে ঘেরা আছে, আর তাতে নিজেদের অস্বীকার থেকে সরে আসুক, এই ভয়ে যে আমি জমিনকে তাদের নিয়ে ধসে যেতে বা আকাশকে টুকরো হয়ে তাদের উপর পড়তে হুকুম দিতে পারি। কুরতুবী কথাটাকে প্রশ্ন বানান: তাহলে ধস আর পতন থেকে তারা নিজেদের নিরাপদ ভাবে কীভাবে?"
+          },
+          {
+            "en": "Several of them recall that this has happened. Qatada, in at-Tabari's chain, says: as We made it swallow those who were before them. The Muyassar names Qarun for the earth, and for the sky the people of Shu'ayb (AS), on whom it rained fire. Al-Qurtubi names Qarun and the Companions of the Thicket. Those accounts have their own reflections, on 28:81 and 26:189.",
+            "bn": "কয়েকজন মনে করিয়ে দেন, এমন ঘটনা আগে ঘটেছে। তাবারীর সনদে কাতাদা বলেন: যেমন তাদের আগের লোকদের আমি ধসিয়ে দিয়েছিলাম। মুয়াসসার জমিনের বেলায় কারূনের নাম নেয়, আর আকাশের বেলায় শুআইব (আঃ)-এর জাতির, যাদের উপর আগুন ঝরেছিল। কুরতুবী নাম নেন কারূন আর আইকাবাসীর। সেসব ঘটনার আলাদা আলোচনা আছে ২৮:৮১ ও ২৬:১৮৯ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "We Will, or He Wills",
+          "bn": "'আমি চাইলে', নাকি 'তিনি চাইলে'"
+        },
+        "p": [
+          {
+            "en": "The three verbs of this sentence are recited in two ways. Al-Qurtubi and al-Baghawi report that Hamza and al-Kisa'i read them with ya: if He wills, He makes the earth swallow them or drops. The others read them with nun: if We will, We do so. Al-Baghawi explains the ya by what came before, since Allah has already been mentioned. Al-Qurtubi spells out its sense, that if Allah wills He commands the earth or the sky, and says the nun expresses majesty. The pronoun changes; the will is His in both.",
+            "bn": "এ বাক্যের তিনটি ক্রিয়া দুইভাবে পড়া হয়। কুরতুবী ও বাগাভী জানান, হামযা ও কিসাঈ পড়েন ইয়া দিয়ে: তিনি চাইলে তাদেরসহ জমিন ধসিয়ে দেন বা ফেলে দেন। বাকিরা পড়েন নূন দিয়ে: আমি চাইলে তা করি। ইয়া কেন, বাগাভী তা বোঝান আগের কথা দিয়ে, কারণ আল্লাহর উল্লেখ আগেই হয়েছে। কুরতুবী সে পাঠের অর্থ খুলে দেন: আল্লাহ চাইলে জমিনকে বা আকাশকে হুকুম দেন। আর নূনের পাঠে, তাঁর কথায়, মহিমা প্রকাশ পায়। বলার ধরন বদলায়, যাঁর ইচ্ছা তিনি একই থাকেন।"
+          },
+          {
+            "en": "The word for what would fall also has two readings. Al-Qurtubi gives kisafan, with a vowel on the sin, to as-Sulami and Hafs, and kisfan, unvowelled, to the rest, and refers back to what he said in Surat al-Isra'. There he cites scholars who differ over whether the unvowelled form is singular or plural; the reflection on 17:92 sets that out. On our verse Qatada says pieces of the sky, while the Muyassar and as-Sa'di speak of punishment. None of them says how large, or how many.",
+            "bn": "যা পড়বে, তার শব্দটিরও দুই কিরাআত আছে। কুরতুবীর বর্ণনায় সীনে যবর দিয়ে কিসাফান পড়েন সুলামী ও হাফস, আর সাকিন দিয়ে কিসফান পড়েন বাকিরা। বিস্তারিতের জন্য তিনি সূরা আল-ইসরার আলোচনায় ফিরে যেতে বলেন। সেখানে তিনি আলিমদের মতভেদ আনেন, সাকিন রূপটি একবচন নাকি বহুবচন। ১৭:৯২ আয়াতের আলোচনায় তা সাজানো আছে। আমাদের আয়াতে কাতাদা বলেন আকাশের টুকরো, আর মুয়াসসার ও সা'দী বলেন আযাবের কথা। কত বড়, কয়টি, তা তাঁরা কেউ বলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Ground Still Holds",
+          "bn": "মাটি এখনো টিকে আছে কেন"
+        },
+        "p": [
+          {
+            "en": "The sentence begins with if. Al-Qurtubi says the verse tells us that He who was able to create the heavens and the earth is able to raise the dead, and able also to hasten the punishment of these people. The verse does not say that it was done. People who had just mocked Allah's Messenger ﷺ still had solid ground beneath them. Ibn Kathir calls this a delay, out of forbearance and pardon, and the reflection on 17:92 takes up his words.",
+            "bn": "বাক্যটা শুরু হয়েছে 'যদি' দিয়ে। কুরতুবী বলেন, আয়াতটি জানিয়ে দেয়: আসমান ও জমিন যিনি সৃষ্টি করতে পেরেছেন, তিনি মৃতকে ওঠাতে সক্ষম, আর এদের শাস্তি এগিয়ে আনতেও সক্ষম। তা ঘটানো হয়েছে, এমন কথা আয়াতে নেই। একটু আগে যারা আল্লাহর রাসূল ﷺ-কে নিয়ে ঠাট্টা করেছে, তাদের পায়ের নিচেও মাটি শক্তই ছিল। ইবন কাসীর একে বলেন সহনশীলতা ও ক্ষমার কারণে পিছিয়ে দেওয়া। তাঁর সে কথার আলোচনা আছে ১৭:৯২ আয়াতে।"
+          },
+          {
+            "en": "One limit must be stated plainly. The verse warns particular deniers of what Allah could do; it does not explain an earthquake, a landslide, a sinkhole or anything that falls from above today. Nobody who dies or loses a home in such an event is accused by it, and it licenses nothing against any living person or community. Whoever hears the warning can take it to his own heart, not aim it at someone else. Towards those who have been struck, it gives us no verdict to pronounce, and they are owed our help and our prayers.",
+            "bn": "একটা সীমা পরিষ্কার করে বলা দরকার। আল্লাহ কী করতে পারেন, আয়াতটি নির্দিষ্ট কিছু অস্বীকারকারীকে সে ব্যাপারে সতর্ক করে। আজকের কোনো ভূমিকম্প, পাহাড়ধস, মাটি দেবে যাওয়া বা উপর থেকে কিছু পড়ার ব্যাখ্যা এটি নয়। এমন ঘটনায় যিনি প্রাণ হারান বা ঘর হারান, এ আয়াত তাঁকে দোষী করে না। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতিও দেয় না। সতর্কবাণীটা যে শোনে, সে তা নিজের মনে নিতে পারে, অন্যের দিকে তাক করার জন্য তা নয়। বিপদে পড়া মানুষের ব্যাপারে এটি আমাদের হাতে কোনো রায় তুলে দেয় না। আমাদের সাহায্য আর দোয়া তাঁদের পাওনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In That: In What, Exactly?",
+          "bn": "'এতে' মানে ঠিক কীসে?"
+        },
+        "p": [
+          {
+            "en": "Inna fi dhalika la-aya: surely in that is a sign. The commentators do not all point to the same place. At-Tabari says it is the way the sky and the earth encompass Allah's servants. As-Sa'di says it is their creation and the creatures in them, Ibn Kathir that it is in looking at their creation, and al-Baghawi says it is what you see of them. Al-Qurtubi and the Muyassar take in more: it is everything just mentioned of Our power.",
+            "bn": "ইন্না ফী যালিকা লাআয়াহ: নিশ্চয়ই এতে আছে নিদর্শন। 'এতে' বলতে কী বোঝায়, তাফসীরকারেরা সবাই এক জায়গায় আঙুল রাখেন না। তাবারীর মতে, আসমান ও জমিন যেভাবে আল্লাহর বান্দাদের ঘিরে আছে, সেটাই। সা'দীর মতে, আসমান-জমিনের সৃষ্টি আর এদের ভেতরের যত মাখলুক। ইবন কাসীরের মতে, এদের সৃষ্টির দিকে তাকানোতে। বাগাভীর মতে, আসমান-জমিনের যা কিছু তোমরা দেখো। কুরতুবী ও মুয়াসসারের পরিধি আরও বড়: আমার কুদরতের যা কিছু এইমাত্র বলা হলো, সবটাই।"
+          },
+          {
+            "en": "They also word differently what the sign shows. For Ibn Kathir and al-Baghawi it is evidence of the very thing that was mocked, Allah's power to raise the dead. At-Tabari draws it wider: it shows that He who did this is not kept from anything He wants to do, and nothing He wills is too hard for Him. If nothing is beyond Him, then neither is the act these people had picked out to laugh at.",
+            "bn": "নিদর্শনটা কী দেখায়, সে কথাও তাঁরা একভাবে বলেন না। ইবন কাসীর ও বাগাভীর কাছে এটি ঠিক সেই জিনিসের প্রমাণ, যা নিয়ে ঠাট্টা হয়েছিল: মৃতকে ওঠানোর কুদরত আল্লাহর আছে। তাবারী আরও বড় করে বলেন: যিনি এ কাজ করেছেন, তিনি যা করতে চান তাতে তাঁকে ঠেকানোর কিছু নেই, আর তিনি যা চান তা তাঁর জন্য কঠিনও নয়। কিছুই যদি তাঁর সাধ্যের বাইরে না থাকে, তবে যে একটি কাজ বেছে নিয়ে এরা হেসেছিল, সেটিও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sign for the Returning",
+          "bn": "যে ফিরে আসে, নিদর্শন তার"
+        },
+        "p": [
+          {
+            "en": "The sky is over everyone, yet the sign is said to be li-kulli 'abdin munib, for every servant who turns back. Qatada explained munib in more than one wording: in Ibn Kathir, one who repents, and also one who comes towards Allah; in at-Tabari, one who comes forward repenting. At-Tabari's own gloss is longer: he has returned to his Lord in repentance, come back to knowing that He is One, acknowledged His lordship and yielded to His obedience. Al-Qurtubi and al-Baghawi say he returns to Allah with his heart. Ibn Kathir calls him discerning and understanding, always returning to Allah.",
+            "bn": "আকাশ সবার মাথার উপরেই আছে, তবু নিদর্শনটির কথা বলা হয়েছে লিকুল্লি আবদিম মুনীব, ফিরে আসা প্রত্যেক বান্দার জন্য। মুনীব শব্দের ব্যাখ্যায় কাতাদার একটির বেশি কথা পৌঁছেছে। ইবন কাসীরে আছে, যে তওবা করে; আবার, যে আল্লাহর দিকে এগিয়ে আসে। তাবারীতে আছে, যে তওবা করে এগিয়ে আসে। তাবারীর নিজের ব্যাখ্যা আরও লম্বা: সে তওবা করে রবের কাছে ফিরেছে, তাঁর একত্বের জ্ঞানে ফিরে এসেছে, তাঁকে রব বলে মেনেছে, তাঁর আনুগত্যে নত হয়েছে। কুরতুবী ও বাগাভী বলেন, সে অন্তর দিয়ে আল্লাহর কাছে ফেরে। ইবন কাসীর তাকে বলেন বুঝমান ও বিচক্ষণ, যে বারবার আল্লাহর কাছে ফিরে আসে।"
+          },
+          {
+            "en": "Why name this person when the sign is open to all? Because it is he, al-Qurtubi answers, who benefits from thinking about Allah's proofs and signs. As-Sa'di makes it a matter of degree. The more a servant turns to Allah, the more he gains from the signs, because his wishes and concerns already face his Lord and he goes back to Him in every affair. So he looks at created things with thought and takes a lesson, not with the heedless look that brings no benefit.",
+            "bn": "নিদর্শন তো সবার জন্য খোলা, তাহলে এ মানুষটির নাম কেন? কুরতুবীর উত্তর: আল্লাহর দলিল আর নিদর্শন নিয়ে ভেবে উপকার পায় সে-ই। সা'দী একে দেখেন কমবেশির ব্যাপার হিসেবে। বান্দা যত বেশি আল্লাহর দিকে ফেরে, নিদর্শন থেকে তত বেশি পায়। কারণ তার ইচ্ছা আর ভাবনা আগে থেকেই রবের দিকে মুখ করে আছে, প্রতিটি ব্যাপারে সে তাঁর কাছেই ফিরে যায়। তাই সৃষ্টির দিকে সে তাকায় চিন্তা আর শিক্ষা নিয়ে। সে দৃষ্টি গাফেলের দৃষ্টি নয়, যাতে কোনো লাভ নেই।"
+          },
+          {
+            "en": "There is hope in that kulli, every. What follows is this page's own reflection. The verse does not ask how far anyone had gone, or how late the turning came; it does not shut the door even on those who had been laughing. Someone who has been far from Allah for years can still be this servant. The same three words, li-kulli 'abdin munib, close 50:8, again after the sky and the earth. And the very next verse, 34:10, speaks of a servant of Allah, Dawud (AS), with whom mountains and birds were told to join in praise.",
+            "bn": "এই 'কুল্লি', 'প্রত্যেক', শব্দটায় আশা আছে। এখানে যা বলা হচ্ছে তা এ লেখার নিজের ভাবনা। কে কত দূর চলে গিয়েছিল, কত দেরিতে ফিরল, আয়াত তা জিজ্ঞেস করে না। যারা একটু আগে হাসছিল, তাদের মুখের উপরেও দরজা বন্ধ করে না। বহু বছর আল্লাহ থেকে দূরে থাকা মানুষও এই বান্দা হতে পারে। একই তিনটি শব্দ, লিকুল্লি আবদিম মুনীব, ৫০:৮ আয়াতেরও শেষে আছে, সেখানেও আকাশ আর পৃথিবীর কথার পরে। আর ঠিক পরের আয়াত ৩৪:১০ বলে আল্লাহর এক বান্দা দাঊদ (আঃ)-এর কথা, যাঁর সঙ্গে তাসবীহে যোগ দিতে বলা হয়েছিল পাহাড় আর পাখিদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking for Guard on Every Side",
+          "bn": "সব দিক থেকে হেফাজতের দোয়া"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse or gives an occasion for it. One general narration does share its directions, and the link is ours. Abu Dawud (5074) relates from 'Abdullah ibn 'Umar (RA) that the Messenger of Allah ﷺ never gave up certain supplications, evening and morning. In them he asks to be guarded in front and behind, right and left, and from above, and seeks refuge from harm that comes from below. Waki', one of its narrators, explains that last part as being swallowed by the earth. Abu Dawud gives no grading; the reflection on 7:17 has the wording.",
+            "bn": "এখানে যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি, নাযিলের কোনো উপলক্ষও বলেনি। তবে একটি সাধারণ বর্ণনায় এ আয়াতের দিকগুলো পাওয়া যায়; মিলটা আমাদের টানা। আবু দাউদ (৫০৭৪) আবদুল্লাহ ইবন উমর (রাঃ) থেকে বর্ণনা করেন, সন্ধ্যায় ও সকালে রাসূলুল্লাহ ﷺ কিছু দোয়া কখনো ছাড়তেন না। তাতে তিনি সামনে-পেছনে, ডানে-বামে ও উপর থেকে হেফাজত চান, আর নিচ থেকে আসা ক্ষতি থেকে আশ্রয় চান। বর্ণনাকারীদের একজন, ওয়াকী, শেষ অংশের ব্যাখ্যা দেন মাটিতে ধসে যাওয়া। আবু দাউদ কোনো মান উল্লেখ করেননি। দোয়ার কথাগুলো আছে ৭:১৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "So a believer can carry this verse through a day. The deniers were asked to look around them and take warning; whoever turns back looks around and asks for shelter, from Him who alone holds both the ground and the sky. Step outside once today and do what Qatada described: right, left, in front, behind. Then let the looking end where the verse ends, in a turning back.",
+            "bn": "মুমিন তাই সারা দিন এ আয়াত সঙ্গে রাখতে পারে। অস্বীকারকারীদের বলা হয়েছিল চারপাশে তাকিয়ে সতর্ক হতে। যে ফিরে আসে, সে চারপাশে তাকিয়ে আশ্রয় চায়, তাঁরই কাছে, যিনি একা মাটি আর আকাশ দুটোই ধরে রেখেছেন। তাই আজ একবার বাইরে গিয়ে কাতাদা যেমন বলেছেন তেমনই তাকান: ডানে, বামে, সামনে, পেছনে। তারপর আয়াত যেখানে শেষ হয়েছে, আপনার তাকানোও শেষ হোক সেখানে, ফিরে আসায়।"
+          }
+        ]
+      }
+    ]
+  },
   "34:10": {
     "sections": [
       {

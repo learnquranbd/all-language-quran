@@ -80917,6 +80917,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Everything you hold or hope for is in Allah's hand, and you are on your way back to Him. Glorify Him, and use what He gave you as someone who will return.",
     "lessonBn": "আপনার যা আছে আর যা আপনি চান, সবই আল্লাহর হাতে, আর আপনিও তাঁর কাছেই ফিরছেন। তাঁর পবিত্রতা ঘোষণা করুন, আর তাঁর দেওয়া সব কিছু কাজে লাগান এ কথা মনে রেখে যে ফিরতে হবে।"
+  },
+  "34:9": {
+    "reflectionEn": "They had just laughed at the idea of being made again. The verse does not laugh back. It asks them to look: the sky in front of them and behind them, the ground in front and behind. There is no direction in which a person can turn and find neither. Then it says something we rarely think while walking: this ground could open, and something of that sky could fall. It did not happen to them, and that quiet was a kindness, not a proof that no one is there. The verse closes with hope. The sign is not only for those who never strayed, but for every servant who turns back. I stood under this sky today. Did I see it, and did it turn me towards anyone?",
+    "reflectionBn": "একটু আগেই তারা হেসেছে: মরার পর আবার নাকি গড়া হবে! আয়াত পাল্টা হাসে না, শুধু তাকাতে বলে। সামনে আকাশ, পেছনে আকাশ। সামনে মাটি, পেছনেও মাটি। এমন কোনো দিক নেই, যেদিকে ফিরলে এ দুটোর একটাও চোখে পড়বে না। এরপর আসে এমন কথা, যা হাঁটতে হাঁটতে আমাদের মনেই আসে না: এই মাটি ফাঁক হয়ে যেতে পারে, ওই আকাশের কিছু ভেঙে পড়তেও পারে। তাদের বেলায় তা হয়নি। সেই শান্ত থাকাটা ছিল দয়া, কেউ নেই তার প্রমাণ নয়। আয়াতের শেষে আছে আশা। নিদর্শনটা শুধু তাদের জন্য নয়, যারা কখনো পথ হারায়নি; যে বান্দাই ফিরে আসে, তার জন্য। আজও আমি এই আকাশের নিচে দাঁড়িয়েছি। আমি কি তা দেখেছি? দেখে কি কারও দিকে ফিরেছি?",
+    "pointsEn": [
+      "When did I last look at the sky for no reason except to think about who made it?",
+      "Which promise of Allah do I find hard to picture, though I live every day inside something greater that He made?",
+      "What do I treat as guaranteed, like the floor under my bed, that is really being held for me?",
+      "When nothing bad follows my wrongdoing, do I read the quiet as permission or as time to return?",
+      "What is one thing I could turn back from today, so that the signs around me start to speak?"
+    ],
+    "pointsBn": [
+      "কে বানিয়েছেন, শুধু এটুকু ভাবার জন্য শেষ কবে আকাশের দিকে তাকিয়েছি?",
+      "আল্লাহর কোন ওয়াদাটা কল্পনা করতে আমার কষ্ট হয়, অথচ তাঁরই গড়া এর চেয়ে বড় কিছুর ভেতরে আমি রোজ বাস করি?",
+      "খাটের নিচের মেঝের মতো কোন জিনিসকে আমি নিশ্চিত ধরে নিয়েছি, যা আসলে আমার জন্য ধরে রাখা হচ্ছে?",
+      "অন্যায় করার পরও যখন খারাপ কিছু ঘটে না, সেই নীরবতাকে আমি কি অনুমতি ভাবি, নাকি ফিরে আসার সময়?",
+      "আজ কোন একটা জিনিস থেকে ফিরে আসতে পারি, যাতে চারপাশের নিদর্শনগুলো আমার সঙ্গে কথা বলতে শুরু করে?"
+    ],
+    "lessonEn": "Look at the sky and the earth around you, remember that they hold by Allah's leave alone, and let the sight turn you back to Him while there is time.",
+    "lessonBn": "চারপাশের আকাশ ও পৃথিবীর দিকে তাকান, মনে রাখুন এগুলো টিকে আছে শুধু আল্লাহর অনুমতিতে, আর সময় থাকতে সেই দেখাই যেন আপনাকে তাঁর দিকে ফিরিয়ে আনে।"
   }
 };
 
