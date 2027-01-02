@@ -2527,6 +2527,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "74:29": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words, Three Pictures",
+          "bn": "দুই শব্দে তিন ছবি"
+        },
+        "p": [
+          {
+            "en": "Lawwahatun lil-bashar. The answer to the question of 74:27, what is Saqar, goes on with two Arabic words. The verse before said what the Fire leaves, which is nothing, and the reflection on 74:28 stays with that. Now comes a word that describes the Fire itself. A word search of the Qur'an finds lawwahah only here. The other five words from its root are all nouns for tablets or planks (7:145, 7:150, 7:154, 54:13, 85:22). That count is this article's own, and none of the commentaries read here builds on it.",
+            "bn": "লাওওয়াহাতুল লিল বাশার। ৭৪:২৭ আয়াতে প্রশ্ন ছিল, সাকার কী। তার জবাব এগিয়ে চলেছে আরবি দুটি শব্দে। আগের আয়াত জানিয়েছে আগুন কী বাকি রাখে: কিছুই না। সে কথা আছে ৭৪:২৮ আয়াতের আলোচনায়। এবার এল এমন এক শব্দ, যা খোদ আগুনের বর্ণনা দেয়। কুরআনে খুঁজলে লাওওয়াহাহ শব্দটি কেবল এখানেই মেলে। একই ধাতুর বাকি পাঁচটি শব্দের সব কটিই ফলক বা তক্তার নাম (৭:১৪৫, ৭:১৫০, ৭:১৫৪, ৫৪:১৩, ৮৫:২২)। এ গণনা এই প্রবন্ধের নিজের, এখানে পড়া কোনো তাফসীর এর উপর কিছু দাঁড় করায়নি।"
+          },
+          {
+            "en": "The commentators draw three pictures from the word: a Fire that alters the skin, a Fire that comes into view, and a Fire that parches. On the grammar they differ only a little. At-Tabari, al-Qurtubi and al-Baghawi make the word a description of Saqar. At-Tabari even answers a small puzzle: lawwahah is indefinite while Saqar is a definite name, yet the nominative sits well, he says, because of the sense of praise in it. We take him to mean a description that is being stressed. Ibn 'Ashur counts it as the third thing said about Saqar.",
+            "bn": "শব্দটি থেকে তাফসীরকারেরা তিনটি ছবি আঁকেন। এক আগুন, যা চামড়া বদলে দেয়। এক আগুন, যা চোখের সামনে ভেসে ওঠে। এক আগুন, যা পিপাসায় কাতর করে। ব্যাকরণে তাঁদের তফাত সামান্য। তাবারী, কুরতুবী ও বাগাভী শব্দটিকে সাকারের বিশেষণ ধরেন। ছোট একটি ধাঁধারও জবাব দেন তাবারী: লাওওয়াহাহ অনির্দিষ্ট শব্দ, আর সাকার নির্দিষ্ট নাম। তবু এখানে পেশ মানানসই, কারণ এতে 'মাদহ' বা প্রশংসার অর্থ আছে। আমরা বুঝি, তিনি বলতে চান, গুণটি এখানে জোর দিয়ে বলা হচ্ছে। ইবন আশূরের হিসাবে সাকার সম্পর্কে এটি তৃতীয় কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Insult to Anyone's Colour",
+          "bn": "কারও গায়ের রঙের অপমান নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly, before the readings are set out. Some commentators will speak of blackening. They mean what burning does to skin, any skin, in the Fire. They are not speaking of a complexion. Dark skin is no punishment and no sign of one; it is how Allah made many of His servants, among them people He honoured. The Qur'an counts the difference of human colours among His signs (30:22). Anyone who turns this verse into a taunt about colour has left its meaning behind. The reflection on 80:40 says the same of the darkened faces of that Day.",
+            "bn": "পাঠগুলো খুলে বলার আগে একটি বিষয় সোজাসুজি বলা দরকার। কোনো কোনো তাফসীরকার সামনে কালো হওয়ার কথা বলবেন। তাতে তাঁরা বোঝান আগুনে পুড়লে চামড়ার যে দশা হয়, তা সে যে রঙের চামড়াই হোক। তাঁরা কারও গায়ের রঙের কথা বলছেন না। কালো চামড়া কোনো শাস্তি নয়, শাস্তির চিহ্নও নয়। আল্লাহ তাঁর বহু বান্দাকে এ রঙেই গড়েছেন, তাঁদের মধ্যে এমন মানুষও আছেন যাঁদের তিনি সম্মানিত করেছেন। মানুষের রঙের ভিন্নতাকে কুরআন আল্লাহর নিদর্শনের মধ্যে গুনেছে (৩০:২২)। যে এ আয়াতকে গায়ের রং নিয়ে খোঁটা দেওয়ার কাজে লাগায়, সে আয়াতের অর্থ থেকে সরে গেছে। সেদিনের মলিন মুখগুলো নিয়ে ৮০:৪০ আয়াতের আলোচনাও একই কথা বলে।"
+          },
+          {
+            "en": "Nor does the verse point at anybody living. It describes the Fire, in a passage that answers one man's verdict on the Qur'an, and it licenses nothing against any living person or community: no contempt, no cruelty, no announcement of where someone will end. That is known to Allah alone. Burning a human being, or mocking someone scarred by fire, illness or hard labour under the sun, finds no support in it. If your own skin carries such marks, nothing here calls them a punishment. A general teaching in Sahih Muslim (2564), quoted in the reflection on 34:37, says that Allah looks at hearts and deeds and not at faces.",
+            "bn": "জীবিত কারও দিকে আয়াতটি আঙুলও তোলে না। এটি আগুনের বর্ণনা, এমন এক অংশে, যা কুরআন সম্পর্কে একজন মানুষের রায়ের জবাব। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না: অবজ্ঞার নয়, নিষ্ঠুরতার নয়, কার ঠিকানা কোথায় তা ঘোষণা করারও নয়। সে কথা একমাত্র আল্লাহই জানেন। মানুষকে পোড়ানো, কিংবা আগুন, অসুখ বা রোদে খাটুনির দাগ নিয়ে কাউকে ঠাট্টা করা এ আয়াতে কোনো সমর্থন পায় না। আপনার নিজের চামড়ায় এমন দাগ থাকলে জানবেন, এখানে কোথাও তাকে শাস্তি বলা হয়নি। সহীহ মুসলিমে (২৫৬৪) একটি সাধারণ শিক্ষা আছে, যা ৩৪:৩৭ আয়াতের আলোচনায় উদ্ধৃত: আল্লাহ দেখেন অন্তর ও আমল, চেহারা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Changed by the Noon Heat",
+          "bn": "দুপুরের রোদে বদলে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "The first picture begins in ordinary speech. Al-Qurtubi glosses lawwahah as mughayyirah, altering, from lahahu, said of something that has changed a person. The Arabs, he adds, say this of cold, heat, sickness and grief. Ibn 'Ashur defines lawh as a change that comes over a thing itself, from pain and the like. Tantawi notes that the form is intensive, and gives the everyday use: the sun lawwahat-hu, it darkened the outside of a man's body and his limbs. On this reading the verse takes what weather and sorrow do slowly and says it of the Fire.",
+            "bn": "প্রথম ছবিটির শুরু রোজকার কথাবার্তায়। কুরতুবী লাওওয়াহাহ শব্দের অর্থ করেন মুগায়্যিরাহ, যা বদলে দেয়। এর মূলে আছে 'লাহাহু', কোনো কিছু যখন মানুষকে বদলে দেয় তখন বলা হয়। তিনি জানান, আরবেরা কথাটি বলে শীত, গরম, অসুখ আর দুঃখের বেলায়। ইবন আশূরের সংজ্ঞায় 'লাওহ' মানে ব্যথা বা তেমন কিছুর কারণে কোনো জিনিসের নিজেরই বদলে যাওয়া। তানতাবী বলেন, শব্দের গড়নটি আধিক্য বোঝায়। রোজকার ব্যবহারও দেখান তিনি: সূর্য তাকে 'লাওওয়াহাতহু', অর্থাৎ তার শরীরের বাইরের দিক আর হাত-পা কালচে করে দিয়েছে। এ পাঠে আবহাওয়া আর শোক যা ধীরে ধীরে করে, আয়াত সেই কথাই বলছে আগুন সম্পর্কে।"
+          },
+          {
+            "en": "To show the word at work, al-Qurtubi quotes old poetry. A woman asks: what has changed you, traveller? He answers: cousin, the midday heats have changed me (our translation). Ibn 'Ashur repeats the line and admits that he could not find who composed it. In a second line a woman named Hind is surprised to see the speaker wan, and the hot winds are blamed. The man is wan there, not dark. Of fire, Ibn 'Atiyya notes, the Arabs use the verb for burning and blackening. So, as this article reads it, the verb itself speaks of being worn and changed, and no single colour belongs to it.",
+            "bn": "শব্দটির ব্যবহার দেখাতে কুরতুবী পুরোনো কবিতা আনেন। এক নারী জিজ্ঞেস করে: মুসাফির, কিসে তোমাকে এমন বদলে দিল? সে জবাব দেয়: চাচাতো বোন, দুপুরের খরতাপ আমাকে বদলে দিয়েছে (আমাদের অনুবাদ)। ইবন আশূরও পঙ্‌ক্তিটি আনেন, আর স্বীকার করেন, এটি কার রচনা তা তিনি খুঁজে পাননি। আরেক পঙ্‌ক্তিতে হিন্দ নামের এক নারী বক্তাকে ফ্যাকাশে দেখে অবাক হয়, আর দায় পড়ে গরম হাওয়ার উপর। লোকটি সেখানে ফ্যাকাশে, কালো নয়। ইবন আতিয়্যা জানান, আগুনের বেলায় আরবেরা ক্রিয়াটি বলে পোড়ানো ও কালো করার অর্থে। তাই এ প্রবন্ধের পাঠে ক্রিয়াটি নিজে বলে ধকলে বদলে যাওয়ার কথা, কোনো একটি রং তার নিজস্ব নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Early Voices on the Skin",
+          "bn": "চামড়া নিয়ে প্রথম যুগের কথা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives his own gloss first: altering the skin of its people. Then he brings the early voices. Mujahid explains bashar as the skin. Qatada says the Fire burns the skin, and Ibn 'Abbas (RA) and ad-Dahhak say it burns a human being's skin. Ibn Zayd says it changes and burns the skin and alters their colours. Abu Razin is the most vivid: it scorches the skin once and leaves it blacker than the night. Ibn Kathir, whose comment is a few lines long, passes on only reports that at-Tabari also has.",
+            "bn": "তাবারী আগে নিজের ব্যাখ্যা দেন: আগুন তার বাসিন্দাদের চামড়া বদলে দেয়। তারপর আনেন প্রথম যুগের কথাগুলো। মুজাহিদ 'বাশার'-এর অর্থ করেন চামড়া। কাতাদা বলেন, আগুন চামড়া পুড়িয়ে দেয়। ইবন আব্বাস (রাঃ) ও দাহহাক বলেন, তা মানুষের চামড়া পোড়ায়। ইবন যায়দ বলেন, চামড়া বদলে দেয়, পুড়িয়ে দেয়, তাদের রং পাল্টে দেয়। সবচেয়ে জীবন্ত বর্ণনা আবু রাযীনের: চামড়াকে একবার ঝলসে দেয়, আর তা রাতের চেয়েও কালো হয়ে যায়। ইবন কাসীরের আলোচনা কয়েক লাইনের। তিনি যেসব বর্ণনা আনেন, তার সবই তাবারীর কাছেও আছে।"
+          },
+          {
+            "en": "Later commentators weigh this picture, and several lean to it. Ibn 'Atiyya calls it the view of the great majority of people. Ash-Shawkani finds it more likely than the reading in which the Fire appears, and says most commentators went that way. Al-Baghawi opens with it, and so does the Muyassar: altering the skin, blackening it, burning it. Small differences remain inside it. Al-Qurtubi has Abu Razin speak of their faces, where at-Tabari's report has the skin.",
+            "bn": "পরের তাফসীরকারেরা এ ছবিটি যাচাই করেন, আর কয়েকজন এর দিকে ঝোঁকেন। ইবন আতিয়্যা একে বলেন অধিকাংশ মানুষের মত। যে পাঠে আগুন সামনে ভেসে ওঠে, শাওকানী তার চেয়ে এটিকে জোরালো মনে করেন, আর বলেন, অধিকাংশ তাফসীরকার এ পথেই গেছেন। বাগাভী এটি দিয়েই শুরু করেন। মুয়াসসারেও তা-ই: চামড়া বদলে দেয়, কালো করে, পুড়িয়ে দেয়। ভেতরে ছোটখাটো তফাত থেকে যায়। কুরতুবীর বর্ণনায় আবু রাযীন বলেন তাদের মুখের কথা, তাবারীর বর্ণনায় চামড়ার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Suspected Slip of the Pen",
+          "bn": "কলমের ভুলের সন্দেহ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari closes with a report that does not fit the rest. Through 'Ali ibn Abi Talha it has Ibn 'Abbas (RA) explain lawwahah with another word, mu'arridah, roughly exposing in our rendering. At-Tabari does not build on it. I fear, he writes, that this report is a mistake, and that mu'arridah stands where mughayyirah, altering, should be, but that someone misread it. On the page, we may add, the two Arabic words begin and end alike. If he is right, this report too belongs with the first picture.",
+            "bn": "তাবারী শেষ করেন এমন এক বর্ণনা দিয়ে, যা বাকিগুলোর সঙ্গে মেলে না। আলী ইবন আবী তালহার সূত্রে সেখানে ইবন আব্বাস (রাঃ) লাওওয়াহাহ শব্দের অর্থ করেন অন্য একটি শব্দে: মুআররিদাহ, আমাদের অনুবাদে মোটামুটি 'যা সামনে মেলে ধরে'। তাবারী এর উপর কিছু দাঁড় করান না। তিনি লেখেন, আমার আশঙ্কা, এ বর্ণনাটি ভুল। যেখানে মুগায়্যিরাহ, অর্থাৎ 'যা বদলে দেয়', থাকার কথা, সেখানে মুআররিদাহ বসে গেছে, কেউ শব্দটি ভুল পড়েছে। আমরা যোগ করতে পারি, লেখার পাতায় আরবি শব্দ দুটির শুরু আর শেষ একই রকম। তাঁর ধারণা ঠিক হলে এ বর্ণনাও প্রথম ছবিরই অংশ।"
+          },
+          {
+            "en": "His way of handling it teaches something too, and this is our own remark. He could have left the odd report out, or smoothed it over. Instead he hands it on with its chain, says what troubles him, and keeps to I fear, because he cannot prove it. It is a fair model for anyone who passes on a saying about the religion today.",
+            "bn": "তিনি যেভাবে বর্ণনাটি সামলেছেন, তাতেও শেখার কিছু আছে। এ মন্তব্য আমাদের নিজের। বেমানান বর্ণনাটি তিনি বাদ দিতে পারতেন, কিংবা ঘষেমেজে মিলিয়ে দিতে পারতেন। তা না করে সনদসহ তুলে দিলেন, খটকাটা কোথায় তা বললেন, আর থামলেন 'আমার আশঙ্কা' কথাটিতে, কারণ প্রমাণ তাঁর হাতে নেই। আজ যিনি দীনের কোনো কথা অন্যকে পৌঁছে দেন, তাঁর জন্যও এটি ভালো নমুনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen From Very Far Away",
+          "bn": "বহু দূর থেকে দেখা"
+        },
+        "p": [
+          {
+            "en": "The second picture takes lawwahah from laha in the sense of appearing. Al-Qurtubi and al-Baghawi report it from al-Hasan and Ibn Kaysan: Jahannam shows itself to them until they see it with their own eyes. Both set 26:91 beside it, where the Blaze is brought out into view. Others point to 79:36, whose own reflection follows that seeing. Ar-Razi compares the verb to a flash, as lightning flashes. Al-Mawardi offers a thought of his own: it appears in its terror so that it is harder for those who go on to it and a greater joy for those kept safe.",
+            "bn": "দ্বিতীয় ছবিতে লাওওয়াহাহ এসেছে 'লাহা' থেকে, যার অর্থ প্রকাশ পাওয়া। কুরতুবী ও বাগাভী এটি আনেন আল-হাসান ও ইবন কায়সান থেকে: জাহান্নাম তাদের সামনে ভেসে উঠবে, শেষে তারা নিজের চোখে তা দেখবে। দুজনেই পাশে রাখেন ২৬:৯১ আয়াত, যেখানে জাহান্নামকে সামনে আনা হয়। অন্যেরা দেখান ৭৯:৩৬ আয়াত, সেই দেখার কথা আছে ওই আয়াতের আলোচনায়। রাযী ক্রিয়াটির তুলনা দেন ঝলকের সঙ্গে, বিদ্যুৎ যেমন ঝলকায়। মাওয়ার্দী নিজের একটি ভাবনা যোগ করেন: আগুন তার ভয়াবহতা নিয়ে দেখা দেয়, যাতে যারা তাতে যাবে তাদের জন্য তা আরও কঠিন হয়, আর যারা বেঁচে গেছে তাদের আনন্দ আরও বাড়ে।"
+          },
+          {
+            "en": "A distance often travels with this reading: five hundred years' journey. The commentaries do not agree on who said it. Al-Qurtubi gives it to Ibn 'Abbas (RA), Ibn 'Atiyya to al-Hasan and Ibn Kaysan, and ar-Razi to al-Hasan and al-Asamm. None of them shows a chain for it, and none says the Prophet ﷺ said it. So it stays here as a saying with several names attached. The point it serves does not depend on the figure: on this reading, the Fire is seen long before it is reached.",
+            "bn": "এ পাঠের সঙ্গে প্রায়ই একটি দূরত্বের কথা আসে: পাঁচশ বছরের পথ। কথাটা কার, তা নিয়ে তাফসীরগুলো একমত নয়। কুরতুবী বলেন ইবন আব্বাস (রাঃ)-এর। ইবন আতিয়্যা বলেন আল-হাসান ও ইবন কায়সানের। রাযী বলেন আল-হাসান ও আসাম্মের। কেউই এর কোনো সনদ দেখান না, কেউ বলেনও না যে এটি নবী ﷺ-এর কথা। তাই এখানে এটি রইল কয়েকটি নাম জুড়ে থাকা একটি উক্তি হিসেবে। যে কথা বোঝাতে এটি আনা, তা সংখ্যার উপর নির্ভর করে না: এ পাঠে আগুনে পৌঁছানোর অনেক আগেই তা দেখা যায়।"
+          },
+          {
+            "en": "The choice reaches the second word as well. Bashar can be human beings, or the plural of basharah, the outer skin. Al-Qurtubi reasons that if the Fire appears, it must appear to people, for skins do not see; if it alters, either sense is possible. He credits the first meaning to al-Akhfash and most, and the second to Mujahid and Qatada. Ash-Shawkani gives most to the skin instead. So even the count of who stood where is disputed. How the word echoes through this passage is followed in the reflection on 74:26.",
+            "bn": "কোন পাঠ নেওয়া হচ্ছে, তার প্রভাব পড়ে দ্বিতীয় শব্দটিতেও। 'বাশার' মানে মানুষ হতে পারে, আবার 'বাশারাহ' অর্থাৎ বাইরের চামড়ার বহুবচনও হতে পারে। কুরতুবীর যুক্তি: আগুন যদি দেখা দেয়, তবে মানুষকেই দেখা দেবে, চামড়া তো দেখে না। আর যদি বদলে দেয়, তবে দুই অর্থই চলে। প্রথম অর্থটি তিনি আখফাশ ও অধিকাংশের বলে জানান, দ্বিতীয়টি মুজাহিদ ও কাতাদার। শাওকানী কিন্তু অধিকাংশকে রাখেন চামড়ার দিকে। কে কোন দিকে ছিলেন, সে হিসাবও তাই এক নয়। এ অংশে শব্দটি কীভাবে ফিরে ফিরে আসে, তা আছে ৭৪:২৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Thirst, a Bone, a Cold",
+          "bn": "পিপাসা, হাড় আর শীত"
+        },
+        "p": [
+          {
+            "en": "Less common readings stand beside these two. Al-Akhfash, as al-Qurtubi and al-Mawardi report, takes lawh as severe thirst, so that the Fire parches its people, and he brings a line of verse for it. Al-Mawardi adds 'Atiyya, who says it burns the skin until the bone shows, which joins the burning to the appearing. Zayd ibn Aslam, in at-Tabari, uses the verse's own verb of their bodies upon the Fire and says no more, and al-Baghawi counts him with those who say it burns the skin. As-Sa'di widens the picture: the Fire unsettles them with the severity of its heat and of its cold.",
+            "bn": "এ দুটির পাশে কম প্রচলিত কয়েকটি পাঠও আছে। কুরতুবী ও মাওয়ার্দীর বর্ণনায় আখফাশ 'লাওহ'-এর অর্থ করেন তীব্র পিপাসা। তাহলে আগুন তার বাসিন্দাদের পিপাসায় কাতর করে। প্রমাণ হিসেবে তিনি একটি পঙ্‌ক্তিও আনেন। মাওয়ার্দী আতিয়্যার কথাও আনেন: চামড়া এমনভাবে পোড়ায় যে হাড় বেরিয়ে পড়ে। এতে পোড়ানো আর প্রকাশ পাওয়া, দুই অর্থই মিলে যায়। তাবারীর বর্ণনায় যায়দ ইবন আসলাম আগুনের উপর তাদের দেহের কথা বলতে গিয়ে আয়াতের ক্রিয়াটিই ব্যবহার করেন, এর বেশি কিছু বলেন না। বাগাভী তাঁকে রাখেন তাঁদের দলে, যাঁরা বলেন আগুন চামড়া পোড়ায়। সা'দী ছবিটি আরও বড় করেন: আগুন তার প্রচণ্ড গরম আর প্রচণ্ড শীত দিয়ে তাদের অস্থির করে তোলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Can It Darken What It Destroys?",
+          "bn": "পুড়িয়ে শেষ করলে কালো কীভাবে?"
+        },
+        "p": [
+          {
+            "en": "The two main pictures did not simply sit side by side. Ar-Razi records an objection from those who held that the Fire appears. The verse before says it leaves nothing and spares nothing. How, they asked, could the same Fire then be described as blackening skin? The thought, as we understand it, is that what has been consumed has no skin left to darken. The objection deserves a hearing, because it reads the two verses together and asks that the second make sense after the first.",
+            "bn": "প্রধান দুই ছবি কেবল পাশাপাশি বসে থাকেনি। যাঁরা বলতেন আগুন দেখা দেয়, রাযী তাঁদের একটি আপত্তি তুলে ধরেন। আগের আয়াত বলছে, তা কিছুই বাকি রাখে না, কিছুই ছেড়ে দেয় না। তাহলে সেই আগুনকেই আবার চামড়া কালো করে বলে বর্ণনা করা যায় কীভাবে? আমরা বুঝি, কথাটি এই: যা পুড়ে শেষ, তার তো কালো হওয়ার মতো চামড়াই থাকে না। আপত্তিটি শোনার মতো। এটি দুই আয়াতকে একসঙ্গে পড়ে, আর চায় দ্বিতীয়টি যেন প্রথমটির পরেও অর্থপূর্ণ থাকে।"
+          },
+          {
+            "en": "Al-Alusi gathers answers. The Fire may blacken at the first meeting, then burn and destroy. Or 74:28 may describe those inside it, and this verse those who come near. He sees a weakness in such answers, since the milder thing would then be named last, and adds another: the passage lists dreadful qualities without meaning to climb from one to the next. Ibn 'Ashur, explaining 74:28, points to 4:56, where skins are replaced each time they are burned, a verse with its own reflection. He does not use it for this objection, but it seems to us to ease it.",
+            "bn": "আলূসী কয়েকটি জবাব একত্র করেন। হতে পারে, আগুন প্রথম ছোঁয়ায় কালো করে, তারপর পুড়িয়ে ধ্বংস করে। কিংবা ৭৪:২৮ বলছে যারা ভেতরে আছে তাদের কথা, আর এ আয়াত যারা কাছে আসে তাদের কথা। এমন জবাবে তিনি একটি দুর্বলতা দেখেন, কারণ তাতে হালকা কথাটি পরে আসে। তাই আরেকটি জবাব যোগ করেন: এখানে ভয়াবহ গুণগুলো একে একে বলা হচ্ছে, ধাপে ধাপে উপরে ওঠা উদ্দেশ্য নয়। ৭৪:২৮ বোঝাতে গিয়ে ইবন আশূর ৪:৫৬ আয়াত দেখান, যেখানে চামড়া যতবার পোড়ে, ততবার বদলে দেওয়া হয়। সে আয়াতের আলাদা আলোচনা আছে। এ আপত্তির জবাবে তিনি তা আনেননি, তবে আমাদের মনে হয়, এতে আপত্তিটি হালকা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Blackened, Then Growing Again",
+          "bn": "কালো হওয়ার পর আবার অঙ্কুর"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here brings a hadith of the Prophet ﷺ to explain this verse. One general narration, which they do not connect to it, also speaks of people blackened in the Fire, and does not end there. A narration close to it is in Sahih Muslim (185), and part of its wording is in the reflection on 20:74. The one given whole below is in Sahih al-Bukhari (22), where Abu Sa'id al-Khudri (RA) relates it from the Prophet ﷺ.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের ব্যাখ্যায় নবী ﷺ-এর কোনো হাদীস আনে না। তবে একটি সাধারণ হাদীস আছে, যা তাঁরা এর সঙ্গে জোড়েননি। সেখানেও কালো হয়ে যাওয়ার কথা আছে, কিন্তু কথা সেখানে শেষ হয় না। এর কাছাকাছি আরেকটি হাদীস আছে সহীহ মুসলিমে (১৮৫), তার কিছু অংশ আছে ২০:৭৪ আয়াতের আলোচনায়। নিচে পুরোটা দেওয়া হলো সহীহ বুখারীর (২২) হাদীসটি, নবী ﷺ থেকে যা বর্ণনা করেন আবু সাঈদ খুদরী (রাঃ)।"
+          },
+          {
+            "en": "He ﷺ said: \"When the people of Paradise will enter Paradise and the people of Hell will go to Hell, Allah will order those who have had faith equal to the weight of a grain of mustard seed to be taken out from Hell. So they will be taken out but (by then) they will be blackened (charred). Then they will be put in the river of Haya' (rain) or Hayat (life) (the Narrator is in doubt as to which is the right term), and they will revive like a grain that grows near the bank of a flood channel. Don't you see that it comes out yellow and twisted\"",
+            "bn": "সহীহ বুখারীর (২২) এই হাদীসে নবী ﷺ বলেছেন: \"জান্নাতীরা জান্নাতে প্রবেশ করবে, আর জাহান্নামীরা জাহান্নামে। তারপর আল্লাহ তাআলা বলবেন: যার অন্তরে সরিষার দানা পরিমাণ ঈমান ছিল, তাকে বের করে আনো। তখন তাদের সেখান থেকে বের করা হবে, ততক্ষণে তারা কালো হয়ে গেছে। এরপর তাদের ফেলা হবে 'হায়া' (বৃষ্টি) বা 'হায়াত' (জীবন) নদীতে (কোন শব্দটি, তা নিয়ে বর্ণনাকারী মালিকের সন্দেহ)। তখন তারা বেড়ে উঠবে, যেমন স্রোতের ধারে বীজ গজিয়ে ওঠে। তুমি কি দেখনি, তা হলদে ও পেঁচানো হয়ে বের হয়?\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Here the blackening is real, and it is not the last word. What outlasts it is faith that no eye on earth could have weighed. That is no reason to be careless, for nobody would choose that road to the river. It is a reason not to despair, and not to write anyone off. If this verse frightens you, 39:53 is also for you: do not despair of Allah's mercy. The traveller in the old line was changed by heat he could not avoid. This warning comes early, while a prayer, an apology or a debt repaid can still change us in the other direction.",
+            "bn": "কালো হয়ে যাওয়া এখানে সত্যি, কিন্তু সেটাই শেষ কথা নয়। তার পরেও যা টিকে থাকে, তা হলো ঈমান, দুনিয়ার কোনো চোখ যার ওজন নিতে পারত না। এতে গা-ছাড়া হওয়ার কারণ নেই, কারণ ওই নদীতে পৌঁছাতে কেউ সে পথ বেছে নেবে না। কারণ আছে নিরাশ না হওয়ার, আর কাউকে বাতিল না ভাবার। এ আয়াতে ভয় লাগলে ৩৯:৫৩ আয়াতটিও আপনার জন্য: আল্লাহর রহমত থেকে নিরাশ হবেন না। পুরোনো পঙ্‌ক্তির মুসাফির বদলে গিয়েছিল এমন গরমে, যা এড়ানোর উপায় তার ছিল না। এ সতর্কবাণী এসেছে আগেভাগে, যখন একটি নামায, একবার মাফ চাওয়া কিংবা শোধ করা একটি ঋণ আমাদের এখনো অন্য দিকে বদলে দিতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "74:30": {
     "sections": [
       {

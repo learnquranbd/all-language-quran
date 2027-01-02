@@ -83155,6 +83155,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer this question with your tongue and with your day: the One who made you from so little is able to raise the dead, so live as someone who will meet Him.",
     "lessonBn": "এ প্রশ্নের জবাব মুখে দিন, দিনের কাজেও দিন। এত সামান্য থেকে যিনি আপনাকে বানিয়েছেন, মৃতকে ওঠাতেও তিনি সক্ষম। তাই এমনভাবে বাঁচুন, যেন তাঁর সঙ্গে দেখা হবেই।"
+  },
+  "74:29": {
+    "reflectionEn": "A traveller comes home and someone asks what has changed him. The midday heat, he says. Arabic has an everyday word for what sun, sickness and grief do to a person, and many hear a strong form of it in this verse about the Fire. They heard a heat that alters the skin. Others heard a Fire that shows itself to people from far away. One heard a burning thirst. I do not have to settle it for them in order to be warned. And I must not misread it: the skin colour a person is born with is no mark against anyone. What should worry me is what my own choices are doing to me. What is slowly changing me now, and would I want it seen?",
+    "reflectionBn": "মুসাফির ঘরে ফিরেছে। কেউ জিজ্ঞেস করে, তোমাকে এমন বদলে দিল কিসে? সে বলে, দুপুরের রোদ। রোদ, অসুখ আর দুঃখ মানুষের যে দশা করে, আরবিতে তার জন্য চেনা একটি শব্দ আছে। আগুন নিয়ে এ আয়াতে অনেকে সেই শব্দেরই জোরালো এক রূপ শুনেছেন। তাঁরা বুঝেছেন এমন তাপ, যা চামড়ার চেহারা বদলে দেয়। অন্যেরা বুঝেছেন এমন আগুন, যা বহু দূর থেকে মানুষের চোখে ধরা দেয়। একজন বুঝেছেন বুকফাটা পিপাসা। সতর্ক হওয়ার জন্য এ মতভেদ আমাকে মেটাতে হবে না। তবে ভুলও যেন না বুঝি: জন্ম থেকে পাওয়া গায়ের রং কারও দোষ নয়। আমার ভাবনা হোক নিজের বেছে নেওয়া কাজগুলো নিয়ে। কোন জিনিস আমাকে একটু একটু করে বদলে দিচ্ছে? তা সবার সামনে প্রকাশ পাক, আমি কি তা চাইব?",
+    "pointsEn": [
+      "What has been changing me little by little this year, and is it a change I would be glad to have seen?",
+      "Have I ever let someone's skin colour lower them in my eyes, or kept quiet when others did it?",
+      "When a verse about the Fire is hard to hear, do I stay with it, or hurry on to something easier?",
+      "If this warning is meant for me and not for someone else, what one thing would I put right today?",
+      "Who near me is worn down by sickness, work or grief, and how can I ease it for them this week?"
+    ],
+    "pointsBn": [
+      "এ বছর কোন জিনিস আমাকে একটু একটু করে বদলে দিয়েছে? সে বদল সবাই দেখলে আমি কি খুশি হব?",
+      "গায়ের রঙের জন্য কাউকে কি কখনো ছোট করে দেখেছি? কিংবা অন্যেরা যখন তা করেছে, চুপ থেকেছি?",
+      "আগুনের কোনো আয়াত শুনতে কঠিন লাগলে আমি কি তার কাছে একটু থামি, নাকি তাড়াতাড়ি সহজ কিছুতে চলে যাই?",
+      "এ সতর্কবাণী যদি অন্যের জন্য নয়, আমার জন্যই হয়, তবে আজ কোন একটি কাজ আমি শুধরে নেব?",
+      "আমার কাছের মানুষদের মধ্যে কে অসুখ, খাটুনি বা দুঃখে কাহিল হয়ে পড়েছে? এ সপ্তাহে তার কষ্ট আমি কীভাবে একটু কমাতে পারি?"
+    ],
+    "lessonEn": "Hear this warning as meant for you, never as an insult to the colour of anyone's skin, and turn back to Allah while your choices can still change you for the better.",
+    "lessonBn": "এ সতর্কবাণী নিজের জন্য শুনুন, কারও গায়ের রঙের প্রতি কটাক্ষ হিসেবে কখনো নয়। নিজের কাজ দিয়ে এখনো যখন ভালোর দিকে বদলানো যায়, তখনই আল্লাহর দিকে ফিরে আসুন।"
   }
 };
 
