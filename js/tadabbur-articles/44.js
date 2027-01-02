@@ -4311,6 +4311,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "44:54": {
+    "sections": [
+      {
+        "h": {
+          "en": "Gardens Left, Gardens Entered",
+          "bn": "ছেড়ে যাওয়া বাগান, পাওয়া বাগান"
+        },
+        "p": [
+          {
+            "en": "Kadhalika wa-zawwajnahum bi-hurin 'in: thus, and We paired them with, or married them to, hur 'in. The Arabic has four words. They belong to the passage that opened at 44:51 with the people of taqwa, and ar-Razi, who comments on 44:51 to 44:59 together, counts the gifts in it kind by kind. First comes their dwelling, then their clothing, then their sitting face to face. Their spouses are the fourth kind, and the fruit of 44:55 is the fifth. So the verse adds company to a place already safe and beautiful.",
+            "bn": "কাযালিকা ওয়া যাওয়াজনাহুম বিহূরিন ঈন: এভাবেই, আর আমি হূরুন ঈনের সঙ্গে তাদের জোড়া মিলিয়ে দিয়েছি, বা বিয়ে দিয়েছি। আরবিতে শব্দ চারটি। যে অংশটি ৪৪:৫১ আয়াতে মুত্তাকীদের কথা দিয়ে শুরু, এ আয়াত তারই ভেতরে। রাযী ৪৪:৫১ থেকে ৪৪:৫৯ একসঙ্গে ব্যাখ্যা করেন, আর নিয়ামতগুলো গোনেন ধরন ধরে। প্রথমে থাকার জায়গা, তারপর পোশাক, তারপর মুখোমুখি বসা। চতুর্থ হলো জীবনসঙ্গী, আর পঞ্চম ৪৪:৫৫ আয়াতের ফল। জায়গাটা আগেই নিরাপদ ও সুন্দর হয়ে আছে, এ আয়াত সেখানে এনে দেয় সঙ্গ।"
+          },
+          {
+            "en": "This article notices an echo inside the surah. In 44:25 the people of Pharaoh leave behind gardens and springs, and 44:28 follows with kadhalika wa-awrathnaha: thus, and We made another people inherit them. In 44:52 the people of taqwa are among gardens and springs, and our verse follows with kadhalika wa-zawwajnahum. Ibn 'Ashur also points back to the earlier kadhalika, though only for what the word means; the comparison is ours. The first gardens had to be left to others. In the second, nobody is told to leave, and companions are given.",
+            "bn": "এ লেখার নিজের একটি লক্ষ করা কথা আছে, সূরার ভেতরে এক প্রতিধ্বনি। ৪৪:২৫ আয়াতে ফেরাউনের লোকেরা ফেলে যায় বাগান আর ঝরনা, তারপর ৪৪:২৮ বলে কাযালিকা ওয়া আওরাসনাহা: এভাবেই, আর আমি সেসবের ওয়ারিস করেছি অন্য এক জাতিকে। ৪৪:৫২ আয়াতে মুত্তাকীরা বাগান আর ঝরনার মাঝে, তারপর আমাদের আয়াত বলে কাযালিকা ওয়া যাওয়াজনাহুম। ইবন আশূরও আগের কাযালিকার দিকে ইশারা করেন, তবে শুধু শব্দটির অর্থ বোঝাতে। তুলনাটা আমাদের। প্রথম বাগান ছেড়ে যেতে হয়েছিল অন্যের হাতে। দ্বিতীয় বাগানে কাউকে চলে যেতে বলা হয় না, বরং সঙ্গী দেওয়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thus, and the Voice Pauses",
+          "bn": "'এভাবেই' বলে একটু থামা"
+        },
+        "p": [
+          {
+            "en": "Does kadhalika close what came before, or open what comes next? Al-Qurtubi puts the first answer first: the matter is as We have mentioned, and so one pauses on the word. Ibn al-Jawzi and Ibn 'Atiyya explain it the same way. Al-Biqa'i hears an assurance in it. The delight just described dazzles the mind, which can scarcely picture it, so it is confirmed: the matter is just as We have said, with no doubt in it. Ibn 'Ashur calls the word an interjected remark.",
+            "bn": "কাযালিকা কি আগের কথা শেষ করে, নাকি পরের কথা শুরু করে? কুরতুবী প্রথমে দেন প্রথম উত্তরটি: ব্যাপারটা তেমনই, যেমন আমি বলেছি, তাই শব্দটিতে এসে থামা হয়। ইবনুল জাওযী আর ইবন আতিয়্যাও এভাবেই বোঝান। বিকাঈ এতে শোনেন নিশ্চয়তার সুর। যে সুখের বর্ণনা এইমাত্র গেল তা বুদ্ধিকে ধাঁধিয়ে দেয়, মন তা কল্পনায় আনতেই পারে না প্রায়। তাই জোর দিয়ে বলা হলো: যেমন বলেছি ঠিক তেমনই, এতে সন্দেহ নেই। ইবন আশূরের মতে শব্দটি কথার মাঝখানে বসানো একটি মন্তব্য।"
+          },
+          {
+            "en": "At-Tabari joins it to what follows. Just as We honoured these people of taqwa by bringing them into the gardens and clothing them there in sundus and istabraq, he paraphrases, so too We honoured them by marrying them there to hur from among women. Al-Baghawi and the Muyassar build the sentence in the same way, and al-Qurtubi gives this as his second view, under it is said. Az-Zamakhshari and ar-Razi set another construction beside the first answer, We gave them the like of that, and choose neither. Read al-Qurtubi's first way, the word seals the gifts already named. Read at-Tabari's way, it ties honour to honour.",
+            "bn": "তাবারী শব্দটিকে জোড়েন পরের কথার সঙ্গে। তাঁর ভাষ্য: এই মুত্তাকীদের আমি যেমন বাগানে দাখিল করে আর সেখানে সুন্দুস ও ইসতাবরাক পরিয়ে সম্মান দিয়েছি, তেমনি সেখানে হূর নারীদের সঙ্গে বিয়ে দিয়েও তাদের সম্মানিত করেছি। বাগাভী আর মুয়াসসার বাক্যটি এভাবেই সাজান। কুরতুবী এটি রাখেন দ্বিতীয় মত হিসেবে, 'বলা হয়' কথাটির নিচে। যামাখশারী আর রাযী প্রথম উত্তরের পাশে রাখেন আরেকটি গঠন, আমি তাদের দিয়েছি এরই মতো; কোনোটি বেছে নেন না। কুরতুবীর প্রথম পাঠে শব্দটি আগে বলা নিয়ামতগুলোর উপর মোহর বসায়। তাবারীর পাঠে এক সম্মানকে বেঁধে দেয় পরের সম্মানের সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Letter Before Hur",
+          "bn": "হূরের আগে একটি হরফ"
+        },
+        "p": [
+          {
+            "en": "The verb zawwaja can take its object directly. In 33:37 Allah says to the Prophet ﷺ zawwajnakaha, We gave her to you in marriage, with nothing in between. Here a small ba stands before hur: bi-hurin. Ar-Razi relays what Yunus made of that. The phrase means We joined them with them, and it does not come from the marriage contract, because the Arabs do not use the ba when they speak of marrying a woman. Al-Wahidi, whom ar-Razi then quotes, says the revelation itself supports Yunus, and he cites 33:37. To pair a man with someone, he adds, means that he was single and was given another.",
+            "bn": "যাওয়াজা ক্রিয়াটি কর্মকে সরাসরি নিতে পারে। ৩৩:৩৭ আয়াতে আল্লাহ নবী ﷺ-কে বলেন যাওয়াজনাকাহা, আমি তাঁকে আপনার সঙ্গে বিয়ে দিয়েছি। মাঝখানে কিছু নেই। এখানে হূরের আগে আছে ছোট্ট একটি বা: বিহূরিন। ইউনুস এ থেকে কী বুঝেছেন, রাযী তা জানান। অর্থ হলো, আমি তাদের ওদের সঙ্গে মিলিয়ে দিয়েছি। কথাটি বিয়ের আকদ থেকে আসেনি, কারণ কোনো নারীকে বিয়ে করার কথা বলতে আরবরা বা ব্যবহার করে না। এরপর রাযী ওয়াহিদীর কথা আনেন: ওহী নিজেই ইউনুসের পক্ষে, আর দলিল ৩৩:৩৭। তিনি যোগ করেন, কাউকে কারও সঙ্গে জোড়া মেলানোর মানে সে একা ছিল, এখন আরেকজন পেল।"
+          },
+          {
+            "en": "Others do not let the ba decide the matter. At-Tabari reports through two chains that Mujahid explained the verb as ankahnahum, We married them. Ibn al-Jawzi records Ibn Qutayba's view that both forms are said, with the ba and without it, and al-Alusi notes that al-Akhfash allowed it too. Ibn al-Jawzi, for his part, says the commentators took the meaning as joining, and al-Baghawi too writes that it is not from the marriage contract. Ibn al-Jawzi also relays Abu 'Ubayda: We made them two by two. So the verb carries two readings, marriage and pairing, each with its own holders. The reflection on 52:20 follows the same verb further.",
+            "bn": "অন্যেরা শুধু বা দিয়ে ব্যাপারটার ফয়সালা করেন না। তাবারী দুটি সনদে জানান, মুজাহিদ ক্রিয়াটির অর্থ করেছেন আনকাহনাহুম, আমি তাদের বিয়ে দিয়েছি। ইবনুল জাওযী ইবন কুতাইবার মত লেখেন: বা দিয়েও বলা হয়, বা ছাড়াও বলা হয়। আলূসী জানান, আখফাশও এর অনুমতি দিয়েছেন। ইবনুল জাওযী নিজে বলেন, তাফসীরকারেরা অর্থ নিয়েছেন মিলিয়ে দেওয়া। বাগাভীও লেখেন, কথাটি বিয়ের আকদ থেকে নয়। ইবনুল জাওযী আবু উবাইদার কথাও আনেন: আমি তাদের দুজন দুজন করে দিয়েছি। তাই ক্রিয়াটির দুটি পাঠ, বিয়ে আর জোড়া মেলানো, আর দুটিরই আলাদা প্রবক্তা আছেন। একই ক্রিয়া নিয়ে আরও কথা আছে ৫২:২০ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Does Paradise Need a Contract?",
+          "bn": "জান্নাতে কি আকদ লাগে?"
+        },
+        "p": [
+          {
+            "en": "Some add a reason beyond grammar. The use of a contract is to make lawful, al-Biqa'i says, and the Garden is not a place where things are imposed as lawful and unlawful, so no contract is meant. Ibn 'Ashur agrees that there are no marriage contracts there. Al-Alusi records this reasoning and then leaves a door open: a contract there is possible, even if nobody is under obligation. All three speak, briefly, of a world whose workings we have not seen.",
+            "bn": "কোনো কোনো তাফসীরকার এমন এক কারণও দেন যা ব্যাকরণের নয়। বিকাঈ বলেন, আকদের কাজ হালাল করা, আর জান্নাত হালাল-হারামের দায় চাপানোর জায়গা নয়। তাই এখানে আকদ বোঝানো হয়নি। ইবন আশূরও বলেন, জান্নাতে বিয়ের আকদ নেই। আলূসী এই যুক্তি লিখে রেখে একটা দরজা খোলা রাখেন: কারও উপর কোনো দায় না থাকলেও সেখানে আকদ হওয়া সম্ভব। তিনজনই এমন এক জগতের কথা বলছেন যার নিয়মকানুন আমরা দেখিনি, আর বলছেন অল্প কথায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, on 44:54 and 44:55, weighs both readings. Marriage is the apparent sense, it says; the people of Paradise are not bound by the rules of the Shari'ah there, but the marriage honours them. On the other sense the hur are given as life partners, as a gift, without the contract this world needs. Honour and gift remain on either reading. Al-Biqa'i hears that honour in the pronoun too: the majestic We shows how complete it is. None of this, we should add, loosens anything that marriage requires here.",
+            "bn": "মাআরিফুল কুরআন ৪৪:৫৪ ও ৪৪:৫৫ আয়াতের আলোচনায় দুটি পাঠই বিবেচনা করে। বাহ্যিক অর্থ বিয়ে। জান্নাতবাসীরা সেখানে শরীয়তের বিধানে বাঁধা নন, তবে এ বিয়ে তাঁদের সম্মান জানানোর জন্য। অন্য অর্থে হূরদের দেওয়া হবে জীবনসঙ্গী করে, উপহার হিসেবে, এ দুনিয়ার মতো আকদ ছাড়াই। যে পাঠই নিন, সম্মান আর উপহার থেকে যায়। বিকাঈ সেই সম্মান শোনেন সর্বনামেও: মহিমার 'আমি' জানিয়ে দেয় সম্মানটা কত পূর্ণ। আমাদের তরফে একটা কথা যোগ করা দরকার। এখানকার বিয়েতে যা যা জরুরি, এসব আলোচনা তার কিছুই শিথিল করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Disputes a Derivation",
+          "bn": "শব্দের উৎস নিয়ে তাবারীর আপত্তি"
+        },
+        "p": [
+          {
+            "en": "What does hur mean? At-Tabari first gives his own answer: women of clear whiteness, the singular being hawra'. Then he brings Mujahid, who said the hur are those at whom the glance is bewildered, yaharu fihinna at-tarf. At-Tabari's reply is blunt. To say that this is what the word means, he writes, has no meaning in the speech of the Arabs. Hur is the plural of hawra', as humr is of hamra', red, and sud of sawda', black. It comes from hawar, clearness of white, and for the same reason food of a pure white is called huwwari.",
+            "bn": "হূর মানে কী? তাবারী আগে নিজের উত্তর দেন: স্বচ্ছ শুভ্র নারী, একবচনে হাওরা। তারপর আনেন মুজাহিদের কথা। মুজাহিদ বলেছেন, হূর তাঁরাই যাঁদের দেখে দৃষ্টি দিশেহারা হয়, ইয়াহারু ফীহিন্নাত তারফ। তাবারীর জবাব সোজাসাপটা। শব্দটির অর্থই এই, এমন কথার আরবদের ভাষায় কোনো মানে হয় না। হূর হলো হাওরার বহুবচন, যেমন লাল অর্থে হামরা থেকে হুমর, কালো অর্থে সাওদা থেকে সূদ। শব্দটি এসেছে 'হাওয়ার' থেকে, মানে সাদার স্বচ্ছতা। একই কারণে ধবধবে সাদা খাবারকে বলা হয় হুওয়ারী।"
+          },
+          {
+            "en": "Mujahid's gloss still travelled. Al-Qurtubi passes it on. As-Sa'di writes that the glance is bewildered by their beauty and the mind dazzled by it, and at-Tantawi defines the hawra' that way. Al-Baghawi sets three glosses in a row without judging: women of clear white, then Mujahid's, then Abu 'Ubayda's, whose hur are those whose eyes are intensely white in the white and intensely black in the black. Ar-Razi quotes al-Wahidi that the root is whiteness. The quarrel is about where a word comes from. As we read them, all of them take it as praise.",
+            "bn": "মুজাহিদের ব্যাখ্যা তবু ছড়িয়ে গেছে। কুরতুবী তা উদ্ধৃত করেন। সা'দী লেখেন, তাঁদের সৌন্দর্যে দৃষ্টি দিশেহারা হয়, বুদ্ধি ধাঁধিয়ে যায়। তানতাবী হাওরার সংজ্ঞাই দেন এভাবে। বাগাভী কোনো রায় না দিয়ে পরপর তিনটি ব্যাখ্যা রাখেন: স্বচ্ছ শুভ্র নারী, তারপর মুজাহিদের কথা, তারপর আবু উবাইদার কথা, যাঁর মতে হূর তাঁরাই যাঁদের চোখের সাদা খুব সাদা আর কালো খুব কালো। রাযী ওয়াহিদীর কথা আনেন, মূল অর্থ শুভ্রতা। বিতর্কটা একটা শব্দ কোথা থেকে এল তা নিয়ে। আমরা যেভাবে পড়ি, শব্দটিকে তাঁরা সবাই প্রশংসা হিসেবেই নেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gazelles, and 'I Do Not Know'",
+          "bn": "হরিণের চোখ, আর 'আমি জানি না'"
+        },
+        "p": [
+          {
+            "en": "Even the masters of the language were careful here. Al-Qurtubi reports that al-Asma'i said: I do not know what hawar in the eye is. Abu 'Amr, he goes on, explained it as an eye that is dark all through, like the eyes of gazelles. No human being has such eyes, in his view, and the word is used of women only by way of likeness. The second word is easier. 'In is the plural of 'ayna', and at-Tabari, al-Baghawi and al-Qurtubi all explain her as a woman whose eyes are large.",
+            "bn": "ভাষার ওস্তাদেরাও এখানে সাবধান ছিলেন। কুরতুবী জানান, আসমাঈ বলেছেন: চোখের 'হাওয়ার' কী জিনিস, আমি জানি না। এরপর আসে আবু আমরের ব্যাখ্যা। 'হাওয়ার' হলো গোটা চোখটাই কালো হওয়া, যেমন হরিণের চোখ। তাঁর মতে কোনো মানুষের চোখ এমন নয়, নারীদের বেলায় শব্দটি বলা হয় শুধু উপমা হিসেবে। দ্বিতীয় শব্দটি সহজ। ঈন হলো আইনার বহুবচন। তাবারী, বাগাভী ও কুরতুবী তিনজনই বলেন, আইনা মানে বড় চোখের নারী।"
+          },
+          {
+            "en": "One caution is the article's own. The glosses speak of whiteness because the old word they explain speaks of it, and some of them place it in the eye alone. We do not read them as grading the skins of people alive today, and nobody should hear in them that a darker face is worth less. The Qur'an states its own measure in 49:13: the noblest of you with Allah is the one with most taqwa. That is also the quality by which 44:51 named the people of this passage.",
+            "bn": "একটা সতর্কতা এ লেখার নিজের। ব্যাখ্যাগুলোতে শুভ্রতার কথা আসে, কারণ যে পুরোনো শব্দটি তাফসীরকারেরা বোঝাচ্ছেন সেটিই শুভ্রতার কথা বলে। কোনো কোনো ব্যাখ্যা একে রাখে শুধু চোখে। এতে আজকের মানুষের গায়ের রঙের দর ঠিক করা হচ্ছে, আমরা এমন মনে করি না। গায়ের রঙ গাঢ় হলে মানুষের দাম কমে, এমন কথা এখান থেকে যেন কেউ না শোনেন। কুরআন নিজের মাপকাঠি বলে দিয়েছে ৪৯:১৩ আয়াতে: আল্লাহর কাছে সবচেয়ে সম্মানিত সে, যার তাকওয়া সবচেয়ে বেশি। ৪৪:৫১ আয়াতও এ অংশের মানুষদের পরিচয় দিয়েছে এই তাকওয়া দিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn 'Ashur on Ease Together",
+          "bn": "সঙ্গের স্বস্তি নিয়ে ইবন আশূর"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Ashur says more than the others about why this gift is named. The zawj here, he writes, is the companion. What is meant is that they find ease in the company of women they love, as they find ease in the company of friends and dear ones among men, so that every kind of companionship people know is made complete. In both kinds he sees a delight of the soul, and he calls this a lofty kind of gladness of spirit. The company of friends brings to mind the seating of 44:53, though he does not name that verse.",
+            "bn": "এই নিয়ামতের কথা কেন বলা হলো, তা নিয়ে সবচেয়ে বেশি কথা বলেন ইবন আশূর। তিনি লেখেন, এখানে যাওজ মানে সঙ্গী। অর্থ হলো, প্রিয় নারীদের সঙ্গে তাঁরা স্বস্তি পান, যেমন স্বস্তি পান পুরুষদের মধ্যে বন্ধু ও প্রিয়জনদের সঙ্গে। এভাবে মানুষের চেনা সব রকম সঙ্গই পূর্ণ হয়। দুই রকম সঙ্গেই তিনি দেখেন মনের এক আনন্দ, আর একে বলেন আত্মার প্রফুল্লতার এক উঁচু অর্থ। বন্ধুদের সঙ্গের কথায় ৪৪:৫৩ আয়াতের মুখোমুখি বসার কথা মনে পড়ে, যদিও তিনি আয়াতটির নাম নেন না।"
+          },
+          {
+            "en": "He sets this world beside it. Here some of that gladness is spoiled by what gets mixed into it: states that lead to forbidden wrong, and artificial conventions. Allah called it sukun, rest, he says, and he cites 30:21, spouses created for you so that you may find rest in them, with love and mercy between you. Our own reading goes further. Rest and fear do not live together, so a home where nobody is afraid is already a small likeness of what this verse promises. Whoever is made afraid at home is not to blame, and does right to seek safety and help.",
+            "bn": "এরপর তিনি বলেন, দুনিয়ায় কী একে নষ্ট করে। এখানে সেই আনন্দের কিছুটা নষ্ট হয় তাতে যা মিশে যায় তার কারণে: এমন অবস্থা যা নিষিদ্ধ অন্যায়ের দিকে টানে, আর বানানো নিয়মকানুন। তিনি বলেন, আল্লাহ এর নাম দিয়েছেন সুকূন, প্রশান্তি। দলিল ৩০:২১ আয়াত: তোমাদের জন্য জোড়া সৃষ্টি করেছেন যাতে তোমরা তাদের কাছে প্রশান্তি পাও, আর তোমাদের মাঝে দিয়েছেন ভালোবাসা ও দয়া। আমাদের নিজেদের কথা আরেকটু এগোয়। প্রশান্তি আর ভয় একসঙ্গে থাকে না। তাই যে ঘরে কেউ ভয়ে থাকে না, সে ঘরে এ আয়াতের ওয়াদার ছোট্ট একটু ছায়া এখনই আছে। ঘরে যাঁকে ভয়ে রাখা হয়, দোষ তাঁর নয়। নিরাপত্তা আর সাহায্য খোঁজা তাঁর জন্য ঠিক কাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who They Are, Still Disputed",
+          "bn": "তাঁরা কারা, মতভেদ রয়েই গেছে"
+        },
+        "p": [
+          {
+            "en": "Who are these companions? Al-Baydawi and Abu as-Su'ud simply record that people differed over whether they are the women of this world or others. Ar-Razi gives the two sides names. Al-Hasan said they are the old women from among you, whom Allah brings into being as a new creation; Abu Hurayra (RA) said they are not from the women of this world. Al-Alusi finds that most reports point the second way. Ibn 'Ashur includes both, the wives they had in this world and women created for the Garden, and cites 56:35 and 36:56. We leave it open.",
+            "bn": "এই সঙ্গিনীরা কারা? বায়যাবী আর আবুস সুঊদ শুধু লিখে রাখেন যে মতভেদ আছে: তাঁরা এ দুনিয়ার নারী, নাকি অন্য কেউ। রাযী দুই পক্ষের নাম দেন। হাসান বলেছেন, তাঁরা তোমাদেরই বৃদ্ধা নারীরা, যাঁদের আল্লাহ নতুন সৃষ্টি হিসেবে গড়বেন। আবু হুরায়রা (রাঃ) বলেছেন, তাঁরা এ দুনিয়ার নারীদের মধ্যে নন। আলূসীর দেখায় বেশির ভাগ বর্ণনা দ্বিতীয় দিকেই যায়। ইবন আশূর দুই দলকেই ধরেন: দুনিয়ার স্ত্রীরা, আর জান্নাতের জন্য সৃষ্টি করা নারীরা। তিনি আনেন ৫৬:৩৫ আর ৩৬:৫৬। আমরা প্রশ্নটি খোলা রাখছি।"
+          },
+          {
+            "en": "The reports brought at this verse are not leaned on here. Al-Qurtubi has three on what serves as a dower for the hur, naming ath-Tha'labi as a source, and Ibn Kathir takes another, on their description, from Ibn Abi Hatim, with an unnamed man in its chain. None comes with a grading there, so only their topic is given.",
+            "bn": "এ আয়াতে যেসব বর্ণনা আনা হয়েছে, এ লেখা সেগুলোর উপর ভর করে না। হূরদের মোহর কীসে হয়, তা নিয়ে কুরতুবী তিনটি বর্ণনা আনেন, উৎস হিসেবে নাম করেন সা'লাবীর। ইবন কাসীর ইবন আবী হাতিম থেকে নেন আরেকটি, হূরদের বিবরণ নিয়ে, যার সনদে একজনের নাম বলা নেই। সেখানে কোনোটির সঙ্গেই মান উল্লেখ নেই, তাই শুধু বিষয়টুকু বলা হলো।"
+          },
+          {
+            "en": "Al-Qurtubi also cites a line of the funeral prayer that Muslim records (963) from 'Awf ibn Malik (RA). It is a general prayer, not a comment on this verse. He brings it for one side of a debate on who ranks higher, the hur or the women of this world; the other side puts the women of this world first. The reflection on 55:70 sets out both, and we rank nobody.",
+            "bn": "কুরতুবী জানাযার দোয়ার একটি বাক্যও আনেন, যা মুসলিম (৯৬৩) বর্ণনা করেছেন আওফ ইবন মালিক (রাঃ) থেকে। দোয়াটি সাধারণ, এ আয়াতের ব্যাখ্যা নয়। মর্যাদায় কে এগিয়ে, হূরেরা না এ দুনিয়ার নারীরা, সেই বিতর্কের এক পক্ষে তিনি এটি আনেন। অন্য পক্ষ এগিয়ে রাখে এ দুনিয়ার নারীদের। দুই পক্ষের কথাই আছে ৫৫:৭০ আয়াতের লেখায়, আর আমরা কাউকে কারও উপরে রাখি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise That Belittles Nobody",
+          "bn": "যে ওয়াদা কাউকে ছোট করে না"
+        },
+        "p": [
+          {
+            "en": "The limits should be plain. This verse describes what Allah gives in the Garden. It licenses nothing against any living person or community: no coarse talk about women, no comparing of a wife with what is promised, no pressure on anyone to marry. The commentaries read here mostly explain it from the men's side, and we do not claim more for them. But 43:70 and 43:71 say: enter the Garden, you and your spouses, and in it is whatever souls desire. A woman reading this has her own place in that promise.",
+            "bn": "সীমারেখাটা পরিষ্কার থাকা দরকার। আল্লাহ জান্নাতে কী দেন, আয়াতটি তার বর্ণনা। কোনো জীবিত মানুষ বা সমাজের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। নারীদের নিয়ে স্থূল কথা নয়, ওয়াদার সঙ্গে নিজের স্ত্রীর তুলনা নয়, কাউকে বিয়ের জন্য চাপ দেওয়াও নয়। এখানে পড়া তাফসীরগুলো আয়াতটি বোঝায় মূলত পুরুষদের দিক থেকে, এর বেশি দাবি আমরা করছি না। তবে ৪৩:৭০ ও ৪৩:৭১ বলে: জান্নাতে প্রবেশ করো তোমরা ও তোমাদের জোড়ারা, সেখানে আছে মন যা চায়। যে নারী এ আয়াত পড়ছেন, সে ওয়াদায় তাঁরও নিজের জায়গা আছে।"
+          },
+          {
+            "en": "Some who read this verse are single, widowed, without children, or lonely inside a marriage. Al-Wahidi's plain gloss may stay with them: someone was alone, and was given another. The verse does not say when loneliness will end in this life, and neither can we. It does place company among the gifts Allah gives with honour. And as we read it, being alone now lowers nobody: 44:51 names its people by taqwa, not by marriage or family. Those of us who have company can begin by sharing it: listening longer, speaking more gently, and noticing who in the family or the street has been alone for too long.",
+            "bn": "এ আয়াত যাঁরা পড়েন, তাঁদের কেউ অবিবাহিত, কেউ সঙ্গীহারা, কেউ নিঃসন্তান, কেউ সংসারের ভেতরেই একা। ওয়াহিদীর সাদামাটা ব্যাখ্যাটি হয়তো তাঁরাই মনে রাখবেন: কেউ একা ছিল, তাকে আরেকজন দেওয়া হলো। এ জীবনে কার একাকিত্ব কবে কাটবে, আয়াতটি তা বলে না, আমরাও বলতে পারি না। তবে আল্লাহ সম্মানের সঙ্গে যা দেন, আয়াতটি সঙ্গকে তার মধ্যেই রাখে। আর আমরা যেভাবে পড়ি, এখন একা থাকা কাউকে ছোট করে না: ৪৪:৫১ তার মানুষদের পরিচয় দেয় তাকওয়া দিয়ে, বিয়ে বা পরিবার দিয়ে নয়। আমাদের মধ্যে যাঁদের সঙ্গ আছে, তাঁরা তা ভাগ করে নেওয়া দিয়ে শুরু করতে পারেন। আরেকটু সময় নিয়ে শুনুন, আরেকটু নরম করে বলুন, আর খেয়াল করুন পরিবারে বা পাড়ায় কে অনেক দিন ধরে একা।"
+          }
+        ]
+      }
+    ]
+  },
   "44:55": {
     "sections": [
       {

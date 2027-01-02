@@ -82757,6 +82757,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a right thing frightens you, be honest about the fear: Allah hears the reason you give and knows the one you hide, so ask Him for courage.",
     "lessonBn": "ভালো কাজে ভয় লাগলে ভয়টা লুকাবেন না: আল্লাহ আপনার বলা কারণ শোনেন, লুকানো কারণও জানেন, তাই তাঁর কাছেই সাহস চান।"
+  },
+  "44:54": {
+    "reflectionEn": "Gardens, springs, silk, faces turned towards each other. Then the verse says one word, thus, and adds one more gift: company. Allah speaks of it as His own doing. The gift of a companion comes from Him, as the garden does. The verse is brief and modest about it, and a reader can be the same. It is no measure for a husband or wife at home, and no verdict on anyone who lives alone. It tells the lonely that the One who gives the place also gives the company in it. Until that day, the people He has already placed near me are waiting for something I can give now: gentleness, loyalty, and a presence in which they feel safe.",
+    "reflectionBn": "বাগান, ঝরনা, রেশম, একে অন্যের দিকে ফেরানো মুখ। তারপর আয়াতটি একটি শব্দ বলে, 'এভাবেই', আর জুড়ে দেয় আরও একটি দান: সঙ্গ। আল্লাহ একে বলেন তাঁর নিজের কাজ। বাগান যেমন তাঁর দান, সঙ্গীও তেমনি তাঁরই দান। আয়াতটি এ কথা বলে অল্প কথায়, শালীনভাবে। পাঠকও তা-ই করতে পারেন। ঘরের স্বামী বা স্ত্রীকে মাপার কাঠি এটি নয়, একা থাকা কোনো মানুষের উপর রায়ও নয়। নিঃসঙ্গ মানুষকে এ আয়াত জানায়, যিনি থাকার জায়গা দেন, সেখানকার সঙ্গও তিনিই দেন। সেদিনের আগে যাঁদের তিনি আমার কাছে রেখেছেন, তাঁরা এমন কিছুর অপেক্ষায় আছেন যা আমি আজই দিতে পারি: কোমলতা, বিশ্বস্ততা, আর এমন সঙ্গ যেখানে তাঁরা নিরাপদ বোধ করেন।",
+    "pointsEn": [
+      "Do the people closest to me feel more at rest when I come into the room, or less?",
+      "Whom has Allah already placed beside me that I have stopped thanking Him for?",
+      "Have I ever spoken of Paradise in a way that made a woman near me feel small, and how would I say it now?",
+      "Who around me is living with loneliness, and what would one visit or call this week mean to them?",
+      "If good company is Allah's gift, what in my character still needs mending before I am good company for someone else?"
+    ],
+    "pointsBn": [
+      "আমি ঘরে ঢুকলে আমার সবচেয়ে কাছের মানুষেরা কি একটু স্বস্তি পান, নাকি গুটিয়ে যান?",
+      "আল্লাহ কাকে আমার পাশে রেখেছেন, যাঁর জন্য শুকরিয়া আদায় করা আমি ভুলে গেছি?",
+      "জান্নাতের কথা বলতে গিয়ে আমি কি কখনো কাছের কোনো নারীকে ছোট বোধ করিয়েছি? আজ হলে কথাটা কীভাবে বলতাম?",
+      "আমার চারপাশে কে একাকিত্ব নিয়ে দিন কাটাচ্ছেন? এ সপ্তাহে একবার দেখা করা বা একটা ফোন তাঁর কাছে কতখানি হতে পারে?",
+      "ভালো সঙ্গ যদি আল্লাহর দান হয়, তবে অন্যের ভালো সঙ্গী হতে আমার স্বভাবের কোন জায়গাটা এখনো মেরামত করা বাকি?"
+    ],
+    "lessonEn": "Good company is a gift Allah Himself gives, so honour the people He has placed beside you, and never use the promise of Paradise to make anyone feel small.",
+    "lessonBn": "ভালো সঙ্গ আল্লাহর নিজের দেওয়া দান। তাই যাঁদের তিনি আপনার পাশে রেখেছেন তাঁদের সম্মান করুন, আর জান্নাতের ওয়াদা শুনিয়ে কাউকে কখনো ছোট করবেন না।"
   }
 };
 
