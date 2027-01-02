@@ -10047,6 +10047,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:92": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Question After the Silence",
+          "bn": "নিস্তব্ধতার পরের প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The verse has thirteen words in two sentences, and both open with the same three: alladhina kadhdhabu Shu'ayban, those who denied Shu'ayb. The first says what became of them in the town, with a verb the commentators explain in more than one way. The second says what they were: the losers. In 7:90 the chiefs had warned that whoever followed Shu'ayb (AS) would lose. In 7:91 the earthquake came, and in 7:93 he turns away. This verse, between the two, adds no event. It tells the listener how to read the last one.",
+            "bn": "তেরো শব্দের আয়াত, বাক্য দুটি। দুটিরই শুরু একই তিনটি শব্দে: আল্লাযীনা কাযযাবূ শু'আয়বান, যারা শু'আয়বকে অস্বীকার করেছিল। প্রথম বাক্য বলে জনপদে তাদের কী দশা হলো। সে বাক্যের ক্রিয়াটি তাফসীরকারেরা একাধিকভাবে ব্যাখ্যা করেছেন। দ্বিতীয় বাক্য বলে তারা কী ছিল: ক্ষতিগ্রস্ত। ৭:৯০ আয়াতে সর্দারেরা সাবধান করেছিল, শু'আয়ব (আঃ)-এর পেছনে যে যাবে, লোকসান তার। ৭:৯১ আয়াতে এল ভূমিকম্প, আর ৭:৯৩ আয়াতে তিনি মুখ ফিরিয়ে নেন। ভূমিকম্প আর সেই মুখ ফেরানোর মাঝখানে এ আয়াত নতুন কোনো ঘটনা বলে না। যা এইমাত্র ঘটে গেল তা কীভাবে পড়তে হবে, শ্রোতাকে সেটাই বলে দেয়।"
+          },
+          {
+            "en": "Al-Alusi records how at-Tibi heard the two sentences, as answers to someone listening. After the people were left lying still, he asks: what did they come to after that? They were uprooted, as if they had never stayed there. He asks again: was the ruin theirs alone, or did it pass on to others? It was theirs alone. Al-Alusi does not accept this. Each sentence starts afresh, he notes from several others, as the Arabs do when they blame and rebuke.",
+            "bn": "বাক্য দুটি তীবী কীভাবে শুনেছিলেন, আলূসী তা লিখে রেখেছেন। তীবীর কাছে এগুলো এক শ্রোতার প্রশ্নের জবাব। লোকগুলো নিথর পড়ে রইল, তারপর শ্রোতা জিজ্ঞেস করে: এরপর তাদের কী হলো? জবাব: তারা সমূলে শেষ হয়ে গেল, যেন সেখানে কখনো থাকেইনি। সে আবার জিজ্ঞেস করে: ধ্বংস কি শুধু তাদেরই উপর এল, নাকি অন্যদেরও ছুঁল? জবাব: শুধু তাদেরই। আলূসী এ ব্যাখ্যা মানেন না। একাধিক জনের বরাতে তিনি লেখেন, প্রতিটি বাক্য নতুন করে শুরু হয়েছে, নিন্দা আর ভর্ৎসনার সময় আরবরা যেমন করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Stay, or to Stay Well",
+          "bn": "শুধু থাকা, নাকি সুখে থাকা"
+        },
+        "p": [
+          {
+            "en": "Ka-an lam yaghnaw fiha. The reflection on 11:68, where the same clause is said of Thamud, sets out the verb and its idiom. On our verse the commentators count the readings. Al-Mawardi lists four: as if they had not stayed there, from Ibn Qutaybah; had not lived there, from al-Akhfash; had not enjoyed ease there, from Qatada; and had not peopled it, from Ibn 'Abbas (RA). At-Tabari's reports divide them differently: had not lived there, from Ibn 'Abbas (RA), and both senses together from Qatada, not lived and not known ease.",
+            "bn": "কাআল্লাম ইয়াগনাও ফীহা। সামূদ সম্পর্কে একই কথা এসেছে ১১:৬৮ আয়াতে, ক্রিয়াটি আর তার চলতি ব্যবহার সেখানকার আলোচনায় খুলে বলা আছে। আমাদের আয়াতে তাফসীরকারেরা মতগুলো গোনেন। মাওয়ার্দীর তালিকায় আছে চারটি। ইবন কুতাইবা বলেন, যেন তারা সেখানে থাকেনি। আখফাশ বলেন, যেন সেখানে জীবন কাটায়নি। কাতাদা বলেন, যেন সেখানে সুখ ভোগ করেনি। আর ইবন আব্বাস (রাঃ) থেকে এসেছে, যেন তারা জায়গাটা আবাদই করেনি। তবে কোন কথা কার, তা সব বইয়ে এক নয়। তাবারীতে ইবন আব্বাস (রাঃ)-এর কথা হলো, যেন তারা সেখানে জীবন কাটায়নি। আর কাতাদা সেখানে দুটি অর্থ একসঙ্গে দেন: জীবন কাটায়নি, সুখও ভোগ করেনি।"
+          },
+          {
+            "en": "Ibn 'Atiyya went to the poets. In the verses he surveyed, he says, the verb is used only of a stay joined to comfort and a pleasing life, and it may come from istighna', being free of need. Ar-Razi cites az-Zajjaj for the same root: as if they had not lived there free of want, from ghina, the opposite of poverty. Al-Baydawi is content with stayed. Ar-Raghib, as al-Alusi quotes him, holds both together: a long stay in a place by someone who needs no other. Ar-Razi concludes that on either reading they are likened to people who were never in those homes.",
+            "bn": "ইবন আতিয়্যা গেলেন কবিদের কাছে। তিনি বলেন, যত কবিতা তিনি ঘেঁটে দেখেছেন, সবখানে ক্রিয়াটি এমন থাকার কথা বলে যার সঙ্গে আরাম আর পছন্দের জীবন জুড়ে আছে। শব্দটা ইসতিগনা থেকেও আসতে পারে, মানে কারও কাছে ঠেকা না থাকা। একই মূল ধরে রাযী যাজ্জাজের কথা আনেন: যেন তারা সেখানে অভাবহীন জীবন কাটায়নি। এ হলো গিনা, দারিদ্র্যের উল্টো। বায়যাবী শুধু 'থাকা' অর্থেই থামেন। আলূসীর উদ্ধৃতিতে রাগিব দুটোকে মিলিয়ে দেন: কেউ এক জায়গায় লম্বা সময় থাকল, আর অন্য কোনো জায়গার দরকারই তার হলো না। রাযীর সিদ্ধান্ত, যে অর্থই ধরা হোক, তাদের তুলনা করা হচ্ছে এমন লোকের সঙ্গে যারা ওই ঘরগুলোতে কোনো দিন ছিলই না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Poet's Two Cups",
+          "bn": "কবির দুই পেয়ালা"
+        },
+        "p": [
+          {
+            "en": "For the verb, al-Qurtubi and Ibn al-Jawzi both bring lines by Hatim at-Ta'i. In Ibn al-Jawzi's wording: \"We lived for a time in poverty and in wealth, and Time gave us to drink from the cup of each. Our wealth did not make us overbearing towards a kinsman, nor did poverty bring down our honour\" (our translation). The opening word, ghanina, is our verse's verb, which az-Zajjaj explains here as we lived. Ghina, wealth, stands in the same line. Ibn 'Atiyya reads that opening differently: we found these enough and were content with them. The word, he adds, is not tied to a place here.",
+            "bn": "ক্রিয়াটির ব্যবহার দেখাতে কুরতুবী আর ইবনুল জাওযী দুজনই হাতিম তাঈর কবিতা আনেন। ইবনুল জাওযীর বর্ণনায় তা এরকম: \"অভাবে আর প্রাচুর্যে আমরা একটা কাল কাটিয়েছি, কাল আমাদের দুটোর পেয়ালা থেকেই পান করিয়েছে। প্রাচুর্য আমাদের কোনো আত্মীয়ের উপর উদ্ধত করেনি, আর দারিদ্র্যও আমাদের মর্যাদা খাটো করেনি\" (আমাদের অনুবাদ)। কবিতার প্রথম শব্দ গানীনা, আমাদের আয়াতের সেই একই ক্রিয়া। যাজ্জাজ এখানে তার অর্থ করেন, আমরা জীবন কাটিয়েছি। আর গিনা, মানে সচ্ছলতা, আছে ওই লাইনেই। শুরুটা ইবন আতিয়্যা পড়েন অন্যভাবে: আমরা এতেই চালিয়ে নিয়েছি, এতেই খুশি থেকেছি। তিনি যোগ করেন, শব্দটা এখানে কোনো জায়গার সঙ্গে বাঁধা নয়।"
+          },
+          {
+            "en": "The commentators quote the lines for a word, not as a remark on Madyan. Laying them side by side is our own reading. In 11:84 Shu'ayb (AS) tells his people that he sees them in prosperity, and in the same breath forbids them to give short measure. They had drunk from the full cup, and it had not made them gentle with other people's goods. The poet's boast is that plenty did not turn him against his own. Comfort is not the charge in our verse. The act it names, twice, is denial.",
+            "bn": "তাফসীরকারেরা কবিতাটি এনেছেন একটা শব্দের জন্য, মাদইয়ান নিয়ে মন্তব্য হিসেবে নয়। দুটোকে পাশাপাশি রাখা আমাদের নিজেদের পাঠ। ১১:৮৪ আয়াতে শু'আয়ব (আঃ) তাঁর কওমকে বলেন, আমি তোমাদের সচ্ছল দেখছি, আর সেই সঙ্গেই মাপে কম দিতে নিষেধ করেন। ভরা পেয়ালা থেকেই তারা পান করেছিল, কিন্তু তাতে অন্যের জিনিসের ব্যাপারে তাদের মন নরম হয়নি। কবির গর্ব হলো, প্রাচুর্য তাঁকে আপনজনের বিরুদ্ধে দাঁড় করায়নি। আমাদের আয়াতে আরামে থাকাটা কোনো অভিযোগ নয়। আয়াত একটিমাত্র কাজের নাম নেয়, অস্বীকার করা, আর সেটাই বলে দুবার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Courtyards, Shade and Fruit",
+          "bn": "উঠান, ছায়া আর ফল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di says Allah speaks here na'iyan halahum, announcing their state the way a death is announced. Then he walks through what was lost. It was as if they had not stayed in their homes, nor enjoyed their open courtyards, nor rested in their shade, nor lived at ease along the courses of their rivers, nor eaten the fruit of their trees. Punishment surprised them, he writes, and moved them from a place of amusement, play and pleasures to a lasting place of grief and misery. Ordinary good things, seldom counted while they last.",
+            "bn": "সা'দীর ভাষায়, আল্লাহ এখানে কথা বলছেন না'ইয়ান হালাহুম, মৃত্যুর খবর যেভাবে জানানো হয় সেভাবে তাদের অবস্থা জানিয়ে। তারপর কী কী হারিয়ে গেল, তিনি একে একে দেখান। যেন তারা নিজেদের ঘরে থাকেনি, খোলা উঠানে আনন্দ করেনি, সেখানকার ছায়ায় জিরোয়নি, নদীর ধারে ধারে আরামে দিন কাটায়নি, গাছের ফলও খায়নি। তিনি লেখেন, আযাব হঠাৎ এসে তাদের খেলা, তামাশা আর ভোগের জায়গা থেকে সরিয়ে নিয়ে গেল দুঃখ আর দুর্ভাগ্যের স্থায়ী ঠিকানায়। তাঁর তালিকার সবই সাধারণ ভালো জিনিস। যত দিন থাকে, সহজে কেউ গুনে দেখে না।"
+          },
+          {
+            "en": "Ar-Razi adds two lines of poetry about Makkah: \"As if between al-Hajun and as-Safa there had never been a companion, and no one had ever talked the night away in Makkah. Yes, we were its people, and the turning of the nights and our stumbling fortunes wiped us out\" (our translation). Ibn 'Atiyya and Abu Hayyan recall the first of them here too. The contrast is our own observation: in the poem someone is left to answer the as if. In our verse nobody from the town answers. After it, the only voice in this surah's account of Madyan is the prophet's, in 7:93.",
+            "bn": "রাযী এখানে মক্কা নিয়ে দুই লাইন কবিতা যোগ করেন: \"যেন হাজূন আর সাফার মাঝখানে কোনো দিন কোনো সঙ্গী ছিল না, মক্কায় রাত জেগে কেউ কখনো গল্প করেনি। হ্যাঁ, আমরাই ছিলাম তার বাসিন্দা, রাতের পালাবদল আর হোঁচট খাওয়া ভাগ্য আমাদের মুছে দিল\" (আমাদের অনুবাদ)। প্রথম লাইনটি এখানে ইবন আতিয়্যা আর আবু হাইয়ানও স্মরণ করেন। পার্থক্যটা আমাদের নিজেদের পর্যবেক্ষণ: কবিতায় 'যেন' কথাটার জবাব দেওয়ার মতো কেউ একজন আছে। আমাদের আয়াতে জনপদের কেউ জবাব দেয় না। এ সূরায় মাদইয়ানের কাহিনিতে এরপর যে একটিমাত্র কণ্ঠ শোনা যায়, তা নবীর, ৭:৯৩ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Death, or No Trace Left",
+          "bn": "মৃত্যু, নাকি মুছে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "What exactly is the likeness? Al-Qurtubi opens with al-Jurjani, who passes on a view under the words it is said: those who denied Shu'ayb (AS) became as though they had always been dead. Ibn 'Ashur argues against finding the likeness in death. Death comes to everyone who dies, he says, and is not special to people like Madyan. What is likened is the wiping out of their traces, and he sets beside it the harvested field of 10:24 and the question of 69:8, whether you see anything left of them. The Muyassar also says that no trace of them remained.",
+            "bn": "তুলনাটা ঠিক কিসের সঙ্গে? কুরতুবী শুরু করেন জুরজানীর কথা দিয়ে। জুরজানী 'বলা হয়' বলে একটি মত জানান: শু'আয়ব (আঃ)-কে যারা অস্বীকার করেছিল, তাদের অবস্থা এমন হলো যেন তারা বরাবরই মৃত ছিল। ইবন আশূর তুলনাটা মৃত্যুর মধ্যে খুঁজতে রাজি নন। তিনি বলেন, যে-ই মারা যায় তারই মৃত্যু হয়, এতে মাদইয়ানের মতো লোকদের আলাদা কিছু নেই। তুলনাটা তাদের চিহ্ন মুছে যাওয়ার। পাশে তিনি রাখেন ১০:২৪ আয়াতের কেটে নেওয়া ফসলের মাঠ, আর ৬৯:৮ আয়াতের প্রশ্ন, তাদের কিছু কি আপনি অবশিষ্ট দেখতে পান? মুয়াসসারও বলে, তাদের কোনো চিহ্ন থাকেনি।"
+          },
+          {
+            "en": "Ibn Kathir turns to the place itself. Once the punishment struck, he says, it was as if they had not stayed in the very homes from which they had wanted to drive the messenger and his companions. That threat is in 7:88. Al-Alusi draws the conclusion: they were repaid for threatening expulsion, and became the ones put out of the town, with no coming back, while Shu'ayb (AS) and those with him were not. Ma'arif al-Qur'an says it as well: in the end the loss hit none but them.",
+            "bn": "ইবন কাসীরের নজর জায়গাটার দিকে। তিনি বলেন, শাস্তি নেমে আসার পর মনে হলো, রাসূল আর তাঁর সঙ্গীদের যে ঘরবাড়ি থেকে তারা তাড়াতে চেয়েছিল, সেখানে তারা নিজেরাই কখনো থাকেনি। হুমকিটা আছে ৭:৮৮ আয়াতে। আলূসী এখান থেকে সিদ্ধান্ত টানেন: বের করে দেওয়ার হুমকির শাস্তি তারা পেল, জনপদ থেকে বের হতে হলো তাদেরই, আর সে বেরোনোর পর ফেরা নেই। শু'আয়ব (আঃ) আর তাঁর সঙ্গীদের তা হয়নি। মাআরিফুল কুরআনও বলে, শেষমেশ ক্ষতিটা পড়ল শুধু তাদেরই উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Say Who They Were Twice",
+          "bn": "পরিচয়টা দুবার কেন"
+        },
+        "p": [
+          {
+            "en": "Why repeat the whole phrase, when a pronoun would do? Al-Qurtubi says it heightens the blame and the rebuke, and is said again to show how grave the matter is. Ar-Razi says it magnifies their humiliation; Arabs repeat a phrase this way to give it weight. A man says to another: your brother who wronged us, your brother who took our wealth, your brother who violated our honour. Ibn al-Jawzi brings much the same explanation from Ibn al-Anbari.",
+            "bn": "একটা সর্বনামেই কাজ চলত: আর তারাই ছিল ক্ষতিগ্রস্ত। তাহলে পুরো কথাটা আবার বলা কেন? কুরতুবী বলেন, এতে নিন্দা আর ভর্ৎসনা আরও জোরালো হয়, আর ব্যাপারটা কত গুরুতর তা বোঝাতেই কথাটা ফিরে আসে। রাযী বলেন, এতে তাদের লাঞ্ছনা বড় করে দেখানো হয়। কথায় ভার আনতে আরবরা এভাবেই তা ফিরিয়ে বলে। একজন আরেকজনকে বলে: তোমার ভাই, যে আমাদের উপর জুলুম করেছে; তোমার ভাই, যে আমাদের সম্পদ নিয়ে গেছে; তোমার ভাই, যে আমাদের ইজ্জত নষ্ট করেছে। ইবনুল জাওযী প্রায় একই ব্যাখ্যা আনেন ইবনুল আনবারী থেকে।"
+          },
+          {
+            "en": "Others ask whom the repetition is meant for. Ibn 'Ashur says it counts out their case and wakes the listeners, the idolaters among the Arabs, so that they would fear the end of people like themselves. Az-Zamakhshari hears a reply to the chiefs that shows their judgement foolish and mocks their advice to their people. Al-Biqa'i hears how ugly it is to call truthful people liars, messengers above all. Al-Alusi is careful here. To draw all that az-Zamakhshari lists from this verse alone is not obvious, he says; the two fresh sentences together point to it.",
+            "bn": "অন্যেরা জিজ্ঞেস করেন, কথাটা দুবার বলা হচ্ছে কার জন্য? ইবন আশূরের মতে এতে তাদের বিষয়গুলো একে একে গোনা হয়, আর শ্রোতাদের জাগিয়ে তোলা হয়। শ্রোতা ছিল আরবের মুশরিকেরা, যাতে নিজেদের মতো লোকের পরিণতিকে তারা ভয় করে। যামাখশারী এতে পান সর্দারদের জবাব। সে জবাব তাদের বিচারবুদ্ধিকে বোকামি বলে দেখায়, আর নিজেদের লোকদের তারা যে উপদেশ দিয়েছিল তা নিয়ে বিদ্রূপ করে। বিকাঈ শোনেন, সত্যবাদীদের, সবার আগে রাসূলদের, মিথ্যাবাদী বলা কত কদর্য। আলূসী এখানে সাবধানী। যামাখশারী যা যা বলেছেন, তার সবটা শুধু এ আয়াত থেকে বের করা স্পষ্ট নয়, তিনি বলেন। নতুন করে শুরু হওয়া দুটি বাক্য মিলেই সেদিকে ইশারা করে।"
+          },
+          {
+            "en": "The phrase also does the work of an explanation. Al-Alusi and Ibn 'Ashur both note that naming people by what they did points to the reason for what befell them: they perished because they denied him. So the verse says neither the people of Madyan nor the chiefs. It leaves room for those of the same town who had believed. Az-Zamakhshari says so directly: the deniers alone were destroyed, because Allah had saved those who followed Shu'ayb (AS). That rescue is told openly in 11:94. Here it is only understood.",
+            "bn": "কথাটা আবার কারণও বলে দেয়। আলূসী আর ইবন আশূর দুজনই লক্ষ করেন, কাউকে তার কাজ দিয়ে পরিচয় দিলে তার পরিণতির কারণের দিকেও ইশারা হয়ে যায়। তারা ধ্বংস হয়েছে তাঁকে অস্বীকার করেছিল বলেই। তাই আয়াত 'মাদইয়ানবাসী' বলেনি, 'সর্দারেরা'-ও বলেনি। ওই একই জনপদের যারা ঈমান এনেছিলেন, তাঁদের জন্য জায়গা রেখে দিয়েছে। যামাখশারী কথাটা সরাসরি বলেন: ধ্বংস হয়েছে শুধু অস্বীকারকারীরাই, কারণ শু'আয়ব (আঃ)-এর অনুসারীদের আল্লাহ বাঁচিয়ে দিয়েছিলেন। সে উদ্ধারের কথা খোলাখুলি আছে ১১:৯৪ আয়াতে। এখানে তা বুঝে নিতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Chiefs' Own Word Returned",
+          "bn": "সর্দারদের শব্দই ফিরে এল"
+        },
+        "p": [
+          {
+            "en": "In 7:90 the chiefs said la-khasirun, losers. Here the word comes back definite, with a pronoun that shuts everyone else out: humu l-khasirin, they were the losers. At-Tabari spells it out. Those who followed Shu'ayb (AS) were not the losers; the ones who denied him were, and Allah belied the chiefs' saying by what He brought down on them. As-Sa'di says the loss is confined to them. Al-Baghawi says: not the believers, as they had claimed. Al-Baydawi adds that those who believed him are the ones who gain, in both worlds.",
+            "bn": "৭:৯০ আয়াতে সর্দারেরা বলেছিল লাখাসিরূন, ক্ষতিগ্রস্ত। এখানে শব্দটা ফিরেছে নির্দিষ্ট হয়ে, সঙ্গে এমন এক সর্বনাম নিয়ে যা আর কাউকে ঢুকতে দেয় না: হুমুল খাসিরীন, ক্ষতিগ্রস্ত তো তারাই। তাবারী খুলে বলেন। শু'আয়ব (আঃ)-এর অনুসারীরা ক্ষতিগ্রস্ত ছিল না, ক্ষতিগ্রস্ত ছিল তাঁকে যারা অস্বীকার করেছে। তাদের উপর যা নামালেন, তা দিয়েই আল্লাহ সর্দারদের কথাকে মিথ্যা প্রমাণ করলেন। সা'দী বলেন, ক্ষতি তাদের মধ্যেই সীমাবদ্ধ। বাগাভী বলেন: মুমিনেরা নয়, যেমনটা তারা দাবি করেছিল। বায়যাবী যোগ করেন: যারা তাঁকে সত্য বলে মেনেছিল, দুই জগতেই লাভ তাদের।"
+          },
+          {
+            "en": "But what did each side mean by loss? Az-Zamakhshari explains the chiefs' warning as giving up guidance for error, or, as some said, losing what they gained by short measure, since Shu'ayb (AS) forbade it. Ibn 'Ashur thinks they meant worldly harm from their gods' anger, since they seem not to have believed in resurrection. On the verse's answer the commentators again differ. Al-Mawardi records two views, through disbelief and through destruction, the second from Ibn 'Abbas (RA). Al-Baydawi says religion and world together. As-Sa'di says they lost their religion, themselves and their families on the Day of Resurrection; the reflection on 39:15 takes up that loss.",
+            "bn": "কিন্তু ক্ষতি বলতে কে কী বুঝিয়েছিল? যামাখশারীর ব্যাখ্যায় সর্দারেরা ভয় দেখিয়েছিল হেদায়েত ছেড়ে গোমরাহি নেওয়ার। কারও কারও মতে তাদের কথা ছিল মাপে কম দেওয়ার লাভটা হারানো নিয়ে, কারণ শু'আয়ব (আঃ) তা নিষেধ করতেন। ইবন আশূরের ধারণা, তারা বুঝিয়েছিল দেবতাদের রাগে দুনিয়ার কোনো অনিষ্ট, কারণ মনে হয় পুনরুত্থানে তাদের বিশ্বাস ছিল না। আয়াতের জবাবে কোন ক্ষতির কথা, তা নিয়েও মত আলাদা। মাওয়ার্দী দুটি মত লেখেন: কুফরির কারণে ক্ষতি, আর ধ্বংসের কারণে ক্ষতি। দ্বিতীয়টি ইবন আব্বাস (রাঃ) থেকে। বায়যাবী বলেন, দ্বীন আর দুনিয়া দুটোই। সা'দী বলেন, কিয়ামতের দিন তারা হারাবে নিজেদের দ্বীন, নিজেদের সত্তা আর পরিবার। সে ক্ষতির বিবরণ আছে ৩৯:১৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Oath in the Ka'bah's Shade",
+          "bn": "কাবার ছায়ায় এক কসম"
+        },
+        "p": [
+          {
+            "en": "Abu Dharr (RA) says of the Prophet ﷺ, in al-Bukhari (6638): \"I reached him as he was saying in the Ka'bah's shade: They are the greatest losers, by the Lord of the Ka'bah; they are the greatest losers, by the Lord of the Ka'bah. I said: What ails me? Is something seen in me? What ails me? I sat by him as he said it. I could not keep silent, and what Allah willed came over me. I said: Who are they, my father and mother be your ransom, Messenger of Allah? He said: Those with most wealth, except whoever does this, and this, and this\" (our translation).",
+            "bn": "বুখারীতে (৬৬৩৮) নবী ﷺ সম্পর্কে আবু যার (রাঃ) বলেন: \"আমি তাঁর কাছে পৌঁছলাম, তিনি তখন কাবার ছায়ায় বলছিলেন: তারাই সবচেয়ে ক্ষতিগ্রস্ত, কাবার রবের কসম; তারাই সবচেয়ে ক্ষতিগ্রস্ত, কাবার রবের কসম। আমি বললাম: আমার কী হলো? আমার মধ্যে কি কিছু দেখা যাচ্ছে? আমার কী হলো? আমি তাঁর পাশে বসলাম, তিনি তখনো তা বলছিলেন। আমি চুপ থাকতে পারলাম না, আল্লাহ যা চাইলেন তা আমাকে ছেয়ে ফেলল। বললাম: আমার বাবা-মা আপনার জন্য কোরবান হোক, হে আল্লাহর রাসূল, তারা কারা? তিনি বললেন: যাদের সম্পদ সবচেয়ে বেশি, তবে সে ছাড়া যে এভাবে, এভাবে আর এভাবে করে\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "The published English explains \"this\" as spending in Allah's cause. The narration is general, and none of the commentaries read here attaches it to our verse. It is not about Madyan. It does not put the rich in the place of those who denied a prophet, and it excepts whoever gives. A fuller telling in Muslim is summed up in the reflection on 9:34. Setting it here is our own pairing, for the word losers: what a person owns is not its measure. Abu Dharr (RA) heard it and asked first about himself, before he asked who they were.",
+            "bn": "'এভাবে' মানে আল্লাহর পথে খরচ করা, প্রকাশিত ইংরেজি অনুবাদে এ ব্যাখ্যা আছে। বর্ণনাটি সাধারণ। এখানে পড়া কোনো তাফসীরেই এটি আমাদের আয়াতের সঙ্গে জোড়া হয়নি। মাদইয়ান নিয়ে এ হাদীস নয়। নবীকে অস্বীকারকারীদের জায়গায় এটি ধনীদের বসায় না, আর যে দান করে তাকে আলাদা রাখে। মুসলিমের আরেকটু লম্বা বর্ণনার সারকথা আছে ৯:৩৪ আয়াতের আলোচনায়। ক্ষতিগ্রস্ত শব্দটার জন্য এটি এখানে আনা আমাদের নিজেদের ভাবনা: কার কত আছে, তা দিয়ে এ ক্ষতি মাপা হয় না। আর আবু যার (রাঃ) কথাটা শুনে তারা কারা জিজ্ঞেস করার আগে প্রশ্ন তুলেছিলেন নিজেকে নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before I Call It a Loss",
+          "bn": "লোকসান বলার আগে"
+        },
+        "p": [
+          {
+            "en": "The limits of the verse come first. It describes a people who denied the messenger sent to them, and what Allah did with them. It licenses nothing against any living person or community. An abandoned village, a shaken city or a family that has lost its home is not explained by it, and nobody may say of such people that they were the losers. We know about Madyan only through revelation. People whose houses stand empty today are owed help and prayer.",
+            "bn": "আয়াতটির সীমা আগে বলে নেওয়া দরকার। এটি এমন এক জাতির কথা বলে, যাদের কাছে রাসূল এসেছিলেন আর তারা তাঁকে অস্বীকার করেছিল, এবং আল্লাহ তাদের সঙ্গে কী করেছিলেন সে কথা। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। পরিত্যক্ত কোনো গ্রাম, কেঁপে ওঠা কোনো শহর বা ঘর হারানো কোনো পরিবারের ব্যাখ্যা এতে নেই। এমন মানুষদের দেখিয়ে কেউ বলতে পারে না, এরাই ক্ষতিগ্রস্ত। মাদইয়ানের কথা আমরা জানি শুধু ওহী জানিয়েছে বলে। আজ যাঁদের ঘর খালি পড়ে আছে, তাঁদের পাওনা সাহায্য আর দোয়া।"
+          },
+          {
+            "en": "Al-Qushayri takes a working rule from the chiefs: not every piece of advice has to be accepted, and not every pointer is good to follow. They had spoken as well-wishers. So when someone warns me that honesty will cost me, I can ask what they are counting. And when I am the one warning, a child choosing a modest job or a friend leaving a crooked deal, I can hear my own word before I send it out. Which loss do I mean? Would I still use the word if the whole account were open?",
+            "bn": "সর্দারদের ঘটনা থেকে কুশাইরী একটা কাজের নিয়ম বের করেন: সব উপদেশ মানতেই হবে এমন নয়, সব পরামর্শ ধরে চলাও ভালো নয়। সর্দারেরা তো কথা বলেছিল পড়শির হিতৈষী সেজেই। তাই কেউ যখন আমাকে সাবধান করে যে সৎ থাকলে লোকসান হবে, আমি জিজ্ঞেস করতে পারি, হিসাবটা তিনি কী দিয়ে করছেন। আবার কখনো সাবধান করি আমি নিজে। সন্তান হয়তো সাদামাটা একটা চাকরি বেছে নিচ্ছে, বন্ধু হয়তো গোলমেলে কোনো ব্যবসা ছেড়ে দিচ্ছে। মুখ খোলার আগে নিজের কথাটা নিজে একবার শুনে নিতে পারি। কোন ক্ষতির কথা বলছি আমি? পুরো হিসাবটা চোখের সামনে খোলা থাকলেও কি শব্দটা বলতাম?"
+          }
+        ]
+      }
+    ]
+  },
   "7:93": {
     "sections": [
       {

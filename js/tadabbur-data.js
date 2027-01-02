@@ -80977,6 +80977,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Each day that wrongs go unanswered is time given by One who sees; use it to repent and repair, and never read another person's hardship as proof of sin.",
     "lessonBn": "অন্যায়ের জবাব আসেনি, এমন প্রতিটি দিন সেই আল্লাহর দেওয়া সময়, যিনি সব দেখছেন। সে সময় তওবায় আর ভুল শোধরানোয় লাগান, আর অন্যের কষ্টকে কখনো তার গুনাহের প্রমাণ ভাববেন না।"
+  },
+  "7:92": {
+    "reflectionEn": "The chiefs of Madyan had two things to say. To Shu'ayb (AS) they said: we will drive you out of our town. To their neighbours they said: follow him and you will be losers. This verse takes up both. The ones who denied him are gone from the town they called theirs, and the word losers comes back to those who had used it. Twice the verse names them, and both times only by what they did: those who denied Shu'ayb. I also decide, most days, who is winning and who is losing, and I pass my verdict on to others. Who taught me that measure? And what do I hold so tightly that I would push a truthful person out to keep it?",
+    "reflectionBn": "মাদইয়ানের সর্দারদের মুখে ছিল দুটি কথা। শু'আয়ব (আঃ)-কে তারা বলেছিল, আমাদের জনপদ থেকে তোমাকে বের করে দেব। আর পাড়া-পড়শিকে বলেছিল, ওর পেছনে গেলে তোমরাই ক্ষতিগ্রস্ত হবে। এ আয়াতে দুটি কথাই তাদের দিকে ফিরে আসে। যারা তাঁকে অস্বীকার করেছিল, যে জনপদকে তারা নিজেদের বলত, সেখানে তারা আর নেই। আর ক্ষতিগ্রস্ত শব্দটা গিয়ে বসে তাদেরই গায়ে, যারা শব্দটা ছুড়েছিল। আয়াত তাদের কথা তোলে দুবার, দুবারই শুধু কাজের পরিচয়ে: যারা শু'আয়বকে অস্বীকার করেছিল। কে জিতছে আর কে হারছে, সে রায় তো আমিও প্রায় রোজ দিই, অন্যকে শুনিয়েও বেড়াই। এ মাপকাঠি আমাকে শেখাল কে? আর কোন জিনিস আমি এত শক্ত করে ধরে আছি যে তা বাঁচাতে একজন সত্যবাদী মানুষকেও সরিয়ে দিতে পারি?",
+    "pointsEn": [
+      "Whom did I last call a loser, aloud or in my heart, and what was I measuring when I said it?",
+      "Have I ever warned someone away from a good choice by telling them only what it would cost them?",
+      "What place, position or circle do I guard as mine, and whom have I made unwelcome there for speaking honestly?",
+      "If I were described by one thing I did, and not by my name or my family, what would that one thing be?",
+      "Whose advice about gain and loss do I follow without asking how they count?"
+    ],
+    "pointsBn": [
+      "শেষবার কাকে আমি মুখে বা মনে মনে হেরে যাওয়া মানুষ ভেবেছি? তখন আমি কী দিয়ে মাপছিলাম?",
+      "শুধু লোকসানের ভয় দেখিয়ে আমি কি কখনো কাউকে একটা ভালো সিদ্ধান্ত থেকে সরিয়ে দিয়েছি?",
+      "কোন জায়গা, পদ বা আসর আমি নিজের বলে আগলে রাখি? সত্য কথা বলার জন্য সেখানে কাকে আমি অবাঞ্ছিত করে তুলেছি?",
+      "নাম বা বংশ দিয়ে নয়, আমার একটা কাজ দিয়ে যদি আমার পরিচয় দেওয়া হতো, সে কাজটা কী হতো?",
+      "লাভ-লোকসান নিয়ে কার পরামর্শ আমি মেনে চলি, অথচ কখনো জিজ্ঞেস করি না তিনি হিসাবটা করেন কীভাবে?"
+    ],
+    "lessonEn": "Be slow to call anyone a loser, and slower to frighten people away from what is right; the word can come back to the one who said it.",
+    "lessonBn": "কাউকে হেরে যাওয়া মানুষ বলার আগে থামুন, আর লোকসানের ভয় দেখিয়ে কাউকে সঠিক পথ থেকে সরাবেন না। কথাটা ফিরে আসতে পারে তার দিকেই, যে তা বলেছিল।"
   }
 };
 
