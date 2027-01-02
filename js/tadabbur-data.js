@@ -82597,6 +82597,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Begin with the duty nearest to you, be firm with your own excuses, and hold on to taqwa, because He is with those who have it.",
     "lessonBn": "সবচেয়ে কাছের কর্তব্য দিয়ে শুরু করুন, নিজের অজুহাতের সঙ্গে দৃঢ় হোন, আর তাকওয়া ধরে রাখুন। কারণ যাদের তাকওয়া আছে, আল্লাহ তাদের সঙ্গেই আছেন।"
+  },
+  "7:174": {
+    "reflectionEn": "Before this verse comes a yes that none of us can remember. A life that has wandered since. Between the two, Allah says that He sets out the signs in detail, and perhaps they will return. Return is a gentle word. It is said to someone who has a place to go back to. Nothing here says that the distance is too great, or that the time has run out. What is asked of me is smaller than I feared: to look at what has been laid out, piece by piece, and to turn my face towards it. Where have I drifted so slowly that I stopped noticing? And which sign has been in front of me for weeks, waiting for me to stop and read it?",
+    "reflectionBn": "আগের আয়াতগুলো এমন এক ‘হ্যাঁ’-এর কথা বলে, যা আমরা কেউ স্মৃতি থেকে তুলে আনতে পারি না। তারপর কত পথে ঘুরে বেড়ানো এক জীবন। এ দুইয়ের মাঝখানে আল্লাহ বলছেন, তিনি নিদর্শনগুলো খুলে খুলে বলেন, হয়তো তারা ফিরে আসবে। ‘ফেরা’ কথাটা বড় কোমল। ফিরতে বলা হয় তাকেই, যার ফেরার জায়গা আছে। দূরত্ব খুব বেশি হয়ে গেছে, কিংবা সময় ফুরিয়ে গেছে, এমন কোনো কথা এখানে নেই। যতটা ভয় পেয়েছিলাম, আমার কাছে চাওয়া হচ্ছে তার চেয়ে অনেক কম: একটু একটু করে যা সামনে মেলে ধরা হয়েছে, তা দেখা, আর সেদিকে মুখ ফেরানো। কোথায় আমি এত ধীরে সরে গেছি যে টেরই পাইনি? আর কোন নিদর্শন সপ্তাহের পর সপ্তাহ আমার চোখের সামনে পড়ে আছে, শুধু আমি থেমে পড়ব বলে?",
+    "pointsEn": [
+      "If someone asked me what I most need to come back from, what would I say before I had time to soften it?",
+      "Which teaching of the Quran have I heard many times but never sat down to understand in detail?",
+      "When I think of returning to Allah, do I picture a door being closed or a home I once knew?",
+      "Whom have I quietly given up on, though this verse leaves a perhaps open for them?",
+      "What one small step back could I take before I sleep tonight?"
+    ],
+    "pointsBn": [
+      "কেউ যদি জিজ্ঞেস করে, কোন জিনিস থেকে আমার ফিরে আসা সবচেয়ে দরকার, কথাটা নরম করার সুযোগ পাওয়ার আগে আমি কী বলে ফেলতাম?",
+      "কুরআনের কোন শিক্ষা বহুবার শুনেছি, অথচ কখনো বসে খুঁটিয়ে বুঝে নিইনি?",
+      "আল্লাহর দিকে ফেরার কথা ভাবলে আমার চোখে কী ভাসে: বন্ধ হতে থাকা দরজা, নাকি চেনা এক ঘর?",
+      "কার ব্যাপারে আমি চুপচাপ আশা ছেড়ে দিয়েছি, যদিও এ আয়াত তার জন্য একটা ‘হয়তো’ খোলা রেখেছে?",
+      "আজ রাতে ঘুমানোর আগে ফেরার পথে ছোট্ট কোন পা-টা ফেলতে পারি?"
+    ],
+    "lessonEn": "Allah lays out His signs in detail, and the way back to Him is open; take one sign at a time, understand it, and let it turn you towards home.",
+    "lessonBn": "আল্লাহ তাঁর নিদর্শনগুলো খুলে খুলে বলেন, আর তাঁর কাছে ফেরার পথ খোলা। একবারে একটি নিদর্শন নিন, বুঝুন, আর সেটিকে আপনার মুখ ঘরের দিকে ফিরিয়ে দিতে দিন।"
   }
 };
 

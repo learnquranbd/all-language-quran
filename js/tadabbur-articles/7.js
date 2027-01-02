@@ -19387,6 +19387,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:174": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Words Between Two Accounts",
+          "bn": "দুই বিবরণের মাঝে পাঁচ শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-kadhalika nufassilu l-ayati wa-la'allahum yarji'un: and thus do We detail the signs, and perhaps they will return. The verse is five Arabic words long. Before it, 7:172 and 7:173 tell of the testimony taken from the children of Adam and close two excuses they might offer on the Day of Resurrection. After it, 7:175 opens the account of a man who was given Allah's signs and slipped out of them. Between the two stands a hope. The way back to Allah is open, and the verse names nobody as too far gone.",
+            "bn": "ওয়া কাযালিকা নুফাসসিলুল আয়াতি ওয়া লাআল্লাহুম ইয়ারজিঊন: এভাবেই আমি নিদর্শনগুলো খুলে খুলে বলি, আর হয়তো তারা ফিরে আসবে। আরবিতে আয়াতটি মাত্র পাঁচ শব্দের। এর আগে ৭:১৭২ ও ৭:১৭৩ আয়াতে আছে আদমসন্তানদের কাছ থেকে নেওয়া সাক্ষ্যের কথা। কিয়ামতের দিন তারা যে দুটি অজুহাত তুলতে পারত, সে দুটির পথও সেখানে বন্ধ হয়েছে। এর পরে ৭:১৭৫ শুরু করে এমন এক লোকের কথা, যে আল্লাহর নিদর্শন পেয়েও তা থেকে বেরিয়ে গিয়েছিল। এ দুইয়ের মাঝে দাঁড়িয়ে আছে একটি আশা। আল্লাহর কাছে ফেরার পথ খোলা, আর আয়াতটি কাউকে বলে না যে সে ফেরার সীমা পেরিয়ে গেছে।"
+          },
+          {
+            "en": "Ibn 'Ashur explains what such a short verse is doing in this place. Its first clause is mu'tarida, he says, a remark set between the two accounts, and its second clause is joined to the first and shares that position. So the telling pauses. One account looks back to a covenant, the next will look at a man who let go of what he knew, and in the gap Allah speaks about the telling itself: how He does it, and what may come of it.",
+            "bn": "এত ছোট একটি আয়াত এ জায়গায় কী কাজ করছে, ইবন আশূর তা বুঝিয়ে দেন। তাঁর মতে আয়াতের প্রথম অংশ মু'তারিদা, মানে দুই কাহিনির মাঝখানে বসানো একটি কথা। দ্বিতীয় অংশ প্রথমটির সঙ্গে জোড়া, তাই তার অবস্থানও একই। ফলে বলার ধারাটা একটু থামে। একটি বিবরণ ফিরে তাকায় এক অঙ্গীকারের দিকে, পরেরটি তাকাবে এমন একজনের দিকে যে নিজের জানা জিনিস ছেড়ে দিয়েছিল। মাঝের ফাঁকটুকুতে আল্লাহ কথা বলছেন এই বলা নিয়েই: তিনি কীভাবে বলেন, আর তাতে কী হতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Detailed Like What, Exactly",
+          "bn": "কীসের মতো করে খুলে বলা"
+        },
+        "p": [
+          {
+            "en": "Read as a comparison, thus sets one telling beside another, and the commentators who read it so do not point to the same one. At-Tabari looks across the whole surah. As We have detailed for your people, Muhammad, the verses of this surah, and made clear in them what We did with the nations before them, so We detail other verses and make them clear. Makki gives the same comparison in fewer words, and the Muyassar follows it too. On this reading the model is the long run of peoples and prophets that fills Surat al-A'raf.",
+            "bn": "‘এভাবেই’ শব্দটিকে তুলনা হিসেবে পড়লে এক বলার পাশে আরেক বলা এসে দাঁড়ায়। তবে তুলনাটা কোন বলার সঙ্গে, তা নিয়ে এভাবে পড়া তাফসীরকারেরা একই দিকে আঙুল তোলেন না। তাবারী তাকান গোটা সূরার দিকে। তাঁর ব্যাখ্যা: হে মুহাম্মাদ, আপনার কওমের জন্য আমি যেমন এ সূরার আয়াতগুলো খুলে বলেছি, আগের জাতিগুলোর সঙ্গে কী করেছি তা স্পষ্ট করেছি, তেমনি অন্য আয়াতগুলোও খুলে বলি, স্পষ্ট করি। মাক্কী একই তুলনা দেন আরও অল্প কথায়, মুয়াসসারও এ পথেই হাঁটে। এ ব্যাখ্যায় নমুনা হলো সূরা আল-আরাফ জুড়ে থাকা নবী ও জাতিদের সেই দীর্ঘ ধারা।"
+          },
+          {
+            "en": "Others keep to what has just been said. Al-Wahidi and Ibn al-Jawzi read: as We made things clear in the matter of the covenant. Ar-Razi has the same direction: the like of what We detailed in this verse, We have done with the rest of the verses. Ibn 'Atiyya reaches for the acts as well as the words: as We did these things and carried out these decrees, so We detail the signs for those who live in your time and to whom you were sent. None of them argues against the others, and the choice is left open here.",
+            "bn": "অন্যরা থাকেন ঠিক আগের কথাটুকুর সঙ্গে। ওয়াহিদী ও ইবনুল জাওযী পড়েন এভাবে: অঙ্গীকারের ব্যাপারটি যেমন স্পষ্ট করেছি। রাযীর ব্যাখ্যাও সেদিকে: এ আয়াতে যেমন খুলে বলেছি, বাকি আয়াতগুলোও তেমনি স্পষ্ট করেছি। ইবন আতিয়্যা কথার সঙ্গে কাজকেও ধরেন: আমি যেমন এসব করেছি, এসব ফয়সালা কার্যকর করেছি, তেমনি আপনার যুগের মানুষের জন্য, যাদের কাছে আপনি প্রেরিত, নিদর্শনগুলো খুলে বলি। তাঁদের কেউ অন্যের মত খণ্ডন করেন না। এখানেও কোনো একটিকে বেছে নেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said Until Nothing Is Tangled",
+          "bn": "জট না থাকা পর্যন্ত বলা"
+        },
+        "p": [
+          {
+            "en": "Nufassilu has a fuller treatment in the reflection on 6:55, which opens with the same words. On this verse the glosses are brief. As-Suddi, in Ibn Abi Hatim's report, has only: We detail, and so make clear. As-Sa'di uses two verbs, We make them clear and We make them plain. Ibn 'Ashur says what the clarity consists of: detailing the verses means explaining them and stripping them of iltibas, the confusion in which one thing is mistaken for another. He takes the ayat here as the verses of the Qur'an.",
+            "bn": "নুফাসসিলু ক্রিয়াটির আরও বিস্তারিত ব্যাখ্যা আছে ৬:৫৫ আয়াতের আলোচনায়, সে আয়াতও শুরু হয়েছে একই শব্দে। এ আয়াতে ব্যাখ্যাগুলো ছোট। ইবন আবী হাতিমের বর্ণনায় সুদ্দী শুধু বলেন: খুলে বলি, অর্থাৎ স্পষ্ট করি। সা'দী পাশাপাশি দুটি ক্রিয়া বসান: আমি তা বয়ান করি, আমি তা পরিষ্কার করি। এই স্পষ্টতা আসলে কী, তা বলেন ইবন আশূর। তাঁর কথায় আয়াত খুলে বলা মানে তা ব্যাখ্যা করা, আর তা থেকে ইলতিবাস সরিয়ে দেওয়া, মানে সেই গোলমাল যাতে এক জিনিসকে আরেক জিনিস মনে হয়। এখানে আয়াত বলতে তিনি কুরআনের আয়াতই বোঝেন।"
+          },
+          {
+            "en": "Why take such care? Al-Baghawi answers in a phrase: so that the servants may ponder them. Ibn al-Jawzi adds the next step, and act on what they require. Al-Biqa'i gives a reason from the other side. All the signs are detailed, he says, so that people do not fall into what is unfitting towards Allah out of ignorance, for want of a proof. Read his way, the detail is a kind of protection. It is given before the slip, so that nobody has to learn by falling.",
+            "bn": "এত যত্ন কেন? বাগাভী এক কথায় উত্তর দেন: বান্দারা যেন এগুলো নিয়ে গভীরভাবে ভাবে। ইবনুল জাওযী পরের ধাপটাও যোগ করেন: আর এগুলোর দাবি অনুযায়ী আমল করে। বিকাঈ কারণটা বলেন উল্টো দিক থেকে। তাঁর মতে সব নিদর্শন খুলে বলা হয়েছে, যাতে দলিলের অভাবে, না জেনে, মানুষ এমন কিছুতে না পড়ে যা আল্লাহর শানে মানায় না। এভাবে দেখলে খুলে বলাটা এক রকম হেফাজত। তা আসে পা পিছলানোর আগেই, যাতে কাউকে পড়ে গিয়ে শিখতে না হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Step Hidden in the And",
+          "bn": "‘আর’-এর ভেতরে লুকানো ধাপ"
+        },
+        "p": [
+          {
+            "en": "The second clause begins with and: and perhaps they will return. A reader may expect so that, with no and before it. As-Samarqandi takes the letter as a connecting addition, and gives the sense as: thus We detail the signs, so that they may return. Abu as-Su'ud first takes it as opening a new statement, with the verb understood from before: and so that they may come back from persisting in falsehood and from copying their fathers, We do this detailing.",
+            "bn": "দ্বিতীয় অংশের শুরু ‘আর’ দিয়ে: আর হয়তো তারা ফিরে আসবে। পাঠক হয়তো এখানে ‘আর’ ছাড়া শুধু ‘যাতে’ আশা করেন। সামারকান্দীর মতে এই ওয়াও জোড়া লাগানোর জন্য বাড়তি একটি হরফ। অর্থ তখন দাঁড়ায়: এভাবেই আমি নিদর্শনগুলো খুলে বলি, যাতে তারা ফিরে আসে। আবুস সুঊদ প্রথমে একে ধরেন নতুন কথার শুরু হিসেবে, ক্রিয়াটা আগের অংশ থেকেই বুঝে নিতে হয়: আর তারা যেন বাতিলে অটল থাকা আর বাপ-দাদার নকল করা থেকে ফিরে আসে, সে জন্যই আমি এভাবে খুলে বলি।"
+          },
+          {
+            "en": "He then allows a second account, and al-Alusi repeats it: the and may lean on something left unsaid. We detail the signs so that they may come upon what is in them, the things that draw a person on and the things that hold him back, and so that they may return. This article notices what that reading does to the order. Between the telling and the returning there is a middle step, in which a person stops over the signs and sees what they hold.",
+            "bn": "এরপর তিনি আরেকটি ব্যাখ্যারও সুযোগ রাখেন, আলূসীও তা উল্লেখ করেন: এই ‘আর’ হয়তো না-বলা কোনো কথার সঙ্গে জোড়া। আমি নিদর্শনগুলো খুলে বলি যাতে তারা এর ভেতরে যা আছে তার খোঁজ পায়, যা মানুষকে টানে আর যা তাকে ঠেকায়, আর যাতে তারা ফিরে আসে। এ ব্যাখ্যায় ক্রমটা কেমন দাঁড়ায়, তা এ লেখার নিজের লক্ষ্য করা। বলা আর ফেরার মাঝখানে একটা ধাপ আছে। সেখানে মানুষ নিদর্শনের সামনে থামে, দেখে তাতে কী আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "On Whose Side the Hope Stands",
+          "bn": "আশাটা কার দিক থেকে"
+        },
+        "p": [
+          {
+            "en": "La'alla is the word for hoping, and Allah knows already who will return. So what does perhaps mean here? Al-Wahidi and Ibn al-Jawzi read it as purpose: in order that they may return. Ibn 'Atiyya keeps the hope and places it with people. It is according to their hoping and yours, he says, and as human beings see the matter. Ibn 'Ashur calls the clause an expression of hope for the idolaters' return to tawhid, and for how hope is spoken of from Allah's side he sends the reader back to his discussion of 2:21.",
+            "bn": "লাআল্লা আশার শব্দ। অথচ কে ফিরবে, আল্লাহ তা আগে থেকেই জানেন। তাহলে এখানে ‘হয়তো’ কথাটার মানে কী? ওয়াহিদী ও ইবনুল জাওযী একে পড়েন উদ্দেশ্য হিসেবে: যাতে তারা ফিরে আসে। ইবন আতিয়্যা আশার অর্থটা রাখেন, তবে তা রাখেন মানুষের দিকে। তাঁর কথায়, এটা তাদের আশা ও আপনাদের আশা অনুযায়ী বলা, মানুষের চোখে ব্যাপারটা যেমন দেখায় সে হিসেবে। ইবন আশূরের মতে এ অংশে মুশরিকদের তাওহীদে ফেরার আশা প্রকাশ করা হয়েছে। আল্লাহর পক্ষ থেকে আশার কথা কীভাবে বুঝতে হবে, সে জন্য তিনি পাঠককে ২:২১ আয়াতে তাঁর নিজের আলোচনায় ফেরত পাঠান।"
+          },
+          {
+            "en": "Al-Biqa'i words it with special care: so that their state may be the state of one whose return is hoped for, soon, if heedlessness should come and they fall into it. That sentence leaves room for stumbling. What follows is our own reflection on it. Someone who has slipped is not a person to despair of, because the signs are still laid out in front of him. And if the Qur'an speaks of people deep in shirk with a perhaps, I have little right to speak of my brother, my daughter or myself without one.",
+            "bn": "বিকাঈ কথাটা বলেন বিশেষ যত্নে: যাতে তাদের অবস্থা হয় এমন একজনের মতো, গাফলতি এসে কিছুতে পড়ে গেলেও যার শিগগির ফিরে আসার আশা করা যায়। এ বাক্যে হোঁচট খাওয়ার জায়গা আছে। এর পরের কথাগুলো এ নিয়ে আমাদের নিজেদের ভাবনা। যে পিছলে গেছে, তাকে নিয়ে হতাশ হওয়া চলে না, কারণ নিদর্শনগুলো এখনো তার সামনে মেলে রাখা। আর শিরকে ডুবে থাকা মানুষের ব্যাপারেও কুরআন যদি ‘হয়তো’ বলে, তাহলে আমার ভাই, আমার মেয়ে কিংবা নিজের ব্যাপারে ‘হয়তো’ বাদ দিয়ে কথা বলার অধিকার আমার সামান্যই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Return Ends Up",
+          "bn": "ফিরে এসে কোথায় পৌঁছানো"
+        },
+        "p": [
+          {
+            "en": "The verse does not say what they return from or to. Al-Baghawi fills both ends: from disbelief to tawhid. At-Tabari is fuller. They are to be restrained, turn back to obeying Allah and repent, and so come back to faith, to affirming His oneness, to giving obedience to Him alone and leaving the worship of anything else. Ibn 'Atiyya says to the obedience of Allah. Al-Wahidi joins the two words, tawhid and obedience.",
+            "bn": "কোথা থেকে ফেরা আর কোথায় ফেরা, আয়াত তা বলে না। বাগাভী দুই প্রান্তই পূরণ করে দেন: কুফর থেকে তাওহীদে। তাবারীর কথা আরও বিস্তারিত। তারা যেন নিবৃত্ত হয়, আল্লাহর আনুগত্যের দিকে ফেরে, তওবা করে, আর এভাবে ফিরে আসে ঈমানে, তাঁর একত্বের স্বীকৃতিতে, কেবল তাঁরই আনুগত্যে, অন্য সবকিছুর ইবাদত ছেড়ে দিয়ে। ইবন আতিয়্যা বলেন, আল্লাহর আনুগত্যে। ওয়াহিদী দুটো শব্দকেই জুড়ে দেন, তাওহীদ ও আনুগত্য।"
+          },
+          {
+            "en": "A second reading names an older destination. Al-Wahidi, ar-Razi and al-Alusi report, each as something that was said, that they return to the covenant taken from them. Al-Alusi adds: so that they remember it and act by it. As-Sa'di joins what Allah placed in their natures with what they pledged to Him, and says that they will then hold back from ugly deeds. Ma'arif al-Qur'an likewise speaks of turning back to their pledge and acknowledging Him as their Lord.",
+            "bn": "আরেকটি ব্যাখ্যা আরও পুরোনো এক গন্তব্যের কথা বলে। ওয়াহিদী, রাযী ও আলূসী ‘বলা হয়েছে’ বলে উল্লেখ করেন যে তারা ফিরবে তাদের কাছ থেকে নেওয়া সেই অঙ্গীকারে। আলূসী যোগ করেন: যাতে তারা তা মনে করে আর সে অনুযায়ী আমল করে। সা'দী দুটো জিনিস একসঙ্গে ধরেন, আল্লাহ তাদের ফিতরাতে যা রেখেছেন আর তারা আল্লাহকে যে কথা দিয়েছে। তখন তারা মন্দ কাজ থেকে বিরত হবে, বলেন তিনি। মাআরিফুল কুরআনও বলে নিজেদের অঙ্গীকারে ফেরার কথা, আল্লাহকে রব বলে মেনে নেওয়ার কথা।"
+          },
+          {
+            "en": "How far apart are these two? Al-Wahidi says that returning to that covenant is returning to tawhid. Tantawi puts the second reading in terms of nature: perhaps they will return to their fitra and to the covenant settled within it, and such a return is enough to plant tawhid in hearts. Heard with these two, the difference lies in how the place is described, as a belief to be taken up, or as something a person once had.",
+            "bn": "এ দুইয়ের দূরত্ব কতটুকু? ওয়াহিদী বলেন, সেই অঙ্গীকারে ফেরা মানেই তাওহীদে ফেরা। তানতাবী দ্বিতীয় ব্যাখ্যাটি বলেন ফিতরাতের ভাষায়: হয়তো তারা ফিরবে তাদের ফিতরাতে, আর তার ভেতরে গেঁথে থাকা অঙ্গীকারে। এই ফেরাই অন্তরে তাওহীদের চারা বসাতে যথেষ্ট। এ দুজনের কথা ধরে শুনলে পার্থক্যটা জায়গাটার বর্ণনায়। একদিকে তা এমন এক বিশ্বাস যা গ্রহণ করতে হবে, অন্যদিকে এমন কিছু যা মানুষের একসময় ছিলই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Stranger and His Own Street",
+          "bn": "পরবাসী আর তার নিজের পাড়া"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Ashur draws a picture out of the verb itself. Return, he says, is borrowed here for giving up shirk. The person is likened to someone who has settled in a place that is not his, and who leaves it to go back to where he belongs. The likeness carries two more inside it. Shirk is like a land of estrangement, because the fitra does not call for it, and taking it on is a departure from how one was created, as a traveller departs from his homeland. Tawhid is like a man's own quarter and his own people, where he goes for shelter.",
+            "bn": "ইবন আশূর ক্রিয়াটার ভেতর থেকেই একটা ছবি বের করে আনেন। তাঁর কথায়, এখানে ‘ফেরা’ রূপক, বোঝানো হচ্ছে শিরক ছেড়ে দেওয়া। মানুষটির তুলনা এমন একজনের সঙ্গে, যে অন্যের জায়গায় গিয়ে ডেরা বেঁধেছে, তারপর সে জায়গা ছেড়ে নিজের ঠিকানায় ফিরছে। এ তুলনার ভেতরে আছে আরও দুটি তুলনা। শিরক যেন পরবাস। কারণ ফিতরাত তা চায় না, আর তাতে জড়ানো মানে নিজের সৃষ্টিগত স্বভাব ছেড়ে বেরিয়ে যাওয়া, মুসাফির যেমন নিজের দেশ ছেড়ে বেরিয়ে যায়। আর তাওহীদ যেন মানুষের নিজের পাড়া, নিজের লোকজন, যেখানে সে আশ্রয় নেয়।"
+          },
+          {
+            "en": "He adds that the Qur'an often uses return in this sense, and points to 43:28, where the word of Ibrahim (AS) is left among his descendants so that they might return. The reflection on 7:168 notes a similar thought in as-Sa'di. What the picture changes for a reader is the feeling of repentance. Here we are speaking for ourselves. A stranger who knocks at a door wonders whether he will be let in. A person going home may be late and ashamed, and may have little to show for the years, and still he knows the street.",
+            "bn": "তিনি আরও বলেন, কুরআনে ‘ফেরা’ এ অর্থে বারবার এসেছে। উদাহরণ দেন ৪৩:২৮ আয়াতের, যেখানে ইবরাহীম (আঃ)-এর কথাটি তাঁর বংশধরদের মধ্যে রেখে দেওয়া হয়েছে, যাতে তারা ফিরে আসে। সা'দীর কথাতেও কাছাকাছি একটি ভাবনা আছে, ৭:১৬৮ আয়াতের আলোচনায় তা বলা হয়েছে। এ ছবি পাঠকের কাছে তওবার অনুভূতিটাই বদলে দেয়। এবারের কথাটা আমাদের নিজেদের। অচেনা লোক দরজায় কড়া নাড়লে ভাবে, ঢুকতে দেবে তো? ঘরে ফেরা মানুষের দেরি হতে পারে, লজ্জা থাকতে পারে, এত বছরে দেখানোর মতো তেমন কিছু না-ও জমতে পারে। তবু রাস্তাটা তার চেনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Things Sent for This",
+          "bn": "একই আশায় আর যা পাঠানো"
+        },
+        "p": [
+          {
+            "en": "The words la'allahum yarji'un stand in nine verses, and it is worth seeing what goes before them. This comparison is the article's own. In two, people are speaking of other people: a faction plotting in 3:72, and Yusuf (AS) hoping his brothers will come back in 12:62. In four, something hard comes first, or hard and easy together: 7:168, 30:41, 32:21 and 43:48. In 46:27 towns are destroyed and signs are shown in many forms. In 43:28 it is a word left among descendants.",
+            "bn": "লাআল্লাহুম ইয়ারজিঊন কথাটি আছে নয়টি আয়াতে। এর আগে কী আসে, তা দেখার মতো। এ তুলনা এই লেখার নিজের। দুটি আয়াতে মানুষ কথা বলছে অন্য মানুষকে নিয়ে: ৩:৭২ আয়াতে চক্রান্ত করা একটি দল, আর ১২:৬২ আয়াতে ইউসুফ (আঃ), যিনি আশা করছেন ভাইয়েরা ফিরে আসবে। চারটিতে আগে আসে কঠিন কিছু, কিংবা কঠিন আর সহজ একসঙ্গে: ৭:১৬৮, ৩০:৪১, ৩২:২১ ও ৪৩:৪৮। ৪৬:২৭ আয়াতে জনপদ ধ্বংস হয়, আর নিদর্শন দেখানো হয় নানাভাবে। ৪৩:২৮ আয়াতে তা বংশধরদের মধ্যে রেখে যাওয়া একটি কথা।"
+          },
+          {
+            "en": "Here in 7:174 nothing is taken away and nobody is struck. What comes before the hope is explanation alone. So among the ways a person may be called back, the Qur'an counts being spoken to clearly. Many people wait for a shock before they change, an illness, a loss, a funeral. This verse suggests that a page read slowly on an ordinary evening can carry the same summons. It also says something to those who teach or raise children: patient explaining is a way of hoping for someone.",
+            "bn": "৭:১৭৪ আয়াতে কিছু কেড়ে নেওয়া হচ্ছে না, কারও উপর আঘাতও আসছে না। আশার আগে আছে শুধু বুঝিয়ে বলা। তার মানে মানুষকে ফিরিয়ে আনার যত পথ আছে, পরিষ্কার করে কথা বলাকেও কুরআন তার মধ্যে ধরে। অনেকে বদলানোর আগে একটা ধাক্কার অপেক্ষায় থাকে: অসুখ, ক্ষতি, কারও জানাযা। এ আয়াত ইঙ্গিত দেয়, সাধারণ কোনো সন্ধ্যায় ধীরে পড়া একটি পাতাও একই ডাক বয়ে আনতে পারে। যাঁরা পড়ান বা সন্তান মানুষ করেন, তাঁদের জন্যও এখানে কথা আছে: ধৈর্য ধরে বোঝানোও কারও জন্য আশা করার এক উপায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Walking Back by Small Signs",
+          "bn": "ছোট ছোট নিদর্শন ধরে ফেরা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here ties a hadith to these five words; the narrations they bring belong to the wider passage on the covenant, treated under 7:172. One general narration, not attached to this verse, comes to mind with Ibn 'Ashur's traveller. Ibn 'Umar (RA) relates in Sahih al-Bukhari (1797) what the Prophet ﷺ used to say on the way back from a journey, and in it coming home and repenting are named side by side. Its wording is given in the reflection on 17:25.",
+            "bn": "এখানে পড়া কোনো তাফসীর এই পাঁচ শব্দের সঙ্গে কোনো হাদীস জোড়েনি। যে বর্ণনাগুলো তাঁরা এনেছেন, সেগুলো অঙ্গীকারের গোটা প্রসঙ্গটি নিয়ে, সেগুলো আছে ৭:১৭২ আয়াতের আলোচনায়। তবে ইবন আশূরের মুসাফিরের কথায় একটি সাধারণ হাদীস মনে আসে, যা এ আয়াতের সঙ্গে যুক্ত নয়। সহীহ বুখারীতে (১৭৯৭) ইবন উমর (রাঃ) জানান, সফর থেকে ফেরার পথে নবী ﷺ কী বলতেন। সেখানে ঘরে ফেরা আর তওবা করার কথা আছে পাশাপাশি। হাদীসটির ভাষা আছে ১৭:২৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "One thing should be said plainly. At-Tabari, al-Baghawi and Ibn 'Ashur read the word they as people who were then in shirk or disbelief. The verse describes them in order to hope for them. It licenses nothing against any living person or community, and it gives nobody the task of announcing who is far from home. The reader who wants a use for it can begin with the first person: I am also someone to whom the signs have been explained.",
+            "bn": "একটা কথা পরিষ্কার করে বলা দরকার। তাবারী, বাগাভী ও ইবন আশূর ‘তারা’ বলতে বোঝেন সেই সময়ের শিরক বা কুফরে থাকা মানুষদের। আয়াত তাদের কথা বলে তাদের জন্য আশা রেখে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই। কে ঘর থেকে কত দূরে, তা ঘোষণা করার দায়িত্বও এ আয়াত কাউকে দেয় না। যিনি আয়াতটি কাজে লাগাতে চান, তিনি শুরু করতে পারেন নিজেকে দিয়ে: আমিও তো এমন একজন, যাকে নিদর্শনগুলো বুঝিয়ে বলা হয়েছে।"
+          },
+          {
+            "en": "Detail suits small steps. I can take one verse this week, read it with its explanation until it is no longer tangled for me, and ask what it wants me to leave and what it wants me to come back to. Then I can do that one thing: a prayer at its time, a debt paid, a message of apology sent. And I can ask in my own words: O Allah, You have made Your signs clear, so make me one of those who return. Which explained thing am I still treating as though nobody had told me?",
+            "bn": "খুঁটিয়ে বলা কথা ছোট ছোট পায়ে চলার সঙ্গে বেশ মানায়। এ সপ্তাহে আমি একটি আয়াত নিতে পারি। ব্যাখ্যাসহ পড়তে পারি, যতক্ষণ না আমার কাছে তার জট খোলে। তারপর নিজেকে জিজ্ঞেস করতে পারি, আয়াতটি আমাকে কী ছাড়তে বলছে, আর কোথায় ফিরতে বলছে। তারপর সেই একটি কাজই করি: সময়মতো এক ওয়াক্ত নামায, শোধ করা একটি ঋণ, ক্ষমা চেয়ে পাঠানো একটি বার্তা। নিজের ভাষায় দোয়াও করতে পারি: হে আল্লাহ, আপনি আপনার নিদর্শন স্পষ্ট করে দিয়েছেন, আমাকে ফিরে আসা মানুষদের একজন করুন। কোন কথাটা আমাকে বুঝিয়ে বলা হয়ে গেছে, অথচ আমি এমনভাবে চলছি যেন কেউ কোনোদিন বলেনি?"
+          }
+        ]
+      }
+    ]
+  },
   "7:175": {
     "sections": [
       {
