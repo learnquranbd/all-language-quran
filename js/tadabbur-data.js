@@ -82477,6 +82477,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not spend your nights turning over how a good thing might fail; be glad when truth arrives, whoever brings it, and keep working patiently when others work against you.",
     "lessonBn": "ভালো কিছু কীভাবে ভেস্তে যাবে, সেই হিসাবে রাত কাটাবেন না। সত্য যার হাত ধরেই আসুক, খুশি হোন। আর কেউ আপনার বিরুদ্ধে খাটলেও ধৈর্য ধরে নিজের কাজ করে যান।"
+  },
+  "9:33": {
+    "reflectionEn": "A promise can be held in two ways. I can hold it like a prize, something that makes my side bigger than yours. Or I can hold it like a trust, something Allah will do, in His way and at His time. This verse names His sending, His guidance and His purpose, and leaves no part of it in my hands. Nothing here tells me to look down on a neighbour who believes differently, or to count the days. What was sent is guidance: truth about Allah, and a good way to worship, speak and behave. Before I ask what this promise will look like in the world, I can ask what the guidance has changed in me. Which old habit still answers louder than what Allah has taught me?",
+    "reflectionBn": "প্রতিশ্রুতি দুভাবে ধরে রাখা যায়। একভাবে ধরলে তা হয় জয়ের পুরস্কার, যা আমার পক্ষকে আপনার পক্ষের চেয়ে বড় দেখায়। আরেকভাবে ধরলে তা আমানত: আল্লাহ বলেছেন তিনি করবেন, তাঁর নিয়মে, তাঁর সময়ে। এ আয়াতে আছে তাঁর পাঠানো, তাঁর হেদায়েত আর তাঁর উদ্দেশ্যের কথা। এর কোনো অংশই আমার হাতে ছেড়ে দেওয়া হয়নি। ভিন্ন বিশ্বাসের প্রতিবেশীকে ছোট করে দেখতে বা দিন গুনতে এখানে কেউ আমাকে বলেনি। যা পাঠানো হয়েছে তা হেদায়েত: আল্লাহ সম্পর্কে সত্য কথা, আর ইবাদত, কথাবার্তা ও আচরণের সুন্দর পথ। তাই দুনিয়ায় এ প্রতিশ্রুতির চেহারা কেমন হবে, সে প্রশ্নের আগে নিজেকে জিজ্ঞেস করতে পারি, হেদায়েত আমার ভেতরে কী বদলেছে। আল্লাহর শেখানো কথার চেয়ে কোন পুরোনো অভ্যাসের গলা আমার কাছে আজও বড়?",
+    "pointsEn": [
+      "When I think of Allah's promises, do they make me humbler, or do they make me feel above someone?",
+      "Which habit of mine still wins whenever it meets something Allah has taught me?",
+      "Is there something I have long assumed about a verse and never asked anyone who knows?",
+      "How would a neighbour of another faith describe this religion, if all they had to go by was my conduct?",
+      "When the news makes me anxious for the future of this religion, do I remember whose promise it is?"
+    ],
+    "pointsBn": [
+      "আল্লাহর প্রতিশ্রুতির কথা ভাবলে আমি কি আরও বিনয়ী হই, নাকি নিজেকে কারও চেয়ে উঁচু মনে হয়?",
+      "আল্লাহর শেখানো কোনো কথার মুখোমুখি হলেই আমার কোন অভ্যাসটা এখনো জিতে যায়?",
+      "কোনো আয়াত নিয়ে এমন কোনো ধারণা কি আমি বহুদিন পুষে রেখেছি, যা জানেন এমন কাউকে কখনো জিজ্ঞেস করিনি?",
+      "ভিন্ন ধর্মের কোনো প্রতিবেশী যদি শুধু আমার আচরণ দেখেই এ দ্বীনকে চিনতেন, তিনি এর কেমন বর্ণনা দিতেন?",
+      "খবর দেখে এ দ্বীনের ভবিষ্যৎ নিয়ে যখন দুশ্চিন্তা হয়, তখন কি মনে থাকে প্রতিশ্রুতিটা কার?"
+    ],
+    "lessonEn": "Leave the promise and its timing to Allah, carry it without pride over anyone, and let His guidance have the last word over your own habits first.",
+    "lessonBn": "প্রতিশ্রুতি আর তার সময় আল্লাহর হাতে ছেড়ে দিন, তা নিয়ে কারও উপর অহংকার করবেন না, আর নিজের অভ্যাসের বেলায় সবার আগে তাঁর হেদায়েতের কথাই মানুন।"
   }
 };
 

@@ -3939,6 +3939,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:33": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Light Gets an Explanation",
+          "bn": "নূরের কথাটা খুলে বলা"
+        },
+        "p": [
+          {
+            "en": "Huwa alladhi arsala rasulahu bi-l-huda wa-dini l-haqq: it is He who sent His Messenger with guidance and the religion of truth. He, in at-Tabari's paraphrase, is the One who refuses anything except to complete His religion, though those who deny it dislike that; it is this same One who sent Muhammad ﷺ. Al-Baghawi opens in the same way. So the sentence leans on 9:32, where people try to blow out a light. As-Sa'di makes the join explicit: here Allah explains that light, the one He has taken upon Himself to complete and to guard.",
+            "bn": "হুওয়াল্লাযী আরসালা রাসূলাহূ বিল-হুদা ওয়া দীনিল হাক্ক: তিনিই তাঁর রাসূলকে পাঠিয়েছেন হেদায়েত ও সত্য দ্বীন দিয়ে। এখানে 'তিনি' কে, তাবারী তা আগের আয়াতের সঙ্গে জুড়ে দেন। তাঁর ব্যাখ্যায় ইনি সেই আল্লাহ, যিনি নিজের দ্বীন পূর্ণ না করে ছাড়েন না, অস্বীকারকারীরা তা যতই অপছন্দ করুক। মুহাম্মাদ ﷺ-কে পাঠিয়েছেন তিনিই। বাগাভীও শুরু করেন একইভাবে। বাক্যটি তাই ৯:৩২ আয়াতের উপর ভর দিয়ে দাঁড়ায়, যেখানে কিছু মানুষ ফুঁ দিয়ে এক নূর নেভাতে চায়। সা'দী যোগসূত্রটা সরাসরি বলেন: যে নূর পূর্ণ করার ও রক্ষা করার ভার আল্লাহ নিজে নিয়েছেন, এখানে তিনি সেই নূরেরই পরিচয় দিচ্ছেন।"
+          },
+          {
+            "en": "The same fourteen words stand in 61:9, and the reflection there follows what the commentators say in that place. This page stays with what they say here. The verse describes what Allah did and what He purposed by it. It licenses nothing against any living person or community, and it gives no one a claim over a neighbour of another faith. Its clause about prevailing has been understood in several ways, and they are set side by side below.",
+            "bn": "হুবহু এই চৌদ্দটি শব্দ ৬১:৯ আয়াতেও আছে। তাফসীরকারেরা সেখানে যা বলেছেন, সে আয়াতের আলোচনা চলেছে তা ধরে। এ লেখা থাকবে তাঁরা এখানে যা বলেছেন তা নিয়ে। আল্লাহ কী করেছেন আর কী উদ্দেশ্যে করেছেন, আয়াতটি তারই বর্ণনা। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। ভিন্ন ধর্মের প্রতিবেশীর উপর কোনো দাবিও এ আয়াত কাউকে দেয় না। বিজয়ী করার কথাটি নানাভাবে বোঝা হয়েছে, মতগুলো নিচে পাশাপাশি রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Long List Inside Guidance",
+          "bn": "হেদায়েতের ভেতরে লম্বা তালিকা"
+        },
+        "p": [
+          {
+            "en": "What does al-huda hold? At-Tabari answers with duties: the clear setting out of what Allah has made obligatory on His creation, and of everything binding on them. Al-Baghawi lists two answers, each with the words it is said: the Qur'an, and the setting out of obligations. Al-Qurtubi says al-Furqan, and al-Muyassar and Ma'arif al-Qur'an the Qur'an. Ibn Kathir and as-Sa'di divide the two phrases into knowledge and deeds, a division followed further at 61:9.",
+            "bn": "আল-হুদার ভেতরে কী আছে? তাবারীর উত্তর দায়িত্বের দিক থেকে: আল্লাহ সৃষ্টির উপর যা ফরয করেছেন, আর যা কিছু তাদের জন্য আবশ্যক, তার স্পষ্ট বর্ণনা। বাগাভী 'বলা হয়' বলে দুটি উত্তর দেন: কুরআন, আর ফরযসমূহের বর্ণনা। কুরতুবী বলেন আল-ফুরকান, আর মুয়াসসার ও মাআরিফুল কুরআন বলে কুরআন। ইবন কাসীর ও সা'দী হেদায়েত ও সত্য দ্বীনকে ভাগ করেন ইলম আর আমলে। ৬১:৯ আয়াতেও তাঁরা তা-ই করেছেন, আর সেখানকার আলোচনায় এ ভাগ নিয়ে আরও কথা আছে।"
+          },
+          {
+            "en": "As-Sa'di then unpacks the gift at length. What Muhammad ﷺ was sent with makes truth plain from falsehood in Allah's names, attributes and acts, and in His rulings and His reports. It commands everything of benefit to hearts, spirits and bodies. His examples come in order: making the religion sincerely for Allah alone, loving Him and worshipping Him, then noble character and fine qualities, righteous deeds and useful manners. And it forbids whatever opposes these, the bad traits and deeds that harm hearts, bodies, this world and the next.",
+            "bn": "এরপর সা'দী এই উপহারের ভেতরটা বিস্তারিত খুলে দেখান। মুহাম্মাদ ﷺ যা নিয়ে এসেছেন, তা সত্যকে মিথ্যা থেকে আলাদা করে দেয়: আল্লাহর নাম, গুণ ও কাজের বেলায়, তাঁর বিধান ও সংবাদের বেলায়ও। অন্তর, রূহ ও শরীরের জন্য উপকারী সবকিছুর আদেশ তাতে আছে। উদাহরণগুলো তিনি দেন পরপর: দ্বীনকে শুধু আল্লাহর জন্য খাঁটি করা, তাঁকে ভালোবাসা ও তাঁর ইবাদত করা, তারপর উন্নত চরিত্র ও সুন্দর স্বভাব, নেক আমল ও উপকারী আদব। আর যা এসবের উল্টো, অর্থাৎ যে মন্দ স্বভাব ও কাজ অন্তর, শরীর, দুনিয়া ও আখিরাতের ক্ষতি করে, তা থেকে নিষেধও তাতে আছে।"
+          },
+          {
+            "en": "An observation of our own: nothing on that list waits for power. Sincerity needs no majority, and good manners need no victory. Someone who lives alone among people who do not share this faith can act on every item in it before the day ends. However the next clause is read, what was sent has already been described, and the description is of truth, worship and character.",
+            "bn": "এখানে আমাদের নিজেদের একটা পর্যবেক্ষণ: তালিকার কোনো কিছুই ক্ষমতার অপেক্ষায় থাকে না। ইখলাসের জন্য দলে ভারী হতে হয় না, ভালো ব্যবহারের জন্য জিততে হয় না। যাঁর চারপাশে এ দ্বীনের আর কেউ নেই, তিনিও দিন ফুরোনোর আগে এর প্রতিটি কথায় আমল করতে পারেন। পরের অংশটি যেভাবেই পড়া হোক, কী পাঠানো হয়েছে তার পরিচয় আগেই দেওয়া হয়ে গেছে। সে পরিচয় সত্য, ইবাদত আর চরিত্রের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Kept Hidden From Him",
+          "bn": "তাঁর কাছে কিছুই গোপন রইল না"
+        },
+        "p": [
+          {
+            "en": "Then comes li-yuzhirahu 'ala d-dini kullihi, and a question inside one small pronoun. Is the -hu the religion, or the Messenger ﷺ? At-Tabari relays from Ibn 'Abbas (RA) that Allah would make His Prophet acquainted with the whole matter of the religion, give him all of it, and leave nothing of it hidden from him. Al-Baghawi states the grammar: on the view of Ibn 'Abbas the pronoun goes back to the Messenger of Allah ﷺ, so that He teaches him all the laws of the religion. Al-Qurtubi gives the same meaning from Ibn 'Abbas and others.",
+            "bn": "তারপর আসে লিয়ুযহিরাহূ আলাদ্দীনি কুল্লিহ, আর ছোট্ট এক সর্বনামের ভেতরে একটা প্রশ্ন। শেষের 'হূ' কাকে বোঝায়, দ্বীনকে, নাকি রাসূল ﷺ-কে? তাবারী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: আল্লাহ তাঁর নবীকে দ্বীনের গোটা বিষয় জানিয়ে দেবেন, পুরোটাই তাঁকে দেবেন, এর কিছুই তাঁর কাছে গোপন থাকবে না। বাগাভী ব্যাকরণের দিকটা বলে দেন: ইবন আব্বাসের মতে সর্বনামটি ফেরে আল্লাহর রাসূল ﷺ-এর দিকে, অর্থাৎ আল্লাহ তাঁকে দ্বীনের সব বিধান শিখিয়ে দেবেন। কুরতুবীও ইবন আব্বাস ও অন্যদের থেকে একই অর্থ আনেন।"
+          },
+          {
+            "en": "On this reading the clause turns inward. Ad-din is no longer other people's religions but this one, and to be given izhar over it is to be shown all of it. The reflection on 18:20 traces how a verb of height can come to mean knowing. At 61:9 al-Qurtubi records a different form of the idea. We add a link of our own: 5:3 says that the religion has been perfected and the favour completed. Read so, a believer who learns from him ﷺ learns from someone to whom the whole was shown.",
+            "bn": "এভাবে পড়লে কথাটা ভেতরের দিকে ঘুরে যায়। আদ-দীন তখন আর অন্যদের ধর্ম নয়, এই দ্বীনই। আর এর উপর 'ইযহার' মানে এর সবটুকু দেখিয়ে দেওয়া। উপরে ওঠার অর্থের একটি ক্রিয়া কীভাবে জানার অর্থে পৌঁছায়, তা আছে ১৮:২০ আয়াতের আলোচনায়। ৬১:৯ আয়াতে কুরতুবী কাছাকাছি কিন্তু আলাদা একটি কথা আনেন। আমরা নিজেরা একটি আয়াত পাশে রাখি: ৫:৩ আয়াতে আছে, দ্বীন পূর্ণাঙ্গ করা হয়েছে, নিয়ামতও পূর্ণ করা হয়েছে। এ অর্থে যে মুমিন তাঁর ﷺ কাছ থেকে শেখে, সে এমন একজনের কাছ থেকে শেখে যাঁকে পুরোটাই দেখানো হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Standing High by What Means",
+          "bn": "উঁচু, তবে কিসের জোরে"
+        },
+        "p": [
+          {
+            "en": "Others, al-Baghawi says, take the pronoun back to the religion of truth. That is also at-Tabari's own paraphrase: to raise Islam above all the creeds. Raised how? Al-Baghawi first gives those others' answer: that Allah is not to be served except by it. He then quotes al-Husayn ibn al-Fadl: it prevails by clear proofs. Al-Qurtubi has the same thought, by proof and demonstrations. Read so, the clause speaks of truth being shown, and that does not depend on how many believe it.",
+            "bn": "বাগাভী বলেন, অন্যরা সর্বনামটিকে ফেরান সত্য দ্বীনের দিকে। তাবারীর নিজের ব্যাখ্যাও তা-ই: ইসলামকে সব ধর্মমতের উপরে তোলা। কিন্তু কীভাবে উপরে? বাগাভী আগে সেই অন্যদের উত্তরটি দেন: অন্য দ্বীনের উপর এর প্রকাশ মানে, এ দ্বীন ছাড়া অন্য কিছু দিয়ে আল্লাহর আনুগত্য করা হবে না। তারপর তিনি হুসাইন ইবনুল ফাদলের কথা আনেন: তা বিজয়ী হয় স্পষ্ট দলিল দিয়ে। কুরতুবীর কথাও একই: যুক্তি ও প্রমাণের মাধ্যমে। এভাবে পড়লে কথাটা সত্য প্রকাশ পাওয়ার, আর তা কতজন বিশ্বাস করল তার উপর নির্ভর করে না।"
+          },
+          {
+            "en": "Al-Baghawi also relays two explanations from ash-Shafi'i. In the first, Allah has already made His Messenger ﷺ prevail over the religions, by making plain to everyone who heard him that this is the truth. The second looks at events: the Prophet ﷺ overcame the unlettered until they came under this religion, and of the People of the Book some were fought, some accepted Islam, and some paid the jizya and lived under his rule. As-Sa'di likewise joins the two, naming argument and proof, and then the arms of war.",
+            "bn": "বাগাভী শাফিঈর দুটি ব্যাখ্যাও আনেন। প্রথমটিতে আল্লাহ তাঁর রাসূল ﷺ-কে সব দ্বীনের উপর এরই মধ্যে বিজয়ী করেছেন, কারণ যে-ই তাঁর কথা শুনেছে, তার কাছে তিনি স্পষ্ট করে দিয়েছেন যে এটাই সত্য। দ্বিতীয়টি ঘটনার দিকে তাকায়। নবী ﷺ উম্মীদের উপর বিজয়ী হন, শেষে তারা এ দ্বীনের অধীনে আসে। আর আহলে কিতাবের কারও সঙ্গে যুদ্ধ হয়, কেউ ইসলাম গ্রহণ করে, কেউ জিযিয়া দিয়ে তাঁর শাসনে বাস করে। সা'দীও দুটি দিক একসঙ্গে রাখেন: আগে যুক্তি ও প্রমাণ, তারপর যুদ্ধের অস্ত্র।"
+          },
+          {
+            "en": "The verse gives nobody today permission for anything against anyone. These last remarks are those scholars' own, about how things went in that age; the setting and limits of that fighting are discussed at 9:29. Making the truth plain is something any reader can share in, whichever reading is followed, and the Qur'an gives it a manner. We set 16:125 here ourselves: call to your Lord's way with wisdom and good instruction, and argue in the best way.",
+            "bn": "আজ কারও বিরুদ্ধে কোনো কিছুর অনুমতি এ আয়াত কাউকে দেয় না। শেষের এ কথাগুলো ওই আলিমদের নিজেদের, সেই যুগে যা ঘটেছিল তা নিয়ে। সে যুদ্ধের প্রেক্ষাপট ও সীমা নিয়ে কথা আছে ৯:২৯ আয়াতের আলোচনায়। যে মতই কেউ ধরুন, সত্যকে স্পষ্ট করে তুলে ধরার কাজে প্রত্যেক পাঠকই অংশ নিতে পারেন, আর কুরআন তার ধরনও শিখিয়ে দেয়। ১৬:১২৫ আয়াতটি আমরা নিজেরাই এখানে রাখছি। সেখানে বলা হয়েছে রবের পথে ডাকতে হিকমত ও সুন্দর উপদেশ দিয়ে, আর বিতর্ক করতে সবচেয়ে সুন্দর পন্থায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Already, Later, or Near the End",
+          "bn": "হয়ে গেছে, নাকি সামনে"
+        },
+        "p": [
+          {
+            "en": "When does this happen? Some place it in the past. Al-Qurtubi records, with it is said, that the Arabian peninsula is meant, and that Allah has done it. Al-Baghawi has a similar line, also unnamed: that it was to prevail over the religions around the Prophet ﷺ. Ma'arif al-Qur'an, following Tafsir Mazhari, spreads the promise over most times and circumstances, and holds that it was fulfilled over a long stretch of history.",
+            "bn": "এটা ঘটবে কখন? কেউ কেউ একে রাখেন অতীতে। কুরতুবী 'বলা হয়' বলে আনেন, এখানে আরব উপদ্বীপ উদ্দেশ্য, আর আল্লাহ তা করে দিয়েছেন। বাগাভীও নাম না নিয়ে কাছাকাছি একটি কথা আনেন: নবী ﷺ-এর আশপাশে যেসব দ্বীন ছিল, সেগুলোর উপর বিজয়ী করা। মাআরিফুল কুরআন তাফসীরে মাযহারীর অনুসরণে প্রতিশ্রুতিটিকে বেশির ভাগ সময় ও অবস্থার জন্য ধরে। এ তাফসীরের মতে ইতিহাসের দীর্ঘ এক সময় জুড়ে তা পূর্ণ হয়েছে।"
+          },
+          {
+            "en": "Others place it near the end of time. At-Tabari relays from Abu Hurayra (RA) that it is when 'Isa ibn Maryam (AS) comes forth, and from Abu Ja'far that people of every religion will then follow him. In both chains one link is left unnamed, a shaykh in the first and someone who heard Abu Ja'far in the second. Al-Baghawi and al-Qurtubi give the view from Abu Hurayra and ad-Dahhak. Al-Qurtubi adds as-Suddi, who ties it to the coming of the Mahdi.",
+            "bn": "অন্যরা একে রাখেন শেষ যুগের কাছাকাছি। তাবারী আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, এটা হবে ঈসা ইবন মারইয়াম (আঃ) যখন আসবেন। আবু জাফর থেকে তিনি আনেন, তখন সব দ্বীনের মানুষ তাঁর অনুসরণ করবে। দুটি সনদেই একজন করে বর্ণনাকারীর নাম নেই: প্রথমটিতে শুধু 'এক শায়খ', দ্বিতীয়টিতে 'আবু জাফরের কাছে যে শুনেছে'। বাগাভী ও কুরতুবী মতটি আনেন আবু হুরায়রা ও দাহহাক থেকে। কুরতুবী এর সঙ্গে সুদ্দীর কথাও যোগ করেন, যিনি একে মাহদীর আগমনের সঙ্গে মেলান।"
+          },
+          {
+            "en": "At-Tabari sets out the end-time view and the view of Ibn 'Abbas (RA) without ruling between them here, and we leave all of these standing too. But look at how far apart they are: one says it is done, another says it is still to come, and none of them offers a date. That should make anyone slow to announce one.",
+            "bn": "তাবারী শেষ যুগের মত আর ইবন আব্বাস (রাঃ)-এর মত, দুটিই সামনে রাখেন, এখানে কোনোটির পক্ষে রায় দেন না। আমরাও মতগুলো পাশাপাশি রেখে দিলাম। তবে এগুলোর দূরত্ব দেখার মতো। একজন বলেন হয়ে গেছে, আরেকজন বলেন এখনো সামনে, আর কেউই কোনো তারিখ দেননি। তাই তারিখ ঘোষণা করার আগে যে কারও থমকে যাওয়া উচিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "She Thought It Was Complete",
+          "bn": "তিনি ভেবেছিলেন পূর্ণ হয়ে গেছে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and al-Baghawi bring a narration from 'A'isha (RA) that quotes this verse. In Sahih Muslim (2907): \"'A'isha reported: I heard Allah's Messenger (ﷺ) as saying: The (system) of night and day would not end until the people have taken to the worship of Lat and 'Uzza. I said: Allah's Messenger, I think when Allah has revealed this verse:' He it is Who has sent His Messenger with right guidance, and true religion, so that He may cause it to prevail upon all religions, though the polytheists are averse (to it)' (ix. 33), it implies that (this promise) is going to be fulfilled.\"",
+            "bn": "ইবন কাসীর ও বাগাভী এখানে এমন একটি হাদীস আনেন, যার ভেতরে এ আয়াতটিই, অর্থাৎ সূরা তাওবার ৩৩ নম্বর আয়াত, উদ্ধৃত হয়েছে। হাদীসটি সহীহ মুসলিমে আছে (২৯০৭): \"আয়েশা (রাঃ) বলেন: আমি আল্লাহর রাসূল ﷺ-কে বলতে শুনেছি, 'রাত ও দিন শেষ হবে না, যতক্ষণ না লাত ও উযযার ইবাদত করা হয়।' আমি বললাম, হে আল্লাহর রাসূল, আল্লাহ যখন নাযিল করলেন: 'তিনিই তাঁর রাসূলকে হেদায়েত ও সত্য দ্বীন দিয়ে পাঠিয়েছেন, যেন তাকে সব দ্বীনের উপর বিজয়ী করেন, যদিও মুশরিকরা তা অপছন্দ করে', তখন আমি তো ভেবেছিলাম তা পূর্ণ হয়ে গেছে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The quotation does not end there; it runs straight on into his answer: \"Thereupon he (Allah's Apostle) said: It would happen as Allah would like. Then Allah would send the sweet fragrant air by which everyone who has even a mustard grain of faith in Him would die and those only would survive who would have no goodness in them. And they would revert to the religion of their forefathers.\" In Arabic the word 'A'isha (RA) used is tamman, complete.",
+            "bn": "হাদীসটি এখানে শেষ নয়, ঠিক পরেই আছে তাঁর জবাব: \"তিনি বললেন, 'এর মধ্যে আল্লাহ যা চান তা অবশ্যই হবে। তারপর আল্লাহ এক মনোরম বাতাস পাঠাবেন। যার অন্তরে সরিষার দানা পরিমাণও ঈমান আছে, তা তাদের প্রত্যেককে মৃত্যু দেবে। তখন থেকে যাবে শুধু তারা, যাদের মধ্যে কোনো কল্যাণ নেই। আর তারা ফিরে যাবে তাদের বাপ-দাদার দ্বীনে।'\" (আমাদের অনুবাদ) আয়েশা (রাঃ)-এর কথায় আরবি শব্দটি তাম্মান, অর্থাৎ পূর্ণ।"
+          },
+          {
+            "en": "What her asking teaches is drawn out at 61:9. The rest here is our own reading. The answer does not cancel the verse; it says that of this there will be what Allah wills. The last lines are hard to read. They speak of a time after the last believer has gone, and they name no people and no date, so they can be pinned on nobody. Yet a mustard grain of faith is enough to be counted among the believers. Someone whose faith feels very small today can take hope from that and tend it.",
+            "bn": "তাঁর এই প্রশ্ন করা থেকে কী শেখার আছে, তা ৬১:৯ আয়াতের আলোচনায় এসেছে। এখানে বাকিটুকু আমাদের নিজেদের উপলব্ধি। জবাবটি আয়াতকে বাতিল করে না, বরং বলে, এর মধ্যে আল্লাহ যা চান তা হবে। শেষের কথাগুলো পড়তে কঠিন লাগে। সেগুলো এমন এক সময়ের, যখন শেষ মুমিনটিও আর নেই। সেখানে কোনো জাতির নাম নেই, কোনো তারিখও নেই। তাই কথাগুলো কারও গায়ে সেঁটে দেওয়া যায় না। তবু মুমিনদের একজন গণ্য হতে সরিষার দানা পরিমাণ ঈমানই যথেষ্ট। আজ যাঁর নিজের ঈমান খুব ছোট মনে হয়, তিনি এ থেকে আশা পেতে পারেন, আর সেটুকুর যত্ন নিতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Safe Road, and Enough",
+          "bn": "নিরাপদ পথ, মিটে যাওয়া অভাব"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains the clause as standing above the other religions, and points to a narration in the Sahih about how far the dominion of this community would reach. Muslim has it from Thawban (RA) (2889), and its opening is given at 7:137. Its later part warns that the community's ruin would come from its own members harming one another; the reflection on 6:65 tells that part. He also brings reports from Ahmad's Musnad on the religion's spread, from Tamim ad-Dari and al-Miqdad (RA) among others. The commentaries read here give no grading for them, so they are only mentioned.",
+            "bn": "ইবন কাসীর কথাটার ব্যাখ্যা করেন অন্য সব দ্বীনের উপরে থাকা বলে। এ উম্মতের রাজত্ব কত দূর পৌঁছাবে, সে বিষয়ে সহীহ গ্রন্থের একটি হাদীসের দিকেও তিনি ইঙ্গিত করেন। মুসলিমে তা আছে সাওবান (রাঃ) থেকে (২৮৮৯), শুরুর কথাগুলো দেওয়া আছে ৭:১৩৭ আয়াতের আলোচনায়। এর পরের অংশে সতর্কবাণী: উম্মতের ধ্বংস আসবে নিজেদের লোকের হাতে, একে অন্যের ক্ষতি করে। সে অংশের কথা আছে ৬:৬৫ আয়াতের আলোচনায়। দ্বীনের বিস্তার নিয়ে আহমাদের মুসনাদ থেকেও তিনি কয়েকটি বর্ণনা আনেন, তার মধ্যে তামীম আদ-দারী ও মিকদাদ (রাঃ)-এর বর্ণনা আছে। এখানে পড়া তাফসীরগুলোতে সেগুলোর মান বলা নেই, তাই শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "One more that he brings is the account of 'Adi ibn Hatim (RA). Al-Bukhari also has an account from him (3595), which does not mention this verse; the reflection on 24:55 gives its words and dwells on the woman who travels from al-Hira fearing none but Allah. We add one thing. Three signs are foretold there, and while one is the opening of Khosrau's treasures, the other two touch ordinary lives: a road that is safe, and so little want that a person offering gold or silver finds no one to take it. Whoever longs to see this religion honoured could begin there, with someone's safety or someone's need.",
+            "bn": "তাঁর আনা আরেকটি বর্ণনা আদী ইবন হাতিম (রাঃ)-এর। বুখারীতেও তাঁর একটি বর্ণনা আছে (৩৫৯৫), তাতে এ আয়াতের উল্লেখ নেই। তার কথাগুলো দেওয়া আছে ২৪:৫৫ আয়াতের আলোচনায়। হীরা থেকে যে নারী আল্লাহ ছাড়া কাউকে ভয় না করে সফর করেন, তাঁর কথাও সেখানে বিস্তারিত আছে। আমরা শুধু একটি কথা যোগ করি। সেখানে তিনটি নিদর্শনের কথা আগাম বলা হয়েছে। একটি কিসরার ধনভান্ডার খুলে যাওয়া। বাকি দুটি সাধারণ মানুষের জীবন ছুঁয়ে যায়: পথ নিরাপদ, আর অভাব এত কম যে কেউ সোনা বা রুপা দিতে চাইলেও নেওয়ার লোক পান না। এ দ্বীনের সম্মান যিনি দেখতে চান, তিনি এখান থেকেই শুরু করতে পারেন, কারও নিরাপত্তা বা কারও প্রয়োজন দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First Over My Own Habits",
+          "bn": "আগে আমার অভ্যাসের উপর"
+        },
+        "p": [
+          {
+            "en": "Wa-law kariha l-mushrikun: though those who associate partners with Allah dislike it. At-Tabari says what they disliked was its rising over the creeds; al-Muyassar says both the religion and its rising. As-Sa'di adds that they wished it harm and plotted against it, and that an evil plot harms only its maker. Then he returns the matter to Allah: what He has promised He will certainly fulfil. Their dislike is recorded, and nobody is told here to avenge it.",
+            "bn": "ওয়া লাও কারিহাল মুশরিকূন: যদিও মুশরিকরা তা অপছন্দ করে। তাবারীর মতে তাদের অপছন্দ ছিল অন্য ধর্মমতের উপর এর উঠে আসা। মুয়াসসারের মতে দ্বীন আর তার প্রকাশ, দুটিই। সা'দী যোগ করেন, তারা এর ক্ষতি চেয়েছে, এর বিরুদ্ধে চক্রান্ত করেছে, আর মন্দ চক্রান্ত কেবল চক্রান্তকারীরই ক্ষতি করে। তারপর তিনি কথাটা আল্লাহর হাতেই ফিরিয়ে দেন: তিনি যে ওয়াদা করেছেন তা অবশ্যই পূর্ণ করবেন। তাদের অপছন্দের কথা আয়াতে লেখা আছে, কিন্তু তার বদলা নিতে এখানে কাউকে বলা হয়নি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an adds that in its arguments and proofs this religion has always been strong, and that it stood its ground, protected, in the ages when Muslims had power and in the ages when they had none. What we take from this is our own. If the truth of a religion does not rise and fall with the fortunes of its people, then hardship is no verdict on anyone's faith. A believer who is poor, displaced or afraid today has not been failed by this promise, and no one may read blame into their suffering.",
+            "bn": "মাআরিফুল কুরআন যোগ করে, যুক্তি ও প্রমাণে এ দ্বীন সব সময়ই শক্তিশালী। মুসলিমদের হাতে যখন ক্ষমতা ছিল আর যখন ছিল না, দুই সময়েই তা সুরক্ষিত থেকে নিজের জায়গায় অটল ছিল। এখান থেকে যা নিই, তা আমাদের নিজেদের কথা। কোনো দ্বীনের সত্য যদি তার মানুষদের ভালো-মন্দ অবস্থার সঙ্গে ওঠানামা না করে, তাহলে কষ্ট কারও ঈমানের উপর রায় নয়। আজ যে মুমিন দরিদ্র, ঘরছাড়া বা ভীত, এ প্রতিশ্রুতি তাঁকে ঠকায়নি। তাঁর কষ্টের মধ্যে দোষ খুঁজে নেওয়ার অধিকারও কারও নেই।"
+          },
+          {
+            "en": "So we end with a question the verse does not ask in words, though it leaves room for it. Guidance was sent. Does it have the last word over my temper, over the way I speak of people who are not present, over the hour I keep giving to sleep instead of prayer? Nobody needs to be defeated for that to change. O Allah, let what You sent rise first in me, and make me gentle with everyone I meet.",
+            "bn": "শেষ করি এমন এক প্রশ্ন দিয়ে, যা আয়াত মুখে বলেনি, তবে তার জায়গা রেখেছে। হেদায়েত তো পাঠানো হয়েছে। আমার রাগের উপর কি শেষ কথাটা তারই? যারা সামনে নেই তাদের নিয়ে আমার কথাবার্তার উপর? নামাযের যে সময়টা আমি বারবার ঘুমকে দিয়ে দিই, তার উপর? এসব বদলাতে কাউকে হারাতে হয় না। হে আল্লাহ, আপনি যা পাঠিয়েছেন তা সবার আগে আমার ভেতরে উঁচু করে দিন, আর যার সঙ্গেই দেখা হয় তার প্রতি আমাকে কোমল করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "9:34": {
     "sections": [
       {
