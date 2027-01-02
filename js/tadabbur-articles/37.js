@@ -939,6 +939,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "Finishing a Sentence Already Begun",
+          "bn": "আগের বাক্যের শেষ শব্দ"
+        },
+        "p": [
+          {
+            "en": "Duhuran, wa-lahum 'adhabun wasib. In the published English: \"Repelled; and for them is a constant punishment.\" The Arabic has four words, and they do two jobs. The first word completes the sentence that 37:8 began: the devils are pelted from every side, duhuran, driven off. At-Tabari reads it that way, quoting the last words of 37:8 and the first of 37:9 as a single phrase. Then comes a pause, and the other three words make a new statement: a punishment is theirs, and it is wasib.",
+            "bn": "দুহূরান, ওয়া লাহুম আযাবুন ওয়াসিব: তাড়িয়ে দেওয়ার জন্য, আর তাদের জন্য আছে বিরামহীন শাস্তি। আরবিতে চারটি শব্দ, কিন্তু কাজ দুটি। প্রথম শব্দটি শেষ করে ৩৭:৮ আয়াতে শুরু হওয়া বাক্য: চারদিক থেকে শয়তানদের দিকে ছুড়ে মারা হয়, দুহূরান, তাড়িয়ে দিতে। তাবারীও এভাবেই পড়েন। তিনি ৩৭:৮ আয়াতের শেষ কথা আর ৩৭:৯ আয়াতের প্রথম শব্দ একসঙ্গে একটি বাক্যাংশ হিসেবে আনেন। তারপর একটু থামা। বাকি তিনটি শব্দে নতুন কথা: তাদের জন্য শাস্তি আছে, আর সে শাস্তি ওয়াসিব।"
+          },
+          {
+            "en": "Most of the scene is told elsewhere in this module. The article on 37:8 explains who sits in the exalted assembly and what the devils hoped to hear. The one on 37:10 follows the thief who gets away with a word. The one on 72:8 hears the jinn describe the guarded sky themselves. This article stays with two words, duhur and wasib, and with two questions the commentators raise over them: when does this punishment fall, and why did the guard on the sky not end with the Prophet's ﷺ life?",
+            "bn": "দৃশ্যটির বেশির ভাগ এই মডিউলের অন্য লেখায় আছে। উচ্চতর সভায় কারা বসেন আর শয়তানরা কী শুনতে চেয়েছিল, তা ৩৭:৮ আয়াতের লেখায়। যে চোর একটা কথা নিয়ে পালায়, তার কাহিনি ৩৭:১০ আয়াতের লেখায়। আর ৭২:৮ আয়াতের লেখায় জ্বিনেরা নিজেরাই পাহারায় ঘেরা আকাশের বর্ণনা দেয়। এ লেখা থাকবে দুটি শব্দ নিয়ে, দুহূর আর ওয়াসিব। সঙ্গে থাকবে শব্দ দুটি ঘিরে মুফাসসিরদের তোলা দুটি প্রশ্ন। এ শাস্তি কখনকার? আর নবী ﷺ-এর জীবন শেষ হওয়ার পরও আকাশের পাহারা উঠে গেল না কেন?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pushed Back and Kept Out",
+          "bn": "ঠেলে সরানো, বাইরে রাখা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, whose note on the word stands with his comment on 37:8, calls duhur the verbal noun of dahartu, I drove him off. He defines ad-dahr as pushing away and putting at a distance, and brings a saying people use: idhar 'anka sh-shaytan, drive Shaytan away from you. At 37:9 itself his text gives a one-word gloss, matrudin, expelled. Then he relays Ibn Zayd: by this pelting the devils are driven from listening. Ibn Zayd supported it by reciting the words about one who steals a hearing and is followed by a flame.",
+            "bn": "শব্দটি নিয়ে তাবারীর মূল কথা আছে ৩৭:৮ আয়াতের তাফসীরে। তিনি বলেন, দুহূর এসেছে দাহারতু থেকে, মানে আমি তাকে তাড়িয়ে দিলাম। দাহর অর্থ ঠেলে সরানো আর দূরে পাঠানো। মানুষের মুখের একটি কথাও তিনি আনেন: ইদহার আনকাশ শাইতান, শয়তানকে তোমার কাছ থেকে তাড়াও। ৩৭:৯ আয়াতে এসে তাঁর তাফসীরে এক শব্দের ব্যাখ্যা আছে: মাতরূদীন, বিতাড়িত। এরপর তিনি ইবন যায়দের কথা আনেন: এই ছুড়ে মারা দিয়ে শয়তানদের শোনা থেকে তাড়ানো হয়। প্রমাণ হিসেবে ইবন যায়দ পড়েছেন সেই কথা, যেখানে কেউ চুরি করে শোনে আর শিখা তার পিছু নেয়।"
+          },
+          {
+            "en": "The others describe the same push from slightly different places. Al-Baghawi says they are driven far from the seats of the angels, and explains the verb as expelling someone and sending him away. Ibn Kathir calls it a stoning by which they are driven back, rebuked, and prevented from reaching that place. Al-Muyassar says they are stoned to expel them from listening. So one names the seats, another the arrival, two the listening. Read together, nothing is left to the intruder: he may not sit there, he may not get there, and he may not hear from there.",
+            "bn": "অন্যরা একই ধাক্কার কথা বলেন একটু আলাদা জায়গা থেকে। বাগাভীর ভাষায়, তাদের ফেরেশতাদের মজলিস থেকে দূরে সরিয়ে দেওয়া হয়। ক্রিয়াটির অর্থ তিনি করেন কাউকে বের করে দূরে পাঠিয়ে দেওয়া। ইবন কাসীর বলেন, এ এমন পাথর ছোড়া, যা দিয়ে তাদের তাড়ানো হয়, ধমকানো হয়, আর সেখানে পৌঁছাতে বাধা দেওয়া হয়। মুয়াসসার বলে, শোনা থেকে তাড়াতেই তাদের দিকে শিখা ছোড়া হয়। কেউ বললেন মজলিসের কথা, কেউ পৌঁছানোর, আর দুজন শোনার। সব মিলিয়ে অনুপ্রবেশকারীর হাতে কিছুই থাকে না। সে সেখানে বসতে পারে না, পৌঁছাতে পারে না, সেখান থেকে শুনতেও পারে না।"
+          },
+          {
+            "en": "Al-Qurtubi asks how the word fits the sentence. It can stand as a verbal noun after \"they are pelted,\" he says, because \"they are pelted\" already carries the meaning \"they are driven off.\" On this account the throwing and the driving are one act under two names. Al-Muyassar's wording leans another way and makes the driving the purpose of the throwing. Either way the flames have a task, and this one word states it: whoever came to take what was not his is sent back.",
+            "bn": "কুরতুবী দেখান, শব্দটি বাক্যে কীভাবে বসেছে। 'তাদের দিকে ছুড়ে মারা হয়' কথাটির ভেতরেই আছে 'তাদের তাড়িয়ে দেওয়া হয়'। তাই এর পরে তাড়ানোর শব্দটি এভাবে আসতে পারে। এ হিসেবে ছোড়া আর তাড়ানো একই কাজের দুই নাম। মুয়াসসারের ভাষা একটু অন্য দিকে যায়, সেখানে তাড়ানোটা হলো ছোড়ার উদ্দেশ্য। যেভাবেই পড়ুন, শিখাগুলোর একটা কাজ আছে, আর এই এক শব্দেই তা বলা হয়ে গেছে: যে অন্যের জিনিস নিতে এসেছিল, তাকে ফিরিয়ে দেওয়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Glosses for Wasib",
+          "bn": "ওয়াসিব শব্দের তিন অর্থ"
+        },
+        "p": [
+          {
+            "en": "On the second half, at-Tabari first says whose punishment it is: it belongs to these devils who steal a hearing, and it comes from Allah. Then he reports that the interpreters differed over wasib. Some said it means painful, and he names Abu Salih and as-Suddi. Others said it means lasting, and here he names Qatada, Mujahid, Ibn 'Abbas (RA) and 'Ikrima. With this second group he places Ibn Zayd, whose word is slightly different: ad-da'ib, that which keeps on without letting up.",
+            "bn": "দ্বিতীয় অংশে তাবারী আগে বলে নেন শাস্তিটা কাদের। যে শয়তানরা চুরি করে শোনে, এ শাস্তি তাদের, আর তা আসে আল্লাহর পক্ষ থেকে। এরপর তিনি জানান, ওয়াসিব শব্দের অর্থ নিয়ে ব্যাখ্যাকারদের মধ্যে মতভেদ আছে। কেউ বলেছেন যন্ত্রণাদায়ক। এ মতে তিনি নাম নেন আবু সালিহ আর সুদ্দীর। অন্যরা বলেছেন স্থায়ী। এখানে নাম আসে কাতাদা, মুজাহিদ, ইবন আব্বাস (রাঃ) আর ইকরিমার। এই দ্বিতীয় দলেই তিনি রাখেন ইবন যায়দকে, যাঁর শব্দটি একটু আলাদা: দাইব, যা না থেমে চলতেই থাকে।"
+          },
+          {
+            "en": "Al-Qurtubi's list is arranged differently. He gives lasting from Mujahid and Qatada, and painful from al-Kalbi, as-Suddi and Abu Salih. Between them he puts a third sense, shadid, severe, and the name on it is Ibn 'Abbas (RA). So the same Companion stands under lasting in one commentary and under severe in the other, and neither author remarks on it. Al-Qurtubi also explains painful: it is a punishment whose pain reaches the heart, and the word is taken from wasab, which is illness.",
+            "bn": "কুরতুবীর তালিকা সাজানো অন্যভাবে। স্থায়ী অর্থটি তিনি আনেন মুজাহিদ ও কাতাদা থেকে। যন্ত্রণাদায়ক অর্থটি আনেন কালবী, সুদ্দী ও আবু সালিহ থেকে। দুয়ের মাঝে তিনি তৃতীয় একটি অর্থ রাখেন, শাদীদ, মানে কঠিন। সেখানে নাম ইবন আব্বাস (রাঃ)-এর। ফলে একই সাহাবীর নাম এক তাফসীরে আছে 'স্থায়ী'র নিচে, আরেক তাফসীরে 'কঠিন'-এর নিচে। দুই লেখকের কেউই এ নিয়ে কিছু বলেননি। যন্ত্রণাদায়ক অর্থটির ব্যাখ্যাও কুরতুবী দেন: এমন শাস্তি, যার ব্যথা অন্তর পর্যন্ত পৌঁছায়। শব্দটি নেওয়া হয়েছে ওয়াসাব থেকে, যার মানে অসুখ।"
+          },
+          {
+            "en": "The remaining commentators divide along the same line. Al-Baghawi and as-Sa'di write only lasting. Al-Muyassar writes lasting and painful together. Ibn Kathir joins three descriptions in a row: lasting, painful, continuing. He names no dispute, and his sentence shows that the senses can sit in one punishment without pushing each other out. So a reader who finds lasting in one book and painful in another is looking at an old difference, one that goes back to the earliest people who explained the word.",
+            "bn": "বাকি মুফাসসিররাও একই রেখা ধরে ভাগ হয়েছেন। বাগাভী ও সা'দী লেখেন শুধু স্থায়ী। মুয়াসসার একসঙ্গে লেখে স্থায়ী ও যন্ত্রণাদায়ক। ইবন কাসীর পরপর তিনটি বিশেষণ বসান: স্থায়ী, যন্ত্রণাদায়ক, চলমান। তিনি কোনো মতভেদের কথা তোলেননি। তাঁর বাক্যটি দেখিয়ে দেয়, একই শাস্তিতে অর্থগুলো একসঙ্গে থাকতে পারে, একটির জন্য অন্যটিকে বাদ দিতে হয় না। তাই এক বইয়ে স্থায়ী আর আরেক বইয়ে যন্ত্রণাদায়ক পেলে বুঝতে হবে, মতভেদটা পুরোনো। শব্দটি যাঁরা সবার আগে ব্যাখ্যা করেছেন, তাঁদের সময় থেকেই তা চলে আসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word Tested in Two Surahs",
+          "bn": "আরেক সূরায় শব্দটির পরীক্ষা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does state a preference, and he shows his reasoning. The more correct reading, he says, is lasting and unmixed. His evidence is 16:52, where Allah says wa-lahu ad-dinu wasiba and uses the same word of the religion that is due to Him. It is known, at-Tabari argues, that Allah was not describing that religion as hurting or causing pain. He was describing it as firm and pure. A line of verse by Abu al-Aswad ad-Du'ali follows as a second proof; the article on 16:52 tells what it says.",
+            "bn": "তাবারী এখানে নিজের পছন্দের কথা বলেন, যুক্তিটাও দেখান। তাঁর মতে বেশি সঠিক অর্থ হলো স্থায়ী ও নির্ভেজাল। দলিল ১৬:৫২ আয়াত। সেখানে আল্লাহ বলেছেন ওয়া লাহুদ দীনু ওয়াসিবা, তাঁরই প্রাপ্য দীনের জন্য ব্যবহার করেছেন এই একই শব্দ। তাবারীর যুক্তি, জানা কথা যে আল্লাহ সেই দীনকে কষ্টদায়ক বা যন্ত্রণাদায়ক বলেননি। বলেছেন অটল ও খাঁটি। এরপর দ্বিতীয় দলিল হিসেবে আসে আবুল আসওয়াদ দুআলীর একটি কবিতার চরণ। তাতে কী আছে, তা ১৬:৫২ আয়াতের লেখায় বলা হয়েছে।"
+          },
+          {
+            "en": "That is at-Tabari's judgement, and it stays his. Al-Qurtubi ranks nothing here, and the root he offers for painful opens a different door. Wasab, illness, is also a word in a well-known hadith: in Sahih al-Bukhari 5641 it is one of the troubles for which Allah wipes away some of a Muslim's sins. The wording is in the article on 42:30. That hadith is general and is not attached to this verse. Setting the two side by side is this article's own step, and it shows only that hurt does not mean the same thing wherever it falls. A reader in pain is not being described in 37:9.",
+            "bn": "এটা তাবারীর রায়, তাঁরই থাকল। কুরতুবী এখানে কোনো অর্থকে এগিয়ে রাখেননি। যন্ত্রণাদায়ক অর্থের যে মূল তিনি দেখান, তা আরেকটা দিকে নজর ফেরায়। ওয়াসাব, অর্থাৎ অসুখ, শব্দটি একটি পরিচিত হাদীসেও আছে। সহীহ বুখারী ৫৬৪১ নম্বরে তা সেসব কষ্টের একটি, যার কারণে আল্লাহ মুসলিমের কিছু গুনাহ মুছে দেন। পুরো ভাষ্য ৪২:৩০ আয়াতের লেখায় আছে। হাদীসটি সাধারণ, এ আয়াতের সঙ্গে যুক্ত নয়। দুটিকে পাশাপাশি রাখা এ লেখারই কাজ। তাতে শুধু এটুকু বোঝা যায়, কষ্ট সবার বেলায় একই অর্থ বহন করে না। যে পাঠক কষ্টে আছেন, ৩৭:৯ আয়াতে তাঁর কথা বলা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Until the Blast, or Beyond It",
+          "bn": "শিঙার ফুঁ পর্যন্ত, নাকি তারও পরে"
+        },
+        "p": [
+          {
+            "en": "When does this punishment fall? Ibn Kathir places it in the next world: in the abode of the Hereafter they have a lasting, painful, continuing punishment. As support he quotes the end of 67:5, where Allah says He has prepared for them the punishment of the Blaze. Al-Muyassar says the same, in the Hereafter. On this reading the verse has two stages. Being driven off is what happens to the devils now, at the edge of the sky, and the lasting punishment is what waits for them afterwards.",
+            "bn": "এ শাস্তি কখনকার? ইবন কাসীর একে রাখেন পরের জগতে: আখিরাতের ঘরে তাদের জন্য আছে স্থায়ী, যন্ত্রণাদায়ক, চলমান শাস্তি। সমর্থনে তিনি আনেন ৬৭:৫ আয়াতের শেষ অংশ, যেখানে আল্লাহ বলেছেন, তিনি তাদের জন্য জ্বলন্ত আগুনের শাস্তি তৈরি রেখেছেন। মুয়াসসারও বলে, আখিরাতে। এভাবে পড়লে আয়াতে দুটি ধাপ। তাড়া খাওয়াটা ঘটছে এখন, আকাশের কিনারায়। আর স্থায়ী শাস্তি অপেক্ষা করছে পরে।"
+          },
+          {
+            "en": "Al-Baghawi passes on another timing, from Muqatil: it lasts until the first blast of the Trumpet, because they are burned. As this article reads him, the punishment is then the flames themselves, in this world, with an end point. Al-Qurtubi, too, while discussing the pelting, says that the devils came to be pelted wasiban, continually, and so lends the word to what happens in the sky. At-Tabari and as-Sa'di name no time at all. The commentators leave the two timings unreconciled, and this article does the same.",
+            "bn": "বাগাভী আরেকটি সময়ের কথা আনেন মুকাতিল থেকে: এ শাস্তি চলবে শিঙায় প্রথম ফুঁ দেওয়া পর্যন্ত, কারণ তাদের পোড়ানো হয়। এ লেখা তাঁর কথা এভাবে বোঝে: শাস্তি তখন ওই শিখাগুলোই, এই দুনিয়াতেই, আর তার একটা শেষ সীমাও আছে। কুরতুবীও ছুড়ে মারার আলোচনায় বলেন, শয়তানদের দিকে ছুড়ে মারা হতে লাগল ওয়াসিবান, একটানা। শব্দটি তিনি কাজে লাগান আকাশে যা ঘটছে তার জন্য। তাবারী ও সা'দী কোনো সময়ের কথা বলেননি। মুফাসসিররা দুই সময়ের মধ্যে কোনো মীমাংসা করেননি, এ লেখাও করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Some Sides Became Every Side",
+          "bn": "কয়েক দিক থেকে সব দিকে"
+        },
+        "p": [
+          {
+            "en": "Were the devils pelted before the Prophet ﷺ was sent, or only from then on? Al-Qurtubi notes two opinions and points ahead to Surat al-Jinn for the reports; the article on 72:8 gives the names on each side. What he adds here is a way to join them. Those who said there was no pelting before may have meant no pelting that cut the devils off from hearing. They were pelted at one time and not at another, from one side and not from another.",
+            "bn": "নবী ﷺ প্রেরিত হওয়ার আগেও কি শয়তানদের দিকে ছুড়ে মারা হতো, নাকি শুরু হয়েছে তখন থেকে? কুরতুবী দুটি মতের কথা বলেন, আর বর্ণনাগুলোর জন্য পাঠান সূরা জ্বিনের দিকে। কোন পক্ষে কারা আছেন, তা ৭২:৮ আয়াতের লেখায় আছে। এখানে তিনি যোগ করেন দুই মত মেলানোর একটি পথ। যাঁরা বলেছেন আগে ছোড়া হতো না, তাঁরা হয়তো বুঝিয়েছেন, শোনা পুরো বন্ধ হয়ে যায় এমনভাবে ছোড়া হতো না। ছোড়া হতো এক সময়, অন্য সময় নয়। এক দিক থেকে, অন্য দিক থেকে নয়।"
+          },
+          {
+            "en": "Perhaps, he says, our passage points to exactly this, with its \"from every side\" and its wasib. Before, the devils were like spies among people: some get what they came for and others do not, some slip away safely and others are seized and punished. After the Prophet ﷺ was sent, the guard was increased and flames were readied, so that they would be driven from all sides of the sky and could settle in none of their old seats. It is a careful suggestion, opened with la'alla, perhaps, and it should be read that way.",
+            "bn": "তাঁর কথায়, সম্ভবত এ অংশের 'চারদিক থেকে' আর 'ওয়াসিব' ঠিক এ দিকেই ইঙ্গিত করছে। আগে শয়তানরা ছিল মানুষের মধ্যকার গুপ্তচরের মতো। কেউ কাজ হাসিল করে, কেউ পারে না। কেউ নিরাপদে সরে পড়ে, কেউ ধরা পড়ে সাজা পায়। নবী ﷺ প্রেরিত হওয়ার পর পাহারা বাড়ানো হলো, শিখা তৈরি রাখা হলো, যাতে আকাশের সব দিক থেকে তাদের তাড়ানো যায় আর পুরোনো কোনো আসনেই তারা বসতে না পারে। কথাটা তিনি বলেছেন সাবধানে, শুরু করেছেন লাআল্লা দিয়ে, মানে সম্ভবত। আমাদেরও সেভাবেই নেওয়া উচিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Guard Never Stood Down",
+          "bn": "পাহারা কেন উঠে যায়নি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then raises an objection himself. If the pelting was for the sake of prophethood, why did it continue after the Prophet ﷺ? It lasts, he answers, because his prophethood lasts. Soothsaying had been declared void, and if the sky were left unguarded after his death, the jinn would go back to listening and soothsaying would come back with them. He supports this with a saying of the Prophet ﷺ about soothsaying, given without a chain, a collection or a grading, so it is only mentioned here.",
+            "bn": "এরপর কুরতুবী নিজেই একটি প্রশ্ন তোলেন। ছুড়ে মারা যদি নবুওয়াতের জন্যই হয়, তবে নবী ﷺ-এর পরেও তা চলল কেন? তাঁর উত্তর, নবী ﷺ-এর নবুওয়াত স্থায়ী বলেই পাহারাও স্থায়ী। গণকগিরি বাতিল ঘোষণা করা হয়ে গেছে। নবী ﷺ-এর মৃত্যুর পর আকাশ পাহারাহীন হয়ে পড়লে জ্বিনেরা আবার কান পাতত, আর তাদের সঙ্গে ফিরে আসত গণকগিরি। সমর্থনে তিনি গণকগিরি নিয়ে নবী ﷺ-এর একটি কথা আনেন, তবে সনদ, কিতাব বা মান কিছুই বলেন না। তাই এখানে শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "His second reason is about people. If the guard had been for prophethood and then been lifted, and soothsaying had returned, doubt would have reached Muslims whose footing was weak. They might have supposed that soothsaying was back because prophethood had run out. So wisdom required, he concludes, that the guard last through the Prophet's ﷺ life and after Allah took him to His honour. The article on 26:212 reports Ibn Kathir measuring the barrier by the span of the revelation. Al-Qurtubi's argument reaches further, and it is given here as his.",
+            "bn": "তাঁর দ্বিতীয় কারণটি মানুষকে নিয়ে। পাহারা নবুওয়াতের জন্য বসেছিল, এখন তা উঠে গেল আর গণকগিরিও ফিরে এল, এমন হলে দুর্বল মুসলিমদের মনে সন্দেহ ঢুকত। তারা ভেবে বসতে পারত, নবুওয়াত ফুরিয়ে গেছে বলেই গণকগিরি ফিরেছে। তাই তাঁর সিদ্ধান্ত, হিকমতের দাবি এটাই যে পাহারা নবী ﷺ-এর জীবনে থাকবে, আর আল্লাহ তাঁকে নিজের দেওয়া সম্মানে তুলে নেওয়ার পরও থাকবে। ২৬:২১২ আয়াতের লেখায় আছে, ইবন কাসীর এ বাধার হিসাব করেন কুরআন নাযিলের সময়কাল দিয়ে। কুরতুবীর যুক্তি আরও দূর পর্যন্ত যায়। এখানে তা তাঁর কথা হিসেবেই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rebellion as the Stated Cause",
+          "bn": "শাস্তির কারণ তাদের বিদ্রোহ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's note is one short line, and it supplies what the others leave unsaid: the reason. The punishment is lasting, he writes, and made ready for them, because they rebelled against obeying their Lord. His word for rebelling, tamarrud, has the same root as marid in 37:7, \"every rebellious devil.\" That link is this article's observation. It means the surah had named the cause two verses before it named the result. They are not driven off for being jinn. In 72:13 jinn hear the guidance and believe in it.",
+            "bn": "সা'দীর মন্তব্য মাত্র এক লাইনের, কিন্তু অন্যরা যা বলেননি তা সেখানে আছে: কারণটা। তিনি লেখেন, শাস্তিটা স্থায়ী, তাদের জন্য তৈরি রাখা, কারণ তারা রবের আনুগত্যের বিরুদ্ধে বিদ্রোহ করেছে। বিদ্রোহের জন্য তাঁর শব্দ তামাররুদ। এর মূল আর ৩৭:৭ আয়াতের মারিদ, 'প্রত্যেক বিদ্রোহী শয়তান', একই। এই যোগসূত্রটি এ লেখার পর্যবেক্ষণ। অর্থাৎ ফল জানানোর দুই আয়াত আগেই সূরাটি কারণ জানিয়ে দিয়েছে। জ্বিন হওয়ার দোষে তাদের তাড়ানো হয় না। ৭২:১৩ আয়াতে জ্বিনেরাই হেদায়াত শুনে তাতে ঈমান আনে।"
+          },
+          {
+            "en": "No commentary read here gives an occasion of revelation for this verse, and none gives a hadith with its collection for the meaning of its words, so none is quoted. One thing must be said plainly. The verse describes devils, a hidden creation that tried to steal what is spoken among the angels. It describes no human being. It licenses nothing against any living person or community: no one may be called a devil because of it, or driven away in its name. Who is punished, and for how long, belongs to Allah.",
+            "bn": "এখানে পড়া কোনো তাফসীরে এ আয়াত নাযিলের আলাদা কোনো উপলক্ষ নেই। আয়াতের শব্দগুলোর অর্থের জন্য কিতাবের নামসহ কোনো হাদীসও কেউ আনেননি, তাই উদ্ধৃতও করা হলো না। একটা কথা সোজাসুজি বলা দরকার। আয়াতটি শয়তানদের কথা বলছে, চোখের আড়ালের এক সৃষ্টি, যারা ফেরেশতাদের কথা চুরি করতে চেয়েছিল। কোনো মানুষের বর্ণনা এখানে নেই। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে আয়াতটি কোনো অনুমতি দেয় না। এর জোরে কাউকে শয়তান ডাকা যায় না, এর নামে কাউকে তাড়িয়েও দেওয়া যায় না। কে শাস্তি পাবে আর কত দিন, সে ফয়সালা আল্লাহর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Coming Near Another Way",
+          "bn": "কাছে যাওয়ার অন্য পথ"
+        },
+        "p": [
+          {
+            "en": "What is left for a reader is the picture of a creature that wanted height without obedience. It climbed, and the climbing itself became the road by which it was sent away. People can do something similar. We may want the respect that belongs to religion, or its knowledge, or an answer to a prayer, while holding on to the very thing we were asked to give up. The verse does not say that we are those devils. It lets us ask whether any habit of ours walks their way.",
+            "bn": "পাঠকের সামনে থেকে যায় এক সৃষ্টির ছবি, যে আনুগত্য ছাড়াই উচ্চতা চেয়েছিল। সে উঠতে লাগল, আর ওই ওঠাটাই হয়ে গেল তাকে দূরে পাঠানোর পথ। মানুষও কাছাকাছি কিছু করে ফেলতে পারে। দ্বীনের সম্মান চাই, ইলম চাই, দোয়ার জবাব চাই, অথচ যে জিনিসটা ছাড়তে বলা হয়েছে সেটাই আঁকড়ে ধরে আছি। আয়াতটি বলছে না যে আমরা সেই শয়তান। তবে নিজেকে জিজ্ঞেস করার সুযোগ দেয়, আমার কোনো অভ্যাস কি তাদের পথে হাঁটছে?"
+          },
+          {
+            "en": "The Qur'an names the other way in the last words of 96:19: prostrate and draw near. There, nearness is reached by going down, and no one has to steal it. So the practical step is small. Find one thing you have been keeping back from Allah, give it up today, and then bow and ask for what you want. The sky is guarded against thieves, but 39:53 tells servants who have wronged themselves not to despair of His mercy. Anyone who feels far away can start back from wherever he stands.",
+            "bn": "অন্য পথটির কথা কুরআন বলে ৯৬:১৯ আয়াতের শেষে: সিজদা করুন আর কাছে আসুন। সেখানে কাছে যাওয়া যায় নিচু হয়ে, চুরি করতে হয় না। তাই করার কাজটা ছোট। খুঁজে দেখুন, কোন একটা জিনিস আল্লাহর জন্য ছাড়তে পারছেন না। আজই সেটা ছাড়ুন, তারপর নত হয়ে যা চান তা চেয়ে নিন। আকাশ পাহারায় ঘেরা চোরদের জন্য। আর যে বান্দারা নিজেদের ওপর যুলুম করেছে, ৩৯:৫৩ আয়াত তাদের বলে আল্লাহর রহমত থেকে নিরাশ না হতে। নিজেকে যে দূরে মনে করছে, সে যেখানে আছে সেখান থেকেই ফেরা শুরু করতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "37:10": {
     "sections": [
       {

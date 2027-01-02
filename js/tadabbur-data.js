@@ -80359,6 +80359,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your good sense show in what you hold back from. Before the next word or deed that does not befit you, stop, and count the stopping as part of understanding.",
     "lessonBn": "আপনার বুদ্ধির পরিচয় ফুটে উঠুক নিজেকে সামলে রাখায়। যে কথা বা কাজ আপনাকে মানায় না, তার আগে একটু থামুন, আর এই থামাটাকেও বোঝার অংশ বলে জানুন।"
+  },
+  "37:9": {
+    "reflectionEn": "Two things are said here about the devils who reach for the talk of the angels. They are driven off, pushed back from a height they were never given. And a punishment is theirs, which the early teachers explained in different ways: lasting, severe or painful. They wanted to be high up without obeying the One who owns the heights, and all that their climbing brought them was distance. That makes me look at my own reaching. I want to know, to be respected, to be near to Allah. Do I come as someone who asks, or as someone who grabs? The Lord who guards His sky from rebels has told His servant to bow down and draw near. Which way am I walking today?",
+    "reflectionBn": "যে শয়তানরা ফেরেশতাদের কথার দিকে হাত বাড়ায়, তাদের সম্পর্কে এখানে দুটি কথা বলা হয়েছে। তাদের তাড়িয়ে দেওয়া হয়, এমন এক উচ্চতা থেকে ঠেলে সরানো হয় যা তাদের কখনো দেওয়াই হয়নি। আর তাদের জন্য আছে শাস্তি, প্রথম যুগের আলেমরা যার অর্থ নানাভাবে করেছেন: স্থায়ী, কঠিন বা যন্ত্রণাদায়ক। উচ্চতার মালিকের কথা না মেনেই তারা উঁচুতে উঠতে চেয়েছিল। এত ওঠাউঠি করে তারা পেল শুধু দূরত্ব। এখানে এসে নিজের চাওয়াগুলোর দিকে তাকাই। আমিও জানতে চাই, সম্মান পেতে চাই, আল্লাহর কাছে যেতে চাই। কিন্তু আমি কি আসি চাইতে, নাকি কেড়ে নিতে? যে রব বিদ্রোহীদের থেকে তাঁর আকাশ পাহারা দেন, তিনিই বান্দাকে বলেছেন সিজদায় নত হয়ে কাছে আসতে। আজ আমি কোন দিকে হাঁটছি?",
+    "pointsEn": [
+      "What do I want from Allah while I am still refusing something He has asked of me?",
+      "Which habit has been quietly moving me further from Him, a little more each month?",
+      "When a door stays shut to me, do I look for a way to force it, or ask what I should be doing instead?",
+      "Do I try to be seen as close to Allah without the obedience that closeness asks for?",
+      "What is one act of worship I can do today simply to come nearer to Him?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কাছে আমি কী চাইছি, অথচ তাঁর কোন কথাটা এখনো মানছি না?",
+      "কোন অভ্যাস চুপচাপ আমাকে তাঁর কাছ থেকে দূরে সরাচ্ছে, প্রতি মাসে আরেকটু করে?",
+      "কোনো দরজা আমার জন্য বন্ধ থাকলে আমি কি জোর করে খোলার পথ খুঁজি, নাকি ভাবি তার বদলে আমার কী করা উচিত?",
+      "আল্লাহর কাছের মানুষ হতে যে আনুগত্য লাগে, তা বাদ দিয়েই কি আমি লোকের চোখে তাঁর কাছের মানুষ সাজতে চাই?",
+      "শুধু তাঁর একটু কাছে যাওয়ার জন্য আজ আমি কোন ইবাদতটা করতে পারি?"
+    ],
+    "lessonEn": "Rebellion ends in being driven away, however high it climbs. Come to Allah as a servant who obeys and asks, for that is the way near to Him.",
+    "lessonBn": "বিদ্রোহ যত উঁচুতেই উঠুক, শেষে তাকে তাড়িয়েই দেওয়া হয়। আল্লাহর কাছে আসুন অনুগত বান্দা হয়ে, চাইতে চাইতে। তাঁর কাছে যাওয়ার পথ এটাই।"
   }
 };
 
