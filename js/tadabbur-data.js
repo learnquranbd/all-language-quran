@@ -83295,6 +83295,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "An idol can neither harm nor help, and no one pleads with Allah except by His leave. Take your need to Him, who knew it before you spoke.",
     "lessonBn": "মূর্তি ক্ষতিও করতে পারে না, উপকারও না, আর আল্লাহর অনুমতি ছাড়া তাঁর কাছে কেউ সুপারিশ করে না। অভাবের কথা তাঁকেই বলুন, আপনি বলার আগেই তিনি তা জানেন।"
+  },
+  "56:18": {
+    "reflectionEn": "Three things are carried to those brought near: cups, jugs and a glass that is full, drawn from a source that runs in the open. No one there has to labour for it, pay for it, or wonder how much is left. I think of the jugs I know. Someone filled them. Someone walked with them from the tap or the well, and someone was asked to make the water last. I have sat at tables where I never looked up to see whose hand was pouring. The verse lingers over the vessels, and that makes me look at mine. What do I carry to other people, and in what spirit? And what am I keeping from my own lips because Allah asked me to wait?",
+    "reflectionBn": "নৈকট্যপ্রাপ্তদের কাছে তিনটি জিনিস বয়ে আনা হয়: পেয়ালা, জগ আর ভরা এক পানপাত্র। পানীয় আসে এমন উৎস থেকে, যা চোখের সামনেই বয়ে চলে। সেখানে কাউকে খাটতে হয় না, দাম দিতে হয় না, আর কতটুকু বাকি আছে তা ভাবতেও হয় না। আমার চেনা জগগুলোর কথা মনে পড়ে। কেউ সেগুলো ভরেছে। কেউ কল বা কুয়া থেকে বয়ে এনেছে, আবার কাউকে বলা হয়েছে, পানিটুকু যেন টেনেটুনে চালিয়ে নেয়। কত দস্তরখানে বসেছি, কে ঢেলে দিচ্ছে একবার মুখ তুলে দেখিওনি। আয়াতটি পাত্রগুলোর কথা যত্ন করে বলে, তাই নিজের পাত্রের দিকেও চোখ যায়। অন্যের কাছে আমি কী বয়ে নিয়ে যাই, কেমন মন নিয়ে? আর আল্লাহ অপেক্ষা করতে বলেছেন বলে কোন জিনিসটা আমি নিজের ঠোঁট থেকে দূরে রাখছি?",
+    "pointsEn": [
+      "Who filled the last glass I drank from, and did I thank them?",
+      "When I serve people at home or at work, do I go round gladly, or do I keep count of it?",
+      "What good thing in my life do I treat as if it might run out, so that I share it less than I could?",
+      "What am I leaving alone today because Allah has promised something better?",
+      "Is there someone near me who is thirsty, for water or for company, and too shy to ask?"
+    ],
+    "pointsBn": [
+      "শেষ যে গ্লাস থেকে পানি খেয়েছি, তা কে ভরে দিয়েছিল? তাকে কি ধন্যবাদ জানিয়েছি?",
+      "ঘরে বা কাজে যখন মানুষের সেবা করি, তখন কি খুশি মনে করি, নাকি মনে মনে হিসাব রাখি?",
+      "জীবনের কোন ভালো জিনিসটা ফুরিয়ে যাবে ভেবে আগলে রাখি, তাই যতটা পারি ততটা ভাগ করি না?",
+      "আল্লাহ এর চেয়ে ভালো কিছুর ওয়াদা দিয়েছেন বলে আজ আমি কী ছেড়ে থাকছি?",
+      "আমার কাছাকাছি কি এমন কেউ আছে, যে পানির জন্য বা একটু সঙ্গের জন্য তৃষ্ণার্ত, অথচ লজ্জায় বলতে পারছে না?"
+    ],
+    "lessonEn": "The Garden's cups are filled from a source that never runs dry; hold back from what Allah has forbidden now, and be the one who carries water to others.",
+    "lessonBn": "জান্নাতের পেয়ালা ভরে এমন উৎস থেকে, যা কখনো শুকায় না। আল্লাহ এখন যা হারাম করেছেন তা থেকে হাত গুটিয়ে রাখুন, আর অন্যের কাছে পানি পৌঁছে দেওয়ার মানুষটি হয়ে উঠুন।"
   }
 };
 

@@ -1959,6 +1959,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Servants Are Holding",
+          "bn": "সেবকদের হাতে যা আছে"
+        },
+        "p": [
+          {
+            "en": "Bi-akwabin wa abariqa wa ka'sin min ma'in: with cups, and jugs, and a glass from a flowing spring. The five Arabic words have no verb of their own. They lean on the verse before, where youths made everlasting go round those brought near (56:17), and they say what is in the youths' hands. As-Sa'di joins the two verses in one sentence: they go round them with the vessels of their drink. The Muyassar reads on in the same way, with cups, jugs and a glass from a spring of wine that flows in the Garden.",
+            "bn": "বিআকওয়াবিন ওয়া আবারীকা ওয়া কা'সিন মিম মাঈন: পেয়ালা, জগ আর প্রবাহিত ঝরনার পানপাত্র নিয়ে। আরবি পাঁচটি শব্দে নিজস্ব কোনো ক্রিয়া নেই। কথাটা ভর করে আছে আগের আয়াতের উপর, যেখানে চিরকিশোরেরা নৈকট্যপ্রাপ্তদের মাঝে ঘুরে ঘুরে আসে (৫৬:১৭)। তাদের হাতে কী আছে, এ আয়াত তা জানায়। সা'দী দুই আয়াতকে এক বাক্যে জুড়ে দেন: তারা পানীয়ের পাত্র নিয়ে তাঁদের মাঝে ঘোরে। মুয়াসসারও একটানা পড়ে যায়: পেয়ালা, জগ আর জান্নাতে বয়ে চলা সুরার ঝরনা থেকে ভরা পানপাত্র নিয়ে।"
+          },
+          {
+            "en": "So this is a verse about objects. It names three vessels and one source, and then it stops. What the drink does not do to the head or the mind is said in 56:19, and the reflection there takes it up; who the youths are is weighed in the reflection on 56:17. Here the questions are smaller and closer to the table. How does a kub differ from an ibriq? Why is a third vessel named after them? And what did the commentators hear in the word ma'in?",
+            "bn": "আয়াতটি তাহলে কিছু জিনিসপত্রের কথা বলে। তিনটি পাত্র আর একটি উৎসের নাম নিয়ে থেমে যায়। এ পানীয় মাথা বা বুদ্ধির কী ক্ষতি করে না, তা আছে ৫৬:১৯ আয়াতে, সেখানকার আলোচনাতেই তা এসেছে। কিশোরেরা কারা, সে কথা ৫৬:১৭ আয়াতের আলোচনায়। এখানে প্রশ্নগুলো ছোট, দস্তরখানের কাছাকাছি। কূব আর ইবরীকের তফাত কী? এ দুটির পর তৃতীয় আরেক পাত্রের নাম কেন? আর মাঈন শব্দে তাফসীরকারেরা কী শুনেছেন?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wide Mouth, No Spout",
+          "bn": "চওড়া মুখ, নল নেই"
+        },
+        "p": [
+          {
+            "en": "Akwab is the plural of kub. At-Tabari explains it as a kind of ibriq, a jug, whose top is wide and which has no spout. Al-Baghawi says cups with round mouths, without ears or handles. Mujahid, in at-Tabari's reports, sets the pair side by side: abariq are those that have ears, akwab those that have none. As-Sa'di draws the same line by handles. The reflection on 43:71, where these cups also go round, gathers more of these descriptions, and one report that gives the kub a short handle after all.",
+            "bn": "আকওয়াব হলো কূব শব্দের বহুবচন। তাবারীর ব্যাখ্যায় কূব এক ধরনের ইবরীক বা জগ, যার মাথা চওড়া, কিন্তু নল নেই। বাগাভী বলেন, গোল মুখের পেয়ালা, যার আংটা বা হাতল নেই। তাবারীর আনা বর্ণনায় মুজাহিদ দুটিকে পাশাপাশি রাখেন: যেগুলোর আংটা আছে সেগুলো আবারীক, যেগুলোর নেই সেগুলো আকওয়াব। সা'দীও হাতল দিয়েই তফাত করেন। ৪৩:৭১ আয়াতেও এই পেয়ালা ঘুরে ঘুরে আসে। সেখানকার আলোচনায় এমন আরও বর্ণনা আছে, আর আছে এমন একটিও, যাতে কূবের ছোট একটা হাতল থাকে।"
+          },
+          {
+            "en": "On the shape these glosses stay close; on the use they part. Al-Hasan was asked about the akwab and said they are the jugs from which drink is poured for them. Qatada said they are for scooping; they have no spouts and are smaller than the abariq. Ma'arif al-Qur'an says cups or glasses used for drinking. So the kub pours, or dips, or is lifted to the lips. Ad-Dahhak adds a note on the word itself: these are jars without handles, and in Nabataean the word is kuba. At-Tabari sets the early reports down without choosing among them.",
+            "bn": "গড়ন নিয়ে কথাগুলো কাছাকাছি, তফাত বেশি কাজ নিয়ে। হাসানকে আকওয়াব সম্পর্কে জিজ্ঞেস করা হলে তিনি বলেন, এগুলো সেই জগ, যা থেকে তাঁদের জন্য ঢেলে দেওয়া হয়। কাতাদা বলেন, এগুলো দিয়ে তুলে নেওয়া হয়, এগুলোর নল নেই, আর আকারে আবারীকের চেয়ে ছোট। মাআরিফুল কুরআন বলে, পান করার পেয়ালা বা গ্লাস। কূব তাহলে কারও কথায় ঢালার, কারও কথায় তোলার, কারও কথায় ঠোঁটে ছোঁয়ানোর পাত্র। দাহহাক শব্দটি নিয়েই একটা কথা যোগ করেন: এগুলো হাতল ছাড়া পাত্র, আর নাবাতী ভাষায় শব্দটি কূবা। তাবারী পূর্বসূরিদের কথাগুলো তুলে দেন, কোনোটি বেছে নেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Hasan Says, Ask Him",
+          "bn": "হাসান বললেন, তাঁকে জিজ্ঞেস করো"
+        },
+        "p": [
+          {
+            "en": "One of at-Tabari's reports keeps a small scene. Ibn Idris heard it from his father. The father was sitting with al-Hasan when Abu Salih, known as the companion of al-Kalbi, passed by. Ask him, said al-Hasan. So he asked: what are the akwab? Abu Salih answered that they are jars of silver with round mouths, and that the abariq are the ones with spouts. There the report ends.",
+            "bn": "তাবারীর একটি বর্ণনায় ছোট্ট একটা দৃশ্য ধরা আছে। ইবন ইদরীস তা শুনেছেন নিজের বাবার কাছে। বাবা বসে ছিলেন হাসানের সঙ্গে, এমন সময় পাশ দিয়ে যাচ্ছিলেন আবু সালিহ, যিনি কালবীর সঙ্গী বলে পরিচিত। হাসান বললেন, তাঁকে জিজ্ঞেস করো। তিনি জিজ্ঞেস করলেন: আকওয়াব কী? আবু সালিহ জবাব দিলেন, গোল মুখের রুপার পাত্র, আর আবারীক হলো নলওয়ালাগুলো। বর্ণনা এখানেই শেষ।"
+          },
+          {
+            "en": "In another report al-Hasan is the one who is asked, and he has an answer of his own, the jugs that drink is poured from. At-Tabari does not say which conversation came first, and nothing here is made of that. Nor does the report say why al-Hasan sent the question. What stays with us is our own reading and no more: a man whose explanations were handed down could still say, about a cup, ask him. Whoever studies the Qur'an one word at a time will need that sentence often.",
+            "bn": "আরেক বর্ণনায় প্রশ্নটা করা হয় হাসানকেই, আর তাঁর নিজের একটা জবাবও আছে: যে জগ থেকে পানীয় ঢালা হয়। কোন আলাপটা আগের, তাবারী তা বলেন না, এখানেও তা থেকে কিছু ধরে নেওয়া হচ্ছে না। হাসান প্রশ্নটা কেন পাঠালেন, বর্ণনায় তা-ও নেই। আমাদের মনে যা থেকে যায়, তা শুধু আমাদের নিজেদের পড়া: যাঁর ব্যাখ্যা মানুষ বর্ণনা করে গেছে, তিনিও একটা পেয়ালা নিয়ে বলতে পারেন, তাঁকে জিজ্ঞেস করো। একটি একটি শব্দ ধরে যে কুরআন পড়ে, কথাটা তার বারবার কাজে লাগবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Jug Named for Its Gleam",
+          "bn": "ঝিলিক থেকে জগের নাম"
+        },
+        "p": [
+          {
+            "en": "Abariq is the plural of ibriq, and by our own search it appears nowhere else in the Qur'an. Where the kub is described mostly by what it lacks, the ibriq is described by what it has. Al-Qurtubi gives it both handles and spouts. Al-Baghawi and Abu Salih mention the spouts, Mujahid the ears, as-Sa'di and ad-Dahhak the handles. Ibn Kathir first says the akwab have neither spouts nor ears, then that the abariq are those that combine the two features. To us it sounds like a vessel shaped for pouring, with a part to hold and another to guide the stream.",
+            "bn": "আবারীক হলো ইবরীকের বহুবচন। আমাদের নিজেদের খোঁজে কুরআনের আর কোথাও শব্দটি পাওয়া যায়নি। কূবের পরিচয় দেওয়া হয় বেশির ভাগ তাতে কী নেই তা দিয়ে, ইবরীকের পরিচয় কী আছে তা দিয়ে। কুরতুবীর মতে এতে হাতল আর নল দুটোই থাকে। বাগাভী ও আবু সালিহ বলেন নলের কথা, মুজাহিদ আংটার, সা'দী ও দাহহাক হাতলের। ইবন কাসীর আগে বলেন, আকওয়াবের নলও নেই, আংটাও নেই। তারপর বলেন, আবারীক সেগুলোই, যেগুলোতে দুটি বৈশিষ্ট্য একসঙ্গে আছে। আমাদের কাছে মনে হয়, পাত্রটা যেন ঢালার জন্যই গড়া: একদিকে ধরা যায়, আরেক দিক ধারাটাকে পথ দেখায়।"
+          },
+          {
+            "en": "Then comes the name. Al-Qurtubi says it was called ibriq because its colour gleams, yabruqu, from its clearness, and al-Baghawi gives the same reason: the gleam of its colour, from purity. On this explanation the word looks past the handle and the spout to the light on the surface. The same root gives barq, the lightning of 2:20, though that comparison is ours and not theirs. For the cup beside it neither of them gives a reason here. For the jug they both stop to say that its very name is a kind of shining.",
+            "bn": "এবার নামের কথা। কুরতুবী বলেন, স্বচ্ছতার কারণে এর রং ঝিলিক দেয়, ইয়াবরুকু, তাই নাম ইবরীক। বাগাভীও একই কারণ দেখান: নির্মলতার জন্য এর রঙের ঝিলিক। এ ব্যাখ্যায় নামটা হাতল বা নলের দিকে তাকায় না, তাকায় গায়ে খেলে যাওয়া আলোর দিকে। একই ধাতু থেকে আসে বারক, ২:২০ আয়াতের বিদ্যুৎচমক, তবে এই মিলটা আমাদের দেখা, তাঁদের বলা নয়। পাশের পেয়ালার নাম কেন এমন, দুজনের কেউ এখানে তা বলেন না। জগের বেলায় দুজনেই থেমে জানিয়ে দেন, এর নামের ভেতরেই আলো আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Silver, Reported Not Stated",
+          "bn": "রুপার কথা বর্ণনায়, আয়াতে নয়"
+        },
+        "p": [
+          {
+            "en": "What are they made of? The verse does not say. Ibn 'Abbas (RA), through a chain at-Tabari gives, explained the akwab as jars of silver, and Abu Salih said silver too. The other early reports at-Tabari brings on this verse speak of ears, handles, spouts, size and use, and leave the material alone. So silver belongs to the explanation, carried by two voices, and not to the words of the verse. We add a limit from elsewhere in the Qur'an: 32:17 says that no soul knows what is kept hidden for the believers it describes, and the reflection there stays with that.",
+            "bn": "পাত্রগুলো কিসের তৈরি? আয়াত তা বলে না। তাবারীর দেওয়া সনদে ইবন আব্বাস (রাঃ) আকওয়াবের ব্যাখ্যায় বলেন রুপার পাত্র, আবু সালিহও রুপার কথাই বলেন। এ আয়াতে তাবারীর আনা পূর্বসূরিদের অন্য কথাগুলোতে আছে আংটা, হাতল, নল, আকার আর ব্যবহারের কথা, কিসের তৈরি তা নেই। রুপার কথাটা তাই ব্যাখ্যার অংশ, এসেছে দুজনের মুখ থেকে। আয়াতের শব্দে তা নেই। কুরআনের আরেক জায়গা থেকে একটা সীমা আমরা যোগ করি: ৩২:১৭ আয়াত বলে, সেখানে যে মুমিনদের কথা আছে, তাদের জন্য কী লুকিয়ে রাখা হয়েছে তা কেউ জানে না। সেই আয়াতের আলোচনা এ কথাটি নিয়েই।"
+          },
+          {
+            "en": "Elsewhere the Qur'an itself says more. In 76:15 and 76:16 vessels of silver go round with cups of a glass that is silver, which the reflection on 76:12 to 76:22 describes. In 43:71 plates of gold come first and the cups follow, and the reflection there sets out who said gold and who said silver. In 88:14 the cups are simply set in place. Put side by side, which is our own doing, the four verses show akwab carried round three times and at rest once, and only here do jugs come with them.",
+            "bn": "কুরআন অন্য জায়গায় নিজেই আরও কিছু বলে। ৭৬:১৫ ও ৭৬:১৬ আয়াতে রুপার পাত্র ঘোরে, সঙ্গে এমন পেয়ালা যার কাচটাই রুপা। ৭৬:১২ থেকে ৭৬:২২ আয়াতের আলোচনায় তার বর্ণনা আছে। ৪৩:৭১ আয়াতে আগে সোনার থালা, তারপর পেয়ালা। কে সোনা বলেছেন আর কে রুপা, তা সেখানকার আলোচনায় আছে। ৮৮:১৪ আয়াতে পেয়ালাগুলো শুধু সাজিয়ে রাখা। আয়াত চারটি পাশাপাশি রাখা আমাদের নিজেদের কাজ। তাতে দেখা যায়, আকওয়াব তিনবার ঘুরে ঘুরে আসে, একবার স্থির থাকে, আর জগ সঙ্গে আসে শুধু এখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Cups, One Glass",
+          "bn": "পেয়ালা অনেক, কা'স একটি"
+        },
+        "p": [
+          {
+            "en": "After two plurals comes a singular: wa ka'sin, and a glass. By our own count the Qur'an always has akwab in the plural, in four verses, and always ka's in the singular, in six. None of the commentaries read here remarks on it, and we build nothing on it. Another difference is one the commentators do explain elsewhere: the Arabs called a vessel a ka's only when there was drink in it. The reflections on 37:45 and 76:5 set out that rule. Cups and jugs can stand empty; by its name this one cannot.",
+            "bn": "দুটি বহুবচনের পর আসে একবচন: ওয়া কা'সিন, আর একটি পানপাত্র। আমাদের নিজেদের গোনায় আকওয়াব কুরআনে সবসময় বহুবচন, চারটি আয়াতে। কা'স সবসময় একবচন, ছয়টি আয়াতে। এখানে পড়া কোনো তাফসীর এ নিয়ে কিছু বলে না, আমরাও এর উপর কিছু দাঁড় করাচ্ছি না। আরেকটা তফাত অবশ্য তাফসীরকারেরা অন্য জায়গায় বুঝিয়ে দেন: ভেতরে পানীয় থাকলে তবেই আরবেরা পাত্রকে কা'স বলত। নিয়মটা ৩৭:৪৫ ও ৭৬:৫ আয়াতের আলোচনায় আছে। পেয়ালা আর জগ খালিও থাকতে পারে। কা'স তার নামের জোরেই খালি থাকে না।"
+          },
+          {
+            "en": "Perhaps, it seems to us, that is why the comments on this phrase move so quickly from the vessel to what fills it. At-Tabari paraphrases it as a glass of wine, from a drink that flows. Ibn 'Abbas (RA) and ad-Dahhak explain it with the one word wine, and Qatada and al-Baghawi say flowing wine. Ma'arif al-Qur'an keeps the vessel in view and says a wine glass. The word has to be heard inside the Garden, where it names something without the harm it carries here.",
+            "bn": "আমাদের মনে হয়, হয়তো এ কারণেই এখানকার ব্যাখ্যাগুলো পাত্র ছেড়ে দ্রুত ভেতরের জিনিসের দিকে চলে যায়। তাবারী কথাটা নিজের ভাষায় বলেন: বয়ে চলা পানীয় থেকে এক পাত্র সুরা। ইবন আব্বাস (রাঃ) ও দাহহাক একটি শব্দেই ব্যাখ্যা করেন, সুরা। কাতাদা ও বাগাভী বলেন, প্রবাহিত সুরা। মাআরিফুল কুরআন পাত্রটাকেও চোখের সামনে রাখে, বলে সুরার গ্লাস। শব্দটা শুনতে হবে জান্নাতের ভেতরে দাঁড়িয়ে। দুনিয়ায় এর সঙ্গে যে ক্ষতি জড়িয়ে থাকে, সেখানে তা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Ways Into One Word",
+          "bn": "এক শব্দে ঢোকার তিন পথ"
+        },
+        "p": [
+          {
+            "en": "Min ma'in: from a spring that flows. Al-Qurtubi offers three ways into the word. The first is motion. Ma'in is what runs, whether water or wine, and he says that what is meant in this place is wine running from springs. At-Tabari has this sense as well, a drink in plain view and flowing, and Qatada's reports say flowing. Ibn Kathir, the Muyassar and Ma'arif al-Qur'an all speak of a flowing spring. Most of the commentaries read here rest on this meaning.",
+            "bn": "মিম মাঈন: প্রবাহিত ঝরনা থেকে। কুরতুবী শব্দটিতে ঢোকার তিনটি পথ দেখান। প্রথমটি চলমানতা। যা বয়ে চলে তা-ই মাঈন, পানি হোক বা সুরা। তিনি বলেন, এখানে বোঝানো হয়েছে ঝরনা থেকে বয়ে আসা সুরা। তাবারীর কাছেও এ অর্থ আছে: চোখের সামনে থাকা, বয়ে চলা পানীয়। কাতাদার বর্ণনাতেও আছে বয়ে চলার কথা। ইবন কাসীর, মুয়াসসার আর মাআরিফুল কুরআন, সবাই বলেন প্রবাহিত ঝরনার কথা। এখানে পড়া তাফসীরগুলোর ঝোঁক বেশির ভাগ এ অর্থের দিকেই।"
+          },
+          {
+            "en": "The other two come under the words it was said. In one, ma'in means plain to the eyes, and the word is built as something seen, from mu'ayana, seeing for oneself. In the other it comes from ma'n, which is abundance, so the drink is plentiful. Al-Qurtubi argues against neither. By our own search the Qur'an uses the word four times: of water in 23:50 and 67:30, and of this drink in 37:45 and here. The reflection on 67:30 hears similar senses in a question about water.",
+            "bn": "বাকি দুটি তিনি আনেন 'বলা হয়েছে' কথাটি দিয়ে। একটিতে মাঈন মানে যা চোখে স্পষ্ট দেখা যায়। শব্দটি তখন আসে মুআয়ানা থেকে, অর্থাৎ নিজের চোখে দেখা। অন্যটিতে আসে মা'ন থেকে, যার অর্থ প্রাচুর্য, পানীয়টা তাই অঢেল। প্রথমটির পর কুরতুবী এ দুটি তুলে দেন, কোনোটির বিপক্ষে কিছু বলেন না। আমাদের নিজেদের খোঁজে শব্দটি কুরআনে আছে চারটি আয়াতে: ২৩:৫০ ও ৬৭:৩০-এ পানির কথায়, আর ৩৭:৪৫-এ ও এখানে এই পানীয়ের কথায়। ৬৭:৩০ আয়াতের আলোচনায় পানি নিয়ে এক প্রশ্নের ভেতরে কাছাকাছি অর্থগুলোই শোনা যায়।"
+          },
+          {
+            "en": "Put together, in our own words and not theirs, the three answer what a thirsty person would want to know. Is it moving? Can I see it? Is there enough? Anyone who has queued at a dry tap, or let a bucket down a well in a hard summer, knows how often an answer is no. For the drink of those brought near, the Qur'an uses a single word, and between them the commentators heard in it a yes to each question.",
+            "bn": "তিনটিকে এক করলে, কথাটা আমাদের, তাঁদের নয়, একজন তৃষ্ণার্ত মানুষের মনের প্রশ্নগুলোরই জবাব মেলে। পানি কি বইছে? চোখে দেখা যাচ্ছে? যথেষ্ট আছে তো? শুকনো কলের সামনে যে লাইনে দাঁড়িয়েছে, কিংবা কড়া গরমে কুয়ায় বালতি নামিয়েছে, সে জানে কতবার এর কোনো একটার জবাব হয় 'না'। নৈকট্যপ্রাপ্তদের পানীয়ের জন্য কুরআনের শব্দ একটিই। আর সবার ব্যাখ্যা মিলিয়ে সেই এক শব্দে তিন প্রশ্নেরই 'হ্যাঁ' শোনা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Pressing, No Last Drop",
+          "bn": "নিংড়াতে হয় না, ফুরায়ও না"
+        },
+        "p": [
+          {
+            "en": "Two comments draw out what such a source means. Al-Qurtubi says the verse makes clear that this is not like the wine of this world, which is drawn out by pressing, with effort and handling. Ibn Kathir looks at the other end, the emptying. All of it, he says, is from a flowing spring, not from containers that give out and run empty, but from springs that run freely. As we read them, one is thinking of the labour before the first glass, the other of what comes after the last.",
+            "bn": "এমন উৎস থাকার মানে কী, দুজনের কথায় তা খুলে যায়। কুরতুবী বলেন, আয়াতটি স্পষ্ট করে দেয়, এ পানীয় দুনিয়ার মদের মতো নয়, যা বের করতে হয় নিংড়ে, কষ্ট করে, নানা প্রক্রিয়ায়। ইবন কাসীর তাকান অন্য প্রান্তে, ফুরিয়ে যাওয়ার দিকে। তিনি বলেন, সবটাই আসে প্রবাহিত ঝরনা থেকে। এমন পাত্র থেকে নয় যা থেমে যায় আর খালি হয়ে পড়ে, বরং অবাধে বয়ে চলা ঝরনা থেকে। আমরা যেভাবে পড়ি, একজন ভাবছেন প্রথম গ্লাসের আগের খাটুনির কথা, অন্যজন শেষ গ্লাসের পরের কথা।"
+          },
+          {
+            "en": "As-Sa'di adds that it is delicious to drink and has no harm in it. That last clause is the border. Nothing in this verse praises the wine of this world or makes it lighter. In 5:90 the Qur'an calls khamr defilement from the work of Satan and tells the believers to avoid it, and 56:24 calls what is carried here a reward for what they used to do.",
+            "bn": "সা'দী যোগ করেন, এ পানীয় খেতে সুস্বাদু, আর এতে কোনো ক্ষতি নেই। শেষ কথাটুকুই সীমারেখা। এ আয়াতে দুনিয়ার মদের কোনো প্রশংসা নেই, তাকে হালকা করে দেখানোও নেই। ৫:৯০ আয়াতে কুরআন মদকে বলেছে শয়তানের কাজের অপবিত্রতা, আর মুমিনদের তা থেকে দূরে থাকতে বলেছে। এখানে যা বয়ে আনা হয়, ৫৬:২৪ আয়াত তাকে বলে তাঁদের আমলের প্রতিদান।"
+          },
+          {
+            "en": "Someone reading this may be struggling to put down the cup of this world. The verse shows them something worth waiting for, and the way back stays open while life lasts, as the reflection on 56:19 recalls. Someone else may have lost to drink a person they loved. They will find no verdict on that person in this verse, and can leave them to Allah's mercy.",
+            "bn": "এ লেখা যিনি পড়ছেন, তিনি হয়তো দুনিয়ার পেয়ালাটা নামিয়ে রাখার লড়াইয়ে আছেন। এ আয়াত তাঁকে অপেক্ষা করার মতো কিছু একটা দেখায়। জীবন থাকতে ফেরার পথ খোলা, ৫৬:১৯ আয়াতের আলোচনায় সে কথা আছে। আবার কেউ হয়তো নেশার কারণে প্রিয় কাউকে হারিয়েছেন। সেই মানুষটির ব্যাপারে কোনো রায় তিনি এ আয়াতে পাবেন না। তাঁকে আল্লাহর রহমতের উপর ছেড়ে দিতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Jugs Like the Stars",
+          "bn": "তারার মতো অগুনতি জগ"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. A general narration, not about the verse, does use its rare word. In Sahih al-Bukhari (6580), Anas ibn Malik (RA) reports that the Prophet ﷺ described his Lake-Fount: as wide as the distance from Aila to Sana' in Yemen, with jugs in it as many as the stars of the sky. The Arabic for those jugs is abariq. The Lake-Fount is the Prophet's ﷺ own and is not the scene of 56:18; only the word is shared, and the link is ours. The reflection on 76:6 quotes another narration about it.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয় না। তবে সাধারণ একটি হাদীসে আয়াতের এই বিরল শব্দটি আছে, যদিও হাদীসটি এ আয়াত নিয়ে নয়। সহীহ বুখারীতে (৬৫৮০) আনাস ইবন মালিক (রাঃ) বর্ণনা করেন, নবী ﷺ নিজের হাউজের কথা বলেছেন: তা আইলা থেকে ইয়েমেনের সানআ পর্যন্ত দূরত্বের মতো চওড়া, আর তাতে জগ আছে আকাশের তারার সংখ্যার মতো। আরবিতে সেই জগের শব্দটি আবারীক। হাউজ নবী ﷺ-এর নিজের, ৫৬:১৮ আয়াতের দৃশ্য সেটি নয়। মিল শুধু শব্দে, আর মিলটা দেখানো আমাদের কাজ। ৭৬:৬ আয়াতের আলোচনায় এই হাউজ নিয়ে আরেকটি হাদীস উদ্ধৃত আছে।"
+          },
+          {
+            "en": "For now the jugs are in our own hands. At-Tirmidhi (1894) reports from Abu Qatada (RA) that the Prophet (ﷺ) said: \"The one providing water for people is the last of them to drink.\" At-Tirmidhi calls it hasan sahih. It is not about this verse either, but it gives the one who carries the jug a place and a manner: fill the others' glasses, then your own. In the Garden those brought near will be served. Here, a shared table, a hot afternoon or a sick relative's bedside is our turn to go round.",
+            "bn": "আপাতত জগ আমাদেরই হাতে। তিরমিযী (১৮৯৪) আবু কাতাদা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: \"মানুষকে যে পানি পান করায়, সে পান করে সবার শেষে।\" (আমাদের অনুবাদ) তিরমিযী একে হাসান সহীহ বলেছেন। এ হাদীসও আয়াতটি নিয়ে নয়। তবে জগ যার হাতে, এতে তার জন্য একটা জায়গা আর একটা আদব ঠিক হয়ে যায়: আগে অন্যদের গ্লাস ভরা, তারপর নিজেরটা। জান্নাতে নৈকট্যপ্রাপ্তদের সেবা করা হবে। আর এখানে একসঙ্গে খেতে বসা, গরমের দুপুর কিংবা অসুস্থ আত্মীয়ের বিছানার পাশে ঘুরে ঘুরে সেবা করার পালা আমাদের।"
+          }
+        ]
+      }
+    ]
+  },
   "56:19": {
     "sections": [
       {
