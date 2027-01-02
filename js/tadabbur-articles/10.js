@@ -1575,6 +1575,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "He Calls, Then He Leaves",
+          "bn": "ডাকল, তারপর চলে গেল"
+        },
+        "p": [
+          {
+            "en": "Wa-idha massa l-insana d-durru da'ana: and when harm touches man, he calls on Us. The verse before, 10:11, spoke of people in the plural and of the harm that Allah does not hurry on for them. Now one human being stands alone, in a verse of twenty-seven Arabic words. Harm touches him and he calls. Allah removes it. The man passes on. Then a closing sentence looks beyond him to a wider group, the musrifun, and what has been made attractive to them.",
+            "bn": "ওয়া ইযা মাসসাল ইনসানাদ দুররু দাআনা: আর মানুষকে যখন কষ্ট স্পর্শ করে, সে আমাকে ডাকে। আগের আয়াত, ১০:১১, বলেছিল বহু মানুষের কথা, আর সেই অকল্যাণের কথা যা আল্লাহ তাদের উপর তাড়াহুড়ো করে নামান না। এবার সামনে একা একজন মানুষ, সাতাশটি আরবি শব্দের এক আয়াতে। কষ্ট তাকে ছোঁয়, সে ডাকে। আল্লাহ কষ্ট সরিয়ে দেন। মানুষটি চলে যায়। শেষ বাক্যটি তাকে ছাড়িয়ে তাকায় আরও বড় এক দলের দিকে, মুসরিফদের দিকে, আর এমন কিছুর দিকে যা তাদের চোখে সুন্দর করে তোলা হয়েছে।"
+          },
+          {
+            "en": "At-Tabari explains the harm with two words, hardship and strain, and al-Baghawi uses the same pair. As-Sa'di names illness or a calamity. The calling, for at-Tabari, is a cry for rescue. An observation of ours: the word for harm comes three times in the verse, the touching and the calling twice each. The removal is told once, and the man himself never mentions it.",
+            "bn": "কষ্ট কথাটা তাবারী বোঝান দুটি শব্দে, কঠিন অবস্থা আর ক্লেশ। বাগাভীও এ দুটি শব্দই ব্যবহার করেন। সা'দী নাম ধরে বলেন অসুখ বা মুসিবতের কথা। আর ডাকা মানে তাবারীর কাছে উদ্ধার চেয়ে ফরিয়াদ করা। আমাদের নিজেদের একটা পর্যবেক্ষণ: কষ্ট শব্দটি আয়াতে এসেছে তিনবার, স্পর্শ আর ডাকা দুবার করে। কষ্ট সরানোর কথা বলা হয়েছে একবার। মানুষটি নিজে সে কথা একবারও মুখে আনে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Postures, One Cry",
+          "bn": "তিন ভঙ্গি, এক ফরিয়াদ"
+        },
+        "p": [
+          {
+            "en": "Li-janbihi aw qa'idan aw qa'iman: on his side, or sitting, or standing. Al-Baghawi and al-Qurtubi explain the first as lying down on his side; Ibn Jurayj, in at-Tabari's chain, says simply lying down. Al-Baghawi and al-Qurtubi add that all his states are meant, because a human being is never outside one of these positions. Ibn Kathir and as-Sa'di agree. At-Tabari and the Muyassar put it differently: he calls in whatever position he is in when the harm comes down on him.",
+            "bn": "লিজাম্বিহী আও কাইদান আও কাইমান: কাত হয়ে শুয়ে, কিংবা বসে, কিংবা দাঁড়িয়ে। বাগাভী ও কুরতুবী প্রথমটির অর্থ করেন পাশ ফিরে শোয়া অবস্থায়। তাবারীর সনদে ইবন জুরাইজ শুধু বলেন, শুয়ে। বাগাভী ও কুরতুবী যোগ করেন, উদ্দেশ্য তার সব অবস্থা, কারণ মানুষ এগুলোর কোনো একটির বাইরে থাকে না। ইবন কাসীর ও সা'দীও তা-ই বলেন। তাবারী ও মুয়াসসার কথাটা অন্যভাবে বলেন: কষ্ট নেমে আসার সময় সে যে অবস্থায় থাকে, সেই অবস্থাতেই ডাকে।"
+          },
+          {
+            "en": "Why does lying down come first? Al-Qurtubi passes on an answer that some gave: harm is usually hardest on the one who is lying down, so he calls more and strives harder; then the one sitting, then the one standing. In 3:191 and 4:103, where the subject is remembering Allah, the order runs the other way, from standing to sitting to lying on the side. Setting the verses together is our own step, and we draw no rule from it. Here the first person named is the one least able to get up.",
+            "bn": "শোয়ার কথা আগে কেন? কুরতুবী কারও কারও দেওয়া একটি উত্তর জানান। যে শুয়ে আছে, কষ্ট সাধারণত তার উপরই সবচেয়ে ভারী, তাই সে বেশি ডাকে, বেশি আকুল হয়। তারপর যে বসে আছে, তারপর যে দাঁড়িয়ে। ৩:১৯১ ও ৪:১০৩ আয়াতে প্রসঙ্গ আল্লাহর জিকির। সেখানে ক্রমটা উল্টো: দাঁড়িয়ে, বসে, তারপর কাত হয়ে শুয়ে। আয়াতগুলো পাশাপাশি রাখা আমাদের নিজেদের কাজ, এ থেকে কোনো নিয়ম টানছি না। এখানে সবার আগে যার কথা এল, উঠে দাঁড়ানোর শক্তি তারই সবচেয়ে কম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Fault in the Calling",
+          "bn": "ডাকায় কোনো দোষ নেই"
+        },
+        "p": [
+          {
+            "en": "A reader in pain may hear blame here, and wonder whether it is false to pray hardest when life hurts most. The commentators place the blame elsewhere. At-Tabari says the man left off thanking the Lord who had relieved him. Al-Qurtubi says he gave no thanks and took no lesson. As-Sa'di says he asks Allah to meet his need, and once Allah has granted it he does not look to his Lord's right. Ibn Kathir does describe his alarm and impatience under hardship, but none of them says that he should not have called.",
+            "bn": "কষ্টে থাকা পাঠক এখানে তিরস্কার শুনতে পারেন। ভাবতে পারেন, জীবন যখন সবচেয়ে বেশি পোড়ায় তখনই সবচেয়ে বেশি দোয়া করা কি তবে ভান? তাফসীরকারেরা দোষটা রাখেন অন্য জায়গায়। তাবারী বলেন, যে রব তাকে স্বস্তি দিলেন, সে তাঁর শোকর ছেড়ে দিল। কুরতুবী বলেন, সে শোকর করল না, শিক্ষাও নিল না। সা'দী বলেন, সে আল্লাহর কাছে নিজের প্রয়োজন পূরণ চায়, আর তা পেয়ে গেলে রবের হকের দিকে তাকায় না। বিপদে তার অস্থিরতা আর অধৈর্যের কথা ইবন কাসীর বলেন বটে। কিন্তু ডাকাটাই উচিত হয়নি, এমন কথা তাঁদের কেউ বলেন না।"
+          },
+          {
+            "en": "6:43, 21:83 and 21:84 point the same way; the link is our own. 6:43 asks why earlier nations did not humble themselves when Allah's punishment reached them. Their hearts had hardened, and Satan, named there, made attractive to them what they were doing; it closes on ma kanu ya'malun, as our verse does. There, as we read it, the fault was that they did not call. In 21:83 Ayyub (AS) uses this verse's own words: harm has touched me. A prophet said it, so harm is no proof of sin. The answer in 21:84 uses its verb, We removed, and calls it a reminder for those who worship.",
+            "bn": "৬:৪৩, ২১:৮৩ ও ২১:৮৪ আয়াত একই দিকে ইশারা করে। এই যোগসূত্র আমাদের নিজেদের। ৬:৪৩ আয়াত প্রশ্ন তোলে, আল্লাহর শাস্তি যখন আগের জাতিগুলোর কাছে পৌঁছাল, তারা কেন বিনীত হলো না? তাদের অন্তর শক্ত হয়ে গিয়েছিল, আর তারা যা করছিল শয়তান তা তাদের চোখে সুন্দর করে তুলেছিল। শয়তানের নাম সেখানে বলাই আছে। সে আয়াত শেষ হয় মা কানূ ইয়া'মালূন দিয়ে, আমাদের আয়াতের মতো। আমরা যেভাবে পড়ি, সেখানে দোষ ছিল এটাই যে তারা ডাকেনি। আর ২১:৮৩ আয়াতে আইয়ুব (আঃ)-এর মুখে এ আয়াতেরই শব্দজোড়া: কষ্ট আমাকে স্পর্শ করেছে। একজন নবী কথাটি বলেছেন, তাই কষ্ট গুনাহের প্রমাণ নয়। ২১:৮৪ আয়াতের জবাবে আছে এ আয়াতেরই ক্রিয়া, আমি সরিয়ে দিলাম। সেখানে একে বলা হয়েছে ইবাদতকারীদের জন্য স্মরণিকা।"
+          },
+          {
+            "en": "No commentary read here ties a hadith about calling in distress to this verse. A general one is in Sunan Abi Dawud (1525), from Asma' bint 'Umays (RA): \"The Messenger of Allah (ﷺ) said to me: May I not teach you phrases which you utter in distress? (These are:) 'Allah, Allah is my Lord, I do not associate anything as partner with Him.'\" Abu Dawud gives it no grading; his note only identifies two of the narrators. The words are few enough for someone who cannot sit up, or has no words left. If you are in pain tonight, keep calling, and accept treatment and help too.",
+            "bn": "বিপদে ডাকা নিয়ে কোনো হাদীস এখানে পড়া তাফসীরগুলো এ আয়াতের সঙ্গে জোড়ে না। সাধারণ একটি হাদীস আছে সুনান আবু দাউদে (১৫২৫), আসমা বিনত উমাইস (রাঃ) থেকে: \"রাসূলুল্লাহ ﷺ আমাকে বললেন: তোমাকে কি এমন কিছু কথা শিখিয়ে দেব না, যা তুমি বিপদের সময় বলবে? আল্লাহ, আল্লাহই আমার রব, আমি তাঁর সঙ্গে কোনো কিছুকে শরিক করি না।\" (আমাদের অনুবাদ) আবু দাউদ এর কোনো মান বলেন না, তাঁর মন্তব্যে শুধু দুজন বর্ণনাকারীর পরিচয় আছে। যে উঠে বসতে পারছে না, কিংবা যার নিজের কথা ফুরিয়ে গেছে, তার পক্ষেও বলার মতো ছোট কথা। আজ রাতে কষ্টে থাকলে ডেকে যান, সঙ্গে চিকিৎসা আর মানুষের সাহায্যও নিন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word for Walking On",
+          "bn": "হেঁটে চলে যাওয়ার শব্দ"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma kashafna 'anhu durrahu marra: then, when We removed his harm from him, he passed on. At-Tabari says he carried on as he was before the harm struck, and forgot the strain he had been in, or made himself forget it. The second leaves room for a chosen forgetting. Al-Baghawi and the Muyassar say only that he forgot. Al-Qurtubi has him carry on in his disbelief, and as-Sa'di in his heedlessness, turned away from his Lord.",
+            "bn": "ফালাম্মা কাশাফনা আনহু দুররাহু মাররা: তারপর যখন আমি তার কষ্ট সরিয়ে দিলাম, সে চলে গেল। তাবারী বলেন, কষ্ট আসার আগে সে যে পথে ছিল, সে পথেই চলতে থাকল। যে ক্লেশে ছিল তা ভুলে গেল, কিংবা ভুলে থাকল। দ্বিতীয় কথাটায় ইচ্ছা করে ভোলারও জায়গা থাকে। বাগাভী ও মুয়াসসার শুধু বলেন, সে ভুলে গেল। কুরতুবীর কথায় সে চলতে থাকল নিজের কুফরে। সা'দীর কথায় নিজের গাফিলতিতে, রবের দিক থেকে মুখ ফিরিয়ে।"
+          },
+          {
+            "en": "Ibn Kathir paints a departure: he turned away, drew himself aside and went off as though nothing had been wrong with him. Then, ka-an lam yad'una ila durrin massahu: as if he had never called on Us over a harm that touched him. Al-Baghawi words it as never having asked Us to remove it. As-Sa'di goes further: it is as if no harm had come to him for Allah to remove. He asks what wrong could be greater than this.",
+            "bn": "ইবন কাসীর আঁকেন বিদায়ের দৃশ্য: সে মুখ ফেরাল, পাশ কাটিয়ে সরে গেল, চলে গেল এমনভাবে যেন তার কিছুই হয়নি। তারপর কাআল লাম ইয়াদউনা ইলা দুররিম মাসসাহু: যেন তাকে ছোঁয়া কোনো কষ্টের জন্য সে আমাকে কখনো ডাকেইনি। বাগাভী বলেন, যেন সে কষ্ট সরাতে আমার কাছে কখনো চায়নি। সা'দী আরও এগিয়ে যান: যেন তার কাছে কোনো কষ্ট আসেইনি যে আল্লাহ তা সরাবেন। তিনি প্রশ্ন করেন, এর চেয়ে বড় জুলুম আর কী হতে পারে?"
+          },
+          {
+            "en": "The Qur'an tells of this turn more than once; comparing the endings is our own exercise. In 10:21 people plot against the signs, and in 10:23 they overstep on the earth. In 11:10 a man boasts, in 39:8 he sets up rivals to Allah, and in 39:49 he credits knowledge for what he was given. Here the verse reports no word from him and no new deed. He goes. This ending may be the easiest to miss in oneself, because there is nothing to point to, only something no longer said.",
+            "bn": "কুরআন এই মোড় ঘোরার কথা একাধিকবার বলে। শেষগুলো মিলিয়ে দেখার কাজটা আমাদের নিজেদের। ১০:২১ আয়াতে মানুষ নিদর্শনের বিরুদ্ধে ফন্দি আঁটে, ১০:২৩ আয়াতে জমিনে বাড়াবাড়ি করে। ১১:১০ আয়াতে একজন বড়াই করে, ৩৯:৮ আয়াতে আল্লাহর সমকক্ষ দাঁড় করায়, ৩৯:৪৯ আয়াতে পাওয়া জিনিসের কৃতিত্ব দেয় জ্ঞানকে। এখানে আয়াত তার কোনো কথা জানায় না, নতুন কোনো কাজও না। সে শুধু চলে যায়। নিজের মধ্যে এই শেষটাই হয়তো ধরা সবচেয়ে কঠিন। আঙুল দিয়ে দেখানোর মতো কিছু থাকে না, থাকে শুধু একটা কথা যা আর বলা হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Portrait Is It",
+          "bn": "কোন মানুষের ছবি এটা"
+        },
+        "p": [
+          {
+            "en": "Who is al-insan, man, in this verse? Al-Qurtubi opens with two views, each under the words it is said: that the disbeliever is meant, and that he is Abu Hudhayfa ibn al-Mughira, an idolater whom hardship used to strike. He gives no chain for the name. At-Tabari names nobody, but the man he describes goes back to shirk and to claiming idols as lords beside Allah. Ma'arif al-Qur'an likewise has in view people who ascribe partners to Him, who in real distress do nothing but call on Him.",
+            "bn": "এ আয়াতে আল-ইনসান, মানুষ, বলতে কে? কুরতুবী শুরু করেন দুটি মত দিয়ে, দুটিরই আগে 'বলা হয়'। এক, উদ্দেশ্য কাফির। দুই, উদ্দেশ্য আবু হুযাইফা ইবনুল মুগীরা নামের এক মুশরিক, যার উপর বিপদ আসত। নামটির কোনো সনদ তিনি দেন না। তাবারী কারও নাম নেন না, তবে তাঁর বর্ণনার মানুষটি ফিরে যায় শিরকে, আল্লাহর সঙ্গে মূর্তিকেও রব দাবি করায়। মাআরিফুল কুরআনের সামনেও আছে তারা, যারা আল্লাহর শরিক ঠিক করে, অথচ সত্যিকারের বিপদে তাঁকে ডাকা ছাড়া আর কিছুই করে না।"
+          },
+          {
+            "en": "Others open the frame wider. As-Sa'di calls the verse a report about the nature of the human being as such. Al-Qurtubi then speaks for himself: many sincere believers in Allah's oneness are like this too, going on with their sins when well-being reaches them, so the verse takes in the disbeliever and others. Ibn Kathir speaks of man and then makes an exception. The readings stay apart, and we do not choose between them.",
+            "bn": "অন্যরা ছবির ফ্রেমটা বড় করেন। সা'দীর মতে আয়াতটি মানুষ হিসেবে মানুষের স্বভাবের খবর। কুরতুবী এরপর নিজের কথা বলেন: এ তো তাওহীদে খাঁটি বহু মানুষেরও অবস্থা। সুস্থতা আর স্বস্তি এলে তারা আগের গুনাহেই চলতে থাকে। তাই আয়াতটি কাফিরকেও ধরে, অন্যদেরও ধরে। ইবন কাসীর মানুষের কথা বলেন, তারপর একটা ব্যতিক্রম রাখেন। পাঠগুলো আলাদাই থাকল, আমরা কোনোটি বেছে নিচ্ছি না।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what it describes, and it licenses nothing against any living person or community. Someone who seems to have gone quiet after recovering may be thanking Allah where nobody sees. Nor, as we read it, is every kind of forgetting faulted. A mind may let the worst months grow dim, and that can be a kindness. The fault is in forgetting Him: as if he had never called on Us.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত যা বর্ণনা করে, তা-ই বর্ণনা করে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই। সেরে ওঠার পর যাকে চুপচাপ মনে হয়, সে হয়তো এমন জায়গায় আল্লাহর শোকর করছে যেখানে কেউ দেখে না। আমরা যেভাবে পড়ি, সব রকম ভুলে যাওয়াও এখানে দোষের নয়। সবচেয়ে খারাপ মাসগুলো মনে ঝাপসা হয়ে আসতে পারে, মনের জন্য সেটা দয়াও হতে পারে। দোষটা তাঁকে ভুলে যাওয়ায়: যেন সে আমাকে কখনো ডাকেইনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who the Musrifun Are",
+          "bn": "মুসরিফ বলতে কারা"
+        },
+        "p": [
+          {
+            "en": "Kadhalika zuyyina li-l-musrifina ma kanu ya'malun: so has what they used to do been made attractive to the musrifun. The word can suggest people who waste money, but none of the Arabic commentaries read here takes it that way. As-Sa'di says they are those who pass the limit. Al-Baghawi says they pass it in disbelief and disobedience. Al-Qurtubi says the idolaters. At-Tabari, and the Muyassar with him, is the most specific: those who went to excess in lying about Allah and His prophets.",
+            "bn": "কাযালিকা যুইয়িনা লিলমুসরিফীনা মা কানূ ইয়া'মালূন: এভাবেই মুসরিফদের কাছে তাদের কাজকে সুন্দর করে তোলা হয়েছে। শব্দটা শুনলে টাকা ওড়ানো মানুষের কথা মনে আসতে পারে, কিন্তু এখানে পড়া আরবি তাফসীরগুলোর কোনোটি সে অর্থ নেয় না। সা'দী বলেন, তারা সীমা ছাড়িয়ে যাওয়া মানুষ। বাগাভী বলেন, সীমা ছাড়ায় কুফর আর নাফরমানিতে। কুরতুবী বলেন, মুশরিকরা। তাবারীর কথা সবচেয়ে নির্দিষ্ট, মুয়াসসারও তাঁর সঙ্গে: যারা আল্লাহ ও তাঁর নবীদের নামে মিথ্যা বলায় বাড়াবাড়ি করেছে।"
+          },
+          {
+            "en": "So the circle is wide in as-Sa'di and narrow in at-Tabari. Either way, the name is not a closed door. In 39:53 a verb from the same root is used of people whom Allah still calls My servants, those who have gone to excess against themselves, and they are told not to despair of His mercy. Whoever recognises his own walking away here can read the two together, and turn back.",
+            "bn": "অর্থাৎ বৃত্তটা সা'দীর কাছে বড়, তাবারীর কাছে ছোট। যেটাই হোক, নামটা কোনো বন্ধ দরজা নয়। ৩৯:৫৩ আয়াতে একই ধাতুর ক্রিয়া এসেছে এমন লোকদের বেলায়, যাদের আল্লাহ তখনো ডাকছেন আমার বান্দা বলে। তারা নিজেদের উপর বাড়াবাড়ি করেছে, আর তাদেরই বলা হচ্ছে তাঁর রহমত থেকে নিরাশ না হতে। এ আয়াতে যে নিজের চলে যাওয়াটা চিনতে পারে, সে আয়াত দুটি একসঙ্গে পড়ুক, আর ফিরে আসুক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made Attractive, and By Whom",
+          "bn": "কে সাজিয়ে দেখাল"
+        },
+        "p": [
+          {
+            "en": "Zuyyina is passive: it was made attractive, and the verse does not say by whom. Al-Qurtubi allows two answers. It may be from Allah, or it may be from Satan, whose misleading, he says, is his calling people to disbelief. As-Sa'di gives one: this is Satan's doing, who made attractive to the man a thing that minds and sound natures find ugly. The other commentaries read here do not take up the question at this verse, and we leave it open.",
+            "bn": "যুইয়িনা মানে সুন্দর করে তোলা হয়েছে। কে তুলেছে, আয়াত তা বলে না। কুরতুবী দুটি উত্তরেরই সুযোগ রাখেন। হতে পারে তা আল্লাহর পক্ষ থেকে, হতে পারে শয়তানের পক্ষ থেকে। শয়তানের পথভ্রষ্ট করা মানে, তিনি বলেন, কুফরের দিকে ডাকা। সা'দী একটিই উত্তর দেন: এ শয়তানের কাজ। বিবেক আর সুস্থ স্বভাবের কাছে যা কুৎসিত, সে তা মানুষটির চোখে সুন্দর করে তুলেছে। এখানে পড়া অন্য তাফসীরগুলো এ আয়াতে প্রশ্নটি তোলে না। আমরাও প্রশ্নটা খোলা রাখলাম।"
+          },
+          {
+            "en": "And so, kadhalika, compares this with what? For at-Tabari, as carrying on in disbelief after relief was made attractive to this man, so were sins and shirk to the musrifun. Al-Qurtubi compares calling in trial and turning away in ease with the idolaters' disbelief and sins. Ibn Jurayj, in al-Baghawi, says the thing made attractive is the pattern itself: praying in trial and leaving thanks in ease. Al-Baghawi adds, under it is said, a reading that looks back: as your deeds have been made attractive to you, so were theirs to the musrifun before you. That leads into 10:13 and its destroyed generations.",
+            "bn": "আর কাযালিকা, এভাবেই, কথাটা কীসের সঙ্গে তুলনা? তাবারীর মতে, স্বস্তির পরও কুফরে চলতে থাকা যেমন এ মানুষটির কাছে সুন্দর করে তোলা হয়েছে, তেমনি মুসরিফদের কাছে গুনাহ আর শিরক। কুরতুবী বিপদে ডাকা আর স্বস্তিতে মুখ ফেরানোর তুলনা করেন মুশরিকদের কুফর আর গুনাহের সঙ্গে। বাগাভীর উদ্ধৃতিতে ইবন জুরাইজ বলেন, সুন্দর করে তোলা হয়েছে এই ধরনটাকেই: বিপদে দোয়া, স্বস্তিতে শোকর ছেড়ে দেওয়া। 'বলা হয়' বলে বাগাভী আরেকটি পাঠ যোগ করেন, যা পেছনে তাকায়: তোমাদের কাজ যেমন তোমাদের কাছে সুন্দর করে তোলা হয়েছে, তেমনি তোমাদের আগের মুসরিফদের কাছে তাদের কাজ। এ পাঠ সোজা নিয়ে যায় ১০:১৩ আয়াতে, ধ্বংস হওয়া প্রজন্মগুলোর কাছে।"
+          },
+          {
+            "en": "On each of these readings the wrong does not feel wrong to the person doing it. That is the danger in this ending, and here we are reflecting, not reporting. I was busy. It would have passed anyway. The medicine worked. Each sentence may even be true, and each can stand where a word of thanks should have been. A habit that looks fine from the inside rings no alarm, so it has to be looked for on purpose.",
+            "bn": "প্রতিটি পাঠেই একটা কথা থাকে: যে অন্যায়টা করছে, তার কাছে সেটা অন্যায় মনে হয় না। এই শেষটা বিপজ্জনক সে কারণেই। এখানে আমরা ভাবছি, কারও বক্তব্য জানাচ্ছি না। ব্যস্ত ছিলাম। এমনিতেই সেরে যেত। ওষুধে কাজ হয়েছে। প্রতিটি কথা হয়তো সত্যিও, আর প্রতিটিই দিব্যি বসে যেতে পারে সেই জায়গায়, যেখানে শোকরের একটা কথা থাকার কথা ছিল। যে অভ্যাস ভেতর থেকে ভালোই দেখায়, তা নিয়ে মনে খটকা লাগে না। তাই তাকে ইচ্ছা করে খুঁজতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Do Not Walk On",
+          "bn": "যারা থেমে দাঁড়ায়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir ends with an exception. Whoever Allah has granted guidance and right conduct is not included, he says, and he quotes 11:11: except those who are patient and do righteous deeds. Beside it he sets the saying of the Prophet ﷺ about the believer, for whom everything that happens turns to good, because he meets ease with thanks and harm with patience. Sahih Muslim (2999) records it from Suhayb (RA), and the reflection on 14:6 gives the wording. Such a person has an answer ready before the relief and after it.",
+            "bn": "ইবন কাসীর শেষ করেন এক ব্যতিক্রম দিয়ে। আল্লাহ যাকে হিদায়াত আর সঠিক পথে চলার তাওফীক দিয়েছেন, সে এর মধ্যে পড়ে না। তিনি আনেন ১১:১১ আয়াত: তবে তারা নয়, যারা ধৈর্য ধরে আর নেক আমল করে। পাশে রাখেন মুমিনকে নিয়ে নবী ﷺ-এর একটি কথা: যা-ই ঘটুক, মুমিনের জন্য তা কল্যাণ হয়ে যায়, কারণ সে স্বস্তিতে শোকর করে আর কষ্টে ধৈর্য ধরে। সহীহ মুসলিম (২৯৯৯) এটি বর্ণনা করে সুহাইব (রাঃ) থেকে, পুরো কথাটি আছে ১৪:৬ আয়াতের আলোচনায়। স্বস্তি আসার আগে হোক বা পরে, এ মানুষের কাছে দুই সময়েরই জবাব তৈরি থাকে।"
+          },
+          {
+            "en": "What might stopping look like? No commentary here brings the story of Ka'b ibn Malik (RA) to this verse, but it shows one answer. On the fiftieth morning of being shunned he heard a voice calling good news to him, and he fell down in prostration, knowing that relief had come. Al-Bukhari records it (4418), and the reflection on 9:118 tells it. The man of our verse called on Allah lying, sitting and standing. Ka'b (RA) met his relief in a fourth position, with his face on the ground.",
+            "bn": "থেমে দাঁড়ানো দেখতে কেমন হতে পারে? কা'ব ইবন মালিক (রাঃ)-এর ঘটনা এখানকার কোনো তাফসীর এ আয়াতের সঙ্গে আনে না, তবে তাতে একটা উত্তর মেলে। মানুষ তাঁর সঙ্গে কথা বন্ধ রেখেছিল। পঞ্চাশতম সকালে তিনি শুনলেন, একজন উঁচু গলায় তাঁকে সুসংবাদ দিচ্ছে। স্বস্তি এসে গেছে বুঝে তিনি সিজদায় পড়ে গেলেন। বুখারী এটি বর্ণনা করেন (৪৪১৮), ৯:১১৮ আয়াতের আলোচনায় ঘটনাটি আছে। আমাদের আয়াতের মানুষটি আল্লাহকে ডেকেছিল শুয়ে, বসে আর দাঁড়িয়ে। কা'ব (রাঃ) তাঁর স্বস্তিকে বরণ করলেন চতুর্থ এক ভঙ্গিতে, মাটিতে মুখ রেখে।"
+          },
+          {
+            "en": "So the verse leaves different work for different nights. If harm is touching you now, call from the position you are in; whoever is lying down was named first. If it has been lifted, go back to what you said then and say it again with thanks in place of the asking. Name the harm, name Him who removed it, and thank the people He sent to help. Then think of someone still awake tonight with the trouble you came through.",
+            "bn": "তাই ভিন্ন ভিন্ন রাতের জন্য আয়াতটি ভিন্ন ভিন্ন কাজ রেখে যায়। কষ্ট যদি এখন আপনাকে ছুঁয়ে থাকে, যে অবস্থায় আছেন সেখান থেকেই ডাকুন। যে শুয়ে আছে, তার কথাই তো আগে এসেছে। আর কষ্ট সরে গিয়ে থাকলে তখন যা বলেছিলেন সেখানে ফিরে যান, চাওয়ার জায়গায় শোকর বসিয়ে কথাটা আবার বলুন। কষ্টটার নাম নিন, যিনি সরালেন তাঁর নাম নিন, আর যাদের তিনি সাহায্যে পাঠিয়েছিলেন তাদেরও ধন্যবাদ দিন। তারপর ভাবুন এমন কারও কথা, যে বিপদ আপনি পেরিয়ে এসেছেন তা নিয়ে যে আজ রাতে জেগে আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "10:13": {
     "sections": [
       {

@@ -80817,6 +80817,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask honestly about Allah's signs and accept what becomes clear; no argument will carry you out of His reach, so turn to Him while turning back is open.",
     "lessonBn": "আল্লাহর নিদর্শন নিয়ে সৎভাবে প্রশ্ন করুন, আর যা পরিষ্কার হয়ে যায় তা মেনে নিন। কোনো তর্কই আপনাকে তাঁর নাগালের বাইরে নেবে না, তাই ফেরার পথ খোলা থাকতেই তাঁর দিকে ফিরুন।"
+  },
+  "10:12": {
+    "reflectionEn": "Pain finds people in every position. One cannot lift himself from the bed, another sits up because lying down hurts, another stands at a window at three in the morning. Each says the same thing: my Lord, help me. This verse knows them all, and it does not mock a word of it. What it shows next is quieter. The harm is lifted, and the man walks on. We hear no argument from him and no boast. He simply goes, as if there had been no night and no call. I know that walk. The pain stopped, work piled up, and I never went back to say thank You. If I am hurting now, I can keep calling. If I am well, I can stop and turn round.",
+    "reflectionBn": "কষ্ট মানুষকে সব অবস্থাতেই ধরে। কেউ বিছানা থেকে উঠতেই পারছে না, কেউ শুলে ব্যথা বাড়ে বলে বসে আছে, কেউ রাত তিনটায় জানালার পাশে দাঁড়িয়ে। সবার মুখে একই কথা: হে আমার রব, সাহায্য করুন। এ আয়াত তাদের সবাইকে চেনে, তাদের একটা কথাকেও বিদ্রূপ করে না। এরপর যা দেখায়, তা বড় নীরব। কষ্ট সরে গেল, আর মানুষটা হেঁটে চলে গেল। তার মুখে কোনো তর্ক শুনি না, কোনো বড়াইও না। সে শুধু চলে যায়, যেন সেই রাত আসেনি, সেই ডাকও কেউ দেয়নি। এ চলে যাওয়া আমার চেনা। ব্যথা থেমেছে, কাজের চাপ বেড়েছে, আর ফিরে গিয়ে শুকরিয়াটা জানানো হয়নি। এখন কষ্টে থাকলে আমি ডেকে যেতে পারি। আর ভালো থাকলে একটু থেমে ফিরে দাঁড়াতে পারি।",
+    "pointsEn": [
+      "Which hardship has Allah lifted from me that I have never once thanked Him for by name?",
+      "What did I say to Him on my worst night, and when did I last say anything like it?",
+      "If I am in pain now, what stops me from calling on Him exactly as I am, lying down or sitting?",
+      "Which of my habits looks so reasonable to me that I have stopped asking whether it is right?",
+      "Who do I know that is lying awake with a trouble I have already come through, and how can I help?"
+    ],
+    "pointsBn": [
+      "কোন কষ্টটা আল্লাহ আমার উপর থেকে সরিয়ে দিয়েছেন, অথচ তার নাম করে একবারও শুকরিয়া জানাইনি?",
+      "জীবনের সবচেয়ে কঠিন রাতে তাঁকে কী বলেছিলাম? তেমন কোনো কথা শেষ কবে বলেছি?",
+      "এখন কষ্টে থাকলে, শুয়ে হোক বা বসে, যেমন আছি তেমন অবস্থাতেই তাঁকে ডাকতে আমার বাধা কোথায়?",
+      "আমার কোন অভ্যাসটা আমার কাছে এতই স্বাভাবিক লাগে যে সেটা ঠিক কি না, সে প্রশ্নই আর করি না?",
+      "যে বিপদ আমি পার হয়ে এসেছি, সেই বিপদ নিয়ে আজ কে জেগে আছে? আমি তার কী কাজে আসতে পারি?"
+    ],
+    "lessonEn": "Call on Allah in pain from wherever you are, and when He lifts it, do not just walk on. Go back with thanks to the One you were calling.",
+    "lessonBn": "কষ্টে যে অবস্থায় আছেন, সেখান থেকেই আল্লাহকে ডাকুন। আর তিনি কষ্ট সরিয়ে দিলে এমনি এমনি চলে যাবেন না, যাঁকে ডাকছিলেন তাঁর কাছেই শুকরিয়া নিয়ে ফিরে আসুন।"
   }
 };
 
