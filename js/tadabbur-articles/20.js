@@ -12247,6 +12247,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:128": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Judgment Day to the Road",
+          "bn": "কিয়ামতের দৃশ্য থেকে চেনা পথে"
+        },
+        "p": [
+          {
+            "en": "A-fa-lam yahdi lahum kam ahlakna qablahum mina al-quruni yamshuna fi masakinihim: has it not guided them, how many generations We destroyed before them, in whose dwellings they walk? Then comes the verdict: in that are signs for people of understanding. The verses before it stood on the Last Day, with a man raised blind (20:125) and a punishment more severe and more lasting (20:127). In seventeen Arabic words this verse returns to the present world and to the ground under the listeners' feet.",
+            "bn": "আফালাম ইয়াহদি লাহুম কাম আহলাকনা কাবলাহুম মিনাল কুরূনি ইয়ামশূনা ফী মাসাকিনিহিম: এদের কি পথ দেখাল না, এদের আগে কত প্রজন্মকে আমি ধ্বংস করেছি, যাদের ঘরবাড়ির ভেতর দিয়ে এরা হাঁটে? এরপর আসে সিদ্ধান্ত: এতে নিদর্শন আছে বুঝমান মানুষের জন্য। আগের আয়াতগুলো ছিল কিয়ামতের ময়দানে। সেখানে একজন মানুষ অন্ধ হয়ে উঠেছে (২০:১২৫), আর এসেছে আরও কঠিন, আরও স্থায়ী শাস্তির কথা (২০:১২৭)। আরবি সতেরোটি শব্দে এ আয়াত ফিরে আসে এই দুনিয়ায়, শ্রোতাদের পায়ের তলার মাটিতে।"
+          },
+          {
+            "en": "Who are they? At-Tabari reads the verse as Allah speaking to His Prophet ﷺ about his own people, those among them who associated partners with Allah. Al-Qurtubi says the people of Makkah are meant. Al-Baghawi says the disbelievers of Makkah, and adds that the address is to Quraysh. Ibn Kathir describes them by what they did: these deniers of what you, Muhammad ﷺ, have brought them. None of the commentaries read here reports an occasion of revelation for the verse.",
+            "bn": "‘এরা’ কারা? তাবারীর পাঠে আল্লাহ তাঁর নবী ﷺ-এর সঙ্গে কথা বলছেন তাঁরই কওমকে নিয়ে, তাদের মধ্যে যারা আল্লাহর সঙ্গে শরিক করত। কুরতুবী বলেন, উদ্দেশ্য মক্কাবাসী। বাগাভী বলেন মক্কার কাফিররা, সঙ্গে যোগ করেন যে সম্বোধনটা কুরাইশের প্রতি। ইবন কাসীর তাদের চেনান কাজ দিয়ে: হে মুহাম্মাদ ﷺ, আপনি যা নিয়ে এসেছেন তা যারা মিথ্যা বলছে। এখানে দেখা কোনো তাফসীর এ আয়াত নাযিলের আলাদা কোনো উপলক্ষ জানায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made Clear, or Led Along",
+          "bn": "স্পষ্ট করা, নাকি পথে আনা"
+        },
+        "p": [
+          {
+            "en": "Yahdi is the verb of guidance, and the commentators explain it here in two slightly different ways. At-Tabari says its meaning is yubayyin, to make clear: has the great number of nations We destroyed before them not been made clear to them? Al-Baghawi uses the same word. Al-Qurtubi comes close to it: has the news of those We destroyed not become clear to them? The sister question in 7:100 receives the same gloss, and the reflection on that verse follows it there.",
+            "bn": "ইয়াহদি হলো হিদায়াতের ক্রিয়া। তাফসীরকারেরা এখানে এর ব্যাখ্যা দেন সামান্য আলাদা দুই ভাবে। তাবারী বলেন, এর অর্থ ইউবায়্যিন, অর্থাৎ স্পষ্ট করে দেওয়া: এদের আগে আমি যে এত জাতি ধ্বংস করেছি, তা কি এদের কাছে স্পষ্ট করা হয়নি? বাগাভীও একই শব্দ ব্যবহার করেন। কুরতুবী কাছাকাছি কথা বলেন: যাদের আমি ধ্বংস করেছি তাদের খবর কি এদের কাছে পরিষ্কার হয়নি? ৭:১০০ আয়াতের একই রকম প্রশ্নেও এ ব্যাখ্যা এসেছে, সেখানকার আলোচনায় তা আছে।"
+          },
+          {
+            "en": "As-Sa'di and the Muyassar stay with direction. As-Sa'di asks whether it did not guide these deniers and point them to walking the road of right conduct and keeping off the road of error and corruption. The Muyassar asks whether it did not point them to the path of good sense. In at-Tabari's longer paraphrase, what should have become clear is the evil end of what they persist in, so that they would take admonition, draw the lesson, turn back to submission, and believe in Allah and His Messenger ﷺ.",
+            "bn": "সা'দী আর মুয়াসসার পথ দেখানোর অর্থটাই ধরে রাখেন। সা'দীর প্রশ্ন: এটা কি এই অস্বীকারকারীদের সঠিক পথে চলতে শেখাল না, ভ্রষ্টতা আর ফাসাদের রাস্তা থেকে সরতে বলল না? মুয়াসসারের প্রশ্ন: এটা কি তাদের সুবুদ্ধির পথ চিনিয়ে দিল না? তাবারীর লম্বা ব্যাখ্যায় যা স্পষ্ট হওয়ার কথা ছিল, তা হলো তাদের আঁকড়ে থাকা কাজের মন্দ পরিণাম। তাহলে তারা নসিহত নিত, শিক্ষা নিত, আনুগত্যে ফিরত, আর আল্লাহ ও তাঁর রাসূল ﷺ-এর ওপর ঈমান আনত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Doing the Guiding?",
+          "bn": "পথ দেখাচ্ছে কে বা কী?"
+        },
+        "p": [
+          {
+            "en": "The sentence asks whether something guided them without plainly saying what. Al-Baghawi supplies the Qur'an. Ma'arif al-Qur'an, which treats this verse together with 20:129, allows the Qur'an or the Prophet ﷺ, and says the guidance may also be referred to Allah Himself. As-Sa'di and the Muyassar look inside the verse. For as-Sa'di the guide is what Allah brought down on the earlier deniers; for the Muyassar it is the sheer number of those destroyed. So the guide is either one who tells the history, or the history itself.",
+            "bn": "কিছু একটা তাদের পথ দেখাল কি না, বাক্যটি তা জানতে চায়, কিন্তু সেই কিছুটা কী, সোজাসুজি বলে না। বাগাভী সেখানে বসান কুরআনকে। মাআরিফুল কুরআন এ আয়াতের আলোচনা করে ২০:১২৯-এর সঙ্গে মিলিয়ে। সেখানে কুরআন বা নবী ﷺ, দুটোই হতে পারে, আবার হিদায়াতের সম্পর্ক স্বয়ং আল্লাহর সঙ্গেও হতে পারে। সা'দী আর মুয়াসসার উত্তর খোঁজেন আয়াতের ভেতরেই। সা'দীর কাছে পথপ্রদর্শক হলো আগের অস্বীকারকারীদের ওপর আল্লাহ যা নামিয়েছিলেন। মুয়াসসারের কাছে তা ধ্বংস হওয়া মানুষের বিপুল সংখ্যা। অর্থাৎ পথ দেখায় হয় ইতিহাস যিনি শোনান, নয়তো ইতিহাস নিজেই।"
+          },
+          {
+            "en": "Al-Qurtubi says openly that yahdi is difficult because of its subject: the sentence does not plainly name who or what did the guiding. He sets out the answers. The grammarians of Kufa made kam, how many, the subject, so that the great number itself should have guided them. An-Nahhas called this a mistake, since kam is a question word and nothing before it can govern it. Az-Zajjaj understood: has the matter not guided them, through Our destroying those We destroyed? A further explanation in the same entry draws the subject out of the verb: it is al-huda, guidance itself, that should have guided them.",
+            "bn": "কুরতুবী খোলাখুলি বলেন, ইয়াহদি কঠিন এর কর্তার কারণে: কে বা কী পথ দেখাল, বাক্যে তা সোজাসুজি বলা নেই। তারপর তিনি উত্তরগুলো সাজিয়ে দেন। কূফার ব্যাকরণবিদেরা কাম, মানে ‘কত’, শব্দটিকেই কর্তা ধরেছেন। তাহলে বিপুল সংখ্যাটাই তাদের পথ দেখানোর কথা। নাহহাস একে ভুল বলেছেন, কারণ কাম প্রশ্নের শব্দ, আগের কোনো শব্দ এর ওপর কাজ করতে পারে না। যাজ্জাজের কাছে অর্থটা এমন: আমি যাদের ধ্বংস করেছি, সেই ধ্বংসের ঘটনা কি এদের পথ দেখাল না? একই আলোচনায় আরেকটি ব্যাখ্যা আছে, যেখানে কর্তা বেরিয়ে আসে ক্রিয়ার ভেতর থেকেই। তা হলো আল-হুদা, হিদায়াত নিজে।"
+          },
+          {
+            "en": "None of these explanations is preferred here, and a reader who knows no Arabic grammar can still hold the main point. Each of them names something that stood before these people and could guide: the Qur'an, the Prophet ﷺ, Allah's own guidance, the number of those destroyed, or what came down on them. Whichever of them is taken, the question, as we read it, stays the same. Guidance had come within their reach. What became of it?",
+            "bn": "এসব ব্যাখ্যার কোনোটিকে এখানে অগ্রাধিকার দেওয়া হচ্ছে না। আরবি ব্যাকরণ না জানলেও পাঠক মূল কথাটা ধরতে পারেন। প্রতিটি ব্যাখ্যা এমন কিছুর নাম করে, যা এই মানুষগুলোর সামনে ছিল আর পথ দেখাতে পারত: কুরআন, নবী ﷺ, স্বয়ং আল্লাহর হিদায়াত, ধ্বংস হওয়া মানুষের সংখ্যা, কিংবা তাদের ওপর যা নেমেছিল। যেটাই ধরুন, আমাদের পাঠে প্রশ্নটা একই থাকে। হিদায়াত তাদের নাগালের মধ্যেই এসেছিল। তার কী হলো?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Answers al-Farra'",
+          "bn": "ফাররার কথায় তাবারীর জবাব"
+        },
+        "p": [
+          {
+            "en": "At-Tabari carries the question further. Al-Farra', he reports, held that kam here can only be the object of ahlakna, We destroyed, while the whole clause stands as the subject yahdi needs. Put simply, what should have guided them is then the whole fact that so many were destroyed. Al-Farra' compared it to saying, it has become clear to me whether 'Amr stood or Zayd.",
+            "bn": "প্রশ্নটা তাবারী আরও এগিয়ে নেন। তাঁর বর্ণনায় ফাররা বলতেন, এখানে কাম কেবল আহলাকনা, মানে ‘আমি ধ্বংস করেছি’, ক্রিয়ার কর্মই হতে পারে। আর গোটা বাক্যাংশটা মিলে ইয়াহদির কর্তার জায়গা পূরণ করে। সহজ কথায়, এত মানুষ যে ধ্বংস হয়েছে, সেই গোটা ঘটনাটাই তখন তাদের পথ দেখানোর কথা। ফাররা উদাহরণ দেন এমন কথার: আমর দাঁড়িয়েছে না যায়দ, তা আমার কাছে পরিষ্কার হয়েছে।"
+          },
+          {
+            "en": "At-Tabari disagrees. Kam belongs to the question words, he says, but here it is not asking anything; it stands where a noun would stand, and it is the subject of yahdi. The sense is then: has the great number of generations We destroyed not made it clear to them, or, have the perished generations not guided them? He calls this the most evident view and the soundest in meaning, yet grants that al-Farra's has some basis, though a remote one. That verdict is his, not ours. The reflection on 36:31 follows a similar debate over the same small word.",
+            "bn": "তাবারী একমত নন। তাঁর কথা হলো, কাম প্রশ্নের শব্দগুলোর একটি বটে, তবে এখানে সে কিছু জিজ্ঞেস করছে না। সে বসেছে বিশেষ্যের জায়গায়, আর সে-ই ইয়াহদির কর্তা। তখন অর্থ দাঁড়ায়: আমি যে এত প্রজন্ম ধ্বংস করেছি, সেই সংখ্যাই কি এদের কাছে বিষয়টা স্পষ্ট করল না? কিংবা, ধ্বংস হওয়া প্রজন্মগুলো কি এদের পথ দেখাল না? একে তিনি সবচেয়ে প্রকাশ্য মত আর অর্থের দিক থেকে সবচেয়ে সঠিক বলেন। তবু মানেন যে ফাররার মতেরও একটা ভিত্তি আছে, যদিও তা দূরের। এ রায় তাঁর, আমাদের নয়। এই ছোট্ট শব্দটি নিয়ে কাছাকাছি এক বিতর্ক আছে ৩৬:৩১-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Trading Past Empty Houses",
+          "bn": "খালি ঘরের পাশ দিয়ে বাণিজ্য"
+        },
+        "p": [
+          {
+            "en": "Yamshuna fi masakinihim: they walk in their dwellings. At-Tabari, with a report from Qatada, gives the setting: Quraysh used to trade with ash-Sham, and on the way they passed the dwellings of 'Ad and Thamud and others like them, and saw the traces of what Allah had brought upon them. Al-Baghawi also names the journeys to ash-Sham, and lists the homes of the people of al-Hijr, Thamud and the towns of Lut (AS). As-Sa'di mentions the peoples of Hud, Salih and Lut (AS).",
+            "bn": "ইয়ামশূনা ফী মাসাকিনিহিম: তারা হাঁটে ওদের ঘরবাড়ির ভেতর দিয়ে। কাতাদার একটি বর্ণনার সঙ্গে তাবারী পটভূমিটা জানান। কুরাইশ শামের সঙ্গে ব্যবসা করত। যাওয়ার পথে পড়ত আদ, সামূদ আর তাদের মতো জাতিগুলোর বসতি, আর আল্লাহ তাদের ওপর যা নামিয়েছিলেন তার চিহ্ন তারা দেখত। বাগাভীও শামের সফরের কথা বলেন, আর নাম করেন হিজরবাসী, সামূদ আর লূত (আঃ)-এর জনপদগুলোর। সা'দী বলেন হূদ, সালিহ ও লূত (আঃ)-এর কওমের কথা।"
+          },
+          {
+            "en": "Al-Qurtubi's wording is plain and close to ordinary life: this happens when they travel and go out trading, in search of a living, and see the lands of past nations standing empty. The sign did not require a special journey; it lay on the way to work. Ibn Kathir describes those homes as deserted, left behind by people of whom no one remains. Ma'arif al-Qur'an pictures it differently and speaks of houses and lands now occupied by the people of Makkah. Travellers or occupants, they move through what others lost.",
+            "bn": "কুরতুবীর ভাষা সাদামাটা, রোজকার জীবনের কাছাকাছি। এটা ঘটে যখন তারা সফর করে, রুজির খোঁজে ব্যবসায় বের হয়, আর দেখে আগের জাতিগুলোর এলাকা খাঁ খাঁ করছে। নিদর্শন দেখতে আলাদা সফর লাগেনি, তা ছিল কাজে যাওয়ার পথেই। ইবন কাসীর সেই ঘরগুলোকে বলেন জনশূন্য, এমন লোকদের ফেলে যাওয়া যাদের কেউ আর বেঁচে নেই। মাআরিফুল কুরআনের ছবিটা আলাদা, সেখানে মক্কাবাসী এখন ওই ঘর আর জমির দখলে আছে। পথিক হোক বা বাসিন্দা, তারা চলাফেরা করে অন্যের হারানো জিনিসের ভেতর দিয়ে।"
+          },
+          {
+            "en": "These commentaries attach no hadith to the verse. A narration in al-Bukhari, not spoken about it, shows another way of passing such a place. He records from 'Abdullah ibn 'Umar (RA), at 3380 and 3381, that the Prophet ﷺ told people not to enter the dwellings of those who had wronged themselves unless they were weeping, for fear of meeting what those people met. The first report places this at al-Hijr, and the reflection on 11:67 gives its wording.",
+            "bn": "এসব তাফসীরের কোনোটিই আয়াতটির সঙ্গে হাদীস জুড়ে দেয়নি। তবে বুখারীতে একটি বর্ণনা আছে, যা এ আয়াত নিয়ে বলা নয়, কিন্তু এমন জায়গা পার হওয়ার আরেক রকম আদব দেখায়। আবদুল্লাহ ইবন উমর (রাঃ) থেকে বুখারী ৩৩৮০ ও ৩৩৮১ নম্বরে এনেছেন, যারা নিজেদের ওপর যুলম করেছিল তাদের বসতিতে কান্নারত অবস্থায় ছাড়া ঢুকতে নবী ﷺ মানুষকে নিষেধ করেছেন, পাছে ওদের যা হয়েছিল এদেরও তা হয়। প্রথম বর্ণনাটিতে ঘটনাস্থল হিজর, আর সেটির ভাষ্য আছে ১১:৬৭-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better, Exempt, or Many?",
+          "bn": "শ্রেষ্ঠ, দায়মুক্ত, নাকি দলে ভারী?"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di counts how much these people already had. They know the stories of those nations, they hand on the tales told about them, and they see their dwellings with their own eyes. Memory, talk and sight all pointed the same way. Then he puts the question the verse leads to: what makes these people safe from being overtaken by what overtook those? Al-Qurtubi asks it as a matter of fear: are they not afraid that the like of what came upon the disbelievers before them will come upon them?",
+            "bn": "এই মানুষগুলোর হাতে কতখানি জিনিস আগে থেকেই ছিল, সা'দী তার হিসাব দেন। ওই জাতিগুলোর কাহিনি তাদের জানা। তাদের নিয়ে গল্প এরা মুখে মুখে চালিয়ে যায়। আর তাদের ঘরবাড়ি নিজের চোখে দেখে। স্মৃতি, গল্প আর চোখের দেখা, সবই এক দিকে আঙুল তুলছিল। তারপর তিনি তোলেন সেই প্রশ্ন, যেদিকে আয়াত নিয়ে যায়: ওদের যা পেয়ে বসেছিল, এদের তা পাবে না, এ নিশ্চয়তা এরা পেল কোথায়? কুরতুবী একই কথা তোলেন ভয়ের দিক থেকে: আগের কাফিরদের ওপর যা নেমেছিল, তেমন কিছু নিজেদের ওপর নামার ভয় কি এদের নেই?"
+          },
+          {
+            "en": "To answer, as-Sa'di quotes 54:43 and 54:44. Are your disbelievers better than those? Or do you hold an exemption in the scriptures? Or do they say that they are a united band, sure to prevail? He closes each door in turn: no goodness of theirs holds the punishment off, no written covenant with Allah covers them, and their numbers will not protect them. What did hold it back is told in the next verse: a word that had already gone out from their Lord, and a named term. The reflection on 20:129 explains both.",
+            "bn": "জবাবে সা'দী ৫৪:৪৩ ও ৫৪:৪৪ উদ্ধৃত করেন। তোমাদের কাফিররা কি ওদের চেয়ে ভালো? নাকি আসমানী কিতাবে তোমাদের দায়মুক্তি লেখা আছে? নাকি তারা বলে, আমরা জোট বাঁধা দল, জয় আমাদেরই? একে একে তিনি সব দরজা বন্ধ করেন। এদের এমন কোনো ভালো গুণ নেই যা শাস্তি ঠেকাবে। আল্লাহর সঙ্গে লিখিত কোনো চুক্তিও নেই। দল ভারী হলেও তা বাঁচাবে না। তাহলে শাস্তি ঠেকিয়ে রেখেছিল কী? পরের আয়াত তা বলে: রবের আগে থেকে দেওয়া একটি কথা, আর একটি নির্ধারিত মেয়াদ। দুটোরই ব্যাখ্যা আছে ২০:১২৯-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Open Eyes Were Not Enough",
+          "bn": "চোখ খোলা থাকাই যথেষ্ট ছিল না"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains the verse with two others. The first is 22:46, which asks whether they have not travelled through the land, so as to have hearts to reason with and ears to hear with, and then says that it is not the eyes that go blind but the hearts within the breasts. The people of our verse did travel, and their eyes worked well enough to find the road and the market. The faculty that failed them lay deeper in.",
+            "bn": "ইবন কাসীর আয়াতটি বোঝান আরও দুটি আয়াত দিয়ে। প্রথমটি ২২:৪৬। সেখানে প্রশ্ন, তারা কি যমীনে সফর করেনি, যাতে তাদের এমন অন্তর হতো যা দিয়ে বোঝে, এমন কান হতো যা দিয়ে শোনে? তারপর আসে কথাটা: চোখ তো অন্ধ হয় না, অন্ধ হয় বুকের ভেতরের অন্তর। আমাদের আয়াতের মানুষগুলো সফর করেছিল। পথ আর বাজার খুঁজে নেওয়ার মতো চোখও তাদের ছিল। যা কাজ করেনি, তা ছিল আরও ভেতরে।"
+          },
+          {
+            "en": "The second is 32:26, which asks almost the same question in almost the same words, and ends: then do they not hear? One verse closes on hearing, the other on understanding. There is also an echo nearer by, though the commentaries read here do not draw it, so take it as our own reading. In 20:125 a man raised blind protests that he used to see, and in 20:126 he is told that the signs came to him and he forgot them. He had sight too.",
+            "bn": "দ্বিতীয়টি ৩২:২৬। প্রায় একই শব্দে প্রায় একই প্রশ্ন, আর শেষটা এমন: তবু কি তারা শোনে না? এক আয়াত থামে শোনায়, অন্যটি থামে বোঝায়। আরও কাছে একটা প্রতিধ্বনি আছে। এখানে দেখা তাফসীরগুলো তা টানেনি, তাই একে আমাদের নিজেদের পাঠ বলেই ধরুন। ২০:১২৫-এ অন্ধ হয়ে ওঠা মানুষটি আপত্তি করে, আমি তো দেখতে পেতাম। ২০:১২৬-এ তাকে বলা হয়, নিদর্শন তোমার কাছে এসেছিল, তুমি তা ভুলে গিয়েছিলে। চোখ তো তারও ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Signs Reach",
+          "bn": "নিদর্শন যাদের কাছে পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes dhalika, that, as what these people see with their own eyes of the traces left by the nations who denied their messengers, and glosses the signs as proofs, lessons and admonitions. Uli an-nuha he explains as people of sense and intellect, those whom mind, understanding and religion forbid from falling into what harms them. He also passes on two early glosses on this verse: from Ibn 'Abbas (RA), at-tuqa, mindfulness of Allah, and from Qatada, people of wara', careful scruple. Al-Baghawi has simply people of intellect.",
+            "bn": "যালিকা, মানে ‘এতে’, বলতে তাবারী বোঝেন রাসূলদের মিথ্যা বলা জাতিগুলোর রেখে যাওয়া চিহ্ন, যা এরা নিজের চোখে দেখে। নিদর্শনের অর্থ করেন প্রমাণ, শিক্ষা আর নসিহত। উলিন নুহা তাঁর ব্যাখ্যায় সুবুদ্ধি আর আকলের মানুষ, যাদের বুদ্ধি, বুঝ আর দ্বীন ক্ষতিকর কাজে পড়তে নিষেধ করে। এ আয়াতেই তিনি আরও দুটি প্রাচীন ব্যাখ্যা পৌঁছে দেন। ইবন আব্বাস (রাঃ) থেকে: তাকওয়া। কাতাদা থেকে: ওয়ারা-ওয়ালা মানুষ, যারা সাবধানে বেছে চলে। বাগাভী শুধু বলেন, আকলওয়ালা মানুষ।"
+          },
+          {
+            "en": "As-Sa'di calls the destruction of past generations for their sins one of the causes of guidance, since it is among the signs that the messengers told the truth. But not everyone benefits from signs, he adds. Those who do are people of sound intellect and upright nature, whose minds rebuke them away from what does not befit them. The reflection on 20:54 explains the word nuha itself. As we read these glosses, the weight falls on what holds a person back from harm, not on quickness of mind. They belittle no one who finds thinking hard or who lives with an illness of the mind.",
+            "bn": "গুনাহের কারণে আগের প্রজন্মগুলোর ধ্বংসকে সা'দী বলেন হিদায়াতের একটা কারণ, কেননা রাসূলরা যে সত্য বলেছিলেন, এ তার নিদর্শনগুলোর একটি। তবে সবাই নিদর্শন থেকে উপকার পায় না, তিনি যোগ করেন। পায় তারা, যাদের আকল সুস্থ, স্বভাব সোজা, আর যাদের বুদ্ধি বেমানান কাজ দেখলে তাদের ধমক দিয়ে ফেরায়। নুহা শব্দটির ব্যাখ্যা আছে ২০:৫৪-এর আলোচনায়। আমাদের পাঠে এসব ব্যাখ্যার জোর পড়ে সেই জিনিসে, যা মানুষকে ক্ষতি থেকে ফিরিয়ে রাখে, চটপটে বুদ্ধিতে নয়। যার ভাবতে কষ্ট হয়, কিংবা যিনি মনের অসুখ নিয়ে বাঁচেন, তাঁদের কাউকে এতে ছোট করা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Judge No One, Change Something",
+          "bn": "কারও বিচার নয়, নিজেকে বদলানো"
+        },
+        "p": [
+          {
+            "en": "The verse describes earlier peoples who denied their messengers, and listeners in Makkah who were denying theirs. It licenses nothing against any living person or community. It gives no one the right to look at a flooded town, a bombed street, a sickbed or a family in ruin, now or in the past, and announce that Allah has punished them. The signs are for whoever walks past, and the question is put to that person.",
+            "bn": "আয়াতটি বর্ণনা দেয় আগের সেই জাতিগুলোর, যারা তাদের রাসূলদের মিথ্যা বলেছিল, আর মক্কার সেই শ্রোতাদের, যারা তখন নিজেদের রাসূলকে মিথ্যা বলছিল। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার বা বলার অনুমতি এতে নেই। বন্যায় ডোবা শহর, বোমায় গুঁড়িয়ে যাওয়া রাস্তা, রোগীর বিছানা বা ভেঙে পড়া পরিবার দেখে, আজকের হোক বা অতীতের, ‘আল্লাহ এদের শাস্তি দিয়েছেন’ ঘোষণা করার অধিকারও কেউ পায় না। নিদর্শন তার জন্য, যে পাশ দিয়ে হেঁটে যায়। প্রশ্নটাও তাকেই করা।"
+          },
+          {
+            "en": "As-Sa'di's three channels are a fair test for a reader. I know the story of someone whose temper emptied a house. I have told it to others, perhaps more than once. I have seen the house. Knowing, telling and seeing are all complete, and my own temper may be exactly where it was. The verse asks whether I have been guided, and a practical answer would be one thing done differently today: an apology sent, a debt written down, a door to an old sin shut.",
+            "bn": "সা'দীর বলা তিনটি জিনিস দিয়ে পাঠক নিজেকে যাচাই করতে পারেন। কারও রাগ একটা সংসার খালি করে দিয়েছে, সে কাহিনি আমার জানা। অন্যদের শুনিয়েছি, হয়তো একাধিকবার। ঘরটাও নিজের চোখে দেখা। জানা, বলা, দেখা, তিনটিই পুরো হয়েছে, অথচ আমার নিজের রাগ হয়তো যেখানে ছিল সেখানেই আছে। আয়াত জানতে চায়, আমি পথের দিশা পেলাম কি না। এর কাজের জবাব হতে পারে আজই একটা কিছু অন্যভাবে করা: একবার মাফ চাওয়া, একটা দেনা লিখে রাখা, পুরোনো কোনো গুনাহের দরজা বন্ধ করা।"
+          },
+          {
+            "en": "There is hope, as we read it, in the form of the sentence. It is a question about people who were still alive and still walking, and at-Tabari's paraphrase says what the sight was meant to produce: that they take the lesson, turn back and believe. The generations in the verse can no longer do that. Whoever hears it today can. The ruins are mentioned so that someone passing them will arrive at a different end.",
+            "bn": "আমাদের পাঠে বাক্যের গড়নেই আশা আছে। প্রশ্নটা এমন মানুষদের নিয়ে, যারা তখনো বেঁচে, তখনো হেঁটে চলেছে। ওই দৃশ্য দেখে কী হওয়ার কথা ছিল, তাবারীর ব্যাখ্যায় তা আছে: তারা শিক্ষা নেবে, ফিরে আসবে, ঈমান আনবে। আয়াতের সেই বিগত প্রজন্মগুলোর হাতে এ সুযোগ আর নেই। আজ যে শুনছে, তার আছে। ধ্বংসস্তূপের কথা তোলা হয়েছে এজন্যই, যেন পাশ দিয়ে যাওয়া মানুষটির শেষ গন্তব্য অন্যরকম হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "20:129": {
     "sections": [
       {

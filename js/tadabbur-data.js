@@ -81397,6 +81397,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not mistake Allah's delay for His approval. Use the time as the gift it is: take back what you said in His name without knowledge, and thank Him for what He made lawful.",
     "lessonBn": "আল্লাহ সময় দিচ্ছেন মানেই তিনি সন্তুষ্ট, এমন ভাববেন না। সময়টা তাঁর দান। না জেনে তাঁর নামে যা বলেছেন তা ফিরিয়ে নিন, আর তিনি যা হালাল করেছেন তার জন্য শোকর করুন।"
+  },
+  "20:128": {
+    "reflectionEn": "They had business to attend to, and the road ran through other people's silence: doorways with nobody behind them, rooms where families once argued and ate. They knew the stories and could tell them well. Then a verse asks: has it not guided them? It does not say they were ignorant. It says they were walking there, and that in such places there are signs for people of understanding. I have my own such roads. I have seen what pride did to one family and what a hidden habit did to a friend, and I can describe both in detail. The verse is not asking me to judge them. It asks what changed in me after I had seen.",
+    "reflectionBn": "তাদের কাজের তাড়া ছিল, আর পথটা গেছে অন্যদের নীরবতার ভেতর দিয়ে। দরজা আছে, ওপাশে কেউ নেই। যে ঘরে একদিন খাওয়াদাওয়া হতো, মান-অভিমান হতো, সে ঘর ফাঁকা। কাহিনিগুলো তাদের জানা ছিল, সুন্দর করে শোনাতেও পারত। এমন সময় একটি আয়াত জানতে চায়, তারা কি তবু পথের দিশা পেল না? আয়াত বলছে না যে তারা জানত না। বলছে, তারা সেখান দিয়েই হাঁটে, আর বুঝমান মানুষের জন্য এমন জায়গায় নিদর্শন আছে। আমারও এমন পথ আছে। অহংকার একটা পরিবারের কী করেছে, লুকানো অভ্যাস এক বন্ধুকে কোথায় নামিয়েছে, সব আমার দেখা। খুঁটিনাটিসহ বলতেও পারি। তাদের বিচার করতে আয়াত আমাকে ডাকেনি। জানতে চেয়েছে, দেখার পর আমার নিজের মধ্যে কী বদলাল।",
+    "pointsEn": [
+      "Whose downfall have I watched from close by, and what did I do differently the week after?",
+      "Which warning do I tell well as a story but have never applied to myself?",
+      "What do I pass on my way to work so often that I no longer see it?",
+      "When I think that could never happen to me, what exactly am I relying on?",
+      "What has my own understanding already told me to stop, and what am I waiting for?"
+    ],
+    "pointsBn": [
+      "খুব কাছ থেকে কার পতন দেখেছি? তার পরের সপ্তাহে আমি কোন কাজটা অন্যভাবে করেছি?",
+      "কোন সতর্কবার্তা আমি গল্প হিসেবে দারুণ শোনাই, অথচ নিজের বেলায় কখনো মিলিয়ে দেখিনি?",
+      "কাজে যাওয়ার পথে এমন কী পড়ে, যা রোজ দেখতে দেখতে এখন আর চোখেই লাগে না?",
+      "‘আমার বেলায় এমন হবে না’ ভাবার সময় আমি আসলে কিসের ওপর ভরসা করি?",
+      "আমার নিজের বিবেচনাই আমাকে কোন কাজ থামাতে বলে দিয়েছে? তাহলে আর কিসের অপেক্ষা?"
+    ],
+    "lessonEn": "Let what happened to others reach your own conduct: when you pass the remains of a life gone wrong, judge no one, and change one thing in yourself while you can.",
+    "lessonBn": "অন্যের পরিণতি থেকে নিজের চলাফেরার শিক্ষা নিন। কারও ভেঙে পড়া জীবনের পাশ দিয়ে গেলে তার বিচার করবেন না, সময় থাকতে নিজের একটা কিছু শুধরে নিন।"
   }
 };
 
