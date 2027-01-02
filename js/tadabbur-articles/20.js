@@ -13163,6 +13163,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:134": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Plea They Never Made",
+          "bn": "যে আরজি তাদের জানাতে হয়নি"
+        },
+        "p": [
+          {
+            "en": "Wa-law anna ahlaknahum bi-'adhabin min qablihi la-qalu rabbana lawla arsalta ilayna rasulan fa-nattabi'a ayatika min qabli an nadhilla wa-nakhza: and had We destroyed them with a punishment before him, or before it, they would have said, our Lord, why did You not send us a messenger, so that we could follow Your signs before we were humiliated and disgraced? The verse has nineteen Arabic words, and all of them hang on the first, law, had it been so. It was not so with them, and they never had to make the plea, yet Allah lets us hear it.",
+            "bn": "ওয়ালাও আন্না আহলাকনাহুম বিআযাবিম মিন কাবলিহী লাকালূ রাব্বানা লাওলা আরসালতা ইলাইনা রাসূলান ফানাত্তাবিআ আয়াতিকা মিন কাবলি আন নাযিল্লা ওয়া নাখযা: তাঁর আগে, কিংবা এর আগে, আমি যদি তাদের কোনো শাস্তি দিয়ে ধ্বংস করে দিতাম, তারা বলত, হে আমাদের রব, আপনি আমাদের কাছে একজন রাসূল পাঠালেন না কেন? তাহলে তো লাঞ্ছিত ও অপমানিত হওয়ার আগেই আমরা আপনার নিদর্শন মেনে চলতাম। উনিশটি আরবি শব্দের সবকটি ঝুলে আছে শুরুর 'লাও' শব্দে, মানে 'যদি এমন হতো'। তাদের বেলায় এমন হয়নি, আরজিটাও জানাতে হয়নি। তবু আল্লাহ আমাদের তা শোনান।"
+          },
+          {
+            "en": "In 20:133 the deniers ask why no sign is brought to them, and are pointed to the clear proof they already have. Tantawi's al-Wasit and al-Alusi both take this verse as a fresh sentence that confirms that reply. Ibn 'Ashur prefers to tie it to the question in 20:133, and hears the argument climb a step. Even if, for argument's sake, the proof they had were not counted a sign, a messenger had still come to wake their minds to what was wrong in their worship, and that leaves the excuse without a base.",
+            "bn": "২০:১৩৩ আয়াতে অস্বীকারকারীরা জানতে চায়, তাদের কাছে কোনো নিদর্শন আনা হয় না কেন। জবাবে দেখিয়ে দেওয়া হয় সেই স্পষ্ট প্রমাণ, যা তাদের হাতেই আছে। তানতাবীর আল-ওয়াসীত ও আলূসী দুজায়গাতেই এ আয়াতকে ধরা হয়েছে নতুন বাক্য হিসেবে, যা ওই জবাবকে আরও পাকা করে। ইবন আশূর একে ২০:১৩৩-এর প্রশ্নের সঙ্গে জুড়তে চান। তাঁর কানে যুক্তিটা এখানে এক ধাপ উপরে ওঠে। তর্কের খাতিরে ধরা যাক, যে প্রমাণ তাদের কাছে এসেছে তা নিদর্শন নয়। তবু একজন রাসূল তো এসেছেন, তাদের ইবাদতের গলদ কোথায় তা নিয়ে তাদের বিবেক জাগিয়েছেন। ওজরের ভিত সেখানেই সরে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Him, or Before It",
+          "bn": "কার আগে, কীসের আগে"
+        },
+        "p": [
+          {
+            "en": "Min qablihi ends in a small pronoun, and the commentators ask what it stands for. At-Tabari gives two things together: before We send this Qur'an down to them, and before We send a caller who calls them to what We have made binding on them. Al-Qurtubi says before the sending of Muhammad ﷺ and the descent of the Qur'an. Al-Baghawi and the Muyassar also name messenger and Book in one breath. So does Ibn Kathir: this noble Messenger and this mighty Book. None of these five makes the reader pick one.",
+            "bn": "মিন কাবলিহী কথাটার শেষে ছোট্ট একটা সর্বনাম। তাফসীরকারেরা জিজ্ঞেস করেন, এটা কার বদলে বসেছে? তাবারী দুটি জিনিস একসঙ্গে বলেন: তাদের উপর এ কুরআন নাযিল করার আগে, আর আমি যা ফরয করেছি তার দিকে ডাকবেন এমন একজন আহ্বানকারী পাঠানোর আগে। কুরতুবীর কথায়, মুহাম্মাদ ﷺ-কে পাঠানো ও কুরআন নাযিলের আগে। বাগাভী ও মুয়াসসারও রাসূল আর কিতাবের কথা একসঙ্গেই বলেন। ইবন কাসীরও তা-ই করেন: এই সম্মানিত রাসূল, আর এই মহান কিতাব। এ পাঁচ তাফসীরের কোনোটিই পাঠককে একটা বেছে নিতে বলে না।"
+          },
+          {
+            "en": "Others separate the possibilities, and they do not agree. Abu Hayyan, as al-Alusi reports him, takes the pronoun back to the Messenger, because the word messenger follows in the same verse. Al-Alusi refers it to the bayyina, the clear proof of 20:133, or else to the coming of that proof. Ibn 'Ashur lists three possibilities: the Qur'an, the Messenger as himself a clear proof, or the coming of the proof. Ar-Razi allows two: before he was sent, or before the clear proofs he showed. The question stays open here.",
+            "bn": "অন্যরা সম্ভাবনাগুলো আলাদা করে দেখেন, আর সেখানে মত মেলে না। আলূসীর উদ্ধৃতিতে আবু হাইয়ান সর্বনামটি ফেরান রাসূলের দিকে, কারণ একই আয়াতে একটু পরেই রাসূল শব্দটি আছে। আলূসী নিজে ফেরান ২০:১৩৩-এর বায়্যিনা বা স্পষ্ট প্রমাণের দিকে, নয়তো সে প্রমাণ আসার দিকে। ইবন আশূর তিনটি সম্ভাবনা রাখেন: কুরআন, অথবা রাসূল নিজেই যেহেতু এক স্পষ্ট প্রমাণ, অথবা সে প্রমাণের আগমন। রাযী রাখেন দুটি: তাঁকে পাঠানোর আগে, কিংবা তিনি যেসব স্পষ্ট প্রমাণ দেখিয়েছেন তার আগে। প্রশ্নটা এখানে খোলাই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Do the Destroyed Speak?",
+          "bn": "যারা ধ্বংস হলো, তারা বলে কীভাবে"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi stops at a question that is easy to pass over. The verse says: had We destroyed them, they would have said. But someone who has been destroyed can say nothing. His answer is that they would have been entitled to say it on the Day of Resurrection, and he finds support in the closing words, before we were humiliated and disgraced, which in his view suit only the punishment of the Hereafter. At-Tabari, al-Qurtubi, al-Baghawi and al-Alusi name that Day too.",
+            "bn": "সহজে চোখ এড়িয়ে যায় এমন এক প্রশ্নে রাযী থামেন। আয়াত বলছে, আমি তাদের ধ্বংস করলে তারা বলত। কিন্তু যে ধ্বংস হয়ে গেছে, সে তো কিছু বলতে পারে না! তাঁর জবাব: অর্থ হলো, কিয়ামতের দিন এ কথা বলার অধিকার তাদের থাকত। সমর্থন খুঁজে পান আয়াতের শেষ কথায়, 'লাঞ্ছিত ও অপমানিত হওয়ার আগে'। তাঁর মতে এ কথা কেবল আখিরাতের শাস্তির সঙ্গেই মানায়। তাবারী, কুরতুবী, বাগাভী ও আলূসীও সেদিনের কথাই বলেন।"
+          },
+          {
+            "en": "So the verse spans two times. The destruction would have happened here; al-Wasit and al-Alusi describe it as a punishment that uproots a people altogether. The words would have been spoken there. Ibn 'Ashur links them: to be destroyed by a punishment in this world entails, he says, being punished in the next. He is explaining the people this verse supposes, and a punishment Allah Himself would have sent in judgement. It gives nobody a reason to look at those who died in a flood, a fire or a war and guess how they stand with their Lord.",
+            "bn": "আয়াতটি তাই দুই সময়কে এক করে। ধ্বংসটা হতো এখানে, দুনিয়ায়। আল-ওয়াসীত ও আলূসীর ভাষায় তা এমন শাস্তি, যা একটা জাতিকে সমূলে উপড়ে ফেলে। আর কথাটা বলা হতো ওখানে, আখিরাতে। মাঝের ধাপটা বুঝিয়ে দেন ইবন আশূর: দুনিয়ার শাস্তিতে ধ্বংস হওয়া মানে আখিরাতেও শাস্তি পাওয়া। তিনি ব্যাখ্যা করছেন এ আয়াতে ধরে নেওয়া সেই লোকদের কথা, আর এমন শাস্তির কথা যা আল্লাহ নিজে বিচার হিসেবে পাঠাতেন। বন্যা, আগুন বা যুদ্ধে যাঁরা মারা গেছেন, রবের কাছে তাঁদের অবস্থান কী, তা আন্দাজ করার কোনো সুযোগ এতে কারও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Why Not Out of Time",
+          "bn": "সময় ফুরোনোর পরের 'কেন নয়'"
+        },
+        "p": [
+          {
+            "en": "Lawla arsalta: at-Tabari, al-Qurtubi, al-Baghawi and the Muyassar all gloss lawla as halla, why not. Ibn 'Ashur calls it a particle of urging, used here to reproach or to argue, because the time for sending has already gone by. The same particle opened the complaint of 20:133, why does he not bring us a sign. There it presses for something now; here it mourns something past. Setting the two side by side is this reflection's own step. Given a messenger, they asked for something else. Had he not come, they would have asked for the very thing they had been given.",
+            "bn": "লাওলা আরসালতা: তাবারী, কুরতুবী, বাগাভী ও মুয়াসসার সবাই লাওলা-র অর্থ করেন হাল্লা, মানে 'কেন নয়'। ইবন আশূর বলেন, এটি তাগিদ দেওয়ার শব্দ। তবে এখানে তা অনুযোগ বা যুক্তি দেখানোর কাজে লেগেছে, কারণ রাসূল পাঠানোর সময় ততক্ষণে পেরিয়ে গেছে। ২০:১৩৩-এর অভিযোগও শুরু হয়েছিল এ শব্দ দিয়ে: তিনি আমাদের কাছে কোনো নিদর্শন আনেন না কেন। সেখানে তাগাদা এখনকার জিনিসের, এখানে আফসোস হারানো সময়ের। দুটিকে পাশাপাশি রাখা এ আলোচনার নিজের কাজ। রাসূল পেয়ে তারা চাইল অন্য কিছু। রাসূল না পেলে চাইত ঠিক সেটাই, যা তাদের দেওয়া হয়েছে।"
+          },
+          {
+            "en": "And what would they have done with a messenger? Fa-nattabi'a ayatika: so that we could follow Your signs. At-Tabari explains the signs as Your argument and Your proofs, and what You send down to him of Your command and Your prohibition. Al-Qurtubi says they mean what Muhammad ﷺ brought. In the Muyassar the promise is fuller: we would believe him, and follow Your verses and Your law. It is a large promise, made when it can no longer be tested. Nearly the same plea stands in 28:47, where its grammar is explained.",
+            "bn": "রাসূল পেলে তারা কী করত? ফানাত্তাবিআ আয়াতিকা: তাহলে আমরা আপনার নিদর্শন মেনে চলতাম। তাবারীর ব্যাখ্যায় নিদর্শন মানে আপনার যুক্তি ও দলীল, আর আপনি তাঁর উপর যে আদেশ-নিষেধ নাযিল করেন। কুরতুবী বলেন, মুহাম্মাদ ﷺ যা নিয়ে এসেছেন তা-ই। মুয়াসসারে প্রতিশ্রুতিটা আরও ভরাট: আমরা তাঁকে সত্য বলে মানতাম, আপনার আয়াত ও শরীয়ত মেনে চলতাম। প্রতিশ্রুতি বড়, কিন্তু দেওয়া হচ্ছে এমন সময়ে, যখন আর তা পরখ করার উপায় নেই। প্রায় একই আরজি আছে ২৮:৪৭ আয়াতে। এর ব্যাকরণ কীভাবে কাজ করে, তা সেখানকার আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Words for Shame",
+          "bn": "যিল্লত আর খিযয়"
+        },
+        "p": [
+          {
+            "en": "Min qabli an nadhilla wa-nakhza: before we were humiliated and disgraced. Ibn 'Ashur separates the two. Dhull is hawan, lowliness, and khizy is iftidah, being exposed. The first comes with the punishment, he says, and the second with being gathered among the guilty, and he quotes the prayer of Ibrahim (AS) in 26:87: do not disgrace me on the Day they are raised. At-Tabari gives both words one cause: humiliated by Your punishing us, and disgraced by it.",
+            "bn": "মিন কাবলি আন নাযিল্লা ওয়া নাখযা: আমরা লাঞ্ছিত ও অপমানিত হওয়ার আগে। ইবন আশূর শব্দদুটি আলাদা করেন। যুল্ল হলো হাওয়ান, মানে হীন হয়ে যাওয়া। খিযয় হলো ইফতিদাহ, মানে সবার সামনে উন্মোচিত হওয়া। তাঁর মতে প্রথমটা আসে শাস্তির সঙ্গে, দ্বিতীয়টা অপরাধীদের সঙ্গে একত্র হওয়ায়। সঙ্গে আনেন ২৬:৮৭ আয়াতে ইবরাহীম (আঃ)-এর দোয়া: যেদিন সবাইকে ওঠানো হবে, সেদিন আমাকে অপমানিত করবেন না। তাবারী দুটির কারণ দেখান একটাই: আপনার শাস্তিতে লাঞ্ছিত হওয়া, আর তাতেই অপমানিত হওয়া।"
+          },
+          {
+            "en": "When does each of them fall? Here the sources part. Al-Qurtubi first gives a view from Ibn 'Abbas (RA), without a chain: humiliated in the punishment, and disgraced in Hell. Then, under the words it is said, he gives another: humiliated in this world by the punishment, and disgraced in the Hereafter by its punishment. Al-Alusi explains the words along that second line. Al-Wasit places both in the Hereafter, as Abu Hayyan does in al-Alusi's report, and ar-Razi thinks the phrase suits nothing else. What they share is the fear itself, of being brought low and of being seen so.",
+            "bn": "কোনটা কখন ঘটবে? এখানে তাফসীরের পথ আলাদা হয়ে যায়। কুরতুবী প্রথমে ইবন আব্বাস (রাঃ)-এর একটি মত আনেন, সনদ ছাড়া: শাস্তির মধ্যে লাঞ্ছিত হওয়া, আর জাহান্নামে অপমানিত হওয়া। তারপর 'বলা হয়' কথাটি দিয়ে আনেন আরেকটি: দুনিয়ায় শাস্তি পেয়ে লাঞ্ছিত হওয়া, আর আখিরাতে সেখানকার শাস্তিতে অপমানিত হওয়া। আলূসীর নিজের ব্যাখ্যা এ দ্বিতীয় ধারার। আল-ওয়াসীত দুটিকেই আখিরাতে রাখে। আলূসী জানান, আবু হাইয়ানের মতও তা-ই। রাযীও মনে করেন, কথাটা অন্য কিছুর সঙ্গে মানায় না। সবগুলো মতে ভয়টা একই: নিচে নেমে যাওয়ার ভয়, আর সে অবস্থায় সবার চোখে পড়ার ভয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Died Between Prophets",
+          "bn": "দুই নবীর মাঝে যাদের মৃত্যু"
+        },
+        "p": [
+          {
+            "en": "At-Tabari closes with a report. His chain runs through 'Atiyya al-'Awfi to Abu Sa'id al-Khudri (RA) and then to the Prophet ﷺ, and its subject is people who will put their case to Allah on that Day, among them someone who died in an interval between prophets. It belongs here because the words of this verse are recited in it. At-Tabari gives it no grading. Al-Qurtubi adds that it is also related as Abu Sa'id's own saying and that there is a question over it, and ar-Razi records an objection to it. So only its subject is mentioned here, and nothing is built on it.",
+            "bn": "তাবারী শেষ করেন একটি বর্ণনা দিয়ে। তাঁর সনদ আতিয়্যা আল-আওফী হয়ে পৌঁছায় আবু সাঈদ খুদরী (রাঃ)-এর কাছে, সেখান থেকে নবী ﷺ পর্যন্ত। বিষয় হলো এমন কিছু মানুষ, যারা সেদিন আল্লাহর সামনে নিজেদের কথা তুলে ধরবে। তাদের একজন মারা গেছে দুই নবীর মাঝের সময়ে। বর্ণনাটি এখানে এসেছে, কারণ এর ভেতরে এ আয়াতের কথা তিলাওয়াত করা হয়েছে। তাবারী এর কোনো মান বলেননি। কুরতুবী যোগ করেন, এটি আবু সাঈদের নিজের কথা হিসেবেও বর্ণিত, আর এ নিয়ে প্রশ্ন আছে। রাযীও এর উপর একটি আপত্তির কথা লেখেন। তাই এখানে শুধু বিষয়টুকু বলা হলো, এর উপর কিছু দাঁড় করানো হলো না।"
+          },
+          {
+            "en": "What, then, of people no messenger reached? On this verse Ibn 'Ashur writes that Allah does not take the people of such an interval to task for associating partners with Him until He sends them a messenger, and that Quraysh were in that state before Muhammad ﷺ was sent. That is his reading. Jurists differ over the question, and their positions are set out at 17:15. This reflection passes no verdict on anyone, neither on a nation long gone nor on somebody's own great-grandparents. What reached each of them is known to Allah, and their case rests with Him.",
+            "bn": "তাহলে যাদের কাছে কোনো রাসূল পৌঁছাননি, তাদের কী হবে? এ আয়াতে ইবন আশূর লেখেন, এমন মাঝের সময়ের মানুষকে আল্লাহ শিরকের জন্য পাকড়াও করেন না, যতক্ষণ না তাদের কাছে রাসূল পাঠান। মুহাম্মাদ ﷺ-কে পাঠানোর আগে কুরাইশও সে অবস্থায় ছিল। এটা তাঁর মত। এ প্রশ্নে ফকীহদের মতভেদ আছে, আর কার কী অবস্থান তা ১৭:১৫ আয়াতের আলোচনায় সাজানো আছে। এখানে কারও উপর কোনো রায় দেওয়া হচ্ছে না। বহু আগে বিদায় নেওয়া কোনো জাতির উপরও নয়, কারও নিজের পরদাদা-পরদাদির উপরও নয়। কার কাছে কতটুকু পৌঁছেছিল, আল্লাহ জানেন। তাদের বিষয় তাঁরই হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Excuse Not Brushed Aside",
+          "bn": "যে ওজর উড়িয়ে দেওয়া হয়নি"
+        },
+        "p": [
+          {
+            "en": "The verse does not say that the plea would have counted for nothing. Ar-Razi writes that they could have said it and that it would have been an excuse for them; but now that We have sent you, and made clear through you what they owe and what is theirs, they have no argument left. Al-Wasit gives the aim of the verse as cutting off their excuses. Had We destroyed them earlier, they would have said this. We did not; Our message reached them, and the excuse ended.",
+            "bn": "আয়াত বলেনি যে এ আরজির কোনো দামই থাকত না। রাযী লেখেন, তারা এ কথা বলতে পারত, আর তা তাদের পক্ষে ওজর হতো। কিন্তু এখন আমি আপনাকে পাঠিয়েছি, তাদের দায় কী আর পাওনা কী, তা আপনার মাধ্যমে পরিষ্কার করে দিয়েছি। তাই তাদের হাতে আর কোনো যুক্তি নেই। আল-ওয়াসীত বলে, আয়াতের উদ্দেশ্য তাদের ওজর বন্ধ করা। এর আগে ধ্বংস করলে তারা ওই কথাই বলত। কিন্তু আমি তা করিনি। আমার বার্তা তাদের কাছে পৌঁছেছে, ওজরও ফুরিয়েছে।"
+          },
+          {
+            "en": "Ibn 'Ashur finds mercy in that order of events. Their associating partners with Allah was enough by itself to deserve the punishment, he writes, but Allah had mercy on them and did not seize them for it until He had sent a messenger to wake their minds. As-Sa'di looks at the same act from the side of proof: they were addressed with Allah's signs so that His proof would stand against them, and so that they could not say these words when the punishment came down. 4:165 puts that purpose into a single clause.",
+            "bn": "ঘটনার এই ক্রমের মধ্যে ইবন আশূর রহমত দেখেন। তিনি লেখেন, শাস্তি পাওয়ার জন্য তাদের শিরকই যথেষ্ট ছিল। কিন্তু আল্লাহ তাদের উপর দয়া করলেন। বিবেক জাগানোর জন্য একজন রাসূল পাঠানোর আগে তিনি তাদের পাকড়াও করেননি। সা'দী একই কাজকে দেখেন প্রমাণের দিক থেকে। আল্লাহর নিদর্শন তাদের সামনে তুলে ধরা হলো, যাতে তাঁর প্রমাণ তাদের উপর কায়েম হয়, আর শাস্তি নেমে এলে তারা এ কথা বলতে না পারে। ৪:১৬৫ আয়াত এ উদ্দেশ্যটি এক বাক্যেই বলে দেয়।"
+          },
+          {
+            "en": "Ibn Kathir adds that the promise inside the plea would not have been kept. Allah makes clear, he writes, that these deniers were obstinate and would not believe, and he quotes 10:97, even if every sign came to them, until they see the painful punishment. Then he gathers other promises of this kind, which the reflections on 6:157, 35:42 and 6:109 take up. One remark of our own: a promise that was not going to be kept was still given its chance.",
+            "bn": "ইবন কাসীর যোগ করেন, আরজির ভেতরের প্রতিশ্রুতিটা রাখা হতো না। তিনি লেখেন, আল্লাহ পরিষ্কার করে দিচ্ছেন যে এই অস্বীকারকারীরা ছিল জেদি, তারা ঈমান আনত না। সঙ্গে আনেন ১০:৯৭: তাদের কাছে সব নিদর্শন এলেও না, যতক্ষণ না যন্ত্রণাদায়ক শাস্তি দেখে। এরপর তিনি এ ধরনের আরও প্রতিশ্রুতি জড়ো করেন। ৬:১৫৭, ৩৫:৪২ ও ৬:১০৯ আয়াতের আলোচনায় সেগুলো আছে। একটা কথা আমাদের নিজেদের: যে প্রতিশ্রুতি রাখা হবে না, তাকেও সুযোগ দেওয়া হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If You Mean It, Believe Him",
+          "bn": "কথাটা মনের হলে তাঁকে মেনে নাও"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di answers the plea as if it had just been spoken. He writes, in the voice of the One addressed: here My messenger has come to you, and with him are My signs and My proofs; so if you are as you say, believe him. The words are his commentary, not the verse, and they turn an imagined sentence into an open invitation. Al-Alusi looks ahead to what is left once the excuse is gone, the admission in 67:9: yes, a warner did come to us, but we denied. Between the invitation and that admission lies the time a person is given.",
+            "bn": "সা'দী আরজিটার জবাব দেন, যেন এইমাত্র তা বলা হলো। যাঁর কাছে আরজি, তাঁরই জবানিতে তিনি লেখেন: এই তো তোমাদের কাছে আমার রাসূল এসে গেছেন, তাঁর সঙ্গে আছে আমার নিদর্শন ও প্রমাণ। তোমরা যা বলছ তা যদি সত্যি হয়, তবে তাঁকে সত্য বলে মেনে নাও। এ কথা আয়াতের নয়, তাঁর ব্যাখ্যার। তবু এতে কল্পনার একটা বাক্য হয়ে ওঠে খোলা দাওয়াত। ওজর ফুরোলে কী থাকে, আলূসী সেদিকে তাকান। থাকে ৬৭:৯ আয়াতের স্বীকারোক্তি: হ্যাঁ, আমাদের কাছে সতর্ককারী এসেছিলেন, কিন্তু আমরা অস্বীকার করেছি। ওই দাওয়াত আর এই স্বীকারোক্তির মাঝখানেই মানুষের হাতে পাওয়া সময়।"
+          },
+          {
+            "en": "This needs saying plainly. At-Tabari identifies the people of this verse as these idolaters who deny this Qur'an. It describes them, and it licenses nothing against any living person or community. It does not let me announce who around me has truly been reached by the message and who has run out of excuses. Nor does it speak of someone who asks an honest question, or who has met Islam only through a bad example. To such a person I owe a clear and patient word.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ আয়াতের লোকদের তাবারী চিনিয়ে দেন এভাবে: এই মুশরিকরা, যারা এ কুরআনকে মিথ্যা বলে। বর্ণনাটা তাদের নিয়েই। আজকের কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এতে নেই। আমার চারপাশে কার কাছে বার্তা সত্যিই পৌঁছেছে, কার ওজর ফুরিয়েছে, তা ঘোষণা করার অধিকারও এ আয়াত আমাকে দেয় না। যে সৎ মনে প্রশ্ন করে, কিংবা ইসলামকে দেখেছে শুধু কারও খারাপ আচরণে, এ কথা তাকে নিয়েও নয়। তার সঙ্গে আমার কথা বলা উচিত পরিষ্কার করে, ধৈর্য নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before It Comes to Shame",
+          "bn": "লাঞ্ছনার আগেই আশ্রয় চাওয়া"
+        },
+        "p": [
+          {
+            "en": "No commentary read here gives an occasion for this verse, or any hadith beyond the report of Abu Sa'id (RA). A general narration, not about this verse, asks shelter beforehand from what the plea dreads. An-Nasa'i records (5462), with no grading in the text read here, from Abu Hurayra (RA) that the Prophet ﷺ used to say: \"O Allah, I seek refuge with You from want, poverty and humiliation, and I seek refuge with You from wronging others or being wronged.\" Under 5460, which has the same chain from Hammad ibn Salama, he notes that al-Awza'i narrated it differently. The Arabic for humiliation is dhilla, close kin to nadhilla.",
+            "bn": "আবু সাঈদ (রাঃ)-এর ওই বর্ণনা ছাড়া এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে আর কোনো হাদীস জুড়ে দেয়নি, নাযিলের কোনো উপলক্ষও জানায়নি। তবে একটি সাধারণ বর্ণনায় আগেভাগেই সেই জিনিস থেকে আশ্রয় চাওয়া হয়েছে, এ আরজিতে যার ভয়। বর্ণনাটি এ আয়াত নিয়ে নয়। নাসাঈ (৫৪৬২) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলতেন: \"হে আল্লাহ, আমি আপনার কাছে আশ্রয় চাই অভাব, দারিদ্র্য ও লাঞ্ছনা থেকে। আর আপনার কাছে আশ্রয় চাই, যেন আমি জুলুম না করি, আমার উপরও জুলুম না হয়।\" (আমাদের অনুবাদ) এখানে পড়া পাঠে এর কোনো মান বলা নেই। ৫৪৬০ নম্বরে হাম্মাদ ইবন সালামার একই সনদে এটি এনে নাসাঈ জানান, আওযাঈ এটি অন্যভাবে বর্ণনা করেছেন। লাঞ্ছনার আরবি এখানে যিল্লাহ, আয়াতের নাযিল্লা শব্দের খুব কাছের আত্মীয়।"
+          },
+          {
+            "en": "Most of us carry a small lawla of our own. If only someone had taught me. If only I had been reminded in time. Sometimes it is true. But you have the verse in front of you now. So take as-Sa'di's condition, if you are as you say, and choose one thing you have said you would do if only you were told: a prayer in its time, a debt, a quarrel to end. Do it today. And if you are ashamed of something, or feel you came to the message late, notice when that feeling has come: while the sentence can still be left unsaid.",
+            "bn": "আমাদের প্রায় সবার কাছেই ছোট একটা লাওলা আছে। কেউ যদি আমাকে শেখাত! সময়মতো যদি কেউ মনে করিয়ে দিত! কখনো কখনো কথাটা সত্যিও। কিন্তু আয়াতটা তো এখন আপনার সামনেই। তাই সা'দীর শর্তটা নিন, 'তোমরা যা বলছ তা যদি সত্যি হয়'। ভাবুন, কোন কাজটা নিয়ে বলেছিলেন যে জানলে করতেন। ওয়াক্তমতো একটা নামায, একটা ঋণ, কিংবা মিটিয়ে ফেলার মতো একটা ঝগড়া। সেটা আজই করুন। আর কোনো কিছু নিয়ে যদি লজ্জা হয়, কিংবা মনে হয় বার্তার কাছে আসতে দেরি হয়ে গেছে, খেয়াল করুন অনুভূতিটা কখন এসেছে: এমন সময়ে, যখন ওই কথাটা আর বলতে না হওয়ার পথ এখনো খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "20:135": {
     "sections": [
       {

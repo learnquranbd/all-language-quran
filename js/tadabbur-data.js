@@ -81457,6 +81457,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give your word with Allah in mind, say honestly where your ability ends, and never ask another person to guarantee what only Allah controls.",
     "lessonBn": "আল্লাহকে মনে রেখে কথা দিন, নিজের সাধ্য কোথায় শেষ তা সততার সঙ্গে বলুন, আর যা কেবল আল্লাহর হাতে, তার নিশ্চয়তা কোনো মানুষের কাছে চাইবেন না।"
+  },
+  "20:134": {
+    "reflectionEn": "Here is a plea these people never came to make. Had the punishment come before the message, they would have pleaded: our Lord, why did You not send us a messenger? We would have followed Your signs before we were brought so low. It never had to be said, because a messenger was sent. I keep smaller versions of it. If only someone had told me. If only I had been reminded in time. Sometimes that is true, and this verse lets such a plea be heard. But I am reading it now, with the Book open and the day not yet over. So what am I still waiting to be told? And which promise, made with an if only, could I keep before tonight?",
+    "reflectionBn": "এখানে এমন এক আরজি আছে, যা এই মানুষগুলোর আর জানানো হয়নি। বার্তা আসার আগেই যদি শাস্তি আসত, তারা আরজি জানাত: হে আমাদের রব, আমাদের কাছে একজন রাসূল পাঠালেন না কেন? এতটা নিচে নামার আগেই তো আমরা আপনার নিদর্শন মেনে চলতাম। কথাটা আর বলতে হয়নি, কারণ রাসূল পাঠানো হয়েছে। এর ছোট ছোট রূপ আমার কাছেও জমা আছে। কেউ যদি আমাকে বলত! সময়মতো যদি কেউ মনে করিয়ে দিত! কখনো কখনো কথাটা সত্যিও হয়, আর এ আয়াত এমন আরজি আমাদের শুনতে দেয়। কিন্তু আমি তো আয়াতটা এখনই পড়ছি। কিতাব সামনে খোলা, দিনটাও ফুরোয়নি। তাহলে আর কোন কথাটা শোনার অপেক্ষায় আছি? 'যদি' জুড়ে দিয়ে যে কথা দিয়েছিলাম, তার কোনটা আজ রাতের আগেই রাখতে পারি?",
+    "pointsEn": [
+      "Which duty did I once put off by saying I did not know how, and do I know how now?",
+      "What have I already been told clearly that I still treat as if nobody had mentioned it?",
+      "If I were given the reminder I say I needed, what would I do differently this week?",
+      "Before I blame someone for a mistake, have I made sure they were ever told?",
+      "When someone gives me an honest excuse, do I weigh it or wave it away?"
+    ],
+    "pointsBn": [
+      "'কীভাবে করতে হয় জানি না' বলে কোন দায়িত্বটা একদিন সরিয়ে রেখেছিলাম? এখন কি তা জানি?",
+      "কোন কথাটা আমাকে আগেই পরিষ্কার জানানো হয়েছে, অথচ আমি এমনভাবে চলি যেন কেউ কখনো বলেনি?",
+      "যে কথা মনে করিয়ে দেওয়ার দরকার ছিল বলে দাবি করি, তা পেয়ে গেলে এ সপ্তাহে আমি কোন কাজটা অন্যভাবে করতাম?",
+      "ভুলের জন্য কাউকে দোষ দেওয়ার আগে আমি কি নিশ্চিত হই যে কথাটা তাকে কখনো জানানো হয়েছিল?",
+      "কেউ আমার কাছে সৎভাবে ওজর জানালে আমি কি তা ভেবে দেখি, নাকি উড়িয়ে দিই?"
+    ],
+    "lessonEn": "The messenger people would have pleaded for has already been sent: keep today the promise you made with an if only, while there is still time to act on it.",
+    "lessonBn": "যে রাসূলের জন্য মানুষ আরজি জানাত, তাঁকে পাঠানো হয়ে গেছে। 'যদি' জুড়ে দিয়ে যে কথা দিয়েছিলেন, সময় থাকতে আজই তা রাখুন।"
   }
 };
 
