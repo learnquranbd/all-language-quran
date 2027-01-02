@@ -163,6 +163,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "89:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Oath Without an Article",
+          "bn": "যে শপথে নাম বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "Wa-layalin 'ashr: and by ten nights. The verse is two Arabic words, a plural and a number, and there it stops. The surah has just sworn by the dawn, and it will go on to swear by the even, the odd and the night. In Arabic each of those carries the article: the dawn, the even, the odd, the night. This oath alone goes without it. No month is named, no place, no event. The listener is told how many nights, and is left to ask which ten, and why they deserve an oath.",
+            "bn": "ওয়া লায়ালিন আশর: আর দশটি রাতের শপথ। আয়াতে আরবি শব্দ মাত্র দুটি, একটি বহুবচন আর একটি সংখ্যা। কথা এখানেই শেষ। সূরাটি এইমাত্র ঊষার শপথ করেছে, সামনে করবে জোড়, বেজোড় আর রাতের শপথ। আরবিতে ওগুলোর প্রতিটির আগে আলিফ-লাম আছে, অর্থাৎ নির্দিষ্ট করে বলা। শুধু এই শপথে তা নেই। কোনো মাসের নাম নেই, জায়গার নাম নেই, ঘটনার নাম নেই। শ্রোতা জানলেন রাত কয়টি। কোন দশটি, আর কেনই বা সেগুলো শপথের যোগ্য, সে প্রশ্ন তাঁর মনে রয়ে গেল।"
+          },
+          {
+            "en": "Al-Qurtubi reads the missing article as an honour. These nights, he says, have a merit that belongs to no others, and so they alone, among the things sworn by, were left indefinite. The reflection on 89:1 gives that remark in brief, along with the main answers to the question: the first ten of Dhul-Hijjah, which has the most names behind it, the first or the last ten of Ramadan, and the first ten of Muharram. Here we look at how those answers were handed down, and at what each finds in its nights.",
+            "bn": "আলিফ-লাম না থাকাকে কুরতুবী দেখেন সম্মান হিসেবে। তাঁর কথায়, এই রাতগুলোর এমন মর্যাদা আছে যা অন্য কোনো রাতের নেই। তাই যেসবের শপথ করা হয়েছে, তার মধ্যে কেবল এগুলোই অনির্দিষ্ট রাখা হয়েছে। ৮৯:১ আয়াতের আলোচনায় কথাটি সংক্ষেপে আছে, সঙ্গে আছে মূল উত্তরগুলোও: জিলহজের প্রথম দশটি রাত, যার পক্ষে নাম সবচেয়ে বেশি; রমজানের প্রথম বা শেষ দশ; আর মুহাররমের প্রথম দশ। এখানে আমরা দেখব উত্তরগুলো কীভাবে আমাদের হাতে এসেছে, আর কোন উত্তর তার দশ রাতে কী খুঁজে পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Several Answers Under One Name",
+          "bn": "এক নামে কয়েক উত্তর"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Abbas (RA) stands under more than one answer. At-Tabari brings the Dhul-Hijjah view from him by several chains, and one of them ends with a further clause, \"and it is said\", that places the ten at the start of the year, in Muharram. Ibn Kathir reports from him, through Abu Zabyan, the first ten of Ramadan. Al-Qurtubi gives him the last ten of Ramadan and, in another report, the first ten of Muharram. Put side by side, that is every answer on the list. Those who relay them do not say how they fit together.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর নামে একাধিক উত্তর পাওয়া যায়। তাবারী কয়েকটি সনদে তাঁর কাছ থেকে জিলহজের মতটি আনেন। তার একটির শেষে বাড়তি একটু কথা আছে, 'আর বলা হয়', যেখানে দশটি রাতকে বসানো হয়েছে বছরের শুরুতে, মুহাররমে। ইবন কাসীর আবু যাবইয়ানের সূত্রে তাঁর থেকে আনেন রমজানের প্রথম দশ। কুরতুবী তাঁর নামে দেন রমজানের শেষ দশ, আর অন্য এক বর্ণনায় মুহাররমের প্রথম দশ। পাশাপাশি রাখলে তালিকার সব উত্তরই তাঁর নামে এসে যায়। এগুলো একসঙ্গে মেলে কীভাবে, বর্ণনাকারী তাফসীরকারেরা তা বলেননি।"
+          },
+          {
+            "en": "Ad-Dahhak is in the same position. At-Tabari has him say the ten of al-Adha; al-Baghawi lists him with the Dhul-Hijjah group, then adds that Abu Rawq reported from him ten nights of Ramadan, which al-Qurtubi gives as the last ten. Ibn Zayd, in a single report in at-Tabari, gives the first of Dhul-Hijjah and also the ten that open Muharram. The reflection on 89:3 and 89:4 meets the same pattern over the even and the odd. Our own remark is only this: a famous name beside an answer tells us who was heard saying it, and does not by itself close the question.",
+            "bn": "দাহহাকের বেলাতেও তাই। তাবারীর বর্ণনায় তিনি বলেন কুরবানির দশ। বাগাভী তাঁকে জিলহজের দলে রাখেন, তারপর জানান, আবু রাওক তাঁর থেকে রমজানের দশটি রাতের কথাও বর্ণনা করেছেন। কুরতুবীর ভাষ্যে তা রমজানের শেষ দশ। ইবন যায়দ তাবারীর একই বর্ণনায় জিলহজের শুরুর কথা বলেন, আবার মুহাররমের প্রথম দশটি রাতের কথাও বলেন। ৮৯:৩ ও ৮৯:৪ আয়াতের আলোচনায় জোড়-বেজোড় নিয়েও একই ছবি দেখা যায়। আমাদের নিজেদের কথা শুধু এটুকু: কোনো উত্তরের পাশে বিখ্যাত নাম থাকলে জানা যায় কথাটি কার মুখে শোনা গেছে। শুধু তাতেই প্রশ্নের মীমাংসা হয়ে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari on His Own Page",
+          "bn": "তাবারীর নিজের পাতায়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi lists at-Tabari, beside Yaman and a report from Ibn 'Abbas (RA), among those who hold that the ten are the first of Muharram. The text of at-Tabari read here records the Muharram answer, and then says that the correct view in his judgement is the ten of al-Adha. Al-Qurtubi does not say where he found the other statement, and we do not know. We set the two texts side by side, as the books have them, and leave the difference there.",
+            "bn": "যাঁদের মতে দশটি রাত মানে মুহাররমের প্রথম দশ, কুরতুবী তাঁদের মধ্যে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা ও ইয়ামানের পাশে তাবারীর নামও রাখেন। তাবারীর যে পাঠ এখানে পড়া হয়েছে, তাতে মুহাররমের উত্তরটি তিনি তুলে ধরেন, তারপর লেখেন, তাঁর বিবেচনায় সঠিক মত হলো কুরবানির দশ। কুরতুবী অন্য কথাটি কোথায় পেয়েছেন, তা তিনি বলেননি। আমাদেরও জানা নেই। বইয়ে যেমন আছে, দুটি পাঠ আমরা তেমনই পাশাপাশি রাখলাম। পার্থক্যটুকু সেভাবেই রইল।"
+          },
+          {
+            "en": "Ibn Kathir has a note on the same view. He writes that at-Tabari passed it on without tying it to anyone. In the text read here it comes in two places: under that unnamed \"and it is said\", at the end of a report from Ibn 'Abbas (RA), and again from Ibn Zayd by name. We cannot say what copy each scholar had before him, so we only report what each page holds. For a reader the gain is a habit: when one book sums up another, open the other as well if you can. That holds for the summary you are reading now.",
+            "bn": "একই মত নিয়ে ইবন কাসীরেরও একটি মন্তব্য আছে। তিনি লেখেন, তাবারী মতটি কারও নামে না দিয়েই উল্লেখ করেছেন। এখানে পড়া পাঠে মতটি আছে দুই জায়গায়: ইবন আব্বাস (রাঃ)-এর একটি বর্ণনার শেষে নামহীন সেই 'আর বলা হয়' কথায়, আবার ইবন যায়দের নামে। কোন আলেমের সামনে কোন অনুলিপি ছিল, তা আমরা বলতে পারি না। তাই কোন পাতায় কী আছে, শুধু সেটুকুই জানাই। পাঠকের লাভ একটি অভ্যাস: এক বই যখন আরেক বইয়ের সারকথা বলে, তখন পারলে অন্য বইটিও খুলে দেখা। আপনি এখন যে সারকথা পড়ছেন, তার বেলাতেও কথাটি খাটে।"
+          },
+          {
+            "en": "At-Tabari rests his verdict on two things. The first is that the authorities among the interpreters agree on it; he says so just after recording Ibn Zayd's second answer, which evidently did not undo that agreement for him. The second is a report through Jabir (RA), raised to the Prophet ﷺ, on the meaning of these verses. At-Tabari gives it no grading, and neither do al-Qurtubi and Ma'arif al-Qur'an, who relay it too. Ibn Kathir's reservation about a longer wording from Jabir (RA) is told in the reflection on 89:1. We mention it and build nothing on it.",
+            "bn": "তাবারী তাঁর রায় দাঁড় করান দুটি জিনিসের উপর। প্রথমটি হলো, তাফসীরের নির্ভরযোগ্য আলেমরা এতে একমত। কথাটি তিনি বলেন ইবন যায়দের দ্বিতীয় উত্তরটি উল্লেখ করার ঠিক পরেই। বোঝা যায়, তাঁর চোখে ওই উত্তর এই ঐকমত্য ভাঙেনি। দ্বিতীয়টি জাবির (রাঃ)-এর সূত্রে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনা, বিষয় এই আয়াতগুলোর অর্থ। তাবারী এর কোনো মান বলেননি। কুরতুবী ও মাআরিফুল কুরআনও এটি আনে, তারাও মান বলে না। জাবির (রাঃ)-এর সূত্রে আরও লম্বা একটি ভাষ্য নিয়ে ইবন কাসীরের আপত্তি আছে ৮৯:১ আয়াতের আলোচনায়। এখানে শুধু উল্লেখ রইল, এর উপর কিছু দাঁড় করানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Tenth Night Counts",
+          "bn": "দশম রাতটি কেন গোনা হয়"
+        },
+        "p": [
+          {
+            "en": "A small sum hides inside the Dhul-Hijjah answer. Ibn Kathir explains the ten nights as the first ten of that month, and supports this with a hadith that speaks of days. But the tenth day is the Day of Sacrifice, and by then the Day of 'Arafah has passed. Does the night between them still belong? Al-Qurtubi's comment meets the point. The nights are ten on this view, because the night of the Day of Sacrifice is included: Allah singled it out by making it a time of standing for whoever did not reach the standing on the Day of 'Arafah.",
+            "bn": "জিলহজের উত্তরটির ভেতরে ছোট একটা হিসাব লুকিয়ে আছে। ইবন কাসীর দশ রাতের ব্যাখ্যা করেন এ মাসের প্রথম দশ বলে, আর এর পক্ষে এমন একটি হাদীস আনেন যাতে দিনের কথা আছে। কিন্তু দশম দিন হলো কুরবানির দিন, ততক্ষণে আরাফার দিন পেরিয়ে গেছে। মাঝের রাতটি কি তবু দশের মধ্যে পড়ে? কুরতুবীর কথায় এর জবাব মেলে। তিনি বলেন, এই মতে রাত দশটিই, কারণ কুরবানির দিনের রাতও এর ভেতরে আছে। আল্লাহ এ রাতকে আলাদা মর্যাদা দিয়েছেন। আরাফার দিনে যে অবস্থান করতে পারেনি, তার জন্য এ রাতকেই তিনি অবস্থানের সময় করেছেন।"
+          },
+          {
+            "en": "So the latecomer has a place in the count. A pilgrim held up on the road until the day has gone may still stand at 'Arafah in the night that follows. A hadith with the same teaching, in which the Prophet ﷺ had it called out to the people, is quoted in the reflection on 2:198. Why the verse speaks of nights at all, when much of the worship falls by day, these comments do not say; the reflection on 2:51 tells how dates were reckoned by nights. It is our own remark, and a hopeful one: the last of the ten is a mercy to those who arrive late.",
+            "bn": "অর্থাৎ যে দেরিতে পৌঁছায়, এই হিসাবে তারও জায়গা আছে। পথে আটকে গিয়ে যে হাজি দিনটা ধরতে পারেননি, তিনি পরের রাতে আরাফায় দাঁড়াতে পারেন। একই শিক্ষার একটি হাদীস আছে, যেখানে নবী ﷺ লোক দিয়ে কথাটি ঘোষণা করিয়েছিলেন। সেটি উদ্ধৃত হয়েছে ২:১৯৮ আয়াতের আলোচনায়। ইবাদতের অনেকটাই তো দিনে, তবু আয়াত রাতের কথা কেন বলে? এই তাফসীরগুলো তা বলে না। রাত ধরে তারিখ গোনার কথা আছে ২:৫১ আয়াতের আলোচনায়। আমাদের নিজেদের একটা আশার কথা এখানে যোগ করি: দশটি রাতের শেষটি দেরিতে আসা মানুষের জন্য রহমত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Ten That Completed Forty",
+          "bn": "যে দশে চল্লিশ পূর্ণ হলো"
+        },
+        "p": [
+          {
+            "en": "Some early voices tied these nights to Musa (AS). Masruq, in at-Tabari, says the ten of Dhul-Hijjah are the ones Allah promised Musa, and al-Qurtubi has him point to the words of 7:142, and We completed them with ten. At-Tabari reports the same from Mujahid: they are the ten of Musa, which Allah completed for him. Ma'arif al-Qur'an gives it from Ibn 'Abbas (RA) as well. How ten nights came to be added to thirty is told in the reflection on 7:142. In the commentaries read here, none of these sayings is raised to the Prophet ﷺ.",
+            "bn": "প্রাচীনদের কেউ কেউ এই রাতগুলোকে মূসা (আঃ)-এর সঙ্গে জুড়েছেন। তাবারীর বর্ণনায় মাসরুক বলেন, জিলহজের দশই সেই দশ, যার ওয়াদা আল্লাহ মূসাকে দিয়েছিলেন। কুরতুবীর বর্ণনায় তিনি ৭:১৪২ আয়াতের কথার দিকে ইশারা করেন: আর আমি তা পূর্ণ করলাম দশ দিয়ে। তাবারী মুজাহিদ থেকেও একই কথা আনেন: এ হলো মূসার দশ, যা আল্লাহ তাঁর জন্য পূর্ণ করেছিলেন। মাআরিফুল কুরআন কথাটি ইবন আব্বাস (রাঃ) থেকেও দেয়। ত্রিশের সঙ্গে দশটি রাত কীভাবে যোগ হলো, তা আছে ৭:১৪২ আয়াতের আলোচনায়। এখানে পড়া তাফসীরগুলোতে এর কোনো উক্তিই নবী ﷺ পর্যন্ত পৌঁছায় না।"
+          },
+          {
+            "en": "If the link holds, the oath looks back to a servant who was kept waiting for his Lord, whose wait was lengthened before it was completed. The same two men also give the nights a rank. Mujahid, in at-Tabari, says that no deed in any night of the year is better than one done in the ten nights. Masruq calls them the best days of the year. These are sayings of early commentators, not hadith. They show how the oath was heard: as praise of a time, and as a reason to work in it.",
+            "bn": "এই যোগসূত্র ঠিক হলে শপথটি আমাদের নিয়ে যায় এমন এক বান্দার কাছে, যিনি তাঁর রবের সাক্ষাতের অপেক্ষায় ছিলেন। সে অপেক্ষা পূর্ণ হওয়ার আগে আরও লম্বা হয়েছিল। মাসরুক ও মুজাহিদ, এই দুজন রাতগুলোর মর্যাদার কথাও বলেন। তাবারীর বর্ণনায় মুজাহিদ বলেন, বছরের কোনো রাতের আমলই এই দশটি রাতের আমলের চেয়ে উত্তম নয়। মাসরুক এগুলোকে বলেন বছরের সেরা দিন। এসব প্রাচীন তাফসীরকারদের উক্তি, হাদীস নয়। শপথটি তাঁরা কীভাবে শুনেছিলেন, এতে তা বোঝা যায়: একটি সময়ের প্রশংসা হিসেবে, আবার সে সময়ে আমল করার তাগিদ হিসেবেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As-Sa'di Weighs Two Seasons",
+          "bn": "সা'দীর চোখে দুই মৌসুম"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di leaves two answers open, Ramadan's ten and Dhul-Hijjah's. The reflection on 89:1 gives the centre of his reasoning: the Night of Decree in the one, the standing at 'Arafah in the other. His comment here says a little more. Ramadan's ten are honoured in their daylight too, for in those days falls the fasting of the end of Ramadan, and that fast is one of the pillars of Islam. So in his account a season does not rest on its nights alone. Prayer in the dark and fasting by day both belong to its worth.",
+            "bn": "সা'দী দুটি উত্তরই খোলা রাখেন, রমজানের দশ আর জিলহজের দশ। তাঁর যুক্তির মূল কথাটি আছে ৮৯:১ আয়াতের আলোচনায়: একটিতে আছে লাইলাতুল কদর, অন্যটিতে আরাফায় অবস্থান। এ আয়াতে এসে তিনি আরেকটু বলেন। রমজানের এই দশটি দিনও সম্মানিত, কারণ তখন রাখা হয় রমজানের শেষ দিকের রোজা, আর সেই রোজা ইসলামের একটি রুকন। তাঁর বর্ণনায় তাই মৌসুমের মর্যাদা শুধু রাতের উপর দাঁড়িয়ে নেই। আঁধারে যে নামায পড়া হয় আর দিনভর যে রোজা রাখা হয়, দুটিই সেই মর্যাদার অংশ।"
+          },
+          {
+            "en": "Of Dhul-Hijjah's ten he says that many of the acts of Hajj and 'Umrah fall in them, and that at 'Arafah Allah forgives His servants with a forgiveness that grieves Satan. He goes on to speak of how Satan is humbled that day, without naming a source, so we only mention it. A hadith from Sahih Muslim on the servants set free on the Day of 'Arafah is quoted in the reflection on 85:3. His closing words take in both seasons at once: these are honoured things, and they deserve that Allah should swear by them.",
+            "bn": "জিলহজের দশটি দিন নিয়ে তিনি বলেন, হজ ও উমরার অনেক আমল এ সময়েই পড়ে। আর আরাফায় আল্লাহ বান্দাদের এমন মাগফিরাত দেন, যাতে শয়তান দুঃখ পায়। সেদিন শয়তান কতটা ছোট হয়ে যায়, সে কথাও তিনি বলেন। তবে কোনো উৎসের নাম করেন না, তাই এখানে শুধু উল্লেখ রইল। আরাফার দিনে মুক্তি পাওয়া বান্দাদের নিয়ে সহীহ মুসলিমের একটি হাদীস উদ্ধৃত আছে ৮৫:৩ আয়াতের আলোচনায়। সা'দীর শেষ কথাটি দুই মৌসুমকেই জড়িয়ে নেয়: এসব সম্মানিত জিনিস, আল্লাহ এগুলোর শপথ করবেন, এরা তার যোগ্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Month Falls Short",
+          "bn": "কম হয় না কোনো মাসই"
+        },
+        "p": [
+          {
+            "en": "One hadith sets these two months side by side, though none of the commentaries read here brings it to this verse. Al-Bukhari (1912) records from Abu Bakrah (RA) that the Prophet ﷺ said: \"The two months of `Id i.e. Ramadan and Dhul-Hijja, do not decrease (in superiority).\" The words in brackets belong to the published English; the Arabic says only that the two do not fall short. This is a general narration. It speaks of whole months, names no ten nights, and cannot tell us which ten the oath intends.",
+            "bn": "একটি হাদীস এই দুই মাসকে পাশাপাশি রাখে, যদিও এখানে পড়া কোনো তাফসীর সেটিকে এ আয়াতের আলোচনায় আনেনি। বুখারী (১৯১২) আবু বাকরা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: \"দুটি মাস কম হয় না, ঈদের দুই মাস: রমজান ও জিলহজ।\" (আমাদের অনুবাদ) প্রকাশিত ইংরেজি অনুবাদে বন্ধনীর ভেতরে মর্যাদার কথা যোগ করা আছে। আরবিতে শুধু এটুকু আছে যে মাস দুটি কম হয় না। এটি সাধারণ একটি বর্ণনা। এতে পুরো মাসের কথা আছে, দশ রাতের কথা নেই। শপথ কোন দশটি রাতের, তা এ থেকে জানা যায় না।"
+          },
+          {
+            "en": "What does it mean that they do not fall short? At-Tirmidhi records the hadith too (692), calls it hasan, and passes on two explanations. Ahmad said the two are not both short in one year: if one of them is, the other is full. Ishaq said that a month of twenty-nine days is still complete, with nothing lacking, and on his reading both could be short in the same year. We settle nothing between them. Our own remark, for anyone unsure which season the oath means: both are months of 'Id, and neither deserves neglect.",
+            "bn": "কম হয় না মানে কী? তিরমিযীও হাদীসটি এনেছেন (৬৯২), একে হাসান বলেছেন, আর দুটি ব্যাখ্যা তুলে ধরেছেন। আহমাদ বলেন, এক বছরে দুটি মাসই কম হয় না। একটি কম হলে অন্যটি পূর্ণ হয়। ইসহাক বলেন, মাস ঊনত্রিশ দিনের হলেও তা পূর্ণই, তাতে কোনো ঘাটতি নেই। তাঁর ব্যাখ্যা ধরলে একই বছরে দুটি মাসেই দিন কম হতে পারে। আমরা এর কোনোটিকে চূড়ান্ত বলছি না। শপথটি কোন মৌসুমের, তা নিয়ে যিনি নিশ্চিত নন, তাঁর জন্য আমাদের নিজেদের একটি কথা: দুটিই ঈদের মাস, কোনোটিই অবহেলার নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Promises With a Weak Chain",
+          "bn": "দুর্বল সনদে বড় ওয়াদা"
+        },
+        "p": [
+          {
+            "en": "Because these nights are loved, large promises gather around them. Ma'arif al-Qur'an relays one about the worth of each day's fast and each night's worship, and says plainly that at-Tirmidhi and Ibn Majah transmit it with a weak chain. At-Tirmidhi himself (758) calls it gharib and notes that Yahya ibn Sa'id had spoken about the memory of one of its narrators. Ibn Majah (1728) records it without comment. So we leave its promise unrepeated. Nobody is poorer for that: al-Bukhari's hadith (969) on good deeds in the ten days is quoted whole in the reflection on 22:28.",
+            "bn": "এই রাতগুলো মানুষের প্রিয়, তাই এদের ঘিরে বড় বড় সওয়াবের কথাও জমে ওঠে। প্রতিদিনের রোজা আর প্রতি রাতের ইবাদতের দাম নিয়ে এমন একটি বর্ণনা মাআরিফুল কুরআন আনে, আর সোজাসুজি জানায়, তিরমিযী ও ইবন মাজাহ এটি দুর্বল সনদে বর্ণনা করেছেন। তিরমিযী নিজে (৭৫৮) একে গরীব বলেছেন, আর জানিয়েছেন, এর এক বর্ণনাকারীর স্মৃতিশক্তি নিয়ে ইয়াহইয়া ইবন সাঈদ কথা তুলেছিলেন। ইবন মাজাহ (১৭২৮) কোনো মন্তব্য করেননি। তাই সেই সওয়াবের কথা আমরা এখানে বললাম না। এতে কারও কিছু কমে না। দশটি দিনের নেক আমল নিয়ে বুখারীর হাদীসটি (৯৬৯) ২২:২৮ আয়াতের আলোচনায় পুরোটাই আছে।"
+          },
+          {
+            "en": "None of the commentaries read here gives an occasion of revelation for this verse either. At-Tabari, Ibn Kathir and the Muyassar settle on the first ten of Dhul-Hijjah; other answers come from respected early readers; as-Sa'di keeps two seasons in view; and the verse itself names none. The raised report through Jabir (RA) stands in these books without its collector's grading. A reader can lean towards one view and still speak softly about the rest.",
+            "bn": "এ আয়াত নাযিলের কোনো উপলক্ষও এখানে পড়া তাফসীরগুলোতে নেই। তাবারী, ইবন কাসীর ও মুয়াসসার জিলহজের প্রথম দশটি রাতেই স্থির হন। অন্য উত্তরগুলোও এসেছে প্রাচীন যুগের সম্মানিত মানুষদের কাছ থেকে। সা'দী দুটি মৌসুমই চোখের সামনে রাখেন। আর আয়াত নিজে কোনোটির নাম বলে না। জাবির (রাঃ)-এর সূত্রে নবী ﷺ পর্যন্ত পৌঁছানো বর্ণনাটিও এসব বইয়ে এসেছে সংকলকের দেওয়া কোনো মান ছাড়া। পাঠক একটি মতের দিকে ঝুঁকতে পারেন, আবার বাকিগুলো নিয়েও নরম ভাষায় কথা বলতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nights That Come Round Again",
+          "bn": "যে রাতগুলো আবার ফিরবে"
+        },
+        "p": [
+          {
+            "en": "What follows is this article's own reading and not tafsir. Whichever ten are meant, they belong to the calendar, and the calendar turns. 'Ad and Thamud, who enter the surah a few verses later, are behind us. Dhul-Hijjah, Ramadan and Muharram come round again, and whoever Allah keeps alive will meet them. An oath by time puts a question about time. Allah has sworn by ten nights; what do I usually do with ten of mine? Many of us could not say.",
+            "bn": "এবার যা বলছি, তা এই লেখার নিজের ভাবনা, তাফসীর নয়। যে দশ রাতই বোঝানো হোক, সেগুলো পঞ্জিকার রাত, আর পঞ্জিকা ঘোরে। কয়েক আয়াত পরেই সূরায় আসে আদ ও সামুদ, তারা অতীত। কিন্তু জিলহজ, রমজান, মুহাররম আবার ফিরে আসে। আল্লাহ যাকে বাঁচিয়ে রাখবেন, সে আবার এদের দেখা পাবে। সময়ের শপথ সময় নিয়েই প্রশ্ন তোলে। আল্লাহ দশটি রাতের শপথ করেছেন। আমার দশটি রাত সাধারণত কীভাবে কাটে? আমাদের অনেকেই তা বলতে পারব না।"
+          },
+          {
+            "en": "The reply can be small. Two quiet rak'ahs, a page of the Qur'an, a gift nobody sees, a quarrel ended before the night is out. Someone who is ill, or up with a child, or on a late shift can still remember Allah in a few words. The missing name may even help us: since the verse does not say which ten, we can honour every season the early readers thought of. And if the best part of one has already slipped past, think of the tenth night, still open to the pilgrim who came late.",
+            "bn": "জবাবটা ছোট হলেও চলে। নিরিবিলি দুই রাকাত নামায, কুরআনের একটি পাতা, কারও চোখে না পড়া একটু দান, রাত ফুরানোর আগে মিটিয়ে ফেলা একটা ঝগড়া। যিনি অসুস্থ, বা বাচ্চা নিয়ে রাত জাগছেন, বা রাতের ডিউটিতে আছেন, তিনিও দু-এক কথায় আল্লাহর জিকির করতে পারেন। নাম না থাকাটা হয়তো আমাদের উপকারেই আসে। আয়াত যখন বলেনি কোন দশটি, তখন প্রাচীনেরা যত মৌসুমের কথা ভেবেছেন, সবগুলোরই কদর করা যায়। আর কোনো মৌসুমের সেরা সময়টা যদি ইতিমধ্যে হাতছাড়া হয়ে গিয়ে থাকে, তবে দশম রাতটির কথা ভাবুন। দেরিতে পৌঁছানো হাজির জন্য সে রাত তখনো খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "89:3-4": {
     "sections": [
       {

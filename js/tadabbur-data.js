@@ -79321,6 +79321,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let small slights go, but never think that patience means letting harm continue; seek help against it by rightful means, and never go past what is fair.",
     "lessonBn": "ছোটখাটো খোঁচা ছেড়ে দিন, তবে সবর মানে ক্ষতি চলতে দেওয়া, এমন ভাববেন না। ন্যায্য পথে তার বিরুদ্ধে সাহায্য চান, আর কখনো ন্যায়ের সীমা পেরোবেন না।"
+  },
+  "89:2": {
+    "reflectionEn": "And by ten nights. Two words in Arabic, and no name beside them. Which ten? The people of knowledge gave their answers, some with more weight than others, and the verse itself stays quiet. How quickly I want the date, as if knowing it would do the work! Yet every answer they gave is a stretch of time that comes round again, and every one of them asks the same thing of me: turn up. Nights pass in my life uncounted, swallowed by a screen or a worry. Allah takes ten of them and swears by them. If time can be that precious to Him, how do I spend mine? And when the next honoured season begins, will it find me ready, or still meaning to begin?",
+    "reflectionBn": "আর দশটি রাতের শপথ। আরবিতে মাত্র দুটি শব্দ, পাশে কোনো নাম নেই। কোন দশ রাত? জ্ঞানীরা উত্তর দিয়েছেন, কোনোটির ভার বেশি, কোনোটির কম। আয়াত নিজে চুপ। খেয়াল করি, তারিখটা জানার জন্য আমার কী তাড়া! যেন তারিখ জানলেই কাজটা হয়ে যাবে। অথচ যত উত্তর এসেছে, তার প্রতিটিই এমন সময়, যা ঘুরে ঘুরে ফিরে আসে। আর প্রতিটিই আমার কাছে একটা জিনিস চায়: হাজির হওয়া। আমার জীবনে কত রাত হিসাব ছাড়াই চলে যায়, কখনো পর্দার আলোয়, কখনো দুশ্চিন্তায়। আল্লাহ তা থেকে দশটি রাত নিয়ে শপথ করেন। সময় যদি তাঁর কাছে এত দামি হয়, আমি আমার সময় কোথায় খরচ করছি? সামনের সম্মানিত মৌসুমটি এসে আমাকে কি তৈরি পাবে, নাকি তখনো আমি ভাবছি, এবার শুরু করব?",
+    "pointsEn": [
+      "Which honoured nights passed me by last year, and what was I doing while they went?",
+      "Do I spend more effort finding out when a blessed time falls than on what I will do in it?",
+      "What one act of worship could I keep up for ten nights in a row without needing anyone to know?",
+      "If illness, work or care for others keeps me from long worship, what small remembrance can I still hold on to?",
+      "When scholars differ over something I care about, can I lean towards one view and still speak gently of the others?"
+    ],
+    "pointsBn": [
+      "গত বছর কোন সম্মানিত রাতগুলো আমার হাতছাড়া হয়েছে? সেগুলো যখন যাচ্ছিল, আমি তখন কী করছিলাম?",
+      "বরকতময় সময় কবে পড়ছে, তা জানতে যত খাটি, সেই সময়ে কী করব তা নিয়ে কি ততটা ভাবি?",
+      "এমন কোন ইবাদত আছে, যা কাউকে না জানিয়েই আমি টানা দশ রাত ধরে রাখতে পারি?",
+      "অসুস্থতা, কাজ বা কারও সেবার কারণে লম্বা ইবাদত না পারলে ছোট কোন জিকিরটুকু তবু আঁকড়ে থাকতে পারি?",
+      "আমার প্রিয় কোনো বিষয়ে আলেমদের মত ভিন্ন হলে আমি কি একদিকে ঝুঁকেও অন্য মতগুলো নিয়ে নরম ভাষায় কথা বলতে পারি?"
+    ],
+    "lessonEn": "Allah swore by ten nights and left them unnamed. Honour the blessed seasons when they come round, and fill their nights with worship while you still have nights to fill.",
+    "lessonBn": "আল্লাহ দশটি রাতের শপথ করেছেন, নাম বলেননি। বরকতের মৌসুম ফিরে এলে তার কদর করুন, আর হাতে রাত থাকতে থাকতেই সেই রাতগুলো ইবাদতে ভরে তুলুন।"
   }
 };
 
