@@ -82717,6 +82717,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you ask for a ruling, look at which answer you want, and use one measure for the strong and the weak; no judgement is fairer than the judgement of Allah.",
     "lessonBn": "ফয়সালা চাওয়ার আগে দেখে নিন মন কোন উত্তরটা চাইছে, আর সবল-দুর্বল সবার জন্য এক মাপ রাখুন। আল্লাহর ফয়সালার চেয়ে ইনসাফের ফয়সালা আর নেই।"
+  },
+  "5:59": {
+    "reflectionEn": "People had been laughing at the believers' faith. The answer given to the Prophet ﷺ is a question: what exactly do you hold against us? Is it anything other than that we believe in Allah, in what was sent to us, and in what was sent before us? Laid out like that, the charge sheet reads like praise. The question also makes me uneasy, because resentment rarely examines itself. If I had to say aloud what I hold against someone, would it be a real wrong, or only their sincerity, their success, their refusal to join in? And when someone resents me, can I honestly say it is my faith that bothers them, and not my tongue, my unfairness or my pride?",
+    "reflectionBn": "মুমিনদের ঈমান নিয়ে কিছু লোক হাসাহাসি করছিল। জবাবে নবী ﷺ-কে দেওয়া হলো একটা প্রশ্ন: আমাদের ওপর আপনাদের ক্ষোভটা ঠিক কিসের? আমরা আল্লাহকে মানি, আমাদের কাছে যা এসেছে তা মানি, আগে যা এসেছিল তাও মানি, এ ছাড়া আর কিছু আছে কি? এভাবে সামনে রাখলে অভিযোগের তালিকাটাই প্রশংসার মতো শোনায়। প্রশ্নটা আমাকেও অস্বস্তিতে ফেলে। ক্ষোভ তো নিজেকে কমই যাচাই করে। কারও ওপর আমার যে রাগ, তা মুখ ফুটে বলতে হলে কী বলতাম? সে কি সত্যিই কোনো অন্যায় করেছে, নাকি আমার বাধে তার আন্তরিকতায়, তার সাফল্যে, আমার দলে না ভেড়ায়? আর কেউ আমার ওপর বিরক্ত হলে আমি কি সৎভাবে বলতে পারি যে কারণটা আমার ঈমান, আমার মুখের কথা, বেইনসাফি বা অহংকার নয়?",
+    "pointsEn": [
+      "If I had to name aloud what I hold against one particular person, what would I say, and would it still sound like a fault?",
+      "When someone is annoyed with me, do I check my manners first, or go straight to telling myself it is because of my faith?",
+      "Is there something good in another person that has quietly begun to irritate me?",
+      "When I speak of a group of people, do I say 'most' or 'some' where that is the truth, or do I let it slide into 'all'?",
+      "Which criticism of mine should wait until I have put the same thing right in myself?"
+    ],
+    "pointsBn": [
+      "একজন নির্দিষ্ট মানুষের ওপর আমার যে ক্ষোভ, তা মুখ ফুটে বলতে হলে কী বলতাম? বলার পরও কি সেটা দোষের মতো শোনাত?",
+      "কেউ আমার ওপর বিরক্ত হলে আমি কি আগে নিজের আচরণটা দেখি, নাকি সোজা ধরে নিই যে আমার দ্বীনদারিই এর কারণ?",
+      "কারও কোনো ভালো গুণ কি ভেতরে ভেতরে আমাকে বিরক্ত করতে শুরু করেছে?",
+      "কোনো গোষ্ঠীর কথা বলতে গিয়ে যেখানে 'অধিকাংশ' বা 'কেউ কেউ' বলাই সত্য, সেখানে কি আমি তা-ই বলি, নাকি কথাটা গড়িয়ে 'সবাই' হয়ে যায়?",
+      "আমার কোন সমালোচনাটা আপাতত তোলা থাকা উচিত, যতক্ষণ না একই জিনিস নিজের মধ্যে ঠিক করে নিই?"
+    ],
+    "lessonEn": "Before you hold something against a person, name it and see whether it is really a fault; and if your faith is resented, make sure it is only your faith.",
+    "lessonBn": "কারও ওপর ক্ষোভ পুষে রাখার আগে কারণটা স্পষ্ট করে বলুন, দেখুন তা আদৌ দোষ কি না। আর আপনার ঈমান কারও অপছন্দ হলে খেয়াল রাখুন, অপছন্দের কারণ যেন শুধু ঈমানই হয়।"
   }
 };
 

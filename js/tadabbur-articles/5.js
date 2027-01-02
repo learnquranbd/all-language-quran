@@ -8027,6 +8027,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:59": {
+    "sections": [
+      {
+        "h": {
+          "en": "Mockery Met With a Question",
+          "bn": "ঠাট্টার জবাবে একটি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Qul ya ahla l-kitab: say, O People of the Scripture. In 5:57 and 5:58 some people had turned the believers' religion, and then their call to prayer, into a joke. The reply begins here, and it is a question, not a joke in return. Do you resent us for anything except that we have believed in Allah, in what was sent down to us and in what was sent down before, and that most of you are fasiqun, outside His obedience?",
+            "bn": "কুল ইয়া আহলাল কিতাব: বলুন, হে কিতাবধারীরা। ৫:৫৭ ও ৫:৫৮ আয়াতে দেখা গেছে, কিছু লোক প্রথমে মুমিনদের দ্বীনকে, তারপর তাদের নামাযের ডাককে তামাশা বানিয়েছিল। জবাব শুরু হচ্ছে এখান থেকে, পাল্টা তামাশা দিয়ে নয়, একটি প্রশ্ন দিয়ে। আমরা আল্লাহর ওপর, আমাদের কাছে যা নাযিল হয়েছে তার ওপর আর আগে যা নাযিল হয়েছিল তার ওপর ঈমান এনেছি, আর আপনাদের অধিকাংশ ফাসিক, অর্থাৎ তাঁর আনুগত্যের বাইরে, এ ছাড়া আমাদের ওপর আপনাদের ক্ষোভের আর কী আছে?"
+          },
+          {
+            "en": "Who is being asked? At-Tabari names the Jews and the Christians, and ties the question to what came just before: what do you dislike in us, when you mock our religion and take our call to prayer as sport? Ibn Kathir and the Muyassar narrow it to those who were doing the mocking. So the verse answers people of that time who had ridiculed the faith. It licenses nothing against any living person or community, and it is no line to throw at a Jewish or Christian neighbour in an argument.",
+            "bn": "প্রশ্নটা কাদের করা হচ্ছে? তাবারী ইহুদি ও খ্রিস্টানদের নাম নেন, আর প্রশ্নটাকে জুড়ে দেন ঠিক আগের কথার সঙ্গে: আমাদের মধ্যে কী আপনাদের অপছন্দ যে আমাদের দ্বীন নিয়ে ঠাট্টা করেন, নামাযের ডাককে খেলা বানান? ইবন কাসীর ও মুয়াসসার কথাটাকে সীমিত রাখেন কিতাবধারীদের মধ্যে যারা ঠাট্টা করছিল শুধু তাদের মধ্যে। তাই আয়াতটি জবাব দিচ্ছে সেই সময়ের এমন লোকদের, যারা দ্বীন নিয়ে ঠাট্টা করেছিল। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। তর্কের সময় ইহুদি বা খ্রিস্টান প্রতিবেশীর দিকে ছুড়ে দেওয়ার মতো কথাও এটা নয়।"
+          },
+          {
+            "en": "Tantawi hears two notes in the asking: rejection, and wonder at people who blame the believers for the very thing that deserves praise. He also hears something in the form of address. O People of the Scripture, he explains, means: you whose Book has taught you where blame belongs. To this article that is a striking way to speak to a mocker.",
+            "bn": "এ প্রশ্নে তানতাবী দুটি সুর শুনতে পান: আপত্তিটা নাকচ করা, আর বিস্ময়, কারণ যা প্রশংসার যোগ্য ঠিক তা নিয়েই মুমিনদের দোষ ধরা হচ্ছে। সম্বোধনের ভেতরেও তিনি একটা কথা পান। হে কিতাবধারীরা, মানে তাঁর ব্যাখ্যায়: আপনারা যাদের কিতাবই শিখিয়েছে দোষ কোথায় দিতে হয়। এই লেখার চোখে, যে ঠাট্টা করছে তার সঙ্গে এভাবে কথা বলা সত্যিই লক্ষ করার মতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Verb Tanqimuna Holds",
+          "bn": "তানকিমূন শব্দের ভেতরে কী"
+        },
+        "p": [
+          {
+            "en": "The question turns on one verb, tanqimuna. At-Tabari opens it with two others: do you dislike anything in us, or hold anything against us? Al-Qurtubi gives you are displeased as its meaning, then, under the words it is said, you dislike and you disapprove, and remarks that these lie close together. Both note that Arabs say the verb in two ways, naqama and naqima. It stands also in 9:74 and 85:8, and the reflection on 85:8 sets out its shades.",
+            "bn": "গোটা প্রশ্নটা ঘুরছে একটি ক্রিয়ার ওপর: তানকিমূন। তাবারী তা খোলেন আরও দুটি ক্রিয়া দিয়ে: আমাদের কিছু কি আপনাদের অপছন্দ, কিছু নিয়ে কি মনে রাগ পুষে রেখেছেন? কুরতুবী অর্থ দেন নারাজ হওয়া। তারপর 'বলা হয়' বলে আনেন অপছন্দ করা আর আপত্তি করা, এবং মন্তব্য করেন যে অর্থগুলো কাছাকাছি। দুজনেই জানান, আরবরা ক্রিয়াটি দুভাবে বলে, নাকামা ও নাকিমা। একই ক্রিয়া আছে ৯:৭৪ ও ৮৫:৮ আয়াতে, এর নানা অর্থের কথা পাওয়া যাবে ৮৫:৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi then sets its relatives beside it. Intaqama means to punish, and niqmah is the noun. The family runs from a feeling to an act, and this article, on its own account, finds a warning there. A grudge begins as a dislike nobody has looked at, and in time it may want someone to pay. Once a resentment has to be put into words, it can be judged.",
+            "bn": "কুরতুবী এরপর শব্দটির আত্মীয়দের পাশে এনে বসান। ইনতাকামা মানে শাস্তি দেওয়া, আর এর বিশেষ্য নিকমাহ। পরিবারটা মনের একটা ভাব থেকে শুরু হয়ে কাজ পর্যন্ত ছড়ানো। এর মধ্যে একটা সতর্কবার্তা আছে, এ কথা এই লেখার নিজের। বিদ্বেষ শুরু হয় এমন এক অপছন্দ দিয়ে, যেটাকে কেউ খুঁটিয়ে দেখেনি। সময় পেলে সেটাই হয়তো কারও কাছ থেকে শোধ তুলতে চায়। ক্ষোভকে একবার কথায় বলতে হলে তার বিচারও করা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Visit the Commentators Relate",
+          "bn": "তাফসীরে বলা এক সাক্ষাতের কথা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says it has been mentioned that the verse came down because of some Jewish men. His report, through Ibn Ishaq, reaches Ibn 'Abbas (RA) by way of Sa'id ibn Jubayr or 'Ikrimah (the chain does not settle which). A few men, among them Abu Yasir ibn Akhtab and Rafi' ibn Abi Rafi', asked the Messenger of Allah ﷺ which messengers he believed in. His answer followed the words of 2:136, which name prophets from Ibrahim (AS) onward and make no distinction between them.",
+            "bn": "তাবারী জানান, কয়েকজন ইহুদির কারণে আয়াতটি নাযিল হয়েছে বলে উল্লেখ পাওয়া যায়। বর্ণনাটি তিনি আনেন ইবন ইসহাকের সূত্রে। সনদ ইবন আব্বাস (রাঃ) পর্যন্ত পৌঁছেছে সাঈদ ইবন জুবাইর অথবা ইকরিমার মাধ্যমে, দুজনের কোনজন তা সেখানে ঠিক করে বলা নেই। কয়েকজন লোক আল্লাহর রাসূল ﷺ-এর কাছে এলেন, তাঁদের মধ্যে ছিলেন আবু ইয়াসির ইবন আখতাব ও রাফি ইবন আবী রাফি। জানতে চাইলেন, রাসূলদের মধ্যে কাকে কাকে তিনি মানেন। তাঁর উত্তর ছিল ২:১৩৬ আয়াতের কথা ধরে। সে আয়াত ইবরাহীম (আঃ) থেকে শুরু করে নবীদের নাম নেয়, আর তাঁদের মধ্যে কোনো পার্থক্য করে না।"
+          },
+          {
+            "en": "When he came to 'Isa (AS), the report says, they denied that he was a prophet. In at-Tabari's version they declared that they would not believe in anyone who believed in him. In the version al-Qurtubi and al-Baghawi give, they said they knew of no worse religion. Then the verse came down. None of these commentators grades the report, so it is passed on here as something they relate, and nothing in this article depends on it.",
+            "bn": "বর্ণনায় আছে, কথা যখন ঈসা (আঃ)-এর নামে পৌঁছাল, তাঁরা তাঁর নবুওয়াত অস্বীকার করলেন। তাবারীর ভাষ্যে তাঁরা বললেন, তাঁকে যে মানে, আমরা তাকে মানব না। কুরতুবী ও বাগাভী যে ভাষ্য আনেন, তাতে তাঁরা বললেন, এর চেয়ে মন্দ কোনো দ্বীনের কথা তাঁদের জানা নেই। এরপর আয়াতটি নাযিল হলো। এই তাফসীরকারদের কেউই বর্ণনাটির মান বলেননি। তাই এখানে তা শুধু তাঁদের উদ্ধৃত কথা হিসেবেই জানানো হলো, এই লেখার কোনো কথা এর ওপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "After the report al-Qurtubi adds a remark that does not rest on it. What contradicts itself, he says, is the religion of someone who separates between Allah's prophets, and not the religion of someone who believes in them all. This article hears that first as a check on its own readers. To honour Muhammad ﷺ and speak lightly of 'Isa (AS) or Musa (AS), even in the heat of an argument, would be to let go of part of what this verse has the believers say.",
+            "bn": "বর্ণনাটির পরে কুরতুবী একটি মন্তব্য যোগ করেন, যা ওই বর্ণনার ওপর দাঁড়িয়ে নেই। তিনি বলেন, স্ববিরোধ তার দ্বীনে, যে আল্লাহর নবীদের মধ্যে ভাগাভাগি করে। যে সবাইকে মানে, তার দ্বীনে নয়। এই লেখা কথাটা আগে নিজের পাঠকদের যাচাই হিসেবেই শোনে। মুহাম্মাদ ﷺ-কে সম্মান করলাম, অথচ ঈসা (আঃ) বা মূসা (আঃ) সম্পর্কে হালকা করে কথা বললাম, তা তর্কের উত্তেজনায় হলেও, তাহলে এ আয়াত মুমিনদের মুখে যে কথা দিয়েছে তার একটা অংশ হাতছাড়া হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Things They Had Believed",
+          "bn": "যে তিনটি জিনিস তারা মেনেছিল"
+        },
+        "p": [
+          {
+            "en": "The believers' side of the sentence lists three things. First, we believed in Allah, which at-Tabari explains as affirming Him and His oneness. Second, what was sent down to us, the Qur'an. Third, what was sent down before, the books given to Allah's prophets before our Book; Tantawi names the Torah, the Injil and the Zabur among them. As-Sa'di speaks of all the books and all the prophets, earlier and later, and calls this the most binding of duties.",
+            "bn": "মুমিনদের পক্ষের কথাটায় তিনটি জিনিস আছে। প্রথমত, আমরা আল্লাহর ওপর ঈমান এনেছি। তাবারী এর ব্যাখ্যা দেন: তাঁকে আর তাঁর একত্বকে মেনে নেওয়া। দ্বিতীয়ত, আমাদের কাছে যা নাযিল হয়েছে, অর্থাৎ কুরআন। তৃতীয়ত, আগে যা নাযিল হয়েছিল, অর্থাৎ আমাদের কিতাবের আগে আল্লাহর নবীদের দেওয়া কিতাবগুলো। তানতাবী সেগুলোর মধ্যে তাওরাত, ইনজীল ও যাবূরের নাম করেন। সা'দী বলেন আগের ও পরের সব কিতাব আর সব নবীর কথা, আর একে বলেন সবচেয়ে বড় ফরয।"
+          },
+          {
+            "en": "Look at the third item again; the remark is this article's own. What was sent down before includes the scripture of the very people being asked. The believers are being held to account for honouring Musa (AS) and 'Isa (AS) and the books Allah gave them. The list is offered as a grievance, yet a good part of it is ground the two sides might have shared.",
+            "bn": "তৃতীয় জিনিসটার দিকে আবার তাকান। মন্তব্যটা এই লেখার নিজের। আগে যা নাযিল হয়েছিল, তার মধ্যে তো যাদের প্রশ্ন করা হচ্ছে তাদের কিতাবও আছে। মুমিনরা মূসা (আঃ) ও ঈসা (আঃ)-কে আর আল্লাহর দেওয়া তাঁদের কিতাবকে সম্মান করে, অভিযোগ উঠছে তা নিয়েও। তালিকাটা পেশ হচ্ছে ক্ষোভের কারণ হিসেবে, অথচ এর বড় একটা অংশ দুই পক্ষেরই এক হওয়ার জায়গা হতে পারত।"
+          },
+          {
+            "en": "The commentaries read here relate no other visit as the verse's occasion. One general narration, not attached to the verse, shows how near this creed was kept. In Sahih Muslim (727), Ibn 'Abbas (RA) reports that the Prophet ﷺ used to recite 2:136, whose opening says the same, in the first of the two voluntary rak'ahs at dawn. The reflection on 2:135 to 2:138 gives the wording.",
+            "bn": "এখানে পড়া তাফসীরগুলো আয়াতটির নাযিলের কারণ হিসেবে আর কোনো সাক্ষাতের কথা বলে না। তবে এই ঈমানের কথাগুলো কতটা কাছে রাখা হতো, সাধারণ একটি বর্ণনায় তা দেখা যায়, যদিও বর্ণনাটি এ আয়াতের সঙ্গে যুক্ত নয়। মুসলিমের সহীহ গ্রন্থে (৭২৭) ইবন আব্বাস (রাঃ) জানান, ফজরের দুই রাকাত নফলের প্রথমটিতে নবী ﷺ ২:১৩৬ আয়াত পড়তেন, যার শুরুতে এই একই কথা আছে। হাদীসের ভাষা আছে ২:১৩৫ থেকে ২:১৩৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fault That Is No Fault",
+          "bn": "যে দোষ আসলে দোষ নয়"
+        },
+        "p": [
+          {
+            "en": "Have you any charge against us, or any fault to name, other than this? So Ibn Kathir paraphrases the question, and he answers it at once: and this is no fault and no cause for blame. For him, then, what follows except is not really an exception, since it is no fault at all. He recalls 85:8, where believers were resented only for believing, and 9:74, where people resented being enriched, and a hadith about Ibn Jamil with the same verb, quoted at 13:4.",
+            "bn": "এ ছাড়া আমাদের বিরুদ্ধে আপনাদের কি কোনো অভিযোগ আছে, কোনো দোষ কি দেখাতে পারেন? প্রশ্নটাকে এভাবেই নিজের ভাষায় বলেন ইবন কাসীর, আর সঙ্গে সঙ্গে উত্তর দেন: এটা তো দোষও নয়, নিন্দার বিষয়ও নয়। তাঁর মতে 'ছাড়া'-র পরে যা আসছে তা তাই আসল ব্যতিক্রম নয়, কারণ তা দোষের মধ্যেই পড়ে না। তিনি মনে করিয়ে দেন ৮৫:৮ আয়াতের কথা, সেখানে মুমিনদের ওপর রাগ ছিল শুধু ঈমানের জন্য। আর ৯:৭৪, সেখানে রাগের কারণ ছিল সচ্ছল করে দেওয়া। একই ক্রিয়ায় গড়া ইবন জামীলের হাদীসটিও তিনি আনেন, তার ভাষা আছে ১৩:৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Arabic poets knew this turn of speech. At-Tabari and al-Qurtubi both quote a line of Ibn Qays ar-Ruqayyat: \"They resented nothing in Banu Umayya except that they are forbearing when they are angered\" (our translation). Tantawi passes on another, about a young man of complete character, except that he was so generous that nothing of his wealth remained. The listener waits for the flaw and is handed a virtue. Scholars Tantawi quotes name both this device, praise that looks like blame, and its reverse, and class the verse under the reverse: the only ground offered for resentment is no ground at all.",
+            "bn": "কথা বলার এই ভঙ্গি আরব কবিদের জানা ছিল। তাবারী ও কুরতুবী দুজনেই ইবন কায়স আর-রুকাইয়াতের একটি পঙ্‌ক্তি আনেন: \"বনু উমাইয়ার ওপর তাদের ক্ষোভের কিছুই ছিল না, শুধু এই যে রেগে গেলেও তারা সহনশীল থাকে\" (আমাদের অনুবাদ)। তানতাবী আনেন আরেকটি। এক যুবকের চরিত্রে কোনো কমতি নেই, শুধু সে এত দানশীল যে তার সম্পদের কিছুই আর হাতে থাকে না। শ্রোতা খুঁতের অপেক্ষায় থাকে, হাতে পায় গুণ। তানতাবী যে আলিমদের কথা উদ্ধৃত করেন, তাঁরা এই কৌশল, অর্থাৎ নিন্দার মতো শোনায় এমন প্রশংসা, আর এর উল্টোটা, দুটিরই নাম দেন, আর আয়াতটিকে রাখেন উল্টোটার মধ্যে: ক্ষোভের যে একটিমাত্র ভিত্তি দেখানো হচ্ছে, তা আদৌ কোনো ভিত্তি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Last Clause Attaches",
+          "bn": "শেষ কথাটি কোথায় জুড়বে"
+        },
+        "p": [
+          {
+            "en": "Then comes the difficult part: wa-anna aktharakum fasiqun, and that most of you are fasiqun. How can this be one of the things they resent? Ibn Kathir joins it to what the believers believe: we have believed in Allah and in the books, and we have believed that most of you have left the straight path. The Muyassar reads it the same way. Here the clause is a conviction the believers hold, and part of what the others dislike in them.",
+            "bn": "এরপর কঠিন অংশটা: ওয়া আন্না আকসারাকুম ফাসিকূন, আর এই যে আপনাদের অধিকাংশ ফাসিক। এটা আবার তাদের ক্ষোভের কারণের মধ্যে পড়ে কীভাবে? ইবন কাসীর কথাটাকে জুড়ে দেন মুমিনদের বিশ্বাসের সঙ্গে: আমরা আল্লাহ ও কিতাবগুলোর ওপর ঈমান এনেছি, আর এটাও বিশ্বাস করেছি যে আপনাদের অধিকাংশ সোজা পথ ছেড়ে গেছেন। মুয়াসসারও একইভাবে পড়েন। এ পাঠে বাক্যটি মুমিনদের একটি বিশ্বাসের কথা, আর মুমিনদের মধ্যে যা যা তাদের অপছন্দ, এ বিশ্বাসও তার একটি।"
+          },
+          {
+            "en": "At-Tabari joins the clause to what is resented: you resent in us only our faith in Allah and your own fisq. Al-Baghawi has the same pair, and explains: you disliked our faith while knowing we were right, having stayed as you were for love of position and wealth. Al-Qurtubi reports two views without names. One likens it to saying, do you hold anything against me except that I am chaste and you are immoral? The other hears a reason: because most of you are fasiqun, you resent this in us.",
+            "bn": "তাবারী কথাটাকে জুড়ে দেন ক্ষোভের বিষয়ের সঙ্গে: আমাদের মধ্যে আপনাদের ক্ষোভ শুধু আল্লাহর ওপর আমাদের ঈমান আর আপনাদের নিজেদের ফিসক নিয়ে। বাগাভীও একই জোড়া আনেন, সঙ্গে ব্যাখ্যা দেন: আমরা যে সঠিক তা জেনেও আমাদের ঈমান আপনাদের ভালো লাগেনি, কারণ নেতৃত্ব আর সম্পদের মোহে আপনারা আগের অবস্থানেই থেকে গেছেন। কুরতুবী নাম ছাড়া দুটি মত জানান। এক মতে এটা এমন বলার মতো: আমি চরিত্রবান আর আপনি চরিত্রহীন, এ ছাড়া আমার ওপর আপনার আর কী ক্ষোভ? অন্য মতে এখানে আছে কারণ: আপনাদের অধিকাংশ ফাসিক বলেই আমাদের এ জিনিস আপনাদের সহ্য হয় না।"
+          },
+          {
+            "en": "Tantawi's own paraphrase takes the clause as a reason too: faith like this is to be praised, but because most of you stand outside it, you disliked it in us and envied us for it. He then passes on several parsings from al-Jamal, the conviction and the cause among them. This article chooses none. As it seems to us, they face one way: the question ends by asking the critics to look at themselves.",
+            "bn": "তানতাবীর নিজের ব্যাখ্যাতেও বাক্যটি একটি কারণ: এমন ঈমান তো প্রশংসার জিনিস, কিন্তু আপনাদের অধিকাংশ এর বাইরে বলেই আমাদের মধ্যে তা আপনাদের ভালো লাগেনি, এ নিয়ে আমাদের হিংসা করেছেন। এরপর আল-জামালের কাছ থেকে তিনি শব্দগুলো ভাঙার কয়েকটি উপায় দেখান। তার মধ্যে বিশ্বাসের পাঠও আছে, কারণের পাঠও আছে। এই লেখা কোনোটি বেছে নেয় না। তবে আমাদের মনে হয়, সবগুলোর মুখ একই দিকে: প্রশ্নটা শেষ হয় সমালোচকদের নিজেদের দিকে তাকাতে বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Most of You, Never All",
+          "bn": "অধিকাংশ, কখনোই সবাই নয়"
+        },
+        "p": [
+          {
+            "en": "Fasiqun, for at-Tabari, are people who oppose Allah's command and have gone out of obedience to Him. Ibn Kathir says: gone out from the straight path. Where this faith is missing, as-Sa'di speaks of disbelief as well as fisq, and Ma'arif al-Qur'an has the phrase outside the fold of Faith; those are their own words, applied here to nobody living. And the verse says it of aktharakum, most of you. Ma'arif stops at this: most, not all. Among them were people who followed the Torah and the Injil before the Prophet ﷺ came, and who believed in him and followed the Qur'an once he had come.",
+            "bn": "তাবারীর কাছে ফাসিকূন হলো তারা, যারা আল্লাহর আদেশের বিরুদ্ধে চলে আর তাঁর আনুগত্য থেকে বেরিয়ে গেছে। ইবন কাসীর বলেন: সোজা পথ থেকে বেরিয়ে যাওয়া। এই ঈমান যেখানে নেই, সেখানে সা'দী ফিসকের সঙ্গে কুফরের কথাও বলেন, আর মাআরিফুল কুরআনের ভাষা হলো ঈমানের গণ্ডির বাইরে। কথাগুলো তাঁদের নিজেদের, এখানে জীবিত কারও ওপর তা প্রয়োগ করা হচ্ছে না। আর আয়াত কথাটা বলেছে আকসারাকুম, আপনাদের অধিকাংশ সম্পর্কে। মাআরিফ এখানে থামে: অধিকাংশ, সবাই নয়। তাদের মধ্যে এমন মানুষও ছিলেন, যাঁরা নবী ﷺ আসার আগে তাওরাত ও ইনজীল মেনে চলতেন, আর তিনি আসার পর তাঁর ওপর ঈমান এনে কুরআনের অনুসরণ শুরু করেন।"
+          },
+          {
+            "en": "Tantawi counts this among the marks of the Qur'an's eloquence, its fairness in judging and its care in wording: the judgment is not spread over everyone, so the believing few stay outside it. He compares 5:66, where a moderate community is named before the many. The reflection on 3:113 to 3:115 describes some of those who stood apart. Even in the middle of an argument, the Qur'an does not round a number up.",
+            "bn": "তানতাবী এটিকে কুরআনের বাগ্মিতা, বিচারে ইনসাফ আর শব্দ বাছাইয়ে সতর্কতার নমুনা বলে গণ্য করেন। রায়টা সবার ওপর ছড়িয়ে দেওয়া হয়নি, যাতে ঈমানদার অল্প কয়জন এর বাইরে থাকেন। পাশে তিনি রাখেন ৫:৬৬ আয়াত, সেখানে অনেকের কথা বলার আগে মধ্যপন্থী একটি দলের কথা এসেছে। যাঁরা আলাদা ছিলেন, তাঁদের কারও কারও কথা আছে ৩:১১৩ থেকে ৩:১১৫ আয়াতের আলোচনায়। তর্কের মাঝখানেও কুরআন হিসাবটা বাড়িয়ে 'সবাই' বলে না।"
+          },
+          {
+            "en": "The limit stated at the start holds here too. What the commentators say of motives concerns the people of that dispute. The verse gives no leave to insult anyone, to guess at a heart, or to call a neighbour or colleague fasiq. The word came by revelation for the Prophet ﷺ to say, not as a label for us, nor as a winning line in a debate. The same surah commands justice even toward people we dislike (5:8).",
+            "bn": "শুরুতে যে সীমার কথা বলা হয়েছে, তা এখানেও খাটে। মনের উদ্দেশ্য নিয়ে তাফসীরকারেরা যা বলেছেন, তা সেই বিতর্কের মানুষদের সম্পর্কেই। কাউকে অপমান করা, কারও মনের খবর আন্দাজ করা, প্রতিবেশী বা সহকর্মীকে ফাসিক ডাকা, কোনোটারই অনুমতি এতে নেই। কথাটা নবী ﷺ-কে ওহীর মাধ্যমে বলতে দেওয়া হয়েছিল। আমাদের হাতে তা তকমা হিসেবে তুলে দেওয়া হয়নি, বিতর্কে জেতার কথা হিসেবেও নয়। এই সূরাই তো অপছন্দের মানুষের প্রতিও ইনসাফ করতে আদেশ দেয় (৫:৮)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before I Name a Fault",
+          "bn": "কারও দোষ ধরার আগে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends his comment on the one who criticises. Those who were themselves outside Allah's obedience, he says, would have done better to keep silent; had they been free of such faults, their attack on the believers would have been a lighter evil than attacking while guilty. He says it of those mockers. This article only borrows his measure and turns it inward. The complaint I am about to make about someone's prayer, dress or manners: have I asked first how I stand in the same matter?",
+            "bn": "সা'দী তাঁর আলোচনা শেষ করেন সমালোচককে নিয়ে। তিনি বলেন, যারা নিজেরাই আল্লাহর আনুগত্যের বাইরে, তাদের চুপ থাকাই ভালো ছিল। তারা যদি নিজেরা এসব দোষ থেকে মুক্ত হতো, তবু মুমিনদের নিন্দা করা মন্দই হতো, তবে দোষ নিয়ে নিন্দা করার চেয়ে তা হালকা মন্দ। কথাটা তিনি বলেন সেই ঠাট্টাকারীদের সম্পর্কে। এই লেখা তাঁর কাছ থেকে শুধু মাপকাঠিটা নেয়, আর তা ঘোরায় নিজের দিকে। কারও নামায, পোশাক বা আচরণ নিয়ে যে অভিযোগটা করতে যাচ্ছি, একই ব্যাপারে আমি নিজে কোথায় দাঁড়িয়ে আছি, তা কি আগে জেনে নিয়েছি?"
+          },
+          {
+            "en": "A second check is for the days when I am resented. It is easy to decide that whoever dislikes me dislikes my faith, a habit the reflection on 7:126 questions too. Sometimes it really is my faith, and then the verse is a comfort. But the question only works if the answer is true. If people are tired of my sharp tongue, my lateness or my contempt, I cannot shelter behind 5:59. Let faith be all that is left for anyone to hold against me.",
+            "bn": "আরেকটা যাচাই আছে সেই দিনগুলোর জন্য, যখন ক্ষোভটা আমারই ওপর। সহজেই ধরে নেওয়া যায়, যে আমাকে অপছন্দ করে সে আসলে আমার ঈমানকেই অপছন্দ করে। ৭:১২৬ আয়াতের আলোচনাতেও এই অভ্যাস নিয়ে প্রশ্ন আছে। কখনো কখনো কারণটা সত্যিই আমার ঈমান। তখন আয়াতটি সান্ত্বনা দেয়। কিন্তু প্রশ্নটা তখনই খাটে, যখন উত্তরটা সত্যি। মানুষ যদি আমার ধারালো কথা, দেরি করার অভ্যাস বা তাচ্ছিল্যে বিরক্ত হয়ে থাকে, তাহলে ৫:৫৯ আয়াতের আড়ালে দাঁড়ানোর সুযোগ আমার নেই। আমার বিরুদ্ধে কারও কিছু বলার থাকলে তা যেন শুধু ঈমানটুকুই হয়।"
+          },
+          {
+            "en": "Last, the manner. Mocked, the Prophet ﷺ was told to ask, and to say what he believed in words anyone could follow: Allah, what came to us, what came before. At a dinner table or under a hostile comment, could I do the same, calmly, and stop there? And the person I have quietly disliked for months: if I were asked tonight what I hold against him, would I have an answer I could say to his face?",
+            "bn": "শেষে মনে রাখার মতো হলো ভঙ্গিটা। ঠাট্টার মুখে নবী ﷺ-কে বলা হলো প্রশ্ন করতে, আর এমন কথায় নিজের ঈমান জানাতে যা যে কেউ বুঝতে পারে: আল্লাহ, আমাদের কাছে যা এসেছে, আগে যা এসেছিল। খাবার টেবিলে বা কোনো কটু মন্তব্যের নিচে আমি কি শান্তভাবে এটুকু বলে সেখানেই থামতে পারতাম? আর যে মানুষটাকে মাসের পর মাস চুপচাপ অপছন্দ করে আসছি, আজ রাতে কেউ যদি জানতে চায় তার ওপর আমার ক্ষোভ কিসের, আমার কাছে কি এমন উত্তর আছে যা তার মুখের ওপর বলা যায়?"
+          }
+        ]
+      }
+    ]
+  },
   "5:60": {
     "sections": [
       {
