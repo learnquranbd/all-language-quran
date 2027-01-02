@@ -81057,6 +81057,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take the oldest advice as if it were given to you this morning: be mindful of Allah. He needs nothing from you, so every gain in keeping it is yours.",
     "lessonBn": "সবচেয়ে পুরোনো উপদেশটা এমনভাবে নিন যেন আজ সকালেই আপনাকে দেওয়া হলো: আল্লাহর তাকওয়া রাখুন। আপনার কাছে তাঁর কিছুই দরকার নেই, তাই মানলে লাভের সবটুকু আপনারই।"
+  },
+  "33:58": {
+    "reflectionEn": "Some hurts leave a mark that can be seen. Most do not. A remark about someone's family, a guess about her character passed on as news, a shove in a queue, a silence arranged so that one person feels it. This verse gathers all of it under one word, harm, and asks a single question: what had they done? If the answer is nothing, then whoever caused it walks away carrying two things, a slander and a plain sin. They may feel lighter for having said it. Allah says they are loaded. And if I am the one who was hurt, this verse is on my side before I have explained myself to anyone. So I look at my words this week and ask who is still sore from them.",
+    "reflectionBn": "কিছু আঘাতের দাগ চোখে দেখা যায়, বেশির ভাগেরই যায় না। কারও বংশ নিয়ে একটা খোঁচা। কোনো মেয়ের চরিত্র নিয়ে নিছক অনুমান, যা খবর হয়ে ছড়িয়ে গেল। লাইনে দাঁড়িয়ে একটা ধাক্কা। সবাই মিলে চুপ করে যাওয়া, যাতে একজনের গায়ে লাগে। এ আয়াত সবকিছুকে এক শব্দে ধরে, কষ্ট দেওয়া, তারপর একটাই প্রশ্ন রাখে: তারা কী করেছিল? উত্তর যদি হয় 'কিছুই না', তবে কষ্ট যে দিল সে দুটো বোঝা কাঁধে নিয়ে ফিরল, অপবাদ আর স্পষ্ট গুনাহ। কথাটা বলে তার হয়তো হালকা লাগছে, অথচ আল্লাহ বলছেন সে বোঝা তুলেছে। আর কষ্টটা যদি আমিই পেয়ে থাকি, কাউকে কিছু বোঝানোর আগেই এ আয়াত আমার পক্ষে দাঁড়িয়ে গেছে। তাই এ সপ্তাহে নিজের বলা কথাগুলোর দিকে ফিরে তাকাই। ভাবি, কার মনে সেগুলো এখনো বিঁধে আছে?",
+    "pointsEn": [
+      "Whose family, work, looks or way of speaking have I joked about, knowing it was heavy for them to hear?",
+      "What did I pass on about someone this month that I had never checked?",
+      "When I say that a person deserved it, what exactly had they done, and who made me their judge?",
+      "Is there someone who was good to me and got hurt in return, and what would putting that right look like?",
+      "If I have been slandered, can I let Allah's knowledge of the truth steady me while I seek what is fair?"
+    ],
+    "pointsBn": [
+      "কার বংশ, পেশা, চেহারা বা কথা বলার ধরন নিয়ে আমি ঠাট্টা করেছি, অথচ জানতাম শুনতে তার কষ্ট হবে?",
+      "এ মাসে কারও সম্পর্কে এমন কী কথা ছড়িয়েছি, যা একবারও যাচাই করিনি?",
+      "যখন বলি 'ওর এটা পাওনা ছিল', তখন সে আসলে কী করেছিল? আর আমাকে তার বিচারক বানাল কে?",
+      "এমন কেউ কি আছেন যিনি আমার ভালো করেছেন, অথচ বদলে পেয়েছেন কষ্ট? সেটা শুধরে নিতে আমি কী করতে পারি?",
+      "আমার নামে অপবাদ রটে থাকলে, ন্যায্য পথে তার প্রতিকার চাইতে চাইতে কি এ কথায় মন শক্ত রাখতে পারি যে সত্যটা আল্লাহ জানেন?"
+    ],
+    "lessonEn": "Do not hurt people with your words or your hands. And if you are the one hurt for nothing, remember that Allah has already called it a slander and a manifest sin.",
+    "lessonBn": "কথায় বা হাতে মানুষকে কষ্ট দেবেন না। আর বিনা দোষে কষ্টটা যদি আপনিই পেয়ে থাকেন, মনে রাখুন, আল্লাহ নিজেই একে অপবাদ আর স্পষ্ট গুনাহ বলে দিয়েছেন।"
   }
 };
 

@@ -7083,6 +7083,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:58": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Second Half of the Warning",
+          "bn": "সতর্কবাণীর বাকি অর্ধেক"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhina yu'dhuna l-mu'minina wa-l-mu'minati bi-ghayri ma ktasabu fa-qadi htamalu buhtanan wa-ithman mubina: and those who harm believing men and believing women for other than what they have earned have taken on themselves a slander and a manifest sin. The verb yu'dhuna, they harm, is carried over from 33:57, where the ones harmed are Allah and His Messenger ﷺ. Tantawi, in al-Wasit, hears a severe threat followed by another. This time it protects ordinary people, and the women are named beside the men.",
+            "bn": "ওয়াল্লাযীনা ইউযূনাল মুমিনীনা ওয়াল মুমিনাতি বিগাইরি মাকতাসাবূ ফাকাদিহতামালূ বুহতানাওঁ ওয়া ইসমাম মুবীনা: আর যারা মুমিন পুরুষ ও মুমিন নারীদের কষ্ট দেয় এমন কিছুর জন্য যা তারা করেনি, তারা নিজেদের উপর তুলে নিল অপবাদ আর স্পষ্ট গুনাহ। ইউযূনা, 'তারা কষ্ট দেয়', ক্রিয়াটি এসেছে ৩৩:৫৭ আয়াত থেকেই। সেখানে কষ্ট দেওয়ার কথা ছিল আল্লাহ ও তাঁর রাসূল ﷺ-কে। তানতাবী আল-ওয়াসীত গ্রন্থে বলেন, এক কঠিন হুঁশিয়ারির পর এলো আরেকটি। এবার তা আগলে রাখছে সাধারণ মানুষকে, আর পুরুষদের পাশে নারীদের কথাও বলা হয়েছে আলাদা করে।"
+          },
+          {
+            "en": "One phrase here is missing from 33:57: for other than what they have earned. The reflection on 33:57 gives al-Qurtubi's reason for that. Two others explain it from the human side. Tantawi says that people by their nature push against one another, overstep and hurt each other, which cannot be imagined of Allah and His Messenger ﷺ. Ma'arif al-Qur'an says an ordinary believer may have done something wrong that brings a lawful consequence, while nothing could ever justify hurting Allah or His Messenger ﷺ. Al-Qurtubi still counts harm to believers as a major sin.",
+            "bn": "এখানে এমন একটি কথা আছে যা ৩৩:৫৭ আয়াতে নেই: 'যা তারা করেনি তার জন্য'। কুরতুবী এর যে কারণ দেখান, তা ৩৩:৫৭ আয়াতের আলোচনায় আছে। আরও দুজন ব্যাখ্যা করেন মানুষের দিক থেকে। তানতাবী বলেন, মানুষ স্বভাবতই একে অন্যকে ঠেলে, সীমা ছাড়ায়, কষ্ট দেয়। আল্লাহ ও তাঁর রাসূল ﷺ সম্পর্কে এমন কিছু ভাবাই যায় না। মাআরিফুল কুরআন বলে, সাধারণ কোনো মুমিন এমন অন্যায় করে থাকতে পারে যার বৈধ পরিণাম তাকে ভোগ করতে হয়। কিন্তু আল্লাহ বা তাঁর রাসূল ﷺ-কে কষ্ট দেওয়ার পক্ষে কোনো যুক্তিই হতে পারে না। তবু মুমিনকে কষ্ট দেওয়াকে কুরতুবী কবীরা গুনাহ বলেই গণ্য করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Picking at People to Shame Them",
+          "bn": "লজ্জা দিতে খুঁত খোঁজা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens with Mujahid, who explained yu'dhuna by another verb, yaqfuna. It appears to be the verb of 17:36, la taqfu, whose range from following a track to false accusation is laid out in the reflection there. At-Tabari spells out what Mujahid's gloss yields: they go after believing men and women and find fault with them, seeking to disgrace them. Al-Baghawi has Mujahid in other words: they attack them with talk and accuse them without any offence.",
+            "bn": "তাবারী শুরু করেন মুজাহিদকে দিয়ে। মুজাহিদ ইউযূনা শব্দটি বুঝিয়েছেন আরেকটি ক্রিয়া দিয়ে, ইয়াকফূনা। মনে হয় এটি ১৭:৩৬ আয়াতের 'লা তাকফু'-রই ক্রিয়া। পায়ের ছাপ ধরে চলা থেকে মিথ্যা দোষারোপ পর্যন্ত এর অর্থ কতদূর ছড়ায়, তা ওই আয়াতের আলোচনায় আছে। মুজাহিদের কথা থেকে কী দাঁড়ায়, তাবারী তা খুলে বলেন: তারা মুমিন নারী-পুরুষের পেছনে লাগে আর তাদের দোষ ধরে, যাতে তাদের অপদস্থ করা যায়। বাগাভীর কিতাবে মুজাহিদের কথাটি এসেছে অন্য শব্দে: তারা তাদের নিয়ে কটু কথা বলে আর বিনা অপরাধে দোষ চাপায়।"
+          },
+          {
+            "en": "Ibn Kathir describes the same thing as a story being told. They ascribe to believers what those people are innocent of and never did. The clear slander, he says, is that something they did not do is related or passed on about them, by way of finding fault and belittling. He uses both verbs, so, as we read him, whoever repeats the tale or forwards the post stands beside whoever began it. Among his examples is talk that belittles the Companions, though Allah has said that He is pleased with the Emigrants and the Helpers. The test before repeating any report is in the reflection on 49:6.",
+            "bn": "ইবন কাসীর একই ব্যাপার বোঝান মুখে মুখে ফেরা গল্পের ছবি দিয়ে। মুমিনরা যা থেকে মুক্ত, যা তারা কখনো করেনি, তা-ই তাদের নামে চালানো হয়। তাঁর ভাষায় স্পষ্ট অপবাদ এটাই: মুমিনরা যা করেনি, দোষ ধরা আর ছোট করার জন্য তাদের নামে তা বলা বা পৌঁছে দেওয়া। ক্রিয়া এখানে দুটি, বলা আর পৌঁছে দেওয়া। আমরা এ থেকে বুঝি, গল্পটা যে শুরু করল, তার পাশেই দাঁড়িয়ে আছে সে, যে সেটা আবার শোনাল বা পোস্টটা শেয়ার করল। তাঁর দেওয়া উদাহরণের মধ্যে আছে সাহাবীদের ছোট করে বলা কথা, অথচ আল্লাহ জানিয়েছেন, তিনি মুহাজির ও আনসারদের উপর সন্তুষ্ট। কোনো খবর ছড়ানোর আগে কীভাবে যাচাই করতে হয়, তা আছে ৪৯:৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Weighs on the Hearer",
+          "bn": "যে কথা মনে ভার হয়ে বসে"
+        },
+        "p": [
+          {
+            "en": "Others draw the circle wider than talk. Al-Muyassar says by word or by deed. Al-Qurtubi says that harming believers also happens through ugly acts and ugly words, such as slander and gross, invented denial. Tantawi lists where it can land: on their honour, on their persons, or on anything else that belongs to them. So Mujahid and Ibn Kathir describe speech, while these three let the word harm take in the hand as well.",
+            "bn": "অন্যরা বৃত্তটা আঁকেন কথার চেয়ে বড় করে। মুয়াসসার বলে, কথায় বা কাজে। কুরতুবী বলেন, মুমিনকে কষ্ট দেওয়া হয় কুৎসিত কাজ দিয়েও, কুৎসিত কথা দিয়েও; যেমন অপবাদ, আর বানিয়ে বলা জঘন্য মিথ্যা। আঘাতটা কোথায় কোথায় লাগতে পারে, তানতাবী তার তালিকা দেন: তাদের সম্মানে, তাদের শরীরে, কিংবা তাদের আর যা কিছু আছে তাতে। মুজাহিদ আর ইবন কাসীর তাহলে মুখের কথার বর্ণনা দিচ্ছেন, আর এ তিনটি ব্যাখ্যায় 'কষ্ট' শব্দের ভেতরে হাতের কাজও ঢুকে যায়।"
+          },
+          {
+            "en": "Al-Qurtubi then passes on a view that reaches into everyday life. It has been said, he writes, that harm includes taunting a person over a lineage people look down on, or a trade they look down on, or anything that is heavy for him when he hears it, because harming him is forbidden on the whole. We would add that none of those taunts has to be a lie. A man's father may really have swept streets, and a woman may really speak with a village accent. What makes it harm is the use the fact is put to. The reflection on 49:11 takes up mockery and wounding names.",
+            "bn": "এরপর কুরতুবী এমন একটি মত শোনান যা একেবারে রোজকার জীবনে ঢুকে পড়ে। তিনি লেখেন, বলা হয়েছে, কষ্ট দেওয়ার মধ্যে এগুলোও পড়ে: লোকে যে বংশকে ছোট চোখে দেখে তা নিয়ে খোঁটা দেওয়া, যে পেশাকে ছোট ভাবে তা নিয়ে খোঁটা দেওয়া, কিংবা এমন যেকোনো কথা যা শুনলে মানুষটার মন ভারী হয়। কারণ তাকে কষ্ট দেওয়া মোটের উপর হারাম। আমরা এটুকু যোগ করি: এসব খোঁটা মিথ্যা হতে হবে, এমন নয়। কারও বাবা হয়তো সত্যিই রাস্তা ঝাড়ু দিতেন, কেউ হয়তো সত্যিই গ্রামের টানে কথা বলেন। সত্যটাকে যে কাজে লাগানো হলো, কষ্ট সেখানেই। বিদ্রূপ আর মন্দ নামে ডাকা নিয়ে আলোচনা আছে ৪৯:১১ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Something They Never Did",
+          "bn": "যে কাজ তারা করেইনি"
+        },
+        "p": [
+          {
+            "en": "Bi-ghayri ma ktasabu: for other than what they have earned. Mujahid gives the verb its plainest sense, what they did, and at-Tabari explains the phrase that way: for something they have not done. Al-Muyassar has without a sin they committed. As-Sa'di turns it toward what is due: without any offence on their part that would make the harm due. Ma'arif al-Qur'an puts the same idea as a rule: it is forbidden to cause a Muslim any pain or hurt without a justification that the Shari'ah recognises.",
+            "bn": "বিগাইরি মাকতাসাবূ: যা তারা অর্জন করেনি তার জন্য। মুজাহিদ ক্রিয়াটির একেবারে সোজা অর্থ দেন, 'যা তারা করেছে'। তাবারীও কথাটি সেভাবেই বোঝান: এমন কিছুর জন্য যা তারা করেনি। মুয়াসসারের ভাষায়, তারা কোনো গুনাহ করেনি, তবু। সা'দী দেখেন পাওনার দিকটা: তাদের তরফ থেকে এমন কোনো অপরাধ ছাড়াই, যা ওই কষ্টকে প্রাপ্য করে। একই ভাব মাআরিফুল কুরআন বলে বিধানের আকারে: শরীয়ত যে কারণকে স্বীকৃতি দেয়, তেমন কারণ ছাড়া কোনো মুসলিমকে কোনো রকম ব্যথা বা কষ্ট দেওয়া হারাম।"
+          },
+          {
+            "en": "The phrase can be misheard, so this page adds a caution of its own. It does not say that whoever has done something wrong may now be hurt by anyone who likes. A lawful consequence belongs to those with the authority to weigh a case, and it stops at its limit. It is not a licence for insults, for a beating at home, or for a crowd online. Even a true fault, spoken of behind a person's back in a way he would dislike, is called backbiting in the hadith given in the reflection on 49:12 and 49:13. The phrase defends the innocent. It hands no weapon to the angry.",
+            "bn": "কথাটা ভুল কানে শোনা সহজ, তাই এ আলোচনার নিজের তরফ থেকে একটা সতর্কতা। আয়াত বলছে না যে কেউ অন্যায় করে থাকলে এখন যার ইচ্ছা সে-ই তাকে কষ্ট দিতে পারে। বৈধ শাস্তির ভার তাঁদের, বিচার করার দায়িত্ব যাঁদের হাতে, আর তা নিজের সীমায় গিয়ে থামে। গালাগালি, ঘরের ভেতরে মারধর, কিংবা অনলাইনে দল বেঁধে ঝাঁপিয়ে পড়া, এসবের ছাড়পত্র এখানে নেই। দোষটা যদি সত্যিও হয়, আড়ালে তা এমনভাবে বলা যা শুনলে তার খারাপ লাগত, সেটাও গীবত। ৪৯:১২ ও ৪৯:১৩ আয়াতের আলোচনায় দেওয়া হাদীস এ কথাই বলে। বাক্যটি নির্দোষকে রক্ষা করে, রাগী মানুষের হাতে অস্ত্র তুলে দেয় না।"
+          },
+          {
+            "en": "The same care is owed by people who correct others. A parent, a teacher, a husband or a manager may say, I am only setting them straight. This too is our own reflection, not a commentator's: having a duty to correct someone does not settle whether the hurt was deserved. The question stays the same: what had they done? If the answer is nothing, or nothing that called for this, then the correction has itself become the harm. When someone is left humiliated, that is the moment to stop and ask it again.",
+            "bn": "যাঁরা অন্যকে শোধরান, এ সতর্কতা তাঁদেরও দরকার। বাবা-মা, শিক্ষক, স্বামী বা অফিসের কর্তা বলতে পারেন, আমি তো শুধু ওকে সোজা পথে আনছি। এটাও আমাদের নিজেদের ভাবনা, কোনো তাফসীরকারের কথা নয়: শোধরানোর দায়িত্ব থাকলেই প্রমাণ হয় না যে কষ্টটা তার পাওনা ছিল। প্রশ্ন একই থাকে: সে কী করেছিল? উত্তর যদি হয় 'কিছুই না', কিংবা এমন কিছু যার জন্য এতটা পাওনা ছিল না, তবে শোধরানোটাই কষ্ট দেওয়া হয়ে গেছে। কেউ অপমানিত হয়ে পড়লে সেটাই থামার সময়, প্রশ্নটা আবার করার সময়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How a Blow Can Be Slander",
+          "bn": "আঘাত কীভাবে অপবাদ হয়"
+        },
+        "p": [
+          {
+            "en": "Fa-qadi htamalu: they have loaded themselves. As-Sa'di adds, on their backs. Al-Qurtubi calls the verse the counterpart of 4:112, about a person who throws his own sin at someone innocent, since both end on the same pair, buhtan and a manifest sin. The image of the load and the root of buhtan are explained in the reflection there. At-Tabari's words here are strong: falsehood, lying and hideous fabrication, buhtan being the vilest kind of lie. Tantawi calls it an outright lie that minds do not accept.",
+            "bn": "ফাকাদিহতামালূ: তারা নিজেদের উপর বোঝা তুলে নিল। সা'দী যোগ করেন, নিজেদের পিঠে। কুরতুবী বলেন, এ আয়াত ৪:১১২ আয়াতের অনুরূপ, যেখানে একজন নিজের গুনাহ ছুড়ে দেয় নির্দোষ কারও দিকে। দুটি আয়াতই শেষ হয়েছে একই জোড়া দিয়ে, বুহতান আর স্পষ্ট গুনাহ। বোঝার ছবিটা আর বুহতান শব্দের মূল নিয়ে কথা আছে ওই আয়াতের আলোচনায়। এখানে তাবারীর শব্দগুলো কড়া: মিথ্যা, অসত্য আর জঘন্য বানোয়াট কথা; বুহতান হলো সবচেয়ে কুৎসিত মিথ্যা। তানতাবীর ভাষায় এ এমন ডাহা মিথ্যা যা বুদ্ধি মেনে নেয় না।"
+          },
+          {
+            "en": "Yet slander is a word for speech. If harm can also be a blow, how is a blow a buhtan? As-Sa'di's gloss suggests an answer. It is buhtan, he says, because they harmed them without cause, and a manifest sin because they transgressed against them and violated a sanctity Allah had commanded them to respect. To this page that means undeserved harm speaks: it tells everyone watching that the person had it coming, and that is false. On mubin, manifest, at-Tabari says the sin makes plain to whoever hears of it that it is sin and falsehood.",
+            "bn": "কিন্তু অপবাদ তো মুখের কথার নাম। কষ্ট যদি হাতের আঘাতও হয়, তবে আঘাত বুহতান হয় কী করে? সা'দীর ব্যাখ্যায় একটা জবাবের ইশারা আছে। তিনি বলেন, এটা বুহতান, কারণ তারা কোনো কারণ ছাড়াই কষ্ট দিয়েছে। আর এটা স্পষ্ট গুনাহ, কারণ তারা তাদের উপর সীমা ছাড়িয়েছে এবং এমন মর্যাদা নষ্ট করেছে যাকে সম্মান করতে আল্লাহ আদেশ দিয়েছেন। এ থেকে আমাদের মনে হয়, বিনা দোষে দেওয়া কষ্ট নিজেই কথা বলে। যারা দেখছে তাদের সে বলে, এ লোকের এটাই পাওনা ছিল, আর কথাটা মিথ্যা। মুবীন, অর্থাৎ স্পষ্ট, শব্দে তাবারী বলেন: যে-ই শোনে, তার কাছে এ গুনাহ নিজেই খুলে দেয় যে এ গুনাহ আর মিথ্যা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Safe From Tongue and Hand",
+          "bn": "জিহ্বা ও হাত থেকে নিরাপদ"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an sets a hadith beside the verse, from at-Tirmidhi (2627), who grades it hasan sahih. Abu Hurayrah (RA) narrated that the Messenger of Allah ﷺ said: \"The Muslim is the one from (the harm of) whose tongue and hand (other) Muslims are safe, and the believer is the one with whom the people trust their blood and their wealth.\" An-Nasa'i (4995) has the first half with the people in place of Muslims. The verse names believers, but it gives no leave to harm anyone else. A narration from another Companion with a similar opening is in the reflection on 2:218.",
+            "bn": "মাআরিফুল কুরআন আয়াতের পাশে একটি হাদীস রাখে। এটি আছে তিরমিযীতে (২৬২৭), আর তিরমিযী একে বলেছেন হাসান সহীহ। আবু হুরায়রা (রাঃ) বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: \"মুসলিম সে-ই, যার জিহ্বা ও হাত থেকে মুসলিমরা নিরাপদ থাকে। আর মুমিন সে-ই, যাকে মানুষ নিজেদের রক্ত ও সম্পদের ব্যাপারে নিরাপদ মনে করে।\" (আমাদের অনুবাদ) নাসাঈর বর্ণনায় (৪৯৯৫) প্রথম অংশে 'মুসলিমরা'-র জায়গায় আছে 'মানুষ'। আয়াতে মুমিনদের কথা বলা হয়েছে, তবে অন্য কাউকে কষ্ট দেওয়ার অনুমতি এতে নেই। প্রায় একই কথায় শুরু হওয়া আরেক সাহাবীর একটি বর্ণনা আছে ২:২১৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn Kathir brings the hadith that separates backbiting from slander, from Abu Dawud and at-Tirmidhi; its wording from Muslim is in the reflection on 4:112. He also relays from Ibn Abi Hatim a report on how grave it is to violate a Muslim's honour, without grading it, so it is only mentioned here. A narration on that subject stands in Abu Dawud (4876), who gives no grading. Sa'id ibn Zayd (RA) reports from the Prophet ﷺ: \"Among the worst of usury is going to lengths against a Muslim's honour without right\" (our translation). No commentary read here ties that wording to this verse.",
+            "bn": "গীবত আর অপবাদের তফাত যে হাদীসে, ইবন কাসীর তা আনেন আবু দাউদ ও তিরমিযী থেকে। মুসলিমের বর্ণনায় তার শব্দগুলো আছে ৪:১১২ আয়াতের আলোচনায়। মুসলিমের সম্মান নষ্ট করা কত গুরুতর, এ নিয়ে ইবন আবী হাতিমের একটি বর্ণনাও তিনি আনেন, তবে তার মান জানান না। তাই এখানে শুধু উল্লেখটুকু থাকল। একই বিষয়ে আবু দাউদে একটি হাদীস আছে (৪৮৭৬), তিনি তার কোনো মান বলেননি। সাঈদ ইবন যায়দ (রাঃ) নবী ﷺ থেকে বর্ণনা করেন: \"নিকৃষ্টতম সুদের মধ্যে পড়ে অন্যায়ভাবে কোনো মুসলিমের সম্মান নিয়ে বাড়াবাড়ি করা।\" (আমাদের অনুবাদ) এখানে পড়া কোনো তাফসীর এ শব্দগুলোকে আয়াতটির সঙ্গে জুড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Reports of an Occasion",
+          "bn": "নাযিলের উপলক্ষ নিয়ে চার বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Why was it revealed? The reports differ. Muqatil, in al-Baghawi, says it came down about 'Ali ibn Abi Talib (RA), because some of the hypocrites used to hurt and revile him. Al-Baghawi adds, as something said, that it concerned 'A'isha (RA). Ad-Dahhak and al-Kalbi give a third account, of men who walked the roads of Madinah at night, following women who had gone out and winking at them. The women complained to their husbands, who told the Messenger of Allah ﷺ. The reflection on 33:59 describes that setting.",
+            "bn": "আয়াতটি নাযিল হলো কেন? বর্ণনাগুলো একরকম নয়। বাগাভীর কিতাবে মুকাতিল বলেন, এটি নাযিল হয়েছে আলী ইবন আবী তালিব (রাঃ) সম্পর্কে, কারণ মুনাফিকদের কিছু লোক তাঁকে কষ্ট দিত, গালি দিত। বাগাভী 'বলা হয়েছে' কথাটি দিয়ে আরও জানান, এটি আয়েশা (রাঃ)-র ব্যাপারে। দাহহাক ও কালবী দেন তৃতীয় একটি বিবরণ। কিছু লোক রাতে মদীনার পথে পথে ঘুরত, ঘর থেকে বের হওয়া নারীদের পিছু নিত আর চোখ টিপত। নারীরা স্বামীদের কাছে অভিযোগ করেন, স্বামীরা তা আল্লাহর রাসূল ﷺ-কে জানান। সেই পরিবেশের কথা আছে ৩৩:৫৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "A fourth report concerns hard words spoken to 'Umar (RA). Al-Qurtubi passes it on only as something said, and al-Wahidi has it from 'Ata', from Ibn 'Abbas (RA). Al-Wahidi himself supports the account of the women by the verse that follows. At-Tabari and Ibn Kathir name no occasion, and none of these commentators gives a grading for a chain, so no report is chosen here. In all of them the harm described is chiefly in words, or in following and winking. The hypocrites in them belong to that time, and the verse licenses nothing against any living person or community.",
+            "bn": "চতুর্থ বর্ণনাটি উমর (রাঃ)-কে বলা কড়া কথা নিয়ে। কুরতুবী সেটি আনেন শুধু 'বলা হয়েছে' বলে। ওয়াহিদী তা বর্ণনা করেন আতা থেকে, তিনি ইবন আব্বাস (রাঃ) থেকে। ওয়াহিদী নিজে নারীদের ঘটনাটির পক্ষে দলিল দেন পরের আয়াত দিয়ে। তাবারী আর ইবন কাসীর কোনো উপলক্ষের নাম নেন না। এ তাফসীরকারেরা কেউ কোনো সনদের মানও বলেননি, তাই এখানে কোনো বর্ণনাকে বেছে নেওয়া হলো না। সব বর্ণনাতেই কষ্টটা মূলত কথার, কিংবা পিছু নেওয়া আর চোখ টেপার। যে মুনাফিকদের কথা এসেছে, তারা সেই সময়ের মানুষ। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Hurt Is Yours",
+          "bn": "কষ্টটা যদি আপনার হয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari records through Mujahid that Ibn 'Umar (RA) recited the verse and said: \"Then how is it when someone is harmed for a kindness? For that the punishment is doubled\" (our translation). A second chain, through Thawr, has him ask only: what of someone who brings them kindness? At-Tabari leaves that shorter wording unexplained. The first is clear enough. The verse speaks of people hurt for nothing, and Ibn 'Umar thought of those hurt for something good. Today that could be a neighbour who lent money and was mocked for it, or a daughter who nursed a parent and was accused over the inheritance.",
+            "bn": "মুজাহিদের সূত্রে তাবারী বর্ণনা করেন, ইবন উমর (রাঃ) আয়াতটি পড়ে বললেন: \"তাহলে ভালো কাজের বদলে যাকে কষ্ট দেওয়া হয়, তার বেলায় কেমন হবে? এর জন্য তো আযাব দ্বিগুণ করা হয়।\" (আমাদের অনুবাদ) সাওরের সূত্রে আসা আরেক সনদে তাঁর প্রশ্ন শুধু এটুকু: যে তাদের কাছে ভালো কিছু নিয়ে আসে, তার কী হবে? ছোট এ কথাটির ব্যাখ্যা তাবারী দেননি। প্রথমটি যথেষ্ট পরিষ্কার। আয়াত বলছে তাদের কথা, যারা কষ্ট পায় বিনা কারণে। ইবন উমর (রাঃ) ভাবলেন তাদের কথা, যারা কষ্ট পায় ভালো কিছু করে। আজকের দিনে তা হতে পারে এমন প্রতিবেশী, যিনি টাকা ধার দিয়ে উপহাস কুড়ালেন। কিংবা এমন মেয়ে, যিনি অসুস্থ মা-বাবার সেবা করে শেষে সম্পত্তি নিয়ে দোষের ভাগী হলেন।"
+          },
+          {
+            "en": "Qatada turned the verse into a plain warning, which at-Tabari also records: beware of harming the believer, for Allah guards him and is angry on his behalf. Anyone who has been slandered can rest some weight on that sentence. As we read it, the verse does not ask the hurt person to prove anything first. It has already named what was done as slander and sin, and put the load on whoever did it. A lie may still be travelling through a family or an office, but it cannot deceive Allah, whose judgement counts. How Allah cleared 'A'isha (RA) is told from 24:11 onwards.",
+            "bn": "কাতাদা আয়াতটিকে সোজাসাপ্টা এক সাবধানবাণী বানিয়ে দেন, তাবারীই তা বর্ণনা করেছেন: মুমিনকে কষ্ট দেওয়া থেকে সাবধান, কারণ আল্লাহ তাকে আগলে রাখেন আর তার হয়ে রাগ করেন। যাঁর নামে অপবাদ রটেছে, তিনি এ কথায় একটু ভর দিতে পারেন। আমরা যেভাবে পড়ি, কষ্ট পাওয়া মানুষটিকে আয়াত আগে কিছু প্রমাণ করতে বলে না। তার সঙ্গে যা হয়েছে তাকে আয়াত আগেই অপবাদ আর গুনাহ বলে দিয়েছে, বোঝাটাও চাপিয়েছে যে করেছে তার কাঁধে। মিথ্যাটা হয়তো এখনো পরিবারে বা অফিসে ঘুরে বেড়াচ্ছে, কিন্তু আল্লাহকে তা ধোঁকা দিতে পারে না, আর আসল বিচার তো তাঁরই। আয়েশা (রাঃ)-কে আল্লাহ কীভাবে নির্দোষ ঘোষণা করেছেন, সে কথা শুরু হয়েছে ২৪:১১ থেকে।"
+          },
+          {
+            "en": "Patience need not mean silence. 4:148 leaves room for the wronged to say what was done to them, within limits its reflection sets out. Whoever did the harm has a way back. After the warning to those who accuse chaste women without proof, 24:5 excepts those who repent and set right. In al-Bukhari (2449) whoever has wronged another in reputation or anything else is told to seek his pardon before the Day of Resurrection (wording at 2:123). Take back the story before its hearers, return what was taken, and ask pardon of the person, without pressing, and of Allah. The easiest moment is before the remark is made.",
+            "bn": "এখানে সবর মানেই চুপ করে থাকা নয়। যার উপর জুলুম হয়েছে, তার সঙ্গে কী হয়েছে তা বলার জায়গা ৪:১৪৮ আয়াত রেখেছে। তার সীমা কতটুকু, সে কথা ওই আয়াতের আলোচনায় আছে। কষ্ট যে দিয়েছে, তারও ফেরার পথ আছে। প্রমাণ ছাড়া সতী নারীদের উপর অপবাদ দেওয়ার হুঁশিয়ারির পর ২৪:৫ আয়াত আলাদা করে রাখে তাদের, যারা তওবা করে আর শুধরে নেয়। বুখারীতে (২৪৪৯) আছে, কেউ যদি কারও সম্মান বা অন্য কিছু নিয়ে জুলুম করে থাকে, সে যেন কিয়ামতের দিনের আগেই তার কাছে মাফ চেয়ে নেয়। হাদীসটির শব্দগুলো আছে ২:১২৩ আয়াতের আলোচনায়। যারা গল্পটা শুনেছে, তাদের সামনেই তা ফিরিয়ে নিন। যা কেড়ে নিয়েছেন, ফেরত দিন। মাফ চান মানুষটির কাছে, চাপ না দিয়ে, আর আল্লাহর কাছেও। সবচেয়ে সহজ মুহূর্তটা তখন, কথাটা যখন এখনো বলা হয়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "33:59": {
     "sections": [
       {
