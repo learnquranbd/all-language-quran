@@ -1927,6 +1927,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:19": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Hand Reaches Out",
+          "bn": "একটা হাত এগোল"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma an arada an yabtisha bi-lladhi huwa 'aduwwun lahuma: then, when he wanted to seize the one who was an enemy to them both. The morning scene and the rebuke that closes it belong to 28:18. This verse begins with a movement, and before the movement is finished somebody speaks. At-Tabari fills in the people: Musa (AS) wanted to seize the man of Pharaoh's side, who was an enemy to him and to the Israelite. From O Musa to the end of the verse, twenty-two Arabic words, all is speech.",
+            "bn": "ফালাম্মা আন আরাদা আন ইয়াবতিশা বিল্লাযী হুয়া আদুওউল লাহুমা: তারপর যখন তিনি সেই লোকটিকে ধরতে চাইলেন যে তাদের দুজনেরই শত্রু। সকালের দৃশ্য আর তার শেষের তিরস্কার ২৮:১৮ আয়াতের কথা। এই আয়াত শুরু হয় একটা নড়াচড়া দিয়ে, আর সেটা শেষ হওয়ার আগেই কেউ একজন কথা বলে ওঠে। মানুষগুলো কে কে, তাবারী তা ধরিয়ে দেন: মূসা (আঃ) ধরতে চাইলেন ফেরাউনের পক্ষের লোকটিকে, যে তাঁরও শত্রু, ইসরাঈলি লোকটিরও শত্রু। 'হে মূসা' থেকে আয়াতের শেষ পর্যন্ত বাইশটি আরবি শব্দ জুড়ে শুধু কথা।"
+          },
+          {
+            "en": "What moved him? As-Suddi, in at-Tabari, says that after the rebuke he came forward to help the Israelite. Al-Baghawi says that tenderness for the Israelite overtook him, so he stretched out his hand to seize the other man. As-Sa'di describes a quarrel that would not end, with the Israelite still calling for rescue, until a protective ardour took hold of Musa (AS). On these accounts the sharp words of a moment before had not closed his heart to the man who was calling him.",
+            "bn": "কী তাঁকে এগিয়ে নিয়ে গেল? তাবারীর বর্ণনায় সুদ্দী বলেন, তিরস্কারের পর তিনি ইসরাঈলি লোকটিকে সাহায্য করতেই এগিয়ে আসেন। বাগাভী বলেন, লোকটির জন্য তাঁর মনে মায়া জাগে, তাই অন্যজনকে ধরতে তিনি হাত বাড়ান। সা'দী এমন এক ঝগড়ার ছবি আঁকেন যা থামছিলই না। ইসরাঈলি লোকটি তখনো সাহায্যের জন্য ডেকে চলেছে, শেষে তাকে রক্ষার আবেগ মূসা (আঃ)-কে পেয়ে বসে। এসব বর্ণনায় একটু আগের কড়া কথা তাঁর মনের দরজা বন্ধ করে দেয়নি।"
+          },
+          {
+            "en": "The verb is batasha, to seize with force. Al-Qurtubi pauses over its form and says it is spoken both ways, yabtishu and yabtushu, the second being more regular by the rule he gives. The word returns in 26:130, in Hud's (AS) rebuke of 'Ad, and the range of its meanings is set out in the reflection there. Here the verse says only that he wanted to. It does not say that the hand came down.",
+            "bn": "ক্রিয়াটি হলো বাতাশা, জোর করে ধরা। কুরতুবী শব্দের রূপ নিয়ে একটু থামেন। তিনি বলেন, ইয়াবতিশু আর ইয়াবতুশু দুভাবেই বলা হয়, আর তাঁর দেওয়া নিয়মে দ্বিতীয়টি বেশি খাটে। শব্দটি আবার আসে ২৬:১৩০ আয়াতে, আদ জাতির প্রতি হূদ (আঃ)-এর তিরস্কারে। এর অর্থ কত দূর যায়, তা সেখানকার আলোচনায় আছে। এখানে আয়াত শুধু বলে যে তিনি চাইলেন। হাতটা যে নেমে এসেছিল, সে কথা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Said, but Who?",
+          "bn": "বলল, কিন্তু কে বলল?"
+        },
+        "p": [
+          {
+            "en": "Qala ya Musa: he said, O Musa. The Arabic gives the verb and no name. Most of the commentaries read here hear the Israelite. At-Tabari says so in his own words, and supports it with reports from Qatada, from as-Suddi and from Abu Bakr ibn 'Abdullah through his companions. Al-Qurtubi gives the same from Ibn Jubayr, and al-Baghawi and Ibn Kathir tell the story that way. On this reading the man being rescued is the one who cries out.",
+            "bn": "কালা ইয়া মূসা: সে বলল, হে মূসা। আরবিতে আছে শুধু ক্রিয়া, কোনো নাম নেই। এখানে পড়া তাফসীরগুলোর বেশিরভাগের মতে কথাটা ইসরাঈলি লোকটির। তাবারী নিজের ভাষায় তা-ই বলেন, আর সমর্থনে আনেন কাতাদা, সুদ্দী এবং আবু বকর ইবন আবদুল্লাহর মাধ্যমে তাঁর সঙ্গীদের বর্ণনা। কুরতুবী একই কথা আনেন ইবন জুবাইরের কাছ থেকে। বাগাভী আর ইবন কাসীরও ঘটনাটা এভাবেই বলেন। এই পাঠে যাকে বাঁচানো হচ্ছে, চিৎকারটা তারই।"
+          },
+          {
+            "en": "As-Sa'di hears the other man. The Copt said it to him, he writes, rebuking him to keep him from killing him. On this reading the speaker is the man the hand is moving towards, and the question is a plea for his own life. Al-Muyassar stays closer to the wording: when Musa wanted to seize the Copt, he said. It does not stop to say which of the two is meant.",
+            "bn": "সা'দী শোনেন অন্য লোকটির কণ্ঠ। তিনি লেখেন, কথাটা কিবতি লোকটি বলেছিল, তাঁকে ধমক দিয়ে নিজের হত্যা থেকে ফেরাতে। এই পাঠে হাতটা যার দিকে এগোচ্ছে, কথাও সে-ই বলছে, আর প্রশ্নটা তার নিজের প্রাণের আকুতি। মুয়াসসার আয়াতের শব্দের কাছাকাছি থাকে: মূসা যখন কিবতি লোকটিকে ধরতে চাইলেন, সে বলল। দুজনের মধ্যে কে বলল, তা আলাদা করে জানায় না।"
+          },
+          {
+            "en": "Each reading has something in the verse to lean on. The man about to be seized is described just before the verb, and he has the plainest reason to say: do you want to kill me? The Israelite, for his part, had been there the day before and could say what happened. These two remarks are ours, not the commentators', and they settle nothing. The names stand on both sides, and we leave the speaker where the Qur'an leaves him.",
+            "bn": "আয়াতের ভেতরে দুই পাঠেরই ভর করার মতো কিছু আছে। যাকে ধরা হচ্ছে, ক্রিয়াটির ঠিক আগে তার কথাই এসেছে, আর 'আমাকে মারতে চাও?' বলার কারণটাও তার সবচেয়ে সোজা। অন্যদিকে ইসরাঈলি লোকটি আগের দিন সেখানে ছিল, কী ঘটেছে সে বলতে পারে। এ দুটি কথা আমাদের, তাফসীরকারদের নয়, আর এতে কিছুর মীমাংসা হয় না। দুই দিকেই নাম আছে। কুরআন বক্তাকে যেভাবে নামহীন রেখেছে, আমরাও তেমনি রাখি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If It Was the Israelite",
+          "bn": "যদি ইসরাঈলি লোকটি বলে থাকে"
+        },
+        "p": [
+          {
+            "en": "If it was the Israelite, why would he fear the man who had come to help him? The answers begin with the rebuke. Qatada says he grew afraid when Musa (AS) told him he was plainly in the wrong. As-Suddi says he was frightened of being seized himself, because Musa had spoken to him harshly. Ibn Jubayr says the same: he imagined that Musa was after him. Al-Baghawi adds what he saw, the anger, to what he had heard.",
+            "bn": "বক্তা যদি ইসরাঈলি লোকটি হয়, তবে যিনি তাকে সাহায্য করতে এলেন তাঁকে সে ভয় পেল কেন? উত্তরগুলো শুরু হয় সেই তিরস্কার থেকে। কাতাদা বলেন, মূসা (আঃ) যখন তাকে স্পষ্ট ভুল পথের লোক বললেন, তখনই সে ভয় পায়। সুদ্দী বলেন, কড়া কথা শুনে সে ভেবেছিল এবার তাকেই ধরা হবে। ইবন জুবাইরও বলেন, সে ধরে নিয়েছিল মূসা তাকেই চাইছেন। বাগাভী শোনা কথার সঙ্গে দেখা জিনিসটাও যোগ করেন, অর্থাৎ রাগ।"
+          },
+          {
+            "en": "Ibn Kathir says he spoke to defend himself. The abridged English of his commentary names the rebuke too, and adds something about the man: his own cowardice and weakness made him think that Musa (AS) was coming for him. So one misreading is given two causes, what the man had just been told and what the man was like. On this reading, a hand stretched out on his behalf looked to him like a hand stretched out against him.",
+            "bn": "ইবন কাসীর বলেন, সে কথাটা বলেছিল নিজেকে বাঁচাতে। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও তিরস্কারের কথা আছে, সঙ্গে আছে লোকটির নিজের কথা: নিজের ভীরুতা আর দুর্বলতার কারণে সে ভেবেছিল মূসা (আঃ) তার দিকেই আসছেন। একই ভুল বোঝার তাই দুটি কারণ পাওয়া যায়, লোকটিকে একটু আগে কী বলা হয়েছিল আর লোকটি কেমন ছিল। এই পাঠে যে হাত তার পক্ষে বাড়ানো হয়েছিল, তার চোখে সেটাই মনে হলো তার বিরুদ্ধে বাড়ানো হাত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Another Telling: He Forbade It",
+          "bn": "আরেক বর্ণনা: তিনি মানা করলেন"
+        },
+        "p": [
+          {
+            "en": "A third telling changes whose hand it was. At-Tabari carries it from Ibn Jurayj or Ibn Abi Najih, the name being uncertain in his own text. Musa (AS) woke that day regretful and repentant, wishing he had seized neither of them. He had already rebuked the Israelite, who understood that no help was coming. Then it was the Israelite who wanted to seize the Copt, and Musa forbade him. The man took fright at that, and said what he said.",
+            "bn": "তৃতীয় এক বর্ণনায় হাতটাই অন্য কারও। তাবারী এটি আনেন ইবন জুরাইজ অথবা ইবন আবী নাজীহ থেকে, নামটা নিয়ে তাঁর নিজের পাঠেই সংশয় আছে। সেদিন মূসা (আঃ)-এর সকাল হয় অনুতপ্ত ও তওবাকারী অবস্থায়, তিনি চাইছিলেন, দুজনের কাউকেই যদি না ধরতেন। ইসরাঈলি লোকটিকে তিনি আগেই তিরস্কার করেছেন, সে বুঝে গেছে সাহায্য আসছে না। তখন সে নিজেই কিবতি লোকটিকে ধরতে চাইল, আর মূসা তাকে মানা করলেন। তাতে ভয় পেয়ে সে ওই কথা বলে বসল।"
+          },
+          {
+            "en": "Al-Qurtubi records the same account more briefly, under the words it is said, after the telling of Ibn Jubayr. He does not weigh one against the other. At-Tabari's own summary stays with the first: Musa (AS) was the one who wanted to seize the man. In the other report, all Musa (AS) does at that moment is stop a fight. In that telling the charge of wanting to be a tyrant is thrown at a man who has just said no to violence.",
+            "bn": "কুরতুবী একই বর্ণনা আরও সংক্ষেপে আনেন, 'বলা হয়' কথাটি দিয়ে, ইবন জুবাইরের বর্ণনার পরে। একটিকে তিনি অন্যটির উপরে রাখেন না। তাবারীর নিজের সারকথা প্রথমটির সঙ্গেই থাকে: ধরতে চেয়েছিলেন মূসা (আঃ)। অন্য বর্ণনাটিতে ওই মুহূর্তে তিনি শুধু মারামারি থামান। ওই বর্ণনায় স্বেচ্ছাচারী হতে চাওয়ার অভিযোগ ছুড়ে দেওয়া হয় এমন একজনের দিকে, যিনি এইমাত্র জোর খাটাতে নিষেধ করলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yesterday, Said Out Loud",
+          "bn": "গতকালের কথা মুখে এসে গেল"
+        },
+        "p": [
+          {
+            "en": "A-turidu an taqtulani kama qatalta nafsan bi-l-ams: do you want to kill me as you killed a soul yesterday? Ibn Kathir, who hears the Israelite here, explains why the sentence mattered so much. No one knew of it except that man and Musa (AS). When the Copt heard it, he snatched it from the man's mouth, carried it to Pharaoh's gate and threw it down there. Al-Baghawi says the Copt learned from it who had killed the man of Pharaoh's people. What came of that is told at 28:20.",
+            "bn": "আতুরীদু আন তাকতুলানী কামা কাতালতা নাফসাম বিল আমস: গতকাল যেমন একজনকে মেরেছ, আমাকেও কি তেমনি মারতে চাও? ইবন কাসীরের মতে কথাটা ইসরাঈলি লোকটির, আর এর ওজন এত কেন, তা তিনি বুঝিয়ে দেন। সে আর মূসা (আঃ) ছাড়া ঘটনাটা কেউ জানত না। কিবতি লোকটি শুনেই কথাটা তার মুখ থেকে লুফে নেয়, ফেরাউনের দরজায় নিয়ে গিয়ে ফেলে। বাগাভী বলেন, ফেরাউনের লোকটিকে কে মেরেছিল, কিবতি লোকটি তা এখান থেকেই জানতে পারে। এর ফল কী হলো, তা ২৮:২০ আয়াতে আছে।"
+          },
+          {
+            "en": "The same words, you killed a soul, are said to Musa (AS) once more in the Qur'an, and this time the speaker is Allah. In 20:40 they stand in a list of favours: wa-qatalta nafsan fa-najjaynaka mina l-ghamm, and you killed a soul, and We saved you from the distress. In the quarrel the words accuse. From his Lord they lead straight into rescue. Setting the two verses together is our own pairing; that the death was never intended is told at 28:15.",
+            "bn": "'তুমি একজনকে হত্যা করেছ', এই একই কথা কুরআনে মূসা (আঃ)-কে আরও একবার বলা হয়েছে, আর সেবার বলছেন আল্লাহ। ২০:৪০ আয়াতে কথাটা আছে অনুগ্রহের তালিকার ভেতরে: ওয়া কাতালতা নাফসান ফানাজ্জাইনাকা মিনাল গাম্ম, তুমি একজনকে হত্যা করেছিলে, তারপর আমি তোমাকে দুশ্চিন্তা থেকে উদ্ধার করেছি। ঝগড়ার মাঝে কথাটা অভিযোগ। রবের কাছ থেকে এলে সেটাই গিয়ে মেশে উদ্ধারে। আয়াত দুটি পাশাপাশি রাখা আমাদের নিজের কাজ। মৃত্যুটা যে ইচ্ছাকৃত ছিল না, তা ২৮:১৫ আয়াতে বলা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Word Jabbar Accuses",
+          "bn": "জাব্বার বলে কী অভিযোগ"
+        },
+        "p": [
+          {
+            "en": "In turidu illa an takuna jabbaran fi l-ard: you want only to be a jabbar in the land. At-Tabari explains that killing souls wrongfully, without right, was the way of the jababira. Qatada and Ibn Jurayj put it almost alike: such people kill a soul when no soul has been taken. Al-Baghawi says, by killing unjustly; as-Sa'di, that killing without right is among the greatest marks of a jabbar. Al-Muyassar says simply a taghiya, a tyrant.",
+            "bn": "ইন তুরীদু ইল্লা আন তাকূনা জাব্বারান ফিল আরদ: তুমি তো দেশে কেবল এক জাব্বার হতে চাও। তাবারী বোঝান, অন্যায়ভাবে, কোনো হক ছাড়া মানুষ মারা ছিল জাব্বারদের কাজ। কাতাদা আর ইবন জুরাইজের কথা প্রায় এক: এমন লোকেরা কোনো প্রাণের বদলা ছাড়াই প্রাণ নেয়। বাগাভী বলেন, জুলুম করে হত্যার মাধ্যমে। সা'দী বলেন, হক ছাড়া হত্যা জাব্বারের সবচেয়ে বড় চিহ্নগুলোর একটি। মুয়াসসার সোজা বলে তাগিয়া, অত্যাচারী।"
+          },
+          {
+            "en": "Some count. Ash-Sha'bi, in at-Tabari, says that whoever kills two men is a jabbar, and then recites this verse. Al-Qurtubi gives it from 'Ikrima and ash-Sha'bi with a condition: a person is not a jabbar until he kills two souls without right. At-Tabari mentions this as one explanation of why the word was used at all, since among them a man who killed two was counted so. On that explanation the speaker is adding a feared second death to yesterday's. No account read here tells of one.",
+            "bn": "কেউ কেউ সংখ্যা ধরেন। তাবারীর বর্ণনায় শা'বী বলেন, যে দুজন মানুষ মারে সে জাব্বার, তারপর এই আয়াত পড়েন। কুরতুবী কথাটা ইকরিমা ও শা'বী থেকে আনেন একটা শর্তসহ: হক ছাড়া দুজনকে না মারা পর্যন্ত কেউ জাব্বার হয় না। শব্দটা কেন বলা হলো, তার একটা ব্যাখ্যা হিসেবে তাবারী এটি উল্লেখ করেন, কারণ তাদের কাছে দুজনকে মারা লোক এভাবেই গণ্য হতো। এই ব্যাখ্যায় বক্তা গতকালের মৃত্যুর সঙ্গে জুড়ছে এমন এক দ্বিতীয় মৃত্যু, যার ভয় সে পাচ্ছে। এখানে পড়া কোনো বর্ণনাতেই তেমন মৃত্যুর কথা নেই।"
+          },
+          {
+            "en": "The charge belongs to the one who makes it. At-Tabari introduces it as Allah's report of what the Israelite said to Musa (AS), and a reported accusation is not a verdict. When Allah speaks of Musa in this same passage, He says that He gave him judgement and knowledge, and that so He rewards those who do good (28:14). In 28:4 it is Pharaoh who exalted himself in the land, and he is called one of the corrupters. Setting these verses beside the charge is our own pairing.",
+            "bn": "অভিযোগটা তারই, যে এটা করেছে। তাবারী কথাটা শুরু করেন এভাবে যে, ইসরাঈলি লোকটি মূসা (আঃ)-কে কী বলেছিল আল্লাহ তার খবর দিচ্ছেন। আর কারও অভিযোগের খবর দেওয়া মানে রায় দেওয়া নয়। এই একই প্রসঙ্গে আল্লাহ নিজে যখন মূসার কথা বলেন, তখন জানান যে তিনি তাঁকে হিকমত ও জ্ঞান দিয়েছেন, আর সৎকর্মশীলদের তিনি এভাবেই প্রতিদান দেন (২৮:১৪)। আর ২৮:৪ আয়াতে দেশে নিজেকে বড় করে তুলেছিল ফেরাউন, তাকেই বলা হয় ফাসাদকারীদের একজন। অভিযোগটার পাশে এই আয়াতগুলো রাখা আমাদের নিজের কাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One of Those Who Mend",
+          "bn": "যারা মিটমাট করে দেয়"
+        },
+        "p": [
+          {
+            "en": "The sentence ends on its opposite: wa-ma turidu an takuna mina l-muslihin, and you do not want to be one of those who set things right. Al-Qurtubi and al-Muyassar explain them as people who make peace between others. At-Tabari is broader: those who work in the land for what is good for its people, in obedience to Allah. He also carries Ibn Ishaq's short gloss: this is not how setting right is done. As-Sa'di draws it out: had you wanted that, you would have come between us without killing anyone.",
+            "bn": "বাক্যটা শেষ হয় উল্টো দিকে গিয়ে: ওয়া মা তুরীদু আন তাকূনা মিনাল মুসলিহীন, আর তুমি মীমাংসাকারীদের একজন হতে চাও না। কুরতুবী ও মুয়াসসারের ব্যাখ্যায় এরা মানুষের মধ্যে মিটমাট করে দেয়। তাবারীর কথা আরও চওড়া: আল্লাহর আনুগত্যে থেকে যারা দেশে মানুষের ভালোর জন্য কাজ করে। ইবন ইসহাকের ছোট ব্যাখ্যাটাও তিনি আনেন: মীমাংসা এভাবে হয় না। সা'দী কথাটা খুলে বলেন: তুমি মীমাংসা চাইলে কাউকে না মেরেই আমাদের মাঝখানে এসে দাঁড়াতে।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. A general narration, not tied to it, shows what coming between people can look like. In Sahih al-Bukhari (2693), Sahl ibn Sa'd (RA) narrates: \"Once the people of Quba fought with each other till they threw stones on each other. When Allah's Apostle was informed about it, he said, 'Let us go to bring about a reconciliation between them.'\" The word for it there, nuslihu, shares its root with muslihin.",
+            "bn": "এখানে পড়া কোনো তাফসীর এই আয়াতের সঙ্গে হাদীস যুক্ত করেনি। আয়াতের সঙ্গে বাঁধা নয় এমন এক সাধারণ বর্ণনা দেখায়, মানুষের মাঝখানে দাঁড়ানো কেমন হতে পারে। সহীহ বুখারীতে (২৬৯৩) সাহল ইবন সা'দ (রাঃ) বর্ণনা করেন: \"কুবার লোকেরা নিজেদের মধ্যে এমন লড়াইয়ে জড়াল যে পরস্পরের দিকে পাথর ছুড়তে লাগল। রাসূলুল্লাহ ﷺ-কে এ খবর জানানো হলে তিনি বললেন, 'চলো, আমরা গিয়ে তাদের মধ্যে মীমাংসা করে দিই।'\" (আমাদের অনুবাদ) সেখানকার শব্দ নুসলিহু আর আয়াতের মুসলিহীন একই মূল থেকে এসেছে।"
+          },
+          {
+            "en": "Another prophet uses nearly the same sentence about himself. In 11:88 Shu'ayb (AS) says: in uridu illa l-islaha ma stata't, I want only to set things right, as far as I am able. Here someone tells Musa (AS), you want only to be a tyrant. The frame is the same, I want only and you want only; the difference is who is speaking about whose heart. A man may say what he himself wants. To announce what another man wants is a far larger claim. This comparison too is ours.",
+            "bn": "আরেকজন নবী নিজের সম্পর্কে প্রায় একই ছাঁচের কথা বলেন। ১১:৮৮ আয়াতে শুআইব (আঃ) বলেন: ইন উরীদু ইল্লাল ইসলাহা মাসতাতা'ত, আমি তো সাধ্যমতো শুধু সংশোধনই চাই। আর এখানে কেউ মূসা (আঃ)-কে বলছে, তুমি তো শুধু অত্যাচারী হতে চাও। ছাঁচ একই, 'আমি শুধু চাই' আর 'তুমি শুধু চাও'। তফাত হলো, কে কার মনের কথা বলছে। নিজে কী চাই, তা মানুষ বলতে পারে। অন্যে কী চায় তা ঘোষণা করা অনেক বড় দাবি। এই তুলনাও আমাদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Followed the Accusation",
+          "bn": "অভিযোগের পরে যা হলো"
+        },
+        "p": [
+          {
+            "en": "What did Musa (AS) do? The verse ends with the accusation still in the air. As-Suddi's report closes with a short line, fa-tarakahu Musa, so Musa left him. As-Sa'di says he held back from killing the man and took heed of the admonition and rebuke in his words. He could have answered, and the single blow of 28:15 had shown how strong he was. On both accounts what follows the harsh words is a hand withdrawn.",
+            "bn": "মূসা (আঃ) কী করলেন? আয়াত শেষ হয় অভিযোগটা বাতাসে ঝুলিয়ে রেখে। সুদ্দীর বর্ণনা শেষ হয় ছোট্ট একটা কথায়, ফাতারাকাহু মূসা, তখন মূসা তাকে ছেড়ে দিলেন। সা'দী বলেন, তিনি লোকটিকে হত্যা করা থেকে বিরত হন, আর সেই ধমক ও উপদেশ আমলে নেন। তিনি জবাব দিতে পারতেন। তাঁর শক্তি কতটা, ২৮:১৫ আয়াতের এক আঘাতেই তা বোঝা গেছে। দুই বর্ণনাতেই কড়া কথার পরে দেখা যায় একটা গুটিয়ে নেওয়া হাত।"
+          },
+          {
+            "en": "One thing needs saying plainly. The words enemy to them both belong to one quarrel in Pharaoh's Egypt. They describe two men and a prophet in that story, and they license nothing against any living person or people, Egyptian, Copt, Israelite or other. Nor is the verse leave to strike anyone, or to join a fight on one side, or to throw the word jabbar at a rival. It shows that word being thrown by someone who believed he could see what another person wanted.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। 'তাদের দুজনেরই শত্রু' কথাটা ফেরাউনের মিসরের একটা ঝগড়ার কথা। তা ওই কাহিনির দুজন লোক আর একজন নবীর বর্ণনা। আজকের কোনো মানুষ বা জাতির বিরুদ্ধে তা কোনো অনুমতি দেয় না, সে মিসরীয়, কিবতি, ইসরাঈলি বা অন্য যে-ই হোক। কাউকে আঘাত করার, মারামারিতে এক পক্ষ হয়ে নামার, কিংবা প্রতিপক্ষের দিকে জাব্বার শব্দটা ছুড়ে মারার অনুমতিও আয়াতটি নয়। আয়াত দেখায়, শব্দটা ছুড়ছে এমন একজন, যে ভেবেছিল অন্যের মনের চাওয়া সে দেখতে পাচ্ছে।"
+          },
+          {
+            "en": "The reader can stand in either place. I may be the one who sees a raised hand and decides at once what it means. Or I may be the one accused, with enough strength to make the speaker sorry. The first can take a breath before the sentence. The second can ask: even if the charge is unfair, how do I mend this and harm no one? None of this tells a person who is being hurt to keep quiet; calling for help is not reading a heart. Nor does yesterday close the door on anyone: in 28:16 Musa (AS) asked forgiveness, and Allah forgave him.",
+            "bn": "পাঠক দুজনের যে কারও জায়গায় দাঁড়াতে পারেন। হয়তো আমি সেই লোক, যে একটা তোলা হাত দেখেই তার মানে ঠিক করে ফেলে। কিংবা হয়তো অভিযোগটা আমার দিকেই এসেছে, আর বক্তাকে পস্তানোর মতো শক্তিও আমার আছে। প্রথমজন কথাটা বলার আগে একবার দম নিতে পারে। দ্বিতীয়জন ভাবতে পারে: অভিযোগটা অন্যায় হলেও, কারও ক্ষতি না করে ব্যাপারটা কীভাবে মেটাই? যে মানুষ আঘাত পাচ্ছে, তাকে চুপ থাকতে এখানে বলা হচ্ছে না; সাহায্য চাওয়া আর অন্যের মন পড়ে ফেলা এক জিনিস নয়। গতকালের ঘটনাও কারও জন্য দরজা বন্ধ করে দেয় না: ২৮:১৬ আয়াতে মূসা (আঃ) ক্ষমা চেয়েছিলেন, আর আল্লাহ তাঁকে ক্ষমা করেছিলেন।"
+          }
+        ]
+      }
+    ]
+  },
   "28:20": {
     "sections": [
       {

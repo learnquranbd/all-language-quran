@@ -80997,6 +80997,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Be slow to call anyone a loser, and slower to frighten people away from what is right; the word can come back to the one who said it.",
     "lessonBn": "কাউকে হেরে যাওয়া মানুষ বলার আগে থামুন, আর লোকসানের ভয় দেখিয়ে কাউকে সঠিক পথ থেকে সরাবেন না। কথাটা ফিরে আসতে পারে তার দিকেই, যে তা বলেছিল।"
+  },
+  "28:19": {
+    "reflectionEn": "Two men are fighting, and Musa (AS) is there. A hand goes out to seize the man of the enemy's side. Then a voice: do you mean to kill me as you killed someone yesterday? You only want to be a tyrant, not one of those who put things right. Scholars differ over whose voice it was. Either way the words bring yesterday into the open, and they claim to know what another person wants. I have read someone's heart from one movement of a hand, and I have been read that way too. Before I speak, do I know what I am saying he wants? And when two people fight near me, do I come to win, or to mend?",
+    "reflectionBn": "দুজন লোক লড়ছে, মূসা (আঃ) সেখানে আছেন। শত্রুপক্ষের লোকটিকে ধরতে একটা হাত এগোল। ঠিক তখন একটা কণ্ঠ: গতকাল যেমন একজনকে মেরেছ, আমাকেও কি তেমনি মারতে চাও? তুমি তো কেবল স্বেচ্ছাচারী হতে চাও, যারা মিটমাট করে তাদের একজন হতে চাও না। কণ্ঠটা কার, তা নিয়ে আলেমদের মতভেদ আছে। যারই হোক, গতকালের ঘটনা তাতে সবার সামনে চলে আসে, আর অন্যের মনে কী আছে তা জানার দাবিও করা হয়। হাতের একটা নড়াচড়া দেখে আমি কারও মন পড়ে ফেলেছি, আবার আমাকেও কেউ সেভাবে পড়েছে। কথাটা বলার আগে আমি কি সত্যিই জানি সে কী চায়? আর আমার সামনে দুজন লড়লে আমি কি জিততে যাই, নাকি মেটাতে?",
+    "pointsEn": [
+      "When did I last decide what someone wanted from one gesture or one sharp word, and did I ever ask them?",
+      "Whose past have I thrown back at them in the heat of an argument, and what did it cost them?",
+      "When two people near me quarrel, do I look for a way to part them, or for a side to win with?",
+      "If someone told me today that I was only pushing people around, would I stop long enough to weigh it?",
+      "Whose trust do I hold that anger could make me spill, when telling it would protect no one?"
+    ],
+    "pointsBn": [
+      "শেষ কবে একটা ভঙ্গি বা একটা কড়া কথা থেকেই ধরে নিয়েছি কেউ কী চায়? তাকে কি একবারও জিজ্ঞেস করেছিলাম?",
+      "তর্কের গরমে কার অতীত আমি তার মুখের উপর ছুড়ে দিয়েছি? তার জন্য তাকে কী দাম দিতে হয়েছে?",
+      "কাছের দুজন মানুষ ঝগড়া করলে আমি কি তাদের ছাড়ানোর পথ খুঁজি, নাকি জেতার মতো একটা পক্ষ খুঁজি?",
+      "আজ যদি কেউ আমাকে বলে, তুমি শুধু মানুষের উপর জোর খাটাও, আমি কি একটু থেমে কথাটা ভেবে দেখব?",
+      "কার কোন কথা আমার কাছে আমানত আছে, যা রাগের মাথায় বলে ফেলতে পারি, অথচ বললে কারও সুরক্ষা হবে না?"
+    ],
+    "lessonEn": "Be sure of what someone intends before you accuse them, do not make a weapon of anyone's past, and when people fight, look for the way that parts them without harm.",
+    "lessonBn": "কাউকে দোষ দেওয়ার আগে তার উদ্দেশ্যটা ভালো করে জেনে নিন। কারও অতীতকে তার বিরুদ্ধে অস্ত্র বানাবেন না। আর মানুষ ঝগড়ায় জড়ালে এমন পথ খুঁজুন, যাতে কারও ক্ষতি না করেই তাদের ছাড়ানো যায়।"
   }
 };
 
