@@ -8719,6 +8719,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:66": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Yes With Terms Attached",
+          "bn": "শর্তসহ সম্মতি"
+        },
+        "p": [
+          {
+            "en": "Qala lan ursilahu ma'akum: he said, I will never send him with you. The sentence opens like a refusal, then turns at hatta, until, and becomes a set of terms. The sons have asked for their brother in 12:63, pointed to their returned payment in 12:65, and promised both times to guard him. Now Ya'qub (AS) answers. The verse has twenty-four Arabic words and two movements: what he asks for before the journey, and what he says once it is given. The sons' own words are not quoted.",
+            "bn": "কালা লান উরসিলাহু মাআকুম: তিনি বললেন, আমি তাকে তোমাদের সঙ্গে কিছুতেই পাঠাব না। শুরুটা শুনতে 'না'-এর মতো। তারপর আসে হাত্তা, মানে যতক্ষণ না, আর কথাটা শর্তে বদলে যায়। ছেলেরা ১২:৬৩ আয়াতে ভাইকে চেয়েছে, ১২:৬৫ আয়াতে ফেরত আসা দাম দেখিয়েছে, দুবারই কথা দিয়েছে তাকে আগলে রাখবে। এবার ইয়াকুব (আঃ) জবাব দিচ্ছেন। আয়াতে চব্বিশটি আরবি শব্দ, ভাগ দুটি: সফরের আগে তিনি কী চান, আর তা পাওয়ার পর কী বলেন। ছেলেরা কী বলে শপথ করল, আয়াত তা শোনায় না।"
+          },
+          {
+            "en": "Why agree at all, after what happened to Yusuf (AS)? Ibn Kathir passes on Ibn Ishaq's answer: he did it because he found no way round sending them for the provisions they could not do without, so he sent him with them. Al-Baghawi tells it as part of the story: matters had grown tight for the brothers, they were under the greatest strain, and he found no escape from sending Binyamin. Tantawi, in al-Wasit, says he answered them only with reluctance. So need stands behind this consent; trust in Allah does too, as the reflection on 12:64 tells.",
+            "bn": "ইউসুফ (আঃ)-এর বেলায় যা ঘটেছে, তার পরও রাজি হওয়া কেন? ইবন কাসীর এখানে ইবন ইসহাকের উত্তর আনেন: যে রসদ ছাড়া তাদের চলে না, তার জন্য ছেলেদের পাঠানো ছাড়া তিনি কোনো পথ পাননি, তাই তাকেও সঙ্গে দিয়েছেন। বাগাভী একে কাহিনির অংশ হিসেবে বলেন: ভাইদের অবস্থা সংকীর্ণ হয়ে এসেছিল, তারা চরম কষ্টে পড়েছিল, বিনইয়ামীনকে না পাঠিয়ে তাঁর উপায় ছিল না। আল-ওয়াসীত তাফসীরে তানতাবী বলেন, তিনি সাড়া দিয়েছিলেন নিতান্ত অনিচ্ছায়। এই সম্মতির পেছনে তাহলে প্রয়োজন আছে। আল্লাহর উপর ভরসাও যে আছে, তা বলা হয়েছে ১২:৬৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mawthiq: A Word Made Firm",
+          "bn": "মাওসিক: পাকা করা কথা"
+        },
+        "p": [
+          {
+            "en": "Hatta tu'tuni mawthiqan mina llah: until you give me a pledge from Allah. At-Tabari explains that mawthiq has the sense of mithaq, a covenant: the oath or undertaking by which a thing is made secure. Al-Qurtubi calls it an undertaking that can be relied on, and al-Baghawi a covenant confirmed by an oath. As-Sa'di feels its weight and writes, a heavy covenant, and you swear by Allah. The sons had already given assurances. What he asks for now is a word they would have to answer for.",
+            "bn": "হাত্তা তু'তূনি মাওসিকাম মিনাল্লাহ: যতক্ষণ না তোমরা আমাকে আল্লাহর পক্ষ থেকে অঙ্গীকার দাও। তাবারী বলেন, মাওসিক এখানে মীসাকের অর্থে: যে শপথ বা অঙ্গীকার দিয়ে কোনো কিছু পাকা করা হয়। কুরতুবীর কথায়, যে অঙ্গীকারে ভরসা করা যায়। বাগাভীর কথায়, শপথ দিয়ে মজবুত করা অঙ্গীকার। সা'দী এর ওজনটা টের পান, লেখেন: ভারী এক অঙ্গীকার, আর তোমরা আল্লাহর নামে শপথ করবে। আশ্বাস ছেলেরা আগেই দিয়েছিল। এখন তিনি চাইছেন এমন কথা, যার জন্য তাদের জবাবদিহি করতে হবে।"
+          },
+          {
+            "en": "Why from Allah? Tantawi answers that swearing by Allah is called a mawthiq because covenants are confirmed and strengthened by it, and that Allah has permitted such an oath when something calls for it. By our own count, the Qur'an uses this noun three times: twice in this verse, and once in 12:80, where the one called their elder reminds his brothers of the pledge their father took. Every time the word appears, it means this one promise. What became of it in Egypt is told at 12:80.",
+            "bn": "'আল্লাহর পক্ষ থেকে' কেন? তানতাবী বলেন, আল্লাহর নামে শপথকে মাওসিক বলা হয়, কারণ এতে অঙ্গীকার জোরালো ও মজবুত হয়। আর প্রয়োজন দেখা দিলে এমন শপথের অনুমতি আল্লাহ দিয়েছেন। আমাদের নিজেদের গোনায়, কুরআনে এই বিশেষ্যটি এসেছে তিনবার: দুবার এ আয়াতে, আর একবার ১২:৮০ আয়াতে, যেখানে আয়াত যাকে তাদের বড়জন বলে, সে বাকিদের মনে করিয়ে দেয় বাবার নেওয়া অঙ্গীকারের কথা। অর্থাৎ শব্দটি যতবার এসেছে, ততবার এই একটি প্রতিশ্রুতিই বুঝিয়েছে। মিসরে এর কী হলো, তা আছে ১২:৮০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Oath Folded Into One Letter",
+          "bn": "এক অক্ষরে লুকানো শপথ"
+        },
+        "p": [
+          {
+            "en": "La-ta'tunnani bihi: you will surely bring him to me. Commentators hear swearing in its very first letter. Al-Qurtubi calls that lam the lam of an oath, and al-Baghawi says it was brought in because the meaning of the sentence is an oath. Tantawi takes the clause as the answer to an oath left unspoken and fills in the whole: until you swear to me by Allah, saying, by Allah, we will bring him to you when we return. As-Suddi, in al-Qurtubi, reports what they swore: that they would return him to his father and would not give him up.",
+            "bn": "লাতা'তুন্নানি বিহি: তোমরা তাকে আমার কাছে অবশ্যই নিয়ে আসবে। এর প্রথম অক্ষরেই তাফসীরকারেরা শপথ শুনতে পান। কুরতুবী এই লামকে বলেন শপথের লাম। বাগাভী বলেন, পুরো কথাটির অর্থ শপথ, তাই লামটি এসেছে। তানতাবীর মতে এটি না-বলা এক শপথের জবাব। পুরোটা তিনি এভাবে সাজান: যতক্ষণ না আমার কাছে আল্লাহর নামে শপথ করে বলো, আল্লাহর কসম, ফেরার সময় আমরা তাকে আপনার কাছে নিয়ে আসব। তারা কী শপথ করেছিল, কুরতুবীর কিতাবে সুদ্দী তা জানান: তাকে বাবার কাছে ফিরিয়ে দেবে, অন্যের হাতে ছেড়ে দেবে না।"
+          },
+          {
+            "en": "Listen, too, for one root that runs through the verse; this is our remark, not a commentator's. Tu'tuni is you give me, ta'tunnani bihi is you bring him to me, and atawhu is they gave him. Giving and bringing come from the same three letters. The father asks to be given something today because something else can be brought to him only later. The first is a word, the second his son, and between them lies a road he will not travel. This verse reports only that the word was given.",
+            "bn": "আয়াতজুড়ে একটি ধাতুও কানে বাজে। এ কথা আমাদের, কোনো তাফসীরকারের নয়। তু'তূনি মানে তোমরা আমাকে দাও, তা'তুন্নানি বিহি মানে তাকে আমার কাছে আনবে, আর আতাওহু মানে তারা তাঁকে দিল। দেওয়া আর আনা, দুটি ক্রিয়াই এসেছে একই তিনটি অক্ষর থেকে। বাবা আজ একটা জিনিস হাতে পেতে চান, কারণ অন্যটা আনা যাবে কেবল পরে। প্রথমটি একটি কথা, দ্বিতীয়টি তাঁর ছেলে। মাঝখানে এমন এক পথ, যে পথে তিনি যাবেন না। আয়াত শুধু জানায়, কথাটা দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Surrounded Is Surrounded?",
+          "bn": "কতটা হলে তাকে ঘেরাও বলে?"
+        },
+        "p": [
+          {
+            "en": "Illa an yuhata bikum: unless you are surrounded. How much does the exception cover? Mujahid, in at-Tabari, says: unless you all perish. Al-Qurtubi has it from him as, unless you perish or die. Qatada, in at-Tabari and al-Baghawi, says: unless you are overpowered until you are not able to do it. Ibn Ishaq says: unless something strikes you that carries you all away. As we read them, Mujahid's words release the sons only if they are lost themselves, while Qatada's could release men who are still alive but helpless.",
+            "bn": "ইল্লা আইঁ ইউহাতা বিকুম: যদি না তোমরা ঘেরাও হয়ে পড়ো। এই ছাড়ের পরিধি কতটা? তাবারীর কিতাবে মুজাহিদ বলেন: যদি না তোমরা সবাই ধ্বংস হয়ে যাও। কুরতুবীর কিতাবে তাঁর কথাটি এসেছে: যদি না তোমরা ধ্বংস হও বা মারা যাও। তাবারী ও বাগাভীর কিতাবে কাতাদা বলেন: যদি না তোমরা এমনভাবে পরাস্ত হও যে তা আর পেরে ওঠো না। ইবন ইসহাক বলেন: যদি না এমন কিছু আসে, যা তোমাদের সবাইকে নিয়ে যায়। আমাদের পড়ায়, মুজাহিদের কথায় ছেলেরা ছাড় পায় কেবল নিজেরা শেষ হয়ে গেলে। কাতাদার কথায় ছাড় পেতে পারে বেঁচে থাকা অথচ অসহায় মানুষও।"
+          },
+          {
+            "en": "At-Tabari's own paraphrase is broad: unless all of you are encompassed by something that leaves you unable to bring him to me. Ibn Kathir puts it as, unless you are all overpowered and cannot rescue him, and the Muyassar is close to that. As-Sa'di leaves the cause open: unless something comes to you that you have no power to face and cannot push away. Tantawi keeps both sides together, that we all perish, or that we are overcome by what is beyond our strength. None of these readings is chosen here.",
+            "bn": "তাবারীর নিজের ব্যাখ্যাটি প্রশস্ত: যদি না তোমাদের সবাইকে এমন কিছু ঘিরে ধরে, যার কারণে তাকে আমার কাছে আনতে তোমরা অক্ষম হয়ে পড়ো। ইবন কাসীর বলেন, যদি না তোমরা সবাই পরাস্ত হও আর তাকে উদ্ধার করতে না পারো। মুয়াসসারের কথাও এর কাছাকাছি। সা'দী কারণটা খোলা রাখেন: যদি না এমন কিছু আসে, যার মোকাবিলার শক্তি তোমাদের নেই, যা তোমরা ঠেকাতেও পারো না। তানতাবী দুটো দিকই একসঙ্গে রাখেন: আমরা সবাই ধ্বংস হই, কিংবা সাধ্যের বাইরের কিছুর কাছে হেরে যাই। এখানে কোনো মতকেই বেছে নেওয়া হলো না।"
+          },
+          {
+            "en": "Where does the picture come from? Tantawi explains that uhita bi-fulan is said of someone who has perished or has come close to it. At its root is an enemy encircling a person, and it came to be used for destruction because whoever is ringed by an enemy usually perishes. The Qur'an uses the same passive verb for people on a ship who think the end has closed in on them (10:22), and for a man's ruined fruit (18:42). Here it is only a possibility, spoken by a father before anyone has left.",
+            "bn": "এ ছবি এল কোথা থেকে? তানতাবী বুঝিয়ে বলেন, কেউ ধ্বংস হলে বা ধ্বংসের কাছাকাছি গেলে বলা হয় উহীতা বিফুলান। মূলে এর অর্থ শত্রু কাউকে চারপাশ থেকে ঘিরে ফেলা। শত্রু যাকে ঘিরে ফেলে সে সাধারণত বাঁচে না, তাই শব্দটি ধ্বংসের অর্থেও চলে এসেছে। জাহাজের যে যাত্রীরা ভাবে তাদের শেষ ঘনিয়ে এসেছে (১০:২২), আর যে লোকের ফল নষ্ট হয়ে গেছে (১৮:৪২), দুই জায়গাতেই কুরআন এ ক্রিয়াটি এনেছে একই কর্মবাচ্যে। এখানে এটি কেবল এক আশঙ্কা, কেউ রওনা হওয়ার আগেই এক বাবা যা মুখে আনছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Excuse He Accepted Early",
+          "bn": "যে ওজর আগেই মেনে নিলেন"
+        },
+        "p": [
+          {
+            "en": "Ibn Ishaq adds a short clause to his gloss: and that will be an excuse for you with me. So before the journey starts, the father names the case in which he will not hold them to their word. Tantawi shows how wide the rest is. The exception is taken out of every possible state: you will bring him in all conditions and circumstances, except if you are destroyed or are wholly unable to push back something that has come between you and him. The terms are strict, and they are fair. Helplessness is excused. Carelessness, as we read it, is not.",
+            "bn": "ইবন ইসহাক তাঁর ব্যাখ্যায় ছোট একটি কথা যোগ করেন: আর তা হবে আমার কাছে তোমাদের ওজর। অর্থাৎ সফর শুরুর আগেই বাবা বলে দিচ্ছেন, কোন অবস্থায় তিনি তাদের কথার দায়ে ধরবেন না। বাকিটা যে কত প্রশস্ত, তানতাবী তা দেখান। ছাড়টি বের করা হয়েছে সম্ভাব্য সব অবস্থার ভেতর থেকে: যে অবস্থায় যে পরিস্থিতিতেই হোক, তাকে আনবে। বাদ শুধু তোমাদের ধ্বংস, কিংবা তোমাদের আর তার মাঝখানে এসে পড়া কিছু সরাতে একেবারে অক্ষম হয়ে যাওয়া। শর্ত কঠিন, তবে ন্যায্য। অসহায়ত্বের মাফ আছে। আমাদের পড়ায়, গাফিলতির নেই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an asks how anyone could pledge to bring another person home safe, when the strongest human being is helpless before the power of Allah. This clause is its answer, and it draws a rule from it: do not ask someone to swear to what is not fully in his control. It compares the Companions' pledge of obedience, to which the Prophet ﷺ himself added the limit of ability. Sahih al-Bukhari has that from 'Abdullah ibn 'Umar (RA) (7202), a general report whose wording is in the reflection on 64:16. No commentary read here attaches a hadith about this verse itself.",
+            "bn": "মাআরিফুল কুরআন প্রশ্ন তোলে: সবচেয়ে শক্তিশালী মানুষও যখন আল্লাহর ক্ষমতার সামনে অসহায়, তখন আরেকজনকে নিরাপদে ঘরে ফেরানোর অঙ্গীকার কেউ দেয় কীভাবে? এ বাক্যাংশটিই তার জবাব। এখান থেকে তাফসীরটি একটি নিয়মও টানে: যে কাজ কারও পুরোপুরি হাতে নেই, তাকে সে কাজের শপথ করতে বলবেন না। তুলনা টানে সাহাবীদের আনুগত্যের বাইআতের সঙ্গে, যেখানে নবী ﷺ নিজেই সাধ্যের সীমা জুড়ে দিয়েছিলেন। সহীহ বুখারীতে তা এসেছে আবদুল্লাহ ইবন উমর (রাঃ) থেকে (৭২০২)। বর্ণনাটি সাধারণ, এর ভাষা আছে ৬৪:১৬ আয়াতের আলোচনায়। এখানে পড়া কোনো তাফসীর খোদ এ আয়াত সম্পর্কে কোনো হাদীস আনেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wakil: Witness, Keeper, or Both",
+          "bn": "ওয়াকীল: সাক্ষী, রক্ষক, নাকি দুটোই"
+        },
+        "p": [
+          {
+            "en": "When they had given him their pledge he said, Allahu 'ala ma naqulu wakil: Allah is wakil over what we say. At-Tabari explains wakil as a witness over us, that we fulfil what we all are saying. Al-Baghawi also says witness, then adds, under it is said, keeper. Al-Qurtubi begins from keeper, guarding the oath, and then gives, under it is said, guardian of the covenant, who attends to it with planning and justice. As-Sa'di and the Muyassar join these: His witness over us and His keeping are enough for us.",
+            "bn": "তারা অঙ্গীকার দিলে তিনি বললেন, আল্লাহু আলা মা নাকূলু ওয়াকীল: আমরা যা বলছি, তার উপর আল্লাহ ওয়াকীল। তাবারী ওয়াকীল শব্দের অর্থ করেন সাক্ষী: আমরা সবাই যা বলছি তা পূরণের ব্যাপারে তিনি আমাদের উপর সাক্ষী। বাগাভীও বলেন সাক্ষী, তারপর 'বলা হয়' কথাটি দিয়ে যোগ করেন রক্ষক। কুরতুবী শুরু করেন রক্ষক দিয়ে: যিনি শপথটির হেফাজত করেন। এরপর 'বলা হয়' দিয়ে আনেন: অঙ্গীকারের তত্ত্বাবধায়ক, যিনি ব্যবস্থাপনা ও ন্যায়ের সঙ্গে তা দেখেন। সা'দী ও মুয়াসসার দুটোকে মিলিয়ে দেন: আমাদের উপর তাঁর সাক্ষ্য আর তাঁর হেফাজতই আমাদের জন্য যথেষ্ট।"
+          },
+          {
+            "en": "So is Allah named here as the One who sees the promise, or the One who looks after it? The glosses lean one way or the other, or hold both, and nobody read here sets them against each other. Ma'arif al-Qur'an goes further. The giving and taking of oaths rests in the end with Allah alone, it says, and only when He enables it can one person protect another and keep his pledge. Musa's (AS) agreement in 28:28 closes with nearly the same words, and the reflection there follows them through that scene.",
+            "bn": "আল্লাহকে তাহলে এখানে কী হিসেবে ডাকা হলো: যিনি কথাটা দেখছেন, নাকি যিনি কথাটা আগলে রাখছেন? ব্যাখ্যাগুলো কোনোটি এদিকে ঝোঁকে, কোনোটি ওদিকে, কোনোটি দুটোই ধরে রাখে। এখানে পড়া কেউ একটিকে অন্যটির বিপক্ষে দাঁড় করাননি। মাআরিফুল কুরআন আরেক ধাপ এগোয়। সেখানে বলা হয়েছে, শপথ দেওয়া-নেওয়ার ব্যাপারটি শেষ পর্যন্ত একমাত্র আল্লাহর উপরই নির্ভর করে। তিনি তাওফীক দিলেই কেবল একজন আরেকজনকে রক্ষা করতে পারে, নিজের কথা রাখতে পারে। ২৮:২৮ আয়াতে মূসা (আঃ)-এর চুক্তিও শেষ হয় প্রায় একই কথায়। সে দৃশ্যে কথাগুলোর অর্থ সেখানকার আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What We Say, Himself Included",
+          "bn": "'আমরা যা বলছি', তিনিও শামিল"
+        },
+        "p": [
+          {
+            "en": "The verb is naqulu, we say. At-Tabari spells out who that is: I and you. Tantawi writes the same. The sons are the ones who have just sworn, and he could have said, over what you say. Instead he includes himself. What had he said? That he would send the boy if they gave the pledge, and, in Ibn Ishaq's gloss, that he would accept their excuse if they were surrounded. Counting his share in this way is our own reading, and on it whoever sets terms is bound by them too.",
+            "bn": "ক্রিয়াটি নাকূলু, আমরা বলছি। এই 'আমরা' কারা, তাবারী তা খুলে বলেন: আমি আর তোমরা। তানতাবীও তাই লেখেন। এইমাত্র শপথ করেছে ছেলেরা। তিনি বলতে পারতেন, তোমরা যা বলছ। তা না বলে তিনি নিজেকেও শামিল করলেন। তিনি কী বলেছিলেন? তারা অঙ্গীকার দিলে ছেলেকে পাঠাবেন। আর ইবন ইসহাকের ব্যাখ্যা ধরলে, তারা ঘেরাও হয়ে পড়লে তাদের ওজর মেনে নেবেন। তাঁর ভাগের কথা এভাবে গোনা আমাদের নিজেদের পাঠ। সে পাঠে শর্ত যে দেয়, শর্তে সে-ও বাঁধা পড়ে।"
+          },
+          {
+            "en": "Ibn Kathir says that with these words he made the pledge firmer upon them. Tantawi hears emphasis and an urging to keep faith, and draws it out: Allah is aware and watchful, He will reward the faithful with good, and He will repay those who break their covenants as they deserve. In the verse the father adds no threat of his own. He cannot walk beside them to Egypt, so he names the One who sees every road. Al-Baghawi repeats here a saying of Ka'b about Allah's answer to this trust; it is told at 12:64.",
+            "bn": "ইবন কাসীর বলেন, এ কথা দিয়ে তিনি তাদের উপর অঙ্গীকারটি আরও পাকা করলেন। তানতাবী এতে শোনেন জোর দেওয়া, আর কথা রাখার তাগিদ। তিনি খুলে বলেন: আল্লাহ সব জানেন, সব দেখেন। যারা কথা রাখে, তাদের ভালো প্রতিদান দেবেন। যারা অঙ্গীকার ভাঙে, তাদের প্রাপ্য শাস্তি দেবেন। আয়াতে বাবা নিজের তরফ থেকে কোনো হুমকি দেন না। মিসর পর্যন্ত তাদের পাশে হাঁটা তাঁর পক্ষে সম্ভব নয়। তাই তিনি তাঁর নাম নেন, যিনি সব পথ দেখেন। এই ভরসার জবাবে আল্লাহ কী বলেছেন, সে বিষয়ে কা'বের একটি কথা বাগাভী এখানে আবার আনেন। তা বলা আছে ১২:৬৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Firm Terms, Unbroken Tie",
+          "bn": "শর্ত কড়া, সম্পর্ক অটুট"
+        },
+        "p": [
+          {
+            "en": "Looking back over this group of verses, Ma'arif al-Qur'an draws a lesson for parents. The brothers' wrongs were grave, it says, yet Ya'qub (AS) did not cut them off. He kept them in his home, sent them for grain, and now let them take his youngest. While there is hope of betterment, a parent should work to correct a child and not end the tie. It adds that where no such hope remains and the tie endangers the religious upbringing of others, separation may be more fitting. These sons, it notes, were in the end ashamed and turned from their wrongs; 12:92 tells how Yusuf (AS) forgave them.",
+            "bn": "এই আয়াতগুচ্ছের দিকে ফিরে তাকিয়ে মাআরিফুল কুরআন বাবা-মায়ের জন্য একটি শিক্ষা টানে। ভাইদের অপরাধ ছিল গুরুতর, তবু ইয়াকুব (আঃ) তাদের সঙ্গে সম্পর্ক ছিন্ন করেননি। ঘরে রেখেছেন, শস্য আনতে পাঠিয়েছেন, আর এখন ছোট ছেলেকেও তাদের সঙ্গে যেতে দিচ্ছেন। শোধরানোর আশা যতদিন আছে, সন্তানকে সম্পর্ক থেকে বাদ না দিয়ে শোধরানোর চেষ্টাই বাবা-মায়ের কাজ। তাফসীরটি এ-ও বলে, সে আশা না থাকলে আর সম্পর্ক রাখায় অন্যদের দ্বীনি গড়ে ওঠায় ক্ষতির ভয় থাকলে দূরত্বই বেশি মানানসই হতে পারে। আর এই ছেলেরা শেষ পর্যন্ত লজ্জিত হয়েছিল, অন্যায় থেকে ফিরে এসেছিল। ইউসুফ (আঃ) কীভাবে তাদের ক্ষমা করলেন, তা আছে ১২:৯২ আয়াতে।"
+          },
+          {
+            "en": "None of the commentaries read here blames him for being afraid, for asking an oath, or for consenting. Al-Qurtubi and Ma'arif also find in the verse a basis for standing surety for a person, a question on which they report disagreement. The verse describes one family in one hungry year, and it licenses nothing against any living person or community. Nor does it order anyone who has been harmed to trust again. Nobody has to hand a child to someone unsafe because these brothers were given another chance.",
+            "bn": "ভয় পাওয়া, শপথ চাওয়া বা রাজি হওয়া, এর কোনোটির জন্যই এখানে পড়া কোনো তাফসীর তাঁকে দোষ দেয়নি। কুরতুবী ও মাআরিফ এ আয়াতে কোনো ব্যক্তির জামিন হওয়ার ভিত্তিও খুঁজে পান, আর জানান যে এ বিষয়ে মতভেদ আছে। আয়াতটি এক অভাবের বছরে একটি পরিবারের কথা বলে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুর অনুমতি দেয় না। যার ক্ষতি করা হয়েছে, তাকে আবার বিশ্বাস করতে হবে, এমন হুকুমও দেয় না। এই ভাইয়েরা আরেকটি সুযোগ পেয়েছিল বলে অনিরাপদ কারও হাতে সন্তান তুলে দিতে কেউ বাধ্য নন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Say Where Your Power Ends",
+          "bn": "সাধ্য কোথায় শেষ, বলে দিন"
+        },
+        "p": [
+          {
+            "en": "Most of our promises are smaller than theirs, and we make them quickly. The money will reach you on Friday. I will look in on your mother. The children will be home before dark. The terms in this verse suggest a more honest way to speak. Say exactly what you are taking on. Say what could truly stop you. Then do not hide behind that limit: carelessness is not the same as being surrounded. And if you once gave your word and something truly beyond you stopped you, take comfort here. This father made room for that before anyone set out.",
+            "bn": "আমাদের বেশির ভাগ কথাই তাদের কথার চেয়ে ছোট, আর দিয়েও ফেলি চট করে। টাকাটা শুক্রবারে পেয়ে যাবেন। আপনার মাকে আমি দেখে আসব। সন্ধ্যার আগেই বাচ্চারা বাসায় ফিরবে। এ আয়াতের শর্তগুলো আরেকটু সৎভাবে কথা বলার পথ দেখায়। ঠিক কোন দায়টা নিচ্ছেন, বলুন। কী এলে সত্যিই আটকে যাবেন, তা-ও বলুন। তারপর সেই সীমার আড়ালে লুকাবেন না, গাফিলতি আর ঘেরাও হয়ে পড়া এক কথা নয়। আর কখনো কথা দিয়ে যদি সত্যিই সাধ্যের বাইরের কিছুতে আটকে গিয়ে থাকেন, এ আয়াতে সান্ত্বনা নিন। এই বাবা কেউ রওনা হওয়ার আগেই সেটুকুর জায়গা রেখেছিলেন।"
+          },
+          {
+            "en": "And if we are the one who stays at home? Asking for a firm word, as we read this verse, does not show weak trust in Allah. Ya'qub (AS) had called Him the best guardian in 12:64, and still he asked for a pledge; in 12:67 he will add advice about the gates. Beyond that lies a part neither love nor an oath can reach, and he handed it over by naming Allah. At a doorway, a station or a hospital bed we can do the same. I have asked what I can ask, and Allah is over what we have said.",
+            "bn": "আর যদি ঘরে থেকে যাওয়া মানুষটি হই আমরা? আমাদের পড়ায়, পাকা কথা চাইলে আল্লাহর উপর ভরসা কম বোঝায় না। ১২:৬৪ আয়াতে ইয়াকুব (আঃ) তাঁকে শ্রেষ্ঠ রক্ষক বলেছেন, তারপরও অঙ্গীকার চেয়েছেন। ১২:৬৭ আয়াতে দরজা নিয়ে পরামর্শও দেবেন। এত কিছুর পরও একটা অংশ বাকি থাকে, ভালোবাসা বা শপথ কোনোটিই যার নাগাল পায় না। আল্লাহর নাম নিয়ে তিনি সেটুকু তাঁর হাতে তুলে দিলেন। ঘরের দরজায়, স্টেশনে কিংবা হাসপাতালের বিছানার পাশে আমরাও তা পারি। যা চাওয়ার ছিল চেয়েছি, আর আমরা যা বলেছি, তার উপরে আল্লাহ আছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "12:67": {
     "sections": [
       {

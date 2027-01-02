@@ -81437,6 +81437,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Nobody is lost to Allah and nobody slips past Him. Live as one who will be brought before a Judge who wrongs no one and multiplies every good deed.",
     "lessonBn": "আল্লাহর কাছে কেউ হারায় না, কেউ তাঁকে এড়িয়েও যায় না। এমনভাবে চলুন, যেন আপনাকে হাজির হতে হবে এমন বিচারকের সামনে, যিনি কারও উপর জুলুম করেন না আর প্রতিটি ভালো কাজ বাড়িয়ে দেন।"
+  },
+  "12:66": {
+    "reflectionEn": "One son is already missing, and the voices that once promised to guard him are promising again. The father does not pretend to forget, nor let his family go hungry. I will never send him with you, he says, until you give me a pledge by Allah that you will bring him back to me, unless you are surrounded. That last clause stops me. With his heart at stake, he still leaves room for what no human being can prevent. When they give their word, he places all that was said before Allah. When I am afraid for someone, do I ask for what nobody could guarantee? And when I promise, do I speak as though Allah hears every part of it, the word and its limit?",
+    "reflectionBn": "এক ছেলে আগে থেকেই নেই। তাকে আগলে রাখার কথা যারা দিয়েছিল, তারাই আবার কথা দিচ্ছে। বাবা ভুলে যাওয়ার ভান করেন না, আবার পরিবারকে না খাইয়েও রাখেন না। বলেন, তাকে তোমাদের সঙ্গে কিছুতেই পাঠাব না, যতক্ষণ না আল্লাহর নামে আমাকে অঙ্গীকার দাও যে তাকে আমার কাছে ফিরিয়ে আনবেই, যদি না তোমরা ঘেরাও হয়ে পড়ো। শেষের কথাটায় এসে আমি থেমে যাই। এত বড় ভয় বুকে নিয়েও তিনি সেটুকুর জন্য জায়গা রাখেন, যা ঠেকানো মানুষের সাধ্যে নেই। তারা কথা দিলে তিনি সব কথাই আল্লাহর সামনে রাখেন। কারও জন্য ভয় পেলে আমি কি এমন নিশ্চয়তা চাই, যা কেউ দিতে পারে না? আর কথা দেওয়ার সময় কি মনে রাখি, আল্লাহ পুরোটাই শুনছেন, কথাটা আর তার সীমা দুটোই?",
+    "pointsEn": [
+      "Which promise of mine is someone counting on right now, and have I told them honestly what could get in its way?",
+      "When fear makes me ask for guarantees, am I asking for care, or for control over what belongs to Allah?",
+      "Do I use the words something came up for being truly unable, or for having simply not tried enough?",
+      "If I said Allah's name over my last three promises, which one would I want to word differently?",
+      "Who once let me down and is asking for another chance, and what clear, fair terms would make it safe to say yes, or right to say no?"
+    ],
+    "pointsBn": [
+      "আমার কোন কথার উপর এ মুহূর্তে কেউ ভরসা করে আছে? কী কারণে তা আটকে যেতে পারে, সে কথা কি তাকে সততার সঙ্গে বলেছি?",
+      "ভয় পেয়ে যখন নিশ্চয়তা চাই, তখন কি যত্ন চাই, নাকি এমন কিছুর নিয়ন্ত্রণ চাই যা আল্লাহর হাতে?",
+      "'একটা কাজ পড়ে গিয়েছিল' কথাটা আমি কখন বলি? সত্যিই যখন পারিনি, নাকি যখন ঠিকমতো চেষ্টাই করিনি?",
+      "আমার শেষ তিনটি প্রতিশ্রুতির উপর আল্লাহর নাম নিলে কোনটির ভাষা আমি বদলে নিতে চাইতাম?",
+      "একবার কথা রাখেনি এমন কে আজ আবার সুযোগ চাইছে? কোন স্পষ্ট ও ন্যায্য শর্ত থাকলে হ্যাঁ বলা নিরাপদ হবে, আর কখন না বলাই ঠিক?"
+    ],
+    "lessonEn": "Give your word with Allah in mind, say honestly where your ability ends, and never ask another person to guarantee what only Allah controls.",
+    "lessonBn": "আল্লাহকে মনে রেখে কথা দিন, নিজের সাধ্য কোথায় শেষ তা সততার সঙ্গে বলুন, আর যা কেবল আল্লাহর হাতে, তার নিশ্চয়তা কোনো মানুষের কাছে চাইবেন না।"
   }
 };
 
