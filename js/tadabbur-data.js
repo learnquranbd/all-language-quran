@@ -83095,6 +83095,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Write no one off, yourself included: after defeat and after wrong, Allah still turns to whom He wills, so keep asking guidance for others and forgiveness for yourself.",
     "lessonBn": "কাউকে বাতিলের খাতায় তুলবেন না, নিজেকেও না। পরাজয়ের পরেও, অন্যায়ের পরেও আল্লাহ যার প্রতি চান ফেরেন। তাই অন্যের জন্য হেদায়েত আর নিজের জন্য মাফ চাইতে থাকুন।"
+  },
+  "23:87": {
+    "reflectionEn": "The question was who is Lord of the seven heavens and the mighty Throne. The answer comes without a struggle, and it names Allah. Then the verse asks one thing more. Will you not, then, be mindful of Him? Those people had the right name on their lips and still worshipped others. I know a smaller gap of my own. I can say who owns the sky and still, an hour later, be more careful of a person's frown than of His sight. The verse does not ask me for a better answer. It asks what my answer is for. If He is Lord of all that is above me, which of my choices today was made as though He were? And which one can still be changed before night?",
+    "reflectionBn": "প্রশ্ন ছিল, সাত আসমান আর মহান আরশের রব কে? জবাব আসে বিনা দ্বিধায়, আর তাতে আল্লাহরই নাম। তারপর আয়াত আর একটিমাত্র কথা জিজ্ঞেস করে। তাহলে কি তোমরা তাঁর ব্যাপারে সাবধান হবে না? সেই মানুষগুলোর মুখে ঠিক নামটাই ছিল, তবু তারা অন্যের ইবাদত করত। এর চেয়ে ছোট একটা ফাঁক আমার নিজেরও চেনা। আসমান কার, তা আমি ঠিকই বলতে পারি। অথচ এক ঘণ্টা পরেই তাঁর দেখার চেয়ে মানুষের ভ্রু কোঁচকানো নিয়ে বেশি সাবধান হয়ে যাই। আয়াত আমার কাছে আরও ভালো জবাব চায় না। জানতে চায়, জবাবটা কী কাজে লাগছে। আমার উপরে যা কিছু আছে সব কিছুর রব যদি তিনিই হন, তবে আজকের কোন সিদ্ধান্তটা আমি সে কথা মনে রেখে নিয়েছি? আর রাত নামার আগে কোনটা এখনো বদলানো যায়?",
+    "pointsEn": [
+      "What do I say about Allah most easily, and what in my week would show that I mean it?",
+      "Whose displeasure did I plan my day around today, and was it His?",
+      "Is there something I already know is wrong, and am waiting to feel more certain about before I stop?",
+      "When a reminder reaches me, do I hear it as an attack or as a door held open?",
+      "What small guard could I put up tonight between myself and the fault I keep returning to?"
+    ],
+    "pointsBn": [
+      "আল্লাহ সম্পর্কে কোন কথাটা আমি সবচেয়ে সহজে বলে ফেলি, আর আমার সপ্তাহের কোন কাজটা দেখলে বোঝা যাবে যে কথাটা মন থেকে বলা?",
+      "আজ কার অসন্তুষ্টি এড়াতে আমি দিনটা সাজিয়েছি? তিনি কি আল্লাহ ছিলেন?",
+      "এমন কিছু কি আছে যা ভুল বলে আমি আগে থেকেই জানি, অথচ আরও নিশ্চিত হওয়ার অজুহাতে ছাড়ছি না?",
+      "কেউ যখন আমাকে মনে করিয়ে দেয়, আমি কি সেটাকে আক্রমণ ভাবি, নাকি খোলা দরজা?",
+      "যে ভুলে আমি বারবার ফিরে যাই, তার আর আমার মাঝখানে আজ রাতে ছোট কোন আড়ালটা দাঁড় করাতে পারি?"
+    ],
+    "lessonEn": "Naming Allah as Lord is only half the answer; let what you already know about Him make you careful in one real choice today.",
+    "lessonBn": "আল্লাহকে রব বলে মানা জবাবের অর্ধেক মাত্র। তাঁর সম্পর্কে যা আগে থেকেই জানেন, আজকের অন্তত একটা সিদ্ধান্তে তা আপনাকে সাবধান করুক।"
   }
 };
 

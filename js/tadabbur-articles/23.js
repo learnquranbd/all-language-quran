@@ -8259,6 +8259,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:87": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Second Answer Foretold",
+          "bn": "দ্বিতীয় জবাব, আগেই বলা"
+        },
+        "p": [
+          {
+            "en": "Sayaquluna lillah, qul afala tattaqun: they will say, to Allah; say, will you not then be mindful of Him? Five Arabic words finish what 23:86 began. There, in a verse with its own reflection, the Prophet ﷺ was told to ask who is Lord of the seven heavens and the mighty Throne. Here the answer is given before anyone has spoken, and a rebuke follows it. At-Tabari fills in their reply: all of that belongs to Allah, and He is its Lord. Those answering are the deniers of Makkah in the Prophet's ﷺ time. The verse describes what it describes, and it licenses nothing against any living person or community.",
+            "bn": "সাইয়াকূলূনা লিল্লাহ, কুল আফালা তাত্তাকূন: তারা বলবে, আল্লাহর; বলুন, তাহলে কি তোমরা তাঁর ব্যাপারে সাবধান হবে না? ২৩:৮৬ আয়াতে যা শুরু হয়েছিল, পাঁচটি আরবি শব্দে তা শেষ হলো। সেখানে নবী ﷺ-কে জিজ্ঞেস করতে বলা হয়েছিল, সাতটি আসমান আর মহান আরশের রব কে। সে প্রশ্নের আলাদা আলোচনা আছে। এখানে কেউ কিছু বলার আগেই জবাবটা জানিয়ে দেওয়া হলো, আর তার পরেই এলো এক তিরস্কার। তাবারী তাদের জবাবটা পুরো করে দেন: এ সবই আল্লাহর, আর তিনিই এর রব। যারা জবাব দিচ্ছে, তারা নবী ﷺ-এর সময়ের মক্কার অস্বীকারকারীরা। আয়াত যাদের কথা বলে, শুধু তাদেরই বর্ণনা দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই।"
+          },
+          {
+            "en": "Set beside 23:85, and this comparison is our own, the verse repeats four of its five words. Only the last one changes, from tadhakkarun, remember, to tattaqun. Ibn 'Ashur looks at how the passage is built. The command say is given again, rather than the questions being joined with an and, because they are being counted out one after another to press the deniers with proof. For that reason too, he says, the words if you should know from 23:84 are not repeated in the second question. It was enough to have opened with them.",
+            "bn": "২৩:৮৫ আয়াতের পাশে রাখলে দেখা যায়, পাঁচ শব্দের চারটিই এক। এই মিলিয়ে দেখাটা আমাদের নিজেদের। বদলেছে শুধু শেষ শব্দটা: সেখানে তাযাক্কারূন, মনে রাখা, আর এখানে তাত্তাকূন। ইবন আশূর দেখেন কথাগুলো কীভাবে সাজানো। প্রশ্নগুলো 'আর' দিয়ে জোড়া হয়নি, প্রতিবার নতুন করে 'বলুন' এসেছে। কারণ প্রশ্নগুলো একটার পর একটা গুনে গুনে তোলা হচ্ছে, যাতে অস্বীকারকারীরা প্রমাণের চাপে পড়ে। তাঁর মতে একই কারণে ২৩:৮৪ আয়াতের 'যদি তোমরা জান' কথাটা দ্বিতীয় প্রশ্নে আর ফিরে আসেনি। শুরুতে একবার বলাই যথেষ্ট ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Letter Between Readings",
+          "bn": "দুই পাঠের মাঝে এক হরফ"
+        },
+        "p": [
+          {
+            "en": "The answer is recited in two ways. Most reciters say lillah, to Allah. Abu 'Amr recites Allah, without the lam, here and in 23:89, and al-Baydawi, al-Alusi and Ibn 'Ashur name Ya'qub beside him. No one differs over 23:85, al-Qurtubi notes in his comment on 23:89, since its question had already begun with li-man, to whom. At-Tabari weighs the two and calls both right. Scholars among the reciters have read each of them, they are close in meaning, and whoever recites either is correct. His own preference is for the lam.",
+            "bn": "জবাবটা দুইভাবে পড়া হয়। বেশির ভাগ কারী পড়েন লিল্লাহ, অর্থাৎ আল্লাহর। আবু আমর এখানে এবং ২৩:৮৯ আয়াতে লাম ছাড়া পড়েন: আল্লাহ। বায়যাবী, আলূসী ও ইবন আশূর তাঁর সঙ্গে ইয়াকুবের নামও নেন। ২৩:৮৫ নিয়ে কোনো মতভেদ নেই। কুরতুবী ২৩:৮৯ আয়াতের আলোচনায় জানান, সেখানে প্রশ্নটাই শুরু হয়েছিল লিমান, অর্থাৎ কার, দিয়ে। তাবারী দুই পাঠ যাচাই করে দুটোকেই সঠিক বলেন। কারীদের মধ্যে আলেমরা দুটোই পড়েছেন, অর্থেও দুটো কাছাকাছি, তাই যে যেটাই পড়ে, ঠিকই পড়ে। তাঁর নিজের পছন্দ লামসহ পাঠটি।"
+          },
+          {
+            "en": "Both readings also stand in the early written copies. The codices of the other cities have no alif in this word, at-Tabari says, while the codex of Basra has it both here and in 23:89, and its people recited as their copy was written. Az-Zamakhshari reports the same: lillah in the codices of the two holy cities, Kufa and Syria, and Allah in those of Basra. Al-Baghawi and Ibn 'Ashur name the Basra codex too. At-Tabari prefers the lam because all the other copies have it, and still calls both right. The meaning is one, says Ibn 'Ashur. Whichever is recited, the One being named is Allah.",
+            "bn": "দুই পাঠই প্রথম যুগের লিখিত মুসহাফে আছে। তাবারী বলেন, অন্য শহরগুলোর মুসহাফে এই শব্দে আলিফ নেই, আর বসরার মুসহাফে এখানে ও ২৩:৮৯ আয়াতে দুই জায়গাতেই আছে। বসরার লোকেরা পড়তেন তাঁদের মুসহাফে যেভাবে লেখা ছিল সেভাবেই। যামাখশারীও একই কথা জানান: দুই পবিত্র শহর, কুফা ও শামের মুসহাফে লিল্লাহ, আর বসরার মুসহাফে আল্লাহ। বাগাভী ও ইবন আশূরও বসরার মুসহাফের কথা বলেন। বাকি সব মুসহাফে লাম আছে বলে তাবারী সেটাই পছন্দ করেন, তবু দুটোকেই সঠিক বলেন। ইবন আশূর বলেন, অর্থ একই। যে পাঠই পড়া হোক, নাম নেওয়া হচ্ছে আল্লাহরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked Who, Answered Whose",
+          "bn": "প্রশ্ন 'কে', জবাব 'কার'"
+        },
+        "p": [
+          {
+            "en": "The reading Allah needs no explaining, at-Tabari says. The question was who is Lord, and the answer names Him. The reading lillah replies to a slightly different question, so he explains it: to ask who is Lord of the heavens is to ask whose they are, and the reply follows the sense of the question rather than its wording. He gives an everyday case. A man is asked, who is your master? He answers, I belong to so-and-so. Everyone understands from this what they would have understood had he said, my master is so-and-so.",
+            "bn": "তাবারী বলেন, 'আল্লাহ' পাঠে বোঝানোর কিছু নেই। প্রশ্ন ছিল রব কে, জবাবে তাঁর নামটাই এসেছে। 'লিল্লাহ' পাঠে জবাবটা যেন একটু আলাদা এক প্রশ্নের, তাই তিনি সেটা বুঝিয়ে দেন। আসমানের রব কে জানতে চাওয়া মানে আসমান কার, তা জানতে চাওয়া। জবাব এসেছে প্রশ্নের শব্দ ধরে নয়, অর্থ ধরে। তিনি রোজকার একটা উদাহরণ দেন। কাউকে জিজ্ঞেস করা হলো, তোমার মনিব কে? সে বলল, আমি অমুকের। আমার মনিব অমুক, এ কথা বললে লোকে যা বুঝত, এতেও তা-ই বোঝে।"
+          },
+          {
+            "en": "Others use a house. Whose is this house, and who is the owner of this house, are one in meaning, says Ibn 'Atiyya. Ask who its owner is, says al-Alusi, and the reply may be Zayd or it may be Zayd's; both are found in Arab speech. Al-Biqa'i hears something gained in the lam. The word Lord speaks of managing, and the lam states ownership openly. Put in our own words, the question and its reply together say more than either does alone: the heavens are run by Him, and they belong to Him.",
+            "bn": "অন্যরা উদাহরণ দেন একটা বাড়ি দিয়ে। এ বাড়ি কার, আর এ বাড়ির মালিক কে, ইবন আতিয়্যার মতে দুটোর অর্থ একই। আলূসী বলেন, বাড়ির মালিক কে জানতে চাইলে জবাব হতে পারে 'যায়দ', আবার 'যায়দের'ও হতে পারে। আরবদের কথায় দুটোই চলে। বিকাঈ লামের মধ্যে বাড়তি কিছু শোনেন। রব শব্দে আছে পরিচালনার কথা, আর লাম মালিকানার কথাটা খোলাখুলি বলে দেয়। আমাদের ভাষায় বললে, প্রশ্ন আর জবাব মিলে যতটা বলে, আলাদা করে কোনোটাই ততটা বলে না: আসমান চালান তিনি, আর আসমান তাঁরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reply That Holds Back",
+          "bn": "যে জবাব কিছু চেপে রাখে"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Ashur thinks grammar alone does not explain the wording, and he offers a view he presents as his own. The reply, he says, is reported this way as a pointed hint: they are guarding themselves against saying, the Lord of the seven heavens is Allah. They had set up lords beside Him in the heavens when they worshipped the angels. So they step around a sentence that would deny lordship to what they worship, and they grant only that the heavens are Allah's property. That much does not uproot the illusions of their shirk.",
+            "bn": "ইবন আশূরের মনে হয়, শুধু ব্যাকরণ দিয়ে এই শব্দচয়নের ব্যাখ্যা হয় না। তিনি একটা মত দেন, আর জানিয়ে দেন মতটা তাঁর নিজের। তিনি বলেন, জবাবটা এভাবে তুলে ধরার মধ্যে একটা খোঁচা আছে: 'সাতটি আসমানের রব আল্লাহ', এ কথা সরাসরি বলা তারা এড়িয়ে যাচ্ছে। ফেরেশতাদের ইবাদত করে আসমানেও তারা আল্লাহর সঙ্গে অন্য রব দাঁড় করিয়েছিল। যে কথায় তাদের উপাস্যদের রব হওয়া বাতিল হয়ে যায়, সেটা তাই তারা পাশ কাটিয়ে যায়। মানে শুধু এটুকু যে আসমান আল্লাহর মালিকানায়। এতে তাদের শিরকের ভুল ধারণা গোড়া থেকে উপড়ে যায় না।"
+          },
+          {
+            "en": "His evidence is their own pilgrim call. After the true words that Allah has no partner, they added an exception for one who, they said, belongs to Him. Muslim records this in his Sahih (1185) from Ibn 'Abbas (RA), without linking it to this verse, and the reflection on 30:28 gives the wording. Ibn Kathir and as-Sa'di simply take the reply as an admission that Allah is Lord. Ibn 'Ashur too says, a little further on, that they did not doubt that He alone is Lord of the heavens and the Throne. As we read him, the hint lies in what their wording avoids. Both explanations are left standing here.",
+            "bn": "তাঁর দলিল হজে তাদের নিজেদের বলা তালবিয়া। আল্লাহর কোনো শরিক নেই, এই সত্য কথাটার পরে তারা একটা ব্যতিক্রম জুড়ে দিত: এমন একজন, যে তাদের ভাষায় আল্লাহরই মালিকানায়। মুসলিম তাঁর সহীহ গ্রন্থে (১১৮৫) ইবন আব্বাস (রাঃ) থেকে এর বর্ণনা এনেছেন, এ আয়াতের সঙ্গে না জুড়ে। কথাগুলো আছে ৩০:২৮ আয়াতের আলোচনায়। ইবন কাসীর ও সা'দী জবাবটাকে সোজাসুজি স্বীকৃতি হিসেবেই নেন: আল্লাহই রব। ইবন আশূরও একটু পরে বলেন, আসমান আর আরশের রব যে একমাত্র আল্লাহ, এতে তাদের সন্দেহ ছিল না। আমরা তাঁর কথা যেভাবে বুঝি, খোঁচাটা তাদের এড়িয়ে যাওয়া কথাটুকু নিয়ে। এখানে দুটো ব্যাখ্যাই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb Left Without Object",
+          "bn": "বাঁচতে হবে কী থেকে"
+        },
+        "p": [
+          {
+            "en": "Tattaqun has no object in the Arabic, so what is to be feared, or guarded against, is left unsaid. Ibn al-Jawzi sets out two views without naming who held them: guard against worshipping anyone but Him, or fear His punishment. Ibn Kathir and al-Muyassar say His punishment, as does at-Tabari in his comment on 23:86. Al-Baghawi gives one word, tahdharun, will you not beware. As-Sa'di begins from the other side: will you not guard against worshipping powerless created things, and be mindful of the Lord who is mighty and perfect in power?",
+            "bn": "আরবিতে তাত্তাকূন ক্রিয়াটির পরে কিছু বলা নেই। তাই কাকে ভয়, বা কী থেকে বাঁচা, তা না-বলাই থেকে যায়। ইবনুল জাওযী দুটি মত দেন, কার মত তা না জানিয়ে: তাঁকে ছাড়া অন্যের ইবাদত থেকে বাঁচো, অথবা তাঁর আযাবকে ভয় করো। ইবন কাসীর ও মুয়াসসার বলেন তাঁর আযাবের কথা। ২৩:৮৬ আয়াতের ব্যাখ্যায় তাবারীও তা-ই বলেন। বাগাভী একটা শব্দেই সারেন: তাহযারূন, তোমরা কি সতর্ক হবে না? সা'দী শুরু করেন অন্য দিক থেকে: তোমরা কি অক্ষম সৃষ্টির ইবাদত থেকে বাঁচবে না, আর সেই মহান রবের ব্যাপারে সাবধান হবে না যাঁর ক্ষমতা পরিপূর্ণ?"
+          },
+          {
+            "en": "Al-Biqa'i keeps the sense of protection inside the word: will you not place something protective between yourselves and the coming down of His displeasure, by repenting of your denial? Ar-Razi brings the two views together. The word, he says, points out that guarding oneself from Allah's punishment is only reached by leaving the worship of idols and admitting that the return to life is possible. Ibn 'Ashur says the object was dropped because the verb here carries a meaning of its own: taqwa entire, doing what is commanded and keeping away from what is forbidden.",
+            "bn": "বিকাঈ শব্দটার ভেতরে বাঁচার আড়ালের অর্থটা ধরে রাখেন: অস্বীকার থেকে তওবা করে তোমরা কি নিজেদের আর তাঁর অসন্তুষ্টি নেমে আসার মাঝখানে একটা আড়াল রাখবে না? রাযী দুই মতকে এক জায়গায় আনেন। তিনি বলেন, শব্দটা ধরিয়ে দেয় যে আল্লাহর আযাব থেকে বাঁচার পথ একটাই: মূর্তির ইবাদত ছেড়ে দেওয়া, আর আবার জীবিত হওয়া যে সম্ভব তা মেনে নেওয়া। ইবন আশূরের মতে ক্রিয়াটির পরে কিছু বলা হয়নি, কারণ এখানে সেটা নিজেই একটা পূর্ণ অর্থ বহন করে: গোটা তাকওয়া, অর্থাৎ যা করতে বলা হয়েছে তা করা আর যা নিষেধ তা থেকে দূরে থাকা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Taqwa Adds to Remembering",
+          "bn": "স্মরণের পরে তাকওয়া কেন"
+        },
+        "p": [
+          {
+            "en": "Why does the second rebuke speak of taqwa when the first spoke of remembering? Ibn 'Atiyya answers from the strength of the proof. The reproach, he says, climbs by degrees as the argument grows clearer. Opposite the earth and whoever is in it stands remembering. Opposite the seven heavens and the Throne stands taqwa, which is more forceful than remembering. After the dominion of every thing comes the last reproach, how are you bewitched. Al-Biqa'i says much the same: once the matter was firmer and plainer, a warning against persisting was fitting.",
+            "bn": "প্রথম তিরস্কারে ছিল স্মরণের কথা, দ্বিতীয়টিতে তাকওয়ার কথা কেন? ইবন আতিয়্যা জবাব দেন প্রমাণের জোর দেখে। তিনি বলেন, যুক্তি যত স্পষ্ট হয়, তিরস্কারও ধাপে ধাপে তত উপরে ওঠে। পৃথিবী আর তার বাসিন্দাদের বিপরীতে এসেছে স্মরণ। সাতটি আসমান আর আরশের বিপরীতে এসেছে তাকওয়া, যা স্মরণের চেয়ে জোরালো। সব কিছুর কর্তৃত্বের কথার পরে আসে শেষ তিরস্কার: তোমরা কীভাবে জাদুগ্রস্ত হচ্ছ? বিকাঈর কথাও প্রায় এক: বিষয়টা যখন আরও পাকা ও আরও স্পষ্ট হলো, তখন গোঁ ধরে থাকার বিরুদ্ধে সতর্ক করাই মানানসই।"
+          },
+          {
+            "en": "Ibn 'Ashur looks at what each answer proves. The first made plain that Allah owns the earth and everyone in it, so they were urged to remember, and to see that they are Allah's servants and not the idols'. The second made plain that He is Lord of the heavens, which are greater than the earth. So they were urged to taqwa, because He alone deserves obedience, and taqwa includes obeying what the Messenger ﷺ brought. In our own words: remembering brings a person back to a fact, and taqwa asks what that fact is going to change.",
+            "bn": "ইবন আশূর দেখেন কোন জবাবে কী প্রমাণ হলো। প্রথম জবাবে স্পষ্ট হলো, পৃথিবী আর তার সব বাসিন্দার মালিক আল্লাহ। তাই তাদের মনে করতে বলা হলো, যাতে তারা বোঝে তারা আল্লাহর বান্দা, মূর্তির নয়। দ্বিতীয় জবাবে স্পষ্ট হলো, তিনি আসমানেরও রব, আর আসমান পৃথিবীর চেয়ে বড়। তাই ডাক এলো তাকওয়ার, কারণ আনুগত্যের হক একমাত্র তাঁর, আর রাসূল ﷺ যা নিয়ে এসেছেন তা মানাও তাকওয়ার অংশ। আমাদের ভাষায়: স্মরণ মানুষকে একটা সত্যের কাছে ফিরিয়ে আনে, আর তাকওয়া জানতে চায় সেই সত্যে এবার কী বদলাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Threat, or a Gentle Call",
+          "bn": "হুমকি, নাকি কোমল ডাক"
+        },
+        "p": [
+          {
+            "en": "In what tone are these words spoken? Ibn 'Atiyya hears a threat in them. Abu as-Su'ud and al-Alusi say the Prophet ﷺ is told to say them to silence the deniers and to reproach them, and at-Tantawi likewise calls it rebuke. As-Sa'di hears something else. Taking will you not remember and will you not fear together, he finds in them a gentleness of address, and counsel offered through a word of invitation that draws hearts. Both hearings come from the same short question, and the commentators who hold them do not discuss each other here.",
+            "bn": "কথাটা কোন সুরে বলা? ইবন আতিয়্যা এতে হুমকি শোনেন। আবুস সুঊদ ও আলূসী বলেন, অস্বীকারকারীদের মুখ বন্ধ করতে আর তাদের তিরস্কার করতে নবী ﷺ-কে এ কথা বলতে বলা হয়েছে। তানতাবীও একে ধমক বলেন। সা'দী শোনেন অন্য কিছু। 'তোমরা কি মনে করবে না' আর 'তোমরা কি ভয় করবে না', দুটোকে একসঙ্গে রেখে তিনি পান সম্বোধনের কোমলতা। তাঁর মতে এ নসিহত এসেছে আহ্বানের এমন শব্দে, যা মন টেনে নেয়। একই ছোট প্রশ্ন থেকে এসেছে দুই রকম শোনা, আর যাঁরা যেভাবে শুনেছেন তাঁরা এখানে একে অন্যের কথা তোলেননি।"
+          },
+          {
+            "en": "We do not fold the two into one. The matter is grave enough for a threat, and a question still leaves room for a reply. One observation of our own may help. In this same surah the words afala tattaqun have already been spoken twice, by Nuh (AS) in 23:23 and by the messenger sent after him in 23:32, each while his people could still listen. Those verses have their own reflections. Here the Prophet ﷺ is given the same two words to say to his own people, and they too could still answer.",
+            "bn": "দুটোকে মিলিয়ে এক করে ফেলা আমাদের কাজ নয়। বিষয়টা হুমকির মতোই গুরুতর, আবার প্রশ্ন মানেই জবাব দেওয়ার জায়গা এখনো আছে। আমাদের নিজেদের একটা লক্ষ করার কথা এখানে কাজে লাগতে পারে। এই সূরাতেই আফালা তাত্তাকূন আগে দুবার বলা হয়েছে: ২৩:২৩ আয়াতে নূহ (আঃ)-এর মুখে, আর ২৩:৩২ আয়াতে তাঁর পরে পাঠানো রাসূলের মুখে। দুবারই বলা হয়েছে এমন সময়ে, যখন লোকেরা তখনো শুনতে পারত। ওই আয়াতগুলোর আলাদা আলোচনা আছে। এখানে নবী ﷺ-কে নিজের কওমের জন্য সেই একই দুটি শব্দ দেওয়া হলো, আর তারাও তখনো জবাব দিতে পারত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Right Answer Left Unused",
+          "bn": "ঠিক জবাব, অথচ কাজে নেই"
+        },
+        "p": [
+          {
+            "en": "Abu as-Su'ud puts the fault in one line. You know this, he has the verse say, and yet you do not protect yourselves from His punishment, because you do not act as that knowledge requires. Al-Alusi words it almost identically. Both then show where the fault lay: they disbelieve in Him, deny the raising and affirm a partner for Him. Al-Qurtubi names a further case, their claim that the angels were Allah's daughters while they disliked daughters for themselves. The reflections on 23:86 and 43:17 speak of it, and in 16:59 the Qur'an condemns their judgement on daughters.",
+            "bn": "আবুস সুঊদ দোষটা একটা বাক্যেই ধরেন। তাঁর ভাষায় আয়াত যেন বলছে: তোমরা এটা জান, তবু তাঁর আযাব থেকে নিজেদের বাঁচাও না, কারণ সেই জানা যা দাবি করে তা তোমরা করো না। আলূসীর কথাও প্রায় হুবহু এক। তারপর দুজনেই জানান কোথায় ঘাটতি: তারা আল্লাহকে অবিশ্বাস করে, পুনরুত্থান মানে না, আর তাঁর শরিক সাব্যস্ত করে। কুরতুবী আরেকটা উদাহরণ দেন: তারা দাবি করত ফেরেশতারা আল্লাহর কন্যা, অথচ নিজেদের জন্য কন্যা অপছন্দ করত। সে কথা আছে ২৩:৮৬ ও ৪৩:১৭ আয়াতের আলোচনায়। আর কন্যাদের নিয়ে তাদের ফয়সালাকে কুরআন ১৬:৫৯ আয়াতে মন্দ বলেছে।"
+          },
+          {
+            "en": "Two commentators say what such fear would have led to. Will you not fear Him, az-Zamakhshari writes, and so neither join partners to Him nor disobey His messengers? Al-Baydawi has: and so not make any of His creatures a partner to Him, nor deny His power over some of what He is able to do. In both, and this is our way of putting it, the fear shows in what a person leaves off. The fault belongs to the people this passage answers, who named Him rightly and kept worshipping others. It is no tool for measuring a neighbour's faith.",
+            "bn": "সে ভয় থাকলে কী হতো, দুই মুফাসসির তা বলে দেন। যামাখশারী লেখেন: তোমরা কি তাঁকে ভয় করবে না, যাতে তাঁর সঙ্গে শরিক না করো আর তাঁর রাসূলদের অবাধ্য না হও? বায়যাবীর কথায়: যাতে তাঁর কোনো সৃষ্টিকে তাঁর শরিক না করো, আর তিনি যা পারেন তার কোনো কিছুতে তাঁর ক্ষমতা অস্বীকার না করো। আমাদের ভাষায় বললে, দুজনের কথাতেই ভয়টা ধরা পড়ে মানুষ কী ছেড়ে দিল তাতে। দোষটা তাদেরই, এখানে যাদের জবাব দেওয়া হচ্ছে: তারা ঠিক নামটাই বলত, তবু অন্যের ইবাদত করে যেত। প্রতিবেশীর ঈমান মাপার যন্ত্র এটি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After I Have Answered",
+          "bn": "আমার জবাব দেওয়ার পরে"
+        },
+        "p": [
+          {
+            "en": "This last part is our own reflection. Many of us would answer the question of 23:86 without a pause: Allah. The verse then stays a moment longer and asks what follows. Between that answer and tonight lies an ordinary day: a figure on an invoice, a message that would be better unsent, a prayer that could easily slip. Part of taqwa is whether the Lord I have just named is in my mind at those points. If naming Him changes nothing there, I have given the answer and stepped past the question that came after it.",
+            "bn": "শেষ এই অংশটুকু আমাদের নিজেদের ভাবনা। ২৩:৮৬ আয়াতের প্রশ্নে আমরা অনেকেই একটুও না থেমে বলব: আল্লাহ। আয়াত তখন আরেকটু দাঁড়ায়, জানতে চায় এর পরে কী। সেই জবাব আর আজকের রাতের মাঝখানে পড়ে আছে সাধারণ একটা দিন: বিলে লেখা একটা অঙ্ক, না পাঠালেই ভালো এমন একটা মেসেজ, সহজেই ছুটে যেতে পারে এমন এক ওয়াক্ত নামায। এইমাত্র যে রবের নাম নিলাম, ওই মুহূর্তগুলোতে তিনি আমার মনে আছেন কি না, সেটাও তাকওয়ার অংশ। তাঁর নাম নেওয়ায় সেখানে যদি কিছুই না বদলায়, তবে জবাবটা আমি দিয়েছি ঠিকই, কিন্তু তার পরের প্রশ্নটা পাশ কাটিয়ে গেছি।"
+          },
+          {
+            "en": "Nor does this fear have to be a dread that drives a person away. Someone already anxious may keep as-Sa'di's hearing close: a gentle word that draws the heart. Taqwa can also be asked for. Muslim records in his Sahih (2722), in a general narration not tied to this verse, that the Prophet ﷺ used to ask Allah to give his soul its taqwa; the wording is in the reflection on 91:9. Tonight, then, I can do two small things: ask for it, and let one thing I know about Him decide one thing I do.",
+            "bn": "এ ভয় মানে এমন আতঙ্ক নয়, যা মানুষকে দূরে ঠেলে দেয়। যার মন এমনিতেই অস্থির, সে সা'দীর কথাটা কাছে রাখতে পারে: এ এক কোমল কথা, যা মন টানে। তাকওয়া চেয়েও নেওয়া যায়। মুসলিম তাঁর সহীহ গ্রন্থে (২৭২২) একটি সাধারণ হাদীস এনেছেন, যা এ আয়াতের সঙ্গে যুক্ত নয়। তাতে আছে, নবী ﷺ আল্লাহর কাছে চাইতেন, তিনি যেন তাঁর নফসকে তার তাকওয়া দান করেন। কথাগুলো আছে ৯১:৯ আয়াতের আলোচনায়। আজ রাতে তাই ছোট দুটি কাজ করা যায়: তাকওয়া চেয়ে নেওয়া, আর তাঁর সম্পর্কে জানা একটা কথাকে আমার একটা কাজ ঠিক করতে দেওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "23:88": {
     "sections": [
       {
