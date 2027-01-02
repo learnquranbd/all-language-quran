@@ -82697,6 +82697,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A Book from Allah is sent to be lived by: let it decide things for you, and keep its warning for yourself before anyone else.",
     "lessonBn": "আল্লাহর কিতাব আসে জীবনে মানার জন্য: নিজের ব্যাপারগুলোতে তাকেই ফয়সালা করতে দিন, আর তার সতর্কবাণী অন্য কারও আগে নিজের জন্য রাখুন।"
+  },
+  "5:50": {
+    "reflectionEn": "Two short questions. Is it the judgement of ignorance they want? And who is better than Allah in judgement, for people who are certain? The first was put to people who already had a Book and still preferred a verdict that weighed the strong and the weak on different scales. The second leaves nobody standing beside Him. Notice that the verse asks about wanting. Long before a ruling is given, something in me has already chosen the answer it hopes for. It happens in a family sharing out gifts, and in an office where one person's mistake is excused and another's is punished. This verse is no label to pin on someone else. It asks which scale I reach for when the matter is my own.",
+    "reflectionBn": "ছোট দুটি প্রশ্ন। তারা কি তবে জাহিলিয়াতের ফয়সালা চায়? আর যারা নিশ্চিত বিশ্বাস রাখে, তাদের কাছে আল্লাহর চেয়ে ভালো ফয়সালা আর কার? প্রথম প্রশ্নটা এমন মানুষদের, যাদের হাতে কিতাব ছিল, তবু তাদের পছন্দ ছিল এমন রায়, যা সবল আর দুর্বলকে আলাদা পাল্লায় মাপে। দ্বিতীয় প্রশ্নের পর আল্লাহর পাশে আর কাউকে দাঁড় করানো যায় না। খেয়াল করার বিষয়, আয়াতটি জিজ্ঞেস করছে চাওয়া নিয়ে। রায় আসার অনেক আগেই আমার ভেতরে কেউ একজন পছন্দের উত্তরটা বেছে রাখে। পরিবারে উপহার ভাগের সময় এমন হয়। অফিসেও হয়, যেখানে একজনের ভুল মাফ হয়ে যায়, আর একই ভুলে অন্যজন শাস্তি পায়। এ আয়াত অন্যের গায়ে সেঁটে দেওয়ার তকমা নয়। এর জিজ্ঞাসা আমাকে: ব্যাপারটা যখন আমার নিজের, তখন আমি কোন পাল্লার দিকে হাত বাড়াই?",
+    "pointsEn": [
+      "The last time I asked for a ruling or an opinion, which answer was I already hoping to hear?",
+      "Whose mistake do I excuse quickly, and who gets the full weight of my judgement for the same thing?",
+      "Is there an old custom in my family that I still defend, though I know it is unfair to someone?",
+      "When a teaching of Allah is hard for me, do I ask so that I can understand it, or so that I can get around it?",
+      "If I were certain that no judgement is better than His, what would I stop arguing about this week?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন কোনো মাসআলা বা মতামত জানতে চেয়েছি, মনে মনে কোন উত্তরটা শোনার আশা করছিলাম?",
+      "কার ভুল আমি চট করে মাফ করে দিই, আর একই ভুলে কার ওপর আমার বিচারের পুরো ভার নেমে আসে?",
+      "আমার পরিবারে কি এমন কোনো পুরোনো রীতি আছে, যা কারও প্রতি অন্যায় জেনেও আমি এখনো সমর্থন করি?",
+      "আল্লাহর কোনো শিক্ষা কঠিন লাগলে আমি কি বোঝার জন্য প্রশ্ন করি, নাকি পাশ কাটানোর পথ খুঁজতে?",
+      "তাঁর চেয়ে ভালো ফয়সালা কারও নেই, এ কথায় সত্যিই নিশ্চিত হলে এ সপ্তাহে আমি কোন তর্কটা থামিয়ে দিতাম?"
+    ],
+    "lessonEn": "Before you ask for a ruling, look at which answer you want, and use one measure for the strong and the weak; no judgement is fairer than the judgement of Allah.",
+    "lessonBn": "ফয়সালা চাওয়ার আগে দেখে নিন মন কোন উত্তরটা চাইছে, আর সবল-দুর্বল সবার জন্য এক মাপ রাখুন। আল্লাহর ফয়সালার চেয়ে ইনসাফের ফয়সালা আর নেই।"
   }
 };
 

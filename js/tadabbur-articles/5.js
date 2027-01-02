@@ -6823,6 +6823,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:50": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Questions, Ten Words",
+          "bn": "দশ শব্দে দুই প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Afa-hukma al-jahiliyyati yabghun: is it, then, the judgement of ignorance that they seek? Wa-man ahsanu mina Allahi hukman li-qawmin yuqinun: and who is better than Allah in judgement, for a people who are certain? Ten Arabic words hold two questions. In 5:49 the Prophet ﷺ was told what it means when people turn away from his verdict, and the article on that verse stays with the turning. Ibn 'Ashur reads the fa that opens 5:50 as growing out of those words. The verse now asks what they were after when they turned, and the asking is itself a rebuke.",
+            "bn": "আফাহুকমাল জাহিলিয়্যাতি ইয়াবগূন: তারা কি তবে জাহিলিয়াতের ফয়সালা চায়? ওয়া মান আহসানু মিনাল্লাহি হুকমান লিকাওমিন ইউকিনূন: যারা নিশ্চিত বিশ্বাস রাখে, তাদের কাছে ফয়সালায় আল্লাহর চেয়ে উত্তম কে? আরবীতে মাত্র দশটি শব্দ, তাতে দুটি প্রশ্ন। মানুষ নবী ﷺ-এর রায় থেকে মুখ ফিরিয়ে নিলে তার মানে কী, ৫:৪৯ আয়াতে তাঁকে সে কথা জানানো হয়েছিল। মুখ ফেরানোর সেই আলোচনা ৫:৪৯-এর লেখাতেই আছে। ইবন আশূরের মতে ৫:৫০-এর শুরুর 'ফা' ওই কথা থেকেই বেরিয়ে এসেছে। এবার প্রশ্ন, মুখ ফিরিয়ে তারা আসলে কী চাইছিল? আর এই জিজ্ঞাসাই এক তিরস্কার।"
+          },
+          {
+            "en": "Tantawi hears an unspoken clause before that fa: do they turn from your judgement by what Allah sent down, and then seek the judgement of ignorance? He also notices the order of the words. The thing sought is placed ahead of the verb of seeking, and he says this singles it out and sharpens both the reproach and the wonder. To leave the Messenger's ruling for any other is strange, he explains; to want the ruling of ignorance is uglier and stranger still.",
+            "bn": "তানতাবী এই 'ফা'-র আগে একটা না-বলা কথা শুনতে পান: আল্লাহ যা নাযিল করেছেন তা দিয়ে আপনি যে ফয়সালা দেন, তারা কি তা থেকে সরে গিয়ে জাহিলিয়াতের ফয়সালা চায়? শব্দের বিন্যাসও তাঁর চোখে পড়ে। যা চাওয়া হচ্ছে, তা এসেছে চাওয়ার ক্রিয়ার আগে। তিনি বলেন, এতে জিনিসটা আলাদা করে সামনে আসে, তিরস্কার আর বিস্ময় দুটোই ধারালো হয়। রাসূল ﷺ-এর ফয়সালা ছেড়ে অন্য যেকোনো ফয়সালা চাওয়াই অদ্ভুত, আর জাহিলিয়াতের ফয়সালা চাওয়া আরও কুৎসিত, আরও অদ্ভুত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unequal Blood, Unequal Penalties",
+          "bn": "রক্তের দামে উঁচু-নিচু"
+        },
+        "p": [
+          {
+            "en": "What was that judgement? At-Tabari and the Muyassar take it as the rulings of the idol worshippers. Al-Qurtubi says what was wrong with them: the people of the Jahiliyya made the ruling for a person of rank different from the ruling for a person of none. Those whom the verse faces, he says, were applying penalties to the weak and poor and not to the strong and rich, and in this act they came to resemble the Jahiliyya. Here the fault has a plain shape: the person is weighed before the case is.",
+            "bn": "কেমন ছিল সেই ফয়সালা? তাবারী ও মুয়াসসারের মতে তা মূর্তিপূজকদের বিধান। তার দোষটা কোথায়, কুরতুবী তা বলে দেন: জাহিলিয়াতের লোকেরা মর্যাদাবানের জন্য রাখত এক বিধান, সাধারণ মানুষের জন্য আরেক। আয়াত যাদের মুখোমুখি, তাঁর কথায়, তারাও দুর্বল ও গরিবের ওপর শাস্তি কার্যকর করত, সবল ও ধনীর ওপর করত না। এ কাজে তারা জাহিলিয়াতের মতোই হয়ে গিয়েছিল। দোষের চেহারাটা এখানে পরিষ্কার: মামলা ওজন করার আগেই মানুষটাকে ওজন করা হচ্ছে।"
+          },
+          {
+            "en": "Ibn 'Ashur points to blood-money. Unequal reckoning of blood, he says, had passed to the Jews of Yathrib from its people, who were a people of jahiliyya, and Banu an-Nadir would not accept being equal to Qurayza. He adds the leaving of the Torah's own penalty, which 5:41 tells. Some make the blood-money dispute the occasion of this very verse: Ibn al-Jawzi through Abu Salih from Ibn 'Abbas (RA), ar-Razi from Muqatil. Neither gives a grading, so the report is only mentioned. Abu Dawud's report on the two tribes, quoted at 5:42, is tied to that verse. All this concerns people of that time, not Jews today.",
+            "bn": "ইবন আশূর আঙুল রাখেন রক্তপণের ওপর। তাঁর কথায়, রক্তের অসমান হিসাব ইয়াসরিবের ইহুদিদের মধ্যে এসেছিল সেখানকার বাসিন্দাদের কাছ থেকে, যারা ছিল জাহিলিয়াতের মানুষ। আর বনু নাযীর বনু কুরাইযার সমান হতে রাজি হয়নি। এর সঙ্গে তিনি যোগ করেন তাওরাতের নিজের শাস্তি ছেড়ে দেওয়ার কথা, যার বিবরণ আছে ৫:৪১-এ। কেউ কেউ রক্তপণের বিবাদকেই এ আয়াত নাযিলের উপলক্ষ বলেন: ইবনুল জাওযী আবু সালিহের সূত্রে ইবন আব্বাস (রাঃ) থেকে, রাযী মুকাতিল থেকে। দুজনের কেউই বর্ণনার মান বলেননি, তাই এখানে শুধু উল্লেখ করা হলো। দুই গোত্র নিয়ে আবু দাউদ যা বর্ণনা করেছেন, তা উদ্ধৃত আছে ৫:৪২-এ, আর তা ওই আয়াতের সঙ্গেই যুক্ত। এ সবই সে সময়ের কিছু মানুষের কথা, আজকের ইহুদিদের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They, or You, or Everyone",
+          "bn": "তারা, তোমরা, নাকি সবাই"
+        },
+        "p": [
+          {
+            "en": "The verb has two canonical readings. Al-Baghawi and al-Qurtubi record that Ibn 'Amir read tabghun, you seek, and the others yabghun, they seek. Ibn al-Jawzi explains the first as carrying the sense of say to them, and the second as following the verse before, which also speaks of people in the third person. Al-Biqa'i hears more anger in the direct address. The question is the same in both readings. One asks it about them; the other turns and asks it of them directly.",
+            "bn": "ক্রিয়াটির দুটি স্বীকৃত কিরাআত আছে। বাগাভী ও কুরতুবী জানান, ইবন আমির পড়েছেন তাবগূন, 'তোমরা চাও', আর বাকিরা ইয়াবগূন, 'তারা চায়'। ইবনুল জাওযীর ব্যাখ্যায় প্রথমটির ভেতরে আছে 'তাদের বলুন' কথাটির ভাব। দ্বিতীয়টি আগের আয়াতের ধারা ধরে এসেছে, সেখানেও মানুষের কথা বলা হয়েছে নামপুরুষে। বিকাঈ সরাসরি সম্বোধনে রাগের আঁচ বেশি পান। দুই পাঠেই প্রশ্ন একটাই। একটিতে তাদের সম্পর্কে জিজ্ঞেস করা হচ্ছে, অন্যটিতে সোজা তাদেরই দিকে ফিরে।"
+          },
+          {
+            "en": "Who are they? At-Tabari says: the Jews who had brought their dispute to the Prophet ﷺ and were not content with his verdict, though he had judged between them with fairness. He relays the same from Mujahid. Az-Zamakhshari and Abu Hayyan relay from al-Hasan that it is general, for everyone who seeks a judgement other than Allah's. As-Sa'di defines the judgement of ignorance just as widely, as every ruling that goes against what Allah sent down to His Messenger. So the verse describes what certain people did in Madinah, and it licenses nothing against any living person or community. On the wider reading, it reaches whoever recites it.",
+            "bn": "এই 'তারা' কারা? তাবারী বলেন, সেই ইহুদিরা, যারা নিজেদের বিবাদ নবী ﷺ-এর কাছে এনেছিল, কিন্তু তিনি ইনসাফের সঙ্গে ফয়সালা করার পরও তাতে খুশি হয়নি। মুজাহিদ থেকেও তিনি এ কথাই আনেন। যামাখশারী ও আবু হাইয়ান আল-হাসান থেকে বর্ণনা করেন, কথাটা সবার জন্য: আল্লাহর ফয়সালা ছাড়া অন্য ফয়সালা যে-ই চায়। সা'দীও জাহিলিয়াতের ফয়সালার সংজ্ঞা দেন এমনই চওড়া করে: আল্লাহ তাঁর রাসূলের ওপর যা নাযিল করেছেন, তার বিপরীত প্রতিটি ফয়সালা। আয়াতটি তাহলে মদীনার কিছু মানুষের কাজের বর্ণনা। কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। আর চওড়া অর্থটি ধরলে প্রশ্নটা এসে পৌঁছায় তিলাওয়াতকারীর নিজের কাছেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Learned, Yet Choosing Ignorance",
+          "bn": "কিতাব হাতে, তবু জাহিলিয়াত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets a short clause in the middle of his gloss: they want this while the Book of Allah is with them, and in it is a clear statement that the ruling you gave them is the truth. Az-Zamakhshari and ar-Razi offer this as a second way to read the verse. It is a reproach to people of scripture and learning who want a judgement that is, in ar-Razi's words, sheer ignorance and open desire. Al-Biqa'i adds that they had never stopped describing the people of the Jahiliyya as astray, and yet in these rulings they turned to their way.",
+            "bn": "তাবারী তাঁর ব্যাখ্যার মাঝখানে ছোট একটা কথা বসিয়ে দেন: তারা এটা চাইছে এমন অবস্থায়, যখন আল্লাহর কিতাব তাদের কাছেই আছে, আর আপনি তাদের যে ফয়সালা দিয়েছেন তা যে সত্য, সে কথা ওই কিতাবেই পরিষ্কার। যামাখশারী ও রাযী একে আয়াতটি পড়ার দ্বিতীয় পথ হিসেবে আনেন। কিতাব আর ইলমের অধিকারীদের প্রতি এ এক ভর্ৎসনা, কারণ তারা এমন ফয়সালা চায়, যা রাযীর ভাষায় নিছক অজ্ঞতা আর খোলাখুলি খেয়ালখুশি। বিকাঈ যোগ করেন, জাহিলিয়াতের লোকদের তারা নিজেরাই বরাবর পথভ্রষ্ট বলে এসেছে, অথচ এসব বিধানে গিয়ে ধরল তাদেরই পথ।"
+          },
+          {
+            "en": "Why is it named after ignorance at all? As-Sa'di answers by its foundations. That judgement is built on ignorance, injustice and error, so Allah attached it to ignorance; the judgement of Allah is built on knowledge, justice and fairness, light and guidance. The reflection on 48:26 lists the four verses in which the Qur'an uses this word. Our own observation: here it can hardly mean a lack of information, since those addressed had a Book and scholars. It is what becomes of knowledge when its owner would rather not be bound by it. Knowing more does not by itself protect anyone from that, and we are not exempt.",
+            "bn": "নামটা অজ্ঞতার সঙ্গে জোড়া কেন? সা'দী জবাব দেন ভিত্তি দেখিয়ে। ওই ফয়সালা দাঁড়িয়ে আছে অজ্ঞতা, জুলুম আর ভ্রষ্টতার ওপর, তাই আল্লাহ তাকে জাহিলিয়াতের সঙ্গে জুড়েছেন। আর আল্লাহর ফয়সালার ভিত্তি ইলম, ন্যায় ও ইনসাফ, আলো ও হেদায়াত। কুরআনের কোন চারটি আয়াতে শব্দটি এসেছে, ৪৮:২৬-এর লেখায় তার তালিকা আছে। আমাদের নিজেদের পর্যবেক্ষণ: এখানে এর অর্থ তথ্যের অভাব হওয়া কঠিন, কারণ যাদের বলা হচ্ছে তাদের কিতাব ছিল, আলিমও ছিল। জানা কথার বাঁধন যখন মানুষ নিজেই মানতে চায় না, তখন ইলমের যে দশা হয়, এ তা-ই। শুধু বেশি জানা কাউকে এ থেকে বাঁচায় না। আমরাও এর বাইরে নই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tawus Answers a Father",
+          "bn": "এক বাবাকে তাউসের জবাব"
+        },
+        "p": [
+          {
+            "en": "The most homely use of this verse comes from Tawus. Ibn Abi Najih says, as Ibn Kathir relays it, that when a man asked him whether he might favour some of his children over others in gifts, he would recite: is it, then, the judgement of ignorance that they seek? Al-Qurtubi has the same report, with Tawus's own ruling: nobody may prefer one child over another in this way, and if he does, it does not take effect and is undone. A verse about verdicts between rival parties was, for him, also a verse about a father with something in his hand.",
+            "bn": "এ আয়াতকে ঘরের সবচেয়ে কাছে এনেছেন তাউস। ইবন আবী নাজীহের কথা ইবন কাসীর বর্ণনা করেন: কেউ যখন তাউসকে জিজ্ঞেস করত, উপহার দেওয়ার বেলায় সে এক সন্তানকে আরেকজনের চেয়ে বেশি দিতে পারে কি না, তিনি তিলাওয়াত করতেন: তারা কি তবে জাহিলিয়াতের ফয়সালা চায়? একই বর্ণনা কুরতুবীও আনেন, সঙ্গে তাউসের নিজের মত: এভাবে এক সন্তানকে আরেকজনের ওপর প্রাধান্য দেওয়ার অধিকার কারও নেই। দিলে তা কার্যকর হবে না, ফিরিয়ে নেওয়া হবে। বিবদমান পক্ষগুলোর রায় নিয়ে যে আয়াত, তাঁর কাছে তা এমন এক বাবারও আয়াত, যার হাতে দেওয়ার মতো কিছু আছে।"
+          },
+          {
+            "en": "Not all jurists went so far. Al-Qurtubi notes something similar reported from Ahmad ibn Hanbal; that Ibn al-Mubarak and Ishaq disliked such a gift but let it stand; and that Malik, al-Layth, ash-Shafi'i and the ashab ar-ra'y jurists allowed it, citing a gift Abu Bakr (RA) made to 'A'ishah (RA). He names ath-Thawri in both last groups. He himself finds the case for forbidding it strong. Both sides argue from the report of an-Nu'man ibn Bashir (RA), whose father was asked if all his children had received the same (quoted at 5:8 and 12:8). We choose none. Whoever has a gift to divide should ask a scholar.",
+            "bn": "ফকীহরা সবাই এত দূর যাননি। কুরতুবী জানান, আহমাদ ইবন হাম্বল থেকেও এমন মত বর্ণিত আছে। ইবনুল মুবারক ও ইসহাক এমন উপহার অপছন্দ করতেন, তবে দিয়ে ফেললে বহাল রাখতেন। মালিক, লাইস, শাফিঈ ও 'আসহাবুর রায়' নামে পরিচিত ফকীহরা এর অনুমতি দিয়েছেন, দলিল হিসেবে এনেছেন আয়েশা (রাঃ)-কে দেওয়া আবু বকর (রাঃ)-এর একটি উপহার। সাওরীর নাম আছে শেষ দুই তালিকাতেই। কুরতুবীর নিজের কাছে নিষেধের পক্ষই জোরালো। দুই পক্ষই দলিল নেয় নুমান ইবন বাশীর (রাঃ)-এর বর্ণনা থেকে, যাঁর বাবাকে জিজ্ঞেস করা হয়েছিল, সব সন্তানকে তিনি সমান দিয়েছেন কি না। হাদীসটি উদ্ধৃত আছে ৫:৮ ও ১২:৮-এ। এসব মতের কোনোটি আমরা বেছে নিচ্ছি না। সত্যিই যাঁর উপহার ভাগ করার আছে, তিনি আলিমের কাছে জেনে নেবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Old Custom Brought Back",
+          "bn": "পুরোনো রীতি ফিরিয়ে আনা"
+        },
+        "p": [
+          {
+            "en": "On this verse Ibn Kathir brings a hadith from at-Tabarani and notes that al-Bukhari recorded something like it, with an addition. In al-Bukhari's own wording (6882), from Ibn 'Abbas (RA), the Prophet ﷺ said: 'The most hated persons to Allah are three: (1) A person who deviates from the right conduct, i.e., an evil doer, in the Haram (sanctuaries of Mecca and Medina); (2) a person who seeks that the traditions of the Pre-Islamic Period of Ignorance, should remain in Islam (3) and a person who seeks to shed somebody's blood without any right.' It is not reported as the occasion of the verse.",
+            "bn": "এ আয়াতে ইবন কাসীর তাবারানীর একটি হাদীস আনেন এবং জানান, বুখারীও এর কাছাকাছি বর্ণনা এনেছেন, কিছু বাড়তি কথাসহ। বুখারীর নিজের বর্ণনায় (৬৮৮২), ইবন আব্বাস (রাঃ) থেকে, নবী ﷺ বলেন: 'আল্লাহর কাছে মানুষের মধ্যে সবচেয়ে ঘৃণিত তিনজন: (১) হারামের ভেতরে যে সত্যপথ থেকে সরে অন্যায় করে, (২) ইসলামের মধ্যে যে জাহিলিয়াতের রীতি খোঁজে, আর (৩) যে বিনা হকে কারও রক্ত দাবি করে, তার রক্ত ঝরানোর জন্য।' (আমাদের অনুবাদ) আয়াতটি এ উপলক্ষে নাযিল হয়েছে, এমন কথা এখানে বলা হয়নি।"
+          },
+          {
+            "en": "The second of the three is, in Arabic, one who seeks the sunna of the Jahiliyya in Islam. Ibn Kathir explains yabghun in our verse by yabtaghun, and the hadith's word for seeking is that same verb. What follows is our own observation. The fault named is wanting the old way after something better has come. And it stands next to the seeking of blood without right, the very matter in which two tribes are reported to have been priced unequally. The hadith names deeds to fear in oneself; it hands nobody a list of people or cultures to hate.",
+            "bn": "তিনজনের দ্বিতীয়জন আরবীতে এমন: ইসলামের মধ্যে যে জাহিলিয়াতের সুন্নাহ, মানে রীতি, খোঁজে। আমাদের আয়াতের ইয়াবগূন শব্দটি ইবন কাসীর বোঝান ইয়াবতাগূন দিয়ে। হাদীসে খোঁজার শব্দটাও ওই একই ক্রিয়া থেকে। এর পরের কথাটা আমাদের নিজেদের পর্যবেক্ষণ। এখানে দোষ হলো ভালোটা এসে যাওয়ার পরও পুরোনোটাই চাওয়া। আর তার ঠিক পাশেই আছে অন্যায়ভাবে রক্ত চাওয়া, যে রক্তের দাম দুই গোত্রের বেলায় দুই রকম ধরা হতো বলে বর্ণিত আছে। হাদীসটি কিছু কাজের নাম বলে, যা নিজের মধ্যে দেখলে ভয় পাওয়ার কথা। কোন মানুষ বা কোন সংস্কৃতিকে ঘৃণা করতে হবে, তার তালিকা কারও হাতে তুলে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "None Better, None Equal",
+          "bn": "উত্তম কেউ নেই, সমানও নয়"
+        },
+        "p": [
+          {
+            "en": "The second question carries its own answer. Al-Qurtubi says it is asked by way of denial and means that no one is better. Abu as-Su'ud goes further: it denies that any judgement is better than His or even equal to it. Ibn 'Abbas (RA), in Ibn al-Jawzi, gives the sense as: who is more just? At-Tabari hears it put to the people in question: what judgement is better than Allah's, if you are certain that you have a Lord? Ibn 'Ashur holds instead that this half speaks to the Muslims.",
+            "bn": "দ্বিতীয় প্রশ্নের উত্তর প্রশ্নের ভেতরেই আছে। কুরতুবী বলেন, প্রশ্নটা অস্বীকারের ঢঙে করা, মানে: কেউ উত্তম নয়। আবুস সুঊদ আরেক ধাপ এগিয়ে যান: আল্লাহর ফয়সালার চেয়ে ভালো তো নয়ই, তার সমান কোনো ফয়সালাও নেই। ইবনুল জাওযীর বর্ণনায় ইবন আব্বাস (রাঃ) অর্থ করেন: কে বেশি ন্যায়পরায়ণ? তাবারী শোনেন, কথাটা বলা হচ্ছে ওই লোকদেরই: তোমরা যদি নিশ্চিত জানো যে তোমাদের একজন রব আছেন, তবে আল্লাহর ফয়সালার চেয়ে ভালো ফয়সালা আর কোনটা? ইবন আশূরের মত ভিন্ন, তাঁর কাছে এ অংশের সম্বোধন মুসলিমদের প্রতি।"
+          },
+          {
+            "en": "Ibn Kathir says why. Allah is the most just of judges and more merciful to His creation than a mother to her child; He knows everything, has power over everything, and is just in everything. Al-Biqa'i reasons that a ruling is good when it is sound, and soundness turns on perfect attributes such as complete knowledge and all-embracing power. Our own judging has none of this fullness, and this remark is ours: we may not know, we may fear somebody, we may gain from the result. For a person who has been wronged, it matters that mercy stands in the same sentence as justice.",
+            "bn": "কেন, তা বলেন ইবন কাসীর। আল্লাহ সব বিচারকের চেয়ে বড় ন্যায়বিচারক, আর সন্তানের প্রতি মায়ের যত দয়া, সৃষ্টির প্রতি তাঁর দয়া তার চেয়েও বেশি। তিনি সবকিছু জানেন, সবকিছুর ওপর ক্ষমতা রাখেন, সবকিছুতেই ইনসাফ করেন। বিকাঈর যুক্তি: ফয়সালা সুন্দর হয় তা নিখুঁত হলে, আর নিখুঁত হওয়া নির্ভর করে পূর্ণ জ্ঞান ও সর্বব্যাপী ক্ষমতার মতো পরিপূর্ণ গুণের ওপর। আমরা যখন বিচার করি, তাতে এই পূর্ণতার কিছুই থাকে না। এ মন্তব্য আমাদের নিজেদের: আমরা হয়তো সবটা জানি না, হয়তো কাউকে ভয় পাই, হয়তো রায়ে আমাদের নিজেরই লাভ থাকে। যার ওপর জুলুম হয়েছে, তার জন্য বড় কথা হলো, এখানে ইনসাফের সঙ্গে একই বাক্যে দয়াও আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clear to Those Who Are Certain",
+          "bn": "ইয়াকীন থাকলে যা স্পষ্ট"
+        },
+        "p": [
+          {
+            "en": "Li-qawmin yuqinun: for a people who are certain. Is His judgement best only for them? Much rests on the small word li. Al-Qurtubi reads it as in the sight of a people who are certain. Az-Zamakhshari and ar-Razi read it as pointing out whom the question is for, as in hayta laka (12:23), since such people know that none is more just. Ibn 'Atiyya says: this becomes clear and evident to a people who are certain. Abu Hayyan calls the first reading weak. As we understand them all, the judgement does not change with the listener; what changes is whether he sees it.",
+            "bn": "লিকাওমিন ইউকিনূন: যারা নিশ্চিত বিশ্বাস রাখে, তাদের জন্য। তাঁর ফয়সালা কি তাহলে শুধু তাদের কাছেই উত্তম? অনেকটাই নির্ভর করছে ছোট্ট 'লি'-র ওপর। কুরতুবী পড়েন, নিশ্চিত বিশ্বাসীদের দৃষ্টিতে। যামাখশারী ও রাযীর মতে প্রশ্নটা কাদের জন্য, 'লি' তা দেখিয়ে দেয়, যেমন হাইতা লাকা-তে (১২:২৩)। কারণ তাঁর চেয়ে ন্যায়পরায়ণ যে কেউ নেই, তা এরাই জানে। ইবন আতিয়্যা বলেন, নিশ্চিত বিশ্বাসীদের কাছে কথাটা পরিষ্কার ও প্রকাশ্য হয়ে ওঠে। আবু হাইয়ান প্রথম পাঠটিকে দুর্বল বলেন। সব কটি মিলিয়ে আমরা যা বুঝি: শ্রোতা বদলালে ফয়সালা বদলায় না, বদলায় শুধু তার দেখতে পাওয়া।"
+          },
+          {
+            "en": "Certain of what? Ibn al-Jawzi records two answers: of the Qur'an, from Ibn 'Abbas (RA), and of Allah, from Muqatil. He adds az-Zajjaj's line that whoever is certain sees plainly the justice of Allah in His judgement. As-Sa'di says such a person knows the difference between the two judgements and recognises the beauty in Allah's; then he defines certainty itself as complete knowledge that brings about action. We would add a word for anyone who finds a ruling hard: as we read it, the verse rebukes preferring another judgement, not asking in order to understand.",
+            "bn": "কোন বিষয়ে নিশ্চিত? ইবনুল জাওযী দুটি উত্তর আনেন: ইবন আব্বাস (রাঃ) থেকে, কুরআনের ব্যাপারে; মুকাতিল থেকে, আল্লাহর ব্যাপারে। সঙ্গে যাজ্জাজের একটি কথা: যে নিশ্চিত, আল্লাহর ফয়সালায় তাঁর ইনসাফ তার কাছে পরিষ্কার হয়ে যায়। সা'দী বলেন, এমন মানুষ দুই ফয়সালার তফাত চেনে, আল্লাহর ফয়সালার সৌন্দর্যও চিনতে পারে। এরপর তিনি ইয়াকীনের সংজ্ঞা দেন: এমন পূর্ণ জ্ঞান, যা আমল পর্যন্ত নিয়ে যায়। কোনো বিধান যাঁর কাছে কঠিন লাগে, তাঁর জন্য আমরা একটা কথা যোগ করি। আমাদের পাঠে আয়াতের তিরস্কার অন্য ফয়সালাকে বেশি পছন্দ করা নিয়ে, বোঝার জন্য প্রশ্ন করা নিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Measure in My Hands",
+          "bn": "আমার হাতে এক মাপ"
+        },
+        "p": [
+          {
+            "en": "Strong words are easily thrown at others, so a limit must be stated. Nothing gathered here is a verdict on any state, court, ruler, culture, community or person alive today, and nothing here declares anyone outside Islam. Ibn Kathir also has a grave ruling here, quoted by Tantawi, on Tatars of a past age who put their king Genghis Khan's code before Allah's Book. We apply it to no one. Such questions belong to qualified scholars. The reflection on 5:44 shows how early commentators limited this passage's heavier words. What this verse gives every reader is an inward question: when I ask for a ruling, what do I want?",
+            "bn": "কড়া কথা অন্যের দিকে ছুড়ে দেওয়া সহজ, তাই সীমাটা বলে রাখা দরকার। এখানে যা জড়ো করা হয়েছে, তার কিছুই আজকের কোনো রাষ্ট্র, আদালত, শাসক, সংস্কৃতি, সম্প্রদায় বা জীবিত মানুষের বিরুদ্ধে রায় নয়। কাউকে ইসলামের বাইরে বলে ঘোষণাও এখানে নেই। এ আয়াতে ইবন কাসীরের একটি গুরুতর হুকুমও আছে, তানতাবী তা উদ্ধৃত করেছেন। তা অতীত যুগের সেই তাতারদের নিয়ে, যারা তাদের রাজা চেঙ্গিস খানের আইনকে আল্লাহর কিতাবের আগে রাখত। আমরা তা কারও ওপর প্রয়োগ করি না। এমন প্রশ্ন যোগ্য আলিমদের। এ অংশের আরও ভারী শব্দগুলো আর প্রথম যুগের ব্যাখ্যাকারেরা সেগুলোর কী সীমা টেনেছেন, তা আছে ৫:৪৪-এর লেখায়। এ আয়াত প্রত্যেক পাঠককে যা দেয়, তা নিজের দিকে ফেরানোর একটা প্রশ্ন: ফয়সালা চাইতে গিয়ে আমি আসলে কী চাই?"
+          },
+          {
+            "en": "The old fault was two measures, and a small hand can hold two measures. These examples are ours. One child is forgiven what another is scolded for. A relative's slip is a misunderstanding, a stranger's is bad character. I look for a second opinion only when the first one costs me. One habit may help: before asking, admit which answer I am hoping for, and ask whether I would accept it if the other side received it. The night prayer quoted at 6:114 has the Prophet ﷺ bringing his case to Allah for judgement. We can begin there.",
+            "bn": "পুরোনো দোষটা ছিল দুই রকম মাপ, আর ছোট হাতেও দুই মাপ ধরে। উদাহরণগুলো আমাদের নিজেদের। যে কাজে এক সন্তান মাফ পায়, সেই কাজেই আরেকজন বকা খায়। আত্মীয়ের ভুল হয় ভুল-বোঝাবুঝি, অচেনা মানুষের ভুল হয় খারাপ স্বভাব। প্রথম মতটা মানতে গিয়ে ক্ষতি হলে তবেই আমি দ্বিতীয় মত খুঁজি। একটা অভ্যাস কাজে লাগতে পারে: জিজ্ঞেস করার আগে মেনে নিই কোন উত্তরটা চাইছি, তারপর ভাবি, একই উত্তর অপর পক্ষ পেলে আমি মানতাম কি না। ৬:১১৪-এ উদ্ধৃত রাতের দোয়ায় নবী ﷺ নিজের ব্যাপার ফয়সালার জন্য আল্লাহর কাছে তুলে দেন। আমরা শুরু করতে পারি সেখান থেকেই।"
+          }
+        ]
+      }
+    ]
+  },
   "5:51": {
     "sections": [
       {
