@@ -82357,6 +82357,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let what you know about Allah and His Book reach the way you live. Bring your honest questions to the Qur'an, and where you already know what is right, give way to it today.",
     "lessonBn": "আল্লাহ আর তাঁর কিতাব সম্পর্কে যা জানেন, তা জীবনে নেমে আসুক। সৎ প্রশ্ন থাকলে তা নিয়ে কুরআনের কাছে আসুন, আর যেখানে কোনটা ঠিক তা জানা আছে, সেখানে আজই মেনে নিন।"
+  },
+  "25:75": {
+    "reflectionEn": "The long portrait of the servants of the Most Merciful ends, and one short line tells what waits for them: a high place, and a welcome of greeting and peace. Of everything they did, the verse names one thing as the reason: they were patient. It does not say over what. So I can bring my own list to it: the prayer I kept when I was tired, the answer I held back, the wrong I walked away from when nobody would have known. None of it looked like climbing at the time. This patience is not a call to stay quiet while someone hurts me; seeking safety and help is open to me. And if the portrait feels far from my life, repentance was part of it too.",
+    "reflectionBn": "দয়াময়ের বান্দাদের লম্বা বর্ণনা শেষ হলো। এবার ছোট এক আয়াতে জানা গেল তাঁদের জন্য কী অপেক্ষা করছে: উঁচু এক জায়গা, আর সম্ভাষণ ও শান্তির অভ্যর্থনা। এত কিছু তাঁরা করেছেন, অথচ কারণ হিসেবে আয়াত নাম নিল একটারই: তাঁরা ধৈর্য ধরেছিলেন। কিসের উপর ধৈর্য, তা বলা নেই। তাই নিজের তালিকাটা আমি এখানে আনতে পারি। ক্লান্ত শরীরে পড়া নামায, মুখে এসেও আটকে রাখা জবাব, কেউ জানবে না জেনেও যে অন্যায় থেকে সরে এসেছি। তখন একবারও মনে হয়নি যে উপরে উঠছি। তবে কেউ আমাকে কষ্ট দিলে চুপ করে সয়ে যাওয়ার ডাক এ নয়। নিরাপত্তা আর সাহায্য খোঁজার পথ আমার জন্য খোলা। আর এই বর্ণনা যদি নিজের জীবন থেকে অনেক দূরের মনে হয়, মনে রাখি, তওবাও এরই অংশ ছিল।",
+    "pointsEn": [
+      "Which good habit of mine costs me the most patience right now, and what would help me keep it through this week?",
+      "What did I hold myself back from recently that only Allah knows about, and have I thanked Him for that strength?",
+      "Do I ever tell myself or someone else to be patient when what is really needed is safety, help or justice?",
+      "Which trait in the verses before this one feels furthest from me, and what is one small step towards it?",
+      "How do people feel when I receive them: met with honour and peace, or merely let in?"
+    ],
+    "pointsBn": [
+      "আমার কোন ভালো অভ্যাসটা ধরে রাখতে এখন সবচেয়ে বেশি ধৈর্য লাগছে? এ সপ্তাহটা সেটা টিকিয়ে রাখতে কী করলে সুবিধা হবে?",
+      "সম্প্রতি কোন কাজ থেকে নিজেকে সামলে নিয়েছি, যা আল্লাহ ছাড়া কেউ জানে না? সেই শক্তির জন্য তাঁর শুকরিয়া আদায় করেছি কি?",
+      "যেখানে আসলে দরকার নিরাপত্তা, সাহায্য বা ইনসাফ, সেখানে কি আমি নিজেকে বা অন্যকে শুধু ধৈর্য ধরতে বলি?",
+      "আগের আয়াতগুলোর কোন গুণটা আমার কাছ থেকে সবচেয়ে দূরে মনে হয়? সেদিকে ছোট এক কদম কী হতে পারে?",
+      "আমার কাছে এলে মানুষের কেমন লাগে? সম্মান আর শান্তির সঙ্গে বরণ করা হলো, নাকি শুধু ঢুকতে দেওয়া হলো?"
+    ],
+    "lessonEn": "Keep patiently to the good you have begun, hoping through Allah's mercy for the high place and its welcome of peace; and never mistake patience for silence under harm.",
+    "lessonBn": "যে ভালো কাজ শুরু করেছেন, ধৈর্য ধরে তা চালিয়ে যান। আশা রাখুন, আল্লাহর রহমতে মিলবে সেই উঁচু স্থান আর শান্তির অভ্যর্থনা। তবে জুলুমের মুখে চুপ থাকাকে ধৈর্য ভেবে ভুল করবেন না।"
   }
 };
 

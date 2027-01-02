@@ -8307,6 +8307,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:75": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Word Gathers Them",
+          "bn": "একটি শব্দে সবাই একসঙ্গে"
+        },
+        "p": [
+          {
+            "en": "Ula'ika yujzawna l-ghurfata bima sabaru: those will be rewarded with the ghurfa for their patience. At-Tabari says those means the servants described from 25:63 down to the prayer of 25:74. Ibn 'Ashur explains why the sentence opens by pointing: it alerts us that these people deserve what comes next because of what was said before. Al-Alusi hears distance in it too: ula'ika points to what is far, and here it announces how high their rank is.",
+            "bn": "উলাইকা ইউজযাওনাল গুরফাতা বিমা সাবারূ: ধৈর্যের কারণে তাদেরই গুরফা দিয়ে পুরস্কৃত করা হবে। উলাইকা মানে 'তারা'। তাবারী বলেন, ২৫:৬৩ থেকে শুরু করে ২৫:৭৪ আয়াতের দোয়া পর্যন্ত যাদের বর্ণনা এসেছে, তারাই উদ্দেশ্য। বাক্যটা ইশারা দিয়ে শুরু হলো কেন? ইবন আশূর বলেন, এতে বোঝানো হলো যে আগে যা বলা হয়েছে তার কারণেই তারা পরের প্রাপ্তির যোগ্য। আলূসী এর মধ্যে দূরত্বও শোনেন। উলাইকা দূরের কিছুর দিকে ইশারা করে, আর এখানে তা জানিয়ে দেয় তাদের মর্যাদা কত উপরে।"
+          },
+          {
+            "en": "The traits themselves have their own reflections, from 25:63 onward. One of them matters to anyone who feels shut out by the rest. When al-Qurtubi counts the qualities gathered under this word he includes repentance, as does Ibn 'Ashur. As-Sa'di puts it more fully: they keep clear of the major sins, and repent when anything of the kind comes from them. So, as we read it, the people being rewarded are not people who never fell. The door of repentance at 25:70 leads into this same company, and it is still open.",
+            "bn": "গুণগুলোর আলাদা আলাদা আলোচনা ২৫:৬৩ থেকে শুরু করে নিজ নিজ আয়াতে আছে। তবে একটি গুণের কথা বলা দরকার, বিশেষ করে তার জন্য, বাকিগুলো দেখে যার মনে হয় এ দলে তার জায়গা নেই। এ শব্দের নিচে জমা হওয়া গুণ গুনতে গিয়ে কুরতুবী তওবাকেও ধরেছেন, ইবন আশূরও। সা'দী আরেকটু খুলে বলেন: বড় গুনাহ থেকে তারা দূরে থাকে, আর তেমন কিছু হয়ে গেলে তওবা করে। আমরা এ থেকে বুঝি, পুরস্কার যারা পাচ্ছে তারা কখনো হোঁচট খায়নি, এমন নয়। ২৫:৭০ আয়াতের তওবার দরজা দিয়ে ঢুকলে এই দলেই এসে মেশা যায়। সে দরজা আজও খোলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A House Reached by Stairs",
+          "bn": "সিঁড়ি বেয়ে ওঠা ঘর"
+        },
+        "p": [
+          {
+            "en": "In plain Arabic a ghurfa is an upper room. Ibn 'Ashur describes it as a raised house that one climbs to by steps, prized above a house on the ground. Al-Baghawi and ar-Razi widen it to any high building. Al-Qurtubi relays from Ibn Shajara a comparison: the ghurfa is the highest and best of the dwellings of Paradise, just as an upper room is the highest of the dwellings of this world.",
+            "bn": "সাধারণ আরবিতে গুরফা মানে উপরতলার ঘর। ইবন আশূরের বর্ণনায় তা এমন উঁচু ঘর যেখানে সিঁড়ি বেয়ে উঠতে হয়, আর নিচের ঘরের চেয়ে তার কদর বেশি। বাগাভী ও রাযী অর্থটা বড় করে বলেন, যেকোনো উঁচু দালানই গুরফা। কুরতুবী ইবন শাজারা থেকে একটা তুলনা আনেন। দুনিয়ার বাসস্থানের মধ্যে উপরের ঘর যেমন সবচেয়ে উঁচু, গুরফা তেমনি জান্নাতের মনযিলগুলোর মধ্যে সবচেয়ে উঁচু ও সবচেয়ে উত্তম।"
+          },
+          {
+            "en": "What it names in this verse is less agreed. At-Tabari says a lofty station among the stations of Paradise. Ibn Kathir says it is Paradise itself, and reports from Abu Ja'far al-Baqir, Sa'id ibn Jubayr, ad-Dahhak and as-Suddi that it was called so because of its height. Al-Baghawi has 'Ata' say that chambers of pearl, chrysolite and ruby are meant. At-Tantawi lays three possibilities side by side: the highest stations, or Paradise itself, or a word for the whole kind, covering many rooms. His own paraphrase then speaks of the highest stations. This page chooses none.",
+            "bn": "এ আয়াতে শব্দটা ঠিক কিসের নাম, তা নিয়ে সবাই একমত নন। তাবারী বলেন, জান্নাতের মনযিলগুলোর মধ্যে সুউচ্চ এক মনযিল। ইবন কাসীর বলেন, এ হলো জান্নাত নিজেই। আবু জা'ফর আল-বাকির, সাঈদ ইবন জুবাইর, দাহহাক ও সুদ্দী থেকে তিনি জানান, উঁচু বলেই এর এই নাম। বাগাভীর বর্ণনায় আতা বলেন, মুক্তা, যবরজদ ও ইয়াকুতের কক্ষ উদ্দেশ্য। তানতাবী তিনটি সম্ভাবনা পাশাপাশি রাখেন: সবচেয়ে উঁচু মনযিলগুলো, কিংবা জান্নাত নিজেই, কিংবা গোটা জাতের নাম, যার মধ্যে বহু কক্ষ পড়ে। এরপর নিজের ভাষ্যে তিনি সবচেয়ে উঁচু মনযিলগুলোর কথাই বলেন। এ লেখা কোনোটা বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Singular Here, Plural Elsewhere",
+          "bn": "এখানে একবচন, অন্যত্র বহুবচন"
+        },
+        "p": [
+          {
+            "en": "The verse says the ghurfa, one, for a whole company of people. Other verses speak of many: chambers above chambers at 39:20, and the chambers where believers are secure at 34:37. Az-Zamakhshari and ar-Razi both cite 34:37 to show that many are meant here too. One is named, az-Zamakhshari says, because it stands for its kind.",
+            "bn": "গোটা এক দল মানুষের জন্য আয়াত বলছে গুরফা, একবচনে। অন্য আয়াতে আছে অনেকগুলোর কথা: ৩৯:২০ আয়াতে কক্ষের উপরে কক্ষ, ৩৪:৩৭ আয়াতে সেসব কক্ষ যেখানে মুমিনরা নিরাপদ। এখানেও যে অনেকগুলোই উদ্দেশ্য, তার দলিল হিসেবে যামাখশারী ও রাযী দুজনেই ৩৪:৩৭ আয়াত আনেন। যামাখশারী বলেন, একটির নাম নেওয়া হয়েছে কারণ তা পুরো জাতটাকেই বোঝায়।"
+          },
+          {
+            "en": "Al-Alusi passes on a finer point from at-Tibi. At 34:37 the chambers follow from faith and good deeds, in which people differ, so the plural suits them. Here the reward follows from all these traits together, so the singular hints that these chambers do not differ. As-Sa'di looks at the height: their aims and their requests were high, so the reward was of the same kind as the deed, and they were given high dwellings.",
+            "bn": "আলূসী তীবী থেকে আরও সূক্ষ্ম একটা কথা আনেন। ৩৪:৩৭ আয়াতে কক্ষগুলো এসেছে ঈমান আর নেক আমলের ফল হিসেবে। এ দুয়ে মানুষে মানুষে তফাত, তাই সেখানে বহুবচনই মানায়। এখানে প্রতিদান এসেছে সবগুলো গুণ একসঙ্গে থাকার ফলে। একবচন তাই ইঙ্গিত দেয়, এই কক্ষগুলোর মধ্যে তফাত নেই। সা'দীর নজর উচ্চতার দিকে। তিনি বলেন, তাদের লক্ষ্য উঁচু ছিল, চাওয়াও ছিল উঁচু। তাই যেমন কাজ তেমন ফল, তারা পেল উঁচু মনযিল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an brings two reports about such rooms. The first, which it credits to al-Bukhari and Muslim, compares them to stars seen from below. Al-Bukhari's wording (3256) is in the reflection on 17:21, and it describes Paradise in general without naming this verse. The second it gives through Abu Malik al-Ash'ari (RA), naming at-Tirmidhi among its sources, and it is about who will live there. What at-Tirmidhi records on that theme from 'Ali (RA) (1984 and 2527) he calls gharib, noting some scholars' criticism of a narrator's memory. It does not name this verse either, and nothing here rests on it.",
+            "bn": "এমন কক্ষ নিয়ে মাআরিফুল কুরআন দুটি বর্ণনা আনে। প্রথমটির সূত্র হিসেবে বুখারী ও মুসলিমের নাম করে। তাতে নিচ থেকে দেখা তারার সঙ্গে কক্ষগুলোর তুলনা আছে। বুখারীর পাঠটি (৩২৫৬) ১৭:২১ আয়াতের আলোচনায় দেওয়া আছে। সেটি জান্নাতের সাধারণ বর্ণনা, এ আয়াতের নাম তাতে নেই। দ্বিতীয়টি আনে আবু মালিক আল-আশআরী (রাঃ)-এর সূত্রে, উৎসের মধ্যে তিরমিযীর নামও করে। বিষয়, কারা সেখানে থাকবে। এ বিষয়ে আলী (রাঃ) থেকে যা তিরমিযী এনেছেন (১৯৮৪ ও ২৫২৭), তাকে তিনি গরীব বলেছেন, এক বর্ণনাকারীর স্মৃতি নিয়ে কোনো কোনো আলেমের আপত্তির কথাও জানিয়েছেন। এ আয়াতের নাম তাতেও নেই, আর এখানে এর উপর কিছু দাঁড় করানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They Endured, but What?",
+          "bn": "কিসের উপর সেই ধৈর্য?"
+        },
+        "p": [
+          {
+            "en": "Bima sabaru: because they were patient. The sentence stops there, and the commentators fill the space in different ways. At-Tabari: patient in doing these very deeds and in bearing how hard they are. Ibn Kathir is close to him, patience in carrying this out. Al-Baghawi puts Allah's command and obedience to Him first, then adds, as views he does not attribute, the harm done by the idolaters, and desires. Al-Qurtubi has Muhammad ibn 'Ali ibn al-Husayn say poverty and need in this world, and has ad-Dahhak say desires.",
+            "bn": "বিমা সাবারূ: কারণ তারা ধৈর্য ধরেছিল। বাক্য এখানেই থেমে যায়। বাকি জায়গাটা মুফাসসিররা একেকজন একেকভাবে পূরণ করেন। তাবারী বলেন, এই কাজগুলোই করে যাওয়ায় আর এর কষ্ট সয়ে নেওয়ায় ধৈর্য। ইবন কাসীরের কথাও কাছাকাছি, এসব পালনে লেগে থাকার ধৈর্য। বাগাভী আগে রাখেন আল্লাহর আদেশ ও আনুগত্যে ধৈর্য। তারপর কারও নাম না করে আরও দুটি মত জানান: মুশরিকদের দেওয়া কষ্টে, আর কামনা-বাসনার মুখে। কুরতুবীর বর্ণনায় মুহাম্মাদ ইবন আলী ইবনুল হুসাইন বলেন দুনিয়ার দারিদ্র্য আর অভাবের কথা, দাহহাক বলেন কামনা-বাসনার কথা।"
+          },
+          {
+            "en": "Ar-Razi says patience is mentioned and its object is not, so that every kind may enter: the labour of reasoning towards knowledge of Allah, of obedience, of leaving desires, of harm from the idolaters, of jihad, of poverty, of training the self. He argues against limiting it to poverty, since someone who has these traits along with wealth deserves Paradise as a poor person with them does. Az-Zamakhshari also takes it as left open.",
+            "bn": "রাযী বলেন, ধৈর্যের কথা বলা হয়েছে, কিসের উপর তা বলা হয়নি, যাতে সব রকম ধৈর্য এর মধ্যে ঢোকে। চিন্তা করে আল্লাহকে চেনার পরিশ্রম, আনুগত্যের কষ্ট, কামনা ছাড়ার কষ্ট, মুশরিকদের দেওয়া কষ্ট, জিহাদ, দারিদ্র্য, নিজেকে গড়ার কষ্ট, সবই। শুধু দারিদ্র্যে একে আটকে রাখার তিনি বিরোধী। কারণ এসব গুণ থাকলে গরিব যেমন জান্নাতের যোগ্য হয়, সচ্ছল মানুষও তেমনি হয়। যামাখশারীও কথাটাকে খোলা ধরেন।"
+          },
+          {
+            "en": "Why were patient, when the verse could have said for what they did? Al-Alusi answers that the whole of their worship is folded into the word, things done and things left alone, because there is patience in leaving sin, patience in obedience, and a third kind, 'ala Allah in his Arabic, which he ranks above both without explaining it here. As we read it, then, patience is not one more trait added to the portrait. It is what carried each of the others on difficult days. The word returns in the angels' greeting at 13:24, whose reflection has more answers.",
+            "bn": "আয়াত তো বলতে পারত, তাদের কাজের বিনিময়ে। তা না বলে ধৈর্যের কথা বলল কেন? আলূসীর জবাব, তাদের সব ইবাদত এই এক শব্দের ভাঁজে রাখা আছে, যা করেছে তা-ও, যা ছেড়েছে তা-ও। কারণ ধৈর্য আছে গুনাহ ছাড়ায়, আছে আনুগত্যে। আর আছে তৃতীয় এক ধৈর্য, তাঁর আরবিতে 'আলাল্লাহ', যাকে তিনি দুটিরই উপরে রাখেন, তবে এখানে এর ব্যাখ্যা দেন না। আমরা এ থেকে বুঝি, ধৈর্য এই বর্ণনায় বাড়তি আরেকটা গুণ নয়। কঠিন দিনগুলোতে বাকি প্রতিটি গুণ যা দিয়ে টিকে ছিল, সেটাই ধৈর্য। একই শব্দ ফিরে আসে ১৩:২৪ আয়াতে ফেরেশতাদের সালামে। সেখানকার আলোচনায় আরও কিছু উত্তর আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Cause, and a Mercy",
+          "bn": "কারণ আছে, রহমতও আছে"
+        },
+        "p": [
+          {
+            "en": "The small letter bi in bima says because of. Al-Alusi and Ibn 'Ashur both call it the bi of cause, and al-Alusi adds that some take it as in exchange for. Al-Muyassar sets two things together in its paraphrase: they are rewarded by Allah's mercy, and because of their patience in acts of obedience. As we read it, that keeps the cause the verse names without turning the reward into a bargain: His mercy comes first.",
+            "bn": "বিমা শব্দের ছোট্ট 'বি' অক্ষরটির মানে 'কারণে'। আলূসী ও ইবন আশূর দুজনেই একে কারণ বোঝানোর 'বি' বলেন। আলূসী যোগ করেন, কেউ কেউ একে 'বিনিময়ে' অর্থেও নেন। মুয়াসসার তার ভাষ্যে দুটি কথা একসঙ্গে রাখে: তারা প্রতিদান পাবে আল্লাহর রহমতে, আর আনুগত্যের কাজে তাদের ধৈর্যের কারণে। আমরা এ থেকে বুঝি, আয়াত যে কারণের নাম নিয়েছে তা থাকল, আবার পুরস্কারটা দরকষাকষির পাওনাও হয়ে গেল না। তাঁর রহমতই আগে।"
+          },
+          {
+            "en": "As-Sa'di ends the same way. It was Allah's favour and mercy that covered these servants, he says, and His kindness that brought them to these dwellings; then he confesses that if we were left to ourselves for the blink of an eye, we would be left to weakness. A general narration, not attached to this verse, says as much. In al-Bukhari (6463) the Prophet ﷺ tells his Companions that no one's deeds will save him, his own included, unless Allah covers him with mercy, and still urges them to keep working steadily. Its wording is in the reflection on 5:10.",
+            "bn": "সা'দীও আলোচনা শেষ করেন একই সুরে। তিনি বলেন, এই বান্দাদের ঢেকে রেখেছিল আল্লাহরই অনুগ্রহ আর রহমত, তাঁর দয়াই তাদের এসব মনযিলে পৌঁছে দিয়েছে। তারপর স্বীকার করেন, চোখের পলকের জন্যও আমাদের নিজেদের হাতে ছেড়ে দেওয়া হলে আমরা পড়ে থাকতাম দুর্বলতার হাতে। একটি সাধারণ হাদীসেও এ কথাই আছে, যদিও তা এ আয়াতের সঙ্গে যুক্ত নয়। বুখারীর বর্ণনায় (৬৪৬৩) নবী ﷺ সাহাবীদের জানান, কারও আমল তাকে বাঁচাবে না, তাঁর নিজের আমলও নয়, যদি না আল্লাহ রহমত দিয়ে ঢেকে নেন। তবু তিনি তাঁদের নিয়মিত আমল করে যেতে উৎসাহ দেন। পাঠটি আছে ৫:১০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Given Peace, or Meeting It",
+          "bn": "শান্তি দেওয়া হবে, না তারা পাবে?"
+        },
+        "p": [
+          {
+            "en": "The second half of the verse is recited in two established ways. Ibn 'Ashur gives yulaqqawna, with the doubled qaf, to most reciters: they will be met with, or given, greeting and peace. Yalqawna, they will meet it, he gives to Hamza, al-Kisa'i, Abu Bakr from 'Asim and Khalaf. Al-Baghawi names the first three of these. At-Tabari goes by city: most of Madinah and Basra for the doubled form, most of Kufa for the other. Al-Baghawi sets a verse beside each, 76:11, where Allah gives them radiance and joy, and 19:59, where others meet ghayy. Here, Ibn 'Ashur says, meeting is borrowed for hearing.",
+            "bn": "আয়াতের দ্বিতীয় অংশ দুটি প্রতিষ্ঠিত কিরাআতে পড়া হয়। ইবন আশূর জানান, বেশির ভাগ কারী পড়েন ইউলাক্কাওনা, দ্বিত্ব কাফ দিয়ে: সম্ভাষণ ও শান্তি দিয়ে তাদের বরণ করা হবে, বা তাদের তা দেওয়া হবে। ইয়ালকাওনা, অর্থাৎ তারা তার দেখা পাবে, পড়েন হামযা, কিসাঈ, আসিম থেকে আবু বকর, আর খালাফ। বাগাভী এঁদের প্রথম তিনজনের নাম করেন। তাবারী বলেন শহর ধরে: দ্বিত্ব রূপটি মদীনা ও বসরার বেশির ভাগ কারীর, অন্যটি কুফার বেশির ভাগের। বাগাভী প্রতিটির পাশে একটি করে আয়াত রাখেন। একদিকে ৭৬:১১, যেখানে আল্লাহ তাদের দেন সজীবতা ও আনন্দ। অন্যদিকে ১৯:৫৯, যেখানে অন্য একদল 'গাইয়'-এর মুখোমুখি হয়। ইবন আশূর বলেন, এখানে দেখা পাওয়া বলতে শোনা বোঝানো হয়েছে।"
+          },
+          {
+            "en": "At-Tabari says both are well known among the reciters of the great cities, with one meaning, and whoever recites either is right. His own preference is yalqawna. With the doubled form, he argues, Arabs usually say that someone is received with peace, using a preposition, and rarely without one. Al-Qurtubi reports the same choice and nearly the same argument from al-Farra'. On the other side he names Abu 'Ubayd and Abu Hatim, who chose yulaqqawna because of 76:11.",
+            "bn": "তাবারী বলেন, বড় শহরগুলোর কারীদের মধ্যে দুটি কিরাআতই সুপরিচিত, অর্থও এক। যে যেটাই পড়ুক, সে ঠিক পড়ে। তবে তাঁর নিজের বেশি পছন্দ ইয়ালকাওনা। যুক্তি এই যে, দ্বিত্ব রূপে আরবরা সাধারণত বলে অমুককে সালাম 'দিয়ে' বরণ করা হয়, মাঝে একটি অব্যয় রেখে। অব্যয় ছাড়া তারা কমই বলে। কুরতুবী ফাররা থেকে একই পছন্দ আর প্রায় একই যুক্তি জানান। অন্য দিকে তিনি নাম করেন আবু উবায়দ ও আবু হাতিমের। ৭৬:১১ আয়াতের কারণে তাঁরা ইউলাক্কাওনা বেছে নেন।"
+          },
+          {
+            "en": "An-Nahhas, in al-Qurtubi, calls al-Farra''s argument a mistake. Al-Farra' had drawn his example from yutalaqqa, he says, while the word in the verse is yulaqqawna, and the two are plainly different verbs. At-Tabari's word that either recitation is right stands beside this debate, and this article prefers neither. A listener can keep both pictures. As this article hears them, in one, peace is brought by someone who comes to honour these people; in the other, they walk in and find it there.",
+            "bn": "কুরতুবীর বর্ণনায় নাহহাস বলেন, ফাররার যুক্তিটা ভুল। ফাররা উদাহরণ টেনেছেন ইউতালাক্কা থেকে, অথচ আয়াতের শব্দ ইউলাক্কাওনা, আর দুটি যে আলাদা ক্রিয়া তা স্পষ্ট। এ বিতর্কের পাশে তাবারীর কথাটাও থাকল, দুটির যেকোনোটি পড়াই ঠিক। এ লেখা কোনোটিকে এগিয়ে রাখে না। শ্রোতা দুটি ছবিই মনে রাখতে পারেন। এ লেখার চোখে, এক ছবিতে কেউ একজন সম্মান জানাতে এসে তাদের হাতে শান্তি তুলে দেয়। অন্যটিতে তারা ভেতরে পা রেখেই দেখে শান্তি সেখানে অপেক্ষা করছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Long Life and Safety Wished",
+          "bn": "দীর্ঘ জীবন আর নিরাপত্তার শুভকামনা"
+        },
+        "p": [
+          {
+            "en": "Why two words, tahiyya and salam? Az-Zamakhshari and ar-Razi split them neatly: tahiyya is a prayer for long life, salam a prayer for safety. For ar-Razi, the first says that the bliss of Paradise lasts and is not cut off, the second that it is pure, with no trace of harm mixed in. Al-Baghawi glosses tahiyya as dominion, or, it is said, lasting existence, and salam as their greeting one another or, again it is said, safety from afflictions. Al-Qurtubi finds it clearer that the two words share one meaning.",
+            "bn": "তাহিয়্যা আর সালাম, দুটি শব্দ কেন? যামাখশারী ও রাযী পরিষ্কার ভাগ করে দেন। তাহিয়্যা দীর্ঘ জীবনের দোয়া, সালাম নিরাপত্তার দোয়া। রাযীর মতে, প্রথমটি জানায়, জান্নাতের নিয়ামত টিকে থাকবে, কখনো ছিন্ন হবে না। দ্বিতীয়টি জানায়, তা হবে নির্ভেজাল, কষ্টের ছিটেফোঁটাও মিশে থাকবে না। বাগাভী তাহিয়্যার অর্থ করেন রাজত্ব, আর 'বলা হয়' বলে জানান স্থায়ী জীবন। সালামের অর্থ করেন একে অন্যকে সালাম দেওয়া, আর এখানেও 'বলা হয়' বলে জানান বিপদ থেকে নিরাপত্তা। কুরতুবীর কাছে দুটি শব্দের অর্থ একই হওয়াটাই বেশি স্পষ্ট।"
+          },
+          {
+            "en": "But what is the use of wishing long life to people who will never die? They already have what is being wished for, al-Alusi says, so the wish is there to honour them, to put joy in them and to keep them company. He also allows a reading with no wish in it, in which they are simply given lasting life and safety from every harm. The next verse, 25:76, adds that they stay there for good.",
+            "bn": "কিন্তু যারা কখনো মরবে না, তাদের দীর্ঘ জীবনের দোয়া দিয়ে কী হবে? আলূসী বলেন, যা চাওয়া হচ্ছে তা তো তারা পেয়েই গেছে। তাই এ দোয়া তাদের সম্মান জানাতে, মনে আনন্দ ঢেলে দিতে আর সঙ্গ দিতে। আরেকটি পাঠও তিনি রাখেন, যেখানে দোয়াই নেই। তাদের সরাসরি দেওয়া হচ্ছে স্থায়ী জীবন আর সব বিপদ থেকে নিরাপত্তা। পরের আয়াত ২৫:৭৬ যোগ করে, সেখানে তারা থাকবে চিরকাল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Comes to Greet Them",
+          "bn": "বরণ করতে আসবে কে?"
+        },
+        "p": [
+          {
+            "en": "The verse leaves the greeter unnamed. At-Tabari, explaining the doubled reading, says the angels receive them with the greeting, and Ibn Kathir thinks of the angels who enter from every gate in 13:23 and 13:24. Al-Kalbi, in al-Baghawi, says they greet each other and the Lord sends them peace. Al-Qurtubi first gives the tahiyya to Allah and the salam to the angels; then, with 33:44 as his evidence, he finds it clearer that both come from Allah. As-Sa'di names all three: their Lord, His noble angels, and each other.",
+            "bn": "কে সম্ভাষণ জানাবে, আয়াত তার নাম নেয়নি। দ্বিত্ব কিরাআতটির ব্যাখ্যায় তাবারী বলেন, ফেরেশতারা সম্ভাষণ নিয়ে তাদের বরণ করবে। ইবন কাসীরের মনে পড়ে ১৩:২৩ ও ১৩:২৪ আয়াতের ফেরেশতাদের কথা, যারা প্রতিটি দরজা দিয়ে ঢোকে। বাগাভীর বর্ণনায় কালবী বলেন, তারা একে অন্যকে সালাম দেবে, আর রব তাদের কাছে সালাম পাঠাবেন। কুরতুবী প্রথমে বলেন, তাহিয়্যা আল্লাহর পক্ষ থেকে আর সালাম ফেরেশতাদের পক্ষ থেকে। তারপর ৩৩:৪৪ আয়াতকে দলিল ধরে বলেন, দুটিই আল্লাহর পক্ষ থেকে হওয়া বেশি স্পষ্ট। সা'দী তিনটিরই নাম করেন: তাদের রব, তাঁর সম্মানিত ফেরেশতারা, আর তারা নিজেরা একে অন্যকে।"
+          },
+          {
+            "en": "Ar-Razi lists the same three as possibilities and gives two of them a verse: 36:58 for a word from the Lord, 13:23 and 13:24 for the angels. The reflections on 36:58, 33:44 and 13:24 follow these greetings closely. The chamber, ar-Razi says, is the benefit, and the greeting is the honour. We would add that a person can be housed well and still feel like a stranger; these people are also made welcome.",
+            "bn": "রাযী এই তিনটিকেই সম্ভাবনা হিসেবে রাখেন, আর দুটির পক্ষে আয়াত আনেন। রবের পক্ষ থেকে সালামের জন্য ৩৬:৫৮, ফেরেশতাদের জন্য ১৩:২৩ ও ১৩:২৪। ৩৬:৫৮, ৩৩:৪৪ ও ১৩:২৪ আয়াতের আলোচনায় এসব সালামের কথা বিস্তারিত আছে। রাযীর ভাষায়, কক্ষটি হলো উপকার, আর সম্ভাষণটি হলো সম্মান। আমরা যোগ করি, ভালো ঘরে থেকেও মানুষের নিজেকে পর মনে হতে পারে। এরা ঘরও পাবে, সে ঘরে আপন করে বরণও করা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Patient, Yet Free to Leave",
+          "bn": "ধৈর্যশীলও সরে যেতে পারেন"
+        },
+        "p": [
+          {
+            "en": "A verse that rewards patience can be turned into a weapon, so this article adds a word of its own. Nothing in it tells a person who is being beaten, humiliated or threatened at home to stay and say nothing. The patience the commentators describe is chiefly holding to what Allah commands and away from what He forbids, and some add bearing what the idolaters did to believers. Leaving a dangerous house, telling someone trustworthy, calling for help or going to the law takes nothing away from it. If you are in danger, please get somewhere safe and ask for help today. The reflection on 3:120 agrees.",
+            "bn": "যে আয়াত ধৈর্যের পুরস্কার শোনায়, কেউ চাইলে তাকে অস্ত্রও বানাতে পারে। তাই একটা কথা বলা দরকার, কথাটা এ লেখার নিজের, কোনো তাফসীরের নয়। ঘরে যাকে মারা হচ্ছে, অপমান করা হচ্ছে বা ভয় দেখানো হচ্ছে, তাকে মুখ বুজে পড়ে থাকতে এ আয়াতের কোথাও বলা হয়নি। মুফাসসিররা যে ধৈর্যের কথা বলেন তা মূলত আল্লাহর আদেশে লেগে থাকা আর নিষেধ থেকে দূরে থাকা। কেউ কেউ যোগ করেন, মুশরিকরা মুমিনদের যে কষ্ট দিত তা সয়ে যাওয়া। বিপজ্জনক ঘর ছেড়ে যাওয়া, বিশ্বস্ত কাউকে জানানো, সাহায্য চাওয়া বা আইনের কাছে যাওয়ায় এ ধৈর্যের কিছুই কমে না। আপনি নিজে বিপদে থাকলে আজই নিরাপদ কোথাও যান, সাহায্য চান। ৩:১২০ আয়াতের আলোচনাও এ কথাই বলে।"
+          },
+          {
+            "en": "The verse describes people by what they did and names none of them. No living person or group can be declared an owner of that high place, and no one living can be told it is closed to them. As-Sa'di says Allah made these qualities and their reward known so that His servants would long for them, strive for them, and ask the One who was generous to those people to guide them too. So choose one trait from these verses, ask Him for it, and take one small step towards it this week.",
+            "bn": "আয়াত এ মানুষদের চিনিয়েছে তাদের কাজ দিয়ে, কারও নাম নেয়নি। জীবিত কোনো ব্যক্তি বা দলকে সেই উঁচু জায়গার মালিক ঘোষণা করা যায় না। জীবিত কাউকে এ-ও বলা যায় না যে তার জন্য তা বন্ধ। সা'দী বলেন, আল্লাহ এসব গুণ আর তার প্রতিদান জানিয়ে দিয়েছেন যাতে বান্দারা এর জন্য ব্যাকুল হয়, চেষ্টা করে, আর যিনি ওই মানুষদের প্রতি উদার ছিলেন তাঁর কাছেই চায়, যেন তাদেরও পথ দেখান। তাহলে এই আয়াতগুলো থেকে একটা গুণ বেছে নিন। তাঁর কাছে তা চান, আর এ সপ্তাহেই সেদিকে ছোট এক কদম এগোন।"
+          }
+        ]
+      }
+    ]
+  },
   "25:77": {
     "sections": [
       {
