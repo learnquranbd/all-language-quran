@@ -82197,6 +82197,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hear the warning while there is still time: raise your free hands to Allah, open them to people, thank Him for the way He showed you, and leave judging others to Him.",
     "lessonBn": "সময় থাকতে সতর্কবাণী শুনুন: খোলা হাত দুটো আল্লাহর দিকে তুলুন, মানুষের জন্য খুলে দিন, দেখানো পথের জন্য তাঁর শোকর করুন, আর অন্যের বিচার তাঁর উপর ছেড়ে দিন।"
+  },
+  "56:3": {
+    "reflectionEn": "Two words: lowering, raising. The verse does not say who or what is lowered, or what is raised. Some have heard in it people changing places, the mighty sinking and the overlooked lifted. Some have heard one call reaching the near and the far. Some have pictured the heights of the world coming down and its low places rising. Whichever way I hear it, the heights I count on today do not hold by themselves. I keep a quiet ladder in my mind: who is above me, who is below, whose message I answer first. That Day will not ask for my ladder. So let me ask now what would be left of my standing if Allah alone measured it, and whom I have placed too low.",
+    "reflectionBn": "মাত্র দুটি শব্দ: নিচু করে, উঁচু করে। কাকে বা কী নামাবে, কী তুলবে, আয়াত তা বলে না। কেউ এতে শুনেছেন মানুষের জায়গা বদলের কথা: প্রতাপশালী নেমে যাচ্ছে, যাকে কেউ গোনেনি সে উঠে আসছে। কেউ শুনেছেন এক আওয়াজের কথা, যা কাছের আর দূরের সবার কানে পৌঁছায়। কেউ দেখেছেন দুনিয়ার উঁচু জায়গা ধসে পড়ছে, নিচু জায়গা উঠে আসছে। যেভাবেই শুনি, আজ যে উচ্চতার উপর ভরসা করি, তা নিজের জোরে টিকে থাকে না। মনের ভেতর আমি চুপচাপ একটা মই রাখি: কে আমার উপরে, কে নিচে, কার মেসেজের জবাব আগে দিই। সেই দিন আমার মইয়ের খোঁজ নেবে না। তাই এখনই নিজেকে জিজ্ঞেস করি, শুধু আল্লাহ মাপলে আমার মর্যাদার কতটুকু বাকি থাকত? আর কাকে আমি বেশি নিচে বসিয়ে রেখেছি?",
+    "pointsEn": [
+      "Whom do I treat as low because of their work, money or accent, and what would change if I met them tomorrow as an equal?",
+      "Which height of mine, a title, a salary, a following, would I be lost without?",
+      "When I feel small beside others, do I remember that the final raising is not in their hands?",
+      "Before whom could I lower my voice or my pride this week, by choice and for the sake of Allah?",
+      "If ranks were set today by what Allah knows of me, what would I want to put right first?"
+    ],
+    "pointsBn": [
+      "কাজ, টাকা বা কথার টান দেখে কাকে আমি নিচু ভাবি? কাল তাকে সমান মনে করে সামনে দাঁড়ালে কী বদলে যেত?",
+      "পদ, বেতন, অনুসারী: আমার কোন উচ্চতাটা হারালে আমি দিশেহারা হয়ে যাব?",
+      "অন্যদের পাশে নিজেকে ছোট লাগলে কি মনে রাখি, শেষবার উপরে তোলার ভার তাদের হাতে নেই?",
+      "এ সপ্তাহে কার সামনে আমি আল্লাহর জন্য, নিজের ইচ্ছায়, গলা বা অহংকার একটু নামাতে পারি?",
+      "আল্লাহ আমার সম্পর্কে যা জানেন, তা দিয়েই যদি আজ মর্যাদা ঠিক হতো, কোন জিনিসটা আমি আগে শুধরে নিতে চাইতাম?"
+    ],
+    "lessonEn": "That Day lowers and raises, and no height we have now holds by itself; look down on no one, and seek your standing with Allah while there is time.",
+    "lessonBn": "সেই দিন নামাবে, তুলবেও; আজকের কোনো উচ্চতাই নিজের জোরে টিকবে না। তাই কাউকে ছোট চোখে দেখবেন না, আর সময় থাকতে আল্লাহর কাছে মর্যাদা খুঁজুন।"
   }
 };
 

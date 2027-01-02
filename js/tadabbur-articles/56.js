@@ -307,6 +307,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words, Subject Unsaid",
+          "bn": "দুটি শব্দ, কর্তা অনুক্ত"
+        },
+        "p": [
+          {
+            "en": "Khafidatun rafi'ah: lowering, raising. The verse is two Arabic words, and it does not say who is doing this. Az-Zamakhshari and Ibn 'Atiyya supply one pronoun, hiya: it is lowering, it is raising. Ibn 'Ashur says what the pronoun stands for, the Occurrence of 56:1, and calls the two words two predicates of a subject left out. He also hears a beauty in the pairing, since two opposites are affirmed of a single thing.",
+            "bn": "খাফিদাতুর রাফিআহ: নিচু করে, উঁচু করে। আয়াতটি মাত্র দুটি আরবি শব্দ, আর কাজটা কে করছে তা এখানে বলা নেই। যামাখশারী ও ইবন আতিয়্যা একটি সর্বনাম বসিয়ে দেন, হিয়া: সে নিচু করে, সে উঁচু করে। সর্বনামটি কার বদলে, তা বলেন ইবন আশূর: ৫৬:১ আয়াতের সেই ঘটনা। তাঁর মতে শব্দ দুটি এক অনুক্ত কর্তার দুটি বিধেয়। জোড়াটির মধ্যে তিনি সৌন্দর্যও দেখেন, কারণ একই জিনিসের জন্য দুটি বিপরীত গুণ সাব্যস্ত হচ্ছে।"
+          },
+          {
+            "en": "A second thing is left unsaid: what is lowered, and what is raised. Here the commentators part. Many say people. Some early voices say a sound. Others say the bodies of sky and earth, and some take the words as a description of how overwhelming the event is. This page sets each view under the names that carry it and does not choose between them. The line before spoke of how surely the event comes (56:2); now the surah says what it does.",
+            "bn": "আরেকটি কথাও অনুক্ত: কী নামে, আর কী ওঠে। তাফসীরকারেরা এখানেই আলাদা পথে যান। অনেকে বলেন, মানুষ। প্রথম যুগের কয়েকজন বলেন, আওয়াজ। অন্যরা বলেন, আকাশ ও পৃথিবীর বস্তুগুলো। আবার কেউ কেউ শব্দ দুটিকে ধরেন ঘটনাটির প্রচণ্ডতার বর্ণনা হিসেবে। এ লেখায় প্রতিটি মত থাকবে তার নিজের প্রবক্তার নামে, কোনোটিকে বেছে নেওয়া হবে না। আগের আয়াত বলেছে, ঘটনাটি কত নিশ্চিত (৫৬:২)। এবার সূরা বলছে, তা কী করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Down to Fire, Up to Garden",
+          "bn": "কেউ আগুনে, কেউ জান্নাতে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari puts people first. The Occurrence, he says, brings down to the Fire of Allah people who were mighty in this world, and raises to His mercy and His Garden people who were lowly in it. Al-Baghawi says the same without mentioning their worldly state: some down to the Fire, others up to the Garden. The Muyassar calls the two groups the enemies of Allah and His allies. As-Sa'di marks the distance: the lowest of the low for some, the highest of the high for others.",
+            "bn": "তাবারী সবার আগে রাখেন মানুষকে। তিনি বলেন, দুনিয়ায় যারা প্রতাপশালী ছিল, সেই ঘটনা তখন তাদের নামিয়ে দেবে আল্লাহর আগুনে। আর দুনিয়ায় যারা হীন অবস্থায় ছিল, তাদের তুলে নেবে তাঁর রহমত ও জান্নাতে। বাগাভীও তা-ই বলেন, তবে দুনিয়ার অবস্থার কথা তোলেন না: কিছু মানুষ নামে আগুনে, অন্যরা ওঠে জান্নাতে। মুয়াসসারের ভাষায় দল দুটি আল্লাহর শত্রু আর তাঁর বন্ধু। সা'দী দূরত্বটা দেখান: কারও জন্য নিচুরও নিচু, কারও জন্য উঁচুরও উঁচু।"
+          },
+          {
+            "en": "The view has early speakers. At-Tabari's chain ends at 'Uthman ibn 'Abdullah ibn Suraqa: the Hour lowered the enemies of Allah to the Fire and raised the allies of Allah to the Garden. Al-Qurtubi gives almost the same sentence as a saying of 'Umar ibn al-Khattab (RA). Both versions use the past tense for a Day that has not yet come, and to our ear it is as if it were already done.",
+            "bn": "এ মতের প্রবক্তারা প্রথম যুগের। তাবারীর সনদ গিয়ে থামে উসমান ইবন আবদুল্লাহ ইবন সুরাকার কাছে: কিয়ামত আল্লাহর শত্রুদের নামিয়ে দিয়েছে আগুনে, আর আল্লাহর বন্ধুদের তুলে নিয়েছে জান্নাতে। কুরতুবী প্রায় একই বাক্য আনেন উমর ইবনুল খাত্তাব (রাঃ)-এর কথা হিসেবে। যে দিন এখনো আসেনি, দুই বর্ণনাতেই তার কথা এসেছে অতীত কালে। আমাদের কানে তা শোনায় যেন ব্যাপারটা ঘটেই গেছে।"
+          },
+          {
+            "en": "Others name the quality that decides. As-Suddi says it lowered the arrogant; those it raised are the humble in Ibn Kathir's text and the ones held weak in al-Qurtubi's. Ibn 'Ata', in al-Qurtubi, looks at the way it is done: it lowered some people by justice and raised others by grace. As we read them, the two words say that no one will be brought down unfairly, and that no one will have climbed there by himself.",
+            "bn": "কেউ কেউ বলেন কোন গুণে তা ঠিক হয়। সুদ্দী বলেন, তা অহংকারীদের নামিয়েছে। যাদের তুলেছে, ইবন কাসীরের পাঠে তারা বিনয়ী, আর কুরতুবীর পাঠে তারা যাদের দুর্বল করে রাখা হয়েছিল। কুরতুবীর কিতাবে ইবন আতা দেখেন কাজটা কীভাবে হয়: কিছু মানুষকে নামিয়েছে ইনসাফ দিয়ে, অন্যদের তুলেছে অনুগ্রহ দিয়ে। আমাদের পাঠে শব্দ দুটি বলে, কাউকে অন্যায়ভাবে নামানো হবে না, আর কেউ নিজের জোরে উঠেও যাবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Even If, Not Because",
+          "bn": "'যদিও', 'কারণ' নয়"
+        },
+        "p": [
+          {
+            "en": "How does a person's place in this world enter the verse? Ibn 'Abbas (RA), through 'Ata' in al-Baghawi, says it brings down people who were raised high in the world and lifts people who were held weak in it. Muhammad ibn Ka'b, in al-Qurtubi, says nearly the same. Ibn Kathir adds a small phrase: it lowers some to the lowest of the low even if they were mighty in the world, and raises others to the highest even if they were lowly there.",
+            "bn": "দুনিয়ায় মানুষের জায়গা এ আয়াতে কীভাবে আসে? বাগাভীর কিতাবে আতার সূত্রে ইবন আব্বাস (রাঃ) বলেন, দুনিয়ায় যারা উঁচুতে ছিল তা তাদের নামায়, আর যাদের দুর্বল করে রাখা হয়েছিল তাদের তোলে। কুরতুবীর কিতাবে মুহাম্মাদ ইবন কা'বের কথাও প্রায় একই। ইবন কাসীর ছোট একটা কথা যোগ করেন: তা কিছু মানুষকে নিচুরও নিচে নামায়, যদিও দুনিয়ায় তারা ছিল প্রতাপশালী। আর অন্যদের তোলে সবচেয়ে উঁচুতে, যদিও দুনিয়ায় তারা ছিল হীন অবস্থায়।"
+          },
+          {
+            "en": "His words say even if, not because. Read closely, and this is our reading, high rank is there as something that gave no help, and low rank as something that did no harm. Ibn 'Ashur says what the charge is: those lowered are the tyrants and workers of corruption who had height and mastery in the world, and those raised are the righteous, most of whom people took no notice of. So wealth alone condemns no one, and hardship alone saves no one. What counts is what a person did while high or low.",
+            "bn": "তাঁর কথায় আছে 'যদিও', 'কারণ' নেই। মন দিয়ে পড়লে, আর এটা আমাদের পাঠ, উঁচু পদ সেখানে এমন জিনিস যা কোনো কাজে আসেনি, আর নিচু অবস্থা এমন জিনিস যা কোনো ক্ষতি করেনি। অপরাধটা কী, তা বলেন ইবন আশূর: যারা নামবে তারা জালিম আর ফাসাদ সৃষ্টিকারী, দুনিয়ায় যাদের উচ্চতা আর কর্তৃত্ব ছিল। যারা উঠবে তারা নেককার, যাদের বেশির ভাগকে মানুষ গ্রাহ্যই করত না। তাই শুধু সম্পদ কাউকে দোষী করে না, শুধু কষ্টও কাউকে বাঁচায় না। উঁচুতে বা নিচুতে থেকে মানুষটা কী করেছে, দেখার বিষয় সেটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Sound for Near and Far",
+          "bn": "কাছে দূরে একই আওয়াজ"
+        },
+        "p": [
+          {
+            "en": "A second group hears a sound in these words. 'Ikrima, in at-Tabari, says it lowered and made the nearest hear, it raised and made the farthest hear, and so the near and the far were alike before Allah. Ad-Dahhak says the same and ends in the same way: near and far were equal in it. Through al-'Awfi, Ibn 'Abbas (RA) is reported as saying that it made the near and the far hear. Al-Qurtubi opens with this view and adds Muqatil and as-Suddi to those who held it.",
+            "bn": "আরেক দল এ কথায় আওয়াজ শোনেন। তাবারীর কিতাবে ইকরিমা বলেন, তা নিচু হয়ে সবচেয়ে কাছের জনকে শুনিয়েছে, উঁচু হয়ে সবচেয়ে দূরের জনকে শুনিয়েছে। ফলে আল্লাহর কাছে কাছের আর দূরের সমান হয়ে গেল। দাহহাকও তা-ই বলেন, শেষটাও একই রকম: এতে কাছের আর দূরের ছিল সমান। আওফীর সূত্রে ইবন আব্বাস (রাঃ) থেকে বর্ণিত, তা কাছের ও দূরের সবাইকে শুনিয়েছে। কুরতুবী শুরুই করেন এ মত দিয়ে, আর এর প্রবক্তাদের মধ্যে মুকাতিল ও সুদ্দীর নামও যোগ করেন।"
+          },
+          {
+            "en": "On this view, what lowers and raises is a cry, as Ibn 'Atiyya words it when he reports it. Ibn al-Jawzi draws the conclusion: it shows that the Occurrence here means the cry of the Resurrection. Whether the name belongs to the Day or to the sound that opens it is an older question, set out in the reflection on 56:1, where ad-Dahhak explains the Occurrence as the cry.",
+            "bn": "এ মতে যা নিচু হয় আর উঁচু হয়, তা একটি বিকট আওয়াজ। মতটি জানাতে গিয়ে ইবন আতিয়্যাও কথাটা এভাবেই সাজান। ইবনুল জাওযী সিদ্ধান্তটা টানেন: এতে বোঝা যায়, সেই ঘটনা বলতে এখানে কিয়ামতের আওয়াজ উদ্দেশ্য। নামটি দিনের, নাকি দিনটিকে খুলে দেওয়া ধ্বনির, এ প্রশ্ন পুরোনো। তা আছে ৫৬:১ আয়াতের আলোচনায়, যেখানে দাহহাক সেই ঘটনার অর্থ করেন আওয়াজ।"
+          },
+          {
+            "en": "The two views are not always held by different people. Ibn al-Jawzi notes that both come from Ibn 'Abbas (RA), the one about people through 'Ikrima and the one about sound through al-'Awfi. Qatada, in at-Tabari, puts them into one sentence: it passed through every plain and mountain until it made the near and the far hear, then it raised some people into the honour of Allah and lowered others into His punishment. As-Sa'di gives both as well, with an or between them.",
+            "bn": "দুটি মত সব সময় দুই দলের নয়। ইবনুল জাওযী জানান, দুটিই এসেছে ইবন আব্বাস (রাঃ) থেকে: মানুষের কথাটি ইকরিমার সূত্রে, আওয়াজের কথাটি আওফীর সূত্রে। তাবারীর কিতাবে কাতাদা দুটোকে এক বাক্যে আনেন: তা প্রতিটি সমতল আর পাহাড় ভেদ করে গেল, শেষে কাছের ও দূরের সবাইকে শোনাল। তারপর কিছু মানুষকে তুলল আল্লাহর দেওয়া সম্মানে, কিছু মানুষকে নামাল আল্লাহর আযাবে। সা'দীও দুটিই দেন, মাঝখানে একটা 'অথবা' রেখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Heights Change Places",
+          "bn": "উঁচু-নিচুর জায়গা বদল"
+        },
+        "p": [
+          {
+            "en": "A third view looks at the world itself. Ibn 'Atiyya reports it from a large body of interpreters: the sky, the earth and the mountains split, this whole structure comes down, and that raises some bodies and lowers others, so that the phrase expresses how severe the terror and upheaval are. Ibn 'Ashur gives this beside the view about people. Mountains and hermits' towers are brought down, he says, and low places are raised as the shaking turns the earth over.",
+            "bn": "তৃতীয় মতটি তাকায় খোদ দুনিয়ার দিকে। ইবন আতিয়্যা একে আনেন ব্যাখ্যাকারদের বড় এক দলের মত হিসেবে: আকাশ, পৃথিবী আর পাহাড় ফেটে যায়, গোটা কাঠামোটা ভেঙে পড়ে। তাতে কিছু বস্তু ওঠে, কিছু নামে। তাই কথাটি যেন আতঙ্ক আর তোলপাড় কত ভয়ানক, তারই প্রকাশ। ইবন আশূর মানুষের ব্যাখ্যাটির পাশে এটিও রাখেন। তিনি বলেন, পাহাড় আর সাধকদের মিনারের মতো উঁচু জায়গা নেমে আসে, আর কম্পনে মাটি উল্টে গিয়ে নিচু জায়গা উঠে যায়।"
+          },
+          {
+            "en": "Ar-Razi has it as his second explanation. He compares 15:74, We made its highest its lowest, and then lets the surah speak for itself: the earth is shaken in 56:4 and the mountains crumble in 56:5, so low ground becomes like high mountains and lofty mountains like low ground, as wind does to a stretch of sand. At-Tantawi reports this view from some, recalls the earth changed in 14:48, and judges that the verse has room for both meanings. How the when of 56:4 may hang on our two words is told at 56:4.",
+            "bn": "রাযীর কাছে এটি দ্বিতীয় ব্যাখ্যা। তিনি তুলনা করেন ১৫:৭৪ আয়াতের সঙ্গে: আমি তার উপরকে নিচে করে দিলাম। তারপর সূরাটিকেই কথা বলতে দেন। ৫৬:৪ আয়াতে পৃথিবী কাঁপে, ৫৬:৫ আয়াতে পাহাড় গুঁড়িয়ে যায়। তাতে নিচু জমি হয়ে যায় উঁচু পাহাড়ের মতো, আর উঁচু পাহাড় নিচু জমির মতো, বালুময় জমিতে বাতাস যেমনটা করে। তানতাবী মতটি আনেন কারও কারও কথা হিসেবে, ১৪:৪৮ আয়াতে পৃথিবী বদলে যাওয়ার কথা মনে করান, আর বলেন, আয়াতে দুই অর্থেরই জায়গা আছে। ৫৬:৪ আয়াতের 'যখন' কীভাবে এ দুই শব্দের সঙ্গে জুড়তে পারে, তা আছে সেই আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Great Events Do",
+          "bn": "বড় ঘটনা যা করে"
+        },
+        "p": [
+          {
+            "en": "Az-Zamakhshari begins his list of meanings somewhere else. The words may simply describe the event as severe, he says, because great events are like that: in them some people rise to ranks and others are put down. Al-Alusi points to what can be seen when states change hands and troubles break out, the mighty humbled and the humbled made mighty. Ma'arif al-Qur'an makes the same comparison with revolutions of governments: \"The high and the mighty will be laid low and the despised and down-trodden will be exalted\". None of the three names a state.",
+            "bn": "যামাখশারীর অর্থের তালিকা শুরু হয় অন্য জায়গা থেকে। তিনি বলেন, শব্দ দুটি হয়তো শুধু ঘটনাটির প্রচণ্ডতা বোঝায়। কারণ বড় ঘটনা এমনই: তাতে কিছু মানুষ উঁচু মর্যাদায় ওঠে, কিছু মানুষ নেমে যায়। আলূসী দেখান, রাজ্যের হাতবদল হলে আর ফিতনা দেখা দিলে চোখের সামনে কী ঘটে: সম্মানিত হয় অপদস্থ, অপদস্থ হয় সম্মানিত। মাআরিফুল কুরআন একই তুলনা টানে সরকার উল্টে যাওয়ার সঙ্গে: ক্ষমতাবান ও প্রতাপশালীরা নেমে যাবে, আর অবহেলিত ও পদদলিতরা উঁচুতে উঠবে। তিনটি তাফসীরের কোনোটিই কোনো রাজ্যের নাম নেয় না।"
+          },
+          {
+            "en": "Abu's-Su'ud and al-Alusi also ask about the order. Why is lowering said before raising? To make the terror stronger, both answer. The first thing a listener meets is the fall. Yet the verse does not stop there. One of its two words, we would add, carries fear and the other hope, and a reader who trembles at the first has every right to go on and read the second.",
+            "bn": "আবুস সুঊদ ও আলূসী ক্রমটা নিয়েও ভাবেন। তোলার আগে নামানোর কথা কেন? দুজনেরই জবাব, ভয়টা আরও জোরালো করতে। শ্রোতা প্রথমেই পায় পতনের কথা। কিন্তু আয়াত সেখানে থেমে যায় না। আমরা যোগ করব, দুটি শব্দের একটিতে ভয়, অন্যটিতে আশা। প্রথম শব্দে যে পাঠক কেঁপে ওঠেন, দ্বিতীয় শব্দটি পড়ার পুরো হক তাঁর আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In Whose Hand the Balance",
+          "bn": "পাল্লা কার হাতে"
+        },
+        "p": [
+          {
+            "en": "Can an event lower or raise anyone? Al-Qurtubi says the wording is a figure. The Arabs use these two verbs for place and for standing, for might and for disgrace, and they ascribe an act to the time or place in which it happens; the reflection on 34:33 tells more of that habit. The One who truly lowers and raises, he says, is Allah alone. Ibn 'Ashur agrees that it is a figure, since the Occurrence is the time when this comes to light.",
+            "bn": "কোনো ঘটনা কি কাউকে নামাতে বা তুলতে পারে? কুরতুবী বলেন, কথাটি রূপক। আরবরা এ দুটি ক্রিয়া ব্যবহার করে জায়গার জন্য, মর্যাদার জন্য, সম্মান আর অপমানের জন্যও। আর কাজ যে সময়ে বা জায়গায় ঘটে, তারা কাজটাকে তার সঙ্গেই জুড়ে দেয়। এ রীতির কথা আরও আছে ৩৪:৩৩ আয়াতের আলোচনায়। কুরতুবী বলেন, আসলে যিনি নামান ও তোলেন, তিনি একমাত্র আল্লাহ। ইবন আশূরও একে রূপক বলেন, কারণ সেই ঘটনা হলো এসব প্রকাশ পাওয়ার সময়।"
+          },
+          {
+            "en": "A general narration, not tied to this verse, uses the same two verbs of Allah. Sahih al-Bukhari (4684) has it: “Narrated Abu Huraira: Allah's Messenger (ﷺ) said, \"Allah said, 'Spend (O man), and I shall spend on you.\" He also said, \"Allah's Hand is full, and (its fullness) is not affected by the continuous spending night and day.\" He also said, \"Do you see what He has spent since He created the Heavens and the Earth? Nevertheless, what is in His Hand is not decreased, and His Throne was over the water; and in His Hand there is the balance (of justice) whereby He raises and lowers (people).”",
+            "bn": "সাধারণ একটি বর্ণনা আছে, এ আয়াতের সঙ্গে বাঁধা নয়, যেখানে আল্লাহর ব্যাপারে ঠিক এ দুটি ক্রিয়াই এসেছে। সহীহ বুখারীতে (৪৬৮৪) আবু হুরায়রা (রাঃ) থেকে বর্ণিত, আল্লাহর রাসূল ﷺ বলেছেন: “আল্লাহ আযযা ওয়া জাল্লা বলেছেন, খরচ করো, আমি তোমার জন্য খরচ করব।” তিনি আরও বলেছেন: “আল্লাহর হাত ভরা, রাত-দিনের অঝোর দানেও তাতে কমতি আসে না।” আরও বলেছেন: “তোমরা কি ভেবে দেখেছ, আসমান ও জমিন সৃষ্টির পর থেকে তিনি কত খরচ করেছেন? তবু তাঁর হাতে যা আছে তা কমেনি। তাঁর আরশ ছিল পানির উপর। আর তাঁর হাতেই মীযান, তিনি নামান ও তোলেন।” (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse, so setting the two side by side is our own step. The round brackets are the translator's. The Arabic ends simply, with lowering first as in our verse: in His Hand is the balance, He lowers and raises. We leave the words about His Hand and the balance as the text gives them. The spending they speak of is taken up at 5:64 and 34:39.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জোড়ে না, তাই দুটিকে পাশাপাশি রাখা আমাদের নিজের কাজ। ইংরেজি অনুবাদের বন্ধনীগুলো অনুবাদকের। আরবি শেষ হয় সাদাসিধেভাবে, আমাদের আয়াতের মতোই আগে নামানো: তাঁর হাতে মীযান, তিনি নামান ও তোলেন। তাঁর হাত ও মীযানের কথা আমরা সেভাবেই রাখছি, যেভাবে হাদীসে এসেছে। সেখানে যে দানের কথা, তা আছে ৫:৬৪ ও ৩৪:৩৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ranks That Stop Moving",
+          "bn": "যে মর্যাদা আর বদলায় না"
+        },
+        "p": [
+          {
+            "en": "In this life ranks keep moving; the hadith at 11:44 says that what is raised high in the world is brought down again. One early saying has the movement end on that Day. As-Suyuti passes it on from Ibn Abi Shayba, in the words of Zayd ibn Aslam: whoever is brought low that day never rises, and whoever is raised that day is never brought low. Ar-Razi's third explanation ties our two words to the denial in 56:2 and comes out close to this: no one has the power to raise the lowered or to lower the raised.",
+            "bn": "এ জীবনে মর্যাদা ওঠানামা করতেই থাকে। ১১:৪৪ আয়াতের আলোচনায় যে হাদীস আছে, তাতে বলা হয়েছে, দুনিয়ায় যা উঁচু হয় তা আবার নামিয়ে দেওয়া হয়। প্রথম যুগের একটি কথায় সেই দিন এ ওঠানামা শেষ। সুয়ূতী ইবন আবী শাইবার সূত্রে কথাটি আনেন যায়দ ইবন আসলামের ভাষায়: সেদিন যে নিচু হবে সে আর কখনো উঠবে না, আর সেদিন যে উঁচু হবে সে আর কখনো নামবে না। রাযীর তৃতীয় ব্যাখ্যা এ দুটি শব্দকে জোড়ে ৫৬:২ আয়াতের 'নেই' কথাটির সঙ্গে, আর পৌঁছায় এর কাছাকাছি: নিচুকে তোলার বা উঁচুকে নামানোর ক্ষমতা কারও নেই।"
+          },
+          {
+            "en": "So this needs saying plainly. The verse describes what that Day will do; it gives no names, and no commentary read here names a person among the lowered. It licenses nothing against any living person or community, and it is no tool for guessing where a neighbour, a ruler or a dead relative will stand. Falling ill is not this lowering, and winning praise is not this raising. While someone is alive, the verse still warns him and still invites him.",
+            "bn": "তাই কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলে সেই দিন কী করবে। কারও নাম বলে না, আর এখানে পড়া কোনো তাফসীরও যারা নামবে তাদের মধ্যে কোনো ব্যক্তির নাম নেয় না। জীবিত কোনো মানুষ বা সমাজের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। প্রতিবেশী, শাসক বা মৃত আত্মীয় কোথায় দাঁড়াবে, তা আন্দাজ করার হাতিয়ারও এটি নয়। অসুস্থ হওয়া এই নামা নয়, প্রশংসা কুড়ানোও এই ওঠা নয়। মানুষ যত দিন বেঁচে আছে, আয়াতটি তাকে সাবধানও করে, দাওয়াতও দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lowered by Choice, Today",
+          "bn": "আজ নিজের ইচ্ছায় নামা"
+        },
+        "p": [
+          {
+            "en": "At-Tantawi says what the verse is for. It makes the righteous want to do more good, so that their rank may be raised on that Day, and it frightens those who disobey with a bad end if they persist. His if matters: whoever stops and turns back has stepped out of that sentence. The root of khafida comes in three other verses, 15:88, 17:24 and 26:215, and each time it is a command to lower the wing, for the believers or for parents.",
+            "bn": "আয়াতটির উদ্দেশ্য কী, তানতাবী তা বলেন। এটি নেককারদের আরও ভালো কাজের আগ্রহ জাগায়, যাতে সেই দিন তাদের মর্যাদা উঁচু হয়। আর নাফরমানদের ভয় দেখায় মন্দ পরিণতির, যদি তারা নাফরমানি চালিয়ে যায়। এই 'যদি' কথাটি দামি। যে থেমে ফিরে আসে, সে ওই বাক্য থেকে বেরিয়ে গেছে। খাফিদাহ শব্দের ধাতু কুরআনে আছে আর তিনটি আয়াতে: ১৫:৮৮, ১৭:২৪ ও ২৬:২১৫। প্রতিবারই তা ডানা নামিয়ে দেওয়ার হুকুম, মুমিনদের জন্য অথবা মা-বাবার জন্য।"
+          },
+          {
+            "en": "Linking those verses to this one is our own step, for the sake of practice. One lowering will be done to people; another a person can choose today. Muslim's hadith (2588), quoted in the reflection on 42:40, promises that whoever humbles himself for Allah is raised by Him. So pick one place this week: a softer answer to a parent, an apology to someone who works for you, a seat given up without being noticed. And if you are the one nobody notices, or someone has shamed you, do not take people's measure as final. That comfort needs no one else's fall.",
+            "bn": "ওই আয়াতগুলোকে এ আয়াতের সঙ্গে জোড়া আমাদের নিজের কাজ, আমলের সুবিধার জন্য। এক নামা আছে যা মানুষের উপর ঘটবে, আরেক নামা মানুষ আজ নিজেই বেছে নিতে পারে। মুসলিমের হাদীস (২৫৮৮), যা ৪২:৪০ আয়াতের আলোচনায় উদ্ধৃত, ওয়াদা দেয়: যে আল্লাহর জন্য বিনয়ী হয়, আল্লাহ তাকে উঁচু করেন। এ সপ্তাহে তাই একটা জায়গা বেছে নিন। মা বা বাবাকে একটু নরম জবাব, আপনার অধীনে কাজ করা কারও কাছে ক্ষমা চাওয়া, কাউকে না জানিয়ে নিজের আসন ছেড়ে দেওয়া। আর আপনিই যদি সেই মানুষ হন যাঁকে কেউ খেয়াল করে না, বা যাঁকে কেউ অপমান করেছে, তাহলে মানুষের মাপকে শেষ কথা ধরবেন না। এ সান্ত্বনার জন্য অন্য কারও পতন লাগে না।"
+          }
+        ]
+      }
+    ]
+  },
   "56:4": {
     "sections": [
       {
