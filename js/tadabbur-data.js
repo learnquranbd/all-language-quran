@@ -83255,6 +83255,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Believe in Allah and hold fast to Him and to the light He sent, not to your own strength; His mercy, His bounty and the straight path are gifts He has promised.",
     "lessonBn": "আল্লাহর ওপর ঈমান আনুন, আর নিজের শক্তিকে নয়, তাঁকে ও তাঁর পাঠানো আলোকে আঁকড়ে ধরুন। তাঁর রহমত, তাঁর অনুগ্রহ আর সরল পথ তাঁরই ওয়াদা করা দান।"
+  },
+  "57:8": {
+    "reflectionEn": "Someone is calling you, and something holds you back. The verse asks what it is: what is the matter with you, that you do not believe in Allah? Then it puts two things in front of you. The Messenger ﷺ is calling you, and he is calling you to your own Lord. And it speaks of a covenant already taken, so this call is not the start of the story. If you believe, the question is still yours: what keeps me from believing more fully today? If a doubt is troubling you, give the question an honest answer. Say what the doubt is, take it to someone who knows, and keep listening. What would I say, if I were asked this tonight?",
+    "reflectionBn": "কেউ আপনাকে ডাকছেন, অথচ কিছু একটা আপনাকে আটকে রাখছে। সেটা কী, আয়াত তা-ই জানতে চায়: তোমাদের কী হলো যে তোমরা আল্লাহর উপর ঈমান আনছ না? তারপর দুটি কথা সামনে রাখে। রাসূল ﷺ আপনাকে ডাকছেন, আর ডাকছেন আপনার নিজের রবের দিকেই। আর আয়াত আগেই নেওয়া এক অঙ্গীকারের কথাও বলে, তাই এই ডাক গল্পের শুরু নয়। আপনি মুমিন হলেও প্রশ্নটা আপনার: আজ আরও পুরোপুরি ঈমান আনতে আমাকে কী আটকে রাখছে? আর মনে কোনো সংশয় থাকলে প্রশ্নটার সৎ জবাব দিন। সংশয়টা কী, মুখে বলুন। যিনি জানেন তাঁর কাছে নিয়ে যান, আর শুনতে থাকুন। আজ রাতে আমাকে এ কথা জিজ্ঞেস করা হলে আমি কী বলতাম?",
+    "pointsEn": [
+      "If I had to name one thing that keeps my faith from growing this year, what would it be?",
+      "Which call to my Lord do I hear every day and no longer really notice?",
+      "What did I once promise Allah, and which part of it is still waiting for me?",
+      "Is there a question about my faith that I have been hiding, and who could I honestly ask?",
+      "When someone near me is unsure, do I listen to their reason before I answer it?"
+    ],
+    "pointsBn": [
+      "এ বছর আমার ঈমান বাড়তে দিচ্ছে না, এমন একটা জিনিসের নাম বলতে হলে কোনটা বলব?",
+      "আমার রবের দিকে কোন ডাকটা রোজ শুনি, অথচ এখন আর খেয়ালই করি না?",
+      "আল্লাহকে একদিন কী কথা দিয়েছিলাম? তার কোন অংশটা এখনো আমার অপেক্ষায় আছে?",
+      "ঈমান নিয়ে এমন কোনো প্রশ্ন কি আমি লুকিয়ে রেখেছি? মন খুলে কাকে তা জিজ্ঞেস করতে পারি?",
+      "কাছের কেউ দ্বিধায় পড়লে আমি কি জবাব দেওয়ার আগে তার কারণটা শুনি?"
+    ],
+    "lessonEn": "Name what stands between you and a fuller faith, and answer the Messenger's call today, because he is calling you to your own Lord, and the verse speaks of a covenant already taken.",
+    "lessonBn": "পূর্ণ ঈমান আর আপনার মাঝখানে কী দাঁড়িয়ে আছে, তার নাম দিন। আর আজই রাসূল ﷺ-এর ডাকে সাড়া দিন। তিনি আপনাকে আপনার রবের দিকেই ডাকছেন, আর আয়াত আগেই নেওয়া এক অঙ্গীকারের কথা বলে।"
   }
 };
 

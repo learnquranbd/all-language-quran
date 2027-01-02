@@ -743,6 +743,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "57:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "What Stands in the Way?",
+          "bn": "পথে বাধাটা কোথায়?"
+        },
+        "p": [
+          {
+            "en": "Wa ma lakum la tu'minuna billahi wa r-rasulu yad'ukum li-tu'minu bi-rabbikum wa qad akhadha mithaqakum in kuntum mu'minin. What is the matter with you that you do not believe in Allah, when the Messenger is calling you to believe in your Lord and He has taken your covenant, if you are believers? 57:7 gave the command to believe. This verse asks what is in the way, and names two things on the other side: a call being heard now, and a covenant already taken. The verse describes those it first questioned. It licenses nothing against any living person or community, and lets nobody measure another's faith.",
+            "bn": "ওয়া মা লাকুম লা তু'মিনূনা বিল্লাহি ওয়ার রাসূলু ইয়াদ'ঊকুম লিতু'মিনূ বিরাব্বিকুম ওয়া কাদ আখাযা মীসাকাকুম ইন কুনতুম মু'মিনীন। তোমাদের কী হলো যে তোমরা আল্লাহর উপর ঈমান আনছ না, অথচ রাসূল তোমাদের ডাকছেন তোমাদের রবের উপর ঈমান আনতে, আর তিনি তোমাদের অঙ্গীকারও নিয়েছেন, যদি তোমরা মুমিন হও? ঈমান আনার হুকুম এসেছিল ৫৭:৭ আয়াতে। এ আয়াত জানতে চায় বাধাটা কোথায়। আর উল্টো দিকে রাখে দুটি জিনিস: এখন কানে আসা এক ডাক, আর আগেই নেওয়া এক অঙ্গীকার। আয়াত প্রথমে যাদের প্রশ্ন করেছিল, তাদেরই কথা বলে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না, অন্যের ঈমান মাপার অধিকারও কাউকে দেয় না।"
+          },
+          {
+            "en": "Al-Qurtubi calls the question a rebuke and words it again: what excuse have you for not believing, when every obstacle has been removed? Ibn Kathir asks what thing prevents you. Ibn 'Ashur hears wonder in it beside the rebuke. Ibn al-Jawzi calls it a question of disapproval and takes it somewhere else: what reward will you have in the next life if you do not believe?",
+            "bn": "কুরতুবী প্রশ্নটাকে বলেন তিরস্কার, আর নিজের ভাষায় আবার করেন: সব বাধা যখন সরিয়ে দেওয়া হয়েছে, তখন ঈমান না আনার কী অজুহাত তোমাদের আছে? ইবন কাসীর জিজ্ঞেস করেন, কোন জিনিস তোমাদের আটকাচ্ছে? ইবন আশূর তিরস্কারের পাশে বিস্ময়ও শোনেন। ইবনুল জাওযীও একে আপত্তির প্রশ্ন বলেন, তবে নিয়ে যান অন্য দিকে: আল্লাহর উপর ঈমান না আনলে আখিরাতে তোমাদের কী সওয়াব থাকবে?"
+          },
+          {
+            "en": "Abu as-Su'ud looks at what such a question denies. Here, he says, the lack of faith is a fact, and what is denied is that it has any cause behind it. He contrasts 36:22, where a man says, why should I not worship Him who created me? There the not worshipping is only supposed, so the denial covers the act as well as its cause.",
+            "bn": "এমন প্রশ্ন ঠিক কোন জিনিসটা অস্বীকার করে, আবুস সুঊদ তা খুঁটিয়ে দেখেন। তাঁর কথায়, এখানে ঈমান না আনাটা সত্যিই ঘটছে। অস্বীকার করা হচ্ছে যে এর পেছনে কোনো কারণ আছে। এর বিপরীতে তিনি রাখেন ৩৬:২২ আয়াত, যেখানে একজন মানুষ বলেন, যিনি আমাকে সৃষ্টি করেছেন আমি কেন তাঁর ইবাদত করব না? সেখানে ইবাদত না করাটা কেবল ধরে নেওয়া, তাই কারণের সঙ্গে কাজটাও অস্বীকার করা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unbelievers, or Those Who Believe?",
+          "bn": "প্রশ্নটা অবিশ্বাসীদের, নাকি মুমিনদের?"
+        },
+        "p": [
+          {
+            "en": "Who is being asked? At-Tabari's paraphrase speaks to people who do not affirm Allah's oneness. Ibn 'Ashur takes the same side and gives his grounds: a rebuke suits those who have not yet believed, the command in 57:7 most plainly asks for faith to come into being, and he holds the verse to be Makkan. Ma'arif al-Qur'an also takes it as said to non-believers.",
+            "bn": "প্রশ্নটা কাদের? তাবারীর ব্যাখ্যায় কথাটা সেই মানুষদের, যারা আল্লাহর একত্ব স্বীকার করে না। ইবন আশূরও এই দিকে, আর তিনি কারণগুলো বলেন। যারা এখনো ঈমান আনেনি, তিরস্কার তাদেরই মানায়। ৫৭:৭ আয়াতের হুকুমের সোজা অর্থ নতুন করে ঈমান আনা। আর আয়াতটিকে তিনি মাক্কী মনে করেন। মাআরিফুল কুরআনও একে অমুমিনদের প্রতি বলা কথা হিসেবে নেয়।"
+          },
+          {
+            "en": "Others hear believers being addressed. Ibn 'Atiyya reads 57:7 as an order to believers to stay firm, and relays from ad-Dahhak that it came down at the expedition of Tabuk. Abu Hayyan paraphrases our verse: how can you not stay firm in faith, when everything that calls you to it is present? Tantawi reads it in the same way. Al-Qurtubi also lists, under it is said, people, unnamed, who had believed and pledged and then turned back.",
+            "bn": "অন্যরা শোনেন, কথাটা মুমিনদের উদ্দেশে। ইবন আতিয়্যার কাছে ৫৭:৭ হলো মুমিনদের অটল থাকার হুকুম। দাহহাক থেকে তিনি এ কথাও আনেন যে আয়াতটি তাবুক অভিযানের সময় নাযিল হয়েছে। আমাদের আয়াতকে আবু হাইয়ান বলেন এভাবে: ঈমানের দিকে ডাকে এমন সবকিছু হাজির থাকতে তোমরা তাতে অটল থাকছ না কীভাবে? তানতাবীও একইভাবে পড়েন। 'বলা হয়েছে' বলে কুরতুবী আরেকটি মতও রাখেন: এরা সেই মানুষ, নাম বলা হয়নি, যারা ঈমান এনে অঙ্গীকার করার পর ফিরে গিয়েছিল।"
+          },
+          {
+            "en": "Al-Alusi quotes the author of al-Kashf for a wider view: the address is general, and rebukes whoever had not believed for that, and whoever had believed for not spending. Al-Alusi pictures a governor telling his town to call the adhan, teach, give to the poor and measure fairly, where each order goes to the one it fits. We leave the question open, and no commentary read here names any Companion as lacking faith.",
+            "bn": "আলূসী আল-কাশফের লেখকের একটা প্রশস্ত মত উদ্ধৃত করেন: কথাটা সবার জন্য। যে ঈমান আনেনি তার তিরস্কার সে কারণে, আর যে এনেছে তার তিরস্কার খরচ না করার কারণে। আলূসী ছবি আঁকেন এক শাসকের। তিনি শহরবাসীকে বলেন আযান দাও, পড়াও, গরিবকে দাও, মাপে ঠিক থাকো, আর প্রতিটি হুকুম যায় যার জন্য তা মানায় তার কাছে। প্রশ্নটা আমরা খোলাই রাখছি। এখানে পড়া কোনো তাফসীর কোনো সাহাবীর নাম করে বলেনি যে তাঁর ঈমান ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From a Generous People",
+          "bn": "দানশীল ঘরের মানুষ বলে ডাকা"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Atiyya hears honour inside the question. It prepares people for the call, he says, because they belong to these high ranks. When you want to move a man to give, you tell him: you come from generous people, so you ought to be generous. First you credit him with the character of those who do the deed, and then you ask him for it. Here the listeners have the Messenger of Allah ﷺ calling them, and Allah has taken their covenant. How, then, could they hold back from faith?",
+            "bn": "ইবন আতিয়্যা প্রশ্নটার ভেতরে সম্মানও শোনেন। তাঁর কথায়, এটি মানুষকে ডাকের জন্য তৈরি করে, কারণ তারা এই উঁচু মর্যাদারই লোক। কাউকে দানে উৎসাহ দিতে চাইলে আপনি বলেন: তুমি তো দানশীল ঘরের মানুষ, তোমার দান করাই মানায়। আগে তাকে ওই কাজের মানুষদের গুণে সাজান, তারপর কাজটা চান। এখানেও শ্রোতাদের ডাকছেন স্বয়ং আল্লাহর রাসূল ﷺ, আর তাদের অঙ্গীকার নিয়েছেন আল্লাহ। তাহলে ঈমান থেকে তারা হাত গুটিয়ে রাখে কীভাবে?"
+          },
+          {
+            "en": "Al-Biqa'i finds relief in the verb. La tu'minuna looks to the future, he says, so beside its warning it carries good news of pardon for what is past; he hears a question about renewing faith continually. In his summing up, the covenant of faith had been broken, yet Allah did not take people to task until He sent the messengers. Al-Qurtubi draws a related point from the words the Messenger is calling you: no ruling binds before the revealed law arrives.",
+            "bn": "বিকাঈ স্বস্তি খুঁজে পান ক্রিয়াটিতে। তাঁর মতে 'লা তু'মিনূনা' তাকিয়ে আছে সামনের দিকে। তাই সতর্কবাণীর পাশে এতে অতীত মাফ হওয়ার সুসংবাদও আছে। তিনি এখানে শোনেন বারবার ঈমান নতুন করার প্রশ্ন। তাঁর সারকথা: ঈমানের অঙ্গীকার মানুষ ভেঙেছিল, তবু রাসূলদের না পাঠানো পর্যন্ত আল্লাহ তাদের ধরেননি। 'রাসূল তোমাদের ডাকছেন' কথাটি থেকে কুরতুবীও কাছাকাছি একটা কথা বের করেন: শরীয়ত আসার আগে কোনো বিধান বর্তায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Calls Morning and Evening",
+          "bn": "সকাল-সন্ধ্যা যাঁর ডাক"
+        },
+        "p": [
+          {
+            "en": "Wa r-rasulu yad'ukum: while the Messenger is calling you. Ibn Kathir paraphrases: he is in your midst, calling you to this and making clear the proofs that what he brought is true. Ar-Razi explains the call as his reciting to them the Qur'an, full of plain evidence. Tantawi and al-Biqa'i both add the hours, morning and evening. As-Sa'di calls him the best of the messengers and the noblest of all who ever called to Allah, which is a reason to hurry to answer.",
+            "bn": "ওয়ার রাসূলু ইয়াদ'ঊকুম: অথচ রাসূল তোমাদের ডাকছেন। ইবন কাসীর বুঝিয়ে বলেন, তিনি তোমাদের মাঝেই আছেন, এর দিকে ডাকছেন, আর যা এনেছেন তা যে সত্য, তার প্রমাণ খুলে দিচ্ছেন। রাযীর ব্যাখ্যায় ডাকা মানে তাদের সামনে কুরআন তিলাওয়াত করা, যার ভেতরেই আছে পরিষ্কার দলিল। তানতাবী ও বিকাঈ দুজনেই সময়টা যোগ করেন: সকাল-সন্ধ্যা। সা'দী বলেন, তিনি রাসূলদের মধ্যে সেরা, আল্লাহর দিকে যত মানুষ ডেকেছেন তাঁদের মধ্যে সবচেয়ে সম্মানিত। তাই তাঁর ডাকে সাড়া দিতে তাড়াতাড়ি করা চাই।"
+          },
+          {
+            "en": "The question says billahi, in Allah; the call says bi-rabbikum, in your Lord. Al-Biqa'i stops at the second name: your Lord, who raised you well by placing you in the community of this noble Prophet ﷺ and honouring you through him. As-Sa'di finds a similar gentleness. Out of His kindness Allah did not stop at the call alone. He supported the Messenger with miracles, and pointed you to his truthfulness by clear signs. The next verse, 57:9, speaks of signs sent down.",
+            "bn": "প্রশ্নে আছে বিল্লাহি, আল্লাহর উপর। ডাকে আছে বিরাব্বিকুম, তোমাদের রবের উপর। বিকাঈ থামেন দ্বিতীয় নামটির কাছে: যিনি তোমাদের সুন্দরভাবে প্রতিপালন করেছেন, এই সম্মানিত নবী ﷺ-এর উম্মতে রেখে আর তাঁর মাধ্যমে মর্যাদা দিয়ে। সা'দীও এমন কোমলতা দেখেন। আল্লাহ দয়া করে শুধু ডাকেই থামেননি। রাসূলকে মুজিযা দিয়ে শক্তি জুগিয়েছেন, আর স্পষ্ট নিদর্শন দিয়ে তাঁর সত্যতা চিনিয়ে দিয়েছেন। নাযিল হওয়া নিদর্শনের কথা বলে পরের আয়াত, ৫৭:৯।"
+          },
+          {
+            "en": "Ibn Kathir brings a report under this verse, a talk between the Prophet ﷺ and his Companions about whose faith is the most wondrous, and Tantawi repeats it. Ibn Kathir says he related it by several routes in explaining al-Bukhari's Book of Faith; he does not say al-Bukhari recorded it, and gives no grading here. So nothing here rests on it. None of the commentaries read here ties a hadith it calls sound to this verse, or gives an occasion on which this verse came down.",
+            "bn": "ইবন কাসীর আয়াতটির নিচে একটি বর্ণনা আনেন: কার ঈমান সবচেয়ে বিস্ময়কর, তা নিয়ে নবী ﷺ ও সাহাবীদের কথাবার্তা। তানতাবী তাঁর কাছ থেকেই তা নেন। ইবন কাসীর জানান, বুখারীর কিতাবুল ঈমানের ব্যাখ্যায় তিনি এটি কয়েকটি সূত্রে এনেছেন। বুখারী নিজে এটি সংকলন করেছেন, এমন কথা তিনি বলেন না, এখানে কোনো মানও জানান না। তাই এ লেখায় এর উপর কিছু দাঁড় করানো হয়নি। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে সহীহ বলে কোনো হাদীস জুড়ে দেয়নি, এ আয়াত নাযিলের কোনো উপলক্ষও জানায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taken on a Forgotten Day?",
+          "bn": "ভুলে যাওয়া এক দিনের অঙ্গীকার?"
+        },
+        "p": [
+          {
+            "en": "Wa qad akhadha mithaqakum: and He has taken your covenant. Which covenant? Mujahid answers: when they were in the back of Adam (AS). At-Tabari relays this by his chain and names no other view. Al-Qurtubi and al-Baghawi give its content: that Allah is your Lord, and you have no god but Him. Ar-Razi lists 'Ata' and others with Mujahid, and Ibn 'Atiyya and Ibn al-Jawzi explain the verse this way themselves.",
+            "bn": "ওয়া কাদ আখাযা মীসাকাকুম: আর তিনি তোমাদের অঙ্গীকার নিয়েছেন। কোন অঙ্গীকার? মুজাহিদের জবাব: যখন তারা ছিল আদম (আঃ)-এর পিঠে। তাবারী নিজের সনদে এটি আনেন, অন্য কোনো মতের নাম নেন না। কুরতুবী ও বাগাভী জানান অঙ্গীকারে কী ছিল: আল্লাহই তোমাদের রব, তিনি ছাড়া তোমাদের কোনো ইলাহ নেই। রাযী মুজাহিদের সঙ্গে আতা ও আরও কয়েকজনের নাম লেখেন। ইবন আতিয়্যা ও ইবনুল জাওযী নিজেরাও আয়াতটি এভাবেই ব্যাখ্যা করেন।"
+          },
+          {
+            "en": "Ar-Razi finds this weak here. The covenant is mentioned so that no excuse remains, yet people know of that day only through the Messenger's word, so it cannot be their reason for first accepting him. Ibn al-Munayyir, whom al-Alusi quotes, defends it in reply to az-Zamakhshari: take it literally, as the covenant of that day, since what reason allows and revelation reports must be believed. The reflection on 7:172 tells of that day, and has al-Baghawi's answer on our not remembering it.",
+            "bn": "রাযীর কাছে এখানে এ মত দুর্বল। অঙ্গীকারের কথা তোলা হয়েছে যাতে কোনো অজুহাত না থাকে। অথচ সেই দিনের খবর মানুষ জানে কেবল রাসূলের কথা থেকে। তাহলে তাঁকে প্রথম মেনে নেওয়ার কারণ এটি হয় কীভাবে? আলূসীর উদ্ধৃতিতে ইবনুল মুনায়্যির যামাখশারীর জবাবে মতটির পক্ষে দাঁড়ান: অঙ্গীকার বলতে আক্ষরিক অর্থে সেই দিনেরটাই ধরুন। বিবেক যা সম্ভব বলে আর ওহী যার খবর দেয়, তা মানতেই হয়। সেই দিনের কথা আছে ৭:১৭২ আয়াতের আলোচনায়। আমাদের যে তা মনে নেই, সে প্রশ্নে বাগাভীর জবাবও সেখানে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Written in Reason, or Spoken Aloud",
+          "bn": "বিবেকে লেখা, নাকি মুখে বলা"
+        },
+        "p": [
+          {
+            "en": "A second reading places the covenant inside us: Allah gave you minds and set up proofs that call you to follow the Messenger. Al-Qurtubi records it under it is said, as does al-Baghawi, who names only the proofs; az-Zamakhshari, al-Baydawi and Abu as-Su'ud adopt it. Such proofs bind more firmly than an oath, ar-Razi explains, hence the name. For him the verse joins what is heard, the Messenger's call, to what reason can see.",
+            "bn": "আরেকটি মত অঙ্গীকারটিকে রাখে আমাদের ভেতরে: আল্লাহ তোমাদের বিবেক দিয়েছেন, আর এমন দলিল দাঁড় করিয়েছেন যা রাসূলের অনুসরণে ডাকে। কুরতুবী একে আনেন 'বলা হয়েছে' বলে। বাগাভীও তা-ই করেন, তবে তিনি শুধু দলিলের কথা বলেন। যামাখশারী, বায়যাবী ও আবুস সুঊদ এটিই গ্রহণ করেন। রাযী বুঝিয়ে বলেন, এমন দলিল কসমের চেয়েও শক্ত করে বাঁধে, তাই এর নাম অঙ্গীকার। তাঁর মতে আয়াত দুটিকে মেলায়: কানে শোনা রাসূলের ডাক, আর বিবেক নিজেই যা দেখতে পায়।"
+          },
+          {
+            "en": "Ibn Kathir reads a promise made aloud. He cites 5:7, when you said, we hear and we obey, and explains it as the pledge given to the Messenger ﷺ. He then mentions at-Tabari's view and ends, Allah knows best. The reflection on 5:7 stays with that pledge, and 64:16's shows the limit of ability the Prophet ﷺ added to it. Ma'arif al-Qur'an allows either 7:172 or 3:81, the pledge of earlier prophets and their followers to believe in Muhammad ﷺ and support him.",
+            "bn": "ইবন কাসীর পড়েন মুখে দেওয়া কথা হিসেবে। তিনি আনেন ৫:৭ আয়াত, যখন তোমরা বলেছিলে শুনলাম ও মানলাম, আর এর অর্থ করেন রাসূল ﷺ-এর হাতে বাইআত। এরপর তাবারীর মত উল্লেখ করে শেষ করেন: আল্লাহই ভালো জানেন। ৫:৭ আয়াতের আলোচনা সেই বাইআত নিয়েই। আর নবী ﷺ তাতে সামর্থ্যের যে সীমা যোগ করতেন, তা আছে ৬৪:১৬ আয়াতের আলোচনায়। মাআরিফুল কুরআন দুটো সম্ভাবনা রাখে: ৭:১৭২, অথবা ৩:৮১, যেখানে আগের নবীগণ ও তাঁদের অনুসারীদের কাছ থেকে মুহাম্মাদ ﷺ-এর উপর ঈমান আনা ও তাঁকে সাহায্য করার অঙ্গীকার নেওয়া হয়েছে।"
+          },
+          {
+            "en": "Some join what others separate. Ibn 'Ashur speaks of faith placed in human nature, as if a covenant had been taken from each person, and says the verse points to 7:172. Al-Biqa'i counts reason and proofs together with the day of Adam's (AS) offspring. This reflection decides nothing between them. Al-Alusi notes that the call is in the present tense and the taking in the past. So on any of these readings, as we see it, the caller reminds people of something already theirs.",
+            "bn": "অন্যরা যা আলাদা করেন, কেউ কেউ তা মিলিয়ে দেন। ইবন আশূর বলেন মানুষের স্বভাবে রাখা ঈমানের কথা, যেন প্রত্যেকের কাছ থেকেই অঙ্গীকার নেওয়া হয়েছে। তাঁর মতে আয়াতটি ৭:১৭২-এর দিকে ইশারা করে। বিকাঈ বিবেক ও দলিলের সঙ্গে আদম (আঃ)-এর বংশধরদের সেই দিনটিকেও গোনেন। এ লেখা কোনোটিকে বেছে নিচ্ছে না। আলূসী লক্ষ করেন, ডাকার ক্রিয়া বর্তমান কালে, নেওয়ার ক্রিয়া অতীতে। আমাদের চোখে তাই যে মতই ধরা হোক, যিনি ডাকছেন তিনি মানুষকে এমন কিছুই মনে করিয়ে দিচ্ছেন যা আগে থেকেই তাদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Took, or It Was Taken",
+          "bn": "তিনি নিয়েছেন, নাকি নেওয়া হয়েছে"
+        },
+        "p": [
+          {
+            "en": "Abu 'Amr read wa qad ukhidha mithaqukum, your covenant has been taken, naming no one. The other readers have wa qad akhadha mithaqakum, He has taken your covenant. At-Tabari holds the two close in meaning and whoever recites either to be right, though he prefers the second because more recite it. In both, Ibn 'Atiyya says, the One who takes is Allah; but he finds the unnamed form sterner, as do as you were told is stronger than do as I told you.",
+            "bn": "আবু আমর পড়েছেন 'ওয়া কাদ উখিযা মীসাকুকুম', তোমাদের অঙ্গীকার নেওয়া হয়েছে। কে নিয়েছেন, তা বলা নেই। অন্য কারীরা পড়েন 'ওয়া কাদ আখাযা মীসাকাকুম', তিনি তোমাদের অঙ্গীকার নিয়েছেন। তাবারীর মতে দুটির অর্থ কাছাকাছি, যে যেটিই পড়ুক সে সঠিক। তবে তাঁর বেশি পছন্দ দ্বিতীয়টি, কারণ বেশি মানুষ তা পড়েন। ইবন আতিয়্যা বলেন, দুই কিরাআতেই অঙ্গীকার নিয়েছেন একমাত্র আল্লাহ। তবে নাম না নেওয়া রূপটি তাঁর কানে বেশি কড়া, যেমন 'আমি যা বলেছি করো'-র চেয়ে 'তোমাকে যা বলা হয়েছে করো' বেশি জোরালো।"
+          },
+          {
+            "en": "Al-Biqa'i hears something else in the unnamed form. It turns the listener towards the covenant itself, whoever took it, because noble people count any breach of trust as grave. How much more, he adds, when the One who took it is the greatest King; and that is what the other reading says openly. As we hear them, the first form weighs the promise itself, and the second weighs the One it was made to.",
+            "bn": "নাম না নেওয়া রূপটিতে বিকাঈ শোনেন অন্য কিছু। যে-ই নিয়ে থাকুন, শ্রোতার চোখ যায় খোদ অঙ্গীকারের দিকে, কারণ সম্মানিত মানুষের কাছে যেকোনো বিশ্বাসভঙ্গই গুরুতর। তাহলে নিয়েছেন যখন একমাত্র সেই সবচেয়ে মহান বাদশাহ, তখন ব্যাপারটা কত বড়? অন্য কিরাআতে ঠিক এ কথাই খোলাখুলি আছে। আমাদের কানে প্রথম রূপটি কথা দেওয়ার ওজন বোঝায়, আর দ্বিতীয়টি বোঝায় যাঁকে কথা দেওয়া হয়েছে তাঁর মহিমা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Hangs on the If?",
+          "bn": "'যদি' কথাটা কিসের শর্ত?"
+        },
+        "p": [
+          {
+            "en": "In kuntum mu'minin: if you are believers. Why say this to people just asked why they do not believe? At-Tabari hears timing: if you mean to believe in Allah some day, then now is the fittest of times, with proofs coming in succession. Al-Baghawi says nearly the same. Ibn 'Atiyya, who reports it a little differently, objects that the wording does not say this. His own reading: you hold noble ranks, if you keep on with what you began.",
+            "bn": "ইন কুনতুম মু'মিনীন: যদি তোমরা মুমিন হও। যাদের এইমাত্র জিজ্ঞেস করা হলো কেন ঈমান আনছ না, তাদের এ কথা বলা কেন? তাবারী শোনেন সময়ের কথা: কোনো দিন যদি আল্লাহর উপর ঈমান আনতেই চাও, তবে এখনই সবচেয়ে উপযুক্ত সময়, কারণ একের পর এক প্রমাণ আসছে। বাগাভীও প্রায় তা-ই বলেন। ইবন আতিয়্যা কথাটা একটু অন্যভাবে এনে আপত্তি করেন, আয়াতের শব্দে এমন কিছু নেই। তাঁর নিজের ব্যাখ্যা: যা শুরু করেছ তাতে টিকে থাকলে তোমরা সম্মানিত মর্যাদায় আছ।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an answers from what the listeners claimed. They said they believed in God, and in 39:3 explained their idols as a way nearer to Him; so if that claim is true, let them believe rightly, and in His Messenger ﷺ too. Az-Zamakhshari: if anything could bring you to believe, nothing goes beyond this. Al-Qurtubi lists several senses, among them since you are believers.",
+            "bn": "মাআরিফুল কুরআন জবাব দেয় শ্রোতাদের দাবি থেকেই। তারা বলত, আল্লাহকে মানি। ৩৯:৩ আয়াতে মূর্তির ব্যাখ্যাও দিত তাঁর কাছে যাওয়ার উপায় বলে। দাবিটা সত্যি হলে তারা ঠিকভাবে ঈমান আনুক, তাঁর রাসূল ﷺ-এর উপরও। যামাখশারী বলেন, কোনো কিছু যদি তোমাদের ঈমানের দিকে আনতে পারে, তবে এর চেয়ে বড় কারণ আর নেই। কুরতুবী কয়েকটি অর্থ রাখেন, তার মধ্যে আছে 'যেহেতু তোমরা মুমিন'।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Question Said Back",
+          "bn": "প্রশ্নটাই যখন জবাব হয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "The Qur'an lets us hear answers too; the pairing is ours. In 5:84 listeners whose eyes had filled with tears say, wa ma lana la nu'minu billah, why should we not believe in Allah and in the truth that has come to us? It is almost our verse, with you turned into we. By Abu as-Su'ud's distinction, we would say, their not believing is only supposed, and the question has become a yes. In 3:193, whose reflection asks who the caller is, others say: we heard a caller calling to faith, believe in your Lord, so we believed.",
+            "bn": "কুরআন মানুষের জবাবও শোনায়। আয়াতগুলো পাশাপাশি রাখাটা এ লেখার নিজের। ৫:৮৪ আয়াতে চোখ ভিজে যাওয়া শ্রোতারা বলেন, ওয়া মা লানা লা নু'মিনু বিল্লাহ, আমাদের কী হলো যে আমরা আল্লাহর উপর আর আমাদের কাছে আসা সত্যের উপর ঈমান আনব না? এ যেন আমাদের আয়াতটিই, শুধু 'তোমাদের' হয়ে গেছে 'আমাদের'। আবুস সুঊদের পার্থক্যটা ধরে আমরা বলব, তাঁদের ঈমান না আনাটা কেবল ধরে নেওয়া, প্রশ্নটাই হয়ে গেছে হ্যাঁ। ৩:১৯৩ আয়াতে অন্যরা বলেন: আমরা একজন আহ্বানকারীকে ঈমানের দিকে ডাকতে শুনেছি, তোমাদের রবের উপর ঈমান আনো, তাই আমরা ঈমান এনেছি। সেই আহ্বানকারী কে, তা আছে ওই আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Someone may read this verse with a doubt they did not choose, and may say so without shame. Several commentators rest its question on proofs made clear; to us, that leaves room to ask for them. Put the doubt in one plain sentence, take it to someone kind who knows, and keep reading and praying meanwhile. If it is only a passing thought, too grave to say aloud, the reflection on 7:200 tells how Companions troubled by such thoughts were reassured. Whoever believes can ask it too: what stands in my way today, a habit, a fear, other people's opinion? Al-Biqa'i heard here a faith renewed again and again.",
+            "bn": "কেউ হয়তো এ আয়াত পড়ছেন এমন এক সংশয় নিয়ে, যা তিনি নিজে বেছে নেননি। সে কথা বলতে লজ্জার কিছু নেই। কয়েকজন তাফসীরকার প্রশ্নটিকে দাঁড় করান স্পষ্ট করে দেওয়া প্রমাণের উপর। আমাদের কাছে তার মানে, প্রমাণ জানতে চাওয়ার জায়গা আছে। সংশয়টা একটা সোজা বাক্যে লিখুন, জানেন এমন কোনো দরদি মানুষের কাছে নিয়ে যান, আর ততদিন পড়া ও নামায চালিয়ে যান। আর যদি তা কেবল মনে ভেসে আসা এমন এক ভাবনা হয়, যা মুখে আনাও ভারী লাগে, তবে ৭:২০০ আয়াতের আলোচনা দেখুন। এমন ভাবনায় অস্থির সাহাবীরা কীভাবে আশ্বাস পেয়েছিলেন, তা সেখানে আছে। যিনি মুমিন, তিনিও নিজেকে জিজ্ঞেস করতে পারেন: আজ আমার পথে কী দাঁড়িয়ে আছে, কোনো অভ্যাস, কোনো ভয়, নাকি মানুষের কথা? বিকাঈ এখানে শুনেছিলেন বারবার নতুন করা ঈমানের কথা।"
+          }
+        ]
+      }
+    ]
+  },
   "57:9": {
     "sections": [
       {
