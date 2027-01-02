@@ -83575,6 +83575,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask Allah to cleanse you, let hard days loosen what should go, and never tell a person in pain that it proves a sin.",
     "lessonBn": "আল্লাহর কাছে পরিশুদ্ধি চান, যা যাওয়ার তা কঠিন দিনে ছেড়ে দিন, আর কষ্টে থাকা কাউকে কখনো বলবেন না যে এ কষ্ট তার গুনাহের প্রমাণ।"
+  },
+  "18:30": {
+    "reflectionEn": "A few words earlier there was a fire with walls. Now the same voice turns to those who believe and do good, and the first thing promised is not a garden. The garden comes in the next verse. First comes an assurance: We do not let the reward of anyone who did a deed well be lost. Much of what I do well leaves no trace that I can see. The meal is eaten, the message goes unanswered, the help is forgotten by the one I helped. This verse does not say people will remember. It says He does not lose it. So the question moves from who noticed to whether I did it well, and for Him. What would I do differently today if I believed that?",
+    "reflectionBn": "একটু আগেই ছিল দেয়ালঘেরা আগুনের কথা। এবার কথা ঘুরে এল তাদের দিকে, যারা ঈমান আনে আর ভালো কাজ করে। তাদের জন্য প্রথম যে ওয়াদা, তা বাগানের নয়। বাগান আসবে পরের আয়াতে। আগে আসে একটা আশ্বাস: যে সুন্দরভাবে আমল করেছে, তার প্রতিদান আমি নষ্ট হতে দিই না। আমি যত্ন করে যা করি, তার অনেকটারই কোনো চিহ্ন আমার চোখে পড়ে না। রান্না খাওয়া হয়ে যায়, বার্তার জবাব আসে না, যাকে সাহায্য করলাম সে-ও ভুলে যায়। মানুষ মনে রাখবে, এ আয়াত সে কথা বলে না। বলে, আল্লাহ তা হারাতে দেন না। তাই কে দেখল, প্রশ্নটা আর সেখানে থাকে না। প্রশ্ন হলো, কাজটা কি সুন্দর করে করলাম, আর তাঁর জন্য করলাম? এ কথা সত্যি সত্যি বিশ্বাস করলে আজ আমি কোন কাজটা অন্যভাবে করতাম?",
+    "pointsEn": [
+      "Which good thing have I quietly stopped doing because nobody seemed to notice it?",
+      "When I say I did my best, do I mean I did a lot, or that I did it well and for Allah?",
+      "Is there a kindness of mine that came to nothing, as far as I can see, and can I leave its reward with Him?",
+      "Whose unseen work do I lean on every day, and when did I last thank them or give them what I owe?",
+      "What one small task today could I do as carefully as if it were certain to be kept?"
+    ],
+    "pointsBn": [
+      "কোন ভালো কাজটা আমি চুপচাপ ছেড়ে দিয়েছি, শুধু কেউ খেয়াল করছে না বলে?",
+      "যখন বলি সাধ্যমতো করেছি, তখন কি বোঝাই অনেক করেছি, নাকি সুন্দর করে আর আল্লাহর জন্য করেছি?",
+      "আমার কোনো উপকার কি আমার চোখে বৃথা গেছে? তার প্রতিদানটা কি আল্লাহর কাছে ছেড়ে দিতে পারি?",
+      "কার চোখের আড়ালের পরিশ্রমের উপর আমি রোজ ভর করে থাকি? শেষ কবে তাকে ধন্যবাদ দিয়েছি, বা তার পাওনা মিটিয়েছি?",
+      "আজ কোন ছোট কাজটা আমি এমন যত্নে করতে পারি, যেন জানিই যে তা জমা থাকবে?"
+    ],
+    "lessonEn": "Do the good in front of you well and for Allah, even unseen. People may forget it, or it may seem to fail, but He does not let its reward be lost.",
+    "lessonBn": "সামনের ভালো কাজটুকু আল্লাহর জন্য সুন্দর করে করুন, কেউ না দেখলেও। মানুষ ভুলে যেতে পারে, মনে হতে পারে সব বৃথা গেল, কিন্তু আল্লাহ তার প্রতিদান নষ্ট হতে দেন না।"
   }
 };
 

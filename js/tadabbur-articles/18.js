@@ -3771,6 +3771,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:30": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Assurance Before the Garden",
+          "bn": "বাগানের আগে একটি আশ্বাস"
+        },
+        "p": [
+          {
+            "en": "Inna alladhina amanu wa 'amilu as-salihati inna la nudi'u ajra man ahsana 'amala: indeed, those who believe and do righteous deeds, indeed We do not let the reward of anyone who did a deed well be lost. The Arabic has 12 words. Just before them, 18:29 described a fire with walls. Just after them, 18:31 describes gardens, rivers and green silk. This verse stands between the two pictures and paints neither. All it gives is an assurance.",
+            "bn": "ইন্নাল্লাযীনা আমানূ ওয়া আমিলুস সালিহাতি ইন্না লা নুদীউ আজরা মান আহসানা আমালা: নিশ্চয়ই যারা ঈমান এনেছে ও নেক আমল করেছে, যে সুন্দরভাবে আমল করেছে তার প্রতিদান আমি নষ্ট হতে দিই না। আরবিতে শব্দ ১২টি। এর ঠিক আগে ১৮:২৯ আয়াতে ছিল দেয়ালঘেরা আগুন। ঠিক পরে ১৮:৩১ আয়াতে আছে বাগান, নদী আর সবুজ রেশম। মাঝখানের এই আয়াতে দুই ছবির কোনোটাই নেই। আছে শুধু একটা আশ্বাস।"
+          },
+          {
+            "en": "Why does it come at this point? Ibn Kathir says that Allah mentioned the state of the wretched and followed it with the blessed. Ibn 'Ashur thinks about who is listening. When the believers hear what has been prepared for the idolaters, he writes, their souls long to know what has been prepared for those who believed. So they are told that their work is watched over with their Lord. He adds that this is the Qur'an's custom: a promise follows a threat, and hope follows fear.",
+            "bn": "কথাটা ঠিক এখানে এল কেন? ইবন কাসীর বলেন, আল্লাহ হতভাগাদের অবস্থা বলার পরেই সৌভাগ্যবানদের কথা এনেছেন। ইবন আশূর ভাবেন শ্রোতাদের কথা। মুশরিকদের জন্য কী তৈরি রাখা হয়েছে, তা শুনে মুমিনদের মন জানতে চায়, যারা ঈমান এনেছে তাদের জন্য কী আছে। তাই তাদের জানিয়ে দেওয়া হলো, তাদের আমল রবের কাছে হেফাযতে আছে। তিনি আরও বলেন, এটাই কুরআনের রীতি: সতর্কবাণীর পরে আসে ওয়াদা, ভয়ের পরে আশা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Small And",
+          "bn": "মাঝখানের ছোট্ট একটা 'আর'"
+        },
+        "p": [
+          {
+            "en": "The people promised something are described in two halves: they believed, and they did righteous deeds. At-Tabari fills this in as those who held Allah and His Messenger to be true, acted in obedience to Allah, and kept to His command and prohibition. As-Sa'di says they joined the two together. By faith he means faith in Allah, His angels, His books, His messengers, the Last Day and the decree, its good and its bad. By deeds he means the obligatory and also the recommended.",
+            "bn": "যাদের জন্য ওয়াদা, তাদের পরিচয় দুই ভাগে: তারা ঈমান এনেছে, আর নেক আমল করেছে। তাবারীর ব্যাখ্যায় তারা এমন মানুষ, যারা আল্লাহ ও তাঁর রাসূলকে সত্য বলে মেনেছে, আল্লাহর আনুগত্যে আমল করেছে, আর তাঁর আদেশ-নিষেধের সীমায় থেকেছে। সা'দী বলেন, তারা দুটোকে একসঙ্গে জুড়েছে। ঈমান বলতে তিনি বোঝান আল্লাহ, তাঁর ফেরেশতা, কিতাব, রাসূল, শেষ দিন আর তাকদীরের ভালো-মন্দে ঈমান। আমল বলতে বোঝান ফরয-ওয়াজিব কাজ, সেই সঙ্গে মুস্তাহাব কাজও।"
+          },
+          {
+            "en": "Two commentators stop at the 'and' between the halves. Ar-Razi reasons that joining two things implies they differ, so the righteous deed is something other than the faith. Al-Biqa'i looks at how they hold together: faith is yielding to the commands, so the verse joins to it what makes that yielding real. One sees two things, the other sees one proving the other. Our own way of putting it is that neither half is offered here as a substitute for the other.",
+            "bn": "দুই ভাগের মাঝখানে যে 'আর', দুজন মুফাসসির সেখানে একটু থামেন। রাযীর যুক্তি, দুটো জিনিসকে 'আর' দিয়ে জুড়লে বোঝা যায় তারা আলাদা, তাই নেক আমল ঈমান থেকে ভিন্ন কিছু। বিকাঈ দেখেন দুটো কীভাবে জোড়া লেগে থাকে। ঈমান মানে আদেশের সামনে নত হওয়া, তাই সেই নত হওয়াকে যা সত্যি করে তোলে, আয়াত তা-ই পাশে জুড়ে দিয়েছে। একজন দেখেন দুটো জিনিস, আরেকজন দেখেন একটা দিয়ে অন্যটার প্রমাণ। আমাদের নিজেদের ভাষায় বললে, এখানে এক ভাগকে অন্য ভাগের বদলি হিসেবে রাখা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Makes a Deed Well Done",
+          "bn": "আমল সুন্দর হয় কিসে"
+        },
+        "p": [
+          {
+            "en": "Then the wording shifts. The reward that will not be lost belongs to man ahsana 'amala, whoever did a deed well. At-Tabari explains it as whoever obeyed Allah and followed His command and prohibition. As-Sa'di gives ihsan in a deed two parts: the servant wants the deed for Allah's face, and in doing it he follows Allah's law. Neither of them mentions how large the deed is, or whether anyone else knew of it.",
+            "bn": "এরপর কথার ধরন একটু বদলায়। যার প্রতিদান নষ্ট হবে না, সে হলো মান আহসানা আমালা, যে সুন্দরভাবে আমল করেছে। তাবারীর ব্যাখ্যায় সে এমন মানুষ, যে আল্লাহর কথা মেনেছে আর তাঁর আদেশ-নিষেধ অনুসরণ করেছে। সা'দীর কাছে আমলের ইহসানের দুটো অংশ: বান্দা কাজটা চায় আল্লাহর সন্তুষ্টির জন্য, আর কাজটা করতে গিয়ে সে আল্লাহর শরীয়ত মেনে চলে। কাজটা কত বড়, কিংবা আর কেউ তা জানল কি না, সে কথা দুজনের কেউই তোলেননি।"
+          },
+          {
+            "en": "Do only some believers do well, then, and the others get left out? Al-Alusi takes up the worry. The words may describe all those just named, he says. If they do mark out some, there is no harm in it, because ihsan is then an added sincerity, as in the hadith of ihsan: that you worship Allah as though you see Him. That is part of the answer given to Jibril (AS), al-Bukhari 50, whose wording is in the reflection on 31:22. Al-Alusi admits this leaves open the case of the rest. Al-Baydawi says only those who believe and do righteous deeds are truly called doers of a good deed.",
+            "bn": "তাহলে কি কিছু মুমিন সুন্দরভাবে আমল করে, আর বাকিরা বাদ পড়ে যায়? প্রশ্নটা আলূসী তোলেন। তিনি বলেন, হতে পারে কথাটা আগে যাদের নাম নেওয়া হয়েছে তাদের সবারই বর্ণনা। আর যদি কয়েকজনকেই আলাদা করা হয়, তাতেও ক্ষতি নেই। তখন ইহসান মানে বাড়তি ইখলাস, ইহসানের হাদীসে যা এসেছে: এমনভাবে আল্লাহর ইবাদত করা, যেন ইবাদতকারী তাঁকে দেখছে। জিবরীল (আঃ)-কে দেওয়া উত্তরের অংশ এটি, বুখারী ৫০, এর ভাষ্য আছে ৩১:২২ আয়াতের আলোচনায়। আলূসী মেনে নেন, এভাবে ধরলে বাকিদের প্রশ্নটা খোলা থেকে যায়। বায়যাবী বলেন, যারা ঈমান এনেছে ও নেক আমল করেছে, সত্যিকার অর্থে শুধু তাদেরই সুন্দর আমলকারী বলা চলে।"
+          },
+          {
+            "en": "An observation of this article's own. By our count the pair of words from this root and 'amala comes in three other verses, 11:7, 18:7 and 67:2, and each time it is a test: which of you, or which of them, is best in deed. The reflection on 18:7 follows that test. Here the pair returns without a question. A reader of this surah is told near its opening that the quality of a deed is being tried, and is told here that the quality will not be lost.",
+            "bn": "এবার এ লেখার নিজের একটা পর্যবেক্ষণ। আমাদের গণনায় এই ধাতুর শব্দ আর 'আমালা' পাশাপাশি এসেছে আরও তিনটি আয়াতে: ১১:৭, ১৮:৭ ও ৬৭:২। প্রতিবারই সেটা পরীক্ষা: তোমাদের মধ্যে, বা তাদের মধ্যে, আমলে কে সবচেয়ে উত্তম। সেই পরীক্ষার কথা আছে ১৮:৭ আয়াতের আলোচনায়। এখানে জোড়াটা ফিরে এসেছে, কিন্তু প্রশ্ন ছাড়া। এ সূরার পাঠক শুরুর দিকেই জেনেছে, আমল কতটা সুন্দর তার যাচাই চলছে। এখানে এসে জানল, সেই সৌন্দর্য হারাবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Losing It Would Mean",
+          "bn": "নষ্ট হওয়া মানে কী"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Ashur stays with the verb. To lose a thing, in the literal sense, is for it to perish from the place where it was expected to be. By extension the word is used of something that is still there but brings no benefit, as if it had gone. And it is used of being kept from a thing, because whoever is kept from it has as little hope of it as of something lost. That last sense is what he hears in this verse: We do not deprive whoever did a deed well of its reward.",
+            "bn": "ইবন আশূর ক্রিয়াটির উপর থামেন। আসল অর্থে কোনো জিনিস হারানো মানে, যেখানে তা পাওয়ার কথা সেখান থেকে তা নষ্ট হয়ে যাওয়া। সেখান থেকে অর্থটা ছড়ায়। জিনিসটা আছে, কিন্তু কোনো কাজে আসছে না, তখনো বলা হয় হারিয়ে গেছে। আবার কাউকে কিছু থেকে বঞ্চিত রাখা হলেও শব্দটা চলে, কারণ হারানো জিনিসের মতোই তার আর সেটা পাওয়ার আশা থাকে না। এ আয়াতে তিনি শেষের অর্থটাই শোনেন: যে সুন্দরভাবে আমল করেছে, তার আমলের প্রতিদান থেকে আমি তাকে বঞ্চিত করি না।"
+          },
+          {
+            "en": "The others are brief, and each adds something. As-Samarqandi: We do not cancel his reward in the Hereafter. Ibn al-Jawzi passes on the commentators' meaning: We do not leave his deeds to go to waste but repay him for them. Al-Muyassar says the reward is not made less either. As-Sa'di says that Allah loses neither this deed nor any part of it, but keeps it for those who did it. Al-Biqa'i hears in the 'We' a greatness that allows no loss in any way at all.",
+            "bn": "অন্যরা অল্প কথা বলেন, তবে প্রত্যেকেই কিছু যোগ করেন। সামারকান্দী: আখিরাতে তার সওয়াব আমি বাতিল করি না। ইবনুল জাওযী মুফাসসিরদের দেওয়া অর্থটা জানান: তার আমল আমি বৃথা যেতে দিই না, তার বিনিময় দিই। মুয়াসসার বলে, প্রতিদান কমিয়েও দেওয়া হয় না। সা'দী বলেন, আল্লাহ এই আমল নষ্ট করেন না, এর কোনো অংশও না, বরং আমলকারীদের জন্য তা সংরক্ষণ করেন। আর বিকাঈ 'আমি' শব্দে শোনেন এমন এক মহত্ত্ব, যেখানে কোনোভাবেই কিছু হারানোর অবকাশ নেই।"
+          },
+          {
+            "en": "The same promise closes other verses, and the reflection on 11:115 gathers several. What follows is our own comparison. There the people are named by what they are: the believers in 3:171, the reformers in 7:170, the doers of good in 12:90. Here they are named by what they did, and the word for the deed, 'amalan, is left indefinite. Al-Alusi records an objection that such a word points to something small, and answers that it need not. Either way, the verse sets no minimum size.",
+            "bn": "একই ওয়াদা আরও কয়েকটি আয়াতের শেষে আছে, ১১:১১৫ আয়াতের আলোচনায় তার কয়েকটি একসঙ্গে পাওয়া যাবে। এরপরের তুলনাটা আমাদের নিজেদের। সেসব জায়গায় মানুষগুলোর নাম এসেছে তাদের গুণ দিয়ে: ৩:১৭১ আয়াতে মুমিন, ৭:১৭০ আয়াতে সংশোধনকারী, ১২:৯০ আয়াতে সৎকর্মশীল। এখানে পরিচয় তারা যা করেছে তা দিয়ে, আর কাজ বোঝানোর শব্দ 'আমালান' রাখা হয়েছে অনির্দিষ্ট। আলূসী একটা আপত্তির কথা আনেন, এমন শব্দ নাকি সামান্য কিছু বোঝায়। জবাবে বলেন, তা হতেই হবে এমন নয়। যেভাবেই ধরা হোক, আয়াতটি আমলের কোনো ন্যূনতম মাপ বেঁধে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Places to End a Sentence",
+          "bn": "বাক্য শেষ করার দুই জায়গা"
+        },
+        "p": [
+          {
+            "en": "The verse says inna, indeed, twice, and the commentators ask what the first one is waiting for. Indeed those who believe: what about them? Is the sentence finished inside this verse, or only in the next? For al-Baydawi the promise itself is the answer. Al-Baghawi first gives another: the promise is a remark set in the middle, and the answer arrives in 18:31, those will have gardens. Ibn 'Atiyya reads it that way too. At-Tabari allows either, and a third way in which the opening works like a condition: whoever does good, We do not lose his reward.",
+            "bn": "আয়াতে 'ইন্না', নিশ্চয়ই, এসেছে দুবার। মুফাসসিরদের প্রশ্ন, প্রথমটা কিসের অপেক্ষায় আছে? নিশ্চয়ই যারা ঈমান এনেছে, তাদের কী? বাক্যটা কি এই আয়াতেই শেষ, নাকি পরের আয়াতে গিয়ে? বায়যাবীর কাছে ওয়াদাটাই তার উত্তর। বাগাভী প্রথমে বলেন অন্য কথা: ওয়াদাটা মাঝখানে বসানো একটা মন্তব্য, আর উত্তর আসে ১৮:৩১ আয়াতে, তাদের জন্য আছে বাগান। ইবন আতিয়্যাও এভাবে পড়েন। তাবারী দুটোকেই সম্ভব বলেন, সঙ্গে তৃতীয় একটা পথও দেখান, যেখানে শুরুর কথাটা শর্তের মতো কাজ করে: যে ভালো কাজ করে, তার প্রতিদান আমি নষ্ট করি না।"
+          },
+          {
+            "en": "The difference is about grammar, and the promise stands whole on every reading, so it can stay open. The two main readings each leave something to hold. If the promise is a remark in the middle, then, in Ibn 'Atiyya's words for it, it strengthens the meaning, reminds the hearer of Allah's favour and draws attention to how well He repays. Ibn 'Ashur, weighing the second inna, says the sentence is a rule in its own right, covering these people and everyone whose deeds are like theirs.",
+            "bn": "মতভেদটা ব্যাকরণের। যেভাবেই পড়া হোক, ওয়াদা পুরোটাই থাকে, তাই প্রশ্নটা খোলা রাখা যায়। তবে প্রধান দুই ব্যাখ্যাতেই ধরে রাখার মতো কিছু আছে। ওয়াদাটা যদি মাঝখানের মন্তব্য হয়, তাহলে ইবন আতিয়্যার ভাষায় তা অর্থকে জোরালো করে, আল্লাহর অনুগ্রহ মনে করিয়ে দেয়, আর তিনি কত সুন্দর বিনিময় দেন সেদিকে নজর ফেরায়। দ্বিতীয় 'ইন্না' নিয়ে ভাবতে গিয়ে ইবন আশূর বলেন, বাক্যটা নিজেই স্বতন্ত্র একটা নিয়ম। এই মানুষগুলো তার ভেতরে পড়ে, আর পড়ে তারাও, যাদের আমল এদের মতো।"
+          },
+          {
+            "en": "Al-Qurtubi hears a word left unsaid, minhum: whoever among them did a deed well. On that hearing the promise is made to those who believe, as the first half says. What becomes of the good done by someone without faith is a separate question, and the reflection on 11:15 takes it up. This verse tells us whom Allah promises to reward. It licenses nothing against any living person or community, and it gives no reader the right to announce how somebody else will end.",
+            "bn": "কুরতুবী এখানে একটা না-বলা শব্দ শোনেন, মিনহুম: তাদের মধ্যে যে সুন্দরভাবে আমল করেছে। এভাবে শুনলে ওয়াদাটা তাদের জন্য, যারা ঈমান এনেছে, আয়াতের প্রথম ভাগ যেমন বলে। ঈমান নেই এমন মানুষের ভালো কাজের কী হবে, সেটা আলাদা প্রশ্ন, তার আলোচনা আছে ১১:১৫ আয়াতে। এ আয়াত জানায়, আল্লাহ কাদের প্রতিদান দেওয়ার ওয়াদা করছেন। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। অন্য কারও শেষ পরিণতি ঘোষণা করার অধিকারও কোনো পাঠককে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Does a Deed Make a Claim?",
+          "bn": "আমল কি কোনো দাবি তৈরি করে?"
+        },
+        "p": [
+          {
+            "en": "Does a good deed put a claim on Allah? Ar-Razi grants that the wording could sound like it, since it speaks of a reward that is not lost. He sets out two answers. On his own side, any such claim exists only because Allah promised it. Some theologians held that the deed earns it by itself. Ar-Razi rejects that: Allah's favours are already many, they already call for thanks and service, and paying what is due does not create a new debt. The question belongs to the theologians, and it is left with them here.",
+            "bn": "ভালো কাজ কি আল্লাহর উপর কোনো দাবি তৈরি করে? রাযী মানেন, কথাটা শুনে তেমন মনে হতে পারে, কারণ এখানে এমন প্রতিদানের কথা আছে যা নষ্ট হয় না। তিনি দুটি উত্তর সামনে রাখেন। তাঁর নিজের পক্ষের কথা, এমন দাবি থাকলে তা আছে শুধু আল্লাহ ওয়াদা করেছেন বলেই। কিছু কালামবিদ মনে করতেন, আমল নিজের গুণেই তা অর্জন করে। রাযী এটা মানেন না। আল্লাহর নিয়ামত এমনিতেই অনেক, সেগুলোর জন্যই শোকর আর ইবাদত পাওনা হয়ে আছে। পাওনা শোধ করলে নতুন কোনো পাওনা তৈরি হয় না। প্রশ্নটা কালামবিদদের, এখানে তা তাঁদের কাছেই রেখে দেওয়া হলো।"
+          },
+          {
+            "en": "As-Sa'di ends on a note of gift. Allah pays the workers, he writes, according to their deeds and His bounty and His ihsan. So the word that described the servant's deed comes back to describe the Lord's giving. We would add only this: a person whose good deeds look few can still hope, because the promise is Allah's own, and a person whose good deeds look many can still give thanks, because as-Sa'di names His bounty beside the deeds.",
+            "bn": "সা'দীর শেষ কথায় আছে দানের সুর। তিনি লেখেন, আল্লাহ আমলকারীদের প্রতিদান দেন তাদের আমল অনুযায়ী, আর তাঁর নিজের অনুগ্রহ ও ইহসান অনুযায়ী। যে শব্দ বান্দার আমলের বর্ণনা দিচ্ছিল, সেটাই ফিরে এসে রবের দানের বর্ণনা দেয়। আমরা শুধু এটুকু যোগ করি: যার ভালো কাজ অল্প মনে হয়, সে-ও আশা রাখতে পারে, কারণ ওয়াদাটা স্বয়ং আল্লাহর। আর যার ভালো কাজ অনেক মনে হয়, সে-ও শোকর করতে পারে, কারণ সা'দী আমলের পাশেই আল্লাহর অনুগ্রহের কথা বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Father's Gold Coins",
+          "bn": "এক বাবার কিছু দীনার"
+        },
+        "p": [
+          {
+            "en": "Sometimes a good deed lands somewhere its doer never meant. The narration that follows is general; no commentary read here attaches it to 18:30. Al-Bukhari (1422) records it from Ma'n ibn Yazid (RA): \"My grandfather, my father and I gave the pledge of allegiance to Allah's Messenger (ﷺ). The Prophet (ﷺ) got me engaged and then got me married. One day I went to the Prophet (ﷺ) with a complaint.\"",
+            "bn": "ভালো কাজ কখনো এমন জায়গায় গিয়ে পৌঁছায়, যা আমলকারী ভাবেইনি। এরপরের হাদীসটি সাধারণ, এখানে পড়া কোনো তাফসীর একে ১৮:৩০ আয়াতের সঙ্গে জোড়েনি। বুখারী (১৪২২) মা'ন ইবন ইয়াযীদ (রাঃ) থেকে বর্ণনা করেন: \"আমি, আমার বাবা আর আমার দাদা রাসূলুল্লাহ ﷺ-এর হাতে বাইআত করেছি। তিনি আমার বিয়ের প্রস্তাব দিয়েছেন, আমার বিয়েও দিয়েছেন। আমি তাঁর কাছে একটা বিবাদ নিয়ে গিয়েছিলাম।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The narration goes straight on: \"My father Yazid had taken some gold coins for charity and kept them with a man in the mosque (to give them to the poor) But I went and took them and brought them to him (my father). My father said, 'By Allah! I did not intend to give them to you. ' I took (the case) to Allah's Messenger (ﷺ). On that Allah's Messenger (ﷺ) said, 'O Yazid, you will be rewarded for what you intended. O Ma'n, whatever you have taken is yours.'\"",
+            "bn": "বর্ণনাটি এরপর সোজা এগোয়: \"আমার বাবা ইয়াযীদ সদকা করার জন্য কিছু দীনার বের করে মসজিদে এক লোকের কাছে রেখেছিলেন। আমি গিয়ে সেগুলো নিলাম, তারপর তা নিয়ে বাবার কাছে এলাম। তিনি বললেন, 'আল্লাহর কসম, তোমাকে দেওয়ার ইচ্ছা আমার ছিল না।' তখন আমি বিষয়টা রাসূলুল্লাহ ﷺ-এর কাছে তুললাম। তিনি বললেন, 'ইয়াযীদ, তুমি যা নিয়ত করেছ তা তোমার। আর মা'ন, তুমি যা নিয়েছ তা তোমার।'\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The link to this verse is ours. A father sets coins aside for the poor, and they come home in his own son's hand. To him it may have looked like a charity that had missed its mark. Neither is blamed in the narration; each is told what is his. The father has what he intended, and the son keeps what he took. The coins went where he had not planned, and the reward did not go astray with them.",
+            "bn": "এ আয়াতের সঙ্গে যোগটা আমাদের নিজেদের। এক বাবা গরিবদের জন্য দীনার আলাদা করে রাখলেন, আর তা ঘরে ফিরে এল নিজেরই ছেলের হাতে। তাঁর হয়তো মনে হয়েছিল, সদকাটা ঠিক জায়গায় পৌঁছায়নি। বর্ণনায় দুজনের কাউকেই দোষ দেওয়া হয়নি, যার যা, তাকে তা জানিয়ে দেওয়া হয়েছে। বাবা পেলেন যা নিয়ত করেছেন, আর ছেলের রইল যা সে নিয়েছে। দীনারগুলো গেল এমন জায়গায়, যা তিনি ভাবেননি। কিন্তু সেগুলোর সঙ্গে প্রতিদানটাও পথ হারায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Work Nobody Noticed",
+          "bn": "যে কাজ কারও চোখে পড়েনি"
+        },
+        "p": [
+          {
+            "en": "Perhaps your work is the kind nobody sees: nights beside someone ill, a house kept running, patient help that was never thanked. Or perhaps you did good to someone and were repaid with harm. The verse does not say that people will come round, and it does not ask you to stay where you are being hurt. It says that Allah does not let the reward be lost. In a general narration told in the reflection on 9:42 (Muslim 663), a man wants his long walk to the mosque and back written down, and hears that Allah has gathered all of it for him.",
+            "bn": "হয়তো আপনার কাজটাও এমন, যা কেউ দেখে না: অসুস্থ কারও পাশে রাত জাগা, সংসারটা চালিয়ে নেওয়া, ধৈর্য ধরে এমন সাহায্য করা যার জন্য কেউ ধন্যবাদ দেয়নি। কিংবা কারও উপকার করে হয়তো বদলে কষ্টই পেয়েছেন। মানুষ একদিন বদলে যাবে, আয়াত এমন কথা বলে না। যেখানে আপনাকে কষ্ট দেওয়া হচ্ছে, সেখানে পড়ে থাকতেও বলে না। বলে, আল্লাহ প্রতিদান নষ্ট হতে দেন না। ৯:৪২ আয়াতের আলোচনায় একটি সাধারণ হাদীস আছে (মুসলিম ৬৬৩)। সেখানে এক লোক চান, মসজিদে তাঁর লম্বা পথ হেঁটে যাওয়া আর ফেরা লেখা থাকুক। তিনি শুনলেন, আল্লাহ তাঁর জন্য এর সবটাই জমা করে দিয়েছেন।"
+          },
+          {
+            "en": "This comfort belongs to the one who did the work. It is no excuse for those who benefit from it: wages owed are still owed, and thanks too. Nor does it forbid a tired person to rest or to ask for help. So take one task today that nobody will check. Do it well, for Allah, and leave it with Him. If it is forgotten by evening, the verse has already answered: inna la nudi'u ajra man ahsana 'amala.",
+            "bn": "এই সান্ত্বনা তার জন্য, যে কাজটা করেছে। যারা সে কাজের সুফল পায়, তাদের জন্য এটা কোনো অজুহাত নয়। পাওনা মজুরি পাওনাই থাকে, কৃতজ্ঞতাও। ক্লান্ত মানুষকে বিশ্রাম নিতে বা সাহায্য চাইতেও এ আয়াত মানা করে না। তাই আজ এমন একটা কাজ বেছে নিন, যা কেউ যাচাই করতে আসবে না। কাজটা আল্লাহর জন্য সুন্দর করে করুন, তারপর তাঁর কাছেই ছেড়ে দিন। সন্ধ্যার মধ্যে সবাই ভুলে গেলেও আয়াতের জবাব আগেই দেওয়া আছে: ইন্না লা নুদীউ আজরা মান আহসানা আমালা।"
+          }
+        ]
+      }
+    ]
+  },
   "18:31": {
     "sections": [
       {
