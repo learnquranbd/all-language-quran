@@ -3403,6 +3403,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "42:39": {
+    "sections": [
+      {
+        "h": {
+          "en": "Same Frame, Different Verb",
+          "bn": "গড়ন এক, ক্রিয়া আলাদা"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhina idha asabahumu-l-baghyu hum yantasirun: and those who, when aggression strikes them, defend themselves. Six Arabic words add a further trait to a list that opened in 42:36, where what is with Allah is called better and more lasting for those who believe. Their trust, their keeping away from major sins, their answer to their Lord, their prayer, consultation and spending are told in the reflection on 42:36 to 42:38. Ma'arif al-Qur'an numbers this trait the seventh virtue.",
+            "bn": "ওয়াল্লাযীনা ইযা আসাবাহুমুল বাগইয়ু হুম ইয়ানতাসিরূন: আর যারা, তাদের উপর জুলুম এসে পড়লে, নিজেদের রক্ষা করে। আরবিতে ছয়টি শব্দ। ৪২:৩৬ আয়াতে যে তালিকা শুরু হয়েছিল, তাতে যোগ হলো আরেকটি গুণ। সেখানে বলা হয়েছিল, আল্লাহর কাছে যা আছে তা ঈমানদারদের জন্য আরও ভালো, আরও স্থায়ী। তাদের ভরসা, বড় গুনাহ থেকে দূরে থাকা, রবের ডাকে সাড়া, নামায, পরামর্শ আর দানের কথা আছে ৪২:৩৬ থেকে ৪২:৩৮ আয়াতের আলোচনায়। মাআরিফুল কুরআন এই গুণটিকে গুনেছে সপ্তম হিসেবে।"
+          },
+          {
+            "en": "Listen to how it is built. 42:37 had said wa idha ma ghadibu hum yaghfirun, and when they are angry, they forgive. Now comes idha asabahumu-l-baghyu hum yantasirun. Each has a when, then the same hum, they, then a verb that closes the verse. The comparison is this article's own. What differs is where the trouble starts: there, with an anger rising inside them; here, with something that reaches them from outside. Two answers stand two verses apart, in one list, and both are praised.",
+            "bn": "বাক্যটির গড়ন খেয়াল করুন। ৪২:৩৭ আয়াতে ছিল ওয়া ইযা মা গাদিবূ হুম ইয়াগফিরূন, রেগে গেলে তারা মাফ করে দেয়। এবার এল ইযা আসাবাহুমুল বাগইয়ু হুম ইয়ানতাসিরূন। দুটিতেই আছে 'যখন', তারপর একই হুম, অর্থাৎ 'তারা', তারপর একটি ক্রিয়া, আর সেখানেই আয়াত শেষ। তুলনাটি এই লেখার নিজের। তফাত হলো ঝামেলাটা কোথা থেকে শুরু। ওখানে রাগ ওঠে নিজের ভেতর থেকে। এখানে জিনিসটা আসে বাইরে থেকে। দুই আয়াতের ব্যবধানে দুই রকম জবাব, একই তালিকায়, আর প্রশংসা দুটিরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Harm Comes to Them",
+          "bn": "আঘাত আসে তাদের দিকে"
+        },
+        "p": [
+          {
+            "en": "What is al-baghy? Al-Baghawi gives two words for it: az-zulm wa-l-'udwan, wrongdoing and aggression. Al-Muyassar has the first alone. At-Tabari puts a person behind the noun: when an aggressor acts wrongly towards them and attacks them. As-Sa'di says it reached them from their enemies. The surah uses the same root of overstepping in 42:27, and again in 42:42 for those who overstep on the earth without right. None of these glosses describes a mere disagreement, or a remark that somebody disliked.",
+            "bn": "বাগয় কী? বাগাভী এর জন্য দুটি শব্দ দেন: আয-যুলম ওয়াল-উদওয়ান, জুলুম ও বাড়াবাড়ি। মুয়াসসারে আছে শুধু প্রথমটি। তাবারী বিশেষ্যটির পেছনে একজন মানুষকে দাঁড় করান: কোনো সীমালঙ্ঘনকারী যখন তাদের উপর অন্যায় করে, তাদের উপর চড়াও হয়। সা'দী বলেন, তা তাদের কাছে পৌঁছেছে তাদের শত্রুদের দিক থেকে। সীমা ছাড়ানোর এই একই ধাতু সূরাটিতে আছে ৪২:২৭ আয়াতে, আবার ৪২:৪২ আয়াতে, যারা জমিনে অন্যায়ভাবে সীমা ছাড়ায় তাদের কথায়। নিছক মতের অমিল, বা কারও অপছন্দের একটা মন্তব্য, এসব ব্যাখ্যার কোনোটিতেই বাগয় তা নয়।"
+          },
+          {
+            "en": "Then the verb: asabahum, it struck them. The surah has just used it in 42:30, of whatever misfortune strikes you. In this sentence the aggression is the doer, and the believers are the ones it lands on. They have not gone out looking for a fight. The reflection on 42:41 shows as-Sa'di resting a rule on this: the wrong must really have taken place before it is repaid. So, in this article's words, nobody can begin with a blow and then claim this verse. A person under threat need not wait before seeking safety. It starts from a harm that someone else has brought.",
+            "bn": "তারপর ক্রিয়াটি: আসাবাহুম, তাদের উপর এসে পড়ল। একটু আগে ৪২:৩০ আয়াতেও সূরাটি এ ক্রিয়া এনেছে, তোমাদের উপর যে বিপদ এসে পড়ে, সেই কথায়। এ বাক্যে কাজটা করছে জুলুম, আর তা গিয়ে পড়ছে মুমিনদের উপর। তারা লড়াই খুঁজতে বের হয়নি। ৪২:৪১ আয়াতের আলোচনায় আছে, সা'দী এর উপর একটি নিয়ম দাঁড় করান: বদলা নেওয়ার আগে জুলুমটা সত্যিই ঘটতে হবে। তাই এই লেখার ভাষায়, কেউ আগে আঘাত করে পরে এ আয়াতের দোহাই দিতে পারে না। তবে যে হুমকির মুখে আছে, নিরাপদ হওয়ার চেষ্টা করতে তার অপেক্ষা করার দরকার নেই। আয়াতের শুরু এমন এক ক্ষতি থেকে, যা অন্য কেউ নিয়ে এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Groups, or One Character",
+          "bn": "তিন দল, নাকি এক স্বভাব"
+        },
+        "p": [
+          {
+            "en": "Are the forgivers and the defenders the same people? Ibn Zayd, in at-Tabari, shares the traits out. Allah mentioned the Emigrants in two groups, he says, one that pardoned and one that took its due. He began with those who forgive when angry, in 42:37. Those who answered their Lord, in 42:38, are the Ansar. Then He mentioned the third group, in this verse. Al-Baghawi has his view more briefly: Allah made the believers two kinds, those who pardon whoever wronged them, mentioned first, and those who take their due.",
+            "bn": "যারা মাফ করে আর যারা নিজেদের রক্ষা করে, তারা কি একই মানুষ? তাবারীর কিতাবে ইবন যায়দ গুণগুলো ভাগ করে দেন। তিনি বলেন, আল্লাহ মুহাজিরদের কথা বলেছেন দুই দলে: একদল মাফ করেছে, আরেক দল নিজের হক নিয়েছে। শুরু করেছেন ৪২:৩৭ আয়াতের মানুষদের দিয়ে, রেগে গেলেও যারা মাফ করে। ৪২:৩৮ আয়াতে যারা রবের ডাকে সাড়া দিয়েছে, তারা আনসার। তারপর এ আয়াতে এসেছে তৃতীয় দল। বাগাভী তাঁর মতটি আরও ছোট করে আনেন: আল্লাহ মুমিনদের দুই ভাগ করেছেন। একদল তাদের উপর জুলুমকারীকে মাফ করে, তাদের কথা আগে। আরেক দল নিজের হক আদায় করে।"
+          },
+          {
+            "en": "Others describe one set of people. For Ibn Kathir, those who are able to answer a wrong are also those who pardon once they have the power. As-Sa'di goes back over the whole list, from faith and trust to prayer, spending, consultation and strength, and says these are qualities of completeness which they have brought together in themselves. On that reading nobody has to pick a side: one heart can forgive in 42:37 and stand firm here. The commentaries leave both readings in place, and this reflection does not choose between them.",
+            "bn": "অন্যরা এখানে একই মানুষদের ছবি দেখেন। ইবন কাসীরের কাছে, যারা জুলুমের জবাব দিতে পারে, ক্ষমতা হাতে পেলে তারাই মাফ করে। সা'দী গোটা তালিকাটা আবার গুনে যান: ঈমান, ভরসা, নামায, দান, পরামর্শ, শক্তি। তারপর বলেন, এগুলো পূর্ণতার গুণ, আর তারা সবগুলো নিজেদের মধ্যে একত্র করেছে। এই ব্যাখ্যায় কাউকে কোনো এক পক্ষ বেছে নিতে হয় না। একই অন্তর ৪২:৩৭ আয়াতে মাফ করে, আবার এখানে শক্ত হয়ে দাঁড়ায়। তাফসীরগুলোতে দুটি ব্যাখ্যাই আছে, এ লেখাও কোনোটি বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Aggression Is in View",
+          "bn": "কার জুলুমের কথা এখানে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says the interpreters differed over the aggressor. Some said he is the idolater who wrongs a Muslim, and for this he cites Ibn Zayd. 'Ata', in al-Baghawi, names the event: these are the believers whom the disbelievers drove out of Makkah and wronged, until Allah gave them a place on the earth and they took their due from those who had wronged them. Al-Qurtubi relays the same picture from Ibn 'Abbas (RA), who ties it to 22:39. What that verse permitted, and to whom, is in the reflection there.",
+            "bn": "তাবারী বলেন, এখানে জুলুমকারী কে, তা নিয়ে ব্যাখ্যাকারদের মতভেদ আছে। একদল বলেন, সে এমন মুশরিক যে মুসলিমের উপর জুলুম করে। এর পক্ষে তিনি আনেন ইবন যায়দের কথা। বাগাভীর কিতাবে আতা ঘটনাটির নামও বলেন: এরা সেই মুমিনরা, কাফিররা যাদের মক্কা থেকে বের করে দিয়েছিল, যাদের উপর জুলুম করেছিল। পরে আল্লাহ জমিনে তাদের প্রতিষ্ঠা দিলেন, আর তারা জুলুমকারীদের কাছ থেকে নিজেদের হক নিল। কুরতুবী একই ছবি আনেন ইবন আব্বাস (রাঃ) থেকে, যিনি একে জোড়েন ২২:৩৯ আয়াতের সঙ্গে। সে আয়াত কাদের কী অনুমতি দিয়েছিল, তা সেখানকার আলোচনায় আছে।"
+          },
+          {
+            "en": "Others said it is every aggressor. As-Suddi's words, in at-Tabari, are short: they take their due from whoever wronged them, without transgressing. Al-Qurtubi reports the same breadth under the words it is said, covering the disbeliever and anyone else: when a wrong reaches them from a wrongdoer, they do not surrender to it. At-Tabari holds this second view to be nearer to what is right. Allah did not single out one meaning, he says, but praised everyone who rightfully takes his due from the one who wronged him.",
+            "bn": "অন্যরা বলেন, এখানে সব জুলুমকারীর কথাই আছে। তাবারীর কিতাবে সুদ্দীর কথাটি ছোট: যে তাদের উপর জুলুম করেছে, তার কাছ থেকে তারা নিজের হক নেয়, তবে সীমা ছাড়ায় না। কুরতুবীও 'বলা হয়েছে' বলে এমনই ব্যাপক অর্থ আনেন, কাফির বা অন্য যে কেউ এর মধ্যে পড়ে: কোনো জালিমের জুলুম তাদের কাছে পৌঁছালে তারা তার কাছে নতি স্বীকার করে না। তাবারীর মতে এই দ্বিতীয় মতটিই সঠিক হওয়ার বেশি কাছাকাছি। তিনি বলেন, আল্লাহ কোনো একটি অর্থকে আলাদা করেননি। যে-ই হকভাবে তার উপর জুলুমকারীর কাছ থেকে নিজের পাওনা নেয়, আল্লাহ তারই প্রশংসা করেছেন।"
+          },
+          {
+            "en": "On either reading, baghy is a deed and the aggressor is whoever did it. The verse describes people who were wronged and how they met it. It names no people, faith or party of today, and it licenses nothing against any living person or community. Those who drove the believers out of Makkah belong to a history that is over, and no one now carries their charge by birth or by belief. Nor may anyone declare an opponent to be the aggressor of this verse and then excuse himself whatever he wishes to do.",
+            "bn": "যে ব্যাখ্যাই নেওয়া হোক, বাগয় একটি কাজের নাম, আর জুলুমকারী সে-ই, যে কাজটি করেছে। আয়াতটি বর্ণনা দেয় এমন মানুষদের, যাদের উপর জুলুম হয়েছিল, আর তারা কীভাবে তার সামনে দাঁড়িয়েছিল। আজকের কোনো জাতি, ধর্ম বা দলের নাম এতে নেই। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতিও এ আয়াত দেয় না। যারা মুমিনদের মক্কা থেকে বের করেছিল, তাদের ইতিহাস শেষ হয়ে গেছে। জন্ম বা বিশ্বাসের কারণে আজ কেউ তাদের দায় বইছে না। আবার নিজের প্রতিপক্ষকে এ আয়াতের জুলুমকারী বলে দিয়ে নিজের ইচ্ছেমতো কাজকে জায়েয বানানোর সুযোগও কারও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Praise Standing Up?",
+          "bn": "রুখে দাঁড়ানোর প্রশংসা কেন"
+        },
+        "p": [
+          {
+            "en": "Pardon is easy to admire. At-Tabari sees that a reader may wonder about the other half: what praise is there in taking one's due? His answer, touched on in the reflection on 42:41, is that bringing a wrongdoer to the path of right, with the penalty he deserves, sets him straight, and in that lies the greatest praise. So the good he has in mind reaches even the offender. A hadith in al-Bukhari (6952) from Anas (RA), which he does not cite here, runs the same way: holding a brother back from wrongdoing is help given to him. The reflection on 49:9 has its wording.",
+            "bn": "ক্ষমার প্রশংসা করা সহজ। তাবারী বোঝেন, বাকি অর্ধেকটা নিয়ে পাঠকের মনে প্রশ্ন উঠতে পারে: নিজের হক আদায় করায় প্রশংসার কী আছে? তাঁর উত্তর ৪২:৪১ আয়াতের আলোচনায় অল্প কথায় এসেছে। জালিমকে হকের পথে দাঁড় করানো আর তার প্রাপ্য শাস্তি দেওয়া মানে তাকে সোজা করা, আর সবচেয়ে বড় প্রশংসা সেখানেই। অর্থাৎ যে কল্যাণের কথা তিনি ভাবছেন, তা অপরাধীর কাছেও পৌঁছায়। বুখারীতে আনাস (রাঃ) থেকে বর্ণিত এক হাদীসও (৬৯৫২) একই দিকে যায়, যদিও তাবারী এখানে তা আনেননি: ভাইকে জুলুম থেকে আটকে রাখাই তাকে সাহায্য করা। ভাষাটি আছে ৪৯:৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn Kathir and as-Sa'di look at what the trait says about those who have it. They have the strength to take their due, Ibn Kathir writes, and are neither helpless nor abased. As-Sa'di likewise speaks of their strength and dignity. Al-Baghawi quotes Ibrahim on the verse: they disliked being humiliated, and when they had the power, they pardoned. All this praises a strength. It does not blame those who have none. In this article's own words, a person who could not answer, out of fear or dependence, has not fallen out of the verse's honour.",
+            "bn": "ইবন কাসীর ও সা'দী দেখেন, এ গুণ যাদের আছে তাদের সম্পর্কে এটি কী বলে। ইবন কাসীর লেখেন, নিজের হক নেওয়ার শক্তি তাদের আছে, তারা অক্ষমও নয়, লাঞ্ছিতও নয়। সা'দীও বলেন তাদের শক্তি ও মর্যাদার কথা। এ আয়াত নিয়ে ইবরাহীমের একটি কথা বাগাভী উদ্ধৃত করেন: তারা লাঞ্ছিত হতে অপছন্দ করত, আর ক্ষমতা হাতে পেলে মাফ করে দিত। এ সবই শক্তির প্রশংসা। যার শক্তি নেই, তার নিন্দা এতে নেই। এই লেখার নিজের কথায়, ভয়ে বা কারও উপর নির্ভরশীল বলে যে জবাব দিতে পারেনি, সে এ আয়াতের সম্মান থেকে বাদ পড়ে যায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Each Is the Better",
+          "bn": "কখন কোনটি উত্তম"
+        },
+        "p": [
+          {
+            "en": "Allah praises self-defence here and pardon elsewhere. Al-Qurtubi quotes Ibn al-'Arabi on how the two can stand together. One of them might set the other aside, he says, or they might belong to two situations. In the first, the aggressor is open in his wickedness, brazen in public and hurtful to small and great; taking one's due from him is better. In the second, it was a slip, or the person admits the fault and asks to be forgiven; there pardon is better, and he sets 2:237, 5:45 and 24:22 beside it. Al-Qurtubi calls this good.",
+            "bn": "আল্লাহ এখানে প্রশংসা করছেন আত্মরক্ষার, অন্য জায়গায় ক্ষমার। দুটি একসঙ্গে কীভাবে থাকে, তা নিয়ে কুরতুবী ইবনুল আরাবীর কথা আনেন। তিনি বলেন, হতে পারে একটি অন্যটিকে তুলে দিয়েছে, আবার হতে পারে দুটি দুই অবস্থার জন্য। প্রথম অবস্থায় জুলুমকারী প্রকাশ্যে পাপ করে, লোকের সামনে বেপরোয়া, ছোট-বড় সবাইকে কষ্ট দেয়। তার কাছ থেকে হক আদায় করাই উত্তম। দ্বিতীয় অবস্থায় ব্যাপারটা হঠাৎ হয়ে যাওয়া ভুল, অথবা লোকটি দোষ মেনে মাফ চায়। সেখানে ক্ষমাই উত্তম, আর এর পাশে তিনি রাখেন ২:২৩৭, ৫:৪৫ ও ২৪:২২ আয়াত। কুরতুবী কথাটিকে সুন্দর বলেছেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an follows the same division, as the reflection on 42:40 tells, and then records a different angle from Ashraf 'Ali Thanawi. For him these are two qualities of the same sincere people. Anger does not overcome them, so kindness prevails and they forgive. And if their heart is at some time inclined to answer an injustice, they do not pass the equitable limit, although to forgive is always better for them. So one side says that the better course changes with the offender, and the other that pardon stays the better one throughout. Both are left open here, and neither is offered as a ruling.",
+            "bn": "মাআরিফুল কুরআনও এই ভাগটিই মেনে চলে, ৪২:৪০ আয়াতের আলোচনায় তা বলা হয়েছে। এরপর সেখানে আশরাফ আলী থানভীর একটু ভিন্ন দৃষ্টিভঙ্গি আছে। তাঁর কাছে এ দুটি একই খাঁটি মানুষদের দুটি গুণ। রাগ তাদের কাবু করে না, দয়াই জেতে, তাই তারা মাফ করে। আর কখনো যদি কোনো অন্যায়ের জবাব দিতে মন চায়, তারা ন্যায্য সীমা পেরোয় না, যদিও মাফ করাই তাদের জন্য সব সময় উত্তম। তাহলে এক পক্ষের কথা, অপরাধী কেমন তা দেখে উত্তম পথ বদলায়। অন্য পক্ষের কথা, সব অবস্থাতেই ক্ষমা উত্তম। দুটি মতই এখানে খোলা রইল, কোনোটিই ফতোয়া হিসেবে বলা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Without Going Too Far",
+          "bn": "জবাব, তবে বাড়াবাড়ি নয়"
+        },
+        "p": [
+          {
+            "en": "One phrase keeps returning in these commentaries: min ghayri an ya'tadu, without their transgressing. As-Suddi says it in at-Tabari, al-Baghawi writes it into his gloss, and al-Muyassar repeats it. Ma'arif al-Qur'an explains the danger: whoever exceeds the equal measure becomes unjust himself. The verse that follows, 42:40, sets that measure, and its reflection explains it. Al-Muyassar also adds a sentence that the verse leaves unsaid: if they are patient, there is much good in the outcome of their patience. Defence is praised, and the door to something further is left open.",
+            "bn": "এই তাফসীরগুলোতে একটি কথা বারবার ফিরে আসে: মিন গাইরি আন ইয়া'তাদূ, সীমা না ছাড়িয়ে। তাবারীর কিতাবে সুদ্দী এ কথা বলেন, বাগাভী নিজের ব্যাখ্যায় এটি লেখেন, মুয়াসসারেও এটি আছে। বিপদটা কোথায়, মাআরিফুল কুরআন তা বুঝিয়ে দেয়: সমান মাপ যে পেরিয়ে যায়, সে নিজেই জালিম হয়ে পড়ে। সেই মাপ ঠিক করে দেয় পরের আয়াত, ৪২:৪০, ব্যাখ্যাও সেখানকার আলোচনায়। মুয়াসসার আরও একটি কথা যোগ করে, যা আয়াতে মুখে বলা নেই: তারা যদি সবর করে, সে সবরের পরিণামে অনেক কল্যাণ আছে। আত্মরক্ষা প্রশংসা পেল, আবার আরও এগিয়ে যাওয়ার দরজাও খোলা রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Able to Punish, Choosing Pardon",
+          "bn": "শাস্তির ক্ষমতা ছিল, তবু ক্ষমা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir fills his comment on this verse with examples of people who could have answered. Yusuf (AS) told his brothers that there was no reproach on them that day (12:92), though he was able to hold them to account for what they had done. In the year of al-Hudaybiya eighty men came down from the mountain of at-Tan'im meaning to harm the Prophet ﷺ, and once he had them in his power he let them go. Muslim records the eighty, and the sparing of their lives, from Anas (RA) in his Sahih (1808), and the reflection on 48:22 gives the wording.",
+            "bn": "যারা জবাব দিতে পারতেন, এমন মানুষদের উদাহরণ দিয়ে ইবন কাসীর এ আয়াতের আলোচনা ভরে দেন। ইউসুফ (আঃ) ভাইদের বলেছিলেন, আজ তোমাদের উপর কোনো তিরস্কার নেই (১২:৯২)। অথচ তারা যা করেছিল, তার জন্য তাদের ধরার ক্ষমতা তাঁর ছিল। হুদাইবিয়ার বছর আশিজন লোক তান'ঈম পাহাড় থেকে নেমে এসেছিল নবী ﷺ-এর ক্ষতি করতে। তারা হাতের মুঠোয় আসার পর তিনি তাদের ছেড়ে দেন। মুসলিম তাঁর সহীহ গ্রন্থে (১৮০৮) আনাস (রাঃ) থেকে এনেছেন সেই আশিজনের কথা, তাদের প্রাণে বাঁচিয়ে দেওয়ার কথা, আর ভাষাটি আছে ৪৮:২২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "He also recalls Ghawrath ibn al-Harith, who drew the Prophet's ﷺ sword while he slept. The Prophet ﷺ woke, the sword left the man's hand, and he was pardoned. Al-Bukhari (4135) has from Jabir (RA), without the man's name, that he was not punished; the reflections on 5:11 and 5:67 tell it. In these three accounts, as we read them, the danger had passed before the pardon came, and it came from the person who had been wronged. None of them shows anyone pressing him to it. Ibn Kathir says the reports of this kind are very many.",
+            "bn": "গাওরাস ইবনুল হারিসের কথাও তিনি মনে করিয়ে দেন। নবী ﷺ ঘুমিয়ে ছিলেন, এমন সময় সে তাঁর তলোয়ার টেনে বের করে। নবী ﷺ জেগে ওঠেন, তলোয়ার লোকটির হাতছাড়া হয়, আর তিনি তাকে মাফ করে দেন। বুখারীতে (৪১৩৫) জাবির (রাঃ)-এর বর্ণনায় লোকটির নাম নেই, তবে আছে যে তাকে শাস্তি দেওয়া হয়নি। ঘটনাটি আছে ৫:১১ ও ৫:৬৭ আয়াতের আলোচনায়। আমাদের পাঠে, এই তিনটি ঘটনাতেই ক্ষমা এসেছে বিপদ কেটে যাওয়ার পর, আর ক্ষমা করেছেন তিনিই, যাঁর উপর অন্যায় হয়েছিল। ক্ষমার জন্য কেউ তাঁকে চাপ দিচ্ছে, এমন কিছু এগুলোতে নেই। ইবন কাসীর বলেন, এ ধরনের বর্ণনা অনেক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Helping One Another Against It",
+          "bn": "একে অন্যের পাশে দাঁড়ানো"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi keeps one more reading, from Ibn Bahr: when aggression strikes them, tanasaru 'alayhi, they help one another against it until they remove it from themselves and push it away. Yantasirun and tanasaru come from one root, n-s-r, help. Here the wronged person is not alone in the sentence; those around him are in it too. A general hadith, not tied to this verse, points the same way. Al-Bukhari (1239) has from al-Bara' ibn 'Azib (RA) that helping the oppressed was among seven things the Messenger of Allah ﷺ ordered them to do.",
+            "bn": "কুরতুবী আরও একটি ব্যাখ্যা রেখেছেন, ইবন বাহর থেকে: জুলুম এসে পড়লে তারা তানাসারূ আলাইহি, এর বিরুদ্ধে একে অন্যকে সাহায্য করে, যতক্ষণ না তা নিজেদের উপর থেকে সরিয়ে দেয়, ঠেকিয়ে দেয়। ইয়ানতাসিরূন ও তানাসারূ এসেছে একই ধাতু থেকে, ন-স-র, অর্থাৎ সাহায্য। এখানে মজলুম আর একা নয়, আশপাশের মানুষও তার সঙ্গে আছে। একটি সাধারণ হাদীস একই দিকে ইশারা করে, যদিও তা এ আয়াতের সঙ্গে যুক্ত নয়। বুখারীতে (১২৩৯) বারা ইবন আযিব (রাঃ) থেকে আছে, রাসূলুল্লাহ ﷺ তাঁদের যে সাতটি কাজের হুকুম দিয়েছিলেন, মজলুমকে সাহায্য করা তার একটি।"
+          },
+          {
+            "en": "How a wrong may be answered, by whom and through what means, is a matter of law and of the scholars who know it. This reflection gives no ruling, and the verse makes no private person a judge over another. If someone is harming you now, you may seek help: tell a person you trust, leave for a safe place, go to the police or a court. In this article's plain words, none of that spoils your patience or your faith. And if someone brings you such news, Ibn Bahr's reading shows where to stand: beside them, until the harm is gone.",
+            "bn": "কোনো জুলুমের জবাব কীভাবে দেওয়া যাবে, কে দেবে, কোন পথে দেবে, তা আইনের বিষয়, আর সেই আলেমদের বিষয় যাঁরা তা জানেন। এ লেখা কোনো ফতোয়া দিচ্ছে না, আর আয়াতটিও কাউকে নিজে নিজে অন্যের বিচারক বানায় না। এখন যদি কেউ আপনার ক্ষতি করতে থাকে, আপনি সাহায্য চাইতে পারেন। বিশ্বস্ত কাউকে বলুন, নিরাপদ জায়গায় সরে যান, পুলিশ বা আদালতের কাছে যান। এই লেখার সোজা কথায়, এতে আপনার সবর বা ঈমান নষ্ট হয় না। আর কেউ যদি এমন খবর নিয়ে আপনার কাছে আসে, ইবন বাহরের ব্যাখ্যা দেখিয়ে দেয় কোথায় দাঁড়াতে হবে: তার পাশে, যতক্ষণ না ক্ষতিটা দূর হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "42:40": {
     "sections": [
       {

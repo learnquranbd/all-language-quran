@@ -79301,6 +79301,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep your word to Allah and mend one tie you have let go, before a small break grows into harm that reaches others.",
     "lessonBn": "আল্লাহকে দেওয়া কথা রাখুন, আর ছেড়ে দেওয়া একটা সম্পর্ক জোড়া দিন, ছোট ভাঙন বড় হয়ে অন্যদের ক্ষতি করার আগেই।"
+  },
+  "42:39": {
+    "reflectionEn": "Two verses ago these people were angry, and they forgave. Now aggression strikes them, and they stand up for themselves. It is one list, and Allah praises both. I have often thought I must choose: be gentle, or be firm. This verse does not make me choose. Letting go of a slight is beautiful. Asking someone to bear ongoing harm, and calling it patience, is something else. And when I do answer, the answer has a limit, or I become what I was answering. If someone is being hurt right now, there is kindness here for them: wanting it to stop is no weakness of faith. When someone last told me they were being harmed, did I help them, or did I ask them to be quiet?",
+    "reflectionBn": "দুই আয়াত আগে এই মানুষগুলো রেগে গিয়েছিল, তবু মাফ করে দিয়েছিল। এবার তাদের উপর জুলুম এসে পড়েছে, আর তারা নিজেদের পক্ষে দাঁড়াচ্ছে। তালিকা একটাই, আল্লাহ দুটোরই প্রশংসা করছেন। আমার প্রায়ই মনে হয়েছে, একটা বেছে নিতে হবে: হয় নরম হব, নয় শক্ত। এ আয়াত আমাকে সেই বাছাইয়ে ঠেলে দেয় না। ছোটখাটো খোঁচা ছেড়ে দেওয়া সুন্দর। কিন্তু কাউকে চলতে থাকা ক্ষতি সয়ে যেতে বলা, আর তার নাম সবর দেওয়া অন্য জিনিস। আর জবাব যখন দিই, তারও সীমা আছে। সীমা পেরোলে আমিও তা-ই হয়ে যাই, যার জবাব দিচ্ছিলাম। এই মুহূর্তে কেউ যদি কষ্টের মধ্যে থাকে, তার জন্য এখানে মমতা আছে: এ কষ্ট থামুক, এমন চাওয়া ঈমানের দুর্বলতা নয়। শেষবার কেউ যখন আমাকে বলেছিল তার ক্ষতি করা হচ্ছে, আমি কি তাকে সাহায্য করেছিলাম, নাকি চুপ থাকতে বলেছিলাম?",
+    "pointsEn": [
+      "Which hurt in my life is a slight I could let go, and which is a harm that needs to be stopped?",
+      "Is there a harm I have been bearing in silence, out of fear or because I thought patience required it, and whom could I ask for help now?",
+      "The last time I answered a wrong, did I stop at what was fair, or did I go past it?",
+      "Who near me is facing a wrong alone, and what could I do this week to stand beside them?",
+      "If the person who hurt me admitted it and asked to be forgiven, what would I want my answer to be?"
+    ],
+    "pointsBn": [
+      "আমার জীবনের কোন কষ্টটা ছোটখাটো খোঁচা, যা ছেড়ে দিতে পারি? আর কোনটা এমন ক্ষতি, যা থামানো দরকার?",
+      "এমন কোনো ক্ষতি কি আছে, যা আমি নীরবে সয়ে যাচ্ছি, ভয়ে, কিংবা সবর মানেই চুপ থাকা ভেবে? এখন কার কাছে সাহায্য চাইতে পারি?",
+      "শেষবার কোনো অন্যায়ের জবাব দিতে গিয়ে আমি কি ন্যায্য সীমায় থেমেছিলাম, নাকি তা পেরিয়ে গিয়েছিলাম?",
+      "আমার কাছের কে একা একা জুলুম সয়ে যাচ্ছে? এ সপ্তাহে তার পাশে দাঁড়াতে আমি কী করতে পারি?",
+      "যে আমাকে কষ্ট দিয়েছে, সে যদি দোষ মেনে মাফ চায়, আমি কেমন জবাব দিতে চাইব?"
+    ],
+    "lessonEn": "Let small slights go, but never think that patience means letting harm continue; seek help against it by rightful means, and never go past what is fair.",
+    "lessonBn": "ছোটখাটো খোঁচা ছেড়ে দিন, তবে সবর মানে ক্ষতি চলতে দেওয়া, এমন ভাববেন না। ন্যায্য পথে তার বিরুদ্ধে সাহায্য চান, আর কখনো ন্যায়ের সীমা পেরোবেন না।"
   }
 };
 
