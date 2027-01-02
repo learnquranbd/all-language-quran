@@ -81857,6 +81857,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take this warning seriously enough to leave what it warns of, and read on to the next verse: whatever you have done, turn back to Allah today.",
     "lessonBn": "এ সতর্কবাণীকে এতটা গুরুত্ব দিন যেন গুনাহটা ছেড়ে দিতে পারেন, তারপর পরের আয়াতটাও পড়ুন: যা-ই করে থাকুন, আজই আল্লাহর দিকে ফিরে আসুন।"
+  },
+  "22:59": {
+    "reflectionEn": "They walked out of their own doors for Allah's sake, and some never came back through them. The verse before promised them provision. This one promises a way in, and adds what no host on earth can guarantee: they will be pleased with it. It does not say how wide the door is or what stands behind it. It speaks of their contentment. Then come two names. He is Knowing, so no honest departure is lost on Him, however it looked from outside. He is Forbearing, so those who set out did not have to be faultless first. What have I left for Him that nobody noticed? And which fault keeps me standing outside, when He has not hurried to punish me for it?",
+    "reflectionBn": "আল্লাহর জন্য তাঁরা নিজেদের ঘরের দরজা পেরিয়ে বেরিয়ে গিয়েছিলেন, কেউ কেউ সে দরজা দিয়ে আর কখনো ফেরেননি। আগের আয়াত তাঁদের রিযিকের কথা দিয়েছে। এ আয়াত কথা দিচ্ছে ভেতরে নেওয়ার, আর সঙ্গে এমন কিছু জুড়ে দিচ্ছে যার নিশ্চয়তা দুনিয়ার কোনো মেজবান দিতে পারে না: তাঁরা তাতে সন্তুষ্ট হবেন। দরজা কত চওড়া, ওপাশে কী আছে, সে কথা এখানে নেই। আছে তাঁদের মন ভরে যাওয়ার কথা। তারপর দুটি নাম। তিনি সব জানেন, তাই বাইরে থেকে যেমনই দেখাক, খাঁটি মনে ছেড়ে আসা কিছুই তাঁর কাছে হারায় না। তিনি সহনশীল, তাই পথে নামার আগে কাউকে নিখুঁত হতে হয়নি। তাঁর জন্য আমি এমন কী ছেড়েছি, যা কেউ খেয়াল করেনি? আর কোন দোষ আমাকে দরজার বাইরে দাঁড় করিয়ে রেখেছে, অথচ তার জন্য তিনি আমাকে তাড়াহুড়ো করে শাস্তি দেননি?",
+    "pointsEn": [
+      "What have I given up for Allah that no one else knows about, and am I content that He knows?",
+      "If people stopped noticing the good I do, which part of it would I still keep doing?",
+      "Do I think of Allah's reward as something that will truly please me, or only as a way to escape harm?",
+      "Which old fault do I treat as proof that there is no way in for me?",
+      "Whose quiet, ordinary death have I counted as less than it may be with Allah?"
+    ],
+    "pointsBn": [
+      "আল্লাহর জন্য আমি এমন কী ছেড়েছি, যা আর কেউ জানে না? শুধু তিনি জানেন, এটুকুতে কি আমার মন ভরে?",
+      "আমার ভালো কাজগুলো মানুষ আর খেয়াল না করলে তার কোনটা আমি তবু চালিয়ে যেতাম?",
+      "আল্লাহর প্রতিদানকে কি আমি সত্যিই মন ভরানো কিছু ভাবি, নাকি শুধু ক্ষতি থেকে বাঁচার উপায়?",
+      "পুরোনো কোন দোষকে আমি ধরে নিয়েছি এর প্রমাণ বলে যে আমার জন্য ভেতরে যাওয়ার পথ নেই?",
+      "কার নীরব, সাধারণ মৃত্যুকে আমি কম করে দেখেছি, অথচ আল্লাহর কাছে তার দাম হয়তো অনেক?"
+    ],
+    "lessonEn": "Allah knows why you left what you left, and He is forbearing with your faults. Set your intention right, keep going, and hope in Him for a welcome that will please you.",
+    "lessonBn": "আপনি কী ছেড়েছেন আর কেন ছেড়েছেন, আল্লাহ জানেন। আপনার দোষত্রুটির ব্যাপারেও তিনি সহনশীল। নিয়ত ঠিক করে পথ চলতে থাকুন, আর এমন অভ্যর্থনার আশা রাখুন যাতে আপনার মন ভরে যাবে।"
   }
 };
 

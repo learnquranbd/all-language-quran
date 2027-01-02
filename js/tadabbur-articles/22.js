@@ -6631,6 +6631,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "22:59": {
+    "sections": [
+      {
+        "h": {
+          "en": "Provided For, Then Brought In",
+          "bn": "আগে রিযিক, তারপর প্রবেশ"
+        },
+        "p": [
+          {
+            "en": "La-yudkhilannahum mudkhalan yardawnahu: He will surely cause them to enter an entrance with which they will be pleased. The verse does not say who they are, because the verse before it has just said so: those who emigrated in Allah's way and were then killed or died. At-Tabari carries both groups across. Allah will admit whoever among the emigrants was slain in His way, and whoever among them died. Why the two deaths stand side by side is told in the reflection on 22:58; this article begins where that promise of provision ends.",
+            "bn": "লা-ইউদখিলান্নাহুম মুদখালান ইয়ারদাওনাহ: তিনি অবশ্যই তাঁদের এমন প্রবেশে প্রবেশ করাবেন, যাতে তাঁরা সন্তুষ্ট হবেন। 'তাঁরা' কারা, আয়াতটি আলাদা করে বলে না, কারণ আগের আয়াতেই তা বলা হয়ে গেছে: যাঁরা আল্লাহর পথে হিজরত করেছেন, তারপর নিহত হয়েছেন কিংবা মারা গেছেন। তাবারী দুই দলকেই এখানে নিয়ে আসেন। মুহাজিরদের মধ্যে যিনি আল্লাহর পথে নিহত, আর যিনি মারা গেছেন, দুজনকেই আল্লাহ প্রবেশ করাবেন। দুজন কেন পাশাপাশি, সে আলোচনা আছে ২২:৫৮ আয়াতের লেখায়। সেখানে রিযিকের ওয়াদা যেখানে শেষ, এ লেখার শুরু সেখান থেকে।"
+          },
+          {
+            "en": "Tantawi, in al-Wasit, calls the sentence a new beginning that confirms what came before it. The ear notices the same thing: la-yarzuqannahum, He will surely provide for them, is answered by la-yudkhilannahum, He will surely bring them in. The second verb is about being let in by Another. These people had left one home on their own feet; into the next they are led by the One they left it for. That contrast is this article's own.",
+            "bn": "তানতাবী আল-ওয়াসীত তাফসীরে বলেন, বাক্যটি নতুন করে শুরু হয়েছে, আর তা আগের কথাকেই পাকা করছে। কানেও সেটা ধরা পড়ে। লা-ইয়ারযুকান্নাহুম, তিনি অবশ্যই তাঁদের রিযিক দেবেন। তার জবাবের মতো আসে লা-ইউদখিলান্নাহুম, তিনি অবশ্যই তাঁদের ভেতরে নেবেন। দ্বিতীয় ক্রিয়ায় ঢোকার কাজটা অন্য একজন করিয়ে দেন। এই মানুষগুলো এক ঘর ছেড়েছিলেন নিজের পায়ে হেঁটে। পরের ঘরে তাঁদের নিয়ে যাবেন তিনি, যাঁর জন্য ঘর ছাড়া। এই তুলনাটা এ লেখার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Vowel on One Mim",
+          "bn": "মীমের উপর পেশ, না যবর"
+        },
+        "p": [
+          {
+            "en": "The noun is recited in two ways. Al-Qurtubi says here that the people of Madinah read madkhalan, with a fatha on the mim, and that the rest read it with a damma, mudkhalan; for more he sends the reader back to Surat al-Isra', where the same noun stands in the prayer of 17:80. At-Tabari brings up our verse when he meets the word in 4:31. Most readers of Madinah and some of Kufa, he says there, recite it with a fatha, and likewise the one in al-Hajj.",
+            "bn": "বিশেষ্যটির তিলাওয়াত দুই রকম। কুরতুবী এখানে বলেন, মদীনার কারীরা মীমে যবর দিয়ে মাদখালান পড়েন, আর বাকিরা পেশ দিয়ে মুদখালান। বিস্তারিত জানতে তিনি পাঠককে ফেরত পাঠান সূরা ইসরায়, যেখানে ১৭:৮০ আয়াতের দোয়ায় একই শব্দ আছে। তাবারী আমাদের আয়াতটির কথা তোলেন ৪:৩১ আয়াতে এসে, একই শব্দ পেয়ে। সেখানে তিনি বলেন, মদীনার অধিকাংশ কারী আর কুফার কেউ কেউ শব্দটি যবর দিয়ে পড়েন, সূরা হজের শব্দটিও তেমনই।"
+          },
+          {
+            "en": "What the fatha conveys is explained differently. Al-Qurtubi glosses it here as dukhul, the act of entering. Tantawi, who names Nafi' as its reader, takes it as a noun of place: He will admit them to a place they will be pleased with. Al-Baghawi, commenting on 4:31, also says the place of entry, and at-Tabari there allows both. The damma, for Tantawi and al-Baghawi, is a verbal noun, an admitting. The reflection on 4:31 records at-Tabari's preference there; nothing here chooses between the two recitations.",
+            "bn": "যবর দিলে অর্থ কী দাঁড়ায়, তার ব্যাখ্যা একরকম নয়। কুরতুবী এখানে অর্থ দেন দুখূল, অর্থাৎ ঢোকার কাজটা। তানতাবী এই পাঠের কারী হিসেবে নাফি'র নাম নেন, আর শব্দটিকে ধরেন জায়গার নাম হিসেবে: তিনি তাঁদের এমন জায়গায় নেবেন, যা তাঁদের পছন্দ হবে। বাগাভীও ৪:৩১ আয়াতের আলোচনায় বলেন ঢোকার জায়গা, আর তাবারী সেখানে দুটি অর্থেরই সুযোগ রাখেন। পেশ দিলে তানতাবী ও বাগাভীর মতে তা কাজের নাম, প্রবেশ করানো। ৪:৩১ আয়াতের লেখায় তাবারীর পছন্দের কথা আছে। এখানে দুই তিলাওয়াতের কোনোটিকে বেছে নেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Measured by Their Own Gladness",
+          "bn": "যে দানের মাপ তাঁদেরই খুশি"
+        },
+        "p": [
+          {
+            "en": "Where does the entrance lead? At-Tabari answers in a phrase: that entrance is Paradise. Ibn Kathir says the same, al-Qurtubi has the plural, the gardens, and al-Muyassar writes that Allah will bring them into the entrance they love, which is Paradise. Al-Baghawi gives the reason they will be pleased: in it they have whatever souls desire and eyes delight in. Those are words the Qur'an uses of the Garden in 43:71 (see the reflection there).",
+            "bn": "এই প্রবেশ কোথায় নিয়ে যায়? তাবারী এক কথায় জবাব দেন: সেই প্রবেশস্থল জান্নাত। ইবন কাসীরও তা-ই বলেন। কুরতুবী বহুবচনে বলেন জান্নাতসমূহ। মুয়াসসার লেখে, আল্লাহ তাঁদের সেই প্রবেশস্থলে নেবেন যা তাঁরা ভালোবাসেন, আর তা জান্নাত। সন্তুষ্ট হওয়ার কারণটা দেন বাগাভী: সেখানে তাঁদের জন্য আছে মন যা চায় আর চোখ যাতে জুড়ায়। জান্নাতের বর্ণনায় কুরআন এই কথাগুলো বলেছে ৪৩:৭১ আয়াতে (সেখানকার লেখাটি দেখুন)।"
+          },
+          {
+            "en": "Ibn Kathir sets another passage beside this one. In 56:88 and 56:89 the person brought near to Allah is given rest, provision and a garden of bliss. He finds the same gifts here: the good provision is named in 22:58, and the garden is the entrance of our verse. Tantawi adds a link inside the verse itself. Allah is Knowing, he writes, of what will please them, and of what each person deserves. So He who promises their contentment already knows what it is made of.",
+            "bn": "ইবন কাসীর এর পাশে আরেকটি জায়গা রাখেন। ৫৬:৮৮ ও ৫৬:৮৯ আয়াতে আল্লাহর নৈকট্য পাওয়া মানুষকে দেওয়া হয় আরাম, রিযিক আর নিয়ামতে ভরা জান্নাত। একই দান তিনি এখানেও দেখেন: উত্তম রিযিকের কথা আছে ২২:৫৮ আয়াতে, আর জান্নাত হলো আমাদের আয়াতের প্রবেশস্থল। তানতাবী আয়াতের ভেতরেই আরেকটি যোগসূত্র দেখান। তিনি লেখেন, কিসে তাঁরা সন্তুষ্ট হবেন আল্লাহ তা জানেন, আর কে কিসের যোগ্য তা-ও জানেন। অর্থাৎ যিনি মন ভরে দেওয়ার কথা দিচ্ছেন, সে মন কিসে ভরে তা তাঁর আগে থেকেই জানা।"
+          },
+          {
+            "en": "An observation of our own: notice what the verse leaves out. It gives no measurements, no rivers, no list. It describes the gift only by what it does to the people who receive it. Someone who has given up a home may wonder whether anything could make up for it. Of the people it speaks about, the verse says: they will be pleased. In al-Bukhari (6549), in a general narration not attached to this verse, Allah Himself asks the people of Paradise whether they are pleased; the reflection on 43:68 gives the wording.",
+            "bn": "আমাদের নিজেদের একটি পর্যবেক্ষণ: আয়াতটি কী বলেনি, সেটাও দেখার মতো। মাপজোখ নেই, নহর নেই, কোনো তালিকা নেই। দানটির পরিচয় শুধু এটুকু: যাঁরা পাবেন, তাঁদের মনে তা কী করবে। যে মানুষ ঘর ছেড়ে এসেছে, সে ভাবতেই পারে, এর ক্ষতিপূরণ কি আদৌ কিছুতে হয়? যাঁদের কথা এখানে বলা হচ্ছে, তাঁদের ব্যাপারে আয়াত বলে: তাঁরা সন্তুষ্ট হবেন। বুখারীর (৬৫৪৯) একটি সাধারণ বর্ণনা আছে, যা এ আয়াতের সঙ্গে যুক্ত নয়। সেখানে আল্লাহ নিজেই জান্নাতবাসীদের জিজ্ঞেস করেন, তারা সন্তুষ্ট কি না। ভাষ্যটি আছে ৪৩:৬৮ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As-Sa'di Keeps Two Doors Open",
+          "bn": "সা'দী দুটি দরজাই খোলা রাখেন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di leaves room for two meanings. The entrance may be the lands that Allah would open to the emigrants, above all the conquest of Makkah, for they entered it, he says, in a state of contentment and joy. Or what is meant is the provision of the Hereafter, and the entrance is entry into Paradise. Taken together, the verse would join two provisions, one in this world and one in the next. The wording suits all of it, he writes, the meaning is sound, and nothing prevents all of it from being intended.",
+            "bn": "সা'দী দুটি অর্থের জায়গা রাখেন। এক, এই প্রবেশ হতে পারে সেসব জনপদে, যা আল্লাহ মুহাজিরদের জন্য খুলে দেবেন, বিশেষ করে মক্কা বিজয়। কারণ তিনি বলেন, তাঁরা সেখানে ঢুকেছিলেন সন্তুষ্টি আর আনন্দের অবস্থায়। দুই, উদ্দেশ্য আখিরাতের রিযিক, আর প্রবেশ মানে জান্নাতে প্রবেশ। দুটো একসঙ্গে নিলে আয়াতে দুই রিযিক জড়ো হয়, একটি দুনিয়ার, একটি আখিরাতের। তিনি লেখেন, শব্দে সবগুলোরই জায়গা আছে, অর্থও সঠিক, তাই সব কটি উদ্দেশ্য হতে কোনো বাধা নেই।"
+          },
+          {
+            "en": "The other commentaries read here speak only of Paradise or the Hereafter and do not discuss Makkah. Nor does as-Sa'di say how his first sense reaches those who had died before that day. In a general narration in al-Bukhari (1276), not attached to this verse, Khabbab (RA) recalls that some of the emigrants died having eaten nothing of their reward, while for others the fruit had ripened and they were gathering it; the reflection on 33:23 tells more. For those who went early, the second sense still stands in full.",
+            "bn": "এখানে পড়া অন্য তাফসীরগুলো শুধু জান্নাত বা আখিরাতের কথা বলে, মক্কার প্রসঙ্গ তোলে না। সেই দিনের আগেই যাঁরা মারা গেছেন, প্রথম অর্থটি তাঁদের বেলায় কীভাবে খাটে, সা'দীও তা বলেন না। বুখারীর (১২৭৬) একটি সাধারণ বর্ণনা আছে, যা এ আয়াতের সঙ্গে যুক্ত নয়। সেখানে খাব্বাব (রাঃ) স্মরণ করেন, মুহাজিরদের কেউ কেউ নিজের প্রতিদানের কিছুই ভোগ না করে চলে গেছেন, আর কারও ফল পেকেছে, তিনি তা তুলছেন। আরও কথা আছে ৩৩:২৩ আয়াতের লেখায়। যাঁরা আগে চলে গেছেন, তাঁদের জন্য দ্বিতীয় অর্থটি পুরোপুরিই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fadala Sits by the Other Grave",
+          "bn": "ফাদালা বসলেন অন্য কবরটির পাশে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, under 22:58, and Ibn Kathir, under this verse, relay a scene from a place the Arabic calls Rudis, which we render as Rhodes, where Fadala ibn 'Ubayd (RA) was present. Two men were being carried to burial, one killed and the other dead of natural causes, and the people leaned towards the funeral of the slain man. Fadala asked why. This man was killed in Allah's way, they told him. He swore that he would not mind from which of the two graves he was raised, and told them to listen to what Allah's Book says.",
+            "bn": "তাবারী ২২:৫৮ আয়াতে আর ইবন কাসীর এই আয়াতে একটি দৃশ্য বর্ণনা করেন। জায়গাটির নাম আরবিতে রূদিস, আমরা লিখছি রোডস। সেখানে ছিলেন ফাদালা ইবন উবাইদ (রাঃ)। দুজনকে দাফনের জন্য নেওয়া হচ্ছিল। একজন নিহত, অন্যজন স্বাভাবিকভাবে মারা গেছেন। মানুষ ঝুঁকে পড়ল নিহত ব্যক্তির জানাযার দিকে। ফাদালা কারণ জানতে চাইলেন। তারা বলল, ইনি আল্লাহর পথে নিহত। তিনি কসম করে বললেন, দুই কবরের কোনটি থেকে তাঁকে ওঠানো হবে, তা নিয়ে তাঁর কোনো ভাবনা নেই। তারপর বললেন, আল্লাহর কিতাব কী বলে শোনো।"
+          },
+          {
+            "en": "Ibn Kathir has another form of it from Ibn Abi Hatim, set at sea. There the slain man had been struck by a mangonel, and Fadala (RA) sat down beside the grave of the one who had simply died. Have you left the martyr, someone asked, and not sat with him? He recited the promise of provision and the promise of entry, and then said: \"So what do you seek, O servant, when you have been admitted by an entrance that pleases you and provided with a good provision?\" (our translation).",
+            "bn": "ইবন কাসীর ইবন আবী হাতিমের সূত্রে ঘটনাটির আরেক রূপ দেন, সেটি সমুদ্রযাত্রার। সেখানে নিহত ব্যক্তি মিনজানীকের আঘাতে মারা গিয়েছিলেন, আর ফাদালা (রাঃ) গিয়ে বসলেন তাঁর কবরের পাশে, যিনি এমনিই মারা গেছেন। একজন বলল, শহীদকে রেখে এলেন, তাঁর কাছে বসলেন না? তিনি রিযিকের ওয়াদা আর প্রবেশের ওয়াদা তিলাওয়াত করলেন। তারপর বললেন: \"হে বান্দা, তোমাকে যখন এমন প্রবেশে প্রবেশ করানো হলো যা তোমার পছন্দ, আর উত্তম রিযিক দেওয়া হলো, তখন তুমি আর কী চাও?\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "These are a Companion's words, not a hadith of the Prophet ﷺ, and neither commentary grades the report. The verse says they will be pleased; he turns to one servant and says you. Whether the slain has a further merit is a question on which scholars differed, and the reflection on 22:58 sets out both sides. As we read him, Fadala (RA) was saying what would be enough for him. His story can steady a family whose loss drew no crowd.",
+            "bn": "কথাগুলো একজন সাহাবীর, নবী ﷺ-এর হাদীস নয়। বর্ণনাটির মান দুই তাফসীরের কোনোটিই বলে না। আয়াত বলছে, তাঁরা সন্তুষ্ট হবেন। তিনি একজন বান্দার দিকে ফিরে বলছেন, তুমি। নিহত ব্যক্তির বাড়তি মর্যাদা আছে কি না, তা নিয়ে আলিমদের মতভেদ আছে, দুই পক্ষের কথাই আছে ২২:৫৮ আয়াতের লেখায়। আমরা যেভাবে বুঝি, ফাদালা (রাঃ) বলছিলেন, তাঁর নিজের জন্য কতটুকু যথেষ্ট। যে পরিবারের শোকে ভিড় জমেনি, তাদের মনে এ ঘটনা সাহস দিতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word During a Long Watch",
+          "bn": "দীর্ঘ পাহারার দিনে এক সান্ত্বনা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir also brings a saying of the Prophet ﷺ here. Shurahbil ibn as-Simt had been stationed a long time before a fort in Byzantine land when Salman al-Farisi (RA) passed by and told him what he had heard about whoever dies keeping watch. The saying is in Sahih Muslim (1913), from Salman: such a person's deed keeps running, and so does his provision. Its wording is in the reflection on 3:200. The version Ibn Kathir takes from Ibn Abi Hatim ends by inviting the listener to recite 22:58 and our verse; Muslim's text does not have that ending.",
+            "bn": "ইবন কাসীর এখানে নবী ﷺ-এর একটি বাণীও আনেন। শুরাহবীল ইবনুস সিমত রোমানদের এলাকায় এক দুর্গের সামনে দীর্ঘদিন অবস্থান করছিলেন। তখন সালমান ফারসী (রাঃ) পাশ দিয়ে যাচ্ছিলেন। পাহারায় থাকা অবস্থায় যে মারা যায়, তার ব্যাপারে তিনি যা শুনেছেন, শুরাহবীলকে তা জানালেন। বাণীটি সালমান থেকেই সহীহ মুসলিমে (১৯১৩) আছে: তার আমল চলতে থাকে, রিযিকও চলতে থাকে। ভাষ্যটি আছে ৩:২০০ আয়াতের লেখায়। ইবন কাসীর ইবন আবী হাতিম থেকে যে রূপটি নেন, তার শেষে শ্রোতাকে ২২:৫৮ আর আমাদের আয়াতটি পড়তে বলা হয়েছে। মুসলিমের ভাষ্যে সেই অংশ নেই।"
+          },
+          {
+            "en": "From reports like this Ibn Kathir draws a wide circle. Whoever dies in Allah's way, emigrant or not, is covered: this verse, together with the sound hadiths, holds out to him a continuing provision and Allah's great kindness. As for whoever is killed in Allah's way, emigrant or not, he is alive with his Lord and provided for, as 3:169 says. Both remarks describe what Allah gives; whom He accepts is His to judge.",
+            "bn": "এ ধরনের বর্ণনা থেকে ইবন কাসীর বৃত্তটা বড় করে আঁকেন। আল্লাহর পথে যে মারা যায়, মুহাজির হোক বা না হোক, সে এর মধ্যে আছে। এই আয়াত আর সহীহ হাদীসগুলো মিলে তাকে শোনায় রিযিক চলতে থাকার কথা আর আল্লাহর বিরাট অনুগ্রহের কথা। আর যে আল্লাহর পথে নিহত হয়, মুহাজির হোক বা না হোক, সে তার রবের কাছে জীবিত ও রিযিকপ্রাপ্ত, যেমন ৩:১৬৯ আয়াতে আছে। আল্লাহ কী দেন, দুটি কথাতেই তার বর্ণনা। তিনি কাকে কবুল করেন, সে বিচার তাঁরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Travellers on One Road",
+          "bn": "এক পথে দুই মুসাফির"
+        },
+        "p": [
+          {
+            "en": "Wa-inna llaha la-'alimun halim: and indeed Allah is Knowing, Forbearing. Why Knowing? At-Tabari answers with two travellers. Allah knows who emigrates in His way, as distinct from someone who leaves home seeking spoils or some other worldly gain. Al-Muyassar draws the same line, between the one who goes out in His way and the one who goes out for this world. Al-Qurtubi reports from Ibn 'Abbas (RA) that He knows their intentions, and al-Baghawi has the same gloss without a name.",
+            "bn": "ওয়া ইন্নাল্লাহা লাআলীমুন হালীম: আর নিশ্চয়ই আল্লাহ সর্বজ্ঞ, পরম সহনশীল। সর্বজ্ঞ কেন? তাবারীর জবাবে দুজন মুসাফির। কে আল্লাহর পথে হিজরত করে আর কে ঘর ছাড়ে গনিমত বা দুনিয়ার অন্য কোনো লাভের খোঁজে, আল্লাহ তা আলাদা করে জানেন। মুয়াসসারও একই রেখা টানে: একজন বের হয় তাঁর পথে, আরেকজন বের হয় দুনিয়ার জন্য। কুরতুবী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, তিনি তাঁদের নিয়ত জানেন। বাগাভীও একই ব্যাখ্যা দেন, কারও নাম না নিয়ে।"
+          },
+          {
+            "en": "Others widen it. For Ibn Kathir, He knows who emigrates and strives in His way and who deserves this reward. As-Sa'di lets it cover everything: the outward and inward side of things, what came early and what came late. In our own picture, two people can leave by the same gate on the same morning, and neighbours will see one departure. The hadith in which al-Bukhari (1) places intention at the root of deeds takes emigration itself as its example; the reflection on 4:134 quotes it.",
+            "bn": "অন্যরা অর্থটা আরও বড় করেন। ইবন কাসীরের কাছে, কে তাঁর পথে হিজরত ও জিহাদ করে আর কে এই প্রতিদানের যোগ্য, তিনি তা জানেন। সা'দীর ব্যাখ্যায় সবকিছুই এর মধ্যে: বিষয়ের বাইরের দিক আর ভেতরের দিক, যা আগে ঘটেছে আর যা পরে। আমাদের নিজেদের একটা ছবি দিয়ে বলি: একই সকালে একই ফটক দিয়ে দুজন বেরোতে পারে, পাড়ার লোক দেখবে একই রকম যাওয়া। বুখারীর (১) যে হাদীস আমলের গোড়ায় নিয়তকে রাখে, সেখানে উদাহরণ হিসেবেও এসেছে হিজরত। ৪:১৩৪ আয়াতের লেখায় সেটি উদ্ধৃত আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forbearing With Those He Rewards",
+          "bn": "যাঁদের দেন, তাঁদের প্রতিও সহনশীল"
+        },
+        "p": [
+          {
+            "en": "The second name is glossed from two sides. At-Tabari looks at the disobedient among Allah's creation: He is forbearing with them, in that He does not hurry their punishment, and al-Muyassar agrees. As-Sa'di dwells on it. Creatures disobey Him and confront Him with enormities, and He, with all His power, does not rush to punish; He keeps His provision coming to them and extends His favour.",
+            "bn": "দ্বিতীয় নামটির ব্যাখ্যা আসে দুই দিক থেকে। তাবারী তাকান আল্লাহর সৃষ্টির মধ্যে যারা অবাধ্য তাদের দিকে: তিনি তাদের প্রতি সহনশীল, কারণ শাস্তি দিতে তাড়াহুড়ো করেন না। মুয়াসসারও তা-ই বলে। সা'দী কথাটা খুলে ধরেন। সৃষ্টি তাঁর নাফরমানি করে, বড় বড় গুনাহ নিয়ে তাঁর মুখোমুখি হয়। অথচ পূর্ণ ক্ষমতা থাকার পরও তিনি শাস্তি দিতে তাড়া করেন না। বরং তাদের রিযিক জারি রাখেন, অনুগ্রহ করে যান।"
+          },
+          {
+            "en": "The other side looks at the emigrants themselves. Ibn 'Abbas (RA), in al-Qurtubi, says He is forbearing about punishing them, and al-Baghawi says simply: with them. Ibn Kathir goes furthest. He forbears and overlooks, forgives their sins, and wipes those sins away through their emigration to Him and their reliance upon Him. On that reading, the people promised this entrance had sins to be forgiven. That emigration wipes out what came before it is also in Sahih Muslim (121); see the reflection on 20:73.",
+            "bn": "অন্য দিকটা তাকায় খোদ মুহাজিরদের দিকে। কুরতুবীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, তাঁদের শাস্তি দেওয়ার ব্যাপারে তিনি সহনশীল। বাগাভী শুধু বলেন, তাঁদের প্রতি। সবচেয়ে দূর পর্যন্ত যান ইবন কাসীর। তিনি সহ্য করেন, এড়িয়ে যান, তাঁদের গুনাহ মাফ করেন, আর তাঁর দিকে হিজরত ও তাঁর উপর তাওয়াক্কুলের কারণে সেসব গুনাহ মুছে দেন। এ ব্যাখ্যায়, যাঁদের এই প্রবেশের কথা দেওয়া হয়েছে, মাফ পাওয়ার মতো গুনাহ তাঁদেরও ছিল। হিজরত যে আগের গুনাহ মুছে দেয়, সে কথা সহীহ মুসলিমেও (১২১) আছে। ২০:৭৩ আয়াতের লেখাটি দেখুন।"
+          },
+          {
+            "en": "No commentator read here puts it in these words, but there is mercy in the order of the two names. Knowing alone could frighten a person: He sees the mixed motive, the complaint on the road, the old sin packed along with the clothes. Forbearing comes straight after it. A promise made with full knowledge of our faults can be leaned on.",
+            "bn": "এখানে পড়া কোনো তাফসীরকার কথাটা এভাবে বলেননি, তবু নাম দুটির ক্রমে বড় মমতা আছে। শুধু 'সর্বজ্ঞ' শুনলে মানুষ ভয় পেতে পারে। তিনি তো দেখেন নিয়তের ভেজাল, পথে নেমে অভিযোগ, কাপড়চোপড়ের সঙ্গে বয়ে আনা পুরোনো গুনাহ। ঠিক তার পরেই আসে 'সহনশীল'। আমাদের সব দোষ জেনেই যে কথা দেওয়া, তার উপর ভরসা করা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What You Can Leave Today",
+          "bn": "আজ আপনি যা ছাড়তে পারেন"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse makes a promise about people who emigrated in Allah's way and were then killed or died. It tells no one to fight, seek death or leave home, and it licenses nothing against any living person or community. The conquest as-Sa'di mentions is history, not a claim on anyone's town. No one may use this verse to name a particular person a martyr, or to cast doubt on why someone else left home; the intention is known to Allah. When emigration becomes a duty is a question for scholars of law.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি ওয়াদা করছে তাঁদের ব্যাপারে, যাঁরা আল্লাহর পথে হিজরত করেছেন, তারপর নিহত হয়েছেন বা মারা গেছেন। কাউকে সে লড়াই করতে, মৃত্যু খুঁজতে বা ঘর ছাড়তে বলে না, কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছুর অনুমতিও দেয় না। সা'দী যে বিজয়ের কথা বলেন তা ইতিহাস, কারও শহরের উপর দাবি নয়। এ আয়াত দেখিয়ে নির্দিষ্ট কাউকে শহীদ বলে ঘোষণা করা যায় না, কেউ কেন ঘর ছেড়েছে তা নিয়ে সন্দেহও ছড়ানো যায় না। নিয়ত আল্লাহ জানেন। হিজরত কখন ফরজ হয়, সে প্রশ্ন ফিকহের আলিমদের।"
+          },
+          {
+            "en": "For the rest of us there are smaller departures: an income that was never clean, a company that pulls us down, the last word in a quarrel. Leave one of them this week for Allah, and tell no one, since the One who needs to know already does. If an old fault says the door is not for you, remember which name comes last. Then ask in your own words: O Allah, You know why I left it. Be forbearing with what is still wrong in me, and bring me in by an entrance I will be pleased with.",
+            "bn": "আমাদের বাকিদের জন্য আছে ছোট ছোট ছেড়ে আসা: যে আয় কখনো পরিষ্কার ছিল না, যে সঙ্গ নিচে টানে, ঝগড়ায় শেষ কথাটা বলার জেদ। এ সপ্তাহে আল্লাহর জন্য এর একটা ছাড়ুন, কাউকে বলার দরকার নেই, যাঁর জানা দরকার তিনি জানেন। পুরোনো কোনো দোষ যদি বলে এ দরজা আপনার জন্য নয়, মনে করুন আয়াতের শেষ নামটি কী। তারপর নিজের ভাষায় চান: হে আল্লাহ, কেন ছেড়েছি আপনি জানেন। আমার মধ্যে এখনো যা ঠিক হয়নি, তার ব্যাপারে সহনশীল হোন, আর আমাকে এমন প্রবেশে প্রবেশ করান যাতে আমি সন্তুষ্ট হই।"
+          }
+        ]
+      }
+    ]
+  },
   "22:60": {
     "sections": [
       {
