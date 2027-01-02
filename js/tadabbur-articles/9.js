@@ -3319,6 +3319,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:27": {
+    "sections": [
+      {
+        "h": {
+          "en": "One More Then, After Hunayn",
+          "bn": "হুনায়নের পরে আরেকটি তারপর"
+        },
+        "p": [
+          {
+            "en": "Thumma yatubu Allahu min ba'di dhalika 'ala man yasha': then Allah turns in mercy, after that, to whom He wills. Twelve Arabic words close the passage on Hunayn. 9:25 told of the rout, 9:26 of stillness and unseen soldiers sent down, and of a punishment that fell on the other side. Another thumma follows, and nearly every commentary read here takes it as looking toward the people who had just lost.",
+            "bn": "সুম্মা ইয়াতূবুল্লাহু মিম বা'দি যালিকা 'আলা মাইঁ ইয়াশা': তারপর, এরও পরে, আল্লাহ যার প্রতি চান রহমত নিয়ে ফেরেন। হুনায়নের প্রসঙ্গ শেষ হচ্ছে বারোটি আরবি শব্দে। ৯:২৫ বলেছে পিছু হটার কথা। ৯:২৬ বলেছে প্রশান্তি আর অদেখা বাহিনী নেমে আসার কথা, আর অপর পক্ষের উপর নেমে আসা শাস্তির কথা। আরেকটি 'সুম্মা' এসেছে। এখানে পড়া প্রায় সব তাফসীরের মতে এবার দৃষ্টি তাদেরই দিকে, যারা এইমাত্র হেরেছে।"
+          },
+          {
+            "en": "Ibn 'Ashur hears in this thumma a step up in rank. He joins it to the sentence that opened 9:26, then Allah sent down His stillness, and says it points to the Islam of Hawazin after that defeat. That, he says, is a greater favour within the help given to the believers, because the army that had been their enemy was now Muslim alongside them, and they had nothing to fear from it after that day.",
+            "bn": "ইবন আশূর এই 'সুম্মা'-য় মর্যাদার এক ধাপ উপরে ওঠা শুনতে পান। ৯:২৬-এর শুরুর বাক্য, তারপর আল্লাহ তাঁর প্রশান্তি নাযিল করলেন, তার সঙ্গেই তিনি একে জুড়ে দেন। তাঁর মতে ইশারাটা সেই পরাজয়ের পর হাওয়াযিনের ইসলাম গ্রহণের দিকে। তিনি বলেন, মুমিনদের যে সাহায্য দেওয়া হয়েছিল, তার মধ্যে এটা আরও বড় অনুগ্রহ। কারণ যে বাহিনী ছিল শত্রু, তাঁরা এখন মুসলিম হয়ে পাশে দাঁড়িয়েছেন, সেদিনের পর তাঁদের নিয়ে আর ভয় রইল না।"
+          },
+          {
+            "en": "This needs saying plainly, and early. The verse describes what the text describes: one people, after one battle they had gathered to fight. It licenses nothing against any living person or community, calls no one to fight today, and puts no shame on anyone's descendants. Captives belonged to the wars of that age and are told of here as history; nothing here permits holding, harming or trading any human being now. What the verse itself says about the defeated is that Allah's mercy was still able to reach them.",
+            "bn": "একটা কথা শুরুতেই সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে তা-ই বর্ণনা করে: একটি জনগোষ্ঠী, আর একটি যুদ্ধ, যা লড়তে তারা নিজেরাই জড়ো হয়েছিল। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। আজ কাউকে লড়াইয়ে নামতেও এ আয়াত ডাকে না, কারও বংশধরের গায়ে লজ্জার দাগও দেয় না। বন্দী রাখা ছিল সে যুগের যুদ্ধের রীতি, এখানে তা শুধু ইতিহাস হিসেবে এসেছে। আজ কোনো মানুষকে আটকে রাখা, তার ক্ষতি করা বা তাকে কেনাবেচা করার অনুমতি এখানে কোথাও নেই। পরাজিতদের সম্পর্কে আয়াতটির নিজের কথা হলো, আল্লাহর রহমত তখনো তাদের কাছে পৌঁছাতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Makes the First Move?",
+          "bn": "প্রথম পা কার?"
+        },
+        "p": [
+          {
+            "en": "Yatubu is often said of a person who repents. Here the doer is Allah, and the turning falls 'ala, upon, someone. At-Tabari explains: then Allah favours whom He wills by enabling him to repent and turn back, and brings him round to His obedience. Ibn al-Jawzi says, He enables him to repent of associating partners with Allah. On this reading the repentance is itself part of the gift.",
+            "bn": "'ইয়াতূবু' ক্রিয়াটি মানুষের তওবা করার বেলায় প্রায়ই আসে। এখানে কাজটা আল্লাহর, আর তা এসে পড়ে কারও উপর, 'আলা। তাবারী বোঝান: তারপর আল্লাহ যার প্রতি চান অনুগ্রহ করেন, তাকে তওবা করার আর তাঁর দিকে ফেরার তাওফীক দেন, তাকে নিজের আনুগত্যের দিকে ফিরিয়ে আনেন। ইবনুল জাওযী বলেন, তিনি তাকে শিরক থেকে তওবা করার তাওফীক দেন। এভাবে পড়লে তওবাটাই সেই দানের অংশ।"
+          },
+          {
+            "en": "The Muyassar starts from the other end: whoever turned back from his disbelief after that and entered Islam, Allah accepts the repentance of whom He wills among them. Ar-Razi reports both sides. Scholars of his own circle say Allah may turn to some of them by removing disbelief from the heart and creating Islam in it. A scholar he calls al-Qadi says it means that if they accept Islam and repent, Allah accepts it. Ar-Razi calls the second weak, since the wording makes the turning come from Allah. We leave the difference standing.",
+            "bn": "মুয়াসসার শুরু করে অন্য প্রান্ত থেকে: এরপর যে তার কুফর ছেড়ে ফিরে এসে ইসলামে ঢুকেছে, তাদের মধ্যে যার প্রতি চান আল্লাহ তার তওবা কবুল করেন। রাযী দুই দিকের কথাই আনেন। তাঁর নিজের ধারার আলেমরা বলেন, আল্লাহ তাদের কারও কারও প্রতি ফিরতে পারেন এভাবে যে, অন্তর থেকে কুফর সরিয়ে সেখানে ইসলাম সৃষ্টি করেন। আল-কাদী নামে যাঁকে তিনি উল্লেখ করেন, তাঁর মতে অর্থ হলো, তারা ইসলাম আনলে আর তওবা করলে আল্লাহ তা কবুল করেন। রাযী দ্বিতীয়টিকে দুর্বল বলেন, কারণ বাক্যের ভাষায় ফেরাটা আসছে আল্লাহর কাছ থেকে। মতভেদটি এখানে মতভেদ হিসেবেই থাকল।"
+          },
+          {
+            "en": "As-Sa'di holds both ends of it. Allah has mercy on them, he writes, by enabling them to repent and obey, by overlooking their crimes, and by accepting their repentance. We would add 9:118, on three believers: then He turned to them so that they might turn. Their case was different, and that purpose is explained in more than one way, but the same verb comes in the same order: His turning, then theirs.",
+            "bn": "সা'দী দুই প্রান্তই ধরে রাখেন। তিনি লেখেন, আল্লাহ তাদের প্রতি দয়া করেন তওবা ও আনুগত্যের তাওফীক দিয়ে, তাদের অপরাধ এড়িয়ে গিয়ে, আর তাদের তওবা কবুল করে। এর সঙ্গে আমরা নিজেরা ৯:১১৮ যোগ করি, তিনজন মুমিনের কথা: তারপর তিনি তাঁদের প্রতি ফিরলেন, যাতে তাঁরা ফিরে আসেন। তাঁদের ব্যাপারটা আলাদা, সেই উদ্দেশ্যের ব্যাখ্যাও একাধিক। তবু একই ক্রিয়া সেখানেও একই ক্রমে আসে: আগে আল্লাহর ফেরা, তারপর তাঁদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Living, After That Day",
+          "bn": "সেদিনের পর যারা বেঁচে"
+        },
+        "p": [
+          {
+            "en": "Min ba'di dhalika, after that: after what? At-Tabari says, after the punishment in which those of them who perished were killed by the sword; so whom He wills means, from among the living. As-Sa'di turns it into history: Allah turned to many of those on whom the battle had fallen, and they came to the Prophet ﷺ as Muslims, repenting, and he gave them back their women and children.",
+            "bn": "মিম বা'দি যালিকা, এরও পরে। কিসের পরে? তাবারী বলেন, সেই শাস্তির পরে, যাতে তাদের একদল তলোয়ারে নিহত হয়েছিল। তাই 'যার প্রতি চান' মানে, যারা বেঁচে আছে তাদের মধ্য থেকে। সা'দী কথাটাকে ইতিহাসে নামিয়ে আনেন: যাদের উপর যুদ্ধের আঘাত পড়েছিল, তাদের অনেকের প্রতি আল্লাহ ফিরলেন। তাঁরা নবী ﷺ-এর কাছে এলেন মুসলিম হয়ে, তওবা করে, আর তিনি তাঁদের নারী ও সন্তানদের ফিরিয়ে দিলেন।"
+          },
+          {
+            "en": "Al-Qurtubi gives the clause a face. It means upon those who were routed, so that He guides them to Islam, such as Malik ibn 'Awf (RA), the chief at Hunayn, and those of his people who accepted Islam with him. Abu Hayyan names the same man, and adds that the verse carries a promise of forgiveness and mercy. Ibn Kathir says the Prophet ﷺ gave him a hundred camels and put him over his people as before. The example al-Qurtubi and Abu Hayyan choose for whom He wills is the commander of the other army.",
+            "bn": "কুরতুবী এই কথার একটা চেহারা দেখান। তাঁর মতে অর্থ হলো, যারা পরাজিত হয়েছিল তাদের উপর, ফলে তিনি তাদের ইসলামের পথ দেখান। যেমন হুনায়নের সেই সর্দার মালিক ইবন আওফ (রাঃ), আর তাঁর কওমের যাঁরা তাঁর সঙ্গে ইসলাম গ্রহণ করেছিলেন। আবু হাইয়ানও একই নাম নেন, সঙ্গে বলেন, আয়াতে ক্ষমা আর রহমতের ওয়াদা আছে। ইবন কাসীর বলেন, নবী ﷺ তাঁকে একশ উট দেন আর আগের মতোই নিজের কওমের দায়িত্বে রাখেন। 'যার প্রতি চান' কথাটির উদাহরণ দিতে কুরতুবী ও আবু হাইয়ান বেছে নিলেন অপর বাহিনীর সেনাপতিকেই।"
+          },
+          {
+            "en": "There is another old reading. As-Suyuti relays from Ibn al-Mundhir and Ibn Abi Hatim a saying of Ibn Abza: upon those who were routed away from the Prophet ﷺ on the day of Hunayn. As we read it, that most naturally means believers who fell back, though as-Suyuti adds no explanation. No other commentary read here reports it, and who is meant stays open. If they are included, they also came back at a call, as the reflection on 9:26 tells, and 3:155 had already said of those who turned back at Uhud that Allah has pardoned them. Neither reading lets anyone think less of any Companion.",
+            "bn": "পুরোনো আরেকটি মতও আছে। সুয়ূতী ইবনুল মুনযির ও ইবন আবী হাতিম থেকে ইবন আবযার একটি কথা আনেন: হুনায়নের দিন যারা নবী ﷺ-এর কাছ থেকে পিছু হটেছিল, তাদের উপর। আমাদের পাঠে, স্বাভাবিক অর্থে এঁরা সেই মুমিন, যাঁরা সেদিন সরে গিয়েছিলেন, যদিও সুয়ূতী নিজে কোনো ব্যাখ্যা যোগ করেননি। এখানে পড়া অন্য কোনো তাফসীর এ কথা আনেনি। কাদের কথা বলা হয়েছে, তা খোলাই থাকল। তাঁরাও যদি এর মধ্যে থাকেন, তবে ডাক শুনে তাঁরা ফিরেও এসেছিলেন, ৯:২৬-এর আলোচনায় তা আছে। আর উহুদে যাঁরা ফিরে গিয়েছিলেন তাঁদের সম্পর্কে ৩:১৫৫ আগেই বলেছে, আল্লাহ তাঁদের মাফ করে দিয়েছেন। দুই মতের কোনোটিতেই কোনো সাহাবীকে ছোট করে দেখার সুযোগ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Tense That Stays Open",
+          "bn": "ক্রিয়ার কালটি খোলা থাকল"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Ashur stops at the tense. Hawazin had already repented, yet the verse says yatubu, in the present. He unfolds two statements in it: then Allah turned to them, and Allah turns to whom He wills. The Muslims already knew about Hawazin; the present tense tells them that Allah deals in the same way with everyone who regrets and repents; it is not reserved for a single tribe.",
+            "bn": "ইবন আশূর থামেন ক্রিয়ার কালে। হাওয়াযিনের তওবা তো ঘটেই গেছে, অথচ আয়াত বলে 'ইয়াতূবু', ফেরেন। তিনি এর ভেতরে দুটি কথা একসঙ্গে দেখান: তারপর আল্লাহ তাদের প্রতি ফিরলেন, আর আল্লাহ যার প্রতি চান ফেরেন। হাওয়াযিনের কথা মুসলিমরা আগেই জানত। বর্তমান কাল তাদের জানিয়ে দেয়, যে-ই অনুতপ্ত হয়ে তওবা করে, আল্লাহ তার সঙ্গে এমনই করেন। এ শুধু এক গোত্রের জন্য তোলা নয়।"
+          },
+          {
+            "en": "'Ala man yasha', upon whom He wills. Al-Alusi explains: upon whom He wills to turn to among them, for a wisdom that calls for it. We notice that the phrase lets nobody claim a guarantee by name, and lets nobody announce that someone else is shut out. 9:15 says nearly the same words of people still being fought, and closes with Knowing, Wise. Here, after the fighting, they close with Forgiving, Merciful. That comparison is ours.",
+            "bn": "'আলা মাইঁ ইয়াশা', যার প্রতি তিনি চান। আলূসী বোঝান: তাদের মধ্যে যার প্রতি ফিরতে চান, এমন হিকমতের কারণে যা তা দাবি করে। আমরা খেয়াল করি, নিজের নামে নিশ্চয়তা দাবি করার সুযোগ কারও নেই, আবার অন্য কেউ বাদ পড়ে গেছে বলে ঘোষণা করার সুযোগও নেই। ৯:১৫ আয়াতে প্রায় একই কথা এসেছে এমন লোকদের নিয়ে, যাদের সঙ্গে তখনো লড়াই চলছে। তার শেষে আছে সর্বজ্ঞ, প্রজ্ঞাময়। এখানে লড়াইয়ের পরে সেই কথার শেষে এসেছে ক্ষমাশীল, দয়ালু। এই তুলনাটি আমাদের নিজেদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Delegation at al-Ji'rana",
+          "bn": "জি'রানায় প্রতিনিধিদল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir continues the story. The rest of Hawazin accepted Islam and caught up with the Prophet ﷺ near Makkah, at al-Ji'rana, close to twenty days after the battle. He let them choose between their captives and their wealth, and they chose the captives, 6,000 children and women, whom he returned to them. Al-Qurtubi has the figure of 6,000 from Sa'id ibn al-Musayyib, and 4,000 from an unnamed view.",
+            "bn": "এরপরের ঘটনা বলেন ইবন কাসীর। হাওয়াযিনের বাকি লোকেরা ইসলাম গ্রহণ করলেন, আর যুদ্ধের প্রায় বিশ দিন পরে মক্কার কাছে জি'রানায় এসে নবী ﷺ-এর নাগাল পেলেন। তিনি তাঁদের বেছে নিতে দিলেন, বন্দী নাকি সম্পদ। তাঁরা বেছে নিলেন বন্দীদের, ৬,০০০ শিশু ও নারী, আর তিনি সেই বন্দীদের ফিরিয়ে দিলেন। কুরতুবী ৬,০০০ সংখ্যাটি আনেন সাঈদ ইবনুল মুসায়্যিব থেকে, আর নাম না বলে আরেকটি মতে ৪,০০০।"
+          },
+          {
+            "en": "Al-Bukhari records the meeting (2307) from Marwan ibn al-Hakam and al-Miswar ibn Makhrama (RA). In gist: the delegates, now Muslims, asked for what they had lost. The Prophet ﷺ had waited for them for more than 10 days after returning from at-Ta'if. When they had chosen the captives, he stood before the Muslims, praised Allah, spoke of these people as brothers who had come in repentance, and said he thought it right to give their captives back. Anyone who wished could do this as a kindness; anyone who preferred to keep his claim would be repaid from the next gains Allah granted.",
+            "bn": "বুখারী এই সাক্ষাতের কথা এনেছেন (২৩০৭) মারওয়ান ইবনুল হাকাম ও মিসওয়ার ইবন মাখরামা (রাঃ) থেকে। সংক্ষেপে ঘটনাটি এই: প্রতিনিধিরা তখন মুসলিম, যা হারিয়েছিলেন তা ফেরত চাইলেন। তায়েফ থেকে ফিরে নবী ﷺ ১০ দিনেরও বেশি তাঁদের জন্য অপেক্ষা করেছিলেন। তাঁরা বন্দীদের বেছে নিলে তিনি মুসলিমদের সামনে দাঁড়িয়ে আল্লাহর প্রশংসা করলেন, এই মানুষদের পরিচয় দিলেন তওবা করে আসা ভাই হিসেবে, আর জানালেন, তাঁদের বন্দীদের ফিরিয়ে দেওয়াই তিনি ঠিক মনে করেন। যে চায়, সে অনুগ্রহ হিসেবে তা করতে পারে। আর যে নিজের দাবি রাখতে চায়, আল্লাহ এরপর প্রথম যে সম্পদ দেবেন, তা থেকে তাকে শোধ করে দেওয়া হবে।"
+          },
+          {
+            "en": "The narration does not mention this verse; it is the commentators who tie the event to it. Two of his words still answer it, and the observation is ours. He describes them as ta'ibin, from the same root as yatubu: the verse says that Allah turns, and he presents them as people who have turned. And he calls them brothers, the name 9:11 gives to those who repent, establish prayer and give zakah. Weeks earlier they had faced him in battle. That is not how he introduced them.",
+            "bn": "বর্ণনাটিতে এই আয়াতের উল্লেখ নেই, ঘটনাটিকে আয়াতের সঙ্গে জুড়েছেন তাফসীরকারেরা। তবু তাঁর দুটি শব্দ যেন আয়াতেরই জবাব। এই লক্ষ করাটা আমাদের নিজেদের। তিনি তাঁদের বলেন 'তাইবীন', শব্দটির ধাতু আর 'ইয়াতূবু'-র ধাতু একই। আয়াত বলে আল্লাহ ফেরেন, আর তিনি তাঁদের পরিচয় করিয়ে দেন এমন মানুষ হিসেবে, যাঁরা ফিরেছেন। আবার তিনি তাঁদের বলেন ভাই। যারা তওবা করে, নামায কায়েম করে আর যাকাত দেয়, ৯:১১ তাদের এই নামই দেয়। কয়েক সপ্তাহ আগে তাঁরা যুদ্ধে তাঁর মুখোমুখি হয়েছিলেন। কিন্তু সে পরিচয়ে তিনি তাঁদের পরিচয় দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nobody's Share Taken by Silence",
+          "bn": "চুপ থাকা মানে রাজি থাকা নয়"
+        },
+        "p": [
+          {
+            "en": "The gathering answered that they gave up their shares willingly. He did not settle for that, and sent them back so that their chiefs could report the decision; that wording is given in the reflection on 5:12. Ma'arif al-Qur'an dwells on it here: what belongs to a person may not be taken until it is certain that he agrees freely, and silence, whether from awe of the crowd or shame before people, is not sufficient proof.",
+            "bn": "সমবেত লোকেরা জবাব দিলেন, তাঁরা খুশি মনেই নিজেদের অংশ ছেড়ে দিচ্ছেন। তিনি তাতেই থামলেন না, তাঁদের ফেরত পাঠালেন, যেন সর্দাররা তাঁদের সিদ্ধান্ত জানান। সেই অংশের ভাষা আছে ৫:১২-এর আলোচনায়। মাআরিফুল কুরআন এখানে এ নিয়ে থামে: কারও প্রাপ্য জিনিস ততক্ষণ নেওয়া যায় না, যতক্ষণ না নিশ্চিত হওয়া যায় যে সে মন থেকে রাজি। ভিড়ের ভয়ে হোক বা মানুষের সামনে লজ্জায়, চুপ থাকাটা তার যথেষ্ট প্রমাণ নয়।"
+          },
+          {
+            "en": "Jurists, it adds, drew a rule from this: contributions should not be sought, even for a religious purpose, by leaning on one's office, power or influence, because many gentle people will give only to escape embarrassment. As we read it, the story behind the verse guards two groups at once. The defeated receive mercy, and the cost of that mercy is not quietly charged to people who never said yes.",
+            "bn": "মাআরিফ আরও বলে, ফকীহরা এখান থেকে একটি বিধান বের করেছেন: দ্বীনি কাজের জন্যও নিজের পদ, ক্ষমতা বা প্রভাব খাটিয়ে চাঁদা তোলা ঠিক নয়। কারণ অনেক ভদ্র মানুষ শুধু লজ্জা এড়াতেই দিয়ে দেন। আমাদের পাঠে আয়াতের পেছনের ঘটনাটি একসঙ্গে দুই দলকে আগলে রাখে। পরাজিতরা রহমত পায়। আর যারা কখনো হ্যাঁ বলেনি, সেই রহমতের দাম চুপিচুপি তাদের ঘাড়ে চাপানো হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pardon for What Went Before",
+          "bn": "আগের সবকিছুর মাফ"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu ghafurun rahim. At-Tabari gives each name its own work: Forgiving, of the sins of those who turn back, from among them and from others; Merciful to them, so that He does not punish them after they repent, nor hold those sins against them once they have returned. Tantawi says Allah does not call people to account, once they believe, for the disbelief that was theirs, and he cites 8:38, where those who cease are promised forgiveness for what has passed.",
+            "bn": "ওয়াল্লাহু গাফূরুর রাহীম। তাবারী দুটি নামকে আলাদা কাজ দেন। ক্ষমাশীল, কারণ তাদের মধ্য থেকে হোক বা অন্যদের, যারা ফিরে আসে তাদের গুনাহ তিনি মাফ করেন। দয়ালু, কারণ তওবার পর তিনি তাদের আর শাস্তি দেন না, ফিরে আসার পর সেই গুনাহ ধরে পাকড়াও করেন না। তানতাবী বলেন, ঈমান আনার পর আগের কুফরের জন্য আল্লাহ হিসাব নেন না। সঙ্গে তিনি ৮:৩৮ আনেন, যেখানে যারা থেমে যায় তাদের আগের সবকিছু মাফ করার ওয়াদা আছে।"
+          },
+          {
+            "en": "As-Sa'di turns the two names toward the reader. His forgiveness is vast and His mercy is general; He pardons great sins for those who repent. So let no one despair of His forgiveness and mercy, whatever sins and crimes he may have committed. Ibn 'Ashur hears in the close a general truth, that forgiving is Allah's way, and that He is merciful to His servants if they turn back to Him and give up associating partners with Him.",
+            "bn": "সা'দী নাম দুটিকে পাঠকের দিকে ঘুরিয়ে দেন। আল্লাহর মাগফিরাত বিশাল, রহমত ব্যাপক। যারা তওবা করে, তাদের বড় বড় গুনাহও তিনি মাফ করেন। তাই যত গুনাহ আর অপরাধই কেউ করে থাকুক, সে যেন তাঁর মাগফিরাত ও রহমত থেকে নিরাশ না হয়। ইবন আশূর এই শেষ কথায় একটি সাধারণ সত্য শোনেন: মাফ করা আল্লাহর শান, আর বান্দারা তাঁর দিকে ফিরলে এবং তাঁর সঙ্গে শরীক করা ছেড়ে দিলে তিনি তাদের প্রতি দয়ালু।"
+          },
+          {
+            "en": "Al-Qurtubi ends his comment with a mother. He relays from Ibn 'Abbas (RA), without a chain, that on the day of Awtas a woman ran about crying for a lost child, found him and held him close, and that the Prophet ﷺ told his Companions that Allah's mercy is greater than hers. Sahih Muslim, he says, has it in its sense. The narration there (2754) comes from 'Umar (RA), names no battle, and makes the same comparison. The reflection on 6:12 retells it from al-Bukhari; 20:38 has it in full.",
+            "bn": "কুরতুবী তাঁর আলোচনা শেষ করেন এক মাকে দিয়ে। ইবন আব্বাস (রাঃ) থেকে তিনি সনদ ছাড়া আনেন, আওতাসের দিন এক নারী হারানো সন্তানের জন্য কেঁদে কেঁদে ছুটছিলেন। তারপর তাকে পেয়ে বুকে টেনে নিলেন। নবী ﷺ তখন সাহাবীদের জানালেন, আল্লাহর রহমত এই মায়ের মমতার চেয়েও বেশি। কুরতুবী বলেন, সহীহ মুসলিমে এটি কাছাকাছি অর্থে আছে। সেখানকার বর্ণনাটি (২৭৫৪) উমর (রাঃ) থেকে, তাতে কোনো যুদ্ধের নাম নেই, তবে তুলনাটি একই। ৬:১২-এর আলোচনায় ঘটনাটি বুখারী থেকে বলা হয়েছে, আর ২০:৩৮-এর আলোচনায় আছে পুরো বর্ণনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Write Nobody Off",
+          "bn": "কাউকে বাতিলের খাতায় নয়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an takes one instruction from this verse: believers should not write off people who have been defeated in war, because Allah may yet give them the ability to embrace Islam, and the delegation of Hawazin proves it. Even with an enemy, it says, the objective is not to subdue them but to bring them to guidance, and that effort should not be neglected at any time.",
+            "bn": "মাআরিফুল কুরআন এ আয়াত থেকে একটি নির্দেশনা নেয়: যুদ্ধে যারা হেরেছে, মুমিনরা যেন তাদের বাতিলের খাতায় না তোলে। কারণ আল্লাহ হয়তো তাদের ইসলাম গ্রহণের তাওফীক দেবেন, হাওয়াযিনের প্রতিনিধিদলই তার প্রমাণ। মাআরিফের ভাষায়, শত্রুর বেলাতেও লক্ষ্য তাকে দমানো নয়, হেদায়েতের দিকে আনা, আর সেই চেষ্টায় কখনো ঢিল দেওয়া চলে না।"
+          },
+          {
+            "en": "What follows is our own reflection. Few of us have a battlefield, but most of us have a list: someone who broke a trust, a relative we stopped naming in du'a, a person whose worst day has become our whole idea of them. The verse does not send a wronged person back into harm, or cancel a just claim. It asks us to leave the next line unwritten. 60:7 speaks in the same spirit: perhaps Allah will put affection between you and those of them you have held as enemies.",
+            "bn": "এরপরের কথাগুলো আমাদের নিজেদের ভাবনা। যুদ্ধক্ষেত্র আমাদের অল্প কজনেরই আছে, কিন্তু তালিকা আছে প্রায় সবার। কেউ বিশ্বাস ভেঙেছে। কোনো আত্মীয়ের নাম দোয়ায় নেওয়া ছেড়ে দিয়েছি। কারও জীবনের সবচেয়ে খারাপ দিনটাকেই তার পুরো পরিচয় বানিয়ে ফেলেছি। যার উপর অন্যায় হয়েছে তাকে এ আয়াত আবার ক্ষতির মুখে ফিরতে বলে না, ন্যায্য দাবি ছাড়তেও বলে না। শুধু চায়, পরের লাইনটা আমরা খালি রাখি। ৬০:৭-এ একই সুর: হয়তো আল্লাহ তোমাদের আর তাদের মধ্যে যাদের তোমরা শত্রু জেনেছ, তাদের মাঝে ভালোবাসা গড়ে দেবেন।"
+          },
+          {
+            "en": "The list can hold our own name as well. Some readers know a day when they stood on the wrong side, or ran from the right one. The wrong was real. Min ba'di dhalika, after that, is where this verse places mercy. So ask Allah today to guide a person you had given up on. Then bring Him one thing of your own that you thought too late to mend, and ask Him to turn to you, so that you can turn to Him.",
+            "bn": "সেই তালিকায় আমাদের নিজের নামও থাকতে পারে। কোনো কোনো পাঠকের এমন দিন আছে, যেদিন তিনি দাঁড়িয়েছিলেন ভুল পক্ষে, অথবা পালিয়েছিলেন সঠিক পক্ষ থেকে। ভুলটা সত্যিই ঘটেছিল। মিম বা'দি যালিকা, এরও পরে: এ আয়াত রহমতকে রাখে ঠিক সেখানেই। তাই যার আশা ছেড়ে দিয়েছিলেন, এমন কারও জন্য আজ আল্লাহর কাছে হেদায়েত চান। তারপর নিজের এমন একটা বিষয় তাঁর সামনে রাখুন, যা শুধরানোর সময় পেরিয়ে গেছে ভেবেছিলেন। চান, তিনি যেন আপনার প্রতি ফেরেন, যাতে আপনি তাঁর দিকে ফিরতে পারেন।"
+          }
+        ]
+      }
+    ]
+  },
   "9:28": {
     "sections": [
       {

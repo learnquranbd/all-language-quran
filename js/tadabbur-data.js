@@ -83075,6 +83075,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Come to the Qur'an wanting the truth and ask Allah to make you hear it; what lies in another person's heart is His to know, not yours to judge.",
     "lessonBn": "সত্যটা চাই, এই মন নিয়ে কুরআনের কাছে আসুন আর আল্লাহর কাছে শোনার তাওফীক চান। অন্যের অন্তরে কী আছে তা জানেন তিনি, সে বিচার আপনার নয়।"
+  },
+  "9:27": {
+    "reflectionEn": "The battle is over. One side has been beaten, its families taken, its wealth gone. The sentence before this one named that as a punishment, and the story could have ended there. Instead comes one more then: after that, Allah turns in mercy to whom He wills, and Allah is Forgiving, Merciful. Within weeks, people who had gathered to fight the Prophet ﷺ stood before him as believers and were called brothers. I keep a quieter list of my own, of people I have finished with and a few I no longer pray for. Some days my own name is on it. This verse does not ask me to pretend no wrong was done. It asks whether I have put a full stop where Allah has written then.",
+    "reflectionBn": "যুদ্ধ শেষ। এক পক্ষ হেরেছে, তাদের পরিবার বন্দী, সম্পদ হাতছাড়া। ঠিক আগের বাক্যে একে বলা হয়েছে শাস্তি। কাহিনি সেখানেই ফুরিয়ে যেতে পারত। কিন্তু আরেকটা 'তারপর' এসে গেল: এরপরও আল্লাহ যার প্রতি চান রহমত নিয়ে ফেরেন, আর আল্লাহ ক্ষমাশীল, দয়ালু। কয়েক সপ্তাহের মধ্যেই, যারা নবী ﷺ-এর বিরুদ্ধে লড়তে জড়ো হয়েছিল, তাঁরা তাঁর সামনে এসে দাঁড়ালেন মুমিন হয়ে, আর ডাক পেলেন ভাই বলে। আমারও একটা চুপচাপ তালিকা আছে। যাদের হিসাব আমি চুকিয়ে ফেলেছি, যাদের জন্য আর দোয়াও করি না। কোনো কোনো দিন সেই তালিকায় আমার নিজের নামও থাকে। অন্যায় হয়নি, এমন ভান করতে এ আয়াত বলে না। শুধু জিজ্ঞেস করে, আল্লাহ যেখানে 'তারপর' লিখেছেন, আমি কি সেখানে দাঁড়ি টেনে দিয়েছি?",
+    "pointsEn": [
+      "Whose story have I decided is finished, and what would change if I left the next line to Allah?",
+      "Is there someone who wronged me for whom I could ask guidance today, even while I keep a safe distance?",
+      "When a person comes back changed, do I greet who they are now, or who they were then?",
+      "Which old fault of mine do I treat as too large for the One who calls Himself Forgiving, Merciful?",
+      "The last time everyone said yes to me, did I check whether each of them was free to say no?"
+    ],
+    "pointsBn": [
+      "কার কাহিনি আমি শেষ বলে ধরে নিয়েছি? পরের লাইনটা আল্লাহর হাতে ছেড়ে দিলে কী বদলাত?",
+      "আমার উপর অন্যায় করেছে এমন কারও জন্য কি আজ হেদায়েত চাইতে পারি, নিজে নিরাপদ দূরত্বে থেকেও?",
+      "কেউ যখন বদলে ফিরে আসে, আমি কি আজকের মানুষটাকে স্বাগত জানাই, নাকি আগের মানুষটাকেই দেখি?",
+      "যিনি নিজেকে বলেন ক্ষমাশীল, দয়ালু, তাঁর সামনে আমার কোন পুরোনো গুনাহকে আমি এত বড় ভাবছি যেন তার মাফ নেই?",
+      "শেষবার সবাই যখন আমার কথায় হ্যাঁ বলেছিল, তাদের প্রত্যেকের না বলার সুযোগ ছিল কি না, আমি কি খোঁজ নিয়েছিলাম?"
+    ],
+    "lessonEn": "Write no one off, yourself included: after defeat and after wrong, Allah still turns to whom He wills, so keep asking guidance for others and forgiveness for yourself.",
+    "lessonBn": "কাউকে বাতিলের খাতায় তুলবেন না, নিজেকেও না। পরাজয়ের পরেও, অন্যায়ের পরেও আল্লাহ যার প্রতি চান ফেরেন। তাই অন্যের জন্য হেদায়েত আর নিজের জন্য মাফ চাইতে থাকুন।"
   }
 };
 
