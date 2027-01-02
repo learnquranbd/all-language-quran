@@ -4004,7 +4004,7 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "Set the verse beside the one before it and a strain appears. A ruler calls a people a handful of scraps, and in the same act he sends gatherers through every city to raise an army against them. If they were truly negligible, a garrison would do. The speech that begins here does not end here, either. Its next two lines, 26:55 and 26:56, follow at once: wa-innahum lana la-gha'izun, and they are enraging us, and wa-inna la-jami'un hadhirun, and we are a host, all on guard.",
+            "en": "Set the verse beside the one before it and a strain appears. A ruler calls a people a handful of scraps, and in the same act he sends gatherers through every city to raise an army against them. If they were truly negligible, a garrison would do. The speech that begins here does not end here, either. Its next two lines, 26:55 and 26:56, follow at once: wa-innahum lana la-gha'izun, and they are enraging us, and wa-inna la-jami'un haadhirun, and we are a host, all on guard.",
             "bn": "আয়াতটিকে আগের আয়াতের পাশে রাখলে একটা টানাপোড়েন চোখে পড়ে। একজন শাসক একটি জাতিকে বলছে মুঠোভর টুকরো। আর ঠিক তখনই তাদের বিরুদ্ধে সেনা জোগাড় করতে প্রতিটি শহরে সংগ্রাহক পাঠাচ্ছে। তারা যদি সত্যিই নগণ্য হতো, এক দল প্রহরীই যথেষ্ট ছিল। তা ছাড়া যে বক্তৃতা এখানে শুরু, তা এখানেই শেষ নয়। পরের দুটি বাক্য, ২৬:৫৫ ও ২৬:৫৬, সঙ্গে সঙ্গে আসে: ওয়া ইন্নাহুম লানা লাগা-ইযূন, আর তারা আমাদের রাগিয়ে তুলেছে। ওয়া ইন্না লাজামী'উন হা-যিরূন, আর আমরা সবাই মিলে সদা সতর্ক এক বাহিনী।"
           },
           {
