@@ -471,6 +471,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "76:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Grateful or Ungrateful",
+          "bn": "কৃতজ্ঞ নাকি অকৃতজ্ঞ, তার পরের কথা"
+        },
+        "p": [
+          {
+            "en": "Inna a'tadna lil-kafirina salasila wa aghlalan wa sa'ira: indeed, We have prepared for the disbelievers chains and shackles and a blaze. It is six words in Arabic, and it is a verse of warning. The verse before it, 76:3, ended on a pair of words, grateful and ungrateful, and the reflection there stays with that choice. Ibn Ashur says that such a pair makes listeners want to know what comes of each state. This sentence begins the answer.",
+            "bn": "ইন্না আ'তাদনা লিল-কাফিরীনা সালাসিলা ওয়া আগলালাও ওয়া সাঈরা: নিশ্চয়ই আমি কাফিরদের জন্য প্রস্তুত করে রেখেছি শিকল, বেড়ি আর জ্বলন্ত আগুন। আরবিতে ছয়টি শব্দ, আর আয়াতটি সতর্কবাণীর। আগের আয়াত ৭৬:৩ শেষ হয়েছিল একজোড়া শব্দে: কৃতজ্ঞ আর অকৃতজ্ঞ। সেই বেছে নেওয়ার কথা আছে ওই আয়াতের আলোচনায়। ইবন আশূর বলেন, এমন জোড়া শুনলে শ্রোতার জানতে ইচ্ছা করে, কোন অবস্থার ফল কী। এই বাক্য থেকে তার জবাব শুরু।"
+          },
+          {
+            "en": "At-Tabari keeps gratitude in view when he explains who is meant: those who were ungrateful for Our favour and went against Our command. Al-Qurtubi looks at both groups together. Allah, he says, gave duties to people of sound mind and enabled them to do what He commanded; then whoever disbelieves has punishment, and whoever affirms His oneness and gives thanks has reward. In his account the warning falls on people who had been given the means to do otherwise.",
+            "bn": "কারা উদ্দেশ্য, তা বোঝাতে গিয়ে তাবারী শোকরের প্রসঙ্গটা ধরে রাখেন: যারা আমার নিয়ামতের অকৃতজ্ঞতা করেছে আর আমার আদেশের বিরুদ্ধে গেছে। কুরতুবী দুই দলকে একসঙ্গে দেখেন। তিনি বলেন, আল্লাহ বিবেকবান মানুষকে দায়িত্ব দিয়েছেন, আর যা আদেশ করেছেন তা করার সামর্থ্যও দিয়েছেন। এরপর যে কুফরি করে তার জন্য শাস্তি, আর যে তাওহীদ মানে ও শোকর করে তার জন্য সওয়াব। তাঁর বর্ণনায় এ সতর্কবাণী এমন লোকদের জন্য, অন্য পথে চলার সামর্থ্য যাদের দেওয়া হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Warning Speaks First",
+          "bn": "সতর্কবাণী আগে কেন"
+        },
+        "p": [
+          {
+            "en": "In 76:3 the grateful are named first, yet the disbelievers are answered first. Several commentators ask why. Ibn Ashur's reason is nearness: the ungrateful were the last ones mentioned, so the sentence takes them up at once. Tantawi gives the same reason and adds another. The recompense of the disbelievers was to be stated in brief, he says, and that of the believers told in detail after it, so the short account goes ahead of the long one.",
+            "bn": "৭৬:৩ আয়াতে আগে এসেছে কৃতজ্ঞ, অথচ জবাবে আগে এল কাফিরদের কথা। কেন, এ প্রশ্ন তুলেছেন কয়েকজন তাফসীরকার। ইবন আশূরের উত্তর হলো নৈকট্য: অকৃতজ্ঞের উল্লেখ ছিল সবার শেষে, তাই বাক্যটা সঙ্গে সঙ্গে তাকেই ধরেছে। তানতাবী একই কারণ দেখান, সঙ্গে আরেকটা যোগ করেন। তাঁর মতে কাফিরদের প্রতিফল বলা হবে সংক্ষেপে, আর মুমিনদেরটা তার পরে বিস্তারিত। তাই ছোট কথাটা আগে, লম্বাটা পরে।"
+          },
+          {
+            "en": "Abu as-Su'ud offers further reasons, and al-Alusi's list is close to his. A warning is the weightier thing to mention and does more good. It is better for a speech to open and close with the believers. And their description is long, so placing it first might disturb the balance of the passage. He compares 3:106, where the brightened faces are named before the darkened ones, and the darkened are then spoken of first.",
+            "bn": "আবুস সুঊদ আরও কিছু কারণ দেন, আলূসীর তালিকাও প্রায় একই। সতর্ক করার কথাটা বেশি জরুরি, উপকারও তাতে বেশি। কথার শুরু আর শেষ মুমিনদের দিয়ে হওয়াই সুন্দর। তা ছাড়া মুমিনদের বর্ণনা লম্বা, সেটা আগে আনলে গোটা অংশের ভারসাম্য নষ্ট হতে পারত। তিনি ৩:১০৬ আয়াতের সঙ্গে তুলনা করেন। সেখানে উজ্জ্বল মুখের নাম আসে কালো মুখের আগে, অথচ এরপর আগে বলা হয় কালো মুখের লোকদের কথা।"
+          },
+          {
+            "en": "One of those reasons deserves a second look: the good a warning does. It can only do that good to someone who is still able to act on it. The proportions of the surah say something too, though this is our own observation and not a commentator's. The warning takes one verse. The account of the righteous, what they did and what they are given, runs from 76:5 to 76:22, a count the reflection on 76:5 also makes.",
+            "bn": "এর মধ্যে একটা কারণের দিকে আবার তাকানো যাক: সতর্কবাণীর উপকার। সে উপকার শুধু তারই হতে পারে, যার এখনো কিছু করার সুযোগ আছে। সূরার মাপটাও কিছু বলে, যদিও এটা আমাদের নিজেদের পর্যবেক্ষণ, কোনো তাফসীরকারের কথা নয়। সতর্কবাণী নিয়েছে একটিমাত্র আয়াত। আর নেককারেরা কী করেছে এবং কী পাবে, সে বর্ণনা চলেছে ৭৬:৫ থেকে ৭৬:২২ পর্যন্ত; ৭৬:৫-এর আলোচনাতেও এ হিসাব আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Prepared, and Said With Stress",
+          "bn": "প্রস্তুত, আর জোর দিয়ে বলা"
+        },
+        "p": [
+          {
+            "en": "A'tadna means We have made ready. Ar-Razi explains the verb through the word 'atid: a thing is prepared so that it is at hand whenever it is needed, and he cites 50:23, where the same word is used. Ibn Ashur looks at the spelling. The scholars of the language, he says, did not settle whether the root has two d's, as in a'adda, or a t and a d; he thinks it more likely that these are two verbs from two dialects. The surah's last verse, 76:31, uses a'adda.",
+            "bn": "আ'তাদনা মানে আমি প্রস্তুত করে রেখেছি। রাযী ক্রিয়াটি বোঝান 'আতীদ' শব্দ দিয়ে: জিনিসটা এমনভাবে তৈরি রাখা, যেন দরকার হলেই হাতের কাছে পাওয়া যায়। প্রমাণ হিসেবে তিনি আনেন ৫০:২৩, যেখানে এই শব্দটিই আছে। ইবন আশূর নজর দেন বানানে। তিনি বলেন, ধাতুতে 'আআদ্দা'র মতো দুটি দাল, নাকি একটি তা ও একটি দাল, ভাষাবিদেরা তার মীমাংসা করেননি। তাঁর কাছে বেশি সম্ভাব্য হলো, এ দুটি দুই অঞ্চলের ভাষা থেকে আসা দুটি আলাদা ক্রিয়া। সূরার শেষ আয়াত ৭৬:৩১-এ আছে 'আআদ্দা'।"
+          },
+          {
+            "en": "The sentence opens with inna, indeed. Ibn Ashur hears dread in that stress: whoever threatens and then emphasises it has let it be known that the threat will not be relaxed. The verb is in the past tense, and ar-Razi reports a discussion about that. Scholars on his side took it as evidence that the Fire, with its chains, has already been created. A scholar he calls al-Qadi replied that a threat so certain is spoken of as if it were there. Ar-Razi answers that the plain sense is not left without need. We report the exchange and give no verdict on it.",
+            "bn": "বাক্যের শুরু 'ইন্না' দিয়ে, মানে নিশ্চয়ই। এই জোরের ভেতরে ইবন আশূর ভয় জাগানোর সুর শোনেন: যে হুঁশিয়ারি দেয়, তারপর তা জোর দিয়ে বলে, সে জানিয়ে দেয় যে এতে কোনো ছাড় নেই। ক্রিয়াটি অতীত কালের, আর তা নিয়ে এক আলোচনা শোনান রাযী। তাঁর পক্ষের আলিমেরা একে প্রমাণ ধরেছেন যে শিকলসহ জাহান্নাম আগেই সৃষ্টি হয়ে আছে। যাঁকে তিনি 'কাযী' বলেন, তাঁর জবাব: এত নিশ্চিত হুঁশিয়ারির কথা এমনভাবে বলা হয়, যেন তা সামনেই আছে। রাযী উত্তর দেন, একান্ত প্রয়োজন না হলে সরাসরি অর্থ থেকে সরে আসা হয় না। আমরা আলোচনাটা শুধু জানালাম, কোনো রায় দিলাম না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Chains, Shackles and Blaze, Briefly",
+          "bn": "শিকল, বেড়ি, আগুন: অল্প কথায়"
+        },
+        "p": [
+          {
+            "en": "Salasil is the plural of silsila, a chain. The commentators do not all say the same about where it goes. The Muyassar speaks of the feet. Muqatil, as Ibn al-Jawzi relays him, puts the chains on the necks and the shackles on the hands. Tantawi says that people are led by them. At-Tabari says only that they are held fast with them. Al-Qurtubi recalls the length given in 69:32, which has its own reflection.",
+            "bn": "সালাসিল হলো সিলসিলার বহুবচন, মানে শিকল। শিকল কোথায় পরানো হবে, সে ব্যাপারে তাফসীরকারদের কথা এক নয়। মুয়াসসার বলে পায়ের কথা। ইবনুল জাওযীর উদ্ধৃতিতে মুকাতিল বলেন, শিকল গলায় আর বেড়ি হাতে। তানতাবীর মতে শিকল দিয়ে তাদের চালিয়ে নেওয়া হবে। তাবারী শুধু বলেন, তা দিয়ে শক্ত করে বাঁধা হবে। কুরতুবী মনে করিয়ে দেন ৬৯:৩২ আয়াতে বলা দৈর্ঘ্যের কথা, সে আয়াতের আলাদা আলোচনা আছে।"
+          },
+          {
+            "en": "Aghlal is the plural of ghull. At-Tabari, and several commentators after him, explain it as what ties the hands up to the neck. Ibn Ashur describes a large iron ring set on the neck, with the chain attached to it, and he reads 40:71 beside this verse, as Ibn Kathir does. The reflections on 13:5 and 36:8 say more about the word. Sa'ir is a fire that has been kindled; Ibn Ashur says it began as a description, a fire fed with more fuel, and then became a name for Hell.",
+            "bn": "আগলাল হলো গুল্ল-এর বহুবচন। তাবারী আর তাঁর পরের কয়েকজন তাফসীরকারের ব্যাখ্যায় এ এমন বাঁধন, যা হাতকে গলার সঙ্গে বেঁধে রাখে। ইবন আশূর বর্ণনা দেন গলায় পরানো লোহার বড় এক বেষ্টনীর, যার সঙ্গে শিকল জোড়া থাকে। এ আয়াতের পাশে তিনি ৪০:৭১ রেখে পড়েন, ইবন কাসীরও তা-ই করেন। শব্দটি নিয়ে আরও কথা আছে ১৩:৫ ও ৩৬:৮-এর আলোচনায়। সাঈর মানে জ্বালিয়ে তোলা আগুন। ইবন আশূর বলেন, শুরুতে এটি ছিল বিশেষণ, জ্বালানি দিয়ে বাড়ানো আগুন; পরে তা জাহান্নামের নাম হয়ে গেছে।"
+          },
+          {
+            "en": "As-Sa'di goes on to quote 4:56 and says plainly that the punishment of those he is describing has no end. We pass on his words and add no picture to them. The verse itself is sparing. It names three things and then leaves the subject. A reader who feels its weight from those three words has heard it properly, and nothing is gained by imagining more.",
+            "bn": "সা'দী এরপর ৪:৫৬ উদ্ধৃত করেন আর সোজাসুজি বলেন, যাদের কথা তিনি বলছেন তাদের এ শাস্তির শেষ নেই। তাঁর কথাটা আমরা পৌঁছে দিলাম, তাতে নিজেদের কোনো ছবি যোগ করলাম না। আয়াতটি নিজেই সংযত। তিনটি জিনিসের নাম বলে, তারপর প্রসঙ্গ ছেড়ে দেয়। এই তিন শব্দেই যিনি কথাটার ভার টের পান, তিনি ঠিকমতোই শুনেছেন। এর বেশি কল্পনা করে কোনো লাভ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Salasila, or Salasilan",
+          "bn": "সালাসিলা, নাকি সালাসিলান"
+        },
+        "p": [
+          {
+            "en": "The first of the three nouns is recited in two ways. Al-Qurtubi lists Nafi', al-Kisa'i, Abu Bakr from 'Asim and Hisham from Ibn 'Amir as reading salasilan, with tanwin, when they join it to the next word; Ibn Ashur adds Abu Ja'far. The rest read salasila, without it. On Ibn 'Amir the books are not at one: al-Baghawi and Ibn al-Jawzi list him among those who leave the tanwin out, and al-Alusi reports the same of Hisham's transmission from him. We leave that difference as it stands.",
+            "bn": "তিনটি শব্দের প্রথমটি দুইভাবে তিলাওয়াত হয়। কুরতুবীর তালিকায় নাফি, কিসাঈ, আসিম থেকে আবু বকর আর ইবন আমির থেকে হিশাম পরের শব্দের সঙ্গে মিলিয়ে পড়ার সময় তানবীনসহ পড়েন 'সালাসিলান'। ইবন আশূর এঁদের সঙ্গে আবু জা'ফরের নাম যোগ করেন। বাকিরা তানবীন ছাড়া পড়েন 'সালাসিলা'। ইবন আমিরের বেলায় বইগুলোর বর্ণনা এক নয়। বাগাভী ও ইবনুল জাওযী তাঁকে রাখেন তানবীন ছাড়া পড়া কারীদের মধ্যে, আর তাঁর থেকে হিশামের বর্ণনা নিয়ে আলূসীও একই কথা জানান। এ অমিল আমরা যেমন আছে তেমনই রেখে দিলাম।"
+          },
+          {
+            "en": "How each reader stops on the word is a further matter, with a final alif or without it, and the commentaries do not all report it alike. They do speak of the written form. Ibn Ashur says that every copy of the mushaf sent out to the cities had an alif after the second lam. Al-Qurtubi relays from Abu 'Ubayd that he saw the word written with that alif in the mushaf of 'Uthman (RA), and that he chose the tanwin in keeping with the script.",
+            "bn": "শব্দটিতে এসে কোন কারী কীভাবে থামেন, শেষে আলিফসহ নাকি আলিফ ছাড়া, সেটা আরেক প্রশ্ন। সব তাফসীরে তার বর্ণনা এক রকম নয়। লেখার রূপ নিয়েও তাঁরা কথা বলেন। ইবন আশূর জানান, বিভিন্ন শহরে পাঠানো মুসহাফের প্রতিটি কপিতে দ্বিতীয় লামের পরে আলিফ ছিল। আবু উবাইদ থেকে কুরতুবী বর্ণনা করেন, তিনি উসমান (রাঃ)-এর মুসহাফে শব্দটি ওই আলিফসহ লেখা দেখেছেন, আর লিপির সঙ্গে মিল রেখে তানবীনের পাঠ বেছে নিয়েছেন।"
+          },
+          {
+            "en": "A plural of this shape does not normally take tanwin, so the scholars explain why it does here. Al-Akhfash, in al-Qurtubi, relates that some Arabs gave tanwin to nearly every word that usually goes without it. Ibn Ashur, Abu as-Su'ud and al-Alusi hear the word matching its neighbours, aghlalan and sa'iran. Ibn Ashur then reminds the reader that the readings are transmissions that were heard. None of the commentaries read here draws a different meaning from the two, and neither is preferred on this page.",
+            "bn": "এই গড়নের বহুবচনে সাধারণত তানবীন হয় না। এখানে কেন হলো, আলিমেরা তা বুঝিয়ে দেন। কুরতুবীর উদ্ধৃতিতে আখফাশ জানান, যেসব শব্দে সাধারণত তানবীন হয় না, কিছু আরব তার প্রায় সবগুলোতেই তানবীন দিত। ইবন আশূর, আবুস সুঊদ ও আলূসীর কানে শব্দটি মিলে যায় পাশের দুই শব্দ 'আগলালান' ও 'সাঈরান'-এর সঙ্গে। ইবন আশূর এরপর মনে করিয়ে দেন, কিরাআত হলো শুনে শুনে বর্ণিত হয়ে আসা পাঠ। এখানে পড়া কোনো তাফসীর দুই পাঠ থেকে আলাদা অর্থ বের করে না, আর এ লেখাও কোনোটিকে এগিয়ে রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not for Fear of Escape",
+          "bn": "পালানোর ভয়ে বাঁধা নয়"
+        },
+        "p": [
+          {
+            "en": "Why would anyone in the Fire need to be shackled? Al-Qurtubi brings an answer from al-Hasan. The shackles were not put on the necks of its people because they had been too much for their Lord to hold; they were put there to humble them. Tantawi says the same of the hands gathered to the necks: it is by way of abasement. On this explanation nobody there is being kept from getting away, for no one could.",
+            "bn": "জাহান্নামে কাউকে আবার বেড়ি পরানোর দরকার কী? হাসানের একটি উত্তর আনেন কুরতুবী। জাহান্নামের লোকদের গলায় বেড়ি এ জন্য পরানো হয়নি যে তাদের ধরে রাখা তাদের রবের সাধ্যের বাইরে ছিল। পরানো হয়েছে তাদের অপদস্থ করতে। গলার সঙ্গে হাত বেঁধে রাখার ব্যাপারে তানতাবীও একই কথা বলেন: এ তাদের লাঞ্ছিত করার জন্য। এই ব্যাখ্যায় পালানো ঠেকানোর কোনো প্রশ্ন নেই, কারণ পালানোর সাধ্যই কারও নেই।"
+          },
+          {
+            "en": "Who are they? As-Sa'di describes them by what they did: they disbelieved in Allah, denied His messengers and were bold in disobeying Him. Abu as-Su'ud ties them back to the verse before. They are those individuals, he says, out of the human beings whom We guided to the way. So the people of this verse are not strangers to guidance in his reading. The road had been shown to them as it was shown to the grateful.",
+            "bn": "এরা কারা? সা'দী তাদের পরিচয় দেন কাজ দিয়ে: তারা আল্লাহকে অস্বীকার করেছে, তাঁর রাসূলদের মিথ্যা বলেছে, আর গুনাহের কাজে দুঃসাহস দেখিয়েছে। আবুস সুঊদ তাদের জুড়ে দেন আগের আয়াতের সঙ্গে। তাঁর ভাষায়, যে মানুষকে আমি পথ দেখিয়েছি, এরা তাদেরই মধ্যকার লোক। তাঁর পাঠে তাই এ আয়াতের লোকেরা হিদায়াতের খবর না পাওয়া কেউ নয়। কৃতজ্ঞদের যেমন পথ দেখানো হয়েছিল, এদেরও তেমনি।"
+          },
+          {
+            "en": "This needs saying plainly. The verse speaks of what Allah has prepared for the Hereafter, and the judgement is His. It licenses nothing against any living person or community. It is no model for how people may treat a prisoner or an opponent, and it gives no one leave to say that a neighbour, a relative or a people will end here. How a living person will meet Allah is not known to us, and that includes ourselves.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আখিরাতের জন্য আল্লাহ যা প্রস্তুত রেখেছেন, আয়াতটি সে কথা বলে, আর বিচার তাঁরই হাতে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। বন্দি বা প্রতিপক্ষের সঙ্গে কেমন আচরণ করা যাবে, এ তার নমুনাও নয়। কোনো প্রতিবেশী, আত্মীয় বা জাতির পরিণতি এটাই হবে, এমন কথা বলার অধিকারও কাউকে দেয় না। জীবিত কেউ কোন অবস্থায় আল্লাহর সামনে দাঁড়াবে, তা আমরা জানি না, নিজেদের বেলায়ও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While the Hands Are Free",
+          "bn": "হাত দুটো যতদিন খোলা"
+        },
+        "p": [
+          {
+            "en": "Under the word aghlal al-Qurtubi places a saying of the Companion Abu ad-Darda' (RA), through Jubayr ibn Nufayr. He used to say: \"Raise these hands to Allah, glorious is His praise, before they are shackled with the shackles\" (our translation). Al-Qurtubi names no book for it and says nothing about its strength. It is a Companion's advice, not presented as a hadith, and we prove nothing by it. None of the commentaries read here explains this verse by a hadith of the Prophet ﷺ or gives an occasion for its revelation.",
+            "bn": "আগলাল শব্দের আলোচনায় কুরতুবী সাহাবী আবুদ দারদা (রাঃ)-এর একটি কথা এনেছেন, জুবাইর ইবন নুফাইরের সূত্রে। তিনি বলতেন: \"বেড়িতে বাঁধা পড়ার আগেই এই হাতগুলো আল্লাহর দিকে তোলো, মহান তাঁর প্রশংসা।\" (আমাদের অনুবাদ) কথাটা কোন বইয়ে আছে, কুরতুবী তা জানাননি, বর্ণনাটি কতটা মজবুত তাও বলেননি। এটি একজন সাহাবীর নসিহত, হাদীস হিসেবে পেশ করা হয়নি, আর আমরা এ দিয়ে কিছু প্রমাণও করছি না। এখানে পড়া কোনো তাফসীর নবী ﷺ-এর কোনো হাদীস দিয়ে এ আয়াতের ব্যাখ্যা করেনি, নাযিলের কোনো উপলক্ষও জানায়নি।"
+          },
+          {
+            "en": "His sentence turns the verse from a picture into a use of time. The hands it mentions are the ones we have now, and they can still be lifted in prayer. They can be opened as well. This next link is ours: 17:29 uses a word from the same root for a miser, whose hand is chained to his neck, and four verses after this one, in 76:8, the righteous give food to the needy, the orphan and the captive. A hand that gives today is already out of one kind of shackle.",
+            "bn": "তাঁর এই একটা বাক্যে আয়াতটা আর শুধু ছবি থাকে না, হয়ে ওঠে সময় কাজে লাগানোর তাগিদ। যে হাতের কথা তিনি বলছেন, সে তো আমাদের আজকের হাত, দোয়ায় এখনো তোলা যায়। খুলেও দেওয়া যায়। পরের যোগসূত্রটা আমাদের নিজেদের। ১৭:২৯ আয়াতে কৃপণের হাতকে বলা হয়েছে গলার সঙ্গে বাঁধা, শব্দটি এসেছে একই ধাতু থেকে। আর এর চারটি আয়াত পরে, ৭৬:৮-এ, নেককারেরা মিসকীন, ইয়াতীম আর বন্দিকে খাবার দেয়। যে হাত আজ দিতে পারে, এক ধরনের বেড়ি থেকে সে এখনই মুক্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For a Reader Who Is Afraid",
+          "bn": "যে পাঠক ভয় পেয়েছেন, তাঁর জন্য"
+        },
+        "p": [
+          {
+            "en": "If this verse frightens you, look at what stands on either side of it. Before it is 76:3: We guided him to the way. After it is 76:5, where the righteous drink from a cup, and the reflection there takes up that gift. Ma'arif al-Qur'an marks the turn with the words on the other hand, and speaks of huge bounties. Fear that makes a person look for the way again is doing what a warning is for.",
+            "bn": "এ আয়াত পড়ে ভয় লাগলে দুই পাশে কী আছে, একবার দেখুন। আগে আছে ৭৬:৩: আমি তাকে পথ দেখিয়ে দিয়েছি। পরে আছে ৭৬:৫, সেখানে নেককারেরা পেয়ালা থেকে পান করছে, আর সে নিয়ামতের কথা আছে ওই আয়াতের আলোচনায়। মাআরিফুল কুরআন মোড়টা ধরিয়ে দেয় 'অন্যদিকে' বলে, তারপর জানায় বিশাল সব নিয়ামতের কথা। যে ভয় মানুষকে আবার পথ খুঁজতে পাঠায়, সে ভয় সতর্কবাণীর কাজটাই করছে।"
+          },
+          {
+            "en": "A general narration, not tied to this verse, keeps fear and hope together. In Sahih al-Bukhari (6469), from Abu Hurayra (RA), the Prophet ﷺ tells of mercy made in a hundred parts, ninety-nine of them kept with Allah, and says that even a disbeliever who knew all the mercy with Allah would not give up on Paradise, while a believer who knew all the punishment with Him would not feel safe from the Fire. The reflection on 15:49 gives it more fully. Neither half of it lets anyone settle their own end in advance, so your fear is a reason to turn to Him and not a verdict on you.",
+            "bn": "ভয় আর আশা দুটোকে একসঙ্গে ধরে রাখে একটি সাধারণ হাদীস, যা এ আয়াতের সঙ্গে যুক্ত নয়। সহীহ বুখারীতে (৬৪৬৯) আবু হুরায়রা (রাঃ)-এর বর্ণনায় নবী ﷺ জানান, রহমতকে একশ ভাগ করা হয়েছে, তার নিরানব্বই ভাগ আল্লাহ নিজের কাছে রেখেছেন। তিনি বলেন, আল্লাহর কাছে কত রহমত আছে তার সবটা জানলে কাফিরও জান্নাতের আশা ছাড়ত না, আর তাঁর কাছে কত শাস্তি আছে তার সবটা জানলে মুমিনও নিজেকে আগুন থেকে নিরাপদ ভাবত না। ১৫:৪৯-এর আলোচনায় হাদীসটি আরও বিস্তারিত আছে। আগেভাগে নিজের পরিণতি ধরে নেওয়ার সুযোগ এ হাদীসের কোনো অংশেই নেই। তাই আপনার ভয় তাঁর দিকে ফেরার কারণ, আপনার ব্যাপারে কোনো রায় নয়।"
+          },
+          {
+            "en": "So the verse can be used tonight in a small way. Name one favour and thank Allah for it aloud, since the surah set gratitude against its opposite just before this. Raise both hands and ask Him to forgive a particular thing and to keep you on the way He showed. Then give something, even a plate of food, without waiting for thanks, as 76:9 describes. None of this is hard, and all of it belongs to people whose hands are still free.",
+            "bn": "আজ রাতেই ছোট করে এ আয়াত কাজে লাগানো যায়। একটা নিয়ামতের নাম ধরে মুখে আল্লাহর শোকর করুন, কারণ ঠিক এর আগেই সূরা শোকর আর অকৃতজ্ঞতাকে মুখোমুখি রেখেছে। দুই হাত তুলে নির্দিষ্ট একটা গুনাহের মাফ চান, আর চান তাঁর দেখানো পথে টিকে থাকার তাওফিক। তারপর কাউকে কিছু দিন, এক থালা খাবার হলেও, ধন্যবাদের অপেক্ষা না করে, যেমনটা ৭৬:৯ আয়াতে আছে। এর কোনোটাই কঠিন নয়, আর সবটাই তাদের জন্য, যাদের হাত এখনো খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "76:5": {
     "sections": [
       {

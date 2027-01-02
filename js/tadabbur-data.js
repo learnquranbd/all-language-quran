@@ -82177,6 +82177,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Bring your tiredness to the One whom no tiredness touches, and keep to the good you are able to carry, without shame that you need rest.",
     "lessonBn": "যাঁকে কোনো ক্লান্তি স্পর্শ করে না, নিজের ক্লান্তি তাঁর কাছেই নিয়ে যান। যতটুকু নেক আমল বইতে পারেন ততটুকু ধরে রাখুন, আর বিশ্রাম লাগে বলে লজ্জা পাবেন না।"
+  },
+  "76:4": {
+    "reflectionEn": "The surah has just said that we were shown the way, and that a person answers with thanks or with ingratitude. Then comes one verse of warning: chains, shackles and a blaze, made ready for the disbelievers. It is short, and it is not softened. Straight after it the surah turns to the righteous and stays with them for many verses. A warning given beforehand is a mercy, because it finds me while I can still turn. It names nobody I know, and it is not mine to hang on anyone. So I let it send me towards my Lord. My hands are free tonight. I can raise them and ask, open them and give, and thank the One who showed me the way.",
+    "reflectionBn": "সূরা এইমাত্র জানাল, পথ আমাদের দেখানো হয়েছে। মানুষ তার জবাব দেয় শোকর দিয়ে, নয়তো অকৃতজ্ঞতা দিয়ে। তারপর সতর্কবাণীর একটিমাত্র আয়াত: কাফিরদের জন্য প্রস্তুত আছে শিকল, বেড়ি আর জ্বলন্ত আগুন। কথাটা ছোট, কিন্তু নরম করে বলা নয়। এর ঠিক পরেই সূরা ফিরে যায় নেককারদের দিকে, আর বহু আয়াত ধরে তাদের কথাই বলে। আগেভাগে সাবধান করে দেওয়া এক রহমত, কারণ কথাটা আমার কাছে পৌঁছায় ফেরার সময় থাকতে। আমার চেনা কারও নাম এখানে নেই, কারও গায়ে এ আয়াত সেঁটে দেওয়াও আমার কাজ নয়। তাই এ ভয় আমাকে আমার রবের দিকেই নিয়ে যাক। আজ রাতে আমার হাত দুটো খোলা। এ হাত তুলে চাইতে পারি, খুলে দিতে পারি, আর যিনি পথ দেখিয়েছেন তাঁর শোকর করতে পারি।",
+    "pointsEn": [
+      "When a verse of warning is recited, do I think first of myself, or of someone else I would like to hear it?",
+      "Which favour from Allah have I been using without thanking Him for it?",
+      "What have my hands done this week that I would be glad to find on that Day, and what would I want to undo?",
+      "Does fear of Allah bring me closer to Him, or do I let it turn into despair and stay away?",
+      "What is one step back towards Him that I can take before I sleep tonight?"
+    ],
+    "pointsBn": [
+      "সতর্কবাণীর আয়াত শুনলে আমার কি আগে নিজের কথা মনে পড়ে, নাকি এমন কারও কথা, যাকে আয়াতটা শোনাতে ইচ্ছা করে?",
+      "আল্লাহর কোন নিয়ামত আমি ভোগ করে চলেছি, অথচ তার শোকর করিনি?",
+      "এ সপ্তাহে আমার হাত এমন কী করেছে, যা সেদিন দেখলে খুশি হব? আর কোনটা মুছে ফেলতে চাইব?",
+      "আল্লাহর ভয় কি আমাকে তাঁর কাছে টানে, নাকি সেই ভয়কে নিরাশা হতে দিয়ে আমি দূরেই থেকে যাই?",
+      "আজ রাতে ঘুমানোর আগে তাঁর দিকে ফেরার কোন একটা পদক্ষেপ আমি নিতে পারি?"
+    ],
+    "lessonEn": "Hear the warning while there is still time: raise your free hands to Allah, open them to people, thank Him for the way He showed you, and leave judging others to Him.",
+    "lessonBn": "সময় থাকতে সতর্কবাণী শুনুন: খোলা হাত দুটো আল্লাহর দিকে তুলুন, মানুষের জন্য খুলে দিন, দেখানো পথের জন্য তাঁর শোকর করুন, আর অন্যের বিচার তাঁর উপর ছেড়ে দিন।"
   }
 };
 
