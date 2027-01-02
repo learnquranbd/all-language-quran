@@ -82537,6 +82537,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take care before you set out, welcome good company where you can, and once you have prepared, leave the outcome to Allah.",
     "lessonBn": "পথে নামার আগে সাবধান হোন, যেখানে পারেন ভালো সঙ্গী নিন, আর প্রস্তুতি শেষে ফলটা আল্লাহর উপর ছেড়ে দিন।"
+  },
+  "11:111": {
+    "reflectionEn": "One verse earlier, judgement was held back by a word Allah had already spoken. Someone might wonder whether held back means let go. This verse answers in ten Arabic words, stress upon stress: each of them, your Lord will surely pay them their deeds in full. Each, so nobody is lost in the crowd. In full, so nothing is shaved off a small kindness because no one saw it. Then comes the reason: He is aware of what they do. I often want my payment early, as thanks, as an apology, as proof that I was right. Some of that may never come here. What I can do today is ask forgiveness for what I would dread to meet, and send ahead a deed I would gladly have handed back.",
+    "reflectionBn": "ঠিক আগের আয়াতে বিচার থেমে ছিল আল্লাহর আগেই বলা একটি কথার কারণে। কারও মনে হতে পারে, থেমে থাকা মানে কি ছেড়ে দেওয়া? এ আয়াত জবাব দেয় দশটি আরবি শব্দে, জোরের উপর জোর দিয়ে: তাদের প্রত্যেককে আপনার রব তাদের আমল পুরোপুরি বুঝিয়ে দেবেনই। প্রত্যেককে, তাই ভিড়ে কেউ হারায় না। পুরোপুরি, তাই কেউ দেখেনি বলে ছোট্ট একটা ভালো কাজ থেকে কিছু কাটা যায় না। তারপর আসে কারণ: তারা যা করে, তিনি তার খবর রাখেন। আমি প্রায়ই পাওনাটা আগেভাগে চাই। কখনো ধন্যবাদ, কখনো কারও দুঃখপ্রকাশ, কখনো আমিই যে ঠিক ছিলাম তার প্রমাণ। এর কিছু হয়তো এ দুনিয়ায় কোনোদিন আসবে না। আজ আমি যা পারি তা হলো, যার মুখোমুখি হতে ভয় পাই তার জন্য মাফ চাওয়া, আর এমন একটা আমল আগে পাঠিয়ে দেওয়া, যা ফেরত পেলে আমি খুশি হব।",
+    "pointsEn": [
+      "Which good deed of mine still waits for a thank you, and could I let it wait for Allah instead?",
+      "If today were handed back to me exactly as I lived it, which hour would I be glad to receive?",
+      "Is there something I owe a person, a debt, a wage or an apology, that I can settle in full this week?",
+      "When a wrong goes unanswered for a long time, do I start to believe that nobody is keeping count?",
+      "What do I do differently when I remember that He is aware of it, and not only the people around me?"
+    ],
+    "pointsBn": [
+      "আমার কোন ভালো কাজটা এখনো কারও ধন্যবাদের অপেক্ষায় আছে? সেই অপেক্ষাটা কি আমি আল্লাহর জন্য রেখে দিতে পারি?",
+      "আজকের দিনটা যেভাবে কাটিয়েছি ঠিক সেভাবেই যদি ফেরত পাই, কোন সময়টুকু হাতে নিতে ভালো লাগবে?",
+      "কারও কাছে আমার কি কোনো দেনা আছে, টাকা, মজুরি বা ক্ষমা চাওয়া, যা এ সপ্তাহেই পুরোপুরি মিটিয়ে দিতে পারি?",
+      "কোনো অন্যায়ের জবাব অনেক দিন না এলে আমি কি ভাবতে শুরু করি যে কেউ হিসাব রাখছে না?",
+      "শুধু আশপাশের মানুষ নয়, তিনিও এর খবর রাখেন, এ কথা মনে থাকলে আমি কোন কাজটা অন্যভাবে করি?"
+    ],
+    "lessonEn": "A delayed reckoning is not a cancelled one. Your Lord repays deeds in full, so do good without waiting to be noticed, and leave the settling of accounts to Him.",
+    "lessonBn": "হিসাব পিছিয়ে যাওয়া মানে বাতিল হয়ে যাওয়া নয়। আপনার রব আমলের বদলা পুরোপুরি দেন। তাই কেউ দেখল কি না সে অপেক্ষা না করে ভালো কাজ করুন, আর হিসাব মেটানোর ভার তাঁর হাতে ছেড়ে দিন।"
   }
 };
 

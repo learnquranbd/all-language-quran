@@ -12819,6 +12819,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:111": {
+    "sections": [
+      {
+        "h": {
+          "en": "Held Back Is Not Let Go",
+          "bn": "থেমে থাকা মানে ছেড়ে দেওয়া নয়"
+        },
+        "p": [
+          {
+            "en": "The verse before this one held something back. People had differed over the Book given to Musa (AS), and only a word already spoken by Allah kept the judgement between them from falling at once (11:110). Is a judgement put off a judgement dropped? The next verse answers in ten Arabic words. Wa inna kullan lamma la-yuwaffiyannahum rabbuka a'malahum: and each of them, your Lord will surely pay them their deeds in full. Then it gives the ground for the promise: He is aware of what they do.",
+            "bn": "আগের আয়াতে একটা ব্যাপার থেমে ছিল। মূসা (আঃ)-কে দেওয়া কিতাব নিয়ে মানুষ মতভেদ করেছিল। আল্লাহর আগেই বলা একটি কথার কারণেই তাদের মধ্যকার ফয়সালা তখনই নেমে আসেনি (১১:১১০)। বিচার পিছিয়ে গেলে কি তা বাতিল হয়ে যায়? পরের আয়াত জবাব দেয় দশটি আরবি শব্দে। ওয়া ইন্না কুল্লাল লাম্মা লাইউওয়াফফিয়ান্নাহুম রাব্বুকা আ'মালাহুম: আর তাদের প্রত্যেককে আপনার রব তাদের আমল পুরোপুরি বুঝিয়ে দেবেনই। তারপর আসে এ ওয়াদার ভিত্তি: তারা যা করে, তিনি তার খবর রাখেন।"
+          },
+          {
+            "en": "Ibn 'Ashur calls the sentence a tadhyil, a closing remark laid over the accounts that came before it. Ar-Razi says what it settles. The one whose punishment came early and the one whose punishment was delayed, the one who believed the messengers and the one who denied them, all stand alike in this: Allah will pay them in full for their deeds in the Hereafter. Tantawi adds that those who differed over the Book will be gathered with everyone else on the Day of Resurrection. In our own words, delay moves the date and leaves the debt.",
+            "bn": "ইবন আশূর বাক্যটিকে বলেন তাযয়ীল, মানে আগের ঘটনাগুলোর উপর টানা শেষ কথা। এতে কী মীমাংসা হলো, তা বলেন রাযী। কারও শাস্তি এসেছে তাড়াতাড়ি, কারওটা পিছিয়েছে। কেউ রাসূলদের সত্য বলে মেনেছে, কেউ মিথ্যা বলেছে। একটি জায়গায় সবাই সমান: আখিরাতে আল্লাহ তাদের আমলের বদলা পুরোপুরি দেবেন। তানতাবী যোগ করেন, কিতাব নিয়ে যারা মতভেদ করেছিল, কিয়ামতের দিন অন্য সবার সঙ্গে তাদেরও একত্র করা হবে। আমাদের নিজেদের ভাষায়: দেরি হলে তারিখ সরে, দেনা মুছে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each of Whom?",
+          "bn": "প্রত্যেকে, কিন্তু কাদের?"
+        },
+        "p": [
+          {
+            "en": "Kullan means each, and the verse does not say each of whom. Az-Zamakhshari and Ibn 'Ashur explain that its tanwin, the n sound at its end, stands in for a noun left unsaid: each of them. Az-Zamakhshari fills the gap from the verse before, with all who differed over the Book, and al-Alusi adds that this means the believers and the disbelievers among them. At-Tabari looks further back. They are all those whose stories We have told you in this surah, O Muhammad. Al-Muyassar likewise speaks of the differing peoples whose news was told.",
+            "bn": "কুল্লান মানে প্রত্যেকে। কিন্তু কাদের প্রত্যেকে, আয়াত তা বলে দেয় না। যামাখশারী ও ইবন আশূর বুঝিয়ে বলেন, শব্দের শেষের তানবীন, মানে ওই 'ন' ধ্বনি, বসেছে একটি না-বলা শব্দের জায়গায়: তাদের প্রত্যেকে। যামাখশারী ফাঁকা জায়গাটা ভরেন আগের আয়াত থেকে: কিতাব নিয়ে যারা মতভেদ করেছিল, তাদের সবাই। আলূসী জুড়ে দেন, এর মানে তাদের মধ্যকার মুমিন ও কাফির দুই দলই। তাবারী তাকান আরও পেছনে। হে মুহাম্মাদ, এ সূরায় যাদের কাহিনি আমি আপনাকে শুনিয়েছি, তারা সবাই। মুয়াসসারও বলে সেই ভিন্ন ভিন্ন জাতির কথা, যাদের খবর জানানো হয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi has each of the nations listed so far, and then adds: so too your people, O Muhammad. Ibn 'Ashur gathers three groups: the people of the towns, the idolaters who are being hinted at, and those followers of Musa (AS) who differed over the Book. Abu Hayyan says the apparent sense is general, covering believer and disbeliever, and he also records a narrower view from Muqatil, that it means the disbelievers of this community. So the circle is drawn in different sizes. Whoever stands inside it, Ibn 'Ashur says, not one of them slips away.",
+            "bn": "কুরতুবীর মতে, এ পর্যন্ত যেসব জাতির কথা একে একে এসেছে, তাদের প্রত্যেকে। তারপর তিনি যোগ করেন: হে মুহাম্মাদ, আপনার কওমও তেমনি। ইবন আশূর তিনটি দলকে একসঙ্গে আনেন: সেই জনপদগুলোর মানুষ, যে মুশরিকদের দিকে ইশারা করা হচ্ছে তারা, আর মূসা (আঃ)-এর অনুসারীদের মধ্যে যারা কিতাব নিয়ে মতভেদ করেছিল। আবু হাইয়ান বলেন, বাহ্যিক অর্থটা ব্যাপক, মুমিন-কাফির সবাই এর ভেতরে। মুকাতিলের একটি সংকীর্ণ মতও তিনি আনেন: এরা এই উম্মতের কাফিররা। বৃত্তটা তাই কেউ আঁকেন বড়, কেউ ছোট। তবে ভেতরে যে-ই থাকুক, ইবন আশূর বলেন, তাদের একজনও ফসকে যাবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Ways to Recite It",
+          "bn": "পড়ার চারটি ধরন"
+        },
+        "p": [
+          {
+            "en": "Two small words here are recited in different ways, and Tantawi says that several readings of this verse have been handed down. The first word is either inna, with a doubled nun, or in, with the nun light. The second is either lamma, with a doubled mim, or a light lama. Abu Hayyan counts four pairings among the seven reciters. Nafi' and the reciter Ibn Kathir lighten both. Ibn 'Amir, Hamza and Hafs double both, as in the text shown with this reflection. The reciter Abu Bakr, who like Hafs transmits from 'Asim, lightens the first and doubles the second. Al-Kisa'i and Abu 'Amr do the reverse.",
+            "bn": "এখানে ছোট দুটি শব্দ ভিন্ন ভিন্নভাবে পড়া হয়। তানতাবী বলেন, এ আয়াতের কয়েকটি কিরাআত পরম্পরায় চলে এসেছে। প্রথম শব্দটি হয় 'ইন্না', নূনে তাশদীদ দিয়ে, নয়তো হালকা নূনে 'ইন'। দ্বিতীয়টি হয় 'লাম্মা', মীমে তাশদীদ দিয়ে, নয়তো হালকা 'লামা'। আবু হাইয়ানের হিসাবে সাতজন কারীর মধ্যে এভাবে চারটি জোড়া হয়। কারী নাফি' ও কারী ইবন কাসীর দুটোই হালকা পড়েন। ইবন আমির, হামযা ও হাফস দুটোতেই তাশদীদ দেন, এ আলোচনার সঙ্গে দেখানো আয়াতটিও তেমন। কারী আবু বকর, যিনি হাফসের মতোই আসিম থেকে বর্ণনা করেন, প্রথমটি হালকা আর দ্বিতীয়টি তাশদীদ দিয়ে পড়েন। কিসাঈ ও আবু আমর পড়েন ঠিক উল্টোভাবে।"
+          },
+          {
+            "en": "Does the promise change with the reading? The light in still affirms; it is inna with its nun lightened. With the light lama, al-Baghawi gives the sense simply: each of them, He will surely pay them in full. Al-Farra', as al-Qurtubi relays him, hears the word who inside it: each of them is someone whom He will surely pay. The commentator Ibn Kathir says that the readings of this verse are many and that they come back to one meaning. Whichever way a reciter says it, each is still paid, and paid in full.",
+            "bn": "কিরাআত বদলালে কি ওয়াদাটাও বদলে যায়? হালকা 'ইন'ও কথাকে নিশ্চিতই করে, এটি আসলে 'ইন্না', শুধু নূনটা হালকা হয়েছে। হালকা 'লামা' পড়লে বাগাভীর দেওয়া অর্থটা সোজা: তাদের প্রত্যেককে তিনি অবশ্যই পুরোপুরি দেবেন। কুরতুবীর আনা মতে ফাররা এর ভেতরে শোনেন 'যে' শব্দটি: তাদের প্রত্যেকে এমন একজন, যাকে তিনি অবশ্যই পুরোপুরি দেবেন। মুফাসসির ইবন কাসীর বলেন, এ আয়াতের কিরাআত অনেক, তবে সেগুলোর অর্থ ফিরে আসে একই জায়গায়। কারী যেভাবেই পড়ুন, প্রত্যেকেই পাবে, আর পাবে পুরোপুরি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Grammarian Says Allah Knows",
+          "bn": "ব্যাকরণবিদ যখন বলেন আল্লাহ জানেন"
+        },
+        "p": [
+          {
+            "en": "The doubled lamma gave the grammarians much to discuss, and one of them objected to it. Abu Hayyan will not have it. How can a reading handed down by so many be a mistake, he asks, when the example held against it is not even built like the verse? Better, he says, to have spoken as al-Kisa'i did. Al-Qurtubi gives al-Kisa'i's words: Allah knows best about this reading, and I do not know an explanation for it. A master of Arabic met a recitation he could not explain, and the limit he named, as we hear it, was his own and not the recitation's.",
+            "bn": "তাশদীদের 'লাম্মা' নিয়ে ব্যাকরণবিদেরা অনেক আলোচনা করেছেন। একজন এতে আপত্তিও তোলেন। আবু হাইয়ান তা মানতে রাজি নন। তিনি প্রশ্ন তোলেন, এত মানুষের হাত ধরে আসা কিরাআত ভুল হয় কী করে? আর এর বিরুদ্ধে যে উদাহরণ দেওয়া হয়েছে, তার গড়ন তো এ আয়াতের মতোই নয়। তাঁর মতে, কিসাঈর মতো করে বলাই ভালো ছিল। কিসাঈর কথাটা আছে কুরতুবীর কাছে: এই কিরাআত সম্পর্কে আল্লাহই ভালো জানেন, এর কোনো ব্যাখ্যা আমার জানা নেই। আরবি ভাষার এক ইমাম এমন কিরাআত পেলেন যা তিনি ব্যাখ্যা করতে পারেন না। আমরা যেভাবে বুঝি, সীমাটা তিনি দেখালেন নিজের জানার, কিরাআতের নয়।"
+          },
+          {
+            "en": "Others did offer explanations. At-Tabari reports one from some Kufan grammarians, that the word is a longer phrase made short, and Tantawi spells out the sense: each of them belongs to those whom your Lord will surely pay. Abu 'Ubayd, as Abu Hayyan relays him, derives it from a verb for gathering: all of them together, He will surely pay. Al-Alusi prefers the sense not yet, and says Ibn Hisham held it too: up to now they have not been paid in full, and they will be. Heard that way, we would add, the verse speaks straight to the waiting in 11:110. This reflection ranks none of them.",
+            "bn": "অন্যেরা অবশ্য ব্যাখ্যা দিয়েছেন। কূফার কয়েকজন ব্যাকরণবিদ থেকে তাবারী একটি জানান: শব্দটি আসলে লম্বা একটি কথার ছোট রূপ। তাতে অর্থ কী দাঁড়ায়, তানতাবী তা খুলে বলেন: তাদের প্রত্যেকে সেই মানুষদেরই একজন, যাদের আপনার রব অবশ্যই পুরোপুরি দেবেন। আবু হাইয়ানের আনা মতে আবু উবাইদ শব্দটিকে জোড়েন জড়ো করার এক ক্রিয়ার সঙ্গে: তাদের সবাইকে একসঙ্গে তিনি অবশ্যই পুরোপুরি দেবেন। আলূসীর কাছে 'এখনো হয়নি' অর্থটাই বেশি ভালো, আর তিনি জানান ইবন হিশামের মতও তা-ই: এখন পর্যন্ত তাদের পুরোপুরি দেওয়া হয়নি, তবে দেওয়া হবে। এভাবে শুনলে, কথাটা আমাদের নিজেদের, আয়াতটি সোজা ১১:১১০-এর অপেক্ষার জবাব দেয়। এ আলোচনা কোনোটিকে আগে-পরে সাজাচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seven Stresses in One Sentence",
+          "bn": "এক বাক্যে সাতটি জোর"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi says he heard a man of merit count seven emphases in this one sentence. There is inna; then kull, each; then the lam that goes with inna; then ma, if it is read as al-Farra' read it. Fifth comes an oath left unspoken, by Allah. Sixth is the second lam, which answers that oath, and seventh the doubled nun near the end of la-yuwaffiyannahum. All of them together, he says, show that the matter of Lord and servant is not complete without the resurrection.",
+            "bn": "রাযী বলেন, এই এক বাক্যে সাতটি জোর গুনতে তিনি শুনেছেন একজন গুণী মানুষকে। প্রথমে 'ইন্না', তারপর 'কুল্ল', মানে প্রত্যেকে। তারপর 'ইন্না'র সঙ্গে আসা লাম, এরপর 'মা', যদি ফাররার মতো করে পড়া হয়। পঞ্চম হলো মুখে না-আনা এক কসম: আল্লাহর কসম। ষষ্ঠ সেই কসমের জবাবে আসা দ্বিতীয় লাম। সপ্তম 'লাইউওয়াফফিয়ান্নাহুম'-এর শেষ দিকের তাশদীদওয়ালা নূন। রাযীর কথায়, সব মিলে এগুলো দেখায়, পুনরুত্থান ছাড়া রব আর বান্দার ব্যাপারটা পূর্ণ হয় না।"
+          },
+          {
+            "en": "Who needs a promise pressed this hard? Tantawi places the surah between the Night Journey and the Hijra, and says the call to Islam in those days required such stress, to steady the believers' hearts and to weaken shirk. No one was to doubt that punishment will reach the wrongdoers, however long it is put off. Abu Hayyan passes on a view that hears both sides in it: a strong promise to the one who obeys, and a strong warning to the one who disobeys.",
+            "bn": "এত জোর দিয়ে বলা ওয়াদা কার দরকার ছিল? তানতাবীর মতে সূরাটি নাযিল হয়েছে ইসরা ও মিরাজের পরে, হিজরতের আগে। তখনকার দাওয়াতের অবস্থাই এমন জোর দাবি করছিল, যাতে মুমিনদের অন্তর শক্ত হয় আর শিরক দুর্বল হয়। তিনি বলেন, এ জোর এ জন্যও যে, যত দেরিই হোক, যালিমদের উপর আযাব আসবে, এ নিয়ে যেন কারও সন্দেহ না থাকে। আবু হাইয়ান একটি মত জানান, যা এর মধ্যে দুটো দিকই শোনে: যে মানে তার জন্য জোরালো ওয়াদা, আর যে অমান্য করে তার জন্য জোরালো সতর্কবাণী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Deeds, Given Back Whole",
+          "bn": "নিজের আমল, পুরোটাই ফেরত"
+        },
+        "p": [
+          {
+            "en": "The Arabic says that He will pay them their deeds. Al-Baghawi, al-Muyassar and Ibn 'Ashur supply the word that is understood: the recompense of their deeds. At-Tabari says generous reward for what was sound in them and severe punishment for what was corrupt. The verb shares its root with la-muwaffuhum two verses earlier, and the reflection on 11:109 follows that root back to the full measure Madyan was told to give.",
+            "bn": "আরবিতে বলা হয়েছে, তিনি তাদের 'আমল' পুরোপুরি বুঝিয়ে দেবেন। না-বলা শব্দটি বসিয়ে দেন বাগাভী, মুয়াসসার ও ইবন আশূর: আমলের প্রতিফল। তাবারী বলেন, আমলের যেটুকু ভালো তার জন্য বিপুল সওয়াব, যেটুকু মন্দ তার জন্য কঠিন শাস্তি। দুই আয়াত আগের 'লামুওয়াফফূহুম' আর এই ক্রিয়া একই মূলের। ১১:১০৯ আয়াতের আলোচনা সেই মূল ধরে পৌঁছেছে মাদইয়ানকে দেওয়া পুরো মাপের হুকুম পর্যন্ত।"
+          },
+          {
+            "en": "For ar-Razi the single verb carries two things at once. To be paid in full for obedience is a tremendous promise, and to be paid in full for sins is a tremendous threat. As-Sa'di places both under Allah's just judgement on the Day of Resurrection. If the second half frightens you, read on a little. The very next verse names those who turned back to Allah. Then 11:114 says that good deeds do away with misdeeds, and the reflection there asks how far. The link is ours, but the comfort is real: while a person lives, repentance is open, and what will be handed back can still change.",
+            "bn": "রাযীর চোখে একটি ক্রিয়াই দুটি জিনিস একসঙ্গে বহন করে। আনুগত্যের পুরো বদলা পাওয়া বিরাট ওয়াদা, আর গুনাহর পুরো বদলা পাওয়া বিরাট হুমকি। সা'দী দুটোকেই রাখেন কিয়ামতের দিনে আল্লাহর ইনসাফের ফয়সালার নিচে। দ্বিতীয় অংশটা পড়ে ভয় লাগলে আরেকটু এগিয়ে যান। ঠিক পরের আয়াতেই আছে তাদের কথা, যারা তওবা করে আল্লাহর দিকে ফিরেছে। এরপর ১১:১১৪ বলে, নেক আমল গুনাহকে মুছে দেয়; সেটা কত দূর পর্যন্ত, তা আছে ওই আয়াতের আলোচনায়। যোগসূত্রটা আমাদের নিজেদের, তবে সান্ত্বনাটা সত্যি: মানুষ যতদিন বেঁচে আছে, তওবার দরজা খোলা, আর কী ফেরত আসবে তা এখনো বদলাতে পারে।"
+          },
+          {
+            "en": "In full also speaks to someone who was wronged, or whose good was never returned. Ibn 'Ashur says that Allah has made this payment certain. As-Sa'di says that He will repay each as each deserves, and that nothing of their deeds is hidden from Him, fine or great. A little further on, 11:115 says that Allah does not let the reward of those who do good be lost; that link is ours. The verse sets no date in this life, and some things may never be put right here. What it does say is that nothing has gone missing.",
+            "bn": "'পুরোপুরি' কথাটা তার জন্যও, যার উপর যুলম হয়েছে, কিংবা যার ভালোর বদলে কেউ ভালো করেনি। ইবন আশূর বলেন, এই পাওনা দেওয়াটা আল্লাহ নিশ্চিত করে রেখেছেন। সা'দী বলেন, যার যা প্রাপ্য তাকে তিনি তা-ই দেবেন, আর তাদের সূক্ষ্ম বা বড় কোনো আমলই তাঁর কাছে লুকানো নয়। আরেকটু পরে ১১:১১৫ বলে, যারা ভালো কাজ করে আল্লাহ তাদের প্রতিদান নষ্ট হতে দেন না; এই যোগসূত্রটা আমাদের নিজেদের। এ জীবনের কোনো তারিখ আয়াতটি দেয় না, আর কিছু জিনিস হয়তো এখানে কোনোদিনই ঠিক হবে না। তবে আয়াতটি এ কথা বলে যে, কিছুই হারিয়ে যায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why He Can Pay Exactly",
+          "bn": "তিনি কেন ঠিকঠাক দিতে পারেন"
+        },
+        "p": [
+          {
+            "en": "Innahu bima ya'maluna khabir: He is aware of what they do. Ibn Kathir explains that He knows all their deeds, the weighty and the slight, the small and the large. Ar-Razi reads the clause as confirming promise and threat alike, and Ibn 'Ashur as the reason behind the payment. Because Allah knows the measure of each act of obedience and each sin, ar-Razi says, He knows the recompense that suits it, and no one's right is lost. Ibn 'Ashur says the recompense therefore matches the deed completely.",
+            "bn": "ইন্নাহূ বিমা ইয়া'মালূনা খাবীর: তারা যা করে, তিনি তার খবর রাখেন। ইবন কাসীরের ব্যাখ্যায়, তিনি তাদের সব আমল জানেন, গুরুতর আর তুচ্ছ, ছোট আর বড়। রাযীর চোখে এ কথা ওয়াদা আর হুমকি দুটোকেই পাকা করে, ইবন আশূরের চোখে এটি পুরো বদলা দেওয়ার কারণ। রাযী বলেন, প্রতিটি আনুগত্য আর প্রতিটি গুনাহর পরিমাণ আল্লাহর জানা, তাই কোনটির উপযুক্ত বদলা কী, তা-ও তাঁর জানা। ফলে কারও হক নষ্ট হয় না। ইবন আশূর বলেন, এ কারণেই বদলা আমলের সঙ্গে পুরোপুরি মিলে যায়।"
+          },
+          {
+            "en": "Who are they? At-Tabari and al-Muyassar say the idolaters of the Prophet's ﷺ own people, and al-Qurtubi and al-Muyassar hear a threat and a warning in the words. As-Sa'di leaves it wide: what they do of good and of evil. Something else in the text is our own observation. Here it is what they do, and He is aware. In the very next verse, 11:112, it is what you do, and He is seeing. The look at other people ends here, and then it comes round to the listener.",
+            "bn": "এই 'তারা' কারা? তাবারী ও মুয়াসসার বলেন, নবী ﷺ-এর নিজের কওমের মুশরিকরা। কুরতুবী ও মুয়াসসার কথাটিতে শোনেন হুমকি আর সতর্কবাণী। সা'দী একে খোলা রাখেন: তারা ভালো-মন্দ যা-ই করে। আয়াতের শব্দে আরেকটা জিনিস চোখে পড়ে, এটি আমাদের নিজেদের লক্ষ করা। এখানে বলা হয়েছে 'তারা যা করে', আর তিনি তার খবর রাখেন। ঠিক পরের আয়াতে, ১১:১১২-এ, বলা হয়েছে 'তোমরা যা করো', আর তিনি তা দেখেন। অন্যদের দিকে তাকানোটা এখানেই শেষ। তারপর দৃষ্টি ফিরে আসে শ্রোতার দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Settling Is Not Ours",
+          "bn": "হিসাব মেটানো আমাদের কাজ নয়"
+        },
+        "p": [
+          {
+            "en": "Where the commentaries name wrongdoers here, they mean peoples of the past and those who rejected the Prophet ﷺ in his own time. The verse licenses nothing against any living person or community, and it gives no one leave to say what a named person, living or dead, will be paid. Its subject is your Lord; it is He who pays. Someone who has been wronged may still seek justice by rightful means. What the verse takes from our hands is the last account, and it leaves that with Him who knows all of it.",
+            "bn": "এখানে তাফসীরগুলো অপরাধী বলতে বোঝায় অতীতের জাতিগুলোর মানুষকে, আর নবী ﷺ-এর সময়ে যারা তাঁকে মানেনি তাদের। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে আয়াতটি কিছুরই অনুমতি দেয় না। জীবিত বা মৃত, নাম ধরে কারও ভাগ্যে কী বদলা আছে তা বলার অধিকারও কাউকে দেয় না। বাক্যের কর্তা আপনার রব, বদলা দেন তিনিই। যার উপর যুলম হয়েছে, সে বৈধ পথে বিচার চাইতেই পারে। আয়াত আমাদের হাত থেকে সরিয়ে নেয় শুধু শেষ হিসাবটা, আর রাখে তাঁর কাছে, যিনি এর সবটুকু জানেন।"
+          },
+          {
+            "en": "None of the commentaries read here ties a hadith about recompense to this verse, and none gives an occasion for its coming down. A general narration, not attached to it, says the same thing from Allah to His servants. In Sahih Muslim (2577), Abu Dharr (RA) reports from the Prophet ﷺ that Allah calls on His servants to ask His forgiveness, for He forgives all sins. Near its end He tells them that their own deeds are recorded and then repaid. The wording of that close is in the reflection on 41:46.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে প্রতিফল নিয়ে কোনো হাদীস জোড়েনি, শানে নুযূলও কেউ দেয়নি। একটি সাধারণ হাদীস, যা এ আয়াতের সঙ্গে যুক্ত নয়, বান্দাদের প্রতি আল্লাহর পক্ষ থেকে একই কথা শোনায়। সহীহ মুসলিমে (২৫৭৭) আবু যার (রাঃ) নবী ﷺ থেকে বর্ণনা করেন, আল্লাহ বান্দাদের ডাকেন তাঁর কাছে মাফ চাইতে, কারণ তিনি সব গুনাহ মাফ করেন। শেষ দিকে তিনি জানান, তাদের নিজেদের আমলই লিখে রাখা হয়, তারপর তার বদলা দেওয়া হয়। শেষের সেই কথাগুলো হুবহু আছে ৪১:৪৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good Work Still Unthanked",
+          "bn": "যে ভালো কাজের ধন্যবাদ আসেনি"
+        },
+        "p": [
+          {
+            "en": "Most of us carry some good work that no one thanked us for. A parent was cared for through long nights, and nobody saw. The verse does not say that the thanks will come this week. It says that the One who pays already knows, and that He pays in full. So take one such kindness, not a wage or a right that is owed to you, and stop presenting the bill to people. Then look the other way too, at what you owe: a wage, a debt, an apology. Settle it whole, while it is still yours to settle.",
+            "bn": "আমাদের অনেকেরই এমন কিছু ভালো কাজ আছে, যার জন্য কেউ ধন্যবাদ দেয়নি। রাতের পর রাত জেগে মা-বাবার সেবা করা হয়েছে, কেউ দেখেনি। আয়াত বলে না যে ধন্যবাদটা এ সপ্তাহেই আসবে। বলে, যিনি দেবেন তিনি আগে থেকেই জানেন, আর তিনি পুরোপুরিই দেন। তাই এমন একটা উপকার বেছে নিন, আপনার মজুরি বা কোনো হক নয়, আর মানুষের কাছে তার বদলা চাওয়া ছেড়ে দিন। তারপর উল্টো দিকেও তাকান, আপনার নিজের দেনার দিকে: কারও মজুরি, কারও ঋণ, কারও কাছে ক্ষমা চাওয়া। হাতে সময় থাকতেই তা পুরোটা মিটিয়ে দিন।"
+          },
+          {
+            "en": "O Allah, You are aware of what we do, the small and the large, what was seen and what was hidden. Forgive us the deeds we would be ashamed to have handed back, and replace them with what pleases You. Accept the little we did for You when no one thanked us. When an answer is slow in coming, keep us from thinking that it will never come. Make us people who pay others what is theirs in full, and on the day when You pay everyone, let us stand before You with Your mercy.",
+            "bn": "হে আল্লাহ, আমরা যা করি আপনি তার খবর রাখেন, ছোট-বড়, দেখা-অদেখা সবকিছুর। যে আমল ফেরত পেলে আমরা লজ্জায় পড়ব, তা মাফ করে দিন, তার জায়গায় এমন আমল দিন যাতে আপনি খুশি হন। কেউ ধন্যবাদ দেয়নি, তবু আপনার জন্য যেটুকু করেছি, কবুল করে নিন। জবাব আসতে দেরি হলে আমরা যেন ভেবে না বসি যে তা আর আসবেই না। আমাদের এমন মানুষ বানান, যারা অন্যের পাওনা পুরোপুরি মিটিয়ে দেয়। আর যেদিন আপনি প্রত্যেককে তার বদলা দেবেন, সেদিন আমরা যেন আপনার রহমত নিয়ে আপনার সামনে দাঁড়াতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "11:112": {
     "sections": [
       {
