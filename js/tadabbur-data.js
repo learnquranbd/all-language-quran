@@ -81277,6 +81277,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give the full measure even when dealing with someone who once hurt you, and when you need to ask for something, let the way you have already treated people speak for you first.",
     "lessonBn": "যার সঙ্গে লেনদেন করছেন, সে একদিন কষ্ট দিয়ে থাকলেও তার পাওনা পুরো মেপে দিন। আর কিছু চাইতে হলে আগে আপনার ব্যবহারকেই আপনার হয়ে কথা বলতে দিন।"
+  },
+  "42:14": {
+    "reflectionEn": "People had been told to keep the religion standing and not to split apart in it. This verse says what happened next. They split, and not because nobody had told them. Knowledge had come. What drove them apart was baghy, envy and wrong among themselves. Allah had already spoken of a named time, so the matter was not settled there and then. And those who received the Book afterwards were left with a doubt that gave them no rest. I was handed a Book too, by people who came before me. What will I pass on with it: a heart that looked for the truth, or one more quarrel for someone else to inherit?",
+    "reflectionBn": "বলা হয়েছিল, দ্বীনকে দাঁড় করিয়ে রাখো, এতে ভাগ হয়ে যেয়ো না। তারপর কী ঘটল, এ আয়াত তা জানায়। মানুষ ভাগ হয়ে গেল, আর তা এজন্য নয় যে কেউ তাদের জানায়নি। জ্ঞান এসে গিয়েছিল। তাদের আলাদা করে দিল বাগই, নিজেদের মধ্যকার হিংসা আর জুলুম। আল্লাহ আগেই এক নির্দিষ্ট সময়ের কথা বলে রেখেছেন, তাই তখনই ফয়সালা হয়ে যায়নি। আর পরে যাদের হাতে কিতাব এল, তাদের ভাগে পড়ল এমন সন্দেহ, যা মনকে স্থির হতে দেয় না। আমার হাতেও তো কিতাব এসেছে আগের মানুষদের হাত ঘুরে। এর সঙ্গে আমি পরের জনকে কী দিয়ে যাব? সত্য খোঁজা এক অন্তর, নাকি আরও একটা ঝগড়ার উত্তরাধিকার?",
+    "pointsEn": [
+      "In my last argument about the religion, what did I want more: to find what is right, or to come out above the other person?",
+      "Is there something I already know well enough to act on, while I go on debating it?",
+      "Whose success or standing makes it harder for me to admit that they are right?",
+      "What do the children around me learn about the Qur'an from the way the adults talk about those they disagree with?",
+      "When a doubt troubles me, do I take it to the Book and to people of knowledge, or leave it to grow in silence?"
+    ],
+    "pointsBn": [
+      "দ্বীন নিয়ে শেষ যে তর্কটা করেছি, তাতে আমি কোনটা বেশি চেয়েছিলাম: সঠিক কথাটা খুঁজে পেতে, নাকি অন্যজনের উপরে উঠতে?",
+      "এমন কিছু কি আছে, যা আমল করার মতো যথেষ্ট জানি, অথচ এখনো তা নিয়ে কেবল তর্কই করে যাচ্ছি?",
+      "কার সাফল্য বা মর্যাদার কারণে মেনে নিতে কষ্ট হয় যে কথাটা সে-ই ঠিক বলেছে?",
+      "যাদের সঙ্গে মতে মেলে না, তাদের নিয়ে বড়রা যেভাবে কথা বলে, তা শুনে আশপাশের শিশুরা কুরআন সম্পর্কে কী শিখছে?",
+      "মনে কোনো সন্দেহ খচখচ করলে আমি কি তা কিতাব আর জ্ঞানী মানুষের কাছে নিয়ে যাই, নাকি চুপচাপ বাড়তে দিই?"
+    ],
+    "lessonEn": "When you differ over the religion, search your heart for envy before you search for an answer, and leave the final judgement to Allah, who has set its time.",
+    "lessonBn": "দ্বীনের কোনো বিষয়ে মতভেদ হলে জবাব খোঁজার আগে নিজের অন্তরে হিংসা আছে কি না খুঁজে দেখুন, আর চূড়ান্ত ফয়সালা আল্লাহর হাতে ছেড়ে দিন। তার সময় তিনিই ঠিক করে রেখেছেন।"
   }
 };
 

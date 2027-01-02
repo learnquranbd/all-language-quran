@@ -1203,6 +1203,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "42:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "Told Not to Split, They Split",
+          "bn": "নিষেধের পরেও ভাঙন"
+        },
+        "p": [
+          {
+            "en": "Wa-ma tafarraqu: and they did not split. In 42:13 the charge laid on Nuh, Ibrahim, Musa and 'Isa (AS), and revealed to the Prophet ﷺ, ended with wa-la tatafarraqu fih, do not split apart in it, and the reflection on that verse explains it. Now the same verb reports what people did. The thirty Arabic words of 42:14 hold three statements: when and why they split, what has held back the judgement between them, and the state of those who inherited the Book after them.",
+            "bn": "ওয়ামা তাফাররাকূ: আর তারা ভাগ হয়নি। ৪২:১৩ আয়াতে নূহ, ইবরাহীম, মূসা ও ঈসা (আঃ)-কে যে দায়িত্ব দেওয়া হয়েছিল, আর যা নবী ﷺ-এর কাছে ওহী করা হয়েছে, তার শেষ কথা ছিল ওয়ালা তাতাফাররাকূ ফীহ, এতে ভাগ হয়ে যেয়ো না। সে আয়াতের আলোচনায় কথাটি খুলে বলা আছে। এখন সেই একই ক্রিয়া জানাচ্ছে, মানুষ আসলে কী করেছে। ৪২:১৪ আয়াতের ত্রিশটি আরবি শব্দে তিনটি কথা আছে: কখন ও কেন তারা ভাগ হলো, কী কারণে তাদের ফয়সালা থেমে আছে, আর তাদের পরে যারা কিতাবের উত্তরাধিকারী হলো তাদের অবস্থা কী।"
+          },
+          {
+            "en": "As-Sa'di hears a caution to Muslims in the order of the two verses. Allah has just commanded them to gather upon their religion and forbidden them to split. Then, he says, He tells them: do not be deceived by the Book that Allah has sent down to you, for the People of the Book did not split until Allah had sent down to them a Book that called for unity, and they did the opposite of what it commanded. On this reading, holding a Book is a gift and not a guarantee. Beware, he tells the Muslims, of being like them.",
+            "bn": "আয়াত দুটির এই ক্রমের মধ্যে সা'দী মুসলিমদের জন্য একটা হুঁশিয়ারি শুনতে পান। আল্লাহ এইমাত্র তাদের হুকুম দিয়েছেন দ্বীনের উপর একজোট থাকতে, নিষেধ করেছেন ভাগ হতে। তারপর, সা'দী বলেন, তিনি তাদের জানাচ্ছেন: আল্লাহ তোমাদের উপর কিতাব নাযিল করেছেন বলে ধোঁকায় পড়ো না। আহলে কিতাব তো ভাগ হয়েছিল আল্লাহ তাদের উপর ঐক্যের দাবিদার কিতাব নাযিল করার পরেই, আর কিতাব যা হুকুম করেছিল তারা করেছে তার উল্টোটা। এ পাঠে কিতাব হাতে থাকা এক নেয়ামত, কিন্তু বেঁচে যাওয়ার নিশ্চয়তা নয়। মুসলিমদের তিনি বলেন, তাদের মতো হওয়া থেকে সাবধান থেকো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Several Answers to One 'They'",
+          "bn": "এক 'তারা', কয়েকটি উত্তর"
+        },
+        "p": [
+          {
+            "en": "The verse says only they, and the commentators fill the pronoun differently. From Ibn 'Abbas (RA) alone two answers are carried. Al-Qurtubi and Ma'arif al-Qur'an relay that he meant Quraysh. Al-Qurtubi then relays a second answer from him, which is the only one al-Baghawi gives in his name: the People of the Book. Its support is 98:4, where those who were given the Book split only after the clear proof had come to them.",
+            "bn": "আয়াতে আছে শুধু 'তারা'। কারা, তার উত্তর তাফসীরকারেরা একেকজন একেকভাবে দেন। এক ইবন আব্বাস (রাঃ) থেকেই দুটি উত্তর এসেছে। কুরতুবী ও মাআরিফুল কুরআন বর্ণনা করেন, তিনি কুরাইশকে বুঝিয়েছেন। এরপর কুরতুবী তাঁর থেকেই দ্বিতীয় একটি উত্তর আনেন, আর বাগাভী তাঁর নামে কেবল এটিই উল্লেখ করেন: আহলে কিতাব। এর পক্ষে দলিল ৯৮:৪ আয়াত, যেখানে কিতাবপ্রাপ্তরা ভাগ হয়েছে সুস্পষ্ট প্রমাণ আসার পরেই।"
+          },
+          {
+            "en": "Others look wider. At-Tabari and the Muyassar say it was those who associated partners with Allah, who split in their religions and became parties. Al-Baghawi's own gloss is the people of the various religions. Al-Qurtubi adds, under the words it is said, the nations of the earlier prophets: when the time grew long for them they differed, and some believed and some did not. Ma'arif al-Qur'an reports a similar view from some scholars. Tantawi, in al-Wasit, takes the pronoun back to all who differed with their prophets, in every time and place.",
+            "bn": "অন্যরা আরও বড় পরিসরে দেখেন। তাবারী ও মুয়াসসার বলেন, এরা আল্লাহর সঙ্গে শরিককারীরা, যারা নিজেদের ধর্মে ভাগ হয়ে দলে দলে পরিণত হয়েছে। বাগাভীর নিজের ব্যাখ্যা হলো নানা ধর্মের অনুসারীরা। কুরতুবী 'বলা হয়' কথাটি দিয়ে যোগ করেন আগের নবীদের উম্মতগুলোর কথা: সময় দীর্ঘ হলে তাদের মধ্যে মতভেদ দেখা দেয়, একদল ঈমান আনে, আরেক দল আনে না। মাআরিফুল কুরআনও কিছু আলেমের কাছ থেকে এ রকম একটি মত জানায়। তানতাবী তাঁর আল-ওয়াসীতে সর্বনামটি ফেরান তাদের সবার দিকে, যারা যেকোনো যুগে, যেকোনো জায়গায় নিজেদের নবীদের সঙ্গে মতভেদ করেছে।"
+          },
+          {
+            "en": "Ibn Kathir, in his comment here, names nobody. He speaks only of their opposing the truth after it had reached them. The texts read for this article do not settle the question, and neither does the article. Our own remark is only this: the most comfortable answer is the one that puts the fault furthest from ourselves. The verse gives no name. It gives the deed and its cause, and both are worth examining at home first.",
+            "bn": "ইবন কাসীর এখানে কারও নামই নেন না। তিনি শুধু বলেন, সত্য তাদের কাছে পৌঁছানোর পরেই তারা তার বিরোধিতা করেছিল। এ লেখার জন্য পড়া তাফসীরগুলোতে প্রশ্নটির চূড়ান্ত মীমাংসা নেই, এ লেখাও তা করছে না। আমাদের নিজেদের কথা শুধু একটা: দোষটা যে উত্তরে নিজের থেকে সবচেয়ে দূরে গিয়ে পড়ে, সেটাই সবচেয়ে আরামের লাগে। আয়াত কারও নাম নেয় না, বলে কাজটা আর তার কারণটা। দুটোই আগে নিজের ঘরে মিলিয়ে দেখার মতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowledge Was Not What They Lacked",
+          "bn": "অভাবটা জ্ঞানের ছিল না"
+        },
+        "p": [
+          {
+            "en": "Illa min ba'di ma ja'ahumu al-'ilm: except after the knowledge had come to them. Which knowledge? For at-Tabari, that what Allah commanded, and sent Nuh (AS) with, was to establish the true religion and not to split in it. For al-Baghawi, that splitting is misguidance; they knew, and did it. For as-Sa'di, the Book that called for unity. Al-Qurtubi says it is Muhammad ﷺ. Ma'arif al-Qur'an explains how: Ibn 'Abbas (RA) took the coming of the Messenger ﷺ, the source of all divine knowledge, as the coming of knowledge.",
+            "bn": "ইল্লা মিম বা'দি মা জাআহুমুল ইলম: তাদের কাছে জ্ঞান আসার পরেই কেবল। কোন জ্ঞান? তাবারীর মতে এই জ্ঞান যে আল্লাহ যা হুকুম করেছেন, আর যা দিয়ে নূহ (আঃ)-কে পাঠিয়েছেন, তা হলো সত্য দ্বীন কায়েম করা এবং তাতে ভাগ না হওয়া। বাগাভীর মতে এই জ্ঞান যে বিভেদ মানেই গোমরাহি; জেনেশুনেই তারা তা করেছে। সা'দীর কাছে তা সেই কিতাব, যা ঐক্যের দাবি জানায়। কুরতুবী বলেন, তা মুহাম্মদ ﷺ। মাআরিফুল কুরআন ব্যাখ্যা করে: রাসূল ﷺ আল্লাহর দেওয়া সব জ্ঞানের উৎস, তাই ইবন আব্বাস (রাঃ) তাঁর আগমনকেই জ্ঞানের আগমন ধরেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi supports his reading from elsewhere in the Qur'an. Quraysh, he says, used to wish that a prophet would be sent to them, and he cites their oath about a warner, which the reflection on 35:42 tells. On every reading the order of events is the same. Ibn Kathir: their opposition came after the truth had reached them and the proof had been established against them.",
+            "bn": "কুরতুবী তাঁর পাঠের সমর্থন আনেন কুরআনের অন্য জায়গা থেকে। তিনি বলেন, কুরাইশ কামনা করত তাদের কাছে একজন নবী আসুক। তিনি একজন সতর্ককারী নিয়ে তাদের সেই কসমের কথা তোলেন, যার বিবরণ আছে ৩৫:৪২ আয়াতের আলোচনায়। যে পাঠই ধরা হোক, ঘটনার ক্রম একই। ইবন কাসীর বলেন: সত্য তাদের কাছে পৌঁছানোর পর, তাদের সামনে প্রমাণ দাঁড়িয়ে যাওয়ার পরেই এসেছে তাদের বিরোধিতা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Came Between Them",
+          "bn": "মাঝখানে যা এসে দাঁড়াল"
+        },
+        "p": [
+          {
+            "en": "Baghyan baynahum: out of baghy among themselves. Under this verse at-Tabari carries a comment from Qatada that begins as advice: beware of division, for it is ruin. The gloss that follows explains baghy as some of you wronging others, with envy and enmity, in pursuit of this world. The verse is about them, and the comment says you: it turns and warns whoever is listening.",
+            "bn": "বাগইয়াম বাইনাহুম: নিজেদের মধ্যকার বাগইয়ের কারণে। এ আয়াতে তাবারী কাতাদার যে কথা আনেন, তার শুরুটা নসিহত দিয়ে: বিভেদ থেকে সাবধান, কারণ তা ধ্বংস। এরপর বাগইয়ের ব্যাখ্যা আসে: দুনিয়ার পেছনে ছুটতে গিয়ে তোমাদের একজনের উপর আরেকজনের জুলুম, সঙ্গে হিংসা আর শত্রুতা। আয়াত বলছে 'তাদের' কথা, ব্যাখ্যা বলছে 'তোমাদের': তা ঘুরে দাঁড়ায়, আর সাবধান করে যে শুনছে তাকেই।"
+          },
+          {
+            "en": "Al-Qurtubi names the prize, leadership, and then says what follows. Their splitting was not because the explanation or the proofs fell short. It came from baghy, wrongdoing and being taken up with this world. 'Ata', in al-Baghawi, gives the baghy one target: it was against Muhammad ﷺ. Ibn Kathir joins it to stubbornness and defiance. Tantawi adds that they were not differing in order to arrive at the truth. The reflection on 45:17, where the same phrase stands, follows the wish to lead at greater length.",
+            "bn": "তারা কী নিয়ে কাড়াকাড়ি করেছিল, কুরতুবী তার নাম দেন: নেতৃত্ব। তারপর বলেন এর ফল কী দাঁড়ায়। ব্যাখ্যায় বা প্রমাণে কোনো কমতি ছিল বলে তারা ভাগ হয়নি। ভাগ হয়েছে বাগই, জুলুম আর দুনিয়া নিয়ে মেতে থাকার কারণে। বাগাভীতে আতা এই বাগইয়ের একটিই লক্ষ্য দেখান: তা ছিল মুহাম্মদ ﷺ-এর বিরুদ্ধে। ইবন কাসীর এর সঙ্গে জোড়েন একগুঁয়েমি আর বিরুদ্ধাচরণ। তানতাবী যোগ করেন, সত্যে পৌঁছানোর জন্য তারা মতভেদ করছিল না। একই কথা আছে ৪৫:১৭ আয়াতে, নেতৃত্বের লোভ নিয়ে সেখানকার আলোচনা আরও বিস্তারিত।"
+          },
+          {
+            "en": "As-Sa'di describes how such a thing grows. They came to hate and envy each other; rancour and enmity settled between them; and so the difference fell. In his telling the disagreement arrives last. The feelings were there first, and the religious question gave them somewhere to go. That last sentence is our own, but it suggests a useful habit: when a dispute over the religion turns hot quickly, ask what already lay between the two people before the question was raised.",
+            "bn": "এমন ব্যাপার কীভাবে বাড়ে, সা'দী তা দেখান। তারা একে অন্যকে ঘৃণা করতে লাগল, একে অন্যকে হিংসা করতে লাগল। মনের ভেতর বিদ্বেষ আর শত্রুতা জমল। তারপর ঘটল মতভেদ। তাঁর বর্ণনায় মতভেদ আসে সবার শেষে। আগে ছিল মনের ক্ষোভ, দ্বীনের প্রশ্নটা তাকে বেরোনোর রাস্তা করে দিল। শেষ বাক্যটা আমাদের নিজেদের কথা, তবে এখান থেকে একটা কাজের অভ্যাস পাওয়া যায়। দ্বীনের কোনো কথা নিয়ে তর্ক হঠাৎ গরম হয়ে উঠলে ভেবে দেখুন, প্রশ্নটা ওঠার আগে দুজনের মাঝখানে কী জমে ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verdict With a Date",
+          "bn": "যে রায়ের তারিখ ঠিক করা"
+        },
+        "p": [
+          {
+            "en": "Wa-lawla kalimatun sabaqat min rabbika ila ajalin musamma: and were it not for a word that went before from your Lord, until a named term. At-Tabari takes the word as a prior saying that He would not hasten the punishment on them but defer it. Ibn Kathir: that He would give His servants time and leave their reckoning to the Day of Return. As-Sa'di gives the reason, His wisdom and His forbearance. Tantawi hears a promise to the Prophet ﷺ that his community would not be wiped out by a punishment, as the people of Nuh (AS) were.",
+            "bn": "ওয়ালাওলা কালিমাতুন সাবাকাত মির রাব্বিকা ইলা আজালিম মুসাম্মা: এক নির্দিষ্ট মেয়াদ পর্যন্ত আপনার রবের একটি কথা যদি আগেই স্থির না থাকত। তাবারীর কাছে কথাটি হলো আগে থেকেই বলে রাখা এই সিদ্ধান্ত যে তিনি তাদের উপর আযাব তাড়াতাড়ি আনবেন না, পিছিয়ে দেবেন। ইবন কাসীর: তিনি বান্দাদের সময় দেবেন, তাদের হিসাব রাখবেন ফিরে যাওয়ার দিনের জন্য। কেন, তা বলেন সা'দী: তাঁর হিকমত আর তাঁর সহনশীলতা। তানতাবী এতে শোনেন নবী ﷺ-কে দেওয়া এক ওয়াদা: নূহ (আঃ)-এর কওমের মতো আপনার উম্মতকে কোনো আযাবে সমূলে শেষ করা হবে না।"
+          },
+          {
+            "en": "The same opening stands in 10:19, 11:110, 20:129 and 41:45. Here the term comes inside the sentence, and the question is which term. As-Suddi, in at-Tabari, says the Day of Resurrection; at-Tabari reports it so, and al-Baghawi and the Muyassar say the same. Al-Qurtubi gives this view with its proof, 54:46, where the Hour is called their appointment. Then he gives a second: the term at which their punishment had been decreed. He introduces both with it is said and prefers neither. Tantawi names no day: the term is known to Allah.",
+            "bn": "এই একই সূচনা আছে ১০:১৯, ১১:১১০, ২০:১২৯ ও ৪১:৪৫ আয়াতে। এখানে মেয়াদের কথাটা বাক্যের ভেতরেই বসেছে, আর প্রশ্ন হলো, কোন মেয়াদ। তাবারীর বর্ণনায় সুদ্দী বলেন, কিয়ামতের দিন। তাবারীও কথাটি এভাবেই জানান, বাগাভী ও মুয়াসসারও একই কথা বলেন। কুরতুবী এ মত আনেন তার দলিলসহ: ৫৪:৪৬ আয়াত, যেখানে কিয়ামতকে তাদের প্রতিশ্রুত সময় বলা হয়েছে। এরপর তিনি দ্বিতীয় মতটি দেন: যে মেয়াদে তাদের আযাবের ফয়সালা হয়ে আছে, সেটি। দুটিই তিনি আনেন 'বলা হয়' কথাটি দিয়ে, কোনোটিকে এগিয়ে রাখেন না। তানতাবী কোনো দিনের নাম নেন না: মেয়াদটি আল্লাহর জানা।"
+          },
+          {
+            "en": "La-qudiya baynahum: it would have been settled between them. At-Tabari: your Lord would have finished judging between those who differed over the truth, by destroying the people of falsehood among them and making the people of truth prevail. Al-Qurtubi and al-Baghawi: between those who believed and those who disbelieved, by sending the punishment down. So, we may add, an open quarrel is no sign that truth and falsehood are equal. The judgement exists and has its date, and Allah, who set that date, has lent it to no party.",
+            "bn": "লাকুদিয়া বাইনাহুম: তাদের মধ্যে ফয়সালা হয়েই যেত। তাবারী বলেন, সত্য নিয়ে যারা মতভেদ করেছে, আপনার রব তাদের মধ্যে বিচার শেষ করে ফেলতেন। তাদের মধ্যকার বাতিলপন্থীদের ধ্বংস করতেন, আর হকপন্থীদের বিজয়ী করতেন। কুরতুবী ও বাগাভী বলেন, ফয়সালা হতো ঈমানদার আর অবিশ্বাসীদের মধ্যে, আযাব নামিয়ে। তাই, আমাদের কথায়, ঝগড়া অমীমাংসিত থাকা মানে এই নয় যে হক আর বাতিল সমান। বিচার ঠিকই আছে, তার তারিখও ঠিক করা। আর সে তারিখ যিনি ঠিক করেছেন, সেই আল্লাহ বিচারটা কোনো পক্ষের হাতে ধার দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heirs, but After Whom?",
+          "bn": "উত্তরাধিকারী, কিন্তু কাদের পরে?"
+        },
+        "p": [
+          {
+            "en": "Wa-inna alladhina urithu al-kitaba min ba'dihim: and those who were made to inherit the Book after them. As-Suddi, in at-Tabari, says these are the Jews and the Christians. At-Tabari, al-Baghawi and the Muyassar read it that way, and al-Qurtubi puts it first; the Book is then the Torah and the Injil. Tantawi says: those of them living in the Prophet's ﷺ own time. Al-Qurtubi also records, under it is said, that the heirs are Quraysh, who came after the Jews and the Christians. On that view the doubt is about the Qur'an, or about Muhammad ﷺ.",
+            "bn": "ওয়া ইন্নাল্লাযীনা ঊরিসুল কিতাবা মিম বা'দিহিম: আর তাদের পরে যাদের কিতাবের উত্তরাধিকারী করা হয়েছে। তাবারীর বর্ণনায় সুদ্দী বলেন, এরা ইহুদি ও খ্রিস্টান। তাবারী, বাগাভী ও মুয়াসসার এভাবেই পড়েন, কুরতুবীও এ মতটিই আগে রাখেন। তখন কিতাব মানে তাওরাত ও ইঞ্জিল। তানতাবী বলেন, তাদের মধ্যে যারা নবী ﷺ-এর নিজের সময়ে ছিল, তারা। কুরতুবী 'বলা হয়' কথাটি দিয়ে আরেকটি মতও লেখেন: উত্তরাধিকারীরা হলো কুরাইশ, যারা এসেছে ইহুদি ও খ্রিস্টানদের পরে। এ মতে সন্দেহটা কুরআন নিয়ে, অথবা মুহাম্মদ ﷺ-কে নিয়ে।"
+          },
+          {
+            "en": "The words after them move with the answer. At-Tabari and al-Qurtubi: after those who differed over the truth. Al-Baghawi: after their prophets, or, it is said, after the nations that had passed away. Two early voices turn the phrase round. Mujahid, in al-Qurtubi, and Qatada, in al-Baghawi, say that after them here means before them, that is, before the idolaters of Makkah.",
+            "bn": "উত্তর বদলালে 'তাদের পরে' কথাটার মানেও সরে যায়। তাবারী ও কুরতুবী: সত্য নিয়ে যারা মতভেদ করেছিল, তাদের পরে। বাগাভী: তাদের নবীদের পরে, অথবা, যেমন বলা হয়, গত হয়ে যাওয়া উম্মতগুলোর পরে। প্রথম যুগের দুজন কথাটাকে উল্টো দিক থেকে ধরেন। কুরতুবীতে মুজাহিদ আর বাগাভীতে কাতাদা বলেন, এখানে 'তাদের পরে' মানে তাদের আগে, অর্থাৎ মক্কার মুশরিকদের আগে।"
+          },
+          {
+            "en": "Two commentators look at the generation more than the name. For Ibn Kathir the heirs are the later generation, after an earlier generation that had denied the truth. For as-Sa'di they are those who came after the People of the Book he has been speaking of, took their place, and are linked with learning. The verb is passive: they were made to inherit. An inheritance comes unearned, and a family's quarrel can come down along with it. That comparison is ours.",
+            "bn": "দুজন তাফসীরকার নামের চেয়ে প্রজন্মের দিকে বেশি তাকান। ইবন কাসীরের কাছে উত্তরাধিকারীরা হলো পরের প্রজন্ম, সত্যকে অস্বীকার করা আগের প্রজন্মের পরে যারা এসেছে। সা'দী এতক্ষণ যে আহলে কিতাবের কথা বলছিলেন, তাঁর মতে এরা তাদের পরে এসে তাদের জায়গা নেওয়া সেসব মানুষ, যাদের জ্ঞানের সঙ্গে সম্পর্ক আছে বলে ধরা হয়। ক্রিয়াটি কর্মবাচ্যে: তাদের উত্তরাধিকারী করা হয়েছে। উত্তরাধিকার আসে বিনা উপার্জনে, আর তার সঙ্গে পরিবারের ঝগড়াটাও নেমে আসতে পারে। তুলনাটা আমাদের নিজেদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Envy to Bewilderment",
+          "bn": "হিংসা থেকে দিশেহারা দশা"
+        },
+        "p": [
+          {
+            "en": "La-fi shakkin minhu murib: in a doubt about it that disquiets. What it refers to is open too. At-Tabari: the religion enjoined on Nuh (AS) and revealed to you, O Muhammad. Al-Qurtubi, on his first view: what the prophets enjoined. Al-Baghawi: Muhammad ﷺ. Tantawi: this Qur'an, and all that he brought them. The Muyassar: the religion and faith. The reflection on 11:62 explains the word murib. Tantawi describes what it does here: it leaves the soul unsettled, disturbed and swinging from side to side.",
+            "bn": "লাফী শাক্কিম মিনহু মুরীব: তা নিয়ে এমন সন্দেহে, যা মনকে অস্থির করে রাখে। 'তা' বলতে কী, সে প্রশ্নও খোলা। তাবারী: সেই দ্বীন, যার হুকুম নূহ (আঃ)-কে দেওয়া হয়েছিল আর যা, হে মুহাম্মদ, আপনার কাছে ওহী করা হয়েছে। কুরতুবী, তাঁর প্রথম মতে: নবীরা যার ওসিয়ত করে গেছেন। বাগাভী: মুহাম্মদ ﷺ। তানতাবী: এই কুরআন, আর তিনি তাদের কাছে যা কিছু এনেছেন। মুয়াসসার: দ্বীন ও ঈমান। মুরীব শব্দটির ব্যাখ্যা আছে ১১:৬২ আয়াতের আলোচনায়। এখানে তার কাজ কী, তানতাবী তা বলেন: মন অশান্ত হয়, অস্থির হয়, একবার এদিকে একবার ওদিকে দোলে।"
+          },
+          {
+            "en": "Where did the doubt come from? Ibn Kathir says they have no certainty about their own affair; they only follow their fathers and forebears, without proof or evidence, and are bewildered. As-Sa'di sets two generations side by side. The earlier ones differed out of baghy and stubbornness, their successors out of doubt and misgiving, and both share in the blameworthy differing. In our words, the envy of a generation becomes the confusion of its children. They need not envy anyone. They have only to grow up inside the argument.",
+            "bn": "সন্দেহটা এল কোথা থেকে? ইবন কাসীর বলেন, নিজেদের ব্যাপারেই তাদের দৃঢ় বিশ্বাস নেই। কোনো দলিল-প্রমাণ ছাড়াই তারা কেবল বাপ-দাদা আর পূর্বসূরিদের পেছনে চলে, তাই দিশেহারা। সা'দী দুই প্রজন্মকে পাশাপাশি রাখেন। আগের লোকেরা মতভেদ করেছে বাগই আর একগুঁয়েমি থেকে, পরের লোকেরা সন্দেহ আর দ্বিধা থেকে। নিন্দিত মতভেদে দুদলই শরিক। আমাদের ভাষায় বললে, এক প্রজন্মের হিংসা তাদের সন্তানদের বেলায় বিভ্রান্তি হয়ে দাঁড়ায়। সন্তানদের কাউকে হিংসা করতে হয় না। ঝগড়ার ভেতরে বড় হওয়াটাই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Around the Book, Hearts Together",
+          "bn": "কিতাব ঘিরে মিলে থাকা মন"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. When commentators name Quraysh, the Jews or the Christians here, they are explaining whom, in their reading, the verse spoke of in its own time. It licenses nothing against any Jewish or Christian person, or any living person or community, and it does not tell a Muslim which group of Muslims to place under it. What stays with the reader is as-Sa'di's warning, which he addressed to Muslims.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এখানে তাফসীরকারেরা যখন কুরাইশ, ইহুদি বা খ্রিস্টানদের নাম নেন, তাঁরা বোঝান নিজের সময়ে আয়াতটি, তাঁদের পাঠ অনুযায়ী, কাদের কথা বলেছিল। কোনো ইহুদি বা খ্রিস্টান মানুষের বিরুদ্ধে, কিংবা জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুরই অনুমতি দেয় না। মুসলিমদের কোন দলকে এর নিচে ফেলতে হবে, তা-ও কোনো মুসলিমকে বলে দেয় না। পাঠকের হাতে থাকে সা'দীর সতর্কবাণী, আর তা তিনি মুসলিমদেরই বলেছেন।"
+          },
+          {
+            "en": "No commentary read here attaches a hadith to this verse; a general one touches its subject. In Sahih al-Bukhari (5060), Jundub ibn 'Abdullah (RA) reports that the Prophet ﷺ said: \"Recite the Qur'an as long as your hearts are in harmony, and when you differ, rise from it\" (our translation). The published English speaks of agreeing on interpretation, and of stopping for the time being. Under 5061 al-Bukhari notes that some narrators stop the report at Jundub. As we read it, nobody is told to give up reciting or learning. Sahih Muslim (2666), worded in the reflection on 4:82, warns of earlier people ruined by differing over the Book.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি। একটি সাধারণ হাদীস বিষয়টাকে ছুঁয়ে যায়। সহীহ বুখারীতে (৫০৬০) জুনদুব ইবন আবদুল্লাহ (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: \"তোমরা কুরআন পড়ো, যতক্ষণ তোমাদের অন্তর মিলেমিশে থাকে। আর যখন তোমাদের মধ্যে মতভেদ দেখা দেয়, তখন তা থেকে উঠে যাও\" (আমাদের অনুবাদ)। প্রকাশিত ইংরেজি অনুবাদে আছে এর ব্যাখ্যা নিয়ে একমত থাকার কথা, আর যোগ করা আছে, এই থামাটা সাময়িক। ৫০৬১ নম্বরের নিচে বুখারী জানান, কয়েকজন বর্ণনাকারী কথাটি জুনদুব পর্যন্তই থামিয়েছেন। আমরা যেভাবে বুঝি, তিলাওয়াত বা শেখা ছেড়ে দিতে এখানে কাউকে বলা হয়নি। সহীহ মুসলিমে (২৬৬৬) আছে কিতাব নিয়ে মতভেদ করে আগের লোকদের ধ্বংস হওয়ার সতর্কবাণী, তার পুরো কথা ৪:৮২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "So a circle around the Qur'an can be right in every sentence and still need to pause, because its hearts have come apart. Then ask pardon, and come back another day. Not every difference is the division blamed here: Ma'arif al-Qur'an, in the reflection on 42:13, exempts the jurists' differences on secondary questions. If a split in your family or community has hurt you, Allah knows what you carry, and the final judgement is His. And if a young person leaves such a room with honest questions, nothing read here calls that baghy. They need a patient answer, and elders who let them inherit the Book without the quarrel.",
+            "bn": "তাই কুরআন ঘিরে বসা কোনো মজলিসের প্রতিটি কথা ঠিক হতে পারে, তবু একটু বিরতির দরকার পড়তে পারে, কারণ অন্তরগুলো আলাদা হয়ে গেছে। তখন মাফ চেয়ে নিন, আরেক দিন আবার বসুন। সব মতভেদই এখানে নিন্দিত সেই বিভেদ নয়: ৪২:১৩ আয়াতের আলোচনায় দেখুন, মাআরিফুল কুরআন শাখাগত প্রশ্নে ফকীহদের মতভেদকে এর বাইরে রাখে। পরিবার বা সমাজের কোনো ভাঙন আপনাকে কষ্ট দিয়ে থাকলে, আপনি কী বয়ে বেড়াচ্ছেন আল্লাহ তা জানেন, আর শেষ বিচার তাঁরই হাতে। আর এমন ঘর থেকে যে কমবয়সী মানুষটা মনে সৎ প্রশ্ন নিয়ে বেরিয়ে যায়, এখানে পড়া কোনো তাফসীর সেটাকে বাগই বলে না। তার দরকার ধৈর্য ধরে দেওয়া উত্তর, আর এমন বড়রা, যাঁরা ঝগড়াটা বাদ দিয়ে শুধু কিতাবটা তার হাতে তুলে দেন।"
+          }
+        ]
+      }
+    ]
+  },
   "42:15": {
     "sections": [
       {
