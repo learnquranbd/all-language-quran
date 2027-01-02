@@ -11703,6 +11703,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:98": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Branch of the Desert",
+          "bn": "মরুবাসীদের একটি শাখা মাত্র"
+        },
+        "p": [
+          {
+            "en": "Wa-mina l-a'rabi man: and among the bedouins are some who. The verse opens by dividing. 9:97 had spoken of the desert dwellers together. Abu as-Su'ud says this verse begins to show that they branch into two parties and are not confined to the party just described, as a first hearing might suggest. Al-Biqa'i adds that they divided just as the people of the towns did. The second party, whose spending draws them near to Allah, has the next verse to itself, and the reflection on 9:99 tells their side.",
+            "bn": "ওয়া মিনাল আ'রাবি মান: আর বেদুঈনদের মধ্যে এমনও আছে যে। আয়াত শুরুই হয় ভাগ করে দিয়ে। ৯:৯৭ আয়াতে মরুবাসীদের কথা এসেছিল একসঙ্গে। আবুস সুঊদ বলেন, এখান থেকে দেখানো শুরু হলো যে তারা দুই দলে বিভক্ত। প্রথমবার শুনলে মনে হতে পারে সবাই আগের আয়াতের সেই দলেরই, আসলে তা নয়। বিকাঈ যোগ করেন, শহরের মানুষ যেমন দুই ভাগ হয়েছিল, এরাও তেমনি হয়েছে। দ্বিতীয় দলের খরচ তাদের আল্লাহর নৈকট্য এনে দেয়। তাদের জন্য আছে পুরো পরের আয়াতটি, আর তাদের কথা বলা আছে ৯:৯৯-এর আলোচনায়।"
+          },
+          {
+            "en": "So one thing needs saying early. The verse describes certain people of that time by what they did and what they hoped for. It is no judgement on nomads, villagers or Arabs, and it licenses nothing against any living person or community. Ibn Zayd, in at-Tabari, calls these men the hypocrites among the bedouins. That was said of people whose hearts Allah had disclosed. No reader has such knowledge of anyone alive, so nobody who gives late, gives little or gives with a long face may be called by that name.",
+            "bn": "তাই একটা কথা শুরুতেই বলে রাখা দরকার। আয়াতটি সেই সময়ের কিছু মানুষের কথা বলছে, তারা কী করত আর কী আশা করত তা দিয়ে। যাযাবর, গ্রামের মানুষ বা আরবদের উপর এ কোনো রায় নয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। তাবারীর বর্ণনায় ইবন যায়দ এদের বলেন বেদুঈনদের মধ্যকার মুনাফিক। কথাটা এমন মানুষদের নিয়ে, যাদের মনের খবর আল্লাহ নিজে জানিয়েছিলেন। জীবিত কারও সম্পর্কে কোনো পাঠকের সে জ্ঞান নেই। তাই কেউ দেরিতে দিলে, কম দিলে বা মুখ কালো করে দিলেও তাকে এ নামে ডাকা যাবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Debt He Never Felt",
+          "bn": "যে দেনা সে মানতে পারেনি"
+        },
+        "p": [
+          {
+            "en": "He counts what he spends as a maghram. The word comes three times in the Qur'an, here and in 52:40 and 68:46. Al-Qurtubi says its root idea is clinging, and cites 25:65, where the punishment of Hell is a gharam, a thing that does not let go. Ibn 'Atiyya says a maghram was first a debt, and recalls that the Prophet ﷺ sought refuge from it. Al-Bukhari (832) records this from 'A'isha (RA), in a longer supplication made in the prayer and not tied to this verse: \"O Allah, I seek refuge with You from sins and from debt.\"",
+            "bn": "নিজের খরচকে সে ধরে নেয় মাগরাম। কুরআনে শব্দটি এসেছে তিনবার: এখানে, ৫২:৪০ আয়াতে আর ৬৮:৪৬ আয়াতে। কুরতুবী বলেন, এর মূল ভাব হলো লেগে থাকা। তিনি ২৫:৬৫ আয়াতের কথা আনেন, যেখানে জাহান্নামের আযাবকে বলা হয়েছে গারাম, যা ছেড়ে যায় না। ইবন আতিয়্যা বলেন, মাগরাম মানে আদিতে ছিল ঋণ। তিনি মনে করিয়ে দেন, নবী ﷺ এ থেকে আশ্রয় চাইতেন। বুখারী (৮৩২) আয়েশা (রাঃ) থেকে তা এনেছেন। সেটি নামাযের ভেতরের এক দীর্ঘ দোয়ার অংশ, এই আয়াতের সঙ্গে যুক্ত নয়: \"হে আল্লাহ, আমি আপনার কাছে গুনাহ আর ঋণ থেকে আশ্রয় চাই।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Usage then moved on. The word came to be said mostly, Ibn 'Atiyya writes, of what a person pays without rightly being bound to it, though the sense of clinging stayed inside it. Al-Baghawi defines it as taking on what is not binding. Al-Wahidi describes a blow to a man's wealth that follows no offence and so weighs heavily. Ibn 'Ashur is the bluntest: money handed over by force and injustice. In this article's own reading, that is the man's trouble. He cannot shake the payment off, and he cannot see that he ever owed it.",
+            "bn": "পরে শব্দটির ব্যবহার বদলে যায়। ইবন আতিয়্যা লিখেছেন, মানুষ যা দেয় অথচ ন্যায্যভাবে তার উপর বর্তায় না, শব্দটা বেশি চলতে থাকে তারই জন্য। তবে লেগে থাকার ভাবটা ভেতরে রয়েই যায়। বাগাভীর সংজ্ঞায় এ হলো যা আবশ্যক নয় তা নিজের ঘাড়ে নেওয়া। ওয়াহিদী বলেন সম্পদের উপর এমন এক আঘাতের কথা, যার পেছনে নিজের কোনো অপরাধ নেই, তাই তা ভারী লাগে। সবচেয়ে সোজাসাপটা ইবন আশূর: জোর করে, অন্যায়ভাবে আদায় করা টাকা। এ লেখার নিজের পাঠে লোকটির সমস্যা এখানেই। পাওনাটা সে ঝেড়ে ফেলতে পারছে না, আবার এ যে তার দেনা ছিল, তা-ও দেখতে পাচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why He Paid Anyway",
+          "bn": "তবু সে দিত কেন"
+        },
+        "p": [
+          {
+            "en": "What was he paying for? At-Tabari names three things: striving against an idolater, helping a Muslim, or any of the good to which Allah called His servants. Al-Mawardi gives two views, the charities they handed in, or what was spent on campaign with the Messenger ﷺ. As-Sa'di names zakah and spending in Allah's way together. At-Tabari then says what was missing: the man hopes for no reward from it and wards off no punishment by it. 'Ata, in al-Baghawi, is close to this: no reward hoped for in giving, no punishment feared in holding back.",
+            "bn": "কিসের জন্য দিচ্ছিল সে? তাবারী তিনটি জিনিসের নাম নেন: কোনো মুশরিকের বিরুদ্ধে জিহাদ, কোনো মুসলিমকে সাহায্য, কিংবা আল্লাহ বান্দাদের যেসব ভালো কাজে ডেকেছেন তার কোনো একটি। মাওয়ারদী দুটি মত দেন: তাদের জমা দেওয়া সদকা, অথবা রাসূল ﷺ-এর সঙ্গে অভিযানে যা খরচ হতো। সা'দী যাকাত আর আল্লাহর পথে খরচ দুটোকেই একসঙ্গে ধরেন। এরপর তাবারী বলেন, কী ছিল না। লোকটি এর কোনো সওয়াব আশা করে না, আর এ দিয়ে নিজের উপর থেকে কোনো শাস্তিও সরায় না। বাগাভীর বর্ণনায় আতার কথাও এর কাছাকাছি: দিলে সওয়াবের আশা নেই, না দিলে শাস্তির ভয় নেই।"
+          },
+          {
+            "en": "Yet he paid. Ibn Zayd says they spent only for show, guarding against being raided or fought. 'Ata says out of fear or for show. Ibn 'Ashur adds a love of praise and a wish to go along with the community. As-Sa'di says such a man hardly gives except unwillingly, and 9:54 says the same of hypocrites: they do not spend except while they are unwilling. Abu Hayyan notices what this verse leaves unsaid. The next one names the root of good giving, belief in Allah and the Last Day, while this one is content to name what grows when that belief is absent.",
+            "bn": "তবু সে দিত। ইবন যায়দ বলেন, তারা খরচ করত কেবল লোক দেখাতে, যাতে তাদের উপর হামলা বা লড়াই না আসে। আতা বলেন, ভয়ে অথবা লোক দেখাতে। ইবন আশূর যোগ করেন প্রশংসার লোভ আর সবার সঙ্গে তাল মিলিয়ে চলার ইচ্ছা। সা'দী বলেন, এমন লোক অনিচ্ছা ছাড়া প্রায় দেয়ই না। মুনাফিকদের নিয়ে ৯:৫৪ আয়াতেও একই কথা: তারা খরচ করে শুধু অনিচ্ছায়। এ আয়াত কী বলেনি, আবু হাইয়ান তা লক্ষ করেন। পরের আয়াত ভালো দানের শিকড়টার নাম নেয়: আল্লাহ ও শেষ দিবসে ঈমান। আর এ আয়াত বলে শুধু সেই জিনিসের কথা, যা ঈমান না থাকলে জন্মায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Waiting for the Wheel to Turn",
+          "bn": "ভাগ্যের চাকা ঘোরার অপেক্ষা"
+        },
+        "p": [
+          {
+            "en": "Wa-yatarabbasu bikumu d-dawa'ir: and he waits for the turns of fortune to come upon you. Dawa'ir is the plural of da'ira, and the plural stands nowhere else in the Qur'an. At-Tabari has days and nights bringing something hateful round to the believers, and an enemy getting the better of them. Al-Qurtubi defines a da'ira as a state turned from blessing into affliction. Al-Wahidi explains why the word is kept for that direction. Blessing is the more common thing, he says: there is no one who does not have some blessing from Allah upon him.",
+            "bn": "ওয়া ইয়াতারাব্বাসু বিকুমুদ দাওয়াইর: আর সে অপেক্ষা করে, কখন তোমাদের উপর ভাগ্যের পালাবদল আসবে। দাওয়াইর হলো দাইরার বহুবচন। এই বহুবচন কুরআনে আর কোথাও নেই। তাবারীর কথায়, দিন আর রাত ঘুরে মুমিনদের জন্য নিয়ে আসবে অপছন্দের কিছু, আর শত্রু তাদের উপর জিতে যাবে। কুরতুবীর সংজ্ঞায় দাইরা মানে এমন অবস্থা, যা নিয়ামত থেকে বিপদে উল্টে গেছে। শব্দটা কেন এই দিকের জন্যই রাখা, ওয়াহিদী তার কারণ বলেন: নিয়ামতই বেশি ব্যাপক। এমন কেউ নেই, যার উপর আল্লাহর কোনো না কোনো নিয়ামত নেই।"
+          },
+          {
+            "en": "Which turn did they want? Al-Farra' and az-Zajjaj say death and killing. As-Suddi, in Ibn Abi Hatim, and Muqatil say they were waiting for Muhammad ﷺ to die. Yaman ibn Ri'ab, in al-Baghawi, adds that the idolaters would then come out on top. Ibn al-Jawzi's list also has defeat. Ibn 'Ashur leaves it open between the believers' weakness and defeat and the death of their Prophet ﷺ. Others who waited in this way are met at 9:52 and 52:30.",
+            "bn": "কোন পালাবদল চাইছিল তারা? ফাররা ও যাজ্জাজ বলেন, মৃত্যু আর নিহত হওয়া। ইবন আবী হাতিমের বর্ণনায় সুদ্দী, আর মুকাতিলও, বলেন তারা মুহাম্মাদ ﷺ-এর ইন্তেকালের অপেক্ষায় ছিল। বাগাভীর বর্ণনায় ইয়ামান ইবন রিআব যোগ করেন, তখন মুশরিকরা জয়ী হবে, এ-ই ছিল তাদের আশা। ইবনুল জাওযীর তালিকায় পরাজয়ও আছে। ইবন আশূর দুটোই খোলা রাখেন: মুমিনদের দুর্বলতা ও পরাজয়, অথবা তাদের নবী ﷺ-এর মৃত্যু। এভাবে অপেক্ষায় থাকা অন্যদের কথা আছে ৯:৫২ আর ৫২:৩০-এ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Motive or Two",
+          "bn": "উদ্দেশ্য এক, নাকি দুই"
+        },
+        "p": [
+          {
+            "en": "Why does one sentence hold both the resented payment and the waiting? Several commentators hear a single motive. Az-Zamakhshari says he waits for the believers' ascendancy over him to pass, so that he may be rid of giving the charity. Al-Biqa'i says he wants rest from the spending and from whatever else the religion has bound him to. Ma'arif al-Qur'an says such people look forward to a calamity or defeat that might deliver them from having to pay. On this reading the second clause grows out of the first.",
+            "bn": "বিরক্তির দান আর এই অপেক্ষা একই বাক্যে কেন? কয়েকজন তাফসীরকার এখানে একটাই উদ্দেশ্য দেখেন। যামাখশারী বলেন, সে অপেক্ষা করে কবে তার উপর মুমিনদের প্রাধান্য কেটে যাবে, তাহলে সদকা দেওয়া থেকে সে রেহাই পাবে। বিকাঈ বলেন, সে আরাম চায় এই খরচ থেকে, আর দ্বীন তার উপর আর যা যা আবশ্যক করেছে তা থেকেও। মাআরিফুল কুরআন বলে, এরা তাকিয়ে থাকে এমন কোনো বিপদ বা পরাজয়ের দিকে, যা তাদের এই জরিমানা থেকে বাঁচিয়ে দেবে। এই পাঠে দ্বিতীয় কথাটা সোজা প্রথমটা থেকেই জন্মায়।"
+          },
+          {
+            "en": "As-Sa'di starts elsewhere. They waited out of enmity towards the believers and hatred of them. Al-Qurtubi says that to their ignorance about spending they joined a bad inner self and a foul heart. Ibn 'Ashur reads the bi in bikum as giving the cause: they watched because of the believers' present state, which was hard for them to bear. Purse or hatred, the matter is left open here. One warning is our own: a payment resented for long enough can turn into ill will towards the person who receives it.",
+            "bn": "সা'দী শুরু করেন অন্য জায়গা থেকে। মুমিনদের প্রতি শত্রুতা আর ঘৃণা থেকেই তারা অপেক্ষা করত। কুরতুবী বলেন, খরচ নিয়ে অজ্ঞতার সঙ্গে তারা যোগ করেছিল মন্দ ভেতর আর কলুষিত অন্তর। ইবন আশূর বিকুম-এর 'বি'-কে কারণ বোঝানোর অর্থে নেন: মুমিনদের তখনকার অবস্থার কারণেই তারা তাকিয়ে থাকত, সে অবস্থা তাদের সহ্য হতো না। টাকার থলে, নাকি ঘৃণা? প্রশ্নটা এখানে খোলাই থাকে। একটি সতর্কবাণী আমাদের নিজের: অনেক দিন ধরে বিরক্তি নিয়ে দিতে থাকলে সেই বিরক্তি একসময় যে নেয় তার উপরেই গিয়ে পড়তে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Ring With No Gap",
+          "bn": "যে বৃত্তে ফাঁক নেই"
+        },
+        "p": [
+          {
+            "en": "'Alayhim da'iratu s-saw': upon them is the turn of evil. What they kept ready for others comes back with one change of pronoun, from you to them. Ibn Kathir says it is reflected back upon them. Ibn 'Atiyya explains the da'ira as a calamity with no way out, which surrounds a person as a circle does, though he allows that it may come from the turning of time. Tantawi presses the picture further. The evil is like a ring that closes on them and turns with them, does not let them slip, and leaves no place to flee.",
+            "bn": "আলাইহিম দাইরাতুস সাও: মন্দের চক্র তাদেরই উপর। অন্যের জন্য যা তারা সাজিয়ে রেখেছিল, তা ফিরে আসে একটা সর্বনাম বদলে, 'তোমাদের' থেকে 'তাদের'। ইবন কাসীর বলেন, জিনিসটা উল্টে তাদের উপরেই পড়ে। ইবন আতিয়্যার ব্যাখ্যায় দাইরা এমন বিপদ, যা থেকে বের হওয়ার পথ নেই, বৃত্তের মতো তা মানুষকে ঘিরে ফেলে। তবে সময়ের ঘূর্ণন থেকেও শব্দটি আসতে পারে বলে তিনি মানেন। তানতাবী ছবিটা আরও স্পষ্ট করেন। মন্দ যেন একটা বৃত্ত, যা তাদের উপর চেপে বসে আর ফসকে যেতে দেয় না। তাদের নিয়েই তা ঘোরে, পালানোর কোনো জায়গা বাকি রাখে না।"
+          },
+          {
+            "en": "The last word is recited in two ways. The reciters Ibn Kathir and Abu 'Amr read as-su', with a damma, and the others as-saw', with a fatha. At-Tabari explains the first as a noun, like the turn of affliction and punishment, and the second as describing the turn itself, one that grieves them; he prefers the second. Ibn 'Ashur says the meaning is one, and he quotes Abu 'Ali al-Farisi: the word da'ira would have carried the evil even by itself. The same readings are taken up at 48:6.",
+            "bn": "শেষ শব্দটি দুভাবে তিলাওয়াত করা হয়। কারী ইবন কাসীর ও আবু আমর পেশ দিয়ে পড়েন 'আস-সূ', অন্যরা যবর দিয়ে 'আস-সাও'। তাবারীর ব্যাখ্যায় প্রথমটি বিশেষ্য, যেমন বলা হয় বিপদ ও আযাবের চক্র। দ্বিতীয়টি চক্রটারই বর্ণনা, যে চক্র তাদের কষ্ট দেয়। তিনি দ্বিতীয়টি বেছে নেন। ইবন আশূর বলেন, দুটোর অর্থ একই। তিনি আবু আলী আল-ফারিসীর একটি কথাও আনেন: শুধু দাইরা শব্দটা একা থাকলেও মন্দের অর্থ বোঝা যেত। সূরা ফাতহের একই দুই কিরাআতের কথা আছে ৪৮:৬-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Supplication or Sentence Passed",
+          "bn": "বদদোয়া, নাকি ফয়সালা"
+        },
+        "p": [
+          {
+            "en": "Is this clause a prayer against them or a statement about them? Az-Zamakhshari calls it a supplication, and says they were prayed against with the like of what they had wished. Ibn 'Atiyya hears that form too, but explains it. Allah does not pray against creatures who are in His own grip, so words like these from Him mean that the thing is made binding, as in 83:1 and 104:1. Ibn 'Ashur reasons in the same way: nothing is beyond Allah's power, so He has no need to wish. At-Tabari simply says Allah has put the turn of evil upon them.",
+            "bn": "বাক্যটা কি তাদের বিরুদ্ধে দোয়া, নাকি তাদের সম্পর্কে খবর? যামাখশারী একে বলেন বদদোয়া: তারা যা চেয়েছিল, তাদের বিরুদ্ধে ঠিক তেমন দোয়াই করা হলো। ইবন আতিয়্যাও দোয়ার ভঙ্গিটা শোনেন, তবে তার ব্যাখ্যা দেন। যে সৃষ্টি আল্লাহর নিজের মুঠোয়, তার বিরুদ্ধে তিনি দোয়া করেন না। তাই তাঁর কাছ থেকে এমন কথা এলে মানে দাঁড়ায়, বিষয়টা অবধারিত হয়ে গেল, যেমন ৮৩:১ আর ১০৪:১ আয়াতে। ইবন আশূরের যুক্তিও একই: কিছুই আল্লাহর ক্ষমতার বাইরে নয়, তাই তাঁর কামনা করার দরকার নেই। তাবারী শুধু বলেন, আল্লাহ মন্দের চক্র তাদের উপর রেখে দিয়েছেন।"
+          },
+          {
+            "en": "Others lean to the statement. Al-Kirmani, quoted by Abu Hayyan, says the misfortunes they expected for the Muslims will circle round to them, so the words inform and also carry a promise to the believers. Al-Alusi records that reading as allowed. Abu Hayyan notes another view, that the believers are being told to say it. Whichever is right, the words were spoken about people whose inner state Allah had made known. They are Allah's word about those people. They hand no reader a prayer to use against anyone, not even against someone who gives grudgingly today.",
+            "bn": "অন্যরা খবরের দিকে ঝোঁকেন। আবু হাইয়ানের উদ্ধৃতিতে কিরমানী বলেন, মুসলিমদের জন্য যে বিপদ তারা আশা করছিল, তা ঘুরে তাদের উপরেই আসবে। তাই কথাটা একদিকে সংবাদ, অন্যদিকে মুমিনদের জন্য ওয়াদা। এ পাঠেরও সুযোগ আছে বলে আলূসী জানান। আবু হাইয়ান আরেকটি মত জানান: মুমিনদেরই এ কথা বলতে বলা হচ্ছে। যেটাই ঠিক হোক, কথাগুলো এমন মানুষদের নিয়ে, যাদের ভেতরের অবস্থা আল্লাহ জানিয়ে দিয়েছিলেন। এ হলো সেই মানুষদের সম্পর্কে আল্লাহর কথা। কারও বিরুদ্ধে পড়ার মতো কোনো বদদোয়া এখানে পাঠকের হাতে তুলে দেওয়া হয়নি, আজ যে অনিচ্ছায় দেয় তার বিরুদ্ধেও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names Left Out on Purpose",
+          "bn": "যে নামগুলো এখানে নেই"
+        },
+        "p": [
+          {
+            "en": "Who were they? At-Tabari names no tribe. Some commentaries do, al-Baghawi and Muqatil among them, but they give no chain here and their lists do not agree. One of the tribes blamed there is counted, in other reports, among the praised givers of the next verse. People still belong to the tribes in those lists, so the names are left out here, and nothing in the verse depends on them. The verse itself gives no name, only a way of giving and a way of waiting.",
+            "bn": "কারা ছিল তারা? তাবারী কোনো গোত্রের নাম নেন না। কোনো কোনো তাফসীর নেয়, যেমন বাগাভী ও মুকাতিল। তবে এখানে তাঁরা কোনো সনদ দেন না, আর তাঁদের তালিকাও মেলে না। সেখানে দোষ দেওয়া একটি গোত্রকে অন্য বর্ণনায় দেখা যায় পরের আয়াতের প্রশংসিত দানকারীদের মধ্যে। ওই তালিকার গোত্রগুলোর মানুষ আজও আছেন। তাই নামগুলো এখানে রাখা হলো না, আর আয়াতের কোনো কথা সেগুলোর উপর নির্ভরও করে না। আয়াত নিজে কোনো নাম নেয়নি, বলেছে শুধু দেওয়ার এক ধরন আর অপেক্ষার এক ধরনের কথা।"
+          },
+          {
+            "en": "Two of the commentators quoted above also speak of desert people in general. Al-Biqa'i holds that the blameworthy kind was the rule among them, and as-Sa'di that they clung harder to their wealth. That is their view of people of an earlier age, reported here as history, and nothing in this article rests on it. At the next verse as-Sa'di himself says, as the reflection on 9:99 tells, that the bedouins are like the settled people, some praised and some blamed, and that Allah did not blame them merely for living in the desert.",
+            "bn": "উপরে যাঁদের কথা এসেছে, তাঁদের দুজন মরুবাসীদের নিয়ে সাধারণভাবেও কথা বলেছেন। বিকাঈর মতে, তাদের মধ্যে নিন্দিত দলটাই ছিল মূল ধারা। সা'দীর মতে, সম্পদের প্রতি তাদের টান ছিল বেশি। এ হলো আগের যুগের মানুষ সম্পর্কে তাঁদের মত। এখানে তা শুধু ইতিহাস হিসেবে জানানো হলো, এ লেখার কিছুই এর উপর দাঁড়িয়ে নেই। পরের আয়াতে সা'দী নিজেই বলেন, যা ৯:৯৯-এর আলোচনায় আছে: বেদুঈনরাও শহর-গ্রামের স্থায়ী বাসিন্দাদের মতো, কেউ প্রশংসিত, কেউ নিন্দিত। শুধু মরুভূমিতে থাকার জন্য আল্লাহ তাদের নিন্দা করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard While the Hand Opens",
+          "bn": "দেওয়ার মুহূর্তে যা শোনা যায়"
+        },
+        "p": [
+          {
+            "en": "Wallahu sami'un 'alim: and Allah is Hearing, Knowing. Abu as-Su'ud and al-Alusi bring the two names down to the moment of payment. He hears the ugly things these men say as they spend, and He knows what they keep hidden, their waiting included. As-Sa'di turns to the intention: He knows what each deed came out of, sincerity or something else. Ibn Kathir looks to those who call on Him: Allah hears the supplication of His servants, and He knows who deserves help and who deserves to be left without it.",
+            "bn": "ওয়াল্লাহু সামীউন আলীম: আর আল্লাহ সব শোনেন, সব জানেন। আবুস সুঊদ ও আলূসী নাম দুটিকে নিয়ে আসেন ঠিক দেওয়ার মুহূর্তে। খরচ করার সময় এরা যে কুকথা বলে তিনি তা শোনেন, আর যা লুকিয়ে রাখে তা জানেন, তাদের সেই অপেক্ষাও। সা'দী যান নিয়তের দিকে: কোন আমল কোথা থেকে বেরিয়েছে, ইখলাস থেকে নাকি অন্য কিছু থেকে, তিনি জানেন। ইবন কাসীর তাকান যারা তাঁকে ডাকে তাদের দিকে: আল্লাহ বান্দাদের দোয়া শোনেন। আর কে সাহায্যের যোগ্য, কে সাহায্য না পাওয়ার যোগ্য, তা-ও তিনি জানেন।"
+          },
+          {
+            "en": "The opposite of a maghram has its own description. Abu Dawud (1582) says he read, in a document kept at Hims, a narration about three things that give a person the taste of faith. One of them is paying the zakah on one's wealth each year with a willing soul. He adds no grading, and the narration is general, not about this verse. Most of us meet the test in small sums: the year's zakah, medicine for a parent, a share in someone's rent. The amount may be fixed. What I mutter while paying it is still mine to change.",
+            "bn": "মাগরামের উল্টোটারও একটা বর্ণনা আছে। আবু দাউদ (১৫৮২) বলেন, হিমসে রাখা একটি লিখিত দলিলে তিনি একটি হাদীস পড়েছেন, তিনটি কাজ নিয়ে, যা মানুষকে ঈমানের স্বাদ দেয়। তার একটি হলো প্রতি বছর খুশিমনে নিজের সম্পদের যাকাত দেওয়া। তিনি এর কোনো মান বলেননি। হাদীসটি সাধারণ, এই আয়াত নিয়ে নয়। আমাদের বেশির ভাগের পরীক্ষাটা আসে ছোট অঙ্কে: বছর শেষে হিসাব করা যাকাত, মা-বাবার ওষুধ, কারও ভাড়ার একটা অংশ। অঙ্কটা হয়তো বাঁধা। কিন্তু দিতে দিতে মনে মনে যা বলি, তা বদলানো এখনো আমার হাতে।"
+          },
+          {
+            "en": "Someone who is poor or in debt, or who finds giving hard and gives anyway, is not the man of this verse, who hoped for no reward and wished others harm. Next time something is asked of me, I can listen to myself first. A complaint I can take to Allah first. A hope that someone will fail I can replace with a good word. A prayer in our own words, not one from the Sunnah: O Allah, You hear and You know. Make light for me what You have asked of me, clear my heart of ill will towards those I give to, and accept it from me.",
+            "bn": "যিনি অভাবী বা ঋণে আছেন, কিংবা কষ্ট হলেও দেন, তিনি এ আয়াতের সেই লোক নন। সেই লোক কোনো সওয়াবের আশা করেনি, আর অন্যের ক্ষতি চেয়েছিল। তাই এরপর আমার কাছে যখন কিছু চাওয়া হবে, দেওয়ার আগে নিজের ভেতরটা একবার শুনে নিতে পারি। সেখানে অভিযোগ শুনলে আগে তা আল্লাহর কাছে নিয়ে যাই। আর কারও ব্যর্থতার আশা শুনলে তার জায়গায় সেই মানুষটির জন্য একটা ভালো কথা রাখি। একটি দোয়া, আমাদের নিজের ভাষায়, সুন্নাহর কোনো দোয়া নয়: হে আল্লাহ, আপনি শোনেন, আপনি জানেন। আমার কাছে যা চেয়েছেন, তা আমার জন্য হালকা করে দিন। যাদের দিই, তাদের প্রতি কোনো বিদ্বেষ আমার মনে রাখবেন না। আর আমার এই দেওয়াটুকু কবুল করে নিন।"
+          }
+        ]
+      }
+    ]
+  },
   "9:99": {
     "sections": [
       {

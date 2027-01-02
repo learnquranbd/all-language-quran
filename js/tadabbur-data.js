@@ -82915,6 +82915,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Never shrink another heir's share or make them feel small for asking; if you have, put it right while you can, for Allah Himself drew these lines.",
     "lessonBn": "কোনো ওয়ারিশের অংশ কমাবেন না, চাইলে তাকে ছোটও করবেন না। করে থাকলে সময় থাকতে শুধরে নিন, কারণ এ সীমা আল্লাহ নিজেই টেনেছেন।"
+  },
+  "9:98": {
+    "reflectionEn": "Two things sit in one man's hand in this verse: the money he is paying out, and the hope that the people he pays will soon fall. He counts what he spends as a fine, and he watches for fortune to turn against the believers. The verse says some of the bedouins, not all of them, and the next verse praises others from the same desert. So it is no verdict on any people, then or now. It leaves me a question about my own giving. When a duty takes something from me, do I feel robbed? Do I ever quietly wait for someone to stumble, because their fall would make my life lighter? Allah hears what I mutter, and He knows what I am waiting for.",
+    "reflectionBn": "এ আয়াতে একজন মানুষের হাতে একসঙ্গে দুটো জিনিস: যে টাকা সে দিচ্ছে, আর যাদের দিচ্ছে তাদের পতনের আশা। নিজের খরচকে সে জরিমানা ভাবে। আর তাকিয়ে থাকে, কবে ভাগ্যের চাকা মুমিনদের বিরুদ্ধে ঘুরবে। আয়াত বলছে কতক বেদুঈনের কথা, সবার কথা নয়। ঠিক পরের আয়াতেই একই মরুর অন্য মানুষদের প্রশংসা আছে। তাই সেকালের বা আজকের কোনো জনগোষ্ঠীর উপর এ কোনো রায় নয়। প্রশ্নটা রয়ে যায় আমার নিজের দেওয়া নিয়ে। কোনো দায়িত্ব যখন আমার কাছ থেকে কিছু নিয়ে যায়, আমার কি মনে হয় লুট হয়ে গেল? আমি কি কখনো চুপচাপ কারও হোঁচট খাওয়ার অপেক্ষায় থাকি, কারণ সে পড়ে গেলে আমার জীবনটা হালকা হয়? আমি বিড়বিড় করে যা বলি আল্লাহ তা শোনেন, আর কিসের অপেক্ষায় আছি তা-ও জানেন।",
+    "pointsEn": [
+      "Which duty do I pay like a fine, counting what it costs me and never what it could bring me?",
+      "What do I say under my breath when I am asked to give, and would I say it aloud to Allah?",
+      "Is there someone whose setback I am quietly waiting for because it would take a load off me?",
+      "If nobody could see whether I had given, what would I still give this month?",
+      "Have I ever let one story about a group decide what I think of everyone who comes from there?"
+    ],
+    "pointsBn": [
+      "কোন দায়িত্বটা আমি জরিমানার মতো শোধ করি, কত গেল শুধু তা-ই গুনি, কী পেতে পারতাম তা ভাবি না?",
+      "কেউ কিছু চাইলে আমি মনে মনে কী বলি? সে কথা কি আল্লাহর সামনে মুখ ফুটে বলতে পারতাম?",
+      "এমন কেউ কি আছে, যার বিপদের জন্য আমি চুপচাপ অপেক্ষা করছি, কারণ তাতে আমার বোঝা কমবে?",
+      "আমি দিলাম কি না, কেউ যদি দেখতে না পেত, তাহলে এ মাসে আমি কী কী দিতাম?",
+      "একটা দলের একটা গল্প শুনে সেখানকার সব মানুষ সম্পর্কে আমি কি কখনো ধারণা বানিয়ে ফেলেছি?"
+    ],
+    "lessonEn": "Give what you owe as something you offer to Allah, not as a fine you resent, and never let your own relief depend on another person's fall.",
+    "lessonBn": "যা দেওয়ার, তা আল্লাহর কাছে পেশ করার মতো করে দিন, বিরক্তির জরিমানা ভেবে নয়। আর নিজের স্বস্তিকে কখনো অন্যের পতনের উপর ভর করতে দেবেন না।"
   }
 };
 
