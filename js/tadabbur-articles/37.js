@@ -9335,6 +9335,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:111": {
+    "sections": [
+      {
+        "h": {
+          "en": "Last Words Before Ishaq",
+          "bn": "ইসহাকের আগে শেষ কথা"
+        },
+        "p": [
+          {
+            "en": "Innahu min 'ibadina al-mu'minin: indeed, he was of Our believing servants. The pronoun, ar-Razi notes, goes back to Ibrahim (AS). The line is four words long, and it is the last thing said about him before the next verse turns to the glad news of Ishaq (AS). He has left his people, asked for a child, and been tested through that child. A ransom has been sent, a good name left, and peace spoken over him. After all of that, this is how Allah describes him: one of those who believe.",
+            "bn": "ইন্নাহু মিন ইবাদিনাল মুমিনীন: নিশ্চয় তিনি ছিলেন আমাদের মুমিন বান্দাদের একজন। রাযী জানান, 'তিনি' বলতে এখানে ইবরাহীম (আঃ)। আরবিতে মাত্র চারটি শব্দ। পরের আয়াতে শুরু হবে ইসহাক (আঃ)-এর সুসংবাদ, তার আগে ইবরাহীম (আঃ) সম্পর্কে এটিই শেষ কথা। তিনি নিজের লোকদের ছেড়ে এসেছেন, সন্তান চেয়েছেন, সেই সন্তানকে দিয়েই তাঁর পরীক্ষা হয়েছে। মুক্তিপণ এসেছে, সুনাম রয়ে গেছে, তাঁর উপর সালাম বলা হয়েছে। এত কিছুর পরে আল্লাহ তাঁর পরিচয় দিলেন এভাবে: যারা ঈমান এনেছে, তিনি তাদের একজন।"
+          },
+          {
+            "en": "The comments written on this verse are short. The same sentence was said of Nuh (AS) at 37:81, word for word, and al-Alusi writes here only that the discussion is as before. Others too left their fuller words under Nuh's verse, so this article reads the two places together. A remark written about Nuh is marked as such. Al-Alusi himself points from here to his earlier words; with the other commentators, applying to Ibrahim (AS) what they wrote about Nuh is this article's own step. The sacrifice is told in the reflections on 37:102, 37:103, 37:105 and 37:107.",
+            "bn": "এ আয়াতে মুফাসসিরেরা অল্পই লিখেছেন। ৩৭:৮১ আয়াতে নূহ (আঃ) সম্পর্কে হুবহু এই বাক্যই এসেছিল। আলূসী এখানে শুধু এটুকু লেখেন যে এর আলোচনা আগের মতোই। অন্যদেরও বিস্তারিত কথা আছে নূহের আয়াতে, তাই এ লেখায় দুই জায়গা মিলিয়ে পড়া হলো। যে মন্তব্য নূহ (আঃ) প্রসঙ্গে লেখা, তা সেভাবেই বলে দেওয়া হয়েছে। আলূসী নিজেই এখান থেকে তাঁর আগের কথার দিকে ইশারা করেন। অন্য মুফাসসিরেরা নূহ (আঃ) সম্পর্কে যা লিখেছেন, ইবরাহীম (আঃ)-এর বেলায় তা আনা এ লেখার নিজের কাজ। কুরবানীর ঘটনা আছে ৩৭:১০২, ৩৭:১০৩, ৩৭:১০৫ ও ৩৭:১০৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reward, Goodness, Then Belief",
+          "bn": "প্রতিদান, সৎকাজ, তারপর ঈমান"
+        },
+        "p": [
+          {
+            "en": "Three steps stand one behind another. Ibrahim (AS) is given gifts. Then 37:110 says why: thus do We reward the doers of good. Then 37:111 goes one step further back and names what lay under the good. Az-Zamakhshari traces these steps, though on Nuh's verse and not on this one. Allah gave as the reason for the honours of Nuh (AS) that he was a doer of good, and then gave as the reason for his being a doer of good that he was a believing servant.",
+            "bn": "এখানে তিনটি ধাপ, একটির পেছনে আরেকটি। ইবরাহীম (আঃ) নানা দান পেলেন। কেন পেলেন, ৩৭:১১০ তা বলে: সৎকর্মশীলদের আমি এভাবেই প্রতিদান দিই। এরপর ৩৭:১১১ আরও এক ধাপ পেছনে গিয়ে জানায়, সেই সৎকাজের তলায় কী ছিল। যামাখশারী এই ধাপগুলোই দেখান, তবে এ আয়াতে নয়, নূহের আয়াতে। নূহ (আঃ) এত সম্মান পেলেন কেন? আল্লাহ কারণ বললেন, তিনি সৎকর্মশীল ছিলেন। সৎকর্মশীল হলেন কেন? আল্লাহ তারও কারণ বললেন, তিনি ছিলেন মুমিন বান্দা।"
+          },
+          {
+            "en": "Ar-Razi and Abu as-Su'ud read Nuh's verse the same way. For ar-Razi its purpose is to make plain that the greatest of ranks and the noblest of stations is belief in Allah and yielding to His obedience. Abu as-Su'ud says Nuh (AS) was among the doers of good through the purity of his servanthood and the completeness of his faith. In this article's own words, the deed is the fruit people can see, and belief is the root they cannot.",
+            "bn": "রাযী ও আবুস সুঊদও নূহের আয়াতটি এভাবেই পড়েন। রাযীর মতে উদ্দেশ্য হলো এ কথা পরিষ্কার করা যে, আল্লাহর প্রতি ঈমান আর তাঁর আনুগত্যে নত হওয়াই সবচেয়ে বড় মর্যাদা, সবচেয়ে সম্মানের জায়গা। আবুস সুঊদ বলেন, নূহ (আঃ) সৎকর্মশীলদের একজন হয়েছিলেন খাঁটি বন্দেগি আর পূর্ণ ঈমানের কারণে। এ লেখার নিজের ভাষায় বললে, কাজ হলো ফল, মানুষ তা দেখে। ঈমান হলো শিকড়, মানুষ তা দেখে না।"
+          },
+          {
+            "en": "One small word deserves a note. At 37:110 the opening inna, indeed, is missing, though it stands in the same refrain elsewhere in the surah. Az-Zamakhshari's explanation is that the word had already come in this account, at 37:105, and one mention was enough. Ibn 'Ashur passes this on. Al-Alusi, on 37:110, lists it among several explanations; another, from a scholar he does not name, is that Ibrahim's (AS) story is not yet complete there, since the tidings of Ishaq (AS) follow. The line about belief does begin with inna. That last observation is this article's own.",
+            "bn": "ছোট্ট একটি শব্দের কথা বলে রাখা যায়। সূরার অন্য জায়গায় এই বাক্য শুরু হয় ইন্না, মানে নিশ্চয়, দিয়ে। ৩৭:১১০ আয়াতে সেই ইন্না নেই। যামাখশারীর ব্যাখ্যা: এ কাহিনিতেই ৩৭:১০৫ আয়াতে শব্দটি একবার এসে গেছে, একবারের উল্লেখই যথেষ্ট। ইবন আশূরও ব্যাখ্যাটি তুলে ধরেন। ৩৭:১১০ আয়াতে আলূসী কয়েকটি ব্যাখ্যার মধ্যে এটিও আনেন। নাম না বলা এক আলেমের আরেকটি ব্যাখ্যাও আনেন: ইবরাহীম (আঃ)-এর কাহিনি সেখানে এখনো পূর্ণ হয়নি, কারণ ইসহাক (আঃ)-এর সুসংবাদ এর পরে আসছে। ঈমানের কথা বলা লাইনটি কিন্তু ইন্না দিয়েই শুরু। শেষ কথাটি এ লেখার নিজের পর্যবেক্ষণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Join, Described Three Ways",
+          "bn": "একই জোড়, তিন রকম বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "The commentators read here agree that the two sentences belong together, but on Nuh's verse they do not describe the join in the same words. Al-Qurtubi calls the line an explanation of Nuh's (AS) doing good: it tells us what the good was. Az-Zamakhshari, ar-Razi, Abu as-Su'ud and al-Alusi call it a reason: he was a doer of good because he was a believing servant. In the first description belief is the content of the good. In the second it is the source.",
+            "bn": "দুটি বাক্য যে একে অন্যের সঙ্গে বাঁধা, এখানে দেখা মুফাসসিরেরা তাতে একমত। তবে নূহের আয়াতে সেই বাঁধনের বর্ণনা সবার এক নয়। কুরতুবী বলেন, লাইনটি নূহ (আঃ)-এর সৎকাজের ব্যাখ্যা। মানে, সৎকাজটি কী ছিল, তা এখানে জানা গেল। যামাখশারী, রাযী, আবুস সুঊদ ও আলূসী একে বলেন কারণ: তিনি মুমিন বান্দা ছিলেন, তাই সৎকর্মশীল হয়েছিলেন। প্রথম বর্ণনায় ঈমানই সেই সৎকাজ। দ্বিতীয় বর্ণনায় ঈমান তার উৎস।"
+          },
+          {
+            "en": "Ibn 'Ashur also calls it a reason, but a reason for something else. For him the line gives the ground on which Nuh (AS) deserved the kind of reward just described, and he says outright that this reason and the earlier reason explain different things. Commenting on the refrain before it, he explains ihsan as pure faith, and cites the Prophet's ﷺ definition of ihsan, to worship Allah as though you see Him. The reflection on 37:80 carries that hadith.",
+            "bn": "ইবন আশূরও একে কারণ বলেন, তবে অন্য কিছুর কারণ। তাঁর মতে, একটু আগে যে প্রতিদানের কথা বলা হলো, নূহ (আঃ) কেন তার হকদার, এ লাইন সেটাই জানায়। তিনি স্পষ্ট করেই বলেন, আগের কারণ আর এই কারণ এক জিনিসের ব্যাখ্যা নয়। আগের বাক্যের আলোচনায় তিনি ইহসানের অর্থ করেন খাঁটি ঈমান। সেখানে তিনি ইহসান সম্পর্কে নবী ﷺ-এর দেওয়া সংজ্ঞা আনেন, আল্লাহর ইবাদত এমনভাবে করা যেন তাঁকে দেখা যাচ্ছে। হাদীসটি আছে ৩৭:৮০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "No side is taken here between them. What can be said, as this article's own summary, is that none of these readings treats belief as a further compliment added to the end of a list. It is what the good was, or where the good came from, or the ground on which it was rewarded.",
+            "bn": "এ লেখা এঁদের কারও পক্ষ নিচ্ছে না। সারকথা হিসেবে নিজের পক্ষ থেকে শুধু এটুকু বলা যায়: প্রশংসার তালিকার শেষে বাড়তি আরেকটি প্রশংসা জুড়ে দেওয়া হলো, ঈমানকে কেউই এভাবে পড়েননি। ঈমান হয় সেই সৎকাজ নিজেই, নয়তো তার উৎস, নয়তো প্রতিদান পাওয়ার ভিত্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Say a Prophet Believed?",
+          "bn": "নবীর ঈমানের কথা কেন বলা?"
+        },
+        "p": [
+          {
+            "en": "A reader may stop here. Ibrahim (AS) was a prophet; that he believed seems the least that could be said of him. Al-Alusi meets the question on Nuh's verse. Messengership is an immense office, he says, and a messenger is never without pure servanthood and complete faith. So what is meant by the description is to praise the quality itself, not to praise the one described by it. On this reading the sentence is not there to inform us that a prophet had faith. It points to a prophet to show what faith is worth.",
+            "bn": "পাঠক এখানে একটু থমকে যেতে পারেন। ইবরাহীম (আঃ) তো নবী। তাঁর ঈমান ছিল, এ তো তাঁর সম্পর্কে সবচেয়ে কম বলা। নূহের আয়াতে আলূসী এ প্রশ্নের জবাব দেন। তিনি বলেন, রিসালাত বিরাট এক দায়িত্ব, আর খাঁটি বন্দেগি ও পূর্ণ ঈমান ছাড়া কোনো রাসূল হন না। তাই এখানে উদ্দেশ্য গুণটিরই প্রশংসা, যাঁর গুণ তাঁর প্রশংসা নয়। এভাবে পড়লে, একজন নবীর ঈমান ছিল, শুধু সেই খবর দেওয়া বাক্যটির উদ্দেশ্য নয়। একজন নবীর কথা বলে বাক্যটি দেখাচ্ছে, ঈমানের দাম কত।"
+          },
+          {
+            "en": "Az-Zamakhshari, also on Nuh's verse, says what this is meant to do to the reader. It is there to show you the grandeur of faith's place, that it is the utmost among the attributes of praise and honour, and to make you want to attain it and to gain more of it. There Tantawi quotes this passage, and as-Sa'di reaches a like conclusion, which the reflection on 37:80 gives: Allah praised the chosen of His creation with faith, so it is the highest station of His servants.",
+            "bn": "পাঠকের মনে এর কী প্রভাব পড়ার কথা, যামাখশারী তা বলেন, সেটিও নূহের আয়াতেই। উদ্দেশ্য হলো আপনাকে দেখানো ঈমানের জায়গা কত মহান, প্রশংসা আর সম্মানের যত গুণ আছে তার চূড়া এটিই। আর আপনার মনে ঈমান অর্জনের ও তা বাড়ানোর আগ্রহ জাগানো। ওই আয়াতে তানতাবীও কথাগুলো উদ্ধৃত করেন। সা'দীও সেখানে কাছাকাছি সিদ্ধান্তে পৌঁছান, ৩৭:৮০ আয়াতের আলোচনায় তা আছে: আল্লাহ তাঁর সৃষ্টির সেরা মানুষদের প্রশংসা করেছেন ঈমান দিয়ে, তাই বান্দার সবচেয়ে উঁচু মর্যাদা এটিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Servants Who Are Called Ours",
+          "bn": "যে বান্দাদের তিনি 'আমাদের' বলেন"
+        },
+        "p": [
+          {
+            "en": "Before the word for belief comes another: 'ibadina, Our servants. Al-Qurtubi, on this very verse, as the reflection on 37:110 also reports, explains the phrase as those who gave servanthood its due until they came to deserve being joined to Allah in name. Al-Muyassar gives the first half of that, those who gave servanthood its due. On al-Qurtubi's reading, then, the honour sits in the small ending -na, Our.",
+            "bn": "ঈমানের শব্দটির আগে আরেকটি শব্দ আছে: ইবাদিনা, আমাদের বান্দা। ঠিক এ আয়াতেই কুরতুবী এর ব্যাখ্যা দেন, ৩৭:১১০ আয়াতের আলোচনাতেও তা আছে। এঁরা সেই মানুষ, যাঁরা বন্দেগির হক আদায় করেছেন, শেষে আল্লাহর নামের সঙ্গে যুক্ত হওয়ার যোগ্য হয়েছেন। মুয়াসসার এর প্রথম অংশটুকু বলে: যাঁরা বন্দেগির হক আদায় করেছেন। কুরতুবীর কথা ধরলে সম্মানটা লুকিয়ে আছে শেষের ছোট্ট 'না' অংশে, যার মানে আমাদের।"
+          },
+          {
+            "en": "Ibn 'Ashur makes the same point at more length on Nuh's verse. When the word servant is joined to the pronoun of Allah's majesty, he says, it conveys nearness and a raised rank. He is counting the favours given to Nuh (AS), and he counts this sentence twice: the description as a believer is the ninth, and the added words of Our servants, which honour him by that joining, are the tenth. He compares 37:40, which speaks of Allah's chosen servants.",
+            "bn": "নূহের আয়াতে ইবন আশূর একই কথা আরও খুলে বলেন। বান্দা শব্দটি যখন আল্লাহর মহিমার সর্বনামের সঙ্গে জুড়ে যায়, তখন তাতে নৈকট্য আর উঁচু মর্যাদার ইঙ্গিত থাকে। তিনি সেখানে নূহ (আঃ)-কে দেওয়া নেয়ামতগুলো গুনছিলেন, আর এই এক বাক্যে গোনেন দুটি। মুমিন বলে পরিচয় দেওয়া নবম নেয়ামত। সঙ্গে 'আমাদের বান্দাদের একজন' কথাটি যোগ করে যে সম্মান দেওয়া হলো, তা দশম। তুলনা হিসেবে তিনি আনেন ৩৭:৪০, যেখানে আল্লাহর বাছাই করা বান্দাদের কথা আছে।"
+          },
+          {
+            "en": "As this article reads it, the order of the words teaches too. Servant comes first, believer second. Most of us would rather be introduced by what we run, what we own or what we have finished. Here a man who had given up so much, and been tested so heavily, is introduced by whose he is.",
+            "bn": "এ লেখার পাঠে শব্দের ক্রমও কিছু শেখায়। আগে বান্দা, তারপর মুমিন। আমরা বেশিরভাগ মানুষ চাই, আমাদের পরিচয় দেওয়া হোক আমরা কী চালাই, কীসের মালিক, কী কী শেষ করেছি তা দিয়ে। এত কিছু যিনি ছেড়েছেন, এত ভারী পরীক্ষা যাঁর উপর দিয়ে গেছে, এখানে তাঁর পরিচয় দেওয়া হলো তিনি কার, তা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Undivided, Truthful, at Rest",
+          "bn": "অখণ্ড, সত্য, প্রশান্ত ঈমান"
+        },
+        "p": [
+          {
+            "en": "What kind of believing is meant? Four commentators answer on this verse itself, each in a few words. At-Tabari: Ibrahim (AS) is one of Our servants who are sincere to Us in faith, keeping it for Allah alone. Tantawi: one of those who are truthful in their faith. As-Sa'di: those whose faith brought them to the degree of certainty. Abu as-Su'ud: those firmly rooted in faith, with certainty and calm. The words differ, and they do not pull against each other.",
+            "bn": "এখানে কেমন ঈমানের কথা বলা হচ্ছে? চারজন মুফাসসির ঠিক এ আয়াতেই অল্প কথায় জবাব দেন। তাবারী: ইবরাহীম (আঃ) আমাদের সেই বান্দাদের একজন, যাঁরা আমাদের জন্য ঈমানকে খাঁটি রেখেছেন, মানে তাতে আর কারও ভাগ রাখেননি। তানতাবী: যাঁরা নিজেদের ঈমানে সত্যবাদী। সা'দী: যাঁদের ঈমান তাঁদের ইয়াকীনের স্তরে পৌঁছে দিয়েছে। আবুস সুঊদ: যাঁরা ঈমানে মজবুত, সঙ্গে আছে ইয়াকীন আর প্রশান্তি। শব্দ আলাদা, কিন্তু একটির সঙ্গে আরেকটির বিরোধ নেই।"
+          },
+          {
+            "en": "As-Sa'di supports his reading with 6:75, also cited in the reflection on 37:110, where Ibrahim (AS) is shown the dominion of the heavens and the earth so that he would be among the certain. This article adds an echo of its own: Abu as-Su'ud's word for calm shares its root with a word in 2:260, where Ibrahim says that he does believe, and asks to see so that his heart may be at rest. He asked from inside faith. A believer who longs for more certainty is asking for something good. If your faith feels weak today, or questions trouble you, nothing here shuts you out. Ask Allah for more.",
+            "bn": "সা'দী তাঁর কথার পক্ষে আনেন ৬:৭৫, ৩৭:১১০ আয়াতের আলোচনাতেও যা আছে। সেখানে ইবরাহীম (আঃ)-কে আসমান ও জমিনের রাজত্ব দেখানো হয়, যাতে তিনি নিশ্চিত বিশ্বাসীদের একজন হন। এ লেখা নিজের পক্ষ থেকে আরেকটি মিল যোগ করছে। প্রশান্তি বোঝাতে আবুস সুঊদ যে শব্দ নিয়েছেন, একই ধাতুর শব্দ ২:২৬০ আয়াতেও আছে। সেখানে ইবরাহীম (আঃ) বলেন, ঈমান তাঁর অবশ্যই আছে, তবু দেখতে চান যেন মন শান্ত হয়। তিনি চেয়েছিলেন ঈমানের ভেতরে থেকেই। যে মুমিন আরও ইয়াকীনের জন্য ব্যাকুল, সে ভালো জিনিসই চাইছে। আজ যদি আপনার ঈমান দুর্বল মনে হয়, কিংবা মনে নানা প্রশ্ন আসে, এখানে কোনো কথাই আপনাকে বাইরে ঠেলে দেয় না। আল্লাহর কাছে আরও ঈমান চান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counted in a Company",
+          "bn": "এক কাফেলার একজন"
+        },
+        "p": [
+          {
+            "en": "The verse says min, of: he is one among others. The same closing is given to Nuh (AS) at 37:81, to Musa and Harun (AS) together at 37:122, and to Ilyas (AS) at 37:132. At-Tabari glosses it each time. For Musa and Harun he repeats the words he used for Ibrahim (AS), sincere to Us in faith. For Nuh he writes that they believed, declared Allah one and kept worship purely for Him. For Ilyas he adds that they obeyed Him and joined no partner to Him at all.",
+            "bn": "আয়াতে আছে মিন, মানে তাদের মধ্য থেকে। তিনি আরও অনেকের মধ্যে একজন। একই সমাপ্তি এসেছে ৩৭:৮১ আয়াতে নূহ (আঃ)-এর জন্য, ৩৭:১২২ আয়াতে একসঙ্গে মূসা ও হারূন (আঃ)-এর জন্য, আর ৩৭:১৩২ আয়াতে ইলিয়াস (আঃ)-এর জন্য। তাবারী প্রতিবারই এর ব্যাখ্যা লেখেন। মূসা ও হারূনের বেলায় তিনি ইবরাহীম (আঃ)-এর জন্য লেখা কথাটিই আবার লেখেন: আমাদের জন্য ঈমানকে খাঁটি রেখেছেন। নূহের বেলায় লেখেন, তাঁরা ঈমান এনেছেন, আল্লাহকে এক বলে মেনেছেন, ইবাদত শুধু তাঁর জন্য রেখেছেন। ইলিয়াসের বেলায় যোগ করেন, তাঁরা তাঁর আনুগত্য করেছেন আর তাঁর সঙ্গে কিছুই শরীক করেননি।"
+          },
+          {
+            "en": "The Bengali commentary Ahsanul Bayaan, on 37:132, sees two purposes in this recurring line. It brings out the noble character of the prophets, which is a necessary part of faith. And it guards against exaggeration about them: they were certainly prophets, and they were Allah's servants, neither gods nor partners of His. So the sentence honours Ibrahim (AS) and keeps worship where he himself kept it.",
+            "bn": "বাংলা তাফসীর আহসানুল বায়ান ৩৭:১৩২ আয়াতে বারবার আসা এই বাক্যের দুটি উদ্দেশ্য দেখে। প্রথমত, এতে নবীদের মহান চরিত্র প্রকাশ পায়, আর সেই চরিত্র ঈমানের জরুরি অংশ। দ্বিতীয়ত, তাঁদের নিয়ে বাড়াবাড়ির পথ এতে বন্ধ হয়। তাঁরা অবশ্যই নবী ছিলেন, আর ছিলেন আল্লাহর বান্দা। তাঁরা ইলাহ নন, আল্লাহর অংশীদারও নন। তাই বাক্যটি ইবরাহীম (আঃ)-কে সম্মান দেয়, আবার ইবাদতকে সেখানেই রাখে যেখানে তিনি নিজে রেখেছিলেন।"
+          },
+          {
+            "en": "A limit should be made plain. In this verse Allah Himself says who is among His believing servants. It hands none of us the right to go through the people around us and decide who is in that company and who is not. The question it leaves each reader is about his or her own faith.",
+            "bn": "একটি সীমা পরিষ্কার থাকা দরকার। কে তাঁর মুমিন বান্দাদের একজন, এ আয়াতে সে কথা বলছেন আল্লাহ নিজে। আশপাশের মানুষদের ধরে ধরে কে সেই দলে আছে আর কে নেই, তা ঠিক করে দেওয়ার অধিকার এ আয়াত আমাদের কাউকে দেয় না। পাঠকের জন্য যে প্রশ্ন থেকে যায়, তা তাঁর নিজের ঈমান নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Trial's Words Come Back",
+          "bn": "পরীক্ষার শব্দগুলো ফিরে আসে"
+        },
+        "p": [
+          {
+            "en": "Some of the words used on this verse also appear in the comments on the trial. At 37:106 az-Zamakhshari explains the clear trial as the test in which the sincere are told apart from others, or else as a plain ordeal, none harder. At 37:105 Tantawi writes that Ibrahim (AS) carried out the vision in a way that shows his truthfulness in faith and the strength of his sincerity. Sincere and truthful are the very descriptions at-Tabari and Tantawi give at 37:111. Setting them side by side is this article's own doing.",
+            "bn": "এ আয়াতের ব্যাখ্যায় আসা কিছু শব্দ পরীক্ষার আলোচনাতেও আছে। ৩৭:১০৬ আয়াতের সুস্পষ্ট পরীক্ষাকে যামাখশারী বলেন এমন যাচাই, যাতে খাঁটি মানুষেরা অন্যদের থেকে আলাদা হয়ে যান। অথবা তা স্পষ্ট এক কষ্ট, যার চেয়ে কঠিন কিছু নেই। ৩৭:১০৫ আয়াতে তানতাবী লেখেন, ইবরাহীম (আঃ) স্বপ্নের আদেশ এমনভাবে পালন করেছেন যে তাতে তাঁর ঈমানের সত্যতা আর ইখলাসের জোর বোঝা যায়। ৩৭:১১১ আয়াতে তাবারী বলেন খাঁটি, তানতাবী বলেন সত্যবাদী, সেই একই দুই পরিচয়। কথাগুলো পাশাপাশি রেখে দেখা এ লেখার নিজের কাজ।"
+          },
+          {
+            "en": "This does not mean that faith must be proved by something terrible. The command came to a prophet by revelation, and Allah Himself sent the ransom. No dream and no private feeling gives anyone leave to harm a child or any other person. For the rest of us sincerity and truthfulness are tried in ordinary places: a promise that has become costly, money nobody would miss, a prayer when no one is in the room.",
+            "bn": "এর মানে এই নয় যে ভয়ংকর কিছু করে ঈমানের প্রমাণ দিতে হবে। আদেশটি এসেছিল একজন নবীর কাছে, ওহী হয়ে। আর মুক্তিপণ পাঠিয়েছিলেন আল্লাহ নিজেই। কোনো স্বপ্ন বা মনের কোনো অনুভূতি কাউকে কোনো শিশু বা অন্য কোনো মানুষের ক্ষতি করার অনুমতি দেয় না। আমাদের ইখলাস আর সত্যবাদিতার পরীক্ষা হয় সাধারণ জায়গায়: যে কথা রাখা এখন কঠিন হয়ে গেছে, যে টাকা সরালে কেউ টের পাবে না, ঘরে কেউ না থাকলে যে নামায।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wanting More of It",
+          "bn": "ঈমান আরও চাওয়া"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse or reports an occasion for its revelation, so none is given. Ibn 'Ashur says of Nuh's verse that the description stops at believers to raise the standing of faith, so that those who believe may grow in faith and those who worship others beside Allah may give that up. Az-Zamakhshari, also on Nuh's verse, wants the reader to desire it and seek more. Both read that sentence as an invitation, and this article hears it here too.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি, নাযিলের কোনো উপলক্ষও জানায়নি। তাই এখানেও তা নেই। নূহের আয়াতে ইবন আশূর বলেন, পরিচয়টি মুমিন শব্দেই শেষ হলো ঈমানের মর্যাদা তুলে ধরতে। যাতে ঈমানদারদের ঈমান আরও বাড়ে, আর যারা আল্লাহর সঙ্গে অন্যের ইবাদত করে তারা তা ছেড়ে দেয়। যামাখশারীও নূহের আয়াতেই চান, পাঠকের মনে ঈমানের আগ্রহ জাগুক, সে আরও খুঁজুক। দুজনের কাছেই ওই বাক্য এক আমন্ত্রণ, আর এ লেখা এখানেও সেই আমন্ত্রণ শুনতে পায়।"
+          },
+          {
+            "en": "So take one good thing you already do and ask what it is standing on. If it is habit, or the wish to be thought well of, there is no need to drop it. Put belief under it again: do it once this week for Allah alone, and tell nobody. Then ask Him for more faith, as plainly as you would ask for bread. The account of Ibrahim's (AS) trial closes on a word still open to anyone who wants it.",
+            "bn": "তাই আপনি আগে থেকেই করেন এমন একটি ভালো কাজ বেছে নিন, আর ভাবুন সেটি কীসের উপর দাঁড়িয়ে আছে। যদি দেখেন অভ্যাসের উপর, কিংবা লোকে ভালো বলবে সেই আশার উপর, কাজটি ছাড়ার দরকার নেই। তার নিচে ঈমানকে আবার বসান। এ সপ্তাহে একবার কাজটি করুন শুধু আল্লাহর জন্য, কাউকে বলবেন না। তারপর তাঁর কাছে আরও ঈমান চান, যেমন সোজা কথায় রুটি-রুজি চান। ইবরাহীম (আঃ)-এর পরীক্ষার কাহিনি শেষ হলো এমন এক শব্দে, যে চায় তার জন্য যার দরজা আজও খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "37:112": {
     "sections": [
       {

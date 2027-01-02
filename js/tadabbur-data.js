@@ -82497,6 +82497,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Leave the promise and its timing to Allah, carry it without pride over anyone, and let His guidance have the last word over your own habits first.",
     "lessonBn": "প্রতিশ্রুতি আর তার সময় আল্লাহর হাতে ছেড়ে দিন, তা নিয়ে কারও উপর অহংকার করবেন না, আর নিজের অভ্যাসের বেলায় সবার আগে তাঁর হেদায়েতের কথাই মানুন।"
+  },
+  "37:111": {
+    "reflectionEn": "The fire is behind him, and so are the long road, the dream and the ransom. Peace has been spoken over his name. What is left to say about Ibrahim (AS)? Only this: he was one of Our believing servants. No count of what he gave up, no list of titles. The line goes beneath everything he did and names what was holding it up. And it uses words that are not locked away from the rest of us. Nobody can share a prophet's rank, yet servant and believer are names that an unknown person in a small room can also hope to carry. People may remember me for my work, or not at all. What would I want said of me in one short line, and by whom?",
+    "reflectionBn": "আগুন পেছনে পড়ে গেছে। দীর্ঘ পথ, স্বপ্ন আর মুক্তিপণও। তাঁর নামের উপর সালাম বলা হয়ে গেছে। ইবরাহীম (আঃ) সম্পর্কে আর কী বলার থাকে? শুধু এটুকু: তিনি ছিলেন আমাদের মুমিন বান্দাদের একজন। কী কী ছেড়েছেন তার হিসাব নেই, উপাধির তালিকাও নেই। তিনি যা কিছু করেছেন, আয়াতটি তার তলায় নেমে দেখায় কীসের উপর সব দাঁড়িয়ে ছিল। আর যে শব্দে তা বলা হলো, সে শব্দ আমাদের জন্যও বন্ধ নয়। নবীর মর্যাদায় কেউ ভাগ বসাতে পারে না। কিন্তু বান্দা আর মুমিন, এই দুই নামের আশা ছোট্ট ঘরের অচেনা মানুষটিও করতে পারে। মানুষ আমাকে হয়তো কাজের জন্য মনে রাখবে, হয়তো রাখবেই না। ছোট্ট এক লাইনে আমার সম্পর্কে কী বলা হোক আমি চাই, আর কার মুখে?",
+    "pointsEn": [
+      "If the work I am known for were taken away tomorrow, what would still be true of me before Allah?",
+      "Which good habit of mine rests on belief, and which one rests on being seen?",
+      "Do I hear the word servant as something that lowers me, or as the sign of whose I am?",
+      "What one thing could I do this week to feed my faith, and not only to keep my duties going?",
+      "Do I look at a quiet believer whom nobody praises with the respect this verse gives to the name?"
+    ],
+    "pointsBn": [
+      "যে কাজের জন্য মানুষ আমাকে চেনে, কাল যদি তা না থাকে, আল্লাহর কাছে আমার কোন পরিচয়টি তবু সত্য থাকবে?",
+      "আমার কোন ভালো অভ্যাস ঈমানের উপর দাঁড়িয়ে আছে, আর কোনটি দাঁড়িয়ে আছে লোকের চোখে পড়ার উপর?",
+      "বান্দা শব্দটি শুনলে কি নিজেকে ছোট মনে হয়, নাকি মনে পড়ে আমি কার?",
+      "দায়িত্বগুলো শুধু চালিয়ে যাওয়া নয়, ঈমানকে একটু খোরাক দিতে এ সপ্তাহে কোন একটি কাজ করতে পারি?",
+      "যে নীরব মুমিনের প্রশংসা কেউ করে না, এ আয়াত মুমিন নামকে যে সম্মান দেয়, সেই সম্মানের চোখে কি আমি তাকে দেখি?"
+    ],
+    "lessonEn": "Look after the faith beneath your good deeds. Being counted among Allah's believing servants is higher praise than any title people can give you.",
+    "lessonBn": "ভালো কাজের নিচে যে ঈমান আছে, তার যত্ন নিন। মানুষের দেওয়া যেকোনো উপাধির চেয়ে আল্লাহর মুমিন বান্দাদের একজন বলে গণ্য হওয়া বড় প্রশংসা।"
   }
 };
 
