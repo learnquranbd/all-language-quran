@@ -4975,6 +4975,174 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:44": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nine Words After a Ruin",
+          "bn": "ধ্বংসের পর নয়টি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Hunalika l-walayatu lillahi l-haqq, huwa khayrun thawaban wa khayrun 'uqba: there, al-walayah belongs to Allah, the True; He is better in reward and better in outcome. Nine Arabic words close the parable that 18:32 opened. In 18:42 the fruit was encompassed, and in 18:43 no party came to help. Those verses have their own reflections and are not retold here. Now the owner of the gardens drops out of the wording altogether.",
+            "bn": "হুনালিকাল ওয়ালায়াতু লিল্লাহিল হাক্ক, হুওয়া খাইরুন সাওয়াবাও ওয়া খাইরুন উকবা: সেখানে ওয়ালায়াহ আল্লাহরই, যিনি সত্য; প্রতিদানে তিনি উত্তম, পরিণামেও তিনি উত্তম। ১৮:৩২ আয়াতে যে দৃষ্টান্তের শুরু, আরবি নয়টি শব্দে তা শেষ হয়। ১৮:৪২ আয়াতে ফল-ফসল ধ্বংসে ঘেরাও হয়েছিল, ১৮:৪৩ আয়াতে কোনো দল সাহায্যে আসেনি। ওই দুই আয়াতের আলাদা আলোচনা আছে, এখানে সে কাহিনি আর বলা হবে না। এ আয়াতের শব্দে বাগানের মালিক আর কোথাও নেই।"
+          },
+          {
+            "en": "The first half says to whom something belongs; two of its words are recited in different ways. The second half says twice that He is khayr, better: once in reward, once in outcome. Three questions run through the commentaries. Where is 'there'? What is al-walayah? And does 'true' describe Allah, or the thing that is His? Where the answers differ, the difference is left standing.",
+            "bn": "প্রথম অংশ বলে, কী জিনিস কার। এর দুটি শব্দ নানাভাবে পড়া হয়। দ্বিতীয় অংশ দুবার বলে তিনি খাইর, উত্তম: একবার প্রতিদানে, একবার পরিণামে। তাফসীরগুলোতে ঘুরেফিরে আসে তিনটি প্রশ্ন। 'সেখানে' মানে কোথায়? ওয়ালায়াহ কী? আর 'সত্য' কথাটি কার গুণ, আল্লাহর, নাকি যা তাঁর সেই জিনিসটির? যেখানে উত্তর আলাদা, এখানে তা আলাদাই রাখা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word That Says Where",
+          "bn": "'সেখানে' মানে কোথায়"
+        },
+        "p": [
+          {
+            "en": "Hunalika, there, points to a place or a moment, and the commentators place it differently. Al-Baghawi says simply: at the Resurrection. At-Tabari also names the Resurrection, as the time when Allah's punishment comes down on the owner of the two gardens. Ibn Kathir speaks of that situation in which the punishment of Allah came down, when there was no one to rescue from it. The Muyassar opens it widest: in hardships such as these.",
+            "bn": "হুনালিকা, সেখানে, কোনো জায়গা বা মুহূর্তের দিকে ইশারা করে। তবে তাফসীরকারেরা সবাই একই দিকে তাকান না। বাগাভী এক কথায় বলেন: কিয়ামতে। তাবারীও কিয়ামতের কথা বলেন, যখন দুই বাগানের মালিকের উপর আল্লাহর শাস্তি নেমে আসে। ইবন কাসীর বলেন সেই পরিস্থিতির কথা, যেখানে আল্লাহর শাস্তি নেমেছিল আর তা থেকে উদ্ধার করার কেউ ছিল না। মুয়াসসার কথাটিকে সবচেয়ে ছড়িয়ে দেয়: এ ধরনের কঠিন বিপদে।"
+          },
+          {
+            "en": "As-Sa'di puts both men of the parable inside the word. There, he says, is the state in which Allah punished the man who transgressed and preferred the life of this world, and honoured the man who believed, did righteous deeds, thanked Allah and called others to the same. In that state it becomes plain that al-walayah is Allah's. On his reading the word looks at two outcomes side by side, not only at a loss.",
+            "bn": "সা'দী শব্দটির ভেতরে দৃষ্টান্তের দুজন মানুষকেই রাখেন। তাঁর কথায়, 'সেখানে' হল সেই অবস্থা, যেখানে আল্লাহ শাস্তি কার্যকর করেছেন তার উপর, যে সীমা ছাড়িয়েছে আর দুনিয়ার জীবনকে বেছে নিয়েছে। আর সম্মান দিয়েছেন তাকে, যে ঈমান এনেছে, নেক আমল করেছে, আল্লাহর শোকর করেছে এবং অন্যকেও সেদিকে ডেকেছে। সেই অবস্থায় পরিষ্কার হয়ে যায় যে ওয়ালায়াহ আল্লাহরই। তাঁর পাঠে শব্দটি শুধু ক্ষতির দিকে তাকায় না, পাশাপাশি দুটি পরিণামের দিকে তাকায়।"
+          },
+          {
+            "en": "Al-Qurtubi asks a question of grammar: which words does hunalika lean on? Some say it belongs to what came before, so that no party helped him there, nor did he help himself there, when the punishment struck. Others say the sense was complete at muntasira, and hunalika goes with al-walayah: al-walayah belongs to Allah, the True, there, meaning at the Resurrection. He reports both and chooses neither. The reflection on 18:43 describes the reciter's pause.",
+            "bn": "কুরতুবী তোলেন বাক্যগঠনের প্রশ্ন: হুনালিকা কোন কথার সঙ্গে জুড়বে? কেউ বলেন, আগের কথার সঙ্গে। তখন অর্থ হয়, শাস্তি যখন এসে পড়ল, সেখানে কোনো দল তাকে সাহায্য করেনি, সেখানে সে নিজেকেও বাঁচাতে পারেনি। কেউ বলেন, কথা মুনতাসিরা শব্দেই পূর্ণ হয়েছিল, হুনালিকা যুক্ত ওয়ালায়াহর সঙ্গে: সত্য আল্লাহরই ওয়ালায়াহ সেখানে, অর্থাৎ কিয়ামতে। তিনি দুটি মতই জানান, কোনোটি বেছে নেন না। কারী কোথায় থামবেন, সে কথা ১৮:৪৩ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Walayah, a Bond of Loyalty",
+          "bn": "ওয়ালায়াহ, আনুগত্য ও বন্ধুত্বের বাঁধন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reports al-walayah, with a fatha on the waw, from some reciters of Madinah, Basra and Kufa, who mean by it: there, muwalah, loyal allegiance, belongs to Allah. He sets beside it 2:257, Allah is the wali of those who believe, and the words of 47:11, that is because Allah is the mawla of those who believe. They take it, he says, as walayah in religion. Al-Baghawi draws the word from allegiance and help together, and he too quotes 2:257.",
+            "bn": "তাবারী জানান, মদীনা, বসরা ও কুফার কিছু কারী পড়েন আল-ওয়ালায়াহ, ওয়াও অক্ষরে যবর দিয়ে। এতে তাঁরা বোঝান: সেখানে মুওয়ালাত, অর্থাৎ অনুগত বন্ধুত্ব, আল্লাহর জন্য। পাশে তিনি রাখেন ২:২৫৭ আয়াত, আল্লাহ মুমিনদের ওয়ালী, আর ৪৭:১১ আয়াতের কথা, তা এজন্য যে আল্লাহ মুমিনদের মাওলা। তাবারীর ভাষায়, তাঁরা একে দ্বীনের ওয়ালায়াহ হিসেবে নেন। বাগাভী শব্দটির মূলে দেখেন বন্ধুত্ব আর সাহায্য দুটোই, তিনিও ২:২৫৭ আয়াত উদ্ধৃত করেন।"
+          },
+          {
+            "en": "Who turns to whom? Ibn Kathir's answer is that there everyone, believer or disbeliever, returns to Allah, to allegiance to Him and submission before Him, when the punishment falls. He compares 40:84 and Pharaoh's words in 10:90; the reflections on 18:42 and 10:90 set this out. Al-Baghawi passes on a similar sense from al-Qutaybi: on that day they will take Him as their wali and disown what they used to worship. Read this way, the turning reaches everybody, though some come to it late.",
+            "bn": "কে কার দিকে ফেরে? ইবন কাসীরের উত্তর: শাস্তি এসে পড়লে সেখানে মুমিন হোক বা কাফির, সবাই ফেরে আল্লাহর দিকে, তাঁর বন্ধুত্ব আর তাঁর সামনে নত হওয়ার দিকে। তুলনা হিসেবে তিনি আনেন ৪০:৮৪ আয়াত আর ১০:৯০ আয়াতে ফেরাউনের কথা। ১৮:৪২ ও ১০:৯০ আয়াতের আলোচনায় সে তুলনা খুলে বলা আছে। বাগাভী কুতাইবী থেকে কাছাকাছি অর্থ আনেন: সেদিন তারা তাঁকেই ওয়ালী মানবে, আর যাদের ইবাদত করত তাদের সঙ্গে সম্পর্ক অস্বীকার করবে। এভাবে পড়লে শব্দটি এমন এক ফেরার কথা বলে যা সবার কাছেই আসে, তবে কারও কারও কাছে দেরিতে।"
+          },
+          {
+            "en": "As-Sa'di describes the bond from the side of those who held it early. Whoever believed in Him and was mindful of Him had Him as a wali, who honoured him in many ways and kept evils and punishments away. Whoever did not believe and take Him as wali lost his religion and his worldly life. The Muyassar pairs the word with nusrah, help: both are Allah's, and He is better in reward and outcome for those believing servants He takes into His care.",
+            "bn": "সা'দী বাঁধনটির বর্ণনা দেন তার দিক থেকে, যে আগেই তা ধরেছিল। যে তাঁর উপর ঈমান এনেছে আর তাঁকে ভয় করে চলেছে, তিনি তার ওয়ালী। তিনি তাকে নানাভাবে সম্মান দিয়েছেন, তার কাছ থেকে অকল্যাণ আর শাস্তি সরিয়ে রেখেছেন। আর যে তার রবের উপর ঈমান আনেনি, তাঁকে ওয়ালী বানায়নি, সে দ্বীনও হারিয়েছে, দুনিয়াও হারিয়েছে। মুয়াসসার শব্দটির পাশে রাখে নুসরাহ, সাহায্য: দুটোই আল্লাহর। মুমিন বান্দাদের মধ্যে যাদের তিনি নিজের অভিভাবকত্বে নেন, তাদের জন্য প্রতিদানে ও পরিণামে তিনিই উত্তম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Wilayah, Rule Held Alone",
+          "bn": "উইলায়াহ, যে শাসনে অংশীদার নেই"
+        },
+        "p": [
+          {
+            "en": "Hamza and al-Kisa'i read al-wilayah, with a kasra on the waw, as al-Baghawi and al-Qurtubi both report. At-Tabari explains this form through dominion and authority, as in walitu, I took charge of such a task or town. Al-Baghawi glosses it as authority, and al-Qurtubi as authority, power and command, with the words of 82:19 beside it: the command that Day is Allah's. Ibn Kathir's version is brief: there, judgement belongs to Allah, the True.",
+            "bn": "হামযা ও কিসাঈ পড়েন আল-উইলায়াহ, ওয়াও অক্ষরে যের দিয়ে। বাগাভী ও কুরতুবী দুজনেই তা জানান। তাবারী এ রূপটি বোঝান রাজত্ব আর কর্তৃত্ব দিয়ে, যেমন কেউ বলে ওয়ালীতু, অমুক কাজের বা অমুক শহরের দায়িত্ব আমি নিয়েছি। বাগাভীর কাছে এর অর্থ কর্তৃত্ব। কুরতুবীর কাছে কর্তৃত্ব, ক্ষমতা ও হুকুম, আর পাশে তিনি রাখেন ৮২:১৯ আয়াতের কথা: সেদিন হুকুম আল্লাহরই। ইবন কাসীর বলেন অল্প কথায়: সেখানে ফয়সালা আল্লাহর, যিনি সত্য।"
+          },
+          {
+            "en": "At-Tabari prefers this reading, and he argues from the setting. Allah has just told of His dominion and authority, he says, and that whoever His vengeance falls on at the Resurrection has no helper that Day. To follow this with the news that He is alone in dominion fits better than to follow it with an allegiance that had not been mentioned. The preference is his own; the other commentaries read here state none. Al-Qurtubi also records that the two forms mean the same, like rada'ah and rida'ah, two ways of saying suckling.",
+            "bn": "তাবারী এ কিরাআতকেই এগিয়ে রাখেন, আর তাঁর যুক্তি আসে আগের কথা থেকে। তিনি বলেন, আল্লাহ এইমাত্র নিজের রাজত্ব ও কর্তৃত্বের কথা জানিয়েছেন। জানিয়েছেন, কিয়ামতে যার উপর তাঁর শাস্তি নামবে, সেদিন তার কোনো সাহায্যকারী থাকবে না। এরপর রাজত্বে তাঁর একক হওয়ার খবরটাই বেশি মানায়, এমন বন্ধুত্বের খবর নয় যার কথা আগে আসেনি। এ পছন্দ তাঁর নিজের; এখানে দেখা অন্য তাফসীরগুলো কোনোটিকে এগিয়ে রাখে না। কুরতুবী আবার এ কথাও আনেন যে দুই রূপের অর্থ একই, যেমন রাদাআহ আর রিদাআহ, দুটোরই মানে দুধ পান করানো।"
+          },
+          {
+            "en": "Can a word used for a governor's post be used of Allah? Al-Qurtubi quotes Abu 'Ubayd: with a fatha it is for the Creator, with a kasra for the created. At-Tabari had met a similar claim, from someone he does not name, that Allah's authority is not called wilayah and only human authority is. He answers that the claim makes no sense: wilayah means that He takes charge of His creation's affairs alone, without any of His creatures, not that He is a governor over them. The views remain apart.",
+            "bn": "শাসকের পদ বোঝাতে যে শব্দ চলে, তা কি আল্লাহর জন্য বলা যায়? কুরতুবী আবু উবাইদের কথা আনেন: যবর দিয়ে শব্দটি স্রষ্টার জন্য, যের দিয়ে সৃষ্টির জন্য। তাবারীর সামনেও এমন একটি দাবি ছিল, কার দাবি সে নাম তিনি বলেন না: আল্লাহর কর্তৃত্বকে উইলায়াহ বলা হয় না, বলা হয় শুধু মানুষের কর্তৃত্বকে। তাঁর জবাব, এ কথার কোনো অর্থ হয় না। উইলায়াহ মানে, সৃষ্টির সব বিষয় তিনি একাই দেখেন, কোনো সৃষ্টির তাতে অংশ নেই। এর মানে এই নয় যে তিনি তাদের উপর বসানো কোনো আমীর। মত দুটি আলাদাই থেকে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who, or What, Is True",
+          "bn": "সত্য কে, সত্য কী"
+        },
+        "p": [
+          {
+            "en": "The last vowel of al-haqq decides what is being called true. With a kasra, al-haqqi, the word describes Allah. Al-Qurtubi names the people of Madinah and Hamza for it, and unfolds it as Allah, dhu l-haqq, to whom truth belongs. Al-Baghawi and Ibn Kathir both compare 6:62, then they are returned to Allah, their true Mawla.",
+            "bn": "আল-হাক্ক শব্দের শেষ হরকতই ঠিক করে দেয়, কাকে বা কীসকে সত্য বলা হচ্ছে। যের দিয়ে পড়লে, আল-হাক্কি, শব্দটি আল্লাহর গুণ। কুরতুবী এ পাঠে মদীনার কারীদের আর হামযার নাম নেন। অর্থ খুলে বলেন: আল্লাহ, যিনি যুল হাক্ক, সত্য যাঁর। বাগাভী ও ইবন কাসীর দুজনেই তুলনা করেন ৬:৬২ আয়াতের সঙ্গে: তারপর তাদের ফিরিয়ে নেওয়া হয় আল্লাহর কাছে, তাদের সত্য মাওলার কাছে।"
+          },
+          {
+            "en": "With a damma, al-haqqu, the word describes al-walayah itself: there, the true walayah is Allah's. Abu 'Amr and al-Kisa'i read it so. Ibn Kathir compares 25:26, where sovereignty on that Day, the true sovereignty, belongs to the Most Merciful. At-Tabari explains this reading as the true walayah, not the false, belonging to Allah alone without partner. He himself prefers the kasra: Allah, whose divinity is true, unlike the false ones that idolaters call gods, whose divinity is empty.",
+            "bn": "পেশ দিয়ে পড়লে, আল-হাক্কু, শব্দটি ওয়ালায়াহরই গুণ: সেখানে সত্যিকার ওয়ালায়াহ আল্লাহর। আবু আমর ও কিসাঈ এভাবে পড়েন। ইবন কাসীর তুলনা করেন ২৫:২৬ আয়াতের সঙ্গে, যেখানে সেদিনের সত্যিকার রাজত্ব পরম করুণাময়ের। তাবারী এ পাঠের অর্থ বলেন: মিথ্যা নয়, সত্যিকার ওয়ালায়াহ একমাত্র আল্লাহর, তাঁর কোনো শরীক নেই। তিনি নিজে যেরের পাঠকে এগিয়ে রাখেন: আল্লাহ, যাঁর উলূহিয়্যাত সত্য। মুশরিকরা যাদের উপাস্য বলে ডাকে, তিনি সেই মিথ্যাদের মতো নন, যাদের উলূহিয়্যাত ফাঁকা।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. At-Tabari's pairing of haqq with batil, true with empty, may bring to mind a general narration, which none of them connects with the verse. In Sahih al-Bukhari (3841), Abu Hurayrah (RA) reports that the Prophet ﷺ called a saying of the poet Labid the truest word a poet had spoken. Its sense is that all apart from Allah is batil. The reflection on 28:88 has the full wording.",
+            "bn": "এখানে দেখা তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি। তবে তাবারী যে হক আর বাতিল, সত্য আর ফাঁকা, শব্দ দুটি পাশাপাশি রাখেন, তাতে একটি সাধারণ বর্ণনা মনে পড়তে পারে। এঁদের কেউ সেটিকে এ আয়াতের সঙ্গে যুক্ত করেননি। সহীহ বুখারীতে (৩৮৪১) আবু হুরাইরা (রাঃ) জানান, নবী ﷺ কবি লাবীদের একটি কথাকে কবিদের বলা সবচেয়ে সত্য কথা বলেছিলেন। তার মর্ম হল, আল্লাহ ছাড়া সবকিছুই বাতিল। পুরো বর্ণনা আছে ২৮:৮৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Words, Two Separate Questions",
+          "bn": "দুই শব্দ, দুই আলাদা প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi reports on each word separately. For the first, Hamza and al-Kisa'i have a kasra on the waw, the others a fatha. For the second, Abu 'Amr and al-Kisa'i read al-haqqu, the others al-haqqi. The verse as printed here has al-walayah and al-haqqi. He also passes on, without a name, another way of telling the two forms of the first word apart: with a fatha it means lordship, with a kasra, command.",
+            "bn": "বাগাভী শব্দ দুটির কিরাআত আলাদা আলাদা করে জানান। প্রথম শব্দে হামযা ও কিসাঈ ওয়াও অক্ষরে যের দেন, বাকিরা যবর। দ্বিতীয় শব্দে আবু আমর ও কিসাঈ পড়েন আল-হাক্কু, বাকিরা আল-হাক্কি। এ পাতায় আয়াতটি ছাপা আছে আল-ওয়ালায়াহ ও আল-হাক্কি রূপে। প্রথম শব্দের দুই রূপ আলাদা করার আরেকটি ব্যাখ্যাও তিনি কারও নাম না নিয়ে জানান: যবর দিয়ে অর্থ রুবূবিয়্যাত, প্রভুত্ব; যের দিয়ে অর্থ হুকুম চালানো।"
+          },
+          {
+            "en": "Side by side, the two differences move the emphasis and keep the centre. The first asks what is Allah's: a bond, or rule. The second asks what is called true: Allah, or what is His. Lillah, to Allah, stands unchanged between them. In trouble a person looks for someone to stand with him and someone who can decide. However the line is recited, it sends him to Allah.",
+            "bn": "পাশাপাশি রাখলে দেখা যায়, এ দুটি পার্থক্যে জোরটা সরে, কেন্দ্রটা সরে না। প্রথমটির প্রশ্ন, আল্লাহর জিনিসটি কী: বন্ধুত্বের বাঁধন, নাকি শাসন। দ্বিতীয়টির প্রশ্ন, সত্য বলা হচ্ছে কাকে: আল্লাহকে, নাকি যা তাঁর সেই জিনিসটিকে। মাঝখানে লিল্লাহ, আল্লাহর, শব্দটি একই থাকে। বিপদে পড়লে মানুষ এমন কাউকে খোঁজে যে তার পাশে দাঁড়াবে, আবার এমন কাউকেও খোঁজে যার হাতে ফয়সালা। বাক্যটি যেভাবেই তিলাওয়াত করা হোক, তা মানুষকে আল্লাহর কাছেই পাঠায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better Than Which Other Giver?",
+          "bn": "আর কোন দাতার চেয়ে উত্তম?"
+        },
+        "p": [
+          {
+            "en": "Huwa khayrun thawaban: He is better in reward. Better than whom? The verse names no one to compare. Al-Baghawi answers that He is the best in recompense for those who obey Him, were anyone else to give reward at all. Al-Qurtubi says that there is no other from whom it could be hoped; the wording answers what the ignorant suppose, and means that He is the best of any in whom hope is placed.",
+            "bn": "হুওয়া খাইরুন সাওয়াবা: প্রতিদানে তিনি উত্তম। কার চেয়ে? আয়াত কারও নাম নেয় না। বাগাভীর উত্তর: যারা তাঁর আনুগত্য করে, তাদের জন্য প্রতিদানে তিনিই সেরা, যদি আদৌ আর কেউ প্রতিদান দিত। কুরতুবী বলেন, তিনি ছাড়া এমন কেউ নেই যার কাছে তা আশা করা যায়। কথাটি বলা হয়েছে অজ্ঞ মানুষের ধারণা ধরে: যাদের উপর আশা রাখা হয়, তিনি তাদের সবার চেয়ে উত্তম।"
+          },
+          {
+            "en": "For whom, and when? At-Tabari says: better in reward for those who turn back to Him, sooner and later. Al-Qurtubi says: in this world and the Hereafter, for whoever believes in Him. In 18:40 the believing companion had hoped his Lord would give him something khayr, better, than the garden. Here the same word is said twice, and now it is said of the Giver. In 18:46 it returns twice more, for the good deeds that last.",
+            "bn": "কার জন্য, কখন? তাবারী বলেন: যারা তাঁর দিকে ফেরে তাদের জন্য, কাছের জীবনেও, পরের জীবনেও। কুরতুবী বলেন: দুনিয়া ও আখিরাতে, যে তাঁর উপর ঈমান আনে তার জন্য। ১৮:৪০ আয়াতে মুমিন সাথী আশা করেছিলেন, রব তাঁকে বাগানের চেয়ে খাইর, উত্তম, কিছু দেবেন। এখানে সেই শব্দ আসে দুবার, তবে এবার দাতার নিজের জন্য। ১৮:৪৬ আয়াতে শব্দটি আবার দুবার ফিরবে, স্থায়ী নেক আমলের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Matter Comes To",
+          "bn": "যেখানে গিয়ে সব শেষ হয়"
+        },
+        "p": [
+          {
+            "en": "Wa khayrun 'uqba: and better in outcome. At-Tabari explains 'uqb as 'aqibah, the last of a thing and what its end comes to, and al-Qurtubi likewise. Here, too, there are two recitations. 'Asim and Hamza read 'uqban, with the qaf unvowelled, and others read 'uquban, with a damma on it. This time at-Tabari prefers neither. Both are widespread in the recitation of the cities, he says, with the same meaning, and a reciter who uses either is right.",
+            "bn": "ওয়া খাইরুন উকবা: আর পরিণামে উত্তম। তাবারীর ব্যাখ্যায় উকব মানে আকিবাহ, কোনো জিনিসের শেষ, যেখানে গিয়ে তা থামে। কুরতুবীও তা-ই বলেন। এখানেও কিরাআত দুটি। আসিম ও হামযা পড়েন উকবান, ক্বাফ অক্ষর সাকিন রেখে। অন্যরা পড়েন উকুবান, ক্বাফে পেশ দিয়ে। এবার তাবারী কোনোটিকে এগিয়ে রাখেন না। তাঁর কথায়, নানা শহরের কারীদের মধ্যে দুটিই ছড়িয়ে আছে, অর্থও এক। যে যেভাবেই পড়ুক, সে ঠিক পড়ে।"
+          },
+          {
+            "en": "Whose outcome is it? At-Tabari thinks of the person who obeyed Allah, did what He commanded and kept from what He forbade, when he arrives there in the next life. Al-Baghawi compares two obediences: the end of obeying Him is better than the end of obeying any other. Ibn Kathir thinks of the deeds: whatever is done for Allah has a good reward and a praiseworthy end. In 18:35 the owner said his garden would never perish. This verse looks at where things end.",
+            "bn": "কার পরিণাম? তাবারী ভাবেন মানুষটির কথা: যে আল্লাহর আনুগত্য করেছে, তাঁর আদেশ মেনেছে, নিষেধ থেকে দূরে থেকেছে, সে যখন আখিরাতে সেখানে পৌঁছাবে। বাগাভী তুলনা করেন দুই আনুগত্যের: তাঁর আনুগত্যের শেষ ফল অন্য যে কারও আনুগত্যের শেষ ফলের চেয়ে ভালো। ইবন কাসীর ভাবেন আমলের কথা: যা আল্লাহর জন্য করা হয়, তার প্রতিদান ভালো, শেষটাও প্রশংসনীয়। ১৮:৩৫ আয়াতে মালিক বাগানের দিকে তাকিয়ে বলেছিল, এ কখনো ধ্বংস হবে না। এ আয়াত তাকায় সবকিছুর শেষ কোথায়, সেদিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Once the Dust Has Cleared",
+          "bn": "ধুলো সরে গেলে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws the lessons of the whole parable under this verse. A man is given worldly blessings; they distract him from his Hereafter and make him transgress. Their end is to be cut off, and though he enjoys them a little, he is deprived of them for long. Wealth and children bring no benefit, he adds, unless they help a person obey Allah, and he quotes 34:37. His last point returns to this line: the result of having Allah's walayah, or lacking it, becomes clear only when the dust has lifted and recompense has come due.",
+            "bn": "পুরো দৃষ্টান্তের শিক্ষাগুলো সা'দী এ আয়াতের নিচেই জড়ো করেন। একজন মানুষ দুনিয়ার নেয়ামত পায়। সেগুলো তাকে আখিরাত ভুলিয়ে দেয়, তাকে সীমালঙ্ঘনে টেনে নেয়। সেসবের শেষ হল ফুরিয়ে যাওয়া। সে অল্প কিছুদিন ভোগ করে, বঞ্চিত থাকে দীর্ঘদিন। তিনি যোগ করেন, ধন আর সন্তান আল্লাহর আনুগত্যে সাহায্য না করলে কোনো উপকারে আসে না, দলিল ৩৪:৩৭ আয়াত। তাঁর শেষ কথাটি ফিরে আসে এ বাক্যেই। আল্লাহর ওয়ালায়াহ থাকা বা না থাকার ফল স্পষ্ট হয় তখনই, যখন ধুলো সরে যায় আর প্রতিদানের সময় এসে পড়ে।"
+          },
+          {
+            "en": "So authority does not pass to Allah on that Day from somewhere else. Al-Qurtubi makes the point: dominion is Allah's at every time, but on the Day of Resurrection claims and imaginings fall away. The reflection on 82:19 takes this further. 'There' is where the truth is seen, not where it starts. A reader can act on it here, thanking Allah for a salary, a family or a helpful friend, without asking any of them to be what He alone is.",
+            "bn": "তাই এমন নয় যে কর্তৃত্ব আগে অন্য কোথাও ছিল, সেদিন আল্লাহর হাতে আসবে। কুরতুবী কথাটা পরিষ্কার করেন: রাজত্ব সব সময়ই আল্লাহর, তবে কিয়ামতের দিন মানুষের দাবি আর কল্পনাগুলো মিলিয়ে যাবে। ৮২:১৯ আয়াতের আলোচনায় এ কথা আরও এগিয়েছে। 'সেখানে' সত্যটা চোখে পড়ে, সেখানে তার শুরু নয়। পাঠক এখানেই এর উপর আমল করতে পারেন। বেতন, পরিবার বা উপকারী বন্ধুর জন্য আল্লাহর শোকর করুন, কিন্তু তাদের কাউকে সেই জায়গায় বসাবেন না, যা কেবল তাঁর।"
+          },
+          {
+            "en": "One thing needs saying plainly. The owner of the gardens is a figure in a parable, and the verse describes only that. It licenses nothing against any living person or community, and it lets no one read a neighbour's loss as a punishment. It turns to the reader instead. When what I rely on is gone, whom will I find that I had taken as my wali? The answer is being given now, in small choices, while the garden is still standing.",
+            "bn": "একটি কথা সোজাসুজি বলা দরকার। বাগানের মালিক এক দৃষ্টান্তের চরিত্র, আয়াত শুধু সেই দৃষ্টান্তের কথাই বলে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। প্রতিবেশীর ক্ষতিকে শাস্তি বলে ধরে নেওয়ার অধিকারও এ আয়াত কাউকে দেয় না। আয়াতটি বরং ফেরে পাঠকের নিজের দিকে। আমার সব ভরসা যেদিন থাকবে না, সেদিন দেখব আমি কাকে ওয়ালী বানিয়েছিলাম? উত্তরটা তৈরি হচ্ছে এখনই, ছোট ছোট সিদ্ধান্তে, বাগান দাঁড়িয়ে থাকতে থাকতেই।"
+          }
+        ]
+      }
+    ]
+  },
   "18:45": {
     "sections": [
       {

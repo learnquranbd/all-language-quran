@@ -79201,6 +79201,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Know what Allah has already given you: then you can turn down what you do not need without pride, and ask for the help you do need without shame.",
     "lessonBn": "আল্লাহ আপনাকে কী দিয়ে রেখেছেন তা চিনুন। তাহলে যা লাগবে না তা ফেরাতে অহংকার আসবে না, আর যে সাহায্য লাগবে তা চাইতে লজ্জাও হবে না।"
+  },
+  "18:44": {
+    "reflectionEn": "The garden is gone, and the men he counted on did not come. Then the story stops talking about him and tells me where he is standing: there, all protection and all authority belong to Allah, the Truth. I keep looking at that word, there. It was just as true while the vines were green, only harder to see. I lean on things that look solid too: a salary, a name, someone who knows someone. Many of them are gifts, and I can be thankful for them. But none of them is the Truth, and none can promise me how things end. He is better in what He gives back and better in where He brings a person. I want to know that today, while everything is still standing.",
+    "reflectionBn": "বাগান শেষ। যাদের উপর ভরসা ছিল, তারাও আসেনি। এরপর কাহিনি আর মানুষটির কথা বলে না, বলে সে কোথায় এসে দাঁড়িয়েছে: সেখানে সব আশ্রয় আর সব কর্তৃত্ব আল্লাহর, যিনি সত্য। 'সেখানে' শব্দটির দিকে আমি বারবার তাকাই। আঙুরলতা যখন সবুজ ছিল, কথাটা তখনও এমনই সত্য ছিল, শুধু চোখে পড়ত কম। আমিও তো কত কিছুতে ভর দিই, যা দেখতে বেশ মজবুত: বেতন, নামডাক, চেনাজানা মানুষ। এর অনেকগুলোই নেয়ামত, এর জন্য শোকর করা যায়। কিন্তু এর কোনোটিই সেই সত্য নয়, আর শেষটা কেমন হবে সে কথাও কেউ দিতে পারে না। প্রতিদানে তিনিই উত্তম, মানুষকে যেখানে পৌঁছে দেন সেই পরিণামেও তিনিই উত্তম। কথাটা আমি আজই জানতে চাই, সবকিছু ঠিকঠাক থাকতে থাকতেই।",
+    "pointsEn": [
+      "If what I rely on most were gone tomorrow, whom would I turn to first, and do I turn to Him now?",
+      "Which person or thing have I been treating as though it had the final say over my life?",
+      "When did a loss last show me something about Allah that had been true all along?",
+      "Before I choose, do I ask only what I will get, or also where the choice will bring me in the end?",
+      "Which gift in my life can I thank Allah for today without leaning my whole weight on it?"
+    ],
+    "pointsBn": [
+      "যার উপর আমার সবচেয়ে বেশি ভরসা, কাল সেটা না থাকলে আমি সবার আগে কার কাছে যাব? এখন কি তাঁর কাছে যাই?",
+      "কোন মানুষ বা কোন জিনিসকে আমি এমনভাবে দেখছি, যেন আমার জীবনের শেষ কথা তারই হাতে?",
+      "শেষ কবে কোনো ক্ষতি আমাকে আল্লাহ সম্পর্কে এমন কিছু দেখিয়েছে, যা বরাবরই সত্য ছিল?",
+      "কিছু বেছে নেওয়ার আগে আমি কি শুধু কী পাব সেটাই ভাবি, নাকি শেষে কোথায় গিয়ে পৌঁছাব সেটাও ভাবি?",
+      "জীবনের কোন নেয়ামতের জন্য আজ আল্লাহর শোকর করতে পারি, পুরো ভরটা তার উপর না দিয়েই?"
+    ],
+    "lessonEn": "Take Allah as your protector while things still stand. His authority does not begin when all else fails; it only becomes plain then. The best return and the best end are with Him.",
+    "lessonBn": "সবকিছু ঠিক থাকতেই আল্লাহকে অভিভাবক বানিয়ে নিন। অন্য সব ভরসা ভেঙে পড়লে তাঁর কর্তৃত্ব শুরু হয় না, তখন কেবল তা স্পষ্ট হয়ে ওঠে। সবচেয়ে ভালো প্রতিদান আর সবচেয়ে ভালো পরিণাম তাঁরই কাছে।"
   }
 };
 
