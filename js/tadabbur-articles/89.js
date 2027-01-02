@@ -471,6 +471,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "89:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Oaths Pause for You",
+          "bn": "শপথ থামে শ্রোতার কাছে"
+        },
+        "p": [
+          {
+            "en": "Hal fi dhalika qasamun li-dhi hijr: is there in that an oath for a person of hijr? The verse is six Arabic words, and it swears by nothing new. The dawn, the ten nights, the even and the odd, and the night as it travels have all been named; their meanings are told at 89:1, 89:2, 89:3 and 89:4. Here the surah stops counting and looks at the person who has been listening.",
+            "bn": "হাল ফী যালিকা কাসামুল লিযী হিজর: এর মধ্যে কি হিজরওয়ালা মানুষের জন্য কোনো শপথ আছে? আয়াতটি ছয়টি আরবি শব্দের, আর এতে নতুন কিছুর শপথ নেই। ভোর, দশটি রাত, জোড় ও বেজোড়, পথ চলা রাত, সবার নাম আগেই এসে গেছে। সেগুলোর অর্থ বলা আছে ৮৯:১, ৮৯:২, ৮৯:৩ ও ৮৯:৪ আয়াতের আলোচনায়। এবার সূরা গোনা থামিয়ে তাকায় সেই মানুষটির দিকে, যে এতক্ষণ শুনছিল।"
+          },
+          {
+            "en": "The small word dhalika, that, gathers the whole list into one. At-Tabari paraphrases it as what I have sworn by of these matters, al-Baghawi as what I have mentioned, and as-Sa'di as what has been mentioned. So the question is not about any one of the oaths. It asks about all of them together, and it leaves the listener to weigh the sum. No occasion of revelation is given for this verse in the commentaries read here, so its place at the end of the oaths is the context we have.",
+            "bn": "ছোট্ট শব্দ যালিকা, অর্থাৎ 'তা', পুরো তালিকাটাকে এক মুঠোয় আনে। তাবারীর ভাষায় এর মানে, এসব বিষয়ের মধ্যে আমি যার শপথ করলাম। বাগাভী বলেন, আমি যা উল্লেখ করলাম। সা'দী বলেন, যা উল্লেখ করা হলো। কাজেই প্রশ্নটি কোনো একটি শপথ নিয়ে নয়। প্রশ্ন সবগুলো মিলিয়ে, আর যোগফল মেপে দেখার ভার শ্রোতার উপর। এখানে পড়া তাফসীরগুলোতে আয়াতটি নাযিল হওয়ার কোনো উপলক্ষ পাওয়া যায় না। তাই শপথগুলোর শেষে এর অবস্থানই আমাদের হাতে থাকা প্রেক্ষাপট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking What Is Already Known",
+          "bn": "জানা কথার প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Hal normally opens a question, and the commentators ask what kind of question this is. Al-Qurtubi sets out three readings. Muqatil said that hal stands here in the place of inna, so the sense is: indeed in that is an oath for a person of hijr. Others kept hal as a true question whose purpose is to make the listener admit something, as you might say to a person, did I not do you a favour, when you have in fact done it.",
+            "bn": "হাল সাধারণত প্রশ্নের শুরুতে বসে। এ কেমন প্রশ্ন, তাফসীরকারেরা সেটাই খোঁজেন। কুরতুবী তিনটি পাঠ সাজিয়ে দেন। মুকাতিল বলেছেন, হাল এখানে বসেছে ইন্না-র জায়গায়। তাহলে অর্থ হয়: নিশ্চয়ই এর মধ্যে হিজরওয়ালার জন্য শপথ আছে। অন্যরা একে আসল প্রশ্নই ধরেছেন, তবে উদ্দেশ্য শ্রোতার মুখ থেকে স্বীকৃতি আদায় করা। যেমন কারও উপকার করার পর তাকে বলা হয়, আমি কি তোমার উপকার করিনি?"
+          },
+          {
+            "en": "The third reading is that the words are there for emphasis, to press home both what was sworn by and what was sworn to; the meaning is then, yes indeed, in that is enough for a person of hijr. At-Tabari does not argue the grammar on this verse. He first words it as a question, is there in what I have sworn by something sufficient, and then says what is meant by it is a statement: in this oath there is enough.",
+            "bn": "তৃতীয় পাঠে কথাটি এসেছে জোর দেওয়ার জন্য, যার শপথ করা হলো আর যে বিষয়ে করা হলো, দুটোকেই মনে গেঁথে দিতে। তখন অর্থ দাঁড়ায়: হ্যাঁ, অবশ্যই এর মধ্যে হিজরওয়ালার জন্য যথেষ্ট কিছু আছে। তাবারী এ আয়াতে ব্যাকরণের তর্কে যান না। প্রথমে তিনি কথাটা প্রশ্নের মতো করেই বলেন, আমি যার শপথ করলাম তাতে কি যথেষ্ট কিছু আছে? তারপর জানান, এর উদ্দেশ্য আসলে একটি বিবৃতি: এই শপথে যথেষ্ট আছে।"
+          },
+          {
+            "en": "As-Sa'di simply answers aloud: yes, a part of that is enough, for whoever has a heart or gives ear while he is present. Those closing words are the language of 50:37, where the same kind of listener is described. Ma'arif al-Qur'an explains the choice of form by its effect. The sentence is put as a question, it says, to wake a person from slumber, and the intelligent are invited in a special style to think and reflect.",
+            "bn": "সা'দী সরাসরি জবাবটাই দিয়ে দেন: হ্যাঁ, এর কিছুটাই যথেষ্ট, যার অন্তর আছে বা যে মন হাজির রেখে কান পেতে শোনে তার জন্য। শেষের কথাগুলো ৫০:৩৭ আয়াতের ভাষা, সেখানেও এমন শ্রোতারই বর্ণনা। প্রশ্নের রূপ কেন বেছে নেওয়া হলো, মাআরিফুল কুরআন তা বোঝায় এর প্রভাব দিয়ে। মানুষকে ঘুম থেকে জাগাতেই কথাটা প্রশ্নের আকারে এসেছে, আর বুদ্ধিমানকে বিশেষ এক ভঙ্গিতে ডাকা হয়েছে ভেবে দেখার জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Heavier Oath Needed",
+          "bn": "আরও ভারী শপথ লাগে না"
+        },
+        "p": [
+          {
+            "en": "Qasam is the ordinary word for an oath, yet the commentators gloss it here by what an oath is for. Al-Baghawi explains it as something that satisfies and suffices in the way of swearing. The Muyassar asks, is there not in these oaths enough to convince a person of mind? At-Tabari adds a comparison: whoever understands from his Lord finds enough in this oath, without needing one that is weightier in the swearing.",
+            "bn": "কাসাম মানে শপথ, খুব সাধারণ শব্দ। তবু এখানে তাফসীরকারেরা শব্দটির অর্থ করেন শপথ যে কাজে লাগে, তা দিয়ে। বাগাভীর ব্যাখ্যায় এর মানে এমন কিছু, যা শপথ হিসেবে মনকে তৃপ্ত করে এবং যথেষ্ট হয়। মুয়াসসার প্রশ্ন রাখে, এসব শপথে কি বুদ্ধিমান মানুষের আশ্বস্ত হওয়ার মতো কিছু নেই? তাবারী একটি তুলনা যোগ করেন। যে তার রবের কথা বোঝে, তার জন্য এই শপথই যথেষ্ট, এর চেয়ে ভারী কোনো শপথের দরকার পড়ে না।"
+          },
+          {
+            "en": "The noun qasam appears in only one other verse of the Qur'an, 56:76, after the oath by the setting places of the stars: and indeed it is a mighty oath, if you only knew. Set side by side, which is this article's own step, the two verses each tie an oath to the one who hears it. There its greatness is joined to knowing. Here its sufficiency is joined to hijr. The oath does not change; what the hearer brings to it does.",
+            "bn": "কাসাম বিশেষ্যটি কুরআনে আর মাত্র একটি আয়াতে আছে, ৫৬:৭৬। সেখানে নক্ষত্রের অস্ত যাওয়ার স্থানের শপথের পর বলা হয়েছে, নিশ্চয়ই এ এক মহা শপথ, যদি তোমরা জানতে। দুটি আয়াত পাশাপাশি রাখা এই লেখার নিজের কাজ। রাখলে দেখা যায়, দুই জায়গাতেই শপথ জুড়ে আছে শ্রোতার সঙ্গে। ওখানে শপথের বড়ত্ব বাঁধা জানার সঙ্গে, এখানে তার যথেষ্ট হওয়া বাঁধা হিজরের সঙ্গে। শপথ একই থাকে। বদলায় শ্রোতা সঙ্গে করে যা আনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How the Early Readers Glossed Hijr",
+          "bn": "হিজর বোঝাতে সালাফের নানা শব্দ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gathers the early glosses on li-dhi hijr, and they come as a cluster of near neighbours. From Ibn 'Abbas (RA) he has five reports, which between them give nuha, the good sense that forbids (20:54 treats that word), 'aql, intellect, lubb, the inner core of the mind, and hija, discernment. From Mujahid he has 'aql, ra'y, sound judgement, and lubb or nuha. Qatada said hija in one report, and in another hija, 'aql and lubb together.",
+            "bn": "লিযী হিজর নিয়ে প্রথম যুগের ব্যাখ্যাগুলো তাবারী এক জায়গায় জড়ো করেন। শব্দগুলো যেন একে অপরের কাছের প্রতিবেশী। ইবন আব্বাস (রাঃ) থেকে তিনি পাঁচটি বর্ণনা আনেন। সেগুলো মিলিয়ে পাওয়া যায় নুহা, অর্থাৎ যে সুবুদ্ধি নিষেধ করে (শব্দটির আলোচনা ২০:৫৪ আয়াতে); আকল বা বুদ্ধি; লুব্ব, মনের ভেতরের সার; আর হিজা বা বিচারবোধ। মুজাহিদ থেকে আসে আকল, রায় অর্থাৎ সঠিক বিবেচনা, আর লুব্ব অথবা নুহা। কাতাদার একটি বর্ণনায় শুধু হিজা, আরেকটিতে হিজা, আকল ও লুব্ব একসঙ্গে।"
+          },
+          {
+            "en": "Two voices lean elsewhere. Al-Hasan, in at-Tabari's report through Abu Raja' and in al-Qurtubi, said one who has hilm, forbearance, though at-Tabari also has lubb from him through Ma'mar. Abu Malik, in al-Qurtubi, said one who has sitr, a covering, from people. Al-Qurtubi presents intellect as the view of the commentators at large and sets these two beside it as departures. Then he quotes al-Farra', who brings them all home: intellect, forbearance and covering all come back to one meaning, the mind.",
+            "bn": "দুটি কণ্ঠ একটু অন্য দিকে ঝোঁকে। হাসান বলেছেন, যার হিলম বা সহনশীলতা আছে। আবু রাজার সূত্রে তাবারী এ কথা এনেছেন, কুরতুবীও এনেছেন। তবে মা'মারের সূত্রে তাবারী তাঁর কাছ থেকে লুব্ব শব্দটিও বর্ণনা করেন। কুরতুবীর বর্ণনায় আবু মালিক বলেছেন, মানুষের কাছ থেকে যার সিতর বা আবরণ আছে। কুরতুবীর মতে সাধারণভাবে তাফসীরকারেরা বুদ্ধির কথাই বলেছেন, আর এ দুজনের কথা তিনি আনেন তার পাশে ভিন্ন মত হিসেবে। এরপর ফাররার কথা আনেন, যিনি সবগুলোকে এক ঘরে ফেরান: বুদ্ধি, সহনশীলতা, আবরণ, সব মিলে একই অর্থ, আর তা হলো বুদ্ধি।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, glossed the word as intellect and then recited two phrases the Qur'an uses elsewhere, for a people who reason and those endowed with understanding. 'Aql and lubb, he added, are one thing, except that Arab speech keeps them as separate words. His method is simple and worth borrowing: when a rare word stops you, let the more familiar words of the same Book stand beside it.",
+            "bn": "তাবারীর বর্ণনায় ইবন যায়দ শব্দটির অর্থ করেন বুদ্ধি। তারপর কুরআনের অন্য জায়গার দুটি কথা তিলাওয়াত করেন: যে সম্প্রদায় বুদ্ধি খাটায় তাদের জন্য, আর বোধসম্পন্ন মানুষের জন্য। তিনি যোগ করেন, আকল আর লুব্ব একই জিনিস, কেবল আরবদের কথায় শব্দ দুটি আলাদা। তাঁর পদ্ধতিটা সহজ, শেখার মতোও। কোনো বিরল শব্দে আটকে গেলে একই কিতাবের চেনা শব্দগুলোকে তার পাশে এনে দাঁড় করান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Master of One's Own Self",
+          "bn": "নিজের উপর যার দখল"
+        },
+        "p": [
+          {
+            "en": "Why should the mind be called hijr at all? The root, say al-Qurtubi and al-Baghawi, means to prevent. Al-Baghawi writes that intellect is called so because it bars its owner from what is not lawful and not fitting. Ibn Kathir says it keeps a person from taking up deeds and words that do not befit him. As we read these glosses, a mind is known by a gate it can close, and the gate stands in front of its owner, not in front of other people.",
+            "bn": "বুদ্ধির নাম হিজর হলো কেন? কুরতুবী ও বাগাভী বলেন, ধাতুটির মূল অর্থ বাধা দেওয়া। বাগাভী লেখেন, বুদ্ধিকে এ নামে ডাকা হয় কারণ যা হালাল নয়, যা উচিত নয়, তা থেকে সে নিজের মালিককে আটকে রাখে। ইবন কাসীর বলেন, যেসব কাজ ও কথা মানুষকে মানায় না, সেগুলোতে জড়াতে বুদ্ধি তাকে বাধা দেয়। এসব ব্যাখ্যা পড়ে আমাদের মনে হয়, বুদ্ধির পরিচয় একটা ফটকে, যা সে বন্ধ করতে পারে। আর সে ফটক দাঁড়িয়ে আছে তার মালিকের সামনে, অন্য মানুষের সামনে নয়।"
+          },
+          {
+            "en": "At-Tabari, and al-Farra' in al-Qurtubi, come at it from common speech. It is said of a man, they report, that he is dhu hijr when he masters his own self, overpowers it and keeps it in hand. So the phrase, as we hear it, praises something won inside a person. Cleverness that outwits others is not what it describes. Al-Farra' thought the usage was as if taken from hajartu 'ala r-rajul, I placed a restriction on the man, and here the restrained and the restrainer are the same person.",
+            "bn": "তাবারী, আর কুরতুবীর বর্ণনায় ফাররা, আসেন মানুষের মুখের ভাষা থেকে। তাঁরা জানান, কেউ যখন নিজের নফসের মালিক হয়, তাকে বশে আনে ও নিয়ন্ত্রণে রাখে, তাকে বলা হয় যূ হিজর। কাজেই আমাদের কানে কথাটা প্রশংসা করে মানুষের ভেতরে জেতা এক জয়ের। অন্যকে হারিয়ে দেওয়া চালাকির বর্ণনা এটা নয়। ফাররার মনে হয়েছে, ব্যবহারটি যেন এসেছে হাজারতু আলার রাজুল থেকে, মানে লোকটির উপর আমি নিষেধ বসালাম। এখানে যে বাধা দেয় আর যাকে বাধা দেওয়া হয়, দুজন একই মানুষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stone, Room, Judge and Wall",
+          "bn": "পাথর, কামরা, কাজি ও দেয়াল"
+        },
+        "p": [
+          {
+            "en": "The same root runs through ordinary things, and the commentators walk past several of them. Al-Qurtubi mentions the stone, hajar, which resists by its hardness; the room, hujra, which shields what is inside it; and the judge's hajr, by which someone is held back from acting freely. Ibn Kathir adds the Hijr beside the Ka'bah, because it keeps the one circling from pressing against the wall on its Syrian side. All of these, he says, are of one kind and close in meaning.",
+            "bn": "একই ধাতু ছড়িয়ে আছে চেনা নানা জিনিসে, আর তাফসীরকারেরা তার কয়েকটির পাশ দিয়ে হেঁটে যান। কুরতুবী বলেন পাথরের কথা, হাজার, যা নিজের কাঠিন্যে বাধা দেয়। কামরার কথা, হুজরা, যা ভেতরের জিনিসকে আগলে রাখে। আর কাজির হাজর, যা কাউকে ইচ্ছেমতো কাজ করা থেকে আটকে রাখে। ইবন কাসীর যোগ করেন কা'বার পাশের হিজরের কথা, কারণ তাওয়াফকারীকে তা শামের দিকের দেয়াল ঘেঁষতে দেয় না। তাঁর মতে এ সবই এক জাতের, অর্থও কাছাকাছি।"
+          },
+          {
+            "en": "The form hijr itself stands in five verses of the Qur'an. In 6:138 it is a ban people invented over cattle and crops; in 15:80 it is the name of a place; in 25:22 and 25:53 it is a barrier. Each has its own article. The comparison is ours: only in 89:5 is the word something a person possesses, and only here do the commentaries read it as the mind. What is elsewhere a wall, a ban or a town is here a quality carried within.",
+            "bn": "হিজর শব্দটি এই রূপে কুরআনের পাঁচটি আয়াতে আছে। ৬:১৩৮ আয়াতে তা গবাদি পশু আর ফসলের উপর মানুষের বানানো নিষেধ। ১৫:৮০ আয়াতে একটি জায়গার নাম। ২৫:২২ ও ২৫:৫৩ আয়াতে এক আড়াল। প্রতিটির আলাদা আলোচনা আছে। তুলনাটা আমাদের নিজেদের: শুধু ৮৯:৫ আয়াতেই হিজর এমন কিছু, যা মানুষের নিজের থাকে, আর শুধু এখানেই তাফসীরে এর অর্থ বুদ্ধি। অন্য জায়গায় যা দেয়াল, নিষেধ বা জনপদ, এখানে তা মানুষের ভেতরে বয়ে চলা এক গুণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Does the Oath Land?",
+          "bn": "শপথ গিয়ে থামে কোথায়?"
+        },
+        "p": [
+          {
+            "en": "An oath is sworn to something, and the commentators do not agree on what completes this one. On Muqatil's reading, in al-Qurtubi, our verse itself stands in the place of the answer. Having given the readings of hal as a question and as emphasis, al-Qurtubi says the answer is then 89:14, your Lord is ever at the lookout, or else something left unspoken. Al-Baghawi, on this verse, names 89:14 alone. The articles on 89:1 and 89:12 follow the dispute further.",
+            "bn": "শপথ করা হয় কোনো একটা কথার উপর। এ শপথ কোন কথায় পূর্ণ হলো, তাতে তাফসীরকারেরা একমত নন। কুরতুবীর আনা মুকাতিলের পাঠে আমাদের আয়াতটিই জবাবের জায়গায় বসেছে। হাল-কে প্রশ্ন আর জোর হিসেবে নেওয়ার পাঠ দুটি জানিয়ে কুরতুবী বলেন, তখন জবাব হলো ৮৯:১৪, আপনার রব অবশ্যই ঘাঁটিতে নজর রাখছেন। অথবা জবাবটি উহ্য। বাগাভী এ আয়াতের আলোচনায় শুধু ৮৯:১৪-এর কথাই বলেন। ৮৯:১ ও ৮৯:১২ আয়াতের আলোচনা এই মতভেদ নিয়ে আরও এগিয়েছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an holds that the subject is implied and not stated. When a person considers the majesty of Allah and the greatness of the things sworn by, it says, it is confirmed that everyone must give account of his deeds, and that reward and punishment in the Hereafter are sure. On that view, we might add, the unsaid part is exactly what the mind is asked to supply. The surah then recalls 'Ad, Thamud and Pharaoh, and those accounts belong to 89:6, 89:7 and 89:9.",
+            "bn": "মাআরিফুল কুরআনের মতে শপথের বিষয়টি উহ্য, খুলে বলা হয়নি। মানুষ যখন আল্লাহর মহিমা আর যেসব জিনিসের শপথ করা হলো সেগুলোর বড়ত্ব নিয়ে ভাবে, তখন নিশ্চিত হয় যে প্রত্যেককে নিজের আমলের হিসাব দিতে হবে, আর আখিরাতে পুরস্কার ও শাস্তি অবধারিত। আমরা যোগ করতে পারি, এ মত ধরলে না-বলা অংশটুকু পূরণ করার ভারই পড়ে বুদ্ধির উপর। এরপর সূরা আদ, সামূদ ও ফেরাউনের কথা মনে করায়। সে বিবরণ আছে ৮৯:৬, ৮৯:৭ ও ৮৯:৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn Kathir looks back at the oaths themselves. This oath, he writes, is by the times of worship and by worship itself, Hajj and prayer and other acts of drawing near, offered by servants who are mindful, obedient, fearful of Him and humble before Him. Put next to his gloss on hijr, a pattern appears, though the joining is ours: the people of these hours are people who have learned to hold themselves, from sleep at dawn and from haste at night.",
+            "bn": "ইবন কাসীর ফিরে তাকান শপথগুলোর দিকেই। তিনি লেখেন, এই শপথ ইবাদতের সময়ের, আর খোদ ইবাদতের: হজ, নামায ও নৈকট্যের অন্য সব আমলের। সেসব আমল করেন আল্লাহর মুত্তাকি ও অনুগত বান্দারা, যাঁরা তাঁকে ভয় করেন, তাঁর সামনে বিনয়ী থাকেন। হিজর নিয়ে তাঁর ব্যাখ্যার পাশে এ কথা রাখলে একটা মিল চোখে পড়ে, যদিও জোড়াটা আমরাই দিচ্ছি। এই সময়গুলোর মানুষ নিজেকে সামলাতে শিখেছে, ভোরে ঘুম থেকে, রাতে তাড়াহুড়ো থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Traits Allah Loves",
+          "bn": "আল্লাহর প্রিয় দুটি স্বভাব"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. One narration in Sahih Muslim (17), general and not about 89:5, meets al-Hasan's gloss, since it praises hilm by name. Within the reports of Ibn 'Abbas (RA) on the delegation of 'Abd al-Qays, one narrator adds that the Messenger of Allah ﷺ said to al-Ashajj (RA) of that tribe: \"Indeed, in you are two traits that Allah loves: forbearance and deliberateness\" (our translation). This is one sentence of a longer hadith, and only that sentence is given here. The published English has 'insight' where the Arabic word is hilm.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি। তবে সহীহ মুসলিমের (১৭) একটি বর্ণনা হাসানের ব্যাখ্যার সঙ্গে মেলে, কারণ তাতে হিলমের নাম ধরেই প্রশংসা আছে। বর্ণনাটি সাধারণ, ৮৯:৫ নিয়ে নয়। আবদুল কায়স গোত্রের প্রতিনিধিদল নিয়ে ইবন আব্বাস (রাঃ)-এর বর্ণনাগুলোর মধ্যে এক বর্ণনাকারী যোগ করেন, রাসূলুল্লাহ ﷺ সেই গোত্রের আশাজ্জ (রাঃ)-কে বলেছিলেন: \"নিশ্চয়ই তোমার মধ্যে এমন দুটি স্বভাব আছে, যা আল্লাহ ভালোবাসেন: সহনশীলতা ও ধীরস্থিরতা\" (আমাদের অনুবাদ)। এটি দীর্ঘ এক হাদীসের একটি বাক্য, এখানে শুধু সেটুকুই দেওয়া হলো। প্রকাশিত ইংরেজি অনুবাদে হিলম শব্দের জায়গায় আছে 'insight', অর্থাৎ অন্তর্দৃষ্টি।"
+          },
+          {
+            "en": "Two other narrations stand close by, and neither is tied to this verse either. In Sahih Muslim (432) the Prophet ﷺ asks that people of nuha, the very word Ibn 'Abbas (RA) used for hijr, be nearest him in the prayer; 37:1 gives the wording. In Sahih al-Bukhari (6114) he places real strength in mastering oneself when angry, and 23:96 quotes it. Both, as we read them, describe a sense that shows in the body: in where a person stands, and in what an angry hand does not do.",
+            "bn": "কাছাকাছি আরও দুটি বর্ণনা আছে, সেগুলোও এ আয়াতের সঙ্গে বাঁধা নয়। সহীহ মুসলিমে (৪৩২) নবী ﷺ চান, নামাযে তাঁর সবচেয়ে কাছে থাকুক নুহার অধিকারীরা। হিজর বোঝাতে ইবন আব্বাস (রাঃ) ঠিক এই নুহা শব্দটিই ব্যবহার করেছেন। হাদীসটির ভাষা আছে ৩৭:১ আয়াতের আলোচনায়। সহীহ বুখারীতে (৬১১৪) তিনি আসল শক্তি দেখান রাগের সময় নিজেকে বশে রাখার মধ্যে, ২৩:৯৬ আয়াতের আলোচনায় তা উদ্ধৃত। আমাদের পাঠে দুটিতেই বুদ্ধি ধরা পড়ে শরীরে: কে কোথায় দাঁড়ায়, আর রাগের হাত কী করা থেকে থেমে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Title to Grow Into",
+          "bn": "যে পরিচয় অর্জন করতে হয়"
+        },
+        "p": [
+          {
+            "en": "The verse names a listener by what he has, and it calls nobody senseless. It would be a poor use of it to point at someone who is unconvinced and say that he has no hijr. That person's mind is not ours to measure, and the verse licenses nothing against any living person or community. Nor does it weigh a child, or anyone living with an intellectual disability, dementia or mental illness; nothing said here about reason makes any of them lesser. The question is put to me, and I can answer it only for myself.",
+            "bn": "আয়াতটি শ্রোতাকে চেনায় তার যা আছে তা দিয়ে, কাউকে নির্বোধ বলে না। যে এখনো আশ্বস্ত হয়নি, তার দিকে আঙুল তুলে তার হিজর নেই বলা এ আয়াতের ভুল ব্যবহার। তার বুদ্ধি মাপার ভার আমাদের নয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও আয়াতটি দেয় না। কোনো শিশুকে, কিংবা বুদ্ধিপ্রতিবন্ধিতা, স্মৃতিভ্রংশ বা মানসিক অসুস্থতা নিয়ে বেঁচে থাকা কাউকে এ আয়াত মাপে না। বুদ্ধি নিয়ে এখানে বলা কোনো কথাই তাঁদের কাউকে ছোট করে না। প্রশ্নটা আমার কাছে, আর জবাব আমি কেবল নিজের হয়েই দিতে পারি।"
+          },
+          {
+            "en": "If hijr is the power to hold back, it can be practised. Leave a harsh reply unsent until morning. Put down the thing that is not lawful while the hand still wants it. Let one dawn and one night this week be what the surah says they are, things great enough to be sworn by, and give each of them a prayer. As-Sa'di said that a part of these oaths is enough. Then one of them, taken seriously today, is a fair place to begin.",
+            "bn": "হিজর যদি নিজেকে আটকে রাখার শক্তি হয়, তবে তার চর্চা করা যায়। কড়া জবাবটা সকাল পর্যন্ত না পাঠিয়ে রেখে দিন। যা হালাল নয়, হাত চাইলেও তা নামিয়ে রাখুন। এ সপ্তাহের একটি ভোর আর একটি রাতকে সেই মর্যাদা দিন, যা সূরা দিয়েছে: এত বড় জিনিস যে তার শপথ করা যায়। দুটির জন্যই একটু নামায রাখুন। সা'দী বলেছেন, এসব শপথের কিছুটাই যথেষ্ট। তাহলে আজ এর একটিকে মন দিয়ে নেওয়াই শুরু করার ভালো জায়গা।"
+          }
+        ]
+      }
+    ]
+  },
   "89:6-7": {
     "sections": [
       {

@@ -80339,6 +80339,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Say yes to Allah while you are well, unhurried and free to refuse. And if you come late, come all the same: while we live, the door is open.",
     "lessonBn": "সুস্থ থাকতে, হাতে সময় থাকতে, 'না' বলার সুযোগ থাকতেই আল্লাহর ডাকে সাড়া দিন। আর দেরি হয়ে গেলেও ফিরে আসুন: যত দিন আমরা বেঁচে আছি, দরজা খোলা।"
+  },
+  "89:5": {
+    "reflectionEn": "The dawn, the ten nights, the even and the odd, the night as it passes: the oaths have gone by one after another. Then the surah stops and turns to the listener. Is there in that an oath for a person of hijr? The early readers explained hijr with words such as mind, good sense and forbearance, and the root behind the word means to hold back. That gives me something to test myself with. I can know a great deal and still send the message I should have deleted. I can argue well and still not stop myself. Perhaps sense shows less in what I can say than in what I can leave unsaid. The words still face me. What is my answer today?",
+    "reflectionBn": "ভোর, দশ রাত, জোড় আর বেজোড়, পেরিয়ে যাওয়া রাত: শপথগুলো একে একে চলে গেল। তারপর সূরা থামে, ফিরে তাকায় শ্রোতার দিকে। এর মধ্যে কি হিজরওয়ালা মানুষের জন্য কোনো শপথ আছে? প্রথম যুগের মানুষেরা হিজর বোঝাতে বলেছেন বুদ্ধি, সুবিবেচনা, সহনশীলতার মতো শব্দ। আর শব্দটির মূলে যে ধাতু, তার অর্থ আটকে রাখা। এখানেই নিজেকে যাচাই করার একটা সুযোগ পাই। অনেক কিছু জেনেও আমি এমন বার্তা পাঠিয়ে দিতে পারি, যা মুছে ফেলাই উচিত ছিল। তর্কে জিতেও নিজেকে থামাতে না পারি। হয়তো বুদ্ধির পরিচয় যতটা আমার বলা কথায়, তার চেয়ে বেশি আমার না বলা কথায়। কথাটা এখনো আমার সামনে। আজ আমার জবাব কী?",
+    "pointsEn": [
+      "What did I stop myself from saying or doing this week, and what helped me stop?",
+      "Where am I well informed but badly restrained: money, anger, my phone, my tongue?",
+      "How much proof do I keep asking for before I act on what I already know to be true?",
+      "When someone disagrees with me about faith, do I call them foolish, or do I ask what my own good sense has changed in me?",
+      "Which passing hour, a dawn or a night, could I use today as a reminder instead of letting it slip by?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কোন কথা বা কাজ থেকে আমি নিজেকে ফিরিয়ে রেখেছি? থামতে আমাকে কী সাহায্য করেছে?",
+      "কোথায় আমার জানা অনেক, কিন্তু লাগাম আলগা: টাকাপয়সায়, রাগে, ফোনে, নাকি জিহ্বায়?",
+      "যা সত্য বলে জেনেই গেছি, তার উপর আমল করার আগে আমি আর কত প্রমাণ চাইতে থাকি?",
+      "দ্বীনের ব্যাপারে কেউ আমার সঙ্গে একমত না হলে আমি কি তাকে নির্বোধ বলি, নাকি ভেবে দেখি আমার নিজের বুদ্ধি আমাকে কতটা বদলেছে?",
+      "একটা ভোর বা একটা রাত, আজ বয়ে যাওয়া কোন সময়টাকে আমি হাতছাড়া না করে স্মরণের উপলক্ষ বানাতে পারি?"
+    ],
+    "lessonEn": "Let your good sense show in what you hold back from. Before the next word or deed that does not befit you, stop, and count the stopping as part of understanding.",
+    "lessonBn": "আপনার বুদ্ধির পরিচয় ফুটে উঠুক নিজেকে সামলে রাখায়। যে কথা বা কাজ আপনাকে মানায় না, তার আগে একটু থামুন, আর এই থামাটাকেও বোঝার অংশ বলে জানুন।"
   }
 };
 
