@@ -80857,6 +80857,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Pass on Allah's message in words the listener truly understands, then leave the heart to Him and ask Him to guide you both.",
     "lessonBn": "আল্লাহর বার্তা এমন কথায় পৌঁছে দিন, যা শ্রোতা সত্যিই বোঝে। তারপর অন্তরের ভার আল্লাহর উপর ছেড়ে দিন, আর দুজনের জন্যই তাঁর কাছে হিদায়াত চান।"
+  },
+  "75:19": {
+    "reflectionEn": "Three things have already been settled for the Prophet ﷺ: the words will be gathered in his heart, he will be able to recite them, and he is to follow the recitation when it comes. Now one more care is lifted: then upon Us is its clarification. Some take this to mean that what it allows and forbids will be spelled out. Some take it to mean that it will come out clear on his tongue. Either way, the One who sent the words did not send them to stay closed. I meet verses I cannot open. Do I let that push me away, or do I ask, learn, and wait? When I do understand something, do I remember who made it clear?",
+    "reflectionBn": "নবী ﷺ-এর জন্য এর মধ্যেই তিনটি কথা ঠিক হয়ে গেছে। কালামটি তাঁর অন্তরে জমা করা হবে, তিনি তা পড়তে পারবেন, আর পাঠ এলে তিনি তার অনুসরণ করবেন। এবার নেমে গেল আরও একটি চিন্তার ভার: তারপর তা স্পষ্ট করে দেওয়ার দায়িত্বও আমারই। কেউ এর অর্থ করেন, কোনটা হালাল আর কোনটা হারাম তা খুলে বলে দেওয়া হবে। কেউ বলেন, তাঁর মুখে কথাগুলো স্পষ্ট হয়ে ফুটবে। অর্থ যেটিই হোক, যিনি এ কালাম পাঠিয়েছেন, তিনি তা বন্ধ করে রাখার জন্য পাঠাননি। এমন আয়াত আমার সামনেও আসে যার দরজা আমি খুলতে পারি না। তখন কি আমি দূরে সরে যাই, নাকি জিজ্ঞেস করি, শিখি, অপেক্ষা করি? আর যখন কিছু বুঝতে পারি, তখন কি মনে রাখি কে তা স্পষ্ট করে দিলেন?",
+    "pointsEn": [
+      "Which verse have I recited for years without once asking what it means?",
+      "When I do not understand something in the Qur'an, whom do I ask, and how long do I wait before giving up?",
+      "Have I ever taken my first guess at a verse and passed it on as its meaning?",
+      "Which command do I know only in outline, and what would it take to learn how to keep it?",
+      "When a verse at last became clear to me, did I thank Allah for it or credit my own cleverness?"
+    ],
+    "pointsBn": [
+      "কোন আয়াতটি আমি বছরের পর বছর পড়ছি, অথচ একবারও জানতে চাইনি এর মানে কী?",
+      "কুরআনের কোনো কথা না বুঝলে আমি কার কাছে যাই, আর হাল ছেড়ে দেওয়ার আগে কতটা সময় দিই?",
+      "কোনো আয়াত নিয়ে মাথায় প্রথম যা এসেছে, সেটাকেই আয়াতের অর্থ বলে অন্যকে শুনিয়ে দিয়েছি কি?",
+      "কোন আদেশটি আমি শুধু মোটামুটি জানি? ঠিকমতো মানতে হলে আমাকে আর কী শিখতে হবে?",
+      "কোনো আয়াত যখন শেষমেশ পরিষ্কার হলো, তখন কি আল্লাহর শুকরিয়া করেছি, নাকি কৃতিত্বটা দিয়েছি নিজের বুদ্ধিকে?"
+    ],
+    "lessonEn": "When a verse of the Qur'an stays closed to you, do not turn away or force a guess; ask, learn and wait, because making it clear is something Allah took upon Himself.",
+    "lessonBn": "কুরআনের কোনো আয়াত বুঝতে না পারলে মুখ ফিরিয়ে নেবেন না, জোর করে একটা অর্থও বসাবেন না। জিজ্ঞেস করুন, শিখুন, অপেক্ষা করুন; কারণ তা স্পষ্ট করার দায়িত্ব আল্লাহ নিজে নিয়েছেন।"
   }
 };
 

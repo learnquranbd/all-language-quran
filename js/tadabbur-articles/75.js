@@ -1459,6 +1459,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "75:19": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Noun and a 'Then'",
+          "bn": "একটি শব্দ আর একটি 'তারপর'"
+        },
+        "p": [
+          {
+            "en": "Thumma inna 'alayna bayanahu: then upon Us is its clarification. In Arabic the verse is four words, and they close the short passage that opened at 75:16. There the Prophet ﷺ was told not to hurry his tongue. He was promised that the Qur'an would be gathered and recited, and he was asked to follow the recitation. The reflections on 75:16, 75:17 and 75:18 take those verses in turn, and the one on 75:17 carries the narration behind them. What remains here is one noun, bayan, and the small word that opens the verse, then.",
+            "bn": "ছুম্মা ইন্না আলাইনা বায়ানাহ: তারপর তা স্পষ্ট করে দেওয়ার দায়িত্বও আমারই। আরবীতে আয়াতটিতে শব্দ চারটি। ৭৫:১৬ আয়াতে যে ছোট অংশের শুরু, তার শেষ এখানে। সেখানে নবী ﷺ-কে বলা হয়েছিল জিভকে তাড়া না দিতে। কথা দেওয়া হয়েছিল, কুরআন জমা করা হবে, পড়ানোও হবে। আর চাওয়া হয়েছিল পাঠের অনুসরণ। ৭৫:১৬, ৭৫:১৭ ও ৭৫:১৮ আয়াতের আলোচনায় কথাগুলো একে একে এসেছে, পেছনের বর্ণনাটি আছে ৭৫:১৭ আয়াতের আলোচনায়। এখানে বাকি রইল একটি বিশেষ্য, বায়ান, আর আয়াতের শুরুর ছোট্ট শব্দ 'তারপর'।"
+          },
+          {
+            "en": "The words upon Us stood in 75:17 as well. Ibn 'Ashur says that in both places they express a guarantee and an undertaking: Allah takes the matter on. Bayan is making a thing clear. The questions begin after that. Clear in what respect: the sound of the words, their meanings, their laws, or what they promise and threaten? Clear to whom, and by whose voice? Al-Mawardi sets down three answers under this verse and Ibn al-Jawzi four, and the answers are not all alike.",
+            "bn": "'আমার দায়িত্বে' কথাটা ৭৫:১৭ আয়াতেও ছিল। ইবন আশূর বলেন, দুই জায়গাতেই এর মানে জামিন হওয়া, ভার নেওয়া: কাজটা আল্লাহ নিজের জিম্মায় নিচ্ছেন। বায়ান মানে স্পষ্ট করা। প্রশ্ন শুরু হয় এর পরে। স্পষ্ট হবে কোন দিকটা: শব্দের উচ্চারণ, অর্থ, বিধান, নাকি এর ওয়াদা আর হুঁশিয়ারি? স্পষ্ট হবে কার কাছে, কার কণ্ঠে? মাওয়ার্দী এ আয়াতে তিনটি উত্তর লেখেন, ইবনুল জাওযী চারটি। উত্তরগুলো সব একরকম নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Its Lawful and Its Unlawful",
+          "bn": "হালাল-হারাম খুলে বলা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari begins with his own explanation: then upon Us is the clarification, for you, of what is in it, its lawful and its unlawful, and its rulings, set out in detail. He then says that the people of interpretation differed, and puts first those who spoke as he had. Ibn 'Abbas (RA), through al-'Awfi, says: its lawful and its unlawful, that is its clarification. Qatada says that it is the clarifying of what it makes lawful, the avoiding of what it makes unlawful, and what is disobedience to Him and what is obedience.",
+            "bn": "তাবারী শুরু করেন নিজের ব্যাখ্যা দিয়ে: তারপর এতে যা আছে, এর হালাল, হারাম ও হুকুম-আহকাম, তা আপনার জন্য বিস্তারিত স্পষ্ট করে দেওয়ার দায়িত্ব আমার। এরপর তিনি জানান, এর ব্যাখ্যায় মতভেদ আছে। সবার আগে আনেন তাঁদের, যাঁরা তাঁর মতোই বলেছেন। আওফীর সূত্রে ইবন আব্বাস (রাঃ) বলেন: এর হালাল ও হারাম, সেটাই এর বায়ান। কাতাদার কথায়, এ হলো এর হালাল স্পষ্ট করা, এর হারাম থেকে বেঁচে থাকা, আর কোনটা আল্লাহর নাফরমানি, কোনটা আনুগত্য, তা জানিয়ে দেওয়া।"
+          },
+          {
+            "en": "Others hand the same view on. Ibn Kathir names Ibn 'Abbas (RA), 'Atiyya al-'Awfi and Qatada for it. Al-Qurtubi gives it from Qatada as the explanation of the limits in the Qur'an, its lawful and its unlawful. In Ibn 'Atiyya's report of Qatada there is one thing more: what the Qur'an states in brief and what it explains. On this view, as we read it, the promise is a very practical one. A person who means to obey has to know what is being asked of him, and the verse says that this knowledge will not be left out.",
+            "bn": "একই মত অন্যরাও বয়ে এনেছেন। ইবন কাসীর এর পক্ষে নাম নেন ইবন আব্বাস (রাঃ), আতিয়্যা আল-আওফী ও কাতাদার। কুরতুবী কাতাদা থেকে আনেন এভাবে: কুরআনে যে সীমারেখা, হালাল ও হারাম আছে, তার ব্যাখ্যা। ইবন আতিয়্যার কাছে কাতাদার কথায় আরেকটু বেশি আছে: কুরআন যা সংক্ষেপে বলে আর যা খুলে বলে, দুটোই। আমরা যেমন বুঝি, এ মতে প্রতিশ্রুতিটা একেবারে বাস্তব জীবনের। যে মানতে চায়, তাকে তো জানতে হবে কী মানতে হবে। আয়াত বলছে, সে জানাটা বাদ পড়বে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made Clear by Your Tongue",
+          "bn": "আপনার মুখেই স্পষ্ট হবে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's second group hears something else: upon Us is its being made clear by your tongue. He gives this too from Ibn 'Abbas (RA), this time through Sa'id ibn Jubayr. Al-Bukhari has the same gloss in several of his versions of the report, 4928 and 4929 among them, and Muslim has it in the first of his (448). The version al-Bukhari placed near the opening of his book, number 5, explains the verse as: that you recite it. The reflection on 75:17 quotes that version whole, so it is not repeated here.",
+            "bn": "তাবারীর দ্বিতীয় দল শোনেন অন্য কথা: আপনার মুখ দিয়ে তা স্পষ্ট করানোর দায়িত্ব আমার। এটিও তিনি আনেন ইবন আব্বাস (রাঃ) থেকে, তবে এবার সাঈদ ইবন জুবাইরের সূত্রে। একই ব্যাখ্যা আছে বুখারীর কয়েকটি বর্ণনায়, যেমন ৪৯২৮ ও ৪৯২৯ নম্বরে, আর মুসলিমের প্রথম বর্ণনায় (৪৪৮)। বুখারী তাঁর কিতাবের প্রায় শুরুতে যেটি রেখেছেন, সেই ৫ নম্বরে আয়াতের অর্থ করা হয়েছে: আপনি তা পড়বেন। সেই বর্ণনা পুরো আছে ৭৫:১৭ আয়াতের আলোচনায়, এখানে তাই আর তোলা হলো না।"
+          },
+          {
+            "en": "So one Companion's name stands over two explanations, each with its own route. As we see it, one looks at what the words require, the other at the moment they are spoken aloud. Al-Baghawi gives only the second. Al-Qurtubi lists it last of three, without a name. Al-Mawardi's wording ties it closely to reciting: upon Us is its clarification by your tongue, once Jibril (AS) has brought it down, until you recite it as he had you recite it. At-Tabari reports both sides, and his own explanation stands with the first. Neither he nor al-Qurtubi calls the other side wrong.",
+            "bn": "একই সাহাবীর নামে তাহলে দুটি ব্যাখ্যা, প্রতিটি নিজের সূত্রে। আমাদের চোখে, একটি তাকায় কথাগুলো কী চায় সেদিকে, অন্যটি তাকায় কথাগুলো মুখে উচ্চারিত হওয়ার মুহূর্তের দিকে। বাগাভী শুধু দ্বিতীয়টি লেখেন। কুরতুবী তিনটি মতের শেষে এটি রাখেন, কারও নাম ছাড়া। মাওয়ার্দীর ভাষায় এটি পড়ার সঙ্গে শক্ত করে বাঁধা: জিবরীল (আঃ) তা নিয়ে নামলে আপনার মুখে তা স্পষ্ট করানোর দায়িত্ব আমার, যাতে তিনি যেমন পড়িয়েছেন আপনি তেমনই পড়েন। তাবারী দুই দিকই আনেন, তাঁর নিজের ব্যাখ্যা প্রথমটির সঙ্গে। অন্য দিকটিকে ভুল বলেন না তিনি, কুরতুবীও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wording, Meaning, or Both",
+          "bn": "শব্দ, অর্থ, নাকি দুটোই"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Ashur takes the second view furthest. Allah guarantees, he says, that the Qur'an will be gathered and recited by the Prophet's own tongue, from memory and not from writing, so that it is kept in hearts and plain to every listener, without waiting on a written copy to be brought from near or far. His conclusion is firm: the clarification here is of the Qur'an's words, not of its meanings. His reason is that the clarifying of its meanings already goes along with the coming of its words.",
+            "bn": "দ্বিতীয় মতটিকে সবচেয়ে দূরে নিয়ে যান ইবন আশূর। তাঁর কথায়, আল্লাহ জামিন হচ্ছেন যে কুরআন জমা হবে এবং পড়া হবে নবী ﷺ-এর নিজের মুখে, স্মৃতি থেকে, কোনো লেখা দেখে নয়। তা থাকবে মানুষের বুকে, প্রত্যেক শ্রোতার কাছে স্পষ্ট হবে, কাছের বা দূরের কোথাও থেকে মুসহাফ এনে দেখার অপেক্ষায় থাকবে না। তাঁর সিদ্ধান্ত জোরালো: এখানে বায়ান মানে কুরআনের শব্দ স্পষ্ট করা, অর্থ স্পষ্ট করা নয়। কারণ হিসেবে বলেন, শব্দ আসার সঙ্গে সঙ্গে অর্থের বায়ান তো এমনিতেই থাকে।"
+          },
+          {
+            "en": "As-Sa'di reads the same word the other way: the clarification of its meanings. Allah promised him, he writes, the keeping of its wording and the keeping of its meanings, and nothing could be higher than that. Ibn Kathir explains: after it is memorised and recited, We make it clear to you, and inspire you with its meaning as We intended and legislated. The Muyassar speaks of whatever is hard for you to understand of its meanings and rulings. Al-Biqa'i names both, its words and its meanings. This article leaves the difference where they left it.",
+            "bn": "সা'দী একই শব্দ বোঝেন উল্টো দিক থেকে: এর অর্থগুলো স্পষ্ট করা। তিনি লেখেন, আল্লাহ তাঁকে কথা দিলেন শব্দ হেফাজতের, কথা দিলেন অর্থ হেফাজতেরও, এর চেয়ে উঁচু কিছু হয় না। ইবন কাসীরের ব্যাখ্যা: মুখস্থ ও তিলাওয়াতের পর আমি তা আপনার কাছে স্পষ্ট করব, আর আমি যেমন চেয়েছি ও বিধান দিয়েছি, সেভাবে এর অর্থ আপনার অন্তরে ঢেলে দেব। মুয়াসসার বলে সেসব অর্থ ও বিধানের কথা, যা বোঝা আপনার কাছে কঠিন ঠেকে। বিকাঈ দুটোরই নাম নেন, শব্দ ও অর্থ। তাঁরা মতভেদটা যেখানে রেখেছেন, এ লেখাও সেখানেই রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cleared Up by Coming True",
+          "bn": "ঘটে গিয়ে যা স্পষ্ট হয়"
+        },
+        "p": [
+          {
+            "en": "A third explanation is tied to the Last Day. Al-Mawardi and Ibn al-Jawzi both report it from al-Hasan: upon Us is to repay, on the Day of Resurrection, according to the promise and the threat in it. Al-Qurtubi has something near to it, with no name attached: the clarification of the promise and the threat in the Qur'an, and the making of both come true. As we understand it, bayan is then more than an explanation in words. What was promised becomes plain when it arrives, and what was warned of becomes plain in the same way.",
+            "bn": "তৃতীয় ব্যাখ্যাটি শেষ দিবসের সঙ্গে জড়ানো। মাওয়ার্দী ও ইবনুল জাওযী দুজনেই এটি আনেন হাসান থেকে: এতে যে ওয়াদা ও হুঁশিয়ারি আছে, কিয়ামতের দিন সে অনুযায়ী প্রতিদান দেওয়ার দায়িত্ব আমার। কুরতুবীর কাছে এর কাছাকাছি একটি কথা আছে, কারও নাম ছাড়া: কুরআনের ওয়াদা ও হুঁশিয়ারি স্পষ্ট করা, আর দুটোকেই বাস্তবে ঘটানো। আমরা যেমন বুঝি, বায়ান তখন শুধু মুখের ব্যাখ্যা থাকে না। যার ওয়াদা ছিল, তা সামনে এসেই স্পষ্ট হয়। যা নিয়ে সাবধান করা হয়েছিল, তা-ও তেমনই।"
+          },
+          {
+            "en": "This view sits easily in its surroundings, though that is our remark and not one these books make. Before the passage, in 75:13, man is informed of what he sent ahead and kept back; after it, from 75:22, come the faces of that Day. Ibn al-Jawzi adds a fourth answer, from az-Zajjaj: upon Us is to send it down as an Arabic Qur'an in which there is clarity for people. Here the clarity is already in the language, before anyone has explained a word.",
+            "bn": "আশপাশের আয়াতের সঙ্গে এ মত সহজেই মেলে, তবে কথাটা আমাদের, ওই কিতাবগুলোর নয়। এ অংশের আগে ৭৫:১৩ আয়াতে মানুষকে জানানো হয় সে কী আগে পাঠিয়েছে আর কী পেছনে রেখে এসেছে। এ অংশের পরে, ৭৫:২২ থেকে, আসে সেদিনের মুখগুলোর ছবি। ইবনুল জাওযী চতুর্থ একটি উত্তরও দেন, যাজ্জাজ থেকে: একে আরবী কুরআন হিসেবে নাযিল করার দায়িত্ব আমার, যাতে মানুষের জন্য স্পষ্ট বর্ণনা আছে। এখানে স্পষ্টতা ভাষাটার ভেতরেই আছে, কেউ একটি শব্দ ব্যাখ্যা করার আগেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Questions Kept for the End",
+          "bn": "প্রশ্ন থাকুক শেষের জন্য"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi finds something more answered here. He infers from the passage that the Prophet ﷺ used to recite along with Jibril (AS), and also to ask, while the recitation was going on, about its difficult points and its meanings, so great was his eagerness for knowledge. On this reading he was told to leave both. Following the recitation answers the first, and then upon Us is its clarification answers the second. Az-Zamakhshari puts it with an as though: as though he hurried over memorising and over asking the meaning alike, as is seen in some who are eager to learn.",
+            "bn": "রাযী এখানে আরও একটি বিষয়ের জবাব খুঁজে পান। আয়াতের ভাষা থেকে তিনি এই সিদ্ধান্তে আসেন যে নবী ﷺ জিবরীল (আঃ)-এর সঙ্গে সঙ্গে পড়তেন, আবার পড়া চলতে চলতেই কঠিন জায়গা আর অর্থ নিয়ে প্রশ্নও করতেন। ইলমের প্রতি তাঁর আগ্রহ এতটাই প্রবল ছিল। এ ব্যাখ্যায় তাঁকে দুটোই ছাড়তে বলা হলো। প্রথমটির জবাব পাঠের অনুসরণ করা, দ্বিতীয়টির জবাব 'তারপর তা স্পষ্ট করার দায়িত্বও আমারই'। যামাখশারী কথাটা বলেন 'যেন' দিয়ে: যেন তিনি মুখস্থ করা আর অর্থ জিজ্ঞেস করা, দুটোতেই তাড়া করতেন, যেমন ইলমের জন্য ব্যাকুল কারও কারও মধ্যে দেখা যায়।"
+          },
+          {
+            "en": "Both men draw this from the wording of the passage. The narration of Ibn 'Abbas (RA), in the versions read here, speaks of moving lips and tongue and says nothing of questions, so it stays a reading and not a report. Ar-Razi puts the questions down to eagerness for knowledge, and this article sees no fault in them. What the verse gives him is rest: he need not catch the meaning while he is still catching the words. As-Sa'di draws a manner for students from the same point, which the reflections on 20:114 and 75:18 set out.",
+            "bn": "দুজনেই কথাটা নিয়েছেন আয়াতের ভাষা থেকে। ইবন আব্বাস (রাঃ)-এর বর্ণনার যে ভাষ্যগুলো এখানে পড়া হয়েছে, তাতে ঠোঁট আর জিভ নাড়ানোর কথা আছে, প্রশ্নের কথা নেই। তাই এটি একটি ব্যাখ্যা, কোনো বর্ণনা নয়। রাযী প্রশ্নগুলোর পেছনে দেখেন ইলমের প্রতি আগ্রহ, আর এ লেখাও এতে কোনো দোষ দেখে না। আয়াত তাঁকে দেয় স্বস্তি: শব্দ ধরতে ধরতেই অর্থও ধরে ফেলতে হবে, এমন নয়। একই জায়গা থেকে সা'দী ছাত্রদের জন্য একটি আদব বের করেন, তা আছে ২০:১১৪ ও ৭৫:১৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Much 'Then' Can Carry",
+          "bn": "'তারপর' কতটা ভার বইতে পারে"
+        },
+        "p": [
+          {
+            "en": "The word then started a debate among scholars of legal theory. Can words be given first and their clarification come later? Ar-Razi reports that those who said yes argued from this verse. A scholar he cites objected. Read that way, the verse would make the delay compulsory, which they do not hold themselves; or it means only the fuller detail, while some first sign of what is meant comes with the words. Ar-Razi answers both points. The verse does not make lateness compulsory, he says; it puts off the time when clarifying is due, until it is needed. And the wording covers every kind of clarifying, brief or full.",
+            "bn": "'তারপর' শব্দটি উসূলে ফিকহের আলিমদের মধ্যে একটি বিতর্ক তুলেছে। কথা কি আগে আসতে পারে, আর তার ব্যাখ্যা পরে? রাযী জানান, যাঁরা হ্যাঁ বলেছেন, তাঁরা এ আয়াতকে দলিল করেছেন। তাঁর উদ্ধৃত এক আলিম আপত্তি তুলেছেন। এভাবে পড়লে তো দেরি করাটাই বাধ্যতামূলক হয়ে যায়, অথচ যাঁরা এ দলিল দেন, তাঁরা নিজেরাও সে কথা বলেন না। অথবা এখানে কেবল বিস্তারিত ব্যাখ্যার কথা, কী বোঝানো হচ্ছে তার প্রথম ইশারাটা আসে মূল কথার সঙ্গেই। রাযী দুটি আপত্তিরই জবাব দেন। তাঁর মতে আয়াত দেরি করাকে বাধ্যতামূলক করে না। ব্যাখ্যা কখন জরুরি হয়, সেই সময়টাকে পরে রাখে, আর সে সময় হলো যখন তার প্রয়োজন পড়ে। আর শব্দটি সব রকম ব্যাখ্যাকেই ধরে, সংক্ষিপ্ত হোক বা বিস্তারিত।"
+          },
+          {
+            "en": "Ibn 'Ashur finds the argument weak. In his view this then marks a step up in rank, not a gap in time: We gather it and you recite it, and above that, you make it clear to people with your tongue. Al-Biqa'i keeps both thoughts. He says the verse shows that clarification may come after the words themselves, up to the time of need, and he also hears in the word a sign of how great this clarifying is, greater than description can reach. The dispute belongs to the scholars, and it is left open here.",
+            "bn": "ইবন আশূরের কাছে এ দলিল দুর্বল। তাঁর মতে এই 'তারপর' সময়ের ফাঁক বোঝায় না, বোঝায় মর্যাদায় এক ধাপ উপরে ওঠা: আমি তা জমা করব, আপনি তা পড়বেন, আর তারও উপরে, আপনি নিজের মুখে মানুষের কাছে তা স্পষ্ট করবেন। বিকাঈ দুটো কথাই রাখেন। তাঁর মতে আয়াতটি দেখায়, ব্যাখ্যা মূল কথার পরেও আসতে পারে, প্রয়োজনের সময় পর্যন্ত। আবার শব্দটিতে তিনি এ বায়ানের বিশালতার ইশারাও পান, যার বর্ণনা ভাষায় কুলায় না। বিতর্কটা আলিমদের, এখানে তা খোলাই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Handed On to Everyone Else",
+          "bn": "তাঁর কাছ থেকে সবার কাছে"
+        },
+        "p": [
+          {
+            "en": "Did the clarity stop with him? Ibn 'Atiyya reports that many interpreters took the verse to mean: that you, the Prophet ﷺ, make it clear. As-Sa'di finds the same in it: just as he made plain to his community the words of the revelation, he made plain to them its meanings. Al-Biqa'i follows it further, to the Prophet ﷺ himself, then to others by his tongue, and by the tongues of the scholars of his community. What his explaining covered, in speech and in example, is told in the reflection on 16:44.",
+            "bn": "স্পষ্টতা কি তাঁর কাছে এসেই থেমে গেল? ইবন আতিয়্যা জানান, অনেক ব্যাখ্যাকার আয়াতটির অর্থ করেছেন: আপনি, অর্থাৎ নবী ﷺ, তা স্পষ্ট করে দেবেন। সা'দীও এতে একই কথা পান: তিনি উম্মতের কাছে যেমন ওহীর শব্দ স্পষ্ট করেছেন, তেমনি স্পষ্ট করেছেন এর অর্থ। বিকাঈ আরও এগিয়ে যান। বায়ান প্রথমে নবী ﷺ-এর নিজের জন্য, তারপর অন্যদের জন্য তাঁর মুখে, আর তাঁর উম্মতের আলিমদের মুখে। কথায় আর কাজে তাঁর ব্যাখ্যা কতদূর ছড়িয়ে ছিল, তা আছে ১৬:৪৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "It matters who was given this promise. Ma'arif al-Qur'an says that the meaning of every single word would be made plain to the Prophet ﷺ, and that he need not be anxious about it. That was said to him, about revelation as it came to him. No later reader can claim that his own first idea of a verse has the same guarantee behind it. What reaches the rest of us is the fruit of the promise: an explanation already given, carried down by people who learned it. We come to it as students.",
+            "bn": "প্রতিশ্রুতিটা কাকে দেওয়া হয়েছিল, তা মনে রাখা দরকার। মাআরিফুল কুরআন বলে, প্রতিটি শব্দের অর্থ নবী ﷺ-এর কাছে স্পষ্ট করে দেওয়া হবে, এ নিয়ে তাঁর চিন্তা করতে হবে না। কথাটা তাঁকেই বলা, তাঁর কাছে আসা ওহী নিয়ে। পরের যুগের কোনো পাঠক দাবি করতে পারেন না যে কোনো আয়াত নিয়ে তাঁর প্রথম ধারণাটার পেছনেও একই জামিন আছে। আমাদের কাছে পৌঁছায় সেই প্রতিশ্রুতির ফল: আগেই দেওয়া এক ব্যাখ্যা, যা শিখে নেওয়া মানুষেরা বয়ে এনেছেন। আমরা তার কাছে যাই ছাত্র হয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Verse Stays Closed",
+          "bn": "যে আয়াত এখনো খোলেনি"
+        },
+        "p": [
+          {
+            "en": "Every reader has verses like that, and it is no mark against anyone. The passage suggests an order for meeting them, though the order was first given to someone far above us. Receive the words. Recite them properly. Then look for the meaning, without panic that it did not come at once. If the verse allows or forbids something, you could begin there, because that part is waiting to be lived. Then ask someone who has studied, or open a commentary you can trust, and be willing to hear that the scholars themselves saw it in more than one way.",
+            "bn": "এমন আয়াত সব পাঠকেরই আছে, এতে কারও কোনো দোষ নেই। এ অংশটি তাদের কাছে যাওয়ার একটা ক্রম দেখায়, যদিও ক্রমটি প্রথম দেওয়া হয়েছিল আমাদের চেয়ে বহু উঁচু একজনকে। আগে শব্দগুলো গ্রহণ করুন। ঠিকমতো পড়ুন। তারপর অর্থ খুঁজুন, সঙ্গে সঙ্গে ধরা দিল না বলে ঘাবড়াবেন না। আয়াতটি যদি কিছু হালাল বা হারাম করে, তাহলে সেখান থেকে শুরু করতে পারেন, কারণ এটুকু তো আমলের অপেক্ষায় আছে। এরপর যিনি পড়াশোনা করেছেন তাঁকে জিজ্ঞেস করুন, অথবা ভরসা করা যায় এমন একটি তাফসীর খুলুন। আলিমরাও যে একে একাধিকভাবে দেখেছেন, তা শুনতে তৈরি থাকুন।"
+          },
+          {
+            "en": "So choose one verse this week that you have recited many times and never understood. Write it down. What would change in your prayer if you knew what you were saying there? Whom could you ask before Friday? And when the meaning does open, even a little, stay with it for a moment before you tell anyone. The verse does not say that the clever will work it out. It says upon Us. Understanding, when it comes, is one more thing to thank Him for.",
+            "bn": "তাহলে এ সপ্তাহে এমন একটি আয়াত বেছে নিন, যা বহুবার পড়েছেন অথচ কখনো বোঝেননি। লিখে রাখুন। সেখানে কী বলছেন তা জানা থাকলে আপনার নামাযে কী বদলে যেত? জুমার আগে কাকে জিজ্ঞেস করা যায়? আর অর্থটা যখন খুলবে, একটুখানি হলেও, কাউকে বলার আগে তার সঙ্গে কিছুক্ষণ থাকুন। আয়াত বলেনি, বুদ্ধিমানেরা এটা বের করে ফেলবে। বলেছে, দায়িত্ব আমার। বুঝতে পারা যখন আসে, তা-ও তাঁর শুকরিয়া করার আরেকটি কারণ।"
+          }
+        ]
+      }
+    ]
+  },
   "75:20": {
     "sections": [
       {
