@@ -80459,6 +80459,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a truth makes your face close, let it open again and listen. Turning back is possible today, and the verse speaks of a Day when a face only shows what it has become.",
     "lessonBn": "সত্য কথায় মুখ কঠিন হয়ে গেলে আবার নরম হোন, কথাটা শুনুন। ফিরে আসার সুযোগ আজ আছে। আয়াত বলছে এমন এক দিনের কথা, যেদিন মুখ শুধু দেখাবে সে কী হয়ে গেছে।"
+  },
+  "7:198": {
+    "reflectionEn": "A call toward guidance goes out and is not heard. A face is turned toward the Prophet ﷺ, eyes open, and it does not see him. Some understand this of the carved idols, whose eyes were shaped to look alive. Others understand it of people who stood before him, looked, and took nothing away. Either way the verse pulls apart two things I usually treat as one: looking and seeing. I can face a page of the Qur'an and not meet a single word. I can face someone I love and miss that they are hurting. This is not about eyesight, nor is the verse mine to hang on anyone else. It asks me: of all that was in front of me today, what did I really see?",
+    "reflectionBn": "হেদায়েতের দিকে একটা ডাক গেল, কেউ শুনল না। নবী ﷺ-এর দিকে মুখ ফেরানো, চোখ খোলা, অথচ তাঁকে দেখা হলো না। কেউ কেউ বলেন, এ কথা খোদাই করা মূর্তি নিয়ে, যাদের চোখ এমনভাবে গড়া যে জীবন্ত মনে হয়। অন্যরা বলেন, এ কথা সেই মানুষদের নিয়ে, যারা তাঁর সামনে দাঁড়িয়ে তাকিয়েছিল, কিন্তু কিছুই নিয়ে ফেরেনি। যেভাবেই বুঝি, আয়াতটি দুটো জিনিস আলাদা করে দেয়, যা আমি সাধারণত এক ভাবি: তাকানো আর দেখা। কুরআনের পাতার দিকে তাকিয়ে থেকেও একটি শব্দের সঙ্গে আমার দেখা না-ও হতে পারে। প্রিয় মানুষের মুখোমুখি বসেও তার কষ্টটা চোখ এড়িয়ে যেতে পারে। কথাটা চোখের জ্যোতি নিয়ে নয়, আর এ আয়াত অন্য কারও গায়ে সেঁটে দেওয়ার জন্যও নয়। প্রশ্নটা আমাকেই: আজ যা কিছু আমার সামনে ছিল, তার কতটুকু আমি সত্যিই দেখেছি?",
+    "pointsEn": [
+      "When I last read the Qur'an, which verse did I actually meet, and how many did my eyes only pass over?",
+      "Who has been sitting in front of me this week, trying to tell me something I looked at but did not see?",
+      "When someone calls me to what is right, do the words get past my ears, or do I only wait politely for them to end?",
+      "What in my life looks alive and powerful at first glance, and what would a second, slower look show me about it?",
+      "Have I decided that another person cannot see, when what is in their heart is known only to Allah?"
+    ],
+    "pointsBn": [
+      "শেষবার কুরআন পড়ার সময় কোন আয়াতটির সঙ্গে সত্যিই আমার দেখা হয়েছিল, আর কতগুলোর উপর দিয়ে শুধু চোখ চলে গেছে?",
+      "এ সপ্তাহে কে আমার সামনে বসে কিছু বলতে চেয়েছে, আর আমি তাকিয়ে থেকেও তা দেখিনি?",
+      "কেউ আমাকে ভালোর দিকে ডাকলে কথাগুলো কি কান পেরিয়ে ভেতরে যায়, নাকি আমি ভদ্রতা করে শুধু শেষ হওয়ার অপেক্ষা করি?",
+      "আমার জীবনে কোন জিনিস প্রথম দেখায় জীবন্ত আর ক্ষমতাবান মনে হয়? একটু থেমে আবার তাকালে তার আসল চেহারা কী দেখব?",
+      "কারও মনের খবর তো কেবল আল্লাহ জানেন। তবু আমি কি কারও ব্যাপারে ধরে নিয়েছি যে সে দেখতে পায় না?"
+    ],
+    "lessonEn": "Eyes can be open and still see nothing; when you are called to guidance, or stand before someone who needs you, look again until you truly see, and ask Allah for that sight.",
+    "lessonBn": "চোখ খোলা থাকলেই দেখা হয় না। হেদায়েতের ডাক এলে, কিংবা আপনাকে দরকার এমন কারও সামনে দাঁড়ালে, আবার তাকান, যতক্ষণ না সত্যিই দেখতে পান। আর সেই দৃষ্টি আল্লাহর কাছে চেয়ে নিন।"
   }
 };
 

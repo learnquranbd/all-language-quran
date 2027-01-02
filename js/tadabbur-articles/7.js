@@ -21975,6 +21975,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:198": {
+    "sections": [
+      {
+        "h": {
+          "en": "Ears First, Then Eyes",
+          "bn": "আগে কান, তারপর চোখ"
+        },
+        "p": [
+          {
+            "en": "Wa in tad'uhum ila l-huda la yasma'u: and if you call them to guidance, they do not hear. Wa tarahum yanzuruna ilayka wa hum la yubsirun: and you see them looking at you, while they do not see. The verse has twelve Arabic words and two scenes. In the first a voice goes out and is not heard. In the second a face is turned toward the Prophet ﷺ with its eyes open, and it does not see. The verse closes the passage that began at 7:191.",
+            "bn": "ওয়া ইন তাদউহুম ইলাল হুদা লা ইয়াসমাঊ: তোমরা তাদের হেদায়েতের দিকে ডাকলে তারা শোনে না। ওয়া তারাহুম ইয়ানযুরূনা ইলাইকা ওয়া হুম লা ইউবসিরূন: আপনি দেখেন, তারা আপনার দিকে তাকিয়ে আছে, অথচ তারা দেখে না। আয়াতে আরবি শব্দ বারোটি, দৃশ্য দুটি। প্রথম দৃশ্যে একটা ডাক যায়, কিন্তু কেউ শোনে না। দ্বিতীয় দৃশ্যে নবী ﷺ-এর দিকে মুখ ফেরানো, চোখ খোলা, অথচ দেখা নেই। ৭:১৯১ থেকে যে আলোচনা শুরু হয়েছিল, এ আয়াতে এসে তা শেষ হয়।"
+          },
+          {
+            "en": "It opens with the same words as 7:193, which says of that call that they do not follow; the reflection there asks how something that cannot be led could lead. Who they are here, the idols or the idolaters, is disputed, and both views follow below. If the idols are meant, the verse also answers two questions of 7:195: have they eyes to see with, have they ears to hear with? That link is this reflection's own observation. None of the commentaries read here attaches a narration of the Prophet ﷺ to the verse.",
+            "bn": "শুরুটা হুবহু ৭:১৯৩ আয়াতের মতো। সেখানে ওই ডাকের ফল বলা হয়েছে, তারা অনুসরণ করে না। যে নিজে পথ পায় না সে পথ দেখাবে কী করে, সে কথা ওই আয়াতের আলোচনায় আছে। এখানে 'তারা' বলতে মূর্তি, নাকি মূর্তিপূজারি, তা নিয়ে মতভেদ আছে। দুটি মতই নিচে আসছে। মূর্তি উদ্দেশ্য হলে ৭:১৯৫ আয়াতের দুটি প্রশ্নের উত্তরও এখানে মেলে: তাদের কি চোখ আছে যা দিয়ে দেখে, কান আছে যা দিয়ে শোনে? এ যোগসূত্র এই আলোচনার নিজের পর্যবেক্ষণ। এখানে দেখা কোনো তাফসীরই আয়াতটির সঙ্গে নবী ﷺ-এর কোনো হাদীস জোড়েনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Many Listeners to One",
+          "bn": "অনেক শ্রোতা থেকে একজন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari notices a change inside the verse. Tad'u, you call, is plural; tara, you see, is singular. The first half, as he reads it, is something the Prophet ﷺ is told to say to the idol-worshippers: if you call your gods to guidance, which he explains as keeping straight toward what is sound, they will not hear your call. The second half is Allah speaking to His Prophet ﷺ: you, Muhammad, see their gods looking at you while they do not see.",
+            "bn": "আয়াতের ভেতরে একটা বদল তাবারীর চোখে পড়ে। তাদঊ, তোমরা ডাকো, বহুবচন। আর তারা, আপনি দেখেন, একবচন। তাঁর ব্যাখ্যায় প্রথম অংশটি নবী ﷺ-কে বলতে বলা হয়েছে মূর্তিপূজারিদের উদ্দেশে: তোমরা তোমাদের উপাস্যদের হেদায়েতের দিকে ডাকলে তারা তোমাদের ডাক শুনবে না। হেদায়েত মানে তিনি করেন সঠিকের দিকে সোজা হয়ে চলা। দ্বিতীয় অংশে আল্লাহ কথা বলছেন তাঁর নবী ﷺ-এর সঙ্গে: হে মুহাম্মাদ, আপনি দেখছেন ওদের উপাস্যরা আপনার দিকে তাকিয়ে আছে, অথচ তারা দেখে না।"
+          },
+          {
+            "en": "That, he says, is why the verb is singular. Had the Prophet ﷺ been told to say this part to the idol-worshippers as well, the wording would have been plural: and you all see them looking at you all. Al-Muyassar divides the verse in the same way, the first half to the polytheists and the second to the Messenger ﷺ, and al-Baghawi too supplies O Muhammad after you see. So read, words meant for a crowd turn midway to the Prophet ﷺ alone.",
+            "bn": "তাবারী বলেন, ক্রিয়াটি একবচন হওয়ার কারণ এটাই। এ অংশও যদি মূর্তিপূজারিদের বলার নির্দেশ হতো, তাহলে কথাটা বহুবচনে আসত: তোমরা দেখো, তারা তোমাদের দিকে তাকিয়ে আছে। মুয়াসসারও আয়াতকে এভাবেই ভাগ করে, প্রথম অংশ মুশরিকদের প্রতি, দ্বিতীয় অংশ রাসূল ﷺ-এর প্রতি। বাগাভীও 'আপনি দেখেন' কথাটির পরে জুড়ে দেন 'হে মুহাম্মাদ'। এভাবে পড়লে অনেকের উদ্দেশে বলা কথা মাঝপথে মোড় নিয়ে আসে একা নবী ﷺ-এর দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Mountain Looks",
+          "bn": "পাহাড় যখন তাকায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then raises the question the verse leaves with a careful reader: can one thing look at another and not see it? His answer comes from everyday Arabic. When a thing faces another or stands level with it, the Arabs say that it looks at it. So-and-so's house looks at my house, they say, when it stands opposite. He passes on a piece of road advice as well: when you come to such and such a place and the mountain looks at you, go right or left.",
+            "bn": "এরপর তাবারী সেই প্রশ্নটা তোলেন, যা মনোযোগী পাঠকের মনে আসবেই: কোনো কিছু কি আরেকটার দিকে তাকাতে পারে, অথচ তাকে না দেখে? উত্তর তিনি খোঁজেন আরবদের রোজকার কথায়। একটা জিনিস আরেকটার মুখোমুখি বা বরাবর থাকলে আরবরা বলে, সেটা ওটার দিকে তাকিয়ে আছে। অমুকের বাড়ি আমার বাড়ির দিকে তাকায়, মানে বাড়ি দুটো মুখোমুখি। পথ চেনানোর একটা কথাও তিনি আনেন: অমুক জায়গায় পৌঁছে পাহাড় যখন তোমার দিকে তাকাবে, তখন ডানে বা বাঁয়ে মোড় নিয়ো।"
+          },
+          {
+            "en": "From al-Kisa'i, by way of Abu 'Ubayd, he reports a shorter saying: the wall looks at you, when it is near you and you can see it. He adds a line of poetry in which a tribe's country looks with an eye: its plants and grass stand facing. So the meaning, he concludes, is that the idols face the Prophet ﷺ and do not see him, because they have no sight. Al-Baghawi agrees about the word: real looking is not meant, only facing, as when Arabs say my house looks at yours.",
+            "bn": "আবু উবাইদের সূত্রে কিসাঈর আরও ছোট একটি কথা তিনি আনেন: দেয়াল তোমার দিকে তাকায়, যখন দেয়ালটা তোমার কাছে আর তুমি তা দেখতে পাও। কবিতার একটি চরণও আনেন, যেখানে এক গোত্রের জনপদ চোখ মেলে তাকায়। তাবারী বোঝান, এর অর্থ সেখানকার গাছপালা আর ঘাস মুখোমুখি হয়ে আছে। তাঁর সিদ্ধান্ত: মূর্তিগুলো নবী ﷺ-এর মুখোমুখি, কিন্তু তাঁকে দেখে না, কারণ তাদের দৃষ্টিই নেই। শব্দটি নিয়ে বাগাভীও একমত। সত্যিকারের তাকানো নয়, উদ্দেশ্য শুধু মুখোমুখি থাকা, যেমন আরবরা বলে, আমার বাড়ি তোমার বাড়ির দিকে তাকায়।"
+          },
+          {
+            "en": "Al-Baghawi also passes on a second explanation, under it is said: you see them as if they were looking at you. He compares 22:2, you see the people drunk, which means as if they were drunk. This reflection adds that 22:2 goes straight on to say that they are not drunk, as this verse goes on to say that they do not see. Each gives first how the scene appears, and then what is really there.",
+            "bn": "'বলা হয়েছে' বলে বাগাভী আরেকটি ব্যাখ্যাও আনেন: আপনার মনে হবে, তারা যেন আপনার দিকে তাকিয়ে আছে। তুলনা হিসেবে তিনি আনেন ২২:২ আয়াত, আপনি মানুষকে দেখবেন মাতাল, মানে যেন মাতাল। এই আলোচনা এটুকু যোগ করে: ২২:২ আয়াত পরক্ষণেই বলে, তারা মাতাল নয়। এ আয়াতও পরক্ষণেই বলে, তারা দেখে না। দুই জায়গাতেই আগে বলা হয় দৃশ্যটা কেমন দেখায়, আর তার পরের কথাটা জানিয়ে দেয় ভেতরে আসলে কী আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carved So They Seem Alive",
+          "bn": "এমন গড়ন, যেন প্রাণ আছে"
+        },
+        "p": [
+          {
+            "en": "How does a carved thing come to look? Ibn Kathir says the idols face you with fashioned eyes, as though they were gazing, while they are lifeless matter. Al-Qurtubi describes looking as opening the eyes toward what is looked at, so that you see them like people who are looking at you. He then records, under the words it is said and with no name, that they had eyes made of jewels, and that this is why the verse says you see them looking.",
+            "bn": "খোদাই করা জিনিস তাকায় কীভাবে? ইবন কাসীর বলেন, মূর্তিগুলো আপনার মুখোমুখি হয় বানানো চোখ নিয়ে, যেন তাকিয়ে আছে, অথচ তারা জড়বস্তু। কুরতুবীর কাছে তাকানো মানে যা দেখা হচ্ছে তার দিকে চোখ মেলে রাখা। তাই আপনি তাদের দেখেন এমন, যেন কেউ আপনার দিকে তাকিয়ে আছে। এরপর কারও নাম না নিয়ে 'বলা হয়েছে' বলে তিনি জানান, তাদের চোখ ছিল মণি-রত্ন দিয়ে গড়া, আর সে জন্যই আয়াত বলেছে, আপনি দেখেন তারা তাকিয়ে আছে।"
+          },
+          {
+            "en": "On this view the pronoun follows the same appearance. The verse says tarahum, you see them, with the form used for persons, and not taraha, the form for things. At-Tabari explains that they were images shaped like the children of Adam (AS). Ibn Kathir says they were treated as beings with reason because they had been given a human shape. Al-Qurtubi makes the point about the verb: its plural is the one used for those who reason, though these are lifeless and do not see.",
+            "bn": "এ মতে সর্বনামটিও এই চেহারা ধরেই এসেছে। আয়াতে আছে তারাহুম, আপনি তাদের দেখেন, যে রূপ মানুষের বেলায় চলে। জিনিসের বেলায় যে রূপ চলে, সেই তারাহা বলা হয়নি। তাবারী কারণ দেখান, এগুলো ছিল আদম (আঃ)-এর সন্তানদের আদলে গড়া মূর্তি। ইবন কাসীর বলেন, মানুষের আকৃতি দেওয়া হয়েছিল বলে তাদের কথা বলা হয়েছে বোধসম্পন্ন কারও মতো করে। কুরতুবী একই কথা বলেন ক্রিয়াটি নিয়ে: এর বহুবচন রূপ বোধসম্পন্নদের জন্য, যদিও এরা জড়, দেখে না।"
+          },
+          {
+            "en": "As-Sa'di turns to the onlooker. The idols were given the forms of living creatures, human or other, he says, with eyes and limbs, so whoever sees them says, these are alive. Whoever looks with care knows that they are lifeless and do not move. Then he asks by what reasoning they were taken as gods beside Allah, and for what benefit people stayed devoted to them.",
+            "bn": "সা'দী চোখ ফেরান দর্শকের দিকে। তিনি বলেন, মূর্তিগুলো গড়া হয়েছিল মানুষ বা অন্য প্রাণীর আদলে, চোখ আর অঙ্গপ্রত্যঙ্গ দিয়ে। তাই দেখামাত্র মনে হয়, এ তো জীবন্ত। কিন্তু মন দিয়ে তাকালে বোঝা যায়, এতে প্রাণ নেই, নড়াচড়াও নেই। এরপর তাঁর প্রশ্ন: কোন বিবেচনায় এদের আল্লাহর সঙ্গে উপাস্য বানানো হলো, আর কোন লাভের আশায় মানুষ এদের কাছে নিবিষ্ট হয়ে রইল?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or People Who Stared",
+          "bn": "নাকি মানুষই তাকিয়ে ছিল"
+        },
+        "p": [
+          {
+            "en": "Another reading says that those who look are people. At-Tabari reports from as-Suddi, on the verse as a whole: these are the polytheists. From Mujahid he reports only a few words on the looking, about the call to guidance. At-Tabari understands Mujahid to mean, you see the polytheists looking at you while they do not see. About as-Suddi he is less sure. It is possible, he says, that as-Suddi meant only the first half, the call to guidance that is not heard.",
+            "bn": "আরেকটি মত বলে, যারা তাকিয়ে আছে তারা মানুষ। গোটা আয়াত নিয়ে সুদ্দীর কথা তাবারী বর্ণনা করেন: এরা মুশরিকরা। তাকিয়ে থাকার অংশ নিয়ে মুজাহিদ থেকে তিনি আনেন অল্প কয়টি শব্দ, হেদায়েতের দিকে ডাকা নিয়ে। তাবারী মুজাহিদের কথার অর্থ বোঝেন এভাবে: আপনি দেখেন, মুশরিকরা আপনার দিকে তাকিয়ে আছে, অথচ তারা দেখে না। সুদ্দীর ব্যাপারে তিনি ততটা নিশ্চিত নন। তাঁর মতে, হতে পারে সুদ্দী শুধু প্রথম অংশটুকুই বুঝিয়েছেন, হেদায়েতের যে ডাক শোনা হয় না।"
+          },
+          {
+            "en": "Al-Baghawi gives this reading its fullest wording, from al-Hasan: if you call the polytheists to guidance they do not hear, and do not understand it with their hearts; you see them looking at you with their eyes, and they do not see with their hearts. Al-Qurtubi has it under it is said, with a reason: they are described as not seeing because they drew no benefit from their sight. Here the looking is real and the eyes are sound. What is missing lies further in. The reflection on 7:179 takes up such eyes.",
+            "bn": "এ মতের সবচেয়ে পূর্ণ ভাষ্য বাগাভী আনেন হাসান থেকে: মুশরিকদের হেদায়েতের দিকে ডাকলে তারা শোনে না, অন্তর দিয়ে তা বোঝেও না। আপনি দেখেন, তারা চোখ দিয়ে আপনার দিকে তাকিয়ে আছে, কিন্তু অন্তর দিয়ে দেখে না। কুরতুবী মতটি আনেন 'বলা হয়েছে' বলে, সঙ্গে কারণও দেন: নিজেদের দৃষ্টি থেকে তারা কোনো উপকার নেয়নি, তাই বলা হয়েছে তারা দেখে না। এ মতে তাকানোটা সত্যি, চোখও ভালো। যা নেই, তা আরও ভেতরের জিনিস। এমন চোখের কথা আছে ৭:১৭৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How They Weigh the Two",
+          "bn": "কোন মত কতটা ভারী"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not dismiss the second reading. It is a possible way to take the words, he says, but the speech is in the middle of a report about the gods, so it fits them better. Ibn Kathir has a note too. In the Arabic text read here it stands at the end of his comment on 7:197; it is taken as speaking of 7:198 because at-Tabari gives as-Suddi, Mujahid and his own choice here. As-Suddi, it says, held that the polytheists are meant, and something similar is related from Mujahid. It calls the first view, the idols, worthier, and adds that at-Tabari chose it and Qatada held it.",
+            "bn": "দ্বিতীয় মতটি তাবারী উড়িয়ে দেন না। তিনি বলেন, কথাটা এভাবেও নেওয়া যায়। তবে আগে-পরে সব কথাই উপাস্যদের নিয়ে, তাই তাদের বর্ণনা হিসেবেই এটি বেশি মানায়। এ নিয়ে ইবন কাসীরেরও একটি মন্তব্য আছে। এখানে দেখা আরবি পাঠে সেটি আছে ৭:১৯৭ আয়াতের আলোচনার শেষে। তবু কথাটি ৭:১৯৮ নিয়েই ধরা হলো, কারণ সুদ্দী ও মুজাহিদের কথা আর নিজের পছন্দ তাবারী জানিয়েছেন এ আয়াতেই। মন্তব্যটি বলে, সুদ্দীর মতে উদ্দেশ্য মুশরিকরা, মুজাহিদ থেকেও কাছাকাছি কথা বর্ণিত হয়েছে। ইবন কাসীর সেখানে প্রথম মতটিকে, মানে মূর্তির মতটিকে, বেশি উপযুক্ত বলেছেন। সঙ্গে জানিয়েছেন, তাবারী এটিই বেছে নিয়েছেন, আর কাতাদাও এ কথা বলেছেন।"
+          },
+          {
+            "en": "Al-Baghawi writes, this is what most commentators say, right after the as-if explanation and before al-Hasan. He may mean that explanation alone or all he has said of the idols; the wording does not settle it. As-Sa'di puts the people second, under it is said, and al-Muyassar mentions the idols alone. Both readings have early names behind them, and this reflection takes no position between them. The readings meet in the verse's own last words. Whoever they are, a face was turned toward the Prophet ﷺ with eyes in it, and it did not see him.",
+            "bn": "বাগাভী লেখেন, বেশির ভাগ তাফসীরকারের কথা এটাই। বাক্যটি আছে 'যেন তাকিয়ে আছে' ব্যাখ্যার ঠিক পরে, হাসানের মতের আগে। তিনি শুধু ওই ব্যাখ্যাটির কথা বলছেন, নাকি মূর্তি নিয়ে বলা তাঁর সব কথার, শব্দ থেকে তা নিশ্চিত হওয়া যায় না। সা'দী মানুষের মতটি রাখেন দ্বিতীয় স্থানে, 'বলা হয়েছে' বলে। মুয়াসসার শুধু মূর্তির কথাই বলে। দুই মতের পেছনেই প্রথম যুগের নাম আছে। এ আলোচনা কোনো পক্ষ নিচ্ছে না। দুই মত এসে মেলে আয়াতের শেষ কথাটিতে। তারা যারাই হোক, নবী ﷺ-এর দিকে একটা মুখ ফেরানো ছিল, তাতে চোখও ছিল, কিন্তু সে তাঁকে দেখেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Stood Before Them",
+          "bn": "যা তাদের সামনেই ছিল"
+        },
+        "p": [
+          {
+            "en": "If people are meant, as-Sa'di says what they missed. You would suppose, he writes, addressing the Messenger of Allah ﷺ, that they look at you with a look that weighs and learns, the kind by which a truthful man is told from a liar. But they do not see your reality, nor what people of discernment find in you of beauty, perfection and truthfulness. On this reading the evidence stood in front of them, in a living person, and the look ended at the surface.",
+            "bn": "উদ্দেশ্য যদি মানুষ হয়, তবে তারা কী হারাল, সা'দী তা বলে দেন। রাসূলুল্লাহ ﷺ-কে উদ্দেশ করে তিনি লেখেন, আপনার মনে হবে তারা আপনার দিকে তাকাচ্ছে শিক্ষা নেওয়ার চোখে, যে চোখে সত্যবাদী আর মিথ্যাবাদীর তফাত ধরা পড়ে। অথচ তারা আপনার আসল পরিচয় দেখে না। অন্তর্দৃষ্টির মানুষেরা আপনার মধ্যে যে সৌন্দর্য, পূর্ণতা আর সত্যবাদিতা খুঁজে পান, তা-ও দেখে না। এ মতে প্রমাণ একজন জীবন্ত মানুষের মধ্যে তাদের সামনেই দাঁড়িয়ে ছিল, কিন্তু তাদের চোখ আটকে গেল বাইরেটুকুতেই।"
+          },
+          {
+            "en": "One man's look went further. 'Abdullah ibn Salam (RA), in a narration at-Tirmidhi records and grades sahih (2485), went out among the people to see the Prophet ﷺ when he arrived in Madinah, and knew once he saw his face that he was no liar. The narration is not attached to this verse. It is set here only as an example beside as-Sa'di's words, and its wording is in the reflection on 10:17.",
+            "bn": "একজনের দৃষ্টি আরও দূর গিয়েছিল। আবদুল্লাহ ইবন সালাম (রাঃ)-এর একটি বর্ণনা তিরমিযী এনেছেন (২৪৮৫) এবং সহীহ বলেছেন। নবী ﷺ মদীনায় পৌঁছালে তিনিও লোকজনের সঙ্গে তাঁকে দেখতে যান, আর চেহারা দেখেই বুঝে ফেলেন, ইনি মিথ্যাবাদী নন। বর্ণনাটি এ আয়াতের সঙ্গে যুক্ত নয়। সা'দীর কথার পাশে এটি রাখা হলো কেবল উদাহরণ হিসেবে। এর পুরো ভাষ্য আছে ১০:১৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Verdict on Another's Eyes",
+          "bn": "অন্যের চোখের বিচার নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the idols of those the Prophet ﷺ was addressing or, on the other reading, those polytheists themselves. It licenses nothing against any living person or community. It is no ground for mocking anyone's faith or harming what they hold sacred, and 6:108 forbids insulting those others call upon besides Allah. Nor is it about eyesight: blindness or weak sight is no fault in anyone. No reader may look at an unmoved listener and announce that he cannot see. On the second reading Allah told His Prophet ﷺ what lay behind those eyes, and no one today is given such news about his neighbour.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলছে সেই মূর্তিগুলোর কথা, নবী ﷺ যাদের সঙ্গে কথা বলছিলেন তারা যেগুলোর পূজা করত। অথবা, অন্য মতে, সেই মুশরিকদেরই কথা। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। কারও বিশ্বাস নিয়ে ঠাট্টা করার, কিংবা কারও কাছে পবিত্র কোনো কিছুর ক্ষতি করার সুযোগও এতে নেই। অন্যরা আল্লাহকে ছাড়া যাদের ডাকে, তাদের গালি দিতে নিষেধ করেছে ৬:১০৮ আয়াত। কথাটা চোখের জ্যোতি নিয়েও নয়: দৃষ্টিহীন হওয়া বা চোখে কম দেখা কারও দোষ নয়। কোনো শ্রোতাকে নির্বিকার দেখে পাঠক বলে দিতে পারে না, এ লোক দেখতে পায় না। দ্বিতীয় মতে ওই চোখগুলোর পেছনে কী ছিল, তা নবী ﷺ-কে জানিয়েছেন আল্লাহ। প্রতিবেশীর ব্যাপারে আজ কারও কাছে তেমন খবর আসে না।"
+          },
+          {
+            "en": "As-Sa'di also finds reassurance here. Once this is known, he says, it is known too that if the polytheists and the gods they worshipped all gathered to plot against someone whom the Maker of the heavens and the earth has taken into His care, they could not do him an atom's weight of harm. He puts it down to their complete weakness, Allah's complete power, and the strength of whoever shelters with Him and relies on Him.",
+            "bn": "সা'দী এখানে ভরসার কথাও পান। তিনি বলেন, এটুকু জানা হলে আরেকটা কথাও জানা হয়ে যায়। আসমান-জমিনের স্রষ্টা যার অভিভাবক, মুশরিকরা আর তাদের উপাস্যরা সবাই মিলে তার বিরুদ্ধে ষড়যন্ত্র করলেও অণু পরিমাণ ক্ষতি করতে পারবে না। কারণ হিসেবে তিনি বলেন তাদের পুরোপুরি অক্ষমতার কথা, আল্লাহর ক্ষমতার পূর্ণতার কথা, আর যে তাঁর আশ্রয় নেয় ও তাঁর উপর তাওয়াক্কুল করে তার শক্তির কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Look Again Until You See",
+          "bn": "আবার তাকান, দেখা পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "The roots of two of this verse's verbs return further on. In 7:201 the God-fearing, touched by a prompting from Satan, remember, and at once they are mubsirun, seeing, from the same root as yubsirun here. In 7:204, when the Qur'an is recited, the command is to listen, from the same root as yasma'u. What is absent in those described here is opened there to anyone who remembers and listens. The commentaries read here do not draw this line; it is this reflection's own.",
+            "bn": "এ আয়াতের দুটি ক্রিয়ার ধাতু সূরায় সামনেও ফিরে আসে। ৭:২০১ আয়াতে মুত্তাকীদের শয়তানের কুমন্ত্রণা ছুঁয়ে গেলে তারা স্মরণ করে, আর সঙ্গে সঙ্গে তারা মুবসিরূন, দেখতে পায়। শব্দটি এখানকার ইউবসিরূন-এর একই ধাতুর। ৭:২০৪ আয়াতে কুরআন পড়া হলে মন দিয়ে শোনার আদেশ আছে, সেটি ইয়াসমাঊ-এর একই ধাতুর। এখানে যাদের কথা বলা হচ্ছে তাদের মধ্যে যা নেই, সেখানে তার দরজা খোলা, যে স্মরণ করে আর শোনে তার জন্য। এখানে দেখা তাফসীরগুলো এ যোগ টানেনি। এটি এই আলোচনার নিজের ভাবনা।"
+          },
+          {
+            "en": "So the verse can be read on oneself. My eyes have travelled down a page of the Qur'an that I could not describe a minute later. I have sat across from someone in trouble and noticed only that he was talking. As-Sa'di's careful look, the one that finds out what is really there, is worth borrowing. Stop at one verse, or at one face, and stay until it has told you something. Then ask Allah for the sight that open eyes do not guarantee.",
+            "bn": "তাই আয়াতটি নিজের উপরও পড়া যায়। কুরআনের গোটা পাতায় চোখ বুলিয়েছি, অথচ এক মিনিট পরে বলতে পারিনি কী পড়লাম। বিপদে পড়া মানুষের সামনে বসে থেকেছি, খেয়াল করেছি শুধু এটুকু যে সে কথা বলছে। সা'দী যে মন দিয়ে তাকানোর কথা বলেন, যাতে আসল জিনিসটা ধরা পড়ে, সেটা নিজের জীবনেও কাজে লাগানো যায়। একটি আয়াতের সামনে, কিংবা একটি মুখের সামনে থামুন। সে কিছু না বলা পর্যন্ত থাকুন। তারপর আল্লাহর কাছে সেই দৃষ্টি চান, যা শুধু চোখ খোলা থাকলেই মেলে না।"
+          },
+          {
+            "en": "A few questions to keep. What did I look at today without seeing it? When I was last called to something good, how far in did the words go? What seems alive and powerful to me at first glance, and would a second look find any power of its own in it? And before I next open the Qur'an, what will I ask Allah to let me see?",
+            "bn": "কয়েকটি প্রশ্ন সঙ্গে রাখুন। আজ কোন জিনিসের দিকে তাকিয়েছি, অথচ দেখিনি? শেষবার যখন কেউ ভালোর দিকে ডাকল, কথাগুলো আমার কত ভেতরে পৌঁছেছিল? প্রথম দেখায় কোন জিনিস আমার কাছে জীবন্ত আর ক্ষমতাবান লাগে? আবার তাকালে তার মধ্যে নিজের কোনো ক্ষমতা পাব কি? আর পরের বার কুরআন খোলার আগে আল্লাহর কাছে কী দেখতে চাইব?"
+          }
+        ]
+      }
+    ]
+  },
   "7:199": {
     "sections": [
       {
