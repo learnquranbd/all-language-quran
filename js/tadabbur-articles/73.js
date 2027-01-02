@@ -1379,6 +1379,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "73:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Small Word After Munfatir",
+          "bn": "মুনফাতিরের পরের ছোট্ট শব্দ"
+        },
+        "p": [
+          {
+            "en": "As-sama'u munfatirun bihi, kana wa'duhu maf'ula: the sky is split by it; the promise is ever fulfilled. Six Arabic words make two sentences. The verse before, 73:17, asked how those who disbelieve will guard themselves against a Day that turns children grey, and it has its own reflection. This verse stays with the same Day. Al-Baghawi marks the join: He then described the terror of that Day, he says, and said that the sky is split by it. From small heads turning white, the listener is made to look up.",
+            "bn": "আস-সামাউ মুনফাতিরুম বিহি, কানা ওয়া'দুহু মাফউলা: তাতে আকাশ ফেটে যাবে, ওয়াদা পূরণ হয়েই থাকে। ছয়টি আরবি শব্দে দুটি বাক্য। আগের আয়াত ৭৩:১৭ প্রশ্ন করেছিল, যারা অবিশ্বাস করে তারা সেই দিন থেকে নিজেদের বাঁচাবে কীভাবে, যে দিন শিশুদের চুল পাকিয়ে দেয়। সে আয়াতের আলোচনা আলাদা আছে। এ আয়াতও সেই একই দিনের কথা বলে। বাগাভী জোড়াটা দেখিয়ে দেন: এরপর তিনি সেই দিনের ভয়াবহতার বর্ণনা দিয়ে বললেন, তাতে আকাশ ফেটে যাবে। ছোট ছোট মাথা সাদা হওয়ার দৃশ্য থেকে শ্রোতার চোখ এবার উপরে ওঠে।"
+          },
+          {
+            "en": "On the word munfatir the commentators stand close together. Al-Qurtubi explains it as cracked open, mutashaqqiqa; the Muyassar says mutasaddi'a, fractured; at-Tabari uses both. As-Sa'di adds what goes with it: the sky splits by it, and its stars scatter by it. They part over the short word that follows, bihi, which is only the letter ba and a pronoun. What is the ba doing here, and what does the pronoun point to? Most of what they say about the first sentence is an answer to one of those two questions.",
+            "bn": "মুনফাতির শব্দটি নিয়ে তাফসীরকারদের কথা প্রায় এক। কুরতুবী অর্থ করেন মুতাশাক্কিকা, ফেটে যাওয়া। মুয়াসসার বলে মুতাসাদ্দিআ, চিড় ধরা। তাবারী দুটি শব্দই আনেন। সা'দী জানান সঙ্গে আর কী ঘটবে: তাতে আকাশ ফাটবে, আর তাতে তার তারাগুলো ঝরে ছড়িয়ে পড়বে। মতভেদ শুরু হয় এর পরের ছোট্ট শব্দ বিহি নিয়ে, যেখানে আছে শুধু বা হরফ আর একটি সর্বনাম। বা এখানে কী অর্থ দিচ্ছে? সর্বনামটি কার দিকে ফেরে? প্রথম বাক্য নিয়ে তাঁরা যা বলেছেন, তার বেশির ভাগই এ দুই প্রশ্নের কোনো একটির জবাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In It or Because of It",
+          "bn": "সেই দিনে, নাকি সেই দিনের কারণে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens with time. Bihi, he says, means fihi, in it: on that Day, because of its terror. He calls this the best of what has been said about the phrase. He also records another view, that bihi means lahu, for that Day. To support it he points to ordinary speech, where a person may say he did something bi-hurmatika or li-hurmatika, out of regard for you. The ba, the lam and the word fi, he explains, are close to each other in a place like this. His proof is 21:47, where the scales are set li-yawmi l-qiyama, which he reads here as on the Day of Resurrection.",
+            "bn": "কুরতুবী শুরু করেন সময় দিয়ে। তাঁর কথায়, বিহি মানে ফীহি, তার মধ্যে: অর্থাৎ সেই দিনে, সেই দিনের ভয়াবহতার কারণে। এ কথাটিকেই তিনি বলেন এ প্রসঙ্গে বলা সবচেয়ে সুন্দর কথা। আরেকটি মতও তিনি আনেন, বিহি মানে লাহু, সেই দিনের জন্য। এর পক্ষে তিনি দেখান মুখের ভাষা। কেউ বলতে পারে, কাজটা করেছি বিহুরমাতিকা বা লিহুরমাতিকা, দুটোরই মানে আপনার সম্মানে। তাঁর ব্যাখ্যা, এমন জায়গায় বা, লাম আর ফী কাছাকাছি অর্থ দেয়। প্রমাণ হিসেবে তিনি আনেন ২১:৪৭ আয়াত। সেখানে দাঁড়িপাল্লা বসানো হবে লি-ইয়াওমিল কিয়ামাহ, আর এখানে তিনি এর অর্থ করেন কিয়ামতের দিনে।"
+          },
+          {
+            "en": "Ibn Kathir gives the cause instead. From al-Hasan and Qatada he reports bi-sababihi, because of it, from its severity and its terror. The Muyassar holds time and cause together: the sky is fractured on that Day, for the severity of its terror. Al-Qurtubi lists one more view in this family, that the pronoun means the matter itself, so that the sky is split by the very thing that makes the children grey. Heard that way, 73:17 and 73:18 share a single cause, which whitens hair below and breaks the sky above.",
+            "bn": "ইবন কাসীর সামনে আনেন কারণ। হাসান ও কাতাদা থেকে তিনি বর্ণনা করেন বিসাবাবিহি, অর্থাৎ সেই দিনের কারণে, তার কঠোরতা আর ভয়াবহতায়। মুয়াসসার সময় আর কারণ দুটোই একসঙ্গে রাখে: সেই দিনে আকাশে ফাটল ধরবে, তার ভয়াবহতার তীব্রতায়। এ ধারার আরও একটি মত কুরতুবী উল্লেখ করেন। সর্বনামটি ফেরে খোদ ব্যাপারটির দিকে, অর্থাৎ যা শিশুদের চুল পাকায়, তাতেই আকাশ ফাটে। এভাবে শুনলে ৭৩:১৭ আর ৭৩:১৮ আয়াতের পেছনে কারণ একটাই। নিচে তা চুল সাদা করে, উপরে তা আকাশ ফাটায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Loaded Until It Breaks",
+          "bn": "ভারে ভেঙে পড়া আকাশ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari begins with weight. In his paraphrase the sky is muthqala, weighed down, by that Day, fractured and cracked open. Among those he then names, Mujahid and 'Ikrima say: weighed down by it. Qatada says: weighed down by it, that Day. Al-Hasan appears more than once. Once he says muqara muthqala, loaded and weighed down; in another report, muthqala mahzuna, weighed down and sorrowful, on the Day of Resurrection. On this reading the Day is pictured as a burden, and the sky as the thing that has to bear it.",
+            "bn": "তাবারী শুরু করেন ভার দিয়ে। তাঁর ভাষায় আকাশ সেই দিনের ভারে মুসকালা, অর্থাৎ ভারাক্রান্ত, তাতে চিড় ধরেছে, তা ফেটে গেছে। এরপর তিনি যাঁদের নাম বলেন, তাঁদের মধ্যে মুজাহিদ ও ইকরিমা বলেন, তার ভারে ভারাক্রান্ত। কাতাদা বলেন, সেই দিন তার ভারে ভারাক্রান্ত। হাসানের কথা এসেছে একাধিকবার। এক বর্ণনায় তিনি বলেন মূকারা মুসকালা, বোঝাই আর ভারাক্রান্ত। আরেক বর্ণনায় মুসকালা মাহযূনা, কিয়ামতের দিনে ভারাক্রান্ত আর বিষণ্ন। এ ব্যাখ্যায় দিনটি যেন এক বোঝা, আর আকাশকে তা বইতে হয়।"
+          },
+          {
+            "en": "Al-Qurtubi records the same view under it is said, and he joins the weight to the break: weighed down with a heaviness that leads to its splitting, because of how great the Day is upon it and how it dreads the Day's arrival. He compares 7:187, where the Hour is heavy in the heavens and the earth; the senses of that heaviness are set out in the reflection on 7:187. Al-Hasan's sorrowful and al-Qurtubi's dread both speak of the sky as if it felt something. Neither of them explains how, and this page does not try to.",
+            "bn": "একই মত কুরতুবী আনেন 'বলা হয়' কথাটি দিয়ে, আর ভারের সঙ্গে ফাটলকে জুড়ে দেন: এমন ভারে ভারাক্রান্ত, যা তাকে ফাটিয়ে ছাড়ে। কারণ দিনটি তার উপর বিরাট, আর আকাশ সে দিনটি আসার ভয়ে ভীত। তুলনায় তিনি আনেন ৭:১৮৭ আয়াত, যেখানে কিয়ামতের সময়টি আসমান ও জমিনে ভারী। সেই ভার বলতে কী বোঝায়, তা ৭:১৮৭ আয়াতের আলোচনায় আছে। হাসানের 'বিষণ্ন' আর কুরতুবীর 'ভীত', দুটি কথাই আকাশের কথা এমনভাবে বলে, যেন তার অনুভূতি আছে। কীভাবে, তা তাঁদের কেউ বুঝিয়ে বলেননি। এখানেও সে চেষ্টা করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Filled, in Another Tongue",
+          "bn": "হাবশার ভাষায় ভরে ওঠা"
+        },
+        "p": [
+          {
+            "en": "Beside the weight at-Tabari sets a second picture, fullness. Through 'Ikrima he reports from Ibn 'Abbas (RA) that munfatirun bihi means mumtali'a bihi, filled with it, and the report adds that this is in the tongue of Abyssinia. He then gives the same gloss by another chain that stops at 'Ikrima, with the note that it was not heard from Ibn 'Abbas. So two glosses are reported from 'Ikrima: weighed down by it, and filled with it. At-Tabari lists both without comparing them. A thing overfull and a thing overloaded are not far apart, but that remark is this page's, not his.",
+            "bn": "ভারের পাশে তাবারী আরেকটি ছবি রাখেন, ভরে ওঠার ছবি। ইকরিমার সূত্রে তিনি ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, মুনফাতিরুম বিহি মানে মুমতালিআ বিহি, তাতে ভরা। বর্ণনায় আরও আছে, এ অর্থ হাবশার ভাষায়। এরপর একই অর্থ তিনি আনেন আরেক সনদে, যা ইকরিমা পর্যন্ত গিয়ে থামে। সেখানে বলা আছে, কথাটি ইবন আব্বাস থেকে শোনা নয়। ফলে ইকরিমা থেকে দুটি অর্থই বর্ণিত: তার ভারে ভারাক্রান্ত, আর তাতে ভরা। তাবারী দুটিই উল্লেখ করেন, তুলনা করেন না। উপচে পড়া আর অতিরিক্ত বোঝাই হওয়া খুব দূরের কথা নয়, তবে এ মন্তব্য এই লেখার, তাঁর নয়।"
+          },
+          {
+            "en": "Ibn Zayd, also in at-Tabari, leaves the small word alone and names the time. This is the Day of Resurrection, he says: it made the children grey, and it is the Day when the sky splits. Then he recited 82:1, when the sky breaks apart, and said that all of this is the Day of Resurrection. The verb there, infatarat, comes from the same root as munfatir. So he reads the grey heads and the broken sky together, as belonging to one and the same Day.",
+            "bn": "তাবারীর বর্ণনাতেই ইবন যায়দ ছোট শব্দটি নিয়ে কিছু বলেন না, তিনি সময়টা চিনিয়ে দেন। তাঁর কথা, এ হলো কিয়ামতের দিন। এ দিন শিশুদের চুল পাকিয়ে দিল, আর এ দিনেই আকাশ ফাটবে। তারপর তিনি ৮২:১ আয়াত পড়লেন, যখন আকাশ বিদীর্ণ হবে, আর বললেন, এ সবই কিয়ামতের দিন। সেখানকার ক্রিয়া ইনফাতারাত আর এখানকার মুনফাতির একই ধাতু থেকে আসা। অর্থাৎ পাকা চুল আর ফাটা আকাশকে তিনি একসঙ্গে পড়েন, একই দিনের কথা হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Pronoun Means Allah",
+          "bn": "সর্বনাম যদি আল্লাহর দিকে ফেরে"
+        },
+        "p": [
+          {
+            "en": "Another view turns the pronoun towards Allah. Al-Qurtubi reports it as split by Allah, meaning by His command. Al-Baghawi reports that it returns to the Lord, meaning by His command and the awe of Him. Ibn Kathir knows this view too. It is related, he says, from Ibn 'Abbas (RA) and Mujahid, but it is not strong, because no mention of Him has come here. His reason concerns the wording: what the pronoun can point back to. That the sky splits at Allah's command is something al-Qurtubi himself says in explaining 82:1.",
+            "bn": "আরেকটি মত সর্বনামটিকে আল্লাহর দিকে ফেরায়। কুরতুবীর বর্ণনায় এর অর্থ, আল্লাহর দ্বারা বিদীর্ণ, অর্থাৎ তাঁর হুকুমে। বাগাভীর বর্ণনায় সর্বনামটি রবের দিকে ফেরে, অর্থাৎ তাঁর হুকুমে আর তাঁর প্রতি সম্ভ্রমে। ইবন কাসীরও এ মতের কথা জানান। তিনি বলেন, এটি ইবন আব্বাস (রাঃ) ও মুজাহিদ থেকে বর্ণিত, তবে মতটি শক্তিশালী নয়, কারণ এখানে আল্লাহর কোনো উল্লেখ আসেনি। ইবন কাসীরের আপত্তি শব্দের গাঁথুনি নিয়ে: সর্বনামটি কার দিকে ফিরতে পারে। আকাশ যে আল্লাহর হুকুমেই ফাটবে, সে কথা কুরতুবী নিজেই বলেছেন ৮২:১ আয়াতের ব্যাখ্যায়।"
+          },
+          {
+            "en": "Two more explanations are recorded. Al-Baghawi's own first gloss is that the sky cracks open for the descent of the angels, and he takes bihi as in that place. At-Tabari's first report, by a single chain and with no grading from him, is given as words of Ibn 'Abbas (RA), not as a saying of the Prophet ﷺ: the sky cracks when the Merciful, Mighty and Majestic, descends. The report says nothing of how, and nothing is added to it here. The sending down of the angels is told in 25:25. All of this is the unseen, known only as far as it has been told.",
+            "bn": "আরও দুটি ব্যাখ্যা বর্ণিত আছে। বাগাভীর নিজের প্রথম ব্যাখ্যা, ফেরেশতাদের নেমে আসার জন্য আকাশ ফাটবে। বিহি বলতে তিনি বোঝেন সেই জায়গায়। তাবারীর প্রথম বর্ণনাটি এসেছে একটিমাত্র সনদে, আর তিনি এর মান নিয়ে কিছু বলেননি। সেটি ইবন আব্বাস (রাঃ)-এর কথা হিসেবে বর্ণিত, নবী ﷺ-এর হাদীস হিসেবে নয়: আকাশ ফাটবে, যখন মহাপরাক্রমশালী ও মহিমান্বিত রহমান অবতরণ করবেন। কীভাবে, বর্ণনায় তা নেই, তাই এখানেও কিছু যোগ করা হলো না। ফেরেশতাদের নামিয়ে দেওয়ার কথা আছে ২৫:২৫ আয়াতে। এ সবই গায়েবের বিষয়। যতটুকু জানানো হয়েছে, আমাদের জানা ততটুকুই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sky as a Ceiling",
+          "bn": "আকাশ যখন ঘরের ছাদ"
+        },
+        "p": [
+          {
+            "en": "In 82:1 and 84:1 the sky takes feminine verbs, infatarat and inshaqqat. Here the word is munfatir, not the feminine munfatira, and the commentators stop to ask why. Al-Qurtubi quotes Abu 'Amr ibn al-'Ala': it was not said as munfatira because the word is being used in the sense of as-saqf, the roof, as you say of a ceiling, this is the sama' of the house. He follows it with 21:32, where Allah made the sky a guarded roof. At-Tabari gives the same reason: whoever makes the word masculine turns it towards the roof.",
+            "bn": "৮২:১ আর ৮৪:১ আয়াতে আকাশের সঙ্গে এসেছে স্ত্রীলিঙ্গের ক্রিয়া, ইনফাতারাত আর ইনশাক্কাত। অথচ এখানে শব্দটি মুনফাতির, স্ত্রীলিঙ্গের মুনফাতিরাহ নয়। কেন, সে প্রশ্নে তাফসীরকারেরা থামেন। কুরতুবী আবু আমর ইবনুল আলার কথা আনেন: মুনফাতিরাহ বলা হয়নি, কারণ শব্দটি এখানে সাকফ বা ছাদ অর্থে এসেছে। ঘরের ছাদ দেখিয়েও তো বলা হয়, এটা ঘরের সামা। এর পরেই তিনি আনেন ২১:৩২ আয়াত, যেখানে আল্লাহ আকাশকে করেছেন সুরক্ষিত ছাদ। তাবারীও একই কারণ দেন: যিনি শব্দটিকে পুংলিঙ্গ ধরেন, তিনি একে ছাদের অর্থে নেন।"
+          },
+          {
+            "en": "At-Tabari's starting point is simpler still: the Arabs make the word both masculine and feminine. Al-Farra' says so too, in al-Qurtubi. At-Tabari also allows that sama' may be one of those nouns in which the feminine and the masculine are not set apart. Both commentators bring a line of poetry, with a small difference in its second half, in which the poet says that if the sky, masculine here, had raised a people up to itself, his own people would have joined the sky and the clouds. The point is modest. Nobody here calls the wording irregular; they show that Arabic speakers already talked this way.",
+            "bn": "তাবারীর গোড়ার কথাটা আরও সহজ: আরবরা শব্দটিকে পুংলিঙ্গ আর স্ত্রীলিঙ্গ দুভাবেই ব্যবহার করে। কুরতুবীর উদ্ধৃতিতে ফাররাও তা-ই বলেন। তাবারী আরেকটি সম্ভাবনাও রাখেন। সামা হয়তো সেসব বিশেষ্যের একটি, যেগুলোতে স্ত্রীলিঙ্গ আর পুংলিঙ্গ আলাদা করা হয় না। দুজনেই কবিতার একটি চরণ আনেন, যার দ্বিতীয় অংশে সামান্য তফাত আছে। সেখানে আকাশ পুংলিঙ্গ। কবি বলেন, আকাশ যদি কোনো কওমকে নিজের কাছে তুলে নিত, তবে তাঁর লোকেরাও গিয়ে মিশত আকাশ আর মেঘের সঙ্গে। কথাটা ছোট। এখানে কেউ আয়াতের শব্দকে নিয়মের বাইরে বলেননি, বরং দেখিয়েছেন আরবদের মুখে এমন ব্যবহার আগে থেকেই ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like Locusts, Like a Nursing Mother",
+          "bn": "পঙ্গপাল আর দুধের শিশুর মায়ের মতো"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then passes on two explanations from Abu 'Ali. In the first, the sky belongs with three other phrases of the Qur'an: the scattered locusts of 54:7, the green tree of 36:80 and the uprooted palm trunks of 54:20. He gives only the list. What the three share, as this page reads it, is a noun that gathers many under one word, followed by a masculine adjective. The reflections on 36:80 and 54:20 explain how such nouns can go either way, so that the same palm trunks are khawiya, with the feminine ending, in 69:7. The sky, on this view, is simply one more of them.",
+            "bn": "এরপর কুরতুবী আবু আলীর দুটি ব্যাখ্যা আনেন। প্রথমটিতে আকাশ বসে কুরআনের আরও তিনটি কথার পাশে: ৫৪:৭ আয়াতের ছড়িয়ে পড়া পঙ্গপাল, ৩৬:৮০ আয়াতের সবুজ গাছ আর ৫৪:২০ আয়াতের উপড়ে পড়া খেজুরের কাণ্ড। তিনি শুধু তালিকাটুকুই দেন। এই লেখার পাঠে তিনটির মিল এখানে: প্রতিটিতে এমন বিশেষ্য আছে, যা এক শব্দে অনেককে বোঝায়, আর তার পরের বিশেষণ পুংলিঙ্গ। এমন বিশেষ্য কীভাবে দুদিকেই যেতে পারে, তা আছে ৩৬:৮০ ও ৫৪:২০ আয়াতের আলোচনায়। তাই ৬৯:৭ আয়াতে একই খেজুরের কাণ্ড এসেছে স্ত্রীলিঙ্গের খাওয়িয়াহ শব্দে। এ মতে আকাশও এ রকম আরেকটি শব্দ।"
+          },
+          {
+            "en": "In the second, munfatir tells what the sky has rather than what it does: as-sama'u dhatu nfitar, the sky is a thing with a splitting to it. Abu 'Ali's comparison is the Arabic for a nursing mother, imra'a murdi', explained as dhatu irda', one who has nursing to do; it needs no feminine ending. Why 22:2 does use the ending, murdi'a, is explained in the reflection there. Al-Qurtubi chooses none of these explanations over the others. Whichever is taken, what the verse announces stays the same. The care spent on one missing letter shows, to this page, how closely it was heard.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় মুনফাতির জানায় আকাশের কী আছে, আকাশ কী করছে তা নয়: আস-সামাউ যাতু ইনফিতার, আকাশ এমন, যার মধ্যে ফাটল আছে। আবু আলী তুলনা করেন দুধের শিশুর মায়ের সঙ্গে। আরবিতে তাকে বলে ইমরাআতুন মুরদি', যার ব্যাখ্যা যাতু ইরদা', দুধ খাওয়ানো যার কাজ। তাতে স্ত্রীলিঙ্গের চিহ্ন লাগে না। ২২:২ আয়াতে কেন চিহ্নসহ মুরদিআহ এসেছে, তা সেখানকার আলোচনায় আছে। কুরতুবী এসব ব্যাখ্যার কোনোটিকে বাকিগুলোর উপরে রাখেন না। যেটিই নেওয়া হোক, আয়াতের খবর বদলায় না। একটি অক্ষর না থাকা নিয়ে এত যত্ন দেখে এই লেখার মনে হয়, আয়াতটি কত মন দিয়েই না শোনা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Promise, and of What?",
+          "bn": "ওয়াদা কার, আর কিসের?"
+        },
+        "p": [
+          {
+            "en": "Then the second sentence: kana wa'duhu maf'ula, where the pronoun can be His or its. At-Tabari reads it as Allah's promise. What Allah has promised to do is done, because He does not break His promise, and what He promised here is to bring about the Day when children turn grey. He then turns to his readers: so beware of that Day, O people, for it will come without any doubt. Ibn Kathir words it as the promise of this Day, which will happen with no way round it. The Muyassar names both: Allah's promise that this Day will come. The certainty is the same either way.",
+            "bn": "এবার দ্বিতীয় বাক্য: কানা ওয়া'দুহু মাফউলা। এখানে সর্বনামটির অর্থ হতে পারে তাঁর, আবার তার। তাবারী একে পড়েন আল্লাহর ওয়াদা হিসেবে। আল্লাহ যা করার ওয়াদা করেছেন তা হয়েই থাকে, কারণ তিনি ওয়াদা ভাঙেন না। আর এখানে তাঁর ওয়াদা হলো সেই দিনটি আনা, যেদিন শিশুদের চুল পেকে যাবে। এরপর তিনি পাঠকদের দিকে ফেরেন: অতএব হে মানুষ, সেই দিনকে ভয় করে সাবধান হও, তা নিঃসন্দেহে আসবেই। ইবন কাসীর বলেন এই দিনের ওয়াদা, যা ঘটবেই, এড়িয়ে যাওয়ার পথ নেই। মুয়াসসার দুটোই বলে: সেই দিনটি আসার ব্যাপারে আল্লাহর ওয়াদা। যেভাবেই পড়া হোক, নিশ্চয়তা একই।"
+          },
+          {
+            "en": "Al-Qurtubi spells out the content: the promise of the Resurrection, the reckoning and the recompense, which will be, with no doubt in it and no failing. As-Sa'di says that it must occur and that nothing stands in its way. Al-Qurtubi ends with a different voice. Muqatil took the promise to be that Allah would make His religion prevail over all religion, which makes the sentence about His religion and not about the Day. Al-Qurtubi adds no comment to it. None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse, or an occasion for its coming down.",
+            "bn": "ওয়াদায় কী আছে, কুরতুবী তা খুলে বলেন: পুনরুত্থান, হিসাব আর প্রতিদানের ওয়াদা। তা হবেই, তাতে সন্দেহ নেই, খেলাফও নেই। সা'দী বলেন, এটি ঘটতেই হবে, মাঝখানে দাঁড়ানোর মতো কোনো বাধা নেই। কুরতুবী শেষ করেন ভিন্ন এক কথা দিয়ে। মুকাতিলের মতে ওয়াদাটি হলো, আল্লাহ তাঁর দ্বীনকে সব দ্বীনের উপর বিজয়ী করবেন। এতে বাক্যটি সেই দিন নিয়ে নয়, তাঁর দ্বীন নিয়ে। কুরতুবী এর উপর কোনো মন্তব্য করেন না। এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস বা নাযিলের কোনো উপলক্ষ জুড়ে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Certainty, in Prostration",
+          "bn": "সিজদায় উচ্চারিত একই নিশ্চয়তা"
+        },
+        "p": [
+          {
+            "en": "The word maf'ul is heard again in 17:108, in another mood. People who had been given knowledge hear the Qur'an, fall down in prostration and say: glory be to our Lord, the promise of our Lord is surely fulfilled. As-Sa'di explains their words as the promise of resurrection and of recompense for deeds, with no failing in it and no doubt, which is close to what al-Qurtubi says here. In this surah the sentence is a warning. There it is praise, and 17:109 adds their tears. Setting the two side by side is this page's own step.",
+            "bn": "মাফউল শব্দটি আবার শোনা যায় ১৭:১০৮ আয়াতে, অন্য এক সুরে। যাঁদের জ্ঞান দেওয়া হয়েছিল, তাঁরা কুরআন শুনে সিজদায় লুটিয়ে পড়েন আর বলেন: আমাদের রব পবিত্র, আমাদের রবের ওয়াদা অবশ্যই পূরণ হয়। সা'দী তাঁদের কথার ব্যাখ্যা করেন পুনরুত্থান আর আমলের প্রতিদানের ওয়াদা দিয়ে, যাতে খেলাফ নেই, সন্দেহও নেই। কুরতুবী এখানে যা বলেছেন, তা এর খুব কাছাকাছি। এই সূরায় বাক্যটি সতর্কবাণী। সেখানে তা প্রশংসা, আর ১৭:১০৯ আয়াত তার সঙ্গে যোগ করে তাঁদের চোখের পানি। আয়াত দুটি পাশাপাশি রাখা এই লেখার নিজের কাজ।"
+          },
+          {
+            "en": "So the verse can be carried both ways, as a warning and as praise. It describes what will happen to the sky. It gives no date and no account of the heavens for science to test, and it licenses nothing against any living person or community. A frightened reader is not left without hope: the next verse, 73:19, calls this a reminder and keeps a road to his Lord open to whoever wishes. A person who believes the promise can start small today: return what is owed, mend one quarrel, pray the next prayer on time. Then, with the forehead on the ground, let the heart say what they said.",
+            "bn": "আয়াতটি তাই দুভাবেই মনে রাখা যায়, সতর্কবাণী হিসেবে আর প্রশংসা হিসেবে। আকাশের কী হবে, আয়াত সে কথাই জানায়। এতে কোনো তারিখ নেই, বিজ্ঞান দিয়ে যাচাই করার মতো মহাকাশের বিবরণও নেই। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। ভয় পাওয়া পাঠককেও আয়াত আশাহীন রেখে যায় না। পরের আয়াত ৭৩:১৯ একে বলে উপদেশ, আর যে চায় তার জন্য নিজের রবের দিকে পথ খোলা রাখে। ওয়াদায় যার বিশ্বাস আছে, সে আজই ছোট কিছু দিয়ে শুরু করতে পারে: কারও পাওনা ফিরিয়ে দেওয়া, একটা ঝগড়া মিটিয়ে ফেলা, পরের নামাযটা সময়মতো পড়া। তারপর কপাল মাটিতে রেখে অন্তর বলুক সেই কথাই, যা তাঁরা বলেছিলেন।"
+          }
+        ]
+      }
+    ]
+  },
   "73:20": {
     "sections": [
       {

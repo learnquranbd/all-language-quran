@@ -80539,6 +80539,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Rage at whoever misled you is no way out once the road has ended; ask Allah to show you now what is pulling you off His path, and leave it while leaving still helps.",
     "lessonBn": "পথ ফুরিয়ে গেলে যে ভুল পথে নিয়েছিল তার উপর রাগ করে মুক্তি মেলে না। কী আপনাকে আল্লাহর পথ থেকে সরাচ্ছে তা আজই তাঁর কাছে দেখতে চান, আর সময় থাকতেই তা ছেড়ে দিন।"
+  },
+  "73:18": {
+    "reflectionEn": "The sky is the one thing we never picture as carrying a load. It is simply there, above every worry. This verse says that it will give way on the Day just described, the Day that turns children grey. One small word in it, bihi, has been heard in several ways: split on that Day, because of that Day, under the weight of that Day, or by the command of its Lord. Then the second half closes the door on doubt: the promise is as good as done. If something so vast cannot stay unmoved before that Day, why am I so calm about it? The next verse still leaves a road to my Lord open. What would I change this week if I treated that Day as certain?",
+    "reflectionBn": "আকাশ যে কোনো ভার বইতে পারে, এ কথা আমাদের মাথায় আসে না। সব দুশ্চিন্তার উপরে সে শুধু আছে, এটুকুই জানি। এ আয়াত বলছে, এইমাত্র যে দিনের কথা বলা হলো, যে দিন শিশুদের চুল পাকিয়ে দেবে, সেদিন আকাশও আর টিকবে না। আয়াতের ছোট্ট একটি শব্দ বিহি, আর সেটি বোঝা হয়েছে কয়েকভাবে: আকাশ ফাটবে সেই দিনে, সেই দিনের কারণে, সেই দিনের ভারে, কিংবা তার রবের হুকুমে। এরপর দ্বিতীয় অংশ সন্দেহের দরজা বন্ধ করে দেয়: ওয়াদা পূরণ হবেই। এত বিশাল জিনিসও যদি সেই দিনের সামনে অটল থাকতে না পারে, আমি এত নিশ্চিন্ত কেন? পরের আয়াত তবু আমার রবের দিকে পথ খোলা রাখে। দিনটিকে নিশ্চিত বলে ধরলে এ সপ্তাহে আমি কী বদলাতাম?",
+    "pointsEn": [
+      "Do I treat the Day of Resurrection as a promise already settled, or as something I will think about later?",
+      "Which of the meanings of this verse moves me most: the sky breaking on that Day, because of it, under its weight, or at its Lord's command?",
+      "What in my life feels as permanent as the sky, and how much of my peace rests on it?",
+      "When people break their word to me, do I let that weaken my trust in the One who never breaks His?",
+      "What one thing would I settle today if I were certain that His promise will be kept?"
+    ],
+    "pointsBn": [
+      "কিয়ামতের দিনকে আমি কি পাকা হয়ে যাওয়া ওয়াদা বলে ধরি, নাকি পরে ভাবার বিষয় বলে সরিয়ে রাখি?",
+      "আয়াতের কোন অর্থটি আমাকে সবচেয়ে বেশি নাড়া দেয়: আকাশ ফাটবে সেই দিনে, সেই দিনের কারণে, তার ভারে, নাকি তার রবের হুকুমে?",
+      "আমার জীবনে কোন জিনিসকে আকাশের মতোই চিরস্থায়ী মনে হয়? আমার মনের শান্তির কতটা তার উপর ভর করে আছে?",
+      "মানুষ কথা দিয়ে কথা না রাখলে আমি কি তার কারণে সেই সত্তার উপর ভরসা হারাই, যিনি কখনো ওয়াদা ভাঙেন না?",
+      "তাঁর ওয়াদা পূরণ হবেই, এ কথা মনেপ্রাণে মানলে আজই কোন একটি কাজ আমি সেরে ফেলতাম?"
+    ],
+    "lessonEn": "Treat the Day when the sky will split as a promise already certain, and prepare for it today, because Allah never breaks His word.",
+    "lessonBn": "যে দিন আকাশ ফেটে যাবে, তাকে নিশ্চিত ওয়াদা বলে মানুন আর প্রস্তুতি শুরু করুন আজই, কারণ আল্লাহ কখনো ওয়াদা ভাঙেন না।"
   }
 };
 
