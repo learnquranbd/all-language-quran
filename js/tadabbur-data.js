@@ -79501,6 +79501,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Notice the one who has been left alone, draw them close before you advise them, and when they are ready, help them see the good Allah has given beside the old hurt.",
     "lessonBn": "যে একা পড়ে গেছে তার দিকে খেয়াল করুন, উপদেশের আগে তাকে কাছে টানুন, আর সে প্রস্তুত হলে পুরোনো কষ্টের পাশে আল্লাহর দেওয়া ভালোটুকুও দেখতে তাকে সাহায্য করুন।"
+  },
+  "6:129": {
+    "reflectionEn": "A scene has just closed in which two companies admitted that each had been using the other. Now comes the rule behind it, in eight Arabic words: this is how some wrongdoers are handed to others, for what they used to earn. Each is given someone like himself. That is what makes it frightening, because it can begin quietly, in a friendship that makes wrong feel normal, or a circle where nobody asks an awkward question. The verse puts no name to these people, and it does not tell anyone who was hurt that they deserved it. It asks about my own earning. Who am I growing close to through what I do? And if I were left with that company, would I be glad?",
+    "reflectionBn": "একটু আগেই একটা দৃশ্য শেষ হয়েছে, যেখানে দুই দল স্বীকার করেছে যে তারা একে অন্যকে কাজে লাগিয়েছে। এবার আসে সেই দৃশ্যের পেছনের নিয়ম, আরবিতে মাত্র আট শব্দে: এভাবেই কিছু জালিমকে তুলে দেওয়া হয় অন্য জালিমদের হাতে, তাদের নিজেদের কামাইয়ের কারণে। প্রত্যেকে পাচ্ছে নিজের মতোই একজনকে। ভয়টা এখানেই, কারণ ব্যাপারটা শুরু হতে পারে খুব নীরবে। এমন বন্ধুত্বে, যেখানে অন্যায়কে স্বাভাবিক লাগে। এমন আড্ডায়, যেখানে কেউ অস্বস্তিকর প্রশ্নটা করে না। আয়াত কারও নাম নেয় না, আর যে আঘাত পেয়েছে তাকে বলে না যে এটা তার পাওনা ছিল। প্রশ্নটা আমার নিজের কামাই নিয়ে। আমার কাজ আমাকে কার কাছাকাছি নিয়ে যাচ্ছে? শেষ পর্যন্ত যদি সেই সঙ্গই আমার ভাগ্যে থাকে, আমি কি খুশি হব?",
+    "pointsEn": [
+      "Which of my friendships makes a wrong thing feel normal, and when did I stop noticing it?",
+      "Is there someone I am unfair to because I have the upper hand: at home, at work, or in buying and selling?",
+      "When I see one wrongdoer brought down by another, do I learn something from it, or do I only enjoy it?",
+      "Who in my life would stop me if I were about to wrong someone, and do I keep that person close?",
+      "What wrong could I put right this week, while it is still easy to say sorry and give back what I owe?"
+    ],
+    "pointsBn": [
+      "আমার কোন বন্ধুত্বে অন্যায় ব্যাপারটাও স্বাভাবিক লাগে? কবে থেকে সেটা আর চোখে পড়ছে না?",
+      "আমার জোর বেশি বলে কি কারও উপর অবিচার করছি? ঘরে, কাজের জায়গায়, নাকি কেনাবেচায়?",
+      "এক জালিমের হাতে আরেক জালিমকে নাস্তানাবুদ হতে দেখলে আমি কি কিছু শিখি, নাকি শুধু মজা পাই?",
+      "কারও উপর অন্যায় করতে গেলে আমাকে থামাবে, এমন কে আছে আমার জীবনে? সেই মানুষটাকে কি আমি কাছে রাখি?",
+      "মাফ চাওয়া আর পাওনা ফিরিয়ে দেওয়া এখনো সহজ। এ সপ্তাহে কোন অন্যায়টা আমি শুধরে নিতে পারি?"
+    ],
+    "lessonEn": "Your deeds choose your company, so stop wronging others, put right what you have done, and stay close to people who would hold you back from wrong.",
+    "lessonBn": "আপনার কাজই আপনার সঙ্গী ঠিক করে দেয়। তাই অন্যায় ছাড়ুন, যা করে ফেলেছেন তা শুধরে নিন, আর তাদের কাছে থাকুন যারা আপনাকে অন্যায় থেকে টেনে ধরবে।"
   }
 };
 

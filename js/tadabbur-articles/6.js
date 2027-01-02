@@ -14687,6 +14687,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:129": {
+    "sections": [
+      {
+        "h": {
+          "en": "From One Scene to a Rule",
+          "bn": "দৃশ্য থেকে নিয়মে"
+        },
+        "p": [
+          {
+            "en": "6:128 has just closed a scene. The jinn were charged, their human allies admitted that each side had made use of the other, and the sentence was given. This verse steps back from that scene and states something general, in eight Arabic words: wa-kadhalika nuwalli ba'da z-zalimina ba'dan bima kanu yaksibun, and thus We make some of the wrongdoers allies of others for what they used to earn. No commentary read here gives an occasion of revelation for it. Its setting is the scene before it, and the question put to both companies in 6:130.",
+            "bn": "৬:১২৮ আয়াতে একটা দৃশ্য সবে শেষ হয়েছে। জিনদের বিরুদ্ধে অভিযোগ উঠল, তাদের মানুষ দোসরেরা মেনে নিল যে দুই পক্ষই একে অন্যকে কাজে লাগিয়েছে, তারপর রায় এল। এ আয়াত সেই দৃশ্য থেকে সরে এসে একটা সাধারণ নিয়ম জানায়, আরবিতে আটটি শব্দে: ওয়া কাযালিকা নুওয়াল্লী বা'দায যালিমীনা বা'দান বিমা কানূ ইয়াকসিবূন। অর্থাৎ এভাবেই আমি জালিমদের কতককে কতকের দোসর বানিয়ে দিই, তাদের উপার্জনের কারণে। এখানে যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই নাযিলের আলাদা কোনো উপলক্ষ জানায় না। এর পটভূমি আগের সেই দৃশ্য, আর ৬:১৩০ আয়াতে দুই দলকে করা প্রশ্ন।"
+          },
+          {
+            "en": "The hinge is the opening word, kadhalika, and thus. Thus, like what? The commentators look back to the scene. Al-Qurtubi: as We did with these people, in the use they made of one another. At-Tabari: as We made some of these idolaters, of jinn and mankind, allies of others. As-Sa'di: as We set the rebellious jinn over their human allies to mislead them. Al-Baghawi: as We forsook the disobedient of both kinds, until each made use of the other. What happened to one crowd becomes the sample of a pattern.",
+            "bn": "আগের আয়াতের সঙ্গে জোড়টা প্রথম শব্দেই: কাযালিকা, এভাবেই। কীভাবে? তাফসীরকারেরা আগের দৃশ্যের দিকে ফিরে তাকান। কুরতুবী বলেন, এদের সঙ্গে যেমন করেছি, যেভাবে তারা একে অন্যকে কাজে লাগিয়েছিল। তাবারী বলেন, জিন ও মানুষের এই মুশরিকদের কতককে যেমন কতকের দোসর বানিয়েছি। সা'দী বলেন, অবাধ্য জিনদের যেমন তাদের মানুষ দোসরদের উপর চাপিয়ে দিয়েছি, তাদের পথভ্রষ্ট করতে। বাগাভী বলেন, জিন ও মানুষের নাফরমানদের যেমন সাহায্যহীন ছেড়ে দিয়েছি, যতক্ষণ না তারা একে অন্যকে কাজে লাগাল। একটি দলের বেলায় যা ঘটল, সেটাই হয়ে গেল গোটা নিয়মের নমুনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Friendship, Procession or Power",
+          "bn": "দোস্তি, পিছু চলা, নাকি কর্তৃত্ব"
+        },
+        "p": [
+          {
+            "en": "Everything turns on nuwalli, from the root w-l-y. Ma'arif al-Qur'an says it can carry the sense of joining and bringing closer, or of setting one over another. At-Tabari reports that the interpreters differed, and lists three readings. The first: We make each of them a wali, an ally, to the other in disbelief in Allah. He gives it from Qatada, through Sa'id. The second: We make them follow one another in the Fire, from muwalat, one thing coming straight after another. That too he gives from Qatada, this time through Ma'mar.",
+            "bn": "সবকিছু ঘুরছে নুওয়াল্লী শব্দটিকে ঘিরে, যার মূল ধাতু ও-ল-য়। মাআরিফুল কুরআন বলে, এর অর্থ হতে পারে মিলিয়ে দেওয়া ও কাছে আনা, আবার হতে পারে একজনকে আরেকজনের উপর চাপিয়ে দেওয়া। তাবারী জানান, ব্যাখ্যাকারদের মধ্যে এ নিয়ে মতভেদ আছে, আর তিনটি মত তুলে ধরেন। প্রথম মত: আল্লাহর সঙ্গে কুফরির কাজে আমি তাদের একজনকে আরেকজনের ওয়ালী, মানে দোসর, বানিয়ে দিই। এটি তিনি সাঈদের সূত্রে কাতাদা থেকে আনেন। দ্বিতীয় মত: আমি তাদের জাহান্নামে একের পর এক পাঠাই। শব্দটি তখন আসে মুওয়ালাত থেকে, যার মানে একটার ঠিক পেছনে আরেকটা আসা। এটিও কাতাদার কথা, তবে এবার মা'মারের সূত্রে।"
+          },
+          {
+            "en": "The third: We set some of the wrongdoers over others. For this at-Tabari cites Ibn Zayd, who explained the two parties as the wrongdoers of the jinn and the wrongdoers of mankind. He recited 43:36, whoever is blinded from remembrance of the Most Merciful, We appoint for him a devil, and he is to him a companion, and concluded that the wrongdoers of the jinn are set over those of mankind. So the one verb has been heard as friendship, as a procession and as power. Two of the three come from the same man, so these are not three hostile camps.",
+            "bn": "তৃতীয় মত: আমি কিছু জালিমকে অন্য জালিমদের উপর কর্তৃত্ব দিই। এর পক্ষে তাবারী ইবন যায়দের কথা আনেন। তাঁর মতে দুই পক্ষ হলো জিনদের জালিম আর মানুষের জালিম। তিনি পড়লেন ৪৩:৩৬ আয়াত: যে দয়াময়ের স্মরণ থেকে মুখ ফেরায়, আমি তার জন্য এক শয়তান নিয়োগ করি, সে-ই হয় তার সঙ্গী। তারপর বললেন, জিনদের জালিমদের আমি মানুষের জালিমদের উপর চাপিয়ে দিই। তাহলে একই ক্রিয়াকে কেউ শুনেছেন দোস্তি হিসেবে, কেউ পিছু পিছু চলা হিসেবে, কেউ কর্তৃত্ব হিসেবে। তিনটির দুটোই এসেছে একই মানুষের কাছ থেকে, তাই এগুলো পরস্পরের শত্রু তিন শিবির নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why At-Tabari Chose Allies",
+          "bn": "তাবারী কেন দোসর অর্থটি বাছলেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the three side by side. The soundest, he says, is that We make some of the wrongdoers allies of others, and his reason is the verse before. There the idolaters, the human allies of the jinn, said: our Lord, some of us made use of others. Allah had told us that they were allies of one another; then He followed it with the news that this alliance was itself His doing. As He made some of them allies who enjoyed each other, so He makes them allies of each other in all their affairs.",
+            "bn": "তাবারী তিনটি মত পাশাপাশি ফেলে রাখেন না। তাঁর মতে সবচেয়ে সঠিক অর্থ হলো, আমি কিছু জালিমকে অন্য জালিমদের দোসর বানিয়ে দিই। কারণটা তিনি খুঁজে পান আগের আয়াতে। সেখানে সেই মুশরিকেরা, জিনদের মানুষ দোসরেরা, বলেছিল, হে আমাদের রব, আমরা একে অন্যকে কাজে লাগিয়েছি। তারা যে পরস্পরের দোসর, আল্লাহ তা আগেই জানিয়েছেন। এরপরই জানালেন, এই দোস্তিও তাঁরই করে দেওয়া। যেভাবে তিনি তাদের এমন দোসর বানিয়েছেন যারা একে অন্যকে ভোগ করেছে, সেভাবেই সব ব্যাপারে তাদের একজনকে আরেকজনের দোসর বানিয়ে দেন।"
+          },
+          {
+            "en": "Qatada's report, which at-Tabari sets under this reading and Ibn Kathir places first, is wider than the scene. Allah makes people allies only by their deeds, he said: the believer is the ally of the believer wherever he is, and the disbeliever the ally of the disbeliever wherever he is. Then he added a line that turns to the one listening: faith is not a matter of wishing, nor of adornment. A man may like to think of himself among the good. On Qatada's account, what ties him to them is what he does.",
+            "bn": "কাতাদার কথাটি তাবারী এই মতের নিচে রাখেন, আর ইবন কাসীর রাখেন সবার আগে। কথাটি আগের দৃশ্যের চেয়েও বড়। তিনি বলেন, আল্লাহ মানুষকে একে অন্যের দোসর বানান কেবল তাদের আমল দিয়ে। মুমিন যেখানেই থাকুক, সে মুমিনের বন্ধু। কাফির যেখানেই থাকুক, সে কাফিরের বন্ধু। তারপর একটা কথা জুড়ে দেন, যা সোজা শ্রোতার দিকে ফেরে: ঈমান শুধু আশা করার জিনিস নয়, সাজগোজের জিনিসও নয়। মানুষ নিজেকে ভালোদের একজন ভাবতে ভালোবাসে। কিন্তু কাতাদার কথা ধরলে, ভালোদের সঙ্গে তাকে বাঁধে তার কাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left to What They Picked",
+          "bn": "নিজের বাছাইয়ের হাতে ছেড়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also begins with the sense of allies, and adds at once how it ends: tomorrow they will disown one another. Further on he gives another explanation under \"it is said\": We leave them to one another in the disbelief they choose, just as tomorrow We will leave them to their leaders, who have no power to free them from the punishment. Al-Baghawi has a near relative of this, also under \"it is said\": the wrongdoers of mankind are given to those of the jinn, and those of the jinn to those of mankind, each left to the other.",
+            "bn": "কুরতুবীও শুরু করেন দোসর অর্থ দিয়ে, আর সঙ্গে সঙ্গেই বলে দেন এর শেষটা: আগামীকাল তারা একে অন্যের সঙ্গে সম্পর্ক অস্বীকার করবে। পরে তিনি 'বলা হয়েছে' বলে আরেকটি ব্যাখ্যা আনেন। তারা যে কুফরি বেছে নেয়, তাতে আমি তাদের একে অন্যের হাতে ছেড়ে দিই, যেমন আগামীকাল ছেড়ে দেব তাদের নেতাদের হাতে, যাদের আযাব থেকে তাদের ছাড়ানোর কোনো ক্ষমতা নেই। বাগাভীও 'বলা হয়েছে' বলে কাছাকাছি একটি কথা আনেন: মানুষের জালিমদের দেওয়া হয় জিনদের জালিমদের হাতে, আর জিনদের জালিমদের দেওয়া হয় মানুষের জালিমদের হাতে। এক দলকে ছেড়ে দেওয়া হয় আরেক দলের কাছে।"
+          },
+          {
+            "en": "Both support this from 4:115, nuwallihi ma tawalla, where the same verb says that a man is turned over to what he himself turned to; the reflection on 4:115 follows that phrase. As-Sa'di, in his own comment on the verse, describes what such company does to a person. Every wrongdoer is given a wrongdoer like himself, who goads him towards evil and urges him to it, makes good look small to him and drives him away from it. He counts this among Allah's great punishments, dreadful in its effect.",
+            "bn": "দুজনেই এর পক্ষে ৪:১১৫ আয়াতের কথা আনেন, নুওয়াল্লিহী মা তাওয়াল্লা। সেখানে একই ক্রিয়া বলে, মানুষ নিজে যেদিকে ফিরেছে, তাকে সেদিকেই ফিরিয়ে দেওয়া হয়। ৪:১১৫ আয়াতের আলোচনায় কথাটি বিস্তারিত আছে। এমন সঙ্গ মানুষের কী করে, সা'দী এ আয়াতের ব্যাখ্যায় নিজের ভাষায় তা বলেন। প্রত্যেক জালিমকে দেওয়া হয় তারই মতো এক জালিম। সে তাকে মন্দের দিকে উসকায়, মন্দ কাজে উৎসাহ দেয়, ভালো কাজকে তার চোখে তুচ্ছ করে তোলে আর তা থেকে দূরে সরিয়ে দেয়। সা'দীর মতে এটা আল্লাহর বড় শাস্তিগুলোর একটি, যার পরিণাম ভয়াবহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wrongdoer Meets His Match",
+          "bn": "জালিমের সামনে আরেক জালিম"
+        },
+        "p": [
+          {
+            "en": "The reading of power has other supporters. Ma'arif al-Qur'an relates it from Ibn 'Abbas (RA), 'Abdullah ibn az-Zubayr (RA), Ibn Zayd, Malik ibn Dinar and others, and calls it correct as well. The Muyassar places it in this world: as We set the devils of the jinn over the disbelievers of mankind, so We set human wrongdoers over one another, because of their sins. Ibn Kathir sums up: We set some of them over others, destroy some by means of others, and take retribution on some through others, as a recompense for their wrong and transgression. Al-Baghawi puts it briefly: the wrongdoer is taken to task by the wrongdoer.",
+            "bn": "কর্তৃত্ব অর্থের পক্ষে আরও অনেকে আছেন। মাআরিফুল কুরআন এটি আনে ইবন আব্বাস (রাঃ), আবদুল্লাহ ইবন যুবাইর (রাঃ), ইবন যায়দ, মালিক ইবন দীনার ও অন্যদের থেকে, আর এ অর্থকেও সঠিক বলে। মুয়াসসার একে এই দুনিয়ার ব্যাপার বলে ধরে: জিন শয়তানদের যেমন মানুষের মধ্যকার কাফিরদের উপর চাপিয়ে দিয়েছি, তেমনি মানুষের জালিমদেরও একে অন্যের উপর চাপিয়ে দিই, তাদের গুনাহের কারণে। ইবন কাসীর সারকথায় বলেন, আমি তাদের কতককে কতকের উপর কর্তৃত্ব দিই, একজনকে দিয়ে আরেকজনকে ধ্বংস করি, একজনকে দিয়ে আরেকজনের শাস্তি দিই। এটা তাদের জুলুম আর সীমালঙ্ঘনের প্রতিফল। বাগাভী বলেন অল্প কথায়: জালিমকে পাকড়াও করা হয় জালিমকে দিয়েই।"
+          },
+          {
+            "en": "Al-Qurtubi hears a warning in it: if the wrongdoer does not hold back from his wrong, Allah sets another wrongdoer over him. He passes on advice from Fudayl ibn 'Iyad for whoever happens to be watching: when you see one wrongdoer taking revenge on another, stop, and look at it in wonder. Ibn Kathir quotes a poet to the same effect, that there is no hand without Allah's hand above it, and no wrongdoer who will not be tried by a wrongdoer. None of them makes the second man just. He is a wrongdoer too.",
+            "bn": "কুরতুবী এতে শোনেন এক হুঁশিয়ারি: জালিম যদি জুলুম থেকে হাত না গুটায়, আল্লাহ তার উপর আরেক জালিমকে চাপিয়ে দেন। যে দূর থেকে দেখছে, তার জন্য তিনি ফুদাইল ইবন ইয়াদের একটি উপদেশ আনেন: এক জালিমকে আরেক জালিমের উপর প্রতিশোধ নিতে দেখলে থামো, আর বিস্ময় নিয়ে তাকিয়ে দেখো। একই ভাবের একটি কবিতার চরণ আনেন ইবন কাসীর: এমন কোনো হাত নেই যার উপরে আল্লাহর হাত নেই, আর এমন কোনো জালিম নেই যাকে আরেক জালিমের হাতে ভুগতে হবে না। এঁদের কেউই দ্বিতীয়জনকে ন্যায়বান বলেন না। সে-ও জালিম।"
+          },
+          {
+            "en": "Ibn Kathir, al-Baghawi and al-Qurtubi all bring a short report here about the one who helps a wrongdoer. Ibn Kathir takes it from Ibn 'Asakir, with a chain to the Prophet ﷺ, and calls it gharib. Ma'arif al-Qur'an relays others about those placed in charge of people, without a grading. They are only mentioned here, and nothing in this article rests on them. No commentary read here ties to this verse a hadith of the Prophet ﷺ that it names as sound.",
+            "bn": "যে জালিমকে সাহায্য করে, তার সম্পর্কে একটি ছোট বর্ণনা এখানে ইবন কাসীর, বাগাভী ও কুরতুবী তিনজনই আনেন। ইবন কাসীর সেটি নেন ইবন আসাকির থেকে, নবী ﷺ পর্যন্ত সনদসহ, আর একে গরীব বলেন। মানুষের দায়িত্বে যাদের বসানো হয়, তাদের নিয়ে মাআরিফুল কুরআন আরও কয়েকটি বর্ণনা আনে, কিন্তু সেগুলোর মান জানায় না। এখানে এগুলোর শুধু উল্লেখটুকু থাকল, এ লেখার কোনো কথা এগুলোর উপর দাঁড়িয়ে নেই। যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর এমন কোনো হাদীস জোড়েনি, যাকে সে সহীহ বলে উল্লেখ করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Race Nor Homeland",
+          "bn": "বংশ নয়, দেশও নয়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an reports the first sense, joining together, from Sa'id ibn Jubayr, Qatada and others, and sets it on the Day of Resurrection. People will not be grouped there by race, nation, colour or language, it says, but by deeds and character. It compares 81:7, when the souls are paired, with the explanation of 'Umar (RA) that those who did one kind of deed, good or bad, will be put together. His proof, it says, was 37:22, the command to gather those who did wrong with their kinds; the reflection on 37:22 takes up that pairing.",
+            "bn": "প্রথম অর্থটি, মানে মিলিয়ে দেওয়া, মাআরিফুল কুরআন আনে সাঈদ ইবন জুবাইর, কাতাদা ও অন্যদের থেকে, আর একে রাখে কিয়ামতের দিনে। সেদিন মানুষের দল হবে না বংশ, জাতি, গায়ের রং বা ভাষা দিয়ে, দল হবে আমল আর চরিত্র দিয়ে। পাশে আনে ৮১:৭ আয়াত, যখন প্রাণগুলোকে জোড়ায় জোড়ায় মেলানো হবে। উমর (রাঃ)-এর ব্যাখ্যায় এর মানে, ভালো হোক বা মন্দ, যারা একই ধরনের কাজ করেছে তাদের একসঙ্গে করা হবে। মাআরিফ বলে, এর প্রমাণ হিসেবে তিনি এনেছেন ৩৭:২২ আয়াত, যেখানে জালিমদের তাদেরই মতো লোকদের সঙ্গে জড়ো করার হুকুম। সেই জোড়ার কথা আছে ৩৭:২২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "A small sample of that sorting, Ma'arif goes on, can be seen already. A good person is drawn to good people, and their company opens new ways of doing good and firms up his resolve. Someone who does evil keeps to his own kind too; the company adds to his evil, and the doors of good close on him one after another. It calls this a cash punishment, paid here before the one that is deferred. The same law therefore carries good news: among the rewards of a good deed is a good companion.",
+            "bn": "মাআরিফ এরপর বলে, সেই বাছাইয়ের ছোট একটা নমুনা এখনই দেখা যায়। ভালো মানুষ ভালো মানুষের দিকে টান অনুভব করে। তাদের সঙ্গ তার সামনে ভালো কাজের নতুন নতুন পথ খুলে দেয়, মনের জোরও বাড়ায়। যে মন্দ করে, সে-ও নিজের মতো লোকের সঙ্গেই থাকে। সেই সঙ্গ তার মন্দ বাড়ায়, আর ভালোর দরজাগুলো একে একে তার সামনে বন্ধ হতে থাকে। মাআরিফের ভাষায় এটা নগদ শাস্তি, বাকি শাস্তির আগেই এখানে হাতে হাতে পাওয়া। তাহলে একই নিয়মে সুখবরও আছে: ভালো কাজের পুরস্কারের একটা হলো ভালো সঙ্গী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Earning Was Their Own",
+          "bn": "কামাই তাদের নিজেদের"
+        },
+        "p": [
+          {
+            "en": "The verse closes with its reason, bima kanu yaksibun, for what they used to earn. At-Tabari explains it as the acts of disobedience to Allah that they earned and did. As-Sa'di is firmest here: the sin is the wrongdoer's own, he brought the harm in upon himself, and as-Sa'di quotes the words of 41:46, your Lord is not ever unjust to His servants. So the reason given here belongs to the wrongdoer and to his own deeds. It is not said of the people he wronged.",
+            "bn": "আয়াত শেষ হয় কারণটা জানিয়ে: বিমা কানূ ইয়াকসিবূন, তারা যা উপার্জন করত তার কারণে। তাবারীর ব্যাখ্যায় এর মানে আল্লাহর নাফরমানির সেই কাজগুলো, যা তারা কামাই করত আর করে যেত। সা'দী এখানে সবচেয়ে জোর দিয়ে বলেন: গুনাহ জালিমের নিজের, ক্ষতিটা সে নিজেই নিজের ঘরে ডেকে এনেছে। সঙ্গে আনেন ৪১:৪৬ আয়াতের কথা: আপনার রব বান্দাদের উপর জুলুম করেন না। তাহলে এখানে যে কারণ বলা হলো, তা জালিমের আর তার নিজের কাজের। সে যাদের উপর জুলুম করেছে, কথাটা তাদের নিয়ে নয়।"
+          },
+          {
+            "en": "The wording also answers a verse two places back. 6:127 promised the Home of Peace and ended: He will be their Wali because of what they used to do. Here the same root w-l-y returns, and the same bima kanu, because of what they used to. There the people have Allah Himself as their Wali; here the wrongdoers are given only each other. 45:19 sets the two side by side in one sentence: the wrongdoers are allies of one another, and Allah is the ally of the righteous. This pairing is an observation from the wording, not a commentator's statement.",
+            "bn": "কথাগুলো দুই আয়াত আগের একটি কথার জবাবও বটে। ৬:১২৭ আয়াত শান্তির ঘরের প্রতিশ্রুতি দিয়ে শেষ হয়েছিল এভাবে: তাদের আমলের কারণে তিনিই তাদের ওয়ালী। এখানে সেই একই ধাতু ও-ল-য় ফিরে আসে, ফিরে আসে একই বিমা কানূ, তারা যা করত তার কারণে। সেখানে মানুষগুলোর ওয়ালী স্বয়ং আল্লাহ। এখানে জালিমদের ভাগ্যে জোটে কেবল একে অন্য। ৪৫:১৯ আয়াত দুটোকে এক বাক্যে পাশাপাশি রাখে: জালিমরা একে অন্যের দোসর, আর আল্লাহ মুত্তাকীদের বন্ধু। এই মিলটুকু আয়াতের শব্দ থেকে দেখা, কোনো তাফসীরকারের কথা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Described, Never Named",
+          "bn": "বর্ণনা আছে, নাম নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes wrongdoers of the jinn and of mankind, and what their own deeds bring on them. It names no living person, people or country, and it licenses nothing against any living person or community. It is not a label to fix on anyone today, and it gives no one the right to announce why a people is suffering. Who is a wrongdoer, and what anyone has earned, Allah knows best. What is left to me is my own conduct.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জিন ও মানুষের মধ্যকার জালিমদের কথা বলে, আর বলে তাদের নিজেদের কাজ তাদের উপর কী ডেকে আনে। জীবিত কোনো মানুষ, জাতি বা দেশের নাম এতে নেই, আর জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এতে নেই। আজকের কারও নামের সঙ্গে জুড়ে দেওয়ার তকমা এটা নয়। কোনো জাতি কেন কষ্টে আছে, তা ঘোষণা করার অধিকারও এ আয়াত কাউকে দেয় না। কে জালিম, আর কার কামাই কী, তা আল্লাহই ভালো জানেন। আমার ভাগে থাকে আমার নিজের আচরণ।"
+          },
+          {
+            "en": "Nor may it be turned on someone who has been hurt. The verse says that wrongdoers are given to wrongdoers. It does not say that everyone who suffers wrong was a wrongdoer, and no one should tell a person harmed at home, at work or in the street that this verse explains what was done to them. Whoever harmed them finds no cover here either. He cannot call himself the hand of Allah's justice, for the verse's name for him is zalim, and al-Qurtubi calls its message a threat to the wrongdoer.",
+            "bn": "যে মানুষ আঘাত পেয়েছে, তার দিকেও আয়াতটি তাক করা যাবে না। আয়াত বলে, জালিমদের দেওয়া হয় জালিমদের হাতে। যার উপরই জুলুম হয়েছে সে-ই জালিম ছিল, এমন কথা আয়াত বলে না। ঘরে, কাজের জায়গায় বা রাস্তায় যে নির্যাতিত হয়েছে, তাকে কারও বলা উচিত নয় যে তার সঙ্গে যা হয়েছে, এ আয়াতই তার ব্যাখ্যা। যে তাকে আঘাত করেছে, সে-ও এখানে কোনো আড়াল পায় না। নিজেকে সে আল্লাহর ইনসাফের হাত বলে দাবি করতে পারে না, কারণ আয়াতে তার নাম জালিম। আর কুরতুবীর কথায়, এ আয়াতের বার্তা জালিমের জন্য হুমকি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Changing Company While I Can",
+          "bn": "সময় থাকতে সঙ্গ বদলানো"
+        },
+        "p": [
+          {
+            "en": "Who is the wrongdoer, then? Al-Qurtubi casts the net close to home. The verse takes in, he says, everyone who wrongs himself or wrongs those in his charge, the merchant who wrongs people in his trade, the thief, and others. That brings it down to short measure, a wage held back, a temper let loose on those who cannot answer. 9:71 shows the other alliance: believing men and women are allies of one another, who enjoin what is right and forbid what is wrong. Such allies do the reverse of what as-Sa'di's bad companion does.",
+            "bn": "তাহলে জালিম কে? কুরতুবী উত্তরটা নিয়ে আসেন একেবারে ঘরের কাছে। তাঁর মতে আয়াতের আওতায় পড়ে এমন প্রত্যেকে, যে নিজের উপর জুলুম করে বা নিজের অধীনদের উপর জুলুম করে, যে ব্যবসায়ী কেনাবেচায় মানুষকে ঠকায়, যে চুরি করে, এবং আরও অনেকে। তখন কথাটা এসে দাঁড়ায় মাপে কম দেওয়ায়, আটকে রাখা মজুরিতে, আর যারা জবাব দিতে পারে না তাদের উপর রাগ ঝাড়ায়। অন্য রকম দোস্তির একটি ছবি আছে ৯:৭১ আয়াতে। মুমিন পুরুষ ও মুমিন নারী একে অন্যের বন্ধু, তারা ভালো কাজের হুকুম দেয় আর মন্দ থেকে ফেরায়। সা'দীর সেই মন্দ সঙ্গী যা করে, এমন বন্ধু করে ঠিক তার উল্টো।"
+          },
+          {
+            "en": "Two general narrations, not attached to this verse, show the way out. In al-Bukhari (2444) a brother who does wrong is helped by being held back from it; the reflection on 28:18 has the wording. In al-Bukhari (2449) whoever has wronged another is told to seek that person's forgiveness before a Day when there will be no money; that wording is at 2:123. And 5:39 uses this verse's own root: whoever repents after his zulm and reforms, Allah will turn to him in forgiveness. So whose company are my deeds choosing for me, and whom have I still to repay?",
+            "bn": "দুটি সাধারণ হাদীস বেরোনোর পথ দেখায়, যদিও এগুলো এ আয়াতের সঙ্গে যুক্ত নয়। বুখারীর একটি হাদীসে (২৪৪৪) আছে, ভাই জুলুম করলে তাকে সাহায্য করার উপায় হলো তাকে জুলুম থেকে ফিরিয়ে রাখা। পুরো কথাটি আছে ২৮:১৮ আয়াতের আলোচনায়। বুখারীর আরেকটি হাদীসে (২৪৪৯) আছে, যে কারও উপর জুলুম করেছে, সে যেন সেই দিনের আগেই তার কাছে মাফ চেয়ে নেয়, যেদিন কোনো টাকাপয়সা থাকবে না। সেটির পুরো কথা আছে ২:১২৩ আয়াতের আলোচনায়। আর ৫:৩৯ আয়াতে আছে এ আয়াতেরই ধাতু: যে নিজের জুলুমের পর তওবা করে ও নিজেকে শুধরে নেয়, আল্লাহ ক্ষমা নিয়ে তার দিকে ফেরেন। তাহলে আমার কাজ আমার জন্য কার সঙ্গ বেছে নিচ্ছে? কার পাওনা মেটানো এখনো বাকি?"
+          }
+        ]
+      }
+    ]
+  },
   "6:130": {
     "sections": [
       {
