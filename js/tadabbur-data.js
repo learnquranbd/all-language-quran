@@ -79581,6 +79581,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Live so that you arrive with a good deed still in your hands, beginning with sincere faith in Allah alone; He repays with better than it, and with safety on that Day of terror.",
     "lessonBn": "এমনভাবে বাঁচুন, যেন নেক আমল হাতে নিয়েই পৌঁছাতে পারেন। শুরুটা হোক এক আল্লাহর প্রতি খাঁটি ঈমান দিয়ে। তিনি দেবেন তার চেয়েও উত্তম প্রতিদান, আর আতঙ্কের সেই দিনে নিরাপত্তা।"
+  },
+  "42:24": {
+    "reflectionEn": "They said the worst thing that can be said of a messenger: he has made up a lie and put Allah's name on it. He is not told here to defend himself. Allah answers, and the answer turns to him: if Allah willed, He would seal your heart. The charge belongs to those who made it. The Qur'an kept coming, and his heart stayed open to it. Then the verse looks further than that one quarrel. Allah wipes out falsehood and makes the truth stand by His words, and He knows what every breast holds. Some days I am the one misjudged, and I want to win the argument by nightfall. On others I am the one passing on a charge I never checked. He knows which day this is.",
+    "reflectionBn": "একজন রাসূলকে এর চেয়ে বড় অপবাদ দেওয়া যায় না: তিনি নাকি মিথ্যা বানিয়ে তা আল্লাহর নামে চালিয়েছেন। এখানে তাঁকে নিজের সাফাই গাইতে বলা হয়নি। জবাব দিচ্ছেন আল্লাহ নিজে, আর সে জবাব তাঁর দিকেই ফেরানো: আল্লাহ চাইলে আপনার অন্তরে মোহর মেরে দিতেন। অপবাদের দায় তাদেরই, যারা তা দিয়েছে। কুরআন আসা থামেনি, তাঁর অন্তরও তার জন্য খোলাই থেকেছে। এরপর আয়াতটি সেই এক বিবাদ ছাড়িয়ে দূরে তাকায়। আল্লাহ মিথ্যাকে মুছে দেন, নিজের কথা দিয়ে সত্যকে দাঁড় করান, আর কার বুকে কী আছে তা তিনি জানেন। কোনো দিন ভুল বোঝা হয় আমাকেই, আর আমি চাই সন্ধ্যার আগেই তর্কে জিততে। কোনো দিন আবার আমিই যাচাই না করা অভিযোগ ছড়িয়ে দিই। আজ কোন দিন, তা তিনি জানেন।",
+    "pointsEn": [
+      "When I am called a liar over something true, what do I reach for first: my temper, my proof, or my Lord?",
+      "Which accusation have I repeated lately without knowing whether it was so?",
+      "What do I hold in my heart of the Qur'an, and when did I last thank Allah that it is still there?",
+      "Where have I seen a falsehood look strong for a while and then fade?",
+      "If what is in my breast about a certain person were read out today, would it match what I say of them?"
+    ],
+    "pointsBn": [
+      "সত্য কথা বলেও যখন মিথ্যুক উপাধি জোটে, আমি প্রথমে কীসের দিকে হাত বাড়াই: রাগ, প্রমাণ, নাকি আমার রব?",
+      "সত্য কি না না জেনেই ইদানীং কোন অভিযোগটা আমি অন্যের কানে তুলেছি?",
+      "কুরআনের কতটুকু আমার অন্তরে আছে? তা যে এখনো রয়ে গেছে, সে জন্য শেষ কবে আল্লাহর শোকর করেছি?",
+      "কোন মিথ্যাকে আমি কিছুদিন খুব জোরালো দেখেছি, তারপর মিলিয়ে যেতেও দেখেছি?",
+      "বিশেষ কোনো মানুষকে নিয়ে আমার বুকের ভেতরে যা আছে, আজ তা পড়ে শোনানো হলে আমার মুখের কথার সঙ্গে কি মিলত?"
+    ],
+    "lessonEn": "When a true word of yours is called a lie, stay honest and patient, for Allah knows what hearts hold, wipes out falsehood and makes the truth stand.",
+    "lessonBn": "আপনার সত্য কথাকে কেউ মিথ্যা বললে সততা আর সবর ধরে রাখুন। অন্তরের খবর আল্লাহ জানেন, মিথ্যাকে তিনিই মুছে দেন, সত্যকে তিনিই দাঁড় করান।"
   }
 };
 

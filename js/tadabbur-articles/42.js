@@ -2243,6 +2243,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "42:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "Accused, and Answered by Allah",
+          "bn": "অপবাদ তাঁকে, জবাব আল্লাহর"
+        },
+        "p": [
+          {
+            "en": "Am yaquluna iftara 'ala Allahi kadhiban: or do they say, he has invented a lie against Allah? Al-Qurtubi hears the surah completing a thought. In 42:15 the Prophet ﷺ was told to say, I believe in whatever Book Allah has sent down, and 42:17 said that Allah sent down the Book in truth. To finish the explanation, the verse now brings out what the other side says of that Book. Al-Qurtubi names the speakers as the disbelievers of Quraysh, al-Baghawi as those of Makkah, and at-Tabari as the idolaters.",
+            "bn": "আম ইয়াকূলূনাফতারা আলাল্লাহি কাযিবা: নাকি তারা বলে, তিনি আল্লাহর নামে মিথ্যা বানিয়েছেন? কুরতুবীর মতে সূরার আগের একটা কথা এখানে এসে পূর্ণ হচ্ছে। ৪২:১৫ আয়াতে নবী ﷺ-কে বলতে বলা হয়েছিল, আল্লাহ যে কিতাবই নাযিল করেছেন আমি তাতে ঈমান এনেছি। ৪২:১৭ আয়াতে এসেছে, আল্লাহ সত্যসহ কিতাব নাযিল করেছেন। বয়ানটা সম্পূর্ণ করতে এবার এল সেই কিতাব নিয়ে অপর পক্ষের কথা। বক্তা কারা? কুরতুবী বলেন কুরাইশের কাফিররা, বাগাভী বলেন মক্কার কাফিররা, আর তাবারী বলেন মুশরিকরা।"
+          },
+          {
+            "en": "The opening am is heard as a question or as a turn. Al-Qurtubi treats its mim as a connective, so the sense is simply, do they say he has invented? Al-Baghawi glosses it bal yaquluna, rather, they say, and the Muyassar joins both: rather, do these idolaters say it? In 10:38, 11:13 and 46:8, where the charge is that he invented the Qur'an, a command follows at once: say. Here no such command comes. The reply speaks about Allah's own will, and it is addressed to the man who was accused.",
+            "bn": "শুরুর 'আম' শব্দটি কেউ শোনেন প্রশ্ন হিসেবে, কেউ কথার মোড় ঘোরা হিসেবে। কুরতুবীর কাছে এর মীম কেবল সংযোগের অক্ষর, অর্থ তাই সোজা: তারা কি বলে তিনি বানিয়েছেন? বাগাভী অর্থ করেন 'বাল ইয়াকূলূনা', বরং তারা বলে। মুয়াসসার দুটোকে মেলায়: বরং এই মুশরিকরা কি এমন কথা বলে? ১০:৩৮, ১১:১৩ ও ৪৬:৮ আয়াতে, যেখানে অভিযোগ ছিল তিনি কুরআন বানিয়েছেন, সঙ্গে সঙ্গেই হুকুম আসে: বলুন। এখানে তেমন হুকুম নেই। জবাবটি আল্লাহর নিজের ইচ্ছার কথা বলে, আর তা বলা হয় যাঁকে অপবাদ দেওয়া হয়েছে তাঁকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Worst Name for a Messenger",
+          "bn": "রাসূলের নামে জঘন্যতম কথা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari puts the charge in their voice: Muhammad brought what he recites to us as a fabrication from himself. As-Sa'di calls it an audacity and a lie on their part, the ugliest thing they could have thrown at him, and he adds that they knew his truthfulness and his trustworthiness. Al-Bukhari (7) preserves an admission of the kind: Abu Sufyan (RA), still an opponent then, told Heraclius that they had never accused him of lying before he made his claim. That exchange is quoted in the reflection on 26:125.",
+            "bn": "তাবারী অভিযোগটা তাদের মুখের ভাষাতেই তুলে ধরেন: মুহাম্মাদ আমাদের যা পড়ে শোনান, তা তাঁর নিজের বানানো। সা'দীর ভাষায় এ ছিল তাদের দুঃসাহস আর মিথ্যা, তাঁর দিকে ছুড়ে দেওয়া সবচেয়ে কুৎসিত কথা। অথচ তাঁর সত্যবাদিতা আর আমানতদারি তাদের জানা ছিল, সে কথাও তিনি যোগ করেন। এমন এক স্বীকারোক্তি বুখারীতে (৭) আছে। আবু সুফিয়ান (রাঃ) তখনো বিরোধী শিবিরে। হিরাক্লিয়াসকে তিনি জানিয়েছিলেন, এই দাবির আগে তাঁরা কখনো তাঁকে মিথ্যার অভিযোগ দেননি। কথোপকথনটি উদ্ধৃত আছে ২৬:১২৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "As-Sa'di then shows how far the accusation reaches. It is a slur on Allah Himself, he says, for on their claim Allah had let a great corruption be preached openly in His name and then supported the preacher with plain miracles and compelling proofs. The Qur'an has its own measure for what they alleged: 6:21 asks who does greater wrong than whoever invents a lie against Allah. They were laying that wrong, the gravest kind, on the man who had warned them against it.",
+            "bn": "অপবাদটা কতদূর গড়ায়, এরপর সা'দী তা দেখান। তাঁর মতে এ খোদ আল্লাহর শানে দোষ দেওয়া। কারণ তাদের দাবি মানলে দাঁড়ায়, আল্লাহ নিজের নামে এক বিরাট ফাসাদের প্রকাশ্য প্রচার চলতে দিয়েছেন, তার উপর সেই প্রচারককে স্পষ্ট মুজিযা আর অকাট্য দলিল দিয়ে সাহায্যও করেছেন। তারা যা বলছিল, কুরআনে তার ওজন মাপা আছে। ৬:২১ আয়াতের প্রশ্ন: আল্লাহর নামে যে মিথ্যা বানায়, তার চেয়ে বড় যালিম কে? যিনি তাদের এ থেকে সাবধান করেছিলেন, সবচেয়ে ভারী সেই যুলুমের দায় তারা চাপাচ্ছিল তাঁরই উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If He Willed, a Seal",
+          "bn": "তিনি চাইলে একটি মোহর"
+        },
+        "p": [
+          {
+            "en": "Fa-in yasha'i Allahu yakhtim 'ala qalbika: if Allah willed, He would seal your heart. The reading most of these commentators carry is about the Qur'an itself. Qatada, in at-Tabari, says: and He would make you forget the Qur'an. At-Tabari adopts it, as-Suddi glosses yakhtim as He would stamp, and Ibn Kathir says Allah would have stamped the heart and taken back what He had given of the Qur'an. All of this stands under a condition. Ibn Kathir words it: if you had invented a lie against Him, as these ignorant people claim.",
+            "bn": "ফাইঁ ইয়াশাইল্লাহু ইয়াখতিম আলা কালবিক: আল্লাহ চাইলে আপনার অন্তরে মোহর মেরে দিতেন। এই তাফসীরকারদের বেশির ভাগ যে ব্যাখ্যা আনেন, তা খোদ কুরআনকে নিয়ে। তাবারীতে কাতাদার কথা: তখন তিনি আপনাকে কুরআন ভুলিয়ে দিতেন। তাবারী নিজেও এ অর্থ নেন। সুদ্দী ইয়াখতিমের অর্থ বলেন ছাপ মেরে দেওয়া। ইবন কাসীর বলেন, আল্লাহ অন্তরে ছাপ মেরে দিতেন আর কুরআনের যা দিয়েছিলেন তা ফিরিয়ে নিতেন। তবে সবটাই শর্তের অধীন। ইবন কাসীরের ভাষায় শর্তটা এই: যদি আপনি তাঁর নামে মিথ্যা বানাতেন, যেমনটা এই অজ্ঞ লোকেরা দাবি করে।"
+          },
+          {
+            "en": "A sealed heart is a phrase the Qur'an uses elsewhere for people who shut out guidance, in 2:7 and 45:23, and as a question put to the deniers in 6:46. Here the same verb stands beside the heart of the Prophet ﷺ, and it stands inside an if. At-Tabari explains for whom the sentence is meant: it is Allah informing those who disbelieved in Him and claimed that Muhammad had made up this Qur'an, telling them what He would have done had that been so. Al-Qurtubi and al-Baghawi say the same after quoting Qatada.",
+            "bn": "অন্তরে মোহরের কথা কুরআনে অন্যত্রও আছে। ২:৭ ও ৪৫:২৩ আয়াতে তা এসেছে হেদায়াতের পথ বন্ধ করা মানুষদের নিয়ে, আর ৬:৪৬ আয়াতে অস্বীকারকারীদের সামনে রাখা এক প্রশ্নে। এখানে সেই একই ক্রিয়া এসেছে নবী ﷺ-এর অন্তরের পাশে, তবে 'যদি'র ভেতরে। কথাটা আসলে কাদের শোনানো, তাবারী তা খুলে বলেন। যারা আল্লাহকে অস্বীকার করেছে আর দাবি করেছে মুহাম্মাদ এ কুরআন বানিয়েছেন, আল্লাহ তাদেরই জানাচ্ছেন, এমন হলে তিনি কী করতেন। কাতাদার কথা উদ্ধৃত করে কুরতুবী আর বাগাভীও এ কথাই বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or a Heart Bound With Patience",
+          "bn": "নাকি সবরে বাঁধা অন্তর"
+        },
+        "p": [
+          {
+            "en": "Mujahid hears the sentence quite differently. In al-Baghawi, who places this view first, he says: He would bind your heart with patience, so that their harm, and their saying that you are an inventor, would not weigh on you. Al-Qurtubi gives it from Mujahid and Muqatil together: no hardship from their words would enter your heart. On this reading the seal is a kindness. It closes the heart against pain, and the verse consoles a man who has just been called a liar by his own people.",
+            "bn": "মুজাহিদ বাক্যটি শোনেন একেবারে অন্যভাবে। বাগাভী তাঁর মতটাই আগে আনেন: আল্লাহ সবর দিয়ে আপনার অন্তর বেঁধে দেবেন, যাতে তাদের দেওয়া কষ্ট আর আপনাকে মিথ্যা রচনাকারী বলা আপনার উপর ভারী না হয়। কুরতুবী কথাটা আনেন মুজাহিদ ও মুকাতিল দুজনের নামে: তাদের কথার কোনো কষ্ট আপনার অন্তরে ঢুকবে না। এ ব্যাখ্যায় মোহর এক রহমত। তা অন্তরকে বন্ধ করে কষ্টের দিক থেকে। নিজের কওমের মুখে এইমাত্র যিনি মিথ্যুক অপবাদ শুনলেন, আয়াতটি তাঁকে সান্ত্বনা দিচ্ছে।"
+          },
+          {
+            "en": "Al-Qurtubi lists more. An unnamed view is that Allah, if He willed, would take away your discernment. Ibn 'Isa words it as a supposition: had you so much as told yourself to invent a lie against Allah, your heart would have been stamped. Another view, which al-Qushayri mentions, turns the words away from the Prophet ﷺ altogether: if Allah wills, He will seal the hearts and tongues of the disbelievers and hasten their punishment, so the address is to him and they are the ones meant. Al-Qurtubi sets these beside Qatada's and Mujahid's without choosing, and they are left so here.",
+            "bn": "কুরতুবীর তালিকা আরও লম্বা। নাম না দেওয়া এক মত হলো, আল্লাহ চাইলে আপনার ভালোমন্দ চেনার শক্তি তুলে নিতেন। ইবন ঈসা কথাটা বলেন কল্পিত শর্ত হিসেবে: আল্লাহর নামে মিথ্যা বানানোর কথা যদি আপনি মনে মনেও ভাবতেন, তবে আপনার অন্তরে ছাপ পড়ে যেত। কুশাইরীর উল্লেখ করা আরেক মতে কথাটা নবী ﷺ-কে নিয়েই নয়: আল্লাহ চাইলে কাফিরদের অন্তর আর জিহ্বায় মোহর মেরে দেবেন, তাদের শাস্তি দ্রুত আনবেন। অর্থাৎ সম্বোধন তাঁকে, উদ্দেশ্য তারা। কাতাদা আর মুজাহিদের মতের পাশে কুরতুবী এগুলো রেখে দেন, কোনোটা বেছে নেন না। এখানেও সেভাবেই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An If That Clears Him",
+          "bn": "যে 'যদি' তাঁকে নির্দোষ দেখায়"
+        },
+        "p": [
+          {
+            "en": "None of these readings lays a fault on the Prophet ﷺ. The lie belongs to the accusers, and on the first reading the condition is there to expose it. As-Sa'di works the argument out. Allah was able to cut this call off at its root, by sealing the Messenger's heart so that it would take in nothing and no good would enter it, and then the whole matter would have ended. It did not end. As-Sa'di calls that a decisive proof that what he brought is true, and says no testimony from Allah could be greater.",
+            "bn": "এসব ব্যাখ্যার কোনোটিই নবী ﷺ-এর উপর কোনো দোষ রাখে না। মিথ্যাটা অভিযোগকারীদের, আর প্রথম ব্যাখ্যায় শর্তটা এসেছে তা ফাঁস করতেই। সা'দী যুক্তিটা গুছিয়ে দেন। এই দাওয়াত গোড়া থেকে কেটে দেওয়ার ক্ষমতা আল্লাহর ছিল। রাসূলের অন্তরে মোহর পড়লে তা কিছুই ধরে রাখত না, কোনো কল্যাণ সেখানে ঢুকত না, গোটা ব্যাপারটা ওখানেই শেষ হতো। কিন্তু শেষ হয়নি। সা'দীর কাছে এটাই অকাট্য দলিল যে তিনি যা এনেছেন তা সত্য। তাঁর মতে, আল্লাহর পক্ষ থেকে এর চেয়ে বড় সাক্ষ্য আর হতে পারে না।"
+          },
+          {
+            "en": "Ibn Kathir sets 69:44 to 69:47 beside this verse, where the same supposition is answered with a seizing that no one could have held back; the reflection on 69:45 takes up those words. Ma'arif al-Qur'an argues from the Qur'an as a miracle: recited by a Prophet who was not lettered, it is itself the proof of where it came from, and had anything in it been forged, his heart would have been sealed and he could never have brought such speech. What the accusers heard each day was already their answer.",
+            "bn": "এ আয়াতের পাশে ইবন কাসীর রাখেন ৬৯:৪৪ থেকে ৬৯:৪৭ আয়াত। সেখানেও একই কল্পিত শর্ত, আর তার জবাবে এমন এক পাকড়াও, যা কেউ ঠেকাতে পারত না। সে কথাগুলোর আলোচনা আছে ৬৯:৪৫ আয়াতে। মাআরিফুল কুরআন যুক্তি দেয় কুরআনের মুজিযা থেকে। যে নবী অক্ষরজ্ঞান শেখেননি, তাঁর মুখে এই তিলাওয়াতই প্রমাণ করে তা কোথা থেকে এসেছে। এতে বানানো কিছু থাকলে তাঁর অন্তরে মোহর পড়ত, এমন কালাম আনা তাঁর পক্ষে কখনো সম্ভব হতো না। অভিযোগকারীরা প্রতিদিন যা শুনছিল, জবাব ছিল তাতেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Letter Left Out",
+          "bn": "একটি অক্ষর লেখা হয়নি"
+        },
+        "p": [
+          {
+            "en": "Wa-yamhu Allahu al-batil: and Allah erases falsehood. In the written text yamhu lacks its final waw, so to the eye it could pass for another verb governed by the if, like yakhtim before it. At-Tabari and Ibn Kathir say it is not. It begins a new statement, and the waw is missing only from the script, as in 96:18 and 17:11; the reflection on 17:11 explains that spelling. In 13:39 the same verb is written with its waw. Al-Baghawi and al-Qurtubi also say, then He began afresh, though al-Qurtubi's text carries a further remark that joins the verb to yakhtim.",
+            "bn": "ওয়া ইয়ামহুল্লাহুল বাতিল: আর আল্লাহ মিথ্যাকে মুছে দেন। লিখিত পাঠে ইয়ামহু শব্দের শেষের ওয়াও নেই। তাই চোখে দেখলে মনে হতে পারে, আগের ইয়াখতিমের মতো এটিও 'যদি'র অধীন আরেকটি ক্রিয়া। তাবারী ও ইবন কাসীর বলেন, তা নয়। এখান থেকে নতুন কথা শুরু। ওয়াও বাদ পড়েছে শুধু লেখায়, যেমন ৯৬:১৮ ও ১৭:১১ আয়াতে; বানানটির ব্যাখ্যা আছে ১৭:১১ আয়াতের আলোচনায়। ১৩:৩৯ আয়াতে একই ক্রিয়া ওয়াও-সহ লেখা। বাগাভী আর কুরতুবীও বলেন, এরপর আল্লাহ নতুন করে কথা শুরু করেছেন। তবে কুরতুবীর পাঠে বাড়তি একটি মন্তব্যও আছে, যা ক্রিয়াটিকে ইয়াখতিমের সঙ্গে জুড়ে দেয়।"
+          },
+          {
+            "en": "The point matters for the meaning. If the erasing hung on the if, it would be something that might or might not happen. Standing free, as at-Tabari and Ibn Kathir read it, it is a plain statement of what Allah does. Al-Qurtubi quotes Ibn al-Anbari that the sentence is complete at your heart. He also quotes al-Kisa'i, who rearranges the words to show their sense: and Allah erases falsehood, with the Name brought forward. The supposition is over by then, and a promise has begun.",
+            "bn": "অর্থের দিক থেকে ব্যাপারটা জরুরি। মুছে দেওয়াটা 'যদি'র সঙ্গে ঝুলে থাকলে তা হতো এমন এক ব্যাপার, যা ঘটতেও পারে, না-ও পারে। তাবারী ও ইবন কাসীর যেমন পড়েন, সেভাবে আলাদা দাঁড়ালে তা আল্লাহ কী করেন তার সোজা বিবৃতি। কুরতুবী ইবনুল আম্বারীর কথা আনেন: 'আপনার অন্তরে' পর্যন্ত এসে বাক্য পূর্ণ হয়। কিসাঈর কথাও তিনি আনেন, যিনি অর্থ বোঝাতে শব্দের ক্রম বদলে নামটি আগে বসান: আর আল্লাহ মিথ্যাকে মুছে দেন। কল্পিত শর্ত ততক্ষণে শেষ, শুরু হয়ে গেছে প্রতিশ্রুতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rubbed Out, Then Made Firm",
+          "bn": "মুছে দেওয়া, তারপর দাঁড় করানো"
+        },
+        "p": [
+          {
+            "en": "Mahw means to erase, and 17:12 uses its verb for the sign of the night. At-Tabari explains it here as taking falsehood away and bringing it to nothing. Az-Zajjaj, in al-Qurtubi, hears an argument aimed at those who rejected the Prophet ﷺ: had what he brought been false, Allah would have erased it, as is His way with fabricators. Al-Baghawi applies the clause to the accusers' own words: what they say is false, and Allah will erase it. He adds that Allah did so, and raised the word of Islam.",
+            "bn": "মাহ্‌উন মানে মুছে দেওয়া। ১৭:১২ আয়াতে রাতের নিদর্শন নিয়ে এ ক্রিয়াই এসেছে। তাবারী এখানে এর ব্যাখ্যা করেন: মিথ্যাকে সরিয়ে দেওয়া, নিশ্চিহ্ন করা। কুরতুবীর উদ্ধৃতিতে যাজ্জাজ এতে শোনেন নবী ﷺ-কে অস্বীকারকারীদের বিরুদ্ধে এক যুক্তি: তিনি যা এনেছেন তা মিথ্যা হলে আল্লাহ তা মুছে দিতেন, মিথ্যা রচনাকারীদের বেলায় এটাই তাঁর রীতি। বাগাভী বাক্যটি বসান অভিযোগকারীদের কথার উপর: তারা যা বলছে তা মিথ্যা, আল্লাহ তা মুছে দেবেন। তিনি যোগ করেন, আল্লাহ তা করেছেনও, আর ইসলামের কালিমাকে উঁচু করেছেন।"
+          },
+          {
+            "en": "Wa-yuhiqqu al-haqqa bi-kalimatihi: and He establishes the truth by His words. Much the same phrase comes in 8:7 and 10:82. Which words? At-Tabari says those He sent down to the Prophet ﷺ; al-Qurtubi and al-Baghawi, the Qur'an, with Islam as the truth it makes firm. Ibn Kathir says His proofs and evidences. The Muyassar speaks of words that never change and a promise that never fails. As-Sa'di counts both the words by which Allah decrees and the words of His religion, which settle the truth in hearts.",
+            "bn": "ওয়া ইউহিক্কুল হাক্কা বিকালিমাতিহ: আর তিনি তাঁর কথা দিয়ে সত্যকে প্রতিষ্ঠিত করেন। প্রায় একই কথা ৮:৭ ও ১০:৮২ আয়াতেও আছে। কোন কথা? তাবারী বলেন, নবী ﷺ-এর উপর তিনি যা নাযিল করেছেন। কুরতুবী ও বাগাভীর মতে তা কুরআন, আর যে সত্য এতে মজবুত হয় তা ইসলাম। ইবন কাসীর বলেন, তাঁর দলিল আর প্রমাণ। মুয়াসসার বলে এমন কথা, যা কখনো বদলায় না, আর এমন ওয়াদা, যার খেলাফ হয় না। সা'দী দুটোই গোনেন: যে কথায় আল্লাহ ফয়সালা করেন, আর তাঁর দ্বীনের কথা, যা অন্তরে সত্যকে বসিয়ে দেয়।"
+          },
+          {
+            "en": "As-Sa'di is honest about how this looks from below. Falsehood may have its surge at certain times, he says, yet it ends by fading away. He goes further: part of the way Allah establishes the truth is that He lets falsehood rise to oppose it. Then the truth answers with its proofs, its light shows, and the emptiness of the other becomes clear to everyone. So a loud season of falsehood does not contradict the verse. For as-Sa'di it can be a means by which the verse is fulfilled.",
+            "bn": "নিচ থেকে ব্যাপারটা কেমন দেখায়, সা'দী তা লুকান না। তিনি বলেন, কোনো কোনো সময় মিথ্যার দাপট থাকে, তবু তার শেষ পরিণতি মিলিয়ে যাওয়া। এরপর আরও এক ধাপ এগোন: মিথ্যাকে সত্যের সামনে দাঁড়াতে দেওয়াও আল্লাহর সত্য প্রতিষ্ঠার এক উপায়। তখন সত্য তার দলিল নিয়ে জবাব দেয়, তার আলো ফুটে ওঠে, আর অন্যটির অসারতা সবার কাছে ধরা পড়ে। মিথ্যার শোরগোলের সময়টা তাই আয়াতের বিপরীত কিছু নয়। সা'দীর কাছে আয়াতের কথা পূর্ণ হওয়ার এক মাধ্যমও হতে পারে সেটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known Down to the Breast",
+          "bn": "বুকের ভেতর পর্যন্ত জানা"
+        },
+        "p": [
+          {
+            "en": "Innahu 'alimun bi-dhati as-sudur: He knows what the breasts contain. At-Tabari says nothing in them is hidden from Him. Al-Qurtubi calls the line general, covering the hearts of all servants, and records a narrower view that ties it back to the supposition. As-Sa'di names the contents: good and evil, and what is kept in without being shown. In its place the line reaches both sides of the dispute. Allah knows the heart that received the Qur'an, and He knows the hearts that called it a forgery.",
+            "bn": "ইন্নাহূ আলীমুম বিযাতিস সুদূর: বুকের ভেতরে যা আছে তিনি তা জানেন। তাবারী বলেন, সেখানকার কিছুই তাঁর কাছে গোপন নয়। কুরতুবীর মতে কথাটা ব্যাপক, সব বান্দার অন্তর এর মধ্যে পড়ে। আরেকটি সীমিত মতও তিনি আনেন, যা একে আগের কল্পিত শর্তের সঙ্গে জুড়ে দেয়। ভেতরে কী থাকে, সা'দী তা বলেন: ভালো আর মন্দ, আর যা চেপে রাখা হয়, দেখানো হয় না। এ জায়গায় বাক্যটি বিবাদের দুই পক্ষকেই ছোঁয়। যে অন্তর কুরআন গ্রহণ করেছে আল্লাহ তা জানেন, যেসব অন্তর তাকে বানানো বলেছে সেগুলোও জানেন।"
+          },
+          {
+            "en": "Al-Baghawi attaches a report from Ibn 'Abbas (RA) to this closing line, about a doubt some people had over the words on kinship in 42:23. He gives no chain and no grading here, so it is only mentioned; the reflection on 42:25 tells its outline. At the head of the verse he himself named the disbelievers of Makkah as the speakers. And what the verse describes is that accusation and the people who made it. It licenses nothing against any living person or community.",
+            "bn": "এই শেষ বাক্যের সঙ্গে বাগাভী ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা জুড়ে দেন। এর বিষয়, ৪২:২৩ আয়াতে আত্মীয়তার কথা নিয়ে কিছু লোকের মনের সংশয়। এখানে তিনি কোনো সনদ দেননি, মানও বলেননি, তাই শুধু উল্লেখ করা হলো। এর সারকথা আছে ৪২:২৫ আয়াতের আলোচনায়। আয়াতের শুরুতে তিনি নিজেই বক্তা হিসেবে মক্কার কাফিরদের নাম নিয়েছেন। আয়াতটি বর্ণনা করছে সেই অপবাদ আর যারা তা দিয়েছিল তাদের কথা। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Warning in the Word Fira",
+          "bn": "'ফিরা' শব্দের ভেতরে সতর্কতা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here brings a saying of the Prophet ﷺ on this verse. A general one, not attached to it, shares the root of iftara. In Sahih al-Bukhari (3509), Wathila ibn al-Asqa' (RA) reports that the Prophet ﷺ said: \"Verily, one of the worst lies is to claim falsely to be the son of someone other than one's real father, or to claim to have had a dream one has not had, or to attribute to me what I have not said.\" Its word for lies is al-fira. Where the published English has a dream, the Arabic says making his eye see what it did not.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের ব্যাখ্যায় নবী ﷺ-এর কোনো হাদীস আনেনি। তবে একটি সাধারণ হাদীসে, যা এ আয়াতের সঙ্গে যুক্ত নয়, ইফতারার একই ধাতুর শব্দ আছে। সহীহ বুখারীতে (৩৫০৯) ওয়াসিলা ইবনুল আসকা (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: \"নিশ্চয়ই সবচেয়ে বড় মিথ্যাগুলোর মধ্যে আছে কোনো মানুষের নিজের পিতা ছাড়া অন্য কাউকে পিতা বলে দাবি করা, কিংবা নিজের চোখকে এমন কিছু দেখানো যা চোখ দেখেনি, কিংবা আল্লাহর রাসূল ﷺ যা বলেননি তা তাঁর নামে বলা\" (আমাদের অনুবাদ)। মিথ্যার জন্য সেখানে আরবি শব্দটি 'আল-ফিরা'। চোখকে না-দেখা জিনিস দেখানোর কথাটিকে প্রকাশিত ইংরেজি অনুবাদ স্বপ্ন অর্থে নিয়েছে।"
+          },
+          {
+            "en": "So the man they accused of inventing taught his community to dread invention, even about a dream. That gives the reader something to do. Before passing on a line as his, find out whether he said it. And when your own honest word is called a lie, you need not match the noise. Say what is true, ask Allah to bind your heart with the patience Mujahid heard in this verse, and leave the erasing to Him. The next verse, 42:25, says that He accepts repentance from His servants.",
+            "bn": "যাঁকে তারা মিথ্যা বানানোর অপবাদ দিল, তিনিই উম্মতকে শিখিয়েছেন বানানো কথাকে ভয় করতে, তা একটা স্বপ্ন নিয়ে হলেও। পাঠকের জন্য এখানে কাজ আছে। কোনো কথা তাঁর নামে ছড়ানোর আগে জেনে নিন, তিনি তা বলেছেন কি না। আর আপনার সত্য কথাকে কেউ মিথ্যা বললে শোরগোলের জবাবে শোরগোল লাগে না। যা সত্য তা বলুন। মুজাহিদ এ আয়াতে যে সবরের কথা শুনেছেন, তা দিয়ে অন্তর বেঁধে দিতে আল্লাহর কাছে চান। মুছে দেওয়ার কাজটা তাঁর হাতেই থাক। পরের আয়াত ৪২:২৫ জানায়, তিনি তাঁর বান্দাদের তওবা কবুল করেন।"
+          }
+        ]
+      }
+    ]
+  },
   "42:25": {
     "sections": [
       {
