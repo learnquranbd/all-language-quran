@@ -82797,6 +82797,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Leave other people's hearts to Allah. Listen to how your own words lean, say what you mean, and let your deeds be known to Him.",
     "lessonBn": "অন্যের অন্তরের হিসাব আল্লাহর কাছে ছেড়ে দিন। নিজের কথা কোন দিকে হেলে আছে তা খেয়াল করুন, মনের কথাই মুখে বলুন, আর আমল তাঁর জানা থাকলেই যথেষ্ট মনে করুন।"
+  },
+  "9:83": {
+    "reflectionEn": "Some offers come late. The road was hard, I was asked, and I stayed where I was and felt fine about it. Then the road grew easier and I said: take me along. In this verse a group of people who could have gone are told what such an offer is worth. The reason given names more than their staying; it says they were content with it. Others were at home too, because they were ill or had nothing to travel with, and no blame touches them. Who was who is not mine to work out, then or now. What I do know is which calls I have let pass, and whether I was sorry afterwards. One of them may still be open today.",
+    "reflectionBn": "কিছু প্রস্তাব আসে দেরিতে। পথ যখন কঠিন ছিল, আমাকে ডাকা হয়েছিল। আমি জায়গা ছেড়ে নড়িনি, তাতে খারাপও লাগেনি। পরে পথ সহজ হলো, তখন বললাম: আমাকেও সঙ্গে নিন। যাওয়ার সামর্থ্য ছিল এমন একদল মানুষকে এ আয়াতে জানিয়ে দেওয়া হচ্ছে, এমন প্রস্তাবের দাম কতটুকু। কারণ হিসেবে শুধু তাদের থেকে যাওয়ার কথা বলা হয়নি, বলা হয়েছে তারা তাতে খুশি ছিল। ঘরে তো আরও অনেকে ছিলেন। কেউ অসুস্থ, কারও পথের খরচ নেই, তাঁদের গায়ে কোনো দোষ লাগে না। কে কোন দলে ছিল, সে হিসাব আমার নয়, তখনকারও না, এখনকারও না। আমি শুধু জানি কোন কোন ডাক আমি পাশ কাটিয়ে গেছি, আর পরে মন খারাপ হয়েছিল কি না। তার কোনো একটা হয়তো আজও খোলা আছে।",
+    "pointsEn": [
+      "Which good work was I asked to join when it was hard, and offered to join only once it had become easy?",
+      "When I last missed something I could have done, was I sorry, or quietly comfortable?",
+      "What have I put off so many times that putting it off no longer troubles me?",
+      "Do I treat people who stay away because of illness or hardship as if they simply did not care?",
+      "Which call is in front of me this week, and what would answering it the first time look like?"
+    ],
+    "pointsBn": [
+      "কোন ভালো কাজে কঠিন সময়ে ডাক পেয়েও যাইনি, অথচ সহজ হয়ে যাওয়ার পর নিজেই যেতে চেয়েছি?",
+      "করতে পারতাম এমন কোনো কাজ শেষবার যখন হাতছাড়া হলো, মন খারাপ হয়েছিল, নাকি ভেতরে ভেতরে আরাম লেগেছিল?",
+      "কোন কাজটা এতবার পিছিয়েছি যে এখন পিছিয়ে দিতে আর খারাপও লাগে না?",
+      "অসুস্থতা বা অভাবের কারণে যিনি আসতে পারেন না, তাঁকে কি আমি এমনভাবে দেখি যেন তাঁর কোনো গরজই নেই?",
+      "এ সপ্তাহে কোন ডাকটা আমার সামনে আছে? প্রথমবারেই সাড়া দিলে সেটা কেমন হতো?"
+    ],
+    "lessonEn": "Answer a good call while it is hard and you are able, and never grow content with staying back; what you turn down gladly today may not be yours to ask for tomorrow.",
+    "lessonBn": "ভালো কাজের ডাক কঠিন হলেও সামর্থ্য থাকতেই সাড়া দিন। পিছিয়ে থাকায় কখনো খুশি হবেন না। আজ যা হাসিমুখে ফিরিয়ে দিচ্ছেন, কাল তা চাওয়ার সুযোগ না-ও থাকতে পারে।"
   }
 };
 

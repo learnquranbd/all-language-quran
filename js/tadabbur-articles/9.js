@@ -10075,6 +10075,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:83": {
+    "sections": [
+      {
+        "h": {
+          "en": "If Allah Brings You Back",
+          "bn": "আল্লাহ যদি ফিরিয়ে আনেন"
+        },
+        "p": [
+          {
+            "en": "Fa-in raja'aka llahu ila ta'ifatin minhum: so if Allah returns you to a party of them. The Prophet ﷺ is addressed, and the road home is put in Allah's hand. Al-Baghawi and Ibn Kathir both gloss the verb as raddaka, He brought you back. From what? At-Tabari and Ibn Kathir say from this campaign of yours, and al-Baghawi names it, Tabuk. The men who were glad to sit at home belong to 9:81, and what their laughter will cost them to 9:82.",
+            "bn": "ফাইর রাজা'আকাল্লাহু ইলা তায়িফাতিম মিনহুম: আল্লাহ যদি আপনাকে তাদের কোনো দলের কাছে ফিরিয়ে আনেন। কথাটা নবী ﷺ-কে বলা, আর ঘরে ফেরার পথটা রাখা হলো আল্লাহর হাতে। বাগাভী ও ইবন কাসীর দুজনেই ক্রিয়াটির অর্থ করেন রাদ্দাকা, তিনি আপনাকে ফিরিয়ে আনলেন। কোথা থেকে? তাবারী ও ইবন কাসীর বলেন, আপনার এই অভিযান থেকে। বাগাভী নামটাও বলে দেন: তাবুক। ঘরে বসে থেকে যারা খুশি হয়েছিল তাদের কথা আছে ৯:৮১ আয়াতে, আর সেই হাসির দাম কী, তা ৯:৮২ আয়াতে।"
+          },
+          {
+            "en": "The verse's twenty-five Arabic words move in order: a return, a request, a reply, a reason, and a last command. The request is spoken of before it is made, for the sentence hangs on an if, and none of the commentaries read here reports whether these men ever came and asked. What they explain is the answer, given in advance, and why it was so firm. The Prophet ﷺ is told to say it, qul; he delivers what he was commanded. It concerns certain men around one campaign, whose hearts Allah knew, and it licenses nothing against any living person or community.",
+            "bn": "আয়াতের পঁচিশটি আরবি শব্দ ধাপে ধাপে এগোয়: ফেরা, আবদার, জবাব, কারণ, আর সবশেষে একটি হুকুম। আবদারের কথা বলা হচ্ছে আবদার করার আগেই, কারণ পুরো বাক্যটা ঝুলে আছে একটি 'যদি'র উপর। তারা পরে সত্যিই এসে অনুমতি চেয়েছিল কি না, এখানে পড়া কোনো তাফসীরে তার বর্ণনা নেই। তাফসীরকারেরা বোঝান আগেভাগে জানিয়ে দেওয়া জবাবটা, আর তা এত শক্ত কেন। নবী ﷺ-কে বলা হয়েছে কুল, আপনি বলুন। তিনি পৌঁছে দেন আদেশ পাওয়া কথাই। কথাটা একটি অভিযানকে ঘিরে নির্দিষ্ট কিছু লোককে নিয়ে, যাদের অন্তর আল্লাহর জানা ছিল। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Party, Because Not Everyone",
+          "bn": "একটি দল, কারণ সবাই নয়"
+        },
+        "p": [
+          {
+            "en": "Why a party of them, and not simply them? Al-Baghawi answers that not everyone who stayed behind from Tabuk was a hypocrite. Al-Qurtubi opens this up. Those who remained in Madinah were not all hypocrites, he says: among them were people with an excuse, and people with none whom Allah then pardoned and turned to, like the three who were left back. The reflection on 9:118 tells their story. On this reading one small word, ta'ifa, keeps a whole town from being blamed for what some of its people did.",
+            "bn": "শুধু 'তাদের' না বলে 'তাদের একটি দল' কেন? বাগাভীর জবাব: তাবুক থেকে যারা পেছনে থেকে গিয়েছিল, তারা সবাই মুনাফিক ছিল না। কুরতুবী কথাটা আরও খুলে বলেন। মদীনায় যারা ছিল তাদের সবাই মুনাফিক নয়। কারও ওজর ছিল। কারও কোনো ওজর ছিল না, পরে আল্লাহ তাঁদের মাফ করেছেন, তাঁদের তওবা কবুল করেছেন, যেমন সেই তিনজন যাঁদের বিষয় পিছিয়ে রাখা হয়েছিল। তাঁদের ঘটনা আছে ৯:১১৮ আয়াতের আলোচনায়। এভাবে পড়লে তায়িফা, ছোট এই একটি শব্দ, কয়েকজনের কাজের দায় গোটা শহরের উপর চাপতে দেয় না।"
+          },
+          {
+            "en": "Who, then, were the party? At-Tabari says a party of these hypocrites, and al-Muyassar narrows it further, those who held firm in hypocrisy. Qatada says, in at-Tabari and Ibn Kathir, that it was mentioned to them that they were twelve men; he gives no names. As-Sa'di describes them by what they did and felt: those who stayed behind without an excuse and did not grieve over it. A person could be without excuse and still be sorry, and as-Sa'di does not put that person here.",
+            "bn": "তাহলে দলটা কারা? তাবারী বলেন, এই মুনাফিকদেরই একটি দল। মুয়াসসার আরও নির্দিষ্ট করে: যারা মুনাফিকিতে অটল থেকে গেছে। তাবারী ও ইবন কাসীরের বর্ণনায় কাতাদা বলেন, তাঁদের কাছে উল্লেখ করা হয়েছে যে তারা ছিল বারোজন। কারও নাম তিনি দেন না। সা'দী তাদের চেনান কাজ আর মনের অবস্থা দিয়ে: যারা বিনা ওজরে পেছনে থেকে গেছে, আর তা নিয়ে দুঃখও পায়নি। ওজর ছিল না, তবু মনে কষ্ট আছে, এমন মানুষও তো হয়। সা'দী তাকে এই দলে ধরেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Who Went After Him",
+          "bn": "যে তিনজন পিছু পিছু গেলেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari carries a longer report from Ibn 'Abbas (RA), through Muhammad ibn Sa'd and his forebears, and gives it no grading. A man had pleaded that the heat was too severe to set out, and the command to march stood. Some men stayed behind. Then their own souls caught up with them, and they saw that they had achieved nothing by it. Three of them set off, reached the Messenger of Allah ﷺ, repented, and returned to Madinah. After that, the report says, came the passage from this verse to the words about standing at a grave in 9:84.",
+            "bn": "তাবারী ইবন আব্বাস (রাঃ) থেকে একটি লম্বা বর্ণনা এনেছেন, মুহাম্মাদ ইবন সা'দ ও তাঁর পূর্বপুরুষদের সূত্রে। বর্ণনাটির মান তিনি জানাননি। একজন বলেছিলেন গরম খুব বেশি, এখন বেরোনো যাবে না। তবু বেরোনোর হুকুম বহাল রইল। কিছু লোক পেছনে থেকে গেল। তারপর নিজেদের বিবেকই তাদের ধরে ফেলল। তারা বুঝল, এতে কিছুই পাওয়া হয়নি। তাঁদের তিনজন রওনা হয়ে রাসূলুল্লাহ ﷺ-এর কাছে পৌঁছালেন, তওবা করলেন, তারপর মদীনায় ফিরে এলেন। বর্ণনাটি বলে, এরপরই নাযিল হয় এ আয়াত থেকে ৯:৮৪ আয়াতে কবরের পাশে দাঁড়ানোর কথা পর্যন্ত অংশটুকু।"
+          },
+          {
+            "en": "The report ends by joining their repentance to 9:117 and 9:118, and relays words of the Prophet ﷺ about those who stayed, only mentioned here. One thing does not fit easily. The three of 9:118 are Ka'b ibn Malik (RA) and two fellow Companions (RA), and in his own account in al-Bukhari (4418) he was in Madinah until the Prophet ﷺ came home, and then told him the truth. The three in this report reach him on the campaign. It does not explain this; we leave it open. We take from it a contrast: regret that got up and travelled, and, in the verse, an offer kept for next time.",
+            "bn": "বর্ণনার শেষে তাঁদের তওবাকে মেলানো হয়েছে ৯:১১৭ ও ৯:১১৮ আয়াতের সঙ্গে। যারা থেকে গিয়েছিল তাদের নিয়ে নবী ﷺ-এর একটি কথাও এতে আছে, এখানে তার শুধু উল্লেখ রইল। একটা জায়গা সহজে মেলে না। ৯:১১৮ আয়াতের তিনজন হলেন কা'ব ইবন মালিক (রাঃ) ও আরও দুজন সাহাবী (রাঃ)। বুখারীতে (৪৪১৮) তাঁর নিজের বর্ণনায় নবী ﷺ ফিরে আসা পর্যন্ত তিনি মদীনাতেই ছিলেন, তারপর তাঁকে সত্য কথাটাই বলেছিলেন। অথচ এই বর্ণনার তিনজন তাঁর কাছে পৌঁছান অভিযানের পথে। বর্ণনাটি এর ব্যাখ্যা দেয় না, আমরাও প্রশ্নটা খোলা রাখলাম। আমরা এখান থেকে একটি তুলনা নিই। এক দিকে এমন অনুতাপ, যা উঠে পথে নামে। অন্য দিকে, আয়াতে, পরের বারের জন্য তুলে রাখা প্রস্তাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leave to Go, This Time",
+          "bn": "এবার যাওয়ার অনুমতি চাই"
+        },
+        "p": [
+          {
+            "en": "Fa-sta'dhanuka li-l-khuruj: and they ask your leave to go out. In this surah the same verb has been used of people asking not to go; 9:45 describes them, and in 9:86 men of means ask to be left with those who sit. Here the request is turned round, and that comparison is ours. The commentators say which going out is meant. At-Tabari has another campaign besides this one, and al-Muyassar says it would come after Tabuk. As-Sa'di adds the condition that explains the change: when they see that it is easy.",
+            "bn": "ফাসতা'যানূকা লিল খুরূজ: আর তারা আপনার কাছে বেরোনোর অনুমতি চায়। এই সূরাতেই একই ক্রিয়া এসেছে তাদের বেলায়, যারা না যাওয়ার অনুমতি চেয়েছিল। ৯:৪৫ আয়াতে তাদের পরিচয় আছে, আর ৯:৮৬ আয়াতে সচ্ছল লোকেরা চায় বসে থাকা মানুষদের সঙ্গে থেকে যেতে। এখানে আবদারটা উল্টে গেছে। তুলনাটা আমাদের নিজেদের। কোন বেরোনোর কথা, তাফসীরকারেরা তা বলে দেন। তাবারী বলেন, এটি ছাড়া অন্য কোনো অভিযানে। মুয়াসসার বলে, তাবুকের পরের কোনো অভিযানে। সা'দী একটি শর্ত জুড়ে দেন, আর তাতেই বদলটা বোঝা যায়: যখন তারা দেখবে কাজটা সহজ।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an looks inside the offer, quoting Ashraf 'Ali Thanavi's summary in Bayan al-Qur'an. Even if these people intend to take part in some later campaign, he explains, they would slip out of it when they wished, on some pretext; and since there is no faith in their hearts, no sincerity stands behind the intention. So a request can sound like eagerness and still be empty. That judgement came from Him who knew those hearts. The text hands it to the Prophet ﷺ, and to nobody after him.",
+            "bn": "মাআরিফুল কুরআন এ প্রস্তাবের ভেতরটা দেখায়, বয়ানুল কুরআনে আশরাফ আলী থানভীর সারকথা উদ্ধৃত করে। তিনি বোঝান, এরা পরের কোনো অভিযানে যাওয়ার ইচ্ছা করলেও, মন চাইলেই কোনো না কোনো ছুতোয় সরে পড়বে। আর অন্তরে ঈমান নেই বলে সেই ইচ্ছার পেছনে ইখলাসও নেই। আবদার তাই শুনতে আগ্রহের মতো হয়েও ভেতরে ফাঁকা থাকতে পারে। এ ফয়সালা এসেছে তাঁর কাছ থেকে, যিনি ওই অন্তরগুলো জানতেন। আয়াত তা জানিয়েছে নবী ﷺ-কে, তাঁর পরে আর কাউকে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never Twice, and Ever Once",
+          "bn": "দুবার 'না', একবার 'কখনো'"
+        },
+        "p": [
+          {
+            "en": "Lan takhruju ma'iya abadan wa lan tuqatilu ma'iya 'aduwwa: you will not go out with me, ever, and you will not fight an enemy with me. The refusal comes twice, and with me is said both times. Ibn Kathir calls it a reprimand and a punishment. Al-Qurtubi puts it as an order: punish them by never taking them along. As-Sa'di also says punishment, and adds what the refusal tells them: Allah will make your help unneeded. Al-Baghawi reads the first half of any journey; al-Muyassar, of any campaign and any enemy.",
+            "bn": "লান তাখরুজূ মা'ইয়া আবাদাওঁ ওয়া লান তুকাতিলূ মা'ইয়া 'আদুউওয়া: তোমরা আমার সঙ্গে কখনো বেরোবে না, আমার সঙ্গে থেকে কোনো শত্রুর বিরুদ্ধে লড়বেও না। 'না' এসেছে দুবার, আর দুবারই বলা হয়েছে 'আমার সঙ্গে'। ইবন কাসীর একে বলেন তিরস্কার ও শাস্তি। কুরতুবী বলেন আদেশের ভাষায়: তাদের শাস্তি দিন, কখনো সঙ্গে নেবেন না। সা'দীও শাস্তির কথা বলেন। এ প্রত্যাখ্যানে তাদের কী জানানো হলো, সেটাও যোগ করেন: তোমাদের ছাড়াই আল্লাহ চালিয়ে নেবেন। প্রথম অংশে বাগাভী বোঝেন যেকোনো সফর। মুয়াসসার বলে যেকোনো অভিযান, যেকোনো শত্রু।"
+          },
+          {
+            "en": "Is this a sentence passed on them, or a forecast about them? Ma'arif al-Qur'an gives two explanations. In Thanavi's explanation the Prophet ﷺ is to tell them the truth, that he does not trust their word or their deed, and so they will neither go out nor fight beside him. Most commentators, Ma'arif says, take it as a penalty in this world: even if they ask, they are not to be allowed. As-Sa'di sees a further purpose, a rebuke that would keep others from doing what they did.",
+            "bn": "এটা কি তাদের উপর দেওয়া সাজা, নাকি তাদের সম্পর্কে আগাম খবর? মাআরিফুল কুরআন দুটি ব্যাখ্যা দেয়। থানভীর ব্যাখ্যায় নবী ﷺ তাদের সত্য কথাটা জানিয়ে দেবেন: তাদের কথায় বা কাজে তাঁর আস্থা নেই, কাজেই তারা না বেরোবে, না তাঁর পাশে লড়বে। মাআরিফ বলে, বেশির ভাগ তাফসীরকারের মতে এ হলো দুনিয়াতেই দেওয়া শাস্তি: তারা নিজেরা চাইলেও অনুমতি পাবে না। সা'দী এতে আরেকটি উদ্দেশ্যও দেখেন। এটা এমন এক ভর্ৎসনা, যা দেখে অন্যেরা একই কাজ করা থেকে বিরত থাকবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Content With It, First Time",
+          "bn": "প্রথমবারেই যাতে মন ভরেছিল"
+        },
+        "p": [
+          {
+            "en": "Innakum raditum bi-l-qu'udi awwala marrah: you were content with sitting the first time. Here, says Ibn Kathir, Allah gives the reason for the refusal. At-Tabari dates the first time to the Prophet's ﷺ departure for Tabuk. The verb is worth hearing. The verse could have said only that they sat; it says they were content to. Soon after, 9:87 says of the people of means that they were content to be with those left behind. Now that choice is handed back to them as their answer.",
+            "bn": "ইন্নাকুম রাদীতুম বিল কু'ঊদি আওওয়ালা মাররাহ: প্রথমবার তোমরা বসে থাকাতেই খুশি ছিলে। ইবন কাসীর বলেন, ফিরিয়ে দেওয়ার কারণটা আল্লাহ এখানে জানিয়ে দিলেন। তাবারীর মতে প্রথমবার মানে নবী ﷺ যখন তাবুকের পথে বেরিয়েছিলেন। ক্রিয়াটি কান পেতে শোনার মতো। আয়াত শুধু বলতে পারত তারা বসে ছিল। বলেছে, তারা তাতে খুশি ছিল। একটু পরেই ৯:৮৭ সচ্ছল লোকদের বেলায় বলে, যারা পেছনে থাকে তাদের সঙ্গে থাকতে পেরেই তারা খুশি। নিজেদের যে পছন্দে তারা তৃপ্ত ছিল, জবাব হিসেবে এখন সেটাই তাদের হাতে ফিরিয়ে দেওয়া হলো।"
+          },
+          {
+            "en": "Ibn Kathir and as-Sa'di both set 6:110 beside this, where hearts and eyes are turned because people did not believe the first time. Ibn Kathir adds that a bad deed can be repaid by another after it, and a good deed by another good one; 3:155 takes up that saying. As-Sa'di draws a warning. Whoever drags his feet over a command, when the chance is there to be seized, is not helped to it afterwards, and is kept from it. We read this as a warning against delay, not a closed door of repentance: 9:118 tells of men without an excuse to whom Allah turned.",
+            "bn": "ইবন কাসীর ও সা'দী দুজনেই এর পাশে রাখেন ৬:১১০ আয়াত, যেখানে প্রথমবার ঈমান না আনায় মানুষের অন্তর ও চোখ ঘুরিয়ে দেওয়ার কথা আছে। সেখান থেকে ইবন কাসীর বলেন, মন্দ কাজের একটা প্রতিফল হলো তার পরের মন্দ কাজ, আর ভালো কাজের একটা পুরস্কার তার পরের ভালো কাজ। কথাটির আলোচনা আছে ৩:১৫৫ আয়াতে। সা'দী এখানে দেখেন একটি সতর্কবার্তা। হুকুম আছে, সুযোগও হাতের নাগালে, তবু যে গড়িমসি করে পিছিয়ে থাকে, পরে সে আর ওই কাজের তাওফীক পায় না। কাজটা তার নাগালের বাইরে চলে যায়। আমরা একে দেরি করার বিরুদ্ধে সতর্কতা হিসেবে পড়ি, তওবার দরজা বন্ধ হওয়ার কথা হিসেবে নয়। ৯:১১৮ আয়াতে এমন মানুষদের কথাই আছে, যাঁদের কোনো ওজর ছিল না, তবু আল্লাহ তাঁদের তওবা কবুল করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Are the Khalifin?",
+          "bn": "খালিফীন আসলে কারা"
+        },
+        "p": [
+          {
+            "en": "Fa-q'udu ma'a l-khalifin: so sit with those who stay behind. Who are they? From Ibn 'Abbas (RA) at-Tabari reports simply, the men. Ibn Kathir has his gloss as the men who stayed back from the campaign, al-Qurtubi as the hypocrites who stayed, and al-Baghawi as those who stayed without an excuse. Qatada says the women. Al-Hasan, in al-Qurtubi, says the women and the weak among the men, with the masculine form covering both. Al-Baghawi's own first gloss is women and children, and he adds another, the disabled and the sick.",
+            "bn": "ফাক'উদূ মা'আল খালিফীন: কাজেই বসে থাকো খালিফীনের সঙ্গে, যারা পেছনে থাকে। তারা কারা? ইবন আব্বাস (রাঃ) থেকে তাবারী শুধু এটুকু আনেন: পুরুষেরা। ইবন কাসীরের কাছে তাঁর ব্যাখ্যাটি হলো অভিযান থেকে পিছিয়ে থাকা পুরুষ, কুরতুবীর কাছে পেছনে থেকে যাওয়া মুনাফিক, আর বাগাভীর কাছে যারা বিনা ওজরে থেকে গেছে। কাতাদা বলেন, নারীরা। কুরতুবীর উদ্ধৃতিতে হাসান বলেন, নারী আর দুর্বল পুরুষ, পুংলিঙ্গ রূপটি দুই দলকেই ধরেছে। বাগাভীর নিজের প্রথম ব্যাখ্যা নারী ও শিশু। সঙ্গে আরেকটি মত তিনি আনেন: প্রতিবন্ধী ও অসুস্থ মানুষ।"
+          },
+          {
+            "en": "At-Tabari will not accept Qatada's answer, and his ground is grammar. Arabs do not give a group of women alone a plural in -in or -un; had women been meant, the word would have been khawalif or khalifat. He sides with Ibn 'Abbas (RA) and explains: sit with the sick, the disabled and the weak among the men, and with the women, since a mixed group takes the masculine. Yet his opening paraphrase says, sit with the hypocrites who sat, for you are of them. Both stand in his text, and we leave them there.",
+            "bn": "কাতাদার জবাব তাবারী মানেন না, আর তাঁর যুক্তি ব্যাকরণের। শুধু নারীদের কোনো দলের জন্য আরবরা ঈন বা ঊন দিয়ে বহুবচন করে না। নারীরা উদ্দেশ্য হলে শব্দটা হতো খাওয়ালিফ বা খালিফাত। তিনি ইবন আব্বাস (রাঃ)-এর পক্ষ নেন আর বোঝান: বসে থাকো অসুস্থ, প্রতিবন্ধী ও দুর্বল পুরুষদের সঙ্গে, আর নারীদের সঙ্গে। কারণ নারী-পুরুষ মেশানো দলের জন্য পুংলিঙ্গ রূপই চলে। অথচ শুরুতে আয়াতের মর্ম বলতে গিয়ে তিনি লিখেছেন, যে মুনাফিকেরা বসে ছিল তাদের সঙ্গে বসে থাকো, তোমরা তাদেরই লোক। দুটি কথাই তাঁর লেখায় আছে, আমরাও দুটিই রাখলাম।"
+          },
+          {
+            "en": "Another line of meaning comes from the root. Al-Qurtubi records, under it is said, sit with the corrupt, from the saying that milk khalafa, went bad from standing too long in the skin. At-Tabari says that if the words were taken this way, it would be a possible view. Al-Baghawi cites al-Farra' for a third sense, a companion who is khalif, contrary. The milk makes a picture of its own, and this remark is ours: nothing was poured in to spoil it. It was there to be used, and was left standing.",
+            "bn": "শব্দটির ধাতু থেকে আরেক রকম অর্থও আসে। 'বলা হয়' কথাটি দিয়ে কুরতুবী লেখেন: বসে থাকো নষ্ট লোকদের সঙ্গে। আরবরা দুধের বেলায় বলে খালাফা, মানে চামড়ার থলেতে বেশি দিন পড়ে থেকে নষ্ট হয়ে গেছে। তাবারী বলেন, কথাটা এ অর্থে নিলে সেটাও একটা মত হতে পারত। বাগাভী ফাররা থেকে তৃতীয় একটি অর্থ আনেন: খালিফ সেই সঙ্গী, যে উল্টো পথে চলে। দুধের ছবিটা নিয়ে একটি কথা আমাদের নিজেদের। দুধে কেউ কিছু মেশায়নি যে তা নষ্ট হবে। তা ছিল কাজে লাগানোর জন্য, অথচ ফেলে রাখা হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those This Reproach Passes By",
+          "bn": "যাঁদের গায়ে এ ভর্ৎসনা লাগে না"
+        },
+        "p": [
+          {
+            "en": "If the khalifin include the sick, the disabled, women and children, the word is no insult to them. They were at home by right, and 9:91 lifts blame from the weak, the sick and those with nothing to spend; its reflection has the hadith about people in Madinah who were with the army in every valley. The sting, as we read it, is for able men told to keep a seat that was never meant for them. Nor are all refusals alike: 48:15 turns others away from Khaybar, and its reflection explains how that case differed.",
+            "bn": "খালিফীনের মধ্যে যদি অসুস্থ, প্রতিবন্ধী, নারী আর শিশুরাও থাকেন, শব্দটা তাঁদের জন্য অপমান নয়। তাঁরা ঘরে ছিলেন ন্যায্য কারণেই। দুর্বল, অসুস্থ আর খরচ করার মতো কিছু যাঁদের নেই, তাঁদের উপর থেকে দোষ তুলে নেয় ৯:৯১ আয়াত। মদীনার যে মানুষেরা প্রতিটি উপত্যকায় বাহিনীর সঙ্গে ছিলেন, তাঁদের হাদীসটিও আছে সেই আলোচনায়। আমরা যেভাবে পড়ি, খোঁচাটা সমর্থ পুরুষদের জন্য। যে আসন কখনো তাদের ছিল না, তাদের বলা হলো সেখানেই বসে থাকতে। সব প্রত্যাখ্যান আবার এটির মতো নয়। ৪৮:১৫ আয়াতে অন্য একদলকে খায়বারে যেতে মানা করা হয়েছে, আর সেটি কোথায় আলাদা তা সেখানকার আলোচনায় আছে।"
+          },
+          {
+            "en": "One thing needs saying plainly. The verse tells the Prophet ﷺ how to answer certain men, and that answer was his to give. No one may, on the strength of it, call a fellow Muslim a hypocrite, keep a repentant person from a mosque, a good work or a family, or issue a summons to fight today. Apart from the ungraded report above, none of the commentaries read here attaches a hadith of the Prophet ﷺ to the verse as its explanation, so none is quoted. Someone who once stayed away and now wants to help should find the door open.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। নির্দিষ্ট কিছু লোককে কী জবাব দিতে হবে, আয়াতটি নবী ﷺ-কে তা-ই জানায়, আর সে জবাব দেওয়ার দায়িত্ব ছিল তাঁরই। এর জোরে কোনো মুসলিমকে মুনাফিক বলা যাবে না, তওবা করা কাউকে মসজিদ, ভালো কাজ বা পরিবার থেকে দূরে রাখা যাবে না, আজকের কোনো লড়াইয়ের ডাকও দেওয়া যাবে না। উপরের মান না-জানানো বর্ণনাটি ছাড়া এখানে পড়া কোনো তাফসীর আয়াতটির ব্যাখ্যা হিসেবে নবী ﷺ-এর কোনো হাদীস আনেনি, তাই কোনো হাদীস উদ্ধৃতও হলো না। আগে যে দূরে ছিল আর এখন হাত লাগাতে চায়, সে যেন দরজা খোলা পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While It Is Still First",
+          "bn": "প্রথম ডাক থাকতে থাকতেই"
+        },
+        "p": [
+          {
+            "en": "A general narration, not tied to this verse, warns of the same slope in a gentler setting. In Sahih Muslim (438) the Prophet ﷺ speaks to Companions who were keeping to the back of the mosque, and the reflection on 15:24 has his words. Staying back can settle into a place. As-Sa'di's warning says when to act: while the chance is there. A neighbour in need, a debt I can now pay, an apology still possible: each has a first time, when saying yes costs something and the yes is still mine to give.",
+            "bn": "এ আয়াতের সঙ্গে জোড়া নয়, এমন একটি সাধারণ হাদীসেও একই ঢালু পথের সতর্কতা আছে, আরও কোমল পরিবেশে। সহীহ মুসলিমে (৪৩৮) নবী ﷺ কথা বলছেন সেই সাহাবীদের সঙ্গে, যাঁরা মসজিদের পেছন দিকে থাকছিলেন। তাঁর কথাগুলো আছে ১৫:২৪ আয়াতের আলোচনায়। পিছিয়ে থাকতে থাকতে সেটাই একসময় নিজের জায়গা হয়ে যেতে পারে। কখন নড়তে হবে, সা'দীর সতর্কবার্তায় তা বলা আছে: সুযোগ থাকতে থাকতেই। প্রতিবেশীর একটা প্রয়োজন, এখন শোধ করতে পারি এমন ঋণ, এখনো চাওয়া যায় এমন ক্ষমা। প্রতিটিরই একটা প্রথমবার আছে। তখন 'হ্যাঁ' বলতে কষ্ট হয়, কিন্তু 'হ্যাঁ' বলাটা তখনো আমার হাতে।"
+          },
+          {
+            "en": "Some questions, then, for me alone. What did I turn down when it was hard, and ask for once it was easy? When I missed it, was I sorry, or relieved? Is there a good deed I have sat out so often that sitting now feels natural? If the answer stings, the sting is useful, for regret is what sent three men down the road in Ibn 'Abbas's (RA) report. A prayer in our own words, not a narrated one: O Allah, do not let me be content with what keeps me from You, and help me answer the first time.",
+            "bn": "কয়েকটি প্রশ্ন তাই শুধু নিজের জন্য। কঠিন ছিল বলে কোন কাজটা ফিরিয়ে দিয়েছিলাম, আর সহজ হতেই চেয়ে বসেছি? সেটা হাতছাড়া হওয়ার পর কষ্ট পেয়েছিলাম, নাকি হাঁফ ছেড়ে বেঁচেছিলাম? এমন কোনো নেক কাজ কি আছে, যাতে বসে থাকতে থাকতে এখন বসে থাকাটাই স্বাভাবিক লাগে? জবাবটা যদি খোঁচা দেয়, সে খোঁচা কাজের। ইবন আব্বাস (রাঃ)-এর বর্ণনায় অনুতাপই তো তিনজন মানুষকে পথে নামিয়েছিল। একটি দোয়া, হাদীসের নয়, আমাদের নিজেদের ভাষায়: হে আল্লাহ, যা আমাকে আপনার থেকে দূরে রাখে তাতে আমাকে খুশি থাকতে দেবেন না, আর প্রথম ডাকেই সাড়া দেওয়ার তাওফীক দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "9:84": {
     "sections": [
       {
