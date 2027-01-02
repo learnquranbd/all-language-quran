@@ -7259,6 +7259,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:66": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words About a Place",
+          "bn": "একটি জায়গা নিয়ে চার শব্দ"
+        },
+        "p": [
+          {
+            "en": "Innaha sa'at mustaqarran wa muqama: how evil it is as a place to settle and to stay. The verse has four Arabic words and leans on the verse before it. In 25:65 the servants of the Most Merciful ask their Lord to turn the punishment of Hell away from them, because that punishment clings. Here the sentence goes on to the place itself. When they pray like this, and what the clinging word means, are told in the reflection on 25:65.",
+            "bn": "ইন্নাহা সাআত মুসতাকাররাঁও ওয়া মুকামা: থিতু হওয়ার ও থাকার জায়গা হিসেবে তা কতই না মন্দ। আরবিতে শব্দ মাত্র চারটি, আর আগের আয়াত ছাড়া এটি পড়া যায় না। ২৫:৬৫ আয়াতে রহমানের বান্দারা তাদের রবের কাছে চায়, জাহান্নামের শাস্তি তিনি যেন তাদের থেকে ফিরিয়ে দেন, কারণ সে শাস্তি আঁকড়ে ধরে থাকে। এবার কথা এগোয় জায়গাটার দিকে। কখন তারা এ দোয়া করে, আঁকড়ে থাকার শব্দটির মানে কী, সেসব আছে ২৫:৬৫-এর প্রবন্ধে।"
+          },
+          {
+            "en": "What belongs to this verse is small and exact: one verb of blame, two nouns for living somewhere, and a question about whose words these are. The commentaries read here spend most of their lines on those points, and none of them gives an occasion of revelation. The verse describes a place. It licenses nothing against any living person or community, and nobody alive can be placed there by it. What do these four words add to a prayer that already seemed complete?",
+            "bn": "এ আয়াতের নিজের জিনিস অল্প, কিন্তু মাপা: নিন্দার একটি ক্রিয়া, কোথাও বাস করা বোঝাতে দুটি বিশেষ্য, আর একটি প্রশ্ন, এ কথা কার। এখানে দেখা তাফসীরগুলোর বেশির ভাগ কথা এসব নিয়েই, নাযিল হওয়ার কোনো উপলক্ষ কেউ জানায় না। আয়াতটি একটি জায়গার বর্ণনা দেয়। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না, আর এ আয়াত দিয়ে জীবিত কাউকে সেখানে বসানো যায় না। যে দোয়া আগেই পুরো হয়ে গেছে বলে মনে হচ্ছিল, এ চারটি শব্দ তাতে নতুন কী যোগ করে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Words Are They?",
+          "bn": "এ কথা কার?"
+        },
+        "p": [
+          {
+            "en": "The verse does not name its speaker. As-Sa'di hears the servants: hadha minhum, this comes from them, he writes, by way of humble pleading with their Lord. Al-Qurtubi also takes it as something they say. Abu Hayyan calls that the apparent reading, the speech of those who pray, reported as theirs, and then records that it has also been said to be Allah's speech. Ar-Razi leaves both open: it may be the speech of Allah the Exalted, and it may be a report of what they said.",
+            "bn": "কে বলছে, আয়াত তা জানায় না। সা'দী এখানে বান্দাদের গলাই শোনেন। তিনি লেখেন, 'হাযা মিনহুম', কথাটা তাদেরই, রবের কাছে কাকুতি করে বলা। কুরতুবীও ধরে নেন, এটা তাদের কথা। আবু হাইয়ানের মতে বাহ্যত এটাই বোঝা যায়: যারা দোয়া করছে তাদের কথাই এখানে তুলে ধরা হয়েছে। এরপর তিনি জানান, কেউ কেউ একে আল্লাহর কথাও বলেছেন। রাযী দুটি পথই খোলা রাখেন: এটা আল্লাহ তাআলার কথা হতে পারে, আবার তাদের কথার বিবরণও হতে পারে।"
+          },
+          {
+            "en": "Ibn 'Ashur sets out three possibilities and prefers none of them. The verse may be theirs, a second reason that strengthens their first. It may be Allah's own word while the end of 25:65 is theirs, and then it supports the reason they gave. Or both sentences may be Allah's, an aside repeated inside the portrait. What the verse says of Hell is the same each time. What changes, as we hear it, is whether we are listening to a plea or to a plea being confirmed.",
+            "bn": "ইবন আশূর তিনটি সম্ভাবনা সাজান, কোনোটিকে এগিয়ে রাখেন না। কথাটা বান্দাদের হতে পারে; তখন এটা তাদের দ্বিতীয় কারণ, যা প্রথমটিকে জোরালো করে। ২৫:৬৫-এর শেষটুকু বান্দাদের আর এ আয়াত আল্লাহর নিজের কথা, এমনও হতে পারে; তখন এটা তাদের দেওয়া কারণকে সমর্থন করে। অথবা দুটি বাক্যই আল্লাহর, বান্দাদের ছবির মাঝখানে দুবার বলা প্রাসঙ্গিক কথা। জাহান্নাম সম্পর্কে আয়াতের বক্তব্য তিন ক্ষেত্রেই এক। আমাদের কানে বদলায় শুধু এটুকু: আমরা কি আরজি শুনছি, নাকি আরজির সত্যায়ন শুনছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They Ask Knowing",
+          "bn": "জেনে-বুঝে চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi first glosses the verse plainly: how evil the settling place, how evil the staying place. Then he adds a remark about the people who say it. They say it 'an 'ilm, out of knowledge, and because they do, they understand better how great a thing they are asking for; and that, he says, is nearer to success. Someone who knows what he begs to be spared does not ask like someone repeating a line.",
+            "bn": "কুরতুবী প্রথমে সোজা অর্থটা দেন: কত মন্দ থিতু হওয়ার জায়গা, কত মন্দ থাকার জায়গা। তারপর যারা কথাটা বলছে তাদের নিয়ে একটি মন্তব্য করেন। তারা এটা বলে 'আন ইলম', জেনে-বুঝে। আর জেনে বলে বলেই তারা ভালো বোঝে, কত বড় জিনিস চাইছে। এতে চাওয়া সফল হওয়ার সম্ভাবনা বাড়ে, বলেন তিনি। কী থেকে রেহাই চাইছে তা যে জানে, তার চাওয়া আর মুখস্থ কথা আওড়ানো এক হয় না।"
+          },
+          {
+            "en": "Yet they have not seen it. Al-Bukhari (6408) records from Abu Hurayra (RA) a general narration, not tied to this verse, about people who remember Allah and seek refuge from the Fire. The angels say that these people never saw it, and that if they had, they would flee from it harder still; and Allah makes the angels witnesses that He has forgiven them. The wording is in the reflection on 25:12. Set beside al-Qurtubi's remark, and the link is ours, it shows what such knowledge can be: taking their Lord's word seriously enough to beg.",
+            "bn": "অথচ তারা তা দেখেনি। বুখারী (৬৪০৮) আবু হুরায়রা (রাঃ) থেকে একটি সাধারণ হাদীস এনেছেন, এ আয়াতের সঙ্গে যার আলাদা যোগ নেই। সেখানে কিছু মানুষ আল্লাহর জিকির করে আর আগুন থেকে আশ্রয় চায়। ফেরেশতারা বলেন, এরা আগুন দেখেনি, দেখলে আরও জোরে পালাত। আর আল্লাহ ফেরেশতাদের সাক্ষী রাখেন যে তিনি এদের মাফ করে দিয়েছেন। হাদীসের ভাষ্য আছে ২৫:১২-এর প্রবন্ধে। কুরতুবীর মন্তব্যের পাশে একে রাখছি আমরা নিজেরা। তাতে বোঝা যায় এ জ্ঞান কেমন হতে পারে: রবের কথাকে এতটা গুরুত্ব দেওয়া যে তা নিয়ে কাকুতি করতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Second Reason, Not an Echo",
+          "bn": "পুনরুক্তি নয়, আরেকটি কারণ"
+        },
+        "p": [
+          {
+            "en": "Two reasons now stand behind one request, and ar-Razi asks how they differ. He answers from the theologians, who describe the disbeliever's punishment as pure harm with no benefit mixed in, and as lasting. The clinging of 25:65 points to the first, he says, and our verse to the second. Abu Hayyan divides them more simply: first the hold of the punishment, then the evil of the place. He counts the two as distinct.",
+            "bn": "একটি চাওয়ার পেছনে এখন দুটি কারণ। রাযী প্রশ্ন তোলেন, দুটির তফাত কোথায়? জবাব দেন ধর্মতাত্ত্বিকদের কথা থেকে। তাঁদের বর্ণনায় কাফিরের শাস্তি নিখাদ ক্ষতি, তাতে কোনো উপকার মেশানো নেই, আর তা স্থায়ী। রাযী বলেন, ২৫:৬৫-এর আঁকড়ে থাকা প্রথমটির দিকে ইশারা করে, আমাদের আয়াত দ্বিতীয়টির দিকে। আবু হাইয়ানের ভাগটা আরও সহজ: আগে শাস্তির লেগে থাকা, পরে জায়গাটার মন্দ হওয়া। তাঁর হিসাবে দুটি আলাদা কথা।"
+          },
+          {
+            "en": "Al-Alusi finds a sign in what is missing. No 'and' joins this sentence to the last, and he takes that to show that each can carry the request by itself. Tantawi too calls the verse another reason for their plea. Al-Baydawi allows a different link, in which this sentence explains the reason just given and not the request. In everyday terms, and these are ours, one reason speaks of what would hold a person and the other of where.",
+            "bn": "যা নেই, আলূসী তার মধ্যেই একটা ইশারা পান। আগের বাক্যের সঙ্গে এ বাক্য 'আর' দিয়ে জোড়া হয়নি। তাঁর মতে এর মানে, প্রতিটি কারণ একাই এ চাওয়ার জন্য যথেষ্ট। তানতাবীও আয়াতটিকে তাদের দোয়ার আরেকটি কারণ বলেন। বায়যাবী অন্য একটি সম্পর্কও সম্ভব মনে করেন: এ বাক্য চাওয়ার কারণ নয়, আগে বলা কারণটিরই কারণ। আমাদের নিজেদের সহজ কথায়, একটি কারণ বলে মানুষকে কী ধরে রাখবে, অন্যটি বলে কোথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Settling In and Staying On",
+          "bn": "থিতু হওয়া আর থেকে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Mustaqarr and muqam sit close together. At-Tabari glosses the first as qarar, settling, and the second as iqama, staying. Al-Baghawi says the same in one short line: an evil place of settling and of staying. Abu Hayyan thinks the second noun is added for emphasis, since the two are almost synonyms. Muqatil hears more in it. Muqam for him is khulud, staying for ever, and he compares dar al-muqama in 35:35, where the people of the Garden name their own home from the same root.",
+            "bn": "মুসতাকার আর মুকাম খুব কাছাকাছি শব্দ। তাবারী প্রথমটির অর্থ করেন 'কারার', থিতু হওয়া; দ্বিতীয়টির 'ইকামা', থেকে যাওয়া। বাগাভী ছোট এক বাক্যে একই কথা বলেন: থিতু হওয়ার ও থাকার মন্দ জায়গা। আবু হাইয়ানের ধারণা, দ্বিতীয় শব্দটি এসেছে জোর দিতে, কারণ দুটি প্রায় সমার্থক। মুকাতিল এতে আরও বেশি শোনেন। তাঁর কাছে মুকাম মানে 'খুলূদ', চিরকাল থাকা। তিনি তুলনা দেন ৩৫:৩৫-এর 'দারুল মুকামা' দিয়ে, যেখানে জান্নাতবাসীরা একই ধাতুর শব্দে নিজেদের বাড়ির নাম বলে।"
+          },
+          {
+            "en": "Others separate the nouns by who is meant. Ar-Razi says it is possible that the settling is for sinners among the people of faith, who settle in the Fire and do not stay on in it, while the staying is for the disbelievers. Abu Hayyan passes this on only as something said. Ibn 'Ashur gives it as his own gloss: an evil place for those who settle there without staying, such as sinners among the followers of the religions, and for those who stay, who denied the messengers sent to them.",
+            "bn": "অন্যরা শব্দ দুটিকে আলাদা করেন কার কথা বলা হচ্ছে তা দিয়ে। রাযী বলেন, হতে পারে থিতু হওয়া কথাটা ঈমানদারদের মধ্যে যারা গুনাহগার তাদের জন্য; তারা আগুনে গিয়ে পড়ে, কিন্তু সেখানে থেকে যায় না। আর থেকে যাওয়া কাফিরদের জন্য। আবু হাইয়ান এটিকে শুধু 'বলা হয়েছে' বলে আনেন। ইবন আশূর নিজের ব্যাখ্যা হিসেবেই বলেন: মন্দ জায়গা তাদের জন্য যারা থিতু হয় কিন্তু থেকে যায় না, যেমন ধর্মগুলোর অনুসারীদের মধ্যে গুনাহগাররা; আবার তাদের জন্যও যারা থেকে যায়, যারা তাদের কাছে পাঠানো রাসূলদের অস্বীকার করেছিল।"
+          },
+          {
+            "en": "On that reading, as we see it, the first noun warns believers and still leaves them hope, because there is a settling that ends. That is no reason to be careless: these servants beg to be kept from the place altogether. Neither noun is ours to hang on anyone, and that includes ourselves. The verse tells no reader where he will end, and it gives no one the right to say it of another. The people in this passage pray about themselves, and praying is what it leaves to us.",
+            "bn": "এভাবে পড়লে, আমাদের চোখে, প্রথম শব্দটি মুমিনদের সাবধান করে, আবার আশাও রেখে দেয়। কারণ এমন থিতু হওয়াও আছে যা একদিন শেষ হয়। তাই বলে গা-ছাড়া হওয়ার সুযোগ নেই: এই বান্দারা তো জায়গাটা থেকে পুরোপুরি বাঁচতেই কাকুতি করে। এ দুটি শব্দের কোনোটিই কারও গায়ে সেঁটে দেওয়ার অধিকার আমাদের নেই, নিজের গায়েও নয়। কোনো পাঠকের শেষ কোথায়, আয়াত তা বলে না; অন্যের বেলায় তা বলার হকও কাউকে দেয় না। এখানকার মানুষগুলো দোয়া করে নিজেদের নিয়ে, আমাদের জন্যও আয়াতটি রেখে যায় সেই দোয়াই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Vowel, Two Kinds of Place",
+          "bn": "এক হরকতে দুই রকম জায়গা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari lingers over the first vowel of the second noun. With a damma, as in our verse, muqam comes from iqama, staying. With a fatha, maqam, it comes from qumtu, I stood; and he adds that the fatha form is also used for a majlis, a place where people sit together. He brings a line of poetry for each. In Salama ibn Jandal's line, life has two kinds of day, days of staying and assembly and days of marching out.",
+            "bn": "দ্বিতীয় শব্দটির প্রথম হরকত নিয়ে তাবারী একটু থামেন। আমাদের আয়াতের মতো পেশ দিয়ে 'মুকাম' পড়লে তা আসে ইকামা থেকে, মানে থেকে যাওয়া। যবর দিয়ে 'মাকাম' পড়লে আসে 'কুমতু', আমি দাঁড়ালাম, থেকে। তিনি যোগ করেন, যবরের রূপটি মজলিস বোঝাতেও চলে, যেখানে মানুষ একসঙ্গে বসে। দুটির জন্যই তিনি কবিতার চরণ আনেন। সালামা ইবন জানদালের চরণে জীবনের দিন দুই রকম: থাকার ও মজলিসের দিন, আর অভিযানে বেরোনোর দিন।"
+          },
+          {
+            "en": "The fatha form is said of the people of the Garden in 44:51, and the reflection on that verse gathers what the linguists say about it. Here the word is not for a spot where someone stands a moment and moves on. It is the word for living somewhere, for the address a person gives as his own. That picture is ours, though it rests on at-Tabari's gloss.",
+            "bn": "যবরের রূপটি ৪৪:৫১ আয়াতে জান্নাতবাসীদের বেলায় এসেছে। ভাষাবিদেরা এ নিয়ে কী বলেন, তা আছে সেখানকার প্রবন্ধে। এখানকার শব্দটি একটু দাঁড়িয়ে আবার চলে যাওয়ার জায়গার জন্য নয়। এ শব্দ বসবাসের, যে জায়গাকে মানুষ নিজের ঠিকানা বলে জানায়। ছবিটা আমাদের আঁকা, তবে দাঁড়িয়ে আছে তাবারীর ব্যাখ্যার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Evil to See and Inhabit",
+          "bn": "দেখতেও মন্দ, থাকতেও মন্দ"
+        },
+        "p": [
+          {
+            "en": "Sa'at carries the blame. Tantawi gives it the sense of bi'sat, how wretched, for whoever settles there and whoever stays. Ar-Razi and Abu Hayyan allow another sense, ahzanat, it brought grief. Abu as-Su'ud finds that sense remote, because it lacks the force with which the first shows how bad the place is. By our own count this form, sa'at, comes five times in the Qur'an, each time of Hell or its Fire: 4:97, 4:115, 18:29, 48:6 and here.",
+            "bn": "নিন্দাটা বহন করে 'সাআত' ক্রিয়া। তানতাবী এর অর্থ ধরেন 'বি'সাত', কত জঘন্য, যে সেখানে থিতু হয় তার জন্যও, যে থাকে তার জন্যও। রাযী ও আবু হাইয়ান আরেকটি অর্থও সম্ভব মনে করেন, 'আহযানাত', দুঃখ দিয়েছে। আবুস সুঊদের কাছে সেটি দূরের কথা, কারণ জায়গাটা কত মন্দ তা প্রথম অর্থ যে জোর দিয়ে বোঝায়, দ্বিতীয়টিতে সে জোর নেই। আমাদের নিজেদের গণনায় 'সাআত' রূপটি কুরআনে এসেছে পাঁচবার, প্রতিবার জাহান্নাম বা তার আগুন নিয়ে: ৪:৯৭, ৪:১১৫, ১৮:২৯, ৪৮:৬ আর এখানে।"
+          },
+          {
+            "en": "Ibn Kathir divides the blame between two experiences: an evil dwelling to look at, and an evil resting place to stay in. The eye finds no comfort there, and neither does a tired body. The word he uses for the resting place is maqil, a place of midday rest. The link is ours: the same word is given to the people of the Garden in 25:24, where their rest is called fairer.",
+            "bn": "ইবন কাসীর নিন্দাটাকে দুই অভিজ্ঞতায় ভাগ করেন: দেখতে মন্দ বাসস্থান, আর থাকতে মন্দ বিশ্রামের জায়গা। চোখ সেখানে আরাম পায় না, ক্লান্ত শরীরও না। বিশ্রামের জায়গা বোঝাতে তিনি বলেন 'মাকীল', দুপুরে জিরানোর জায়গা। মিলটা আমাদের চোখে পড়া: ২৫:২৪ আয়াতে জান্নাতবাসীদের জন্য ঠিক এ শব্দই এসেছে, সেখানে তাদের বিশ্রাম বেশি সুন্দর।"
+          },
+          {
+            "en": "Ibn Kathir then brings three reports about Hell and, in the text read here, grades none of them, so this article leaves them there. One thing more needs saying, and it is ours. The evil place in this verse is Hell, and no home on earth is meant. A tent, a shelter, a cell or a crowded room is not what these words describe. The hardness of the place where someone lives now says nothing about where they stand with Allah, or where He will settle them.",
+            "bn": "এরপর ইবন কাসীর জাহান্নাম নিয়ে তিনটি বর্ণনা আনেন। এখানে দেখা পাঠে একটিরও মান তিনি জানান না, তাই এ প্রবন্ধ সেগুলোতে যাচ্ছে না। আরেকটি কথা বলা দরকার, কথাটা আমাদের। এ আয়াতের মন্দ জায়গাটি জাহান্নাম, পৃথিবীর কোনো বাসস্থান নয়। তাঁবু, আশ্রয়কেন্দ্র, কারাগারের কক্ষ বা গাদাগাদি করে থাকা একটি ঘর, এসবের কথা এখানে বলা হচ্ছে না। আজ কেউ যত কষ্টের জায়গাতেই থাকুক, আল্লাহর কাছে তার মর্যাদা কী বা তিনি কোথায় তাকে ঠাঁই দেবেন, তা এ থেকে বোঝা যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Favour Inside the Fear",
+          "bn": "ভয়ের ভেতরে লুকানো নিয়ামত"
+        },
+        "p": [
+          {
+            "en": "Why tell Allah how bad that place is, when He knows it already? As-Sa'di gives their reasons. They say it in humble pleading. They say it to show how badly they need Him, since bearing this punishment is not in their power. And they say it so as to remember His favour to them. For when a hardship is turned away, he explains, the relief weighs more, and the joy is stronger, in proportion to how severe and dreadful that hardship was.",
+            "bn": "জায়গাটা কত মন্দ, আল্লাহ তো জানেনই। তবু তাঁকে সে কথা বলা কেন? সা'দী কারণগুলো বলেন। তারা এটা বলে কাকুতি করে। বলে এটা জানাতে যে আল্লাহকে তাদের কত দরকার, এ শাস্তি সইবার সাধ্য তাদের নেই। আর বলে নিজেদের উপর আল্লাহর অনুগ্রহ মনে রাখতে। কারণ, তিনি বোঝান, বিপদ যত কঠিন আর ভয়ানক হয়, তা সরে গেলে তার মূল্য তত বড় মনে হয়, আনন্দও হয় তত বেশি।"
+          },
+          {
+            "en": "That last reason turns the verse around. A sentence that looks straight at the worst place becomes a preparation for thanks. Someone whose heavy debt is forgiven feels a relief as large as the debt was; the example is ours. On as-Sa'di's reading these are not the words of people who have given up. They look at the worst so as to know Who can turn it away.",
+            "bn": "শেষ কারণটা আয়াতটিকে অন্য দিক থেকে দেখায়। সবচেয়ে মন্দ জায়গার দিকে সোজা তাকানো এই বাক্যই হয়ে ওঠে শুকরিয়ার প্রস্তুতি। ভারী কোনো ঋণ যার মাফ হয়ে যায়, ঋণ যত বড় ছিল তার স্বস্তিও হয় তত বড়। উদাহরণটা আমাদের। সা'দীর ব্যাখ্যায় এ কথা হাল ছেড়ে দেওয়া মানুষের নয়। তারা সবচেয়ে মন্দটার দিকে তাকায়, যাতে বোঝে কে তা সরিয়ে দিতে পারেন।"
+          },
+          {
+            "en": "If thoughts of Hell frighten you, this is the part to hold on to, as we read the passage. Fear that turns into asking is among the things these servants are praised for; it is no sign that their Lord has turned away from them. The verse does not ask you to picture torments or to guess your own end. It stands beside a plea short enough for a bad night: our Lord, turn the punishment of Hell away from us. The people in that narration of al-Bukhari asked for refuge in that way, and they were forgiven.",
+            "bn": "জাহান্নামের কথা ভেবে আপনার ভয় লাগলে এ অংশটুকু ধরে রাখুন; কথাটা আমাদের পড়া থেকে বলা। যে ভয় চাওয়ায় গিয়ে পৌঁছায়, এই বান্দাদের যেসব গুণের প্রশংসা করা হয়েছে এটি তারই একটি। রব মুখ ফিরিয়ে নিয়েছেন, এ তার লক্ষণ নয়। আয়াত আপনাকে আযাবের ছবি আঁকতে বলে না, নিজের শেষ কী হবে তা আন্দাজ করতেও বলে না। এর পাশেই আছে একটি দোয়া, এত ছোট যে খারাপ রাতেও বলা যায়: হে আমাদের রব, জাহান্নামের শাস্তি আমাদের থেকে ফিরিয়ে দিন। বুখারীর হাদীসে মানুষগুলোও এভাবে আশ্রয় চেয়েছিল, আর তাদের মাফ করে দেওয়া হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Same Pair, Said of the Garden",
+          "bn": "জান্নাতের বেলায় একই দুই শব্দ"
+        },
+        "p": [
+          {
+            "en": "Later in the surah the pair returns. Hasunat mustaqarran wa muqama, 25:76 says of the high chamber: how good it is as a place to settle and to stay. Only the verb has changed. At-Tabari glosses muqam there, too, as iqama, and says that the chamber is good for them to settle and to stay in. Ibn Kathir calls it good to look at and pleasant to rest and dwell in, the reverse of what he wrote on our verse.",
+            "bn": "একটু পরে সূরাটি জোড়াটা আবার আনে। ২৫:৭৬ আয়াত জান্নাতের উঁচু কক্ষ সম্পর্কে বলে, 'হাসুনাত মুসতাকাররাঁও ওয়া মুকামা': থিতু হওয়ার ও থাকার জায়গা হিসেবে তা কতই না সুন্দর। বদলেছে শুধু ক্রিয়াটি। তাবারী সেখানেও মুকামের অর্থ করেন ইকামা, বলেন, সে কক্ষ তাদের থিতু হওয়ার ও থাকার জন্য সুন্দর। ইবন কাসীর বলেন, দেখতে সুন্দর, বিশ্রাম ও বসবাসের জন্যও মনোরম; আমাদের আয়াতে যা লিখেছেন তার ঠিক উল্টো।"
+          },
+          {
+            "en": "Between the two, as we read the passage, lies the rest of the portrait: how these people spend, what they refuse to do, how they pray for their families. Those who asked not to live in one place are told of another. So the fear in this verse is not the last word. If it frightens you, read on as far as 25:76, and stop on the way at 25:70, which holds the door open for whoever repents, believes and does good.",
+            "bn": "দুই আয়াতের মাঝখানে, আমাদের পড়ায়, আছে ছবিটার বাকি অংশ: এই মানুষগুলো কীভাবে খরচ করে, কোন কাজ থেকে দূরে থাকে, পরিবারের জন্য কী দোয়া করে। যারা একটি জায়গায় থাকতে চায়নি, তাদের শোনানো হয় আরেক জায়গার কথা। কাজেই এ আয়াতের ভয়টাই শেষ কথা নয়। আয়াতটি আপনাকে ভয় পাইয়ে দিলে ২৫:৭৬ পর্যন্ত পড়ে যান। পথে একটু থামুন ২৫:৭০ আয়াতে। যে তওবা করে, ঈমান আনে আর নেক কাজ করে, তার জন্য সেখানে দরজা খোলা।"
+          },
+          {
+            "en": "Tonight, say 25:65 and 25:66 together as one request. Then look for one thing you have been settling into: a grudge that has become furniture, an income you no longer question, a habit you have stopped noticing. A wrong can become a place a person lives in; the comparison is ours and not the commentators'. Ask Allah to move you out while moving is still easy. Then ask Him for the house of 25:76 as well.",
+            "bn": "আজ রাতে ২৫:৬৫ আর ২৫:৬৬ একসঙ্গে, একটাই চাওয়া হিসেবে পড়ুন। তারপর খুঁজে দেখুন, কোন জিনিসে আপনি ধীরে ধীরে থিতু হয়ে যাচ্ছেন। হয়তো পুরোনো কোনো রাগ, যা ঘরের আসবাবের মতো হয়ে গেছে। হয়তো এমন আয়, যা নিয়ে আর প্রশ্ন করেন না। হয়তো এমন অভ্যাস, যা আর চোখে পড়ে না। অন্যায়ও মানুষের থাকার জায়গা হয়ে উঠতে পারে; তুলনাটা আমাদের, মুফাসসিরদের নয়। সরে আসা যতদিন সহজ, আল্লাহর কাছে চান তিনি যেন আপনাকে সেখান থেকে বের করে আনেন। তারপর ২৫:৭৬-এর বাড়িটাও তাঁর কাছে চান।"
+          }
+        ]
+      }
+    ]
+  },
   "25:67": {
     "sections": [
       {

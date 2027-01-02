@@ -83375,6 +83375,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Listen while the reminder still reaches you, ask Allah to keep you on the straight path, and never decide for Him who will stay in the dark.",
     "lessonBn": "উপদেশ যতক্ষণ কানে ও মনে পৌঁছাচ্ছে ততক্ষণ শুনুন, সরল পথে রাখার জন্য আল্লাহর কাছে চান, আর কে অন্ধকারেই থেকে যাবে সে রায় কখনো নিজে দেবেন না।"
+  },
+  "25:66": {
+    "reflectionEn": "Four words describe the place that the servants of the Most Merciful beg to be spared: how evil it is to settle in and to stay in. A place to settle is where the bags are unpacked. A place to stay is where nobody asks when you are leaving. Some of us have such a place here, and some are still looking. This verse turns me to my last address, and has me ask to be kept from the worst one while asking is open. It is not said to crush anyone. The surah soon uses the same two words for the Garden, good to settle in and good to stay. Both homes are described while I can still turn. Which one do my ordinary days lean towards?",
+    "reflectionBn": "রহমানের বান্দারা যে জায়গা থেকে বাঁচতে কাকুতি করে, চারটি শব্দে তার বর্ণনা: থিতু হওয়ার ও থাকার জায়গা হিসেবে তা কতই না মন্দ। থিতু হওয়ার জায়গা মানে যেখানে ব্যাগ খুলে সব গুছিয়ে রাখা হয়। থাকার জায়গা মানে যেখানে কেউ জিজ্ঞেস করে না, কবে যাচ্ছেন। দুনিয়ায় আমাদের কারও এমন জায়গা আছে, কেউ এখনো খুঁজছে। এ আয়াত আমাকে আমার শেষ ঠিকানার দিকে ফেরায়, আর চাওয়ার সুযোগ থাকতেই সবচেয়ে মন্দটি থেকে বাঁচার দোয়া করায়। কাউকে ভেঙে দেওয়ার জন্য কথাটা বলা হয়নি। একটু পরেই সূরাটি জান্নাতের বেলায় ঠিক এই দুটি শব্দ আনে: থিতু হওয়ার জন্য সুন্দর, থাকার জন্যও সুন্দর। দুই ঠিকানার কথাই বলা হচ্ছে এমন সময়ে, যখন আমি এখনো ফিরতে পারি। আমার রোজকার দিনগুলো কোন ঠিকানার দিকে ঝুঁকে আছে?",
+    "pointsEn": [
+      "Which habit have I settled into so comfortably that I no longer notice it is there?",
+      "How much thought do I give to where I live now, and how much to the home that will not end?",
+      "When I ask Allah to keep me from the Fire, do I know what I am asking for, or only repeat the line?",
+      "What hardship was once turned away from me, and have I thanked Allah as much as I feared it?",
+      "Does thinking of Hell push me towards Allah or away from Him, and what would help me turn that fear into asking?"
+    ],
+    "pointsBn": [
+      "কোন অভ্যাসে আমি এত আরামে থিতু হয়ে গেছি যে সেটা আর চোখেই পড়ে না?",
+      "এখন কোথায় থাকি তা নিয়ে আমি কতটা ভাবি, আর যে বাড়ির শেষ নেই তা নিয়ে কতটা?",
+      "আগুন থেকে বাঁচার দোয়া করার সময় আমি কি জানি কী চাইছি, নাকি শুধু মুখস্থ কথাটা বলে যাই?",
+      "কোন বিপদ একদিন আমার উপর থেকে সরে গিয়েছিল? যতটা ভয় পেয়েছিলাম, ততটা শুকরিয়া কি আদায় করেছি?",
+      "জাহান্নামের কথা ভাবলে আমি কি আল্লাহর দিকে এগোই, নাকি দূরে সরে যাই? কী করলে এই ভয়টা চাওয়া হয়ে উঠবে?"
+    ],
+    "lessonEn": "Think of where you will finally live as seriously as you think of where you live now: ask Allah to keep you from the worst home, and turn towards the best one.",
+    "lessonBn": "এখনকার ঠিকানা নিয়ে যতটা ভাবেন, শেষ ঠিকানা নিয়েও ততটাই ভাবুন: সবচেয়ে মন্দ বাড়ি থেকে আল্লাহর কাছে আশ্রয় চান, আর সবচেয়ে ভালো বাড়ির দিকে ফিরুন।"
   }
 };
 
