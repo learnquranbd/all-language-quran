@@ -82117,6 +82117,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let the recited verses lead you: take one clear verse into the darkest corner of your week, act on it, and trust the lasting provision Allah has promised.",
     "lessonBn": "তিলাওয়াত করা আয়াতকে পথ দেখাতে দিন: সপ্তাহের সবচেয়ে অন্ধকার কোণে একটি স্পষ্ট আয়াত নিয়ে যান, সে অনুযায়ী আমল করুন, আর আল্লাহর ওয়াদা করা চিরস্থায়ী রিযিকে ভরসা রাখুন।"
+  },
+  "21:6": {
+    "reflectionEn": "They had asked for a sign like those the earlier messengers brought, and the request carried a promise: show us, and we will believe. Eight words answer it. Before them not one town that We destroyed believed; will they, then, believe? Those ruined peoples had received signs and still not believed. So the demand was not met, and some commentators see a sparing in that: time was left in which some of them, or their children, would believe. This is no verdict on a person who asks in order to know; I notice that the very next verse tells people to ask. I turn the question on myself. When others were shown and did not change, why am I so sure that I would?",
+    "reflectionBn": "আগের রাসূলরা যেমন নিদর্শন এনেছিলেন, তারা তেমন একটা নিদর্শন চেয়েছিল। চাওয়ার ভেতরে একটা কথা লুকিয়ে ছিল: দেখান, তাহলেই আমরা ঈমান আনব। জবাব এল আটটি শব্দে। তাদের আগে যত জনপদ আমি ধ্বংস করেছি, তার একটিও ঈমান আনেনি; তাহলে এরা কি ঈমান আনবে? ধ্বংস হয়ে যাওয়া সেই জাতিগুলোর কাছে নিদর্শন এসেছিল, তবু তারা ঈমান আনেনি। তাই এদের দাবি পূরণ করা হলো না। কোনো কোনো তাফসীরকার এর মধ্যে রেহাই দেখেন: হাতে সময় রইল, যাতে তাদের কেউ কেউ বা তাদের সন্তানেরা ঈমান আনতে পারে। যে মানুষ জানতে চায় বলে প্রশ্ন করে, এ আয়াত তার বিরুদ্ধে রায় নয়। আমার চোখে পড়ে, ঠিক পরের আয়াতই জিজ্ঞেস করতে বলে। প্রশ্নটা আমি নিজের দিকে ফেরাই। অন্যরা দেখেও বদলায়নি, তাহলে আমি বদলাতাম, এত নিশ্চিত হই কী করে?",
+    "pointsEn": [
+      "What have I already been shown clearly enough to act on today?",
+      "Whose mistake have I watched and thought, I would never do that, and what am I doing to make that true?",
+      "When I ask a question about my faith, do I want an answer, or a reason to put the matter off?",
+      "Which request of mine went unanswered, and can I allow that I may have been spared something?",
+      "Is there someone I have given up on, whose heart I do not actually know?"
+    ],
+    "pointsBn": [
+      "কোন কথাটা আমার কাছে এতটাই পরিষ্কার হয়ে গেছে যে আজই তা মেনে কাজ করা যায়?",
+      "কার ভুল দেখে ভেবেছি, আমি কখনো এমন করতাম না? কথাটা সত্য করতে আমি নিজে কী করছি?",
+      "দীন নিয়ে যখন প্রশ্ন করি, আমি কি উত্তর চাই, নাকি ব্যাপারটা পিছিয়ে দেওয়ার একটা অজুহাত?",
+      "আমার কোন চাওয়াটা পূরণ হয়নি? হতে পারে কি, এর মাধ্যমে আমাকে কিছু থেকে বাঁচানো হয়েছে?",
+      "এমন কেউ কি আছে যার আশা আমি ছেড়ে দিয়েছি, অথচ তার অন্তরের খবর আমি জানিই না?"
+    ],
+    "lessonEn": "Do not make your obedience wait for a sign; act on what you have already been shown, and when a request goes unanswered, allow that you may have been spared.",
+    "lessonBn": "আনুগত্যকে কোনো নিদর্শনের অপেক্ষায় ঝুলিয়ে রাখবেন না। যা দেখানো হয়ে গেছে তা মেনে কাজ শুরু করুন। আর কোনো চাওয়া পূরণ না হলে ভাবুন, হয়তো আপনাকে কিছু থেকে বাঁচানো হয়েছে।"
   }
 };
 

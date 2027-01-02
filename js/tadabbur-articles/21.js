@@ -603,6 +603,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Promise Inside the Demand",
+          "bn": "দাবির ভেতরে লুকানো কথা"
+        },
+        "p": [
+          {
+            "en": "Verse 21:5 ended on a demand: let him bring us a sign, as the first ones were sent. This verse is the reply, in eight Arabic words: ma amanat qablahum min qaryatin ahlaknaha, a-fa-hum yu'minun. Before them not one town that We destroyed believed; will they, then, believe? Al-Alusi and Abu as-Su'ud say a new sentence begins here, and that it denies something the demand had only hinted at. To say bring us a sign is to promise, without saying so, that belief will follow once it comes. The verse answers that unspoken promise.",
+            "bn": "২১:৫ আয়াত শেষ হয়েছিল একটা দাবি দিয়ে: তিনি আমাদের কাছে নিদর্শন আনুন, যেমন আগের রাসূলদের পাঠানো হয়েছিল। এ আয়াত তার জবাব, আরবিতে আটটি শব্দ: মা আমানাত কাবলাহুম মিন কারইয়াতিন আহলাকনাহা, আফাহুম ইউমিনূন। তাদের আগে যত জনপদ আমি ধ্বংস করেছি, তার একটিও ঈমান আনেনি; তাহলে এরা কি ঈমান আনবে? আলূসী ও আবুস সুঊদ বলেন, এখান থেকে নতুন বাক্য শুরু, আর দাবিটা যা শুধু ইশারায় বলেছিল, এ বাক্য সেটাই নাকচ করে। নিদর্শন চাওয়ার মানেই হলো মুখে না বলেও কথা দেওয়া যে নিদর্শন এলে ঈমান আনব। আয়াতটি সেই না-বলা কথার জবাব দেয়।"
+          },
+          {
+            "en": "At-Tabari fills in who is speaking and who came before. The deniers among the Prophet's own people had asked for a sign like those of earlier messengers. Before them, he explains, no people of a town that We punished with destruction had believed when Our messenger brought them a miraculous sign. Will these believe, when their forerunners did not? Ibn 'Ashur notices whose example this is. They themselves had held up the first ones as their model, so the reply holds them to what follows from their own words.",
+            "bn": "কারা কথা বলছে আর তাদের আগে কারা ছিল, তাবারী তা খুলে বলেন। নবী ﷺ-এর নিজের জাতির যারা তাঁকে মিথ্যাবাদী বলত, তারা আগের রাসূলদের মতো নিদর্শন চেয়েছিল। তাবারীর ব্যাখ্যায়, এদের আগে যে জনপদের লোকদের আমি ধ্বংসের শাস্তি দিয়েছি, আমার রাসূল অলৌকিক নিদর্শন নিয়ে এলেও তারা ঈমান আনেনি। পূর্বসূরিরা যখন আনেনি, তখন এরা কি আনবে? উদাহরণটা কার দেওয়া, ইবন আশূর সেদিকে নজর দেন। আগেকার লোকদের নমুনা হিসেবে তারাই টেনে এনেছিল। তাই তাদের নিজেদের কথা থেকে যা বেরিয়ে আসে, জবাবে সেটাই তাদের সামনে ধরা হলো।"
+          },
+          {
+            "en": "Al-Alusi passes on a second way of joining the verses. The deniers had gone so far in attacking the Qur'an that this verse came to console the Prophet ﷺ: warning was not going to help them. He prefers the first explanation, yet he records this one. Tantawi begins elsewhere, and says the verse shows something of Allah's mercy to these people, since what they asked for was held back.",
+            "bn": "আয়াতগুলোর যোগসূত্র নিয়ে আলূসী আরেকটা মতও জানান। কুরআনকে আক্রমণ করতে গিয়ে তারা এত দূর গিয়েছিল যে এ আয়াত এল নবী ﷺ-কে সান্ত্বনা দিতে: সতর্ক করে তাদের কোনো লাভ হবে না। আলূসী প্রথম ব্যাখ্যাটিকেই এগিয়ে রাখেন, তবে এটিও লিখে রাখেন। তানতাবী শুরু করেন অন্য জায়গা থেকে। তাঁর মতে, এ আয়াতে এই লোকদের প্রতিই আল্লাহর রহমতের একটা দিক ফুটে উঠেছে, কারণ তারা যা চেয়েছিল তা আটকে রাখা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Town Means Its People",
+          "bn": "জনপদ বলতে তার বাসিন্দারা"
+        },
+        "p": [
+          {
+            "en": "Believed in what? The verse leaves it out. Ibn 'Ashur says the setting supplies it: of those towns, none believed in the signs. As-Sa'di is narrower: these proposed signs, the ones people had named for themselves. Al-Muyassar gives the order of events: a town's people asked their messenger for miracles, the miracles came, they denied, and they were destroyed. The small word min before town adds weight to the negative. Al-Qurtubi calls it an extra particle, as in 69:47, and Ibn 'Ashur says it stresses the denial already carried by ma: of the towns destroyed, not one.",
+            "bn": "কিসে ঈমান আনেনি? আয়াত তা বলেনি। ইবন আশূর বলেন, প্রসঙ্গ থেকেই তা বোঝা যায়: ওই জনপদগুলোর কোনোটি নিদর্শনগুলোতে ঈমান আনেনি। সা'দীর কথা আরও নির্দিষ্ট: এই দাবি করা নিদর্শনগুলোতে, মানে যেগুলো লোকে নিজেরাই ঠিক করে চেয়েছিল। মুয়াসসার ঘটনার ক্রমটা সাজিয়ে দেয়: জনপদের লোকেরা রাসূলের কাছে মুজিযা চাইল, মুজিযা এল, তারা অস্বীকার করল, তারপর ধ্বংস হলো। কারইয়াহ শব্দের আগের ছোট্ট মিন না-বাচক কথাটাকে আরও জোরালো করে। কুরতুবী একে বলেন অতিরিক্ত অব্যয়, যেমন ৬৯:৪৭ আয়াতে আছে। ইবন আশূর বলেন, মা শব্দে যে অস্বীকৃতি আগেই ছিল, মিন তাতে জোর দেয়: ধ্বংস হওয়া জনপদগুলোর একটিও না।"
+          },
+          {
+            "en": "A town does not believe or disbelieve; its people do. At-Tabari and al-Baghawi supply the missing word: the people of a town. Al-Alusi mentions another view, that town is itself a figure for those who live in it, and prefers to supply the word. Ibn 'Ashur explains why the verse says We destroyed it, when 18:59 says of the towns, We destroyed them. The ruin reached both, he says, the people and the places they lived in, and the town is named here so that its destruction can be described.",
+            "bn": "জনপদ নিজে ঈমান আনে না, অস্বীকারও করে না। করে তার মানুষ। তাবারী ও বাগাভী তাই উহ্য শব্দটা বসিয়ে দেন: জনপদের অধিবাসী। আলূসী আরেকটা মত জানান, জনপদ শব্দটাই এখানে রূপক অর্থে তার বাসিন্দাদের বোঝাচ্ছে। তবে তিনি উহ্য শব্দ ধরাটাই বেশি পছন্দ করেন। ১৮:৫৯ আয়াতে জনপদগুলোর কথায় এসেছে, আমি তাদের ধ্বংস করেছি। এখানে এল, আমি তাকে ধ্বংস করেছি। কেন? ইবন আশূর বলেন, ধ্বংস পৌঁছেছিল দুই জায়গাতেই, মানুষের উপর আর তাদের বসতির উপর। জনপদের ধ্বংসের কথাটা বলার জন্যই এখানে জনপদের নাম নেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Ruined Towns Are Meant",
+          "bn": "কোন জনপদগুলোর কথা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives a report from Ibn 'Abbas (RA), without a chain: the people of Salih (AS) and the people of Pharaoh are meant. Abu Hayyan names the same two and adds, and others. Ibn Kathir keeps it general. He speaks of towns to which messengers were sent, which saw a sign at their prophet's hand, denied it and were destroyed for that. At-Tabari speaks of the nations of the past that Allah destroyed.",
+            "bn": "কুরতুবী সনদ ছাড়া ইবন আব্বাস (রাঃ)-এর একটি কথা আনেন: এখানে উদ্দেশ্য সালিহ (আঃ)-এর জাতি আর ফেরাউনের জাতি। আবু হাইয়ান এ দুই জাতির নাম নিয়ে সঙ্গে জুড়ে দেন, এবং অন্যরা। ইবন কাসীর কথাটা ব্যাপক রাখেন। তিনি বলেন সেসব জনপদের কথা, যাদের কাছে রাসূল পাঠানো হয়েছিল, যারা নবীর হাতে নিদর্শন দেখেও অস্বীকার করেছিল আর সে কারণে ধ্বংস হয়েছিল। তাবারী বলেন অতীতের সেসব জাতির কথা, যাদের আল্লাহ ধ্বংস করেছেন।"
+          },
+          {
+            "en": "Ahlaknaha, We destroyed it, is explained in several ways. Al-Qurtubi: their destruction was in Our knowledge. Abu Hayyan: We ruled that they would be destroyed because of the signs they had proposed. At-Tabari relates from Qatada that when messengers brought their people clear proofs and they did not believe, they were given no respite. Ibn 'Ashur hears in the word an aside with a warning folded into it: the idolaters too had destruction to expect.",
+            "bn": "আহলাকনাহা, আমি তাকে ধ্বংস করেছি, এ কথার ব্যাখ্যা কয়েকভাবে এসেছে। কুরতুবী: তাদের ধ্বংস আমার জ্ঞানে ছিল। আবু হাইয়ান: তারা যে নিদর্শন দাবি করেছিল তার কারণে আমি তাদের ধ্বংসের ফয়সালা করেছি। তাবারী কাতাদা থেকে বর্ণনা করেন, রাসূলরা স্পষ্ট প্রমাণ নিয়ে জাতির কাছে আসতেন, আর তারা ঈমান না আনলে তাদের আর অবকাশ দেওয়া হতো না। ইবন আশূর এ শব্দে শোনেন কথার ফাঁকে বলা এক প্রচ্ছন্ন হুঁশিয়ারি: মুশরিকদের সামনেও ধ্বংসের আশঙ্কা আছে।"
+          },
+          {
+            "en": "The sentence does not say that no town has ever believed. It speaks of towns that were destroyed. The Qur'an names a people who did believe, and from whom the punishment was removed: the people of Yunus (AS) in 10:98, whose story is told in the reflection there. Setting the two verses side by side is our own observation, not a comment from the commentaries read here. Ruin came to towns that refused, and a town that turned was given time.",
+            "bn": "আয়াতটি বলছে না যে কোনো জনপদ কখনোই ঈমান আনেনি। বলছে সেসব জনপদের কথা, যেগুলো ধ্বংস হয়েছে। কুরআনেই এমন এক জাতির নাম আছে যারা ঈমান এনেছিল আর যাদের উপর থেকে শাস্তি সরিয়ে নেওয়া হয়েছিল: ১০:৯৮ আয়াতে ইউনুস (আঃ)-এর জাতি। তাদের কাহিনি সেই আয়াতের আলোচনায় আছে। দুই আয়াত পাশাপাশি রাখাটা আমাদের নিজেদের পর্যবেক্ষণ, এখানে পড়া তাফসীরগুলোর কথা নয়। ধ্বংস এসেছে যারা মুখ ফিরিয়েছে তাদের জনপদে, আর যে জনপদ ফিরে এসেছে সে পেয়েছে সময়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Commentators Hear a No",
+          "bn": "প্রশ্নের ভেতরে যে না"
+        },
+        "p": [
+          {
+            "en": "The verse closes on a question. As-Sa'di says it has the sense of a negative: this will never come from them. Al-Muyassar and Ibn Kathir answer it at once with kalla, certainly not. Ash-Shawkani hears reproach and rebuke as well. Ibn al-Jawzi draws out a wider point: a sign is not a cause of belief unless Allah wills. For yu'minun, believe, at-Tabari relates from Mujahid: they affirm it as true. Al-Alusi and Abu as-Su'ud, working through the particle fa, show how the two closing words lean on the six before them: those did not believe, so will these?",
+            "bn": "আয়াত শেষ হয় একটা প্রশ্নে। সা'দী বলেন, প্রশ্নটির অর্থ না-বাচক: তাদের কাছ থেকে এটা কখনোই আসবে না। মুয়াসসার ও ইবন কাসীর প্রশ্নের পরপরই জবাব দেন কাল্লা, কক্ষনো না। শাওকানী এতে তিরস্কার আর ধমকও শোনেন। ইবনুল জাওযী এখান থেকে আরও বড় একটা কথা বের করেন: আল্লাহ না চাইলে নিদর্শন ঈমানের কারণ হয় না। ইউমিনূন, অর্থাৎ ঈমান আনবে, এর অর্থে তাবারী মুজাহিদ থেকে আনেন: তারা একে সত্য বলে মেনে নেবে। আলূসী ও আবুস সুঊদ ফা অব্যয়টি বিশ্লেষণ করে দেখান, শেষের দুটি শব্দ কীভাবে আগের ছয়টি শব্দের উপর ভর করে আছে: ওরা ঈমান আনেনি, তাহলে এরা কি আনবে?"
+          },
+          {
+            "en": "How do the later askers compare with the earlier ones? Here the wording differs. Az-Zamakhshari, ar-Razi and Abu Hayyan say they were worse. Earlier peoples proposed signs, pledged to believe and then broke the pledge, and these would have broken it more thoroughly still. Tantawi says only that they were no less stubborn than those before them. As-Sa'di puts it as a question: what had given them an advantage over those people, and what good was in them that would call for belief once the sign was there?",
+            "bn": "আগের লোকদের তুলনায় পরের এই দাবিদারেরা কেমন ছিল? এখানে এসে কথার ধরন আলাদা হয়ে যায়। যামাখশারী, রাযী ও আবু হাইয়ান বলেন, এরা ছিল আরও খারাপ। আগের জাতিগুলো নিদর্শন দাবি করেছিল, ঈমান আনার কথা দিয়েছিল, তারপর সে কথা ভেঙেছিল। এরা ভাঙত আরও বেশি করে। তানতাবী শুধু এটুকু বলেন, একগুঁয়েমিতে এরা আগের লোকদের চেয়ে কম ছিল না। সা'দী কথাটা প্রশ্নের আকারে রাখেন: ওদের উপর এদের কী এমন শ্রেষ্ঠত্ব ছিল? এদের মধ্যে কী এমন কল্যাণ ছিল যে নিদর্শন এলেই ঈমান আনত?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why No Such Sign Came",
+          "bn": "তেমন নিদর্শন কেন এল না"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an finds the reason in the question itself: it hints that these people were not likely to believe even after seeing the miracles of their choice, and hence they were not shown them. Others point to a rule. As-Sa'di calls it Allah's way that whoever asks for such a sign, receives it and does not believe is punished without delay. Ibn 'Atiyya supplies it as an unspoken sentence before the verse: with the sign they asked for, Our custom is that if people disbelieve in it, We hasten their punishment.",
+            "bn": "মাআরিফুল কুরআন কারণটা খুঁজে পায় প্রশ্নের ভেতরেই। প্রশ্নে ইঙ্গিত আছে, নিজেদের পছন্দের মুজিযা দেখার পরও এদের ঈমান আনার সম্ভাবনা ছিল না, তাই তা দেখানো হয়নি। অন্যরা দেখান একটা নিয়ম। সা'দী বলেন, এটাই আল্লাহর রীতি: যে এমন নিদর্শন চায়, তা পায়, তারপরও ঈমান আনে না, তার শাস্তি আসে দেরি না করে। ইবন আতিয়্যা আয়াতের আগে একটা না-বলা বাক্য ধরে নেন: তারা যে নিদর্শন চেয়েছে, তার বেলায় আমার রীতি হলো, মানুষ তা অস্বীকার করলে আমি তাদের শাস্তি ত্বরান্বিত করি।"
+          },
+          {
+            "en": "Ar-Razi relates an answer from al-Hasan. They were not given what they asked, because whoever denies after such an answer must meet a punishment that wipes out a whole people, and Allah had decreed otherwise for the community of Muhammad ﷺ in particular. Al-Alusi and Abu as-Su'ud use an image: in asking, they were like one who digs up his own death with his hoof, and leaving them unanswered was a way of sparing them. The report about turning as-Safa to gold is told at 17:59.",
+            "bn": "রাযী আল-হাসান থেকে একটি জবাব আনেন। তারা যা চেয়েছিল তা দেওয়া হয়নি, কারণ দাবি পূরণের পরও যে অস্বীকার করে তার উপর এমন শাস্তি আসতেই হয় যা গোটা জাতিকে নিশ্চিহ্ন করে দেয়। অথচ মুহাম্মাদ ﷺ-এর উম্মতের জন্য আল্লাহ বিশেষভাবে অন্য ফয়সালা করে রেখেছেন। আলূসী ও আবুস সুঊদ একটা উপমা দেন: দাবি করতে গিয়ে তারা যেন নিজের খুর দিয়ে নিজেরই মরণ খুঁড়ে তুলছিল, আর দাবি পূরণ না করাটাই ছিল তাদের বাঁচিয়ে রাখা। সাফা পাহাড়কে সোনা করে দেওয়ার দাবির বর্ণনাটি আছে ১৭:৫৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Room for Believers to Come",
+          "bn": "যারা পরে ঈমান আনবে"
+        },
+        "p": [
+          {
+            "en": "Spared for what? Al-Qurtubi says their punishment was delayed because Allah knew that among their descendants were people who would believe. Ibn 'Ashur says Allah held such signs back from the idolaters of Makkah because He willed to keep them, so that there would be believers among them and their offspring would carry this religion in the world. Abu Hayyan says He decreed that they remain, so that those who would believe might believe, and believers might come from them.",
+            "bn": "বাঁচিয়ে রাখা হলো কিসের জন্য? কুরতুবী বলেন, তাদের শাস্তি পিছিয়ে দেওয়া হয়েছে, কারণ আল্লাহ জানতেন তাদের বংশধরদের মধ্যে এমন মানুষ আছে যারা ঈমান আনবে। ইবন আশূর বলেন, আল্লাহ মক্কার মুশরিকদের কাছ থেকে এমন নিদর্শন সরিয়ে রেখেছেন, কারণ তিনি তাদের টিকিয়ে রাখতে চেয়েছেন। যাতে তাদের মধ্য থেকে মুমিন হয়, আর তাদের সন্তানেরা দুনিয়ায় এই দীন বহন করে। আবু হাইয়ান বলেন, আল্লাহ তাদের টিকে থাকার ফয়সালা করেছেন, যাতে যার ঈমান আনার সে ঈমান আনে আর তাদের থেকে মুমিনরা বেরিয়ে আসে।"
+          },
+          {
+            "en": "How does this sit beside a question that expects a no? Al-Qurtubi ties the no to what had already been decreed about them, and in the same passage gives the reason for the delay. Ibn 'Ashur and Abu Hayyan also keep both statements. Our own reading is modest: the verse denies that the demanded sign would have brought those who demanded it to faith, and does not say that every person in that city would stay as they were. Al-Muyassar words the no more broadly, of the disbelievers of Makkah. The reflection on 17:90 tells of a man who swore he would not believe, and later did.",
+            "bn": "যে প্রশ্নের উত্তর না, তার পাশে এ কথা বসে কীভাবে? কুরতুবী ওই না-কে জুড়ে দেন তাদের ব্যাপারে আগে থেকে হয়ে থাকা ফয়সালার সঙ্গে, আবার একই জায়গায় শাস্তি পেছানোর কারণটাও বলেন। ইবন আশূর আর আবু হাইয়ানও দুটো কথাই রাখেন। আমাদের নিজেদের পাঠ সামান্যই। আয়াত বলছে, দাবি করা নিদর্শন এলেও দাবিদারদের ঈমান আসত না। সে শহরের প্রতিটি মানুষ যেমন ছিল তেমনই থেকে যাবে, এমন কথা আয়াত বলছে না। মুয়াসসার এই না-কে আরও ব্যাপক করে বলে, মক্কার কাফিরদের সম্পর্কে। ১৭:৯০ আয়াতের আলোচনায় এমন একজনের কথা আছে, যিনি ঈমান না আনার কসম খেয়েছিলেন, পরে ঈমান এনেছেন।"
+          },
+          {
+            "en": "The Prophet's ﷺ own hope ran the same way. A narration in Sahih al-Bukhari (3231), not attached to this verse, tells of a day when people had refused him and he was offered their destruction. He hoped instead that from their descendants would come people who worship Allah alone. The reflections on 10:88 and 6:58 carry the wording.",
+            "bn": "নবী ﷺ-এর নিজের আশাও ছিল এই দিকেই। সহীহ বুখারীর একটি হাদীস (৩২৩১), যা এ আয়াতের সঙ্গে যুক্ত নয়, এমন একদিনের কথা বলে যেদিন মানুষ তাঁকে ফিরিয়ে দিয়েছিল আর তাঁকে তাদের ধ্বংসের প্রস্তাব দেওয়া হয়েছিল। তিনি বরং আশা করেছিলেন, তাদের বংশধরদের মধ্য থেকে এমন মানুষ আসবে যারা এক আল্লাহর ইবাদত করবে। হাদীসের কথাগুলো আছে ১০:৮৮ ও ৬:৫৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Signs They Had Already Witnessed",
+          "bn": "যে নিদর্শন তারা দেখেই ফেলেছিল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains the verse with 10:96 and 10:97: those against whom your Lord's word has come due will not believe, though every sign should reach them, until they see the painful punishment. Then he adds a point about the Prophet's ﷺ own time. They had already witnessed, at the hands of the Messenger of Allah ﷺ, signs and proofs clearer and more overpowering than what was seen with the other prophets. The splitting of the moon has its own reflection at 54:1.",
+            "bn": "ইবন কাসীর আয়াতটি বোঝান ১০:৯৬ ও ১০:৯৭ দিয়ে: যাদের বিরুদ্ধে আপনার রবের কথা সাব্যস্ত হয়ে গেছে, তারা ঈমান আনবে না, সব নিদর্শন এলেও না, যতক্ষণ না যন্ত্রণাদায়ক শাস্তি দেখে। তারপর তিনি নবী ﷺ-এর নিজের সময় নিয়ে একটা কথা যোগ করেন। রাসূলুল্লাহ ﷺ-এর হাতে তারা আগেই এমন নিদর্শন আর প্রমাণ দেখেছে, যা অন্য নবীদের সঙ্গে দেখা নিদর্শনের চেয়েও স্পষ্ট ও জোরালো। চাঁদ দ্বিখণ্ডিত হওয়ার কথা আছে ৫৪:১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn Kathir also relays from Ibn Abi Hatim a long narration about someone making a similar demand in the Prophet's ﷺ lifetime, and himself calls it very strange. It is only mentioned here. Apart from it, none of the commentaries read here attaches a hadith to this verse, and none gives an occasion for its revelation. Sahih al-Bukhari (4981) has a narration on a related subject, not attached to this verse: the signs given to the prophets and the revelation given to Muhammad ﷺ. The reflection on 10:40 quotes it.",
+            "bn": "নবী ﷺ-এর জীবদ্দশায় একজনের এমনই এক দাবি নিয়ে ইবন আবী হাতিমের একটি লম্বা বর্ণনাও ইবন কাসীর আনেন, আর নিজেই সেটিকে বলেন খুবই গরীব, মানে একেবারে অচেনা ধরনের। এখানে শুধু তার উল্লেখ করা হলো। এটি ছাড়া এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি, নাযিলের কোনো উপলক্ষও জানায়নি। কাছাকাছি বিষয়ে সহীহ বুখারীতে একটি হাদীস আছে (৪৯৮১), যা এ আয়াতের সঙ্গে যুক্ত নয়: নবীদের দেওয়া নিদর্শন আর মুহাম্মাদ ﷺ-কে দেওয়া ওহীর কথা। সেটি উদ্ধৃত হয়েছে ১০:৪০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking Because You Want to Know",
+          "bn": "জানতে চেয়ে প্রশ্ন করা"
+        },
+        "p": [
+          {
+            "en": "The verse describes past peoples who denied their messengers, and people in Makkah who denied Muhammad ﷺ and demanded a sign. It licenses nothing against any living person or community: no contempt, no harm, no verdict on who will or will not believe. Nor does it explain the ruin of any town today. A flood, an earthquake or a war tells us nothing about the faith of those it strikes. They are owed help, not an explanation drawn from this verse.",
+            "bn": "আয়াতটি বলছে অতীতের সেসব জাতির কথা যারা রাসূলদের মিথ্যাবাদী বলেছিল, আর মক্কার সেই লোকদের কথা যারা মুহাম্মাদ ﷺ-কে অস্বীকার করে নিদর্শন দাবি করেছিল। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না: না ঘৃণার, না ক্ষতির, না কে ঈমান আনবে আর কে আনবে না সেই রায়ের। আজকের কোনো জনপদের ধ্বংসের ব্যাখ্যাও এ আয়াত নয়। বন্যা, ভূমিকম্প বা যুদ্ধ যাদের উপর আসে, তাদের ঈমান সম্পর্কে তা আমাদের কিছুই জানায় না। তাদের পাওনা সাহায্য, এ আয়াত থেকে টানা কোনো ব্যাখ্যা নয়।"
+          },
+          {
+            "en": "Someone who asks honest questions is not the person of this verse, nor is someone who has asked Allah, in need, for a sign. An-Nasafi says the earlier towns asked out of ta'annut, to make difficulties, and ash-Shawkani says the same of the demand in Makkah. The very next verse, 21:7, says: ask the people of the reminder if you do not know. There the matter is whether messengers were men; to see in it a place for every honest question is our own reading. A doubt can be carried to someone with knowledge. The reflection on 20:133 leaves the same room.",
+            "bn": "যে সৎ মনে প্রশ্ন করে, সে এ আয়াতের মানুষ নয়। প্রয়োজনে পড়ে যে আল্লাহর কাছে একটা নিদর্শন চেয়েছে, সে-ও নয়। নাসাফী বলেন, আগের জনপদগুলো নিদর্শন চেয়েছিল তাআন্নুত থেকে, মানে ঝামেলা বাধানোর জন্য। মক্কার দাবিটা নিয়ে শাওকানীও একই কথা বলেন। ঠিক পরের আয়াত, ২১:৭, বলছে: না জানলে যিকরের অধিকারীদের জিজ্ঞেস করো। সেখানে কথাটা রাসূলরা মানুষ ছিলেন কি না, তা নিয়ে। এর মধ্যে সব সৎ প্রশ্নের জায়গা দেখা আমাদের নিজেদের পাঠ। মনে সংশয় থাকলে তা নিয়ে জ্ঞানী কারও কাছে যাওয়া যায়। ২০:১৩৩ আয়াতের আলোচনাও এই জায়গাটুকু খোলা রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Would I Have Done Better?",
+          "bn": "আমি হলে কি পারতাম?"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's question, what advantage did these people have over those, can be turned on the one reading. I meet the same assumption in myself in smaller matters. I watch someone receive a warning, a recovery or a second chance and go back to old ways, and I quietly suppose that in his place I would have changed. The better use of another person's story is to act now, on something already clear to me, instead of waiting for my own turn to be shown.",
+            "bn": "ওদের উপর এদের কী শ্রেষ্ঠত্ব ছিল, সা'দীর এই প্রশ্নটা পাঠক নিজের দিকেও ফেরাতে পারেন। ছোটখাটো ব্যাপারে একই ধারণা আমি নিজের মধ্যেও পাই। কাউকে দেখি সতর্কবার্তা পেল, রোগ থেকে সেরে উঠল, বা আরেকবার সুযোগ পেল, তারপর আবার পুরোনো পথেই ফিরে গেল। আমি মনে মনে ধরে নিই, তার জায়গায় হলে আমি বদলে যেতাম। অন্যের কাহিনি কাজে লাগানোর ভালো উপায় হলো, যা আমার কাছে আগেই পরিষ্কার তা নিয়ে এখনই কাজে নামা, নিজের পালা আসার অপেক্ষায় বসে না থাকা।"
+          },
+          {
+            "en": "The people who asked for a sign were refused, and some commentators call the refusal a sparing. The verse speaks of a demand, not a du'a, and it does not tell us why a particular prayer of ours has gone unanswered. It does leave room for a thought: what is withheld is not always a loss. I can keep asking Allah for what I need, and ask Him too for a heart that turns at what it has already been given.",
+            "bn": "যারা নিদর্শন চেয়েছিল, তাদের তা দেওয়া হয়নি। আর কোনো কোনো তাফসীরকার এই না-দেওয়াকেই বলেন বাঁচিয়ে রাখা। আয়াতটি দাবির কথা বলে, দোয়ার কথা নয়। আমাদের কোনো একটা দোয়া কেন কবুল হতে দেখছি না, তা-ও এ আয়াত জানায় না। তবু একটা ভাবনার জায়গা থাকে: যা দেওয়া হলো না, তা সব সময় ক্ষতি নয়। আমার যা দরকার, আল্লাহর কাছে তা চাইতে থাকতে পারি। সঙ্গে চাইতে পারি এমন একটা অন্তর, যা এরই মধ্যে পাওয়া জিনিস দেখেই ফিরে আসে।"
+          }
+        ]
+      }
+    ]
+  },
   "21:7": {
     "sections": [
       {
