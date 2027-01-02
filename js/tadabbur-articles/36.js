@@ -5443,6 +5443,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "36:66": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Sealed Mouths",
+          "bn": "মুখে মোহরের পর চোখ"
+        },
+        "p": [
+          {
+            "en": "Wa law nasha'u la-tamasna 'ala a'yunihim fa-stabaqu as-sirata fa-anna yubsirun: and if We willed, We would have blotted out their eyes, and they would race for the path, and how would they see? The verse before, 36:65, sealed mouths. Two commentaries hear the eyes as its continuation. The Muyassar writes: by taking away their sight, as We sealed their mouths. As-Sa'di turns this verse's own verb back upon the silence: by taking away their sight, as We blotted out their speech.",
+            "bn": "ওয়ালাও নাশাউ লাতামাসনা আলা আ'য়ুনিহিম ফাসতাবাকুস সিরাতা ফাআন্না ইউবসিরূন: আমি চাইলে তাদের চোখ মুছে দিতাম, তখন তারা পথের দিকে দৌড়াত, কিন্তু দেখত কীভাবে? আগের আয়াত ৩৬:৬৫-তে মুখে মোহর পড়েছিল। দুটি তাফসীর এ আয়াতকে তারই পরের কথা হিসেবে পড়ে। মুয়াসসার লেখে: তাদের দৃষ্টি কেড়ে নিয়ে, যেমন আমি তাদের মুখে মোহর মেরেছি। সা'দী এ আয়াতের ক্রিয়াটিই বসান আগের সেই নীরবতার উপর: তাদের দৃষ্টি কেড়ে নিয়ে, যেমন আমি তাদের কথা বলার শক্তি মুছে দিয়েছি।"
+          },
+          {
+            "en": "Al-Baghawi reaches further back, to a verse built the same way: had Allah willed, He would have taken away their hearing and their sight (2:20). He then puts the sense in one line: as We blinded their hearts, had We willed We would have blinded their outward eyes. One loss, in his reading, was already there, inside. The other was within reach and was held back. The reflection on 2:20 stays with that withheld taking, and the one on 36:67 follows the second half of this pair, where the threat passes to the whole body.",
+            "bn": "বাগাভী আরও পেছনে যান, একই গড়নের এক আয়াতের কাছে: আল্লাহ চাইলে তাদের শোনার ও দেখার শক্তি নিয়ে নিতেন (২:২০)। তারপর এক বাক্যে অর্থটা বলেন: যেমন আমি তাদের অন্তর অন্ধ করেছি, চাইলে তাদের বাইরের চোখও অন্ধ করে দিতাম। তাঁর পাঠে একটা ক্ষতি আগে থেকেই ছিল, ভেতরে। অন্যটা হতে পারত, কিন্তু থামিয়ে রাখা হয়েছে। সেই না-কেড়ে-নেওয়ার কথা আছে ২:২০ আয়াতের আলোচনায়। আর এ জোড়ার দ্বিতীয় আয়াতে হুমকি যায় গোটা শরীরের দিকে, সে কথা আছে ৩৬:৬৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Slit Between the Lids",
+          "bn": "দুই পাতার মাঝে ফাঁক নেই"
+        },
+        "p": [
+          {
+            "en": "The verb is tamasna, and the commentators take it first as something done to the eye itself. At-Tabari says that tams of the eye means there is no slit left between its two lids, as the wind effaces a track, and that such a blind man is called matmus or tamis. Al-Qurtubi gives the same two words from the scholars of language, and credits the comparison with the wind to al-Akhfash and al-Qutabi. Al-Baghawi describes outward eyes on which neither lid nor slit can be seen.",
+            "bn": "ক্রিয়াটি তামাসনা। তাফসীরকারেরা প্রথমে এর অর্থ ধরেন খোদ চোখের উপর ঘটা কিছু হিসেবে। তাবারী বলেন, চোখের তামস মানে দুই পাতার মাঝে কোনো ফাঁক না থাকা, বাতাস যেমন পায়ের দাগ মুছে দেয়। এমন অন্ধ মানুষকে আরবিতে বলে মাতমূস বা তামীস। কুরতুবীও ভাষাবিদদের থেকে এ দুটি শব্দ আনেন, আর বাতাসের উপমাটি আখফাশ ও কুতাবীর বলে জানান। বাগাভী বর্ণনা দেন এমন বাইরের চোখের, যাতে না পাতা দেখা যায়, না ফাঁক।"
+          },
+          {
+            "en": "Taken that closely, the word says more than loss of sight. It pictures a place where an eye used to be, now level, like ground after the wind has passed over the footprints. Yet the Muyassar and as-Sa'di are content with the plain sense, that sight is taken away. The Qur'an uses the same verb of faces in 4:47, and in 54:37 of eyes that were in fact blotted out. Here the verb stands behind an if, and that changes how it should be heard.",
+            "bn": "এত খুঁটিয়ে ধরলে শব্দটা দৃষ্টি হারানোর চেয়েও বেশি কিছু বলে। যেখানে চোখ ছিল, সে জায়গাটা এখন সমান, বাতাস বয়ে যাওয়ার পর পায়ের ছাপহীন মাটির মতো। তবে মুয়াসসার ও সা'দী সহজ অর্থেই থামেন: দৃষ্টি কেড়ে নেওয়া। একই ক্রিয়া কুরআনে এসেছে চেহারা নিয়ে ৪:৪৭ আয়াতে, আর ৫৪:৩৭ আয়াতে এমন চোখ নিয়ে, যা সত্যিই মুছে দেওয়া হয়েছিল। এখানে ক্রিয়াটির সামনে একটা 'যদি' দাঁড়িয়ে, তাই শুনতেও হবে অন্যভাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sight Taken, or Guidance",
+          "bn": "দৃষ্টি যেত, নাকি হেদায়েত"
+        },
+        "p": [
+          {
+            "en": "What would have been blotted out? At-Tabari opens by saying that the people of interpretation differed. Some took it of guidance: had We willed, We would have blinded them to it and led them astray from the main road. He brings this from Ibn 'Abbas (RA), through 'Ali ibn Abi Talha. Others took it of the eyes in the head. Al-Hasan says: had He willed, He would have blotted out their eyes and left them blind, going to and fro. Qatada's words, in at-Tabari's chain, are nearly the same.",
+            "bn": "মুছে দেওয়া হতো কোন জিনিস? তাবারী শুরুতেই জানান, ব্যাখ্যাকারেরা এ নিয়ে একমত নন। একদল ধরেছেন হেদায়েতের অর্থে: আমি চাইলে তাদের হেদায়েত থেকে অন্ধ করে দিতাম, সোজা রাস্তা থেকে সরিয়ে দিতাম। এ কথা তিনি আনেন ইবন আব্বাস (রাঃ) থেকে, আলী ইবন আবী তালহার সূত্রে। অন্যরা ধরেছেন মাথার চোখের অর্থে। হাসান বলেন: তিনি চাইলে তাদের চোখ মুছে দিতেন, তাদের অন্ধ করে ছেড়ে দিতেন, তারা এদিক-ওদিক ঘুরে বেড়াত। তাবারীর সনদে কাতাদার কথাও প্রায় একই।"
+          },
+          {
+            "en": "At-Tabari then chooses, and gives his reason. The view of al-Hasan and Qatada fits the speech better, he says, because Allah is threatening a people who already disbelieved. There would be no sense in telling such people, had We willed We would have led you astray, when He had already led them astray. What the verse says, for him, is this: had We willed, We would have punished them for their disbelief by blotting out their eyes, so that they saw no road and could not find their way to one.",
+            "bn": "এরপর তাবারী একটি মত বেছে নেন, কারণও বলেন। তাঁর মতে হাসান ও কাতাদার কথাই বক্তব্যের সঙ্গে বেশি মানায়, কারণ আল্লাহ এখানে হুমকি দিচ্ছেন এমন লোকদের, যারা আগে থেকেই অবিশ্বাসী। আমি চাইলে তাদের পথভ্রষ্ট করতাম, এ কথা তাদের বেলায় বলার মানে হয় না, কারণ তিনি তো আগেই তাদের পথভ্রষ্ট করেছেন। তাই তাঁর কাছে আয়াতের কথাটা এই: আমি চাইলে কুফরির শাস্তি হিসেবে তাদের চোখ মুছে দিতাম, তখন তারা কোনো রাস্তা দেখত না, রাস্তার খোঁজও পেত না।"
+          },
+          {
+            "en": "Ibn Kathir lists the early sayings and ranks none of them. He also adds a detail: on another occasion Ibn 'Abbas (RA) explained the words simply as, We would have blinded them. The report does not say whether eyes or hearts are meant. As-Suddi, he reports, said: had We willed, We would have blinded their sight. Al-Qurtubi sets out both readings and notes that the bodily one is at-Tabari's choice. This page leaves the two side by side, as he does.",
+            "bn": "ইবন কাসীর পূর্বসূরিদের কথাগুলো সাজিয়ে দেন, কোনোটাকে এগিয়ে রাখেন না। একটা বাড়তি খবরও দেন: আরেকবার ইবন আব্বাস (রাঃ) কথাটার ব্যাখ্যা করেছিলেন শুধু এটুকু বলে, আমি তাদের অন্ধ করে দিতাম। চোখ না অন্তর, কোনটা বোঝানো হয়েছে, বর্ণনাটি তা বলে না। সুদ্দীর কথাও তিনি আনেন: আমি চাইলে তাদের দৃষ্টি অন্ধ করে দিতাম। কুরতুবী দুটি মতই তুলে ধরেন আর জানান, চোখের অর্থটি তাবারীর পছন্দ। এ লেখাও কুরতুবীর মতো দুটোকে পাশাপাশি রাখল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Blotting Were Mercy",
+          "bn": "মুছে দেওয়াটাই যদি রহমত হতো"
+        },
+        "p": [
+          {
+            "en": "There is a third reading, and it turns the verse around. Al-Baghawi gives it from Ibn 'Abbas (RA), Qatada, Muqatil and 'Ata'; al-Qurtubi gives it from the last three, and says it is also related from Ibn 'Abbas (RA). Had We willed, they explain, We would have put out the eyes of their misguidance, blinded them to their error, and turned their sight from misguidance to guidance, so that they saw their right course. Al-Qurtubi's wording adds that they would have been guided, and would have hurried to the road of the Hereafter.",
+            "bn": "তৃতীয় আরেকটি পাঠ আছে, সেটা আয়াতের ছবিটাই উল্টে দেয়। বাগাভী এটি আনেন ইবন আব্বাস (রাঃ), কাতাদা, মুকাতিল ও আতা থেকে। কুরতুবী আনেন শেষ তিনজন থেকে, আর বলেন, ইবন আব্বাস (রাঃ) থেকেও এটি বর্ণিত। তাঁদের ব্যাখ্যা: আমি চাইলে তাদের গোমরাহির চোখ নষ্ট করে দিতাম, ভুলের দিক থেকে তাদের অন্ধ করে দিতাম, তাদের দৃষ্টি গোমরাহি থেকে হেদায়েতের দিকে ঘুরিয়ে দিতাম, তখন তারা সঠিক পথ দেখতে পেত। কুরতুবীর ভাষ্যে আরও আছে: তারা হেদায়েত পেত, আর আখিরাতের পথে ছুটে যেত।"
+          },
+          {
+            "en": "On this reading, as al-Qurtubi words it, the race is good, and what was withheld is a gift, not a blow. The closing question changes with it. Al-Baghawi words it: how then would they see, when I have not done that for them? Al-Qurtubi: how would they be guided, while the eye of guidance is blotted out and stays upon error? Qatada's name now stands under two readings, the bodily reading in at-Tabari and the reading given here. The books report him differently, and nothing in the texts read here settles it.",
+            "bn": "এ পাঠে, কুরতুবীর ভাষ্যে, দৌড়টা ভালো দৌড়, আর যা দেওয়া হয়নি তা আঘাত নয়, দান। শেষের প্রশ্নটাও তখন বদলে যায়। বাগাভীর ভাষায়: তাহলে তারা দেখবে কীভাবে, আমি তো তাদের জন্য তা করিনি? কুরতুবীর ভাষায়: তারা হেদায়েত পাবে কীভাবে, যখন হেদায়েতের চোখ মুছে আছে, গোমরাহির উপরেই রয়ে গেছে? কাতাদার নাম এবার দুই পাঠের নিচেই পাওয়া গেল, তাবারীতে মাথার চোখের অর্থে, আর এখানে এই অর্থে। কিতাবগুলো তাঁর কথা দুভাবে এনেছে। এখানে পড়া তাফসীরগুলোতে এর মীমাংসা নেই।"
+          },
+          {
+            "en": "What follows is this page's own reflection, not a commentator's. There are things it would be a mercy to stop seeing: the pull of an old sin, the shine on something that harms us. In this reading, being blind to error and seeing the right course come together. So, without choosing between the readings, we can take a prayer from it: to ask Allah for guidance is also to ask that what leads away from Him should lose its hold on us.",
+            "bn": "এবারের কথাটা এ লেখার নিজের ভাবনা, কোনো তাফসীরকারের নয়। কিছু জিনিস আর চোখে না পড়াটাই রহমত: পুরোনো কোনো গুনাহের টান, কিংবা ক্ষতিকর কিছুর চাকচিক্য। এ পাঠে ভুলের দিকে অন্ধ হওয়া আর সঠিক পথ দেখতে পাওয়া একসঙ্গেই আসে। তাই কোনো মত বেছে না নিয়েও এখান থেকে একটা দোয়া নেওয়া যায়: আল্লাহর কাছে হেদায়েত চাওয়া মানে এটাও চাওয়া, যা তাঁর থেকে দূরে নেয়, তা যেন আর আমাদের না টানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Sirat They Race For",
+          "bn": "দৌড়টা কোন সিরাতের দিকে"
+        },
+        "p": [
+          {
+            "en": "As-sirat, the path, has more than one answer too. At-Tabari glosses it as the road and brings that from Mujahid, Qatada and Ibn Zayd. Ibn Kathir gives the same meaning from Mujahid, Abu Salih, Qatada and as-Suddi, but his Ibn Zayd says something else: the sirat here is the truth. Al-Qurtubi, explaining the bodily reading, makes it very ordinary. They would see no road by which to go about their business, in their homes or anywhere else. It is the walk a person makes daily without thinking.",
+            "bn": "আস-সিরাত, অর্থাৎ পথ, এ শব্দেরও উত্তর একাধিক। তাবারী এর অর্থ করেন রাস্তা, আর কথাটা আনেন মুজাহিদ, কাতাদা ও ইবন যায়দ থেকে। ইবন কাসীর একই অর্থ আনেন মুজাহিদ, আবু সালিহ, কাতাদা ও সুদ্দী থেকে। কিন্তু তাঁর কিতাবে ইবন যায়দের কথা আলাদা: সিরাত এখানে সত্য। মাথার চোখের পাঠটি বোঝাতে গিয়ে কুরতুবী একে একেবারে সাধারণ করে দেন। তারা নিজেদের ঘরে বা অন্য কোথাও চলাফেরার কোনো রাস্তাই দেখত না। মানুষ রোজ যে পথে না ভেবেই হাঁটে, এ সেই পথ।"
+          },
+          {
+            "en": "Others lift the word higher. As-Sa'di says they would hurry to it because it is the road that leads to reaching Paradise. The Muyassar says they would hasten to the Sirat in order to cross it. Al-Qurtubi also relays a report from 'Abdullah ibn Salam (RA) that sets the verse on the Day of Resurrection; he names an-Nahhas and al-Qushayri among those who mention it and gives no grading, so its details are left aside here. The reflection on 36:67 sets out that view beside the one that keeps the threat in this world.",
+            "bn": "অন্যরা শব্দটিকে আরও উঁচুতে তোলেন। সা'দী বলেন, তারা সেদিকে ছুটত, কারণ জান্নাতে পৌঁছানোর রাস্তা সেটাই। মুয়াসসার বলে, তারা সিরাতের দিকে ছুটত তা পার হওয়ার জন্য। কুরতুবী আবদুল্লাহ ইবন সালাম (রাঃ) থেকেও একটি বর্ণনা আনেন, যা আয়াতটিকে কিয়ামতের দিনের কথা বলে ধরে। যাঁরা এটি উল্লেখ করেছেন, তাঁদের মধ্যে তিনি নাহহাস ও কুশাইরীর নাম নেন, কিন্তু মান বলেন না। তাই এর বিবরণে এ লেখা যায়নি। সেই মত আর দুনিয়াতেই হুমকি ধরার মত, দুটিই পাশাপাশি আছে ৩৬:৬৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Speed Without Sight",
+          "bn": "গতি আছে, দৃষ্টি নেই"
+        },
+        "p": [
+          {
+            "en": "Fa-stabaqu: and they would race. At-Tabari explains it as hastening to the road, al-Baghawi likewise, and al-Qurtubi adds the purpose, to pass along it. The Qur'an uses this verb for two people running to a door in 12:25, and for the believers' race to good deeds in 2:148. In this verse the runners have the will and the legs, and lack any sight of the road. The next verse will speak of movement; here it is left to them, and it does not help.",
+            "bn": "ফাসতাবাকূ: তখন তারা দৌড়াত। তাবারী এর অর্থ করেন রাস্তার দিকে তাড়াতাড়ি ছোটা, বাগাভীও তা-ই। কুরতুবী উদ্দেশ্যটাও বলেন: সে পথ পার হওয়ার জন্য। কুরআনে এ ক্রিয়া এসেছে ১২:২৫ আয়াতে দরজার দিকে দুজনের দৌড়ে, আর ২:১৪৮ আয়াতে মুমিনদের নেক কাজের প্রতিযোগিতায়। এ আয়াতে যারা দৌড়াচ্ছে, তাদের ইচ্ছা আছে, পা-ও আছে। নেই শুধু রাস্তাটা দেখার উপায়। চলার শক্তির কথা আসবে পরের আয়াতে। এখানে সে শক্তি তাদের হাতেই রয়ে গেছে, তবু লাভ হচ্ছে না।"
+          },
+          {
+            "en": "Then the question: fa-anna yubsirun. At-Tabari hears in it a choice of roads: which way would they see to take, when We have blotted out their eyes? Al-Qurtubi: from where would they see? Al-Baghawi: how would they see the road then? Those who read the verse of guidance hear it differently. Ibn 'Abbas (RA) says, through 'Ali ibn Abi Talha, how would they be guided; and through al-'Awfi, they do not see the truth. The verse asks and gives no answer, because on every reading the answer is plain.",
+            "bn": "তারপর প্রশ্ন: ফাআন্না ইউবসিরূন। তাবারী এতে রাস্তা বাছাইয়ের কথা শোনেন: আমি তো তাদের চোখ মুছে দিয়েছি, কোন পথে যেতে হবে তা তারা দেখবে কোন দিক দিয়ে? কুরতুবী: তারা দেখবে কোথা থেকে? বাগাভী: তখন তারা রাস্তা দেখবে কীভাবে? যাঁরা আয়াতটিকে হেদায়েতের অর্থে নেন, তাঁরা প্রশ্নটা শোনেন অন্যভাবে। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন, তারা হেদায়েত পাবে কীভাবে? আওফীর সূত্রে তাঁর কথা, তারা সত্য দেখে না। আয়াত শুধু প্রশ্নটাই করে, উত্তর দেয় না, কারণ উত্তরটা সব পাঠেই জানা।"
+          },
+          {
+            "en": "There is a plain lesson in the picture, whichever reading we follow. Effort is not the same as direction. A person may be sincere, tired and quick, and still be moving away from where they meant to go, because they never stopped to look. The verse does not mock the running. It asks what the running is worth when nobody can see the road. Before adding speed to a life that is already fast, I can ask who showed me this direction, and whether I have checked it against what Allah has said.",
+            "bn": "যে পাঠই ধরা হোক, ছবিটাতে একটা সোজা শিক্ষা আছে। চেষ্টা এক জিনিস, দিক আরেক জিনিস। একজন মানুষ আন্তরিক হতে পারেন, ক্লান্ত হতে পারেন, জোরে ছুটতেও পারেন, তবু যেখানে যেতে চেয়েছিলেন তার উল্টো দিকে চলে যেতে পারেন, কারণ একবারও থেমে তাকাননি। আয়াত দৌড়কে বিদ্রূপ করে না। জিজ্ঞেস করে, রাস্তাই যখন দেখা যাচ্ছে না, তখন এ দৌড়ের দাম কী। জীবন এমনিতেই দ্রুত চলছে। তাতে আরও গতি জোড়ার আগে ভাবা ভালো: এ দিকটা আমাকে কে দেখাল, আর আল্লাহর কথার সঙ্গে আমি কি তা মিলিয়ে দেখেছি?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Blindness Is Not Blame",
+          "bn": "অন্ধত্ব কোনো দোষ নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. Blindness of the body is not a punishment and not a blame. The verse speaks of something Allah could have done to people who stood against His message; it says nothing about why any person is born blind or loses their sight. No one may quote it at them, or look for a sin behind their eyes. The blindness the Qur'an grieves over is the heart's (22:46). A person who cannot see a street may see the straight path very well, and a person with sharp eyes may miss it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। শরীরের অন্ধত্ব শাস্তি নয়, দোষও নয়। যারা আল্লাহর বার্তার বিরুদ্ধে দাঁড়িয়েছিল, তাদের সঙ্গে তিনি কী করতে পারতেন, আয়াত সে কথা বলছে। কেউ কেন দৃষ্টিহীন হয়ে জন্মায় বা পরে দৃষ্টি হারায়, সে বিষয়ে এখানে কিছুই নেই। এ আয়াত তুলে তাঁদের খোঁটা দেওয়ার অধিকার কারও নেই, তাঁদের চোখের পেছনে কোনো গুনাহ খোঁজারও নয়। কুরআন যে অন্ধত্ব নিয়ে আফসোস করে, তা অন্তরের (২২:৪৬)। যিনি রাস্তা দেখেন না, তিনি সরল পথ খুব ভালো দেখতে পারেন। আর যার চোখ তীক্ষ্ণ, সে-ও তা না দেখতে পারে।"
+          },
+          {
+            "en": "One of the Companions who led the prayer had weak sight. 'Itban ibn Malik (RA) was imam for his people, and the Prophet ﷺ went to pray in his house when he asked; the reflection on 6:104 tells it. And al-Bukhari (5653) records a promise of Paradise for the servant whose eyes are taken and who is patient; its wording is in the reflection on 2:18. These are general narrations, not about this verse. The commentaries read here attach no saying of the Prophet ﷺ to it.",
+            "bn": "নামাযে ইমামতি করতেন, এমন একজন সাহাবীর দৃষ্টি দুর্বল ছিল। তিনি ইতবান ইবন মালিক (রাঃ), নিজ গোত্রের ইমাম। তিনি চাওয়ায় নবী ﷺ তাঁর ঘরে গিয়ে নামায পড়েছিলেন। ঘটনাটা আছে ৬:১০৪ আয়াতের আলোচনায়। আর যে বান্দার দুই চোখ নিয়ে নেওয়া হয় এবং সে সবর করে, তার জন্য জান্নাতের ওয়াদা আছে বুখারীর এক হাদীসে (৫৬৫৩), যার পুরো কথা দেওয়া আছে ২:১৮ আয়াতের আলোচনায়। এগুলো সাধারণ বর্ণনা, এ আয়াত নিয়ে নয়। এখানে পড়া তাফসীরগুলো এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো বাণী যুক্ত করেনি।"
+          },
+          {
+            "en": "Nor does the verse license anything against any living person or community. It describes what it describes: a power Allah holds, spoken of people whose end He knows. We may not call a neighbour, a rival or a people blotted-eyed, or decide that guidance is closed to them. Al-Qurtubi relays a report that ties the verse to one man who meant to harm the Prophet ﷺ. He gives it without a chain or a grading, and the other commentaries read here do not mention it, so nothing is built on it.",
+            "bn": "কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। আয়াত যা বলছে, ততটুকুই বলছে: আল্লাহর হাতে থাকা এক ক্ষমতার কথা, এমন লোকদের প্রসঙ্গে যাদের পরিণাম তিনিই জানেন। কোনো প্রতিবেশী, প্রতিপক্ষ বা জাতিকে আমরা চোখ-মোছা বলতে পারি না, তাদের জন্য হেদায়েতের দরজা বন্ধ বলে রায়ও দিতে পারি না। কুরতুবী একটি বর্ণনা আনেন, যা আয়াতটিকে এক ব্যক্তির সঙ্গে জোড়ে, যে নবী ﷺ-এর ক্ষতি করতে চেয়েছিল। তিনি এর সনদ দেননি, মানও বলেননি, আর এখানে পড়া অন্য তাফসীরে এটি নেই। তাই এর উপর কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Look First, Then Hurry",
+          "bn": "আগে তাকান, তারপর ছুটুন"
+        },
+        "p": [
+          {
+            "en": "In at-Tabari's reading the verse is about a punishment that could have come and was not sent. Those who heard it first still had their eyes, and the road was still in front of them. That is where it finds us too. The word for the path here, as-sirat, is the word we say in every prayer: guide us to the straight path (1:6). We ask for it standing still, before we go back to our hurry. Said slowly, it is a request to see as well as a request to arrive.",
+            "bn": "তাবারীর পাঠে এ আয়াত এমন এক শাস্তির কথা, যা আসতে পারত, কিন্তু পাঠানো হয়নি। যারা প্রথম শুনেছিল, তাদের চোখ তখনো ছিল, রাস্তাও সামনে ছিল। আয়াত আমাদেরও ঠিক সেখানেই পায়। পথ বোঝাতে এখানে যে শব্দ, আস-সিরাত, সেটিই আমরা প্রতি নামাযে বলি: আমাদের সরল পথ দেখান (১:৬)। কথাটা আমরা চাই স্থির দাঁড়িয়ে, আবার ব্যস্ততায় ফেরার আগে। ধীরে বললে বোঝা যায়, এ শুধু পৌঁছানোর আবেদন নয়, দেখতে পাওয়ারও আবেদন।"
+          },
+          {
+            "en": "A few things follow for today. Take one matter you are rushing at, and look at it once in the light of what Allah has asked, before taking the next step. Name one thing your eyes have already shown you to be wrong, and stop acting as if you had not seen it. Thank Him for sight, of the eye or of the heart, whichever He has given you. And if someone near you cannot see the road, ask whether they would like company on it, and walk at their pace.",
+            "bn": "আজকের জন্য কয়েকটা কাজ বেরিয়ে আসে। যে ব্যাপারটা নিয়ে তাড়াহুড়া করছেন, পরের কদমের আগে একবার দেখে নিন আল্লাহ এ বিষয়ে কী চেয়েছেন। যে একটা জিনিস ভুল বলে চোখ আগেই দেখিয়ে দিয়েছে, তা না দেখার ভান ছাড়ুন। চোখের দৃষ্টি হোক বা অন্তরের, তিনি যেটা দিয়েছেন তার জন্য শুকরিয়া করুন। আর কাছের কেউ যদি রাস্তা দেখতে না পান, জিজ্ঞেস করুন তিনি সঙ্গ চান কি না। তারপর তাঁর গতিতেই হাঁটুন।"
+          }
+        ]
+      }
+    ]
+  },
   "36:67": {
     "sections": [
       {

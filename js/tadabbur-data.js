@@ -79141,6 +79141,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Meet a disagreement with proof, wisdom and the fear of Allah: make clear what you truly know, leave what is not yours to settle, and point people to Him.",
     "lessonBn": "মতভেদের সামনে যান প্রমাণ, হিকমত আর আল্লাহর ভয় নিয়ে: যা সত্যিই জানেন তা স্পষ্ট করুন, যা মেটানো আপনার কাজ নয় তা ছেড়ে দিন, আর মানুষকে আল্লাহর দিকে ফেরান।"
+  },
+  "36:66": {
+    "reflectionEn": "Picture people running hard for a road they cannot see. Their legs are strong and they want to arrive, but nothing shows them where the road begins. That is the scene this verse draws, and it opens with an if: if We willed. To those who first heard it, it was a warning while their eyes were still open. It is not about people who live without sight; many of them know the way to Allah better than I do. It is about me, hurrying through my days, sure that speed will get me there. Am I racing toward something I have actually looked at? And who let me see this much of the road, today, before I had even asked?",
+    "reflectionBn": "একদল মানুষ প্রাণপণে ছুটছে এমন এক পথের দিকে, যা তারা দেখতে পাচ্ছে না। পায়ে জোর আছে, পৌঁছানোর ইচ্ছাও আছে, কিন্তু পথটা কোথায় শুরু তা দেখানোর কিছু নেই। এ আয়াত এই ছবিটাই আঁকে, আর শুরু করে একটা 'যদি' দিয়ে: আমি যদি চাইতাম। যারা প্রথম শুনেছিল, তাদের জন্য এ ছিল সতর্কবাণী, চোখ তখনো খোলা। যাঁরা দৃষ্টি ছাড়া জীবন কাটান, কথাটা তাঁদের নিয়ে নয়। তাঁদের অনেকেই আল্লাহর পথ আমার চেয়ে ভালো চেনেন। কথাটা আমাকে নিয়ে। দিনের পর দিন আমি তাড়াহুড়া করে ছুটি, ভাবি জোরে ছুটলেই পৌঁছে যাব। যার দিকে ছুটছি, তার দিকে কি একবারও ভালো করে তাকিয়েছি? আর আজ পথের এতটুকু যে দেখতে পাচ্ছি, চাওয়ার আগেই তা আমাকে কে দেখালেন?",
+    "pointsEn": [
+      "What am I hurrying toward this week, and when did I last stop to check that it is where I want to end up?",
+      "What have my eyes shown me clearly that I still act as if I had not seen?",
+      "Do I count my sight, and my sense of right and wrong, as gifts that could have been withheld?",
+      "When I meet someone who is blind, do I offer respect and ask what would help, or do I offer pity?",
+      "Which mistake of mine would I ask Allah to make me blind to, so that it no longer draws me?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে আমি কিসের পেছনে ছুটছি? শেষ কবে থেমে দেখেছি, আমি আসলে সেখানেই পৌঁছাতে চাই কি না?",
+      "কোন জিনিসটা আমার চোখ পরিষ্কার দেখিয়ে দিয়েছে, অথচ আমি এখনো না দেখার ভান করে চলছি?",
+      "আমার দৃষ্টি, আর ভালো-মন্দ চেনার বোধ, এ দুটো যে আমাকে না-ও দেওয়া হতে পারত, তা কি মনে রাখি?",
+      "দৃষ্টিহীন কারও সঙ্গে দেখা হলে আমি কি সম্মান দিই, জিজ্ঞেস করি কী করলে সুবিধা হয়, নাকি শুধু করুণা দেখাই?",
+      "আমার কোন ভুলটার দিক থেকে আল্লাহ আমার চোখ ফিরিয়ে দিন বলে চাইব, যাতে সেটা আর আমাকে না টানে?"
+    ],
+    "lessonEn": "Running hard does not help when you have lost the road. While Allah still shows it to you, look first, ask Him to guide you, and then hurry.",
+    "lessonBn": "পথ হারিয়ে ফেললে জোরে দৌড়েও লাভ নেই। আল্লাহ যতক্ষণ পথ দেখাচ্ছেন, আগে তাকান, তাঁর কাছে হেদায়েত চান, তারপর ছুটুন।"
   }
 };
 
