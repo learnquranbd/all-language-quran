@@ -81377,6 +81377,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not let a reminder grow stale because you have heard it before: this surah itself points back to the former scriptures, so take it up again and act on it today.",
     "lessonBn": "আগে শুনেছেন বলে কোনো উপদেশকে বাসি হতে দেবেন না। এ সূরা নিজেই আগের কিতাবগুলোর দিকে ইশারা করে। তাই উপদেশটা আজ নতুন করে হাতে নিন, আমল করুন।"
+  },
+  "10:60": {
+    "reflectionEn": "A question is asked here and left standing. Those who invent a lie about Allah and call it His: what do they think will happen to them on the Day of Resurrection? The verse gives no reply. It lets the question work. Then, where I expect thunder, it speaks of kindness: Allah is full of bounty to people. They are still breathing, still fed, still being asked. Most, it says, do not give thanks. Who the liars are is not mine to settle. I look at my own plate, my quiet years, the time I have been given to correct what I said. Have I treated the delay as proof that nothing was wrong, or as a gift with a door still open in it?",
+    "reflectionBn": "এখানে একটা প্রশ্ন করা হয়েছে, তারপর সেটা ওভাবেই রেখে দেওয়া হয়েছে। যারা মিথ্যা বানিয়ে আল্লাহর নামে চালায়, কিয়ামতের দিন নিজেদের কী হবে বলে তারা ভাবে? আয়াত উত্তর দেয় না। প্রশ্নটাকেই কাজ করতে দেয়। এরপর যেখানে বজ্রের মতো ধমক আশা করি, সেখানে আসে দয়ার কথা: মানুষের উপর আল্লাহর অনুগ্রহ অনেক। তারা এখনো শ্বাস নিচ্ছে, খাবার পাচ্ছে, এখনো তাদের জিজ্ঞেস করা হচ্ছে। অথচ অধিকাংশই শোকর করে না। কে মিথ্যাবাদী, সে হিসাব তাই সরিয়ে রাখি, ওটা মেটানোর ভার আমার নয়। আমি তাকাই নিজের থালার দিকে, নিজের নির্ঝঞ্ঝাট বছরগুলোর দিকে, আর সেই সময়টুকুর দিকে, যা পেয়েছি নিজের বলা কথা শুধরে নিতে। এই অবকাশকে আমি কী ভেবেছি? কোনো ভুলই হয়নি তার প্রমাণ, নাকি এমন এক দান, যার দরজা এখনো খোলা?",
+    "pointsEn": [
+      "If I were asked today what I expect on the Day of Resurrection, what would my honest answer rest on: something Allah said, or something I would like to be true?",
+      "Have I ever said Allah wants this, or Allah forbids this, without knowing where I got it? Can I still put it right with the person who heard me?",
+      "When a wrong of mine brings no consequence, what do I conclude from the silence?",
+      "Which lawful, ordinary gift have I turned away, or looked down on someone else for enjoying?",
+      "What did I receive today that I used and forgot, and how could I use it tomorrow in a way that pleases Him?"
+    ],
+    "pointsBn": [
+      "কিয়ামতের দিন নিয়ে আমার কী ধারণা, আজ কেউ জিজ্ঞেস করলে আমার সৎ উত্তরটা কিসের উপর দাঁড়াবে? আল্লাহর বলা কোনো কথার উপর, নাকি আমার মনের চাওয়ার উপর?",
+      "কোথা থেকে জেনেছি তা না জেনেই কি কখনো বলেছি, আল্লাহ এটা চান বা আল্লাহ এটা নিষেধ করেছেন? যে শুনেছিল, তার কাছে গিয়ে কি কথাটা এখনো শুধরে নিতে পারি?",
+      "আমার কোনো অন্যায়ের পর যখন কিছুই ঘটে না, সেই নীরবতা থেকে আমি কী বুঝে নিই?",
+      "কোন হালাল, সাধারণ নিয়ামত আমি ফিরিয়ে দিয়েছি, কিংবা অন্যকে তা ভোগ করতে দেখে মনে মনে ছোট করেছি?",
+      "আজ এমন কী পেয়েছি, যা কাজে লাগিয়েই ভুলে গেছি? আগামীকাল সেটা কীভাবে এমন কাজে লাগাব, যাতে তিনি সন্তুষ্ট হন?"
+    ],
+    "lessonEn": "Do not mistake Allah's delay for His approval. Use the time as the gift it is: take back what you said in His name without knowledge, and thank Him for what He made lawful.",
+    "lessonBn": "আল্লাহ সময় দিচ্ছেন মানেই তিনি সন্তুষ্ট, এমন ভাববেন না। সময়টা তাঁর দান। না জেনে তাঁর নামে যা বলেছেন তা ফিরিয়ে নিন, আর তিনি যা হালাল করেছেন তার জন্য শোকর করুন।"
   }
 };
 

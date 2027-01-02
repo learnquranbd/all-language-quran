@@ -6579,6 +6579,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:60": {
+    "sections": [
+      {
+        "h": {
+          "en": "Asked, Then Left Unanswered",
+          "bn": "প্রশ্ন রইল, উত্তর এল না"
+        },
+        "p": [
+          {
+            "en": "The previous verse spoke to people face to face: has Allah given you leave, or do you invent against Allah? (10:59). Here the address turns away from them. Wa ma zannu lladhina yaftaruna 'ala Allahi l-kadhiba yawma l-qiyamah: and what do they suppose, those who invent the lie against Allah, on the Day of Resurrection? You has become they. The people being asked about are now described by what they did, and the question about them is put in front of everyone who hears it.",
+            "bn": "আগের আয়াতে কথা হচ্ছিল মুখোমুখি: আল্লাহ কি তোমাদের অনুমতি দিয়েছেন, নাকি তোমরা আল্লাহর নামে মিথ্যা বানাচ্ছ? (১০:৫৯)। এখানে এসে সম্বোধন তাদের দিক থেকে সরে যায়। ওয়ামা যান্নুল্লাযীনা ইয়াফতারূনা আলাল্লাহিল কাযিবা ইয়াওমাল কিয়ামাহ: যারা আল্লাহর নামে মিথ্যা বানায়, কিয়ামতের দিন নিয়ে তাদের কী ধারণা? 'তোমরা' হয়ে গেল 'তারা'। যাদের নিয়ে প্রশ্ন, তাদের পরিচয় এখন তাদের কাজ দিয়ে। আর প্রশ্নটা রাখা হলো প্রত্যেক শ্রোতার সামনে।"
+          },
+          {
+            "en": "Nothing in the verse answers it. The next words are about something else, Allah's bounty and people's thanks. The words used for what the offenders do, yaftaruna 'ala Allahi l-kadhib, they invent the lie against Allah, come in the same form in four other verses: 4:50, 5:103, 10:69 and 16:116. Three of the five, 5:103, this passage and 16:116, concern people ruling things lawful or forbidden on their own word. What that invention consisted of is told in the reflections on 10:59 and 5:103. This page stays with the question and with the bounty that follows it.",
+            "bn": "আয়াতের ভেতরে এর কোনো উত্তর নেই। পরের কথাগুলো অন্য বিষয়ে: আল্লাহর অনুগ্রহ আর মানুষের শোকর। অপরাধীদের কাজ বোঝাতে এসেছে 'ইয়াফতারূনা আলাল্লাহিল কাযিব', তারা আল্লাহর নামে মিথ্যা বানায়। হুবহু এই শব্দগুলো আছে আরও চারটি আয়াতে: ৪:৫০, ৫:১০৩, ১০:৬৯ আর ১৬:১১৬। পাঁচটির মধ্যে তিনটি জায়গায়, ৫:১০৩, এই অংশ আর ১৬:১১৬ আয়াতে, প্রসঙ্গ হলো নিজের মুখের কথায় হালাল-হারাম ঠিক করা। সেই বানানো বিধানগুলো কী ছিল, তা বলা আছে ১০:৫৯ ও ৫:১০৩-এর আলোচনায়। এ পাতা থাকছে প্রশ্নটি আর তার পরের অনুগ্রহ নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Day Inside the Supposing",
+          "bn": "ধারণার ভেতরে সেই দিন"
+        },
+        "p": [
+          {
+            "en": "How does the Day fit into the sentence? Al-Qurtubi gives two ways to account for the ending on yawma. It may be there as a time, the ordinary adverb of when. Or it may be governed by the noun zann itself, and for that he offers a short parallel: ma zannuka Zaydan, what is your supposing of Zayd? On the first, the Day is when; on the second, it is what the supposing is about. He lists both and prefers neither. The meaning he then gives serves either: do they reckon that Allah will not take them to task for it?",
+            "bn": "বাক্যে 'দিন' শব্দটা বসেছে কীভাবে? 'ইয়াওমা' শব্দের শেষের যবর কুরতুবী দুই ভাবে ব্যাখ্যা করেন। হতে পারে এটি সময় বোঝাচ্ছে, অর্থাৎ কখন। আবার হতে পারে 'যান্ন' শব্দটাই একে এই রূপ দিয়েছে। এর ছোট একটা নমুনা তিনি দেন: মা যান্নুকা যাইদান, যায়দকে নিয়ে আপনার কী ধারণা? প্রথমটিতে দিনটা হলো সময়, দ্বিতীয়টিতে দিনটাই ধারণার বিষয়। দুটোই তিনি উল্লেখ করেন, কোনোটিকে এগিয়ে রাখেন না। এরপর যে অর্থ বলেন তা দুটোর সঙ্গেই মেলে: তারা কি ভাবে, আল্লাহ এর জন্য তাদের ধরবেন না?"
+          },
+          {
+            "en": "At-Tabari fills in what the verse leaves unsaid. What do these people suppose that Allah will do with them on the Day of Resurrection, for their lie and their invention against Him? Ibn Kathir has the same sense: what do they think will be done with them on the day they return to Us? So the supposing is theirs, and its content is their own treatment. Ibrahim (AS) puts a question of the same build to his people in 37:87: then what do you suppose of the Lord of the worlds? The reflection on 37:86 follows that one.",
+            "bn": "আয়াত যেটুকু না বলে রেখে দিয়েছে, তাবারী তা ভরে দেন। আল্লাহর উপর এই মিথ্যা আর বানানো কথার জন্য কিয়ামতের দিন তিনি তাদের সঙ্গে কী করবেন বলে এরা ভাবছে? ইবন কাসীরের কথাও একই: যেদিন তারা আমার কাছে ফিরবে, সেদিন তাদের সঙ্গে কী করা হবে বলে তাদের ধারণা? ধারণাটা তাহলে তাদের, আর তার বিষয় তাদের নিজেদেরই পরিণতি। একই গড়নের এক প্রশ্ন ইবরাহীম (আঃ) তাঁর জাতিকে করেছিলেন ৩৭:৮৭ আয়াতে: তাহলে বিশ্বজগতের রব সম্পর্কে তোমাদের কী ধারণা? ৩৭:৮৬-এর আলোচনায় সে প্রশ্নের কথা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Guess on Top of Another",
+          "bn": "এক আন্দাজের উপর আরেক আন্দাজ"
+        },
+        "p": [
+          {
+            "en": "When at-Tabari restates the verse, he does not repeat its verb. For yaftaruna, they invent, he writes yatakharrasuna, they make guesses, and al-Muyassar uses the same word. The guess, both say, was to attribute to Allah the forbidding of what He had not forbidden them, of provisions and foods. At-Tabari adds what those foods were for: Allah had made them nourishment for these very people. So the lie in his paraphrase is a guess about what Allah wants, spoken as if it were known, and the thing it took away was their own food.",
+            "bn": "আয়াতটি নিজের ভাষায় বলতে গিয়ে তাবারী এর ক্রিয়াটি আবার ব্যবহার করেননি। 'ইয়াফতারূনা', তারা বানায়, এর জায়গায় তিনি লেখেন 'ইয়াতাখাররাসূনা', তারা আন্দাজে বলে। মুয়াসসারেও এই একই শব্দ। দুজনের কথায় আন্দাজটা ছিল এই: যে রিযিক ও খাবার আল্লাহ হারাম করেননি, তা হারাম করার দায় তাঁর উপর চাপানো। খাবারগুলো কেন ছিল, তাবারী তা-ও বলেন: আল্লাহ সেগুলো এই মানুষগুলোরই পুষ্টির জন্য দিয়েছিলেন। তাঁর ভাষ্যে মিথ্যাটা তাই আল্লাহ কী চান তা নিয়ে এক আন্দাজ, যা বলা হয়েছে জানা কথার মতো করে। আর তাতে হাতছাড়া হলো নিজেদেরই খাবার।"
+          },
+          {
+            "en": "That word belongs to this surah. Six verses later, in 10:66, those who call on partners follow only zann, and they only guess: yakhrusun, from the same root as at-Tabari's verb. Earlier, 10:36 had already said that supposition avails nothing against the truth. The commentaries read here on 10:60 do not draw this line; it is our own reading across the surah. But it gives the question an edge. People who guessed at what Allah had forbidden are asked what they now suppose about meeting Him, and a supposition is all they have to answer with.",
+            "bn": "শব্দটা এই সূরারই। ছয়টি আয়াত পরে, ১০:৬৬-তে, যারা শরীকদের ডাকে তারা কেবল 'যান্ন' অনুসরণ করে আর কেবল আন্দাজ করে। সেখানে শব্দটা 'ইয়াখরুসূন', তাবারীর ক্রিয়াটির একই ধাতু থেকে। তারও আগে ১০:৩৬ বলে রেখেছে, সত্যের সামনে ধারণা কোনো কাজে আসে না। ১০:৬০ নিয়ে এখানে পড়া তাফসীরগুলো এই যোগসূত্র টানে না, সূরাটি মিলিয়ে পড়ে এটা আমাদের নিজেদের পাঠ। তবে এতে প্রশ্নটা ধারালো হয়ে ওঠে। আল্লাহ কী হারাম করেছেন তা নিয়ে যারা আন্দাজ করেছিল, তাদেরই জিজ্ঞেস করা হচ্ছে তাঁর সঙ্গে সাক্ষাৎ নিয়ে কী ভাবছে। উত্তর দিতে তাদের হাতে আছে শুধু আরেকটা ধারণা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How the Commentators Reply",
+          "bn": "মুফাসসিরদের মুখে জবাব"
+        },
+        "p": [
+          {
+            "en": "Where the verse stops, the commentators go on, and not all equally far. Al-Baghawi turns the question into a sharper one: do they reckon that Allah will not take them to task for it, nor punish them over it? Al-Muyassar asks whether they reckon that He will overlook it and forgive them, and ends there. At-Tabari asks the same and then answers: no, He will make them enter a blazing Fire, to remain in it for ever. As-Sa'di adds no question of his own. He completes the one in the verse: what do they suppose Allah will do to them of exemplary punishment?",
+            "bn": "আয়াত যেখানে থামে, মুফাসসিররা সেখান থেকে এগোন, তবে সবাই সমান দূর যান না। বাগাভী প্রশ্নটাকে আরও ধারালো করেন: তারা কি ভাবে, আল্লাহ এর জন্য তাদের ধরবেন না, শাস্তিও দেবেন না? মুয়াসসার জিজ্ঞেস করে, তারা কি ভাবে তিনি এড়িয়ে যাবেন আর তাদের মাফ করে দেবেন? সেখানেই থেমে যায়। তাবারী একই প্রশ্ন করে উত্তরও দেন: কখনো না, তিনি তাদের জ্বলন্ত আগুনে প্রবেশ করাবেন, সেখানে তারা চিরকাল থাকবে। সা'দী নিজের কোনো প্রশ্ন যোগ করেন না। আয়াতের প্রশ্নটাই তিনি পূর্ণ করেন: আল্লাহ তাদের কী দৃষ্টান্তমূলক শাস্তি দেবেন বলে তাদের ধারণা?"
+          },
+          {
+            "en": "As-Sa'di then lets another verse speak: on the Day of Resurrection you will see those who lied about Allah with their faces darkened (39:60). Before the Day, though, the door is not shut. The same charge stands in 16:116, and three verses later the Qur'an says that for those who did wrong in ignorance, then repented and put things right, your Lord is Forgiving and Merciful (16:119). Several commentators there take 'in ignorance' to cover even a wrong done knowingly, as the reflection on 16:119 shows. Setting 16:116 and 16:119 side by side is our own step. The question in 10:60 is about what is carried to that Day.",
+            "bn": "এরপর সা'দী কথা বলতে দেন আরেকটি আয়াতকে: কিয়ামতের দিন আপনি দেখবেন, যারা আল্লাহর নামে মিথ্যা বলেছে তাদের মুখ কালো হয়ে গেছে (৩৯:৬০)। তবে সেই দিনের আগে দরজা বন্ধ নয়। একই অভিযোগ আছে ১৬:১১৬ আয়াতে। তার তিনটি আয়াত পরেই কুরআন বলে, যারা অজ্ঞতাবশত মন্দ কাজ করেছে, তারপর তওবা করে নিজেদের শুধরে নিয়েছে, তাদের জন্য আপনার রব ক্ষমাশীল, দয়ালু (১৬:১১৯)। সেখানে কয়েকজন মুফাসসিরের মতে 'অজ্ঞতাবশত' কথাটার ভেতরে জেনেশুনে করা অন্যায়ও পড়ে, ১৬:১১৯-এর আলোচনায় তা আছে। ১৬:১১৬ আর ১৬:১১৯-কে পাশাপাশি রাখাটা আমাদের নিজেদের কাজ। ১০:৬০-এর প্রশ্নটা সেই বোঝা নিয়ে, যা ওই দিন পর্যন্ত বয়ে নেওয়া হয়।"
+          },
+          {
+            "en": "One thing should be said plainly. The verse describes people who ruled in Allah's name on a guess, and it describes them by that act. It gives no names, and it licenses nothing against any living person or community. A scholar who reasons from evidence and is mistaken, or a neighbour who repeats what he was taught, is not ours to sort under this heading. What those people will meet is for Allah alone to decide. The question can be turned only one way safely, towards the one who is reading it.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি এমন মানুষের কথা বলে, যারা আন্দাজের উপর আল্লাহর নামে বিধান দিয়েছিল। তাদের পরিচয় সে দেয় ওই কাজটুকু দিয়ে। কারও নাম নেয় না, আর কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতিও দেয় না। যে আলেম দলিল দেখে ভেবেচিন্তে বলেন আর ভুল করেন, কিংবা যে প্রতিবেশী যা শিখেছেন তা-ই বলেন, তাঁদের এই তালিকায় ফেলার কাজ আমাদের নয়। ওই মানুষগুলোর কী হবে, সে ফয়সালা কেবল আল্লাহর। প্রশ্নটা নিরাপদে ঘোরানো যায় শুধু এক দিকে: যে পড়ছে, তার নিজের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kindness Where Threat Was Due",
+          "bn": "ধমকের জায়গায় দয়ার কথা"
+        },
+        "p": [
+          {
+            "en": "Inna Allaha la-dhu fadlin 'ala n-nas: Allah is full of bounty to people. Coming straight after that question, which bounty is meant? At-Tabari ties it to the offenders themselves. It is His not hurrying the punishment of this world on the one who invented a lie against Him, and His giving him time until he comes before Him at the Resurrection. Al-Muyassar says the same, and al-Qurtubi's first gloss is the same in two nouns, delaying and granting respite. On this reading the two halves of the verse meet: the Day is coming, and the wait for it is the kindness.",
+            "bn": "ইন্নাল্লাহা লাযূ ফাদলিন আলান নাস: মানুষের উপর আল্লাহর অনুগ্রহ অনেক। ওই প্রশ্নের ঠিক পরেই কথাটা এল, তাহলে কোন অনুগ্রহ? তাবারী একে জুড়ে দেন অপরাধীদের সঙ্গেই। যে আল্লাহর নামে মিথ্যা বানাল, দুনিয়াতেই তাকে তাড়াতাড়ি শাস্তি না দেওয়া, আর কিয়ামতে তাঁর সামনে আসা পর্যন্ত তাকে সময় দেওয়া, এটাই সেই অনুগ্রহ। মুয়াসসারও তা-ই বলে। কুরতুবীর প্রথম ব্যাখ্যাও দুই শব্দে একই: দেরি করা আর অবকাশ দেওয়া। এভাবে পড়লে আয়াতের দুই অংশ এক জায়গায় মেলে: দিনটা আসছে, আর তার আগের অপেক্ষাটুকুই দয়া।"
+          },
+          {
+            "en": "Others look elsewhere. Al-Qurtubi adds a view introduced only as it is said: the people of Makkah are meant, when He placed them in a secure sanctuary. Ibn Kathir reports at-Tabari's reading, then offers a possibility of his own: the bounty may lie in the useful things of this world that Allah created and made lawful, while He forbade people only what harms them in their worldly life or their religion. As-Sa'di names no single gift; the bounty is plentiful, he says, and the kindness ample. The views stand together here, unranked. The sister verse, 27:73, has its own reflection.",
+            "bn": "অন্যরা অন্য দিকে তাকান। কুরতুবী আরেকটি মত আনেন শুধু 'বলা হয়েছে' বলে: এখানে মক্কাবাসীর কথা, যখন আল্লাহ তাদের এক নিরাপদ হারামে জায়গা দিলেন। ইবন কাসীর তাবারীর মত জানিয়ে নিজের একটি সম্ভাবনা যোগ করেন। দুনিয়ার উপকারী যা কিছু আল্লাহ সৃষ্টি করে হালাল করেছেন, অনুগ্রহ হতে পারে সেটাই। আর মানুষের জন্য তিনি হারাম করেছেন কেবল তা, যা তাদের দুনিয়া বা দ্বীনের ক্ষতি করে। সা'দী কোনো একটি দানের নাম করেন না। তাঁর কথায় অনুগ্রহ অঢেল, দয়া বিপুল। মতগুলো এখানে পাশাপাশি রইল, কোনোটিকে উপরে রাখা হলো না। একই কথার আরেক আয়াত ২৭:৭৩-এর আলাদা আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Ways Thanks Goes Missing",
+          "bn": "শোকর হারায় তিন পথে"
+        },
+        "p": [
+          {
+            "en": "Wa lakinna aktharahum la yashkurun: but most of them do not give thanks. Most of whom? Al-Qurtubi says the disbelievers, who do not thank Allah for His favours or for the delay of punishment; he adds another view, that not giving thanks here means not affirming that He is One. At-Tabari says most people, who do not thank Him for that respite or for His other favours. Surah Yunus uses the word of thanks in one other place. Caught in a storm, people promise that if He saves them they will surely be among the thankful (10:22).",
+            "bn": "ওয়ালাকিন্না আকসারাহুম লা ইয়াশকুরূন: কিন্তু তাদের অধিকাংশই শোকর করে না। কাদের অধিকাংশ? কুরতুবী বলেন কাফিরদের কথা, যারা আল্লাহর নিয়ামতের জন্য শোকর করে না, শাস্তি পিছিয়ে দেওয়ার জন্যও না। আরেকটি মতও তিনি আনেন: এখানে শোকর না করা মানে আল্লাহকে এক বলে না মানা। তাবারী বলেন অধিকাংশ মানুষের কথা, যারা ওই অবকাশের জন্যও শোকর করে না, তাঁর অন্য নিয়ামতের জন্যও না। সূরা ইউনুসে শোকরের শব্দটি আছে আর একটি জায়গায়। ঝড়ে আটকা পড়ে মানুষ কথা দেয়, তিনি বাঁচালে তারা অবশ্যই শোকরগুজার হবে (১০:২২)।"
+          },
+          {
+            "en": "As-Sa'di opens the clause up. Most people fail at thanks, he says, in one of three ways. Some do not carry out the thanks that is due. Some take the gifts and use them to help themselves disobey Him. And some forbid part of them, and turn back what Allah had graciously given His servants. The third is the surprise. Refusing a lawful gift in His name can look like devotion, yet he lists it here as a kind of ingratitude. That third way leads back to the people the verse began with.",
+            "bn": "সা'দী কথাটা খুলে দেন। তাঁর মতে অধিকাংশ মানুষ শোকরে হেরে যায় তিনটি পথের কোনো একটিতে। কেউ যে শোকর পাওনা, তা আদায় করে না। কেউ নিয়ামত নেয়, তারপর সেটাকেই কাজে লাগায় তাঁর নাফরমানিতে। আর কেউ নিয়ামতের কিছু অংশ হারাম করে নেয়, আল্লাহ বান্দাদের যা দয়া করে দিয়েছেন তা ফিরিয়ে দেয়। চমকটা তৃতীয় পথে। আল্লাহর নাম নিয়ে হালাল দান ফিরিয়ে দেওয়াকে দেখতে পরহেযগারি মনে হতে পারে, অথচ তিনি একে রাখেন অকৃতজ্ঞতার তালিকায়। এই তৃতীয় পথটাই ফিরিয়ে নেয় আয়াতের শুরুর মানুষগুলোর কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Table Left Open",
+          "bn": "দস্তরখান খোলাই ছিল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws a rule from the verse. It is used as evidence, he writes, that the starting point for all foods is that they are lawful, except what revelation has come to forbid, because Allah rebuked those who forbade the provision He sent down for His servants. The rule is his, and he states it of foods; this page carries it no further, and it passes no judgement on any food, product or scholar of today. What revelation has forbidden, and how a doubtful case is settled, is for those who know the evidence.",
+            "bn": "আয়াতটি থেকে সা'দী একটি নীতি বের করেন। তিনি লেখেন, এ আয়াত দিয়ে প্রমাণ দেওয়া হয় যে সব খাবারের মূল অবস্থা হালাল, শরীয়ত যা হারাম করেছে তা ছাড়া। কারণ আল্লাহ যে রিযিক বান্দাদের জন্য নাযিল করেছেন, তা যারা হারাম করেছিল তাদের তিনি তিরস্কার করেছেন। নীতিটা তাঁর, আর তিনি তা বলেছেন খাবার নিয়ে। এ পাতা এর বাইরে যাচ্ছে না, আজকের কোনো খাবার, পণ্য বা আলেম নিয়ে কোনো রায়ও দিচ্ছে না। শরীয়ত কী কী হারাম করেছে, আর সন্দেহের জায়গায় ফয়সালা কী, তা বলবেন যাঁরা দলিল জানেন।"
+          },
+          {
+            "en": "He also describes the few who give thanks: they acknowledge the favour, praise Allah for it and use it to obey Him. No commentary read here attaches a saying of the Prophet ﷺ to 10:60 itself. A general one, not about this verse, fits that portrait. Ibn Majah (1765) records from Sinan ibn Sannah al-Aslami (RA) that the Messenger of Allah ﷺ said: \"A grateful eater will have a reward like that of a patient fasting person.\" Ibn Majah gives no grading. At-Tirmidhi (2486) has one like it from Abu Hurayrah (RA), graded hasan gharib, so it is only mentioned. Here thankful eating stands beside an act of worship.",
+            "bn": "যে অল্প কজন শোকর করে, তাদের ছবিও তিনি আঁকেন। এমন মানুষ নিয়ামত স্বীকার করে, তার জন্য আল্লাহর প্রশংসা করে, আর তা কাজে লাগায় তাঁর আনুগত্যে। এখানে পড়া কোনো তাফসীর ১০:৬০-এর সঙ্গে নবী ﷺ-এর কোনো বাণী যুক্ত করেনি। তবে একটি সাধারণ হাদীস, যা এ আয়াত নিয়ে নয়, এই ছবির সঙ্গে মেলে। ইবন মাজাহ (১৭৬৫) সিনান ইবন সান্নাহ আল-আসলামী (রাঃ) থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"যে খেয়ে শোকর করে, তার জন্য আছে ধৈর্যশীল রোযাদারের সওয়াবের মতো সওয়াব।\" (আমাদের অনুবাদ) ইবন মাজাহ এর কোনো মান উল্লেখ করেননি। একই বিষয়ে তিরমিযীতে (২৪৮৬) আবু হুরায়রা (রাঃ)-এর একটি বর্ণনা আছে। তিরমিযী সেটিকে হাসান গরীব বলেছেন, তাই শুধু উল্লেখ করা হলো। শোকরের সঙ্গে খাওয়াটাই এখানে এক ইবাদতের পাশে জায়গা পেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before I Am the One Asked",
+          "bn": "প্রশ্নটা আমার কাছে আসার আগে"
+        },
+        "p": [
+          {
+            "en": "The verse leaves a reader with two habits to check. The first is speaking for Allah on a guess: He would never accept that, He must be punishing her, He does not mind this. Each is a claim about Him, and each can be tested with a short question, how do I know? Where there is no answer, the honest words are I do not know, and a claim already made can still be withdrawn, today, in front of whoever heard it. That conversation may be awkward. It is far lighter here than it will be on the Day the verse names.",
+            "bn": "আয়াতটি পাঠকের হাতে দুটি অভ্যাস যাচাই করার ভার দিয়ে যায়। প্রথমটা হলো আন্দাজের উপর আল্লাহর হয়ে কথা বলা: তিনি ওটা কখনো কবুল করবেন না, নিশ্চয়ই তাকে শাস্তি দিচ্ছেন, এতে তাঁর কিছু যায় আসে না। প্রতিটিই তাঁর সম্পর্কে একেকটা দাবি। ছোট এক প্রশ্নে তা যাচাই করা যায়: আমি জানলাম কীভাবে? উত্তর না থাকলে সৎ কথাটা হলো, জানি না। আর যা বলা হয়ে গেছে, তা আজও ফিরিয়ে নেওয়া যায়, যারা শুনেছিল তাদের সামনেই। কথাটা তুলতে অস্বস্তি লাগতে পারে। তবু আয়াতে যে দিনের কথা, সেদিনের চেয়ে এখানে তা অনেক হালকা।"
+          },
+          {
+            "en": "The second is reading a quiet life as a verdict. Suppose I did something wrong and nothing has happened since. At-Tabari was speaking of the respite given to the people of this verse. Turned towards myself, which is our own step, his words tell me what that quiet is: time, given by the One I disobeyed, until I meet Him. It is not His approval. Nor is a hard season proof of His anger; the verse says no such thing.",
+            "bn": "দ্বিতীয়টা হলো নির্ঝঞ্ঝাট জীবনকে রায় ভেবে নেওয়া। ধরা যাক, একটা অন্যায় করেছি, তারপর কিছুই হয়নি। তাবারী বলছিলেন এ আয়াতের মানুষগুলোকে দেওয়া অবকাশের কথা। সেটা নিজের দিকে ঘোরানো আমাদের নিজেদের কাজ। ঘোরালে বোঝা যায় এই নীরবতা আসলে কী: এ হলো সময়, যাঁর নাফরমানি করেছি তাঁরই দেওয়া, তাঁর সঙ্গে দেখা হওয়া পর্যন্ত। এটা তাঁর সন্তুষ্টির সনদ নয়। আবার কষ্টের দিনও তাঁর রাগের প্রমাণ নয়, আয়াতে তেমন কিছু নেই।"
+          },
+          {
+            "en": "None of this is a charge against someone whose heart is too heavy to feel thankful; that is our own word, not a commentator's. As-Sa'di speaks of acknowledging a favour, praising Allah for it and using it well, and he says nothing of a mood. The reflection on 10:58 has more for a reader in that place. Whoever is able can, tonight, name one lawful thing on the table and thank Him for it aloud. A prayer in the verse's words, ours and not a narrated one: O Allah, You are full of bounty to people; make me one of those who give thanks.",
+            "bn": "মন এত ভারী যে কৃতজ্ঞতা টের পাচ্ছেন না, এমন কারও বিরুদ্ধে এখানে কোনো অভিযোগ নেই। কথাটা আমাদের, কোনো মুফাসসিরের নয়। সা'দী বলেন নিয়ামত স্বীকার করা, তার জন্য আল্লাহর প্রশংসা করা আর তা ভালো কাজে লাগানোর কথা। মনের অনুভূতির কথা তিনি বলেন না। এমন অবস্থায় যিনি আছেন, তাঁর জন্য আরও কথা আছে ১০:৫৮-এর আলোচনায়। যিনি পারেন, আজ রাতে সামনে যে খাবারই থাকুক, একটা হালাল জিনিসের নাম ধরে মুখে তাঁর শোকর করুন। আয়াতের শব্দ থেকে একটা দোয়া, আমাদের লেখা, বর্ণিত নয়: হে আল্লাহ, মানুষের উপর আপনার অনুগ্রহ অনেক; আমাকে শোকরগুজারদের একজন করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "10:61": {
     "sections": [
       {
