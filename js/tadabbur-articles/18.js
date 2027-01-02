@@ -6487,6 +6487,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:53": {
+    "sections": [
+      {
+        "h": {
+          "en": "Before They Are In It",
+          "bn": "আগুনে পড়ার আগের মুহূর্ত"
+        },
+        "p": [
+          {
+            "en": "Wa-ra'a al-mujrimuna an-nara fa-zannu annahum muwaqi'uha wa-lam yajidu 'anha masrifa: and the guilty see the Fire, and zannu that they are to fall into it, and they find no way of turning from it. In 18:52 they called on those they had claimed as partners, and no answer came; that silence has its own reflection. After the silence comes a sight. Ten Arabic words follow their eyes, then their thought, then their search. The verb zannu stays in Arabic for now, because different explanations of it are recorded.",
+            "bn": "ওয়া রাআল মুজরিমূনান নারা ফাযান্নূ আন্নাহুম মুওয়াকিঊহা ওয়া লাম ইয়াজিদূ আনহা মাসরিফা: অপরাধীরা আগুন দেখবে, 'যান্নূ' যে তারা তাতে পড়তে যাচ্ছে, আর তা থেকে সরে যাওয়ার কোনো পথ পাবে না। ১৮:৫২ আয়াতে তারা যাদের শরীক বলে দাবি করত তাদের ডেকেছিল, সাড়া আসেনি। সেই নীরবতার কথা ওই আয়াতের আলোচনায় আছে। নীরবতার পর এবার দৃশ্য। দশটি আরবি শব্দ প্রথমে চলে তাদের চোখের সঙ্গে, তারপর মনের সঙ্গে, তারপর খোঁজার সঙ্গে। 'যান্নূ' ক্রিয়াটি আপাতত আরবিতেই থাকল, কারণ এর একাধিক ব্যাখ্যা পাওয়া যায়।"
+          },
+          {
+            "en": "Who are they? At-Tabari and al-Baghawi say it in so many words: the idolaters. The other commentaries read here add no gloss to the word. As-Sa'di gives the scene its place in the Day. The reckoning has taken place, he says, each group has been marked off by its deeds, and the sentence of punishment has come true upon the guilty. They see Hell qabla dukhuliha, before entering it. So the verse stands in a narrow space: the judgement has been given, and the entering has not happened yet.",
+            "bn": "এরা কারা? তাবারী ও বাগাভী সরাসরি বলে দেন: মুশরিকরা। এখানে পড়া অন্য তাফসীরগুলো শব্দটির আলাদা ব্যাখ্যা দেয় না। দিনটির কোন পর্যায়ে এ দৃশ্য, তা বলেন সা'দী। হিসাব হয়ে গেছে, আমল দিয়ে প্রতিটি দল আলাদা হয়ে গেছে, আর অপরাধীদের উপর আযাবের ফয়সালা সত্য হয়েছে। তারা জাহান্নাম দেখে 'কাবলা দুখূলিহা', তাতে ঢোকার আগে। আয়াতটি তাই দাঁড়িয়ে আছে সরু এক ফাঁকে: রায় হয়ে গেছে, ঢোকা এখনো বাকি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Grief That Comes Early",
+          "bn": "আগেভাগে এসে পড়া দুঃখ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains what brings the Fire into view. They see Hell when it is brought, led by its reins, with angels at every rein; the hadith that counts them is quoted in the reflection on 89:23. At-Tabari's word for the seeing is 'ayana, to see a thing with the eyes. The reverse scene, where the Fire sees them from a distant place, has its own reflection at 25:12.",
+            "bn": "আগুন চোখের সামনে আসে কীভাবে, ইবন কাসীর তা বলেন। জাহান্নামকে যখন লাগাম ধরে টেনে আনা হবে, প্রতিটি লাগামে থাকবে ফেরেশতা, তখনই তারা তা দেখবে। যে হাদীসে সেই সংখ্যা আছে, তা ৮৯:২৩ আয়াতের আলোচনায় উদ্ধৃত। দেখা বোঝাতে তাবারীর শব্দ 'আয়ানা', নিজের চোখে দেখা। ২৫:১২ আয়াতে দৃশ্যটা উল্টো, সেখানে দূর থেকে আগুনই তাদের দেখে। সে আয়াতের আলাদা আলোচনা আছে।"
+          },
+          {
+            "en": "Why would they see it first? Ibn Kathir answers that this brings their worry and grief forward, for to expect a punishment and to fear it before it falls is 'adhab najiz, a punishment already present. As-Sa'di describes the same moment from inside: they are shaken, and their distress grows severe. What he finds in the verse is takhwif, a warning at which hearts tremble. A warning is for people who can still act on it, so this is a scene to take personally, not with satisfaction.",
+            "bn": "আগে দেখানো কেন? ইবন কাসীরের জবাব: এতে তাদের দুশ্চিন্তা আর দুঃখ আগেই এসে পড়ে। কারণ আযাব নামার আগে তার আশঙ্কায় থাকা, তাকে ভয় পাওয়া, নিজেই 'আযাবুন নাজিয', হাতে হাতে পাওয়া আযাব। একই মুহূর্তকে সা'দী দেখান ভেতর থেকে: তারা অস্থির হয়ে পড়ে, উদ্বেগ তীব্র হয়ে ওঠে। আয়াতে তিনি পান 'তাখবীফ', এমন সতর্কবাণী যাতে অন্তর কেঁপে ওঠে। সতর্ক করা হয় তাকেই, যার এখনো কিছু করার আছে। তাই এ দৃশ্যে তৃপ্তি খোঁজার কিছু নেই, কথাটা নিজের গায়ে মাখার কারণ আছে।"
+          },
+          {
+            "en": "How far away is the Fire when they see it? A report naming a distance is attached to this verse. At-Tabari gives it with a chain through Abu Sa'id al-Khudri (RA) to the Prophet ﷺ; Ibn Kathir repeats it from at-Tabari and adds a longer one from Ahmad; al-Qurtubi mentions it without a chain. None of the three grades it here. So it is only mentioned here, and nothing rests on it. The verse itself gives no distance.",
+            "bn": "তারা যখন আগুন দেখবে, তা কত দূরে থাকবে? দূরত্ব জানিয়ে একটি বর্ণনা এ আয়াতের সঙ্গে আনা হয়। তাবারী তা আনেন আবু সাঈদ খুদরী (রাঃ)-এর সূত্রে, নবী ﷺ পর্যন্ত সনদসহ। ইবন কাসীর তাবারী থেকে সেটি আবার আনেন, সঙ্গে আহমাদ থেকে আরেকটি দীর্ঘ বর্ণনা। কুরতুবী আনেন সনদ ছাড়া। তিনজনের কেউই এখানে এর মান বলেননি। তাই এখানে শুধু উল্লেখটুকু থাকল, এর উপর কিছুই দাঁড়িয়ে নেই। আয়াত নিজে কোনো দূরত্ব বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Certainty, Say the Commentaries",
+          "bn": "তাফসীরগুলো বলে ইয়াকীন"
+        },
+        "p": [
+          {
+            "en": "Now the verb. Zanna often means to suppose, yet the commentaries that explain it here give certainty, and only al-Qurtubi adds another view. At-Tabari explains that they knew they were entering it, and brings Qatada's one-word gloss, 'alimu, they knew. Al-Qurtubi has the same sense from Ibn 'Abbas (RA), ayqanu, they were certain, and al-Baghawi uses that word too. Ibn Kathir says they are sure, with no way around it, that they will fall into it. As-Sa'di first keeps the word zann, reports that the commentators say it means certainty, then says so himself: they were certain they would enter it.",
+            "bn": "এবার ক্রিয়াটির কথা। 'যান্না' বলতে অনেক সময় মনে করা বোঝায়। তবে এখানে যেসব তাফসীর শব্দটির ব্যাখ্যা দিয়েছে, তারা বলে ইয়াকীন, অর্থাৎ নিশ্চিত জানা। এর সঙ্গে আরেকটি মত আনেন শুধু কুরতুবী। তাবারীর ব্যাখ্যা: তারা জেনে গেল যে তারা এতে ঢুকছে। কাতাদার এক শব্দের অর্থটিও তিনি আনেন, 'আলিমূ', তারা জানল। কুরতুবী ইবন আব্বাস (রাঃ) থেকে একই কথা আনেন, 'আয়কানূ', তারা নিশ্চিত হলো। বাগাভীর শব্দও তাই। ইবন কাসীর বলেন, এতে যে পড়তেই হবে, সে ব্যাপারে তারা নিশ্চিত হয়ে যায়। সা'দী প্রথমে 'যন' শব্দটাই রাখেন, জানান যে মুফাসসিরদের মতে এর মানে ইয়াকীন, তারপর নিজেও সেভাবেই বলেন: তারা নিশ্চিত হলো যে এতে ঢুকবে।"
+          },
+          {
+            "en": "Al-Qurtubi supports this from Arabic poetry. A poet, whom he names at 2:46 as Durayd ibn as-Simma, tells his listeners zunnu bi-alfay mudajjaj, and al-Qurtubi explains the verb: be certain. The poet is not asking them to guess at two thousand armed men. At-Tabari quotes the same line in his comment on 2:46, as proof that the Arabs can call certainty zann, and then sets our verse beside it as a proof from the Qur'an.",
+            "bn": "কুরতুবী এর পক্ষে আরবি কবিতা আনেন। ২:৪৬ আয়াতের আলোচনায় তিনি কবির নাম বলেছেন, দুরায়দ ইবনুস সিম্মা। কবি তাঁর শ্রোতাদের বলছেন, 'যুন্নূ বিআলফাই মুদাজ্জাজ'। কুরতুবী ক্রিয়াটির অর্থ করেন: নিশ্চিত জেনে রাখো। দুই হাজার সশস্ত্র লোক আছে কি না, কবি তা আন্দাজ করতে বলছেন না। তাবারীও ২:৪৬ আয়াতের ব্যাখ্যায় এই চরণ আনেন, আরবরা যে ইয়াকীনকেও যন বলে তার প্রমাণ হিসেবে। তারপর কুরআন থেকে প্রমাণ হিসেবে পাশে রাখেন আমাদের এই আয়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or a Thought From Far Off",
+          "bn": "নাকি দূর থেকে মনে হওয়া"
+        },
+        "p": [
+          {
+            "en": "After his own reading al-Qurtubi records another, under 'it is said'. They saw the Fire from a distant place and imagined that they were falling into it, and they thought it would seize them there and then. On this reading the verb keeps something of its ordinary sense. It is the alarm of someone who feels a distant danger already upon him. Al-Qurtubi names no one for this view, and he does not argue against it.",
+            "bn": "নিজের ব্যাখ্যার পর কুরতুবী আরেকটি ব্যাখ্যা রেখেছেন, 'বলা হয়' বলে। তারা আগুন দেখল দূরের এক জায়গা থেকে, আর তাদের মনে হলো তারা এতে পড়ে যাচ্ছে। ভাবল, এখনই তা তাদের ধরে ফেলবে। এ ব্যাখ্যায় ক্রিয়াটির সাধারণ অর্থ কিছুটা থেকে যায়। দূরে বিপদ দেখে মানুষ যেমন আঁতকে ওঠে, মনে হয় বিপদ গায়ের উপর এসে পড়েছে, এ তেমন। কথাটা কার, কুরতুবী তা বলেননি। এর বিরুদ্ধে কোনো যুক্তিও দেননি।"
+          },
+          {
+            "en": "Early sayings that al-Qurtubi gathers at 69:20 show that no simple rule settles the question. Ad-Dahhak says that every zann in the Qur'an is certainty when it is a believer's, and doubt when it is a disbeliever's. Mujahid divides it another way: zann about the Hereafter is certainty, and zann about this world is doubt. For our verse the two rules would point in different directions. Neither man is speaking about 18:53 there, and setting their rules beside it is this article's own step.",
+            "bn": "৬৯:২০ আয়াতের আলোচনায় কুরতুবী আগের যুগের যে কথাগুলো জড়ো করেছেন, তাতে দেখা যায়, সহজ কোনো নিয়মে এ প্রশ্ন মেটে না। দাহহাক বলেন, কুরআনে মুমিনের প্রতিটি যন ইয়াকীন, আর কাফিরের প্রতিটি যন সন্দেহ। মুজাহিদ ভাগ করেন অন্যভাবে: আখিরাত নিয়ে যন হলো ইয়াকীন, দুনিয়া নিয়ে যন হলো সন্দেহ। আমাদের আয়াতে দুটি নিয়ম দুই দিকে নিয়ে যায়। তবে সেখানে দুজনের কেউই ১৮:৫৩ নিয়ে বলছেন না। নিয়ম দুটিকে এর পাশে বসানো এ লেখার নিজের কাজ।"
+          },
+          {
+            "en": "Another remark of al-Qurtubi's, in his comment on 2:46, helps here; the reflection on 7:171 uses it too. Zann can stand for certainty, he says, but not about something that has already come before the senses: of a man who is present and seen, the Arabs do not say, I think this is a human being. He gives our verse as an example of the proper use. The Fire is in sight, but the falling has not yet come, and it is the falling that their zann is about. The two readings are left standing side by side here.",
+            "bn": "২:৪৬ আয়াতের ব্যাখ্যায় কুরতুবীর আরেকটি মন্তব্য এখানে কাজে লাগে। ৭:১৭১ আয়াতের আলোচনাতেও সেটি আছে। তিনি বলেন, যন ইয়াকীনের জায়গায় বসতে পারে, তবে যা ইন্দ্রিয়ের সামনে এসে গেছে তার বেলায় নয়। সামনে হাজির, চোখে দেখা যাচ্ছে এমন লোককে নিয়ে আরবরা বলে না, 'মনে হয় ইনি মানুষ'। সঠিক ব্যবহারের উদাহরণ হিসেবে তিনি আমাদের আয়াতটিই আনেন। আগুন চোখের সামনে, কিন্তু পড়াটা এখনো ঘটেনি, আর তাদের যন সেই পড়া নিয়েই। দুটি ব্যাখ্যাই এখানে পাশাপাশি থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Place to Turn Aside",
+          "bn": "সরে যাওয়ার পথ মেলে না"
+        },
+        "p": [
+          {
+            "en": "Muwaqi'uha comes from w-q-', to fall or to come to pass, the root that gives surah 56 its name, al-Waqi'ah. By our count this form of it stands in this verse alone. Al-Qurtubi defines muwaqa'a as mulabasat ash-shay' bi-shidda, coming into close contact with a thing, with force. Al-Baghawi explains the word twice over, entering it and falling into it. At-Tabari gives only the entering, and al-Muyassar only the falling.",
+            "bn": "'মুওয়াকিঊহা' এসেছে ওয়াও-কাফ-আইন ধাতু থেকে, মানে পড়া বা ঘটা। এ ধাতু থেকেই ৫৬ নম্বর সূরার নাম, আল-ওয়াকিআ। আমাদের গণনায় শব্দটির এই রূপ শুধু এ আয়াতেই আছে। কুরতুবী 'মুওয়াকাআ'র সংজ্ঞা দেন 'মুলাবাসাতুশ শাইয়ি বিশিদ্দাহ', কোনো কিছুর সঙ্গে জোরের সঙ্গে জড়িয়ে পড়া। বাগাভী শব্দটি বোঝান দুভাবে: তাতে ঢোকা, আর তাতে পড়া। তাবারী শুধু ঢোকার কথা বলেন, মুয়াসসার শুধু পড়ার।"
+          },
+          {
+            "en": "The last word is masrif, from s-r-f, to turn a thing away. By our count the noun appears only here in the Qur'an. At-Tabari explains it as ma'dil: they found nowhere to turn aside to from the Fire they had seen. He quotes Abu Kabir al-Hudhali, who asks in a line of verse whether there is any masrif from grey hair. Al-Baghawi and al-Muyassar also say ma'dil. Al-Qurtubi gives mahrab, a place to flee to, then ma'dil from al-Qutabi, then refuge from a voice he leaves unnamed, and remarks that the meaning is one.",
+            "bn": "শেষ শব্দ 'মাসরিফ', এসেছে সোয়াদ-রা-ফা ধাতু থেকে, মানে ফিরিয়ে দেওয়া। আমাদের গণনায় কুরআনে বিশেষ্যটি শুধু এখানেই আছে। তাবারী এর অর্থ করেন 'মা'দিল': যে আগুন তারা দেখল, তা থেকে সরে যাওয়ার মতো কোনো দিক পেল না। তিনি আবু কাবীর হুযালীর একটি চরণ আনেন। কবি সেখানে জানতে চান, পাকা চুল থেকে কি কোনো মাসরিফ আছে? বাগাভী আর মুয়াসসারও বলেন 'মা'দিল'। কুরতুবী প্রথমে বলেন 'মাহরাব', পালানোর জায়গা। তারপর কুতাবীর থেকে 'মা'দিল', আর নাম না বলা একজনের থেকে আশ্রয়। শেষে তাঁর মন্তব্য, অর্থ একই।"
+          },
+          {
+            "en": "Why is there none? Al-Baghawi and al-Qurtubi say that the Fire surrounds them on every side, a picture the surah has already drawn in 18:29. At-Tabari says that Allah has made it binding on them. As-Sa'di adds that no one can intercede for them without His leave. Al-Qurtubi also passes on, under 'it is said', a reading with a different subject: it was the idols that found no way to turn the Fire from those who worshipped them. Heard so, the clause would finish the silence of 18:52; that last link is ours.",
+            "bn": "কেন নেই? বাগাভী ও কুরতুবী বলেন, আগুন তাদের সব দিক থেকে ঘিরে রেখেছে। এ ছবি সূরাটি আগেই এঁকেছে ১৮:২৯ আয়াতে। তাবারী বলেন, আল্লাহ এটা তাদের জন্য অবধারিত করে দিয়েছেন। সা'দী যোগ করেন, আল্লাহর অনুমতি ছাড়া তাদের জন্য সুপারিশ করারও কেউ নেই। 'বলা হয়' বলে কুরতুবী আরেকটি ব্যাখ্যা আনেন, যেখানে কথাটা অন্যদের নিয়ে: মূর্তিগুলোই তাদের পূজারিদের কাছ থেকে আগুন ফেরানোর কোনো পথ পায়নি। এভাবে শুনলে ১৮:৫২ আয়াতের নীরবতা যেন এ বাক্যে এসে শেষ হয়। শেষের এই যোগটুকু আমাদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Certainty That Came in Time",
+          "bn": "যে ইয়াকীন সময়মতো এসেছিল"
+        },
+        "p": [
+          {
+            "en": "By our count three verses of this surah use the verb zanna. In the other two it is the owner of the gardens who speaks: ma azunnu, I do not think this will ever perish (18:35), and ma azunnu, I do not think the Hour will come (18:36). He adds that if he is returned to his Lord he will surely find something better. In 18:53 the Hour has come, and what is not found is a way to turn. The comparison is ours; our verse does not name him among the guilty, and neither do we.",
+            "bn": "আমাদের গণনায় এ সূরার তিনটি আয়াতে 'যান্না' ক্রিয়াটি আছে। অন্য দুটিতে কথা বলছে সেই বাগানের মালিক: 'মা আযুন্নু', আমি মনে করি না এটা কখনো ধ্বংস হবে (১৮:৩৫)। আবার 'মা আযুন্নু', আমি মনে করি না কিয়ামত আসবে (১৮:৩৬)। সে আরও বলে, রবের কাছে ফেরানো হলে সে নিশ্চয়ই এর চেয়ে ভালো কিছু পাবে। ১৮:৫৩ আয়াতে কিয়ামত এসে গেছে, আর যা পাওয়া যাচ্ছে না তা হলো সরে যাওয়ার পথ। তুলনাটা আমাদের। আয়াত তাকে এই অপরাধীদের মধ্যে নাম ধরে রাখেনি, আমরাও রাখছি না।"
+          },
+          {
+            "en": "The same verb is also heard from a man who is saved. In 69:20, given his record in his right hand, he says inni zanantu, that he had been sure he would meet his account. Commenting there, at-Tabari relates from Qatada: \"He held a zann that was certainty, and Allah benefited him by his zann\" (our translation). Al-Qurtubi, on the same verse, says he was saved only by his fear of the Day of Reckoning, for he was certain that Allah would call him to account, and so he worked for the Hereafter. A frightened reader can take heart from that: this fear came early enough to help.",
+            "bn": "একই ক্রিয়া শোনা যায় এমন একজনের মুখেও, যে নাজাত পেয়েছে। ৬৯:২০ আয়াতে ডান হাতে আমলনামা পেয়ে সে বলে, 'ইন্নী যানানতু', সে নিশ্চিত ছিল যে তার হিসাবের মুখোমুখি হবে। ওই আয়াতের ব্যাখ্যায় তাবারী কাতাদার কথা আনেন: \"সে এমন যন করেছিল যা ছিল ইয়াকীন, আর আল্লাহ তার সেই যন দিয়ে তার উপকার করলেন\" (আমাদের অনুবাদ)। একই আয়াতে কুরতুবী বলেন, শুধু হিসাবের দিনের ভয়ই তাকে বাঁচিয়েছে। আল্লাহ হিসাব নেবেন, এ ব্যাপারে সে নিশ্চিত ছিল, তাই আখিরাতের জন্য আমল করেছে। আজ যে পাঠক ভয় পাচ্ছেন, তিনি এতে ভরসা পেতে পারেন। ভয়টা এখানে এসেছিল কাজে লাগার মতো সময় হাতে রেখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turn My Face From It",
+          "bn": "আমার মুখটা ফিরিয়ে দিন"
+        },
+        "p": [
+          {
+            "en": "A general narration, which no commentary read here ties to this verse, uses the root of masrif for a rescue. Al-Bukhari (806) records it from Abu Hurayrah (RA), in a long hadith of the Prophet ﷺ about that Day. Those who worshipped Allah alone have been brought out of the Fire by His mercy. Then: \"one man will be left between Hell and Paradise and he will be the last man from the people of Hell to enter paradise. He will be facing Hell, and will say, 'O Allah! Turn my face from the fire as its wind has dried me and its steam has burnt me.'\"",
+            "bn": "একটি সাধারণ হাদীসে মাসরিফের ধাতুটিই এসেছে উদ্ধারের কথায়। এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি। বুখারী (৮০৬) এটি বর্ণনা করেন আবু হুরায়রা (রাঃ) থেকে, সেই দিন নিয়ে নবী ﷺ-এর এক দীর্ঘ হাদীসে। যারা শুধু আল্লাহর ইবাদত করত, তাঁর রহমতে তাদের আগুন থেকে বের করা হয়েছে। তারপর: \"জান্নাত ও জাহান্নামের মাঝখানে একজন লোক থেকে যাবে। জাহান্নামবাসীদের মধ্যে সে-ই সবার শেষে জান্নাতে ঢুকবে। তার মুখ থাকবে আগুনের দিকে। সে বলবে: হে আমার রব, আমার মুখটা আগুন থেকে ফিরিয়ে দিন। এর বাতাস আমাকে কষ্ট দিয়েছে, এর শিখা আমাকে পুড়িয়েছে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "In the Arabic his plea is isrif wajhi 'ani n-nar, and the answer comes in the same verb: fa-yasrifu Allahu wajhahu, so Allah turns his face from the Fire, once he has pledged to ask for nothing more. He does ask for more, and the long story ends with him in Paradise. This neither undoes our verse, which at-Tabari and al-Baghawi read of idolaters, nor promises anything about the people in it. It shows who does the turning. A similar narration from Ibn Mas'ud (RA), about a last man who keeps asking, is told in the reflection on 7:102.",
+            "bn": "আরবিতে তার আবেদন 'ইসরিফ ওয়াজহী আনিন নার'। জবাবও আসে একই ক্রিয়ায়: 'ফাইয়াসরিফুল্লাহু ওয়াজহাহু', আল্লাহ তার মুখ আগুন থেকে ফিরিয়ে দেন। এর আগে সে কথা দেয় যে আর কিছু চাইবে না। তারপরও সে চায়, আর দীর্ঘ কাহিনিটি শেষ হয় তার জান্নাতে ঢোকা দিয়ে। এতে আমাদের আয়াতের কথা বদলায় না, তাবারী ও বাগাভী সে আয়াতকে মুশরিকদের কথা হিসেবেই পড়েছেন। সে আয়াতের মানুষদের জন্য এতে কোনো প্রতিশ্রুতিও নেই। হাদীসটি দেখায়, মুখ ফিরিয়ে দেন কে। শেষ একজন মানুষ চাইতেই থাকে, এমন আরেকটি বর্ণনা ইবন মাসউদ (রাঃ) থেকে আছে ৭:১০২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking on This Side of It",
+          "bn": "এপারে থাকতেই চাওয়া"
+        },
+        "p": [
+          {
+            "en": "One thing needs saying plainly. The verse describes the guilty on the Day of Resurrection, after Allah has judged them. It licenses nothing against any living person or community: no threat, no insult, no guess about who will stand there. None of us has been shown how a neighbour's life will end. And a reader who is afraid should notice the timing: the verse speaks of a moment after the judgement, and that moment has not come. Five verses later, 18:58 names the Lord as the Forgiving, the possessor of mercy.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি বলছে কিয়ামতের দিনের অপরাধীদের কথা, আল্লাহ তাদের বিচার করার পরের কথা। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না: হুমকি নয়, অপমান নয়, সেখানে কে দাঁড়াবে সেই আন্দাজও নয়। প্রতিবেশীর জীবন কীভাবে শেষ হবে, তা আমাদের কাউকে দেখানো হয়নি। আর যে পাঠক ভয় পাচ্ছেন, তিনি খেয়াল করুন ঘটনাটা কখনকার। এটি বিচারের পরের মুহূর্ত, আর সে মুহূর্ত এখনো আসেনি। পাঁচ আয়াত পরে ১৮:৫৮ রবের নাম বলে: ক্ষমাশীল, রহমতের অধিকারী।"
+          },
+          {
+            "en": "The root of masrif stays near the reader, too. The very next verse, 18:54, begins wa-laqad sarrafna: Allah has set out every kind of example in this Qur'an, turning it this way and that for people. 6:16 says that whoever has the punishment turned away from him on that Day has been shown mercy. And 25:65 gives the prayer: our Lord, turn away from us the punishment of Hell. What the guilty do not find in our verse is there something to ask for. Setting these verses together is our own work.",
+            "bn": "মাসরিফের ধাতুটি পাঠকের কাছাকাছিও থাকে। ঠিক পরের আয়াত ১৮:৫৪ শুরু হয় 'ওয়া লাকাদ সাররাফনা' দিয়ে: এ কুরআনে আল্লাহ মানুষের জন্য সব ধরনের দৃষ্টান্ত নানাভাবে ঘুরিয়ে ফিরিয়ে তুলে ধরেছেন। ৬:১৬ বলে, সেদিন যার কাছ থেকে আযাব ফিরিয়ে দেওয়া হবে, তার উপর রহমত করা হয়েছে। আর ২৫:৬৫ দোয়াটাই শিখিয়ে দেয়: হে আমাদের রব, জাহান্নামের আযাব আমাদের কাছ থেকে ফিরিয়ে দিন। আমাদের আয়াতে অপরাধীরা যা পায় না, ওই আয়াতে সেটাই চেয়ে নেওয়ার জিনিস। আয়াতগুলো পাশাপাশি রাখার কাজটা আমাদের।"
+          },
+          {
+            "en": "Al-Bukhari (6540) has another general narration, from 'Adi ibn Hatim (RA). The Prophet ﷺ told people to guard themselves from the Fire and turned his face aside, three times, until, 'Adi says, they thought he was looking at it; the verb is zananna. Then he named what guards a person: even half a date, and for someone without that, a good word. A close wording is quoted in the reflection on 4:56. So tonight has something in it to do: a wrong to leave, a small thing to give, a kind sentence to say.",
+            "bn": "বুখারীতে (৬৫৪০) আরেকটি সাধারণ হাদীস আছে, আদী ইবন হাতিম (রাঃ) থেকে। নবী ﷺ মানুষকে আগুন থেকে বাঁচতে বললেন, বলে মুখ ফিরিয়ে নিলেন, এভাবে তিনবার। আদী বলেন, শেষে তাঁদের মনে হলো তিনি যেন আগুনের দিকেই তাকিয়ে আছেন। ক্রিয়াটি এখানেও 'যানান্না'। এরপর তিনি বলে দিলেন কী দিয়ে বাঁচা যায়: আধখানা খেজুর দিয়ে হলেও, আর তাও না থাকলে একটা ভালো কথা দিয়ে। কাছাকাছি শব্দে হাদীসটি উদ্ধৃত আছে ৪:৫৬ আয়াতের আলোচনায়। আজ রাতেও তাই করার কিছু আছে: একটা অন্যায় ছাড়া, সামান্য কিছু দেওয়া, একটা মমতার কথা বলা।"
+          }
+        ]
+      }
+    ]
+  },
   "18:54": {
     "sections": [
       {

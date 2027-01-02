@@ -81717,6 +81717,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Bring your fears to Allah, the small ones too, and keep doing the good you can. He can carry His servants through the greatest terror without grief and send angels to welcome them.",
     "lessonBn": "ছোট-বড় সব ভয় আল্লাহর কাছে নিয়ে যান, আর সাধ্যমতো ভালো কাজ করে যান। সবচেয়ে বড় আতঙ্কও তিনি তাঁর বান্দাদের দুঃখ ছাড়াই পার করিয়ে দিতে পারেন, আর তাদের স্বাগত জানাতে ফেরেশতা পাঠাতে পারেন।"
+  },
+  "18:53": {
+    "reflectionEn": "The guilty see the Fire before they are in it. Their eyes reach it first, and in that gap the verse tells us what fills their minds: the thought that they are going to fall. They look for somewhere to turn, and there is nowhere. I do not read this to picture anyone there; that is not mine to do. I read it because I still stand on the near side of that moment. Today there is somewhere to turn. I can step back from a wrong, ask forgiveness, and ask my Lord to turn that punishment away from me. So the verse that frightens me is also telling me that my road is still open. Which way am I facing tonight?",
+    "reflectionBn": "অপরাধীরা আগুনে পড়ার আগেই আগুন দেখতে পায়। চোখ আগে পৌঁছে যায়। মাঝখানের ওই সময়টুকুতে তাদের মন কী নিয়ে ভরে থাকে, আয়াত তা জানিয়ে দেয়: তারা এতে পড়তে যাচ্ছে। সরে যাওয়ার একটা জায়গা তারা খোঁজে, পায় না। সেখানে কাউকে কল্পনা করার জন্য আমি এ আয়াত পড়ি না, সে কাজ আমার নয়। পড়ি, কারণ আমি এখনো সেই মুহূর্তের এপারে। আজ সরে যাওয়ার জায়গা আছে। একটা অন্যায় থেকে পিছিয়ে আসতে পারি, মাফ চাইতে পারি, রবকে বলতে পারি সেই আযাব আমার কাছ থেকে ফিরিয়ে দিতে। যে আয়াত আমাকে ভয় দেখায়, সে-ই তাই জানিয়ে দেয় যে আমার পথ এখনো খোলা। আজ রাতে আমার মুখ কোন দিকে?",
+    "pointsEn": [
+      "Which wrong am I still walking towards, though I can already see where it leads?",
+      "When I read about the Fire, do I think of myself, or of someone I am angry with?",
+      "Does my fear of that Day send me to my Lord, or does it only make me look away?",
+      "When did I last ask Allah, in my own words, to keep the Fire away from me?",
+      "What small good, a gift or a kind word, is within my reach before I sleep?"
+    ],
+    "pointsBn": [
+      "কোন অন্যায়ের দিকে আমি এখনো হেঁটে চলেছি, অথচ পথটা কোথায় গিয়ে ঠেকবে তা চোখেই দেখছি?",
+      "আগুনের কথা পড়ার সময় আমি কি নিজের কথা ভাবি, নাকি যার উপর রাগ আছে তার কথা?",
+      "সেই দিনের ভয় কি আমাকে রবের কাছে নিয়ে যায়, নাকি শুধু চোখ ফিরিয়ে নিতে শেখায়?",
+      "শেষ কবে নিজের ভাষায় আল্লাহকে বলেছি, আগুনকে আমার কাছ থেকে দূরে রাখুন?",
+      "ঘুমানোর আগে কোন ছোট নেকিটা আমার নাগালে আছে, সামান্য দান নাকি একটা ভালো কথা?"
+    ],
+    "lessonEn": "Turn while there is still somewhere to turn: leave the wrong, ask forgiveness, and ask Allah to keep the Fire away from you, before the Day when no way round it is found.",
+    "lessonBn": "সরে আসার জায়গা থাকতেই সরে আসুন। অন্যায় ছাড়ুন, মাফ চান, আর আল্লাহকে বলুন আগুনকে আপনার কাছ থেকে দূরে রাখতে, সেই দিন আসার আগেই, যেদিন পাশ কাটানোর কোনো পথ মিলবে না।"
   }
 };
 
