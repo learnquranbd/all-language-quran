@@ -83815,6 +83815,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you have done harm, go to your Lord at once. Say it plainly, ask to be forgiven, hope in Him, and answer honestly to the people you hurt.",
     "lessonBn": "কোনো ক্ষতি করে ফেললে দেরি না করে রবের কাছে যান। সোজা কথায় স্বীকার করুন, ক্ষমা চান, তাঁর রহমতের আশা রাখুন, আর যাদের ক্ষতি হয়েছে তাদের কাছে সততার সঙ্গে জবাবদিহি করুন।"
+  },
+  "3:24": {
+    "reflectionEn": "Nobody in this verse says there is no Fire. They say something softer: it will touch us, but only for a few numbered days. They made that up. Then they believed it, and when they were called to Allah's Book they could turn away, because what would it cost them? Their own invention, the verse says, deceived them in their religion. I do not have to look far to find the same habit in myself. I do not deny the Day. I only tell myself that this sin is small, that people like me will be fine, that there is time. Nobody promised me any of that. I want to take my comfort from what Allah has said, and to ask Him for safety instead of announcing it.",
+    "reflectionBn": "এ আয়াতে কেউ বলছে না যে জাহান্নাম নেই। তারা বলছে আরও নরম একটা কথা: আগুন আমাদের ছোঁবে বটে, তবে মাত্র কয়েকটা দিন। কথাটা তাদের নিজেদের বানানো। তারপর তারা নিজেরাই তা বিশ্বাস করে বসল। তাই আল্লাহর কিতাবের দিকে ডাক এলে মুখ ফিরিয়ে নেওয়া সহজ হয়ে গেল, ক্ষতি আর কতটুকুই বা হবে? আয়াত বলছে, তাদের নিজেদের বানানো কথাই দ্বীনের ব্যাপারে তাদের ধোঁকা দিয়েছে। এই অভ্যাস খুঁজতে আমাকে দূরে যেতে হয় না। আমি আখিরাত অস্বীকার করি না। শুধু নিজেকে বলি, এ গুনাহটা ছোট, আমার মতো মানুষের কিছু হবে না, সময় তো আছেই। এসবের কোনোটারই কথা কেউ আমাকে দেয়নি। আমি চাই সান্ত্বনা নিতে আল্লাহর বলা কথা থেকে। আর নিরাপত্তার ঘোষণা নিজে না দিয়ে তা তাঁর কাছেই চাইতে।",
+    "pointsEn": [
+      "What do I tell myself about a sin so that I can keep doing it?",
+      "Which comforting line about the next life do I repeat without knowing where it comes from?",
+      "When I was last reminded of something Allah asks of me, what thought made it easy to put off?",
+      "Do I feel safe because of my family, my teachers or my group, more than because of anything I do?",
+      "When did I last ask Allah, in my own words, to protect me from the Fire?"
+    ],
+    "pointsBn": [
+      "কোনো গুনাহ চালিয়ে যাওয়ার জন্য আমি নিজেকে কী বলে বোঝাই?",
+      "আখিরাত নিয়ে কোন সান্ত্বনার কথা আমি বারবার বলি, অথচ জানি না তা কোথা থেকে এসেছে?",
+      "আল্লাহ আমার কাছে যা চান, শেষবার কেউ তা মনে করিয়ে দিলে কোন চিন্তাটা তা পিছিয়ে দেওয়া সহজ করে দিয়েছিল?",
+      "আমি কি নিজেকে নিরাপদ ভাবি আমার পরিবার, উস্তাদ বা দলের কারণে, নিজের আমলের কারণে ততটা নয়?",
+      "শেষ কবে নিজের ভাষায় আল্লাহর কাছে জাহান্নাম থেকে বাঁচার দোয়া করেছি?"
+    ],
+    "lessonEn": "Do not build your safety on a promise Allah never made. Check the comforts you repeat to yourself, and ask Him for protection while you can still change.",
+    "lessonBn": "আল্লাহ যে কথা দেননি, তার উপর নিজের নিরাপত্তা দাঁড় করাবেন না। নিজেকে যেসব সান্ত্বনা শোনান, সেগুলো যাচাই করুন। আর বদলানোর সময় থাকতেই তাঁর কাছে আশ্রয় চান।"
   }
 };
 

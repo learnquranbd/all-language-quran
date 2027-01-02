@@ -2143,6 +2143,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Reason Behind the Refusal",
+          "bn": "মুখ ফেরানোর পেছনের কারণ"
+        },
+        "p": [
+          {
+            "en": "Dhalika bi-annahum qalu: that is because they said. In the verse before, some of the People of the Book in the Prophet's ﷺ time were called to the Book of Allah and turned away. Here is the cause. In at-Tabari's paraphrase, they refused the judgement of the Torah because of what they used to say. Ibn al-Anbari, quoted by al-Wahidi, says they had settled in the idea that the punishment would be light and short, so they dared to reject the messengers. The verse describes a claim some people made and what it did to them. It licenses nothing against any Jew or Christian living today, or any community.",
+            "bn": "যালিকা বিআন্নাহুম কালূ: এটা এ কারণে যে, তারা বলেছে। আগের আয়াতে নবী ﷺ-এর যুগের আহলে কিতাবের কিছু মানুষকে আল্লাহর কিতাবের দিকে ডাকা হয়েছিল, আর তারা মুখ ফিরিয়ে নিয়েছিল। এ আয়াত তার কারণ জানায়। তাবারীর ভাষায়, তারা তাওরাতের ফয়সালা মানতে রাজি হয়নি তাদের ওই কথাটার জন্যই। ওয়াহিদীর উদ্ধৃতিতে ইবনুল আনবারী বলেন, তারা মনকে বুঝিয়ে নিয়েছিল, শাস্তি হবে হালকা আর তার মেয়াদ হবে ছোট। তাই রাসূলদের মিথ্যাবাদী বলার সাহস পেয়ে গেল। আয়াত বর্ণনা করছে কিছু মানুষের একটা দাবি, আর সেই দাবি তাদের কী করেছে। আজকের কোনো ইহুদি বা খ্রিষ্টানের বিরুদ্ধে, কিংবা কোনো সম্প্রদায়ের বিরুদ্ধে, এ আয়াত কোনো কিছুর অনুমতি দেয় না।"
+          },
+          {
+            "en": "What does the word that point to? Most of the commentators read here, Ibn 'Atiyya, ar-Razi and Ibn 'Ashur among them, say the turning away in 3:23. Two other links are on record. Al-Wahidi passes on a view that it goes back to 3:22, to deeds that came to nothing because of this lie about Allah. As-Samarqandi relays from Muqatil that it goes back further, to the painful punishment announced in 3:21. We would add that on each reading, a sentence about the future is doing harm in the present.",
+            "bn": "'এটা' বলে কীসের দিকে ইশারা? এখানে পড়া বেশির ভাগ তাফসীরকার বলেন, ৩:২৩ আয়াতের মুখ ফেরানোর দিকে। ইবন আতিয়্যা, রাযী ও ইবন আশূর তাঁদের মধ্যে আছেন। আরও দুটি মত পাওয়া যায়। ওয়াহিদী একটি মত উল্লেখ করেন যে, ইশারাটা ৩:২২ আয়াতের দিকে: আল্লাহর নামে এই মিথ্যা বলার কারণেই তাদের আমল নিষ্ফল হয়েছে। সামারকান্দী মুকাতিল থেকে আনেন, ইশারাটা আরও পেছনে, ৩:২১ আয়াতের যন্ত্রণাদায়ক শাস্তির দিকে। এর সঙ্গে আমাদের নিজেদের একটা কথা যোগ করি। যেভাবেই পড়ি, ভবিষ্যৎ নিয়ে বলা একটা বাক্য ক্ষতি করছে বর্তমানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Belief Called a Saying",
+          "bn": "বিশ্বাস, অথচ নাম তার 'কথা'"
+        },
+        "p": [
+          {
+            "en": "The verse could have said that they believed it. It says qalu, they said. Ibn 'Ashur finds a reason in this choice. Calling the belief a saying shows that there is no proof for it, and that it was made up and passed off as sound. They were sure of escaping Allah's punishment whatever they did, so they stopped caring about following the truth. He mentions another loss: people who thought like this did not compete in purifying their souls.",
+            "bn": "আয়াত বলতে পারত, তারা এটা বিশ্বাস করত। বলেছে কালূ, তারা বলেছে। ইবন আশূর এই শব্দ বেছে নেওয়ার একটা কারণ দেখেন। বিশ্বাসটাকে 'কথা' বলায় বোঝা যায়, এর পক্ষে কোনো দলীল নেই। এটা বানানো, আর খাঁটি বলে চালিয়ে দেওয়া। যা-ই করুক, আল্লাহর শাস্তি থেকে বেঁচে যাবে বলে তারা নিশ্চিত ছিল। তাই সত্য মানার ব্যাপারে তাদের আর গরজ থাকেনি। আরেকটা ক্ষতির কথাও তিনি তোলেন: যারা এভাবে ভাবত, তারা নিজেদের মন পরিশুদ্ধ করার কাজে একে অন্যের সঙ্গে পাল্লা দিত না।"
+          },
+          {
+            "en": "Lan tamassana an-nar: never will the Fire touch us. Tantawi explains mass, touching, as a contact that is felt and that strikes. So their sentence does not deny the Fire. With its exception, it even admits the touch. What it cuts down is the time. Abu as-Su'ud says the belief took firm root in them and made grave things look easy, and al-Alusi adds that with it they no longer cared about committing sins. As-Sa'di's account of the same slide is in the reflection on 2:80.",
+            "bn": "লান তামাসসানান নার: আগুন আমাদের কখনো ছোঁবে না। তানতাবীর ব্যাখ্যায় 'মাস' বা ছোঁয়া মানে এমন স্পর্শ, যা টের পাওয়া যায়, আবার আঘাতও করে। কাজেই তাদের কথায় জাহান্নামকে অস্বীকার করা নেই। ব্যতিক্রমটুকু ধরলে তারা ছোঁয়া লাগার কথাও মেনে নিচ্ছে। কমিয়ে দিচ্ছে শুধু সময়টা। আবুস সুঊদ বলেন, বিশ্বাসটা তাদের ভেতরে শক্ত হয়ে গেঁথে গিয়েছিল, আর গুরুতর ব্যাপারকেও সহজ করে দেখিয়েছিল। আলূসী যোগ করেন, এর জোরে তারা গুনাহ করতে আর পরোয়া করত না। এই পিছলে পড়ার কথা সা'দী যেভাবে বলেছেন, তা আছে ২:৮০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ma'duda There, Ma'dudat Here",
+          "bn": "ওখানে মা'দূদা, এখানে মা'দূদাত"
+        },
+        "p": [
+          {
+            "en": "The same claim stands in 2:80, with one small difference. There the days are ma'duda, and here they are ma'dudat. Abu Hayyan calls both of them eloquent Arabic. When a plural of this kind names things that do not reason, he says, its adjective may be feminine singular or feminine plural, so lofty mountains can be jibal shamikha or jibal shamikhat.",
+            "bn": "একই দাবি আছে ২:৮০ আয়াতেও, শুধু ছোট একটা তফাত। ওখানে দিনগুলোকে বলা হয়েছে মা'দূদা, এখানে মা'দূদাত। আবু হাইয়ানের মতে দুটোই বিশুদ্ধ, সুন্দর আরবি। তিনি বলেন, এ ধরনের বহুবচন যখন এমন জিনিসের নাম হয় যার বোধবুদ্ধি নেই, তখন তার বিশেষণ স্ত্রীলিঙ্গের একবচনেও আসতে পারে, বহুবচনেও। তাই উঁচু পাহাড়কে জিবাল শামিখা বলা যায়, জিবাল শামিখাতও বলা যায়।"
+          },
+          {
+            "en": "Two others ask what the plural adds here. Al-Alusi calls it variety of expression, then adds that it hints at fewness, as the word ayyam does, and so suits a passage that makes the listener wonder at such people. Al-Biqa'i says a plural of small number, like ayyam, is sometimes borrowed for many. A second plural of that kind confirms that they truly meant few. He ties this to the setting. These verses show their boldness at its furthest point, and it came from making light of a punishment they thought was short.",
+            "bn": "এখানে বহুবচনটা কী কাজ করছে, সে প্রশ্ন তোলেন আরও দুজন। আলূসী একে প্রথমে বলেন প্রকাশের বৈচিত্র্য। তারপর যোগ করেন, 'আইয়াম' শব্দের মতো এই বহুবচনও অল্পের ইঙ্গিত দেয়। তাই যে আলোচনা শুনে এমন লোকদের ব্যাপারে অবাক হতে হয়, সেখানে এটাই মানায়। বিকাঈ বলেন, আইয়ামের মতো অল্প সংখ্যার বহুবচন কখনো কখনো অনেক বোঝাতেও ধার নেওয়া হয়। একই ধরনের দ্বিতীয় একটা বহুবচন এসে নিশ্চিত করল, তারা সত্যিই অল্প দিনই বুঝিয়েছে। প্রসঙ্গের সঙ্গেও তিনি একে মেলান। এ আয়াতগুলোতে তাদের দুঃসাহস শেষ সীমায় পৌঁছেছে। আর তা এসেছে শাস্তিকে তুচ্ছ ভাবা থেকে, কারণ তারা ভাবত শাস্তির মেয়াদ ছোট।"
+          },
+          {
+            "en": "The two well-known figures, and the reports behind them, are set out in the reflection on 2:80. On our verse al-Mawardi lists both and adds a third view, from some later scholars: days that are cut off, because the punishment would end in them. Ibn Abi Hatim records from Mujahid that they meant the days in which Adam (AS) was created. We notice that the Qur'an uses this same plural in two other places, for the fast in 2:184 and for the days of remembrance in 2:203. Those are days Allah Himself numbered, and He gave them for worship.",
+            "bn": "দিনের সংখ্যা নিয়ে পরিচিত দুটি মত আর তার পেছনের বর্ণনাগুলো আছে ২:৮০ আয়াতের আলোচনায়। আমাদের আয়াতে মাওয়ার্দী সেই দুটি মত উল্লেখ করে তৃতীয় একটি যোগ করেন, পরের যুগের কয়েকজনের কাছ থেকে: এমন দিন যা কেটে যায়, কারণ তার মধ্যেই শাস্তি ফুরিয়ে যাবে। ইবন আবী হাতিম মুজাহিদ থেকে আনেন, তারা বুঝিয়েছিল সেই দিনগুলো, যাতে আদম (আঃ)-কে সৃষ্টি করা হয়েছিল। আমাদের নিজেদের চোখে পড়া একটা কথা বলি। কুরআন ঠিক এই বহুবচন আরও দুই জায়গায় এনেছে: ২:১৮৪ আয়াতে রোযার জন্য, আর ২:২০৩ আয়াতে জিকিরের দিনগুলোর জন্য। সেই দিনগুলো গুনে দিয়েছেন আল্লাহ নিজে, আর দিয়েছেন ইবাদতের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Invention Was It?",
+          "bn": "কোন কথাটা ছিল বানানো?"
+        },
+        "p": [
+          {
+            "en": "Wa gharrahum fi dinihim ma kanu yaftarun: and what they used to invent deceived them in their religion. What had they invented? At-Tabari reports two answers. Mujahid said it was this very sentence about the Fire. Qatada and ar-Rabi' said it was their words in 5:18, we are the children of Allah and His beloved. Al-Baydawi and Abu as-Su'ud add a claim that their forefathers, the prophets, would intercede for them. Both also mention a promise said to have been made to Ya'qub (AS), which the reflection on 3:25 tells from at-Tabari.",
+            "bn": "ওয়া গাররাহুম ফী দীনিহিম মা কানূ ইয়াফতারূন: আর তারা যা বানিয়ে বলত, তা-ই দ্বীনের ব্যাপারে তাদের ধোঁকা দিয়েছে। কী বানিয়েছিল তারা? তাবারী দুটি জবাব আনেন। মুজাহিদ বলেন, জাহান্নাম নিয়ে বলা ঠিক এই কথাটাই। কাতাদা ও রাবী বলেন, সেটা ৫:১৮ আয়াতে আসা তাদের কথা: আমরা আল্লাহর সন্তান ও তাঁর প্রিয়জন। বায়যাবী ও আবুস সুঊদ আরেকটা দাবি যোগ করেন: তাদের পূর্বপুরুষ নবীরা তাদের জন্য সুপারিশ করবেন। দুজনেই এমন এক প্রতিশ্রুতির কথাও বলেন, যা নাকি ইয়াকূব (আঃ)-কে দেওয়া হয়েছিল। তাবারীর সূত্রে সে কথা আছে ৩:২৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ar-Razi lists another: they were deceived by saying, we are on the truth and you are on falsehood. Abu Hayyan mentions the claim of 2:111 about who will enter Paradise, and then the view that all these sayings are meant together. Ibn 'Ashur too counts the numbered days as one invention among several. The answers sit close to each other, and here we speak for ourselves. Most of these sayings make the speaker safe because of who he is or who his fathers were, and none mentions anything he has done. Intercession itself is not denied by this; 2:255 ties it to Allah's permission.",
+            "bn": "রাযী আরও একটা মত আনেন: তাদের ধোঁকা দিয়েছে এ কথা যে, আমরা সত্যের উপর আছি আর আপনি মিথ্যার উপর। আবু হাইয়ান ২:১১১ আয়াতের দাবিটা উল্লেখ করেন, জান্নাতে কারা ঢুকবে তা নিয়ে। তারপর আনেন সেই মত, যাতে এই সব কথা একসঙ্গে বোঝানো হয়েছে। ইবন আশূরও গোনা দিনের কথাটাকে অনেক বানানো কথার একটা বলে ধরেন। জবাবগুলো আসলে কাছাকাছি, আর এ কথাটা আমাদের নিজেদের। এগুলোর বেশির ভাগই বক্তাকে নিরাপদ বানায় সে কে বা তার বাপ-দাদা কে ছিলেন, সেই পরিচয়ে। সে নিজে কী করেছে, তার উল্লেখ কোনোটাতেই নেই। এতে সুপারিশ জিনিসটাই অস্বীকার হয় না। ২:২৫৫ আয়াত তাকে আল্লাহর অনুমতির সঙ্গে বেঁধে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Trick That Sounds Like Advice",
+          "bn": "যে ধোঁকা শুভাকাঙ্ক্ষীর মতো কথা বলে"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi's short definitions of the two key words, ghurur and iftira', are in the reflection on 3:25. Others open them further. Al-Harali, quoted by al-Biqa'i, says ghurur is hiding a trick in the form of sincere advice. Abu Hayyan connects the root with ghirr, a name for the young, who are easily fooled through haste. A false comfort about the next life, we would say, fits al-Harali's words well.",
+            "bn": "মূল দুটি শব্দ গুরূর ও ইফতিরা। এগুলোর ছোট সংজ্ঞা বাগাভী থেকে দেওয়া আছে ৩:২৫ আয়াতের আলোচনায়। অন্যরা শব্দ দুটিকে আরও খুলে দেন। বিকাঈর উদ্ধৃতিতে হাররালী বলেন, গুরূর হলো আন্তরিক উপদেশের চেহারা দিয়ে ধোঁকা লুকিয়ে রাখা। আবু হাইয়ান ধাতুটিকে মেলান 'গির' শব্দের সঙ্গে। অল্পবয়সীকে গির বলা হয়, কারণ তাড়াহুড়ার কারণে সে সহজে ঠকে। আমাদের নিজেদের মত, আখিরাত নিয়ে বানানো সান্ত্বনা হাররালীর কথার সঙ্গে বেশ মিলে যায়।"
+          },
+          {
+            "en": "Yaftarun, in Ibn 'Atiyya's words, means that they make up talk in praise of their religion and of themselves, and claim merits for them. In the Arabic of this clause, what they invented is the one that deceives, and they are the ones deceived. Ibn Kathir says so plainly. What kept them in falsehood was the thing they had fooled themselves with, and they had made it up on their own, with no authority sent down by Allah. A picture of our own: someone forges a letter of pardon, forgets whose handwriting it is, and sleeps well on it.",
+            "bn": "ইবন আতিয়্যার ভাষায়, ইয়াফতারূন মানে তারা নিজেদের ধর্ম আর নিজেদের প্রশংসা করে কথা বানায়, আর তার জন্য নানা মর্যাদা দাবি করে। এ বাক্যের আরবিতে ধোঁকা দিচ্ছে তাদের বানানো কথাটাই, আর ধোঁকা খাচ্ছে তারা। ইবন কাসীর তা সোজাসুজি বলেন। যা দিয়ে তারা নিজেদের ঠকিয়েছে, সেটাই তাদের বাতিলের উপর ধরে রেখেছে। কথাটা তারা নিজেরা বানিয়েছে, এর পক্ষে আল্লাহ কোনো দলীল নাযিল করেননি। আমাদের নিজেদের একটা উদাহরণ দিই। কেউ নিজের হাতে একটা মাফের চিঠি জাল করল, তারপর ভুলে গেল লেখাটা কার, আর সেই চিঠির ভরসায় নিশ্চিন্তে ঘুমাতে লাগল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deceived Inside Their Own Religion",
+          "bn": "ধোঁকাটা দ্বীনের ভেতরেই"
+        },
+        "p": [
+          {
+            "en": "Fi dinihim, in their religion, tells us where the deception was. Ibn 'Ashur explains it as things they said about the religion and brought into it, and for that reason the verse uses fi, in. Al-Biqa'i says they traced the claim to the Scripture and so made it religion. In other verses it is the life of this world that deceives people: 6:70, 7:51 and 45:35. Our own observation is that no worldly attraction is named here. What fooled these people looked like part of their faith, so they were not on guard against it.",
+            "bn": "ফী দীনিহিম, অর্থাৎ তাদের দ্বীনের মধ্যে। ধোঁকাটা কোথায় ছিল, এই শব্দ তা বলে দেয়। ইবন আশূরের ব্যাখ্যায়, এগুলো এমন কথা, যা তারা দ্বীনের নামে বলেছে আর দ্বীনের ভেতরে ঢুকিয়ে দিয়েছে। সে জন্যই আয়াতে 'ফী', মানে 'মধ্যে', শব্দটা এসেছে। বিকাঈ বলেন, কথাটাকে তারা কিতাবের সঙ্গে জুড়ে দিয়ে দ্বীন বানিয়ে ফেলেছিল। অন্য কয়েকটি আয়াতে মানুষকে ধোঁকা দেয় দুনিয়ার জীবন: ৬:৭০, ৭:৫১ ও ৪৫:৩৫। আমাদের নিজেদের লক্ষ করা বিষয় হলো, এখানে দুনিয়ার কোনো চাকচিক্যের নাম নেই। এই লোকদের যা ঠকিয়েছে, তা দেখতে তাদের ঈমানেরই অংশ ছিল। তাই তা থেকে তারা সাবধান থাকেনি।"
+          },
+          {
+            "en": "Ibn 'Ashur sees a lasting harm in this. When someone disobeys without being deluded, there is hope that he will give it up. From the deluded person, he says, no giving up is expected. We take this as a description of how a mind gets stuck, and not as a closed door, for Allah accepts whoever turns back. The first person knows he has something to repent of. The second has been told that he does not. Al-Biqa'i adds that time passed while they held to this falsehood, until they felt at home with it and rested in it.",
+            "bn": "ইবন আশূর এতে স্থায়ী এক ক্ষতি দেখেন। কেউ যখন ধোঁকায় না পড়ে নাফরমানি করে, তখন আশা থাকে সে তা ছেড়ে দেবে। আর যে ধোঁকায় পড়ে আছে, তার কাছ থেকে ছেড়ে আসার আশা করা যায় না। আমরা কথাটাকে এভাবে বুঝি: মন কীভাবে আটকে যায়, এ তারই বর্ণনা। দরজা বন্ধ হওয়ার ঘোষণা এটা নয়, কারণ যে ফিরে আসে আল্লাহ তাকে কবুল করেন। প্রথমজন জানে, তার তওবা করার মতো কিছু আছে। দ্বিতীয়জনকে বোঝানো হয়েছে, তেমন কিছু নেই। বিকাঈ যোগ করেন, এই বাতিল কথার উপর তাদের অনেক সময় কেটে যায়। শেষে তারা এর সঙ্গে আপন হয়ে ওঠে, এতেই নিশ্চিন্ত হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Little Is a Little Fire?",
+          "bn": "একটুখানি আগুন কতটুকু?"
+        },
+        "p": [
+          {
+            "en": "Was their mistake to think that anyone can come out of the Fire? One theologian argued so from this verse: these people were blamed for saying they would leave it, so nobody who enters it ever leaves. Ar-Razi rejects this. They may have been blamed for something else, he says, and offers three possibilities. They were certain that the time would be short. Or they were careless about the foundations of religion, as if a mistake there would cost little. Or they thought nothing of denying Muhammad ﷺ. The reflection on 2:80 quotes a hadith from al-Bukhari (44) about people of faith who come out of the Fire.",
+            "bn": "জাহান্নাম থেকে কেউ বেরোতে পারে, এটা ভাবাই কি তাদের ভুল ছিল? এক ধর্মতত্ত্ববিদ এ আয়াত থেকে তা-ই বলেন। তাঁর যুক্তি: এরা বেরিয়ে আসার কথা বলেছিল বলেই নিন্দা পেয়েছে, তাই সেখানে যে ঢোকে সে আর কখনো বেরোয় না। রাযী যুক্তিটা মানেন না। তিনি বলেন, নিন্দার কারণ অন্য কিছুও হতে পারে, আর তিনটি সম্ভাবনা দেখান। তারা নিশ্চিত ধরে নিয়েছিল, মেয়াদ হবে ছোট। অথবা দ্বীনের মূল বিষয়ে তারা ঢিলেমি করত, যেন সেখানে ভুল হলেও বেশি কিছু হবে না। অথবা মুহাম্মাদ ﷺ-কে অস্বীকার করাকে তারা কিছুই মনে করেনি। ঈমানদার যারা জাহান্নাম থেকে বেরিয়ে আসবে, তাদের নিয়ে বুখারীর একটি হাদীস (৪৪) উদ্ধৃত আছে ২:৮০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Their word only hides another mistake. Al-Biqa'i remarks that the lie drew them into making light of Allah's punishment, when no part of it can be taken lightly, even if it is small. A general narration, which no commentary read here brings to this verse, shows what small can mean. In Sahih Muslim (2807), from Anas ibn Malik (RA), the person of the Fire who had the most comfortable life on earth is dipped in it once, and then swears he never knew any comfort. After one dip in Paradise, the person who suffered most on earth says he never saw any hardship. The reflection on 10:24 has the wording.",
+            "bn": "'মাত্র কয়েক দিন' কথাটার ভেতরে আরেকটা ভুল লুকিয়ে আছে। বিকাঈ বলেন, এই মিথ্যা তাদের টেনে নিয়ে গেছে আল্লাহর শাস্তিকে তুচ্ছ করার দিকে। অথচ সে শাস্তি অল্প হলেও তার কোনো অংশই তুচ্ছ করার মতো নয়। অল্প মানে কী হতে পারে, তা দেখা যায় একটি সাধারণ হাদীসে। এখানে পড়া কোনো তাফসীর হাদীসটিকে এ আয়াতের সঙ্গে আনেনি। সহীহ মুসলিমে (২৮০৭) আনাস ইবন মালিক (রাঃ) থেকে এসেছে, জাহান্নামীদের মধ্যে দুনিয়ায় যে সবচেয়ে আরামে ছিল, তাকে সেখানে একবার ডোবানো হবে। তারপর সে কসম করে বলবে, কোনো সুখ সে কোনোদিন পায়নি। আর দুনিয়ায় যে সবচেয়ে কষ্টে ছিল, জান্নাতে একবার ডোবানোর পর সে বলবে, কোনো কষ্ট সে কোনোদিন দেখেনি। হাদীসের কথাগুলো আছে ১০:২৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Muslims Were Tested With This Too",
+          "bn": "এ পরীক্ষা মুসলিমদেরও হয়েছে"
+        },
+        "p": [
+          {
+            "en": "Who said it? Al-Muyassar speaks of the People of the Book, and at-Tabari of those who were called to the Book in 3:23. Ar-Rabi', in at-Tabari, names the Jews, and many commentators do the same. Ibn 'Atiyya recalls a conversation with the Prophet ﷺ in which the claim was spoken aloud. Al-Bukhari records one like it (3169), and the reflection on 2:80 says what can be taken from it. All of this concerns people of that time, and no one alive today is on trial in it.",
+            "bn": "কথাটা কারা বলেছিল? মুয়াসসার বলে আহলে কিতাবের কথা। তাবারী বলেন তাদের কথা, যাদের ৩:২৩ আয়াতে কিতাবের দিকে ডাকা হয়েছিল। তাবারীর বর্ণনায় রাবী ইহুদিদের নাম নেন, অনেক তাফসীরকারও তা-ই করেন। ইবন আতিয়্যা নবী ﷺ-এর সঙ্গে একটি কথোপকথনের উল্লেখ করেন, যেখানে দাবিটা মুখে বলা হয়েছিল। বুখারী এমন একটি কথোপকথন সংকলন করেছেন (৩১৬৯)। তা থেকে কতটুকু নেওয়া যায়, সে কথা আছে ২:৮০ আয়াতের আলোচনায়। এ সবই সেই সময়ের মানুষদের কথা। আজ বেঁচে আছে এমন কারও বিচার এখানে হচ্ছে না।"
+          },
+          {
+            "en": "Ibn 'Ashur does not leave the matter with them. Muslims too, he writes, have been tested with much delusion in the branches of their religion, and with inventions drawn from fabricated reports, which ended up undoing the aims of the religion and the principles of its law. So a Muslim can meet this verse at home. The examples are ours. A message says: recite this once and nothing you have done will count. A friend says: people like us will be let off. Before resting on such a promise, we can ask where Allah or His Messenger ﷺ made it.",
+            "bn": "ইবন আশূর কথাটা শুধু তাদের মধ্যে রেখে দেন না। তিনি লেখেন, মুসলিমরাও দ্বীনের শাখা-প্রশাখায় অনেক ধোঁকার পরীক্ষায় পড়েছে। পড়েছে জাল বর্ণনা থেকে আসা বানানো কথার পরীক্ষাতেও। সেগুলো শেষ পর্যন্ত দ্বীনের উদ্দেশ্য আর শরীয়তের মূলনীতিকেই নষ্ট করেছে। তাই একজন মুসলিম নিজের ঘরে বসেই এ আয়াতের দেখা পেতে পারে। উদাহরণগুলো আমাদের নিজেদের। কারও পাঠানো বার্তায় লেখা থাকে: এটা একবার পড়ুন, আপনার করা কোনো কিছুরই আর হিসাব হবে না। কোনো বন্ধু বলে: আমাদের মতো লোকদের ছেড়ে দেওয়া হবে। এমন প্রতিশ্রুতির উপর ভরসা করার আগে জিজ্ঞেস করা যায়, আল্লাহ বা তাঁর রাসূল ﷺ কথাটা কোথায় দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking Where They Announced",
+          "bn": "তারা ঘোষণা দিল, এরা চাইল"
+        },
+        "p": [
+          {
+            "en": "A little earlier in this surah, other people also say something about the Fire. Their words are in 3:16: our Lord, we have believed, so forgive us our sins and protect us from the punishment of the Fire. Setting the two sayings side by side is our own step. In 3:24 people talk about the Fire and announce how long it will last for them. In 3:16 people talk to Allah. They bring up their own sins, mention no number of days, and ask to be kept from the Fire altogether.",
+            "bn": "এ সূরাতেই একটু আগে আরেক দল মানুষও জাহান্নাম নিয়ে কিছু বলে। তাদের কথা আছে ৩:১৬ আয়াতে: হে আমাদের রব, আমরা ঈমান এনেছি, তাই আমাদের গুনাহ মাফ করে দিন আর আমাদের জাহান্নামের আযাব থেকে বাঁচান। দুটি কথাকে পাশাপাশি রাখার কাজটা আমাদের নিজেদের। ৩:২৪ আয়াতে মানুষ জাহান্নাম নিয়ে কথা বলছে, আর ঘোষণা দিচ্ছে তাদের জন্য তা কত দিনের। ৩:১৬ আয়াতে মানুষ কথা বলছে আল্লাহর সঙ্গে। নিজেদের গুনাহের কথা তারা নিজেরাই তোলে, দিনের কোনো হিসাব দেয় না। তারা চায় জাহান্নাম থেকে পুরোপুরি বেঁচে যেতে।"
+          },
+          {
+            "en": "The Prophet ﷺ taught his Companions to ask like this. In Sahih Muslim (590), Ibn 'Abbas (RA) says he taught them a supplication as he taught them a surah of the Qur'an. It begins by seeking refuge with Allah from the punishment of Hell. It is general, not tied to this verse. Hoping for mercy, we would add, is no false comfort: in 39:53 Allah Himself says not to despair of it. So when something in me says it will not be that bad, I can turn the thought into a request. Tonight I can say the words of 3:16, and mean the sins I have been calling small.",
+            "bn": "নবী ﷺ তাঁর সাহাবীদের এভাবেই চাইতে শিখিয়েছেন। সহীহ মুসলিমে (৫৯০) ইবন আব্বাস (রাঃ) জানান, তিনি তাঁদের একটি দোয়া এমনভাবে শেখাতেন, যেভাবে কুরআনের সূরা শেখাতেন। দোয়াটির শুরুতেই আছে জাহান্নামের আযাব থেকে আল্লাহর কাছে আশ্রয় চাওয়া। এটি সাধারণ বর্ণনা, এ আয়াতের সঙ্গে যুক্ত নয়। আমাদের নিজেদের একটা কথা যোগ করি: রহমতের আশা করা মিথ্যা সান্ত্বনা নয়। ৩৯:৫৩ আয়াতে আল্লাহ নিজেই তাঁর রহমত থেকে নিরাশ হতে নিষেধ করেছেন। তাই মনের ভেতর থেকে যখন কেউ বলে, অতটা খারাপ কিছু হবে না, তখন সেই ভাবনাটাকেই আমি দোয়া বানিয়ে নিতে পারি। আজ রাতে ৩:১৬ আয়াতের কথাগুলো বলতে পারি। আর 'আমাদের গুনাহ' বলার সময় মনে রাখতে পারি সেগুলোকে, যেগুলোকে এতদিন ছোট বলে এসেছি।"
+          }
+        ]
+      }
+    ]
+  },
   "3:25": {
     "sections": [
       {
