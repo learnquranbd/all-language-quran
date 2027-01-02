@@ -82677,6 +82677,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Never ascribe to Allah what you would refuse for yourself, and never measure a person's worth by ornament or by a ready tongue.",
     "lessonBn": "যা নিজের জন্য মেনে নিতেন না, তা আল্লাহর নামে বলবেন না। আর সাজসজ্জা বা চটপটে কথা দিয়ে কোনো মানুষের দাম মাপবেন না।"
+  },
+  "5:47": {
+    "reflectionEn": "The Gospel given to 'Isa (AS) has just been praised for its guidance and light. Now the Qur'an says what that praise is for: its people are to judge by what Allah sent down in it. A Book from Allah is honoured by being obeyed, not only by being owned. Whoever turns from it is called fasiq, someone who has stepped outside what he was told. I could read this as a line about another people's scripture. But it is recited to me, and I hold a Book too. It gives me no verdict on my Christian neighbour, or on anyone. It leaves me a plain question. When I decide something at home, at work or in my own heart, does the Book I love have any say?",
+    "reflectionBn": "একটু আগেই ঈসা (আঃ)-কে দেওয়া ইঞ্জিলের হিদায়াত ও নূরের প্রশংসা এসেছে। এবার কুরআন জানাচ্ছে, সেই প্রশংসার দাবি কী: ইঞ্জিলের অনুসারীরা ফয়সালা করবে তা দিয়েই, যা আল্লাহ তাতে নাযিল করেছেন। আল্লাহর কিতাব শুধু ঘরে রাখলেই তার সম্মান হয় না, সম্মান হয় মানলে। যে মুখ ফিরিয়ে নেয় তার নাম ফাসিক, মানে যা বলা হয়েছিল তার সীমা ছেড়ে যে বেরিয়ে গেছে। ভাবতে পারতাম, এ তো অন্যদের কিতাবের কথা। কিন্তু আয়াতটি পড়া হচ্ছে আমার সামনে, আর আমার হাতেও কিতাব আছে। আমার খ্রিস্টান প্রতিবেশী বা অন্য কারও উপর রায় দেওয়ার ভার এ আয়াত আমাকে দেয় না। রেখে যায় সোজা এক প্রশ্ন। ঘরে, কাজে বা মনের ভেতরে যখন কিছু ঠিক করি, যে কিতাবকে ভালোবাসি তার কি সেখানে কোনো কথা চলে?",
+    "pointsEn": [
+      "Which decision did I make this week without once asking what Allah has said about it?",
+      "Is there an instruction I praise when I hear it and step around when it reaches me?",
+      "When I speak of people of another faith, would they recognise fairness in my words?",
+      "Do I read warnings in the Qur'an as news about others, or as mail addressed to me?",
+      "What is one small matter where I can let the Book decide before my habit does?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কোন সিদ্ধান্তটা নিয়েছি একবারও না ভেবে যে, এ ব্যাপারে আল্লাহ কী বলেছেন?",
+      "এমন কোনো হুকুম কি আছে, যা শুনলে প্রশংসা করি, অথচ নিজের বেলায় এলে পাশ কাটিয়ে যাই?",
+      "অন্য ধর্মের মানুষদের নিয়ে যখন কথা বলি, তারা শুনলে কি আমার কথায় ইনসাফ খুঁজে পেতেন?",
+      "কুরআনের সতর্কবাণী কি আমি অন্যদের খবর হিসেবে পড়ি, নাকি আমার নামে আসা চিঠি হিসেবে?",
+      "কোন ছোট একটা ব্যাপারে আমি অভ্যাসের আগে কিতাবকে ফয়সালা করতে দিতে পারি?"
+    ],
+    "lessonEn": "A Book from Allah is sent to be lived by: let it decide things for you, and keep its warning for yourself before anyone else.",
+    "lessonBn": "আল্লাহর কিতাব আসে জীবনে মানার জন্য: নিজের ব্যাপারগুলোতে তাকেই ফয়সালা করতে দিন, আর তার সতর্কবাণী অন্য কারও আগে নিজের জন্য রাখুন।"
   }
 };
 

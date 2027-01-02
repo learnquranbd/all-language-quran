@@ -6359,6 +6359,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:47": {
+    "sections": [
+      {
+        "h": {
+          "en": "Praised First, Then to Be Followed",
+          "bn": "আগে প্রশংসা, তারপর মানার পালা"
+        },
+        "p": [
+          {
+            "en": "Wal-yahkum ahlu al-injili bima anzala Allahu fih: and let the people of the Gospel judge by what Allah sent down in it. The verse before it, 5:46, says that 'Isa (AS) was sent in the footsteps of the earlier prophets and was given the Gospel, with guidance and light in it. This verse says what is to be done with such a gift. We notice the same order with the Torah in 5:44, praised first and then judged by. In 5:48 the Qur'an comes third, and the Prophet ﷺ is told to judge by what Allah sent down.",
+            "bn": "ওয়াল-ইয়াহকুম আহলুল ইঞ্জীলি বিমা আনযালাল্লাহু ফীহ: ইঞ্জিলের অনুসারীরা যেন আল্লাহ তাতে যা নাযিল করেছেন তা দিয়ে ফয়সালা করে। আগের আয়াত ৫:৪৬ বলেছে, ঈসা (আঃ) এসেছিলেন আগের নবীদের পথ ধরে, আর তাঁকে দেওয়া হয়েছিল ইঞ্জিল, যাতে ছিল হিদায়াত ও নূর। এমন উপহার পেয়ে কী করতে হয়, এ আয়াত সেটাই বলে। আমাদের চোখে পড়ে, ৫:৪৪ আয়াতে তাওরাতের বেলায়ও একই ধারা: আগে প্রশংসা, পরে সে অনুযায়ী ফয়সালা। ৫:৪৮ আয়াতে তৃতীয় হয়ে আসে কুরআন, আর নবী ﷺ-কে বলা হয় আল্লাহ যা নাযিল করেছেন তা দিয়ে বিচার করতে।"
+          },
+          {
+            "en": "Who are the people of the Gospel? Al-Muyassar explains them as those to whom 'Isa (AS) was sent. Al-Baghawi quotes Muqatil ibn Hayyan, who points to the learned among them: Allah commanded the rabbis and scholars to judge by what is in the Torah, and the priests and monks to judge by what is in the Gospel. As-Sa'di puts the duty briefly: they are bound to keep to their Book, and it is not permitted for them to turn away from it. The verse describes a people who were given a Book; it licenses nothing against any Christian, or any living person or community.",
+            "bn": "ইঞ্জিলের অনুসারী কারা? মুয়াসসারের ব্যাখ্যায় তারা সেই মানুষ, যাদের কাছে ঈসা (আঃ)-কে পাঠানো হয়েছিল। বাগাভী আনেন মুকাতিল ইবন হাইয়ানের কথা, যিনি তাদের আলেমদের দিকে ইশারা করেন: আল্লাহ রব্বানী ও আহবারদের হুকুম দিয়েছেন তাওরাতে যা আছে তা দিয়ে ফয়সালা করতে, আর পাদ্রি ও সন্ন্যাসীদের হুকুম দিয়েছেন ইঞ্জিলে যা আছে তা দিয়ে। সা'দী দায়িত্বটা এক কথায় বলেন: নিজেদের কিতাব মেনে চলা তাদের জন্য জরুরি, তা ছেড়ে অন্য দিকে যাওয়া তাদের জন্য বৈধ নয়। আয়াতটি কিতাব পাওয়া এক সম্প্রদায়ের বর্ণনা দেয়, কোনো খ্রিস্টান, কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Small Lam, Two Recitations",
+          "bn": "ছোট্ট একটি লাম, দুই কিরাআত"
+        },
+        "p": [
+          {
+            "en": "The first word is recited in two ways. Most reciters leave the lam without a vowel and end the verb short: wal-yahkum, let them judge, a command. Al-Baghawi and al-Qurtubi name Hamza and al-A'mash for the other way, with a kasra under the lam and a fatha on the mim: wa-li-yahkuma, so that they may judge, a purpose. At-Tabari divides them by region. The reciters of the Hijaz and Basra and some of the Kufans read the command, he says, and a group of the people of Kufa read the purpose.",
+            "bn": "প্রথম শব্দটি দুই ভাবে পড়া হয়। বেশির ভাগ কারী লামে সাকিন দিয়ে ক্রিয়াটি থামিয়ে পড়েন: ওয়াল-ইয়াহকুম, তারা যেন ফয়সালা করে। এটি হুকুম। অন্য পাঠের জন্য বাগাভী ও কুরতুবী হামযা ও আ'মাশের নাম নেন। সেখানে লামের নিচে যের, মীমের উপর যবর: ওয়া লিইয়াহকুমা, যাতে তারা ফয়সালা করে। এটি উদ্দেশ্য। তাবারী ভাগটা করেন এলাকা ধরে। তিনি বলেন, হিজায ও বসরার কারীরা আর কুফার কেউ কেউ হুকুমের পাঠ পড়েছেন, আর কুফাবাসীদের একদল পড়েছেন উদ্দেশ্যের পাঠ।"
+          },
+          {
+            "en": "The difference shows in how the sentence joins what came before. On the purpose reading, al-Qurtubi says, the lam is tied to the words 'We gave him' in 5:46, so a reciter may not stop between the two: We gave him the Gospel so that its people would judge by what Allah sent down in it. On the command reading it is a new obligation that begins here, and he compares it with 5:49, judge between them.",
+            "bn": "তফাতটা ধরা পড়ে আগের কথার সঙ্গে বাক্যটি কীভাবে জুড়ছে তাতে। কুরতুবী বলেন, উদ্দেশ্যের পাঠে লামটি বাঁধা ৫:৪৬ আয়াতের 'আমি তাঁকে দিয়েছি' কথাটির সঙ্গে, তাই এই দুইয়ের মাঝখানে থামা চলে না: আমি তাঁকে ইঞ্জিল দিয়েছি, যাতে এর অনুসারীরা আল্লাহ তাতে যা নাযিল করেছেন তা দিয়ে ফয়সালা করে। হুকুমের পাঠে এখান থেকে শুরু হয় নতুন এক বাধ্যবাধকতা। তিনি এর তুলনা দেন ৫:৪৯ আয়াতের সঙ্গে, যেখানে বলা হয়েছে: তাদের মধ্যে ফয়সালা করুন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Book Comes Down For",
+          "bn": "কিতাব নামে কীসের জন্য"
+        },
+        "p": [
+          {
+            "en": "Scholars weighed the two readings differently. Al-Qurtubi relays Makki, who chose the command: the majority recite it, and the warning that follows shows that something was being made binding on the people of the Gospel. He also relays an-Nahhas, who said that the right view, to him, is that both are good readings. At-Tabari says that both are well known and close in meaning, and that whoever recites either of them has recited correctly. This article reports the three opinions and adds none of its own.",
+            "bn": "দুই পাঠকে আলেমরা একভাবে মাপেননি। কুরতুবী মাক্কীর মত আনেন, যিনি হুকুমের পাঠটি বেছে নিয়েছেন। তাঁর যুক্তি, বেশির ভাগ কারী এভাবেই পড়েন, আর পরের সতর্কবাণী দেখায় যে ইঞ্জিলের অনুসারীদের উপর কিছু একটা বাধ্যতামূলক করা হচ্ছিল। কুরতুবী নাহহাসের কথাও আনেন। নাহহাসের কাছে সঠিক কথা হলো, দুটিই সুন্দর পাঠ। তাবারী বলেন, দুটিই প্রসিদ্ধ, অর্থেও কাছাকাছি, যে যেটিই পড়ুক সে ঠিক পড়েছে। এ লেখা তিনটি মতই জানায়, নিজের কোনো মত যোগ করে না।"
+          },
+          {
+            "en": "At-Tabari's reason is worth more than the preference, and an-Nahhas gives the same one. Allah, says at-Tabari, never sent down a Book to any of His prophets except for its people to act on what is in it, and He never sent it to them without commanding them to act on it. The Gospel is one of those Books, so the same is true of it. As we read him, this is why the two recitations do not compete. One says why the Book came, and the other says: then do it.",
+            "bn": "কোন পাঠ ভালো, তার চেয়ে বেশি দামি তাবারীর দেওয়া কারণটি। নাহহাসও একই কারণ বলেন। তাবারীর কথা হলো, আল্লাহ তাঁর কোনো নবীর উপর এমন কোনো কিতাব নাযিল করেননি, যা তার অনুসারীদের আমলের জন্য নয়। আর আমল করার হুকুম না দিয়েও তিনি কোনো কিতাব পাঠাননি। ইঞ্জিল সেসব কিতাবেরই একটি, তাই তার বেলায়ও একই কথা। আমরা তাঁর কথা যেভাবে বুঝি, দুই পাঠে তাই কোনো টানাটানি নেই। একটি জানায় কিতাব কেন এসেছে, অন্যটি বলে: তাহলে মানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said Long Ago, or Said Now?",
+          "bn": "তখনকার কথা, নাকি এখনকার?"
+        },
+        "p": [
+          {
+            "en": "If it is a command, when was it spoken? One answer says: in the past. Ar-Razi gives this as the first of two explanations: the words 'and We said' are understood before it, and it reports what was made binding on them at that time. Ibn 'Ashur says there is no doubt that this command came before Islam. Abu Hayyan reasons that it could not come after Muhammad ﷺ was sent, since his law replaced the laws before it. Al-Qurtubi gives this view first: it was for that time, and as for now, it is abrogated.",
+            "bn": "এটি যদি হুকুম হয়, তবে কখনকার হুকুম? একটি উত্তর: অতীতের। রাযী যে দুটি ব্যাখ্যা দেন, এটি তার প্রথম: এর আগে 'আর আমি বলেছিলাম' কথাটি ঊহ্য আছে, আর বাক্যটি জানাচ্ছে, সে সময়ে তাদের উপর কী ফরয করা হয়েছিল। ইবন আশূরের কথা, এ হুকুম যে ইসলাম আসার আগের, তাতে সন্দেহ নেই। আবু হাইয়ানের যুক্তি, মুহাম্মাদ ﷺ প্রেরিত হওয়ার পর এমন হুকুম আসতে পারে না, কারণ তাঁর শরীয়ত আগের সব শরীয়তের জায়গা নিয়েছে। কুরতুবী এ মতটিই আগে আনেন: হুকুমটি ছিল সেই সময়ের, আর এখন তা মানসূখ, অর্থাৎ রহিত।"
+          },
+          {
+            "en": "Another answer, ar-Razi's second, hears a fresh address. Al-Qurtubi introduces it with 'it is said': this is a command to the Christians now to believe in Muhammad ﷺ, because the Gospel makes that belief a duty, and abrogation is conceivable only in the branches, not in the roots. Abu as-Su'ud also begins with a fresh command: to act on what the Gospel holds, including the proofs of his messengership and the rulings his law confirmed. Judging by its abrogated rulings, he says, is not judging by what Allah sent down in it, since the Gospel itself testifies that their time has ended.",
+            "bn": "আরেক উত্তর, যা রাযীর দ্বিতীয় ব্যাখ্যা, এতে নতুন সম্বোধন শোনে। কুরতুবী 'বলা হয়েছে' বলে মতটি আনেন: এটি এখনকার খ্রিস্টানদের প্রতি মুহাম্মাদ ﷺ-এর উপর ঈমান আনার হুকুম, কারণ ইঞ্জিলেই সেই ঈমান ওয়াজিব করা আছে, আর রহিত হওয়ার কথা ভাবা যায় শুধু শাখায়, মূলে নয়। আবুস সুঊদও শুরু করেন নতুন হুকুম দিয়ে: ইঞ্জিলে যা আছে তার উপর আমল করা। এর মধ্যে আছে তাঁর রিসালাতের প্রমাণ, আর তাঁর শরীয়ত যেসব বিধান বহাল রেখেছে সেগুলো। তিনি বলেন, ইঞ্জিলের রহিত বিধান দিয়ে ফয়সালা করা মানে আল্লাহর নাযিল করা বিধানে ফয়সালা করা নয়, কারণ সেগুলোর সময় যে শেষ, ইঞ্জিল নিজেই তার সাক্ষী।"
+          },
+          {
+            "en": "How could they be told to judge by the Gospel after the Qur'an came down? Ar-Razi lists three answers and chooses none. Al-Asamm said it means the proofs in it of Muhammad's ﷺ prophethood. Or it means whatever in it the Qur'an has not abrogated. Or it forbids altering the Gospel, so that they keep it as Allah sent it down; Abu Hayyan calls that last one far-fetched. Ibn Kathir explains the command as believing in all that is in the Gospel and carrying out what it orders, the good news of Muhammad ﷺ included, and cites 5:68 and 7:157.",
+            "bn": "কুরআন নাযিলের পর তাদের ইঞ্জিল দিয়ে ফয়সালা করতে বলা যায় কীভাবে? রাযী এর তিনটি উত্তর সাজান, একটিও বেছে নেন না। আসাম্ম বলেছেন, উদ্দেশ্য হলো ইঞ্জিলে থাকা মুহাম্মাদ ﷺ-এর নবুয়তের প্রমাণ। অথবা উদ্দেশ্য সেই অংশ, যা কুরআন রহিত করেনি। অথবা এটি ইঞ্জিল বদলাতে নিষেধ করছে, যেন আল্লাহ যেমন নাযিল করেছেন তারা তেমনই রাখে। এই শেষ মতটি আবু হাইয়ানের কাছে দূরবর্তী ব্যাখ্যা। ইবন কাসীর হুকুমটিকে বোঝান ইঞ্জিলের সবকিছুতে ঈমান আনা ও তাতে দেওয়া আদেশ পালন করা হিসেবে, মুহাম্মাদ ﷺ-এর সুসংবাদসহ, আর সঙ্গে আনেন ৫:৬৮ ও ৭:১৫৭।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Much Law It Held",
+          "bn": "ইঞ্জিলে বিধান কতটুকু"
+        },
+        "p": [
+          {
+            "en": "Judging needs rulings, so how much law did the Gospel hold? Az-Zamakhshari reports a view that 'Isa (AS) was bound by the Torah's rulings, because the Gospel is counsel and warning and its rulings are few. The plain sense of this verse goes against that, he answers, and so does 5:48, though he allows that someone could read it as judging by what the Gospel says about acting on the Torah. Abu Hayyan too thinks its rulings few, but where they differed from the Torah's, he says, its people were told to act on them, and he cites 3:50.",
+            "bn": "ফয়সালা করতে বিধান লাগে। ইঞ্জিলে তাহলে বিধান ছিল কতটুকু? যামাখশারী একটি মত জানান: ঈসা (আঃ) তাওরাতের বিধান মানতে বাধ্য ছিলেন, কারণ ইঞ্জিল মূলত উপদেশ ও সতর্কবাণী, তাতে বিধান কম। তাঁর জবাব, এ আয়াতের সোজা অর্থ এ মতের বিপক্ষে যায়, ৫:৪৮ আয়াতও তাই। তবে তিনি মানেন, কেউ এভাবেও পড়তে পারে: তাওরাত মানা নিয়ে ইঞ্জিলে যা বলা আছে, তা দিয়ে ফয়সালা করা। আবু হাইয়ানও মনে করেন, এর বিধান কম। তবে তিনি বলেন, যেখানে তা তাওরাত থেকে আলাদা, সেখানে এর অনুসারীদের সেগুলোই মানতে বলা হয়েছিল, আর তিনি ৩:৫০ আয়াত আনেন।"
+          },
+          {
+            "en": "Al-Alusi holds that the verse shows law in the Gospel. He records ash-Shahrastani's contrary view, that it holds parables and counsel and leaves laws to the Torah. His own witness is a hadith. In Sahih al-Bukhari (7467), 'Abdullah ibn 'Umar (RA) hears the Prophet ﷺ compare the times of the communities to the parts of one day. In gist, the people of the Torah were given it and acted on it until midday, then the people of the Gospel were given theirs and acted on it until 'Asr, and each received a wage. The reflection on 3:73 gives another wording. The link to this verse is al-Alusi's, not the hadith's.",
+            "bn": "আলূসী মনে করেন, আয়াতটি দেখায় ইঞ্জিলে বিধান ছিল। তবে শাহরাস্তানীর উল্টো মতও তিনি জানান, যাঁর মতে ইঞ্জিলে আছে উপমা ও উপদেশ, আর বিধানের জন্য ফিরতে হয় তাওরাতে। নিজের মতের সাক্ষী হিসেবে আলূসী একটি হাদীস আনেন। সহীহ বুখারীতে (৭৪৬৭) আবদুল্লাহ ইবন উমর (রাঃ) নবী ﷺ-কে উম্মতগুলোর সময়কে একটি দিনের নানা অংশের সঙ্গে তুলনা করতে শোনেন। মূল কথাটা এই: তাওরাতের অনুসারীরা তাওরাত পেয়ে দুপুর পর্যন্ত তার উপর আমল করল, তারপর ইঞ্জিলের অনুসারীরা ইঞ্জিল পেয়ে আসর পর্যন্ত আমল করল, আর প্রত্যেকে মজুরি পেল। আরেকটি বর্ণনা আছে ৩:৭৩ আয়াতের আলোচনায়। এ আয়াতের সঙ্গে সম্পর্কটা আলূসীর টানা, হাদীসের নিজের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stepping Outside the Order",
+          "bn": "হুকুমের সীমা পেরিয়ে"
+        },
+        "p": [
+          {
+            "en": "Wa-man lam yahkum bima anzala Allahu fa-ula'ika humu al-fasiqun: whoever does not judge by what Allah sent down, those are the fasiqun. Al-Baghawi: those who go out from the command of Allah. At-Tabari: those who go out from Allah's command and oppose what He ordered and forbade them in His Book. Ibn Kathir: those who leave obedience to their Lord, lean toward falsehood and abandon the truth. The reflection on 2:27 tells how the Arabs used the word.",
+            "bn": "ওয়া মাল্লাম ইয়াহকুম বিমা আনযালাল্লাহু ফাউলাইকা হুমুল ফাসিকূন: আল্লাহ যা নাযিল করেছেন তা দিয়ে যারা ফয়সালা করে না, তারাই ফাসিক। বাগাভী: যারা আল্লাহর হুকুম থেকে বেরিয়ে যায়। তাবারী: যারা আল্লাহর হুকুম থেকে বেরিয়ে যায় আর তাঁর কিতাবের আদেশ-নিষেধের বিরোধিতা করে। ইবন কাসীর: যারা রবের আনুগত্য ছেড়ে দেয়, বাতিলের দিকে ঝোঁকে আর হক ত্যাগ করে। আরবরা শব্দটি কীভাবে ব্যবহার করত, তা আছে ২:২৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn Zayd, whom at-Tabari quotes, took the word another way: here the fasiqun are the liars. Everything called fasiq in the Qur'an, he said, is a liar, except in a few places, and he recited 49:6, where a fasiq brings news. Ibn 'Ashur takes the fasiqun as disbelievers, as in the first of these verses, and then allows another sense: leaving the rulings of their own law, whether they denied it or believed in it and still went against it.",
+            "bn": "তাবারী ইবন যায়দের কথা আনেন, যিনি শব্দটিকে অন্যভাবে নিয়েছেন: এখানে ফাসিক মানে মিথ্যাবাদী। তিনি বলতেন, কুরআনে অল্প কয়েক জায়গা বাদে যাকেই ফাসিক বলা হয়েছে, সে মিথ্যাবাদী। প্রমাণে তিনি পড়েন ৪৯:৬, যেখানে এক ফাসিক খবর নিয়ে আসে। ইবন আশূর ফাসিক বলতে বোঝেন কাফির, এই ধারার প্রথম আয়াতে যেমন। তারপর তিনি আরেক অর্থের সুযোগ রাখেন: নিজেদের শরীয়তের বিধান ছেড়ে যাওয়া, তা অস্বীকার করেই হোক, কিংবা বিশ্বাস রেখেও উল্টো কাজ করে হোক।"
+          },
+          {
+            "en": "Why this word here? Abu Hayyan answers from the verse itself. It opened with a command, let them judge, and fisq is going out from a command. He compares 18:50, where Iblis went out from the command of his Lord, fa-fasaqa 'an amri rabbih. A remark of our own: his answer leans on the command reading. On the purpose reading the word still fits, because a person can also walk away from the very thing a gift was given for.",
+            "bn": "এখানে ঠিক এ শব্দটিই কেন? আবু হাইয়ান উত্তর দেন আয়াত থেকেই। আয়াত শুরু হয়েছে হুকুম দিয়ে: তারা যেন ফয়সালা করে। আর ফিসক মানে হুকুম থেকে বেরিয়ে যাওয়া। তুলনা হিসেবে তিনি আনেন ১৮:৫০, যেখানে ইবলীস তার রবের হুকুম থেকে বেরিয়ে গিয়েছিল, ফাফাসাকা আন আমরি রব্বিহ। আমাদের নিজেদের একটি কথা: তাঁর উত্তর হুকুমের পাঠের উপর দাঁড়ানো। উদ্দেশ্যের পাঠেও শব্দটি মানায়, কারণ উপহার যে জন্য দেওয়া, মানুষ তা থেকেও সরে যেতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Endings Side by Side",
+          "bn": "পাশাপাশি তিনটি সমাপ্তি"
+        },
+        "p": [
+          {
+            "en": "This sentence has now come three times: 5:44 ended it with the disbelievers and 5:45 with the wrongdoers. Who is meant each time is disputed. The reflection on 5:44 sets out those views, and the report in Sahih Muslim (1700) that carries all three sentences. On our verse, Ibn Kathir says it came down about the Christians, as the context shows. Ar-Razi relays al-Qaffal, who took the three words as descriptions of one and the same person. Ibn 'Atiyya calls the repetition emphasis and lets all three reach whoever does this: a disbeliever in the fullest sense, a believer in the sense of disobedience. None is chosen here.",
+            "bn": "বাক্যটি এ নিয়ে তিনবার এল। ৫:৪৪ আয়াতে এর শেষে ছিল কাফির, ৫:৪৫ আয়াতে জালিম। প্রতিবার কাদের বোঝানো হয়েছে, তা নিয়ে মতভেদ আছে। সেসব মত আছে ৫:৪৪ আয়াতের আলোচনায়, সহীহ মুসলিমের (১৭০০) যে বর্ণনায় তিনটি বাক্যই এসেছে সেটিও। আমাদের আয়াতটি নিয়ে ইবন কাসীর বলেন, এটি খ্রিস্টানদের ব্যাপারে নাযিল, আগে-পরের কথা থেকেই তা বোঝা যায়। রাযী কাফফালের মত আনেন, যিনি তিনটি শব্দকে একই ব্যক্তির বর্ণনা হিসেবে নিয়েছেন। ইবন আতিয়্যা এই পুনরাবৃত্তিকে বলেন জোর দেওয়া। তাঁর মতে যে-ই এমন করে, তিনটি শব্দই তার বেলায় খাটে: কাফিরের বেলায় পূর্ণ অর্থে, মুমিনের বেলায় নাফরমানির অর্থে। এখানে এসব মতের কোনোটি বেছে নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Charge Against a Neighbour",
+          "bn": "প্রতিবেশীর বিরুদ্ধে অভিযোগ নয়"
+        },
+        "p": [
+          {
+            "en": "Again, this needs saying plainly. The verse describes a people who were given a Book, told to live by it, and warned about turning from it. It licenses nothing against any Christian, or against any living person or community: no insult, no suspicion, no harm. It is not a verdict on any ruler, court or state today, and none of its three words is ours to pin on someone. Two verses we add ourselves: 5:66 speaks of a moderate community among the People of the Book, and 60:8 does not forbid kindness and justice toward those who have neither fought the believers over religion nor driven them from their homes.",
+            "bn": "কথাটা আবার সোজাসুজি বলা দরকার। আয়াতটি এমন এক সম্প্রদায়ের কথা বলে, যাদের কিতাব দেওয়া হয়েছিল, তা মেনে চলতে বলা হয়েছিল, আর মুখ ফিরিয়ে নেওয়ার ব্যাপারে সাবধান করা হয়েছিল। কোনো খ্রিস্টান, কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না: অপমান নয়, সন্দেহ নয়, ক্ষতি নয়। আজকের কোনো শাসক, আদালত বা রাষ্ট্রের উপর এটি রায় নয়। তিনটি শব্দের কোনোটিই কারও গায়ে সেঁটে দেওয়ার জন্য আমাদের হাতে দেওয়া হয়নি। দুটি আয়াত আমরা নিজেরা যোগ করছি: ৫:৬৬ কিতাবীদের মধ্যে এক মধ্যপন্থী দলের কথা বলে, আর ৬০:৮ তাদের প্রতি সদয় ও ন্যায়বান হতে নিষেধ করে না, যারা দ্বীনের কারণে মুমিনদের সঙ্গে লড়েনি, তাদের ঘরছাড়াও করেনি।"
+          },
+          {
+            "en": "We hear courtesy in the verse too. It speaks of what Allah sent down in the Gospel, in which, 5:46 has just said, there was guidance and light. A Muslim believes that Allah gave 'Isa (AS) this Book, so he speaks of it with respect. Where he differs with a Christian friend he can say so honestly and kindly, and leave the judgement to Allah, as 5:48 leaves it.",
+            "bn": "আয়াতটিতে আমরা সৌজন্যও শুনি। আল্লাহ ইঞ্জিলে যা নাযিল করেছেন, আয়াতটি তার কথাই বলে। ৫:৪৬ একটু আগে জানিয়েছে, তাতে ছিল হিদায়াত ও নূর। মুসলিম বিশ্বাস করে, এ কিতাব আল্লাহই ঈসা (আঃ)-কে দিয়েছেন, তাই এর কথা সে সম্মান নিয়ে বলে। খ্রিস্টান বন্ধুর সঙ্গে যেখানে তার অমিল, সেখানে সে সৎভাবে ও নরম ভাষায় তা বলতে পারে। আর বিচারটা ছেড়ে দিতে পারে আল্লাহর হাতে, যেমন ৫:৪৮ ছেড়ে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Letting My Own Book Decide",
+          "bn": "আমার কিতাবই ঠিক করুক"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's reason does not stop at the Gospel, since he says it of every Book Allah sent: it came to be acted on. So the verse reaches us who hold the Qur'an. Few of us sit in a court, but all of us judge, and this application is ours. A parent settles a quarrel between two children. A manager decides whose fault it was. A family divides what someone left behind. In each of these something decides: anger, habit, what people will say, or what Allah sent down.",
+            "bn": "তাবারীর কারণটি ইঞ্জিলে এসে থামে না, কারণ কথাটি তিনি বলেছেন আল্লাহর পাঠানো প্রতিটি কিতাব নিয়ে: তা এসেছে আমলের জন্য। তাই আমরা যারা কুরআন হাতে নিয়ে আছি, আয়াতটি আমাদের কাছেও পৌঁছায়। আদালতে আমরা কজনই বা বসি, কিন্তু ফয়সালা করি সবাই। এই প্রয়োগটুকু আমাদের নিজেদের। মা-বাবা দুই সন্তানের ঝগড়া মেটান। অফিসের কর্তা ঠিক করেন দোষটা কার। পরিবার কারও রেখে যাওয়া সম্পদ ভাগ করে। এর প্রতিটিতে কিছু একটা রায় দেয়: রাগ, অভ্যাস, লোকে কী বলবে সেই ভয়, নাকি আল্লাহ যা নাযিল করেছেন তা।"
+          },
+          {
+            "en": "Try it with one decision this week. Before settling it, ask what Allah has said about it, and if you do not know, ask someone who does. Then do what you find, even where it goes against you. If you notice that you have been outside the command for some time, the way back is open: 5:39 says that whoever repents after his wrong and puts things right, Allah turns toward him. A hard ending like this one is there so that I come back in, not so that I count who is outside.",
+            "bn": "এ সপ্তাহে একটা সিদ্ধান্ত দিয়ে শুরু করুন। চূড়ান্ত করার আগে দেখুন, এ ব্যাপারে আল্লাহ কী বলেছেন। না জানলে যিনি জানেন তাঁকে জিজ্ঞেস করুন। তারপর যা পেলেন তা-ই করুন, নিজের বিপক্ষে গেলেও। যদি টের পান, অনেক দিন ধরে হুকুমের বাইরে আছেন, ফেরার পথ কিন্তু খোলা। ৫:৩৯ বলে, অন্যায়ের পর যে তওবা করে আর নিজেকে শুধরে নেয়, আল্লাহ তার দিকে ফেরেন। এমন কঠিন সমাপ্তি এসেছে আমাকে ভেতরে ফেরাতে, কে বাইরে আছে তা গোনাতে নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "5:48": {
     "sections": [
       {
