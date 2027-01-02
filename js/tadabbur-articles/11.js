@@ -1539,6 +1539,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nothing Was Brought Back",
+          "bn": "ডাকের পরে নীরবতা"
+        },
+        "p": [
+          {
+            "en": "Fa-illam yastajibu lakum: and if they do not answer you. The sixteen Arabic words of this verse lean on the verse before it, where surahs like the Qur'an were asked for and any helper besides Allah could be called. That challenge has its own reflection, on 11:13. Here the asking is over. The sentence holds a condition, a command to know, what is to be known, and a question at the close.",
+            "bn": "ফা ইল্লাম ইয়াসতাজীবূ লাকুম: আর তারা যদি তোমাদের ডাকে সাড়া না দেয়। ষোলোটি আরবি শব্দের এ আয়াত দাঁড়িয়ে আছে ঠিক আগের আয়াতের উপর। সেখানে কুরআনের মতো সূরা চাওয়া হয়েছিল, আল্লাহ ছাড়া যাকে পারা যায় ডেকে নেওয়ার সুযোগও ছিল। সে চ্যালেঞ্জের আলোচনা আছে ১১:১৩ আয়াতের পাতায়। এখানে চাওয়ার পালা শেষ। বাক্যে আছে শর্ত, তারপর জেনে নেওয়ার হুকুম, তারপর কী জানতে হবে সে কথা, আর শেষে প্রশ্ন।"
+          },
+          {
+            "en": "What answer was awaited? Al-Qurtubi says: an answer in matching the Qur'an. It was not within their reach, and so the proof stood against them, for they were people of eloquent tongues. Ar-Razi asks the same question openly and gives the same reply. He also mentions some who took it as not answering the call to faith as a whole, and he calls that view far-fetched.",
+            "bn": "কোন সাড়ার অপেক্ষা ছিল? কুরতুবী বলেন, কুরআনের সমকক্ষ কিছু আনার ব্যাপারে সাড়া। সে কাজ তাদের সাধ্যে কুলায়নি, তাই তাদের বিরুদ্ধে প্রমাণ দাঁড়িয়ে গেল, কেননা তারা ছিল ভাষায় দক্ষ, বাকপটু মানুষ। রাযীও খোলাখুলি একই প্রশ্ন তোলেন, জবাবও দেন একই। কেউ কেউ যে এর অর্থ করেছেন গোটা ঈমানের ডাকেই সাড়া না দেওয়া, সে কথাও তিনি জানান, আর মতটিকে দূরবর্তী বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Being Told to Know",
+          "bn": "জেনে নিতে বলা হচ্ছে কাকে"
+        },
+        "p": [
+          {
+            "en": "The word you is plural here, lakum, and so is the command, fa-'lamu, then know. The commentators do not agree on whom it addresses. At-Tabari explains that the Prophet ﷺ is told to say this to the idolaters: if those you call upon besides Allah do not answer you, and neither you nor they are able to bring it, then know and be certain. On this reading you are the challenged, and they are the helpers they called. Al-Qurtubi passes this view on too, without a name. Ibn 'Ashur follows it, and says the helpers' own inability made the callers lose hope of bringing ten surahs.",
+            "bn": "এখানে লাকুম, অর্থাৎ 'তোমাদের', বহুবচন। ফা'লামূ, 'তবে জেনে রাখো', এই হুকুমও বহুবচন। কথাটা কাদের বলা হচ্ছে, তা নিয়ে তাফসীরকারেরা একমত নন। তাবারীর ব্যাখ্যায় নবী ﷺ-কে বলা হচ্ছে মুশরিকদের এ কথা জানিয়ে দিতে: আল্লাহ ছাড়া যাদের তোমরা ডাকো তারা যদি তোমাদের সাড়া না দেয়, আর তোমরা বা তারা কেউই এমন কিছু আনতে না পারো, তবে জেনে রাখো, নিশ্চিত হও। এ পাঠে 'তোমরা' হলো যাদের চ্যালেঞ্জ করা হয়েছে, আর 'তারা' হলো তাদের ডাকা সাহায্যকারী। কুরতুবীও কারও নাম না নিয়ে মতটি উদ্ধৃত করেন। ইবন আশূরও এ পাঠ ধরেন। তিনি বলেন, সাহায্যকারীরাও যখন পারল না, যারা ডেকেছিল তারা দশটি সূরা আনার আশা হারাল।"
+          },
+          {
+            "en": "Others hear it spoken to the believers. Al-Baghawi opens with the words, O companions of Muhammad ﷺ, before he reports other views. But why tell believers to know what they know already? Ibn 'Atiyya, who sets out both readings, answers on behalf of those who hold it: it means, remain upon your knowledge. Az-Zamakhshari words this reading as holding firm to the knowledge you have and growing in certainty. Al-Qurtubi also relates a wider view, from Mujahid: the address is to all, so let all of them know.",
+            "bn": "অন্যেরা শোনেন মুমিনদের উদ্দেশে বলা কথা। বাগাভী শুরুই করেন এভাবে: হে মুহাম্মাদ ﷺ-এর সাহাবীগণ। তারপর অন্য মতও জানান। কিন্তু মুমিনেরা যা আগে থেকেই জানেন, তা আবার জানতে বলা কেন? ইবন আতিয়্যা দুই পাঠই তুলে ধরেন, আর এ পাঠের পক্ষে জবাব দেন: এর মানে, তোমরা তোমাদের জ্ঞানে অবিচল থাকো। এ পাঠের অর্থ যামাখশারীর ভাষায়, যা জানো তাতে দৃঢ় থাকো, ইয়াকীনে আরও বাড়ো। কুরতুবী মুজাহিদ থেকে আরও প্রশস্ত একটি মতও জানান: কথাটা সবাইকে বলা, তাই সবাই জেনে নিক।"
+          },
+          {
+            "en": "A further view divides the sentence: you is the Prophet ﷺ and the believers, while the command to know is for the idolaters. Al-Qurtubi transmits it. The Muyassar comes near it: the Messenger ﷺ and the believers receive no answer, but its closing question speaks to people against whom the proof stands. At-Tabari mentions a form of it with the Prophet ﷺ alone in the first half, and says it is remote from what is understood. Tantawi judges both main readings sound in meaning and prefers the address to the idolaters, since the verses before concern them. We set the readings side by side and do not decide between them.",
+            "bn": "আরেকটি মত বাক্যটাকে ভাগ করে নেয়: 'তোমাদের' বলতে নবী ﷺ ও মুমিনেরা, আর জেনে নেওয়ার হুকুম মুশরিকদের জন্য। কুরতুবী মতটি উদ্ধৃত করেন। মুয়াসসারের কথাও এর কাছাকাছি: সাড়া পাননি রাসূল ﷺ ও মুমিনেরা, কিন্তু শেষের প্রশ্নটি তাদের, যাদের বিরুদ্ধে প্রমাণ দাঁড়িয়ে গেছে। তাবারী এর এমন রূপের কথা বলেন, যেখানে প্রথম অংশে শুধু নবী ﷺ-কে বোঝানো হয়েছে, আর বলেন, কথাটি থেকে যা বোঝা যায়, তা থেকে এ ব্যাখ্যা দূরের। তানতাবীর মতে প্রধান দুই পাঠই অর্থের দিক থেকে ঠিক, তবে তিনি মুশরিকদের উদ্দেশে বলা হয়েছে, এ মতটি বেছে নেন, কারণ আগের আয়াতগুলো তাদের নিয়ে। আমরা মতগুলো পাশাপাশি রাখলাম, কোনোটিকে চূড়ান্ত বলছি না।"
+          },
+          {
+            "en": "11:13 began with qul, say, a command to one person. Why does this verse say lakum, to you all? Ibn al-Jawzi raises the question for those who hear the Prophet ﷺ addressed, and gives two answers. In one, which he calls the commentators' view, he alone is addressed both times, and the plural honours him. In the other, from Ibn al-Anbari, the plural covers him and his Companions. At-Tabari adds a habit of the Arabs: they sometimes address a leader in the plural, since speaking to him is speaking to those who follow him. In 28:50, where the words are almost the same, the you is singular.",
+            "bn": "১১:১৩ শুরু হয়েছিল কুল দিয়ে, 'বলুন', একজনের প্রতি হুকুম। তাহলে এ আয়াতে লাকুম, বহুবচন, কেন? যাঁরা মনে করেন কথাটা নবী ﷺ-কে বলা, তাঁদের দিক থেকে ইবনুল জাওযী প্রশ্নটি তোলেন, আর দুটি জবাব দেন। একটিকে তিনি বলেন তাফসীরকারদের মত: দুই জায়গাতেই শুধু নবী ﷺ-কে সম্বোধন করা হয়েছে, বহুবচন এসেছে তাঁর সম্মানে। অন্যটি ইবনুল আম্বারীর: বহুবচনে তাঁর সঙ্গে তাঁর সাহাবীরাও আছেন। তাবারী আরবদের রীতির কথাও বলেন: নেতাকে তারা কখনো বহুবচনে সম্বোধন করে, কারণ তাঁকে বলা মানে তাঁর অনুসারীদেরও বলা। ২৮:৫০ আয়াতে কথা প্রায় একই, সেখানে সম্বোধন একবচনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bi-'Ilmi Llah in Several Hands",
+          "bn": "বি ইলমিল্লাহ, নানা জনের ব্যাখ্যায়"
+        },
+        "p": [
+          {
+            "en": "Annama unzila bi-'ilmi llah: that it was sent down with Allah's knowledge. At-Tabari explains: with Allah's knowledge and His permission, and Muhammad ﷺ did not invent it. Ibn 'Atiyya leaves two possibilities open. It may mean by His permission and with knowledge on His part, or that it came down with what Allah knows of the unseen, so that knowledge stands for the things known.",
+            "bn": "আন্নামা উনযিলা বি ইলমিল্লাহ: এটি নাযিল হয়েছে আল্লাহর জ্ঞান সহকারে। তাবারী বলেন, আল্লাহর জ্ঞান ও তাঁর অনুমতিতে, মুহাম্মাদ ﷺ এটা বানাননি। ইবন আতিয়্যা দুটি সম্ভাবনা খোলা রাখেন। এক অর্থে, এটি নেমেছে তাঁর অনুমতিতে, আর তিনি তা জেনেই নাযিল করেছেন। অন্য অর্থে, গায়েবের যা আল্লাহ জানেন তা নিয়ে এটি নেমেছে, অর্থাৎ 'জ্ঞান' বলতে এখানে জানা বিষয়গুলো।"
+          },
+          {
+            "en": "Several commentators look inside the Book. Al-Baghawi reports, as something said, that He sent it down with His knowledge in it. Ibn Kathir says this speech comes from Allah and contains His knowledge, His commands and His prohibitions. Az-Zamakhshari describes it as coming with what none but Allah knows: an arrangement creation cannot match, and news of hidden things they had no way to reach. Ibn 'Ashur speaks of the effect of that knowledge: the Qur'an was given this arrangement by Allah's power, which runs according to what He knows.",
+            "bn": "কয়েকজন তাফসীরকার তাকান কিতাবের ভেতরে। বাগাভী 'বলা হয়' বলে জানান, তিনি এটি নাযিল করেছেন, আর এতে আছে তাঁর জ্ঞান। ইবন কাসীর বলেন, এ কালাম আল্লাহর কাছ থেকে নাযিল, এতে আছে তাঁর জ্ঞান, তাঁর আদেশ আর তাঁর নিষেধ। যামাখশারীর বর্ণনায় এটি এসেছে এমন কিছু নিয়ে, যা আল্লাহ ছাড়া কেউ জানে না: এমন গাঁথুনি যার সমকক্ষ সৃষ্টি আনতে পারে না, আর এমন গায়েবের খবর যেখানে পৌঁছার পথ তাদের ছিল না। ইবন আশূর বলেন সেই জ্ঞানের প্রভাবের কথা: কুরআন এই গাঁথুনি পেয়েছে আল্লাহর কুদরতে, যে কুদরত চলে তিনি যা জানেন সে অনুসারে।"
+          },
+          {
+            "en": "Ar-Razi takes the phrase as an allusion to where the Qur'an comes from, and offers a comparison from a courtroom: a judge says, this ruling was issued with my knowledge, and means that it came from him. A similar phrase in 4:166 is also explained through the one who received the Book, and the reflection there follows that. Each gloss here belongs to the one who gave it, and we prefer none of them.",
+            "bn": "রাযী কথাটিকে নেন কুরআনের উৎসের দিকে ইশারা হিসেবে, আর তুলনা দেন বিচারকের কথা দিয়ে। বিচারক বলেন, এ রায় আমার জ্ঞাতসারে হয়েছে, মানে রায়টি তাঁর কাছ থেকেই এসেছে। ৪:১৬৬ আয়াতে প্রায় একই কথা আছে। সেখানে কিতাব যিনি পেয়েছেন তাঁর দিক থেকেও ব্যাখ্যা এসেছে, আর তার আলোচনা আছে ওই আয়াতের পাতায়। এখানকার প্রতিটি ব্যাখ্যা যাঁর, তাঁর নামেই থাকল। আমরা কোনোটিকে অগ্রাধিকার দিচ্ছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why His Oneness Follows",
+          "bn": "এরপরই কেন তাওহীদের কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-an la ilaha illa huwa: and that there is no god but He. What does this have to do with surahs that nobody brought? Ar-Razi asks exactly that and offers several answers. First, the idolaters were told to seek help from their idols, and when even then they could not do it, it was clear that the idols could neither benefit nor harm. Ibn 'Ashur reasons in much the same way.",
+            "bn": "ওয়া আন লা ইলাহা ইল্লা হুওয়া: আর তিনি ছাড়া কোনো ইলাহ নেই। যে সূরা কেউ আনতে পারেনি, তার সঙ্গে এ কথার সম্পর্ক কী? রাযী ঠিক এই প্রশ্নই তোলেন, আর কয়েকটি জবাব দেন। প্রথমে বলেন, মুশরিকদের বলা হয়েছিল মূর্তিদের কাছে সাহায্য চাইতে। তাতেও যখন তারা পারল না, তখন পরিষ্কার হলো যে মূর্তি কোনো উপকারও করতে পারে না, ক্ষতিও না। ইবন আশূরের যুক্তিও প্রায় একই।"
+          },
+          {
+            "en": "Ar-Razi's next answer goes through the Messenger ﷺ. Once the Qur'an is shown to be true, he who brought it is shown to be truthful, and he had been telling them all along that there is no god but Allah. A further answer hears a warning in the clause, like the warning that follows the challenge in 2:24. Al-Biqa'i argues from the speech itself: if there were another god beside Him, that god would have matched Him by bringing speech like His.",
+            "bn": "রাযীর পরের জবাব আসে রাসূল ﷺ-এর দিক থেকে। কুরআন সত্য প্রমাণিত হলে যিনি তা এনেছেন তিনিও সত্যবাদী প্রমাণিত হন। আর তিনি তো শুরু থেকেই তাদের বলে আসছিলেন, আল্লাহ ছাড়া কোনো ইলাহ নেই। আরেক জবাবে এ বাক্যে সতর্কবাণীর সুর আছে, যেমন ২:২৪ আয়াতে চ্যালেঞ্জের পর সতর্কবাণী এসেছে। বিকাঈ যুক্তি দেন কালামের দিক থেকেই: তাঁর সঙ্গে আর কোনো ইলাহ থাকলে সে তাঁর কালামের মতো কালাম এনে তাঁর সমকক্ষ হতো।"
+          },
+          {
+            "en": "As for what the clause asks of the one who hears it, at-Tabari spells it out. No one deserves to be worshipped by creation except Allah, to whom the creation and the command belong; so cast off the rivals and the gods, and single Him out in worship. As-Sa'di says it more briefly: He alone is the One entitled to godhood and worship. On our reading, this keeps the verse from being only about a book and an argument.",
+            "bn": "এ বাক্য শ্রোতার কাছে কী চায়, তাবারী তা খুলে বলেন। সৃষ্টির ইবাদত পাওয়ার যোগ্য আল্লাহ ছাড়া কেউ নেই, সৃষ্টিও তাঁর, হুকুমও তাঁর। তাই তাঁর সমকক্ষ বানানো সবকিছু আর সব উপাস্য ছেড়ে দাও, ইবাদত করো শুধু তাঁরই। সা'দী বলেন আরও অল্প কথায়: ইলাহ হওয়ার ও ইবাদত পাওয়ার হকদার একমাত্র তিনিই। আমরা যেভাবে পড়ি, এ বাক্যের কারণেই আয়াতটি শুধু কিতাব আর যুক্তির আলোচনায় আটকে থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "More Than a Strong Guess",
+          "bn": "জোরালো ধারণার চেয়েও বেশি"
+        },
+        "p": [
+          {
+            "en": "How strong is the word know? Tantawi explains it here as firm conviction that reaches the furthest degree of certainty. Ibn 'Ashur calls it certain belief, and at-Tabari puts two verbs side by side: know, and be certain. As-Sa'di draws a principle from the wording. Among the things in which knowledge is asked for, he says, and where a strong supposition is not enough, are the knowledge of the Qur'an and the knowledge of Allah's oneness, because this verse says of both: then know.",
+            "bn": "'জেনে রাখো' কথাটার জোর কতটুকু? তানতাবীর ব্যাখ্যায় এখানে এর মানে এমন দৃঢ় বিশ্বাস, যা ইয়াকীনের শেষ সীমায় পৌঁছায়। ইবন আশূর একে বলেন সুনিশ্চিত বিশ্বাস, আর তাবারী পাশাপাশি দুটি ক্রিয়া রাখেন: জেনে রাখো, নিশ্চিত হও। সা'দী এ শব্দ থেকে মূলনীতি বের করেন। তিনি বলেন, যেসব বিষয়ে জ্ঞান চাওয়া হয়, জোরালো ধারণা যথেষ্ট হয় না, তার মধ্যে আছে কুরআন সম্পর্কে জ্ঞান আর তাওহীদের জ্ঞান। কারণ দুটোর বেলাতেই এ আয়াত বলেছে: জেনে রাখো।"
+          },
+          {
+            "en": "A reader who is not there yet may find this hard to hear. What follows is our own reflection. The verse does not demand certainty out of nothing. The command to know comes after a test has been offered and left open, so the knowing has a road that leads to it. An honest question can be a place on that road. It is not the same as denial, and nobody should treat whoever asks it as a denier. How the Qur'an speaks to a person in doubt is followed in the reflection on 2:23 and 2:24.",
+            "bn": "যে পাঠক এখনো সেখানে পৌঁছাননি, কথাটা তাঁর কাছে কঠিন লাগতে পারে। এরপরের কথাগুলো আমাদের নিজস্ব ভাবনা। এ আয়াত শূন্য থেকে ইয়াকীন দাবি করে না। আগে যাচাইয়ের সুযোগ দেওয়া হয়েছে, সে সুযোগ খোলাও রাখা হয়েছে, তারপর এসেছে জেনে নেওয়ার হুকুম। তাই জানার দিকে যাওয়ার পথ আছে। সৎ প্রশ্ন হতে পারে সেই পথেরই কোনো জায়গা। প্রশ্ন আর অস্বীকার এক নয়, আর যে প্রশ্ন করে তাকে অস্বীকারকারী ভাবা কারও উচিত নয়। সংশয়ে থাকা মানুষের সঙ্গে কুরআন কীভাবে কথা বলে, তার আলোচনা আছে ২:২৩ ও ২:২৪ আয়াতের পাতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question That Opens a Door",
+          "bn": "প্রশ্নের ভেতরে আমন্ত্রণ"
+        },
+        "p": [
+          {
+            "en": "Fa-hal antum muslimun: so will you submit? Al-Baghawi says the wording is a question and the meaning a command, submit; al-Qurtubi says the same. Ibn 'Atiyya calls it a question that seeks acknowledgement. Tantawi and Ibn 'Ashur hear encouragement to act and not put it off, and Ibn 'Ashur compares the question in 5:91, so will you desist?",
+            "bn": "ফাহাল আনতুম মুসলিমূন: তবে কি তোমরা আত্মসমর্পণ করবে? বাগাভী বলেন, শব্দে এটি প্রশ্ন, অর্থে হুকুম: আত্মসমর্পণ করো। কুরতুবীও তা-ই বলেন। ইবন আতিয়্যা একে বলেন এমন প্রশ্ন, যা স্বীকৃতি আদায় করতে চায়। তানতাবী ও ইবন আশূর এতে শোনেন কাজটা করার, দেরি না করার উৎসাহ। ইবন আশূর তুলনা দেন ৫:৯১ আয়াতের প্রশ্নের সঙ্গে: তবে কি তোমরা বিরত হবে?"
+          },
+          {
+            "en": "To whom is it put? At-Tabari's own paraphrase keeps it with the challenged: will you yield to Allah in obedience and worship Him alone, now that the proof stands against you? He then reports from Mujahid that it is for the Companions of Muhammad ﷺ. Ibn al-Jawzi gives that view and another, through Abu Salih from Ibn 'Abbas (RA): it is for the people of Makkah, and their submitting means making their worship purely for Allah. Ar-Razi shows what each reading does to the meaning. If believers are asked, they are being encouraged towards greater sincerity; if disbelievers, towards Islam itself.",
+            "bn": "প্রশ্নটা কাকে করা? তাবারীর নিজের ব্যাখ্যায়, যাদের চ্যালেঞ্জ করা হয়েছে তাদেরই: তোমাদের বিরুদ্ধে প্রমাণ দাঁড়িয়ে যাওয়ার পর তোমরা কি আল্লাহর আনুগত্যে নত হবে, ইবাদত করবে শুধু তাঁরই? এরপর তিনি মুজাহিদ থেকে জানান, এটি মুহাম্মাদ ﷺ-এর সাহাবীদের জন্য। ইবনুল জাওযী এ মতের পাশাপাশি আরেকটি মত আনেন, আবু সালিহের সূত্রে ইবন আব্বাস (রাঃ) থেকে: প্রশ্নটি মক্কাবাসীর জন্য, আর তাদের আত্মসমর্পণের মানে ইবাদত শুধু আল্লাহর জন্য খাঁটি করা। কোন পাঠে অর্থ কেমন দাঁড়ায়, রাযী তা দেখান। মুমিনদের করা হলে তাঁদের উৎসাহ দেওয়া হচ্ছে আরও বেশি ইখলাসের দিকে। আর অবিশ্বাসীদের করা হলে উৎসাহ দেওয়া হচ্ছে খোদ ইসলামের দিকে।"
+          },
+          {
+            "en": "Ibn 'Ashur also notices the form. The verse does not use a verb, will you submit; it uses a noun, are you people who submit, and this form points to something lasting and settled. The same closing words are found in 21:108, straight after the statement that your god is one God. There too, as we read it, Allah's oneness is stated first, and then the listener is asked. Nobody is dragged to the answer.",
+            "bn": "বাক্যের গড়নটাও ইবন আশূরের চোখে পড়ে। আয়াতে ক্রিয়া দিয়ে 'আত্মসমর্পণ করবে কি' বলা হয়নি। এসেছে পরিচয়ের ভাষায়: তোমরা কি আত্মসমর্পণকারী? এ গড়ন বোঝায় স্থায়ী, থিতু হয়ে যাওয়া অবস্থা। একই শেষ কথা আছে ২১:১০৮ আয়াতে, তোমাদের ইলাহ এক ইলাহ, এ ঘোষণার ঠিক পরে। আমরা যেভাবে পড়ি, সেখানেও আগে আল্লাহর একত্বের কথা, তারপর শ্রোতাকে প্রশ্ন। জবাবের দিকে কাউকে জোর করে টেনে নেওয়া হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Anyone Who Passes It On",
+          "bn": "যিনি এ কথা পৌঁছে দেন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws from these verses some counsel for whoever calls others to Allah. The objections of objectors should not hold him back, above all when the criticism has nothing to support it and does not touch what he is calling to. His chest should not tighten; he should be at ease, going on with his work. Nor does he have to supply every proof that people choose for themselves. It is enough to establish a proof that stands unopposed. The reflection on 11:12 stays with that tightening.",
+            "bn": "যিনি মানুষকে আল্লাহর দিকে ডাকেন, এসব আয়াত থেকে সা'দী তাঁর জন্য কিছু পরামর্শ বের করেন। আপত্তিকারীদের আপত্তি যেন তাঁকে থামিয়ে না দেয়। বিশেষ করে যখন সমালোচনার কোনো ভিত্তি থাকে না, আর তিনি যেদিকে ডাকছেন তার গায়েও লাগে না। তাঁর বুক যেন সংকুচিত না হয়, তিনি যেন নিশ্চিন্ত মনে নিজের কাজ করে যান। মানুষ নিজের পছন্দমতো যত প্রমাণ চায়, সব জোগানোও তাঁর দায়িত্ব নয়। এমন প্রমাণ দাঁড় করানোই যথেষ্ট, যার বিপরীতে কিছু নেই। বুক সংকুচিত হওয়ার আলোচনা আছে ১১:১২ আয়াতের পাতায়।"
+          },
+          {
+            "en": "The people challenged in this passage are, in the commentaries, idolaters of the Prophet's ﷺ own time. The verse describes what it describes, and it licenses nothing against any living person or community. It gives nobody the right to call a neighbour stubborn because he is not convinced, or to press the closing question on him as a threat. None of the commentaries read here attaches a saying of the Prophet ﷺ to this verse, and none gives an occasion for its revelation.",
+            "bn": "এ অংশে যাদের চ্যালেঞ্জ করা হয়েছে, তাফসীরগুলোর ভাষায় তারা নবী ﷺ-এর নিজের যুগের মুশরিক। আয়াত যা বর্ণনা করে তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। প্রতিবেশীর মন সায় দেয়নি বলে তাকে জেদি বলার অধিকার কাউকে দেয় না, শেষের প্রশ্নটা হুমকি বানিয়ে তার দিকে ছুড়ে দেওয়ার অধিকারও না। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি, নাযিল হওয়ার কোনো উপলক্ষও জানায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where I Have Not Given Way",
+          "bn": "যেখানে এখনো মেনে নিইনি"
+        },
+        "p": [
+          {
+            "en": "This last part is our own reflection. Much of what we know stays knowledge. I know that the Qur'an is from Allah, and it has been closed on the shelf since Friday. I know that He alone provides, and I still shade the truth to keep a customer. The verse puts two things to know in front of the question, and the question asks whether they have gone anywhere. Most of us could answer it with one small matter: a debt we keep postponing, a prayer we let slide.",
+            "bn": "শেষের এ অংশ আমাদের নিজস্ব ভাবনা। আমরা যা জানি, তার অনেকটা শুধু জানাই থেকে যায়। জানি কুরআন আল্লাহর কাছ থেকে এসেছে, অথচ গত জুমার পর থেকে তা তাকের উপর বন্ধ পড়ে আছে। জানি রিযিক দেন একমাত্র তিনি, তবু খদ্দের ধরে রাখতে সত্যটাকে একটু ঘুরিয়ে বলি। আয়াতটি প্রশ্নের আগে দুটি কথা জেনে নিতে বলে। তারপর প্রশ্নটা জানতে চায়, সেই জানা আমাদের কোথাও নিয়ে গেল কি না। আমাদের বেশির ভাগই ছোট একটা ব্যাপার দিয়ে এর জবাব দিতে পারি: যে ঋণ শোধ করা পিছিয়েই যাচ্ছে, যে নামায ছুটে যাচ্ছে।"
+          },
+          {
+            "en": "And if your answer today is, not yet, or, I am not sure, the verse does not close on you. It ends on a question, and a question waits. If it is your own prayers to Allah that seem to meet silence, this verse is not about you: its silence belongs to people asked to match the Qur'an, or to the helpers they called. Read the passage again from 11:12, slowly, and ask Allah in your own words to show you the truth and make it easy to follow. If you are already sure, choose the matter you thought of just now and do its first part before tonight.",
+            "bn": "আর আজ যদি আপনার জবাব হয়, এখনো না, কিংবা, আমি নিশ্চিত নই, আয়াতটি আপনার মুখের উপর বন্ধ হয়ে যায় না। এর শেষে আছে প্রশ্ন, আর প্রশ্ন অপেক্ষা করে। আল্লাহর কাছে করা আপনার নিজের দোয়াতেই যদি সাড়া মিলছে না বলে মনে হয়, এ আয়াত আপনার কথা বলছে না। এখানে নীরবতা তাদের, যাদের কুরআনের সমকক্ষ কিছু আনতে বলা হয়েছিল, কিংবা যে সাহায্যকারীদের তারা ডেকেছিল। ১১:১২ থেকে অংশটুকু আবার ধীরে ধীরে পড়ুন। নিজের ভাষায় আল্লাহর কাছে চান, তিনি যেন সত্যটা দেখিয়ে দেন আর তা মেনে চলা সহজ করে দেন। আর আপনি যদি আগে থেকেই নিশ্চিত হন, এইমাত্র যে ব্যাপারটার কথা মনে এলো, আজ রাতের আগেই তার প্রথম ধাপটা সেরে ফেলুন।"
+          }
+        ]
+      }
+    ]
+  },
   "11:15": {
     "sections": [
       {

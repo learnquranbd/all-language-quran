@@ -82337,6 +82337,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Know whom you are going to, even when you cannot see where the road leads. Turn your deeds and your heart to your Lord, and trust Him to guide the next step.",
     "lessonBn": "পথ কোথায় গিয়ে ঠেকবে তা দেখা না গেলেও কার দিকে যাচ্ছেন সেটা জেনে রাখুন। আমল আর অন্তর ফিরিয়ে দিন রবের দিকে, আর ভরসা রাখুন, পরের কদম তিনিই দেখাবেন।"
+  },
+  "11:14": {
+    "reflectionEn": "The call went out for ten surahs like it. This verse looks at the moment when no answer comes, and it does not stop to celebrate. It turns to its listeners with two things to know: this Book was sent down with Allah's knowledge, and there is no god but Him. Then it asks: so will you submit? I notice that knowing comes before submitting, and that the ending is a question. If I still have honest doubts, I can bring them to the Book and keep reading. If I already believe, the question can still be put to me today, in the small matter where I know what is right and have not yet given way.",
+    "reflectionBn": "ডাক দেওয়া হয়েছিল, এর মতো দশটি সূরা আনো। কোনো সাড়া না এলে তখন কী, এ আয়াত সেই মুহূর্তের কথা বলে। এখানে জিতে যাওয়ার উল্লাস নেই। শ্রোতার দিকে ফিরে আয়াতটি দুটি কথা জেনে নিতে বলে: এই কিতাব নাযিল হয়েছে আল্লাহর জ্ঞান সহকারে, আর তিনি ছাড়া কোনো ইলাহ নেই। তারপর প্রশ্ন করে: তবে কি তোমরা আত্মসমর্পণ করবে? আমি খেয়াল করি, আগে জানার কথা এসেছে, পরে আত্মসমর্পণের, আর শেষটা হয়েছে প্রশ্ন দিয়ে। আমার মনে যদি এখনো সৎ কোনো সংশয় থাকে, তা নিয়েই আমি এই কিতাবের কাছে আসতে পারি, পড়ে যেতে পারি। আর আমি যদি আগে থেকেই ঈমান এনে থাকি, প্রশ্নটা আজও আমাকে করা যায়। হয়তো ছোট কোনো ব্যাপারে, যেখানে কোনটা ঠিক তা জানি, তবু এখনো মেনে নিইনি।",
+    "pointsEn": [
+      "What do I already know to be right, and have still not given way to?",
+      "When I have a question about the Qur'an, do I take it to the Qur'an and to people of knowledge, or do I only carry it around?",
+      "Which helper or habit do I lean on as if it could do what only Allah can do?",
+      "When my words about faith get no answer, does the silence discourage me, or can I still be at peace with what I know?",
+      "If someone asked me today, so will you submit, which part of my day would I have to change first?"
+    ],
+    "pointsBn": [
+      "কোন কথাটা ঠিক বলে আমি আগে থেকেই জানি, অথচ এখনো মেনে নিইনি?",
+      "কুরআন নিয়ে মনে প্রশ্ন এলে আমি কি তা কুরআনের কাছে আর আলেমদের কাছে নিয়ে যাই, নাকি শুধু মনে বয়ে বেড়াই?",
+      "কোন সহায় বা অভ্যাসের উপর আমি এমনভাবে ভর দিই, যেন আল্লাহ ছাড়া আর কেউ যা পারে না, তা সে পারবে?",
+      "দ্বীনের কথা বলে যখন কোনো সাড়া পাই না, সেই নীরবতা কি আমাকে দমিয়ে দেয়, নাকি যা জানি তা নিয়ে আমি তখনো শান্ত থাকতে পারি?",
+      "আজ যদি কেউ আমাকে জিজ্ঞেস করে, তবে কি আত্মসমর্পণ করবে, আমার দিনের কোন অংশটা সবার আগে বদলাতে হবে?"
+    ],
+    "lessonEn": "Let what you know about Allah and His Book reach the way you live. Bring your honest questions to the Qur'an, and where you already know what is right, give way to it today.",
+    "lessonBn": "আল্লাহ আর তাঁর কিতাব সম্পর্কে যা জানেন, তা জীবনে নেমে আসুক। সৎ প্রশ্ন থাকলে তা নিয়ে কুরআনের কাছে আসুন, আর যেখানে কোনটা ঠিক তা জানা আছে, সেখানে আজই মেনে নিন।"
   }
 };
 
