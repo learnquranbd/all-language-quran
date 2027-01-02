@@ -3459,6 +3459,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:30": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Answer From Her Arms",
+          "bn": "কোল থেকে এল জবাব"
+        },
+        "p": [
+          {
+            "en": "Qala inni 'abdu-llah, atani al-kitaba wa-ja'alani nabiyya: he said, indeed, I am the servant of Allah; He has given me the Scripture and made me a prophet. In 19:29 the crowd had asked how anyone could speak to a child in the cradle. The next word is qala, he said, and the impossible thing has happened. In the seven Arabic words that follow, 'Isa (AS) says three things about himself: whose he is, what he has been given, and what he has been made. His speech runs on to 19:33.",
+            "bn": "কালা ইন্নী আবদুল্লাহ, আতানিয়াল কিতাবা ওয়া জাআলানী নাবিয়্যা: তিনি বললেন, আমি আল্লাহর বান্দা, তিনি আমাকে কিতাব দিয়েছেন আর আমাকে নবী বানিয়েছেন। ১৯:২৯ আয়াতে জনতার প্রশ্ন ছিল, দোলনার শিশুর সঙ্গে কথা বলা যায় কীভাবে। ঠিক পরের শব্দটিই কালা, তিনি বললেন। যা হওয়ার নয়, তা হয়ে গেল। এরপরের সাতটি আরবি শব্দে ঈসা (আঃ) নিজের সম্পর্কে তিনটি কথা বলেন: তিনি কার, তাঁকে কী দেওয়া হয়েছে, আর তাঁকে কী বানানো হয়েছে। তাঁর কথা চলে ১৯:৩৩ আয়াত পর্যন্ত।"
+          },
+          {
+            "en": "For whom is he speaking? At-Tabari says that when her people took Maryam's (AS) gesture for mockery, 'Isa spoke on behalf of his mother. A report he carries from Wahb ibn Munabbih has the same picture: 'Isa answered them for her. Ad-Dahhak, also in at-Tabari, adds that the child had not spoken at all until that moment. As-Sa'di and the Muyassar keep the wonder in view: the speaker is an infant in the cradle, still being nursed, the Muyassar adds.",
+            "bn": "তিনি কথা বলছেন কার হয়ে? তাবারী বলেন, মারইয়াম (আঃ)-এর ইশারাকে লোকেরা যখন ঠাট্টা ভাবল, তখন ঈসা (আঃ) মায়ের হয়ে কথা বললেন। ওয়াহব ইবন মুনাব্বিহ থেকে তাঁর আনা এক বর্ণনাতেও একই ছবি: মায়ের পক্ষ থেকে ঈসাই ওদের জবাব দিলেন। তাবারীতেই দাহহাক যোগ করেন, ওই মুহূর্তের আগে শিশুটি একবারও কথা বলেননি। সা'দী ও মুয়াসসার বিস্ময়ের দিকটা চোখের সামনে রাখেন: যিনি বলছেন তিনি দোলনার শিশু। মুয়াসসার যোগ করে, তখনো তিনি দুধ খান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Scene as Reporters Tell It",
+          "bn": "বর্ণনাকারীদের চোখে সেই দৃশ্য"
+        },
+        "p": [
+          {
+            "en": "The verse gives the words and leaves out the staging. Reports fill it in. Nawf al-Bikali, in Ibn Kathir, says the child was nursing when they spoke against his mother; he let go of the breast, leaned on his left side and said, I am the servant of Allah. Thabit al-Bunani says he raised his index finger above his shoulder as he spoke. Al-Qurtubi has a similar picture under the words 'it was said': he turned his face to them and pointed with his right index finger.",
+            "bn": "আয়াত শুধু কথাগুলো দেয়, দৃশ্যের খুঁটিনাটি দেয় না। সেই ফাঁক ভরে কিছু বর্ণনা। ইবন কাসীরের আনা নাওফ আল-বিকালীর কথায়, ওরা যখন মাকে ওসব বলছিল, শিশু তখন দুধ খাচ্ছিলেন। তিনি দুধ ছেড়ে বাঁ কাতে ভর দিলেন আর বললেন, আমি আল্লাহর বান্দা। সাবিত আল-বুনানী বলেন, কথা বলার সময় তিনি তর্জনী কাঁধের উপরে তুলেছিলেন। কুরতুবী 'বলা হয়েছে' বলে কাছাকাছি একটা ছবি দেন: তিনি ওদের দিকে মুখ ফেরালেন, ডান হাতের তর্জনী দিয়ে ইশারা করলেন।"
+          },
+          {
+            "en": "How old was he? Al-Baghawi sets two answers side by side. Wahb says that Zakariyya (AS) came to Maryam during the argument and told the child to speak his proof if he had been commanded to, and that 'Isa (AS) spoke then, forty days old. Muqatil says no, it was the day he was born. The two answers match the two accounts of when she came back to her people, which the reflection on 19:27 follows. None of these details is traced to the Prophet ﷺ in the commentaries read here, so they stay what they are: early reports around a verse that is clear without them.",
+            "bn": "তখন তাঁর বয়স কত? বাগাভী দুটি জবাব পাশাপাশি রাখেন। ওয়াহব বলেন, বাদানুবাদের সময় যাকারিয়া (আঃ) মারইয়াম (আঃ)-এর কাছে এলেন আর শিশুকে বললেন, হুকুম হয়ে থাকলে নিজের প্রমাণ পেশ করতে। তখন ঈসা (আঃ) কথা বললেন, বয়স চল্লিশ দিন। মুকাতিল বলেন, না, সেটা ছিল তাঁর জন্মের দিন। মারইয়াম (আঃ) কবে কওমের কাছে ফিরেছিলেন, তা নিয়েও এমন দুটি মত আছে; ১৯:২৭ আয়াতের আলোচনায় তা এসেছে। এখানে দেখা তাফসীরগুলোতে এসব খুঁটিনাটির কোনোটি নবী ﷺ পর্যন্ত পৌঁছায়নি। তাই এগুলো পুরোনো বর্ণনা হিসেবেই থাকুক। আয়াত এগুলো ছাড়াই পরিষ্কার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First of All, a Servant",
+          "bn": "সবার আগে বান্দা"
+        },
+        "p": [
+          {
+            "en": "Of everything he might have said first, he said 'abdu-llah. The commentators stop at that order. Ibn Kathir: the first thing he uttered declared his Lord far above having a child and affirmed his own servanthood to Him. Al-Qurtubi: his first words acknowledged that he was Allah's servant and that Allah was his Lord, an answer to those who would later go to excess about him. Al-Baghawi: he confessed his servanthood at the very start so that he would not be taken as a god.",
+            "bn": "প্রথমে কত কিছুই তো বলা যেত। তিনি বললেন, আবদুল্লাহ। তাফসীরকারেরা এই ক্রমটার কাছেই থামেন। ইবন কাসীর: তাঁর মুখের প্রথম কথায় তিনি রবকে সন্তান থেকে পবিত্র ঘোষণা করলেন, আর নিজের জন্য মেনে নিলেন তাঁর বন্দেগি। কুরতুবী: তাঁর প্রথম কথা ছিল এই স্বীকৃতি যে তিনি আল্লাহর বান্দা আর আল্লাহ তাঁর রব; পরে যারা তাঁকে নিয়ে বাড়াবাড়ি করবে, এ তাদের জবাব। বাগাভী: কেউ যেন তাঁকে উপাস্য না বানায়, তাই শুরুতেই বান্দা হওয়ার কথা মেনে নিলেন।"
+          },
+          {
+            "en": "As-Sa'di puts it in terms of attributes. 'Isa addressed them by describing himself with servanthood, and made known that he has no quality by which he would deserve to be a god or a son of God. The word comes from the very person it concerns. The Qur'an returns to it elsewhere: 4:172 says the Messiah would never disdain to be a servant of Allah, and 19:93 says everyone in the heavens and the earth comes to the Most Merciful as a servant. Both have reflections of their own.",
+            "bn": "সা'দী কথাটা বলেন গুণের দিক থেকে। ঈসা (আঃ) নিজের পরিচয় দিলেন বান্দা বলে, আর জানিয়ে দিলেন, তাঁর মধ্যে এমন কোনো গুণ নেই যার জোরে তিনি উপাস্য বা আল্লাহর পুত্র হওয়ার যোগ্য হন। কথাটা বলছেন তিনি নিজে, যাঁকে নিয়ে কথা। কুরআন অন্য জায়গাতেও এখানে ফিরে আসে। ৪:১৭২ আয়াত বলে, আল্লাহর বান্দা হতে মসীহ কখনো সংকোচ করবেন না। ১৯:৯৩ আয়াত বলে, আসমান ও জমিনের প্রত্যেকে রহমানের কাছে আসবে বান্দা হয়ে। দুটো আয়াতেরই আলাদা আলোচনা আছে।"
+          },
+          {
+            "en": "Is servant a small word, then? The Qur'an does not use it that way. In 18:1 Allah is praised for sending down the Book upon His servant, and in 25:1 He is blessed for sending down the Criterion upon His servant; in both the servant is Muhammad ﷺ. There, as here, servanthood and a Book stand side by side. This is our own observation from the wording, not a commentator's point. The Prophet ﷺ also asked to be called Allah's servant and messenger, and not to be overpraised; that narration, from al-Bukhari (3445), is given in the reflection on 5:75.",
+            "bn": "তাহলে বান্দা কি ছোট কোনো শব্দ? কুরআন একে ছোট করে দেখায় না। ১৮:১ আয়াতে আল্লাহর প্রশংসা করা হয়েছে, কারণ তিনি তাঁর বান্দার উপর কিতাব নাযিল করেছেন। ২৫:১ আয়াতে তাঁকে বরকতময় বলা হয়েছে, কারণ তিনি তাঁর বান্দার উপর ফুরকান নাযিল করেছেন। দুই জায়গাতেই বান্দা মানে মুহাম্মাদ ﷺ। সেখানেও বন্দেগি আর কিতাব পাশাপাশি, যেমন এখানে। এ কোনো তাফসীরকারের কথা নয়, আয়াতের শব্দ থেকে আমাদের নিজেদের চোখে পড়া মিল। নবী ﷺ নিজেও চেয়েছেন তাঁকে আল্লাহর বান্দা ও রাসূল বলা হোক, প্রশংসায় বাড়াবাড়ি না হোক। বুখারীর (৩৪৪৫) সেই হাদীস ৫:৭৫ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Has Given, Said an Infant",
+          "bn": "শিশুর মুখে 'তিনি দিয়েছেন'"
+        },
+        "p": [
+          {
+            "en": "Atani al-kitab: He has given me the Scripture. The verb is past, and the speaker is a baby. At-Tabari raises the question himself: was he given the Book and revelation before he was even created in his mother's womb? No, he answers; it means that Allah, on the day He decreed the affairs of His creation, decreed for me that He would give me the Book. He supports this with reports from 'Ikrima: He decreed that He would give me the Book.",
+            "bn": "আতানিয়াল কিতাব: তিনি আমাকে কিতাব দিয়েছেন। ক্রিয়াটি অতীত কালের, অথচ বলছেন এক শিশু। প্রশ্নটা তাবারী নিজেই তোলেন: মায়ের গর্ভে সৃষ্টি হওয়ার আগেই কি তাঁকে কিতাব আর ওহী দেওয়া হয়েছিল? তাঁর জবাব, না। অর্থ হলো: আল্লাহ যেদিন তাঁর সৃষ্টির সব বিষয় ফয়সালা করলেন, সেদিনই আমার জন্য ফয়সালা করলেন যে আমাকে কিতাব দেবেন। এর পক্ষে তিনি ইকরিমার বর্ণনা আনেন: তিনি ফয়সালা করেছেন, আমাকে কিতাব দেবেন।"
+          },
+          {
+            "en": "The same reading appears elsewhere. Ibn Kathir passes on 'Ikrima's gloss. As-Sa'di and the Muyassar both say, He decreed to give me the Book. Ma'arif al-Qur'an hears an announcement made in advance: the Book and prophethood would come at their proper time, and the past tense is used because their coming was certain. Al-Baghawi lists two forms of this under 'it was said', naming no one. In one the sense is simply, He will give me the Book and make me a prophet. In the other the child is telling what had been written for him in the Preserved Tablet.",
+            "bn": "একই ব্যাখ্যা অন্য তাফসীরেও আছে। ইবন কাসীর ইকরিমার ব্যাখ্যাটি উদ্ধৃত করেন। সা'দী ও মুয়াসসার দুজনেই বলেন, তিনি আমাকে কিতাব দেওয়ার ফয়সালা করেছেন। মাআরিফুল কুরআনের চোখে এটা আগাম ঘোষণা: কিতাব ও নবুয়ত আসবে ঠিক সময়ে, আর আসাটা নিশ্চিত বলেই অতীত কাল। বাগাভী 'বলা হয়েছে' বলে এ মতের দুটি রূপ দেন, কারও নাম নেন না। একটিতে অর্থ সোজা: তিনি আমাকে কিতাব দেবেন, নবী বানাবেন। অন্যটিতে শিশু জানাচ্ছেন, লাওহে মাহফুযে তাঁর জন্য কী লেখা ছিল।"
+          },
+          {
+            "en": "Then al-Baghawi gives the other side, and says that most hold it: 'Isa (AS) was given the Gospel while he was a small child, and he reasoned with the reason of grown men. He adds from al-Hasan that he was inspired with the Torah while still in his mother's womb. Al-Qurtubi records a close view under 'it was said': in that very state Allah gave him the Book, its understanding and its knowledge, and gave him prophethood, as He had taught Adam (AS) all the names, and the child used to fast and pray. On this reading the past tense is simply past.",
+            "bn": "এরপর বাগাভী অন্য পক্ষের কথা আনেন, আর বলেন এটাই বেশির ভাগের মত: ঈসা (আঃ) ছোট শিশু থাকতেই ইঞ্জিল পেয়েছিলেন, আর তাঁর বিচারবুদ্ধি ছিল পরিণত পুরুষের মতো। হাসান থেকে তিনি যোগ করেন, মায়ের গর্ভে থাকতেই তাঁর অন্তরে তাওরাত ঢেলে দেওয়া হয়েছিল। কুরতুবী 'বলা হয়েছে' বলে কাছাকাছি একটি মত আনেন: ওই অবস্থাতেই আল্লাহ তাঁকে কিতাব, তার বুঝ ও জ্ঞান দিলেন, নবুয়তও দিলেন, যেমন আদম (আঃ)-কে সব নাম শিখিয়েছিলেন; আর শিশুটি রোজা রাখতেন, নামায পড়তেন। এভাবে পড়লে অতীত কাল মানে সত্যিই অতীত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Counts That Do Not Meet",
+          "bn": "দুই হিসাব মেলে না"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi states his own preference. He calls the view he has just recorded extremely weak, and the decree more correct: Allah ruled from eternity that the Book and prophethood would be given, though the Book had not yet come down. He argues it under 19:32. It is narrated, he says, that 'Isa (AS) spoke these words in infancy and then returned to the state of other babies until he reached boyhood. Nobody passed down that his speech went on, or that he prayed at a day or a month old; had it been so, it could not have stayed hidden.",
+            "bn": "কুরতুবী নিজের পছন্দটা জানিয়ে দেন। এইমাত্র আনা মতটিকে তিনি বলেন ভীষণ দুর্বল, আর ফয়সালার অর্থটিকে বেশি সঠিক: কিতাব ও নবুয়ত দেওয়ার ফয়সালা আল্লাহ অনাদিকালেই করেছেন, যদিও কিতাব তখনো নাযিল হয়নি। যুক্তিটা তিনি দেন ১৯:৩২ আয়াতের আলোচনায়। বর্ণিত আছে, তিনি বলেন, ঈসা (আঃ) শৈশবে এ কথাগুলো বলার পর আবার অন্য শিশুদের মতো হয়ে যান, বালক বয়সে পৌঁছানো পর্যন্ত। তাঁর কথা বলা চলতেই থাকল, কিংবা এক দিন বা এক মাস বয়সে তিনি নামায পড়লেন, এমন কিছু কেউ বর্ণনা করেনি। হলে তা চাপা থাকত না।"
+          },
+          {
+            "en": "In the same passage he says the speech was given to show his mother's innocence, not because the infant reasoned at that age; it was like the limbs, which Allah will make speak on the Day of Resurrection. Most, as al-Baghawi reports without adding a choice of his own, say nearly the reverse: he did reason as grown men do. This article leaves the two where they stand. As we read them, both take the words as true, both take the Book and prophethood as Allah's gift, and both hear a baby say what no baby could say unless Allah willed it.",
+            "bn": "ওই আলোচনাতেই তিনি বলেন, এ কথা বলানো হয়েছিল মায়ের নির্দোষিতা দেখাতে, শিশুর ওই বয়সে বিচারবুদ্ধি ছিল বলে নয়। ব্যাপারটা কিয়ামতের দিন হাত-পায়ের কথা বলার মতো, যাদের আল্লাহই কথা বলাবেন। বাগাভী নিজের কোনো পছন্দ না জানিয়ে বেশির ভাগের যে মত আনেন, তা প্রায় উল্টো: তাঁর বিচারবুদ্ধি পরিণত পুরুষের মতোই ছিল। এ লেখা দুটি মতকেই যার যার জায়গায় রেখে দেয়। তবে আমরা যেমন বুঝি, দুই পক্ষই কথাগুলোকে সত্য মানে। দুই পক্ষই কিতাব ও নবুয়তকে আল্লাহর দান মানে। আর দুই পক্ষই শোনে, এক শিশু এমন কথা বলছেন যা আল্লাহ না চাইলে কোনো শিশু বলতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Book and the Title",
+          "bn": "কিতাব আর নবী নাম"
+        },
+        "p": [
+          {
+            "en": "Which Book? Al-Qurtubi and the Muyassar say the Gospel, the Injil, and so does the majority in al-Baghawi. Al-Hasan's report there names the Torah. The Qur'an itself speaks of both in connection with him: 3:48 promises Maryam that Allah will teach him the Book and wisdom, the Torah and the Gospel, and 5:46 says that Allah gave him the Gospel. The reflection on 3:48 asks what al-kitab means beside those two names. Here the child does not name the Book. He names only its Giver, and himself as the receiver.",
+            "bn": "কোন কিতাব? কুরতুবী ও মুয়াসসার বলেন ইঞ্জিল, বাগাভীর জানানো বেশির ভাগের মতও তা-ই। সেখানে হাসানের কথায় আছে তাওরাতের নাম। কুরআন তাঁর প্রসঙ্গে দুটোর কথাই বলে। ৩:৪৮ আয়াতে মারইয়াম (আঃ)-কে কথা দেওয়া হয়, আল্লাহ তাঁকে কিতাব ও হিকমত, তাওরাত ও ইঞ্জিল শেখাবেন। ৫:৪৬ আয়াত বলে, আল্লাহ তাঁকে দিয়েছেন ইঞ্জিল। এই দুই নামের পাশে আল-কিতাব বলতে কী বোঝায়, সে প্রশ্ন ৩:৪৮ আয়াতের আলোচনায় আছে। এখানে শিশুটি কিতাবের নাম বলেন না। বলেন শুধু কে দিয়েছেন, আর কে পেয়েছেন।"
+          },
+          {
+            "en": "Wa-ja'alani nabiyya: and He made me a prophet. At-Tabari does not explain nabi again here; under 2:61 he derives it from anba'a, to inform, so that a prophet is one who informs on Allah's behalf, and records others who take it from nabwa, a raised place. Here he adds Mujahid's distinction: the nabi, when he is only that, is spoken to and receives revelation but is not sent. That explains the word; it does not limit 'Isa (AS), whom 4:171 calls the messenger of Allah. As-Sa'di reads the clause simply: Allah made him one of His prophets.",
+            "bn": "ওয়া জাআলানী নাবিয়্যা: আর তিনি আমাকে নবী বানিয়েছেন। নবী শব্দের অর্থ তাবারী এখানে নতুন করে বলেন না। ২:৬১ আয়াতের আলোচনায় তিনি একে আনবাআ, মানে জানানো, থেকে এসেছে বলেন: নবী তিনি, যিনি আল্লাহর পক্ষ থেকে জানান। অন্যদের মতও সেখানে আছে, যাঁরা একে নাবওয়া, মানে উঁচু জায়গা, থেকে নেন। এখানে তিনি যোগ করেন মুজাহিদের করা পার্থক্য: যিনি শুধুই নবী, তাঁর সঙ্গে কথা বলা হয়, তাঁর কাছে ওহী আসে, কিন্তু তাঁকে রাসূল করে পাঠানো হয় না। এ কেবল শব্দের ব্যাখ্যা, ঈসা (আঃ)-এর সীমা নয়; ৪:১৭১ আয়াত তাঁকে আল্লাহর রাসূল বলে। সা'দী সহজ করে পড়েন: আল্লাহ তাঁকে তাঁর নবীদের একজন করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How These Words Clear Her",
+          "bn": "এ কথায় মা নির্দোষ কীভাবে"
+        },
+        "p": [
+          {
+            "en": "We notice for ourselves that the child never mentions the charge. He does not say, my mother is innocent, and he says nothing about those who spoke against her. Yet Ibn Kathir reads the second half of the verse, He has given me the Scripture and made me a prophet, as the clearing of his mother from what was laid against her. How does it do so? Ma'arif al-Qur'an explains: his being a prophet was proof enough to answer the charge about his birth. Al-Qurtubi, under 19:32, says that her innocence was established by his speaking in the cradle.",
+            "bn": "আমাদের নিজেদের চোখে পড়ে, শিশুটি অপবাদের কথা একবারও তোলেন না। বলেন না, আমার মা নির্দোষ। যারা তাঁর মায়ের বিরুদ্ধে বলছিল, তাদের নিয়েও কিছু বলেন না। অথচ আয়াতের দ্বিতীয় অংশকে, তিনি আমাকে কিতাব দিয়েছেন আর নবী বানিয়েছেন, ইবন কাসীর পড়েন মায়ের উপর চাপানো অপবাদ থেকে তাঁর মুক্তি হিসেবে। কীভাবে? মাআরিফুল কুরআন বুঝিয়ে দেয়: তিনি যে নবী, তাঁর জন্ম নিয়ে তোলা অপবাদের জবাবে এটাই যথেষ্ট প্রমাণ। ১৯:৩২ আয়াতের আলোচনায় কুরতুবী বলেন, দোলনায় তাঁর কথা বলাতেই মায়ের নির্দোষিতা প্রতিষ্ঠিত হয়েছে।"
+          },
+          {
+            "en": "And the crowd? At-Tabari carries from Ibn Zayd that after hearing him as far as the end of 19:32 they said, this is indeed a tremendous matter. Al-Qurtubi, also under 19:32, relates from Ibn Zayd and others that they yielded when they heard it. The verse does not record their reply, so this remains a report. Maryam (AS) had kept the silence she was told to keep, as 19:26 and 19:29 tell; her son made the defence, in words that abused no one. Whoever has been falsely accused may take comfort here: she was innocent before anyone spoke up for her, and Allah knew it.",
+            "bn": "আর জনতা? তাবারী ইবন যায়দ থেকে আনেন, ১৯:৩২ আয়াতের শেষ পর্যন্ত শুনে ওরা বলল, এ তো বিরাট ব্যাপার। কুরতুবীও ১৯:৩২ আয়াতের আলোচনাতেই ইবন যায়দ ও অন্যদের থেকে আনেন, কথা শুনে ওরা মেনে নিয়েছিল। আয়াতে ওদের জবাবের উল্লেখ নেই, কাজেই এটাও একটা বর্ণনা হয়েই থাকে। মারইয়াম (আঃ)-কে চুপ থাকতে বলা হয়েছিল, তিনি চুপই ছিলেন; ১৯:২৬ ও ১৯:২৯ আয়াতে তা আছে। তাঁর হয়ে জবাব দিলেন তাঁর ছেলে। সে কথায় কারও প্রতি গালমন্দ নেই। মিথ্যা অপবাদ যাঁকে সইতে হয়েছে, তাঁর জন্য এখানে সান্ত্বনা আছে: কেউ পক্ষে কথা বলার আগেও মারইয়াম (আঃ) নির্দোষই ছিলেন, আর আল্লাহ তা জানতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Is Ours to Keep",
+          "bn": "আমাদের জন্য যা থাকল"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here quotes the Prophet ﷺ explaining this verse, and none gives it an occasion of revelation. Al-Baghawi and Ma'arif al-Qur'an only set its past tense beside a report about when the Prophet ﷺ was given his own prophethood. That is a separate subject, and it is not opened here. What the child says of himself is clear without it: a servant, given a Book, made a prophet.",
+            "bn": "এখানে দেখা তাফসীরগুলোর কোনোটিতেই এ আয়াতের ব্যাখ্যায় নবী ﷺ-এর কোনো কথা উদ্ধৃত হয়নি, কোনো শানে নুযূলও দেওয়া হয়নি। বাগাভী ও মাআরিফুল কুরআন শুধু এখানকার অতীত কালের পাশে একটি বর্ণনা রাখেন, নবী ﷺ কবে নবুয়ত পেয়েছিলেন সে বিষয়ে। সেটা আলাদা প্রসঙ্গ, এখানে তা খোলা হলো না। শিশুটি নিজের সম্পর্কে যা বলেন, তা ওটা ছাড়াই পরিষ্কার: তিনি বান্দা, তাঁকে কিতাব দেওয়া হয়েছে, নবী বানানো হয়েছে।"
+          },
+          {
+            "en": "One thing needs saying plainly. The verse tells what 'Isa (AS) said about himself on one day, before one crowd. Muslims take their belief about him from it, with love and honour for him and for his mother. It licenses nothing against any living person or community: no contempt for Christians, no blame on anyone today for what that crowd said, no insult in an argument. The child himself shows the manner. He stated the truth about his Lord and about himself, and he did it without a harsh word to the people who had just wronged his mother.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। এক দিন এক জনতার সামনে ঈসা (আঃ) নিজের সম্পর্কে কী বলেছিলেন, আয়াতটি তা-ই জানায়। তাঁর ব্যাপারে মুসলিমরা বিশ্বাস নেয় এখান থেকে, তাঁর ও তাঁর মায়ের প্রতি ভালোবাসা আর সম্মান নিয়ে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। খ্রিস্টানদের প্রতি অবজ্ঞা নয়, ওই জনতার কথার দায় আজকের কারও উপর চাপানো নয়, তর্কে গালমন্দও নয়। আদবটা শিশুটিই দেখিয়ে দেন। রব আর নিজের সম্পর্কে সত্যটুকু তিনি বললেন, অথচ যারা এইমাত্র তাঁর মায়ের উপর অন্যায় করেছে তাদের একটা কড়া কথাও বললেন না।"
+          },
+          {
+            "en": "For the reader the order of his words is the lesson. He began with servant, and the gifts came after it. Most of us introduce ourselves the other way round, by what we do and what we have gained. The names we earn can be lost. This name cannot be taken from anybody who holds to it, and it needs no voice. This infant's speech was a sign from Allah, not a measure for other children; a child who does not speak, or an adult who cannot, is no less His servant. Aloud or in the heart, the day can begin with it: I am the servant of Allah.",
+            "bn": "পাঠকের জন্য শিক্ষাটা তাঁর কথার ক্রমেই আছে। আগে এসেছে বান্দা, তারপর দানগুলো। আমরা বেশির ভাগ মানুষ পরিচয় দিই উল্টো দিক থেকে: কী করি, কী পেয়েছি। যে নাম আমরা কামাই করি, তা হারাতে পারে। এই নামটা যে আঁকড়ে ধরে, তার কাছ থেকে কেউ তা কেড়ে নিতে পারে না, আর এ নামের জন্য মুখের ভাষাও লাগে না। এই শিশুর কথা বলা ছিল আল্লাহর নিদর্শন, অন্য শিশুদের মাপার কাঠি নয়। যে শিশু কথা বলে না, কিংবা যে বড় মানুষ বলতে পারেন না, তিনিও আল্লাহর বান্দা, কারও চেয়ে কম নন। মুখে হোক বা মনে মনে, দিনটা শুরু হতে পারে এ কথা দিয়েই: আমি আল্লাহর বান্দা।"
+          }
+        ]
+      }
+    ]
+  },
   "19:31": {
     "sections": [
       {

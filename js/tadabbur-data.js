@@ -81137,6 +81137,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do the good you would ask for more time to do while the time is already in your hands, and trust that Allah knows every bit of it.",
     "lessonBn": "যে ভালো কাজের জন্য একদিন বাড়তি সময় চাইতেন, তা সময় হাতে থাকতেই করে ফেলুন। আর ভরসা রাখুন, তার প্রতিটি কণার খবর আল্লাহ রাখেন।"
+  },
+  "19:30": {
+    "reflectionEn": "A crowd is waiting for a young mother to explain herself, and the baby in her arms answers. He could have begun with the charge, with the miracle of his birth, or with his rank. He begins with whose he is: I am the servant of Allah. Only then come the Scripture and prophethood, and both are told as things given to him. He names no accuser and repeats no insult, yet his mother's honour is made clear. I think of how I introduce myself: my work, my family, what I have achieved. Those may all be true. Which of them would I still be if everything given to me were taken back? Servant of Allah is the one name that would remain.",
+    "reflectionBn": "এক তরুণী মা কী কৈফিয়ত দেন, তা শুনতে লোকজন দাঁড়িয়ে আছে। জবাব দিলেন তাঁর কোলের শিশু। তিনি অপবাদটা দিয়ে কথা শুরু করতে পারতেন, নিজের জন্মের অলৌকিকতা বা নিজের মর্যাদা দিয়েও পারতেন। শুরু করলেন তিনি কার, সেই কথা দিয়ে: আমি আল্লাহর বান্দা। কিতাব আর নবুয়তের কথা এল এর পরে, আর দুটোই এল পাওয়া দান হিসেবে। কোনো অপবাদকারীর নাম তিনি নেননি, কোনো কটু কথাও ফিরিয়ে বলেননি। তবু তাঁর মায়ের সম্মান পরিষ্কার হয়ে গেল। ভাবি, আমি নিজের পরিচয় কীভাবে দিই? আমার কাজ, আমার পরিবার, আমার অর্জন। সবই হয়তো সত্যি। কিন্তু যা কিছু পেয়েছি সব ফিরিয়ে নেওয়া হলে এর কোনটা আমার থাকবে? থেকে যাবে একটাই নাম, আল্লাহর বান্দা।",
+    "pointsEn": [
+      "When I tell people who I am, what do I mention first, and what does that show about where I place my worth?",
+      "Which gift of mine have I begun to speak of as an achievement and not as something given?",
+      "When I defend someone I love, can I make the truth clear without insulting those who spoke against them?",
+      "What would change in my day if I began it by saying, and meaning, I am a servant of Allah?",
+      "Is there someone under suspicion whose good name I could speak up for, as this child did for his mother?"
+    ],
+    "pointsBn": [
+      "নিজের পরিচয় দিতে গিয়ে আমি সবার আগে কী বলি? নিজের দাম আমি কোথায় খুঁজি, তা এতে কতটা ধরা পড়ে?",
+      "আমার কোন নেয়ামতকে আমি আল্লাহর দান না বলে নিজের কৃতিত্ব বলে চালাতে শুরু করেছি?",
+      "প্রিয় কারও পক্ষে দাঁড়াতে গিয়ে আমি কি সত্যটা পরিষ্কার করতে পারি, যারা তার বিরুদ্ধে বলেছে তাদের অপমান না করে?",
+      "'আমি আল্লাহর বান্দা', মন থেকে এ কথা বলে দিন শুরু করলে আমার সারা দিনে কী বদলাত?",
+      "সন্দেহের মুখে পড়া এমন কেউ কি আছে, যার সুনামের পক্ষে আমি মুখ খুলতে পারি, যেমন এই শিশু তাঁর মায়ের পক্ষে বলেছিলেন?"
+    ],
+    "lessonEn": "Before any title or talent, know whose you are. Let servant of Allah be the first true thing about you, and count all the rest as given.",
+    "lessonBn": "পদবি বা প্রতিভার আগে জেনে নিন আপনি কার। আল্লাহর বান্দা, এটাই হোক আপনার প্রথম পরিচয়। বাকি সবকিছুকে তাঁর দান বলে গুনুন।"
   }
 };
 
