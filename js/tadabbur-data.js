@@ -79919,6 +79919,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take the promise of the Hereafter seriously while it is still unseen, and ask Allah now for mercy and well-being, so that you are not grieved then by what you took lightly.",
     "lessonBn": "আখিরাতের ওয়াদা চোখের আড়ালে থাকতেই তাকে গুরুত্ব দিন, আর আল্লাহর কাছে এখনই রহমত ও আফিয়াত চান, যাতে একদিন যাকে হালকা ভেবেছিলেন তা দেখে সেদিন বিষাদে পড়তে না হয়।"
+  },
+  "18:48": {
+    "reflectionEn": "People spend much of life arranging how they will be seen: the clothes, the title, the company they arrive with. This verse describes an arrival that no one arranges for himself. They are lined up before their Lord, and the words come: you have come to Us as We created you the first time. Then a second sentence, for those who had denied the Day: but you claimed We would never set an appointment for you. I say that I believe in that appointment. Yet I plan next month more carefully than I plan for it, and some weeks pass as if nothing had been fixed at all. If belief in a meeting shows in how a person prepares, what do my days say that I believe?",
+    "reflectionBn": "লোকে আমাকে কেমন দেখবে, তা সাজাতেই জীবনের অনেকটা কেটে যায়। কোন পোশাকে যাব, কোন পদবি নিয়ে, কাদের সঙ্গে। এ আয়াতে এমন এক হাজিরার কথা আছে, যা কেউ নিজের মতো করে সাজায় না। সারি বেঁধে তাদের রবের সামনে আনা হবে, আর বলা হবে: তোমরা আমার কাছে এসেছ ঠিক সেভাবে, যেভাবে তোমাদের প্রথমবার সৃষ্টি করেছিলাম। এরপর আরেকটি বাক্য, যারা সেই দিনকে অস্বীকার করত তাদের জন্য: অথচ তোমরা দাবি করতে, তোমাদের জন্য আমি কোনো নির্ধারিত সময় রাখবই না। আমি তো মুখে বলি, সেই সাক্ষাতে আমার বিশ্বাস আছে। অথচ আগামী মাসের পরিকল্পনা করি তার চেয়ে বেশি যত্ন নিয়ে। কোনো কোনো সপ্তাহ এমনভাবে কাটে, যেন সামনে কিছুই ঠিক করা নেই। সাক্ষাতে বিশ্বাস যদি প্রস্তুতিতেই ধরা পড়ে, আমার দিনগুলো তবে কী বলছে?",
+    "pointsEn": [
+      "If someone looked only at my calendar and my spending, would they guess that I believe in this appointment?",
+      "What do I lean on most when I walk into a room, and who am I without it?",
+      "Which of my deeds from this past week would I be glad to be standing with?",
+      "Is there something I keep putting off because, deep down, the Day feels far away?",
+      "When I speak of that Day, am I preparing myself for it or deciding where other people will stand?"
+    ],
+    "pointsBn": [
+      "কেউ যদি শুধু আমার রোজকার সময়সূচি আর খরচের হিসাব দেখে, সে কি বুঝবে যে এই সাক্ষাতে আমি বিশ্বাস করি?",
+      "কোথাও ঢোকার সময় কোন জিনিসটার উপর আমি সবচেয়ে বেশি ভর দিই? সেটা না থাকলে আমি কে?",
+      "গত সপ্তাহের কোন আমলটা সঙ্গে নিয়ে দাঁড়াতে পারলে আমার ভালো লাগবে?",
+      "মনের গভীরে দিনটাকে দূরের মনে হয় বলে কোন কাজটা আমি বারবার পিছিয়ে দিচ্ছি?",
+      "সেই দিনের কথা যখন বলি, তখন কি নিজেকে তৈরি করি, নাকি অন্যেরা কোথায় দাঁড়াবে তা ঠিক করতে বসি?"
+    ],
+    "lessonEn": "The appointment with your Lord is already set, whether or not it is on your mind. Prepare for it today with deeds you would be glad to bring to it.",
+    "lessonBn": "আপনার রবের সঙ্গে সাক্ষাতের সময় ঠিক হয়েই আছে, আপনার মনে থাকুক বা না থাকুক। আজই এমন আমল দিয়ে তৈরি হোন, যা নিয়ে সেখানে দাঁড়াতে আপনার ভালো লাগবে।"
   }
 };
 

@@ -5587,6 +5587,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:48": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Gathered to Presented",
+          "bn": "জড়ো করার পর হাজির করা"
+        },
+        "p": [
+          {
+            "en": "Wa 'uridu 'ala rabbika saffa: and they are presented before your Lord in rows. The verse before this one, 18:47, ended with a gathering that leaves no one out. This one says what is done with the gathered. At-Tabari glosses it: creation is presented to your Lord, O Muhammad. So the word 'your' speaks to the Prophet ﷺ. Al-Muyassar adds that they come all together, lined up, and that not one of them is screened from Him.",
+            "bn": "ওয়া উরিদু আলা রব্বিকা সাফফা: আর তাদের আপনার রবের সামনে সারি বেঁধে হাজির করা হবে। আগের আয়াত ১৮:৪৭ শেষ হয়েছিল এমন এক সমাবেশে, যেখানে কেউ বাদ পড়ে না। সেই জড়ো হওয়া মানুষদের নিয়ে কী করা হবে, এ আয়াত তা জানায়। তাবারীর ব্যাখ্যা: হে মুহাম্মাদ, সমস্ত সৃষ্টিকে আপনার রবের সামনে হাজির করা হবে। 'আপনার' কথাটা তাই নবী ﷺ-কে বলা। মুয়াসসার যোগ করে: তারা আসবে সবাই একসঙ্গে, সারিবদ্ধ হয়ে, আর তাদের একজনও তাঁর আড়ালে থাকবে না।"
+          },
+          {
+            "en": "What is the presentation for? As-Sa'di answers: so that Allah may review them, look into their deeds, and judge them with His just judgement, in which there is no unfairness and no wrong. The root of the verb is heard again near the end of the surah. In 18:100 Hell is presented to the disbelievers; here people are presented to their Lord. The same root stands in 11:18, and the easy presentation promised to some is told at 84:8. Setting these side by side is our own observation.",
+            "bn": "এই হাজিরা কেন? সা'দী উত্তর দেন: আল্লাহ যেন তাদের যাচাই করেন, তাদের আমল দেখেন, আর তাদের মধ্যে ইনসাফের ফয়সালা করেন, যে ফয়সালায় কোনো পক্ষপাত নেই, কোনো জুলুমও নেই। ক্রিয়াটির ধাতু সূরার শেষ দিকে আবার শোনা যায়। ১৮:১০০ আয়াতে জাহান্নামকে হাজির করা হয় কাফিরদের সামনে, আর এখানে মানুষকে হাজির করা হয় তাদের রবের সামনে। একই ধাতু আছে ১১:১৮ আয়াতে। কারও কারও জন্য যে সহজ হাজিরার কথা আছে, তার আলোচনা ৮৪:৮ আয়াতে। আয়াতগুলোকে এভাবে পাশাপাশি রাখা আমাদের নিজেদের পর্যবেক্ষণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Long Row or Many",
+          "bn": "একটাই সারি, নাকি সারির পর সারি"
+        },
+        "p": [
+          {
+            "en": "How many rows does the word saffan hold? Ibn Kathir leaves two possibilities open. It may mean that all creatures stand before Allah in a single row, and he compares 78:38, the Day the Spirit and the angels stand saffan. Or it may mean that they stand row upon row, and he compares 89:22, where your Lord comes, and the angels, saffan saffan. He does not say which of the two he prefers.",
+            "bn": "সাফফান শব্দটির ভেতরে সারি কয়টা? ইবন কাসীর দুটি সম্ভাবনাই খোলা রাখেন। হতে পারে সমস্ত সৃষ্টি আল্লাহর সামনে দাঁড়াবে একটিমাত্র সারিতে। এর তুলনায় তিনি আনেন ৭৮:৩৮, যেদিন রূহ ও ফেরেশতারা দাঁড়াবে সাফফান। আবার হতে পারে তারা দাঁড়াবে সারির পর সারি হয়ে। এর তুলনায় আনেন ৮৯:২২, যেখানে আপনার রব আসবেন, আর ফেরেশতারা আসবে সাফফান সাফফা। দুটির কোনটি তাঁর পছন্দ, তা তিনি বলেন না।"
+          },
+          {
+            "en": "Others do choose. Al-Qurtubi quotes Muqatil: they are presented row after row, like the rows in prayer, every community and every group a row, and not as one row. Al-Baghawi says much the same in his own voice: row by row, company by company, not that they are a single row. Al-Qurtubi also notes the grammar: saffan describes the state they are in when they are presented. On Muqatil's comparison, anyone who has stood in a congregation already knows the shape of the scene.",
+            "bn": "অন্যেরা একটি মত বেছে নেন। কুরতুবী মুকাতিলের কথা আনেন: তাদের হাজির করা হবে এক সারির পর আরেক সারিতে, নামাযের সারির মতো। প্রতিটি উম্মত ও প্রতিটি দল হবে একেকটি সারি, সবাই মিলে এক সারি নয়। বাগাভী নিজের ভাষায় প্রায় একই কথা বলেন: সারি সারি, দলে দলে, তারা একটিমাত্র সারি নয়। কুরতুবী ব্যাকরণের কথাও বলেন: হাজির করার সময় তারা কোন অবস্থায় থাকবে, সাফফান তা-ই জানায়। মুকাতিলের তুলনাটা ধরলে, যে মানুষ কোনোদিন জামাতে দাঁড়িয়েছে, দৃশ্যটার আকার তার চেনা।"
+          },
+          {
+            "en": "Two shorter glosses come under 'it is said'. One takes saffan as all together, and al-Qurtubi supports it with 20:64, then come saffan. The other takes it as standing, and al-Baghawi has it too. The reflection on 20:64 tells what that earlier line was for: in several accounts there, it was meant to fill onlookers with awe. By our own comparison, the rows of this verse are not there to impress anyone. They are made of people waiting to be judged.",
+            "bn": "আরও দুটি ছোট ব্যাখ্যা আসে 'বলা হয়েছে' কথাটির সঙ্গে। একটিতে সাফফান মানে সবাই একসঙ্গে। এর পক্ষে কুরতুবী আনেন ২০:৬৪ আয়াত: তারপর তোমরা এসো সাফফান। অন্যটিতে অর্থ দাঁড়ানো অবস্থায়, আর বাগাভীও এটি এনেছেন। আগের সেই সারি কী জন্য ছিল, তা আছে ২০:৬৪ আয়াতের আলোচনায়: সেখানকার কয়েকটি ব্যাখ্যায় উদ্দেশ্য ছিল দর্শকের মনে সমীহ জাগানো। আমাদের নিজেদের তুলনায়, এ আয়াতের সারি কাউকে মুগ্ধ করার জন্য নয়। এখানে যারা দাঁড়িয়ে, তারা নিজেরাই বিচারের অপেক্ষায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "You, With No Introduction",
+          "bn": "হঠাৎ সরাসরি সম্বোধন"
+        },
+        "p": [
+          {
+            "en": "Laqad ji'tumuna: you have certainly come to Us. Until this point the verse spoke about them; now, with nothing to prepare the listener, it speaks to them. At-Tabari explains the gap. The sense is: it will be said to them, when they are presented to Allah. The words 'it will be said' are left out because those who hear the verse know that they are meant. Al-Qurtubi and al-Baghawi supply the same words, and as-Sa'di writes that He says it to them.",
+            "bn": "লাকাদ জি'তুমূনা: তোমরা অবশ্যই আমার কাছে এসেছ। এতক্ষণ আয়াতটি তাদের সম্পর্কে বলছিল। এবার কোনো ভূমিকা ছাড়াই কথা বলছে তাদেরই সঙ্গে। মাঝখানের ফাঁকটা তাবারী বুঝিয়ে দেন। অর্থ হলো: আল্লাহর সামনে হাজির করার সময় তাদের বলা হবে। 'বলা হবে' কথাটা উহ্য, কারণ যারা শোনে তারা জানে যে সেটাই উদ্দেশ্য। কুরতুবী ও বাগাভীও একই কথা জুড়ে দেন। আর সা'দী লেখেন, কথাটা আল্লাহ তাদের বলবেন।"
+          },
+          {
+            "en": "Who is this 'you'? At-Tabari's paraphrase is wide: you have come to Us, O people. Ma'arif al-Qur'an also calls it the address to everyone on that Day. Al-Baghawi is narrower: it is said to them, meaning the disbelievers. Ibn Kathir hears in it a rebuke to those who denied the return, and a reproach in front of all who are present. So the commentaries differ over the first sentence. Over the second, but you claimed, those who name its hearers agree: it is for the people who denied the raising.",
+            "bn": "এই 'তোমরা' কারা? তাবারীর ভাষ্য ব্যাপক: হে মানুষ, তোমরা আমার কাছে এসেছ। মাআরিফুল কুরআনও একে বলে সেদিন সবার উদ্দেশে সম্বোধন। বাগাভীর অর্থ আরও নির্দিষ্ট: তাদের বলা হবে, অর্থাৎ কাফিরদের। ইবন কাসীর এতে শোনেন আখিরাত অস্বীকারকারীদের প্রতি ধমক, উপস্থিত সবার সামনে তিরস্কার। প্রথম বাক্য নিয়ে তাফসীরগুলোর তাই মত আলাদা। দ্বিতীয় বাক্য, 'অথচ তোমরা দাবি করতে', কাদের বলা, তা যাঁরা জানিয়েছেন তাঁরা একমত: যারা পুনরুত্থান মানত না, কথাটা তাদের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What 'the First Time' Recalls",
+          "bn": "'প্রথমবার' কী মনে করায়"
+        },
+        "p": [
+          {
+            "en": "Kama khalaqnakum awwala marra: as We created you the first time. In what way is the arrival like the beginning? The first answer is life itself. At-Tabari says: alive, in the form you had when We created you the first time. Al-Baghawi also puts alive first, and al-Qurtubi quotes az-Zajjaj: We have raised you as We created you. On this reading the people standing there are the answer to their own question. In 17:51 deniers ask who will restore them, and the reply is: He who originated you the first time.",
+            "bn": "কামা খালাকনাকুম আউওয়ালা মাররা: যেভাবে তোমাদের প্রথমবার সৃষ্টি করেছিলাম। শুরুর সঙ্গে এই আসার মিলটা কোথায়? প্রথম উত্তর: জীবিত হয়ে আসায়। তাবারী বলেন: জীবিত, প্রথমবার সৃষ্টির সময় যে গড়নে ছিলে সেই গড়নে। বাগাভীও 'জীবিত' অর্থটি আগে রাখেন। কুরতুবী আনেন যাজ্জাজের কথা: তোমাদের যেভাবে সৃষ্টি করেছিলাম, সেভাবেই আবার উঠিয়েছি। এ ব্যাখ্যায় সেখানে দাঁড়ানো মানুষগুলোই তাদের নিজেদের প্রশ্নের জবাব। ১৭:৫১ আয়াতে অস্বীকারকারীরা জিজ্ঞেস করে, কে আমাদের ফিরিয়ে আনবে? জবাব আসে: যিনি তোমাদের প্রথমবার সৃষ্টি করেছেন।"
+          },
+          {
+            "en": "Another answer is what they come without. Al-Qurtubi has: you have come to Us barefoot and naked, with no wealth and no child. Under 'it is said' he adds furada, one by one, and brings 6:94 as the evidence. Al-Baghawi relays that gloss too, and after it another: uncircumcised, as at birth. Al-Muyassar joins the senses: We raised you, and you came to Us singly, with no wealth and no child. None of these commentators argues against another's gloss, and all are left standing here.",
+            "bn": "আরেক উত্তর, কী ছাড়া তারা আসবে তার মধ্যে। কুরতুবীর ভাষ্য: তোমরা আমার কাছে এসেছ খালি পায়ে, বস্ত্রহীন অবস্থায়, সঙ্গে সম্পদও নেই, সন্তানও নেই। 'বলা হয়েছে' বলে তিনি যোগ করেন ফুরাদা, একজন একজন করে, আর প্রমাণ হিসেবে আনেন ৬:৯৪। বাগাভীও ব্যাখ্যাটি এনেছেন। এরপর আরেকটি এনেছেন: খতনাবিহীন, জন্মের সময় যেমন ছিল। মুয়াসসার অর্থগুলো একসঙ্গে বলে: আমি তোমাদের উঠিয়েছি, তোমরা এসেছ একা একা, সম্পদ নেই, সন্তান নেই। এই তাফসীরকারদের কেউ অন্যের ব্যাখ্যার বিরুদ্ধে যুক্তি দেন না। এখানেও সবগুলো তাই পাশাপাশি থাকল।"
+          },
+          {
+            "en": "As-Sa'di counts both what is missing and what is there. No wealth, no family, no clan; nothing with them except the deeds they did and the good and evil they earned. He then quotes 6:94. By our own count, the phrase as We created you the first time comes in the Qur'an only there and here. That verse goes on to what people left behind their backs, and its words have their own reflection. Here the words go on to something they used to say.",
+            "bn": "কী নেই আর কী আছে, সা'দী দুটোই গুনে দেন। সম্পদ নেই, পরিবার নেই, গোত্র নেই। সঙ্গে আছে শুধু তাদের করা আমল, আর ভালো-মন্দ যা তারা কামাই করেছে। এরপর তিনি ৬:৯৪ উদ্ধৃত করেন। আমাদের নিজেদের গণনায়, 'যেভাবে তোমাদের প্রথমবার সৃষ্টি করেছিলাম' কথাটি কুরআনে আছে কেবল সেখানে আর এখানে। সেই আয়াত এরপর বলে মানুষ পিঠের পেছনে কী ফেলে এসেছে, আর তার কথাগুলোর আলাদা আলোচনা আছে। এ আয়াত এরপর বলে তারা মুখে কী বলত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Gathered Around It",
+          "bn": "এ আয়াত ঘিরে যত বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Two well-known hadiths are brought here. Al-Qurtubi quotes Muslim's report from 'A'isha (RA), and al-Baghawi gives one from her with his own chain. She asked about men and women being gathered unclothed, and the answer was that the matter will be too grave for anyone to look at another. The wording is at 80:37 from Muslim and at 23:16 from al-Bukhari. Al-Baghawi also brings, through al-Bukhari, the report of Ibn 'Abbas (RA), in which Ibrahim (AS) is the first to be clothed. That one is told at 21:104.",
+            "bn": "দুটি পরিচিত হাদীস এখানে আনা হয়েছে। কুরতুবী উদ্ধৃত করেন আয়েশা (রাঃ) থেকে মুসলিমের বর্ণনা, আর বাগাভী নিজের সনদে তাঁরই একটি বর্ণনা আনেন। নারী-পুরুষকে বস্ত্রহীন অবস্থায় জড়ো করার কথা শুনে তিনি প্রশ্ন করেছিলেন। জবাব ছিল, ব্যাপারটা এত গুরুতর হবে যে কেউ কারও দিকে তাকানোর অবস্থায় থাকবে না। মুসলিমের পাঠ আছে ৮০:৩৭ আয়াতের আলোচনায়, বুখারীর পাঠ ২৩:১৬ আয়াতের আলোচনায়। বাগাভী বুখারীর সূত্রে ইবন আব্বাস (রাঃ)-এর বর্ণনাও আনেন, যেখানে সবার আগে পোশাক পরানো হয় ইবরাহীম (আঃ)-কে। তার আলোচনা ২১:১০৪ আয়াতে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an raises a difficulty. Other reports, which it does not grade and which are only mentioned here, speak of the dead in their shrouds, or of people rising in the clothes they were buried in. It relays three ways of fitting them together. Al-Qurtubi keeps the shrouds to the grave and the barzakh, the life before the raising, and the bareness to the plain of Resurrection. Some commentators apply the burial clothes to martyrs. Others say that some people may rise clothed and some not.",
+            "bn": "মাআরিফুল কুরআন এখানে একটি জটিলতার কথা তোলে। অন্য কিছু বর্ণনায় মৃতদের কাফন পরা অবস্থার কথা আছে, কিংবা যে কাপড়ে দাফন হয়েছে সে কাপড়ে ওঠার কথা। এগুলোর মান সেখানে বলা হয়নি, তাই এখানে শুধু উল্লেখ থাকল। মেলানোর তিনটি পথ সেখানে পাওয়া যায়। কুরতুবীর মতে কাফনের কথা কবর ও বারযাখের, অর্থাৎ পুনরুত্থানের আগের জীবনের, আর বস্ত্রহীনতার কথা হাশরের ময়দানের। কোনো কোনো তাফসীরকার দাফনের কাপড়ের কথাটি শহীদদের বেলায় ধরেন। আবার কেউ বলেন, হতে পারে কেউ উঠবে কাপড় পরা অবস্থায়, কেউ কাপড় ছাড়া।"
+          },
+          {
+            "en": "Al-Qurtubi relays one more report, from Ibn Mandah's Kitab at-Tawhid, raised to the Prophet ﷺ through Mu'adh ibn Jabal (RA). Its subject is a call to Allah's servants on that Day and their being stood in rows for the reckoning. He thinks highly of it as an explanation of this verse, and remarks that many commentators did not mention it. He does not say how sound its chain is. For that reason it is only mentioned here, and nothing in this article rests on it.",
+            "bn": "কুরতুবী আরও একটি বর্ণনা আনেন ইবন মানদাহর কিতাবুত তাওহীদ থেকে, মুআয ইবন জাবাল (রাঃ)-এর সূত্রে, নবী ﷺ পর্যন্ত পৌঁছানো। এর বিষয় সেদিন আল্লাহর বান্দাদের প্রতি এক আহ্বান, আর হিসাবের জন্য তাদের সারিতে দাঁড় করানো। এ আয়াতের ব্যাখ্যা হিসেবে তিনি একে খুব মূল্য দেন, আর বলেন, অনেক তাফসীরকার এর উল্লেখ করেননি। তবে সনদ কতটা মজবুত, তা তিনি জানান না। এখানে তাই শুধু উল্লেখ থাকল, এ আলোচনার কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hoping, Fearing, and the Rest",
+          "bn": "আশা, ভয়, আর বাকিরা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi places a third hadith under this verse, through al-Bukhari's chain. In Sahih al-Bukhari (6522) Abu Hurayra (RA) reports that the Prophet ﷺ said: \"People will be gathered in three ways: hoping and fearing; and two on a camel, and three on a camel, and four on a camel, and ten on a camel; and the Fire will gather the rest of them, staying with them at midday where they rest at midday, by night where they spend the night, in the morning where they are in the morning, and in the evening where they are in the evening.\" (our translation)",
+            "bn": "এ আয়াতের নিচে বাগাভী তৃতীয় আরেকটি হাদীস আনেন, বুখারীর সনদে। সহীহ বুখারীতে (৬৫২২) আবু হুরায়রা (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: \"মানুষকে তিনভাবে জড়ো করা হবে: আশা ও ভয় নিয়ে; আর এক উটে দুজন, আর এক উটে তিনজন, আর এক উটে চারজন, আর এক উটে দশজন; আর তাদের বাকিদের জড়ো করবে আগুন। দুপুরে তারা যেখানে বিশ্রাম নেবে, আগুন সেখানে তাদের সঙ্গে থাকবে; যেখানে রাত কাটাবে, সেখানে তাদের সঙ্গে রাত কাটাবে; যেখানে তাদের সকাল হবে, সেখানে সকালে তাদের সঙ্গে থাকবে; আর যেখানে সন্ধ্যা হবে, সেখানে সন্ধ্যায় তাদের সঙ্গে থাকবে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Al-Baghawi adds no comment, and the hadith itself does not name this verse. It speaks of a journey, with middays and nights on the road, while the verse speaks of standing before the Lord. Which stage of the gathering it describes, the commentaries read here do not say, and this article does not decide. One thing can be noticed without deciding it. Hope and fear are the first things it names. That pair can be carried from now, long before any row is formed.",
+            "bn": "বাগাভী এর সঙ্গে কোনো মন্তব্য জোড়েন না, আর হাদীসটিতে এ আয়াতের নামও নেই। সেখানে এক সফরের কথা, পথে যার দুপুর আছে, রাত আছে। আয়াত বলছে রবের সামনে দাঁড়ানোর কথা। হাদীসটি জড়ো হওয়ার কোন পর্যায়ের, এখানে দেখা তাফসীরগুলো তা বলে না, এ আলোচনাও সে ফয়সালা করছে না। ফয়সালা না করেও একটি জিনিস চোখে পড়ে। সবার আগে এসেছে আশা আর ভয়ের কথা। এই দুটি জিনিস এখন থেকেই সঙ্গে রাখা যায়, কোনো সারি দাঁড়ানোর বহু আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Claim and the Date",
+          "bn": "দাবি আর নির্ধারিত দিন"
+        },
+        "p": [
+          {
+            "en": "Bal za'amtum allan naj'ala lakum maw'ida: but you claimed that We would never make an appointment for you. At-Tabari says the sentence is worded as an address to all while only some are meant. Among those who come to the Resurrection are prophets, messengers, and believers in Allah, His messengers and the raising. It is known, he says, that no such words will be said to people who held Allah's promise true in this world and were certain of the Hour. They are said only to those who denied it.",
+            "bn": "বাল যা'আমতুম আল্লান নাজ'আলা লাকুম মাও'ইদা: অথচ তোমরা দাবি করতে, তোমাদের জন্য আমি কোনো নির্ধারিত সময় রাখবই না। তাবারী বলেন, বাক্যটির ভাষা সবাইকে সম্বোধনের, কিন্তু উদ্দেশ্য কেবল কিছু মানুষ। কিয়ামতে যাঁরা আসবেন তাঁদের মধ্যে নবী-রাসূলগণ আছেন, আর আছেন সেই মুমিনেরা, যাঁরা আল্লাহকে, তাঁর রাসূলগণকে ও পুনরুত্থানকে বিশ্বাস করেন। তিনি বলেন, এটা জানা কথা যে দুনিয়ায় যাঁরা আল্লাহর ওয়াদাকে সত্য মেনেছেন আর কিয়ামতে নিশ্চিত ছিলেন, তাঁদের এমন কথা বলা হবে না। এ কথা বলা হবে শুধু তাদের, যারা তা অস্বীকার করত।"
+          },
+          {
+            "en": "What had they denied? For at-Tabari, the raising after death and the gathering. Al-Muyassar says they thought no time would be set to raise them and repay them for their deeds. As-Sa'di puts the repayment first: you denied that deeds are recompensed, and you denied Allah's promise and His threat, and now you have seen it. Ibn Kathir paraphrases: you did not think that this would happen to you, or that it would be. As-Sa'di adds that the deniers are by then seeing it with their own eyes.",
+            "bn": "তারা ঠিক কী অস্বীকার করেছিল? তাবারীর মতে, মৃত্যুর পর পুনরুত্থান আর হাশর। মুয়াসসার বলে, তারা ভাবত তাদের উঠিয়ে আমলের প্রতিদান দেওয়ার কোনো সময় ঠিক করা হবে না। সা'দী প্রতিদানের কথাটাই আগে আনেন: তোমরা আমলের প্রতিদান মানতে না, আল্লাহর ওয়াদা মানতে না, তাঁর সাবধানবাণীও না, আর এখন তা দেখে নিলে। ইবন কাসীরের ভাষ্য: তোমরা ভাবোনি যে এমন কিছু তোমাদের উপর আসবে, বা এমন কিছু আদৌ ঘটবে। সা'দী যোগ করেন, অস্বীকারকারীরা ততক্ষণে তা নিজের চোখেই দেখছে।"
+          },
+          {
+            "en": "The same claim, with the same verb, opens 64:7: those who disbelieved claimed that they would never be raised; say, yes, by my Lord. Within this surah the owner of the garden had said that he did not think the Hour would come (18:36), and the word maw'id returns in 18:58 and 18:59, where an appointment is stated as a fact. These links are our own observation. The reflection on 18:58 tells how the commentators explain that later appointment.",
+            "bn": "একই দাবি, একই ক্রিয়া দিয়ে, আছে ৬৪:৭ আয়াতের শুরুতে: যারা কুফরি করেছে তারা দাবি করে, তাদের কখনো ওঠানো হবে না; বলুন, হ্যাঁ, আমার রবের কসম। এ সূরার ভেতরেই বাগানের মালিক বলেছিল, কিয়ামত হবে বলে সে মনে করে না (১৮:৩৬)। আর মাও'ইদ শব্দটি ফিরে আসে ১৮:৫৮ ও ১৮:৫৯ আয়াতে, সেখানে নির্ধারিত সময়ের কথা বলা হয়েছে নিশ্চিত সত্য হিসেবে। এই যোগসূত্রগুলো আমাদের নিজেদের পর্যবেক্ষণ। পরের সেই নির্ধারিত সময়কে তাফসীরকারেরা কীভাবে বোঝেন, তা আছে ১৮:৫৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "My Own Place in Line",
+          "bn": "সারিতে আমার নিজের জায়গা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a scene on that Day, and words that Allah will have said to people who denied it. It licenses nothing against any living person or community. Nobody has been given the task of telling another person which row he will stand in or which sentence he will hear. Whoever doubts today is still alive, and may yet come to certainty. And a believer troubled by the rebuke can recall at-Tabari's point that it is not addressed to those who held the promise true.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি সেই দিনের একটি দৃশ্যের বর্ণনা দেয়, আর যারা দিনটিকে অস্বীকার করত তাদের কী বলা হবে তা জানায়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। কে কোন সারিতে দাঁড়াবে, কে কোন বাক্যটি শুনবে, তা অন্যকে বলে দেওয়ার দায়িত্ব কাউকে দেওয়া হয়নি। আজ যার মনে সন্দেহ, সে এখনো বেঁচে আছে, একদিন তার মনে ইয়াকীন আসতেই পারে। আর এই ধমকে কোনো মুমিনের মন অস্থির হলে তাবারীর কথাটা মনে করা যায়: যারা ওয়াদাকে সত্য মেনেছে, কথাটা তাদের উদ্দেশে নয়।"
+          },
+          {
+            "en": "What is left is a question for the one who does believe. It is possible to affirm the appointment with the tongue and still arrange a whole year as if nothing had been fixed. As-Sa'di's short list helps here: the wealth, the family and the clan are not in the row, and the deeds are. So the time before the appointment has a use. A prayer said with attention, a debt repaid, a wrong put right quietly: these belong to the small number of things a person can still bring.",
+            "bn": "বাকি থাকে তার জন্য একটি প্রশ্ন, যে বিশ্বাস করে। মুখে সেই সাক্ষাতের কথা মেনেও পুরো একটা বছর এমনভাবে সাজানো যায়, যেন কিছুই ঠিক করা নেই। সা'দীর ছোট তালিকাটা এখানে কাজে লাগে: সারিতে সম্পদ নেই, পরিবার নেই, গোত্র নেই, কিন্তু আমল আছে। সাক্ষাতের আগের সময়টুকুর তাই দাম আছে। মন দিয়ে পড়া একটা নামায, শোধ করা একটা ঋণ, চুপচাপ শুধরে নেওয়া একটা অন্যায়: সঙ্গে আনার মতো অল্প যে কটা জিনিস মানুষের হাতে এখনো আছে, এগুলো তার মধ্যে পড়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "18:49": {
     "sections": [
       {
