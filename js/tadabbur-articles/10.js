@@ -7959,6 +7959,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:72": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Dare Went Unanswered",
+          "bn": "চ্যালেঞ্জের জবাব মেলেনি, তারপর"
+        },
+        "p": [
+          {
+            "en": "Fa-in tawallaytum fa-ma sa'altukum min ajr: so if you turn away, I have asked you for no wage. In sixteen Arabic words this verse closes the speech that Nuh (AS) began in 10:71, where he told his people to gather their plan and act against him without delay. Al-Biqa'i hears that moment behind the new sentence: if you turn away, after being unable to destroy me. The challenge is explained in the reflection on 10:71 and the outcome in that on 10:73. These are the last words we hear from him in this surah.",
+            "bn": "ফাইন তাওয়াল্লাইতুম ফামা সাআলতুকুম মিন আজর: তোমরা যদি মুখ ফিরিয়ে নাও, আমি তো তোমাদের কাছে কোনো পারিশ্রমিক চাইনি। ১০:৭১ আয়াতে নূহ (আঃ) যে কথা শুরু করেছিলেন, ষোলোটি আরবি শব্দের এ আয়াতে তা শেষ হয়। সেখানে তিনি কওমকে বলেছিলেন, পরিকল্পনা গুছিয়ে দেরি না করে আমার বিরুদ্ধে যা করার করো। বিকাঈ নতুন বাক্যটির পেছনে সেই মুহূর্তটাই শুনতে পান: আমাকে শেষ করতে না পেরে এখন যদি তোমরা মুখ ফেরাও। চ্যালেঞ্জটির ব্যাখ্যা আছে ১০:৭১ আয়াতের আলোচনায়, পরিণতির কথা ১০:৭৩ আয়াতের আলোচনায়। এ সূরায় তাঁর মুখের শেষ কথা এগুলোই।"
+          },
+          {
+            "en": "What does the turning consist of? Tawalli, says Ibn 'Atiyya, belongs first to the body and is then used for turning from ideas. At-Tabari names what they left: the truth, the oneness of Allah and sincere worship of Him. As-Sa'di weighs the exchange itself. You are not turning from something false to something true, he writes, but from a truth whose soundness is proved to a falsehood whose corruption is proved. The verse describes the people of Nuh (AS); it licenses nothing against any living person or community, nor may we point at someone near us and say that it means them.",
+            "bn": "এ মুখ ফেরানোটা আসলে কী? ইবন আতিয়্যা বলেন, 'তাওয়াল্লী' কথাটা মূলত শরীর ঘোরানোর, পরে কোনো ভাব বা কথা থেকে সরে যাওয়ার অর্থেও চলে। তারা কী ছেড়ে গেল, তাবারী তার নাম নেন: সত্য, আল্লাহর একত্বের স্বীকৃতি আর একনিষ্ঠভাবে তাঁর ইবাদত। সা'দী ওজন করেন বদলটাকেই। তোমরা বাতিল ছেড়ে হকের দিকে যাচ্ছ না, তিনি লেখেন। যাচ্ছ এমন হক ছেড়ে যার শুদ্ধতার প্রমাণ দাঁড়িয়ে আছে, এমন বাতিলের দিকে যার ভ্রষ্টতার প্রমাণও দাঁড়িয়ে আছে। আয়াতটি নূহ (আঃ)-এর কওমের কথা বলছে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না, কাছের কাউকে দেখিয়ে 'এ আয়াত তার কথাই বলছে' বলারও সুযোগ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An If About the Past",
+          "bn": "যা ঘটে গেছে, তা নিয়েই 'যদি'"
+        },
+        "p": [
+          {
+            "en": "The sentence opens with if, yet his people had already turned away. Their turning had happened and continued, Ibn 'Ashur says, so the if is there to make them admit something: if you have turned away, then you already know that I asked you for no wage. He compares 5:116, where 'Isa (AS) says to Allah, if I said it, You have known it. Abu as-Su'ud allows two senses, carrying on with the old turning, or a new one after what they had now seen of him.",
+            "bn": "বাক্যটা শুরু হয় 'যদি' দিয়ে, অথচ তাঁর কওম তো আগেই মুখ ফিরিয়েছে। ইবন আশূর বলেন, তাদের মুখ ফেরানো ঘটে গেছে এবং চলছেও। তাই এ 'যদি' তাদের মুখ থেকে একটা স্বীকৃতি আদায়ের জন্য: তোমরা যদি মুখ ফিরিয়েই থাকো, তবে তোমরা তো জানোই, আমি তোমাদের কাছে পারিশ্রমিক চাইনি। তিনি তুলনা টানেন ৫:১১৬ আয়াতের সঙ্গে, যেখানে ঈসা (আঃ) আল্লাহকে বলেন: আমি তা বলে থাকলে আপনি তো তা জানেনই। আবুস সুঊদ দুটি অর্থের জায়গা রাখেন: পুরোনো মুখ ফেরানোতেই লেগে থাকা, অথবা তাঁর মধ্যে এত কিছু দেখার পর নতুন করে মুখ ফেরানো।"
+          },
+          {
+            "en": "A step also seems to be missing. After if you turn away we expect a consequence, and what comes is a fact about money. Abu as-Su'ud supplies the link: if you turn away, then know that nothing in me justifies it, and that it leaves no mark on me. Al-Alusi adds that some scholars take the true answer as left unspoken, with its reason standing in its place. The unspoken words would be, then nothing drives you to it, or, then no harm comes to me.",
+            "bn": "মাঝখানে একটা ধাপও যেন বাদ পড়েছে। 'যদি মুখ ফেরাও' শুনলে আমরা একটা পরিণামের কথা আশা করি, অথচ আসে টাকাপয়সার একটা তথ্য। যোগসূত্রটা ধরিয়ে দেন আবুস সুঊদ: মুখ ফেরালে জেনে রাখো, আমার মধ্যে এমন কিছু নেই যা একে ন্যায্য করে, আর এতে আমার গায়ে কোনো আঁচও লাগে না। আলূসী আরও জানান, কারও কারও মতে আসল জবাবটা উহ্য, আর তার জায়গায় বসেছে তার কারণ। উহ্য কথাটা হতে পারে: তবে এর পেছনে তোমাদের কোনো কারণ নেই। অথবা: তবে আমার কোনো ক্ষতি নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Excuse, or No Loss",
+          "bn": "অজুহাত নেই, নাকি ক্ষতি নেই"
+        },
+        "p": [
+          {
+            "en": "Those two links are two explanations of the line. In the first, Nuh (AS) removes an excuse. At-Tabari has him say that the neglect is theirs and not through any cause from his side. Al-Qurtubi: it is not because I asked you for a wage, so that repaying me weighs on you. As-Sa'di puts into words what they might have said: this man came to take our wealth.",
+            "bn": "ওই দুটি যোগসূত্রই আসলে কথাটির দুটি ব্যাখ্যা। প্রথমটিতে নূহ (আঃ) একটা অজুহাত সরিয়ে দিচ্ছেন। তাবারীর ভাষ্যে তিনি বলেন, গাফিলতি তোমাদেরই, আমার দিক থেকে তার কোনো কারণ ঘটেনি। কুরতুবীর ভাষ্যে: এমন তো নয় যে আমি পারিশ্রমিক চেয়েছি আর তা শোধ করা তোমাদের কাছে ভারী লাগছে। তারা কী বলতে পারত, সা'দী সেটাই মুখে এনে দেন: এ লোক এসেছে আমাদের ধনসম্পদ নিতে।"
+          },
+          {
+            "en": "In the second, he tells them what their turning cannot do to him. Abu Hayyan: I do not mind you, for it does not harm me in myself, nor does it cut off any gift of yours. Al-Mawardi leaves both open: no wage that you would find heavy and so refuse, or no wage whose loss would weigh on me. Ar-Razi offers the second as a view of his own. We fear people, he says, for the harm they may do or the benefit they may withhold. The words before showed that he did not fear the first, and these show that he did not fear the other.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় তিনি জানাচ্ছেন, তাদের মুখ ফেরানো তাঁর কী করতে পারে না। আবু হাইয়ানের ভাষ্যে: আমি তোমাদের পরোয়া করি না। এতে আমার নিজের কোনো ক্ষতি হয় না, তোমাদের কোনো দানও বন্ধ হয় না। মাওয়ার্দী দুটি সম্ভাবনাই খোলা রাখেন: এমন পারিশ্রমিক চাইনি যা ভারী লাগায় তোমরা সাড়া দিচ্ছ না, অথবা এমন কিছু চাইনি যা হাতছাড়া হলে আমার কষ্ট হবে। রাযী দ্বিতীয়টিকে আনেন নিজের একটি মত হিসেবে। তিনি বলেন, মানুষকে মানুষ ভয় পায় হয় সে ক্ষতি করবে বলে, নয়তো সুবিধা বন্ধ করে দেবে বলে। আগের কথায় দেখা গেছে তিনি প্রথমটিকে ভয় পাননি, আর এ কথায় দেখা গেল অন্যটিকেও না।"
+          },
+          {
+            "en": "This page does not choose between them; Abu as-Su'ud says the clause that follows suits both. Ar-Razi also relates from the commentators what the refusal does for the message: when a person is free of greed, his words act more strongly on the heart. The same refusal in its sister verses is explained in the reflections on 11:29, 26:109 and 34:47.",
+            "bn": "এ পাতা দুটির কোনো একটিকে বেছে নিচ্ছে না। আবুস সুঊদ বলেন, পরের কথাটা দুটির সঙ্গেই মেলে। পারিশ্রমিক না চাওয়ায় দাওয়াতের কী লাভ হয়, মুফাসসিরদের সূত্রে রাযী তা-ও জানান: মানুষ যখন লোভমুক্ত হয়, তার কথা অন্তরে বেশি দাগ কাটে। একই রকম কথা অন্য যেসব আয়াতে এসেছে, তার ব্যাখ্যা আছে ১১:২৯, ২৬:১০৯ ও ৩৪:৪৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Upon Allah, Because He Promised",
+          "bn": "পুরস্কার আল্লাহর জিম্মায়, তাঁরই ওয়াদায়"
+        },
+        "p": [
+          {
+            "en": "In ajriya illa 'ala Allah: my wage is upon none but Allah. Mujahid, in Ibn Abi Hatim, explains ajri as my recompense. It may sound like the last clause repeated, but Ibn 'Ashur says it widens it, and at-Tabari spells out the sense: not upon you, my people, and not upon others. Az-Zamakhshari says this is the reward Allah will give him in the Hereafter, and that the sense is, I counselled you only for the Face of Allah.",
+            "bn": "ইন আজরিয়া ইল্লা আলাল্লাহ: আমার পারিশ্রমিক তো কেবল আল্লাহরই কাছে। ইবন আবী হাতিমের বর্ণনায় মুজাহিদ 'আজরী' শব্দের অর্থ করেন, আমার প্রতিদান। শুনতে আগের কথাটারই পুনরাবৃত্তি মনে হতে পারে। কিন্তু ইবন আশূর বলেন, এতে কথাটার পরিধি আরও বাড়ল। তাবারী অর্থটা খুলে বলেন: হে আমার কওম, তোমাদের উপর নয়, অন্য কারও উপরও নয়। যামাখশারীর মতে এ হলো সেই সওয়াব, যা আল্লাহ তাঁকে আখিরাতে দেবেন। মানে দাঁড়ায়: তোমাদের কল্যাণের কথা বলেছি কেবল আল্লাহর চেহারার উদ্দেশে।"
+          },
+          {
+            "en": "How can a wage be upon Allah? Ibn 'Ashur answers that it is a right because Allah promised it, and He does not break His promise. Al-Alusi passes on a scholar's remark about what Nuh (AS) did not say. He did not say, I ask my wage only from Allah. He said it is upon Him, which points to His generosity, for He rewards whether He is asked or not. Nor does the people's answer change it. He rewards me for it, in Abu as-Su'ud's paraphrase, whether you believe or turn away.",
+            "bn": "পারিশ্রমিক আল্লাহর জিম্মায়, এ কথা বলা যায় কীভাবে? ইবন আশূরের জবাব: এটা হক হয়েছে আল্লাহ ওয়াদা করেছেন বলে, আর তিনি ওয়াদার খেলাফ করেন না। নূহ (আঃ) যা বলেননি, তা নিয়ে এক আলেমের একটি কথা আলূসী তুলে ধরেন। তিনি বলেননি, আমি পারিশ্রমিক চাই কেবল আল্লাহর কাছে। বলেছেন, তা আল্লাহর জিম্মায়। এতে আল্লাহর উদারতার ইশারা আছে, কারণ চাওয়া হোক বা না হোক, তিনি প্রতিদান দেন। কওমের সাড়াতেও এর হেরফের হয় না। আবুস সুঊদের ভাষ্যে: তোমরা ঈমান আনো বা মুখ ফেরাও, তিনি আমাকে এর প্রতিদান দেবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Commanded, Even if Alone",
+          "bn": "পাশে কেউ না থাকলেও আদেশ আদেশই"
+        },
+        "p": [
+          {
+            "en": "Wa-umirtu: and I have been commanded. At-Tabari supplies the One who commands, my Lord. What has this command to do with their turning away? Ibn 'Ashur ties it to the same if: should you turn away, I have been commanded to be of the Muslims, that is, to follow the true religion even if I were alone. It leaves them no hope, he says, that by all agreeing to reject him they could blunt his resolve.",
+            "bn": "ওয়া উমিরতু: আর আমাকে আদেশ করা হয়েছে। কে আদেশ করেছেন, তাবারী তা বলে দেন: আমার রব। কিন্তু তাদের মুখ ফেরানোর সঙ্গে এ আদেশের সম্পর্ক কী? ইবন আশূর একে জুড়ে দেন ওই একই 'যদি'র সঙ্গে: তোমরা যদি মুখ ফেরাও, আমাকে তো আদেশ করা হয়েছে মুসলিমদের একজন হতে। অর্থাৎ একেবারে একা হলেও সত্য দ্বীন মেনে চলতে। তাঁর মতে এতে তাদের আশা শেষ হয়ে যায়। সবাই একজোট হয়ে প্রত্যাখ্যান করলেও তাঁর দৃঢ়তায় ধার কমবে না।"
+          },
+          {
+            "en": "At-Tabari hears a reason in the clause as well: because of this I call you to it, and by His command I tell you to leave the idols. As-Sa'di hears a proof of honesty. I have not told you to do a thing and then gone against it myself, he has Nuh (AS) say; I am the first to enter, and the first to do what I told you. Put together, and the pairing is ours, one clause shows that he takes nothing from them, and the next that he asks nothing of them which was not first asked of him.",
+            "bn": "তাবারী কথাটিতে একটা কারণও শুনতে পান: এ জন্যই আমি তোমাদের সেদিকে ডাকি, আর তাঁরই আদেশে মূর্তি ছাড়তে বলি। সা'দী শোনেন সততার প্রমাণ। তাঁর ভাষ্যে নূহ (আঃ) বলছেন: এমন তো নয় যে তোমাদের একটা কাজের আদেশ দিয়ে নিজে তার উল্টোটা করছি। আমিই সবার আগে এতে প্রবেশ করেছি, যা করতে বলেছি আমিই তা প্রথম করছি। দুটি কথাকে পাশাপাশি রাখা আমাদের নিজেদের পর্যবেক্ষণ: প্রথমটি দেখায়, তিনি তাদের কাছ থেকে কিছু নিচ্ছেন না। পরেরটি দেখায়, তিনি তাদের কাছে এমন কিছু চাইছেন না যা আগে তাঁর নিজের কাছে চাওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What He Meant by Muslims",
+          "bn": "মুসলিম বলতে তিনি কী বোঝালেন"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Abbas (RA), in Ibn Abi Hatim, explains the word here as those who affirm Allah's oneness. Al-Baghawi says the believers, then adds, as something said, those who surrender to Allah's command. For at-Tabari they yield to Him in obedience and follow what He commands and forbids. Ibn 'Atiyya gives the fullest account: Islam and the upright religion, which is affirming His oneness, obeying Him and preparing to meet Him.",
+            "bn": "ইবন আবী হাতিমের বর্ণনায় ইবন আব্বাস (রাঃ) এখানে শব্দটির অর্থ করেন: যারা আল্লাহকে এক বলে মানে। বাগাভী বলেন মুমিনরা, তারপর 'বলা হয়েছে' বলে যোগ করেন: যারা আল্লাহর আদেশের সামনে নিজেকে সঁপে দেয়। তাবারীর কাছে তারা সেসব মানুষ, যারা আনুগত্যে তাঁর সামনে নত হয়, তাঁর আদেশ-নিষেধ মেনে চলে। সবচেয়ে ভরাট বর্ণনা ইবন আতিয়্যার: ইসলাম ও সরল দ্বীন, যার মানে আল্লাহর একত্ব মানা, তাঁর আনুগত্যে আমল করা আর তাঁর সঙ্গে সাক্ষাতের প্রস্তুতি নেওয়া।"
+          },
+          {
+            "en": "Ar-Razi sets out two views of the clause. One: whether you accept Islam or not, I am commanded to be upon it. The other: I am commanded to surrender to whatever reaches me because of this call. He finds the second more fitting, since Nuh (AS) had just said, carry it out on me. Abu as-Su'ud also gives two, submitting to Allah's judgement, or surrendering to every trial met in obeying Him, and states no preference.",
+            "bn": "কথাটি নিয়ে রাযী দুটি মত রাখেন। একটি: তোমরা ইসলাম কবুল করো বা না করো, আমাকে এর উপর থাকার আদেশ করা হয়েছে। অন্যটি: এ দাওয়াতের কারণে আমার উপর যা-ই আসুক, তা মাথা পেতে নিতে আমাকে আদেশ করা হয়েছে। এখানে দ্বিতীয়টিই তাঁর কাছে বেশি মানানসই, কারণ নূহ (আঃ) একটু আগেই বলেছেন, আমার উপর তা চালাও। আবুস সুঊদও দুটি অর্থ দেন: আল্লাহর ফয়সালা মেনে নেওয়া, অথবা তাঁর আনুগত্যের পথে আসা প্রতিটি পরীক্ষার সামনে আত্মসমর্পণ। কোনটি তাঁর পছন্দ, তা বলেন না।"
+          },
+          {
+            "en": "There is also the small word min, of. Nuh (AS) does not say, to be a Muslim. Ibn 'Ashur says that of the Muslims states the quality more strongly. Al-Biqa'i hears fellowship in it: what is theirs is mine, what is upon them is upon me, and in Islam they and I are equal. He adds that Nuh (AS) left them no ground to suspect that he wanted them as servants of his own.",
+            "bn": "ছোট্ট 'মিন' শব্দটিও খেয়াল করার মতো, যার অর্থ 'মধ্য থেকে'। নূহ (আঃ) বলেননি, আমাকে মুসলিম হতে বলা হয়েছে। বলেছেন, মুসলিমদের একজন হতে। ইবন আশূরের মতে গুণটি এভাবে বললে জোর বেশি হয়। বিকাঈ এতে শোনেন একাত্মতার সুর: তাদের যা প্রাপ্য আমারও তা-ই, তাদের উপর যে দায় আমার উপরও সেই দায়, ইসলামে তারা আর আমি সমান। তিনি আরও বলেন, অনুসারী বানিয়ে তাদের গোলাম করতে চান, এমন সন্দেহের কোনো সুযোগ নূহ (আঃ) রাখেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said on Land, Said in Water",
+          "bn": "ডাঙায় বলা কথা, পানিতে বলা কথা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives most of his comment to this clause. Islam, he says, is the religion of all the prophets from first to last, though their laws varied, and he cites 5:48. He gathers verses in which Ibrahim, Ya'qub, Yusuf and Musa (AS) speak in this way, with others after them, ending with the Prophet ﷺ in 6:162 and 6:163. He closes with a hadith likening the prophets to one father's sons; the reflection on 42:13 gives the fuller wording in Sahih al-Bukhari (3443).",
+            "bn": "ইবন কাসীরের আলোচনার বেশির ভাগই এ কথাটি নিয়ে। তিনি বলেন, প্রথম থেকে শেষ পর্যন্ত সব নবীর দ্বীন ইসলাম, যদিও তাঁদের শরীয়ত ছিল আলাদা। দলিল আনেন ৫:৪৮ আয়াত। এরপর একে একে আনেন সেসব আয়াত, যেখানে ইবরাহীম, ইয়াকূব, ইউসুফ ও মূসা (আঃ) এভাবেই কথা বলেছেন, তাঁদের পরে আরও অনেকে। শেষে আসেন নবী ﷺ, ৬:১৬২ ও ৬:১৬৩ আয়াতে। সবার শেষে তিনি আনেন একটি হাদীস, যাতে নবীদের তুলনা করা হয়েছে এক পিতার সন্তানদের সঙ্গে। সহীহ বুখারীর (৩৪৪৩) পূর্ণতর ভাষ্য আছে ৪২:১৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Surah Yunus has a thread of its own. Nuh (AS) uses this word here, and Musa (AS) in 10:84, which Ibn Kathir also cites, telling his people to rely on Allah if they are Muslims. What follows is our own observation. In 10:90 Pharaoh, as he drowns, ends with min al-muslimin, the very words that end this verse, and only the words are alike. Nuh (AS) said them as one under command, while his people still wished him harm. Pharaoh said them when the sea had left him nothing else, and 10:91 gives the reply.",
+            "bn": "সূরা ইউনুসের ভেতরেও একটা সুতা আছে। শব্দটি আসে এখানে নূহ (আঃ)-এর মুখে, আর ১০:৮৪ আয়াতে মূসা (আঃ)-এর মুখে। সে আয়াত ইবন কাসীরও আনেন। সেখানে মূসা (আঃ) কওমকে বলেন, মুসলিম হয়ে থাকলে আল্লাহর উপর ভরসা করো। এর পরের পর্যবেক্ষণটি আমাদের নিজেদের। ১০:৯০ আয়াতে ডুবতে ডুবতে ফেরাউনের কথা শেষ হয় 'মিনাল মুসলিমীন' দিয়ে, ঠিক যে শব্দে এ আয়াত শেষ হয়েছে। মিল শুধু শব্দেই। নূহ (আঃ) তা বলেছিলেন আদেশপ্রাপ্ত একজন হিসেবে, যখন তাঁর কওম তখনো তাঁর ক্ষতি চাইছিল। ফেরাউন বলেছিল যখন সাগর তার জন্য আর কিছু বাকি রাখেনি। তার জবাব আছে ১০:৯১ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Blame on Paid Teachers",
+          "bn": "বেতনভোগী শিক্ষকের দোষ নেই"
+        },
+        "p": [
+          {
+            "en": "Az-Zamakhshari ties the word Muslims back to the wage: those who take nothing for teaching the religion and seek no worldly gain by it. Al-Alusi reports that others left this reading as somewhat strained and took the word as plain submission. An-Nasafi sees in the verse a proof against taking pay for teaching the Qur'an and religious knowledge. That inference is his. Jurists differ on that question, and the reflection on 2:41 sets out both sides.",
+            "bn": "যামাখশারী মুসলিম শব্দটিকে জুড়ে দেন আগের পারিশ্রমিকের কথার সঙ্গে: যারা দ্বীন শিখিয়ে কিছু নেয় না, তা দিয়ে দুনিয়াও চায় না। আলূসী জানান, এতে কিছুটা টানাটানি আছে বলে অন্যরা এ ব্যাখ্যা ছেড়ে দিয়েছেন আর শব্দটিকে ধরেছেন সাধারণ আত্মসমর্পণের অর্থে। নাসাফী এ আয়াতে কুরআন ও দ্বীনি ইলম শিখিয়ে পারিশ্রমিক নেওয়ার বিপক্ষে দলিল দেখেন। এ কথা তাঁর নিজের। এ প্রশ্নে ফকীহদের মতভেদ আছে, আর দুই পক্ষের কথা আছে ২:৪১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "In Sahih Muslim (1045) Ibn as-Sa'idi al-Maliki says: \"'Umar ibn al-Khattab (RA) put me in charge of the charity. When I had finished with it and handed it to him, he ordered a payment for me. I said: I worked only for Allah, and my wage is upon Allah. He said: Take what you have been given, for I worked in the time of the Messenger of Allah ﷺ and he paid me. I said the same as you, and the Messenger of Allah ﷺ said to me: When you are given something without asking, eat and give in charity\" (our translation).",
+            "bn": "সহীহ মুসলিমে (১০৪৫) ইবনুস সাইদী আল-মালিকী বলেন: 'উমর ইবনুল খাত্তাব (রাঃ) আমাকে সদকার দায়িত্ব দিলেন। কাজ শেষ করে তা তাঁর হাতে তুলে দিলে তিনি আমাকে পারিশ্রমিক দিতে বললেন। আমি বললাম, আমি তো কাজ করেছি কেবল আল্লাহর জন্য, আর আমার পারিশ্রমিক আল্লাহর কাছে। তিনি বললেন, তোমাকে যা দেওয়া হয়েছে নাও। রাসূলুল্লাহ ﷺ-এর যুগে আমিও কাজ করেছিলাম, আর তিনি আমাকে পারিশ্রমিক দিয়েছিলেন। আমিও তোমার মতোই বলেছিলাম। তখন রাসূলুল্লাহ ﷺ আমাকে বললেন: না চাইতেই তোমাকে কিছু দেওয়া হলে খাও এবং সদকা করো' (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "No commentary read here brings this narration to the verse; we do, because its speaker uses almost the words of Nuh (AS). He could say my wage is upon Allah and still be told to take his pay. As we read it, and this is no ruling, there is no clash: Nuh (AS) speaks of what he asked of those he called, not of what a worker is given. The verse does not accuse a teacher, imam or mu'adhdhin who is paid and works for Allah, and nobody should use it to shame them.",
+            "bn": "এখানে দেখা কোনো তাফসীর বর্ণনাটি এ আয়াতে আনেনি। এনেছি আমরা, কারণ বর্ণনাকারীর কথা প্রায় নূহ (আঃ)-এর কথারই মতো। তিনি বলতে পেরেছেন 'আমার পারিশ্রমিক আল্লাহর কাছে', তবু তাঁকে প্রাপ্যটা নিতে বলা হয়েছে। আমরা যেভাবে বুঝি, আর এটা কোনো ফতোয়া নয়, এখানে কোনো বিরোধ নেই: নূহ (আঃ) বলছেন, যাদের ডেকেছেন তাদের কাছে তিনি কী চেয়েছেন। কাজ করে কেউ কী পায়, সে কথা বলছেন না। যে শিক্ষক, ইমাম বা মুয়াজ্জিন বেতন নেন আর আল্লাহর জন্যই কাজ করেন, এ আয়াত তাঁকে অভিযুক্ত করে না। তাঁদের লজ্জা দিতে এ আয়াত ব্যবহার করাও কারও উচিত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When My Words Are Waved Away",
+          "bn": "আমার কথা কেউ যখন শোনে না"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here reports an occasion of revelation. Ar-Razi's reading, to surrender to whatever reaches me, is about a prophet and his mission. It does not tell anyone who is being harmed, at home or elsewhere, to stay and bear it. Whoever is in that position may seek safety and the help of others.",
+            "bn": "এখানে দেখা কোনো তাফসীরেই এ আয়াত নাযিলের আলাদা কোনো উপলক্ষ নেই। রাযীর ব্যাখ্যা, যা-ই আসুক তা মাথা পেতে নেওয়া, একজন নবী আর তাঁর রিসালাতের দায়িত্ব নিয়ে। ঘরে বা বাইরে যার উপর জুলুম চলছে, তাকে সেখানে পড়ে থেকে সয়ে যেতে এ কথা বলে না। এমন অবস্থায় যিনি আছেন, তিনি নিরাপত্তা খুঁজতে পারেন, অন্যের সাহায্যও চাইতে পারেন।"
+          },
+          {
+            "en": "Most of us know a smaller version: a friend, a child or a colleague hears our advice and walks off. The two clauses of Nuh (AS) suggest two checks, and the application is ours. Did I want something for it, such as thanks or being proved right? Then part of the hurt is an unpaid bill. And am I still doing what I asked of them? Al-Mawardi says his reward was already earned by calling them, whether they answered or refused. O Allah, let what I say be for You, and keep me among those who submit to You, whoever turns away.",
+            "bn": "এর ছোট একটা রূপ আমাদের বেশির ভাগেরই চেনা: বন্ধু, সন্তান বা সহকর্মী উপদেশ শুনে চলে গেল। নূহ (আঃ)-এর দুটি কথা থেকে নিজেকে যাচাইয়ের দুটি প্রশ্ন পাওয়া যায়, প্রয়োগটা আমাদের। এর বদলে আমি কি কিছু চেয়েছিলাম, যেমন ধন্যবাদ, কিংবা আমিই ঠিক ছিলাম এ স্বীকৃতি? তাহলে কষ্টের একটা অংশ আসলে না-পাওয়া পাওনার। আর তাদের যা করতে বলেছি, নিজে কি তা এখনো করছি? মাওয়ার্দী বলেন, তারা সাড়া দিক বা না দিক, ডাকার মধ্য দিয়েই তাঁর পুরস্কার পাওয়া হয়ে গেছে। হে আল্লাহ, আমার কথা যেন আপনার জন্যই হয়। আর যে-ই মুখ ফেরাক, আমাকে আপনার কাছে আত্মসমর্পণকারীদের মধ্যে রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "10:73": {
     "sections": [
       {

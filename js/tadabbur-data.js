@@ -83455,6 +83455,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not let other people's schemes rule your heart: Allah knows them all. Guard yourself, keep your own plans clean, and work for the home that comes last.",
     "lessonBn": "অন্যের ফন্দি যেন আপনার মনকে দখল করে না নেয়, আল্লাহ তার সবই জানেন। নিজেকে বাঁচান, নিজের পরিকল্পনা পরিষ্কার রাখুন, আর যে ঠিকানা সবার শেষে আসে তার জন্য কাজ করুন।"
+  },
+  "10:72": {
+    "reflectionEn": "He has spoken to them for centuries, and they may still walk off. What does he say at that moment? He does not plead and he does not curse. He says: I never asked you for payment; my reward is with Allah; and I have been commanded to be one of those who submit. In three short steps he is free of them, without having stopped caring. I think of the times my advice was brushed aside and how long it stung. Perhaps I had sent a quiet bill with it: thank me, agree with me, tell me I was right. This verse lets me tear up that bill. The good was for Allah, He knows of it, and I still have my own obedience to look after.",
+    "reflectionBn": "শত শত বছর ধরে তিনি তাদের বুঝিয়েছেন, তবু তারা হয়তো মুখ ফিরিয়েই চলে যাবে। সেই মুহূর্তে তিনি কী বলেন? কাকুতি-মিনতি নেই, অভিশাপও নেই। তিনি বলেন: তোমাদের কাছে কখনো পারিশ্রমিক চাইনি, আমার পুরস্কার আল্লাহর কাছে, আর আমাকে আদেশ করা হয়েছে আত্মসমর্পণকারীদের একজন হতে। ছোট ছোট তিনটি কথা, আর তাদের সাড়ার উপর তাঁর কোনো নির্ভরতা রইল না। অথচ দরদ কমেনি। আমার মনে পড়ে সেসব দিনের কথা, যখন আমার উপদেশ কেউ কানে তোলেনি আর কষ্টটা বহুদিন বিঁধে ছিল। হয়তো উপদেশের সঙ্গে চুপিচুপি একটা পাওনার হিসাবও পাঠিয়েছিলাম: আমাকে ধন্যবাদ দাও, আমার কথা মানো, বলো যে আমিই ঠিক। এ আয়াত আমাকে সেই হিসাব ছিঁড়ে ফেলতে শেখায়। ভালো কাজটা ছিল আল্লাহর জন্য, তিনি তা জানেন। আর আমার নিজের আনুগত্যের দিকে খেয়াল রাখা তো এখনো বাকি।",
+    "pointsEn": [
+      "When someone last ignored my advice, what exactly did I feel I was owed?",
+      "Is there a good deed I have slowed down or dropped because nobody noticed it?",
+      "What am I asking of my family or friends that I have not yet asked of myself?",
+      "If everyone around me stopped agreeing with me, which acts of worship would I still keep?",
+      "Have I ever waved away good advice by guessing at what the person wanted from me?"
+    ],
+    "pointsBn": [
+      "শেষবার কেউ যখন আমার উপদেশ শোনেনি, ঠিক কী পাওনা রয়ে গেল বলে আমার মনে হয়েছিল?",
+      "কেউ খেয়াল করেনি বলে কোন ভালো কাজটা আমি কমিয়ে দিয়েছি বা ছেড়েই দিয়েছি?",
+      "পরিবার বা বন্ধুদের কাছে আমি এমন কী চাইছি, যা নিজের কাছে এখনো চাইনি?",
+      "চারপাশের সবাই আমার সঙ্গে একমত হওয়া বন্ধ করলে কোন কোন ইবাদত আমি তবু ধরে রাখতাম?",
+      "কেউ আমার কাছে কী চায় তা আন্দাজ করে নিয়ে কখনো কি তার ভালো উপদেশ উড়িয়ে দিয়েছি?"
+    ],
+    "lessonEn": "Give good advice without sending a bill. If people turn away, your reward is still with Allah, and your own obedience is still yours to keep.",
+    "lessonBn": "ভালো উপদেশ দিন, বিনিময়ের হিসাব না রেখে। মানুষ মুখ ফিরিয়ে নিলেও আপনার পুরস্কার আল্লাহর কাছেই আছে, আর নিজের আনুগত্য ধরে রাখার দায়িত্ব আপনারই।"
   }
 };
 
