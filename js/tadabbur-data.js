@@ -81597,6 +81597,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep working while the good season lasts, take what you need and leave the rest whole, and when someone asks for an answer, give them useful advice along with it.",
     "lessonBn": "ভালো সময় যতদিন আছে কাজ করে যান, যতটুকু দরকার নিয়ে বাকিটা আস্ত রেখে দিন। আর কেউ জবাব চাইলে জবাবের সঙ্গে কাজে লাগার মতো পরামর্শও দিন।"
+  },
+  "59:8": {
+    "reflectionEn": "They had homes once, and belongings, and streets that knew them. Then they were driven out, and the verse counts the loss plainly: their homes and their property. What it tells next is not what they lacked but what they were looking for: bounty from Allah, and His pleasure. Poor as they were, they were still helping Allah's cause and His Messenger ﷺ. Then comes the name Allah gives them: the truthful. Whatever that name takes in, it stands beside a home left behind and a hand still helping. Perhaps less has been asked of me. When something dear is taken from me, what am I still seeking? And when I say that I believe, what in my week would bear it out?",
+    "reflectionBn": "একদিন তাঁদেরও ঘর ছিল, জিনিসপত্র ছিল, চেনা পথঘাট ছিল। তারপর তাঁদের বের করে দেওয়া হলো। কী কী হারাল, আয়াত তা সোজাসুজি গুনে দেখায়: ঘরবাড়ি আর ধনসম্পদ। এরপর আয়াত তাঁদের অভাবের তালিকা দেয় না, বলে তাঁরা কী খুঁজছিলেন: আল্লাহর অনুগ্রহ আর তাঁর সন্তুষ্টি। এত অভাবেও তাঁরা আল্লাহর দ্বীন আর তাঁর রাসূল ﷺ-কে সাহায্য করে যাচ্ছিলেন। শেষে আল্লাহ তাঁদের একটি নাম দেন: সত্যবাদী। এ নামের ভেতরে যা-ই থাকুক, তার পাশেই আছে ছেড়ে আসা ঘর আর তখনো সাহায্যে বাড়ানো হাত। আমার কাছে হয়তো এর চেয়ে কম চাওয়া হয়েছে। প্রিয় কিছু হাতছাড়া হলে আমি তখনো কী খুঁজি? আর যখন বলি আমি ঈমান এনেছি, আমার এই সপ্তাহের কোন কাজটা সে কথার পক্ষে দাঁড়াবে?",
+    "pointsEn": [
+      "If my house and savings were gone tomorrow, what would I still be looking for from Allah?",
+      "Which thing do I say I believe that nobody could guess from the way I live?",
+      "When I meet someone who has lost their home, do I see only what they need, or also what they can give?",
+      "Have I put off helping in a good cause until I have more, when I could begin with what I have?",
+      "Is there someone I am making feel unwelcome, at home, at work or in my street, until leaving seems their only choice?"
+    ],
+    "pointsBn": [
+      "কাল যদি আমার ঘর আর জমানো টাকা না থাকে, আল্লাহর কাছে তখনো আমি কী খুঁজব?",
+      "মুখে বলি বিশ্বাস করি, অথচ আমার চলাফেরা দেখে কেউ আন্দাজ করতে পারবে না, এমন কথা কোনটা?",
+      "ঘরহারা কারও সঙ্গে দেখা হলে আমি কি শুধু তার অভাবটাই দেখি, নাকি সে কী দিতে পারে তা-ও দেখি?",
+      "হাতে আরও কিছু এলে তারপর সাহায্য করব, এই ভেবে কি কোনো ভালো কাজ ফেলে রেখেছি? যা আছে তা দিয়েই কি শুরু করা যেত না?",
+      "ঘরে, কাজের জায়গায় বা পাড়ায় আমি কি কাউকে এমন পর করে দিচ্ছি যে চলে যাওয়া ছাড়া তার সামনে আর পথ থাকছে না?"
+    ],
+    "lessonEn": "When something dear is taken from you, keep seeking Allah's bounty and His pleasure, go on helping what is good, and let your deeds show that your words were true.",
+    "lessonBn": "প্রিয় কিছু হাতছাড়া হলেও আল্লাহর অনুগ্রহ আর সন্তুষ্টি খুঁজতে থাকুন, ভালো কাজে সাহায্য করে যান, আর আপনার কথা যে সত্য ছিল তা কাজে দেখান।"
   }
 };
 

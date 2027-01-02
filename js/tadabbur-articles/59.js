@@ -783,6 +783,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "59:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Sentence Starting With For",
+          "bn": "বাক্যের শুরুতেই ‘জন্য’"
+        },
+        "p": [
+          {
+            "en": "Li-l-fuqara'i al-muhajirin: for the poor who emigrated. The verse opens with for, and does not say what is for them. The verse before it, 59:7, named who receives the wealth Allah returned to His Messenger ﷺ, so that it should not pass round among the rich. At-Tabari hears 59:8 finish that thought: but that it should be for the poor emigrants. The Muyassar reads a further group: they too are given from that wealth. As-Sa'di hears the wisdom behind the arrangement: these are people fit to be helped, who deserve to have it set aside for them.",
+            "bn": "'লিল ফুকারাইল মুহাজিরীন': দরিদ্র মুহাজিরদের জন্য। আয়াত শুরু হয় 'জন্য' দিয়ে, অথচ কী তাঁদের জন্য, তা খুলে বলে না। আগের আয়াত ৫৯:৭ জানিয়েছে, আল্লাহ তাঁর রাসূল ﷺ-কে যে সম্পদ ফিরিয়ে দিয়েছেন তা কারা পাবেন, যাতে তা শুধু ধনীদের হাতে না ঘোরে। তাবারীর কাছে ৫৯:৮ সেই কথাটাই শেষ করে: বরং তা যেন হয় দরিদ্র মুহাজিরদের জন্য। মুয়াসসার এখানে আরেকটি দল দেখে: সেই সম্পদ থেকে তাঁদেরও দেওয়া হয়। সা'দী দেখেন এই বণ্টনের হিকমত: এঁরা সাহায্য পাওয়ার যোগ্য, এঁদের জন্য তা আলাদা করে রাখাই সাজে।"
+          },
+          {
+            "en": "Al-Qurtubi lists further ways to attach the phrase, under the words it is said. It may explain the kin, orphans, needy and wayfarers already named: the wealth is theirs because they are poor, emigrants and driven from their homes. It may be another item with its and left out, as in, this money is for Zayd, for Bakr, for so-and-so. Or it may reach back to Allah giving His messengers power over whom He wills (59:6), or to His severe punishment (59:7), falling on disbelievers on the emigrants' account. He sets these side by side and names no one for them.",
+            "bn": "কথাটা কিসের সঙ্গে জুড়বে, কুরতুবী তার আরও কয়েকটি পথ আনেন 'বলা হয়' বলে। হতে পারে, আগে যে আত্মীয়, ইয়াতীম, মিসকীন আর মুসাফিরের নাম এসেছে, এ তারই ব্যাখ্যা: সম্পদ তাঁদের, কারণ তাঁরা দরিদ্র, মুহাজির এবং ঘর থেকে বিতাড়িত। হতে পারে এটি তালিকারই আরেকটি নাম, মাঝের 'আর' শব্দটি উহ্য, যেমন বলা হয়: এ টাকা যায়দের জন্য, বকরের জন্য, অমুকের জন্য। আবার কথাটা পেছনে গিয়ে জুড়তে পারে আল্লাহ যাদের উপর ইচ্ছা তাঁর রাসূলদের কর্তৃত্ব দেন, সে কথার সঙ্গে (৫৯:৬)। কিংবা তাঁর কঠিন শাস্তির সঙ্গে (৫৯:৭), যা মুহাজিরদের কারণে কাফিরদের উপর পড়ে। কুরতুবী মতগুলো পাশাপাশি রাখেন, কোনোটির প্রবক্তার নাম বলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Emigrants Does It Mean?",
+          "bn": "কোন মুহাজিরদের কথা বলা হচ্ছে?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reports, with the words it was said, that the emigrants of Quraysh are meant, and brings Mujahid for it: what Allah returned to His Messenger ﷺ from Qurayza was assigned to the emigrants of Quraysh. Al-Qurtubi describes them by their motive and not by a tribe: the emigrants here are whoever emigrated to the Prophet ﷺ out of love for him and to support him. He also gives a number, a hundred men, without saying where it comes from. Ibn Kathir says of the people described in this verse that they are the chiefs of the emigrants.",
+            "bn": "তাবারী 'বলা হয়েছে' বলে জানান, এখানে কুরাইশের মুহাজিরদের কথা বলা হয়েছে। এর পক্ষে তিনি মুজাহিদের কথা আনেন: কুরাইযা থেকে আল্লাহ তাঁর রাসূল ﷺ-কে যা ফিরিয়ে দিয়েছিলেন, তা রাখা হয়েছিল কুরাইশের মুহাজিরদের জন্য। কুরতুবী তাঁদের চেনান গোত্র দিয়ে নয়, উদ্দেশ্য দিয়ে: এখানে মুহাজির তাঁরাই, যাঁরা নবী ﷺ-কে ভালোবেসে এবং তাঁকে সাহায্য করতে তাঁর কাছে হিজরত করেছেন। তিনি একটি সংখ্যাও দেন, ১০০ জন পুরুষ, তবে সংখ্যাটা কোথায় পেলেন তা বলেন না। আর ইবন কাসীরের কথায়, এ আয়াতে যাঁদের বর্ণনা, তাঁরা মুহাজিরদের সরদার।"
+          },
+          {
+            "en": "Qatada, whom at-Tabari, al-Qurtubi and al-Baghawi all carry, draws the portrait. In at-Tabari's wording these emigrants left homes, property, families and clans, went out for love of Allah and His Messenger ﷺ, and chose Islam with all the hardship in it. It was mentioned to us, he says, that a man would tie a stone over his belly to keep his back straight against hunger, and that a man would take a hollow in the ground in winter, having no other covering. This is a report Qatada had heard, not a saying of the Prophet ﷺ.",
+            "bn": "তাঁদের ছবি আঁকেন কাতাদা। তাঁর কথা তাবারী, কুরতুবী ও বাগাভী তিনজনই এনেছেন। তাবারীর ভাষ্যে এই মুহাজিররা ঘরবাড়ি, সম্পদ, পরিবার ও গোষ্ঠী ছেড়ে এসেছিলেন। বেরিয়েছিলেন আল্লাহ ও তাঁর রাসূল ﷺ-এর ভালোবাসায়, আর সব কষ্ট মেনে নিয়েই ইসলামকে বেছে নিয়েছিলেন। কাতাদা বলেন, আমাদের কাছে উল্লেখ করা হয়েছে, ক্ষুধায় পিঠ সোজা রাখতে একেকজন পেটে পাথর বেঁধে রাখতেন। শীতে কেউ কেউ মাটিতে গর্ত করে নিতেন, গায়ে দেওয়ার আর কিছু তাঁদের ছিল না। এটি কাতাদার শোনা বর্ণনা, নবী ﷺ-এর হাদীস নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A House, and Still Called Poor",
+          "bn": "ঘর আছে, তবু নাম দরিদ্র"
+        },
+        "p": [
+          {
+            "en": "Another early report does not picture them all with nothing. At-Tabari carries it from Sa'id ibn Jubayr and from Sa'id, the son of 'Abd ar-Rahman ibn Abza: there were people among the emigrants who had a house, a wife, a slave, and a camel on which to make hajj and go on campaign, and Allah still described them as poor and gave them a share in the zakah. Al-Qurtubi has nearly the same words, but names the other speaker as 'Abd ar-Rahman ibn Abza himself. On this report, to be called poor here is not the same as to own nothing.",
+            "bn": "প্রথম যুগের আরেকটি বর্ণনায় সবাই একেবারে নিঃস্ব নন। তাবারী তা আনেন সাঈদ ইবন জুবাইর থেকে, আর আবদুর রহমান ইবন আবযার ছেলে সাঈদ থেকে: মুহাজিরদের মধ্যে এমন লোকও ছিলেন যাঁর ঘর ছিল, স্ত্রী ছিল, দাস ছিল, আর ছিল একটি উট, যাতে চড়ে তিনি হজ করতেন ও অভিযানে যেতেন। তবু আল্লাহ তাঁদের দরিদ্র বলেছেন এবং যাকাতে তাঁদের অংশ রেখেছেন। কুরতুবীর ভাষ্যও প্রায় একই, তবে তিনি অপর বক্তার নাম দেন স্বয়ং আবদুর রহমান ইবন আবযা। এ বর্ণনা মানলে, এখানে দরিদ্র বলার মানে এই নয় যে তাঁদের কিছুই ছিল না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an comes to the word from the other end. Most of the emigrants, it says, had been well off in Makkah, and if what they left there had still been theirs, poor would not have been the word for them. From this it argues a point of law about who owned that property, not taken up here. A Companion's own measure of who counts among the poor emigrants, that of 'Abdullah ibn 'Amr (RA), is told in the reflection on 5:20. The man in the hollow and the man with the camel need not be made into one picture. The verse says poor, and does not say how poor.",
+            "bn": "মাআরিফুল কুরআন শব্দটার কাছে আসে উল্টো দিক থেকে। তার কথায়, বেশির ভাগ মুহাজির মক্কায় সচ্ছল ছিলেন। সেখানে ফেলে আসা সম্পদ যদি তখনো তাঁদেরই থাকত, তাহলে তাঁদের দরিদ্র বলা মানাত না। এখান থেকে তাফসীরটি আইনের একটি যুক্তি দেয়, সেই সম্পদের মালিক তখন কে; আমরা সে আলোচনায় যাচ্ছি না। দরিদ্র মুহাজির কাকে বলা যায়, তা নিয়ে সাহাবী আবদুল্লাহ ইবন আমর (রাঃ)-এর নিজের একটি মাপকাঠি আছে ৫:২০ আয়াতের আলোচনায়। গর্তে শীত কাটানো মানুষ আর উটের মালিক, দুজনকে জোর করে এক ছবিতে আনার দরকার নেই। আয়াত বলেছে দরিদ্র, কতটা দরিদ্র তা বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Put Out, and Setting Out",
+          "bn": "তাড়িয়ে দেওয়া, আবার নিজেই বেরোনো"
+        },
+        "p": [
+          {
+            "en": "Alladhina ukhriju min diyarihim wa-amwalihim: who were put out of their homes and their property. The verse does not say who did it. Al-Qurtubi does: the disbelievers of Makkah put them out, which he explains as driving them to the need to leave. The Muyassar says they forced them to go. Ibn Kathir words it from the other side: they went out of their homes and opposed their people, seeking Allah's pleasure. As-Sa'di too has them leave what they loved and were used to, homes, homelands, dear ones, friends and wealth. One departure is told as a wrong done to them, and as a choice they made.",
+            "bn": "'আল্লাযীনা উখরিজূ মিন দিয়ারিহিম ওয়া আমওয়ালিহিম': যাঁদের ঘরবাড়ি ও ধনসম্পদ থেকে বের করে দেওয়া হয়েছে। কে বের করল, আয়াত তা বলে না। কুরতুবী বলেন: মক্কার কাফিররা। বের করে দেওয়ার মানে তাঁর কাছে এই যে, তারা তাঁদের বেরিয়ে যেতে বাধ্য করেছিল। মুয়াসসারও বলে, কাফিররা তাঁদের চলে যেতে বাধ্য করে। ইবন কাসীর কথাটা বলেন অন্য দিক থেকে: আল্লাহর সন্তুষ্টির খোঁজে তাঁরা ঘর ছেড়ে বেরিয়েছেন, নিজের জাতির বিরুদ্ধে গেছেন। সা'দীর ভাষাতেও তাঁরা নিজেরাই ছেড়ে এসেছেন সব প্রিয় আর চেনা জিনিস: ঘর, দেশ, আপনজন, বন্ধু, সম্পদ। একই বিদায়, কোথাও তা তাঁদের উপর করা জুলুম, কোথাও তাঁদের নিজেদের বাছাই।"
+          },
+          {
+            "en": "Ma'arif states the charge against them: their only crime was that they had embraced Islam and supported the Messenger of Allah ﷺ. The reflection on 22:40 takes up that injustice, and 3:195 and 16:41 the leaving itself. The verse describes what some people of Makkah did to believers then. It licenses nothing against any living person or community: no hatred, no revenge, no taking of anyone's home or goods. If it asks something of a reader here, it is not to be the person who makes staying impossible for someone else.",
+            "bn": "তাঁদের অপরাধ কী ছিল, মাআরিফুল কুরআন তা বলে দেয়: তাঁরা ইসলাম গ্রহণ করেছিলেন আর রাসূলুল্লাহ ﷺ-কে সমর্থন করেছিলেন, এটুকুই। সেই জুলুমের কথা আছে ২২:৪০ আয়াতের আলোচনায়, আর ঘর ছাড়ার কথা আছে ৩:১৯৫ ও ১৬:৪১ আয়াতে। মক্কার কিছু মানুষ তখন মুমিনদের সঙ্গে যা করেছিল, আয়াত তারই বর্ণনা দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না: ঘৃণার নয়, প্রতিশোধের নয়, কারও ঘর বা সম্পদ কেড়ে নেওয়ারও নয়। এখানে পাঠকের কাছে যদি কিছু চাওয়ার থাকে, তা এই: আমার কারণে যেন কারও টিকে থাকা অসম্ভব হয়ে না ওঠে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Went Looking For",
+          "bn": "কীসের খোঁজে বেরিয়েছিলেন"
+        },
+        "p": [
+          {
+            "en": "Yabtaghuna fadlan mina Allahi wa-ridwana: seeking bounty from Allah, and pleasure. At-Tabari notes that the clause describes their state, so the seeking goes with the being driven out. Al-Baghawi explains bounty as provision. Al-Qurtubi takes the first word as gain in this world and the second as belonging to the Hereafter, the approval of their Lord. The Muyassar divides them the same way: provision in this world, His pleasure in the next. Ibn Kathir does not split the pair; he explains the whole as leaving home to seek what pleases Allah.",
+            "bn": "'ইয়াবতাগূনা ফাদলাম মিনাল্লাহি ওয়া রিদওয়ানা': আল্লাহর কাছে অনুগ্রহ ও সন্তুষ্টি খুঁজতে খুঁজতে। তাবারী ধরিয়ে দেন, বাক্যাংশটি তাঁদের তখনকার অবস্থা জানায়। অর্থাৎ বের করে দেওয়া আর এই খোঁজা চলেছে একসঙ্গে। বাগাভীর কাছে অনুগ্রহ মানে রিযক। কুরতুবী প্রথম শব্দটিকে নেন দুনিয়ার প্রাপ্তি হিসেবে, আর দ্বিতীয়টিকে আখিরাতের, অর্থাৎ রবের সন্তুষ্টি। মুয়াসসারও এভাবেই ভাগ করে: দুনিয়ায় রিযক, আখিরাতে তাঁর সন্তুষ্টি। ইবন কাসীর জোড়াটা ভাঙেন না। তাঁর কাছে পুরো কথার মানে, আল্লাহ যাতে খুশি হন তার খোঁজে ঘর ছাড়া।"
+          },
+          {
+            "en": "Ma'arif holds both sides together. They had no ulterior motive, it says, and sought only divine favour and good pleasure; yet fadl is normally used for worldly blessings, so they were also seeking the needs of this life in the shade of Islam. There is comfort in that reading. Someone who has lost everything still needs a room, a meal and a blanket, and asking Allah for them takes nothing away from sincerity. These examples are ours. What the verse itself shows is where these people turned to ask.",
+            "bn": "মাআরিফুল কুরআন দুই দিকই একসঙ্গে ধরে রাখে। তার কথায়, তাঁদের মনে অন্য কোনো মতলব ছিল না, তাঁরা চেয়েছিলেন শুধু আল্লাহর অনুগ্রহ আর সন্তুষ্টি। আবার ফাদল শব্দটি সাধারণত দুনিয়ার নিয়ামত বোঝায়। তাই ইসলামের ছায়ায় থেকে তাঁরা এ জীবনের প্রয়োজনটুকুও খুঁজছিলেন। এই ব্যাখ্যায় সান্ত্বনা আছে। যে সব হারিয়েছে, তারও তো মাথা গোঁজার ঠাঁই লাগে, খাবার লাগে, কম্বল লাগে। আল্লাহর কাছে সেসব চাইলে ইখলাস কমে যায় না। উদাহরণগুলো আমাদের। আয়াত নিজে যা দেখায় তা হলো, চাওয়ার জন্য এই মানুষগুলো কার দিকে ফিরেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Helpers With So Little",
+          "bn": "এত অল্প নিয়েও সাহায্যকারী"
+        },
+        "p": [
+          {
+            "en": "Wa-yansuruna Allaha wa-rasulahu: and they help Allah and His Messenger. Allah needs no one's help, a point the reflection on 47:7 takes up. At-Tabari explains: they help the religion of Allah, with which He sent His Messenger Muhammad ﷺ. Ma'arif says the same, and speaks of the great sacrifices they made for it. Al-Qurtubi and the Muyassar name the field, striving in the path of Allah. As-Sa'di sets the help between two affections: longing for Allah, support for His religion, and love for His Messenger ﷺ.",
+            "bn": "'ওয়া ইয়ানসুরূনাল্লাহা ওয়া রাসূলাহ': আর তাঁরা আল্লাহ ও তাঁর রাসূলকে সাহায্য করেন। আল্লাহর তো কারও সাহায্যের দরকার নেই, সে কথা আছে ৪৭:৭ আয়াতের আলোচনায়। তাবারী বুঝিয়ে দেন: আল্লাহ যে দ্বীন দিয়ে তাঁর রাসূল মুহাম্মাদ ﷺ-কে পাঠিয়েছেন, তাঁরা সেই দ্বীনকে সাহায্য করেন। মাআরিফুল কুরআনও তা-ই বলে, আর এর জন্য তাঁদের বিরাট ত্যাগের কথা মনে করায়। কুরতুবী ও মুয়াসসার ক্ষেত্রটাও বলে দেন: আল্লাহর পথে জিহাদ। সা'দী এই সাহায্যকে রাখেন দুই টানের মাঝখানে: আল্লাহর প্রতি আগ্রহ, তাঁর দ্বীনের সাহায্য, আর তাঁর রাসূল ﷺ-এর প্রতি ভালোবাসা।"
+          },
+          {
+            "en": "Read the verse in order, and something turns; the observation is ours. It begins with people who are to receive. It tells what was taken from them, then what they were seeking, and then, before it ends, what they were giving. Anyone who has stood in a queue for aid may know the fear of being seen as a need and nothing else. The verse names the need in its opening words and does not stop there. The same people who are given a share are described as helpers, with something of their own to bring. How Madinah received them is at 59:9.",
+            "bn": "আয়াতটা ক্রম ধরে পড়লে একটা মোড় চোখে পড়ে; কথাটা আমাদের। শুরুতে আছেন এমন মানুষ, যাঁরা কিছু পাবেন। তারপর আসে তাঁদের কাছ থেকে কী কেড়ে নেওয়া হয়েছে, তারপর তাঁরা কী খুঁজছিলেন। আর শেষ হওয়ার আগে আসে তাঁরা কী দিচ্ছিলেন। ত্রাণের লাইনে যে কখনো দাঁড়িয়েছে, সে হয়তো জানে এই ভয়টা: লোকে আমার অভাবটুকুই দেখবে, আর কিছু দেখবে না। আয়াত শুরুতেই অভাবের কথা বলে, কিন্তু সেখানে থেমে যায় না। যাঁদের অংশ দেওয়া হচ্ছে, তাঁদেরই পরিচয় দেওয়া হচ্ছে সাহায্যকারী বলে, দেওয়ার মতো কিছু যাঁদের নিজেদেরও আছে। মদীনা তাঁদের কীভাবে বরণ করেছিল, তা আছে ৫৯:৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truthful in What, Exactly?",
+          "bn": "ঠিক কোন কথায় সত্যবাদী?"
+        },
+        "p": [
+          {
+            "en": "Ula'ika humu as-sadiqun: those are the truthful. True in what? At-Tabari: in what they say. Al-Baghawi: in their faith. Al-Qurtubi: in that deed of theirs. Ibn Kathir and the Muyassar join word and deed: they made their saying true by their doing. As-Sa'di says they acted as their faith required, and proved it by righteous deeds and hard acts of worship. Ma'arif hears a promise kept: the covenant they made with Allah and His Messenger ﷺ when they declared their faith, they fulfilled. Each answer stays with its commentator.",
+            "bn": "'উলাইকা হুমুস সাদিকূন': এঁরাই সত্যবাদী। কোন ব্যাপারে সত্যবাদী? তাবারী: তাঁরা যা বলেন তাতে। বাগাভী: তাঁদের ঈমানে। কুরতুবী: তাঁদের ওই কাজে। ইবন কাসীর ও মুয়াসসার কথা আর কাজকে জুড়ে দেন: তাঁরা মুখের কথাকে কাজ দিয়ে সত্য করে দেখিয়েছেন। সা'দী বলেন, ঈমান যা দাবি করে তাঁরা তা-ই করেছেন, আর নেক আমল ও কষ্টের ইবাদত দিয়ে ঈমানের সত্যতা প্রমাণ করেছেন। মাআরিফুল কুরআন দেখে এক রক্ষা করা অঙ্গীকার: কালিমা পড়ে আল্লাহ ও তাঁর রাসূল ﷺ-এর সঙ্গে যে ওয়াদা করেছিলেন, তাঁরা তা পূরণ করেছেন। যাঁর যে জবাব, তা তাঁর নামেই থাকল।"
+          },
+          {
+            "en": "This is Allah's praise of those Companions (RA). It can be received as praise, with no quarrel attached. How Abu Bakr (RA) recalled this name is told in the reflection on 9:119, and 49:15 ends its description of believers with the same words. One more link is our own. In 59:11 some men promise others: if you are put out, we will go out with you, and if you are fought, we will help you; and Allah testifies that they are liars. Being put out and giving help stand in both verses. There they are a promise. Here they are a life already being lived.",
+            "bn": "এ হলো সেই সাহাবীদের (রাঃ) জন্য আল্লাহর প্রশংসা। প্রশংসা হিসেবেই তা গ্রহণ করা যায়, কোনো বিবাদ এর সঙ্গে জুড়তে হয় না। আবু বকর (রাঃ) এই নামটির কথা কীভাবে মনে করিয়েছিলেন, তা আছে ৯:১১৯ আয়াতের আলোচনায়। ৪৯:১৫ আয়াতও মুমিনদের বর্ণনা শেষ করে এই একই কথায়। আরেকটি যোগসূত্র আমাদের নিজেদের। ৫৯:১১ আয়াতে কিছু লোক অন্যদের কথা দেয়: তোমাদের বের করে দেওয়া হলে আমরাও বেরিয়ে যাব, তোমাদের সঙ্গে যুদ্ধ হলে তোমাদের সাহায্য করব। আর আল্লাহ সাক্ষ্য দেন, তারা মিথ্যাবাদী। বের করে দেওয়া আর সাহায্য করা, দুটো কথাই দুই আয়াতে আছে। সেখানে তা শুধু মুখের ওয়াদা, এখানে তা যাপন করা জীবন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'Umar Sets the Grants",
+          "bn": "উমর (রাঃ) যখন ভাতা ঠিক করেন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi closes with a speech, introduced as it is related and given without a chain. 'Umar (RA) told the people at al-Jabiya: for the Qur'an go to Ubayy ibn Ka'b (RA), for the shares of inheritance to Zayd ibn Thabit (RA), for fiqh to Mu'adh ibn Jabal (RA), and for wealth come to me, since Allah has made me its keeper and distributor. He would begin with the wives of the Prophet ﷺ, then the first emigrants: I and my companions, we were put out of Makkah, out of our homes and our property. In this report he describes himself in this verse's words; nothing more rests on it.",
+            "bn": "কুরতুবী শেষ করেন একটি ভাষণ দিয়ে। 'বর্ণিত আছে' বলে তিনি তা আনেন, সনদ দেন না। জাবিয়ায় উমর (রাঃ) লোকদের বললেন: কুরআন নিয়ে জানতে চাইলে উবাই ইবন কা'ব (রাঃ)-এর কাছে যাও, মীরাসের অংশ নিয়ে যায়দ ইবন সাবিত (রাঃ)-এর কাছে, ফিকহ নিয়ে মুআয ইবন জাবাল (রাঃ)-এর কাছে। আর সম্পদ নিয়ে হলে আমার কাছে এসো, কারণ আল্লাহ আমাকে এর রক্ষক ও বণ্টনকারী বানিয়েছেন। তিনি শুরু করবেন নবী ﷺ-এর স্ত্রীদের দিয়ে, তারপর প্রথম মুহাজিরগণ: আমি আর আমার সঙ্গীরা, মক্কা থেকে আমাদের বের করে দেওয়া হয়েছে, আমাদের ঘরবাড়ি ও সম্পদ থেকে। এ বর্ণনায় নিজের পরিচয় তিনি দেন এ আয়াতেরই শব্দে; এর বেশি কিছু আমরা এর উপর দাঁড় করাচ্ছি না।"
+          },
+          {
+            "en": "In Sahih al-Bukhari (3912) Ibn 'Umar (RA) tells of such grants, with no mention of this verse: “`Umar bin Al-Khattab fixed a grant of 4000 (Dirhams) for every Early Emigrant (i.e. Muhajir) and fixed a grant of 3500 (Dirhams) only for Ibn `Umar. Somebody said to `Umar, 'Ibn `Umar is also one of the Early Emigrants; why do you give him less than four-thousand?' `Umar replied, 'His parents took him with them when they migrated, so he was not like the one who had migrated by himself.'” The narrator is 'Umar's own son, and it finds no fault with him. 'Umar's view on ranking such grants is at 9:100.",
+            "bn": "এমন ভাতার কথা সহীহ বুখারীতে (৩৯১২) বলেছেন ইবন উমর (রাঃ)। বর্ণনাটিতে এ আয়াতের উল্লেখ নেই: \"উমর ইবনুল খাত্তাব (রাঃ) প্রথম দিকের প্রত্যেক মুহাজিরের জন্য ৪০০০ (দিরহাম) ভাতা নির্ধারণ করেন, আর শুধু ইবন উমরের জন্য নির্ধারণ করেন ৩৫০০ (দিরহাম)। কেউ উমরকে বলল: 'ইবন উমরও তো প্রথম দিকের মুহাজিরদের একজন; তাঁকে ৪০০০-এর কম দিচ্ছেন কেন?' উমর জবাব দিলেন: 'হিজরতের সময় তার মা-বাবা তাকে সঙ্গে নিয়ে এসেছিলেন, তাই সে এমন কারও মতো নয়, যে নিজে হিজরত করেছে।'\" (আমাদের অনুবাদ) বর্ণনাকারী উমর (রাঃ)-এর নিজেরই ছেলে, আর এতে তাঁর কোনো দোষ ধরা হয়নি। ভাতায় কে আগে কে পরে, এ নিয়ে উমর (রাঃ)-এর মত আছে ৯:১০০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Home Was Taken From You",
+          "bn": "ঘর যদি আপনারও হারিয়ে থাকে"
+        },
+        "p": [
+          {
+            "en": "Some who read this have lost a home too, to war, flood, debt or a family's closed door. The verse speaks of particular people who left for Allah's sake, and its title is theirs. But in it Allah counts such a loss, homes and property both, and seeking Him stayed open when much else had shut. No commentary read here cites a graded hadith on this verse. The good news the Prophet ﷺ gave to poor emigrants is at 6:53, and al-Baghawi brings it here as well; 89:16 has a related narration. For the room promised to whoever emigrates in Allah's way, see 4:100.",
+            "bn": "এ লেখা যাঁরা পড়ছেন, তাঁদেরও কেউ কেউ ঘর হারিয়েছেন: যুদ্ধে, বন্যায়, দেনায়, কিংবা আপনজন দরজা বন্ধ করে দেওয়ায়। আয়াত বলছে নির্দিষ্ট কিছু মানুষের কথা, যাঁরা আল্লাহর জন্য ঘর ছেড়েছিলেন। এর উপাধিও তাঁদেরই। তবু এ আয়াতে আল্লাহ এমন ক্ষতির হিসাব রেখেছেন, ঘর আর সম্পদ দুটোরই। আর অনেক দরজা বন্ধ হওয়ার পরও আল্লাহকে খোঁজার পথ খোলা ছিল। আমাদের পড়া কোনো তাফসীর এ আয়াতে মান উল্লেখ করে কোনো হাদীস আনেনি। দরিদ্র মুহাজিরদের নবী ﷺ যে সুসংবাদ দিয়েছিলেন, তা আছে ৬:৫৩ আয়াতের আলোচনায়; বাগাভী এখানেও তা এনেছেন। কাছাকাছি আরেকটি বর্ণনা আছে ৮৯:১৬ আয়াতে। আর আল্লাহর পথে যে হিজরত করে, তার জন্য প্রশস্ত জায়গার প্রতিশ্রুতি আছে ৪:১০০ আয়াতে।"
+          },
+          {
+            "en": "If your home is still standing, the verse asks something else of you. As-Sa'di called these people fit to be helped and deserving of it, so let help reach a displaced family as something due to them, not as leftovers. Learn their names before you list their needs. Ask what they are good at, and make room for it. Then take the last word home. Pick one thing you say you believe, and do something this week that would show it to be true. And ask Allah, for yourself and for everyone far from home, for His bounty and His pleasure.",
+            "bn": "আর আপনার ঘর যদি আজও দাঁড়িয়ে থাকে, আয়াত আপনার কাছে অন্য কিছু চায়। সা'দী এই মানুষদের বলেছিলেন সাহায্যের যোগ্য ও হকদার। তাই ঘরহারা কোনো পরিবারের কাছে সাহায্য পৌঁছাক তাদের পাওনা হিসেবে, উচ্ছিষ্ট হিসেবে নয়। কী কী লাগবে সে তালিকা করার আগে তাদের নামগুলো জেনে নিন। কোন কাজ তারা ভালো পারে জিজ্ঞেস করুন, সে কাজের সুযোগ করে দিন। তারপর আয়াতের শেষ শব্দটা নিজের ঘরে নিয়ে যান। মুখে বিশ্বাস করেন এমন একটা কথা বেছে নিন, আর এ সপ্তাহে এমন কিছু করুন যাতে বোঝা যায় কথাটা সত্য। আর নিজের জন্য, ঘর থেকে দূরে থাকা সবার জন্য আল্লাহর কাছে চান তাঁর অনুগ্রহ ও সন্তুষ্টি।"
+          }
+        ]
+      }
+    ]
+  },
   "59:9": {
     "sections": [
       {
