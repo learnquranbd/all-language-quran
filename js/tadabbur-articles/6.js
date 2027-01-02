@@ -5995,6 +5995,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:51": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Say to Warn",
+          "bn": "'বলুন' থেকে 'সতর্ক করুন'"
+        },
+        "p": [
+          {
+            "en": "Wa-andhir bihi: and warn by it. The verse before, 6:50, told the Prophet ﷺ what to say to people who demanded wonders, and asked whether the blind and the seeing are equal. Now the order changes. Ibn 'Atiyya joins warn to the earlier say. The verses so far, he writes, had left little hope for most of those who denied. So it is as if he were told: say this to them and leave them to their own opinion, and warn by the Quran these others, from whom faith is expected and who are fit to benefit.",
+            "bn": "ওয়া আনযির বিহী: আর আপনি এর মাধ্যমে সতর্ক করুন। আগের আয়াত ৬:৫০-এ নবী ﷺ-কে বলা হয়েছিল, যারা অলৌকিক কিছু দেখতে চায় তাদের কী বলতে হবে। প্রশ্নও তোলা হয়েছিল, অন্ধ আর চোখওয়ালা কি সমান? এবার আদেশ বদলে গেল। ইবন আতিয়্যা 'সতর্ক করুন' কথাটিকে জোড়েন আগের 'বলুন'-এর সঙ্গে। তিনি লেখেন, আগের আয়াতগুলোতে অস্বীকারকারীদের বেশির ভাগের ব্যাপারে তেমন আশা রাখা হয়নি। তাই যেন বলা হলো: ওদের এটুকু বলে দিন, ওদের মত নিয়ে ওদের থাকতে দিন। আর কুরআন দিয়ে সতর্ক করুন এই অন্যদের, যাদের কাছে ঈমানের আশা করা যায়, যারা উপকার নেওয়ার যোগ্য।"
+          },
+          {
+            "en": "Ibn 'Ashur hears a different join. He finds it clearest to tie the command to the question itself, are the blind and the seeing equal. That question, he says, opened the way for mentioning those whose state was likened to the seeing, and here they are. Ar-Razi looks further back. Allah had described the messengers as bringers of good news and warners, and now He orders this Messenger ﷺ to do the warning. That description is 6:48, which has its own reflection.",
+            "bn": "ইবন আশূর জোড়টা দেখেন অন্য জায়গায়। তাঁর কাছে বেশি স্পষ্ট হলো, আদেশটি যুক্ত হয়েছে ওই প্রশ্নের সঙ্গেই: অন্ধ আর চোখওয়ালা কি সমান? তিনি বলেন, যাদের অবস্থাকে চোখওয়ালার সঙ্গে তুলনা করা হয়েছে, তাদের কথা তোলার ভূমিকা ছিল প্রশ্নটি। এ আয়াতে তারাই এসেছে। রাযী তাকান আরও পেছনে। আল্লাহ রাসূলদের পরিচয় দিয়েছিলেন সুসংবাদদাতা আর সতর্ককারী বলে। এবার তিনি এই রাসূল ﷺ-কে সতর্ক করার আদেশ দিলেন। সেই পরিচয় আছে ৬:৪৮-এ, আর তার আলাদা আলোচনাও আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Answers for By It",
+          "bn": "'এর মাধ্যমে' মানে কী"
+        },
+        "p": [
+          {
+            "en": "Warn by what? The verse says only bihi, by it. At-Tabari, al-Baghawi and the Muyassar read the Quran, and al-Qurtubi gives that first. Then, with it is said, he adds two more: by Allah, and by the Last Day. Ar-Razi attaches names. Ibn 'Abbas (RA) and az-Zajjaj said the Quran, and ad-Dahhak said Allah. Ibn 'Ashur, Ibn 'Atiyya and az-Zamakhshari trace the pronoun to a phrase in 6:50, what is revealed to me.",
+            "bn": "কিসের মাধ্যমে সতর্ক করবেন? আয়াতে আছে শুধু বিহী, এর মাধ্যমে। তাবারী, বাগাভী আর মুয়াসসার বোঝেন কুরআন। কুরতুবীও প্রথমে এ অর্থই দেন। তারপর 'বলা হয়' কথাটি দিয়ে আরও দুটি অর্থ আনেন: আল্লাহর মাধ্যমে, আর আখিরাতের দিনের মাধ্যমে। রাযী নামগুলো জানান। ইবন আব্বাস (রাঃ) ও যাজ্জাজ বলেছেন কুরআন, আর দাহহাক বলেছেন আল্লাহ। ইবন আশূর, ইবন আতিয়্যা ও যামাখশারী সর্বনামটিকে ফেরান ৬:৫০-এর একটি কথার দিকে: আমার কাছে যা ওহী করা হয়।"
+          },
+          {
+            "en": "Ar-Razi argues for the first. Warning and causing fear happen through speech, he says, and 6:50 has just mentioned the revelation. The other answers stand recorded beside it, and this page does not rule between them. What does the verb itself mean? Al-Qurtubi explains indhar as informing. Ar-Razi makes it narrower: informing someone of the place where there is something to fear. Al-Baghawi says simply, put fear into them by it. Our own way of putting the first two glosses: a warning is news given in time.",
+            "bn": "রাযী প্রথম মতের পক্ষে যুক্তি দেন। তাঁর কথায়, সতর্ক করা আর ভয় দেখানো হয় কথার মাধ্যমে, আর ৬:৫০-এ এইমাত্র ওহীর কথা এসেছে। বাকি মতগুলোও পাশে লেখা আছে, এ লেখা কোনোটির পক্ষে রায় দেয় না। আর ক্রিয়াটির নিজের অর্থ কী? কুরতুবীর ব্যাখ্যায় ইনযার মানে জানিয়ে দেওয়া। রাযী অর্থটাকে আরও নির্দিষ্ট করেন: ভয়ের জায়গাটা কোথায়, তা জানিয়ে দেওয়া। বাগাভী সোজা কথায় বলেন, এর মাধ্যমে তাদের ভয় দেখান। প্রথম দুই ব্যাখ্যাকে আমরা নিজেদের ভাষায় এভাবে বলি: সতর্কবাণী হলো সময় থাকতে পৌঁছে দেওয়া খবর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Certain, and Still Afraid",
+          "bn": "নিশ্চিত, তবু ভীত"
+        },
+        "p": [
+          {
+            "en": "Yakhafuna an yuhsharu ila rabbihim: they fear that they will be gathered to their Lord. Does fear suggest doubt? At-Tabari says no. They know it will be, so they affirm Allah's promise and threat and keep working for what will rescue them. He also records a gloss that fear here stands in the place of knowledge, because their fear came from knowing, without doubt, that it would happen. Al-Baghawi passes on the same gloss. Al-Qurtubi agrees on the point: they do not waver over the gathering, they expect its punishment.",
+            "bn": "ইয়াখাফূনা আই ইউহশারূ ইলা রাব্বিহিম: তারা ভয় করে যে তাদের রবের কাছে তাদের জড়ো করা হবে। ভয় বলতে কি সন্দেহ বোঝায়? তাবারী বলেন, না। তারা জানে এটা হবেই। তাই আল্লাহর ওয়াদা আর সতর্কবাণী তারা সত্য বলে মানে, আর যা তাদের উদ্ধার করবে তার জন্য খেটে যায়। তিনি আরেকটি ব্যাখ্যাও লিখে রাখেন: এখানে ভয় শব্দটি বসেছে জ্ঞানের জায়গায়, কারণ নিঃসন্দেহে জানে বলেই তারা ভয় পায়। বাগাভীও এ ব্যাখ্যা আনেন। কুরতুবীরও একই কথা: জড়ো হওয়া নিয়ে তাদের দোটানা নেই, তারা আশঙ্কা করে সেদিনের শাস্তির।"
+          },
+          {
+            "en": "Ibn 'Atiyya does not think the gloss is needed. Fear keeps its own sense, he says: they fear a thing they are sure of, and get ready for it. Then he makes a remark that reaches us too. Many a person is certain of something frightening and yet, for lack of thought and resolve, neither fears it nor prepares. Ar-Razi adds why a believer fears at all. The gathering is certain to them, but how they will die is not. They may die upon faith and good deeds, and they may not.",
+            "bn": "ইবন আতিয়্যা মনে করেন, এমন ব্যাখ্যার দরকার নেই। ভয় এখানে ভয়ই: যা নিয়ে তারা নিশ্চিত, তাকেই তারা ভয় করে আর তার জন্য তৈরি হয়। এরপর তিনি একটা কথা বলেন, যা আমাদের গায়ে এসে লাগে। কত মানুষ ভয়ের একটা ব্যাপারে নিশ্চিত, অথচ চিন্তা আর দৃঢ়তার অভাবে তাকে ভয়ও পায় না, প্রস্তুতিও নেয় না। মুমিন কেন ভয় পায়, রাযী তার কারণ বলেন। জড়ো হওয়াটা তার কাছে নিশ্চিত, কিন্তু মৃত্যু কোন অবস্থায় আসবে তা নয়। ঈমান আর নেক আমলের উপরও মৃত্যু হতে পারে, না-ও হতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Fear Is Described",
+          "bn": "কাদের ভয়ের কথা"
+        },
+        "p": [
+          {
+            "en": "Who are these people? The first answer is the believers. Al-Qurtubi gives it from al-Hasan, at-Tabari's description fits it, and Ibn 'Ashur says it outright. Tantawi and al-Jalalayn narrow it to believers who sin. Tantawi describes them in words close to 9:102, people who mixed good deeds with bad, and says guidance is hoped for them because their hearts are soft. A second answer is wider. Az-Zajjaj, in al-Qurtubi, says everyone who affirms the resurrection, believer or not. Ibn 'Atiyya says the wording itself covers Muslims, Jews and Christians who believe in it.",
+            "bn": "এরা কারা? প্রথম উত্তর, মুমিনরা। কুরতুবী এ কথা আনেন হাসান থেকে, তাবারীর বর্ণনাও এর সঙ্গে মেলে, আর ইবন আশূর তা স্পষ্ট করেই বলেন। তানতাবী ও জালালাইন আরও নির্দিষ্ট করেন: গুনাহগার মুমিন। তানতাবী তাদের পরিচয় দেন ৯:১০২-এর কাছাকাছি ভাষায়, ভালো কাজের সঙ্গে যারা মন্দ কাজ মিশিয়েছে। মন নরম বলেই তাদের হিদায়াতের আশা করা যায়, বলেন তিনি। দ্বিতীয় উত্তর আরও চওড়া। কুরতুবীর উদ্ধৃতিতে যাজ্জাজ বলেন, পুনরুত্থান যে-ই মানে সে-ই এর মধ্যে, মুমিন হোক বা না হোক। ইবন আতিয়্যার মতে, শব্দগুলোই পুনরুত্থানে বিশ্বাসী মুসলিম, ইহুদি ও খ্রিষ্টান সবাইকে ধরে।"
+          },
+          {
+            "en": "Az-Zamakhshari lists three possibilities: Muslims who fall short in their deeds, People of the Book, since they affirm the rising, or some idolaters who, on hearing of it, feared it might be true. Al-Qurtubi also records the view that the verse is about the idolaters, and ar-Razi lists one close to it. Another view in ar-Razi takes in everybody, since no one of sound mind is without some fear of that gathering, whether sure of it or unsure. These answers are left side by side here. What they share, as we see it, is a person in whom the fear is alive.",
+            "bn": "যামাখশারী তিনটি সম্ভাবনা গোনেন। আমলে ঘাটতি আছে এমন মুসলিম। আহলে কিতাব, কারণ তারা পুনরুত্থান মানে। অথবা কিছু মুশরিক, যারা এর কথা শুনে ভয় পেত, পাছে তা সত্যি হয়। আয়াতটি মুশরিকদের নিয়ে, এমন একটি মতও কুরতুবী লিখে রাখেন, রাযীও কাছাকাছি একটি মত আনেন। রাযীর আনা আরেক মতে সবাই এর মধ্যে পড়ে, কারণ নিশ্চিত হোক বা সন্দিহান, সুস্থ বুদ্ধির কোনো মানুষই ওই জড়ো হওয়ার ভয় থেকে একেবারে মুক্ত নয়। উত্তরগুলো এখানে পাশাপাশি রাখা হলো। আমাদের চোখে সবগুলোতে মিল একটাই: এমন মানুষ, যার ভেতরে ভয়টা বেঁচে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Everyone Warned, Some Moved",
+          "bn": "সতর্কবাণী সবার, উপকার কারও"
+        },
+        "p": [
+          {
+            "en": "If only the fearful are named, is everyone else left unwarned? Several commentators say no. As-Sa'di opens with it: this Quran is a warning to all creation, but those who benefit are the ones who fear. They are sure of moving from this home to the lasting home, so they carry with them what helps and leave what harms. Ma'arif al-Qur'an sorts people into the certain, the wavering and the deniers. The prophets were sent to all three, it says, and special attention is asked for the first two.",
+            "bn": "শুধু ভীতদের কথা বলা হলো, তাহলে কি বাকিদের সতর্ক করা হবে না? কয়েকজন তাফসীরকার বলেন, হবে। সা'দী শুরুই করেন এ কথা দিয়ে: এই কুরআন গোটা সৃষ্টির জন্য সতর্কবাণী, তবে উপকার পায় তারাই যারা ভয় করে। এ ঘর ছেড়ে স্থায়ী ঘরে যেতে হবে, এ নিয়ে তারা নিশ্চিত। তাই যা কাজে লাগবে তা সঙ্গে নেয়, যা ক্ষতি করবে তা ফেলে যায়। মাআরিফুল কুরআন মানুষকে তিনটি ভাগে দেখে: নিশ্চিত, দোদুল্যমান আর অস্বীকারকারী। নবীরা তিন দলের কাছেই প্রেরিত, তবে এখানে প্রথম দুই দলের দিকে বিশেষ মনোযোগ দিতে বলা হয়েছে।"
+          },
+          {
+            "en": "Ar-Razi gives the reason in practical terms: their fear moves them to prepare provisions for the Day of return, so the warning does more for them. Ibn 'Ashur notices that describing them by this fear is itself a kind of praise. At-Tabari hears a task of teaching in the verse: the Prophet ﷺ is told to teach his companions what was revealed, to remind them and to turn towards them. Who some of those companions were, and who wanted them sent away, is told at 6:52.",
+            "bn": "রাযী কারণটা বলেন একেবারে কাজের ভাষায়। ভয় তাদের ফিরে যাওয়ার দিনের পাথেয় জোগাড় করতে নামায়, তাই সতর্কবাণী তাদের বেশি কাজে আসে। ইবন আশূর খেয়াল করেন, এই ভয় দিয়ে তাদের পরিচয় দেওয়াটাই এক ধরনের প্রশংসা। তাবারী আয়াতটিতে শেখানোর দায়িত্ব শোনেন: যা নাযিল হয়েছে তা সাহাবীদের শেখাতে, তাঁদের মনে করিয়ে দিতে আর তাঁদের দিকে মন দিতে নবী ﷺ-কে বলা হচ্ছে। সেই সাহাবীদের কয়েকজন কারা ছিলেন, আর কারা তাঁদের সরিয়ে দিতে চেয়েছিল, সে কথা আছে ৬:৫২-এ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Part of the Fear, or News",
+          "bn": "ভয়ের অংশ, নাকি আলাদা খবর"
+        },
+        "p": [
+          {
+            "en": "Laysa lahum min dunihi waliyyun wa la shafi': they have, besides Him, no protector and no intercessor. At-Tabari explains the wali as a helper who would rescue them from Allah's punishment, and the shafi' as someone who would plead with Him for their release. Ibn Kathir and al-Baghawi take wali as a relative. As-Sa'di describes someone who takes charge of their affair, brings them what they want and keeps off what they dread. His reason is short: no creature holds any part of the matter.",
+            "bn": "লাইসা লাহুম মিন দূনিহী ওয়ালিয়্যুও ওয়া লা শাফী': তিনি ছাড়া তাদের কোনো অভিভাবক নেই, সুপারিশকারীও নেই। তাবারীর ব্যাখ্যায় ওয়ালী সে, যে সাহায্য করে তাদের আল্লাহর শাস্তি থেকে উদ্ধার করবে। আর শাফী' সে, যে তাদের ছাড়িয়ে আনতে তাঁর কাছে সুপারিশ করবে। ইবন কাসীর ও বাগাভী ওয়ালী বলতে বোঝেন আত্মীয়। সা'দী আঁকেন এমন কারও ছবি, যে তাদের সব ভার নেয়, যা চায় তা এনে দেয়, যা ভয় করে তা ঠেকিয়ে রাখে। তাঁর কারণটা ছোট: সৃষ্টির কারও হাতে এ ব্যাপারের কিছুই নেই।"
+          },
+          {
+            "en": "Is this clause part of what they fear, or news that Allah adds? Ibn 'Atiyya allows both. If it belongs to the fear, they dread being gathered with no protector and no intercessor, and he takes them to be Muslims. If it is Allah's own statement, it describes that day, for Muslims and the People of the Book alike. Az-Zamakhshari and Ibn 'Ashur take the first. Everyone is gathered, az-Zamakhshari argues, so what is feared must be the gathering in this state. For Ibn 'Ashur it also shows their belief: they claim no intercessor whose plea cannot be refused.",
+            "bn": "এ কথাটা কি তাদের ভয়েরই অংশ, নাকি আল্লাহর জুড়ে দেওয়া আলাদা খবর? ইবন আতিয়্যা দুটোই সম্ভব মনে করেন। ভয়ের অংশ হলে অর্থ দাঁড়ায়, অভিভাবক নেই, সুপারিশকারী নেই, এমন অবস্থায় জড়ো হওয়াকে তারা ভয় করে, আর তখন তাঁর মতে এরা মুসলিম। আর আল্লাহর নিজের কথা হলে তা জানায় সেদিনের অবস্থা, মুসলিম ও আহলে কিতাব সবার বেলায়। যামাখশারী ও ইবন আশূর প্রথমটি নেন। যামাখশারীর যুক্তি, জড়ো তো সবাই হবে, তাহলে ভয়ের বিষয় নিশ্চয়ই এই অবস্থায় জড়ো হওয়া। ইবন আশূরের কাছে এতে তাদের বিশ্বাসও ধরা পড়ে: সুপারিশ ফেরানো যায় না, এমন কোনো সুপারিশকারী আছে বলে তারা দাবি করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Plea He Permits",
+          "bn": "যে সুপারিশের অনুমতি তিনি দেন"
+        },
+        "p": [
+          {
+            "en": "How does this sit with the verses that speak of intercession? Al-Baghawi raises it himself. Intercession is denied here to any besides Him, though the prophets and the friends of Allah do intercede, because they do so only by His permission. Ar-Razi reasons that the intercession of angels and messengers for believers, being by His leave, is in reality from Allah. Ibn 'Ashur finds in the verse a proof that intercession by His leave is real. Ibn Kathir words the denial around Allah's will: no intercessor against His punishment, if He intends it for them.",
+            "bn": "যেসব আয়াতে সুপারিশের কথা আছে, তার সঙ্গে এটি মেলে কীভাবে? প্রশ্নটা বাগাভী নিজেই তোলেন। নবীরা ও আল্লাহর ওলীরা তো সুপারিশ করেন। তবু এখানে আল্লাহ ছাড়া আর সবার বেলায় তা নাকচ করা হয়েছে, কারণ তাঁরা সুপারিশ করেন কেবল তাঁর অনুমতিতে। রাযীর যুক্তি, মুমিনদের জন্য ফেরেশতা ও রাসূলদের সুপারিশ হয় আল্লাহর অনুমতিতে, তাই আসলে তা আল্লাহরই পক্ষ থেকে। ইবন আশূর এ আয়াতে দলিল পান যে আল্লাহর অনুমতিতে সুপারিশ সত্য। ইবন কাসীর না-বাচক কথাটিকে রাখেন আল্লাহর ইচ্ছার পাশে: তিনি শাস্তি দিতে চাইলে তা থেকে বাঁচানোর কোনো সুপারিশকারী নেই।"
+          },
+          {
+            "en": "Al-Qurtubi first hears in the clause a reply to claims made then: the words quoted in 5:18, and the idols taken as intercessors. Those who say the verse is about believers, he adds, explain it this way: the Messenger's ﷺ intercession for them is by Allah's permission, so He is truly the Intercessor. He cites 21:28, they do not intercede except for one He approves, then 34:23 and 2:255. On the Prophet's ﷺ own prayer, kept for his community, a narration of Muslim (199), which none of these commentaries ties to this verse, is given in the reflection on 19:87.",
+            "bn": "কুরতুবী প্রথমে এ কথায় শোনেন তখনকার কিছু দাবির জবাব: ৫:১৮-এ উদ্ধৃত কথাটি, আর মূর্তিকে সুপারিশকারী বানানো। এরপর তিনি জানান, আয়াতটি মুমিনদের নিয়ে বলে যাঁরা মনে করেন, তাঁদের ব্যাখ্যা এই: মুমিনদের জন্য রাসূল ﷺ-এর সুপারিশ হয় আল্লাহর অনুমতিতে, তাই প্রকৃত সুপারিশকারী তিনিই। তিনি আনেন ২১:২৮, যার প্রতি তিনি সন্তুষ্ট সে ছাড়া কারও জন্য তারা সুপারিশ করে না, তারপর ৩৪:২৩ ও ২:২৫৫। উম্মতের জন্য নবী ﷺ-এর তুলে রাখা দোয়া নিয়ে মুসলিমের একটি হাদীস (১৯৯) আছে ১৯:৮৭-এর আলোচনায়; এ তাফসীরগুলোর কোনোটি একে এ আয়াতের সঙ্গে জোড়েনি।"
+          },
+          {
+            "en": "So al-Baghawi, ar-Razi and Ibn 'Ashur keep two things together: no one pleads on his own authority, and pleading does happen when Allah allows it. This page reports the commentators and takes no side in any later argument among Muslims. The people whose claims al-Qurtubi mentions are described for what they said in that time. The verse licenses nothing against any living person or community, and it hands nobody the right to say who will be left without an intercessor, or who is certain to be pleaded for.",
+            "bn": "বাগাভী, রাযী ও ইবন আশূর তাহলে দুটি কথা একসঙ্গে ধরে রাখেন: নিজের জোরে কেউ সুপারিশ করে না, আর আল্লাহ অনুমতি দিলে সুপারিশ হয়। এ লেখা তাফসীরকারদের কথা জানিয়ে দিচ্ছে মাত্র, মুসলিমদের পরের কোনো তর্কে পক্ষ নিচ্ছে না। কুরতুবী যাদের দাবির কথা তুলেছেন, তাদের বর্ণনা সে সময়ে বলা কথার জন্য। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। কে সুপারিশকারী ছাড়া পড়ে থাকবে, আর কে সুপারিশ পাবেই, তা বলার অধিকারও কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fear With Something to Do",
+          "bn": "যে ভয় কাজে নামায়"
+        },
+        "p": [
+          {
+            "en": "La'allahum yattaqun: so that they may guard themselves. The sentence began with fear and ends with what fear is for. At-Tabari: warn them so that they obey their Lord, work for their return and keep clear of His displeasure. Ibn Kathir ends on gain as well as safety: they do in this life a deed by which Allah saves them, and He multiplies His generous reward for them. Al-Qurtubi looks ahead and says it means staying firm upon faith. Ibn 'Ashur calls it hope: warn them, because taqwa can be hoped for from them.",
+            "bn": "লাআল্লাহুম ইয়াত্তাকূন: যাতে তারা নিজেদের বাঁচিয়ে চলে। বাক্যটি শুরু হয়েছিল ভয় দিয়ে, শেষ হলো ভয়টা কিসের জন্য তা জানিয়ে। তাবারী বলেন, তাদের সতর্ক করুন, যাতে তারা রবের আনুগত্য করে, আখিরাতের জন্য কাজ করে আর তাঁর অসন্তোষ থেকে দূরে থাকে। ইবন কাসীরের কথা থামে নিরাপত্তার সঙ্গে প্রাপ্তিতেও: দুনিয়ায় তারা এমন আমল করবে যার কারণে আল্লাহ তাদের বাঁচাবেন, আর তিনি তাদের বিপুল সওয়াব বহুগুণ বাড়িয়ে দেবেন। কুরতুবী সামনে তাকান: এর মানে ঈমানের উপর অটল থাকা। ইবন আশূর একে বলেন আশা: তাদের সতর্ক করুন, কারণ তাদের কাছে তাকওয়ার আশা করা যায়।"
+          },
+          {
+            "en": "No commentary read here attaches a hadith to this verse. One general narration in al-Bukhari (3481), from Abu Hurayrah (RA), tells of a sinful man so afraid of his Lord's punishment that he had his body burned and scattered after death. Allah gathered him and asked why. He answered that it was fear of Him, and Allah forgave him. The wording is in the reflection on 79:10. What he asked of his sons is not for copying, and the link to this verse is ours. It is told here for its ending.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি। বুখারীর একটি সাধারণ বর্ণনায় (৩৪৮১) আবু হুরায়রা (রাঃ) থেকে এসেছে এক গুনাহগার মানুষের কথা। রবের শাস্তিকে সে এত ভয় পেত যে মৃত্যুর পর নিজের দেহ পুড়িয়ে ছড়িয়ে দেওয়ার ব্যবস্থা করে গিয়েছিল। আল্লাহ তাকে জড়ো করে জিজ্ঞেস করলেন, কেন? সে জানাল, তাঁরই ভয়ে। আল্লাহ তাকে মাফ করে দিলেন। পুরো ভাষ্য আছে ৭৯:১০-এর আলোচনায়। ছেলেদের কাছে সে যা চেয়েছিল, তা অনুসরণের জন্য নয়, আর এ আয়াতের সঙ্গে যোগসূত্রটা আমাদের। ঘটনাটি এখানে বলা হলো এর শেষটুকুর জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For a Heart Already Frightened",
+          "bn": "যে মন আগেই ভয়ে কাঁপে"
+        },
+        "p": [
+          {
+            "en": "Some readers do not need more fear. If you lie awake over old sins, notice where this verse places you, as we read it: among the people it turns towards. The links that follow are also ours. Three verses later, in 6:54, the Prophet ﷺ is told to say peace be upon you to believers who come to him, and that their Lord has written mercy upon Himself: whoever does wrong in ignorance, then repents and mends, finds Him forgiving. And no protector besides Him leaves one Protector standing. 2:257 names Him: Allah is the protector of those who believe.",
+            "bn": "কিছু পাঠকের আর ভয়ের দরকার নেই। পুরোনো গুনাহের কথা ভেবে যদি আপনার রাতে ঘুম না আসে, তাহলে দেখুন, আমরা যেমন বুঝি, এ আয়াত আপনাকে কোথায় রাখছে: যাদের দিকে সে মুখ ফেরায়, তাদের মধ্যে। এর পরের যোগসূত্রগুলোও আমাদের। তিনটি আয়াত পরে, ৬:৫৪-এ নবী ﷺ-কে বলা হয়েছে, মুমিনরা তাঁর কাছে এলে তিনি যেন বলেন, তোমাদের উপর শান্তি। আর জানান, তাদের রব নিজের উপর রহমত লিখে নিয়েছেন: না বুঝে কেউ মন্দ কাজ করে ফেললে, তারপর তওবা করে নিজেকে শুধরে নিলে, সে তাঁকে ক্ষমাশীল পাবে। তিনি ছাড়া অভিভাবক নেই, এ কথার পরও একজন অভিভাবক থেকে যান। ২:২৫৭ তাঁর নাম বলে দেয়: যারা ঈমান এনেছে, আল্লাহ তাদের অভিভাবক।"
+          },
+          {
+            "en": "So give the fear one small job. Pray the prayer that is due, return what you owe, ask forgiveness from the heart, then let yourself rest. As we read it, fear that ends in a deed has done what this verse asks of it. If it will not let you rest, and circles day after day without moving you anywhere, tell someone you trust, and see a doctor if you need one. That is no failure of faith. Then ask Him, in your own words, to be your protector on the day you are gathered to Him.",
+            "bn": "তাই ভয়টাকে ছোট একটা কাজ দিন। যে নামাযের সময় হয়েছে তা পড়ুন, কারও পাওনা থাকলে ফিরিয়ে দিন, মন থেকে মাফ চান, তারপর নিজেকে বিশ্রাম নিতে দিন। আমরা যেমন বুঝি, যে ভয় একটা আমলে গিয়ে থামে, এ আয়াত তার কাছে যা চায় সে তা করে ফেলেছে। আর ভয় যদি আপনাকে একটুও স্বস্তি না দেয়, দিনের পর দিন শুধু মাথায় ঘোরে, কোনো দিকে এগোতে না দেয়, তাহলে বিশ্বাস করেন এমন কাউকে বলুন, দরকার হলে ডাক্তার দেখান। এতে ঈমানের কোনো কমতি নেই। তারপর নিজের ভাষায় তাঁকে বলুন, যেদিন তাঁর কাছে জড়ো হবেন, সেদিন তিনিই যেন আপনার অভিভাবক হন।"
+          }
+        ]
+      }
+    ]
+  },
   "6:52": {
     "sections": [
       {

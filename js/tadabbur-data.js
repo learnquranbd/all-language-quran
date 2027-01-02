@@ -82277,6 +82277,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hand over what is due from you without waiting to be asked, and let your words make others readier to give, because Allah needs nothing and the gain is yours.",
     "lessonBn": "যা আপনার দেওয়ার কথা, কেউ চাওয়ার আগেই দিয়ে দিন। আপনার কথায় যেন অন্যের দেওয়ার ইচ্ছা বাড়ে। আল্লাহর কিছুরই দরকার নেই, লাভটা আপনার।"
+  },
+  "6:51": {
+    "reflectionEn": "For some people, the day they will stand before their Lord is a real fear. This verse sends the warning to them, and names them by that fear. It does not scold them for being afraid. It treats their fear as a sign that the words can still get in. Then come plain words: besides Him, no protector and no intercessor. Elsewhere He speaks of pleading that does take place, by His leave. So everything I need lies in one direction, and it is a direction I can turn to now. The verse ends on a hope: that they might guard themselves. What is my fear for, if not to bring me back to Him tonight?",
+    "reflectionBn": "কিছু মানুষ আছে, একদিন রবের সামনে দাঁড়াতে হবে ভাবলে যাদের সত্যিই ভয় লাগে। এ আয়াত সতর্কবাণী পাঠাচ্ছে তাদেরই কাছে, আর তাদের পরিচয় দিচ্ছে ওই ভয় দিয়েই। ভয় পায় বলে তাদের বকা হয়নি। বরং ভয়টা জানান দেয়, কথা এখনো তাদের ভেতরে ঢোকে। এরপর আছে সোজা কথা: তিনি ছাড়া কোনো অভিভাবক নেই, কোনো সুপারিশকারীও নেই। আবার অন্য জায়গায় তিনিই এমন সুপারিশের কথা বলেছেন, যা সত্যিই হয়, তাঁর অনুমতিতে। তাহলে আমার যা কিছু দরকার, সব একই দিকে, আর সেদিকে আমি এখনই ফিরতে পারি। আয়াতের শেষে আছে আশা: যাতে তারা নিজেদের বাঁচিয়ে চলে। আমার ভয় যদি আজ রাতে আমাকে তাঁর কাছে ফিরিয়ে না আনে, তবে তা আর কিসের জন্য?",
+    "pointsEn": [
+      "When I think of standing before my Lord, what is the first thing in my life that I wish were already put right?",
+      "Does my fear usually end in one good deed, or does it circle in my mind and leave me where I was?",
+      "Whom or what do I quietly count on to cover for me, and have I asked Allah for that cover directly?",
+      "Is there something I am certain is coming, yet have never prepared for?",
+      "When someone near me is afraid about their sins, do my words send them towards Allah or only make them more afraid?"
+    ],
+    "pointsBn": [
+      "রবের সামনে দাঁড়ানোর কথা ভাবলে জীবনের কোন জিনিসটার কথা আগে মনে আসে, যা এতদিনে শুধরে ফেলা উচিত ছিল?",
+      "আমার ভয় কি সাধারণত একটা ভালো কাজে গিয়ে থামে, নাকি মাথার ভেতর ঘুরপাক খেয়ে আমাকে আগের জায়গাতেই রেখে দেয়?",
+      "কে বা কী আমাকে আড়াল করবে বলে মনে মনে ভরসা করে আছি? সেই আশ্রয় কি সরাসরি আল্লাহর কাছে চেয়েছি?",
+      "এমন কিছু কি আছে, যা আসবে বলে আমি নিশ্চিত, অথচ যার জন্য কখনো প্রস্তুতি নিইনি?",
+      "কাছের কেউ নিজের গুনাহ নিয়ে ভয় পেলে আমার কথা কি তাকে আল্লাহর দিকে এগিয়ে দেয়, নাকি শুধু ভয়টাই বাড়ায়?"
+    ],
+    "lessonEn": "Let the thought of meeting your Lord move you to one good deed today, and ask Him directly for the protection no one else can give.",
+    "lessonBn": "রবের সঙ্গে দেখা হওয়ার কথা মনে এলে আজই একটা ভালো কাজ করুন, আর যে আশ্রয় আর কেউ দিতে পারে না, তা সরাসরি তাঁর কাছেই চান।"
   }
 };
 
