@@ -81677,6 +81677,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not side with those working against your own people, stay kind and fair to all who live in peace with you, and do not build a case against yourself.",
     "lessonBn": "নিজের লোকদের বিরুদ্ধে যারা কাজ করছে, তাদের পক্ষ নেবেন না। যারা আপনার সঙ্গে শান্তিতে থাকে, তাদের সবার সঙ্গে সদয় ও ন্যায্য থাকুন। আর নিজের বিরুদ্ধে নিজেই মামলা দাঁড় করাবেন না।"
+  },
+  "43:56": {
+    "reflectionEn": "They had a king, a river and a voice that filled the land. Then four words turn all of it into something told to others: We made them a precedent and an example for those who come later. I am one of those who come later. Their story reaches me finished, while mine is still being written, and that is the kindness inside a hard verse: I am shown where a road ended before I have walked to the end of my own. It gives me no one to point at. It asks whether I have heard this story so often that it no longer stops me anywhere. And one day I too will be someone who went before. What have I sent ahead of me?",
+    "reflectionBn": "তাদের রাজা ছিল, নদী ছিল, সারা দেশে ছড়িয়ে পড়া দাপট ছিল। তারপর মাত্র চারটি শব্দে সেসব হয়ে গেল অন্যদের শোনানোর কথা: আমি তাদের করলাম অতীতের নজির, আর পরে যারা আসবে তাদের জন্য দৃষ্টান্ত। সেই পরে আসা মানুষদের একজন আমি। তাদের কাহিনি আমার কাছে পৌঁছায় শেষ হয়ে যাওয়ার পর, অথচ আমারটা এখনো লেখা চলছে। কঠিন এই আয়াতের ভেতরে দয়াটা এখানেই: নিজের পথ শেষ হওয়ার আগেই আমাকে দেখিয়ে দেওয়া হচ্ছে, একটা পথ কোথায় গিয়ে থেমেছিল। আঙুল তোলার মতো কাউকে এ আয়াত আমার হাতে দেয় না। শুধু জানতে চায়, কাহিনিটা শুনতে শুনতে এমন হয়ে গেছে কি না যে তা আমাকে আর কোথাও থামায় না। একদিন আমিও হব আগে চলে যাওয়া মানুষ। নিজের আগে আমি কী পাঠিয়েছি?",
+    "pointsEn": [
+      "Which story in the Qur'an have I heard so often that it no longer changes anything I do?",
+      "Whose ending have I already seen, in my family or my work, and what did I take from it?",
+      "When I hear about Pharaoh's people, does my mind go first to someone else or to myself?",
+      "What is one thing I could stop this week, while stopping is still in my hands?",
+      "What good deed would I be glad to find had gone ahead of me?"
+    ],
+    "pointsBn": [
+      "কুরআনের কোন কাহিনি এতবার শুনেছি যে তা আমার কোনো কাজ আর বদলায় না?",
+      "পরিবারে বা কাজের জায়গায় কার পরিণতি আমি নিজের চোখে দেখেছি, আর তা থেকে কী নিয়েছি?",
+      "ফেরাউনের লোকদের কথা শুনলে আমার মন আগে কার দিকে যায়, অন্য কারও দিকে, নাকি নিজের দিকে?",
+      "থামার সুযোগ এখনো আমার হাতে। এ সপ্তাহে কোন একটা কাজ আমি থামাতে পারি?",
+      "কোন নেক আমলটা আমার আগে পৌঁছে গেছে দেখলে আমি খুশি হব?"
+    ],
+    "lessonEn": "Take the lesson of those who went before while you can still change course, and send good ahead of you; the example is given to correct yourself, not to label others.",
+    "lessonBn": "পথ বদলানোর সময় থাকতেই আগের মানুষদের থেকে শিক্ষা নিন, আর নিজের আগে ভালো কিছু পাঠিয়ে দিন। দৃষ্টান্তটা দেওয়া হয়েছে নিজেকে শোধরাতে, অন্যের গায়ে তকমা লাগাতে নয়।"
   }
 };
 

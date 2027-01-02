@@ -5167,6 +5167,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:56": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Drowned Became",
+          "bn": "ডুবে যাওয়া মানুষেরা যা হলো"
+        },
+        "p": [
+          {
+            "en": "Fa-ja'alnahum salafan wa-mathalan lil-akhirin: and We made them a precedent and an example for the later peoples. Four Arabic words follow the drowning of 43:55, and with them the account of Musa (AS) and Pharaoh that opened at 43:46 comes to its close. They add no new event. At-Tabari explains that those made so are the people of Pharaoh whom We drowned in the sea, and al-Muyassar says the same. What the verse adds is what they became afterwards, in the hearing of people who never saw them.",
+            "bn": "ফাজাআলনাহুম সালাফাওঁ ওয়া মাসালাল লিল আখিরীন: আমি তাদের করলাম অতীতের নজির, আর পরবর্তীদের জন্য দৃষ্টান্ত। ৪৩:৫৫ আয়াতে তারা ডুবে গেছে, তার ঠিক পরেই এই চারটি আরবি শব্দ। ৪৩:৪৬ আয়াতে মূসা (আঃ) ও ফেরাউনের যে কাহিনি শুরু হয়েছিল, এখানেই তার শেষ। নতুন কোনো ঘটনা এতে নেই। তাবারী বলেন, যাদের এমন করা হলো তারা ফেরাউনের সেই লোকেরা, যাদের আমি সাগরে ডুবিয়েছি। মুয়াসসারের কথাও তাই। আয়াতটি নতুন যা জানায় তা হলো, পরে তারা কী হয়ে রইল সেসব মানুষের কানে, যারা তাদের কখনো দেখেনি।"
+          },
+          {
+            "en": "Two nouns carry that, salaf and mathal, and the commentators do not all read them alike. For some the first noun says where these people were going; for others, who would come after them on the same road; for others, that they are a story told. One early voice gives both nouns a single gloss. The reflection on 43:55 quoted a few of these comments while looking back at the retribution. Here each view stays under the name that holds it, and none is chosen.",
+            "bn": "কথাটা বইছে দুটি শব্দ, সালাফ আর মাসাল। মুফাসসিররা সবাই শব্দ দুটি একভাবে বোঝেননি। কারও কাছে প্রথম শব্দটি বলে এরা কোথায় যাচ্ছিল। কারও কাছে বলে, একই পথে এদের পেছনে কারা আসবে। আবার কারও কাছে এর মানে, এরা এখন শোনানোর মতো এক খবর। প্রথম যুগের একজন আবার দুটি শব্দের জন্যই একটিমাত্র অর্থ দেন। ৪৩:৫৫ আয়াতের আলোচনায় পেছন ফিরে প্রতিশোধের কথা বলতে গিয়ে এর কয়েকটি মন্তব্য এসেছে। এখানে প্রতিটি মত থাকছে যাঁর মত তাঁর নামে, কোনোটি বেছে নেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Root That Means Going Ahead",
+          "bn": "যে ধাতুর মানে আগে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens the word up. Salafa, yaslufu, salafan, on the pattern of talaba, yatlubu, talaban, means to go ahead and pass on. People who are out in front are called sullaf, and a man's salaf are his forefathers who went before him, with aslaf and sullaf as plurals. He records a gentler use as well: salafa lahu 'amalun salih, a good deed of his has gone ahead. Al-Baghawi says the same in fewer words.",
+            "bn": "শব্দটা খুলে দেখান কুরতুবী। সালাফা, ইয়াসলুফু, সালাফান, ঠিক যেমন তালাবা, ইয়াতলুবু, তালাবান। এর মানে এগিয়ে যাওয়া, পার হয়ে যাওয়া। যারা সবার সামনে থাকে তাদের বলে সুল্লাফ। আর কারও সালাফ হলো তার আগে চলে যাওয়া বাপ-দাদারা, বহুবচনে আসলাফ ও সুল্লাফ। একটা কোমল ব্যবহারও তিনি লিখেছেন: সালাফা লাহূ আমালুন সালিহ, তার একটা নেক আমল আগে চলে গেছে। বাগাভী একই কথা বলেন আরও অল্প শব্দে।"
+          },
+          {
+            "en": "The Qur'an uses this root eight times. Five times it is the verb salafa, said of what has already passed (2:275, 4:22, 4:23, 5:95 and 8:38); the reflection on 8:38 sets those verses side by side. Twice it is aslafa, to send ahead: what each soul sent ahead (10:30), and the people of the Garden told to eat and drink for what they sent ahead in the days gone by (69:24). Only in this verse is it a noun, and only here is the thing that went ahead a people.",
+            "bn": "কুরআনে এই ধাতু এসেছে ৮ বার। পাঁচবার সালাফা ক্রিয়া হয়ে, যা আগে হয়ে গেছে তার কথায় (২:২৭৫, ৪:২২, ৪:২৩, ৫:৯৫ ও ৮:৩৮)। ৮:৩৮ আয়াতের আলোচনায় এগুলো পাশাপাশি রাখা আছে। দুবার এসেছে আসলাফা, মানে আগে পাঠানো। প্রত্যেকে নিজের আগে যা পাঠিয়েছে তার কথা আছে ১০:৩০ আয়াতে। আর ৬৯:২৪ আয়াতে জান্নাতের মানুষদের বলা হয়, বিগত দিনগুলোতে যা আগে পাঠিয়েছিলে তার বদলে খাও, পান করো। শব্দটি বিশেষ্য হয়ে এসেছে কেবল এই আয়াতে। আর কেবল এখানেই আগে চলে যাওয়া জিনিসটা একটা গোটা জনগোষ্ঠী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Salafan and Sulufan",
+          "bn": "সালাফান আর সুলুফান"
+        },
+        "p": [
+          {
+            "en": "The first noun has two established recitations. Hamza and al-Kisa'i read sulufan, with a damma on the sin and the lam, and the others read salafan, with a fatha on both; so al-Baghawi, and al-Qurtubi likewise names those two for sulufan. At-Tabari sorts the same difference by city. Sulufan belongs to most readers of Kufa apart from 'Asim, and salafan to most readers of Madinah and Basra, and to 'Asim.",
+            "bn": "প্রথম শব্দটির প্রতিষ্ঠিত কিরাআত দুটি। হামযা ও কিসাঈ পড়েন সুলুফান, সীন ও লাম দুটোতেই পেশ দিয়ে। অন্যরা পড়েন সালাফান, দুটোতেই যবর দিয়ে। বাগাভী এভাবেই লেখেন, কুরতুবীও সুলুফান পাঠের জন্য ওই দুজনের নাম নেন। তাবারী একই পার্থক্য সাজান শহর ধরে। সুলুফান পড়েন আসিম ছাড়া কুফার অধিকাংশ কারী। সালাফান পড়েন মদীনা ও বসরার অধিকাংশ কারী, আর আসিমও।"
+          },
+          {
+            "en": "How is each form built? For sulufan, al-Farra' gives the plural of salīf, as surur is the plural of sarir, and he heard al-Qasim ibn Ma'n say that he had heard the Arabs say mada salīfun mina n-nas, a body of people has gone ahead. Abu Hatim makes it the plural of salaf, as khushub is of khashab. For salafan, al-Qurtubi and al-Baghawi have the plural of sālif, one who goes before, as khadam is of khadim. At-Tabari says it may cover a group or one person, male or female, since a people can be told: you are a salaf for us.",
+            "bn": "শব্দরূপ দুটি গড়া হলো কীভাবে? ফাররার মতে সুলুফ হলো সালীফ শব্দের বহুবচন, যেমন সারীর থেকে সুরুর। তিনি কাসিম ইবন মা'নকে বলতে শুনেছেন, আরবদের মুখে তিনি শুনেছেন: মাদা সালীফুন মিনান নাস, একদল মানুষ আগে চলে গেছে। আবু হাতিম একে ধরেন সালাফ শব্দের বহুবচন, যেমন খাশাব থেকে খুশুব। আর সালাফ শব্দটি কুরতুবী ও বাগাভীর কাছে সালিফ, মানে অগ্রগামী, তার বহুবচন, যেমন খাদিম থেকে খাদাম। তাবারী বলেন, এটি দল ও একজন, পুরুষ ও নারী সবার বেলায় খাটে, কারণ একটা গোটা কওমকেও বলা যায়: তোমরা আমাদের সালাফ।"
+          },
+          {
+            "en": "At-Tabari has a preference. He calls salafan the more correct of the readings, because it is the finer form and the speech well known among the Arabs, and the Book of Allah is most worthy of being recited in the clearest and best known of their dialects. That weighing is his own. Al-Qurtubi, after Abu Hatim's comparison, has the words: their meaning is one. Al-Baghawi says both forms mean those of the nations who passed and went before. Both are established recitations, and this article does not rank them.",
+            "bn": "তাবারীর নিজের একটা পছন্দ আছে। পাঠগুলোর মধ্যে সালাফানকেই তিনি বেশি সঠিক বলেন। তাঁর যুক্তি, এটিই উন্নত ভাষারূপ আর আরবদের পরিচিত কথা, এবং আল্লাহর কিতাব তাদের সবচেয়ে স্পষ্ট ও প্রসিদ্ধ ভাষায় পড়া হওয়ারই বেশি হকদার। এ বিচার তাঁর নিজের। কুরতুবীতে আবু হাতিমের তুলনার পরে আছে: দুটোর অর্থ একই। বাগাভী বলেন, দুই রূপেরই মানে আগে চলে যাওয়া উম্মতেরা। দুটোই প্রতিষ্ঠিত কিরাআত, এ লেখা একটিকে আরেকটির উপরে রাখছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ahead of Whom, and Where To",
+          "bn": "কাদের আগে, কোন দিকে"
+        },
+        "p": [
+          {
+            "en": "Abu Mijlaz, in both al-Qurtubi and Ibn Kathir, ties the word to conduct: a salaf for whoever does what they did. Al-Muyassar spells out in what respect: a precedent for those who come after them and act as they acted, in deserving the punishment. Read this way, the word fixes no nation and no century. What makes someone a follower of these people is neither blood nor land but doing the same deed. That inference is this article's own.",
+            "bn": "কুরতুবী ও ইবন কাসীর দুজনেই আবু মিজলাযের যে কথা আনেন, তাতে শব্দটা বাঁধা পড়ে কাজের সঙ্গে: তারা যা করেছে যে তা করবে, তার জন্য এরা সালাফ। কোন দিক থেকে, তা খুলে বলে মুয়াসসার: পরে এসে যারা তাদের মতো কাজ করবে, শাস্তির যোগ্য হওয়ার বেলায় এরা তাদের নজির। এভাবে পড়লে শব্দটি কোনো জাতি বা কোনো শতাব্দীকে বেঁধে দেয় না। রক্ত বা মাটি নয়, একই কাজ করাটাই কাউকে এদের অনুসারী বানায়। এই শেষ কথাটি এ লেখার নিজের অনুমান।"
+          },
+          {
+            "en": "At-Tabari reads it as a destination. These people are a vanguard going ahead to the Fire, and the disbelievers of Quraysh come after them in their tracks. He supports this with Mujahid, for whom the disbelievers among Pharaoh's people are a salaf for the disbelievers of the community of Muhammad ﷺ, and with Qatada's words, in the Fire. Al-Baghawi carries the same view second, with only it is said. In 11:98 Pharaoh himself goes ahead of his people on the Day of Resurrection, a verse none of them cites here; the reflection on 11:99 takes up that procession.",
+            "bn": "তাবারী শব্দটিতে একটা গন্তব্য দেখেন। এরা আগুনের দিকে এগিয়ে যাওয়া অগ্রবর্তী দল, আর কুরাইশের কাফিররা আসছে এদেরই পায়ের ছাপ ধরে। সমর্থনে তিনি আনেন মুজাহিদকে, যাঁর মতে ফেরাউনের কওমের কাফিররা মুহাম্মাদ ﷺ-এর উম্মতের কাফিরদের সালাফ। আরও আনেন কাতাদার কথা: আগুনে। বাগাভী এ মত রাখেন দ্বিতীয় স্থানে, শুধু 'বলা হয়' বলে। ১১:৯৮ আয়াতে কিয়ামতের দিন ফেরাউন নিজেই তার কওমের আগে আগে চলে। তাঁদের কেউ এখানে আয়াতটি আনেননি। সেই মিছিলের কথা আছে ১১:৯৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Two more readings turn from the road to the telling. Al-Qurtubi has another report from Mujahid: salafan means ikhbaran, something told to the community of Muhammad ﷺ. So Mujahid's name stands under two views. Al-Baghawi's own first explanation is that We made them people who went before, so that the later ones would take admonition from them; there they are ahead in time, and those behind them are listeners. As-Suddi, in at-Tabari, covers both nouns with one word, 'ibra, a lesson.",
+            "bn": "আরও দুটি পাঠে জোরটা পথ থেকে সরে আসে শোনানোর দিকে। মুজাহিদ থেকে কুরতুবীর কাছে আরেকটি বর্ণনা আছে: সালাফান মানে ইখবারান, মুহাম্মাদ ﷺ-এর উম্মতকে জানানো এক খবর। তাই মুজাহিদের নাম পাওয়া যায় দুটি মতের পাশে। বাগাভীর নিজের প্রথম ব্যাখ্যা হলো, আমি তাদের আগে চলে যাওয়া মানুষ বানালাম, যাতে পরবর্তীরা তাদের থেকে উপদেশ নেয়। এখানে তারা এগিয়ে আছে সময়ের হিসাবে, আর পেছনে যারা, তারা শ্রোতা। তাবারীর বর্ণনায় সুদ্দী দুটি শব্দের জন্যই একটি শব্দ দেন: ইবরা, শিক্ষা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told So That Someone Stops",
+          "bn": "কেউ যেন থামে, তাই বলা"
+        },
+        "p": [
+          {
+            "en": "On the second noun the commentators stand much closer together. Mujahid explains mathal as 'ibra, a lesson for those after them; Qatada as 'iza, an admonition for the later ones, or, in another chain, for those after them. At-Tabari joins the two words in his own gloss, and so do al-Baghawi and al-Muyassar. Ibn Kathir names Abu Mijlaz beside Mujahid for the meaning of a lesson. In al-Qurtubi, though, Abu Mijlaz's wording is narrower: an example for whoever does their deed, the same person he had in view for the first noun.",
+            "bn": "দ্বিতীয় শব্দে এসে মুফাসসিররা অনেক কাছাকাছি। মুজাহিদের কাছে মাসাল মানে ইবরা, তাদের পরের লোকদের জন্য শিক্ষা। কাতাদার কাছে ইযা, পরবর্তীদের জন্য উপদেশ, আরেক সনদে তাদের পরে যারা আসবে তাদের জন্য। তাবারী নিজের ব্যাখ্যায় শব্দ দুটি একসঙ্গে রাখেন, বাগাভী আর মুয়াসসারও তাই। ইবন কাসীর শিক্ষার অর্থে মুজাহিদের পাশে আবু মিজলাযের নামও নেন। তবে কুরতুবীতে আবু মিজলাযের কথাটা আরেকটু সীমিত: যে তাদের কাজ করবে তার জন্য দৃষ্টান্ত। প্রথম শব্দেও তাঁর চোখে ছিল এই একই মানুষ।"
+          },
+          {
+            "en": "At-Tabari adds what the lesson is for. The nations after them take admonition by them, fa-yantahu, and so they stop disbelieving in Allah. As-Sa'di, commenting on it together with 43:55, also speaks of lesson and admonition; the reflection on 43:55 cites him. An example can do nothing for the people it is made of. It is spoken to someone who can still turn round, and, as this article reads it, that makes the verse a warning with a door left in it.",
+            "bn": "শিক্ষাটা কেন, সে কথা যোগ করেন তাবারী। পরের উম্মতেরা এদের দেখে উপদেশ নেবে, ফাইয়ানতাহূ, ফলে আল্লাহকে অস্বীকার করা থেকে থেমে যাবে। সা'দী এই আয়াত আর ৪৩:৫৫ একসঙ্গে ব্যাখ্যা করেন, তিনিও শিক্ষা আর উপদেশের কথাই বলেন। ৪৩:৫৫ আয়াতের আলোচনায় তাঁর কথা আছে। যাদের নিয়ে দৃষ্টান্ত, তাদের আর এতে কোনো লাভ নেই। দৃষ্টান্ত শোনানো হয় তাকে, যে এখনো ফিরতে পারে। এ লেখার চোখে তাই আয়াতটি এমন এক সতর্কবাণী, যার ভেতরে একটা দরজা খোলা রাখা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the First to the Later",
+          "bn": "প্রথমদের কথা, পরের কানে"
+        },
+        "p": [
+          {
+            "en": "Lil-akhirin, for the later ones. At-Tabari takes them as the nations after Pharaoh's people, al-Baghawi as whoever remained after them, Qatada in al-Qurtubi as whoever comes after them. In al-Qurtubi's first report from Mujahid, the lesson is for the community of Muhammad ﷺ. The view al-Baghawi relays with it is said gives the two nouns two audiences: a salaf for the disbelievers of this community, and an example for those who come after.",
+            "bn": "লিল আখিরীন, পরবর্তীদের জন্য। তাবারীর কাছে এরা ফেরাউনের কওমের পরের সব উম্মত। বাগাভীর কাছে, তাদের পরে যারা রয়ে গেল। কুরতুবীর বর্ণনায় কাতাদা বলেন, তাদের পরে যে-ই আসবে। আর মুজাহিদ থেকে কুরতুবীর প্রথম বর্ণনায় শিক্ষাটা মুহাম্মাদ ﷺ-এর উম্মতের জন্য। বাগাভী 'বলা হয়' বলে যে মত আনেন, তাতে দুই শব্দের শ্রোতা দুই দল: সালাফ এই উম্মতের কাফিরদের জন্য, আর দৃষ্টান্ত পরে যারা আসবে তাদের জন্য।"
+          },
+          {
+            "en": "The surah used the word mathal near its opening, facing the other way: wa-mada mathalu l-awwalin, and the example of the first peoples has gone by (43:8). Ibn Kathir himself ties the two verses. There, after Mujahid's gloss, their way, and Qatada's, their punishment, he gives one from others, their lesson: We made them a lesson for the deniers after them, lest what struck them strike these too, as He says at the end of this surah, and he quotes 43:56.",
+            "bn": "সূরার শুরুর দিকেও মাসাল শব্দটি এসেছে, তবে মুখ উল্টো দিকে: ওয়া মাদা মাসালুল আওয়ালীন, প্রথম যুগের মানুষদের দৃষ্টান্ত গত হয়ে গেছে (৪৩:৮)। ইবন কাসীর নিজেই দুই আয়াতকে জুড়ে দেন। সেখানে তিনি মুজাহিদের অর্থ দেন, তাদের রীতি, আর কাতাদার অর্থ, তাদের শাস্তি। তারপর আনেন অন্যদের দেওয়া একটি অর্থ, তাদের শিক্ষা: পরের অস্বীকারকারীদের জন্য আমি এদের শিক্ষা বানালাম, এদের উপর যা এসেছিল তা যেন ওদের উপরও না আসে, যেমন তিনি এই সূরার শেষে বলেছেন। এ কথার সঙ্গে উদ্ধৃত করেন ৪৩:৫৬ আয়াতটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Who Went Ahead in Love",
+          "bn": "ভালোবাসায় যিনি আগে গেলেন"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a graded hadith to this verse. At-Tabari, explaining the plural aslaf, mentions a report raised to the Prophet ﷺ about the passing of the righteous, without a chain or a grading, as evidence for a word. Yet salaf, the noun of this verse, is found in Sahih al-Bukhari on the Prophet's ﷺ own lips. That narration has no link to Pharaoh's people, and none of these commentaries brings it to explain 43:56.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে মান উল্লেখ করা কোনো হাদীস জোড়েনি। আসলাফ বহুবচনটি বোঝাতে তাবারী নবী ﷺ-এর নামে একটি বর্ণনার উল্লেখ করেন, নেককারদের চলে যাওয়া নিয়ে। সেখানে সনদ নেই, মানও বলা নেই, তিনি তা এনেছেন শুধু একটা শব্দের প্রমাণ হিসেবে। তবে এই আয়াতের সালাফ শব্দটি সহীহ বুখারীতে স্বয়ং নবী ﷺ-এর মুখে পাওয়া যায়। ফেরাউনের কওমের সঙ্গে সে বর্ণনার কোনো সম্পর্ক নেই, আর এই তাফসীরগুলোর কোনোটি ৪৩:৫৬ আয়াতের ব্যাখ্যায় তা আনেনি।"
+          },
+          {
+            "en": "In Sahih al-Bukhari 6285, 'A'isha (RA) relates what Fatimah (RA) told her after the Prophet's ﷺ death. He had whispered to her that he thought his time was near, and then said: \"So, be afraid of Allah, and be patient, for I am the best predecessor for you (in the Hereafter).\" The words in brackets are the translator's. The Arabic is ni'ma s-salafu ana lak. Fatimah (RA) wept, and a second whisper comforted her; the Seerah pages on his daughters tell that scene from another narration.",
+            "bn": "সহীহ বুখারী ৬২৮৫ নম্বরে আয়েশা (রাঃ) বর্ণনা করেন, নবী ﷺ-এর ইন্তেকালের পর ফাতিমা (রাঃ) তাঁকে কী জানিয়েছিলেন। নবী ﷺ তাঁর কানে কানে বলেছিলেন যে তাঁর মনে হচ্ছে সময় কাছে চলে এসেছে। তারপর বলেছিলেন: 'তাই আল্লাহকে ভয় করো আর ধৈর্য ধরো, কারণ তোমার জন্য আমি কতই না উত্তম অগ্রগামী।' (আমাদের অনুবাদ) আরবিতে কথাটি নি'মাস সালাফু আনা লাক। ফাতিমা (রাঃ) কেঁদে ফেলেছিলেন, পরের কানে কানে বলা কথাটি তাঁকে সান্ত্বনা দিয়েছিল। তাঁর মেয়েদের নিয়ে সীরাতের পাতায় আরেকটি বর্ণনা থেকে সেই দৃশ্যের কথা আছে।"
+          },
+          {
+            "en": "The two passages share a noun and nothing else. Here a father about to leave tells his daughter how good a predecessor he is for her, and asks her for taqwa and patience on the way after him. So the word by itself is neither honour nor disgrace. It takes its colour from where the one in front is going, and from what those behind find when they look up. That observation is this article's own.",
+            "bn": "আয়াত আর এই বর্ণনা, দুই জায়গার মিল কেবল একটা শব্দে, আর কিছুতে নয়। এখানে বিদায়ের আগে এক পিতা মেয়েকে জানাচ্ছেন, তার জন্য তিনি কত ভালো অগ্রগামী, আর পেছনের পথটুকু চলতে বলছেন তাকওয়া ও সবর নিয়ে। শব্দটা তাই নিজে থেকে সম্মানও নয়, অপমানও নয়। সামনের জন কোথায় যাচ্ছেন, আর পেছনের মানুষ চোখ তুলে কী দেখছে, শব্দটা রং পায় সেখান থেকে। এ পর্যবেক্ষণ এ লেখার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Example Is Not a Label",
+          "bn": "দৃষ্টান্ত মানে তকমা নয়"
+        },
+        "p": [
+          {
+            "en": "The verse speaks of Pharaoh's people who were drowned. It describes what the text describes and licenses nothing against any living person or community, in Egypt or anywhere else. Nor does it judge anyone who drowns or meets disaster today, as the reflection on 43:55 also says. When Abu Mijlaz and al-Muyassar extend the precedent to whoever does the same, they name a deed, and who answers to it is for Allah to judge. The gloss about the Fire lets no reader place anyone there. The same root carries the offer of 8:38: if those who disbelieved stop, ma qad salaf, what has already passed, is forgiven them.",
+            "bn": "আয়াতটি বলছে ফেরাউনের সেই লোকদের কথা, যারা ডুবে গিয়েছিল। আয়াত যা বর্ণনা করে, কেবল তা-ই বর্ণনা করে। মিসরে হোক বা অন্য কোথাও, জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই। আজ যে মানুষ পানিতে ডোবে বা দুর্যোগে পড়ে, তার সম্পর্কেও এ আয়াত কোনো রায় দেয় না, ৪৩:৫৫ আয়াতের আলোচনাতেও সে কথা আছে। আবু মিজলায আর মুয়াসসার যখন বলেন, একই কাজ যে করবে এরা তার নজির, তখন তাঁরা একটা কাজের নাম নেন। কার বেলায় তা খাটে, সে বিচার আল্লাহর। আগুনের ব্যাখ্যাটাও কাউকে সেখানে বসিয়ে দেওয়ার অধিকার পাঠককে দেয় না। একই ধাতু আছে ৮:৩৮ আয়াতের প্রস্তাবে: কাফিররা যদি থামে, মা কাদ সালাফ, যা আগে হয়ে গেছে, তা মাফ করে দেওয়া হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Goes Ahead of Me",
+          "bn": "আমার আগে যা যায়"
+        },
+        "p": [
+          {
+            "en": "I am one of the later ones, and that is an advantage I did not earn. Pharaoh's people had to live their story to learn its end; I was told it. The danger for me is familiarity. A story heard since childhood can turn into scenery, and its people into someone else. At-Tabari's small verb helps here, fa-yantahu, so that they stop. A lesson has reached me when something in my day stops because of it: a boast, a mockery, a promise about to be broken, all of which this very account has just shown.",
+            "bn": "আমি পরবর্তীদের একজন। এ সুবিধা আমি অর্জন করিনি, পেয়ে গেছি। ফেরাউনের লোকদের কাহিনির শেষটা জানতে হয়েছে নিজেদের জীবন দিয়ে, আমাকে তা শুনিয়ে দেওয়া হয়েছে। আমার বিপদ অন্য জায়গায়, চেনা হয়ে যাওয়ায়। ছোটবেলা থেকে শোনা কাহিনি একসময় দেয়ালের ছবি হয়ে যায়, আর তার মানুষগুলো হয়ে যায় অন্য কেউ। এখানে কাজে লাগে তাবারীর ছোট্ট ক্রিয়াটি, ফাইয়ানতাহূ, ফলে তারা থেমে যাবে। শিক্ষা আমার কাছে পৌঁছেছে তখনই, যখন তার কারণে আমার দিনের কিছু একটা থামে: একটা বড়াই, একটা ঠাট্টা, কিংবা ভাঙতে যাওয়া কোনো কথা। এই কাহিনিই তো এইমাত্র এসব দেখিয়ে গেল।"
+          },
+          {
+            "en": "I will not always be one of the later ones. A day comes when I too have gone before, and others are the akhirin. Al-Qurtubi's phrase, a good deed of his has gone ahead, and the words of 69:24, what you sent ahead in the days gone by, suggest how to live toward it: by sending something in front of me while the days are still here. It need not be large. A debt repaid, a parent phoned, a prayer on time, and then the hope that Allah accepts it.",
+            "bn": "চিরকাল আমি পরবর্তীদের একজন থাকব না। একদিন আমিও আগে চলে যাব, তখন পরবর্তী হবে অন্যরা। কুরতুবীর লেখা সেই কথাটা, তার একটা নেক আমল আগে চলে গেছে, আর ৬৯:২৪ আয়াতের কথা, বিগত দিনগুলোতে যা আগে পাঠিয়েছিলে, বলে দেয় সেদিনের জন্য কীভাবে বাঁচা যায়: দিনগুলো হাতে থাকতেই নিজের আগে কিছু পাঠিয়ে দিয়ে। বড় কিছু হতে হবে এমন নয়। শোধ করা একটা ঋণ, মা-বাবাকে একটা ফোন, সময়মতো এক ওয়াক্ত নামায। তারপর আশা, আল্লাহ তা কবুল করবেন।"
+          },
+          {
+            "en": "And if I fear that I have already been a bad example, that a child or a friend learned a wrong from me? The road is not closed. I can stop, tell them plainly that I was wrong, repair what can be repaired, and let them see me do better. Allah tells those who wronged themselves not to despair of His mercy (39:53). While I live, my example is still being written.",
+            "bn": "আর যদি ভয় হয়, আমি তো এরই মধ্যে খারাপ দৃষ্টান্ত হয়ে গেছি, কোনো সন্তান বা বন্ধু আমাকে দেখে একটা অন্যায় শিখেছে? পথ বন্ধ হয়ে যায়নি। আমি থামতে পারি, তাদের খোলাখুলি বলতে পারি যে আমি ভুল করেছিলাম, যতটুকু শোধরানো যায় শুধরে নিতে পারি, আর আমাকে আরও ভালো হতে দেখার সুযোগ তাদের দিতে পারি। যারা নিজেদের উপর জুলুম করেছে, আল্লাহ তাদের বলেন তাঁর রহমত থেকে নিরাশ না হতে (৩৯:৫৩)। যতদিন বেঁচে আছি, আমার দৃষ্টান্ত এখনো লেখা চলছে।"
+          }
+        ]
+      }
+    ]
+  },
   "43:57": {
     "sections": [
       {
