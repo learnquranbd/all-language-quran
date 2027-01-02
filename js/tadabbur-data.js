@@ -82637,6 +82637,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not let tiredness alone talk you out of a good deed; remember that Allah is with you and that no deed done for Him will be taken from you.",
     "lessonBn": "শুধু ক্লান্তির কথায় কোনো ভালো কাজ ছেড়ে দেবেন না। মনে রাখুন, আল্লাহ আপনার সঙ্গে আছেন, আর তাঁর জন্য করা কোনো আমল আপনার কাছ থেকে কেড়ে নেওয়া হবে না।"
+  },
+  "9:80": {
+    "reflectionEn": "Ask forgiveness for them or do not ask; ask seventy times, and Allah will still not forgive them. The verse gives the reason itself: they had disbelieved in Allah and His Messenger. Nothing was lacking in the one who would ask. What was missing was missing in the people he would ask for. Allah knew their hearts, and the verse names nobody I know, so I cannot use it to give up on anyone or to stop praying for them. I can use it on myself. I am glad when good people say they will pray for me. But have I turned, even once today, towards the One they are asking? Someone else's prayer is a gift. It cannot be my repentance.",
+    "reflectionBn": "তাদের জন্য ক্ষমা চাওয়া হোক বা না হোক, এমনকি সত্তর বার চাওয়া হলেও আল্লাহ তাদের ক্ষমা করবেন না। কারণটা আয়াত নিজেই বলে দেয়: তারা আল্লাহ ও তাঁর রাসূলকে অস্বীকার করেছিল। যিনি চাইবেন, তাঁর চাওয়ায় কোনো কমতি ছিল না। কমতি ছিল তাদের মধ্যে, যাদের জন্য চাওয়া। তাদের অন্তর আল্লাহ জানতেন, আর আমার চেনা কারও নাম এ আয়াতে নেই। তাই এ আয়াত দেখিয়ে আমি কারও ব্যাপারে আশা ছাড়তে পারি না, কারও জন্য দোয়া থামাতেও পারি না। তবে নিজের দিকে আয়াতটা ফেরাতে পারি। ভালো মানুষেরা আমার জন্য দোয়া করবেন শুনলে খুশি হই। কিন্তু যাঁর কাছে তাঁরা চাইছেন, আজ একবারও কি আমি তাঁর দিকে ফিরেছি? অন্যের দোয়া এক উপহার। তা আমার তওবার জায়গা নিতে পারে না।",
+    "pointsEn": [
+      "Whose prayers am I leaning on, and what have I asked Allah for myself today?",
+      "Is there someone I have quietly stopped praying for because I decided they will never change?",
+      "When a prayer of mine seems unanswered, do I blame the asking, or trust that Allah knows what I cannot see?",
+      "Do I ever speak as if I knew who will be forgiven and who will not?",
+      "What have I been shown clearly to be right and still not accepted?"
+    ],
+    "pointsBn": [
+      "কার কার দোয়ার উপর আমি ভরসা করে আছি, আর আজ নিজে আল্লাহর কাছে কী চেয়েছি?",
+      "এমন কেউ কি আছে, যে আর বদলাবে না ধরে নিয়ে আমি চুপচাপ তার জন্য দোয়া করা ছেড়ে দিয়েছি?",
+      "কোনো দোয়ার সাড়া না দেখলে আমি কি চাওয়াটাকেই দোষ দিই, নাকি ভরসা রাখি যে আমি যা দেখি না আল্লাহ তা জানেন?",
+      "কে ক্ষমা পাবে আর কে পাবে না, তা যেন আমার জানা, এমন সুরে কি কখনো কথা বলি?",
+      "কোন সত্য আমার কাছে পরিষ্কার হয়ে গেছে, তবু এখনো মেনে নিইনি?"
+    ],
+    "lessonEn": "Value the prayers others make for you, but do your own turning to Allah; and do not stop praying for anyone on a suspicion, for hearts and endings are known only to Him.",
+    "lessonBn": "অন্যের দোয়াকে মূল্য দিন, তবে আল্লাহর দিকে ফেরার কাজটা নিজেই করুন; আর সন্দেহের বশে কারও জন্য দোয়া থামাবেন না, কারণ অন্তর ও শেষ পরিণতি শুধু তিনিই জানেন।"
   }
 };
 

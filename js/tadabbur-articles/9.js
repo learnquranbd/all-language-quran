@@ -9639,6 +9639,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:80": {
+    "sections": [
+      {
+        "h": {
+          "en": "Forgiveness, Four Times Over",
+          "bn": "এক আয়াতে চারবার মাগফিরাত"
+        },
+        "p": [
+          {
+            "en": "Istaghfir lahum aw la tastaghfir lahum: ask forgiveness for them, or do not ask forgiveness for them. In tastaghfir lahum sab'ina marratan fa-lan yaghfira Allahu lahum: if you ask forgiveness for them seventy times, Allah will never forgive them. The verse has twenty-five words. By our own count the root of forgiveness comes in it four times, more often than in any other verse of the Qur'an, and lahum, for them, comes four times too. The verse that names forgiveness most often is a verse where it is withheld.",
+            "bn": "ইসতাগফির লাহুম আও লা তাসতাগফির লাহুম: আপনি তাদের জন্য ক্ষমা চান, অথবা তাদের জন্য ক্ষমা না চান। ইন তাসতাগফির লাহুম সাব'ঈনা মাররাতান ফালান ইয়াগফিরাল্লাহু লাহুম: আপনি তাদের জন্য সত্তর বার ক্ষমা চাইলেও আল্লাহ কখনো তাদের ক্ষমা করবেন না। আয়াতটি পঁচিশ শব্দের। আমাদের নিজেদের গণনায় ক্ষমার ধাতু থেকে আসা শব্দ এখানে চারটি, কুরআনের আর কোনো আয়াতে এত নয়। লাহুম, অর্থাৎ তাদের জন্য, কথাটিও এসেছে চারবার। ক্ষমার কথা যে আয়াতে সবচেয়ে বেশিবার, সেখানেই ক্ষমা মিলছে না।"
+          },
+          {
+            "en": "Who are they? At-Tabari says: the hypocrites whose traits these verses have been describing. Abu Hayyan records two views, that the pronoun goes back to those just mentioned, or that it covers the hypocrites as a whole. Ibn 'Ashur adds that Allah knew their hypocrisy and had told His Prophet ﷺ of them, while the Muslims around them took them for Muslims. The mockery of the givers is told at 9:79, the funeral at 9:84, and the sister verse at 63:6. This page stays with the words of 9:80.",
+            "bn": "এরা কারা? তাবারী বলেন, এ আয়াতগুলোতে যাদের স্বভাবের বর্ণনা চলছে, সেই মুনাফিকেরা। আবু হাইয়ান দুটি মত তুলে ধরেন: সর্বনামটি একটু আগে যাদের কথা এসেছে তাদের দিকে ফেরে, অথবা সব মুনাফিককেই ধরে। ইবন আশূর যোগ করেন, তাদের নিফাক আল্লাহ জানতেন, নবী ﷺ-কেও জানিয়েছিলেন, অথচ আশপাশের মুসলিমরা তাদের মুসলিমই ভাবত। দানকারীদের নিয়ে বিদ্রূপের কথা আছে ৯:৭৯ আয়াতের আলোচনায়, জানাযার ঘটনা ৯:৮৪-তে, আর এর জোড়া আয়াতের কথা ৬৩:৬-এ। এ পাতা থাকছে ৯:৮০ আয়াতের নিজের শব্দগুলো নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Order That Is a Verdict",
+          "bn": "শুনতে আদেশ, আসলে ফয়সালা"
+        },
+        "p": [
+          {
+            "en": "The verse opens with an order. At-Tabari says the words come out as a command while their meaning is a statement: whether you asked or did not ask, Allah will not forgive them. Ibn 'Atiyya and Abu Hayyan set 9:53 beside it, where the hypocrites are told to spend willingly or unwillingly, for it will never be accepted from them. Why dress a statement as an order? Az-Zamakhshari's answer, which Abu Hayyan carries here, is that it invites a trial: ask or do not ask, and see whether you find any difference between the two. Abu as-Su'ud hears it in the same way.",
+            "bn": "আয়াতের শুরু একটা আদেশ দিয়ে। তাবারী বলেন, কথাটির রূপ আদেশের, কিন্তু অর্থ সংবাদের: আপনি ক্ষমা চেয়ে থাকুন বা না চেয়ে থাকুন, আল্লাহ তাদের ক্ষমা করবেন না। ইবন আতিয়্যা ও আবু হাইয়ান এর পাশে রাখেন ৯:৫৩ আয়াত। সেখানে মুনাফিকদের বলা হয়েছে, ইচ্ছায় খরচ করো বা অনিচ্ছায়, তোমাদের কাছ থেকে তা কখনো কবুল করা হবে না। সংবাদকে আদেশের পোশাক কেন? যামাখশারীর জবাব আবু হাইয়ান এখানে তুলে ধরেন: এ যেন যাচাই করে দেখার আহ্বান। চান বা না চান, দেখুন দুই অবস্থায় কোনো তফাত পান কি না। আবুস সুঊদও কথাটা এভাবেই শোনেন।"
+          },
+          {
+            "en": "Others hear a real choice in the opening words. Ibn 'Atiyya gives both readings and calls this one the sound one, because the Prophet ﷺ himself explained the verse so. Al-Alusi also finds it the apparent sense: if you wish, ask for them, and if you wish, do not. On this reading the verse first leaves the matter to him and then tells him what will come of it. Who else held each view, and how the choice was later closed, is set out at 9:84. The second half stands on either reading: forgiveness will not come.",
+            "bn": "অন্যেরা প্রথম কথাটিতে সত্যিকারের এখতিয়ার শোনেন। ইবন আতিয়্যা দুটি পাঠই দেন, আর এটিকেই সঠিক বলেন, কারণ নবী ﷺ নিজে আয়াতটি এভাবে বুঝিয়েছেন। আলূসীর কাছেও এটিই স্পষ্ট অর্থ: চাইলে তাদের জন্য ক্ষমা চান, না চাইলে চাইবেন না। এ পাঠে আয়াত প্রথমে ব্যাপারটা তাঁর হাতে ছেড়ে দেয়, তারপর জানিয়ে দেয় তাতে কী হবে। কোন মত আর কারা ধরেছেন, পরে এখতিয়ারটা কীভাবে বন্ধ হলো, তা ৯:৮৪ আয়াতের আলোচনায় আছে। দুই পাঠেই আয়াতের দ্বিতীয় অংশ একই থাকে: ক্ষমা আসবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seventy: Plenty or a Limit?",
+          "bn": "সত্তর: প্রাচুর্য, নাকি সীমা?"
+        },
+        "p": [
+          {
+            "en": "Az-Zamakhshari says seventy runs like a proverb in Arab speech for a great many. Ibn al-Jawzi explains that Arabs use seven for plenty among the units and seventy among the tens. Al-Wahidi passes on a small scene from al-Azhari. A man gave a bedouin a dirham, and the bedouin prayed that Allah would make his reward sevenfold, by which he meant many times over. Al-Azhari traces the habit to 2:261, the grain that grows seven ears. So the sense here, he says, is that however much you ask for the hypocrites, Allah will not forgive them.",
+            "bn": "যামাখশারী বলেন, আরবদের কথায় সত্তর অনেকটা প্রবাদের মতো, মানে অনেক। ইবনুল জাওযীর ব্যাখ্যা: এককের ঘরে প্রাচুর্য বোঝাতে আরবরা বলে সাত, দশকের ঘরে সত্তর। ওয়াহিদী আযহারীর কাছ থেকে ছোট্ট এক দৃশ্য শোনান। এক লোক এক বেদুইনকে একটা দিরহাম দিয়েছিল। বেদুইন দোয়া করল, আল্লাহ তার সওয়াব সাত গুণ করে দিন। সে বোঝাতে চেয়েছিল বহু গুণ। আযহারীর মতে এ রীতির মূলে আছে ২:২৬১ আয়াত, যেখানে একটি দানা থেকে সাতটি শীষ গজায়। তাই তিনি বলেন, এখানে অর্থ হলো মুনাফিকদের জন্য যত বেশিই ক্ষমা চাওয়া হোক, আল্লাহ তাদের ক্ষমা করবেন না।"
+          },
+          {
+            "en": "Ar-Razi compares it to everyday talk. Someone refusing a favour says: if you asked me seventy times, I would not do it. He does not mean that he would do it at the next asking. Ar-Razi then argues from the verse itself: the reason given is their disbelief, and that reason is as present after seventy as before. The other view has holders too. Al-Wahidi credits the first to the scholars of language, and says the commentators took seventy, as worded, for a limit. Ibn al-Jawzi records some who heard hope in that wording for asking past the number, and held that 63:6 then lifted it.",
+            "bn": "রাযী একে মেলান রোজকার কথার সঙ্গে। কেউ অনুরোধ ফিরিয়ে দিতে গিয়ে বলে, সত্তর বার বললেও করব না। আরেকবার বললে করবে, এটা সে বোঝায় না। তারপর রাযী যুক্তি দেন আয়াত থেকেই: কারণ বলা হয়েছে তাদের কুফর, আর সে কারণ সত্তরের আগে যেমন আছে, পরেও তেমনি আছে। অন্য মতটিরও ধারক আছেন। ওয়াহিদী প্রথম মতটি দেন ভাষাবিদদের নামে, আর বলেন, মুফাসসিরেরা বাহ্যিক শব্দেই থেকেছেন, সত্তরকে ধরেছেন সীমা হিসেবে। ইবনুল জাওযী এমন কারও কারও কথা জানান, যাঁরা সেই শব্দে সংখ্যাটা পার হলে ক্ষমার আশা শুনেছেন, আর তাঁদের মতে পরে ৬৩:৬ তা তুলে নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Wordings in Bukhari",
+          "bn": "বুখারীতে দুই রকম শব্দ"
+        },
+        "p": [
+          {
+            "en": "Sahih al-Bukhari has the Prophet ﷺ speaking of this verse at the funeral of 'Abdullah ibn Ubayy, in two wordings. In the report of Ibn 'Umar (RA), at 4670 and 4672, he says that he will go beyond seventy. In the telling of 'Umar (RA) himself, at 1366 and 4671, he says that had he known the man would be forgiven by his going past seventy, he would have gone past it. 9:84 has 'Umar's (RA) words in full. Ibn 'Ashur prefers the telling of 'Umar (RA), because he was the man in the story, and finds in it a sign that seventy is no measured limit.",
+            "bn": "আবদুল্লাহ ইবন উবাইয়ের জানাযায় নবী ﷺ এ আয়াতের কথা বলেছিলেন। সহীহ বুখারীতে তা এসেছে দুই রকম শব্দে। ইবন উমর (রাঃ)-এর বর্ণনায়, ৪৬৭০ ও ৪৬৭২ নম্বরে, তিনি বলেন যে সত্তরের বেশি চাইবেন। আর উমর (রাঃ)-এর নিজের বর্ণনায়, ১৩৬৬ ও ৪৬৭১ নম্বরে, তিনি বলেন, সত্তর পার করলে লোকটি ক্ষমা পাবে জানলে তিনি সত্তর পারই করতেন। উমর (রাঃ)-এর পুরো কথাগুলো ৯:৮৪ আয়াতের আলোচনায় আছে। ইবন আশূর উমর (রাঃ)-এর বর্ণনাকে এগিয়ে রাখেন, কারণ ঘটনার মানুষটি তিনি নিজেই। এতে তিনি ইঙ্গিত পান যে সত্তর এখানে মাপা কোনো সীমা নয়।"
+          },
+          {
+            "en": "In both tellings he says that he had been given a choice. Ibn 'Atiyya lingers on the phrase had I known. By it, he says, the Prophet ﷺ placed the matter among the things whose knowledge is to be sought from Allah. Ibn 'Ashur explains that the verse held no ban on asking, and that his asking for them served a wisdom of its own. Tantawi draws from the verse how tender he was: though the hypocrites hurt him, he asked forgiveness for them, hoping they would repent, until Allah forbade it. Al-Biqa'i adds that his kindness to this man calls Muslims to mercy among themselves.",
+            "bn": "দুই বর্ণনাতেই তিনি বলেন, তাঁকে এখতিয়ার দেওয়া হয়েছে। 'যদি জানতাম' কথাটিতে ইবন আতিয়্যা একটু থামেন। তিনি বলেন, এ কথা দিয়ে নবী ﷺ বিষয়টাকে রাখলেন সেসবের মধ্যে, যার জ্ঞান আল্লাহর কাছেই চাইতে হয়। ইবন আশূর বোঝান, এ আয়াতে ক্ষমা চাইতে কোনো নিষেধ ছিল না, আর তাদের জন্য তাঁর ক্ষমা চাওয়ার নিজস্ব এক হিকমত ছিল। তানতাবী এ আয়াত থেকে তুলে আনেন তাঁর মমতার কথা: মুনাফিকেরা তাঁকে কষ্ট দিত, তবু তারা তওবা করবে এই আশায় তিনি তাদের জন্য ক্ষমা চাইতেন, যতদিন না আল্লাহ নিষেধ করলেন। বিকাঈ যোগ করেন, এই মানুষটির প্রতি তাঁর দয়া মুসলিমদের ডাকে একে অন্যকে দয়া করতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Had He Already Been Asking?",
+          "bn": "আগে থেকেই কি চাইছিলেন?"
+        },
+        "p": [
+          {
+            "en": "What led up to the verse is told in several ways. In one report those who had mocked the givers came to ask for his prayer. In another it is the believing son of Ibn Ubayy, during his father's illness. Al-Hasan, in ar-Razi, speaks of people who came with excuses, saying they had meant only good. The commentaries read here attach no collector's grading to these, so they are noted and nothing is built on them. Ibn 'Ashur takes the verse as a fresh opening, not a continuation of the sentence before it, though tied to the same people.",
+            "bn": "আয়াতটির পটভূমি নানাভাবে বলা হয়েছে। এক বর্ণনায় দানকারীদের নিয়ে যারা বিদ্রূপ করেছিল, তারাই এসে তাঁর দোয়া চায়। আরেক বর্ণনায় চান ইবন উবাইয়ের মুমিন ছেলে, বাবার অসুখের সময়। রাযীর তাফসীরে হাসান বলেন এমন লোকদের কথা, যারা অজুহাত নিয়ে আসত আর বলত, তাদের উদ্দেশ্য ভালোই ছিল। এখানে পড়া তাফসীরগুলোতে এসব বর্ণনার সঙ্গে কোনো হাদীস সংকলকের দেওয়া মান নেই। তাই এগুলো শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না। ইবন আশূর আয়াতটিকে আগের বাক্যের জের নয়, নতুন সূচনা হিসেবে দেখেন, যদিও কথা সেই একই লোকদের নিয়ে।"
+          },
+          {
+            "en": "Had the Prophet ﷺ been asking for them before it? Ar-Razi holds that he had not: in his view asking forgiveness for a disbeliever was already known to be disallowed, and another's asking does not help a person who persists in wrong. Al-Alusi answers that for the living it was allowed, in the sense of asking for what leads to forgiveness, and that a prophet's prayer may go ungranted for a wisdom, with no loss to his rank. Ibn 'Ashur and al-Biqa'i say that he did ask. Al-Baydawi explains that he had not despaired of their faith while their state was not yet known to him.",
+            "bn": "এর আগে নবী ﷺ কি তাদের জন্য ক্ষমা চাইছিলেন? রাযীর মতে, না। তাঁর দৃষ্টিতে কাফিরের জন্য ক্ষমা চাওয়া যায় না, এ কথা আগে থেকেই জানা ছিল, আর যে অন্যায়ে অটল, অন্যের চাওয়া তার কাজে আসে না। আলূসীর জবাব, জীবিতদের জন্য তা জায়েয ছিল, ক্ষমার পথ খুলে যাক এই অর্থে। আর কোনো হিকমতের কারণে নবীর দোয়া মঞ্জুর না-ও হতে পারে, তাতে তাঁর মর্যাদা কমে না। ইবন আশূর ও বিকাঈ বলেন, তিনি ক্ষমা চাইতেন। বায়যাবীর ব্যাখ্যা, তাদের অবস্থা তখনো তাঁকে জানানো হয়নি, তাই তাদের ঈমানের আশা তিনি ছাড়েননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Shortfall in the Prayer",
+          "bn": "কমতি দোয়ায় ছিল না"
+        },
+        "p": [
+          {
+            "en": "Dhalika bi-annahum kafaru billahi wa-rasulih: that is because they disbelieved in Allah and His Messenger. Al-Baydawi hears this clause clearing two sides at once. The refusal does not come from any miserliness on Allah's side, nor from any shortcoming in the Prophet ﷺ, but from their being unfit to receive pardon, since disbelief turns it away. Abu as-Su'ud says much the same: it is not that his asking carries no weight. At-Tabari spells the disbelief out as two denials, of the oneness of Allah and of the message of His Messenger.",
+            "bn": "যালিকা বিআন্নাহুম কাফারূ বিল্লাহি ওয়া রাসূলিহ: এর কারণ, তারা আল্লাহ ও তাঁর রাসূলকে অস্বীকার করেছে। বায়যাবীর কাছে এ কথাটুকু একসঙ্গে দুই দিকই পরিষ্কার করে দেয়। ক্ষমা না মেলা আল্লাহর দিক থেকে কোনো কৃপণতার জন্য নয়, নবী ﷺ-এর কোনো কমতির জন্যও নয়। কারণ হলো, তাদের মধ্যে ক্ষমা নেওয়ার যোগ্যতাই নেই, কুফর তা ফিরিয়ে দেয়। আবুস সুঊদও প্রায় একই কথা বলেন: তাঁর চাওয়ার কোনো দাম নেই, ব্যাপারটা এমন নয়। তাবারী এ কুফরকে দুটি অস্বীকারে খুলে বলেন: আল্লাহর একত্বকে, আর তাঁর রাসূলের রিসালাতকে।"
+          },
+          {
+            "en": "What exactly was withheld? At-Tabari explains being forgiven as having sins covered: Allah pardons them and does not disgrace the person with them. These people, he says, will have no such cover, and will be exposed before all the witnesses on the Day of Resurrection. Set beside 9:64, where the hypocrites fear a surah that would tell what is in their hearts, this carries some weight, though the link is ours. They had worked at covering themselves. The only cover that would have lasted, they turned down.",
+            "bn": "ঠিক কী থেকে তারা বঞ্চিত হলো? তাবারীর ব্যাখ্যায় ক্ষমা পাওয়া মানে গুনাহ ঢাকা পড়া: আল্লাহ মাফ করে দেন, সে গুনাহ দিয়ে মানুষটিকে অপমান করেন না। তিনি বলেন, এদের জন্য সেই পর্দা থাকবে না, কিয়ামতের দিন সব সাক্ষীর সামনে এরা প্রকাশ হয়ে পড়বে। ৯:৬৪ আয়াতে মুনাফিকেরা ভয় পায়, কোনো সূরা নেমে তাদের মনের কথা বলে দেবে। দুটিকে পাশাপাশি রাখলে কঠিন এক মিল চোখে পড়ে, তবে এ মিলটুকু আমাদের দেখা। নিজেদের ঢাকতে তারা অনেক খেটেছিল। যে পর্দা টিকে থাকত, সেটাই তারা ফিরিয়ে দিয়েছে।"
+          },
+          {
+            "en": "Wallahu la yahdi al-qawma al-fasiqin: and Allah does not guide the defiant people. Abu as-Su'ud separates two kinds of guidance. Being shown the way had certainly reached them, but by their own bad choice they did not accept it; what is denied them is the guidance that brings a person to the goal. Forgiveness for a disbeliever, he adds, comes by leaving disbelief and turning to the truth. So the closing words speak of people settled in refusal. Someone on the way back is not being described, and 63:6 says more about that open way.",
+            "bn": "ওয়াল্লাহু লা ইয়াহদিল কাওমাল ফাসিকীন: আর আল্লাহ অবাধ্য লোকদের হিদায়াত দেন না। আবুস সুঊদ এখানে দুই রকম হিদায়াত আলাদা করেন। পথ দেখানোর হিদায়াত তাদের কাছে নিশ্চয়ই পৌঁছেছিল, কিন্তু নিজেদের মন্দ বাছাইয়ে তারা তা নেয়নি। যা থেকে তারা বঞ্চিত, তা হলো গন্তব্যে পৌঁছে দেওয়ার হিদায়াত। তিনি আরও বলেন, কাফিরের ক্ষমা আসে কুফর ছেড়ে সত্যের দিকে ফিরলে। তাই শেষ কথাটি অস্বীকারে গেঁড়ে বসা লোকদের নিয়ে। যে ফিরে আসার পথে আছে, এ বর্ণনা তার নয়। সেই খোলা পথের কথা ৬৩:৬ আয়াতের আলোচনায় আরও আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shown Outside, Hidden Inside",
+          "bn": "বাইরে এক, ভেতরে গোপন"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Ashur compares this verse with 9:113. There, about idolaters, the ban on asking is stated outright, because their disbelief was open. Here the disbelief was hidden, so hope is cut off by tying it to something these people knew about themselves. For the same reason, he says, the Prophet ﷺ would ask forgiveness for any of them who requested it: to refuse would have announced what was inside the man, and the wisdom of the law was not to uncover that. He had been told, and he still did not expose them before the people.",
+            "bn": "ইবন আশূর আয়াতটিকে মেলান ৯:১১৩ আয়াতের সঙ্গে। সেখানে কথা মুশরিকদের নিয়ে, তাদের কুফর ছিল প্রকাশ্য, তাই ক্ষমা চাইতে মানা করা হয়েছে সোজাসুজি। এখানে কুফর ছিল লুকানো। তাই আশা কাটা হয়েছে এমন এক স্বভাবের সঙ্গে জুড়ে, যা তারা নিজেদের মধ্যে জানত। তিনি বলেন, এ কারণেই তাদের কেউ অনুরোধ করলে নবী ﷺ তার জন্য ক্ষমা চাইতেন। ফিরিয়ে দিলে লোকটির ভেতরের খবর সবাই জেনে যেত, অথচ শরীয়তের হিকমত ছিল তা না খোলা। তাঁকে জানানো হয়েছিল, তবু তিনি মানুষের সামনে তাদের ফাঁস করে দেননি।"
+          },
+          {
+            "en": "We have been told nothing of the kind. The verse describes hypocrites of his time, whose hearts Allah knew, and it licenses nothing against any living person or community. Nobody may use it to call a Muslim, living or dead, a hypocrite, or to say that Allah will not forgive a parent or a neighbour. Nobody should be told to stop praying for someone over a doubt about their faith. If you pray for a Muslim parent or friend who has died, go on; 59:10 teaches that prayer. A reader who fears being described here can let that fear turn them back today, the very thing these people refused.",
+            "bn": "আমাদের তেমন কিছুই জানানো হয়নি। আয়াতটি তাঁর সময়ের মুনাফিকদের বর্ণনা, যাদের অন্তর আল্লাহ জানতেন। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। এ আয়াত দেখিয়ে জীবিত বা মৃত কোনো মুসলিমকে মুনাফিক বলা যায় না, মা-বাবা বা প্রতিবেশী সম্পর্কে বলা যায় না যে আল্লাহ তাকে ক্ষমা করবেন না। কারও ঈমান নিয়ে সন্দেহ আছে বলে তার জন্য দোয়া বন্ধ করতে কাউকে বলাও চলে না। আপনি যদি মারা যাওয়া মুসলিম মা-বাবা বা বন্ধুর জন্য দোয়া করে থাকেন, করে যান; ৫৯:১০ আয়াত মুমিনদের ঠিক এই দোয়াই শেখায়। আর যে পাঠকের ভয় হয়, কথাটা বুঝি তাকে নিয়েই, তার জন্য এ ভয় আজই ফিরে আসার কারণ হোক। ফিরে আসতেই তো এ লোকেরা রাজি হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mother Behind a Door",
+          "bn": "ভেজানো দরজার ওপাশে মা"
+        },
+        "p": [
+          {
+            "en": "A general report, not narrated about this verse, shows another child asking for a parent. In Sahih Muslim (2491) Abu Hurayra (RA) tells how he used to invite his mother to Islam while she was still an idolater. Once, when he called her, she said something about the Prophet ﷺ that hurt him. He came weeping and asked for a prayer that Allah guide her, and the Prophet ﷺ prayed for her guidance. At home he found the door pushed to and heard water. She washed, dressed, opened and spoke the testimony of faith. He went back weeping again, now for joy. This is the gist, not the wording.",
+            "bn": "সাধারণ এক বর্ণনা, এ আয়াত প্রসঙ্গে বলা নয়, আরেক সন্তানের কথা শোনায় যে মায়ের জন্য চাইতে এসেছিল। সহীহ মুসলিমে (২৪৯১) আবু হুরায়রা (রাঃ) বলেন, মা যখন মুশরিক ছিলেন, তখন তিনি তাঁকে ইসলামের দিকে ডাকতেন। একবার ডাকতেই মা নবী ﷺ সম্পর্কে এমন কিছু বললেন যা তাঁর মনে লাগল। তিনি কাঁদতে কাঁদতে এসে মায়ের হিদায়াতের জন্য দোয়া চাইলেন, আর নবী ﷺ সেই দোয়া করলেন। বাড়ি ফিরে দেখেন দরজা ভেজানো, ভেতরে পানির শব্দ। মা গোসল করে কাপড় পরে দরজা খুললেন, মুখে কালেমার সাক্ষ্য। তিনি আবার কাঁদতে কাঁদতে ফিরে গেলেন, এবার আনন্দে। এ হলো সারকথা, হুবহু শব্দ নয়।"
+          },
+          {
+            "en": "Placing the two sons side by side is our own doing. The son of Ibn Ubayy had lost a father, and what that father died upon was known to Allah. The son in this report had a mother alive behind a door, and a hurtful sentence had not been her last word. When someone I love turns away, I cannot know how their story ends, only that it has not ended. So I can keep asking for their guidance by name, gently, without telling them they are a lost cause. Where someone has died, the verdict is Allah's, not mine; 9:113 says more.",
+            "bn": "দুই ছেলেকে পাশাপাশি রাখাটা আমাদের নিজেদের কাজ। ইবন উবাইয়ের ছেলে হারিয়েছেন বাবাকে, সেই বাবা কিসের উপর মারা গেছেন তা আল্লাহ জানতেন। আর এ বর্ণনার ছেলেটির মা জীবিত, দরজার ওপাশে, আর মনে আঘাত দেওয়া কথাটা তাঁর শেষ কথা ছিল না। আমার প্রিয় কেউ মুখ ফিরিয়ে নিলে তার গল্পের শেষটা আমি জানি না। জানি শুধু, গল্প এখনো শেষ হয়নি। তাই নাম ধরে তার হিদায়াত চেয়ে যেতে পারি, নরমভাবে, তাকে আশাহীন না বলে। যিনি মারা গেছেন, তাঁর ফয়সালা আল্লাহর হাতে, আমার নয়। এ নিয়ে আরও কথা আছে ৯:১১৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Then there is my own side of the door. Perhaps my mother, a teacher or an old friend is asking Allah to forgive me at this hour. That is a gift, and I should be grateful for it. Still, this verse shows the best of askers and people who stayed as they were. I have to open from the inside. A sentence of our own, not a du'a from the Sunnah: O Allah, guide those I love while they live, and do not let me lean on their prayers with my face turned away from You.",
+            "bn": "এরপর আসে দরজার আমার নিজের দিক। হয়তো এ মুহূর্তে আমার মা, কোনো শিক্ষক বা পুরোনো বন্ধু আল্লাহর কাছে আমার জন্য ক্ষমা চাইছেন। এ এক উপহার, এর জন্য আমার কৃতজ্ঞ থাকা উচিত। তবু এ আয়াতে দেখি, যাঁর চাওয়া সবার সেরা তিনি আছেন, আর আছে এমন লোক যারা যেমন ছিল তেমনই রয়ে গেছে। ভেতর থেকে দরজাটা আমাকেই খুলতে হবে। আমাদের নিজেদের একটি বাক্য, সুন্নাহর দোয়া নয়: হে আল্লাহ, আমার প্রিয়জনদের জীবন থাকতে হিদায়াত দিন, আর আপনার দিক থেকে মুখ ফিরিয়ে রেখে আমি যেন তাদের দোয়ার উপর ভর করে না থাকি।"
+          }
+        ]
+      }
+    ]
+  },
   "9:81": {
     "sections": [
       {
