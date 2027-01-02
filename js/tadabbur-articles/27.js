@@ -7779,6 +7779,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:72": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Answer With No Date",
+          "bn": "যে জবাবে তারিখ নেই"
+        },
+        "p": [
+          {
+            "en": "Qul 'asa an yakuna radifa lakum ba'du alladhi tasta'jilun: say, perhaps some of what you are impatient for is close behind you. In Arabic the verse is nine words, and it answers the seven-word taunt just before it, when is this promise, if you are truthful? How that taunt was meant is told in the reflection on 27:71. Here only the reply is in view. It holds three modest words: perhaps, some, and a verb for something that comes from behind.",
+            "bn": "কুল আসা আইঁ ইয়াকূনা রাদিফা লাকুম বা'দুল্লাযী তাস্তা'জিলূন: বলুন, তোমরা যার জন্য এত অস্থির, হয়তো তার কিছু তোমাদের পেছনেই এসে গেছে। আরবিতে আয়াতটির শব্দ নয়টি। ঠিক আগের আয়াতে ছিল সাত শব্দের খোঁচা: তোমরা সত্যবাদী হলে বলো, এ ওয়াদা কবে? সে খোঁচার অর্থ ২৭:৭১-এর লেখায় আছে। এখানে দেখার বিষয় শুধু জবাবটা। তাতে আছে তিনটি সংযত শব্দ: হয়তো, কিছু, আর এমন এক ক্রিয়া যা পেছন থেকে আসা বোঝায়।"
+          },
+          {
+            "en": "Ibn 'Ashur explains why the Prophet ﷺ is handed his answer at all: the time of the thing belongs to the unseen, which none knows except Allah and those chosen servants to whom He shows something of it. So the reply names no day. As-Sa'di hears its tone as a warning, that what they were hurrying might really fall on them. The believer who reads it learns two things at once. The matter is serious, and its time is not anyone's to announce.",
+            "bn": "জবাবটা নবী ﷺ-কে শিখিয়ে দেওয়া হলো কেন? ইবন আশূর বলেন, এর সময় গায়েবের বিষয়। তা আল্লাহ ছাড়া কেউ জানে না, আর জানেন তাঁর সেই বাছাই করা বান্দারা, যাঁদের তিনি এর কিছু দেখিয়ে দেন। তাই জবাবে কোনো দিনের নাম নেই। সা'দী এর সুরে শোনেন সতর্কবাণী: যা নিয়ে তারা তাড়া দিচ্ছে, তা সত্যিই তাদের উপর এসে পড়তে পারে। পাঠক এখানে একসঙ্গে দুটি কথা শেখেন। ব্যাপারটা গুরুতর, আর এর সময় ঘোষণা করার ভার কাউকে দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two on One Mount",
+          "bn": "এক বাহনে দুজন"
+        },
+        "p": [
+          {
+            "en": "The picture sits in the verb. Tantawi quotes the dictionary al-Misbah: the radif is someone you carry behind you on the back of an animal, and anything that follows a thing is its ridf. Al-Qurtubi gives the verb's sense as following someone and coming in his track. Ibn 'Atiyya adds the element of distance: it is said of what comes after a thing and close to it. Abu Hayyan puts the two together, it has followed you closely and become like the radif who rides behind.",
+            "bn": "ছবিটা লুকিয়ে আছে ক্রিয়ার ভেতরে। তানতাবী আল-মিসবাহ অভিধান থেকে তুলে ধরেন: বাহনের পিঠে আপনি যাকে নিজের পেছনে বসান, সে-ই রাদীফ। আর যা কিছু অন্য কিছুর পিছু নেয়, তা তার রিদফ। কুরতুবীর কাছে ক্রিয়াটির অর্থ কারও পিছু নেওয়া, তার পায়ে পায়ে আসা। ইবন আতিয়্যা যোগ করেন দূরত্বের দিকটা: যা কোনো কিছুর পরে আসে এবং তার কাছাকাছি থাকে, শব্দটা তার জন্য। আবু হাইয়ান দুটি মিলিয়ে বলেন, তা তোমাদের কাছ ঘেঁষে পিছু নিয়েছে, যেন পেছনে বসা সেই আরোহী।"
+          },
+          {
+            "en": "Tantawi draws out the nearness: the phrase suggests that the punishment is as close to them as a rider is to the one seated behind him. To stay with the picture in our own words, the rider in front may be looking far ahead and still have company at his back. The root appears in only two other places in the Qur'an, the angels of 8:9 and the second event of 79:7, and each has its own reflection.",
+            "bn": "কাছে থাকার দিকটা তানতাবী আরও খুলে বলেন: একই বাহনে সামনের আরোহী আর পেছনের আরোহী যতটা কাছে, এ শব্দে শাস্তিকেও তাদের ততটাই কাছে মনে হয়। ছবিটা আমাদের ভাষায় বললে, সামনের জন হয়তো বহু দূরে তাকিয়ে আছে, অথচ তার পিঠের কাছেই আরেকজন বসা। এই শব্দমূল কুরআনে আর মাত্র দুই জায়গায় এসেছে: ৮:৯ আয়াতে ফেরেশতাদের কথায়, আর ৭৯:৭ আয়াতে দ্বিতীয় ঘটনাটির কথায়। দুটিরই আলাদা লেখা আছে।"
+          },
+          {
+            "en": "Al-Qurtubi lets a poet show the word at work. He quotes a line of Abu Dhu'ayb on ageing: the black has turned to white along the partings of his hair; no welcome to the whiteness of old age, when it comes up behind (our translation). What we take from it is simple. Nobody sees the first white hair arrive; it is there in the mirror, after years on its way. The line is about a man's head and not about punishment, but it shows how a thing can be following before it is noticed.",
+            "bn": "শব্দটা কীভাবে চলে, তা দেখাতে কুরতুবী এক কবির সাহায্য নেন। বার্ধক্য নিয়ে আবু যুআইবের একটি পঙ্ক্তি: সিঁথির কালো চুল সাদা হয়ে গেল; পেছন পেছন এসে পড়া বার্ধক্যের শুভ্রতাকে কোনো স্বাগত নেই (আমাদের অনুবাদ)। আমরা এখান থেকে সহজ একটা কথা নিই। প্রথম পাকা চুলটাকে কেউ আসতে দেখে না। আয়নায় তাকিয়ে দেখা যায় সেটা আছে, অথচ বহু বছর ধরেই সে পথে ছিল। পঙ্ক্তিটি মানুষের মাথার চুল নিয়ে, শাস্তি নিয়ে নয়। তবু চোখে পড়ার আগেই কোনো কিছু কীভাবে পিছু নেয়, তা এতে ধরা পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Near, Hastened, or Following",
+          "bn": "কাছে, ত্বরান্বিত, না পিছু পিছু"
+        },
+        "p": [
+          {
+            "en": "The early explanations do not all say the same thing. At-Tabari reports from Ibn 'Abbas (RA) and from ad-Dahhak: it has drawn near to you. From Mujahid he has two wordings, it has been hastened for you, and a single verb, azifa, it is close at hand. Al-Mawardi sorts the glosses into three: it has come near, from Ibn 'Abbas (RA) and Ibn 'Isa; it has been hastened, from Mujahid; it has followed you, from Ibn Shajara. Al-Qurtubi also records, without a name, with you.",
+            "bn": "প্রথম যুগের ব্যাখ্যাগুলো হুবহু এক নয়। তাবারী ইবন আব্বাস (রাঃ) ও দাহহাক থেকে বর্ণনা করেন: তা তোমাদের কাছে এসে গেছে। মুজাহিদ থেকে তিনি আনেন দুটি কথা। প্রথমটি হলো, তোমাদের জন্য তা তাড়াতাড়ি আনা হয়েছে। অন্যটি একটি মাত্র শব্দ, আযিফা, অর্থাৎ তা আসন্ন। মাওয়ার্দী ব্যাখ্যাগুলোকে তিনটি ভাগে সাজান: কাছে এসেছে, এটি ইবন আব্বাস (রাঃ) ও ইবন ঈসার; তাড়াতাড়ি আনা হয়েছে, এটি মুজাহিদের; তোমাদের পিছু নিয়েছে, এটি ইবন শাজারার। কুরতুবী কারও নাম না নিয়ে আরেকটি অর্থও লেখেন: তোমাদের সঙ্গে।"
+          },
+          {
+            "en": "How far apart are these? Al-Wahidi says of several of them, near, close at hand, approaching, that they are words with one meaning. Az-Zajjaj keeps two levels separate: in the commentaries it was explained as hastened for you, while in the language it means it has come after you. One gloss speaks of distance, one of time and one of direction. This reflection leaves them side by side, without calling any one of them the meaning.",
+            "bn": "এগুলোর মধ্যে ফারাক কতটা? কাছে এসেছে, আসন্ন হয়েছে, নিকটবর্তী হয়েছে, এমন কয়েকটি শব্দ নিয়ে ওয়াহিদী বলেন, এদের অর্থ একই। যাজ্জাজ দুটি স্তর আলাদা রাখেন: তাফসীরে এর ব্যাখ্যা এসেছে, তোমাদের জন্য তাড়াতাড়ি আনা হয়েছে; আর ভাষার দিক থেকে এর মানে, তোমাদের পরে পরে এসেছে। কোনো ব্যাখ্যা দূরত্বের কথা বলে, কোনোটা সময়ের, কোনোটা দিকের। এ লেখায় এগুলো পাশাপাশিই থাকল, কোনো একটিকে চূড়ান্ত অর্থ বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Small Lam Carries",
+          "bn": "ছোট্ট লাম কী বহন করে"
+        },
+        "p": [
+          {
+            "en": "Arabic would normally say radifakum, it followed you, with nothing in between. The verse says radifa lakum, with a lam, and at-Tabari reports how the grammarians divided over it. Some of the Basrans said the lam simply attaches the verb to its object, as in 12:43, if you can interpret dreams, and 7:154, those who fear their Lord. Some of the Kufans said it is there for the sense, because the verb here means it drew near to you. At-Tabari says this second view is the more correct in his eyes.",
+            "bn": "আরবিতে সাধারণত বলা হয় রাদিফাকুম, তা তোমাদের পিছু নিয়েছে, মাঝে আর কিছু লাগে না। আয়াতে আছে রাদিফা লাকুম, মাঝখানে একটি লাম। এ নিয়ে ব্যাকরণবিদদের মতভেদ তাবারী তুলে ধরেন। বসরার কেউ কেউ বলেন, লামটি শুধু ক্রিয়াকে তার কর্মের সঙ্গে জুড়ে দেয়, যেমন ১২:৪৩ আয়াতে স্বপ্নের ব্যাখ্যা করার কথায় আর ৭:১৫৪ আয়াতে রবকে ভয় করার কথায়। কুফার কেউ কেউ বলেন, লাম এসেছে অর্থের কারণে, কেননা ক্রিয়াটি এখানে ‘তোমাদের কাছে এসেছে’ বোঝায়। তাবারীর বিবেচনায় এই দ্বিতীয় মতটিই বেশি সঠিক।"
+          },
+          {
+            "en": "Others kept more than one door open. Al-Farra' allows both: the lam may answer to the sense of drawing near, or the meaning may be plain radifakum. Az-Zamakhshari and al-Baydawi also offer two: an added letter for emphasis, like the ba in 2:195, or a verb that has taken in the meaning of another. Ibn Kathir names a different borrowed meaning, hastened for you, and rests it on Mujahid. Al-Biqa'i hears the lam pointing at the listeners: for you, in particular.",
+            "bn": "অন্যরা একাধিক সম্ভাবনা রেখে দিয়েছেন। ফাররার কাছে দুটোই চলে: লামটি কাছে আসার অর্থের টানে এসেছে, অথবা অর্থ সোজাসুজি রাদিফাকুম। যামাখশারী ও বায়যাবীও দুটি পথ দেখান: জোর দেওয়ার জন্য বাড়তি একটি হরফ, যেমন ২:১৯৫ আয়াতের বা, কিংবা ক্রিয়াটি নিজের ভেতরে অন্য এক ক্রিয়ার অর্থ টেনে নিয়েছে। ইবন কাসীরের মতে সেই টেনে নেওয়া অর্থ হলো তোমাদের জন্য তাড়াতাড়ি আনা হয়েছে, আর এর ভিত্তি মুজাহিদের কথা। বিকাঈ শোনেন, লামটি শ্রোতাদের দিকেই আঙুল তুলছে: বিশেষ করে তোমাদেরই জন্য।"
+          },
+          {
+            "en": "The most striking answer comes from as-Suhayli, whose words Ibn al-Qayyim relays. The lam, he says, is neither surplus nor the mark of the object. The real object has been left unsaid: what the punishment followed is their own saying, when is this promise, and their own haste. The lam then adds that it was hastened for them. On his reading the thing behind them is on the heels of their own sentence.",
+            "bn": "সবচেয়ে চমকে দেওয়া জবাব সুহাইলীর, তাঁর কথা পৌঁছে দিয়েছেন ইবনুল কাইয়্যিম। সুহাইলীর মতে লামটি বাড়তিও নয়, কর্মের চিহ্নও নয়। আসল কর্মটি উহ্য আছে। শাস্তি যার পিছু নিয়েছে, তা হলো তাদের নিজেদেরই কথা, ‘এ ওয়াদা কবে’, আর তাদের তাড়াহুড়া। লামটি তার সঙ্গে যোগ করে, তাদের জন্য তা তাড়াতাড়ি আনা হয়েছে। এভাবে পড়লে পেছনের জিনিসটা আসছে তাদের নিজেদেরই বাক্যের পায়ে পায়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Saying Perhaps",
+          "bn": "‘হয়তো’ কার মুখে"
+        },
+        "p": [
+          {
+            "en": "'Asa is a word of hope, and people use it when they do not know. What is it doing in an answer that Allah gives? Ibn 'Ashur says it is used here to bring the thing near while affirming it as certain. Az-Zamakhshari explains it from a habit of speech. When kings promise or threaten, he says, a word like perhaps shows that the matter is true, serious and beyond doubt, and Allah's promise and threat run in that manner. The comparison is his. It is passed on here for one point only, how certain the words are, for nothing is like Allah (42:11).",
+            "bn": "আসা আশার শব্দ। মানুষ এটি বলে যখন সে নিশ্চিত জানে না। আল্লাহর দেওয়া জবাবে তাহলে এ শব্দের কাজ কী? ইবন আশূরের মতে এখানে শব্দটি ব্যাপারটাকে কাছে এনে দেয়, সঙ্গে জানায় যে তা নিশ্চিত। যামাখশারী কথা বলার একটি রীতি দিয়ে এটি বোঝান। তিনি বলেন, রাজারা যখন ওয়াদা করেন বা হুঁশিয়ার করেন, তখন ‘হয়তো’-র মতো শব্দই জানিয়ে দেয় যে ব্যাপারটা সত্য, গুরুতর, সন্দেহের ঊর্ধ্বে; আর আল্লাহর ওয়াদা ও হুঁশিয়ারিও এ ধারায় এসেছে। তুলনাটি তাঁর। এখানে তা আনা হলো শুধু একটি কথার জন্য, শব্দটা কতটা নিশ্চিত; কারণ আল্লাহর মতো কিছুই নেই (৪২:১১)।"
+          },
+          {
+            "en": "Ar-Razi and Abu as-Su'ud repeat the comparison. Abu as-Su'ud also weighs the tense. The verse could have said, perhaps it will follow you; it says, perhaps it has followed, and he finds that wording the stronger sign that the promise is real. Al-Alusi mentions another view, that the hoping in the word belongs to the servants. How firm this perhaps is when Allah says it is taken up in the reflections on 17:51 and 7:129.",
+            "bn": "রাযী ও আবুস সুঊদ একই তুলনা আনেন। আবুস সুঊদ ক্রিয়ার কালটিও খেয়াল করেন। আয়াত বলতে পারত, হয়তো তা তোমাদের পিছু নেবে। বলেছে, হয়তো পিছু নিয়েই ফেলেছে। তাঁর চোখে ওয়াদা যে সত্যি, এ ভঙ্গিতে তার ইশারা আরও জোরালো। আলূসী আরেকটি মতও উল্লেখ করেন: শব্দটির ভেতরে যে আশা, তা বান্দাদের দিক থেকে। আল্লাহ যখন ‘হয়তো’ বলেন তখন তা কতটা পাকা কথা, সে আলোচনা আছে ১৭:৫১ ও ৭:১২৯-এর লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Some of It, Left Unnamed",
+          "bn": "কিছু অংশ, নাম না বলা"
+        },
+        "p": [
+          {
+            "en": "Ba'd means some, a part. Which part? Several of the commentaries read here do not say. At-Tabari has Ibn Jurayj say only that it is from the punishment; as-Sa'di and the Muyassar say the same and stop. Others name Badr: al-Baghawi, az-Zamakhshari, al-Baydawi, and Ibn 'Ashur, who calls the verse a pointer to what would come upon them there. Muqatil divides it: the killing at Badr was the some, and the rest of the punishment is for after death.",
+            "bn": "বা'দ মানে কিছু, একটা অংশ। কোন অংশ? এখানে পড়া তাফসীরগুলোর কয়েকটি তা বলে না। তাবারী ইবন জুরাইজের কথা আনেন, তিনি শুধু বলেন, শাস্তির কিছু। সা'দী আর মুয়াসসারও এটুকু বলে থেমে যান। অন্যরা বদরের নাম নেন: বাগাভী, যামাখশারী, বায়যাবী আর ইবন আশূর। ইবন আশূরের ভাষায় আয়াতটি ইশারা করছে সেদিকে, যা বদরে তাদের উপর আসবে। মুকাতিল ভাগ করে দেখান: সেই কিছুটা হলো বদরে নিহত হওয়া, আর বাকি শাস্তি মৃত্যুর পরের জন্য।"
+          },
+          {
+            "en": "A second opinion stands beside it. Al-Qurtubi gives Badr and then, with it was said, the punishment of the grave; al-Mawardi and Ibn al-Jawzi list the same two without choosing. Al-Alusi does not find the grave convincing. As-Sam'ani pairs Badr with the punishment of the Hereafter. Tantawi counts a drought that had struck them in Makkah, then Badr, and adds that the punishment of the Hereafter is harsher and more lasting. The verse itself says some, and gives the some no name.",
+            "bn": "এর পাশে আরেকটি মতও আছে। কুরতুবী প্রথমে বদরের কথা বলেন, তারপর ‘বলা হয়েছে’ বলে আনেন কবরের আযাবের কথা। মাওয়ার্দী ও ইবনুল জাওযী এই দুটি মতই লেখেন, কোনোটি বেছে নেন না। কবরের আযাবের মতটি আলূসীর কাছে জোরালো মনে হয়নি। সামআনী বদরের পাশে রাখেন আখিরাতের শাস্তিকে। তানতাবী প্রথমে ধরেন মক্কায় তাদের উপর আসা এক খরা, তারপর বদর, আর যোগ করেন, আখিরাতের শাস্তি আরও কঠিন, আরও স্থায়ী। আয়াত নিজে বলে শুধু ‘কিছু’, সেই কিছুর কোনো নাম দেয় না।"
+          },
+          {
+            "en": "This needs saying plainly. The verse answers people who mocked the Prophet ﷺ in his own time, and it licenses nothing against any living person or community. It gives no one leave to point at an illness, his own included, or at any people's disaster and say, this is that punishment. The commentators who named an event were speaking about those mockers. Nor does the verse set a date for the Hour or offer a sign for working it out. Who is being punished is not ours to announce.",
+            "bn": "কথাটা পরিষ্কার করে বলা দরকার। নবী ﷺ-এর সময়ে যারা তাঁকে নিয়ে বিদ্রূপ করেছিল, আয়াতটি তাদের জবাব। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কারও অসুখ, এমনকি নিজের অসুখ, বা কোনো জনপদের দুর্যোগের দিকে আঙুল তুলে ‘এটাই সেই শাস্তি’ বলার অধিকারও কাউকে দেয় না। যে তাফসীরকারেরা কোনো ঘটনার নাম নিয়েছেন, তাঁরা বলছিলেন সেই বিদ্রূপকারীদের কথা। আয়াতটি কিয়ামতের তারিখ বলে না, হিসাব করে বের করার মতো কোনো আলামতও দেয় না। কে শাস্তি পাচ্ছে, তা ঘোষণা করা আমাদের কাজ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Limb Gone Numb",
+          "bn": "অবশ হয়ে যাওয়া অঙ্গ"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi, who names Badr, also offers a second and more inward reading. The heaviest punishment, he argues, is to be veiled from one's Lord, and he notes that 83:15 and 83:16 mention the veil before the Fire. Those people were veiled already. The cause was fully there; only the feeling was missing, because the world and its pleasures kept them busy. He compares a numb limb touched by fire. The harm is present and the pain is not, until the numbness passes. Its completion, he says, comes after death.",
+            "bn": "রাযী নিজেও বদরের নাম নেন, তবে সঙ্গে আরেকটি অর্থও দেন, যা আরও ভেতরের দিকে তাকায়। তাঁর যুক্তি, সবচেয়ে ভারী শাস্তি হলো নিজের রব থেকে আড়াল হয়ে যাওয়া। তিনি খেয়াল করান, ৮৩:১৫ ও ৮৩:১৬ আয়াতে আগুনের আগে আড়ালের কথা এসেছে। ওই লোকেরা তো তখনই আড়ালে ছিল। শাস্তির কারণ পুরোটাই হাজির, শুধু টের পাওয়াটা বাকি, কারণ দুনিয়া আর তার স্বাদ তাদের ব্যস্ত রেখেছিল। তিনি তুলনা দেন একটা অবশ অঙ্গের সঙ্গে, যাতে আগুন লেগেছে। ক্ষতি হচ্ছে, ব্যথা নেই, যতক্ষণ না অবশ ভাব কাটে। তাঁর মতে এর পূর্ণতা আসবে মৃত্যুর পরে।"
+          },
+          {
+            "en": "Tantawi says something close in plainer terms: part of it has reached you and part is on its way, and you do not feel it, so deep is your heedlessness. This is one line of explanation among several. Still, it leaves a question that a believer can put to himself without judging anyone else. Where have I stopped feeling? A prayer missed once used to sting. A harsh word to a parent once kept me awake. If the sting has gone, that is no proof that all is well.",
+            "bn": "তানতাবী কাছাকাছি কথাই বলেন, আরও সহজ ভাষায়: এর কিছু তোমাদের কাছে পৌঁছে গেছে, কিছু পথে আছে, অথচ তোমরা টের পাচ্ছ না, তোমাদের গাফিলতি এতই গভীর। এটি কয়েকটি ব্যাখ্যার একটি মাত্র। তবু এখান থেকে একটা প্রশ্ন নিজেকে করা যায়, অন্য কাউকে বিচার না করেই। আমার অনুভূতি কোথায় মরে গেছে? একসময় এক ওয়াক্ত নামায ছুটলে বুকে বিঁধত। মা-বাবাকে একটা কড়া কথা বলে ফেললে রাতে ঘুম আসত না। এখন যদি আর না বিঁধে, সেই চুপচাপ থাকাটা সব ঠিক থাকার প্রমাণ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Question Worth Asking Instead",
+          "bn": "যে প্রশ্নটা করা উচিত ছিল"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Ashur looks at the method of the reply. They asked when in mockery, and the answer takes the question as if it had been sincere. That, he says, alerts them to the right reason for asking about the time: to go ahead of it with faith. Al-Biqa'i puts it as a question back to them. Suppose it does fall; what have you prepared against it? A sensible person looks at where things end, plans for the worst he can imagine, and readies a way out.",
+            "bn": "ইবন আশূর নজর দেন জবাবের ধরনের দিকে। তারা ‘কবে’ বলেছিল ঠাট্টা করে, অথচ জবাব প্রশ্নটাকে ধরেছে সত্যিকারের প্রশ্ন হিসেবে। তাঁর মতে এতে তাদের ধরিয়ে দেওয়া হলো, সময় জানতে চাওয়ার আসল কারণ কী হওয়া উচিত ছিল: সে সময়ের আগেই ঈমান আনা। বিকাঈ কথাটা পাল্টা প্রশ্ন করে বলেন। ধরা যাক তা এসেই পড়ল, ঠেকানোর জন্য কী তৈরি রেখেছ? বুদ্ধিমান মানুষ কাজের পরিণতি দেখে, সবচেয়ে খারাপটা ধরে নিয়ে হিসাব করে, আর বাঁচার পথ তৈরি রাখে।"
+          },
+          {
+            "en": "His example comes from this same surah: the Queen of Sheba, who judged that refusal would bring humiliation and chose the submission that brought her safety (27:44). The surah has also used this verb of haste before. Salih (AS) asked his people, why do you hasten the evil before the good, and then, why do you not seek Allah's forgiveness, that you may be shown mercy (27:46)? The link between the two verses is ours: haste can be turned round, towards forgiveness.",
+            "bn": "তাঁর উদাহরণ এ সূরা থেকেই: সাবার রানী। তিনি বুঝেছিলেন, না মানলে অপমান আসবে, তাই বেছে নিয়েছিলেন আত্মসমর্পণ, আর তাতেই পেয়েছিলেন নিরাপত্তা (২৭:৪৪)। তাড়াহুড়ার এই ক্রিয়াটিও সূরায় আগে এসেছে। সালিহ (আঃ) তাঁর কওমকে বলেছিলেন, ভালোর আগে মন্দকে কেন তাড়াতাড়ি চাইছ? তারপর বলেছিলেন, আল্লাহর কাছে ক্ষমা চাও না কেন, যাতে তোমাদের উপর রহম করা হয় (২৭:৪৬)? দুই আয়াতের এই যোগটা আমাদের নিজেদের: তাড়াটাকে ঘুরিয়ে দেওয়া যায় ক্ষমার দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Time Enough to Turn Around",
+          "bn": "ঘুরে দাঁড়ানোর সময় আছে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. Two general narrations in al-Bukhari stand near its thought. A man asked when the Hour would be and was asked in return what he had prepared for it; the wording is in the reflection on 42:17. And the Prophet ﷺ drew lines for a person's hope and for his death, and the nearer line reached him first; that is in the reflection on 57:14. Neither was said about 27:72, and neither names a day.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জোড়ে না। তবে বুখারীর দুটি সাধারণ হাদীস এর ভাবনার কাছাকাছি। একজন জিজ্ঞেস করেছিলেন কিয়ামত কবে, জবাবে তাঁকেই জিজ্ঞেস করা হয়েছিল, তিনি এর জন্য কী তৈরি করেছেন। হাদীসটির ভাষা আছে ৪২:১৭-এর লেখায়। আরেকটিতে নবী ﷺ মানুষের আশা আর তার মৃত্যুর জন্য দাগ টেনেছিলেন, আর কাছের দাগটাই আগে তার কাছে পৌঁছে যায়। সেটি আছে ৫৭:১৪-এর লেখায়। কোনোটিই ২৭:৭২ নিয়ে বলা হয়নি, কোনোটিতে দিনের নামও নেই।"
+          },
+          {
+            "en": "The next verse speaks of a Lord full of bounty to people, and the reflection on 27:73 shows how the commentators find that bounty in the delay itself. So the warning arrives together with time to heed it, and the delay is room to turn back. Whatever may be close behind, whoever is reading this still has that room. The first step can be small: two rak'as, one honest sentence of istighfar, one message to the person I have been avoiding. None of these needs a date. They only need to be done before I learn it.",
+            "bn": "পরের আয়াতে আছে মানুষের প্রতি অনুগ্রহে ভরা রবের কথা। ২৭:৭৩-এর লেখায় দেখা যায়, তাফসীরকারেরা কীভাবে দেরিটুকুর মধ্যেই সেই অনুগ্রহ খুঁজে পান। তাই সতর্কবাণীর সঙ্গে তা মেনে নেওয়ার সময়ও আসে, আর এই দেরিটুকু হলো ফিরে আসার সুযোগ। পেছনে যা-ই এসে থাকুক, এ লেখা যে পড়ছে, তার হাতে সে সুযোগ এখনো আছে। প্রথম পদক্ষেপ ছোটই হতে পারে: দুই রাকাত নামায, মন থেকে একবার ইস্তিগফার, যাকে এড়িয়ে চলছি তাকে একটা বার্তা। এর কোনোটার জন্য তারিখ জানা লাগে না। শুধু তারিখটা জানার আগেই করে ফেলতে হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "27:73": {
     "sections": [
       {

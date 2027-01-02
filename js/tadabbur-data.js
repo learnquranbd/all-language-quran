@@ -82377,6 +82377,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep patiently to the good you have begun, hoping through Allah's mercy for the high place and its welcome of peace; and never mistake patience for silence under harm.",
     "lessonBn": "যে ভালো কাজ শুরু করেছেন, ধৈর্য ধরে তা চালিয়ে যান। আশা রাখুন, আল্লাহর রহমতে মিলবে সেই উঁচু স্থান আর শান্তির অভ্যর্থনা। তবে জুলুমের মুখে চুপ থাকাকে ধৈর্য ভেবে ভুল করবেন না।"
+  },
+  "27:72": {
+    "reflectionEn": "They had asked for a date, and asked it as a joke. The Prophet ﷺ is told to answer without giving one: perhaps some of what you are impatient for is already close behind you. Scholars explain that closeness in more than one way, and they differ over which part of the punishment is meant, so I leave both open. What stays with me is where the answer makes me look. They were watching the road ahead and saw it empty. The reply speaks of what comes from the side nobody is watching. What have I decided is still far away? And if it were nearer than I think, what would I wish I had already put right, and with whom?",
+    "reflectionBn": "তারা তারিখ জানতে চেয়েছিল, তাও ঠাট্টা করে। নবী ﷺ-কে বলা হলো এমন জবাব দিতে, যাতে কোনো তারিখ নেই: তোমরা যা পেতে এত অস্থির, হয়তো তার কিছু তোমাদের পেছনেই এসে গেছে। এই কাছে আসার মানে আলেমরা একাধিকভাবে বুঝিয়েছেন। শাস্তির কোন অংশের কথা বলা হচ্ছে, তা নিয়েও তাঁদের মত এক নয়। তাই দুটোই আমি খোলা রাখছি। আমার মনে গেঁথে থাকে অন্য কথা: জবাবটা আমাকে কোন দিকে তাকাতে বলছে। তারা তাকিয়ে ছিল সামনের পথে, আর দেখছিল পথ ফাঁকা। জবাব বলছে সেদিকের কথা, যেদিকে কারও নজর নেই। কোন জিনিসটা এখনো অনেক দূরে বলে আমি ধরে নিয়েছি? আর তা যদি আমার ধারণার চেয়ে কাছে হয়, তাহলে কোন ভুলটা, কার সঙ্গে, আগেই শুধরে রাখলে ভালো হতো?",
+    "pointsEn": [
+      "What do I treat as far off only because I cannot see it coming?",
+      "When I ask \"when?\", am I asking so that I can prepare, or so that I can put it off?",
+      "Is there a warning I have stopped feeling because my days are so full of other things?",
+      "Have I ever said \"let it come, then\" about something I could not bear if it came?",
+      "Which apology, debt or prayer would I hurry to today if I knew how little time was left for it?"
+    ],
+    "pointsBn": [
+      "কোন জিনিসকে আমি দূরের ভাবি শুধু এ কারণে যে তাকে আসতে দেখছি না?",
+      "আমি যখন জিজ্ঞেস করি ‘কবে?’, তখন কি প্রস্তুতি নিতে চাই, নাকি কাজটা পিছিয়ে দিতে চাই?",
+      "এমন কোনো সতর্কবাণী কি আছে, নানা ব্যস্ততার ভিড়ে যা আমি আর টেরই পাই না?",
+      "যা এলে আমি সইতে পারব না, এমন কিছু নিয়ে কি কখনো বলে ফেলেছি, ‘আসুক তাহলে’?",
+      "সময় কত কম বাকি তা জানলে কোন ক্ষমা চাওয়া, কোন ঋণ বা কোন নামায আমি আজই সেরে ফেলতাম?"
+    ],
+    "lessonEn": "What you think is far off may be nearer than you know. Do not dare Allah's warning to hurry; hurry to His forgiveness, and put right today what you have been leaving for later.",
+    "lessonBn": "যাকে দূরের ভাবছেন, তা হয়তো আপনার জানার চেয়েও কাছে। আল্লাহর সতর্কবাণীকে তাড়া দেবেন না, তাড়াতাড়ি করুন তাঁর ক্ষমার দিকে যেতে। যা পরের জন্য ফেলে রেখেছেন, আজই তা শুধরে নিন।"
   }
 };
 
