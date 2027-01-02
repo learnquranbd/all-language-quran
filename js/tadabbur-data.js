@@ -81117,6 +81117,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you seek to lead anyone, hold firmly to what Allah has commanded and learn His signs until you are sure of them; guiding others grows from patience and certainty.",
     "lessonBn": "কাউকে পথ দেখানোর আগে আল্লাহর হুকুম শক্ত করে ধরুন, আর তাঁর আয়াতগুলো শিখুন যতক্ষণ না মনে ইয়াকীন আসে। অন্যকে পথ দেখানোর যোগ্যতা গড়ে ওঠে সবর আর ইয়াকীন থেকে।"
+  },
+  "63:11": {
+    "reflectionEn": "The surah closes on a short answer. In the verse before, someone at the edge of death asks for a little more time, enough to give and to be good. Here the reply comes: when a soul's time has arrived, it is not put back. I notice what the plea was for. Nobody in it asks for a bigger house or a longer holiday. The wish is for an ordinary day with some good in it, and an ordinary day is what I have this morning. The verse then turns from time to deeds, and says that Allah is fully aware of them. So I need not wonder whether a small, late, unseen effort counts. What would I do today if I treated it as the day someone begged for?",
+    "reflectionBn": "সূরাটি শেষ হয় ছোট্ট এক জবাবে। আগের আয়াতে মৃত্যুর কিনারায় দাঁড়িয়ে একজন আর একটু সময় চায়, যেন দান করতে পারে, ভালো মানুষ হতে পারে। এখানে তার উত্তর আসে: কারও সময় এসে গেলে তা আর পেছায় না। আবেদনটা কীসের জন্য ছিল, সেটা আমার চোখে পড়ে। সেখানে কেউ বড় বাড়ি চায়নি, লম্বা ছুটিও চায়নি। চেয়েছে সাধারণ একটা দিন, যেদিন কিছু ভালো কাজ করা যাবে। আর আজ সকালে আমার হাতে ঠিক তেমনই একটা সাধারণ দিন। এরপর আয়াত সময়ের কথা ছেড়ে আমলের কথায় আসে। জানিয়ে দেয়, আমলের পুরো খবর আল্লাহ রাখেন। তাই আমার ছোট, দেরিতে করা, কারও না দেখা চেষ্টাটুকুর দাম আছে কি না, তা নিয়ে দুশ্চিন্তার কিছু নেই। কেউ একজন যে বাড়তি দিনটা চেয়েছিল, আজকের দিনটাকে তেমন ভাবলে আমি কী করতাম?",
+    "pointsEn": [
+      "Which duty have I been putting off to a date I have quietly assumed I will reach?",
+      "If I were given one more week as a gift, what would I want to fill it with, and what stops me from beginning that now?",
+      "What good thing have I done that nobody noticed, and does it comfort me that Allah knows it fully?",
+      "When I promise Allah that I will change, what small action today would show that I mean it?",
+      "Who near me is grieving or unwell, and how can I sit with them gently instead of explaining things to them?"
+    ],
+    "pointsBn": [
+      "কোন দায়িত্বটা আমি এমন এক তারিখের জন্য তুলে রেখেছি, যে তারিখে পৌঁছাবই বলে মনে মনে ধরে নিয়েছি?",
+      "উপহার হিসেবে আরও একটা সপ্তাহ পেলে তা কী দিয়ে ভরতে চাইতাম? সেটা এখনই শুরু করতে বাধা কোথায়?",
+      "আমার কোন ভালো কাজটা কারও চোখে পড়েনি? আল্লাহ তার পুরো খবর রাখেন, এ কথা কি আমাকে সান্ত্বনা দেয়?",
+      "আল্লাহকে যখন কথা দিই যে বদলে যাব, আজ কোন ছোট কাজটা করলে বোঝা যাবে কথাটা মন থেকে বলেছি?",
+      "আমার কাছের কে এখন শোকে আছেন বা অসুস্থ? তাঁকে কিছু বোঝাতে না গিয়ে কীভাবে নরম হয়ে তাঁর পাশে বসতে পারি?"
+    ],
+    "lessonEn": "Do the good you would ask for more time to do while the time is already in your hands, and trust that Allah knows every bit of it.",
+    "lessonBn": "যে ভালো কাজের জন্য একদিন বাড়তি সময় চাইতেন, তা সময় হাতে থাকতেই করে ফেলুন। আর ভরসা রাখুন, তার প্রতিটি কণার খবর আল্লাহ রাখেন।"
   }
 };
 

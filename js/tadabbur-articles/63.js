@@ -1514,5 +1514,157 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "63:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Plea Gets Its Reply",
+          "bn": "আকুতির জবাব এলো"
+        },
+        "p": [
+          {
+            "en": "Surat al-Munafiqun ends on an answer. In 63:10 a person at the edge of death says rabbi lawla akhkhartani ila ajalin qarib, my Lord, if only You would delay me to a near term. The last verse takes up his own verb: wa lan yu'akhkhira llahu nafsan idha ja'a ajaluha, and Allah will never delay a soul when its term has come. He asked to be delayed, and delay is the very thing refused. The word ajal, term, also stands in both verses, once in his request and once in the reply. That echo is our own observation.",
+            "bn": "সূরা আল-মুনাফিকুন শেষ হয় একটি জবাব দিয়ে। ৬৩:১০ আয়াতে মৃত্যুর কিনারায় দাঁড়ানো মানুষটি বলে, রব্বি লাওলা আখখারতানী ইলা আজালিন কারীব: হে আমার রব, আমাকে যদি কাছের একটা সময় পর্যন্ত অবকাশ দিতেন। শেষ আয়াত তার মুখের ক্রিয়াটিই তুলে নেয়: ওয়া লান ইউআখখিরাল্লাহু নাফসান ইযা জাআ আজালুহা, কারও নির্ধারিত সময় এসে গেলে আল্লাহ তাকে কখনো অবকাশ দেবেন না। সে চেয়েছিল অবকাশ, আর ঠিক সেটাই মিলল না। আজাল বা মেয়াদ শব্দটিও আছে দুই আয়াতেই, একবার তার চাওয়ায়, আরেকবার জবাবে। এই মিলটুকু আমাদের নিজেদের লক্ষ করা।"
+          },
+          {
+            "en": "Ibn Kathir explains the clause in a few words: He does not give anybody respite once his term has fallen due. Ma'arif al-Qur'an ties it to the verse before in the same way, saying that Allah makes it clear here that no more time will be given to anyone whose time has come. Who the dying man is, what he left unpaid and how the commentators read his two promises are told in the reflection on 63:10. This reflection stays with the eleven Arabic words of the reply.",
+            "bn": "ইবন কাসীর অল্প কথায় অংশটি খুলে দেন: মেয়াদ পূর্ণ হয়ে গেলে তিনি কাউকে আর সময় দেন না। মাআরিফুল কুরআনও একে আগের আয়াতের সঙ্গে এভাবেই জোড়ে। তার কথায়, আল্লাহ এখানে স্পষ্ট করে দিচ্ছেন যে যার সময় এসে গেছে, তাকে বাড়তি সময় দেওয়া হবে না। মুমূর্ষু মানুষটি কে, কোন হক সে আদায় করে যায়নি, তার দুই প্রতিশ্রুতিকে তাফসীরকারেরা কীভাবে বুঝেছেন, সেসব আছে ৬৩:১০ আয়াতের আলোচনায়। এখানে আমরা থাকব জবাবের ১১টি আরবি শব্দের সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Commentators Call That Moment",
+          "bn": "সেই মুহূর্তের নানা নাম"
+        },
+        "p": [
+          {
+            "en": "At-Tabari spells out what delaying would have meant. Allah will not delay anyone's term and extend it for him, he says, once that term is present; walakinnahu yakhtarimuhu, rather He carries him off. His sentence says first what does not happen, then what does. The Muyassar describes the same moment from the side of the life that is ending: when the time of its death has come and its lifespan has run out.",
+            "bn": "অবকাশ দেওয়ার মানে কী দাঁড়াত, তাবারী তা খুলে বলেন। কারও মেয়াদ উপস্থিত হয়ে গেলে আল্লাহ তা পিছিয়ে দিয়ে তার জন্য লম্বা করেন না। ওয়ালাকিন্নাহু ইয়াখতারিমুহু, বরং তাকে তুলে নেন। তাঁর বাক্য আগে বলে কী ঘটে না, তারপর বলে কী ঘটে। মুয়াসসার একই মুহূর্তকে দেখে ফুরিয়ে আসা জীবনটির দিক থেকে: যখন তার মৃত্যুর সময় এসে গেছে আর তার আয়ু শেষ হয়েছে।"
+          },
+          {
+            "en": "As-Sa'di adds one adjective after ajaluha, its term: al-mahtum laha, the one made binding for it. Tantawi, in al-Tafsir al-Wasit, introduces the verse by saying that there is no delay in the term once it has ended, la min qarib wa la min ba'id, literally neither from near nor from far, which is to say none at all. The dying man in 63:10 had asked only for a near term. Setting that request beside Tantawi's phrase is our own step: even a short delay is not given.",
+            "bn": "আজালুহা, তার মেয়াদ, এ শব্দের পরে সা'দী একটি বিশেষণ বসান: আল-মাহতূমু লাহা, যা তার জন্য অবধারিত। তানতাবী তাঁর আত-তাফসীরুল ওয়াসীতে আয়াতটির ভূমিকায় বলেন, মেয়াদ ফুরিয়ে গেলে তাতে আর কোনো বিলম্ব নেই, লা মিন কারীব ওয়ালা মিন বাঈদ। আক্ষরিক অর্থে কাছ থেকেও না, দূর থেকেও না, মানে একেবারেই না। ৬৩:১০ আয়াতের মানুষটি চেয়েছিল কেবল কাছের একটু সময়। তার চাওয়াকে তানতাবীর কথার পাশে রাখছি আমরা নিজেরা: অল্প একটু বিলম্বও দেওয়া হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Soul, Where Others Say Nations",
+          "bn": "জাতি নয়, এখানে একটি প্রাণ"
+        },
+        "p": [
+          {
+            "en": "Nafsan, a soul. Tantawi glosses it as any soul from among the souls, and sets beside it a sentence found in 7:34 and again in 16:61: when their term comes, they cannot put it back an hour, nor bring it forward. In 7:34 that sentence is about a nation, and its reflection weighs whether the term there belongs to peoples or to persons. Here the wording itself is single. The verse speaks of one soul and of ajaluha, its own term.",
+            "bn": "নাফসান, একটি প্রাণ। তানতাবী এর অর্থ করেন, প্রাণসমূহের মধ্য থেকে যেকোনো একটি প্রাণ। পাশে রাখেন এমন একটি বাক্য, যা আছে ৭:৩৪ আয়াতে, আবার ১৬:৬১ আয়াতেও: তাদের সময় যখন এসে যায়, তারা এক মুহূর্ত পেছাতে পারে না, এগোতেও পারে না। ৭:৩৪ আয়াতে কথাটি একটি জাতিকে নিয়ে। সেখানে মেয়াদটি জাতির না ব্যক্তির, সে আলোচনা ওই আয়াতের লেখায় আছে। এখানে শব্দই একবচন। আয়াত বলছে একটি প্রাণের কথা, আর আজালুহা, তার নিজের মেয়াদের কথা।"
+          },
+          {
+            "en": "The same verb has a gentler use elsewhere, and setting the verses side by side is our own step. In 16:61 and 35:45 Allah does delay people: He does not seize them at once for what they have done, but yu'akhkhiruhum, delays them, to a named term. In 14:10 and 71:4 messengers speak to their people of forgiveness, and of being delayed to a named term. In those verses the delaying comes before the term arrives. In 63:11 it is refused after. The days a person is living now lie on the earlier side.",
+            "bn": "একই ক্রিয়ার কোমল ব্যবহারও কুরআনে আছে। আয়াতগুলো পাশাপাশি রাখছি আমরা নিজেরা। ১৬:৬১ ও ৩৫:৪৫ আয়াতে আল্লাহ মানুষকে অবকাশ দেন: কৃতকর্মের জন্য তখনই ধরেন না, ইউআখখিরুহুম, নির্দিষ্ট এক মেয়াদ পর্যন্ত তাদের সময় দেন। ১৪:১০ ও ৭১:৪ আয়াতে রাসূলেরা নিজ নিজ জাতিকে মাগফিরাতের কথা শোনান, আর শোনান নির্দিষ্ট মেয়াদ পর্যন্ত অবকাশের কথা। ওসব আয়াতে অবকাশ আসে মেয়াদ পৌঁছানোর আগে। ৬৩:১১ আয়াতে তা মেলে না মেয়াদ এসে যাওয়ার পরে। মানুষ এখন যে দিনগুলো কাটাচ্ছে, সেগুলো পড়ে আগের ভাগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Could Be a Believer",
+          "bn": "মানুষটি মুমিনও হতে পারে"
+        },
+        "p": [
+          {
+            "en": "This is a surah about hypocrites, so it is tempting to hear its last refusal as meant for them alone. At-Tabari's reports on this verse say otherwise. Ad-Dahhak, speaking of the passage from 63:9 to the end, says: he is the believing man to whom death has come while he has much wealth on which he paid no zakah, from which he made no hajj and gave no right of Allah. He asks to return so that he can pay, and Allah says: Allah will never delay a soul.",
+            "bn": "সূরাটি মুনাফিকদের নিয়ে। তাই মনে হতে পারে, শেষের এই 'না' কেবল তাদেরই জন্য। কিন্তু এ আয়াতে তাবারীর আনা বর্ণনাগুলো অন্য কথা বলে। ৬৩:৯ থেকে সূরার শেষ পর্যন্ত অংশটি নিয়ে দাহহাক বলেন, এ হলো সেই মুমিন ব্যক্তি, যার কাছে মৃত্যু এসে গেছে। তার অনেক সম্পদ, অথচ সে তার যাকাত দেয়নি, তা দিয়ে হজ করেনি, আল্লাহর হকও আদায় করেনি। সে ফিরে যেতে চায় যাকাত দেওয়ার জন্য। তখন আল্লাহ বলেন, আল্লাহ কোনো প্রাণকে কখনো অবকাশ দেবেন না।"
+          },
+          {
+            "en": "At-Tabari brings nearly the same words from Ibn 'Abbas (RA) by another chain, again with the believing man as the one who asks. Ibn Kathir, on this verse, relays the exchange in which someone objected to Ibn 'Abbas that only disbelievers ask to return, and he replied by reciting from O you who believe down to the last words of 63:11. That report and its chain are discussed under 63:10, along with the view of some that the passage came down about the hypocrites. The surah licenses nothing against any living person or community, or anyone who has died, and lets no one be called a hypocrite.",
+            "bn": "অন্য এক সনদে তাবারী প্রায় একই কথা আনেন ইবন আব্বাস (রাঃ) থেকে। সেখানেও যে ফিরতে চায়, সে একজন মুমিন। এ আয়াতের আলোচনায় ইবন কাসীর একটি কথোপকথন উল্লেখ করেন। একজন ইবন আব্বাসকে আপত্তি করে বলেছিল, ফিরে যেতে তো চায় কেবল কাফিররা। জবাবে তিনি 'হে মুমিনগণ' থেকে ৬৩:১১ আয়াতের শেষ শব্দ পর্যন্ত তিলাওয়াত করেন। বর্ণনাটি ও তার সনদের কথা আছে ৬৩:১০ আয়াতের আলোচনায়। অংশটি মুনাফিকদের নিয়ে নাযিল হয়েছে, কারও কারও এই মতও সেখানে আছে। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে, কিংবা মৃত কারও বিরুদ্ধে, এ সূরা কোনো কিছুর অনুমতি দেয় না। কাউকে মুনাফিক বলার সুযোগও দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Would He Have Kept His Word?",
+          "bn": "সময় পেলে কি কথা রাখত?"
+        },
+        "p": [
+          {
+            "en": "He promised charity and righteousness if he were given time. Would he have done it? Ibn Kathir raises the matter on this verse, and his answer is about Allah's knowledge. Allah, he says, knows best and is most aware of who would be truthful in what he says and asks, as against someone who, if he were sent back, would return to something worse than he had been in. And that, Ibn Kathir adds, is why He said: and Allah is khabir, fully aware, of what you do.",
+            "bn": "সময় পেলে সে দান করবে, সৎ হবে, এই ছিল তার প্রতিশ্রুতি। সত্যিই কি করত? এ আয়াতে প্রশ্নটি তোলেন ইবন কাসীর, আর তাঁর উত্তর আল্লাহর জ্ঞানকে ঘিরে। তিনি বলেন, কে নিজের কথায় ও চাওয়ায় সত্যবাদী হতো, আর কে ফেরত পাঠালে আগের চেয়েও খারাপ অবস্থায় ফিরে যেত, তা আল্লাহই সবচেয়ে ভালো জানেন, এর পুরো খবর তাঁরই কাছে। ইবন কাসীর যোগ করেন, এ কারণেই তিনি বলেছেন: তোমাদের আমল সম্পর্কে আল্লাহ খাবীর, পুরোপুরি অবহিত।"
+          },
+          {
+            "en": "So the two halves of the verse belong together in his reading. Notice what he leaves open: some who plead may mean it, others may not, and he does not say which this man is. 6:28 does give a verdict, but on people who stood before the Fire and wished to go back; the reflections on 6:28 and 23:100 follow that up. About the man in this surah we are told only that Allah, who answers him, knows him completely. What he would have done with more time is not ours to guess.",
+            "bn": "তাঁর ব্যাখ্যায় আয়াতের দুই অংশ তাই একসঙ্গে বাঁধা। তিনি কী খোলা রেখে দিলেন, সেটাও দেখার মতো। যারা এমন আকুতি জানায়, তাদের কেউ হয়তো মন থেকেই বলে, কেউ হয়তো নয়। এই মানুষটি কোন দলে, তা তিনি বলেন না। ৬:২৮ আয়াতে ফয়সালা আছে ঠিকই, তবে তা তাদের নিয়ে, যারা আগুনের সামনে দাঁড়িয়ে ফিরে যেতে চেয়েছিল। সে কথা আছে ৬:২৮ ও ২৩:১০০ আয়াতের আলোচনায়। এই সূরার মানুষটি সম্পর্কে আমরা শুধু জানি, আল্লাহ তাকে জবাব দিচ্ছেন আর তিনিই তাকে পুরোপুরি চেনেন। বাড়তি সময় পেলে সে কী করত, তা অনুমান করা আমাদের কাজ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What You Do, What They Do",
+          "bn": "শেষ শব্দ পড়ার দুই ধরন"
+        },
+        "p": [
+          {
+            "en": "The last word of the surah is read in two ways. Al-Qurtubi says the general reading has ta, ta'maluna, what you do, as direct address. Abu Bakr from 'Asim, and as-Sulami, read it with ya, ya'maluna, what they do. Al-Baghawi reports the same split more briefly: Abu Bakr with ya, the others with ta. Neither of them ranks one reading above the other on this verse, and this reflection does not either.",
+            "bn": "সূরার শেষ শব্দটি পড়া হয় দুইভাবে। কুরতুবী বলেন, সাধারণ কিরাআতে আছে তা দিয়ে, তা'মালূন, তোমরা যা করো, সরাসরি সম্বোধন হিসেবে। আসিম থেকে আবু বকরের বর্ণনায় এবং সুলামীর কিরাআতে আছে ইয়া দিয়ে, ইয়া'মালূন, তারা যা করে। বাগাভী একই পার্থক্য আরও সংক্ষেপে জানান: আবু বকর পড়েছেন ইয়া দিয়ে, বাকিরা তা দিয়ে। এ আয়াতে দুজনের কেউই একটি কিরাআতকে অন্যটির উপরে রাখেননি, এই আলোচনাও রাখছে না।"
+          },
+          {
+            "en": "Al-Qurtubi explains what the ya does. It makes the clause a report about the one who died and said these words. Heard that way, the surah ends still looking at the man in 63:10: Allah is aware of what such people do. Heard with ta, it turns to the people being spoken to, the ones 63:9 called O you who believe and 63:10 told to spend before death comes to one of you. One reading finishes his story. The other leaves the listener holding the sentence, with time still to act on it. The comparison is ours.",
+            "bn": "ইয়া দিয়ে পড়লে কী হয়, কুরতুবী তা বুঝিয়ে দেন। তখন বাক্যটি হয় সেই ব্যক্তি সম্পর্কে একটি খবর, যে মারা গেছে আর এই কথাগুলো বলেছে। এভাবে শুনলে সূরা শেষ পর্যন্ত ৬৩:১০ আয়াতের মানুষটির দিকেই তাকিয়ে থাকে: এমন মানুষেরা যা করে, আল্লাহ তার খবর রাখেন। তা দিয়ে শুনলে কথা ঘুরে যায় শ্রোতাদের দিকে। এরাই তারা, ৬৩:৯ যাদের ডেকেছে 'হে মুমিনগণ' বলে, আর ৬৩:১০ যাদের বলেছে কারও মৃত্যু আসার আগেই ব্যয় করতে। এক কিরাআতে তার কাহিনি শেষ হয়। অন্যটিতে বাক্যটি এসে পড়ে শ্রোতার হাতে, আমল করার সময় যার এখনো আছে। তুলনাটি আমাদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Khabir, Down to the Intention",
+          "bn": "খাবীর: নিয়ত পর্যন্ত যাঁর খবর"
+        },
+        "p": [
+          {
+            "en": "On wa-llahu khabir, at-Tabari writes that Allah has full acquaintance with and knowledge of the deeds of His servants. He encompasses all of them, and nothing is hidden from Him. Then comes the outcome: He repays them for those deeds, the one who does good for his good and the one who does evil for his evil. The Muyassar says the same in brief, naming both good and evil and the recompense that follows. In each of them, being known leads on to being repaid.",
+            "bn": "ওয়াল্লাহু খাবীর, এ কথার ব্যাখ্যায় তাবারী লেখেন, বান্দাদের আমল সম্পর্কে আল্লাহ পূর্ণ অবগত ও জ্ঞানী। সবকিছু তিনি ঘিরে রেখেছেন, কিছুই তাঁর কাছে গোপন থাকে না। তারপর আসে পরিণাম: সেই আমলের প্রতিদান তিনি দেবেন, যে ভালো করে তাকে তার ভালোর, আর যে মন্দ করে তাকে তার মন্দের। মুয়াসসার অল্প কথায় একই কথা বলে। ভালো ও মন্দ দুটোরই নাম নেয়, সঙ্গে প্রতিদানের কথাও। দুই জায়গাতেই জানার পরের ধাপ প্রতিদান।"
+          },
+          {
+            "en": "Two commentators reach further in. As-Sa'di says Allah will repay you for what He knew from you of intentions and deeds, niyyat as well as a'mal. Tantawi says He is completely informed of your deeds, the outward and the inward. In this surah that has weight. It opened in 63:1 with people whose tongues testified while Allah bore witness that they were lying. It closes by saying, to believers too, that He knows what is done. That link between first verse and last is our observation.",
+            "bn": "দুজন তাফসীরকার আরও ভেতরে যান। সা'দী বলেন, তোমাদের নিয়ত ও আমলের যা আল্লাহ জেনেছেন, তার প্রতিদান তিনি দেবেন। নিয়ত আর আমল, দুটোই তাঁর কথায় আছে। তানতাবী বলেন, তোমাদের প্রকাশ্য ও গোপন সব আমল সম্পর্কে তিনি পুরোপুরি অবহিত। এই সূরায় কথাটার আলাদা ওজন আছে। ৬৩:১ আয়াতে সূরা শুরু হয়েছিল এমন লোকদের দিয়ে, যারা মুখে সাক্ষ্য দিচ্ছিল, অথচ আল্লাহ সাক্ষ্য দিলেন তারা মিথ্যা বলছে। সূরা শেষ হচ্ছে এ কথা বলে, মুমিনদেরও শুনিয়ে, যে যা করা হয় তিনি তা জানেন। প্রথম আর শেষ আয়াতের এই যোগসূত্র আমাদের নিজেদের লক্ষ করা।"
+          },
+          {
+            "en": "There is comfort in this as well as warning. An intention that illness interrupted, a small gift nobody saw, a prayer begun late in life: as-Sa'di's two words, intentions and deeds, as we read them, leave none of these out of what Allah knows. The plea in 63:10 looks to something still to be done. The closing clause speaks of what is being done already, and says it is known.",
+            "bn": "এতে যেমন সাবধানবাণী আছে, তেমনি সান্ত্বনাও আছে। অসুখে থমকে যাওয়া কোনো নিয়ত, কারও চোখে না পড়া ছোট্ট দান, জীবনের শেষ দিকে এসে শুরু করা নামায: সা'দীর দুটি শব্দ, নিয়ত ও আমল, আমরা যেভাবে পড়ি, এর কোনোটিকেই আল্লাহর জানার বাইরে রাখে না। ৬৩:১০ আয়াতের আকুতি তাকিয়ে আছে এমন কাজের দিকে, যা এখনো করা হয়নি। শেষ বাক্যটি বলে এখন যা করা হচ্ছে তার কথা, আর জানায়, তার খবর রাখা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report About Longer Life",
+          "bn": "আয়ু বাড়া নিয়ে একটি বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "On 63:11 itself, none of the commentaries read here cites a hadith from al-Bukhari or Muslim. Ibn Kathir closes the surah with a report from Abu'd-Darda' (RA), which he takes from Ibn Abi Hatim, on what an increase in lifespan means. He gives no grading with it, so only its topic is mentioned here and nothing is built on it. The hadith in al-Bukhari that links family ties with a longer life is in the reflection on 17:26. How the commentators relate such an increase to a written term is set out under 35:11, and 71:4 touches it too. They differ, and this reflection does not settle it.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই খোদ ৬৩:১১ আয়াতে বুখারী বা মুসলিমের কোনো হাদীস আনেনি। ইবন কাসীর সূরাটি শেষ করেন আবুদ দারদা (রাঃ)-এর একটি বর্ণনা দিয়ে। সেটি তিনি নিয়েছেন ইবন আবী হাতিম থেকে, বিষয় হলো আয়ু বাড়ার মানে কী। এর সঙ্গে তিনি কোনো মান উল্লেখ করেননি। তাই শুধু বিষয়টুকুই বলা হলো, এর উপর কোনো কথা দাঁড় করানো হলো না। আত্মীয়তার সম্পর্কের সঙ্গে দীর্ঘ আয়ুকে মিলিয়ে দেওয়া বুখারীর হাদীসটি আছে ১৭:২৬ আয়াতের আলোচনায়। লিখিত মেয়াদের সঙ্গে এই বাড়াকে তাফসীরকারেরা কীভাবে মেলান, তা আছে ৩৫:১১ আয়াতের আলোচনায়, ৭১:৪ আয়াতেও কিছুটা। তাঁদের মত এক নয়, আর এই আলোচনা তার মীমাংসা করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If You Are Grieving or Unwell",
+          "bn": "আপনি যদি শোকে বা অসুখে থাকেন"
+        },
+        "p": [
+          {
+            "en": "Someone who has just lost a person they love may find this verse hard to hear. In the commentaries read here it answers someone who put off what he owed. None of them uses it to explain a particular death, or to tell a family what they should have done. It is no reply to your tears. When a grandchild of the Prophet ﷺ was dying, he spoke of a fixed term and of patience, and then he wept and called the tears mercy. Al-Bukhari (1284) records it from Usamah ibn Zayd (RA), a general report not tied to this verse; the reflection on 13:8 quotes his message.",
+            "bn": "প্রিয় কাউকে সদ্য হারিয়েছেন, এমন মানুষের কাছে আয়াতটি শুনতে কঠিন লাগতে পারে। এখানে পড়া তাফসীরগুলোতে এটি জবাব দেয় এমন একজনকে, যে নিজের উপর থাকা হক আদায় না করে ফেলে রেখেছিল। কোনো বিশেষ মৃত্যুর ব্যাখ্যা দিতে, কিংবা কোনো পরিবারের কী করা উচিত ছিল তা বলতে কেউ একে আনেননি। আপনার চোখের পানির জবাব এটা নয়। নবী ﷺ-এর এক নাতি যখন মৃত্যুশয্যায়, তিনি নির্দিষ্ট মেয়াদ ও সবরের কথা বলেছিলেন। তারপর তিনি নিজেও কেঁদেছেন, আর সেই অশ্রুকে বলেছেন রহমত। বুখারী (১২৮৪) এটি বর্ণনা করেছেন উসামা ইবন যায়দ (রাঃ) থেকে। বর্ণনাটি সাধারণ, এ আয়াতের সঙ্গে যুক্ত নয়। নবী ﷺ-এর পাঠানো কথাগুলো আছে ১৩:৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "If you are ill, nothing in these commentaries tells you to stop hoping or to leave your treatment. In our own words: a fixed term is no reason to neglect care or safety. The Prophet ﷺ told people to use remedies, in a general hadith from Usamah ibn Sharik (RA) that at-Tirmidhi (2038) grades hasan sahih; the reflection on 113:4 gives its gist. Keep your appointments, ask Allah for health, let others help you. If thoughts of ending your life come, please do not stay alone with them. Tell someone you trust today, and reach a doctor or the crisis service where you live.",
+            "bn": "আপনি অসুস্থ হলে জেনে রাখুন, আশা ছেড়ে দিতে বা চিকিৎসা বন্ধ করতে এই তাফসীরগুলোর কোথাও বলা হয়নি। আমাদের নিজেদের কথায়: মেয়াদ নির্দিষ্ট, এ কারণে চিকিৎসা বা নিরাপত্তায় অবহেলা করা চলে না। নবী ﷺ মানুষকে চিকিৎসা নিতে বলেছেন। উসামা ইবন শারীক (রাঃ) থেকে আসা এই সাধারণ হাদীসটিকে তিরমিযী (২০৩৮) হাসান সহীহ বলেছেন, আর এর সারকথা আছে ১১৩:৪ আয়াতের আলোচনায়। ডাক্তার দেখানোর তারিখগুলো বাদ দেবেন না, আল্লাহর কাছে সুস্থতা চান, অন্যদের সাহায্য করতে দিন। নিজের জীবন শেষ করে দেওয়ার চিন্তা মনে এলে দয়া করে তা নিয়ে একা থাকবেন না। বিশ্বাস করেন এমন কাউকে আজই বলুন, আর ডাক্তার বা আপনার এলাকার সংকটকালীন সহায়তা সেবার সঙ্গে যোগাযোগ করুন।"
+          },
+          {
+            "en": "Whoever is well can take the dying man's list as today's: pay what is due, give something, be a little better to someone. If your strength is small, let the list be small too, and begin with the intention, which as-Sa'di names among the things Allah knows and repays. The man in 63:10 asked for time to do such things. Whoever is reading this has some.",
+            "bn": "যিনি সুস্থ আছেন, তিনি ওই মুমূর্ষু মানুষটির তালিকাটাই আজকের কাজ বানিয়ে নিতে পারেন: পাওনা মিটিয়ে দেওয়া, কিছু দান করা, কারও সঙ্গে আর একটু ভালো হওয়া। শক্তি কম থাকলে তালিকাটাও ছোট হোক। শুরু হোক নিয়ত দিয়ে, কারণ আল্লাহ যা জানেন ও যার প্রতিদান দেন, সা'দী তার মধ্যে নিয়তের নামও নিয়েছেন। ৬৩:১০ আয়াতের মানুষটি এমন কাজের জন্যই সময় চেয়েছিল। যিনি এ লেখা পড়ছেন, তাঁর হাতে কিছুটা সময় আছে।"
+          }
+        ]
+      }
+    ]
   }
 });
