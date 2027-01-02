@@ -80399,6 +80399,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Love your family and teach them well, but prepare your own account yourself: Allah's promise is true, and nobody can live your life for you.",
     "lessonBn": "পরিবারকে ভালোবাসুন, যত্ন করে শেখান, তবে নিজের হিসাবের প্রস্তুতি নিজেই নিন। আল্লাহর ওয়াদা সত্য, আর আপনার জীবন অন্য কেউ যাপন করে দেবে না।"
+  },
+  "11:113": {
+    "reflectionEn": "Nobody is asked here whether they did the wrong. The question is which way they were leaning while it was done. A lean is small. It can be a laugh at the right moment, a silence that passes for agreement, a name lent to something unfair because the people behind it are useful to me. The verse stops it at that size, before it grows into a hand that helps. It is no reproach to someone trapped under a harsh person's roof or wage who hates what happens there; being near is not the same as being pleased. And it points out no one for me to accuse. It asks about my own weight. Whose approval am I resting on, and what have I stopped noticing for its sake?",
+    "reflectionBn": "অন্যায়টা নিজে করেছি কি না, এ আয়াতে প্রশ্ন সেটা নয়। প্রশ্ন হলো, অন্যায় যখন হচ্ছিল, মন তখন কোন দিকে ঝুঁকে ছিল। ঝোঁক জিনিসটা ছোট। ঠিক সময়ে একটু হেসে ফেলা, এমন চুপ থাকা যা লোকে সম্মতি ধরে নেয়, কিংবা মানুষগুলো কাজে লাগে বলে তাদের অন্যায্য কাজে নিজের নামটা জুড়তে দেওয়া। আয়াত তাকে ওই ছোট অবস্থাতেই থামায়, সাহায্যের হাত হয়ে ওঠার আগে। যে মানুষ কোনো কঠোর লোকের ঘরে বা চাকরিতে আটকে আছে, অথচ সেখানে যা হয় তা ঘৃণা করে, তাকে এখানে দোষ দেওয়া হচ্ছে না। কাছে থাকা আর খুশি থাকা এক কথা নয়। কার দিকে আঙুল তুলব, তাও আয়াত বলে দেয় না। সে জানতে চায় আমার নিজের ভরের কথা। কার সন্তুষ্টির উপর ভর দিয়ে আছি, আর তার খাতিরে কোন জিনিসগুলো দেখা বন্ধ করে দিয়েছি?",
+    "pointsEn": [
+      "Whose unfairness have I grown comfortable with because that person is good to me?",
+      "When was my silence last taken as agreement, and can I still correct it?",
+      "What favour or gain am I afraid of losing if I say plainly that something is wrong?",
+      "Who near me is living under someone's harshness, and have I made it easier or harder for them to ask for help?",
+      "Before I rest on someone's support, do I ask what I will have to approve of in order to keep it?"
+    ],
+    "pointsBn": [
+      "আমার সঙ্গে ভালো ব্যবহার করে বলে কার অন্যায় আমার চোখে সয়ে গেছে?",
+      "শেষ কবে আমার চুপ থাকাকে লোকে সম্মতি ধরে নিয়েছে? সেটা শুধরে নেওয়ার সুযোগ কি এখনো আছে?",
+      "কোনো কিছু অন্যায়, এ কথা সোজাসুজি বললে কোন সুবিধা হারানোর ভয় পাই?",
+      "আমার আশপাশে কে কারও কঠোরতার নিচে দিন কাটাচ্ছে? সাহায্য চাওয়াটা আমি কি তার জন্য সহজ করেছি, নাকি আরও কঠিন?",
+      "কারও সমর্থনের উপর ভর দেওয়ার আগে কি ভেবে দেখি, তা ধরে রাখতে আমাকে কোন কোন জিনিস মেনে নিতে হবে?"
+    ],
+    "lessonEn": "Do not rest your heart on a wrong, however small the lean or useful the person. Being near it against your will is not leaning. Put your weight on Allah.",
+    "lessonBn": "মানুষটা যত কাজেরই হোক, ঝোঁকটা যত সামান্যই হোক, অন্যায়ের উপর মনের ভর রাখবেন না। নিরুপায় হয়ে কাছে থাকা ঝুঁকে পড়া নয়। ভর রাখুন আল্লাহর উপর।"
   }
 };
 

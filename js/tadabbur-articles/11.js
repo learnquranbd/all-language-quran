@@ -12663,6 +12663,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:113": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Prohibitions, One Straight Line",
+          "bn": "দুই নিষেধ, এক সোজা পথ"
+        },
+        "p": [
+          {
+            "en": "Just before this, 11:112 told the Prophet ﷺ and those who turned back with him to stand straight as commanded, and it set a prohibition beside the command: do not overstep. This verse adds a second prohibition, in seventeen Arabic words. Wa la tarkanu ila lladhina zalamu: and do not incline towards those who do wrong. Then it names what follows from inclining. The Fire touches you, you have no protectors besides Allah, and you are not helped. At-Tabari hears it as spoken to people at large; his paraphrase begins, do not incline, O people.",
+            "bn": "ঠিক আগের আয়াত ১১:১১২ নবী ﷺ-কে এবং তাঁর সঙ্গে যারা ফিরে এসেছে তাদের বলেছে আদেশমতো সোজা থাকতে। সেই আদেশের পাশে ছিল এক নিষেধ: সীমা ছাড়িয়ো না। এ আয়াত সতেরোটি আরবি শব্দে দ্বিতীয় নিষেধটি আনে। ওয়া লা তারকানূ ইলাল্লাযীনা যালামূ: আর যারা জুলুম করেছে তাদের দিকে ঝুঁকে পড়ো না। ঝুঁকলে কী হবে, তাও সঙ্গে সঙ্গে বলে দেয়। আগুন ছুঁয়ে ফেলবে, আল্লাহ ছাড়া কোনো অভিভাবক থাকবে না, আর সাহায্যও মিলবে না। তাবারীর কানে কথাটা সবার উদ্দেশে বলা। তাঁর ব্যাখ্যা শুরু হয় এভাবে: হে মানুষ, তোমরা ঝুঁকে পড়ো না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an sets the two prohibitions side by side and relays a saying of al-Hasan al-Basri: Allah has gathered the whole religion into two uses of la, do not. In Ma'arif's explanation, the first la forbids crossing the limits of the Shari'ah, and the second forbids the company of people who do wrong. The reflection on 11:112 follows the first. This one stays with the second, and with how slight a movement the word describes.",
+            "bn": "মাআরিফুল কুরআন নিষেধ দুটিকে পাশাপাশি রেখে হাসান বসরীর একটি কথা তুলে আনে: আল্লাহ গোটা দ্বীনকে দুটি 'লা'-র মধ্যে গুটিয়ে দিয়েছেন, লা মানে কোরো না। মাআরিফ বুঝিয়ে বলে, প্রথম 'লা' শরীয়তের সীমা পেরোতে মানা করে, আর দ্বিতীয়টি মানা করে জুলুমকারীদের সঙ্গ। প্রথমটির আলোচনা আছে ১১:১১২ আয়াতের লেখায়। এ লেখা থাকবে দ্বিতীয়টি নিয়ে, আর এ শব্দ কত সামান্য নড়াচড়ার কথা বলে তা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Small a Tilt Counts",
+          "bn": "কতটুকু ঝুঁকলে ঝোঁকা হয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi explains rukun, the noun behind the verb, by its literal sense: propping oneself on a thing, relying on it, settling down to it and being pleased with it. Al-Baghawi puts it inside the chest: love, and inclining with the heart. As-Sa'di says that what is meant here is inclining to the wrongdoer and joining him in his wrongdoing, agreeing with him over it, and being pleased with the wrong he is upon. The picture we take from this is a back resting against a wall: the word carries weight, and also contentment with the thing leaned on.",
+            "bn": "ক্রিয়াটির মূলে আছে রুকূন শব্দ। কুরতুবী তার আসল অর্থ বলেন এভাবে: কোনো কিছুতে ঠেস দেওয়া, তার উপর ভরসা করা, তাতে থিতু হওয়া আর তা নিয়ে সন্তুষ্ট থাকা। বাগাভী জিনিসটাকে নিয়ে যান বুকের ভেতরে: ভালোবাসা, আর অন্তর দিয়ে ঝুঁকে পড়া। সা'দী বলেন, এখানে উদ্দেশ্য হলো জালিমের দিকে ঝুঁকে তার জুলুমে শামিল হওয়া, তাতে সায় দেওয়া, আর সে যে জুলুমের উপর আছে তা নিয়ে খুশি থাকা। এ থেকে আমরা যে ছবিটা পাই, তা দেয়ালে পিঠ ঠেকিয়ে দাঁড়ানোর: শব্দটিতে ভর আছে, আবার যার উপর ভর, তাকে নিয়ে তৃপ্তিও আছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an describes the noun as a slight tilt to one side, with confidence in it and approval of it, and draws its lesson from the slightness. That injustice ruins a life, in this world and in the next, is something everyone knows. But even the smallest tilt towards the unjust, trusting them and being pleased with them, can push a person to the edge of the same abyss. It also relays al-Baydawi's remark that the verse is as severe as can be imagined in forbidding wrongdoing, since it bars not friendship alone but the least inclination.",
+            "bn": "মাআরিফুল কুরআনের বর্ণনায় রুকূন হলো এক দিকে সামান্য হেলে পড়া, সঙ্গে সেদিকের উপর আস্থা আর সম্মতি। শিক্ষাটা সে বের করে ওই 'সামান্য' কথাটা থেকেই। জুলুম যে দুনিয়া ও আখিরাত দুই জীবনই নষ্ট করে, এ কথা সবাই জানে। কিন্তু জালিমদের দিকে একটুখানি হেলে পড়া, তাদের উপর আস্থা রাখা, তাদের নিয়ে খুশি থাকা, এটুকুও মানুষকে সেই একই খাদের কিনারায় ঠেলে দিতে পারে। বায়যাবীর একটি মন্তব্যও সে তুলে আনে: জুলুম নিষেধের বেলায় এ আয়াতের কঠোরতা কল্পনার শেষ সীমায়, কারণ শুধু বন্ধুত্ব নয়, সামান্যতম ঝোঁকও এখানে মানা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Glosses for One Verb",
+          "bn": "এক ক্রিয়ার অনেক ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "The early authorities explain the verb in different words. Ibn 'Abbas (RA), through Ibn Jurayj, says simply: do not incline. Ibn Kathir lists two more reports from him: do not compromise with them, and, it is leaning towards shirk. Abu al-'Aliyah says: do not be pleased with their deeds. Qatada, in al-Qurtubi, says: do not love them and do not obey them. As-Suddi, in al-Baghawi, says: do not flatter the wrongdoers. 'Ikrimah appears in two forms. Al-Baghawi has from him, do not obey them, and Ma'arif al-Qur'an has, do not sit in the company of the unjust.",
+            "bn": "প্রথম যুগের ব্যাখ্যাকারেরা ক্রিয়াটি বুঝিয়েছেন নানা শব্দে। ইবন জুরাইজের সূত্রে ইবন আব্বাস (রাঃ) সোজা কথায় বলেন: হেলে পড়ো না। ইবন কাসীর তাঁর থেকে আরও দুটি বর্ণনা আনেন: তাদের সঙ্গে আপস কোরো না, আর, এ হলো শিরকের দিকে ঝোঁকা। আবুল আলিয়া বলেন: তাদের কাজে খুশি হয়ো না। কুরতুবীর কিতাবে কাতাদার কথা: তাদের ভালোবেসো না, তাদের কথামতো চলো না। বাগাভীর কিতাবে সুদ্দীর কথা: জালিমদের তোষামোদ কোরো না। ইকরিমার কথা এসেছে দুইভাবে। বাগাভীতে আছে, তাদের কথা মেনো না। মাআরিফুল কুরআনে আছে, জালিমদের মজলিসে বোসো না।"
+          },
+          {
+            "en": "Are these rival answers? Al-Qurtubi lists several and says that all of them are close to one another. Ma'arif al-Qur'an says that the statements of the Companions and the Successors about this word do not contradict each other, and that each is right in its place. It also fills out as-Suddi's gloss: do not stay silent over their evil deeds, and do not show your approval of them. Read together, they could be steps on one road. The heart warms, the tongue softens, the objection goes quiet, and in the end the deed is approved. That order is ours, not theirs.",
+            "bn": "এগুলো কি পরস্পরের প্রতিদ্বন্দ্বী উত্তর? কুরতুবী কয়েকটি উল্লেখ করে বলেন, সবগুলোই কাছাকাছি। মাআরিফুল কুরআনের মতে, এ শব্দ নিয়ে সাহাবী ও তাবেয়ীদের কথাগুলোর মধ্যে কোনো বিরোধ নেই, নিজ নিজ জায়গায় প্রতিটিই ঠিক। সুদ্দীর কথাটাও সে খুলে দেয়: তাদের মন্দ কাজ দেখে চুপ থেকো না, সম্মতিও দেখিয়ো না। একসঙ্গে পড়লে এগুলোকে একই পথের কয়েকটা ধাপ মনে হতে পারে। প্রথমে মনে টান জন্মায়, তারপর কথা নরম হয়, তারপর আপত্তিটা থেমে যায়, শেষে কাজটাতেই সম্মতি এসে যায়। ধাপের এই ক্রম আমাদের সাজানো, তাঁদের বলা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Wrong Is Meant?",
+          "bn": "কাদের জুলুমের কথা?"
+        },
+        "p": [
+          {
+            "en": "On who these people are, the commentaries part. At-Tabari reads the phrase as those who disbelieved in Allah: do not incline to what they say, accepting it from them and being pleased with their deeds. He transmits from Ibn 'Abbas (RA) that the leaning meant is towards shirk, and from Qatada: do not join shirk, for that is what you came out of. Al-Muyassar likewise has, these wrongdoing disbelievers. Ibn Zayd, in at-Tabari, draws the line expressly: this concerns the people of disbelief and shirk, not the people of Islam. As for sinners among Muslims, Allah knows best their sins and deeds.",
+            "bn": "এরা কারা, সে প্রশ্নে তাফসীরগুলো আলাদা পথ নেয়। তাবারী পড়েন, যারা আল্লাহকে অস্বীকার করেছে: তাদের কথার দিকে এমনভাবে ঝুঁকো না যে তা মেনে নেবে আর তাদের কাজে খুশি থাকবে। তিনি ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, এখানে ঝোঁক মানে শিরকের দিকে ঝোঁক। কাতাদা থেকে আনেন: শিরকে গিয়ে মিশো না, ওখান থেকেই তো বেরিয়ে এসেছ। মুয়াসসারেও আছে, এই জালিম কাফিররা। তাবারীর কিতাবে ইবন যায়দ সীমারেখাটা খোলাখুলি টানেন: এ কথা কুফর ও শিরকের লোকদের নিয়ে, ইসলামের লোকদের নিয়ে নয়। মুসলিমদের মধ্যে যারা গুনাহগার, তাদের গুনাহ আর আমলের খবর আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "Others read it more widely. Al-Qurtubi gives both views, that they are the people of shirk, and that the words are general and take in the disobedient too, in the manner of 6:68, and he calls the general reading correct. As-Sa'di says the verse warns against leaning towards every wrongdoer. The disagreement is left here as it stands. As we see it, the two sides do meet somewhere: Ibn Zayd himself goes on to say that nobody ought to make peace over any disobedience of Allah, or lean towards a person in it.",
+            "bn": "অন্যরা কথাটাকে আরও চওড়া করে পড়েন। কুরতুবী দুটি মতই দেন। এক মতে এরা শিরকের লোক। অন্য মতে কথাটা সাধারণ, গুনাহগাররাও এর ভেতরে পড়ে, যেমন ৬:৬৮ আয়াতে। এই সাধারণ অর্থটিকেই তিনি সঠিক বলেন। সা'দী বলেন, আয়াতটি প্রত্যেক জালিমের দিকে ঝোঁকা থেকে সাবধান করে। মতভেদটা এখানে যেমন আছে তেমনই রইল। তবে আমাদের চোখে এক জায়গায় দুই পক্ষ মেলে। ইবন যায়দ নিজেই এর পরে বলেন, আল্লাহর কোনো নাফরমানির ব্যাপারে আপস করা কারও উচিত নয়, সে নাফরমানিতে কারও দিকে ঝুঁকে পড়াও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Silence That Makes a Deal",
+          "bn": "যে নীরবতা আসলে আপস"
+        },
+        "p": [
+          {
+            "en": "Ibn Zayd glosses rukun here as idhan, a softening of one's stance, and recites 68:9: they wish that you would compromise, so that they would compromise. He then spells it out. You lean towards them and do not object to what they said, although what they said was monstrous, their disbelief in Allah, His Book and His messengers. Al-Qurtubi passes on the same gloss in brief: it is not objecting to their disbelief. A leaning of this kind needs no speech at all. Something grave is let pass, so that the other side will go easy in return.",
+            "bn": "ইবন যায়দের ব্যাখ্যায় এখানে রুকূন মানে ইদহান, নিজের অবস্থান নরম করে ফেলা। প্রমাণ হিসেবে তিনি পড়েন ৬৮:৯: তারা চায় আপনি আপস করুন, তাহলে তারাও আপস করবে। এরপর খুলে বলেন। তোমরা তাদের দিকে ঝুঁকছ, তারা যা বলেছে তাতে আপত্তি করছ না, অথচ তারা বলেছে ভয়ংকর কথা, আল্লাহকে, তাঁর কিতাবকে আর তাঁর রাসূলদের অস্বীকার করেছে। কুরতুবী একই ব্যাখ্যা সংক্ষেপে আনেন: তাদের কুফরিতে আপত্তি না করা। এমন ঝোঁকে মুখ খোলারও দরকার হয় না। গুরুতর একটা জিনিস চুপচাপ পার হয়ে যেতে দেওয়া হয়, যাতে ওপক্ষও বিনিময়ে ছাড় দেয়।"
+          },
+          {
+            "en": "Ibn Kathir quotes the plain wording, do not incline, and calls it a good saying. Then he carries it into conduct: do not seek help from wrongdoers, for you would be as though you were pleased with the rest of what they do. What worries him is the approval that such a request would seem to carry. The reflection on 28:17 comes at this from the other side, where Musa (AS) says he will never be a backer of the criminals. As we read them, the two verses together cover the support I give and the support I rest on.",
+            "bn": "ইবন কাসীর 'হেলে পড়ো না' এই সাদামাটা ব্যাখ্যাটি এনে বলেন, কথাটা সুন্দর। তারপর তাকে নামিয়ে আনেন আচরণে: জালিমদের কাছে সাহায্য চেয়ো না, চাইলে ব্যাপারটা এমন দাঁড়াবে যেন তাদের বাকি কাজগুলোতেও তোমরা সন্তুষ্ট। এমন চাওয়ার ভেতরে যে সম্মতি আছে বলে মনে হবে, তাঁর ভাবনা সেটা নিয়ে। ২৮:১৭ আয়াতের লেখা একই কথায় আসে উল্টো দিক থেকে। সেখানে মূসা (আঃ) বলেন, তিনি কখনো অপরাধীদের সাহায্যকারী হবেন না। আমাদের পড়ায় দুই আয়াত মিলিয়ে দুটোই ধরা পড়ে: আমি কাকে ভর দিতে দিই, আর নিজে কার উপর ভর দিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Trapped Nearby Is Not Leaning",
+          "bn": "নিরুপায় হয়ে কাছে থাকা"
+        },
+        "p": [
+          {
+            "en": "What of someone who cannot leave: a wife or husband afraid at home, a child, a worker who needs the wage, a neighbour with nowhere else to go? The examples are ours; the room for them is in the commentaries. Al-Qurtubi says that keeping a wrongdoer's company out of fear for oneself is excepted from the prohibition when a person is compelled. Ma'arif al-Qur'an reports the exception from him too: unless they have to be met under some compulsion. Seeking help and safety is not leaning on a wrongdoer.",
+            "bn": "কিন্তু যে সরে যেতে পারে না, তার কী হবে? ঘরের ভেতরে ভয়ে থাকা স্ত্রী বা স্বামী, কোনো শিশু, মজুরিটা যার না হলেই নয় এমন কর্মী, যাওয়ার জায়গা নেই এমন প্রতিবেশী? উদাহরণগুলো আমাদের, তবে তাদের জন্য জায়গাটা তাফসীরেই আছে। কুরতুবী বলেন, নিরুপায় অবস্থায় নিজের উপর বিপদের ভয়ে জালিমের সঙ্গে থাকা এ নিষেধের বাইরে। মাআরিফুল কুরআনও তাঁর থেকে ব্যতিক্রমটা জানায়: বাধ্য হয়ে দেখা করতে হলে আলাদা কথা। সাহায্য আর নিরাপত্তা খোঁজা জালিমের দিকে ঝুঁকে পড়া নয়।"
+          },
+          {
+            "en": "That exception sits inside a view of al-Qurtubi's own: the verse points to keeping apart from people of disbelief and disobedience, since company, he argues, comes only from affection. We report it as his view, not as advice to shun, suspect or harm neighbours, colleagues, relatives or people of another religion. Beside it we set 60:8, a cross-reference of ours: Allah does not forbid goodness and justice towards those who have not fought you over religion or driven you from your homes.",
+            "bn": "এই ব্যতিক্রম এসেছে কুরতুবীর নিজের একটি মতের ভেতরে। তাঁর মতে আয়াতটি কুফরি ও নাফরমানির লোকদের থেকে আলাদা থাকার দিকে ইশারা করে, কারণ তাঁর যুক্তিতে সঙ্গ জন্মায় কেবল ভালোবাসা থেকে। আমরা এটি তাঁর মত হিসেবেই জানাচ্ছি। প্রতিবেশী, সহকর্মী, আত্মীয় বা অন্য ধর্মের কাউকে এড়িয়ে চলা, সন্দেহ করা বা তার ক্ষতি করার পরামর্শ এটি নয়। এর পাশে আমরা রাখছি ৬০:৮, এই মিলিয়ে পড়াটা আমাদের: দ্বীন নিয়ে যারা তোমাদের সঙ্গে লড়েনি, ঘর থেকেও তাড়ায়নি, তাদের সঙ্গে সদাচার ও ইনসাফ করতে আল্লাহ মানা করেন না।"
+          },
+          {
+            "en": "Many of the glosses turn on being pleased with a wrong, and a person who is hurt by it is not pleased with it, even if they still love the one who hurts them. A general narration in Abu Dawud (4345), not attached to this verse and left by him without a grading, says that one who sees a sin and disapproves is like one who was not there; its wording is at 3:181. So let no one throw this verse at a person who is being harmed, or blame them with it for staying.",
+            "bn": "অনেক ব্যাখ্যার কেন্দ্রে আছে অন্যায় নিয়ে খুশি থাকা। যে মানুষ সেই অন্যায়েই কষ্ট পাচ্ছে, সে তা নিয়ে খুশি নয়, কষ্ট যে দেয় তাকে এখনো ভালোবাসলেও নয়। আবু দাউদের (৪৩৪৫) একটি সাধারণ বর্ণনা আছে। সেটি এ আয়াতের সঙ্গে যুক্ত নয়, তিনি এর কোনো মানও বলেননি। তার সারকথা, যে গুনাহ হতে দেখে তা অপছন্দ করে, সে যেন সেখানে ছিলই না। পুরো শব্দগুলো আছে ৩:১৮১ আয়াতের লেখায়। তাই যার উপর জুলুম চলছে, তার দিকে কেউ যেন এ আয়াত ছুড়ে না মারে, থেকে যাওয়ার জন্য এ আয়াত দিয়ে তাকে দোষও না দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Fire Touches, Help Stops",
+          "bn": "আগুনের ছোঁয়া, সাহায্যের শেষ"
+        },
+        "p": [
+          {
+            "en": "Fa-tamassakumu n-nar: so that the Fire touches you. At-Tabari adds, for your doing that. Al-Baghawi and al-Muyassar gloss the touch as its reaching you. Al-Qurtubi says it burns you, and lists the causes: mixing with them, keeping their company, backing them in their turning away and going along with them in their affairs; the compelled he has already excepted. As-Sa'di keeps the condition in view, if you do that. Then he asks: if this is the threat for leaning towards wrongdoers, what will be the state of the wrongdoers themselves?",
+            "bn": "ফাতামাসসাকুমুন নার: ফলে আগুন তোমাদের ছুঁয়ে ফেলবে। তাবারী জুড়ে দেন, তোমাদের ওই কাজের কারণে। বাগাভী ও মুয়াসসার ছোঁয়ার অর্থ করেন, আগুন তোমাদের কাছে পৌঁছে যাবে। কুরতুবী বলেন, তোমাদের পোড়াবে। কারণগুলোও তিনি গুনে দেন: তাদের সঙ্গে মেলামেশা, তাদের সঙ্গ, তাদের মুখ ফেরানোয় মদদ দেওয়া আর তাদের কাজে সায় দিয়ে চলা। নিরুপায় মানুষকে তিনি আগেই এর বাইরে রেখেছেন। সা'দী শর্তটা চোখের সামনে রাখেন: যদি তোমরা তা করো। তারপর প্রশ্ন করেন: জালিমদের দিকে ঝোঁকার জন্যই যদি এই সাবধানবাণী হয়, তাহলে খোদ জালিমদের অবস্থা কী হবে?"
+          },
+          {
+            "en": "The ending closes the exits. Al-Baghawi explains awliya' as helpers who would shield you from His punishment. As-Sa'di says they could neither hold back Allah's punishment nor bring you anything of His reward. Ibn Kathir says: no protector to rescue you, and no helper to free you from His punishment. At-Tabari explains the last words differently: Allah will not aid you, but will leave you without His help and give your enemy power over you. People lean in order to be held up. The verse says that this particular wall holds up nobody.",
+            "bn": "আয়াতের শেষাংশ বেরোনোর পথগুলো বন্ধ করে দেয়। বাগাভীর ব্যাখ্যায় আউলিয়া মানে এমন সহায়, যারা আল্লাহর আযাব থেকে তোমাদের আড়াল করবে। সা'দী বলেন, তারা আল্লাহর আযাব ঠেকাতে পারবে না, তাঁর সওয়াবের কিছুও এনে দিতে পারবে না। ইবন কাসীর বলেন, উদ্ধার করার মতো অভিভাবক নেই, তাঁর আযাব থেকে ছাড়িয়ে আনার মতো সাহায্যকারীও নেই। শেষ কথাটির ব্যাখ্যা তাবারী করেন অন্যভাবে: আল্লাহ তোমাদের সাহায্য করবেন না, বরং সাহায্য সরিয়ে নেবেন আর শত্রুকে তোমাদের উপর চাপিয়ে দেবেন। মানুষ হেলান দেয় পড়ে না যাওয়ার জন্য। আয়াত জানিয়ে দিচ্ছে, এই দেয়াল কাউকেই ধরে রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Name in the Sentence",
+          "bn": "বাক্যে কারও নাম নেই"
+        },
+        "p": [
+          {
+            "en": "The verse names a conduct, not a list of people. It describes what the text describes and licenses nothing against any living person or community. It names no ruler, party, state or people of our time, and nobody may quote it as a verdict on them, or on a Muslim whose job or friends they dislike. Where commentators read those who do wrong as disbelievers, that gives no ground for coldness towards peaceful people of any faith. Nor does the verse call anyone to take justice into their own hands.",
+            "bn": "আয়াতটি এক আচরণের নাম নেয়, মানুষের তালিকা দেয় না। পাঠে যা আছে তা-ই সে বর্ণনা করে, জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি দেয় না। আমাদের সময়ের কোনো শাসক, দল, রাষ্ট্র বা জাতির নাম এখানে নেই। তাদের বিরুদ্ধে রায় হিসেবে কেউ এ আয়াত পড়ে শোনাতে পারে না। যে মুসলিমের চাকরি বা বন্ধুবান্ধব কারও পছন্দ নয়, তার বিরুদ্ধেও না। তাফসীরকারদের কেউ কেউ জালিম বলতে কাফিরদের বুঝেছেন, কিন্তু তাতে কোনো ধর্মেরই শান্তিপ্রিয় মানুষের প্রতি রূঢ় হওয়ার কারণ তৈরি হয় না। বিচার নিজের হাতে তুলে নিতেও আয়াতটি কাউকে ডাকে না।"
+          },
+          {
+            "en": "None of the commentaries read here attaches to this verse an occasion of revelation or a hadith of the Prophet ﷺ. The word they weigh is best used on oneself, since nobody can see another person's heart lean. As we read the glosses, courtesy, trade, shared work and care for a relative are not in themselves the leaning meant. Being content with a wrong is. The useful question is therefore not who the wrongdoers are. It is what I have begun to find acceptable because of the person it comes from.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে নাযিলের কোনো উপলক্ষ বা নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি। যে শব্দটি তারা ওজন করেছে, তা সবচেয়ে ভালো খাটে নিজের বেলায়, কারণ আরেকজনের মন কোন দিকে ঝুঁকছে তা কেউ দেখতে পায় না। ভদ্র ব্যবহার, বেচাকেনা, একসঙ্গে কাজ করা, আত্মীয়ের খোঁজ রাখা, ব্যাখ্যাগুলো পড়ে আমরা যা বুঝি, এগুলো নিজে থেকে সেই ঝোঁক নয়। ঝোঁক হলো অন্যায় নিয়ে তৃপ্ত থাকা। তাই জালিম কারা, সে প্রশ্নে তেমন লাভ নেই। লাভ আছে এই প্রশ্নে: মানুষটা আপন বলে কোন জিনিসগুলো আমার কাছে স্বাভাবিক লাগতে শুরু করেছে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What He Asked, Stepping Out",
+          "bn": "ঘর ছাড়ার মুখে যে দোয়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends with a prayer: we ask Allah for safety from wrongdoing. A prayer of the Prophet ﷺ asks for that and its other side. It is a general narration, not attached to this verse. Umm Salamah (RA) says in Sunan Abi Dawud (5094), with no grading from Abu Dawud in the text read here: \"The Messenger of Allah (ﷺ) never went out of my house without raising his eye to the sky and saying: 'O Allah! I seek refuge in Thee lest I stray or be led astray, or slip or made to slip, or cause injustice, or suffer injustice, or do wrong, or have wrong done to me.'\"",
+            "bn": "সা'দী শেষ করেন দোয়া দিয়ে: জুলুম থেকে আমরা আল্লাহর কাছে নিরাপত্তা চাই। নবী ﷺ-এর এক দোয়ায় এ চাওয়াটা আছে, এর উল্টো পিঠটাও আছে। বর্ণনাটি সাধারণ, এ আয়াতের সঙ্গে যুক্ত নয়। সুনান আবু দাউদে (৫০৯৪) উম্মে সালামা (রাঃ) বলেন, আর এখানে পড়া পাঠে আবু দাউদ এর কোনো মান বলেননি: \"নবী ﷺ যখনই আমার ঘর থেকে বের হতেন, আকাশের দিকে চোখ তুলে বলতেন: 'হে আল্লাহ, আমি আপনার আশ্রয় চাই, যেন আমি পথ না হারাই, কেউ আমাকে পথহারা না করে; যেন আমার পা না পিছলায়, কেউ তা পিছলে না দেয়; যেন আমি জুলুম না করি, আমার উপরও জুলুম না হয়; যেন আমি মূর্খের মতো আচরণ না করি, আমার সঙ্গেও কেউ তেমন না করে।'\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "In Arabic its last pair is about acting ignorantly or being treated so; the published English has doing wrong or suffering it. Whoever is tempted to lean can say it, and so can whoever is being wronged. A question or two can follow. Whose unfairness have I stopped noticing because they are good to me? Where has my quiet been counted as a yes? And if I find that I have leaned, the surah goes straight on to 11:114, to prayer at the two ends of the day and the news that good deeds do away with misdeeds.",
+            "bn": "আরবিতে দোয়ার শেষ জোড়াটি মূর্খের মতো আচরণ করা বা তেমন আচরণ পাওয়া নিয়ে। প্রকাশিত ইংরেজি অনুবাদে সেখানে আছে অন্যায় করা বা অন্যায়ের শিকার হওয়া। যার মন ঝুঁকতে চাইছে সে এ দোয়া পড়তে পারে, যার উপর অন্যায়ের চাপ পড়ছে সেও পারে। এরপর নিজেকে দু-একটা প্রশ্ন করা যায়। আমার সঙ্গে ভালো বলে কার অন্যায় আমি আর খেয়ালই করি না? কোথায় আমার চুপ থাকাকে হ্যাঁ ধরে নেওয়া হয়েছে? আর যদি দেখি ঝুঁকেই পড়েছি, সূরা তো থেমে নেই, সোজা চলে যায় ১১:১১৪ আয়াতে। সেখানে আছে দিনের দুই প্রান্তের নামায, আর এই খবর যে নেকি গুনাহকে দূর করে দেয়।"
+          }
+        ]
+      }
+    ]
+  },
   "11:114": {
     "sections": [
       {
