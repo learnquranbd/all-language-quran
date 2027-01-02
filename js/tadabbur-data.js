@@ -83435,6 +83435,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep worship, fear and hope for Allah alone, and when you teach this to someone you love, let tenderness come first and give the reason.",
     "lessonBn": "ইবাদত, ভয় আর আশা শুধু আল্লাহর জন্য রাখুন। প্রিয় কাউকে এ কথা শেখালে আগে মমতা দিন, সঙ্গে কারণটাও বলুন।"
+  },
+  "13:42": {
+    "reflectionEn": "Some harm is loud. Some is planned quietly, and I learn of it only once it has reached me. Long ago people schemed against Allah's messengers, and this verse answers: all planning belongs to Allah. No scheme is hidden from Him, and none has the last word. Then the verse turns to every soul and what it earns, and mine is in that count, with the good that nobody noticed. So I carry away two things. Whatever is planned against me is already known to Him, and I may guard myself and seek help without being eaten up by fear. What I am quietly planning against someone else is known to Him too. Whose will the final home be? That question outlasts every clever move.",
+    "reflectionBn": "কিছু ক্ষতি আসে শোরগোল করে। আবার কিছু ক্ষতির পরিকল্পনা হয় চুপচাপ, আমি টের পাই তা আমার উপর এসে পড়ার পর। বহু আগে আল্লাহর রাসূলগণের বিরুদ্ধে মানুষ চক্রান্ত করেছে। এ আয়াত অল্প কথায় তার জবাব দেয়: সব পরিকল্পনা আল্লাহরই হাতে। কোনো ফন্দি তাঁর কাছে গোপন নয়, আর শেষ কথাটাও কোনো ফন্দির নয়। এরপর আয়াত ফেরে প্রতিটি প্রাণ আর তার কামাইয়ের দিকে, সেই হিসাবে আমিও আছি, আমার যে ভালোটুকু কেউ খেয়াল করেনি তা-সহ। তাই দুটি কথা সঙ্গে নিয়ে যাই। আমার বিরুদ্ধে যা-ই আঁটা হোক, তিনি তা আগে থেকেই জানেন। আমি নিজেকে বাঁচাব, সাহায্যও চাইব, কিন্তু ভয় যেন আমাকে খেয়ে না ফেলে। আর আমি চুপচাপ অন্যের বিরুদ্ধে যা আঁটছি, তা-ও তাঁর জানা। শেষ ঠিকানা কার হবে? সব চালাকি ফুরিয়ে গেলেও এই প্রশ্ন থেকে যায়।",
+    "pointsEn": [
+      "What am I planning right now that I would be ashamed for the other person to find out?",
+      "When someone has truly wronged me, where does my mind go first: to Allah, or to a plan of my own to pay them back?",
+      "What sensible step or trusted person could help me stay safe, while I leave the outcome to Allah?",
+      "What good did I do this week that only Allah saw, and what would I like to put right?",
+      "Which small victory have I been chasing that will mean nothing when the final home is given?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে আমি এমন কী আঁটছি, যা অন্য মানুষটি জেনে গেলে আমি লজ্জা পাব?",
+      "কেউ সত্যিই আমার উপর অন্যায় করলে মন আগে কোথায় ছোটে: আল্লাহর দিকে, নাকি পাল্টা শোধ নেওয়ার কোনো ফন্দির দিকে?",
+      "ফলাফল আল্লাহর হাতে রেখে নিজেকে নিরাপদ রাখতে আমি কোন বুদ্ধিমান পদক্ষেপ নিতে পারি, কোন বিশ্বস্ত মানুষের সাহায্য চাইতে পারি?",
+      "এ সপ্তাহে আমার কোন ভালো কাজ শুধু আল্লাহই দেখেছেন, আর কোন ভুলটা আমি শুধরে নিতে চাই?",
+      "কোন ছোট জয়ের পেছনে আমি ছুটছি, শেষ ঠিকানা বুঝিয়ে দেওয়ার দিন যার কোনো দামই থাকবে না?"
+    ],
+    "lessonEn": "Do not let other people's schemes rule your heart: Allah knows them all. Guard yourself, keep your own plans clean, and work for the home that comes last.",
+    "lessonBn": "অন্যের ফন্দি যেন আপনার মনকে দখল করে না নেয়, আল্লাহ তার সবই জানেন। নিজেকে বাঁচান, নিজের পরিকল্পনা পরিষ্কার রাখুন, আর যে ঠিকানা সবার শেষে আসে তার জন্য কাজ করুন।"
   }
 };
 

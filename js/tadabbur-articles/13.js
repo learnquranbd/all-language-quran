@@ -4971,6 +4971,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "13:42": {
+    "sections": [
+      {
+        "h": {
+          "en": "Comfort Set After a Warning",
+          "bn": "হুঁশিয়ারির পরেই সান্ত্বনা"
+        },
+        "p": [
+          {
+            "en": "Wa-qad makara lladhina min qablihim: and those before them had schemed. The verse just before, 13:41, asked whether the deniers did not see the land being reduced from its edges. Now the speech turns to older peoples, and several commentators say whom it is meant to steady. At-Tabari has it tell the Prophet ﷺ that Allah will save him from Quraysh's scheming and make its harm fall on them, not on him. Ibn al-Jawzi calls it a comfort and a calming for him. Abu as-Su'ud and Tantawi call it comfort too.",
+            "bn": "ওয়া কাদ মাকারাল্লাযীনা মিন কাবলিহিম: আর তাদের আগে যারা ছিল, তারাও চক্রান্ত করেছিল। ঠিক আগের আয়াত ১৩:৪১ প্রশ্ন তুলেছিল, অস্বীকারকারীরা কি দেখে না যে চারপাশ থেকে জমিন কমিয়ে আনা হচ্ছে? এবার কথা ফিরল পুরোনো জাতিগুলোর দিকে। কার মনকে স্থির করতে এ কথা, কয়েকজন তাফসীরকার তা বলে দেন। তাবারীর ব্যাখ্যায় নবী ﷺ-কে জানানো হচ্ছে: কুরাইশের চক্রান্ত থেকে আল্লাহই আপনাকে বাঁচাবেন, আর তার ক্ষতি আপনার উপর নয়, তাদের উপরেই ফেলবেন। ইবনুল জাওযী বলেন, এতে তাঁর জন্য সান্ত্বনা ও প্রশান্তি আছে। আবুস সুঊদ ও তানতাবীও একে সান্ত্বনা বলেন।"
+          },
+          {
+            "en": "What were the people of Makkah scheming here? Ibn 'Ashur answers from the surah itself. They made a show of asking for signs, he says, while hiding a firm resolve to go on denying. The verse likens that conduct to a plot, and to the work of earlier deniers, which hints that the two endings are alike. He joins the shrinking land of 13:41 to it as well: that was part of Allah's answer to their scheming. On his reading, as this article hears it, a question can itself be a scheme, when the asker has already decided to refuse the answer. An honest question is another matter.",
+            "bn": "মক্কার লোকেরা এখানে কী চক্রান্ত করছিল? ইবন আশূর জবাব খোঁজেন সূরার ভেতরেই। তিনি বলেন, তারা বাইরে নিদর্শন চাওয়ার ভান করত, অথচ ভেতরে লুকিয়ে রাখত অস্বীকার করে যাওয়ার পাকা সিদ্ধান্ত। আয়াত তাদের এ আচরণকে তুলনা করেছে চক্রান্তের সঙ্গে, আর আগের অস্বীকারকারীদের কাজের সঙ্গে। ইঙ্গিতটা হলো, দুই দলের পরিণামও একই রকম। ১৩:৪১ আয়াতের কমে আসা জমিনকেও তিনি এর সঙ্গে জোড়েন: তাদের চক্রান্তের জবাবে আল্লাহ যা করেছেন, ওটা তারই অংশ। তাঁর ব্যাখ্যা থেকে এ লেখার নিজের উপলব্ধি হলো, প্রশ্নও চক্রান্ত হতে পারে, যদি জবাব না মানার সিদ্ধান্ত আগেই নেওয়া থাকে। সৎ মনে কেউ প্রশ্ন করলে সে আলাদা কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Older Hands, the Same Work",
+          "bn": "হাত পুরোনো, কাজ একই"
+        },
+        "p": [
+          {
+            "en": "Who were those before them? At-Tabari says: the nations that passed away before the idolaters of Quraysh, who schemed against Allah's prophets and messengers. What they wanted is told differently. Ibn Kathir says they meant to drive the messengers out of their lands, and he cites 8:30 and 27:50 beside this verse. Ibn al-Jawzi says they aimed to kill them. As-Sa'di widens the target: they schemed against their messengers and against the truth the messengers brought. Ar-Razi gives examples, among them Nimrud against Ibrahim (AS) and Pharaoh against Musa (AS). The verse itself names no people, describes no single plot, and licenses nothing against any living person or community.",
+            "bn": "তাদের আগের লোকেরা কারা? তাবারী বলেন, কুরাইশের মুশরিকদের আগে গত হয়ে যাওয়া সেসব জাতি, যারা আল্লাহর নবী-রাসূলদের বিরুদ্ধে চক্রান্ত করেছিল। তারা কী চেয়েছিল, তা নিয়ে বর্ণনা এক নয়। ইবন কাসীর বলেন, তারা রাসূলদের নিজ দেশ থেকে বের করে দিতে চেয়েছিল। এ আয়াতের পাশে তিনি আনেন ৮:৩০ ও ২৭:৫০। ইবনুল জাওযী বলেন, তাদের লক্ষ্য ছিল হত্যা। সা'দী নিশানাটা আরও বড় করে দেখেন: চক্রান্ত ছিল রাসূলদের বিরুদ্ধে, আবার তাঁদের আনা সত্যের বিরুদ্ধেও। রাযী উদাহরণ দেন, তার মধ্যে আছে ইবরাহীম (আঃ)-এর বিরুদ্ধে নমরূদ আর মূসা (আঃ)-এর বিরুদ্ধে ফেরাউন। আয়াত নিজে কোনো জাতির নাম নেয়নি, কোনো একটা চক্রান্তের বিবরণও দেয়নি। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুরই অনুমতি দেয় না।"
+          },
+          {
+            "en": "The word itself is makr. Al-Baghawi defines it as bringing something hateful to a person from where he does not notice. Tantawi gives that sense beside another, turning someone away from what he wants by means of a ruse. Ibn 'Atiyya's definition is wider: whatever sets upon a person and works against him, whether he comes to know of it or not. Al-Biqa'i stops at the small word min, from. The schemers meant here were only some of the people, in some of the time, he says, and that is why the verse says min qablihim, from before them.",
+            "bn": "মূল শব্দটি মাকর। বাগাভীর সংজ্ঞায় এর মানে কাউকে এমন দিক থেকে অপ্রিয় কিছুর মুখে ফেলা, যা সে টের পায় না। তানতাবী এই অর্থের পাশে আরেকটি দেন: কৌশল খাটিয়ে কাউকে তার চাওয়া থেকে সরিয়ে দেওয়া। ইবন আতিয়্যার সংজ্ঞা আরও ছড়ানো: যা কিছু মানুষের পেছনে লাগে আর তার ক্ষতির চেষ্টা করে, সে তা জানুক বা না জানুক। বিকাঈ থামেন ছোট্ট মিন শব্দে, যার অর্থ 'থেকে'। তিনি বলেন, এখানে যে চক্রান্তকারীদের কথা, তারা ছিল সব মানুষ নয়, কিছু মানুষ, আর তা-ও সব সময়ে নয়, কিছু সময়ে। সে জন্যই আয়াত বলেছে মিন কাবলিহিম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "All of It Belongs to Him",
+          "bn": "সবটুকুই তাঁর"
+        },
+        "p": [
+          {
+            "en": "Fa-lillahi l-makru jami'an: so all planning belongs to Allah. The Arabic word is still makr. The commentators explain this in several ways. Al-Baghawi puts first that the recompense of their scheming is with Allah, and adds, as a second view, that Allah is the creator of it all. Al-Qurtubi puts creation first, then adds under it was said: to Allah belongs the best of planning, meaning that He repays them by it. Ibn 'Atiyya takes it as the punishments He sent down on them, called makr as a penalty is called by the name of the offence. His example is 2:15.",
+            "bn": "ফালিল্লাহিল মাকরু জামীআ: অতএব সব কৌশল আল্লাহরই। আরবি শব্দটি এখানেও মাকর। তাফসীরকারেরা কথাটি একাধিকভাবে ব্যাখ্যা করেন। বাগাভী প্রথমে বলেন, তাদের চক্রান্তের প্রতিফল আল্লাহর কাছে। দ্বিতীয় মত হিসেবে যোগ করেন, এ সবকিছুর স্রষ্টা আল্লাহ। কুরতুবী সৃষ্টির অর্থটি আগে রাখেন, তারপর 'বলা হয়েছে' বলে আনেন: সর্বোত্তম কৌশল আল্লাহরই, মানে তা দিয়ে তিনি তাদের প্রতিফল দেন। ইবন আতিয়্যার মতে এখানে সেই শাস্তিগুলোর কথা, যা তিনি তাদের উপর নামিয়েছেন। অপরাধের নামেই শাস্তিকে ডাকা হয়েছে, যেমন ২:১৫ আয়াতে।"
+          },
+          {
+            "en": "Ar-Razi reports that al-Wahidi found the creation view the more apparent. Abu as-Su'ud offers a possible sense: the very plot they carried out against the prophets was Allah's plan against them, and they did not notice, since an evil plot closes only on its own people, in the words of 35:43. For Tantawi, it means that Allah knew what they hatched, undid it and rescued His messengers. We leave these readings side by side. In none of them, as we read them, does the word carry the deceit it has among people. How it is said of Allah at all is discussed at 3:54 and 8:30.",
+            "bn": "রাযী জানান, দুই মতের মধ্যে ওয়াহিদীর কাছে সৃষ্টির অর্থটিই বেশি স্পষ্ট। আবুস সুঊদ একটি সম্ভাব্য অর্থ দেন এভাবে: নবীদের বিরুদ্ধে তারা যে চক্রান্ত চালিয়েছিল, ঠিক সেটাই ছিল তাদের বিরুদ্ধে আল্লাহর কৌশল, অথচ তারা টেরও পায়নি। কারণ ৩৫:৪৩ আয়াতের ভাষায়, মন্দ চক্রান্ত ঘিরে ধরে কেবল চক্রান্তকারীদেরই। তানতাবীর মতে এখানে বোঝানো হয়েছে, তারা যা আঁটছিল আল্লাহ তা জানতেন, তা ভেস্তে দিয়েছেন আর তাঁর রাসূলদের উদ্ধার করেছেন। ব্যাখ্যাগুলো আমরা পাশাপাশি রেখে দিলাম। আমাদের পড়ায় এর কোনোটিতেই শব্দটি মানুষের ছলচাতুরির অর্থ বহন করে না। আল্লাহর বেলায় শব্দটি কীভাবে আসে, সে আলোচনা আছে ৩:৫৪ ও ৮:৩০ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Plot Counted as Nothing",
+          "bn": "যে চক্রান্ত হিসাবেই আসে না"
+        },
+        "p": [
+          {
+            "en": "The order of the words matters here. Lillahi, to Allah, is placed first, and Ibn 'Ashur says this restricts all planning to Him and no one else. But the verse has just said that others schemed. He resolves it this way: no one can push back what Allah plans, so the scheming of others is treated as if it were not there, and jami'an, all of it, confirms this. Az-Zamakhshari says much the same: Allah describes them as scheming, then makes their scheming as good as none beside His. For Abu as-Su'ud, that is the comfort: their plot has no weight and no effect.",
+            "bn": "এখানে শব্দের সাজানোটা খেয়াল করার মতো। 'আল্লাহরই' কথাটি আগে এসেছে। ইবন আশূর বলেন, এতে বোঝায় কৌশল কেবল তাঁরই, আর কারও নয়। কিন্তু আয়াত তো এইমাত্র বলল, অন্যরাও চক্রান্ত করেছে! তিনি এর মীমাংসা করেন এভাবে: আল্লাহর পরিকল্পনা কেউ ঠেকাতে পারে না, তাই অন্যের চক্রান্তকে ধরা হয়েছে যেন তা নেই। জামীআ, অর্থাৎ 'সবটুকু', এ কথাকেই পাকা করে। যামাখশারীর কথাও কাছাকাছি: আল্লাহ তাদের চক্রান্তকারী বলেছেন, তারপর নিজের কৌশলের পাশে তাদের চক্রান্তকে না থাকার মতোই করে দিয়েছেন। আবুস সুঊদের কাছে সান্ত্বনাটা এখানেই: তাদের চক্রান্তের না আছে ওজন, না আছে প্রভাব।"
+          },
+          {
+            "en": "What of the harm a plot does? At-Tabari says the causes of scheming are all in Allah's hand, and no schemer's plot harms anyone except those He wills it to harm. Those earlier peoples hurt only themselves by it, he goes on, for they angered their Lord until He destroyed them and saved His messengers. Al-Qurtubi and al-Baghawi put it briefly: it does no harm except by His leave. As-Sa'di says that no one can even scheme except by His leave and under His decree, and that those who plot against His religion get back disappointment and regret.",
+            "bn": "তাহলে চক্রান্তে যে ক্ষতি হয়, তার কী হবে? তাবারী বলেন, চক্রান্তের সব উপায়-উপকরণ আল্লাহর হাতে। তিনি যার ক্ষতি হতে দিতে চান, সে ছাড়া আর কারও ক্ষতি কোনো চক্রান্তকারী করতে পারে না। তিনি আরও বলেন, আগের সেই জাতিগুলো এতে নিজেদেরই ক্ষতি করেছে। তারা রবকে নারাজ করেছিল, শেষে তিনি তাদের ধ্বংস করলেন আর তাঁর রাসূলদের বাঁচালেন। কুরতুবী ও বাগাভী সংক্ষেপে বলেন, তাঁর অনুমতি ছাড়া এতে কোনো ক্ষতি হয় না। সা'দী বলেন, তাঁর অনুমতি ও ফয়সালার বাইরে কেউ চক্রান্ত করতেই পারে না। যারা তাঁর দ্বীনের বিরুদ্ধে চক্রান্ত করে, তাদের কপালে জোটে ব্যর্থতা আর আফসোস।"
+          },
+          {
+            "en": "At-Tabari's exception deserves care, and what follows is this article's own reading. He does not say that no one is ever hurt. If someone's scheme has cost you work, name or safety, the verse does not call your pain nothing, and the harm is no proof that Allah sided with the schemer or turned away from you. Ar-Razi draws out where the heart should stand: fear only Allah, and hope only in Him. That leaves every sound step open, from telling the truth to seeking help, safety and justice. The Prophet's ﷺ counsel to young Ibn 'Abbas (RA) on harm and benefit is in the reflection on 7:192.",
+            "bn": "তাবারীর কথার ভেতরের ওই ব্যতিক্রমটুকু যত্ন করে পড়া দরকার। এরপরের কথাগুলো এ লেখার নিজের। তাবারী বলেননি যে কেউ কখনো কষ্ট পায় না। কারও ফন্দিতে আপনি যদি কাজ, সম্মান বা নিরাপত্তা হারিয়ে থাকেন, আয়াত আপনার কষ্টকে তুচ্ছ বলে না। সে ক্ষতি এর প্রমাণও নয় যে আল্লাহ চক্রান্তকারীর পক্ষে ছিলেন বা আপনার দিক থেকে মুখ ফিরিয়ে নিয়েছেন। মন কোথায় দাঁড়াবে, রাযী তা দেখিয়ে দেন: ভয় শুধু আল্লাহকে, আশাও শুধু তাঁর কাছে। সত্য বলা থেকে শুরু করে সাহায্য, নিরাপত্তা ও সুবিচার চাওয়া পর্যন্ত প্রতিটি সঠিক পদক্ষেপের পথ এতে খোলাই থাকে। ক্ষতি আর উপকার নিয়ে কিশোর ইবন আব্বাস (রাঃ)-কে নবী ﷺ যে উপদেশ দিয়েছিলেন, তা আছে ৭:১৯২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why No Ruse Gets Past",
+          "bn": "কোনো ফন্দি ফাঁক গলে না কেন"
+        },
+        "p": [
+          {
+            "en": "Ya'lamu ma taksibu kullu nafs: He knows what every soul earns. Ibn 'Ashur and Tantawi read this as the reason for the words before it. Ibn 'Ashur explains with a picture from human life. A strong and severe man who does not know hidden things may punish harder than others, and still a weaker man can outdo him with a ruse. Allah knows what every soul earns, the open part and the inner part. So nothing that souls conceal of their scheming escapes Him, and no part of it is left without an answer.",
+            "bn": "ইয়া'লামু মা তাকসিবু কুল্লু নাফস: প্রতিটি প্রাণ কী কামাই করে, তিনি তা জানেন। ইবন আশূর ও তানতাবী একে পড়েন আগের কথার কারণ হিসেবে। ইবন আশূর মানুষের জীবন থেকে একটা ছবি এনে বুঝিয়ে দেন। শক্তিশালী ও কঠোর একজন মানুষ, কিন্তু গোপন খবর সে জানে না। সে হয়তো অন্যের চেয়ে কঠিন শাস্তি দিতে পারে, তবু দুর্বল কেউ কৌশলে তাকে ছাড়িয়ে যেতে পারে। আল্লাহ তো প্রতিটি প্রাণের কামাই জানেন, বাইরেরটাও, ভেতরেরটাও। তাই মনের ভেতরে লুকানো কোনো চক্রান্ত তাঁর অজানা থাকে না, কোনো অংশ জবাব ছাড়াও পড়ে থাকে না।"
+          },
+          {
+            "en": "How far does this knowledge reach? At-Tabari begins with the plotting of Quraysh against the Prophet ﷺ and widens to all the deeds of all creatures. Ibn Kathir names secrets and inner thoughts, and says each will be repaid for his work. As-Sa'di lists a soul's concerns, its intentions and its deeds, outward and inward. Ibn 'Atiyya hears an alert and a warning folded inside a plain statement. Al-Qurtubi and Ibn al-Jawzi add that the earning is of good and of evil. So, as this article hears it, the good that nobody noticed is known to Him too. In 13:33 the surah spoke of this earning before.",
+            "bn": "এ জানার সীমা কত দূর? তাবারী শুরু করেন নবী ﷺ-এর বিরুদ্ধে কুরাইশের চক্রান্ত দিয়ে, তারপর ছড়িয়ে দেন সব সৃষ্টির সব কাজে। ইবন কাসীর বলেন গোপন কথা আর মনের ভেতরের ভাবনার কথা, আর জানান, প্রত্যেকে নিজের কাজের প্রতিফল পাবে। সা'দীর তালিকায় আছে মনের ভাবনা, ইচ্ছা, আর প্রকাশ্য ও গোপন আমল। ইবন আতিয়্যা সাদামাটা একটা খবরের ভাঁজে শোনেন সতর্ক করার সুর। কুরতুবী ও ইবনুল জাওযী যোগ করেন, এ কামাই ভালোরও, মন্দেরও। তাই এ লেখার নিজের উপলব্ধি, যে ভালো কাজ কারও চোখে পড়েনি, তা-ও তাঁর জানা। এ কামাইয়ের কথা সূরাটি আগেও বলেছে, ১৩:৩৩ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Denier, or All",
+          "bn": "একজন কাফির, নাকি সবাই"
+        },
+        "p": [
+          {
+            "en": "Wa-sa-ya'lamu l-kuffar: and the disbelievers will know. Two readings are reported. Nafi', Ibn Kathir the reciter and Abu 'Amr read al-kafir, the disbeliever, in the singular. Ibn 'Atiyya names 'Asim, Ibn 'Amir, Hamza and al-Kisa'i for the plural, al-kuffar. At-Tabari prefers the plural, because the verses on either side speak of a group: what We promise them in 13:40, and those who disbelieve say in 13:43. For Ibn 'Ashur the two come to the same thing, since a singular with al- can name the whole kind.",
+            "bn": "ওয়া সাইয়া'লামুল কুফফার: আর কাফিররা শিগগিরই জানবে। এখানে দুটি কিরাআত বর্ণিত আছে। নাফি', কারী ইবন কাসীর ও আবু আমর পড়েছেন একবচনে, আল-কাফির। বহুবচনে আল-কুফফার যাঁরা পড়েছেন, ইবন আতিয়্যা তাঁদের নাম দেন: আসিম, ইবন আমির, হামযা ও কিসাঈ। তাবারী বহুবচনকে এগিয়ে রাখেন, কারণ দুই পাশের আয়াতে কথা চলছে একটা দলকে নিয়ে: ১৩:৪০ আয়াতে 'তাদের যে ওয়াদা দিই', আর ১৩:৪৩ আয়াতে 'যারা কুফরি করেছে তারা বলে'। ইবন আশূরের কাছে দুটির ফল একই, কারণ আলিফ-লাম যুক্ত একবচন দিয়ে গোটা শ্রেণিকেও বোঝানো যায়।"
+          },
+          {
+            "en": "On the singular reading, who is meant? Az-Zajjaj, in Ibn al-Jawzi, says it names the kind. Ibn al-Jawzi and ar-Razi also relay from Ibn 'Abbas (RA), without giving a chain, that it is Abu Jahl; al-Qurtubi has this only under it was said. 'Ata', as ar-Razi reports, pointed to two groups, the mockers and the muqtasimun (on that name, see the reflection on 15:90). Ar-Razi judges the first view, the kind, to be correct. Abu Hayyan would take the answer of 'Ata' as giving examples, because learning whose the final home is will come to all who disbelieve.",
+            "bn": "একবচনে পড়লে কাকে বোঝায়? ইবনুল জাওযীর বর্ণনায় যাজ্জাজ বলেন, এতে গোটা শ্রেণির কথা। ইবনুল জাওযী ও রাযী কোনো সনদ না দিয়ে ইবন আব্বাস (রাঃ) থেকে আরেকটি মত আনেন: লোকটি আবু জাহল। কুরতুবীতে এটি আছে শুধু 'বলা হয়েছে' বলে। রাযীর বর্ণনায় আতা' ইঙ্গিত করেন দুটি দলের দিকে: বিদ্রূপকারীরা আর মুকতাসিমরা (নামটি নিয়ে আলোচনা আছে ১৫:৯০ আয়াতে)। রাযী প্রথম মতটিকেই, অর্থাৎ গোটা শ্রেণির অর্থকে, সঠিক বলেন। আবু হাইয়ান আতা'র কথাকে নেন উদাহরণ হিসেবে, কারণ শেষ ঠিকানা কার, তা জানবে সব কাফিরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Ending Ar-Ra'd Keeps Naming",
+          "bn": "সূরা রা'দের বারবার বলা পরিণাম"
+        },
+        "p": [
+          {
+            "en": "Li-man 'uqba d-dar: for whom is the final outcome of the home. The word 'uqba, outcome, comes five times in this surah, and this is the last. In 13:22 the outcome of the home is promised to the people of understanding. In 13:24 the angels praise it at the gates. In 13:35 the word comes twice, once for those who were mindful of Allah and once for the disbelievers. Here it returns as something still to be found out. This article notices the change: what the surah had already told its listeners, those who refused it will learn by arriving.",
+            "bn": "লিমান উকবাদ দার: শেষ ঠিকানার শুভ পরিণাম কার। উকবা, অর্থাৎ পরিণাম, শব্দটি এ সূরায় এসেছে পাঁচবার, আর এটিই শেষবার। ১৩:২২ আয়াতে এ পরিণামের ওয়াদা বোধসম্পন্ন মানুষদের জন্য। ১৩:২৪ আয়াতে জান্নাতের দরজায় ফেরেশতারা এর প্রশংসা করেন। ১৩:৩৫ আয়াতে শব্দটি এসেছে দুবার, একবার মুত্তাকিদের বেলায়, একবার কাফিরদের বেলায়। এখানে তা ফিরে এল এমন কিছু হয়ে, যা জানা এখনো বাকি। বদলটা এ লেখার নিজের চোখে পড়েছে: সূরা যা শ্রোতাদের আগেই বলে দিয়েছে, যারা মানেনি তারা তা জানবে সেখানে পৌঁছে।"
+          },
+          {
+            "en": "Which home, and when will they know? At-Tabari says: when they come before their Lord on the Day of Resurrection, they will know whose is the outcome of the Hereafter, as they enter the Fire and the believers enter the Garden. Al-Baghawi reads it the same way, and Ibn al-Jawzi says the Garden. Al-Qurtubi allows two senses: the outcome of the home of this world, in reward and punishment, or reward and punishment in the home of the Hereafter. Ibn Kathir holds both together. The good end, he says, belongs to the followers of the messengers in this world and the next.",
+            "bn": "কোন ঠিকানা, আর কখন তারা জানবে? তাবারী বলেন, কিয়ামতের দিন রবের সামনে হাজির হয়ে তারা জানবে আখিরাতের পরিণাম কার, যখন তারা ঢুকবে আগুনে আর মুমিনরা জান্নাতে। বাগাভীও এভাবেই পড়েন, আর ইবনুল জাওযী বলেন, এর মানে জান্নাত। কুরতুবী দুটি অর্থের জায়গা রাখেন: দুনিয়ার ঘরের পরিণাম, পুরস্কারে ও শাস্তিতে, অথবা আখিরাতের ঘরের পুরস্কার ও শাস্তি। ইবন কাসীর দুটিকে একসঙ্গে ধরেন। তিনি বলেন, ভালো পরিণাম রাসূলদের অনুসারীদেরই, দুনিয়াতেও, আখিরাতেও।"
+          },
+          {
+            "en": "Al-Qurtubi calls the closing words a threat and a warning. Tantawi hears two voices in them: they caution the deniers against going on in their denial, and they give the believers good news that the outcome is theirs. This article would add one thing from where the words stand. They were recited to people who were still alive and could still change their minds. A warning given before the ending leaves a door open, and whoever hears it in time does not have to be the one it describes.",
+            "bn": "শেষের কথাটিকে কুরতুবী বলেন হুমকি ও হুঁশিয়ারি। তানতাবী এতে শোনেন দুটি সুর: অস্বীকারকারীদের সাবধান করা হচ্ছে তারা যেন কুফরিতে আর না এগোয়, আর মুমিনদের সুখবর দেওয়া হচ্ছে যে পরিণাম তাদেরই। কথাটা কোথায় দাঁড়িয়ে আছে, তা দেখে এ লেখা নিজের পক্ষ থেকে একটা কথা যোগ করতে চায়। এ আয়াত তিলাওয়াত করা হয়েছিল জীবিত মানুষের সামনে, যারা তখনো মত বদলাতে পারত। শেষ আসার আগে যে হুঁশিয়ারি আসে, তা একটা দরজা খোলা রেখে যায়। সময় থাকতে যে শোনে, তাকে ওই বর্ণনার মানুষ হতেই হবে এমন নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "My Plans Are in the Count",
+          "bn": "আমার পরিকল্পনাও হিসাবে আছে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse, and none reports an occasion for its coming down. Its limits need saying plainly. It speaks of people who schemed against Allah's messengers and of those in Makkah who did the same. Nobody today may be branded a schemer with it, and it does not ask us to suspect a plot behind every closed door. Knowing what each soul earns is said of Allah; it was never handed to us.",
+            "bn": "এখানে পড়া কোনো তাফসীরই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জোড়েনি, নাযিলের কোনো উপলক্ষও জানায়নি। আয়াতটির সীমা সোজাসুজি বলে রাখা দরকার। এতে তাদের কথা, যারা আল্লাহর রাসূলদের বিরুদ্ধে চক্রান্ত করেছিল, আর মক্কার সেই লোকদের কথা, যারা একই কাজ করেছে। এটি দেখিয়ে আজ কাউকে চক্রান্তকারী বলে দাগানো যাবে না। প্রতিটি বন্ধ দরজার পেছনে ষড়যন্ত্র সন্দেহ করতেও এ আয়াত বলে না। কে কী কামাই করছে, সে জ্ঞান আল্লাহর, আমাদের হাতে তা কখনো দেওয়া হয়নি।"
+          },
+          {
+            "en": "The last thought is this article's own. The verse says every soul, so the reader is inside it too. I may never plot against a prophet, yet I can arrange for a colleague to be left out, pass on half a story, or ask a question whose answer I have already decided to reject. Each of these is earned, and each is known. I mean what I choose to do, not a thought that crosses my mind unasked. Would I bring this plan to Allah in du'a tonight? If not, I can drop it now. If it is already done, I can repent and mend what I can.",
+            "bn": "শেষ ভাবনাটা এ লেখার নিজের। আয়াত বলেছে প্রতিটি প্রাণ, কাজেই পাঠকও এর ভেতরে। কোনো নবীর বিরুদ্ধে চক্রান্ত আমি হয়তো কখনো করব না। কিন্তু একজন সহকর্মীকে বাদ ফেলার ব্যবস্থা আমি করতে পারি, অর্ধেক কথা ছড়াতে পারি, এমন প্রশ্নও করতে পারি যার জবাব না মানার সিদ্ধান্ত আগেই নিয়ে রেখেছি। এর প্রতিটিই আমার কামাই, প্রতিটিই তাঁর জানা। বলছি সেই কাজের কথা, যা আমি নিজে বেছে নিই, না চাইতেই মনে এসে পড়া ভাবনার কথা নয়। আজ রাতে দোয়ায় এ পরিকল্পনা কি আল্লাহর সামনে তুলতে পারব? না পারলে এখনই তা বাদ দিতে পারি। আর কাজটা হয়ে গিয়ে থাকলে তওবা করতে পারি, যতটা পারি শুধরেও নিতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "13:43": {
     "sections": [
       {
