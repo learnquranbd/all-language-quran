@@ -1971,6 +1971,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "48:21": {
+    "sections": [
+      {
+        "h": {
+          "en": "Another, but Another What?",
+          "bn": "অন্য একটি, কিন্তু কী?"
+        },
+        "p": [
+          {
+            "en": "Wa-ukhra lam taqdiru 'alayha qad ahata llahu biha: and another, which you were not able to reach, Allah has already encompassed. The verse has fourteen Arabic words, and it opens with an adjective that stands alone. Another what? The text does not say. At-Tabari supplies a town, whose opening Allah promised them. Ibn Kathir supplies a further spoil and a further, particular conquest, and as-Sa'di a further spoil. Ibn 'Ashur points back to the word spoils in 48:20 and reads it as another kind of spoils, one that is hard to reach.",
+            "bn": "ওয়া উখরা লাম তাকদিরূ 'আলাইহা কাদ আহাতাল্লাহু বিহা: আর অন্য একটি, যার নাগাল তোমরা পাওনি, আল্লাহ তা আগেই ঘিরে রেখেছেন। আয়াতটিতে আরবি শব্দ চৌদ্দটি, আর শুরুতেই একা দাঁড়িয়ে আছে বিশেষণ 'অন্য'। অন্য কী? আয়াত তা বলে না। তাবারী বসান একটি শহর, যার বিজয়ের ওয়াদা আল্লাহ তাঁদের দিয়েছিলেন। ইবন কাসীর বসান আরেক গনীমত আর নির্দিষ্ট আরেক বিজয়, সা'দী বসান আরেক গনীমত। ইবন আশূর ফিরে তাকান ৪৮:২০ আয়াতের 'গনীমত' শব্দের দিকে। তাঁর পাঠে এ হলো আরেক ধরনের গনীমত, যা পাওয়া কঠিন।"
+          },
+          {
+            "en": "They also ask what the word is joined to. Al-Qurtubi and Tantawi join it to the word this in 48:20: He hastened this for you, and others besides. Ar-Razi calls that weak, because the other was not hastened. He offers a different link, to the many spoils of the promise: Allah promised you those, and He promised you another. Ibn 'Ashur hears a fresh sentence, about gains outside that promise: others there are, beyond your reach, and Allah has encompassed them. The reflection on 48:20 covers what came early.",
+            "bn": "শব্দটি কার সঙ্গে জুড়ছে, সে প্রশ্নও তাঁরা তোলেন। কুরতুবী ও তানতাবী একে জোড়েন ৪৮:২০ আয়াতের 'এটি' শব্দের সঙ্গে: এটি তিনি তোমাদের আগেভাগে দিলেন, সঙ্গে অন্যগুলোও। রাযী একে দুর্বল বলেন, কারণ অন্যটি তো আগেভাগে দেওয়া হয়নি। তিনি আরেকটি সংযোগ দেখান, ওয়াদার সেই বহু গনীমতের সঙ্গে: আল্লাহ তোমাদের সেগুলোর ওয়াদা দিয়েছেন, আর ওয়াদা দিয়েছেন অন্য একটিরও। ইবন আশূর এখানে নতুন বাক্য শোনেন, সেই ওয়াদার বাইরের গনীমত নিয়ে: আরও আছে, তোমাদের নাগালের বাইরে, আর আল্লাহ সেগুলো ঘিরে রেখেছেন। কী আগে এল, তা আছে ৪৮:২০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Answers and Their Holders",
+          "bn": "পাঁচটি জবাব, কোনটি কার"
+        },
+        "p": [
+          {
+            "en": "Khaybar is the first answer. At-Tabari brings it from Ibn 'Abbas (RA), ad-Dahhak, Ibn Zayd and Ibn Ishaq. Ibn Kathir notes that it goes with the view, also reported from Ibn 'Abbas, that the thing hastened in 48:20 was the truce of al-Hudaybiya. Makkah is the second. At-Tabari has it from Qatada, who says: we used to be told that it is Makkah. Al-Qurtubi names al-Hasan al-Basri beside him for this view.",
+            "bn": "প্রথম জবাব খায়বার। তাবারী এটি আনেন ইবন আব্বাস (রাঃ), দাহহাক, ইবন যায়দ ও ইবন ইসহাক থেকে। ইবন কাসীর জানান, এ মত মিলে যায় ইবন আব্বাস থেকেই আসা আরেক মতের সঙ্গে: ৪৮:২০ আয়াতে যা আগেভাগে দেওয়া হয়েছিল, তা হুদায়বিয়ার সন্ধি। দ্বিতীয় জবাব মক্কা। তাবারী এটি পান কাতাদা থেকে, যিনি বলেন: আমাদের বলা হতো, এটি মক্কা। এ মতে কুরতুবী তাঁর পাশে হাসান বসরীর নামও রাখেন।"
+          },
+          {
+            "en": "The third answer is the lands of Persia and Rome. At-Tabari has this from Ibn 'Abbas (RA) as well, and from Ibn Abi Layla and al-Hasan, so the same name can stand under more than one answer. The fourth is Hunayn, which al-Qurtubi and al-Baghawi give from 'Ikrima. Abu as-Su'ud explains the verse by it, the spoils of Hawazin in that campaign, and al-Alusi does the same.",
+            "bn": "তৃতীয় জবাব পারস্য ও রোমের ভূমি। তাবারী এটিও আনেন ইবন আব্বাস (রাঃ) থেকে, সঙ্গে ইবন আবী লায়লা ও হাসান থেকে। তাই একই নাম একাধিক জবাবের নিচে দেখা যায়। চতুর্থ জবাব হুনায়ন। কুরতুবী ও বাগাভী এটি দেন ইকরিমার কথা হিসেবে। আবুস সুঊদ আয়াতটি এ দিয়েই ব্যাখ্যা করেন: সেই অভিযানে পাওয়া হাওয়াযিনের গনীমত। আলূসীও তা-ই করেন।"
+          },
+          {
+            "en": "The fifth answer gives no place. In at-Tabari, Mujahid says: what they have opened up to today. In al-Qurtubi and Ibn Kathir his view reaches further, to all that will come until the Day of Resurrection. Ma'arif al-Qur'an holds the two ends together. Makkah was the first of these victories to be achieved, so some scholars refer the verse to it, but the wording is general and covers every later victory. As-Sa'di and al-Muyassar leave the gain unnamed, as the verse does.",
+            "bn": "পঞ্চম জবাবে কোনো জায়গার নাম নেই। তাবারীতে মুজাহিদ বলেন: আজ পর্যন্ত তাঁরা যা জয় করেছেন। কুরতুবী ও ইবন কাসীরে তাঁর মত আরও দূরে যায়, কিয়ামত পর্যন্ত যা কিছু আসবে সব পর্যন্ত। মাআরিফুল কুরআন দুই প্রান্তকে একসঙ্গে ধরে। এসব বিজয়ের মধ্যে সবার আগে এসেছিল মক্কা, তাই কোনো কোনো আলেম আয়াতটিকে মক্কার কথা বলেন। তবে শব্দগুলো ব্যাপক, পরের সব বিজয়ই এর ভেতরে পড়ে। সা'দী ও মুয়াসসার প্রাপ্তিটির নাম নেন না, যেমন আয়াতও নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nobody's Land Is Promised Here",
+          "bn": "এখানে কারও জমির প্রতিশ্রুতি নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what its text describes: words to the people of al-Hudaybiya about gains they had not reached. Khaybar, Makkah, Hunayn, Persia and Rome appear on this page because early commentators named them, and the verse itself names none. It licenses nothing against any living person or community, and it gives no one today a claim on anybody's country, home or belongings. 60:8 speaks of kindness and justice towards those who have not fought you or driven you out.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তা-ই বলে যা তার শব্দে আছে: হুদায়বিয়ার মানুষদের উদ্দেশে কিছু কথা, এমন প্রাপ্তি নিয়ে যা তাঁরা তখনো পাননি। খায়বার, মক্কা, হুনায়ন, পারস্য ও রোমের নাম এ পাতায় এসেছে আগের যুগের তাফসীরকারেরা বলেছেন বলে। আয়াত নিজে কারও নাম নেয়নি। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুরই অনুমতি দেয় না, আর আজকের কাউকে অন্যের দেশ, ঘর বা সম্পদের উপর কোনো দাবিও দেয় না। যারা আপনার সঙ্গে লড়েনি, ঘর থেকে তাড়ায়নি, ৬০:৮ আয়াত তাদের প্রতি সদাচার ও ইনসাফের কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Must They Have Tried First?",
+          "bn": "আগে কি চেষ্টা করতেই হবে?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari prefers Makkah, and he argues from a single verb. Those addressed are the people who pledged under the tree. You do not say of people that they were unable to take a town, he reasons, unless they had sought it and it had resisted them. Before this verse came down, he adds, the Messenger of Allah ﷺ had not made for Khaybar to fight it, nor sent an army or a raiding party there. Makkah was the town that had been sought and had proved out of reach.",
+            "bn": "তাবারী মক্কাকেই বেছে নেন, আর তাঁর যুক্তি দাঁড়িয়ে আছে একটি ক্রিয়ার উপর। কথাটা বলা হচ্ছে তাঁদের, যাঁরা গাছের নিচে বায়'আত করেছিলেন। তাবারী বলেন, কোনো শহর তারা নিতে পারেনি, এ কথা তাদের বেলাতেই খাটে যারা শহরটা চেয়েছিল, কিন্তু শহর ধরা দেয়নি। তিনি আরও বলেন, এ আয়াত নাযিলের আগে রাসূলুল্লাহ ﷺ যুদ্ধের জন্য খায়বারের দিকে যাননি, সেখানে কোনো বাহিনী বা ছোট দলও পাঠাননি। যে শহর চাওয়া হয়েছিল অথচ নাগালে আসেনি, তা মক্কা।"
+          },
+          {
+            "en": "Others stand with him. Ibn 'Atiyya says this is the view with which the meaning runs consistently. Tantawi finds it the weightiest of the views he lists and adds the history: Makkah was opened two years after the truce, with hardly any fighting, after it had long held out against the Muslims. Al-Alusi passes on the same reasoning as an objection to Persia and Rome: the words suggest an earlier attempt that fell short, and no attempt on those lands had been made.",
+            "bn": "অন্যরাও তাঁর সঙ্গে আছেন। ইবন আতিয়্যা বলেন, এ মতেই আয়াতের অর্থ সুসংগত থাকে। তানতাবী যে কটি মত আনেন, তার মধ্যে একেই সবচেয়ে ভারী মনে করেন, আর ইতিহাসটাও জুড়ে দেন। সন্ধির দুই বছর পরে মক্কা বিজিত হয়, উল্লেখ করার মতো লড়াই প্রায় ছাড়াই, অথচ দীর্ঘদিন তা মুসলমানদের নাগালের বাইরে ছিল। পারস্য ও রোমের মতের বিরুদ্ধে আপত্তি হিসেবে আলূসী একই যুক্তি তুলে ধরেন: শব্দগুলো আগের কোনো ব্যর্থ চেষ্টার ইঙ্গিত দেয়, অথচ ওই দেশগুলোর জন্য তখনো কোনো চেষ্টা হয়নি।"
+          },
+          {
+            "en": "Ibn 'Ashur does not accept the inference. For him the clause describes the spoils: they are of a kind beyond your ability, so your hopes never fastened on them. It does not require that anyone tried and failed. Al-Baghawi, explaining Persia and Rome, says the Arabs had no power to fight them and were subject to them, until they gained that power through Islam. And Ibn Zayd says of Khaybar that they used neither to mention it nor to hope for it, until Allah told them of it.",
+            "bn": "ইবন আশূর এ সিদ্ধান্ত মানেন না। তাঁর কাছে বাক্যাংশটি গনীমতের বর্ণনা: এগুলো এমন, যা তোমাদের সাধ্যের বাইরে, তাই তোমাদের আশাও কখনো সেদিকে যায়নি। কেউ চেষ্টা করে ব্যর্থ হয়েছিল, এমন কথা এতে থাকতেই হবে তা নয়। পারস্য ও রোমের ব্যাখ্যায় বাগাভী বলেন, তাদের সঙ্গে লড়ার ক্ষমতা আরবদের ছিল না, বরং আরবরা ছিল তাদের অধীন, শেষে ইসলামের মাধ্যমে সেই ক্ষমতা পায়। আর খায়বার নিয়ে ইবন যায়দ বলেন, আল্লাহ না জানানো পর্যন্ত তাঁরা এর কথা মুখেও আনতেন না, আশাও করতেন না।"
+          },
+          {
+            "en": "Set side by side, and this is our own observation, the readings describe different ways of being unable. There is the door that was tried and stayed shut. There is the thing too strong for you. And there is the thing you never thought to want. We leave the question open. What the readings share is this: the people were unable, and Allah was not.",
+            "bn": "মতগুলো পাশাপাশি রাখলে না-পারারও কয়েকটা রকম চোখে পড়ে। এটি আমাদের নিজেদের পর্যবেক্ষণ। এক হলো সেই দরজা, যা ঠেলে দেখা হয়েছে, খোলেনি। আরেক হলো এমন কিছু, যা আপনার শক্তির চেয়ে বড়। আবার এমন কিছুও আছে, যা চাওয়ার কথা মনেই আসেনি। প্রশ্নটা আমরা খোলাই রাখি। সব মতে যা মেলে তা হলো: মানুষ পারেনি, আর আল্লাহর ক্ষমতার বাইরে তা ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hemmed In on Every Side",
+          "bn": "চারদিক থেকে ঘিরে রাখা"
+        },
+        "p": [
+          {
+            "en": "Qad ahata llahu biha: Allah has already encompassed it. Al-Qurtubi explains: He has prepared it for you. It is like a thing surrounded on all its sides, confined, so that it cannot slip away. Though you cannot reach it now, it is held for you and will not escape you. He adds two more glosses, each under 'it is said'. Allah knew that it would be yours, as 65:12 says that He has encompassed all things in knowledge. Or He preserved it for you, so that the opening of it would be yours.",
+            "bn": "কাদ আহাতাল্লাহু বিহা: আল্লাহ তা আগেই ঘিরে রেখেছেন। কুরতুবীর ব্যাখ্যা: তিনি তা তোমাদের জন্য তৈরি করে রেখেছেন। চারপাশ থেকে ঘেরা জিনিসের মতো তা আটকানো, ফসকে যাওয়ার উপায় নেই। এখন তোমরা নাগাল না পেলেও তা তোমাদের জন্যই ধরে রাখা, হাতছাড়া হবে না। 'বলা হয়' বলে তিনি আরও দুটি অর্থ যোগ করেন। আল্লাহ জানতেন যে তা তোমাদের হবে, যেমন ৬৫:১২ আয়াতে আছে, তিনি জ্ঞান দিয়ে সব কিছু ঘিরে রেখেছেন। অথবা তিনি তা তোমাদের জন্য হেফাজত করে রেখেছেন, যাতে এর বিজয় তোমাদেরই হাতে আসে।"
+          },
+          {
+            "en": "Ar-Razi passes on a picture from al-Farra': Allah preserves it for the believers, and no ruin comes to it until they take it, as guards surround treasuries. Al-Baghawi has the same idea: as if He kept it for you and held it back from others. Ibn 'Ashur traces the verb to making something a guard, then to enclosing a thing and leaving it no way out, and compares 12:66, where Ya'qub (AS) says 'unless you are surrounded'. Al-Alusi calls it a figure for complete mastery. As-Sa'di says it is under His management and in His dominion.",
+            "bn": "রাযী ফাররার কাছ থেকে একটি ছবি এনে দেন: আল্লাহ তা মু'মিনদের জন্য হেফাজত করেন, তারা না নেওয়া পর্যন্ত তার কোনো ক্ষতি হয় না, যেমন পাহারাদারেরা ধনভাণ্ডার ঘিরে রাখে। বাগাভীর কথাও কাছাকাছি: যেন তিনি তা তোমাদের জন্য রেখে দিয়েছেন, আর অন্যদের কাছ থেকে আটকে রেখেছেন। ইবন আশূর দেখান, ক্রিয়াটির গোড়ায় আছে কোনো কিছুকে পাহারাদার বানানো। সেখান থেকে অর্থ দাঁড়ায় এমনভাবে ঘিরে ফেলা, যাতে বেরোনোর পথ না থাকে। তিনি ১২:৬৬ আয়াতের সঙ্গে মিলিয়ে দেখেন, যেখানে ইয়া'কূব (আঃ) বলেন, 'যদি না তোমরা ঘেরাও হয়ে পড়ো'। আলূসী একে বলেন পূর্ণ কর্তৃত্বের রূপক। সা'দী বলেন, তা আল্লাহর ব্যবস্থাপনায় ও তাঁর মালিকানায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hard for Them, Easy for Him",
+          "bn": "তাঁদের কাছে কঠিন, তাঁর কাছে সহজ"
+        },
+        "p": [
+          {
+            "en": "Abu as-Su'ud sees the gain described from two sides: how hard it was to obtain, looking at their power, and how easily it arrives, looking at Allah's. The closing words stay on that second side: wa kana llahu 'ala kulli shay'in qadira, and Allah has power over all things. For as-Sa'di they seal the promise: what He promised must come about, because His power is perfect. As we hear it, the ending also answers the beginning. The verse starts with lam taqdiru, you were not able, and finishes with qadira, able.",
+            "bn": "আবুস সুঊদ দেখেন, প্রাপ্তিটির বর্ণনা এসেছে দুই দিক থেকে: তাঁদের ক্ষমতার দিকে তাকালে তা পাওয়া কত কঠিন, আর আল্লাহর ক্ষমতার দিকে তাকালে তা কত সহজে এসে যায়। শেষের কথাগুলো থাকে ওই দ্বিতীয় দিকেই: ওয়া কানাল্লাহু 'আলা কুল্লি শাইইন কাদীরা, আর আল্লাহ সব কিছুর উপর ক্ষমতাবান। সা'দীর কাছে এ কথা ওয়াদার উপর সিলমোহর: তিনি যা ওয়াদা করেছেন তা ঘটবেই, কারণ তাঁর ক্ষমতা পূর্ণ। আমাদের কানে শেষটা শুরুর জবাবও দেয়। আয়াত শুরু হয় 'লাম তাকদিরূ' দিয়ে, তোমরা সক্ষম হওনি। শেষ হয় 'কাদীর' দিয়ে, তিনি সক্ষম।"
+          },
+          {
+            "en": "Ibn 'Ashur raises a fair question. The believers already knew that Allah has power over what they cannot do, so what would be gained by telling them? He answers that the sentence says more than that. Allah encompassed it for your sake; He had power over it and made it yours. The general truth at the end, he says, was something already settled in their minds. What was new, as we read him, was that this truth had been turned towards them.",
+            "bn": "ইবন আশূর একটা ন্যায্য প্রশ্ন তোলেন। মু'মিনরা যা পারে না, তার উপরও আল্লাহর ক্ষমতা আছে, এ কথা তো তাঁরা আগে থেকেই জানতেন। তাহলে তা শুনিয়ে লাভ কী? তাঁর জবাব, বাক্যটি এর চেয়ে বেশি কিছু বলছে। আল্লাহ তা ঘিরে রেখেছেন তোমাদের জন্য। এর উপর তাঁর ক্ষমতা ছিল, আর তিনি তা তোমাদের করে দিয়েছেন। শেষের সাধারণ সত্যটি, তিনি বলেন, তাঁদের মনে আগে থেকেই গাঁথা ছিল। তাঁর কথা থেকে আমরা বুঝি, নতুন ছিল এটুকু: সেই জানা সত্য এবার তাঁদের দিকে ফিরেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept for Those Coming After",
+          "bn": "যারা পরে আসবে, তাদের জন্য রাখা"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi draws something tender out of the grammar. If the word another is joined to the promise, he says, it is as though Allah were telling them: He has promised you spoils that you will take, and spoils that you yourselves will not take and have no power over; those who take them will be the believers who come after you. On that reading the people of al-Hudaybiya were given good news about gains that others would hold.",
+            "bn": "ব্যাকরণের ভেতর থেকে রাযী একটা কোমল কথা বের করে আনেন। 'অন্য' শব্দটিকে ওয়াদার সঙ্গে জুড়লে, তিনি বলেন, আল্লাহ যেন তাঁদের বলছেন: তিনি তোমাদের এমন গনীমতের ওয়াদা দিয়েছেন যা তোমরা নেবে, আবার এমন গনীমতেরও যা তোমরা নিজেরা নেবে না, যার উপর তোমাদের ক্ষমতাও নেই। তা নেবে তোমাদের পরে আসা মু'মিনরা। এ পাঠে হুদায়বিয়ার মানুষগুলো এমন প্রাপ্তির সুসংবাদ পেয়েছিলেন, যা থাকবে অন্যদের হাতে।"
+          },
+          {
+            "en": "Ibn 'Ashur arrives near the same place by another road. In 48:20 the promised spoils are those 'you will take'; here no such words address them, and he hears in this a hint that not all of them would obtain it. He counts three kinds of gain in the passage: the near one, Khaybar; many that were hoped for with no time set, Hunayn among them; and great ones that had never crossed their minds, perhaps in the lands of Rome, of Persia and of the Berbers.",
+            "bn": "ইবন আশূর অন্য পথে প্রায় একই জায়গায় পৌঁছান। ৪৮:২০ আয়াতে ওয়াদার গনীমত হলো 'যা তোমরা লাভ করবে'। এখানে তাঁদের সম্বোধন করে এমন কোনো কথা নেই। এতে তিনি ইঙ্গিত শোনেন যে তাঁদের প্রত্যেকেই তা পাবেন, এমন নয়। এ অংশে তিনি তিনটি ধরনের প্রাপ্তি গোনেন। কাছেরটি খায়বার। তারপর বহু প্রাপ্তি, যার আশা ছিল কিন্তু সময় বলা হয়নি, হুনায়ন তার মধ্যে। আর বিরাট কিছু প্রাপ্তি, যা কখনো তাঁদের মনেই আসেনি, হয়তো রোম, পারস্য ও বারবারদের দেশে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Treasure Keys and a Fear",
+          "bn": "ভাণ্ডারের চাবি, সঙ্গে একটি আশঙ্কা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a graded hadith to this verse. The narration below is general and is not tied to it. It stands in Sahih al-Bukhari (1344), and it sets treasure and a worry about treasure side by side. Placing it here is our own choice: the verse speaks of gains kept for people, the narration of what gains can do once they arrive.",
+            "bn": "এখানে পড়া কোনো তাফসীরই এ আয়াতের সঙ্গে মানসহ কোনো হাদীস জোড়েনি। নিচের বর্ণনাটি সাধারণ, এ আয়াতের সঙ্গে বাঁধা নয়। এটি আছে সহীহ বুখারীতে (১৩৪৪)। ধনভাণ্ডার আর ধনভাণ্ডার নিয়ে আশঙ্কা সেখানে পাশাপাশি এসেছে। একে এখানে আনা আমাদের নিজেদের সিদ্ধান্ত: আয়াত বলে মানুষের জন্য রাখা প্রাপ্তির কথা, আর বর্ণনাটি বলে, হাতে আসার পর প্রাপ্তি কী ঘটাতে পারে।"
+          },
+          {
+            "en": "'Uqba ibn 'Amir (RA) narrates: \"One day the Prophet (ﷺ) went out and offered the funeral prayers of the martyrs of Uhud and then went up the pulpit and said, 'I will pave the way for you as your predecessor and will be a witness on you. By Allah! I see my Fount (Kauthar) just now and I have been given the keys of all the treasures of the earth (or the keys of the earth). By Allah! I am not afraid that you will worship others along with Allah after my death, but I am afraid that you will fight with one another for the worldly things.'\"",
+            "bn": "উকবা ইবন আমির (রাঃ) একটি দিনের কথা বর্ণনা করেন: \"নবী ﷺ একদিন বের হয়ে উহুদের শহীদদের জন্য জানাযার নামাযের মতো নামায আদায় করলেন। তারপর মিম্বরে গিয়ে বললেন, 'আমি তোমাদের আগে গিয়ে তোমাদের জন্য প্রস্তুত থাকব, আর আমি তোমাদের উপর সাক্ষী। আল্লাহর কসম, এ মুহূর্তে আমি আমার হাউজ দেখতে পাচ্ছি। আর আমাকে পৃথিবীর ভাণ্ডারগুলোর চাবি দেওয়া হয়েছে, অথবা পৃথিবীর চাবি। আল্লাহর কসম, আমার পরে তোমরা শিরক করবে, তোমাদের নিয়ে আমার সে ভয় নেই। আমার ভয়, তোমরা এ নিয়ে একে অন্যের সঙ্গে পাল্লা দেবে।'\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The last verb in the Arabic is tanafasu, to compete; the published English says fight. Another of al-Bukhari's narrations of that day (4042) also speaks of competing, there for this world. What follows is our own observation. The verse says the gain is encompassed, held for those it is meant for. The hadith voices a fear about what people may then do to each other over what they receive. The reflection on 72:17 quotes a similar warning. A gift can be safe on its way to us and unsafe in our hands.",
+            "bn": "আরবিতে শেষ ক্রিয়াটি তানাফাসূ, মানে পাল্লা দেওয়া। প্রকাশিত ইংরেজি অনুবাদে সেখানে আছে লড়াই করা। সেদিনের কথা নিয়ে বুখারীর আরেকটি বর্ণনাও (৪০৪২) পাল্লা দেওয়ার কথাই বলে, সেখানে দুনিয়া নিয়ে। এরপরের কথাটুকু আমাদের নিজেদের পর্যবেক্ষণ। আয়াত বলে, প্রাপ্তিটি ঘিরে রাখা, যাদের জন্য তা, তাদের জন্যই ধরে রাখা। হাদীসের আশঙ্কা এর পরের ধাপ নিয়ে: পাওয়া জিনিস নিয়ে মানুষ একে অন্যের সঙ্গে কী করে বসে। কাছাকাছি এক সতর্কবাণী আছে ৭২:১৭ আয়াতের আলোচনায়। উপহার আসার পথে নিরাপদ থাকে, আমাদের হাতে এসে বিপদে পড়তে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where My Reach Runs Out",
+          "bn": "আমার নাগাল যেখানে ফুরায়"
+        },
+        "p": [
+          {
+            "en": "These words were spoken to them, and we should not turn them into a guarantee of whatever we happen to want. If something you longed for never came, this verse is no proof that you trusted too little. What it does give every reader is its last line. My inability is real, and it is mine; it sets no limit on Him. So I can do today's part, ask for what looks impossible if it is good, and leave its time and its owner to Allah.",
+            "bn": "কথাগুলো বলা হয়েছিল তাঁদের। আমরা যা চাই তা-ই পাব, একে এমন নিশ্চয়তা বানিয়ে ফেলা ঠিক নয়। আপনার বহুদিনের চাওয়া কোনো জিনিস যদি কখনো না আসে, এ আয়াত তাতে প্রমাণ করে না যে আপনার ভরসা কম ছিল। তবে আয়াতের শেষ কথাটা সব পাঠকের জন্য। আমার না-পারাটা সত্যি, আর তা আমারই। তাতে তাঁর ক্ষমতার কোনো সীমা টানা হয় না। তাই আজকের কাজটুকু আমি করতে পারি, কল্যাণকর হলে অসম্ভব মনে হওয়া জিনিসটাও চাইতে পারি। কখন আসবে আর কার হাতে যাবে, সে ভার আল্লাহর উপর ছেড়ে দিতে পারি।"
+          },
+          {
+            "en": "A supplication in the spirit of the verse, and not a narrated one: O Allah, You have encompassed what I cannot reach. Give me what is good for me in the time You choose, keep for others what is meant for them, and do not let what You give us set us against each other. Then a question to carry through the week: what have I been calling impossible, when all I really know is that I am not able?",
+            "bn": "আয়াতের ভাব থেকে একটি দোয়া, এটি কোনো বর্ণিত দোয়া নয়: হে আল্লাহ, আমি যার নাগাল পাই না, আপনি তা ঘিরে রেখেছেন। যা আমার জন্য ভালো, আপনার পছন্দের সময়ে তা আমাকে দিন। যা অন্যদের জন্য, তাদের জন্য তা হেফাজতে রাখুন। আর আপনার দেওয়া জিনিস নিয়ে আমাদের একে অন্যের বিরুদ্ধে দাঁড়াতে দেবেন না। তারপর সপ্তাহজুড়ে মনে রাখার মতো একটি প্রশ্ন: কোন জিনিসটাকে আমি অসম্ভব বলে চলেছি, অথচ আসলে জানি শুধু এটুকু যে আমি পারি না?"
+          }
+        ]
+      }
+    ]
+  },
   "48:22": {
     "sections": [
       {

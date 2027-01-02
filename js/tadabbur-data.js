@@ -82837,6 +82837,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let each reminder reach your heart and change something, mend the ties you can safely mend, and never use this verse as a verdict on another person.",
     "lessonBn": "প্রতিটি নসিহত অন্তরে পৌঁছাতে দিন, তাতে কিছু বদলাক। যে সম্পর্ক নিরাপদে জোড়া দেওয়া যায়, তা জোড়া দিন। আর এ আয়াতকে কখনো অন্য মানুষের বিরুদ্ধে রায় বানাবেন না।"
+  },
+  "48:21": {
+    "reflectionEn": "They had set out as pilgrims and been turned back on the road. Then they were told of another gain, one they had not been able to reach, and the verse does not say its name. It says only this: Allah has already encompassed it. So their reach ended, and His did not. Notice that nobody is scolded for being unable. The inability is stated as a plain fact, and beside it stands a greater fact: He has power over all things. I know that place, where my effort has come to its edge. Can I leave there what I cannot hold, without calling it lost? And if it is kept for someone who comes after me, can I still be glad of it?",
+    "reflectionBn": "তাঁরা বেরিয়েছিলেন আল্লাহর ঘর যিয়ারতের নিয়তে, আর পথ থেকেই ফিরে আসতে হয়েছিল। তারপর তাঁদের আরেকটি প্রাপ্তির কথা শোনানো হলো, যার নাগাল তাঁরা পাননি। আয়াত তার নাম বলে না। বলে শুধু এটুকু: আল্লাহ তা আগেই ঘিরে রেখেছেন। তাঁদের নাগাল যেখানে ফুরিয়েছে, আল্লাহর ক্ষমতা সেখানে ফুরায়নি। খেয়াল করুন, পারেননি বলে কাউকে বকা দেওয়া হয়নি। না-পারাটা এখানে সাদামাটা সত্য, আর তার পাশেই দাঁড়িয়ে আছে আরও বড় সত্য: সব কিছুর উপর তাঁর ক্ষমতা। সেই জায়গাটা আমারও চেনা, যেখানে এসে আমার চেষ্টা ফুরিয়ে যায়। যা ধরে রাখতে পারছি না, তা কি হারিয়ে গেছে না বলে তাঁর কাছে রেখে আসতে পারি? আর তা যদি আমার পরের কারও জন্য রাখা থাকে, তবু কি আমি খুশি হতে পারি?",
+    "pointsEn": [
+      "What have I stopped asking Allah for, only because I could not see how I would ever reach it?",
+      "When I say that something is impossible, am I describing my own strength or His?",
+      "Is there a closed door I keep blaming myself for, when being unable was simply the truth of that day?",
+      "What good am I working on that someone else may be the one to enjoy, and does that change how I work?",
+      "If the thing I am waiting for came tomorrow, would it make me kinder to the people around me or more eager to compete with them?"
+    ],
+    "pointsBn": [
+      "কীভাবে নাগাল পাব তা ভেবে পাইনি, শুধু এ কারণে আল্লাহর কাছে কোন জিনিসটা চাওয়া আমি ছেড়ে দিয়েছি?",
+      "কোনো কিছুকে যখন অসম্ভব বলি, তখন কার ক্ষমতার কথা বলি, আমার না তাঁর?",
+      "এমন কোনো বন্ধ দরজা কি আছে যার জন্য আমি নিজেকে দোষ দিয়েই চলেছি, অথচ সেদিন না পারাটাই ছিল সোজা সত্য?",
+      "আমার হাতের কোন ভালো কাজের ফল হয়তো অন্য কেউ ভোগ করবে? তা জেনে আমার কাজের ধরন কি বদলে যায়?",
+      "যার অপেক্ষায় আছি তা কালই এসে গেলে আমি কি চারপাশের মানুষের প্রতি আরও দয়ালু হব, নাকি তাদের সঙ্গে আরও বেশি পাল্লা দেব?"
+    ],
+    "lessonEn": "What is beyond your reach is not beyond Allah's; do what you can, leave the rest in His keeping, and do not call a thing lost because your hands could not hold it.",
+    "lessonBn": "আপনার নাগালের বাইরে যা, তা আল্লাহর নাগালের বাইরে নয়। যতটুকু পারেন করুন, বাকিটা তাঁর হেফাজতে ছেড়ে দিন, আর হাতে ধরতে পারেননি বলেই কোনো কিছুকে হারানো ভাববেন না।"
   }
 };
 
