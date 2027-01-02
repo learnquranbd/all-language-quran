@@ -81317,6 +81317,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Look into a disputed matter with honesty and patience, hold your own reckoning lightly, and let what comes to light turn you toward the power and mercy of Allah.",
     "lessonBn": "যে বিষয়ে মতভেদ আছে, সততা আর ধৈর্য নিয়ে তার খোঁজ নিন। নিজের হিসাবকে শেষ কথা ভাববেন না। আর যা সামনে আসে, তা যেন আপনাকে আল্লাহর কুদরত ও রহমতের দিকে ফেরায়।"
+  },
+  "16:68": {
+    "reflectionEn": "A bee has no map and no teacher that we can see. Yet this verse says that your Lord inspired her, and the first thing she is told is where to live: in the mountains, in the trees, and in what people raise. Honey has not been mentioned yet. A place to live comes first; the food, the roads and the drink come after. I too can do things I hardly remember learning, and I call them my talent. The One who taught this small creature her work is my Lord as well. If her skill was taught, so was mine. Do I thank Him for what I am able to do? And when I begin something, do I ask Him where to start?",
+    "reflectionBn": "মৌমাছির হাতে কোনো মানচিত্র নেই, চোখে পড়ার মতো কোনো শিক্ষকও নেই। অথচ এ আয়াত বলছে, আপনার রব তাকে ইলহাম করেছেন। আর প্রথম যে কথা তাকে বলা হলো, তা থাকার জায়গা নিয়ে: পাহাড়ে, গাছে, আর মানুষ যা উঁচু করে তোলে তাতে। মধুর কথা তখনো আসেনি। আগে থাকার ঘর, তারপর খাবার, পথ আর পানীয়। আমিও এমন অনেক কিছু পারি, যা কবে শিখেছি ঠিক মনে নেই। সেগুলোকে আমি বলি আমার প্রতিভা। এই ছোট্ট প্রাণীকে যিনি তার কাজ শিখিয়েছেন, তিনি তো আমারও রব। তার দক্ষতা যদি শেখানো হয়ে থাকে, আমারটাও তা-ই। যা পারি, তার জন্য কি আমি তাঁর শোকর করি? আর কোনো কাজে হাত দেওয়ার সময় কি তাঁকে জিজ্ঞেস করি, শুরুটা কোথা থেকে করব?",
+    "pointsEn": [
+      "Which skill of mine do I call natural, and when did I last thank Allah for teaching it to me?",
+      "The bee is told where to live before she is told to eat. Have I asked Allah about the first step, or only about the result?",
+      "People raise something, and another creature finds shelter in it. Who or what has found some shelter in something I made or did, however small?",
+      "Wherever I am staying now, in a home of my own or not, what one good thing could begin there this week?",
+      "When I see an animal do its work well, do I stop at admiring the animal, or go on to the One who guides it?"
+    ],
+    "pointsBn": [
+      "আমার কোন দক্ষতাকে আমি জন্মগত বলে ধরে নিই? সেটা শেখানোর জন্য শেষ কবে আল্লাহর শোকর করেছি?",
+      "মৌমাছিকে খেতে বলার আগে ঘর বানাতে বলা হয়েছে। আমি কি আল্লাহর কাছে প্রথম ধাপটার কথাও বলেছি, নাকি শুধু ফলটাই চেয়েছি?",
+      "মানুষ কিছু একটা গড়ে তোলে, আর অন্য এক প্রাণী তাতে আশ্রয় পায়। আমার ছোট-বড় কোনো কাজে কে একটু আশ্রয় পেয়েছে?",
+      "এখন যেখানে আছি, সেটা নিজের ঘর হোক বা না হোক, এ সপ্তাহে সেখানে কোন একটা ভালো কাজ শুরু হতে পারে?",
+      "কোনো প্রাণীকে নিখুঁতভাবে নিজের কাজ করতে দেখে আমি কি শুধু প্রাণীটার প্রশংসা করেই থেমে যাই, নাকি যিনি তাকে পথ দেখান তাঁর কথাও ভাবি?"
+    ],
+    "lessonEn": "Your Lord taught the bee where to build before she gathered anything. Thank Him for every skill you have, and ask Him to guide the first step, not only the result.",
+    "lessonBn": "কিছু জোগাড় করার আগেই আপনার রব মৌমাছিকে শিখিয়েছেন কোথায় ঘর বাঁধতে হবে। নিজের প্রতিটি দক্ষতার জন্য তাঁর শোকর করুন। শুধু ফল নয়, প্রথম পা ফেলার দিশাটুকুও তাঁর কাছে চান।"
   }
 };
 

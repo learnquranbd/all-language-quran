@@ -7075,6 +7075,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:68": {
+    "sections": [
+      {
+        "h": {
+          "en": "Your Lord Addresses a Bee",
+          "bn": "মৌমাছিকে আপনার রবের কথা"
+        },
+        "p": [
+          {
+            "en": "Wa awha rabbuka ila an-nahl: and your Lord inspired the bee. The passage has been counting gifts: rain on dead ground in 16:65, milk in 16:66, the fruit of palm and vine in 16:67. In each of them something reaches people. This verse turns to a small creature and to the order she receives. No person is told to do anything in it. A bee is told, and people are allowed to overhear what their Lord said to her.",
+            "bn": "ওয়া আওহা রব্বুকা ইলান নাহল: আর আপনার রব মৌমাছিকে ইলহাম করলেন। এতক্ষণ একের পর এক নিয়ামতের কথা চলছিল। ১৬:৬৫ আয়াতে মরা মাটিতে বৃষ্টি, ১৬:৬৬ আয়াতে দুধ, ১৬:৬৭ আয়াতে খেজুর আর আঙুরের ফল। প্রতিটিতেই কিছু না কিছু মানুষের হাতে এসে পৌঁছায়। এ আয়াত ফিরল ছোট্ট এক প্রাণীর দিকে, আর সে যে আদেশ পেল তার দিকে। মানুষকে এখানে কিছু করতে বলা হয়নি। বলা হয়েছে মৌমাছিকে। তার রব তাকে কী বললেন, মানুষকে শুধু তা শোনার সুযোগ দেওয়া হলো।"
+          },
+          {
+            "en": "Notice which name is used. The verses around it say Allah: Allah sent down water (16:65), Allah created you (16:70). This one says rabbuka, your Lord, and the your is singular. At-Tabari paraphrases it as your Lord, O Muhammad, and the Muyassar as your Lord, O Prophet. The commentaries read here say only who is addressed. A reader may add, as a thought of our own, that the Lord who sends revelation to the Prophet ﷺ is named here as the One who shows a bee where to live.",
+            "bn": "কোন নামটি এসেছে, খেয়াল করুন। আশপাশের আয়াতে আছে আল্লাহ: আল্লাহ পানি নাযিল করেছেন (১৬:৬৫), আল্লাহ তোমাদের সৃষ্টি করেছেন (১৬:৭০)। এখানে বলা হলো রব্বুকা, আপনার রব, আর সম্বোধনটি একজনকে। তাবারী এর ব্যাখ্যায় লেখেন, হে মুহাম্মাদ, আপনার রব। মুয়াসসার লেখে, হে নবী, আপনার রব। কাকে বলা হচ্ছে, এখানে পড়া তাফসীরগুলো শুধু এটুকুই জানায়। পাঠক নিজে থেকে একটা কথা যোগ করতে পারেন, আর সেটা আমাদের নিজস্ব ভাবনা। যে রব নবী ﷺ-এর কাছে ওহি পাঠান, মৌমাছিকে থাকার জায়গা চেনানোর কথায় তাঁরই নাম নেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cast Into Her",
+          "bn": "তার ভেতরে ঢেলে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "What reached the bee? Al-Qurtubi says there is no disagreement among the interpreters that wahy here means ilham, inspiration. At-Tabari explains it with the same word and brings a report from Mujahid: He inspired her. Then he brings Ma'mar, once saying that it had reached him and once relaying from his companions: He cast it into their souls. Al-Baghawi joins these phrases and adds what followed from them: He inspired her and cast it into their souls, and she understood it.",
+            "bn": "মৌমাছির কাছে কী পৌঁছেছিল? কুরতুবী বলেন, এখানে ওহির অর্থ যে ইলহাম, এ নিয়ে ব্যাখ্যাকারদের মধ্যে কোনো মতভেদ নেই। তাবারীও একই শব্দে এর ব্যাখ্যা করেন, আর মুজাহিদের একটি বর্ণনা আনেন: তিনি তাকে ইলহাম করেছেন। এরপর আনেন মা'মারের কথা। একবার মা'মার বলেন, কথাটা তাঁর কাছে পৌঁছেছে, আরেকবার বর্ণনা করেন নিজের সঙ্গীদের থেকে: তিনি তাদের অন্তরে তা ঢেলে দিয়েছেন। বাগাভী দুটো কথাকে এক জায়গায় আনেন, তারপর ফলটাও বলে দেন। তিনি তাকে ইলহাম করলেন, তাদের অন্তরে তা ঢেলে দিলেন, আর সে তা বুঝে নিল।"
+          },
+          {
+            "en": "Other voices describe the same act from other sides. In at-Tabari a report from Ibn 'Abbas (RA) uses the language of command: He commanded her to eat of the fruits, and commanded her to follow the ways of her Lord. Ibn Kathir uses the language of teaching: what is meant is inspiration, guidance and direction. Al-Qurtubi describes how ilham comes: it is what Allah creates in the heart from the start, without any visible cause. An order, a guidance, a thing placed within: as we read them, these are ways of describing one gift.",
+            "bn": "একই কাজকে অন্যরা দেখিয়েছেন অন্য দিক থেকে। তাবারীতে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনায় আছে আদেশের ভাষা: তিনি তাকে ফল থেকে খেতে আদেশ করেছেন, আর আদেশ করেছেন তার রবের পথগুলো ধরে চলতে। ইবন কাসীরের ভাষা শেখানোর: এখানে উদ্দেশ্য ইলহাম, হেদায়েত আর দিকনির্দেশনা। ইলহাম কীভাবে আসে, তা বলেন কুরতুবী। এ হলো এমন কিছু, যা আল্লাহ কোনো প্রকাশ্য কারণ ছাড়াই শুরু থেকে অন্তরে সৃষ্টি করে দেন। কেউ বললেন আদেশ, কেউ পথ দেখানো, কেউ ভেতরে রেখে দেওয়া কিছু। আমাদের পাঠে দান একটাই, বলার ধরন আলাদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Root, Many Routes",
+          "bn": "এক ধাতু, পৌঁছানোর নানা উপায়"
+        },
+        "p": [
+          {
+            "en": "Why is one word used for a bee and for a prophet? At-Tabari says here that he has already explained wahy, and a full explanation stands in his commentary on 3:44. At root, he writes there, it is casting something from the one who reveals to the one who receives. That may be by writing, by a sign or gesture, by inspiration or by a message, and his first example is this very verse. Among the others are the disciples of 5:111, who were given knowledge by inspiration, and 19:11, where people are told something by a gesture.",
+            "bn": "মৌমাছির বেলায় যে শব্দ, নবীর বেলায়ও সেই শব্দ কেন? তাবারী এখানে বলেন, ওহির অর্থ তিনি আগেই বুঝিয়ে এসেছেন। ৩:৪৪ আয়াতের তাফসীরে তাঁর বিস্তারিত ব্যাখ্যা আছে। সেখানে তিনি লেখেন, এর মূল অর্থ হলো যিনি ওহি করেন, তাঁর দিক থেকে কিছু একটা গ্রহীতার কাছে পৌঁছে দেওয়া। তা হতে পারে লিখে, ইশারায় বা ইঙ্গিতে, ইলহামে কিংবা বার্তা পাঠিয়ে। প্রথম উদাহরণ হিসেবে তিনি আনেন ঠিক এই আয়াতটি। অন্যগুলোর মধ্যে আছে ৫:১১১ আয়াতের হাওয়ারিরা, যাঁদের ইলহামের মাধ্যমে জানানো হয়েছিল, আর ১৯:১১, যেখানে লোকদের একটা কথা জানানো হয় ইশারায়।"
+          },
+          {
+            "en": "Al-Qurtubi, also under 3:44, gives the root sense as informing in secret, and says this is why inspiration came to be called wahy. Ma'arif al-Qur'an draws the limit on this verse: the word is not used here in its technical sense, but literally, for something conveyed privately so that others do not grasp it. So the verse does not make the bee a prophet, and no one can use it to present a feeling of their own as revelation. The reflections on 20:38 and 42:51 take up that boundary.",
+            "bn": "কুরতুবীও ৩:৪৪ আয়াতে এর মূল অর্থ বলেন গোপনে জানানো। ইলহামকে যে ওহি বলা হয়, তার কারণও তাঁর মতে এটাই। এ আয়াতে এসে মাআরিফুল কুরআন সীমারেখাটা টেনে দেয়। শব্দটা এখানে পারিভাষিক অর্থে আসেনি, এসেছে আভিধানিক অর্থে: এমনভাবে একান্তে কিছু জানানো, যা অন্য কেউ ধরতে পারে না। কাজেই এ আয়াত মৌমাছিকে নবী বানায় না। নিজের মনের কোনো অনুভূতিকে ওহি বলে চালানোর দলিলও কেউ এখান থেকে পাবে না। এই সীমারেখার কথা আছে ২০:৩৮ ও ৪২:৫১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Beasts and Ground Taught Too",
+          "bn": "পশু আর মাটিও শেখে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi widens the picture. He finds the same inspiration in 91:7 and 91:8, where the soul is shown its wrong and its right. It is in the animals as well, he says, in what Allah creates in them: perceiving what benefits them, avoiding what harms them, managing their living. And Allah has told of it in what has no life, in 99:4 and 99:5, where the earth tells its news because its Lord inspired it. He quotes Ibrahim al-Harbi: no messenger from Allah came to such things, but Allah made them know it.",
+            "bn": "কুরতুবী ছবিটা আরও বড় করেন। একই ইলহাম তিনি দেখেন ৯১:৭ ও ৯১:৮ আয়াতে, যেখানে মানুষের নফসকে তার মন্দ আর ভালো চিনিয়ে দেওয়া হয়। তিনি বলেন, জীবজন্তুর মধ্যেও তা আছে। কোনটায় তাদের উপকার তা টের পাওয়া, ক্ষতিকর জিনিস এড়িয়ে চলা, নিজের জীবিকা সামলানো, এসবই আল্লাহ তাদের ভেতরে সৃষ্টি করে দেন। যার প্রাণ নেই, তার বেলায়ও আল্লাহ এ খবর দিয়েছেন ৯৯:৪ ও ৯৯:৫ আয়াতে। মাটি সেদিন তার খবর বলবে, কারণ তার রব তাকে ওহি করেছেন। তিনি ইবরাহীম আল-হারবীর কথা আনেন: এসব জিনিসের কাছে আল্লাহর কোনো রাসূল আসেননি, কিন্তু আল্লাহ তাদের তা জানিয়ে দিয়েছেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an sets the bee against a general rule. For all creatures, it says, the Qur'an states one law in 20:50: He gave everything its form, then guided it. Of this tiny creature it was specially said, your Lord revealed, and Ma'arif takes that as a mark of her standing among the animals. On both accounts the lesson is close. What looks to us like a creature simply knowing what to do is, in the Qur'an's telling, a creature that has been taught.",
+            "bn": "মাআরিফুল কুরআন মৌমাছিকে রাখে একটা সাধারণ নিয়মের পাশে। সব সৃষ্টির জন্য কুরআন এক নিয়ম বলেছে ২০:৫০ আয়াতে: তিনি প্রতিটি জিনিসকে তার আকৃতি দিয়েছেন, তারপর পথ দেখিয়েছেন। অথচ এই ছোট্ট প্রাণীর বেলায় আলাদা করে বলা হলো, আপনার রব ওহি করেছেন। মাআরিফুল কুরআনের মতে, প্রাণীদের মধ্যে তার বিশেষ মর্যাদার ইঙ্গিত এটা। দুই ব্যাখ্যা থেকেই কাছাকাছি একটা শিক্ষা মেলে। আমাদের চোখে মনে হয়, প্রাণীটা এমনিতেই জানে কী করতে হবে। কুরআনের বর্ণনায় সে জানে, কারণ তাকে শেখানো হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Gift Inside the Name",
+          "bn": "নামের ভেতরেই দানের কথা"
+        },
+        "p": [
+          {
+            "en": "An-nahl is the bees, and a single one is nahla, says al-Baghawi, who explains them as the wasps of honey. Al-Qurtubi gives az-Zajjaj's account of where the name comes from: they were called nahl because Allah nahalaha, granted them, the honey that comes out of them. On that account the name already carries the gift. The surah is named after this creature, and the verse has not yet said a word about honey; yet, if the name comes from there, whoever says nahl has already said that something was given.",
+            "bn": "আন-নাহল মানে মৌমাছির দল, একটিকে বলে নাহলা। কথাটা বাগাভীর, তিনি এদের পরিচয় দেন মধুর বোলতা বলে। নামটা কোথা থেকে এল, সে ব্যাপারে কুরতুবী আনেন যাজ্জাজের কথা। এদের ভেতর থেকে যে মধু বের হয়, আল্লাহ তা এদের নাহালা করেছেন, মানে দান করেছেন। সেই থেকে এদের নাম নাহল। এ ব্যাখ্যা ধরলে নামটাই দানের খবর দেয়। সূরাটির নামও এই প্রাণীর নামে। আয়াতে মধুর কথা এখনো একবারও আসেনি। তবু নামটা যদি সেখান থেকেই আসে, তাহলে যে নাহল বলল, সে বলেই ফেলল যে এখানে একটা কিছু দেওয়া হয়েছে।"
+          },
+          {
+            "en": "The order itself is in the feminine: ittakhidhi, take for yourself, and in 16:69 kuli, eat, and usluki, travel. Al-Qurtubi remarks that the word nahl is treated as feminine in the speech of the people of the Hijaz. He also passes on al-Jawhari's note that nahl and nahla are said of male and female alike. So the commentary explains the form by the usage of the language. None of the commentaries read here draws anything from it about which bees do the building, and nothing is drawn from it here.",
+            "bn": "আদেশটি এসেছে স্ত্রীবাচক রূপে: ইত্তাখিযী, নিজের জন্য বানিয়ে নাও। ১৬:৬৯ আয়াতেও তাই: কুলী, খাও, আর উসলুকী, চলো। কুরতুবী জানান, হিজাযের লোকদের ভাষায় নাহল শব্দটা স্ত্রীবাচক হিসেবে চলে। সঙ্গে জাওহারীর একটা কথাও আনেন: নাহল আর নাহলা পুরুষ ও স্ত্রী দুটোর বেলায়ই বলা হয়। অর্থাৎ তাফসীরে এ রূপের ব্যাখ্যা এসেছে ভাষার ব্যবহার থেকে। কোন মৌমাছি ঘর বানায়, এ রূপ থেকে সে ব্যাপারে এখানে পড়া কোনো তাফসীর কিছু বলেনি। এ লেখাও বলছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Call Them Buyut?",
+          "bn": "বাসা নয়, কেন বুয়ূত?"
+        },
+        "p": [
+          {
+            "en": "Buyut is the everyday word for houses, and Ma'arif al-Qur'an pauses on it. Every animal finds some shelter, it says, so why is the bee commanded to make homes, and with a word generally used for the places where people live? It sees two hints. She is to prepare honey, so she must first have a safe home. And the homes she makes will not be like those of other animals; their design will be out of the ordinary. Ibn Kathir names the plainest purpose: homes for her to shelter in.",
+            "bn": "বুয়ূত মানে ঘরবাড়ি, রোজকার শব্দ। মাআরিফুল কুরআন এখানে একটু থামে। সব প্রাণীই তো কোনো না কোনো আশ্রয় খুঁজে নেয়। তাহলে মৌমাছিকে আলাদা করে ঘর বানানোর আদেশ কেন? আর শব্দটাই বা এমন কেন, যা সাধারণত মানুষের থাকার জায়গার জন্য বলা হয়? মাআরিফুল কুরআন এতে দুটো ইঙ্গিত দেখে। এক, তাকে মধু তৈরি করতে হবে, তাই আগে চাই নিরাপদ ঘর। দুই, তার ঘর অন্য প্রাণীর ঘরের মতো হবে না, গড়নে হবে অসাধারণ। ইবন কাসীর বলেন সবচেয়ে সোজা উদ্দেশ্যটা: এমন ঘর, যেখানে সে আশ্রয় নেবে।"
+          },
+          {
+            "en": "Then the scholars look at the workmanship. Ibn Kathir says she builds with the utmost precision, making the cells six-sided and setting them close, so that no gap is left between them. Al-Qurtubi quotes Ibn al-'Arabi, who counts it among the wonders Allah created in the bee that He inspired her to make her homes six-sided, so that they joined until they became like a single piece. The verse itself does not mention the shape; that detail is the scholars' own. What matters for the verse is where Ibn al-'Arabi takes it: he credits the skill to the One who inspired the builder.",
+            "bn": "এরপর আলিমরা তাকান তার কারিগরির দিকে। ইবন কাসীর বলেন, সে ঘর বানায় চূড়ান্ত নিপুণতায়। খোপগুলো ছয় কোণা, একটার গায়ে আরেকটা এমনভাবে বসানো যে মাঝে কোনো ফাঁক থাকে না। কুরতুবী ইবনুল আরাবীর কথা আনেন। মৌমাছির মধ্যে আল্লাহ যেসব বিস্ময় রেখেছেন, এটাকে তিনি তার একটি বলে গোনেন: আল্লাহ তাকে ছয় কোণা ঘর বানানোর ইলহাম করেছেন, ফলে ঘরগুলো জুড়ে গিয়ে একটা আস্ত টুকরোর মতো হয়ে গেছে। আয়াতে অবশ্য আকৃতির কথা নেই, এটুকু আলিমদের নিজেদের কথা। আয়াতের জন্য জরুরি হলো ইবনুল আরাবী কথাটা কোথায় নিয়ে যান। এই দক্ষতার কৃতিত্ব তিনি দেন তাঁকে, যিনি এই কারিগরকে ইলহাম করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hill, Tree and Human Hand",
+          "bn": "পাহাড়, গাছ আর মানুষের হাত"
+        },
+        "p": [
+          {
+            "en": "Three places are named, and min stands before each: from the mountains, from the trees, and from what they raise. Al-Qurtubi describes them as the mountains and their crevices, the hollows of trees, and what the children of Adam set up, such as hives and walls. He adds that this is said of bees that have no owner. Ma'arif al-Qur'an observes that these are raised places, and explains the height by cleaner air for the honey and less risk of damage to the hive. That explanation is its own; the verse gives no reason.",
+            "bn": "তিনটি জায়গার নাম এসেছে, প্রতিটির আগে মিন: পাহাড় থেকে, গাছ থেকে, আর তারা যা উঁচু করে তোলে তা থেকে। কুরতুবী এগুলোর বর্ণনা দেন। পাহাড় আর তার ফোকর, গাছের ভেতরের খোঁড়ল, আর আদম সন্তান যা বসায়, যেমন মৌমাছির বাক্স আর দেয়াল। তিনি যোগ করেন, এ কথা সেসব মৌমাছির বেলায়, যাদের কোনো মালিক নেই। মাআরিফুল কুরআন খেয়াল করে, জায়গাগুলো উঁচু। এর কারণ হিসেবে বলে, সেখানে মধুর জন্য পরিষ্কার বাতাস মেলে, চাকের ক্ষতির ভয়ও কম। এ ব্যাখ্যা মাআরিফুল কুরআনের নিজের। আয়াত কোনো কারণ বলেনি।"
+          },
+          {
+            "en": "The third place holds the surprise. Mountains and trees stand without us, but the last home is something people put up. Al-Baghawi says it is the custom that the owners of bees build places for them, and the bees take shelter there. So people are inside this verse after all, not as the ones addressed but as builders whose work becomes another creature's home. The reflection on 16:80 tells of the houses Allah gave people for rest. Here what people raise becomes, by His inspiring, a house for someone much smaller.",
+            "bn": "চমকটা তৃতীয় জায়গায়। পাহাড় আর গাছ আমাদের ছাড়াই দাঁড়িয়ে থাকে, কিন্তু শেষ ঘরটা মানুষের হাতে গড়া। বাগাভী বলেন, রীতি হলো মৌমাছির মালিকেরা তাদের জন্য জায়গা বানিয়ে দেয়, আর তারা সেখানে আশ্রয় নেয়। তার মানে মানুষও এ আয়াতে আছে। তাকে কিছু বলা হচ্ছে না ঠিকই, তবে সে আছে নির্মাতা হয়ে, যার কাজ অন্য এক প্রাণীর ঘর হয়ে ওঠে। আল্লাহ মানুষকে বিশ্রামের যে ঘর দিয়েছেন, তার কথা আছে ১৬:৮০ আয়াতের আলোচনায়। এখানে মানুষের গড়া জিনিস তাঁর ইলহামে ঘর হয়ে যায় অনেক ছোট কারও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Roofs, Vines, and Two Vowels",
+          "bn": "ছাদ, আঙুরলতা আর দুই উচ্চারণ"
+        },
+        "p": [
+          {
+            "en": "What is it that people raise? At-Tabari says: the roofs they build, lifted up by building. The Muyassar says: the houses and roofs people build. Ibn Zayd, quoted by both at-Tabari and al-Baghawi, said: the grapevines. Al-Qurtubi takes the verb here as to prepare, and says it is used most for fixing branches and wood together and arranging their shade. From it, he says, comes the 'arish, the shelter made for the Messenger of Allah ﷺ on the day of Badr. The commentaries set these side by side, and they are left so here.",
+            "bn": "মানুষ কী উঁচু করে তোলে? তাবারী বলেন, যে ছাদ তারা গেঁথে উপরে তোলে। মুয়াসসার বলে, মানুষের বানানো ঘর আর ছাদ। তাবারী ও বাগাভী দুজনেই ইবন যায়দের কথা আনেন। তাঁর মতে এ হলো আঙুরলতা। কুরতুবী এখানে ক্রিয়াটির অর্থ করেন প্রস্তুত করা। তিনি বলেন, ডালপালা আর কাঠ শক্ত করে বেঁধে ছায়ার ব্যবস্থা করা বোঝাতেই এর ব্যবহার বেশি। তাঁর কথায়, এখান থেকেই এসেছে আরীশ শব্দটি, বদরের দিন রাসূলুল্লাহ ﷺ-এর জন্য বানানো ছাউনি। তাফসীরগুলো মতগুলোকে পাশাপাশি রেখেছে, এখানেও সেভাবেই রইল।"
+          },
+          {
+            "en": "The word is recited in two ways, ya'rishun and ya'rushun. Al-Qurtubi says on this verse that Ibn 'Amir read it with u and the rest with i, and that reports from 'Asim differ. Al-Baghawi, under 7:137 where the same word stands, says Ibn 'Amir and Abu Bakr read u there and in an-Nahl, and the others i; al-Qurtubi notes there that Abu Bakr transmits from 'Asim. At-Tabari, also on 7:137, calls them two well-known dialects with one meaning. His own preference is the i, and he says that whichever of the two a reciter uses, he is right.",
+            "bn": "শব্দটি দুইভাবে পড়া হয়: ইয়া'রিশূন আর ইয়া'রুশূন। এ আয়াতে কুরতুবী বলেন, ইবন আমির পড়েছেন রা-তে পেশ দিয়ে, বাকিরা যের দিয়ে, আর আসিমের কাছ থেকে দুরকম বর্ণনা এসেছে। একই শব্দ আছে ৭:১৩৭ আয়াতে। সেখানে বাগাভী বলেন, ইবন আমির আর আবু বকর ওখানে আর সূরা নাহলে পেশ দিয়ে পড়েছেন, অন্যরা যের দিয়ে। এই আবু বকর যে আসিমের কাছ থেকে বর্ণনা করেন, কুরতুবী সেখানে তা জানিয়ে দেন। তাবারীও ৭:১৩৭ আয়াতে বলেন, এ দুটো আরবদের সুপরিচিত দুই উচ্চারণ, অর্থ একই। তাঁর নিজের পছন্দ যের, আর তিনি বলেন, দুটোর যেটিতেই কেউ পড়ুন, ঠিক পড়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Home Before the Honey",
+          "bn": "মধুর আগে চাই ঘর"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here brings a sound hadith to explain this verse; the ones about honey belong to 16:69. Al-Qurtubi, speaking of the bee in general, does mention a report from Ibn 'Abbas (RA) that the Prophet ﷺ forbade killing certain creatures, the bee among them, and he names Abu Dawud as its source. Abu Dawud carries it (5267) and adds no grading of his own. It is a general narration that does not refer to this verse. Its wording is given in the reflection on 27:19.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের ব্যাখ্যায় সহীহ হাদীস আনেনি। মধু নিয়ে হাদীসগুলো ১৬:৬৯ আয়াতের। তবে মৌমাছি নিয়ে সাধারণ আলোচনায় কুরতুবী ইবন আব্বাস (রাঃ)-এর একটি বর্ণনার কথা বলেন। তাতে আছে, নবী ﷺ কয়েকটি প্রাণী মারতে নিষেধ করেছেন, মৌমাছি তাদের একটি। সূত্র হিসেবে তিনি আবু দাউদের নাম নেন। সুনানে আবু দাউদে বর্ণনাটি আছে (৫২৬৭), সেখানে আবু দাউদ নিজে এর কোনো মান বলেননি। বর্ণনাটি সাধারণ, এ আয়াতের কথা তাতে নেই। এর পুরো কথা আছে ২৭:১৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "As-Sa'di takes 16:68 and 16:69 together. He looks at this small bee, whom Allah guided with such wondrous guidance, and at the homes she put in order because Allah taught her and led her to it. He counts all of this, together with her pastures and her honey, as proof of Allah's complete care and His kindness to His servants. The food, the roads and the drink belong to 16:69, and the reflection there follows them. This verse stops a step earlier, at a creature who has been shown where to live and has gathered nothing yet.",
+            "bn": "সা'দী ১৬:৬৮ ও ১৬:৬৯ আয়াত একসঙ্গে ধরেন। তিনি তাকান এই ছোট্ট মৌমাছির দিকে, যাকে আল্লাহ আশ্চর্য এক পথ দেখিয়েছেন। তাকান তার ঘরগুলোর দিকে, যা সে গুছিয়ে নিয়েছে আল্লাহর শেখানোয় আর তাঁর দেখানো পথে। তার চারণভূমি আর মধুসহ এই সবকিছু তাঁর কাছে বান্দাদের প্রতি আল্লাহর পূর্ণ যত্ন আর মমতার প্রমাণ। খাবার, পথ আর পানীয়ের কথা ১৬:৬৯ আয়াতের, সেখানকার আলোচনা সেগুলো ধরেই এগোয়। এ আয়াত থামে তার এক ধাপ আগে। প্রাণীটি জেনে গেছে কোথায় থাকবে, এখনো কিছুই জোগাড় করেনি।"
+          },
+          {
+            "en": "A reader can borrow that order; this is our own reflection. Ask Allah to guide the first step and not only to bless the result. When a skill comes so easily that it feels like your own, remember the word used of hers, awha: her Lord placed it in her. If you have raised something, a roof or a garden, let another creature of His find shelter in it. And if you have no house of your own, or no strength to work, nothing here counts against you: the bee was addressed before she had built or gathered anything. The verse calls the Lord who taught her your Lord.",
+            "bn": "এই ক্রমটা পাঠক নিজের জীবনে নিতে পারেন, এটা আমাদের নিজস্ব ভাবনা। আল্লাহর কাছে শুধু ফলের বরকত নয়, প্রথম পা ফেলার দিশাটুকুও চান। কোনো দক্ষতা যখন এত সহজে আসে যে নিজের বলে মনে হয়, তখন মনে রাখুন, মৌমাছির বেলায় শব্দটা ছিল আওহা। তার রব তা তার ভেতরে রেখে দিয়েছেন। আপনি যদি কিছু গড়ে থাকেন, একটা ছাদ বা একটা বাগান, তাতে আল্লাহর অন্য কোনো সৃষ্টিকেও আশ্রয় নিতে দিন। আর যদি আপনার নিজের ঘর না থাকে, কিংবা কাজ করার শক্তি না থাকে, তাহলে এখানে আপনার বিরুদ্ধে কিছু বলা হয়নি। মৌমাছিকে যখন ডাকা হলো, তখনো সে কিছু গড়েনি, কিছু জোগাড়ও করেনি। আয়াত বলছে, যিনি তাকে শিখিয়েছেন তিনি আপনারই রব।"
+          }
+        ]
+      }
+    ]
+  },
   "16:69": {
     "sections": [
       {
