@@ -80737,6 +80737,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Thank Allah for what you hold and turn to Him for what you lack; rank no one by wealth, and let something of what has stayed with you reach someone else.",
     "lessonBn": "যা আছে তার জন্য আল্লাহর শুকরিয়া করুন, যা নেই তার জন্য তাঁর কাছে চান। সম্পদ দিয়ে কাউকে মাপবেন না, আর যা আপনার কাছে রয়ে গেছে তার কিছুটা অন্যের হাতেও পৌঁছে দিন।"
+  },
+  "6:20": {
+    "reflectionEn": "Think how you pick out your own child in a crowded schoolyard. You do not check a list. One glance, and you know. This verse takes that kind of knowing and sets a heavy word close to it: loss. People who had been given Scripture could recognise the truth in front of them as surely as they recognised their sons, and still there were those who lost themselves and did not believe. This is no verdict for me to hand to anyone else; I cannot see what another person knows or refuses. It is a question about me. Some things I recognise at first glance: a prayer slipping, an apology owed, a warning I have understood. How long do I look at them before I move?",
+    "reflectionBn": "স্কুলমাঠের ভিড়ে নিজের সন্তানকে কীভাবে খুঁজে পান, একবার ভাবুন। কোনো তালিকা মেলাতে হয় না। এক নজরেই চিনে ফেলেন। এ আয়াত ঠিক সেই চেনার কথা তোলে, আর তার কাছেই বসিয়ে দেয় একটা ভারী শব্দ: ক্ষতি। যাঁদের কিতাব দেওয়া হয়েছিল, নিজের ছেলেকে চেনার মতোই নিশ্চিতভাবে তাঁরা সামনের সত্যকে চিনতে পারতেন। তবু এমন মানুষও ছিল, যারা নিজেদেরই হারিয়ে ফেলল, ঈমান আনল না। এ রায় অন্য কারও হাতে ধরিয়ে দেওয়ার জন্য নয়। কে কী জানে, কে কী ফিরিয়ে দিচ্ছে, আমি তো দেখতে পাই না। প্রশ্নটা আমাকে নিয়ে। কিছু জিনিস আমিও দেখামাত্র চিনি: নামাযে ঢিলেমি আসছে, কারও কাছে মাফ চাওয়া বাকি, কোনো সতর্কবাণী ঠিকই বুঝেছি। নড়ার আগে কতদিন শুধু তাকিয়ে থাকি?",
+    "pointsEn": [
+      "What have I recognised as true for a long time without letting it change one thing in my day?",
+      "When I delay something I know is right, which wish of mine is usually behind the delay?",
+      "Do I spend enough ordinary time with the Quran to know its voice the way a parent knows a child?",
+      "Have I ever told myself that someone of another faith secretly knows and refuses, when only Allah sees that?",
+      "Which one thing that I already know could I act on before tonight?"
+    ],
+    "pointsBn": [
+      "কোন সত্যটা আমি বহুদিন ধরে চিনি, অথচ আমার দিনের একটা কাজও তাতে বদলায়নি?",
+      "ঠিক জেনেও যখন কোনো কাজ ফেলে রাখি, সাধারণত আমার কোন ইচ্ছেটা তার পেছনে থাকে?",
+      "মা-বাবা যেভাবে সন্তানকে চেনেন, কুরআনের কণ্ঠ সেভাবে চেনার মতো রোজকার সময় কি আমি তাকে দিই?",
+      "অন্য ধর্মের কাউকে নিয়ে কি কখনো ধরে নিয়েছি যে সে মনে মনে জানে, শুধু মানে না? সে খবর তো কেবল আল্লাহর কাছে।",
+      "যা আগে থেকেই জানি, তার কোন একটা কাজ আজ রাতের আগেই করে ফেলতে পারি?"
+    ],
+    "lessonEn": "When you recognise something as true, act on it while it is still clear to you, and leave what other hearts know or refuse to Allah.",
+    "lessonBn": "কোনো কিছু সত্য বলে চিনতে পারলে, স্পষ্ট থাকতে থাকতেই সে অনুযায়ী কাজ করুন। আর কার অন্তর কী জানে বা কী ফিরিয়ে দেয়, সে হিসাব আল্লাহর উপর ছেড়ে দিন।"
   }
 };
 

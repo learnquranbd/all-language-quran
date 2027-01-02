@@ -2207,6 +2207,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Two Opposed Testimonies",
+          "bn": "দুই বিপরীত সাক্ষ্যের পরে"
+        },
+        "p": [
+          {
+            "en": "Alladhina ataynahumu al-kitaba ya'rifunahu kama ya'rifuna abna'ahum, alladhina khasiru anfusahum fa-hum la yu'minun: those to whom We gave the Scripture recognise him, or it, as they recognise their sons; those who have lost themselves do not believe. The verse is 13 Arabic words. As-Sa'di reads it as following on from the testimonies. Allah's testimony to His oneness and His Messenger's have been stated in 6:19, and so has the idolaters' testimony against it, which has no knowledge behind it. Now the People of the Book are mentioned.",
+            "bn": "আল্লাযীনা আতাইনাহুমুল কিতাবা ইয়া'রিফূনাহূ কামা ইয়া'রিফূনা আবনাআহুম, আল্লাযীনা খাসিরূ আনফুসাহুম ফাহুম লা ইউ'মিনূন: যাদের আমি কিতাব দিয়েছি, তারা তাঁকে, কিংবা একে, চেনে যেমন চেনে নিজেদের ছেলেদের; যারা নিজেদের হারিয়েছে, তারা ঈমান আনে না। আরবিতে আয়াতটি ১৩টি শব্দের। সা'দী একে পড়েন আগের সাক্ষ্যগুলোর ধারাবাহিকতায়। ৬:১৯ আয়াতে তাওহীদের পক্ষে আল্লাহর সাক্ষ্য এসেছে, তাঁর রাসূলের সাক্ষ্যও এসেছে। এর উল্টো দিকে মুশরিকদের সাক্ষ্যও এসেছে, যার পেছনে কোনো জ্ঞান নেই। এবার এল আহলে কিতাবের কথা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an hears a reply in it. Some people had said that they checked with the Jews and the Christians and found none ready to attest that he was the Messenger of Allah; this verse, it says, refutes that saying. The article on 6:19 tells where the report comes from. The reply calls nobody forward to speak. It points to what was there before any question was asked: what those given the Scripture recognise. A witness can keep silent, this page would add, and the recognition remains.",
+            "bn": "মাআরিফুল কুরআন এতে একটি জবাব শুনতে পায়। কিছু লোক বলেছিল, তারা ইহুদি ও খ্রিষ্টানদের কাছে খোঁজ নিয়েছে, কিন্তু তাঁকে আল্লাহর রাসূল বলে সাক্ষ্য দিতে কেউ রাজি হয়নি। এ তাফসীরের মতে আয়াতটি সেই কথাই খণ্ডন করে। বর্ণনাটি কোথা থেকে এসেছে, ৬:১৯ আয়াতের লেখায় তা আছে। জবাবে কাউকে সামনে ডেকে কথা বলানো হয়নি। দেখানো হয়েছে এমন কিছু, যা প্রশ্ন ওঠার আগে থেকেই ছিল: কিতাবপ্রাপ্তরা কী চেনে। এ লেখার সংযোজন এটুকু: সাক্ষী চুপ থাকতে পারে, কিন্তু চেনাটা তাতে মুছে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Him, the Book, or Tawhid",
+          "bn": "তিনি, কিতাব, নাকি তাওহীদ"
+        },
+        "p": [
+          {
+            "en": "Recognise whom, or what? The verse says only -hu, him or it, and the article on 6:21 sets out the main answers. In short, al-Qurtubi has the Prophet ﷺ from al-Hasan, Qatada and az-Zajjaj, and then, with no name attached, the Book, recognised for what it shows of his truth. At-Tabari joins two things: that He is one God, and that Muhammad ﷺ is a prophet who has been sent. As-Sa'di puts the soundness of tawhid first, allows the Messenger ﷺ as a possible reading, and says the two meanings go together.",
+            "bn": "কাকে চেনে, বা কী চেনে? আয়াতে আছে শুধু একটি সর্বনাম, 'হু': তাঁকে, কিংবা একে। প্রধান উত্তরগুলো ৬:২১ আয়াতের লেখায় সাজানো আছে। সংক্ষেপে: কুরতুবী হাসান, কাতাদা ও যাজ্জাজ থেকে আনেন নবী ﷺ-এর কথা। তারপর কারও নাম ছাড়া আনেন কিতাবের কথা, যাকে চেনা হয় নবী ﷺ-এর সত্যতা দেখিয়ে দেয় বলে। তাবারী দুটি কথা একসঙ্গে রাখেন: আল্লাহ এক ইলাহ, আর মুহাম্মাদ ﷺ একজন প্রেরিত নবী। সা'দী আগে রাখেন তাওহীদের সত্যতা, রাসূল ﷺ উদ্দেশ্য হওয়ার সম্ভাবনাও মানেন, আর বলেন দুটি অর্থ পরস্পর জড়িয়ে আছে।"
+          },
+          {
+            "en": "More can be added to that list. In at-Tabari, Ibn Jurayj says the Prophet ﷺ is meant, and al-Baghawi, al-Muyassar and Ma'arif al-Qur'an read it so. At-Tabari also has two reports from Qatada. In one, they recognise that Islam is the religion of Allah and that Muhammad ﷺ is His Messenger; in the other, only the Messenger ﷺ is named. Ibn Kathir's wording is this that you have brought them, spoken to the Prophet ﷺ.",
+            "bn": "এ তালিকায় আরও কিছু যোগ করা যায়। তাবারীতে ইবন জুরাইজ বলেন, উদ্দেশ্য নবী ﷺ। বাগাভী, মুয়াসসার ও মাআরিফুল কুরআনও এভাবেই পড়ে। কাতাদা থেকেও তাবারী দুটি বর্ণনা এনেছেন। একটিতে তারা চেনে যে ইসলাম আল্লাহর দ্বীন আর মুহাম্মাদ ﷺ আল্লাহর রাসূল; অন্যটিতে শুধু রাসূল ﷺ-এর কথা আছে। ইবন কাসীরের ভাষা নবী ﷺ-কে সম্বোধন করে: আপনি তাদের কাছে এই যা নিয়ে এসেছেন।"
+          },
+          {
+            "en": "This page leaves the answers side by side. The same opening words stand in 2:146, where the Ka'bah is among the answers; no commentary read here brings the Ka'bah into 6:20. The setting, this page suggests, may be why: the verses there speak of a direction of prayer, the verses here of one God and the Messenger who warns. What the answers share is the measure of the knowing, and the verse spends its one simile on that.",
+            "bn": "এ লেখা উত্তরগুলো পাশাপাশিই রেখে দিচ্ছে। একই শুরুর শব্দগুলো আছে ২:১৪৬ আয়াতে, সেখানে উত্তরগুলোর একটি হলো কাবা। এখানে পড়া কোনো তাফসীর ৬:২০ আয়াতে কাবার কথা আনেনি। এ লেখার ধারণা, কারণটা হয়তো প্রসঙ্গ: সেখানকার আয়াতগুলো কিবলা নিয়ে, আর এখানকার আয়াতগুলো এক আল্লাহ ও তাঁর সতর্ককারী রাসূলকে নিয়ে। সব উত্তরের মিল এক জায়গায়, চেনাটা কত পাকা। আয়াতের একমাত্র উপমাটি খরচ হয়েছে সেটুকু বোঝাতেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good News From Earlier Prophets",
+          "bn": "আগের নবীদের দেওয়া সুসংবাদ"
+        },
+        "p": [
+          {
+            "en": "How had they come to know? Ibn Kathir answers: through the reports they held from the messengers and prophets before. All the messengers, he says, gave good news of Muhammad ﷺ, of his being sent, his description, his land, the place he would migrate to and the description of his community. Qatada says in at-Tabari that they find him written with them in the Torah and the Injil. Ma'arif al-Qur'an lists his features, his home city, his later place of residence, his habits and morals, and adds that his Companions were described too.",
+            "bn": "তারা জানল কীভাবে? ইবন কাসীরের উত্তর: আগের রাসূল ও নবীদের যেসব খবর তাদের কাছে ছিল, সেখান থেকে। তিনি বলেন, সব রাসূলই মুহাম্মাদ ﷺ-এর সুসংবাদ দিয়ে গেছেন: তাঁকে পাঠানো হবে, তিনি কেমন হবেন, তাঁর দেশ কোনটি, কোথায় হিজরত করবেন, তাঁর উম্মত কেমন হবে। তাবারীতে কাতাদা বলেন, তাওরাত ও ইঞ্জিলে তারা তাঁকে নিজেদের কাছে লেখা পায়। মাআরিফুল কুরআন গুনে দেখায় তাঁর চেহারা, তাঁর শহর, পরের আবাস, স্বভাব ও চরিত্র। সঙ্গে জানায়, তাঁর সাহাবীদের বর্ণনাও সেখানে ছিল।"
+          },
+          {
+            "en": "These are the commentators' statements about what was known in that time. The article on 7:157 quotes what al-Bukhari records about the Prophet's ﷺ description in the Torah. This page makes no claim about what any community's scripture says today. It takes something narrower from these lines. On this reading, the people in view were not being asked to welcome a stranger. Someone they had been told to expect had arrived. Ibn Kathir calls it a plain and evident matter which the prophets had announced.",
+            "bn": "সে যুগে কী জানা ছিল, এগুলো সে সম্পর্কে তাফসীরকারদের কথা। তাওরাতে নবী ﷺ-এর বর্ণনা নিয়ে বুখারী যা এনেছেন, তা ৭:১৫৭ আয়াতের লেখায় উদ্ধৃত আছে। আজ কোনো সম্প্রদায়ের ধর্মগ্রন্থে কী আছে, এ লেখা সে বিষয়ে কোনো দাবি করে না। এখান থেকে নেওয়ার কথাটা আরও ছোট। এ ব্যাখ্যায় ওই মানুষগুলোকে কোনো অচেনা লোককে বরণ করতে বলা হচ্ছিল না। যাঁর আসার খবর তাদের আগেই দেওয়া ছিল, তিনি এসে গেছেন। ইবন কাসীর একে বলেন স্পষ্ট ও প্রকাশ্য বিষয়, নবীরা যার সুসংবাদ দিয়ে গিয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen From the Parent's Side",
+          "bn": "দেখাটা মা-বাবার দিক থেকে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an notices what the simile does not say. It does not say, as children recognise their parents. The recognition parents have is the most detailed and the most certain, it explains, because children are before them day and night and in every condition, and grow from infancy in their hands and laps. Children can never know their parents to that extent. So the comparison is taken from the side where the knowing is fullest.",
+            "bn": "উপমাটি কী বলেনি, মাআরিফুল কুরআনের চোখ সেদিকে। সন্তান যেমন মা-বাবাকে চেনে, এমন কথা আয়াতে নেই। এ তাফসীরের ব্যাখ্যায় মা-বাবার চেনাটাই সবচেয়ে খুঁটিনাটি, সবচেয়ে নিশ্চিত। সন্তান দিনরাত সব অবস্থায় তাঁদের চোখের সামনে থাকে, শিশুকাল থেকে বড় হয় তাঁদের হাতে আর কোলে। সন্তান মা-বাবাকে কখনো ততটা চিনতে পারে না। তাই তুলনাটি নেওয়া হয়েছে সেই দিক থেকে, যেখানে চেনা সবচেয়ে পূর্ণ।"
+          },
+          {
+            "en": "As-Sa'di says they have no doubt about it in any way, just as they do not confuse their children with others, and he singles out sons, who for the most part keep close to their fathers. Two related points are told elsewhere: al-Muyassar's likeness, of sons never mistaken for other children, under 6:21, and al-Qurtubi's question, why sons and not the self, under 2:146.",
+            "bn": "সা'দী বলেন, এ বিষয়ে তাদের কোনো দিক থেকেই সন্দেহ নেই, যেমন নিজের সন্তানকে তারা অন্যের সঙ্গে গুলিয়ে ফেলে না। তিনি আলাদা করে ছেলেদের কথা তোলেন, যারা বেশির ভাগ সময় বাবার কাছাকাছি থাকে। এর সঙ্গে জড়িত দুটি কথা অন্য লেখায় আছে: মুয়াসসারের তুলনা, যেখানে ছেলেদের অন্য শিশু বলে ভুল হয় না, ৬:২১ আয়াতে; আর কুরতুবীর প্রশ্ন, নিজেকে না বলে ছেলেকে কেন বলা হলো, ২:১৪৬ আয়াতে।"
+          },
+          {
+            "en": "The picture suggests something more, and it is this page's own thought. A father does not study his son in order to recognise him. The recognition comes of ordinary days spent near him, and nobody can say on which day it was complete. Something similar may happen to a person who keeps company with the Qur'an. After enough plain days with it, its voice is known at once.",
+            "bn": "ছবিটা থেকে আরও একটা কথা পাওয়া যায়, সেটা এ লেখার নিজের ভাবনা। ছেলেকে চিনবেন বলে কোনো বাবা তাকে মুখস্থ করতে বসেন না। পাশাপাশি কাটানো সাধারণ দিনগুলো থেকেই চেনাটা আসে, আর ঠিক কোন দিন তা পুরো হলো, কেউ বলতে পারে না। কুরআনের সঙ্গে যে ওঠাবসা করে, তার বেলাতেও হয়তো এমন কিছু ঘটে। সাদামাটা অনেকগুলো দিন পেরোলে এর কণ্ঠ শোনামাত্র চেনা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Converts Who Claimed Even More",
+          "bn": "যাঁরা আরও বেশি দাবি করলেন"
+        },
+        "p": [
+          {
+            "en": "In at-Tabari, Ibn Jurayj passes on what the people of Madinah related from those of the People of the Book who had accepted Islam. They swore that they knew the Prophet ﷺ better than their own sons, because of the description they found in the Book. The rest of the saying, given here only in outline, is that they could not be as certain of a son's descent. None of the speakers is named. Ma'arif al-Qur'an has a similar exchange between 'Umar (RA) and 'Abdullah ibn Salam (RA), with no source given there; the article on 2:146 mentions it too.",
+            "bn": "তাবারীতে ইবন জুরাইজ একটি কথা পৌঁছে দেন। আহলে কিতাবের যাঁরা ইসলাম গ্রহণ করেছিলেন, তাঁদের কাছ থেকে মদিনার লোকেরা এটি বর্ণনা করত। তাঁরা কসম করে বলেছিলেন, নিজের ছেলেদের চেয়েও তাঁরা নবী ﷺ-কে বেশি চেনেন, কারণ তাঁর বর্ণনা তাঁরা কিতাবে পান। কথার বাকি অংশ এখানে শুধু সারকথায়: ছেলের বংশ নিয়ে তাঁরা ততটা নিশ্চিত হতে পারেন না। বক্তাদের কারও নাম সেখানে নেই। মাআরিফুল কুরআনে উমর (রাঃ) ও আবদুল্লাহ ইবন সালাম (রাঃ)-এর মধ্যে কাছাকাছি একটি কথোপকথন আছে, সেখানে তার উৎস দেওয়া নেই; ২:১৪৬ আয়াতের লেখাতেও এর উল্লেখ আছে।"
+          },
+          {
+            "en": "These sayings weigh one kind of evidence against another. They are no remark on anyone's wife or mother, and they give nobody leave to question a child's descent. Ma'arif al-Qur'an also mentions Zayd ibn Sa'nah (RA), again with no source given. By its account, one described quality, forbearance, was left for him to confirm by a test, and after it he became a Muslim at once. This page only mentions these stories and rests nothing on them. As they are told, recognition carried people all the way to faith.",
+            "bn": "কথাগুলো এক ধরনের প্রমাণকে আরেক ধরনের প্রমাণের সঙ্গে মাপে। কারও স্ত্রী বা মা সম্পর্কে এগুলো কোনো মন্তব্য নয়, কোনো সন্তানের বংশ নিয়ে প্রশ্ন তোলার অনুমতিও এতে নেই। মাআরিফুল কুরআন যায়দ ইবন সা'নাহ (রাঃ)-এর কথাও বলে, এখানেও উৎস দেওয়া নেই। সেখানকার বিবরণে বর্ণিত গুণগুলোর একটি, সহনশীলতা, তাঁর পরখ করে দেখা বাকি ছিল। পরখ করার পর তিনি সঙ্গে সঙ্গে মুসলিম হয়ে যান। এ লেখা ঘটনাগুলো শুধু উল্লেখ করছে, এগুলোর উপর কিছু দাঁড় করাচ্ছে না। যেভাবে বলা হয়েছে, তাতে চেনাটা মানুষকে ঈমান পর্যন্ত পৌঁছে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pause Before the Loss",
+          "bn": "ক্ষতির কথার আগে বিরতি"
+        },
+        "p": [
+          {
+            "en": "Alladhina, those who, comes twice in the verse, and the question of grammar is how to join the second. At-Tabari takes it as a description of the first: the people given the Scripture, who recognise, are the ones who lost themselves. Al-Qurtubi, who limits the opening words to those who knew and were obstinate, gives this too. Then he allows another parsing, in which the second alladhina opens a sentence of its own and fa-hum la yu'minun, they do not believe, completes it. The same closing sentence ends 6:12, and the article there follows its grammar.",
+            "bn": "আল্লাযীনা, অর্থাৎ যারা, আয়াতে এসেছে দুবার। ব্যাকরণের প্রশ্ন হলো, দ্বিতীয়টিকে জুড়তে হবে কীভাবে। তাবারী একে প্রথমটির বিশেষণ ধরেন: যাদের কিতাব দেওয়া হয়েছে, যারা চেনে, তারাই নিজেদের হারিয়েছে। কুরতুবী শুরুর কথাগুলোকে সীমিত রাখেন তাদের মধ্যে, যারা জেনেও জেদ ধরেছিল; তিনিও এ গঠনের কথা বলেন। তারপর আরেকটি গঠনের সুযোগ রাখেন, যেখানে দ্বিতীয় আল্লাযীনা দিয়ে নতুন বাক্য শুরু হয়, আর ফাহুম লা ইউ'মিনূন, তারা ঈমান আনে না, সে বাক্য পূর্ণ করে। শেষের এ বাক্যটি দিয়েই ৬:১২ শেষ হয়েছে, সেখানকার লেখায় এর ব্যাকরণ দেখানো আছে।"
+          },
+          {
+            "en": "The choice affects who is being blamed. At-Tabari's parsing keeps the loss with people given the Scripture. The other states recognition by itself, and the loss, as this page reads it, falls on whoever the words fit. This page keeps both. Either way the loss is tied to not believing, so whoever recognised and believed is outside it.",
+            "bn": "কোনটা নেওয়া হলো, তার উপর নির্ভর করে দোষটা কার। তাবারীর গঠনে ক্ষতির কথাটা কিতাবপ্রাপ্তদের নিয়েই। অন্য গঠনে চেনার কথাটা আলাদা, আর এ লেখা যেভাবে পড়ে, ক্ষতি তারই, যার সঙ্গে বর্ণনাটা মেলে। এ লেখা দুটিই রাখছে। যেভাবেই পড়া হোক, ক্ষতির কথাটা ঈমান না আনার সঙ্গে বাঁধা। তাই যে চিনেছে এবং ঈমান এনেছে, সে এর বাইরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Themselves, the Thing They Lost",
+          "bn": "যা হারাল, তা তারা নিজেরাই"
+        },
+        "p": [
+          {
+            "en": "What is it to lose oneself? At-Tabari's first answer is that they destroyed themselves and threw themselves into the fire of Jahannam, by denying that Muhammad ﷺ is Allah's Messenger while truly knowing it. Then, under the words it has been said, he gives another: every servant has a place in the Garden and a place in the Fire, and on the Day of Resurrection the places are exchanged. Al-Baghawi glosses the phrase as they cheated themselves and explains it by that exchange. A hadith in Ibn Majah (4341), which he does not grade, speaks of two abodes; 23:11 gives its wording.",
+            "bn": "নিজেকে হারানো মানে কী? তাবারীর প্রথম উত্তর: তারা নিজেদের ধ্বংস করেছে, জাহান্নামের আগুনে ছুড়ে ফেলেছে, কারণ মুহাম্মাদ ﷺ যে আল্লাহর রাসূল, তা সত্যিই জেনেও তারা অস্বীকার করেছে। এরপর 'বলা হয়েছে' বলে তিনি আরেকটি ব্যাখ্যা আনেন: প্রত্যেক বান্দার একটি জায়গা জান্নাতে, একটি জাহান্নামে; কিয়ামতের দিন জায়গাগুলো অদলবদল হয়ে যাবে। বাগাভী কথাটির অর্থ করেন, তারা নিজেদের ঠকিয়েছে, আর তা বোঝান ওই অদলবদল দিয়েই। ইবন মাজাহর একটি হাদীসে (৪৩৪১) দুটি ঠিকানার কথা আছে, তিনি এর কোনো মান উল্লেখ করেননি; তার ভাষ্য ২৩:১১ আয়াতের লেখায়।"
+          },
+          {
+            "en": "As-Sa'di looks at purpose. They let slip what their selves were created for, faith and tawhid, and kept from them the favour of the glorious King; once faith is missing, he says, do not ask about the loss that follows. Ibn Kathir says they lost with every loss. At-Tabari also hears cause in the fa of fa-hum: because they lost themselves in this way, they do not believe. In ordinary loss the owner remains and the goods are gone. Here, as this page puts it, the owner is what has gone missing.",
+            "bn": "সা'দী তাকান উদ্দেশ্যের দিকে। যে জন্য তাদের সৃষ্টি, সেই ঈমান ও তাওহীদই তারা হাতছাড়া করেছে, আর মহিমাময় বাদশাহর অনুগ্রহ থেকে নিজেদের বঞ্চিত রেখেছে। তিনি বলেন, ঈমানই যখন নেই, তখন এরপরের ক্ষতির কথা আর জিজ্ঞেস কোরো না। ইবন কাসীর বলেন, তারা সব রকমের ক্ষতিতেই পড়েছে। ফাহুম শব্দের 'ফা'-তে তাবারী কারণও শোনেন: এভাবে নিজেদের হারিয়েছে বলেই তারা ঈমান আনে না। সাধারণ লোকসানে মালিক থাকে, মাল চলে যায়। এ লেখার ভাষায়, এখানে হারিয়ে গেছে মালিক নিজেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Emperor Who Was Expecting Him",
+          "bn": "যে সম্রাট তাঁর অপেক্ষায় ছিলেন"
+        },
+        "p": [
+          {
+            "en": "No commentary read here attaches a sound hadith to this verse. Two general narrations in al-Bukhari, not tied to it, show recognition in people's lives. In one (7), Ibn 'Abbas (RA) relates from Abu Sufyan (RA), not yet a Muslim at the time, how the emperor Heraclius questioned him about the Prophet ﷺ; the article on 6:33 gives part of that exchange. In the same speech, told here in gist, Heraclius says he had known that he would appear but had not thought he would come from Abu Sufyan's people, and that he would make the effort to meet him if he could reach him.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে সহীহ হাদীস জুড়ে দেয়নি। বুখারীর দুটি সাধারণ বর্ণনা, যা এ আয়াতের সঙ্গে বাঁধা নয়, মানুষের জীবনে চেনার ছবি দেখায়। একটিতে (৭) ইবন আব্বাস (রাঃ) বর্ণনা করেন আবু সুফিয়ান (রাঃ) থেকে, ঘটনার সময় যিনি মুসলিম হননি। সম্রাট হিরাক্লিয়াস তাঁকে নবী ﷺ সম্পর্কে প্রশ্ন করেছিলেন; সে কথোপকথনের একটি অংশ ৬:৩৩ আয়াতের লেখায় আছে। একই বক্তব্যে, এখানে শুধু সারকথায়, হিরাক্লিয়াস বলেন, তিনি জানতেন যে নবী ﷺ আবির্ভূত হবেন, তবে আবু সুফিয়ানের কওম থেকে হবেন, তা ভাবেননি। পৌঁছানোর উপায় থাকলে কষ্ট করে হলেও তিনি সাক্ষাতে যেতেন।"
+          },
+          {
+            "en": "These are a ruler's words, not a saying of the Prophet ﷺ. A sub-narrator adds that Heraclius later called his chiefs to pledge themselves to this Prophet ﷺ, and when they ran for the doors, told them he had only been testing them. What was in his heart is not ours to judge. In the other narration (1356), a sick Jewish boy, invited to Islam by the Prophet ﷺ, looks to his father; the father tells him to obey, and the boy accepts. The article on 2:119 gives the wording. The report does not say what that father knew.",
+            "bn": "কথাগুলো একজন শাসকের, নবী ﷺ-এর বাণী নয়। পরের এক বর্ণনাকারী যোগ করেন, হিরাক্লিয়াস পরে নিজের সর্দারদের এ নবী ﷺ-এর হাতে বাইয়াত হতে ডাকেন। তারা দরজার দিকে ছুটলে বলেন, তিনি কেবল তাদের পরখ করছিলেন। তাঁর অন্তরে কী ছিল, সে বিচার আমাদের নয়। অন্য বর্ণনায় (১৩৫৬) নবী ﷺ এক অসুস্থ ইহুদি কিশোরকে ইসলামের দাওয়াত দেন। ছেলেটি বাবার দিকে তাকায়, বাবা তাকে মেনে নিতে বলেন, আর সে ইসলাম গ্রহণ করে। ভাষ্যটি ২:১১৯ আয়াতের লেখায় আছে। ওই বাবা কী জানতেন, বর্ণনায় তা বলা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Recognising Is Not Enough",
+          "bn": "শুধু চেনা যখন যথেষ্ট নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: people given Scripture who recognised, and people who lost themselves and did not believe. It licenses nothing against any living person or community: no contempt for, or harm to, a Jewish or Christian neighbour, and no telling them that they secretly know and refuse. The Qur'an says of the People of the Book that they are not all alike (3:113), and the accounts above remember some of them for their faith. Who has lost himself is known to Allah.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তা-ই বর্ণনা করে, যা এর শব্দে আছে: কিতাব পাওয়া মানুষ, যারা চিনেছিল; আর এমন মানুষ, যারা নিজেদের হারিয়েছে, ঈমান আনেনি। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। ইহুদি বা খ্রিষ্টান প্রতিবেশীকে তুচ্ছ করা বা কষ্ট দেওয়ার যুক্তি এতে নেই; তারা মনে মনে জানে অথচ মানে না, মুখের উপর এ কথা বলারও নেই। কুরআন নিজেই আহলে কিতাব সম্পর্কে বলে, তারা সবাই সমান নয় (৩:১১৩)। উপরের বিবরণগুলোতে তাদের কয়েকজনের ঈমানের কথাও আছে। কে নিজেকে হারিয়েছে, তা আল্লাহই জানেন।"
+          },
+          {
+            "en": "Al-Muyassar explains the gap between recognising and believing in a few words: they followed their desires. That is a cause to look for at home. I can tell the moment my prayer turns hurried, and I know the name of the person I have wronged. I know which of my reasons are excuses. None of it needs more evidence. 6:33 speaks of certainty refused aloud, and 6:21 asks who does greater wrong than one who invents a lie about Allah or denies His signs. I can take one thing I already recognise and answer it today.",
+            "bn": "চেনা আর ঈমান আনার মাঝখানের ফাঁকটা মুয়াসসার অল্প কথায় বোঝায়: তারা নিজেদের খেয়ালখুশির পেছনে চলেছে। এ কারণ নিজের ঘরেই খুঁজে দেখার মতো। নামাযে কখন তাড়াহুড়ো ঢুকে পড়ে, আমি টের পাই। যার উপর অন্যায় করেছি, তার নামও জানি। আমার কোন যুক্তিগুলো আসলে অজুহাত, তা-ও জানি। এর কোনোটার জন্য নতুন প্রমাণ লাগে না। ৬:৩৩ আয়াতে আছে ভেতরে নিশ্চিত হয়েও মুখে অস্বীকারের কথা। ৬:২১ আয়াত জিজ্ঞেস করে, আল্লাহর নামে যে মিথ্যা বানায় বা তাঁর নিদর্শন অস্বীকার করে, তার চেয়ে বড় যালিম কে। আমি চেনা একটা জিনিস বেছে নিতে পারি, আর আজই তাতে সাড়া দিতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "6:21": {
     "sections": [
       {
