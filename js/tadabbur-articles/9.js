@@ -7983,6 +7983,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:71": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Believers' Answering Portrait",
+          "bn": "পাল্টা ছবিতে মুমিনরা"
+        },
+        "p": [
+          {
+            "en": "Wa-l-mu'minuna wa-l-mu'minatu ba'duhum awliya'u ba'd: the believing men and the believing women are allies of each other. Before this, 9:67 drew the hypocrite men and women in a few strokes, and the reflection there goes through them. 9:71 draws the other side. Ibn Kathir says that once Allah had mentioned the blameworthy traits of the hypocrites, He followed them with the praiseworthy traits of the believers. As-Sa'di says the believers are described with the opposite of what the hypocrites were described with.",
+            "bn": "ওয়াল মু'মিনূনা ওয়াল মু'মিনাতু বা'দুহুম আওলিয়াউ বা'দ: মুমিন পুরুষ আর মুমিন নারী একে অপরের মিত্র। এর আগে ৯:৬৭ আয়াতে অল্প কয়েকটি টানে মুনাফিক পুরুষ ও নারীদের ছবি আঁকা হয়েছে। সেই আয়াতের আলোচনায় টানগুলো একে একে দেখা হয়েছে। ৯:৭১ আঁকে উল্টো দিকটা। ইবন কাসীর বলেন, মুনাফিকদের নিন্দনীয় স্বভাবের কথা বলার পর আল্লাহ মুমিনদের প্রশংসনীয় গুণের কথা এনেছেন। সা'দীর কথায়, মুনাফিকদের যে বর্ণনা দেওয়া হয়েছিল, মুমিনদের বর্ণনা ঠিক তার বিপরীত।"
+          },
+          {
+            "en": "At-Tabari begins by saying who these people are: those who affirm Allah, His Messenger ﷺ and the verses of His Book. When he reaches the promise of mercy, he looks back to the earlier picture. The mercy is for those described here, he says, and not for the people of hypocrisy and denial, who forbid what is right, enjoin what is wrong, and close their hands so that Allah's due is not paid from their wealth. Set side by side, three deeds here answer three there.",
+            "bn": "এরা কারা, তাবারী শুরুতেই তা জানিয়ে দেন: যারা আল্লাহকে, তাঁর রাসূল ﷺ-কে আর তাঁর কিতাবের আয়াতগুলোকে সত্য বলে মানে। রহমতের ওয়াদায় পৌঁছে তিনি আবার আগের ছবিটার দিকে ফিরে তাকান। এই রহমত তাদের জন্য, যাদের গুণ এখানে বলা হলো। নিফাক আর অস্বীকারের লোকদের জন্য নয়, যারা ভালো কাজে বাধা দেয়, মন্দ কাজের হুকুম দেয়, আর হাত গুটিয়ে রাখে, ফলে তাদের সম্পদ থেকে আল্লাহর হক আদায় হয় না। পাশাপাশি রাখলে এখানকার তিনটি কাজ ওখানকার তিনটি কাজের জবাব হয়ে দাঁড়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Alike, or Allied?",
+          "bn": "একই রকম, নাকি একে অন্যের মিত্র?"
+        },
+        "p": [
+          {
+            "en": "The two portraits do not use the same words for the tie. Of the hypocrites 9:67 says ba'duhum min ba'd, they are of one another. Of the believers 9:71 says awliya'. Al-Qurtubi notices the change here. The believers' hearts, he says, are united in affection, love and sympathy. The other wording was used of the hypocrites because their hearts are at variance, though they are joined to one another in the ruling that covers them.",
+            "bn": "সম্পর্কটা বোঝাতে দুই ছবিতে একই শব্দ আসেনি। মুনাফিকদের বেলায় ৯:৬৭ বলে বা'দুহুম মিন বা'দ, তারা একে অপরের থেকে। মুমিনদের বেলায় ৯:৭১ বলে আওলিয়া। এ আয়াতের আলোচনায় কুরতুবী বদলটা খেয়াল করেন। তিনি বলেন, মুমিনদের অন্তর মায়া, ভালোবাসা আর সহমর্মিতায় এক হয়ে আছে। মুনাফিকদের জন্য অন্য শব্দ এসেছে, কারণ তাদের অন্তর পরস্পর আলাদা, তবে হুকুমের বেলায় তাদের একসঙ্গেই ধরা হয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, citing al-Qurtubi, carries the point further. Ties built on family cooperation or on self-interest do not last long, it says, and do not bring what a friendship of the heart brings. The believers' friendship is for Allah alone, so it stays the same in the open and in secret, in presence and in absence. As-Sa'di does not dwell on the change of word; he sums up the hypocrites, too, as allies of one another. For him the contrast lies in how each group is then described.",
+            "bn": "কুরতুবীর সূত্র ধরে মাআরিফুল কুরআন কথাটা আরও এগিয়ে নেয়। আত্মীয়তার লেনদেন বা নিজের স্বার্থের উপর দাঁড়ানো সম্পর্ক বেশি দিন টেকে না, আর অন্তরের বন্ধুত্ব যা দেয় তা-ও দিতে পারে না। মুমিনদের বন্ধুত্ব শুধু আল্লাহর জন্য। তাই প্রকাশ্যে ও গোপনে, সামনে ও আড়ালে তা একই থাকে। সা'দী শব্দের এই বদল নিয়ে কিছু বলেন না। সংক্ষেপে বলতে গিয়ে তিনি মুনাফিকদেরও একে অপরের মিত্র বলেছেন। তাঁর কাছে পার্থক্যটা ধরা পড়ে এর পরের বর্ণনায়, কোন দল কেমন তাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Helpers, and Hearts Made One",
+          "bn": "সাহায্যের হাত, এক হওয়া মন"
+        },
+        "p": [
+          {
+            "en": "Each commentator opens the word awliya' in his own terms. At-Tabari says they are one another's supporters and helpers, and al-Muyassar also says supporters. Ibn Kathir says they come to each other's aid and lend each other strength. Al-Baghawi names the ground they share along with the help: they are allies in religion, in being agreed on one word, in aid and in support. As-Sa'di lists love, allegiance, belonging and support.",
+            "bn": "আওলিয়া শব্দটা একেক মুফাসসির একেকভাবে খোলেন। তাবারী বলেন, তারা একে অপরের সাহায্যকারী ও সহযোগী। মুয়াসসারও বলে সাহায্যকারী। ইবন কাসীরের কথায়, তারা একজন আরেকজনের সাহায্যে এগিয়ে আসে, একজন আরেকজনকে শক্তি জোগায়। বাগাভী সাহায্যের সঙ্গে বলেন সেই জমিনের কথাও, যেখানে তারা একসঙ্গে দাঁড়ায়: দ্বীনে, এক কথায় একমত থাকায়, সহযোগিতায় ও সাহায্যে তারা মিত্র। সা'দীর তালিকায় আছে ভালোবাসা, আনুগত্যের বন্ধন, আপন হয়ে থাকা আর সাহায্য।"
+          },
+          {
+            "en": "Al-Qurtubi's gloss is the most inward of these: he speaks of hearts where at-Tabari speaks of helpers. None of them sets his gloss against the others, and both are needed: help can be given coldly, and a warm feeling can stay at home. Ma'arif al-Qur'an points to 19:96, which promises affection to those who believe and do good deeds, and explains it as a friendship Allah roots deep in their hearts. It then says, with regret, that ties between Muslims today serve worldly interests.",
+            "bn": "এগুলোর মধ্যে কুরতুবীর কথাই সবচেয়ে ভেতরের। তাবারী যেখানে বলেন সাহায্যকারীর কথা, তিনি সেখানে বলেন অন্তরের কথা। কেউ নিজের ব্যাখ্যাকে অন্যের বিপরীতে দাঁড় করাননি। আসলে দুটোই লাগে। মন না থাকলেও সাহায্য করা যায়, আবার মনভরা মায়া ঘরেই বসে থাকতে পারে। মাআরিফুল কুরআন দেখায় ১৯:৯৬ আয়াত, যেখানে ঈমানদার ও সৎকর্মশীলদের জন্য ভালোবাসার ওয়াদা আছে। তার ব্যাখ্যায় এ সেই বন্ধুত্ব, যার শিকড় আল্লাহ তাদের অন্তরের গভীরে গেঁথে দেন। এরপর সে আফসোস করে বলে, আজ মুসলিমদের সম্পর্কগুলো দুনিয়ার স্বার্থে চলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Building and a Body",
+          "bn": "এক ইমারত, এক শরীর"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains the alliance with two hadith that he cites from the Sahih. In the first, the believers are likened to a building whose parts hold each other firm, and the Prophet ﷺ laced his fingers together to show it. The reflection on 5:55 quotes it from al-Bukhari, from Abu Musa (RA). In the second, they are likened to a single body that loses its sleep and runs a fever when a limb is in pain. The reflection on 49:11 quotes it from Muslim, from an-Nu'man ibn Bashir (RA).",
+            "bn": "এই মিত্রতা বোঝাতে ইবন কাসীর সহীহ থেকে দুটি হাদীস আনেন। প্রথমটিতে মুমিনদের তুলনা এমন এক ইমারতের সঙ্গে, যার এক অংশ আরেক অংশকে শক্ত করে ধরে রাখে। নবী ﷺ নিজের এক হাতের আঙুল অন্য হাতের আঙুলে গেঁথে তা দেখিয়েছিলেন। ৫:৫৫ আয়াতের আলোচনায় হাদীসটি বুখারী থেকে উদ্ধৃত আছে, বর্ণনাকারী আবু মূসা (রাঃ)। দ্বিতীয়টিতে তুলনা এক দেহের সঙ্গে: এক অঙ্গে ব্যথা হলে গোটা শরীরের ঘুম চলে যায়, জ্বর আসে। ৪৯:১১ আয়াতের আলোচনায় তা মুসলিম থেকে উদ্ধৃত, বর্ণনাকারী নু'মান ইবন বাশীর (রাঃ)।"
+          },
+          {
+            "en": "Put side by side, the two pictures seem to match the two sides of awliya'; the comparison is ours, not a commentator's. In a building the help lies in the structure. Each part bears weight and is borne, and no single brick is the helper. In a body the help begins with feeling: the other limbs know of the pain before anyone has decided to be kind. The first is near to at-Tabari's supporters and helpers, the second to al-Qurtubi's love and sympathy.",
+            "bn": "পাশাপাশি রাখলে মনে হয়, দুটি ছবি আওলিয়া শব্দের দুই দিকের সঙ্গে মিলে যায়। এ তুলনা আমাদের, কোনো মুফাসসিরের নয়। ইমারতে সাহায্যটা থাকে গাঁথুনির ভেতরেই। প্রতিটি অংশ ভার বয়, আবার তার ভারও অন্যে বয়। কোন ইটটা সাহায্যকারী, আলাদা করে তা বলা যায় না। শরীরে সাহায্যের শুরু অনুভবে। দয়া করার কথা কেউ ভাবার আগেই বাকি অঙ্গগুলো ব্যথার খবর পেয়ে যায়। প্রথম ছবিটা তাবারীর সাহায্যকারী ও সহযোগীর কাছাকাছি, দ্বিতীয়টা কুরতুবীর ভালোবাসা ও সহমর্মিতার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far Ma'ruf Reaches",
+          "bn": "মারূফের সীমানা কত দূর"
+        },
+        "p": [
+          {
+            "en": "Ya'muruna bi-l-ma'rufi wa-yanhawna 'ani l-munkar: they enjoin what is right and forbid what is wrong. At-Tabari explains the first half as telling people to believe in Allah and His Messenger ﷺ and in what he brought from Allah. He relays from Abu al-'Aliyah a rule for the whole Qur'an: wherever Allah mentions this pair, enjoining right is a call out of shirk into Islam, and forbidding wrong is forbidding the worship of idols and devils. Al-Qurtubi passes on the same report in a shorter form.",
+            "bn": "ইয়া'মুরূনা বিল মা'রূফি ওয়া ইয়ানহাওনা আনিল মুনকার: তারা ভালো কাজের হুকুম দেয়, মন্দ কাজ থেকে নিষেধ করে। প্রথম অংশের ব্যাখ্যায় তাবারী বলেন, তারা মানুষকে আল্লাহ ও তাঁর রাসূল ﷺ-এর উপর ঈমান আনতে বলে, আর তিনি আল্লাহর কাছ থেকে যা এনেছেন তার উপরও। আবুল আলিয়া থেকে তিনি গোটা কুরআনের জন্য একটা সূত্র বর্ণনা করেন। আল্লাহ যেখানেই এই জোড়ার কথা বলেছেন, সেখানে ভালোর হুকুম মানে শিরক থেকে ইসলামের দিকে ডাকা, আর মন্দের নিষেধ মানে মূর্তি ও শয়তানের ইবাদত থেকে নিষেধ করা। কুরতুবীও বর্ণনাটি এনেছেন, আরও ছোট আকারে।"
+          },
+          {
+            "en": "Others keep that centre and widen the circle. For al-Qurtubi the right is worshipping Allah and affirming tawhid, with all that follows from it, and the wrong is idol worship, with all that follows from it. Al-Baghawi has faith, obedience and good on this side, and on the other shirk, disobedience and what the Law does not recognise. As-Sa'di goes widest. Ma'ruf gathers everything whose goodness is known: sound beliefs, righteous deeds and excellent character. Munkar is whatever runs against it, in belief, in deed or in character.",
+            "bn": "অন্যরা এই কেন্দ্র ঠিক রেখে বৃত্তটা বড় করেন। কুরতুবীর কাছে ভালো মানে আল্লাহর ইবাদত ও তাওহীদ, সঙ্গে তার পেছনে যা যা আসে সব। মন্দ মানে মূর্তিপূজা, সঙ্গে তার পেছনে যা যা আসে। বাগাভী এক পাশে রাখেন ঈমান, আনুগত্য ও কল্যাণ, অন্য পাশে শিরক, নাফরমানি আর শরীয়তে যার পরিচয় নেই। সবচেয়ে বড় বৃত্তটা সা'দীর। যা কিছু ভালো বলে জানা, মা'রূফ তার সবটাকে জড়ো করে: সঠিক আকীদা, নেক আমল, সুন্দর চরিত্র। আর আকীদায়, আমলে বা চরিত্রে যা কিছু এর উল্টো, তা-ই মুনকার।"
+          },
+          {
+            "en": "As-Sa'di then adds a line that turns the clause towards the speaker: the first to come under their command are they themselves. Read after awliya', that line matters. Whoever calls me to something good is an ally standing under the same call, not a judge looking down at me. Ibn Kathir sets 3:104 beside the clause, where a community is told to take up this work. The reflection there goes into who carries it and on what conditions.",
+            "bn": "এরপর সা'দী এমন একটা কথা জুড়ে দেন, যা বক্তার দিকেই ফিরে আসে: তাদের হুকুমের আওতায় সবার আগে পড়ে তারা নিজেরা। আওলিয়া শব্দের পরে পড়লে কথাটার ওজন বোঝা যায়। যে আমাকে ভালোর দিকে ডাকে, সে-ও একই ডাকের নিচে দাঁড়ানো এক মিত্র, উপর থেকে তাকানো কোনো বিচারক নয়। ইবন কাসীর এ অংশের পাশে আনেন ৩:১০৪ আয়াত, যেখানে একটি দলকে এ কাজ হাতে নিতে বলা হয়েছে। কাজটা কার, আর কী কী শর্তে, সে আলোচনা ওই আয়াতের লেখায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Prayer, Zakah and Fellow Believers",
+          "bn": "নামায, যাকাত ও পাশের মুমিন"
+        },
+        "p": [
+          {
+            "en": "Wa-yuqimuna s-salata wa-yu'tuna z-zakah: they establish the prayer and give the zakah. At-Tabari reads both as duties. They perform the obligatory prayer, and they give the obligatory zakah to those entitled to it. He relays from Ibn 'Abbas (RA) that the prayer here means the five prayers. Al-Qurtubi cites that view as well, and reasons that on this reading the zakah in the verse would be the obligatory zakah. Al-Baghawi, too, explains the prayer as obligatory.",
+            "bn": "ওয়া ইউকীমূনাস সালাতা ওয়া ইউ'তূনায যাকাত: তারা নামায কায়েম করে, যাকাত দেয়। তাবারী দুটোকেই ফরজ হিসেবে পড়েন। তারা ফরজ নামায আদায় করে, আর ফরজ যাকাত পৌঁছে দেয় তার হকদারদের কাছে। ইবন আব্বাস (রাঃ) থেকে তিনি বর্ণনা করেন, এখানে নামায মানে পাঁচ ওয়াক্ত নামায। কুরতুবীও এ মত এনেছেন। তা থেকে তিনি বলেন, সে হিসেবে এখানকার যাকাতও হবে ফরজ যাকাত। বাগাভীর ব্যাখ্যাতেও নামায মানে ফরজ নামায।"
+          },
+          {
+            "en": "Al-Qurtubi then records a different judgement from Ibn 'Atiyyah. In his view the praise is more telling if it is for voluntary acts, since whoever keeps up the voluntary is all the more likely to establish the obligatory. Al-Qurtubi leaves the two side by side, and so does this article. Ibn Kathir looks at what the pair of deeds does and not at how far it extends: they obey Allah, and they do good to His creation. One act turns to the Creator, and the other turns to people.",
+            "bn": "এরপর কুরতুবী ইবন আতিয়্যার ভিন্ন একটা মত তুলে ধরেন। তাঁর মতে প্রশংসাটা নফল আমলের জন্য হলে বেশি জোরালো হয়, কারণ যে নফল ধরে রাখে, ফরজ কায়েম করার সম্ভাবনা তার আরও বেশি। কুরতুবী দুটি মত পাশাপাশি রেখে দেন, এ লেখাও তা-ই করছে। ইবন কাসীর সীমা মাপতে যান না, তিনি দেখেন কাজ দুটি কী করে: তারা আল্লাহর আনুগত্য করে, আর তাঁর সৃষ্টির প্রতি সদাচরণ করে। একটি কাজের মুখ স্রষ্টার দিকে, অন্যটির মুখ মানুষের দিকে।"
+          },
+          {
+            "en": "A narration that none of the commentaries read here attaches to this verse joins the same two deeds to care for other believers. Al-Bukhari (57) records from Jarir ibn 'Abdullah (RA): \"I pledged to the Messenger of Allah ﷺ to establish the prayer, to give the zakah, and to show every Muslim sincere goodwill\" (our translation). Of the three promises, the last is about the people beside him, and it sets him against nobody else. This verse's allies are close to that: they pray, they give, and they do not leave each other without good counsel.",
+            "bn": "একটি হাদীসে এই দুই আমলের সঙ্গে অন্য মুমিনদের ভালো চাওয়ার কথাও আছে। এখানে পড়া কোনো তাফসীর অবশ্য একে এ আয়াতের সঙ্গে জোড়েনি। বুখারী (৫৭) জারীর ইবন আবদুল্লাহ (রাঃ) থেকে বর্ণনা করেন: \"আমি আল্লাহর রাসূল ﷺ-এর কাছে বাইআত করেছি নামায কায়েম করার, যাকাত দেওয়ার, আর প্রত্যেক মুসলিমের আন্তরিক কল্যাণ চাওয়ার\" (আমাদের অনুবাদ)। তিনটি ওয়াদা, আর শেষেরটি পাশের মানুষদের নিয়ে। এ ওয়াদা তাঁকে অন্য কারও বিপক্ষে দাঁড় করায় না। এ আয়াতের মিত্রদের ছবিও এর কাছাকাছি: তারা নামায পড়ে, দান করে, আর একে অপরকে ভালো কথা না বলে ছেড়ে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy Set Just Ahead",
+          "bn": "সামনে রাখা রহমত"
+        },
+        "p": [
+          {
+            "en": "Wa-yuti'una Allaha wa-rasulah: and they obey Allah and His Messenger. Ibn Kathir explains it as doing what He commands and leaving what He forbids, and at-Tabari says much the same of the commands of Allah and His Messenger ﷺ. Al-Qurtubi divides the clause: they obey Allah in the obligations, and His Messenger ﷺ in what he laid down for them as sunnah. As-Sa'di hears constancy in it, since they hold to this obedience always. Four deeds were named before it; this can take in all that they left unmentioned.",
+            "bn": "ওয়া ইউতীঊনাল্লাহা ওয়া রাসূলাহ: তারা আল্লাহ ও তাঁর রাসূলের আনুগত্য করে। ইবন কাসীরের ব্যাখ্যায় এর মানে তিনি যা হুকুম করেন তা করা, যা থেকে নিষেধ করেন তা ছেড়ে দেওয়া। আল্লাহ ও তাঁর রাসূল ﷺ-এর হুকুমের কথা বলতে গিয়ে তাবারীও প্রায় একই কথা বলেন। কুরতুবী অংশটাকে ভাগ করেন: ফরজ বিষয়ে তারা আল্লাহর আনুগত্য করে, আর রাসূল ﷺ তাদের জন্য যা সুন্নাহ করেছেন তাতে তাঁর আনুগত্য করে। সা'দী এতে শোনেন লেগে থাকার কথা, এই আনুগত্য তারা সব সময় ধরে রাখে। এর আগে চারটি কাজের নাম এসেছে। যা কিছু সেখানে বলা হয়নি, এই কথায় তার সবই ধরা যায়।"
+          },
+          {
+            "en": "Then the promise: ula'ika sa-yarhamuhumu Allah, those, Allah will have mercy on them. At-Tabari and al-Muyassar say what the mercy is: He rescues them from His punishment and admits them to His Garden. As-Sa'di speaks more broadly of being brought into His mercy and covered by His kindness. Al-Qurtubi stops at one letter, the sin of sa-yarhamuhum. It brings a delay into the promise, he says, so that souls may delight in hoping for it, and Allah's favour guarantees that it will be kept. 9:72 then says what has been promised.",
+            "bn": "এরপর ওয়াদা: উলাইকা সাইয়ারহামুহুমুল্লাহ, এদের প্রতিই আল্লাহ দয়া করবেন। দয়াটা কী, তাবারী ও মুয়াসসার তা বলে দেন: তিনি তাদের আযাব থেকে উদ্ধার করবেন, জান্নাতে দাখিল করবেন। সা'দীর কথা আরও ব্যাপক, তিনি তাদের নিজের রহমতে দাখিল করবেন, অনুগ্রহ দিয়ে ঢেকে দেবেন। কুরতুবী থামেন একটি হরফে, সাইয়ারহামুহুম শব্দের সীন। তিনি বলেন, ওয়াদার ভেতরে এ হরফ একটু বিলম্ব এনে দেয়, যাতে মন তার আশায় আনন্দ পায়। আর ওয়াদা যে পূরণ হবে, আল্লাহর অনুগ্রহই তার জামিন। কী ওয়াদা করা হয়েছে, ৯:৭২ তা খুলে বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Might Behind the Promise",
+          "bn": "ওয়াদার পেছনের পরাক্রম"
+        },
+        "p": [
+          {
+            "en": "Inna Allaha 'azizun hakim: indeed, Allah is Exalted in Might, Wise. At-Tabari links the might to those outside the promise. Allah is mighty in His retribution against whoever disobeys and disbelieves in Him; nothing holds Him back from it, no one can help against Him, and He is wise in it and in all His acts. Ibn Kathir links it to those inside. Whoever obeys Allah, He gives might, for might belongs to Allah, to His Messenger ﷺ and to the believers. He is wise, too, in allotting these qualities to the believers and the earlier ones to the hypocrites.",
+            "bn": "ইন্নাল্লাহা আযীযুন হাকীম: নিশ্চয় আল্লাহ পরাক্রমশালী, প্রজ্ঞাময়। তাবারী এই পরাক্রমকে জোড়েন ওয়াদার বাইরের লোকদের সঙ্গে। যে তাঁর নাফরমানি ও কুফরী করে, তাকে শাস্তি দিতে তিনি পরাক্রমশালী। কেউ তাঁকে ঠেকাতে পারে না, তাঁর বিপক্ষে কেউ সাহায্যও করতে পারে না। সেই শাস্তিতে এবং তাঁর সব কাজেই তিনি প্রজ্ঞাময়। ইবন কাসীর জোড়েন ভেতরের লোকদের সঙ্গে। যে আল্লাহর আনুগত্য করে, তিনি তাকে সম্মান ও শক্তি দেন, কারণ তা আল্লাহর, তাঁর রাসূল ﷺ-এর আর মুমিনদের। মুমিনদের এই গুণ দেওয়ায় আর মুনাফিকদের আগের স্বভাবগুলো দেওয়াতেও তিনি প্রজ্ঞাময়।"
+          },
+          {
+            "en": "Al-Jalalayn's gloss covers both directions: nothing can keep Him from fulfilling His promise and His threat, and He puts everything in its proper place. As-Sa'di joins the two names: He is strong and overpowering, and with that strength He is wise, setting each thing where it belongs, and so He is praised for what He creates and commands. Al-Muyassar is brief: mighty in His dominion, wise in His laws and rulings.",
+            "bn": "জালালাইনের ব্যাখ্যা দুই দিককেই ধরে: ওয়াদা হোক বা সতর্কবাণী, তা পূরণ করা থেকে কোনো কিছুই তাঁকে আটকাতে পারে না, আর তিনি সবকিছু ঠিক জায়গায় রাখেন। সা'দী নাম দুটিকে একে অপরের সঙ্গে জোড়েন। তিনি শক্তিমান, সবার উপর প্রবল, আর সেই শক্তির সঙ্গেই তিনি প্রজ্ঞাময়। যা যেখানে মানায় সেখানেই রাখেন, তাই তাঁর সৃষ্টি ও হুকুম দুটোর জন্যই তিনি প্রশংসিত। মুয়াসসার বলে অল্প কথায়: রাজত্বে তিনি পরাক্রমশালী, বিধান ও ফয়সালায় প্রজ্ঞাময়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Men and Women, Both Named",
+          "bn": "পুরুষ ও নারী, উভয়েরই নাম"
+        },
+        "p": [
+          {
+            "en": "The verse names the believing men and then the believing women, and as-Sa'di marks the point briefly, their males and their females, before he explains the alliance. The commentaries read here draw no ruling from the pairing at this place, and neither does this article. What can be said is what the words themselves say: the alliance, the five deeds and the promise of mercy are all stated of them together. 33:35 names men and women side by side as well, through a longer list of qualities.",
+            "bn": "আয়াতে মুমিন পুরুষদের নাম এসেছে, তারপর মুমিন নারীদের। মিত্রতার ব্যাখ্যায় যাওয়ার আগে সা'দী অল্প কথায় তা দেখিয়ে দেন: তাদের পুরুষেরা ও তাদের নারীরা। এখানে পড়া তাফসীরগুলো এ জায়গায় এই জোড়া থেকে কোনো বিধান বের করেনি, এ লেখাও করছে না। শব্দগুলো নিজেরা যতটুকু বলে, ততটুকুই বলা যায়: মিত্রতা, পাঁচটি কাজ আর রহমতের ওয়াদা, সবই বলা হয়েছে উভয়ের কথা একসঙ্গে ধরে। ৩৩:৩৫ আয়াতেও পুরুষ ও নারীর নাম পাশাপাশি এসেছে, গুণের আরও লম্বা এক তালিকা জুড়ে।"
+          },
+          {
+            "en": "This also needs saying plainly. The contrast with the hypocrites describes people as the text describes them. It is no label to fix on anybody, and it licenses nothing against any living person or community. Enjoining what is right gives nobody leave to force, spy on or shame a wife, a husband or a neighbour. Nor does being allies mean backing a believer in a wrong, or staying where you are being hurt. The verse that makes them allies also has them forbid what is wrong, and 5:8 commands justice even where there is dislike. The reflection on 5:2 tells how a brother is helped by being stopped.",
+            "bn": "এ কথাটাও সোজাসুজি বলা দরকার। মুনাফিকদের সঙ্গে এই তুলনা কিছু মানুষের বর্ণনা দেয়, আয়াত যেভাবে দিয়েছে সেভাবেই। কোনো মানুষের গায়ে সেঁটে দেওয়ার মতো তকমা এতে নেই, কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও নেই। ভালো কাজের হুকুম দেওয়ার নামে স্ত্রী, স্বামী বা প্রতিবেশীর উপর জোর খাটানো, গোপনে নজর রাখা বা তাকে লজ্জা দেওয়ার ছাড়পত্র কেউ পায় না। মিত্র হওয়া মানে অন্যায়ে কোনো মুমিনের পক্ষ নেওয়াও নয়, নিজে আঘাত পেতে থাকলে সেখানে পড়ে থাকাও নয়। যে আয়াত তাদের মিত্র বলেছে, সেই আয়াতেই তারা মন্দ কাজে নিষেধ করে। আর ৫:৮ হুকুম দেয়, অপছন্দ থাকলেও ইনসাফ করতে হবে। ভাইকে থামিয়ে দিয়েও কীভাবে তাকে সাহায্য করা যায়, ৫:২ আয়াতের আলোচনায় তা আছে।"
+          },
+          {
+            "en": "So the questions stay close to home. Who could say that I held them up this year? Whom do I lean on, and do they know it? When I last told someone what is right, was I standing under the same words, as as-Sa'di's line asks? Does my prayer leave me any kinder to the people beside me? O Allah, make us each other's allies for Your sake, and count us among those on whom You have promised to have mercy.",
+            "bn": "প্রশ্নগুলো তাই নিজের ঘরেরই। এ বছর কে বলতে পারবে যে আমি তাকে ধরে রেখেছিলাম? আমি কার উপর ভর করে আছি, আর সে কি তা জানে? শেষবার যখন কাউকে ভালো কাজের কথা বলেছি, সা'দীর কথামতো আমি নিজেও কি সেই কথার নিচে দাঁড়িয়েছিলাম? নামায কি আমাকে পাশের মানুষগুলোর প্রতি একটু বেশি দয়ালু করে? হে আল্লাহ, আপনার জন্যই আমাদের একে অপরের মিত্র বানিয়ে দিন, আর যাদের প্রতি দয়ার ওয়াদা আপনি করেছেন, আমাদেরও তাদের মধ্যে গণ্য করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "9:72": {
     "sections": [
       {

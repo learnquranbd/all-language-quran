@@ -79959,6 +79959,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Judge a plan by where it ends, not by how well it is laid. Harm arranged for others does not stay with them; leave it while you can, and mend what you have begun.",
     "lessonBn": "পরিকল্পনা কত নিখুঁত তা দিয়ে নয়, তার শেষ কোথায় তা দিয়ে বিচার করুন। অন্যের জন্য সাজানো ক্ষতি তার কাছেই থেমে থাকে না। সময় থাকতে সরে আসুন, যা শুরু করেছেন তা শুধরে নিন।"
+  },
+  "9:71": {
+    "reflectionEn": "A few verses earlier, hypocrite men and women were described as being of one another, urging what is wrong and keeping their hands closed. Here the believers answer that picture, men and women together, and the word between them changes: they are allies of one another. Then the verse shows the alliance at work. They speak for what is right and against what is wrong, they pray, they give, they obey Allah and His Messenger ﷺ. I like being helped far more than I like being corrected, yet a friend who does both has given me more. Could anyone call me an ally like that? And over all of them stands a promise: Allah will have mercy on them.",
+    "reflectionBn": "কয়েক আয়াত আগে মুনাফিক পুরুষ আর মুনাফিক নারীদের ছবি এসেছে। তারা একে অপরের থেকে, মন্দ কাজে উৎসাহ দেয়, হাত গুটিয়ে রাখে। এখানে মুমিনরা সেই ছবির জবাব, পুরুষ আর নারী একসঙ্গে। তাদের মাঝখানের শব্দটা বদলে যায়: তারা একে অপরের মিত্র। এরপর আয়াত দেখায়, এই মিত্রতা কাজে কেমন। তারা ভালোর পক্ষে কথা বলে, মন্দের বিপক্ষে কথা বলে, নামায কায়েম করে, দান করে, আল্লাহ ও তাঁর রাসূল ﷺ-এর কথা মানে। কেউ সাহায্য করলে আমার ভালো লাগে, ভুল ধরিয়ে দিলে ততটা লাগে না। অথচ যে বন্ধু দুটোই করে, সে-ই আমাকে বেশি দেয়। আমাকে কি কেউ এমন মিত্র বলতে পারবে? আর তাদের সবার উপরে আছে এক ওয়াদা: আল্লাহ তাদের প্রতি দয়া করবেন।",
+    "pointsEn": [
+      "Who among the believers could honestly say that I have been an ally to them this year?",
+      "When someone who cares about me points out a wrong, do I hear an ally or an enemy?",
+      "What good have I been urging on others that I have not yet begun myself?",
+      "Does my prayer leave me more generous with people, or do I keep the two apart?",
+      "Whom have I quietly left standing alone because helping them brings me nothing?"
+    ],
+    "pointsBn": [
+      "এ বছর আমি কার পাশে সত্যিকারের মিত্রের মতো দাঁড়িয়েছি? মুমিনদের মধ্যে কে সে কথা মন থেকে বলতে পারবে?",
+      "যে আমার ভালো চায় সে যখন কোনো ভুল ধরিয়ে দেয়, আমি কি তাকে মিত্র ভাবি, নাকি শত্রু?",
+      "কোন ভালো কাজের কথা আমি অন্যদের বলে বেড়াচ্ছি, অথচ নিজে এখনো শুরু করিনি?",
+      "নামায কি আমাকে মানুষের প্রতি আরও উদার করে, নাকি দুটোকে আমি আলাদা করে রাখি?",
+      "সাহায্য করলে আমার কোনো লাভ নেই বলে চুপচাপ কাকে একা ফেলে রেখেছি?"
+    ],
+    "lessonEn": "Be an ally to other believers and not only an acquaintance: help them, let them help you, and begin with yourself the good you call others to.",
+    "lessonBn": "মুমিনদের শুধু চেনা মানুষ হয়ে থাকবেন না, তাদের মিত্র হোন। তাদের সাহায্য করুন, তাদের সাহায্যও নিন, আর যে ভালোর দিকে অন্যকে ডাকেন তা নিজেকে দিয়েই শুরু করুন।"
   }
 };
 
