@@ -759,6 +759,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "48:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "Why He Was Sent to You",
+          "bn": "কেন তাঁকে পাঠানো হলো"
+        },
+        "p": [
+          {
+            "en": "Li-tu'minu bi-llahi wa rasulihi wa tu'azziruhu wa tuwaqqiruhu wa tusabbihuhu bukratan wa asila: so that you believe in Allah and His Messenger, support him, honour him, and glorify Him morning and evening. That is how several commentators read it. The Arabic is only eight words, and they do not stand alone. The first letter, li, so that, hangs on the verse before, where Allah tells His Prophet ﷺ that He has sent him as a witness, a bringer of good tidings and a warner (48:8). That verse says what he was sent as. This verse says what his coming asks of those who hear him.",
+            "bn": "লিতু'মিনূ বিল্লাহি ওয়া রাসূলিহী ওয়া তু'আযযিরূহু ওয়া তুওয়াক্কিরূহু ওয়া তুসাব্বিহূহু বুকরাতান ওয়া আসীলা: যাতে তোমরা আল্লাহ ও তাঁর রাসূলের প্রতি ঈমান আনো, তাঁকে সাহায্য করো, তাঁকে সম্মান করো, আর সকাল-সন্ধ্যা আল্লাহর তাসবীহ পড়ো। কয়েকজন তাফসীরকার আয়াতটি এভাবেই পড়েন। আরবিতে মাত্র আটটি শব্দ, তবে একা দাঁড়িয়ে নেই। প্রথম অক্ষর 'লি', মানে 'যাতে', ঝুলে আছে আগের আয়াতের সঙ্গে। সেখানে আল্লাহ তাঁর নবী ﷺ-কে বলেন, তিনি তাঁকে পাঠিয়েছেন সাক্ষী, সুসংবাদদাতা ও সতর্ককারী করে (৪৮:৮)। ওই আয়াত জানায় তিনি কী পরিচয়ে এসেছেন। এই আয়াত জানায়, যারা তাঁর কথা শোনে তাদের কাছে তাঁর আসার দাবি কী।"
+          },
+          {
+            "en": "As-Sa'di puts the link in plain words. Because the Messenger calls you and teaches you what benefits you, We sent him so that you would stand firm in belief in Allah and His Messenger; and that belief, he adds, brings with it obedience to them both in every matter. Ma'arif al-Qur'an also finds here the purpose of sending the Messenger ﷺ. It then counts three further qualities that should mark the believers: to support, to revere, and to pronounce Allah's purity morning and evening. Belief comes first, and three verbs show it at work.",
+            "bn": "সা'দী সম্পর্কটা সহজ কথায় খুলে দেন। রাসূল তোমাদের ডাকেন, যা তোমাদের উপকারে আসে তা শেখান। তাই আমি তাঁকে পাঠিয়েছি, যাতে তোমরা আল্লাহ ও তাঁর রাসূলের প্রতি ঈমানে অটল থাকো। তিনি যোগ করেন, এই ঈমান সব বিষয়ে তাঁদের দুজনেরই আনুগত্য দাবি করে। মাআরিফুল কুরআনও এখানে রাসূল ﷺ-কে পাঠানোর উদ্দেশ্য দেখে। তারপর মুমিনদের আরও তিনটি গুণ গোনে: সাহায্য করা, শ্রদ্ধা করা, আর সকাল-সন্ধ্যা আল্লাহর পবিত্রতা ঘোষণা করা। আগে আসে ঈমান, তারপর তিনটি ক্রিয়া দেখায় সেই ঈমান কীভাবে কাজ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Letter, Two Audiences",
+          "bn": "এক অক্ষরে দুই শ্রোতা"
+        },
+        "p": [
+          {
+            "en": "Who is being spoken to? The reciters differ by one letter at the head of each verb. Most reciters of the great cities, at-Tabari says, read all four with ta', and the sense is: that you may believe, antum ayyuha n-nas, you, O people. Others read all four with ya', that they may believe. On that reading, he explains, Allah says: We sent you as a witness to the creation, so that they may believe in Allah and His Messenger and support him. He calls both readings well known and sound in meaning. Whichever of them a reciter reads, he is right.",
+            "bn": "কথাটা বলা হচ্ছে কাকে? প্রতিটি ক্রিয়ার শুরুর একটি অক্ষর নিয়ে কারীদের পাঠ দুরকম। তাবারী বলেন, বড় শহরগুলোর অধিকাংশ কারী চারটিই পড়েন 'তা' দিয়ে। তখন অর্থ হয়, যাতে তোমরা ঈমান আনো, 'আনতুম আইয়ুহান নাস', হে মানুষ, তোমরা। অন্যরা চারটিই পড়েন 'ইয়া' দিয়ে: যাতে তারা ঈমান আনে। তাবারীর ব্যাখ্যায় এই পাঠে আল্লাহ বলছেন, আমি আপনাকে সৃষ্টির কাছে সাক্ষী করে পাঠিয়েছি, যাতে তারা আল্লাহ ও তাঁর রাসূলের প্রতি ঈমান আনে এবং তাঁকে সাহায্য করে। তাঁর মতে দুটি পাঠই সুপরিচিত, দুটির অর্থই সঠিক। কারী যেটিই পড়ুন, ঠিক পড়েছেন।"
+          },
+          {
+            "en": "The sources do not name quite the same people for the reading with ya'. At-Tabari names Abu Ja'far of Madina and Abu 'Amr. Al-Baghawi and al-Qurtubi name Abu 'Amr with Ibn Kathir, the reciter, who is not the commentator quoted below. Al-Qurtubi adds what two scholars preferred. Abu 'Ubayd chose they, because believers are spoken of on both sides of this verse, before it in 48:5 and after it in 48:10. Abu Hatim chose you.",
+            "bn": "'ইয়া' দিয়ে কারা পড়েছেন, সে তালিকা সব উৎসে পুরোপুরি এক নয়। তাবারী নাম নেন মদীনার আবু জা'ফর ও আবু আমরের। বাগাভী ও কুরতুবী আবু আমরের সঙ্গে নাম নেন ইবন কাসীরের। ইনি কারী ইবন কাসীর, নিচে যে তাফসীরকারের কথা আসবে তিনি নন। কে কোনটি পছন্দ করেছেন, কুরতুবী তা-ও জানান। আবু উবাইদ বেছে নেন 'তারা', কারণ এ আয়াতের দুই পাশেই মুমিনদের কথা আছে, আগে ৪৮:৫ আয়াতে আর পরে ৪৮:১০ আয়াতে। আবু হাতিম বেছে নেন 'তোমরা'।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Help, Honour, or Both?",
+          "bn": "সাহায্য, সম্মান, নাকি দুটোই?"
+        },
+        "p": [
+          {
+            "en": "On tu'azziruhu at-Tabari reports that the interpreters differed. One group hears honour in it. Ibn 'Abbas (RA) explains it as ijlal, reverence, and the next verb as ta'zim, magnifying; ad-Dahhak says all of this is magnifying and reverence. A second group hears help. Qatada says: support him; and in tuwaqqiruhu, he says, Allah commanded that he be held as a master and honoured. 'Ikrima makes the help concrete: they fight alongside him with the sword. Then, from Ibn Zayd, at-Tabari brings a further saying about the two verbs: obedience to Allah.",
+            "bn": "'তু'আযযিরূহু' শব্দটি নিয়ে তাবারী ব্যাখ্যাকারদের মতভেদ তুলে ধরেন। একদল এতে শোনেন সম্মান। ইবন আব্বাস (রাঃ) এর অর্থ করেন ইজলাল, মানে শ্রদ্ধা, আর পরের ক্রিয়ার অর্থ করেন তা'যীম, মানে মর্যাদা দেওয়া। দাহহাক বলেন, এ সবই মর্যাদা দেওয়া ও শ্রদ্ধা করা। আরেক দল শোনেন সাহায্য। কাতাদা বলেন, তাঁকে সাহায্য করো; আর 'তুওয়াক্কিরূহু' দিয়ে আল্লাহ আদেশ করেছেন তাঁকে নেতা মানতে ও মর্যাদা দিতে। ইকরিমা সাহায্যের একটা স্পষ্ট রূপ দেন: তারা তাঁর সঙ্গে তলোয়ার হাতে লড়ে। এরপর ইবন যায়দ থেকে তাবারী দুই ক্রিয়া নিয়ে আরেকটি কথা আনেন: আল্লাহর আনুগত্য।"
+          },
+          {
+            "en": "The other books carry both senses. Ibn Kathir has honour, from Ibn 'Abbas (RA) and several others. Al-Baghawi has aid him and support him. Al-Qurtubi gives honour from al-Hasan and al-Kalbi, support and defend him from Qatada, and obey him from some scholars of language; and he reports fighting alongside him from Ibn 'Abbas as well as from 'Ikrima. That last gloss speaks of those who stood beside the Prophet ﷺ in the battles of his own time. It licenses nothing against any living person or community.",
+            "bn": "অন্য তাফসীরগুলোতেও দুই অর্থই আছে। ইবন কাসীর ইবন আব্বাস (রাঃ) ও আরও একাধিক জন থেকে আনেন সম্মানের অর্থ। বাগাভী লেখেন, তাঁকে সহযোগিতা ও সাহায্য করা। কুরতুবী হাসান ও কালবী থেকে আনেন সম্মান, কাতাদা থেকে সাহায্য করা ও তাঁকে রক্ষা করা, আর কয়েকজন ভাষাবিদ থেকে তাঁর আনুগত্য করা। তাঁর সঙ্গে মিলে লড়ার অর্থটি তিনি ইকরিমার পাশাপাশি ইবন আব্বাস থেকেও বর্ণনা করেন। শেষের ব্যাখ্যাটি তাঁদের নিয়ে, যাঁরা নবী ﷺ-এর নিজের যুগের যুদ্ধে তাঁর পাশে দাঁড়িয়েছিলেন। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই।"
+          },
+          {
+            "en": "At-Tabari does not leave the list as a quarrel. These sayings, he writes, are close to one another in meaning, even if their wording differs. Ta'zir in this place is strengthening someone through support and help, and that does not happen except with obedience, honour and reverence. On 5:12, where the same verb is used for standing by Allah's messengers, he leans on this very verse to settle on support.",
+            "bn": "তাবারী তালিকাটাকে ঝগড়া বানিয়ে রেখে দেন না। তিনি লেখেন, ভাষা আলাদা হলেও কথাগুলোর অর্থ কাছাকাছি। এ জায়গায় তা'যীর মানে সাহায্য ও সহযোগিতা দিয়ে কাউকে শক্তি জোগানো, আর আনুগত্য, মর্যাদা ও শ্রদ্ধা ছাড়া তা হয় না। ৫:১২ আয়াতে আল্লাহর রাসূলদের পাশে দাঁড়ানোর কথায় একই ক্রিয়া এসেছে। সেখানেও তিনি এই আয়াতের উপর ভর করেই সাহায্যের অর্থটি বেছে নেন।"
+          },
+          {
+            "en": "Tuwaqqiruhu is the quieter partner. Ibn Kathir explains tawqir as respect, reverence and magnifying, and at-Tabari says nearly the same. Al-Qurtubi reports as-Suddi's gloss, hold him as a master, and adds that tawqir also means tarzin, treating as weighty. He then gives the honour a definite shape: you call him by messengership and prophethood, not by his bare name or his kunya. That courtesy is told more fully in the reflections on 24:63 and 49:2.",
+            "bn": "'তুওয়াক্কিরূহু' তুলনায় শান্ত শব্দ। ইবন কাসীর তাওকীরের অর্থ করেন শ্রদ্ধা, সম্মান ও মর্যাদা দেওয়া, তাবারীর কথাও প্রায় একই। কুরতুবী সুদ্দী থেকে আনেন, তাঁকে নেতা মানা। সঙ্গে যোগ করেন, তাওকীর মানে তারযীনও, অর্থাৎ ওজনদার মনে করা। তারপর সম্মানের একটা নির্দিষ্ট রূপ দেখান: তাঁকে ডাকতে হবে রিসালাত ও নবুওয়াতের পরিচয়ে, শুধু নাম বা কুনিয়া ধরে নয়। এই আদবের কথা আরও খুলে বলা আছে ২৪:৬৩ ও ৪৯:২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Whom Each Hu Returns",
+          "bn": "কোন সর্বনাম কার দিকে"
+        },
+        "p": [
+          {
+            "en": "Three of the verbs end in the same small sound, hu, him. About the last there is no dispute. At-Tabari says the pronoun in tusabbihuhu belongs to Allah alone and not to the Messenger. Al-Qurtubi says this is without disagreement, and Ma'arif al-Qur'an says there can be no other possibility. The question is about the two verbs before it, support and honour, and there the commentators part ways.",
+            "bn": "তিনটি ক্রিয়ার শেষে একই ছোট্ট ধ্বনি, 'হু', মানে তাঁকে। শেষেরটি নিয়ে কোনো বিতর্ক নেই। তাবারী বলেন, 'তুসাব্বিহূহু'-র সর্বনাম শুধু আল্লাহর জন্য, রাসূলের জন্য নয়। কুরতুবী বলেন, এ নিয়ে কোনো মতভেদ নেই। মাআরিফুল কুরআন বলে, এখানে অন্য কোনো সম্ভাবনাই নেই। প্রশ্নটা এর আগের দুই ক্রিয়া নিয়ে, সাহায্য ও সম্মান। সেখানেই তাফসীরকারদের পথ আলাদা হয়।"
+          },
+          {
+            "en": "The first reading gives those two to the Prophet ﷺ. Al-Baghawi says so directly, and as-Sa'di writes the Messenger ﷺ into his paraphrase. Al-Qurtubi puts it first and later names ad-Dahhak for it: part of the sentence returns to Allah and part to His Messenger. The other reading gives all three pronouns to Allah. Al-Qurtubi records it too, and says al-Qushayri chose it; the verbs then mean affirming that lordship is truly His and denying that He has any child or partner. The Muyassar also reads it so: support Allah by supporting His religion, magnify Him and glorify Him.",
+            "bn": "প্রথম পাঠে ওই দুটি নবী ﷺ-এর জন্য। বাগাভী সরাসরি তা-ই বলেন, আর সা'দী নিজের ব্যাখ্যায় রাসূল ﷺ-এর কথা স্পষ্ট করে বসিয়ে দেন। কুরতুবীও এটিই আগে আনেন, পরে এর পক্ষে দাহহাকের নাম নেন: বাক্যের কিছু অংশ আল্লাহর দিকে ফেরে, কিছু অংশ তাঁর রাসূলের দিকে। অন্য পাঠে তিনটি সর্বনামই আল্লাহর। কুরতুবী এটিও উল্লেখ করেন এবং বলেন, কুশাইরী এটি বেছে নিয়েছেন। তখন ক্রিয়া দুটির অর্থ হয়, রব হওয়া যে সত্যিই আল্লাহর, তা মানা, আর আল্লাহর কোনো সন্তান বা শরিক থাকার কথা অস্বীকার করা। মুয়াসসারও এভাবেই পড়ে: আল্লাহর দীনকে সাহায্য করে আল্লাহকে সাহায্য করো, তাঁকে মর্যাদা দাও, তাঁর তাসবীহ পড়ো।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an lays out the reasoning. Since the last pronoun is certainly Allah's, most, it says, take the first two as His as well, and the sense is to help His religion and His Messenger ﷺ and to revere Him. Others give the first two to the Messenger. A third group objects that this scatters the pronouns and makes the sentence harder to follow. The work ends the matter with Allah knows best, and it is left open here in the same way. Even on the reading that gives every pronoun to Allah, its paraphrase still has the believers helping His Messenger ﷺ.",
+            "bn": "মাআরিফুল কুরআন যুক্তিগুলো সাজিয়ে দেয়। শেষ সর্বনামটি যেহেতু নিশ্চিতভাবেই আল্লাহর, তাই তার ভাষ্যে অধিকাংশের মতে প্রথম দুটিও তাঁরই। তখন অর্থ হয়, আল্লাহর দীন ও তাঁর রাসূল ﷺ-কে সাহায্য করা এবং আল্লাহকে শ্রদ্ধা করা। অন্যরা প্রথম দুটি দেন রাসূলকে। তৃতীয় এক দলের আপত্তি, এতে সর্বনামগুলো ছড়িয়ে পড়ে, বাক্য বোঝা কঠিন হয়ে যায়। তাফসীরটি শেষ করে 'আল্লাহই ভালো জানেন' বলে, এখানেও প্রশ্নটা তেমনই খোলা রইল। সব সর্বনাম আল্লাহর ধরলেও তার ব্যাখ্যায় মুমিনেরা তাঁর রাসূল ﷺ-কে সাহায্য করছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Breath Between Two Rights",
+          "bn": "দুই হকের মাঝে একটু থামা"
+        },
+        "p": [
+          {
+            "en": "Those who divide the pronouns also tell the reciter where to breathe. Al-Baghawi says the first ones go back to the Prophet ﷺ, and here there is a waqf, a stop. Al-Qurtubi calls it a complete stop: you pause after tuwaqqiruhu, then begin afresh with wa tusabbihuhu, and glorify Him, meaning Allah. The pause does the work of a commentary. Whoever hears it will not carry the glorifying over to the Messenger ﷺ, and will not lose sight of the honour that is his.",
+            "bn": "যাঁরা সর্বনাম ভাগ করেন, তাঁরা কারীকে থামার জায়গাও দেখিয়ে দেন। বাগাভী বলেন, আগের সর্বনামগুলো নবী ﷺ-এর দিকে ফেরে, আর এখানে একটি ওয়াকফ, অর্থাৎ থামা আছে। কুরতুবী একে বলেন পূর্ণ বিরতি। 'তুওয়াক্কিরূহু'-র পরে থামবেন, তারপর নতুন করে শুরু করবেন 'ওয়া তুসাব্বিহূহু' থেকে: আর তাঁর তাসবীহ পড়ো, অর্থাৎ আল্লাহর। এই থামাটুকুই ব্যাখ্যার কাজ করে দেয়। যে শোনে, সে তাসবীহকে রাসূল ﷺ-এর দিকে টেনে নেয় না, আবার তাঁর প্রাপ্য সম্মানও চোখের আড়াল করে না।"
+          },
+          {
+            "en": "As-Sa'di turns the same division into a list of rights. In this verse, he says, Allah mentions the right shared between Him and His Messenger, which is belief in them both; the right particular to the Messenger, which is support and honour; and the right particular to Allah, which is glorifying Him and declaring His holiness, by prayer or by other means. He gives a reason for the second as well: honour him and fulfil his rights, for he has done you an immense favour. The reflection on 24:52 sets this verse beside its own line: obedience to both, fear of Allah alone.",
+            "bn": "একই ভাগকে সা'দী হকের তালিকায় সাজান। তিনি বলেন, এ আয়াতে আল্লাহ উল্লেখ করেছেন তাঁর ও তাঁর রাসূলের মধ্যে যে হক যৌথ, তা হলো দুজনের প্রতি ঈমান। যে হক শুধু রাসূলের, তা হলো সাহায্য ও সম্মান। আর যে হক শুধু আল্লাহর, তা হলো নামাযে বা অন্যভাবে তাঁর তাসবীহ পড়া ও পবিত্রতা ঘোষণা করা। দ্বিতীয়টির কারণও তিনি দেন: তাঁকে সম্মান করো, তাঁর হক আদায় করো, কারণ তোমাদের উপর তাঁর বিরাট অনুগ্রহ আছে। ২৪:৫২ আয়াতের আলোচনা এ আয়াতকে পাশে রেখে একই রকম রেখা দেখায়: আনুগত্য দুজনের, ভয় শুধু আল্লাহকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Only Verb With Hours",
+          "bn": "যে ক্রিয়ার সময় বাঁধা"
+        },
+        "p": [
+          {
+            "en": "What is this glorifying? Al-Qurtubi gives two views: declaring Allah free of everything ugly, or performing the prayer, which has tasbih in it. At-Tabari takes it as prayer: and pray to Him, that is, to Allah, in the mornings and the evenings. Al-Baghawi reads it the same way. As-Sa'di leaves room for both, and Ibn Kathir writes only that it means glorifying Allah, at the start of the day and its end. The two words for the times, bukra and asil, are weighed in the reflection on 76:25, and the same command in the one on 33:41 and 33:42.",
+            "bn": "এই তাসবীহ কী? কুরতুবী দুটি মত আনেন: সব মন্দ থেকে আল্লাহকে পবিত্র ঘোষণা করা, অথবা নামায আদায় করা, যার ভেতরে তাসবীহ আছে। তাবারী একে নামায ধরেন: তাঁর জন্য, অর্থাৎ আল্লাহর জন্য, সকালে ও সন্ধ্যায় নামায পড়ো। বাগাভীও তা-ই বলেন। সা'দী দুটিরই জায়গা রাখেন। ইবন কাসীর শুধু লেখেন, দিনের শুরুতে ও শেষে আল্লাহর তাসবীহ পড়া। সময়ের দুটি শব্দ, বুকরা ও আসীল, নিয়ে কথা আছে ৭৬:২৫ আয়াতের আলোচনায়। একই আদেশের কথা আছে ৩৩:৪১ ও ৩৩:৪২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "In these commentaries the two times belong to the glorifying; belief, support and honour are given no hour. A general narration in al-Bukhari (3445), not attached to this verse, guards the same line from the Prophet's ﷺ own side. He told people not to go to excess in praising him, as had been done with 'Isa (AS), the son of Maryam, and to call him the servant of Allah and His Messenger. Its wording is in the reflection on 5:75.",
+            "bn": "এই তাফসীরগুলোতে সময় দুটি তাসবীহের সঙ্গে জোড়া। ঈমান, সাহায্য ও সম্মানের জন্য কোনো সময় বলা হয়নি। বুখারীর একটি সাধারণ বর্ণনা (৩৪৪৫), যা এ আয়াতের সঙ্গে যুক্ত নয়, নবী ﷺ-এর নিজের দিক থেকে একই সীমা পাহারা দেয়। তিনি মানুষকে বলেছিলেন, মারইয়ামের ছেলে ঈসা (আঃ)-এর বেলায় যেমন হয়েছে, তাঁর প্রশংসায় তেমন বাড়াবাড়ি না করতে, আর তাঁকে আল্লাহর বান্দা ও তাঁর রাসূল বলতে। কথাগুলো আছে ৫:৭৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What 'Urwa Told Quraysh",
+          "bn": "কুরাইশকে উরওয়া যা বললেন"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. Yet al-Hudaybiyya, where the pledge of the next verse was given, has left a picture of such honour, from a visitor. In the long narration of al-Miswar ibn Makhrama and Marwan in Sahih al-Bukhari (2731), 'Urwa ibn Mas'ud, who came from Quraysh, watches the Companions, then goes back and tells his people (the reflection on 9:6 gives the gist): \"O people! By Allah, I have been to the kings and to Caesar, Khosrau and An- Najashi, yet I have never seen any of them respected by his courtiers as much as Muhammad is respected by his companions.\"",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে হাদীস জোড়েনি। তবে পরের আয়াতের বাইআত যেখানে হয়েছিল, সেই হুদাইবিয়া থেকেই এমন সম্মানের একটা ছবি পাওয়া যায়, আর তা আসে একজন আগন্তুকের মুখে। সহীহ বুখারীতে (২৭৩১) মিসওয়ার ইবন মাখরামা ও মারওয়ানের দীর্ঘ বর্ণনায় কুরাইশের দিক থেকে আসা উরওয়া ইবন মাসউদ সাহাবীদের লক্ষ করেন, তারপর ফিরে গিয়ে নিজের লোকদের বলেন (৯:৬ আয়াতের আলোচনায় এর সারকথা আছে): \"হে আমার কওম! আল্লাহর কসম, আমি রাজা-বাদশাহদের দরবারে গিয়েছি, গিয়েছি কায়সার, কিসরা ও নাজাশীর কাছে। আল্লাহর কসম, মুহাম্মাদের সঙ্গীরা মুহাম্মাদকে যতটা সম্মান করে, কোনো বাদশাহর সঙ্গীদের তাকে ততটা সম্মান করতে আমি কখনো দেখিনি।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "He then lists other things he saw, left out here, and a separate, later part closes the list: \"when they spoke, they would lower their voices and would not look at his face constantly out of respect.\" In the Arabic it is when he spoke, and the last words are ta'ziman lahu, out of ta'zim for him, the same noun the commentators use to explain this verse. The narration does not mention 48:9, so the likeness is only in the word. Still, what impressed a man who had seen royal courts was how people behaved around someone they loved and believed.",
+            "bn": "এরপর আরও যা যা দেখেছেন তার তালিকা দেন তিনি, সেটুকু এখানে বাদ রাখা হলো। তালিকা শেষ হয় পরের আলাদা একটি অংশে: \"তিনি কথা বললে তারা তাঁর সামনে নিজেদের গলা নামিয়ে ফেলে, আর তাঁর প্রতি সম্মানের কারণে তাঁর দিকে একদৃষ্টে তাকিয়ে থাকে না।\" (আমাদের অনুবাদ) আরবিতে শেষ শব্দগুলো 'তা'যীমান লাহু', তাঁর প্রতি তা'যীমের কারণে। এ আয়াত বোঝাতে তাফসীরকারেরা এই শব্দটিই ব্যবহার করেছেন। বর্ণনায় ৪৮:৯ আয়াতের উল্লেখ নেই, মিলটা শুধু শব্দে। তবু খেয়াল করার মতো, রাজদরবার দেখা একজন মানুষকে কী নাড়া দিয়েছিল। যাঁকে মানুষ ভালোবাসে ও বিশ্বাস করে, তাঁর চারপাশে তাদের আচরণ।"
+          },
+          {
+            "en": "A second voice speaks from inside. In Sahih Muslim (121), 'Amr ibn al-'As (RA), near death, remembers the time after his pledge: \"No one was dearer to me than the Messenger of Allah ﷺ, nor more majestic in my eyes than he, and I could not bear to fill my eyes with him, out of reverence for him\" (our translation). His word is ijlal, the gloss at-Tabari reports from Ibn 'Abbas (RA) on tu'azziruhu. This narration too is general and not attached to the verse.",
+            "bn": "দ্বিতীয় কণ্ঠটি ভেতরের মানুষের। সহীহ মুসলিমে (১২১) আমর ইবনুল আস (রাঃ) মৃত্যুর কাছাকাছি সময়ে তাঁর বাইআতের পরের দিনগুলো মনে করেন: \"আল্লাহর রাসূল ﷺ-এর চেয়ে প্রিয় আমার কাছে কেউ ছিল না, আমার চোখে তাঁর চেয়ে মহানও কেউ ছিল না। তাঁর প্রতি শ্রদ্ধার কারণে আমি চোখ ভরে তাঁকে দেখতে পারতাম না।\" (আমাদের অনুবাদ) তাঁর শব্দটি ইজলাল। 'তু'আযযিরূহু'-র অর্থে তাবারী ইবন আব্বাস (রাঃ) থেকে এই শব্দই এনেছেন। এ বর্ণনাও সাধারণ, আয়াতের সঙ্গে যুক্ত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Honour From This Distance",
+          "bn": "এত দূর থেকে সম্মান"
+        },
+        "p": [
+          {
+            "en": "No reader today can lower his voice in that gathering. Qatada says something close to this on 7:157, in at-Tabari's report: in helping and honouring him you have been preceded, and the best of you is whoever believes and follows the light sent down with him. What stays open is what this verse put first. Belief is open to all, and so is the courtesy of calling him Messenger and Prophet.",
+            "bn": "আজকের কোনো পাঠক সেই মজলিসে বসে গলা নামাতে পারবেন না। তাবারীর বর্ণনায় ৭:১৫৭ আয়াতে কাতাদা এর কাছাকাছি একটা কথা বলেন: তাঁকে সাহায্য ও সম্মান করায় অন্যরা তোমাদের আগে চলে গেছেন, আর তোমাদের মধ্যে সেরা সে, যে ঈমান আনে এবং তাঁর সঙ্গে নাযিল হওয়া নূরের অনুসরণ করে। এ আয়াত যা সবার আগে বলেছে, তা এখনো খোলা। ঈমানের দরজা সবার জন্য, তাঁকে রাসূল ও নবী বলে ডাকার আদবও।"
+          },
+          {
+            "en": "So the verse can be kept on an ordinary day in small ways. Say his name with the blessing that 33:56 asks of believers. When something he truly taught reaches you, give it weight before you give your opinion of it. Help what he brought by learning it with care and living it at home without harshness. Then keep the two ends of the day for the One who sent him. To honour the Messenger ﷺ and forget the Sender would leave the sentence half read, and so would the reverse.",
+            "bn": "তাই সাধারণ একটা দিনেও ছোট ছোট কাজে আয়াতটি মানা যায়। ৩৩:৫৬ আয়াত মুমিনদের যে দরুদ পড়তে বলে, সেই দরুদসহ তাঁর নাম নিন। তাঁর সত্যিকারের কোনো শিক্ষা আপনার কাছে পৌঁছালে নিজের মত দেওয়ার আগে তাকে গুরুত্ব দিন। তিনি যা এনেছেন তার পাশে দাঁড়ান: যত্ন করে শিখুন, আর ঘরে কঠোর না হয়ে সে অনুযায়ী চলুন। তারপর দিনের দুই প্রান্ত রাখুন তাঁর জন্য, যিনি তাঁকে পাঠিয়েছেন। রাসূল ﷺ-কে সম্মান করে যিনি পাঠিয়েছেন তাঁকে ভুলে গেলে বাক্যটা আধা পড়া হয়। উল্টোটা করলেও তা-ই।"
+          }
+        ]
+      }
+    ]
+  },
   "48:10": {
     "sections": [
       {

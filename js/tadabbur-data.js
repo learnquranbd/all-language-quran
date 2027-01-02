@@ -79641,6 +79641,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "On that Day the ground will have no bend to hide a detour; look honestly at the turns you are taking now, and walk straight wherever no mountain stands in the way.",
     "lessonBn": "সেদিনের জমিনে ঘুরপথ আড়াল করার মতো কোনো বাঁক থাকবে না। তাই আজ যে মোড়গুলো নিচ্ছেন সেগুলো সৎভাবে দেখুন, আর যেখানে পথ আটকে কোনো পাহাড় নেই সেখানে সোজা হাঁটুন।"
+  },
+  "48:9": {
+    "reflectionEn": "One short verse gathers what a believer owes. Believe in Allah and in His Messenger. Stand by the Messenger and hold him in honour. Glorify Allah when the day opens and when it closes. I notice how easily I keep one of these and drop another. I can say his name with love and let the morning pass without a word of glory to the One who sent him. I can keep my morning words and still treat his guidance as one opinion among many. The verse holds them in a single sentence. So what does honour look like on an ordinary day: in how I say his name, in how I receive what he taught, and in whom my first and last words are for?",
+    "reflectionBn": "ছোট্ট একটি আয়াতে মুমিনের দায়িত্বগুলো একসঙ্গে জড়ো হয়েছে। আল্লাহ ও তাঁর রাসূলের প্রতি ঈমান আনা। রাসূল ﷺ-এর পাশে দাঁড়ানো, তাঁকে সম্মান করা। দিনের শুরুতে আর শেষে আল্লাহর তাসবীহ পড়া। খেয়াল করি, এর একটা ধরে রেখে আরেকটা কত সহজে ছেড়ে দিই। ভালোবেসে তাঁর নাম নিই, অথচ যিনি তাঁকে পাঠিয়েছেন তাঁর তাসবীহ ছাড়াই সকালটা কেটে যায়। আবার সকালের জিকির ঠিক রাখি, কিন্তু তাঁর শেখানো কথাকে ধরি আর দশটা মতের একটা বলে। আয়াত সবকটিকে এক বাক্যে বেঁধে রাখে। তাহলে সাধারণ একটা দিনে সম্মানের চেহারা কেমন? কীভাবে তাঁর নাম নিই, তাঁর শিক্ষা কীভাবে গ্রহণ করি, আর আমার দিনের প্রথম ও শেষ কথাটা কার জন্য?",
+    "pointsEn": [
+      "When I hear or say the Prophet's name, does anything in me slow down, or does it pass like any other word?",
+      "Which teaching of his have I been treating as a suggestion, and what would giving it its proper weight change this week?",
+      "What did my tongue do first this morning, and what will it do last tonight?",
+      "How can I support what he brought inside my own home, with gentleness rather than with argument?",
+      "Do I keep honour for the Messenger and worship for Allah both alive, or has one of them gone quiet in me?"
+    ],
+    "pointsBn": [
+      "নবী ﷺ-এর নাম শুনলে বা নিলে আমার ভেতরে কিছু কি একটু থামে, নাকি আর দশটা শব্দের মতোই পার হয়ে যায়?",
+      "তাঁর কোন শিক্ষাকে আমি শুধু পরামর্শ ভেবে এসেছি? সেটাকে প্রাপ্য গুরুত্ব দিলে এ সপ্তাহে কী বদলাবে?",
+      "আজ সকালে আমার জিহ্বার প্রথম কাজ কী ছিল, আর রাতে শেষ কাজ কী হবে?",
+      "তিনি যা নিয়ে এসেছেন, নিজের ঘরে তর্ক না করে নরমভাবে তার পাশে দাঁড়াতে পারি কীভাবে?",
+      "রাসূলের জন্য সম্মান আর আল্লাহর জন্য ইবাদত, দুটোই কি আমার মধ্যে বেঁচে আছে, নাকি একটা চুপ হয়ে গেছে?"
+    ],
+    "lessonEn": "Believe in Allah and His Messenger, give the Messenger ﷺ his support and honour, and keep the morning and the evening for glorifying Allah alone.",
+    "lessonBn": "আল্লাহ ও তাঁর রাসূলের প্রতি ঈমান আনুন, রাসূল ﷺ-কে তাঁর প্রাপ্য সহযোগিতা ও সম্মান দিন, আর সকাল-সন্ধ্যা রাখুন শুধু আল্লাহর তাসবীহের জন্য।"
   }
 };
 
