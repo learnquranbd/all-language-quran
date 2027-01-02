@@ -9795,6 +9795,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:107": {
+    "sections": [
+      {
+        "h": {
+          "en": "Looking Across the Plain",
+          "bn": "প্রান্তরজুড়ে এক নজর"
+        },
+        "p": [
+          {
+            "en": "La tara fiha 'iwajan wa la amta: you will see in it no crookedness and no rise. Six Arabic words finish the answer that began in 20:105, where people asked about the mountains, and went on in 20:106, where the ground is left qa'an safsafa, a level plain. Those verses have their own reflections. This last line of the reply adds no new event. The verse stands on the ground that is left and looks across it.",
+            "bn": "লা তারা ফীহা ইওয়াজাও ওয়া লা আমতা: তাতে আপনি কোনো বাঁক দেখবেন না, কোনো উঁচুও না। ২০:১০৫ আয়াতে মানুষ পাহাড় নিয়ে প্রশ্ন করেছিল, সেখানেই জবাবের শুরু। ২০:১০৬ আয়াতে জমিন হয়ে গেল কাআন সাফসাফা, সমতল প্রান্তর। আরবির ছয়টি শব্দে এবার সেই জবাব শেষ হচ্ছে। ওই দুই আয়াতের আলাদা আলোচনা আছে। জবাবের এই শেষ লাইনে নতুন কোনো ঘটনা নেই। যে জমিন রয়ে গেল, আয়াতটি তার উপর দাঁড়িয়ে চারদিকে তাকাচ্ছে।"
+          },
+          {
+            "en": "Al-Qurtubi puts the link in terms of grammar: la tara, you will not see, stands in the place of a description, so the sentence describes the plain of 20:106. Ibn Kathir makes the same join with a short phrase, wa li-hadha qala, and for this reason He said. The plain was called level, and so the eye finds nothing uneven in it. At-Tabari ends his comment by going back to the same two words, qa'an safsafa, to sum up what this verse means.",
+            "bn": "কুরতুবী দুই আয়াতের যোগটা দেখান ব্যাকরণ দিয়ে। তাঁর কথায়, লা তারা বা 'আপনি দেখবেন না' অংশটি এখানে বিবরণের জায়গায় বসেছে, অর্থাৎ বাক্যটি ২০:১০৬ আয়াতের প্রান্তরেরই বর্ণনা। ইবন কাসীর একই যোগ দেখান ছোট্ট একটি কথায়: ওয়া লিহাযা কালা, আর এ কারণেই তিনি বলেছেন। প্রান্তরকে সমতল বলা হয়েছে, তাই চোখ সেখানে অসমান কিছু খুঁজে পায় না। তাবারীও আলোচনা শেষ করেন ওই দুটি শব্দেই ফিরে গিয়ে, কাআন সাফসাফা। এ আয়াতের সারকথা তাঁর কাছে সেখানেই।"
+          },
+          {
+            "en": "Who is the you? The reply was given to the Prophet ﷺ to pass on, and two of these commentators open the verb to anyone who looks. As-Sa'di paraphrases it with the words ayyuha n-nazir, O you who look, and al-Muyassar speaks of an-nazir ilayha, the one looking at it. Any pair of eyes will do. The ground is described by what a person standing there would fail to find.",
+            "bn": "'দেখবেন না' কথাটা কাকে বলা? জবাবটি নবী ﷺ-কে দেওয়া হয়েছে মানুষের কাছে পৌঁছে দিতে। তবে দুজন তাফসীরকার ক্রিয়াটিকে যেকোনো দর্শকের জন্য খুলে দেন। সা'দী ব্যাখ্যায় বলেন আইয়ুহান নাযির, হে দর্শক। মুয়াসসার বলে আন-নাযিরু ইলাইহা, যে সেই জমিনের দিকে তাকায়। অর্থাৎ যে কারও চোখ হলেই চলে। সেখানে দাঁড়িয়ে একজন মানুষ কী কী খুঁজে পাবে না, জমিনের বর্ণনা দেওয়া হচ্ছে তা দিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not One Raised Brick",
+          "bn": "একটা উঁচু ইটও নেই"
+        },
+        "p": [
+          {
+            "en": "What exactly will be missing? The first explanation at-Tabari lists pairs the two words as low ground and high ground. In its opening report, Ibn 'Abbas (RA) says 'iwaj is a valley and amt a rabiya, a hillock. Al-Hasan, in al-Baghawi, says 'iwaj is whatever sinks in the earth and amt whatever stands up among its hillocks. Ibn Kathir explains the verse the same way, and the reflection on 20:106 gives his sentence with the names he puts beside it.",
+            "bn": "ঠিক কী থাকবে না সেখানে? তাবারী প্রথমে যে ব্যাখ্যাটি আনেন, তাতে শব্দ দুটি এক জোড়া: নিচু জমিন আর উঁচু জমিন। এর শুরুর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, ইওয়াজ হলো উপত্যকা আর আমত হলো রাবিয়া, মানে টিলা। বাগাভীর কিতাবে হাসান বলেন, জমিনের যা নিচু হয়ে গেছে তা ইওয়াজ, আর টিলার মতো যা মাথা তুলে আছে তা আমত। ইবন কাসীরও আয়াতটি এভাবেই বোঝান। তাঁর কথা আর তিনি যাঁদের নাম নিয়েছেন, তা আছে ২০:১০৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Mujahid's gloss has come down in two orders. At-Tabari's report names the rise first and the dip second; al-Baghawi has the dip and then the rise. Anyone who wants to match each word to its partner will find the two books pointing opposite ways, yet the sense of the whole is the same in both. Al-Qurtubi also records from Ibn 'Abbas (RA) a very short saying that explains 'iwaj and amt as elevation.",
+            "bn": "মুজাহিদের ব্যাখ্যা এসেছে দুই রকম ক্রমে। তাবারীর বর্ণনায় আগে উঁচু, পরে নিচু। বাগাভীর বর্ণনায় আগে নিচু, পরে উঁচু। কোন শব্দের মানে কোনটা, তা মেলাতে গেলে দুই কিতাব দুই দিকে টানে। কিন্তু পুরো কথার অর্থ দুটিতেই এক। কুরতুবী ইবন আব্বাস (রাঃ) থেকে খুব ছোট আরেকটি কথাও আনেন, যেখানে ইওয়াজ ও আমতের ব্যাখ্যা করা হয়েছে উঁচু হওয়া দিয়ে।"
+          },
+          {
+            "en": "One report in at-Tabari leaves definitions and gives a picture. 'Ikrima says Ibn 'Abbas (RA) was asked about this verse and replied: \"It is the white earth, or he said: the smooth earth, on which there is no raised brick\" (our translation). A narrator was not sure which of two adjectives he had heard, and the report says so. These are a Companion's words about the verse, not a hadith of the Prophet ﷺ. The brick needs no dictionary. Beside a hill it is nothing, and on that plain not even so slight a rise will be found.",
+            "bn": "তাবারীর একটি বর্ণনা সংজ্ঞা ছেড়ে সরাসরি একটা ছবি দেয়। ইকরিমা বলেন, ইবন আব্বাস (রাঃ)-কে এ আয়াত নিয়ে জিজ্ঞেস করা হলে তিনি উত্তর দেন: \"সে হলো সাদা জমিন, অথবা তিনি বলেছেন মসৃণ জমিন, যার উপর উঁচু হয়ে থাকা একটা ইটও নেই\" (আমাদের অনুবাদ)। দুটি বিশেষণের কোনটি শুনেছিলেন, একজন বর্ণনাকারী নিশ্চিত ছিলেন না, আর বর্ণনায় সে কথা রয়ে গেছে। এগুলো আয়াতটি নিয়ে একজন সাহাবীর কথা, নবী ﷺ-এর হাদীস নয়। ইটের কথা বুঝতে অভিধান লাগে না। টিলার পাশে ইট কিছুই না। সেই প্রান্তরে অতটুকু উঁচুও পাওয়া যাবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Crack, a Hump, a Strap-Mark",
+          "bn": "ফাটল, কুঁজ আর ফিতার দাগ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not fold every saying into that explanation. He keeps others apart and gives each its chain. Through Ma'mar, Qatada reads 'iwaj as sad', a crack, and amt as akama, a mound. Through Sa'id, he explains amt as hadab, a hump. Ibn Kathir counts Qatada among those who said valley and hill; at-Tabari lets his words stand as a view of their own.",
+            "bn": "তাবারী সব কথাকে ওই এক ব্যাখ্যায় মিশিয়ে ফেলেন না। অন্য মতগুলো আলাদা রাখেন, প্রতিটির সনদও দেন। মা'মারের সূত্রে কাতাদা ইওয়াজকে বলেন সাদ', মানে ফাটল, আর আমতকে বলেন আকামা, মানে ঢিবি। সাঈদের সূত্রে তিনি আমতের ব্যাখ্যা করেন হাদাব দিয়ে, মানে কুঁজের মতো উঁচু। ইবন কাসীর কাতাদাকে ধরেছেন উপত্যকা আর টিলার দলে। তাবারী তাঁর কথাকে আলাদা মত হিসেবেই রেখেছেন।"
+          },
+          {
+            "en": "A second report from Ibn 'Abbas (RA) differs from the first. In it 'iwaj is mayl, a leaning, and amt is athar, a trace, like a shirak, the strap of a sandal. Al-Qurtubi has both sayings from him too, and does not choose between them. The first report speaks of valleys and hillocks, things that change a journey. Here it is something a foot would hardly notice, a mark as slight as a strap. Between them, the two reports cover the large and the small.",
+            "bn": "ইবন আব্বাস (রাঃ) থেকে আসা দ্বিতীয় বর্ণনাটি প্রথমটির চেয়ে আলাদা। সেখানে ইওয়াজ হলো মাইল, মানে কাত হওয়া। আর আমত হলো আসার, মানে দাগ, শিরাকের মতো। শিরাক হলো জুতার ফিতা। কুরতুবীও তাঁর থেকে দুটি কথাই এনেছেন, কোনোটিকে বেছে নেননি। প্রথম বর্ণনায় আছে উপত্যকা আর টিলা, যা পুরো সফরের পথ বদলে দেয়। দ্বিতীয়টিতে এমন কিছু যা পায়ে প্রায় টেরই পাওয়া যায় না, ফিতার মতো সরু এক দাগ। দুই বর্ণনা মিলিয়ে বড়ও বাদ যায় না, ছোটও না।"
+          },
+          {
+            "en": "Al-Qurtubi gathers several more. Ibn al-A'rabi takes 'iwaj as the winding of mountain passes, and Abu 'Amr says amt means small hills. Yaman turns the other way: amt is the cracks in the earth. A last saying, which as-Suli related, makes it a place, in open country or on a mountain, that is thick in some of its parts and thin in others. In the middle of the list al-Qurtubi puts the sense briefly: it is a level earth, with no dip in it and no rise.",
+            "bn": "কুরতুবী আরও কয়েকটি মত জড়ো করেন। ইবনুল আ'রাবীর কাছে ইওয়াজ হলো পাহাড়ি পথের আঁকাবাঁকা। আবূ আমর বলেন, আমত মানে ছোট ছোট টিলা। ইয়ামান যান উল্টো দিকে, তাঁর মতে আমত হলো জমিনের ফাটল। শেষ কথাটি আস-সূলীর বর্ণনা করা। সে মতে আমত এমন জায়গা, খোলা মাঠে হোক বা পাহাড়ে, যা কোথাও পুরু, কোথাও সরু। এই তালিকার মাঝখানে কুরতুবী সংক্ষেপে মূল কথাটি বলে দেন: এটি সমান জমিন, যাতে নিচুও নেই, উঁচুও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is the Earth Crooked Today?",
+          "bn": "আজকের জমিন কি তবে বাঁকা?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then chooses. For the first word he prefers mayl, leaning, because that is what 'iwaj is known to mean in the speech of the Arabs. The choice raises a question, and he puts it in the mouth of an objector: is there any crookedness in the earth today, that it should be said, you will see no crookedness in it on that Day? We can feel the puzzle ourselves. A valley or a hill can be pointed at, but what would it mean to call the ground itself crooked?",
+            "bn": "এরপর তাবারী নিজের মত বেছে নেন। প্রথম শব্দটির জন্য তাঁর পছন্দ মাইল, মানে কাত হওয়া বা সরে যাওয়া। কারণ আরবদের কথায় ইওয়াজ বলতে এটাই পরিচিত। কিন্তু এতে একটা প্রশ্ন ওঠে, আর সেটা তিনি এক আপত্তিকারীর মুখেই তুলে দেন: আজকের জমিনে কি কোনো বাঁক আছে যে বলতে হবে, সেদিন তাতে বাঁক দেখবেন না? ধাঁধাটা আমরাও টের পাই। উপত্যকা বা টিলা তো আঙুল দিয়ে দেখানো যায়। কিন্তু খোদ জমিনকে বাঁকা বলার মানে কী?"
+          },
+          {
+            "en": "His answer moves from the ground to the traveller. The meaning, he says, is that there will be no valleys or barriers in it to keep whoever looks, or whoever walks, from going straight. Today whoever takes a road across it has to bear sometimes right and sometimes left, because of the mountains, valleys and seas in it. On this reading the crookedness lies in the route the land forces on us. Once the barriers are gone, a road has no reason to bend.",
+            "bn": "উত্তরে তিনি জমিন থেকে নজর সরিয়ে আনেন পথিকের দিকে। তাঁর কথায়, সেদিন জমিনে এমন কোনো উপত্যকা বা বাধা থাকবে না, যা দর্শকের চোখকে বা পথিকের পাকে সোজা এগোতে বাধা দেয়। আজ যে মানুষ জমিনের কোনো পথ ধরে, পাহাড়, উপত্যকা আর সাগরের কারণে তাকে কখনো ডানে, কখনো বাঁয়ে ঘুরতে হয়। এই ব্যাখ্যায় বাঁকটা আসলে সেই পথে, যে পথে জমিন আমাদের চলতে বাধ্য করে। বাধা সরে গেলে রাস্তা বাঁকার আর কোনো কারণ থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rope Without Slack",
+          "bn": "ঢিলে নয় এমন দড়ি"
+        },
+        "p": [
+          {
+            "en": "For amt, at-Tabari goes to everyday speech. Among the Arabs, he says, the word means a bending and a weakness, and he reports sayings heard from them. A man stretched his rope until he left no amt in it, that is, no bend. A man filled his waterskin until he left no amt in it. He adds half a line of rajaz verse, about a ride whose pull has no amt in it, and explains the word there as feebleness and weakness.",
+            "bn": "আমত শব্দের খোঁজে তাবারী যান মানুষের রোজকার কথায়। তিনি বলেন, আরবদের কাছে এর মানে ভাঁজ হয়ে যাওয়া আর দুর্বলতা। তাদের মুখে শোনা কিছু কথাও তিনি আনেন। কেউ দড়ি এমনভাবে টানল যে তাতে কোনো আমত রাখল না, মানে কোনো ভাঁজ রইল না। কেউ মশক এমনভাবে ভরল যে তাতে কোনো আমত রাখল না। সঙ্গে রাজায ছন্দের একটি পঙ্‌ক্তিও দেন। সেখানে এমন এক চলার কথা, যার টানে কোনো আমত নেই। সেই আমতের ব্যাখ্যা তিনি করেন শিথিলতা আর দুর্বলতা দিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi has the waterskin as well: I filled the skin with a filling that has no amt in it, meaning no slackness. Straight after this he gives the sense of the word in the language as the raised place. So the word that describes a half-filled skin is also a word for ground. Set side by side, the two uses suggest one idea to us: a surface that has not been drawn even, whether it sags or swells.",
+            "bn": "মশকের কথাটি কুরতুবীর কাছেও আছে: আমি মশকটি এমন ভরা ভরলাম যে তাতে কোনো আমত নেই, মানে কোথাও ঢিলে নেই। ঠিক এর পরেই তিনি লেখেন, ভাষায় আমত মানে উঁচু জায়গা। তাহলে যে শব্দ আধভরা মশকের বেলায় চলে, তা জমিনের বেলাতেও চলে। দুটি ব্যবহার পাশাপাশি রাখলে আমাদের কাছে একটাই ভাব ধরা পড়ে: এমন এক পিঠ, যা টেনে সমান করা হয়নি, কোথাও ঝুলে আছে, নয়তো কোথাও ফুলে আছে।"
+          },
+          {
+            "en": "At-Tabari reasons from the idiom to his conclusion. If this is what amt means to them, the soundest explanation here is neither a rise nor a dip, because there is no dip except from a rise. His closing paraphrase denies three things: you will see in it no leaning away from the level, no rise and no dip; it is even and smooth. The idiom leaves the reader an image as well. This is land with no slack in it, like a rope pulled tight.",
+            "bn": "এই বাগধারা থেকেই তাবারী তাঁর সিদ্ধান্তে পৌঁছান। আরবদের কাছে আমতের মানে যদি এই হয়, তবে এখানে সবচেয়ে সঠিক ব্যাখ্যা হলো উঁচুও নয়, নিচুও নয়। কারণ কোথাও উঁচু না থাকলে নিচু বলে কিছু হয় না। শেষে তিনি তিনটি জিনিস নাকচ করে কথাটা গুছিয়ে বলেন: সমান থেকে সরে যাওয়া দেখবেন না, উঁচু দেখবেন না, নিচুও দেখবেন না; জমিনটি সমান আর মসৃণ। বাগধারাটি পাঠকের জন্য একটা ছবিও রেখে যায়। এ জমিন টানটান দড়ির মতো, কোথাও এতটুকু ঢিলে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nine Times, Once of Land",
+          "bn": "নয়বারের একবার জমিনের কথা"
+        },
+        "p": [
+          {
+            "en": "Counted with every ending it takes, the noun 'iwaj comes nine times in the Qur'an, and only here is it said of land. The reflection on 3:99 goes through the other eight. In five of them people seek it in Allah's way (3:99, 7:45, 7:86, 11:19 and 14:3), in two the Qur'an is free of it (18:1 and 39:28), and in 20:108 it is denied as the crowd follows the caller. Amt is rarer still: it occurs in this verse and nowhere else. That may be part of why the early teachers explained it in so many ways.",
+            "bn": "শেষের রূপ যা-ই হোক, সব মিলিয়ে গুনলে ইওয়াজ শব্দটি কুরআনে এসেছে নয়টি জায়গায়, আর জমিনের বেলায় শুধু এখানেই। বাকি আটটি জায়গা নিয়ে কথা আছে ৩:৯৯ আয়াতের আলোচনায়। তার পাঁচটিতে মানুষ আল্লাহর পথে এটা খোঁজে (৩:৯৯, ৭:৪৫, ৭:৮৬, ১১:১৯ ও ১৪:৩), দুটিতে বলা হয়েছে কুরআনে তা নেই (১৮:১ ও ৩৯:২৮), আর ২০:১০৮ আয়াতে মানুষের ভিড় যখন আহ্বানকারীর পেছনে চলে, তখনো বলা হয়েছে তা নেই। আমত আরও বিরল, এ আয়াত ছাড়া আর কোথাও শব্দটি নেই। প্রথম যুগের আলিমেরা যে একে এত ভাবে বুঝিয়েছেন, এটা হয়তো তার একটা কারণ।"
+          },
+          {
+            "en": "The vowel suits land too. Commenting on 14:3, at-Tabari and al-Qurtubi name the earth itself among the things that take 'iwaj, with an i. The reflection there sets out the rule and the twin word 'awaj, with an a, kept for upright things such as a wall. On 18:1 at-Tabari gives the road the same i, since a road is not an upright figure, and that sits well with the traveller in his answer here. So a single word serves for a bend in faith, in the ground and in the road.",
+            "bn": "শব্দের উচ্চারণও জমিনের সঙ্গে মেলে। ১৪:৩ আয়াতের আলোচনায় তাবারী ও কুরতুবী ই-কার দিয়ে ইওয়াজ বলার জিনিসগুলোর মধ্যে খোদ জমিনের নামও নেন। নিয়মটি আর তার জোড়া শব্দ আওয়াজ, যা আ-কার দিয়ে দেয়ালের মতো খাড়া জিনিসের বেলায় বলা হয়, দুটিই আছে ওই আয়াতের আলোচনায়। ১৮:১ আয়াতে তাবারী রাস্তার বেলাতেও একই ই-কার দেন, কারণ রাস্তা খাড়া হয়ে দাঁড়ানো কোনো জিনিস নয়। এখানে তাঁর উত্তরের পথিকের সঙ্গে কথাটা ভালোই মেলে। তাই দ্বীনের বাঁক, জমিনের বাঁক আর রাস্তার বাঁক, সবকিছুর জন্য শব্দ একটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Level for a Gathering",
+          "bn": "সমাবেশের জন্য সমান জমিন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di looks ahead to what the level ground is for: all creatures will stand on it in a single place, open to the caller's voice and to sight. Between them, the reflections on 20:105, 20:106 and 40:16 tell that more fully, so a mention is enough here. What this verse adds is a denial, and at-Tabari's answer shows its use. With no valley and no barrier left, nothing holds back whoever looks, and nothing holds back whoever walks.",
+            "bn": "সমান জমিনটা কীসের জন্য, সা'দী সেদিকে নজর দেন: সব সৃষ্টি তার উপর একটিই জায়গায় দাঁড়াবে, আহ্বানকারীর আওয়াজ আর দৃষ্টি, দুটির সামনেই খোলা। ২০:১০৫, ২০:১০৬ ও ৪০:১৬ আয়াতের আলোচনা মিলিয়ে এ কথা আরও বিস্তারিত আছে, তাই এখানে উল্লেখটুকুই যথেষ্ট। এ আয়াত যা যোগ করে তা হলো একটা 'নেই', আর সেটা কী কাজে আসে তা বোঝা যায় তাবারীর উত্তর থেকে। উপত্যকা নেই, বাধাও নেই, তাই যে তাকায় তাকে কিছু আটকায় না, যে হাঁটে তাকেও না।"
+          },
+          {
+            "en": "None of the commentaries read here brings a hadith of the Prophet ﷺ to explain this verse. Two general narrations describe a ground like it. In Sahih al-Bukhari (4712), from Abu Hurayra (RA), the earlier and later generations are gathered on a single plain, where a caller's voice reaches them all and sight takes them all in. In Sahih Muslim (2790), from Sahl ibn Sa'd (RA), nobody has a marker on that earth; the reflection on 14:48 gives the wording. Neither is a comment on 20:107.",
+            "bn": "এখানে যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটি এ আয়াতের ব্যাখ্যায় নবী ﷺ-এর কোনো হাদীস আনেনি। তবে দুটি সাধারণ হাদীসে এমন জমিনের কথা আছে। সহীহ বুখারীতে (৪৭১২) আবূ হুরায়রা (রাঃ)-এর বর্ণনায় আগের ও পরের সব মানুষকে এক প্রান্তরে জড়ো করা হবে, যেখানে ঘোষকের আওয়াজ সবার কানে পৌঁছাবে আর দৃষ্টি সবাইকে ধরতে পারবে। সহীহ মুসলিমে (২৭৯০) সাহল ইবন সা'দ (রাঃ)-এর বর্ণনায় সেই জমিনে কারও কোনো চিহ্ন থাকবে না। এর ভাষা ১৪:৪৮ আয়াতের আলোচনায় আছে। কোনোটিই ২০:১০৭ আয়াতের ব্যাখ্যা হিসেবে বলা নয়।"
+          },
+          {
+            "en": "The verse speaks about that Day. It makes no statement about the shape of the earth we live on now, and at-Tabari's answer takes today's mountains, valleys and seas for granted. Nor does it say how the change will come about. Whether that ground is this earth reshaped or another in its place is a question the scholars discuss under 14:48, and the reflection there keeps both sides.",
+            "bn": "আয়াতটি সেই দিনের কথা বলছে। আমরা এখন যে পৃথিবীতে আছি, তার আকার নিয়ে এখানে কোনো বক্তব্য নেই। তাবারীর উত্তরেও আজকের পাহাড়, উপত্যকা আর সাগরকে স্বাভাবিক বলেই ধরা হয়েছে। বদলটা কীভাবে ঘটবে, আয়াত তাও বলে না। সেই জমিন কি এই পৃথিবীরই নতুন রূপ, নাকি তার জায়গায় অন্য এক পৃথিবী, সে প্রশ্ন আলিমেরা আলোচনা করেছেন ১৪:৪৮ আয়াতে। ওই আয়াতের আলোচনায় দুই পক্ষের কথাই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Was There Really a Mountain?",
+          "bn": "পথে কি সত্যিই পাহাড় ছিল?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's traveller is worth keeping in mind. We live on the earth he describes, where anyone who sets out has to turn right and then left. Illness, debt, work and other people's needs all bend a life, and a bend in the road is no fault in the walker. The danger is subtler. Among so many turns we can lose the direction, and we can learn to call something an obstacle when it was only an excuse to go another way.",
+            "bn": "তাবারীর সেই পথিককে মনে রাখার মতো। তিনি যে জমিনের কথা বলেছেন, আমরা তাতেই থাকি। এখানে পথে নামলেই একবার ডানে, একবার বাঁয়ে ঘুরতে হয়। অসুখ, ঋণ, কাজ, অন্যের প্রয়োজন, সবই জীবনের পথ ঘুরিয়ে দেয়। রাস্তা বাঁকা হলে তাতে পথিকের দোষ নেই। বিপদটা অন্য জায়গায়। এত মোড়ের মধ্যে আমরা দিক হারিয়ে ফেলতে পারি। আবার যা ছিল শুধু অন্য দিকে যাওয়ার অজুহাত, তাকেও একসময় বাধা বলে ডাকতে শিখে যাই।"
+          },
+          {
+            "en": "So one honest habit is to ask of each turn whether the land required it. Did I go round the truth because a mountain stood there, or because going round was more comfortable? On the plain of this verse there is no hill to point to and no hollow to wait in. It is better to straighten the account now, with Allah and with anyone we have sent the long way round.",
+            "bn": "তাই একটা সৎ অভ্যাস হতে পারে প্রতিটি মোড়ে নিজেকে জিজ্ঞেস করা, জমিন কি সত্যিই এটা চেয়েছিল? আমি কি সত্যকে পাশ কাটিয়ে গেছি সামনে পাহাড় ছিল বলে, নাকি পাশ কাটানোটাই আরামের ছিল বলে? এ আয়াতের প্রান্তরে দেখানোর মতো কোনো টিলা নেই, অপেক্ষা করার মতো কোনো খাদও নেই। হিসাবটা তাই এখনই সোজা করে নেওয়া ভালো, আল্লাহর সঙ্গে, আর যাদের আমরা অকারণে ঘুরিয়েছি তাদের সঙ্গেও।"
+          },
+          {
+            "en": "The verse can also humble a person gently. Much of what makes us feel above others, or beneath them, belongs to this uneven earth, and the plain described here has no high ground and no low. For today, choose a matter in which you have been taking the long way and walk it straight. Say the thing plainly, return what is owed, or get up for the prayer when it is called. Ask Allah to keep your heart from leaning while the road still bends.",
+            "bn": "আয়াতটি মানুষকে আস্তে করে বিনয়ও শেখাতে পারে। যা আমাদের অন্যের চেয়ে উঁচু বা নিচু ভাবায়, তার অনেকটাই এই পৃথিবীর উঁচু-নিচু জমিন। এখানে যে প্রান্তরের কথা, তাতে এর কোনোটাই নেই। আজকের জন্য এমন একটা বিষয় বেছে নিন, যাতে এতদিন ঘুরপথে হাঁটছেন, আর সেটায় সোজা হাঁটুন। কথাটা পরিষ্কার করে বলুন, পাওনা ফিরিয়ে দিন, কিংবা আযান হলে নামাযের জন্য উঠে পড়ুন। পথ যতদিন বাঁকা, ততদিন অন্তরটা যেন কাত না হয়, আল্লাহর কাছে সেই দোয়া করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "20:108": {
     "sections": [
       {

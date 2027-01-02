@@ -79621,6 +79621,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No one but Allah could have sent this Book. Read it as His words to you, honour the revelation that came before it, and let its detail settle what you would otherwise guess.",
     "lessonBn": "এ কিতাব আল্লাহ ছাড়া আর কারও কাছ থেকে আসতে পারে না। একে আপনার রবের কথা হিসেবেই পড়ুন, আগের ওহিকে সম্মান করুন, আর যেখানে আন্দাজে চলতেন সেখানে এর স্পষ্ট কথা মেনে নিন।"
+  },
+  "20:107": {
+    "reflectionEn": "The mountains are gone and the ground has been left level. Now the verse looks across it and reports what the eye cannot find: no bend, no rise, no hollow. Here, every road makes me turn. I go round a hill, round a river, round a person I would rather not meet, and after enough turns I can forget where I was heading. Some of those turns the land demanded. Others I chose, and blamed on the land. On that plain there will be no slope to point at and no dip to wait in. So I want to look at my route while I am still walking it. Which of my detours had a mountain in the way, and which had only my own reluctance?",
+    "reflectionBn": "পাহাড়গুলো আর নেই, জমিন পড়ে আছে সমান হয়ে। আয়াতটি এবার সেই জমিনের উপর চোখ বোলায়, আর বলে দেয় চোখ সেখানে কী খুঁজে পাবে না: কোনো বাঁক নেই, উঁচু নেই, নিচুও নেই। এখানে প্রতিটি রাস্তা আমাকে ঘুরিয়ে নেয়। কখনো পাহাড় ঘুরে যাই, কখনো নদী, কখনো এমন কাউকে এড়িয়ে যাই যার মুখোমুখি হতে চাই না। ঘুরতে ঘুরতে একসময় ভুলেই যাই কোথায় যাচ্ছিলাম। কিছু মোড় জমিনই দাবি করেছিল। কিছু মোড় আমি নিজে বেছে নিয়েছি, আর দোষ দিয়েছি জমিনের। সেই প্রান্তরে দেখানোর মতো কোনো ঢাল থাকবে না, অপেক্ষা করার মতো কোনো খাদও না। তাই পথ চলতে চলতেই নিজের পথটা একবার দেখে নিতে চাই। আমার কোন ঘুরপথে সত্যিই পাহাড় ছিল, আর কোনটায় ছিল শুধু আমার অনিচ্ছা?",
+    "pointsEn": [
+      "Which long way round am I taking at the moment, and what is really standing in the straight one?",
+      "When did I last blame my circumstances for a turn that I had chosen myself?",
+      "Is there someone I have sent the long way round, when a plain answer would have been kinder?",
+      "What do I lean on to feel higher than other people, and what would be left of it on level ground?",
+      "If my week were laid out flat where anyone could look across it, which part would I want to put right first?"
+    ],
+    "pointsBn": [
+      "এখন আমি কোন ঘুরপথে হাঁটছি? সোজা পথটায় আসলে কী দাঁড়িয়ে আছে?",
+      "নিজের বেছে নেওয়া কোনো মোড়ের জন্য শেষ কবে পরিস্থিতিকে দোষ দিয়েছি?",
+      "এমন কেউ কি আছে, যাকে আমি অকারণে ঘুরিয়েছি, অথচ একটা সোজা উত্তর দিলেই তার উপকার হতো?",
+      "অন্যদের চেয়ে নিজেকে উঁচু ভাবতে আমি কীসের উপর ভর দিই? সমান জমিনে তার কতটুকু টিকবে?",
+      "আমার এ সপ্তাহটা যদি খোলা মাঠের মতো বিছিয়ে দেওয়া হতো, যেখানে যে কেউ তাকালে সব দেখতে পায়, তবে সবার আগে কোন অংশটা ঠিক করতে চাইতাম?"
+    ],
+    "lessonEn": "On that Day the ground will have no bend to hide a detour; look honestly at the turns you are taking now, and walk straight wherever no mountain stands in the way.",
+    "lessonBn": "সেদিনের জমিনে ঘুরপথ আড়াল করার মতো কোনো বাঁক থাকবে না। তাই আজ যে মোড়গুলো নিচ্ছেন সেগুলো সৎভাবে দেখুন, আর যেখানে পথ আটকে কোনো পাহাড় নেই সেখানে সোজা হাঁটুন।"
   }
 };
 
