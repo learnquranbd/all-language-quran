@@ -8487,6 +8487,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:71": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Other Possibility, Said Aloud",
+          "bn": "অন্য সম্ভাবনাটিও বলা হলো"
+        },
+        "p": [
+          {
+            "en": "The verse before this one, 8:70, gave the captives of Badr a hopeful message: if Allah knows good in your hearts, He will give you better than what was taken from you, and forgive you. Now comes the other possibility. Wa-in yuridu khiyanataka: and if they intend to betray you. Ash-Shawkani describes the turn: having told of the recompense for those in whose hearts good is known, Allah mentions those among them who are the opposite. Al-Biqa'i hears an unspoken half before it: if they are true to you and accept Allah's good news, He will keep His word to them.",
+            "bn": "আগের আয়াত, ৮:৭০, বদরের বন্দীদের আশার কথা শুনিয়েছিল: আল্লাহ যদি তোমাদের অন্তরে ভালো কিছু জানেন, তবে যা নেওয়া হয়েছে তার চেয়ে ভালো কিছু দেবেন, আর ক্ষমা করবেন। এবার আসে অন্য সম্ভাবনাটি। ওয়া ইন ইউরীদূ খিয়ানাতাকা: আর যদি তারা আপনার সঙ্গে খিয়ানত করতে চায়। শাওকানী এই মোড়টা দেখিয়ে দেন: যাদের অন্তরে ভালো আছে তাদের প্রতিদানের কথা বলার পর আল্লাহ বলছেন তাদের কথা, যারা এর উল্টো। বিকাঈ এর আগে একটি না-বলা অংশ শোনেন: তারা যদি আপনার সঙ্গে সত্য থাকে আর আল্লাহর সুসংবাদ কবুল করে, তবে তিনিও তাদের দেওয়া কথা পূরণ করবেন।"
+          },
+          {
+            "en": "Who is meant to hear it? Ma'arif al-Qur'an says a doubt remained that some prisoners who had become Muslim might turn away once back in Makkah and do harm, and this verse removed it. Abu as-Su'ud calls the words a consolation for the Prophet ﷺ, a promise to him and a warning to them. Ibn 'Atiyya takes them as something he was told to say to the captives. Ibn 'Ashur joins the two: Allah speaks to His Messenger ﷺ to set his heart at rest, and so that he may pass the meaning on to them.",
+            "bn": "কথাটা কাকে শোনানো? মাআরিফুল কুরআন বলে, একটা খটকা রয়ে গিয়েছিল: মুসলিম হয়ে যাওয়া কিছু বন্দী মক্কায় ফিরে মুখ ফিরিয়ে নিতে পারে, ক্ষতিও করতে পারে। এ আয়াত সেই খটকা দূর করে। আবুস সুঊদের মতে এ হলো নবী ﷺ-এর জন্য সান্ত্বনা: তাঁর জন্য ওয়াদা, আর তাদের জন্য সতর্কবাণী। ইবন আতিয়্যা বলেন, কথাগুলো বন্দীদের জানিয়ে দিতে তাঁকে আদেশ করা হয়েছে। ইবন আশূর দুটি কথাকে মেলান: আল্লাহ তাঁর রাসূল ﷺ-কে সম্বোধন করছেন তাঁর মন শান্ত করতে, আর যাতে তিনি এর মর্ম তাদের কাছে পৌঁছে দেন।"
+          },
+          {
+            "en": "First, the limits. The verse speaks of captives taken in one battle, after they had marched out to fight the Prophet ﷺ. It licenses nothing against any living person or community. It gives nobody leave today to hold, harm or trade a human being, or to call someone a traitor on suspicion, and it does not praise captivity.",
+            "bn": "সীমাটা শুরুতেই বলে রাখা দরকার। আয়াতটি একটি যুদ্ধে ধরা পড়া বন্দীদের কথা বলে, যারা নবী ﷺ-এর বিরুদ্ধে লড়তে বেরিয়েছিল। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজ কোনো মানুষকে আটকে রাখা, কষ্ট দেওয়া বা কেনাবেচা করার, কিংবা শুধু সন্দেহের বশে কাউকে বিশ্বাসঘাতক বলার অধিকার এতে কেউ পায় না। বন্দিত্বের প্রশংসাও এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Their Words Were Betrayal",
+          "bn": "কথাগুলো যদি খিয়ানত হয়"
+        },
+        "p": [
+          {
+            "en": "Most commentators, Abu Hayyan says, take 'they' to be the captives, the nearest people mentioned. He also records an unnamed view that the word goes back to those of 8:61 who leaned towards peace: if they mean to betray you by a show of peace. That thought is followed under 8:62. Al-Biqa'i keeps the word wide: the captives and the disbelievers all together, or even a single one of them.",
+            "bn": "আবু হাইয়ান বলেন, অধিকাংশের মতে 'তারা' মানে বন্দীরা, কারণ সবচেয়ে কাছে তাদেরই কথা এসেছে। নাম না নিয়ে তিনি আরেকটি মতও জানান: শব্দটি ফিরে যায় ৮:৬১ আয়াতের সেই লোকদের দিকে, যারা সন্ধির দিকে ঝুঁকেছিল। অর্থাৎ সন্ধি দেখিয়ে তারা যদি আপনার সঙ্গে খিয়ানত করতে চায়। সে কথা আছে ৮:৬২ আয়াতের আলোচনায়। বিকাঈ শব্দটিকে খোলা রাখেন: বন্দীরা ও কাফিররা সবাই, কিংবা তাদের যেকোনো একজন।"
+          },
+          {
+            "en": "At-Tabari carries a report from Ibn 'Abbas (RA), through 'Ata' al-Khurasani, that names al-'Abbas (RA) and his companions. They had said that they believed, and that they would be sincere to the Prophet ﷺ against their own people. The report then explains the verse with a condition: if that saying of theirs was betrayal. It does not say that it was. Al-Qurtubi completes the other side: if it was good, and Allah knows it to be so, He accepts it from them, repays them with better and forgives what went before.",
+            "bn": "তাবারী আতা আল-খুরাসানীর সূত্রে ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা আনেন, তাতে আব্বাস (রাঃ) ও তাঁর সঙ্গীদের নাম আছে। তাঁরা বলেছিলেন যে তাঁরা ঈমান এনেছেন, আর নিজেদের গোত্রের মোকাবিলায় নবী ﷺ-এর হিতকামী থাকবেন। এরপর বর্ণনাটি আয়াতের ব্যাখ্যা দেয় শর্ত দিয়ে: তাঁদের সেই কথা যদি খিয়ানত হয়ে থাকে। খিয়ানত ছিলই, এমন কথা সেখানে নেই। কুরতুবী অন্য দিকটা পুরো করেন: কথাটা যদি ভালো হয়, আর আল্লাহ তা জানেন, তবে তিনি তা কবুল করবেন, এর চেয়ে ভালো বদলা দেবেন, আগের সব ক্ষমা করবেন।"
+          },
+          {
+            "en": "We notice what that 'if' protects. Some captives had made a claim nobody around them could test. The verse does not say whether any of them was lying, and it names no one. Al-'Abbas (RA), whose ransom and hope are told under 8:70, is honoured as the Prophet's ﷺ uncle and Companion, and nothing in this sentence is a judgement against him.",
+            "bn": "এই 'যদি' কী আগলে রাখে, তা আমাদের চোখে পড়ে। কিছু বন্দী এমন এক দাবি করেছিলেন, যা যাচাই করার উপায় আশপাশের কারও ছিল না। তাঁদের কেউ মিথ্যা বলছেন কি না, আয়াতটি তা বলে না, কারও নামও নেয় না। আব্বাস (রাঃ)-এর মুক্তিপণ আর আশার কথা আছে ৮:৭০ আয়াতের আলোচনায়। তিনি নবী ﷺ-এর চাচা ও সাহাবী, সম্মানের মানুষ। এ বাক্যের কোনো কিছুই তাঁর বিরুদ্ধে রায় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Pledge Was at Risk?",
+          "bn": "কোন অঙ্গীকার ভাঙার ভয়?"
+        },
+        "p": [
+          {
+            "en": "Khiyana is betrayal. At-Tabari explains it here as treachery, scheming and deceit: showing you in words the opposite of what is in their souls. Ibn 'Ashur defines it as breaking a pledge, or something like a pledge, such as a trust. Which pledge, then, did the captives have with the Prophet ﷺ? Ar-Razi lists three answers.",
+            "bn": "খিয়ানত মানে বিশ্বাস ভাঙা। এখানে তাবারী এর ব্যাখ্যা করেন গাদ্দারি, চক্রান্ত আর ধোঁকা বলে: মনে যা আছে, মুখে আপনাকে তার উল্টোটা দেখানো। ইবন আশূরের সংজ্ঞায় এ হলো অঙ্গীকার ভাঙা, কিংবা অঙ্গীকারের মতো কিছু, যেমন আমানত। তাহলে নবী ﷺ-এর সঙ্গে বন্দীদের কোন অঙ্গীকার ছিল? রাযী তিনটি উত্তর গোনেন।"
+          },
+          {
+            "en": "The first is betrayal in religion, meaning disbelief. Al-Baghawi reports this from Ibn Jurayj, and az-Zamakhshari speaks of breaking the Islam they had pledged. The second is withholding the ransom they had guaranteed; Abu as-Su'ud mentions this and calls it far-fetched. The third, ar-Razi says, is reported: when the Prophet ﷺ released them, he took their word that they would not go back to fighting him. Ar-Razi allows all three together, and finds the last the most apparent.",
+            "bn": "প্রথমটি দীনের ব্যাপারে খিয়ানত, মানে কুফর। বাগাভী ইবন জুরাইজ থেকে এ কথা আনেন, আর যামাখশারী বলেন, ইসলামের যে বাইআত তারা দিয়েছিল তা ভেঙে ফেলা। দ্বিতীয়টি, যে মুক্তিপণের দায় তারা নিয়েছিল তা আটকে রাখা। আবুস সুঊদ এর উল্লেখ করে বলেন, এটা দূরের ব্যাখ্যা। তৃতীয়টি, রাযী বলেন, বর্ণিত আছে: মুক্তি দেওয়ার সময় নবী ﷺ তাদের কাছ থেকে কথা নিয়েছিলেন যে তারা আর তাঁর বিরুদ্ধে লড়তে আসবে না। রাযীর মতে তিনটিই এর ভেতরে পড়তে বাধা নেই, তবে শেষেরটাই বেশি স্পষ্ট।"
+          },
+          {
+            "en": "Ibn 'Ashur also takes it as this last pledge. He calls it a familiar custom with prisoners of war: they are let go on their word, and some of them break it and return to fight those who freed them. As-Sa'di likewise speaks of an effort to make war on the Prophet ﷺ and break with him. On these readings the worry is less about a thought in the heart than about what a freed man does next. Even where betrayal is feared from a people under treaty, 8:58 forbids answering it with betrayal: they must first be told that the agreement has ended.",
+            "bn": "ইবন আশূরও এই শেষ অঙ্গীকারটাই ধরেন। তিনি বলেন, যুদ্ধবন্দীদের বেলায় এ এক পরিচিত রীতি: কথা নিয়ে তাদের ছেড়ে দেওয়া হয়, আর কেউ কেউ কথা ভেঙে মুক্তিদাতাদের বিরুদ্ধেই আবার লড়তে আসে। সা'দীও বলেন নবী ﷺ-এর বিরুদ্ধে যুদ্ধের চেষ্টা আর তাঁর সঙ্গে সম্পর্ক ছিন্ন করার কথা। এসব পাঠে ভয়টা মনের ভাবনা নিয়ে ততটা নয়, যতটা ছাড়া পাওয়া মানুষটা এরপর কী করবে তা নিয়ে। চুক্তিবদ্ধ কোনো পক্ষ থেকে খিয়ানতের আশঙ্কা হলেও ৮:৫৮ আয়াত খিয়ানতের জবাব খিয়ানত দিয়ে দিতে নিষেধ করে: চুক্তি যে শেষ, আগে তাদের তা জানাতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They Had Broken Faith Before",
+          "bn": "খিয়ানত তাদের এই প্রথম নয়"
+        },
+        "p": [
+          {
+            "en": "Fa-qad khanu Allaha min qablu: then they have already betrayed Allah before. The verse speaks of betrayal twice, first for a wrong against the Prophet ﷺ and then for a wrong against Allah. Ibn Kathir explains: before Badr, by disbelieving in Him. Al-Qurtubi adds their plotting against the Prophet ﷺ and their fighting him. At-Tabari says they had gone against Allah's command before the battle. Ibn al-Jawzi reports from Ibn Zayd that the betrayal was their marching out with the idolaters.",
+            "bn": "ফাকাদ খানুল্লাহা মিন কাবল: তবে এর আগে তারা আল্লাহর সঙ্গেই খিয়ানত করেছে। খিয়ানতের কথা আয়াতে দুবার এসেছে, প্রথমে নবী ﷺ-এর প্রতি অন্যায় বোঝাতে, তারপর আল্লাহর প্রতি। ইবন কাসীর বলেন: বদরের আগে, তাঁকে অস্বীকার করে। কুরতুবী এর সঙ্গে যোগ করেন নবী ﷺ-এর বিরুদ্ধে তাদের চক্রান্ত আর যুদ্ধ। তাবারীর কথায়, বদরের ঘটনার আগে তারা আল্লাহর আদেশ অমান্য করেছিল। ইবনুল জাওযী ইবন যায়দ থেকে আনেন, খিয়ানতটা ছিল মুশরিকদের সঙ্গে তাদের বেরিয়ে পড়া।"
+          },
+          {
+            "en": "But betrayal supposes a pledge. As-Suddi, in at-Tabari, says they disbelieved in Allah and broke His covenant. Which covenant? Ma'arif al-Qur'an answers: the original one, when people acknowledged Allah as Lord of all the worlds. It is told under 7:172. Az-Zamakhshari speaks of the covenant taken from every person of sound mind. Ibn 'Atiyya puts it in terms of evidence: Allah had made His signs plain and given them the perception to grasp them, which became like an established covenant, and they left those signs unexamined.",
+            "bn": "কিন্তু খিয়ানত হতে হলে আগে একটা অঙ্গীকার লাগে। তাবারীর বর্ণনায় সুদ্দী বলেন, তারা আল্লাহকে অস্বীকার করেছে আর তাঁর অঙ্গীকার ভেঙেছে। কোন অঙ্গীকার? মাআরিফুল কুরআনের উত্তর: একেবারে গোড়ার সেই অঙ্গীকার, যখন মানুষ আল্লাহকে সারা জাহানের রব বলে মেনেছিল। তার কথা আছে ৭:১৭২ আয়াতের আলোচনায়। যামাখশারী বলেন সেই অঙ্গীকারের কথা, যা প্রত্যেক বিবেকবান মানুষের কাছ থেকে নেওয়া। ইবন আতিয়্যা দেখেন প্রমাণের দিক থেকে: আল্লাহ নিদর্শনগুলো স্পষ্ট করেছেন, তা বোঝার শক্তিও দিয়েছেন। এটাই যেন এক পাকা অঙ্গীকার, অথচ তারা সেসব নিদর্শন ভেবে দেখেনি।"
+          },
+          {
+            "en": "Ar-Razi thinks of promises made in distress. They used to say, if You save us from this, we will surely be among the thankful (10:22), and, if You give us a sound child, we will surely be among the thankful (7:189); then, once relief came, they broke their word. Ibn 'Ashur allows three possibilities: the covenant rooted in human nature, the promise told in 7:189, or an undertaking to believe the Prophet ﷺ if he brought clear proof, which they went back on when the Qur'an challenged them. We leave these readings side by side.",
+            "bn": "রাযীর মনে আসে বিপদের সময়ের ওয়াদা। তারা বলত, এ থেকে আমাদের বাঁচালে আমরা অবশ্যই শোকরকারী হব (১০:২২), আমাদের সুস্থ-সবল সন্তান দিলে আমরা অবশ্যই শোকরকারী হব (৭:১৮৯)। তারপর বিপদ কেটে গেলেই কথা ভাঙত। ইবন আশূর তিনটি সম্ভাবনা রাখেন: মানুষের স্বভাবে গাঁথা অঙ্গীকার; ৭:১৮৯ আয়াতে বলা ওয়াদা; কিংবা স্পষ্ট প্রমাণ আনলে নবী ﷺ-কে বিশ্বাস করার যে দায় তারা নিয়েছিল, কুরআন চ্যালেঞ্জ করার পর যা থেকে তারা সরে যায়। ব্যাখ্যাগুলো আমরা পাশাপাশিই রাখছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer Left for the Listener",
+          "bn": "উত্তরটা শ্রোতার জন্য রাখা"
+        },
+        "p": [
+          {
+            "en": "The sentence opens with 'if', and a listener waits for 'then'. Ibn 'Ashur says the answer is left out because the words that follow point to it: their betrayal will not harm you, or, do not be troubled by it. Al-Alusi says the words about the earlier betrayal stand in its place. Al-Muyassar supplies: do not despair. Ash-Shawkani hears another thought, that it would be no surprise from them, since they had already done something greater.",
+            "bn": "বাক্যটি শুরু হয় 'যদি' দিয়ে, তাই শ্রোতা 'তবে'-র অপেক্ষায় থাকে। ইবন আশূর বলেন, উত্তরটা উহ্য, কারণ পরের কথাই তা ধরিয়ে দেয়: তাদের খিয়ানত আপনার ক্ষতি করবে না, কিংবা, এ নিয়ে চিন্তা করবেন না। আলূসীর মতে আগের খিয়ানতের কথাটাই উত্তরের জায়গায় দাঁড়িয়েছে। মুয়াসসার উত্তরটা বসায় এভাবে: নিরাশ হবেন না। শাওকানী শোনেন আরেক কথা: তাদের কাছ থেকে এটা অবাক হওয়ার মতো কিছু নয়, এর চেয়ে বড় কাজ তো তারা আগেই করেছে।"
+          },
+          {
+            "en": "Fa-amkana minhum: so He gave mastery over them. The Arabic does not say to whom. Al-Azhari, quoted by ar-Razi, notes that the object is omitted; the meaning is that He gave the believers mastery over them, at Badr. Ibn 'Ashur understands the verb as coming from makan, place. Giving someone a place in a thing is a figure for putting it within his control.",
+            "bn": "ফাআমকানা মিনহুম: তাই তিনি তাদের উপর ক্ষমতা দিলেন। কাকে দিলেন, আরবিতে তা বলা নেই। রাযীর উদ্ধৃতিতে আযহারী জানান, কর্মটি এখানে উহ্য; অর্থ হলো, বদরে তিনি মুমিনদের তাদের উপর ক্ষমতা দিয়েছেন। ইবন আশূর যেমন বোঝেন, ক্রিয়াটি এসেছে মাকান থেকে, মানে জায়গা। কোনো কিছুর মধ্যে কাউকে জায়গা করে দেওয়া মানে রূপক অর্থে সেটিকে তার আয়ত্তে দিয়ে দেওয়া।"
+          },
+          {
+            "en": "He adds that Allah brought them to Badr without the believers expecting it. Az-Zamakhshari hears in it a word about those same captives: He will give mastery over them again if they repeat the betrayal. As-Sa'di hears a warning to them: let them beware of betraying you, for Allah has power over them. We note that the verse speaks of this mastery as Allah's act, at Badr. We do not read it as a promise of victory to anyone today, or as a call to fight.",
+            "bn": "তিনি আরও বলেন, মুমিনরা ভাবেননি, অথচ আল্লাহ তাদের বদরে এনে হাজির করলেন। যামাখশারী এতে সেই বন্দীদের নিয়েই একটি কথা শোনেন: তারা আবার খিয়ানত করলে তিনি আবারও তাদের উপর ক্ষমতা দেবেন। সা'দী শোনেন তাদের প্রতি সতর্কবাণী: তারা যেন আপনার সঙ্গে খিয়ানত করা থেকে সাবধান থাকে, কারণ আল্লাহ তাদের উপর ক্ষমতাবান। আমরা লক্ষ করি, আয়াতটি এই ক্ষমতা দেওয়াকে আল্লাহর কাজ বলেই জানায়, আর তা বদরের কথা। আজকের কারও জন্য একে আমরা বিজয়ের ওয়াদা বা লড়াইয়ের ডাক হিসেবে পড়ি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Story From Years Later",
+          "bn": "কয়েক বছর পরের এক ঘটনা"
+        },
+        "p": [
+          {
+            "en": "One more story appears in the reports. Ibn Kathir has Qatada saying that the verse came down about one man, a scribe who left Islam and joined the idolaters. At-Tabari gives Qatada's longer account, introduced with 'it was mentioned to us'. There the man comes back repentant when Makkah is opened, and the Prophet ﷺ accepts his pledge. Even this story, then, is about someone who returned and was received.",
+            "bn": "বর্ণনায় আরও একটি ঘটনা আসে। ইবন কাসীর জানান, কাতাদা বলেছেন আয়াতটি নাযিল হয়েছে একজন মানুষের ব্যাপারে। তিনি ছিলেন কাতিব, পরে ইসলাম ছেড়ে মুশরিকদের সঙ্গে যোগ দেন। তাবারী কাতাদার লম্বা বর্ণনাটি আনেন, যার শুরু 'আমাদের কাছে উল্লেখ করা হয়েছে' কথাটি দিয়ে। সেখানে মক্কা বিজয়ের সময় মানুষটি তওবা করে ফিরে আসেন, আর নবী ﷺ তাঁর বাইআত কবুল করেন। তাই এ ঘটনাটিও এমন একজনের, যিনি ফিরে এসেছিলেন আর যাঁকে গ্রহণ করা হয়েছিল।"
+          },
+          {
+            "en": "Ibn 'Atiyya weighs the claim. If the man's story is brought as an example, that is good. If it is brought to say the verse was revealed about him, that is a mistake, because his affair became clear only on the day Makkah was opened, while this verse came down just after Badr. Abu Hayyan says much the same. Ibn Kathir, after listing the reports, prefers as-Suddi's general explanation as more inclusive and more apparent.",
+            "bn": "ইবন আতিয়্যা দাবিটা যাচাই করেন। মানুষটির ঘটনা যদি উদাহরণ হিসেবে আনা হয়, তবে তা ভালো। কিন্তু আয়াতটি তাঁকে নিয়েই নাযিল হয়েছে, এ কথা বোঝাতে আনা হলে তা ভুল। কারণ তাঁর ব্যাপারটা পরিষ্কার হয় মক্কা বিজয়ের দিনে, অথচ এ আয়াত নাযিল হয়েছে বদরের ঠিক পরে। আবু হাইয়ানও প্রায় একই কথা বলেন। বর্ণনাগুলো উল্লেখ করে ইবন কাসীর সুদ্দীর সাধারণ ব্যাখ্যাকেই এগিয়ে রাখেন, তা বেশি ব্যাপক ও বেশি স্পষ্ট বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Captive Who Kept His Word",
+          "bn": "যে বন্দী কথা রেখেছিলেন"
+        },
+        "p": [
+          {
+            "en": "One captive of Badr is remembered for his word. Under 8:70 and 8:71 ash-Shawkani brings a report from 'A'isha (RA) about Abu al-'As (RA), husband of the Prophet's ﷺ daughter Zaynab (RA). Abu Dawud records it in a longer narration (2692) and gives no grading. Zaynab sent property to ransom him, and with it a necklace that had been Khadijah's (RA). In short: when the Prophet ﷺ saw the necklace he was deeply moved, and he asked his Companions whether they would see fit to free her captive for her and give back what was hers. They agreed.",
+            "bn": "বদরের এক বন্দীকে মনে রাখা হয় তাঁর কথার জন্য। ৮:৭০ ও ৮:৭১ আয়াতের আলোচনায় শাওকানী আয়েশা (রাঃ) থেকে একটি বর্ণনা আনেন। তা নবী ﷺ-এর মেয়ে যায়নাব (রাঃ)-এর স্বামী আবুল আস (রাঃ)-কে নিয়ে। আবু দাউদ ঘটনাটি এনেছেন একটি দীর্ঘ বর্ণনায় (২৬৯২), কোনো মান বলেননি। স্বামীকে ছাড়াতে যায়নাব সম্পদ পাঠালেন, সঙ্গে একটি হার, যা ছিল খাদীজা (রাঃ)-এর। সংক্ষেপে কথাটা এই: হারটি দেখে নবী ﷺ-এর মন ভীষণ নরম হয়ে গেল। সাহাবীদের তিনি জিজ্ঞেস করলেন, তাঁরা ভালো মনে করলে যায়নাবের বন্দীকে তাঁর জন্য ছেড়ে দেবেন কি না, আর তাঁর জিনিস তাঁকে ফিরিয়ে দেবেন কি না। তাঁরা রাজি হলেন।"
+          },
+          {
+            "en": "The report adds that the Prophet ﷺ had an agreement with him, that he would let Zaynab (RA) come to him. In another setting, in Sahih al-Bukhari (3729), he praises this son-in-law for speaking truthfully to him and keeping what he promised, also told under 19:54. That hadith does not say which promise, and no commentary read here joins it to 8:71. Placing it here is ours. Among the captives of that same battle was a man whose word proved good.",
+            "bn": "বর্ণনাটিতে আরও আছে, তাঁর সঙ্গে নবী ﷺ-এর কথা হয়েছিল যে তিনি যায়নাব (রাঃ)-কে তাঁর কাছে আসতে দেবেন। অন্য এক উপলক্ষে, সহীহ বুখারীতে (৩৭২৯), নবী ﷺ এই জামাতার প্রশংসা করেন: তিনি তাঁর সঙ্গে সত্য বলেছেন, আর যা ওয়াদা করেছেন তা রেখেছেন। সে প্রশংসার কথা ১৯:৫৪ আয়াতের আলোচনাতেও আছে। কোন ওয়াদা, হাদীসটি তা বলে না, আর এখানে পড়া কোনো তাফসীর একে ৮:৭১ আয়াতের সঙ্গে জোড়েনি। পাশে এনে রাখছি আমরা নিজেরা। সেই একই যুদ্ধের বন্দীদের মধ্যে ছিলেন এমন একজন, যাঁর কথা খাঁটি বলে প্রমাণিত হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Knows, and Judges Wisely",
+          "bn": "তিনি জানেন, তাঁর ফয়সালাও প্রজ্ঞার"
+        },
+        "p": [
+          {
+            "en": "Wallahu 'alimun hakim: and Allah is Knowing, Wise. At-Tabari: He knows what they say with their tongues and what they hide in their souls, and is wise in managing them and the rest of His creation. Ibn 'Atiyya finds the two names fitting here: Knowing of the sincerity or betrayal they conceal, Wise in how He repays them. As-Sa'di looks towards the believers: by His knowledge and wisdom He gave them these rulings, and took it upon Himself to suffice them against the captives' harm, should they intend betrayal.",
+            "bn": "ওয়াল্লাহু আলীমুন হাকীম: আর আল্লাহ সব জানেন, তিনি প্রজ্ঞাময়। তাবারী বলেন, তারা মুখে যা বলে আর মনে যা লুকায়, আল্লাহ তা জানেন; আর তাদের ও তাঁর বাকি সৃষ্টির বিষয় পরিচালনায় তিনি প্রজ্ঞাময়। ইবন আতিয়্যার কাছে নাম দুটি এখানে মানানসই: ভেতরে তারা আন্তরিকতা লুকাচ্ছে না খিয়ানত, তা তিনি জানেন, আর তার প্রতিদান দেন প্রজ্ঞার সঙ্গে। সা'দী তাকান মুমিনদের দিকে: নিজের জ্ঞান ও প্রজ্ঞা থেকেই আল্লাহ তাঁদের এসব বিধান দিয়েছেন, আর বন্দীরা খিয়ানত করতে চাইলে তাদের অনিষ্ট থেকে বাঁচানোর ভার নিজে নিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dealing Fairly Without Seeing Inside",
+          "bn": "ভেতরটা না দেখেও ইনসাফ"
+        },
+        "p": [
+          {
+            "en": "We hold no prisoners, yet we all deal with people whose insides we cannot see. Someone who once hurt you says they have changed. You can be careful, keep a safe distance, ask for what is reasonable, and still not know. As we read it, the verse gives comfort exactly there. It does not hand over the secret. It says who holds it, and it recalls a help that came before the worry did.",
+            "bn": "আমাদের হাতে কোনো বন্দী নেই। তবু এমন মানুষের সঙ্গে সবাইকে চলতে হয়, যাদের ভেতরটা দেখা যায় না। একসময় যে কষ্ট দিয়েছিল, সে এসে বলে, আমি বদলে গেছি। আপনি সাবধান থাকতে পারেন, নিরাপদ দূরত্ব রাখতে পারেন, যুক্তিসঙ্গত নিশ্চয়তা চাইতে পারেন, তবু জানতে পারবেন না। আমাদের পাঠে আয়াতটি ঠিক সেখানেই সান্ত্বনা দেয়। গোপন কথাটা সে ফাঁস করে না। বলে দেয় তা কার কাছে আছে, আর মনে করায় এমন এক সাহায্যের কথা, যা দুশ্চিন্তার আগেই এসেছিল।"
+          },
+          {
+            "en": "The verse also faces whoever makes a promise. The captives spoke while they were in bonds; the test would come at home, where nobody could hold them to it. Many of us have said to Allah, only get me through this. We may ask Him in our own words, which are not a narrated supplication: O Allah, make what I say agree with what I hide, and let me keep in ease what I promised in hardship.",
+            "bn": "যে কথা দেয়, আয়াতটি তার দিকেও তাকায়। বন্দীরা কথা বলেছিল বাঁধন পরা অবস্থায়। পরীক্ষা হতো বাড়ি ফিরে, যেখানে কথা রাখতে বাধ্য করার কেউ নেই। আমরা অনেকেই আল্লাহকে বলেছি, এবারের মতো শুধু পার করে দিন। আমরা নিজেদের ভাষায় তাঁর কাছে চাইতে পারি, এটি কোনো বর্ণিত দোয়া নয়: হে আল্লাহ, আমার মুখের কথা আর মনের কথা এক করে দিন, আর বিপদে যে ওয়াদা করেছি, স্বস্তির দিনে তা রাখার তাওফীক দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "8:72": {
     "sections": [
       {

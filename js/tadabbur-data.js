@@ -82995,6 +82995,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not let a dark guess settle until it feels certain; leave room for the good Allah can bring, and never leave His help out of the count.",
     "lessonBn": "অশুভ আন্দাজকে মনে এমনভাবে গেড়ে বসতে দেবেন না যে তা নিশ্চিত সত্য বলে মনে হয়। আল্লাহ যে ভালোটা আনতে পারেন, তার জন্য জায়গা রাখুন, আর হিসাব থেকে তাঁর সাহায্যকে কখনো বাদ দেবেন না।"
+  },
+  "8:71": {
+    "reflectionEn": "Some men captured at Badr had said they believed. Were they telling the truth? The verse does not say. It tells the Prophet ﷺ something else: if they mean to betray you, they betrayed Allah before this, and He gave you the upper hand. The knowing stays with Allah, and so does the outcome. That is a kindness to anyone who has to deal with people without seeing inside them. The verse is about those captives; it gives me no right to brand anyone around me a traitor. It leaves me with two questions. Can I be fair to people whose hearts I cannot read, and leave the rest with Him? And when I give my word in a tight corner, do I still mean it once I am free?",
+    "reflectionBn": "বদরে ধরা পড়া কিছু মানুষ বলেছিল, তারা ঈমান এনেছে। কথাটা কি সত্যি ছিল? আয়াত তা বলে না। নবী ﷺ-কে জানায় অন্য কথা: তারা যদি আপনার সঙ্গে খিয়ানত করতে চায়, তবে এর আগে তারা আল্লাহর সঙ্গেই খিয়ানত করেছে, আর তিনি তাদের উপর আপনাদের ক্ষমতা দিয়েছেন। মনের খবর আল্লাহর কাছে, শেষ ফলও তাঁরই হাতে। ভেতরটা না দেখেই যাকে মানুষের সঙ্গে চলতে হয়, তার জন্য এ এক বড় সান্ত্বনা। আয়াতটি সেই বন্দীদের নিয়ে; আশপাশের কাউকে বিশ্বাসঘাতক বলে দাগিয়ে দেওয়ার অধিকার এতে আমি পাই না। পাই দুটি প্রশ্ন। যার মন পড়তে পারি না, তার সঙ্গে কি ইনসাফ করে চলতে পারি, বাকিটা আল্লাহর হাতে রেখে? আর বিপদে পড়ে যে কথা দিই, ছাড়া পাওয়ার পরও কি তা মনে রাখি?",
+    "pointsEn": [
+      "Whose sincerity do I keep trying to work out, when all I have been asked to do is treat them fairly?",
+      "What did I promise Allah when I was frightened or ill, and where does that promise stand today?",
+      "Is there someone I call untrustworthy on the strength of a feeling, with nothing they have actually done to point to?",
+      "Where do my words to someone say one thing while my intention is already moving the other way?",
+      "Which past help from Allah could I bring to mind the next time I am afraid of being let down?"
+    ],
+    "pointsBn": [
+      "কার আন্তরিকতা মাপতে মাপতেই আমার দিন যাচ্ছে, অথচ আমার কাজ ছিল শুধু তার সঙ্গে ইনসাফ করা?",
+      "ভয়ে বা অসুখে পড়ে আল্লাহকে কী কথা দিয়েছিলাম? সে কথা আজ কোথায় দাঁড়িয়ে আছে?",
+      "এমন কেউ কি আছে, যাকে আমি শুধু মনের খটকা থেকে অবিশ্বস্ত বলি, অথচ তার করা কোনো কাজ দেখাতে পারব না?",
+      "কাকে আমি মুখে এক কথা বলছি, অথচ ইচ্ছেটা এর মধ্যেই উল্টো দিকে হাঁটছে?",
+      "কেউ ঠকাবে বলে আবার যখন ভয় পাব, আল্লাহর কোন পুরোনো সাহায্যের কথা তখন মনে করতে পারি?"
+    ],
+    "lessonEn": "Deal honestly with people whose hearts you cannot read, leave what they hide to Allah, and keep in ease the word you gave in difficulty.",
+    "lessonBn": "যার মন পড়তে পারেন না, তার সঙ্গেও সততা নিয়ে চলুন, সে যা লুকায় তা আল্লাহর হাতে ছেড়ে দিন, আর বিপদে দেওয়া কথা স্বস্তির দিনেও রাখুন।"
   }
 };
 
