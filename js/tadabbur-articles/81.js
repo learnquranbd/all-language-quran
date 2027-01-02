@@ -2175,6 +2175,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "81:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two People, Neither Named",
+          "bn": "দুজন আছেন, নাম নেই কারও"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad ra'ahu bi-l-ufuqi l-mubin: and he did see him in the clear horizon. The verse is four words long. The first of them carries an emphatic lam and the particle qad, which the grammatical notes used here call a particle of certainty, set before a verb in the past. The verse reports something as done. Then ra'ahu holds two people in a single word, the one who saw and the one he saw, and the verse names neither.",
+            "bn": "ওয়ালাকাদ রাআহু বিল উফুকিল মুবীন: আর তিনি অবশ্যই তাঁকে দেখেছেন সুস্পষ্ট দিগন্তে। আয়াতে শব্দ চারটি। প্রথম শব্দে জোর বোঝানোর লাম আছে, আর আছে কাদ। এখানে ব্যবহৃত ব্যাকরণের টীকায় কাদকে নিশ্চয়তার অব্যয় বলা হয়েছে, আর তা বসেছে অতীতকালের ক্রিয়ার আগে। আয়াত তাই ঘটে যাওয়া একটা ব্যাপারের খবর দিচ্ছে। এরপর রাআহু। এই এক শব্দই দুজনকে ধরে রাখে: যিনি দেখলেন আর যাঁকে দেখলেন। আয়াত কারও নাম নেয় না।"
+          },
+          {
+            "en": "The commentaries look for both in the lines above. Every commentary read here takes the one who saw to be Muhammad ﷺ, the companion of 81:22. The one seen, on the reading most of them give, stands further back: the noble messenger of 81:19. At-Tabari supplies the two names in one clause: Muhammad saw Jibril (AS) in his form. Ibn Kathir, al-Baghawi, as-Sa'di, the Muyassar and Ma'arif al-Qur'an say that he saw Jibril too. Al-Qurtubi opens with the same explanation, and later records another, which has its own section below.",
+            "bn": "তাফসীরগুলো দুজনকেই খোঁজে আগের আয়াতে। যিনি দেখলেন, তিনি মুহাম্মাদ ﷺ, ৮১:২২ আয়াতের সেই সঙ্গী। এ কথায় এখানে পড়া সব তাফসীর একমত। যাঁকে দেখলেন, বেশির ভাগের ব্যাখ্যায় তিনি আরও পেছনের একজন: ৮১:১৯ আয়াতের সম্মানিত বার্তাবাহক। তাবারী এক বাক্যেই দুটো নাম বসিয়ে দেন: মুহাম্মাদ জিবরীল (আঃ)-কে তাঁর নিজ আকৃতিতে দেখেছেন। ইবন কাসীর, বাগাভী, সা'দী, মুয়াসসার আর মাআরিফুল কুরআনও বলেন, তিনি জিবরীলকেই দেখেছেন। কুরতুবীও শুরু করেন এই ব্যাখ্যা দিয়ে। পরে তিনি আরেকটি মতও তুলে দেন, সেটির কথা নিচে আলাদা করে আসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Horizon That Shows Things",
+          "bn": "যে দিগন্ত সব দেখিয়ে দেয়"
+        },
+        "p": [
+          {
+            "en": "Ufuq, horizon, comes in only three verses of the Qur'an. 41:53 has the plural, for the horizons in which signs will be shown. 53:7 has the higher horizon, al-a'la, and our verse has the clear one, al-mubin. Are the last two one place under two descriptions? Mujahid, in at-Tabari, explains the clear horizon as the highest. As-Sa'di joins the two in a sentence: it is the evident horizon, the highest of what appears to the eye. The reflection on 53:7 tells how that verse was explained.",
+            "bn": "উফুক মানে দিগন্ত। গোটা কুরআনে শব্দটি এসেছে মাত্র তিনটি আয়াতে। ৪১:৫৩ আয়াতে আছে বহুবচন, যে দিগন্তগুলোতে নিদর্শন দেখানো হবে। ৫৩:৭ আয়াতে আছে উঁচু দিগন্ত, আল-আ'লা। আর এখানে সুস্পষ্ট দিগন্ত, আল-মুবীন। শেষের দুটি কি একই জায়গার দুই পরিচয়? তাবারীর বর্ণনায় মুজাহিদ সুস্পষ্ট দিগন্তের অর্থ করেন সবচেয়ে উঁচু দিগন্ত। সা'দী দুটোকে এক বাক্যে মিলিয়ে দেন: পরিষ্কার সেই দিগন্ত, চোখে যা ধরা পড়ে তার মধ্যে সবচেয়ে উঁচু। ৫৩:৭ আয়াতের ব্যাখ্যা আছে সেই আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "What makes a horizon mubin? Ibn Kathir glosses it with one plain word, al-bayyin, the clear. At-Tabari gives the horizon something to do: it is the side that makes things clear, so that they are seen from its direction. Al-Qurtubi supplies the cause. Since the sun rises from this horizon, it is mubin, which he explains as: from its direction things are seen. The Muyassar chooses a different word altogether and writes of the great horizon.",
+            "bn": "দিগন্তকে মুবীন বলা হলো কেন? ইবন কাসীর সহজ এক শব্দে অর্থ করেন: আল-বাইয়িন, পরিষ্কার। তাবারীর ব্যাখ্যায় দিগন্তের একটা কাজ আছে। এটা আকাশের সেই দিক, যা সবকিছু স্পষ্ট করে তোলে, ফলে ওই দিক থেকে জিনিস দেখা যায়। কুরতুবী কারণটা বলে দেন। সূর্য এ দিগন্ত থেকে ওঠে বলেই এটা মুবীন, অর্থাৎ এর দিক থেকে সবকিছু চোখে পড়ে। মুয়াসসার বেছে নেয় একেবারে আলাদা শব্দ: মহান দিগন্ত।"
+          },
+          {
+            "en": "Al-Qurtubi closes his comment with a further question: to whom does the word belong? He records two opinions. Ar-Rabi' said that mubin describes the horizon. Mujahid said that it describes a person in the sighting, and the short Arabic phrase, li-man ra'ahu, can be taken as the one who saw him or as the one whom he saw. Al-Qurtubi does not explain which is meant, and he does not choose between the two opinions. Most of the glosses above follow the first and speak of the horizon.",
+            "bn": "কুরতুবী শেষ করেন আরেকটা প্রশ্ন দিয়ে: মুবীন শব্দটি আসলে কার গুণ? তিনি দুটি মত তুলে দেন। রাবীর মতে এটি দিগন্তের গুণ। মুজাহিদের মতে এটি দেখার ঘটনায় থাকা একজনের গুণ। তাঁর ছোট্ট আরবি কথাটি, লিমান রাআহু, দুভাবেই বোঝা যায়: যিনি তাঁকে দেখলেন, অথবা যাঁকে তিনি দেখলেন। কোনটা বোঝানো হয়েছে, কুরতুবী তা খুলে বলেন না, আর দুই মতের একটাকে বেছেও নেন না। উপরের বেশির ভাগ ব্যাখ্যা প্রথম মতের পথে চলে, দিগন্তের কথাই বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "East, West, or Toward Ajyad",
+          "bn": "পূর্ব, পশ্চিম, নাকি আজইয়াদের দিক"
+        },
+        "p": [
+          {
+            "en": "Which side of the sky was it? At-Tabari answers that it was towards the place where the sun rises, on the side of the east. He gives two reports from Qatada, and both begin with the words we used to be told. In one the horizon is where the sun rises, in the other it is where the day comes from. Al-Baghawi writes that it is the highest horizon, on the eastern side, and names Mujahid and Qatada for it.",
+            "bn": "আকাশের কোন দিকে ছিল সেই দিগন্ত? তাবারীর উত্তর, সূর্য যেদিকে ওঠে সেদিকে, পূর্ব দিকে। তিনি কাতাদার দুটি বর্ণনা আনেন, দুটিরই শুরু 'আমাদের বলা হতো' কথাটি দিয়ে। একটি বর্ণনায় দিগন্তটি সূর্য ওঠার জায়গা, অন্যটিতে দিন আসার দিক। বাগাভী লেখেন, এটা সবচেয়ে উঁচু দিগন্ত, পূর্ব দিকের। এ কথার পক্ষে তিনি মুজাহিদ আর কাতাদার নাম নেন।"
+          },
+          {
+            "en": "Al-Qurtubi opens the question wider. He too begins with the east, then adds, under the words it is said, that the clear horizon means the regions and sides of the sky. On that view he passes on three opinions from al-Mawardi. Sufyan said that he saw him in the eastern horizon of the sky. Ibn Shajara related that it was the western. Mujahid said that it was towards Ajyad, which is the east of Makkah. At-Tabari has Mujahid's words about Ajyad as well.",
+            "bn": "কুরতুবী প্রশ্নটাকে আরও খুলে দেন। তিনিও পূর্ব দিক দিয়ে শুরু করেন। তারপর 'বলা হয়' বলে যোগ করেন, সুস্পষ্ট দিগন্ত মানে আকাশের নানা প্রান্ত ও দিক। এই মতের সূত্রে তিনি মাওয়ার্দী থেকে তিনটি কথা আনেন। সুফিয়ান বলেছেন, তিনি তাঁকে দেখেছেন আকাশের পূর্ব দিগন্তে। ইবন শাজারা বর্ণনা করেছেন পশ্চিম দিগন্তের কথা। মুজাহিদ বলেছেন আজইয়াদের দিকে, যা মক্কার পূর্ব দিক। আজইয়াদ নিয়ে মুজাহিদের কথাটি তাবারীও এনেছেন।"
+          },
+          {
+            "en": "Ibn Kathir names a place on the ground instead: this sighting, he says, was at al-Batha'. In at-Tirmidhi (3278), 'A'ishah (RA) places one of two sightings at Jiyad, a name very close to Mujahid's Ajyad; at-Tirmidhi gives no grading there, and the reflection on 53:18 tells of that conversation. The verse itself gives no town and no compass point. It says only that the horizon was clear, and this page leaves the directions as they were reported.",
+            "bn": "ইবন কাসীর আকাশের দিক না বলে মাটির একটা জায়গার নাম নেন। তাঁর কথায় এই দেখা হয়েছিল বাতহায়। তিরমিযীর (৩২৭৮) বর্ণনায় আয়েশা (রাঃ) দেখার দুটি ঘটনার একটির জায়গা বলেন জিয়াদ। নামটি মুজাহিদের আজইয়াদের খুব কাছাকাছি। তিরমিযী সেখানে কোনো মান উল্লেখ করেননি। সেই কথোপকথন আছে ৫৩:১৮ আয়াতের আলোচনায়। আয়াত নিজে কোনো শহরের নাম বলে না, দিকও বলে না। বলে শুধু, দিগন্ত পরিষ্কার ছিল। দিকগুলো যেভাবে বর্ণিত হয়েছে, এ লেখা সেভাবেই রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In the Form Allah Gave Him",
+          "bn": "আল্লাহর দেওয়া আসল আকৃতিতে"
+        },
+        "p": [
+          {
+            "en": "On the reading most of them give, what was new about this sighting was the form. Ibn Kathir says that Muhammad ﷺ saw Jibril (AS) in the form in which Allah created him, with six hundred wings, and al-Qurtubi says the same in fewer words. At-Tabari has it from Abu al-Ahwas as a comment on this very verse. The number also stands in a narration of al-Bukhari, which is quoted in the reflection on 53:10 and not repeated here.",
+            "bn": "বেশির ভাগ তাফসীরের ব্যাখ্যায় এই দেখার নতুন দিকটা ছিল আকৃতি। ইবন কাসীর বলেন, আল্লাহ জিবরীল (আঃ)-কে যে আকৃতিতে সৃষ্টি করেছেন, মুহাম্মাদ ﷺ তাঁকে সেই আকৃতিতেই দেখেছেন, তাঁর ডানা ছিল ছয়শো। কুরতুবী একই কথা বলেন আরও কম শব্দে। তাবারী ঠিক এ আয়াতের ব্যাখ্যা হিসেবেই কথাটি এনেছেন আবুল আহওয়াস থেকে। সংখ্যাটি বুখারীর একটি বর্ণনাতেও আছে। সেটি ৫৩:১০ আয়াতের আলোচনায় উদ্ধৃত হয়েছে, এখানে আর আনা হলো না।"
+          },
+          {
+            "en": "At-Tabari also keeps a report from 'Amir. Jibril (AS), he says, used to come to the Prophet ﷺ in the form of a man called Dihya, and this verse speaks of the day when the Prophet ﷺ saw him in his own form. The report goes on to describe how he appeared. Those details are 'Amir's own; he does not raise them to the Prophet ﷺ, and at-Tabari does not grade them. So they are left out here, and what the verse leaves undescribed is not filled in. The reflection on 6:9 tells of Dihya (RA).",
+            "bn": "তাবারী আমির থেকেও একটি বর্ণনা রেখেছেন। আমির বলেন, জিবরীল (আঃ) নবী ﷺ-এর কাছে আসতেন দিহয়া নামে এক ব্যক্তির আকৃতিতে। আর এ আয়াত বলছে সেই দিনের কথা, যেদিন নবী ﷺ তাঁকে তাঁর নিজের আকৃতিতে দেখলেন। তিনি দেখতে কেমন ছিলেন, বর্ণনায় এরপর সে কথাও আছে। সেই খুঁটিনাটি আমিরের নিজের কথা। তিনি সেগুলো নবী ﷺ-এর কথা হিসেবে বর্ণনা করেননি, তাবারীও সেগুলোর মান বলেননি। তাই এখানে তা বাদ রাখা হলো। আয়াত যা বর্ণনা করেনি, তা নিজে থেকে ভরে দেওয়াও হলো না। দিহয়া (রাঃ)-এর কথা আছে ৬:৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Once in That Form, or Twice",
+          "bn": "সেই আকৃতিতে একবার, না দুবার"
+        },
+        "p": [
+          {
+            "en": "53:13 opens with the same two words as our verse, wa-laqad ra'ahu. There the sentence goes on to another descent; here it goes on to the horizon. Ibn Kathir counts two sightings and sorts the verses between them. The first is the one in our verse, and it is also the one told in 53:5 to 53:10. The second is the one by the Lote Tree, in 53:13 to 53:16, and he notes that it is mentioned only in Surah an-Najm.",
+            "bn": "৫৩:১৩ আয়াতের শুরুও ঠিক একই দুই শব্দে: ওয়ালাকাদ রাআহু। সেখানে বাক্য এগোয় আরেকবার অবতরণের দিকে, এখানে এগোয় দিগন্তের দিকে। ইবন কাসীর দুবার দেখার হিসাব দেন, আর আয়াতগুলোকে সেভাবে ভাগ করেন। প্রথমবারের কথা আছে আমাদের আয়াতে, আর সেটাই আছে ৫৩:৫ থেকে ৫৩:১০ আয়াতে। দ্বিতীয়বার সিদরাতুল মুনতাহার কাছে, ৫৩:১৩ থেকে ৫৩:১৬ আয়াতে। তিনি বলেন, এই দ্বিতীয়বারের কথা শুধু সূরা নাজমেই এসেছে।"
+          },
+          {
+            "en": "From that he draws a careful inference about time. This surah mentions only the first sighting, so it seems to have come down before the Night Journey, and he adds: and Allah knows best. 'Amir, in the report above, counts differently. The Prophet ﷺ, he says, saw Jibril (AS) in his own form only once. In the narration told in the next section the count is two. None of the commentaries read here for this verse takes up the difference, so it is simply noted.",
+            "bn": "এখান থেকে তিনি সময় নিয়ে একটা সতর্ক অনুমান করেন। এই সূরায় শুধু প্রথমবার দেখার কথা আছে। তাই মনে হয়, সূরাটি নাযিল হয়েছে ইসরার রাতের আগে। সঙ্গে তিনি বলে দেন, আল্লাহই ভালো জানেন। উপরের বর্ণনায় আমিরের হিসাব অন্য রকম। তাঁর কথায়, নবী ﷺ জিবরীল (আঃ)-কে নিজ আকৃতিতে দেখেছেন মাত্র একবার। পরের অংশে যে বর্ণনার কথা আসছে, তাতে সংখ্যাটা দুই। এ আয়াতের জন্য পড়া কোনো তাফসীর এই অমিল নিয়ে কথা বলেনি, তাই এখানে শুধু জানিয়ে রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verse Masruq Put Forward",
+          "bn": "মাসরূক যে আয়াত সামনে আনলেন"
+        },
+        "p": [
+          {
+            "en": "This verse has its own place in a narration of Sahih Muslim (177). 'A'ishah (RA) told Masruq that whoever claims Muhammad ﷺ saw his Lord has lied greatly against Allah. He sat up and set our verse before her, and 53:13 with it. She answered that she had been the first of this community to ask the Prophet ﷺ about it, and he had told her that it was Jibril (AS), seen in his created form on those two occasions only. The Prophet's ﷺ words are quoted in the reflection on 53:5.",
+            "bn": "সহীহ মুসলিমের একটি বর্ণনায় (১৭৭) এ আয়াতের নিজস্ব জায়গা আছে। আয়েশা (রাঃ) মাসরূককে বলেছিলেন, যে দাবি করে মুহাম্মাদ ﷺ তাঁর রবকে দেখেছেন, সে আল্লাহর নামে বড় মিথ্যা বলেছে। মাসরূক উঠে বসলেন, আর তাঁর সামনে রাখলেন আমাদের এই আয়াত, সঙ্গে ৫৩:১৩। আয়েশা (রাঃ) জানালেন, এ উম্মতের মধ্যে তিনিই প্রথম নবী ﷺ-কে এ নিয়ে জিজ্ঞেস করেছিলেন। নবী ﷺ তাঁকে বলেছিলেন, যাঁকে দেখেছেন তিনি জিবরীল (আঃ), আর তাঁকে সৃষ্টিগত আকৃতিতে তিনি দেখেছেন শুধু ওই দুটি সময়েই। নবী ﷺ-এর কথাগুলো উদ্ধৃত আছে ৫৩:৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "A longer report also travels with this verse, and here it is only named. Al-Baghawi gives it with a chain to Ibn 'Abbas (RA), and al-Qurtubi takes it from ath-Tha'labi. Its subject is the Prophet ﷺ asking to see Jibril in his heavenly form. Neither commentator grades it, and it was not found in a hadith collection read for this page, so its contents are not told and nothing here rests on it. No commentary read here gives an occasion of revelation for the verse.",
+            "bn": "এ আয়াতের সঙ্গে আরেকটি লম্বা বর্ণনাও চলে আসে। এখানে শুধু তার উল্লেখ করা হলো। বাগাভী এটি সনদসহ এনেছেন ইবন আব্বাস (রাঃ) থেকে, আর কুরতুবী নিয়েছেন সা'লাবী থেকে। বিষয় হলো, নবী ﷺ জিবরীলকে তাঁর আসমানি আকৃতিতে দেখতে চেয়েছিলেন। দুই তাফসীরকারের কেউই এর মান বলেননি, আর এ লেখার জন্য পড়া কোনো হাদীসগ্রন্থেও এটি পাওয়া যায়নি। তাই এর ভেতরের কথা বলা হলো না, এর উপর কিছু দাঁড় করানোও হলো না। আয়াতটির নাযিলের কোনো উপলক্ষ এখানে পড়া কোনো তাফসীরে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Another Reading, Left Open",
+          "bn": "আরেকটি মত, খোলা রাখা প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a second answer to the question of who was seen. It is said, he writes, that Muhammad ﷺ saw his Lord, mighty and majestic, in the clear horizon, and he adds that this is the meaning of a saying of Ibn Mas'ud (RA). He does not quote the saying here. He sends the reader to his discussion of Surah an-Najm, where he says the matter has been treated in full. Of the commentaries read here for this verse, his is the only one that mentions this reading.",
+            "bn": "কাকে দেখা হয়েছিল, এ প্রশ্নের দ্বিতীয় একটি উত্তরও কুরতুবী লিখে রেখেছেন। তিনি লেখেন, বলা হয়, মুহাম্মাদ ﷺ সুস্পষ্ট দিগন্তে তাঁর মহান রবকে দেখেছেন। সঙ্গে যোগ করেন, এটাই ইবন মাসউদ (রাঃ)-এর একটি কথার অর্থ। কথাটি তিনি এখানে উদ্ধৃত করেন না। পাঠককে পাঠিয়ে দেন সূরা নাজমের আলোচনায়, সেখানে বিষয়টি পুরোপুরি বলা হয়েছে বলে জানান। এ আয়াতের জন্য পড়া তাফসীরগুলোর মধ্যে এই মতের উল্লেখ আছে শুধু তাঁর লেখাতেই।"
+          },
+          {
+            "en": "Whether the Prophet ﷺ saw his Lord is a question on which the Companions themselves are reported to have differed. The reflections on 6:103, 53:11 and 53:13 set out who said what, and this page takes no side in it. What can be said of our verse is narrower. Most of the commentaries read here explain it by Jibril (AS), one of them also passes on the other view, and the words of the verse leave both pronouns without a name.",
+            "bn": "নবী ﷺ তাঁর রবকে দেখেছেন কি না, এ নিয়ে সাহাবীদের মধ্যেই মতভেদের বর্ণনা আছে। কে কী বলেছেন, তা আছে ৬:১০৩, ৫৩:১১ আর ৫৩:১৩ আয়াতের আলোচনায়। এ লেখা কোনো পক্ষ নেয় না। আমাদের আয়াত নিয়ে যতটুকু বলা যায়, তা আরও সীমিত। এখানে পড়া বেশির ভাগ তাফসীর জিবরীল (আঃ)-কে দিয়েই এর ব্যাখ্যা করে, একটি তাফসীর অন্য মতটিও জানিয়ে দেয়, আর আয়াতের শব্দ দুই সর্বনামের কোনোটিরই নাম বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Say It After the Charge",
+          "bn": "অভিযোগের পরেই কেন এ কথা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an asks what the sentence is for, and its answer is acquaintance. The purpose, it says, is to show that the Prophet ﷺ was well acquainted with Jibril (AS), the angel of revelation, and had seen him in his original shape. So no room is left for doubt about the revelation he brings. On this reading the verse is about knowing the messenger. The one who received the words could recognise the one who came with them, and had seen him as he was made.",
+            "bn": "কথাটা বলার উদ্দেশ্য কী? মাআরিফুল কুরআনের উত্তর হলো পরিচয়। তার কথায়, উদ্দেশ্য এটা দেখানো যে নবী ﷺ ওহীর ফেরেশতা জিবরীল (আঃ)-কে ভালো করেই চিনতেন, তাঁকে আসল আকৃতিতে দেখেছিলেন। তাই তিনি যে ওহী নিয়ে আসেন, তাতে সন্দেহের কোনো জায়গা থাকে না। এই ব্যাখ্যায় আয়াতটির বিষয় একটাই, বার্তাবাহককে চেনা। যিনি বাণী গ্রহণ করলেন, তিনি জানতেন কে তা নিয়ে এসেছেন, আর তাঁকে দেখেছেন তাঁর সৃষ্টিগত আকৃতিতেই।"
+          },
+          {
+            "en": "The order of the verses fits that. 81:22 has just denied that he is mad, and the reflection on that verse weighs the charge. Our verse then states an event, and the next one, 81:24, turns to what he did with what he received. We may add an observation of our own: the sighting is placed where, in at-Tabari's words, things are made clear, and not in the dark or in a corner. The verse defends a messenger; it licenses nothing against any living person or community.",
+            "bn": "আয়াতের ধারাও সেদিকেই যায়। ৮১:২২ এইমাত্র বলল, তিনি পাগল নন। সেই অভিযোগ কেমন ছিল, তা আছে ওই আয়াতের আলোচনায়। এরপর আমাদের আয়াত একটা ঘটনা জানায়। তারপর ৮১:২৪ বলে, যা পেলেন তা নিয়ে তিনি কী করলেন। এখানে আমাদের নিজেদের একটা পর্যবেক্ষণ যোগ করা যায়। দেখার জায়গাটা এমন দিগন্ত, যা তাবারীর ভাষায় সবকিছু স্পষ্ট করে তোলে। অন্ধকারে নয়, কোনো আড়ালেও নয়। আয়াতটি একজন রাসূলের পক্ষে কথা বলে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Believing What I Did Not See",
+          "bn": "যা দেখিনি, তাতে বিশ্বাস"
+        },
+        "p": [
+          {
+            "en": "None of us stood under that horizon. What we have is a sentence about it, and commentators who mostly kept to what had reached them. Qatada did not say I know; he said we used to be told. Ibn Kathir closed his inference about the date with Allah knows best. That is a manner worth borrowing. When I speak of angels and revelation, I can say what the verse says, name who explained it, and stop where they stopped.",
+            "bn": "সেই দিগন্তের নিচে আমরা কেউ দাঁড়াইনি। আমাদের কাছে আছে তা নিয়ে একটা বাক্য, আর এমন কিছু তাফসীরকার, যাঁরা বেশির ভাগ সময় নিজেদের কাছে যা পৌঁছেছে তার মধ্যেই থেকেছেন। কাতাদা বলেননি 'আমি জানি', বলেছেন 'আমাদের বলা হতো'। ইবন কাসীর সময় নিয়ে অনুমান করে শেষে বলেছেন, আল্লাহই ভালো জানেন। এই আদব শেখার মতো। ফেরেশতা আর ওহী নিয়ে বলতে গেলে আমি আয়াত যা বলে তা বলতে পারি, কে ব্যাখ্যা করেছেন তাঁর নাম নিতে পারি, আর তাঁরা যেখানে থেমেছেন সেখানে থামতে পারি।"
+          },
+          {
+            "en": "The next time a Qur'an is open in front of me, I can remember what Ma'arif draws from this verse: it came through someone who was known to the one who received it. Then I can look at my own small part in passing it on. Before I send a message about religion to a family group, do I know who said it? If a child asks me how I know something about Allah, can I show the page? And where I cannot, am I willing to say so?",
+            "bn": "এরপর যখন কুরআন খুলে বসব, মনে রাখতে পারি এ আয়াত থেকে মাআরিফ যা বুঝিয়েছে: এটা এসেছে এমন একজনের হাত ধরে, যাঁকে গ্রহণকারী নিজে চিনতেন। তারপর তাকাতে পারি নিজের ছোট্ট ভূমিকাটুকুর দিকে। পারিবারিক গ্রুপে দ্বীনের কোনো কথা পাঠানোর আগে আমি কি জানি কথাটা কার? কোনো শিশু যদি জিজ্ঞেস করে, আল্লাহ সম্পর্কে এ কথা কীভাবে জানলে, আমি কি তাকে পাতাটা খুলে দেখাতে পারি? আর যেখানে পারি না, সেখানে কি তা সোজাসুজি বলতে রাজি আছি?"
+          }
+        ]
+      }
+    ]
+  },
   "81:24-25": {
     "sections": [
       {

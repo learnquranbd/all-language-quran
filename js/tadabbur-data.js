@@ -80239,6 +80239,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Each time you slip, come back to Allah, and look after what He has placed in your care, so that the promise finds you still returning and still keeping watch.",
     "lessonBn": "যতবার পা পিছলে যায়, ততবার আল্লাহর দিকে ফিরে আসুন, আর তিনি আপনার জিম্মায় যা রেখেছেন তার যত্ন নিন। ওয়াদার দিনটি যেন আপনাকে পায় ফিরে আসা আর আগলে রাখার মধ্যেই।"
+  },
+  "81:23": {
+    "reflectionEn": "He saw him in the clear horizon. The verse names neither the one who saw nor the one he saw. Readers look for them in the lines before it, and most of the commentaries read here explain it as the Prophet ﷺ seeing the angel Jibril (AS). It comes straight after the denial that he is mad, and it answers with an event: a sighting, in a place where things show plainly. On that reading, the one who received the message knew the one who carried it. I have not seen what he saw, and the verse does not ask me to picture it. It asks something closer to home. What I believe and repeat about my religion, did it reach me from someone who knew?",
+    "reflectionBn": "তিনি তাঁকে দেখেছেন সুস্পষ্ট দিগন্তে। কে দেখলেন আর কাকে দেখলেন, আয়াত কারও নাম নেয় না। পাঠক নাম দুটো খোঁজেন আগের আয়াতগুলোতে। এখানে পড়া বেশির ভাগ তাফসীরের ব্যাখ্যায়, নবী ﷺ ফেরেশতা জিবরীল (আঃ)-কে দেখেছেন। ঠিক আগের আয়াতে বলা হলো, তিনি পাগল নন। তারপরই এই জবাব, আর জবাবটা একটা ঘটনা: একটা দেখা, এমন জায়গায় যেখানে সবকিছু পরিষ্কার চোখে পড়ে। এই ব্যাখ্যায় যিনি বার্তা পেলেন, তিনি বার্তাবাহককে চিনতেন। তিনি যা দেখেছেন আমি তা দেখিনি, আয়াতও আমাকে সে দৃশ্য কল্পনা করতে বলে না। প্রশ্নটা আরও কাছের। দ্বীন নিয়ে আমি যা বিশ্বাস করি আর মানুষকে বলি, তা কি এমন কারও কাছ থেকে পেয়েছি যিনি জানতেন?",
+    "pointsEn": [
+      "Which belief of mine could I trace back to the person or the book that gave it to me, and which could I not?",
+      "When did I last repeat something about the unseen without knowing where it came from?",
+      "Do I read the Qur'an as words that were carried to me with care, or as a text that simply happens to be on my shelf?",
+      "When someone doubts me, do I answer calmly with what I know, or do I answer with heat?",
+      "What do I do with the details the Qur'an leaves unsaid: leave them alone, or fill them in myself?"
+    ],
+    "pointsBn": [
+      "আমার কোন বিশ্বাসটা কোন মানুষ বা কোন বই থেকে পেয়েছি, তা বলতে পারি? আর কোনটার বেলায় পারি না?",
+      "গায়েবের কোনো কথা কোথা থেকে এসেছে না জেনেই শেষ কবে অন্যকে শুনিয়েছি?",
+      "কুরআন কি আমি এমন কথা হিসেবে পড়ি যা যত্ন করে আমার কাছে পৌঁছে দেওয়া হয়েছে, নাকি ঘরের শেলফে পড়ে থাকা একটা বই হিসেবে?",
+      "কেউ আমাকে সন্দেহ করলে আমি কি যা জানি তা শান্তভাবে বলি, নাকি রেগে উঠি?",
+      "কুরআন যে খুঁটিনাটি বলেনি, সেগুলো নিয়ে আমি কী করি: সেভাবেই রেখে দিই, নাকি নিজে থেকে বানিয়ে ভরে দিই?"
+    ],
+    "lessonEn": "Ask of what you believe and repeat where it came from and who carried it to you, and hold to what reached you by a clear road.",
+    "lessonBn": "যা বিশ্বাস করেন আর যা অন্যকে বলেন, তা কোথা থেকে এল আর কে পৌঁছে দিল, সে খোঁজ নিন। যে কথা পরিষ্কার পথে আপনার কাছে এসেছে, তা আঁকড়ে ধরুন।"
   }
 };
 
