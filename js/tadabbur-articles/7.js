@@ -171,6 +171,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "From You to All of You",
+          "bn": "আপনার থেকে তোমাদের সবার দিকে"
+        },
+        "p": [
+          {
+            "en": "In 7:2 a Book was sent down ilayka, to you, and that you is the Prophet ﷺ alone. In this verse the same verb returns with a plural: ittabi'u ma unzila ilaykum min rabbikum, follow what has been sent down to you all from your Lord. Ar-Razi explains the step. A message is complete through its Sender, its messenger, and those he is sent to. The messenger had just been told to convey and warn with a firm heart. Now the people are told their own part, which is to follow.",
+            "bn": "৭:২ আয়াতে কিতাব নাযিল হয়েছিল ইলাইকা, অর্থাৎ 'আপনার প্রতি'। সেখানে সম্বোধন কেবল নবী ﷺ-কে। এ আয়াতে একই ক্রিয়া ফিরে আসে বহুবচন নিয়ে: ইত্তাবিঊ মা উনযিলা ইলাইকুম মিন রাব্বিকুম, তোমাদের রবের কাছ থেকে তোমাদের সবার প্রতি যা নাযিল হয়েছে তা অনুসরণ করো। রাযী ধাপটা বুঝিয়ে দেন। বার্তা পূর্ণ হয় যিনি পাঠান, যিনি বয়ে আনেন, আর যাদের কাছে পাঠানো হয়, সবাইকে নিয়ে। রাসূলকে একটু আগেই বলা হয়েছে দৃঢ় মনে পৌঁছে দিতে ও সতর্ক করতে। এবার মানুষকে বলা হচ্ছে তাদের কাজটুকু: অনুসরণ করা।"
+          },
+          {
+            "en": "Who is speaking this command aloud? At-Tabari hears an unspoken 'say': say to them, Muhammad, follow. He asks himself how he can supply a word the verse does not have, and answers from 7:2. To warn is to speak, so an order to warn already contains an order to say. He also records another view, from some scholars of Arabic, that the Prophet ﷺ is addressed first and his community with him, as in 65:1. He does not reject it, but he prefers his own.",
+            "bn": "আদেশটা মানুষের কানে পৌঁছাচ্ছে কার মুখে? তাবারী এখানে একটি না-বলা 'বলুন' শোনেন: হে মুহাম্মাদ, আপনি তাদের বলুন, অনুসরণ করো। আয়াতে যে শব্দ নেই তা তিনি কীভাবে বসান, প্রশ্নটা নিজেই তোলেন, আর জবাব দেন ৭:২ থেকে। সতর্ক করা মানেই কথা বলা, তাই সতর্ক করার আদেশের ভেতরে বলার আদেশও আছে। আরবি ভাষার কয়েকজন পণ্ডিতের আরেকটি মতও তিনি জানান: সম্বোধন আগে নবী ﷺ-কে, আর তাঁর সঙ্গে তাঁর উম্মতকে, যেমন ৬৫:১ আয়াতে। এ মত তিনি নাকচ করেন না, তবে নিজেরটাকেই এগিয়ে রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Listeners Are Meant",
+          "bn": "কোন শ্রোতাদের বলা হচ্ছে"
+        },
+        "p": [
+          {
+            "en": "On who 'you all' are, the commentators part. At-Tabari names the idol-worshippers among the Prophet's ﷺ own people. Ibn Kathir says Allah is addressing the world. Al-Qurtubi reports a group who said the order covers the Prophet ﷺ and his community together, then says the apparent sense is a command to all people apart from him. Ibn 'Ashur joins the narrow view to the wide: the idolaters are chiefly meant, and Muslims come under it with even better reason. Each side, he says, is to follow the part that touches it most. Whichever is meant, the verse licenses nothing against any living person or community.",
+            "bn": "'তোমরা' বলতে কারা, তা নিয়ে তাফসীরকারদের মত আলাদা। তাবারীর মতে এরা নবী ﷺ-এর নিজের কওমের মূর্তিপূজকেরা। ইবন কাসীর বলেন, আল্লাহ এখানে সারা জগৎকে সম্বোধন করছেন। কুরতুবী একদলের কথা জানান, যাদের মতে আদেশটি নবী ﷺ ও তাঁর উম্মত সবাইকে নিয়ে। এরপর তিনি বলেন, বাহ্যত এ আদেশ তাঁকে বাদ দিয়ে বাকি সব মানুষের জন্য। ইবন আশূর ছোট পরিসরের মতটিকে বড়টির সঙ্গে মেলান: মূল লক্ষ্য মুশরিকেরা, আর মুসলিমরা এর আওতায় আসে আরও বেশি করে। তাঁর কথায়, যার সঙ্গে যে অংশের সম্পর্ক বেশি, সে তা-ই অনুসরণ করবে। যাদেরই বোঝানো হোক, কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না।"
+          },
+          {
+            "en": "A second question hides in the word ilaykum. Was the revelation not sent down to the Messenger ﷺ alone? Ar-Razi raises the point and answers it: it was sent down to all in the sense that it speaks to all. As-Sa'di explains the same words in this way: the Book that Allah willed to send down for your sake. A reader today may take both answers personally. That last step is this article's own, but it is a short one from what they say.",
+            "bn": "ইলাইকুম শব্দটির ভেতরে আরেকটি প্রশ্ন আছে। ওহী তো নাযিল হয়েছে কেবল রাসূল ﷺ-এর উপর, তাহলে 'তোমাদের প্রতি' কেন? প্রশ্নটা রাযীই তোলেন, জবাবও দেন: সবার প্রতি নাযিল হয়েছে এই অর্থে যে এর কথা সবাইকে বলা। সা'দী একই কথার ব্যাখ্যা করেন এভাবে: সেই কিতাব, যা আল্লাহ তোমাদের জন্যই নাযিল করতে চেয়েছেন। আজকের পাঠক দুটো জবাবই নিজের করে নিতে পারেন। শেষ কথাটা এই লেখার নিজস্ব, তবে তাঁদের কথা থেকে তা বেশি দূরে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is the Sunnah Included?",
+          "bn": "সুন্নাহ কি এর ভেতরে?"
+        },
+        "p": [
+          {
+            "en": "What exactly was sent down? Many answer: the Qur'an and the Sunnah. Al-Qurtubi, az-Zamakhshari, ar-Razi, Abu Hayyan and al-Muyassar all say so. Al-Qurtubi cites 59:7, take what the Messenger gives you; so does az-Zajjaj, as Ibn al-Jawzi reports him. Abu Hayyan points to 53:3 and 53:4, which say that he does not speak from desire and that it is revelation. Az-Zamakhshari gives a saying of al-Hasan: 'Son of Adam, you have been commanded to follow the Book of Allah and the Sunnah of Muhammad ﷺ' (our translation).",
+            "bn": "ঠিক কী নাযিল হয়েছে? অনেকের জবাব: কুরআন ও সুন্নাহ। কুরতুবী, যামাখশারী, রাযী, আবু হাইয়ান ও মুয়াসসার সবাই তা-ই বলেন। কুরতুবী দলিল আনেন ৫৯:৭ থেকে: রাসূল তোমাদের যা দেন তা নাও। ইবনুল জাওযীর বর্ণনায় যাজ্জাজও একই আয়াত আনেন। আবু হাইয়ান দেখান ৫৩:৩ ও ৫৩:৪, যেখানে বলা হয়েছে তিনি মনগড়া কথা বলেন না, এ তো ওহী। যামাখশারী হাসানের একটি কথা আনেন: 'হে আদমসন্তান, তোমাকে আদেশ দেওয়া হয়েছে আল্লাহর কিতাব ও মুহাম্মাদ ﷺ-এর সুন্নাহ অনুসরণ করতে' (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "Others keep the phrase itself narrower. Ibn 'Ashur says what is meant is the Book just named in 7:2. Abu as-Su'ud finds it far-fetched to make these words cover the Prophet's ﷺ sayings and acts directly, yet adds at once that the ruling does cover them, by what the verse implies and not by its wording. So the disagreement, as we read it, is over how far one phrase reaches, not over following him ﷺ. None of those read here uses it to set the Sunnah aside. Ibn Kathir even explains the command as following in the footsteps of the unlettered Prophet ﷺ who brought the Book.",
+            "bn": "অন্যরা শব্দের সীমাটা ছোট রাখেন। ইবন আশূরের মতে উদ্দেশ্য সেই কিতাব, ৭:২ আয়াতে একটু আগে যার কথা এল। আবুস সুঊদের কাছে এ শব্দের সরাসরি অর্থে নবী ﷺ-এর কথা ও কাজকে ধরা দূরের ব্যাখ্যা। তবে সঙ্গে সঙ্গেই তিনি বলেন, হুকুমটি সেগুলোকেও শামিল করে, শব্দে নয়, আয়াতের ইঙ্গিতে। আমরা যা বুঝি, মতভেদ তাই একটি শব্দগুচ্ছ কতদূর পৌঁছায় তা নিয়ে, তাঁকে ﷺ অনুসরণ করা নিয়ে নয়। এখানে পড়া তাফসীরকারদের কেউ সুন্নাহকে সরিয়ে রাখতে এ আয়াত আনেননি। ইবন কাসীর তো আদেশটাকেই বোঝান এভাবে: যে উম্মী নবী ﷺ কিতাব নিয়ে এসেছেন, তাঁর পায়ের চিহ্ন ধরে চলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Walk Behind a Walker",
+          "bn": "পথিকের পেছনে পথ চলা"
+        },
+        "p": [
+          {
+            "en": "Ittiba' in its literal sense, says Ibn 'Ashur, is walking behind someone who walks. It needs two: one in front and one who comes after. From there the word is borrowed for acting on a command and for taking a way of life or a saying as one's guide, and that is its use here. At-Tabari says it without the picture: act on what your Lord has commanded you. The picture still helps. Someone who admires a guide from the roadside has not followed him yet. That remark is ours.",
+            "bn": "ইবন আশূর বলেন, ইত্তিবার আসল অর্থ হাঁটতে থাকা কারও পেছনে হাঁটা। তাই এতে দুজন লাগে: একজন সামনে, আরেকজন পেছনে। সেখান থেকে শব্দটি ধার নেওয়া হয়েছে আদেশ মেনে কাজ করা আর কারও জীবনধারা বা কথাকে পথের দিশা বানানোর অর্থে। এখানেও সেই অর্থ। তাবারী ছবিটা ছাড়াই কথাটা বলেন: তোমাদের রব যা আদেশ করেছেন, তা আমল করো। ছবিটা তবু কাজে লাগে। যে রাস্তার ধারে দাঁড়িয়ে পথপ্রদর্শকের প্রশংসা করে, সে এখনো তাঁর অনুসরণ শুরু করেনি। এ মন্তব্য আমাদের।"
+          },
+          {
+            "en": "He who is to be obeyed is named here as rabbikum, your Lord, and not by the name Allah. Ibn 'Ashur says lordship itself calls for obedience, so the title is a reminder of the duty. Abu as-Su'ud hears added gentleness in 'your Lord', and encouragement to do what is asked. As-Sa'di builds on the sense of rearing in the word: your Lord wants to complete His upbringing of you, so He sent this Book; if you follow it, that upbringing is completed and you are guided to the best of deeds and character.",
+            "bn": "যাঁর কথা মানতে হবে, এখানে তাঁর পরিচয় রাব্বিকুম, তোমাদের রব; আল্লাহ নামটি আসেনি। ইবন আশূর বলেন, রব হওয়াটাই আনুগত্য দাবি করে, তাই এ পরিচয় কর্তব্যটা মনে করিয়ে দেয়। আবুস সুঊদ 'তোমাদের রব' কথায় শোনেন বাড়তি কোমলতা, আর আদেশ মানার উৎসাহ। সা'দী ধরেন শব্দটির লালন-পালনের অর্থ: তোমাদের রব তোমাদের গড়ে তোলা পূর্ণ করতে চান, তাই এ কিতাব নাযিল করেছেন। এর অনুসরণ করলে সেই গড়ে তোলা পূর্ণ হবে, আর তোমরা সবচেয়ে সুন্দর আমল ও আখলাকের পথ পাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Besides Whom, and Which Allies",
+          "bn": "কাকে ছেড়ে, কোন অভিভাবক"
+        },
+        "p": [
+          {
+            "en": "Wa-la tattabi'u min dunihi awliya': and do not follow allies besides Him. The small -hi can be traced back differently. Al-Qurtubi takes it to the Lord, and Ibn 'Atiyya calls that the clearest view. Both also record that it may go back to 'what was sent down', so that the sense becomes: do not leave this for something else. At-Tabari's gloss reads that way: follow nothing other than what your Lord sent down to you. The two meet in practice, since to leave His word is to turn from Him.",
+            "bn": "ওয়া লা তাত্তাবিঊ মিন দূনিহী আওলিয়া: আর তাঁকে ছেড়ে অন্য অভিভাবকদের অনুসরণ করো না। দূনিহী-র ছোট্ট 'হী' কার দিকে ফেরে, তা নিয়ে একাধিক মত আছে। কুরতুবী একে ফেরান রবের দিকে, আর ইবন আতিয়্যার মতে এটাই সবচেয়ে স্পষ্ট। দুজনেই আরেকটি মত জানান: এটি ফিরতে পারে 'যা নাযিল হয়েছে' তার দিকে। তখন অর্থ হয়, একে ছেড়ে অন্য কিছু ধরো না। তাবারীর ব্যাখ্যা এদিকেই: তোমাদের রব যা নাযিল করেছেন, তা ছাড়া আর কিছুর অনুসরণ করো না। কাজের বেলায় দুটো এক জায়গায় মেলে, কারণ তাঁর কথা ছাড়া মানে তাঁর থেকেই মুখ ফেরানো।"
+          },
+          {
+            "en": "Awliya' is the plural of wali, which Ibn 'Ashur explains as someone who stays close and gives support: a helper, a sworn ally, a true friend. Here he takes it as a figure for what is worshipped, since worship is the strongest such bond. At-Tabari has in mind those who ordered people to set up partners with Allah. Az-Zamakhshari names devils of jinn and men. Ibn 'Atiyya means whatever was worshipped and followed besides Allah; he, Abu Hayyan and al-Muyassar count learned men among their examples, which we report as history. As-Sa'di looks at the follower: you go along with their desires and leave the truth for those.",
+            "bn": "আওলিয়া হলো ওলী শব্দের বহুবচন। ইবন আশূর ওলীর অর্থ করেন, যে পাশে থাকে আর সাহায্য করে: সাহায্যকারী, চুক্তিবদ্ধ মিত্র, খাঁটি বন্ধু। এখানে তিনি একে উপাস্যের রূপক ধরেন, কারণ এমন বন্ধনের সবচেয়ে জোরালো রূপ ইবাদত। তাবারীর চোখে এরা সেইসব লোক, যারা মানুষকে আল্লাহর সঙ্গে শরিক করতে আদেশ দিত। যামাখশারী নাম নেন জিন ও মানুষের মধ্যকার শয়তানদের। ইবন আতিয়্যার মতে, আল্লাহকে ছেড়ে যা কিছুর ইবাদত ও অনুসরণ করা হয়েছে, সবই এর মধ্যে পড়ে। তিনি, আবু হাইয়ান ও মুয়াসসার উদাহরণে ধর্মীয় পণ্ডিতদের কথাও আনেন; আমরা তা ইতিহাস হিসেবে জানাচ্ছি। সা'দী তাকান যে অনুসরণ করছে তার দিকে: তোমরা তাদের খেয়ালখুশির পেছনে চলো, আর তার জন্য সত্য ছেড়ে দাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Excuse Closed in Advance",
+          "bn": "অজুহাতের পথ আগেই বন্ধ"
+        },
+        "p": [
+          {
+            "en": "If people follow what came from their Lord, they have already left every rival. Why say the second half at all? Ibn 'Ashur answers that it states openly what the first half contained, because this point deserved its own sentence. It also cuts off an excuse. Someone might say: we do follow what was sent down, and our allies are only intercessors. He recalls the plea in 39:3, we worship them only so that they may bring us nearer to Allah. Together, he says, the two clauses amount to: follow nothing except what your Lord commanded.",
+            "bn": "রবের কাছ থেকে যা এসেছে তা অনুসরণ করলে তো বাকি সব এমনিতেই ছাড়া হয়ে যায়। তাহলে দ্বিতীয় অংশটা বলা কেন? ইবন আশূরের জবাব: প্রথম অংশের ভেতরে যা ছিল, দ্বিতীয়টি তা খুলে বলে, কারণ কথাটা আলাদা বাক্যের দাবি রাখে। এতে একটা অজুহাতও বন্ধ হয়। কেউ বলতে পারত: আমরা তো নাযিল হওয়া কথাই মানি, আমাদের অভিভাবকেরা কেবল সুপারিশকারী। তিনি ৩৯:৩ আয়াতের অজুহাতটা মনে করান: আমরা এদের ইবাদত করি শুধু এজন্য যে এরা আমাদের আল্লাহর কাছে পৌঁছে দেবে। তাঁর মতে দুই অংশ মিলে দাঁড়ায়: তোমাদের রব যা আদেশ করেছেন, তা ছাড়া আর কিছুর অনুসরণ করো না।"
+          },
+          {
+            "en": "Elsewhere the same order meets its rival face to face. In 2:170 and 31:21 people are told, follow what Allah has sent down, and they answer that they will follow what they found their fathers upon. The reflection on 2:170 looks at how that reply keeps the verb and changes only the one who is followed. In 7:3 nobody has answered yet, and the other road is closed in the same breath as the command. That comparison is ours.",
+            "bn": "অন্য জায়গায় এই একই আদেশ প্রতিদ্বন্দ্বীর মুখোমুখি হয়। ২:১৭০ ও ৩১:২১ আয়াতে মানুষকে বলা হয়, আল্লাহ যা নাযিল করেছেন তা অনুসরণ করো। তারা জবাব দেয়, বাপ-দাদাকে যার উপর পেয়েছি আমরা তারই অনুসরণ করব। ওই জবাবে ক্রিয়াটা একই থাকে, বদলায় শুধু কার অনুসরণ; ২:১৭০ আয়াতের আলোচনায় তা দেখানো হয়েছে। ৭:৩ আয়াতে এখনো কেউ জবাব দেয়নি, অথচ আদেশের সঙ্গে এক নিঃশ্বাসেই অন্য পথটা বন্ধ করে দেওয়া হলো। এ তুলনা আমাদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Teacher Is Not a Rival",
+          "bn": "শিক্ষক মানেই প্রতিদ্বন্দ্বী নন"
+        },
+        "p": [
+          {
+            "en": "Does the verse forbid learning from people? The commentators set its limit. Al-Baghawi: do not take others as allies whom you obey in disobeying Allah. Al-Qurtubi finds here that opinions are not followed where a text exists. Tantawi says the ban is on following any creature in matters of religion that the Shari'ah has made clear. As we read them, they describe a person set against revelation. Someone who explains it is another matter, and the Qur'an says in 16:43, ask the people of the Reminder if you do not know. Bringing that verse in is our own step; its own reflection discusses who they are.",
+            "bn": "তাহলে কি এ আয়াত মানুষের কাছে শিখতে মানা করছে? তাফসীরকারেরা এর সীমা টেনে দেন। বাগাভী: এমন কাউকে অভিভাবক বানিয়ো না, আল্লাহর নাফরমানিতে যার কথা মানবে। কুরতুবী এখানে পান, যেখানে স্পষ্ট দলিল আছে সেখানে মতামতের অনুসরণ চলে না। তানতাবীর মতে নিষেধ হলো দ্বীনের যেসব বিষয় শরীআত পরিষ্কার করে দিয়েছে, সেখানে কোনো সৃষ্টির পেছনে চলা। আমরা যা বুঝি, তাঁরা বলছেন এমন মানুষের কথা, যাকে ওহীর বিপরীতে দাঁড় করানো হয়। যিনি ওহী বুঝিয়ে দেন, তাঁর কথা আলাদা। কুরআন নিজেই ১৬:৪৩ আয়াতে বলে, তোমরা না জানলে আহলুয যিকরকে জিজ্ঞেস করো। সে আয়াত এখানে আনা আমাদের নিজস্ব সংযোজন; আহলুয যিকর কারা, তা আছে ওই আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "So, as we read it, the verse should not be thrown at neighbours because of the scholar they learn from or the school they pray by. Its first hearers, in at-Tabari's reading, were people who worshipped idols in the Prophet's ﷺ own day. As said above, it is no weapon against anyone living. The question it leaves is for readers to put only to themselves: when I know what my Lord has said and someone dear to me wants the opposite, behind whom do I walk?",
+            "bn": "তাই আমরা যা বুঝি, প্রতিবেশী কোন আলিমের কাছে শেখেন বা কোন মাযহাব মেনে নামায পড়েন, তা নিয়ে এ আয়াত তাঁর দিকে ছুড়ে দেওয়া চলে না। তাবারীর ব্যাখ্যায় এর প্রথম শ্রোতা ছিল নবী ﷺ-এর সময়ের মূর্তিপূজকেরা। আগেই বলা হয়েছে, জীবিত কারও বিরুদ্ধে এটি অস্ত্র নয়। যে প্রশ্ন এটি রেখে যায়, পাঠক তা কেবল নিজেকেই করতে পারেন: আমার রব কী বলেছেন আমি জানি, অথচ আমার প্রিয় কেউ চায় তার উল্টোটা। তখন আমি কার পেছনে হাঁটি?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Little Is Little?",
+          "bn": "কতটুকু কম এই কম?"
+        },
+        "p": [
+          {
+            "en": "Qalilan ma tadhakkarun: little do you remember. At-Tabari explains: little do you take admonition and learn, so as to come back to the truth. How little is that? Ibn 'Ashur leaves room for more than a single reading. It may be meant as it stands, since they do sometimes remember and then turn away most of the time. Or 'little' may be a pointed way of saying not at all, as he also reads 2:88. Such words, he says, alert a person who is neglecting something good, so that the neglect goes no further than 'little' and the good is not lost entirely.",
+            "bn": "কালীলাম মা তাযাক্কারূন: তোমরা কত কমই মনে রাখো। তাবারীর ব্যাখ্যা: তোমরা কমই উপদেশ নাও আর শিক্ষা গ্রহণ করো, যাতে সত্যের দিকে ফিরতে পারো। কিন্তু কতটা কম? ইবন আশূর একাধিক অর্থের সুযোগ রাখেন। কথাটা আক্ষরিক হতে পারে, কারণ তারা কখনো কখনো মনে করে, তারপর বেশির ভাগ সময় মুখ ফিরিয়ে নেয়। আবার 'কম' বলে একটু তির্যকভাবে 'একেবারেই না' বোঝানোও হতে পারে; ২:৮৮ আয়াতও তিনি এভাবে পড়েন। তিনি বলেন, ভালো কিছুতে যে অবহেলা করছে, এমন কথা তাকে সজাগ করে, যাতে অবহেলা 'কম' পর্যন্তই থামে, ভালোটা পুরো হারিয়ে না যায়।"
+          },
+          {
+            "en": "Ibn 'Amir read the verb as yatadhakkarun, little do they remember. Ibn 'Ashur explains that the speech turns away from the idolaters and is directed to others who are listening, the Prophet ﷺ and the Muslims. Ibn Kathir sets three verses beside the ending, 12:103, 6:116 and 12:106, all about what most people do. As-Sa'di gives the cost briefly: had you remembered and known where your good lies, you would not have chosen the harmful over the useful, or the enemy over the true ally.",
+            "bn": "ইবন আমিরের কিরাআতে ক্রিয়াটি ইয়াতাযাক্কারূন: তারা কত কমই মনে রাখে। ইবন আশূর বোঝান, এতে কথা মুশরিকদের দিক থেকে সরে অন্য শ্রোতাদের দিকে যায়, অর্থাৎ নবী ﷺ ও মুসলিমদের দিকে। ইবন কাসীর এ সমাপ্তির পাশে রাখেন তিনটি আয়াত, ১২:১০৩, ৬:১১৬ ও ১২:১০৬; সবগুলোতেই কথা অধিকাংশ মানুষকে নিয়ে। ক্ষতিটা কোথায়, সা'দী অল্প কথায় বলেন: তোমরা যদি মনে রাখতে আর নিজের ভালোটা বুঝতে, তবে উপকারী ছেড়ে ক্ষতিকরকে বেছে নিতে না, প্রকৃত অভিভাবক ছেড়ে শত্রুকেও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Book He ﷺ Enjoined",
+          "bn": "যে কিতাবের তাগিদ দিয়ে গেলেন"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here explains this verse with a hadith of the Prophet ﷺ. A general report, not said about it, can be set beside it. In al-Bukhari (4460), 'Abdullah ibn Abi Awfa (RA), answering a question about the making of wills, says that what the Prophet ﷺ enjoined was the Book of Allah. On keeping his commands together with that Book there is a narration in at-Tirmidhi (2663); the reflection on 4:150 gives its wording and its grading.",
+            "bn": "এখানে পড়া কোনো তাফসীরই নবী ﷺ-এর কোনো হাদীস দিয়ে এ আয়াতের ব্যাখ্যা করেনি। একটি সাধারণ বর্ণনা এর পাশে রাখা যায়, যদিও তা এ আয়াত নিয়ে বলা নয়। বুখারীতে (৪৪৬০) আবদুল্লাহ ইবন আবী আওফা (রাঃ) অসিয়ত করা নিয়ে এক প্রশ্নের জবাবে জানান, নবী ﷺ তাগিদ দিয়ে গেছেন আল্লাহর কিতাবের। সেই কিতাবের সঙ্গে তাঁর আদেশও মেনে চলা নিয়ে তিরমিযীতে (২৬৬৩) একটি হাদীস আছে; তার কথাগুলো ও মান দেওয়া আছে ৪:১৫০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Here is a way to live with the verse for one day, offered as our own suggestion. Pick one thing you already know your Lord asks of you: a prayer on time, a debt repaid, a harsh word left unsaid. Do it today because He sent it down to you, and not because someone is watching. When another voice pulls the other way, name it honestly. And since the verse says how little we remember, write the thing down where you will see it tomorrow.",
+            "bn": "একটা দিন এ আয়াত নিয়ে কাটানোর একটা উপায় বলি, পরামর্শটা আমাদের নিজস্ব। রব আপনার কাছে চান বলে আগে থেকেই জানেন, এমন একটা কাজ বেছে নিন: সময়মতো নামায, একটা দেনা শোধ, একটা কড়া কথা না বলা। আজই করুন, কেউ দেখছে বলে নয়, তিনি আপনার কাছে তা পাঠিয়েছেন বলে। অন্য কোনো কণ্ঠ উল্টো দিকে টানলে সেটাকে সৎভাবে চিনে নিন। আর আয়াত তো বলছেই আমরা কত কম মনে রাখি। তাই কাজটা এমন জায়গায় লিখে রাখুন, যেখানে কাল আবার চোখে পড়বে।"
+          }
+        ]
+      }
+    ]
+  },
   "7:4": {
     "sections": [
       {

@@ -83035,6 +83035,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold back what anger wants you to do, ask Allah to take the anger itself away, and never strike anyone's name from those He may yet turn to.",
     "lessonBn": "রাগ যা করাতে চায় তা থেকে নিজেকে থামান, রাগটা সরিয়ে দিতে আল্লাহর কাছে চান, আর তিনি যাদের তওবা কবুল করতে পারেন তাদের মধ্য থেকে কারও নাম কাটবেন না।"
+  },
+  "7:3": {
+    "reflectionEn": "The verse before spoke to the Prophet ﷺ about the Book sent down to him. This one turns to everybody: follow what was sent down to you from your Lord. I thought of revelation as something sent to him long ago, and I only overheard. The verse says it was sent to me. To follow is to walk behind someone, and nobody walks behind two guides going different ways. So the second half closes the other road: take no allies besides Him. That is not a warning against teachers who bring me closer to His words. It is about any voice I obey when I know He has said otherwise. Then comes the quiet rebuke: little do you remember. What did I already know today, and leave behind?",
+    "reflectionBn": "আগের আয়াতে কথা হচ্ছিল নবী ﷺ-এর সঙ্গে, তাঁর উপর নাযিল হওয়া কিতাব নিয়ে। এ আয়াত ফিরল সবার দিকে: তোমাদের রবের কাছ থেকে তোমাদের প্রতি যা নাযিল হয়েছে, তা অনুসরণ করো। আমি ভাবতাম, ওহী এসেছিল বহু আগে তাঁর কাছে, আমি কেবল দূর থেকে শুনছি। আয়াত বলছে, এ আমার কাছেই পাঠানো। অনুসরণ মানে কারও পেছনে পেছনে হাঁটা। দুই পথপ্রদর্শক দুই দিকে গেলে দুজনের পেছনে হাঁটা যায় না। তাই দ্বিতীয় অংশ অন্য পথটা বন্ধ করে দেয়: তাঁকে ছেড়ে আর কোনো অভিভাবকের পেছনে চলো না। যে শিক্ষক আমাকে তাঁর কথার কাছে নিয়ে যান, এ সতর্কতা তাঁকে নিয়ে নয়। এ হলো সেই কণ্ঠ নিয়ে, আল্লাহ অন্য কথা বলেছেন জেনেও আমি যার কথা মানি। তারপর মৃদু তিরস্কার: তোমরা কত কমই মনে রাখো। আজ কোন জানা কথাটা আমি পেছনে ফেলে এলাম?",
+    "pointsEn": [
+      "If this Book was sent down to me, when did I last read it as a message with my name on it?",
+      "Whose approval do I follow even when I know Allah has said otherwise?",
+      "Which of His commands do I know well, and keep forgetting at the moment it matters?",
+      "When I go to someone to learn, do I want to hear what He said, or only to hear that I was right?",
+      "What one instruction from my Lord could I walk behind today, without waiting to feel ready?"
+    ],
+    "pointsBn": [
+      "এ কিতাব যদি আমার কাছেই পাঠানো হয়ে থাকে, শেষ কবে একে নিজের নামে আসা চিঠির মতো পড়েছি?",
+      "আল্লাহ অন্য কথা বলেছেন জেনেও আমি কার মন জুগিয়ে চলি?",
+      "তাঁর কোন আদেশটা আমার ভালো করেই জানা, অথচ দরকারের মুহূর্তে বারবার ভুলে যাই?",
+      "কারও কাছে যখন শিখতে যাই, তখন কি আল্লাহর কথাটা জানতে চাই, নাকি শুধু শুনতে চাই যে আমিই ঠিক?",
+      "মন তৈরি হওয়ার অপেক্ষা না করে আজই রবের কোন একটি নির্দেশের পেছনে হাঁটা শুরু করতে পারি?"
+    ],
+    "lessonEn": "What came down from your Lord was sent to you as well; walk behind it, and obey no one against it.",
+    "lessonBn": "রবের কাছ থেকে যা নাযিল হয়েছে তা আপনার কাছেও পাঠানো; তার পেছনে চলুন, আর তার বিপরীতে কারও কথা মানবেন না।"
   }
 };
 
