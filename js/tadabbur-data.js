@@ -83235,6 +83235,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not let a warning become just something you know; hear it as meant for you, and let it change one thing while you can still change.",
     "lessonBn": "সতর্কবাণীকে কেবল জানা একটা কথা হয়ে যেতে দেবেন না। সেটা নিজের জন্য বলা বলে শুনুন, আর বদলানোর সময় থাকতেই অন্তত একটা জিনিস বদলান।"
+  },
+  "4:175": {
+    "reflectionEn": "The proof has come and the light has been sent down. What is left is what I do with them. The verse names two things, believing in Allah and holding fast, to Him or to the light He sent, for the words have been heard both ways. Then it turns from my part to His. He will admit them into mercy from Him. He will give bounty, which nobody can claim as a wage. He will guide them on a straight path. I notice how much of this is His doing and how little is mine. Holding on is what a person does who knows he could fall. On days when my grip feels weak, I can still turn to Him and ask Him to keep me holding on.",
+    "reflectionBn": "প্রমাণ এসে গেছে, আলোও নাযিল হয়েছে। এখন বাকি শুধু এটুকু, আমি তা নিয়ে কী করব। আয়াত দুটি কাজের কথা বলে: আল্লাহর ওপর ঈমান আনা আর শক্ত করে আঁকড়ে ধরা, তাঁকে কিংবা তাঁর পাঠানো আলোকে; কথাটি দুভাবেই বোঝা হয়েছে। এরপর আমার কথা শেষ, শুরু হয় তাঁর কথা। তিনি তাদের নিজের রহমতের ভেতরে ঢুকিয়ে নেবেন। দেবেন অনুগ্রহ, যা কেউ মজুরি বলে দাবি করতে পারে না। আর তাদের সরল পথে নিয়ে চলবেন। খেয়াল করি, এর কত বেশি তাঁর করা, আর কত সামান্য আমার। যে জানে সে পড়ে যেতে পারে, সে-ই তো আঁকড়ে ধরে। যেদিন মুঠো আলগা লাগে, সেদিনও তাঁর দিকে ফিরে বলতে পারি, আমাকে ধরে থাকার শক্তি দিন।",
+    "pointsEn": [
+      "When something frightens me, what do I reach for first, and how long is it before I turn to Allah?",
+      "What part does the Qur'an have in the decisions I am making this week?",
+      "Where am I leaning on my own strength as if it could not fail?",
+      "Do I ask Allah for mercy as a gift, or do I quietly present Him with a bill for my good deeds?",
+      "Which next step on the straight path do I already know, and keep putting off?"
+    ],
+    "pointsBn": [
+      "ভয় পেলে আমি সবার আগে কিসের দিকে হাত বাড়াই? আল্লাহর দিকে ফিরতে আমার কতক্ষণ লাগে?",
+      "এ সপ্তাহে যেসব সিদ্ধান্ত নিচ্ছি, তাতে কুরআনের জায়গা কতটুকু?",
+      "কোথায় আমি নিজের শক্তির ওপর এমন ভরসা করে আছি, যেন তা কখনো ফুরাবে না?",
+      "আল্লাহর কাছে রহমত কি দান হিসেবে চাই, নাকি মনে মনে নিজের নেক আমলের হিসাব ধরিয়ে দিই?",
+      "সরল পথের কোন পরের কদমটা আমার জানা, অথচ বারবার পিছিয়ে দিচ্ছি?"
+    ],
+    "lessonEn": "Believe in Allah and hold fast to Him and to the light He sent, not to your own strength; His mercy, His bounty and the straight path are gifts He has promised.",
+    "lessonBn": "আল্লাহর ওপর ঈমান আনুন, আর নিজের শক্তিকে নয়, তাঁকে ও তাঁর পাঠানো আলোকে আঁকড়ে ধরুন। তাঁর রহমত, তাঁর অনুগ্রহ আর সরল পথ তাঁরই ওয়াদা করা দান।"
   }
 };
 

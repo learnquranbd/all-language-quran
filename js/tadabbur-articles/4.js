@@ -19439,6 +19439,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:175": {
+    "sections": [
+      {
+        "h": {
+          "en": "What to Do With a Light",
+          "bn": "আলো হাতে পেয়ে কী করা"
+        },
+        "p": [
+          {
+            "en": "Fa-amma alladhina amanu bi-Llahi wa'tasamu bihi fa-sa-yudkhiluhum fi rahmatin minhu wa fadlin wa yahdihim ilayhi siratan mustaqima: so as for those who believe in Allah and hold fast to Him (or to it), He will admit them into mercy from Him and bounty, and guide them to Him (or to it) on a straight path. In 4:174 a proof came to all mankind and a clear light was sent down. This verse is about those who respond. Of its fifteen Arabic words, six say what they do, and nine say what Allah will do for them.",
+            "bn": "ফাআম্মাল্লাযীনা আমানূ বিল্লাহি ওয়া'তাসামূ বিহী ফাসাইউদখিলুহুম ফী রাহমাতিম মিনহু ওয়া ফাদলিও ওয়া ইয়াহদীহিম ইলাইহি সিরাতাম মুসতাকীমা: যারা আল্লাহর ওপর ঈমান আনে আর তাঁকে (বা তা) শক্ত করে আঁকড়ে ধরে, তিনি তাদের নিজের রহমত ও অনুগ্রহের ভেতরে নেবেন, আর সরল পথে তাদের তাঁর দিকে (বা তার দিকে) নিয়ে যাবেন। ৪:১৭৪ আয়াতে সব মানুষের কাছে প্রমাণ এসেছিল, নাযিল হয়েছিল সুস্পষ্ট আলো। যারা তাতে সাড়া দেয়, এ আয়াত তাদের কথা। আরবির পনেরোটি শব্দের ছয়টিতে আছে তারা কী করে, আর নয়টিতে আল্লাহ তাদের জন্য কী করবেন।"
+          },
+          {
+            "en": "Who are they? At-Tabari describes people from among the followers of the creeds who affirm Allah, acknowledge His oneness, and accept what He sent Muhammad ﷺ with. As this article reads him, the promise is then as wide as the call O mankind: it does not ask which creed a person started from. It licenses nothing against any living person or community, whatever their faith. As-Sa'di explains the belief itself: they acknowledge that He exists, that every perfect attribute is His, and that He is far above every defect. Al-Muyassar adds that they believe in conviction, speech and action.",
+            "bn": "কারা এরা? তাবারীর বর্ণনায়, নানা ধর্মমতের মানুষের মধ্য থেকে যারা আল্লাহকে সত্য বলে মানে, তাঁর একত্ব স্বীকার করে, আর মুহাম্মাদ ﷺ-কে যা দিয়ে পাঠানো হয়েছে তা মেনে নেয়। এ লেখার পাঠে ওয়াদাটি তাহলে 'হে মানুষ' ডাকটির মতোই প্রশস্ত; কে কোন ধর্মমত থেকে যাত্রা শুরু করেছিল, সে প্রশ্ন এখানে নেই। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে, তার ধর্ম যা-ই হোক, এ আয়াত কোনো কিছুর অনুমতি দেয় না। ঈমান জিনিসটা কী, তা বোঝান সা'দী: তারা স্বীকার করে আল্লাহ আছেন, সব পূর্ণ গুণ তাঁরই, আর সব ত্রুটি থেকে তিনি পবিত্র। মুয়াসসার যোগ করে, তাদের এই ঈমান বিশ্বাসে, কথায় ও কাজে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Pronoun, Two Readings",
+          "bn": "একটি সর্বনাম, দুটি পাঠ"
+        },
+        "p": [
+          {
+            "en": "Wa'tasamu bihi: and they held fast to it, or to Him. Arabic uses the same small pronoun for both, and the commentators differ over it. At-Tabari says they cling to the clear light that Allah sent down to His Prophet ﷺ, and he records Ibn Jurayj's short answer: to the Qur'an. Al-Muyassar agrees, and al-Qurtubi too mentions the Qur'an first. On this reading the gift of 4:174 is the very thing that 4:175 finds in the believer's hand.",
+            "bn": "ওয়া'তাসামূ বিহী: আর তারা আঁকড়ে ধরল 'তা', কিংবা 'তাঁকে'। আরবিতে ছোট্ট সর্বনামটি দুই অর্থেই চলে, আর তাফসীরকারদের মতভেদ এখানেই। তাবারী বলেন, আল্লাহ তাঁর নবী ﷺ-এর ওপর যে সুস্পষ্ট আলো নাযিল করেছেন, তারা সেটিই আঁকড়ে ধরে। ইবন জুরাইজের ছোট্ট জবাবও তিনি এনেছেন: কুরআনকে। মুয়াসসারও তাঁর সঙ্গে একমত। কুরতুবীও কুরআনের কথাই আগে বলেন। এ পাঠে ৪:১৭৪ আয়াতের উপহারটিই ৪:১৭৫ আয়াতে এসে দেখা যায় মুমিনের হাতে।"
+          },
+          {
+            "en": "Others hear the name of Allah in the pronoun. As-Sa'di says it plainly: they took refuge in Allah, depended on Him, and sought help from their Lord. Ibn Kathir says they joined two stations, worship of Allah and reliance on Him in all their affairs. He then passes on Ibn Jurayj's words about the Qur'an as well, and does not argue with them. Al-Qurtubi records this second reading under the words it is said: they held fast to Him, that is, to Allah.",
+            "bn": "অন্যরা সর্বনামটিতে আল্লাহর নামই শোনেন। সা'দী সোজাসুজি বলেন, তারা আল্লাহর আশ্রয় নিয়েছে, তাঁর ওপর নির্ভর করেছে, নিজেদের রবের কাছে সাহায্য চেয়েছে। ইবন কাসীর বলেন, তারা দুটি মাকাম এক করেছে: আল্লাহর ইবাদত, আর সব বিষয়ে তাঁর ওপর তাওয়াক্কুল। এরপর কুরআন নিয়ে ইবন জুরাইজের কথাটিও তিনি জানিয়ে দেন, তার সঙ্গে কোনো তর্কে যান না। কুরতুবী এই দ্বিতীয় পাঠটি আনেন 'বলা হয়েছে' বলে: তাঁকে আঁকড়ে ধরেছে, মানে আল্লাহকে।"
+          },
+          {
+            "en": "Al-Qurtubi also has a sentence that brings the two close: when they hold fast to His Book, they have held fast to Him and to His Prophet ﷺ. As-Sa'di, who reads the pronoun as Allah, still names clinging to His Book when he describes those who miss the promise. This article gives no verdict between the readings. The reflections on 3:101, 3:103 and 4:146 follow the same verb in its other settings.",
+            "bn": "দুই পাঠকে কাছাকাছি আনে এমন একটি বাক্যও আছে কুরতুবীর: তারা যখন তাঁর কিতাবকে আঁকড়ে ধরেছে, তখন তাঁকে আর তাঁর নবী ﷺ-কেই আঁকড়ে ধরেছে। সা'দী সর্বনামে আল্লাহকে বোঝেন, তবু যারা এ ওয়াদা হারায় তাদের কথা বলতে গিয়ে তিনি আল্লাহর কিতাব ধরে থাকার কথাও তোলেন। দুই পাঠের মাঝে এ লেখা কোনো রায় দেয় না। একই ক্রিয়া অন্য প্রসঙ্গে এসেছে ৩:১০১, ৩:১০৩ ও ৪:১৪৬ আয়াতে; সেখানকার লেখায় সেই আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept Back From What?",
+          "bn": "আঁকড়ে ধরলে কী থেকে বাঁচা"
+        },
+        "p": [
+          {
+            "en": "Under this verse al-Qurtubi explains 'isma, the noun behind the verb, as imtina', being held back or guarded. The pictures the Arabs drew from it are in the reflection on 3:101. What the commentaries add here is the thing a person is guarded from. Al-Qurtubi says that by the Qur'an they keep away from disobeying Him. Al-Baghawi says that by it, or by Him, they guard themselves from the swerving of Satan; his short note does not say which. As-Sa'di looks at what the hand lets go of: they disowned their own power and strength. A hand has to be empty before it can grip.",
+            "bn": "ক্রিয়াটির পেছনে যে বিশেষ্য, সেই ইসমা শব্দের অর্থ কুরতুবী এ আয়াতে বলেন ইমতিনা, অর্থাৎ বিরত থাকা, সুরক্ষিত থাকা। শব্দটি দিয়ে আরবেরা যেসব ছবি আঁকত, তা আছে ৩:১০১ আয়াতের লেখায়। এখানে তাফসীরগুলো নতুন যা জানায় তা হলো, মানুষ বাঁচে কী থেকে। কুরতুবী বলেন, কুরআন ধরে তারা আল্লাহর নাফরমানি থেকে দূরে থাকে। বাগাভী বলেন, এর মাধ্যমে, কিংবা তাঁর মাধ্যমে, তারা নিজেদের বাঁচায় শয়তানের বক্রতা থেকে; কোনটি, তাঁর ছোট্ট টীকায় তা বলা নেই। সা'দী দেখেন হাত কী ছেড়ে দিল: নিজেদের শক্তি আর সামর্থ্যের ভরসা তারা ত্যাগ করেছে। কিছু শক্ত করে ধরতে হলে হাতটা তো আগে খালি করতে হয়।"
+          },
+          {
+            "en": "Two texts set beside this verse help, though the pairing is this article's own. Earlier in the surah, 4:83 says that without Allah's bounty and His mercy you would have followed Satan, except a few. The two gifts named there are the two promised here, and al-Baghawi's gloss speaks of the same enemy. In a general narration in Sahih Muslim (2720), from Abu Hurayrah (RA), the Prophet ﷺ asks Allah to set his religion right, and calls it 'ismatu amri, what guards my affairs. It is the noun al-Qurtubi explains; the reflection on 84:19 has the full wording.",
+            "bn": "পাশে আরও দুটি কথা রাখলে বুঝতে সুবিধা হয়, যদিও মিলটা এ লেখার নিজের টানা। এ সূরাতেই আগে ৪:৮৩ আয়াত বলেছে, আল্লাহর অনুগ্রহ ও তাঁর রহমত না থাকলে অল্প কজন ছাড়া তোমরা শয়তানের পেছনেই চলতে। সেখানে যে দুই দানের নাম, এখানে ওয়াদা সেই দুটিরই, আর বাগাভীর ব্যাখ্যাতেও সেই একই শত্রু। সহীহ মুসলিমের একটি সাধারণ হাদীসে (২৭২০) আবু হুরায়রা (রাঃ) জানান, নবী ﷺ আল্লাহর কাছে নিজের দ্বীন ঠিক করে দেওয়ার দোয়া করতেন, আর দ্বীনকে বলতেন ইসমাতু আমরী, যা আমার সব বিষয়কে রক্ষা করে। কুরতুবী যে বিশেষ্যের অর্থ বলেছেন, এটি সেই শব্দই। পুরো দোয়াটি আছে ৮৪:১৯ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Let In, Not Only Pitied",
+          "bn": "রহমতের ভেতরে প্রবেশ"
+        },
+        "p": [
+          {
+            "en": "The promise could have been that He will have mercy on them. The verse says more: He will admit them into mercy, fi rahmatin minhu, as if mercy had a door and an inside. What is it that they enter? For al-Baghawi, mercy and bounty here mean the Garden. Al-Muyassar says the same, as a mercy from Him and a bounty. Ibn Kathir joins the steps: He has mercy on them, so He admits them to the Garden, then increases their reward, multiplies it and raises their ranks.",
+            "bn": "ওয়াদাটা এমনও হতে পারত, তিনি তাদের ওপর রহম করবেন। আয়াত বলে তার চেয়ে বেশি: তিনি তাদের রহমতের ভেতরে ঢোকাবেন, ফী রাহমাতিম মিনহু, যেন রহমতের একটা দরজা আছে, ভেতরটাও আছে। সেই ভেতরটা কী? বাগাভীর কাছে এখানে রহমত ও অনুগ্রহ মানে জান্নাত। মুয়াসসারও জান্নাতের কথাই বলে, তাঁর রহমত ও অনুগ্রহ হিসেবে। ইবন কাসীর ধাপগুলো জুড়ে দেন: তিনি তাদের ওপর রহম করেন, তাই জান্নাতে নেন, তারপর সওয়াব বাড়ান, বহুগুণ করেন, আর মর্যাদা উঁচু করেন।"
+          },
+          {
+            "en": "At-Tabari describes what the mercy does: it reaches them, rescues them from His punishment and makes His reward theirs. As-Sa'di brings it nearer. Allah wraps them in a special mercy, so He enables them to do good, gives them generous rewards, and turns trials and hated things away from them. That is no test of who is loved. 2:155 tells believers that they will be tested with fear, hunger and loss, so a believer in hardship is not being told that he stands outside this mercy.",
+            "bn": "এ রহমত কী করে, তাবারী তা বলেন: তা তাদের কাছে পৌঁছায়, আল্লাহর শাস্তি থেকে বাঁচায়, তাঁর সওয়াবকে তাদের প্রাপ্য করে দেয়। সা'দী কথাটা আরও কাছে আনেন। আল্লাহ তাদের এক বিশেষ রহমতে ঢেকে নেন; ভালো কাজের তাওফীক দেন, বিপুল সওয়াব দেন, আর তাদের ওপর থেকে বালা-মুসিবত ও অপছন্দের জিনিস সরিয়ে দেন। তবে তা দিয়ে কে আল্লাহর প্রিয় তা মাপা চলে না। ২:১৫৫ আয়াত মুমিনদের জানিয়ে রেখেছে, ভয়, ক্ষুধা আর ক্ষতি দিয়ে তাদের পরীক্ষা করা হবে। তাই কষ্টে থাকা মুমিনকে এ আয়াত বলছে না যে সে এ রহমতের বাইরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Word Is Bounty",
+          "bn": "নামটা কেন অনুগ্রহ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi ends his comment on the single word wa fadlin, and bounty. In it, he says, is evidence that Allah favours His servants with His reward, since if the reward stood in exchange for the deed it would not be bounty. Two verses earlier, 4:173 spoke of wages paid in full and then of more from His bounty, and the reflection there shows how at-Tabari traced even the wage back to bounty. In 4:175 the word wage does not appear: there is belief, holding fast, and then what He gives.",
+            "bn": "কুরতুবী তাঁর আলোচনা শেষ করেন একটি শব্দে এসে, ওয়া ফাদলিন, আর অনুগ্রহ। তাঁর মতে এতেই দলিল আছে যে আল্লাহ বান্দাকে সওয়াব দেন অনুগ্রহ করে। সওয়াব যদি আমলের বিনিময় হতো, তাহলে তাকে অনুগ্রহ বলা যেত না। দুই আয়াত আগে ৪:১৭৩ বলেছিল মজুরি পুরো মিটিয়ে দেওয়ার কথা, তারপর নিজের অনুগ্রহ থেকে আরও দেওয়ার কথা। সেই মজুরিকেও তাবারী কীভাবে অনুগ্রহের সঙ্গে মিলিয়েছেন, তা আছে সেখানকার লেখায়। ৪:১৭৫ আয়াতে মজুরি শব্দটিই নেই। আছে ঈমান, আছে আঁকড়ে ধরা, তারপর শুধু তাঁর দেওয়া।"
+          },
+          {
+            "en": "No commentary read here ties a hadith to this clause. A general narration comes near it. In Sahih Muslim (2816), from Abu Hurayrah (RA), the Prophet ﷺ teaches that no one's deeds will save him, his own included, unless Allah covers him with mercy. Muslim gives several wordings, and one of them has almost the phrase of this verse: bi-rahmatin minhu wa fadl, with mercy from Him and bounty. It opens by telling people to keep close and aim straight, so good work is still asked for, though what saves is mercy. A related wording from al-Bukhari stands whole in the reflection on 5:10.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ অংশের সঙ্গে কোনো হাদীস জোড়েনি। তবে একটি সাধারণ হাদীস এর খুব কাছে দাঁড়ায়। সহীহ মুসলিমে (২৮১৬) আবু হুরায়রা (রাঃ) থেকে এসেছে, নবী ﷺ শিখিয়েছেন, কারও আমল তাকে বাঁচাবে না, তাঁর নিজের আমলও নয়, যদি না আল্লাহ তাকে রহমতে ঢেকে নেন। মুসলিম এর কয়েকটি ভাষ্য এনেছেন। তার একটিতে প্রায় এ আয়াতেরই শব্দ: বিরাহমাতিম মিনহু ওয়া ফাদল, তাঁর রহমত ও অনুগ্রহ দিয়ে। সেটি শুরুই হয় কাছাকাছি থাকতে আর সোজা পথে চলতে বলে। তাই নেক আমল করে যেতেই বলা হচ্ছে, তবে বাঁচায় রহমত। বুখারীর কাছাকাছি একটি ভাষ্য পুরোটা আছে ৫:১০ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guided to Him, or to What?",
+          "bn": "পথ কার দিকে, কিসের দিকে"
+        },
+        "p": [
+          {
+            "en": "Then comes wa yahdihim ilayhi, and He guides them to Him, or to it. On this second pronoun al-Qurtubi gathers the answers. To His reward, he says first; and it is said, to the truth, so that they come to know it. As for the pronoun itself, some take it back to the Qur'an, some to the bounty, some to the bounty and the mercy together, since both mean reward, and some to Allah, with the word reward left unsaid. Abu 'Ali returns it to the name of Allah earlier in the verse: He guides them to His path.",
+            "bn": "এরপর ওয়া ইয়াহদীহিম ইলাইহি, আর তিনি তাদের পথ দেখান তাঁর দিকে, কিংবা তার দিকে। এখানে দ্বিতীয় সর্বনাম, আর এর জবাবগুলো এক জায়গায় করেছেন কুরতুবী। প্রথমে তিনি বলেন, তাঁর সওয়াবের দিকে। আবার বলা হয়েছে, সত্যের দিকে, যাতে তারা তা চিনতে পারে। সর্বনামটি কার, তা নিয়েও কয়েক মত: কারও কাছে কুরআন, কারও কাছে অনুগ্রহ, কারও কাছে অনুগ্রহ ও রহমত একসঙ্গে, কারণ দুটোর অর্থই সওয়াব। কারও কাছে আল্লাহ, মাঝে 'সওয়াব' শব্দটি উহ্য রেখে। আবু আলী একে ফেরান আয়াতের শুরুতে থাকা আল্লাহর নামের দিকে: তিনি তাদের নিজের পথে পৌঁছে দেন।"
+          },
+          {
+            "en": "At-Tabari words it through the people who walked before. Allah grants them success in reaching the bounty He bestowed on His friends, and steers them to travel the way of those He favoured among the people who obey Him, to follow in their tracks. A reader may hear al-Fatiha in that, for 1:7 asks for the path of those You have favoured; the echo is this article's, not his. Whichever answer is taken, reward, Book, bounty or path, everything on the list comes from Him.",
+            "bn": "তাবারী কথাটা বলেন আগে যারা হেঁটে গেছেন তাঁদের দিয়ে। আল্লাহ নিজের প্রিয় বান্দাদের যে অনুগ্রহ দিয়েছেন, এদেরও তা পাওয়ার তাওফীক দেন। তাঁর অনুগত যে মানুষদের তিনি নিয়ামত দিয়েছেন, তাঁদের পথে এদের সোজা করে চালান, যাতে এরা তাঁদের পায়ের চিহ্ন ধরে এগোয়। এতে সূরা ফাতিহার সুর শোনা যায়, কারণ ১:৭ আয়াতে চাওয়া হয় তাদের পথ, যাদের আপনি নিয়ামত দিয়েছেন। মিলটা এ লেখার ধরা, তাবারীর বলা নয়। সওয়াব, কিতাব, অনুগ্রহ বা পথ, যে জবাবই নেওয়া হোক, তালিকার সবকিছুই আসে তাঁর কাছ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Road, Here and There",
+          "bn": "এপারে ওপারে একই পথ"
+        },
+        "p": [
+          {
+            "en": "Siratan mustaqima closes the verse. At-Tabari says the straight path is the religion of Allah that He was pleased with for His servants, and it is Islam; al-Qurtubi says a straight religion. As-Sa'di divides it into knowledge and action: to know the truth and to act on it. For Ibn Kathir it is a clear, direct road, with no crookedness in it and no turning aside. Al-Muyassar looks to where it arrives, the meadows of the Gardens. The reflection on 1:6 follows more such answers.",
+            "bn": "আয়াত শেষ হয় সিরাতাম মুসতাকীমা দিয়ে। তাবারী বলেন, সরল পথ হলো আল্লাহর সেই দ্বীন, যা তিনি বান্দাদের জন্য পছন্দ করেছেন, আর তা ইসলাম। কুরতুবীর কথায়, সরল দ্বীন। সা'দী একে ভাগ করেন ইলম আর আমলে: সত্যকে চেনা, তারপর সে অনুযায়ী চলা। ইবন কাসীরের কাছে এ এক স্পষ্ট, সোজা রাস্তা, যাতে কোনো বাঁক নেই, পাশে সরে যাওয়াও নেই। মুয়াসসার দেখে পথটা কোথায় গিয়ে পৌঁছায়: জান্নাতের বাগানে। এমন আরও ব্যাখ্যা আছে ১:৬ আয়াতের লেখায়।"
+          },
+          {
+            "en": "One thing may puzzle a reader: entry into mercy is named before guidance, though people travel before they arrive. The commentaries read here do not raise the question, but Ibn Kathir's remark helps with it. This is how the believers are in this world and the next, he says: here on a way of uprightness and safety in all they believe and do, and there on Allah's straight path that leads to the Gardens. So guidance is not finished when the journey is. That, as this article sees it, is one way to understand mercy being named first.",
+            "bn": "পাঠকের মনে একটা খটকা লাগতে পারে। মানুষ আগে পথ চলে, পরে পৌঁছায়, অথচ আয়াতে রহমতে ঢোকার কথা আগে, পথ দেখানোর কথা পরে। এখানে দেখা তাফসীরগুলো প্রশ্নটা তোলেনি, তবে ইবন কাসীরের একটি কথা কাজে লাগে। তিনি বলেন, দুনিয়া ও আখিরাত দুই জায়গাতেই মুমিনদের অবস্থা এমন: এখানে তারা বিশ্বাসে ও কাজে সোজা আর নিরাপদ পথে, সেখানে আল্লাহর সেই সরল পথে যা জান্নাতের বাগানে নিয়ে যায়। সফর ফুরালেই তাই হিদায়াত ফুরায় না। রহমতের কথা কেন আগে এল, এ লেখার মতে তা বোঝার এটি একটি পথ।"
+          },
+          {
+            "en": "Ibn Kathir then cites a report about the Qur'an, raised to the Prophet ﷺ, that comes through al-Harith al-A'war from 'Ali ibn Abi Talib (RA). He gives no grading for it here. It is only mentioned, and nothing is built on it; the reflection on 10:37 gives at-Tirmidhi's doubts about a narration by al-Harith on the same subject. None of the commentaries read here gives an occasion of revelation for 4:175.",
+            "bn": "এরপর ইবন কাসীর কুরআন নিয়ে একটি বর্ণনা আনেন, যা আলী ইবন আবী তালিব (রাঃ) থেকে হারিস আল-আওয়ারের সূত্রে নবী ﷺ পর্যন্ত পৌঁছানো হয়েছে। এখানে তিনি এর কোনো মান বলেন না। এটি শুধু উল্লেখ করা হলো, এর ওপর কিছু দাঁড় করানো হলো না। একই বিষয়ে হারিসের একটি বর্ণনা নিয়ে তিরমিযীর আপত্তির কথা আছে ১০:৩৭ আয়াতের লেখায়। ৪:১৭৫ আয়াতের কোনো শানে নুযূল এখানে দেখা তাফসীরগুলোতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An As For Without Its Pair",
+          "bn": "যে দলের কথা আয়াত তোলেনি"
+        },
+        "p": [
+          {
+            "en": "Fa-amma, as for, leads a listener to expect a second group. 4:173 spoke of both, those who believed and those who disdained. Here the verse is silent about anyone else, and as-Sa'di fills the silence in his explanation. People divide in two over the Qur'an, he says, and whoever does not believe in Allah, hold fast to Him and cling to His Book is kept from His mercy and bounty and left to himself, and goes astray. Then he prays: we ask Him for pardon and well-being.",
+            "bn": "ফাআম্মা, অর্থাৎ 'আর যারা', শুনলে মনে হয় আরেক দলের কথাও আসবে। ৪:১৭৩ আয়াতে দুই দলই ছিল, যারা ঈমান এনেছে আর যারা হেয় মনে করেছে। এখানে বাকিদের নিয়ে আয়াত চুপ। সেই নীরব জায়গাটুকু সা'দী তাঁর ব্যাখ্যায় পূরণ করেন। কুরআনকে ঘিরে মানুষ দুই ভাগ হয়, তিনি বলেন। যারা ঈমান আনে না, আল্লাহকে আঁকড়ে ধরে না, তাঁর কিতাব ধরে থাকে না, তারা তাঁর রহমত ও অনুগ্রহ থেকে বঞ্চিত হয়, নিজেদের হাতেই তাদের ছেড়ে দেওয়া হয়, আর তারা পথ হারায়। এরপর তিনি দোয়া করেন: আমরা তাঁর কাছে ক্ষমা ও নিরাপত্তা চাই।"
+          },
+          {
+            "en": "The warning is as-Sa'di's explanation; what the verse itself speaks is a promise. As said at the start, it is no weapon against anyone, and it gives no one the right to say of somebody that mercy is closed to him. Nor does a heavy past shut the door: in 4:146 even hypocrites are spared if they repent, mend, hold fast to Allah and make their religion sincere. At-Tabari found the people of this promise among followers of the creeds who came to believe, so nobody listening can be counted out in advance.",
+            "bn": "সতর্কবাণীটি সা'দীর ব্যাখ্যা, আর আয়াতের নিজের মুখে আছে ওয়াদা। শুরুতেই বলা হয়েছে, এ আয়াত কারও বিরুদ্ধে হাতিয়ার নয়। 'এর জন্য রহমতের দরজা বন্ধ', কারও সম্পর্কে এমন কথা বলার অধিকারও এ আয়াত কাউকে দেয় না। অতীতের বোঝা ভারী হলেও দরজা বন্ধ হয় না: ৪:১৪৬ আয়াতে মুনাফিকদেরও বাদ রাখা হয়েছে শাস্তি থেকে, যদি তারা তওবা করে, নিজেদের শুধরে নেয়, আল্লাহকে আঁকড়ে ধরে আর দ্বীনকে তাঁরই জন্য খাঁটি করে। তাবারী এ ওয়াদার মানুষদের খুঁজে পেয়েছেন নানা ধর্মমত থেকে ঈমানে আসা লোকদের মাঝে। তাই যে শুনছে, আগেভাগে তাকে বাদ দেওয়ার উপায় নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "On the Night the Grip Slips",
+          "bn": "যে রাতে মুঠো আলগা হয়"
+        },
+        "p": [
+          {
+            "en": "The two readings of bihi can become two habits. Someone awake at night over a debt or a medical result can open the Book and read one page slowly, looking for a line to live by tomorrow. Then he can tell Allah what he fears, do the next right thing that is in his power, and leave with Him what is not. The first holds to the light, the second to the One who sent it. For a tired person, a little of each is still holding on.",
+            "bn": "বিহী শব্দের দুই পাঠ থেকে দুটি অভ্যাস গড়ে নেওয়া যায়। ঋণের চিন্তায় বা ডাক্তারি রিপোর্টের অপেক্ষায় যার রাতে ঘুম আসছে না, সে কুরআন খুলে ধীরে ধীরে একটা পৃষ্ঠা পড়তে পারে, খুঁজতে পারে এমন একটি কথা যা নিয়ে কালকের দিনটা চলা যায়। তারপর আল্লাহকে বলতে পারে নিজের ভয়ের কথা। হাতে যা আছে সেটুকু করে বাকিটা তাঁর কাছে ছেড়ে দিতে পারে। প্রথমটায় ধরা হয় আলোকে, দ্বিতীয়টায় আলো যিনি পাঠিয়েছেন তাঁকে। ক্লান্ত মানুষের বেলায় দুটোরই সামান্যটুকু, সেটাও ধরে থাকাই।"
+          },
+          {
+            "en": "Then there is asking. The verse lists what Allah will do, and each item can be turned into a request in our own words: O Allah, let me into Your mercy, give me from Your bounty, and guide me to You by a straight path. Keep me holding on when I am weak, and do not leave me to my own strength. What am I gripping so tightly that my hands are not free for this? And who near me is losing hold, and needs someone to sit beside them and read?",
+            "bn": "এরপর আসে চাওয়া। আল্লাহ কী কী করবেন, আয়াত তা একে একে বলে দিয়েছে। প্রতিটিকেই নিজের ভাষায় দোয়া বানানো যায়: হে আল্লাহ, আমাকে আপনার রহমতের ভেতরে নিন, আপনার অনুগ্রহ থেকে দিন, সরল পথে আপনার দিকে নিয়ে চলুন। দুর্বল হলে আমাকে ধরে থাকার শক্তি দিন, আমাকে আমার নিজের শক্তির হাতে ছেড়ে দেবেন না। কোন জিনিস এত শক্ত করে ধরে আছি যে এর জন্য আমার হাত খালি নেই? আর আমার কাছের কার মুঠো আলগা হয়ে আসছে, যার পাশে বসে একটু পড়ে শোনানোর মানুষ দরকার?"
+          }
+        ]
+      }
+    ]
+  },
   "4:176": {
     "sections": [
       {
