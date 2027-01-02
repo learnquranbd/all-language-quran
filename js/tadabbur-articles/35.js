@@ -155,6 +155,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "35:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "Opened, and Nobody Can Shut It",
+          "bn": "খুলে দিলে বন্ধ করার কেউ নেই"
+        },
+        "p": [
+          {
+            "en": "Ma yaftahi llahu li-n-nasi min rahmatin fa-la mumsika laha: whatever mercy Allah opens for people, there is no one to hold it back. Wa ma yumsik fa-la mursila lahu min ba'dih: and whatever He holds back, there is no one to release it after Him. The two halves mirror each other. As-Sa'di marks the step from 35:1: next, he says, comes the mention that Allah is alone in managing, giving and withholding.",
+            "bn": "মা ইয়াফতাহিল্লাহু লিন নাসি মির রাহমাতিন ফালা মুমসিকা লাহা: আল্লাহ মানুষের জন্য যে রহমত খুলে দেন, তা আটকানোর কেউ নেই। ওয়া মা ইউমসিক ফালা মুরসিলা লাহু মিম বা'দিহ: আর তিনি যা আটকে রাখেন, তাঁর পরে তা ছেড়ে দেওয়ারও কেউ নেই। দুই অর্ধেক যেন মুখোমুখি দুটি আয়না। ৩৫:১ থেকে এখানে আসার ধাপটা সা'দী ধরিয়ে দেন: এরপর এসেছে এই কথা যে পরিচালনা, দান আর আটকে রাখায় আল্লাহ একা।"
+          },
+          {
+            "en": "At-Tabari begins with a picture: the keys of good and its locks are all in His hand. Whatever good Allah opens for people, no one can lock it or hold it back from them, because that is His command, and no one has power over His command. Whatever good He locks, no one can spread it out or open it for them. There is no opener but He, since all matters belong to Him. At-Tabari takes the same keys with him into the next verse, as the reflection on 35:3 shows.",
+            "bn": "তাবারী শুরু করেন একটা ছবি দিয়ে: কল্যাণের সব চাবি আর সব তালা তাঁর হাতে। আল্লাহ মানুষের জন্য যে কল্যাণ খুলে দেন, কেউ তাতে তালা দিতে পারে না, তাদের কাছ থেকে তা আটকেও রাখতে পারে না। কারণ এটা তাঁর হুকুম, আর তাঁর হুকুমের উপর কারও জোর চলে না। যে কল্যাণে তিনি তালা দেন, তা কেউ তাদের জন্য ছড়িয়ে দিতে বা খুলে দিতে পারে না। তিনি ছাড়া খোলার কেউ নেই, কেননা সব বিষয় তাঁরই। এই চাবির কথা তাবারী পরের আয়াতেও নিয়ে যান, ৩৫:৩ আয়াতের আলোচনায় তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Mercy Did They Hear?",
+          "bn": "কে কোন রহমত বুঝলেন"
+        },
+        "p": [
+          {
+            "en": "The verse says min rahmah, of mercy, and stops there. The commentators fill the word in differently. Qatada, in at-Tabari's report, says it means khayr, good, and at-Tabari explains it with the same word. Al-Baghawi introduces his gloss with \"it is said\": rain and provision. Al-Muyassar makes a longer list: provision, rain, health, knowledge and other blessings besides.",
+            "bn": "আয়াত বলে মির রাহমাহ, রহমতের মধ্য থেকে, তারপর থেমে যায়। শব্দটির ভেতরে কী আছে, তাফসীরকারেরা তা একেকজন একেকভাবে বলেন। তাবারীর বর্ণনায় কাতাদা বলেন, এর মানে খায়র, কল্যাণ। তাবারী নিজেও এই শব্দ দিয়েই বোঝান। বাগাভী 'বলা হয়েছে' বলে আনেন দুটি জিনিস: বৃষ্টি আর রিযিক। মুয়াসসারের তালিকা আরও লম্বা: রিযিক, বৃষ্টি, সুস্থতা, ইলম আর এ ছাড়া অন্যান্য নিয়ামত।"
+          },
+          {
+            "en": "Al-Qurtubi gathers more readings. One is that the messengers were sent as a mercy to people, and no one but Allah has the power to send them. Another, brought with 'it is said', is rain or provision. Ad-Dahhak said that it is supplication. Ibn 'Abbas (RA) said: of repentance. It is also said to be Allah's enabling and guidance.",
+            "bn": "কুরতুবী জড়ো করেন আরও কিছু ব্যাখ্যা। একটি হলো, রাসূলদের পাঠানো হয়েছে মানুষের জন্য রহমত হিসেবে, আর আল্লাহ ছাড়া কেউ তাঁদের পাঠাতে পারে না। আরেকটি, 'বলা হয়েছে' বলে আনা, বৃষ্টি বা রিযিক। দাহহাক বলেছেন, এটি দোয়া। ইবন আব্বাস (রাঃ) বলেছেন, তওবা। এ-ও বলা হয়েছে যে এটি আল্লাহর দেওয়া তাওফিক ও হেদায়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Read It Broadly",
+          "bn": "যাঁরা শব্দটিকে ব্যাপক ধরেন"
+        },
+        "p": [
+          {
+            "en": "After his list al-Qurtubi adds a view of his own. The word mercy, he says, gathers all of that. It is indefinite, which spreads it wide and leaves it unspecified, so it can take in every mercy, one in place of another, and it is general over everything that has been mentioned. Ma'arif al-Qur'an also calls the word general here. It counts blessings of religion, such as faith, knowledge, right conduct and prophethood, and blessings of this world, such as provision, comfort, health, wealth and good standing.",
+            "bn": "তালিকার শেষে কুরতুবী নিজের একটা কথা যোগ করেন। তাঁর মতে রহমত শব্দটি এসবকে একসঙ্গে ধরে। শব্দটি এসেছে অনির্দিষ্ট রূপে, তাই তা ছড়িয়ে পড়ে, কোনো একটিকে চিহ্নিত করে না। একটির জায়গায় আরেকটি, এভাবে প্রতিটি রহমতই এর ভেতরে আসতে পারে। যা যা বলা হলো, শব্দটি তার সবটার জন্যই ব্যাপক। মাআরিফুল কুরআনও শব্দটিকে এখানে ব্যাপক বলে। সেখানে দ্বীনের নিয়ামত গোনা হয়েছে, যেমন ঈমান, ইলম, সঠিক আমল ও নবুওয়াত। গোনা হয়েছে দুনিয়ার নিয়ামতও, যেমন রিযিক, আরাম, সুস্থতা, সম্পদ ও সম্মান।"
+          },
+          {
+            "en": "The others state their gloss and move on, and this reflection does not pick one over the rest. One observation of ours: rain on a field and a heart turning back from sin stand in the same list. A whole town sees the first; the second may be known only to the person it happened to. Someone who counts only the first kind may think that little has been opened for him.",
+            "bn": "অন্যরা নিজের ব্যাখ্যাটুকু বলে এগিয়ে যান। এ লেখাও কোনো একটিকে বাকিগুলোর উপরে রাখছে না। আমাদের একটি পর্যবেক্ষণ: মাঠে নামা বৃষ্টি আর গুনাহ থেকে ফিরে আসা একটি মন একই তালিকায় আছে। প্রথমটা গোটা শহর দেখে। দ্বিতীয়টার খবর হয়তো যার জীবনে ঘটেছে সে ছাড়া আর কেউ জানে না। যে শুধু প্রথম ধরনটা গোনে, তার মনে হতে পারে তার জন্য তেমন কিছুই খোলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Laha First, Then Lahu",
+          "bn": "আগে লাহা, পরে লাহু"
+        },
+        "p": [
+          {
+            "en": "A small change of pronoun runs through the verse. What is opened takes laha, a feminine: none to hold it back. What is held takes lahu, a masculine: none to release it. At-Tabari explains both. The first is feminine because mercy, a feminine noun, is mentioned after ma. The second follows the word ma itself, whose form is masculine. Either could have been put the other way, he says, but the more eloquent speech is feminine when what comes after shows that the sense is feminine, and masculine when nothing shows it.",
+            "bn": "আয়াতে সর্বনামের ছোট একটা বদল আছে। যা খোলা হয় তার জন্য এসেছে লাহা, স্ত্রীবাচক। যা আটকে রাখা হয় তার জন্য এসেছে লাহু, পুংবাচক। তাবারী দুটোরই কারণ বলেন। প্রথমটা স্ত্রীবাচক, কারণ মা শব্দের পরে রহমতের উল্লেখ আছে, আর রহমত শব্দটি স্ত্রীবাচক। দ্বিতীয়টা চলেছে খোদ মা শব্দটির রূপ ধরে, যা পুংবাচক। তিনি বলেন, উল্টোটাও বলা যেত। তবে পরে এমন কিছু এলে যা স্ত্রীবাচক অর্থ দেখিয়ে দেয়, তখন স্ত্রীবাচক বলাই বেশি বিশুদ্ধ ও সুন্দর। আর তেমন কিছু না এলে পুংবাচক।"
+          },
+          {
+            "en": "Al-Qurtubi says much the same in fewer words: laha goes by the meaning, while grammarians would allow the word to go by the form of ma in speech outside the Qur'an. The opening half names mercy; the holding half does not repeat the name and says only whatever He holds back. As-Sa'di and al-Muyassar supply it: what He holds back of His mercy. Ma'arif al-Qur'an hears the second half as wider than that.",
+            "bn": "কুরতুবী প্রায় একই কথা বলেন আরও অল্প শব্দে: লাহা এসেছে অর্থ ধরে, আর কুরআনের বাইরের কথাবার্তায় মা শব্দের রূপ ধরে বলাও ব্যাকরণবিদেরা জায়েয মনে করেন। খোলার অর্ধেকে রহমতের নাম আছে। আটকে রাখার অর্ধেকে নামটা আর ফিরে আসে না, শুধু বলা হয়, তিনি যা আটকে রাখেন। সা'দী ও মুয়াসসার না-বলা কথাটা বসিয়ে দেন: তাঁর রহমত থেকে যা তিনি আটকে রাখেন। মাআরিফুল কুরআনের কাছে দ্বিতীয় অর্ধেকটি এর চেয়েও ব্যাপক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Harm Can Be Held Back Too",
+          "bn": "কষ্টও আটকে রাখা হয়"
+        },
+        "p": [
+          {
+            "en": "In Ma'arif al-Qur'an, which cites Abu Hayyan, what Allah holds back includes the hardships and sorrows of the world. When He means to shield a servant from them, no one can harm that person. It includes mercy as well: if, for some wise reason of His, He keeps a mercy from someone, no one else can pass it on. So, we may add, the half that sounds like loss also covers every harm that never arrived.",
+            "bn": "মাআরিফুল কুরআন আবু হাইয়ানের বরাত দিয়ে বলে, আল্লাহ যা আটকে রাখেন তার মধ্যে দুনিয়ার কষ্ট আর দুঃখও আছে। কোনো বান্দাকে তিনি এসব থেকে বাঁচাতে চাইলে কেউ তার ক্ষতি করতে পারে না। রহমতও এর মধ্যে আছে। নিজের কোনো হিকমতে তিনি কাউকে একটা রহমত না দিলে আর কেউ তা তার হাতে পৌঁছে দিতে পারে না। আমরা যোগ করতে পারি, তাহলে যে অর্ধেকটা শুনতে হারানোর মতো লাগে, তার ভেতরে সেই সব বিপদও পড়ে যা কখনো এসে পৌঁছায়নি।"
+          },
+          {
+            "en": "Two names close the verse, and al-Baghawi shares them between its halves: al-'Aziz, Mighty, in what He holds back, and al-Hakim, Wise, in what He sends. Al-Muyassar lets wisdom cover both: He sends mercy and holds it back as His wisdom requires. As-Sa'di explains that the Mighty has subdued all things, and the Wise puts things in their places. At the words after Him, al-Muyassar adds only: after Him, glory be to Him.",
+            "bn": "আয়াতের শেষে দুটি নাম। বাগাভী নাম দুটিকে ভাগ করে দেন দুই অর্ধেকের মধ্যে: যা আটকে রাখেন তাতে তিনি আল-আযীয, মহাপরাক্রমশালী, আর যা পাঠান তাতে তিনি আল-হাকীম, মহাপ্রজ্ঞাময়। মুয়াসসারে হিকমত দুদিকেই আছে: তিনি রহমত পাঠান আর আটকে রাখেন তাঁর হিকমত অনুযায়ী। সা'দী বোঝান, আল-আযীয সবকিছুকে বশে রেখেছেন, আর আল-হাকীম প্রতিটি জিনিসকে তার ঠিক জায়গায় রাখেন। 'তাঁর পরে' কথাটিতে মুয়াসসার শুধু যোগ করে: তিনি পবিত্র ও মহান, তাঁর পরে।"
+          },
+          {
+            "en": "At-Tabari reads the first name more sternly. Allah is mighty in His retribution against those of His creation from whom He exacts it, by holding back His mercy and His good things from them. Then he turns to the second: wise in managing His creation, in opening mercy for them when opening it is sound, and in holding it back from them when holding it back is wisdom. So in his own comment retribution is not the only account of a withheld thing. Wisdom is another, and he gives no sign by which an onlooker could tell them apart.",
+            "bn": "প্রথম নামটি তাবারী পড়েন আরও কঠিন সুরে। সৃষ্টির মধ্যে যাদের আল্লাহ শাস্তি দেন, নিজের রহমত ও কল্যাণ তাদের কাছ থেকে আটকে রেখে সেই শাস্তিতে তিনি পরাক্রমশালী। এরপর তিনি দ্বিতীয় নামে আসেন। সৃষ্টির পরিচালনায় তিনি প্রজ্ঞাময়: রহমত খুলে দেওয়া যখন কল্যাণকর তখন খুলে দেন, আর আটকে রাখা যখন হিকমত তখন আটকে রাখেন। তাহলে তাঁর নিজের কথাতেই, কিছু আটকে থাকার একমাত্র ব্যাখ্যা শাস্তি নয়। হিকমতও আরেকটি ব্যাখ্যা। আর বাইরে থেকে কেউ দেখে দুটিকে আলাদা করতে পারবে, এমন কোনো চিহ্ন তিনি দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Still Waiting Is Not Guilt",
+          "bn": "অপেক্ষায় থাকা অপরাধ নয়"
+        },
+        "p": [
+          {
+            "en": "That needs saying plainly. The verse tells us who opens and who holds back; it does not tell us why a particular person is still waiting. Nothing in it makes an unanswered supplication, an empty purse, a debt, an illness, a childless home or the loss of a child into evidence of sin, or ease into evidence of approval. It describes what lies in Allah's hand, and it licenses nothing against any living person or community. Nor does it excuse a hand that could help. The people who said Allah would have fed the poor had He willed are answered at 36:47.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। কে খোলেন আর কে আটকে রাখেন, আয়াত তা জানায়। নির্দিষ্ট একজন মানুষ এখনো কেন অপেক্ষায় আছে, তা জানায় না। দোয়ার সাড়া না দেখা, খালি পকেট, ঋণ, অসুখ, সন্তানহীন ঘর কিংবা সন্তান হারানো, এর কোনোটাকেই আয়াত গুনাহের প্রমাণ বানায় না। সচ্ছলতাকেও সন্তুষ্টির প্রমাণ বানায় না। আল্লাহর হাতে কী আছে, আয়াত তারই বর্ণনা। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এতে কোনো অনুমতি নেই। যে হাত সাহায্য করতে পারে, তাকেও এ আয়াত ছুটি দেয় না। যারা বলেছিল আল্লাহ চাইলে তো তিনিই গরিবকে খাওয়াতেন, তাদের কথার আলোচনা আছে ৩৬:৪৭ আয়াতে।"
+          },
+          {
+            "en": "Two general narrations, which no commentary read here ties to this verse, may steady someone who is waiting. In Sahih al-Bukhari (6340) a supplication is answered so long as the person does not grow hasty and say that no answer came. It does not say when or in what form; the reflection on 2:186 has the wording. In Sahih al-Bukhari (6469) Allah made mercy a hundred parts, kept ninety-nine with Him and sent one among His creation; 15:49 has it in full. We notice in its Arabic two verbs from this verse's own roots: amsaka, He held, and arsala, He sent.",
+            "bn": "যে অপেক্ষায় আছে, দুটি সাধারণ হাদীস তার মনকে ধরে রাখতে পারে। এখানে পড়া কোনো তাফসীর এগুলোকে এ আয়াতের সঙ্গে জোড়েনি। সহীহ বুখারীতে (৬৩৪০) আছে, মানুষের দোয়া কবুল হতে থাকে, যতক্ষণ না সে তাড়াহুড়া করে বলে বসে যে সাড়া পেলাম না। সাড়া কখন আসবে বা কোন রূপে, হাদীসটি তা বলে না। কথাগুলো আছে ২:১৮৬ আয়াতের আলোচনায়। সহীহ বুখারীতে (৬৪৬৯) আরও আছে, আল্লাহ রহমতকে করেছেন একশ ভাগ, নিরানব্বই ভাগ রেখেছেন নিজের কাছে, একটি ভাগ পাঠিয়েছেন সৃষ্টির মাঝে। পুরোটা আছে ১৫:৪৯ আয়াতের আলোচনায়। এর আরবিতে আমাদের চোখে পড়ে এ আয়াতেরই মূল থেকে আসা দুটি ক্রিয়া: আমসাকা, আটকে রাখলেন, আর আরসালা, পাঠালেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the Verse Into the Prayer",
+          "bn": "আয়াতের কথা নামাযের দোয়ায়"
+        },
+        "p": [
+          {
+            "en": "Two narrations stand in Ibn Kathir's comment. In the first, Mu'awiya (RA) asks al-Mughira ibn Shu'ba (RA) to write down something he heard from the Messenger ﷺ, and al-Mughira dictates what he used to say on finishing the prayer. Ibn Kathir takes it from Ahmad and notes that both Sahihs carry it; it is no. 844 in al-Bukhari and 593 in Muslim. Al-Baghawi brings the same words through a chain of his own. The supplication says to Allah that none can withhold what He gives and none can give what He withholds. Its wording is in the reflection on 5:64.",
+            "bn": "ইবন কাসীরের আলোচনায় দুটি হাদীস আছে। প্রথমটিতে মুআবিয়া (রাঃ) মুগীরা ইবন শু'বা (রাঃ)-কে লেখেন, রাসূলুল্লাহ ﷺ-এর কাছে শোনা কিছু লিখে পাঠাতে। নামায শেষ করে তিনি ﷺ যা বলতেন, মুগীরা তা-ই লিখিয়ে দেন। ইবন কাসীর এটি নেন আহমাদ থেকে, আর জানান যে দুই সহীহ গ্রন্থেই এটি আছে। বুখারীতে এর নম্বর ৮৪৪, মুসলিমে ৫৯৩। বাগাভী একই কথা আনেন নিজের সনদে। দোয়াটিতে আল্লাহকে বলা হয়, তিনি যা দেন তা কেউ আটকাতে পারে না, আর তিনি যা আটকান তা কেউ দিতে পারে না। এর কথাগুলো আছে ৫:৬৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The second is in Sahih Muslim (477), from Abu Sa'id al-Khudri (RA): what the Prophet ﷺ said on raising his head from bowing. It is close to the version of Ibn 'Abbas (RA) given in the reflection on 20:6, and it has a line which that one lacks, calling this the truest thing a servant says, and all of us His servants. Neither narration mentions our verse. The difference, as we see it: the verse says this about Allah; the worshipper, standing up from the bow, says it to Him.",
+            "bn": "দ্বিতীয়টি আছে সহীহ মুসলিমে (৪৭৭), আবু সাঈদ খুদরী (রাঃ) থেকে: নবী ﷺ রুকু থেকে মাথা তুলে যা বলতেন। ২০:৬ আয়াতের আলোচনায় ইবন আব্বাস (রাঃ)-এর যে বর্ণনা আছে, এটি তার কাছাকাছি। তবে এতে বাড়তি একটি কথা আছে, যা ওখানে নেই: বান্দা যা বলে তার মধ্যে এটিই সবচেয়ে সত্য কথা, আর আমরা সবাই তাঁর বান্দা। দুটি হাদীসের কোনোটিতেই আমাদের আয়াতের উল্লেখ নেই। আমাদের চোখে তফাতটা এই: আয়াত কথাটা বলে আল্লাহ সম্পর্কে। আর নামাযী রুকু থেকে উঠে দাঁড়িয়ে সেটাই বলে তাঁকে।"
+          },
+          {
+            "en": "Ibn Kathir keeps the rest of al-Mughira's letter too. It lists things the Prophet ﷺ forbade, and among them is withholding from others while asking of them; the reflection on 6:140 quotes a narration with the same prohibition. No human hand can hold back what Allah gives. Yet a human hand can hold back what it owes, and that it has been told not to do.",
+            "bn": "মুগীরার চিঠির বাকি অংশও ইবন কাসীর রেখে দিয়েছেন। নবী ﷺ যা যা নিষেধ করতেন, সেখানে তার একটি তালিকা আছে। তার একটি হলো নিজে না দিয়ে অন্যের কাছে চাওয়া। একই নিষেধ আছে এমন একটি হাদীস ৬:১৪০ আয়াতের আলোচনায় উদ্ধৃত হয়েছে। আল্লাহ যা দেন, কোনো মানুষের হাত তা আটকাতে পারে না। কিন্তু নিজের কাছে অন্যের যা পাওনা, মানুষের হাত তা আটকে রাখতে পারে। আর সেটাই করতে তাকে মানা করা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Abu Hurayra on a Wet Morning",
+          "bn": "বৃষ্টিভেজা সকালে আবু হুরায়রা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and Ibn Kathir both pass on a report from Malik. It was read here in their commentaries, not in the Muwatta' itself, which al-Qurtubi cites as saying only that it reached Malik. In his wording, when morning came and people had been given rain, Abu Hurayra (RA) would say, \"We have been given rain by the naw' of al-fath\" (our translation), and then he would recite this verse. Al-fath is opening, from the same root as the verse's first verb, yaftah. These are a Companion's own words and habit, not a saying of the Prophet ﷺ.",
+            "bn": "মালিক থেকে একটি বর্ণনা কুরতুবী ও ইবন কাসীর দুজনেই এনেছেন। এখানে তা পড়া হয়েছে তাঁদের তাফসীরে, খোদ মুওয়াত্তায় নয়। কুরতুবী মুওয়াত্তার বরাতে শুধু এটুকু বলেন যে কথাটা মালিকের কাছে পৌঁছেছে। কুরতুবীর ভাষায়, সকাল হলে, আর মানুষ বৃষ্টি পেয়ে থাকলে, আবু হুরায়রা (রাঃ) বলতেন, \"আমরা বৃষ্টি পেয়েছি ফাতহের নাওয়ের কারণে\" (আমাদের অনুবাদ)। তারপর এ আয়াত তিলাওয়াত করতেন। ফাতহ মানে খুলে দেওয়া। আয়াতের প্রথম ক্রিয়া ইয়াফতাহ এসেছে একই মূল থেকে। এটি একজন সাহাবীর নিজের কথা আর নিজের অভ্যাস, নবী ﷺ-এর হাদীস নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains the turn of phrase. Arabs of that time credited rain to the rising of particular stars, calling such a rising a naw', and said that this star or that had brought it. Abu Hurayra's (RA) sentence, it says, was a rebuttal of that false notion: where they named a star, he named the opening spoken of in this verse. So it credits no star, and it gives no approval to doing so. What may be said about seasons and stars is discussed at 56:82, and the hadith about the morning after rain at 6:99.",
+            "bn": "কথাটার মোড় মাআরিফুল কুরআন খুলে বলে। সে যুগের আরবরা বৃষ্টির কৃতিত্ব দিত বিশেষ বিশেষ তারার উদয়কে, যাকে বলা হতো নাও। বলত, অমুক তারার উদয়ে আমরা বৃষ্টি পেয়েছি। সেখানে বলা হয়েছে, আবু হুরায়রা (রাঃ)-এর কথাটি ছিল সেই ভুল ধারণার খণ্ডন। তারা যেখানে তারার নাম নিত, তিনি সেখানে নিলেন এ আয়াতে বলা খুলে দেওয়ার নাম। তাই এ কথায় কোনো তারাকে কৃতিত্ব দেওয়া হয়নি, তেমন কৃতিত্ব দেওয়ার সমর্থনও এতে নেই। ঋতু আর তারা নিয়ে কী বলা যায়, তার আলোচনা আছে ৫৬:৮২ আয়াতে। বৃষ্টির পরের সকাল নিয়ে হাদীসটি আছে ৬:৯৯ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Verses Against a Day's Worry",
+          "bn": "দিনের দুশ্চিন্তায় চার আয়াত"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an relays a saying of 'Amir ibn 'Abd Qays from Ruh al-Ma'ani, which credits it to Ibn al-Mundhir. Once he had recited four verses in the morning, he stopped worrying about what the morning or the evening would bring. This verse comes first. The second is on harm and good; the book numbers it 6:17, though the Arabic it prints is worded as in 10:107, where the reflection compares the two. The third is the promise of ease after hardship in 65:7, and the fourth the provision of every creature in 11:6. It is one man's account of his mornings, not a hadith and not a guarantee.",
+            "bn": "আমির ইবন আবদ কায়স-এর একটি কথা মাআরিফুল কুরআন আনে রূহুল মাআনী থেকে, আর সেখানে বরাত দেওয়া হয়েছে ইবনুল মুনযিরের। সকালে চারটি আয়াত পড়ে নিলে সকালে কী হবে আর সন্ধ্যায় কী হবে, তা নিয়ে তিনি আর দুশ্চিন্তা করতেন না। প্রথমটি এই আয়াত। দ্বিতীয়টি ক্ষতি আর কল্যাণ নিয়ে। বইয়ে তার নম্বর দেওয়া ৬:১৭, তবে ছাপা আরবির কথাগুলো ১০:১০৭ আয়াতের মতো। সেখানকার আলোচনায় দুটির তুলনা আছে। তৃতীয়টি ৬৫:৭ আয়াতে কষ্টের পর সহজ করে দেওয়ার ওয়াদা। চতুর্থটি ১১:৬ আয়াতে প্রতিটি প্রাণীর রিযিকের কথা। এটি একজন মানুষের নিজের সকালের কথা। হাদীস নয়, কোনো নিশ্চয়তাও নয়।"
+          },
+          {
+            "en": "As-Sa'di draws out what the verse asks for. It requires attachment to Allah and needing Him in every respect; that none be called upon but He, and none feared or hoped in but He. Ma'arif al-Qur'an says that keeping the gaze on Allah alone in this way frees a person from thousands of anxieties. None of this, we would add, cancels the phone call, the application or the doctor's visit. We still knock at people's doors and ask for help, but without believing that the mercy behind them is theirs.",
+            "bn": "আয়াতটি আমাদের কাছে কী চায়, সা'দী তা বের করে আনেন। মনকে বাঁধতে হবে আল্লাহর সঙ্গে, সব দিক থেকে নিজেকে তাঁরই মুখাপেক্ষী জানতে হবে। ডাকতে হবে শুধু তাঁকে, ভয় আর আশাও রাখতে হবে শুধু তাঁর কাছে। মাআরিফুল কুরআন বলে, এভাবে শুধু আল্লাহর দিকে চোখ রাখলে মানুষ হাজারো দুশ্চিন্তা থেকে বাঁচে। আমরা যোগ করব, তাই বলে ফোনটা করা, দরখাস্তটা পাঠানো বা ডাক্তারের কাছে যাওয়া বাদ পড়ে না। মানুষের দরজায় আমরা তবু কড়া নাড়ি, সাহায্যও চাই। শুধু এটা আর ভাবি না যে দরজার ওপাশের রহমতটা তাদের।"
+          },
+          {
+            "en": "A short supplication can be made in the verse's own vocabulary; it is composed here and is not a transmitted wording. O Allah, open for us of Your mercy what no one can hold back, and hold back from us the harm that no one else can stop. When You keep something from us, keep our hearts from thinking ill of You, and keep our hands from withholding what we owe. The next verse turns to all people and asks them to remember the blessing that is already upon them (35:3).",
+            "bn": "আয়াতের শব্দগুলো দিয়েই ছোট একটা দোয়া করা যায়। এটি এখানে লেখা, কোনো হাদীসে বর্ণিত দোয়া নয়। হে আল্লাহ, আপনার রহমত থেকে আমাদের জন্য এমন কিছু খুলে দিন যা কেউ আটকাতে পারে না, আর সেই ক্ষতি আমাদের থেকে আটকে রাখুন যা আপনি ছাড়া কেউ থামাতে পারে না। আপনি যখন কিছু আমাদের দেন না, তখন আপনার ব্যাপারে মন্দ ধারণা থেকে আমাদের মনকে বাঁচান। আর অন্যের পাওনা আটকে রাখা থেকে আমাদের হাতকে বাঁচান। পরের আয়াত সব মানুষকে ডেকে বলে, তাদের উপর যে নিয়ামত আগে থেকেই আছে, তা স্মরণ করতে (৩৫:৩)।"
+          }
+        ]
+      }
+    ]
+  },
   "35:3": {
     "sections": [
       {

@@ -81077,6 +81077,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not hurt people with your words or your hands. And if you are the one hurt for nothing, remember that Allah has already called it a slander and a manifest sin.",
     "lessonBn": "কথায় বা হাতে মানুষকে কষ্ট দেবেন না। আর বিনা দোষে কষ্টটা যদি আপনিই পেয়ে থাকেন, মনে রাখুন, আল্লাহ নিজেই একে অপবাদ আর স্পষ্ট গুনাহ বলে দিয়েছেন।"
+  },
+  "35:2": {
+    "reflectionEn": "I spend much of my worry on people who seem to hold the keys: the one who hires, signs, approves, replies. This verse takes the keys out of their hands. Whatever mercy Allah opens for people, no one can hold back; what He holds back, no one can release after Him. Which mercy? The verse gives no label; those who explained it have named rain, provision, health, knowledge, repentance, the sending of messengers. The second half is harder to hear. It does not tell me why a door is still shut, and it does not say that whoever waits outside has done wrong. It tells me whose door it is, and gives two of His names: the Mighty, the Wise. So where do I keep knocking?",
+    "reflectionBn": "আমার দুশ্চিন্তার বড় অংশটা খরচ হয় এমন মানুষদের পেছনে, যাদের হাতে চাবি আছে বলে মনে হয়। কেউ চাকরি দেন, কেউ সই করেন, কেউ অনুমোদন দেন, কেউ জবাব পাঠান। এ আয়াত তাদের হাত থেকে চাবিটা নিয়ে নেয়। আল্লাহ মানুষের জন্য যে রহমত খুলে দেন, কেউ তা আটকাতে পারে না। আর তিনি যা আটকে রাখেন, তাঁর পরে কেউ তা ছাড়াতে পারে না। কোন রহমত? আয়াত কোনো নাম বেঁধে দেয়নি। যাঁরা ব্যাখ্যা করেছেন, তাঁরা বলেছেন বৃষ্টি, রিযিক, সুস্থতা, ইলম, তওবা, রাসূলদের পাঠানো। পরের অর্ধেকটা শোনা কঠিন। দরজা এখনো বন্ধ কেন, আয়াত তা বলে না। যে বাইরে অপেক্ষা করছে সে দোষ করেছে, এমন কথাও বলে না। শুধু জানায় দরজাটা কার, আর তাঁর দুটি নাম শোনায়: মহাপরাক্রমশালী, মহাপ্রজ্ঞাময়। তাহলে আমি কোন দরজায় কড়া নেড়ে চলেছি?",
+    "pointsEn": [
+      "Whose yes or no am I treating this week as if it could open or shut Allah's mercy?",
+      "Which mercy has already been opened for me that I stopped noticing because I was watching a door that stayed closed?",
+      "When something I asked for is held back, can I say that He is wise without pretending that it does not hurt?",
+      "Have I ever looked at someone's poverty, illness or long wait and quietly decided that it must be their fault?",
+      "What do I owe to another person that my own hand is holding back?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কার হ্যাঁ বা না-কে আমি এমন গুরুত্ব দিচ্ছি, যেন আল্লাহর রহমত খোলা বা বন্ধ করা তার হাতে?",
+      "কোন রহমত আমার জন্য আগেই খুলে দেওয়া হয়েছে, অথচ বন্ধ একটা দরজার দিকে তাকিয়ে থাকতে থাকতে সেটা আর চোখেই পড়ে না?",
+      "চাওয়া জিনিসটা যখন আটকে থাকে, তখন কষ্ট হচ্ছে না এমন ভান না করেও কি আমি বলতে পারি, তিনি প্রজ্ঞাময়?",
+      "কারও অভাব, অসুখ বা দীর্ঘ অপেক্ষা দেখে আমি কি কখনো মনে মনে ধরে নিয়েছি, দোষটা নিশ্চয়ই তার?",
+      "অন্যের কোন পাওনা আমার নিজের হাত আটকে রেখেছে?"
+    ],
+    "lessonEn": "No one can hold back what Allah opens or release what He holds back: ask Him first, and never read another person's closed door as a verdict on them.",
+    "lessonBn": "আল্লাহ যে রহমত খোলেন তা কেউ আটকাতে পারে না, তিনি যা আটকে রাখেন তা কেউ ছাড়াতে পারে না। তাই আগে তাঁর কাছেই চান, আর কারও বন্ধ দরজা দেখে তার ব্যাপারে রায় দেবেন না।"
   }
 };
 
