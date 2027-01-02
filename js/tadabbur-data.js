@@ -82517,6 +82517,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Look after the faith beneath your good deeds. Being counted among Allah's believing servants is higher praise than any title people can give you.",
     "lessonBn": "ভালো কাজের নিচে যে ঈমান আছে, তার যত্ন নিন। মানুষের দেওয়া যেকোনো উপাধির চেয়ে আল্লাহর মুমিন বান্দাদের একজন বলে গণ্য হওয়া বড় প্রশংসা।"
+  },
+  "4:71": {
+    "reflectionEn": "Before the believers are told to go, they are told to take care. Look first, get ready, know what you are walking into; then set out, in groups or all together. The verse spoke to the Prophet's ﷺ community about the dangers of its own day, and it licenses nothing against anyone living. What stays with me is its order. I often do the opposite: I rush in and call it trust, or I keep checking and never begin. Here care and movement belong to one sentence, and nobody is sent out alone. Whatever I prepare, the outcome is still with Allah, and that is where my heart can rest. Have I looked? Have I asked? And whose company could I welcome on the way?",
+    "reflectionBn": "বের হওয়ার আদেশের আগে মুমিনদের বলা হলো সাবধান হতে। আগে দেখে নাও, তৈরি হও, কোথায় পা দিচ্ছ জেনে নাও। তারপর বের হও, দলে দলে কিংবা সবাই মিলে। আয়াতটি কথা বলেছিল নবী ﷺ-এর সময়ের মুমিনদের সঙ্গে, তাঁদের সময়ের বিপদ নিয়ে। আজকের কোনো মানুষের বিরুদ্ধে এতে কিছুর অনুমতি নেই। আমার মনে গেঁথে থাকে এর ক্রমটা। আমি প্রায়ই উল্টোটা করি। হয় না ভেবে ঝাঁপ দিই আর তাকে ভরসা বলি, নয়তো যাচাই করতে করতে আর শুরুই করি না। এখানে সাবধানতা আর পথে নামা একই বাক্যে আছে, আর কাউকে একা পাঠানো হয়নি। যত প্রস্তুতিই নিই, ফল আল্লাহর হাতে। মন সেখানেই স্বস্তি পায়। আমি কি দেখে নিয়েছি? কাউকে জিজ্ঞেস করেছি? পথে কাকে সঙ্গে নিতে পারি?",
+    "pointsEn": [
+      "What am I about to start without having looked at it properly, and what one thing should I find out first?",
+      "Where have I called it trust in Allah when it was really carelessness?",
+      "Where has checking and preparing become my excuse for never setting out?",
+      "Which road am I walking alone that I could ask someone to share with me?",
+      "Once I have done what I can, am I able to leave the result with Allah and sleep?"
+    ],
+    "pointsBn": [
+      "কোন কাজটা আমি ভালো করে না দেখেই শুরু করতে যাচ্ছি? তার আগে কোন একটা কথা জেনে নেওয়া দরকার?",
+      "কোথায় আমি নিজের অসাবধানতাকে আল্লাহর উপর ভরসা বলে চালিয়েছি?",
+      "যাচাই আর প্রস্তুতি কোথায় আমার বের না হওয়ার অজুহাত হয়ে গেছে?",
+      "কোন পথে আমি একা হাঁটছি, অথচ কাউকে সঙ্গে ডাকতে পারতাম?",
+      "যতটুকু পারি করার পর ফলটা আল্লাহর হাতে ছেড়ে দিয়ে আমি কি ঘুমাতে পারি?"
+    ],
+    "lessonEn": "Take care before you set out, welcome good company where you can, and once you have prepared, leave the outcome to Allah.",
+    "lessonBn": "পথে নামার আগে সাবধান হোন, যেখানে পারেন ভালো সঙ্গী নিন, আর প্রস্তুতি শেষে ফলটা আল্লাহর উপর ছেড়ে দিন।"
   }
 };
 

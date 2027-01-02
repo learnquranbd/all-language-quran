@@ -7775,6 +7775,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:71": {
+    "sections": [
+      {
+        "h": {
+          "en": "Told to Look Before Leaving",
+          "bn": "বের হওয়ার আগে দেখে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Khudhu hidhrakum fa-nfiru thubatin awi-nfiru jami'a: take your precaution, then go forth in bands, or go forth all together. In ten Arabic words, the opening call included, the verse gives three commands. One is to take care. The other two are the same verb, go forth, said twice with a choice between them. One observation of our own: the care is commanded before the going, and a small fa, meaning then, joins the second to the first.",
+            "bn": "খুযূ হিযরাকুম ফানফিরূ ছুবাতিন আবিনফিরূ জামী'আ: তোমরা সাবধানতা অবলম্বন করো, তারপর দলে দলে বের হও, অথবা সবাই মিলে বের হও। ঈমানদারদের প্রতি ডাকটুকু ধরে আয়াতে আরবি শব্দ দশটি, আর আদেশ তিনটি। একটি সাবধান হওয়ার। বাকি দুটি একই ক্রিয়া, বের হও, দুবার বলা, মাঝখানে বেছে নেওয়ার সুযোগ। আমাদের নিজেদের একটি পর্যবেক্ষণ: বের হওয়ার আগে এসেছে সাবধানতার আদেশ। ছোট্ট একটি ফা, মানে তারপর, দ্বিতীয়টিকে প্রথমটির সঙ্গে জুড়ে দিয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi explains how the verse joins what came before. Allah had spoken of obeying Him and obeying His Messenger, and now He commands the obedient to keep His religion alive and raise its call. But they are told, he says, not to plunge in against their enemy in ignorance. They are first to find out what the other side has and how to answer it, for that will keep them firmer.",
+            "bn": "আগের কথার সঙ্গে আয়াতটির যোগ কোথায়, কুরতুবী তা বুঝিয়ে দেন। আল্লাহ তাঁর আনুগত্য আর তাঁর রাসূলের আনুগত্যের কথা বলেছেন। এবার সেই অনুগতদেরই আদেশ দিচ্ছেন তাঁর দ্বীনকে জীবিত রাখতে, তার দাওয়াতকে উঁচু করতে। তবে কুরতুবী বলেন, তাদের বলা হলো না জেনে শত্রুর উপর ঝাঁপিয়ে না পড়তে। আগে খোঁজ নিতে হবে ওদের কাছে কী আছে, জানতে হবে কীভাবে তার জবাব দেওয়া যায়। তাতেই তাদের পা বেশি মজবুত থাকবে।"
+          },
+          {
+            "en": "One thing should be plain from the start. These words were spoken to the Prophet's ﷺ own community, facing the enemy of its day; at-Tabari, al-Baghawi and al-Qurtubi all explain all together as with him. The verse is no call to arms to anyone reading it now, and it licenses nothing against any living person or community. The man who hung back from that call is described in the reflection on 4:72.",
+            "bn": "একটা কথা শুরুতেই পরিষ্কার থাকা দরকার। কথাগুলো বলা হয়েছিল নবী ﷺ-এর নিজের সময়ের মুমিনদের, যখন তাঁরা সেই সময়ের শত্রুর মুখোমুখি। 'সবাই মিলে' কথাটির ব্যাখ্যায় তাবারী, বাগাভী ও কুরতুবী বলেন, নবী ﷺ-এর সঙ্গে। আজকের কোনো পাঠকের জন্য আয়াতটি অস্ত্র ধরার ডাক নয়, আর জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। সে ডাকে যে লোক পিছিয়ে ছিল, তার ছবি আছে ৪:৭২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Shield, or Being Awake",
+          "bn": "ঢাল, নাকি সজাগ থাকা"
+        },
+        "p": [
+          {
+            "en": "What is the hidhr they are told to take? Al-Qurtubi and al-Baghawi both note that hidhr and hadhar are two forms of one word, as mithl and mathal are. Al-Qurtubi adds from al-Farra' that hadhar is the commoner in speech, though hidhr is heard as well, and that khudh hidhraka is said to mean: be careful. Heard this way, the verse asks for a state of mind.",
+            "bn": "যে হিযর নিতে বলা হলো, তা আসলে কী? কুরতুবী আর বাগাভী দুজনেই জানান, হিযর আর হাযার একই শব্দের দুই রূপ, যেমন মিছল আর মাছাল। কুরতুবী ফাররা থেকে যোগ করেন, কথাবার্তায় হাযারই বেশি চলে, তবে হিযরও শোনা যায়। আর খুয হিযরাকা বললে বোঝায়: সাবধান হও। এভাবে শুনলে আয়াতটি মনের এক অবস্থা চাইছে।"
+          },
+          {
+            "en": "Others hear something the hand can hold. At-Tabari glosses it as your shield and your weapons, by which you guard yourselves from your enemy. Al-Baghawi says your gear and your equipment of arms. Al-Qurtubi records this too, introduced with it was said: take up arms as a precaution, since precaution is had by means of them. Ibn Kathir has both senses: Allah commands them to beware of their enemy, he writes, and this requires getting ready with arms and numbers.",
+            "bn": "অন্যরা শোনেন এমন কিছু, যা হাতে ধরা যায়। তাবারীর ব্যাখ্যায় এটি তোমাদের ঢাল আর অস্ত্র, যা দিয়ে তোমরা শত্রু থেকে নিজেদের বাঁচাও। বাগাভী বলেন, তোমাদের সরঞ্জাম আর হাতিয়ার। কুরতুবীও 'বলা হয়েছে' বলে এ মতটি আনেন: সাবধানতা হিসেবে অস্ত্র নাও, কারণ অস্ত্র দিয়েই সাবধান থাকা যায়। ইবন কাসীরের কথায় দুটি অর্থই আছে। তিনি লেখেন, আল্লাহ তাদের শত্রু থেকে সতর্ক থাকতে বলছেন, আর তার জন্য অস্ত্র আর লোকবল নিয়ে তৈরি হওয়া লাগে।"
+          },
+          {
+            "en": "As-Sa'di opens the word widest, to all the means that help them against their enemies and ward off those enemies' plotting: forts and trenches, learning to shoot and to ride, learning the crafts that serve this, and knowing the other side's ways in, ways out and schemes. He calls the verse a counterpart of 8:60, which has its own reflection. We give the list as his gloss, not as advice for today. What we notice is how much of it is knowing before acting.",
+            "bn": "শব্দটিকে সবচেয়ে চওড়া করে খোলেন সা'দী। তাঁর মতে, শত্রুর মোকাবিলায় যা কিছু সাহায্য করে আর শত্রুর চক্রান্ত ঠেকায়, সবই এর মধ্যে পড়ে: দুর্গ ও পরিখা, তীর ছোঁড়া ও সওয়ারি শেখা, এ কাজে লাগে এমন কারিগরি শেখা, আর প্রতিপক্ষের ঢোকার পথ, বেরোনোর পথ ও ফন্দি জানা। তিনি আয়াতটিকে ৮:৬০ আয়াতের জুড়ি বলেন, যার আলাদা আলোচনা আছে। তালিকাটি আমরা তাঁর ব্যাখ্যা হিসেবে জানালাম, আজকের জন্য পরামর্শ হিসেবে নয়। আমাদের চোখে পড়ে, এর কতখানি জুড়ে আছে কিছু করার আগে জেনে নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Care, Trust and the Decree",
+          "bn": "সাবধানতা, ভরসা আর তাকদীর"
+        },
+        "p": [
+          {
+            "en": "Does taking precaution sit badly with trusting Allah? Al-Qurtubi answers at once: it does not contradict trust; it is the very station of trust. Ma'arif al-Qur'an says the same, that gathering the means to a good purpose is not contrary to tawakkul. The text, as it reads it, commands the supply of arms, but it does not promise that because of them the believers will have guaranteed security.",
+            "bn": "সাবধান হওয়া কি আল্লাহর উপর ভরসার সঙ্গে খাপ খায় না? কুরতুবীর জবাব সোজা: এটি তাওয়াক্কুলের বিরোধী নয়, বরং এটিই তাওয়াক্কুলের আসল জায়গা। মাআরিফুল কুরআনও বলে, ভালো উদ্দেশ্যে উপায়-উপকরণ জোগাড় করা তাওয়াক্কুলের বিপরীত নয়। তার পাঠে আয়াত অস্ত্র জোগাড়ের আদেশ দিয়েছে, কিন্তু এ কথা দেয়নি যে অস্ত্রের কারণে মুমিনদের নিরাপত্তা নিশ্চিত হয়ে যাবে।"
+          },
+          {
+            "en": "Al-Qurtubi also reports an argument. Some theologians said that caution must be able to hold off the enemy's schemes, or the command would have no meaning. His reply is that nothing in the verse proves caution can hold back any part of the decree. We were asked, as servants, not to throw ourselves into ruin by our own hands, and what is sought through care is a soul at rest. His evidence is 9:51, nothing will befall us except what Allah has written for us. The reflection on that verse says more on trust and means.",
+            "bn": "কুরতুবী একটি বিতর্কের কথাও জানান। কিছু ধর্মতাত্ত্বিক বলেছিলেন, সাবধানতা নিশ্চয়ই শত্রুর চক্রান্ত ঠেকাতে পারে, নইলে এ আদেশের কোনো মানে থাকত না। তাঁর জবাব, সাবধানতা তাকদীরের কোনো কিছু আটকাতে পারে, আয়াতে এমন প্রমাণ নেই। বান্দা হিসেবে আমাদের বলা হয়েছে নিজের হাতে নিজেকে ধ্বংসের মধ্যে না ফেলতে। আর সাবধানতা দিয়ে যা চাওয়া হয়, তা হলো মনের প্রশান্তি। তাঁর দলিল ৯:৫১: আল্লাহ আমাদের জন্য যা লিখে রেখেছেন, তা ছাড়া কিছুই আমাদের উপর আসবে না। ভরসা আর উপায়-উপকরণ নিয়ে আরও কথা আছে ওই আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi brings in here a narration about a man who asked how his animal and his trust in Allah go together. At-Tirmidhi records it from Anas ibn Malik (RA) in his Jami' (2517) and passes on the word of Yahya, a narrator in its chain, that he considers it munkar. He himself calls it gharib as a narration of Anas, known to him only by this route, and adds that something similar is related from 'Amr ibn Umayya ad-Damri (RA). So it is only named here, and nothing is built on it.",
+            "bn": "এক লোক জানতে চেয়েছিল, তার পশু আর আল্লাহর উপর ভরসা একসঙ্গে চলে কীভাবে। এ নিয়ে একটি বর্ণনা কুরতুবী এখানে আনেন। তিরমিযী তাঁর জামে গ্রন্থে (২৫১৭) এটি এনেছেন আনাস ইবন মালিক (রাঃ) থেকে, আর এর এক বর্ণনাকারী ইয়াহইয়ার কথা জানিয়েছেন যে তাঁর কাছে এটি মুনকার। তিরমিযী নিজে একে আনাসের বর্ণনা হিসেবে গরীব বলেছেন, এই একটি পথ ছাড়া এটি তাঁর জানা নেই। আরও বলেছেন, কাছাকাছি একটি বর্ণনা আমর ইবন উমাইয়া আদ-দামরী (রাঃ) থেকেও এসেছে। তাই এখানে শুধু নামটুকু থাকল, এর উপর কিছু দাঁড় করানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Startle Inside Going Forth",
+          "bn": "বের হওয়ার শব্দে চমকে ওঠা"
+        },
+        "p": [
+          {
+            "en": "The verb for going forth has a jolt in it. Al-Qurtubi sets out its family. Of people one says nafara, yanfiru, with the noun nafir; of a riding animal one says nafarat, tanfuru, with the noun nufur, when it shies. In this verse he explains it as rising to meet the enemy, but its root he takes to be fright, and he points to 17:46, where people turn their backs in nufur.",
+            "bn": "বের হওয়ার জন্য যে ক্রিয়াটি এসেছে, তার ভেতরে একটা ঝাঁকুনি আছে। কুরতুবী শব্দটির গোটা পরিবার দেখান। মানুষের বেলায় বলা হয় নাফারা, ইয়ানফিরু, বিশেষ্য নাফীর। বাহনের পশু চমকে সরে গেলে বলা হয় নাফারাত, তানফুরু, বিশেষ্য নুফূর। এ আয়াতে তিনি এর অর্থ করেন শত্রুর মোকাবিলায় উঠে দাঁড়ানো, তবে তাঁর মতে মূলে আছে ভয় পাওয়া। তিনি ১৭:৪৬ আয়াতের কথা আনেন, যেখানে মানুষ নুফূর নিয়ে পিঠ ফিরিয়ে চলে যায়।"
+          },
+          {
+            "en": "The same family holds company as well as movement. Ibn Faris, in al-Qurtubi, says that nafar is a number of men from three to ten, and the day the pilgrims leave Mina is called the day of nafr. So the verb is not for battle alone; 9:122 uses it in a verse about gaining understanding of the religion. The comparison that follows is ours. A startled animal bolts first and looks afterwards. The believers are given the same verb, but with hidhr set in front of it, so that their going is a decision and not a fright.",
+            "bn": "একই পরিবারে চলার পাশাপাশি সঙ্গও আছে। কুরতুবীর উদ্ধৃতিতে ইবন ফারিস বলেন, নাফার মানে তিনজন থেকে দশজন পুরুষের দল। আর হাজীরা যেদিন মিনা ছেড়ে যান, সে দিনের নাম নাফরের দিন। ক্রিয়াটি তাই শুধু যুদ্ধের নয়। দ্বীনের বুঝ অর্জনের কথা যে আয়াতে, সেই ৯:১২২ আয়াতেও এটি এসেছে। পরের তুলনাটা আমাদের নিজেদের। চমকে ওঠা পশু আগে ছোটে, পরে তাকায়। মুমিনদেরও সেই একই ক্রিয়া দেওয়া হলো, কিন্তু তার সামনে বসানো হলো হিযর। তাদের বের হওয়া যেন ভেবেচিন্তে হয়, ভয়ে ছিটকে পড়া না হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bands, and Where the Word Began",
+          "bn": "দল, আর শব্দটির উৎস"
+        },
+        "p": [
+          {
+            "en": "On thubat the early voices stand close together. At-Tabari calls it the plural of thubah, a band, and reads: go out company after company, armed. He reports Ibn 'Abbas (RA) saying bands, meaning detachments spread apart; Mujahid, parties, a few at a time; Qatada, parties. Al-Baghawi defines the word as groups in a state of separation, one detachment after another. What we notice is that the smallest unit in all these glosses is already a group.",
+            "bn": "ছুবাত শব্দটির ব্যাখ্যায় প্রথম যুগের মানুষদের কথা কাছাকাছি। তাবারী বলেন, এটি ছুবাহ শব্দের বহুবচন, মানে দল। তাঁর পাঠ: এক দলের পর আরেক দল, অস্ত্রসহ বের হও। তিনি বর্ণনা করেন, ইবন আব্বাস (রাঃ) বলেছেন দলে দলে, অর্থাৎ আলাদা আলাদা ছোট বাহিনী। মুজাহিদ বলেছেন ভাগে ভাগে, অল্প অল্প করে। কাতাদা বলেছেন নানা ভাগ। বাগাভীর সংজ্ঞায় এটি আলাদা থাকা দলসমূহ, একটির পর একটি। আমাদের চোখে পড়ে, এসব ব্যাখ্যায় সবচেয়ে ছোট এককটাও একটা দল।"
+          },
+          {
+            "en": "Where does the word come from? Al-Qurtubi notes that thubah is also the middle of a watering basin, the place to which water thaba, returns. An-Nahhas warns that someone weak in Arabic may take the two for one word. They part ways in the diminutive, he says: the basin's is thuwaybah, from thaba, and the group's is thubayyah.",
+            "bn": "শব্দটি এল কোথা থেকে? কুরতুবী জানান, পানির হাউজের মাঝখানটাকেও ছুবাহ বলে, যেখানে পানি ছাবা করে, মানে ফিরে আসে। নাহহাস সাবধান করেন, আরবিতে কাঁচা কেউ দুটি শব্দকে একটি ভেবে বসতে পারে। ছোট অর্থের রূপ বানাতে গেলে দুটো আলাদা হয়ে যায়: হাউজেরটা হয় ছুওয়াইবাহ, ছাবা থেকে, আর দলেরটা ছুবাইয়াহ।"
+          },
+          {
+            "en": "Al-Qurtubi's pages keep other doors open. The group may be named from the basin after all, since water that returns has gathered. And it was said that it comes from a phrase for praising a man in his lifetime and collecting the good things told of him, which again goes back to gathering. None of the three accounts is settled here. Our own reflection is only this: on two of them, the word for separate bands carries gathering inside it. The bands may go out apart, yet each holds together.",
+            "bn": "কুরতুবীর আলোচনায় তবু অন্য দরজাও খোলা থাকে। দলের নামটা হাউজ থেকেও আসতে পারে, কারণ ফিরে আসা পানি তো জড়োই হয়। আবার বলা হয়েছে, কারও জীবদ্দশায় তার প্রশংসা করা আর তার ভালো কথাগুলো একত্র করা বোঝায় যে বাক্য, সেখান থেকেই এটি এসেছে। সেটাও শেষে ওই জড়ো হওয়াতেই ফেরে। তিনটি ব্যাখ্যার কোনটি ঠিক, সে ফয়সালা আমরা এখানে করছি না। আমাদের নিজেদের ভাবনা শুধু এটুকু: এর দুটিতে আলাদা আলাদা দলের শব্দটির ভেতরেই আছে একত্র হওয়া। এক দল আরেক দল থেকে দূরে যেতে পারে, তবু প্রতিটি দল নিজে জমাট থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "All of You, With Him",
+          "bn": "তোমরা সবাই, তাঁর সঙ্গে"
+        },
+        "p": [
+          {
+            "en": "Then the other choice: jami'an, all together. In at-Tabari's report Ibn 'Abbas (RA) explains it briefly as all of you, and as-Suddi says with the Prophet ﷺ. Al-Baghawi joins the two: gathered, all of you, with the Prophet ﷺ. Al-Qurtubi pictures the dense army with the Messenger and gives that as the word of Ibn 'Abbas (RA) and others, though the report at-Tabari carries from him says only all of you.",
+            "bn": "এবার অন্য পথটি: জামী'আন, সবাই মিলে। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) একে সংক্ষেপে বোঝান, তোমরা সবাই। সুদ্দী বলেন, নবী ﷺ-এর সঙ্গে। বাগাভী দুটি কথাকে জোড়া দেন: একত্র হয়ে, তোমরা সবাই, নবী ﷺ-এর সঙ্গে। কুরতুবীর চোখে এটি রাসূলের সঙ্গে থাকা ঘন বাহিনী। এ কথা তিনি ইবন আব্বাস (রাঃ) ও অন্যদের বলে জানান, যদিও তাবারী তাঁর থেকে যে বর্ণনা এনেছেন তাতে আছে শুধু 'তোমরা সবাই'।"
+          },
+          {
+            "en": "Al-Qurtubi says detachments go out only with the leader's permission, so that he can gather news for them and stand behind them as support, and because they may need him to protect them. On his account, then, no band sets out on its own decision. As-Sa'di describes the first choice as a detachment or an army going while others stay. Which it is to be, he says, follows what serves the common good, tells against the enemy and brings the Muslims ease in their religion.",
+            "bn": "কুরতুবী বলেন, ছোট বাহিনী বের হয় শুধু নেতার অনুমতি নিয়ে। তাহলে তিনি তাদের জন্য খোঁজখবর রাখতে পারেন, পেছন থেকে ভরসা হতে পারেন, আর তাদের রক্ষা করার দরকারও পড়তে পারে। তাঁর কথায় তাই কোনো দল নিজের সিদ্ধান্তে বের হয় না। সা'দীর ব্যাখ্যায় প্রথম পথটি এমন: ছোট বাহিনী বা সেনাদল যাবে, অন্যরা থেকে যাবে। কোনটা হবে, তা ঠিক হবে সবার কল্যাণ, শত্রুকে দুর্বল করা আর দ্বীনের ব্যাপারে মুসলিমদের স্বস্তি দেখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cancelled, or Do Both Stand?",
+          "bn": "রহিত, নাকি দুটিই বহাল?"
+        },
+        "p": [
+          {
+            "en": "Did a later command replace this one? Al-Qurtubi cites Ibn Khuwayz Mandad, who reports a view that the verse was abrogated by go forth, light and heavy (9:41), and by 9:39. The passage answers that the reverse would be likelier, with 9:41 lifted by this verse and by 9:122. Its reason is that the duty settled as a shared one: when some Muslims guard the frontiers, the rest are released from it.",
+            "bn": "পরের কোনো আদেশ কি এর জায়গা নিয়েছে? কুরতুবী ইবন খুওয়াইয মানদাদের কথা আনেন। তিনি একটি মত জানান যে আয়াতটি রহিত হয়েছে 'হালকা ও ভারী অবস্থায় বের হও' (৯:৪১) আর ৯:৩৯ দিয়ে। জবাবে সেখানে বলা হয়, উল্টোটাই বরং বেশি মানায়: ৯:৪১ রহিত হয়েছে এ আয়াত আর ৯:১২২ দিয়ে। কারণ দায়িত্বটা শেষে সবার ভাগের দায়িত্ব হিসেবে স্থির হয়েছে। কিছু মুসলিম সীমান্ত পাহারা দিলে বাকিরা তা থেকে মুক্ত।"
+          },
+          {
+            "en": "Then comes al-Qurtubi's conclusion: the sound view is that both verses stand. One belongs to a time when everyone is needed, the other to a time when a part is enough. The other commentaries read here raise no abrogation at this verse. We report these as their views of how the verses fit together, not as a ruling for today. The reflections on 9:41 and 9:122 set out the differences recorded there.",
+            "bn": "এরপর কুরতুবীর সিদ্ধান্ত: সঠিক মত হলো, দুটি আয়াতই বহাল। একটি সেই সময়ের, যখন সবাইকে দরকার। অন্যটি সেই সময়ের, যখন একটা অংশই যথেষ্ট। এখানে পড়া অন্য তাফসীরগুলো এ আয়াতে রহিত হওয়ার কথা তোলে না। আয়াতগুলো একে অন্যের সঙ্গে কীভাবে মেলে, সে বিষয়ে এগুলো তাঁদের মত। আমরা মতগুলো জানালাম, আজকের জন্য কোনো বিধান দিলাম না। ৯:৪১ আর ৯:১২২ আয়াতের আলোচনায় সেখানকার মতভেদগুলো আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Close Enough for One Cloth",
+          "bn": "এক কাপড়ে ঢাকা পড়ার মতো কাছাকাছি"
+        },
+        "p": [
+          {
+            "en": "The commentaries read here give no occasion of revelation. Ma'arif al-Qur'an draws from the two choices that nobody should set out alone, and carries this into ordinary travel. A general narration, which it does not cite, speaks of this. In Sahih al-Bukhari (2998), from Ibn 'Umar (RA), the Prophet ﷺ said: \"If the people knew what I know about traveling alone, then nobody would travel alone at night.\" Al-Bukhari gives no separate grading. We quote it as counsel for the road, not as a ruling on who may travel, man or woman, nor as blame for anyone who lives or goes alone.",
+            "bn": "এখানে পড়া তাফসীরগুলো আয়াতটি নাযিলের কোনো উপলক্ষ জানায় না। দুটি পথ দেখে মাআরিফুল কুরআন বোঝায়, কারও একা বের হওয়া উচিত নয়। কথাটা সে সাধারণ সফরেও নিয়ে যায়। এ নিয়ে একটি সাধারণ হাদীস আছে, যা মাআরিফুল কুরআন এখানে আনেনি। সহীহ বুখারীতে (২৯৯৮) ইবন উমর (রাঃ) থেকে, নবী ﷺ বলেছেন: \"একা চলায় কী আছে, আমি যা জানি মানুষ যদি তা জানত, তবে কোনো আরোহী রাতে একা পথ চলত না\" (আমাদের অনুবাদ)। বুখারী আলাদা কোনো মান উল্লেখ করেননি। হাদীসটি আমরা আনলাম পথের সাবধানতার উপদেশ হিসেবে। পুরুষ বা নারী কে সফর করতে পারবেন, এটি সে বিষয়ে কোনো বিধান হিসেবে বলা হলো না। যিনি একা থাকেন বা যাঁকে একাই যেতে হয়, তাঁকে দোষ দেওয়ার জন্যও নয়।"
+          },
+          {
+            "en": "Another general narration, in Sunan Abi Dawud (2628), is from Abu Tha'labah al-Khushani (RA), opening in the narrator 'Amr ibn 'Uthman's words: \"When the Messenger of Allah (ﷺ) encamped, the people scattered in the glens and wadis. The Messenger of Allah (ﷺ) said: Your scattering in these glens and wadis is only of the devil. They afterwards kept close together when they encamped to such an extent that it used to be said that if a cloth were spread over them, it would cover them all.\" Abu Dawud gives no grading. It speaks of a scattered camp, not of a person alone, and placing it here is our choice.",
+            "bn": "আরেকটি সাধারণ হাদীস আছে সুনান আবু দাউদে (২৬২৮), আবু ছা'লাবা আল-খুশানী (রাঃ) থেকে। এর শুরুটা বর্ণনাকারী আমর ইবন উসমানের ভাষায়: \"রাসূলুল্লাহ ﷺ কোথাও শিবির ফেললে মানুষ গিরিপথে আর উপত্যকায় ছড়িয়ে পড়ত। রাসূলুল্লাহ ﷺ বললেন: এসব গিরিপথে আর উপত্যকায় তোমাদের এই ছড়িয়ে পড়া শয়তানের পক্ষ থেকেই। এরপর তিনি যেখানেই নামতেন, তারা একে অন্যের গা ঘেঁষে থাকত। এমনকি বলা হতো, তাদের উপর একটা কাপড় বিছিয়ে দিলে তা সবাইকে ঢেকে ফেলত\" (আমাদের অনুবাদ)। আবু দাউদ কোনো মান উল্লেখ করেননি। কথাটি ছড়িয়ে পড়া এক শিবির নিয়ে, একা থাকা কোনো মানুষকে নিয়ে নয়। এ আয়াতের পাশে হাদীসটি রাখা আমাদের নিজেদের বাছাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Prepared, Accompanied, and at Rest",
+          "bn": "প্রস্তুত, সঙ্গী পাশে, মন শান্ত"
+        },
+        "p": [
+          {
+            "en": "What follows is our own reflection, for ordinary life. Before a journey, a large purchase, a treatment or a hard conversation, hidhr can mean one honest question: what have I not yet found out? Checking is no sign of weak faith. Yet the verse does not stop at precaution; it goes on to say go. If worry keeps you circling the same preparations, hear the purpose al-Qurtubi gave them: a soul at rest. Do what is in your hands, then set out.",
+            "bn": "এবার যা বলছি তা আমাদের নিজেদের ভাবনা, প্রতিদিনের জীবনের জন্য। সফর, বড় কেনাকাটা, চিকিৎসা বা কঠিন কোনো আলাপের আগে হিযর হতে পারে একটা সৎ প্রশ্ন: কোন কথাটা আমি এখনো জানি না? যাচাই করা দুর্বল ঈমানের লক্ষণ নয়। তবে আয়াত সাবধানতায় থেমে যায় না, এরপরই বলে, বের হও। দুশ্চিন্তা যদি আপনাকে একই প্রস্তুতির চারপাশে ঘোরাতে থাকে, তবে কুরতুবী এর যে উদ্দেশ্য বলেছেন তা মনে করুন: মনের প্রশান্তি। হাতে যা আছে করুন, তারপর পা বাড়ান।"
+          },
+          {
+            "en": "Company matters too. A few neighbours can share the visits to someone who is sick, turn by turn; at other times a whole family has to rise at once. If you live or travel alone, this is no reproach to you; it is a reason for the rest of us to come closer. The verse's care was for a community in danger in its own time, and it gives no one today leave to treat another people or a neighbour as an enemy. What I can take from it is small and daily: look first, ask, welcome company, and leave the end to Allah.",
+            "bn": "সঙ্গের কথাটাও ভাবার মতো। অসুস্থ একজনকে দেখতে যাওয়ার কাজ কয়েকজন প্রতিবেশী পালা করে ভাগ করে নিতে পারেন। আবার কখনো গোটা পরিবারকে একসঙ্গে উঠে দাঁড়াতে হয়। আপনি যদি একা থাকেন বা একা চলেন, এ কথা আপনাকে দোষ দিচ্ছে না। বরং এটি আমাদের বাকিদের আরও কাছে আসার কারণ। আয়াতের সাবধানতা ছিল নিজের সময়ে বিপদে থাকা এক সমাজের জন্য। আজ কোনো জাতি বা প্রতিবেশীকে শত্রু ধরে নেওয়ার অনুমতি এটি কাউকে দেয় না। আমি যা নিতে পারি তা ছোট, রোজকার: আগে দেখা, জিজ্ঞেস করা, সঙ্গ পেলে তাকে আপন করে নেওয়া, আর শেষটা আল্লাহর হাতে ছেড়ে দেওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "4:72": {
     "sections": [
       {
