@@ -17943,6 +17943,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:162": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Sentence That Leans Backwards",
+          "bn": "আগের আয়াতে ভর দেওয়া বাক্য"
+        },
+        "p": [
+          {
+            "en": "Khalidina fiha, la yukhaffafu 'anhumu l-'adhabu wa la hum yunzarun: abiding in it; the punishment is not lightened for them, nor are they yunzarun, a word whose sense is taken up below. These nine Arabic words lean on the verse before. At-Tabari therefore opens with grammar. What puts khalidina in the accusative? It is a hal, he answers, a description of state, and it belongs to the pronoun them in 'alayhim, upon them, in 2:161. Al-Qurtubi says the same, and adds that upon them carries the sense of the curse having settled.",
+            "bn": "খালিদীনা ফীহা, লা ইউখাফফাফু আনহুমুল আযাবু ওয়ালা হুম ইউনযারূন: তাতে তারা থেকে যাবে, তাদের আযাব হালকা করা হবে না, আর তারা 'ইউনযারূন'ও হবে না। শেষ শব্দটির অর্থ নিয়ে কথা আসছে নিচে। আরবীতে নয়টি শব্দ, আর পুরো বাক্যটা ভর দিয়ে আছে আগের আয়াতের উপর। তাবারী তাই ব্যাকরণ দিয়েই শুরু করেন। খালিদীনা শব্দে নসব এল কেন? তাঁর জবাব, এটি হাল, অর্থাৎ অবস্থার বর্ণনা। কার অবস্থা? ২:১৬১ আয়াতের 'আলাইহিম' বা 'তাদের উপর' কথাটির 'তাদের'। কুরতুবীও একই কথা বলেন। তিনি যোগ করেন, 'তাদের উপর' কথাটির মধ্যে লানত স্থির হয়ে বসার অর্থ আছে।"
+          },
+          {
+            "en": "So who are they? Ar-Razi takes the wording of 2:161 as general: whoever disbelieved and died so. Az-Zamakhshari reads it of the concealers in 2:159 who died without repenting. Ibn 'Ashur finds that far from the meaning. He holds that the idolaters are meant, since 2:163 goes on at once to say, your God is one God. At-Tabari's own list is given in the reflection on 2:161. On each of these readings the description rests on one condition: dying in that state.",
+            "bn": "তাহলে এই 'তারা' কারা? রাযীর মতে ২:১৬১ আয়াতের ভাষা ব্যাপক। যে-ই কুফরি করেছে এবং সে অবস্থায় মারা গেছে, সে এর মধ্যে পড়ে। যামাখশারী কথাটা নেন ২:১৫৯ আয়াতের সত্য গোপনকারীদের সম্পর্কে, যারা তওবা না করেই মারা গেছে। ইবন আশূরের কাছে এ ব্যাখ্যা আয়াতের অর্থ থেকে দূরে। তিনি বলেন, এখানে মুশরিকদের কথা বলা হয়েছে, কারণ ঠিক পরেই ২:১৬৩ আয়াতে আসছে, তোমাদের ইলাহ এক ইলাহ। তাবারী কাদের নাম নিয়েছেন, তা আছে ২:১৬১ আয়াতের আলোচনায়। এসব ব্যাখ্যার প্রতিটিতেই বর্ণনাটা দাঁড়িয়ে আছে একটি শর্তের উপর: সে অবস্থায় মৃত্যু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Curse, Fire, or Both",
+          "bn": "লানতে, আগুনে, নাকি দুটোতেই"
+        },
+        "p": [
+          {
+            "en": "Abiding in what? At-Tabari sends the pronoun in fiha back to the curse. Yet what is intended, he says, is what the disbeliever came to through the curse, the fire of Hell: the speech runs on the word curse while its outcome is meant. He cites Abu al-'Aliya, who said both together: abiding in Hell, in the curse. Al-Qurtubi is briefer: in the curse, that is, in its recompense. He also relays a view that the curse itself is everlasting upon them.",
+            "bn": "কিসের মধ্যে থেকে যাবে? তাবারী 'ফীহা' শব্দের সর্বনামকে ফেরান লানতের দিকে। তবে তাঁর কথায়, আসলে বোঝানো হচ্ছে সেই পরিণতি, লানতের কারণে কাফির যেখানে গিয়ে পৌঁছেছে। আর তা হলো জাহান্নামের আগুন। মুখে এসেছে লানত শব্দটি, উদ্দেশ্য তার ফল। এর পক্ষে তিনি আবুল আলিয়ার কথা আনেন, যিনি দুটোই একসঙ্গে বলেছেন: জাহান্নামে থেকে যাবে, লানতের মধ্যে। কুরতুবীর কথা আরও ছোট: লানতে, অর্থাৎ তার প্রতিফলে। তিনি আরেকটি মতও জানান, লানতটাই তাদের উপর চিরস্থায়ী।"
+          },
+          {
+            "en": "Others weigh both. Az-Zamakhshari gives the curse first, then, as something said, the Fire, left unnamed to magnify it and make it dreadful. Ar-Razi compares that silence with 97:1, We sent it down, where the Qur'an is not named, but he prefers the curse for three reasons. A pronoun belongs with what has been mentioned. The curse takes in the Fire and more besides. And abiding in the curse is true already, while abiding in the Fire would need interpreting. Abu Hayyan too calls the curse the apparent sense.",
+            "bn": "অন্যরা দুটো অর্থ পাশাপাশি রেখে দেখেছেন। যামাখশারী আগে বলেন লানতের কথা। তারপর 'বলা হয়েছে' বলে আনেন আগুনের কথা, যার নাম নেওয়া হয়নি তার ভয়াবহতা বড় করে দেখাতে। রাযী এর তুলনা দেন ৯৭:১ আয়াতের সঙ্গে। সেখানে বলা হয়েছে, আমি তা নাযিল করেছি, কুরআনের নাম নেওয়া হয়নি। তবে তিনি নিজে লানতের অর্থটিকেই এগিয়ে রাখেন, তিনটি কারণে। সর্বনাম তার দিকেই ফেরা ভালো, যার উল্লেখ আগে আছে। লানতের মধ্যে আগুনও আছে, আরও বেশি কিছুও আছে। আর লানতে থাকা এখনই সত্য, অথচ আগুনে থাকার অর্থ নিলে কথাটা ঘুরিয়ে বুঝতে হয়। আবু হাইয়ানও বলেন, লানতের অর্থটাই স্পষ্ট।"
+          },
+          {
+            "en": "Ibn 'Ashur starts from the other side. The pronoun returns to Hell, known from the setting though unmentioned, as in 38:32 and 75:26; he then allows the curse, with its effect intended. As-Sa'di offers both, in the curse or in the punishment, and calls them inseparable. The Muyassar simply names both. Ibn Kathir joins them in time: a curse that follows them until the Day of Resurrection and then stays with them in the fire of Hell. No answer is chosen here.",
+            "bn": "ইবন আশূর শুরু করেন উল্টো দিক থেকে। তাঁর মতে সর্বনামটি ফেরে জাহান্নামের দিকে। নাম না নিলেও প্রসঙ্গ থেকেই তা বোঝা যায়, যেমন ৩৮:৩২ ও ৭৫:২৬ আয়াতে। এরপর তিনি লানতের অর্থও মেনে নেন, তবে তার ফল বোঝাতে। সা'দী দুটোই বলেন, লানতে অথবা আযাবে, আর জানান যে একটি আরেকটি ছাড়া হয় না। মুয়াসসার দুটোর নাম একসঙ্গেই নেয়। ইবন কাসীর দুটোকে জোড়েন সময়ের হিসাবে: লানত কিয়ামত পর্যন্ত তাদের পিছু নেয়, তারপর জাহান্নামের আগুনে তাদের সঙ্গী হয়ে থাকে। এখানে কোনো একটিকে বেছে নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Length First, Then Weight",
+          "bn": "আগে মেয়াদ, তারপর তীব্রতা"
+        },
+        "p": [
+          {
+            "en": "Khulud, says ar-Razi, is a long clinging, as when someone holds to a thing and leans on it. He records that his own side hears in the word a long stay and others a lasting stay, and he refers the question back to 2:81. Tantawi grants that the word is also used of a long period, but when it describes the punishment of a disbeliever, he says, it means remaining without end. At-Tabari, explaining the next clause, speaks of punishment that lasts always, with no set term and no lightening.",
+            "bn": "রাযী বলেন, খুলূদ মানে দীর্ঘদিন লেগে থাকা, যেমন কেউ কোনো কিছু আঁকড়ে ধরে তাতেই ভর দিয়ে থাকে। তিনি জানান, তাঁর পক্ষের লোকেরা শব্দটিতে দীর্ঘ অবস্থান বোঝেন, অন্যরা বোঝেন স্থায়ী অবস্থান। এ আলোচনার জন্য তিনি পাঠান ২:৮১ আয়াতে। তানতাবী মানেন, দীর্ঘ সময় বোঝাতেও শব্দটি আসে। তবে কাফিরের আযাবের বর্ণনায় এলে তাঁর মতে এর অর্থ শেষহীন থাকা। পরের অংশের ব্যাখ্যায় তাবারী বলেন এমন আযাবের কথা, যা সব সময় চলবে, যার কোনো বাঁধা মেয়াদ নেই, যা হালকাও হবে না।"
+          },
+          {
+            "en": "Abu as-Su'ud sees an order here, on one way of parsing the verse. The first clause shows how great the punishment is in quantity, the second how great it is in quality. Tantawi puts it simply: abiding points to its lasting without a break, not lightened to its manner and severity. Ar-Razi counts three descriptions, abiding, no lightening, no respite. Together, he concludes, they show the disbeliever's despair of any end, any easing and any delay.",
+            "bn": "বাক্যটা একভাবে সাজিয়ে পড়লে আবুস সুঊদ এখানে একটা ক্রম দেখতে পান। প্রথম অংশ জানায় আযাব পরিমাণে কত বড়, দ্বিতীয় অংশ জানায় ধরনে কত কঠিন। তানতাবী কথাটা সহজ করে বলেন: থেকে যাওয়ার কথায় বোঝা যায় আযাব চলতেই থাকবে, কোথাও ছেদ পড়বে না। আর হালকা না হওয়ার কথায় বোঝা যায় তার ধরন ও তীব্রতা। রাযী গোনেন তিনটি বৈশিষ্ট্য: থেকে যাওয়া, হালকা না হওয়া, অবকাশ না পাওয়া। তাঁর উপসংহার, তিনটি মিলে দেখায় যে শেষ হওয়া, হালকা হওয়া বা পিছিয়ে যাওয়া, কোনোটিরই আশা কাফিরের আর নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Hour Easier Than Another",
+          "bn": "কোনো মুহূর্তই সহজ নয়"
+        },
+        "p": [
+          {
+            "en": "La yukhaffafu 'anhumu l-'adhab: the punishment is not lightened for them. Ibn Kathir explains that nothing is taken off what they are in, and under the closing words he adds that it is not changed for them for a single hour and does not slacken, but runs on without a break. At-Tabari sets two verses beside it: 35:36, where death is not decreed for them and nothing of the punishment is lightened, and 4:56, where skins are replaced each time.",
+            "bn": "লা ইউখাফফাফু আনহুমুল আযাব: তাদের আযাব হালকা করা হবে না। ইবন কাসীর বোঝান, তারা যে অবস্থায় আছে তা থেকে কিছুই কমানো হবে না। আয়াতের শেষ কথাটির ব্যাখ্যায় তিনি যোগ করেন, এক মুহূর্তের জন্যও তা বদলাবে না, ঢিলে হবে না, একটানা চলতেই থাকবে। তাবারী পাশে রাখেন দুটি আয়াত। একটি ৩৫:৩৬, যেখানে তাদের মৃত্যুর ফয়সালাও দেওয়া হয় না, আযাবও কিছুমাত্র হালকা করা হয় না। অন্যটি ৪:৫৬, যেখানে প্রতিবার চামড়া বদলে দেওয়ার কথা আছে।"
+          },
+          {
+            "en": "Ar-Razi takes the clause to mean that the punishment is alike at all times, no hour less than another, and then lets objections speak. Would it not feel lighter to someone who pictured a harsher one? And does grief not grow when they are told, in 23:108, to be driven away in it and not to speak? The reply he reports is that one sunk in severe punishment does not notice so small a difference. Tantawi cites 43:74 and 43:75, where the punishment is not allowed to subside.",
+            "bn": "রাযীর ব্যাখ্যায় কথাটির অর্থ, আযাব সব সময় একই রকম, কোনো মুহূর্ত অন্য মুহূর্তের চেয়ে কম নয়। তারপর তিনি আপত্তিগুলোও তুলে ধরেন। কেউ যদি এর চেয়ে কঠিন আযাবের কথা ভাবে, নিজেরটা কি তার কাছে হালকা লাগবে না? আবার ২৩:১০৮ আয়াতে যখন বলা হয়, লাঞ্ছিত হয়ে এখানেই থাকো, আমার সঙ্গে কথা বোলো না, তখন কি তাদের দুঃখ বাড়ে না? তিনি যে জবাব জানান তা হলো, কঠিন আযাবে ডুবে থাকা মানুষ এত সামান্য তফাত টের পায় না। তানতাবী আনেন ৪৩:৭৪ ও ৪৩:৭৫ আয়াত, যেখানে বলা হয়েছে আযাব তাদের জন্য একটুও শিথিল করা হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hope Itself Would Lighten It",
+          "bn": "আশাটুকুও বোঝা কমাত"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi passes on an argument about how people bear pain. If the punishment is alike at all times, they said, it must also be lasting; for if an end were thought possible, the very thought of it would lighten the load. The evidence comes from this world. Someone in a great ordeal who is given the good news of release after some days is glad, and the trial sits more easily. And the greater the ordeal, the greater the relief that comes from picturing its end.",
+            "bn": "এরপর রাযী একটা যুক্তি জানান, যার ভিত্তি মানুষ কীভাবে কষ্ট সয় তার উপর। তাঁরা বলেছেন, আযাব যদি সব সময় একই রকম হয়, তবে তা স্থায়ীও হতে হবে। কারণ শেষ হওয়ার সম্ভাবনা থাকলে সে কথা ভাবলেই তো বোঝা খানিকটা হালকা হয়ে যেত। প্রমাণ আসে এই দুনিয়া থেকেই। বড় বিপদে পড়া কাউকে যদি সুখবর দেওয়া হয় যে কয়েক দিন পর সে মুক্তি পাবে, সে খুশি হয়, বিপদটা তার কাছে সহজ হয়ে আসে। বিপদ যত বড়, তার শেষটা কল্পনা করে পাওয়া স্বস্তিও তত বেশি।"
+          },
+          {
+            "en": "The argument is about the next life, but its evidence is ours, and it can be turned around. This turn is ours, not the commentators'. A patient told that the last treatment is on Thursday has already been given something before Thursday comes. In this life hope is left inside the hardship, and 94:5 and 94:6 promise ease along with it. Whoever can still look forward to relief has received a part of it from Allah.",
+            "bn": "যুক্তিটা আখিরাত নিয়ে, কিন্তু প্রমাণটা আমাদের জীবনের, তাই একে উল্টো দিক থেকেও দেখা যায়। এভাবে দেখাটা আমাদের নিজের, তাফসীরকারদের নয়। রোগীকে যখন বলা হয় বৃহস্পতিবারই শেষ চিকিৎসা, বৃহস্পতিবার আসার আগেই সে কিছু একটা পেয়ে যায়। এ জীবনে কষ্টের ভেতরেই আশা রেখে দেওয়া হয়েছে, আর ৯৪:৫ ও ৯৪:৬ আয়াত কষ্টের সঙ্গে স্বস্তির প্রতিশ্রুতি দেয়। যে এখনো স্বস্তির পথ চেয়ে থাকতে পারে, আল্লাহর কাছ থেকে সে তার একটা অংশ পেয়েই গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Ways to Hear Yunzarun",
+          "bn": "ইউনযারূন শব্দের তিন অর্থ"
+        },
+        "p": [
+          {
+            "en": "The last word has been heard in three ways. The first is delay. Al-Baghawi: they are given no time, and it is not put off for them. Ar-Razi calls inzar postponing and cites 2:280, where a debtor in hardship is owed a nazira, a delay, until ease. As-Sa'di gives the reason: the time for respite was this world, it has passed, and no excuse is left for them to offer.",
+            "bn": "শেষ শব্দটির তিনটি অর্থ করা হয়েছে। প্রথম অর্থ সময় দেওয়া। বাগাভী বলেন, তাদের অবকাশ দেওয়া হবে না, আযাব পিছিয়েও দেওয়া হবে না। রাযীর কাছে ইনযার মানে পিছিয়ে দেওয়া। তিনি আনেন ২:২৮০ আয়াত, যেখানে অভাবে পড়া দেনাদারকে সচ্ছলতা আসা পর্যন্ত 'নাযিরা' বা সময় দিতে বলা হয়েছে। সা'দী কারণটা জানান: অবকাশের সময় ছিল এই দুনিয়া, তা পেরিয়ে গেছে, পেশ করার মতো কোনো ওজরও তাদের আর বাকি নেই।"
+          },
+          {
+            "en": "The second is being waited for, so as to offer an excuse. Close to it stands at-Tabari, who explains that they are given no time to plead, and brings Abu al-'Aliya, who likened it to 77:35 and 77:36, the Day without speech or leave to plead; the reflection on 77:36 studies that. The third is sight: they are not looked at with a look of mercy. Az-Zamakhshari sets all three side by side, and several after him do the same. Ibn 'Ashur reports the third as something said, a way of expressing anger and scorn.",
+            "bn": "দ্বিতীয় অর্থ অপেক্ষা করা, যাতে তারা ওজর পেশ করতে পারে। তাবারীর কথা এর কাছাকাছি। তিনি বোঝান, ওজর পেশ করার জন্য তাদের সময় দেওয়া হবে না। তিনি আবুল আলিয়ার কথা আনেন, যিনি এর মিল দেখান ৭৭:৩৫ ও ৭৭:৩৬ আয়াতের সঙ্গে। সেদিন তারা কথা বলবে না, ওজর পেশের অনুমতিও পাবে না। এর আলোচনা আছে ৭৭:৩৬ আয়াতে। তৃতীয় অর্থ দেখা: তাদের দিকে রহমতের দৃষ্টিতে তাকানো হবে না। যামাখশারী তিনটি অর্থই পাশাপাশি রাখেন, তাঁর পরের কয়েকজনও তা-ই করেন। ইবন আশূর তৃতীয়টিকে 'বলা হয়েছে' বলে উল্লেখ করেন, আর জানান যে এভাবে রাগ ও তুচ্ছতা বোঝানো হয়।"
+          },
+          {
+            "en": "They differ over the time as well. Ar-Razi places the refusal in the Hereafter, where there is no respite at all. Ibn 'Ashur, who takes the passage to be about the idolaters, finds it more apparent that they are given no respite from a punishment coming down on them in this world. He compares 44:15 and 44:16, whose great strike he takes to be the day of Badr; the debate over that strike is told at 44:16. Neither the sense nor the time is settled here.",
+            "bn": "সময় নিয়েও মতভেদ আছে। রাযীর মতে এই 'না' আখিরাতের, যেখানে অবকাশ বলে কিছু নেই। ইবন আশূর কথাগুলো মুশরিকদের সম্পর্কে নেন। তাঁর কাছে বেশি স্পষ্ট অর্থ হলো, এই দুনিয়ায় তাদের উপর যে আযাব নামবে, তা থেকে তারা অবকাশ পাবে না। তিনি তুলনা দেন ৪৪:১৫ ও ৪৪:১৬ আয়াতের সঙ্গে, আর সেখানকার বড় পাকড়াও বলতে তিনি বোঝেন বদরের দিন। সে পাকড়াও নিয়ে মতভেদের কথা আছে ৪৪:১৬ আয়াতের আলোচনায়। শব্দের অর্থ বা সময়, কোনোটির ব্যাপারেই এখানে চূড়ান্ত কিছু বলা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Waiting Is Still Allowed",
+          "bn": "যেখানে এখনো সময় মেলে"
+        },
+        "p": [
+          {
+            "en": "It is as if Allah has told us, ar-Razi writes, that the abode of punishment and reward is not ruled like this world. Here people are given time, up to terms Allah has set. There, if they ask for time they are not given it, and if they call for help they are not helped. Then he adds: we seek refuge in Allah from that. Ibn Kathir breaks off at the same place with the same words. Two scholars explaining a verse about others stopped to ask protection for themselves.",
+            "bn": "রাযী লেখেন, আল্লাহ যেন আমাদের জানিয়ে দিলেন, আযাব ও সওয়াবের সেই জগতের নিয়ম দুনিয়ার নিয়মের মতো নয়। এখানে মানুষ সময় পায়, আল্লাহর ঠিক করে দেওয়া মেয়াদ পর্যন্ত। সেখানে সময় চাইলে সময় মিলবে না, সাহায্যের জন্য ডাকলেও সাহায্য আসবে না। তারপর তিনি বলেন, আমরা এ থেকে আল্লাহর কাছে আশ্রয় চাই। ইবন কাসীরও ঠিক এ জায়গায় থেমে একই কথা বলেন। আয়াতটি অন্যদের নিয়ে, অথচ ব্যাখ্যা করতে করতে দুজন আলেমই থেমে নিজেদের জন্য আশ্রয় চেয়ে নিলেন।"
+          },
+          {
+            "en": "Abu as-Su'ud says that the last clause is a nominal sentence so that its denial is lasting, and Ibn 'Ashur agrees that this form points to what is fixed and settled. Yet 2:161 sets a condition, and from it ar-Razi concludes that a disbeliever who repents before death is not in this state. Tantawi, closing his comment on the passage, says that it warned people and opened before them the door of repentance, to be entered with a sincere intention and good deeds.",
+            "bn": "আবুস সুঊদ বলেন, শেষ অংশটি বিশেষ্যবাচক বাক্য, যাতে 'না' কথাটা স্থায়ী হয়। ইবন আশূরও মানেন, এ গড়ন স্থির ও পাকা হওয়া বোঝায়। তবে ২:১৬১ আয়াতে একটি শর্ত আছে। তা থেকে রাযী সিদ্ধান্তে আসেন, মৃত্যুর আগে তওবা করলে কাফিরের এ অবস্থা হয় না। এ অংশের আলোচনা শেষ করতে গিয়ে তানতাবী বলেন, আয়াতগুলো মানুষকে সতর্ক করেছে, আবার তাদের সামনে তওবার দরজাও খুলে দিয়েছে, যেন তারা খাঁটি নিয়ত আর নেক আমল নিয়ে সেখানে ঢোকে।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to the wording of 2:162; what Ibn Kathir and al-Khazin bring at this place concerns the ruling on cursing, which is treated at 2:161. A general narration, not tied to this verse, speaks of time running out. In Sahih al-Bukhari (6419) Abu Hurayra (RA) relates from the Prophet ﷺ about the person whose death is put off until sixty, and for whom excuses are then over. The wording is given in the reflection on 35:37.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই ২:১৬২ আয়াতের কথাগুলোর সঙ্গে কোনো হাদীস জুড়ে দেয়নি। এ জায়গায় ইবন কাসীর ও খাযিন যেসব হাদীস আনেন, সেগুলো লানত করার বিধান নিয়ে, আর তার আলোচনা আছে ২:১৬১ আয়াতে। তবে সময় ফুরিয়ে যাওয়া নিয়ে একটি সাধারণ বর্ণনা আছে, যা এ আয়াতের সঙ্গে যুক্ত নয়। সহীহ বুখারীতে (৬৪১৯) আবু হুরায়রা (রাঃ) নবী ﷺ থেকে বর্ণনা করেন সেই মানুষের কথা, যার মৃত্যু ষাট বছর পর্যন্ত পিছিয়ে দেওয়া হয়েছে, এরপর যার আর ওজর চলে না। হাদীসটির ভাষা আছে ৩৫:৩৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Condition, Never a Name",
+          "bn": "শর্ত আছে, কারও নাম নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: people who died in disbelief, as 2:161 has just said, and what Allah tells of their end. It licenses nothing against any living person or community, neither harm nor contempt nor a curse. It gives no reader the right to say of a named man or woman that he or she is among them. Whoever is alive is still inside the time the verse says has closed for others, and 2:160, with its promise of accepted repentance, is addressed to exactly that time.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তাদেরই কথা বলে, যাদের কথা এর ভাষায় আছে: যারা কুফরের উপর মারা গেছে, যেমন ২:১৬১ আয়াতে এইমাত্র বলা হলো, আর তাদের পরিণতি সম্পর্কে আল্লাহ যা জানিয়েছেন। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না, না ক্ষতি করার, না ঘৃণা করার, না লানত দেওয়ার। নাম ধরে কোনো নারী বা পুরুষ সম্পর্কে 'সে তাদেরই একজন' বলার অধিকারও কাউকে দেয় না। যে বেঁচে আছে, তার হাতে এখনো সেই সময় আছে, যা আয়াতের লোকদের জন্য ফুরিয়ে গেছে। আর ২:১৬০ আয়াতে তওবা কবুলের প্রতিশ্রুতি ঠিক এ সময়টুকুর জন্যই।"
+          },
+          {
+            "en": "Some readers will think here of a parent, a grandparent or a friend whose faith they never knew, or who died outside Islam. The verse names none of them, and this reflection can pass no verdict on them. It states a condition, and what was in a heart at its last moment is known to Allah. Al-Khazin gives the reason of those scholars who would not have a particular person cursed: his state at death is not known, and perhaps he dies as a Muslim. Leaving such a matter with Allah is the honest limit of what we know.",
+            "bn": "এখানে এসে কারও মনে পড়তে পারে বাবা বা মা, দাদা-দাদি বা কোনো বন্ধুর কথা, যাঁর ঈমানের খবর তিনি জানতেন না, কিংবা যিনি ইসলামের বাইরে থেকেই মারা গেছেন। আয়াতটি তাঁদের কারও নাম নেয়নি, এ আলোচনাও তাঁদের সম্পর্কে কোনো রায় দিতে পারে না। আয়াতে আছে একটি শর্ত, আর শেষ মুহূর্তে কার অন্তরে কী ছিল তা আল্লাহ জানেন। যে আলেমরা নির্দিষ্ট কাউকে লানত করতে মানা করেছেন, খাযিন তাঁদের কারণটি জানান: মৃত্যুর সময় তার অবস্থা কী হবে জানা নেই, হয়তো সে মুসলিম হয়েই মারা যাবে। এমন বিষয় আল্লাহর হাতে ছেড়ে দেওয়াই আমাদের জানার সৎ সীমা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ease I Could Pass On",
+          "bn": "যে স্বস্তি আমিও দিতে পারি"
+        },
+        "p": [
+          {
+            "en": "What can a reader do with this verse? In our own words: notice relief where it still exists. The ache that faded by noon, the bill that could wait, the morning that came: each is an easing, and this verse describes a state without any. Thank Allah for one of them by name tonight. Then use the time that comes with it for the thing most in need of repair, a prayer let slip, a right withheld, an apology owed.",
+            "bn": "এ আয়াত পড়ে পাঠক কী করবেন? আমাদের নিজের ভাষায় জবাবটা এই: যেখানে স্বস্তি এখনো আছে, সেখানে তা চোখ মেলে দেখুন। দুপুরের মধ্যে সেরে যাওয়া ব্যথা, কদিন পরে দিলেও চলে এমন বিল, আবার আসা একটা সকাল। প্রতিটিই একটু হালকা হওয়া, আর আয়াতটি এমন এক অবস্থার কথা বলে, যেখানে তার কিছুই নেই। আজ রাতে এর একটার নাম ধরে আল্লাহর শোকর করুন। তারপর হাতে পাওয়া সময়টুকু দিন সেই কাজে, যা শুধরে নেওয়া সবচেয়ে জরুরি: ছুটে যাওয়া নামায, আটকে রাখা কারও হক, না-চাওয়া মাফ।"
+          },
+          {
+            "en": "And pass some of it on. The delay refused here is, on the first reading of yunzarun, the same kind of delay that 2:280 asks a lender to grant, and the reward for granting it is told in the reflection on that verse. Someone may be waiting for more days to pay, for a lighter share of the work, for a kinder look. Giving it costs little now. The next verse, 2:163, names Allah the Most Merciful, the Giver of mercy, so a reader leaves this warning and arrives at once at His mercy.",
+            "bn": "আর সেই স্বস্তির কিছুটা অন্যকেও দিন। ইউনযারূনের প্রথম অর্থ ধরলে এখানে যে সময় নাকচ করা হলো, ২:২৮০ আয়াত পাওনাদারকে সেই রকম সময়ই দিতে বলে। এমন সময় দেওয়ার পুরস্কারের কথা আছে সে আয়াতের আলোচনায়। কেউ হয়তো অপেক্ষা করছে টাকা শোধের আরও কটা দিনের জন্য, কাজের ভার একটু কমার জন্য, কিংবা একটু নরম দৃষ্টির জন্য। এখন তা দিতে খরচ সামান্যই। পরের আয়াত ২:১৬৩ আল্লাহকে ডাকে পরম করুণাময়, অতি দয়ালু নামে। সতর্কবাণী পেরিয়েই পাঠক তাই এসে পৌঁছান তাঁর রহমতের কাছে।"
+          }
+        ]
+      }
+    ]
+  },
   "2:163": {
     "sections": [
       {

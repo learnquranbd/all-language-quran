@@ -81917,6 +81917,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "As most read it, the earth gathers the living and the dead by Allah's gift; be thankful and gentle while you are among the living, pray for those gone ahead, and expect the raising.",
     "lessonBn": "বেশির ভাগের পাঠে, জীবিত ও মৃত দুজনকেই পৃথিবী ধরে রাখে আল্লাহর দানে। যতদিন জীবিতদের দলে আছেন, শোকর করুন, কোমল হোন, আগে চলে যাওয়া মানুষদের জন্য দোয়া করুন, আর আবার ওঠানোর দিনের জন্য তৈরি থাকুন।"
+  },
+  "2:162": {
+    "reflectionEn": "Nine words describe a state where nothing lets up: staying on, no hour made lighter, and one last refusal, which has been heard as no delay, no hearing, or no look of mercy. By contrast they also describe the life I am in. Here pain dips. Fevers break, nights end, and the mere hope of relief makes a hard week bearable. Here time is handed to me again each morning, and I treat it as ordinary. The verse speaks of people who died refusing the truth, and it names nobody, so it gives me no verdict on anyone. What it gives me is a question about today. While things still ease, what am I doing with the room? And who is waiting for me to lighten something?",
+    "reflectionBn": "নয়টি শব্দে এমন এক অবস্থার কথা, যেখানে কিছুই একটুও হালকা হয় না। সেখানে থেকে যেতে হয়, কোনো মুহূর্তে কষ্ট কমে না। শেষে আছে আরেকটা 'না'। কেউ তার অর্থ করেছেন সময় মিলবে না, কেউ করেছেন ওজর শোনা হবে না, কেউ বলেছেন রহমতের দৃষ্টি পড়বে না। উল্টো দিক থেকে দেখলে এ আয়াত আমার এখনকার জীবনের কথাও বলে। এখানে ব্যথা কমে। জ্বর নামে, রাত ফুরায়, আর সেরে ওঠার আশাটুকুতেই কঠিন সপ্তাহ পার হয়ে যায়। প্রতিদিন সকালে নতুন করে সময় পাই, অথচ ব্যাপারটা আমার কাছে মামুলি মনে হয়। আয়াতটি তাদের কথা বলে, যারা সত্য অস্বীকার করেই মারা গেছে। কারও নাম এখানে নেই, তাই কারও ব্যাপারে রায় দেওয়ার সুযোগও আমার নেই। আমার জন্য আছে আজকের দিন নিয়ে একটা প্রশ্ন। কষ্ট যত দিন কমে, এই সুযোগ আমি কোন কাজে লাগাচ্ছি? আর কার বোঝাটা আমি একটু হালকা করে দেব বলে সে অপেক্ষায় আছে?",
+    "pointsEn": [
+      "Which relief of this past month did I enjoy without once thanking Allah for it?",
+      "If today is time I have been given and not time I own, what should I turn back from before it ends?",
+      "When a hardship feels endless, do I remember that being able to hope is itself a kindness from Allah?",
+      "Do I use verses about punishment to pass judgment on others, or to seek refuge in Allah for myself?",
+      "Who owes me money, work or an apology, and could I give them a little more time?"
+    ],
+    "pointsBn": [
+      "গত এক মাসে কোন স্বস্তিটা আমি ভোগ করেছি, অথচ একবারও আল্লাহর শোকর করিনি?",
+      "আজকের দিনটা যদি আমার নিজের সম্পত্তি না হয়ে আমাকে দেওয়া সময় হয়, তবে দিন ফুরানোর আগে কোন জিনিস থেকে আমার ফেরা দরকার?",
+      "কষ্ট যখন শেষহীন মনে হয়, তখন কি মনে রাখি যে আশা করতে পারাটাও আল্লাহর দয়া?",
+      "আযাবের আয়াত পড়ে আমি কি অন্যের বিচার করতে বসি, নাকি নিজের জন্য আল্লাহর কাছে আশ্রয় চাই?",
+      "কার কাছে আমার টাকা, কাজ বা একটা 'মাফ করবেন' পাওনা আছে, আর তাকে কি আরেকটু সময় দিতে পারি?"
+    ],
+    "lessonEn": "Every easing and every extra day is a gift still open to you: use it to turn back to Allah, and lighten the load of someone who is waiting on you.",
+    "lessonBn": "কষ্ট একটু কমা আর বাড়তি প্রতিটি দিন আল্লাহর দান, আর সে দান এখনো আপনার হাতে। তা কাজে লাগিয়ে আল্লাহর দিকে ফিরুন, আর যে আপনার মুখ চেয়ে আছে তার বোঝা একটু হালকা করে দিন।"
   }
 };
 
