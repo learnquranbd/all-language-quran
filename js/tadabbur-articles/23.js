@@ -5451,6 +5451,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:63": {
+    "sections": [
+      {
+        "h": {
+          "en": "Not as They Reckoned",
+          "bn": "তারা যা ভেবেছিল, তা নয়"
+        },
+        "p": [
+          {
+            "en": "The verse opens with bal, but, a word that sets one idea aside to put another in its place. At-Tabari says which idea is set aside. The matter is not as these idolaters reckon, he writes: that the wealth and sons We extend to them are a good We are driving their way, and a sign that We are pleased with them. Rather, their hearts are in a ghamra. So he reads the verse as an answer to the question raised in 23:55 and 23:56, reaching back over the portrait of the believers that stands between.",
+            "bn": "আয়াতের প্রথম শব্দ বাল, অর্থাৎ বরং। একটা ধারণা সরিয়ে তার জায়গায় আরেকটা বসাতে এ শব্দ আসে। কোন ধারণাটা সরানো হচ্ছে, তাবারী তা বলে দেন। তিনি লেখেন, এই মুশরিকরা যা ভাবছে ব্যাপারটা তা নয়। তারা ভাবছে, তাদের যে ধনসম্পদ আর সন্তান আমি দিয়ে যাচ্ছি, তা বুঝি তাদের দিকে পাঠানো কল্যাণ, আমার সন্তুষ্টির লক্ষণ। আসলে তাদের অন্তর গামরার ভেতরে। অর্থাৎ ২৩:৫৫ ও ২৩:৫৬ আয়াতে যে প্রশ্ন উঠেছিল, তাবারীর কাছে এ আয়াত তারই জবাব। মাঝখানে রয়ে গেছে মুমিনদের ছবিটি।"
+          },
+          {
+            "en": "Ibn Kathir hears the tone as rebuke: Allah says this in disapproval of the disbelievers and idolaters of Quraysh. What follows is short, fourteen Arabic words in all, and it makes two statements. The first is about hearts and what covers them. The second is about deeds, and here the commentators begin to part: whose deeds are meant, other than what, and why they are spoken of as still to be done. The sections below take the words in that order and leave the disagreements standing where the books leave them.",
+            "bn": "ইবন কাসীর এখানে তিরস্কারের সুর শোনেন। তাঁর মতে কুরাইশের কাফির ও মুশরিকদের আচরণ অপছন্দ করে আল্লাহ এ কথা বলছেন। আয়াতটি ছোট, আরবিতে মোটে চৌদ্দটি শব্দ। তাতে কথা আছে দুটি। প্রথমটি অন্তর নিয়ে, আর অন্তরকে যা ঢেকে রাখে তা নিয়ে। দ্বিতীয়টি আমল নিয়ে, আর এখান থেকেই তাফসীরকারদের পথ আলাদা হতে থাকে। কাদের আমল? কীসের বাইরের আমল? আর কেনই বা বলা হলো, সেগুলো তারা করবে? নিচের অংশগুলো এই ক্রমেই এগোবে। যেখানে তাঁরা মতভেদ রেখে গেছেন, সেখানে মতভেদই থাকবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deep Water Over the Heart",
+          "bn": "অন্তরের উপর গভীর পানি"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an explains that ghamra is, in the language, deep water in which a person may drown or be overwhelmed, and so the word came to be used for anything that covers and conceals. Al-Qurtubi lists its relatives. Water ghamara a man when it covers him. A river is ghamr when it covers whoever steps in. A man is called ghamr when other people's opinions wash over him. Someone who slips into a crowd enters its ghimar, the mass that hides him. Some say, he adds, that it is called ghamra because it covers the face.",
+            "bn": "মাআরিফুল কুরআন জানায়, অভিধানে গামরা মানে গভীর পানি, যাতে মানুষ ডুবে যেতে পারে, তলিয়ে যেতে পারে। সেখান থেকেই যা কিছু ঢেকে ফেলে, আড়াল করে, তার জন্যও শব্দটা চলে। কুরতুবী এর কাছাকাছি শব্দগুলো এক এক করে দেখান। পানি কাউকে ঢেকে ফেললে আরবরা বলে গামারাহুল মা। যে নদীতে নামলে মানুষ ঢাকা পড়ে যায়, সে নদী গামর। অন্যের মতামত যাকে ভাসিয়ে নেয়, সেই মানুষও গামর। ভিড়ে ঢুকে যে হারিয়ে যায়, সে ঢুকেছে মানুষের গিমারে। কেউ কেউ বলেন, মুখ ঢেকে দেয় বলেই এর নাম গামরা।"
+          },
+          {
+            "en": "Carried into the heart, the picture becomes a diagnosis. At-Tabari defines the ghamra as what flooded their hearts and covered them from understanding the admonitions, lessons and proofs that Allah placed in His Book. Mujahid, in his chains, says simply: blindness to this Qur'an. Al-Baghawi says heedlessness and ignorance, Ibn Kathir heedlessness and misguidance. As-Sa'di puts the heart in the middle of four things at once, ignorance, wrongdoing, heedlessness and turning away, and says nothing of the Qur'an reaches it there. Ma'arif has hearts so submerged that no light can reach them.",
+            "bn": "অন্তরের বেলায় এ ছবির মানে কী? তাবারীর ভাষায়, গামরা হলো তা-ই, যা তাদের অন্তরকে ডুবিয়ে ঢেকে দিয়েছে। ফলে আল্লাহ তাঁর কিতাবে যে উপদেশ, শিক্ষা আর প্রমাণ রেখেছেন, তা তারা বুঝতে পারে না। তাবারীর সনদে মুজাহিদ এক কথায় বলেন, এই কুরআনের ব্যাপারে অন্ধত্ব। বাগাভী বলেন গাফলতি আর অজ্ঞতা। ইবন কাসীর বলেন গাফলতি আর পথভ্রষ্টতা। সা'দী অন্তরকে দেখেন একসঙ্গে চারটি জিনিসের মাঝখানে: অজ্ঞতা, জুলুম, গাফলতি আর মুখ ফিরিয়ে নেওয়া। সেখানে কুরআনের কিছুই পৌঁছায় না। মাআরিফ বলে, অন্তর এমন ডুবে আছে যে কোনো আলো সেখানে যেতে পারে না।"
+          },
+          {
+            "en": "The root appears in four verses of the Qur'an, and two of them are in this passage. In 23:54 the Prophet ﷺ is told to leave them in their ghamra for a time. In 51:11 it is people in a ghamra, heedless. In 6:93 the word is plural and the flood is death itself, closing over the wrongdoers. All four have the small word fi, in, before it. Nobody in these verses is standing on the bank. That may be why the covered heart is slow to notice: from the inside, the water is simply all there is to see.",
+            "bn": "এ ধাতুর শব্দ কুরআনে এসেছে চারটি আয়াতে, তার দুটিই এই অংশে। ২৩:৫৪ আয়াতে নবী ﷺ-কে বলা হয়েছে, কিছুকালের জন্য তাদের গামরার মধ্যে ছেড়ে দিন। ৫১:১১ আয়াতে আছে সেই লোকদের কথা, যারা গামরায় ডুবে উদাসীন। ৬:৯৩ আয়াতে শব্দটি বহুবচন, সেখানে মৃত্যুই সেই ঢল, যা জালিমদের ঢেকে ফেলে। চার জায়গাতেই শব্দটির আগে আছে ছোট্ট ফী, অর্থাৎ ভেতরে। এ আয়াতগুলোর কেউ পাড়ে দাঁড়িয়ে নেই। ঢাকা পড়া অন্তর হয়তো এ কারণেই দেরিতে টের পায়। যে ডুবে আছে, তার চোখের সামনে তো শুধু পানিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Covered From This: Which This?",
+          "bn": "এ থেকে ঢাকা, কিন্তু কী থেকে"
+        },
+        "p": [
+          {
+            "en": "Min hadha, from this. Most of the commentaries read here give one answer: the Qur'an. So say Mujahid and at-Tabari, al-Baghawi, as-Sa'di and al-Muyassar, and Ibn Kathir words it as the Qur'an that Allah sent down to His Messenger ﷺ. As-Sa'di sets 17:45 and 17:46 beside it, where a concealed partition stands between the reciter and those who do not believe in the Hereafter, and coverings lie over their hearts. Both of those verses have their own reflections; here they show that he hears one condition described in different images.",
+            "bn": "মিন হাযা, অর্থাৎ এ থেকে। যে তাফসীরগুলো এখানে পড়া হয়েছে, তার বেশির ভাগই একটা উত্তর দেয়: কুরআন। মুজাহিদ, তাবারী, বাগাভী, সা'দী আর মুয়াসসার এ কথাই বলেন। ইবন কাসীরের ভাষায়, সেই কুরআন যা আল্লাহ তাঁর রাসূল ﷺ-এর উপর নাযিল করেছেন। সা'দী এর পাশে আনেন ১৭:৪৫ ও ১৭:৪৬ আয়াত। সেখানে তিলাওয়াতকারী আর আখিরাতে অবিশ্বাসীদের মাঝে অদৃশ্য পর্দা, আর তাদের অন্তরের উপর আবরণ। ওই দুই আয়াতের আলাদা আলোচনা আছে। এখানে শুধু এটুকু বোঝা যায়, সা'দীর কাছে অবস্থাটা একই, ছবিগুলো আলাদা।"
+          },
+          {
+            "en": "Al-Qurtubi keeps two more answers open. Qatada takes it as bewilderment and blindness towards the works of piety described in the verses before, the fear, the faith and the giving of 23:57 to 23:61. Or, al-Qurtubi goes on, it is the Book that speaks with truth, the record named in 23:62. He does not choose between them. So this may point to what was being recited, to the way of life drawn just above, or to the account being kept. A person could be covered from any one of the three, and each would leave the others harder to see.",
+            "bn": "কুরতুবী আরও দুটি উত্তরের দরজা খোলা রাখেন। কাতাদার মতে, আগের আয়াতগুলোতে যে নেক আমলের বর্ণনা এসেছে, সে ব্যাপারে তারা দিশেহারা আর অন্ধ। মানে ২৩:৫৭ থেকে ২৩:৬১ আয়াতের সেই ভয়, ঈমান আর দান। কুরতুবী এরপর বলেন, কিংবা এটি সত্যভাষী সেই কিতাব, ২৩:৬২ আয়াতে যার কথা আছে। কোনটা ঠিক, তিনি বেছে দেন না। তাই 'এ' বলতে হতে পারে যা তিলাওয়াত হচ্ছিল, হতে পারে একটু আগে আঁকা জীবনের ছবি, আবার হতে পারে আমলের হিসাবের খাতা। এ তিনটির যেকোনোটি থেকে মানুষ ঢাকা পড়তে পারে, আর একটা আড়াল হলে বাকিগুলো দেখাও কঠিন হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Deeds Are These?",
+          "bn": "কাজগুলো কাদের"
+        },
+        "p": [
+          {
+            "en": "Then the second statement: and they have deeds other than that. Most of the commentaries keep the same people in view. At-Tabari says that these disbelievers have deeds Allah is not pleased with, acts of disobedience. Al-Baghawi says the disbelievers have foul deeds, acts of disobedience and sins, decreed for them, and he reports this as the view of most commentators. Ibn Kathir, as-Sa'di, al-Muyassar and Ma'arif read it the same way: the covered hearts and the other deeds belong to one group, and the sentence has not changed its subject.",
+            "bn": "এবার দ্বিতীয় কথা: আর তাদের আছে এ ছাড়া আরও আমল। বেশির ভাগ তাফসীরের চোখে এখানেও সেই একই লোকেরা। তাবারী বলেন, এই কাফিরদের এমন আমল আছে যাতে আল্লাহ সন্তুষ্ট নন, সেগুলো নাফরমানির কাজ। বাগাভী বলেন, কাফিরদের আছে মন্দ আমল, নাফরমানি আর গুনাহ, যা তাদের জন্য নির্ধারিত। তিনি জানান, বেশির ভাগ তাফসীরকারের মত এটাই। ইবন কাসীর, সা'দী, মুয়াসসার আর মাআরিফও একইভাবে পড়েন। যাদের অন্তর ঢাকা, বাকি আমলগুলোও তাদেরই। বাক্যের মাঝখানে লোক বদলায়নি।"
+          },
+          {
+            "en": "Al-Baghawi then records another view, from Qatada: this turns to the Muslims, who have deeds other than the good works they have done, which they are doing. Qatada, as quoted there, does not say what kind of deeds these are. Al-Baghawi calls the first view the more apparent. In at-Tabari, though, the chain through Ma'mar has Qatada saying that Allah mentioned those who tremble in fear of their Lord, and then spoke this verse to the disbelievers. His name therefore stands on both sides in the books, and it is left there.",
+            "bn": "বাগাভী এরপর কাতাদার আরেকটি মত আনেন। সে মতে কথাটা এখানে মুসলিমদের দিকে ঘুরে গেছে। যে নেক আমল তারা করেছে, তার বাইরেও তাদের আমল আছে, যা তারা করে চলেছে। সেগুলো কেমন আমল, ওই উদ্ধৃতিতে কাতাদা তা বলেননি। বাগাভীর কাছে প্রথম মতটাই বেশি স্পষ্ট। অথচ তাবারীর কিতাবে মা'মারের সূত্রে কাতাদার কথা অন্য রকম। সেখানে তিনি বলেন, আল্লাহ আগে তাদের কথা বলেছেন যারা রবের ভয়ে ভীত, তারপর কাফিরদের উদ্দেশে এ আয়াত বলেছেন। কাতাদার নাম তাই কিতাবে দুই দিকেই আছে। এখানেও তা সেভাবেই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Than Which Thing?",
+          "bn": "কীসের বাইরের আমল"
+        },
+        "p": [
+          {
+            "en": "Min duni dhalik, other than that, is a pointing phrase, and the commentaries point in different directions. Ibn Kathir relays from Ibn 'Abbas (RA), through 'Ikrima, that these are evil deeds apart from that, meaning apart from shirk, and he says the like is reported from Mujahid, al-Hasan and others. Al-Muyassar follows this line: alongside their shirk they have evil deeds. Ma'arif does too: in addition to rejecting the Oneness of Allah and denying the true faith, they engage in other sinful deeds. On this reading the wrong belief was never alone.",
+            "bn": "মিন দূনি যালিকা, অর্থাৎ ওটা ছাড়া। এই 'ওটা' কী, তা নিয়ে তাফসীরগুলো ভিন্ন ভিন্ন দিকে আঙুল তোলে। ইবন কাসীর ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) থেকে আনেন, এগুলো মন্দ আমল, আর 'ওটা' মানে শিরক। তিনি বলেন, মুজাহিদ, হাসান ও আরও অনেকের কাছ থেকেও এমন বর্ণনা আছে। মুয়াসসারও এ পথে হাঁটে: শিরকের সঙ্গে সঙ্গে তাদের আরও মন্দ আমল আছে। মাআরিফের কথাও তা-ই। আল্লাহর একত্ব আর সত্য ঈমান অস্বীকারের পাশাপাশি তারা অন্য গুনাহেও জড়িত। এ মতে ভুল বিশ্বাসটা কখনো একা ছিল না।"
+          },
+          {
+            "en": "A second reading measures the deeds against the truth. At-Tabari carries it from Mujahid, who says they are sins, short of that truth, and from Abu l-'Aliya, who says they are deeds other than the truth. A third measures them against the believers. At-Tabari explains the phrase himself as other than the deeds of those who have faith in Allah, who are mindful of Him and fear Him; Qatada, in his chain, points to the works listed from 23:57 onward, and al-Baghawi quotes the opening of that same verse to say what that refers to.",
+            "bn": "দ্বিতীয় মতে আমলগুলো মাপা হচ্ছে সত্যের সঙ্গে। তাবারী এটি আনেন মুজাহিদ থেকে, তিনি বলেন, এগুলো সেই সত্যের বাইরের গুনাহ। আবুল আলিয়া থেকেও আনেন, তাঁর কথায়, সত্য ছাড়া অন্য আমল। তৃতীয় মতে মাপকাঠি হলো মুমিনরা। তাবারী নিজে এভাবেই বোঝান: আল্লাহর উপর যাদের ঈমান আছে, যারা তাঁকে ভয় করে চলে, তাদের আমলের বাইরের আমল। তাঁর সনদে কাতাদা দেখান ২৩:৫৭ থেকে শুরু হওয়া আমলগুলোর দিকে। বাগাভীও 'ওটা' কী, তা বোঝাতে সেই আয়াতেরই শুরুটা উদ্ধৃত করেন।"
+          },
+          {
+            "en": "Al-Qurtubi adds one more possibility, which he says al-Mawardi mentioned: that it is the wronging of creatures together with disbelief in the Creator. Then he remarks that the meanings are close to one another. That last remark is worth keeping. Whether the other deeds stand beside shirk, outside the truth, or far from the way of those who fear their Lord, every reading here that keeps the disbelievers in view has the covered heart showing itself in what is done. Al-Mawardi's possibility says it most sharply, since there the harm lands on other people.",
+            "bn": "কুরতুবী আরও একটি সম্ভাবনার কথা বলেন, যা তাঁর ভাষ্যে মাওয়ার্দী উল্লেখ করেছেন: স্রষ্টাকে অস্বীকার করার সঙ্গে সঙ্গে সৃষ্টির উপর জুলুম। এরপর তিনি বলেন, অর্থগুলো কাছাকাছি। এই শেষ কথাটা মনে রাখার মতো। আমলগুলো শিরকের পাশে থাকুক, সত্যের বাইরে থাকুক, কিংবা রবকে ভয় করা মানুষদের পথ থেকে দূরে থাকুক, যত মতে এখানে কাফিরদের কথা বলা হয়েছে, সবটাতেই ঢাকা অন্তর শেষমেশ কাজে ধরা পড়ে। মাওয়ার্দীর সম্ভাবনায় কথাটা সবচেয়ে ধারালো, কারণ সেখানে আঘাতটা গিয়ে লাগে অন্য মানুষের গায়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deeds Still Waiting Ahead",
+          "bn": "যে কাজ এখনো বাকি"
+        },
+        "p": [
+          {
+            "en": "Hum laha 'amilun, which they are doing. Several early voices hear the future in it. Asked about the verse, al-Hasan said: deeds they have not done, and will do. Mujahid said: deeds they cannot avoid doing. Ibn Kathir reports an explanation in which evil deeds were written for them, to be done before they die, so that the word of punishment comes true upon them. He traces something like it to Muqatil ibn Hayyan, as-Suddi and Ibn Zayd, and calls it apparent, strong and good.",
+            "bn": "হুম লাহা আমিলূন, যা তারা করে চলেছে। প্রথম যুগের কয়েকজন এখানে ভবিষ্যতের কথা শোনেন। আয়াতটি নিয়ে প্রশ্ন করা হলে হাসান বলেন, এমন আমল যা তারা এখনো করেনি, পরে করবে। মুজাহিদ বলেন, এমন আমল যা তাদের না করে উপায় নেই। ইবন কাসীর একটি ব্যাখ্যা আনেন: তাদের জন্য কিছু মন্দ আমল লেখা আছে, মৃত্যুর আগে তারা তা করবেই, যাতে শাস্তির কথা তাদের উপর সত্য হয়। মুকাতিল ইবন হাইয়ান, সুদ্দী আর ইবন যায়দ থেকেও তিনি কাছাকাছি কথা পান। তাঁর বিচারে ব্যাখ্যাটি স্পষ্ট, মজবুত ও সুন্দর।"
+          },
+          {
+            "en": "As-Sa'di turns this into an answer to a question the deniers might raise. Let them not find it strange that punishment has not fallen on them, he says. Allah is giving them respite to do the deeds that remain out of what was written for them; once they have done them in full, they pass in the worst of states to His anger and His punishment. Al-Muyassar also speaks of respite. Here the verse comes back to where at-Tabari began it: time and plenty were being read as approval, and they were nothing of the kind.",
+            "bn": "সা'দী এটাকে বানান একটা প্রশ্নের জবাব, যে প্রশ্ন অস্বীকারকারীদের মনে আসতে পারে। তিনি বলেন, তাদের উপর শাস্তি নামছে না দেখে তারা যেন অবাক না হয়। তাদের জন্য যা লেখা আছে, তার যেটুকু বাকি, সেটুকু করার অবকাশ আল্লাহ তাদের দিচ্ছেন। সব পুরোপুরি করা হয়ে গেলে তারা সবচেয়ে খারাপ অবস্থায় গিয়ে পড়বে আল্লাহর গজব আর শাস্তিতে। মুয়াসসারও এই অবকাশের কথা বলে। তাবারী যেখান থেকে শুরু করেছিলেন, আয়াত এখানে সেখানেই ফিরে আসে। হাতে পাওয়া সময় আর প্রাচুর্যকে তারা সন্তুষ্টি ভেবেছিল, অথচ ব্যাপারটা মোটেই তা ছিল না।"
+          },
+          {
+            "en": "Ibn Kathir recalls here a hadith of Ibn Mas'ud (RA). Al-Bukhari records it (3208), and the reflection on 13:8 gives its opening. In gist, a person may live by one kind of deeds until a cubit remains between him and Paradise or the Fire, and then what is written overtakes him and his deeds change; al-Bukhari's text has this in both directions. In another general report (4946, worded at 92:7), people asked whether to rely on what is written, and the Prophet ﷺ told them to keep working. How decree and choice meet, these entries do not explain. The verse before, 23:62, has already said that none will be wronged.",
+            "bn": "ইবন কাসীর এখানে ইবন মাসউদ (রাঃ)-এর একটি হাদীস মনে করিয়ে দেন। বুখারীতে তা আছে (৩২০৮), আর ১৩:৮ আয়াতের আলোচনায় এর শুরুর অংশ দেওয়া হয়েছে। সারকথা এই: মানুষ এক ধরনের আমল করতে করতে জান্নাত বা জাহান্নামের এক হাত দূরত্বে পৌঁছে যায়, তারপর যা লেখা আছে তা-ই এগিয়ে আসে, আর তার আমল বদলে যায়। বুখারীর ভাষ্যে এটা দুই দিকেই ঘটতে পারে। আরেকটি সাধারণ বর্ণনায় (৪৯৪৬, ভাষ্য ৯২:৭ আয়াতের আলোচনায়) লোকেরা জানতে চান, লেখা যা আছে তার উপরই কি ভরসা করে থাকব? নবী ﷺ তাঁদের আমল করে যেতে বলেন। তাকদীর আর মানুষের ইচ্ছা কীভাবে মেলে, এ তাফসীরগুলো এখানে তা খুলে বলেনি। তবে আগের আয়াত, ২৩:৬২, জানিয়েই দিয়েছে, কারও উপর জুলুম হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Hearts in One Passage",
+          "bn": "এক অংশে দুই রকম অন্তর"
+        },
+        "p": [
+          {
+            "en": "Read the verse against its neighbours and the wording seems to answer itself. The comparison of words is this reflection's own. In 23:60 it is qulubuhum wajila, their hearts are fearful; here it is qulubuhum fi ghamra, their hearts are in a flood. In 23:61 the believers are laha sabiqun, foremost in good deeds; here, as most read it, the others are laha 'amilun, at work on deeds of their own. Qatada, in at-Tabari's chain, pairs the two groups, not the words: Allah mentioned the ones who give while their hearts tremble, and then spoke this verse to the disbelievers.",
+            "bn": "আশপাশের আয়াতের সঙ্গে মিলিয়ে পড়লে শব্দগুলো যেন একে অন্যের জবাব দেয়। শব্দের এই তুলনাটুকু এ আলোচনার নিজের। ২৩:৬০ আয়াতে আছে কুলূবুহুম ওয়াজিলা, তাদের অন্তর ভীত। এখানে কুলূবুহুম ফী গামরা, তাদের অন্তর ডুবে আছে গভীর পানিতে। ২৩:৬১ আয়াতে মুমিনরা লাহা সাবিকূন, নেক কাজে সবার আগে। এখানে, বেশির ভাগের পাঠে, অন্যরা লাহা আমিলূন, ব্যস্ত নিজেদের অন্য কাজে। তাবারীর সনদে কাতাদা পাশাপাশি রাখেন দুই দল মানুষকে, শব্দকে নয়। আল্লাহ আগে বলেছেন তাদের কথা, যারা দান করে আর অন্তর কাঁপে। তারপর কাফিরদের উদ্দেশে এ আয়াত বলেছেন।"
+          },
+          {
+            "en": "As-Sa'di gives the order in which it unfolds: since their hearts were in a flood that kept the Qur'an out, they acted in keeping with that state. The heart comes first and the hands follow. The believers' portrait runs the same way, from awe and faith in 23:57 and 23:58 to giving in 23:60 and hastening in 23:61. So neither heart is idle. Both are followed by deeds, and the difference lies in what was allowed to reach the heart before the hands began to move.",
+            "bn": "ব্যাপারটা কোন ক্রমে ঘটে, সা'দী তা বলে দেন। তাদের অন্তর এমন গামরায় ছিল যে কুরআন সেখানে ঢুকতে পারেনি, তাই তাদের আমলও হয়েছে সেই অবস্থার মতোই। আগে অন্তর, পেছনে হাত। মুমিনদের ছবিটাও এ পথেই এগোয়। ২৩:৫৭ ও ২৩:৫৮ আয়াতে ভয় আর ঈমান, তারপর ২৩:৬০ আয়াতে দান, ২৩:৬১ আয়াতে নেকির দিকে ছোটা। কোনো অন্তরই তাহলে বসে নেই। দুটোর পেছনেই আমল আসে। তফাত শুধু এখানে: হাত নড়ার আগে অন্তরে কী পৌঁছাতে পেরেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Coming Up for Air",
+          "bn": "ডুব থেকে মাথা তোলা"
+        },
+        "p": [
+          {
+            "en": "The verse describes people who turned away from the Qur'an as it was being recited, and Ibn Kathir names them as the disbelievers and idolaters of Quraysh. It describes what the text describes, and it licenses nothing against any living person or community. Nobody can see whether another heart is covered, or know which deeds still lie ahead of a neighbour. Even the believer, in 23:60, gives with a heart that fears its return to its Lord. To read this verse while thinking of somebody else may be another way of staying under.",
+            "bn": "এ আয়াত তাদের কথা বলছে, যারা কুরআন তিলাওয়াত হতে শুনেও মুখ ফিরিয়ে নিয়েছিল। ইবন কাসীর তাদের পরিচয় দেন কুরাইশের কাফির ও মুশরিক বলে। আয়াত যাদের বর্ণনা দিচ্ছে, কথাটা তাদেরই নিয়ে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটা কোনো কিছুর অনুমতি দেয় না। কারও অন্তর ঢাকা কি না, তা বাইরে থেকে দেখা যায় না। প্রতিবেশীর সামনে কোন আমল অপেক্ষা করছে, তা-ও কেউ জানে না। ২৩:৬০ আয়াতের মুমিনও তো রবের কাছে ফেরার ভয় বুকে নিয়েই দান করে। অন্য কারও কথা ভেবে এ আয়াত পড়াটাও হয়তো ডুবে থাকারই আরেক ধরন।"
+          },
+          {
+            "en": "So the questions come home. Al-Qurtubi's man over whom other people's opinions wash is easy to recognise, and so is the crowd that hides whoever slips into it. Which voices cover me when a verse is being read? Which of my deeds run on habit, unexamined? And do I take a delay in punishment for forgiveness? The next verse begins with until, and has its own reflection. Before that until there is still time, and 39:53 tells those who have wronged themselves not to despair of the mercy of Allah.",
+            "bn": "প্রশ্নগুলো তাই নিজের ঘরেই ফেরে। কুরতুবী যে মানুষটির কথা বলেছেন, অন্যের মতামত যাকে ভাসিয়ে নেয়, তাকে চিনতে কষ্ট হয় না। যে ভিড়ে ঢুকলে মানুষ হারিয়ে যায়, সেটাও চেনা। আয়াত পড়া হলে কোন কোন কণ্ঠ আমাকে ঢেকে রাখে? আমার কোন কাজগুলো স্রেফ অভ্যাসে চলছে, কখনো যাচাই করিনি? যে ভুলের শাস্তি এখনো পাইনি, তাকে কি মাফ হয়ে গেছে বলে ধরে নিই? পরের আয়াত শুরু হয়েছে 'অবশেষে' দিয়ে, তার আলাদা আলোচনা আছে। সেই 'অবশেষে' আসার আগে এখনো সময় আছে। যারা নিজেদের উপর জুলুম করেছে, ৩৯:৫৩ আয়াত তাদের বলে, আল্লাহর রহমত থেকে নিরাশ হয়ো না।"
+          }
+        ]
+      }
+    ]
+  },
   "23:64": {
     "sections": [
       {

@@ -79221,6 +79221,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take Allah as your protector while things still stand. His authority does not begin when all else fails; it only becomes plain then. The best return and the best end are with Him.",
     "lessonBn": "সবকিছু ঠিক থাকতেই আল্লাহকে অভিভাবক বানিয়ে নিন। অন্য সব ভরসা ভেঙে পড়লে তাঁর কর্তৃত্ব শুরু হয় না, তখন কেবল তা স্পষ্ট হয়ে ওঠে। সবচেয়ে ভালো প্রতিদান আর সবচেয়ে ভালো পরিণাম তাঁরই কাছে।"
+  },
+  "23:63": {
+    "reflectionEn": "Some water only wets the feet. This verse speaks of water that closes over the head. The deniers' hearts, it says, are inside a flood, covered from the very thing that was meant to reach them, and there are deeds, other than that, which go on being done. Only three verses earlier the same passage showed hearts that tremble even while they give. One heart is afraid and runs towards good; the other is covered and does not notice. The verse describes people who turned from the Qur'an, and it names nobody alive today. So I bring it to my own chest and no one else's. What lies so deep around me that a verse cannot get in? And what are my hands still busy with while I am under?",
+    "reflectionBn": "কোনো কোনো পানিতে শুধু পা ভেজে। এ আয়াত বলছে সেই পানির কথা, যা মাথার উপর দিয়ে বয়ে যায়। অস্বীকারকারীদের অন্তর যেন গভীর পানিতে ডুবে আছে। যে জিনিস তাদের কাছে পৌঁছানোর কথা ছিল, ঠিক তা থেকেই অন্তর ঢাকা পড়ে গেছে। আর এর বাইরেও কিছু কাজ আছে, যা চলতেই থাকে। মাত্র তিন আয়াত আগে আমরা এমন অন্তর দেখেছি, যা দান করার সময়ও কাঁপে। এক অন্তর ভয় পায়, তাই নেকির দিকে ছোটে। আরেক অন্তর ঢাকা পড়ে আছে, টেরও পায় না। আয়াতটি তাদের কথা বলছে, যারা কুরআন থেকে মুখ ফিরিয়েছিল। আজকের কোনো মানুষের নাম এতে নেই। তাই কথাটা আমি শুধু নিজের বুকের কাছেই আনি। আমার চারপাশে এমন কী জমেছে, যা ভেদ করে একটা আয়াতও ঢুকতে পারে না? আর সেই ডুবে থাকা অবস্থায় আমার হাত দুটো কী নিয়ে ব্যস্ত?",
+    "pointsEn": [
+      "When did a verse last reach my heart, and what has been lying on top of it since then?",
+      "Which opinions around me have grown so loud that I no longer notice whose voice I am following?",
+      "What do my hands keep doing out of habit, long after my heart stopped asking whether it is right?",
+      "Have I ever taken a delay, a fault with no consequence yet, as a sign that all is well?",
+      "Do I use verses about covered hearts to judge other people's hearts, or to look into mine?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কোনো আয়াত আমার অন্তর পর্যন্ত পৌঁছেছিল? তারপর থেকে সেই অন্তরের উপর কী কী জমেছে?",
+      "চারপাশের কোন কোন মতামত এত জোরালো হয়ে উঠেছে যে, কার কথায় চলছি সেটাই আর খেয়াল থাকে না?",
+      "কোন কাজ আমি স্রেফ অভ্যাসে করে যাচ্ছি, অথচ কাজটা ঠিক কি না, অন্তর সে প্রশ্ন করা কবেই ছেড়ে দিয়েছে?",
+      "ভুল করেছি, কিন্তু এখনো কিছু হয়নি। এই দেরিকে আমি কি কখনো সব ঠিক থাকার লক্ষণ ভেবেছি?",
+      "ঢাকা পড়া অন্তরের আয়াতগুলো দিয়ে আমি কি অন্যের অন্তর মাপি, নাকি নিজের ভেতরটা দেখি?"
+    ],
+    "lessonEn": "A covered heart does not leave the hands idle. Let the Qur'an reach you today, before habit decides your next deed, and never take a delay as approval.",
+    "lessonBn": "অন্তর ঢাকা পড়লেও হাত থেমে থাকে না। অভ্যাস আপনার পরের কাজটা ঠিক করে দেওয়ার আগেই, আজই কুরআনকে অন্তরে পৌঁছাতে দিন। আর শাস্তি আসতে দেরি হচ্ছে বলে ভাববেন না, আল্লাহ সন্তুষ্ট।"
   }
 };
 
