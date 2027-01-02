@@ -7299,6 +7299,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:77": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Orders, Two Assurances",
+          "bn": "দুই আদেশ, দুই আশ্বাস"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad awhayna ila Musa: and We revealed to Musa (AS). What was revealed fills the rest of the verse. First come two orders: travel by night with My servants, and strike for them a dry path in the sea. Then come two assurances, that there is no overtaking to fear and nothing to dread. In its eighteen Arabic words neither Pharaoh nor the staff is named. The verses just before spoke of the Garden and of whoever purifies himself (20:76). Now the story returns to Egypt, and to a people about to leave it.",
+            "bn": "ওয়ালাকাদ আওহাইনা ইলা মূসা: আর আমি মূসা (আঃ)-এর কাছে ওহী পাঠালাম। কী সেই ওহী, আয়াতের বাকিটা জুড়ে তারই কথা। প্রথমে দুটি আদেশ: আমার বান্দাদের নিয়ে রাতে বেরিয়ে পড়ো, আর তাদের জন্য সমুদ্রে একটা শুকনো পথ করে নাও। তারপর দুটি আশ্বাস: ধরা পড়ার ভয় নেই, অন্য কোনো শঙ্কাও নেই। আরবি আঠারোটি শব্দের কোথাও ফেরাউনের নাম নেই, লাঠির কথাও নেই। ঠিক আগের আয়াতগুলোতে ছিল জান্নাতের কথা, আর যে নিজেকে পরিশুদ্ধ করে তার কথা (২০:৭৬)। এবার কাহিনি ফিরে আসে মিসরে, এমন এক জাতির কাছে যারা দেশটা ছাড়তে চলেছে।"
+          },
+          {
+            "en": "The commentators supply what lies behind the order. At-Tabari says it came when Allah had followed proof with proof against Pharaoh, and Pharaoh refused to answer his Lord's command and went on in his tyranny. Ibn Kathir says it came when he refused to send the Children of Israel away with Musa (AS). As-Sa'di describes a people who could not show their faith in the open. Allah willed, he writes, to save them from their enemy and give them a place in the land, so that they could worship Him openly.",
+            "bn": "আদেশটির পেছনে কী ছিল, তাফসীরকাররা তা জানান। তাবারী বলেন, আল্লাহ ফেরাউনের সামনে একের পর এক প্রমাণ তুলে ধরেছিলেন, কিন্তু সে রবের আদেশে সাড়া দিতে অস্বীকার করে আর সীমালঙ্ঘনেই লেগে থাকে। তখনই এই ওহী। ইবন কাসীর বলেন, বনী ইসরাঈলকে মূসা (আঃ)-এর সঙ্গে যেতে দিতে সে রাজি হয়নি, তখন এ আদেশ আসে। সা'দী এমন এক জাতির ছবি আঁকেন, যারা নিজেদের ঈমান প্রকাশ করতে পারত না। তিনি লেখেন, আল্লাহ চাইলেন শত্রুর হাত থেকে তাদের বাঁচাতে আর জমিনে তাদের জায়গা করে দিতে, যাতে তারা প্রকাশ্যে তাঁর ইবাদত করতে পারে।"
+          },
+          {
+            "en": "Why by night? This verse gives no reason. At 44:23, where the same order returns, al-Qurtubi says that travel by night mostly comes from fear. If the fear is of an enemy, the traveller takes the night as a lowered curtain, for it is one of the coverings of Allah. It may also be fear of hardship for bodies and animals. He does not say which applied here, though our verse goes on to speak of being overtaken. The reflection on 26:52 gathers what is said about the hour and about the words My servants.",
+            "bn": "রাতে কেন? এ আয়াতে কারণ বলা নেই। একই আদেশ আবার এসেছে ৪৪:২৩ আয়াতে। সেখানে কুরতুবী বলেন, রাতের সফর বেশির ভাগ সময় হয় ভয়ের কারণে। ভয় যদি শত্রুর হয়, মুসাফির রাতকে নেয় ঝুলিয়ে দেওয়া পর্দার মতো, কারণ রাত আল্লাহর দেওয়া আড়ালগুলোর একটি। ভয়টা শরীর ও বাহনের কষ্টেরও হতে পারে। এখানে কোনটি ছিল, তিনি তা বলেননি। তবে আমাদের আয়াত একটু পরেই ধরা পড়ার কথা তোলে। রাতের কোন সময়ে তারা বেরিয়েছিল আর 'আমার বান্দা' কথাটির মানে কী, তা ২৬:৫২ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Striking a Path, Not Water",
+          "bn": "পানিতে নয়, পথে আঘাত"
+        },
+        "p": [
+          {
+            "en": "Fa-drib lahum tariqan: then strike for them a path. In 26:63 the thing to be struck is the sea, and the staff is named. Here the object of the verb is the path itself. At-Tabari explains the word as ittakhidh, make for them a dry path in the sea, and al-Muyassar uses the same verb. Al-Baghawi joins the two: make a path for them in the sea by striking with the staff. Tanwir al-Miqbas, the commentary carried in the name of Ibn 'Abbas (RA), has: show them a dry path.",
+            "bn": "ফাদরিব লাহুম তারীকান। শব্দ ধরে বললে, তাদের জন্য একটা পথ আঘাত করো। ২৬:৬৩ আয়াতে আঘাত করতে বলা হয়েছে সমুদ্রে, আর সেখানে লাঠির নামও আছে। এখানে ক্রিয়াটির লক্ষ্য খোদ পথ। তাবারী শব্দটির অর্থ করেন ইত্তাখিয, অর্থাৎ সমুদ্রে তাদের জন্য একটা শুকনো পথ বানিয়ে নাও। মুয়াসসারও একই ক্রিয়া ব্যবহার করে। বাগাভী দুটি কথাকে এক করেন: লাঠির আঘাতে সমুদ্রে তাদের জন্য পথ বানাও। আর ইবন আব্বাস (রাঃ)-এর নামে প্রচলিত তাফসীর তানবীরুল মিকবাস বলে, তাদের একটা শুকনো পথ দেখিয়ে দাও।"
+          },
+          {
+            "en": "So the order names its result and leaves out its means. From this verse alone we know that there must be a road, dry, and for them, lahum, but not how a road comes to be in a sea. That is told in 26:63, and the reflection there carries al-Qurtubi's point that a staff on its own splits no water. What belongs to our verse is this wording: Musa (AS) is told to make a thing that only Allah could bring about. That remark is ours.",
+            "bn": "অর্থাৎ আদেশে ফলটা বলা আছে, উপায়টা নেই। শুধু এই আয়াত থেকে জানা যায়, একটা রাস্তা চাই, সেটা শুকনো হওয়া চাই, আর তা লাহুম, মানে তাদের জন্য। কিন্তু সমুদ্রের ভেতর রাস্তা হয় কী করে, তা জানা যায় না। সে কথা আছে ২৬:৬৩ আয়াতে। লাঠি নিজের জোরে পানি ভাগ করতে পারে না, কুরতুবীর এই কথাও সেখানকার আলোচনায় এসেছে। আমাদের আয়াতের নিজস্ব জিনিস তার বলার ধরন: মূসা (আঃ)-কে এমন কিছু বানাতে বলা হলো, যা ঘটানোর ক্ষমতা কেবল আল্লাহর। শেষ কথাটুকু আমাদের নিজেদের পর্যবেক্ষণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Sentence, Two Moments",
+          "bn": "এক বাক্যে দুই মুহূর্ত"
+        },
+        "p": [
+          {
+            "en": "When was the second order given? Heard alone, the verse could be a single message, received before anyone had left home. Ibn Kathir tells it in two stages. Musa (AS) was first ordered to take the people out by night. Later, with the sea ahead and Pharaoh behind, Allah revealed to him to strike them a dry path. As-Sa'di also places the command to strike the sea at the shore, after the people's cry and the answer Musa (AS) gave it.",
+            "bn": "দ্বিতীয় আদেশটি কখন এল? আয়াতটি আলাদা করে শুনলে মনে হতে পারে, পুরোটা একই বার্তা, কেউ ঘর ছাড়ার আগেই এসে গেছে। ইবন কাসীর ঘটনাটা বলেন দুই ধাপে। প্রথমে মূসা (আঃ)-কে আদেশ করা হলো লোকদের নিয়ে রাতে বেরিয়ে যেতে। পরে, যখন সামনে সমুদ্র আর পেছনে ফেরাউন, তখন আল্লাহ তাঁর কাছে ওহী পাঠালেন তাদের জন্য শুকনো পথ করে নিতে। সা'দীও সমুদ্রে আঘাত করার আদেশকে রাখেন কিনারে, লোকদের আর্তনাদ আর মূসা (আঃ)-এর জবাবের পরে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an arranges it differently. When Musa (AS) was commanded to take his people out, it says, there were two dangers, the pursuit and the water, and Allah removed both fears from his mind and told him how the way would open. A report from Ibn Jurayj, in at-Tabari and al-Qurtubi, ties the words about fear to the shore: they came down when the companions of Musa (AS) said that Pharaoh had caught up with them and the sea had come over them. The reflection on 26:61 studies that cry. The verse itself gives no hour, and we leave the question open.",
+            "bn": "মাআরিফুল কুরআন সাজায় অন্যভাবে। সেখানে আছে, মূসা (আঃ)-কে যখন লোকদের নিয়ে বেরোতে বলা হলো, তখন বিপদ ছিল দুটি, ধাওয়া আর পানি। আল্লাহ তাঁর মন থেকে দুটি ভয়ই দূর করলেন আর জানিয়ে দিলেন পথ কীভাবে খুলবে। ওদিকে তাবারী ও কুরতুবীতে ইবন জুরাইজের একটি বর্ণনা ভয়ের কথাগুলোকে জুড়ে দেয় সমুদ্রের কিনারের সঙ্গে। মূসা (আঃ)-এর সঙ্গীরা বলেছিল, ফেরাউন আমাদের ধরে ফেলেছে, আর সমুদ্র আমাদের উপর এসে পড়েছে। তখনই কথাগুলো নাযিল হয়। সেই আর্তনাদ নিয়ে আলোচনা আছে ২৬:৬১ আয়াতে। আয়াত নিজে কোনো সময় বলে না, তাই প্রশ্নটা আমরা খোলাই রাখছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Mud Nor Water",
+          "bn": "কাদা নেই, পানিও নেই"
+        },
+        "p": [
+          {
+            "en": "Yabasan: dry. Mujahid, in at-Tabari, explains it with the ordinary word, yabis. At-Tabari records two forms, yabas and yabs, each with its own plural. Al-Qurtubi and al-Baghawi say what the dryness shuts out: there is no mud in it and no water. That, we would add, is more than a parted sea. Ground that has just lost its water is normally soft, and as-Sa'di notes that women and children were among them.",
+            "bn": "ইয়াবাসান: শুকনো। তাবারীর বর্ণনায় মুজাহিদ এর অর্থ করেন চেনা শব্দ দিয়ে, ইয়াবিস। তাবারী শব্দটির দুটি রূপ জানান, ইয়াবাস আর ইয়াবস, দুটির বহুবচনও আলাদা। এই শুকনো হওয়ায় কী কী বাদ পড়ে, তা বলেন কুরতুবী ও বাগাভী: সেখানে কাদা নেই, পানিও নেই। আমরা যোগ করব, সমুদ্র ভাগ হওয়ার চেয়ে এ আরও বেশি কিছু। সদ্য পানি সরে যাওয়া মাটি সাধারণত নরম থাকে। আর সা'দী জানান, তাদের সঙ্গে নারী ও শিশুরাও ছিল।"
+          },
+          {
+            "en": "How did it dry? Al-Baghawi and al-Jalalayn say here that Allah dried it for them. Ibn Kathir adds a means: Allah sent the wind over the floor of the sea until it was dry like the face of the land. Maududi insists that it was a miracle, not a windstorm or a tide, since water raised that way does not stand like two high walls. As we read them, the two need not collide. In Ibn Kathir's telling the sea has already split by Allah's leave when He sends the wind to dry its bed.",
+            "bn": "শুকাল কী করে? বাগাভী ও জালালাইন এখানে জানায়, আল্লাহ তাদের জন্য তা শুকিয়ে দিলেন। ইবন কাসীর একটা উপায়ের কথাও যোগ করেন: আল্লাহ সমুদ্রের তলায় বাতাস পাঠালেন, শেষে তা ডাঙার মাটির মতো শুকিয়ে গেল। মওদূদী জোর দিয়ে বলেন, ঘটনাটি মুজিযা, ঝড় বা জোয়ার-ভাটার ফল নয়। কারণ ওভাবে পানি উঠলে তা দুটি উঁচু দেয়ালের মতো দাঁড়িয়ে থাকে না। আমরা যেভাবে পড়ি, তাতে দুটি কথার মধ্যে বিরোধ থাকা জরুরি নয়। ইবন কাসীরের বর্ণনায় আল্লাহর হুকুমে সমুদ্র আগেই ভাগ হয়েছে, তারপর তলাটা শুকাতে তিনি বাতাস পাঠিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Behind Them, Ahead of Them",
+          "bn": "পেছনের ভয়, সামনের ভয়"
+        },
+        "p": [
+          {
+            "en": "La takhafu darakan wa-la takhsha. Al-Qurtubi explains darak as lahaq, being caught up with, here by Pharaoh and his troops. The second verb, takhsha, has no object: the verse says there is no dread and does not say of what. The commentators supply the sea. Qatada, in at-Tabari, sets the two fears out by direction: you will not fear that Pharaoh reaches you from behind, and you will not dread drowning in front of you. Ibn 'Abbas (RA), in the same source, names the same two: being caught by Pharaoh's people, and drowning in the sea.",
+            "bn": "লা তাখাফু দারাকান ওয়ালা তাখশা। কুরতুবী দারাক শব্দের অর্থ করেন লাহাক, মানে পেছন থেকে এসে ধরে ফেলা। এখানে ধরবে ফেরাউন ও তার সৈন্যরা। দ্বিতীয় ক্রিয়া তাখশা-র পরে কোনো কর্ম নেই। শঙ্কা নেই, এটুকুই আয়াত বলে, কিসের শঙ্কা তা বলে না। তাফসীরকাররা সেখানে বসান সমুদ্র। তাবারীর বর্ণনায় কাতাদা দুটি ভয়কে ভাগ করেন দিক ধরে: পেছন থেকে ফেরাউন তোমাকে ধরে ফেলবে এ ভয় তোমার থাকবে না, সামনে ডুবে যাওয়ার শঙ্কাও না। একই উৎসে ইবন আব্বাস (রাঃ)-ও এই দুটি ভয়ের কথাই বলেন: ফেরাউনের লোকদের হাতে ধরা পড়া, আর সমুদ্রে ডুবে যাওয়া।"
+          },
+          {
+            "en": "What exactly would the sea do? Drown them, say al-Muyassar and Ibn Kathir. At-Tabari adds another danger beside it, wahal, mire. He reports mire from Ibn Jurayj, and again from Hushaym, through an associate he does not name. To our eye the gloss fits the word that came just before. People with an army behind them could be lost without a drop of water touching them, if the ground held their feet. A road with no mud in it answers that fear as well.",
+            "bn": "সমুদ্র ঠিক কী করতে পারত? মুয়াসসার ও ইবন কাসীরের উত্তর, ডুবিয়ে দিত। তাবারী এর পাশে আরেকটা বিপদ রাখেন, ওয়াহাল, মানে প্যাচপ্যাচে কাদা। কাদার কথা তিনি আনেন ইবন জুরাইজ থেকে। আবার আনেন হুশাইম থেকে, যিনি কথাটা বলেন নিজের সঙ্গীদের কারও বরাতে, নাম না বলে। আমাদের চোখে, একটু আগের শব্দটির সঙ্গে ব্যাখ্যাটি ভালো মেলে। পেছনে সেনাবাহিনী। মাটি পা আটকে ধরলে এক ফোঁটা পানি গায়ে না লাগলেও তারা শেষ হয়ে যেতে পারত। যে পথে কাদা নেই, সে পথ এই ভয়েরও জবাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "La Takhafu and La Takhaf",
+          "bn": "লা তাখাফু আর লা তাখাফ"
+        },
+        "p": [
+          {
+            "en": "The first of the two verbs is recited in two ways. Hamza recites la takhaf, with its ending cut short, and the other reciters la takhafu. Al-Baghawi explains the difference simply: Hamza's form is a prohibition, do not fear, and the other is a statement, you will not fear. At-Tabari and al-Qurtubi take Hamza's form another way, as the result of the order before it. Al-Qurtubi spells it out: if you strike a path for them in the sea, you will not fear. So the shorter form has itself been explained in two ways, as a prohibition and as a result.",
+            "bn": "দুই ক্রিয়ার প্রথমটি পড়া হয় দুইভাবে। হামযা পড়েন লা তাখাফ, শেষটা ছোট করে। অন্য কারীরা পড়েন লা তাখাফু। বাগাভী পার্থক্যটা বোঝান সহজ করে: হামযার পাঠে এটি নিষেধ, ভয় কোরো না। অন্যদের পাঠে এটি খবর, তুমি ভয় পাবে না। তাবারী ও কুরতুবী হামযার পাঠকে নেন অন্যভাবে, আগের আদেশের ফল হিসেবে। কুরতুবী কথাটা খুলে বলেন: তুমি যদি তাদের জন্য সমুদ্রে পথ করে নাও, তাহলে তোমার ভয় থাকবে না। কাজেই ছোট রূপটিরও ব্যাখ্যা এসেছে দুই রকম, একটিতে তা নিষেধ, অন্যটিতে আগের কাজের ফল।"
+          },
+          {
+            "en": "The second verb keeps its full ending for everyone, as al-Qurtubi's discussion notes, and that raises a question about Hamza's reading: why is one verb shortened and its partner not? At-Tabari answers that wa-la takhsha begins afresh, just as 3:111 begins afresh with thumma la yunsarun, then they will not be helped. Al-Farra', in al-Qurtubi, held that takhsha could count as shortened too, and lines of old poetry were brought to support this. An-Nahhas objected strongly that the Book of Allah should not be explained by what is irregular in poetry. At-Tabari, though, thought it possible.",
+            "bn": "দ্বিতীয় ক্রিয়াটির শেষ সবার পাঠেই পুরো থাকে, কুরতুবীর আলোচনায় তা আছে। তাতে হামযার পাঠ নিয়ে একটা প্রশ্ন ওঠে: একটি ক্রিয়া ছোট হলো, তার জোড়াটি হলো না কেন? তাবারীর উত্তর, ওয়ালা তাখশা থেকে নতুন বাক্য শুরু। যেমন ৩:১১১ আয়াতে সুম্মা লা ইউনসারূন, তারপর তারা সাহায্য পাবে না, নতুন করে শুরু হয়। কুরতুবীর বর্ণনায় ফাররার মত ছিল, তাখশাকেও ছোট করা ক্রিয়া ধরা যায়। এর পক্ষে পুরোনো কবিতার কিছু চরণও আনা হয়েছে। নাহহাস কড়া আপত্তি করেন: কবিতার ব্যতিক্রম দিয়ে আল্লাহর কিতাবের ব্যাখ্যা চলে না। তাবারী অবশ্য এমন ছোট করাকে সম্ভব মনে করতেন।"
+          },
+          {
+            "en": "Preferences are stated too. At-Tabari likes la takhafu better, as the more eloquent of two usages, and calls the other permissible. Al-Qurtubi's discussion finds la takhafu clearer, because the full takhsha comes after it. These are judgements about language. Both forms are recited as Qur'an, and this reflection sets neither of them above the other.",
+            "bn": "কার কোনটি পছন্দ, সে কথাও আছে। তাবারীর কাছে লা তাখাফু বেশি প্রিয়, কারণ তাঁর মতে দুই রীতির মধ্যে এটি বেশি বিশুদ্ধ আরবি। অন্যটিকেও তিনি বৈধ বলেন। কুরতুবীর আলোচনায় লা তাখাফু বেশি স্পষ্ট, কারণ তার পরে পুরো রূপের তাখশা আসে। এগুলো ভাষার বিচার। দুটি রূপই কুরআন হিসেবে তিলাওয়াত করা হয়, আর এই আলোচনা একটিকে অন্যটির উপরে রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Fearlessness Belongs",
+          "bn": "নির্ভয় কে, মানুষ না পথ"
+        },
+        "p": [
+          {
+            "en": "With la takhafu, al-Qurtubi lists three ways the words can attach to the sentence. They may describe Musa (AS) as he acts: strike a path, neither fearing nor dreading. They may describe the road: a dry path, in which you do not fear. Or they may stand alone as news: and you, you do not fear. At-Tabari treats them as a fresh start and compares 20:132, We ask you for no provision. He passes on the second way from some grammarians of Basra, who hear an unspoken fihi, in it, after the verb, and says that those of Kufa allowed this only with expressions of time.",
+            "bn": "লা তাখাফু পড়লে কথাটা বাক্যের সঙ্গে কীভাবে জোড়ে? কুরতুবী তিনটি উপায় দেখান। এক, এটি কাজের সময় মূসা (আঃ)-এর অবস্থা: ভয় না পেয়ে, শঙ্কা না করে পথ করে নাও। দুই, এটি পথের বর্ণনা: এমন শুকনো পথ, যেখানে তোমার ভয় নেই। তিন, এটি আলাদা এক খবর: আর তুমি, তোমার ভয় নেই। তাবারী একে নতুন বাক্য ধরেন, আর তুলনা দেন ২০:১৩২ আয়াতের সঙ্গে, আমি আপনার কাছে কোনো রিযিক চাই না। দ্বিতীয় উপায়টি তিনি আনেন বসরার কয়েকজন ব্যাকরণবিদ থেকে, যাঁদের মতে ক্রিয়ার পরে ফীহি, মানে 'সেখানে', কথাটি উহ্য আছে। কুফার ব্যাকরণবিদেরা সময়বাচক শব্দ ছাড়া এমন উহ্য রাখা মানতেন না।"
+          },
+          {
+            "en": "Each way gives the calm a different home: the man, the road, or the word of Allah. That way of putting it is ours. The verbs are singular, spoken to Musa (AS), yet the commentators hear his people in them. Ibn Kathir explains the second fear as the sea drowning your people. As-Sa'di writes that Allah ordered them, in the plural, not to fear that Pharaoh would reach them and not to dread drowning. An assurance given to one man was wide enough for everyone who walked behind him.",
+            "bn": "তিন উপায়ে নির্ভয়তার ঠিকানা তিনটি: মানুষটি, পথটি, নয়তো আল্লাহর দেওয়া কথা। এভাবে বলাটা আমাদের। ক্রিয়া দুটি একবচন, বলা হচ্ছে মূসা (আঃ)-কে। অথচ তাফসীরকাররা তাতে তাঁর জাতিকেও শুনতে পান। ইবন কাসীর দ্বিতীয় ভয়টির ব্যাখ্যা করেন এভাবে: সমুদ্র তোমার জাতিকে ডুবিয়ে দেবে, এই শঙ্কা। সা'দী লেখেন বহুবচনে, আল্লাহ তাদের আদেশ করলেন, ফেরাউন ধরে ফেলবে এ ভয় যেন তারা না করে, ডুবে যাওয়ার শঙ্কাও না করে। আশ্বাস দেওয়া হলো একজনকে, আর তাতে জায়গা হলো তাঁর পেছনে হাঁটা সবার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Verse Leaves Unsaid",
+          "bn": "আয়াত যা বলেনি"
+        },
+        "p": [
+          {
+            "en": "The verse names no route, no shore and no number of people. It says only al-bahr, the sea. Ma'arif al-Qur'an passes on large figures for the Children of Israel, and itself says that they come from Isra'ilite traditions and may be exaggerated, so they are left out here. None of the commentaries read here quotes a hadith of the Prophet ﷺ to explain this verse. Ma'arif al-Qur'an only points back to the long Hadith al-Futun, on which see the reflection on 20:40. Ibn Jurayj's report belongs inside the story of Musa (AS); it gives no occasion for the verse reaching the Prophet ﷺ.",
+            "bn": "কোন রাস্তা, কোন তীর, কতজন মানুষ, আয়াত এর কিছুই বলে না। শুধু বলে আল-বাহর, সমুদ্র। মাআরিফুল কুরআন বনী ইসরাঈলের বড় বড় সংখ্যা জানায়, আবার নিজেই বলে দেয় যে এগুলো ইসরাঈলী বর্ণনা থেকে নেওয়া, বাড়িয়ে বলা হয়ে থাকতে পারে। তাই সংখ্যাগুলো এখানে রাখা হলো না। যে তাফসীরগুলো এখানে দেখা হয়েছে, তার কোনোটি এ আয়াতের ব্যাখ্যায় নবী ﷺ-এর কোনো হাদীস উদ্ধৃত করেনি। মাআরিফুল কুরআন শুধু আগে বলা দীর্ঘ হাদীসুল ফুতূনের দিকে ইশারা করে, যার কথা আছে ২০:৪০ আয়াতের আলোচনায়। ইবন জুরাইজের বর্ণনাটি মূসা (আঃ)-এর কাহিনির ভেতরের কথা। নবী ﷺ-এর কাছে আয়াতটি কোন উপলক্ষে এসেছিল, তা সেখানে বলা হয়নি।"
+          },
+          {
+            "en": "One thing must be said plainly. The verse tells of one people, led out by Allah's order from one ruler who held them. It describes what the text describes, and it licenses nothing against any living person or community. No nation today is Pharaoh's people, and no one may cast a neighbour or an opponent as the pursuer. How the pursuit ended is told in 20:78. That ending was the act of Allah alone.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি বলছে একটি জাতির কথা, এক শাসক যাদের আটকে রেখেছিল আর আল্লাহর আদেশে যাদের বের করে আনা হলো। যা ঘটেছিল, আয়াত তারই বর্ণনা দেয়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। আজকের কোনো জাতি ফেরাউনের জাতি নয়। প্রতিবেশী বা প্রতিপক্ষকে এ কাহিনির ধাওয়াকারী বানানোর অধিকার কারও নেই। ধাওয়ার শেষটা বলা আছে ২০:৭৮ আয়াতে। সেই পরিণতি ছিল একা আল্লাহর কাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Called Dry Before It Existed",
+          "bn": "পথ হওয়ার আগেই শুকনো"
+        },
+        "p": [
+          {
+            "en": "Earlier in this surah, by our count, the same verb of fear is answered three times: in 20:21 over the staff that had become a snake, in 20:46 when Musa and Harun (AS) were being sent to Pharaoh, and in 20:68 before the magicians' ropes. None of those verses adds a word of blame. Here the verb comes again, and this time a whole people is behind him. On either telling of the moment, the words reach Musa (AS) while the sea is still only sea. The path is called dry before there is any path.",
+            "bn": "আমাদের গণনায়, এ সূরায় এর আগে তিনবার ভয়ের জবাব এসেছে এই একই ক্রিয়া দিয়ে। ২০:২১ আয়াতে, লাঠি যখন সাপ হয়ে গেল। ২০:৪৬ আয়াতে, মূসা ও হারূন (আঃ)-কে যখন ফেরাউনের কাছে পাঠানো হচ্ছে। আর ২০:৬৮ আয়াতে, জাদুকরদের রশির সামনে। তিনটির কোথাও তিরস্কারের একটি শব্দও নেই। এখানে ক্রিয়াটি আবার এল, এবার তাঁর পেছনে গোটা একটা জাতি। তাফসীরকাররা মুহূর্তটিকে যেখানেই রাখুন, কথাগুলো মূসা (আঃ)-এর কাছে পৌঁছায় তখন, যখন সমুদ্র নিছক সমুদ্রই। পথ হওয়ার আগেই পথটিকে বলা হলো শুকনো।"
+          },
+          {
+            "en": "We are not prophets, and nobody has promised us that a sea will open. What we can carry away is how the verse is built: something to do, and beside it something to hold on to. Most of us wait for the second before we will touch the first. So look at the thing you are avoiding tonight, the call, the debt, the apology, the honest answer. What part of it has already been asked of you? And who is walking behind you, for whom your step would make the ground a little firmer?",
+            "bn": "আমরা নবী নই। আমাদের জন্য সমুদ্র খুলে যাবে, এমন কথা কেউ দেয়নি। তবে আয়াতটির গড়ন আমরা সঙ্গে নিতে পারি: একটা কাজ, আর তার পাশে ধরে রাখার মতো একটা কথা। আমরা বেশির ভাগই দ্বিতীয়টি হাতে না পেলে প্রথমটিতে হাত দিই না। তাই আজ রাতে যা এড়িয়ে যাচ্ছেন, সেদিকে একবার তাকান। হয়তো একটা ফোন, একটা ঋণ, একটা ক্ষমা চাওয়া, একটা সৎ উত্তর। তার কোন অংশটুকু আপনার কাছে আগেই চাওয়া হয়েছে? আর আপনার পেছনে কে হাঁটছে, আপনি পা বাড়ালে যার পায়ের নিচের মাটি একটু শক্ত হবে?"
+          }
+        ]
+      }
+    ]
+  },
   "20:78": {
     "sections": [
       {

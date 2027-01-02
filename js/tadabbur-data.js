@@ -80659,6 +80659,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You already know who feeds you, who owns your hearing and sight, and who runs every affair. Let that answer reach your life: worship Him alone, and be mindful of Him today.",
     "lessonBn": "কে আপনাকে রিজিক দেন, আপনার শোনা আর দেখার মালিক কে, সবকিছু কে চালান, তা আপনি জানেন। জবাবটা জীবনে নামিয়ে আনুন: ইবাদত করুন শুধু তাঁরই, আর আজই তাঁকে ভয় করে চলুন।"
+  },
+  "20:77": {
+    "reflectionEn": "A people is told to leave by night, and the one leading them is told to strike a path through the sea. The path is called dry in the same breath as the order to make it, before there is any path at all. Two fears are answered with it: what comes from behind, and what lies ahead. The words about fear have reached us in two recitations, and in both they stand right beside the work. I know something of that place, where going back is closed and going on looks impossible. I have no promise that my sea will open. But I can ask what I have already been told to do, and whether I am waiting to feel safe before I begin.",
+    "reflectionBn": "একটি জাতিকে বলা হলো রাতে বেরিয়ে পড়তে। আর যিনি তাদের নিয়ে চলেছেন, তাঁকে বলা হলো সমুদ্রের ভেতর দিয়ে পথ করে নিতে। পথ বানানোর আদেশ আর পথটা শুকনো হওয়ার কথা এসেছে একই নিঃশ্বাসে, অথচ তখনো সেখানে কোনো পথই নেই। সঙ্গে আছে দুটি ভয়ের জবাব: পেছন থেকে যা আসছে, আর সামনে যা আছে। ভয়ের কথাটুকু আমাদের কাছে পৌঁছেছে দুই কিরাআতে, আর দুটিতেই তা কাজের একেবারে পাশে দাঁড়িয়ে। জায়গাটা আমার কিছুটা চেনা। ফেরার পথ বন্ধ, এগোনোও অসম্ভব মনে হয়। আমার সমুদ্র দুই ভাগ হবে, এমন কথা কেউ আমাকে দেয়নি। তবু নিজেকে জিজ্ঞেস করতে পারি, কোন কাজের কথা আমাকে আগেই বলা হয়েছে, আর শুরু করার আগে আমি কি শুধু নিরাপদ বোধ করার অপেক্ষায় বসে আছি?",
+    "pointsEn": [
+      "What have I clearly been asked to do that I keep putting off until the fear has gone?",
+      "Which weighs on me more today, what is chasing me from behind or what stands in front of me?",
+      "Who is walking behind me, and what do they catch from me when things get tight, my panic or my calm?",
+      "When I see no way through, do I stop at what I can see, or do I still take the step that is mine and ask Allah for the rest?"
+    ],
+    "pointsBn": [
+      "কোন কাজটা আমাকে পরিষ্কার করে বলা হয়েছে, অথচ ভয় কাটলে করব ভেবে আমি বারবার পিছিয়ে দিচ্ছি?",
+      "আজ আমার উপর কোনটা বেশি চেপে আছে, পেছন থেকে যা তাড়া করছে, নাকি সামনে যা দাঁড়িয়ে আছে?",
+      "আমার পেছনে পেছনে কারা হাঁটছে? বিপদ ঘনিয়ে এলে তারা আমার কাছ থেকে কী পায়, অস্থিরতা নাকি স্থিরতা?",
+      "কোনো পথ চোখে না পড়লে আমি কি সেখানেই থেমে যাই, নাকি আমার ভাগের পদক্ষেপটুকু নিয়ে বাকিটা আল্লাহর কাছে চাই?"
+    ],
+    "lessonEn": "Do the part that has been given to you, even while the way ahead still looks like water, and carry your fear to Allah instead of letting it decide for you.",
+    "lessonBn": "সামনের পথ এখনো পানির মতো দেখালেও আপনার ভাগের কাজটুকু করুন। ভয়কে সিদ্ধান্ত নিতে না দিয়ে তা আল্লাহর কাছে নিয়ে যান।"
   }
 };
 
