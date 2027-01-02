@@ -3435,6 +3435,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:32": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Fifth Gift, in Two Words",
+          "bn": "দুই শব্দে পঞ্চম দান"
+        },
+        "p": [
+          {
+            "en": "Wa-fakihatin kathiratin: and fruit, abundant. The question of 56:27, what are the companions of the right, is still being answered. Two trees have been named, then shade, then water, and now fruit, the fifth gift. The verse has no verb and does not say where the fruit is. At-Tabari supplies the place, as he does for the water before it: and in it, that is, in the Garden, there is abundant fruit. Two Arabic words carry the whole promise, a noun and its description.",
+            "bn": "ওয়া ফাকিহাতিন কাসীরাহ: আর ফল, প্রচুর। ৫৬:২৭ আয়াতে প্রশ্ন ছিল, ডান দিকের দল কেমন? সেই প্রশ্নের উত্তর এখনো চলছে। দুটি গাছের কথা এসেছে, তারপর ছায়া, তারপর পানি। এবার এল পঞ্চম দান, ফল। আয়াতে কোনো ক্রিয়া নেই, ফলটা কোথায় তাও বলা নেই। আগের আয়াতের পানির মতো এখানেও জায়গাটা তাবারী জুড়ে দেন: আর তাতে, মানে জান্নাতে, আছে প্রচুর ফল। পুরো প্রতিশ্রুতি ধরে রেখেছে দুটি আরবি শব্দ, একটি নাম আর তার বিশেষণ।"
+          },
+          {
+            "en": "Most commentators hurry past the description. At-Tabari, as-Sa'di and Ibn Kathir read this verse together with the next, neither cut off nor withheld, and spend their words there. That ground belongs to the reflection on 56:33, which sets out what each of them says about seasons, thorns, walls and prices. This article stays with the two words that come first. Why does fruit follow the trees? Why is it praised for being much, when it could have been praised for being sweet? And what does much mean here?",
+            "bn": "বেশিরভাগ তাফসীরকার এ বিশেষণে বেশিক্ষণ দাঁড়ান না। তাবারী, সা'দী ও ইবন কাসীর এ আয়াত পড়েন পরের আয়াতের সঙ্গে এক নিঃশ্বাসে, যেখানে বলা হয়েছে সে ফল ফুরায় না, আটকানোও হয় না। তাঁদের কথার বড় অংশ সেখানেই। মৌসুম, কাঁটা, দেয়াল আর দাম নিয়ে কে কী বলেছেন, তা আছে ৫৬:৩৩ আয়াতের আলোচনায়। এখানে আমরা থাকব প্রথম দুটি শব্দের সঙ্গে। গাছের পরে ফল এল কেন? মিষ্টি না বলে প্রচুর বলে প্রশংসা কেন? আর প্রচুর বলতে এখানে কী বোঝায়?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Climbing From Leaf to Fruit",
+          "bn": "পাতা থেকে ফলে ওঠা"
+        },
+        "p": [
+          {
+            "en": "It is ar-Razi who stops to ask. In his reading the lote and the talh, which he takes to be the banana, were named for their leaves: trees people look at and sit under. After trees wanted for their leaves come trees wanted for their fruit. Why in that order? The wisdom is plain, he says. The passage climbs from a blessing to another above it, and fruit is the more complete of the two.",
+            "bn": "এ প্রশ্নে থামেন রাযী। তাঁর মতে কুল গাছ আর তালহ, যাকে তিনি কলা গাছ ধরেন, এখানে এসেছে পাতার জন্য। মানুষ এমন গাছের দিকে তাকায়, তার নিচে বসে। যে গাছের কাছে পাতা চাই, তার পরে এল যে গাছের কাছে ফল চাই। এই ক্রম কেন? রাযী বলেন, কারণটা পরিষ্কার। আলোচনা এক নিয়ামত থেকে উপরের নিয়ামতে উঠছে, আর দুটির মধ্যে ফলই বেশি পূর্ণ নিয়ামত।"
+          },
+          {
+            "en": "Not everyone hears the earlier verses that way. Several early voices took the lote of 56:28 to be a tree loaded with fruit, and its article sets them out; ar-Razi himself mentions that possibility there. If we follow them, as we read it, fruit has been in sight since the first tree, and this verse widens it beyond two trees. On ar-Razi's, it arrives only now, and nothing is repeated. In his note on the two trees he says that his reading of the second tree lets the purpose of this verse show. Neither side is refuted here, and the order of the gifts can be enjoyed on both.",
+            "bn": "আগের আয়াতগুলো সবাই এভাবে শোনেন না। প্রথম যুগের কয়েকজন ৫৬:২৮ আয়াতের কুল গাছকে ফলে বোঝাই গাছ বলেই বুঝেছেন, সেই আয়াতের আলোচনায় তাঁদের কথা আছে। রাযী নিজেও সেখানে এ সম্ভাবনার কথা তোলেন। তাঁদের কথা ধরলে, আমরা যেমন বুঝি, ফল চোখের সামনে আছে প্রথম গাছ থেকেই, আর এ আয়াত তাকে দুই গাছের বাইরে ছড়িয়ে দেয়। রাযীর হিসাবে ফল এল এইমাত্র, তাই কোনো কথা দুবার বলা হয়নি। দুই গাছের আলোচনায় তিনি বলেন, দ্বিতীয় গাছটিকে তাঁর মতো করে বুঝলে এ আয়াতের উদ্দেশ্য ফুটে ওঠে। কোনো পক্ষকে এখানে খণ্ডন করা হচ্ছে না। দুভাবেই এই ক্রমের সৌন্দর্য ধরা পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Tree Goes Unnamed",
+          "bn": "গাছের নাম নেই"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi's second question is sharper. In 56:28 and 56:29 the trees themselves are named. Here no tree appears, only what it bears. Why? Leaves, he answers, are beautiful while they are on the tree. Fruit is wanted for itself, whether it is still on the branch or already picked. That is why fruits have names of their own, he adds, and their trees are known by them: people say the fig tree, and its leaves.",
+            "bn": "রাযীর দ্বিতীয় প্রশ্ন আরও সূক্ষ্ম। ৫৬:২৮ ও ৫৬:২৯ আয়াতে গাছের নামই বলা হয়েছে। এখানে গাছ নেই, আছে শুধু গাছে যা ধরে। কেন? তাঁর উত্তর, পাতা সুন্দর যতক্ষণ গাছে আছে। ফল মানুষ চায় ফলের জন্যই, ডালে থাকুক বা পেড়ে আনা হোক। তিনি আরও বলেন, এজন্যই ফলের নিজের নাম থাকে, আর গাছের পরিচয় হয় সেই নামে। লোকে বলে ডুমুরের গাছ, ডুমুরের পাতা।"
+          },
+          {
+            "en": "The remark fits what we see every day. A market stall sells fruit with no orchard in view, and nobody feels that anything is missing. Shade cannot be carried home like that; you have to go and stand in it. So the passage gives the people of the right both kinds of good, the kind they must go to and the kind that can come to their hand. The market stall and the two kinds are our reflection on his point, not something he says. What he says is only that leaves have their beauty on the tree, while fruit is wanted for itself.",
+            "bn": "রোজকার জীবনেও কথাটা মেলে। বাজারের দোকানে ফল বিক্রি হয়, বাগান চোখে পড়ে না, তবু কারও মনে হয় না কিছু বাদ পড়েছে। ছায়া এভাবে বাড়ি নেওয়া যায় না, ছায়ায় গিয়ে দাঁড়াতে হয়। তাই ডান দিকের লোকেরা এখানে দুই রকম ভালো জিনিসই পাচ্ছেন। এক রকমের কাছে যেতে হয়, আরেক রকম হাতে চলে আসে। বাজারের দোকান আর দুই রকমের কথাটা আমাদের ভাবনা, রাযীর বক্তব্য নয়। তিনি শুধু বলেছেন, পাতার সৌন্দর্য গাছে থাকতেই, আর ফল মানুষ চায় ফলের জন্যই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Not Call It Sweet?",
+          "bn": "মিষ্টি বলা হলো না কেন?"
+        },
+        "p": [
+          {
+            "en": "His third question goes to the adjective. Why is the fruit described as much, and not as good or delicious? Part of his answer lies inside the noun. Fakiha, he says, already carries the sense of something that brings enjoyment, and by nature it cannot do that without being good and pleasant to taste. So the sweetness has been said once the word fruit is said.",
+            "bn": "তাঁর তৃতীয় প্রশ্ন বিশেষণটা নিয়ে। ফলকে প্রচুর বলা হলো, ভালো বা সুস্বাদু বলা হলো না কেন? উত্তরের একটা অংশ শব্দের ভেতরেই। তিনি বলেন, ফাকিহা শব্দটির মধ্যেই আনন্দ দেওয়ার অর্থ আছে। আর ভালো ও সুস্বাদু না হলে কোনো কিছু স্বভাবতই সে আনন্দ দিতে পারে না। তাই ফল বলামাত্র মিষ্টতার কথা বলা হয়ে গেছে।"
+          },
+          {
+            "en": "The other part is about purpose. Wherever Allah mentions fruit, ar-Razi says, He mentions something that shows plenty, because fruit is not there to meet a need, so that it should come in the measure of the need. It is for delight. To put it in our own words, need has a limit: so much bread, and the hunger is gone. Delight is not measured out like that. The verse is speaking of the Garden. A hungry person in this world is in another case, and for someone who has not eaten, a piece of fruit may be the whole meal. The verse does not call that person's need small.",
+            "bn": "উত্তরের বাকি অংশ উদ্দেশ্য নিয়ে। রাযী বলেন, আল্লাহ যেখানেই ফলের কথা বলেন, সঙ্গে এমন কিছু বলেন যাতে প্রাচুর্য বোঝা যায়। কারণ সে ফল অভাব মেটানোর জন্য নয় যে অভাবের মাপে আসবে। সে ফল আনন্দের জন্য। আমাদের ভাষায় বললে, অভাবের সীমা আছে: এতটুকু রুটি হলেই ক্ষুধা মেটে। আনন্দ এভাবে মেপে দেওয়া হয় না। আয়াতটি বলছে জান্নাতের কথা। দুনিয়ার ক্ষুধার্ত মানুষের অবস্থা আলাদা। যে খেতে পায়নি, একটা ফলই হয়তো তার পুরো খাবার। তার সেই অভাবকে আয়াতটি ছোট করে দেখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "More of It, or More Kinds",
+          "bn": "পরিমাণে বেশি, না রকমে বেশি"
+        },
+        "p": [
+          {
+            "en": "What does kathira count? Ma'arif al-Qur'an says the word has two senses here. The first is that there will be plenty of fruit. The second, in its published English, is that \"there will be an uncountable variety and kinds of fruits.\" It sets the two side by side and keeps both. Ar-Razi also joins them in a single phrase: the fruit is described with abundance and with variety. Ibn Kathir speaks of fruits that are many and varied in their colours, and he goes straight on to say that no eye has seen their like.",
+            "bn": "কাসীরাহ শব্দটা কী গুনছে? মাআরিফুল কুরআন বলে, এখানে শব্দটির দুটি অর্থ। এক, ফল থাকবে প্রচুর পরিমাণে। দুই, ফলের রকম আর জাত এত বেশি হবে যে গুনে শেষ করা যাবে না। দুটি অর্থ সে পাশাপাশি রাখে, কোনোটা ছাড়ে না। রাযীও এক কথায় দুটিকে মেলান: ফলের বর্ণনা এসেছে প্রাচুর্য দিয়ে, বৈচিত্র্য দিয়েও। ইবন কাসীর বলেন এমন ফলের কথা যা সংখ্যায় অনেক, রঙেও নানা রকম। এরপরই তিনি বলেন, এমন ফল কোনো চোখ দেখেনি।"
+          },
+          {
+            "en": "Others mention only one side. Al-Baydawi writes many in kinds. Abu's-Su'ud and al-Alusi say much in the same way, by sorts and by kinds, and al-Alusi adds: as the setting requires. Al-Qurtubi's short note, which comes next, looks at the amount. At-Tabari gives the word no gloss here, though on the same phrase in 43:73 he says of every kind, as the reflection on that verse records. None of them argues against the other sense. So a heap of one fruit and a table of many fruits both remain in view, and we leave them there.",
+            "bn": "অন্যরা একটা দিকই উল্লেখ করেন। বায়যাবী লেখেন, জাতে অনেক। আবুস সুঊদ ও আলূসীও প্রায় একই কথা বলেন, রকম আর জাতের হিসাবে অনেক। আলূসী যোগ করেন, প্রসঙ্গ যেমন চায়। কুরতুবীর ছোট্ট মন্তব্য, যা একটু পরেই আসছে, তাকায় পরিমাণের দিকে। তাবারী এখানে শব্দটির আলাদা ব্যাখ্যা দেন না। তবে ৪৩:৭৩ আয়াতে একই কথার ব্যাখ্যায় তিনি বলেন, সব রকমের, সেই আয়াতের আলোচনায় তা আছে। অন্য অর্থটির বিরুদ্ধে কেউ যুক্তি দেন না। তাই এক ফলের স্তূপ আর বহু ফলের দস্তরখান, দুটি ছবিই থাকল। আমরাও কোনোটা সরাচ্ছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Fruit Was Hard to Find",
+          "bn": "যে দেশে ফল মেলা ভার"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives the verse a single line: laysat bi-l-qalilati l-'aziza, it is not the scarce, hard-won fruit that it was in their lands. The reflection on 56:20 mentions this line in passing, but it was written for this verse. With it he hears the promise through its first listeners. In his note on the verse before, they are people of the desert and of hot country, where rivers were few. We may add that to someone who seldom saw a full basket, abundant was no idle adjective. It answered something they had lived with.",
+            "bn": "কুরতুবী এ আয়াতে একটিমাত্র বাক্য লেখেন: লাইসাত বিল কালীলাতিল আযীযাহ। মানে, তাদের দেশে ফল যেমন অল্প আর দুর্লভ ছিল, এ ফল তেমন নয়। ৫৬:২০ আয়াতের আলোচনায় কথাটা একবার এসেছে, তবে তিনি তা লিখেছেন এ আয়াতের জন্যই। এ বাক্যে তিনি প্রতিশ্রুতিটা শোনেন প্রথম শ্রোতাদের কান দিয়ে। আগের আয়াতের ব্যাখ্যায় তিনি বলেছেন, তারা ছিল মরুভূমি আর গরম দেশের মানুষ, যেখানে নদী ছিল কম। আমরা যোগ করতে পারি, ভরা ঝুড়ি যে কদাচিৎ দেখেছে, তার কাছে প্রচুর শব্দটা কথার কথা নয়। যে অভাব নিয়ে সে বেঁচেছে, এ তারই জবাব।"
+          },
+          {
+            "en": "At-Tabari has a related thought at 23:19, where gardens of this earth are described. Dates and grapes are named there, he says, because they were the greatest fruits of the Hijaz and what lay near it, palms for the people of Madinah and vines for the people of Ta'if. So people were reminded through what they knew. Many homes today still know fruit as al-Qurtubi describes it, little and hard to come by. Nothing in his line makes that a fault in them, or a merit either. It is a want, and the word abundant speaks to it kindly.",
+            "bn": "২৩:১৯ আয়াতে দুনিয়ার বাগানের বর্ণনায় তাবারীও কাছাকাছি কথা বলেন। সেখানে খেজুর আর আঙুরের নাম এসেছে, কারণ হিজায ও তার আশপাশে এ দুটিই ছিল সবচেয়ে বড় ফল। মদীনাবাসীর ছিল খেজুর গাছ, তায়েফবাসীর আঙুর। মানুষকে তাই মনে করানো হলো তাদের চেনা জিনিস দিয়ে। কুরতুবী যেমন বলেছেন, অল্প আর দুর্লভ, আজও বহু ঘরে ফল তেমনই। তাঁর কথায় এটা তাদের দোষ নয়, গুণও নয়। এটা একটা অভাব, আর প্রচুর শব্দটা সেই অভাবের সঙ্গে মমতা নিয়ে কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Same Phrase, Two Worlds",
+          "bn": "একই কথা, দুই জগতে"
+        },
+        "p": [
+          {
+            "en": "The noun fakiha is joined to the adjective kathira in three verses. In 38:51 the people of the Garden recline and call for much fruit and drink, and al-Qurtubi explains it with the word alwan, the colours or kinds of fruit. In 43:73 they are told that much fruit is theirs to eat from. The third is this verse. In 38:51 they call for it, in 43:73 they are addressed, and here the fruit is simply listed among the things around them. All three speak of the Garden, and the reflection on 43:73 follows that verse in detail.",
+            "bn": "ফাকিহা শব্দের সঙ্গে কাসীরাহ বিশেষণটি এসেছে তিন আয়াতে। ৩৮:৫১ আয়াতে জান্নাতিরা হেলান দিয়ে বসে প্রচুর ফল আর পানীয় চেয়ে পাঠান। কুরতুবী এর ব্যাখ্যা করেন আলওয়ান শব্দ দিয়ে, মানে ফলের নানা রং বা রকম। ৪৩:৭৩ আয়াতে তাঁদের বলা হয়, প্রচুর ফল তোমাদের জন্য, তা থেকে খাবে। তৃতীয়টি এ আয়াত। প্রথমটিতে তাঁরা চাইছেন, দ্বিতীয়টিতে তাঁদের সরাসরি বলা হচ্ছে। আর এখানে তাঁদের চারপাশে যা আছে, সেই তালিকায় ফলের নামটা শুধু উঠে এসেছে। তিনটিই জান্নাতের কথা। ৪৩:৭৩ নিয়ে বিস্তারিত আছে তার নিজের আলোচনায়।"
+          },
+          {
+            "en": "The plural, fawakih kathira, comes once, in 23:19, and there it is about this earth: gardens grown by rain, with many fruits in them. As-Sa'di names figs, citrons, pomegranates, apples and others. Ibn Kathir says there that the people of every region have fruits, out of Allah's favour to them, for which they cannot give full thanks. So the word much is used of our orchards too. How the two kinds are alike is a question raised by 2:25, which Ibn Kathir quotes here: the shape looks like the shape, but the taste is another taste.",
+            "bn": "বহুবচনে, ফাওয়াকিহু কাসীরাহ, এসেছে একবারই, ২৩:১৯ আয়াতে। সেখানে কথা এই দুনিয়ার: বৃষ্টিতে গড়ে ওঠা বাগান, আর তাতে অনেক ফল। সা'দী নাম করেন ডুমুর, লেবুজাতীয় ফল উতরুজ, ডালিম, আপেল ও আরও কিছু ফলের। ইবন কাসীর সেখানে বলেন, প্রত্যেক অঞ্চলের মানুষের কাছে আল্লাহর নিয়ামত হিসেবে এত ফল আছে যে তার পুরো শুকরিয়া তারা আদায় করতে পারে না। মানে, আমাদের বাগানের বেলাতেও অনেক শব্দটা এসেছে। দুই জগতের ফলে মিল কতটুকু, সে প্রশ্ন ২:২৫ আয়াতের। ইবন কাসীর সেটি এখানে উদ্ধৃত করে বলেন, চেহারায় চেহারায় মিল, কিন্তু স্বাদ আলাদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports About the Garden's Fruit",
+          "bn": "জান্নাতের ফল নিয়ে বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith from al-Bukhari or Muslim to explain these two words. Ibn Kathir gathers reports about the Garden's fruit in general. One of them is about the cluster the Prophet ﷺ reached for during the eclipse prayer; its wording is given at 56:33. He adds that Muslim has something similar from Jabir (RA). In that report (Muslim 904) the Garden was brought near to the Prophet ﷺ in prayer, and the narrator is unsure of one phrase: either he could have taken a cluster had he reached for it, or he reached and his hand fell short of it.",
+            "bn": "আমাদের দেখা কোনো তাফসীর এ দুটি শব্দের ব্যাখ্যায় বুখারী বা মুসলিমের কোনো হাদীস আনে না। জান্নাতের ফল নিয়ে সাধারণ কিছু বর্ণনা একত্র করেছেন ইবন কাসীর। তার একটি সূর্যগ্রহণের নামাযে নবীজি ﷺ যে থোকার দিকে হাত বাড়িয়েছিলেন, তা নিয়ে। সেটির ভাষ্য আছে ৫৬:৩৩ আয়াতের আলোচনায়। তিনি বলেন, জাবির (রাঃ) থেকে মুসলিমেও কাছাকাছি বর্ণনা আছে। সেই বর্ণনায় (মুসলিম ৯০৪) নামাযের মধ্যে নবীজির ﷺ সামনে জান্নাত আনা হয়েছিল। একটি কথায় বর্ণনাকারী নিশ্চিত নন: হাত বাড়ালে তিনি থোকা নিতে পারতেন, নাকি হাত বাড়িয়েছিলেন কিন্তু নাগাল পাননি।"
+          },
+          {
+            "en": "He also recalls the fruit of Sidrat al-Muntaha, which is discussed at 53:14, and two longer reports. One, from Abu Ya'la, tells of something that happened in a prayer, again from Jabir (RA). The other, from Ahmad, is a desert Arab's questions to the Prophet ﷺ about the trees and grapes of the Garden. Ibn Kathir passes on no grading for either, so they are only mentioned here, and nothing in this article leans on them. The promise does not need them. The Qur'an has already said abundant, and has left the size and the number to Allah.",
+            "bn": "তিনি সিদরাতুল মুনতাহার ফলের কথাও মনে করান, যার আলোচনা আছে ৫৩:১৪ আয়াতে। সঙ্গে আনেন আরও দুটি লম্বা বর্ণনা। একটি আবু ইয়া'লার, তাতেও জাবির (রাঃ) একটি নামাযের ঘটনা বলেন। অন্যটি আহমাদের। তাতে এক বেদুইন নবীজিকে ﷺ জান্নাতের গাছ আর আঙুর নিয়ে প্রশ্ন করেন। ইবন কাসীর কোনোটির মান জানাননি। তাই এখানে শুধু উল্লেখ করা হলো, এ লেখার কোনো কথা এগুলোর উপর দাঁড়িয়ে নেই। প্রতিশ্রুতির জন্য এগুলোর দরকারও পড়ে না। কুরআন প্রচুর বলে দিয়েছে, আকার আর সংখ্যা ছেড়ে দিয়েছে আল্লাহর কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First of the Season, Smallest Hand",
+          "bn": "মৌসুমের প্রথম ফল, ছোট্ট হাতে"
+        },
+        "p": [
+          {
+            "en": "One general narration, which the commentators do not attach to this verse, shows what was done with fruit when there was only a little of it. In Sahih Muslim (1373): \"Abu Huraira (Allah be pleased with him) reported that Allah's Messenger (ﷺ) was given the first fruit and he said: O Allah, shower blessings upon us in our city, and in our fruits, in our mudd and in our sa's, blessings upon blessings, and he would then give that to the youngest of the children present there.\" The mudd and the sa' are measures.",
+            "bn": "ফল যখন অল্প, তখন তা নিয়ে কী করা হতো, একটি সাধারণ বর্ণনায় তার ছবি আছে। তাফসীরকারেরা এটিকে এ আয়াতের সঙ্গে জোড়েননি। সহীহ মুসলিমে (১৩৭৩) আছে: \"আবু হুরায়রা (রাঃ) থেকে বর্ণিত, রাসূলুল্লাহ ﷺ-এর কাছে মৌসুমের প্রথম ফল আনা হতো। তিনি বলতেন: হে আল্লাহ, আমাদের শহরে, আমাদের ফলে, আমাদের মুদ্দে ও আমাদের সা'-তে বরকত দিন, বরকতের সঙ্গে আরও বরকত। তারপর উপস্থিত শিশুদের মধ্যে সবচেয়ে ছোটটিকে তিনি তা দিয়ে দিতেন।\" (আমাদের অনুবাদ) মুদ্দ আর সা' হলো মাপের একক।"
+          },
+          {
+            "en": "He asked for blessing, and then gave away what was in his hand. As we see it, both belong to a reader of this verse. It is right to ask Allah for plenty, here and in the Garden. It is right as well to see who is smallest in the room when the fruit is cut. If your basket is full, let it reach someone whose basket is not. If yours is empty, the promise was not written over your head; it speaks of a place where fruit is abundant, and the way there is open to those who have little.",
+            "bn": "তিনি বরকত চাইলেন, তারপর হাতে যা ছিল দিয়ে দিলেন। আমাদের চোখে, এ আয়াতের পাঠকের জন্য দুটিই শেখার। আল্লাহর কাছে প্রাচুর্য চাওয়া যায়, দুনিয়াতেও, জান্নাতেও। আবার ফল কাটার সময় ঘরের সবচেয়ে ছোট মানুষটা কে, সেটাও দেখতে হয়। আপনার ঝুড়ি ভরা থাকলে যার ঝুড়ি খালি, তার কাছে কিছু পৌঁছে দিন। আর খালি ঝুড়িটা যদি আপনারই হয়, এ প্রতিশ্রুতি আপনাকে বাদ দিয়ে লেখা হয়নি। এখানে এমন জায়গার কথা, যেখানে ফল প্রচুর। যাদের হাতে সামান্যই আছে, সেখানে যাওয়ার পথ তাদের জন্যও খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "56:33": {
     "sections": [
       {

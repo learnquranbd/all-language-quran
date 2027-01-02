@@ -81937,6 +81937,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every easing and every extra day is a gift still open to you: use it to turn back to Allah, and lighten the load of someone who is waiting on you.",
     "lessonBn": "কষ্ট একটু কমা আর বাড়তি প্রতিটি দিন আল্লাহর দান, আর সে দান এখনো আপনার হাতে। তা কাজে লাগিয়ে আল্লাহর দিকে ফিরুন, আর যে আপনার মুখ চেয়ে আছে তার বোঝা একটু হালকা করে দিন।"
+  },
+  "56:32": {
+    "reflectionEn": "Fruit is seldom the thing that keeps us alive. Bread and rice do that. Fruit is what we add when there is a little room left: a guest has come, a child is well again, the month has been kind. In many homes it is bought by the piece and cut so that everyone gets a slice. Into that world the Qur'an says two words about the people of the right: and fruit, abundant. Nobody there counts the slices or the kinds. The verse does not shame the small plate, and it does not blame the full one. It lets someone who has had little imagine plenty as a gift from Allah. Until then, whatever fruit reaches my hand is enough to thank Him for, and enough to share.",
+    "reflectionBn": "ফল খেয়ে আমরা সাধারণত বেঁচে থাকি না, বাঁচি ভাতে আর রুটিতে। হাতে একটু বাড়তি থাকলে তবেই ফল আসে: মেহমান এসেছে, বাচ্চাটা সেরে উঠেছে, কিংবা মাসটা একটু ভালো গেছে। কত ঘরে ফল কেনা হয় গুনে গুনে, কাটা হয় এমন করে যেন সবার ভাগে এক টুকরো পড়ে। এমন দুনিয়ায় ডান দিকের লোকদের নিয়ে কুরআন দুটি শব্দ বলে: আর ফল, প্রচুর। সেখানে কেউ টুকরোও গোনে না, রকমও গোনে না। যার থালা ছোট, আয়াতটি তাকে লজ্জা দেয় না। যার থালা ভরা, তাকেও দোষ দেয় না। যে মানুষ অল্পই পেয়েছে, তাকে সে ভাবতে দেয়, প্রাচুর্যও একদিন আল্লাহর দান হয়ে আসতে পারে। ততদিন হাতে যেটুকু ফল আসে, শুকরিয়া আদায়ের জন্য তা যথেষ্ট, ভাগ করে খাওয়ার জন্যও।",
+    "pointsEn": [
+      "When did I last thank Allah for something I enjoyed but did not strictly need?",
+      "Who around me rarely gets fruit, and could I put some in their hands this week without making them feel small?",
+      "If my own table is often bare, can I let this promise comfort me without feeling that Allah has forgotten me?",
+      "When I have plenty, does it make me more generous or only harder to please?",
+      "What good deed could I do today in hope of the place where nobody counts the slices?"
+    ],
+    "pointsBn": [
+      "দরকার ছিল না, শুধু ভালো লেগেছে, এমন কোনো কিছুর জন্য শেষ কবে আল্লাহর শুকরিয়া আদায় করেছি?",
+      "আমার আশপাশে কার ঘরে ফল কমই ঢোকে? তাকে ছোট না করে এ সপ্তাহে কি তার হাতে কিছু তুলে দিতে পারি?",
+      "আমার নিজের থালাই যদি প্রায়ই খালি থাকে, তবু কি এই প্রতিশ্রুতিতে সান্ত্বনা খুঁজতে পারি, আল্লাহ আমাকে ভুলে গেছেন এমন না ভেবে?",
+      "হাতে অনেক থাকলে আমার মন কি দরাজ হয়, নাকি আমাকে খুশি করাই শুধু কঠিন হয়ে ওঠে?",
+      "যেখানে কেউ টুকরো গোনে না, সেই জায়গার আশায় আজ কোন নেক কাজটা করতে পারি?"
+    ],
+    "lessonEn": "The Garden's fruit is called abundant; thank Allah for whatever fruit reaches you now, let someone with less taste it too, and work for the place where nothing runs short.",
+    "lessonBn": "জান্নাতের ফলকে বলা হয়েছে প্রচুর। এখন যেটুকু ফল হাতে আসে তার জন্য আল্লাহর শুকরিয়া আদায় করুন, যার কম আছে তাকেও ভাগ দিন, আর আমল করুন সেই জায়গার জন্য যেখানে কিছুই কম পড়ে না।"
   }
 };
 
