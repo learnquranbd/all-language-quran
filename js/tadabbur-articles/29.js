@@ -4355,6 +4355,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "29:51": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Demand Met With a Question",
+          "bn": "দাবির জবাবে পাল্টা প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "A-wa-lam yakfihim anna anzalna 'alayka l-kitaba yutla 'alayhim: is it not enough for them that We sent down to you the Book, recited to them? The verse before carried a demand, why are signs not sent down to him from his Lord, and a first reply: the signs are only with Allah (29:50). Here comes more of the reply, and it is a question in turn. Al-Qurtubi and al-Baghawi both say so in nearly the same words: this answers their saying, why are signs not sent down to him. The reflection on 29:50 studies the demand itself.",
+            "bn": "আওয়ালাম ইয়াকফিহিম আন্না আনযালনা আলাইকাল কিতাবা ইউতলা আলাইহিম: তাদের জন্য কি এটুকু যথেষ্ট নয় যে আমি আপনার প্রতি কিতাব নাযিল করেছি, যা তাদের পড়ে শোনানো হয়? আগের আয়াতে ছিল এক দাবি, তাঁর রবের কাছ থেকে তাঁর প্রতি নিদর্শন নামে না কেন। সঙ্গে ছিল প্রথম জবাব: নিদর্শন তো কেবল আল্লাহর কাছে (২৯:৫০)। এখানে জবাবের বাকিটা আসে, আর তা নিজেই এক প্রশ্ন। কুরতুবী ও বাগাভী প্রায় একই কথায় বলেন, তাঁর প্রতি নিদর্শন নামে না কেন, তাদের এই কথারই জবাব এটা। দাবিটি নিয়ে আলোচনা আছে ২৯:৫০-এর লেখায়।"
+          },
+          {
+            "en": "Who are they? At-Tabari spells it out: these idolaters, O Muhammad, who say, why has no sign been sent down to Muhammad ﷺ from his Lord. Al-Qurtubi and the Muyassar also say the idolaters. The Muyassar and as-Sa'di then add what the Book should be enough for: for knowing that you are truthful, and, in as-Sa'di's words, that what you brought is true. On this reading the question has a definite measure. It asks whether the Book is enough to settle one matter, the truth of the man who recites it. A different account of who they are comes further down.",
+            "bn": "এই তারা কারা? তাবারী খুলে বলেন: হে মুহাম্মাদ, এই মুশরিকরা, যারা বলে, মুহাম্মাদ ﷺ-এর প্রতি তাঁর রবের কাছ থেকে কোনো নিদর্শন নামানো হলো না কেন। কুরতুবী ও মুয়াসসারও মুশরিকদের কথাই বলেন। কিতাবটি কিসের জন্য যথেষ্ট হওয়ার কথা, মুয়াসসার ও সা'দী তা-ও যোগ করেন: আপনি যে সত্যবাদী, তা জানার জন্য। সা'দীর কথায়, আপনি যা এনেছেন তা যে সত্য, সেটা জানার জন্যও। এই পাঠে প্রশ্নটির নির্দিষ্ট একটা মাপ আছে। যিনি কিতাবটি পড়ে শোনাচ্ছেন তিনি সত্যবাদী কি না, এই একটি বিষয়ের মীমাংসায় কিতাবটি যথেষ্ট কি না, সেটাই জিজ্ঞাসা। তারা কারা, এ নিয়ে আরেকটি বর্ণনা সামনে আসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counted Among the Signs",
+          "bn": "কিতাবটিও এক নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "It is easy to hear the verse as saying: you will get no sign, so make do with a Book. The commentators do not hear it that way. Ibn Kathir supplies the word he takes to be understood: is it not enough for them, as a sign, aya, that We sent down to you this great Book? Al-Baghawi and al-Qurtubi say, enough for them of the signs, mina l-ayat. On their reading the Book is offered as a sign, not as a substitute for a sign. They had asked why none came, and the question tells them what was being read to them all along.",
+            "bn": "আয়াতটিকে সহজেই এভাবে শোনা যায়: নিদর্শন পাবে না, কিতাব নিয়েই সন্তুষ্ট থাকো। তাফসীরকারেরা এভাবে শোনেন না। যে শব্দটি উহ্য আছে বলে ইবন কাসীর মনে করেন, তা তিনি বসিয়ে দেন: আয়াত, অর্থাৎ নিদর্শন হিসেবে কি তাদের জন্য যথেষ্ট নয় যে আমি আপনার প্রতি এই মহান কিতাব নাযিল করেছি? বাগাভী ও কুরতুবী বলেন মিনাল আয়াত, নিদর্শনগুলোর মধ্য থেকে এটা কি যথেষ্ট নয়। তাঁদের পাঠে কিতাবটি নিদর্শনের বদলি নয়, নিজেই নিদর্শন। তারা জানতে চেয়েছিল, কোনো নিদর্শন আসে না কেন। প্রশ্নটি তাদের জানিয়ে দেয়, এতদিন তাদের সামনে কী পড়া হচ্ছিল।"
+          },
+          {
+            "en": "The same opening, a-wa-lam yakfi, comes in one other verse, 41:53: is it not enough concerning your Lord that He is witness over all things? And the very next verse here answers with the same idea: enough is Allah as witness between me and you (29:52). Each has its own reflection. Set side by side, which is our own observation, the two neighbouring verses name two things that are enough: a Book that can be heard, and a Witness who misses nothing. In 7:203 too a demand for a sign is turned towards what is revealed, a mercy for a people who believe.",
+            "bn": "আওয়ালাম ইয়াকফি দিয়ে শুরু হওয়া প্রশ্ন আর একটি আয়াতেই আছে, ৪১:৫৩: আপনার রব যে সবকিছুর সাক্ষী, এটা কি যথেষ্ট নয়? এখানেও ঠিক পরের আয়াতে যথেষ্ট হওয়ার কথা ফিরে আসে: আমার ও তোমাদের মধ্যে সাক্ষী হিসেবে আল্লাহই যথেষ্ট (২৯:৫২)। দুটিরই আলাদা লেখা আছে। পাশাপাশি দুই আয়াতে তাহলে দুটি যথেষ্ট জিনিসের নাম আসে, এটা আমাদের নিজেদের লক্ষ করা কথা: এক কিতাব, যা শোনা যায়, আর এক সাক্ষী, যাঁর নজর থেকে কিছুই বাদ পড়ে না। ৭:২০৩ আয়াতেও নিদর্শনের দাবির জবাবে দেখানো হয় ওহীর দিকে, যা ঈমানদারদের জন্য রহমত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Speech and Not a Staff",
+          "bn": "লাঠি নয়, কথা কেন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives a reason why a Book answers them better than the wonders they had in mind. You challenged them to bring its like, or a surah of it, he says to the Prophet ﷺ, and they were unable. Had you brought them the signs of Musa (AS) and 'Isa (AS), they would have said: magic, and we do not know magic. But speech is something within their power, and even so they were unable to match it. As we follow his reasoning, a wonder from outside their skill would have left them an excuse. This one stood in the field they knew best.",
+            "bn": "যে ধরনের অলৌকিক নিদর্শন তাদের মাথায় ছিল, তার চেয়ে কিতাব কেন তাদের জন্য ভালো জবাব, কুরতুবী তার কারণ দেখান। নবী ﷺ-কে সম্বোধন করে তিনি বলেন: আপনি তাদের চ্যালেঞ্জ দিয়েছেন এর মতো কিছু আনতে, কিংবা এর একটি সূরার মতো, আর তারা পারেনি। আপনি যদি মূসা (আঃ) ও ঈসা (আঃ)-এর নিদর্শন নিয়ে আসতেন, তারা বলত: এ তো জাদু, আর জাদু আমরা জানি না। কিন্তু কথা বলা তাদের সাধ্যের ভেতরের জিনিস, তবু তারা এর জুড়ি আনতে পারেনি। তাঁর যুক্তি থেকে আমরা বুঝি, তাদের দক্ষতার বাইরের কোনো বিস্ময় হলে একটা অজুহাত থেকে যেত। এটা দাঁড়িয়ে ছিল তাদের সবচেয়ে চেনা ময়দানে।"
+          },
+          {
+            "en": "Ibn Kathir builds the same point downwards. The Book is greater than every miracle, he says, since the masters of eloquence were unable to match it, or even to match ten surahs like it, or even one. The ten are in 11:13, the one in 2:23 and 10:38, and the reflections on 2:23 and 2:24, 11:13 and 17:88 follow that challenge step by step. As-Sa'di counts it separately from the man who brought it. That an unlettered Messenger came with this Book is one of the greatest signs; that they were challenged and could not answer is, in his words, another sign.",
+            "bn": "একই কথা ইবন কাসীর ধাপে ধাপে নিচে নামিয়ে বলেন। তাঁর মতে এই কিতাব সব মুজিযার চেয়ে বড়, কারণ ভাষার ওস্তাদেরা এর জুড়ি আনতে পারেননি, এমনকি এর মতো দশটি সূরাও না, এমনকি একটিও না। দশটির কথা আছে ১১:১৩ আয়াতে, একটির কথা ২:২৩ ও ১০:৩৮ আয়াতে। সেই চ্যালেঞ্জের ধাপগুলো ২:২৩ ও ২:২৪, ১১:১৩ এবং ১৭:৮৮-এর লেখায় আলোচিত। সা'দী এটিকে কিতাবের বাহক থেকে আলাদা করে গোনেন। একজন উম্মী রাসূল এই কিতাব নিয়ে এসেছেন, এ এক বিরাট নিদর্শন। আর তাদের চ্যালেঞ্জ দেওয়া হলো, তারা পারল না, এটা তাঁর ভাষায় আরেক নিদর্শন।"
+          },
+          {
+            "en": "Ibn Kathir also brings one hadith to this verse, from Abu Hurayra (RA), and says that al-Bukhari and Muslim both recorded it. Its subject is exactly this: earlier prophets were given signs on which people believed, and what the Prophet ﷺ was given was revelation. In Sahih al-Bukhari it is number 4981, and its wording can be read in the reflection on 29:52. Ibn Kathir does not say that the verse came down because of it, and the hadith itself does not mention the verse.",
+            "bn": "এই আয়াতে ইবন কাসীর একটি হাদীসও আনেন, আবু হুরায়রা (রাঃ)-এর সূত্রে, আর বলেন যে বুখারী ও মুসলিম দুজনেই তা বর্ণনা করেছেন। হাদীসটির বিষয় ঠিক এটাই: আগের নবীদের এমন নিদর্শন দেওয়া হয়েছিল যা দেখে মানুষ ঈমান এনেছে, আর নবী ﷺ-কে যা দেওয়া হয়েছে তা ওহী। সহীহ বুখারীতে এর নম্বর ৪৯৮১, আর পুরো কথাগুলো পড়া যাবে ২৯:৫২-এর লেখায়। এর কারণে আয়াতটি নাযিল হয়েছে, এমন কথা ইবন কাসীর বলেন না। হাদীসটিতেও আয়াতটির উল্লেখ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Book Has Inside",
+          "bn": "কিতাবের ভেতরে যা আছে"
+        },
+        "p": [
+          {
+            "en": "A claim that the Book is enough invites the question: what is in it? Ibn Kathir answers with three things: the report of what came before them, the news of what comes after them, and the judgement of what is between them. Then he turns to the man who carried it, who neither read nor wrote and had not mixed with any of the People of the Book, yet told them what the first scriptures hold and showed what is right where there had been dispute. He cites 26:197 and 20:133, which have their own reflections; the unlettered Prophet ﷺ is the subject of 29:48.",
+            "bn": "কিতাবটি যথেষ্ট, এ কথা শুনলে প্রশ্ন জাগে: কী আছে এতে? ইবন কাসীর তিনটি জিনিসের কথা বলেন: তাদের আগে যা ঘটেছে তার খবর, তাদের পরে যা আসবে তার সংবাদ, আর তাদের মধ্যকার বিষয়ের ফয়সালা। এরপর তিনি তাকান কিতাবের বাহকের দিকে। তিনি পড়তেন না, লিখতেন না, আহলে কিতাবের কারও সঙ্গে মেলামেশাও করেননি। অথচ প্রথম যুগের সহীফাগুলোতে কী আছে তা তিনি জানালেন, আর যেখানে মতভেদ ছিল সেখানে কোনটা ঠিক তা দেখিয়ে দিলেন। ইবন কাসীর ২৬:১৯৭ ও ২০:১৩৩ আয়াত উদ্ধৃত করেন, দুটিরই আলাদা লেখা আছে। নবী ﷺ-এর উম্মী হওয়ার কথা ২৯:৪৮-এর বিষয়।"
+          },
+          {
+            "en": "As-Sa'di's list is longer. Besides the signs already named, he counts its accounts of earlier peoples and of things unseen, matching what is real; its standing as guardian over the earlier Books, a word studied at 5:48; and its guidance in what it commands and forbids. For this last he offers a test. It commands nothing of which reason would say, if only it had not commanded that, and forbids nothing of which reason would say, if only it had not forbidden that. All of this, he concludes, is enough for whoever wants to affirm the truth and works at seeking it.",
+            "bn": "সা'দীর তালিকা আরও লম্বা। আগে বলা নিদর্শনগুলোর সঙ্গে তিনি আরও গোনেন: আগের জাতিগুলোর কাহিনি ও অদৃশ্যের খবর, যা বাস্তবের সঙ্গে মিলে যায়; আগের কিতাবগুলোর ওপর এর তত্ত্বাবধায়ক হওয়া, যে শব্দের আলোচনা আছে ৫:৪৮-এ; আর এর আদেশ ও নিষেধের হিদায়াত। শেষেরটির জন্য তিনি একটা পরীক্ষা দেন। এটি এমন কোনো আদেশ দেয়নি যা নিয়ে বুদ্ধি বলবে, আহা, এই আদেশ যদি না দিত। এমন কিছু নিষেধও করেনি যা নিয়ে বুদ্ধি বলবে, আহা, এটা যদি নিষেধ না করত। তাঁর উপসংহার: যে সত্যকে মানতে চায় আর সত্যের খোঁজে খাটে, তার জন্য এ সবকিছু যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said Aloud, With Few Helpers",
+          "bn": "সঙ্গী কম, তবু প্রকাশ্যে"
+        },
+        "p": [
+          {
+            "en": "Yutla 'alayhim, recited to them: at-Tabari glosses it simply, it is read to them. As-Sa'di finds a further sign in the openness of it. The Book appeared in public, aloud, recited to them and said to be from Allah. The Messenger ﷺ made it known at a time when his helpers were few and his opponents many. He did not hide it, nor did the odds bend his resolve. He declared it to townsman and desert dweller alike: this is the speech of my Lord, so can anyone match it?",
+            "bn": "ইউতলা আলাইহিম, যা তাদের পড়ে শোনানো হয়। তাবারীর ব্যাখ্যা সাদামাটা: তাদের সামনে পড়া হয়। এই প্রকাশ্যতার ভেতরেই সা'দী আরেক নিদর্শন দেখেন। কিতাবটি সবার সামনে এসেছে, উঁচু গলায়, তাদের শুনিয়ে, আর বলা হয়েছে এটা আল্লাহর কাছ থেকে। রাসূল ﷺ তা প্রকাশ করেছেন এমন সময়ে, যখন তাঁর সাহায্যকারী কম, বিরোধী অনেক। তিনি তা লুকাননি, প্রতিকূলতা তাঁর সংকল্পও টলাতে পারেনি। শহরবাসী আর মরুবাসী সবার সামনে তিনি ঘোষণা করেছেন: এ আমার রবের কথা, কেউ কি এর জুড়ি আনতে পারে?"
+          },
+          {
+            "en": "There is a small echo in the Arabic, which we note as our own observation. The Book is sent down 'alayka, upon you, and recited 'alayhim, upon them. What reached one man was not kept by him; it went on to the people around him. At-Tabari even words his gloss that way, calling it this Book that We sent down to them. And the verse says that it is recited without naming who recites. Whoever hears it today stands, in that respect, where its first hearers stood.",
+            "bn": "আরবিতে ছোট্ট একটা প্রতিধ্বনি আছে, এটা আমাদের নিজেদের লক্ষ করা কথা। কিতাব নাযিল হয়েছে আলাইকা, আপনার ওপর। আর তা পড়া হচ্ছে আলাইহিম, তাদের ওপর। একজনের কাছে যা পৌঁছাল, তিনি তা নিজের কাছে রেখে দেননি। তা পৌঁছে গেছে তাঁর চারপাশের মানুষের কাছে। তাবারীও নিজের ব্যাখ্যায় কথাটা এভাবেই বলেন: এই কিতাব, যা আমি তাদের প্রতি নাযিল করেছি। আবার আয়াত বলছে কিতাবটি পড়া হয়, কে পড়ে তা বলছে না। আজ যে এটা শোনে, এই দিক থেকে সে দাঁড়িয়ে আছে প্রথম শ্রোতাদের জায়গাতেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report About Copied Pages",
+          "bn": "নকল করা লেখার বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari and al-Qurtubi also carry a different account of why the verse came down. At-Tabari introduces it with, it has been mentioned, and al-Qurtubi with, it is said. In at-Tabari's summary, some of the Prophet's Companions had copied something from certain books of the People of the Book. Both take the report from Yahya ibn Ja'da; the chain as they give it stops with him and names no Companion, and neither man grades it. So it is only mentioned here, the words it attributes to the Prophet ﷺ are not quoted, and nothing is built on it.",
+            "bn": "আয়াতটি কেন নাযিল হলো, তা নিয়ে তাবারী ও কুরতুবী ভিন্ন এক বর্ণনাও আনেন। তাবারী শুরু করেন 'উল্লেখ করা হয়েছে' বলে, কুরতুবী 'বলা হয়' বলে। তাবারীর সারকথায়, নবী ﷺ-এর কয়েকজন সাহাবী আহলে কিতাবের কোনো কোনো কিতাব থেকে কিছু কথা নকল করে নিয়েছিলেন। দুজনেই বর্ণনাটি নেন ইয়াহইয়া ইবন জা'দা থেকে। তাঁরা যে সনদ দেন তা তাঁর কাছে এসেই থেমে যায়, কোনো সাহাবীর নাম তাতে নেই। দুজনের কেউ এর মানও বলেননি। তাই এখানে শুধু উল্লেখটুকু থাকল। এতে নবী ﷺ-এর নামে যে কথা আছে তা উদ্ধৃত করা হলো না, এর ওপর কিছু দাঁড়ও করানো হলো না।"
+          },
+          {
+            "en": "The two accounts point the question at different people: idolaters who wanted a wonder, or Muslims who had looked at other writings. At-Tabari's own gloss speaks of the idolaters, with the report set after it. Ibn Kathir, al-Baghawi, as-Sa'di and the Muyassar do not bring the report here at all. Both accounts are left standing, and neither is preferred here. Even on the second account, the question falls on the Muslim reader and his own attention. It gives no ground for contempt towards Jews or Christians, with whom 29:46 asks for speech in the best way.",
+            "bn": "দুই বর্ণনায় প্রশ্নটি দুই দলের দিকে যায়: একদিকে মুশরিকরা, যারা অলৌকিক কিছু চেয়েছিল, অন্যদিকে সেই মুসলিমরা, যারা অন্য লেখার দিকে তাকিয়েছিলেন। তাবারীর নিজের ব্যাখ্যা মুশরিকদের নিয়ে, বর্ণনাটি আসে তার পরে। ইবন কাসীর, বাগাভী, সা'দী ও মুয়াসসার এখানে বর্ণনাটি আনেনই না। দুই বর্ণনাই যেমন আছে তেমন থাকল, এখানে কোনোটিকে বেছে নেওয়া হলো না। দ্বিতীয় বর্ণনা ধরলেও প্রশ্নটা মুসলিম পাঠককে, তার নিজের মনোযোগ নিয়ে। ইহুদি বা খ্রিস্টানদের তুচ্ছ করার কোনো ভিত্তি এতে নেই। তাদের সঙ্গে তো ২৯:৪৬ সবচেয়ে সুন্দরভাবে কথা বলতে বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Needing Nothing in Its Place",
+          "bn": "এর বদলে আর কিছু লাগে না"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi links the verse to a hadith whose wording is given in the reflection on 15:88 (al-Bukhari 7527). Its verb is yataghanna. He explains it as finding the Qur'an enough in place of anything else, and he says this is how al-Bukhari understood our verse. The Sahih has the same gloss beside a closely related hadith, and there it is Sufyan's: yastaghni bihi, he finds in it freedom from need (5024). That rendering of his Arabic is our own; the published English words it differently.",
+            "bn": "কুরতুবী আয়াতটিকে এক হাদীসের সঙ্গে মেলান, যার কথাগুলো দেওয়া আছে ১৫:৮৮-এর লেখায় (বুখারী ৭৫২৭)। হাদীসটির ক্রিয়া ইয়াতাগান্না। তিনি এর অর্থ করেন, অন্য সবকিছুর বদলে কুরআনকেই যথেষ্ট পাওয়া, আর বলেন, বুখারীও আমাদের আয়াতটি এভাবেই বুঝেছেন। সহীহ বুখারীতে খুব কাছাকাছি আরেক হাদীসের পাশে একই ব্যাখ্যা আছে, আর সেখানে কথাটি সুফিয়ানের: ইয়াসতাগনী বিহি, কুরআন পেয়ে সে অভাবমুক্ত হয় (৫০২৪)। তাঁর আরবি কথার এই অনুবাদ আমাদের নিজেদের, প্রকাশিত ইংরেজি অনুবাদে কথাটি অন্যভাবে আছে।"
+          },
+          {
+            "en": "The other sense of the verb is about the voice. The published English has reciting in a pleasant tone, and a companion of the narrator explains it as reciting aloud (5023); the reflection on 84:1 gives that wording. Both senses are left standing, and neither is chosen here. What al-Qurtubi calls error and loss is raghba 'anhu, turning away from the Qur'an to something else. We take that to concern preference. We find nothing in it against other books, study, a teacher, a doctor or the Sunnah.",
+            "bn": "ক্রিয়াটির অন্য অর্থ কণ্ঠ নিয়ে। প্রকাশিত ইংরেজি অনুবাদে আছে সুন্দর সুরে পড়া, আর বর্ণনাকারীর এক সঙ্গী এর ব্যাখ্যা করেন উঁচু গলায় পড়া (৫০২৩)। সেই কথাগুলো আছে ৮৪:১-এর লেখায়। দুই অর্থই যেমন আছে তেমন থাকল, এখানে কোনোটিকে বেছে নেওয়া হলো না। কুরতুবী যাকে ভ্রান্তি ও ক্ষতি বলেন তা হলো রাগবা আনহু, কুরআন থেকে মুখ ফিরিয়ে অন্য কিছুর দিকে যাওয়া। আমরা বুঝি, কথাটা কোনটাকে বেশি দাম দিই তা নিয়ে। অন্য বই, পড়াশোনা, শিক্ষক, চিকিৎসক বা সুন্নাহর বিরুদ্ধে এতে আমরা কিছু পাই না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy First, Reminder Beside It",
+          "bn": "আগে রহমত, পাশে উপদেশ"
+        },
+        "p": [
+          {
+            "en": "Inna fi dhalika la-rahmatan wa-dhikra: in that there is a mercy and a reminder. In what? In this Book, says at-Tabari; in the Qur'an, say al-Qurtubi and Ibn Kathir; in the sending down of the Qur'an, says al-Baghawi. The mercy is described in several ways. For Ibn Kathir it is making the truth clear and removing falsehood. The Muyassar and al-Qurtubi say mercy in this world and the next, and al-Qurtubi adds a view that it is rescue from misguidance in this world. As-Sa'di speaks of abundant knowledge, hearts and souls made pure, and character made complete.",
+            "bn": "ইন্না ফী যালিকা লা-রাহমাতাওঁ ওয়া যিকরা: এতে অবশ্যই রহমত ও উপদেশ আছে। কিসে আছে? তাবারী বলেন, এই কিতাবে। কুরতুবী ও ইবন কাসীর বলেন, কুরআনে। বাগাভী বলেন, কুরআন নাযিল করার মধ্যে। রহমতটি কী, তার বর্ণনা কয়েক রকম। ইবন কাসীরের কাছে তা হলো সত্যকে স্পষ্ট করা আর মিথ্যাকে সরিয়ে দেওয়া। মুয়াসসার ও কুরতুবী বলেন, দুনিয়া ও আখিরাত দুই জায়গার রহমত। কুরতুবী আরেকটি মতও যোগ করেন, দুনিয়ায় গোমরাহি থেকে উদ্ধার করাই সেই রহমত। সা'দী বলেন প্রচুর ইলমের কথা, অন্তর ও রূহের পরিশুদ্ধির কথা, চরিত্র পূর্ণ হওয়ার কথা।"
+          },
+          {
+            "en": "The reminder has its shades too. At-Tabari and the Muyassar tie it to the lessons and admonition by which people take heed, and al-Qurtubi to being guided by it to the truth. Ibn Kathir hears the warning in it, of punishment coming upon those who deny and disobey. Al-Baghawi says for whom it works: whoever believes in it and acts on it. The question was about them, yet the gift is described as for a people who believe. We may notice that the verse names no tribe there, only believing, so anyone who was asked the question could still step into its ending.",
+            "bn": "উপদেশেরও নানা রং আছে। তাবারী ও মুয়াসসার একে মেলান সেই শিক্ষা ও নসিহতের সঙ্গে, যা থেকে মানুষ সাবধান হয়। কুরতুবী মেলান এর মাধ্যমে সত্যের পথ পাওয়ার সঙ্গে। ইবন কাসীর এতে সতর্কবাণী শোনেন, যারা অস্বীকার করে ও অবাধ্য হয় তাদের ওপর শাস্তি নেমে আসার কথা। কার জন্য এটা কাজ করে, বাগাভী তা বলেন: যে এতে ঈমান আনে ও সেই মতো আমল করে। প্রশ্নটা ছিল তাদের নিয়ে, অথচ দানটা বলা হলো যারা ঈমান আনে তাদের জন্য। লক্ষ করা যায়, আয়াত সেখানে কোনো গোত্রের নাম নেয়নি, শুধু ঈমানের কথা বলেছে। যাকে প্রশ্নটি করা হয়েছিল, সে-ও তাই আয়াতের শেষটুকুতে এসে দাঁড়াতে পারত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is It Enough for Me",
+          "bn": "আমার জন্য কি যথেষ্ট"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse questions people of the Prophet's own time. It licenses nothing against any living person or community, and it is no line to throw at someone who sincerely asks for evidence; as-Sa'di's whoever works at seeking the truth describes that very person. Nor does asking for help, or longing for a sign in a hard hour, prove that someone lacks faith.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি প্রশ্ন করছে নবী ﷺ-এর নিজের সময়ের মানুষদের। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। কেউ আন্তরিকভাবে প্রমাণ চাইলে তার দিকে ছুড়ে মারার কথাও এটা নয়। সা'দী যে বলেন, সত্যের খোঁজে যে খাটে, সে তো ঠিক এমন মানুষই। কঠিন সময়ে কেউ সাহায্য চাইলে বা একটা নিদর্শনের জন্য মন কাঁদলে তাতেও প্রমাণ হয় না যে তার ঈমান নেই।"
+          },
+          {
+            "en": "For a believer the question turns inward. I may say the Qur'an is enough and still go to it last. And if I read and feel nothing? The verse says what the Book holds; it sets no feeling that I must have by the end of a page. I can be gentle with myself and come back tomorrow. A small test for today: take one passage I already know, read it slowly, and ask what mercy it holds for me and what it is reminding me to do.",
+            "bn": "ঈমানদারের জন্য প্রশ্নটা ঘুরে আসে নিজের দিকে। মুখে বলতে পারি কুরআনই যথেষ্ট, অথচ তার কাছে যাই সবার পরে। আর যদি পড়ি, কিন্তু মনে কিছুই না জাগে? আয়াতটি বলে কিতাবে কী আছে। পাতা শেষ হতে হতে মনে কী জাগতেই হবে, তা বেঁধে দেয় না। নিজের প্রতি একটু কোমল হয়ে আগামীকাল আবার ফিরে আসতে পারি। ছোট একটা পরীক্ষা আজই করা যায়। জানা একটা অংশ নিয়ে ধীরে ধীরে পড়ি, আর জিজ্ঞেস করি: এতে আমার জন্য কোন রহমত আছে, আর এটা আমাকে কোন কাজের কথা মনে করিয়ে দিচ্ছে?"
+          }
+        ]
+      }
+    ]
+  },
   "29:52": {
     "sections": [
       {

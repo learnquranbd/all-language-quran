@@ -80579,6 +80579,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Name Allah as the source of every good thing you have, thank the people through whom it reached you, and let your use of it agree with what you know.",
     "lessonBn": "যা কিছু ভালো পেয়েছেন, তার উৎস হিসেবে আল্লাহর নাম নিন। যাদের হাত দিয়ে তা এসেছে, তাদেরও ধন্যবাদ দিন। আর যা জানেন, নিয়ামতের ব্যবহারও তার সঙ্গে মিলিয়ে নিন।"
+  },
+  "29:51": {
+    "reflectionEn": "In the verse before, people ask for signs to be sent down. Then comes a question: is it not enough for them that We sent down to you the Book, recited to them? Nothing new is brought out to impress anyone. The verse points to something already in the room, being read aloud. I can own this Book, hear it every day, and still live as if the real help has not arrived. I look for one more speaker, one more coincidence, one more push. The verse ends by saying what the Book holds: a mercy and a reminder, for people who believe. So perhaps what I lack is not another sign. Perhaps I have never stayed with this one long enough to be helped by it.",
+    "reflectionBn": "আগের আয়াতে মানুষ নিদর্শন নামানোর দাবি করে। তারপর আসে একটি প্রশ্ন: তাদের জন্য কি এটুকু যথেষ্ট নয় যে আমি আপনার প্রতি কিতাব নাযিল করেছি, যা তাদের পড়ে শোনানো হয়? কাউকে চমকে দিতে নতুন কিছু হাজির করা হলো না। আয়াতটি দেখিয়ে দিল এমন কিছু, যা আগে থেকেই সামনে আছে, পড়ে শোনানো হচ্ছে। এই কিতাব আমার ঘরে থাকতে পারে, রোজ কানেও আসতে পারে, তবু আমি এমনভাবে চলতে পারি যেন আসল সাহায্যটা এখনো পৌঁছায়নি। আরেকজন বক্তা খুঁজি, আরেকটা কাকতালীয় ঘটনা, আরেকটা ধাক্কা। এই কিতাবে কী আছে, আয়াতের শেষে তা বলা হয়েছে: রহমত আর উপদেশ, যারা ঈমান আনে তাদের জন্য। হয়তো আমার অভাব আরেকটা নিদর্শনের নয়। হয়তো এই নিদর্শনের কাছেই আমি কখনো এতটা সময় থাকিনি যে তা আমার কাজে লাগবে।",
+    "pointsEn": [
+      "What am I still waiting for before I act on something the Qur'an has already made clear to me?",
+      "When I am troubled, where do I turn first, and how far down the list does the Qur'an come?",
+      "Which passage have I heard so many times that I no longer hear it as something said to me?",
+      "Can I name one mercy that reached me through the Qur'an, and one reminder I have been putting off?",
+      "When someone asks me an honest question about faith, do I answer with patience, or do I treat the asking as a fault?"
+    ],
+    "pointsBn": [
+      "কুরআন যে কথা আমার কাছে আগেই পরিষ্কার করে দিয়েছে, তা মেনে চলতে আমি এখনো কিসের অপেক্ষা করছি?",
+      "মন অস্থির হলে আমি সবার আগে কোথায় যাই? সেই তালিকায় কুরআনের জায়গা কত নিচে?",
+      "কোন আয়াতগুলো এতবার শুনেছি যে এখন আর মনে হয় না কথাটা আমাকেই বলা হচ্ছে?",
+      "কুরআনের ভেতর দিয়ে আমার কাছে পৌঁছেছে এমন একটি রহমতের কথা কি বলতে পারি? আর এমন একটি উপদেশ, যা আমি কেবলই পিছিয়ে দিচ্ছি?",
+      "কেউ আন্তরিকভাবে ঈমান নিয়ে প্রশ্ন করলে আমি কি ধৈর্য ধরে জবাব দিই, নাকি প্রশ্ন করাটাকেই দোষ ধরে নিই?"
+    ],
+    "lessonEn": "Before you look for another sign, give the Qur'an already recited to you your full attention, and take from it both its mercy and its reminder.",
+    "lessonBn": "নতুন কোনো নিদর্শন খোঁজার আগে যে কুরআন আপনাকে শোনানো হচ্ছে তাতে পুরো মন দিন, আর তার রহমত ও উপদেশ দুটোই গ্রহণ করুন।"
   }
 };
 
