@@ -1907,6 +1907,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "69:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "When All the Guests Are Seated",
+          "bn": "মেহমানরা সবাই বসার পর"
+        },
+        "p": [
+          {
+            "en": "Kulu wa-shrabu hani'an bima aslaftum fi l-ayyami l-khaliyah: eat and drink in ease, for what you sent ahead in the days gone by. Eight Arabic words, and no speaker is named. Al-Qurtubi and Ibn Kathir supply the missing phrase, this is said to them. At-Tabari goes further and names who says it: their Lord, majestic is His praise. As-Sa'di gives the tone, ikraman, as an honour. The fruit that hangs near belongs to 69:23, and the reflection there describes it; here the guests hear that it is theirs. Several of the longer commentaries read below treat this verse together with those around it.",
+            "bn": "কুলূ ওয়াশরাবূ হানীআন বিমা আসলাফতুম ফিল আইয়ামিল খালিয়া: তৃপ্তির সঙ্গে খাও ও পান করো, বিগত দিনগুলোতে যা আগে পাঠিয়েছিলে তার বদলে। আরবিতে আটটি শব্দ, কিন্তু কে বলছেন তার নাম নেই। কুরতুবী আর ইবন কাসীর উহ্য কথাটুকু বসিয়ে দেন: তাদের এ কথা বলা হবে। তাবারী আরও এগিয়ে বক্তাকেও চিনিয়ে দেন: বলবেন তাদের রব, মহিমান্বিত তাঁর প্রশংসা। সা'দী বলে দেন সুরটা: ইকরামান, সম্মান জানিয়ে। হাতের কাছে ঝুলে থাকা ফলের কথা ৬৯:২৩-এর, সেখানকার ভাবনায় তার বর্ণনা আছে। এখানে মেহমানরা শোনেন, ওসব তাঁদেরই। নিচে যেসব বড় তাফসীরের কথা আসবে, তার কয়েকটি এ আয়াতকে আশপাশের আয়াতের সঙ্গে মিলিয়ে আলোচনা করেছে।"
+          },
+          {
+            "en": "Until now the passage spoke of one man; suddenly it addresses many. The grammar behind that is told at 69:23. Ibn 'Ashur adds a picture. The earlier phrases describe what each person goes through alone as his account is completed. Eat and drink is spoken to the whole company once they have settled in the Garden. It is, he says, like guests arriving at a banquet: each is greeted at the door with words of his own, and when all are seated the host turns to them together with words of honour.",
+            "bn": "এতক্ষণ কথা হচ্ছিল একজনকে নিয়ে, হঠাৎ সম্বোধন হয়ে গেল অনেকের প্রতি। এর ব্যাকরণগত কারণ বলা আছে ৬৯:২৩-এর ভাবনায়। ইবন আশূর এখানে একটি ছবি যোগ করেন। আগের কথাগুলো ছিল হিসাব শেষ হওয়ার সময় প্রত্যেকের একার অবস্থা নিয়ে। আর খাও ও পান করো বলা হচ্ছে গোটা দলকে, জান্নাতে তাঁরা থিতু হওয়ার পর। তাঁর ভাষায়, যেন দাওয়াতে মেহমান আসছেন। দরজায় প্রত্যেককে আলাদা কথায় স্বাগত জানানো হয়। সবাই বসে গেলে মেজবান একসঙ্গে সবার দিকে ফিরে সম্মানের কথা বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Command That Asks for Nothing",
+          "bn": "যে আদেশ কিছুই চায় না"
+        },
+        "p": [
+          {
+            "en": "Kulu is an imperative, and ar-Razi asks what kind of command it can be. Some said it neither obliges nor recommends, because the Hereafter is not an abode of duties. Others said it would not be far-fetched to call it a recommendation, if its purpose is to honour that person and bring joy into his heart. He records both and does not choose. Either way, and this is the article's own remark, a form of speech that in this world usually asks something of us is used here only to give.",
+            "bn": "কুলূ আদেশসূচক ক্রিয়া। রাযী প্রশ্ন তোলেন, এটা কেমন আদেশ? কেউ বলেছেন, এতে ফরযও হয় না, মুস্তাহাবও হয় না, কারণ আখিরাত দায়িত্ব চাপানোর জায়গা নয়। আবার কেউ বলেছেন, একে মুস্তাহাব বলা অসম্ভব কিছু নয়, যদি উদ্দেশ্য হয় মানুষটিকে সম্মান দেওয়া আর তার মনে আনন্দ ঢেলে দেওয়া। রাযী দুটো মতই তুলে ধরেন, কোনোটি বেছে নেন না। যেটাই ধরি, এই লেখার নিজের কথা হলো: যে ভঙ্গির কথা দুনিয়ায় সাধারণত আমাদের কাছে কিছু চায়, এখানে তা এসেছে শুধু দেওয়ার জন্য।"
+          },
+          {
+            "en": "Al-Biqa'i asks why it is said aloud at all. To show, he answers, that nothing stands in the way, and that the Owner of the Garden is pleased, so that no thought of danger troubles their life there. He also notices what is missing: the verse never says what to eat. He takes the silence as making it general, so that no one imagines something has been held back. As-Sa'di fills the gap in the same spirit, with every delicious food and every drink one could long for.",
+            "bn": "কথাটা মুখ ফুটে বলারই বা দরকার কী? বিকাঈর উত্তর: যাতে বোঝা যায়, কোনো বাধা নেই, আর জান্নাতের মালিক সন্তুষ্ট। তখন কোনো বিপদের ভাবনা এসে তাদের সুখ নষ্ট করে না। কী বলা হয়নি, সেটাও তাঁর চোখে পড়ে: কী খাবে, আয়াত তা বলেনি। তাঁর মতে এই নীরবতা কথাটাকে ব্যাপক করে দেয়, যেন কেউ না ভাবে যে কিছু একটা বাদ রাখা হয়েছে। সা'দীও একই সুরে ফাঁকটা ভরেন: সব রকম সুস্বাদু খাবার, আর মন চায় এমন সব পানীয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Describing the Meal, Blessing the Guests",
+          "bn": "খাবারের গুণ, নাকি মেহমানের জন্য শুভকামনা"
+        },
+        "p": [
+          {
+            "en": "Hani'an can be heard in two ways, and az-Zamakhshari sets them side by side. It may describe the eating and drinking: eat and drink with an eating and drinking that is wholesome. Or it may stand for a whole wish, may it be wholesome to you. An-Nasafi, al-Baydawi and Abu as-Su'ud repeat the pair without deciding. Al-Qurtubi, on the same word in 52:19, quotes az-Zajjaj leaning to the second: may what you have come to bring you ease. So the word either praises the meal or blesses the people at it.",
+            "bn": "হানীআন শব্দটি দুভাবে শোনা যায়। যামাখশারী দুটোই পাশাপাশি রাখেন। হতে পারে এটি খাওয়া আর পান করার বর্ণনা: এমন খাওয়া, এমন পান, যা তৃপ্তির। আবার হতে পারে গোটা একটা শুভকামনা: এ তোমাদের জন্য তৃপ্তির হোক। নাসাফী, বায়দাবী ও আবুস সুঊদ দুটি ব্যাখ্যাই আনেন, ফয়সালা দেন না। ৫২:১৯ আয়াতে একই শব্দের আলোচনায় কুরতুবী যাজ্জাজের কথা তোলেন, যা দ্বিতীয়টির দিকে ঝোঁকে: তোমরা যেখানে এসে পৌঁছেছ, তা তোমাদের তৃপ্তি দিক। তাহলে শব্দটি হয় খাবারের প্রশংসা, নয় তো খেতে বসা মানুষদের প্রতি শুভকামনা।"
+          },
+          {
+            "en": "Whichever it is, the commentators explain it by what is absent. At-Tabari says they are not harmed by what they eat or drink, and have no need afterwards to relieve themselves. Al-Baghawi, on 52:19, says its after-effects are safe, with no indigestion and no sickness. Al-Biqa'i adds no headache, no heaviness, no weakness. At 13:35 the reflection quotes a hadith from Sahih Muslim (2835) on how the people of the Garden eat and drink without such burdens; the commentaries read here do not bring it under this verse.",
+            "bn": "যে অর্থই নিই, তাফসীরকারেরা শব্দটি বোঝান কী নেই তা দিয়ে। তাবারী বলেন, যা তারা খাবে বা পান করবে তাতে কোনো কষ্ট হবে না, এরপর শৌচের প্রয়োজনও পড়বে না। ৫২:১৯ আয়াতে বাগাভী বলেন, এর পরিণাম নিরাপদ, বদহজম নেই, অসুখও নেই। বিকাঈ যোগ করেন, মাথাব্যথা নেই, শরীর ভারী হওয়া নেই, দুর্বলতা নেই। জান্নাতবাসীরা এসব ঝামেলা ছাড়াই কীভাবে খায় ও পান করে, সে বিষয়ে সহীহ মুসলিমের (২৮৩৫) একটি হাদীস উদ্ধৃত হয়েছে ১৩:৩৫-এর ভাবনায়। এখানে পড়া তাফসীরগুলো এই আয়াতের নিচে হাদীসটি আনেনি।"
+          },
+          {
+            "en": "Two more shades are recorded. As-Samarqandi first says pleasant, with no illness in it, then adds under it is said: lawful, with no sin in it. And among the glosses al-Qurtubi lists at 52:19 is you will not die, with its reason: whatever does not last, or whatever a person does not last to enjoy, is already spoiled. The best meal of this life ends, and so do we. On that reading, ease is not complete until nobody has to leave the table.",
+            "bn": "আরও দুটি অর্থের কথা পাওয়া যায়। সামারকান্দী প্রথমে বলেন, ভালো, যাতে কোনো রোগ নেই। তারপর 'বলা হয়' কথাটি দিয়ে যোগ করেন: হালাল, যাতে কোনো গুনাহ নেই। আর ৫২:১৯ আয়াতে কুরতুবী যে ব্যাখ্যাগুলো গুনে দেন, তার একটি হলো, তোমরা মরবে না। সঙ্গে কারণও আছে: যা টেকে না, কিংবা যা ভোগ করার জন্য মানুষ নিজেই টেকে না, তার স্বাদ আগেই নষ্ট। দুনিয়ার সেরা খাবারও ফুরায়, আমরাও ফুরাই। এ ব্যাখ্যায় তৃপ্তি তখনই পুরো হয়, যখন দস্তরখান ছেড়ে কাউকে আর উঠে যেতে হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word Shared With Lending",
+          "bn": "ধার দেওয়ার সঙ্গে মেলে যে শব্দ"
+        },
+        "p": [
+          {
+            "en": "Aslaftum is commonly explained as you put forward. Ar-Razi opens it further. In the language, he says, islaf means putting forward something you hope will come back to you with good, so it is like making a loan; people say aslafa of someone who has paid his money in advance for a thing. Ibn 'Ashur says the same from another side: to make something come early, ahead of its time, so that it is there when it is needed. From this, he notes, salaf became a word for a loan.",
+            "bn": "আসলাফতুম শব্দের সাধারণ ব্যাখ্যা হলো, তোমরা আগে পাঠিয়েছ। রাযী আরেকটু খুলে বলেন। ভাষায় ইসলাফ মানে এমন কিছু আগাম দেওয়া, যা ভালো কিছু নিয়ে ফিরে আসবে বলে আশা করা যায়। তাই এটি ধার দেওয়ার মতো। কেউ কোনো জিনিসের জন্য আগেই টাকা দিয়ে রাখলে আরবরা আসলাফা বলে। ইবন আশূর অন্য দিক থেকে একই কথা বলেন: কোনো কিছুকে তার সময়ের আগেই এগিয়ে দেওয়া, যেন দরকারের সময় তা হাতের কাছে থাকে। তিনি জানান, এখান থেকেই ধারের একটি নাম হয়েছে সালাফ।"
+          },
+          {
+            "en": "What was paid in? Al-Biqa'i answers: what you gave from yourselves, willingly, for your hereafter, of the works of the heart, the body and wealth, and also what you left behind of this world. As-Sa'di too counts giving up bad deeds alongside doing good ones. The image has a limit, and the article states it as its own caution: a human lender meets a borrower's need, while Allah needs nothing from us. The reflection on 2:245 follows the Qur'an's own language of a loan to Him.",
+            "bn": "আগাম কী দেওয়া হয়েছিল? বিকাঈর উত্তর: আখিরাতের জন্য নিজেদের ভেতর থেকে খুশিমনে যা দিয়েছ, মনের আমল, শরীরের আমল, সম্পদের আমল, আর দুনিয়ার যা ছেড়ে এসেছ তাও। সা'দীও ভালো কাজ করার পাশাপাশি মন্দ কাজ ছেড়ে দেওয়াকে গণনায় রাখেন। উপমাটির একটা সীমা আছে, আর সেই সতর্কতা এই লেখার নিজের: মানুষ যাকে ধার দেয়, তার অভাব মেটে। অথচ আমাদের কাছে আল্লাহর কোনো প্রয়োজন নেই। আল্লাহকে ঋণ দেওয়ার যে ভাষা কুরআন নিজে ব্যবহার করে, তার আলোচনা আছে ২:২৪৫-এর ভাবনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Khaliyah: Gone By, or Emptied",
+          "bn": "খালিয়া: বিগত, নাকি খালি করা"
+        },
+        "p": [
+          {
+            "en": "Nearly every commentary read here explains al-ayyam al-khaliyah as the past days, meaning the days of this world. Ar-Razi points to the same verb in 46:17, generations have passed before me, and in 2:134, that is a nation that has passed. Ibn 'Atiyya explains the viewpoint: they are called past because in the Hereafter they will have gone and vanished. Ibn 'Ashur traces the word to khuluww, being vacant and being far away. The reflection on 69:23 gives Qatada's use of it, as advice to people whose days are still running.",
+            "bn": "এখানে পড়া প্রায় সব তাফসীরেই আল আইয়ামুল খালিয়া মানে বিগত দিন, অর্থাৎ দুনিয়ার দিনগুলো। রাযী একই ক্রিয়া দেখান ৪৬:১৭ আয়াতে, আমার আগে বহু প্রজন্ম গত হয়েছে, আর ২:১৩৪ আয়াতে, সে এক উম্মত, যা গত হয়েছে। কোথায় দাঁড়িয়ে কথাটা বলা, ইবন আতিয়্যা তা বুঝিয়ে দেন: আখিরাতে পৌঁছে দেখা যাবে দিনগুলো চলে গেছে, মিলিয়ে গেছে, তাই এগুলো বিগত। ইবন আশূর শব্দটিকে মেলান খুলুও-এর সঙ্গে, যার অর্থ ফাঁকা হওয়া ও দূরে থাকা। যাদের দিন এখনো চলছে, তাদের প্রতি উপদেশ হিসেবে কাতাদা কথাটি কীভাবে কাজে লাগান, তা আছে ৬৯:২৩-এর ভাবনায়।"
+          },
+          {
+            "en": "Al-Alusi passes on two further readings, each under it is said, and both lean on emptiness. In one, the days of this world are khaliyah because they are empty of true pleasures. In the other, they are the days you yourselves emptied of the self's desires. Al-Biqa'i keeps the sense of past and adds to it days with nothing to distract from worship, and he includes the person who works for a living in moderation, to help others and not be a burden on them. By his account, an ordinary working day can be such a day.",
+            "bn": "আলূসী আরও দুটি ব্যাখ্যা তুলে দেন, দুটিই 'বলা হয়' কথাটি দিয়ে, আর দুটিই শূন্যতার দিকে ঝোঁকে। একটিতে দুনিয়ার দিনগুলো খালিয়া, কারণ আসল স্বাদ থেকে সেগুলো খালি। অন্যটিতে এগুলো সেই দিন, যা তোমরা নিজেরাই নফসের চাহিদা থেকে খালি রেখেছিলে। বিকাঈ বিগত অর্থটি রেখেই যোগ করেন এমন দিনের কথা, যেখানে ইবাদত থেকে মন সরানোর কিছু নেই। এর মধ্যে তিনি সেই মানুষকেও ধরেন, যে মাঝারি মাত্রায় রুজির জন্য খাটে, যাতে অন্যের উপকার হয় আর সে নিজে কারও বোঝা না হয়। তাঁর কথা ধরলে, কাজেকর্মে কাটা সাধারণ একটা দিনও এমন দিন হতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fasting, or Every Good Deed",
+          "bn": "শুধু রোযা, নাকি সব নেক আমল"
+        },
+        "p": [
+          {
+            "en": "One early reading names the deed. Abu Hayyan gives it from Mujahid, Ibn Jubayr, Waki' and 'Abd al-'Aziz ibn Rufay': these are the days of fasting. An-Nasafi reports from Ibn 'Abbas (RA), without a chain, that the verse is about those who fast. Al-Kalbi's reasoning is in ar-Razi: since they are told to eat and drink, the words must suit people who once held back from food and drink in obedience to Allah. An-Nasafi puts the exchange simply: eat and drink, in place of what you gave up for Allah's sake.",
+            "bn": "আগের যুগের একটি ব্যাখ্যা আমলটির নাম বলে দেয়। আবু হাইয়ান তা আনেন মুজাহিদ, ইবন জুবাইর, ওয়াকী' ও আবদুল আযীয ইবন রুফাই' থেকে: এগুলো রোযার দিন। নাসাফী সনদ ছাড়া ইবন আব্বাস (রাঃ) থেকে জানান, আয়াতটি রোযাদারদের নিয়ে। কালবীর যুক্তি পাওয়া যায় রাযীর কাছে: তাদের যেহেতু খেতে আর পান করতে বলা হচ্ছে, কথাটা তাদেরই মানায়, যারা একদিন আল্লাহর আনুগত্যে খাবার ও পানীয় থেকে বিরত থেকেছিল। বদলটা নাসাফী সহজ কথায় বলেন: আল্লাহর জন্য যা ছেড়েছিলে, তার জায়গায় আজ খাও, পান করো।"
+          },
+          {
+            "en": "Others keep the door wide. Ibn 'Atiyya knows the fasting report and says that taking the words to cover all deeds is more fitting and better. Abu Hayyan and al-Alusi, having passed the report on, both say that the general sense is what the words plainly suggest. As-Sa'di simply lists prayer, fasting, charity, Hajj, kindness to people, remembrance and turning back to Allah. So the two sides do not disagree about whether fasting counts. They differ over whether the verse means it in particular, and this page leaves that where they left it.",
+            "bn": "অন্যরা দরজাটা চওড়া রাখেন। রোযার বর্ণনাটি ইবন আতিয়্যার জানা। তবু তিনি বলেন, কথাটাকে সব আমলের জন্য ধরাই বেশি উপযুক্ত, বেশি সুন্দর। আবু হাইয়ান ও আলূসী বর্ণনাটি তুলে দিয়ে দুজনেই বলেন, বাহ্যত অর্থটা ব্যাপক। সা'দী সোজা তালিকা দেন: নামায, রোযা, সদকা, হজ, মানুষের প্রতি ভালো ব্যবহার, আল্লাহর জিকির, তাঁর দিকে ফিরে আসা। রোযা যে এর মধ্যে পড়ে, তা নিয়ে তাই দুই পক্ষে মতভেদ নেই। মতভেদ এই নিয়ে যে, আয়াতটি আলাদা করে রোযাকেই বুঝিয়েছে কি না। তাঁরা যেখানে রেখে গেছেন, এ লেখাও কথাটা সেখানেই রেখে দেয়।"
+          },
+          {
+            "en": "Two reports travel with the fasting reading, one about what Allah will say to those who fasted and one about a table laid for them. The commentaries that carry them here give no grading, so they are only mentioned. A general hadith in Sahih Muslim (1151), not tied to this verse, speaks of the fast itself: fasting is for Allah and He rewards it, and the one who fasts has a joy when the fast is broken and another on meeting the Lord. The reflection on 39:10 quotes it.",
+            "bn": "রোযার ব্যাখ্যার সঙ্গে দুটি বর্ণনাও চলে আসে। একটি রোযাদারদের আল্লাহ কী বলবেন তা নিয়ে, অন্যটি তাদের জন্য পাতা এক দস্তরখান নিয়ে। যে তাফসীরগুলোতে এখানে এগুলো পাওয়া গেছে, সেগুলো কোনো মান বলে না। তাই শুধু উল্লেখটুকুই থাকল। রোযা নিয়ে সহীহ মুসলিমে (১১৫১) একটি সাধারণ হাদীস আছে, যা এ আয়াতের সঙ্গে বাঁধা নয়। তার সারকথা, রোযা আল্লাহর জন্য, প্রতিদান তিনিই দেন। আর রোযাদারের এক আনন্দ ইফতারের সময়, আরেক আনন্দ রবের সঙ্গে সাক্ষাতে। হাদীসটি উদ্ধৃত হয়েছে ৩৯:১০-এর ভাবনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Shepherd Racing His Days",
+          "bn": "দিনের সঙ্গে পাল্লা দেওয়া রাখাল"
+        },
+        "p": [
+          {
+            "en": "Under this verse as-Suyuti places a story from al-Bayhaqi, told by Nafi'. It is a report about a Companion, not a saying of the Prophet ﷺ, and as-Suyuti gives no grading. Ibn 'Umar (RA) had gone out near Madinah with some companions, and they had spread their food when a shepherd passed and greeted them. Ibn 'Umar invited him to eat. I am fasting, said the shepherd. Ibn 'Umar asked: on a day of such burning heat, in these hills, behind these sheep? By Allah, he answered, I am racing to use my passing days, ayyami al-khaliyah.",
+            "bn": "এ আয়াতের নিচে সুয়ূতী বায়হাকী থেকে একটি ঘটনা আনেন, বর্ণনা করেছেন নাফি'। এটি একজন সাহাবীকে নিয়ে বর্ণনা, নবী ﷺ-এর বাণী নয়, আর সুয়ূতী এর কোনো মান উল্লেখ করেননি। ইবন উমর (রাঃ) কয়েকজন সঙ্গী নিয়ে মদীনার আশপাশে কোথাও বেরিয়েছিলেন। খাবার বিছানো হয়েছে, এমন সময় এক রাখাল পাশ দিয়ে যেতে যেতে সালাম দিলেন। ইবন উমর তাঁকে খেতে ডাকলেন। রাখাল বললেন, আমি রোযা আছি। ইবন উমর জিজ্ঞেস করলেন, এমন আগুনঝরা গরমের দিনে, এই পাহাড়ে, এই ভেড়ার পালের পেছনে? তিনি বললেন, আল্লাহর কসম, আমি আমার চলে যাওয়া দিনগুলোকে, আইয়ামিয়াল খালিয়াকে, কাজে লাগাতে ছুটছি।"
+          },
+          {
+            "en": "Wanting to test his scruples, Ibn 'Umar (RA) offered to buy a sheep and give him some of the meat to break his fast with. They are not mine, he said; they are my master's. And what could your master do, if you told him the wolf had eaten it? The shepherd turned away, raising his finger to the sky: then where is Allah? Ibn 'Umar kept repeating those words. Back in Madinah he bought flock and shepherd from the master, freed the man and gave him the sheep. This page adds its own note: it is one man's choice, and asks nobody to fast where it would harm them.",
+            "bn": "ইবন উমর (রাঃ) তাঁর পরহেজগারি যাচাই করতে চাইলেন। বললেন, একটা ভেড়া আমাদের কাছে বেচো, গোশতের ভাগ তোমাকেও দেব, তা দিয়ে ইফতার করবে। রাখাল বললেন, এগুলো আমার নয়, আমার মনিবের। ইবন উমর বললেন, যদি বলো নেকড়ে খেয়ে ফেলেছে, মনিব আর কী করবেন? রাখাল আকাশের দিকে আঙুল তুলে মুখ ফিরিয়ে চলে গেলেন, বলতে বলতে: তাহলে আল্লাহ কোথায়? ইবন উমর কথাটা বারবার আওড়াতে থাকলেন। মদীনায় ফিরে তিনি মনিবের কাছ থেকে ভেড়ার পাল আর রাখাল দুটোই কিনে নিলেন, মানুষটিকে মুক্ত করে দিলেন, আর ভেড়াগুলো তাঁকেই দিয়ে দিলেন। এ লেখার নিজের একটি কথা: এটি একজন মানুষের নিজের বেছে নেওয়া পথ। যেখানে রোযা শরীরের ক্ষতি করবে, সেখানে কাউকে রোযা রাখতে এ ঘটনা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Name, Then Everyone",
+          "bn": "একটি নাম, তারপর সবাই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi relates from ad-Dahhak and Muqatil that this came down about Abu Salama 'Abdullah ibn 'Abd al-Asad (RA), of Makhzum. He cites no chain and no grading, so the report stays a report. Then he widens it: the meaning takes in all the people of happiness, and his proof is the plural of this very verse, eat and drink. As-Samarqandi also records the view that the passage is about all believers. It names nobody living. Who will hear these words is known to Allah, and no reader can hand them out or withhold them.",
+            "bn": "দাহহাক ও মুকাতিল থেকে কুরতুবী বর্ণনা করেন, এ আয়াত নাযিল হয়েছিল মাখযূম গোত্রের আবু সালামা আবদুল্লাহ ইবন আবদুল আসাদ (রাঃ)-কে নিয়ে। কোনো সনদ বা মান তিনি দেন না, তাই বর্ণনাটি বর্ণনা হয়েই থাকে। এরপর তিনি পরিধি বাড়ান: অর্থটা সব সৌভাগ্যবান মানুষকে জড়িয়ে নেয়। তাঁর প্রমাণ এই আয়াতেরই বহুবচন, খাও ও পান করো। সামারকান্দীও একটি মত তুলে ধরেন যে, কথাটা সব মুমিনকে নিয়ে। আয়াত জীবিত কারও নাম নেয় না। এ কথা কারা শুনবে, তা আল্লাহ জানেন। কোনো পাঠক তা কাউকে বিলিয়েও দিতে পারে না, কারও কাছ থেকে কেড়েও নিতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told It Is Yours, Given Freely",
+          "bn": "তোমারই বলা হলো, তবু দান"
+        },
+        "p": [
+          {
+            "en": "Why mention deeds at such a moment? Al-Biqa'i hears an added pleasure in it: people love best to eat what their own hands have earned, and here no creature can claim to have done them a favour. As-Sa'di calls deeds a cause Allah made for entering Paradise. Ibn Kathir guards the other side. The words are said out of grace and kindness, he writes, and he sets beside them the Prophet's ﷺ teaching that nobody's deeds will bring him into Paradise without Allah's mercy. The reflections on 69:23 and 5:10 quote it, in two of al-Bukhari's wordings. The deed is named, and the gift stays a gift.",
+            "bn": "এমন মুহূর্তে তাদের আমলের কথা তোলা কেন? বিকাঈ এতে বাড়তি এক আনন্দ শোনেন: মানুষ সবচেয়ে ভালোবাসে নিজের হাতের কামাই খেতে, আর এখানে কোনো সৃষ্টি এসে বলতে পারে না যে সে দয়া করেছে। সা'দী বলেন, আমলকে আল্লাহ জান্নাতে প্রবেশের একটি কারণ বানিয়েছেন। অন্য দিকটা আগলে রাখেন ইবন কাসীর। তিনি লেখেন, কথাগুলো বলা হবে অনুগ্রহ আর দয়া থেকে। পাশে রাখেন নবী ﷺ-এর শিক্ষা: আল্লাহর রহমত ছাড়া কারও আমল তাকে জান্নাতে ঢোকাবে না। বুখারীর দুই রকম শব্দে হাদীসটি উদ্ধৃত আছে ৬৯:২৩ ও ৫:১০-এর ভাবনায়। আমলের নাম নেওয়া হলো, কিন্তু দান দানই রইল।"
+          },
+          {
+            "en": "For some readers food is not a simple joy. There may be an illness, a pregnancy, old age, a long struggle with eating, or an empty kitchen. Nothing in this verse measures a person by appetite or by the ability to fast; as-Sa'di's list has room for a prayer, a kind word, a remembrance whispered in bed. So take care of the body you were given, without guilt. And if there is food to spare tonight, send a plate to someone who has none. The day will be gone by morning, and the plate will have gone ahead.",
+            "bn": "সব পাঠকের কাছে খাবার সহজ আনন্দ নয়। কারও অসুখ আছে, কেউ গর্ভবতী, কারও বয়স হয়েছে, কারও খাওয়া নিয়ে বহুদিনের লড়াই, কারও রান্নাঘর খালি। এ আয়াতের কোথাও মানুষকে মাপা হয়নি তার ক্ষুধা দিয়ে বা রোযা রাখার সামর্থ্য দিয়ে। সা'দীর তালিকায় জায়গা আছে একটি নামাযের, একটু ভালো ব্যবহারের, বিছানায় শুয়ে ফিসফিস করে করা জিকিরের। তাই যে শরীর আপনাকে দেওয়া হয়েছে, অপরাধবোধ ছাড়াই তার যত্ন নিন। আর আজ রাতে ঘরে বাড়তি খাবার থাকলে এক প্লেট পাঠিয়ে দিন এমন কাউকে, যার নেই। সকাল হতে হতে দিনটি চলে যাবে, কিন্তু প্লেটটি আগেই পৌঁছে যাবে।"
+          }
+        ]
+      }
+    ]
+  },
   "69:25": {
     "sections": [
       {

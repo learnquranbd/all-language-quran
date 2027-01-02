@@ -83955,6 +83955,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Watch what you have grown content to leave undone. While missing a good deed still troubles you, do it, and never look down on those who stay behind for a true reason.",
     "lessonBn": "কোন কাজ ফেলে রেখেও আপনি আরামে আছেন, সেদিকে নজর রাখুন। নেক কাজ ছুটে গেলে যতক্ষণ মনে বাধে, উঠে সেটা করে ফেলুন। আর সত্যিকারের কারণে যাঁরা পেছনে থাকেন, তাঁদের কখনো ছোট ভাববেন না।"
+  },
+  "69:24": {
+    "reflectionEn": "The record has been read, the garden has been entered, and now someone is speaking to the guests: eat and drink, in ease. They are not left to wonder whether they may. They are told, kindly and out loud, and told that it is for what they sent ahead in days now past. Much of it may have looked like going without: a meal passed to someone else, an hour given up, a wish held back for Allah's sake. Nothing given for Him turned out to be lost. I am still inside the days this verse calls past. I cannot keep them, but I can send something through them. And when I sit down to eat today, I can remember Who feeds me, and who has no meal tonight.",
+    "reflectionBn": "আমলনামা পড়া শেষ, জান্নাতে ঢোকাও হয়ে গেছে। এবার মেহমানদের উদ্দেশে কথা আসছে: খাও, পান করো, তৃপ্তির সঙ্গে। খাওয়া যাবে কি না, সেই সংকোচে তাদের রাখা হয় না। মমতার সঙ্গে মুখ ফুটে বলে দেওয়া হয়। এও বলা হয়, এ সেই জিনিসের বদলে, যা তোমরা ফেলে আসা দিনগুলোতে আগে পাঠিয়েছিলে। সেদিন হয়তো তার অনেকটাই দেখাত না-পাওয়ার মতো: নিজের খাবার আরেকজনকে তুলে দেওয়া, একটা ঘণ্টা ছেড়ে দেওয়া, আল্লাহর জন্য একটা ইচ্ছা চেপে রাখা। তাঁর জন্য দেওয়া কিছুই হারায়নি। আয়াত যে দিনগুলোকে বিগত বলছে, আমি এখনো তার ভেতরেই আছি। দিন ধরে রাখতে পারি না, কিন্তু দিনের হাতে কিছু পাঠিয়ে দিতে পারি। আজ খেতে বসে মনে করতে পারি, কে আমাকে খাওয়াচ্ছেন, আর আজ রাতে কার ঘরে খাবার নেই।",
+    "pointsEn": [
+      "What have I gone without for Allah's sake, and do I trust that it was received and not lost?",
+      "If today were already one of the days gone by, what would I be glad to have sent through it?",
+      "Which part of my day is empty right now, and what usually rushes in to fill it?",
+      "Who could I invite to eat this week, and could I make them feel honoured rather than merely fed?",
+      "Do I hope for Allah's gift because He is generous, or have I begun to count it as my due?"
+    ],
+    "pointsBn": [
+      "আল্লাহর জন্য আমি কী ছেড়েছি? তা যে হারায়নি, তাঁর কাছে পৌঁছেছে, এই ভরসা কি আমার আছে?",
+      "আজকের দিনটা যদি এখনই বিগত দিন হয়ে যেত, এর হাতে কী পাঠাতে পারলে আমি খুশি হতাম?",
+      "আমার দিনের কোন অংশটা এখন ফাঁকা? আর কোন জিনিস সাধারণত ছুটে এসে সেটা ভরে ফেলে?",
+      "এ সপ্তাহে কাকে খেতে ডাকতে পারি? আর তাকে শুধু খাওয়ানো নয়, সম্মানিত বোধ করানো কি সম্ভব?",
+      "আমি কি আল্লাহর দান চাই তিনি দয়ালু বলে, নাকি মনে মনে সেটাকে নিজের পাওনা ভাবতে শুরু করেছি?"
+    ],
+    "lessonEn": "What you give up for Allah today is not lost; it is sent ahead. Fill your passing days with it, and hope for the welcome as His gift.",
+    "lessonBn": "আজ আল্লাহর জন্য যা ছাড়ছেন তা হারায় না, আগে পৌঁছে যায়। চলে যাওয়া দিনগুলো তা দিয়েই ভরে তুলুন, আর সেদিনের আপ্যায়ন আশা করুন তাঁর দান হিসেবে।"
   }
 };
 
