@@ -3535,6 +3535,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "36:41": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Sky, the Water",
+          "bn": "আকাশের পরে এবার পানি"
+        },
+        "p": [
+          {
+            "en": "Wa-ayatun lahum anna hamalna dhurriyyatahum fi al-fulki al-mashhun: and a sign for them is that We carried their offspring in the laden ship. Eight Arabic words bring the passage down from the sky. 36:40 left each thing swimming in its course; this verse sets a ship on the water. Ma'arif al-Qur'an notes the order: first what was created on the earth, then what is in the heavens, and now divine power over the sea, where heavily laden vessels reach distant places without sinking.",
+            "bn": "ওয়া আয়াতুল লাহুম আন্না হামালনা যুররিয়্যাতাহুম ফিল ফুলকিল মাশহূন: তাদের জন্য আরেক নিদর্শন এই যে, আমি তাদের বংশধরদের বোঝাই জাহাজে বহন করেছি। আরবিতে আটটি শব্দ, আর তাতেই আলোচনা আকাশ থেকে নেমে আসে। ৩৬:৪০ আয়াতে প্রত্যেকে নিজ নিজ কক্ষপথে সাঁতার কাটছিল। এ আয়াত পানিতে ভাসিয়ে দেয় একটি জাহাজ। মাআরিফুল কুরআন ক্রমটা খেয়াল করিয়ে দেয়: আগে জমিনের সৃষ্টি, তারপর আসমানের, আর এখন সাগরের উপর আল্লাহর কুদরত, যেখানে ভারী বোঝাই নৌযান না ডুবে দূর দূরান্তে পৌঁছে যায়।"
+          },
+          {
+            "en": "What kind of sign is it? Al-Qurtubi says the opening words can bear three meanings. It may be a lesson for them, a favour to them or a warning to them, because signs hold all three, and he does not choose. A ship suits each of them: it can be studied, it can be given thanks for, and in 36:43 the water that held it up becomes a threat. That last link is our observation, not his.",
+            "bn": "এ কেমন নিদর্শন? কুরতুবী বলেন, শুরুর কথাটির তিনটি অর্থ হতে পারে। তাদের জন্য শিক্ষা, তাদের উপর নেয়ামত, অথবা তাদের জন্য সতর্কবার্তা। কারণ নিদর্শনে এ তিনটিই থাকে। কোনোটি তিনি বেছে নেন না। জাহাজের সঙ্গে তিনটিই খাপ খায়। একে দেখে শেখা যায়, এর জন্য শোকর করা যায়, আবার ৩৬:৪৩ আয়াতে যে পানি তাকে ভাসিয়ে রেখেছিল সেই পানিই হয়ে ওঠে ভয়ের কারণ। শেষ যোগসূত্রটা আমাদের চোখে পড়া, তাঁর বলা নয়।"
+          },
+          {
+            "en": "Others say what the sign proves. At-Tabari: it is evidence and a mark of Our power over everything We will. Al-Muyassar: it is proof that Allah alone deserves worship and that He is the giver of blessings. As-Sa'di adds that He is the one who turns hardships away, and counts this carrying among His blessings. Ibn Kathir names the particular power, the subjecting of the sea so that it bears ships. First among these, he says, was the ship of Nuh (AS), in which Allah saved him and the believers with him.",
+            "bn": "নিদর্শনটি কী প্রমাণ করে, সেটা বলেন অন্যেরা। তাবারীর ভাষায়, আমি যা কিছু চাই তার সবকিছুর উপর আমার ক্ষমতার দলিল ও আলামত। মুয়াসসার বলে, এ প্রমাণ করে যে ইবাদতের হক একমাত্র আল্লাহর, আর নেয়ামত দেন তিনিই। সা'দী যোগ করেন, বিপদ সরিয়েও দেন তিনি, আর এই বহন করাকে তিনি গোনেন আল্লাহর নেয়ামতের মধ্যে। ইবন কাসীর নির্দিষ্ট কুদরতটির নাম নেন: সাগরকে বশ করে দেওয়া, যাতে সে জাহাজ বয়ে নেয়। তাঁর কথায়, এসবের মধ্যে প্রথমটি নূহ (আঃ)-এর নৌকা, যাতে আল্লাহ তাঁকে ও তাঁর সঙ্গী মুমিনদের বাঁচিয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Among the Surah's Hardest Phrases",
+          "bn": "সূরার কঠিনতম কথাগুলোর একটি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi calls this phrase one of the most difficult in the surah, and gives the reason in a clause: because they are the ones carried. A sign is held up for 'them', yet the passengers are called 'their offspring'. If 'them' means the people who were hearing the Qur'an in Makkah, when were their offspring put on a ship, and which ship was it? He sets out four answers one after another, and does not say here which of them he holds.",
+            "bn": "কুরতুবী বলেন, সূরার সবচেয়ে কঠিন কথাগুলোর মধ্যে এটি একটি। কারণটা বলেন ছোট্ট এক বাক্যে: যাদের বহন করা হয়েছে তারা তো এরাই। নিদর্শন দেখানো হচ্ছে 'তাদের', অথচ যাত্রীদের বলা হচ্ছে 'তাদের বংশধর'। 'তারা' যদি মক্কায় বসে কুরআন শোনা মানুষগুলো হয়, তাহলে তাদের বংশধরদের জাহাজে তোলা হলো কবে? আর সেটা কোন জাহাজ? তিনি একে একে চারটি জবাব সাজিয়ে দেন। নিজে কোনটি মানেন, এখানে তা বলেন না।"
+          },
+          {
+            "en": "In the first answer the two pronouns point to different people. The sign is for the people of Makkah, but those carried are the offspring of past generations. Al-Qurtubi says al-Mahdawi mentioned it, and that an-Nahhas related it from 'Ali ibn Sulayman, whom he heard say it. On this answer the ship is that of Nuh (AS). At-Tabari does not stop over the pronoun. He says that those meant are the ones of Adam's children who were saved in Nuh's ship. Al-Muyassar's wording is close to his.",
+            "bn": "প্রথম জবাবে দুই সর্বনাম দুই দল মানুষের দিকে যায়। নিদর্শনটি মক্কাবাসীর জন্য, কিন্তু বহন করা হয়েছিল অতীত প্রজন্মগুলোর বংশধরদের। কুরতুবী বলেন, কথাটি মাহদাভী উল্লেখ করেছেন। আর নাহহাস এটি বর্ণনা করেছেন আলী ইবন সুলায়মান থেকে, নিজের কানে তাঁকে বলতে শুনে। এ জবাবে জাহাজটি নূহ (আঃ)-এর। তাবারী সর্বনাম নিয়ে থামেন না। তিনি বলেন, এখানে উদ্দেশ্য আদমসন্তানদের মধ্যে যারা নূহের নৌকায় বেঁচে গিয়েছিল তারা। মুয়াসসারের কথাও তাঁর কাছাকাছি।"
+          },
+          {
+            "en": "In the second, both pronouns stay with the people of Makkah, and the offspring are their own children and the weak among them. The ship is then no single vessel. Fulk becomes a noun for the whole kind, and the verse tells of Allah's gentleness and favour in creating ships to carry those for whom walking and riding are hard. Al-Qurtubi names no holder for this answer.",
+            "bn": "দ্বিতীয় জবাবে দুটি সর্বনামই মক্কাবাসীর, আর বংশধর মানে তাদের নিজেদের সন্তান ও দুর্বল মানুষেরা। তখন জাহাজ আর নির্দিষ্ট একটি থাকে না। ফুলক হয়ে যায় গোটা জাতের নাম। আয়াত তখন শোনায় আল্লাহর মমতা আর অনুগ্রহের কথা: তিনি জাহাজ সৃষ্টি করেছেন, যাতে এমন মানুষদের বয়ে নেওয়া যায় যাদের জন্য হাঁটা বা সওয়ার হওয়া কষ্টকর। এ জবাব কার, কুরতুবী সে নাম দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Ancestors Are Called Offspring",
+          "bn": "পূর্বপুরুষের নাম যখন বংশধর"
+        },
+        "p": [
+          {
+            "en": "In the third answer, offspring means the fathers and grandfathers, whom Allah carried in the ship of Nuh (AS). Al-Qurtubi gives it from Abu 'Uthman: fathers are dhurriyya and sons are dhurriyya, and this verse is the evidence. The explanation offered is that fathers bear the name because the sons were brought forth, dhara'a, from them. Al-Baghawi reads it so: what is meant is the fathers and grandfathers, and the name falls on fathers as it falls on children. Ibn Kathir's Arabic gloss is a single word, aba'ahum, their fathers.",
+            "bn": "তৃতীয় জবাবে বংশধর মানে বাপ-দাদারা, যাদের আল্লাহ নূহ (আঃ)-এর নৌকায় বহন করেছিলেন। কুরতুবী এটি আনেন আবু উসমানের নামে: বাপেরাও যুররিয়্যা, সন্তানেরাও যুররিয়্যা, আর তার দলিল এই আয়াত। ব্যাখ্যা দেওয়া হয়েছে এভাবে: বাপদের এ নামে ডাকা হয়, কারণ সন্তানদের সৃষ্টি (যারাআ) তাদের থেকেই। বাগাভীও এভাবে পড়েন। তাঁর মতে এখানে উদ্দেশ্য বাপ-দাদারা, আর নামটি সন্তানদের বেলায় যেমন খাটে, বাপদের বেলায়ও তেমনি খাটে। ইবন কাসীরের আরবি ব্যাখ্যা মাত্র এক শব্দের: আবাআহুম, তাদের বাপ-দাদারা।"
+          },
+          {
+            "en": "How easily does the word reach backwards? On 2:124, where Ibrahim (AS) asks for leaders from his offspring, al-Qurtubi says the word there means children only, but that it may be used of fathers and children both, and he cites our verse, glossing it as their fathers. As-Sa'di reports here that many commentators take it as their fathers, and says no more. Under 36:42 he gives his objection, that the Qur'an is not known to use the word so. The meaning he came to is told in the reflection on that verse.",
+            "bn": "শব্দটি কি এত সহজে পেছনের দিকে যায়? ২:১২৪ আয়াতে ইবরাহীম (আঃ) নিজের বংশধরদের মধ্য থেকে ইমাম চান। সেখানে কুরতুবী বলেন, ওই জায়গায় শব্দটির অর্থ কেবল সন্তান, তবে বাপ আর সন্তান দুয়ের বেলাতেই এর ব্যবহার হতে পারে। উদাহরণ হিসেবে তিনি আমাদের আয়াতটিই আনেন, আর অর্থ করেন তাদের বাপ-দাদা। সা'দী এখানে শুধু জানান যে অনেক মুফাসসির এর অর্থ করেছেন তাদের বাপ-দাদা, আর কিছু বলেন না। আপত্তিটা তিনি তোলেন ৩৬:৪২ আয়াতে: কুরআনে শব্দটির এমন ব্যবহার জানা যায় না। শেষে তিনি যে অর্থে পৌঁছান, তা আছে ওই আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Baghawi explains how people can be tied to a voyage they never made. These, he says, are from the line of those who were carried with Nuh (AS), and they were in their loins. So the sign belongs to them, since in that sense they were on board. At-Tabari argues in a similar way at 69:11, where the Qur'an says We carried you, and the reflection there sets it out. On this reading a single rescue is counted for ancestor and descendant alike.",
+            "bn": "যে সফরে মানুষ কখনো ছিল না, তার সঙ্গে সে জড়ায় কীভাবে? বাগাভী বুঝিয়ে বলেন: এরা তো নূহ (আঃ)-এর সঙ্গে যাদের বহন করা হয়েছিল তাদেরই বংশ, আর তখন এরা ছিল তাদের পৃষ্ঠদেশে। তাই নিদর্শনটি এদেরও, কারণ ওই অর্থে এরাও জাহাজে ছিল। ৬৯:১১ আয়াতে কুরআন সরাসরি বলে, আমি তোমাদের বহন করেছি। সেখানে তাবারীর যুক্তিও প্রায় এমন, আর ওই আয়াতের আলোচনায় তা খুলে বলা আছে। এভাবে পড়লে একবারের উদ্ধার গোনা হয় পূর্বপুরুষ আর উত্তরপুরুষ দুজনের নামেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Side by Side, Not Ranked",
+          "bn": "পাশাপাশি, কোনো বাছাই ছাড়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi closes with a fourth saying, given from 'Ali ibn Abi Talib (RA) as al-Mawardi mentioned it, with no chain and no grading: the offspring are the drops of seed that Allah carried in the wombs of women, likened to the laden ship. Nothing here rests on it. The other three answers stand side by side: the offspring of earlier generations, the children and the weak of those addressed, and their fathers and grandfathers. In the first and the third the ship is that of Nuh (AS). In the second it is ships as a kind.",
+            "bn": "সবশেষে কুরতুবী চতুর্থ একটি কথা আনেন আলী ইবন আবী তালিব (রাঃ)-এর নামে, যেমনটি মাওয়ার্দী উল্লেখ করেছেন, কোনো সনদ বা মান ছাড়াই: বংশধর মানে শুক্রবিন্দু, যা আল্লাহ নারীদের গর্ভে বহন করেছেন, বোঝাই জাহাজের সঙ্গে তুলনা করে। এর উপর এখানে কিছুই দাঁড় করানো হচ্ছে না। বাকি তিনটি জবাব পাশাপাশি থাকে: আগের প্রজন্মগুলোর বংশধর, সম্বোধিত মানুষদের সন্তান ও দুর্বলেরা, আর তাদের বাপ-দাদা। প্রথম ও তৃতীয় জবাবে জাহাজটি নূহ (আঃ)-এর। দ্বিতীয়টিতে জাহাজের গোটা জাত।"
+          },
+          {
+            "en": "As for the ship, at-Tabari, al-Baghawi, al-Muyassar and Ibn Kathir name that of Nuh (AS), and at-Tabari brings the same from ad-Dahhak, Qatada and Ibn Zayd. Ma'arif al-Qur'an speaks of boats and ships in general, and also names the Ark. None of the commentaries read here settles the matter with a report from the Prophet ﷺ, and this reflection does not choose. What the three answers share is the verb. In each of them the passengers did not carry themselves. Allah says hamalna, We carried.",
+            "bn": "জাহাজটির বেলায় তাবারী, বাগাভী, মুয়াসসার ও ইবন কাসীর নাম নেন নূহ (আঃ)-এর নৌকার। তাবারী একই কথা আনেন দাহহাক, কাতাদা ও ইবন যায়দ থেকেও। মাআরিফুল কুরআন সাধারণভাবে নৌকা আর জাহাজের কথা বলে, আবার নূহ (আঃ)-এর নৌকার নামও নেয়। এখানে পড়া কোনো তাফসীর নবী ﷺ-এর হাদীস এনে বিষয়টির মীমাংসা করে না, আমরাও কোনোটি বেছে নিচ্ছি না। তিনটি জবাবের মিল ক্রিয়াটিতে। কোনোটিতেই যাত্রীরা নিজেদের বয়ে নেয়নি। আল্লাহ বলছেন হামালনা, আমি বহন করেছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recited as One, Recited as Many",
+          "bn": "একবচনে পাঠ, বহুবচনে পাঠ"
+        },
+        "p": [
+          {
+            "en": "The word for offspring is itself recited in two ways, and al-Baghawi names the readers. The people of Madinah and of Sham, and Ya'qub, read dhurriyyaatihim, a plural. The others read dhurriyyatahum, in the singular. He adds the mark by which the ear can tell them apart: whoever makes it plural gives the letter ta a kasra, and whoever does not gives it a fatha. So one reading ends in -tihim and the other in -tahum. The same word is read both ways in 25:74 too.",
+            "bn": "বংশধর শব্দটি নিজেই দুইভাবে পড়া হয়, আর বাগাভী পাঠকদের নাম বলে দেন। মদিনা ও শামের কারীগণ এবং ইয়াকূব পড়েন বহুবচনে, যুররিয়্যা-তিহিম। বাকিরা পড়েন একবচনে, যুররিয়্যাতাহুম। কানে শুনে দুটিকে আলাদা করার চিহ্নও তিনি দেন। যারা বহুবচনে পড়েন তারা 'তা' হরফে যের দেন, আর যারা একবচনে পড়েন তারা দেন যবর। তাই এক পাঠের শেষে শোনা যায় 'তিহিম', অন্যটির শেষে 'তাহুম'। ২৫:৭৪ আয়াতেও একই শব্দ দুইভাবেই পড়া হয়।"
+          },
+          {
+            "en": "Al-Baghawi attaches no difference of meaning to the two. Straight after naming them he gives one explanation, that the offspring are the fathers and grandfathers, and he does not tie it to either form. The other commentaries read here for this verse do not raise the recitation at all. For someone listening in prayer we draw a practical point: an imam who recites the longer form has not slipped, and neither has one who recites the shorter.",
+            "bn": "দুই পাঠের মধ্যে অর্থের কোনো তফাত বাগাভী দেখান না। পাঠকদের নাম বলেই তিনি একটিমাত্র ব্যাখ্যা দেন: বংশধর মানে বাপ-দাদারা। ব্যাখ্যাটিকে কোনো এক পাঠের সঙ্গে বেঁধেও দেন না। এ আয়াতে পড়া অন্য তাফসীরগুলো কিরাআতের কথা তোলেই না। নামাযে দাঁড়িয়ে যিনি শুনছেন, তাঁর জন্য আমরা এখান থেকে একটা কাজের কথা পাই। ইমাম লম্বা রূপটি পড়লে ভুল করেননি, ছোট রূপটি পড়লেও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Full Is Laden",
+          "bn": "বোঝাই মানে কতটা ভরা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's gloss on al-mashhun has two halves, filled and weighed down. Both reach him from Ibn 'Abbas (RA), by separate chains. Sa'id says al-muqar, heavily loaded, and ad-Dahhak says the same. Al-Hasan says loaded. Sa'id ibn Jubayr tells that Ibn 'Abbas asked, do you know what the laden ship is? We said no. He said: it is al-muqar, heavily loaded.",
+            "bn": "মাশহূন শব্দের ব্যাখ্যায় তাবারী দুটি কথা একসঙ্গে বলেন: ভরা, আর ভারে নুয়ে পড়া। দুটিই তাঁর কাছে এসেছে ইবন আব্বাস (রাঃ) থেকে, আলাদা আলাদা সনদে। সাঈদ বলেন আল-মূকার, মানে ভারী বোঝাই, আর দাহহাকও তা-ই বলেন। হাসান বলেন, যাতে মাল তোলা হয়েছে। সাঈদ ইবন জুবায়র শোনান, ইবন আব্বাস জিজ্ঞেস করলেন, তোমরা কি জানো বোঝাই জাহাজ কী? আমরা বললাম, না। তিনি বললেন: আল-মূকার, ভারী বোঝাই।"
+          },
+          {
+            "en": "Ibn Zayd hears something gentler. The laden ship, he says, is the vessel in which Nuh (AS) was, with the offspring who were in it. Mashhun is what has been loaded and fitted so that its people could ride it. They put in it what they wanted, and it may have been full or it may not. On his account the hold need not have been packed to the top. Ibn Kathir describes the load: goods and animals, since Allah had commanded Nuh to carry in it two of every kind.",
+            "bn": "ইবন যায়দ এখানে একটু কোমল অর্থ শোনেন। তিনি বলেন, বোঝাই জাহাজ হলো সেই নৌযান, যাতে নূহ (আঃ) ছিলেন, আর ছিল তার ভেতরের বংশধরেরা। মাশহূন মানে যাতে মাল তোলা হয়েছে, যা গুছিয়ে নেওয়া হয়েছে আরোহীদের চড়ার জন্য। তারা যা চেয়েছে তা-ই তাতে রেখেছে। হয়তো তা পুরো ভরেছিল, হয়তো ভরেনি। তাঁর কথা ধরলে জাহাজ কানায় কানায় ঠাসা হতেই হবে, এমন নয়। বোঝাটা কীসের, ইবন কাসীর তা জানান: মালপত্র আর পশু। কারণ আল্লাহ নূহকে হুকুম করেছিলেন, প্রতিটি জাতের দুটি করে তাতে তুলে নিতে।"
+          },
+          {
+            "en": "Al-Muyassar gives the load a purpose: the ship was filled with the kinds of creatures so that life might continue after the flood. The Qur'an joins the same two words, al-fulk al-mashhun, in 26:119, of the ship in which Nuh (AS) and those with him were saved, and in 37:140, of the ship to which Yunus (AS) fled. As for fulk, al-Qurtubi notes that it can be one ship or many. So the word alone, it seems to us, does not decide between Nuh's ship and ships as a kind.",
+            "bn": "মুয়াসসার এই বোঝার উদ্দেশ্যটাও বলে দেয়। নৌকাটি নানা জাতের সৃষ্টিতে ভরা ছিল, যাতে প্লাবনের পরেও জীবন চলতে থাকে। আল-ফুলক আল-মাশহূন, এই দুটি শব্দ কুরআন একসঙ্গে এনেছে আরও দুই জায়গায়। ২৬:১১৯ আয়াতে সেই নৌকার বেলায়, যাতে নূহ (আঃ) ও তাঁর সঙ্গীরা রক্ষা পেয়েছিলেন। আর ৩৭:১৪০ আয়াতে সেই জাহাজের বেলায়, যার দিকে ইউনুস (আঃ) পালিয়ে গিয়েছিলেন। ফুলক নিয়ে কুরতুবী বলেন, শব্দটি একটি জাহাজও হতে পারে, অনেকগুলোও হতে পারে। তাই আমাদের মনে হয়, নূহের নৌকা, নাকি জাহাজের গোটা জাত, শুধু শব্দ দেখে সে মীমাংসা হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Cannot Walk Far",
+          "bn": "যারা বেশি দূর হাঁটতে পারে না"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an pauses over the children, since those who embarked the Ark, it says, were these very people. Perhaps they are mentioned because children and family place a great weight of responsibility on parents, particularly when they are unable to move about. The sense is then that it was not only they who were riding. Young children were with them, and aged men and women, and their belongings. Al-Qurtubi's second answer has such people in view as well, those for whom walking is hard.",
+            "bn": "মাআরিফুল কুরআন সন্তানদের কথায় এসে থামে, কারণ তার ভাষায় নূহ (আঃ)-এর নৌকায় উঠেছিল এই মানুষেরাই। সম্ভবত সন্তানদের কথা এসেছে এ কারণে যে, সন্তান আর পরিবার মা-বাবার কাঁধে বড় দায়িত্ব, বিশেষ করে যখন তারা নিজে চলাফেরা করতে পারে না। তাহলে অর্থ দাঁড়ায়, জাহাজে শুধু তারাই চড়েনি। সঙ্গে ছিল ছোট ছোট শিশু, বৃদ্ধ নারী-পুরুষ আর তাদের মালপত্র। কুরতুবীর দ্বিতীয় জবাবেও এমন মানুষেরাই সামনে আছে, হাঁটা যাদের জন্য কষ্টের।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith or an occasion to this verse. A general narration offers a picture of small passengers. Muslim records (2428): \"Abdullah b. Ja'far reported that when Allah's Messenger (may peace be, upon him) came back from a journey, the children of his family used to accord him welcome. It was in this way that once he came back from a journey and I went to him first of all. He mounted me before him. Then there came one of the two sons of Fatima and he mounted him behind him and this is how we three entered Medina riding on a beast.\"",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে হাদীস বা নাযিলের উপলক্ষ জোড়ে না। সাধারণ একটি বর্ণনায় ছোট্ট যাত্রীদের এক ছবি পাওয়া যায়। মুসলিম (২৪২৮) বর্ণনা করেন: \"আবদুল্লাহ ইবন জাফর জানান, রাসূলুল্লাহ ﷺ যখন কোনো সফর থেকে ফিরতেন, তাঁর পরিবারের শিশুরা তাঁকে এগিয়ে আনতে যেত। একবার তিনি সফর থেকে ফিরলেন, আর সবার আগে আমাকে তাঁর কাছে নেওয়া হলো। তিনি আমাকে তাঁর সামনে তুলে নিলেন। তারপর ফাতিমার দুই ছেলের একজনকে আনা হলো, তিনি তাকে বসালেন তাঁর পেছনে। এভাবে এক বাহনে আমরা তিনজন মদিনায় ঢুকলাম।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "In the Arabic, 'Abdullah ibn Ja'far (RA) says hamalani, he carried me, the verb of our verse. The likeness is ours, and it has a limit: one is the act of the Lord of the sea, the other the kindness of His servant ﷺ. Another narration, in Sunan Abu Dawud (2639), ungraded by its collector, concerns the Prophet's ﷺ care for the weak on a journey. Its wording is in the reflection on 15:65. Whoever has a spare seat or a steady arm can follow him in this.",
+            "bn": "আরবিতে আবদুল্লাহ ইবন জাফর (রাঃ) বলেছেন হামালানী, তিনি আমাকে বহন করলেন। আমাদের আয়াতের ক্রিয়াটিও তা-ই। এই মিল আমাদের চোখে পড়া, আর এর সীমাও আছে। একটি সাগরের রবের কাজ, অন্যটি তাঁর বান্দার ﷺ মমতা। সুনান আবু দাউদের আরেকটি বর্ণনা (২৬৩৯) সফরে দুর্বলদের প্রতি নবী ﷺ-এর যত্ন নিয়ে। সংকলক এর মান বলেননি। এর পুরো কথাটি আছে ১৫:৬৫ আয়াতের আলোচনায়। যার একটা খালি আসন বা শক্ত একটা হাত আছে, এ কাজে সে তাঁর পথ ধরতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brought Through to Be Here",
+          "bn": "পার হয়ে এসেছি বলেই আছি"
+        },
+        "p": [
+          {
+            "en": "The 'them' of this passage are people who were turning away from sign after sign (36:46), and what this verse puts before them is a favour. It describes what the text describes. It licenses nothing against any living person or community. Nor is it a measure of those whom the sea has taken. As the reflection on 36:42 says of 36:43, a drowning is no verdict on the one who drowned.",
+            "bn": "এ আলোচনার 'তারা' সেই মানুষেরা, যারা একের পর এক নিদর্শন থেকে মুখ ফিরিয়ে নিচ্ছিল (৩৬:৪৬)। তবু এ আয়াত তাদের সামনে রাখে একটি অনুগ্রহ। আয়াতটি যা বর্ণনা করার তা-ই বর্ণনা করে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ কোনো কিছুর অনুমতি দেয় না। সাগর যাদের নিয়ে গেছে, এ আয়াত দিয়ে তাদেরও মাপা যায় না। ৩৬:৪২ আয়াতের আলোচনায় ৩৬:৪৩ নিয়ে যেমন বলা আছে, ডুবে যাওয়া মানে মানুষটির বিরুদ্ধে কোনো রায় নয়।"
+          },
+          {
+            "en": "There is a place for each of us in it. Somebody crossed water, hunger or fear before we were born, and we are here because they were brought through. Somebody held us before we could stand. And there may be someone now who travels only if we help: a child, an ageing parent, a neighbour who cannot manage the stairs. As-Sa'di counts this carrying as a blessing, and a blessing asks for thanks. We can thank Allah for how far we have been brought, and slow down for the one still waiting to be lifted aboard.",
+            "bn": "আয়াতটিতে আমাদের প্রত্যেকের জায়গা আছে। আমাদের জন্মের আগে কেউ পানি, ক্ষুধা বা ভয়ের পথ পাড়ি দিয়েছিল। তাদের পার করে আনা হয়েছিল বলেই আমরা আছি। নিজের পায়ে দাঁড়ানোর আগে কেউ আমাদের কোলে রেখেছিল। আবার আজ হয়তো এমন কেউ আছে, আমরা হাত না বাড়ালে যার চলাই হয় না: একটি শিশু, বুড়িয়ে যাওয়া মা-বাবা, সিঁড়ি ভাঙতে না পারা কোনো প্রতিবেশী। সা'দী এই বহন করাকে নেয়ামত বলে গোনেন, আর নেয়ামতের হক হলো শোকর। যতদূর আমাদের আনা হয়েছে, তার জন্য আল্লাহর শোকর করি। আর যে এখনো জাহাজে ওঠার অপেক্ষায়, তার জন্য একটু থামি।"
+          }
+        ]
+      }
+    ]
+  },
   "36:42": {
     "sections": [
       {

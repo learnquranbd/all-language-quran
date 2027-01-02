@@ -81017,6 +81017,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Be sure of what someone intends before you accuse them, do not make a weapon of anyone's past, and when people fight, look for the way that parts them without harm.",
     "lessonBn": "কাউকে দোষ দেওয়ার আগে তার উদ্দেশ্যটা ভালো করে জেনে নিন। কারও অতীতকে তার বিরুদ্ধে অস্ত্র বানাবেন না। আর মানুষ ঝগড়ায় জড়ালে এমন পথ খুঁজুন, যাতে কারও ক্ষতি না করেই তাদের ছাড়ানো যায়।"
+  },
+  "36:41": {
+    "reflectionEn": "After the dead earth, the night, the sun and the moon comes a ship, loaded and afloat. The sign is told with one quiet verb: We carried. It does not say that they sailed, or steered, or survived. The ones carried are called their offspring, and that has been understood in more than one way. Some think of ancestors on the ship of Nuh (AS), some of the children and the weak on every crossing. I do not have to settle it to feel its weight. Someone before me was brought through so that I could be here. Someone smaller than me may be travelling on my strength today, and both of us on His. How much of the road I call mine was I carried?",
+    "reflectionBn": "মরা জমিন, রাত, সূর্য আর চাঁদের পরে এল একটি জাহাজ, বোঝাই, তবু ভেসে আছে। পুরো নিদর্শনটা বলা হয়েছে শান্ত একটি ক্রিয়ায়: আমি বহন করেছি। তারা পাল তুলেছিল, হাল ধরেছিল বা বেঁচে ফিরেছিল, এমন কথা আয়াতে নেই। যাদের বহন করা হলো তাদের বলা হয়েছে 'তাদের বংশধর', আর এ কথার অর্থ একাধিকভাবে বোঝা হয়েছে। কেউ ভেবেছেন নূহ (আঃ)-এর নৌকায় থাকা পূর্বপুরুষদের কথা, কেউ ভেবেছেন প্রতিটি পারাপারে সঙ্গে থাকা শিশু আর দুর্বলদের কথা। এর মীমাংসা না করেও কথাটার ভার টের পাওয়া যায়। আমার আগে কাউকে পার করে আনা হয়েছিল বলেই আজ আমি এখানে। আমার চেয়ে ছোট কেউ হয়তো আজ আমার শক্তিতে পথ চলছে, আর আমরা দুজনেই চলছি তাঁর শক্তিতে। যে পথটাকে নিজের বলে দাবি করি, তার কতটুকু আমাকে বয়ে আনা হয়েছে?",
+    "pointsEn": [
+      "Who was brought safely through something before I was born, so that I could be here today?",
+      "When I tell the story of how I got this far, how often do I say I, and how often do I say I was carried?",
+      "Who in my family cannot manage a journey alone, and do I plan around them or hurry ahead of them?",
+      "When someone weaker slows me down, do I feel it as a burden or as a trust Allah has placed with me?",
+      "Which crossing in my own life have I never properly thanked Him for?"
+    ],
+    "pointsBn": [
+      "আমার জন্মের আগে কাকে কোন বিপদ থেকে নিরাপদে পার করা হয়েছিল, যার ফলে আজ আমি এখানে?",
+      "এতদূর আসার গল্প বলতে গিয়ে কতবার বলি 'আমি করেছি', আর কতবার বলি 'আমাকে বয়ে আনা হয়েছে'?",
+      "আমার পরিবারে কে একা সফর করতে পারে না? আমি কি তার কথা মাথায় রেখে পরিকল্পনা করি, নাকি তাকে পেছনে ফেলে এগিয়ে যাই?",
+      "দুর্বল কারও জন্য আমার গতি কমে গেলে সেটাকে কি বোঝা মনে হয়, নাকি আল্লাহর দেওয়া আমানত?",
+      "আমার জীবনের কোন পারাপারের জন্য তাঁর শোকর আজও ঠিকমতো করা হয়নি?"
+    ],
+    "lessonEn": "You were carried long before you could choose your road. Thank Allah for every crossing that brought you here, and make room for those who cannot travel without your help.",
+    "lessonBn": "নিজের পথ বেছে নেওয়ার অনেক আগে থেকেই আপনাকে বয়ে আনা হচ্ছে। যত পারাপার আপনাকে এখানে এনেছে, সবগুলোর জন্য আল্লাহর শোকর করুন, আর যারা আপনার সাহায্য ছাড়া চলতে পারে না তাদের জন্য জায়গা রাখুন।"
   }
 };
 
