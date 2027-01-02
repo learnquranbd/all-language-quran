@@ -28939,6 +28939,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:244": {
+    "sections": [
+      {
+        "h": {
+          "en": "Evidence First, Then the Command",
+          "bn": "আগে প্রমাণ, পরে হুকুম"
+        },
+        "p": [
+          {
+            "en": "Wa qatilu fi sabili Allahi wa'lamu anna Allaha sami'un 'alim: and fight in the way of Allah, and know that Allah is Hearing, Knowing. In 9 Arabic words the verse tells its hearers to do one thing and know another. Before it stand the people of 2:243, who left their homes fearing death; their story has its own reflection. After it comes the goodly loan of 2:245. Ibn 'Ashur says this verse is the first aim of the passage, and that what precedes it prepares the way.",
+            "bn": "ওয়া কাতিলূ ফী সাবীলিল্লাহি ওয়া'লামূ আন্নাল্লাহা সামীউন আলীম: আর আল্লাহর পথে লড়াই করো, এবং জেনে রাখো, আল্লাহ সব শোনেন, সব জানেন। আরবিতে মাত্র ৯টি শব্দ। তাতে একটা কাজ করতে বলা হয়েছে, আর একটা কথা জেনে রাখতে বলা হয়েছে। এর আগে আছে ২:২৪৩ আয়াতের সেই মানুষেরা, যারা মৃত্যুর ভয়ে ঘর ছেড়েছিল। তাদের কাহিনি সেই আয়াতের আলোচনায় আছে। এর পরে আসে ২:২৪৫ আয়াতের উত্তম ঋণ। ইবন আশূর বলেন, এই অংশের আসল উদ্দেশ্য এ আয়াতই, আগের কথাগুলো তার জমিন তৈরি করে।"
+          },
+          {
+            "en": "Why tell the story before giving the order? Ibn 'Ashur answers that it stands where evidence stands before a claim. Orators do this, he says, to make listeners eager for the point, or quick to act on it. Ar-Razi sees kindness in the order of the words. Out of His gentleness and mercy, Allah put those who fled first, so that love of life and fear of death would not turn anyone back from His command.",
+            "bn": "হুকুমের আগে কাহিনি কেন? ইবন আশূরের উত্তর: দাবির আগে যেমন প্রমাণ রাখা হয়, কাহিনিটা সেভাবেই রাখা। বক্তৃতায় এমন করা হয়, যাতে শ্রোতা মূল কথাটা শুনতে উৎসুক হয়, কিংবা তাড়াতাড়ি মেনে নেয়। রাযী এই সাজানোর মধ্যে দয়া দেখেন। আল্লাহ তাঁর কোমলতা ও রহমতে আগে পালিয়ে যাওয়া মানুষদের কথা বলেছেন, যাতে জীবনের মায়া আর মৃত্যুর ভয় কাউকে তাঁর হুকুম থেকে ফিরিয়ে না দেয়।"
+          },
+          {
+            "en": "The order belongs to a setting. Ibn 'Ashur holds that this surah came down in the period of the truce of Hudaybiyah and prepared for the opening of Makkah. At-Tabari describes the enemy meant as enemies of the believers' religion who bar people from the way of their Lord. Others, such as the Muyassar and at-Tantawi, word the order to Muslims in general; that is reported here as their reading, and as history. This article gives no ruling for today and calls no one to fight, and the verse licenses nothing against any living person or community.",
+            "bn": "হুকুমটার একটা পটভূমি আছে। ইবন আশূরের মতে, এ সূরা নাযিল হয়েছে হুদায়বিয়ার সন্ধির সময়ে, আর তা ছিল মক্কা বিজয়ের প্রস্তুতি। তাবারী এখানকার শত্রুর পরিচয় দেন এভাবে: তারা মুমিনদের দ্বীনের শত্রু, মানুষকে তাদের রবের পথ থেকে আটকে রাখে। মুয়াসসার ও তানতাবীর মতো অন্যরা হুকুমটাকে সাধারণভাবে মুসলমানদের প্রতি বলে লেখেন। এখানে তা তাঁদের ব্যাখ্যা হিসেবে, ইতিহাস হিসেবেই জানানো হলো। এ লেখায় আজকের জন্য কোনো ফতোয়া নেই, কাউকে লড়াইয়ের ডাকও নেই। আর জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Revived, or Those Listening?",
+          "bn": "জীবিত হওয়া দল, নাকি শ্রোতারা?"
+        },
+        "p": [
+          {
+            "en": "Who is being told to fight? Two answers have come down. In the first, it is the people of 2:243 themselves, brought back to life and then given an order. Al-Qurtubi says this is related from Ibn 'Abbas (RA) and ad-Dahhak, and that on this view the revived people were from the Children of Israel. Ar-Razi passes on ad-Dahhak's reasoning: Allah had made them die because they disliked jihad, so He gave them life and then told them to go to it.",
+            "bn": "লড়াই করতে বলা হচ্ছে কাকে? দুটি উত্তর পাওয়া যায়। প্রথম উত্তরে, ২:২৪৩ আয়াতের সেই মানুষদেরই বলা হচ্ছে। তাদের জীবন ফিরিয়ে দিয়ে তারপর এ হুকুম দেওয়া হয়েছে। কুরতুবী বলেন, এ কথা ইবন আব্বাস (রাঃ) ও দাহহাক থেকে বর্ণিত, আর এ মতে জীবন ফিরে পাওয়া লোকেরা ছিল বনী ইসরাঈলের। রাযী দাহহাকের যুক্তিটাও জানান: জিহাদ অপছন্দ করেছিল বলেই আল্লাহ তাদের মৃত্যু দিয়েছিলেন। তাই জীবন ফিরিয়ে দিয়ে তাদের সেখানেই যেতে বললেন।"
+          },
+          {
+            "en": "In the second, the address turns to the community of Muhammad ﷺ. Al-Qurtubi calls this the view of the majority, and ar-Razi the choice of most careful scholars. Yet al-Baghawi reports the opposite count: most people of tafsir, he says, take it as spoken to the revived, and he brings in the second answer with the words it is said. Ibn al-Jawzi records both and prefers neither. Each view has been called the majority's, so this article leaves the count where they left it.",
+            "bn": "দ্বিতীয় উত্তরে, কথা ঘুরে এসেছে মুহাম্মাদ ﷺ-এর উম্মতের দিকে। কুরতুবী একে বলেন অধিকাংশের মত, রাযী বলেন বেশির ভাগ গবেষক আলিমের পছন্দ। অথচ বাগাভীর হিসাব উল্টো। তাঁর কথায়, বেশির ভাগ তাফসীরকারের মতে কথাটা বলা হয়েছে জীবন ফিরে পাওয়া মানুষদের, আর দ্বিতীয় মতটি তিনি আনেন 'বলা হয়' বলে। ইবনুল জাওযী দুটিই লেখেন, কোনোটিকে এগিয়ে রাখেন না। দুটি মতকেই অধিকাংশের মত বলা হয়েছে। তাই হিসাবটা তাঁরা যেখানে রেখেছেন, এ লেখাও সেখানেই রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Tests One Small Word",
+          "bn": "তাবারীর হাতে ছোট্ট এক ওয়াও"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says the first answer has no basis, and he argues it from the wa, the and, that opens the verse. If the revived people were being ordered, that and must join the order to something in 2:243. He tries each place. Join it to Allah said to them, Die, and dead people are told to fight, which cannot be. Join it to then He gave them life, and a command is tied to a report of something already past. Clear Arabic, he says, does not do that.",
+            "bn": "তাবারীর মতে প্রথম উত্তরের কোনো ভিত্তি নেই। তিনি যুক্তি দেন আয়াতের শুরুর ওয়াও, মানে 'আর' শব্দটা ধরে। হুকুমটা যদি জীবন ফিরে পাওয়া লোকদের জন্য হয়, তবে ওই 'আর' ২:২৪৩ আয়াতের কোনো একটা কথার সঙ্গে জুড়তে হবে। তিনি একটা একটা করে জায়গা পরখ করেন। 'আল্লাহ তাদের বললেন, মরে যাও'-এর সঙ্গে জুড়লে মৃতদের লড়তে বলা হয়, যা অসম্ভব। 'তারপর তাদের জীবন দিলেন'-এর সঙ্গে জুড়লে হুকুম গিয়ে জোড়া লাগে অতীতের এক খবরের সঙ্গে। তাঁর মতে, বিশুদ্ধ আরবিতে এমন হয় না।"
+          },
+          {
+            "en": "One way is left: that words were dropped, so that it means He gave them life and said to them, fight. The Qur'an does leave a saying out at times, and at-Tabari cites 32:12, where the guilty speak with no they say before their words. But that is allowed, he answers, only where the sentence shows that it needs the missing words and a listener would understand them. Here he sees no such need. Al-Qurtubi and ar-Razi, who both report the first answer, say it needs that phrase supplied; the second, al-Qurtubi notes, needs nothing added.",
+            "bn": "বাকি থাকে একটা পথ: কিছু শব্দ উহ্য আছে, পুরো অর্থ হলো, তিনি তাদের জীবন দিলেন এবং তাদের বললেন, লড়াই করো। কুরআন কখনো কখনো 'বলল' কথাটা উহ্য রাখে। তাবারী ৩২:১২ আয়াতের উদাহরণ দেন, যেখানে অপরাধীদের কথা এসেছে, অথচ আগে 'তারা বলবে' নেই। কিন্তু তাঁর জবাব হলো, এমনটা চলে শুধু সেখানে, যেখানে বাক্য নিজেই দেখিয়ে দেয় যে শব্দগুলো দরকার, আর শ্রোতাও তা বুঝে নেয়। এখানে তিনি তেমন কোনো দরকার দেখেন না। কুরতুবী ও রাযী দুজনেই প্রথম উত্তরটি জানান, আর বলেন, তাতে ওই কথাটা উহ্য ধরতে হয়। কুরতুবী আরও জানান, দ্বিতীয় উত্তরে কিছুই যোগ করতে হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Else the And Joins",
+          "bn": "'আর' শব্দটা আর কোথায় জোড়ে"
+        },
+        "p": [
+          {
+            "en": "If the verse speaks to the believers, what does its and continue? Ibn 'Ashur joins it to the opening of 2:243, have you not considered, and hears in both a return to 2:216, which said that fighting was prescribed though they disliked it. Al-Alusi begins at the same opening, since it means look and reflect. Then he lists other possibilities. One is: give thanks for His bounty by learning from what you were told, and fight. Another is: stand firm, do not flee as they fled, and fight.",
+            "bn": "কথাটা যদি মুমিনদের জন্য হয়, তবে এই 'আর' কোন কথার জের টানছে? ইবন আশূর একে জোড়েন ২:২৪৩ আয়াতের শুরুর সঙ্গে: আপনি কি দেখেননি। তাঁর মতে দুটিতেই কথা ফিরে গেছে ২:২১৬ আয়াতে, যেখানে বলা হয়েছিল লড়াই ফরয করা হয়েছে, যদিও তা তাদের অপছন্দ। আলূসীও ওই শুরু থেকেই ধরেন, কারণ তার মানে দাঁড়ায় দেখো, ভাবো। এরপর তিনি আরও কিছু সম্ভাবনা বলেন। একটি: যা শুনলে তা থেকে শিক্ষা নিয়ে তাঁর অনুগ্রহের শোকর করো, আর লড়াই করো। আরেকটি: অটল থাকো, ওদের মতো পালিয়ো না, আর লড়াই করো।"
+          },
+          {
+            "en": "An-Nahhas, quoted by al-Qurtubi, puts it most plainly: a command to the believers not to run as those people ran. Abu Hayyan, who also favours this answer, reaches further back, to 2:238 and 2:239, where the believers are told to guard the prayers, and, if they fear, to pray on foot or riding. That already hints at meeting an enemy, he says, and what lies between is like an aside.",
+            "bn": "কুরতুবীর উদ্ধৃতিতে নাহহাস সবচেয়ে সোজা করে বলেন: এ হলো মুমিনদের প্রতি হুকুম, ওরা যেমন পালিয়েছিল, তোমরা তেমন পালিয়ো না। আবু হাইয়ানও এই উত্তরের পক্ষে। তিনি যান আরও পেছনে, ২:২৩৮ ও ২:২৩৯ আয়াতে। সেখানে মুমিনদের নামাযের হেফাজত করতে বলা হয়েছে, আর ভয় থাকলে হেঁটে বা বাহনে চড়েই নামায পড়তে বলা হয়েছে। তাঁর মতে, সেখানেই শত্রুর মুখোমুখি হওয়ার আভাস আছে, মাঝের কথাগুলো প্রসঙ্গের ফাঁকে আসা কথার মতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Road That Leads to Him",
+          "bn": "যে পথ তাঁর কাছে পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "Fi sabili Allah: in the way of Allah. At-Tabari explains it as in His religion, to which He guided you, and not in obedience to Satan. Al-Baghawi says in obedience to Allah. Ar-Razi goes to the word itself. A sabil is a road, and acts of worship are called a road to Allah because a person travels by them and through them reaches Him.",
+            "bn": "ফী সাবীলিল্লাহ: আল্লাহর পথে। তাবারীর ব্যাখ্যায়, তাঁর সেই দ্বীনের মধ্যে, যার দিকে তিনি তোমাদের পথ দেখিয়েছেন, শয়তানের আনুগত্যে নয়। বাগাভী বলেন, আল্লাহর আনুগত্যে। রাযী যান শব্দটার কাছেই। সাবীল মানে রাস্তা। ইবাদতকে আল্লাহর রাস্তা বলা হয়, কারণ মানুষ তা ধরে চলে আর তা দিয়েই আল্লাহর কাছে পৌঁছায়।"
+          },
+          {
+            "en": "Others look to the aim. Al-Qurtubi says the fighting meant is the kind whose intention is that Allah's word be highest. As-Sa'di turns that into counsel: make your intentions good, and seek by this the face of Allah. Abu Hayyan sets the phrase against other motives: a person also fights out of pride for his own side, or to gain something of this world.",
+            "bn": "অন্যরা তাকান উদ্দেশ্যের দিকে। কুরতুবী বলেন, এখানে সেই লড়াইয়ের কথা, যাতে নিয়ত থাকে আল্লাহর কথাই সবার ওপরে থাকুক। সা'দী এটাকে উপদেশে নিয়ে আসেন: নিয়ত সুন্দর করো, আর এর মাধ্যমে আল্লাহর চেহারা চাও। আবু হাইয়ান কথাটাকে রাখেন অন্য সব উদ্দেশ্যের বিপরীতে: মানুষ তো নিজের দলের গর্বেও লড়ে, দুনিয়ার কিছু পাওয়ার জন্যও লড়ে।"
+          },
+          {
+            "en": "At-Tantawi cites here the Prophet's ﷺ reply to a question about motives. Al-Bukhari's version, from Abu Musa (RA), is in his Sahih (2810): one man fights for booty, another for fame, a third to be seen, and the reply counts in Allah's cause the one who fights so that His word be highest. The reply is quoted in the reflection on 8:39. It answered a questioner; it was not said about this verse.",
+            "bn": "তানতাবী এখানে নিয়ত নিয়ে এক প্রশ্নের উত্তরে নবী ﷺ-এর বলা কথাটি আনেন। বুখারীর ভাষ্যটি আবু মূসা (রাঃ) থেকে, আছে তাঁর সহীহ গ্রন্থে (২৮১০)। একজন লড়ে গনিমতের জন্য, একজন খ্যাতির জন্য, একজন লোকে দেখুক বলে। উত্তরে আল্লাহর পথে গণ্য হলো সে-ই, যে লড়ে আল্লাহর কথা সবার ওপরে থাকার জন্য। উত্তরটির ভাষ্য আছে ৮:৩৯ আয়াতের আলোচনায়। এটা একজন প্রশ্নকারীর জবাব, এই আয়াত সম্পর্কে বলা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept Inside by a Preposition",
+          "bn": "'মধ্যে' শব্দের বাঁধন"
+        },
+        "p": [
+          {
+            "en": "Al-Biqa'i stops at fi, in, the word Arabic uses for what a container holds. It points, he says, to a duty: however fierce things become, those who fight must stay contained by the religion, mindful of it, not stepping out of it in any respect. So in battle they press on against one who persists in denial, and are quick to hold back from one who shows that he yields. In sabil he hears how easy and clear this religion is, which leaves no excuse for abandoning any part of it.",
+            "bn": "বিকাঈ থামেন 'ফী' শব্দে। এর মানে 'মধ্যে', পাত্রের ভেতরে কিছু থাকলে আরবিতে এ শব্দই বসে। তিনি বলেন, এতে একটা কর্তব্যের ইশারা আছে। অবস্থা যত কঠিনই হোক, যারা লড়ে তাদের দ্বীনের ভেতরেই থাকতে হবে, দ্বীনের খেয়াল রাখতে হবে, কোনো দিক দিয়েই তার বাইরে যাওয়া চলবে না। তাই লড়াইয়ের সময় যে অস্বীকারে অনড়, তার দিকে তারা এগিয়ে যায়, আর যে নতি স্বীকারের লক্ষণ দেখায় তার বেলায় তারা দ্রুত হাত গুটিয়ে নেয়। সাবীল শব্দে তিনি শোনেন এই দ্বীন কত সহজ ও স্পষ্ট। তাই এর কোনো অংশ ছাড়ার অজুহাত থাকে না।"
+          },
+          {
+            "en": "At-Tabari's paraphrase keeps a border too: fight, in Allah's way, those whom I have commanded you to fight. Earlier in the surah 2:190 had spoken of those who fight you, and added do not transgress; the reflection on 2:190 to 2:193 gives the reports about women, children, the old, and whoever offers peace, and the dispute over abrogation. This article draws an inference in its own name: no one picks an enemy for himself, and revenge, plunder and cruelty are outside this way, whatever they are called.",
+            "bn": "তাবারীর ব্যাখ্যাতেও একটা সীমানা আছে: আল্লাহর পথে লড়ো তাদের সঙ্গে, যাদের সঙ্গে লড়তে আমি তোমাদের হুকুম করেছি। এ সূরাতেই আগে ২:১৯০ আয়াতে বলা হয়েছে তাদের কথা, যারা তোমাদের সঙ্গে লড়ে, আর সঙ্গে জুড়েছে, সীমা ছাড়িয়ো না। নারী, শিশু, বৃদ্ধ আর যে শান্তির প্রস্তাব দেয়, তাদের নিয়ে বর্ণনাগুলো আছে ২:১৯০ থেকে ২:১৯৩ আয়াতের আলোচনায়, আয়াতটি রহিত কি না সেই মতভেদও সেখানে আছে। এখান থেকে এ লেখার নিজের সিদ্ধান্ত: কেউ নিজে থেকে শত্রু বেছে নেয় না, আর প্রতিশোধ, লুটপাট ও নিষ্ঠুরতা এ পথের বাইরে, নাম যা-ই দেওয়া হোক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Staying Back Buys No Time",
+          "bn": "বসে থেকে আয়ু কেনা যায় না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws the lesson of the story straight into this verse. Sitting back from the fight gains you nothing, he says, even if you suppose that your life and survival lie in it. Leaving home did not help those who feared death; what they dreaded came to them from where they had not reckoned. Ibn Kathir puts it as a rule: avoiding jihad brings no term nearer and pushes none away, for the lifespan is fixed and provision is shared out. The verses he cites, 3:168 and 4:77 to 4:78, have their own reflections.",
+            "bn": "সা'দী কাহিনির শিক্ষাটা সোজা এ আয়াতে নিয়ে আসেন। তিনি বলেন, লড়াই ছেড়ে বসে থাকায় তোমাদের কোনো লাভ নেই, যদিও ভাবো তাতেই তোমাদের জীবন আর টিকে থাকা। মৃত্যুর ভয়ে যারা ঘর ছেড়েছিল, বেরিয়ে তাদের লাভ হয়নি। যা ভয় করেছিল, তা এসেছে এমন দিক থেকে, যা তারা ভাবেনি। ইবন কাসীর বলেন নিয়মের মতো করে: জিহাদ এড়িয়ে গেলে মৃত্যু কাছেও আসে না, দূরেও যায় না। আয়ু বাঁধা, রিযিকও ভাগ করা। তিনি যে আয়াতগুলো আনেন, ৩:১৬৮ আর ৪:৭৭ ও ৪:৭৮, সেগুলোর আলাদা আলোচনা আছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, treating 2:243 and 2:244 together, guards the other side. Writing there of plague, it says everyone is bound to protect his life and should take every needed precaution while trusting what Allah has decreed. A general narration, not tied to this verse, points the same way. Muslim records (1742) that the Prophet ﷺ told his people not to wish for an encounter with the enemy but to ask Allah for safety, and to be patient when it came. The wording is given at 2:216. This article adds in its own name: nothing here blames anyone who has fled a war to save a life or a family.",
+            "bn": "মাআরিফুল কুরআন ২:২৪৩ ও ২:২৪৪ একসঙ্গে আলোচনা করতে গিয়ে অন্য দিকটাও সামলায়। সেখানে মহামারির প্রসঙ্গে বলা হয়েছে, নিজের জীবন রক্ষা করা প্রত্যেকের ওপর জরুরি। আল্লাহর ফয়সালায় ভরসা রেখেই দরকারি সব সতর্কতা নিতে হবে। এ আয়াতের সঙ্গে যুক্ত নয়, এমন একটি সাধারণ হাদীসও একই দিকে ইশারা করে। মুসলিম বর্ণনা করেছেন (১৭৪২), নবী ﷺ তাঁর লোকদের বলেছিলেন শত্রুর মুখোমুখি হওয়ার কামনা না করে আল্লাহর কাছে নিরাপত্তা চাইতে, আর মুখোমুখি হতে হলে সবর করতে। এর ভাষ্য আছে ২:২১৬ আয়াতের আলোচনায়। এ লেখা নিজের তরফ থেকে যোগ করছে: নিজের বা পরিবারের প্রাণ বাঁচাতে যিনি যুদ্ধ থেকে পালিয়ে এসেছেন, এখানকার কোনো কথাই তাঁকে দোষ দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clamour Outside, Whispers Within",
+          "bn": "বাইরের শোরগোল, ভেতরের ফিসফিস"
+        },
+        "p": [
+          {
+            "en": "The verse ends on two names. Ibn 'Ashur asks why Hearing comes first, when Knowing is the wider of the two. Because most of what happens in such a fight is heard, he says: the din of an army, the clatter of weapons, the neighing of horses. Then 'Alim takes in everything, including what the self says to itself, the fear that rises and the soul's way of making it look attractive to sit back. In that he hears a promise and a warning, both only hinted at.",
+            "bn": "আয়াত শেষ হয় দুটি নামে। ইবন আশূর ভাবেন, সামী', যিনি শোনেন, আগে কেন, যখন আলীম, যিনি জানেন, অর্থে বেশি ব্যাপক? তাঁর উত্তর: এমন লড়াইয়ের বেশির ভাগটাই কানে শোনার জিনিস। সৈন্যদলের শোরগোল, অস্ত্রের ঝনঝন, ঘোড়ার ডাক। এরপর আলীম সবকিছুকে ঘিরে নেয়, মানুষ মনে মনে নিজেকে যা বলে, তা-ও। যেমন ভেতরে জেগে ওঠা ভয়, আর বসে থাকাকে নফস যেভাবে সুন্দর করে দেখায়। এতে তিনি ওয়াদা আর সতর্কতা দুটিরই চাপা ইশারা পান।"
+          },
+          {
+            "en": "Most of the others think of speech. Ar-Razi: He hears what you say when you urge someone on or put him off, and He knows the motives in your chests, whether this is for religion or for quick worldly gain. Az-Zamakhshari, al-Baydawi and Abu Hayyan say He hears both those who stay behind and those who hurry ahead. The Muyassar keeps it short: He hears your words, and knows your intentions and deeds.",
+            "bn": "অন্যদের বেশির ভাগের মনে আসে মুখের কথা। রাযী বলেন, কাউকে উৎসাহ দিতে বা নিরুৎসাহ করতে তোমরা যা বলো, তিনি তা শোনেন। আর তোমাদের বুকের ভেতরের উদ্দেশ্যও জানেন: এটা দ্বীনের জন্য, নাকি দুনিয়ার নগদ লাভের জন্য। যামাখশারী, বায়যাবী ও আবু হাইয়ান বলেন, যারা পেছনে থেকে যায় আর যারা আগে ছুটে যায়, দুই দলের কথাই তিনি শোনেন। মুয়াসসার অল্প কথায় বলে: তিনি তোমাদের কথা শোনেন, নিয়ত ও কাজ জানেন।"
+          },
+          {
+            "en": "At-Tabari names particular words: what the hypocrites among them said of the slain, that had they listened and stayed at home they would not have been killed. Allah heard that, and knew what their chests hid. Those were people of that day, and Allah told what was in them. No reader can see into another heart, and the verse gives nobody leave to pin that name on a living person. At-Tabari's ending reaches everyone: Allah will repay each for his deeds, good with good and evil with evil.",
+            "bn": "তাবারী নির্দিষ্ট একটা কথার উল্লেখ করেন। নিহতদের সম্পর্কে তাদের মধ্যকার মুনাফিকরা বলেছিল, আমাদের কথা শুনে ঘরে বসে থাকলে ওরা মারা পড়ত না। আল্লাহ তা শুনেছেন, তাদের বুকে যা লুকানো ছিল তা-ও জেনেছেন। তারা সে সময়ের মানুষ, আর তাদের ভেতরের খবর দিয়েছেন আল্লাহ নিজে। কোনো পাঠক অন্যের অন্তর দেখতে পায় না। আজকের কোনো মানুষের গায়ে ওই নাম সেঁটে দেওয়ার অনুমতি এ আয়াত কাউকে দেয় না। তাবারীর শেষ কথাটা সবার জন্য: আল্লাহ প্রত্যেককে তার কাজের বদলা দেবেন, ভালোর বদলে ভালো, মন্দের বদলে মন্দ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When My Own Courage Fails",
+          "bn": "আমার নিজের সাহস যখন ফুরায়"
+        },
+        "p": [
+          {
+            "en": "What follows is this article's own reflection, not the commentators'. Few readers will ever stand where the first hearers stood, and nothing written here sends them there. But its second command, know, goes everywhere. There is a duty most of us are afraid of: telling an unwelcome truth, standing beside someone who is being wronged, owning up to a debt. At such moments I say something aloud and something else to myself. Sami' and 'Alim cover exactly those two voices.",
+            "bn": "এর পরের কথাগুলো এ লেখার নিজের ভাবনা, তাফসীরকারদের নয়। প্রথম শ্রোতারা যেখানে দাঁড়িয়েছিলেন, খুব কম পাঠকই কখনো সেখানে দাঁড়াবেন, আর এ লেখার কোনো কথাও তাঁদের সেখানে পাঠাচ্ছে না। কিন্তু এর দ্বিতীয় হুকুম, 'জেনে রাখো', সব জায়গায় চলে। আমাদের প্রায় সবারই এমন কোনো কর্তব্য আছে, যাকে আমরা ভয় পাই। হয়তো অপ্রিয় সত্য বলা, হয়তো যার ওপর অন্যায় হচ্ছে তার পাশে দাঁড়ানো, হয়তো কোনো দেনা স্বীকার করা। তখন মুখে বলি এক কথা, মনে বলি আরেক। সামী' আর আলীম, এই দুই নাম ঠিক ওই দুই স্বরকেই ঘিরে রাখে।"
+          },
+          {
+            "en": "That can frighten, and it can also free. If Allah already knows that I am afraid, I need not dress the fear up as wisdom before Him, and I can ask for what I lack. A few verses later, in 2:250, people facing a stronger army do just that, asking their Lord for patience and firm feet; the reflection on 2:249 to 2:251 stays with their prayer. And since He hears what I say to others too, I can at least take care that my words do not talk someone else out of a good deed.",
+            "bn": "কথাটা ভয় জাগাতে পারে, আবার হালকাও করতে পারে। আমি যে ভয় পাচ্ছি, আল্লাহ যদি তা আগেই জানেন, তবে তাঁর সামনে ভয়কে বুদ্ধিমত্তার পোশাক পরানোর দরকার নেই। যা নেই, তা চেয়ে নিতে পারি। কয়েক আয়াত পরে, ২:২৫০ আয়াতে, শক্তিশালী এক বাহিনীর সামনে দাঁড়িয়ে কিছু মানুষ ঠিক তা-ই করে। তারা রবের কাছে চায় ধৈর্য আর অটল পা। তাদের দোয়ার কথা আছে ২:২৪৯ থেকে ২:২৫১ আয়াতের আলোচনায়। আর অন্যকে যা বলি, তিনি যখন তা-ও শোনেন, তখন অন্তত এটুকু খেয়াল রাখতে পারি: আমার কথায় কেউ যেন ভালো কাজ থেকে সরে না যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "2:245": {
     "sections": [
       {

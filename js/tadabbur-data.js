@@ -82737,6 +82737,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you hold something against a person, name it and see whether it is really a fault; and if your faith is resented, make sure it is only your faith.",
     "lessonBn": "কারও ওপর ক্ষোভ পুষে রাখার আগে কারণটা স্পষ্ট করে বলুন, দেখুন তা আদৌ দোষ কি না। আর আপনার ঈমান কারও অপছন্দ হলে খেয়াল রাখুন, অপছন্দের কারণ যেন শুধু ঈমানই হয়।"
+  },
+  "2:244": {
+    "reflectionEn": "Some people once ran from death and met it all the same. Straight after their story comes this short verse: fight in the way of Allah, and know that Allah hears and knows. It was spoken into a time of real danger, and it hands nobody today a reason to harm anyone. What stays with me is its second half. When something right frightens me, I start talking. I explain why it is not the moment, and I tell others not to bother either. Allah hears that. He also knows the part I leave out: whether I am being wise, or only afraid. None of it is news to Him, so I can stop pretending and ask Him for courage.",
+    "reflectionBn": "একদল মানুষ মৃত্যু থেকে পালিয়েছিল, তবু মৃত্যু তাদের ধরে ফেলেছিল। তাদের কাহিনির ঠিক পরেই আসে এই ছোট্ট আয়াত: আল্লাহর পথে লড়ো, আর জেনে রাখো, আল্লাহ শোনেন, জানেন। কথাটা বলা হয়েছিল সত্যিকারের বিপদের দিনে। আজ কাউকে কষ্ট দেওয়ার অজুহাত এতে নেই। আমার মনে গেঁথে থাকে এর শেষ অংশ। ন্যায্য কোনো কাজে ভয় পেলে আমি কথা বলতে শুরু করি। বোঝাই, এখন সময় নয়। অন্যদেরও বলি, দরকার নেই। আল্লাহ তা শোনেন। যেটুকু চেপে যাই, তা-ও তিনি জানেন: আমি কি বুঝেশুনে থামছি, নাকি শুধু ভয় পাচ্ছি? এর কিছুই তাঁর অজানা নয়। তাই ভান ছেড়ে তাঁর কাছেই সাহস চাইতে পারি।",
+    "pointsEn": [
+      "Which right thing am I putting off because it frightens me, and what reason do I give people instead?",
+      "Have my words lately made it easier or harder for someone else to do good?",
+      "When I do something brave, whom do I hope will notice?",
+      "If only Allah heard my excuse, would I still word it the same way?",
+      "What would I ask of Him today if I admitted plainly that I am afraid?"
+    ],
+    "pointsBn": [
+      "কোন ভালো কাজটা আমি ভয়ে পিছিয়ে দিচ্ছি, আর মানুষকে তার বদলে কী কারণ শোনাচ্ছি?",
+      "ইদানীং আমার কথায় অন্য কারও ভালো কাজ করা সহজ হয়েছে, নাকি কঠিন?",
+      "সাহসের কোনো কাজ করলে মনে মনে চাই কার চোখে পড়ুক?",
+      "আমার অজুহাত যদি শুধু আল্লাহই শুনতেন, তবু কি একইভাবে সাজিয়ে বলতাম?",
+      "ভয় পাচ্ছি, এ কথা সোজাসুজি মেনে নিলে আজ তাঁর কাছে কী চাইতাম?"
+    ],
+    "lessonEn": "When a right thing frightens you, be honest about the fear: Allah hears the reason you give and knows the one you hide, so ask Him for courage.",
+    "lessonBn": "ভালো কাজে ভয় লাগলে ভয়টা লুকাবেন না: আল্লাহ আপনার বলা কারণ শোনেন, লুকানো কারণও জানেন, তাই তাঁর কাছেই সাহস চান।"
   }
 };
 
