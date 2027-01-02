@@ -80897,6 +80897,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your Lord has people told before He holds them to account, so explain before you blame, and act on what has already reached you.",
     "lessonBn": "আপনার রব মানুষকে আগে জানিয়ে দেন, তারপর হিসাব নেন। তাই দোষ ধরার আগে বুঝিয়ে বলুন, আর যে কথা আপনার কাছে পৌঁছে গেছে তা কাজে লাগান।"
+  },
+  "36:83": {
+    "reflectionEn": "Ya-Sin does not end on the man who asked who could give life to crumbled bones. It ends on glory. So glory to Him in whose hand is the dominion of every thing, and to Him you will be returned. Eight Arabic words hold both halves of a life: everything I lean on now is in His hand, and everything I am is on its way back to Him. I lose sleep over doors that will not open and things I cannot hold together. The verse does not promise that each of them will go my way. It tells me whose they are, and that I am His too. If that is true, what am I still gripping as though it were mine?",
+    "reflectionBn": "পচা হাড়ে কে প্রাণ দেবে, এ প্রশ্ন যে করেছিল, সূরা ইয়াসীন তার কথায় শেষ হয় না। শেষ হয় আল্লাহর পবিত্রতা ঘোষণায়। অতএব পবিত্র তিনি, যাঁর হাতে সব কিছুর কর্তৃত্ব, আর তাঁর কাছেই তোমাদের ফিরিয়ে নেওয়া হবে। আরবিতে মাত্র আটটি শব্দ, তাতেই জীবনের দুই দিক ধরা পড়ে। আজ যা কিছুর উপর আমি ভরসা করে আছি সব তাঁর হাতে, আর আমি নিজে ফিরে চলেছি তাঁরই দিকে। যে দরজা খোলে না, যে জিনিস ধরে রাখতে পারি না, তার চিন্তায় আমার ঘুম আসে না। সবই আমার মনমতো হবে, আয়াতটি সে কথা দেয় না। শুধু জানিয়ে দেয় সেগুলো কার, আর আমিও যে তাঁরই। তা-ই যদি সত্য হয়, তবে নিজের ভেবে এখনো কী আঁকড়ে আছি?",
+    "pointsEn": [
+      "Which worry of mine would grow lighter if I truly believed that it, too, is in His hand?",
+      "What do I own that I have begun to treat as if no one would ever ask me about it?",
+      "When I say subhan Allah, which false idea about Him am I clearing out of my own heart?",
+      "If I were returned to Him tonight, what would I wish I had already put right?",
+      "Do my plans for this year leave any room for the fact that I am going back to Him?"
+    ],
+    "pointsBn": [
+      "আমার কোন দুশ্চিন্তাটা হালকা হয়ে যেত, যদি মন থেকে বিশ্বাস করতাম যে সেটাও তাঁর হাতে?",
+      "আমার কোন জিনিসটা এমনভাবে ব্যবহার করছি, যেন তা নিয়ে কেউ কোনোদিন আমাকে কিছু জিজ্ঞেস করবে না?",
+      "সুবহানাল্লাহ বলার সময় আল্লাহ সম্পর্কে কোন ভুল ধারণাটা আমি নিজের মন থেকে সরাচ্ছি?",
+      "আজ রাতেই যদি তাঁর কাছে ফিরে যেতে হয়, কোন কাজটা আগেই ঠিক করে রাখিনি বলে আফসোস হবে?",
+      "এ বছরের পরিকল্পনায় আমি কি কোথাও মনে রেখেছি যে আমাকে তাঁর কাছে ফিরতে হবে?"
+    ],
+    "lessonEn": "Everything you hold or hope for is in Allah's hand, and you are on your way back to Him. Glorify Him, and use what He gave you as someone who will return.",
+    "lessonBn": "আপনার যা আছে আর যা আপনি চান, সবই আল্লাহর হাতে, আর আপনিও তাঁর কাছেই ফিরছেন। তাঁর পবিত্রতা ঘোষণা করুন, আর তাঁর দেওয়া সব কিছু কাজে লাগান এ কথা মনে রেখে যে ফিরতে হবে।"
   }
 };
 

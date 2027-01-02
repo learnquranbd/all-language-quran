@@ -7070,5 +7070,161 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "36:83": {
+    "sections": [
+      {
+        "h": {
+          "en": "Cleared of Weakness and Partners",
+          "bn": "অক্ষমতা নেই, শরীকও নেই"
+        },
+        "p": [
+          {
+            "en": "Fa-subhana alladhi bi-yadihi malakutu kulli shay'in wa-ilayhi turja'un: so glory to Him in whose hand is the dominion of every thing, and to Him you will be returned. With these eight words Ya-Sin closes. A man has asked who will give life to crumbled bones (36:78), and he has been told that Allah only says to a thing Be, and it is (36:82). Then comes subhana. At-Tabari explains it as tanzih, which means holding Him clear of everything that does not befit Him.",
+            "bn": "ফাসুবহানাল্লাযী বিয়াদিহী মালাকূতু কুল্লি শাইইন ওয়া ইলাইহি তুরজাঊন: অতএব পবিত্র তিনি, যাঁর হাতে সব কিছুর কর্তৃত্ব, আর তাঁর কাছেই তোমাদের ফিরিয়ে নেওয়া হবে। এই আটটি শব্দে সূরা ইয়াসীন শেষ হয়। এক লোক জানতে চেয়েছিল, পচে যাওয়া হাড়ে কে প্রাণ দেবে (৩৬:৭৮)। তাকে জানানো হয়েছে, আল্লাহ কোনো কিছুকে শুধু বলেন হও, আর তা হয়ে যায় (৩৬:৮২)। এরপরই আসে সুবহান। তাবারীর ব্যাখ্যায় এটি তানযীহ। মানে, যা কিছু তাঁর শানের সঙ্গে মানায় না, তার সব থেকে তাঁকে পবিত্র জানা।"
+          },
+          {
+            "en": "Clear of what, exactly? Al-Qurtubi answers that Allah has here declared Himself free of incapacity and of partners, and al-Muyassar names the same two. Ibn Kathir keeps it wide: it is a declaration that the Living, the Sustainer, is exalted, holy and clear of every evil. The pair in al-Qurtubi suits the page it closes, though the link is our own. In 36:74 people take gods besides Allah, hoping to be helped, and in 36:78 a man measures Allah's power by his own. One word answers both. The same word opens 36:36, where its meaning has a reflection of its own.",
+            "bn": "ঠিক কী থেকে পবিত্র? কুরতুবীর জবাব, আল্লাহ এখানে নিজেকে অক্ষমতা আর শরীক থেকে পবিত্র ঘোষণা করেছেন। মুয়াসসারও এ দুটির কথাই বলে। ইবন কাসীর কথাটা খোলা রাখেন: চিরঞ্জীব, সব কিছুর ধারক সেই সত্তা সব মন্দ থেকে মুক্ত, পবিত্র ও মহিমান্বিত, এ তারই ঘোষণা। কুরতুবীর বলা জোড়াটি সূরার শেষ পাতার সঙ্গে সুন্দর মিলে যায়, তবে মিলটা আমাদের চোখে পড়া। ৩৬:৭৪ আয়াতে মানুষ সাহায্যের আশায় আল্লাহকে ছেড়ে অন্য উপাস্য ধরে, আর ৩৬:৭৮ আয়াতে এক লোক আল্লাহর ক্ষমতা মাপে নিজের ক্ষমতা দিয়ে। একটি শব্দে দুটোরই জবাব হয়ে যায়। ৩৬:৩৬ আয়াতও শুরু হয়েছে এ শব্দ দিয়ে, এর অর্থের আলোচনা সেখানকার প্রবন্ধে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As-Sa'di Counts to Six",
+          "bn": "সা'দীর গণনায় ষষ্ঠ প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di opens his comment on this verse with a number: wa-hadha dalilun sadis, and this is a sixth proof. His numbers begin under 36:79. There he says that the One who produced the bones the first time is able to restore them, and then calls the next point also a second proof, so the first is implied, not numbered. The second is Allah's knowledge, which takes in every creature in every state, including what the earth wears away from the bodies of the dead and what is left of them. The third is the fire drawn from the green tree, which the reflection on 36:80 follows closely.",
+            "bn": "সা'দী এ আয়াতের ব্যাখ্যা শুরু করেন একটা সংখ্যা দিয়ে: ওয়া হাযা দালীলুন সাদিস, আর এটি ষষ্ঠ প্রমাণ। তাঁর গোনা শুরু ৩৬:৭৯ আয়াতে। সেখানে তিনি বলেন, যিনি হাড়গুলো প্রথমবার বানিয়েছেন, তিনি আবারও সেগুলো ফিরিয়ে আনতে পারেন। এরপরের কথাটিকে বলেন এটিও দ্বিতীয় প্রমাণ। তাই প্রথমটি বোঝা যায়, তিনি নিজে সংখ্যা বসাননি। দ্বিতীয় প্রমাণ আল্লাহর ইলম। প্রতিটি সৃষ্টির প্রতিটি অবস্থা তাঁর জানা, এমনকি মৃতদেহের কতটুকু মাটি খেয়ে ফেলে আর কতটুকু থেকে যায়, তা-ও। তৃতীয় প্রমাণ সবুজ গাছ থেকে বের হওয়া আগুন, ৩৬:৮০ আয়াতের প্রবন্ধে তার বিস্তারিত আলোচনা আছে।"
+          },
+          {
+            "en": "The fourth is the heavens and the earth, in all their breadth, since creating them is greater than creating people (36:81). The fifth he finds in the name near that verse's end, al-Khallaq: everything made, early or late, small or large, is a trace of His creating, and nothing He wills to create resists Him. None of the other commentaries read here on this verse numbers the proofs this way. On as-Sa'di's count the surah does not stop arguing in order to praise. Its closing praise carries a further reason to believe in the return.",
+            "bn": "চতুর্থ প্রমাণ আসমান ও যমীনের বিশালতা, কারণ এ দুটি সৃষ্টি করা মানুষ সৃষ্টির চেয়ে বড় কাজ (৩৬:৮১)। পঞ্চমটি তিনি পান ওই আয়াতেরই শেষ দিকের নাম আল-খাল্লাকে। আগের হোক বা পরের, ছোট হোক বা বড়, সব সৃষ্টিই তাঁর সৃষ্টিক্ষমতার ছাপ, আর তিনি যা সৃষ্টি করতে চান তার কিছুই তাঁর অবাধ্য হতে পারে না। এ আয়াতে পড়া অন্য কোনো তাফসীরে প্রমাণগুলো এভাবে গোনা নেই। সা'দীর হিসাবে সূরাটি যুক্তি থামিয়ে প্রশংসায় যায়নি। শেষের প্রশংসার ভেতরেও ফিরে যাওয়ার পক্ষে আরেকটি যুক্তি রয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keys of Everything, or Treasuries",
+          "bn": "চাবির ছবি, ভাণ্ডারের ছবি"
+        },
+        "p": [
+          {
+            "en": "What is it that lies in His hand? At-Tabari explains malakut with two nouns: the mulk of every thing, its kingship, and its khaza'in, its treasuries. Al-Qurtubi passes on a different picture from Qatada, through Sa'id: mafatih kulli shay', the keys of every thing. Ibn Kathir, putting the verse into his own words, speaks of the maqalid of the heavens and the earth. The published English of his tafsir renders that word as control; the reflection on 39:63 gives the early readings of it, most of them keys.",
+            "bn": "তাঁর হাতে আসলে কী আছে? তাবারী মালাকূতের ব্যাখ্যা দেন দুটি শব্দে: সব কিছুর মুলক, অর্থাৎ রাজত্ব, আর সব কিছুর খাযাইন, অর্থাৎ ভাণ্ডার। কুরতুবী সাঈদের সূত্রে কাতাদা থেকে অন্য একটা ছবি আনেন: মাফাতীহু কুল্লি শাই, সব কিছুর চাবি। ইবন কাসীর আয়াতটি নিজের ভাষায় বলতে গিয়ে আসমান ও যমীনের মাকালীদের কথা বলেন। তাঁর তাফসীরের প্রকাশিত ইংরেজিতে এর অনুবাদ করা হয়েছে নিয়ন্ত্রণ। শব্দটির প্রথম যুগের ব্যাখ্যাগুলো আছে ৩৯:৬৩ আয়াতের প্রবন্ধে, তার বেশির ভাগই চাবি।"
+          },
+          {
+            "en": "None of them sets his gloss against another's, and this reflection does not rank them. In our own words, a treasury keeps a thing, a key opens it, and a king has the right to both. The gloss of treasuries is also reported from Mujahid on the same phrase in 23:88, and the reflection there gives it. For someone waiting on an answer, a cure or a livelihood, the pictures meet in a practical point. What I am waiting for is stored somewhere and locked by something, and neither the store nor the key is with the people I keep looking at.",
+            "bn": "এঁদের কেউ নিজের ব্যাখ্যাকে অন্যের বিপরীতে দাঁড় করান না, এ প্রবন্ধও কোনোটাকে এগিয়ে রাখে না। আমাদের ভাষায় বললে, ভাণ্ডারে জিনিস জমা থাকে, চাবি তা খোলে, আর রাজার অধিকার থাকে দুটোতেই। ২৩:৮৮ আয়াতে একই কথার ব্যাখ্যায় মুজাহিদ থেকেও ভাণ্ডার অর্থটি বর্ণিত আছে, সেখানকার প্রবন্ধে তা পাবেন। যে মানুষ একটা জবাব, একটু সুস্থতা বা রুজির অপেক্ষায় আছে, তার জন্য ছবিগুলো এক জায়গায় এসে মেলে। আমি যার অপেক্ষায় আছি তা কোথাও জমা আছে, কোনো তালায় আটকানো আছে। আর যাদের মুখের দিকে আমি তাকিয়ে থাকি, সেই ভাণ্ডারও তাদের কাছে নেই, চাবিও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy, Dread, Might, Dominion",
+          "bn": "একই ছাঁচের চার শব্দ"
+        },
+        "p": [
+          {
+            "en": "The shape of the word drew comment as well. Ibn Kathir lines up three pairs beside mulk and malakut: rahma and rahamut, mercy; rahba and rahabut, dread; jabr and jabarut, compelling might. In each pair, he says, the longer form has the meaning of the shorter. Al-Qurtubi says that malakut and malakuti in the speech of the Arabs mean mulk, and he quotes a saying of theirs from the same mould: jabaruti khayrun min rahamuti, my jabarut is better than my rahamut. He offers it for the form of the words and explains it no further.",
+            "bn": "শব্দটির গড়ন নিয়েও কথা হয়েছে। মুলক ও মালাকূতের পাশে ইবন কাসীর আরও তিনটি জোড়া রাখেন: রাহমা ও রাহামূত, অর্থ দয়া; রাহবা ও রাহাবূত, অর্থ ভয়; জাবর ও জাবারূত, অর্থ প্রবল ক্ষমতা। তাঁর কথায়, প্রতিটি জোড়ায় লম্বা রূপের অর্থ ছোট রূপের মতোই। কুরতুবী বলেন, আরবদের ভাষায় মালাকূত ও মালাকূতী মানে মুলক। একই ছাঁচের একটা আরবি কথাও তিনি তুলে দেন: জাবারূতী খাইরুম মির রাহামূতী, আমার জাবারূত আমার রাহামূতের চেয়ে ভালো। শব্দের গড়ন দেখাতেই তিনি কথাটা আনেন, এর বেশি ব্যাখ্যা করেন না।"
+          },
+          {
+            "en": "Not everyone agreed that the two words are one. Ibn Kathir reports a claim that mulk is the world of bodies and malakut the world of spirits, and he does not accept it; the reflection on 36:82 sets out that exchange. Whether the longer ending also makes the word stronger is taken up where malakut appears earlier, in 6:75, 7:185 and 23:88. Under our verse neither al-Qurtubi nor Ibn Kathir raises that point. The words that follow leave no room for a remainder in any case: kulli shay', every thing.",
+            "bn": "দুটি শব্দের অর্থ যে এক, এ কথা সবাই মানেননি। ইবন কাসীর একটি দাবির কথা জানান: মুলক হলো দেহের জগৎ আর মালাকূত রূহের জগৎ। তিনি দাবিটি গ্রহণ করেন না। সেই আলোচনা আছে ৩৬:৮২ আয়াতের প্রবন্ধে। লম্বা রূপটি শব্দকে আরও জোরালো করে কি না, সে কথা এসেছে আগের জায়গাগুলোতে, ৬:৭৫, ৭:১৮৫ ও ২৩:৮৮ আয়াতে। আমাদের আয়াতে কুরতুবী বা ইবন কাসীর কেউই সে প্রসঙ্গ তোলেন না। তবে পরের শব্দ দুটি কিছুই বাইরে রাখে না: কুল্লি শাই, সব কিছু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Decree, Command and Recompense",
+          "bn": "ফয়সালা, বিধান আর প্রতিদান"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di goes past the word to ask how such a dominion is exercised. He calls Allah the King and the Owner of every thing. All that dwells in the upper world and the lower belongs to Him, and all are servants, subjected and managed. Allah deals with them, he writes, by three things: by His wise decrees, by His rulings in the Law, and by His rulings of recompense.",
+            "bn": "সা'দী শব্দের অর্থে থেমে থাকেন না, এই রাজত্ব চলে কীভাবে সেটাও বলেন। তাঁর ভাষায় আল্লাহ সব কিছুর বাদশাহ এবং সব কিছুর মালিক। উপরের ও নিচের জগতে যা কিছু আছে সব তাঁর। সবাই তাঁর বান্দা, তাঁর অধীন, তাঁরই পরিচালনায় চলে। তিনি লেখেন, আল্লাহ তাদের পরিচালনা করেন তিনটি বিষয় দিয়ে: তাঁর হিকমতপূর্ণ তাকদীর দিয়ে, শরীয়তের বিধান দিয়ে, আর প্রতিদানের বিধান দিয়ে।"
+          },
+          {
+            "en": "The third of these explains why the verse has two halves. As-Sa'di says that restoring people after death, so that the judgement of recompense may be carried out in them, is part of the completeness of His dominion, hence the words and to Him you will be returned. Al-Muyassar describes the same rule from its other side: He disposes of His creatures' affairs with no one to dispute it or to prevent it. The surah had earlier called people malikun, owners, of their cattle (36:71), from the same root as malakut. Set side by side, and the link is ours, the owners turn out to be owned.",
+            "bn": "আয়াতটির দুটি অংশ কেন পাশাপাশি, তৃতীয় বিষয়টি তা বুঝিয়ে দেয়। সা'দী বলেন, মৃত্যুর পর মানুষকে ফিরিয়ে আনা হবে যাতে তাদের উপর প্রতিদানের ফয়সালা কার্যকর হয়, আর এটা তাঁর রাজত্বের পূর্ণতারই অংশ। এ কারণেই এরপর আসে, আর তাঁর কাছেই তোমাদের ফিরিয়ে নেওয়া হবে। একই রাজত্বের অন্য দিকটা দেখায় মুয়াসসার: তিনি সৃষ্টির সব বিষয় চালান, সেখানে তাঁর সঙ্গে বিবাদ করার কেউ নেই, বাধা দেওয়ারও কেউ নেই। সূরার আগের দিকে মানুষকে তাদের গবাদি পশুর মালিকূন, মানে মালিক, বলা হয়েছে (৩৬:৭১)। সে শব্দ আর মালাকূত এসেছে একই ধাতু থেকে। পাশাপাশি রাখলে দেখা যায়, সেই মালিকেরা নিজেরাই তাঁর মালিকানায়; এ যোগসূত্র আমাদের নিজেদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Last Word Says You",
+          "bn": "শেষ কথাটা আপনাকেই বলা"
+        },
+        "p": [
+          {
+            "en": "Wa-ilayhi turja'un: and to Him you will be returned. At-Tabari and al-Qurtubi explain it in the same phrase, that you will be sent back and will arrive there after your deaths. Ibn Kathir names the day: the servants return to Him on the Day of Resurrection, and He repays each doer for his deed. He then adds two descriptions of the One who repays, al-'adil, the Just, and al-mutafaddil, the One who gives out of His bounty. Al-Muyassar says the return is for reckoning and recompense.",
+            "bn": "ওয়া ইলাইহি তুরজাঊন: আর তাঁর কাছেই তোমাদের ফিরিয়ে নেওয়া হবে। তাবারী ও কুরতুবী একই বাক্যে এর ব্যাখ্যা দেন: মৃত্যুর পর তোমাদের ফেরত পাঠানো হবে, আর তোমরা সেখানেই গিয়ে পৌঁছবে। ইবন কাসীর দিনটির নাম বলেন। কিয়ামতের দিন বান্দারা তাঁর কাছে ফিরবে, আর তিনি প্রত্যেককে তার আমলের প্রতিদান দেবেন। যিনি প্রতিদান দেবেন, তাঁর দুটি পরিচয়ও তিনি জুড়ে দেন: আল-আদিল, ন্যায়বিচারক, আর আল-মুতাফাদ্দিল, যিনি নিজ অনুগ্রহে দান করেন। মুয়াসসার বলে, এই ফেরা হিসাব ও প্রতিদানের জন্য।"
+          },
+          {
+            "en": "Al-Qurtubi notes that the general recitation has the letter ta' here, as direct address. The man of 36:78 is spoken about: he forgets, he says. In 36:81 the people to be made again are them. 36:80 had said you about the fire people kindle, and the surah's last word says you again, now about their return. That comparison is our own observation. As-Sa'di hears certainty in the clause: you will be returned with no doubt or wavering about it, because decisive proofs for it have followed each other without a break.",
+            "bn": "কুরতুবী জানান, সাধারণ কিরাআতে এখানে তা হরফ আছে, অর্থাৎ কথাটা সরাসরি সম্বোধন করে বলা। ৩৬:৭৮ আয়াতের লোকটির কথা বলা হয়েছে দূর থেকে: সে ভুলে যায়, সে বলে। ৩৬:৮১ আয়াতে যাদের আবার সৃষ্টি করা হবে, তারাও শুধু তারা। মানুষের জ্বালানো আগুনের কথায় ৩৬:৮০ আয়াত বলেছিল তোমরা। সূরার শেষ শব্দে আবার সেই তোমরা, এবার তাদের ফিরে যাওয়ার কথায়। এ তুলনা আমাদের নিজেদের লক্ষ করা। সা'দী এ অংশে শোনেন নিশ্চয়তা। ফিরে যাওয়া নিয়ে কোনো সন্দেহ বা দ্বিধা নেই, কারণ এর পক্ষে একের পর এক অকাট্য প্রমাণ এসে গেছে।"
+          },
+          {
+            "en": "This passage answers people who denied that the dead would be raised. It describes what the text describes, and it licenses nothing against any living person or community. The return is announced to everyone who hears the verse, and the judgement in it belongs to Him alone. No reader is handed the task of deciding how someone else's return will go. What each of us has been handed is the stretch of road before our own.",
+            "bn": "মৃতদের আবার উঠানো হবে, এ কথা যারা অস্বীকার করেছিল, এ অংশে তাদের জবাব দেওয়া হয়েছে। আয়াতগুলো যা বর্ণনা করে কেবল তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই। ফিরে যাওয়ার খবরটা আয়াতের প্রত্যেক শ্রোতার জন্য। সেদিনের বিচার শুধু তাঁরই হাতে। অন্যের ফেরা কেমন হবে, তা ঠিক করার দায়িত্ব কোনো পাঠককে দেওয়া হয়নি। আমাদের প্রত্যেকের হাতে আছে শুধু নিজের ফেরার আগের পথটুকু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Malakut in a Night Prayer",
+          "bn": "রাতের নামাযে মালাকূত শব্দটি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes the surah with Companions who heard this word in the Prophet's ﷺ night prayer. The report of 'Awf ibn Malik (RA) is given in the reflection on 36:82. The other is from Hudhayfa ibn al-Yaman (RA), and Ibn Kathir names Abu Dawud, at-Tirmidhi's Shama'il and an-Nasa'i among those who record it. It is not a comment on our verse; the shared word brings it here. Its chain passes through a man of 'Abs who is not named, and an-Nasa'i (1145) is shown giving no grading.",
+            "bn": "নবী ﷺ-এর রাতের নামাযে যে সাহাবীরা এ শব্দটি শুনেছেন, তাঁদের কথা দিয়ে ইবন কাসীর সূরার তাফসীর শেষ করেন। আওফ ইবন মালিক (রাঃ)-এর বর্ণনা আছে ৩৬:৮২ আয়াতের প্রবন্ধে। অন্যটি হুযাইফা ইবনুল ইয়ামান (রাঃ)-এর। ইবন কাসীর জানান, এটি আবু দাউদ, তিরমিযীর শামাইল ও নাসাঈতে আছে। বর্ণনাটি আমাদের আয়াতের ব্যাখ্যা নয়, একই শব্দ আছে বলে এখানে এসেছে। এর সনদে আবস গোত্রের একজন লোক আছেন যাঁর নাম বলা হয়নি, আর নাসাঈতে (১১৪৫) কোনো মান উল্লেখ দেখা যায় না।"
+          },
+          {
+            "en": "In an-Nasa'i's version Hudhayfa (RA) comes and stands at the Prophet's ﷺ side. The Prophet ﷺ says Allahu Akbar and goes on to praise Allah as the Owner of dominion, might, majesty and greatness; dominion there is malakut. Only then does he recite al-Baqarah. His bowing lasts almost as long as his standing, and in it he glorifies his Lord. He praises Him on rising and glorifies Him again in prostration. Between the two prostrations he asks, and asks again: My Lord, forgive me.",
+            "bn": "নাসাঈর বর্ণনায় হুযাইফা (রাঃ) এসে নবী ﷺ-এর পাশে দাঁড়ান। নবী ﷺ আল্লাহু আকবার বলেন, আর সেই সঙ্গে আল্লাহর প্রশংসা করেন কর্তৃত্ব, প্রবল ক্ষমতা, গৌরব ও মহত্ত্বের মালিক বলে। এখানে কর্তৃত্ব বোঝাতে এসেছে মালাকূত শব্দটি। তারপরই তিনি সূরা বাকারা পড়েন। তাঁর রুকু হয় প্রায় দাঁড়ানোর সমান দীর্ঘ, তাতে তিনি নিজের রবের পবিত্রতা ঘোষণা করেন। মাথা তুলে তাঁর প্রশংসা করেন, সিজদায় আবার তাঁর পবিত্রতা ঘোষণা করেন। আর দুই সিজদার মাঝে তিনি চান, তারপর আবারও চান: হে আমার রব, আমাকে ক্ষমা করুন।"
+          },
+          {
+            "en": "Ibn Kathir adds a careful note. Hudhayfa's (RA) night prayer is also in Sahih Muslim, through Silah ibn Zufar, and that narration does not mention malakut, might, majesty and greatness. The reflection on 2:120 and 2:121 gives part of it. Set beside our verse, and this is our own reading, an-Nasa'i's report shows the word in use. It is said before any of the Qur'an has been recited, and the same prayer comes down to a short plea: forgive me. The One praised as Owner of dominion is asked there for pardon.",
+            "bn": "ইবন কাসীর সতর্ক একটি কথা যোগ করেন। হুযাইফা (রাঃ)-এর রাতের নামাযের বর্ণনা সহীহ মুসলিমেও আছে, সিলাহ ইবন যুফারের সূত্রে, কিন্তু তাতে মালাকূত, জাবারূত, গৌরব ও মহত্ত্বের উল্লেখ নেই। সে বর্ণনার কিছুটা আছে ২:১২০ ও ২:১২১ আয়াতের প্রবন্ধে। আমাদের আয়াতের পাশে রাখলে নাসাঈর বর্ণনাটি দেখায়, শব্দটি কীভাবে মুখে আসে; এ পাঠ আমাদের নিজেদের। কুরআনের কিছুই তখনো পড়া হয়নি, তার আগেই শব্দটি উচ্চারিত হলো। আর সেই একই নামাযে পরে আসে ছোট্ট এক মিনতি: আমাকে ক্ষমা করুন। কর্তৃত্বের মালিক বলে যাঁর প্রশংসা হলো, তাঁর কাছেই চাওয়া হলো মাফ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mentioned Under the Verse Only",
+          "bn": "যে বর্ণনা শুধু উল্লেখেই থাকল"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi explains none of the verse's words. Under it he places one report, from Ma'qil ibn Yasar (RA), about reciting Ya-Sin for people at death. He gives no grading, and he points out that the chains differ over whether Abu 'Uthman narrates it from Ma'qil directly or through his father. Abu Dawud (3121) and Ibn Majah (1448) have it through the father, and neither is shown grading it. So it is only mentioned here.",
+            "bn": "বাগাভী আয়াতটির কোনো শব্দের ব্যাখ্যা করেন না। এর নিচে তিনি মা'কিল ইবন ইয়াসার (রাঃ) থেকে একটি বর্ণনা আনেন, বিষয় মৃত্যুপথযাত্রীদের জন্য সূরা ইয়াসীন পড়া। তিনি এর কোনো মান বলেন না। তবে জানিয়ে দেন, সনদে একটা পার্থক্য আছে: আবু উসমান কথাটা সরাসরি মা'কিল থেকে বর্ণনা করেছেন, নাকি নিজের পিতার মাধ্যমে। আবু দাউদ (৩১২১) ও ইবন মাজাহ (১৪৪৮) এটি এনেছেন পিতার মাধ্যমে, দুজনের কারও কাছেই মান উল্লেখ দেখা যায় না। তাই এখানে শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "None of the commentaries read here quotes a hadith as an explanation of the verse itself. Whoever sits beside someone dying, or grieves for someone gone, can still stay close to the verse's own words: the person they love is in His hand and returns to Him. The reflection on 36:2 weighs another well-known saying about this surah.",
+            "bn": "আয়াতটির ব্যাখ্যা হিসেবে কোনো হাদীস এখানে পড়া তাফসীরগুলো আনে না। যিনি মৃত্যুপথযাত্রী কারও পাশে বসে আছেন, কিংবা কাউকে হারিয়ে শোকে আছেন, তিনি তবু আয়াতটির নিজের কথাগুলোর কাছে থাকতে পারেন: প্রিয় মানুষটি তাঁরই হাতে, আর তাঁর কাছেই ফেরা। এ সূরা নিয়ে আরেকটি পরিচিত কথার আলোচনা আছে ৩৬:২ আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saying Subhana and Letting Go",
+          "bn": "সুবহান বলে মুঠো আলগা করা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends his comment on the surah with the words blessed is He who placed guidance, healing and light in His speech, and with praise that befits His majesty and perfection. A reader can close Ya-Sin in the same spirit. When something looks beyond repair, subhana clears away the thought that it is beyond Him. When help seems to lie with one person alone, bi-yadihi says whose hand it is really in. When something I love slips from me, kulli shay' reminds me that it was His before it was mine.",
+            "bn": "সা'দী সূরার তাফসীর শেষ করেন এই বলে: বরকতময় তিনি, যিনি তাঁর কালামে হেদায়াত, শিফা ও নূর রেখেছেন। সঙ্গে থাকে তাঁর মহিমা ও পূর্ণতার যোগ্য প্রশংসা। পাঠকও একই মন নিয়ে সূরা ইয়াসীন শেষ করতে পারেন। কোনো কিছু যখন আর ঠিক হওয়ার নয় বলে মনে হয়, সুবহান শব্দটি তখন এই ধারণা সরিয়ে দেয় যে কাজটা তাঁরও সাধ্যের বাইরে। যখন মনে হয় সাহায্য শুধু একজন মানুষের কাছেই আছে, বিয়াদিহী বলে দেয় তা আসলে কার হাতে। প্রিয় কিছু হাত ফসকে গেলে কুল্লি শাই মনে করিয়ে দেয়, আমার হওয়ার আগে তা তাঁরই ছিল।"
+          },
+          {
+            "en": "The last clause gives all this a direction. Whoever is going back to the Owner handles His things differently: money is spent as something that will be asked about, a quarrel is mended while both sides can still speak, and an apology is not put off to a better year. The verse does not say when the return will be. It says to whom, and it says it after praising Him, so that the listener thinks of the road home together with the glory of the One at its end.",
+            "bn": "শেষ অংশটি এসব কিছুকে একটা দিক দেয়। যে মালিকের কাছেই ফিরছে, সে মালিকের জিনিস অন্যভাবে ব্যবহার করে। টাকা খরচ করে এই ভেবে যে একদিন এর হিসাব দিতে হবে। ঝগড়া মিটিয়ে ফেলে দুই পক্ষের মুখে কথা থাকতে থাকতে। মাফ চাওয়াটা কোনো সুবিধাজনক বছরের জন্য ফেলে রাখে না। কবে ফিরতে হবে, আয়াতটি তা বলে না। বলে শুধু কার কাছে ফিরতে হবে, আর তা বলে তাঁর পবিত্রতা ঘোষণার পরে। তাই শ্রোতার মনে ফেরার পথ আর পথের শেষে যিনি আছেন তাঁর মহিমা একসঙ্গে জেগে ওঠে।"
+          }
+        ]
+      }
+    ]
   }
 });
