@@ -82037,6 +82037,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Wrong comes easily once its warning is no longer believed; take the warning to heart while it is still only words.",
     "lessonBn": "সতর্কবাণীর উপর বিশ্বাস উঠে গেলে অন্যায় করা সহজ হয়ে যায়; তাই সতর্কবাণী যখন কেবল কথা, তখনই তা মনে গেঁথে নিন।"
+  },
+  "89:17": {
+    "reflectionEn": "A man had been reading his standing in his purse: plenty meant honour, a narrow month meant disgrace. Then comes a firm No, and the passage turns to a child. What is found missing is not called food or money, though those can be missing too. It is called honour. A fatherless child can be fed at a table and still be made to feel like a burden there. Whether the line is heard as \"you do not\" or as \"they do not\", the question reaches me. I have wanted to be honoured, and have noticed when I was not. Whom have I honoured who had nothing to give back? And if I was once that child, this verse speaks up for me.",
+    "reflectionBn": "এক মানুষ নিজের মর্যাদা মাপছিল টাকার থলি দিয়ে। প্রাচুর্য মানে সম্মান, টানাটানির মাস মানে লাঞ্ছনা। তারপর আসে জোরালো এক 'না', আর কথা ঘুরে যায় একটি শিশুর দিকে। সেখানে যা পাওয়া গেল না, তার নাম খাবার বা টাকা নয়, যদিও সেগুলোরও অভাব থাকতে পারে। তার নাম সম্মান। বাবাহারা শিশু কারও দস্তরখানে পেট ভরে খেয়েও টের পেতে পারে যে সে সেখানে বোঝা। বাক্যটা 'তোমরা কর না' শুনি আর 'তারা করে না' শুনি, প্রশ্নটা আমার কাছে পৌঁছায়ই। আমি সম্মান চেয়েছি, না পেলে তা খেয়ালও করেছি। কিন্তু যার ফিরিয়ে দেওয়ার কিছু ছিল না, তেমন কাকে আমি সম্মান দিয়েছি? আর একদিন যদি আমিই সেই শিশু হয়ে থাকি, তবে এ আয়াত আমার পক্ষেই কথা বলছে।",
+    "pointsEn": [
+      "Is there a child without a father in my family, street or school whose name I know but whose company I have never sought?",
+      "When I help someone, do I leave them feeling honoured, or feeling that they owe me?",
+      "Do I speak to a child in my care the way I speak to my own, in front of guests and behind closed doors?",
+      "What do I use to measure my own worth this month, and would I want a child measured by it?",
+      "Who is raising an orphan near me and growing tired, and what could I take off their hands?"
+    ],
+    "pointsBn": [
+      "আমার পরিবারে, পাড়ায় বা স্কুলে কি এমন কোনো বাবাহারা শিশু আছে, যার নাম জানি, অথচ যার পাশে কখনো বসতে যাইনি?",
+      "কাউকে সাহায্য করার পর সে কি সম্মানিত বোধ করে, নাকি মনে করে আমার কাছে ঋণী হয়ে গেল?",
+      "আমার দায়িত্বে থাকা শিশুর সঙ্গে কি আমি নিজের সন্তানের মতো করেই কথা বলি, মেহমানের সামনে আর ঘরের দরজা বন্ধ থাকলেও?",
+      "এ মাসে আমি নিজের দাম কী দিয়ে মাপছি? একটি শিশুকেও কি সেই মাপে মাপা হোক, তা চাইব?",
+      "আমার কাছাকাছি কে ইয়াতীম লালন করতে করতে ক্লান্ত হয়ে পড়ছে? তার কোন কাজটা আমি হাতে নিতে পারি?"
+    ],
+    "lessonEn": "Ask not only whether the orphan near you is fed, but whether they are treated as someone who matters. Give them the honour you would want for yourself.",
+    "lessonBn": "কাছের ইয়াতীমটি খেতে পেল কি না, শুধু সে খোঁজ নিয়ে থামবেন না। দেখুন সে কদর পাচ্ছে কি না। নিজের জন্য যে সম্মান চান, তাকেও তা দিন।"
   }
 };
 

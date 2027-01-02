@@ -1559,6 +1559,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "89:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "Honour Received, Honour Withheld",
+          "bn": "সম্মান পাওয়া, সম্মান না দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Kalla, bal la tukrimuna al-yatim: no! Rather, you do not honour the orphan. The verse is five words in Arabic, and its verb is not new to the passage. It is akrama, to honour, from the root k-r-m. In 89:15 the Lord of man tests him and honours him, fa-akramahu, and the man says, my Lord has honoured me. There the honour came to him. Here the same verb returns with \"not\" in front of it, and asks about honour that should have gone out from him, to a child.",
+            "bn": "কাল্লা, বাল লা তুকরিমূনাল ইয়াতীম: না! বরং তোমরা ইয়াতীমকে সম্মান কর না। আরবিতে আয়াতটি পাঁচটি শব্দের, আর এর ক্রিয়াটি এ অংশে নতুন নয়। এটি আকরামা, সম্মান করা, ধাতু ক-র-ম। ৮৯:১৫ আয়াতে রব মানুষকে পরীক্ষা করেন, তাকে সম্মান দেন, ফাআকরামাহু। তখন সে বলে, আমার রব আমাকে সম্মানিত করেছেন। সেখানে কথা ছিল নিজের কাছে আসা সম্মান নিয়ে। এখানে সেই ক্রিয়াই ফিরে এল, সামনে 'না' নিয়ে। এবার জিজ্ঞাসা সেই সম্মান নিয়ে, যা তার কাছ থেকে একটি শিশুর কাছে যাওয়ার কথা ছিল।"
+          },
+          {
+            "en": "Ibn 'Ashur explains the turn through the small word bal, rather. It moves the speech to a new subject, he says, and the new subject stands face to face with the old. These people imagined that their wealth and easy living were Allah's way of honouring them. So Allah alerts them: if He did honour them, they did not honour His servants. They were miserly with the favour, kept their surplus from people in need, and went on seeking more than they needed.",
+            "bn": "কথার এই মোড় ইবন আশূর বুঝিয়ে দেন ছোট্ট শব্দ 'বাল', অর্থাৎ 'বরং' দিয়ে। তিনি বলেন, শব্দটি আলোচনাকে নতুন বিষয়ে নিয়ে যায়, আর নতুন বিষয়টি দাঁড়ায় পুরোনোটির ঠিক মুখোমুখি। এ লোকেরা ভাবত, তাদের ধনসম্পদ আর সচ্ছল জীবন মানে আল্লাহ তাদের সম্মান দিচ্ছেন। আল্লাহ তাই তাদের সজাগ করেন: তিনি যদি তাদের সম্মান দিয়েও থাকেন, তারা তো তাঁর বান্দাদের সম্মান দেয়নি। নিয়ামত নিয়ে কৃপণতা করেছে, বাড়তি সম্পদ থেকে অভাবীদের বঞ্চিত করেছে, আর যা তাদের লাগে না তা-ও আরও চেয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the No Is Aimed",
+          "bn": "এই 'না' কীসের জবাব"
+        },
+        "p": [
+          {
+            "en": "What does kalla refuse? At-Tabari opens by saying that the interpreters differed. Some, and he names Qatada, say that it denies a cause: nobody is honoured because his wealth is much, or disgraced because it is little. Others say that it denies a habit: the man praised his Lord for favours but not for poverty, and complained when he was in need. He should have praised Him in both states, they say. Al-Qurtubi also reports this second view, from al-Farra'.",
+            "bn": "'কাল্লা' কী নাকচ করে? তাবারী শুরুতেই জানান, মুফাসসিরদের মধ্যে এ নিয়ে মতভেদ আছে। একদল, যাঁদের মধ্যে তিনি কাতাদার নাম নেন, বলেন যে এখানে একটি কারণ নাকচ হয়েছে: সম্পদ বেশি বলে কেউ সম্মানিত হয় না, কম বলে লাঞ্ছিতও হয় না। অন্যরা বলেন, নাকচ হয়েছে একটি অভ্যাস। মানুষটি নিয়ামত পেলে রবের প্রশংসা করত, দারিদ্র্যে করত না, অভাব এলে অভিযোগ তুলত। তাঁরা বলেন, দুই অবস্থাতেই তার উচিত ছিল রবের প্রশংসা করা। দ্বিতীয় এ মত কুরতুবীও আনেন, ফাররার সূত্রে।"
+          },
+          {
+            "en": "At-Tabari prefers the first view, and his evidence is the rest of this very verse. The words about the orphan, and the verses after them, show why a person is disgraced: for not honouring the orphan, and for the other things listed. Once the cause of disgrace is stated, he argues, the cause of honour is clear as well. In his reading, then, the orphan is the proof of what the No meant.",
+            "bn": "তাবারী প্রথম মতটি বেছে নেন, আর তাঁর দলিল এ আয়াতেরই বাকি অংশ। ইয়াতীমের কথা আর তার পরের আয়াতগুলো দেখিয়ে দেয়, মানুষ লাঞ্ছিত হয় কীসে: ইয়াতীমকে সম্মান না করায়, আর তালিকার বাকি কাজগুলোর কারণে। তাঁর যুক্তি হলো, লাঞ্ছনার কারণ বলে দেওয়া হলে সম্মানের কারণও পরিষ্কার হয়ে যায়। তাই তাঁর পাঠে, 'না' বলতে কী বোঝানো হলো, ইয়াতীমের কথাই তার প্রমাণ।"
+          },
+          {
+            "en": "A puzzle remains, because 89:15 itself says that his Lord honoured him. Ar-Razi asks how the man can then be blamed for saying so. The No, he suggests, may belong only to the words \"my Lord has humiliated me\"; or, if it covers both sayings, the man is blamed for thinking that he had earned the honour, among other reasons. Ibn 'Ashur holds that it covers both. It strikes at taking a gift as a sign that Allah is pleased, and a shortage as a sign that He means to disgrace. These answers are left here with those who gave them.",
+            "bn": "একটা খটকা থেকে যায়, কারণ ৮৯:১৫ আয়াত নিজেই বলছে যে রব তাকে সম্মান দিয়েছেন। রাযী তাই জিজ্ঞেস করেন, সে কথা মুখে বলায় মানুষটির দোষ হয় কীভাবে? তাঁর প্রস্তাব, এই 'না' হয়তো শুধু 'আমার রব আমাকে লাঞ্ছিত করেছেন' কথাটির জবাব। আর যদি দুটি কথারই জবাব হয়, তবে দোষ এই যে সে ভেবেছিল সম্মানটা তার পাওনা ছিল। এর সঙ্গে তিনি আরও কারণ দেন। ইবন আশূরের মতে জবাবটি দুটি কথারই। নিয়ামতকে আল্লাহর সন্তুষ্টির আলামত ভাবা, আর অভাবকে তাঁর লাঞ্ছিত করতে চাওয়ার আলামত ভাবা, আঘাত পড়েছে এখানেই। যাঁর যে উত্তর, এখানে তা তাঁর নামেই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Verdict in a Purse",
+          "bn": "টাকার থলিতে রায় লেখা নেই"
+        },
+        "p": [
+          {
+            "en": "Several commentaries say where honour does lie. Qatada, in at-Tabari, places it in obeying Allah and places disgrace in disobeying Him, and the Muyassar says the same. Al-Baghawi spells out what follows: Allah may widen the provision of a disbeliever, and not to honour him, and may narrow the provision of a believer, and not because he is lowly. Al-Qurtubi also cites a report of divine speech on this subject, but names no collection or chain for it, so it is only mentioned here.",
+            "bn": "সম্মান তবে কোথায়, কয়েকটি তাফসীর তা বলে দেয়। তাবারীর বর্ণনায় কাতাদা সম্মান রাখেন আল্লাহর আনুগত্যে, আর লাঞ্ছনা রাখেন তাঁর অবাধ্যতায়। মুয়াসসারও তা-ই বলে। এর ফল কী দাঁড়ায়, বাগাভী তা খুলে বলেন: আল্লাহ কাফিরের রিযক বাড়িয়ে দিতে পারেন, তাকে সম্মান দিতে নয়। আবার মুমিনের রিযক কমিয়ে দিতে পারেন, সে তুচ্ছ বলে নয়। এ বিষয়ে আল্লাহর বাণী হিসেবে একটি বর্ণনাও কুরতুবী আনেন। তবে তিনি কোনো কিতাব বা সনদের নাম দেননি, তাই এখানে শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "At-Tabari's argument needs this beside it. He says that people were disgraced because they did not honour the orphan. He does not say that whoever is poor must have wronged an orphan, and the view he prefers rules that out, since it cuts disgrace loose from the size of a person's wealth. As-Sa'di calls both plenty and want a test, to see who meets them with thanks and patience. So nobody's empty purse can be read backwards as evidence against them, whether a neighbour's or the reader's own.",
+            "bn": "তাবারীর যুক্তি পড়ার সময় কথাটি মনে রাখা দরকার। তিনি বলেছেন, ইয়াতীমকে সম্মান না করায় মানুষ লাঞ্ছিত হয়েছে। তিনি বলেননি যে গরিব মাত্রই কোনো ইয়াতীমের উপর জুলুম করেছে। বরং তাঁর পছন্দের মতটিই সে পথ বন্ধ করে দেয়, কারণ সেখানে সম্পদের কমবেশির সঙ্গে লাঞ্ছনার কোনো যোগ নেই। সা'দী প্রাচুর্য আর অভাব দুটিকেই পরীক্ষা বলেন, যাতে দেখা যায় কে শোকর আর সবর দিয়ে তার সামনে দাঁড়ায়। তাই কারও খালি থলি দেখে উল্টো হিসাব কষে তাকে দোষী বলা চলে না। প্রতিবেশীর বেলায় নয়, একই কারণে নিজের বেলায়ও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Complaint Turned Around",
+          "bn": "অভিযোগ ফিরে এল অভিযোগকারীর দিকে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di gives another reason why a child appears at this point. When a servant's concern stops at what he wants for himself, he says, that is a weakness of aspiration. This is why Allah blamed them for not caring about the condition of people in need. His remark fits the two sayings before it. In both of them, as this article reads them, the speaker is the whole subject. The orphan is the first other human being to be named since he began to talk.",
+            "bn": "ঠিক এখানে এসে একটি শিশুর কথা কেন, সা'দী তার আরেকটি কারণ দেন। তিনি বলেন, বান্দার ভাবনা যদি শুধু নিজের চাওয়াতেই থেমে যায়, তবে সেটা হিম্মতের দুর্বলতা। এ জন্যই অভাবী মানুষের হালের খোঁজ না রাখায় আল্লাহ তাদের তিরস্কার করেছেন। আগের দুটি উক্তির সঙ্গে কথাটি মিলে যায়। এ লেখার পাঠে দুই জায়গাতেই বক্তা শুধু নিজেকে নিয়েই আছে। সে মুখ খোলার পর প্রথম যে অন্য মানুষটির নাম এল, সে এই ইয়াতীম।"
+          },
+          {
+            "en": "Then as-Sa'di writes a sharp line: you do not honour him, rather you humiliate him. His verb is tuhinunahu, from the same verb that the man of 89:16 used when he complained, ahanan, He has humiliated me. As-Sa'di does not remark on the echo; the observation is this article's. Whoever says he has been humiliated may have someone within his own reach whom he is humiliating. As-Sa'di reads such treatment as a sign that there is no mercy in the heart and no desire for good.",
+            "bn": "এরপর সা'দী একটি ধারালো বাক্য লেখেন: তোমরা তাকে সম্মান কর না, বরং তাকে লাঞ্ছিত কর। তাঁর শব্দটি তুহীনূনাহু। ৮৯:১৬ আয়াতের মানুষটি অভিযোগ করেছিল এ ক্রিয়া দিয়েই: আহানান, তিনি আমাকে লাঞ্ছিত করেছেন। সা'দী নিজে এ মিলের কথা তোলেননি, লক্ষ করেছে এ লেখা। যে বলছে তাকে লাঞ্ছিত করা হয়েছে, তার নিজের নাগালেই হয়তো এমন কেউ আছে, যাকে সে লাঞ্ছিত করছে। এমন আচরণকে সা'দী দেখেন অন্তরে দয়া না থাকার আর কল্যাণের আগ্রহ না থাকার চিহ্ন হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "More Than a Full Plate",
+          "bn": "ভরা থালার চেয়েও বেশি"
+        },
+        "p": [
+          {
+            "en": "Why say \"honour\" and not \"feed\" or \"pay\"? Ma'arif al-Qur'an, treating 89:17 and 89:18 together, takes this up. The basic charge, it says, is that they deprive orphans of their rights and do not spend on them what is due. Yet the expression used is that they do not honour them, probably to show that handing over the money is not enough. Orphans must also be honoured and treated kindly. Guardians should not look down on the children in their care, or treat them differently from their own.",
+            "bn": "'খাওয়াও না' বা 'পাওনা দাও না' না বলে 'সম্মান কর না' কেন? মাআরিফুল কুরআন ৮৯:১৭ ও ৮৯:১৮ একসঙ্গে আলোচনা করতে গিয়ে প্রশ্নটি ধরে। সেখানে বলা হয়েছে, মূল অভিযোগ হলো তারা ইয়াতীমের হক মেরে দেয়, তাদের পেছনে যা খরচ করার কথা তা করে না। তবু শব্দ এসেছে 'সম্মান কর না'। সম্ভবত এটা বোঝাতে যে টাকা বুঝিয়ে দেওয়াই যথেষ্ট নয়, ইয়াতীমকে সম্মান আর সদয় আচরণও দিতে হবে। অভিভাবক যেন তার দায়িত্বে থাকা শিশুকে ছোট করে না দেখে, নিজের সন্তান আর তার মধ্যে ফারাক না করে।"
+          },
+          {
+            "en": "Ibn 'Ashur fills the word with content. Honouring the orphan is meeting his need and treating him well, for a child who has lost his provider is likely to be in want, and people were seizing the wealth that fathers left to their young children. He adds kindness, and gives a reason that looks inside the child. An orphan is likely to be broken-hearted, because he feels the loss of the person whose love he could lean on without fear. As-Sa'di also says that the orphan needs to have his heart mended.",
+            "bn": "শব্দটির ভেতরে কী আছে, ইবন আশূর তা খুলে দেখান। ইয়াতীমকে সম্মান করা মানে তার অভাব মেটানো, তার সঙ্গে ভালো ব্যবহার করা। কারণ যার ভরণপোষণের মানুষটি চলে গেছে, তার অভাবে পড়ারই কথা। তার উপর বাবারা ছোট সন্তানদের জন্য যে সম্পদ রেখে যেতেন, লোকে তা দখল করে নিত। এর সঙ্গে তিনি যোগ করেন স্নেহের আচরণ, আর তার কারণ খোঁজেন শিশুটির মনের ভেতরে। ইয়াতীমের মন ভাঙা থাকারই কথা, কারণ একজন মানুষ, যার ভালোবাসার জোরে সে নির্ভয়ে আবদার করতে পারত, সে আজ নেই। সা'দীও বলেন, ইয়াতীমের ভাঙা মন জোড়া লাগানো দরকার।"
+          },
+          {
+            "en": "Al-Baghawi glosses the words as you do not do good to him, or, it is said, you do not give him his right. Al-Qurtubi keeps to property: pushing the orphan from his right and eating his wealth, a side told in the reflections on 89:19 and 4:10. Ar-Razi ties three ways of failing the orphan to the verses that follow: no kindness to him (89:18), his inheritance withheld and eaten (89:19), his wealth taken and added to one's own (89:20). Ibn Kathir hears a command in the rebuke: honour the orphan.",
+            "bn": "বাগাভী কথাটি বোঝান এভাবে: তোমরা তার সঙ্গে সদাচরণ কর না। আবার বলা হয়েছে, তাকে তার হক দাও না। কুরতুবী থাকেন সম্পদের কথায়: ইয়াতীমকে তার হক থেকে সরিয়ে দেওয়া আর তার মাল খেয়ে ফেলা। সে দিকটি আছে ৮৯:১৯ ও ৪:১০ আয়াতের আলোচনায়। রাযী ইয়াতীমকে সম্মান না করার তিনটি ধরন জুড়ে দেন পরের আয়াতগুলোর সঙ্গে: তার সঙ্গে সদাচরণ না করা (৮৯:১৮), তার মিরাস আটকে রেখে খেয়ে ফেলা (৮৯:১৯), আর তার মাল নিয়ে নিজের মালের সঙ্গে মিলিয়ে ফেলা (৮৯:২০)। ইবন কাসীর এ তিরস্কারের ভেতরে একটি আদেশ শোনেন: ইয়াতীমকে সম্মান কর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said to Them, or About Them",
+          "bn": "তাদেরকে বলা, নাকি তাদের কথা"
+        },
+        "p": [
+          {
+            "en": "The verb is recited in two ways. Al-Qurtubi names Abu 'Amr and Ya'qub for yukrimun, they do not honour, and says that the rest read tukrimun, you do not honour. Al-Baghawi gives the ya to the people of Basra. At-Tabari, commenting on 89:18, also reports the ya from Basra for all the verbs of this passage. He calls three of the readings he lists there well known in the cities and sound in meaning, so whoever recites any of them is right.",
+            "bn": "ক্রিয়াটি পড়া হয় দুইভাবে। ইউকরিমূন, 'তারা সম্মান করে না', এ পাঠে কুরতুবী নাম নেন আবু আমর ও ইয়াকূবের। তিনি জানান, বাকিরা পড়েন তুকরিমূন, 'তোমরা সম্মান কর না'। বাগাভী ইয়া দিয়ে পড়ার কথা বলেন বসরাবাসীর নামে। তাবারী ৮৯:১৮ আয়াতের ব্যাখ্যায় এ অংশের সব কটি ক্রিয়াতেই বসরার ইয়া-পাঠের কথা জানান। সেখানে তালিকা করা কিরাআতগুলোর তিনটি নিয়ে তিনি বলেন, এগুলো বিভিন্ন শহরে সুপরিচিত, অর্থেও সঠিক। যে যেটিই পড়ুক, সে ঠিক পড়েছে।"
+          },
+          {
+            "en": "Each form has its own force. With \"you\", al-Qurtubi hears rebuke and reproach spoken directly to them. Ibn 'Ashur says that the speech turns here from the \"he\" of 89:15 to face them with blame, which strikes harder than blame given in absence. With \"they\", al-Qurtubi explains, the verb goes back to man in 89:15, a singular word that stands for the whole kind and so takes a plural. Ibn 'Ashur hears in it Allah informing the Prophet ﷺ and the Muslims, and laying bare what these people kept inside. Neither form is chosen here.",
+            "bn": "দুটি রূপের জোর দুই রকম। 'তোমরা' পাঠে কুরতুবী শোনেন সামনাসামনি ধমক আর তিরস্কার। ইবন আশূর বলেন, ৮৯:১৫ আয়াতের 'সে' থেকে কথা এখানে 'তোমরা'-তে ঘুরেছে তাদের মুখোমুখি তিরস্কার করতে। আড়ালে দোষ দেওয়ার চেয়ে মুখের উপর দোষ দেওয়া বেশি বেঁধে। 'তারা' পাঠ নিয়ে কুরতুবীর ব্যাখ্যা হলো, ক্রিয়াটি ফিরে যায় ৮৯:১৫ আয়াতের 'মানুষ' শব্দের দিকে। শব্দটি একবচন, কিন্তু বোঝায় গোটা মানবজাতিকে, তাই বহুবচন এসেছে। ইবন আশূর এ পাঠে শোনেন, আল্লাহ নবী ﷺ ও মুসলমানদের জানিয়ে দিচ্ছেন, আর এ লোকদের ভেতরের কথা ফাঁস করে দিচ্ছেন। এখানে কোনো রূপকে বেছে নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Orphan Muqatil Names",
+          "bn": "মুকাতিল যে ইয়াতীমের নাম বলেন"
+        },
+        "p": [
+          {
+            "en": "Muqatil puts a name to the child. Al-Baghawi and ar-Razi relay from him that Qudamah ibn Maz'un (RA) was an orphan in the care of Umayya ibn Khalaf, who used to push him away from his right. Al-Qurtubi has Muqatil say that the verse came down about him. None of them gives a chain back to anyone who was present, so it is kept as Muqatil's word, and not as an established occasion of revelation. The verse itself says only the orphan, and Ibn 'Ashur takes that as orphans in general.",
+            "bn": "মুকাতিল শিশুটির একটি নাম দেন। বাগাভী ও রাযী তাঁর সূত্রে জানান, কুদামা ইবন মাযঊন (রাঃ) ইয়াতীম অবস্থায় উমাইয়া ইবন খালাফের তত্ত্বাবধানে ছিলেন, আর সে তাঁকে তাঁর হক থেকে সরিয়ে দিত। কুরতুবীর বর্ণনায় মুকাতিল বলেন, আয়াতটি তাঁকে নিয়েই নাযিল হয়েছে। ঘটনার সময় উপস্থিত ছিলেন এমন কারও পর্যন্ত সনদ তাঁদের কেউই দেননি। তাই একে মুকাতিলের কথা হিসেবেই রাখা হলো, প্রমাণিত শানে নুযূল হিসেবে নয়। আয়াত নিজে শুধু 'ইয়াতীম' বলে, আর ইবন আশূর তাতে সব ইয়াতীমকেই বোঝেন।"
+          },
+          {
+            "en": "Who stands accused? Ma'arif al-Qur'an says that the unbelievers are being warned about their traits. Ibn 'Atiyyah adds that the rebuke uses the general word man because some believers, too, may fall into something of this attitude. Either way, the verse describes what the text describes, and it licenses nothing against any living person or community. Its first question is about the reader's own conduct.",
+            "bn": "অভিযোগটা কার বিরুদ্ধে? মাআরিফুল কুরআন বলে, এখানে কাফিরদের তাদের স্বভাব নিয়ে সতর্ক করা হচ্ছে। ইবন আতিয়্যা যোগ করেন, তিরস্কারে 'মানুষ' এই সাধারণ শব্দ এসেছে, কারণ কোনো কোনো মুমিনও এ মনোভাবের কিছুটায় পড়ে যেতে পারে। যেভাবেই দেখা হোক, আয়াত শুধু তা-ই বর্ণনা করে যা তার কথায় আছে। কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এর প্রথম প্রশ্ন পাঠকের নিজের আচরণ নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Narrations Ibn Kathir Sets Here",
+          "bn": "ইবন কাসীর এখানে যে হাদীস আনেন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir supports the command to honour the orphan with a narration from Sunan Abu Dawud (5150), from Sahl ibn Sa'd (RA). In it the Prophet ﷺ tells how near to him in Paradise the person who takes charge of an orphan will be, and shows it with two fingers. Abu Dawud adds no grading of his own, but al-Bukhari has the same narration from Sahl in his Sahih (5304), and its wording is given in the reflection on 6:152. Ibn Kathir brings it to explain the verse, not as the reason it came down.",
+            "bn": "ইয়াতীমকে সম্মান করার আদেশের পক্ষে ইবন কাসীর সুনান আবু দাউদ (৫১৫০) থেকে সাহল ইবন সা'দ (রাঃ)-এর একটি হাদীস আনেন। সেখানে নবী ﷺ বলেন, যে ইয়াতীমের দায়িত্ব নেয় সে জান্নাতে তাঁর কত কাছে থাকবে, আর দুটি আঙুল দিয়ে তা দেখিয়ে দেন। আবু দাউদ নিজে কোনো মান উল্লেখ করেননি। তবে সাহল (রাঃ) থেকে একই হাদীস বুখারী তাঁর সহীহ গ্রন্থে (৫৩০৪) এনেছেন, আর তার ভাষ্য দেওয়া আছে ৬:১৫২ আয়াতের আলোচনায়। ইবন কাসীর হাদীসটি এনেছেন আয়াত বোঝাতে, নাযিলের কারণ হিসেবে নয়।"
+          },
+          {
+            "en": "Before it he places another report, through 'Abdullah ibn al-Mubarak from Abu Hurayrah (RA), about homes in which an orphan lives. Ibn Majah also has it (3679), through Ibn al-Mubarak, and gives no grading, so its wording is left out and nothing rests on it. The narration from Sahl (RA) is enough to show that this rebuke has a hopeful side, open to anyone who takes up an orphan's care.",
+            "bn": "এর আগে তিনি আরেকটি বর্ণনা আনেন, আবদুল্লাহ ইবনুল মুবারকের সূত্রে আবু হুরায়রা (রাঃ) থেকে। তার বিষয় এমন ঘর, যেখানে ইয়াতীম থাকে। ইবন মাজাহও (৩৬৭৯) ইবনুল মুবারকের সূত্রেই এটি এনেছেন, কোনো মান উল্লেখ করেননি। তাই ভাষ্য না দিয়ে শুধু উল্লেখ করা হলো, আর এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই। সাহল (রাঃ)-এর হাদীসটিই দেখিয়ে দেয়, এ তিরস্কারের একটি আশার দিকও আছে। ইয়াতীমের দায়িত্ব যে-ই কাঁধে নেয়, তার জন্য তা খোলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If You Were That Child",
+          "bn": "আপনিই যদি ছিলেন সেই ইয়াতীম"
+        },
+        "p": [
+          {
+            "en": "What follows is this article's own word. Perhaps you grew up without a father, and remember being fed and still feeling in the way. This verse does not ask what you did to cause it. It sets the fault with those who withheld honour, and honour, not charity, is its name for what you were owed. Nor did your loss say anything about your rank with Allah. As Qatada and others above read it, the very passage that mentions you has just refused to measure anyone by what he was given or denied.",
+            "bn": "এবারের কথাগুলো এ লেখার নিজের। আপনি হয়তো বাবা ছাড়া বড় হয়েছেন। হয়তো মনে আছে, খাবার জুটেছে, তবু মনে হয়েছে আপনি কারও পথের কাঁটা। এ আয়াত জিজ্ঞেস করে না, আপনি কী করেছিলেন যে এমন হলো। দোষটা সে রাখে তাদের কাঁধে, যারা সম্মান দেয়নি। আর আপনার যা পাওনা ছিল, তার নাম দেয় সম্মান, দয়ার দান নয়। আপনার হারানোটা আল্লাহর কাছে আপনার মর্যাদা নিয়েও কিছু বলেনি। কাতাদা ও উপরের আরও কয়েকজনের পাঠে, যে আয়াতগুলোতে আপনার কথা আছে, সেগুলোই তো এইমাত্র কাউকে পাওয়া বা না-পাওয়া দিয়ে মাপতে অস্বীকার করেছে।"
+          },
+          {
+            "en": "And perhaps you are the one raising such a child, short of sleep and of money. The verse blames people who withhold honour, not people who give it and grow tired. A sharp word on a hard evening can be followed by an apology, and apologising to a child is itself a way of honouring him. Nor must you carry it alone. The next verse, 89:18, faults people for not urging one another to feed the poor, and those around you can share this work too.",
+            "bn": "আবার এমনও হতে পারে, তেমন একটি শিশুকে আপনিই লালন করছেন, ঘুম কম, টাকাও কম। আয়াতটি দোষ দেয় তাদের, যারা সম্মান আটকে রাখে। যারা দিতে দিতে ক্লান্ত হয়, তাদের নয়। কঠিন এক সন্ধ্যায় মুখ ফসকে কড়া কথা বেরিয়ে গেলে পরে মাফ চাওয়া যায়, আর শিশুর কাছে মাফ চাওয়াও তাকে সম্মান করারই এক ধরন। সব একা বইতে হবে, এমন কথা এখানে নেই। মিসকীনকে খাওয়াতে একে অপরকে উৎসাহ না দেওয়াকে পরের আয়াত ৮৯:১৮ দোষ হিসেবেই ধরে। আপনার আশপাশের মানুষও এ কাজে হাত লাগাতে পারে।"
+          },
+          {
+            "en": "For everyone else the verse leaves a small, exact question. Honour shows in things a receipt never records: using the child's name, asking what he thinks, keeping his father's memory kindly, telling him plainly what belongs to him, seating him where the other children sit. None of this needs wealth. In the plenty of 89:15 or in the narrowness of 89:16, a person could have honoured an orphan that same day.",
+            "bn": "বাকি সবার জন্য আয়াতটি রেখে যায় ছোট অথচ সুনির্দিষ্ট এক প্রশ্ন। সম্মান ধরা পড়ে এমন সব কাজে, যা কোনো রসিদে লেখা থাকে না। শিশুটিকে নাম ধরে ডাকা, তার মতটা জানতে চাওয়া, তার বাবার কথা মমতা নিয়ে মনে রাখা, কোনটা তার নিজের তা পরিষ্কার জানিয়ে দেওয়া, অন্য বাচ্চারা যেখানে বসে তাকেও সেখানে বসানো। এর কোনোটিতেই সম্পদ লাগে না। ৮৯:১৫ আয়াতের প্রাচুর্যে হোক বা ৮৯:১৬ আয়াতের টানাটানিতে, মানুষ সেদিনই কোনো ইয়াতীমকে সম্মান দিতে পারত।"
+          }
+        ]
+      }
+    ]
+  },
   "89:18": {
     "sections": [
       {
