@@ -12363,6 +12363,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:107": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Sentence Continues",
+          "bn": "বাক্যটা যেখানে এগোয়"
+        },
+        "p": [
+          {
+            "en": "Khalidina fiha: abiding therein. The verse opens in the middle of a sentence. 11:106 has just said that the wretched are in the Fire, and that what is heard from them is breath forced out and dragged back in. This verse says how long. At-Tabari explains the first word simply as remaining in it. Fifteen Arabic words fall into three parts: a measure of time, an exception to it, and a closing line about your Lord. The first ten words return unchanged in 11:108, said of the Garden.",
+            "bn": "খালিদীনা ফীহা: সেখানে তারা থেকে যাবে। আয়াতটি শুরু হয় একটা বাক্যের মাঝখান থেকে। ১১:১০৬ এইমাত্র বলেছে, হতভাগারা আগুনে, আর তাদের কাছ থেকে শোনা যায় শুধু জোর করে বেরোনো আর টেনে নেওয়া শ্বাস। কতদিন, সে কথা বলে এই আয়াত। প্রথম শব্দটির অর্থ তাবারী সহজ করে বলেন, সেখানে অবস্থানকারী। আরবি পনেরোটি শব্দ তিনটি ভাগে ভাগ হয়ে যায়: সময়ের একটা মাপ, সেই মাপে একটা ব্যতিক্রম, আর শেষে আপনার রবের কথা। প্রথম দশটি শব্দ হুবহু ফিরে আসে ১১:১০৮ আয়াতে, সেখানে জান্নাতের কথায়।"
+          },
+          {
+            "en": "Some readers come to this verse afraid for themselves, or with someone they have buried in mind. Nobody is named here. In the explanation Ibn Kathir reports from many scholars, early and late, the exception is about sinners who held to the oneness of Allah, and whom He brings out of the Fire through intercession and His mercy. Other explanations follow, and this article does not choose between them. But whoever is reading this is alive, and the door of turning back is open. To those who have gone too far against their own souls 39:53 says: do not despair of the mercy of Allah.",
+            "bn": "কেউ কেউ এই আয়াতের কাছে আসেন নিজের জন্য ভয় নিয়ে, কেউ আসেন কবরে রেখে আসা কোনো আপনজনের কথা মনে করে। এখানে কারও নাম নেওয়া হয়নি। ইবন কাসীর আগের ও পরের বহু আলেমের যে ব্যাখ্যা জানান, তাতে এই ব্যতিক্রম সেই গুনাহগারদের নিয়ে, যারা আল্লাহকে এক বলে মেনেছে। সুপারিশে আর নিজের রহমতে আল্লাহ তাদের আগুন থেকে বের করে আনবেন। অন্য ব্যাখ্যাও আছে, সেগুলো নিচে আসছে, এ লেখা তার কোনোটা বেছে নেয় না। তবে যিনি এটি পড়ছেন, তিনি বেঁচে আছেন, ফিরে আসার দরজা তাঁর জন্য খোলা। আর যারা নিজেদের উপর বাড়াবাড়ি করেছে, তাদের ৩৯:৫৩ বলে: আল্লাহর রহমত থেকে নিরাশ হয়ো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As Long as Doves Moan",
+          "bn": "যতদিন কবুতর ডাকবে"
+        },
+        "p": [
+          {
+            "en": "Ma damati s-samawatu wa-l-ard: as long as the heavens and the earth endure. At-Tabari gives the meaning in one word, abadan, forever, and then explains why it is put this way. When the Arabs wanted to describe a thing as lasting always, they said: this lasts as the heavens and the earth last. They also said: it remains as long as night and day alternate. Allah, he says, addressed them in what they knew among themselves.",
+            "bn": "মা দামাতিস সামাওয়াতু ওয়াল আরদ: যতদিন আসমান ও জমিন থাকবে। তাবারী এর অর্থ করেন একটি শব্দে, আবাদান, চিরকাল। তারপর বলেন, কথাটা এভাবে বলা হলো কেন। কোনো কিছু চিরস্থায়ী, এ কথা বোঝাতে আরবরা বলত: এ জিনিস আসমান ও জমিনের মতো টিকে থাকবে। আরও বলত: যতদিন রাত আর দিন পালা করে আসবে, ততদিন এ থাকবে। তাবারী বলেন, তারা নিজেদের মধ্যে যে ভাষা চিনত, আল্লাহ সেই ভাষাতেই তাদের সঙ্গে কথা বলেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi collects more sayings of the kind, in a view he passes on without naming its holders. I will not come to you as long as night grows dark, or a torrent flows, or doves moan. Such words mean a length with no end, this view says, and through them Allah made people understand that those who disbelieved abide there.",
+            "bn": "এ ধরনের আরও কিছু কথা কুরতুবী জড়ো করেন, এমন একটি মতের মধ্যে, যার প্রবক্তাদের নাম তিনি বলেন না। আমি তোমার কাছে আসব না, যতদিন রাত আঁধার হবে, কিংবা ঢল নামবে, কিংবা কবুতর ডাকবে। এই মতে, এসব কথায় আরবরা বোঝাত এমন দৈর্ঘ্য যার শেষ নেই। আর এভাবেই আল্লাহ বুঝিয়ে দিলেন যে কাফিররা সেখানে থেকে যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Sky, Which Earth",
+          "bn": "কোন আসমান, কোন জমিন"
+        },
+        "p": [
+          {
+            "en": "But are they these heavens and this earth? 14:48 says that the earth will be replaced by another earth, and the heavens too. Ad-Dahhak, in al-Baghawi and al-Qurtubi, answers that the heavens and the earth of the Garden and the Fire are meant. Whatever is above you and shades you, he says, is a heaven, and whatever your foot rests on is an earth. Al-Qurtubi supports this with 39:74, where the people of the Garden speak of an earth there.",
+            "bn": "কিন্তু এ কি আমাদের এই আসমান আর এই জমিন? ১৪:৪৮ তো বলছে, এই জমিন বদলে দেওয়া হবে অন্য জমিনে, আসমানগুলোও। বাগাভী ও কুরতুবীর তাফসীরে দাহহাকের উত্তর হলো, এখানে জান্নাত ও জাহান্নামের আসমান আর জমিনের কথা বলা হচ্ছে। তাঁর কথায়, যা আপনার উপরে থেকে ছায়া দেয় তা-ই আসমান, আর যেখানে আপনার পা স্থির হয় তা-ই জমিন। কুরতুবী এর পক্ষে আনেন ৩৯:৭৪ আয়াত, যেখানে জান্নাতবাসীরা সেখানকার এক জমিনের কথা বলে।"
+          },
+          {
+            "en": "Ibn Kathir allows something close: heavens and earth as a kind may be meant, since the world of the Hereafter must have its own. He cites 14:48, and then al-Hasan al-Basri: a heaven other than this heaven and an earth other than this earth, for as long as that heaven and that earth last. Others, al-Qurtubi says, took the words for the sky and earth we know, spoken in the Arab manner, even though Allah has told us that these will pass away.",
+            "bn": "ইবন কাসীর এর কাছাকাছি একটা সম্ভাবনা খোলা রাখেন। হতে পারে এখানে আসমান-জমিন বলতে এই জাতীয় জিনিস বোঝানো হয়েছে, কারণ আখিরাতের জগতেও আসমান ও জমিন থাকতেই হবে। তিনি ১৪:৪৮ আনেন, তারপর হাসান বসরীর কথা: এই আসমান নয়, অন্য এক আসমান, এই জমিন নয়, অন্য এক জমিন, সেই আসমান আর সেই জমিন যতদিন থাকবে। কুরতুবী জানান, অন্যেরা আমাদের চেনা আসমান-জমিনই বুঝেছেন, আরবদের বলার ধরনে, যদিও এগুলো শেষ হয়ে যাবে বলে আল্লাহ জানিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Brought Out Again",
+          "bn": "যাদের আবার বের করা হবে"
+        },
+        "p": [
+          {
+            "en": "Illa ma sha'a rabbuk: except what your Lord wills. Ibn Kathir says the views are many and that Ibn al-Jawzi gathered them in his Zad al-Masir; al-Qurtubi announces ten and then adds an eleventh. The first family of answers concerns people of tawhid, who held to the oneness of Allah, but sinned: they enter the Fire for what they did, and then they are brought out. At-Tabari relays this from Qatada, ad-Dahhak, Abu Sinan and Khalid ibn Ma'dan, and of all the views he calls it the nearest to being right. The Muyassar explains the verse the same way.",
+            "bn": "ইল্লা মা শাআ রাব্বুক: তবে আপনার রব যা চান। ইবন কাসীর বলেন, এ নিয়ে মত অনেক, ইবনুল জাওযী তাঁর যাদুল মাসীর কিতাবে সেগুলো জড়ো করেছেন। কুরতুবী দশটি মতের কথা বলে শুরু করেন, শেষে যোগ করেন একাদশ একটি মত। প্রথম ধারার উত্তরগুলো তাওহীদের মানুষদের নিয়ে, যারা আল্লাহকে এক বলে মেনেছে, কিন্তু গুনাহ করেছে। কৃতকর্মের জন্য তারা আগুনে ঢুকবে, তারপর তাদের বের করে আনা হবে। তাবারী এ কথা আনেন কাতাদা, দাহহাক, আবু সিনান ও খালিদ ইবন মা'দান থেকে, আর সব মতের মধ্যে একেই তিনি সঠিকের সবচেয়ে কাছে বলেন। মুয়াসসারও আয়াতটির ব্যাখ্যা এভাবেই করে।"
+          },
+          {
+            "en": "At-Tabari gives his reason. Allah has warned those who set partners beside Him of abiding in the Fire, so the exception, he says, cannot be about them; and many reports from the Messenger of Allah ﷺ say that some believers will enter it for their sins and then leave it for the Garden. Ibn Kathir describes how: by the intercession of angels, prophets and believers, and then by the mercy of the Most Merciful, which brings out even a person who never did any good but on some day said, there is no god but Allah. After that, he says, only those for whom abiding is due remain.",
+            "bn": "তাবারী কারণটাও বলেন। যারা আল্লাহর সঙ্গে শরিক করে, আল্লাহ তাদের আগুনে থেকে যাওয়ার সতর্কবাণী দিয়েছেন। তাই তাঁর কথায়, ব্যতিক্রমটা তাদের নিয়ে হতে পারে না। আর রাসূলুল্লাহ ﷺ থেকে আসা বহু বর্ণনা জানায়, কিছু ঈমানদার গুনাহের কারণে আগুনে ঢুকবে, তারপর সেখান থেকে বেরিয়ে জান্নাতে যাবে। কীভাবে তা হবে, ইবন কাসীর তার বিবরণ দেন। প্রথমে ফেরেশতা, নবী ও মুমিনদের সুপারিশে। তারপর পরম দয়ালুর রহমতে। সেই রহমত এমন মানুষকেও বের করে আনবে, যে কখনো কোনো ভালো কাজ করেনি, শুধু জীবনের কোনো একদিন বলেছিল, লা ইলাহা ইল্লাল্লাহ। তিনি বলেন, এর পরে সেখানে থাকবে কেবল তারাই, যাদের জন্য থেকে যাওয়া অবধারিত।"
+          },
+          {
+            "en": "Al-Baghawi calls this an exception from another kind, because those brought out of the Fire are in truth happy people. He sets two narrations here, both in Sahih al-Bukhari. In one (7450), from Anas (RA), the Fire touches people for sins they committed, and then Allah admits them to the Garden by His mercy; its wording is in the reflection on 3:192. In the other (6566), from 'Imran ibn Husayn (RA), people come out by the intercession of Muhammad ﷺ. Neither narration, as al-Bukhari has it, mentions our verse.",
+            "bn": "বাগাভী একে বলেন ভিন্ন জাতের ব্যতিক্রম, কারণ যাদের আগুন থেকে বের করা হবে, আসলে তারা সৌভাগ্যবানদেরই লোক। তিনি এখানে দুটি হাদীস আনেন, দুটিই সহীহ বুখারীতে আছে। একটিতে (৭৪৫০) আনাস (রাঃ) থেকে জানা যায়, কিছু মানুষকে তাদের গুনাহের কারণে আগুন ছুঁয়ে যাবে, তারপর আল্লাহ নিজের রহমতে তাদের জান্নাতে নেবেন। এর পুরো কথা আছে ৩:১৯২ আয়াতের আলোচনায়। অন্যটিতে (৬৫৬৬) ইমরান ইবন হুসাইন (রাঃ) থেকে এসেছে, কিছু মানুষ বেরিয়ে আসবে মুহাম্মাদ ﷺ-এর সুপারিশে। বুখারীতে যেভাবে আছে, তাতে কোনোটিতেই আমাদের আয়াতের উল্লেখ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Time Before the Door",
+          "bn": "দরজায় পৌঁছানোর আগের সময়"
+        },
+        "p": [
+          {
+            "en": "A second family also speaks of people of tawhid, but places the exception before the Fire. At-Tabari relays from Jabir (RA), or Abu Sa'id (RA), or another Companion, for the narrator was not sure which, that this verse comes over the whole Qur'an: wherever it says abiding therein, this reaches it. Abu Mijlaz said: it is his recompense, and if Allah wills, He passes over his punishment. On this reading the exception belongs to the words in the Fire, not to abiding, and some never enter at all. At-Tabari does not accept it, because the sound reports speak of believers who enter and then leave.",
+            "bn": "দ্বিতীয় ধারাও তাওহীদের মানুষদের কথাই বলে, তবে ব্যতিক্রমটাকে রাখে আগুনে ঢোকার আগে। তাবারী একটা কথা আনেন জাবির (রাঃ), কিংবা আবু সাঈদ (রাঃ), কিংবা অন্য কোনো সাহাবী থেকে। ঠিক কার কথা, বর্ণনাকারী নিশ্চিত ছিলেন না। কথাটা হলো, এ আয়াত গোটা কুরআনের উপর এসে পড়ে: কুরআনে যেখানেই আছে 'সেখানে তারা থেকে যাবে', সেখানেই এটি পৌঁছায়। আবু মিজলায বলেন, এটাই তার প্রতিফল, তবে আল্লাহ চাইলে তার শাস্তি মাফ করে দেন। এই পাঠে ব্যতিক্রমের সম্পর্ক 'আগুনে' কথাটির সঙ্গে, 'থেকে যাওয়া'র সঙ্গে নয়। তাহলে কেউ কেউ আদৌ ঢুকবেই না। তাবারী এ মত নেন না, কারণ সহীহ বর্ণনাগুলো এমন ঈমানদারদের কথা বলে যারা ঢুকবে, তারপর বেরোবে।"
+          },
+          {
+            "en": "Others count time that has already passed. As-Sa'di reads: they abide there forever, except the period in which Allah willed that they not be in it, and that is before they entered; he says most commentators hold this. Al-Baghawi and al-Qurtubi relay it too, counting life in this world and the barzakh between death and rising, and al-Qurtubi adds the standing for account. Ibn Kathir reports the first reading from many scholars, early and late, while as-Sa'di gives the majority to the time before entry.",
+            "bn": "অন্যেরা হিসাব করেন সেই সময়, যা ততক্ষণে পেরিয়ে গেছে। সা'দী এভাবে পড়েন: তারা সেখানে চিরকাল থাকবে, শুধু সেই সময়টুকু ছাড়া যখন আল্লাহ চেয়েছিলেন তারা সেখানে না থাকুক, অর্থাৎ ঢোকার আগের সময়। তিনি বলেন, অধিকাংশ তাফসীরকারের মত এটাই। বাগাভী ও কুরতুবীও মতটি জানান। তাঁরা এর মধ্যে ধরেন দুনিয়ার জীবন, আর মৃত্যু ও পুনরুত্থানের মাঝের বারযাখ। কুরতুবী যোগ করেন হিসাবের জন্য দাঁড়িয়ে থাকার সময়। ইবন কাসীর প্রথম পাঠটি জানান আগের ও পরের বহু আলেম থেকে, আর সা'দী অধিকাংশকে দেখেন ঢোকার আগের সময়ের পক্ষে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Besides, And, If He Wills",
+          "bn": "ছাড়াও, আর, ইনশাআল্লাহ"
+        },
+        "p": [
+          {
+            "en": "In a third family the exception itself neither brings anyone out nor takes any time away. Some take illa as siwa, besides: as long as the heavens and the earth last, besides the further time your Lord wills, and that is abiding itself. Al-Baghawi compares a man saying, I owe him a thousand, besides the two thousand from before. Some, al-Farra' among them in al-Qurtubi, take it as 'and': and what your Lord willed beyond that. Ibn al-Anbari reports a view that ties it to the sounds of 11:106: these, and other kinds of punishment left unmentioned.",
+            "bn": "তৃতীয় ধারার পাঠে এই ব্যতিক্রম নিজে কাউকে বের করার কথাও বলে না, সময় কমার কথাও না। কেউ কেউ ইল্লা শব্দটির অর্থ নেন সিওয়া, ছাড়াও: আসমান-জমিন যতদিন আছে ততদিন, তা ছাড়াও আপনার রব বাড়তি যত সময় চান, আর সেটাই চিরকাল থেকে যাওয়া। বাগাভী তুলনা দেন এমন একজনের, যে বলে, অমুক আমার কাছে এক হাজার পায়, আগের দুই হাজার ছাড়াও। কুরতুবীর বিবরণে ফাররাসহ কেউ কেউ শব্দটিকে নেন 'আর' অর্থে: আর তার বাইরেও আপনার রব যা চেয়েছেন। ইবনুল আনবারী একটা মত জানান, যা ব্যতিক্রমটাকে জোড়ে ১১:১০৬ আয়াতের আওয়াজের সঙ্গে: এগুলো তো আছেই, আরও নানা রকম শাস্তি আছে যার উল্লেখ করা হয়নি।"
+          },
+          {
+            "en": "For others the exception is spoken and not carried out. Al-Baghawi gives this from al-Farra', whose comparison, a man's oath, is told in the reflection on 11:108. Al-Qurtubi gives a neighbouring view: this is the if Allah wills that the law encourages in all speech, as in 48:27, where it is said of something already settled. As-Suddi, in Ibn Kathir, held the exception abrogated by the words abiding therein forever. We rank none of these.",
+            "bn": "আবার কারও কারও কাছে এ ব্যতিক্রম শুধু কথায় উল্লেখ করা, কার্যকর করার জন্য নয়। বাগাভী কথাটি আনেন ফাররা থেকে। ফাররার দেওয়া তুলনাটি, একজনের কসমের কথা, আছে ১১:১০৮ আয়াতের আলোচনায়। কুরতুবী এর পাশের একটা মত দেন: এ সেই ইনশাআল্লাহ, যা সব কথায় বলতে শরীয়ত উৎসাহ দেয়। যেমন ৪৮:২৭ আয়াতে কথাটি বলা হয়েছে এমন বিষয়ে, যা আগেই স্থির ছিল। ইবন কাসীর সুদ্দীর কথাও জানান। তাঁর মতে 'সেখানে তারা চিরকাল থাকবে' কথাটি এ ব্যতিক্রমকে মানসূখ করেছে। আমরা এর কোনোটিকে অন্যটির উপরে রাখছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Some Voices Stopped",
+          "bn": "যেখানে কেউ কেউ থেমে গেছেন"
+        },
+        "p": [
+          {
+            "en": "Some early voices stopped sooner. At-Tabari has Qatada say, Allah knows best what He has excepted, before he goes on to mention the people whom the Fire touches and who then enter the Garden. Ibn Zayd compared two verses: Allah told us what He wills for the people of the Garden, a gift not cut off (11:108), and did not tell us what He wills for the people of the Fire. At-Tabari sets that down as a view of its own.",
+            "bn": "আগের যুগের কেউ কেউ থেমেছেন আরও আগে। তাবারীর বর্ণনায় কাতাদা প্রথমে বলেন, আল্লাহ কী ব্যতিক্রম রেখেছেন তা তিনিই ভালো জানেন। তার পরে তিনি সেই মানুষদের কথা তোলেন, যাদের আগুন ছুঁয়ে যাবে, এরপর তারা জান্নাতে ঢুকবে। ইবন যায়দ দুটি আয়াত পাশাপাশি রাখেন। জান্নাতবাসীদের জন্য আল্লাহ কী চান তা তিনি আমাদের জানিয়েছেন, এমন দান যা কেটে নেওয়া হবে না (১১:১০৮)। আর আগুনবাসীদের জন্য কী চান, তা জানাননি। তাবারী একে আলাদা একটা মত হিসেবে লেখেন।"
+          },
+          {
+            "en": "There are also sayings about the Fire itself. At-Tabari relays one from Ibn Mas'ud (RA), in a report whose chain leaves two links unnamed, and one from ash-Sha'bi; the subject of both is what becomes of the Fire in the end. He sets them under a view he does not prefer. Ibn Kathir names both men among those from whom unfamiliar sayings, gharib in his word, are reported on this verse, and does not repeat them. The Muyassar says the punishment neither breaks off nor ends, apart from the sinners of tawhid who are brought out. We report where these books place the sayings and build nothing on them.",
+            "bn": "খোদ আগুনকে নিয়েও কিছু উক্তি আছে। তাবারী একটি আনেন ইবন মাসউদ (রাঃ) থেকে, এমন বর্ণনায় যার সনদে দুজনের নাম বলা হয়নি, আরেকটি আনেন শা'বী থেকে। দুটিরই বিষয়, শেষ পর্যন্ত আগুনের কী হবে। তাবারী নিজে যে মত পছন্দ করেন, এগুলো তার মধ্যে রাখেননি, রেখেছেন অন্য এক মতের নিচে। এ আয়াতে যাঁদের থেকে অপরিচিত ধরনের উক্তি, তাঁর ভাষায় গরীব, বর্ণিত হয়েছে, ইবন কাসীর তাঁদের মধ্যে এই দুজনেরও নাম নেন, তবে উক্তিগুলো আর বলেন না। মুয়াসসার বলে, শাস্তি থামবেও না, শেষও হবে না, শুধু তাওহীদের সেই গুনাহগারদের ছাড়া, যাদের বের করে আনা হবে। কোন কিতাবে উক্তিগুলো কীভাবে আছে, আমরা শুধু সেটুকুই জানাচ্ছি, এর উপর কিছু দাঁড় করাচ্ছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Stands in His Way",
+          "bn": "তাঁকে ঠেকানোর কেউ নেই"
+        },
+        "p": [
+          {
+            "en": "Inna rabbaka fa''alun lima yurid: your Lord does whatever He intends. At-Tabari explains that nothing prevents Him from doing what He wishes with those who disobeyed Him; His act and His decree go through in them, and in whomever He wills of His creation. As-Sa'di adds a word that keeps this from being heard as bare force: whatever He wills, and His wisdom calls for, He does, and no one turns Him back from it. Ibn Kathir, at 11:108, ties this closing to His justice and wisdom. To our ear the clause closes off both mistakes, treating the warning as empty and treating mercy as impossible.",
+            "bn": "ইন্না রাব্বাকা ফা''আলুল লিমা ইউরীদ: আপনার রব যা ইচ্ছা করেন, তা-ই করেন। তাবারী বোঝান, যারা তাঁর অবাধ্য হয়েছে তাদের ব্যাপারে তিনি যা করতে চান, কোনো বাধা তাঁকে তা থেকে আটকায় না। তাদের মধ্যে, আর সৃষ্টির যার মধ্যে তিনি চান, তাঁর কাজ ও ফয়সালা কার্যকর হয়েই যায়। সা'দী একটা শব্দ জুড়ে দেন, যাতে একে শুধু জোর খাটানো বলে মনে না হয়: তিনি যা চান আর তাঁর হিকমত যা দাবি করে, তা-ই তিনি করেন, কেউ তাঁকে ফেরাতে পারে না। ১১:১০৮ আয়াতে এসে ইবন কাসীরও এই সমাপ্তিকে জোড়েন আল্লাহর ইনসাফ ও হিকমতের সঙ্গে। আমাদের কানে কথাটা দুই দিকের ভুলই বন্ধ করে: সতর্কবাণীকে ফাঁকা ভাবা, আর রহমতকে অসম্ভব ভাবা।"
+          },
+          {
+            "en": "The word fa''al occurs in the Qur'an only here and in 85:16, both times followed by lima yurid. Ibn Kathir sets our verse beside 6:128, where the Fire is again followed by abiding therein, except what Allah wills; that verse closes, your Lord is Wise, Knowing. Read together, and this is our own reading, the two endings steady each other: no one can stop Him, and He does nothing without wisdom and knowledge.",
+            "bn": "ফা''আল শব্দটি কুরআনে এসেছে মাত্র দুবার, এখানে আর ৮৫:১৬ আয়াতে, দুবারই তার পরে আছে লিমা ইউরীদ। ইবন কাসীর আমাদের আয়াতের পাশে রাখেন ৬:১২৮। সেখানেও আগুনের কথার পরে আছে, সেখানে তারা থেকে যাবে, তবে আল্লাহ যা চান। আর সে আয়াত শেষ হয় এভাবে: আপনার রব প্রজ্ঞাময়, সর্বজ্ঞ। দুটি সমাপ্তি পাশাপাশি পড়লে একটি অন্যটিকে স্থির রাখে, এ আমাদের নিজেদের পাঠ: তাঁকে কেউ থামাতে পারে না, আবার হিকমত ও জ্ঞান ছাড়া তিনি কিছুই করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking Without an If",
+          "bn": "'যদি' না রেখে চাওয়া"
+        },
+        "p": [
+          {
+            "en": "It should be said plainly: neither the warning nor the exception has a name written in it. The verse describes the wretched of that Day, and it licenses nothing against any living person or community. It gives nobody leave to say of someone who has died that they are in the Fire, or to announce who will leave it. If grief has brought you here, you have not been asked to solve the end of anyone you love. What Allah does with a soul is His, and He is Wise and Knowing.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার: সতর্কবাণীতেও কারও নাম লেখা নেই, ব্যতিক্রমেও নেই। আয়াতটি সেই দিনের হতভাগাদের বর্ণনা দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুরই অনুমতি এটি দেয় না। মারা গেছেন এমন কারও সম্পর্কে তিনি আগুনে আছেন বলার অনুমতিও কাউকে দেয় না, কে সেখান থেকে বেরোবে সে ঘোষণা দেওয়ারও নয়। শোক যদি আপনাকে এখানে এনে থাকে, প্রিয় কারও শেষ পরিণতির হিসাব মেলানোর ভার আপনাকে দেওয়া হয়নি। কোনো প্রাণের সঙ্গে আল্লাহ কী করবেন, তা তাঁরই ব্যাপার, আর তিনি প্রজ্ঞাময়, সর্বজ্ঞ।"
+          },
+          {
+            "en": "Nor is the exception a cushion for sin: on the reading at-Tabari preferred, people enter the Fire first and leave it after. What remains is to turn back and ask. In Sahih al-Bukhari (7477), in a general narration that no commentary read here ties to this verse, Abu Hurayra (RA) reports the Prophet ﷺ teaching us not to add an 'if' to a prayer for forgiveness, but to ask firmly, since Allah does what He wills and no one can compel Him. The reflection on 42:20 quotes a closely worded narration. There, His unhindered will is the reason to ask boldly.",
+            "bn": "গুনাহ করে নিশ্চিন্ত থাকার বালিশও নয় এই ব্যতিক্রম। তাবারী যে পাঠ পছন্দ করেছেন, তাতে মানুষ আগে আগুনে ঢোকে, পরে বেরোয়। তাহলে বাকি থাকে ফিরে আসা আর চাওয়া। সহীহ বুখারীর (৭৪৭৭) একটি সাধারণ হাদীস আছে, এখানে পড়া কোনো তাফসীর যাকে এ আয়াতের সঙ্গে জোড়েনি। আবু হুরায়রা (রাঃ) জানান, নবী ﷺ শিখিয়েছেন, মাগফিরাতের দোয়ায় কোনো 'যদি' জুড়ে দিতে নেই, চাইতে হয় দৃঢ়ভাবে। কারণ আল্লাহ যা চান তা-ই করেন, তাঁকে বাধ্য করার কেউ নেই। খুব কাছাকাছি কথার একটি হাদীস ৪২:২০ আয়াতের আলোচনায় উদ্ধৃত আছে। সেখানে তাঁর বাধাহীন ইচ্ছাই সাহস করে চাওয়ার কারণ।"
+          },
+          {
+            "en": "So ask. These words are ours, not a transmitted supplication. O Allah, You do what You intend and no one prevents You: forgive us, and have mercy on us. Keep us from the Fire, and do not let us enter it even for a while. Let the words there is no god but You be alive in our hearts now, and be the last thing we say. Comfort those who grieve tonight. And teach our tongues to be careful about what You have kept with Yourself.",
+            "bn": "তাই চান। নিচের কথাগুলো আমাদের নিজেদের, বর্ণিত কোনো দোয়া নয়। হে আল্লাহ, আপনি যা ইচ্ছা করেন তা-ই করেন, আপনাকে বাধা দেওয়ার কেউ নেই। আমাদের মাফ করুন, আমাদের উপর রহম করুন। আগুন থেকে আমাদের দূরে রাখুন, অল্প সময়ের জন্যও সেখানে ঢুকতে দেবেন না। আপনি ছাড়া কোনো ইলাহ নেই, এই কথা এখন আমাদের অন্তরে জীবন্ত রাখুন, আর একেই করুন আমাদের শেষ কথা। আজ রাতে যারা শোকে আছে, তাদের সান্ত্বনা দিন। আর যা আপনি নিজের কাছে রেখেছেন, তা নিয়ে আমাদের জিহ্বাকে সাবধান হতে শেখান।"
+          }
+        ]
+      }
+    ]
+  },
   "11:108": {
     "sections": [
       {

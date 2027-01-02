@@ -82557,6 +82557,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A delayed reckoning is not a cancelled one. Your Lord repays deeds in full, so do good without waiting to be noticed, and leave the settling of accounts to Him.",
     "lessonBn": "হিসাব পিছিয়ে যাওয়া মানে বাতিল হয়ে যাওয়া নয়। আপনার রব আমলের বদলা পুরোপুরি দেন। তাই কেউ দেখল কি না সে অপেক্ষা না করে ভালো কাজ করুন, আর হিসাব মেটানোর ভার তাঁর হাতে ছেড়ে দিন।"
+  },
+  "11:107": {
+    "reflectionEn": "The sentence about the Fire reaches its heaviest word, abiding, and two phrases stand beside it. One is an old way of saying always: as long as the heavens and the earth endure. The other is: except what your Lord wills. Readers have understood that exception in many ways, and the verse itself does not spell it out. It hands the matter to the One who does what He intends. So I cannot use it to promise myself safety, and I cannot use it to pass sentence on anyone. If the verse frightens me, I am still here, and I can turn back to Him today and ask His mercy. If it brings someone I have lost to mind, their affair is with their Lord, not with my fear.",
+    "reflectionBn": "আগুনের কথা বলতে বলতে বাক্যটা পৌঁছায় তার সবচেয়ে ভারী শব্দে: সেখানে থেকে যাওয়া। পাশেই দাঁড়িয়ে আছে দুটি কথা। একটি হলো 'সবসময়' বোঝানোর পুরোনো ধরন: যতদিন আসমান ও জমিন থাকবে। অন্যটি: তবে আপনার রব যা চান। এই ব্যতিক্রমের অর্থ মানুষ নানাভাবে বুঝেছে, আয়াত নিজে তা খুলে বলেনি। বিষয়টা তুলে দিয়েছে তাঁর হাতে, যিনি যা ইচ্ছা করেন তা-ই করেন। তাই এ কথা ধরে আমি নিজেকে নিরাপদ ভাবতে পারি না, কারও ব্যাপারে রায়ও দিতে পারি না। আয়াতটি যদি আমাকে ভয় পাইয়ে দেয়, আমি তো এখনো বেঁচে আছি, আজই তাঁর দিকে ফিরতে পারি, তাঁর রহমত চাইতে পারি। আর যদি হারানো কারও কথা মনে পড়ে, তার ব্যাপার তার রবের কাছে, আমার ভয়ের কাছে নয়।",
+    "pointsEn": [
+      "What have I been putting off turning back from, as if the time to do it were mine to keep?",
+      "When a verse frightens me, do I go towards Allah with the fear, or close the page and go away from Him?",
+      "Have I ever decided in my heart where someone will end up, and what would it take to put that decision down?",
+      "Can I say I do not know about what Allah has left unexplained, and be at peace with it?",
+      "Do I ask Allah for forgiveness firmly, or half-heartedly, as if I did not expect an answer?"
+    ],
+    "pointsBn": [
+      "কোন কাজ থেকে ফিরে আসা আমি বারবার পিছিয়ে দিচ্ছি, যেন সময়টা আমার হাতে জমা রাখা আছে?",
+      "কোনো আয়াত ভয় ধরালে আমি কি সেই ভয় নিয়ে আল্লাহর দিকে যাই, নাকি পাতা বন্ধ করে তাঁর কাছ থেকে দূরে সরে যাই?",
+      "কার শেষ ঠিকানা কোথায়, মনে মনে আমি কি কখনো ঠিক করে ফেলেছি? সেই রায় নামিয়ে রাখতে আমার কী লাগবে?",
+      "আল্লাহ যা খুলে বলেননি, তা নিয়ে 'আমি জানি না' বলে কি আমি শান্ত থাকতে পারি?",
+      "আমি কি দৃঢ় মনে আল্লাহর কাছে মাগফিরাত চাই, নাকি এমন দায়সারাভাবে, যেন জবাবের আশাই করি না?"
+    ],
+    "lessonEn": "Take the warning to heart while you can still turn back, ask Allah firmly for mercy, and leave what He has kept with Himself, and everyone's final end, to Him.",
+    "lessonBn": "ফেরার সময় থাকতেই সতর্কবাণীটা মনে নিন, দৃঢ়ভাবে আল্লাহর রহমত চান। আর যা তিনি নিজের কাছে রেখেছেন, সেটা আর প্রত্যেকের শেষ পরিণতি তাঁর হাতেই ছেড়ে দিন।"
   }
 };
 
