@@ -81997,6 +81997,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Belief and good deeds come with a heart that faces its Lord. Turn yours to Him as it is today, strong or tired, and ask Him for what it lacks.",
     "lessonBn": "ঈমান আর নেক আমলের সঙ্গে চাই এমন মন, যার মুখ রবের দিকে। সবল হোক বা ক্লান্ত, আজ মন যেমন আছে তেমনই তাঁর দিকে ফেরান, আর যা নেই তা তাঁর কাছেই চান।"
+  },
+  "87:3": {
+    "reflectionEn": "A calf stands up and looks for milk. No person taught it. A bee finds the flower and then the way home. The verse puts two words beside such things: He measured, and He guided. Readers have differed over the first word's sense, over what was measured, and over what the guiding leads to: food, a mate, a way of living, the road of good and the road of evil. The verse names none of these, and that leaves me room to look around. Where was I shown something before I could ask? And where have I been shown the right way, clearly, and stood still? Being measured does not mean being pushed. What I did wrong, I can still own, and the One who guides can still be asked.",
+    "reflectionBn": "বাছুর উঠে দাঁড়িয়েই দুধ খোঁজে। কোনো মানুষ তাকে শেখায়নি। মৌমাছি ফুল খুঁজে পায়, তারপর ঘরে ফেরার পথও। এমন সব কিছুর পাশে আয়াতটি দুটি শব্দ রাখে: তিনি মেপে দিয়েছেন, আর পথ দেখিয়েছেন। প্রথম শব্দটির অর্থ কী, কী মাপা হলো, আর পথটা কোন দিকে, তা নিয়ে পাঠকদের মত নানা রকম: খাবার, সঙ্গী, বেঁচে থাকার উপায়, ভালো আর মন্দের রাস্তা। আয়াত নিজে কোনোটার নাম নেয়নি, তাই চারপাশে তাকানোর জায়গা থেকে যায়। চাইতে শেখার আগেই কোথায় আমাকে পথ দেখানো হয়েছে? আর কোথায় ঠিক পথটা পরিষ্কার দেখেও আমি দাঁড়িয়ে থেকেছি? মেপে দেওয়া মানে ঠেলে দেওয়া নয়। যে ভুল আমি করেছি, তার দায় আজও নিতে পারি। আর যিনি পথ দেখান, তাঁর কাছে আজও চাওয়া যায়।",
+    "pointsEn": [
+      "What did I know how to do before anyone taught me, and have I ever thanked Allah for it?",
+      "Which right step have I already been shown clearly, and what keeps me from taking it?",
+      "Have I ever said it was written to avoid owning something I chose?",
+      "What ability has been placed in me, and what good is it being used for this week?",
+      "When I watch an animal feed or care for its young, do I think of the One who taught it?"
+    ],
+    "pointsBn": [
+      "কেউ শেখানোর আগেই আমি কী করতে জানতাম? তার জন্য কখনো কি আল্লাহর শুকরিয়া আদায় করেছি?",
+      "কোন সঠিক পদক্ষেপটা আমাকে আগেই পরিষ্কার দেখিয়ে দেওয়া হয়েছে? কীসে আটকে আছি?",
+      "নিজের বেছে নেওয়া কোনো কাজের দায় এড়াতে কখনো কি বলেছি, কপালে লেখা ছিল?",
+      "আমার ভেতরে কোন সামর্থ্য রাখা হয়েছে? এ সপ্তাহে তা কোন ভালো কাজে লাগছে?",
+      "কোনো প্রাণীকে খেতে বা ছানার যত্ন নিতে দেখলে কি মনে পড়ে, কে তাকে এটা শিখিয়েছেন?"
+    ],
+    "lessonEn": "Notice how Allah has measured and guided what He made, thank Him for it, and take the good step He has already shown you instead of blaming the decree for standing still.",
+    "lessonBn": "আল্লাহ তাঁর সৃষ্টিকে কীভাবে মেপে দিয়েছেন আর পথ দেখিয়েছেন, তা খেয়াল করুন ও শুকরিয়া আদায় করুন। যে ভালো পদক্ষেপ তিনি আগেই দেখিয়েছেন তা নিন, থেমে থাকার দায় তাকদীরের উপর চাপাবেন না।"
   }
 };
 

@@ -311,6 +311,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "87:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Verbs With Nothing Named",
+          "bn": "কী মাপলেন, কাকে দেখালেন"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhi qaddara fa-hada: and who measured, then guided. Measured is only a working word here; the verb's other senses follow below. It is the second of the surah's clauses that say who the Lord of 87:1 is, after the creating and proportioning of 87:2. The word and could have carried the sentence on by itself. Ibn 'Ashur asks why alladhi, He who, is said again, here and in 87:4. His answer is that the repetition gives weight to each description, so that each is affirmed of Him in its own right.",
+            "bn": "ওয়াল্লাযী কাদ্দারা ফাহাদা: আর যিনি মেপে দিয়েছেন, তারপর পথ দেখিয়েছেন। 'মেপে দেওয়া' এখানে শুধু কাজ চালানোর শব্দ, ক্রিয়াটির অন্য অর্থগুলো নিচে আসছে। ৮৭:১ আয়াতের রব কে, তা বলে দেওয়া বাক্যগুলোর মধ্যে এটি দ্বিতীয়। এর আগে ৮৭:২ আয়াতে এসেছে সৃষ্টি আর সুঠাম করার কথা। শুধু 'আর' দিয়েই বাক্যটা এগিয়ে যেতে পারত। তাহলে এখানে আর ৮৭:৪ আয়াতে 'আল্লাযী', অর্থাৎ 'যিনি', আবার কেন? ইবন আশূরের উত্তর: এই পুনরুক্তি প্রতিটি গুণকে আলাদা গুরুত্ব দেয়, যাতে প্রত্যেকটি নিজের জোরে তাঁর জন্য সাব্যস্ত হয়।"
+          },
+          {
+            "en": "Neither verb has an object. Measured what? Guided whom, and to what? As-Sa'di fills the gap as widely as he can: a measuring that all measured things follow, and a guiding of all creatures to it. The Muyassar says He guided every creature to what suits it. Ibn 'Ashur explains the small fa between the verbs as joining an effect to its cause: each thing that was measured was guided to what had been measured for it.",
+            "bn": "দুটি ক্রিয়ার কোনোটিরই কর্ম বলা নেই। কী মাপলেন? কাকে পথ দেখালেন, আর কীসের দিকে? সা'দী ফাঁকটা ভরেন যতটা সম্ভব চওড়া করে: এমন এক পরিমাপ যা সব পরিমিত বস্তু মেনে চলে, আর সে দিকেই সব সৃষ্টিকে পথ দেখানো। মুয়াসসার বলে, প্রতিটি সৃষ্টিকে তিনি তার উপযোগী জিনিসের পথ দেখিয়েছেন। দুই ক্রিয়ার মাঝের ছোট্ট 'ফা' নিয়ে ইবন আশূর বলেন, এটি কারণের সঙ্গে ফলকে জোড়ে: যার জন্য যা মাপা হলো, তাকে সে দিকেই পথ দেখানো হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Kisa'i's Lighter Dal",
+          "bn": "কিসাঈর হালকা দাল"
+        },
+        "p": [
+          {
+            "en": "The first verb is recited in two ways. Al-Kisa'i read qadara, with a single dal, and the others qaddara, with the dal doubled; al-Qurtubi adds 'Ali (RA) and as-Sulami to those who read it light. At-Tabari says the readers of the great cities agreed on the doubled form, apart from al-Kisa'i, and he holds the doubled form to be the correct one because of that agreement. That judgement is reported here as his own. Al-Qurtubi and al-Baghawi record both readings, say that they have one meaning, and prefer neither.",
+            "bn": "প্রথম ক্রিয়াটি দুভাবে পড়া হয়। কিসাঈ পড়েছেন 'কাদারা', এক দাল দিয়ে। অন্যরা পড়েছেন 'কাদ্দারা', দালে তাশদীদ দিয়ে। যাঁরা হালকা করে পড়েছেন, কুরতুবী তাঁদের মধ্যে আলী (রাঃ) ও সুলামীর নামও নেন। তাবারী বলেন, কিসাঈ ছাড়া বড় শহরগুলোর কারীরা তাশদীদের পাঠে একমত, আর সেই ঐকমত্যের কারণেই তিনি তাশদীদের পাঠকে সঠিক বলেন। এ রায় তাঁর নিজের, সেভাবেই এখানে বলা হলো। কুরতুবী ও বাগাভী দুটি পাঠই উল্লেখ করেন, বলেন দুটির অর্থ একই, আর কোনোটিকে এগিয়ে রাখেন না।"
+          },
+          {
+            "en": "Yet al-Qurtubi leaves a second door open for the light reading. The doubled form is from taqdir, measuring out, as in 25:2, and no one disputes that. The light form may mean the same, or it may come from power and ownership: He owned all things, and guided whom He willed. Ar-Razi passes on a similar sense from al-Qaffal, that He owned what He created, dealt with it as He willed, and guided it to what benefits it. The reflection on 77:23 follows the same pair of readings at length.",
+            "bn": "তবু হালকা পাঠের জন্য কুরতুবী আরেকটি দরজা খোলা রাখেন। তাশদীদের রূপটি তাকদীর থেকে, মানে মেপে দেওয়া, যেমন ২৫:২ আয়াতে। এতে কারও দ্বিমত নেই। হালকা রূপটির অর্থও তা-ই হতে পারে, আবার তা আসতে পারে ক্ষমতা ও মালিকানা থেকে: তিনি সব কিছুর মালিক হয়েছেন, আর যাকে চেয়েছেন পথ দেখিয়েছেন। রাযী কাফফাল থেকে কাছাকাছি একটি অর্থ আনেন: তিনি যা সৃষ্টি করেছেন তার মালিক, তাতে যেমন চেয়েছেন তেমন ব্যবস্থা করেছেন, আর তাকে তার উপকারের পথ দেখিয়েছেন। এই জোড়া পাঠের বিস্তারিত আছে ৭৭:২৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Provision, Term or Destiny",
+          "bn": "রিজিক, মেয়াদ, না পরিণতি"
+        },
+        "p": [
+          {
+            "en": "What was measured? The answers differ, and each has its holder. Mujahid, in al-Qurtubi, says wretchedness and happiness. Muqatil and al-Kalbi, in al-Baghawi, say that He measured for each thing its path. As-Suddi thinks of the womb: He measured the child's time there, nine months, or less, or more. 'Ata' speaks of animals: He made for each what is good for it, and guided it there. Another view, which al-Qurtubi and al-Baghawi give without a name, is that He measured out their provisions.",
+            "bn": "কী মাপা হলো? উত্তর নানা রকম, আর প্রতিটির আলাদা প্রবক্তা আছেন। কুরতুবীর বর্ণনায় মুজাহিদ বলেন, দুর্ভাগ্য আর সৌভাগ্য। বাগাভীর বর্ণনায় মুকাতিল ও কালবী বলেন, প্রতিটি জিনিসের জন্য তার চলার পথ। সুদ্দীর মনে আসে মাতৃগর্ভ: সেখানে সন্তানের থাকার সময় তিনি মেপে দিয়েছেন, ৯ মাস, কখনো কম, কখনো বেশি। আতা বলেন প্রাণীদের কথা: প্রতিটির জন্য যা ভালো, তিনি তা রেখেছেন, আর তাকে সে দিকে পথ দেখিয়েছেন। আরেকটি মত কুরতুবী ও বাগাভী নাম ছাড়াই উল্লেখ করেন: তিনি তাদের রিজিক মেপে দিয়েছেন।"
+          },
+          {
+            "en": "Others explain the word itself. Ma'arif al-Qur'an lists several senses, among them to measure, to balance and to decree, and takes the last of these here: nothing was made without purpose, and each thing was given the capacities that fit its task. Ibn 'Ashur goes back to miqdar, the quantity of a thing as it is found by length, volume, weight or number. Here, he says, it is used for the ordered way in which creatures are made: outward parts such as the hands, inward ones such as the heart, and the powers of the mind.",
+            "bn": "অন্যরা শব্দটিকেই খুলে দেখান। মাআরিফুল কুরআন এর কয়েকটি অর্থ বলে, তার মধ্যে আছে মাপা, ভারসাম্য দেওয়া আর ফয়সালা করা। এখানে সে নেয় শেষেরটি। কোনো কিছুই উদ্দেশ্য ছাড়া বানানো হয়নি, আর প্রতিটিকে দেওয়া হয়েছে তার কাজের উপযোগী সামর্থ্য। ইবন আশূর ফিরে যান 'মিকদার' শব্দে, অর্থাৎ কোনো জিনিসের সেই পরিমাণ যা দৈর্ঘ্য, আয়তন, ওজন বা সংখ্যা দিয়ে ধরা যায়। তিনি বলেন, এখানে শব্দটি এসেছে সৃষ্টির সুশৃঙ্খল গড়ন বোঝাতে: হাতের মতো বাইরের অঙ্গ, হৃদয়ের মতো ভেতরের অঙ্গ, আর বোধ-বুদ্ধির শক্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pasture, Mate and Milk",
+          "bn": "চারণ, সঙ্গী আর দুধ"
+        },
+        "p": [
+          {
+            "en": "And guided to what? Mujahid's saying, which at-Tabari gives with its chains, has two halves: He guided the human being to wretchedness and happiness, and the cattle to their pastures. Others said He guided the male to the female; al-Qurtubi records this as related from Ibn 'Abbas (RA), as-Suddi, Muqatil and al-Kalbi. On as-Suddi's other view the child is guided out of the womb. On the view about provisions, people are guided to their livelihood and wild animals to their grazing. A further unnamed view says He placed benefits in things and guided people to draw them out.",
+            "bn": "আর কীসের দিকে পথ দেখালেন? মুজাহিদের কথাটি তাবারী সনদসহ আনেন, তার দুটি ভাগ: মানুষকে তিনি দেখিয়েছেন দুর্ভাগ্য ও সৌভাগ্যের পথ, আর গবাদি পশুকে তাদের চারণভূমির পথ। অন্যরা বলেছেন, তিনি পুরুষকে স্ত্রীর পথ দেখিয়েছেন। কুরতুবী লেখেন, এটি ইবন আব্বাস (রাঃ), সুদ্দী, মুকাতিল ও কালবী থেকে বর্ণিত। সুদ্দীর অন্য মতে, শিশুকে গর্ভ থেকে বেরোনোর পথ দেখানো হয়। রিজিকের মতটি ধরলে মানুষ পথ পায় জীবিকার, বুনো প্রাণী পায় চারণের। নাম ছাড়া আরেকটি মত: তিনি জিনিসের ভেতরে উপকার রেখেছেন, আর তা বের করে নেওয়ার উপায় মানুষকে দেখিয়েছেন।"
+          },
+          {
+            "en": "Ibn 'Ashur draws the picture closest to daily life. When Allah measured the cow for giving milk, He inspired her to graze and to be tender to her calf, so that her milk would flow. When He measured the bee for making honey, He inspired her to feed on blossoms and fruits and to build her six-sided cells. When He measured the human being for speech, knowledge and craft, He guided him to put his thinking to use. The reflection on 16:68 stays with the bee. Here she is one example of a rule that covers every creature with sense.",
+            "bn": "রোজকার জীবনের সবচেয়ে কাছের ছবিটা আঁকেন ইবন আশূর। আল্লাহ যখন গাভীকে দুধের জন্য মেপে দিলেন, তখন তার মনে ঢেলে দিলেন চরে খাওয়ার বোধ আর বাছুরের প্রতি মায়া, যাতে দুধ নামে। মৌমাছিকে যখন মধুর জন্য মেপে দিলেন, তখন তাকে শেখালেন ফুল আর ফল থেকে খেতে, আর ছয়কোনা খোপ গড়তে। মানুষকে যখন কথা, জ্ঞান আর কারিগরির জন্য মেপে দিলেন, তখন তাকে দেখালেন চিন্তা কাজে লাগানোর পথ। মৌমাছির কথা বিস্তারিত আছে ১৬:৬৮ আয়াতের আলোচনায়। এখানে সে একটা উদাহরণ মাত্র, নিয়মটা বোধসম্পন্ন সব প্রাণীর জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Wide the Guiding Goes",
+          "bn": "এ পথ দেখানো কতদূর"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, having set out two of these views, declines to shut either out. Allah made the statement about His guiding general, he says, and singled out no one meaning. He has guided people to the path of good and of evil, and He has guided males to females. So the words stay as wide as they are until a report comes that is strong enough to prove they were meant narrowly. To us it reads as a modest rule: where Allah has not narrowed a sentence, the reader should be slow to do it for Him.",
+            "bn": "তাবারী এর মধ্যে দুটি মত তুলে ধরেন, তারপর কোনোটিকেই বাদ দেন না। তিনি বলেন, আল্লাহ তাঁর পথ দেখানোর কথাটি সাধারণভাবে বলেছেন, কোনো একটি অর্থে বেঁধে দেননি। মানুষকে তিনি ভালো ও মন্দের পথ দেখিয়েছেন, আবার পুরুষকে স্ত্রীর পথও দেখিয়েছেন। তাই কথাটি যত চওড়া, তত চওড়াই থাকবে, যতক্ষণ না এমন কোনো মজবুত বর্ণনা আসে যা বিশেষ অর্থ প্রমাণ করে। আমাদের চোখে নিয়মটা বিনয়ের: আল্লাহ যে বাক্যকে সরু করেননি, পাঠক যেন তা সরু করতে তাড়াহুড়া না করেন।"
+          },
+          {
+            "en": "Others do draw lines, and not the same ones. Ar-Razi sorts all the views into two, guidance in religion and guidance in worldly good, and finds the first stronger, since the verbs before it already cover worldly good. Ibn 'Ashur keeps the guiding for creatures that perceive and will: a tree's fruiting is measured, he says, but the tree is not guided. Ma'arif al-Qur'an goes the other way and includes the sky, the earth and the stars, which it says possess a sense of their own, lower than man's. The three stand side by side here.",
+            "bn": "অন্যরা সীমা টানেন, তবে একই জায়গায় নয়। রাযী সব মতকে দুই ভাগে ফেলেন: দ্বীনের পথ দেখানো, আর দুনিয়ার কল্যাণের পথ দেখানো। তাঁর কাছে প্রথমটি বেশি মজবুত, কারণ আগের ক্রিয়াগুলোতেই দুনিয়ার কল্যাণ এসে গেছে। ইবন আশূর পথ দেখানোকে রাখেন শুধু সেই সব প্রাণীর জন্য, যাদের বোধ ও ইচ্ছা আছে। গাছের ফল ধরাও মাপা, তিনি বলেন, কিন্তু গাছকে পথ দেখানো হয় না। মাআরিফুল কুরআন যায় উল্টো দিকে। আসমান, জমিন আর তারাকেও সে এর মধ্যে ধরে, আর বলে এদেরও এক ধরনের বোধ আছে, মানুষের চেয়ে নিচু স্তরের। তিনটি মতই এখানে পাশাপাশি থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer Given to Pharaoh",
+          "bn": "ফেরাউনকে দেওয়া জবাব"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the verse beside the words of Musa (AS) to Pharaoh in 20:50: our Lord is He who gave each thing its form, then guided it. At-Tabari, on that verse, relays from Ibn 'Abbas (RA) what such guiding covers: a creature's mating, its food, its drink, its dwelling and its birth. Mujahid's words there are that He made every animal's form even, then guided it to what is good for it and taught it that. As we see it, an answer given in a tyrant's court could be checked in any stable.",
+            "bn": "ইবন কাসীর আয়াতটি পড়েন ২০:৫০ আয়াতের পাশে, যেখানে মূসা (আঃ) ফেরাউনকে বলেন: আমাদের রব তিনি, যিনি প্রতিটি জিনিসকে তার আকৃতি দিয়েছেন, তারপর পথ দেখিয়েছেন। ওই আয়াতের ব্যাখ্যায় তাবারী ইবন আব্বাস (রাঃ) থেকে আনেন, এই পথ দেখানোর মধ্যে কী কী পড়ে: প্রাণীর মিলন, খাবার, পানীয়, বাসা আর জন্ম। সেখানে মুজাহিদের কথা হলো, তিনি প্রতিটি প্রাণীর গড়ন সুষম করেছেন, তারপর তার যা ভালো সে দিকে পথ দেখিয়েছেন আর তাকে তা শিখিয়েছেন। আমাদের মনে হয়, জালিমের দরবারে দেওয়া জবাবটা যেকোনো গোয়ালঘরে গিয়েই মিলিয়ে দেখা যেত।"
+          },
+          {
+            "en": "Ibn Kathir's own gloss is brief: He set a measure, and guided the creatures to it. He supports it with a report in Sahih Muslim (2653), from 'Abdullah ibn 'Amr (RA). In gist, Allah set down the measures of all creatures fifty thousand years before He made the heavens and the earth; the wording is in the reflection on 85:19. The hadith speaks of the measuring and does not mention this verse. Ibn Kathir brings the two together; none of the other commentaries read here attaches a hadith to the verse.",
+            "bn": "ইবন কাসীরের নিজের ব্যাখ্যা ছোট: তিনি এক পরিমাপ ঠিক করেছেন, আর সৃষ্টিকে সে দিকে পথ দেখিয়েছেন। এর পক্ষে তিনি আনেন সহীহ মুসলিমের একটি বর্ণনা (২৬৫৩), আবদুল্লাহ ইবন আমর (রাঃ) থেকে। সারকথা, আসমান-জমিন সৃষ্টির পঞ্চাশ হাজার বছর আগে আল্লাহ সমস্ত সৃষ্টির পরিমাপ লিখে রেখেছেন। হাদীসের ভাষ্য আছে ৮৫:১৯ আয়াতের আলোচনায়। হাদীসটি পরিমাপের কথা বলে, এ আয়াতের উল্লেখ করে না। দুটিকে পাশাপাশি এনেছেন ইবন কাসীর। এখানে পড়া অন্য কোনো তাফসীর আয়াতটির সঙ্গে হাদীস জোড়েনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Being Shown Is Not Being Pushed",
+          "bn": "দেখানো মানে ঠেলে দেওয়া নয়"
+        },
+        "p": [
+          {
+            "en": "Some of these readings touch a tender place. If wretchedness was measured, was my wrongdoing forced on me? Al-Farra' understood the verse as He guided and He led astray, with one of the pair left unsaid, as 16:81 names the heat and not its opposite. Al-Wasiti, in al-Baghawi, says Allah measured happiness and wretchedness, then eased each group along its path. These are their words, given as theirs. Neither of them says here that a sinner was driven to sin against his will, and we ask the reader not to hear it. How decree and choice meet is not settled on this page.",
+            "bn": "এর কোনো কোনো মত মনের নরম জায়গায় গিয়ে লাগে। দুর্ভাগ্যও যদি মাপা থাকে, তবে আমার গুনাহ কি আমার উপর চাপিয়ে দেওয়া? ফাররা আয়াতটি বুঝেছেন এভাবে: তিনি পথ দেখিয়েছেন, পথভ্রষ্টও করেছেন, তবে জোড়ার একটি অনুক্ত। যেমন ১৬:৮১ আয়াতে পোশাকের কথায় গরমের উল্লেখ আছে, তার বিপরীতটির নেই। বাগাভীর বর্ণনায় ওয়াসিতী বলেন, আল্লাহ সৌভাগ্য ও দুর্ভাগ্য মেপে দিয়েছেন, তারপর প্রতিটি দলের জন্য তার পথে চলা সহজ করেছেন। কথাগুলো তাঁদের, তাঁদের নামেই বলা হলো। গুনাহগারকে তার ইচ্ছার বিরুদ্ধে গুনাহে ঠেলে দেওয়া হয়েছে, এ কথা এখানে তাঁদের কেউ বলেননি। পাঠকের কাছে আমাদের অনুরোধ, তা যেন শুনে না বসেন। তাকদীর আর মানুষের বেছে নেওয়া কীভাবে মেলে, এ পাতায় তার মীমাংসা করা হয়নি।"
+          },
+          {
+            "en": "Ar-Razi passes on from Qatada, without a chain, a saying on this very word that speaks to the fear. Allah, he said, never compelled a servant to disobedience or to error, never approved it for him and never commanded it; He approved obedience, commanded it, and forbade disobedience. Ar-Razi also explains the reading about good and evil: the human being was made able to sense, to understand, and to step forward or hold back, and he cites 76:3. Al-Qurtubi records one more sense, that He guided may mean He called to faith, as in 42:52, and that call went out to everyone.",
+            "bn": "ঠিক এই শব্দটি নিয়েই রাযী সনদ ছাড়া কাতাদার একটি কথা আনেন, যা ওই ভয়টা নিয়েই কথা বলে। কাতাদা বলেন, আল্লাহ কোনো বান্দাকে নাফরমানি বা পথভ্রষ্টতায় বাধ্য করেননি, তার জন্য তা পছন্দ করেননি, তার আদেশও দেননি। তিনি পছন্দ করেছেন আনুগত্য, আদেশ দিয়েছেন তারই, আর নিষেধ করেছেন নাফরমানি। ভালো ও মন্দের পথ দেখানোর মতটিও রাযী বুঝিয়ে দেন: মানুষকে এমন বানানো হয়েছে যে সে টের পায়, বোঝে, এগোতে পারে, আবার থেমেও যেতে পারে। তিনি ৭৬:৩ আয়াত উল্লেখ করেন। কুরতুবী আরেকটি অর্থও লিখেছেন: পথ দেখানো মানে হতে পারে ঈমানের দিকে ডাকা, যেমন ৪২:৫২ আয়াতে। আর সে ডাক পৌঁছেছে সবার কাছে।"
+          },
+          {
+            "en": "The people around the Prophet ﷺ had the same worry. In a general narration, not tied to this verse, they asked him whether to lean on what was written and leave off work. In gist, he told them to keep working, for each would find the deeds of his destination made easy (Sahih al-Bukhari 4946; the wording is at 92:7). Our own reflection: what was written is hidden from me, and what I was shown is not. So I cannot blame the decree for my wrong, nor call any living person wretched. Nothing in these readings calls an illness or a loss a punishment. And I can turn back today.",
+            "bn": "নবী ﷺ-এর পাশে থাকা মানুষদেরও একই দুশ্চিন্তা হয়েছিল। একটি সাধারণ বর্ণনায়, যা এ আয়াতের সঙ্গে যুক্ত নয়, তাঁরা তাঁকে জিজ্ঞেস করেন, যা লেখা আছে তার উপর ভরসা করে আমল ছেড়ে দেবেন কি না। সারকথা, তিনি আমল চালিয়ে যেতে বলেন, কারণ যার যে গন্তব্য, সেখানকার আমল তার জন্য সহজ হয়ে যায় (সহীহ বুখারী ৪৯৪৬; ভাষ্য আছে ৯২:৭ আয়াতের আলোচনায়)। এরপরের কথা আমাদের নিজেদের। কী লেখা আছে, তা আমার অজানা। আমাকে কী দেখানো হয়েছে, তা অজানা নয়। তাই নিজের গুনাহের দায় তাকদীরের উপর চাপাতে পারি না। জীবিত কাউকে হতভাগাও বলতে পারি না। এসব মতের কোনোটিতে অসুখ বা হারানোকে শাস্তি বলা হয়নি। আর আজই ফিরে আসতে পারি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wide Door of Wonder",
+          "bn": "বিস্ময়ের খোলা দরজা"
+        },
+        "p": [
+          {
+            "en": "A further reading turns the guiding towards Allah Himself. He guided them, al-Qurtubi records, by His acts to His oneness, and to His being Knowing and Powerful. To our eyes, creatures that find their way then become signposts. Al-Qurtubi himself lingers over such guiding. What people are led to in their food and medicine, their worldly affairs and their religion, and what beasts, birds and crawling things are inspired to do, is a wide door that no describer can exhaust. Then he breaks into praise: so glory to my Lord, the Most High. That is the very glorifying 87:1 asks for.",
+            "bn": "আরেকটি মত পথ দেখানোকে ঘুরিয়ে দেয় স্বয়ং আল্লাহর দিকে। কুরতুবী লেখেন: তিনি তাঁর কাজ দিয়ে তাদের দেখিয়েছেন তাঁর তাওহীদের পথ, দেখিয়েছেন যে তিনি সর্বজ্ঞ, সর্বশক্তিমান। আমাদের চোখে, পথ খুঁজে পাওয়া প্রাণীরাই তখন হয়ে ওঠে পথের নিশানা। এমন পথ দেখানোর কথায় কুরতুবী নিজেও একটু দাঁড়ান। খাবার ও ওষুধে, দুনিয়া ও দ্বীনের কাজে মানুষ যত পথ পায়, আর পশু, পাখি ও পোকামাকড়ের মনে যা ঢেলে দেওয়া হয়, তা এক চওড়া দরজা। কোনো বর্ণনাকারী তা বলে শেষ করতে পারে না। তারপর তাঁর কলমে প্রশংসা চলে আসে: অতএব পবিত্র আমার রব, যিনি সর্বোচ্চ। ৮৭:১ আয়াত তো এই তাসবীহই চেয়েছে।"
+          },
+          {
+            "en": "He adds something he heard from one of his teachers: who created and proportioned, who measured and guided, is the explanation of the highness that befits Allah over all His creatures. On that hearing, these clauses tell us what the word al-A'la means. Ma'arif al-Qur'an brings the thought to human skill: people can put created things to use, yet the ability to do so is itself a gift. We would add that the verse is no forecast of any discovery. It asks the one who discovers to remember who gave the mind that did it.",
+            "bn": "নিজের এক শিক্ষকের কাছে শোনা একটি কথাও তিনি যোগ করেন: যিনি সৃষ্টি করে সুঠাম করেছেন, মেপে দিয়ে পথ দেখিয়েছেন, এ কথাগুলোই সেই উচ্চতার ব্যাখ্যা, যা সমস্ত সৃষ্টির উপর আল্লাহর শানের উপযুক্ত। এভাবে শুনলে আল-আ'লা শব্দের মানে বলে দেয় এ বাক্যগুলোই। মাআরিফুল কুরআন কথাটা নিয়ে আসে মানুষের দক্ষতায়: মানুষ সৃষ্ট জিনিস কাজে লাগাতে পারে, কিন্তু সেই সামর্থ্যও দান। আমরা যোগ করি, আয়াতটি কোনো আবিষ্কারের আগাম খবর নয়। যে আবিষ্কার করে, তাকে সে মনে করিয়ে দেয়, আবিষ্কারের মেধাটা কে দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Led Before I Could Ask",
+          "bn": "চাওয়ার আগেই পাওয়া পথ"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Ashur ties these verses to what the surah goes on to tell the Prophet ﷺ. He who shaped him to fit the message he was made to carry would not fail to ready him to keep what was revealed; so come 87:6 and 87:8. Our own thought: for the rest of us the order of the two verbs is a reason for trust. He who asks something of me has already given me the means to begin, and showed me much before I had words to ask.",
+            "bn": "সূরা এরপর নবী ﷺ-কে যা বলে, ইবন আশূর এ আয়াতগুলোকে তার সঙ্গে জোড়েন। যিনি তাঁকে রিসালাতের ভার বইবার উপযোগী করে গড়েছেন, তিনি ওহী ধরে রাখার জন্যও তাঁকে প্রস্তুত করবেন। তাই আসে ৮৭:৬ ও ৮৭:৮ আয়াত। আমাদের নিজেদের ভাবনা: বাকি সবার জন্য ক্রিয়া দুটির এই ক্রম ভরসার কারণ। যিনি আমার কাছে কিছু চান, শুরু করার সামর্থ্য তিনি আগেই দিয়ে রেখেছেন। আর চাওয়ার ভাষা শেখার আগেই আমাকে কত কিছু দেখিয়ে দিয়েছেন।"
+          },
+          {
+            "en": "And there is still asking to do. A general narration in Sahih Muslim (2725) has the Prophet ﷺ teach 'Ali (RA) to ask Allah for guidance and, while asking, to picture finding the road; its wording is in the reflection on 26:78. The cattle in Mujahid's saying are led to pasture. I was given a tongue as well, to ask with. So today I can thank Him for one thing I have always known how to do, and ask Him for help with one right thing I have been shown and keep putting off.",
+            "bn": "তবু চাওয়ার কাজটা বাকি থাকে। সহীহ মুসলিমের একটি সাধারণ বর্ণনায় (২৭২৫) নবী ﷺ আলী (রাঃ)-কে শেখান আল্লাহর কাছে হিদায়াত চাইতে, আর চাওয়ার সময় পথ খুঁজে পাওয়ার ছবিটা মনে রাখতে। তার ভাষ্য আছে ২৬:৭৮ আয়াতের আলোচনায়। মুজাহিদের কথায় গবাদি পশু তার চারণভূমির পথ পায়। আমাকে চাওয়ার জন্য একটা জিহ্বাও দেওয়া হয়েছে। তাই আজ এমন একটা জিনিসের জন্য শুকরিয়া আদায় করতে পারি, যা আমি বরাবরই পারি। আর সাহায্য চাইতে পারি এমন একটা ভালো কাজে, যার পথ আমাকে দেখানো হয়েছে, অথচ আমি কেবলই পিছিয়ে দিচ্ছি।"
+          }
+        ]
+      }
+    ]
+  },
   "87:4": {
     "sections": [
       {
