@@ -9623,6 +9623,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:129": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Second of Three Charges",
+          "bn": "তিন অভিযোগের দ্বিতীয়টি"
+        },
+        "p": [
+          {
+            "en": "Hud (AS) is in the middle of questioning his people. In 26:128 he asked about the landmark they raised on every height, and the reflection on that verse tells its story. Now, joined by nothing more than wa, and, comes the second charge: wa-tattakhidhuna masani'a la'allakum takhludun. You take for yourselves masani', la'allakum you live for ever. Two words are left in Arabic here on purpose, because the commentators differ over both: what the masani' were, and what la'allakum is doing in the sentence.",
+            "bn": "হূদ (আঃ) তাঁর জাতিকে একের পর এক প্রশ্ন করছেন। ২৬:১২৮ আয়াতে জিজ্ঞেস করেছেন উঁচু উঁচু জায়গায় তোলা নিদর্শনের কথা, সে আলোচনা ওই আয়াতের লেখাতেই আছে। এবার শুধু একটা ‘ওয়া’, অর্থাৎ ‘আর’ দিয়ে জুড়ে আসে দ্বিতীয় অভিযোগ: ওয়া তাত্তাখিযূনা মাসানিআ লাআল্লাকুম তাখলুদূন। তোমরা নিজেদের জন্য মাসানি' বানাও, লাআল্লাকুম তোমরা চিরকাল থাকবে। দুটি শব্দ ইচ্ছা করেই আরবিতে রেখে দেওয়া হলো। কারণ দুটি নিয়েই তাফসীরকারদের মত আলাদা: মাসানি' আসলে কী ছিল, আর বাক্যে লাআল্লাকুম কী কাজ করছে।"
+          },
+          {
+            "en": "The verse is four words long in Arabic, and two of them, masani' and takhludun, appear in these forms nowhere else in the Qur'an. The third charge follows in 26:130, about the hand that strikes. The Muyassar paraphrases all three together, and its middle line runs: you take well-defended palaces and lofty fortresses, as though you would live on in this world and not die. Between a landmark raised for play and a blow struck without mercy stands this quieter fault, easy to mistake for good planning.",
+            "bn": "আরবিতে আয়াতটিতে শব্দ চারটি। তার মধ্যে দুটি, মাসানি' আর তাখলুদূন, ঠিক এই রূপে কুরআনের আর কোথাও নেই। তৃতীয় অভিযোগ আসে ২৬:১৩০ আয়াতে, আঘাত হানা হাতের কথা। মুয়াসসার তিনটিকে একসঙ্গে বুঝিয়ে দেয়। তার মাঝের কথাটি এ রকম: তোমরা সুরক্ষিত প্রাসাদ আর সুউচ্চ দুর্গ বানাও, যেন দুনিয়াতে চিরকাল থাকবে, মরবে না। একদিকে খেলার ছলে তোলা নিদর্শন, অন্যদিকে নির্দয় আঘাত। মাঝখানে এই দোষটা চুপচাপ, দূরদর্শিতা বলেও চালিয়ে দেওয়া যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Palaces, Fortresses, or Just Buildings",
+          "bn": "প্রাসাদ, দুর্গ, নাকি যেকোনো দালান"
+        },
+        "p": [
+          {
+            "en": "The first family of answers is walls. At-Tabari carries Mujahid's gloss through several chains. In one he says qusur mushayyada wa-bunyan mukhallad, lofty palaces and building made to last; in another, husun wa-qusur, fortresses and palaces. Ibn Kathir quotes him with a slightly different opening, al-buruj al-mushayyada, lofty towers, and the same ending about building made to last. The word mukhallad comes from the same root as the verse's own takhludun, so to our ear his gloss already holds the wish for permanence.",
+            "bn": "প্রথম দলের উত্তর: দেয়াল-ঘেরা দালান। তাবারী কয়েকটি সনদে মুজাহিদের ব্যাখ্যা আনেন। একটিতে মুজাহিদ বলেন কুসূর মুশাইয়াদা ওয়া বুনইয়ান মুখাল্লাদ, সুউচ্চ প্রাসাদ আর টিকে থাকার মতো করে গড়া ইমারত। আরেকটিতে বলেন হুসূন ওয়া কুসূর, দুর্গ ও প্রাসাদ। ইবন কাসীরের উদ্ধৃতিতে শুরুটা একটু আলাদা, আল-বুরূজ আল-মুশাইয়াদা, সুউচ্চ মিনার; শেষে সেই টিকে থাকার ইমারতই। মুখাল্লাদ শব্দটি আয়াতের তাখলুদূনের একই ধাতু থেকে আসা। তাই আমাদের কানে তাঁর ব্যাখ্যার ভেতরেই চিরকাল থাকার বাসনাটা ধরা পড়ে।"
+          },
+          {
+            "en": "Elsewhere the names shift. Al-Qurtubi gives dwellings from al-Kalbi, fortresses from Ibn 'Abbas (RA) and Mujahid, and palaces from Mujahid again. Al-Baghawi gives simply buildings from Ibn 'Abbas, palaces from Mujahid, and fortresses from al-Kalbi. Al-Qurtubi adds a remark by 'Abd ar-Razzaq: with us, in the language of Yemen, masani' are al-qusur al-'adiyya, the 'Adi palaces, a phrase in which we hear the name of 'Ad. Each gloss is given here as its own book has it.",
+            "bn": "অন্য কিতাবে নামগুলো বদলে যায়। কুরতুবীর কাছে কালবীর মত বাসগৃহ, ইবন আব্বাস (রাঃ) ও মুজাহিদের মত দুর্গ, আবার মুজাহিদ থেকেই প্রাসাদ। বাগাভীর কাছে ইবন আব্বাস বলেন শুধু দালান, মুজাহিদ বলেন প্রাসাদ, আর কালবী বলেন দুর্গ। কুরতুবী আবদুর রাযযাকের একটা মন্তব্যও আনেন: আমাদের কাছে, ইয়ামানের ভাষায়, মাসানি' মানে আল-কুসূর আল-আদিয়্যা, ‘আদী প্রাসাদ। কথাটার ভেতরে আমরা ‘আদের নাম শুনতে পাই। যে কিতাবে যেমন আছে, এখানে তেমনই বলা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Basins for the Rain",
+          "bn": "নাকি বৃষ্টির পানির আধার"
+        },
+        "p": [
+          {
+            "en": "The second answer is water. At-Tabari reports from Qatada that masani' are ma'akhidh lil-ma', places where water is taken in. Al-Baghawi explains his words as basins, and in al-Qurtubi's version they are reservoirs under the ground. Az-Zajjaj agreed that they were waterworks, and the lexicographer al-Jawhari describes a masna'a as something like a basin in which rainwater gathers, though he allows the plural for fortresses too. As-Sa'di gives only this sense: pools and catchments. Ma'arif al-Qur'an sets Qatada's water tank beside Mujahid's strong palace and does not choose between them.",
+            "bn": "দ্বিতীয় উত্তর: পানি। তাবারী কাতাদা থেকে আনেন, মাসানি' হলো মাআখিয লিল-মা, পানি ধরে রাখার জায়গা। বাগাভী কথাটার ব্যাখ্যা করেন হাউজ বলে, আর কুরতুবীর বর্ণনায় তা মাটির নিচের জলাধার। যাজ্জাজও একে পানির স্থাপনা বলেছেন। ভাষাবিদ জাওহারী বলেন, মাসনাআ হাউজের মতো একটা জিনিস, যেখানে বৃষ্টির পানি জমে; তবে বহুবচনটি দুর্গ অর্থেও চলে বলে তিনি মানেন। সা'দী শুধু এই অর্থই দেন: পুকুর আর পানি জমানোর আধার। মাআরিফুল কুরআন কাতাদার পানির ট্যাংক আর মুজাহিদের মজবুত প্রাসাদ পাশাপাশি রাখে, কোনোটি বেছে নেয় না।"
+          },
+          {
+            "en": "If water is meant, the picture changes, and what follows is our own reflection rather than a commentator's. A cistern is no vanity. It is how a settled people gets through a dry season, and a few verses later, in 26:134, springs are counted among the gifts 'Ad had received. So the object itself can hardly be the offence. The weight falls on the last two words: on what they expected their stored water to secure for them. Provision that expects to hold off death asks of a tank what no tank can do.",
+            "bn": "পানির অর্থ ধরলে ছবিটা বদলে যায়। এরপরের কথাটুকু কোনো তাফসীরকারের নয়, আমাদের নিজেদের ভাবনা। জলাধার কোনো বিলাসিতা নয়। শুকনো মৌসুম পার করতে বসতির মানুষের এটা লাগেই। কয়েক আয়াত পরে ২৬:১৩৪-এ ঝর্ণাকেও ‘আদের পাওয়া নিয়ামতের মধ্যে গোনা হয়েছে। কাজেই জিনিসটা নিজে দোষের হওয়ার কথা নয়। ভারটা পড়ে শেষ দুই শব্দে: জমানো পানি তাদের জন্য কী নিশ্চিত করবে বলে তারা ভেবেছিল। সঞ্চয় মৃত্যু ঠেকাবে ভাবলে জলাধারের কাছে এমন কিছু চাওয়া হয়, যা দেওয়ার সাধ্য তার নেই।"
+          },
+          {
+            "en": "A third report stands apart. Through a chain that includes an unnamed man, at-Tabari has Mujahid say that the masani' were pigeon towers, and al-Qurtubi names as-Suddi for the same view. Al-Qurtubi then doubts that it comes from Mujahid at all. Mujahid, he points out, had already explained the building of the previous verse as a pigeon house, so the same answer here would make the speech repeat itself.",
+            "bn": "তৃতীয় একটা বর্ণনা একটু আলাদা। তাবারী এমন এক সনদে, যেখানে একজন বর্ণনাকারীর নাম নেই, মুজাহিদের কথা আনেন যে মাসানি' ছিল কবুতরের মিনার। কুরতুবী একই মত সুদ্দীর নামেও বলেন। এরপর কুরতুবী সন্দেহ তোলেন, কথাটা আদৌ মুজাহিদের কি না। তাঁর যুক্তি, আগের আয়াতের ইমারতকেই মুজাহিদ কবুতরের ঘর বলে ব্যাখ্যা করেছেন। এখানেও একই উত্তর দিলে বক্তব্যে একই কথা দুবার এসে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Choice at-Tabari Declines",
+          "bn": "তাবারী যা বেছে নেননি"
+        },
+        "p": [
+          {
+            "en": "Having listed the views, at-Tabari declines to choose. Masani' is the plural of masna'a, he says, and the Arabs call every building a masna'a; al-Qurtubi relays the same wide sense from Abu 'Ubayda. So they may have been palaces and lofty fortresses, and they may have been places for taking in water. No report settles which of these it was, and it is not something reason can work out. The right thing to say about it, he concludes, is what Allah said: that they used to take masani'.",
+            "bn": "সব মত তুলে ধরার পর তাবারী কোনোটি বেছে নিতে রাজি হন না। তিনি বলেন, মাসানি' হলো মাসনাআর বহুবচন, আর আরবরা যেকোনো দালানকেই মাসনাআ বলে। কুরতুবী আবু উবাইদা থেকেও এই ব্যাপক অর্থ এনেছেন। তাই সেগুলো প্রাসাদ আর সুউচ্চ দুর্গ হতে পারে, আবার পানি ধরে রাখার জায়গাও হতে পারে। কোনটি ছিল, তা চূড়ান্ত করে দেয় এমন কোনো বর্ণনা নেই, আর নিছক যুক্তি দিয়ে তা জানারও উপায় নেই। শেষে তিনি বলেন, এ ব্যাপারে ঠিক কথা সেটুকুই যা আল্লাহ বলেছেন: তারা মাসানি' বানাত।"
+          },
+          {
+            "en": "That restraint deserves to be kept. The word comes from s-n-', to make, the root of the command given to Nuh (AS) in 11:37 to make the ship, and, as we read it, it can be heard as broadly as that: things made, works. Once the kind of work is left open, the verse stops being a description of a vanished skyline. It speaks to a reader with no palace too. Anything we make, and then lean on as though it could keep us here, fits inside the word.",
+            "bn": "এই সংযমটুকু ধরে রাখার মতো। শব্দটি এসেছে সোয়াদ-নূন-আইন ধাতু থেকে, যার অর্থ বানানো। ১১:৩৭ আয়াতে নূহ (আঃ)-কে নৌকা বানানোর যে আদেশ, তার ধাতুও এটি। আমাদের পাঠে ততটাই খোলা অর্থে শব্দটি শোনা যায়: বানানো জিনিস, কীর্তি। কী ধরনের কীর্তি তা খোলা থাকলে আয়াতটি আর হারিয়ে যাওয়া কোনো শহরের বর্ণনা হয়ে থাকে না। যার প্রাসাদ নেই, তার সঙ্গেও তখন কথা বলে। আমরা যা-ই বানাই, তারপর এমনভাবে ভর দিই যেন সে আমাদের এখানে ধরে রাখবে, তা-ই এই শব্দের ভেতরে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Particle, Three Hearings",
+          "bn": "ছোট্ট এক শব্দ, তিন রকম শোনা"
+        },
+        "p": [
+          {
+            "en": "Then comes la'allakum. Many hear likeness in it: as though you would live for ever. That is how at-Tabari explains it, adding, and so remain on the earth, and he supports it with a report from Ibn 'Abbas (RA). Al-Qurtubi gives the same sense from Ibn 'Abbas and Qatada, and al-Baghawi writes that they made their masani' firm as though they would not die. Ma'arif al-Qur'an relays that al-Bukhari, in his Sahih, takes the word as one of comparison and cites Ibn 'Abbas for it. Heard this way, Hud (AS) is describing how they behave.",
+            "bn": "এরপর লাআল্লাকুম। অনেকে এতে তুলনা শোনেন: যেন তোমরা চিরকাল থাকবে। তাবারী এভাবেই ব্যাখ্যা করেন, সঙ্গে যোগ করেন, ফলে পৃথিবীতে থেকেই যাবে। সমর্থনে আনেন ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা। কুরতুবী একই অর্থ দেন ইবন আব্বাস ও কাতাদা থেকে। বাগাভী লেখেন, তারা মাসানি' এত মজবুত করে গড়ত যেন মরবেই না। মাআরিফুল কুরআন জানায়, বুখারী তাঁর সহীহ গ্রন্থে শব্দটিকে তুলনার অর্থে নিয়েছেন আর ইবন আব্বাসের কথা এনেছেন। এভাবে শুনলে হূদ (আঃ) তাদের চালচলনের ছবি আঁকছেন।"
+          },
+          {
+            "en": "Ibn Zayd hears a question. In at-Tabari's report he says that this is an inquiry: is it that you will live for ever, when you build these things? Al-Qurtubi calls it a question carrying rebuke, and gives an everyday parallel in which a man says la'allaka tashtumuni and means, are you insulting me? On this hearing the sentence turns to face 'Ad and waits for a reply, and the only truthful reply is no.",
+            "bn": "ইবন যায়দ এতে শোনেন প্রশ্ন। তাবারীর বর্ণনায় তিনি বলেন, এটা জিজ্ঞাসা: এসব বানিয়ে তোমরা কি চিরকাল থাকবে? কুরতুবী একে বলেন তিরস্কার-মেশানো প্রশ্ন। রোজকার কথা থেকে একটা উদাহরণও দেন: কেউ বলে লাআল্লাকা তাশতুমুনী, আর বোঝাতে চায়, তুমি কি আমাকে গালি দিচ্ছ? এভাবে শুনলে বাক্যটি ঘুরে ‘আদের মুখোমুখি দাঁড়ায়, জবাবের অপেক্ষা করে। আর সত্যি জবাব একটাই: না।"
+          },
+          {
+            "en": "Others hear purpose: in order that you may live for ever. It is the first gloss al-Qurtubi gives, and he quotes al-Farra' for it with a telling addition, that they gave no thought to death. At-Tabari mentions the view as the claim of some specialists in Arabic, and Ibn Kathir explains the phrase as meaning, so that you may stay in them always. Likeness describes a manner, a question challenges, purpose names an aim. The commentaries do not agree, and all three are left standing here. In each of them 'Ad will still die.",
+            "bn": "আরেক দল শোনেন উদ্দেশ্য: যাতে তোমরা চিরকাল থাকতে পারো। কুরতুবী সবার আগে এ ব্যাখ্যাই দেন। এর পক্ষে ফাররার কথা আনেন, যাতে অর্থবহ একটু বাড়তি আছে: তারা মৃত্যু নিয়ে ভাবত না। তাবারী মতটি উল্লেখ করেন আরবি ভাষার কিছু বিশেষজ্ঞের দাবি হিসেবে। ইবন কাসীর অর্থ করেন, যাতে তোমরা সেখানে সবসময় থাকতে পারো। তুলনা বলে চালচলনের কথা, প্রশ্ন ছুড়ে দেয় চ্যালেঞ্জ, উদ্দেশ্য জানায় লক্ষ্য। তাফসীরগুলো এখানে একমত নয়, তাই তিনটিকেই জায়গায় রেখে দেওয়া হলো। তিনটির যেটিই ধরুন, ‘আদকে মরতে হবেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Permanence Was Never Handed Out",
+          "bn": "চিরকাল থাকা কাউকে দেওয়া হয়নি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes his short note with the plain fact: there is no way to permanence for anyone. Ibn Kathir speaks as if to 'Ad themselves: that is not going to be yours; it will pass from you as it passed from those before you. The Qur'an says the same to the Prophet ﷺ in 21:34, that Allah granted permanence to no human being before him. And 104:3 shows the same mistake made with money, in the man who thinks his wealth has made him last. One leans on stone or water, another on a sum he keeps counting.",
+            "bn": "সা'দী তাঁর ছোট্ট ব্যাখ্যা শেষ করেন সোজা কথায়: চিরকাল থাকার কোনো পথ কারও জন্য নেই। ইবন কাসীর যেন ‘আদকেই বলছেন: এটা তোমাদের হওয়ার নয়, তোমাদের আগের লোকদের কাছ থেকে যেমন চলে গেছে, তোমাদের কাছ থেকেও যাবে। ২১:৩৪ আয়াতে কুরআন নবী ﷺ-কেও এ কথাই জানায়, আপনার আগে কোনো মানুষকে আল্লাহ চিরস্থায়িত্ব দেননি। আর ১০৪:৩ দেখায় টাকা নিয়ে একই ভুল: লোকটা ভাবে, সম্পদ তাকে অমর করে রেখেছে। কেউ ভর দেয় পাথর বা পানিতে, কেউ বারবার গুনে দেখা টাকায়।"
+          },
+          {
+            "en": "For the sense of waterworks al-Qurtubi quotes a line by the poet Labid: \"We wear out, and the rising stars do not wear out; the mountains remain after us, and the masani'\" (our translation). Works can outlive workers. The Qur'an says of 'Ad themselves, in 46:25, that nothing was to be seen but their dwellings, and the reflection on that verse stays with the scene. The walls remained standing. It was the people inside who could not be made to last.",
+            "bn": "পানির স্থাপনা অর্থের পক্ষে কুরতুবী কবি লাবীদের একটি পঙ্‌ক্তি আনেন: \"আমরা ক্ষয়ে যাই, উদীয়মান তারারা ক্ষয়ে যায় না; আমাদের পরে পাহাড় থেকে যায়, আর থেকে যায় মাসানি'\" (আমাদের অনুবাদ)। কারিগরের চেয়ে কাজ বেশিদিন টিকতে পারে। খোদ ‘আদের কথাই কুরআন বলে ৪৬:২৫ আয়াতে: তাদের বাসস্থান ছাড়া আর কিছুই দেখা যাচ্ছিল না। সে দৃশ্যের আলোচনা ওই আয়াতের লেখায় আছে। দেয়াল দাঁড়িয়েই ছিল। ভেতরের মানুষগুলোকেই টিকিয়ে রাখা যায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said Again to Believers",
+          "bn": "এবার কথাটা মুমিনদের"
+        },
+        "p": [
+          {
+            "en": "Under this verse Ibn Kathir places a report he takes, with its chain, from Ibn Abi Hatim. Abu ad-Darda' (RA) saw what the Muslims had newly built and planted in the Ghuta, and he stood in their mosque and called the people of Damascus together. He told them they ought to feel shame at storing, building and hoping beyond any use they would have of it, reminded them of generations whose homes had become their graves, and ended with 'Ad, asking who would buy their legacy from him for two dirhams. Another version is told in the reflection on 15:3.",
+            "bn": "এ আয়াতের নিচে ইবন কাসীর ইবন আবী হাতিম থেকে সনদসহ নেওয়া একটি বর্ণনা রাখেন। গুতা এলাকায় মুসলিমদের নতুন নতুন দালান আর লাগানো গাছ দেখে আবুদ দারদা (রাঃ) তাদের মসজিদে দাঁড়িয়ে দামেস্কবাসীকে ডাকলেন। বললেন, যা কাজে লাগবে না তা জমাতে, গড়তে আর তার আশায় থাকতে তাদের লজ্জা হওয়া উচিত। মনে করিয়ে দিলেন আগের প্রজন্মগুলোর কথা, যাদের ঘরই হয়েছে কবর। শেষে এলেন ‘আদের কথায়: কে তাঁর কাছ থেকে দুই দিরহামে তাদের উত্তরাধিকার কিনবে? আরেকটি বর্ণনা আছে ১৫:৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn Kathir gives no grading for it, and it is a Companion's own address, not a saying of the Prophet ﷺ. What stands out is who was listening. These were not deniers of a messenger but Muslims in their own mosque. He did not tell them they were 'Ad. As we read it, he held 'Ad up so that they could look at their own orchards again. That is a fair way to read this verse, looking at ourselves first.",
+            "bn": "ইবন কাসীর বর্ণনাটির কোনো মান উল্লেখ করেননি। আর এটা একজন সাহাবীর নিজের ভাষণ, নবী ﷺ-এর হাদীস নয়। চোখে পড়ে শ্রোতারা কারা ছিলেন। তাঁরা কোনো রাসূলকে অস্বীকার করা লোক নন, নিজেদের মসজিদে জড়ো হওয়া মুসলিম। তিনি তাঁদের ‘আদ বলেননি। আমরা যেমন বুঝি, ‘আদকে সামনে তুলে ধরেছেন, যাতে তাঁরা নিজেদের বাগানের দিকে আরেকবার তাকান। এ আয়াত পড়ার ভালো উপায় এটাই: সবার আগে নিজের দিকে তাকানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hut Under Repair",
+          "bn": "একটি কুটির মেরামতের সময়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here ties a sound hadith to this verse. Ma'arif al-Qur'an cites narrations from Anas (RA) about building beyond need; at-Tirmidhi, from whom it takes the first, grades it gharib, so it is only named here. A general narration, not attached to 'Ad or to this verse, touches the same nerve. At-Tirmidhi (2335) records it from 'Abdullah ibn 'Amr (RA) and grades it hasan sahih.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটি এ আয়াতের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। প্রয়োজনের বাইরে দালান তোলা নিয়ে মাআরিফুল কুরআন আনাস (রাঃ) থেকে বর্ণনা আনে। প্রথমটি তিরমিযীর, আর তিরমিযী নিজেই তাকে গরীব বলেছেন, তাই এখানে শুধু উল্লেখ করা হলো। একই জায়গায় নাড়া দেয় আরেকটি সাধারণ হাদীস, যা ‘আদ বা এ আয়াতের প্রসঙ্গে বলা নয়। তিরমিযী (২৩৩৫) এটি আবদুল্লাহ ইবন আমর (রাঃ) থেকে এনেছেন এবং হাসান সহীহ বলেছেন।"
+          },
+          {
+            "en": "\"Abu As-Safr narrated that 'Abdullah bin 'Amr said: 'The Messenger of Allah (s.a.w) passed by us while we were repairing a hut of ours, so he said: 'What is this?' We said:'It has become weak, so we are repairing it.' He said: 'I do not think but that the matter (of life) is more in fleeting than that.'\" He does not tell them to put down their tools. He sets beside the mending a second thought, that life may go faster than the hut does.",
+            "bn": "\"আবুস সাফর বর্ণনা করেন, আবদুল্লাহ ইবন আমর (রাঃ) বলেছেন: আল্লাহর রাসূল ﷺ আমাদের পাশ দিয়ে গেলেন, তখন আমরা আমাদের একটি কুটির ঠিক করছিলাম। তিনি বললেন, 'এটা কী?' আমরা বললাম, 'এটা নড়বড়ে হয়ে গেছে, তাই আমরা মেরামত করছি।' তিনি বললেন, 'আমার তো মনে হয়, ব্যাপারটা এর চেয়েও দ্রুত।'\" (আমাদের অনুবাদ) তিনি হাতের কাজ থামাতে বলেননি। মেরামতের পাশে আরেকটা ভাবনা রেখে গেলেন: কুটিরটা যত তাড়াতাড়ি পড়বে, জীবন হয়তো ফুরোবে তারও আগে।"
+          },
+          {
+            "en": "Nor is a home something to apologise for. Al-Bukhari (6302), again not on this verse, has Ibn 'Umar (RA) recall: \"During the life-time of the Prophet (ﷺ) I built a house with my own hands so that it might protect me from the rain and shade me from the sun; and none of Allah's creatures assisted me in building it.\" The words are his own, not the Prophet's ﷺ, and the purpose he names is shelter. Mend the hut, build the house, and know what each of them is for.",
+            "bn": "ঘর থাকাটাও লজ্জার কিছু নয়। বুখারী (৬৩০২) ইবন উমর (রাঃ)-এর স্মৃতি এনেছেন, এটিও এ আয়াতের প্রসঙ্গে নয়: \"নবী ﷺ-এর যুগে আমি নিজের হাতে একটি ঘর বানিয়েছিলাম, যা আমাকে বৃষ্টি থেকে বাঁচাবে আর রোদে ছায়া দেবে। তা বানাতে আল্লাহর সৃষ্টির কেউ আমাকে সাহায্য করেনি।\" (আমাদের অনুবাদ) কথাগুলো তাঁর নিজের, নবী ﷺ-এর নয়, আর উদ্দেশ্য হিসেবে তিনি বলেন আশ্রয়ের কথা। কুটির মেরামত করুন, ঘর তুলুন, আর জেনে রাখুন কোনটা কীসের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Charge Against the Householder",
+          "bn": "গৃহস্থের বিরুদ্ধে অভিযোগ নয়"
+        },
+        "p": [
+          {
+            "en": "The limits need stating. The verse reports what one messenger said to one people, 'Ad, whose end the Qur'an records, and it licenses nothing against any living person or community. It is no verdict on a neighbour's large house, on masons and engineers, on a town digging a reservoir, or on a family saving for a first home. Ma'arif al-Qur'an does draw from this passage a censure of building without need, and the reflection on 26:128 takes that up. Need is a question each of us can ask at our own door.",
+            "bn": "সীমারেখাটা বলে রাখা দরকার। একজন রাসূল একটি জাতিকে, অর্থাৎ ‘আদকে, কী বলেছিলেন, আয়াতটি তা-ই জানায়। সে জাতির পরিণতি কুরআনে লেখা আছে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। প্রতিবেশীর বড় বাড়ি, রাজমিস্ত্রি বা প্রকৌশলী, জলাধার খুঁড়তে থাকা শহর, প্রথম ঘরের জন্য টাকা জমানো পরিবার, কারও বিরুদ্ধেই এটা রায় নয়। মাআরিফুল কুরআন এই অংশ থেকে বিনা প্রয়োজনে দালান তোলার নিন্দা বের করে, ২৬:১২৮ আয়াতের লেখায় তা আলোচনা করা হয়েছে। প্রয়োজন কতটুকু, সে প্রশ্ন আমরা প্রত্যেকে নিজের দরজায় দাঁড়িয়েই করতে পারি।"
+          },
+          {
+            "en": "So let the thing be built, if it is needed, and built well. Then let Hud's (AS) words stand in the doorway: la'allakum takhludun. However its first word is heard, it sets for ever beside what our hands have made and lets us look. The roof will shelter, the tank will fill, and in time both will serve people who never knew the builder's name. That is no defeat for the work. It is the most a work can do.",
+            "bn": "কাজেই দরকার হলে গড়ুন, ভালো করেই গড়ুন। তারপর হূদ (আঃ)-এর কথাটাকে দরজায় দাঁড়াতে দিন: লাআল্লাকুম তাখলুদূন। প্রথম শব্দটা যেভাবেই শুনুন, কথাটা আমাদের হাতের কাজের পাশে ‘চিরকাল’ বসিয়ে দেয়, আর তাকিয়ে দেখতে বলে। ছাদ ছায়া দেবে, জলাধার ভরবে। একদিন দুটোই কাজে লাগবে এমন মানুষের, যারা নির্মাতার নামও জানে না। কাজের জন্য এটা হার নয়। কোনো কাজ এর বেশি দিতে পারে না।"
+          }
+        ]
+      }
+    ]
+  },
   "26:130": {
     "sections": [
       {

@@ -80937,6 +80937,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Look at the sky and the earth around you, remember that they hold by Allah's leave alone, and let the sight turn you back to Him while there is time.",
     "lessonBn": "চারপাশের আকাশ ও পৃথিবীর দিকে তাকান, মনে রাখুন এগুলো টিকে আছে শুধু আল্লাহর অনুমতিতে, আর সময় থাকতে সেই দেখাই যেন আপনাকে তাঁর দিকে ফিরিয়ে আনে।"
+  },
+  "26:129": {
+    "reflectionEn": "'Ad built things that were meant to last. Whether they were palaces, forts or great basins for water, the verse does not say, and it does not need to. Hud (AS) puts his finger on the thought behind the work, the thought of living here for ever. Nothing is wrong with a sound roof or a full cistern; people need both. The trouble begins when the thing we made starts telling us that we will last as long as it does. We sign for a house, we plan twenty years ahead, and quietly death becomes something that happens to other people. What we make often outlives the hands that made it. Can I build well, for myself and for others, and still remember that I am passing through?",
+    "reflectionBn": "‘আদ জাতি এমন সব জিনিস গড়ত যা টিকে থাকার জন্যই বানানো। সেগুলো প্রাসাদ ছিল, দুর্গ ছিল, নাকি পানির বড় বড় জলাধার, আয়াত তা বলে না, বলার দরকারও পড়ে না। হূদ (আঃ) আঙুল রাখেন কাজের পেছনের ভাবনাটায়, এখানে চিরকাল থেকে যাওয়ার ভাবনায়। মজবুত ছাদ বা ভরা জলাধারে দোষ নেই, মানুষের দুটোই লাগে। গোলমাল শুরু হয় তখন, যখন নিজের হাতে গড়া জিনিসটাই কানে কানে বলে, ও যতদিন আছে আমিও ততদিন আছি। বাড়ির দলিলে সই করি, বিশ বছর পরের হিসাব কষি, আর চুপিসারে মৃত্যু হয়ে যায় অন্যদের ব্যাপার। অথচ যে হাত জিনিস গড়ে, গড়া জিনিসটা অনেক সময় তার চেয়ে বেশিদিন টেকে। নিজের জন্য, অন্যের জন্য সুন্দর করে গড়েও কি আমি মনে রাখতে পারি যে আমি পথিক?",
+    "pointsEn": [
+      "What have I built, bought or saved that makes me feel, without saying it, that I am here to stay?",
+      "If I knew I would leave this home in a year, what would I stop improving, and what would I start?",
+      "Which of my long plans has a place in it for my own death: a will, a debt repaid, a trust handed back?",
+      "Who else is sheltered or given water by what I have made, and who could be?",
+      "When did I last stand in an old building and think about the people who once called it theirs?"
+    ],
+    "pointsBn": [
+      "আমি কী গড়েছি, কিনেছি বা জমিয়েছি, যা মুখে না বললেও আমাকে ভাবায় যে আমি এখানে থেকে যাব?",
+      "যদি জানতাম এক বছর পর এ ঘর ছেড়ে যেতে হবে, কোন সাজানো-গোছানো বন্ধ করতাম, আর কোন কাজটা শুরু করতাম?",
+      "আমার লম্বা পরিকল্পনাগুলোর কোনটিতে নিজের মৃত্যুর জায়গা রাখা আছে: অসিয়ত, ঋণ শোধ, আমানত ফেরত?",
+      "আমার গড়া জিনিস থেকে আর কে আশ্রয় বা পানি পায়, আর কে পেতে পারত?",
+      "পুরোনো কোনো দালানে দাঁড়িয়ে শেষ কবে ভেবেছি তাদের কথা, যারা একদিন একে নিজের বলত?"
+    ],
+    "lessonEn": "Build what you and others need, and build it well, but do not let it persuade you that you are staying. What we make may outlast us; it cannot keep us here.",
+    "lessonBn": "নিজের ও অন্যের যা দরকার তা গড়ুন, ভালো করেই গড়ুন, কিন্তু সে জিনিস যেন আপনাকে না বোঝায় যে আপনি থেকে যাবেন। আমাদের গড়া জিনিস আমাদের পরেও থাকতে পারে, আমাদের এখানে ধরে রাখতে পারে না।"
   }
 };
 
