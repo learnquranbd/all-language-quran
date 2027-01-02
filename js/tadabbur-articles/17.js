@@ -7779,6 +7779,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:69": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Sea in Front Again",
+          "bn": "সামনে আবার সেই সাগর"
+        },
+        "p": [
+          {
+            "en": "Am amintum an yu'idakum fihi taratan ukhra, fa-yursila 'alaykum qasifan mina r-rih, fa-yughriqakum bima kafartum, thumma la tajidu lakum 'alayna bihi tabi'a: or do you feel secure that He will not return you to it another time, send against you a wind that breaks, and drown you for your disbelief, and that you would then find no one to pursue it against Us on your behalf? The verse is a single question of twenty-two Arabic words. 17:68 put its question to travellers safe on shore. This one turns them round to face the water.",
+            "bn": "আম আমিনতুম আন ইউ'ঈদাকুম ফীহি তারাতান উখরা, ফাইউরসিলা আলাইকুম কাসিফাম মিনার রীহ, ফাইউগরিকাকুম বিমা কাফারতুম, সুম্মা লা তাজিদূ লাকুম আলাইনা বিহী তাবী'আ: নাকি তোমরা নিশ্চিন্ত হয়ে গেছ যে তিনি তোমাদের আরেকবার সেখানে ফিরিয়ে নেবেন না, তোমাদের উপর ভেঙে-ফেলা বাতাস পাঠাবেন না, আর তোমাদের কুফরির কারণে ডুবিয়ে দেবেন না? তখন তোমরা এ নিয়ে আমার বিরুদ্ধে তোমাদের হয়ে পিছু নেওয়ার কাউকে পাবে না। বাইশটি আরবি শব্দে গোটা আয়াত একটাই প্রশ্ন। ১৭:৬৮ প্রশ্ন করেছিল তীরে নিরাপদে দাঁড়ানো যাত্রীদের। এ আয়াত তাদের মুখ আবার পানির দিকে ঘুরিয়ে দেয়।"
+          },
+          {
+            "en": "Who is being asked? At-Tabari hears an address to people who disbelieved in their Lord after a favour of His that they knew well. Ibn Kathir makes the favour plain: you who turned away from Us after acknowledging Our oneness at sea, once you had come out onto land. The storm and the prayer made in it are told in the reflection on 10:22, and the warning about dry land is taken up at 17:68. What is new here is the second voyage.",
+            "bn": "প্রশ্নটা কাদের? তাবারীর মতে সম্বোধন তাদের প্রতি, যারা রবের এমন এক নেয়ামত পেয়েছিল যা তাদের ভালো করেই জানা, অথচ তার পরেও তাঁর সঙ্গে কুফরি করেছে। ইবন কাসীর নেয়ামতটা খুলে বলেন: সাগরে তোমরা আমার একত্ব মেনে নিয়েছিলে, আর ডাঙায় উঠে আমার দিক থেকে মুখ ফিরিয়ে নিলে। ঝড় আর ঝড়ের ভেতরের দোয়ার কথা আছে ১০:২২ আয়াতের আলোচনায়, ডাঙার সতর্কবাণী ১৭:৬৮ আয়াতের আলোচনায়। এখানে নতুন হলো দ্বিতীয় যাত্রাটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Small Word, Am",
+          "bn": "ছোট্ট শব্দ 'আম'"
+        },
+        "p": [
+          {
+            "en": "The verse begins with am, or, and Tantawi, in al-Tafsir al-Wasit, allows two ways of hearing it. It may be joined to the question before it, so that the two verses together ask which of the two things is the case. Or it may be a break, with the sense of bal, rather, and his own paraphrase follows that: rather, do you feel secure, O people?",
+            "bn": "আয়াতের শুরু 'আম' দিয়ে, মানে 'নাকি'। তানতাবী আত-তাফসীরুল ওয়াসীতে শব্দটা শোনার দুটি পথ খোলা রাখেন। এক, এটি আগের প্রশ্নের সঙ্গে জোড়া। তখন দুই আয়াত মিলে জানতে চায়, দুটির কোনটা ঘটেছে। দুই, এখানে কথা নতুন মোড় নিয়েছে, আর 'আম' মানে 'বাল', অর্থাৎ 'বরং'। তাঁর নিজের ভাবার্থ এই পথেই চলে: বরং হে মানুষ, তোমরা কি নিশ্চিন্ত হয়ে গেছ?"
+          },
+          {
+            "en": "As-Sa'di links the two verses as a conversation would. On 17:68 he warned: do not think that destruction comes only at sea. Here he carries on: and if you did think so, are you then safe from being returned to the sea another time? The reply meets the listener on his own ground. Suppose the danger really did live only on the water, as he imagines. He still has no assurance, because nothing he knows rules out that he will be on the water again.",
+            "bn": "সা'দী দুই আয়াতকে জোড়েন আলাপের মতো করে। ১৭:৬৮ আয়াতে তিনি সাবধান করেছিলেন: ভেবো না যে ধ্বংস কেবল সাগরেই আসে। এখানে সেই কথারই জের টানেন: আর যদি তা ভেবেও থাকো, তবে কি আরেকবার সাগরে ফিরিয়ে নেওয়া থেকে তোমরা নিরাপদ? জবাবটা শ্রোতার নিজের যুক্তি ধরেই দেওয়া। ধরা যাক সে যেমন ভাবে, বিপদ সত্যিই শুধু পানিতে থাকে। তবু তার হাতে কোনো নিশ্চয়তা নেই। আবার যে তাকে পানিতে নামতে হবে না, এমন কথা তো সে জানে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Would Take Them Back",
+          "bn": "কীসের টানে আবার ফেরা"
+        },
+        "p": [
+          {
+            "en": "Fihi, into it: at-Tabari says the pronoun stands for the sea, and Qatada says the same, in the sea once more. But why would a person who nearly drowned go back? Tantawi answers in half a line: for one of the causes that bring you to return to it. The Bengali commentary Ahsanul Bayaan puts it as a question: having come safely out of the sea once, will you never need to travel by it again? 17:66 had already named a cause, seeking His bounty.",
+            "bn": "ফীহি, অর্থাৎ তার ভেতরে। তাবারী বলেন, সর্বনামটি সাগরের, আর কাতাদাও বলেন, সাগরে আরেকবার। কিন্তু ডুবতে ডুবতে বেঁচে আসা মানুষ আবার সেখানে যাবে কেন? তানতাবী আধা লাইনে জবাব দেন: যেসব কারণ তোমাদের সাগরে ফিরতে বাধ্য করে, তারই কোনো একটায়। তাফসীর আহসানুল বায়ান কথাটা প্রশ্ন করে বলে: একবার সাগর থেকে ভালোয় ভালোয় রক্ষা পাওয়ার পর আবার কি সাগরপথে সফরের দরকার তোমাদের হবে না? একটা কারণ ১৭:৬৬ আয়াতেই বলা ছিল, তাঁর অনুগ্রহ খোঁজা।"
+          },
+          {
+            "en": "The commentators gloss taratan ukhra as another time, or a second time, and at-Tabari notes the plurals of tara, tarat and tiyar. The two words stand together in only one other verse, 20:55, where Allah says of the earth that He will bring us out of it another time. Setting the verses side by side is our own comparison. There, another time is the raising of the dead. Here it is a second crossing that nobody has planned for. In both, the next time is in His hands, and the first time shows that He can do it.",
+            "bn": "তাফসীরকারেরা তারাতান উখরার অর্থ করেন আরেকবার, বা দ্বিতীয়বার। তাবারী তারা শব্দের বহুবচনও জানিয়ে দেন: তারাত আর তিয়ার। শব্দ দুটি পাশাপাশি এসেছে আর একটিমাত্র আয়াতে, ২০:৫৫। সেখানে আল্লাহ মাটির প্রসঙ্গে বলেন, তা থেকেই তিনি আমাদের আরেকবার বের করবেন। আয়াত দুটি পাশাপাশি রাখাটা আমাদের নিজেদের মিলিয়ে দেখা। সেখানে আরেকবার মানে মৃতদের জীবিত হয়ে ওঠা। এখানে মানে দ্বিতীয় এক সাগরযাত্রা, যার কথা কেউ ভেবে রাখেনি। দুই জায়গাতেই পরের বারটা তাঁর হাতে, আর প্রথমবারই দেখিয়ে দিয়েছে যে তিনি পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qasif, the Wind That Breaks",
+          "bn": "কাসিফ, যে বাতাস ভেঙে ফেলে"
+        },
+        "p": [
+          {
+            "en": "The wind has a name found nowhere else in the Qur'an: qasif. At-Tabari calls it the wind that breaks whatever it passes, smashing and crushing it, and takes the word from a saying of the Arabs, qasafa fulanun zahra fulan, so-and-so broke so-and-so's back. Al-Qurtubi defines it as a violent wind that breaks things with force, and lists its relatives: the wind broke the ship, qasafat ar-rihu s-safina; thunder is qasif when its sound is fierce; and qasif, with a long second vowel, is the broken litter of trees.",
+            "bn": "এ বাতাসের যে নাম, কুরআনের আর কোথাও তা নেই: কাসিফ। তাবারীর ভাষায়, এ বাতাস যার উপর দিয়ে যায় তাকেই ভেঙে চুরমার করে দেয়। শব্দটি তিনি মেলান আরবদের এক কথার সঙ্গে, কাসাফা ফুলানুন যাহরা ফুলান: অমুক অমুকের পিঠ ভেঙে দিয়েছে। কুরতুবীর সংজ্ঞায় এটি প্রচণ্ড বাতাস, যা সজোরে ভাঙে। এর জ্ঞাতি শব্দগুলোও তিনি গোনেন। বাতাস জাহাজ ভেঙে দিয়েছে বোঝাতে বলা হয় কাসাফাতির রীহুস সাফীনা। বজ্রের আওয়াজ ভয়ংকর হলে তাকেও কাসিফ বলে। আর কাসীফ, দ্বিতীয় স্বর টেনে, মানে গাছপালার ভাঙা টুকরো।"
+          },
+          {
+            "en": "What does it break? Abu 'Ubayda, in al-Baghawi, says everything; al-Qutaybi says trees. Ibn Kathir stays on deck: it snaps the masts and sinks the vessels. From Ibn 'Abbas (RA) three wordings are carried. At-Tabari has two: a storming wind, 'asif, which is the word of 10:22, and the wind that drowns. Ibn Kathir has the third, from him and others: the wind of the seas that breaks vessels and sinks them. The wordings sit easily together. One tells how hard it blows, another what it does to the ship, another what becomes of those on board.",
+            "bn": "কী ভাঙে সে? বাগাভীর উদ্ধৃতিতে আবু উবাইদা বলেন, সবকিছু; কুতাইবী বলেন, গাছপালা। ইবন কাসীর জাহাজের পাটাতনেই থাকেন: এ বাতাস মাস্তুল ভাঙে, নৌযান ডোবায়। ইবন আব্বাস (রাঃ) থেকে তিনটি কথা এসেছে। তাবারীতে আছে দুটি: ঝোড়ো বাতাস, আসিফ, যা ১০:২২ আয়াতের শব্দ; আর যে বাতাস ডুবিয়ে দেয়। তৃতীয়টি ইবন কাসীরে, তাঁর ও আরও কয়েকজনের সূত্রে: সাগরের সেই বাতাস, যা নৌযান ভেঙে ডুবিয়ে দেয়। কথাগুলো পাশাপাশি সহজেই বসে। একটায় বোঝা যায় বাতাসের জোর, একটায় জাহাজের দশা, আরেকটায় আরোহীদের পরিণতি।"
+          },
+          {
+            "en": "One view draws a sharper line. Al-Qurtubi relays it from al-Mawardi, under the words it is said: the qasif is the wind that destroys on land, and the 'asif the one that drowns at sea. He sets it down without comment. A reader will notice only that in this verse the qasif comes upon people who are at sea, and that drowning follows it.",
+            "bn": "একটি মত আরও স্পষ্ট ভাগ করে। কুরতুবী 'বলা হয়' বলে আল-মাওয়ারদী থেকে তা আনেন: যে বাতাস ডাঙায় ধ্বংস করে তা কাসিফ, আর যে বাতাস সাগরে ডোবায় তা আসিফ। এ নিয়ে তিনি নিজে কোনো মন্তব্য করেন না। পাঠকের চোখে শুধু এটুকু পড়বে যে এ আয়াতে কাসিফ আসে সাগরে থাকা মানুষের উপর, আর তার পরে আসে ডুবে যাওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He, We, or the Wind",
+          "bn": "তিনি, আমি, নাকি বাতাস"
+        },
+        "p": [
+          {
+            "en": "The verbs of this verse are recited in different ways. In the reading shown here they begin with ya: He returns you, He sends, He drowns you. Two of the reciters, Ibn Kathir (not the commentator) and Abu 'Amr, read them with nun, We, along with the two verbs of 17:68, five in all. Al-Qurtubi says the nun expresses majesty and suits the word 'alayna, against Us, at the end of the verse. Those who read He are following 17:67, where everyone called upon is lost except Him. Al-Baghawi points to the same two words.",
+            "bn": "এ আয়াতের ক্রিয়াগুলো একাধিকভাবে পড়া হয়েছে। এখানে যে পাঠ দেখানো আছে, তাতে শুরু ইয়া দিয়ে: তিনি ফেরান, তিনি পাঠান, তিনি ডোবান। দুজন কারী, ইবন কাসীর (ইনি তাফসীরকার নন) ও আবু আমর, পড়েছেন নূন দিয়ে, 'আমি' অর্থে। ১৭:৬৮ আয়াতের দুটি ক্রিয়াও তাঁরা এভাবেই পড়েন, সব মিলিয়ে পাঁচটি। কুরতুবী বলেন, নূন এখানে মহিমা বোঝায়, আর আয়াতের শেষের 'আলাইনা', আমার বিরুদ্ধে, কথাটির সঙ্গে তা মেলে। যাঁরা 'তিনি' পড়েন, তাঁরা মেলান ১৭:৬৭ আয়াতের সঙ্গে, যেখানে তিনি ছাড়া আর যাদের ডাকা হয় সবাই হারিয়ে যায়। বাগাভীও এই দুটি শব্দের দিকেই ইশারা করেন।"
+          },
+          {
+            "en": "A third reading changes who does the drowning. Abu Ja'far recited fa-tughriqakum, with ta, and the commentators explain that the verb then describes the wind: it drowns you. Al-Qurtubi names Ruways and others beside him, al-Baghawi names Ya'qub. Neither commentator ranks the readings. We may observe what stays fixed in all of them. Whether the drowning is said of Him or of the wind, the wind does not come by itself. It is sent.",
+            "bn": "তৃতীয় এক পাঠে বদলে যায়, ডোবানোর কাজটা কার। আবু জাফর পড়েছেন ফাতুগরিকাকুম, তা দিয়ে। তাফসীরকারেরা বুঝিয়ে দেন, ক্রিয়াটি তখন বাতাসের কথা বলে: বাতাস তোমাদের ডুবিয়ে দেয়। তাঁর সঙ্গে কুরতুবী নাম নেন রুওয়াইস ও আরও কয়েকজনের, বাগাভী নেন ইয়াকুবের। দুই তাফসীরকারের কেউই এক পাঠকে অন্যটির উপরে রাখেন না। সব পাঠে কী স্থির থাকে, সেটা আমরা খেয়াল করতে পারি। ডোবানোর কথা তাঁর সম্পর্কে বলা হোক বা বাতাস সম্পর্কে, বাতাস নিজে থেকে আসে না। তাকে পাঠানো হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Cause the Verse Gives",
+          "bn": "আয়াত যে কারণ জানায়"
+        },
+        "p": [
+          {
+            "en": "Bima kafartum gives the reason. At-Tabari and al-Qurtubi gloss it with the noun, for your disbelief. Ibn Kathir says for your disbelief and your turning away from Allah, and Tantawi for your disbelief and your denial of His favours. The word looks back two verses. 17:67 ended by calling man kafur, from the same root, and at-Tabari explained that there as one who denies the favours of his Lord. So the cause is not the sailing, and not the wish to earn. It is what was done with the rescue.",
+            "bn": "বিমা কাফারতুম কথাটা কারণ জানায়। তাবারী ও কুরতুবী একে বিশেষ্য দিয়ে বোঝান: তোমাদের কুফরির কারণে। ইবন কাসীর বলেন, তোমাদের কুফরি আর আল্লাহর দিক থেকে মুখ ফিরিয়ে নেওয়ার কারণে। তানতাবী বলেন, তোমাদের কুফরি আর তাঁর নেয়ামত অস্বীকারের কারণে। শব্দটি দুই আয়াত পেছনে ফিরে তাকায়। ১৭:৬৭ শেষ হয়েছিল মানুষকে কাফূর বলে, একই ধাতুর শব্দ। তাবারী সেখানে এর অর্থ করেছেন, যে তার রবের নেয়ামত অস্বীকার করে। কাজেই কারণটা সাগরে নামা নয়, রুজির খোঁজও নয়। কারণ হলো, উদ্ধার পেয়ে তারা কী করল।"
+          },
+          {
+            "en": "As-Sa'di and al-Muyassar add a sentence that guards the meaning: Allah has not wronged you by so much as an atom's weight. The verse, moreover, speaks of this as something He could do, inside a question. None of the commentaries read here names a ship that went down in this way, gives an occasion on which the verse came down, or attaches a hadith to it. A question leaves time. Whoever hears it today can still answer it by turning back to Him.",
+            "bn": "সা'দী ও মুয়াসসার এমন একটি কথা যোগ করেন, যা অর্থটাকে আগলে রাখে: আল্লাহ তোমাদের উপর এক অণু পরিমাণও জুলুম করেননি। তাছাড়া আয়াত কথাটা বলেছে প্রশ্নের ভেতরে, যা তিনি করতে পারেন সে হিসেবে। এখানে পড়া তাফসীরগুলোর কোনোটিই এভাবে ডুবে যাওয়া কোনো জাহাজের নাম বলে না, নাযিলের কোনো উপলক্ষ জানায় না, আয়াতের সঙ্গে কোনো হাদীসও জোড়ে না। প্রশ্ন মানেই হাতে সময় আছে। আজ যে এ কথা শুনছে, তাঁর দিকে ফিরে এসে জবাব দেওয়ার সুযোগ তার এখনো আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tabi', Who Comes Afterwards",
+          "bn": "তাবী', যে পরে পিছু নেয়"
+        },
+        "p": [
+          {
+            "en": "The last word is tabi', another form found only here in the Qur'an. At-Tabari explains it by the root, to follow: you would find no follower to come after Us for what We did to you. The Arabs, he says, call anyone who seeks a blood claim, a debt or the like a tabi', and he quotes a line of verse in which such a man holds fast to those who stand surety for a debt. Tantawi adds persistence to the picture. The tabi' demands a right from someone, and he does not stop demanding it.",
+            "bn": "শেষ শব্দ তাবী', কুরআনে এই রূপটিও আছে শুধু এখানে। তাবারী একে বোঝান ধাতু ধরে, পিছু নেওয়া: আমি তোমাদের সঙ্গে যা করেছি, তার জন্য আমার পিছু নেওয়ার কাউকে তোমরা পাবে না। তিনি বলেন, রক্তের দাবি, ঋণ বা এমন কিছু যে আদায় করতে চায়, আরবরা তাকেই বলে তাবী'। এক কবিতার চরণও তিনি আনেন, যেখানে এমন এক পাওনাদার ঋণের জামিনদারদের আঁকড়ে ধরে আছে। তানতাবী ছবিতে যোগ করেন নাছোড় ভাব। তাবী' কারও কাছে হক দাবি করে, আর সে দাবি ছাড়ে না।"
+          },
+          {
+            "en": "The early glosses lean different ways. Ibn 'Abbas (RA) says a helper. Mujahid says an avenger, and one report of his words joins the two, a helper who avenges; Ibn Kathir explains, one who would take your revenge after you. Qatada turns the phrase round: no one will pursue Us for any of that. Al-Baghawi gives both, a helper or an avenger, and reports another view: someone who would come after Us with an objection. As-Sa'di and al-Muyassar think of the claim itself rather than the claimant. Qatada says much the same about 91:15, and that verse has its own reflection.",
+            "bn": "প্রথম যুগের ব্যাখ্যাগুলো একেক দিকে ঝোঁকে। ইবন আব্বাস (রাঃ) বলেন, সাহায্যকারী। মুজাহিদ বলেন, প্রতিশোধ গ্রহণকারী। তাঁর কথার এক বর্ণনায় দুটি মিলে যায়: এমন সাহায্যকারী, যে প্রতিশোধ নেয়। ইবন কাসীর খুলে বলেন, তোমাদের পরে যে তোমাদের হয়ে বদলা নেবে। কাতাদা কথাটা ঘুরিয়ে বলেন: এর কোনো কিছুর জন্য কেউ আমার পিছু নেবে না। বাগাভী দুটি অর্থই দেন, সাহায্যকারী বা প্রতিশোধ গ্রহণকারী। আরেকটি মতও তিনি জানান: এমন কেউ, যে আপত্তি নিয়ে আমার পিছু নেবে। সা'দী ও মুয়াসসার দাবিদারের বদলে খোদ দাবিটার কথা ভাবেন। ৯১:১৫ আয়াতে কাতাদা প্রায় একই কথা বলেন, তার আলোচনা সেখানেই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Claims That Do Stand",
+          "bn": "যেসব দাবি সত্যিই টেকে"
+        },
+        "p": [
+          {
+            "en": "To show this sense of following, al-Qurtubi quotes fa-ttiba'un bi-l-ma'ruf from 2:178, which he explains as pressing a claim. Between people, then, following up a right is fair, and the Qur'an asks that it be done decently. A general narration, not attached to this verse, uses the same root; the link is ours. In al-Bukhari (2287), Abu Hurayra (RA) reports that the Prophet ﷺ said: \"Delay in paying, by one who has means, is injustice, so when one of you is referred to someone able to pay, let him follow that person.\" (our translation) In Arabic, referred is utbi'a, and let him follow is fal-yatba'.",
+            "bn": "পিছু নেওয়ার এই অর্থ দেখাতে কুরতুবী ২:১৭৮ আয়াত থেকে আনেন ফাত্তিবাউম বিল মা'রূফ, আর এর অর্থ করেন পাওনা দাবি করা। মানুষে মানুষে তাই হকের পেছনে লেগে থাকা ন্যায্য। কুরআন চায়, কাজটা যেন সুন্দরভাবে হয়। এ আয়াতের সঙ্গে যুক্ত নয়, এমন একটি সাধারণ হাদীসেও একই ধাতু আছে; দুটিকে মেলানো আমাদের। বুখারীতে (২২৮৭) আবু হুরাইরা (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: \"পাওনা শোধে সামর্থ্যবানের গড়িমসি জুলুম। তাই তোমাদের কাউকে শোধ করতে সক্ষম কারও কাছে পাঠানো হলে সে যেন তার পিছু নেয়।\" (আমাদের অনুবাদ) আরবিতে পাঠানো হলো উতবি'আ, আর সে যেন পিছু নেয় হলো ফালইয়াতবা'।"
+          },
+          {
+            "en": "Why does no such claim stand against Allah? The commentaries give two answers that belong together. As-Sa'di and al-Muyassar say you have no such claim, because He has not wronged you by an atom's weight. Tantawi says He is not asked about what He does, while you are the ones who will be asked, an echo of 21:23. Our own reflection is that the second half comes home first. No one will call Allah to account, but people may rightly call me: for a loan, a wage, a promise I keep putting off.",
+            "bn": "আল্লাহর বিরুদ্ধে এমন দাবি টেকে না কেন? তাফসীরগুলোতে দুটি জবাব আছে, আর দুটি একে অন্যের সঙ্গে মেলে। সা'দী ও মুয়াসসার বলেন, তোমাদের এমন কোনো দাবি নেই, কারণ তিনি তোমাদের উপর এক অণু পরিমাণও জুলুম করেননি। তানতাবী বলেন, তিনি যা করেন সে বিষয়ে তাঁকে জিজ্ঞেস করা হয় না, জিজ্ঞেস করা হবে তোমাদেরকেই। এ যেন ২১:২৩ আয়াতেরই প্রতিধ্বনি। আমাদের নিজেদের ভাবনা হলো, দ্বিতীয় অংশটাই আগে নিজের ঘরে এসে লাগে। আল্লাহর কাছে কেউ হিসাব চাইবে না, কিন্তু আমার কাছে মানুষ ন্যায্যভাবেই চাইতে পারে: একটা ধার, কারও মজুরি, কিংবা যে কথা রাখি রাখি করেও রাখছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Those the Sea Bereaved",
+          "bn": "প্রিয় কাউকে সাগর নিয়ে গেলে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse questions certain people who were rescued and turned away, and it licenses nothing against any living person or community. Nor does it explain the news. When a ferry sinks or a fishing boat is lost, no one can say it was a punishment. Allah has not told us so, and it is not ours to name it. The Prophet ﷺ counted the drowned among the martyrs, in al-Bukhari (2829); the wording is in the reflection on 3:169.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি প্রশ্ন করে এমন কিছু মানুষকে, যারা উদ্ধার পেয়ে মুখ ফিরিয়ে নিয়েছিল। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। খবরে শোনা কোনো দুর্ঘটনার ব্যাখ্যাও এটি নয়। লঞ্চ ডুবলে বা মাছ ধরার নৌকা হারিয়ে গেলে কেউ বলতে পারে না যে এটা শাস্তি ছিল। আল্লাহ আমাদের তা জানাননি, আর সে নাম দেওয়ার কাজও আমাদের নয়। ডুবে মারা যাওয়া মানুষকে নবী ﷺ শহীদদের মধ্যে গুনেছেন, বুখারীতে (২৮২৯); হাদীসের ভাষা আছে ৩:১৬৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "If the sea took someone you love, nothing in this verse passes judgement on them, and you need not search it for a reason. Pray for them by name. The rest of us can sit with the family, help with what that person used to earn, and keep our explanations to ourselves. The verse also gives no ground for fearing the water or giving up honest work on it. 17:66 ties the ship that carries you to His mercy, and a sound boat, a life jacket and a heeded storm warning are ways of being thankful for it.",
+            "bn": "সাগর যদি আপনার প্রিয় কাউকে নিয়ে গিয়ে থাকে, তবে এ আয়াতের কিছুই তাঁর উপর কোনো রায় দেয় না। এর ভেতরে কারণ খুঁজতে যাওয়ার দরকার নেই। নাম ধরে তাঁর জন্য দোয়া করুন। আমরা বাকিরা পরিবারটির পাশে গিয়ে বসতে পারি, হারানো মানুষটি যা রোজগার করতেন সে অভাব কিছুটা মেটাতে পারি, আর নিজেদের ব্যাখ্যা নিজেদের কাছেই রাখতে পারি। পানিকে ভয় পাওয়ার বা পানির হালাল কাজ ছেড়ে দেওয়ার কারণও এ আয়াতে নেই। যে জাহাজ আপনাকে বয়ে নেয়, ১৭:৬৬ তাকে জোড়ে তাঁর রহমতের সঙ্গে। মজবুত নৌকা, লাইফ জ্যাকেট, ঝড়ের সংকেত মেনে চলা, এসবও সেই রহমতের শোকর।"
+          },
+          {
+            "en": "What the verse leaves with us is the stretch between two voyages. When the Prophet ﷺ came home from a journey, he named his return as repentance, worship and praise; the words are in the reflection on 17:25. Try that after your next safe arrival, before the bags are unpacked. Then recall the last time you were truly afraid, in a hospital corridor or on a bad road, and what you told Allah you would do. If it is still undone, today is dry land. Begin it now, while no wind is pressing you.",
+            "bn": "আয়াতটি আমাদের হাতে রেখে যায় দুই যাত্রার মাঝের সময়টুকু। নবী ﷺ সফর থেকে ফিরলে সেই ফেরাকে বলতেন তওবা, ইবাদত আর প্রশংসার ফেরা; কথাগুলো আছে ১৭:২৫ আয়াতের আলোচনায়। পরের বার নিরাপদে পৌঁছে ব্যাগ খোলার আগেই আপনিও তা করে দেখুন। তারপর মনে করুন, শেষ কবে সত্যিকারের ভয় পেয়েছিলেন, হাসপাতালের বারান্দায় বা কোনো খারাপ রাস্তায়, আর তখন আল্লাহকে কী করার কথা বলেছিলেন। সেটা যদি এখনো করা না হয়ে থাকে, তবে আজ আপনি ডাঙায়। কোনো বাতাস তাড়া দেওয়ার আগেই কাজটা শুরু করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "17:70": {
     "sections": [
       {

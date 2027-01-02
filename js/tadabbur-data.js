@@ -79999,6 +79999,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "There is not a thing but its treasuries are with Allah, sent down in a measure He knows: ask Him first, work and share, and never read a small portion as a disgrace.",
     "lessonBn": "এমন কোনো জিনিস নেই যার ভান্ডার আল্লাহর কাছে নেই, আর তা নামে তাঁর জানা পরিমাণে। তাই আগে তাঁর কাছে চান, খাটুন, ভাগ করে নিন, আর ছোট ভাগকে কখনো অপমান ভাববেন না।"
+  },
+  "17:69": {
+    "reflectionEn": "A storm passes, the shore comes, and life goes on. Then one day there is a reason to sail again: work, family, a debt to pay. The verse asks people who called on Allah in one storm, and forgot Him on land, whether they feel safe about the next. They had been rescued the first time, and a rescue already given is no promise about tomorrow. If that day came, no one could take up their case against Him, for He wrongs no one. None of this passes judgement on anyone the sea has taken. It asks me something while I am still on shore: what did I promise Allah when I was afraid, and have I kept it?",
+    "reflectionBn": "ঝড় থামে, তীর আসে, জীবন আবার আগের মতো চলতে থাকে। তারপর একদিন আবার পানিতে নামার দরকার পড়ে: কাজের টানে, পরিবারের জন্য, কিংবা কোনো দেনা শোধ করতে। এক ঝড়ে যারা আল্লাহকে ডেকেছিল আর ডাঙায় উঠে তাঁকে ভুলে গেছে, আয়াতটি তাদের জিজ্ঞেস করে, পরের যাত্রা নিয়ে কি তোমরা নিশ্চিন্ত? প্রথমবার তাদের বাঁচানো হয়েছিল। কিন্তু একবার উদ্ধার পাওয়া মানে আগামীকালের নিশ্চয়তা নয়। সেদিন এলে তাঁর বিরুদ্ধে তাদের হয়ে দাঁড়ানোর কেউ থাকবে না, কারণ তিনি কারও উপর জুলুম করেন না। সাগর যাঁদের নিয়ে গেছে, তাঁদের কারও উপর এ কোনো রায় নয়। প্রশ্নটা আমার কাছে, আমি তীরে থাকতে থাকতেই: ভয়ের সময় আল্লাহকে কী কথা দিয়েছিলাম, আর তা কি রেখেছি?",
+    "pointsEn": [
+      "What did I promise Allah in my last frightening hour, and what has become of that promise?",
+      "Where am I treating one narrow escape as proof that the next will go the same way?",
+      "Which journey or risk do I now begin without a word of prayer, because it has always gone well?",
+      "When news comes of people lost at sea, is my first response a prayer and some help, or an explanation?",
+      "Whose fair claim on me, a debt or a wage, have I been putting off?"
+    ],
+    "pointsBn": [
+      "শেষবার ভীষণ ভয়ের মুহূর্তে আল্লাহকে কী কথা দিয়েছিলাম, আর সে কথার এখন কী অবস্থা?",
+      "একবার অল্পের জন্য বেঁচে যাওয়াকে আমি কোথায় পরের বারেরও নিশ্চয়তা ধরে বসে আছি?",
+      "সব সময় ভালোয় ভালোয় কেটেছে বলে কোন সফর বা ঝুঁকির কাজ এখন আমি দোয়া ছাড়াই শুরু করি?",
+      "সাগরে মানুষ হারানোর খবর এলে আমার মুখে আগে কী আসে: দোয়া আর সাহায্যের কথা, নাকি কারণের ব্যাখ্যা?",
+      "কার ন্যায্য পাওনা, কোনো ঋণ বা মজুরি, আমি আজ দিচ্ছি কাল দিচ্ছি করে ঝুলিয়ে রেখেছি?"
+    ],
+    "lessonEn": "One rescue does not guarantee the next: keep on dry land the promise you made to Allah in the storm, and set out again with His name and His thanks.",
+    "lessonBn": "একবার বেঁচে ফেরা পরের বারের নিশ্চয়তা নয়। ঝড়ের মধ্যে আল্লাহকে যে কথা দিয়েছেন, ডাঙায় উঠে তা রাখুন, আর আবার রওনা হোন তাঁর নাম নিয়ে, তাঁর শোকর করে।"
   }
 };
 
