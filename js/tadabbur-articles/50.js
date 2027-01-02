@@ -3423,6 +3423,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "50:32": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Promise, Now in View",
+          "bn": "ওয়াদা এখন চোখের সামনে"
+        },
+        "p": [
+          {
+            "en": "Hadha ma tu'aduna li-kulli awwabin hafiz: this is what you are promised, for everyone who keeps returning and keeps watch. In Arabic it is six words. In 50:31 Paradise was brought near to the mindful; here they are spoken to about it. At-Tabari completes the sentence: this is what you are promised, you who are mindful, that you enter it and live in it. Al-Baghawi adds the eyes: this that you see is what you were promised on the tongues of the prophets, peace be upon them.",
+            "bn": "হাযা মা তূআদূনা লিকুল্লি আওয়াবিন হাফীয: এ-ই সেই জিনিস, যার ওয়াদা তোমাদের দেওয়া হয়, এমন প্রত্যেকের জন্য যে বারবার ফিরে আসে আর আগলে রাখে। আরবিতে ছয়টি শব্দ। ৫০:৩১ আয়াতে জান্নাতকে মুত্তাকীদের কাছে আনা হয়েছে, এখানে সে জান্নাত নিয়েই তাদের সঙ্গে কথা। তাবারী বাক্যটা পূর্ণ করে দেন: হে মুত্তাকীরা, এ-ই সেই জিনিস যার ওয়াদা তোমাদের দেওয়া হয়, তোমরা এতে ঢুকবে আর এতেই থাকবে। বাগাভী যোগ করেন চোখে দেখার কথা: তোমরা এই যা দেখছ, নবীদের (আঃ) মুখে এরই ওয়াদা তোমরা পেয়েছিলে।"
+          },
+          {
+            "en": "What does this point to? As-Sa'di says the garden and everything in it that souls desire and eyes delight in. Al-Qurtubi says the recompense, promised to you in the world on the tongues of the messengers. As-Sa'di also hears the tone: it is said to them by way of congratulation. He, al-Qurtubi, al-Baghawi and al-Muyassar all write that it is said to them, and none of the four names the speaker.",
+            "bn": "'এ' বলতে কী বোঝানো হচ্ছে? সা'দী বলেন, এই জান্নাত, আর তার ভেতরের সবকিছু, মন যা চায় আর চোখ যাতে জুড়ায়। কুরতুবী বলেন, এই প্রতিদান, দুনিয়ায় রাসূলদের মুখে যার ওয়াদা তোমরা পেয়েছিলে। কথার সুরটাও সা'দী ধরিয়ে দেন: তাদের এ কথা বলা হবে মোবারকবাদ হিসেবে। তিনি, কুরতুবী, বাগাভী আর মুয়াসসার, চারজনই লেখেন 'তাদের বলা হবে'। কে বলবেন, সে নাম কেউ নেন না।"
+          },
+          {
+            "en": "The word promised is recited in two ways. Al-Baghawi says that Ibn Kathir read it with ya, they are promised, and the others with ta, you are promised. This is Ibn Kathir the reciter, not the commentator of the same name quoted below. Al-Qurtubi explains each: with ta the words are spoken to the people themselves, and with ya they report about them, since the mindful have just been mentioned. The reflection on 38:53 follows the same pair of readings there.",
+            "bn": "'ওয়াদা দেওয়া হয়' কথাটি দুভাবে পড়া হয়। বাগাভী জানান, ইবন কাসীর পড়েছেন ইয়া দিয়ে, মানে 'তাদের ওয়াদা দেওয়া হয়'। বাকিরা পড়েছেন তা দিয়ে, মানে 'তোমাদের ওয়াদা দেওয়া হয়'। ইনি কারী ইবন কাসীর, নিচে একই নামের যে তাফসীরকারের কথা আসবে তিনি নন। কুরতুবী দুটোই বুঝিয়ে দেন। তা দিয়ে পড়লে কথাটা সরাসরি তাদেরই বলা হচ্ছে। ইয়া দিয়ে পড়লে তাদের সম্পর্কে খবর দেওয়া হচ্ছে, কারণ একটু আগেই মুত্তাকীদের কথা এসেছে। ৩৮:৫৩ আয়াতেও এই দুই পাঠ আছে, সে কথা ওই আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Falling, Then Coming Back",
+          "bn": "পড়ে গিয়ে আবার ফেরা"
+        },
+        "p": [
+          {
+            "en": "The first description is awwab. At-Tabari explains it as everyone who returns from disobeying Allah to obeying Him, repenting of his sins. Ibn Kathir uses three words in a row: one who returns, repents and gives the sin up. His abridged English edition adds the intention not to repeat it. Ibn Zayd, in at-Tabari, says the awwab is the tawwab, much given to repentance, who comes back to obeying Allah; al-Baghawi has the one word tawwab from ad-Dahhak. The traveller's homecoming inside this word is told in the reflection on 17:25.",
+            "bn": "প্রথম পরিচয় আওয়াব। তাবারীর ব্যাখ্যায় সে এমন প্রত্যেক মানুষ, যে আল্লাহর নাফরমানি ছেড়ে তাঁর আনুগত্যে ফেরে, নিজের গুনাহ থেকে তওবা করে। ইবন কাসীর পরপর তিনটি শব্দ বসান: যে ফিরে আসে, তওবা করে, আর গুনাহটা ছেড়ে দেয়। তাঁর সংক্ষেপিত ইংরেজি সংস্করণে আরও আছে গুনাহটা আবার না করার নিয়ত। তাবারীর বর্ণনায় ইবন যায়দ বলেন, আওয়াব মানে তাওয়াব, অনেক তওবা করে এমন মানুষ, যে আল্লাহর আনুগত্যে ফিরে আসে। বাগাভী দাহহাক থেকেও এই একটি শব্দ আনেন: তাওয়াব। শব্দটির ভেতরে মুসাফিরের ঘরে ফেরার যে ছবি, তা আছে ১৭:২৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Does a person who falls again still belong here? Two early answers say so. Al-Baghawi quotes Sa'id ibn al-Musayyib: the one who sins, then repents, then sins, then repents. Al-Qurtubi gives the same sense from ad-Dahhak and others: one who returns to Allah from his sins, then goes back and sins, then returns. They do not praise the falling, and Ibn Kathir's description still includes giving the sin up. The hadith in al-Bukhari of a servant forgiven again and again is quoted at 5:71.",
+            "bn": "যে আবারও পড়ে যায়, সে কি তবু এই দলে থাকে? প্রথম যুগের দুটি জবাব বলে, থাকে। বাগাভী সাঈদ ইবনুল মুসাইয়িবের কথা আনেন: যে গুনাহ করে, তারপর তওবা করে, আবার গুনাহ করে, আবার তওবা করে। কুরতুবী একই অর্থের কথা আনেন দাহহাক ও অন্যদের থেকে: যে গুনাহ ছেড়ে আল্লাহর দিকে ফেরে, তারপর আবার গুনাহ করে বসে, তারপর আবার ফেরে। পড়ে যাওয়ার প্রশংসা এখানে নেই, আর ইবন কাসীরের বর্ণনায় গুনাহ ছেড়ে দেওয়ার কথা তো আছেই। যে বান্দাকে বারবার মাফ করা হয়, বুখারীর সেই হাদীস উদ্ধৃত আছে ৫:৭১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "As-Sa'di widens the word beyond sin. His awwab returns to Allah at all times: by remembering and loving Him, by seeking His help and calling on Him, by fearing Him and hoping in Him. On this reading nobody has to wait for a fault before coming back. To add two examples of our own, a word of thanks on an ordinary afternoon is a return, and so is a request whispered before a difficult meeting.",
+            "bn": "সা'দী শব্দটিকে গুনাহের গণ্ডি ছাড়িয়ে নিয়ে যান। তাঁর আওয়াব আল্লাহর দিকে ফেরে সব সময়: তাঁর জিকির ও ভালোবাসায়, তাঁর কাছে সাহায্য চেয়ে ও দোয়া করে, তাঁকে ভয় করে ও তাঁর উপর আশা রেখে। এভাবে পড়লে ফিরে আসার জন্য কোনো ভুলের অপেক্ষায় থাকতে হয় না। আমাদের তরফ থেকে দুটি উদাহরণ দিই। সাধারণ এক বিকেলে একটি শুকরিয়ার কথাও ফিরে আসা, কঠিন কোনো বৈঠকের আগে চুপিচুপি কিছু চাওয়াও তা-ই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glorifying, Praying, Relying",
+          "bn": "তাসবীহ, নামায, তাওয়াক্কুল"
+        },
+        "p": [
+          {
+            "en": "Others heard praise in the word. At-Tabari relates from Ibn 'Abbas (RA), through Sa'id ibn Jubayr, that the promise is for everyone who glorifies Allah, and one report from Mujahid says the same. Al-Qurtubi and al-Baghawi give this view to Ibn 'Abbas and 'Ata', and tie it to 34:10, where the mountains are told to echo with Dawud (AS) in a verb of the same family. At-Tabari says plainly that the interpreters differed, some saying the one who glorifies and some the one who repents.",
+            "bn": "কেউ কেউ শব্দটিতে তাসবীহ শুনেছেন। তাবারী সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, ওয়াদাটা এমন প্রত্যেকের জন্য যে আল্লাহর তাসবীহ পড়ে। মুজাহিদ থেকেও একটি বর্ণনায় এ কথাই আছে। কুরতুবী ও বাগাভী মতটি দেন ইবন আব্বাস ও আতার নামে। তাঁরা একে জোড়েন ৩৪:১০ আয়াতের সঙ্গে, যেখানে পাহাড়কে বলা হয় দাঊদ (আঃ)-এর সঙ্গে সুর মেলাতে, আর ক্রিয়াটি এই শব্দেরই পরিবারের। তাবারী সোজাসুজি জানান, ব্যাখ্যাকারদের মত এখানে এক নয়। কেউ বলেন যে তাসবীহ পড়ে, কেউ বলেন যে তওবা করে।"
+          },
+          {
+            "en": "The list goes on. Qatada, in al-Baghawi, says whoever prays. Al-Hakam ibn 'Utayba, in at-Tabari and al-Qurtubi, says whoever remembers Allah when he is alone. Al-Qurtubi adds two more: Abu Bakr al-Warraq says whoever relies on Allah in good times and in hard ones, and al-Qasim says whoever is occupied with nothing but Allah. Al-Qurtubi sets these side by side without choosing.",
+            "bn": "তালিকা আরও লম্বা। বাগাভীর বর্ণনায় কাতাদা বলেন, যে নামায পড়ে। তাবারী ও কুরতুবীর বর্ণনায় হাকাম ইবন উতাইবা বলেন, যে নির্জনে আল্লাহকে স্মরণ করে। কুরতুবী আরও দুজনের কথা যোগ করেন। আবু বকর আল-ওয়াররাক বলেন, যে সুখে-দুঃখে আল্লাহর উপর ভরসা রাখে। কাসিম বলেন, আল্লাহ ছাড়া আর কিছুতে যে মগ্ন হয় না। কুরতুবী এগুলো পাশাপাশি রেখে দেন, কোনোটিকে বেছে নেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Old Faults in a Quiet Hour",
+          "bn": "নিরিবিলিতে পুরোনো ভুল"
+        },
+        "p": [
+          {
+            "en": "One reading has more names behind it than most. Ash-Sha'bi says the awwab is the person who remembers his sins when alone and asks forgiveness for them. Al-Qurtubi and al-Baghawi give the same saying to Mujahid, and al-Qurtubi adds that it is the view of Ibn Mas'ud (RA); Ma'arif al-Qur'an names the same three. In at-Tabari, Mujahid's own words are that he recalls his sins and seeks forgiveness for them, without mention of being alone. So Mujahid is quoted there for two readings, this one and the one about glorifying.",
+            "bn": "একটি মতের পেছনে নাম তুলনায় বেশি। শা'বী বলেন, আওয়াব সেই মানুষ যে একা হলে নিজের গুনাহগুলো মনে করে আর সেগুলোর জন্য মাফ চায়। কুরতুবী ও বাগাভী একই কথা মুজাহিদের নামেও আনেন। কুরতুবী যোগ করেন, এটি ইবন মাসউদ (রাঃ)-এরও মত। মাআরিফুল কুরআনও এই তিনজনের নাম নেয়। তাবারীর বর্ণনায় মুজাহিদের কথাটা এমন: সে নিজের গুনাহ মনে করে আর তার জন্য মাফ চায়। একা থাকার উল্লেখ সেখানে নেই। তাই তাবারীর কিতাবে মুজাহিদের নামে দুটি মতই পাওয়া যায়, একটি এটি, অন্যটি তাসবীহ পড়ার।"
+          },
+          {
+            "en": "Why alone? None of these texts gives a reason, so what follows is only a reflection. In company, owning up to a fault can turn into a story told for effect. In an empty room there is nobody to impress. The next verse, 50:33, praises fear of the Most Merciful unseen, and its own reflection takes that up. Notice also where each of these sayings ends. The memory is not left to lie there as gloom; it moves on to asking.",
+            "bn": "একা কেন? এসব বর্ণনায় কারণ বলা নেই, তাই এরপরের কথাটুকু নিছক ভাবনা। মানুষের সামনে নিজের দোষ স্বীকার করাটাও কখনো কখনো বাহবা পাওয়ার গল্প হয়ে যায়। ফাঁকা ঘরে মুগ্ধ করার মতো কেউ নেই। পরের আয়াত, ৫০:৩৩, না দেখে দয়াময়কে ভয় করার প্রশংসা করে। সে কথা আছে ওই আয়াতের আলোচনায়। আরেকটা জিনিস চোখে পড়ে, এই কথাগুলোর প্রতিটি কোথায় গিয়ে থামে। গুনাহের স্মৃতি মন ভার করে পড়ে থাকে না, তা এগিয়ে যায় মাফ চাওয়ার দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word Before Getting Up",
+          "bn": "ওঠার আগে একটি কথা"
+        },
+        "p": [
+          {
+            "en": "'Ubayd ibn 'Umayr places the word in company instead. In Ibn Kathir and al-Qurtubi he says the awwab is the person who does not sit in a gathering without asking Allah's forgiveness before it ends. In a second report al-Qurtubi has him say: we used to be told that the awwab hafiz is whoever, on rising from his place, glorifies and praises Allah and asks forgiveness for whatever he fell into while sitting there. This is an early teacher's saying, not a hadith.",
+            "bn": "উবাইদ ইবন উমাইর শব্দটিকে নিয়ে আসেন মানুষের মজলিসে। ইবন কাসীর ও কুরতুবীর বর্ণনায় তিনি বলেন, আওয়াব সে, যে কোনো মজলিসে বসলে আল্লাহর কাছে মাফ না চেয়ে তা শেষ করে না। কুরতুবীর আরেক বর্ণনায় তাঁর কথা: আমাদের বলা হতো, আওয়াব হাফীয সেই মানুষ, যে বসার জায়গা থেকে ওঠার সময় আল্লাহর তাসবীহ ও প্রশংসা করে, আর সেখানে বসে যা কিছু ভুল করেছে তার জন্য মাফ চায়। এটি প্রথম যুগের এক শিক্ষকের কথা, হাদীস নয়।"
+          },
+          {
+            "en": "Al-Qurtubi then recalls the hadith about the words said on rising from a gathering and adds that the Prophet ﷺ used to say them; its texts are in the reflections on 52:48 and 37:182. A different report, with a shorter form of the prayer, is general and not tied to this verse. An-Nasa'i (1344) records it from 'A'isha (RA) and gives no grading of his own. In it the same short sentence serves a good conversation and a careless one alike. It follows whole, in the published English.",
+            "bn": "এরপর কুরতুবী মজলিস থেকে ওঠার সময়ের দোয়ার হাদীসটি আনেন, আর বলেন নবী ﷺ নিজেও তা পড়তেন। সেই হাদীসের পাঠ আছে ৫২:৪৮ ও ৩৭:১৮২ আয়াতের আলোচনায়। দোয়াটির আরও ছোট এক পাঠ নিয়ে আলাদা একটি বর্ণনা আছে, যা সাধারণ, এ আয়াতের সঙ্গে জোড়া নয়। নাসাঈ (১৩৪৪) তা এনেছেন আয়েশা (রাঃ) থেকে, আর নিজে এর কোনো মান বলেননি। তাতে একই ছোট বাক্য ভালো আলাপেরও কাজে লাগে, বেখেয়াল আলাপেরও। পরের অনুচ্ছেদে পুরো হাদীসটি দেওয়া হলো।"
+          },
+          {
+            "en": "\"It was narrated from Aishah that: When the Messenger of Allah (ﷺ) sat in a gathering or prayed, he said some words, and 'Aishah asked him about those words. He said: 'If he has spoken some good words (and he says this statement of remembrance), it will be a seal for them to preserve them until the Day of Resurrection, and if he has said something other than that, it (these words) will be an expiation for him: 'Subhanak Allahumma wa bihamdika, astaghfiruka wa atubu ilayk (Glory and praise be to You, O Allah, I seek Your forgiveness and I repent to You.)''\"",
+            "bn": "\"আয়েশা (রাঃ) থেকে বর্ণিত: রাসূলুল্লাহ ﷺ যখন কোনো মজলিসে বসতেন বা নামায পড়তেন, তখন কিছু কথা বলতেন। আয়েশা তাঁকে সেই কথাগুলো সম্পর্কে জিজ্ঞেস করলেন। তিনি বললেন: কেউ ভালো কথা বলে থাকলে এগুলো কিয়ামতের দিন পর্যন্ত সেই কথাগুলোর উপর মোহর হয়ে থাকবে, আর অন্য কিছু বলে থাকলে এগুলো হবে তার কাফফারা: সুবহানাকাল্লাহুম্মা ওয়া বিহামদিকা, আসতাগফিরুকা ওয়া আতূবু ইলাইক।\" (আমাদের অনুবাদ) কথাগুলোর অর্থ: হে আল্লাহ, আপনার প্রশংসাসহ আপনার পবিত্রতা ঘোষণা করছি, আপনার কাছে ক্ষমা চাইছি আর আপনার দিকেই তওবা করে ফিরছি।"
+          },
+          {
+            "en": "Al-Qurtubi also keeps a scruple about the last phrase. Some scholars said: I like to say, I ask Your forgiveness and I ask You for repentance; I do not like to say, and I turn to You in repentance, unless it is truly so. He answers that this is a personal preference, and that following the hadith is better. His answer leaves the words as they were taught, and the heart can be asked to catch up with them.",
+            "bn": "শেষ কথাটুকু নিয়ে একটা দ্বিধার কথাও কুরতুবী লিখে রেখেছেন। কোনো কোনো আলেম বলেছেন: আমি বলতে পছন্দ করি, আপনার কাছে ক্ষমা চাই আর আপনার কাছে তওবা চাই। 'আপনার দিকে তওবা করে ফিরছি', এ কথা সত্যি সত্যি না হলে বলতে আমার ভালো লাগে না। কুরতুবীর জবাব: এটা ব্যক্তিগত পছন্দ, হাদীসের অনুসরণই উত্তম। এ জবাব শেখানো কথাগুলোকে যেমন আছে তেমনই রাখে। মনকে তখন বলা যায়, তুমিও এবার কথার সঙ্গে এসে মেলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Things Given Over to Keep",
+          "bn": "যা আগলে রাখতে দেওয়া হয়েছে"
+        },
+        "p": [
+          {
+            "en": "The second description is hafiz, a keeper or guard. What is kept? At-Tabari relates that at-Tamimi asked Ibn 'Abbas (RA) about the awwab hafiz, and he said: he kept his sins until he turned back from them. Al-Baghawi's version adds that he asks forgiveness for them, and Ma'arif al-Qur'an explains that he remembers them so as to return to Allah. Keeping here means not letting the sin slide out of mind while it is still unsettled. Al-Qurtubi and al-Baghawi also relate from him: a person who keeps Allah's command.",
+            "bn": "দ্বিতীয় পরিচয় হাফীয, যে আগলে রাখে বা পাহারা দেয়। কী আগলে রাখে? তাবারী বর্ণনা করেন, তামীমী ইবন আব্বাস (রাঃ)-কে আওয়াব হাফীয সম্পর্কে জিজ্ঞেস করেছিলেন। তিনি বললেন: সে নিজের গুনাহগুলো মনে ধরে রেখেছে, যতক্ষণ না সেগুলো থেকে ফিরে এসেছে। বাগাভীর বর্ণনায় আরও আছে, সে সেগুলোর জন্য মাফ চায়। মাআরিফুল কুরআন বুঝিয়ে দেয়, সে গুনাহ মনে রাখে আল্লাহর দিকে ফেরার জন্যই। আগলে রাখা মানে এখানে হিসাব না মেটা পর্যন্ত গুনাহটাকে মন থেকে পিছলে যেতে না দেওয়া। কুরতুবী ও বাগাভী তাঁর থেকে আরেকটি কথাও আনেন: যে আল্লাহর হুকুম রক্ষা করে।"
+          },
+          {
+            "en": "Others name something handed over. Qatada says he keeps what Allah entrusted to him of His right and His favour. Mujahid, in al-Qurtubi, takes them in turn: he keeps Allah's right by acknowledging it, and His favours by giving thanks. Ad-Dahhak, also in al-Qurtubi, says he keeps Allah's counsel by accepting it. Ibn Kathir says he keeps the covenant and neither breaks nor betrays it.",
+            "bn": "অন্যরা এমন জিনিসের নাম নেন যা হাতে সঁপে দেওয়া হয়েছে। কাতাদা বলেন, আল্লাহ তাঁর হক ও নেয়ামতের যা কিছু তার কাছে আমানত রেখেছেন, সে তা রক্ষা করে। কুরতুবীর বর্ণনায় মুজাহিদ দুটোকে আলাদা করেন: সে আল্লাহর হক রক্ষা করে তা স্বীকার করে, আর তাঁর নেয়ামত রক্ষা করে শুকরিয়া আদায় করে। সেখানেই দাহহাক বলেন, সে আল্লাহর উপদেশ রক্ষা করে তা মেনে নিয়ে। ইবন কাসীর বলেন, সে অঙ্গীকার রক্ষা করে, ভাঙেও না, তাতে খেয়ানতও করে না।"
+          },
+          {
+            "en": "A third group speaks of the person's own watchfulness. In al-Baghawi, ad-Dahhak says he keeps guard over himself and attends to himself, ash-Sha'bi says the watchful, and Sahl ibn 'Abdullah says whoever holds to acts of obedience and to commands. As-Sa'di describes how the keeping is done: with sincerity, in the most complete way, and with care for the limits Allah has set.",
+            "bn": "তৃতীয় একদল বলেন মানুষের নিজের সজাগ থাকার কথা। বাগাভীর বর্ণনায় দাহহাক বলেন, সে নিজের উপর পাহারা রাখে, নিজের খোঁজ নেয়। শা'বী বলেন, যে সতর্ক নজর রাখে। সাহল ইবন আবদুল্লাহ বলেন, যে ইবাদত ও হুকুমগুলো নিয়মিত ধরে রাখে। আগলে রাখার কাজটা কীভাবে হয়, সা'দী তা বলেন: ইখলাসের সঙ্গে, সবচেয়ে পূর্ণাঙ্গভাবে, আর আল্লাহর বেঁধে দেওয়া সীমাগুলোর খেয়াল রেখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wide Word, Left Wide",
+          "bn": "যেমন ব্যাপক, তেমনই থাক"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does weigh the answers on hafiz. Allah, he says, described this returning penitent as a keeper and did not limit it to keeping one kind of obedience and not another. So the word must be left general, as Allah left it. Such a person keeps everything that brings him near his Lord, the obligations and other acts of obedience, and he keeps his past sins in view so as to repent of them and seek forgiveness. Al-Muyassar follows the first part of this closely.",
+            "bn": "হাফীয নিয়ে মতগুলো তাবারী যাচাই করেন। তাঁর কথা: আল্লাহ এই ফিরে আসা তওবাকারীকে হাফীয বলেছেন, কিন্তু এক ধরনের ইবাদত রক্ষা করা বুঝিয়ে অন্যটা বাদ দেননি। তাই আল্লাহ শব্দটিকে যেমন ব্যাপক রেখেছেন, তেমনই রাখতে হবে। এমন মানুষ রক্ষা করে সবকিছু, যা তাকে রবের কাছে নিয়ে যায়: ফরয আর অন্য সব ইবাদত। পেছনের গুনাহগুলোও সে নজরে রাখে, তওবা করার আর মাফ চাওয়ার জন্য। মুয়াসসার এর প্রথম অংশটুকু প্রায় একইভাবে বলে।"
+          },
+          {
+            "en": "The surah has used hafiz once already. In 50:3 the deniers call a return from dust far-fetched, and in 50:4 Allah answers that He knows what the earth takes of them and that with Him is kitabun hafiz, a book that keeps, or, as others explain it, one that is kept; the reflection on 50:4 has both. Here a human being does the keeping. No commentary read for this verse makes that link, so take it as this article's observation. The two descriptions also seem to need each other, since a keeper will fail some day and want the way back.",
+            "bn": "হাফীয শব্দটি এ সূরায় আগেও একবার এসেছে। ৫০:৩ আয়াতে অস্বীকারকারীরা বলে, মাটি হয়ে যাওয়ার পর ফিরে আসা সুদূরের কথা। জবাবে ৫০:৪ আয়াতে আল্লাহ বলেন, জমিন তাদের কতটুকু ক্ষয় করে তা তিনি জানেন, আর তাঁর কাছে আছে কিতাবুন হাফীয: এমন এক কিতাব যা সংরক্ষণ করে, কিংবা অন্যদের ব্যাখ্যায়, যা নিজেই সংরক্ষিত। দুটি অর্থই আছে ৫০:৪ আয়াতের আলোচনায়। এখানে আগলে রাখার কাজটা করে একজন মানুষ। এ আয়াতের জন্য পড়া কোনো তাফসীর এই মিলের কথা বলেনি, তাই একে এই প্রবন্ধের নিজের পর্যবেক্ষণ বলেই ধরুন। পরিচয় দুটিরও যেন একে অন্যকে দরকার। যে আগলে রাখে, সে-ও একদিন ভুল করবে, তখন তার ফেরার পথ লাগবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Everyone, and No One Named",
+          "bn": "প্রত্যেকে, কিন্তু নাম নেই"
+        },
+        "p": [
+          {
+            "en": "One report is only noted here. Al-Qurtubi closes with words raised to the Prophet ﷺ, which he takes from al-Mawardi, through Makhul from Abu Hurayra (RA), linking these two titles to a prayer early in the day. Ma'arif al-Qur'an repeats it from him. Neither gives a grading, so nothing is built on it. On prayer at that hour, the reflection on 15:97 quotes a hadith from Abu Dawud, and that on 38:18 quotes Muslim's on the prayer of the awwabin.",
+            "bn": "একটি বর্ণনার শুধু উল্লেখ থাকল। কুরতুবী শেষে নবী ﷺ-এর নামে বর্ণিত একটি কথা আনেন। তিনি তা নিয়েছেন মাওয়ারদী থেকে, মাকহূলের সূত্রে, আবু হুরায়রা (রাঃ) থেকে। তাতে এই দুই পরিচয়কে জোড়া হয়েছে দিনের শুরুর একটি নামাযের সঙ্গে। মাআরিফুল কুরআন কুরতুবী থেকেই তা আবার উল্লেখ করে। কেউই এর মান বলেননি, তাই এর উপর এখানে কিছু দাঁড় করানো হচ্ছে না। ওই সময়ের নামায নিয়ে অন্য হাদীস আছে। আবু দাউদের একটি উদ্ধৃত হয়েছে ১৫:৯৭ আয়াতের আলোচনায়, আর আওয়াবীনের নামায নিয়ে মুসলিমের হাদীস ৩৮:১৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The promise is li-kulli, for everyone. The verse gives two qualities and no name, lineage or rank, and who truly has them is known to Allah. It therefore licenses nobody to declare a living person inside this promise or outside it. It should also slow us down before we hold someone's old sins against them. By Ibn al-Musayyib's description, the person who fell, came back, fell and came back again may be exactly whom these words describe.",
+            "bn": "ওয়াদাটা 'লিকুল্লি', এমন প্রত্যেকের জন্য। আয়াত দেয় দুটি গুণ। কোনো নাম, বংশ বা পদমর্যাদা দেয় না। কার মধ্যে সত্যিই এ গুণ আছে, তা আল্লাহ জানেন। তাই জীবিত কোনো মানুষকে এই ওয়াদার ভেতরে বা বাইরে বলে ঘোষণা করার অনুমতি এ আয়াত কাউকে দেয় না। কারও পুরোনো গুনাহ ধরে তাকে বিচার করার আগেও আমাদের একটু থামা উচিত। ইবনুল মুসাইয়িবের বর্ণনা ধরলে, যে মানুষ পড়ে গিয়ে ফিরেছে, আবার পড়ে আবার ফিরেছে, এই কথাগুলো হয়তো ঠিক তাকে নিয়েই।"
+          },
+          {
+            "en": "The readings also hand over some small practices, whichever of them one prefers. Keep a few minutes alone today, let one old fault come to mind, and ask forgiveness for it. Say the taught words before leaving a gathering. Choose one thing left in your care, a prayer, a promise, a person, and look after it properly this week. If you drop it, that is the moment to come back.",
+            "bn": "যে মতই কারও বেশি মনে ধরুক, এগুলো থেকে ছোট ছোট কিছু আমল পাওয়া যায়। আজ কয়েক মিনিট একা থাকুন। পুরোনো একটা ভুল মনে আসতে দিন, আর তার জন্য মাফ চান। মজলিস ছেড়ে ওঠার আগে শেখানো কথাগুলো বলুন। আপনার জিম্মায় থাকা একটা জিনিস বেছে নিন, কোনো নামায, কোনো ওয়াদা, কোনো মানুষ, আর এ সপ্তাহে ঠিকমতো তার যত্ন নিন। হাত ফসকে গেলে সেটাই ফিরে আসার মুহূর্ত।"
+          }
+        ]
+      }
+    ]
+  },
   "50:33": {
     "sections": [
       {

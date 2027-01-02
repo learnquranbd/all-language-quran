@@ -80219,6 +80219,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A promise is measured by whether it can still be found later. Go back to one you made, to Allah or to a person, and keep it, and leave other people's promises to Allah.",
     "lessonBn": "কথার দাম বোঝা যায় পরে, তা টিকে আছে কি না দেখে। আল্লাহকে বা কোনো মানুষকে দেওয়া একটা কথার কাছে ফিরে যান, সেটা রাখুন। আর অন্যের অঙ্গীকারের হিসাব আল্লাহর উপর ছেড়ে দিন।"
+  },
+  "50:32": {
+    "reflectionEn": "This is what was promised. A word people had only heard about now stands before their eyes. No name is read out, no family and no rank, only a description: everyone who keeps coming back and keeps careful watch. What does coming back look like? Some heard in it a person who slips, repents, slips and repents again. Others heard a tongue busy with praise, or someone who remembers old faults when alone and asks to be forgiven. And what is being kept? A duty, a trust, a limit, perhaps the memory of a sin until it has been left behind. I need not settle every meaning before I begin. Today I can turn back once, and look after one thing Allah has placed in my hands.",
+    "reflectionBn": "এই তো সেই জিনিস, যার ওয়াদা ছিল। এতদিন যে কথা শুধু কানে শোনা ছিল, আজ তা চোখের সামনে। কারও নাম ডাকা হচ্ছে না, বংশ নয়, পদও নয়। আছে শুধু একটা পরিচয়: যে বারবার ফিরে আসে আর যত্ন করে আগলে রাখে, এমন প্রত্যেকে। ফিরে আসা দেখতে কেমন? কেউ এতে দেখেছেন সেই মানুষকে, যে পা পিছলে পড়ে, তওবা করে, আবার পড়ে, আবার তওবা করে। কেউ শুনেছেন তাসবীহে ব্যস্ত এক জিহ্বার কথা। কেউ ভেবেছেন তার কথা, যে একা হলে পুরোনো ভুলগুলো মনে করে মাফ চায়। আর আগলে রাখা হচ্ছে কী? কোনো ফরয, কোনো আমানত, কোনো সীমা, হয়তো কোনো গুনাহের স্মৃতি, যতক্ষণ না তা ছেড়ে আসা যায়। শুরু করার আগে সব অর্থের মীমাংসা আমাকে করতে হবে না। আজ আমি একবার ফিরে আসতে পারি, আর আল্লাহ আমার হাতে যা দিয়েছেন তার একটা জিনিসের যত্ন নিতে পারি।",
+    "pointsEn": [
+      "After my last slip, how long did I wait before turning back to Allah, and what was I waiting for?",
+      "When I am alone and an old fault comes to mind, do I push it away, sink under it, or ask forgiveness for it?",
+      "What has Allah left in my care, a duty, a person or a blessing, that I have stopped watching over?",
+      "How do I usually leave a gathering: with a word of forgiveness on my lips, or already thinking of what comes next?",
+      "Is there someone whose past I still hold against them, though they may have turned back long ago?"
+    ],
+    "pointsBn": [
+      "শেষবার ভুল করার পর আল্লাহর দিকে ফিরতে আমি কতটা দেরি করেছি? কীসের অপেক্ষায় ছিলাম?",
+      "একা থাকার সময় পুরোনো কোনো ভুল মনে পড়লে আমি কী করি: সরিয়ে দিই, তার ভারে ডুবে যাই, নাকি তার জন্য মাফ চাই?",
+      "কোন ফরয, কোন মানুষ বা কোন নেয়ামত আল্লাহ আমার জিম্মায় রেখেছেন, অথচ আমি তার খেয়াল রাখা ছেড়ে দিয়েছি?",
+      "কোনো আড্ডা বা বৈঠক ছেড়ে আমি সাধারণত কীভাবে উঠি: মুখে ইস্তিগফার নিয়ে, নাকি পরের কাজের চিন্তা মাথায় নিয়ে?",
+      "এমন কেউ কি আছে যার অতীত আমি এখনো মনে ধরে রেখেছি, অথচ সে হয়তো অনেক আগেই ফিরে এসেছে?"
+    ],
+    "lessonEn": "Each time you slip, come back to Allah, and look after what He has placed in your care, so that the promise finds you still returning and still keeping watch.",
+    "lessonBn": "যতবার পা পিছলে যায়, ততবার আল্লাহর দিকে ফিরে আসুন, আর তিনি আপনার জিম্মায় যা রেখেছেন তার যত্ন নিন। ওয়াদার দিনটি যেন আপনাকে পায় ফিরে আসা আর আগলে রাখার মধ্যেই।"
   }
 };
 
