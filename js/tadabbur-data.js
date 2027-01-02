@@ -84035,6 +84035,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not settle what a person is from rumour or a first glance; give them a fair chance to show it, and look twice before you judge anything that seems strange.",
     "lessonBn": "গুজব শুনে বা একবার দেখে কারও ব্যাপারে রায় দেবেন না; নিজেকে চেনানোর ন্যায্য সুযোগ তাকে দিন, আর অচেনা কিছু বিচার করার আগে দ্বিতীয়বার তাকান।"
+  },
+  "80:2": {
+    "reflectionEn": "Three words give the reason for a frown: the blind man came to him. The verse could have used his name. It tells us instead that he could not see, and that one word asks me to slow down. He could not see who was sitting there, or that they were busy. He only knew where he wanted to go, and he came. I think of how I describe people when they are not there: the old one, the slow one, the one who limps. Do I say it so that others will be gentle with them, or so that others will smile? Allah mentioned this man's blindness, and it became a reason to care for him more.",
+    "reflectionBn": "মাত্র তিনটি শব্দে ভ্রু কুঁচকানোর কারণটা বলা হলো: অন্ধ মানুষটি তাঁর কাছে এসেছিলেন। আয়াতে তাঁর নাম আসতে পারত। এল এই কথা যে তিনি চোখে দেখেন না। ওই একটা শব্দই আমাকে থামিয়ে দেয়। সামনে কারা বসে আছেন, তাঁরা যে ব্যস্ত, তা তিনি দেখতে পাচ্ছিলেন না। কোথায় যেতে চান শুধু সেটুকু জানতেন, আর চলে এসেছেন। ভাবি, সামনে না থাকলে মানুষকে আমি কী বলে চেনাই: ওই বুড়ো লোকটা, ওই ধীর ছেলেটা, ওই যে খুঁড়িয়ে হাঁটে। কথাটা কি এজন্য বলি যে অন্যরা তার সঙ্গে নরম হবে, নাকি এজন্য যে সবাই একটু হাসবে? মানুষটি যে চোখে দেখেন না, আল্লাহ তা উল্লেখ করেছেন। আর সেটাই হয়ে গেছে তাঁকে আরও বেশি যত্ন করার কারণ।",
+    "pointsEn": [
+      "When I describe someone by what their body cannot do, what am I hoping the listener will feel?",
+      "Who interrupted me lately without being able to know that I was busy, and how did I answer?",
+      "What does it cost the people around me simply to reach me, and do I ever notice that cost?",
+      "Is there someone I treat kindly out of pity when what they came for was to learn, to work or to be heard?",
+      "What small change would make it easier for a person who cannot see, hear or walk well to come to my home, class or mosque?"
+    ],
+    "pointsBn": [
+      "কারও শরীরের কোনো অক্ষমতা দিয়ে যখন তার পরিচয় দিই, শ্রোতার মনে আমি কী জাগাতে চাই?",
+      "সম্প্রতি কে আমার ব্যস্ততার কথা না জেনেই মাঝখানে এসে পড়েছিল? আমি তাকে কেমন জবাব দিয়েছিলাম?",
+      "আমার কাছে পৌঁছাতেই কার কতটা কষ্ট হয়, তা কি কখনো খেয়াল করি?",
+      "এমন কেউ কি আছে যাকে আমি শুধু মায়া দেখাই, অথচ সে এসেছিল শিখতে, কাজ করতে বা নিজের কথা বলতে?",
+      "যে ভালো দেখে না, শোনে না বা হাঁটতে পারে না, আমার ঘরে, ক্লাসে বা মসজিদে তার আসা সহজ করতে ছোট কোন বদলটা আনা যায়?"
+    ],
+    "lessonEn": "Let what a person cannot do move you to make room for them, never to look past them; whoever makes the effort to come has a claim on your welcome.",
+    "lessonBn": "কেউ যা পারে না, তা দেখে তার জন্য জায়গা করে দিন, তাকে এড়িয়ে যাবেন না। যে কষ্ট করে আপনার কাছে আসে, আপনার আন্তরিক অভ্যর্থনা তার পাওনা।"
   }
 };
 

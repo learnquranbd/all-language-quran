@@ -171,6 +171,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "80:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "Some Called the Surah His",
+          "bn": "কোনো কোনো কিতাবে সূরাটি তাঁর নামে"
+        },
+        "p": [
+          {
+            "en": "An ja'ahu al-a'ma: because the blind man came to him. The verse is three Arabic words, and it gives the reason for the two verbs before it. The man in it is not named, yet he is hard to miss. Al-Alusi, listing the titles of this surah, notes that besides 'Abasa it has been called, in a number of books, Surat al-A'ma, the surah of the blind man.",
+            "bn": "আন জাআহুল আ'মা: অন্ধ মানুষটি তাঁর কাছে এলেন বলে। আরবিতে মাত্র তিনটি শব্দ, আর আগের দুটি ক্রিয়ার কারণ বলা আছে এখানেই। মানুষটির নাম নেওয়া হয়নি, তবু তাঁকে না দেখে উপায় নেই। আলূসী এ সূরার নামগুলো বলতে গিয়ে জানান, আবাসা ছাড়াও একাধিক কিতাবে এর নাম এসেছে সূরাতুল আ'মা, অন্ধ মানুষটির সূরা।"
+          },
+          {
+            "en": "The scene itself is told elsewhere. The frown, the turning away and the men of Quraysh who were present are on 80:1, the report of 'A'isha (RA) is quoted whole on 80:7, and the later life of Ibn Umm Maktum (RA) is on 80:10. What held the Prophet ﷺ, the Muyassar says, was calling the leaders of Quraysh to Islam. This page stays with the three words. How is the coming joined to the verbs before it? Why is this man described by his blindness and not named? And what did he come to ask for?",
+            "bn": "ঘটনাটি অন্য পাতায় বলা আছে। ভ্রু কুঁচকানো, মুখ ফেরানো আর সেখানে থাকা কুরাইশ নেতাদের কথা ৮০:১-এ। আয়েশা (রাঃ)-এর বর্ণনা পুরোটা ৮০:৭-এ। ইবনে উম্মে মাকতুম (রাঃ)-এর পরের জীবন ৮০:১০-এ। মুয়াসসার জানায়, নবী ﷺ তখন ব্যস্ত ছিলেন কুরাইশ নেতাদের ইসলামের দিকে ডাকতে। এই পাতা থাকবে শুধু তিনটি শব্দের সঙ্গে। আসাটা আগের ক্রিয়া দুটির সঙ্গে কীভাবে জুড়েছে? নাম না নিয়ে মানুষটির পরিচয় অন্ধত্ব দিয়ে দেওয়া হলো কেন? আর তিনি আসলে কী চাইতে এসেছিলেন?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Because, or When, He Came",
+          "bn": "এলেন বলে, নাকি যখন এলেন"
+        },
+        "p": [
+          {
+            "en": "Ibn al-Jawzi opens the clause by supplying a letter: li-an ja'ahu, because he came to him. As-Sa'di says it in a phrase, on account of the blind man's coming to him. As-Samarqandi passes on another sense, introduced with \"it is said\": when the blind man came. On the first reading the coming is the cause. On the second it is only the moment.",
+            "bn": "ইবনুল জাওযী বাক্যাংশটি খোলেন একটি অক্ষর যোগ করে: লিআন জাআহু, তিনি তাঁর কাছে এসেছেন বলে। সা'দীও একই কথা বলেন ছোট করে: তাঁর কাছে অন্ধ মানুষটির আসার কারণে। সামারকান্দী 'বলা হয়' কথাটি দিয়ে আরেকটি অর্থও পৌঁছে দেন: যখন অন্ধ মানুষটি এলেন। প্রথম অর্থে আসাটাই কারণ। দ্বিতীয় অর্থে তা কেবল সময়টুকু বোঝায়।"
+          },
+          {
+            "en": "Which of the two verbs does the reason belong to? Az-Zamakhshari says it can hang on the turning away or on the frown, as the two schools of grammar differ: he frowned because the blind man came, or he turned aside for that. Ibn 'Ashur ties it to both verbs together. Since the event was known, he says, a particular coming and a known blind man are meant.",
+            "bn": "কারণটি দুই ক্রিয়ার কোনটির? যামাখশারী বলেন, মুখ ফেরানোরও হতে পারে, ভ্রু কুঁচকানোরও হতে পারে, কারণ আরবি ব্যাকরণের দুই ধারা এখানে দুই মত রাখে। অর্থ দাঁড়ায়, অন্ধ মানুষটি এসেছেন বলে তিনি ভ্রু কুঁচকালেন, অথবা সে কারণেই মুখ ফেরালেন। ইবন আশূর একে দুটি ক্রিয়ার সঙ্গেই জোড়েন। তিনি বলেন, ঘটনাটি জানা ছিল, তাই এখানে বিশেষ একটি আগমন আর পরিচিত একজন অন্ধ মানুষের কথাই বলা হচ্ছে।"
+          },
+          {
+            "en": "This page's own observation is how little the verse says about the coming, and how the surah fills it in. Here it is one plain verb, ja'ahu, he came to him. Further on the same verb returns with the Prophet ﷺ addressed directly, and now it has a manner: the one who came to you striving (80:8). Then it has a heart: while he fears (80:9). What first looks like an interruption turns out to have been a journey made in earnest.",
+            "bn": "এই পাতার নিজের একটি পর্যবেক্ষণ আছে। আয়াতটি আসার কথা বলে খুব অল্প, আর সূরা পরে তা ভরে দেয়। এখানে শুধু একটি সাদামাটা ক্রিয়া, জাআহু, তাঁর কাছে এলেন। একটু পরে একই ক্রিয়া ফিরে আসে, এবার সরাসরি নবী ﷺ-কে সম্বোধন করে। সঙ্গে আসার ধরনটাও জানা যায়: যিনি আপনার কাছে ছুটে এলেন (৮০:৮)। তারপর জানা যায় মনের খবর: তিনি ভয় করেন (৮০:৯)। শুরুতে যা কথার মাঝখানে ঢুকে পড়া মনে হচ্ছিল, আয়াত এগোতে এগোতে দেখা গেল সেটা ছিল গভীর আগ্রহে ছুটে আসা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Not Say His Name?",
+          "bn": "নাম না নিয়ে এই পরিচয় কেন"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi puts three questions to this passage, and the second is about this word. The correction in these verses does great honour to Ibn Umm Maktum (RA). How, then, does it suit that honour to mention him as the blind man, when calling a person by such a trait seems to lower him? His answer is that the word is not there to belittle him at all. It is as if it were said: because of his blindness he deserved more gentleness and more compassion.",
+            "bn": "আয়াতগুলো নিয়ে রাযী তিনটি প্রশ্ন তোলেন, দ্বিতীয়টি এই শব্দ নিয়ে। এই আয়াতগুলোর সংশোধনে ইবনে উম্মে মাকতুম (রাঃ)-এর বিরাট সম্মান আছে। তাহলে তাঁকে 'অন্ধ মানুষটি' বলা সেই সম্মানের সঙ্গে মেলে কীভাবে? এমন বৈশিষ্ট্য ধরে কাউকে ডাকলে তো তাঁকে ছোট করা হয় বলেই মনে হয়। রাযীর জবাব, তাঁকে ছোট করতে শব্দটি মোটেই আসেনি। কথাটা যেন এমন: দৃষ্টি নেই বলেই তো তিনি আরও বেশি কোমলতা আর মমতা পাওয়ার যোগ্য ছিলেন।"
+          },
+          {
+            "en": "At-Tantawi agrees: the description is meant to identify him, not to take anything from his worth. Abu Hayyan says the word hints at what was fitting here, gentleness with the man and attention to what he came for. Ibn 'Ashur thinks it was chosen to stir tenderness in the Prophet ﷺ, since a person living with such a hardship is all the more worthy of care.",
+            "bn": "তানতাবীও একমত: এই বর্ণনা মানুষটিকে চেনানোর জন্য, তাঁর মর্যাদা কমানোর জন্য নয়। আবু হাইয়ান বলেন, এখানে কী মানায় শব্দটি সেদিকে ইশারা করে: মানুষটির সঙ্গে কোমল হওয়া, আর তিনি যা চাইতে এসেছেন সেদিকে মন দেওয়া। ইবন আশূরের মতে শব্দটি বেছে নেওয়া হয়েছে নবী ﷺ-এর মনে মমতা জাগাতে। কারণ এমন কষ্ট নিয়ে যিনি চলেন, যত্ন তাঁরই বেশি প্রাপ্য।"
+          },
+          {
+            "en": "The Qur'an's own usage gives the word more weight here. The singular al-a'ma comes in eight verses. In five of them it stands beside the seeing in a comparison that is not about anyone's body: 6:50, 11:24, 13:16, 35:19 and 40:58. In two it lifts a burden from people who cannot see: 24:61 and 48:17. Only here is it one particular man, coming to someone. The count and the grouping are this page's own.",
+            "bn": "কুরআনের নিজের ব্যবহার দেখলে শব্দটির ওজন আরও বোঝা যায়। একবচনে আল-আ'মা শব্দটি আছে আটটি আয়াতে। পাঁচটিতে তা এসেছে চক্ষুষ্মানের পাশে, তুলনা হিসেবে, আর সে তুলনা কারও শরীর নিয়ে নয়: ৬:৫০, ১১:২৪, ১৩:১৬, ৩৫:১৯ ও ৪০:৫৮। দুটিতে যাঁরা চোখে দেখেন না তাঁদের ওপর থেকে বোঝা নামানো হয়েছে: ২৪:৬১ ও ৪৮:১৭। শুধু এখানেই শব্দটি একজন বিশেষ মানুষ, যিনি কারও কাছে আসছেন। এই গণনা ও ভাগ এই পাতার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Excuse and His Right",
+          "bn": "তাঁর ওজর, তাঁর হক"
+        },
+        "p": [
+          {
+            "en": "Several commentators hear a second thing in the word: an excuse. Al-Baydawi says it signals why he could be excused for breaking in on the conversation, and shows that he had more right to kindness and gentleness. Abu as-Su'ud says nearly the same, and at-Tantawi spells out the reason: he could not see the Prophet ﷺ speaking with the leaders of Quraysh and calling them to Islam. In al-Baghawi's account he kept calling out, not knowing that the Prophet ﷺ was turned towards someone else.",
+            "bn": "কয়েকজন তাফসীরকার শব্দটিতে আরেকটি কথা শোনেন: ওজর। বায়যাবী বলেন, কথার মাঝখানে ঢুকে পড়ায় তাঁকে কেন দোষ দেওয়া যায় না, শব্দটি তা জানিয়ে দেয়। সেই সঙ্গে দেখায় যে মমতা ও কোমলতায় তাঁর হক বেশি। আবুস সুঊদও প্রায় একই কথা বলেন। কারণটা খুলে বলেন তানতাবী: নবী ﷺ যে কুরাইশ নেতাদের সঙ্গে কথা বলছেন, তাঁদের ইসলামের দিকে ডাকছেন, তা তিনি দেখতে পাচ্ছিলেন না। বাগাভীর বর্ণনায় মানুষটি ডেকেই চলেছেন, জানেন না যে নবী ﷺ তখন অন্যের দিকে ফিরে আছেন।"
+          },
+          {
+            "en": "Al-Baydawi and Abu as-Su'ud leave another possibility open beside that one: the word may be there to strengthen the correction itself. Az-Zamakhshari takes this line. Blindness, he says, was a reason to increase in tenderness and compassion towards the man, to draw him near and make him welcome. Ar-Razi's answer above runs close to this. So they differ over what the word does, and this page does not choose between them. All of those named here speak of the gentleness he was owed.",
+            "bn": "বায়যাবী ও আবুস সুঊদ এর পাশে আরেকটি সম্ভাবনাও খোলা রাখেন: শব্দটি হয়তো সংশোধনের কথাটাকেই আরও জোরালো করছে। যামাখশারী এই পথেই হাঁটেন। তিনি বলেন, মানুষটি দেখতে পান না, আর সেটাই ছিল তাঁর প্রতি মায়া-মমতা বাড়ানোর, তাঁকে কাছে টানার আর সাদরে গ্রহণ করার কারণ। রাযীর আগের জবাবটিও এর কাছাকাছি। শব্দটি তাহলে কী করছে, তা নিয়ে তাঁদের মত আলাদা, আর এই পাতা কোনো একটি মত বেছে নেয় না। তবে মানুষটির যে কোমলতা প্রাপ্য ছিল, সে কথা এখানে নাম আসা সবাই বলেন।"
+          },
+          {
+            "en": "Al-Biqa'i ties the man's right to the coming itself. This, he says, is a man towards whom one should go far in kindness and in honouring him, to heal his hurt, and in acknowledgement of his right in having come. A reader who is blind may not want anyone's pity, and that last phrase does not offer pity. It says that the man had come, and that having come gave him a claim on those he came to. The comment on pity is this page's own.",
+            "bn": "বিকাঈ মানুষটির হককে জোড়েন তাঁর আসার সঙ্গেই। তিনি বলেন, এ এমন একজন মানুষ যাঁর প্রতি মমতায় ও সম্মানে অনেক দূর যাওয়া উচিত, তাঁর মনের কষ্ট সারাতে, আর তিনি যে এসেছেন সেই আসার হক স্বীকার করে। যে পাঠক চোখে দেখেন না, তিনি হয়তো কারও করুণা চান না। শেষ কথাটিতে করুণা নেইও। তাতে বলা হচ্ছে, মানুষটি এসেছেন, আর যাঁদের কাছে এসেছেন, তাঁদের ওপর তাঁর একটা হক তৈরি হয়েছে। করুণা নিয়ে মন্তব্যটি এই পাতার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Trait May Be Mentioned",
+          "bn": "শরীরের বৈশিষ্ট্য কখন বলা যায়"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Atiyya draws a rule of speech from the word. People tend to look down on blindness, he notes, yet Allah mentioned this man by it. That shows, he says, that such conditions may be mentioned when there is some benefit in it, or when a person is so well known by one that the listener will recognise him without confusion. His examples are hadith narrators: Sulayman al-A'mash, 'Abd ar-Rahman al-A'raj and Salim al-Aftas. Each carried into the books a byname that began as a description of his body.",
+            "bn": "ইবন আতিয়্যা শব্দটি থেকে কথা বলার একটি নিয়ম বের করেন। তিনি বলেন, মানুষ সাধারণত অন্ধত্বকে ছোট চোখে দেখে, তবু আল্লাহ মানুষটিকে এই পরিচয়েই উল্লেখ করেছেন। এতে বোঝা যায়, এমন অবস্থার কথা বলা চলে যদি তাতে কোনো উপকার থাকে, কিংবা মানুষটি যদি সেই নামে এত পরিচিত হন যে শ্রোতা নির্ভুলভাবে চিনতে পারে। উদাহরণ দেন কয়েকজন হাদীস বর্ণনাকারীর: সুলায়মান আল-আ'মাশ, আবদুর রহমান আল-আ'রাজ আর সালিম আল-আফতাস। তিনজনেরই কিতাবে লেখা উপনামটির শুরু শরীরের কোনো বর্ণনা থেকে।"
+          },
+          {
+            "en": "Then he sets the limit. When such things are mentioned to run a person down, that is backbiting. He recalls how 'A'isha (RA) once spoke of a woman's short stature, and how heavy the Prophet ﷺ told her that word was; the reflection on 49:11 gives the gist. So the same word can serve a person or wound him, and the difference lies in why it is said. That makes this verse a test for ordinary talk: would I use this description if that person were standing here?",
+            "bn": "এরপর তিনি সীমাটাও টেনে দেন। কাউকে খাটো করার জন্য এসব বলা হলে সেটা গীবত। তিনি মনে করিয়ে দেন, আয়েশা (রাঃ) একবার এক নারীর খাটো গড়নের কথা বলেছিলেন, আর নবী ﷺ তাঁকে জানিয়েছিলেন কথাটা কত ভারী। তার সারকথা আছে ৪৯:১১-এর প্রবন্ধে। একই শব্দ তাই মানুষের কাজে লাগতে পারে, আবার তাকে আঘাতও করতে পারে। তফাত হয় কেন বলা হচ্ছে তা দিয়ে। আমাদের রোজকার কথাবার্তার জন্য এ আয়াত তাই এক পরীক্ষা: মানুষটি সামনে দাঁড়িয়ে থাকলে কি আমি এই বর্ণনাটা দিতাম?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Names the Books Keep",
+          "bn": "কিতাবে তাঁর যত নাম"
+        },
+        "p": [
+          {
+            "en": "That the blind man is Ibn Umm Maktum (RA) is not in dispute: ar-Razi reports agreement on it, and Ibn 'Ashur says there is no difference over it. His given name is another matter. Al-Baghawi has 'Abdullah ibn Shurayh; Qatada, in at-Tabari, has 'Abdullah ibn Za'ida. Ibn al-Jawzi puts 'Amr ibn Qays first, and al-Alusi calls that the more common and better known; Ibn Kathir's view, on 80:10, favours 'Abdullah. Even his people are reported two ways in at-Tabari: Mujahid says Banu Fihr, and ad-Dahhak says a man of the Ansar.",
+            "bn": "অন্ধ মানুষটি যে ইবনে উম্মে মাকতুম (রাঃ), তা নিয়ে বিরোধ নেই। রাযী এ ব্যাপারে ঐকমত্যের কথা জানান, ইবন আশূরও বলেন এতে কোনো মতভেদ নেই। তাঁর আসল নামের ব্যাপারটা আলাদা। বাগাভীতে আছে আবদুল্লাহ ইবন শুরাইহ। তাবারীতে কাতাদা বলেন আবদুল্লাহ ইবন যায়িদা। ইবনুল জাওযী আগে রাখেন আমর ইবন কায়স, আর আলূসী বলেন এটাই বেশি প্রচলিত ও বেশি পরিচিত। ৮০:১০-এ আনা ইবন কাসীরের মত ঝোঁকে আবদুল্লাহর দিকে। এমনকি তাঁর বংশ নিয়েও তাবারীতে দুই রকম কথা আছে। মুজাহিদ বলেন বনু ফিহর, আর দাহহাক বলেন আনসারদের একজন।"
+          },
+          {
+            "en": "Umm Maktum is explained in two ways. Az-Zamakhshari, ar-Razi and an-Nasafi make her his father's mother; al-Alusi and Ibn 'Ashur say she was his own mother, 'Atika, and al-Alusi calls the other view a mistake. Ibn 'Ashur adds that she was called so because her son was born blind, maktum being an indirect way of saying blind. Al-Alusi puts first the report that he lost his sight later. If Ibn 'Ashur is right, then even the name people used for him said gently what the verse says plainly. That last link is this page's own.",
+            "bn": "উম্মে মাকতুম কে, তার ব্যাখ্যা দুই রকম। যামাখশারী, রাযী ও নাসাফী বলেন, তিনি তাঁর দাদি। আলূসী ও ইবন আশূর বলেন, তিনি তাঁর নিজের মা, নাম আতিকা। আলূসী অন্য মতটিকে ভুল বলেন। ইবন আশূর আরও জানান, তাঁর ছেলে জন্ম থেকে অন্ধ ছিলেন বলেই মায়ের এই নাম। অন্ধ মানুষকে ঘুরিয়ে বলা হতো 'মাকতুম'। আলূসী আগে আনেন সেই বর্ণনা, যাতে তিনি দৃষ্টি হারিয়েছিলেন পরে। ইবন আশূরের কথা ঠিক হলে, আয়াত যা সোজাসুজি বলে, মানুষের মুখের নামটি তা-ই বলত নরম করে। শেষের এই যোগসূত্রটি এই পাতার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Teach Me, Bring Me Near",
+          "bn": "আমাকে শেখান, কাছে নিন"
+        },
+        "p": [
+          {
+            "en": "What did he want? The verse does not say, but the commentators pass on his request in several forms. Qatada, in at-Tabari, says he came asking the Prophet ﷺ to teach him to recite. Al-Baghawi has him ask to be taught to recite, and to be taught from what Allah had taught him. Ibn 'Ashur cites from Malik's Muwatta', through 'Urwa with no Companion named, a version in which he asks to be brought near. At-Tirmidhi's report, graded by him hasan gharib, has him ask for guidance.",
+            "bn": "তিনি কী চেয়েছিলেন? আয়াতে তা বলা নেই, তবে তাফসীরকারেরা তাঁর আবেদনটি কয়েকভাবে পৌঁছে দেন। তাবারীতে কাতাদা বলেন, তিনি এসেছিলেন নবী ﷺ-এর কাছে কুরআন পড়া শিখতে। বাগাভীর বর্ণনায় তিনি চান তাঁকে পড়ানো হোক, আর আল্লাহ নবী ﷺ-কে যা শিখিয়েছেন তা থেকে তাঁকে শেখানো হোক। ইবন আশূর ইমাম মালিকের মুওয়াত্তা থেকে আনেন উরওয়ার একটি বর্ণনা, যাতে কোনো সাহাবীর নাম নেই। সেখানে তিনি চান তাঁকে কাছে টেনে নেওয়া হোক। তিরমিযীর বর্ণনায় তিনি চান পথের দিশা; তিরমিযী সেটিকে বলেছেন হাসান গরীব।"
+          },
+          {
+            "en": "Al-Qurtubi gathers these into one line: what he called on the Prophet ﷺ to teach him was of the Qur'an and the religion. Ibn 'Ashur concludes that verses of the Qur'an were among the things he asked about. The commentaries do not grade most of these reports, and they differ in wording. Still, none of those given here has him asking for money, help with his blindness or a favour. Each time he asks to be taught, guided or let near. The Muyassar sums him up in one word, mustarshidan, a man seeking guidance.",
+            "bn": "কুরতুবী সব মিলিয়ে এক লাইনে বলেন: নবী ﷺ-এর কাছে তিনি যা শিখতে চেয়েছিলেন, তা কুরআন ও দ্বীনের কথা। ইবন আশূরের সিদ্ধান্ত, তিনি যা জানতে চেয়েছিলেন তার মধ্যে কুরআনের আয়াতও ছিল। এসব বর্ণনার বেশির ভাগেরই মান তাফসীরগুলোতে বলা নেই, শব্দও একেক জায়গায় একেক রকম। তবু এখানে আনা কোনোটিতেই তিনি টাকা চাননি, অন্ধত্বের জন্য সাহায্য চাননি, কোনো সুবিধাও চাননি। প্রতিবারই তিনি চেয়েছেন শিখতে, পথের দিশা পেতে বা কাছে আসতে। মুয়াসসার তাঁকে বোঝায় এক শব্দে: মুসতারশিদান, পথের দিশা চাওয়া একজন মানুষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Blind, and Standing in Front",
+          "bn": "দৃষ্টিহীন, আর সবার সামনে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari relates from Qatada, who says only that it was mentioned to him, that the Prophet ﷺ later left this man in charge of Madinah twice, leading its people in prayer. Abu Dawud records the matter from Anas (RA) and gives no grading: \"Anas said that the Prophet (ﷺ) appointed Ibn Umm Maktum as substitute to lead the people in prayer, and he was blind.\" (Sunan Abi Dawud 595). That narration does not mention the verse.",
+            "bn": "তাবারী কাতাদা থেকে বর্ণনা করেন, আর কাতাদা শুধু বলেন কথাটি তাঁকে জানানো হয়েছে: নবী ﷺ পরে এই মানুষটিকে দুবার মদীনার দায়িত্বে রেখে গিয়েছিলেন, আর তিনি সেখানকার মানুষের নামাযে ইমামতি করতেন। আবু দাউদ কথাটি আনেন আনাস (রাঃ) থেকে, কোনো মান উল্লেখ করেননি: \"আনাস বলেন, নবী ﷺ ইবনে উম্মে মাকতুমকে মানুষের নামাযে ইমামতি করার জন্য নিজের জায়গায় রেখে গিয়েছিলেন, আর তিনি ছিলেন অন্ধ।\" (আমাদের অনুবাদ) (সুনানে আবু দাউদ ৫৯৫)। বর্ণনাটিতে আয়াতের উল্লেখ নেই।"
+          },
+          {
+            "en": "In the Arabic, Anas (RA) ends with the very noun of this verse: wa-huwa a'ma, and he was blind. It is said of the man standing in front, with the rows behind him. In 80:2 the word belongs to someone at the edge of a conversation, waiting to be let in. Reading the two sentences side by side is this page's own doing.",
+            "bn": "আরবিতে আনাস (রাঃ)-এর কথা শেষ হয় এ আয়াতেরই শব্দ দিয়ে: ওয়া হুয়া আ'মা, আর তিনি ছিলেন অন্ধ। বলা হচ্ছে এমন একজনের কথা, যিনি সবার সামনে দাঁড়িয়ে, পেছনে মুসল্লিদের কাতার। ৮০:২-এ শব্দটি এমন একজনের, যিনি আলাপের একপাশে, ভেতরে জায়গা পাওয়ার অপেক্ষায়। বাক্য দুটি পাশাপাশি রেখে পড়া এই পাতার নিজের কাজ।"
+          },
+          {
+            "en": "There is a second echo, again noticed here and not by a commentator. 'Itban ibn Malik (RA), who was blind and led his people in prayer, asked the Prophet ﷺ to come and pray in his house; the reflection on 6:104 tells that visit. In al-Bukhari's narration 667 the answer is given with the verb of this verse: fa-ja'ahu, so the Messenger of Allah ﷺ came to him. In one scene a blind man comes to the Prophet ﷺ. In the other, the Prophet ﷺ comes to a blind man.",
+            "bn": "আরেকটি প্রতিধ্বনিও আছে। এটিও এখানকার পর্যবেক্ষণ, কোনো তাফসীরকারের নয়। ইতবান ইবন মালিক (রাঃ) ছিলেন দৃষ্টিহীন, আর নিজের লোকদের নামাযে ইমামতি করতেন। তিনি নবী ﷺ-কে অনুরোধ করেন তাঁর ঘরে এসে নামায পড়তে। সেই আগমনের কথা আছে ৬:১০৪-এর প্রবন্ধে। বুখারীর ৬৬৭ নম্বর বর্ণনায় উত্তরটা আসে এ আয়াতেরই ক্রিয়া দিয়ে: ফাজাআহু, আল্লাহর রাসূল ﷺ তাঁর কাছে এলেন। এক দৃশ্যে একজন অন্ধ মানুষ আসেন নবী ﷺ-এর কাছে। অন্যটিতে নবী ﷺ নিজেই আসেন একজন অন্ধ মানুষের কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whoever Comes After Him",
+          "bn": "তাঁর পরে যাঁরা আসেন"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Atiyya does not leave the passage in the past. Its occasion is what was mentioned, he says, but it then reaches everyone who shares these qualities. Those who carry the sacred law and its knowledge are addressed by it too: they are to draw near the weak person who is good, and put him before the person of rank who has no good in him.",
+            "bn": "ইবন আতিয়্যা আয়াতগুলোকে অতীতে ফেলে রাখেন না। তিনি বলেন, নাযিলের উপলক্ষ তো যা বলা হয়েছে তা-ই, তবে এরপর এই গুণগুলো যাঁদের মধ্যে আছে, আয়াত তাঁদের সবার কাছে পৌঁছায়। শরীয়ত ও ইলমের বাহকেরাও এর সম্বোধনে আছেন। ভালো কিন্তু দুর্বল মানুষটিকে তাঁরা কাছে টানবেন, আর যে মর্যাদাবানের মধ্যে ভালো কিছু নেই তার আগে রাখবেন।"
+          },
+          {
+            "en": "The verse describes one arrival on one day. It licenses nothing against any living person or community, and it gives no one leave to speak of the Messenger ﷺ except with the honour the commentators themselves kept. What it leaves with us is practical. A class can have its notes read aloud. A mosque can keep the path to its door clear. When someone walks in at the wrong moment, I can ask first what he could not have known, and then ask him what he came for.",
+            "bn": "আয়াতটি একদিনের একটি আগমনের কথা বলে। এতে কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি নেই। রাসূল ﷺ-এর কথা বলতে গিয়ে তাফসীরকারেরা নিজেরা যে সম্মান বজায় রেখেছেন, তা ছেড়ে কিছু বলার অনুমতিও কারও নেই। আমাদের জন্য যা থাকে তা খুব কাজের। ক্লাসের নোট জোরে পড়ে শোনানো যায়। মসজিদের দরজা পর্যন্ত পথটা খালি রাখা যায়। কেউ অসময়ে ঢুকে পড়লে আগে ভাবা যায়, কোন কথাটা তার জানার উপায় ছিল না। তারপর তাকে জিজ্ঞেস করা যায়, সে কী জন্য এসেছে।"
+          }
+        ]
+      }
+    ]
+  },
   "80:3": {
     "sections": [
       {
