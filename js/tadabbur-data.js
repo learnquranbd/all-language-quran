@@ -81757,6 +81757,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Call your own wrong by its name and seek forgiveness while the way is open. Do not spread a fault that is over, and never ask anyone who was harmed to stay silent.",
     "lessonBn": "নিজের অন্যায়কে তার আসল নামে ডাকুন, আর পথ খোলা থাকতেই ক্ষমা চান। যে দোষ চুকে গেছে তা ছড়াবেন না, আর যার উপর জুলুম হয়েছে তাকে কখনো চুপ থাকতে বলবেন না।"
+  },
+  "23:61": {
+    "reflectionEn": "Four verses have described these people from the inside: they fear their Lord, believe His signs, give Him no partner, and give with hearts that tremble. Now we see them move. They hasten to good deeds, and they are foremost. How they came to be foremost is explained in more than one way. Some hear that they reach each good deed first; others hear that happiness from Allah had gone ahead of them, and so they hurried. Either way, their fear did not make them sit still. I know my own habit: I hear of something good, I like it, and I leave it for a better day. This verse does not ask me to be faster than my strength. It asks what I am waiting for.",
+    "reflectionBn": "আগের চারটি আয়াত এই মানুষদের ভেতরটা দেখিয়েছে। তারা রবকে ভয় করে, তাঁর নিদর্শনে ঈমান রাখে, তাঁর সঙ্গে কাউকে শরিক করে না, আর দান করে কাঁপা অন্তরে। এবার দেখা যায় তাদের চলা। তারা কল্যাণকাজে ছুটে যায়, আর তারা অগ্রগামী। কীভাবে তারা অগ্রগামী হলো, তার ব্যাখ্যা একাধিক। কেউ বোঝেন, প্রতিটি ভালো কাজে তারা আগে পৌঁছায়। কেউ বোঝেন, আল্লাহর কাছ থেকে সৌভাগ্য তাদের জন্য আগেই এসে গেছে, তাই তারা ছুটেছে। যেভাবেই বুঝি, ভয় তাদের বসিয়ে রাখেনি। নিজের অভ্যাস আমার জানা। ভালো কিছুর কথা শুনি, মনে ধরে, তারপর আরও ভালো কোনো দিনের জন্য ফেলে রাখি। এ আয়াত আমাকে সাধ্যের চেয়ে জোরে ছুটতে বলে না। শুধু জানতে চায়, আমি কীসের অপেক্ষায় আছি।",
+    "pointsEn": [
+      "Which good deed have I heard of, liked, and quietly left for later?",
+      "When I see someone near me doing good, does it wake me up or make me resentful?",
+      "Is there something owed to another person that could reach them today and not next week?",
+      "Where have I confused being quick to do good with rushing through it?",
+      "When I am ill or worn out, can I do the small good that is within reach and not think less of myself for the rest?"
+    ],
+    "pointsBn": [
+      "কোন ভালো কাজের কথা শুনে আমার মনে ধরেছিল, অথচ চুপচাপ পরের জন্য ফেলে রেখেছি?",
+      "কাছের কাউকে ভালো কাজ করতে দেখলে আমি কি জেগে উঠি, নাকি মনে মনে জ্বলি?",
+      "কারও এমন কোনো পাওনা কি আমার কাছে আছে, যা আগামী সপ্তাহে নয়, আজই তার হাতে পৌঁছাতে পারে?",
+      "ভালো কাজে দেরি না করা আর কাজটা হুড়োহুড়ি করে সারা, এ দুটোকে আমি কোথায় গুলিয়ে ফেলেছি?",
+      "অসুস্থ বা ক্লান্ত থাকলে আমি কি নাগালের ছোট ভালো কাজটুকু করতে পারি, আর বাকিটার জন্য নিজেকে ছোট না ভাবি?"
+    ],
+    "lessonEn": "Do not leave a good deed for a better day: go to the nearest one now, at the pace your strength allows, and do it well.",
+    "lessonBn": "ভালো কাজ আরও ভালো কোনো দিনের জন্য ফেলে রাখবেন না। সবচেয়ে কাছের কাজটির দিকে এখনই এগিয়ে যান, নিজের সাধ্যের গতিতে, আর সুন্দর করে করুন।"
   }
 };
 

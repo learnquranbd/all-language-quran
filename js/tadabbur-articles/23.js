@@ -5459,6 +5459,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:61": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Portrait Gets Its Verdict",
+          "bn": "ছবির শেষে পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Ula'ika yusari'una fi l-khayrati wa-hum laha sabiqun: it is those who hasten to good deeds, and they outstrip others in them. There are seven Arabic words, and the first points backwards. At-Tabari explains it as these people, whose qualities are these. The qualities came in turn: fear of their Lord in 23:57, belief in His signs in 23:58, no partner beside Him in 23:59, and giving with a trembling heart in 23:60. Now the surah says what such people do, and where it finds them.",
+            "bn": "উলাইকা ইউসারিঊনা ফিল খাইরাতি ওয়া হুম লাহা সাবিকূন: এরাই কল্যাণকাজে ছুটে যায়, আর তাতে তারা অগ্রগামী। আরবিতে সাতটি শব্দ, আর প্রথম শব্দটিই আঙুল তোলে পেছনের দিকে। তাবারী বুঝিয়ে দেন: এই মানুষেরা, যাদের গুণ হলো এগুলো। গুণগুলো এসেছে একে একে। ২৩:৫৭ আয়াতে রবের ভয়, ২৩:৫৮ আয়াতে তাঁর নিদর্শনে ঈমান, ২৩:৫৯ আয়াতে কাউকে তাঁর শরিক না করা, আর ২৩:৬০ আয়াতে কাঁপা অন্তরে দান। এবার সূরা বলছে, এমন মানুষ কী করে আর তাদের কোথায় পাওয়া যায়।"
+          },
+          {
+            "en": "The line also answers something. In 23:56 the deniers took wealth and children to mean that good was being hurried to them, and the reflection there sets that phrase beside this one. Then, when 'A'isha (RA) asked the Prophet ﷺ about the fearful givers of 23:60, his reply, which at-Tirmidhi (3175) records without a grading, ended with the words of our verse. That exchange is given whole in the reflection on 23:60. What is left for this reflection is the verse's own two halves: a race, and a place at the front of it.",
+            "bn": "কথাটা একটা জবাবও বটে। ২৩:৫৬ আয়াতে অস্বীকারকারীরা ধনসম্পদ আর সন্তান দেখে ধরে নিয়েছিল, কল্যাণ বুঝি তাদের দিকে ছুটিয়ে আনা হচ্ছে। সেখানকার আলোচনায় দুটি বাক্য পাশাপাশি রাখা হয়েছে। এরপর আয়েশা (রাঃ) যখন ২৩:৬০ আয়াতের ভীত দানকারীদের কথা নবী ﷺ-কে জিজ্ঞেস করলেন, তাঁর উত্তর শেষ হয়েছিল আমাদের এই আয়াতের কথা দিয়েই। বর্ণনাটি তিরমিযীর (৩১৭৫), তিনি এর কোনো মান বলেননি। পুরো কথোপকথন আছে ২৩:৬০ আয়াতের আলোচনায়। এখানে থাকছে আয়াতের নিজের দুটি অংশ: একটি দৌড়, আর সেই দৌড়ে সামনের জায়গা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Counts as the Khayrat",
+          "bn": "খাইরাত বলতে কী কী"
+        },
+        "p": [
+          {
+            "en": "Al-khayrat, the good things, is left open, and the commentators fill it in their own words. At-Tabari speaks of righteous deeds: these people are prompt in them, and seek nearness to Allah by obeying Him. Al-Baghawi also says righteous deeds. Al-Qurtubi says acts of obedience, and names the aim, to reach by them the highest ranks and chambers. Al-Muyassar pictures people who exert themselves in obedience, whose steady habit is to hasten to every righteous deed.",
+            "bn": "আল-খাইরাত মানে ভালো জিনিসগুলো। আয়াত তালিকা দেয়নি, তাফসীরকারেরা নিজেদের ভাষায় তা ভরেছেন। তাবারী বলেন নেক আমলের কথা: এরা সেদিকে দেরি না করে এগোয়, আর আল্লাহর আনুগত্য করে তাঁর নৈকট্য খোঁজে। বাগাভীও বলেন নেক আমল। কুরতুবী বলেন আনুগত্যের কাজ, আর উদ্দেশ্যটাও জানান: এর মাধ্যমে সবচেয়ে উঁচু মর্যাদা ও কক্ষগুলো পাওয়া। মুয়াসসারের ছবিতে এরা আনুগত্যে পরিশ্রমী মানুষ, প্রতিটি নেক আমলের দিকে ছুটে যাওয়াই যাদের বরাবরের অভ্যাস।"
+          },
+          {
+            "en": "Ibn Zayd, in a report at-Tabari carries, looks inward instead. The good things, he says, are fear, awe, faith, and holding back from associating anything with Allah, and that is the racing to these good things. He seems to be reading the list back from the verses just before. On his answer the race is under way before the hand has given anything. Someone with little to spend and little strength to spare can still be early to all four. These last remarks are ours, drawn from his list.",
+            "bn": "তাবারী ইবন যায়দের যে বর্ণনা এনেছেন, তার দৃষ্টি ভেতরের দিকে। তিনি বলেন, খাইরাত হলো ভয়, অন্তরের কাঁপন, ঈমান আর আল্লাহর সঙ্গে শিরক থেকে বিরত থাকা। এই ভালো জিনিসগুলোর দিকে প্রতিযোগিতাই সেই দৌড়। মনে হয়, ঠিক আগের আয়াতগুলোর তালিকাটাই তিনি আবার পড়ে শোনাচ্ছেন। তাঁর কথা ধরলে, হাত কিছু দেওয়ার আগেই দৌড় শুরু হয়ে গেছে। যার খরচ করার মতো টাকা কম, শরীরে শক্তিও কম, সে-ও এই চারটির দিকে আগে পৌঁছাতে পারে। শেষের এই কথাগুলো আমাদের, তাঁর তালিকা থেকে নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb With Rivals in It",
+          "bn": "যে ক্রিয়ায় প্রতিযোগী আছে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi hears company in the verb. Yusari'una, he says, carries the sense of racing whoever races them to the good deeds; the rival is the object of the verb, and it has been left out. He adds a remark from az-Zajjaj: yusari'una is stronger than yusri'una, the plainer verb for going quickly. So the word does more than measure a pace. It sets these people among others who are making for the same good, and says that they do not hang back.",
+            "bn": "কুরতুবী এ ক্রিয়ায় সঙ্গীসাথির আওয়াজ শোনেন। তিনি বলেন, ইউসারিঊনা শব্দে এই অর্থ আছে যে, ভালো কাজের দিকে যে তাদের সঙ্গে পাল্লা দেয়, তারাও তার সঙ্গে পাল্লা দেয়। প্রতিযোগীর কথাটা বাক্যে উহ্য। সঙ্গে তিনি যাজ্জাজের একটি মন্তব্য জুড়ে দেন: দ্রুত চলার সাধারণ ক্রিয়া ইউসরিঊনা, তার চেয়ে ইউসারিঊনা বেশি জোরালো। শব্দটি তাই শুধু গতি মাপে না। একই কল্যাণের দিকে আরও অনেকে চলেছে, এদের সে তাদের মাঝখানে দাঁড় করায়, আর বলে, এরা পিছিয়ে থাকে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains the racing by something everyone has seen. Ordinary people run after worldly gains and try to leave their competitors behind; these people strive in the same way for spiritual reward, and try to excel others in fulfilling their religious obligations. As-Sa'di draws the scene around the runners. They looked at the friends of Allah ahead of them, to the right and to the left, all hastening in every good and vying for nearness to their Lord, and so they vied with them.",
+            "bn": "মাআরিফুল কুরআন দৌড়টা বোঝায় সবার চেনা এক দৃশ্য দিয়ে। সাধারণ মানুষ দুনিয়ার লাভের পেছনে ছোটে, প্রতিযোগীদের পেছনে ফেলতে চায়। এরাও তেমনি চেষ্টা করে, তবে সওয়াবের জন্য, আর দ্বীনের দায়িত্ব পালনে অন্যদের ছাড়িয়ে যেতে চায়। সা'দী আঁকেন দৌড়বিদদের চারপাশের ছবি। তারা তাকিয়ে দেখে, সামনে, ডানে, বাঁয়ে আল্লাহর প্রিয় বান্দারা প্রতিটি ভালো কাজে ছুটছে, রবের নৈকট্যের জন্য পাল্লা দিচ্ছে। দেখে তারাও পাল্লায় নেমে পড়ে।"
+          },
+          {
+            "en": "As-Sa'di also says where the speed comes from. Their concern is for what brings them near to Allah, and their will is bent on what saves from His punishment. So every good they heard of, or that a chance laid in front of them, they seized and went to without delay. Nothing in his picture has them pushing anyone aside. Another person's good deed is not a threat to them; it is what wakes them. That last inference is ours, and it makes a fair test of envy.",
+            "bn": "এই গতি কোথা থেকে আসে, সা'দী তা-ও বলেন। যা আল্লাহর কাছে নিয়ে যায়, তাদের ভাবনা তা নিয়েই। যা তাঁর শাস্তি থেকে বাঁচায়, তাদের ইচ্ছা সেদিকেই ঝোঁকা। তাই যে ভালো কাজের কথা তারা শুনেছে, কিংবা যার সুযোগ সামনে এসেছে, তা তারা লুফে নিয়েছে, দেরি করেনি। তাঁর ছবিতে কেউ কাউকে ধাক্কা দিয়ে সরাচ্ছে না। অন্যের ভালো কাজ তাদের কাছে হুমকি নয়, জাগিয়ে দেওয়ার ডাক। এই শেষ সিদ্ধান্তটা আমাদের, আর হিংসা আছে কি না তা পরখ করার জন্য এটা মন্দ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Laha Means Toward It",
+          "bn": "লাহা যদি হয় সেদিকে"
+        },
+        "p": [
+          {
+            "en": "The second half, wa-hum laha sabiqun, turns on a single letter. What is the lam of laha doing? One answer gives it the sense of ila, to: they are first to the good things. At-Tabari reports this from some who explained the verse. Al-Baghawi gives it as his own gloss and compares two phrases where he reads the lam so, naming no verse: lima nuhu, to what they were forbidden, and lima qalu, to what they said. The matching is ours: the first stands in both 6:28 and 58:8, the second in 58:3. Al-Muyassar words the clause the same way, foremost to the good things.",
+            "bn": "দ্বিতীয় অংশ, ওয়া হুম লাহা সাবিকূন, ঘোরে একটিমাত্র হরফের উপর। লাহা শব্দের লাম এখানে কী করছে? এক উত্তরে এর অর্থ ইলা, অর্থাৎ দিকে: তারা ভালো কাজগুলোর দিকে সবার আগে। আয়াতের ব্যাখ্যাকারীদের কারও কারও কাছ থেকে তাবারী এ মত এনেছেন। বাগাভী একে নিজের ব্যাখ্যা হিসেবেই দেন, আর লাম এই অর্থে এসেছে এমন দুটি কথার সঙ্গে মেলান, তবে আয়াতের নম্বর বলেন না: লিমা নুহূ, যা থেকে তাদের নিষেধ করা হয়েছিল তার দিকে, আর লিমা কালূ, তারা যা বলেছিল তার দিকে। নম্বর মিলিয়েছি আমরা: প্রথমটি আছে ৬:২৮ ও ৫৮:৮ দুই আয়াতেই, দ্বিতীয়টি ৫৮:৩ আয়াতে। মুয়াসসারের ভাষাও একই: ভালো কাজের দিকে অগ্রগামী।"
+          },
+          {
+            "en": "Al-Qurtubi says what they are first to reach. The best that has been said about it, in his view, is that they get ahead to the times of these deeds, and he takes from this that prayer at the start of its time is better; the reflection on 2:148 follows that discussion. Whoever goes before in a thing is ahead to it, he writes, and whoever lags behind it has been outrun by it and has missed it. For a lam that means ila he cites 99:5 and a line of old poetry about a she-camel.",
+            "bn": "কীসের কাছে তারা আগে পৌঁছায়, কুরতুবী তা বলেন। তাঁর মতে এ বিষয়ে সবচেয়ে সুন্দর কথা হলো, তারা এসব আমলের সময়ের কাছে আগে পৌঁছে যায়। এখান থেকে তিনি নেন যে, ওয়াক্তের শুরুতে নামায পড়া উত্তম। সে আলোচনা আছে ২:১৪৮ আয়াতের পাতায়। তিনি লেখেন, কোনো কিছুতে যে এগিয়ে যায়, সে তার দিকে অগ্রগামী। আর যে পিছিয়ে পড়ে, জিনিসটাই তাকে ছাড়িয়ে চলে যায়, তার হাতছাড়া হয়। লাম যে ইলা অর্থে আসে, তার প্রমাণ হিসেবে তিনি আনেন ৯৯:৫ আয়াত, আর এক মাদি উট নিয়ে পুরোনো কবিতার একটি লাইন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Their Sake, Before the Nations",
+          "bn": "এরই জন্য, সব জাতির আগে"
+        },
+        "p": [
+          {
+            "en": "Two shorter answers stand beside it. At-Tabari reports that others read laha as min ajliha, because of them: on account of the good things they are foremost. Al-Qurtubi passes on the same sense without naming who held it. Al-Kalbi, in al-Baghawi, asks instead who was outrun, and answers: the nations; they went ahead of them to good things. His words describe people known by fear, faith and giving. They hand no living group a title, and license no contempt for any other community.",
+            "bn": "এর পাশে আছে আরও দুটি ছোট উত্তর। তাবারী জানান, অন্যরা লাহা শব্দকে পড়েছেন মিন আজলিহা অর্থে, অর্থাৎ এগুলোর কারণে: ভালো কাজের কারণেই তারা অগ্রগামী। কুরতুবীও এই অর্থ এনেছেন, কার মত তা বলেননি। বাগাভীর বর্ণনায় কালবীর প্রশ্ন অন্য, কাদের তারা পেছনে ফেলল? তাঁর উত্তর: জাতিগুলোকে। কল্যাণের দিকে তারা সেসব জাতির আগে চলে গেছে। কথাগুলো এমন মানুষদের নিয়ে, যাদের চেনা যায় ভয়, ঈমান আর দান দিয়ে। এতে আজকের কোনো দল কোনো খেতাব পায় না, অন্য কোনো সম্প্রদায়কে তুচ্ছ করার অনুমতিও মেলে না।"
+          },
+          {
+            "en": "Ibn Kathir puts the word sabiqun to a different use. The verse before has been read in different ways, as the reflection on 23:60 explains. He argues that the majority's reading, those who give what they give, has the clearer sense, and his evidence is our verse, which counts these people among the foremost. On the other reading, he says, they would more likely have been among those who keep a middle course or fall short. He closes with Allah knows best. Al-Farra', quoted at 23:60, saw no clash between the two.",
+            "bn": "ইবন কাসীর সাবিকূন শব্দটিকে অন্য কাজে লাগান। আগের আয়াতটি ভিন্ন ভিন্নভাবে পড়া হয়েছে, ২৩:৬০ আয়াতের আলোচনায় তা আছে। তাঁর যুক্তি, অধিকাংশের পাঠ, অর্থাৎ যারা যা দেওয়ার তা দেয়, অর্থের দিক থেকে বেশি স্পষ্ট। প্রমাণ আমাদের এই আয়াত, যা এদের অগ্রগামীদের মধ্যে গুনেছে। তিনি বলেন, অন্য পাঠ ধরলে এরা বরং মধ্যপন্থী বা ত্রুটিকারীদের মধ্যে পড়ত। শেষে তিনি বলেন, আল্লাহই ভালো জানেন। ২৩:৬০ আয়াতের আলোচনায় ফাররার কথাও আছে, তিনি দুই পাঠের মধ্যে কোনো বিরোধ দেখেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Felicity Ahead of the Feet",
+          "bn": "পায়ের আগে সৌভাগ্য"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Abbas (RA) hears the clause in another way: felicity had gone ahead for them from Allah. At-Tabari, al-Qurtubi and al-Baghawi all carry it from him. At-Tabari prefers it and gives his reasons. Felicity from Allah went before their hastening in good deeds, and because it had, they hastened. He calls this the more evident meaning. It also leaves the lam in the sense it mostly carries, he says, with no need to turn it into something else, as the reading toward it would require.",
+            "bn": "ইবন আব্বাস (রাঃ) বাক্যাংশটি অন্যভাবে বোঝেন: আল্লাহর কাছ থেকে তাদের জন্য সৌভাগ্য আগেই এসে গেছে। তাবারী, কুরতুবী আর বাগাভী তিনজনই তাঁর এ কথা এনেছেন। তাবারী এ মতই পছন্দ করেন, কারণও বলেন। কল্যাণকাজে তাদের ছোটার আগেই আল্লাহর কাছ থেকে সৌভাগ্য এসে গেছে, আর এসে গেছে বলেই তারা ছুটেছে। তাঁর কাছে এ অর্থই বেশি স্পষ্ট। তা ছাড়া লাম সাধারণত যে অর্থে আসে, এতে সে অর্থই থাকে। সেদিকে অর্থে পড়লে তাকে ঘুরিয়ে নিতে হয়, এখানে তার দরকার পড়ে না।"
+          },
+          {
+            "en": "So the commentators do not meet at a single point. At-Tabari chooses the answer of Ibn 'Abbas (RA). Al-Qurtubi calls the reading about times the best that has been said, and then records Ibn 'Abbas as well. As-Sa'di holds both together: these people reached the summit of the good things and vied with the first rank, and along with this a felicity from Allah had already gone before for them, that they would be foremost. The views stand here as their holders gave them, and none is chosen.",
+            "bn": "তাফসীরকারেরা তাই এক জায়গায় এসে মেলেন না। তাবারী বেছে নেন ইবন আব্বাস (রাঃ)-এর উত্তর। কুরতুবী সময়ের ব্যাখ্যাটিকে বলেন সবচেয়ে সুন্দর কথা, তারপর ইবন আব্বাসের মতও লিখে রাখেন। সা'দী দুটোকে একসঙ্গে ধরেন: এরা কল্যাণের চূড়ায় পৌঁছেছে, প্রথম সারির মানুষদের সঙ্গে পাল্লা দিয়েছে। আবার তারা যে অগ্রগামী হবে, আল্লাহর কাছ থেকে সে সৌভাগ্যও তাদের জন্য আগেই এসে গেছে। মতগুলো যাঁর যেমন, এখানে তেমনই রাখা হলো, কোনোটি বেছে নেওয়া হলো না।"
+          },
+          {
+            "en": "If felicity goes ahead, why hurry? At-Tabari's wording already leans the other way: it was the felicity that set them hastening. What follows is our own remark. Nobody can see what has been written for himself or for the person beside him, so the phrase gives no ground for complacency, none for despair, and none for passing a verdict on a neighbour who seems slow. The Companions' question, whether to rely on what is written and leave off deeds, is taken up in the reflections on 21:101 and 92:7.",
+            "bn": "সৌভাগ্য যদি আগেই এসে গিয়ে থাকে, তবে আর ছোটা কেন? তাবারীর কথার ঝোঁক কিন্তু উল্টো দিকে: সেই সৌভাগ্যই তাদের ছুটিয়েছে। এর পরের কথাটুকু আমাদের। নিজের জন্য বা পাশের মানুষটির জন্য কী লেখা আছে, কেউ তা দেখতে পায় না। কাজেই এ কথা শুনে নিশ্চিন্তে বসে থাকার কারণ নেই, হতাশ হওয়ারও নেই। ধীরগতির কোনো প্রতিবেশীর উপর রায় দেওয়ারও সুযোগ নেই। যা লেখা আছে তার উপর ভরসা করে আমল ছেড়ে দেওয়া যায় কি না, সাহাবীদের সেই প্রশ্ন এসেছে ২১:১০১ আর ৯২:৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Up at Once After 'Asr",
+          "bn": "আসরের পর উঠে পড়া"
+        },
+        "p": [
+          {
+            "en": "Apart from the narrations on 23:60, the commentaries read here attach no hadith to this verse. Two general ones can keep it company; joining them to it is our doing. In at-Tirmidhi (3675), who grades it hasan sahih, 'Umar (RA) tells how he hoped to get ahead of Abu Bakr (RA) in charity for once, brought half his wealth, and found that he could not. His verb is sabaqa, the verb of our verse. The reflection on 25:67 has Abu Bakr's (RA) reply, and why such giving is not everyone's measure.",
+            "bn": "২৩:৬০ আয়াতের বর্ণনাগুলো বাদ দিলে, এখানে পড়া তাফসীরগুলো এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি। সাধারণ দুটি হাদীস এর পাশে রাখা যায়, তবে জোড়াটা আমাদের। একটি তিরমিযীতে (৩৬৭৫), তিনি একে হাসান সহীহ বলেছেন। উমর (রাঃ) সেখানে বলেন, দানে অন্তত একবার আবু বকর (রাঃ)-কে ছাড়িয়ে যাওয়ার আশায় তিনি অর্ধেক সম্পদ নিয়ে এসেছিলেন, কিন্তু পারেননি। তাঁর মুখের ক্রিয়াটি সাবাকা, আমাদের আয়াতেরই ক্রিয়া। আবু বকর (রাঃ)-এর জবাব, আর এমন দান কেন সবার মাপ নয়, তা আছে ২৫:৬৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The other is in Sahih al-Bukhari (1221), from 'Uqba ibn al-Harith (RA): 'I offered the `Asr prayer with the Prophet (ﷺ) and after finishing the prayer with Taslim he got up quickly and went to some of his wives and then came out. He noticed the signs of astonishment on the faces of the people caused by his speed. He then said, \"I remembered while I was in my prayer that a piece of gold was Lying in my house and I disliked that it should remain with us throughout the night, and so I have ordered it to be distributed.\"'",
+            "bn": "অন্যটি সহীহ বুখারীতে (১২২১), উকবা ইবনুল হারিস (রাঃ) থেকে: \"আমি নবী ﷺ-এর সঙ্গে আসরের নামায পড়লাম। সালাম ফিরিয়ে তিনি দ্রুত উঠে দাঁড়ালেন এবং তাঁর এক স্ত্রীর ঘরে গেলেন। তারপর বেরিয়ে এলেন। তাঁর এই দ্রুততায় লোকদের চেহারায় যে বিস্ময় ফুটে উঠেছিল, তা তিনি দেখলেন। তখন তিনি বললেন, 'নামাযে থাকা অবস্থায় আমার মনে পড়ল, আমাদের কাছে কিছু সোনা রয়ে গেছে। সন্ধ্যা পর্যন্ত বা রাতভর তা আমাদের কাছে থাকুক, এটা আমার ভালো লাগল না। তাই তা বণ্টন করে দিতে বলেছি।'\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Look at what was hurried and what was not. The prayer was finished, with its taslim, before he ﷺ stood. What would not wait was something meant for others; another narration in al-Bukhari (1430) says that the gold was from the charity. The people were startled by his speed, and he explained it to them. A single night's delay might have seemed small to anyone else. He did not like even that.",
+            "bn": "কোনটিতে তাড়া ছিল আর কোনটিতে ছিল না, খেয়াল করুন। নামায শেষ হয়েছে, সালামও ফেরানো হয়েছে, তারপরই তিনি ﷺ উঠেছেন। যা অপেক্ষায় ফেলে রাখেননি, তা ছিল অন্যদের জন্য। বুখারীরই আরেক বর্ণনায় (১৪৩০) আছে, সোনাটুকু ছিল সদকার। তাঁর দ্রুততায় মানুষ চমকে গিয়েছিল, আর তিনি তাদের কারণটা বুঝিয়ে বললেন। মাত্র একটা রাতের দেরি অন্য কারও কাছে হয়তো সামান্য মনে হতো। তিনি সেটুকুও পছন্দ করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Early, Not Rushed",
+          "bn": "আগেভাগে, হুড়োহুড়ি নয়"
+        },
+        "p": [
+          {
+            "en": "Hastening to good is not the same as haste inside it. Al-Bukhari's hadith about coming to the prayer (636), quoted in the reflection on 62:9, asks for calm and dignity on the way and tells people not to hurry. Under 21:90, where the same phrase praises others, as-Sa'di speaks of deeds done in their best times and completed as they should be. So we understand the verse like this: do not put the good off, begin it early, and then give it the time it needs. Rushed bowing or a reckless drive to a lesson is no part of it.",
+            "bn": "ভালো কাজের দিকে ছোটা আর ভালো কাজের ভেতরে হুড়োহুড়ি করা এক কথা নয়। নামাযে আসা নিয়ে বুখারীর হাদীসটি (৬৩৬) ৬২:৯ আয়াতের আলোচনায় আছে। সেখানে পথে শান্ত ও গম্ভীর থাকতে বলা হয়েছে, তাড়াহুড়া করতে মানা করা হয়েছে। ২১:৯০ আয়াতে একই কথায় অন্যদের প্রশংসা এসেছে, আর সা'দী সেখানে বলেন সবচেয়ে ভালো সময়ে আমল করা আর ঠিকমতো শেষ করার কথা। আমরা তাই আয়াতটি এভাবে বুঝি: ভালো কাজ ফেলে রাখবেন না, আগেভাগে শুরু করুন, তারপর তার যতটুকু সময় দরকার ততটুকু দিন। তাড়াহুড়ার রুকু বা দ্বীনি মজলিসে পৌঁছাতে বেপরোয়া গাড়ি চালানো এর মধ্যে পড়ে না।"
+          },
+          {
+            "en": "Nor, as we read it, does the verse shame anyone for being slow. Someone who is ill, worn out, or up all night with a child can hear the word outstrip and feel left behind. As-Sa'di's runners seized the chances that came to them, and chances are not handed out alike. Al-Bukhari (2996) records that a servant who falls ill or travels has written for him what he used to do in health and at home; the wording is at 4:95. And the next verse, 23:62, says that no soul is charged beyond its capacity.",
+            "bn": "আমরা যেমন বুঝি, ধীরে চলার জন্য আয়াতটি কাউকে লজ্জাও দেয় না। যে অসুস্থ, যে ক্লান্ত, যে বাচ্চা নিয়ে সারা রাত জেগেছে, অগ্রগামী কথাটা শুনে তার মনে হতে পারে, আমি তো পিছিয়ে পড়লাম। সা'দীর দৌড়বিদরা সেই সুযোগই লুফে নিয়েছিল, যা তাদের সামনে এসেছিল। আর সুযোগ সবার ভাগে সমান আসে না। বুখারীতে (২৯৯৬) আছে, বান্দা অসুস্থ হলে বা সফরে গেলে তার জন্য সেই আমলই লেখা হয়, যা সে সুস্থ অবস্থায় ঘরে থেকে করত। পুরো ভাষ্য ৪:৯৫ আয়াতের আলোচনায়। আর ঠিক পরের আয়াত, ২৩:৬২, বলে দেয়, কারও উপর সাধ্যের বাইরে কিছু চাপানো হয় না।"
+          },
+          {
+            "en": "What is left for a reader is near at hand. Which good thing have I heard of, or been offered, and set aside for later? It may be an apology, a debt that could be paid today, two unhurried rak'as, or money put by for charity and never sent. The people in this portrait are still trembling as they run, so being early gives them nothing to boast of over those behind. Ask Allah to be counted among them, choose the nearest good, and begin.",
+            "bn": "পাঠকের জন্য যা থাকে, তা হাতের কাছেই। কোন ভালো কাজের কথা আমি শুনেছি, বা কোন সুযোগ পেয়েছি, অথচ পরের জন্য সরিয়ে রেখেছি? হতে পারে কারও কাছে মাফ চাওয়া, আজই শোধ করা যায় এমন কোনো ঋণ, ধীরেসুস্থে দুই রাকাত নামায, কিংবা সদকার জন্য তুলে রাখা টাকা, যা আজও পাঠানো হয়নি। এই ছবির মানুষেরা ছুটতে ছুটতেও কাঁপছে। তাই আগে পৌঁছে পেছনের মানুষদের উপর বড়াই করার কিছু তাদের নেই। আল্লাহর কাছে চান, তিনি যেন আপনাকে তাদের মধ্যে গুনে নেন। তারপর সবচেয়ে কাছের ভালো কাজটি বেছে নিয়ে শুরু করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "23:62": {
     "sections": [
       {
