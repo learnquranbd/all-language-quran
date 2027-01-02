@@ -80519,6 +80519,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Meet the truth with wonder and a willingness to weigh it. A laugh can push it away for a moment, but it has answered nothing.",
     "lessonBn": "সত্য সামনে এলে বিস্ময় নিয়ে থামুন, কথাটা ভেবে দেখুন। হেসে তাকে কিছুক্ষণের জন্য দূরে সরানো যায়, কিন্তু তাতে কোনো জবাব দেওয়া হয় না।"
+  },
+  "41:29": {
+    "reflectionEn": "They are already in the Fire when they make this request: our Lord, show us the ones who led us astray, from the jinn and from humankind, and we will put them under our feet. The anger is real, and so is the harm that was done to them. But look at what the request leaves out. It asks to see someone else, and says nothing about the road the speakers walked themselves. It comes at a time when seeing changes nothing for them. I can ask to be shown the same thing today, while it still helps. Whose voice pulls me away from Allah? Where did I agree to go along? And is there anyone who is a little further from Him because of me?",
+    "reflectionBn": "আগুনের ভেতরে পৌঁছে তারা এ আবেদন করছে: হে আমাদের রব, জ্বিন আর মানুষের মধ্য থেকে যারা আমাদের পথভ্রষ্ট করেছে, তাদের একবার দেখিয়ে দিন, আমরা তাদের পায়ের নিচে রাখব। রাগটা সত্যি, তাদের যে ক্ষতি করা হয়েছে সেটাও সত্যি। কিন্তু আবেদনে কী বাদ পড়ল, খেয়াল করুন। তারা দেখতে চায় অন্য কাউকে, অথচ যে পথে নিজেরা হেঁটেছে তা নিয়ে একটা কথাও নেই। আর দেখতে চাইছে এমন সময়ে, যখন দেখে তাদের আর কোনো লাভ নেই। এই একই জিনিস আমি আজ দেখতে চাইতে পারি, যখন দেখলে কাজে লাগবে। কার কণ্ঠ আমাকে আল্লাহর কাছ থেকে সরিয়ে নেয়? কোথায় আমি নিজেই সায় দিয়েছি? আর আমার কারণে কেউ কি তাঁর কাছ থেকে একটু দূরে সরে গেছে?",
+    "pointsEn": [
+      "If I asked Allah today to show me what is leading me away from Him, what do I already suspect I would see?",
+      "When I tell the story of a wrong turn I took, how much of it is about other people, and where do I come into it?",
+      "Is there someone whose misleading or hurt I still carry, and have I brought that anger to Allah, who knows all of it?",
+      "Has anyone picked up a bad habit, a doubt or a careless word from me, and what can I do about it this week?",
+      "Which voice, friend or screen do I follow without ever asking where it is taking me?"
+    ],
+    "pointsBn": [
+      "কোন জিনিস আমাকে আল্লাহর কাছ থেকে সরিয়ে নিচ্ছে, আজ যদি তাঁর কাছে তা দেখতে চাই, কী দেখব বলে মনে মনে আগেই আঁচ করছি?",
+      "নিজের ভুল পথে যাওয়ার গল্প বলার সময় কতটা বলি অন্যদের কথা, আর তার মধ্যে আমি নিজে কোথায় থাকি?",
+      "কেউ আমাকে ভুল পথে নিয়েছিল বা আঘাত দিয়েছিল, সে কষ্ট কি এখনো বয়ে বেড়াচ্ছি? সে রাগের কথা কি আল্লাহকে বলেছি, যিনি এর সবটাই জানেন?",
+      "আমার কাছ থেকে কেউ কি কোনো বদ অভ্যাস, কোনো সন্দেহ বা বেফাঁস কথা শিখে নিয়েছে? এ সপ্তাহে তা শুধরাতে আমি কী করতে পারি?",
+      "কোন কণ্ঠ, বন্ধু বা স্ক্রিনের পেছনে আমি ছুটছি, অথচ একবারও জিজ্ঞেস করিনি সে আমাকে কোথায় নিয়ে যাচ্ছে?"
+    ],
+    "lessonEn": "Rage at whoever misled you is no way out once the road has ended; ask Allah to show you now what is pulling you off His path, and leave it while leaving still helps.",
+    "lessonBn": "পথ ফুরিয়ে গেলে যে ভুল পথে নিয়েছিল তার উপর রাগ করে মুক্তি মেলে না। কী আপনাকে আল্লাহর পথ থেকে সরাচ্ছে তা আজই তাঁর কাছে দেখতে চান, আর সময় থাকতেই তা ছেড়ে দিন।"
   }
 };
 

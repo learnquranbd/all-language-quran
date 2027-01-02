@@ -2647,6 +2647,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "41:29": {
+    "sections": [
+      {
+        "h": {
+          "en": "Spoken From Inside the Fire",
+          "bn": "আগুনের ভেতর থেকে বলা কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-qala lladhina kafaru rabbana arina lladhayni adallana mina l-jinni wa-l-ins: and those who disbelieved will say, our Lord, show us the two who led us astray, of the jinn and of humankind. Naj'alhuma tahta aqdamina li-yakuna mina l-asfalin: we will put them under our feet, so that they may be among the lowest. The verse is sixteen Arabic words long. 41:28 has just called the Fire their home of eternity, and here the people who are in it begin to speak.",
+            "bn": "ওয়া কালাল্লাযীনা কাফারূ রাব্বানা আরিনাল্লাযাইনি আদাল্লানা মিনাল জিন্নি ওয়াল ইনস: যারা কুফরি করেছিল তারা বলবে, হে আমাদের রব, জ্বিন ও মানুষের মধ্য থেকে যে দুজন আমাদের পথভ্রষ্ট করেছে, তাদের আমাদের দেখিয়ে দিন। নাজ'আলহুমা তাহতা আকদামিনা লিয়াকূনা মিনাল আসফালীন: আমরা তাদের রাখব আমাদের পায়ের নিচে, যাতে তারা সবচেয়ে নিচুদের দলে পড়ে। আয়াতটিতে আরবি শব্দ ষোলোটি। ৪১:২৮ আয়াত সবেমাত্র আগুনকে তাদের চিরকালের ঘর বলেছে। এবার সে ঘরের বাসিন্দারা কথা বলতে শুরু করে।"
+          },
+          {
+            "en": "The Arabic verb is past, qala, they said, though the scene is still to come. Al-Qurtubi explains that it is mentioned in the wording of the past while the future is meant, and he places the speakers in the Fire. At-Tabari sets the moment on the Day of Resurrection, after they have been made to enter Jahannam. Al-Baghawi and al-Muyassar likewise have them speaking in the Fire. As-Sa'di narrows down who is talking: the followers among them, as what comes after shows, speaking in rage against those who misled them.",
+            "bn": "আরবিতে ক্রিয়াটি অতীতের, কালা, অর্থাৎ বলল, অথচ দৃশ্যটা এখনো আসেনি। কুরতুবী বুঝিয়ে দেন, কথাটা বলা হয়েছে অতীতের শব্দে, কিন্তু উদ্দেশ্য ভবিষ্যৎ। বক্তারা তখন আগুনে, এ কথাও তিনি বলেন। তাবারীর মতে সময়টা কিয়ামতের দিন, তাদের জাহান্নামে ঢোকানোর পরে। বাগাভী ও মুয়াসসারও বলেন, কথাগুলো তারা আগুনে থেকেই বলছে। কারা বলছে, সা'দী তা আরও নির্দিষ্ট করেন: তাদের মধ্যে যারা ছিল অনুসারী, পরের কথাগুলোই তার প্রমাণ। যারা তাদের ভুল পথে নিয়েছিল, তাদের উপর প্রচণ্ড রাগ থেকে তারা বলছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First They Ask for Sight",
+          "bn": "আগে তারা দেখতে চায়"
+        },
+        "p": [
+          {
+            "en": "The request opens with arina, show us. Two other pleas from the Fire go straight to a penalty. In 7:38 the last of them ask that the first be given a double punishment, and in 33:68 the followers ask the same for their masters and add a curse. Here the first thing wanted is sight: let us see them. What follows is cast as the speakers' own act, naj'alhuma, we will put them. That comparison is ours, drawn from the wording of the three verses, and the reflections on 7:38 and 33:68 tell those scenes in full.",
+            "bn": "আবেদনের প্রথম শব্দ আরিনা, আমাদের দেখান। আগুন থেকে করা আরও দুটি আবেদন সোজা শাস্তির কথায় চলে যায়। ৭:৩৮ আয়াতে শেষের দল চায় প্রথম দলকে দ্বিগুণ শাস্তি দেওয়া হোক। ৩৩:৬৮ আয়াতে অনুসারীরা তাদের নেতাদের জন্য একই জিনিস চায়, সঙ্গে জুড়ে দেয় অভিশাপ। এখানে সবার আগে চাওয়া হচ্ছে চোখের দেখা: ওদের একবার দেখি। এর পরের কাজটা তারা নিজেরাই করবে বলে জানায়, নাজ'আলহুমা, আমরা তাদের রাখব। তুলনাটা আমাদের, তিনটি আয়াতের শব্দ পাশাপাশি রেখে করা। ওই দুই দৃশ্যের পুরো আলোচনা আছে ৭:৩৮ ও ৩৩:৬৮ আয়াতের তাদাব্বুরে।"
+          },
+          {
+            "en": "Al-Qurtubi records that the word was recited in more than one way. Ibn 'Amir, among others, read it with a still ra', arna; from Abu 'Amr both that and a quick, shortened vowel are reported; others gave the vowel its full length, arina. He prefers none of them, mentions no difference in meaning here, and refers back to his earlier discussion. The same word stands in the prayer of Ibrahim (AS) and Isma'il (AS) in 2:128, and the reflection on that verse sets out what at-Tabari says about the two forms. There it asks to be shown how to worship; here it asks to be shown whom to blame.",
+            "bn": "কুরতুবী জানান, শব্দটি একাধিকভাবে পড়া হয়েছে। ইবন আমিরসহ কয়েকজন পড়েছেন রা-তে সাকিন দিয়ে, আরনা। আবু আমর থেকে দুটি বর্ণনা আছে: এভাবে সাকিন দিয়ে, আবার স্বরটা দ্রুত, সংক্ষিপ্ত করেও। অন্যরা স্বরটা পুরো উচ্চারণ করেছেন, আরিনা। কোনোটিকে তিনি এগিয়ে রাখেন না, এখানে অর্থের তফাতও উল্লেখ করেন না, শুধু নিজের আগের আলোচনার দিকে ইশারা করেন। এই একই শব্দ আছে ২:১২৮ আয়াতে, ইবরাহীম (আঃ) ও ইসমাঈল (আঃ)-এর দোয়ায়। শব্দের দুই রূপ নিয়ে তাবারীর কথা সে আয়াতের তাদাব্বুরে আছে। সেখানে চাওয়া হয়েছে ইবাদতের নিয়ম দেখতে, আর এখানে দেখতে চাওয়া হচ্ছে দোষ কার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Iblis, and a Brother's Killer",
+          "bn": "ইবলীস, আর ভাইয়ের হত্যাকারী"
+        },
+        "p": [
+          {
+            "en": "Alladhayni is a dual: the two who. Which two? One answer names a pair. At-Tabari first paraphrases the words openly, those who led us astray from among Your creation, of their jinn and their humans, and then says: it has been said that the one from the jinn is Iblis and the one from humankind is the son of Adam (AS) who killed his brother. He brings this from 'Ali ibn Abi Talib (RA) by several chains, giving them no grading, and from Qatada, who says the devil and the son of Adam who killed his brother.",
+            "bn": "আল্লাযাইনি দ্বিবচন: যে দুজন। কোন দুজন? একটি উত্তরে নির্দিষ্ট এক জোড়ার কথা আসে। তাবারী প্রথমে কথাটা খোলা রেখে অর্থ করেন: আপনার সৃষ্টির মধ্যে জ্বিন ও মানুষের যারা আমাদের পথভ্রষ্ট করেছে। তারপর বলেন, বলা হয়েছে, জ্বিনদের মধ্যকার জন হলো ইবলীস, আর মানুষের মধ্যকার জন আদম (আঃ)-এর সেই পুত্র, যে নিজের ভাইকে হত্যা করেছিল। এটি তিনি কয়েকটি সনদে বর্ণনা করেন আলী ইবন আবী তালিব (রাঃ) থেকে, কোনো মান উল্লেখ না করে। কাতাদা থেকেও আনেন, তাঁর কথায়: শয়তান, আর আদমের সেই পুত্র যে ভাইকে হত্যা করেছিল।"
+          },
+          {
+            "en": "Others carry the same answer. Ibn Kathir opens his comment with the report from 'Ali (RA). Al-Qurtubi gives the reading as his first, from Ibn 'Abbas (RA), Ibn Mas'ud (RA) and others, without a chain. Al-Baghawi states it as the meaning and names the brother, Qabil. That name is the commentators'; neither this verse nor the account in 5:27 to 5:31 names him. Al-Baghawi also supplies the reason these two are singled out: because the two of them set the precedent of disobedience. On his account, what marks the pair out is that they began something which others then took up.",
+            "bn": "অন্যরাও এই উত্তর বয়ে এনেছেন। ইবন কাসীর তাঁর আলোচনা শুরুই করেন আলী (রাঃ)-এর বর্ণনা দিয়ে। কুরতুবী একে রাখেন প্রথম মত হিসেবে, ইবন আব্বাস (রাঃ), ইবন মাসঊদ (রাঃ) ও আরও কয়েকজনের বরাতে, সনদ ছাড়া। বাগাভী এটিকেই আয়াতের অর্থ বলেন আর ভাইটির নাম দেন কাবীল। নামটা তাফসীরকারদের দেওয়া। এ আয়াতে বা ৫:২৭ থেকে ৫:৩১ আয়াতের কাহিনিতে কোনো নাম নেই। বিশেষ করে এ দুজনই কেন, বাগাভী সে কারণও জানান: নাফরমানির রীতি চালু করেছিল এরাই। তাঁর কথা অনুযায়ী এ দুজন আলাদা এ কারণে যে তারা যা শুরু করেছিল, পরে অন্যরা তা ধরে নিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Caller Has His Crowd",
+          "bn": "যার ডাকে যারা গিয়েছিল"
+        },
+        "p": [
+          {
+            "en": "As-Suddi's report from 'Ali (RA) divides the crowd between the pair. In at-Tabari's text, everyone guilty of a major sin who entered the Fire because of that call cries out for the son of Adam (AS), and everyone guilty of shirk for Iblis, both from inside the Fire. The chain there names nobody between as-Suddi and 'Ali (RA), and neither at-Tabari nor Ibn Kathir, who has a shorter form, gives a grading. The report concerns people already there and is no verdict that a Muslim who sins is lost: in 4:48 Allah forgives what is less than shirk for whom He wills, as the reflection there explains.",
+            "bn": "আলী (রাঃ) থেকে সুদ্দীর বর্ণনা ভিড়টাকে দুজনের মধ্যে ভাগ করে দেয়। তাবারীর পাঠে আছে, কবীরা গুনাহ করে যারা সেই ডাকের কারণে আগুনে ঢুকেছে, তারা ডাকবে আদম (আঃ)-এর সেই পুত্রকে। আর যারা শিরক করেছে তারা ডাকবে ইবলীসকে। আগুনের ভেতর থেকেই তারা এ দুজনকে ডাকবে। সেখানকার সনদে সুদ্দী আর আলী (রাঃ)-এর মাঝে কারও নাম নেই। তাবারী কোনো মান উল্লেখ করেন না, ইবন কাসীরও না, যিনি বর্ণনাটি আরও ছোট করে এনেছেন। বর্ণনাটি তাদের নিয়ে, যারা আগুনে ঢুকেই গেছে। কোনো মুসলিম গুনাহ করলেই সে শেষ, এমন রায় এতে নেই: ৪:৪৮ আয়াতে আছে, শিরকের চেয়ে ছোট গুনাহ আল্লাহ যাকে চান ক্ষমা করেন। সে আয়াতের তাদাব্বুরে এর ব্যাখ্যা আছে।"
+          },
+          {
+            "en": "Iblis, Ibn Kathir explains, calls to every evil, from shirk down; for the brother who killed, he turns to a hadith. Its gist is that the first son of Adam (AS) carries a share of the blood of every soul killed unjustly, because he was the first to make killing a practice. Al-Bukhari records it (no. 3335), and so does Muslim (no. 1677); at-Tirmidhi, whom al-Qurtubi names as his source, has it at no. 2673 and calls it hasan sahih. The wording is quoted in the reflection on 5:29. Al-Qurtubi says the hadith testifies to this reading, though it does not itself mention 41:29.",
+            "bn": "ইবন কাসীর বুঝিয়ে দেন, ইবলীস ডাকে সব মন্দের দিকে, শিরক থেকে শুরু করে তার নিচের সবকিছুর দিকে। আর হত্যাকারী ভাইয়ের বেলায় তিনি যান একটি হাদীসের দিকে। হাদীসটির সারকথা এই: অন্যায়ভাবে যে প্রাণই নিহত হোক, তার রক্তের একটা ভাগ আদম (আঃ)-এর প্রথম পুত্রের উপর বর্তায়, কারণ হত্যার রীতি সে-ই প্রথম চালু করেছিল। বুখারী এটি বর্ণনা করেছেন (নং ৩৩৩৫), মুসলিমও (নং ১৬৭৭)। কুরতুবী বরাত দেন তিরমিযীর। তাঁর কিতাবে এটি ২৬৭৩ নম্বরে আছে, আর তিনি একে হাসান সহীহ বলেছেন। হাদীসের পুরো কথাটা আছে ৫:২৯ আয়াতের তাদাব্বুরে। কুরতুবী বলেন, হাদীসটি এ ব্যাখ্যার পক্ষে সাক্ষ্য দেয়। তবে হাদীসে ৪১:২৯ আয়াতের উল্লেখ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Everyone of Both Kinds",
+          "bn": "নাকি দুই জাতের সবাই"
+        },
+        "p": [
+          {
+            "en": "The second answer hears no particular pair at all. Al-Qurtubi records it under qila, it is said: the word is meant as a genus, and it was put in the dual because the two kinds, jinn and human, differ. As-Sa'di reads the verse this way without mentioning the other view. The two, he says, are the two classes who led us to misguidance and punishment, from the devils of the jinn and the devils of humankind, the callers to Jahannam.",
+            "bn": "দ্বিতীয় উত্তরে নির্দিষ্ট কোনো জোড়াই নেই। কুরতুবী এটি আনেন কীলা, অর্থাৎ বলা হয়, দিয়ে: শব্দটি এখানে জাতি বোঝাতে এসেছে, আর দ্বিবচন হয়েছে জাত দুটি, জ্বিন আর মানুষ, আলাদা বলে। সা'দী আয়াতটি এভাবেই পড়েন, অন্য মতটির কথা তোলেন না। তাঁর কথায়, এ দুই মানে দুই শ্রেণি, যারা আমাদের গোমরাহী আর শাস্তির দিকে টেনে এনেছে: জ্বিন শয়তান ও মানুষ শয়তান, জাহান্নামের দিকে যারা ডাকে।"
+          },
+          {
+            "en": "So the commentaries read here do not speak with one voice. Al-Baghawi gives only the named pair; as-Sa'di gives only the two kinds; al-Qurtubi sets down both and at-Tabari reports the pair after a paraphrase that names nobody. Al-Muyassar keeps the verse's own breadth: those of Your creation, jinn and human, who led us astray. Both answers stay open here. They share one thing, which the verse itself says: misleading came from two directions, one of them unseen and one of them as familiar as another human being.",
+            "bn": "কাজেই এখানে দেখা তাফসীরগুলো এক সুরে কথা বলে না। বাগাভী বলেন শুধু নাম ধরা জোড়াটির কথা, সা'দী শুধু দুই জাতের কথা। কুরতুবী দুটোই লেখেন। তাবারী আগে কারও নাম না নিয়ে অর্থ করেন, তারপর জোড়াটির বর্ণনা আনেন। মুয়াসসার আয়াতের ব্যাপকতাই ধরে রাখে: আপনার সৃষ্টির মধ্যে জ্বিন ও মানুষের যারা আমাদের পথভ্রষ্ট করেছে। দুটি উত্তরই এখানে খোলা রইল। একটা জায়গায় তারা মেলে, আর সে কথা আয়াতেই আছে: ভুল পথের টান এসেছিল দুই দিক থেকে। একটি দিক চোখে দেখা যায় না, অন্যটি আরেকজন মানুষের মতোই চেনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Under the Feet",
+          "bn": "পায়ের নিচে কেন"
+        },
+        "p": [
+          {
+            "en": "Tahta aqdamina, under our feet. At-Tabari explains the phrase by how the Fire is arranged. The gates of Jahannam are some of them lower than others, and whatever is lower is harder on its people, and their punishment is harsher. That, he says, is why these disbelievers ask their Lord to show them the two who misled them: to put them lower than themselves, so that they come under the severest punishment. Ibn Kathir has the same sense in fewer words: lower than us in the punishment, so that they are punished more severely than we are.",
+            "bn": "তাহতা আকদামিনা, আমাদের পায়ের নিচে। তাবারী কথাটা বোঝান আগুন কীভাবে সাজানো তা দিয়ে। জাহান্নামের দরজাগুলোর একটি আরেকটির নিচে। যেটি যত নিচে, তার বাসিন্দাদের উপর তা তত কঠিন, তাদের শাস্তিও তত কড়া। তিনি বলেন, এ কারণেই এই কাফিররা তাদের রবের কাছে চায়, যে দুজন তাদের ভুল পথে নিয়েছিল তাদের দেখিয়ে দেওয়া হোক: ওই দুজনকে নিজেদের চেয়ে নিচে রাখবে, যাতে তারা পড়ে সবচেয়ে কঠিন শাস্তিতে। ইবন কাসীর একই অর্থ বলেন আরও অল্প কথায়: শাস্তিতে আমাদের চেয়ে নিচে, যাতে তাদের শাস্তি আমাদের চেয়ে কঠিন হয়।"
+          },
+          {
+            "en": "Al-Qurtubi looks at the motive. They asked for this, he writes, so that they might get satisfaction from them by putting them beneath their feet; and he adds that they were asking Allah to double the punishment of whoever had been the cause of their going astray, jinn or human. As-Sa'di hears rage in the whole request. Nothing in these glosses, we notice, says that the speakers' own punishment would become lighter. What they hope to gain is only that someone else should have it worse, and should have it beneath them.",
+            "bn": "কুরতুবী তাকান উদ্দেশ্যের দিকে। তিনি লেখেন, তারা এটা চেয়েছে ওদের পায়ের নিচে রেখে মনের ক্ষোভ মেটাতে। আরও বলেন, জ্বিন হোক বা মানুষ, যে-ই তাদের গোমরাহীর কারণ হয়েছিল, আল্লাহ যেন তার শাস্তি দ্বিগুণ করেন, এটাই ছিল তাদের চাওয়া। সা'দী গোটা আবেদনেই রাগ শুনতে পান। আমাদের চোখে পড়ে, বক্তাদের নিজেদের শাস্তি এতে হালকা হবে, এসব ব্যাখ্যার কোথাও সে কথা নেই। তাদের আশা শুধু এটুকু: অন্য কেউ আরও খারাপ অবস্থায় থাকুক, আর থাকুক তাদেরই পায়ের তলায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lower in Place, or in Honour",
+          "bn": "নিচে মানে জায়গায়, নাকি মর্যাদায়"
+        },
+        "p": [
+          {
+            "en": "Li-yakuna mina l-asfalin, so that they may be among the lowest. Most of the commentators take this as a place. At-Tabari, al-Qurtubi, al-Baghawi, Ibn Kathir and al-Muyassar all speak of ad-dark al-asfal, the lowest level of the Fire, the phrase the Qur'an uses of the hypocrites in 4:145. Al-Baghawi adds a saying of Ibn 'Abbas (RA) that puts it by severity: so that they may be in a harsher punishment than ours. Place and severity meet in at-Tabari's explanation, since for him the lower level is the harder one.",
+            "bn": "লিয়াকূনা মিনাল আসফালীন, যাতে তারা সবচেয়ে নিচুদের দলে পড়ে। বেশির ভাগ তাফসীরকার একে জায়গা অর্থে নেন। তাবারী, কুরতুবী, বাগাভী, ইবন কাসীর ও মুয়াসসার সবাই বলেন আদ-দারকুল আসফালের কথা, আগুনের সবচেয়ে নিচের স্তর। ৪:১৪৫ আয়াতে কুরআন মুনাফিকদের বেলায় এই শব্দই ব্যবহার করেছে। বাগাভী ইবন আব্বাস (রাঃ)-এর একটি কথাও যোগ করেন, যেখানে মাপকাঠি শাস্তির তীব্রতা: যাতে তাদের শাস্তি আমাদের চেয়ে কঠিন হয়। তাবারীর ব্যাখ্যায় জায়গা আর তীব্রতা এক হয়ে যায়, কারণ তাঁর কাছে যে স্তর যত নিচে, তা তত কঠিন।"
+          },
+          {
+            "en": "As-Sa'di hears standing rather than depth. He glosses al-asfalin as the abased and humiliated, and then gives the followers' reasoning in their own voice: just as they misled us, put us to trial, and became a cause of our coming down. His wording makes the wish a kind of repayment. They were brought low by someone, and they want that someone brought lower. He closes with what the verse shows about these people: the rage of some of them against others, and how they disown one another.",
+            "bn": "সা'দী এখানে গভীরতার চেয়ে মর্যাদার কথা বেশি শোনেন। আল-আসফালীনের অর্থ তিনি করেন অপমানিত, লাঞ্ছিত। তারপর অনুসারীদের যুক্তিটা তাদের মুখেই বসান: যেমন তারা আমাদের পথভ্রষ্ট করেছে, ফিতনায় ফেলেছে, আর আমাদের নিচে নামার কারণ হয়েছে। তাঁর কথায় ইচ্ছাটা দাঁড়ায় এক রকম শোধ নেওয়া। কেউ তাদের নিচে নামিয়েছে, এবার তারা তাকে আরও নিচে দেখতে চায়। এ মানুষগুলো সম্পর্কে আয়াত কী দেখায়, তা বলে তিনি শেষ করেন: একজনের উপর আরেকজনের প্রচণ্ড রাগ, আর একে অপরের সঙ্গে সম্পর্ক অস্বীকার করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rage Is Not an Exit",
+          "bn": "রাগে বেরোনোর পথ মেলে না"
+        },
+        "p": [
+          {
+            "en": "The verse records the request and stops. No reply follows in it. Ibn Kathir brings a reply from elsewhere. He starts with 7:38, for each there is double, but you do not know, and explains that Allah has given each of them the punishment he deserves, according to his deeds and the corruption he spread. Then he cites 16:88, where those who disbelieved and barred others from Allah's way are given punishment above punishment. The misleaders, then, are not overlooked. Their reckoning is already in Allah's hands, and it does not wait for their followers' anger.",
+            "bn": "আবেদনটুকু জানিয়েই আয়াত থেমে যায়। কোনো জবাব এখানে নেই। ইবন কাসীর জবাব আনেন অন্য জায়গা থেকে। শুরু করেন ৭:৩৮ আয়াত দিয়ে: প্রত্যেকের জন্যই দ্বিগুণ, কিন্তু তোমরা জানো না। তিনি বুঝিয়ে বলেন, যার যতটা শাস্তি প্রাপ্য, আমল আর ছড়ানো ফাসাদের হিসাবে আল্লাহ তাদের প্রত্যেককে তা দিয়েছেন। তারপর আনেন ১৬:৮৮ আয়াত, যেখানে কুফরি করে যারা অন্যদেরও আল্লাহর পথে বাধা দিয়েছে, তাদের শাস্তির উপর শাস্তি। যারা ভুল পথে নিয়েছিল, তারা তাহলে হিসাবের বাইরে নয়। তাদের হিসাব আল্লাহর হাতেই আছে, অনুসারীদের রাগের অপেক্ষায় তা আটকে নেই।"
+          },
+          {
+            "en": "And the followers? 41:24 has already said that the Fire is their residence if they endure, and that if they ask to make amends they will not be granted it. Anger opens no third door. Their sentence holds one verb about the past, adallana, they led us astray, and no verb for what they did themselves. In 33:67 the people of the Fire at least say we obeyed. In 14:22 the devil tells those who answered him to blame themselves, since he only called. These comparisons are ours; the reflections on 33:68 and 14:22 tell those two scenes.",
+            "bn": "আর অনুসারীরা? ৪১:২৪ আয়াত আগেই বলে দিয়েছে, সবর করলেও আগুনই তাদের ঠিকানা, আর সন্তুষ্ট করার সুযোগ চাইলেও সে সুযোগ তারা পাবে না। রাগ তাদের জন্য নতুন কোনো দরজা খোলে না। তাদের কথায় অতীত নিয়ে ক্রিয়া একটিই, আদাল্লানা, তারা আমাদের পথভ্রষ্ট করেছে। নিজেরা কী করেছিল, তার জন্য কোনো ক্রিয়া নেই। ৩৩:৬৭ আয়াতে আগুনের লোকেরা অন্তত বলে, আমরা মেনেছিলাম। ১৪:২২ আয়াতে শয়তান তার ডাকে সাড়া দেওয়া লোকদের বলে নিজেদেরই দোষ দিতে, সে তো শুধু ডেকেছিল। তুলনাগুলো আমাদের, আর ওই দুই দৃশ্যের কথা আছে ৩৩:৬৮ ও ১৪:২২ আয়াতের তাদাব্বুরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking to Be Shown Today",
+          "bn": "আজই দেখতে চাওয়া"
+        },
+        "p": [
+          {
+            "en": "A plain word about its use. The verse reports what people in the Fire will say, as the text describes them. It licenses nothing against any living person or community: no one may point at a teacher, a leader, a family or a people and announce that these are the two it means, or claim to know who will say these words. Nor does it blame anyone who was deceived, pressured or hurt by another, or call that wrong small. Someone who misleads others answers for it. The wish to trample is reported here, not recommended. The verse only shows that his guilt does not carry his follower out.",
+            "bn": "আয়াতটির ব্যবহার নিয়ে একটা কথা সোজাসুজি বলা দরকার। আগুনের লোকেরা কী বলবে, আয়াত তা-ই জানায়, আর তাদের পরিচয় ততটুকুই যতটুকু আয়াতে আছে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কোনো শিক্ষক, নেতা, পরিবার বা জাতির দিকে আঙুল তুলে কেউ বলতে পারে না যে আয়াতের সেই দুজন এরাই। কারা এ কথা বলবে, তা জানার দাবিও কেউ করতে পারে না। যাকে কেউ ঠকিয়েছে, চাপ দিয়েছে বা আঘাত করেছে, আয়াত তাকে দোষ দেয় না, সে অন্যায়কে ছোটও বলে না। অন্যকে যে ভুল পথে নেয়, জবাব তাকে দিতেই হবে। পায়ে মাড়ানোর ইচ্ছাটা আয়াত শুধু জানায়, তা করতে বলে না। আয়াত শুধু দেখায়, তার দোষ তার অনুসারীকে বের করে আনে না।"
+          },
+          {
+            "en": "In the next verse, 41:30, people say our Lord is Allah and then stay upright, and angels come down to them with good news. The speakers of 41:29 say rabbana too, in the Fire, and use it to ask for someone to trample. Setting the two side by side is our own observation. What they asked to see then can be asked for now, in our own words, not a transmitted supplication: my Lord, show me what is leading me away from You, and who is being led away by me. What is seen today can still be left, mended, or repented of.",
+            "bn": "পরের আয়াতে, ৪১:৩০-এ, কিছু মানুষ বলে আমাদের রব আল্লাহ, তারপর তাতে অটল থাকে, আর ফেরেশতারা সুসংবাদ নিয়ে তাদের কাছে নামে। ৪১:২৯ আয়াতের বক্তারাও বলে রাব্বানা, তবে আগুনে পৌঁছে, আর তা বলে চায় পায়ে মাড়ানোর মতো কাউকে। দুটিকে পাশাপাশি রাখা আমাদের নিজেদের পর্যবেক্ষণ। তারা তখন যা দেখতে চেয়েছে, তা এখনই চাওয়া যায়। কথাগুলো আমাদের নিজেদের, বর্ণিত কোনো দোয়া নয়: হে আমার রব, কী আমাকে আপনার কাছ থেকে সরিয়ে নিচ্ছে আমাকে দেখান, আর আমার কারণে কে সরে যাচ্ছে তা-ও দেখান। আজ দেখতে পেলে ছেড়ে দেওয়া যায়, শুধরে নেওয়া যায়, তওবাও করা যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "41:30": {
     "sections": [
       {
