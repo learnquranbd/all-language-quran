@@ -82097,6 +82097,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do your work soundly with the plain means you have been given, and trust Allah to carry you: Nuh (AS) built with planks, and the carrying was his Lord's.",
     "lessonBn": "যে সাদামাটা উপায় হাতে আছে তা দিয়েই কাজটা মজবুত করে করুন, আর বহনের ভার আল্লাহর উপর ছাড়ুন: নূহ (আঃ) গড়েছিলেন তক্তা দিয়ে, আর তাঁকে বহন করেছিলেন তাঁর রব।"
+  },
+  "65:11": {
+    "reflectionEn": "A surah about divorce, waiting and nursing wages pauses near its end to say what revelation is for. A messenger recites, the verses are clear, and the aim is stated: to bring those who believe and do good out of darknesses into the light. I notice that it is believers who are named. So I can ask what is still unlit in me: a habit, a grudge, something I refuse to understand. The help comes as words read out to me, which means I have to be listening. Then the verse looks ahead, to Gardens without end and a provision that Allah has made good. Whatever is tight tonight, at home or in my pocket, the recitation is leading somewhere. Am I letting it lead me?",
+    "reflectionBn": "তালাক, ইদ্দত আর দুধ পান করানোর পারিশ্রমিক নিয়ে কথা বলতে বলতে সূরাটি শেষের দিকে এসে একটু থামে, আর জানিয়ে দেয় ওহী কীসের জন্য। একজন রাসূল তিলাওয়াত করছেন, আয়াতগুলো স্পষ্ট, উদ্দেশ্যটাও বলা আছে: যারা ঈমান এনেছে ও সৎকাজ করেছে, তাদের অন্ধকার থেকে আলোতে বের করে আনা। লক্ষ করি, নাম নেওয়া হয়েছে মুমিনদেরই। তাই নিজেকে জিজ্ঞেস করতে পারি, আমার ভেতরে কোন কোণে এখনো আলো পৌঁছায়নি: কোনো অভ্যাস, কোনো পুরোনো রাগ, এমন কিছু যা আমি বুঝতেই চাই না। সাহায্যটা আসে পড়ে শোনানো কথা হয়ে, কাজেই আমাকে কান পেতে থাকতে হয়। তারপর আয়াত সামনে তাকায়, এমন জান্নাতের দিকে যার শেষ নেই, আর এমন রিযিকের দিকে যা আল্লাহ সুন্দর করে রেখেছেন। আজ রাতে ঘরে বা পকেটে যত টানাটানিই থাকুক, এই তিলাওয়াত আমাকে কোথাও নিয়ে যাচ্ছে। আমি কি তার সঙ্গে চলছি?",
+    "pointsEn": [
+      "Which corner of my life have I kept unlit because I already know what the light would show?",
+      "When the Qur'an is recited near me, am I being read to, or is it only a sound in the room?",
+      "What one clear verse have I understood for years and still not acted on?",
+      "If someone watched how I behave in a family dispute, would they see a person walking towards light?",
+      "When money is short, does the provision promised here steady me, or have I stopped thinking of it?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন কোণটা আমি অন্ধকারেই রেখে দিয়েছি, কারণ আলো পড়লে কী দেখা যাবে তা আমার জানা?",
+      "কাছে কোথাও কুরআন তিলাওয়াত হলে আমি কি শ্রোতা, নাকি ওটা আমার কাছে ঘরের আর দশটা শব্দের মতো?",
+      "কোন স্পষ্ট আয়াতটি বহু বছর ধরে বুঝি, অথচ এখনো আমলে আনিনি?",
+      "পারিবারিক বিরোধে আমার আচরণ কেউ দেখলে কি মনে করবে, এ মানুষটা আলোর দিকে হাঁটছে?",
+      "টাকার টান পড়লে এখানে ওয়াদা করা রিযিকের কথা কি আমাকে স্থির রাখে, নাকি তা ভাবাই ছেড়ে দিয়েছি?"
+    ],
+    "lessonEn": "Let the recited verses lead you: take one clear verse into the darkest corner of your week, act on it, and trust the lasting provision Allah has promised.",
+    "lessonBn": "তিলাওয়াত করা আয়াতকে পথ দেখাতে দিন: সপ্তাহের সবচেয়ে অন্ধকার কোণে একটি স্পষ্ট আয়াত নিয়ে যান, সে অনুযায়ী আমল করুন, আর আল্লাহর ওয়াদা করা চিরস্থায়ী রিযিকে ভরসা রাখুন।"
   }
 };
 

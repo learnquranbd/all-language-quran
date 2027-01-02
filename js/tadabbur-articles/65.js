@@ -1087,6 +1087,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "65:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "Taqwa Asked in Return",
+          "bn": "দানের জবাবে তাকওয়া"
+        },
+        "p": [
+          {
+            "en": "Rasulan yatlu 'alaykum ayati llah: a messenger reciting to you the verses of Allah. The verse opens in the middle of a sentence. Verse 65:10 told the believers to fear Allah and said that He has sent down to them a reminder; this first word carries that statement on. Ibn 'Ashur hears in the whole statement the reason for the command: the sending down of the Book is an immense benefit to them, and it deserves their thanks. So taqwa here answers a gift.",
+            "bn": "রাসূলাই ইয়াতলূ আলাইকুম আয়াতিল্লাহ: একজন রাসূল, যিনি তোমাদের কাছে আল্লাহর আয়াত তিলাওয়াত করেন। আয়াতটি শুরু হয়েছে বাক্যের মাঝখান থেকে। ৬৫:১০ আয়াত মুমিনদের বলেছে আল্লাহকে ভয় করতে, আর জানিয়েছে যে তিনি তাদের প্রতি এক উপদেশ নাযিল করেছেন। এই প্রথম শব্দটি সে কথাকেই এগিয়ে নেয়। ইবন আশূর পুরো কথাটির মধ্যে আদেশের কারণ শোনেন: কিতাব নাযিল হওয়া তাদের জন্য বিরাট উপকার, আর সে জন্য তাদের শোকর পাওনা। তাকওয়া তাই এখানে চাওয়া হচ্ছে এক দানের জবাবে।"
+          },
+          {
+            "en": "The 34 Arabic words then move in three steps. First comes what is happening, a recitation of clear verses. Next comes its aim, that those who believe and do righteous deeds be brought out of the darknesses into the light. Last comes a promise to anyone who believes and acts: Gardens, without end, and a provision made good. Ibn 'Ashur adds that the small word qad before the sending down, in 65:10, stirs people to look through this Book and to follow the Messenger's guidance.",
+            "bn": "এরপর ৩৪টি আরবি শব্দ এগোয় তিনটি ধাপে। প্রথমে যা ঘটছে তার কথা: স্পষ্ট আয়াতের তিলাওয়াত। তারপর তার উদ্দেশ্য: যারা ঈমান আনে ও সৎকাজ করে, তাদের অন্ধকার থেকে আলোতে বের করে আনা। সবশেষে ওয়াদা, যে-ই ঈমান আনবে ও আমল করবে তার জন্য: অন্তহীন জান্নাত আর সুন্দর করে দেওয়া রিযিক। ইবন আশূর আরও বলেন, ৬৫:১০ আয়াতে নাযিলের কথার আগে বসা ছোট্ট শব্দ 'কাদ' মানুষকে নাড়া দেয়, যেন তারা এই কিতাব পাতা উল্টে দেখে আর রাসূল ﷺ-এর দেখানো পথে চলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Muhammad ﷺ, Jibril, or the Message",
+          "bn": "কে এই রাসূল, তিনটি মত"
+        },
+        "p": [
+          {
+            "en": "How the messenger is joined to the reminder is treated in the reflection on 65:10. What this verse adds is the question of who the messenger is. Al-Qurtubi says that most take him to be Muhammad ﷺ, and Muqatil and Ibn 'Ashur say the same. Ibn 'Ashur explains the joining by how closely the two are bound: the messengership became a fact for him when the Qur'an came down to him. Ibn 'Atiyya, after listing many views, calls it the clearest to him that the reminder is the Qur'an and the messenger is Muhammad ﷺ.",
+            "bn": "রাসূল শব্দটি উপদেশের সঙ্গে কীভাবে জুড়েছে, সে আলোচনা আছে ৬৫:১০ আয়াতের ভাবনায়। এ আয়াতে নতুন প্রশ্নটা হলো, এই রাসূল কে। কুরতুবী বলেন, অধিকাংশের মতে তিনি মুহাম্মাদ ﷺ। মুকাতিল আর ইবন আশূরও তা-ই বলেন। ইবন আশূর দুটির সম্পর্ক বোঝান ঘনিষ্ঠতা দিয়ে: তাঁর উপর কুরআন নাযিল হওয়ার সময়ই তাঁর রিসালাত বাস্তব রূপ পেয়েছে। ইবন আতিয়্যা অনেকগুলো মত সাজিয়ে শেষে বলেন, তাঁর কাছে সবচেয়ে স্পষ্ট এই যে উপদেশ হলো কুরআন আর রাসূল হলেন মুহাম্মাদ ﷺ।"
+          },
+          {
+            "en": "A second view names the angel Jibril (AS). Al-Qurtubi and al-Mawardi report it from al-Kalbi, with the remark that both the reminder and the messenger are then things sent down. Az-Zamakhshari gives it first and explains: Jibril (AS) is described as reciting the verses of Allah, so sending him down amounts to sending down the reminder. Abu Hayyan does not accept the substitution, since the two words point to different realities. Ibn 'Ashur objects that Jibril (AS) is not fittingly described as reciting the verses to people. Al-Alusi records several ways of making the reading work.",
+            "bn": "দ্বিতীয় মতে তিনি ফেরেশতা জিবরীল (আঃ)। কুরতুবী ও মাওয়ার্দী এটি কালবী থেকে বর্ণনা করেন, সঙ্গে এ কথাও যে তখন উপদেশ ও রাসূল দুটিই উপর থেকে নাযিল হওয়া। যামাখশারী এটিই আগে আনেন ও ব্যাখ্যা দেন: জিবরীল (আঃ)-এর পরিচয় দেওয়া হয়েছে আল্লাহর আয়াত তিলাওয়াতকারী হিসেবে, তাই তাঁকে নাযিল করা মানে উপদেশই নাযিল করা। আবু হাইয়ান এক শব্দের জায়গায় আরেকটিকে এভাবে বসানো মানেন না, কারণ দুটি শব্দ আলাদা দুই সত্তাকে বোঝায়। ইবন আশূরের আপত্তি হলো, জিবরীল (আঃ) মানুষের কাছে আয়াত তিলাওয়াত করেন, এমন বর্ণনা ঠিক খাটে না। আলূসী আবার এ মতকে দাঁড় করানোর কয়েকটি পথ উল্লেখ করেন।"
+          },
+          {
+            "en": "A third view hears the word rasul as meaning a message, so that both words speak of the Qur'an. Ibn 'Atiyya reports it from a group of interpreters and says the usage exists in the speech of the Arabs. Abu Hayyan finds it weakened by what comes next, because reciting is ascribed to a message only as a figure of speech. Al-Qurtubi also allows the word to be a call: follow a messenger. No view is preferred here; in each, the verses of Allah are being recited to people.",
+            "bn": "তৃতীয় মতে রাসূল শব্দের অর্থ এখানে বার্তা, ফলে দুটি শব্দই কুরআনের কথা বলছে। ইবন আতিয়্যা একদল তাফসীরকার থেকে এটি বর্ণনা করেন, আর বলেন, আরবদের কথায় এমন ব্যবহার আছে। আবু হাইয়ানের মতে পরের কথাটিই একে দুর্বল করে দেয়, কারণ বার্তা তিলাওয়াত করে, এ কথা কেবল রূপক অর্থেই বলা চলে। কুরতুবী আরেকটি সম্ভাবনাও রাখেন, শব্দটি এক আহ্বান: রাসূলকে অনুসরণ করো। এ লেখায় কোনো মতকে এগিয়ে রাখা হচ্ছে না; সব কটিতেই মানুষের সামনে আল্লাহর আয়াত তিলাওয়াত হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Verses Made Clear, Verses That Clarify",
+          "bn": "স্পষ্ট আয়াত, স্পষ্টকারী আয়াত"
+        },
+        "p": [
+          {
+            "en": "One vowel divides the reciters here. Al-Qurtubi calls mubayyanat, with a fatha, the common reading: Allah has made the verses clear. Ibn 'Ashur names its reciters: Nafi', Ibn Kathir the reciter, Abu 'Amr, and Abu Bakr from 'Asim. Ibn 'Amir, Hafs, Hamza and al-Kisa'i read mubayyinat, with a kasra: verses that make clear to you the rulings you need. Al-Qurtubi adds that Abu 'Ubayd and Abu Hatim chose the first because of another verse, We have made the verses clear to you. Ibn 'Ashur says the two readings come to one meaning. We choose neither here.",
+            "bn": "একটি স্বরচিহ্ন নিয়ে এখানে কারীদের পাঠ দুই রকম। কুরতুবী জানান, সাধারণ পাঠ মুবাইয়ানাত, যবর দিয়ে; অর্থ, আল্লাহ আয়াতগুলোকে স্পষ্ট করে দিয়েছেন। ইবন আশূর এ পাঠের কারীদের নাম দেন: নাফি, কারী ইবন কাসীর, আবু আমর, আর আসিম থেকে আবু বকর। ইবন আমির, হাফস, হামযা ও কিসাঈ পড়েন মুবাইয়িনাত, যের দিয়ে; অর্থ, যে আয়াত তোমাদের দরকারি বিধান তোমাদের কাছে স্পষ্ট করে দেয়। কুরতুবী আরও জানান, আবু উবাইদ ও আবু হাতিম প্রথম পাঠটি বেছে নিয়েছেন আরেক আয়াতের কারণে: আমি তোমাদের জন্য আয়াতগুলো স্পষ্ট করে দিয়েছি। ইবন আশূর বলেন, দুই পাঠ শেষে একই অর্থে গিয়ে মেলে। এ লেখায় কোনোটিকে বেছে নেওয়া হচ্ছে না।"
+          },
+          {
+            "en": "What is such a recitation for? Tantawi, who takes the messenger to be the Prophet ﷺ, describes a recitation of reflection and understanding, followed by carrying out the rulings, manners and guidance the verses contain. Al-Biqa'i goes further into the person of the Prophet ﷺ: the Qur'an is his inward and he is its outward, for he has no word and no deed except by it. The answer 'A'isha (RA) gave about his character, recorded by Muslim (746), is quoted in the reflection on 68:4 and points the same way.",
+            "bn": "এমন তিলাওয়াত কীসের জন্য? তানতাবী রাসূল বলতে নবী ﷺ-কেই বোঝেন। তাঁর বর্ণনায় এ তিলাওয়াত চিন্তা ও বোঝাপড়ার, যার পরে আসে আয়াতের বিধান, আদব ও হেদায়েত মেনে চলা। বিকাঈ নবী ﷺ-এর ব্যক্তিত্বের আরও ভেতরে যান: কুরআন তাঁর ভেতরের রূপ আর তিনি কুরআনের বাইরের রূপ, কারণ কুরআন ছাড়া তাঁর কোনো কথাও নেই, কাজও নেই। তাঁর চরিত্র নিয়ে আয়েশা (রাঃ) যে উত্তর দিয়েছিলেন, মুসলিমের বর্ণনায় (৭৪৬), তা উদ্ধৃত আছে ৬৮:৪ আয়াতের ভাবনায়। সেটিও একই দিকে ইশারা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Would Believers Need Bringing Out?",
+          "bn": "মুমিনদের আবার অন্ধকার কীসের?"
+        },
+        "p": [
+          {
+            "en": "Those to be brought out are described as people who have already believed and done righteous deeds, so what darkness is left for them? Az-Zamakhshari answers by time. When the reminder was sent down they were not yet believers; they believed after it came and was conveyed. The purpose, then, was to gain for them the faith and good works they now have. Al-Alusi gives this answer too: people who were believers by the time this verse came down.",
+            "bn": "যাদের বের করে আনা হবে, তাদের পরিচয়ই দেওয়া হয়েছে এমন মানুষ হিসেবে যারা আগেই ঈমান এনেছে আর সৎকাজ করেছে। তাহলে তাদের জন্য আর কোন অন্ধকার বাকি? যামাখশারী জবাব দেন সময়ের হিসাবে। উপদেশ যখন নাযিল হয়, তখনো তারা মুমিন হয়নি; তা আসার আর পৌঁছে দেওয়ার পরেই তারা ঈমান এনেছে। উদ্দেশ্য ছিল, আজ যে ঈমান ও নেক আমল তাদের আছে, তা যেন তারা পায়। আলূসীও এ জবাবটি আনেন: এরা সেই মানুষ, এ আয়াত নাযিলের সময় যারা মুমিন হয়ে গেছে।"
+          },
+          {
+            "en": "Another answer looks to Allah's knowledge. Al-Qurtubi glosses the phrase as those for whom this had gone before in the knowledge of Allah, and az-Zamakhshari and al-Alusi allow the same: those known to be people who will believe. No reader can look into that knowledge, and nothing here tells anyone that the door is shut. Al-Qurtubi also relates from Ibn 'Abbas (RA) that the verse came down about the believers among the People of the Book, and al-Mawardi has this from al-Farra'. Neither gives a chain, so it is only mentioned here.",
+            "bn": "আরেক জবাব তাকায় আল্লাহর জ্ঞানের দিকে। কুরতুবী কথাটির অর্থ করেন, আল্লাহর জ্ঞানে যাদের জন্য এটি আগেই স্থির ছিল। যামাখশারী ও আলূসীও এ অর্থের সুযোগ রাখেন: যাদের ব্যাপারে জানা ছিল যে তারা ঈমান আনবে। সে জ্ঞানে উঁকি দেওয়ার সাধ্য কোনো পাঠকের নেই, আর এখানে এমন কিছুই নেই যা কাউকে বলে তার দরজা বন্ধ। কুরতুবী ইবন আব্বাস (রাঃ) থেকে এ কথাও বর্ণনা করেন যে আয়াতটি নাযিল হয়েছে আহলে কিতাবের মুমিনদের ব্যাপারে; মাওয়ার্দী এটি এনেছেন ফাররা থেকে। দুজনের কেউই সনদ দেননি, তাই এখানে শুধু উল্লেখটুকুই থাকল।"
+          },
+          {
+            "en": "Ibn 'Ashur adds a point about scope. The reminder was sent to bring all people out of the darknesses of unbelief and corrupt deeds. The believers are named because they are the ones who benefited, and naming them shows care for them; it does not limit the purpose to them. Al-Biqa'i sees work still to be done inside the believer: darknesses of the self and base traits of character, from which the Qur'an brings people as they take on its character. On his reading they have already walked out of unbelief, and the bringing out goes on.",
+            "bn": "ইবন আশূর পরিধি নিয়ে একটি কথা যোগ করেন। উপদেশ নাযিল হয়েছে সব মানুষকে কুফর ও নষ্ট আমলের অন্ধকার থেকে বের করে আনতে। মুমিনদের নাম এসেছে কারণ উপকারটা তারাই নিয়েছে, আর নাম নেওয়ায় তাদের প্রতি যত্ন প্রকাশ পায়; উদ্দেশ্য এতে তাদের মধ্যে আটকে যায় না। বিকাঈ মুমিনের ভেতরেও কাজ বাকি দেখেন: নফসের অন্ধকার আর নিচু স্বভাব, যেখান থেকে মানুষ বেরিয়ে আসে কুরআনের চরিত্র নিজের মধ্যে ধারণ করতে করতে। তাঁর ব্যাখ্যায় কুফর থেকে তারা আগেই বেরিয়ে এসেছে, আর বের করে আনার কাজ এরপরও চলতে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Naming the Dark, Naming Light",
+          "bn": "অন্ধকার ও আলোর নানা নাম"
+        },
+        "p": [
+          {
+            "en": "The commentators name this darkness in different words. At-Tabari says unbelief, and the light is faith. As-Sa'di sets unbelief, ignorance and disobedience against knowledge, faith and obedience. Al-Mawardi adds falsehood to truth, and a view about rulings replaced by later ones. None of them counts grief, depression or illness here. We would add that a reader in such a night has not failed in faith, and may ask for light in the words quoted below. Why the darknesses are plural and the light single is taken up in the reflections on 2:257 and 14:1.",
+            "bn": "এই অন্ধকারের নাম তাফসীরকারেরা নানা শব্দে দেন। তাবারী বলেন কুফর, আর আলো হলো ঈমান। সা'দী কুফর, অজ্ঞতা ও নাফরমানির বিপরীতে রাখেন ইলম, ঈমান ও আনুগত্য। মাওয়ার্দী যোগ করেন বাতিল থেকে হক, আর আরেকটি মত, যা পরের বিধানে আগের বিধান বদলে যাওয়া নিয়ে। শোক, বিষণ্নতা বা অসুখকে তাঁদের কেউই এখানে অন্ধকার বলে গোনেননি। আমরা নিজেরা যোগ করি: এমন রাত যে পাঠকের যাচ্ছে, তাঁর ঈমান ব্যর্থ হয়নি, আর নিচে উদ্ধৃত দোয়ার কথায় তিনিও আলো চাইতে পারেন। অন্ধকার কেন বহুবচনে আর আলো কেন একবচনে, সে আলোচনা আছে ২:২৫৭ ও ১৪:১ আয়াতের ভাবনায়।"
+          },
+          {
+            "en": "Who does the bringing out? Abu Hayyan says the pronoun may return to Allah, to the Messenger ﷺ, or to the reminder itself. Al-Qurtubi, who reads it of the Messenger, explains why the act can be ascribed to him: faith is gained by obeying him. Ibn Kathir turns to what was revealed. Allah called it a light because guidance comes through it, he says, just as He called it a spirit because hearts come to life through it, and he quotes 42:52, where both names meet.",
+            "bn": "বের করে আনার কাজটি কার? আবু হাইয়ান বলেন, সর্বনামটি ফিরতে পারে আল্লাহর দিকে, রাসূল ﷺ-এর দিকে, কিংবা খোদ উপদেশের দিকে। কুরতুবী একে রাসূল ﷺ-এর কাজ হিসেবে পড়েন, আর কারণ দেখান কেন কাজটি তাঁর নামে বলা যায়: তাঁর আনুগত্যেই ঈমান মেলে। ইবন কাসীর ফেরেন নাযিল হওয়া ওহীর দিকে। তিনি বলেন, আল্লাহ একে নূর বলেছেন কারণ এর মাধ্যমে হেদায়েত আসে, যেমন একে রূহ বলেছেন কারণ এর মাধ্যমে অন্তর প্রাণ পায়। এরপর তিনি আনেন ৪২:৫২ আয়াত, যেখানে দুটি নামই একসঙ্গে আছে।"
+          },
+          {
+            "en": "These are descriptions of states a person can be in and can leave. The verse points at no living person, family or community, and it licenses nothing against anyone. It gives a believer no lamp for searching out the darkness in other people. The means it names is a recitation that anyone may hear. A reader who recognises any of these darknesses within has recognised the very place this verse says people are brought out from.",
+            "bn": "এগুলো মানুষের অবস্থার বর্ণনা, যে অবস্থায় মানুষ পড়ে, আবার ছেড়েও আসে। আয়াতটি জীবিত কোনো মানুষ, পরিবার বা সম্প্রদায়ের দিকে আঙুল তোলে না, কারও বিরুদ্ধে কোনো কিছুর অনুমতিও দেয় না। অন্যের ভেতরের অন্ধকার খুঁজে বেড়ানোর বাতি এটি মুমিনের হাতে তুলে দেয়নি। যে উপায়ের কথা এখানে বলা হয়েছে তা হলো তিলাওয়াত, যা যে কেউ শুনতে পারে। পাঠক যদি এসব অন্ধকারের কোনোটি নিজের মধ্যে চিনতে পারেন, তবে তিনি চিনেছেন ঠিক সেই জায়গা, যেখান থেকে মানুষকে বের করে আনার কথাই আয়াতটি বলছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Prayer Taught Beside the Tashahhud",
+          "bn": "তাশাহহুদের পাশে শেখানো এক দোয়া"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here names a hadith for this verse, but its phrase lives in a supplication Abu Dawud records (969) as taught by the Prophet ﷺ, giving no grading. The reflection on 46:15 gives its gist; the link to this surah is our own. In the prayer, the request for light stands between mended relations and a blessing on wives and children. Surat at-Talaq speaks to a household being divided. Someone who cannot repair a marriage can still ask to be led out of the dark in speaking, paying, waiting and parting.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের জন্য কোনো হাদীসের নাম নেয়নি। তবে আয়াতের কথাটি বেঁচে আছে নবী ﷺ-এর শেখানো এক দোয়ায়, যা আবু দাউদ বর্ণনা করেছেন (৯৬৯), কোনো মান উল্লেখ না করে। এর সারকথা আছে ৪৬:১৫ আয়াতের ভাবনায়; এ সূরার সঙ্গে মিলটা আমাদের নিজেদের টানা। সেই দোয়ায় অন্ধকার থেকে আলোয় আসার আবেদনটি বসেছে ঠিক হওয়া সম্পর্ক আর স্ত্রী-সন্তানের বরকতের মাঝখানে। সূরা তালাক কথা বলে ভাগ হতে থাকা এক সংসারের সঙ্গে। যিনি দাম্পত্য জোড়া লাগাতে পারছেন না, তিনিও চাইতে পারেন, কথায়, খরচে, অপেক্ষায় আর বিদায়ে তিনি যেন অন্ধকার থেকে বেরিয়ে আসেন।"
+          },
+          {
+            "en": "After an opening on sitting in prayer, left out here, Ibn Mas'ud (RA) says: \"He used to teach us also some other words, but he did not teach them as he taught us the tashahhud: O Allah, join our hearts, mend our social relationship, guide us to the path of peace, bring us from darkness to light, save us from obscenities, outward or inward, and bless our ears, our eyes, our hearts, our wives, our children, and relent toward us; Thou art the Relenting, the Merciful. And make us grateful for Thy blessing and make us praise it while accepting it and give it to us in full.\"",
+            "bn": "শুরুতে নামাযে বসা নিয়ে কিছু কথা আছে, তা এখানে বাদ রাখা হলো; এরপর ইবন মাসউদ (রাঃ) বলেন: \"তিনি আমাদের আরও কিছু কথা শেখাতেন, তবে তাশাহহুদ যেভাবে শেখাতেন সেভাবে নয়: হে আল্লাহ, আমাদের অন্তরগুলো জুড়ে দিন, আমাদের পরস্পরের সম্পর্ক ঠিক করে দিন, আমাদের শান্তির পথগুলো দেখান, অন্ধকার থেকে আলোতে এনে আমাদের বাঁচান, প্রকাশ্য ও গোপন সব অশ্লীলতা থেকে আমাদের দূরে রাখুন। বরকত দিন আমাদের কানে, চোখে, অন্তরে, আমাদের স্ত্রীদের মধ্যে ও সন্তানদের মধ্যে। আমাদের তওবা কবুল করুন, নিশ্চয় আপনিই তওবা কবুলকারী, পরম দয়ালু। আমাদের আপনার নিয়ামতের শোকরগুজার বানান, যেন আমরা তার প্রশংসা করি ও তা গ্রহণ করি, আর তা আমাদের উপর পূর্ণ করে দিন\" (আমাদের অনুবাদ)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Entering Singly, Staying Together",
+          "bn": "ঢোকা একা একা, থাকা সবাই মিলে"
+        },
+        "p": [
+          {
+            "en": "Wa man yu'min billahi wa ya'mal salihan: and whoever believes in Allah and does righteousness. Salihan is indefinite, and Ibn 'Ashur reads it as general: all the righteous deeds firmly commanded. As-Sa'di includes the obligatory and the recommended. The verb that follows is read two ways: al-Qurtubi notes that Nafi' and Ibn 'Amir have nudkhilhu, We shall admit him, and the rest yudkhilhu, He will admit him. Either way, the admitting is His.",
+            "bn": "ওয়া মাই ইউ'মিম বিল্লাহি ওয়া ইয়া'মাল সালিহান: আর যে আল্লাহর প্রতি ঈমান আনে ও সৎকাজ করে। সালিহান শব্দটি অনির্দিষ্ট, ইবন আশূর তাই একে ব্যাপক অর্থে পড়েন: দৃঢ়ভাবে আদেশ করা সব নেক আমল। সা'দী ফরয-ওয়াজিব আর মুস্তাহাব দুটিই এর মধ্যে ধরেন। পরের ক্রিয়াটির পাঠ দুই রকম। কুরতুবী জানান, নাফি ও ইবন আমির পড়েন নুদখিলহু, 'আমরা তাকে প্রবেশ করাব', বাকিরা পড়েন ইউদখিলহু, 'তিনি তাকে প্রবেশ করাবেন'। যেভাবেই পড়া হোক, প্রবেশ করান তিনিই।"
+          },
+          {
+            "en": "Then the number shifts. The believer is one, him; those abiding are many, khalidin; and the provision is again for one, lahu. Abu Hayyan explains it by the word man, singular in form and able to carry a plural sense. Al-Biqa'i adds that the singular shows that nobody's faith or reward waits on a partner, and the plural is good news that those who enter are many. At-Tabari says of abadan that they do not die there and never leave. The caller's announcement in Muslim (2837), quoted at 44:56, likewise promises life without death.",
+            "bn": "এরপর বচন বদলায়। যে ঈমান আনে সে একজন; যারা থাকবে তারা অনেক, খালিদীন; আবার রিযিক একজনের জন্য, লাহু। আবু হাইয়ান এর ব্যাখ্যা দেন 'মান' শব্দ দিয়ে, যা রূপে একবচন অথচ বহুবচনের অর্থও ধরতে পারে। বিকাঈ এতে আরও কিছু শোনেন: একবচন দেখায়, কারও ঈমান বা প্রতিদান কোনো সঙ্গীর অপেক্ষায় আটকে থাকে না, আর বহুবচন সুসংবাদ দেয় যে প্রবেশকারীরা সংখ্যায় অনেক। 'আবাদান' শব্দে তাবারী বলেন, সেখানে তারা মরবে না, কখনো বেরও হবে না। মুসলিমের হাদীসে (২৮৩৭) ঘোষণাকারীর যে ডাক ৪৪:৫৬ আয়াতের ভাবনায় উদ্ধৃত, তাতেও আছে মৃত্যুহীন জীবনের ওয়াদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Provision Called Good",
+          "bn": "যে রিযিক আল্লাহ সুন্দর করেছেন"
+        },
+        "p": [
+          {
+            "en": "Qad ahsana llahu lahu rizqan: Allah has made good for him a provision. At-Tabari explains it as provision made wide for him in the Gardens, the food and drink there and all else prepared for His friends, and made pleasant for them. Al-Baghawi says it is the Garden whose bliss is never cut off. Ar-Razi records, as something said, that it is obedience in this world and reward in the next, and compares the prayer of 2:201 for good in both.",
+            "bn": "কাদ আহসানাল্লাহু লাহু রিযকা: আল্লাহ তার জন্য রিযিক সুন্দর করে রেখেছেন। তাবারী এর অর্থ করেন, জান্নাতে তার জন্য রিযিক প্রশস্ত করা হয়েছে: সেখানকার খাবার, পানীয় আর তাঁর বন্ধুদের জন্য তৈরি বাকি সবকিছু, যা তাদের জন্য মনোরম করে দেওয়া হয়েছে। বাগাভী বলেন, এ হলো সেই জান্নাত যার নিয়ামত কখনো ফুরায় না। রাযী 'বলা হয়েছে' বলে আরেক মত উল্লেখ করেন: দুনিয়ায় আনুগত্য আর আখিরাতে সওয়াব। তুলনা টানেন ২:২০১ আয়াতের সেই দোয়ার সঙ্গে, যেখানে দুই জায়গারই কল্যাণ চাওয়া হয়।"
+          },
+          {
+            "en": "Ibn 'Ashur and Tantawi define provision as everything a person benefits from, and take its indefinite form as a sign of greatness. Az-Zamakhshari hears wonder in the sentence, a magnifying of what the believer is given. Al-Biqa'i quotes al-Qushayri on what makes provision good: it is enough, neither so short that a person's affairs stall nor so much that greed for it keeps him from enjoying what he has. Hearts have such a provision too, al-Qushayri says, a state they can carry without falling short or being put at risk.",
+            "bn": "ইবন আশূর ও তানতাবীর সংজ্ঞায় রিযিক হলো মানুষ যা কিছু থেকে উপকার পায়, আর শব্দটির অনির্দিষ্ট রূপে তাঁরা দেখেন বড়ত্বের ইশারা। যামাখশারী বাক্যটিতে বিস্ময় শোনেন, মুমিনকে যা দেওয়া হলো তাকে বড় করে দেখানো। রিযিক কীসে সুন্দর হয়, তা নিয়ে বিকাঈ কুশাইরীর কথা আনেন: যা যথেষ্ট। এত কম নয় যে কাজকর্ম থেমে যায়, এত বেশিও নয় যে লোভের টানে হাতের জিনিসটাই ভোগ করা হয় না। কুশাইরী বলেন, অন্তরেরও এমন রিযিক আছে: এমন এক অবস্থা, যা সে বইতে পারে, ঘাটতিতেও পড়ে না, ঝুঁকিতেও না।"
+          },
+          {
+            "en": "The surah has used this root before. In 65:3 Allah provides for the one who fears Him from where he does not expect, and 65:7 speaks to the man whose provision has been narrowed. Here, near the close, the provision is good and the home has no end. Someone counting out a small maintenance payment, or waiting for one, is not told that money does not matter. As we read it, the passage says where the recited verses lead. What can be done tonight is small: hear one clear verse, and do the next right thing it asks.",
+            "bn": "সূরাটিতে এ শব্দের মূল আগেও এসেছে। ৬৫:৩ আয়াতে আল্লাহ তাঁকে ভয় করা মানুষকে রিযিক দেন এমন জায়গা থেকে, যা সে ভাবেওনি। ৬৫:৭ কথা বলে সেই মানুষকে নিয়ে, যার রিযিক সংকীর্ণ করা হয়েছে। আর এখানে, সূরার শেষ প্রান্তে, রিযিকটি সুন্দর আর ঘরটির শেষ নেই। যিনি গুনে গুনে সামান্য খোরপোশ দিচ্ছেন, কিংবা তার অপেক্ষায় আছেন, তাঁকে বলা হচ্ছে না যে টাকার কোনো দাম নেই। আমরা যেভাবে বুঝি, বলা হচ্ছে তিলাওয়াত করা এ আয়াতগুলো কোথায় নিয়ে যায়। আজ রাতে তাঁর করার কাজটুকু ছোট: একটি স্পষ্ট আয়াত শোনা, আর তা যে পরের সঠিক কাজটি চায়, সেটি করা।"
+          }
+        ]
+      }
+    ]
+  },
   "65:12": {
     "sections": [
       {
