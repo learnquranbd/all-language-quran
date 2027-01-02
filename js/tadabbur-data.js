@@ -79879,6 +79879,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Make no private plan you would be ashamed for Allah to see, and when others plan against you, take honest steps, seek help, and trust that His planning is better.",
     "lessonBn": "এমন কোনো গোপন পরিকল্পনা করবেন না, যা আল্লাহ দেখছেন ভাবলে লজ্জা লাগে। আর কেউ আপনার বিরুদ্ধে ফন্দি আঁটলে সৎ পথে যা করার করুন, সাহায্য চান, আর ভরসা রাখুন: তাঁর পরিকল্পনাই শ্রেষ্ঠ।"
+  },
+  "9:42": {
+    "reflectionEn": "Two things would have brought them along: something to gain close by, and a road that asked little. The one calling them would have been the same; only the terms would have changed. The verse describes certain people at one march of the Prophet ﷺ. It hands me no battle, and no right to guess at anyone's heart. But I know those two conditions. I am reliable while the good is near and easy. When it moves further off, a sentence starts to form: if only I could. Sometimes that is true, and Allah does not blame whoever truly cannot. Sometimes it means I did not want to pay. Before I say it to people, can I say it to Him, who already knows?",
+    "reflectionBn": "দুটো জিনিস পেলে তারা সঙ্গে চলত: হাতের কাছে কিছু লাভ, আর এমন পথ যাতে কষ্ট কম। যিনি ডাকছিলেন, তিনি একই থাকতেন, বদলাত শুধু শর্ত। আয়াতটি নবী ﷺ-এর এক অভিযানের সময়কার নির্দিষ্ট কিছু লোকের কথা বলে। এটি আমার হাতে কোনো যুদ্ধ তুলে দেয় না, কারও মনের খবর আন্দাজ করার অধিকারও দেয় না। তবে শর্ত দুটো আমার চেনা। নেক কাজ যতক্ষণ কাছে আর সহজ, ততক্ষণ আমার উপর ভরসা করা যায়। একটু দূরে সরলেই মনে একটা কথা তৈরি হতে থাকে: ইস, যদি পারতাম! কখনো কথাটা সত্যি, আর যে সত্যিই পারে না, আল্লাহ তাকে দোষ দেন না। কখনো এর মানে, দামটা আমি দিতে চাইনি। মানুষকে বলার আগে কথাটা কি তাঁকে বলতে পারি, যিনি আগে থেকেই জানেন?",
+    "pointsEn": [
+      "Which good deed do I keep up only because it is close by and costs me little?",
+      "When I last said that I could not, was it my means that ran out, or my wish to do it?",
+      "If a small reward I could hold in my hand were attached to a duty I neglect, would I suddenly find the time?",
+      "Have I ever added Allah's name to an excuse that I was not sure of myself?",
+      "When someone tells me they were unable, do I leave their heart to Allah, or start an inquiry?"
+    ],
+    "pointsBn": [
+      "কোন নেক কাজটা আমি ধরে রেখেছি শুধু এ কারণে যে তা হাতের কাছে আর তাতে খরচ কম?",
+      "শেষ যেবার বলেছি পারিনি, সেবার ফুরিয়েছিল কী, আমার সামর্থ্য, নাকি করার ইচ্ছা?",
+      "যে দায়িত্বে আমি গাফেল, তার সঙ্গে হাতে ধরার মতো ছোট কোনো পুরস্কার জুড়ে দিলে কি হঠাৎ আমার সময় বেরিয়ে আসত?",
+      "যে অজুহাত নিয়ে আমি নিজেই নিশ্চিত নই, তার সঙ্গে কি কখনো আল্লাহর নাম জুড়ে দিয়েছি?",
+      "কেউ যখন বলে সে পারেনি, আমি কি তার মনের খবর আল্লাহর উপর ছেড়ে দিই, নাকি জেরা শুরু করি?"
+    ],
+    "lessonEn": "Do not let nearness and ease decide which good you follow; and when you hold back, tell Allah the real reason before you offer people a better-sounding one.",
+    "lessonBn": "কোন নেক কাজে এগোবেন, কাছের আর সহজ হওয়া যেন তা ঠিক করে না দেয়। আর পিছিয়ে গেলে মানুষকে সাজানো কারণ শোনানোর আগে আসল কারণটা আল্লাহর কাছে বলুন।"
   }
 };
 

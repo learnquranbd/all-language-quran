@@ -5011,6 +5011,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:42": {
+    "sections": [
+      {
+        "h": {
+          "en": "On Two Conditions, Neither Met",
+          "bn": "দুই শর্ত, একটিও মেলেনি"
+        },
+        "p": [
+          {
+            "en": "Law kana 'aradan qariban wa-safaran qasidan la-ttaba'uka: had it been a near gain and an easy journey, they would have followed you. The verse opens on something that never happened. 9:41 had called the believers out, light and heavy alike. Here, in twenty-three Arabic words, are people who would have answered on two conditions. Ibn Kathir reads it as a rebuke to those who stayed behind from the Prophet ﷺ in the campaign of Tabuk after asking his leave, showing themselves as people with excuses when they were not.",
+            "bn": "লাও কানা 'আরাদান কারীবাও ওয়া সাফারান কাসিদাল লাত্তাবা'ঊকা: লাভটা যদি কাছের হতো আর সফরটা সহজ, তাহলে তারা আপনার পেছনে চলত। আয়াতের শুরু এমন এক ঘটনা দিয়ে, যা কখনো ঘটেনি। ৯:৪১ আয়াতে মুমিনদের ডাকা হয়েছিল, হালকা-ভারী সবাইকে। এখানে তেইশটি আরবি শব্দে আসছে এমন কিছু লোক, যারা সাড়া দিত দুই শর্তে। ইবন কাসীর একে পড়েন তাদের প্রতি ভর্ৎসনা হিসেবে, যারা অনুমতি চেয়ে তাবুক অভিযানে নবী ﷺ-এর সঙ্গে না গিয়ে পেছনে রয়ে গিয়েছিল। তারা নিজেদের দেখিয়েছিল ওজরওয়ালা হিসেবে, অথচ ওজর তাদের ছিল না।"
+          },
+          {
+            "en": "Who are they? The verse gives no name, only a pronoun. Al-Qurtubi says it stands for the hypocrites, because they were included in the body of people who had been called to go forth. Arabs mention a whole group, he explains, and then bring a pronoun that returns to part of it; he compares one explanation of 19:71 and 19:72. The Muyassar also speaks of a group of hypocrites. So the pronoun has a limit. Others stayed behind from Tabuk for other reasons, and the reflection on 9:38 sorts them.",
+            "bn": "এরা কারা? আয়াত কোনো নাম দেয় না, আছে শুধু একটি সর্বনাম। কুরতুবী বলেন, সর্বনামটি মুনাফিকদের বোঝায়, কারণ বের হতে যাদের ডাকা হয়েছিল, তারাও সেই দলের ভেতরে ছিল। তাঁর ব্যাখ্যায় আরবদের কথায় এমন হয়: তারা গোটা দলের কথা তোলে, তারপর এমন সর্বনাম আনে যা ফেরে দলের একটি অংশের দিকে। ১৯:৭১ ও ১৯:৭২ আয়াতের একটি ব্যাখ্যার সঙ্গে তিনি একে মিলিয়ে দেখান। মুয়াসসারও বলে একদল মুনাফিকের কথা। সর্বনামটির তাই একটা সীমা আছে। তাবুকে অন্য কারণেও কেউ কেউ রয়ে গিয়েছিলেন, ৯:৩৮ আয়াতের আলোচনায় তাঁদের আলাদা করে দেখানো হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gain at Arm's Length",
+          "bn": "হাত বাড়ালেই যে লাভ"
+        },
+        "p": [
+          {
+            "en": "'Arad, says al-Qurtubi, is whatever presents itself of the benefits of this world, and the meaning here is spoils close by. Ibn Kathir carries that gloss, near spoils, from Ibn 'Abbas (RA). At-Tabari writes spoils that are present, al-Baghawi spoils within easy reach, and as-Sa'di widens it to any worldly benefit that is easy to get. The noun also comes in 4:94, 7:169, 8:67 and 24:33, and the reflections on the first three dwell on how such goods pass. What this verse adds is the word qarib, near.",
+            "bn": "কুরতুবী বলেন, 'আরাদ হলো দুনিয়ার যে সুবিধা সামনে এসে পড়ে, আর এখানে এর অর্থ কাছের গনীমত। ইবন কাসীর এই অর্থই, কাছের গনীমত, বর্ণনা করেন ইবন আব্বাস (রাঃ) থেকে। তাবারী লেখেন উপস্থিত গনীমত, বাগাভী লেখেন সহজে নাগাল পাওয়া যায় এমন গনীমত। সা'দী অর্থটা চওড়া করেন: সহজে মেলে এমন যেকোনো দুনিয়াবি ফায়দা। শব্দটি ৪:৯৪, ৭:১৬৯, ৮:৬৭ ও ২৪:৩৩ আয়াতেও আছে। এমন সম্পদ কীভাবে ফুরিয়ে যায়, প্রথম তিনটির আলোচনায় সে কথা এসেছে। এ আয়াত যোগ করে কারীব শব্দটি, মানে কাছের।"
+          },
+          {
+            "en": "The sentence never says what should have been near. Al-Qurtubi explains that the noun belonging to kana is left out because the speech already points to it, and he supplies it: had what they were called to been a near gain. At-Tabari and al-Baghawi fill the gap in the same way. In our own words: the caller has not changed; only what he calls them to has been brought near and made light, and now they come.",
+            "bn": "খেয়াল করুন, কোন জিনিসটা কাছের হলে তারা চলত, বাক্যে তা বলা নেই। কুরতুবী বুঝিয়ে বলেন, কানা-র সঙ্গে যে বিশেষ্য থাকার কথা, তা উহ্য রাখা হয়েছে, কারণ কথার ধারাই সেদিকে ইশারা করছে। শূন্যস্থানটা তিনি পূরণ করেন: যার দিকে তাদের ডাকা হয়েছে, তা যদি কাছের লাভ হতো। তাবারী আর বাগাভীও একইভাবে ভরেন। আমাদের ভাষায় বললে, যিনি ডাকছেন তিনি একই আছেন। যেদিকে ডাকছেন, শুধু সেটাই করা হলো কাছের আর হালকা, আর অমনি তারা হাজির।"
+          },
+          {
+            "en": "The second condition is safar qasid. Ibn Kathir explains it as near, al-Baghawi as near and light, as-Sa'di as near and easy, and at-Tabari as a near and easy place. Al-Qurtubi looks at the road more than the miles: easy, with its ways known. The form qasid occurs only here in the Qur'an; its relative qasd, in 16:9, has a reflection of its own. Nothing in these glosses blames a person for liking a short, familiar road. The rebuke falls on people for whom it had become the condition of following at all.",
+            "bn": "দ্বিতীয় শর্ত সাফার কাসিদ। ইবন কাসীরের কাছে এর অর্থ কাছের, বাগাভীর কাছে কাছের ও হালকা, সা'দীর কাছে কাছের ও সহজ। তাবারী বলেন, কাছের ও সহজ এক জায়গা। কুরতুবীর চোখ দূরত্বের চেয়ে পথের দিকে বেশি: সহজ, আর রাস্তাঘাট চেনা। কাসিদ রূপটি কুরআনে এসেছে কেবল এখানেই। একই মূলের কাস্‌দ আছে ১৬:৯ আয়াতে, তার আলাদা আলোচনাও আছে। ছোট আর চেনা পথ ভালো লাগলে দোষ, এ কথা এসব ব্যাখ্যার কোথাও নেই। ভর্ৎসনা তাদের প্রতি, যাদের কাছে সঙ্গে চলার শর্তই হয়ে গিয়েছিল এটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Made It Far",
+          "bn": "দূর হলো কীসে"
+        },
+        "p": [
+          {
+            "en": "Wa-lakin ba'udat 'alayhimu sh-shuqqa: but the shuqqa was far for them. The noun occurs nowhere else in the Qur'an, and the commentators handle it from different sides. Ibn Kathir takes it as the distance, all the way to Syria. Al-Qurtubi relays from Abu 'Ubayda and others that it is the journey itself, a journey to a distant land. Al-Baghawi gives that sense with a reason, that it is hard, yashuqqu, on a person, and then adds another view: shuqqa is the goal they were making for.",
+            "bn": "ওয়ালাকিম বা'উদাত 'আলাইহিমুশ শুক্কাহ: কিন্তু শুক্কাহ তাদের কাছে দূরের হয়ে গেল। শব্দটি কুরআনে আর কোথাও নেই, আর তাফসীরকারেরা একে দেখেন নানা দিক থেকে। ইবন কাসীরের কাছে এটি দূরত্ব, একেবারে শাম পর্যন্ত। কুরতুবী আবু উবাইদা ও অন্যদের সূত্রে জানান, এটি সফরটাই, দূর দেশের সফর। বাগাভীও এই অর্থ দেন, সঙ্গে কারণও বলেন: এমন সফর মানুষের জন্য কষ্টকর, ইয়াশুক্কু। এরপর তিনি আরেকটি মত আনেন, শুক্কাহ মানে যে গন্তব্যের দিকে তারা যাচ্ছিল।"
+          },
+          {
+            "en": "None of them pretends the road was light. At-Tabari says the Prophet ﷺ had called them to a distant place and a journey that was hard on them, since he roused them in the season of heat, at high summer, when people need shelter. The Muyassar names the destination, the edges of Syria, and the heat as well. As-Sa'di says the distance grew long for them and the journey difficult, and so they turned heavy. The hardship was real. But the verse says far for them, 'alayhim; the same miles, we may add, lay in front of those who went.",
+            "bn": "পথটা হালকা ছিল, এমন দাবি তাঁদের কেউ করেন না। তাবারী বলেন, নবী ﷺ তাদের ডেকেছিলেন দূরের এক জায়গায়, তাদের জন্য কষ্টের এক সফরে। কারণ ডাকটা এসেছিল গরমের মৌসুমে, ভরা গ্রীষ্মে, যখন মানুষের আশ্রয় দরকার হয়। মুয়াসসার গন্তব্যের নাম বলে, শামের প্রান্ত, আর গরমের কথাও বলে। সা'দী বলেন, দূরত্ব তাদের কাছে লম্বা হয়ে গেল, সফর কঠিন ঠেকল, তাই তারা ভারী হয়ে বসে রইল। কষ্টটা তাহলে সত্যিই ছিল। তবে আয়াত বলছে 'আলাইহিম, তাদের কাছে দূর। আমরা যোগ করতে পারি, যাঁরা গিয়েছিলেন, তাঁদের সামনেও ছিল ওই একই পথ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Something Small, but Certain",
+          "bn": "সামান্য, কিন্তু নিশ্চিত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi looks for a match to this verse in the Sunnah and finds it in a hadith about the 'Isha' prayer. Al-Bukhari (644) and Muslim (651) both record it from Abu Hurayra (RA). It concerns men who stayed away from the congregation, and it says that if one of them knew a little good meat was waiting for him, he would be there. The reflection on 4:72 gives the narration more fully, so only its gist is given here. Al-Qurtubi offers it as a likeness in meaning. It is a general report, and nobody here presents it as the occasion of the verse.",
+            "bn": "কুরতুবী সুন্নাহর ভেতরে এ আয়াতের জুড়ি খোঁজেন, আর পান এশার নামায নিয়ে এক হাদীসে। হাদীসটি বুখারী (৬৪৪) ও মুসলিম (৬৫১) দুজনেই এনেছেন আবু হুরায়রা (রাঃ) থেকে। কথা হচ্ছে তাদের নিয়ে, যারা জামাতে আসত না। বলা হয়েছে, তাদের একজন যদি জানত যে তার জন্য সামান্য ভালো গোশত রাখা আছে, তাহলে সে ঠিকই হাজির হতো। ৪:৭২ আয়াতের আলোচনায় বর্ণনাটি আরও বিস্তারিত আছে, তাই এখানে শুধু সারকথা। কুরতুবী একে আনেন অর্থের মিল দেখাতে। এটি সাধারণ বর্ণনা, আয়াত নাযিলের উপলক্ষ হিসেবে এখানে কেউ একে দেখাননি।"
+          },
+          {
+            "en": "His explanation shows where he sees the likeness: if one of them knew he would find something present and immediate that he could take, he would come to the mosque for its sake. So the gain need not be great. It only has to be certain and soon. The mosque was a walk away and Tabuk was a long march, yet the scale is the same one. 48:15 shows the other side of it, in an earlier campaign: men who had stayed home from al-Hudaybiya ask to come along once the road leads to spoils.",
+            "bn": "মিলটা তিনি কোথায় দেখেন, তা তাঁর ব্যাখ্যাতেই ধরা পড়ে। তাদের কেউ যদি জানত যে হাতে হাতে নেওয়ার মতো উপস্থিত কিছু সে পাবে, তাহলে সেটার জন্যই মসজিদে আসত। লাভটা তাই বড় হতে হবে এমন নয়। নিশ্চিত আর তাড়াতাড়ি হলেই চলে। মসজিদ ছিল অল্প হাঁটার পথ, তাবুক লম্বা অভিযান, অথচ মাপার পাল্লা একই। ৪৮:১৫ আয়াতে আছে এর উল্টো পিঠ, আগের এক অভিযানে। হুদাইবিয়ার সময় যারা ঘরে বসে ছিল, পথ যখন গনীমতের দিকে গেল, তখন তারাই সঙ্গে যেতে চাইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sworn Beforehand, or on the Return",
+          "bn": "কসমটা আগে, নাকি ফেরার পর"
+        },
+        "p": [
+          {
+            "en": "Wa-sayahlifuna bi-llahi lawi stata'na la-kharajna ma'akum: and they will swear by Allah, had we been able, we would have gone out with you. When? The commentators do not place the oath at the same moment. At-Tabari ties it to the asking: they will swear falsely to the Prophet ﷺ so that he accepts their excuse and gives them leave to stay behind. Ibn Kathir explains, to you, when you come back to them. Al-Qurtubi opens his comment with the return, when Allah exposed the hypocrisy of a group. None of them argues the point, and it stays open here. 9:95 speaks openly of oaths after the return.",
+            "bn": "ওয়া সাইয়াহলিফূনা বিল্লাহি লাওয়িস্তাতা'না লাখারাজনা মা'আকুম: আর তারা আল্লাহর নামে কসম করবে, পারলে আমরা নিশ্চয়ই তোমাদের সঙ্গে বের হতাম। কখন? তাফসীরকারেরা কসমটাকে একই সময়ে বসান না। তাবারী একে জুড়েন অনুমতি চাওয়ার সঙ্গে: তারা নবী ﷺ-এর কাছে মিথ্যা কসম করবে, যাতে তিনি তাদের ওজর মেনে নিয়ে পেছনে থাকার অনুমতি দেন। ইবন কাসীরের ব্যাখ্যা: তোমাদের কাছে, যখন তোমরা তাদের কাছে ফিরবে। কুরতুবী কথা শুরু করেন সেই ফেরা দিয়েই, যখন আল্লাহ একদলের মুনাফিকি প্রকাশ করে দিলেন। এ নিয়ে কেউ তর্ক তোলেন না, এখানেও প্রশ্নটা খোলা থাকল। ফেরার পরের কসমের কথা ৯:৯৫ আয়াত খোলাখুলিই বলে।"
+          },
+          {
+            "en": "What would being able have meant? At-Tabari lists it: means enough, riding animals, the things a traveller and a fighter cannot do without, and a sound and strong body. Al-Qurtubi says ease in mounts and money, and sets beside it 3:97, where the pilgrimage is owed by whoever is able to find a way. Ibn Kathir words their claim a little differently: had we not had excuses. As we read it, the oath borrowed the language of people who truly had nothing to ride, such as those who turn back weeping in 9:92.",
+            "bn": "পারা বলতে কী বোঝাত? তাবারী হিসাব দেন: সচ্ছলতা, বাহন, মুসাফির আর যোদ্ধার যা না হলে চলে না, আর সুস্থ সবল শরীর। কুরতুবী বলেন বাহন আর অর্থের সচ্ছলতা। পাশে রাখেন ৩:৯৭, যেখানে হজ তার উপর আল্লাহর হক, যে সেখানে যাওয়ার সামর্থ্য রাখে। ইবন কাসীর তাদের দাবিটা বলেন একটু অন্যভাবে: আমাদের যদি ওজর না থাকত। আমরা যেমন পড়ি, কসমের ভাষাটা ধার করা তাঁদের কাছ থেকে, যাঁদের সত্যিই কোনো বাহন ছিল না। ৯:৯২ আয়াতে তাঁরাই কাঁদতে কাঁদতে ফিরে যান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They Could Have Gone",
+          "bn": "যাওয়ার সাধ্য ছিল"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu ya'lamu innahum la-kadhibun: and Allah knows that they are liars. At-Tabari explains why: they were able to go, having the money a fighter and a traveller need, and healthy, strong bodies. He relays the same from Ibn Ishaq: they were able. Qatada, in at-Tabari, says what was there instead: a slowness that came from themselves and from Satan, and little appetite for good. Ma'arif al-Qur'an rejects the excuse on this ground: they did not use the ability Allah had given them to choose the right thing in His way, so they could not plead that they had none.",
+            "bn": "ওয়াল্লাহু ইয়া'লামু ইন্নাহুম লাকাযিবূন: আর আল্লাহ জানেন, তারা মিথ্যাবাদী। কেন, তা তাবারী বুঝিয়ে দেন: যাওয়ার সাধ্য তাদের ছিল। যোদ্ধা আর মুসাফিরের যে অর্থ লাগে তা ছিল, শরীরও ছিল সুস্থ ও সবল। ইবন ইসহাকের কাছ থেকেও তিনি একই কথা আনেন: তারা পারত। আসলে কী ছিল, তা বলেন কাতাদা, তাবারীর বর্ণনায়: নিজেদের আর শয়তানের দিক থেকে আসা এক ঢিলেমি, আর নেক কাজে অনাগ্রহ। মাআরিফুল কুরআন অজুহাতটা নাকচ করে এই যুক্তিতে: আল্লাহর পথে সঠিক কাজটা বেছে নেওয়ার যে ক্ষমতা আল্লাহ দিয়েছিলেন, তারা তা কাজে লাগায়নি। তাই ক্ষমতা ছিল না, এ কথা তাদের মুখে খাটে না।"
+          },
+          {
+            "en": "Where exactly was the lie? At-Tabari places it in the oath, al-Qurtubi in the pleading of excuses, and the Muyassar in the excuses they put on show. Al-Baghawi goes a step further, with two words that sound alike: they lied fi aymanihim wa-imanihim, in their oaths and in their faith. Notice also who is said to know. The verse does not say that the believers could have worked it out. It says that Allah knows, and 9:43 takes up what had not yet become clear.",
+            "bn": "মিথ্যাটা ঠিক কোথায়? তাবারীর কাছে কসমে, কুরতুবীর কাছে ওজর দেখানোয়, মুয়াসসারের কাছে সেই অজুহাতগুলোতে যা তারা সামনে এনেছিল। বাগাভী আরেক ধাপ এগিয়ে যান, কাছাকাছি উচ্চারণের দুটি শব্দে: ফী আইমানিহিম ওয়া ঈমানিহিম, তারা মিথ্যা বলেছে তাদের কসমে আর তাদের ঈমানে। কে জানেন বলা হচ্ছে, সেটাও দেখার মতো। মুমিনরা দেখেই ধরে ফেলতে পারতেন, আয়াত এমন কথা বলে না। বলে, আল্লাহ জানেন। যা তখনও স্পষ্ট হয়নি, তার কথা ৯:৪৩ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saving Face, Losing Themselves",
+          "bn": "মুখ বাঁচাতে গিয়ে নিজেকে হারানো"
+        },
+        "p": [
+          {
+            "en": "Between the oath and the verdict stands a short clause: yuhlikuna anfusahum, they destroy themselves. With what? Al-Baghawi answers, with the false oath, and so does at-Tabari: by swearing falsely in Allah's name they bring ruin on themselves, because they earn His anger and a painful punishment. Al-Qurtubi and the Muyassar say by lying and hypocrisy. As-Sa'di gives the longest list: by sitting back, by lying, and by reporting what was not so. For some the ruin lies in the words they swore; for others it takes in everything behind the words.",
+            "bn": "কসম আর রায়ের মাঝখানে দাঁড়িয়ে আছে ছোট্ট এক বাক্য: ইউহলিকূনা আনফুসাহুম, তারা নিজেদের ধ্বংস করছে। কী দিয়ে? বাগাভীর জবাব, মিথ্যা কসম দিয়ে। তাবারীও তা-ই বলেন: আল্লাহর নামে মিথ্যা কসম করে তারা নিজেদের উপর ধ্বংস ডেকে আনে, কারণ এতে তারা কামাই করে তাঁর অসন্তোষ আর যন্ত্রণার শাস্তি। কুরতুবী ও মুয়াসসার বলেন, মিথ্যা আর মুনাফিকি দিয়ে। সবচেয়ে লম্বা তালিকা সা'দীর: বসে থাকা, মিথ্যা বলা, আর যা ঘটেনি তা জানানো। কারও কাছে ধ্বংসটা কসমের কথাগুলোতেই, কারও কাছে কথার পেছনে যা আছে তার সবটাতে।"
+          },
+          {
+            "en": "An oath like this is sworn to protect something, a name or a place among people. The verse looks at the same act and sees who is being hurt. 6:26 uses the same words of other people, who destroy only themselves and do not feel it. 58:16 and 63:2 call such oaths a shield, and their reflections dwell on that picture. Here the one behind the shield is the one wounded. Yet this surah does not close the way back. Of men who swore that they had never said a word of disbelief, though they had, 9:74 says that repenting would be better for them.",
+            "bn": "এমন কসম মানুষ করে কিছু একটা বাঁচাতে: সুনাম, কিংবা দশজনের মধ্যে নিজের জায়গা। আয়াত ওই একই কাজের দিকে তাকিয়ে দেখায়, আঘাতটা লাগছে কার গায়ে। ৬:২৬ আয়াতে একই শব্দ এসেছে অন্য কিছু লোকের বেলায়: তারা শুধু নিজেদেরই ধ্বংস করে, অথচ টের পায় না। ৫৮:১৬ ও ৬৩:২ এমন কসমকে বলে ঢাল, আর সে ছবির কথা ওই দুই আলোচনায় আছে। এখানে ঢালের আড়ালে যে দাঁড়িয়ে, জখম হচ্ছে সে-ই। তবু এই সূরা ফেরার পথ বন্ধ করে না। কুফরি কথা বলেও যারা কসম করেছিল যে বলেনি, তাদের ব্যাপারেও ৯:৭৪ বলে, তওবা করলে তা তাদের জন্যই ভালো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Man Who Liked the Distance",
+          "bn": "দূরত্বটা যাঁর পছন্দ ছিল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di stops on their heaviness and says what it shows. This is not among the signs of servanthood, he writes. The true servant worships his Lord in every state and carries out the easy worship and the hard; such a person is Allah's servant whatever happens. 22:11 draws the opposite figure, a man whose worship stands on an edge and lasts as long as things go well. As-Sa'di's line asks for no love of hardship, only that hardship should not decide.",
+            "bn": "তাদের এই ভারী হয়ে থাকার জায়গায় সা'দী থামেন, আর বলেন এতে কী ধরা পড়ে। তাঁর কথায়, এ বন্দেগির আলামত নয়। সত্যিকারের বান্দা সে, যে সব অবস্থায় রবের ইবাদত করে, সহজ ইবাদতও আদায় করে, কঠিনটাও। যা-ই ঘটুক, সে-ই আল্লাহর বান্দা। ২২:১১ আঁকে এর উল্টো ছবি: এমন লোক, যার ইবাদত দাঁড়িয়ে আছে কিনারায়, সব ঠিকঠাক চললে তবেই টেকে। সা'দীর কথা কষ্টকে ভালোবাসতে বলে না। বলে শুধু এটুকু, কষ্ট যেন সিদ্ধান্তের মালিক না হয়।"
+          },
+          {
+            "en": "Muslim (663) records from Ubayy ibn Ka'b (RA): \"There was a man, and I know of no man farther from the mosque than he, and he never missed a prayer. It was said to him, or I said to him: 'If only you bought a donkey to ride in the dark and on the burning ground.' He said: 'It would not please me that my house be beside the mosque. I want my walking to the mosque written for me, and my return when I go back to my family.' The Messenger of Allah ﷺ said: 'Allah has gathered all of that for you.'\" (our translation)",
+            "bn": "মুসলিম (৬৬৩) উবাই ইবন কা'ব (রাঃ) থেকে বর্ণনা করেন: \"এক লোক ছিলেন, মসজিদ থেকে তাঁর চেয়ে দূরে থাকেন এমন কাউকে আমি জানি না, অথচ কোনো নামায তাঁর ছুটত না। তাঁকে বলা হলো, অথবা আমি তাঁকে বললাম: 'আপনি যদি একটা গাধা কিনতেন, অন্ধকারে আর তপ্ত মাটিতে তাতে চড়তে পারতেন।' তিনি বললেন: 'আমার ঘর মসজিদের পাশে হোক, তাতে আমি খুশি হব না। আমি চাই, মসজিদের দিকে আমার হেঁটে যাওয়া আমার জন্য লেখা হোক, আর পরিবারের কাছে যখন ফিরি, সেই ফেরাটাও।' তখন রাসূলুল্লাহ ﷺ বললেন: 'আল্লাহ তোমার জন্য এর সবটাই একত্র করে দিয়েছেন।'\" (আমাদের অনুবাদ)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Measuring Only My Own Road",
+          "bn": "মাপি শুধু নিজের পথ"
+        },
+        "p": [
+          {
+            "en": "That hadith is general, and none of the commentaries read here brings it to this verse; the pairing is ours. The verse itself has firm limits. It describes the hypocrites who stayed back from one campaign, called by the Prophet ﷺ himself. It is no call to fight anyone and no test of anyone's faith today, it licenses nothing against any living person or community, and it gives nobody the right to call another person's excuse a lie. An honest excuse is not what it rebukes, and 9:91 clears those who truly cannot. Whether someone else was able is a thing this verse leaves with Allah.",
+            "bn": "হাদীসটি সাধারণ অর্থের। এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে আনেনি, পাশাপাশি রাখাটা আমাদের। আয়াতের নিজের সীমাও পরিষ্কার। এটি বলে সেই মুনাফিকদের কথা, যারা স্বয়ং নবী ﷺ-এর ডাকা একটি অভিযান থেকে পেছনে রয়ে গিয়েছিল। এতে কারও বিরুদ্ধে লড়াইয়ের ডাক নেই, আজকের কারও ঈমান মাপার পাল্লাও নেই, জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও নেই। অন্যের ওজরকে মিথ্যা বলার অধিকার এটি কাউকে দেয় না। সৎ ওজরকে এটি ভর্ৎসনা করে না। যাঁরা সত্যিই অপারগ, ৯:৯১ আয়াত তাঁদের কথা আলাদা করে বলে দায়মুক্ত করেছে। অন্য কেউ পারত কি না, এ আয়াত সে প্রশ্ন আল্লাহর কাছেই রেখে দেয়।"
+          },
+          {
+            "en": "My own road I can measure. There is the prayer I keep when the mosque is near, the relative I visit when it is on my way, the charity I give when someone is watching. Move each of them a little further off and see what remains. And when I do fall short, the words 'I could not' deserve an honest look before I say them. O Allah, keep me Yours on the long road as on the short, and let me tell You the truth about why I stayed. These words are our own, not a Sunnah du'a.",
+            "bn": "নিজের পথটা আমি মাপতে পারি। মসজিদ কাছে থাকলে যে নামায ধরে রাখি, পথে পড়লে যে আত্মীয়কে দেখতে যাই, কেউ তাকিয়ে থাকলে যে দান করি, তার প্রতিটিকে আরেকটু দূরে সরিয়ে দেখি কতটুকু টেকে। আর যখন সত্যিই পিছিয়ে পড়ি, তখন 'পারিনি' কথাটা মুখে আনার আগে একবার সৎভাবে দেখে নেওয়া দরকার। হে আল্লাহ, ছোট পথে যেমন, লম্বা পথেও তেমনি আমাকে আপনার করে রাখুন। কেন রয়ে গেলাম, সে সত্যটা যেন আপনাকে বলতে পারি। কথাগুলো আমাদের নিজেদের, সুন্নাহর দোয়া নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "9:43": {
     "sections": [
       {
