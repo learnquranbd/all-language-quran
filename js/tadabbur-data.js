@@ -81357,6 +81357,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep up your prayer and give something from what Allah gave you today, seen or unseen, while your body, your means and your time are still in your hands.",
     "lessonBn": "শরীর, সামর্থ্য আর সময় হাতে থাকতেই নামায ধরে রাখুন, আর আল্লাহ যা দিয়েছেন তা থেকে আজই কিছু দিন, কেউ দেখুক বা না দেখুক।"
+  },
+  "87:18": {
+    "reflectionEn": "The surah is almost over. It has spoken of glorifying my Lord, of a reminder, of two kinds of listener, and of a better life that I keep putting second. Then it says: this is in the former scriptures. The scholars differ over how much the word this covers, but every answer leaves me with the same surprise. What I hear today is not new advice. People who lived long before me, in other lands and other languages, were told it by their own prophets. I tend to trust what is fresh and grow tired of what I have heard before. Here being old is no weakness. If Allah kept sending a reminder, perhaps the need for it never went away, in them or in me.",
+    "reflectionBn": "সূরাটি প্রায় শেষ। রবের তাসবীহর কথা হয়েছে, উপদেশের কথা হয়েছে, দুই রকম শ্রোতার কথা হয়েছে। আর হয়েছে সেই উত্তম জীবনের কথা, যাকে আমি বারবার দ্বিতীয় সারিতে ঠেলে দিই। তারপর সূরা বলছে: এ কথা আগের কিতাবগুলোতেও আছে। 'এ কথা' বলতে কতটুকু বোঝায়, তা নিয়ে আলেমদের মত ভিন্ন ভিন্ন। তবে যে মতই ধরি, বিস্ময়টা থেকে যায়। আজ যা শুনছি, তা নতুন কোনো পরামর্শ নয়। আমার বহু আগের মানুষ, অন্য দেশে, অন্য ভাষায়, নিজেদের নবীদের মুখে এ কথা শুনেছে। আমি নতুন কথায় সহজে ভরসা করি, আর শোনা কথায় ক্লান্ত হয়ে পড়ি। এখানে পুরোনো হওয়াটা দুর্বলতা নয়। আল্লাহ যদি একটা উপদেশ বারবার পাঠিয়ে থাকেন, তবে হয়তো তার দরকার কখনো ফুরায়নি, তাদেরও না, আমারও না।",
+    "pointsEn": [
+      "Which reminder have I heard so often that I no longer hear it at all?",
+      "Do I look for something new in religion when what I already know is still waiting to be done?",
+      "If people long before me were reminded of the Hereafter too, what has kept me from living with it in view?",
+      "How does it change my feeling for the earlier prophets to know that their message and this one meet?",
+      "Which old truth could I pass on this week, gently, to someone younger than me?"
+    ],
+    "pointsBn": [
+      "কোন উপদেশ এতবার শুনেছি যে এখন আর কানেই ঢোকে না?",
+      "যা জানি তা-ই যখন করা বাকি, তখন আমি কি দ্বীনের মধ্যে নতুন কিছু খুঁজে বেড়াই?",
+      "আমার বহু আগের মানুষকেও আখিরাতের কথা মনে করিয়ে দেওয়া হয়েছিল। তা সামনে রেখে বাঁচতে আমাকে আটকে রেখেছে কী?",
+      "আগের নবীদের বার্তা আর এই বার্তা এক জায়গায় এসে মেলে। এ কথা জানলে তাঁদের প্রতি আমার অনুভূতি কীভাবে বদলায়?",
+      "এ সপ্তাহে কোন পুরোনো সত্য আমি বয়সে ছোট কাউকে নরম করে পৌঁছে দিতে পারি?"
+    ],
+    "lessonEn": "Do not let a reminder grow stale because you have heard it before: this surah itself points back to the former scriptures, so take it up again and act on it today.",
+    "lessonBn": "আগে শুনেছেন বলে কোনো উপদেশকে বাসি হতে দেবেন না। এ সূরা নিজেই আগের কিতাবগুলোর দিকে ইশারা করে। তাই উপদেশটা আজ নতুন করে হাতে নিন, আমল করুন।"
   }
 };
 

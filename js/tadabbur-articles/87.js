@@ -1238,5 +1238,149 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "87:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Surah Looks Behind Itself",
+          "bn": "সূরা এবার পেছনে তাকায়"
+        },
+        "p": [
+          {
+            "en": "Inna hadha la-fi s-suhufi l-ula: indeed, this is in the former scriptures. They are five Arabic words, and they send the listener backwards in time. Until now the surah has kept him looking at what is in front of him: his Lord's name, the pasture that dries and darkens, the reminder, the Fire, the life he prefers and the life that lasts. Now it tells him that this has been said before. The sentence opens with inna, indeed, and an emphatic lam is joined to fi, in, so it is spoken as something firm.",
+            "bn": "ইন্না হাযা লাফিস সুহুফিল ঊলা: নিশ্চয়ই এ কথা আছে আগের কিতাবগুলোতে। আরবিতে পাঁচটি শব্দ, আর তাতেই শ্রোতার দৃষ্টি চলে যায় বহু পেছনের কালে। এতক্ষণ সূরা তাকে দেখাচ্ছিল চোখের সামনের জিনিস: তার রবের নাম, শুকিয়ে কালচে হয়ে যাওয়া ঘাস, উপদেশ, আগুন, যে জীবন সে বেছে নেয় আর যে জীবন টিকে থাকে। এবার জানাচ্ছে, এ কথা আগেও বলা হয়েছে। বাক্যের শুরুতে ইন্না, মানে নিশ্চয়ই। তার উপর 'ফী' শব্দের আগে বসেছে জোর দেওয়ার লাম। তাই কথাটা এসেছে দৃঢ় ঘোষণার সুরে।"
+          },
+          {
+            "en": "The thought is completed in 87:19, which names whose scriptures they are, those of Ibrahim and Musa (AS), and there the surah ends. Ibn Kathir, al-Muyassar and Ma'arif al-Qur'an comment on the two verses together, and where a remark stands under 87:19 this article says so. What belongs to 87:18 is a small word with a large question inside it. Hadha, this, points at something. At-Tabari opens his comment by saying that the interpreters differed over what it points to, and the answers he and others record run from a single sentence to the whole Qur'an.",
+            "bn": "কথাটা পূর্ণ হয় ৮৭:১৯ আয়াতে। সেখানে বলা হয় কিতাবগুলো কাদের: ইবরাহীম ও মূসা (আঃ)-এর। সূরাও সেখানেই শেষ। ইবন কাসীর, মুয়াসসার ও মাআরিফুল কুরআন দুটি আয়াতের ব্যাখ্যা একসঙ্গে করে। যে মন্তব্য ৮৭:১৯ আয়াতের নিচে এসেছে, এ আলোচনায় তা বলে দেওয়া হবে। ৮৭:১৮ আয়াতের নিজের বিষয় হলো ছোট্ট এক শব্দ, যার ভেতরে বড় এক প্রশ্ন। হাযা, মানে 'এটা', কোনো কিছুর দিকে ইশারা করে। তাবারী শুরুতেই বলেন, কীসের দিকে ইশারা, তা নিয়ে তাফসীরকারদের মত এক নয়। তিনি ও অন্যরা যেসব জবাব এনেছেন, তার কোনোটিতে ইশারা কেবল একটিমাত্র বাক্যের দিকে, কোনোটিতে গোটা কুরআনের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When This Means Every Verse",
+          "bn": "যদি গোটা সূরাই বোঝায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari first reports those who take this as the verses of the surah. Ikrimah said: the verses that are in Sabbihi sma rabbika l-a'la. Two more answers follow, and they lie close to it. Abu al-'Aliyah said that the story of this surah is in the former scriptures. Qatada, as Ma'mar passes it on from him, said: this which Allah has recounted in this surah. At-Tabari lists the three separately, each with its own chain. As we read them, all of them look at the surah as a whole.",
+            "bn": "তাবারী প্রথমে আনেন তাঁদের কথা, যাঁদের মতে ইশারাটা এই সূরার আয়াতগুলোর দিকে। ইকরিমা বলেন, সাব্বিহিসমা রাব্বিকাল আ'লা সূরায় যে আয়াতগুলো আছে, সেগুলোই। এরপর আসে আরও দুটি জবাব, যা এর খুব কাছাকাছি। আবুল আলিয়া বলেন, এই সূরার কাহিনি আগের কিতাবগুলোতে আছে। মা'মারের বর্ণনায় কাতাদা বলেন, আল্লাহ এই সূরায় যা বর্ণনা করেছেন, তা-ই। তাবারী তিনটি কথা আলাদা করে সাজান, প্রতিটির সঙ্গে নিজস্ব সনদ। আমাদের পড়ায় তিনজনেরই চোখ গোটা সূরার দিকে।"
+          },
+          {
+            "en": "Others speak in the same direction. Al-Qurtubi relays from Ibn 'Abbas (RA), through Ikrimah, simply: this surah. Al-Baghawi, under 87:19, has the same from Ikrimah and as-Suddi. Al-Muyassar, explaining both verses at once, says that what you were told in this surah is among the things whose meaning is established in the scriptures sent down before the Qur'an. As-Sa'di takes this as what has been mentioned to you in this blessed surah, of good commands and pleasing reports.",
+            "bn": "একই দিকে আরও কয়েকজনের কথা আছে। কুরতুবী ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) থেকে শুধু এটুকু আনেন: এই সূরা। বাগাভী ৮৭:১৯ আয়াতের নিচে একই কথা আনেন ইকরিমা ও সুদ্দী থেকে। মুয়াসসার আয়াত দুটির ব্যাখ্যা একসঙ্গে করে বলে, এই সূরায় তোমাদের যা জানানো হলো, তার অর্থ কুরআনের আগে নাযিল হওয়া সহীফাগুলোতেও প্রমাণিত আছে। সা'দীর ব্যাখ্যায়, 'এটা' মানে এই বরকতময় সূরায় তোমাদের সামনে যা বলা হয়েছে, এর সুন্দর আদেশগুলো আর মনোরম সংবাদগুলো।"
+          },
+          {
+            "en": "On this view the reader can go back to the first verse and listen again. The gathering that follows is our own. The Lord's name glorified in 87:1, the creating and measuring of 87:2 and 87:3, the order to remind in 87:9, whoever takes the reminder and whoever avoids it: all of this would be older than the people who first heard the surah. As-Sa'di's pair, commands and reports, fits that width. The surah commands glorifying and reminding, and it reports where two kinds of listener end.",
+            "bn": "এ মত ধরলে পাঠক প্রথম আয়াতে ফিরে গিয়ে আবার শুনতে পারেন। নিচের তালিকাটা আমাদের নিজেদের সাজানো। ৮৭:১ আয়াতে রবের নামের তাসবীহ, ৮৭:২ ও ৮৭:৩ আয়াতে সৃষ্টি আর পরিমাপ, ৮৭:৯ আয়াতে উপদেশ দেওয়ার হুকুম, তারপর যে উপদেশ নেয় আর যে এড়িয়ে যায়। এ সূরা যাঁরা প্রথম শুনেছিলেন, এ মতে এর সবই তাঁদের চেয়েও পুরোনো। সা'দীর জোড়া শব্দ, আদেশ আর সংবাদ, এই বিস্তারের সঙ্গে মানিয়ে যায়। সূরা আদেশ দেয় তাসবীহর আর উপদেশের, আর সংবাদ দেয় দুই রকম শ্রোতা কোথায় গিয়ে পৌঁছায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Points Nearby",
+          "bn": "তাবারীর ইশারা কাছের দিকে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own choice is narrower, and he gives it under 87:19. The soundest of the views, he says, is that the words from he has succeeded who purifies himself to the Hereafter is better and more lasting are in the former scriptures, those of Ibrahim, the close friend of the Most Merciful, and of Musa son of 'Imran (AS). That is 87:14 to 87:17. His reason is about how the word works. Hadha points to something present, so it is fitter for it to point to what stands near it than to anything else.",
+            "bn": "তাবারীর নিজের পছন্দ আরও সীমিত, আর তা তিনি জানান ৮৭:১৯ আয়াতের নিচে। তাঁর কথায় মতগুলোর মধ্যে সবচেয়ে সঠিক হলো: 'সফল হয়েছে সে, যে নিজেকে পবিত্র করেছে' থেকে 'আখিরাতই উত্তম ও অধিক স্থায়ী' পর্যন্ত কথাগুলো আগের সহীফায় আছে। সেগুলো দয়াময়ের খলীল ইবরাহীম (আঃ)-এর সহীফা, আর ইমরানের পুত্র মূসা (আঃ)-এর সহীফা। অর্থাৎ ৮৭:১৪ থেকে ৮৭:১৭। তাঁর যুক্তি শব্দটির কাজ নিয়ে। হাযা ইশারা করে সামনে উপস্থিত জিনিসের দিকে। তাই অন্য কিছুর চেয়ে কাছের কথার দিকে ইশারা হওয়াই বেশি মানানসই।"
+          },
+          {
+            "en": "Al-Baghawi also counts four verses, and he says what the former Books held of them: the success of the one who purifies himself and prays, people's preferring the life of this world to the Hereafter, and that the Hereafter is better and more lasting. Al-Qurtubi has a similar view from al-Kalbi, from he has succeeded to the end of the surah, and links it to a report from Abu Dharr (RA), named further below. What those four verses mean, and Ibn Kathir's opinion of at-Tabari's choice, are in the reflection that begins at 87:14.",
+            "bn": "বাগাভীও চারটি আয়াতের কথা বলেন। আগের কিতাবে এগুলোর কী ছিল, তা-ও জানান: যে নিজেকে পবিত্র করে ও নামায পড়ে তার সাফল্য, আখিরাতের উপর মানুষের দুনিয়াকে প্রাধান্য দেওয়া, আর আখিরাতই উত্তম ও অধিক স্থায়ী হওয়া। কুরতুবী কাছাকাছি একটা মত আনেন কালবী থেকে: 'সফল হয়েছে' থেকে সূরার শেষ পর্যন্ত। এর সঙ্গে তিনি যুক্ত করেন আবু যার (রাঃ)-এর এক বর্ণনা, যার কথা নিচে আসছে। ওই চারটি আয়াতের অর্থ, আর তাবারীর পছন্দ নিয়ে ইবন কাসীরের মত, আছে ৮৭:১৪ থেকে শুরু হওয়া আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Only a Single Sentence",
+          "bn": "নাকি শুধু একটিই বাক্য"
+        },
+        "p": [
+          {
+            "en": "A further answer comes down to 87:17 alone. Others held, at-Tabari says, that what is meant is the saying the Hereafter is better and more lasting. He reports from Qatada, this time through Sa'id: the Books of Allah have come in succession, as you hear, saying that the Hereafter is better and more lasting. Al-Qurtubi gives this for Qatada and Ibn Zayd together. Under 87:19 at-Tabari has Ibn Zayd's own words: in the scriptures that Allah sent down to Ibrahim and Musa (AS) is that the Hereafter is better than the first.",
+            "bn": "আরেকটি জবাব এসে থামে শুধু ৮৭:১৭ আয়াতে। তাবারী জানান, কারও কারও মতে এখানে বোঝানো হয়েছে এই কথাটি: আখিরাতই উত্তম ও অধিক স্থায়ী। কাতাদা থেকে তিনি এবার সাঈদের সূত্রে আনেন: আল্লাহর কিতাবগুলো একের পর এক এসেছে, যেমন তোমরা শুনছ, এ কথাই নিয়ে যে আখিরাত উত্তম ও অধিক স্থায়ী। কুরতুবী কথাটি আনেন কাতাদা ও ইবন যায়দ, দুজনের নামে। ৮৭:১৯ আয়াতের নিচে তাবারীতে আছে ইবন যায়দের নিজের ভাষা: আল্লাহ ইবরাহীম ও মূসা (আঃ)-এর উপর যে সহীফা নাযিল করেছেন, তাতে আছে যে আখিরাত প্রথমটির চেয়ে উত্তম।"
+          },
+          {
+            "en": "So Qatada's name stands in two places, beside the whole surah in Ma'mar's report and beside one sentence in Sa'id's. At-Tabari records both and does not reconcile them, and they are left that way here. Ma'arif al-Qur'an also leaves the question open: either all the themes of the surah, it says, or its last theme. Ibn Zayd's wording has a detail worth hearing, and the remark is ours. He calls this life al-ula, the first, and the verse calls the earlier scriptures by the same word.",
+            "bn": "তাহলে কাতাদার নাম দাঁড়িয়ে আছে দুই জায়গায়। মা'মারের বর্ণনায় তিনি গোটা সূরার পক্ষে, সাঈদের বর্ণনায় একটিমাত্র বাক্যের পক্ষে। তাবারী দুটিই লিখে রাখেন, মেলানোর চেষ্টা করেন না। এখানেও সেভাবেই থাকল। মাআরিফুল কুরআনও প্রশ্নটা খোলা রাখে: হয় সূরার সব বিষয়, নয়তো এর শেষ বিষয়টি। ইবন যায়দের ভাষায় খেয়াল করার মতো একটা ব্যাপার আছে, আর এ মন্তব্য আমাদের নিজেদের। তিনি এই জীবনকে বলেন আল-ঊলা, মানে প্রথম। আয়াতে আগের কিতাবগুলোর জন্যও এসেছে এই একই শব্দ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Books Came Earlier",
+          "bn": "আগের কিতাব বলতে কোনগুলো"
+        },
+        "p": [
+          {
+            "en": "The other half of the verse is as-suhuf al-ula. Suhuf is the plural of sahifah, at-Tabari says under 87:19, and the Books of Ibrahim and Musa (AS) are meant. Al-Baghawi explains the phrase as the former Books that were sent down before the Qur'an. Al-Hasan, in al-Qurtubi, gives the widest gloss: the Books of Allah, all of them. The next verse then names two prophets. How the commentators describe what each of them was given belongs to that verse, and the word sahifah is taken up in the reflection on 53:36.",
+            "bn": "আয়াতের বাকি অর্ধেক হলো আস-সুহুফুল ঊলা। তাবারী ৮৭:১৯ আয়াতের নিচে বলেন, সুহুফ হলো সহীফার বহুবচন, আর এখানে বোঝানো হয়েছে ইবরাহীম ও মূসা (আঃ)-এর কিতাব। বাগাভীর ব্যাখ্যায়, কুরআনের আগে নাযিল হওয়া পূর্ববর্তী কিতাবসমূহ। সবচেয়ে বিস্তৃত অর্থটি হাসানের, কুরতুবী তা এনেছেন: আল্লাহর কিতাব, সবগুলোই। পরের আয়াতে আসে দুজন নবীর নাম। তাঁদের কাকে কী দেওয়া হয়েছিল, সে বর্ণনা ওই আয়াতের বিষয়। আর সহীফা শব্দটি নিয়ে কথা আছে ৫৩:৩৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ad-Dahhak's answer, also in al-Qurtubi, stretches this rather than the scriptures: this Qur'an is in the former scriptures, that is, the former Books. Al-Qurtubi passes it on without comment. A sentence of similar build stands at 26:196, where at-Tabari explains that the mention of the Qur'an and the news of it are in some of the Books sent down to some of the messengers. He says that about 26:196 and not about ad-Dahhak's words. We set it here only to show a way in which one Book can be spoken of as being in another.",
+            "bn": "দাহহাকের জবাবও কুরতুবীতেই আছে। তিনি কিতাবের অর্থ নয়, 'এটা' শব্দের অর্থ বড় করেন: এই কুরআন আগের সহীফাগুলোতে আছে, মানে আগের কিতাবগুলোতে। কুরতুবী কথাটি আনেন কোনো মন্তব্য ছাড়াই। প্রায় একই গড়নের বাক্য আছে ২৬:১৯৬ আয়াতে। সেখানে তাবারী বোঝান, কোনো কোনো রাসূলের উপর নাযিল হওয়া কিছু কিতাবে কুরআনের উল্লেখ ও খবর আছে। এ কথা তিনি বলেছেন ২৬:১৯৬ নিয়ে, দাহহাকের কথা নিয়ে নয়। এক কিতাব আরেক কিতাবে আছে, এ কথা কীভাবে বলা যায়, শুধু সেটুকু দেখাতেই আমরা তা এখানে রাখলাম।"
+          },
+          {
+            "en": "The exact phrase as-suhuf al-ula is found in only one other verse, 20:133. There the deniers ask why the Prophet ﷺ does not bring them a sign from his Lord, and they are asked in return whether the clear proof of what is in the former scriptures has not reached them. The reflection on that verse sets out what the commentators make of it. The phrase does different work in the two places, and this comparison is ours. In Ta-Ha it answers a demand. Here the surah mentions no demand, and the phrase comes at the close of a reminder.",
+            "bn": "হুবহু আস-সুহুফুল ঊলা কথাটি আর মাত্র একটি আয়াতে আছে, ২০:১৩৩। সেখানে অস্বীকারকারীরা জানতে চায়, নবী ﷺ তাঁর রবের কাছ থেকে তাদের কাছে কোনো নিদর্শন আনেন না কেন। জবাবে তাদেরই জিজ্ঞেস করা হয়, আগের কিতাবগুলোতে যা আছে তার স্পষ্ট প্রমাণ কি তাদের কাছে পৌঁছায়নি? তাফসীরকারেরা এর কী অর্থ করেন, তা আছে ওই আয়াতের আলোচনায়। দুই জায়গায় কথাটির কাজ আলাদা, আর এ তুলনা আমাদের নিজেদের। সূরা ত্বহায় তা এক দাবির জবাব। এখানে সূরায় কোনো দাবির উল্লেখ নেই, কথাটি এসেছে উপদেশের শেষে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sense, Not the Syllables",
+          "bn": "হুবহু শব্দ নয়, মর্মের মিল"
+        },
+        "p": [
+          {
+            "en": "Does the verse mean that these very sentences stood in the older scriptures? Al-Qurtubi answers under 87:19. It is not meant, he says, that these words themselves are in those scriptures. It is meant by way of meaning: the meaning of this speech is found there. Al-Muyassar builds the same point into its paraphrase when it says that the meaning is established in them. Ibn Kathir, explaining at-Tabari's choice, glosses this as the content of this speech, and Ma'arif al-Qur'an speaks of themes. Four books of tafsir, and none of them claims identical wording.",
+            "bn": "তাহলে কি ঠিক এই বাক্যগুলোই আগের কিতাবে লেখা ছিল? কুরতুবী এর জবাব দেন ৮৭:১৯ আয়াতের নিচে। তিনি বলেন, হুবহু এই শব্দগুলো ওই সহীফায় আছে, এমন কথা বোঝানো হয়নি। বোঝানো হয়েছে অর্থের দিকটা: এ কথার মর্ম সেখানে এসেছে। মুয়াসসারও নিজের ব্যাখ্যায় একই দিক ধরে বলে, এর অর্থ সেখানে প্রমাণিত। তাবারীর পছন্দ বোঝাতে গিয়ে ইবন কাসীর 'এটা' শব্দের অর্থ করেন এ কথার বিষয়বস্তু। মাআরিফুল কুরআনও বলে বিষয়ের কথা। চারটি তাফসীরের কোনোটিই শব্দে শব্দে মিলের দাবি করে না।"
+          },
+          {
+            "en": "That keeps the claim to its proper size. The verse speaks of what Allah sent down to messengers before. None of the commentaries read here uses it to describe a text that people hold today, and this article makes no claim about one. Nor does the verse license anything against any living person or community that follows an earlier scripture. What it states is a bond: a teaching recited by Muhammad ﷺ had been given to prophets before him, whom a Muslim loves and honours as well.",
+            "bn": "এতে দাবিটা নিজের মাপের মধ্যেই থাকে। আয়াত বলছে সেই বাণীর কথা, যা আল্লাহ আগের রাসূলদের উপর নাযিল করেছিলেন। আজ মানুষের হাতে যে গ্রন্থ আছে, তার বর্ণনা দিতে এখানে দেখা কোনো তাফসীর এ আয়াতকে টেনে আনেনি। এ আলোচনাও তেমন কোনো দাবি করছে না। আগের কোনো কিতাবের অনুসারী জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতিও আয়াতে নেই। আয়াত জানায় এক বন্ধনের কথা। মুহাম্মাদ ﷺ যে শিক্ষা তিলাওয়াত করেছেন, তা দেওয়া হয়েছিল আগের নবীদেরও, মুসলিম যাঁদের একইভাবে ভালোবাসে ও সম্মান করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Mentioned, Nothing More",
+          "bn": "উল্লেখ আছে, ভিত্তি করা হয়নি"
+        },
+        "p": [
+          {
+            "en": "Three narrations are brought near these verses. Ibn Kathir relays one from al-Bazzar, raised to the Prophet ﷺ, and one from an-Nasa'i, both through Ikrimah from Ibn 'Abbas (RA). Their topic is this surah and its closing verses. Al-Qurtubi, under 87:19, brings through al-Ajurri the long report of Abu Dharr (RA) to which he had linked al-Kalbi's view. Its topic is the scriptures of Ibrahim and Musa (AS), so it belongs with the next verse. The commentaries read here give no grade for any of the three. So they are only mentioned, their content is not repeated, and this article builds nothing on them.",
+            "bn": "এ আয়াতগুলোর পাশে তিনটি বর্ণনা আনা হয়। ইবন কাসীর একটি আনেন বাযযার থেকে, যা নবী ﷺ পর্যন্ত পৌঁছানো, আর একটি নাসাঈ থেকে। দুটিই ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) থেকে, আর বিষয় এই সূরা ও এর শেষ আয়াতগুলো। কুরতুবী ৮৭:১৯ আয়াতের নিচে আজুররীর সূত্রে আনেন আবু যার (রাঃ)-এর সেই দীর্ঘ বর্ণনা, যার সঙ্গে তিনি কালবীর মতটি যুক্ত করেছিলেন। এর বিষয় ইবরাহীম ও মূসা (আঃ)-এর সহীফা, তাই এর জায়গা পরের আয়াতে। তিনটির কোনোটিরই মান কী, এখানে দেখা তাফসীরগুলোতে তা বলা নেই। তাই শুধু উল্লেখ করা হলো। ভেতরের কথা তুলে ধরা হলো না, আর এ আলোচনা এগুলোর উপর কিছু দাঁড় করায় না।"
+          },
+          {
+            "en": "One narration in Sahih al-Bukhari (6120) shares the theme. It is a general one: no commentary read here attaches it to this verse, and the link is ours. In it Abu Mas'ud (RA) reports the Prophet ﷺ passing on a word that people still had from the earliest prophethood, an-nubuwwa al-ula, with the same adjective as this verse. It is about the sense of shame that guards conduct, and its wording is in the reflection on 27:54. What we take from it here is only this: an old word can be handed on because it is still needed.",
+            "bn": "সহীহ বুখারীর একটি হাদীসে (৬১২০) একই ভাবনা আছে। হাদীসটি সাধারণ: এখানে দেখা কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি, যোগসূত্রটা আমাদের। এতে আবু মাসঊদ (রাঃ) জানান, নবী ﷺ এমন এক কথা শুনিয়েছেন, যা আগের নবুয়ত থেকে মানুষের কাছে রয়ে গেছে। আরবিতে আন-নুবুওয়াতুল ঊলা, এ আয়াতের সেই একই বিশেষণ। কথাটি লজ্জাবোধ নিয়ে, যা মানুষের আচরণকে পাহারা দেয়। এর ভাষা আছে ২৭:৫৪ আয়াতের আলোচনায়। এখান থেকে আমরা শুধু এটুকু নিচ্ছি: পুরোনো কথাও হাতে হাতে পৌঁছে দেওয়া হয়, কারণ তার দরকার ফুরায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Old Truth, Still Needed",
+          "bn": "পুরোনো সত্য, আজও দরকারি"
+        },
+        "p": [
+          {
+            "en": "Why tell a listener that what he hears is old? As-Sa'di comes closest to an answer, under 87:19. These, he says, are commands in every law, because they go back to what is good for people in both abodes, and they are good in every time and place. We may draw a step from that. Age is not what makes the counsel true. Its return, in scripture after scripture, suggests that people never outgrew it. The surah's counsel is short: glorify your Lord, take the reminder, purify yourself, remember Him and pray, and do not trade what lasts for what passes.",
+            "bn": "যা শুনছে তা পুরোনো, শ্রোতাকে এ কথা বলা কেন? জবাবের সবচেয়ে কাছে যান সা'দী, ৮৭:১৯ আয়াতের নিচে। তিনি বলেন, এগুলো প্রত্যেক শরীয়তেরই আদেশ। কারণ এগুলোর সম্পর্ক দুই জগতের কল্যাণের সঙ্গে, আর তা সব কালে সব জায়গায় কল্যাণকর। এখান থেকে আমরা আরেক পা এগোতে পারি। বয়স হয়েছে বলে উপদেশ সত্য হয় না। তবে একের পর এক কিতাবে এর ফিরে আসা থেকে মনে হয়, মানুষের কাছে এর প্রয়োজন কখনো ফুরায়নি। সূরার উপদেশ ছোট: রবের তাসবীহ করুন, উপদেশ গ্রহণ করুন, নিজেকে পবিত্র করুন, তাঁকে স্মরণ করে নামায পড়ুন, আর যা চলে যায় তার দামে যা থেকে যায় তা বিকিয়ে দেবেন না।"
+          },
+          {
+            "en": "The answers about hadha were left side by side above, and no choice is made now. Yet something can be noticed, and the noticing is ours. Whichever of them is taken, 87:17 lies within what hadha points to. The whole surah contains it, the four verses end with it, and Qatada and Ibn Zayd name it by itself. Ad-Dahhak names the Qur'an, and this is a verse of it, though his words are about the Book and do not single the verse out. So a reader who cannot settle the question still has one sentence to hold on to: the Hereafter is better and more lasting.",
+            "bn": "হাযা নিয়ে জবাবগুলো উপরে পাশাপাশি রাখা হয়েছে, এখনো কোনোটি বেছে নেওয়া হচ্ছে না। তবু একটা ব্যাপার চোখে পড়ে, আর এ পর্যবেক্ষণ আমাদের। যে জবাবই ধরা হোক, হাযা যেদিকে ইশারা করে, ৮৭:১৭ তার ভেতরে থাকে। গোটা সূরায় তা আছে। চারটি আয়াতের শেষটিই তা। কাতাদা ও ইবন যায়দ আলাদা করে তারই নাম নেন। দাহহাক বলেন কুরআনের কথা, আর এটি কুরআনেরই আয়াত। তবে তাঁর কথা গোটা কিতাব নিয়ে, এ আয়াতকে তিনি আলাদা করে দেখান না। প্রশ্নের মীমাংসা যিনি করতে পারছেন না, তিনিও তাই আঁকড়ে ধরার মতো একটি বাক্য পেয়ে যান: আখিরাতই উত্তম ও অধিক স্থায়ী।"
+          },
+          {
+            "en": "That gives the verse a place in an ordinary evening. A reminder heard many times starts to sound worn, and we go looking for something fresher. This verse suggests trying the worn one again. Take the advice you have stopped hearing, perhaps about prayer, or money, or a grudge. Before sleeping, set beside each other a thing from today that will pass and a thing that will stay, and ask which of them had your better hours. People long before us had the same two to weigh. Tomorrow's first hour can go to the one that stays.",
+            "bn": "এভাবে আয়াতটি জায়গা পায় সাধারণ একটা সন্ধ্যায়। বারবার শোনা উপদেশ একসময় জীর্ণ লাগে, আমরা তখন টাটকা কিছু খুঁজি। এ আয়াত মনে করায়, জীর্ণ লাগা কথাটাই আরেকবার নিয়ে দেখি। যে পরামর্শ আর কানে ঢোকে না, সেটাই হাতে নিন। হতে পারে তা নামায নিয়ে, টাকা নিয়ে, কিংবা মনে পুষে রাখা কোনো রাগ নিয়ে। ঘুমানোর আগে আজকের দিনের দুটি জিনিস পাশাপাশি রাখুন, একটা যা চলে যাবে, আরেকটা যা থেকে যাবে। তারপর নিজেকে জিজ্ঞেস করুন, দিনের সেরা সময়টা কে পেল? আমাদের বহু আগের মানুষদের সামনেও ছিল এই দুটিই। কালকের প্রথম ঘণ্টাটা যাক তার জন্য, যা থেকে যাবে।"
+          }
+        ]
+      }
+    ]
   }
 });
