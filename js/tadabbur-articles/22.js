@@ -7623,6 +7623,174 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "22:72": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Reply Without an Argument",
+          "bn": "যে জবাবে যুক্তি নেই"
+        },
+        "p": [
+          {
+            "en": "Wa idha tutla 'alayhim ayatuna bayyinat: and when Our verses are recited to them, clear. The verse before, 22:71, said that these people worship what Allah sent down no authority for, and what they have no knowledge of. Now verses that He did send down are read aloud to them, and the verses are clear. No counter-proof is reported. The verse records something on their faces, then an urge to attack, and then it tells the Prophet ﷺ what to say.",
+            "bn": "ওয়া ইযা তুতলা আলাইহিম আয়াতুনা বাইয়্যিনাত: আর যখন তাদের সামনে আমার স্পষ্ট আয়াতগুলো পড়া হয়। আগের আয়াত ২২:৭১ বলেছিল, এরা এমন কিছুর ইবাদত করে যার পক্ষে আল্লাহ কোনো দলীল নামাননি, আর যার ব্যাপারে তাদের জ্ঞানও নেই। এবার যা তিনি সত্যিই নাযিল করেছেন, তা-ই তাদের পড়ে শোনানো হচ্ছে, আর তা স্পষ্ট। তারা পাল্টা কোনো প্রমাণ দিয়েছে, এমন কথা আয়াতে নেই। আছে তাদের চেহারার কথা, তারপর হামলে পড়ার ঝোঁকের কথা। এরপর নবী ﷺ-কে বলে দেওয়া হয়, তিনি কী বলবেন।"
+          },
+          {
+            "en": "What makes the verses clear? At-Tabari says they are the verses of the Qur'an, plain in their proofs and evidences for what they were sent down about. Ibn Kathir names the subject: the Qur'an's verses and the plain proofs are put to them, that there is no god but Allah alone and that His noble messengers are true. As-Sa'di calls them Allah's majestic verses, which of necessity make truth distinct from falsehood. These listeners, he says, paid them no attention and did not lift a head for them.",
+            "bn": "আয়াতগুলো স্পষ্ট কোন দিক থেকে? তাবারী বলেন, এগুলো কুরআনের আয়াত, যে বিষয়ে নাযিল হয়েছে তার দলীল-প্রমাণ এতে পরিষ্কার। ইবন কাসীর বিষয়টাও বলে দেন। কুরআনের আয়াত আর স্পষ্ট প্রমাণ দিয়ে তাদের জানানো হয় যে একমাত্র আল্লাহ ছাড়া কোনো ইলাহ নেই, আর তাঁর সম্মানিত রাসূলগণ সত্য। সা'দীর ভাষায় এগুলো আল্লাহর মহিমাময় আয়াত, সত্যকে মিথ্যা থেকে আলাদা করে দেখানো যার অনিবার্য ফল। তিনি বলেন, এই শ্রোতারা সেদিকে ফিরেও তাকায়নি, মাথাও তোলেনি।"
+          },
+          {
+            "en": "At-Tabari takes the listeners to be the idolaters of Quraysh, and the reciters to be Companions of the Prophet ﷺ. Al-Baghawi says the reciters are Muhammad ﷺ and his Companions. The Muyassar speaks of these idolaters, and of believers who call them to Allah and recite His verses to them. None of the commentaries read here ties the verse to one dated incident.",
+            "bn": "তাবারীর মতে শ্রোতারা কুরাইশের মুশরিক, আর যাঁরা পড়ছেন তাঁরা নবী ﷺ-এর সাহাবী। বাগাভী বলেন, পাঠক হলেন মুহাম্মাদ ﷺ ও তাঁর সাহাবীরা। মুয়াসসার বলেন এই মুশরিকদের কথা, আর সেই মুমিনদের কথা, যাঁরা তাদের আল্লাহর দিকে ডাকেন ও তাঁর আয়াত পড়ে শোনান। এখানে দেখা তাফসীরগুলোর কোনোটি আয়াতটিকে নির্দিষ্ট তারিখের কোনো একটি ঘটনার সঙ্গে বাঁধেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Denial or Objection?",
+          "bn": "অস্বীকৃতি, না আপত্তি?"
+        },
+        "p": [
+          {
+            "en": "Ta'rifu fi wujuhi-lladhina kafaru-l-munkar: you recognise al-munkar in the faces of those who disbelieve. The word can be heard from two sides. Is it the listeners' own rejection of what they hear? Or is it something in the listeners that others find objectionable? The commentators do not all begin from the same place, as the two paragraphs below show.",
+            "bn": "তা'রিফু ফী উজূহিল্লাযীনা কাফারুল মুনকার: যারা কুফরি করেছে, তাদের চেহারায় আপনি 'মুনকার' চিনতে পারেন। শব্দটি দুই দিক থেকে শোনা যায়। যা শুনছে তা শ্রোতারা নিজেরা অস্বীকার করছে, এটা কি সেই অস্বীকৃতি? নাকি শ্রোতাদের মধ্যেই এমন কিছু, যা অন্যদের চোখে আপত্তিকর? তাফসীরকারেরা সবাই এক জায়গা থেকে শুরু করেন না, নিচের দুটি অনুচ্ছেদে তা দেখা যাবে।"
+          },
+          {
+            "en": "At-Tabari begins with the believers who are watching. You see plainly in their faces, he says, what the people of faith in Allah find objectionable: the way those faces change when they hear the Qur'an. In his wording the munkar is the altered face, and the believers are the ones who object to it. Al-Baghawi begins with the listeners. For him al-munkar means al-inkar, denial, and it becomes visible in their faces as dislike and frowning.",
+            "bn": "তাবারী শুরু করেন যে মুমিনরা দেখছেন, তাঁদের দিক থেকে। তিনি বলেন, আল্লাহর প্রতি ঈমানদারেরা যা আপত্তিকর মনে করেন, তাদের চেহারায় তা স্পষ্ট দেখা যায়: কুরআন শুনে সেই চেহারার বদলে যাওয়া। তাঁর কথায় মুনকার হলো ওই বদলে যাওয়া চেহারা, আর আপত্তি করছেন মুমিনরা। বাগাভী শুরু করেন শ্রোতাদের দিক থেকে। তাঁর কাছে মুনকার মানে ইনকার, অর্থাৎ অস্বীকৃতি। অপছন্দ আর ভ্রুকুটি হয়ে তা তাদের চেহারায় ফুটে ওঠে।"
+          },
+          {
+            "en": "The others describe what can be seen. Al-Qurtubi says anger and frowning. As-Sa'di says it comes from their hatred and dislike of the verses: you see their faces frowning and their look turned grim. The Muyassar says that dislike is plain on their faces. All of them see much the same face. Believers' objection or listeners' denial: this reflection leaves both standing.",
+            "bn": "বাকিরা বলেন চোখে যা ধরা পড়ে তার কথা। কুরতুবী বলেন রাগ আর ভ্রুকুটি। সা'দী বলেন, এর উৎস আয়াতের প্রতি তাদের ঘৃণা ও বিরাগ: দেখা যায় তাদের মুখ কুঁচকে আছে, চেহারা কঠোর হয়ে গেছে। মুয়াসসার বলেন, তাদের চেহারায় অপছন্দ স্পষ্ট। সবাই মোটামুটি একই মুখ দেখছেন। মুমিনদের আপত্তি, না শ্রোতাদের অস্বীকৃতি: এই আলোচনায় দুটো কথাই বহাল থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Yastuna Carries",
+          "bn": "ইয়াসতূন শব্দের ওজন"
+        },
+        "p": [
+          {
+            "en": "Yakaduna yastuna bi-lladhina yatluna 'alayhim ayatina: they almost fall upon those who recite Our verses to them. Al-Qurtubi defines satwa as the severity of batsh, seizing with force, and says it may be by a blow or by an insult. Al-Baghawi's own gloss is that they fall upon the reciters and stretch out their hands to harm them; seizing he adds with it is said. The verb is used, he says, when someone lays hold of another with force and harshness. Both trace the word to the same root sense, qahr, overpowering.",
+            "bn": "ইয়াকাদূনা ইয়াসতূনা বিল্লাযীনা ইয়াতলূনা আলাইহিম আয়াতিনা: যারা তাদের সামনে আমার আয়াত পড়ে, তাদের উপর তারা প্রায় চড়াও হয়। কুরতুবীর সংজ্ঞায় সাতওয়া হলো প্রচণ্ড জোরে পাকড়াও করা। তিনি বলেন, তা আঘাত দিয়েও হতে পারে, গালমন্দ দিয়েও হতে পারে। বাগাভীর নিজের ব্যাখ্যা: তারা পাঠকদের উপর ঝাঁপিয়ে পড়ে, ক্ষতি করতে হাত বাড়ায়। পাকড়াও করার অর্থটি তিনি যোগ করেন 'বলা হয়েছে' বলে। তিনি জানান, কেউ কাউকে জোর খাটিয়ে, কঠোরভাবে ধরলে এই ক্রিয়া ব্যবহার হয়। দুজনেই শব্দটির মূলে একই অর্থ দেখেন: কাহর, অর্থাৎ পরাভূত করা।"
+          },
+          {
+            "en": "At-Tabari, al-Qurtubi and the Muyassar gloss the verb as yabtishuna, they seize violently, and at-Tabari carries this from Ibn 'Abbas (RA). By another chain Ibn 'Abbas says: they fall upon whoever reminded them. Mujahid is reported both ways too, falling upon them and seizing them. Ad-Dahhak says they almost take hold of them with their hands. Al-Qurtubi has Ibn 'Abbas say that they stretch out their hands towards them, gives falling upon them to Muhammad ibn Ka'b, and after ad-Dahhak's words remarks that the meaning is one.",
+            "bn": "তাবারী, কুরতুবী ও মুয়াসসারের ব্যাখ্যা ইয়াবতিশূন, তারা সজোরে পাকড়াও করে। তাবারী কথাটি ইবন আব্বাস (রাঃ) থেকেও আনেন। আরেক সনদে ইবন আব্বাস বলেন, যে তাদের উপদেশ দেয়, তার উপর তারা ঝাঁপিয়ে পড়ে। মুজাহিদ থেকেও দুটি কথাই এসেছে, ঝাঁপিয়ে পড়া আর পাকড়াও করা। দাহহাক বলেন, তারা প্রায় হাত দিয়েই তাদের ধরে ফেলে। কুরতুবীর বর্ণনায় ইবন আব্বাস বলেন, তারা ওদের দিকে হাত বাড়ায়। ঝাঁপিয়ে পড়ার কথাটি সেখানে মুহাম্মাদ ইবন কা'বের। দাহহাকের কথার পর কুরতুবী মন্তব্য করেন, অর্থ একটাই।"
+          },
+          {
+            "en": "Ibn Kathir keeps hands and tongues together: they almost rush at those who bring them sound proofs from the Qur'an, and stretch out hands and tongues to do them harm. As-Sa'di's wording is the gravest: they come close to killing and hard beating. At-Tabari gives the cause, and it is not anything the reciters did. It is how deeply these people loathed hearing the Qur'an recited to them. The dislike was of the words, and it was about to land on a person.",
+            "bn": "ইবন কাসীর হাত আর জিহ্বা দুটোকেই একসঙ্গে রাখেন। যাঁরা কুরআন থেকে সঠিক প্রমাণ এনে দেখান, তাঁদের দিকে তারা প্রায় তেড়ে যায়, ক্ষতি করতে হাত ও জিহ্বা বাড়িয়ে দেয়। সা'দীর ভাষা সবচেয়ে গুরুতর: তারা হত্যা ও কঠিন মারধরের কাছাকাছি চলে যায়। কারণটা বলেন তাবারী, আর তাতে পাঠকদের কোনো দোষ নেই। কারণ হলো, কুরআন পড়ে শোনানো হোক, এটা তাদের কাছে ভীষণ অসহ্য ছিল। অপছন্দ ছিল কথার প্রতি, অথচ তা গিয়ে পড়তে যাচ্ছিল মানুষের গায়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Step Short of It",
+          "bn": "আর এক পা বাকি"
+        },
+        "p": [
+          {
+            "en": "Yakaduna, they almost, holds all of this one step short. The rule for the verb is in the reflection on 2:20: it is said of something that was near and was not done. 68:51 uses the same verb for eyes that almost made the Prophet ﷺ slip when the Reminder was heard. As this article reads it, the verse describes how near the anger comes whenever Allah's verses are recited. It does not claim that nobody was ever harmed.",
+            "bn": "ইয়াকাদূনা, অর্থাৎ 'প্রায়', পুরো ব্যাপারটাকে এক ধাপ আগে থামিয়ে রাখে। ক্রিয়াটির নিয়ম আছে ২:২০ আয়াতের আলোচনায়: যা কাছে এসেছিল কিন্তু ঘটেনি, তার বেলায় এটি বলা হয়। ৬৮:৫১ আয়াতে একই ক্রিয়া এসেছে সেই দৃষ্টির জন্য, উপদেশবাণী শুনে যা নবী ﷺ-কে প্রায় টলিয়ে দিচ্ছিল। এ লেখার নিজের পাঠ হলো, আল্লাহর আয়াত পড়া হলেই রাগ কতটা কাছে চলে আসে, এ আয়াত তা-ই দেখায়। কারও কখনো কোনো ক্ষতি হয়নি, এমন দাবি এতে নেই।"
+          },
+          {
+            "en": "Two accounts in Sahih al-Bukhari show the setting. Neither mentions this verse, and no commentary read here attaches them to it. In number 2297 'A'ishah (RA) tells how Abu Bakr (RA) made a place of prayer in the courtyard of his house and recited the Qur'an there, weeping. Women and children of the idolaters gathered and watched him in wonder. The chiefs of Quraysh were alarmed, and wanted him to keep his worship inside his house.",
+            "bn": "সহীহ বুখারীর দুটি বর্ণনায় সেই পরিবেশের ছবি মেলে। কোনোটিতেই এ আয়াতের উল্লেখ নেই, আর এখানে দেখা কোনো তাফসীরও এগুলোকে আয়াতটির সঙ্গে জোড়েনি। ২২৯৭ নম্বরে আয়েশা (রাঃ) বলেন, আবু বকর (রাঃ) নিজের বাড়ির উঠানে নামাযের জায়গা বানিয়ে সেখানে কুরআন পড়তেন আর কাঁদতেন। মুশরিকদের নারী ও শিশুরা জড়ো হয়ে অবাক চোখে তাঁকে দেখত। কুরাইশের নেতারা ঘাবড়ে গেল। তারা চাইল, তিনি যেন ইবাদত ঘরের ভেতরেই রাখেন।"
+          },
+          {
+            "en": "In number 3861 Ibn 'Abbas (RA) tells how Abu Dharr (RA) called out the testimony of faith in the Mosque at Makkah and was beaten, until al-'Abbas (RA) bent over him to shield him. There the step was taken. The Seerah entry on Abu Dharr accepting Islam tells it in full. The comparison is this article's own: one town held people who gathered in wonder and people who wanted the voice gone. The reflection on 41:26 tells of noise used for that purpose.",
+            "bn": "৩৮৬১ নম্বরে ইবন আব্বাস (রাঃ) বলেন, আবু যার (রাঃ) মক্কার মসজিদে উঁচু গলায় কালেমার সাক্ষ্য ঘোষণা করলে তাঁকে মারধর করা হয়, শেষে আব্বাস (রাঃ) তাঁর উপর ঝুঁকে পড়ে তাঁকে আড়াল করেন। সেখানে বাকি ধাপটুকুও পেরোনো হয়েছিল। পুরো ঘটনা আছে সিরাত অংশে, আবু যার (রাঃ)-এর ইসলাম গ্রহণের লেখায়। তুলনাটা এ লেখার নিজের: একই শহরে কেউ অবাক হয়ে জড়ো হয়েছে, কেউ চেয়েছে কণ্ঠটাই থেমে যাক। এ কাজে হট্টগোলকে কীভাবে লাগানো হয়েছিল, সে কথা আছে ৪১:২৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Worse Than Which Thing?",
+          "bn": "কিসের চেয়ে মন্দ?"
+        },
+        "p": [
+          {
+            "en": "Qul a-fa-unabbi'ukum bi-sharrin min dhalikum: say, shall I inform you of something worse than that? What does that point to? Al-Qurtubi and al-Baghawi answer first: something more hateful to you than this Qur'an you are hearing. The Muyassar says more hateful than hearing the truth and seeing those who call to it. At-Tabari points to people: more hateful to you than these, whose reciting of the Qur'an you so dislike. As this article reads it, the measure here is the listeners' own distaste.",
+            "bn": "কুল আফাউনাব্বিউকুম বিশাররিম মিন যালিকুম: বলুন, আমি কি তোমাদের এর চেয়েও মন্দ কিছুর খবর দেব? এই 'এর' বলতে কী? কুরতুবী ও বাগাভীর প্রথম উত্তর: যে কুরআন তোমরা শুনছ, তার চেয়েও তোমাদের কাছে অপ্রিয় কিছু। মুয়াসসার বলেন, সত্য শোনা আর সত্যের দিকে যাঁরা ডাকেন তাঁদের দেখার চেয়েও অপ্রিয়। তাবারী ইঙ্গিত করেন মানুষের দিকে: যাঁদের কুরআন পড়া তোমাদের এত অপছন্দ, তাঁদের চেয়েও অপ্রিয়। এ লেখার নিজের পাঠে, এই উত্তরে মাপকাঠি হলো শ্রোতাদের নিজেদের বিরাগ।"
+          },
+          {
+            "en": "A second answer looks at the harm. Al-Qurtubi introduces it with it is said: worse than what reaches the reciter of the Qur'an from you, so that the line becomes a warning for their attacks. Ibn Kathir reads in this direction. The Fire is harder and greater than what you use to frighten Allah's believing friends in this world, and its punishment for what you do is greater than what you would inflict on them, if you ever managed what you claim and want.",
+            "bn": "দ্বিতীয় উত্তর তাকায় ক্ষতির দিকে। কুরতুবী এটি আনেন 'বলা হয়েছে' কথাটি দিয়ে: কুরআনের পাঠক তোমাদের হাতে যে কষ্ট পায়, তার চেয়েও মন্দ। তখন কথাটা হয়ে দাঁড়ায় তাদের হামলার বিরুদ্ধে সতর্কবাণী। ইবন কাসীরও এদিকেই যান। দুনিয়ায় আল্লাহর মুমিন বন্ধুদের তোমরা যা দিয়ে ভয় দেখাও, আগুন তার চেয়ে কঠিন, তার চেয়ে বড়। তোমরা যা দাবি করো আর চাও, তা যদি করতেও পারতে, তাদের যে ক্ষতি হতো, তোমাদের এ কাজের শাস্তি তার চেয়েও বড়।"
+          },
+          {
+            "en": "As-Sa'di gives a third. The state just described is itself the evil, a wretched state, and what is worse is the state they will come to. At-Tabari also passes on, from someone he does not name, that the line answers an insult the idolaters had sworn against the Prophet ﷺ and his Companions. He gives no chain for it, so it is only mentioned. No answer is preferred here.",
+            "bn": "তৃতীয় উত্তর সা'দীর। এইমাত্র যে অবস্থার কথা বলা হলো, মন্দ সেটাই, বড় খারাপ এক অবস্থা। আর তার চেয়েও মন্দ হলো যে অবস্থায় তারা গিয়ে পৌঁছাবে। তাবারী নাম না বলে একজনের সূত্রে এ কথাও জানান যে, মুশরিকরা কসম খেয়ে নবী ﷺ ও তাঁর সাহাবীদের যে অপমান করেছিল, এ বাক্য তার জবাব। এর কোনো সনদ তিনি দেননি, তাই এখানে শুধু উল্লেখ করা হলো। এখানে কোনো উত্তরকে এগিয়ে রাখা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Answer in One Word",
+          "bn": "জবাব এল একটি শব্দে"
+        },
+        "p": [
+          {
+            "en": "An-nar: the Fire. Al-Qurtubi hears a short exchange here. It is as if they had asked, what is it that is worse? and were told, it is the Fire. Then comes wa'adaha-llahu-lladhina kafaru: Allah has promised it to those who disbelieve. Al-Qurtubi places that on the Day of Resurrection, and the Muyassar says it is prepared for them in the Hereafter. The reflection on 7:86 gives at-Tabari's remark, citing this verse, on why wa'ada can carry a threat.",
+            "bn": "আন-নার: আগুন। কুরতুবী এখানে ছোট্ট একটা কথোপকথন শোনেন। যেন তারা জিজ্ঞেস করল, বেশি মন্দ জিনিসটা কী? আর বলা হলো, আগুন। এরপর আসে ওয়াআদাহাল্লাহুল্লাযীনা কাফারু: আল্লাহ কাফিরদের এর ওয়াদা দিয়েছেন। কুরতুবীর মতে তা কিয়ামতের দিনের কথা। মুয়াসসার বলেন, আখিরাতে তা তাদের জন্য তৈরি রাখা হয়েছে। ওয়াআদা শব্দটি কীভাবে হুমকির বেলাতেও বসে, এ আয়াত উদ্ধৃত করেই তাবারী তা বলেছেন। সে কথা আছে ৭:৮৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Wa bi'sa-l-masir: and how bad a destination. At-Tabari, al-Qurtubi and the Muyassar explain masir as the place these people will come to. Ibn Kathir spreads it over several words, a place to lodge, to rest, to return to, to shelter in, to stay, and sets 25:66 beside it. The line is a warning, and it was spoken to people who could still listen.",
+            "bn": "ওয়া বি'সাল মাসীর: আর কত মন্দ সেই গন্তব্য। তাবারী, কুরতুবী ও মুয়াসসারের ব্যাখ্যায় মাসীর হলো সেই জায়গা, যেখানে এরা গিয়ে পৌঁছাবে। ইবন কাসীর একে কয়েকটি শব্দে ছড়িয়ে দেন: ওঠার জায়গা, জিরানোর জায়গা, ফেরার জায়গা, আশ্রয়, থাকার জায়গা। পাশে রাখেন ২৫:৬৬ আয়াত। কথাটা সতর্কবাণী, আর বলা হয়েছিল এমন মানুষদের, যাদের তখনো শোনার সুযোগ ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known by His Face",
+          "bn": "যা তাঁর চেহারায় চেনা যেত"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. A general report in Sahih al-Bukhari (6102) uses nearly the same words about a very different face: \"Narrated Abu Sa`id Al-Khudri: The Prophet (ﷺ) was more shy than a virgin in her separate room. And if he saw a thing which he disliked, we would recognize that (feeling) in his face.\" It is not about 22:72, and Abu Sa'id (RA) does not link it to any verse.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি। তবে সহীহ বুখারীর (৬১০২) একটি সাধারণ বর্ণনায় প্রায় একই শব্দ এসেছে, একেবারে অন্য এক চেহারার কথায়। আবু সাঈদ খুদরী (রাঃ) বলেন: \"নবী ﷺ নিজের পর্দাঘেরা কামরায় থাকা কুমারী মেয়ের চেয়েও বেশি লাজুক ছিলেন। তিনি অপছন্দের কিছু দেখলে আমরা তাঁর চেহারায় তা চিনতে পারতাম।\" (আমাদের অনুবাদ) বর্ণনাটি ২২:৭২ নিয়ে নয়, আর আবু সাঈদ (রাঃ) একে কোনো আয়াতের সঙ্গে জুড়েও দেননি।"
+          },
+          {
+            "en": "Its Arabic says 'arafnahu fi wajhihi, we recognised it in his face, the verb and the noun of our verse. The comparison is this article's own, and the likeness ends at the words. In 22:72 what shows is loathing of Allah's own verses, and harm comes close behind it. In the report the Prophet ﷺ disliked something he saw, and those who knew him noticed. It is told beside his shyness, and it mentions no harsh word and no raised hand.",
+            "bn": "এর আরবিতে আছে আরাফনাহু ফী ওয়াজহিহি, আমরা তাঁর চেহারায় তা চিনতাম। আমাদের আয়াতের ক্রিয়া আর বিশেষ্য দুটোই এখানে আছে। তুলনাটা এ লেখার নিজের, আর মিল শব্দ পর্যন্তই। ২২:৭২ আয়াতে যা ফুটে ওঠে তা আল্লাহর আয়াতের প্রতিই ঘৃণা, আর তার ঠিক পেছনে এসে দাঁড়ায় ক্ষতি করার ঝোঁক। হাদীসে নবী ﷺ কোনো কিছু দেখে অপছন্দ করেছেন, আর যাঁরা তাঁকে চিনতেন তাঁরা তা টের পেয়েছেন। কথাটা এসেছে তাঁর লাজুকতার পাশে। তাতে কোনো কড়া কথা নেই, হাত তোলার কথাও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Licence to Read Faces",
+          "bn": "চেহারা দেখে বিচার নয়"
+        },
+        "p": [
+          {
+            "en": "The verse describes the people it describes, whom at-Tabari names as the idolaters of Quraysh, and it licenses nothing against any living person or community. What those faces held was told by Allah, who knows what hearts contain. Nobody today can find disbelief in a frown. A tight face may be tiredness, pain or deep thought. Nor does the verse describe someone who finds recitation hard to listen to because of illness, grief or sensitivity to sound.",
+            "bn": "আয়াতটি যাদের কথা বলছে, তাদের কথাই বলছে। তাবারীর ভাষায় তারা কুরাইশের মুশরিক। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। ওই চেহারাগুলোয় কী ছিল, তা জানিয়েছেন আল্লাহ, যিনি অন্তরের খবর রাখেন। আজ কেউ কারও ভ্রুকুটির মধ্যে কুফরি খুঁজে বের করতে পারে না। শক্ত মুখের পেছনে থাকতে পারে ক্লান্তি, ব্যথা বা গভীর কোনো ভাবনা। অসুস্থতা, শোক বা শব্দে কষ্ট হওয়ার কারণে তিলাওয়াত শোনা যার জন্য কঠিন, এ আয়াত তার কথাও বলছে না।"
+          },
+          {
+            "en": "For the one who recites, the verse has a word too. Facing people on the edge of violence, the Prophet ﷺ is told qul, say. What he is given here is a question and a warning, and both are speech. Nothing here permits answering hostility with harm. A few lines earlier, 22:68 taught him to answer those who dispute with Allah knows best what you do, and 22:69 left the judgement to the Day of Resurrection. The reciter's work is to make the verses heard. The reckoning is not his.",
+            "bn": "যিনি পড়েন, তাঁর জন্যও এখানে কথা আছে। হামলার কিনারায় দাঁড়ানো মানুষের সামনে নবী ﷺ-কে বলা হয় কুল, বলুন। এখানে তাঁর হাতে তুলে দেওয়া হয় একটি প্রশ্ন আর একটি সতর্কবাণী, দুটোই মুখের কথা। শত্রুতার জবাবে কারও ক্ষতি করার অনুমতি এখানে নেই। কয়েক আয়াত আগে ২২:৬৮ তাঁকে শিখিয়েছিল, কেউ তর্ক করলে বলতে হবে, তোমরা যা করো আল্লাহ তা ভালো জানেন। আর ২২:৬৯ বিচার রেখে দিয়েছিল কিয়ামতের দিনের জন্য। পাঠকের কাজ আয়াত শুনিয়ে দেওয়া। হিসাব নেওয়া তাঁর কাজ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Reminder Stings Me",
+          "bn": "নসিহত যখন আমার গায়ে লাগে"
+        },
+        "p": [
+          {
+            "en": "The face I can examine is my own. A believer loves Allah's verses, and still one may reach him at a bad moment, about a debt he is delaying, a brother he will not forgive, a thing he said last night. Something tightens. Then the irritation slides from the verse to the person who read it: his tone, his timing, his own faults. In the reflection on 2:206, where a man is told to fear Allah and pride takes hold of him, Ibn Kathir is quoted setting our verse beside that one.",
+            "bn": "যে চেহারা আমি পরখ করতে পারি, তা আমার নিজের। মুমিন আল্লাহর আয়াত ভালোবাসে, তবু কোনো আয়াত তার কাছে অসময়ে এসে পড়তে পারে। হয়তো সে একটা পাওনা শোধ করতে দেরি করছে, কোনো ভাইকে ক্ষমা করছে না, গত রাতে কিছু একটা বলে ফেলেছে। ভেতরে কী যেন শক্ত হয়ে যায়। তারপর বিরক্তিটা আয়াত থেকে সরে যায় যে পড়ল তার দিকে: তার গলার সুর, তার সময়জ্ঞান, তার নিজের দোষ। ২:২০৬ আয়াতে একজনকে বলা হয় আল্লাহকে ভয় করতে, আর অহংকার তাকে পেয়ে বসে। সেখানকার আলোচনায় আছে, ইবন কাসীর আমাদের আয়াতটিকে তার পাশে রেখেছেন।"
+          },
+          {
+            "en": "Almost is a useful word here. Between the face and the tongue there is a gap, and a person can stand in it and ask what exactly he disliked. If it was the manner of the reader, that can be forgiven, or raised gently later. If it was the verse, then that is the verse he needs to hear again. The next verse, 22:73, calls on all people to listen, and that call stays open.",
+            "bn": "'প্রায়' শব্দটা এখানে কাজে লাগে। চেহারা আর জিহ্বার মাঝখানে একটু ফাঁক আছে। সেখানে দাঁড়িয়ে মানুষ নিজেকে জিজ্ঞেস করতে পারে, ঠিক কোন জিনিসটা আমার খারাপ লাগল? যদি পাঠকের ধরনটা হয়, তা মাফ করে দেওয়া যায়, কিংবা পরে নরম করে বলা যায়। আর যদি আয়াতটাই হয়, তবে ঠিক ওই আয়াতটাই তার আবার শোনা দরকার। পরের আয়াত ২২:৭৩ সব মানুষকে ডেকে বলে, মন দিয়ে শোনো। সে ডাক এখনো খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "22:73": {
     "sections": [
       {

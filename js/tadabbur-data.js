@@ -80599,6 +80599,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you look for another sign, give the Qur'an already recited to you your full attention, and take from it both its mercy and its reminder.",
     "lessonBn": "নতুন কোনো নিদর্শন খোঁজার আগে যে কুরআন আপনাকে শোনানো হচ্ছে তাতে পুরো মন দিন, আর তার রহমত ও উপদেশ দুটোই গ্রহণ করুন।"
+  },
+  "22:72": {
+    "reflectionEn": "Allah's verses are read aloud, and they are clear. No argument comes back. Something shows on the listeners' faces first, and then their bodies lean towards the one who is reading, almost on top of him. The verse stops them at almost. It does not send the reader back with a fist. It sends him back with a question: shall I tell you of something worse than that? Allah told us what those faces showed; I cannot read a heart from a frown. The face I can question is mine. A verse reaches me at a bad moment, and my annoyance slides quietly from the words to the person who read them. Between my face and my next word there is a small space. What do I do with it?",
+    "reflectionBn": "আল্লাহর আয়াত পড়ে শোনানো হচ্ছে, কথাগুলো স্পষ্ট। জবাবে কোনো যুক্তি আসে না। আগে বদলে যায় শ্রোতাদের চেহারা, তারপর শরীর ঝুঁকে পড়ে পাঠকের দিকে, এই বুঝি ঝাঁপিয়ে পড়ল। আয়াত তাদের ওই 'প্রায়'-এর জায়গাতেই থামিয়ে ধরে। পাঠককে মুঠি পাকিয়ে ফিরে যেতে বলে না, ফিরতে বলে এক প্রশ্ন নিয়ে: এর চেয়েও মন্দ কিছুর খবর দেব কি? ওই চেহারাগুলোয় কী ছিল, তা আল্লাহ জানিয়েছেন। কারও ভ্রুকুটি দেখে আমি তার অন্তর পড়তে পারি না। যে চেহারাকে প্রশ্ন করতে পারি, সেটা আমার নিজের। অসময়ে কোনো আয়াত কানে এলে বিরক্তিটা চুপিচুপি কথা থেকে সরে গিয়ে পড়ে যে পড়ে শোনাল তার উপর। চেহারা বদলানো আর মুখ খোলার মাঝখানে একটুখানি ফাঁক থাকে। সেই ফাঁকে আমি কী করি?",
+    "pointsEn": [
+      "Which verse or reminder makes my face tighten, and what in my life does it touch?",
+      "When someone reminds me of Allah, do I answer the reminder, or do I start finding faults in the person?",
+      "When did I last come close to a harsh word and stop, and what helped me stop there?",
+      "If someone meets my words about faith with anger, can I answer with calm speech and leave their heart to Allah?",
+      "Have I ever decided what was in a person's heart just from the look on their face?"
+    ],
+    "pointsBn": [
+      "কোন আয়াত বা কোন নসিহত শুনলে আমার মুখ শক্ত হয়ে যায়? আমার জীবনের কোন জায়গায় গিয়ে তা লাগে?",
+      "কেউ আমাকে আল্লাহর কথা মনে করিয়ে দিলে আমি কি সেই কথাটা নিয়ে ভাবি, নাকি মানুষটার দোষ খুঁজতে শুরু করি?",
+      "শেষ কবে একটা কড়া কথা মুখে এসেও আটকে গিয়েছিল? কী আমাকে থামতে সাহায্য করেছিল?",
+      "দ্বীনের কথা বলতে গিয়ে কারও রাগের মুখে পড়লে আমি কি শান্ত ভাষায় জবাব দিয়ে তার অন্তরের হিসাব আল্লাহর হাতে ছেড়ে দিতে পারি?",
+      "শুধু মুখের ভাব দেখে আমি কি কখনো কারও মনের খবর ঠিক করে ফেলেছি?"
+    ],
+    "lessonEn": "When a verse stirs dislike in you, stop before it reaches your tongue or hand. Ask what it touched, and do not turn on the one who read it to you.",
+    "lessonBn": "কোনো আয়াত শুনে মনে বিরক্তি জাগলে তা জিহ্বা বা হাত পর্যন্ত যাওয়ার আগেই থামুন। কোথায় লাগল, নিজেকে জিজ্ঞেস করুন। যে পড়ে শোনাল, তার উপর চড়াও হবেন না।"
   }
 };
 
