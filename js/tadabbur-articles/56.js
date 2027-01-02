@@ -4179,6 +4179,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:36": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Producing, a Making",
+          "bn": "সৃষ্টির পরে আরেক ধাপ"
+        },
+        "p": [
+          {
+            "en": "Fa-ja'alnahunna abkara: and We made them virgins. The Arabic is two words, and the first carries three things at once: a joining fa, a verb of making with Allah as its subject, and the feminine \"them\" already met in 56:35. That verse said He produced them; here we hear what He made them. The sentence then runs on through 56:37, devoted and of equal age, to 56:38, for the companions of the right. Who \"them\" points back to is discussed in the reflection on 56:35. Here we stay with the making.",
+            "bn": "ফাজাআলনাহুন্না আবকারা: আর আমি তাদের কুমারী করেছি। আরবিতে শব্দ মাত্র দুটি, তবে প্রথম শব্দের ভেতরেই আছে তিনটি জিনিস: জোড়া লাগানো অব্যয় ফা, গড়ার ক্রিয়া যার কর্তা আল্লাহ, আর স্ত্রীবাচক \"তাদের\", যার দেখা ৫৬:৩৫ আয়াতেই মিলেছে। সে আয়াত বলেছিল, তিনি তাদের সৃষ্টি করেছেন। এ আয়াত বলছে, সৃষ্টি করে কী বানিয়েছেন। বাক্যটি এরপর ৫৬:৩৭ আয়াতে যায়, অনুরাগী ও সমবয়স্ক, তারপর ৫৬:৩৮ আয়াতে থামে, ডান দিকের লোকদের জন্য। \"তাদের\" বলতে কাদের দিকে ইশারা, সে আলোচনা আছে ৫৬:৩৫ আয়াতের লেখায়। এ লেখা থাকছে গড়ার কথাটি নিয়ে।"
+          },
+          {
+            "en": "At-Tabari glosses the verb with sayyarnahunna: We turned them into virgins, maidens, after they had been, and his sentence stops there. The reports he brings next speak of women who had grown old. Al-Alusi calls the verse an explanation of the verse before it and allows the verb two senses. It may mean turning something into something else, or it may mean creating, with abkar as the state they were created in. Ar-Razi adds that the fa sets a result after its cause: the producing came, and being abkar followed from it.",
+            "bn": "তাবারী ক্রিয়াটির অর্থ করেন সাইয়্যারনাহুন্না, অর্থাৎ আমি তাদের পরিণত করেছি কুমারী ও অবিবাহিতা কন্যায়। এরপর 'এর আগে তারা ছিল', এটুকু বলেই তাঁর বাক্যটি থেমে যায়। এরপর তিনি যেসব বর্ণনা আনেন, সেগুলো বৃদ্ধ বয়সে পৌঁছানো নারীদের নিয়ে। আলূসী বলেন, এ আয়াত আগের আয়াতেরই ব্যাখ্যা। ক্রিয়াটির দুটি অর্থ তিনি সম্ভব মনে করেন। হতে পারে এক অবস্থা থেকে আরেক অবস্থায় আনা। আবার হতে পারে সৃষ্টি করা, তখন আবকার হবে সেই অবস্থা যাতে তাদের সৃষ্টি। রাযী যোগ করেন, ফা এখানে কারণের পরে তার ফল সাজায়: আগে সৃষ্টি, তা থেকেই আবকার হওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Plural of Bikr",
+          "bn": "বিকর শব্দের বহুবচন"
+        },
+        "p": [
+          {
+            "en": "Abkar, says Ma'arif al-Qur'an, is the plural of bikr, a virgin. Ad-Dahhak, in at-Tabari, explains it with another common word, 'adhara, maidens, and Ibn al-Jawzi does the same. The plural stands in no other verse of the Qur'an except 66:5. The same three root letters also give bukra, the early part of the day, in verses such as 33:42. This article notices the nearness of the two words and claims no more from it.",
+            "bn": "মাআরিফুল কুরআন বলে, আবকার হলো বিকর শব্দের বহুবচন, অর্থ কুমারী। তাবারীর কিতাবে দাহহাক শব্দটি বোঝান আরেকটি চেনা শব্দ দিয়ে: আযারা, অর্থাৎ অবিবাহিতা কন্যারা। ইবনুল জাওযীও তা-ই করেন। কুরআনে এই বহুবচন আর আছে শুধু ৬৬:৫ আয়াতে। একই তিনটি মূল অক্ষর থেকে আসে বুকরা, দিনের প্রথম ভাগ, যেমন ৩৩:৪২ আয়াতে। দুটি শব্দের এই কাছাকাছি থাকাটা এ লেখার নিজের চোখে পড়া, এর বেশি কিছু এখান থেকে দাবি করা হচ্ছে না।"
+          },
+          {
+            "en": "Al-Mawardi reports two explanations of the verse, which later sections take up. Then he offers a possibility of his own: abkar may mean the first among wives, those towards whom affection is strongest. He puts it forward only as something the word can bear, and supports it with a line of verse about love. This article adds a caution of its own. That is a remark about a word; it says nothing against a second wife, or against a woman who marries again.",
+            "bn": "মাওয়ার্দী আয়াতটির দুটি ব্যাখ্যা বর্ণনা করেন, পরের অংশগুলোতে সে কথা আসছে। এরপর নিজের পক্ষ থেকে তিনি আরেকটি সম্ভাবনার কথা বলেন: আবকার মানে হতে পারে স্ত্রীদের মধ্যে প্রথমজন, যাঁর প্রতি মনের টান সবচেয়ে বেশি। তিনি একে শুধু শব্দটির সম্ভাব্য অর্থ হিসেবেই রাখেন, আর এর পক্ষে ভালোবাসা নিয়ে এক কবিতার চরণ আনেন। এখানে এ লেখার নিজের একটি সতর্কতা আছে। কথাটি একটি শব্দের অর্থ নিয়ে। দ্বিতীয় স্ত্রী বা আবার বিয়ে করা কোনো নারীর বিরুদ্ধে এতে কিছু বলা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Old Women in the Reports",
+          "bn": "বর্ণনায় বৃদ্ধাদের কথা"
+        },
+        "p": [
+          {
+            "en": "Most of what at-Tabari gathers here is about old women. Through Qatada comes Safwan ibn Muhriz, who used to say: \"Among them are the old women who trembled; Allah turned them into what you hear\" (our translation). \"What you hear\" is the recitation itself. He takes the listener from old age straight to the words of the verse. Qatada says in his own name that among them are the trembling old, whom Allah produced in this creation.",
+            "bn": "তাবারী এখানে যা জড়ো করেন তার বেশির ভাগই বৃদ্ধাদের নিয়ে। কাতাদার সূত্রে আসে সাফওয়ান ইবন মুহরিযের কথা। তিনি বলতেন: \"তাদের মধ্যে আছে সেই বৃদ্ধারা, যারা বয়সে কাঁপত। আল্লাহ তাদের তা-ই করে দিয়েছেন যা তোমরা শুনছ\" (আমাদের অনুবাদ)। \"যা তোমরা শুনছ\" মানে তিলাওয়াতটাই। বার্ধক্যের কথা থেকে তিনি শ্রোতাকে সোজা নিয়ে যান আয়াতের শব্দে। কাতাদা নিজের নামেও বলেন, তাদের মধ্যে আছে সেই কাঁপতে থাকা বৃদ্ধারা, যাদের আল্লাহ এই সৃষ্টিতে গড়েছেন।"
+          },
+          {
+            "en": "From Ibn 'Abbas (RA), through Sa'id ibn Jubayr, at-Tabari has a plainer line: they are of the children of Adam, your women in this world, whom Allah produces as virgins, maidens, loving. Here the women of the verse are not strangers. They are the people his listeners lived with. One small word also deserves notice, and this is the article's own remark: Safwan and Qatada say \"among them\", minhunna. That says the old are included. It does not by itself say that nobody else is.",
+            "bn": "ইবন আব্বাস (রাঃ) থেকে সাঈদ ইবন জুবাইরের সূত্রে তাবারীর কাছে আছে আরও সোজা একটি কথা। এরা আদম সন্তানদেরই মানুষ, দুনিয়ার তোমাদের নারীরা। আল্লাহ তাদের গড়বেন কুমারী, কন্যা আর অনুরাগী করে। এখানে আয়াতের নারীরা অচেনা কেউ নন। শ্রোতারা যাঁদের সঙ্গে জীবন কাটিয়েছেন, তাঁরাই। ছোট একটি শব্দও খেয়াল করার মতো, আর এ কথা এ লেখার নিজের: সাফওয়ান ও কাতাদা বলেন মিনহুন্না, \"তাদের মধ্যে\"। এতে বোঝা যায় বৃদ্ধারা এর ভেতরে আছেন। আর কেউ নেই, শুধু এটুকু থেকে তা বলা যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ar-Razi's Question About the Word",
+          "bn": "শব্দটি নিয়ে রাযীর প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi asks what the word adds. The producing in 56:35, he says, could be a first beginning, if the hur are meant, or a bringing back to life, if the daughters of Adam are meant. He finds that abkar points to the second. Had it been a first beginning, their being virgins would have been known without any statement. Since, in his view, the daughters of Adam are meant, it was said, and the sense is: We make them virgins even though they died as women who had been married. On his argument, the word is there for women who had already lived a life in this world.",
+            "bn": "রাযী প্রশ্ন তোলেন, শব্দটি নতুন কী যোগ করে? ৫৬:৩৫ আয়াতের সৃষ্টি মানে প্রথমবার সৃষ্টি হতে পারে, যদি হূরদের কথা হয়। আবার মৃত্যুর পর জীবন ফিরিয়ে দেওয়াও হতে পারে, যদি আদমের মেয়েদের কথা হয়। তাঁর মতে আবকার শব্দটি দ্বিতীয়টির দিকেই ইশারা করে। প্রথমবার সৃষ্টি হলে তারা যে কুমারী, তা না বললেও জানা থাকত। তাঁর মতে আদমের মেয়েরা উদ্দেশ্য বলেই কথাটা বলা হয়েছে। অর্থ দাঁড়ায়: আমি তাদের কুমারী করব, যদিও মৃত্যুর সময় তারা ছিল বিবাহিত জীবন পার করা নারী। তাঁর যুক্তিতে শব্দটি এসেছে সেই নারীদের জন্যই, যাঁরা দুনিয়ায় একটা জীবন কাটিয়ে এসেছেন।"
+          },
+          {
+            "en": "Others say the same more briefly. Al-Mawardi reports from Ya'qub ibn Mujahid: maidens, after they had been otherwise. Ibn Kathir writes that after having been married women they came back as virgins, loving. Ar-Razi does not hide that his argument can be answered. If the hur are meant, the word still has a use, and one of the two replies he gives is that it describes a state unlike the one known in this world. He leaves that answer standing, though his own reasoning leans to the daughters of Adam.",
+            "bn": "অন্যরা একই কথা বলেন আরও অল্প কথায়। মাওয়ার্দী ইয়াকুব ইবন মুজাহিদ থেকে বর্ণনা করেন: কুমারী, এর আগে তারা তা ছিল না। ইবন কাসীর লেখেন, বিবাহিত জীবনের পর তারা আবার কুমারী ও অনুরাগী হয়ে ফিরেছে। রাযী লুকান না যে তাঁর যুক্তিরও জবাব আছে। হূরদের কথা হলেও শব্দটির কাজ থাকে। তাঁর দেওয়া দুটি জবাবের একটি হলো, শব্দটি তখন এমন এক অবস্থার কথা বলে যা দুনিয়ার চেনা অবস্থার মতো নয়। সে জবাব তিনি রেখেই দেন, যদিও তাঁর নিজের যুক্তি ঝোঁকে আদমের মেয়েদের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Readings, Other Holders",
+          "bn": "অন্য মত, অন্য প্রবক্তা"
+        },
+        "p": [
+          {
+            "en": "Another reading has its own holders. Al-Baghawi reports from Muqatil and others that these are al-hur al-'in, whom Allah produced without birth and made abkar, maidens. Ibn al-Jawzi credits the same view to az-Zajjaj. Abu Hayyan finds it the more apparent meaning, since he takes producing to be an origination with no creation before it, yet he allows that a bringing back may be meant, and then it concerns the daughters of Adam. So ar-Razi and Abu Hayyan weigh the same verb and lean in different directions.",
+            "bn": "আরেকটি মতেরও নিজের প্রবক্তা আছেন। বাগাভী মুকাতিল ও অন্যদের থেকে বর্ণনা করেন, এরা আল-হূরুল ঈন। আল্লাহ তাদের সৃষ্টি করেছেন জন্ম ছাড়াই, তারপর করেছেন আবকার, অর্থাৎ কুমারী। ইবনুল জাওযী এ মতটি যাজ্জাজের বলে জানান। আবু হাইয়ানের কাছে এ অর্থটাই বেশি স্পষ্ট, কারণ তাঁর মতে এখানে সৃষ্টি মানে এমন সূচনা, যার আগে কোনো সৃষ্টি ছিল না। তবে তিনি এটাও সম্ভব মনে করেন যে ফিরিয়ে আনার কথা বলা হচ্ছে, তখন তা আদমের মেয়েদের নিয়ে। তাই একই ক্রিয়া বিচার করে রাযী আর আবু হাইয়ান ঝোঁকেন দুই দিকে।"
+          },
+          {
+            "en": "Some refuse to divide. Ibn al-Jawzi says the correct view is that the producing covers them all: the hur by a first creation, and the believing women by being brought back with their qualities changed. Ibn 'Ashur says of this very clause that it takes in both kinds, and he notes that the Qur'an itself uses the word producing for the return, in 29:20. As-Sa'di's note here speaks of age, not of the two kinds, and needs only four Arabic words, two of them the verse's own: We made them virgins, the young of them and the old of them. This article reports these views and settles nothing between them.",
+            "bn": "কেউ কেউ ভাগ করতেই রাজি নন। ইবনুল জাওযীর মতে সঠিক কথা হলো, সৃষ্টির কথাটি সবাইকে ধরে: হূরদের প্রথমবার সৃষ্টি করে, আর ঈমানদার নারীদের ফিরিয়ে এনে, তাঁদের গুণ বদলে দিয়ে। ইবন আশূর ঠিক এই অংশটি নিয়েই বলেন, এটি দুই দলকেই শামিল করে। তিনি দেখান, কুরআন নিজেই ২৯:২০ আয়াতে ফিরিয়ে আনাকে সৃষ্টি বলেছে। সা'দীর কথাটি এখানে বয়স নিয়ে, দুই দল নিয়ে নয়। তাঁর লাগে মাত্র চারটি আরবি শব্দ, যার দুটি আয়াতেরই: আমি তাদের কুমারী করেছি, তাদের ছোটদেরও, বড়দেরও। এ লেখা মতগুলো শুধু জানাচ্ছে, কোনোটির পক্ষে রায় দিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing There Wears Away",
+          "bn": "সেখানে কিছু ক্ষয়ে যায় না"
+        },
+        "p": [
+          {
+            "en": "A second explanation concerns time. Al-Mawardi and Ibn al-Jawzi both report from Ibn 'Abbas (RA) that the word describes a state that lasts. Ma'arif al-Qur'an explains the verse in the same way, and Ibn 'Atiyya records it as something that has been said. The commentators state this in a line and move on, and so does this article. What matters for a reader is the promise in it: what Allah gives in the Garden stays.",
+            "bn": "আরেকটি ব্যাখ্যা সময় নিয়ে। মাওয়ার্দী ও ইবনুল জাওযী দুজনেই ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, শব্দটি এমন এক অবস্থার কথা বলে যা থেকে যায়। মাআরিফুল কুরআনও আয়াতটি এভাবেই বোঝায়। ইবন আতিয়্যা একে উল্লেখ করেন \"বলা হয়েছে\" বলে। তাফসীরকারেরা কথাটা এক লাইনে বলে এগিয়ে যান, এ লেখাও তা-ই করছে। পাঠকের জন্য জরুরি হলো এর ভেতরের প্রতিশ্রুতিটি: জান্নাতে আল্লাহ যা দেন, তা থেকে যায়।"
+          },
+          {
+            "en": "Al-Biqa'i gives the reason, and it reaches beyond this verse. The state is lasting, he says, because there is no change in the Garden and no lessening. He also hears the \"We\" of the verb as Allah's greatness, which encompasses everything. Set beside the verses just before, this fits well, and the comparison is the article's own: the fruit of 56:33 is never cut off, and here too what Allah gives does not run down. None of this speaks against a woman's life here. Marriage, motherhood and the passing years take nothing from her honour.",
+            "bn": "বিকাঈ কারণটা বলেন, আর সে কারণ এ আয়াতের বাইরেও যায়। তাঁর কথায়, অবস্থাটি স্থায়ী, কারণ জান্নাতে কোনো বদল নেই, কমতিও নেই। ক্রিয়ার ভেতরের \"আমি\" শব্দে তিনি শোনেন আল্লাহর সেই মহিমা, যা সবকিছুকে ঘিরে আছে। একটু আগের আয়াতগুলোর পাশে রাখলে কথাটা ভালো মেলে, আর এ তুলনা এ লেখার নিজের: ৫৬:৩৩ আয়াতের ফল কখনো শেষ হয় না, এখানেও আল্লাহর দান কমে আসে না। এর কোনোটিই দুনিয়ায় নারীর জীবনের বিরুদ্ধে কথা নয়। বিয়ে, মাতৃত্ব আর বয়স তাঁর সম্মান থেকে কিছুই কমায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named for Their Subject Only",
+          "bn": "যেসব বর্ণনায় ভর দেওয়া হয়নি"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches to this verse a hadith that could be confirmed as sound. At-Tabari brings a report from Anas (RA) about old women by four chains, and all four pass through Musa ibn 'Ubayda from Yazid ar-Raqashi. At-Tirmidhi, who records it in his Jami' (3296), calls it gharib and says that both men are weakened in hadith, as the reflection on 56:35 also sets out. At-Tabari also has a report on these verses from Umm Salama (RA), which was not confirmed in a hadith collection for this article. Both are named here for their subject only.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে এমন হাদীস জোড়ে না, যা সহীহ বলে নিশ্চিত করা গেছে। তাবারী বৃদ্ধাদের নিয়ে আনাস (রাঃ)-এর একটি বর্ণনা আনেন চারটি সনদে। চারটিই গেছে মূসা ইবন উবায়দা হয়ে ইয়াযীদ আর-রাকাশীর কাছে। তিরমিযী তাঁর জামে গ্রন্থে (৩২৯৬) এটি এনে বলেন গরীব, আর জানান, হাদীসে এ দুই বর্ণনাকারীকেই দুর্বল ধরা হয়। ৫৬:৩৫ আয়াতের লেখাতেও সে কথা আছে। এ আয়াতগুলো নিয়ে উম্মু সালামা (রাঃ)-এর একটি বর্ণনাও তাবারীর কাছে আছে। এ লেখার জন্য কোনো হাদীসগ্রন্থে তা নিশ্চিত করা যায়নি। দুটির নামই এখানে এসেছে শুধু বিষয় জানাতে।"
+          },
+          {
+            "en": "Another report shows why care is needed. Al-Qurtubi has al-Musayyab ibn Sharik relate something on this verse from the Prophet ﷺ, with no chain between them. Al-Baghawi gives the main part of it as al-Musayyab's own words. The same saying thus stands in one book as prophetic and in another as a scholar's comment, so its content is not repeated here. The report of the old woman who wept is set out, with its limits, in the reflection on 56:35.",
+            "bn": "কেন সাবধান থাকা দরকার, আরেকটি বর্ণনা তা দেখায়। কুরতুবীর কাছে মুসাইয়্যাব ইবন শারীক এ আয়াত নিয়ে নবী ﷺ থেকে একটি কথা বর্ণনা করেন, মাঝে কোনো সনদ নেই। আর বাগাভী কথাটির মূল অংশ আনেন মুসাইয়্যাবের নিজের কথা হিসেবে। তাহলে একই কথা এক কিতাবে নবীজির বাণী, আরেক কিতাবে এক আলিমের মন্তব্য। তাই কথাটা কী, এখানে তা বলা হলো না। যে বৃদ্ধা কেঁদেছিলেন, তাঁর বর্ণনাটি সীমাবদ্ধতাসহ আছে ৫৬:৩৫ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What She Brings With Her",
+          "bn": "যা তিনি সঙ্গে নিয়ে যান"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi passes on one more line. Al-Musayyab mentioned, from someone he does not name, that the women of this world were favoured over al-hur al-'in because of their prayers in this world. A saying from an unnamed speaker settles nothing about rank, and this article ranks nobody by it. It is kept here for the one thing it praises, which is worship. Prayer is something a woman does herself, on ordinary days, often with nobody watching, and that last remark is the article's own.",
+            "bn": "বাগাভী আরও একটি কথা জানান। মুসাইয়্যাব এমন একজনের বরাতে বলেছেন, যাঁর নাম তিনি নেননি: দুনিয়ার নারীরা আল-হূরুল ঈনের চেয়ে বেশি মর্যাদা পেয়েছেন, দুনিয়ায় পড়া তাঁদের নামাযের কারণে। নাম না জানা কারও কথায় মর্যাদার ক্রম ঠিক হয় না, এ লেখাও এ দিয়ে কাউকে উপরে বা নিচে রাখছে না। কথাটি এখানে রাখা হলো শুধু যে জিনিসের প্রশংসা এতে আছে তার জন্য, আর তা হলো ইবাদত। নামায এমন কাজ, যা একজন নারী নিজে করেন, সাধারণ সব দিনে, অনেক সময় কেউ না দেখলেও। শেষ এ কথাটি এ লেখার নিজের।"
+          },
+          {
+            "en": "On the worth of deeds the Qur'an itself is plain. In 4:124, whoever does righteous deeds, male or female, and is a believer, will enter Paradise, and none of them will be wronged by the smallest amount. A woman who reads 56:36 is therefore not reading about a reward handed only to others. On the reading of Ibn 'Abbas (RA) and of ar-Razi, she may be reading about herself. What she brings to that day is her faith and her deeds. The renewing is not her task; in this verse it is Allah who makes.",
+            "bn": "আমলের মূল্য নিয়ে কুরআনের নিজের কথাই স্পষ্ট। ৪:১২৪ আয়াতের কথা: পুরুষ হোক বা নারী, ঈমানদার হয়ে যে নেক আমল করে, সে জান্নাতে যাবে, আর কারও উপর সামান্যতম জুলুমও হবে না। তাই যে নারী ৫৬:৩৬ পড়ছেন, তিনি কেবল অন্যের হাতে তুলে দেওয়া পুরস্কারের কথা পড়ছেন না। ইবন আব্বাস (রাঃ) ও রাযীর ব্যাখ্যা ধরলে, তিনি হয়তো নিজের কথাই পড়ছেন। সেদিনের জন্য তিনি নিয়ে যাবেন তাঁর ঈমান আর আমল। নতুন করে গড়ার ভার তাঁর নয়, এ আয়াতে গড়ছেন আল্লাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Measure for the Living",
+          "bn": "জীবিত কাউকে মাপার কথা নয়"
+        },
+        "p": [
+          {
+            "en": "The limits should be said plainly. This verse describes what Allah makes in the Garden. It lays down no rule for this world, and it licenses nothing against any living person or community: no questioning of a woman's past, no shaming, no ranking of the unmarried over the widowed, the divorced or the old. It does not make virginity the measure of her worth. Nor is a wrong that someone did to her held against her; in 6:164 no soul bears the burden of another. The other verse with abkar, 66:5, praises previously married women and virgins together, and the reflection on it notes that it does not rank them.",
+            "bn": "সীমাটা সোজাসুজি বলা দরকার। আল্লাহ জান্নাতে কী গড়েন, এ আয়াত তার বর্ণনা। দুনিয়ার জন্য এখানে কোনো বিধান নেই। জীবিত কোনো মানুষ বা সমাজের বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না: কোনো নারীর অতীত নিয়ে প্রশ্ন নয়, লজ্জা দেওয়া নয়, বিধবা, তালাকপ্রাপ্তা বা বয়স্ক নারীর উপরে অবিবাহিতাকে তুলে ধরাও নয়। কুমারী হওয়া না হওয়া দিয়ে নারীর মূল্য মাপার কথা এ আয়াত বলে না। কেউ তাঁর উপর অন্যায় করে থাকলে সে দায়ও তাঁর নয়; ৬:১৬৪ আয়াতে আছে, কেউ অন্যের বোঝা বইবে না। আবকার শব্দটি আর যে আয়াতে আছে, সেই ৬৬:৫ আগে বিয়ে হওয়া নারী ও কুমারীর প্রশংসা করে একসঙ্গে। সে আয়াতের লেখায় বলা আছে, আয়াতটি দুজনের মধ্যে কাউকে উপরে রাখে না।"
+          },
+          {
+            "en": "What, then, can a reader carry away? For someone who carries the weight of the years, of a loss or of a hard marriage, the verse speaks of a Maker for whom nothing is beyond renewing. For someone who speaks or teaches about Paradise, it sets a tone: two words, modest and honouring, and then on to the next gift. And for every household it leaves work for today: to treat the women in it with honour, whatever their age and whatever their history.",
+            "bn": "তাহলে পাঠক কী নিয়ে যাবেন? যিনি বয়সের ভার, কোনো হারানোর কষ্ট বা কঠিন এক সংসারের ভার বয়ে চলেছেন, তাঁকে এ আয়াত শোনায় এমন এক স্রষ্টার কথা, যাঁর কাছে কোনো কিছুই নতুন করে গড়ার অসাধ্য নয়। যিনি জান্নাত নিয়ে কথা বলেন বা শেখান, তাঁকে এ আয়াত সুরটা ধরিয়ে দেয়: দুটি শব্দ, শালীন আর সম্মান মেশানো, তারপর পরের নিয়ামতের কথা। আর প্রতিটি ঘরের জন্য রেখে যায় আজকের কাজ। ঘরের নারীদের বয়স যা-ই হোক, অতীত যা-ই হোক, তাঁদের সঙ্গে সম্মানের আচরণ করা।"
+          }
+        ]
+      }
+    ]
+  },
   "56:37": {
     "sections": [
       {

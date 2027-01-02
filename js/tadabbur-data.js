@@ -82437,6 +82437,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah's work will be done with you or without you; answer while the call is still yours. Staying back takes nothing from Him, and the loss is your own.",
     "lessonBn": "আল্লাহর কাজ আপনাকে নিয়েও হবে, আপনাকে ছাড়াও হবে। ডাকটা আপনার থাকতে থাকতেই সাড়া দিন। পিছিয়ে থাকলে তাঁর কিছুই কমে না, ক্ষতিটা আপনার নিজের।"
+  },
+  "56:36": {
+    "reflectionEn": "Two words: We made them virgins. They sit in the middle of a promise to the people of the right, after the shade, the water, the fruit and the raised beds. Some readers hear in them women created for the Garden. Others hear the believing women of this world, among them the old and the once married, begun afresh. The verse speaks of Allah's making, and it speaks briefly and with honour. It was never given us to measure anyone living. A widow, a woman who never married, a woman worn by years of care: none of them stands lower before Allah because of her history. Do I speak of women with the restraint this verse keeps? And do I trust Him to renew what life has worn?",
+    "reflectionBn": "মাত্র দুটি শব্দ: আমি তাদের কুমারী করেছি। ডান দিকের লোকদের জন্য যে প্রতিশ্রুতি, তার মাঝখানে কথাটা এসেছে। এর আগে ছায়া, পানি, ফল আর উঁচু বিছানার কথা। কেউ এখানে বোঝেন জান্নাতের জন্যই সৃষ্ট নারীদের। কেউ বোঝেন এ দুনিয়ার ঈমানদার নারীদের, যাঁদের মধ্যে বৃদ্ধা আছেন, আগে বিয়ে হয়েছে এমন নারীও আছেন, যাঁদের আবার নতুন করে গড়া হবে। আয়াত বলছে আল্লাহর গড়ার কথা, বলছে অল্প কথায় আর সম্মান রেখে। জীবিত কাউকে মাপার জন্য এ কথা আমাদের হাতে দেওয়া হয়নি। বিধবা, কখনো বিয়ে হয়নি এমন নারী, সংসারের ভার টেনে ক্লান্ত নারী, অতীতের কারণে আল্লাহর কাছে তাঁদের কেউ ছোট নন। এ আয়াত যতটা সংযত, নারীদের নিয়ে কথা বলার সময় আমি কি ততটা সংযত থাকি? আর জীবন যা ক্ষয় করে দিয়েছে, আল্লাহ তা নতুন করে দিতে পারেন, এ কথা কি আমি মন থেকে মানি?",
+    "pointsEn": [
+      "When I talk about the women of Paradise, would my words sit well in front of my mother, my sister or my daughter?",
+      "Have I ever thought less of a woman because she was widowed, divorced, older or unmarried, and what would it take to put that right?",
+      "What in my own life feels worn down, and have I asked Allah to renew it?",
+      "Which act of worship am I building now that I would want to be known by in the Garden?",
+      "Do I let a promise about the next life make me kinder in this one, or only more curious?"
+    ],
+    "pointsBn": [
+      "জান্নাতের নারীদের নিয়ে আমি যেভাবে কথা বলি, আমার মা, বোন বা মেয়ের সামনে কি সেভাবে বলতে পারতাম?",
+      "বিধবা, তালাকপ্রাপ্তা, বয়স্ক বা অবিবাহিত বলে কোনো নারীকে কি আমি কখনো ছোট করে দেখেছি? সে ভুল শোধরাতে আমাকে কী করতে হবে?",
+      "আমার জীবনের কোন দিকটা ক্ষয়ে গেছে বলে মনে হয়? সেটা নতুন করে দেওয়ার জন্য আমি কি আল্লাহর কাছে চেয়েছি?",
+      "এখন আমি কোন ইবাদত গড়ে তুলছি, জান্নাতে যা দিয়ে আমার পরিচয় হোক বলে আমি চাই?",
+      "আখিরাতের প্রতিশ্রুতি কি এ জীবনে আমাকে আরও নরম করে, নাকি শুধু কৌতূহল বাড়ায়?"
+    ],
+    "lessonEn": "What life wears away, Allah can make new; speak of His promise with modesty, and never let any woman feel lesser for her age or her history.",
+    "lessonBn": "জীবন যা ক্ষয় করে, আল্লাহ তা নতুন করে গড়তে পারেন। তাঁর প্রতিশ্রুতির কথা বলুন শালীনভাবে, আর বয়স বা অতীতের কারণে কোনো নারীকে কখনো ছোট মনে করাবেন না।"
   }
 };
 
