@@ -5911,6 +5911,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:63": {
+    "sections": [
+      {
+        "h": {
+          "en": "Now 'Isa Himself Speaks",
+          "bn": "এবার ঈসা (আঃ)-এর নিজের কথা"
+        },
+        "p": [
+          {
+            "en": "The passage about the son of Maryam opened with other people talking. In 43:57 he was held up as an example and a crowd raised an outcry; in 43:58 they turned it into an argument. Allah answered them in 43:59, and in 43:62 warned the listeners against Satan. Now, for the first time in this surah, 'Isa (AS) is heard in his own voice. This is also the only verse of az-Zukhruf that uses the name 'Isa; 43:57 calls him the son of Maryam.",
+            "bn": "মারইয়াম-পুত্রের প্রসঙ্গ শুরু হয়েছিল অন্যদের কথা দিয়ে। ৪৩:৫৭ আয়াতে তাঁর দৃষ্টান্ত তুলে ধরা হলো, আর লোকেরা শোরগোল জুড়ে দিল। ৪৩:৫৮ আয়াতে তারা সেটাকে বানিয়ে ফেলল তর্ক। ৪৩:৫৯ আয়াতে আল্লাহ তাদের জবাব দিলেন, আর ৪৩:৬২ আয়াতে শ্রোতাদের সাবধান করলেন শয়তান সম্পর্কে। এবার এই সূরায় প্রথমবার ঈসা (আঃ)-এর নিজের কণ্ঠ শোনা যায়। সূরা যুখরুফে ঈসা নামটিও এসেছে কেবল এ আয়াতেই। ৪৩:৫৭ আয়াতে তাঁকে বলা হয়েছে মারইয়ামের পুত্র।"
+          },
+          {
+            "en": "The sentence is seventeen Arabic words long and simply built. He arrives with clear proofs. He names what he has come with and what he has come for: wisdom, and making things clear. He gives two commands: fear Allah, and obey me. The reason follows in 43:64: Allah is my Lord and your Lord, so worship Him. At-Tabari, as-Sa'di and al-Muyassar name his listeners as the Children of Israel. None of the commentaries read here gives this verse an occasion of revelation or attaches a hadith to it.",
+            "bn": "আরবিতে বাক্যটি সতেরো শব্দের, গড়ন সরল। তিনি আসেন স্পষ্ট প্রমাণ নিয়ে। কী নিয়ে এসেছেন আর কেন এসেছেন, নিজেই বলেন: হিকমত নিয়ে, আর কথা স্পষ্ট করতে। তারপর দুটি আদেশ: আল্লাহকে ভয় করো, আর আমার আনুগত্য করো। কারণটা আসে ৪৩:৬৪ আয়াতে: আল্লাহই আমার রব ও তোমাদের রব, তাই তাঁরই ইবাদত করো। তাবারী, সা'দী ও মুয়াসসার বলেন, তাঁর শ্রোতা বনী ইসরাঈল। এখানে দেখা কোনো তাফসীরে আয়াতটির নাযিলের উপলক্ষ নেই, এর সঙ্গে কোনো হাদীসও যুক্ত করা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proofs Seen, or a Book",
+          "bn": "চোখে দেখা নিদর্শন, নাকি কিতাব"
+        },
+        "p": [
+          {
+            "en": "Wa lamma ja'a 'Isa bi-l-bayyinat: and when 'Isa came with the clear proofs. At-Tabari glosses al-bayyinat as evidences that are plain, and al-Muyassar says the same. Al-Qurtubi relays from Ibn 'Abbas (RA) what they were: raising the dead, curing illnesses, the making of the birds, the table and other signs, and telling of much that was unseen. As-Sa'di names raising the dead and healing the blind and the leper, and says what such signs do: they point to the truth of his prophethood and the soundness of what he brought.",
+            "bn": "ওয়া লাম্মা জাআ ঈসা বিল-বাইয়িনাত: আর ঈসা যখন স্পষ্ট প্রমাণ নিয়ে এলেন। তাবারীর ব্যাখ্যায় বাইয়িনাত মানে সুস্পষ্ট দলিল, মুয়াসসারও তা-ই বলে। সেগুলো কী ছিল, কুরতুবী তা ইবন আব্বাস (রাঃ) থেকে আনেন: মৃতকে জীবিত করা, রোগ সারানো, পাখি বানানো, খাবারের দস্তরখান ও অন্যান্য নিদর্শন, আর গায়েবের অনেক খবর দেওয়া। সা'দী বলেন মৃতকে জীবিত করা আর অন্ধ ও কুষ্ঠরোগীকে সুস্থ করার কথা। এসব নিদর্শনের কাজও তিনি বলে দেন: তাঁর নবুওয়াত যে সত্য আর তিনি যা এনেছেন তা যে সঠিক, এগুলো তারই প্রমাণ।"
+          },
+          {
+            "en": "Qatada reads the word differently: the clear proofs here are the Injil. At-Tabari gives this after the words it is said, and al-Qurtubi sets it beside the first list without choosing. So the proof is what people saw him do, or the Book he brought them. The signs themselves, done by Allah's permission, have their own reflection at 3:49, and 5:110 recalls them. One link can be heard in the Arabic, though the commentaries read here do not mention it: al-bayyinat, the clear proofs, and li-ubayyina, to make clear, share one root. He came with what is clear, in order to make things clear.",
+            "bn": "কাতাদা শব্দটি অন্যভাবে পড়েন: এখানে স্পষ্ট প্রমাণ মানে ইঞ্জিল। তাবারী মতটি আনেন 'বলা হয়েছে' বলে। কুরতুবী একে প্রথম তালিকার পাশে রাখেন, কোনোটি বেছে নেন না। তাহলে প্রমাণ হয় মানুষের চোখে দেখা তাঁর কাজ, নয়তো তাঁর আনা কিতাব। আল্লাহর অনুমতিতে ঘটা সেই নিদর্শনগুলোর আলোচনা আছে ৩:৪৯ আয়াতে, ৫:১১০ আয়াতেও সেগুলোর কথা ফিরে আসে। আরবিতে একটা মিল কানে বাজে, যদিও এখানে দেখা তাফসীরগুলোতে তা বলা নেই: বাইয়িনাত (স্পষ্ট প্রমাণ) আর লি-উবাইয়িনা (যাতে স্পষ্ট করি) একই মূল থেকে আসা। যা স্পষ্ট, তা নিয়েই তিনি এলেন সবকিছু স্পষ্ট করতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Wisdom He Came With",
+          "bn": "যে হিকমত তিনি আনলেন"
+        },
+        "p": [
+          {
+            "en": "Qala qad ji'tukum bi-l-hikma: he said, I have come to you with wisdom. As-Suddi takes wisdom here as prophethood, and Ibn Kathir, al-Baghawi and al-Muyassar give the same gloss. Al-Qurtubi relays from Ibn 'Abbas (RA) a description of what it does: it is knowledge of what leads to the beautiful and holds a person back from the ugly. A third view, which al-Qurtubi says al-Qushayri and al-Mawardi mentioned, is that it means the Injil.",
+            "bn": "কালা কাদ জি'তুকুম বিল-হিকমাহ: তিনি বললেন, আমি তোমাদের কাছে হিকমত নিয়ে এসেছি। সুদ্দীর মতে এখানে হিকমত মানে নবুওয়াত। ইবন কাসীর, বাগাভী ও মুয়াসসার একই অর্থ দেন। কুরতুবী ইবন আব্বাস (রাঃ) থেকে যে কথা আনেন, তাতে হিকমতের কাজটা ধরা পড়ে: এ সেই জ্ঞান, যা সুন্দরের দিকে নিয়ে যায় আর কুৎসিত থেকে ফিরিয়ে রাখে। তৃতীয় একটি মত হলো, হিকমত মানে ইঞ্জিল। কুরতুবী জানান, কুশাইরী ও মাওয়ারদী এ মতের উল্লেখ করেছেন।"
+          },
+          {
+            "en": "As-Sa'di joins two meanings: prophethood, and the knowledge of what is fitting, in the way that is fitting. At-Tabari quotes as-Suddi, then sends the reader back: he has already explained hikma earlier in his book, with its evidences and the disagreement over it, and need not repeat it. The wider meanings are gathered at 2:269. And 3:48 shows where this wisdom came from: the angels told Maryam that Allah would teach her son the Book and wisdom, the Torah and the Injil. What was promised to a mother there is delivered to a people here.",
+            "bn": "সা'দী দুটি অর্থ একসঙ্গে রাখেন: নবুওয়াত, আর যা সমীচীন তা সমীচীনভাবে করার জ্ঞান। তাবারী সুদ্দীর কথা এনে পাঠককে পেছনে ফিরিয়ে দেন। হিকমতের অর্থ, তার দলিল আর তা নিয়ে মতভেদ তিনি কিতাবের আগের অংশেই বলেছেন, তাই আর বলার দরকার নেই। শব্দটির বিস্তৃত অর্থগুলো আছে ২:২৬৯ আয়াতের আলোচনায়। আর এ হিকমত কোথা থেকে এলো, তা দেখায় ৩:৪৮: ফেরেশতারা মারইয়ামকে জানিয়েছিলেন, আল্লাহ তাঁর সন্তানকে কিতাব ও হিকমত, তাওরাত ও ইঞ্জিল শেখাবেন। সেখানে যা ছিল এক মায়ের কাছে দেওয়া সুসংবাদ, এখানে তা পৌঁছে যাচ্ছে একটি কওমের কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Dispute He Meant",
+          "bn": "কোন বিরোধের কথা বলছিলেন"
+        },
+        "p": [
+          {
+            "en": "Wa li-ubayyina lakum ba'da lladhi takhtalifuna fihi: and to make clear to you some of what you differ over. Differ over what? At-Tabari says the rulings of the Torah, and al-Baghawi says the same. Mujahid, in at-Tabari, is more specific: the altering of the Torah. Ma'arif al-Qur'an follows that line: divine laws had been tampered with, and 'Isa (AS) showed what had been done. Qatada, as al-Baghawi quotes him, means something else: the differing of the groups that formed parties over the matter of 'Isa himself.",
+            "bn": "ওয়া লি-উবাইয়িনা লাকুম বা'দাল্লাযী তাখতালিফূনা ফীহ: আর যাতে তোমরা যা নিয়ে মতভেদ করছ তার কিছু তোমাদের কাছে স্পষ্ট করে দিই। মতভেদ কী নিয়ে? তাবারী বলেন তাওরাতের বিধান নিয়ে, বাগাভীও তা-ই বলেন। তাবারীর আনা মুজাহিদের কথা আরও নির্দিষ্ট: তাওরাতে যে বদল ঘটানো হয়েছিল, তা নিয়ে। মাআরিফুল কুরআনও সে পথেই যায়: আল্লাহর বিধানে হস্তক্ষেপ হয়েছিল, ঈসা (আঃ) সেটা খুলে দেখালেন। বাগাভীর উদ্ধৃতিতে কাতাদার কথা আলাদা: যে দলগুলো খোদ ঈসার ব্যাপার নিয়ে ভাগ হয়ে গিয়েছিল, এ তাদের মতভেদ।"
+          },
+          {
+            "en": "These readings place the quarrel differently. On the first, its subject is the law given to Musa (AS); al-Qurtubi also relays a view that the people fell into differing after the death of Musa (AS). On Qatada's, the subject is 'Isa (AS) himself, and how those parties took shape is told at 43:65. As-Sa'di describes the help rather than the quarrel. I make clear to you what is right in it and its answer, he paraphrases, so that the confusion leaves you. 'Isa (AS) came, he says, completing the law of Musa (AS) and the rulings of the Torah, and bringing some easings.",
+            "bn": "বিরোধটা কোথায়, দুই ব্যাখ্যায় তার জায়গা আলাদা। প্রথমটিতে বিষয় হলো মূসা (আঃ)-কে দেওয়া শরীয়ত। কুরতুবী এমন মতও আনেন যে মূসা (আঃ)-এর মৃত্যুর পর তারা মতভেদে জড়িয়েছিল। কাতাদার ব্যাখ্যায় বিষয় ঈসা (আঃ) নিজেই। সেই দলগুলো কীভাবে গড়ে উঠল, তার আলোচনা আছে ৪৩:৬৫ আয়াতে। সা'দী ঝগড়ার চেয়ে সাহায্যের দিকটাই বেশি বলেন: এতে কোনটা ঠিক আর এর জবাব কী, আমি তা স্পষ্ট করে দিচ্ছি, যাতে তোমাদের ধোঁয়াশা কেটে যায়। তাঁর কথায়, ঈসা (আঃ) এসেছিলেন মূসা (আঃ)-এর শরীয়ত আর তাওরাতের বিধানকে পূর্ণতা দিতে, সঙ্গে এনেছিলেন কিছু সহজতা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why He Said Only Some",
+          "bn": "তিনি কেন বললেন 'কিছু'"
+        },
+        "p": [
+          {
+            "en": "Why some, and not all? At-Tabari's answer turns on the kind of dispute. The people differed a great deal, in the affairs of their religion and of their world, and 'Isa (AS) undertook to explain one part of it: the matter of their religion, not their worldly business. That, he says, is why the wording is limited. Ibn Kathir quotes this and calls it good. Al-Muyassar writes simply, of the matters of religion. Ma'arif al-Qur'an, citing Bayan al-Qur'an, agrees that the rest was purely worldly, and adds that he may not have felt a need to deal with it.",
+            "bn": "সবটা নয়, কিছু কেন? তাবারীর জবাব দাঁড়িয়ে আছে বিরোধের ধরনের ওপর। দ্বীন আর দুনিয়া, দুই ব্যাপারেই তাদের মধ্যে অনেক মতভেদ ছিল। ঈসা (আঃ) তার একটা অংশ বুঝিয়ে দেওয়ার কথা বললেন: দ্বীনের ব্যাপার, দুনিয়ার কারবার নয়। তাবারী বলেন, এ কারণেই কথাটা সীমিত রাখা হয়েছে। ইবন কাসীর এটি উদ্ধৃত করে বলেন, ভালো কথা। মুয়াসসার সোজা লেখে: দ্বীনের বিষয়গুলোর কিছু। মাআরিফুল কুরআন বয়ানুল কুরআনের বরাতে একমত হয় যে বাকিটা ছিল নিছক দুনিয়াবি। সঙ্গে যোগ করে, তিনি হয়তো সেসব মেটানোর প্রয়োজন বোধ করেননি।"
+          },
+          {
+            "en": "Others keep the word some but draw the line elsewhere. Az-Zajjaj, in al-Baghawi, says that what 'Isa (AS) brought in the Injil covers only part of what they differed over, and that outside the Injil he made clear to them whatever they needed. Al-Qurtubi gives that last remark to Mujahid. He also relays, naming no one, that 'Isa (AS) explained as much as they asked him about, and there may have been other differences they never raised. Muqatil, in al-Qurtubi, compares the words with 3:50, to make lawful for you some of what was forbidden to you; that easing is discussed there.",
+            "bn": "অন্যরা 'কিছু' শব্দটি রাখেন, কিন্তু সীমারেখা টানেন অন্য জায়গায়। বাগাভীর উদ্ধৃতিতে যাজ্জাজ বলেন, ইঞ্জিলে ঈসা (আঃ) যা এনেছিলেন তা তাদের মতভেদের একটা অংশ মাত্র। ইঞ্জিলের বাইরেও তাদের যা দরকার ছিল তিনি স্পষ্ট করে দিয়েছিলেন। এই শেষ কথাটি কুরতুবী আনেন মুজাহিদের নামে। কারও নাম না নিয়ে তিনি আরেকটি মতও জানান: তারা যতটুকু জিজ্ঞেস করেছিল, ঈসা (আঃ) ততটুকু বুঝিয়েছিলেন, আর এমন মতভেদও থাকতে পারে যা তারা তোলেইনি। কুরতুবীর আনা মুকাতিলের কথায় এর তুলনা ৩:৫০: যাতে তোমাদের ওপর যা হারাম ছিল তার কিছু হালাল করি। সেই সহজতার আলোচনা সেখানেই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Labid Brought In as Witness",
+          "bn": "সাক্ষী হলেন কবি লাবীদ"
+        },
+        "p": [
+          {
+            "en": "One reading removes the limit altogether. Al-Qurtubi gives it as the position of Abu 'Ubayda: some here means all, as in 40:28, where a believing man warns that some of what Musa (AS) promises will strike. The witness is a line by the poet Labid, who leaves any place that does not please him, aw ya'taliq ba'da n-nufusi himamuha: \"or its death takes hold of some of the souls\" (our translation). Death, the argument runs, does not take hold of some souls and leave out others. So the word some must be able to mean all.",
+            "bn": "একটি ব্যাখ্যা সীমারেখাটাই মুছে দেয়। কুরতুবী একে আবু উবাইদার মত হিসেবে আনেন: এখানে 'কিছু' মানে 'সব'। যেমন ৪০:২৮ আয়াতে এক মুমিন ব্যক্তি সতর্ক করেন, মূসা (আঃ) যা বলছেন তার কিছু তোমাদের ওপর এসে পড়বে। সাক্ষী কবি লাবীদের একটি চরণ। যে জায়গা তাঁর ভালো লাগে না তা তিনি ছেড়ে যান, আও ইয়া'তালিক বা'দান নুফূসি হিমামুহা: \"অথবা কিছু প্রাণকে তার মৃত্যু আঁকড়ে ধরে\" (আমাদের অনুবাদ)। যুক্তিটা এই: মৃত্যু তো কিছু প্রাণকে ধরে বাকিদের ছেড়ে দেয় না। তাহলে 'কিছু' শব্দে 'সব'ও বোঝানো যায়।"
+          },
+          {
+            "en": "At-Tabari reports this view without naming its holder and finds no great weight in it. Labid, he answers, meant his own soul, and one soul among the souls is certainly some and not all. Ibn Kathir retells the exchange and calls at-Tabari's reading of the line possible. The same small word is weighed again at 3:50 and 40:28. The dispute is narrow, yet it shows care: before a prophet's sentence was made wider than its wording, evidence was brought for it, and that evidence was then examined. Both views stand here under the names of those who gave them.",
+            "bn": "তাবারী মতটি আনেন, তবে কার মত তা বলেন না, আর এতে তেমন ওজনও দেখেন না। তাঁর জবাব: লাবীদ বোঝাতে চেয়েছেন নিজের প্রাণ, আর সব প্রাণের মধ্যে একটি প্রাণ নিশ্চয়ই 'কিছু', 'সব' নয়। ইবন কাসীর এ আলোচনা তুলে এনে বলেন, চরণটির এই অর্থ সম্ভব। একই ছোট শব্দ নিয়ে আলোচনা আছে ৩:৫০ ও ৪০:২৮ আয়াতেও। বিরোধটা ছোট, তবু এতে যত্নটা চোখে পড়ে। একজন নবীর কথাকে তার শব্দের চেয়ে বড় করার আগে দলিল আনা হয়েছে, তারপর সেই দলিলও যাচাই করা হয়েছে। দুটি মতই এখানে রইল যাঁর যাঁর নামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Some Here, Most in an-Naml",
+          "bn": "এখানে কিছু, সূরা নামলে অধিকাংশ"
+        },
+        "p": [
+          {
+            "en": "Making disputed things clear is a task the Qur'an mentions more than once. In 16:64 it belongs to our Prophet ﷺ: the Book was sent down to him only so that he might make clear to them what they differed over, and as guidance and mercy. At-Tabari explains there that it means what they differed over in the religion of Allah, so that he lets them know what is right in it, and truth from falsehood. And 27:76 says that this Qur'an recounts to the Children of Israel most of what they differ over.",
+            "bn": "বিরোধের বিষয় স্পষ্ট করার দায়িত্বের কথা কুরআনে একাধিকবার আসে। ১৬:৬৪ আয়াতে সে দায়িত্ব আমাদের নবী ﷺ-এর: আপনার ওপর কিতাব নাযিল করেছি শুধু এজন্য যে, তারা যা নিয়ে মতভেদ করেছে আপনি তা তাদের কাছে স্পষ্ট করে দেবেন, আর তা হিদায়াত ও রহমত। সেখানে তাবারী বোঝান, এ হলো আল্লাহর দ্বীনের ব্যাপারে তাদের মতভেদ, যাতে আপনি তাদের জানিয়ে দেন কোনটা সঠিক, কোনটা সত্য আর কোনটা মিথ্যা। আর ২৭:৭৬ বলে, এই কুরআন বনী ইসরাঈলের কাছে তাদের মতভেদের অধিকাংশ বিষয় বর্ণনা করে।"
+          },
+          {
+            "en": "Some in the one verse, most in the other: the comparison is the reader's own, not the commentators'. But at-Tabari, on 27:76, gives the differing over 'Isa (AS) as his example. So the prophet who came to clear up disputes became the subject of one, and the Qur'an answered by honouring him. Ibn Kathir words that answer on 27:76: he is one of Allah's servants and of His noble prophets and messengers. What people still differ over after that is not left hanging either. In 5:48 they are told that they will all return to Allah, and He will inform them about it.",
+            "bn": "এক আয়াতে কিছু, অন্য আয়াতে অধিকাংশ। এ তুলনা পাঠকের নিজের, তাফসীরকারদের নয়। তবে ২৭:৭৬ আয়াতে তাবারী উদাহরণ দেন ঈসা (আঃ)-কে নিয়ে মতভেদেরই। যে নবী বিরোধ পরিষ্কার করতে এসেছিলেন, তাঁকে নিয়েই বিরোধ বাধল, আর কুরআন জবাব দিল তাঁকে সম্মান দিয়ে। ২৭:৭৬ আয়াতে ইবন কাসীর সেই জবাব লেখেন এভাবে: তিনি আল্লাহর বান্দাদের একজন, তাঁর সম্মানিত নবী ও রাসূলদের একজন। এরপরও মানুষ যা নিয়ে মতভেদ করে, তা ঝুলে থাকে না। ৫:৪৮ আয়াতে বলা হয়েছে, সবাইকে আল্লাহর কাছেই ফিরতে হবে, তখন তিনি তাদের তা জানিয়ে দেবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Allah's Name Above His Eyes",
+          "bn": "নিজের চোখের ওপরে আল্লাহর নাম"
+        },
+        "p": [
+          {
+            "en": "Fa-ttaqu Allaha wa ati'un: so fear Allah and obey me. At-Tabari spells it out: fear your Lord by obeying Him, be afraid of Him by keeping away from disobedience, and obey me in the fear of Allah I have told you to have, and accept my counsel. Al-Qurtubi takes the first command as fearing shirk and worshipping none but Allah, and the second as obeying the call to tawhid and the rest. Someone who says this, he adds, cannot himself be the one worshipped. As-Sa'di: worship Allah alone, believe in me and obey me. Earlier messengers said the same words, as 3:50 recounts.",
+            "bn": "ফাত্তাকুল্লাহা ওয়া আতীঊন: তাই আল্লাহকে ভয় করো, আর আমার আনুগত্য করো। তাবারী খুলে বলেন: আনুগত্য দিয়ে তোমাদের রবের তাকওয়া অবলম্বন করো, নাফরমানি থেকে দূরে থেকে তাঁকে ভয় করো। যে তাকওয়ার আদেশ আমি দিয়েছি তাতে আমার কথা মানো, আর আমার নসিহত কবুল করো। কুরতুবীর কাছে প্রথম আদেশের অর্থ শিরক থেকে বাঁচা ও একমাত্র আল্লাহর ইবাদত করা। দ্বিতীয়টির অর্থ তাওহীদ ও বাকি সব আহ্বানে সাড়া দেওয়া। তিনি যোগ করেন, যিনি এ কথা বলেন তিনি নিজে উপাস্য হতে পারেন না। সা'দী বলেন: শুধু আল্লাহর ইবাদত করো, আমার ওপর ঈমান আনো, আমাকে মানো। আগের রাসূলেরাও একই কথা বলেছেন, সে আলোচনা আছে ৩:৫০ আয়াতে।"
+          },
+          {
+            "en": "A general narration, not attached to this verse, shows this fear of Allah in 'Isa (AS) himself. Al-Bukhari records in his Sahih (3444), from Abu Hurayra (RA), that the Prophet ﷺ said: \"Jesus, seeing a man stealing, asked him, 'Did you steal?' He said, 'No, by Allah, besides Whom there is none who has the right to be worshipped.' Jesus said, 'I believe in Allah and suspect my eyes.'\" The man had sworn by Allah, and 'Isa (AS) gave that Name more weight than his own sight. We take it here as a picture of reverence and draw no ruling from it.",
+            "bn": "একটি সাধারণ বর্ণনায়, যা এ আয়াতের সঙ্গে যুক্ত নয়, আল্লাহর এই ভয় ঈসা (আঃ)-এর নিজের মধ্যেই দেখা যায়। বুখারী তাঁর সহীহ গ্রন্থে (৩৪৪৪) আবু হুরায়রা (রাঃ) থেকে আনেন, নবী ﷺ বলেছেন: \"ঈসা ইবন মারইয়াম এক ব্যক্তিকে চুরি করতে দেখলেন। তাকে বললেন, তুমি কি চুরি করেছ? সে বলল, কখনো না, সেই আল্লাহর কসম যিনি ছাড়া কোনো ইলাহ নেই। ঈসা বললেন, আমি আল্লাহর ওপর ঈমান এনেছি, আর নিজের চোখকে অবিশ্বাস করেছি।\" (আমাদের অনুবাদ) লোকটি আল্লাহর নামে কসম করেছিল, আর ঈসা (আঃ) নিজের চোখে দেখার চেয়ে সেই নামকে বেশি ওজন দিলেন। এখানে আমরা একে শ্রদ্ধার ছবি হিসেবেই নিচ্ছি, এ থেকে কোনো বিধান বের করছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How I Enter a Disagreement",
+          "bn": "মতভেদে আমি কীভাবে ঢুকি"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes one messenger, sent to one people, offering to clear up what they differed over. It licenses nothing against any living person or community, Jewish or Christian, and what the commentators say about the altering of the Torah is not a charge to lay on a neighbour. 'Isa (AS) spoke to the people in dispute directly, offered them something useful, and in 43:64 named one Lord for himself and for them. Whoever claims to honour him can begin by speaking of him, and to those who love him, with the same care.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলছে একজন রাসূলের কথা, যাঁকে একটি কওমের কাছে পাঠানো হয়েছিল, আর যিনি তাদের মতভেদ পরিষ্কার করে দিতে চেয়েছিলেন। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে, ইহুদি হোক বা খ্রিস্টান, এ আয়াত কোনো কিছুরই অনুমতি দেয় না। তাওরাত বদলের যে কথা তাফসীরকারেরা বলেন, তা প্রতিবেশীর ঘাড়ে চাপানোর অভিযোগ নয়। ঈসা (আঃ) বিরোধে জড়ানো মানুষের সঙ্গে সরাসরি কথা বলেছেন, তাদের উপকারের জিনিস দিয়েছেন, আর ৪৩:৬৪ আয়াতে নিজের ও তাদের জন্য একই রবের নাম নিয়েছেন। যে তাঁকে সম্মান করার দাবি করে, সে শুরু করতে পারে এখান থেকেই: তাঁর কথা আর তাঁকে যারা ভালোবাসে তাদের সঙ্গে কথা, দুটোই একই যত্নে বলা।"
+          },
+          {
+            "en": "Read inwardly, the verse asks how I enter a disagreement. He came with proof, and with wisdom. He took up what he had been sent to make clear and, as at-Tabari reads it, left their worldly quarrels where they were. Then he turned his hearers to Allah. My next argument can be measured by that. Do I know the thing I am about to explain? Will my words clear the confusion, or only add another side? Which dispute is not mine to settle? And when I have finished, will anyone be more mindful of Allah, or only more aware of me?",
+            "bn": "নিজের দিকে ফিরিয়ে পড়লে আয়াতটি জিজ্ঞেস করে, মতভেদে আমি কীভাবে ঢুকি। তিনি এসেছিলেন প্রমাণ নিয়ে, হিকমত নিয়ে। যা স্পষ্ট করতে তাঁকে পাঠানো হয়েছিল তা-ই হাতে নিলেন, আর তাবারীর ব্যাখ্যায় তাদের দুনিয়াবি ঝগড়া যেখানে ছিল সেখানেই রইল। তারপর শ্রোতাদের ফেরালেন আল্লাহর দিকে। আমার পরের তর্কটা এই মাপে মাপা যায়। যা বোঝাতে যাচ্ছি, তা কি আমি জানি? আমার কথায় কি ধোঁয়াশা কাটবে, নাকি শুধু আরেকটা পক্ষ বাড়বে? কোন বিরোধ মেটানোর দায়িত্ব আমার নয়? আর কথা শেষ হলে কারও মনে কি আল্লাহর কথা বেশি থাকবে, নাকি শুধু আমার কথা?"
+          }
+        ]
+      }
+    ]
+  },
   "43:65": {
     "sections": [
       {

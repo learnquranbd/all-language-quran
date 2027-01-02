@@ -79121,6 +79121,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Say what you saw and stop where your knowledge stops; when a change may mean harm or good, speak of your Lord with courtesy and look for His guidance in it.",
     "lessonBn": "যা দেখেছেন তা-ই বলুন, আর জানা যেখানে শেষ সেখানে থামুন। কোনো পরিবর্তনে ভালো না মন্দ আছে বোঝা না গেলে রবের ব্যাপারে আদব রেখে কথা বলুন, আর তাতে তাঁর হেদায়েত খুঁজুন।"
+  },
+  "43:63": {
+    "reflectionEn": "People had been quarrelling about him. Now he speaks for himself. 'Isa (AS) stands before his people with clear proofs, and he does not begin with the quarrel. I have come to you with wisdom, he says, and to make clear to you some of what you differ over. Some of it. Then he turns their faces to Allah: fear Him, and obey me. I think of my own arguments. I arrive with an answer to everything and very little wisdom. I want the last word, and I rarely stop to ask whether I left anyone clearer, or nearer to Allah. What would change if I came to a disagreement the way he came: with proof, with wisdom, and with the fear of Allah in front?",
+    "reflectionBn": "এতক্ষণ লোকে তাঁকে নিয়ে তর্ক করছিল। এবার তিনি নিজে কথা বলছেন। ঈসা (আঃ) স্পষ্ট প্রমাণ নিয়ে নিজের কওমের সামনে দাঁড়ান, কিন্তু ঝগড়া দিয়ে কথা শুরু করেন না। বলেন, আমি তোমাদের কাছে হিকমত নিয়ে এসেছি, আর এসেছি তোমরা যা নিয়ে মতভেদ করছ তার কিছু স্পষ্ট করে দিতে। কিছু। তারপর তাদের মুখ ফিরিয়ে দেন আল্লাহর দিকে: তাঁকে ভয় করো, আর আমার কথা মানো। আমার নিজের তর্কগুলোর কথা মনে পড়ে। সব কথার জবাব আমার কাছে তৈরি থাকে, হিকমত থাকে সামান্যই। শেষ কথাটা আমারই হওয়া চাই। অথচ কথা শেষে কারও ধোঁয়াশা কাটল কি না, কেউ আল্লাহর একটু কাছে গেল কি না, সে খোঁজ কমই নিই। তিনি যেভাবে এসেছিলেন, আমিও যদি সেভাবে কোনো মতভেদের সামনে যেতাম, প্রমাণ নিয়ে, হিকমত নিয়ে, সবার আগে আল্লাহর ভয় নিয়ে, তাহলে কী বদলে যেত?",
+    "pointsEn": [
+      "In my last disagreement, did I bring proof and wisdom, or only a strong opinion?",
+      "When I explain something about the religion, do people leave clearer, or only more impressed with me?",
+      "Which dispute around me is not mine to settle, and can I leave it alone?",
+      "Is there something Allah has already made clear to me that I still treat as an open question?",
+      "How do I speak about 'Isa (AS) in front of people who love him and believe differently from me?"
+    ],
+    "pointsBn": [
+      "শেষ যে মতভেদে জড়িয়েছিলাম, সেখানে কি প্রমাণ আর হিকমত নিয়ে গিয়েছিলাম, নাকি শুধু নিজের জোরালো মত নিয়ে?",
+      "দ্বীনের কোনো কথা বুঝিয়ে বললে মানুষের কাছে কি বিষয়টা পরিষ্কার হয়, নাকি তারা কেবল আমাকে দেখে মুগ্ধ হয়?",
+      "আমার চারপাশের কোন বিরোধ মেটানোর দায়িত্ব আমার নয়? সেটা কি আমি ছেড়ে দিতে পারি?",
+      "আল্লাহ যা আমার কাছে স্পষ্ট করে দিয়েছেন, এমন কোনো কথাকে কি আমি এখনো অমীমাংসিত প্রশ্ন বানিয়ে রেখেছি?",
+      "যাঁরা ঈসা (আঃ)-কে ভালোবাসেন কিন্তু আমার মতো বিশ্বাস করেন না, তাঁদের সামনে আমি তাঁর কথা কীভাবে বলি?"
+    ],
+    "lessonEn": "Meet a disagreement with proof, wisdom and the fear of Allah: make clear what you truly know, leave what is not yours to settle, and point people to Him.",
+    "lessonBn": "মতভেদের সামনে যান প্রমাণ, হিকমত আর আল্লাহর ভয় নিয়ে: যা সত্যিই জানেন তা স্পষ্ট করুন, যা মেটানো আপনার কাজ নয় তা ছেড়ে দিন, আর মানুষকে আল্লাহর দিকে ফেরান।"
   }
 };
 
