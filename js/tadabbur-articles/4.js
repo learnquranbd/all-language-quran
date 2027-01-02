@@ -13855,6 +13855,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:131": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Charge Between Two Reminders",
+          "bn": "দুই ঘোষণার মাঝখানে এক উপদেশ"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad wassayna alladhina utu al-kitaba min qablikum wa-iyyakum ani-ttaqu Allah: and We have charged those who were given the Book before you, and you, to fear Allah. This is the centre of a verse of thirty-two Arabic words. On either side of it stands one and the same sentence, to Allah belongs whatever is in the heavens and whatever is on the earth. The verse then closes on two names: He is Ghani, free of need, and Hamid, worthy of praise.",
+            "bn": "ওয়া লাকাদ ওয়াসসাইনাল্লাযীনা ঊতুল কিতাবা মিন কাবলিকুম ওয়া ইয়্যাকুম আনিত্তাকুল্লাহ: তোমাদের আগে যাদের কিতাব দেওয়া হয়েছিল তাদের এবং তোমাদেরও আমি নির্দেশ দিয়েছি যে, আল্লাহকে ভয় করো। বত্রিশটি আরবি শব্দের এই আয়াতের কেন্দ্র এটাই। এর দুই পাশে একই বাক্য: আসমানে যা আছে আর যমীনে যা আছে সব আল্লাহরই। শেষে আসে তাঁর দুটি নাম। তিনি গনী, অর্থাৎ অভাবমুক্ত। তিনি হামীদ, অর্থাৎ প্রশংসার যোগ্য।"
+          },
+          {
+            "en": "The next verse says the sentence of ownership a third time, and the article on 4:132 sets out how at-Tabari, al-Qurtubi and al-Baghawi each explain the repetition. Here only the first two are ours. Ma'arif al-Qur'an gives each its own shade. The first points to the limitless scope of Allah's power of creation, which lacks nothing. The second points to His having no need: if someone rejects the good counsel given, He requires nobody's obedience.",
+            "bn": "পরের আয়াতে মালিকানার এই বাক্য তৃতীয়বার আসে। বারবার কেন বলা হলো, তাবারী, কুরতুবী ও বাগাভী তার কী ব্যাখ্যা দেন, তা ৪:১৩২ আয়াতের আলোচনায় আছে। এখানে আমাদের কাজ কেবল প্রথম দুটি নিয়ে। মাআরিফুল কুরআন দুটিকে আলাদা অর্থ দেয়। প্রথমটি দেখায় আল্লাহর সৃষ্টিক্ষমতার সীমাহীন বিস্তার, যেখানে কোনো কিছুর কমতি নেই। দ্বিতীয়টি দেখায় তাঁর অমুখাপেক্ষিতা: কেউ এই সদুপদেশ ফিরিয়ে দিলেও কারও আনুগত্যের দরকার তাঁর নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First Heard After a Parting",
+          "bn": "বিচ্ছেদের ঠিক পরে শোনা কথা"
+        },
+        "p": [
+          {
+            "en": "Why does the verse open with ownership at all? At-Tabari looks at what came just before. In 4:130 a husband and wife separate, and Allah promises to enrich each of them from His plenty. He mentions His ownership straight after that, at-Tabari says, to alert His creatures to where hope belongs when a marriage ends. They are to run to Him when shaken by need, by poverty, and by the loneliness of losing the spouse they found rest in.",
+            "bn": "আয়াতটি মালিকানার কথা দিয়ে শুরু হলো কেন? তাবারী তাকান ঠিক আগের কথাটার দিকে। ৪:১৩০ আয়াতে স্বামী-স্ত্রী আলাদা হয়ে যায়, আর আল্লাহ ওয়াদা করেন, আপন প্রাচুর্য থেকে প্রত্যেককে তিনি অভাবমুক্ত করবেন। তাবারী বলেন, এর পরপরই নিজের মালিকানার কথা তুলে আল্লাহ তাঁর সৃষ্টিকে জানিয়ে দেন, জীবনসঙ্গীর সঙ্গে বিচ্ছেদ হলে আশা নিয়ে কোথায় যেতে হয়। অভাব আর দারিদ্র্যের ভয়ে যখন মন অস্থির, যার কাছে শান্তি মিলত তাকে হারিয়ে যখন একা লাগে, তখন তারা যেন তাঁর কাছেই ছুটে আসে।"
+          },
+          {
+            "en": "He adds the reason. For the Owner of all things it is no difficulty to enrich this person, and everyone else in need and want, and to give company to everyone who is lonely. Two troubles are named, not money alone. A divorced woman counting what is left, or a man eating alone in a quiet house, may read the opening words as spoken near them. That picture is this article's; the two needs, want and loneliness, are at-Tabari's.",
+            "bn": "কারণটাও তিনি বলেন। সবকিছুর মালিকানা যাঁর, এই মানুষটিকে আর প্রত্যেক অভাবী ও নিঃস্বকে সচ্ছল করা তাঁর জন্য কঠিন নয়। কঠিন নয় প্রত্যেক নিঃসঙ্গ মানুষকে সঙ্গ দেওয়াও। অর্থাৎ শুধু টাকাপয়সার কষ্ট নয়, এখানে দুটি কষ্টের নাম এসেছে। তালাকের পর হাতে কী রইল তার হিসাব কষছেন যে নারী, কিংবা নীরব ঘরে একা খেতে বসেছেন যে পুরুষ, দুজনেই আয়াতের শুরুর কথাগুলো নিজের খুব কাছের বলে পড়তে পারেন। ছবিটা এই লেখার, তবে অভাব আর নিঃসঙ্গতা, এ দুটি কষ্টের কথা তাবারীর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Owner May Instruct",
+          "bn": "মালিক যখন নির্দেশ দেন"
+        },
+        "p": [
+          {
+            "en": "From ownership the verse passes to a command, and two commentators explain the step. Ibn Kathir says Allah tells us that He is the Owner of the heavens and the earth and the Judge over them, and that this is why He said, We have charged. As-Sa'di goes further. An ownership so vast entails that He manages what He owns, and His management is of two kinds: by decree, qadaran, and by law, shar'an. The charge to fear Him belongs to the second kind.",
+            "bn": "মালিকানার কথা থেকে আয়াত চলে যায় আদেশে। এই ধাপটা দুজন তাফসীরকার ব্যাখ্যা করেন। ইবন কাসীর বলেন, আল্লাহ জানাচ্ছেন যে তিনি আসমান ও যমীনের মালিক, এ দুয়ের মাঝে হুকুমও তাঁর, আর সে জন্যই তিনি বলেছেন, আমি নির্দেশ দিয়েছি। সা'দী আরও ভেতরে যান। এত বিশাল মালিকানার দাবি হলো, যা তাঁর, তা তিনি পরিচালনাও করবেন। সেই পরিচালনা দুই রকম: তাকদীরের ফয়সালায়, কাদারান, আর শরীয়তের বিধানে, শারআন। তাকওয়ার নির্দেশ পড়ে দ্বিতীয় ভাগে।"
+          },
+          {
+            "en": "At-Tabari hears a turn in the speech at this point. After the comfort for those who part, he says, Allah goes back to reproaching the people who had busied themselves in the affair of Banu Ubayriq, and to warning whoever does what the one among them who turned apostate did. That is the theft case told in the articles on 4:105 to 4:107 and on 4:110. The others read here do not make this link. On his reading, the charge first meets people who had taken up a wrongdoer's cause.",
+            "bn": "ঠিক এই জায়গায় তাবারী কথার মোড় বদলানো শুনতে পান। যারা আলাদা হয়েছে তাদের সান্ত্বনা দেওয়ার পর, তিনি বলেন, আল্লাহ আবার ফিরে যান তাদের তিরস্কারে, যারা বনু উবাইরিকের ব্যাপারে দৌড়ঝাঁপ করেছিল। তাদের একজন দ্বীন ত্যাগ করেছিল, তার মতো কাজ যে করবে, সাবধান করেন তাকেও। এটা সেই চুরির ঘটনা, যা ৪:১০৫ থেকে ৪:১০৭ এবং ৪:১১০ আয়াতের আলোচনায় বলা হয়েছে। এখানে পড়া অন্য তাফসীরগুলো এ আয়াতে এই যোগসূত্র টানে না। তাঁর পাঠে উপদেশটা প্রথমে গিয়ে পৌঁছায় এমন লোকদের কাছে, যারা এক অন্যায়কারীর পক্ষ নিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Given to Them, Given to You",
+          "bn": "তাদেরও বলা, তোমাদেরও বলা"
+        },
+        "p": [
+          {
+            "en": "Who are those given the Book before you? At-Tabari answers: the people of the Torah and the Gospel. Al-Muyassar says the same, the Jews and the Christians. Al-Baghawi begins with the people of the Torah and the Gospel and then adds all the other earlier communities, each in its own book. Al-Qurtubi states it at its widest: the command to taqwa was general, for all the nations. As-Sa'di speaks of the first and the last, the people of the earlier Books and of the later Book.",
+            "bn": "তোমাদের আগে কিতাব পেয়েছিল কারা? তাবারীর উত্তর: তাওরাত ও ইনজীলের অনুসারীরা। মুয়াসসারও তা-ই বলে, ইহুদি ও খ্রিস্টান। বাগাভী শুরু করেন তাওরাত ও ইনজীলের অনুসারীদের দিয়ে, তারপর যোগ করেন আগের আর সব উম্মতকে, যার যার কিতাবে। কুরতুবী কথাটা সবচেয়ে ছড়িয়ে বলেন: তাকওয়ার আদেশ ছিল সব উম্মতের জন্যই। সা'দী বলেন আগের ও পরের সবার কথা, আগের কিতাবগুলোর অনুসারী যারা, আর পরের কিতাবের অনুসারী যারা।"
+          },
+          {
+            "en": "Then comes wa-iyyakum, and you. At-Tabari puts both addresses into a single act of speech: We commanded you, and We said to you and to them, fear Allah. Ibn Kathir's wording is just as even: We charged you with what We charged them with. Nobody is given an easier version or a private one. The Qur'an says something close to this in 42:13, where the religion laid down for this community is what Nuh, Ibrahim, Musa and Isa (AS) had been charged with; the article on that verse takes it up.",
+            "bn": "তারপর আসে ওয়া ইয়্যাকুম, আর তোমাদেরও। তাবারী দুই সম্বোধনকে একই কথার ভেতরে আনেন: আমি তোমাদেরও আদেশ করেছি, আর তোমাদের ও তাদের বলেছি, আল্লাহকে ভয় করো। ইবন কাসীরের কথাও তেমনই সমান: তাদের যে নির্দেশ দিয়েছিলাম, তোমাদেরও সেই নির্দেশই দিয়েছি। এ নির্দেশে কারও জন্য সহজ কোনো সংস্করণ নেই, কারও জন্য আলাদা কোনো গোপন কথাও নেই। কুরআন এর কাছাকাছি কথা বলে ৪২:১৩ আয়াতে। এই উম্মতের জন্য যে দ্বীন ঠিক করা হয়েছে, নূহ, ইবরাহীম, মূসা ও ঈসা (আঃ)-কেও তারই নির্দেশ দেওয়া হয়েছিল। ওই আয়াতের আলোচনায় তা আছে।"
+          },
+          {
+            "en": "The verse names earlier communities as people whom Allah honoured with a Book and with His counsel, and it places the Muslim reader beside them under the same words. What follows, if you disbelieve, is a condition put to the listener, not a verdict on anyone. The verse licenses nothing against any living person or community. A reader who uses it to look down on a neighbour of another faith has skipped the word that was meant for him: and you.",
+            "bn": "আয়াতটি আগের উম্মতদের কথা বলে এমন মানুষ হিসেবে, যাদের আল্লাহ কিতাব দিয়ে ও নিজের উপদেশ দিয়ে সম্মানিত করেছেন। আর মুসলিম পাঠককে একই কথার নিচে তাদের পাশেই দাঁড় করায়। এরপরের কথাটা, 'যদি তোমরা কুফরি কর', শ্রোতার সামনে রাখা একটা শর্ত, কারও উপর রায় নয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। অন্য ধর্মের প্রতিবেশীকে ছোট করে দেখতে যে এ আয়াত টেনে আনে, সে ঠিক সেই শব্দটাই বাদ দিয়ে গেছে যা তার নিজের জন্য বলা: আর তোমাদেরও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Whole Book Turns On",
+          "bn": "যাকে ঘিরে গোটা কুরআন ঘোরে"
+        },
+        "p": [
+          {
+            "en": "The charge itself is two words, ittaqu Allah, and the commentators fill them in differently. At-Tabari: beware of disobeying Allah and of going against His command and His prohibition. Al-Baghawi: affirm that He is One, and obey Him. Ibn Kathir: taqwa of Allah by worshipping Him alone, with no partner. Al-Muyassar adds to taqwa the carrying out of what He commands and the avoiding of what He forbids. None treats it as a feeling only.",
+            "bn": "নির্দেশটা মাত্র দুটি শব্দের, ইত্তাকুল্লাহ। তাফসীরকারেরা তা ভরাট করেন নানাভাবে। তাবারী: আল্লাহর নাফরমানি আর তাঁর আদেশ-নিষেধের বিরুদ্ধে যাওয়া থেকে সাবধান থাকো। বাগাভী: তাঁকে এক বলে মানো, আর তাঁর আনুগত্য করো। ইবন কাসীর: আল্লাহর তাকওয়া, অর্থাৎ কাউকে শরীক না করে একমাত্র তাঁর ইবাদত করা। মুয়াসসার তাকওয়ার সঙ্গে যোগ করে তাঁর আদেশ পালন আর নিষেধ থেকে দূরে থাকা। এঁদের কেউই একে শুধু মনের একটা অনুভূতি বলে ছেড়ে দেননি।"
+          },
+          {
+            "en": "As-Sa'di packs the most into it. The taqwa they were charged with contains command and prohibition, the laying down of rulings, reward for whoever upholds the charge and punishment for whoever neglects it. Al-Qurtubi passes on a saying that needs fewer words. One of those known for their knowledge of Allah, whom he does not name, said: this verse is the millstone of the verses of the Qur'an, because all of it turns on this one.",
+            "bn": "সবচেয়ে বেশি কথা এর ভেতরে দেখেন সা'দী। যে তাকওয়ার নির্দেশ দেওয়া হয়েছে, তার ভেতরেই আছে আদেশ ও নিষেধ, বিধান দেওয়া, যে এ নির্দেশ মেনে চলে তার সওয়াব, আর যে একে অবহেলায় নষ্ট করে তার শাস্তি। কুরতুবী এমন একটা উক্তি আনেন যাতে কথা আরও কম। আল্লাহর পরিচয়ে গভীর এক ব্যক্তি, কুরতুবী যাঁর নাম বলেননি, বলেছেন: এ আয়াত কুরআনের আয়াতগুলোর জাঁতা, কারণ পুরো কুরআন একে ঘিরেই ঘোরে।"
+          },
+          {
+            "en": "Just before this verse come rules about orphans, settlement between spouses, and fairness in a divided home. Just after it, 4:135 asks for true witness even against oneself. None of those rules can be policed from outside for long. The guardian alone with the accounts, the husband alone with his leanings, the witness alone with what he saw: each is held in place by this one charge or by nothing. That application is ours.",
+            "bn": "এ আয়াতের ঠিক আগে আছে এতিমের হক, স্বামী-স্ত্রীর আপোষ আর ভাগ হয়ে যাওয়া সংসারে ইনসাফের বিধান। একটু পরে ৪:১৩৫ চায় সত্য সাক্ষ্য, নিজের বিরুদ্ধে গেলেও। এসব বিধান বাইরে থেকে পাহারা দিয়ে বেশিদিন টিকিয়ে রাখা যায় না। হিসাবের খাতা নিয়ে একা বসা অভিভাবক, নিজের মনের ঝোঁক নিয়ে একা স্বামী, যা দেখেছে তা নিয়ে একা সাক্ষী, এদের সোজা রাখে এই একটি উপদেশ, নয়তো কিছুই রাখে না। এই প্রয়োগটুকু আমাদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Refusal Leaves Him No Poorer",
+          "bn": "না মানলে তাঁর কী কমে"
+        },
+        "p": [
+          {
+            "en": "Wa-in takfuru: and if you disbelieve. Disbelieve in what? At-Tabari keeps the word tied to the charge: if you deny His charge to you, O believers, and go against it. Al-Baghawi is close to him: in what Allah has charged you with. As-Sa'di explains it as leaving taqwa of Allah and associating with Him what He sent down no authority for. Al-Muyassar speaks of denying His oneness and His law. At-Tabari, notice, has the warning spoken to believers.",
+            "bn": "ওয়া ইন তাকফুরূ: আর যদি তোমরা কুফরি কর। কীসের সঙ্গে কুফরি? তাবারী শব্দটাকে ওই নির্দেশের সঙ্গেই বেঁধে রাখেন: হে মুমিনরা, তোমাদের দেওয়া তাঁর নির্দেশ যদি তোমরা অস্বীকার কর আর তার বিরুদ্ধে চল। বাগাভীও তাঁর কাছাকাছি: আল্লাহ তোমাদের যে নির্দেশ দিয়েছেন, তা যদি না মান। সা'দীর ব্যাখ্যায় এর মানে তাকওয়া ছেড়ে দেওয়া, আর আল্লাহর সঙ্গে এমন কিছু শরীক করা যার পক্ষে তিনি কোনো দলিল নাযিল করেননি। মুয়াসসার বলে তাঁর একত্ব ও শরীয়ত অস্বীকারের কথা। তাবারীর সম্বোধনটা খেয়াল করার মতো, কারণ তাঁর পাঠে সতর্কবাণীটা মুমিনদেরই উদ্দেশে।"
+          },
+          {
+            "en": "The reply is the sentence of ownership again. You harm none but yourselves by going against His charge, at-Tabari says, and he warns that Allah's punishment may follow. As-Sa'di agrees: you do Allah no harm and take nothing from His dominion. He adds that Allah has servants better than you, greater and more numerous, obedient to Him. Al-Baghawi passes on, under it is said, a reading of the sentence itself: Allah has angels in the heavens and the earth more obedient to Him than you. Ibn Kathir's two parallels, 14:8 and 64:6, are in the article on 4:132.",
+            "bn": "জবাবে আবার আসে মালিকানার সেই বাক্য। তাবারী বলেন, তাঁর নির্দেশের বিরুদ্ধে গিয়ে তোমরা নিজেদের ছাড়া আর কারও ক্ষতি করছ না। তিনি সাবধানও করেন, এর পরে আল্লাহর শাস্তি নেমে আসতে পারে। সা'দীও একমত: আল্লাহর কোনো ক্ষতি তোমরা করতে পার না, তাঁর রাজত্ব থেকে কিছু কমাতেও পার না। সা'দী যোগ করেন, তোমাদের চেয়ে ভালো, বড় ও সংখ্যায় বেশি বান্দা তাঁর আছে, যারা তাঁর অনুগত। মালিকানার বাক্যটারই একটা পাঠ বাগাভী আনেন 'বলা হয়েছে' কথাটি দিয়ে: আসমান ও যমীনে আল্লাহর এমন ফেরেশতারা আছেন, যাঁরা তোমাদের চেয়ে তাঁর বেশি অনুগত। ইবন কাসীর যে দুটি আয়াত পাশে রাখেন, ১৪:৮ ও ৬৪:৬, তা আছে ৪:১৩২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Needing Nothing, Praised for Everything",
+          "bn": "অভাব নেই, প্রশংসার শেষ নেই"
+        },
+        "p": [
+          {
+            "en": "Wa-kana Allahu ghaniyyan hamida. Ghani, for at-Tabari, is the One whom no need or want ever visits, to drive Him to you or to anyone else. As-Sa'di unfolds the name further. It belongs to His complete richness that He is perfect in every attribute, since any lack would be a kind of need for what was lacking; that He has taken no consort, no child, no partner and no helper; and that the upper world and the lower are in need of Him in all their states, and ask Him for everything, small and great.",
+            "bn": "ওয়া কানাল্লাহু গানিয়্যান হামীদা। তাবারীর কাছে গনী তিনি, যাঁর উপর কখনো এমন কোনো প্রয়োজন বা অভাব আসে না যা তাঁকে তোমাদের কিংবা আর কারও মুখাপেক্ষী করবে। সা'দী নামটা আরও খুলে দেখান। তাঁর অভাবমুক্তি পূর্ণ বলেই তাঁর প্রতিটি গুণ পূর্ণ, কারণ কোথাও কমতি থাকলে সেই কমতি পূরণের একটা প্রয়োজন থেকেই যেত। তাঁর কোনো স্ত্রী নেই, সন্তান নেই, শরীক নেই, সাহায্যকারীও নেই। আর উপরের জগৎ ও নিচের জগৎ সব অবস্থায় তাঁরই মুখাপেক্ষী, ছোট-বড় সব প্রয়োজন তাঁর কাছেই চায়।"
+          },
+          {
+            "en": "Hamid is explained from several sides. Al-Baghawi: praised for His favours. Al-Muyassar: praiseworthy in His attributes and His acts. Ibn Kathir: praised in all that He decrees and all that He lays down as law, which takes in this very charge. At-Tabari: the One whose fine dealings with you have made praise due from you; so make them last, he tells people, by fearing Him and hastening to obey. In support he relays a gloss from 'Ali (RA), without grading it: free of need of His creation, and mustahmidan ilayhim, which we may render as calling forth their praise.",
+            "bn": "হামীদ নামের ব্যাখ্যা আসে কয়েক দিক থেকে। বাগাভী: নিয়ামতের জন্য প্রশংসিত। মুয়াসসার: নিজের গুণে ও কাজে প্রশংসিত। ইবন কাসীর: যা কিছু তিনি তাকদীরে রাখেন আর যা কিছু বিধান দেন, সবকিছুতেই প্রশংসিত। এ আয়াতের নির্দেশটাও তার ভেতরে পড়ে। তাবারী: তোমাদের প্রতি যাঁর সুন্দর আচরণ তোমাদের উপর তাঁর প্রশংসা ওয়াজিব করে দিয়েছে। তাই তাঁকে ভয় করে আর আনুগত্যে ছুটে গিয়ে সেই নিয়ামত ধরে রাখো। এর সমর্থনে তিনি আলী (রাঃ) থেকে একটা ব্যাখ্যা আনেন, মান সম্পর্কে কিছু না বলে: সৃষ্টির প্রতি অমুখাপেক্ষী, আর মুসতাহমিদান ইলাইহিম, যার অর্থ আমরা করতে পারি, যিনি তাদের প্রশংসা জাগিয়ে তোলেন।"
+          },
+          {
+            "en": "As-Sa'di then admires the pair: how fine is the joining of these two noble names! There is perfection in His richness, perfection in His praise, and a further perfection in the one being joined to the other. A comparison of our own: a rich man who needs nobody is often not loved, and a much-loved man often depends on those who love him. Here the One who needs no one is the One who gives to everyone, so His needing nothing is itself a cause for praise.",
+            "bn": "এরপর সা'দী জোড়াটির সৌন্দর্যে মুগ্ধ হন: এই দুই মহান নামের পাশাপাশি আসা কতই না সুন্দর! তাঁর অভাবমুক্তিতে আছে পূর্ণতা, তাঁর প্রশংসায় আছে পূর্ণতা, আর একটির সঙ্গে অন্যটি মিলে আছে আরও এক পূর্ণতা। এবার আমাদের নিজেদের একটা তুলনা। কাউকে যার দরকার নেই এমন ধনী মানুষ প্রায়ই ভালোবাসা পায় না। আবার যে অনেকের ভালোবাসা পায়, সে প্রায়ই তাদের উপরই নির্ভর করে থাকে। এখানে যাঁর কাউকে দরকার নেই, তিনিই সবাইকে দিচ্ছেন। তাই তাঁর অমুখাপেক্ষিতাও প্রশংসারই কারণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Advice for a Man Setting Out",
+          "bn": "সফরে বেরোনো মানুষটির জন্য উপদেশ"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here brings a hadith under this verse. One general narration, not attached to it, shows the same charge being given. At-Tirmidhi (3445) records from Abu Hurayrah (RA), and grades it hasan: a man said: \"O Messenger of Allah (ﷺ), I intend to travel, so advise me.\" He said, \"Hold fast to the Taqwa of Allah, and (say the) Takbir upon every elevated place.\" So when the man turned away he said: \"O Allah make near for him the distance, and ease for him the journey (Allāhummaṭwi lahul-arḍa wa hawwin `alaihis-safar).\"",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের নিচে কোনো হাদীস আনে না। তবে একটি সাধারণ বর্ণনা, যা এ আয়াতের সঙ্গে যুক্ত নয়, দেখায় একই উপদেশ কীভাবে দেওয়া হতো। তিরমিযী (৩৪৪৫) আবূ হুরাইরা (রাঃ) থেকে এটি এনেছেন এবং হাসান বলেছেন: এক ব্যক্তি বললেন, \"হে আল্লাহর রাসূল (ﷺ), আমি সফরে যেতে চাই, আমাকে উপদেশ দিন।\" তিনি বললেন, \"আল্লাহর তাকওয়া আঁকড়ে ধরো, আর প্রতিটি উঁচু জায়গায় তাকবীর বলো।\" লোকটি যখন ফিরে চললেন, তিনি বললেন, \"হে আল্লাহ, তার জন্য যমীনের দূরত্ব গুটিয়ে দিন, আর তার সফর সহজ করে দিন।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "In the Arabic the man's request is awsini, from the same root as the verse's wassayna: give me a charge to carry. The first thing he is handed for the road is what this verse says was handed to the people before us. Then, when his back is turned, the Prophet ﷺ prays for him. Whoever passes this charge on to a child or a friend can copy both halves, the sentence said to the face and the supplication made behind it.",
+            "bn": "আরবিতে লোকটির অনুরোধের শব্দ আওসিনী, আয়াতের ওয়াসসাইনা যে ধাতু থেকে এসেছে সেই একই ধাতুর: আমাকে এমন একটা উপদেশ দিন যা আমি বয়ে নিয়ে যাব। পথের জন্য প্রথমেই হাতে পেলেন সেই জিনিস, যা এ আয়াতের ভাষায় আমাদের আগের মানুষদেরও দেওয়া হয়েছিল। তারপর তিনি পিঠ ফেরাতেই নবী ﷺ তাঁর জন্য দোয়া করলেন। সন্তান বা বন্ধুকে যিনি এ উপদেশ পৌঁছে দিতে চান, তিনি দুটোই অনুসরণ করতে পারেন: সামনে বলা কথাটা, আর আড়ালে করা দোয়াটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taking the Charge in Hand",
+          "bn": "উপদেশটা নিজের হাতে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Most instructions we receive serve whoever gives them. An employer needs the work, a seller needs the sale, and even a loving parent needs to stop worrying. This verse removes that suspicion from both sides. Before the charge and after it, we are told that the Speaker already has everything. What is left is advice with no interest behind it except ours. Seeing that, a person may stop counting prayers as payments made, and start asking what each of them is meant to mend in him.",
+            "bn": "আমরা যত নির্দেশ পাই, তার বেশির ভাগই নির্দেশদাতার কোনো না কোনো কাজে লাগে। মালিকের দরকার কাজ, বিক্রেতার দরকার বিক্রি, এমনকি স্নেহময় মা-বাবারও দরকার দুশ্চিন্তা থেকে একটু রেহাই। এ আয়াত দুই দিক থেকেই সে সন্দেহের পথ বন্ধ করে দেয়। উপদেশের আগে একবার, পরে আরেকবার জানিয়ে দেয়, যিনি বলছেন, সবকিছু আগে থেকেই তাঁর। বাকি থাকে এমন এক উপদেশ, যার পেছনে আমাদের ভালো ছাড়া আর কোনো স্বার্থ নেই। এটা বুঝলে নামাযকে পাওনা শোধের মতো গোনা থামানো যায়। তখন প্রশ্ন আসে, এ নামায আমার ভেতরে কী সারিয়ে তুলতে এসেছে?"
+          },
+          {
+            "en": "If you have failed this charge before, it is still addressed to you, and 4:110 keeps the door of forgiveness open. So take one matter today that nobody else can check: a sum only you have counted, a message only you will read, a promise the other person has forgotten. Say the two words over it, ittaqu Allah, and let them settle it. Then ask, in words that are ours and not a narrated supplication: O Allah, all of it is Yours, and You need nothing from me. Help me keep what You charged me with, and enrich me when I am poor or alone.",
+            "bn": "আগে এ নির্দেশ রাখতে না পেরে থাকলেও কথাটা এখনো আপনাকেই বলা হচ্ছে, আর ৪:১১০ আয়াত ক্ষমার দরজা খোলা রেখেছে। আজ তাহলে এমন একটা বিষয় ধরুন যা আর কেউ যাচাই করতে পারবে না: যে টাকা শুধু আপনিই গুনেছেন, যে বার্তা শুধু আপনিই পড়বেন, যে ওয়াদার কথা অন্যজন ভুলেই গেছে। তার উপর শব্দ দুটি বলুন, ইত্তাকুল্লাহ। ফয়সালাটা এ কথাকেই করতে দিন। তারপর চান, এ শব্দগুলো আমাদের, বর্ণিত কোনো দোয়া নয়: হে আল্লাহ, সবকিছু আপনার, আমার কাছে আপনার কিছুই দরকার নেই। আপনি যে নির্দেশ দিয়েছেন তা ধরে রাখতে আমাকে সাহায্য করুন, আর যখন আমি অভাবী কিংবা একা, তখন আমাকে সচ্ছল করে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "4:132": {
     "sections": [
       {

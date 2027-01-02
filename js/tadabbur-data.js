@@ -81037,6 +81037,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You were carried long before you could choose your road. Thank Allah for every crossing that brought you here, and make room for those who cannot travel without your help.",
     "lessonBn": "নিজের পথ বেছে নেওয়ার অনেক আগে থেকেই আপনাকে বয়ে আনা হচ্ছে। যত পারাপার আপনাকে এখানে এনেছে, সবগুলোর জন্য আল্লাহর শোকর করুন, আর যারা আপনার সাহায্য ছাড়া চলতে পারে না তাদের জন্য জায়গা রাখুন।"
+  },
+  "4:131": {
+    "reflectionEn": "Some advice is so old that it has outlived everyone who first heard it. This verse hands me a piece of it: be mindful of Allah. It was given to those who received a Book before us, and it is given to us, in the same words. So I cannot treat it as news, and I cannot treat it as mine alone. Around it the verse says twice that everything in the heavens and on the earth is His. If I keep the charge, He gains nothing. If I drop it, He loses nothing, and I lose a great deal. Then why does He ask? Because I am the one who needs it. What would change today if I heard it as care?",
+    "reflectionBn": "কিছু উপদেশ এত পুরোনো যে প্রথম যারা শুনেছিল, তাদের কেউ আর বেঁচে নেই, উপদেশটা রয়ে গেছে। এ আয়াত তেমনই এক উপদেশ আমার হাতে দেয়: আল্লাহর ব্যাপারে তাকওয়া রাখো। আমাদের আগে যারা কিতাব পেয়েছিল তাদের যা বলা হয়েছিল, আমাদেরও হুবহু তা-ই বলা হচ্ছে। তাই একে নতুন খবর ভাবার উপায় নেই, কেবল নিজের সম্পত্তি ভাবারও উপায় নেই। এর দুই পাশে আয়াতটি দুবার জানিয়ে দেয়, আসমান ও যমীনের সবকিছু তাঁর। আমি কথাটা মানলে তাঁর কিছু বাড়ে না। ছেড়ে দিলে তাঁর কিছু কমে না, কমে আমার, আর অনেকখানি কমে। তাহলে তিনি বলছেন কেন? কারণ দরকারটা আমার। কথাটাকে মমতা হিসেবে শুনলে আজকের দিনটা কতটুকু বদলাত?",
+    "pointsEn": [
+      "When I hear the words fear Allah, do I hear a threat, a habit of speech, or advice from the One who needs nothing from me?",
+      "Which good deed do I quietly count as a favour I have done for Allah?",
+      "What loss or parting has left me feeling poor or alone, and have I taken it to the One who owns everything?",
+      "People of earlier Books were given this same charge. Does that make me humbler when I speak about them?",
+      "If I could leave my family one sentence of advice, would it be this one, and do they see me living by it?"
+    ],
+    "pointsBn": [
+      "'আল্লাহকে ভয় করো' কথাটা শুনলে আমি কী শুনি? হুমকি, মুখস্থ বুলি, নাকি এমন একজনের উপদেশ যাঁর আমার কাছে কিছুই দরকার নেই?",
+      "কোন নেক আমলকে আমি মনে মনে আল্লাহর উপর করা অনুগ্রহ বলে ধরে রেখেছি?",
+      "কোন ক্ষতি বা বিচ্ছেদ আমাকে নিঃস্ব কিংবা একা করে দিয়েছে? সবকিছুর যিনি মালিক, তাঁর কাছে কি সেটা নিয়ে গেছি?",
+      "আগের কিতাবের মানুষদেরও এই একই উপদেশ দেওয়া হয়েছিল। তাদের নিয়ে কথা বলার সময় এ কথা কি আমাকে একটু বিনয়ী করে?",
+      "পরিবারের জন্য একটা মাত্র উপদেশ রেখে যেতে পারলে সেটা কি এটাই হতো? তারা কি আমাকে এর উপর চলতে দেখে?"
+    ],
+    "lessonEn": "Take the oldest advice as if it were given to you this morning: be mindful of Allah. He needs nothing from you, so every gain in keeping it is yours.",
+    "lessonBn": "সবচেয়ে পুরোনো উপদেশটা এমনভাবে নিন যেন আজ সকালেই আপনাকে দেওয়া হলো: আল্লাহর তাকওয়া রাখুন। আপনার কাছে তাঁর কিছুই দরকার নেই, তাই মানলে লাভের সবটুকু আপনারই।"
   }
 };
 
