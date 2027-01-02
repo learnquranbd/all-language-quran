@@ -5459,6 +5459,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "36:62": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Charge Turns to Evidence",
+          "bn": "নির্দেশের পর এবার প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad adalla minkum jibillan kathiran, a-fa-lam takunu ta'qilun: and he did lead astray a great multitude of you; did you not reason? In 36:60 those set apart were reminded of the charge not to worship Satan, and in 36:61 of the charge to worship Allah. These eight Arabic words complete the rebuke. Satan is not named again; the pronoun inside adalla points back to him. As this reflection reads the three verses, the first two recall what was asked, and the third recalls what anyone could see: how many he had already ruined.",
+            "bn": "ওয়া লাকাদ আদাল্লা মিনকুম জিবিল্লান কাসীরা, আফালাম তাকূনূ তা'কিলূন: আর সে তো তোমাদের এক বিরাট দলকে পথভ্রষ্ট করেছে, তোমরা কি তবে বুঝতে না? যাদের আলাদা করে দাঁড় করানো হয়েছে, ৩৬:৬০ আয়াতে তাদের মনে করিয়ে দেওয়া হয় শয়তানের ইবাদত না করার নির্দেশ, আর ৩৬:৬১ আয়াতে আল্লাহর ইবাদত করার নির্দেশ। এই আটটি আরবি শব্দে সেই তিরস্কার পূর্ণ হয়। শয়তানের নাম এখানে আর আসেনি, আদাল্লা ক্রিয়ার ভেতরের সর্বনামটি তার দিকেই ফেরে। আয়াত তিনটি নিয়ে এ লেখার নিজস্ব পাঠ হলো, প্রথম দুটি মনে করায় কী চাওয়া হয়েছিল। শেষেরটি মনে করায় এমন কিছু, যা যে কেউ দেখতে পেত: সে এর আগেই কত মানুষের সর্বনাশ করেছে।"
+          },
+          {
+            "en": "One thing needs saying plainly at the start. The verse reports words spoken to those being judged on that Day. It licenses nothing against any living person or community, and it gives nobody the right to point at the people around them as the misled multitude. Who was truly led astray is for Allah to judge. What the verse leaves in the reader's hands is the reader's own next step.",
+            "bn": "শুরুতেই একটি কথা সোজাসুজি বলা দরকার। সেদিন যাদের বিচার হবে, তাদের যা বলা হবে, আয়াত তারই বর্ণনা দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আশপাশের মানুষকে দেখিয়ে 'এরাই সেই পথভ্রষ্ট দল' বলার অধিকারও কাউকে দেয় না। আসলে কে পথ হারিয়েছিল, সে বিচার আল্লাহর। পাঠকের হাতে আয়াতটি তুলে দেয় কেবল তাঁর নিজের পরের পদক্ষেপ।"
+          },
+          {
+            "en": "Ibn 'Ashur ties the clause to the words of 36:60, he is to you a clear enemy. The enmity is clear on the evidence of experience: ages and generations witnessed it, he writes, for Satan has never stopped leading people astray in a way too widely known to deny. Al-Baydawi also reads a return to that enmity, and to how openly Satan misleads. Abu as-Su'ud hears something else, a fresh sentence answering an unspoken oath, by Allah, and brought in to sharpen the rebuke. At-Tantawi says it confirms the prohibition and sharpens the rebuke together.",
+            "bn": "ইবন আশূর বাক্যটিকে জুড়ে দেন ৩৬:৬০ আয়াতের 'সে তোমাদের প্রকাশ্য শত্রু' কথাটির সঙ্গে। তাঁর মতে এ শত্রুতা স্পষ্ট হয়েছে অভিজ্ঞতার প্রমাণে। যুগের পর যুগ, প্রজন্মের পর প্রজন্ম এর সাক্ষী, কারণ শয়তান মানুষকে পথভ্রষ্ট করা কখনো থামায়নি, আর তা এত মুখে মুখে জানা যে অস্বীকারের উপায় নেই। বায়যাবীও এখানে সেই শত্রুতার কথায় ফিরে আসা দেখেন, আর দেখেন শয়তান কত প্রকাশ্যে পথ ভোলায়। আবুস সুঊদ শোনেন অন্য কিছু: নতুন এক বাক্য, উহ্য এক কসমের জবাব, 'আল্লাহর কসম', যা আনা হয়েছে তিরস্কারকে আরও কঠিন করতে। তানতাবী বলেন, এতে নিষেধটা জোরালো হয়, তিরস্কারও কঠিন হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Word Jibill Holds",
+          "bn": "জিবিল শব্দের ভেতরে"
+        },
+        "p": [
+          {
+            "en": "Who are the jibill? Mujahid says creation, people who were created, and at-Tabari and as-Sa'di explain the phrase the same way. Qatada says many gatherings, al-Kalbi many nations, and al-Qurtubi, who lists all three, remarks that the meaning is one. An-Nahhas derives the word from jabala Allahu al-khalq, Allah formed creation. On that derivation, we may add, the word for the crowd carries a memory of its Maker. Its sister, al-jibilla, stands in 26:184 and is discussed there. By our own count, the two words occur once each in the Qur'an, in these two verses.",
+            "bn": "জিবিল কারা? মুজাহিদ বলেন, সৃষ্টি, অর্থাৎ সৃষ্ট মানুষ। তাবারী আর সা'দীও কথাটি এভাবেই বোঝান। কাতাদা বলেন বহু সমাবেশ, কালবী বলেন বহু জাতি। কুরতুবী তিনটিই উল্লেখ করে মন্তব্য করেন, অর্থ একই। নাহহাসের মতে শব্দটি এসেছে 'জাবালাল্লাহুল খালক' থেকে, মানে আল্লাহ সৃষ্টিকে গড়েছেন। আমাদের তরফ থেকে যোগ করি, সে হিসাবে ভিড় বোঝানো শব্দটির গায়েই লেগে আছে স্রষ্টার স্মৃতি। এর সহোদর শব্দ আল-জিবিল্লা আছে ২৬:১৮৪ আয়াতে, সেখানেই তার আলোচনা। আমাদের নিজস্ব গণনায় শব্দ দুটি কুরআনে একবার করে এসেছে, এই দুই আয়াতে।"
+          },
+          {
+            "en": "Others hear a mountain, jabal, in it. Al-Alusi quotes ar-Raghib: a huge company, likened to a mountain for its size. At-Tantawi repeats the picture, and ar-Razi looks beneath it, saying that the letters j, b and l are never without a sense of things gathered together. Can the crowd be counted? Ibn 'Atiyya passes on from ad-Dahhak that the smallest jibill is ten thousand, with no limit to the largest. Ar-Razi mentions that figure and says it is not correct. The verse itself gives no number. It says kathiran, many, and leaves it there.",
+            "bn": "কেউ কেউ এ শব্দে শোনেন 'জাবাল', পাহাড়। আলূসী রাগিবের কথা আনেন: এ এক বিশাল দল, আকারের জন্য পাহাড়ের সঙ্গে যার তুলনা। তানতাবীও এই ছবিটি আঁকেন। রাযী আরও গভীরে যান। তাঁর কথায় জীম, বা আর লাম, এ তিন হরফ কোথাও জড়ো হওয়ার অর্থ থেকে খালি নয়। এ ভিড় কি গোনা যায়? ইবন আতিয়্যা দাহহাকের একটি কথা পৌঁছে দেন: সবচেয়ে ছোট জিবিল ১০ হাজার, আর বড়র কোনো সীমা নেই। রাযী সংখ্যাটি উল্লেখ করে বলেন, কথাটা ঠিক নয়। আয়াত নিজে কোনো সংখ্যা দেয় না। সে শুধু বলে কাসীরা, অনেক, তারপর থেমে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Jibillan, Jubulan, Jublan",
+          "bn": "জিবিল্লান, জুবুলান, জুবলান"
+        },
+        "p": [
+          {
+            "en": "Reciters voice the word in several ways. Those of Madinah and 'Asim read jibillan, with kasra on the first two letters and a doubled lam, as in the mushaf in common use. Ibn Kathir the reciter, Hamza and al-Kisa'i read jubulan, with two dammas and a light lam. Abu 'Amr and Ibn 'Amir read jublan, with the middle letter still. For Ya'qub, al-Baghawi reports two dammas and a doubled lam, while al-Biqa'i divides his two transmitters: Ruways with the light lam, Rawh with it doubled.",
+            "bn": "কারীরা শব্দটি একাধিকভাবে পড়েছেন। মদীনার কারীরা আর আসিম পড়েন জিবিল্লান, প্রথম দুই হরফে যের আর লামে তাশদীদ। প্রচলিত মুসহাফেও এটাই আছে। কারী ইবন কাসীর, হামযা আর কিসাঈ পড়েন জুবুলান, দুই হরফে পেশ আর লাম তাশদীদ ছাড়া। আবু আমর আর ইবন আমির পড়েন জুবলান, মাঝের হরফটি সাকিন। ইয়াকুবের পাঠ হিসেবে বাগাভী জানান দুই পেশ আর তাশদীদওয়ালা লাম। বিকাঈ তাঁর দুই বর্ণনাকারীকে আলাদা করেন: রুওয়াইসের বর্ণনায় লাম তাশদীদ ছাড়া, রাওহের বর্ণনায় তাশদীদসহ।"
+          },
+          {
+            "en": "At-Tabari calls jibillan, jubulan and jublan well-known dialect forms, yet says he likes only the first two in recitation, because most reciters of the great cities follow them. An-Nahhas finds jibillan the clearest, since all, he says, agree on al-jibilla in 26:184. Those preferences are theirs, and this article ranks none of the readings. Al-Baghawi lists them without choosing and says all are dialect forms for creation and company. On the sense, then, nothing is at stake between them: however the word is voiced, a great many people were led astray.",
+            "bn": "তাবারী জিবিল্লান, জুবুলান আর জুবলান তিনটিকেই আরবদের পরিচিত রূপ বলেন। তবু তিলাওয়াতে তিনি পছন্দ করেন কেবল প্রথম দুটি, কারণ বড় শহরগুলোর অধিকাংশ কারী সেভাবেই পড়েন। নাহহাসের কাছে জিবিল্লান সবচেয়ে স্পষ্ট, কারণ তাঁর কথায় ২৬:১৮৪ আয়াতের আল-জিবিল্লা নিয়ে সবাই একমত। এ পছন্দ তাঁদের নিজেদের, এ লেখা কোনো পাঠকে কোনোটির উপরে রাখে না। বাগাভী কোনোটি বেছে না নিয়ে পাঠগুলো উল্লেখ করেন, আর বলেন সবগুলোই সৃষ্টি ও দল বোঝানোর ভিন্ন ভিন্ন রূপ। অর্থের দিক থেকে তাই কোনো টানাপোড়েন নেই। যেভাবেই পড়া হোক, কথা একটাই: বহু মানুষকে পথভ্রষ্ট করা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turned Away, or Held Back",
+          "bn": "মুখ ফেরানো, নয়তো আটকে রাখা"
+        },
+        "p": [
+          {
+            "en": "What did Satan do to them? At-Tabari, wording it as Allah's own speech, explains that he turned many away from obeying Me and from holding Me alone as God, until they worshipped him and took gods besides Me. Al-Qurtubi's gloss is a single verb, he lured. Al-Alusi says the act is ascribed to Satan because he is the one who directly does the luring, and al-Biqa'i names the means, whispering. How little a whisper can compel is told in 14:22, where Satan says he only called and they answered.",
+            "bn": "শয়তান তাদের কী করেছিল? তাবারী কথাটা আল্লাহর উক্তি হিসেবেই বুঝিয়ে দেন: সে তোমাদের অনেককে আমার আনুগত্য থেকে, আমাকে একমাত্র ইলাহ মানা থেকে ফিরিয়ে রেখেছে। শেষে তারা তারই ইবাদত করেছে, আর আমাকে ছেড়ে অন্য উপাস্য ধরেছে। কুরতুবীর ব্যাখ্যা একটিমাত্র ক্রিয়া: সে ফুসলিয়েছে। আলূসী বলেন, কাজটি শয়তানের নামে বলা হয়েছে, কারণ ফুসলানোর কাজটা সরাসরি সে-ই করে। উপায়টার নাম দেন বিকাঈ: কুমন্ত্রণা। কুমন্ত্রণার জোর কত কম, সে কথা আছে ১৪:২২ আয়াতে। সেখানে শয়তান নিজেই বলে, সে কেবল ডেকেছিল, আর তারা সাড়া দিয়েছিল।"
+          },
+          {
+            "en": "Ar-Razi sees two methods. One is to turn a person round completely: Satan bids some to leave the worship of Allah and worship another. Where he cannot manage that, he bids them worship Allah for the sake of something else, such as leadership or standing. Ar-Razi calls this second method a blocking that leads to the first, since a person who got that prize would leave Allah and go after it. The second road, we may add, runs straight through good deeds. Someone who would never bow to an idol can still ask whom a good deed is for.",
+            "bn": "রাযী দেখেন দুটি কৌশল। একটি হলো মানুষকে পুরোপুরি উল্টো দিকে ঘুরিয়ে দেওয়া: কাউকে কাউকে সে বলে আল্লাহর ইবাদত ছেড়ে অন্যের ইবাদত করতে। যেখানে তা পারে না, সেখানে বলে আল্লাহর ইবাদতই করো, তবে অন্য কিছুর জন্য, যেমন নেতৃত্ব বা মানমর্যাদা। দ্বিতীয় কৌশলকে রাযী বলেন এমন এক বাধা, যা শেষে প্রথমটিতেই নিয়ে যায়। কারণ সেই জিনিস হাতে পেলে মানুষটি আল্লাহকে ছেড়ে তার পেছনেই ছুটত। আমাদের তরফ থেকে একটি কথা যোগ করি: এই দ্বিতীয় রাস্তা গেছে ভালো কাজের ভেতর দিয়েই। মূর্তির সামনে যিনি কখনো মাথা নোয়াবেন না, তিনিও নিজেকে জিজ্ঞেস করতে পারেন, ভালো কাজটা আসলে কার জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Firm as Mountains, Yet Moved",
+          "bn": "পাহাড়ের মতো অটল, তবু টলে গেল"
+        },
+        "p": [
+          {
+            "en": "Al-Biqa'i draws something more from the mountain. A human being is stubborn and high in ambition once he wants a thing, he says, so the word pictures great nations, like mountains in the strength of their resolve and hard to lead. Satan toyed with them all the same. Glory be to Him who gave him that ability, al-Biqa'i adds, for otherwise his plotting is very weak; the Qur'an says as much in 4:76. He also explains the emphatic opening: the thing is hardly believable, because the harm of that road is so plain.",
+            "bn": "পাহাড়ের ছবি থেকে বিকাঈ আরও কিছু বের করে আনেন। তাঁর কথায়, মানুষ একবার কিছু চাইলে বড় একরোখা, তার আকাঙ্ক্ষাও উঁচু। তাই শব্দটি আঁকে বড় বড় জাতির ছবি, সংকল্পের জোরে যারা পাহাড়ের মতো, যাদের বাগে আনা কঠিন। তবু শয়তান তাদের নিয়ে খেলা করেছে। বিকাঈ বলেন, পবিত্র সেই সত্তা যিনি তাকে এ ক্ষমতা দিয়েছেন, নইলে তার চক্রান্ত খুবই দুর্বল। ৪:৭৬ আয়াতেও কুরআন সে কথাই বলে। বাক্যের শুরুতে এত জোর কেন, তার কারণও তিনি দেন। ব্যাপারটা বিশ্বাস করাই কঠিন, কারণ সে পথের ক্ষতি তো একেবারে সামনে।"
+          },
+          {
+            "en": "Two observations of our own belong here. First, the great number in this verse proves nothing in favour of the road; it is cited as evidence against the one who led people down it. The verse 6:116 warns of following most of those on earth, and its own reflection takes that up. Second, in 28:15 Musa (AS) calls Satan an enemy, one who misleads, and plain. In this passage the same description comes in two parts: 36:60 says plain enemy, and 36:62 says he misled, and shows how many.",
+            "bn": "এখানে আমাদের নিজস্ব দুটি পর্যবেক্ষণ। প্রথমত, এ আয়াতের বিরাট সংখ্যাটি সেই পথের পক্ষে কিছুই প্রমাণ করে না। যে মানুষকে সে পথে নামিয়েছে, সংখ্যাটি আনা হয়েছে তারই বিরুদ্ধে সাক্ষ্য হিসেবে। পৃথিবীর অধিকাংশ মানুষের পিছু নেওয়ার ব্যাপারে ৬:১১৬ সাবধান করে, সে আয়াতের আলোচনায় কথাটি আছে। দ্বিতীয়ত, ২৮:১৫ আয়াতে মূসা (আঃ) শয়তানকে বলেন শত্রু, পথভ্রষ্টকারী, প্রকাশ্য। এখানে সেই একই পরিচয় আসে দুই ভাগে। ৩৬:৬০ বলে প্রকাশ্য শত্রু, আর ৩৬:৬২ বলে সে পথভ্রষ্ট করেছে, কত জনকে করেছে তাও দেখিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Minkum: The Listeners in View",
+          "bn": "মিনকুম: শ্রোতা কারা"
+        },
+        "p": [
+          {
+            "en": "From among you, the verse says; who is you? Ibn 'Ashur takes the address to cover all the people gathered that Day except those of Paradise, who have already been sent ahead to it, and so everyone who strayed, idolaters and others. Ibn 'Atiyya reads it as spoken to the disbelievers in rebuke, and at-Tabari supplies the words O you who associate others with Allah. Abu as-Su'ud narrows it to the later ones among them, the disbelievers of Makkah included: they had seen what was left of the punishments of earlier nations, and took no warning.",
+            "bn": "আয়াত বলছে 'তোমাদের মধ্য থেকে'। এই তোমরা কারা? ইবন আশূরের মতে সম্বোধনটি সেদিন জড়ো হওয়া সব মানুষের প্রতি, কেবল জান্নাতবাসীরা বাদে, যাদের আগেই জান্নাতে পাঠিয়ে দেওয়া হয়েছে। তাই পথভ্রষ্ট সবাই এর মধ্যে পড়ে, মুশরিক হোক বা অন্য কেউ। ইবন আতিয়্যার পাঠে কথাটি কাফিরদের প্রতি তিরস্কার, আর তাবারী সম্বোধনটা খুলে দেন এভাবে: হে মুশরিকরা। আবুস সুঊদ একে সীমিত করেন তাদের পরের দিকের লোকদের মধ্যে, মক্কার কাফিররাও যাদের অন্তর্ভুক্ত। আগের জাতিগুলোর শাস্তির চিহ্ন তারা দেখেছিল, তবু সাবধান হয়নি।"
+          },
+          {
+            "en": "Al-Baghawi fills in the question along the same line: did you not reason about what had reached you, the destruction of past nations through obeying Iblis? Ibn al-Jawzi says nearly the same. Here we notice a thread running through the surah itself. In 36:31 the living are asked whether they have not seen how many generations Allah destroyed before them. In 36:62 the gathered are asked whether they did not reason. On al-Baghawi's reading the evidence is the same both times. The first question comes while an answer can still save, the second when it no longer can.",
+            "bn": "বাগাভী প্রশ্নটা ঠিক এই ধারাতেই পূরণ করেন: ইবলীসের কথা মেনে আগের জাতিগুলো ধ্বংস হয়েছে, সে খবর তো তোমাদের কাছে পৌঁছেছিল, তা কি তোমরা বুঝতে না? ইবনুল জাওযীও প্রায় একই কথা বলেন। এখানে সূরার ভেতরেই একটি সুতা আমাদের চোখে পড়ে। ৩৬:৩১ আয়াতে জীবিতদের জিজ্ঞেস করা হয়, তারা কি দেখেনি তাদের আগে আল্লাহ কত প্রজন্ম ধ্বংস করেছেন? ৩৬:৬২ আয়াতে জড়ো হওয়া মানুষদের জিজ্ঞেস করা হয়, তারা কি বুঝত না? বাগাভীর পাঠ ধরলে দুবারই প্রমাণ একই। প্রথম প্রশ্ন আসে যখন উত্তর দিয়ে এখনো বাঁচা যায়, দ্বিতীয়টি আসে যখন আর যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Had They Reason or Not?",
+          "bn": "বুদ্ধি কি তাদের ছিল?"
+        },
+        "p": [
+          {
+            "en": "A-fa-lam takunu ta'qilun: did you not reason? The verse names no object, and the commentators supply one. At-Tabari: that you ought not to obey your enemy and the enemy of Allah. Al-Qurtubi: his enmity, and that obedience is due to Allah. Abu as-Su'ud allows a wider sense, that they reasoned about nothing at all. As-Sa'di turns reason into an adviser: had you no reason in you to bid you take your Lord, your true protector, as your ally, and to hold you back from befriending your worst enemy? Had you reasoned soundly, he adds, you would not have done it.",
+            "bn": "আফালাম তাকূনূ তা'কিলূন: তোমরা কি তবে বুঝতে না? কী বুঝত না, আয়াত তা বলে দেয় না, তাফসীরকারেরা তা পূরণ করেন। তাবারী বলেন: এটা যে, নিজেদের শত্রু আর আল্লাহর শত্রুকে মানা তোমাদের উচিত নয়। কুরতুবী বলেন: তার শত্রুতা, আর আনুগত্য যে আল্লাহরই প্রাপ্য। আবুস সুঊদ আরও ব্যাপক একটি অর্থের সুযোগ রাখেন, তারা কোনো কিছুই বুঝত না। সা'দী বুদ্ধিকে বানান পরামর্শদাতা। তোমাদের কি এমন বুদ্ধি ছিল না, যা বলত তোমাদের রব, তোমাদের সত্যিকার অভিভাবকের সঙ্গে বন্ধুত্ব করো, আর সবচেয়ে বড় শত্রুকে বন্ধু বানাতে বাধা দিত? তিনি যোগ করেন, বুদ্ধি ঠিক পথে চললে তোমরা এ কাজ করতে না।"
+          },
+          {
+            "en": "Did they have reason and waste it, or lack it? An-Nahhas hears in the question its opposite: you did have reason, said in rebuke, just as did I not charge you means I did. Al-Biqa'i agrees that Allah had given them minds, and what minds, and an-Nasafi says they are rebuked for leaving the benefit of reason untaken. Ibn 'Ashur looks at the extra verb takunu, you were, and finds a hint that reason had never taken shape in them. We leave the two readings side by side. What people in the Fire say of themselves comes in 67:10.",
+            "bn": "বুদ্ধি কি তাদের ছিল আর তারা তা নষ্ট করেছে, নাকি ছিলই না? নাহহাস প্রশ্নের ভেতরে শোনেন তার উল্টো কথা: তোমাদের তো বুদ্ধি ছিলই। বলা হচ্ছে তিরস্কার করে, যেমন 'আমি কি নির্দেশ দিইনি' মানে আমি নির্দেশ দিয়েছিলামই। বিকাঈও বলেন, আল্লাহ তাদের বুদ্ধি দিয়েছিলেন, আর সে কী বুদ্ধি! নাসাফীর কথায় তিরস্কারটা এজন্য যে, বুদ্ধি থেকে উপকার নেওয়া তারা ছেড়ে দিয়েছিল। ইবন আশূর দেখেন বাড়তি ক্রিয়াটি, 'তাকূনূ', তোমরা ছিলে। তাঁর কাছে এতে ইঙ্গিত আছে, বুদ্ধি তাদের ভেতরে গড়েই ওঠেনি। দুটি পাঠ আমরা পাশাপাশি রেখে দিই। আগুনের অধিবাসীরা নিজেদের সম্পর্কে কী বলবে, তা আছে ৬৭:১০ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Minds the Question Passes By",
+          "bn": "যাদের এ প্রশ্ন করা হয় না"
+        },
+        "p": [
+          {
+            "en": "This rebuke is not about illness or disability. Someone living with a mental illness, someone who finds learning hard, someone whose memory fades with age: none is blamed here for that, and nobody should turn these words on them. The same mercy is in a general narration, which no commentary read here attaches to the verse. In Sunan Abi Dawud (4403), from 'Ali (RA), the Prophet ﷺ names three whose deeds are not recorded: the sleeper until waking, the child until maturity, and the one who has lost their reason, until it returns. Abu Dawud gives no grading; another version, he notes, adds older people whose minds are failing.",
+            "bn": "এ তিরস্কার কোনো অসুস্থতা বা প্রতিবন্ধিতা নিয়ে নয়। কেউ মানসিক অসুস্থতা নিয়ে দিন কাটাচ্ছেন, কারও জন্য শেখা কঠিন, বয়সের সঙ্গে কারও স্মৃতি ঝাপসা হয়ে আসছে। এখানে সেজন্য তাঁদের কাউকে দোষ দেওয়া হয়নি, এ কথা তাঁদের দিকে ছুড়ে দেওয়াও কারও উচিত নয়। একই মমতার কথা আছে এক সাধারণ হাদীসে, যদিও এখানে পড়া কোনো তাফসীর সেটিকে এ আয়াতের সঙ্গে জোড়েনি। সুনান আবু দাউদে (৪৪০৩) আলী (রাঃ) থেকে বর্ণিত, নবী ﷺ তিনজনের কথা বলেছেন, যাদের আমল লেখা হয় না: ঘুমন্ত মানুষ, জেগে ওঠা পর্যন্ত; শিশু, বালেগ হওয়া পর্যন্ত; আর যিনি বোধশক্তি হারিয়েছেন, তা ফিরে আসা পর্যন্ত। আবু দাউদ এর কোনো মান উল্লেখ করেননি। তিনি জানান, আরেকটি বর্ণনায় এমন বৃদ্ধ মানুষের কথাও আছে, যাঁর বোধশক্তি ক্ষীণ হয়ে আসছে।"
+          },
+          {
+            "en": "One more report needs only a mention. Ibn Kathir passes on from at-Tabari a narration of Abu Hurayra (RA), raised to the Prophet ﷺ, about the Day of Resurrection, in which these verses are recited. One narrator in its chain is left unnamed, which is a weakness, so we give only its topic. No commentary read here attaches any other hadith to this verse, and none reports an occasion for its revelation. What it says, it says through its own eight words and the scene around them.",
+            "bn": "আরেকটি বর্ণনার শুধু উল্লেখই যথেষ্ট। ইবন কাসীর তাবারীর সূত্রে আবু হুরায়রা (রাঃ)-এর একটি বর্ণনা আনেন, যা নবী ﷺ পর্যন্ত পৌঁছানো হয়েছে। বিষয় কিয়ামতের দিন, আর তাতে এ আয়াতগুলো পড়া হয়। তার সূত্রে একজন বর্ণনাকারীর নাম বলা নেই, আর সেটি একটি দুর্বলতা। তাই আমরা শুধু বিষয়টুকুই জানালাম। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে আর কোনো হাদীস জোড়েনি, নাযিলের কোনো বিশেষ উপলক্ষও জানায়নি। আয়াত যা বলার, নিজের আটটি শব্দ আর চারপাশের দৃশ্য দিয়েই বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reasoning While It Helps",
+          "bn": "সময় থাকতে বুঝে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Satan's part does not erase a person's own. The verb adalla lays the misleading on its author, while the question, did you not reason, leaves those addressed with the choice they made. Yet, as we read it, the verse does not mock anyone who was deceived, and someone cheated or harmed by another person is not on trial here. For the living, the way back is open. Whoever followed a wrong road can still leave it today: 39:53 tells those who went to excess against themselves not to despair of Allah's mercy.",
+            "bn": "শয়তানের ভূমিকা মানুষের নিজের দায় মুছে দেয় না। আদাল্লা ক্রিয়াটি পথ ভোলানোর দায় রাখে তার উপর, যে ভুলিয়েছে। আর 'তোমরা কি বুঝতে না' প্রশ্নটি যাদের করা হচ্ছে, তাদের সামনে রাখে তাদের নিজেদের বেছে নেওয়া পথ। তবু আমাদের পাঠে, যিনি প্রতারিত হয়েছেন তাঁকে এ আয়াত বিদ্রূপ করে না। অন্য মানুষের হাতে যিনি ঠকেছেন বা কষ্ট পেয়েছেন, এখানে বিচার তাঁর নয়। যাঁরা বেঁচে আছেন, তাঁদের জন্য ফেরার পথ খোলা। ভুল পথে গিয়ে থাকলেও সে পথ আজই ছাড়া যায়। নিজেদের উপর যারা বাড়াবাড়ি করেছে, ৩৯:৫৩ তাদের বলে আল্লাহর রহমত থেকে নিরাশ না হতে।"
+          },
+          {
+            "en": "How does one reason in the way this verse asks? Ibn 'Ashur describes it under these verses, and says 36:62 may be pointing to it. Watch where the deeds suggested by whispering end, suspect them, and hold them up to the counsel of prophets and the wise; their ends prove ruinous, and the pattern, repeated in you and in others, shows that the whisperer is an enemy. For a reader today, we would put it as a small habit. Before following a strong pull, ask where it led last time, and where it led others. Then ask Allah for help, and take the other road.",
+            "bn": "এ আয়াত যেভাবে বুঝতে বলে, সেভাবে বোঝা যায় কী করে? ইবন আশূর এ আয়াতগুলোর আলোচনায় পথটা দেখান, আর বলেন, ৩৬:৬২ হয়তো এদিকেই ইঙ্গিত করছে। কুমন্ত্রণা যে কাজের দিকে টানে, তার শেষ কোথায় তা লক্ষ করুন, তাকে সন্দেহের চোখে দেখুন, নবীদের ও জ্ঞানীদের উপদেশের সঙ্গে মিলিয়ে নিন। দেখবেন পরিণাম সর্বনাশা। নিজের আর অন্যদের জীবনে একই ঘটনা বারবার ঘটতে দেখলে বোঝা যায়, কুমন্ত্রণাদাতা আসলে শত্রু। আজকের পাঠকের জন্য আমরা একে ছোট একটি অভ্যাস হিসেবে বলব। কোনো জোরালো টানের পিছু নেওয়ার আগে জিজ্ঞেস করুন, গতবার এটা আমাকে কোথায় নিয়েছিল, অন্যদেরই বা কোথায় নিয়েছে। তারপর আল্লাহর কাছে সাহায্য চান, আর অন্য পথটা ধরুন।"
+          }
+        ]
+      }
+    ]
+  },
   "36:63": {
     "sections": [
       {

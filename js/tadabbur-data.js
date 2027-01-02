@@ -83855,6 +83855,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When others measure by wealth, answer with your faith: say calmly that Allah is your Lord and that you set no one beside Him, whether you have much or little.",
     "lessonBn": "অন্যেরা যখন সম্পদ দিয়ে মাপে, আপনি জবাব দিন ঈমান দিয়ে। হাতে বেশি থাকুক বা কম, শান্তভাবে বলুন, আল্লাহই আমার রব, আমি তাঁর সঙ্গে কাউকে শরিক করি না।"
+  },
+  "36:62": {
+    "reflectionEn": "On that Day the charge is followed by evidence. He had already led so many of you astray; did you not reason? Others had been deceived before that crowd. The stories were known, the ruins were visible, the ends had been seen. What was missing was one honest pause between the whisper and the step. I am reading this while the pause is still mine to take. The pull I feel today has probably fooled me before, and others before me. Large numbers never made it safe. If I was misled once, this verse does not mock me; it hands me the question early, while answering it can still change where I go. Where did this road lead the last time I took it?",
+    "reflectionBn": "সেদিন নির্দেশ মনে করিয়ে দেওয়ার পরই আসবে প্রমাণ। সে তো তোমাদের কত মানুষকে আগেই পথভ্রষ্ট করেছে, তোমরা কি বুঝতে না? সেই ভিড়ের আগেও অনেকে প্রতারিত হয়েছিল। কাহিনিগুলো জানা ছিল, ধ্বংসের চিহ্ন চোখের সামনে ছিল, পরিণামও দেখা হয়ে গিয়েছিল। ছিল না শুধু কুমন্ত্রণা আর পা বাড়ানোর মাঝখানে একবার সৎভাবে থেমে যাওয়া। আমি এ আয়াত পড়ছি এমন সময়ে, যখন থামার সুযোগ এখনো আমার হাতে। আজ যে টান টের পাচ্ছি, তা হয়তো আগেও আমাকে ঠকিয়েছে, আমার আগে অন্যদেরও। দলে ভারী হওয়ায় কোনো ভুল পথ কখনো নিরাপদ হয়ে যায়নি। একবার পথ ভুলে থাকলে এ আয়াত আমাকে বিদ্রূপ করে না। প্রশ্নটা সে আগেভাগেই আমার হাতে তুলে দেয়, যখন উত্তর দিলে গন্তব্য এখনো বদলাতে পারে। গতবার এ পথে হেঁটে আমি কোথায় পৌঁছেছিলাম?",
+    "pointsEn": [
+      "Which pull in my life has already shown me where it ends, and why do I keep treating it as new?",
+      "Have I ever felt safe in a wrong simply because so many people were doing it?",
+      "When I do something good, whose eyes am I hoping will notice it?",
+      "Is there someone who was misled whom I have mocked, when I could have helped them find the way back?",
+      "What would one honest pause look like today, before the step I usually take without thinking?"
+    ],
+    "pointsBn": [
+      "আমার জীবনের কোন টানটা আগেই দেখিয়ে দিয়েছে তার শেষ কোথায়? তবু কেন প্রতিবার তাকে নতুন বলে ধরে নিই?",
+      "অনেকে করছে, শুধু এই কারণে কি কোনো অন্যায়ের ভেতরে আমি কখনো নিশ্চিন্ত বোধ করেছি?",
+      "ভালো কিছু করার সময় আমি মনে মনে কার চোখে পড়ার আশা করি?",
+      "পথ ভুল করা কাউকে কি আমি বিদ্রূপ করেছি, অথচ ফেরার পথটা খুঁজে পেতে তাকে সাহায্য করতে পারতাম?",
+      "যে পা আমি রোজ না ভেবেই বাড়াই, আজ তার আগে একবার সৎভাবে থামলে সেটা কেমন হবে?"
+    ],
+    "lessonEn": "Satan has misled many before you, and where his road ends is no secret. Use the mind Allah gave you, and stop to look before you follow.",
+    "lessonBn": "আপনার আগে বহু মানুষকে শয়তান পথ ভুলিয়েছে, তার পথের শেষ কোথায় তা আর গোপন নেই। আল্লাহর দেওয়া বুদ্ধি কাজে লাগান, পিছু নেওয়ার আগে থেমে দেখে নিন।"
   }
 };
 
