@@ -3398,5 +3398,149 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "75:40": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Argument Comes to Rest",
+          "bn": "যুক্তি এসে যেখানে থামে"
+        },
+        "p": [
+          {
+            "en": "A-laysa dhalika bi-qadirin 'ala an yuhyiya al-mawta: is not that One able to give life to the dead? Seven Arabic words close Surah al-Qiyamah, and they open no new subject. Tantawi says the sentence stands like the conclusion after the premises and the proofs. Ibn 'Ashur says much the same: it falls where the result of an argument falls. The premises are the three verses before it, with the drop, the clot and the pair. The articles on 75:36 and 75:37 walk through those steps, so this one stays with the last line.",
+            "bn": "আ লাইসা যালিকা বিকাদিরিন আলা আন ইউহইয়িয়াল মাওতা: তিনি কি মৃতকে জীবন দিতে সক্ষম নন? সাতটি আরবি শব্দে সূরা কিয়ামাহ শেষ হয়, আর তাতে নতুন কোনো প্রসঙ্গ আসে না। তানতাবী বলেন, ভূমিকা আর দলিলের পর সিদ্ধান্ত যেমন আসে, বাক্যটির জায়গা ঠিক তেমন। ইবন আশূরের কথাও প্রায় একই: যুক্তির ফল যেখানে বসে, বাক্যটি সেখানে বসেছে। ভূমিকা হলো আগের তিনটি আয়াত, যেখানে আছে শুক্রবিন্দু, রক্তপিণ্ড আর নর-নারীর জোড়া। সেই ধাপগুলোর কথা ৭৫:৩৬ ও ৭৫:৩৭ আয়াতের আলোচনায় আছে। এখানে আমরা শেষ লাইনটির কাছেই থাকব।"
+          },
+          {
+            "en": "Al-Biqa'i hears one hesitation still waiting to be met. The workmanship of the human being has shown that such a creature is not simply neglected. Yet someone might hold back, supposing that the power to act is missing once death has come. The closing question is aimed at that pause. At-Tabari spells out what it claims: the One who made this human from a drop, then a clot, until he was a well-formed person, is able to give the dead life after their dying and bring them into being as they were before it. The verse answers a doubt. It licenses nothing against any living person or community.",
+            "bn": "বিকাঈ এখানে একটি দ্বিধার আওয়াজ শোনেন, যার জবাব তখনো বাকি। মানুষের গড়ন এত নিখুঁত যে বোঝা যায়, এমন সৃষ্টিকে অবহেলায় ফেলে রাখা হয় না। তবু কেউ থমকে যেতে পারে এই ভেবে যে মৃত্যু এসে গেলে আর কিছু করার ক্ষমতা থাকে না। শেষ প্রশ্নটি সেই থমকে যাওয়াকেই লক্ষ্য করে। এর দাবি কী, তাবারী তা খুলে বলেন। যিনি এই মানুষকে এক বিন্দু থেকে, তারপর রক্তপিণ্ড থেকে গড়ে তুললেন, শেষে সে হলো পূর্ণাঙ্গ মানুষ, তিনি মৃতদের মৃত্যুর পর জীবন দিতে পারেন। মৃত্যুর আগে তারা যেমন ছিল, তেমন করেই আবার অস্তিত্বে আনতে পারেন। আয়াতটি একটি সন্দেহের জবাব দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Is Known by His Work",
+          "bn": "তাঁকে চেনা যায় তাঁর কাজে"
+        },
+        "p": [
+          {
+            "en": "The subject of the question is a pointing word, dhalika, that. The commentators fill it from the verses before. Al-Baghawi says: the One who did this. Al-Qurtubi says: the One who had the power to create this living being from a drop of water. As-Sa'di says: the One who created man and moved him through these different stages. Abu Hayyan uses two words, the Creator, the Proportioner, which take up the two verbs of 75:38. Abu as-Su'ud adds the rank: the One whose affair is immense, who brought about this marvellous making.",
+            "bn": "প্রশ্নটির কর্তা একটি ইশারার শব্দ: যালিকা, অর্থাৎ 'সেই'। কার দিকে ইশারা, তাফসীরকারেরা তা আগের আয়াতগুলো থেকে পূরণ করেন। বাগাভী বলেন, যিনি এ কাজ করেছেন। কুরতুবী বলেন, এক ফোঁটা পানি থেকে এই প্রাণকে সৃষ্টি করার ক্ষমতা যাঁর ছিল। সা'দী বলেন, যিনি মানুষকে সৃষ্টি করে এতসব ভিন্ন ভিন্ন ধাপ পার করিয়েছেন। আবু হাইয়ান দুটি শব্দে বলেন: স্রষ্টা, সুবিন্যস্তকারী। ৭৫:৩৮ আয়াতের দুটি ক্রিয়াই তাতে ফিরে আসে। আবুস সুঊদ যোগ করেন মর্যাদার কথা: যাঁর শান বিরাট, যিনি এই অপূর্ব সৃষ্টি ঘটিয়েছেন।"
+          },
+          {
+            "en": "This observation is our own. The name Allah does not occur in the Arabic text of this surah. Where a title is used, it is Lord, in 75:12, 75:23 and 75:30. In the last verse even that is absent, and He is known only by what He has done. This suits a listener who doubts. Such a person is not asked to begin with a name, but is shown a piece of work, the body they live in, and asked about its Maker.",
+            "bn": "এ পর্যবেক্ষণটি আমাদের নিজেদের। এ সূরার আরবি পাঠে 'আল্লাহ' নামটি আসেনি। যেখানে কোনো উপাধি এসেছে, সেখানে এসেছে 'রব', ৭৫:১২, ৭৫:২৩ ও ৭৫:৩০ আয়াতে। শেষ আয়াতে সেটিও নেই, তাঁকে চেনানো হয়েছে শুধু তাঁর কাজ দিয়ে। যে শ্রোতার মনে সন্দেহ, তার জন্য এটাই মানানসই। তাকে নাম দিয়ে শুরু করতে বলা হয় না। তার সামনে রাখা হয় একটি কাজ, তার নিজেরই শরীর, তারপর জিজ্ঞেস করা হয় এর নির্মাতার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Room Left for a Denial",
+          "bn": "অস্বীকারের জায়গা রেখে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The form is a question wrapped around a negative. As-Samarqandi explains that the wording is a question, while what is meant is to make the hearer acknowledge something: the One who does the like of this is able. As-Sam'ani gives the sense in two words, He is able. Ibn al-Jawzi also takes it as drawing an admission from them, since whoever had power over the beginning has power over the return. The question that closes at-Tin, 95:8, has the same build, and its article explains how such a sentence asks for agreement.",
+            "bn": "বাক্যটির গড়ন একটি নেতিবাচক কথাকে ঘিরে প্রশ্ন। সামারকান্দী বলেন, শব্দে এটি প্রশ্ন, কিন্তু উদ্দেশ্য শ্রোতাকে দিয়ে স্বীকার করানো: যিনি এমন কাজ করেন, তিনি সক্ষম। সামআনী অর্থটা বলেন দুই শব্দে: তিনি সক্ষম। ইবনুল জাওযীও একে স্বীকৃতি আদায়ের প্রশ্ন ধরেন, কারণ শুরু করার ক্ষমতা যাঁর ছিল, ফিরিয়ে আনার ক্ষমতাও তাঁর আছে। সূরা তীনের শেষ প্রশ্ন ৯৫:৮ একই ছাঁচে গড়া। এমন বাক্য কীভাবে সম্মতি চায়, সে আয়াতের আলোচনায় তা খুলে বলা আছে।"
+          },
+          {
+            "en": "Ibn 'Ashur explains why such questions are so often built on the negative of what is meant. It gives listeners room, he says, in case they wish to deny. That room is itself a sign of confidence, for the speaker is sure that the listener cannot deny it. Ibn 'Atiyya hears a sharper edge: a halting of the listener that rebukes him and sets up the proof against him. Abu Hayyan says the rebuke is for whoever denies the raising.",
+            "bn": "যা বোঝানো উদ্দেশ্য, এমন প্রশ্ন প্রায়ই তার উল্টোটার উপর গড়া হয় কেন, ইবন আশূর তা ব্যাখ্যা করেন। তাঁর কথায়, এতে শ্রোতাকে জায়গা দেওয়া হয়, সে চাইলে যেন অস্বীকার করতে পারে। আর এই জায়গা দেওয়াটাই আত্মবিশ্বাসের চিহ্ন, কারণ বক্তা নিশ্চিত যে শ্রোতা অস্বীকার করতে পারবে না। ইবন আতিয়্যা এখানে আরও কড়া সুর শোনেন: শ্রোতাকে থামিয়ে দেওয়া, তাতে তিরস্কারও আছে, দলিল দাঁড় করানোও আছে। আবু হাইয়ান বলেন, তিরস্কারটি তার জন্য, যে পুনরুত্থান অস্বীকার করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Making Is the Stranger?",
+          "bn": "কোন সৃষ্টি বেশি আশ্চর্যের?"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Ashur then weighs the two events against each other. That the human body is created out of nothing is settled, because people witness it. Of the two, he says, this has the better claim to be thought far-fetched. Giving life back to a body after death lies nearer than that, whether the body has stayed whole or has lost some of itself, or most of it. We tend to rank them the other way, and this remark is ours: birth seems ordinary because we see it, and rising seems strange because we have not.",
+            "bn": "এরপর ইবন আশূর দুটি ঘটনাকে পাশাপাশি রেখে ওজন করেন। মানুষের শরীর অস্তিত্বহীনতা থেকে সৃষ্টি হয়, এ কথা প্রতিষ্ঠিত, কারণ মানুষ তা চোখে দেখে। তাঁর কথায়, দুটির মধ্যে অবিশ্বাস্য মনে হওয়ার বেশি হকদার আসলে এটিই। মৃত্যুর পর শরীরে জীবন ফিরিয়ে দেওয়া তার চেয়ে কাছের ব্যাপার, শরীর অক্ষত থাকুক, কিংবা তার কিছু অংশ বা বেশির ভাগই ক্ষয়ে যাক। আমরা সাধারণত উল্টোটা ভাবি। এ মন্তব্য আমাদের নিজেদের: জন্ম চোখে দেখি বলে সাধারণ লাগে, পুনরুত্থান দেখিনি বলে অদ্ভুত লাগে।"
+          },
+          {
+            "en": "Abu as-Su'ud makes the point in a single phrase: giving life to the dead is easier than the beginning by the measure of reason. Al-Alusi repeats it, and ash-Shawkani also calls the return easier than the start. The words by the measure of reason deserve care. As we understand them, they describe how the matter looks to a thinking person, and they do not suggest that anything costs Allah effort. What easier can mean when it is said of Him is a question the commentators discuss at length, and the article on 30:27 sets out their answers.",
+            "bn": "আবুস সুঊদ কথাটা এক টুকরো বাক্যে বলেন: বুদ্ধির মাপে মৃতকে জীবন দেওয়া প্রথমবার সৃষ্টির চেয়ে সহজ। আলূসী একই কথা আবার বলেন, আর শাওকানীও ফিরিয়ে আনাকে শুরু করার চেয়ে সহজ বলেন। 'বুদ্ধির মাপে' কথাটা একটু খেয়াল করে পড়া দরকার। আমরা যেভাবে বুঝি, এতে বলা হয়েছে চিন্তাশীল মানুষের চোখে ব্যাপারটা কেমন দেখায়। আল্লাহর কোনো কিছুতে কষ্ট হয়, এমন ইঙ্গিত এতে নেই। তাঁর বেলায় 'সহজ' বললে কী বোঝায়, তা নিয়ে তাফসীরকারেরা লম্বা আলোচনা করেছেন। তাঁদের জবাবগুলো ৩০:২৭ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From One Man to the Dead",
+          "bn": "একজন থেকে সব মৃতের দিকে"
+        },
+        "p": [
+          {
+            "en": "For much of its length the surah has spoken of man, and some commentators report that certain lines had one man in view. Ibn 'Atiyya says the verses from 75:31 to this one came down about Abu Jahl; the article on 75:31 takes up that question, and he is no measure for judging anyone alive today. Yet the last word of the surah is al-mawta, the dead. Ibn 'Ashur marks the change. After speech that ran on the disbelieving human being, or on one particular disbeliever, the general word turns the sentence into a closing statement, one that holds beyond the case it follows.",
+            "bn": "সূরার বড় অংশ জুড়ে কথা হয়েছে মানুষকে নিয়ে, আর কোনো কোনো তাফসীরকার জানান, এর কিছু লাইনের লক্ষ্য ছিল একজন বিশেষ মানুষ। ইবন আতিয়্যা বলেন, ৭৫:৩১ থেকে এ পর্যন্ত আয়াতগুলো আবু জাহল সম্পর্কে নাযিল হয়েছে। সে প্রশ্নের আলোচনা ৭৫:৩১ আয়াতে আছে, আর আজকের কোনো জীবিত মানুষকে বিচার করার মাপকাঠি সে নয়। অথচ সূরার শেষ শব্দ আল-মাওতা, মৃতরা। বদলটা ইবন আশূর ধরিয়ে দেন। এতক্ষণ কথা চলছিল কাফির মানুষকে নিয়ে, কিংবা নির্দিষ্ট একজন কাফিরকে নিয়ে। তারপর এই ব্যাপক শব্দ এসে বাক্যটিকে বানিয়ে দেয় সমাপনী কথা, যা আগের প্রসঙ্গ ছাড়িয়েও খাটে।"
+          },
+          {
+            "en": "How, and for what? Al-Qurtubi says it means restoring these bodies to their form for the raising, after decay. Al-Biqa'i leaves the manner open: He gives life however He wills, all at once or at successive times. Tantawi names the purpose, that He may repay those who did evil for what they did and repay those who did good with the best. Ibn 'Ashur says of the whole passage that the benefit of giving life again is that a person be repaid for his work.",
+            "bn": "কীভাবে, আর কেন? কুরতুবী বলেন, এর অর্থ এই শরীরগুলো ক্ষয়ে যাওয়ার পর পুনরুত্থানের জন্য আগের গড়নে ফিরিয়ে দেওয়া। বিকাঈ ধরনটা খোলা রাখেন: আল্লাহ যেভাবে চান জীবন দেন, একবারে, অথবা একের পর এক সময়ে। উদ্দেশ্যের কথা বলেন তানতাবী: যারা মন্দ করেছে তাদের কাজের প্রতিফল দেওয়া, আর যারা ভালো করেছে তাদের সবচেয়ে ভালো প্রতিদান দেওয়া। গোটা অংশটি নিয়ে ইবন আশূর বলেন, আবার জীবন দেওয়ার ফায়দা হলো মানুষ তার কাজের প্রতিদান পাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Close Returns to the Opening",
+          "bn": "শেষটা ফিরে যায় শুরুতে"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Ashur also notices a device of style here, in which an ending is sent back to its beginning. The surah opened by rejecting the thought that raising is impossible. It moved through proof, threat and reasoning in many turns, and it arrived at what 75:3 and 75:4 had put forward: does man think We will not gather his bones? Yes, able to set right even his fingertips. Al-Biqa'i sees it too. The end of the surah, he says, has gone back to its start in the most complete way, and its meanings are made whole by it.",
+            "bn": "ইবন আশূর এখানে একটি অলংকারও লক্ষ করেন, যেখানে শেষ কথাকে ফিরিয়ে দেওয়া হয় শুরুর কথায়। সূরা শুরু হয়েছিল এই ধারণা নাকচ করে যে পুনরুত্থান অসম্ভব। তারপর দলিল, হুঁশিয়ারি আর যুক্তির নানা বাঁক পেরিয়ে তা পৌঁছাল সেই কথায়, যা ৭৫:৩ ও ৭৫:৪ আয়াতে আগেই রাখা ছিল: মানুষ কি ভাবে, আমি তার হাড়গুলো একত্র করব না? হ্যাঁ, তার আঙুলের ডগা পর্যন্ত ঠিক করে দিতে সক্ষম। বিকাঈও এটা দেখেন। তিনি বলেন, সূরার শেষ তার শুরুর কাছে পরিপূর্ণভাবে ফিরে এসেছে, আর তাতে এর অর্থগুলো পূর্ণতা পেয়েছে।"
+          },
+          {
+            "en": "Ar-Razi, in his comment on 75:36 to 75:40, counts two proofs in that return. The first is 75:36. To give people ability, means and mind and then leave them without command would not befit Allah's wisdom. And command, he reasons, befits the Generous, the Merciful only if there is an abode of reward and a raising. The second argues from the first creation to its repetition: is not the One who brought these things into being able to bring them back? As we read them, one proof leans on wisdom and the other on power.",
+            "bn": "৭৫:৩৬ থেকে ৭৫:৪০ আয়াতের ব্যাখ্যায় রাযী এই ফিরে আসার মধ্যে দুটি দলিল গোনেন। প্রথমটি ৭৫:৩৬। মানুষকে সামর্থ্য, উপকরণ আর বুদ্ধি দিয়ে কোনো আদেশ ছাড়াই ছেড়ে দেওয়া আল্লাহর হিকমতের সঙ্গে মানায় না। আর তাঁর যুক্তিতে, যিনি মহানুভব ও দয়ালু, তাঁর পক্ষে আদেশ দেওয়া তখনই মানায়, যখন প্রতিদানের একটি আবাস আর পুনরুত্থান থাকে। দ্বিতীয় দলিলটি প্রথম সৃষ্টি থেকে পুনরায় সৃষ্টির দিকে যায়: যিনি এসব অস্তিত্বে এনেছেন, তিনি কি আবার ফিরিয়ে আনতে সক্ষম নন? আমরা যেভাবে পড়ি, একটি দলিলের ভর হিকমতের উপর, অন্যটির ক্ষমতার উপর।"
+          },
+          {
+            "en": "One difference between the two ends is worth noticing, and this too is our observation. In 75:4 the surah answers its own question at once: bala, yes. Here it asks, and then it is over. No yes follows in the text. The commentators write it in themselves. As-Sa'di answers, yes, He has power over all things; al-Muyassar and Tantawi answer that He is surely able. The last reply of Surah al-Qiyamah is left for the one who is reciting it, or hearing it recited.",
+            "bn": "দুই প্রান্তের একটি পার্থক্য খেয়াল করার মতো, আর এটিও আমাদের নিজেদের পর্যবেক্ষণ। ৭৫:৪ আয়াতে সূরা নিজের প্রশ্নের জবাব সঙ্গে সঙ্গে নিজেই দেয়: বালা, হ্যাঁ। এখানে সূরা প্রশ্ন করে, তারপর শেষ হয়ে যায়। পাঠে কোনো 'হ্যাঁ' আসে না। তাফসীরকারেরা সেটা নিজেরাই লিখে দেন। সা'দী জবাব দেন, হ্যাঁ, তিনি সবকিছুর উপর ক্ষমতাবান। মুয়াসসার আর তানতাবী বলেন, নিশ্চয়ই তিনি তা করতে সক্ষম। সূরা কিয়ামাহর শেষ জবাবটি রেখে দেওয়া হয়েছে তার জন্য, যে এটি পড়ছে বা শুনছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer From the Rooftop",
+          "bn": "ছাদের উপর থেকে একটি জবাব"
+        },
+        "p": [
+          {
+            "en": "A worshipper's reply to this verse is reported. In Abu Dawud's Sunan (884), Musa ibn Abi 'A'ishah tells of a man who used to pray on the roof of his house. Whenever he recited this verse, he would answer it by glorifying Allah and saying yes. People asked him about it, and he said he had heard it from the Messenger of Allah ﷺ. In the text read here Abu Dawud gives the report no grading. So, like the article on 75:37, we leave its wording unquoted and rest nothing on it.",
+            "bn": "এ আয়াতের পর একজন নামাযীর জবাবের কথা বর্ণিত আছে। আবু দাউদের সুনানে (৮৮৪) মুসা ইবন আবী আয়েশা এমন এক ব্যক্তির কথা জানান, যিনি তাঁর ঘরের ছাদে নামায পড়তেন। এ আয়াত পড়লেই তিনি জবাবে আল্লাহর পবিত্রতা ঘোষণা করতেন আর হ্যাঁ বলতেন। লোকেরা তাঁকে এ বিষয়ে জিজ্ঞেস করলে তিনি জানান, এটি তিনি রাসূলুল্লাহ ﷺ-এর কাছ থেকে শুনেছেন। এখানে পড়া পাঠে আবু দাউদ বর্ণনাটির কোনো মান উল্লেখ করেননি। তাই ৭৫:৩৭ আয়াতের আলোচনার মতো এখানেও আমরা এর ভাষা উদ্ধৃত করছি না, এর উপর কিছু দাঁড়ও করাচ্ছি না।"
+          },
+          {
+            "en": "Ibn Kathir quotes the report under this verse and notes that Abu Dawud alone transmits it and leaves the man, whom he calls a Companion, unnamed. A second report in the Sunan (887), from Abu Hurayrah (RA), covers the endings of three surahs, this one among them. It rests on a Bedouin left unnamed in the chain, and the article on 95:8 tells it. At-Tabari also passes on, from Qatada, a report about the Prophet's ﷺ practice at this verse, with the words it was mentioned to us. It gives no chain reaching him, so nothing here is built on it.",
+            "bn": "ইবন কাসীর এ আয়াতের অধীনে বর্ণনাটি আনেন। তিনি জানান, এটি একা আবু দাউদই বর্ণনা করেছেন, আর লোকটির নাম দেননি, যাঁকে ইবন কাসীর সাহাবী বলেন। আবু দাউদের সুনানে দ্বিতীয় একটি বর্ণনাও আছে (৮৮৭), আবু হুরায়রা (রাঃ) থেকে। তাতে তিনটি সূরার শেষ নিয়ে কথা, এ সূরাও তার একটি। এর ভর একজন বেদুঈনের উপর, সনদে যাঁর নাম বলা হয়নি। ৯৫:৮ আয়াতের আলোচনায় সেটি আছে। তাবারী কাতাদা থেকেও এ আয়াতে নবী ﷺ-এর আমল নিয়ে একটি বর্ণনা আনেন, 'আমাদের কাছে উল্লেখ করা হয়েছে' কথাটি দিয়ে। এতে নবী ﷺ পর্যন্ত কোনো সনদ দেওয়া নেই, তাই এর উপর এখানে কিছু দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "The same habit is reported of Ibn 'Abbas (RA). Ibn Kathir relays from Ibn Abi Hatim that he passed by this verse and said: glory be to You, and yes. Al-Qurtubi cites from ath-Tha'labi a wider saying of his, that whoever recites the surah to its end should say: glory be to You, O Allah, yes. In Ibn al-Jawzi the words are only: O Allah, yes. The wordings differ, and we do not choose between them. Nothing here is a ruling for prayer; that is a question for the scholars you learn from. Nor is anyone blamed for saying these words, or for not saying them.",
+            "bn": "একই অভ্যাসের কথা ইবন আব্বাস (রাঃ) সম্পর্কেও বর্ণিত। ইবন কাসীর ইবন আবী হাতিম থেকে আনেন, তিনি এ আয়াত পার হওয়ার সময় বলেছিলেন: আপনি পবিত্র, হ্যাঁ। কুরতুবী সা'লাবী থেকে তাঁর আরও ব্যাপক একটি কথা আনেন: যে এ সূরা শেষ পর্যন্ত পড়ে, সে যেন বলে, হে আল্লাহ, আপনি পবিত্র, হ্যাঁ। ইবনুল জাওযীর কাছে কথাটি শুধু এটুকু: হে আল্লাহ, হ্যাঁ। শব্দগুলো ভিন্ন ভিন্ন, আমরা এর কোনোটিকে বেছে নিচ্ছি না। এখানে নামাযের কোনো বিধান দেওয়া হচ্ছে না। সে প্রশ্ন আপনি যে আলিমদের কাছে শেখেন তাঁদের কাছে রাখুন। কেউ কথাগুলো বললে বা না বললে, কাউকেই দোষ দেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saying Yes Beside a Grave",
+          "bn": "কবরের পাশে দাঁড়িয়ে হ্যাঁ বলা"
+        },
+        "p": [
+          {
+            "en": "What follows is our own reflection. The reply Ibn Kathir relays from Ibn 'Abbas (RA) has two parts, and their order is worth noticing. Subhanaka comes first and clears Allah of every lack, and the lack this question brings to mind is inability. Bala comes second and undoes the negative in the question: not that He is unable, but that He is able. So the reciter honours Him, then agrees with Him. Said that way, the last line of the surah becomes a moment of conversation.",
+            "bn": "এরপরের কথাগুলো আমাদের নিজেদের ভাবনা। ইবন কাসীর ইবন আব্বাস (রাঃ) থেকে যে জবাবটি এনেছেন, তার দুটি ভাগ আছে, আর তাদের ক্রমটা খেয়াল করার মতো। আগে আসে সুবহানাকা, যা আল্লাহকে সব অপূর্ণতা থেকে পবিত্র ঘোষণা করে। আর এ প্রশ্নে যে অপূর্ণতার কথা মনে আসে, তা হলো অক্ষমতা। পরে আসে বালা, যা প্রশ্নের ভেতরের 'না'-কে উল্টে দেয়: তিনি অক্ষম নন, তিনি সক্ষম। পাঠক তাই আগে তাঁর মহিমা বলে, তারপর তাঁর কথায় সায় দেয়। এভাবে বললে সূরার শেষ লাইনটি হয়ে ওঠে এক মুহূর্তের কথোপকথন।"
+          },
+          {
+            "en": "The people questioned here are those who denied the raising as the Qur'an was being revealed. The verse speaks of them, and it is no tool for cornering someone whose doubt is honest. Its own way is to point at something already seen, and ask. Nor does it scold anyone who mourns. The dead is a wide word, and it holds the people we have lost, whether or not there is a grave to visit. Tears for them deny nothing in this verse; they can fall while the tongue says yes.",
+            "bn": "এখানে যাদের প্রশ্ন করা হচ্ছে, তারা কুরআন নাযিলের সময় পুনরুত্থান অস্বীকার করত। আয়াতটি তাদের কথাই বলে। যার মনে সত্যিকারের দ্বিধা আছে, তাকে কোণঠাসা করার হাতিয়ার এটি নয়। এর নিজের পথ হলো চোখে দেখা একটা জিনিসের দিকে দেখিয়ে প্রশ্ন করা। শোকার্ত কাউকেও এটি বকে না। 'মৃত' কথাটা ব্যাপক, আমরা যাঁদের হারিয়েছি তাঁরাও এর ভেতরে আছেন, দেখতে যাওয়ার মতো কবর থাকুক বা না থাকুক। তাঁদের জন্য চোখের পানি এ আয়াতের কিছুই অস্বীকার করে না। মুখে 'হ্যাঁ' বলতে বলতেও সে পানি ঝরতে পারে।"
+          },
+          {
+            "en": "The verse gives no date and does not say how it will feel to rise. It gives one thing to hold, to a mourner and to anyone afraid of dying: the One being asked about has made each of us once already, from very little. So say the yes if you wish, and let the day carry it. Make du'a for the one who has gone. Return what you were trusted with, and ask pardon where you owe it, since the commentators tie this raising to being repaid. And when your own beginning next seems ordinary to you, look at it again. It is the evidence the surah chose.",
+            "bn": "আয়াতটি কোনো তারিখ দেয় না, উঠে দাঁড়াতে কেমন লাগবে তাও বলে না। শোকার্ত মানুষকে, আর মৃত্যুকে যে ভয় পায় তাকেও, এটি ধরে রাখার মতো একটা জিনিস দেয়: যাঁর কথা জিজ্ঞেস করা হচ্ছে, তিনি আমাদের প্রত্যেককে একবার বানিয়েছেন, খুব সামান্য থেকে। তাই চাইলে 'হ্যাঁ' বলুন, আর দিনটাকে সেই কথা বইতে দিন। যিনি চলে গেছেন, তাঁর জন্য দোয়া করুন। কারও আমানত থাকলে ফিরিয়ে দিন, কারও কাছে দোষ থাকলে মাফ চেয়ে নিন, কারণ তাফসীরকারেরা এই ওঠানোকে প্রতিদানের সঙ্গে জুড়ে দেন। আর নিজের শুরুটা আবার যখন সাধারণ মনে হবে, আরেকবার তাকান। সূরাটি প্রমাণ হিসেবে সেটাকেই বেছে নিয়েছে।"
+          }
+        ]
+      }
+    ]
   }
 });

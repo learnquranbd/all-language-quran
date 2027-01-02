@@ -83135,6 +83135,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Watch the small next step, for that is how Satan is followed; and if you have stayed clean, thank Allah's favour for it and look down on no one.",
     "lessonBn": "পরের ছোট্ট পা ফেলার দিকে খেয়াল রাখুন, শয়তানের পিছু নেওয়া এভাবেই শুরু হয়; আর পরিষ্কার থাকতে পারলে আল্লাহর অনুগ্রহের শুকরিয়া করুন, কাউকে ছোট ভাববেন না।"
+  },
+  "75:40": {
+    "reflectionEn": "The surah has taken you back to a drop, then a clot, then a shaped body, then man and woman. Now it asks its last question: is not the One who did that able to give life to the dead? And there it stops. No answer is written after it. The evidence is not far away; you are sitting inside it. Once you were not here, and then you were, and nobody finds that impossible. This word, the dead, also holds people you have loved and lost. The verse does not scold your tears. It only asks who made them the first time, and that One is still able. What do I say when the question reaches me, and how would today look if I meant it?",
+    "reflectionBn": "সূরাটি আপনাকে পেছনে নিয়ে গেছে: এক ফোঁটা পানি, তারপর রক্তপিণ্ড, তারপর গড়া শরীর, তারপর নর ও নারী। এবার শেষ প্রশ্ন: যিনি এসব করলেন, তিনি কি মৃতকে জীবন দিতে পারেন না? এখানেই সূরা থেমে যায়। এর পরে কোনো জবাব লেখা নেই। প্রমাণ দূরে কোথাও নয়, আপনি তার ভেতরেই বসে আছেন। একদিন আপনি ছিলেন না, তারপর হলেন, আর এটাকে কেউ অসম্ভব বলে না। 'মৃত' শব্দটার ভেতরে সেই মানুষেরাও আছেন, যাঁদের আপনি ভালোবেসেছেন আর হারিয়েছেন। আয়াতটি আপনার চোখের পানিকে বকা দেয় না। শুধু জিজ্ঞেস করে, প্রথমবার তাঁদের কে বানিয়েছিলেন। তিনি আজও সক্ষম। প্রশ্নটা যখন আমার কাছে পৌঁছায়, আমি কী বলি? আর মন থেকে বললে আজকের দিনটা কেমন হতো?",
+    "pointsEn": [
+      "When I recite a question from Allah, do I stop long enough to answer it, even quietly?",
+      "Why does my own beginning seem ordinary to me, while being raised again seems strange?",
+      "Who comes to mind when I hear the words 'the dead', and what du'a can I make for that person today?",
+      "If I will be raised in order to be repaid, what do I still owe someone that I could return this week?",
+      "How do I speak to someone who is honestly unsure about the life to come: do I give them a reason, or only a scolding?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোনো প্রশ্ন তিলাওয়াত করার সময় আমি কি একটু থামি, মনে মনে হলেও জবাবটা দিই?",
+      "নিজের শুরুটা আমার কাছে এত সাধারণ লাগে, অথচ আবার উঠে দাঁড়ানোটা অদ্ভুত লাগে কেন?",
+      "'মৃত' শব্দটা শুনলে কার কথা মনে পড়ে? আজ তাঁর জন্য কী দোয়া করতে পারি?",
+      "প্রতিদান দেওয়ার জন্যই যদি আমাকে ওঠানো হয়, তবে কার কোন পাওনা এ সপ্তাহেই ফিরিয়ে দিতে পারি?",
+      "পরকাল নিয়ে যার মনে সত্যিই দ্বিধা আছে, তার সঙ্গে আমি কীভাবে কথা বলি? তাকে কি একটা যুক্তি দিই, নাকি শুধু বকুনি?"
+    ],
+    "lessonEn": "Answer this question with your tongue and with your day: the One who made you from so little is able to raise the dead, so live as someone who will meet Him.",
+    "lessonBn": "এ প্রশ্নের জবাব মুখে দিন, দিনের কাজেও দিন। এত সামান্য থেকে যিনি আপনাকে বানিয়েছেন, মৃতকে ওঠাতেও তিনি সক্ষম। তাই এমনভাবে বাঁচুন, যেন তাঁর সঙ্গে দেখা হবেই।"
   }
 };
 
