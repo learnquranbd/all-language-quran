@@ -82317,6 +82317,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Say that Allah has told the truth, learn why you say it, and let your steps agree: follow the way of Ibrahim (AS), with nothing set beside Allah.",
     "lessonBn": "বলুন, আল্লাহ সত্য বলেছেন। কেন বলছেন তা জানুন, আর চলাটাও সে কথার সঙ্গে মিলিয়ে নিন: ইবরাহীম (আঃ)-এর পথে চলুন, আল্লাহর পাশে কিছুই না রেখে।"
+  },
+  "37:99": {
+    "reflectionEn": "A crowd answered his question with a fire. Readers have heard this sentence as spoken before the flames, and as spoken after them, and either way it names neither the fire nor the crowd. I am going to my Lord; He will guide me. Some hear a journey to another land in it, some a journey of deeds, heart and intention. The words themselves say only to whom he is going, and who will show the way. This is one prophet's road, not an order to anyone to leave a home or a family, and it lays no blame on whoever cannot leave a hard place. But the direction can be shared. In what I do today, near or far, am I going to Him?",
+    "reflectionBn": "তাঁর প্রশ্নের জবাব মানুষ দিয়েছিল আগুন দিয়ে। কেউ বুঝেছেন, কথাটা আগুনে ফেলার আগে বলা, কেউ বুঝেছেন পরে। যখনই বলা হোক, এতে আগুনের কথাও নেই, ভিড়ের কথাও নেই। আমি আমার রবের দিকে যাচ্ছি, তিনিই আমাকে পথ দেখাবেন। কেউ এতে শোনেন অন্য এক দেশের দিকে সফর, কেউ শোনেন আমল, অন্তর আর নিয়তের সফর। আয়াতের শব্দ জানায় শুধু এটুকু: তিনি কার দিকে যাচ্ছেন, আর পথ কে দেখাবেন। এ একজন নবীর পথের কথা। কাউকে ঘর বা পরিবার ছাড়ার হুকুম এখানে নেই, আর কঠিন জায়গা ছেড়ে যে যেতে পারে না তার উপর কোনো দোষও নেই। তবে দিকটা আমাদেরও হতে পারে। আজ আমি যা করছি, কাছে থাকি বা দূরে, আমি কি তাঁর দিকেই যাচ্ছি?",
+    "pointsEn": [
+      "If someone asked me today where my life is heading, could I answer with a Who before I answered with a where?",
+      "Which step am I putting off because I want to see the whole road first, when I could ask my Lord to guide me along it?",
+      "When people have hurt me, do my next words circle around them, or can I turn and speak of my Lord?",
+      "I may already know what is right. Do I still ask Him to keep me firm on it?",
+      "Who near me has had to leave a home behind, and what would make them feel less alone this week?"
+    ],
+    "pointsBn": [
+      "আজ কেউ যদি জিজ্ঞেস করে আমার জীবন কোন দিকে যাচ্ছে, জায়গার নাম বলার আগে আমি কি বলতে পারব, কার দিকে যাচ্ছি?",
+      "কোন কাজটা আমি ফেলে রেখেছি শুধু এ জন্য যে পুরো পথটা আগে দেখে নিতে চাই, অথচ রবের কাছে পথ দেখানোর দোয়া করে শুরু করতে পারতাম?",
+      "মানুষ কষ্ট দিলে আমার পরের কথাগুলো কি তাদের ঘিরেই ঘোরে, নাকি মুখ ফিরিয়ে আমার রবের কথা বলতে পারি?",
+      "কোনটা ঠিক, তা হয়তো আমি জানি। তার উপর অটল রাখার জন্য কি এখনো তাঁর কাছে চাই?",
+      "আমার কাছের কাকে ঘর ছেড়ে আসতে হয়েছে? এ সপ্তাহে কী করলে তার একা লাগা একটু কমবে?"
+    ],
+    "lessonEn": "Know whom you are going to, even when you cannot see where the road leads. Turn your deeds and your heart to your Lord, and trust Him to guide the next step.",
+    "lessonBn": "পথ কোথায় গিয়ে ঠেকবে তা দেখা না গেলেও কার দিকে যাচ্ছেন সেটা জেনে রাখুন। আমল আর অন্তর ফিরিয়ে দিন রবের দিকে, আর ভরসা রাখুন, পরের কদম তিনিই দেখাবেন।"
   }
 };
 

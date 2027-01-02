@@ -8299,6 +8299,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:99": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words After the Plot",
+          "bn": "চক্রান্তের পর ছয়টি শব্দ"
+        },
+        "p": [
+          {
+            "en": "The two verses before this one belong to the crowd and to Allah. They say, build a structure and throw him into the blaze (37:97); they intend a plot, and He makes them the lowest (37:98). Now Ibrahim (AS) speaks: wa-qala inni dhahibun ila Rabbi sa-yahdin, and he said, I am going to my Lord; He will guide me. That is six words in Arabic. They do not mention the fire, the idols or the people who built the wall. They hold a traveller, a direction and a Guide.",
+            "bn": "এর আগের দুই আয়াতে কথা বলেছে ভিড়, আর ফয়সালা দিয়েছেন আল্লাহ। তারা বলল, একটা ইমারত বানাও, তারপর তাকে জ্বলন্ত আগুনে ফেলো (৩৭:৯৭)। তারা চক্রান্ত করল, আর তিনি তাদের সবচেয়ে হীন করে দিলেন (৩৭:৯৮)। এবার কথা বলছেন ইবরাহীম (আঃ): ওয়া কালা ইন্নী যাহিবুন ইলা রব্বী সাইয়াহদীন। তিনি বললেন, আমি আমার রবের দিকে যাচ্ছি, তিনিই আমাকে পথ দেখাবেন। আরবিতে মাত্র ছয়টি শব্দ। আগুনের কথা এতে নেই, মূর্তির কথা নেই, দেয়াল যারা তুলেছিল তাদের কথাও নেই। আছে একজন পথিক, একটা দিক, আর তিনি, যিনি পথ দেখাবেন।"
+          },
+          {
+            "en": "As-Sa'di places the sentence at the end of a long effort. They had done to him what they did, and he had established the proof against them and left them without an excuse. Ibn Kathir adds what he had stopped expecting: after all the great signs they had seen, he had given up hope that they would believe. A close relative of this sentence, I am emigrating to my Lord, stands in 29:26, and the reflection there tells of Lut (AS) and the company on the road. This page stays with the wording found here.",
+            "bn": "সা'দীর চোখে কথাটা আসে দীর্ঘ এক চেষ্টার শেষে। তারা তাঁর সঙ্গে যা করার করেছে, আর তিনি তাদের সামনে দলিল দাঁড় করিয়ে দিয়েছেন, ওজর করার কিছু বাকি রাখেননি। ইবন কাসীর যোগ করেন, তিনি কোন আশা ছেড়ে দিয়েছিলেন: এত বড় বড় নিদর্শন দেখার পরও তারা ঈমান আনবে, সে আশা আর ছিল না। এ বাক্যের খুব কাছের একটা বাক্য আছে ২৯:২৬ আয়াতে: আমি আমার রবের দিকে হিজরত করছি। লূত (আঃ) আর পথের সঙ্গীদের কথা সেখানকার আলোচনায় আছে। এ লেখা থাকছে এখানকার শব্দগুলো নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Flames, or After",
+          "bn": "আগুনের আগে, না পরে"
+        },
+        "p": [
+          {
+            "en": "When did he say it? At-Tabari, al-Baghawi, Ibn Kathir and Tantawi all place it after the rescue. At-Tabari explains that Allah had given him the better of his people and saved him from their plot, and his words mean: I am emigrating from my people's town to Allah, and I am parting from them and withdrawing, so as to worship Him. Ibn al-Jawzi, listing the views, says most hold that it was spoken when he wanted to leave his people.",
+            "bn": "কথাটা তিনি কখন বলেছিলেন? তাবারী, বাগাভী, ইবন কাসীর ও তানতাবী, সবাই একে রাখেন উদ্ধারের পরে। তাবারী বোঝান, আল্লাহ তাঁকে নিজের কওমের উপর জয়ী করেছেন, তাদের চক্রান্ত থেকে বাঁচিয়েছেন, আর তাঁর কথার অর্থ: আমি আমার কওমের শহর ছেড়ে আল্লাহর দিকে হিজরত করছি, তাদের থেকে আলাদা হয়ে সরে যাচ্ছি, যেন আল্লাহর ইবাদত করতে পারি। ইবনুল জাওযী মতগুলো সাজাতে গিয়ে বলেন, বেশির ভাগের মতে কথাটা তখনকার, যখন তিনি কওমকে ছেড়ে যেতে চাইলেন।"
+          },
+          {
+            "en": "The other view has a name behind it too. At-Tabari reports through his chain from Sulayman ibn Surad (RA), whom al-Qurtubi describes as one who reached the Prophet ﷺ, that Ibrahim (AS) said it when they wanted to throw him into the fire. In that account wood is being gathered, and an old woman with a load on her back is asked where she is going. To this man who is being thrown into the fire, she says. She and Ibrahim use the same Arabic verb, to go; the comparison is this page's own.",
+            "bn": "অন্য মতটির পেছনেও একজনের নাম আছে। তাবারী নিজের সনদে বর্ণনা করেন সুলাইমান ইবন সুরাদ (রাঃ) থেকে, যাঁর পরিচয় কুরতুবী দেন নবী ﷺ-কে পেয়েছেন এমন একজন হিসেবে। তাঁর কথায়, ইবরাহীম (আঃ) এটা বলেছিলেন যখন তারা তাঁকে আগুনে ফেলতে চাইল। সে বর্ণনায় কাঠ জড়ো করা হচ্ছে। পিঠে বোঝা নিয়ে এক বৃদ্ধা আসছে, তাকে জিজ্ঞেস করা হলো, কোথায় যাচ্ছ? সে বলল, যে লোকটিকে আগুনে ফেলা হচ্ছে, তার কাছে। বৃদ্ধা আর ইবরাহীম, দুজনের মুখে একই আরবি ক্রিয়া, যাওয়া। এ তুলনাটুকু এ লেখার নিজের।"
+          },
+          {
+            "en": "If it was said before the fire, what would it mean? Al-Mawardi and al-Qurtubi record two senses. One is: I am going to what my Lord has decreed for me. The other is: I am dying, as people say of the dead that he has gone to Allah, since a fire ordinarily destroys whatever is thrown into it. He will guide me then also has two senses: to rescue from it, or to Paradise. On this hearing the sentence is a man handing himself over.",
+            "bn": "আগুনের আগে বলা হলে অর্থ কী দাঁড়ায়? মাওয়ারদী ও কুরতুবী দুটি অর্থ লিখে রেখেছেন। একটি: আমার রব আমার জন্য যা ফয়সালা করেছেন, আমি তার দিকে যাচ্ছি। অন্যটি: আমি মারা যাচ্ছি, যেমন কেউ মারা গেলে লোকে বলে, সে আল্লাহর কাছে চলে গেছে। কারণ আগুনে যা ফেলা হয়, সাধারণত তা শেষ হয়ে যায়। তখন 'তিনি আমাকে পথ দেখাবেন' কথারও দুটি অর্থ হয়: আগুন থেকে বাঁচার পথ, অথবা জান্নাতের পথ। এভাবে শুনলে বাক্যটি এমন একজনের, যিনি নিজেকে সঁপে দিচ্ছেন।"
+          },
+          {
+            "en": "Some commentators argue the point. At-Tabari chooses the later moment because elsewhere Allah tells this same story, and there, once saved from the burning, Ibrahim (AS) says I am emigrating to my Lord. Al-Alusi points forward instead: the very next words ask for a child (37:100), and that, he says, answers the reading of death. The earlier moment keeps its narrator and its two meanings all the same, and this page leaves the question open, with names on both sides.",
+            "bn": "কেউ কেউ এক পক্ষে যুক্তি দেন। তাবারী পরের সময়টা বেছে নেন। কারণ আল্লাহ অন্য জায়গায় এ কাহিনিই বলেছেন, আর সেখানে আগুন থেকে বেঁচে যাওয়ার পর ইবরাহীম (আঃ) বলেন, আমি আমার রবের দিকে হিজরত করছি। আলূসী দেখান সামনের দিকে: ঠিক পরের কথাতেই তিনি সন্তান চাইছেন (৩৭:১০০), আর তাঁর মতে মৃত্যুর অর্থটার জবাব এতেই আছে। তবু আগের সময়টির বর্ণনাকারী আছেন, দুটি অর্থও আছে। প্রশ্নটা তাই এ লেখায় খোলা থাকল, দুই দিকেই নাম রেখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "By Foot, or by Heart",
+          "bn": "পায়ে হেঁটে, না অন্তর দিয়ে"
+        },
+        "p": [
+          {
+            "en": "How does a person go to his Lord? Qatada's answer, in at-Tabari, has no road in it: going with his deeds, his heart and his intention. Al-Qurtubi draws the consequence: on this view the going is by deed, not by body. Ar-Razi has a similar line from al-Kalbi, going with my worship to my Lord. Al-Mawardi passes on another from an-Naqqash: I am giving myself wholly to Allah in my worship. Heard this way, the sentence could be said without moving a step.",
+            "bn": "মানুষ তার রবের দিকে যায় কীভাবে? তাবারীতে কাতাদার যে জবাব আছে, তাতে কোনো রাস্তার কথা নেই: তিনি যাচ্ছেন তাঁর আমল, অন্তর আর নিয়ত নিয়ে। কুরতুবী এর ফল টেনে দেন: এ মতে যাওয়াটা আমলে, শরীরে নয়। রাযী কাছাকাছি একটা কথা আনেন কালবী থেকে, আমি আমার ইবাদত নিয়ে রবের দিকে যাচ্ছি। মাওয়ারদী আরেকটি আনেন নাক্কাশ থেকে: ইবাদতে আমি সবকিছু ছেড়ে আল্লাহর হয়ে যাচ্ছি। এভাবে শুনলে এক কদম না নড়েও কথাটা বলা যায়।"
+          },
+          {
+            "en": "Ar-Razi explains what that inward going asks for: watching over the states of the heart, so that no deed is done except for Allah. He sets beside it Ibrahim's (AS) own words in 6:79, I have turned my face to Him who brought the heavens and the earth into being. Then he records the case for the outward reading, that the passage is there to tell of an emigration to ash-Sham. Al-Muyassar, al-Baghawi and as-Sa'di, too, hear a real departure.",
+            "bn": "ভেতরের এ যাওয়া কী চায়, রাযী তা খুলে বলেন: অন্তরের অবস্থার দিকে নজর রাখা, যেন কোনো কাজ আল্লাহ ছাড়া আর কারও জন্য না হয়। পাশে তিনি রাখেন ইবরাহীম (আঃ)-এর নিজের কথা, ৬:৭৯ আয়াত থেকে: আমি মুখ ফিরিয়েছি তাঁর দিকে, যিনি আসমান ও যমীন সৃষ্টি করেছেন। এরপর বাইরের সফরের পক্ষের যুক্তিটাও তিনি লেখেন: এখানে উদ্দেশ্য শামের দিকে তাঁর হিজরতের কথা জানানো। মুয়াসসার, বাগাভী ও সা'দীও এতে সত্যিকারের বিদায়ই শোনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Land Reached for His Sake",
+          "bn": "যে দেশে যাওয়া তাঁরই জন্য"
+        },
+        "p": [
+          {
+            "en": "If it was a journey over land, why not name the land? Al-Alusi answers that going to the place his Lord commanded, or to a place where he could worship Him, was itself made a going to Him; no missing word needs to be supplied. Al-Baghawi has him leaving for what pleases his Lord. Ibn 'Ashur hears in it a place where I worship my Lord alone and am not put through trials for worshipping Him, as I was in their town.",
+            "bn": "এ যদি মাটির উপর দিয়ে সফর হয়, দেশটার নাম নেই কেন? আলূসীর জবাব: রব যেখানে যেতে বলেছেন, কিংবা যেখানে তাঁর ইবাদত করা যাবে, সেখানে যাওয়াকেই তাঁর দিকে যাওয়া বলা হয়েছে। বাক্যে কোনো শব্দ উহ্য ধরতে হয় না। বাগাভীর কথায়, ইবরাহীম (আঃ) দেশ ছেড়ে যাচ্ছেন তাঁর রবের সন্তুষ্টির দিকে। ইবন আশূর এতে শোনেন এমন এক জায়গা, যেখানে আমি শুধু আমার রবের ইবাদত করব, আর সে ইবাদতের জন্য তাদের শহরের মতো পরীক্ষায় পড়তে হবে না।"
+          },
+          {
+            "en": "The commentators still ask where. At-Tabari says the holy land; al-Baghawi, as-Sa'di and Tantawi say ash-Sham. Under it was said, al-Qurtubi has Harran, where he stayed for a time, and al-Alusi has Egypt. Ibn 'Ashur looks past them all to what, as he understands it, Allah intended by the journey: that he should come at last to Makkah and raise a house there for the worship of Allah alone. Perhaps he had been told this, Ibn 'Ashur writes, or perhaps it was hidden until he found himself there.",
+            "bn": "তবু মুফাসসিরগণ জানতে চান, কোথায়। তাবারী বলেন পবিত্র ভূমি; বাগাভী, সা'দী ও তানতাবী বলেন শাম। 'বলা হয়' বলে কুরতুবী আনেন হাররানের নাম, যেখানে তিনি কিছুকাল ছিলেন, আর আলূসী আনেন মিসরের নাম। ইবন আশূর তাকান এসব ছাড়িয়ে আরও দূরে। তাঁর বুঝে, এ সফরে আল্লাহর ইচ্ছা ছিল এই: শেষে ইবরাহীম (আঃ) পৌঁছাবেন মক্কায়, আর সেখানে এক আল্লাহর ইবাদতের জন্য ঘর তুলবেন। ইবন আশূর লেখেন, হয়তো তাঁকে এ কথা জানানো হয়েছিল, কিংবা হয়তো সেখানে নিজেকে দেখার আগে পর্যন্ত তা গোপনই ছিল।"
+          },
+          {
+            "en": "The verse itself names no place. The names are the commentators' reports, and they settle no claim to any land today. The stages are told at 21:71 and 29:26. A hadith in al-Bukhari (2217), from Abu Hurayra (RA), does open with Ibrahim (AS) emigrating with Sarah. No commentary read here attaches it to this verse, and the reflection on 29:26 takes up a sentence from it. Nor do they attach any other narration from the Prophet ﷺ, or report an occasion for the verse.",
+            "bn": "আয়াত নিজে কোনো জায়গার নাম নেয় না। নামগুলো মুফাসসিরদের বর্ণনা, আর সেগুলো দিয়ে আজকের কোনো ভূমির দাবি মেটে না। পথের মনজিলগুলোর কথা আছে ২১:৭১ ও ২৯:২৬ আয়াতের আলোচনায়। বুখারীতে আবু হুরায়রা (রাঃ)-এর একটি হাদীস (২২১৭) শুরুই হয় সারাহকে নিয়ে ইবরাহীম (আঃ)-এর হিজরতের কথা দিয়ে। তবে এখানে দেখা কোনো তাফসীর হাদীসটিকে এ আয়াতের সঙ্গে জোড়েনি। এর একটি বাক্য নিয়ে কথা আছে ২৯:২৬ আয়াতের আলোচনায়। নবী ﷺ থেকে আর কোনো বর্ণনাও তারা এ আয়াতে আনেনি, নাযিলের কোনো উপলক্ষও বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said to Whose Ears?",
+          "bn": "কাদের কানে বলা?"
+        },
+        "p": [
+          {
+            "en": "He said it, but to whom? Al-Mawardi and al-Qurtubi give two possibilities for a sentence spoken at the leaving. Said to the people he was parting from, it was a reproach. Said to those of his family who were leaving with him, it was encouragement. For a sentence spoken at the fire, al-Mawardi has two more: to the men about to throw him in, to make them afraid, or to the onlookers, to warn them.",
+            "bn": "তিনি বললেন, কিন্তু কাকে? বিদায়ের সময় বলা হয়ে থাকলে মাওয়ারদী ও কুরতুবী দুটি সম্ভাবনা দেন। কওমের যাদের ছেড়ে যাচ্ছেন তাদের বলে থাকলে এ ছিল তিরস্কার। পরিবারের যাঁরা তাঁর সঙ্গে বেরোচ্ছেন তাঁদের বলে থাকলে এ ছিল উৎসাহ। আর আগুনের সামনে বলা হয়ে থাকলে মাওয়ারদী আরও দুটি কথা বলেন: যারা তাঁকে ফেলতে যাচ্ছে তাদের বলা, যেন তারা ভয় পায়, অথবা যারা দাঁড়িয়ে দেখছে তাদের বলা, সতর্ক করার জন্য।"
+          },
+          {
+            "en": "Ibn 'Ashur thinks it likely that he announced it openly among his people so that they would stop harming him, because earlier nations took a man's departure as the end of what they held against him. He too allows that it was meant for his household. Whoever heard it, this page finds no insult in the words themselves. They describe a people of long ago and one man's parting from them, and they license nothing against any living person, family or community.",
+            "bn": "ইবন আশূরের কাছে বেশি স্পষ্ট মনে হয়, তিনি কওমের মধ্যে প্রকাশ্যেই এ ঘোষণা দিয়েছিলেন, যেন তারা কষ্ট দেওয়া থামায়। কারণ আগের যুগের জাতিগুলো ধরে নিত, কেউ দেশ ছেড়ে গেলে তার সঙ্গে পাওনা-দাবি সেখানেই শেষ। পরিবারকে বলা হয়ে থাকতে পারে, এ কথাও তিনি মানেন। যে-ই শুনে থাকুক, এ লেখার চোখে কথাটার শব্দে কোনো গালি নেই। এখানে আছে বহুকাল আগের এক জাতির কথা, আর তাদের থেকে একজনের বিদায়। আজকের কোনো জীবিত মানুষ, পরিবার বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guided, and Still to Be Guided",
+          "bn": "পথ পেয়েও পথের আশা"
+        },
+        "p": [
+          {
+            "en": "Sa-yahdin: He will guide me. To what? At-Tabari: He will make me firm on the guidance I have seen, and help me in it. As-Sa'di and al-Muyassar: He will show me what is good for me in my religion and my worldly life. Al-Qurtubi: to what is right in the thing I have intended. Al-Baghawi: to the place He has commanded me to go. The verse leaves the object out, and each of them fills the space a little differently.",
+            "bn": "সাইয়াহদীন: তিনি আমাকে পথ দেখাবেন। কিসের পথ? তাবারী: যে হিদায়াত আমি দেখেছি, তার উপর তিনি আমাকে অটল রাখবেন, আর তাতে সাহায্য করবেন। সা'দী ও মুয়াসসার: আমার দ্বীন ও দুনিয়ায় যা ভালো, তিনি আমাকে তা দেখিয়ে দেবেন। কুরতুবী: আমি যা নিয়ত করেছি, তাতে যা সঠিক তার দিকে। বাগাভী: তিনি যেখানে যেতে বলেছেন, সেখানে। আয়াতে কিসের পথ তা বলা নেই, আর সেই ফাঁকা জায়গা একেকজন একটু একেকভাবে পূরণ করেন।"
+          },
+          {
+            "en": "Ar-Razi passes on a difficulty. Ibrahim (AS) was already on the true religion when he said this, so how could guidance in religion still lie ahead? If that is what is meant, the passage answers, then it is staying firm upon it, or being led to the high ranks within it. The first of these is at-Tabari's own reading. Either way, a prophet who had just stood alone for the truth speaks of guidance as something he will go on receiving. Whoever has found the way still needs to be kept on it.",
+            "bn": "রাযী একটা প্রশ্ন তুলে আনেন। ইবরাহীম (আঃ) কথাটা বলার সময় তো সত্য দ্বীনের উপরেই ছিলেন, তাহলে দ্বীনের হিদায়াত সামনে বাকি থাকে কীভাবে? তাঁর লেখায় জবাবটা এমন: যদি সেটাই বোঝানো হয়, তবে অর্থ হবে তার উপর অটল থাকা, কিংবা দ্বীনের উঁচু মর্তবাগুলোর পথ পাওয়া। প্রথমটি তাবারীরই কথা। যেভাবেই ধরা হোক, একটু আগে যে নবী সত্যের জন্য একা দাঁড়িয়েছিলেন, তিনি হিদায়াতের কথা বলছেন এমন কিছু হিসেবে, যা তিনি পেতেই থাকবেন। পথ যে পেয়েছে, পথে টিকে থাকার জন্য তারও সাহায্য লাগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Certain of Him, Humble in Himself",
+          "bn": "রবের উপর নিশ্চিত, নিজের বেলায় বিনয়ী"
+        },
+        "p": [
+          {
+            "en": "He does not say perhaps. Tantawi explains that the sa- at the front of the verb stresses that the guidance will come, out of the strength of his reliance. Az-Zamakhshari offers three reasons for such a sure tone: Allah had promised him guidance, and he spoke in line with the promise; or he went by how his Lord had always dealt with him; or he was showing his trust and handing his affair to Allah. Musa (AS) says sa-yahdin as well, at the sea (26:62), and ar-Razi says he was following Ibrahim in it.",
+            "bn": "তিনি 'হয়তো' বলেননি। তানতাবী বোঝান, ক্রিয়ার শুরুর 'সা' জোর দিয়ে জানায় যে পথ দেখানো হবেই, আর এ জোর আসে তাঁর ভরসার শক্তি থেকে। এমন নিশ্চিত সুরের তিনটি কারণ দেন যামাখশারী। আল্লাহ তাঁকে হিদায়াতের ওয়াদা দিয়েছিলেন, তাই তিনি সেই ওয়াদা মতোই কথা বলেছেন। অথবা রব সব সময় তাঁর সঙ্গে যেমন করে এসেছেন, তিনি তার উপর ভর করেছেন। অথবা তিনি নিজের ভরসা প্রকাশ করছেন, নিজের ব্যাপার আল্লাহর হাতে তুলে দিচ্ছেন। সাগরের সামনে মূসা (আঃ)-ও বলেন সাইয়াহদীন (২৬:৬২), আর রাযী বলেন, এতে তিনি ইবরাহীমেরই অনুসরণ করেছেন।"
+          },
+          {
+            "en": "On the way to Madyan, though, Musa (AS) said perhaps my Lord will guide me (28:22). Al-Alusi records several explanations for the difference, with a reminder that the stations of the prophets vary and all are high. Ibrahim (AS) himself knew both tones. As-Sa'di sets beside our verse his words in 19:48: I will call upon my Lord; perhaps, in calling upon my Lord, I will not be wretched. Tantawi hears humility and courtesy in that perhaps. This page hears one heart in both: sure of his Lord, with no boast about himself.",
+            "bn": "তবে মাদইয়ানের পথে মূসা (আঃ) বলেছিলেন, আশা করি আমার রব আমাকে পথ দেখাবেন (২৮:২২)। এ পার্থক্যের কয়েকটি ব্যাখ্যা আলূসী লিখেছেন। সেই সঙ্গে মনে করিয়ে দিয়েছেন, নবীদের মাকাম একেকজনের একেক রকম, তবে সবই উঁচু। ইবরাহীম (আঃ)-এর নিজের মুখেও দুই সুরই আছে। সা'দী এ আয়াতের পাশে রাখেন ১৯:৪৮ আয়াতে তাঁর কথা: আমি আমার রবকে ডাকব, আশা করি আমার রবকে ডেকে আমি বঞ্চিত হব না। সেই 'আশা করি' কথাটায় তানতাবী শোনেন বিনয় আর আদব। এ লেখা দুই সুরেই শোনে একটিই অন্তর: রবের ব্যাপারে তিনি নিশ্চিত, অথচ নিজেকে নিয়ে কোনো বড়াই নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Left or Could Not",
+          "bn": "যাঁরা ছেড়ে এসেছেন, যাঁরা পারেননি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi calls this verse a foundation for emigration and for withdrawing from people, and says Ibrahim (AS) was the first to do it. Ar-Razi draws a ruling about leaving a place full of enemies. That is a scholar's inference, not an instruction to a reader. Nobody is told here to leave a home, a family or a country, and anyone who is being harmed at home is free to seek safety. Whether anyone ever must emigrate is for qualified scholars, and the Qur'an itself makes an exception for the weak who have no means and find no way (4:98). The limits of withdrawal are told at 18:10.",
+            "bn": "কুরতুবী এ আয়াতকে বলেন হিজরত আর মানুষ থেকে সরে থাকার মূল ভিত্তি, আর বলেন, এ কাজ সবার আগে করেছেন ইবরাহীম (আঃ)। রাযী শত্রুতে ভরা জায়গা ছাড়া নিয়ে একটা বিধান বের করেন। সেটা একজন আলেমের বের করা কথা, পাঠকের জন্য নির্দেশ নয়। এখানে কাউকে ঘর, পরিবার বা দেশ ছাড়তে বলা হচ্ছে না। আর নিজের ঘরেই যাঁর ক্ষতি করা হচ্ছে, নিরাপদ জায়গা খোঁজার স্বাধীনতা তাঁর আছে। হিজরত কারও উপর কখনো জরুরি কি না, সে প্রশ্ন যোগ্য আলেমদের। আর যে দুর্বলদের কোনো উপায় নেই, পথও জানা নেই, কুরআন নিজেই তাদের ব্যতিক্রম রেখেছে (৪:৯৮)। সরে থাকার সীমা নিয়ে কথা আছে ১৮:১০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Some who read this have already had to go. They know what it is to close a door behind them with one bag in hand, and to be a stranger in the queue the next morning. This sentence does not tell them it was easy. It offers them words for it: whatever was left behind, the One they were turning to was not. They can ask Him for what al-Muyassar hears in the verse, to be shown what is good in this life and in their faith.",
+            "bn": "যাঁরা এ লেখা পড়ছেন, তাঁদের কেউ কেউ আগেই ঘর ছেড়ে এসেছেন। একটা ব্যাগ হাতে দরজা টেনে দেওয়া কেমন, পরদিন সকালে অচেনা লাইনে দাঁড়ানো কেমন, তাঁরা জানেন। কাজটা সহজ ছিল, এ বাক্য তাঁদের তা বলে না। বরং বলার মতো একটা কথা তুলে দেয় মুখে। যা-ই পেছনে পড়ে থাকুক, যাঁর দিকে মুখ ফিরিয়েছেন, তিনি পেছনে পড়ে থাকেননি। মুয়াসসার এ আয়াতে যা শোনে, তাঁরা তাঁর কাছে সেটাই চাইতে পারেন: দ্বীনে আর দুনিয়ায় যা ভালো, তার পথ।"
+          },
+          {
+            "en": "And some cannot leave a hard place, because of illness, small children, money or a closed border. No blame falls on them from this verse, and Qatada's reading leaves them a road: deeds, heart and intention. It can be walked in one room. The Prophet ﷺ taught a prayer for bedtime in which the servant turns his face to Allah and entrusts his affair to Him; al-Bukhari has it (7488), and the reflection on 11:43 gives its words. No commentary read here ties it to this verse; the link is this page's own. Said tonight, it can be a step in the same direction.",
+            "bn": "আবার কেউ কেউ কঠিন জায়গা ছেড়ে যেতে পারেন না। অসুখ, ছোট বাচ্চা, টাকা, বন্ধ সীমান্ত, কারণ অনেক। এ আয়াত থেকে তাঁদের উপর কোনো দোষ আসে না। কাতাদার কথায় তাঁদের জন্যও একটা পথ আছে: আমল, অন্তর আর নিয়ত। এ পথে এক কামরার ভেতরেও হাঁটা যায়। নবী ﷺ ঘুমের আগের একটি দোয়া শিখিয়েছেন, যেখানে বান্দা নিজের মুখ আল্লাহর দিকে ফেরায়, নিজের ব্যাপার তাঁর হাতে তুলে দেয়। দোয়াটি আছে বুখারীতে (৭৪৮৮), আর এর কথাগুলো আছে ১১:৪৩ আয়াতের আলোচনায়। এখানে দেখা কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি, যোগসূত্রটি এ লেখার নিজের। আজ রাতে পড়লে সেটাও হতে পারে একই দিকে এক কদম।"
+          }
+        ]
+      }
+    ]
+  },
   "37:100": {
     "sections": [
       {
