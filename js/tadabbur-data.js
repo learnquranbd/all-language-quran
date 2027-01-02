@@ -81517,6 +81517,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Any place Allah gives you is a duty before it is an honour. Answer it with prayer, with what you owe others, and with calling to good, for its outcome returns to Him.",
     "lessonBn": "আল্লাহ আপনাকে যে জায়গাই দিন, তা সম্মানের আগে দায়িত্ব। নামায দিয়ে, অন্যের পাওনা দিয়ে আর ভালোর দিকে ডেকে তার জবাব দিন, কারণ এর শেষ পরিণাম তাঁরই কাছে।"
+  },
+  "4:150": {
+    "reflectionEn": "They do not say, we refuse. They say, 'We believe in some and disbelieve in others', and it sounds almost reasonable. The verse lets the sentence be heard and sets a wish on either side of it: a wish to divide between Allah and His messengers, and a wish for a road somewhere in between. It speaks of people who turned messengers away, and I have no right to lay it on anyone around me. But I know the small habit of choosing. I warm to the teaching that suits me and go quiet at the one that costs me. So I ask what is doing the choosing: a proof, or my liking? And I ask Allah, who sent them all, to make my yes a whole one.",
+    "reflectionBn": "তারা বলে না, 'আমরা মানি না'। বলে, 'কতককে মানি আর কতককে মানি না'। শুনতে প্রায় যুক্তিসঙ্গতই লাগে। আয়াতটি কথাটা আমাদের শুনতে দেয়, আর তার দুপাশে রাখে দুটি চাওয়া: আল্লাহ ও তাঁর রাসূলদের মধ্যে পার্থক্য করতে চাওয়া, আর মাঝামাঝি কোনো রাস্তা চাওয়া। এখানে কথা হচ্ছে তাদের নিয়ে, যারা রাসূলদের ফিরিয়ে দিয়েছিল। আশপাশের কারও উপর এ আয়াত চাপানোর অধিকার আমার নেই। তবে বেছে নেওয়ার ছোট অভ্যাসটা আমার চেনা। যে শিক্ষা আমার সঙ্গে মেলে, তাতে মন খুশি হয়। যেটা মানতে কষ্ট, সেখানে চুপ হয়ে যাই। তাই নিজেকে জিজ্ঞেস করি, বাছাইটা করছে কে: কোনো দলিল, নাকি আমার ভালো লাগা? আর যিনি তাঁদের সবাইকে পাঠিয়েছেন, সেই আল্লাহর কাছে চাই, আমার মেনে নেওয়াটা যেন পুরোপুরি হয়।",
+    "pointsEn": [
+      "Which teaching do I praise in front of others, and which one do I hope nobody brings up?",
+      "When I say 'I accept this part', what decided it: a proof, my own liking, or what my family always did?",
+      "Is there a messenger of Allah whose name I know and whose call I have never taken the time to learn?",
+      "When I do not understand something the Messenger ﷺ taught, do I say so and ask, or do I quietly set it aside?",
+      "Have I ever used a verse like this to judge someone else, before I had read it to myself?"
+    ],
+    "pointsBn": [
+      "কোন শিক্ষার কথা আমি সবার সামনে আনন্দ করে বলি, আর কোনটা কেউ না তুললেই বাঁচি?",
+      "'এটুকু মানি' যখন বলি, সেটা ঠিক হয় কীসে: দলিলে, নিজের ভালো লাগায়, নাকি পরিবারে বরাবর যা হয়ে এসেছে তাতে?",
+      "আল্লাহর এমন কোনো রাসূল কি আছেন, যাঁর নাম জানি, অথচ তিনি কীসের দিকে ডেকেছিলেন তা জানার সময় কখনো করিনি?",
+      "রাসূল ﷺ-এর কোনো শিক্ষা বুঝতে না পারলে আমি কি সেটা স্বীকার করে জিজ্ঞেস করি, নাকি চুপচাপ সরিয়ে রাখি?",
+      "এমন কোনো আয়াত নিজেকে পড়ে শোনানোর আগেই কি আমি তা দিয়ে অন্য কাউকে মেপেছি?"
+    ],
+    "lessonEn": "Believe in Allah and in every messenger He sent, without parting one from another; and when you catch yourself picking and choosing, ask whether a proof is deciding or only your liking.",
+    "lessonBn": "ঈমান আনুন আল্লাহর উপর, আর তাঁর পাঠানো প্রত্যেক রাসূলের উপর, কাউকে আলাদা না করে। নিজেকে বেছে বেছে মানতে দেখলে জিজ্ঞেস করুন, এটা দলিলের সিদ্ধান্ত, নাকি শুধু নিজের ভালো লাগার।"
   }
 };
 

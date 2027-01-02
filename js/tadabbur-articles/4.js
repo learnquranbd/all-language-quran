@@ -16123,6 +16123,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:150": {
+    "sections": [
+      {
+        "h": {
+          "en": "Twenty-Two Words, No Verdict",
+          "bn": "বাইশ শব্দ, রায় এখনো বাকি"
+        },
+        "p": [
+          {
+            "en": "Inna alladhina yakfuruna billahi wa-rusulih: indeed, those who disbelieve in Allah and His messengers. The sentence opens with a firm 'indeed', and then, for all its twenty-two Arabic words, it only describes. These people disbelieve, they wish, they say, they wish again. Four statements go by and no verdict has come. A listener who stops here has stopped in the middle. The verdict is in 4:151, and the reflection on that verse takes it up. Here we stay with the description, part by part.",
+            "bn": "ইন্নাল্লাযীনা ইয়াকফুরূনা বিল্লাহি ওয়া রুসুলিহী: নিশ্চয়ই যারা আল্লাহ ও তাঁর রাসূলদের অস্বীকার করে। শুরুতেই জোরালো 'নিশ্চয়ই', অথচ আরবিতে পুরো বাইশটি শব্দ জুড়ে আয়াতটি শুধু বর্ণনাই দিয়ে যায়। এরা অস্বীকার করে, চায়, বলে, আবার চায়। চারটি কথা পার হয়ে গেল, রায় এখনো এল না। এখানে থেমে গেলে শ্রোতা থামলেন কথার মাঝখানে। রায় আছে ৪:১৫১ আয়াতে, তার আলোচনাও সেখানেই। এ লেখা থাকছে বর্ণনাটুকু নিয়ে, খুঁজে দেখছে তার কোন অংশের মানে কী।"
+          },
+          {
+            "en": "Al-Qurtubi marks the turn in the surah. Once the idolaters and the hypocrites had been mentioned, he says, Allah mentions those who disbelieved from among the People of the Book. The order inside the verse is worth a look too; this is our own observation. The verb 'they wish' comes twice, once before the words 'we believe in some and disbelieve in others' and once after them. What they say stands between two things they want.",
+            "bn": "সূরার কথা এখানে কোন দিকে মোড় নিল, কুরতুবী তা ধরিয়ে দেন। তিনি বলেন, মুশরিক ও মুনাফিকদের কথা শেষ করে আল্লাহ এবার আনলেন আহলে কিতাবের মধ্যে যারা অস্বীকার করেছে তাদের কথা। আয়াতের ভেতরের সাজানোটাও চোখে পড়ার মতো। এ কথাটা আমাদের নিজেদের দেখা। 'তারা চায়' এসেছে দুবার, একবার 'কতককে মানি আর কতককে মানি না' কথাটার আগে, একবার পরে। তাদের মুখের কথা দাঁড়িয়ে আছে দুটি চাওয়ার মাঝখানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Parting Sender From Sent",
+          "bn": "প্রেরক এক দিকে, প্রেরিত আরেক দিকে"
+        },
+        "p": [
+          {
+            "en": "What is it to divide between Allah and His messengers? At-Tabari answers: it is to call the messengers liars, the very ones Allah sent to His creation with His revelation, and to claim that they forged things against their Lord. That, he says, is what their wishing to divide means: they ascribe lying and forgery against Allah to them. On this reading, and the remark is ours, the division may not sound like a quarrel with Allah at all. It is enough to say that the one who came in His name did not come from Him.",
+            "bn": "আল্লাহ ও তাঁর রাসূলদের মধ্যে পার্থক্য করা মানে কী? তাবারীর উত্তর: রাসূলদের মিথ্যাবাদী বলা, অথচ আল্লাহই তাঁদের ওহী দিয়ে তাঁর সৃষ্টির কাছে পাঠিয়েছেন। আর দাবি করা যে তাঁরা নিজেদের রবের নামে কথা বানিয়েছেন। তাঁর মতে পার্থক্য করতে চাওয়ার অর্থ এটাই, আল্লাহর নামে মিথ্যা বানানোর দোষ তাঁদের উপর চাপানো। এ ব্যাখ্যা ধরলে একটা জিনিস চোখে পড়ে, কথাটা আমাদের: শুনে মনেই না হতে পারে যে আল্লাহর সঙ্গে কোনো বিরোধ আছে। তাঁর নাম নিয়ে যিনি এলেন, তিনি তাঁর কাছ থেকে আসেননি, এটুকু বলাই যথেষ্ট।"
+          },
+          {
+            "en": "Al-Muyassar describes two forms of it. Either they believe in Allah and deny the messengers He sent to His creation, or they admit that some messengers were truthful and others not, and claim that some of them forged against their Lord. Al-Qurtubi explains the phrase as dividing between faith in Allah and faith in His messengers, and Ibn Kathir adds two words, fi al-iman, in the matter of faith. So the cut can fall in two places: between Allah and all whom He sent, or between one messenger and the next.",
+            "bn": "মুয়াসসার এর দুটি রূপ দেখায়। হয় তারা আল্লাহকে মানে, কিন্তু সৃষ্টির কাছে পাঠানো তাঁর রাসূলদের মিথ্যা বলে। নয়তো কোনো কোনো রাসূলকে সত্যবাদী বলে স্বীকার করে, অন্যদের করে না, আর দাবি করে যে তাঁদের কেউ কেউ রবের নামে কথা বানিয়েছেন। কুরতুবী কথাটার ব্যাখ্যা করেন আল্লাহর উপর ঈমান আর তাঁর রাসূলদের উপর ঈমানের মধ্যে ভাগ করা বলে। ইবন কাসীর যোগ করেন ছোট্ট একটা কথা, ফিল ঈমান, অর্থাৎ ঈমানের বেলায়। তাহলে ভাগটা পড়তে পারে দুই জায়গায়: আল্লাহ আর তাঁর পাঠানো সবার মাঝখানে, কিংবা এক রাসূল আর আরেক রাসূলের মাঝখানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Worship on Whose Terms?",
+          "bn": "ইবাদত চলবে কার কথায়?"
+        },
+        "p": [
+          {
+            "en": "Why should this count as disbelief, if belief in Allah is kept? Al-Qurtubi gives the reason step by step. Allah made it a duty on people to worship Him by what He laid down for them on the tongues of the messengers. When people deny the messengers, they hand those laws back and do not accept them. They are then refusing to take on the servanthood they were commanded to take on. He likens it to denying the Maker Himself, which is disbelief because it too drops the commitment to obedience and servanthood.",
+            "bn": "আল্লাহর উপর বিশ্বাস তো থাকছেই, তাহলে একে কুফর বলা হবে কেন? কুরতুবী কারণটা ধাপে ধাপে বলেন। আল্লাহ মানুষের উপর ফরজ করেছেন, তারা তাঁর ইবাদত করবে সেই বিধান দিয়ে, যা তিনি রাসূলদের মুখে তাদের জন্য দিয়েছেন। রাসূলদের অস্বীকার করলে সেই বিধানগুলোই ফিরিয়ে দেওয়া হয়, কবুল করা হয় না। তখন যে বন্দেগি মেনে নেওয়ার হুকুম ছিল, তা নিতেই তারা নারাজ। তিনি একে তুলনা করেন খোদ স্রষ্টাকে অস্বীকার করার সঙ্গে। সেটাও কুফর এ কারণেই যে তাতে আনুগত্য ও বন্দেগি মেনে নেওয়াটাই ছেড়ে দেওয়া হয়।"
+          },
+          {
+            "en": "His argument answers a thought many people have had, and what follows is our way of putting it. Someone may say: I have no quarrel with Allah, only with those who claim to speak for Him. Then how will you worship Him? If every messenger is set aside, the prayer, the fast, the lawful and the forbidden have to come from somewhere, and the only source left is myself. I would be serving Him on terms I wrote.",
+            "bn": "অনেকের মনেই একটা কথা আসে, তাঁর যুক্তিতে তার জবাব আছে। এরপরের কথাগুলো আমরা নিজেদের মতো করে বলছি। কেউ বলতে পারে: আল্লাহর সঙ্গে আমার কোনো বিরোধ নেই, বিরোধ তাদের সঙ্গে যারা তাঁর হয়ে কথা বলার দাবি করে। তাহলে তাঁর ইবাদত হবে কীভাবে? সব রাসূলকে সরিয়ে রাখলে নামায, রোজা, হালাল, হারাম আসবে কোথা থেকে? বাকি থাকি শুধু আমি নিজে। তখন আমি তাঁর বন্দেগি করছি আমারই লেখা শর্তে।"
+          },
+          {
+            "en": "Dividing between the messengers themselves is disbelief in the same way, al-Qurtubi goes on. His reason stands in his opening lines: to disbelieve in Muhammad ﷺ is to disbelieve in all of it, because there was no prophet who did not command his people to believe in Muhammad ﷺ and in all the prophets. The covenant of the prophets in 3:81 is a natural companion here, though the link is ours. Ibn Kathir states the duty simply: belief is owed to every prophet Allah sent to the people of the earth.",
+            "bn": "কুরতুবী এরপর বলেন, রাসূলদের নিজেদের মধ্যে পার্থক্য করাও একইভাবে কুফর। কারণটা আছে তাঁর শুরুর কথাতেই: মুহাম্মাদ ﷺ-কে অস্বীকার করা মানে সবটাই অস্বীকার করা। কেননা এমন কোনো নবী আসেননি, যিনি নিজের কওমকে মুহাম্মাদ ﷺ এবং সব নবীর উপর ঈমান আনতে বলেননি। ৩:৮১ আয়াতে নবীদের অঙ্গীকারের কথা এর পাশে খুব মানায়, যদিও যোগসূত্রটা আমাদের টানা। ইবন কাসীর দায়িত্বটা বলেন সোজা কথায়: পৃথিবীর মানুষের কাছে আল্লাহ যত নবী পাঠিয়েছেন, তাঁদের প্রত্যেকের উপর ঈমান আনা ওয়াজিব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Was Saying It Then",
+          "bn": "তখন কথাটা কারা বলত"
+        },
+        "p": [
+          {
+            "en": "Nu'minu bi-ba'din wa-nakfuru bi-ba'd: we believe in some and disbelieve in others. At-Tabari puts it in plain speech: we affirm this and we deny that. Whose words were they? He names the Jews and the Christians. The first, he says, denied 'Isa (AS) and Muhammad ﷺ while affirming Musa (AS) and the other prophets before, by their own claim. The second denied Muhammad ﷺ while affirming 'Isa (AS) and the other prophets before him, by their own claim. Ibn Kathir and al-Muyassar name the same two communities.",
+            "bn": "নু'মিনু বিবা'দিওঁ ওয়া নাকফুরু বিবা'দ: কতককে মানি আর কতককে মানি না। তাবারী একে বলেন সোজা ভাষায়: এটা সত্য মানি, ওটা মিথ্যা বলি। কথাটা কাদের? তিনি ইহুদি ও খ্রিস্টানদের নাম নেন। তাঁর কথায়, প্রথম দল ঈসা (আঃ) ও মুহাম্মাদ ﷺ-কে অস্বীকার করেছিল, আর নিজেদের দাবিমতে মেনেছিল মূসা (আঃ) ও আগের অন্য নবীদের। দ্বিতীয় দল অস্বীকার করেছিল মুহাম্মাদ ﷺ-কে, আর নিজেদের দাবিমতে মেনেছিল ঈসা (আঃ) ও তাঁর আগের অন্য নবীদের। ইবন কাসীর ও মুয়াসসারও এ দুই সম্প্রদায়ের নামই নেন।"
+          },
+          {
+            "en": "Al-Baghawi is narrower. He says the verse came down about the Jews, and lists what they accepted and what they refused; he gives no chain for it. Al-Qurtubi stands in both places: he opens with Jews and Christians together, then explains the saying 'we believe in some' as the words of the Jews. We leave the difference as it is. The early reports at-Tabari brings on these verses are told in the reflection on 4:151.",
+            "bn": "বাগাভীর কথার পরিসর আরও ছোট। তিনি বলেন আয়াতটি নাযিল হয়েছে ইহুদিদের সম্পর্কে, আর তারা কী মেনেছিল, কী মানেনি তার তালিকা দেন। এর কোনো সনদ তিনি দেননি। কুরতুবীকে পাওয়া যায় দুই জায়গাতেই: শুরুতে ইহুদি ও খ্রিস্টান দুই দলের কথাই বলেন, পরে 'কতককে মানি' কথাটা ব্যাখ্যা করেন ইহুদিদের কথা হিসেবে। এ পার্থক্য আমরা যেমন আছে তেমনই রাখছি। এ আয়াতগুলো নিয়ে তাবারী যে পুরোনো বর্ণনাগুলো আনেন, তা আছে ৪:১৫১ আয়াতের লেখায়।"
+          },
+          {
+            "en": "These names belong to the commentators' account of people of that time. The verse describes what it describes and licenses nothing against any living person or community, Jewish, Christian or any other: no insult, no harm, no suspicion. Nor is it a stick for one Muslim to use on another. Ma'arif al-Qur'an, on 4:150 and 4:151 together, holds that articles of faith are not our property to give away, and in the same passage speaks of Islam's justice, fairness, sympathy and goodwill towards non-Muslims. The reflection on 60:8 has more on that kindness.",
+            "bn": "নামগুলো এসেছে সে সময়ের মানুষ নিয়ে তাফসীরকারদের বিবরণে। আয়াতটি যাদের বর্ণনা দেয়, তাদের কথাই বলে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে, ইহুদি, খ্রিস্টান বা অন্য যে-ই হোক, এ আয়াত কোনো কিছুর অনুমতি দেয় না: অপমান নয়, ক্ষতি নয়, সন্দেহও নয়। এক মুসলিম আরেক মুসলিমের উপর চালাবে, এমন লাঠিও এটা নয়। মাআরিফুল কুরআন ৪:১৫০ ও ৪:১৫১ একসঙ্গে আলোচনা করে বলে, ঈমানের বিষয়গুলো আমাদের সম্পত্তি নয় যে বিলিয়ে দেব। একই আলোচনায় আছে অমুসলিমদের প্রতি ইসলামের ইনসাফ, ন্যায্যতা, সহানুভূতি ও শুভকামনার কথা। সেই সদাচরণ নিয়ে আরও কথা আছে ৬০:৮ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing but Habit and Liking",
+          "bn": "পছন্দ আর অভ্যাস ছাড়া কিছু নয়"
+        },
+        "p": [
+          {
+            "en": "On what basis had the choice been made? Ibn Kathir finds nothing sound beneath it. They believed in some prophets and disbelieved in others, he says, by mere liking and custom, and by what they had found their fathers used to. No proof led them there, because no proof leads there; there was only whim and partisanship. As he tells it, the dividing line ran where taste, habit and family had already put it.",
+            "bn": "বাছাইটা হয়েছিল কীসের ভিত্তিতে? ইবন কাসীর এর নিচে শক্ত কিছু পান না। তিনি বলেন, তারা কতক নবীকে মেনেছে আর কতককে অস্বীকার করেছে নিছক নিজেদের পছন্দ ও অভ্যাসে, আর বাপ-দাদাকে যা করতে দেখে এসেছে তার টানে। কোনো দলিল তাদের সেখানে নিয়ে যায়নি, কারণ কোনো দলিল সেদিকে যায়ই না। ছিল কেবল খেয়ালখুশি আর দলপ্রীতি। তাঁর বিবরণে ভাগের দাগটা পড়েছে সেখানেই, যেখানে রুচি, অভ্যাস আর পরিবার আগে থেকেই তা কেটে রেখেছিল।"
+          },
+          {
+            "en": "He then names three motives for turning a prophet away: envy, partisanship and liking. Whoever rejects a prophet for these, he says, shows that his belief in the others came from the same place. Why that empties the claim is argued at 4:151. What strikes us here, in our own reflection, is how ordinary the list is. Nobody chooses a first home or a first teacher. Faith learned from parents is a gift to thank Allah for, and so is faith found later by someone whose family holds another. The danger begins when 'we have always done so' becomes the whole of the answer.",
+            "bn": "এরপর তিনি নবীকে ফিরিয়ে দেওয়ার তিনটি কারণের নাম নেন: হিংসা, দলপ্রীতি আর নিজের পছন্দ। এসব কারণে যে কোনো নবীকে প্রত্যাখ্যান করে, তাঁর মতে সে দেখিয়ে দেয় যে অন্য নবীদের উপর তার ঈমানও এসেছে একই জায়গা থেকে। তাতে দাবিটা কেন ফাঁপা হয়ে যায়, সে যুক্তি আছে ৪:১৫১ আয়াতের লেখায়। আমাদের নিজেদের ভাবনায় এখানে যা ধাক্কা দেয়, তা হলো তালিকাটা কত চেনা। প্রথম ঘর বা প্রথম শিক্ষক কেউ বেছে নেয় না। মা-বাবার কাছে শেখা ঈমান আল্লাহর নেয়ামত, তার শুকরিয়া করতে হয়। যার পরিবার অন্য ধর্মের, আর ঈমান সে পেয়েছে পরে, তার ঈমানও তেমনই নেয়ামত। বিপদ শুরু হয় তখন, যখন 'আমরা তো বরাবর এমনই করি' কথাটাই পুরো জবাব হয়ে দাঁড়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Road They Wished For",
+          "bn": "যে রাস্তা তারা চেয়েছিল"
+        },
+        "p": [
+          {
+            "en": "Then the second wish: to take, between that, a way. Ibn Kathir explains sabil simply as a path and a course. Al-Qurtubi says it is a road between faith and denial, an invented religion between Islam and Judaism; al-Baghawi also speaks of a religion between those two, a way of their own to follow. At-Tabari hears the 'between' inside their own saying, 'we believe in some and disbelieve in some'. The way, for him as for al-Muyassar, is a road to the error and innovation they had brought in.",
+            "bn": "এবার দ্বিতীয় চাওয়া: এর মাঝখানে একটা রাস্তা ধরা। সাবীল শব্দের অর্থ ইবন কাসীর করেন সোজাসুজি, পথ ও চলার ধারা। কুরতুবী বলেন, এটা ঈমান আর অস্বীকারের মাঝখানের রাস্তা, অর্থাৎ ইসলাম ও ইহুদি ধর্মের মাঝামাঝি বানিয়ে নেওয়া এক দ্বীন। বাগাভীও বলেন এ দুইয়ের মাঝামাঝি এক দ্বীনের কথা, চলার জন্য তাদের নিজস্ব এক মত। তাবারী 'মাঝখানে' কথাটা শোনেন তাদের নিজেদের কথাটারই ভেতরে, 'কতককে মানি আর কতককে মানি না'। তাঁর কাছে, মুয়াসসারেও তেমনই, রাস্তাটা হলো তাদের নিজেদের আনা গোমরাহি ও বিদআতের রাস্তা।"
+          },
+          {
+            "en": "Al-Qurtubi stops over one small word. 'Between' needs two things, yet the verse says dhalika, 'that', and not dhaynika, 'those two'. He answers that dhalika can stand for two, and that the dual would also have been allowed. On his reading the two are faith and denial. At-Tabari's last clause adds something the grammar does not show: the road is not kept private, for they call people who do not know onto it.",
+            "bn": "ছোট্ট একটা শব্দে এসে কুরতুবী থামেন। 'মাঝখানে' বলতে গেলে দুটি জিনিস লাগে, অথচ আয়াতে এসেছে যালিকা, 'সেটা'; যাইনিকা, 'সে দুটি' আসেনি। তাঁর উত্তর, যালিকা দিয়ে দুটিকেও বোঝানো যায়, তবে দ্বিবচন এলেও চলত। তাঁর ব্যাখ্যায় দুটি জিনিস হলো ঈমান আর অস্বীকার। তাবারীর শেষ কথাটুকু এমন কিছু যোগ করে, যা ব্যাকরণে ধরা পড়ে না: রাস্তাটা নিজেদের মধ্যে থাকে না, না-জানা মানুষকেও তারা সেখানে ডাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Third Group, a Wishful Hope",
+          "bn": "তৃতীয় দল আর তাদের মিছে আশা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di begins with a map. Two groups are plain to everyone: the one who believes in Allah, all His messengers and His Books, and the one who disbelieves in all of that. A third remains, the one who claims to believe in some messengers and not others, and that this is a road that will save him from Allah's punishment. This, says as-Sa'di, is nothing but wishing. His gloss puts a hope inside the word 'way'. They do not only want a middle position; they want it to be safe.",
+            "bn": "সা'দী শুরু করেন পুরো ছবিটা এঁকে। দুটি দল সবার কাছেই স্পষ্ট: যে আল্লাহ, তাঁর সব রাসূল ও তাঁর কিতাবগুলোর উপর ঈমান রাখে, আর যে এর সবই অস্বীকার করে। বাকি থাকে তৃতীয় দল। তাদের দাবি, তারা কতক রাসূলকে মানে, কতককে মানে না, আর এ রাস্তাই তাদের আল্লাহর আযাব থেকে বাঁচাবে। সা'দী বলেন, এ নিছক আশার কথা, এর বেশি কিছু নয়। তাঁর ব্যাখ্যায় 'রাস্তা' শব্দটার ভেতরে একটা আশা ঢুকে যায়। তারা শুধু মাঝামাঝি একটা জায়গা চায় না, চায় জায়গাটা নিরাপদও হোক।"
+          },
+          {
+            "en": "His reason is about loyalty. Whoever truly gives his allegiance to Allah gives it to all His messengers, because that is part of making it complete; whoever takes one of them as an enemy has made an enemy of Allah and of all His messengers. He points to 2:98; the reflection on 2:97 and 2:98 takes it up. Put in everyday terms, and these are ours: someone who loves the sender opens the door to whomever he sends. He does not stand at the window deciding which of the envoys he likes.",
+            "bn": "তাঁর যুক্তি আনুগত্যের। যে সত্যিই আল্লাহকে আপন করে নেয়, সে তাঁর সব রাসূলকেও আপন করে নেয়, কারণ তা না হলে প্রথমটাই পূর্ণ হয় না। আর যে তাঁদের একজনকে শত্রু বানায়, সে আল্লাহকে এবং তাঁর সব রাসূলকেই শত্রু বানাল। তিনি ইঙ্গিত করেন ২:৯৮ আয়াতের দিকে, যার আলোচনা আছে ২:৯৭ ও ২:৯৮ আয়াতের লেখায়। রোজকার ভাষায় কথাটা এমন, ভাষাটা আমাদের: প্রেরককে যে ভালোবাসে, তাঁর পাঠানো যে-ই আসুক, সে দরজা খুলে দেয়। জানালায় দাঁড়িয়ে বাছতে বসে না, দূতদের মধ্যে কাকে তার পছন্দ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reply From the Couch",
+          "bn": "আসনে হেলান দিয়ে দেওয়া জবাব"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. A general narration, not said about it or about the people it describes, touches the same question of sender and sent. At-Tirmidhi (2663) records from Abu Rafi' (RA) and others that the Prophet ﷺ said: \"Let me not find one of you reclining on his couch when a command I ordered, or a prohibition from me comes to him, and he says: 'I do not know. What we find in the Book of Allah, we follow it.'\" At-Tirmidhi calls it hasan, and notes that some narrated it from Ibn al-Munkadir with no Companion named.",
+            "bn": "এখানে দেখা তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি। একটি সাধারণ হাদীস প্রেরক ও প্রেরিতের সেই একই প্রশ্ন ছুঁয়ে যায়, যদিও তা এ আয়াত বা এখানে বর্ণিত লোকদের নিয়ে বলা নয়। তিরমিযী (২৬৬৩) আবু রাফি' (রাঃ) ও অন্যদের থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: \"তোমাদের কাউকে যেন আমি এমন না পাই যে সে তার আসনে হেলান দিয়ে আছে, আর আমার দেওয়া কোনো আদেশ বা আমার করা কোনো নিষেধ তার কাছে পৌঁছালে সে বলছে: 'আমি জানি না। আল্লাহর কিতাবে যা পাই, আমরা তা-ই অনুসরণ করি।'\" (আমাদের অনুবাদ) তিরমিযী একে হাসান বলেছেন, আর জানিয়েছেন যে কেউ কেউ এটি ইবনুল মুনকাদির থেকে বর্ণনা করেছেন কোনো সাহাবীর নাম ছাড়াই।"
+          },
+          {
+            "en": "The man on the couch is not turning away from Allah's Book; he leans on it. What he parts is the Book from the one it was sent to. The words are addressed to 'one of you', the Prophet's ﷺ own listeners, so a Muslim hears them as a caution for himself. They are not a label to hang on someone else, and they do not say that he is one of the people of this verse. 59:7 tells believers to take what the Messenger gives them, and 4:64 that every messenger was sent to be obeyed.",
+            "bn": "আসনে বসা মানুষটি আল্লাহর কিতাব থেকে মুখ ফেরাচ্ছে না, বরং কিতাবের উপরই ভর দিচ্ছে। সে আলাদা করছে কিতাবকে তাঁর থেকে, যাঁর কাছে কিতাব এসেছে। কথাটা বলা হয়েছে 'তোমাদের কাউকে', অর্থাৎ নবী ﷺ-এর নিজের শ্রোতাদের। তাই মুসলিম একে শোনে নিজের জন্য সাবধানবাণী হিসেবে। অন্য কারও গায়ে সেঁটে দেওয়ার তকমা এটা নয়, আর সে যে এ আয়াতের লোকদের একজন, হাদীসে তা-ও বলা হয়নি। ৫৯:৭ মুমিনদের বলে, রাসূল যা দেন তা নিতে। আর ৪:৬৪ জানায়, প্রত্যেক রাসূলকে পাঠানো হয়েছে মেনে চলার জন্যই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where I Pick and Choose",
+          "bn": "আমি নিজে কোথায় বেছে নিই"
+        },
+        "p": [
+          {
+            "en": "What follows is reflection, not a ruling. The verse speaks of refusing messengers, not of a believer who accepts them all and falls short, and nobody should read himself out of faith over a weakness he is sorry for or a question he still carries. 4:152 praises those who make no distinction, then closes with Allah Forgiving, Merciful; Ibn Kathir adds there: for their sins, if any of them has sins. Still, the habit has a small cousin in my own day. I repeat the teaching that suits me, and I change the subject when a costly teaching comes up.",
+            "bn": "এরপরের কথাগুলো ভাবনা, ফতোয়া নয়। আয়াতটি রাসূলদের প্রত্যাখ্যান করার কথা বলে। যে মুমিন তাঁদের সবাইকে মানে কিন্তু আমলে পিছিয়ে পড়ে, তার কথা বলে না। যে দুর্বলতার জন্য মনে কষ্ট আছে, বা যে প্রশ্নের উত্তর এখনো মেলেনি, তার কারণে কেউ যেন নিজেকে ঈমানের বাইরে না ভাবে। যারা পার্থক্য করে না, ৪:১৫২ তাদের প্রশংসা করে শেষ হয় আল্লাহর ক্ষমা ও দয়ার কথায়। ইবন কাসীর সেখানে যোগ করেন: তাদের গুনাহের জন্য, যদি তাদের কারও গুনাহ থাকে। তবু অভ্যাসটার ছোট এক রূপ আমার দিনেও আছে। যে শিক্ষা আমার সঙ্গে মেলে তা বারবার বলি, আর কষ্টেরটা উঠলে কথা ঘুরিয়ে দিই।"
+          },
+          {
+            "en": "So the next time I am about to say 'this part, not that', I can stop and ask which of Ibn Kathir's reasons is speaking: liking, custom, or what my fathers did. If I have not understood something, I can say so and ask a person of knowledge, for not understanding is not the same as refusing. And I can ask for help in my own words, not a transmitted supplication: O Allah, I believe in You and in everyone You sent. Make dear to me what I find heavy, and do not leave me to my own liking.",
+            "bn": "তাই পরের বার যখন 'এটুকু মানি, ওটুকু না' বলতে যাব, তখন থেমে জিজ্ঞেস করতে পারি, ইবন কাসীরের বলা কোন কারণটা কথা বলছে: পছন্দ, অভ্যাস, নাকি বাপ-দাদার রীতি। কিছু না বুঝলে সেটা স্বীকার করে কোনো আলেমকে জিজ্ঞেস করতে পারি। না বোঝা আর না মানা এক জিনিস নয়। আর নিজের ভাষায় সাহায্য চাইতে পারি, এটা বর্ণিত কোনো দোয়া নয়: হে আল্লাহ, আমি ঈমান এনেছি আপনার উপর, আর আপনার পাঠানো প্রত্যেকের উপর। যা আমার কাছে ভারী লাগে, তা আমার কাছে প্রিয় করে দিন। আমাকে আমার নিজের পছন্দের হাতে ছেড়ে দেবেন না।"
+          }
+        ]
+      }
+    ]
+  },
   "4:151": {
     "sections": [
       {
