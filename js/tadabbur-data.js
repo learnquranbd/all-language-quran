@@ -83115,6 +83115,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Naming Allah as Lord is only half the answer; let what you already know about Him make you careful in one real choice today.",
     "lessonBn": "আল্লাহকে রব বলে মানা জবাবের অর্ধেক মাত্র। তাঁর সম্পর্কে যা আগে থেকেই জানেন, আজকের অন্তত একটা সিদ্ধান্তে তা আপনাকে সাবধান করুক।"
+  },
+  "24:21": {
+    "reflectionEn": "Hardly anyone sets out to do a great wrong. There is a first step, small enough to defend: a story listened to a little too long, a glance kept a little too late, a message forwarded with only a question mark. Then another step, and by now I am walking behind someone I never meant to follow. This verse asks me to look down at my feet. Then it takes away any pride I might feel in having stopped. If I am clean of something today, it was Allah's favour and mercy that kept me or washed me. So I have no reason to look down on the one who slipped, and no reason to lose hope when I am the one. Which way is my next step pointing?",
+    "reflectionBn": "বড় অন্যায় করব বলে প্রায় কেউই ঘর থেকে বেরোয় না। শুরুতে থাকে ছোট্ট একটা পা ফেলা, যার পক্ষে সাফাই দেওয়া যায়। একটা গল্প একটু বেশি সময় ধরে শোনা, চোখ সরাতে একটু দেরি করা, শুধু একটা প্রশ্নচিহ্ন জুড়ে দিয়ে কোনো বার্তা আরেকজনকে পাঠানো। তারপর আরেক পা। ততক্ষণে আমি এমন একজনের পেছনে হাঁটছি, যাকে অনুসরণ করার কথা কখনো ভাবিনি। এ আয়াত আমাকে নিজের পায়ের দিকে তাকাতে বলে। তারপর থেমে যেতে পেরেছি বলে যেটুকু গর্ব জমতে পারত, সেটুকুও সরিয়ে নেয়। আজ যদি কোনো কিছু থেকে পরিষ্কার থাকি, তবে আল্লাহর অনুগ্রহ আর রহমতই আমাকে বাঁচিয়েছে বা ধুয়ে দিয়েছে। তাই যে পিছলে গেছে তাকে ছোট করে দেখার কারণ আমার নেই, আর নিজে পিছলে গেলে আশা ছাড়ারও কারণ নেই। আমার পরের পা কোন দিকে মুখ করে আছে?",
+    "pointsEn": [
+      "Which habit that troubles me now began with one step I told myself was harmless?",
+      "What is the very next step in that direction, and what would make it easier for me not to take it?",
+      "When I see someone fall into a sin I have been kept from, is my first feeling gratitude and concern, or superiority?",
+      "Has anyone taken a wrong step because I went first, or because I passed something on?",
+      "When did I last ask Allah to purify my heart, instead of relying on my own resolve?"
+    ],
+    "pointsBn": [
+      "যে অভ্যাস নিয়ে আজ আমি অস্বস্তিতে আছি, তার শুরু কোন পা ফেলা দিয়ে, যাকে তখন নির্দোষ ভেবেছিলাম?",
+      "ওই পথে ঠিক পরের পা কোনটি? কী করলে সেটা না ফেলা আমার জন্য সহজ হবে?",
+      "যে গুনাহ থেকে আমি বেঁচে আছি, কাউকে তাতে পড়তে দেখলে আমার প্রথম অনুভূতি কী হয়: শুকরিয়া আর দরদ, নাকি নিজেকে বড় মনে হওয়া?",
+      "আমি আগে গিয়েছি বলে, কিংবা আমি কিছু ছড়িয়েছি বলে, অন্য কেউ কি ভুল পথে পা ফেলেছে?",
+      "শুধু নিজের সংকল্পের উপর ভরসা না করে শেষ কবে আল্লাহর কাছে চেয়েছি, তিনি যেন আমার অন্তর পবিত্র করে দেন?"
+    ],
+    "lessonEn": "Watch the small next step, for that is how Satan is followed; and if you have stayed clean, thank Allah's favour for it and look down on no one.",
+    "lessonBn": "পরের ছোট্ট পা ফেলার দিকে খেয়াল রাখুন, শয়তানের পিছু নেওয়া এভাবেই শুরু হয়; আর পরিষ্কার থাকতে পারলে আল্লাহর অনুগ্রহের শুকরিয়া করুন, কাউকে ছোট ভাববেন না।"
   }
 };
 

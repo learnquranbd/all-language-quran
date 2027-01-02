@@ -2259,6 +2259,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "24:21": {
+    "sections": [
+      {
+        "h": {
+          "en": "From One Sin to Every Sin",
+          "bn": "এক গুনাহ থেকে সব গুনাহে"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha alladhina amanu: O you who have believed. Behind this verse stand the verses on the slander of 'A'isha (RA), with their rebukes, and still it calls its listeners by the name of faith. Al-Biqa'i hears gladness in the call, because Allah turns to them with it even as He warns. Tantawi says they are addressed by that quality to stir the strength of faith in their hearts.",
+            "bn": "ইয়া আইয়ুহাল্লাযীনা আমানূ: হে ঈমানদারগণ। এ আয়াতের আগেই গেছে আয়েশা (রাঃ)-এর নামে অপবাদের আয়াতগুলো, তাতে ভর্ৎসনাও আছে। তবু শ্রোতাদের ডাকা হচ্ছে ঈমানের নাম ধরে। বিকাঈ এ ডাকে আনন্দের সুর পান: সতর্ক করার মুহূর্তেও আল্লাহ তাদের দিকে ফিরে ডাকছেন। তানতাবী বলেন, এই গুণ ধরে ডাকা হয়েছে তাদের অন্তরে ঈমানের শক্তি জাগিয়ে তুলতে।"
+          },
+          {
+            "en": "As-Sa'di sees the subject widen here: after forbidding this one sin in particular, Allah forbids sins in general. For Ibn 'Ashur, coming straight after those verses, it points out that what they forbade, the evil suspicions and the love of indecency spreading, was all from Satan's whispering. At-Tabari keeps the link tight: do not walk Satan's paths by spreading indecency among the believers and relating it from whoever brought it. The affair itself is told in the reflection on 24:11, and the wish to see shame spread in the one on 24:19.",
+            "bn": "সা'দী দেখান, কথাটা এখানে এসে ছড়িয়ে পড়ে: বিশেষ একটি গুনাহ নিষেধ করার পর আল্লাহ সব গুনাহই নিষেধ করছেন। ইবন আশূর আয়াতের জায়গাটা লক্ষ্য করেন। ওই আয়াতগুলোর ঠিক পরে এসে এটি জানিয়ে দেয়, সেখানে যা যা নিষেধ করা হয়েছিল, খারাপ ধারণা আর অশ্লীলতা ছড়ানোর শখ, সবই শয়তানের কুমন্ত্রণা। তাবারী যোগটা আরও কাছে টানেন: মুমিনদের মধ্যে অশ্লীলতার কথা ছড়িয়ে আর যে তা এনেছে তার কাছ থেকে শুনে বর্ণনা করে শয়তানের পথে চলো না। মূল ঘটনা আছে ২৪:১১ আয়াতের আলোচনায়, আর লজ্জার কথা ছড়াতে চাওয়ার প্রসঙ্গ ২৪:১৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "One thing needs saying before any footstep is described. The verse comes after one lie and those it drew in. It licenses nothing against any living person or community, and no suspicion of any woman. Nobody may use its words, footsteps of Satan, indecency, wrong, to accuse, shame or watch over someone else. The path to check here is one's own.",
+            "bn": "কোনো পদাঙ্কের কথা শুরুর আগে একটি কথা বলে রাখা দরকার। আয়াতটি এসেছে একটি মিথ্যা আর তাতে জড়িয়ে পড়া লোকদের কথার পরে। জীবিত কোনো মানুষ বা গোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না, কোনো নারীকে সন্দেহ করারও নয়। শয়তানের পদাঙ্ক, অশ্লীলতা বা মন্দ কাজ, এসব শব্দ দিয়ে কাউকে অভিযুক্ত করা, লজ্জা দেওয়া বা কারও উপর নজরদারি করা চলে না। এখানে পাঠক যে পথটা যাচাই করতে পারেন, তা নিজের পথ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Footprints Nobody Has Seen",
+          "bn": "যে পায়ের ছাপ কেউ দেখেনি"
+        },
+        "p": [
+          {
+            "en": "La tattabi'u khutuwati ash-shaytan: do not follow the footsteps of Satan. The word is the plural of khutwa, which al-Qurtubi defines as what lies between the two feet. Ibn 'Ashur describes the motion: a walker lifts the foot that was behind and sets it ahead of the other. Al-Qurtubi's plain sense is: do not travel the road to which Satan calls you. The reflection on 2:168 dwells on how modest a measure a single step is.",
+            "bn": "লা তাত্তাবিউ খুতুওয়াতিশ শাইতান: শয়তানের পদাঙ্ক অনুসরণ করো না। শব্দটি খুতওয়া-র বহুবচন। কুরতুবীর সংজ্ঞায় তা হলো দুই পায়ের মাঝখানের জায়গাটুকু। ইবন আশূর নড়াচড়াটা বুঝিয়ে দেন: হাঁটার সময় মানুষ পেছনের পা তুলে অন্য পায়ের সামনে রাখে। কুরতুবীর সোজা অর্থ, শয়তান যে পথে ডাকে সে পথে চলো না। একটি পা ফেলা যে কত ছোট মাপ, সে কথা আছে ২:১৬৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn 'Ashur asks what the phrase can mean, since the listeners know of no footsteps of Satan that they could be told not to follow. His answer is that it is a picture. Satan's whispering is likened to walking, and the person who acts on the whisper is likened to someone walking in his tracks. This article adds one observation of its own: in that picture Satan goes ahead and drags no one. The feet that follow belong to the follower.",
+            "bn": "ইবন আশূরের প্রশ্ন, কথাটার মানে তাহলে কী? শ্রোতারা তো শয়তানের এমন কোনো পায়ের ছাপ চেনে না, যা অনুসরণ করতে মানা করা যায়। তাঁর উত্তর, এ এক ছবি। শয়তানের কুমন্ত্রণাকে তুলনা করা হয়েছে হাঁটার সঙ্গে, আর যে সেই কুমন্ত্রণা মেনে কাজ করে তাকে এমন কারও সঙ্গে, যে তার পায়ের ছাপ ধরে চলে। এখানে একটি কথা এ লেখার নিজের পর্যবেক্ষণ: এ ছবিতে শয়তান আগে আগে চলে, কাউকে টেনে নেয় না। পেছনে যে পা চলছে, তা অনুসারীর নিজের।"
+          },
+          {
+            "en": "Al-Mawardi lists an older view that the steps are Satan's passing over from the lawful to the unlawful and from obedience to disobedience. He then offers a possibility himself: moving from one sin to another, as a foot moves from place to place. Al-Biqa'i listens to the verb. Its form carries effort, he says, and seems to hint that slips are pardoned; whoever follows, in the next clause, means someone who follows with settled resolve, not by mistake or forgetfulness. On his reading, a stumble is not yet a journey.",
+            "bn": "মাওয়ারদী আগের একটি মত তুলে ধরেন: এই পদক্ষেপ হলো হালাল ডিঙিয়ে হারামে আর আনুগত্য ডিঙিয়ে নাফরমানিতে শয়তানের চলে যাওয়া। এরপর নিজে একটি সম্ভাবনা যোগ করেন: এক গুনাহ থেকে আরেক গুনাহে যাওয়া, পা যেমন এক জায়গা থেকে আরেক জায়গায় যায়। বিকাঈ কান পাতেন ক্রিয়াটির দিকে। তাঁর মতে এর গড়নে চেষ্টার অর্থ আছে, আর তাতে যেন ইশারা মেলে যে হঠাৎ পা ফসকানো মাফ। পরের অংশে 'যে অনুসরণ করে' মানে যে পাকা ইচ্ছা নিয়ে করে, ভুল করে বা ভুলে গিয়ে নয়। তাঁর পাঠে একবার হোঁচট খাওয়া মানেই সে পথের পথিক হয়ে যাওয়া নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forbidding Himself One Food",
+          "bn": "নিজের জন্য এক খাবার হারাম"
+        },
+        "p": [
+          {
+            "en": "What counts as a footstep? Ibn Kathir passes on several early answers. Qatada: every act of disobedience belongs to the footsteps of Satan. Abu Mijlaz: vows to do something sinful. As-Sa'di takes the wide view and spreads it over the whole person, counting in all the sins of the heart, the tongue and the body. Ibn al-Jawzi stays with the occasion: here the footsteps are Satan's making the accusation against 'A'isha (RA) look attractive to you.",
+            "bn": "কোন কাজ এই পদাঙ্কের মধ্যে পড়ে? ইবন কাসীর আগের যুগের কয়েকটি উত্তর আনেন। কাতাদা: প্রতিটি নাফরমানিই শয়তানের পদাঙ্কের অংশ। আবু মিজলায: গুনাহের কাজের মানত। সা'দী অর্থটা বড় করে ধরে গোটা মানুষের উপর ছড়িয়ে দেন: অন্তর, জিহ্বা ও শরীরের সব গুনাহ এতে আছে। ইবনুল জাওযী থাকেন ঘটনার ভেতরে: এখানে পদাঙ্ক মানে আয়েশা (রাঃ)-এর বিরুদ্ধে অপবাদকে তোমাদের চোখে শয়তানের সাজিয়ে তোলা।"
+          },
+          {
+            "en": "In Ibn Kathir, Masruq says a man told Ibn Mas'ud (RA) that he had forbidden himself a certain food. This is one of Satan's promptings, he was told; expiate the oath, and eat. The reflection on 5:87 has a similar report. As this article reads it, a step can lead away from the road while looking like strictness, a danger the reflection on 2:208 also meets.",
+            "bn": "ইবন কাসীরের আনা একটি বর্ণনায় মাসরূক বলেন, এক লোক ইবন মাসউদ (রাঃ)-কে জানাল, সে একটা খাবার নিজের জন্য হারাম করে নিয়েছে। তিনি বললেন, এ শয়তানের উসকানি। কসমের কাফফারা দাও, আর খাও। কাছাকাছি একটি বর্ণনা আছে ৫:৮৭ আয়াতের আলোচনায়। এ লেখার নিজের পাঠ হলো, কোনো কোনো পা কড়াকড়ির চেহারা নিয়েও পথ থেকে সরিয়ে নেয়। ২:২০৮ আয়াতের আলোচনাতেও এ বিপদের কথা আছে।"
+          },
+          {
+            "en": "No commentary read here brings a hadith to explain these footsteps. On vows, though, a general narration says something close to Abu Mijlaz's example. In Sahih al-Bukhari (6696) the Prophet ﷺ teaches that a vow to obey Allah is to be kept and a vow to disobey Him is not to be acted on; the wording is in the reflection on 2:270. The narrator is 'A'isha (RA) herself.",
+            "bn": "এখানে পড়া কোনো তাফসীর এই পদাঙ্কের ব্যাখ্যায় কোনো হাদীস আনে না। তবে মানত নিয়ে একটি সাধারণ হাদীস আবু মিজলাযের উদাহরণের কাছাকাছি। সহীহ বুখারীতে (৬৬৯৬) নবী ﷺ শেখান, আল্লাহর আনুগত্যের মানত পূরণ করতে হবে, আর নাফরমানির মানত অনুযায়ী কাজ করা যাবে না। পুরো কথাটি আছে ২:২৭০ আয়াতের আলোচনায়। হাদীসটির বর্ণনাকারী আয়েশা (রাঃ) নিজেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Gives the Order?",
+          "bn": "আদেশটা আসলে কার?"
+        },
+        "p": [
+          {
+            "en": "Fa-innahu ya'muru bi-l-fahsha'i wa-l-munkar: for he enjoins indecency and wrong. Who is he? At-Tabari, as-Sa'di and Ibn 'Ashur say Satan. Abu as-Su'ud, who also puts this first, draws out the logic: ordering these two things is Satan's constant habit, so whoever follows his steps has certainly obeyed his order. He adds that the verse names Satan twice, where a pronoun would have done, to sharpen the warning.",
+            "bn": "ফাইন্নাহূ ইয়ামুরু বিল ফাহশাই ওয়াল মুনকার: কারণ সে অশ্লীলতা ও মন্দ কাজের হুকুম দেয়। এই 'সে' কে? তাবারী, সা'দী ও ইবন আশূর বলেন, শয়তান। আবুস সুঊদও এ মতই আগে রাখেন, আর যুক্তিটা খুলে বলেন: এ দুটির হুকুম দেওয়াই শয়তানের সব সময়ের অভ্যাস। তাই যে তার পিছু নিল, সে নিশ্চিতভাবেই তার হুকুম মানল। তিনি আরও বলেন, সর্বনামেই কাজ চলত, তবু সতর্কবাণী জোরালো করতে আয়াতে শয়তানের নাম দুবার নেওয়া হয়েছে।"
+          },
+          {
+            "en": "Abu Hayyan reads it differently. For him the pronoun goes back to the follower: he becomes a leader in misguidance, one who gives orders that his companions obey. Al-Jalalayn too takes it as the follower. Abu as-Su'ud records this view too, as a climb from being astray to leading others astray. Al-Biqa'i keeps to Satan and finds that the stronger deterrent. Both readings stand. The second suits a passage about talk, in this article's view, because whoever repeats a tale asks the next listener to take the same step.",
+            "bn": "আবু হাইয়ানের পাঠ আলাদা। তাঁর মতে সর্বনামটি ফেরে অনুসারীর দিকে: সে নিজেই গোমরাহির সর্দার হয়ে ওঠে, হুকুম দেয়, আর সঙ্গীরা তা মানে। জালালাইনও সর্বনামটিকে অনুসারীর জন্যই ধরে। আবুস সুঊদ এ মতটিও উল্লেখ করেন: নিজে পথ হারানো থেকে অন্যকে পথ হারানোর স্তরে উঠে যাওয়া। বিকাঈ শয়তান অর্থেই থাকেন, আর তাতেই ভয় দেখানোটা বেশি জোরালো মনে করেন। দুটি পাঠই বহাল। এ লেখার নিজের কথা, মুখে মুখে ছড়ানো কথার প্রসঙ্গে দ্বিতীয় পাঠটি ভালো মানায়। যে গল্পটা আবার বলে, সে পরের শ্রোতাকেও একই পা ফেলতে ডাকে।"
+          },
+          {
+            "en": "As for what is ordered, at-Tabari names fornication and wrong speech. Ibn 'Ashur makes fahsha' any ugly deed or word. As-Sa'di says it is the grave sins that minds and revealed laws find foul, although some souls lean towards them, and munkar is what minds reject. Then he turns the prohibition over and shows its other side. Allah forbade these things as He forbade eating deadly poison, to keep His servants from being soiled, so the ban itself is a favour to be thanked for.",
+            "bn": "হুকুমটা কিসের? তাবারী বলেন যিনা আর মন্দ কথার। ইবন আশূরের কাছে ফাহশা মানে যেকোনো কুৎসিত কাজ বা কথা। সা'দীর মতে তা সেসব বড় গুনাহ, যা বুদ্ধি ও শরীয়ত জঘন্য মনে করে, যদিও কোনো কোনো মন সেদিকে ঝোঁকে। আর মুনকার হলো যা বুদ্ধি মেনে নিতে পারে না। এরপর তিনি নিষেধের অন্য পিঠটা দেখান। প্রাণঘাতী বিষ খেতে আল্লাহ যেমন মানা করেছেন, এসবও তেমনি মানা করেছেন, যাতে বান্দার গায়ে ময়লা না লাগে। নিষেধটাই তাই এক নিয়ামত, যার জন্য শুকরিয়া করা চাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer After the Silence",
+          "bn": "নীরবতার পরে জবাব"
+        },
+        "p": [
+          {
+            "en": "Wa lawla fadlu Allahi 'alaykum wa rahmatuhu: and were it not for Allah's favour upon you and His mercy. The surah has opened a sentence this way three times already, at 24:10, 24:14 and 24:20, and the reflection on 24:10 compares them. In 24:20 it broke off with nothing said. Al-Qurtubi passes on a view of al-Kisa'i that joins the two: the command about the footsteps is a parenthesis, and not one of you would ever have been pure answers both the earlier were it not for and this one.",
+            "bn": "ওয়া লাওলা ফাদলুল্লাহি আলাইকুম ওয়া রাহমাতুহু: তোমাদের উপর আল্লাহর অনুগ্রহ ও তাঁর রহমত না থাকলে। এ সূরায় এভাবে বাক্য শুরু হয়েছে এর আগে তিনবার, ২৪:১০, ২৪:১৪ ও ২৪:২০ আয়াতে। ২৪:১০ আয়াতের আলোচনায় সেগুলো মিলিয়ে দেখা হয়েছে। ২৪:২০ আয়াতে বাক্যটা থেমে গিয়েছিল, জবাব আর আসেনি। কুরতুবী কিসাঈর একটি মত জানান, যা দুটিকে জুড়ে দেয়: পদাঙ্কের নিষেধটি মাঝখানে বসা আলাদা কথা। আর 'তোমাদের একজনও কখনো পবিত্র হতে পারত না', এ কথা আগের 'না থাকলে' আর এখানকার 'না থাকলে' দুটিরই জবাব।"
+          },
+          {
+            "en": "What did the favour consist of? Ibn 'Ashur divides it: the favour is that He guided you to good, and the mercy is forgiveness when you repent. As-Sa'di explains why it was needed. Satan and his troops work at inviting people to these steps and making them attractive, the soul leans towards evil, shortcoming surrounds the servant on every side, and faith is not strong. Left alone with all that, nobody would have come out clean.",
+            "bn": "সেই অনুগ্রহটা কী ছিল? ইবন আশূর ভাগ করে দেখান: অনুগ্রহ হলো তিনি তোমাদের ভালোর পথ দেখিয়েছেন, আর রহমত হলো তওবা করলে মাফ করা। কেন তা দরকার ছিল, সা'দী সেটা বোঝান। শয়তান ও তার বাহিনী এ পথে ডাকতে আর পথটাকে সাজিয়ে তুলতে খেটে চলেছে। মন ঝোঁকে মন্দের দিকে, ত্রুটি বান্দাকে চারদিক থেকে ঘিরে আছে, ঈমানও মজবুত নয়। এসবের হাতে একা ছেড়ে দিলে কেউই পরিষ্কার থাকতে পারত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Washed Clean, and Growing",
+          "bn": "ধোয়া হলো, বেড়েও উঠল"
+        },
+        "p": [
+          {
+            "en": "Ma zaka: would not have been pure. At-Tabari takes it as cleansing: none of you would ever have been cleared of the stain of his sins and his shirk. He then carries two older readings. Ibn 'Abbas (RA): none would have been guided to any good that helps him, nor have guarded himself from any evil. Ibn Zayd: none would have accepted Islam, which he takes to be the sense of this word throughout the Qur'an.",
+            "bn": "মা যাকা: পবিত্র হতো না। তাবারী একে নেন পরিষ্কার হওয়ার অর্থে: তোমাদের কেউ কখনো নিজের গুনাহ ও শিরকের ময়লা থেকে মুক্ত হতে পারত না। এরপর তিনি আগের দুটি ব্যাখ্যা আনেন। ইবন আব্বাস (রাঃ): কেউ নিজের উপকারে আসে এমন কোনো ভালোর পথ পেত না, কোনো মন্দ থেকেও নিজেকে বাঁচাতে পারত না। ইবন যায়দ: কেউ ইসলাম গ্রহণ করত না। তাঁর মতে গোটা কুরআনেই এ শব্দের অর্থ ইসলাম।"
+          },
+          {
+            "en": "As-Sa'di will not let the word mean only washing. Zaka', he says, contains both purity and growth: being cleansed of sins and bad deeds, and increasing through good ones. Ar-Razi recalls that the verb is used of a crop. For him the person called zakiyy is one whose obedience has reached what Allah is pleased with. In this article's image, stopping a wrong clears the ground, and something still has to be planted there. The reflection on 91:9 follows the same root inside the soul.",
+            "bn": "শব্দটিকে শুধু ধোয়ার অর্থে আটকে রাখতে সা'দী রাজি নন। তাঁর মতে যাকা-র ভেতরে পবিত্রতা আর বেড়ে ওঠা দুটিই আছে: গুনাহ ও মন্দ কাজ থেকে সাফ হওয়া, আবার নেক কাজে বাড়তে থাকা। রাযী মনে করিয়ে দেন, ফসলের বেলাতেও এ ক্রিয়া ব্যবহার হয়। তাঁর কাছে যাকিয়্য সেই মানুষ, যার আনুগত্য আল্লাহর সন্তুষ্টির স্তরে পৌঁছেছে। এ লেখার নিজের উপমায়, অন্যায় ছেড়ে দিলে জমিটা পরিষ্কার হয়, সেখানে কিছু বোনা তখনো বাকি। একই ধাতু মানুষের নফসের ভেতরে কীভাবে কাজ করে, তা আছে ৯১:৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not One of You, Ever",
+          "bn": "তোমাদের একজনও না, কখনোই"
+        },
+        "p": [
+          {
+            "en": "Minkum min ahadin abada: not one of you, ever. Al-Biqa'i notes that min ahad takes in every person and abada all of time. But who is you? Al-Baghawi gives two answers. Some commentators take the words generally: without His protecting favour none of you would have been set right. Others say they address those who waded into the slander, and he traces this to Ibn 'Abbas (RA) through 'Ata: none of you would have had his repentance accepted. Al-Jalalayn follows the second. At-Tabari writes O people. The question is left open here.",
+            "bn": "মিনকুম মিন আহাদিন আবাদা: তোমাদের একজনও না, কখনোই না। বিকাঈ দেখান, মিন আহাদ সব মানুষকে ঘিরে নেয়, আর আবাদা সব সময়কে। কিন্তু 'তোমরা' কারা? বাগাভী দুটি উত্তর দেন। কিছু মুফাসসির কথাটিকে সবার জন্য ধরেন: তাঁর রক্ষা করা অনুগ্রহ ছাড়া তোমাদের কেউ ঠিক থাকত না। অন্যরা বলেন, কথাটা তাদের উদ্দেশে, যারা অপবাদের আলাপে নেমেছিল। আতার সূত্রে ইবন আব্বাস (রাঃ) থেকে তিনি এ মত আনেন: তোমাদের কারও তওবা কবুল হতো না। জালালাইন দ্বিতীয়টি নেয়। তাবারী লেখেন, হে মানুষ। প্রশ্নটি এখানে খোলাই রইল।"
+          },
+          {
+            "en": "On neither reading does the sentence hint at anything about the one who was talked about. The passage named the charge a lie in its first words (24:11) and closes by declaring the good cleared of what is said (24:26). 'A'isha (RA) was innocent, and her honour stands whole. That everyone needs Allah's favour to be pure is said of all people alike; it does not mean that a rumour must have had something in it. This caution is the article's own, and it is meant for anyone who has been slandered and reads this verse with a sore heart.",
+            "bn": "কোনো পাঠেই বাক্যটি তাঁর সম্পর্কে কিছু ইঙ্গিত করে না, যাঁকে নিয়ে কথা উঠেছিল। আলোচনার শুরুতেই অভিযোগটাকে মিথ্যা নাম দেওয়া হয়েছে (২৪:১১), আর শেষে ভালো মানুষদের ঘোষণা করা হয়েছে লোকের কথা থেকে মুক্ত (২৪:২৬)। আয়েশা (রাঃ) নির্দোষ ছিলেন, তাঁর সম্মান পুরোপুরি অটুট। পবিত্র থাকতে আল্লাহর অনুগ্রহ লাগে, এ কথা সব মানুষের বেলায় সমান। রটনার পেছনে কিছু একটা নিশ্চয়ই ছিল, এর মানে তা নয়। এই সতর্কতা এ লেখার নিজের। যিনি অপবাদের শিকার হয়েছেন আর ব্যথা নিয়ে এ আয়াত পড়ছেন, কথাটা তাঁর জন্য।"
+          },
+          {
+            "en": "Nor does the verse rank people, or let anyone announce whose footsteps a neighbour is following. 53:32 says, do not claim purity for yourselves. Muslim (2142) records that the Prophet ﷺ changed a girl's name from Barra, the righteous one, because Allah knows best who the righteous are; the reflection on 53:32 has the wording. If not one is pure without His favour, no one has a height to look down from.",
+            "bn": "আয়াতটি মানুষকে উঁচু-নিচুতেও সাজায় না। প্রতিবেশী কার পদাঙ্কে চলছে, এ আয়াত দেখিয়ে সে রায় দেওয়ার অধিকারও কাউকে দেয় না। ৫৩:৩২ আয়াত বলে, নিজেদের পবিত্র বলে দাবি করো না। মুসলিমে (২১৪২) আছে, নবী ﷺ একটি মেয়ের বাররা নামটি বদলে দেন, যার অর্থ নেককার, কারণ কে নেককার তা আল্লাহই ভালো জানেন। হাদীসের কথাগুলো আছে ৫৩:৩২ আয়াতের আলোচনায়। তাঁর অনুগ্রহ ছাড়া যখন একজনও পবিত্র নয়, তখন কাউকে নিচু চোখে দেখার মতো উঁচু জায়গাও কারও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Objection He Also Hears",
+          "bn": "আপত্তিটাও তিনি শোনেন"
+        },
+        "p": [
+          {
+            "en": "Wa lakinna Allaha yuzakki man yasha': but Allah purifies whom He wills. Az-Zamakhshari: He cleanses those who repent, by accepting their repentance when they make it sincere. Ibn al-Jawzi gives the sense as: He has willed to turn to you in forgiveness. As-Sa'di says it is those He knows will be purified by it, and he places here a supplication of the Prophet ﷺ, which asks Allah to give his soul its taqwa and to purify it. Muslim records it (2722) from Zayd ibn Arqam (RA), and its wording is in the reflection on 91:9. Purity is something to ask for.",
+            "bn": "ওয়া লাকিন্নাল্লাহা ইউযাক্কী মাইঁ ইয়াশা: তবে আল্লাহ যাকে চান পবিত্র করেন। যামাখশারী: যারা তওবা করে, তওবা খাঁটি হলে তা কবুল করে তিনি তাদের পরিষ্কার করেন। ইবনুল জাওযীর মতে এর মর্ম: তিনি তোমাদের তওবা কবুল করতে চেয়েছেন। সা'দী বলেন, যার ব্যাপারে তিনি জানেন যে এতে সে পবিত্র হবে। এখানেই তিনি নবী ﷺ-এর একটি দোয়া আনেন, যাতে আল্লাহর কাছে নফসের তাকওয়া আর তার পবিত্রতা চাওয়া হয়েছে। মুসলিম এটি যায়দ ইবন আরকাম (রাঃ) থেকে বর্ণনা করেন (২৭২২), পুরো কথাগুলো আছে ৯১:৯ আয়াতের আলোচনায়। পবিত্রতা তাই চেয়ে নেওয়ার জিনিস।"
+          },
+          {
+            "en": "Wa-llahu sami'un 'alim: and Allah is Hearing, Knowing. At-Tabari: He hears what you say with your mouths and take up with your tongues, and keeps count of it. Ibn 'Ashur sets the close between promise and threat: Allah hears whoever spreads indecency and knows the love of it in his heart, hears whoever objects and knows his dislike of it, and repays each. So, this article adds, a quiet 'I do not know that to be true' is heard as well.",
+            "bn": "ওয়াল্লাহু সামীউন আলীম: আল্লাহ সব শোনেন, সব জানেন। তাবারী: মুখে যা বলো আর জিহ্বায় যা তুলে নাও, তিনি শোনেন, হিসাবও রাখেন। ইবন আশূর এই শেষটুকুকে রাখেন ওয়াদা আর সতর্কবাণীর মাঝখানে। যে অশ্লীলতা ছড়ায় আল্লাহ তার কথা শোনেন, তার মনের টানও জানেন। যে আপত্তি করে তার কথাও শোনেন, তার মনের অপছন্দও জানেন। প্রত্যেককে তিনি তার প্রতিদান দেবেন। 'এটা সত্য কি না আমি জানি না', আস্তে বলা এই কথাটুকুও তাহলে শোনা হয়, এ কথা এ লেখার নিজের সংযোজন।"
+          },
+          {
+            "en": "Al-Biqa'i lets the verse lead into the next. Thank Allah, he says, for keeping you out of what others waded into; be patient with them, and do not cut off your kindness, for that will add to your own purity. That is the door to 24:22. As this article reads him, he is speaking to those who stayed out of the talk, not to the one it hurt. For a reader today, it suggests two small acts: if you have already taken such a step, turn back and ask Allah to purify you; then ask the same for everyone who slipped.",
+            "bn": "বিকাঈ এ আয়াতকে পরের আয়াতের দিকে এগিয়ে দেন। তিনি বলেন, অন্যরা যে আলাপে নেমেছিল আল্লাহ তোমাদের তা থেকে দূরে রেখেছেন, সে জন্য শুকরিয়া করো। তাদের ব্যাপারে ধৈর্য ধরো, তাদের প্রতি দয়া বন্ধ কোরো না, তাতে তোমাদের নিজেদের পবিত্রতা বাড়বে। ২৪:২২ আয়াতের দরজা এটাই। এ লেখার পাঠে, কথাটা তিনি বলছেন তাদের, যারা সে আলাপ থেকে দূরে ছিল; যিনি তাতে কষ্ট পেয়েছেন তাঁকে নয়। আজকের পাঠকের জন্য এ লেখার নিজের দুটি ছোট পরামর্শ: এমন পা যদি ফেলে থাকেন, তবে ফিরে আসুন, আর আল্লাহর কাছে চান তিনি যেন আপনাকে পবিত্র করেন। তারপর যারা পিছলে গেছে, তাদের সবার জন্যও একই জিনিস চান।"
+          }
+        ]
+      }
+    ]
+  },
   "24:22": {
     "sections": [
       {
