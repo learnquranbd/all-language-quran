@@ -83495,6 +83495,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you leave a trust with someone, say what to do if things go wrong; and if they chose otherwise, learn what moved them before you call it disobedience.",
     "lessonBn": "কারও হাতে আমানত দিলে বলে যান গোলমাল হলে কী করতে হবে। আর সে অন্য পথ বেছে নিলে, সেটাকে অবাধ্যতা বলার আগে জেনে নিন কী তাকে সেদিকে নিয়েছিল।"
+  },
+  "93:2": {
+    "reflectionEn": "After the forenoon, the night. The surah does not hurry from daylight to comfort; it swears by the dark as well, and only then says that the Lord has not left. The short verb that describes this night has been heard in several ways: it comes, it goes, it covers, it falls still. None of them makes the night an enemy. It is something Allah made, and something He swears by. I tend to treat my own nights as gaps, hours when nothing is given and nobody is near. The verse lets me look again. The same Lord holds the bright hour and the dark one. So what if the night I am in now is not proof of anything against me?",
+    "reflectionBn": "পূর্বাহ্নের পর রাত। সূরাটি দিনের আলো থেকে এক লাফে সান্ত্বনায় চলে যায় না। অন্ধকারেরও শপথ করে, তারপর বলে, রব ছেড়ে যাননি। এই রাতের বর্ণনায় যে ছোট্ট ক্রিয়াটি এসেছে, তাকে নানাভাবে বোঝা হয়েছে: রাত আসে, রাত চলে যায়, রাত ঢেকে দেয়, রাত স্থির হয়। কোনো অর্থেই রাত শত্রু নয়। রাত আল্লাহর সৃষ্টি, আর তিনি তার শপথ করেন। নিজের রাতগুলোকে আমি প্রায়ই ফাঁকা সময় ভাবি, যেন তখন কিছু দেওয়া হয় না, কাছে কেউ থাকে না। আয়াতটি আমাকে আবার তাকাতে বলে। উজ্জ্বল প্রহর আর অন্ধকার প্রহর, দুটোই এক রবের হাতে। তাহলে এখন যে রাতের মধ্যে আছি, তা যদি আমার বিরুদ্ধে কোনো কিছুরই প্রমাণ না হয়?",
+    "pointsEn": [
+      "What do I usually tell myself in the dark that I would not say to myself in the morning?",
+      "Tonight, what is one thing I could say to my Lord before I reach for my phone?",
+      "Which dark stretch of my life have I been reading as a verdict, when nobody has given one?",
+      "Do I let my nights be restful, for myself and for the people who share my home?",
+      "Who might be awake and alone tonight, and would be glad of a message or a call from me?"
+    ],
+    "pointsBn": [
+      "অন্ধকারে নিজেকে সাধারণত এমন কী কী বলি, যা সকালে কখনো বলতাম না?",
+      "আজ রাতে ফোনটা হাতে নেওয়ার আগে আমার রবকে কোন একটি কথা বলতে পারি?",
+      "জীবনের কোন অন্ধকার সময়টাকে আমি রায় বলে ধরে নিয়েছি, অথচ রায় তো কেউ দেয়নি?",
+      "আমার রাতগুলোকে কি আমি বিশ্রামের হতে দিই, নিজের জন্য আর ঘরের অন্যদের জন্যও?",
+      "আজ রাতে কে হয়তো একা জেগে আছে, আমার একটা বার্তা বা ফোন পেলে যার ভালো লাগবে?"
+    ],
+    "lessonEn": "Allah swears by the night as well as the forenoon: do not read a dark or lonely hour as a sign that your Lord has left you.",
+    "lessonBn": "আল্লাহ পূর্বাহ্নের যেমন শপথ করেন, রাতেরও তেমনি করেন। তাই অন্ধকার বা একাকী কোনো প্রহরকে এই আলামত ভাববেন না যে রব আপনাকে ছেড়ে গেছেন।"
   }
 };
 

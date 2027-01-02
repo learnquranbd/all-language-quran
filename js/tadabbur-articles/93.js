@@ -147,6 +147,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "93:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Verb Carries This Oath",
+          "bn": "একটি ক্রিয়ায় গোটা শপথ"
+        },
+        "p": [
+          {
+            "en": "Wa-l-layli idha saja: and by the night, when it saja. Three Arabic words make the second oath of the surah. The first oath, in 93:1, named the forenoon and described it no further. This one adds idha, when, and then a verb. Ibn 'Ashur notices the addition: the night, he says, has been tied to a particular time by the words idha saja, and he suggests a reason for it that a later section gives. So much rests on one short verb, and the early commentators did not all hear it alike.",
+            "bn": "ওয়াল্লাইলি ইযা সাজা: আর রাতের শপথ, যখন তা 'সাজা' হয়। (আরবি এই ক্রিয়ার সঙ্গে বাংলা 'সাজা' বা শাস্তির কোনো সম্পর্ক নেই।) তিনটি আরবি শব্দে সূরার দ্বিতীয় শপথ। ৯৩:১ আয়াতের প্রথম শপথে শুধু পূর্বাহ্নের নাম এসেছে, বাড়তি কোনো বর্ণনা নেই। এখানে যোগ হলো 'ইযা', মানে যখন, তারপর একটি ক্রিয়া। ইবন আশূর এই যোগটুকু খেয়াল করেন। তাঁর কথায়, 'ইযা সাজা' বলে রাতকে একটি বিশেষ সময়ের সঙ্গে বেঁধে দেওয়া হয়েছে। এর একটি সম্ভাব্য কারণও তিনি বলেন, পরের এক অংশে তা আসবে। আয়াতের অনেকখানি ভার তাই ছোট্ট একটি ক্রিয়ার উপর। আর প্রথম যুগের তাফসীরকারেরা সবাই সেটিকে একভাবে বোঝেননি।"
+          },
+          {
+            "en": "The comfort itself has not been spoken yet. It comes in 93:3, your Lord has not taken leave of you, nor has He come to hate, and the article on 93:3 to 93:5 tells of the pause in revelation and the taunt that came with it. The article on 93:1 stays with the forenoon. As-Sa'di shows where this oath is heading. In his short comment the night, when it saja and its darkness grows deep, is sworn by over one thing: the care Allah has for His Messenger ﷺ.",
+            "bn": "সান্ত্বনার কথাটি এখনো বলা হয়নি। তা আসে ৯৩:৩ আয়াতে: আপনার রব আপনাকে বিদায় দেননি, আপনাকে অপছন্দও করেননি। ওহীর বিরতি আর সেই সময়ের বিদ্রূপের কথা আছে ৯৩:৩ থেকে ৯৩:৫ আয়াতের আলোচনায়। পূর্বাহ্নের কথা আছে ৯৩:১ আয়াতের আলোচনায়। এই শপথ কোন দিকে এগোচ্ছে, সা'দী তা দেখিয়ে দেন। তাঁর ছোট্ট মন্তব্যে রাত যখন 'সাজা' হয় আর তার অন্ধকার ঘন হয়, তখনকার সেই রাতের শপথ করা হয়েছে একটি কথার উপর: তাঁর রাসূল ﷺ-এর প্রতি আল্লাহর যত্ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Arriving, Leaving, or at Rest",
+          "bn": "আসা, যাওয়া, নাকি থিতু হওয়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sorts the early explanations into three. The first says: when it comes on with its darkness. He gives this with a chain to Ibn 'Abbas (RA), and from al-Hasan: when it clothes the people, when it comes. The second says the reverse, when it goes, and this too he gives with a chain to Ibn 'Abbas. Al-Baghawi names the two routes: al-'Awfi passed on the coming, and al-Walibi the going. Two opposite answers stand under one Companion's name, and the article on 81:17 meets the same two routes over another night.",
+            "bn": "প্রথম যুগের ব্যাখ্যাগুলোকে তাবারী তিনটি ভাগে সাজান। প্রথম দল বলেন: রাত যখন তার অন্ধকার নিয়ে আসে। কথাটি তিনি সনদসহ ইবন আব্বাস (রাঃ) থেকে আনেন। হাসান থেকেও আনেন: যখন তা মানুষকে পোশাকের মতো ঢাকে, যখন তা আসে। দ্বিতীয় দল বলেন উল্টোটা: রাত যখন চলে যায়। এটিও তিনি সনদসহ ইবন আব্বাস থেকেই আনেন। দুই সূত্রের নাম বলে দেন বাগাভী: আসার কথাটি এসেছে আওফীর সূত্রে, যাওয়ার কথাটি ওয়ালিবীর সূত্রে। একই সাহাবীর নামে বিপরীত দুটি উত্তর। আরেক রাতের বেলায় এই দুই সূত্রের কথা আছে ৮১:১৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The third group hears rest in the word. Mujahid says istawa, it became level or settled; Qatada says it grew still with the creatures in it; ad-Dahhak speaks of its settling and its stillness; Ibn Zayd says, when it is still. At-Tabari gives his own preference to this group: the night when it has grown still with its people and is fixed in its darkness. Ibn 'Atiyya also calls the sense of stillness sounder than coming or turning away. Ibn Kathir joins two senses: it grew still, and so grew dark.",
+            "bn": "তৃতীয় দল শব্দটিতে শোনেন স্থিরতা। মুজাহিদ বলেন 'ইসতাওয়া', অর্থাৎ সমান বা থিতু হলো। কাতাদা বলেন, সৃষ্টিকে নিয়ে রাত স্থির হলো। দাহহাক বলেন তার থিতু হওয়া ও স্থিরতার কথা। ইবন যায়দ বলেন, যখন তা স্থির হয়। তাবারীর নিজের পছন্দ এই দলের কথা: রাত যখন তার মানুষদের নিয়ে স্থির হয় আর নিজের অন্ধকারে অটল থাকে। ইবন আতিয়্যাও আসা বা ফিরে যাওয়ার চেয়ে স্থিরতার অর্থকে বেশি সঠিক বলেন। ইবন কাসীর দুটি অর্থ এক করেন: রাত স্থির হলো, আর তাতে অন্ধকার হলো।"
+          },
+          {
+            "en": "Later books count more finely. Al-Mawardi lists five: it came, it darkened, it became level, it went, and the creatures in it grew still. Ibn al-Jawzi also lists five, and his fifth is that its darkness stretched out. The names shift too: Qatada appears under stillness in at-Tabari, while al-Qurtubi reports from him the coming of the night as well. This article leaves the sides as the commentators record them and does not choose between them.",
+            "bn": "পরের যুগের কিতাবগুলো মতগুলোকে আরও ভেঙে গোনে। মাওয়ারদী পাঁচটি মত দেন: রাত এলো, অন্ধকার হলো, সমান হলো, চলে গেল, আর তার ভেতরে সৃষ্টি স্থির হলো। ইবনুল জাওযীও পাঁচটি দেন, তাঁর পঞ্চমটি হলো: রাতের অন্ধকার দীর্ঘ হলো। নামগুলোও সব সময় এক জায়গায় থাকে না। তাবারীর কাছে কাতাদা আছেন স্থিরতার দলে, অথচ কুরতুবী তাঁর থেকে রাত আসার কথাটিও বর্ণনা করেন। তাফসীরকারেরা পক্ষগুলো যেভাবে লিখেছেন, এ আলোচনা সেভাবেই রেখে দেয়, কোনোটি বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sea With Its Waves Down",
+          "bn": "ঢেউ থেমে যাওয়া সাগর"
+        },
+        "p": [
+          {
+            "en": "Those who hear stillness point to the sea. The Arabs say bahrun sajin, at-Tabari writes, of a sea that is calm, and Ibn Zayd makes the comparison himself: this is the night's sajw, just as the stillness of the sea is its sajw. Az-Zamakhshari puts it as a picture, the sea's waves have gone quiet. At-Tabari brings a line of al-A'sha in which one man's sea has surged while another man's sea lies sajin.",
+            "bn": "যাঁরা স্থিরতা শোনেন, তাঁরা সাগরের উদাহরণ দেন। তাবারী লেখেন, শান্ত সাগরকে আরবরা বলে 'বাহরুন সাজিন'। ইবন যায়দ নিজেই তুলনাটি করেন: এটাই রাতের 'সাজ্ও', যেমন সাগরের স্থিরতা সাগরের 'সাজ্ও'। যামাখশারী কথাটি বলেন ছবির মতো করে: সাগরের ঢেউ থেমে গেছে। তাবারী আ'শার একটি পঙ্‌ক্তি আনেন। সেখানে একজনের সাগর ফুঁসে উঠেছে, আর অন্যজনের সাগর পড়ে আছে 'সাজিন' হয়ে।"
+          },
+          {
+            "en": "The same root describes a gaze. Al-Qurtubi says an eye is called sajiya when its glance is still, and Ibn 'Atiyya speaks of a look that is calm and does not dart about. A second poet, quoted without a name by at-Tabari and al-Qurtubi, uses the word for the night itself: \"How lovely the moonlit night, and the still night, and paths like the sheets of a weaver\" (our translation). In that line the night is something to be fond of.",
+            "bn": "একই মূলের শব্দ চোখের চাহনির বেলায়ও আসে। কুরতুবী বলেন, যে চোখের দৃষ্টি স্থির, তাকে 'সাজিয়া' বলা হয়। ইবন আতিয়্যা বলেন এমন চাহনির কথা, যা শান্ত, এদিক-ওদিক ছোটে না। আরেক কবির নাম না দিয়ে তাবারী ও কুরতুবী তাঁর একটি পঙ্‌ক্তি আনেন, সেখানে শব্দটি খোদ রাতের জন্যই এসেছে: \"কী সুন্দর চাঁদনি রাত, আর স্থির রাত, আর তাঁতির চাদরের মতো পথগুলো\" (আমাদের অনুবাদ)। এই পঙ্‌ক্তিতে রাত ভালো লাগার জিনিস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Exactly Goes Quiet",
+          "bn": "ঠিক কী নিঝুম হয়"
+        },
+        "p": [
+          {
+            "en": "If the night is still, what in it has stopped moving? One answer is people. 'Ikrima, as al-Mawardi reports him, says the creatures grow still in it, and az-Zamakhshari records the stillness of people and of voices. Ar-Razi explains how the night can then be called still: Arabic says a sleeping night and a fasting day, when it is people who sleep and fast. Tantawi draws the scene in a sentence, the night when it is still and people sleep in it after the toil of work.",
+            "bn": "রাত যদি স্থির হয়, তবে তার ভেতরে থামল কী? একটি উত্তর: মানুষ। মাওয়ারদীর বর্ণনায় ইকরিমা বলেন, সৃষ্টি তার ভেতরে স্থির হয়। যামাখশারী মানুষ আর তাদের আওয়াজ থেমে যাওয়ার কথা লেখেন। তাহলে রাতকেই স্থির বলা হলো কীভাবে? রাযী তা বুঝিয়ে দেন: আরবিতে বলা হয় ঘুমন্ত রাত আর রোযাদার দিন, অথচ ঘুমায় আর রোযা রাখে মানুষ। তানতাবী এক বাক্যে দৃশ্যটি আঁকেন: রাত যখন স্থির হয়, আর কাজের খাটুনির পর মানুষ তাতে ঘুমায়।"
+          },
+          {
+            "en": "A second answer is the darkness. Al-Baghawi gives it from Qatada and Ibn Zayd: the night is still and its dark has settled, so that it does not increase after that. Ibn Qutayba, in Ibn al-Jawzi's report, places this at the point where the dark has reached its limit. Al-Alusi explains that the darkness, as far as the senses can tell, no longer changes by deepening or lifting, and he puts it around the time when the sun stands beneath our feet: the middle of the night.",
+            "bn": "দ্বিতীয় উত্তর: অন্ধকার। বাগাভী তা আনেন কাতাদা ও ইবন যায়দ থেকে: রাত স্থির হয়েছে, তার অন্ধকার থিতু হয়েছে, এরপর আর বাড়ে না। ইবনুল জাওযীর বর্ণনায় ইবন কুতাইবা বলেন, এটা হয় অন্ধকার যখন তার শেষ সীমায় পৌঁছায়। আলূসী বুঝিয়ে বলেন, ইন্দ্রিয়ে যতটুকু ধরা পড়ে, অন্ধকার তখন আর ঘন বা হালকা হয়ে বদলায় না। সময়টা তাঁর মতে সূর্য যখন আমাদের পায়ের নিচ বরাবর থাকে, তার কাছাকাছি, অর্থাৎ মাঝরাত।"
+          },
+          {
+            "en": "A third answer is the wind. Az-Zamakhshari passes on, as something said, that a sajiya night is one whose wind has dropped, and ar-Razi gives the same usage while reporting the linguists Abu 'Ubayd, al-Mubarrad and az-Zajjaj for the sense of stillness. Al-Alusi notes that reading the verse this way has been allowed, and offers a thought about why: perhaps because a night without wind is further from dangers.",
+            "bn": "তৃতীয় উত্তর: বাতাস। যামাখশারী 'বলা হয়েছে' বলে আনেন, 'সাজিয়া' রাত হলো সেই রাত যার বাতাস পড়ে গেছে। রাযীও একই ব্যবহারের কথা বলেন, যেখানে তিনি স্থিরতার অর্থটি আনেন ভাষাবিদ আবু উবাইদ, মুবাররাদ ও যাজ্জাজ থেকে। আলূসী জানান, আয়াতটিকে এ অর্থে নেওয়ারও অবকাশ দেওয়া হয়েছে। কারণ নিয়ে তাঁর একটি ভাবনাও আছে: হয়তো এজন্য যে বাতাসহীন রাত বিপদ থেকে বেশি দূরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like a Cloth Drawn Over",
+          "bn": "টেনে দেওয়া চাদরের মতো"
+        },
+        "p": [
+          {
+            "en": "Another family of readings hears covering. Al-Asma'i, quoted by al-Qurtubi, says the sajw of the night is its covering the day, as a man is covered over with a cloth. Al-Qurtubi gives from ad-Dahhak that it covered everything, and al-Baghawi reports from 'Ata' and ad-Dahhak: it covered everything with darkness. Ibn 'Ashur uses the cloth too, for length as much as for hiding: the night's dark has stretched and lasted, like the covering of a person whose whole body is under the sheet.",
+            "bn": "আরেক ধারার ব্যাখ্যায় শব্দটির অর্থ ঢেকে দেওয়া। কুরতুবীর উদ্ধৃতিতে আসমাঈ বলেন, রাতের 'সাজ্ও' মানে দিনকে ঢেকে দেওয়া, যেভাবে একজন মানুষকে কাপড় দিয়ে ঢেকে দেওয়া হয়। দাহহাক থেকে কুরতুবী আনেন: রাত সবকিছু ঢেকে দিল। আতা ও দাহহাক থেকে বাগাভী আনেন: অন্ধকার দিয়ে সবকিছু ঢেকে দিল। কাপড়ের উপমাটি ইবন আশূরও নেন, তবে আড়াল করার পাশাপাশি দৈর্ঘ্য বোঝাতেও। রাতের অন্ধকার ছড়িয়েছে, দীর্ঘ হয়েছে, যেমন চাদরের নিচে কারও গোটা শরীর ঢাকা পড়ে।"
+          },
+          {
+            "en": "How far apart are these meanings? Ar-Razi thinks not very far. The people of language, he writes, mention three senses for saja that lie close together: it grew still, it grew dark, it covered. He then says the sayings of the commentators do not go outside these three. His summary does not erase the reports of coming and going in at-Tabari, and al-Alusi calls those two contrary to the well-known view.",
+            "bn": "অর্থগুলো একে অন্যের থেকে কত দূরে? রাযীর মতে খুব দূরে নয়। তিনি লেখেন, ভাষাবিদেরা 'সাজা'র কাছাকাছি তিনটি অর্থ বলেন: স্থির হলো, অন্ধকার হলো, ঢেকে দিল। তারপর বলেন, তাফসীরকারদের কথা এই তিনটির বাইরে যায় না। এই সারকথায় তাবারীর আনা আসা ও যাওয়ার বর্ণনা মুছে যায় না, আর আলূসী ওই দুটিকে প্রসিদ্ধ মতের বিপরীত বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why These Two Hours Together",
+          "bn": "এই দুই প্রহর পাশাপাশি কেন"
+        },
+        "p": [
+          {
+            "en": "Why swear by the forenoon and the night over this news in particular? Ar-Razi offers several answers, and one turns on a word from the next verse. At times the hours of the night grow and those of the day shrink, and at times it is the other way round. The growth is not from whim, and the shrinking is not from qila, dislike; it is from wisdom. So it is with revelation: now sent down, now held back, and the holding back was no more from dislike than the sending down was from whim.",
+            "bn": "বিশেষ করে এই খবরটির উপর পূর্বাহ্ন আর রাতের শপথ কেন? রাযী কয়েকটি উত্তর দেন। তার একটি দাঁড়িয়ে আছে পরের আয়াতের একটি শব্দের উপর। কখনো রাতের প্রহর বাড়ে আর দিনের প্রহর কমে, কখনো হয় উল্টোটা। বাড়াটা খেয়ালের বশে নয়, কমাটাও 'কিলা' বা অপছন্দের কারণে নয়। এর পেছনে আছে হিকমত। ওহীর ব্যাপারও তাই: কখনো নাযিল হয়, কখনো থেমে থাকে। নাযিল হওয়া যেমন খেয়ালের বশে ছিল না, থেমে থাকাও তেমনি অপছন্দের কারণে ছিল না।"
+          },
+          {
+            "en": "Ibn al-Qayyim asks the reader to notice how the oath matches what it is sworn over. The light of the forenoon arrives after the darkness of night, and the light of revelation arrived after it had been held back. Then he argues from mercy: He who does not leave His servants in an endless night, but guides them by daylight to their needs, would not leave them in the darkness of ignorance either. His word for endless, sarmad, is the word of 28:71, and the article on 28:72 and 28:73 follows it.",
+            "bn": "যার শপথ আর যে কথার উপর শপথ, দুটো কীভাবে মিলে যায়, ইবনুল কাইয়্যিম পাঠককে তা খেয়াল করতে বলেন। পূর্বাহ্নের আলো আসে রাতের অন্ধকারের পর, আর ওহীর আলো এসেছিল তা থেমে থাকার পর। এরপর তিনি যুক্তি দেন রহমত থেকে। যিনি বান্দাদের অন্তহীন রাতে ফেলে রাখেন না, দিনের আলোয় তাদের প্রয়োজনের পথ দেখান, তিনি তাদের অজ্ঞতার অন্ধকারেও ফেলে রাখবেন না। অন্তহীন বোঝাতে তাঁর শব্দটি 'সারমাদ', ২৮:৭১ আয়াতেরই শব্দ। ২৮:৭২ ও ২৮:৭৩ আয়াতের আলোচনায় সে কথা আছে।"
+          },
+          {
+            "en": "The order is worth a look as well. Surah 92 opens with the night and then the day; here the forenoon comes first. Ar-Razi says each has a merit the other lacks, the night that of coming first, since 6:1 names the darknesses before the light, and the day that of light, so now one leads and now the other. Al-Alusi too explains the forenoon's place here by the honour of its light. Ibn Kathir takes the pair as a clear proof of their Creator's power, as the article on 93:1 tells.",
+            "bn": "ক্রমটিও দেখার মতো। ৯২ নম্বর সূরা শুরু হয় রাত দিয়ে, তারপর দিন। এখানে আগে এসেছে পূর্বাহ্ন। রাযী বলেন, দুটোরই এমন একটি মর্যাদা আছে যা অন্যটির নেই। রাতের মর্যাদা আগে আসায়, কারণ ৬:১ আয়াতে আলোর আগে অন্ধকারের নাম এসেছে। দিনের মর্যাদা আলোয়। তাই কখনো এটি আগে, কখনো ওটি। এখানে পূর্বাহ্ন আগে আসার কারণ হিসেবে আলূসীও তার আলোর মর্যাদার কথা বলেন। ইবন কাসীর এই জোড়াকে দেখেন স্রষ্টার ক্ষমতার স্পষ্ট প্রমাণ হিসেবে, সে কথা আছে ৯৩:১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Voice Heard From the Roof",
+          "bn": "ছাদ থেকে শোনা কণ্ঠ"
+        },
+        "p": [
+          {
+            "en": "Here is the reason Ibn 'Ashur suggests for that added when. The forenoon, as the time when sunlight breaks out, hints at revelation coming down and people being guided by it. The night is the time when the Prophet ﷺ stood with the Qur'an, and the idolaters used to hear him from their houses near his, or from the Sacred Mosque. So perhaps, he says, idha saja marks the time of his standing, and he cites 73:2 and 73:3, stand the night except a little, half of it or a little less.",
+            "bn": "ওই বাড়তি 'যখন'-এর যে কারণ ইবন আশূর বলেন, তা এই। পূর্বাহ্ন সূর্যের আলো ফুটে ওঠার সময়, তাই তাতে ইশারা আছে ওহী নাযিল হওয়া আর তা দিয়ে মানুষের পথ পাওয়ার দিকে। আর রাত ছিল নবী ﷺ-এর কুরআন নিয়ে দাঁড়ানোর সময়। মুশরিকরা তাঁর ঘরের কাছে নিজেদের ঘর থেকে, কিংবা মসজিদুল হারাম থেকে, সেই তিলাওয়াত শুনত। তাই হয়তো 'ইযা সাজা' তাঁর সেই দাঁড়ানোর সময়টিই বোঝায়। তিনি ৭৩:২ ও ৭৩:৩ আনেন: রাতে দাঁড়ান, অল্প কিছু অংশ ছাড়া, রাতের অর্ধেক, কিংবা তার চেয়ে একটু কম।"
+          },
+          {
+            "en": "None of the commentaries read here ties a hadith to the verb itself. A general narration can stand beside Ibn 'Ashur's remark, though it does not name this verse. In Sunan Ibn Majah (1349), Umm Hani' bint Abi Talib (RA) says: \"I used to hear the Prophet (ﷺ) reciting at night when I was on the roof of my house.\" Ibn Majah gives no grading with it. An-Nasa'i (1013) records nearly the same words from her, also without a grading, and without the mention of night. The report does not say when this was, or which verses she heard.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই খোদ ক্রিয়াটির সঙ্গে কোনো হাদীস জুড়ে দেয় না। ইবন আশূরের কথার পাশে একটি সাধারণ বর্ণনা রাখা যায়, যদিও তাতে এই আয়াতের নাম নেই। সুনান ইবন মাজাহতে (১৩৪৯) উম্মু হানী বিনত আবী তালিব (রাঃ) বলেন: \"আমি যখন আমার ঘরের ছাদে থাকতাম, তখন রাতে নবী ﷺ-এর তিলাওয়াত শুনতাম।\" (আমাদের অনুবাদ) ইবন মাজাহ এর সঙ্গে কোনো মান উল্লেখ করেননি। নাসাঈ (১০১৩) তাঁর থেকেই প্রায় একই কথা এনেছেন, সেখানেও কোনো মান উল্লেখ নেই, রাতের কথাও নেই। ঘটনাটি কবেকার, বা তিনি কোন আয়াত শুনেছিলেন, বর্ণনায় তা বলা নেই।"
+          },
+          {
+            "en": "Al-Qurtubi passes on a related reading, introduced only with it is said: the two oaths mean the servants who worship Allah in the time of the forenoon, and the servants who worship Him by night when it grows dark. Other readings he relays, about inner light and inner dark, are left aside here. And where the sources speak of idolaters who listened or taunted, they describe people of that time and place; the verse licenses nothing against any living person or community.",
+            "bn": "কাছাকাছি একটি ব্যাখ্যা কুরতুবী আনেন, শুধু 'বলা হয়' কথাটি দিয়ে: দুই শপথের উদ্দেশ্য সেই বান্দারা, যারা পূর্বাহ্নের সময় আল্লাহর ইবাদত করে, আর সেই বান্দারা, যারা রাত অন্ধকার হলে তাঁর ইবাদত করে। দুই সময়কে ভেতরের আলো আর ভেতরের অন্ধকার বলে নেওয়া কিছু ব্যাখ্যাও তিনি আনেন, সেগুলো এখানে রাখা হলো না। আর সূত্রগুলোতে যে মুশরিকদের শোনা বা বিদ্রূপের কথা আছে, তা সেই সময় ও সেই জায়গার মানুষের বর্ণনা। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For a Night That Feels Long",
+          "bn": "যে রাত ফুরাতে চায় না"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi says something kind about the forenoon. It is the hour when people gather and company is complete after the loneliness of the night, and so the oath carries good news to the Prophet ﷺ: after your loneliness while revelation was held back, the forenoon of its coming down will appear. That was said of him and of revelation. What follows is this article's own reflection and not a tafsir, and it makes no promise about when any particular person's difficulty will end.",
+            "bn": "পূর্বাহ্ন নিয়ে রাযী একটি মমতার কথা বলেন। এ সেই প্রহর, যখন রাতের একাকিত্বের পর মানুষ একত্র হয়, সঙ্গ পূর্ণ হয়। তাই এই শপথ নবী ﷺ-এর জন্য সুসংবাদ: ওহী থেমে থাকায় আপনার যে একাকিত্ব, তার পর ওহী নাযিলের পূর্বাহ্ন দেখা দেবে। কথাটি তাঁর সম্পর্কে, আর ওহী সম্পর্কে। এরপর যা আসছে তা এ আলোচনার নিজের ভাবনা, তাফসীর নয়। কোনো মানুষের কষ্ট কবে ফুরাবে, তার কোনো ওয়াদাও এতে নেই।"
+          },
+          {
+            "en": "The surah gives the night an oath of its own, and it does so before the reassurance. A person kept awake by grief, illness, fear or work, or who has felt low for a long time, may take the dark as proof that nobody is there. This verse does not say so. The night in it is something Allah swears by. If the nights stay heavy, telling someone you trust and seeing a doctor are sensible steps and no failure of faith.",
+            "bn": "সূরাটিতে রাতের জন্যও আলাদা একটি শপথ আছে, আর তা এসেছে আশ্বাসের আগেই। শোক, অসুখ, ভয় বা কাজ যাঁকে রাতে জাগিয়ে রাখে, বা অনেক দিন ধরে যাঁর মন ভারী, তিনি হয়তো এই অন্ধকারকেই প্রমাণ ভাবেন যে পাশে কেউ নেই। আয়াতটি তা বলে না। এখানে রাত এমন কিছু, যার শপথ আল্লাহ করেন। রাতগুলো ভারীই থেকে গেলে ভরসার কাউকে বলা আর ডাক্তার দেখানো বুদ্ধির কাজ, ঈমানের ব্যর্থতা নয়।"
+          },
+          {
+            "en": "There is also a small practice in the verse, whichever way the verb is read. Before sleep tonight I can stop for a minute and notice the dark as something made, by the same Lord who makes the morning. I might recite this short surah once, slowly, and let its second oath be about the hour I am in. Then, if there is strength for it, a few words of prayer; and if there is only tiredness, sleep, which the night was also given for.",
+            "bn": "ক্রিয়াটি যেভাবেই পড়ি, আয়াতটিতে ছোট্ট একটি আমলের সুযোগও আছে। আজ রাতে ঘুমের আগে এক মিনিট থামতে পারি। খেয়াল করতে পারি, এই অন্ধকারও সৃষ্টি, আর তার স্রষ্টা সেই একই রব, যিনি সকালও সৃষ্টি করেন। ছোট্ট এই সূরাটি একবার ধীরে ধীরে পড়তে পারি, যে প্রহরে আছি দ্বিতীয় শপথটিকে সেই প্রহরের কথা বলে শুনতে পারি। তারপর শক্তি থাকলে কয়েকটি কথায় দোয়া। আর যদি থাকে শুধু ক্লান্তি, তবে ঘুম। রাত তো সেজন্যও দেওয়া হয়েছে।"
+          }
+        ]
+      }
+    ]
+  },
   "93:3-5": {
     "sections": [
       {
