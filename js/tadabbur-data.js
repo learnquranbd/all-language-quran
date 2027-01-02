@@ -82237,6 +82237,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Say 'we have seen and heard' today, while it can still become a deed; the chance to go and do good is already in your hands.",
     "lessonBn": "'দেখেছি, শুনেছি' কথাটা আজই বলুন, যখন তা কাজে পরিণত করা যায়। গিয়ে নেক আমল করার যে সুযোগ তারা চাইবে, তা এখনই আপনার হাতে আছে।"
+  },
+  "13:27": {
+    "reflectionEn": "They asked why no sign had come down to him from his Lord. I know a quieter form of that sentence. If only Allah showed me something, I would pray again. If only this one thing were answered, I would be sure. The reply does not promise them a wonder, and it does not argue. It says that Allah leaves astray whom He wills and guides whoever turns back. The first half makes me careful: I cannot read anyone's name into it, not my neighbour's and not my own. The second half gives me something to do. Before I ask what has not come down to me, I can ask which way I am facing. Turning is open to me now, even after a long time away.",
+    "reflectionBn": "তারা বলেছিল, তাঁর রবের কাছ থেকে তাঁর উপর একটা নিদর্শন নামল না কেন? এ কথার একটা চাপা রূপ আমারও চেনা। আল্লাহ যদি আমাকে কিছু একটা দেখাতেন, আবার নামায ধরতাম। এই একটা দোয়া কবুল হলে মনটা নিশ্চিত হতো। জবাবে তাদের কোনো অলৌকিক কিছুর কথা দেওয়া হয়নি, তর্কও করা হয়নি। বলা হয়েছে, আল্লাহ যাকে ইচ্ছা পথহারা রাখেন, আর যে ফিরে আসে তাকে পথ দেখান। প্রথম অংশ আমাকে সাবধান করে। সেখানে কারও নাম বসানোর অধিকার আমার নেই, প্রতিবেশীর নয়, নিজেরও নয়। দ্বিতীয় অংশ আমার হাতে একটা কাজ দেয়। আমার কাছে কী আসেনি, সে প্রশ্নের আগে দেখতে পারি আমার মুখ কোন দিকে। ফেরার পথ আমার জন্য এখনই খোলা, বহুদিন দূরে থাকার পরেও।",
+    "pointsEn": [
+      "What am I waiting to be shown before I do something I already know is right?",
+      "Which sign have I already been given, and walked past because it was not the one I ordered?",
+      "Is there someone I have quietly decided will never be guided, and what would change if I prayed for them instead?",
+      "What would turning back look like for me today, in one act small enough to finish before I sleep?",
+      "When did I last ask Allah for guidance itself, and not only for the things I want?"
+    ],
+    "pointsBn": [
+      "কোন কাজটা ঠিক জেনেও আমি বসে আছি, আগে কিছু একটা দেখতে পাব বলে?",
+      "কোন নিদর্শন আমি আগেই পেয়েছি, অথচ নিজের ফরমায়েশের সঙ্গে মেলেনি বলে পাশ কাটিয়ে গেছি?",
+      "এমন কেউ কি আছে, যার হিদায়াতের আশা আমি মনে মনে ছেড়ে দিয়েছি? হাল না ছেড়ে তার জন্য দোয়া করলে কী বদলাত?",
+      "আজ আমার জন্য ফিরে আসা মানে কী? ঘুমানোর আগেই শেষ করা যায়, এমন ছোট একটা কাজ কোনটা?",
+      "শুধু নিজের চাওয়াগুলো নয়, হিদায়াতটাই আল্লাহর কাছে শেষ কবে চেয়েছি?"
+    ],
+    "lessonEn": "Do not wait for a wonder before you move: turn back to Allah today with one small act, ask Him for guidance, and never count anyone, yourself included, as beyond it.",
+    "lessonBn": "অলৌকিক কিছুর অপেক্ষায় বসে থাকবেন না। আজই ছোট একটা আমল নিয়ে আল্লাহর দিকে ফিরুন, তাঁর কাছে হিদায়াত চান, আর কাউকেই, নিজেকেও, হিদায়াতের বাইরে ধরে নেবেন না।"
   }
 };
 

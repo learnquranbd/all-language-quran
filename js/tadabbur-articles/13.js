@@ -3327,6 +3327,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "13:27": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nine Words, Said Again",
+          "bn": "একই নয় শব্দ, আরেকবার"
+        },
+        "p": [
+          {
+            "en": "Wa-yaqulu lladhina kafaru lawla unzila 'alayhi ayatun min rabbih: and those who disbelieve say, why has a sign not been sent down to him from his Lord? The listener has heard this already. The same nine words, in the same order, open 13:7. There the reply spoke of the Messenger's task: you are only a warner. Here it speaks of straying and of guidance: say, Allah leaves astray whom He wills, and guides to Him whoever turns back. The count is this reflection's own.",
+            "bn": "ওয়া ইয়াকূলুল্লাযীনা কাফারূ লাওলা উনযিলা আলাইহি আয়াতুম মির রাব্বিহ: আর কাফিররা বলে, তাঁর রবের কাছ থেকে তাঁর উপর একটা নিদর্শন নামল না কেন? সূরাটি যিনি শুরু থেকে শুনছেন, কথাটা তাঁর চেনা। ঠিক এই নয়টি শব্দ, এই ক্রমেই, ১৩:৭ আয়াতের শুরুতে আছে। সেখানে জবাব ছিল রাসূলের দায়িত্ব নিয়ে: আপনি তো কেবল সতর্ককারী। এখানে জবাব পথ হারানো আর পথ পাওয়া নিয়ে: বলুন, আল্লাহ যাকে ইচ্ছা পথহারা রাখেন, আর যে ফিরে আসে তাকে তাঁর দিকে পথ দেখান। শব্দ গোনাটা এ লেখার নিজের।"
+          },
+          {
+            "en": "Why say it twice? Ibn 'Ashur compares it to a preacher who takes up a phrase from earlier in his sermon to add what was left to say. What remained, he says, was the main aim: to honour the sign that is the Qur'an, and its proof that the Messenger ﷺ is truthful. He also finds a thread back to 13:26, where these people were glad of their life in this world, deceived by their provision.",
+            "bn": "একই কথা দুবার কেন? ইবন আশূর তুলনা দেন একজন বক্তার সঙ্গে। বক্তা খুতবার আগের একটা কথা আবার তোলেন, যাতে সে বিষয়ে যা বাকি ছিল তা বলে নিতে পারেন। তাঁর মতে এখানে বাকি ছিল আসল উদ্দেশ্যটাই: কুরআন নামের নিদর্শনের মর্যাদা তুলে ধরা, আর তা যে রাসূল ﷺ-এর সত্যতার প্রমাণ, সেটা দেখানো। ১৩:২৬-এর সঙ্গেও তিনি একটা যোগ দেখেন। সেখানে এরা দুনিয়ার জীবন নিয়ে খুশি ছিল। হাতের রিযিক তাদের ধোঁকায় ফেলেছিল, বলেন তিনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wonders Made to Order",
+          "bn": "ফরমায়েশি নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "What would have satisfied them? At-Tabari has them ask for an angel to stand with him as a warner, or a treasure cast down to him. The Muyassar says a miracle the senses can grasp, like those of Musa (AS) and 'Isa (AS). Ibn 'Atiyya collects the demands of Quraysh: drop the sky on us in pieces, move the mountains away from us, turn the valley floor into fields and orchards like Jordan, bring our forefathers back to life. Several of these belong to 17:90 to 17:93 and 13:31.",
+            "bn": "কী পেলে তারা খুশি হতো? তাবারীর বর্ণনায় তারা চায় একজন ফেরেশতা, যিনি তাঁর সঙ্গে থেকে সতর্ক করবেন, কিংবা তাঁর কাছে ফেলে দেওয়া ধনভান্ডার। মুয়াসসার বলে, এমন মুজিযা যা ইন্দ্রিয় দিয়ে ধরা যায়, মূসা (আঃ) আর ঈসা (আঃ)-এর মুজিযার মতো। ইবন আতিয়্যা কুরাইশের দাবিগুলো জড়ো করেন: আকাশটা টুকরো করে আমাদের উপর ফেলুন, পাহাড়গুলো সরিয়ে দিন, উপত্যকার মাটিকে জর্ডানের মতো ক্ষেত আর বাগান বানিয়ে দিন, আমাদের পূর্বপুরুষদের বাঁচিয়ে তুলুন। এর কয়েকটির আলোচনা ১৭:৯০ থেকে ১৭:৯৩ আর ১৩:৩১-এ।"
+          },
+          {
+            "en": "Who was asking? At-Tabari says the idolaters of the Prophet's own people. Al-Qurtubi goes further and names one man, whom we will meet again, and his companions. Tantawi says it is as though they thought the Qur'an, by their own claim, was not enough to be a sign of his truthfulness. Abu as-Su'ud says it is as though the great signs already sent down to him were no signs at all.",
+            "bn": "দাবিটা কাদের? তাবারী বলেন, নবী ﷺ-এর নিজের কওমের মুশরিকদের। কুরতুবী আরেক ধাপ এগিয়ে একজন মানুষ আর তাঁর সঙ্গীদের কথা বলেন, নাম ধরে। শেষের দিকে তাঁর কথায় আমরা ফিরব। তানতাবী বলেন, তারা যেন ভাবত, তাঁর সত্যতার নিদর্শন হিসেবে কুরআন যথেষ্ট নয়, অন্তত তাদের দাবি অনুযায়ী। আবুস সুঊদ বলেন, তাঁর উপর যেসব বিরাট নিদর্শন আগেই নেমেছে, সেগুলো যেন নিদর্শনই নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Does the Reply Fit?",
+          "bn": "জবাবটা মেলে কীভাবে"
+        },
+        "p": [
+          {
+            "en": "Read quickly, the answer seems to miss the question. They asked about a sign and were told about straying and guidance. Az-Zamakhshari raises this himself: how does the reply match what they said? He answers that it works as an expression of amazement at their words. The Prophet ﷺ had been given dazzling signs in great number, and the Qur'an alone was enough. When people deny all of that, as if no sign had ever come down to him, amazement is fitting. Ibn 'Ashur also hears amazement, and says it is the Messenger ﷺ who is invited to feel it.",
+            "bn": "তাড়াহুড়ো করে পড়লে মনে হয়, জবাবটা প্রশ্নের পাশ দিয়ে চলে গেল। তারা চাইল নিদর্শন, শুনল পথ হারানো আর পথ পাওয়ার কথা। প্রশ্নটা যামাখশারী নিজেই তোলেন: তাদের কথার সঙ্গে এ জবাব মেলে কীভাবে? তাঁর উত্তর, এ আসলে তাদের কথায় বিস্ময় প্রকাশ। নবী ﷺ-কে দেওয়া হয়েছিল বহু উজ্জ্বল নিদর্শন, আর একা কুরআনই যথেষ্ট ছিল। সব অস্বীকার করে কেউ যখন এমন ভাব করে যেন তাঁর উপর কোনোদিন কিছু নামেইনি, তখন অবাক হওয়াই মানায়। ইবন আশূরও এখানে বিস্ময় শোনেন। তাঁর মতে, রাসূল ﷺ-কেই সে বিস্ময়ের দিকে ডাকা হচ্ছে।"
+          },
+          {
+            "en": "Ar-Razi lists four ways in which the answer answers. One is this same amazement. Another is that clear signs had already come; Allah turned these people away from them and guided others by them to recognise that Muhammad ﷺ was truthful, so adding more would bring no benefit. A third is that many signs without guidance help nobody, while a single one does, when Allah gives guidance with it. The fourth belongs to the next section.",
+            "bn": "জবাবটা কোন কোন দিক থেকে জবাব হয়, রাযী তার চারটি ব্যাখ্যা দেন। একটি ওই বিস্ময়ই। আরেকটি হলো, স্পষ্ট নিদর্শন তো আগেই এসে গেছে। আল্লাহ এদের সেগুলো থেকে ফিরিয়ে রেখেছেন, আর সেগুলো দিয়েই অন্যদের পথ দেখিয়েছেন, তারা মুহাম্মাদ ﷺ-কে সত্য বলে চিনেছে। কাজেই নিদর্শন বাড়িয়ে লাভ নেই। তৃতীয়টি হলো, হিদায়াত ছাড়া অনেক নিদর্শনেও কারও উপকার হয় না, আবার আল্লাহ হিদায়াত দিলে একটি নিদর্শনেই উপকার হয়। চতুর্থটি পরের অংশের কথা।"
+          },
+          {
+            "en": "At-Tabari words it as what the Prophet ﷺ is told to say: whoever among you strays does not stray because no sign came down to me, and whoever is guided is not guided because one did; that is in Allah's hand. Ibn Kathir says the same of guidance and straying, that neither hangs on a sign being given or withheld, and he cites 10:96, 10:97, 10:101 and 6:111. Allah was able to grant what they asked, he adds. His ungraded report about the demand for gold is told at 17:59.",
+            "bn": "তাবারী কথাটা সাজান নবী ﷺ-এর জবানিতে, তাঁকে যা বলতে বলা হয়েছে সেভাবে: তোমাদের যে পথ হারায়, আমার উপর নিদর্শন নামেনি বলে সে পথ হারায় না। যে পথ পায়, নিদর্শন নেমেছে বলে সে পথ পায় না। এ আল্লাহর হাতে। ইবন কাসীরও বলেন, নিদর্শন দেওয়া বা না দেওয়ার উপর হিদায়াত বা গোমরাহি ঝুলে নেই। প্রমাণ হিসেবে আনেন ১০:৯৬, ১০:৯৭, ১০:১০১ আর ৬:১১১। তারা যা চেয়েছিল তা দিতে আল্লাহ সক্ষম, এটাও তিনি বলেন। সোনার দাবি নিয়ে একটি বর্ণনাও আনেন, তবে তার মান বলেন না। সেটা আছে ১৭:৫৯-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Each Explains the Straying",
+          "bn": "পথহারা রাখা: কার কী ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Inna llaha yudillu man yasha': Allah leaves astray whom He wills. The commentators do not explain these heavy words alike. Each is given here in his own terms, and no side is taken. At-Tabari says Allah leaves whom He wills without His help, so that person does not come to believe, and He grants success to whom He wills. Al-Qurtubi ties it to what these people had already received: as He led you astray after the signs He sent down, and kept you from drawing their proof, so He will when others come.",
+            "bn": "ইন্নাল্লাহা ইউদিল্লু মাই ইয়াশা: আল্লাহ যাকে ইচ্ছা পথহারা রাখেন। কথাটা ভারী, আর তাফসীরকারেরা এর ব্যাখ্যা একভাবে দেন না। এখানে প্রত্যেকের কথা তাঁর নিজের মতো করেই রাখা হলো, কোনো পক্ষ নেওয়া হলো না। তাবারী বলেন, আল্লাহ যাকে ইচ্ছা নিজের সাহায্য ছাড়া ছেড়ে দেন, ফলে সে ঈমান আনে না, আর যাকে ইচ্ছা তাওফীক দেন। কুরতুবী কথাটা জোড়েন এদের আগের পাওনার সঙ্গে: এত নিদর্শন নামানোর পরেও তিনি যেমন তোমাদের পথহারা রেখেছেন, সেগুলো থেকে প্রমাণ নিতে দেননি, নতুন নিদর্শন নামলেও তেমনই রাখবেন।"
+          },
+          {
+            "en": "Others describe the person meant. The Muyassar says: whom He wills among those who obstinately resist guidance, and miracles do not benefit such a person. Tantawi gives a reason: because he loved blindness more than guidance. Abu as-Su'ud says the willing here follows wisdom. Allah creates the straying in someone because that person has bent his own choice towards it, and leaves him absorbed in it, knowing that counsel will not help him.",
+            "bn": "অন্যরা বলেন, মানুষটা কেমন। মুয়াসসার বলে: জেদ করে যারা হিদায়াত ঠেলে দেয়, তাদের মধ্যে যাকে তিনি ইচ্ছা করেন। মুজিযা তার কোনো কাজে আসে না। তানতাবী কারণ দেখান: সে হিদায়াতের চেয়ে অন্ধত্বকে বেশি ভালোবেসেছে। আবুস সুঊদ বলেন, এখানে আল্লাহর ইচ্ছা হিকমত মেনে চলে। মানুষটা নিজের পছন্দকে সেদিকেই ঘুরিয়েছে বলে আল্লাহ তার মধ্যে গোমরাহি সৃষ্টি করেন, আর তাতেই তাকে ডুবে থাকতে দেন। কারণ তিনি জানেন, উপদেশ তার কাজে লাগবে না।"
+          },
+          {
+            "en": "Ar-Razi's fourth explanation comes from another scholar. On this reading the straying is away from Allah's mercy and reward, as a penalty for disbelief, and the guiding is to His Garden, for whoever repents and believes; the verse then does not speak of anyone being led away from the religion. Ar-Razi reports this here without a verdict. Al-Alusi is not satisfied with it, and holds that the verse plainly ascribes both good and ill to Allah. How His will and our choosing meet is a long discussion, not closed here. But the second half says whoever turned back, and it leaves out no one who turns.",
+            "bn": "রাযীর চতুর্থ ব্যাখ্যাটি আরেকজন আলিমের। এ মতে এখানে পথহারা করা মানে আল্লাহর রহমত আর সওয়াব থেকে দূরে রাখা, কুফরের শাস্তি হিসেবে। আর পথ দেখানো মানে জান্নাতের দিকে নেওয়া, যে তওবা করে ঈমান আনে তাকে। তাহলে কাউকে দ্বীন থেকে সরিয়ে নেওয়ার কথা আয়াতে নেই। রাযী এখানে মতটি শুধু বর্ণনা করেন, রায় দেন না। আলূসী এতে সন্তুষ্ট হন না। তাঁর মতে আয়াতটি ভালো ও মন্দ দুটোকেই স্পষ্টভাবে আল্লাহর দিকে সম্পর্কিত করে। আল্লাহর ইচ্ছা আর আমাদের বেছে নেওয়া কোথায় মেলে, সে আলোচনা দীর্ঘ। এ লেখা তা শেষ করার চেষ্টা করে না। তবে দ্বিতীয় অংশে বলা হয়েছে, যে ফিরে এসেছে। যারা ফেরে, তাদের কেউই এ কথা থেকে বাদ পড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Wording Changes Midway",
+          "bn": "মাঝপথে বদলে যাওয়া কথা"
+        },
+        "p": [
+          {
+            "en": "The two halves are not built alike. In 14:4 and 74:31, a comparison of my own, the pair is even: He leaves astray whom He wills and guides whom He wills. Here the second half says man anab, whoever turned back. For Abu as-Su'ud, naming the turning points to what calls for guidance, and it hints back at what called for the first half, which was their obstinacy. He and Tantawi also hear encouragement in it: the very people who made the demand are being urged to give up their defiance.",
+            "bn": "আয়াতের দুই অংশের গড়ন এক নয়। তুলনাটা আমার নিজের: ১৪:৪ আর ৭৪:৩১-এ জোড়াটা সমান, তিনি যাকে ইচ্ছা পথহারা রাখেন, যাকে ইচ্ছা পথ দেখান। এখানে দ্বিতীয় অংশে এসেছে মান আনাব, যে ফিরে এসেছে। আবুস সুঊদের কথায়, ফিরে আসার উল্লেখ ধরিয়ে দেয় হিদায়াত কিসে আসে। আবার প্রথম অংশের পেছনে কী ছিল, তারও ইশারা মেলে: তাদের জেদ। এতে তিনি আর তানতাবী উৎসাহও শোনেন। দাবিটা যারা করেছিল, তাদেরই বলা হচ্ছে অবাধ্যতা ছেড়ে দিতে।"
+          },
+          {
+            "en": "Abu as-Su'ud looks at the tenses as well. Yasha' is in the present, for a willing that goes on as long as their obstinacy goes on; anab is in the past, because the turning comes first and invites the guidance. Ibn 'Ashur says their unbelief had hidden causes that Allah knows, left unstated in the words whom He wills, and that the second half hints at one of them. They were too proud, and turned away when they heard the call. Had they turned back and yielded, he writes, Allah would have guided them.",
+            "bn": "ক্রিয়ার কালও আবুস সুঊদ খেয়াল করেন। ইয়াশা বর্তমান কালের, কারণ তাদের জেদ যত দিন চলে, এ ইচ্ছাও তত দিন চলে। আনাব অতীত কালের, কারণ ফিরে আসাটা আগে ঘটে, আর তা হিদায়াতকে ডেকে আনে। ইবন আশূর বলেন, তাদের ঈমান না আনার কিছু গোপন কারণ ছিল, যা আল্লাহ জানেন। 'যাকে ইচ্ছা' কথাটায় সেগুলো খুলে বলা হয়নি, তবে দ্বিতীয় অংশে একটির ইশারা আছে। দাওয়াত শুনে তারা অহংকার করেছিল, মুখ ফিরিয়ে নিয়েছিল। তিনি লেখেন, তারা যদি ফিরে আসত আর মেনে নিত, আল্লাহ অবশ্যই তাদের পথ দেখাতেন।"
+          },
+          {
+            "en": "Ibn al-Jawzi hears the clause from its other end. Only he returns to the truth whose return Allah has willed, he says, so it is as though the verse had said: and He guides whom He wills. He looks at the will behind the turning; Abu as-Su'ud and Ibn 'Ashur look at the turning and what follows it. Neither says that anyone who wants to return is refused.",
+            "bn": "ইবনুল জাওযী কথাটা শোনেন উল্টো দিক থেকে। তাঁর মতে, সত্যের দিকে ফেরে কেবল সে-ই, যার ফেরা আল্লাহ চেয়েছেন। কাজেই আয়াতটি যেন বলছে: আর তিনি যাকে ইচ্ছা পথ দেখান। তাঁর নজর ফিরে আসার পেছনে থাকা আল্লাহর ইচ্ছার দিকে। আবুস সুঊদ আর ইবন আশূরের নজর ফিরে আসার দিকে, আর তার পরে যা আসে সেদিকে। ফিরতে চায় এমন কাউকে ফিরিয়ে দেওয়া হয়, এ কথা দুই ব্যাখ্যার কোনোটিই বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ilayhi: To Whom, or What",
+          "bn": "ইলাইহি: কার দিকে, কিসের দিকে"
+        },
+        "p": [
+          {
+            "en": "Wa-yahdi ilayhi: and He guides to Him, or to it. The pronoun can be taken in different ways. Al-Qurtubi lists the truth, Islam, or Allah Himself, in the sense that He guides to His religion and His obedience whoever returns to Him with the heart. After the words it is said, he adds the Prophet ﷺ. Ibn 'Atiyya explains it as obedience to Allah and faith in Him, and allows that the pronoun may go back to the Qur'an or to Muhammad ﷺ.",
+            "bn": "ওয়া ইয়াহদী ইলাইহি: আর তিনি পথ দেখান তাঁর দিকে, কিংবা সেটার দিকে। সর্বনামটি নানাভাবে বোঝা যায়। কুরতুবী বলেন: সত্যের দিকে, ইসলামের দিকে, অথবা আল্লাহরই দিকে। শেষটার মানে, যে অন্তর দিয়ে তাঁর কাছে ফেরে, তাকে তিনি নিজের দ্বীন আর আনুগত্যের পথ দেখান। তারপর 'বলা হয়' কথাটি দিয়ে তিনি নবী ﷺ-এর কথাও যোগ করেন। ইবন আতিয়্যার ব্যাখ্যা, আল্লাহর আনুগত্য আর তাঁর উপর ঈমানের দিকে। সর্বনামটি কুরআন বা মুহাম্মাদ ﷺ-এর দিকে ফিরতে পারে, এটাও তিনি মানেন।"
+          },
+          {
+            "en": "Abu Hayyan mentions the Qur'an and the Messenger ﷺ, but says the apparent sense is Allah, with a word left out: to His religion and His law. Abu as-Su'ud stays with Allah Himself, and adds that this is a guidance which brings a person all the way there. Merely pointing out the road is not meant, since that reaches others too.",
+            "bn": "কুরআন আর রাসূল ﷺ, এ দুই সম্ভাবনার কথা আবু হাইয়ানও বলেন। তবে তাঁর মতে কথার বাহ্যিক অর্থ আল্লাহর দিকেই যায়, মাঝে একটা শব্দ উহ্য: তাঁর দ্বীন ও শরীয়তের দিকে। আবুস সুঊদ আল্লাহতেই থাকেন। তিনি বলেন, এ হিদায়াত মানুষকে গন্তব্য পর্যন্ত পৌঁছে দেয়। শুধু রাস্তা চিনিয়ে দেওয়া এখানে উদ্দেশ্য নয়, কারণ সেটুকু অন্যরাও পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Coming Back After Shying Away",
+          "bn": "দ্বিধার পর ফিরে আসা"
+        },
+        "p": [
+          {
+            "en": "Who, then, has turned back? Qatada, in at-Tabari, says: whoever repented and came forward. As-Sa'di says: whoever sought His pleasure. Ibn Kathir strings several together: whoever turned to Allah, returned to Him, sought His help and pleaded before Him. Az-Zamakhshari explains the verb as facing the truth, and says that at root it means entering the nawba, the turn, of good. The reflection on 30:31 follows that root further, and the next verse, 13:28, describes the hearts of those who turned.",
+            "bn": "ফিরে আসে যে, সে তাহলে কে? তাবারীর বর্ণনায় কাতাদা বলেন: যে তওবা করল আর এগিয়ে এল। সা'দী বলেন: যে তাঁর সন্তুষ্টি চাইল। ইবন কাসীর কয়েকটি কথা একসঙ্গে গাঁথেন: যে আল্লাহর দিকে ফিরল, তাঁর কাছে প্রত্যাবর্তন করল, তাঁর সাহায্য চাইল, তাঁর সামনে কাকুতি-মিনতি করল। যামাখশারীর ব্যাখ্যা, যে সত্যের দিকে মুখ করল। তাঁর মতে মূলে এর মানে কল্যাণের নাওবায়, অর্থাৎ পালায়, ঢুকে পড়া। শব্দটির মূল নিয়ে আরও আলোচনা ৩০:৩১-এ। যারা ফিরেছে তাদের অন্তর কেমন, সে কথা পরের আয়াতে, ১৩:২৮-এ।"
+          },
+          {
+            "en": "Two later commentators notice what may come before the turning. Tantawi defines inaba as returning to a thing after hesitation: many souls, when the truth is put to them, hesitate over it at first, then come back and embrace it once its proofs stand. Ibn 'Ashur says the soul shies away from the truth at first and then returns to it, so inaba here is the opposite of bolting, nufur. If so, and this thought is mine, a first recoil ends nobody's story. Someone who once walked out on the truth can still become the person this verb describes.",
+            "bn": "ফিরে আসার আগে কী ঘটতে পারে, পরের যুগের দুজন তাফসীরকার তা খেয়াল করেন। তানতাবীর সংজ্ঞায় ইনাবা মানে দ্বিধার পর কোনো কিছুর দিকে ফিরে আসা। সত্য সামনে এলে অনেক মন প্রথমে ইতস্তত করে, পরে দলিল দাঁড়িয়ে গেলে ফিরে এসে তা আঁকড়ে ধরে। ইবন আশূর বলেন, মন শুরুতে সত্য থেকে ছিটকে যায়, তারপর তার কাছে ফেরে। ইনাবা তাই এখানে নুফূর, অর্থাৎ ছুটে পালানোর, উল্টো। তাঁরা ঠিক হলে প্রথমবার পিছিয়ে গেলেই কারও গল্প শেষ হয়ে যায় না। এ ভাবনাটা আমার নিজের। যে একবার সত্যকে ফেলে চলে গিয়েছিল, এ ক্রিয়া একদিন তার কথাই বলতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One of Those Who Asked",
+          "bn": "যারা চেয়েছিল, তাদেরই একজন"
+        },
+        "p": [
+          {
+            "en": "The man al-Qurtubi names is 'Abdullah ibn Abi Umayya (RA), and the words of this verse are put down to him and his companions. The reflection on 17:90 tells how he is reported to have sworn never to believe until the Prophet ﷺ climbed into the sky. Under 17:92 Ibn Kathir writes how it ended. He entered Islam completely, \"and turned back to Allah\" (our translation): wa-anaba ila llah. It is the verb of our verse.",
+            "bn": "কুরতুবী যাঁর নাম বলেন, তিনি আবদুল্লাহ ইবন আবী উমাইয়া (রাঃ)। এ আয়াতের কথাগুলো কুরতুবী তাঁর আর তাঁর সঙ্গীদের বলে জানান। একটি বর্ণনায় তিনি কসম খেয়ে বলেন, নবী ﷺ আকাশে না ওঠা পর্যন্ত কখনো ঈমান আনবেন না। ঘটনাটি আছে ১৭:৯০-এর আলোচনায়। শেষটা কী হলো, ইবন কাসীর লেখেন ১৭:৯২-এ। তিনি পুরোপুরি ইসলাম গ্রহণ করলেন, \"আর আল্লাহর দিকে ফিরে এলেন\" (আমাদের অনুবাদ): ওয়া আনাবা ইলাল্লাহ। আমাদের আয়াতের ক্রিয়াটিই।"
+          },
+          {
+            "en": "Setting those pages side by side is this reflection's own doing, and it proves nothing about whom the verse had in view. But a man said to have made this demand, and to have been given this answer, was not shut out by it. The verse describes the stance of certain people in Makkah, and it licenses nothing against any living person or community. Nobody can point at a neighbour, a son or himself and say: Allah has left this person astray for good. We have been shown no such list.",
+            "bn": "পাতাগুলো পাশাপাশি রাখার কাজটা এ লেখার নিজের। আয়াতে ঠিক কাদের কথা বলা হয়েছে, তা এতে প্রমাণ হয় না। তবে যাঁর সম্পর্কে বলা হয়, তিনি এ দাবি করেছিলেন আর এ জবাব পেয়েছিলেন, তাঁর জন্য এ জবাবে দরজা বন্ধ হয়নি। আয়াতটি মক্কার কিছু মানুষের অবস্থান বর্ণনা করে। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এতে নেই। প্রতিবেশী, সন্তান বা নিজের দিকে আঙুল তুলে কেউ বলতে পারে না, আল্লাহ একে চিরকালের জন্য পথহারা রেখেছেন। এমন কোনো তালিকা আমাদের দেখানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Plead for Guidance Instead",
+          "bn": "তার চেয়ে হিদায়াত চাই"
+        },
+        "p": [
+          {
+            "en": "If signs do not guide by themselves, what is left to do? Ar-Razi draws the advice out of his third explanation: do not busy yourselves with asking for signs, but plead with Allah for guidance. None of the commentaries read here attaches a graded hadith to this verse. Two general narrations in Sahih Muslim, not attached to this verse, agree with him. In one (2577), Allah tells His servants to seek guidance from Him, and He will guide them; the line is given at 10:44. In the other (2721), the Prophet ﷺ himself asks for guidance; its words are at 42:46.",
+            "bn": "নিদর্শন যদি নিজে থেকে পথ না দেখায়, তাহলে করার কী থাকে? রাযী তাঁর তৃতীয় ব্যাখ্যা থেকেই পরামর্শটা বের করেন: নিদর্শন চাওয়া নিয়ে ব্যস্ত হবেন না, বরং হিদায়াতের জন্য আল্লাহর কাছে কাকুতি-মিনতি করুন। এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে মান বলা কোনো হাদীস জোড়ে না। সহীহ মুসলিমের দুটি সাধারণ বর্ণনা এ আয়াতের সঙ্গে যুক্ত নয়, তবে তাঁর কথার সঙ্গে মেলে। একটিতে (২৫৭৭) আল্লাহ বান্দাদের বলেন তাঁর কাছে হিদায়াত চাইতে, তিনি পথ দেখাবেন। কথাটি আছে ১০:৪৪-এর আলোচনায়। অন্যটিতে (২৭২১) নবী ﷺ নিজেই হিদায়াত চান। তার শব্দগুলো আছে ৪২:৪৬-এ।"
+          },
+          {
+            "en": "I know this demand from the inside: if only I were shown something, I would start again. As I read it, neither an honest question nor a plea for a sign in need is blamed here. Ibn Kathir says of the gathering in 17:90 that, had they been asking in order to be guided, they would have been answered. So I can ask, and turn while I ask: one prayer made on its time, one habit put down, or one sentence said to Allah in my own language. None of these needs a wonder first.",
+            "bn": "এ দাবিটা আমার ভেতর থেকে চেনা: আমাকে যদি কিছু একটা দেখানো হতো, আবার শুরু করতাম। আমি যতটা বুঝি, সৎ মনে করা প্রশ্ন কিংবা বিপদে পড়ে আল্লাহর কাছে নিদর্শন চাওয়া, কোনোটিরই নিন্দা এখানে নেই। ১৭:৯০-এর সেই মজলিস নিয়ে ইবন কাসীর বলেন, তারা যদি পথ পাওয়ার জন্যই চাইত, তাদের চাওয়া পূরণ করা হতো। তাই আমি চাইতে পারি, আর চাইতে চাইতেই ফিরতে পারি। সেটা হতে পারে সময়মতো পড়া এক ওয়াক্ত নামায, ছেড়ে দেওয়া একটা অভ্যাস, কিংবা নিজের ভাষায় আল্লাহকে বলা একটা কথা। এর কোনোটার জন্যই আগে অলৌকিক কিছু দেখা লাগে না।"
+          }
+        ]
+      }
+    ]
+  },
   "13:28": {
     "sections": [
       {
