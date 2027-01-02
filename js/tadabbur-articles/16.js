@@ -11727,6 +11727,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:111": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Day Mercy Is Needed",
+          "bn": "যেদিন রহমত সবচেয়ে দরকার"
+        },
+        "p": [
+          {
+            "en": "Yawma ta'ti kullu nafsin tujadilu 'an nafsiha: on the Day when every soul comes pleading for itself. The sentence opens with a day, and the commentators ask what that day belongs to. Az-Zajjaj, as ar-Razi and Ibn al-Jawzi relay him, gives two answers. It may complete 16:110: your Lord is Forgiving, Merciful, on the Day when every soul comes. Or a verb is understood, remember the Day, or remind them of it, because the Qur'an is there to admonish, to warn and to remind.",
+            "bn": "ইয়াওমা তা'তী কুল্লু নাফসিন তুজাদিলু 'আন নাফসিহা: যেদিন প্রত্যেকে আসবে নিজের পক্ষে যুক্তি দিতে দিতে। বাক্যের শুরুতেই একটা দিনের কথা। তাফসীরকারেরা খোঁজেন, দিনটা কোন কথার সঙ্গে জোড়া। রাযী ও ইবনুল জাওযী যাজ্জাজের দুটি উত্তর এনেছেন। এক, এটি ১৬:১১০ আয়াতের শেষের সঙ্গে যুক্ত: আপনার রব ক্ষমাশীল, দয়ালু, সেই দিনে যেদিন প্রত্যেকে আসবে। দুই, এখানে একটি ক্রিয়া ঊহ্য আছে: সেই দিনকে স্মরণ করুন, অথবা তাদের স্মরণ করিয়ে দিন। কারণ কুরআন এসেছে উপদেশ দিতে, সতর্ক করতে, মনে করিয়ে দিতে।"
+          },
+          {
+            "en": "At-Tabari runs the two verses together in the first way, and Ibn 'Atiyya gives only that reading. Al-Alusi records the grounds on which it was preferred: it keeps the passage connected, and it answers 16:109, where others are the losers in the Hereafter. Naming that Day, he notes, takes nothing from His mercy at other times. Al-Muyassar takes the second way: remind them, O Messenger, of the Day of Resurrection. Ibn 'Ashur allows both, and on the second he hears a threat for those who were warned and a promise for those given good news.",
+            "bn": "তাবারী প্রথম পথে দুই আয়াতকে একটানা পড়েন, আর ইবন আতিয়্যা শুধু এই অর্থটিই দেন। কোন যুক্তিতে এ অর্থকে প্রাধান্য দেওয়া হয়েছে, আলূসী তা লেখেন: এতে কথার গাঁথুনি অটুট থাকে, আর ১৬:১০৯ আয়াতের সঙ্গে একটা বৈপরীত্য দাঁড়ায়, যেখানে অন্যরা আখিরাতে ক্ষতিগ্রস্ত। তিনি বলেন, সেই দিনের নাম নেওয়ায় অন্য সময়ের রহমত কমে যায় না। মুয়াসসার নেয় দ্বিতীয় পথ: হে রাসূল, আপনি তাদের কিয়ামতের দিনের কথা স্মরণ করিয়ে দিন। ইবন আশূর দুটোকেই জায়গা দেন। দ্বিতীয় অর্থে তিনি শোনেন সতর্ক-করা লোকদের জন্য হুঁশিয়ারি, আর সুসংবাদ-পাওয়া লোকদের জন্য ওয়াদা।"
+          },
+          {
+            "en": "Ar-Razi unfolds the first reading this way: Allah gives mercy and forgiveness on the very Day when a person's need of them is greatest. On the same reading, Ibn 'Ashur says the people of 16:110 are forgiven and shown mercy so completely that they find no trace of their sins, which most people are not free of. We notice ourselves that the reader hears Forgiving, Merciful before a single soul begins to plead. The verse describes that Day and names no one; it licenses nothing against any living person or community.",
+            "bn": "প্রথম অর্থটি রাযী খুলে বলেন এভাবে: মানুষের রহমত ও মাগফিরাতের প্রয়োজন যেদিন সবচেয়ে বেশি, আল্লাহ ঠিক সেই দিনেই তা দেবেন। একই অর্থ ধরে ইবন আশূর বলেন, ১৬:১১০ আয়াতের মানুষদের এমনভাবে ক্ষমা ও দয়া করা হবে যে নিজেদের গুনাহের কোনো চিহ্নই তারা খুঁজে পাবে না, আর গুনাহ থেকে অধিকাংশ মানুষই মুক্ত নয়। একটা ব্যাপার আমাদের নিজেদের চোখে পড়ে: আয়াতের ক্রমে পাঠক আগে শোনেন ক্ষমাশীল, দয়ালু। কোনো একজনের সাফাই শুরু হয় তার পরে। আয়াত সেই দিনের বর্ণনা দেয়, কারও নাম নেয় না। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How a Soul Has a Soul",
+          "bn": "নফসের আবার নফস কীভাবে"
+        },
+        "p": [
+          {
+            "en": "The wording invites a question that ar-Razi puts into words: a soul does not have another soul, so what is a soul pleading for its soul? Az-Zamakhshari answers from ordinary Arabic. The very self of a thing is called its nafs, and the opposite of that is ghayr, something other. The first nafs is the whole person, the second is his own self, as if it said: the Day every human being comes pleading for himself, with no concern for anyone else. Ibn 'Ashur says the two differ only in how one looks: the person, and that which makes him the person he is.",
+            "bn": "শব্দগুলো একটা প্রশ্ন জাগায়, আর রাযী সেটি মুখে আনেন: নফসের তো আরেকটা নফস থাকে না, তাহলে নফস তার নফসের পক্ষে বলবে, এ কথার মানে কী? যামাখশারী জবাব দেন সাধারণ আরবি থেকে। কোনো কিছুর নিজ সত্তাকে তার নফস বলা হয়, আর তার উল্টো হলো গায়র, অর্থাৎ অন্য কিছু। প্রথম নফস হলো গোটা মানুষটা, দ্বিতীয়টি তার নিজ সত্তা। যেন বলা হলো: যেদিন প্রত্যেক মানুষ আসবে নিজের পক্ষে বলতে বলতে, অন্য কারও ব্যাপারে তার কোনো ভাবনা থাকবে না। ইবন আশূরের মতে দুটির তফাত শুধু দেখার দিক থেকে: একদিকে ব্যক্তি, অন্যদিকে যা তাকে সেই ব্যক্তি বানায়।"
+          },
+          {
+            "en": "A smaller point of grammar occupied at-Tabari. Kull, every, is masculine, yet the verb is feminine. One grammarian of Basra explained that every soul means every human being, and that nafs itself may be treated as masculine or feminine. Others thought him mistaken. When kull is joined to a single indefinite noun, they said, the verb simply follows that noun: every woman is standing, every man is standing. At-Tabari records both. As-Sam'ani, asking the same question, gives the second answer.",
+            "bn": "ব্যাকরণের ছোট একটা প্রশ্ন নিয়েও তাবারী থেমেছেন। কুল্ল, অর্থাৎ প্রত্যেক, শব্দটি পুরুষবাচক, অথচ ক্রিয়াটি স্ত্রীবাচক। বসরার এক ব্যাকরণবিদ বলেছিলেন, প্রত্যেক নফস মানে প্রত্যেক মানুষ, আর নফস শব্দটি পুরুষবাচক স্ত্রীবাচক দুভাবেই চলে। অন্যরা মনে করতেন, তিনি ভুল বলছেন। তাঁদের কথা, কুল্ল যখন একটিমাত্র অনির্দিষ্ট বিশেষ্যের সঙ্গে জোড়ে, ক্রিয়া তখন সেই বিশেষ্যকেই মেনে চলে: প্রত্যেক নারী দাঁড়িয়ে, প্রত্যেক পুরুষ দাঁড়িয়ে। তাবারী দুটোই লিখেছেন। সামআনী একই প্রশ্ন তুলে দ্বিতীয় জবাবটিই দেন।"
+          },
+          {
+            "en": "Al-Biqa'i asks why the word is spoken out at all, when a pronoun could have done the work. A bare pronoun, he says, might have suggested that each one pleads on behalf of all the souls. Naming the soul again shuts that out: it pleads for itself alone. We would add a count of our own. Nafs stands three times in the fifteen words of this verse. One soul arrives, one is pleaded for, one is paid, and in each case it is the same person.",
+            "bn": "বিকাঈ জানতে চান, সর্বনামেই যখন কাজ চলত, শব্দটা আবার উচ্চারণ করা হলো কেন? তাঁর জবাব, শুধু সর্বনাম থাকলে মনে হতে পারত, প্রত্যেকে সবার পক্ষ নিয়ে কথা বলছে। নফস শব্দটি আবার আসায় সে সন্দেহের পথ বন্ধ: সে বলছে একা, কেবল নিজের জন্য। এর সঙ্গে আমাদের নিজেদের একটা গোনা যোগ করি। পনেরো শব্দের এই আয়াতে নফস এসেছে তিনবার। একজন হাজির হয়, একজনের পক্ষে বলা হয়, একজন প্রতিদান পায়। আর প্রতিবারই মানুষটা সেই একজনই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Defending With Everything It Has",
+          "bn": "যা আছে সব দিয়ে সাফাই"
+        },
+        "p": [
+          {
+            "en": "Tujadilu is glossed from several sides. At-Tabari: the soul disputes for itself and argues with what it sent ahead in the world, good or evil, faith or disbelief. Al-Muyassar: it disputes for itself and offers every excuse. Ibn 'Ashur defines the word as defence by speech, to escape the consequence of an act, and sends his reader back to 4:107, where the Prophet ﷺ is told not to plead for those who betray themselves. Al-Biqa'i reads it as making excuses, with a verb chosen to show a soul pushing back with the utmost it can manage.",
+            "bn": "তুজাদিলু শব্দটির অর্থ নানা দিক থেকে এসেছে। তাবারী বলেন, সে নিজের পক্ষে তর্ক করবে, আর দলিল দেবে দুনিয়ায় আগে যা পাঠিয়েছে তা দিয়ে: ভালো বা মন্দ, ঈমান বা কুফর। মুয়াসসার বলে, সে নিজের পক্ষে তর্ক করবে আর যত অজুহাত আছে সব পেশ করবে। ইবন আশূরের সংজ্ঞায় এ হলো কথা দিয়ে আত্মরক্ষা, কোনো কাজের দায় থেকে বাঁচার জন্য। পাঠককে তিনি ৪:১০৭ আয়াতে ফিরিয়ে নেন, যেখানে নবী ﷺ-কে বলা হয়েছে, যারা নিজেদের সঙ্গে খেয়ানত করে আপনি তাদের পক্ষে বিতর্ক করবেন না। বিকাঈর কাছে এর মানে ওজর দেখানো। তাঁর মতে জোরালো এই শব্দটি বেছে নেওয়া হয়েছে এটা বোঝাতে যে, সে সাধ্যের শেষটুকু দিয়ে নিজেকে বাঁচাতে চাইবে।"
+          },
+          {
+            "en": "What will be said? The commentators let other verses answer. Az-Zamakhshari hears it in the words these led us astray (7:38) and we were not associators (6:23). An-Nasafi adds the plea of those who say they obeyed their leaders and their great ones (33:67), and as-Sam'ani adds the people who point to the partners they used to call on (16:86). Set side by side, and this is our own observation, the pleas they chose mostly do one of two things: they point at somebody else, or they deny the deed.",
+            "bn": "সেদিন কী বলা হবে? জবাবটা তাফসীরকারেরা অন্য আয়াত থেকেই শোনান। যামাখশারী তা শোনেন এই কথাগুলোতে: এরাই আমাদের পথভ্রষ্ট করেছে (৭:৩৮), আর আমরা মুশরিক ছিলাম না (৬:২৩)। নাসাফী যোগ করেন তাদের কথা, যারা বলবে আমরা আমাদের নেতা আর বড়দের কথা মেনে চলেছি (৩৩:৬৭)। সামআনী যোগ করেন তাদের কথা, যারা নিজেদের ডাকা শরীকদের দেখিয়ে দেবে (১৬:৮৬)। পাশাপাশি রাখলে একটা জিনিস ধরা পড়ে, আর এটা আমাদের নিজেদের দেখা: তাঁরা যে সাফাইগুলো বেছেছেন, সেগুলো বেশির ভাগই দুটি কাজের একটি করে। হয় আঙুল তোলে অন্যের দিকে, নয়তো কাজটাই অস্বীকার করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Believer and Denier Alike?",
+          "bn": "মুমিন ও কাফির সবাই কি?"
+        },
+        "p": [
+          {
+            "en": "Those examples come from people who denied. Does the verse speak only of them? Ibn 'Atiyya says its apparent sense is that every soul pleads, believing or disbelieving, and Abu Hayyan agrees. When the disbelievers plead with lies and denials, Ibn 'Atiyya continues, their limbs and the messengers testify against them, and then they no longer speak, nor are they permitted to offer excuses (77:36). So the verses fit together, since that Day has different stations. Al-Qurtubi's own way of joining them is told in the reflection on 11:105.",
+            "bn": "এ উদাহরণগুলো এসেছে অস্বীকারকারীদের মুখ থেকে। আয়াতটি কি তাহলে শুধু তাদের কথাই বলছে? ইবন আতিয়্যা বলেন, আয়াতের প্রকাশ্য অর্থ হলো প্রত্যেকেই নিজের পক্ষে বলবে, সে মুমিন হোক বা কাফির। আবু হাইয়ানও তা-ই বলেন। ইবন আতিয়্যা আরও বলেন, কাফিররা যখন মিথ্যা আর অস্বীকার দিয়ে তর্ক করবে, তখন তাদের অঙ্গপ্রত্যঙ্গ আর রাসূলগণ তাদের বিরুদ্ধে সাক্ষ্য দেবেন। এরপর তারা আর কথা বলবে না, ওজর পেশ করার অনুমতিও পাবে না (৭৭:৩৬)। এভাবেই কুরআনের আয়াতগুলো মিলে যায়, কারণ সেই দিনের আছে নানা পর্যায়। কুরতুবী নিজে কীভাবে মেলান, তা আছে ১১:১০৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "A group gave the pleading a different content: it is each one, prophets included, saying nafsi, nafsi, myself, myself. Ibn 'Atiyya is not persuaded. That is neither a dispute nor an argument, he says, only a wish. Al-Alusi takes a middle line: those words show only that no one is concerned with others, and that is one part of what the verse says. Yet az-Zamakhshari and as-Sa'di both put nafsi, nafsi into every mouth when they explain it. Whether such a cry counts as pleading stays open between them.",
+            "bn": "একদল এই তর্কের অর্থ করেছেন অন্যভাবে: নবীগণসহ প্রত্যেকে বলবেন নাফসী, নাফসী, আমার কী হবে, আমার কী হবে। ইবন আতিয়্যা এতে সন্তুষ্ট নন। তাঁর কথা, এটা তর্কও নয়, দলিলও নয়, এ শুধু একটা চাওয়া। আলূসী মাঝামাঝি একটা পথ ধরেন: এ কথায় কেবল এটুকু বোঝা যায় যে অন্যের ব্যাপারে কারও ভাবনা নেই, আর আয়াত যা বলে এটা তার একটা অংশ। তবু যামাখশারী ও সা'দী দুজনেই আয়াতের ব্যাখ্যায় প্রত্যেকের মুখে নাফসী, নাফসী কথাটাই বসান। এমন কথাকে তর্ক বলা চলে কি না, সে মতভেদ তাই রয়েই গেল।"
+          },
+          {
+            "en": "One more reading is ascribed to Ibn 'Abbas (RA), through 'Ikrima in al-Baghawi, while al-Qurtubi says ath-Tha'labi mentioned it: the pleading is a quarrel between spirit and body over who was to blame. Abu Hayyan says this meaning is not what appears from the verse. Al-Alusi goes further: the report seems to him not to be authentic from Ibn 'Abbas (RA), who was too great a scholar, he says, to read the verse that way. So it is only named here, and nothing is built on it.",
+            "bn": "আরও একটি অর্থ ইবন আব্বাস (রাঃ)-এর নামে বর্ণিত। বাগাভীতে তা এসেছে ইকরিমার সূত্রে, আর কুরতুবী বলেন, সা'লাবী এটি উল্লেখ করেছেন। এতে তর্কটা ধরা হয়েছে রূহ আর দেহের ঝগড়া হিসেবে: দোষ কার? আবু হাইয়ান বলেন, আয়াত থেকে এ অর্থ প্রকাশ পায় না। আলূসী আরও এগিয়ে যান। তাঁর মনে হয়, বর্ণনাটি ইবন আব্বাস (রাঃ) থেকে সহীহভাবে প্রমাণিত নয়। তিনি বলেন, আয়াতের এমন অর্থ করার চেয়ে ইবন আব্বাস (রাঃ) অনেক বড় আলেম। তাই এখানে শুধু এর উল্লেখটুকু থাকল, এর উপর কিছু দাঁড় করানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each One Speaks for Itself",
+          "bn": "প্রত্যেকে বলবে নিজের কথা"
+        },
+        "p": [
+          {
+            "en": "'An nafsiha, for itself. Ibn Kathir draws out what that leaves empty: no one will argue for it, not a father, nor a son, nor a brother, nor a wife. Al-Baghawi gives the reason from inside: the soul is taken up with itself and has no time free for another. Ar-Razi sets 80:37 beside the verse, where each person that Day has an affair that occupies him wholly, as its own reflection explores. We would add that this is no verdict on how much those people love us now.",
+            "bn": "'আন নাফসিহা, নিজের পক্ষে। এ কথায় পাশের জায়গাটা কতখানি ফাঁকা পড়ে থাকে, ইবন কাসীর তা দেখান: তার হয়ে তর্ক করার কেউ থাকবে না, না বাবা, না ছেলে, না ভাই, না স্ত্রী। বাগাভী কারণটা দেখান ভেতর থেকে: সে নিজেকে নিয়েই এত ব্যস্ত যে অন্যের জন্য তার কোনো ফুরসত নেই। রাযী পাশে রাখেন ৮০:৩৭ আয়াত, যেখানে সেদিন প্রত্যেকের এমন এক ব্যাপার থাকবে যা তাকে পুরোপুরি ব্যস্ত রাখবে। সে দৃশ্যের কথা আছে ওই আয়াতের আলোচনায়। আমরা নিজেরা যোগ করি, আজ এই মানুষগুলো আমাদের কতটা ভালোবাসেন, এ কথা তার উপর কোনো রায় নয়।"
+          },
+          {
+            "en": "Al-Qurtubi brings in one exception. It has come in the report, he writes without naming a source, that everyone will say myself, myself from the terror of that Day, except Muhammad ﷺ, who will ask for his community. A long narration in Sahih al-Bukhari (4712), from Abu Hurayra (RA), not told there as a comment on this verse, has such a scene. Prophet after prophet says those words and sends the people on, until they reach the Prophet ﷺ. He falls in prostration, is told to ask and to intercede, and asks for his community. The prophets' words are quoted in the reflection on 80:34.",
+            "bn": "কুরতুবী একটি ব্যতিক্রমের কথা আনেন। কোনো সূত্রের নাম না নিয়ে তিনি লেখেন, বর্ণনায় এসেছে যে সেই দিনের ভয়াবহতায় প্রত্যেকে বলবে আমার কী হবে, আমার কী হবে, শুধু মুহাম্মাদ ﷺ ছাড়া। তিনি চাইবেন তাঁর উম্মতের জন্য। সহীহ বুখারীর (৪৭১২) একটি দীর্ঘ হাদীসে আবু হুরায়রা (রাঃ) এমন এক দৃশ্যই বর্ণনা করেন, তবে সেখানে তা এ আয়াতের ব্যাখ্যা হিসেবে আসেনি। একের পর এক নবী ওই কথা বলে মানুষকে অন্যের কাছে পাঠিয়ে দেবেন, শেষে তারা পৌঁছাবে নবী ﷺ-এর কাছে। তিনি সিজদায় পড়বেন। তাঁকে বলা হবে চাইতে, শাফাআত করতে। আর তিনি চাইবেন তাঁর উম্মতের জন্য। নবীগণের সেই কথাগুলো উদ্ধৃত আছে ৮০:৩৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Paid Whole, Not Trimmed",
+          "bn": "পুরোটাই পাবে, কাটছাঁট নেই"
+        },
+        "p": [
+          {
+            "en": "Wa-tuwaffa kullu nafsin ma 'amilat: and every soul is paid in full what it did. To be paid in full, says Ibn 'Ashur, is to be given a thing whole, with nothing missing. What is paid is the recompense of the deed, and he supplies that word. Abu as-Su'ud thinks the deed was named in its place to show how closely the two are joined. Al-Biqa'i notices that no payer is mentioned: recompense as such is a fearful and unsettling thing, he says, so the verb was left in the passive.",
+            "bn": "ওয়া তুওয়াফফা কুল্লু নাফসিম মা 'আমিলাত: আর প্রত্যেককে পুরোপুরি দেওয়া হবে সে যা করেছে। ইবন আশূর বলেন, তুওয়াফফা মানে কোনো জিনিস আস্ত দেওয়া, কিছুই কম না রেখে। আসলে দেওয়া হবে কাজের প্রতিদান, কাজটা নয়, তাই প্রতিদান শব্দটা তিনি জুড়ে দেন। আবুস সুঊদের মতে প্রতিদানের জায়গায় কাজের নাম নেওয়া হয়েছে এটা বোঝাতে যে দুটির বাঁধন কত ঘনিষ্ঠ। বিকাঈ খেয়াল করেন, কে দেবেন তা বলা হয়নি। প্রতিদান ব্যাপারটাই ভয়ের আর অস্থির করার মতো, তাই তাঁর মতে ক্রিয়াটি এসেছে কর্তার নাম ছাড়া।"
+          },
+          {
+            "en": "Every soul is said a second time where a pronoun would have served. Abu as-Su'ud hears in it a hint that the pleading and the payment come at different times, though both fall within one Day. Ibn 'Ashur says the repetition lets the sentence stand by itself, so that it can be passed on like a proverb. Our own reading builds on the first: by then the speeches are over, and the verse names what the soul did, not how well it argued.",
+            "bn": "সর্বনামেই যেখানে চলত, সেখানে প্রত্যেক নফস কথাটা আবার এসেছে। আবুস সুঊদ এতে একটা ইশারা পান: তর্ক আর প্রতিদান হবে আলাদা সময়ে, যদিও দুটোই একই দিনের ভেতরে। ইবন আশূর বলেন, পুনরাবৃত্তির ফলে বাক্যটি নিজের পায়ে দাঁড়ায়, তাই প্রবাদের মতো মুখে মুখে চলতে পারে। প্রথম কথাটা ধরে আমাদের নিজেদের উপলব্ধি এই: প্রতিদানের সময় আসতে আসতে সব বক্তব্য শেষ। আয়াত তখন বলে সে কী করেছে। কত ভালো যুক্তি দিয়েছে, তার কোনো উল্লেখ নেই।"
+          },
+          {
+            "en": "Wa hum la yuzlamun: and they will not be wronged. At-Tabari explains that nothing is done to them except what they have earned; whoever did good is not punished, nor is that reward cut short. Ibn Kathir says the reward for good is not reduced and the penalty for evil is not increased. Ibn 'Ashur observes that full payment already implies justice. The clause says it aloud, by denying its opposite, to point to justice as an attribute of Allah. For al-Biqa'i, those who lose do so because the truth is established against them, not merely because they are silenced.",
+            "bn": "ওয়া হুম লা ইউযলামূন: আর তাদের উপর যুলুম করা হবে না। তাবারী বোঝান, তারা যা অর্জন করেছে তার বাইরে তাদের সঙ্গে কিছুই করা হবে না। নেককার শাস্তি পাবে না, তার প্রতিদানও কমানো হবে না। ইবন কাসীর বলেন, ভালোর সওয়াব কমবে না, মন্দের শাস্তিও বাড়বে না। ইবন আশূর খেয়াল করেন, পুরোপুরি দেওয়ার মধ্যেই ইনসাফের কথা এসে যায়। তবু উল্টোটা নাকচ করে কথাটা মুখে বলা হলো এদিকে দৃষ্টি ফেরাতে যে ইনসাফ আল্লাহর গুণ। আর বিকাঈর মতে যারা হারবে, তারা হারবে তাদের উপর হক সাব্যস্ত হওয়ায়, শুধু মুখ বন্ধ করে দেওয়ায় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While Honesty Is Still Easy",
+          "bn": "সত্য বলা যখন এখনো সহজ"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi reports an argument some drew from this verse: if everyone is paid in full, no intercession could lift a sinner's punishment. He grants that the wording looks that way, but answers that general wordings settle nothing with certainty, that verses of threat are met by verses of promise, and that promise is weightier in many ways. That decides no one's case, yet an anxious reader can hold on to it, and to two things in the text, added by us. The verse promises that no one will be wronged. It does not say that no one will be forgiven, and the verse before it ends on Forgiving and Merciful.",
+            "bn": "রাযী একটা যুক্তির কথা জানান, যা কেউ কেউ এ আয়াত থেকে টেনেছেন: প্রত্যেকে পুরো প্রতিদান পেলে কোনো শাফাআতেই গুনাহগারের শাস্তি ওঠার কথা নয়। তিনি মানেন, শব্দের বাহ্যিক অর্থ সেদিকেই যায়। তবে তাঁর জবাব, এমন সাধারণ কথা দিয়ে বিষয়টা নিশ্চিতভাবে মীমাংসা হয় না। হুঁশিয়ারির আয়াতের সামনে আছে ওয়াদার আয়াত, আর অনেক দিক থেকে ওয়াদার পাল্লাই ভারী। এতে কারও ফয়সালা হয়ে যায় না, তবু যে পাঠকের মন ভয়ে কুঁকড়ে আছে, তিনি এ কথাটা আঁকড়ে ধরতে পারেন। সঙ্গে আমরা নিজেরা যোগ করি আয়াতের দুটি কথা। আয়াত ওয়াদা দিচ্ছে, কারও উপর যুলুম হবে না। কাউকে ক্ষমা করা হবে না, এমন কথা আয়াতে নেই। আর আগের আয়াতটি শেষই হয়েছে ক্ষমাশীল ও দয়ালু নামে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse says every soul. It does not tell a reader how any person, living or dead, will plead or be paid, and it gives nobody the judge's seat over a neighbour's excuses. The one case it sends me back to is my own. Everything else in that court belongs to Allah, who wrongs no one.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত বলছে প্রত্যেকে। জীবিত বা মৃত কোনো মানুষ সেদিন কী বলবে বা কী পাবে, পাঠককে তা জানায় না। প্রতিবেশীর অজুহাত বিচার করার আসনেও কাউকে বসায় না। আয়াত আমাকে ফিরিয়ে দেয় একটাই মামলার কাছে, আমার নিজেরটা। সেই আদালতের বাকি সবকিছু আল্লাহর হাতে, যিনি কারও উপর যুলুম করেন না।"
+          },
+          {
+            "en": "As-Sa'di says that on that Day a servant will be in need of even an atom's weight of good, and he closes with 36:54, where no soul is wronged at all and people are repaid only for what they used to do. What follows is our own reflection. An atom's weight is within anyone's reach today. So is an honest sentence: I did this, and I am sorry. Said now to Allah, and to the person I hurt, it may leave me with less to argue about later.",
+            "bn": "সা'দী বলেন, সেদিন বান্দার অণু পরিমাণ নেকিরও দরকার পড়বে। তিনি শেষ করেন ৩৬:৫৪ আয়াত দিয়ে, যেখানে কারও উপর একটুও যুলুম হবে না, আর মানুষ প্রতিদান পাবে কেবল সে যা করত তারই। এরপরের কথাগুলো আমাদের নিজেদের ভাবনা। অণু পরিমাণ নেকি আজ যে-কারও নাগালের মধ্যে। একটা সৎ বাক্যও তেমনি নাগালে: কাজটা আমিই করেছি, আমি অনুতপ্ত। আজ আল্লাহকে, আর যাকে কষ্ট দিয়েছি তাকে, কথাটা বলে ফেললে পরে সাফাই গাওয়ার মতো বিষয় হয়তো কমই থাকবে।"
+          }
+        ]
+      }
+    ]
+  },
   "16:112": {
     "sections": [
       {

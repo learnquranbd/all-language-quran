@@ -83895,6 +83895,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Nothing that lives is beyond Allah's gathering. Stop running from what you owe, and be gentle with every creature weaker than you, for its Lord sees it.",
     "lessonBn": "প্রাণ আছে এমন কিছুই আল্লাহর একত্র করার বাইরে নয়। তাই যার যা পাওনা, তা থেকে আর পালাবেন না। আপনার চেয়ে দুর্বল প্রতিটি প্রাণীর সঙ্গে কোমল হোন, কারণ তার রব তাকে দেখছেন।"
+  },
+  "16:111": {
+    "reflectionEn": "I know how to speak up for myself. I can explain why I was late, why I was short with someone, whose fault it really was. This verse shows a Day when every soul arrives doing exactly that, with no relative beside it to take over the talking. And each one is paid in full for what it did. What was done counts, however well or badly it was explained. Nobody is wronged, not by a grain. That could frighten me, yet the words just before it name my Lord as Forgiving and Merciful. So I can begin today, while an honest admission is still easy to make: fewer excuses, a real apology, one small good deed sent ahead.",
+    "reflectionBn": "নিজের হয়ে কথা বলতে আমি ভালোই জানি। কেন দেরি হলো, কেন কারও সঙ্গে রূঢ় হলাম, দোষটা আসলে কার, সব গুছিয়ে বলতে পারি। এ আয়াত এমন এক দিনের ছবি দেখায়, যেদিন প্রত্যেকে ঠিক এ কাজটাই করতে করতে হাজির হবে। পাশে কোনো আপনজন থাকবে না, যে তার হয়ে কথা বলে দেবে। আর প্রত্যেকে তার কাজের পুরো প্রতিদান পাবে। ব্যাখ্যা কত ভালো হলো তা নয়, গোনা হবে কী করেছি। কারও উপর কণামাত্র যুলুম হবে না। কথাটা ভয় জাগাতে পারে। কিন্তু ঠিক আগের কথাতেই আমার রবের পরিচয় এসেছে: তিনি ক্ষমাশীল, দয়ালু। তাই শুরুটা আজই হতে পারে, যখন ভুল স্বীকার করা এখনো সহজ: অজুহাত একটু কম, একটা সত্যিকারের ক্ষমা চাওয়া, আর আগে পাঠানো ছোট্ট একটা নেক আমল।",
+    "pointsEn": [
+      "Which excuse do I repeat most often, and would I still offer it if nobody but Allah were listening?",
+      "When something goes wrong, how quickly do I look for another person to carry the blame?",
+      "What have I done recently that I would be glad to be paid for in full?",
+      "Is there someone I owe a plain apology, without the explanation I usually attach to it?",
+      "When I think of that Day, do I also remember that my Lord is named Forgiving and Merciful just before it?"
+    ],
+    "pointsBn": [
+      "কোন অজুহাতটা আমি সবচেয়ে বেশি দিই? আল্লাহ ছাড়া আর কেউ না শুনলেও কি সেটা দিতাম?",
+      "কিছু একটা গোলমাল হলে দোষ চাপানোর মতো আরেকজনকে আমি কত তাড়াতাড়ি খুঁজতে শুরু করি?",
+      "সম্প্রতি এমন কী করেছি, যার পুরো প্রতিদান পেলে আমি খুশি হব?",
+      "এমন কেউ কি আছে, যার কাছে সোজাসুজি ক্ষমা চাওয়া বাকি, সঙ্গে জুড়ে দেওয়া চেনা ব্যাখ্যাটুকু ছাড়াই?",
+      "সেই দিনের কথা ভাবলে কি এটাও মনে পড়ে যে, ঠিক তার আগেই আমার রবকে ক্ষমাশীল ও দয়ালু বলা হয়েছে?"
+    ],
+    "lessonEn": "On that Day each soul speaks for itself and is paid for what it did, so trade your excuses now for honest repentance and good deeds, and hope in a Forgiving Lord.",
+    "lessonBn": "সেদিন প্রত্যেকে নিজের হয়ে কথা বলবে, আর পাবে নিজের কাজের প্রতিদান। তাই অজুহাত ছেড়ে এখনই খাঁটি তওবা আর নেক আমলে ফিরুন, আর ক্ষমাশীল রবের উপর আশা রাখুন।"
   }
 };
 
