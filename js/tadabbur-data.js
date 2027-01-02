@@ -79821,6 +79821,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let every sign you are given lead you to the Lord it belongs to, and say about the unseen only what you have been told.",
     "lessonBn": "যে নিদর্শনই চোখে পড়ুক, তা যেন আপনাকে তার মালিক রবের কাছে নিয়ে যায়। আর গায়েবের ব্যাপারে ততটুকুই বলুন, যতটুকু জানানো হয়েছে।"
+  },
+  "95:2": {
+    "reflectionEn": "Wa-turi sinin: and by the mount of Sinin. Two words, and no story told. The surah does not stop to describe a fire, a call or a man taking off his sandals. It gives the mountain's name and moves on. Many early voices say this is where Musa (AS) was spoken to, and that is why the name carries such weight. On that view the mountain itself did nothing. It was where the words were heard. I have places like that too: a corner of a room, a row in a mosque, a chair by a sickbed where a verse once reached me. I can remember them fondly and still forget what I heard there. What was I told, and am I living by it?",
+    "reflectionBn": "ওয়া তূরি সীনীন: শপথ তূরে সীনীনের। মাত্র দুটি শব্দ, কোনো কাহিনি নেই। আগুনের কথা নেই, কোনো ডাকের কথা নেই, জুতা খুলে দাঁড়ানো মানুষটির কথাও নেই। সূরা শুধু পাহাড়ের নামটি বলে এগিয়ে যায়। প্রথম যুগের অনেকেই বলেছেন, এখানেই মূসা (আঃ)-এর সঙ্গে কথা বলা হয়েছিল। নামটির ওজন সেখান থেকেই। সে কথা ধরলে পাহাড় নিজে কিছু করেনি, কথাগুলো শোনা গিয়েছিল তার বুকে। আমারও এমন জায়গা আছে। ঘরের এক কোণ, মসজিদের কোনো কাতার, রোগীর বিছানার পাশের চেয়ার, যেখানে বসে কোনো আয়াত একদিন মনে গিয়ে লেগেছিল। জায়গাগুলো মায়া নিয়ে মনে রাখি, অথচ সেখানে কী শুনেছিলাম তা ভুলে যাই। আমাকে কী বলা হয়েছিল? আমি কি সে কথা মেনে চলছি?",
+    "pointsEn": [
+      "Where was I when a verse last truly reached me, and what did it ask of me?",
+      "Do I keep the memory of a holy place more carefully than the guidance I received there?",
+      "Which part of the story of Musa (AS) at the mountain do I know only by hearsay, and when will I read it in the Qur'an itself?",
+      "If a place is honoured for the words heard in it, what is being heard in my home this week?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কোনো আয়াত সত্যিই আমার মনে গিয়ে লেগেছিল? তখন আমি কোথায় ছিলাম, আর আয়াতটি আমার কাছে কী চেয়েছিল?",
+      "পবিত্র কোনো জায়গার স্মৃতি কি আমি বেশি যত্নে রাখি, সেখানে পাওয়া হেদায়েতের চেয়েও?",
+      "পাহাড়ে মূসা (আঃ)-এর ঘটনার কোন অংশ আমি শুধু লোকমুখে শুনেছি? কুরআন খুলে সেটা কবে পড়ব?",
+      "যে জায়গায় যে কথা শোনা যায়, তা দিয়েই যদি জায়গার সম্মান হয়, তবে এ সপ্তাহে আমার ঘরে কী শোনা যাচ্ছে?"
+    ],
+    "lessonEn": "Many early voices remember this mountain for the words heard on it, so carry what your Lord has told you out of the place where you heard it and into how you live.",
+    "lessonBn": "প্রথম যুগের অনেকেই পাহাড়টিকে মনে রেখেছেন সেখানে শোনা কথার জন্য। তাই রবের যে কথা আপনি যেখানেই শুনুন, তা সেখানে ফেলে আসবেন না, জীবনে বয়ে আনুন।"
   }
 };
 

@@ -167,6 +167,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "95:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Mountain Named in Passing",
+          "bn": "চলার পথে এক পাহাড়ের নাম"
+        },
+        "p": [
+          {
+            "en": "Wa-turi sinin: and by the mount of Sinin. The verse is two Arabic words, with the wa of oath in front. It is the third of the four things sworn by, as the article on 95:1 counts them from Ma'arif al-Qur'an, after the fig and the olive and before the secure city of 95:3. At 95:3 al-Baghawi says of the whole row: all of these are oaths. What they are sworn upon comes in 95:4 and is treated there. Here the questions are smaller. Which mountain is this, and what is Sinin?",
+            "bn": "ওয়া তূরি সীনীন: শপথ তূরে সীনীনের। আয়াতটি দুটি আরবি শব্দের, শুরুতে শপথের ওয়াও। শপথের চারটি জিনিসের মধ্যে এ পাহাড় তৃতীয়, মাআরিফুল কুরআনের সেই গণনা আছে ৯৫:১ আয়াতের লেখায়। আগে আছে ডুমুর ও জলপাই, পরে ৯৫:৩ আয়াতের নিরাপদ নগরী। বাগাভী ৯৫:৩ আয়াতের আলোচনায় গোটা সারি নিয়ে বলেন, এগুলো সবই শপথ। কোন কথার উপর এই শপথ, তা আসে ৯৫:৪ আয়াতে, আলোচনাও সেখানে। এখানকার প্রশ্ন দুটি ছোট। পাহাড়টি কোনটি, আর সীনীন মানে কী?"
+          },
+          {
+            "en": "The surah tells no story about it. For that a reader has to go elsewhere. At-Tur is named in ten verses of the Qur'an, this one among them. In 2:63, 2:93 and 4:154 the mount is raised over the Children of Israel at their pledge, though 2:63 has its own debate over which mountain that was. In 19:52 and 20:80 its right side is mentioned, in 28:29 Musa (AS) sees a fire beside it, and 28:46 speaks of the call given there. In 23:20 a tree grows out of it, and 52:1 swears by it. Only this verse says Sinin; 23:20 says Sina'.",
+            "bn": "পাহাড়টির কোনো কাহিনি এ সূরা বলে না। তার জন্য পাঠককে যেতে হয় অন্য সূরায়। কুরআনের দশটি আয়াতে তূরের নাম এসেছে, এটি তার একটি। ২:৬৩, ২:৯৩ ও ৪:১৫৪ আয়াতে অঙ্গীকারের সময় বনী ইসরাঈলের উপর তূর তুলে ধরার কথা আছে, যদিও সে পাহাড় কোনটি তা নিয়ে ২:৬৩ আয়াতে আলাদা মতভেদ আছে। ১৯:৫২ ও ২০:৮০ আয়াতে আসে তূরের ডান পাশের কথা। ২৮:২৯ আয়াতে মূসা (আঃ) তার পাশে আগুন দেখেন, আর ২৮:৪৬ আয়াত বলে সেখানকার ডাকের কথা। ২৩:২০ আয়াতে সেখান থেকে এক গাছ জন্মায়, ৫২:১ আয়াতে আছে তার শপথ। সীনীন শব্দটি কেবল এ আয়াতেই। ২৩:২০ আয়াতে আছে সীনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Musa Was Spoken To",
+          "bn": "যেখানে মূসা (আঃ) ডাক শুনেছিলেন"
+        },
+        "p": [
+          {
+            "en": "Most of the commentaries read here answer with one name: Musa (AS). Ibn Kathir reports from Ka'b al-Ahbar and others that it is the mountain on which Allah spoke to him. Al-Baghawi says the same and refers the reader back to 23:20. The Muyassar, paraphrasing 95:2 to 95:6 together, calls it Tur Sina', on which Allah spoke to Musa directly. In at-Tabari, al-Hasan and Ka'b both say: the mountain of Musa. Al-Qurtubi relays from 'Ikrimah that it is the mountain from which Allah called him.",
+            "bn": "এখানে পড়া বেশির ভাগ তাফসীরের জবাবে নাম আসে একটিই: মূসা (আঃ)। ইবন কাসীর কা'ব আল-আহবার ও আরও অনেকের কথা আনেন, এ সেই পাহাড় যার উপর আল্লাহ তাঁর সঙ্গে কথা বলেছিলেন। বাগাভী একই কথা বলে পাঠককে ফেরত পাঠান ২৩:২০ আয়াতের আলোচনায়। মুয়াসসার ৯৫:২ থেকে ৯৫:৬ আয়াতের ভাবার্থ একসঙ্গে দিতে গিয়ে একে বলে তূরে সীনা, যেখানে আল্লাহ মূসা (আঃ)-এর সঙ্গে সরাসরি কথা বলেছেন। তাবারীতে হাসান ও কা'ব দুজনেই বলেন, মূসার পাহাড়। কুরতুবী ইকরিমা থেকে বর্ণনা করেন, এ সেই পাহাড় যেখান থেকে আল্লাহ তাঁকে ডেকেছিলেন।"
+          },
+          {
+            "en": "Around that centre the wording shifts a little. As-Sa'di does not mention the speech; he calls Tur Sina' the place of the prophethood of Musa (AS). Ma'arif al-Qur'an joins the two: Mount Sinai stresses his messengership in particular, where Allah spoke to him. And some early voices speak of a mosque. Qatada says: the mosque of Musa. Ibn Zayd says: the mosque of at-Tur. At-Tabari does not count these as a rival view. He puts them under a single heading, the mountain of Musa ibn 'Imran (AS) and his mosque.",
+            "bn": "এই মূল কথাটি ঘিরে ভাষা একটু একটু বদলায়। সা'দী কথোপকথনের উল্লেখ করেন না, তিনি তূরে সীনাকে বলেন মূসা (আঃ)-এর নবুওয়তের স্থান। মাআরিফুল কুরআন দুটিকে এক করে: সিনাই পাহাড় বিশেষভাবে মনে করায় তাঁর রিসালাতের কথা, সেখানেই আল্লাহ তাঁর সঙ্গে কথা বলেছিলেন। আবার প্রথম যুগের কেউ কেউ বলেন মসজিদের কথা। কাতাদা বলেন, মূসার মসজিদ। ইবন যায়দ বলেন, তূরের মসজিদ। তাবারী এগুলোকে আলাদা মত ধরেননি। সব রেখেছেন এক শিরোনামের নিচে: মূসা ইবন ইমরান (আঃ)-এর পাহাড় ও তাঁর মসজিদ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Slope That Grows Something",
+          "bn": "যে ঢালেই কিছু জন্মায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does open with a disagreement, though. His second group holds that tur is every mountain that grows plants, a sense the article on 52:1 follows further, and that sinin means good or beautiful. On this reading the verse need not point to one summit. 'Ikrimah is its main voice, and one of his sayings shows the thought: as things grow in the plain, so they grow in the mountain. Since al-Qurtubi also gives him the other answer, his name stands on both sides. Al-Kalbi says it is the mountain that has trees. Several chains from Mujahid in the same place say only: the mountain.",
+            "bn": "তবে তাবারী আলোচনা শুরুই করেন মতভেদ দিয়ে। তাঁর দ্বিতীয় দলের মতে, যে পাহাড়ে গাছপালা জন্মায় তা-ই তূর, আর সীনীন মানে সুন্দর বা ভালো। তূরের এ অর্থ নিয়ে আরও কথা আছে ৫২:১ আয়াতের লেখায়। এভাবে পড়লে আয়াতটিকে নির্দিষ্ট কোনো চূড়ার কথা হতেই হবে, এমন নয়। এ মতের প্রধান কণ্ঠ ইকরিমা। তাঁর ভাবনা ধরা পড়ে এক কথায়: সমতলে যেমন জন্মায়, পাহাড়েও তেমনি জন্মায়। কুরতুবী অন্য জবাবটিও তাঁর নামে আনেন, তাই দুই দিকেই তাঁর নাম আছে। কালবী বলেন, এ হলো গাছপালাওয়ালা পাহাড়। একই জায়গায় মুজাহিদের কয়েকটি সনদে আছে শুধু এটুকু: পাহাড়।"
+          },
+          {
+            "en": "Al-Qurtubi adds to this side. Muqatil and al-Kalbi, he reports, said that every mountain with fruit-bearing trees is sinin and sina'. Al-Akhfash took sinin itself to mean trees, with sininiyya for a single one. If so, the oath follows closely on the fig and the olive of 95:1, moving from the fruit to the wooded height. No commentator read here draws that last link, and it is offered only as an observation. The link they do draw is to Musa (AS).",
+            "bn": "এ দিকে কুরতুবী আরও কিছু যোগ করেন। তাঁর বর্ণনায় মুকাতিল ও কালবী বলেছেন, ফলের গাছ আছে এমন প্রতিটি পাহাড়ই সীনীন ও সীনা। আখফাশের মতে সীনীন মানেই গাছ, আর একটি গাছ হলে সীনীনিয়্যাহ। তা-ই যদি হয়, তবে এ শপথ ৯৫:১ আয়াতের ডুমুর ও জলপাইয়ের গা ঘেঁষেই আসে, ফল থেকে গাছে ঢাকা উঁচু ভূমিতে। এই শেষ যোগসূত্রটি এখানে পড়া কোনো তাফসীরকার টানেননি, এ কেবল পাঠকের চোখে পড়া এক মিল। তাঁরা যে সূত্র টানেন, তা মূসা (আঃ)-এর সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good, Blessed, or Borrowed",
+          "bn": "সুন্দর, বরকতময়, নাকি ভিনদেশি শব্দ"
+        },
+        "p": [
+          {
+            "en": "What does sinin mean? One answer is good, or beautiful. 'Ikrimah gives it in at-Tabari and calls the word Abyssinian: of a beautiful thing, he says, they say sina, sina. Al-Qurtubi has the same meaning through 'Ikrimah from Ibn 'Abbas (RA). Another answer is blessed, which both at-Tabari and al-Qurtubi report from Mujahid. Qatada brings the two together. In one chain in at-Tabari he says: a blessed mountain in Sham. In another: a mountain in Sham, blessed and beautiful.",
+            "bn": "সীনীন শব্দের অর্থ কী? এক জবাব: সুন্দর বা ভালো। তাবারীতে কথাটি ইকরিমার। তিনি বলেন শব্দটি হাবশি ভাষার, সুন্দর জিনিস দেখলে তারা বলে সীনা সীনা। কুরতুবী একই অর্থ আনেন ইকরিমার মাধ্যমে ইবন আব্বাস (রাঃ) থেকে। আরেক জবাব: বরকতময়। তাবারী ও কুরতুবী দুজনেই এটি বর্ণনা করেন মুজাহিদ থেকে। কাতাদার কথায় দুটি অর্থ এক হয়ে যায়। তাবারীর এক সনদে তিনি বলেন, শামের এক বরকতময় পাহাড়। আরেক সনদে বলেন, শামের এক পাহাড়, বরকতময় ও সুন্দর।"
+          },
+          {
+            "en": "Al-Baghawi gathers his list at 23:20, where he says that the same dispute covers Sina' there and Sinin here. Ad-Dahhak calls the word Nabataean, 'Ikrimah Abyssinian, and an unnamed view Syriac, meaning thick with trees. Others in his list hear a plain name. Mujahid, in a second report, says Sina is the name of particular stones found by the mountain. 'Ikrimah, in a second report, says it is the name of the place where the mountain stands. Ma'arif al-Qur'an, on the same verse, also calls Sinai the name of the area.",
+            "bn": "বাগাভী মতগুলো সাজিয়েছেন ২৩:২০ আয়াতে। সেখানে তিনি বলেন, ওখানকার সীনা আর এখানকার সীনীন, দুটি নিয়েই এই মতভেদ। দাহহাক শব্দটিকে বলেন নাবাতী, ইকরিমা বলেন হাবশি। নাম না নেওয়া এক মতে শব্দটি সুরিয়ানি, অর্থ ঘন গাছে ঢাকা। তাঁর তালিকার অন্যরা একে নিছক নাম হিসেবে নেন। মুজাহিদের দ্বিতীয় এক বর্ণনায় সীনা হলো পাহাড়টির কাছে পাওয়া বিশেষ কিছু পাথরের নাম। ইকরিমার দ্বিতীয় এক বর্ণনায় এ হলো সেই জায়গার নাম, যেখানে পাহাড়টি আছে। একই আয়াতের আলোচনায় মাআরিফুল কুরআনও সিনাইকে বলে এলাকার নাম।"
+          },
+          {
+            "en": "So one word is given three languages, and apart from 'Ikrimah's remark these passages quote no evidence for any of them. The older question behind this, whether the Qur'an holds words that are not Arabic, is touched on in the article on 2:63. Here it is enough to notice how the record was kept. Early teachers said what they knew of an unusual word, and later books set their answers side by side, names attached.",
+            "bn": "একটি শব্দের জন্য তিনটি ভাষার নাম এল। ইকরিমার ওই মন্তব্যটুকু ছাড়া কোনোটির পক্ষেই এ আলোচনাগুলো প্রমাণ দেয় না। এর পেছনে আছে পুরোনো এক প্রশ্ন: কুরআনে কি আরবি ছাড়া অন্য ভাষার শব্দ আছে? ২:৬৩ আয়াতের লেখায় প্রশ্নটি অল্প কথায় এসেছে। এখানে শুধু খেয়াল করার মতো, কথাগুলো কীভাবে সংরক্ষিত হয়েছে। প্রথম যুগের শিক্ষকেরা এক অচেনা ধরনের শব্দ পেয়ে যা জানতেন বলেছেন। পরের কিতাবগুলো জবাবগুলো পাশাপাশি রেখে দিয়েছে, কার কথা কোনটি সেই নামসহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Tanwin Would Have Shown",
+          "bn": "তানবীন থাকলে যা বোঝা যেত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then chooses. The view closest to being right, he writes, is that Tur Sinin is a known mountain. Tur is a mountain with vegetation, and joining it to Sinin tells us which. His argument is from grammar. If Sinin described the mountain, as those say who explain it as beautiful or blessed, then tur would carry tanwin, the n sound that closes an indefinite noun. A thing, he says, is not annexed to its own description unless some reason calls for it.",
+            "bn": "এরপর তাবারী নিজের মত বেছে নেন। তিনি লেখেন, সঠিক হওয়ার সবচেয়ে কাছাকাছি কথা হলো, তূরে সীনীন এক পরিচিত পাহাড়। তূর মানে গাছপালাওয়ালা পাহাড়, আর সীনীনের সঙ্গে জুড়ে দেওয়ায় বোঝা যায় কোনটি। তাঁর যুক্তি ব্যাকরণের। যাঁরা সুন্দর বা বরকতময় বলেন, তাঁদের কথামতো সীনীন যদি পাহাড়ের গুণ হতো, তাহলে তূর শব্দে তানবীন থাকত, অর্থাৎ অনির্দিষ্ট শব্দের শেষে যে ন-ধ্বনি আসে। তিনি বলেন, বিশেষ কারণ ছাড়া কোনো জিনিসকে তার নিজের গুণের সঙ্গে এভাবে সম্বন্ধ করা হয় না।"
+          },
+          {
+            "en": "He reasons the same way about Sina' at 23:20, and the article there follows him. Al-Qurtubi brings a related point from Abu 'Ali about the word's shape. Sinin is built on a pattern that repeats its last root letter, the nun. And it does not take full inflection, just as Sina' does not, because it was made the name of a stretch of ground or a land. Had it been made the name of something masculine, it would have been fully inflected. This account too treats Sinin as a name.",
+            "bn": "২৩:২০ আয়াতে সীনা নিয়েও তাঁর যুক্তি একই, সেখানকার লেখায় তা আছে। শব্দটির গড়ন নিয়ে কাছাকাছি এক কথা কুরতুবী আনেন আবূ আলী থেকে। সীনীন এমন ছাঁচে গড়া, যেখানে মূলের শেষ হরফ নূন দুবার আসে। আর শব্দটির শেষে সব রকম ই'রাব চলে না, যেমন চলে না সীনা শব্দে। কারণ, এটিকে বানানো হয়েছে এক ভূখণ্ড বা জমিনের নাম। পুরুষবাচক কিছুর নাম বানানো হলে সব ই'রাবই চলত। এ ব্যাখ্যাতেও সীনীন আসলে নাম।"
+          },
+          {
+            "en": "So for at-Tabari and Abu 'Ali the grammar points to a name, while the glosses beautiful and blessed keep their holders. The two sides are closer than they look. At 23:20 at-Tabari calls the mountain blessed in plain words; what he denies is that the word Sina' means blessed. A place can carry a proper name and a blessing at once, and a reader who cannot settle the word loses nothing of the oath.",
+            "bn": "তাবারী ও আবূ আলীর কাছে ব্যাকরণ তাহলে দেখায় নামের দিকে, আর সুন্দর ও বরকতময় অর্থ দুটিও থেকে যায় তাদের প্রবক্তাদের সঙ্গে। দুই পক্ষের দূরত্ব যতটা মনে হয় ততটা নয়। ২৩:২০ আয়াতে তাবারী নিজেই পাহাড়টিকে সোজা কথায় বরকতময় বলেন। তাঁর আপত্তি শুধু এটুকুতে যে সীনা শব্দের অর্থ বরকতময়। কোনো জায়গার নিজস্ব নামও থাকতে পারে, বরকতও থাকতে পারে। যে পাঠক শব্দটির ফয়সালা করতে পারেন না, শপথের কিছুই তাঁর হাতছাড়া হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Honoured for Its Ground",
+          "bn": "যে জমিনের জন্য এই সম্মান"
+        },
+        "p": [
+          {
+            "en": "Why swear by this mountain? Al-Qurtubi gives his reason directly: because it is in Sham and the Holy Land, and Allah has blessed them both, as He says in 17:1 of al-Masjid al-Aqsa, whose surroundings We have blessed. Qatada too had placed the mountain in Sham. Ma'arif al-Qur'an gives a reason that covers all four oaths. It is the abundant blessing found in the two trees, in Tur and in the City of Makkah alike, and the article on 95:1 sets it beside the other reasons given for the trees.",
+            "bn": "এই পাহাড়ের শপথ কেন? কুরতুবী কারণটি সোজাসুজি বলেন। পাহাড়টি শাম ও পবিত্র ভূমিতে, আর আল্লাহ দুটিতেই বরকত দিয়েছেন। প্রমাণ হিসেবে তিনি আনেন ১৭:১ আয়াত, যেখানে মসজিদুল আকসার কথায় আল্লাহ বলেন, যার চারপাশে আমি বরকত দিয়েছি। কাতাদাও পাহাড়টির জায়গা বলেছিলেন শাম। মাআরিফুল কুরআনের দেওয়া কারণে চারটি শপথই এসে যায়। তা হলো অঢেল বরকত, যা আছে গাছ দুটিতে, তূরে আর মক্কা নগরীতে। গাছ দুটির অন্য কারণগুলোর পাশে এটিও আছে ৯৫:১ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an also relates a reading in which the oaths take in the holy places where men inspired by Allah were born and raised as prophets. At 95:3 Ibn Kathir reports something similar from some of the imams, three places and three great messengers, with Sinai in the middle; the article on 95:4 sets it out. Both readings are about where revelation came.",
+            "bn": "মাআরিফুল কুরআন আরেকটি ব্যাখ্যাও জানায়। তাতে শপথগুলোর মধ্যে এসে যায় সেসব পবিত্র স্থান, যেখানে আল্লাহর ওহী পাওয়া মানুষেরা জন্মেছেন ও নবী হয়েছেন। ইবন কাসীর ৯৫:৩ আয়াতে কয়েকজন ইমামের কাছাকাছি এক কথা আনেন: তিনটি স্থান, তিনজন মহান রাসূল, মাঝখানে সিনাই। ৯৫:৪ আয়াতের লেখায় তার বিবরণ আছে। দুটি ব্যাখ্যারই বিষয় ওহী কোথায় এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Traveller Asks Ibn 'Umar",
+          "bn": "ইবন উমর (রাঃ)-এর কাছে এক মুসাফির"
+        },
+        "p": [
+          {
+            "en": "One report in at-Tabari turns the name into a travel plan. Qaza'ah told Ibn 'Umar (RA) that he wanted to go to Bayt al-Maqdis and Tur Sinin. He answered: \"Do not go to Tur Sinin. You do not want to leave any trace of a prophet without treading on it\" (our translation). This is a Companion's answer to one man, not a saying of the Prophet ﷺ. At-Tabari lists it among the reports for the mountain of Musa (AS), and draws no ruling from it.",
+            "bn": "তাবারীর এক বর্ণনায় নামটি এসে পড়ে সফরের কথায়। কাযা'আহ ইবন উমর (রাঃ)-কে জানালেন, তিনি বায়তুল মাকদিস ও তূরে সীনীনে যেতে চান। তিনি জবাব দিলেন: \"তূরে সীনীনে যেয়ো না। কোনো নবীর চিহ্ন তোমরা না মাড়িয়ে ছাড়তে চাও না\" (আমাদের অনুবাদ)। এ একজন সাহাবীর জবাব, একজন মানুষকে বলা। নবী ﷺ-এর বাণী নয়। তাবারী একে রেখেছেন মূসা (আঃ)-এর পাহাড় বলা বর্ণনাগুলোর মধ্যে, আর এ থেকে কোনো হুকুম বের করেননি।"
+          },
+          {
+            "en": "Abu Hurayrah (RA) did make a journey to at-Tur. In Sunan an-Nasa'i (1430), within a long narration about Friday, he says he went out to it, and that Basrah ibn Abi Basrah al-Ghifari (RA) met him afterwards and told him that, had they met before, he would not have gone. Basrah's reason was something he had heard the Prophet ﷺ say about travelling to mosques. The entry in an-Nasa'i carries no grading from him, and it does not say which mountain at-Tur is.",
+            "bn": "আবূ হুরায়রা (রাঃ) কিন্তু তূরে গিয়েছিলেন। সুনান নাসাঈতে (১৪৩০) জুমার দিন নিয়ে দীর্ঘ এক বর্ণনার ভেতরে তিনি নিজেই সে কথা বলেন। পরে তাঁর দেখা হয় বাসরাহ ইবন আবী বাসরাহ আল-গিফারী (রাঃ)-এর সঙ্গে। বাসরাহ তাঁকে বলেন, আগে দেখা হলে আপনার আর যাওয়া হতো না। কারণ, মসজিদের উদ্দেশে সফর নিয়ে তিনি নবী ﷺ-এর মুখে এক কথা শুনেছিলেন। নাসাঈ এ বর্ণনায় নিজের কোনো মান উল্লেখ করেননি। তূর বলতে কোন পাহাড়, বর্ণনায় তা-ও বলা নেই।"
+          },
+          {
+            "en": "So the reports read here hold two Companions who spoke against going, and another, Abu Hurayrah (RA), who had gone. They are not the whole of what has been said about such journeys. No commentary read here draws a ruling on travel from 95:2, and this article gives none. Nothing in it is a ground for blaming a Muslim who visits a place out of love. The verse names the mountain in an oath, and then the surah moves on to the city.",
+            "bn": "এখানে পড়া বর্ণনায় তাহলে দুই সাহাবী যাওয়ার বিপক্ষে বলেছেন, আর আবূ হুরায়রা (রাঃ) নিজে গিয়েছিলেন। এ ধরনের সফর নিয়ে যত কথা হয়েছে, এটুকুই তার সব নয়। এখানে পড়া কোনো তাফসীর ৯৫:২ আয়াত থেকে সফরের কোনো হুকুম বের করেনি, এ লেখাও কোনো হুকুম দিচ্ছে না। ভালোবেসে কোনো জায়গা দেখতে যাওয়া মুসলিমকে দোষ দেওয়ার কোনো কারণ এ লেখায় নেই। শপথে পাহাড়টির নাম আসে, তারপর সূরা এগিয়ে যায় নগরীর দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recited Behind 'Umar",
+          "bn": "উমর (রাঃ)-এর পেছনে শোনা তিলাওয়াত"
+        },
+        "p": [
+          {
+            "en": "'Amr ibn Maymun remembered hearing these oaths in prayer. In at-Tabari he says he prayed Maghrib behind 'Umar ibn al-Khattab (RA), who recited this surah in the first rak'ah; the report quotes it as far as Tur Sinin and adds a gloss, it is a mountain. In al-Qurtubi, who cites Ibn al-Anbari, the prayer is 'Isha, the place is Makkah, and 'Umar (RA) raised his voice in honour of the House. In the second rak'ah he recited Surah al-Fil and Surah Quraysh together.",
+            "bn": "আমর ইবন মায়মূনের মনে ছিল, এই শপথগুলো তিনি নামাযে শুনেছেন। তাবারীতে তিনি বলেন, উমর ইবনুল খাত্তাব (রাঃ)-এর পেছনে তিনি মাগরিব পড়েছিলেন। প্রথম রাকাতে উমর (রাঃ) এ সূরা পড়েন। বর্ণনাটি তূরে সীনীন পর্যন্ত উদ্ধৃত করে অর্থ জুড়ে দেয়: এ এক পাহাড়। কুরতুবী ইবনুল আম্বারীর উল্লেখ করে যা আনেন, তাতে নামাযটি এশার, জায়গাটি মক্কা, আর উমর (রাঃ) আওয়াজ উঁচু করেছিলেন বায়তুল্লাহর সম্মানে। দ্বিতীয় রাকাতে তিনি সূরা ফীল ও সূরা কুরাইশ একসঙ্গে পড়েন।"
+          },
+          {
+            "en": "The two versions do not agree on the prayer, and neither book stops to reconcile them, so both stand here as told. No commentary read here gives an occasion of revelation. What the reports share is a scene: 'Umar (RA) leading the prayer, and the oaths of at-Tin heard aloud. In al-Qurtubi's telling he stands in the very city that 95:3 swears by, and recites the mountain's name on the way to it. Two places of revelation meet in one recitation.",
+            "bn": "কোন নামায ছিল, তা নিয়ে দুই বর্ণনা মেলে না। কোনো কিতাবই মেলানোর চেষ্টা করে না, তাই দুটিই যেমন আছে তেমনই থাকল। আয়াতটি নাযিলের কোনো উপলক্ষও এসব তাফসীরে নেই। দুই বর্ণনায় মেলে একটি দৃশ্য: উমর (রাঃ) ইমামতি করছেন, আর সূরা তীনের শপথ শোনা যাচ্ছে সশব্দে। কুরতুবীর বর্ণনায় তিনি দাঁড়িয়ে আছেন ঠিক সেই নগরীতে, ৯৫:৩ আয়াতে যার শপথ। সে আয়াতে পৌঁছানোর পথেই মুখে আসে পাহাড়ের নাম। এক তিলাওয়াতে মিলে যায় ওহীর দুই জায়গা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Place Known by Its Words",
+          "bn": "যে জায়গার পরিচয় সেখানকার কথায়"
+        },
+        "p": [
+          {
+            "en": "These commentaries hardly speak of the mountain's height. Only an unnamed view, which al-Baghawi lists at 23:20, hears a word for height in the name Sina'. They know the mountain for the speech heard there, for the prophethood given there, for what grows on it, or for the blessing Allah placed in that land. Our own places of memory can be measured the same way. A mosque where someone first prayed with attention, a room where a parent taught the Qur'an: their worth lies in what was received in them, and it stays alive only if it is carried out of the door.",
+            "bn": "পাহাড়টির উচ্চতা নিয়ে এসব তাফসীরে প্রায় কিছুই নেই। শুধু ২৩:২০ আয়াতে বাগাভীর আনা নামহীন এক মতে সীনা শব্দে উচ্চতার অর্থ শোনা হয়েছে। তাঁরা একে চেনান সেখানে শোনা কথা দিয়ে, সেখানে পাওয়া নবুওয়ত দিয়ে, তার গাছপালা দিয়ে, কিংবা ওই ভূমিতে আল্লাহর দেওয়া বরকত দিয়ে। আমাদের নিজেদের স্মৃতির জায়গাগুলোও এভাবে মাপা যায়। যে মসজিদে কেউ প্রথম মন দিয়ে নামায পড়েছে, যে ঘরে মা বা বাবা কুরআন শিখিয়েছেন, সেসবের দাম সেখানে যা পাওয়া গেছে তাতেই। আর তা বেঁচে থাকে তখনই, যখন মানুষ সেটা সঙ্গে নিয়ে দরজা পেরোয়।"
+          },
+          {
+            "en": "So a reader can do something small with these two words. Read one of the passages where the mountain's story is told, 28:29 and 28:30 perhaps, then come back to this surah and hear the oath again. The oath gives only a name. The other passages say what happened there, and the name grows heavier each time. Then ask yourself: what has my Lord told me, and what have I done with it since?",
+            "bn": "এ দুটি শব্দ নিয়ে পাঠক ছোট এক কাজ করতে পারেন। পাহাড়টির ঘটনা যেখানে বলা আছে, তার কোনো একটি অংশ পড়ুন, যেমন ২৮:২৯ ও ২৮:৩০। তারপর এ সূরায় ফিরে শপথটি আবার শুনুন। শপথে আছে শুধু নাম। সেখানে কী ঘটেছিল তা বলে অন্য আয়াতগুলো, আর প্রতিবার নামটির ওজন বাড়ে। এবার নিজেকে জিজ্ঞেস করুন: আমার রব আমাকে কী বলেছেন, আর তারপর থেকে আমি তা নিয়ে কী করেছি?"
+          }
+        ]
+      }
+    ]
+  },
   "95:4": {
     "sections": [
       {
