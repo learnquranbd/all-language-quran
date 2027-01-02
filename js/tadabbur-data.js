@@ -83735,6 +83735,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Enjoy the good things Allah has provided, and guard the limits that come with them: thank Him, wrong no one, and do not spend His gifts on disobeying Him.",
     "lessonBn": "আল্লাহর দেওয়া ভালো জিনিস উপভোগ করুন, সঙ্গে তার সীমাগুলোও রক্ষা করুন: তাঁর শুকরিয়া আদায় করুন, কারও হক মারবেন না, আর তাঁর দান দিয়ে তাঁরই নাফরমানি করবেন না।"
+  },
+  "37:113": {
+    "reflectionEn": "A father was tested and came through, good news came of a son, and now blessing settles on the house. I expect the next words to say that everyone born into it was good. They do not. Among their descendants is one who does good, and one who plainly wrongs himself. The blessing is real, and so is the choice left to each child. I think of what I was handed: a name, a home where prayer was heard, people who asked Allah for me before I could ask for myself. None of it has lived my life for me. If someone I raised has walked away from what I taught, this verse does not put that choice on my account. What am I doing with what I was given?",
+    "reflectionBn": "এক বাবা পরীক্ষায় পড়লেন, উতরেও গেলেন। এক ছেলের সুসংবাদ এল। এবার বরকত নেমে এল সেই ঘরে। মনে হয়, এর পরের কথাটা হবে: এ ঘরে যারা জন্মাবে, সবাই ভালো হবে। আয়াত তা বলে না। তাঁদের বংশধরদের মধ্যে কেউ সৎকর্ম করে, আবার কেউ স্পষ্টভাবে নিজের উপর যুলুম করে। বরকত সত্যি, প্রত্যেক সন্তানের হাতে রেখে দেওয়া বেছে নেওয়ার ভারটাও সত্যি। আমার হাতে কী কী এসেছে, ভাবি। একটা নাম, নামাযের আওয়াজ শোনা যেত এমন একটা ঘর, আর এমন কিছু মানুষ, যারা আমি চাইতে শেখার আগেই আমার জন্য আল্লাহর কাছে চেয়েছে। এসবের কোনোটাই আমার হয়ে আমার জীবন কাটিয়ে দেয়নি। আবার আমার হাতে বড় হওয়া কেউ যদি আমার শেখানো পথ ছেড়ে চলে যায়, তার সেই সিদ্ধান্ত এ আয়াত আমার হিসাবে তুলে দেয় না। যা পেয়েছি, তা নিয়ে আমি কী করছি?",
+    "pointsEn": [
+      "What good thing was I simply born into, and what have I added to it by my own effort this year?",
+      "Do I ever let a family name, a teacher or a community stand in for the good I have not done myself?",
+      "Which wrong do I still describe as harmless because, as far as I can see, it hurts only me?",
+      "Is there a parent I have judged by a child's choices, or a child I have judged by a parent's?",
+      "When I ask Allah to bless my family, do I ask for their goodness as readily as for their comfort?"
+    ],
+    "pointsBn": [
+      "কোন ভালো জিনিসটা আমি জন্মসূত্রেই পেয়ে গেছি? আর এ বছর নিজের চেষ্টায় তাতে কী যোগ করেছি?",
+      "যে ভালো কাজ আমি নিজে করিনি, তার জায়গায় কি কখনো বংশের নাম, কোনো উস্তাদ বা নিজের সমাজকে দাঁড় করিয়ে দিই?",
+      "কোন অন্যায়টাকে আমি এখনো নিরীহ বলে চালাই, কারণ আমার চোখে তাতে শুধু আমারই ক্ষতি?",
+      "সন্তানের সিদ্ধান্ত দেখে কি কোনো মা-বাবার বিচার করেছি? কিংবা মা-বাবাকে দেখে কোনো সন্তানের?",
+      "পরিবারের জন্য বরকত চাওয়ার সময় আমি কি তাদের আরামের মতোই সহজে তাদের নেক হওয়াটাও চাই?"
+    ],
+    "lessonEn": "A good family is a gift to be thankful for, not a place to hide. Add your own good to what you were given, and blame no parent for a grown child's choice.",
+    "lessonBn": "ভালো পরিবার শোকর করার মতো দান, আড়াল নেওয়ার জায়গা নয়। যা পেয়েছেন তার সঙ্গে নিজের নেক আমল যোগ করুন, আর বড় হওয়া সন্তানের সিদ্ধান্তের জন্য মা-বাবাকে দোষ দেবেন না।"
   }
 };
 

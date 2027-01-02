@@ -9639,6 +9639,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:113": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Gift, Then a Division",
+          "bn": "আগে দান, পরে দুই ভাগ"
+        },
+        "p": [
+          {
+            "en": "Wa-barakna 'alayhi wa-'ala Ishaq: and We blessed him and Ishaq. Then, in the same breath, wa-min dhurriyyatihima muhsinun wa-zalimun li-nafsihi mubin: and among the descendants of the two is one who does good and one who plainly wrongs himself. The verse is ten Arabic words long. It closes the account of Ibrahim (AS) in this surah. The tidings of Ishaq (AS) belong to the reflection on 37:112. Here the question is what came down on that family, and what it did not settle.",
+            "bn": "ওয়া বারাকনা আলাইহি ওয়া আলা ইসহাক: আর আমি বরকত দিলাম তাঁকে এবং ইসহাককে। একই নিঃশ্বাসে এরপর আসে, ওয়া মিন যুররিয়্যাতিহিমা মুহসিনুন ওয়া যালিমুন লিনাফসিহী মুবীন: আর তাঁদের দুজনের বংশধরদের মধ্যে আছে সৎকর্মশীল, আছে নিজের উপর স্পষ্ট যুলুমকারী। আরবিতে আয়াতটিতে দশটি শব্দ। এ সূরায় ইবরাহীম (আঃ)-এর কাহিনি এখানেই শেষ। ইসহাক (আঃ)-এর সুসংবাদের আলোচনা আছে ৩৭:১১২ আয়াতের লেখায়। এখানকার প্রশ্ন অন্য: সেই পরিবারে কী নেমে এসেছিল, আর কোন কথাটা তাতে ঠিক হয়ে যায়নি।"
+          },
+          {
+            "en": "Why set the two halves side by side? As-Sa'di offers a reason, with a perhaps in front of it. Blessing on the two fathers suggests blessing on their offspring, and a blessing that was complete might seem to mean that every one of those offspring would do good. So Allah tells us that among them is a doer of good and a wrongdoer. On this reading the second half stands guard over the first. It keeps a listener from hearing a promise that was never made. The verse speaks of individuals. It names no people, and it licenses nothing against any living person or community.",
+            "bn": "দুটি কথা পাশাপাশি কেন? সা'দী একটি কারণ বলেন, তবে কথার আগে ‘হয়তো’ জুড়ে দিয়ে। দুই পিতার উপর বরকতের কথা শুনলে মনে হয় বরকত তাঁদের বংশেও আছে। আর বরকত পূর্ণ হলে বংশের সবাই বুঝি সৎকর্মশীলই হবে। তাই আল্লাহ জানিয়ে দিলেন, তাদের মধ্যে সৎকর্মশীলও আছে, যালিমও আছে। এভাবে পড়লে আয়াতের দ্বিতীয় অংশ প্রথম অংশকে পাহারা দেয়। যে প্রতিশ্রুতি দেওয়াই হয়নি, শ্রোতা যেন তা শুনে না বসে। আয়াতটি বলছে একেকজন মানুষের কথা। কোনো জাতির নাম এতে নেই, আর জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Blessing Settled",
+          "bn": "বরকত যেখানে এসে বসল"
+        },
+        "p": [
+          {
+            "en": "What did the blessing consist of? As-Sa'di calls it growth and increase in their knowledge, their deeds and their offspring. As-Samarqandi speaks of growth in wealth and children. Al-Qurtubi gives two explanations: that Allah made His favour to them double, or that He made their children many. Al-Baghawi divides it between them: for Ibrahim (AS) the blessing was in his children, and for Ishaq (AS) it was that most of the prophets came from his line.",
+            "bn": "বরকতটা কী ছিল? সা'দী বলেন, তাঁদের জ্ঞান, আমল আর বংশে বাড়তি ও বৃদ্ধি। সামারকান্দী বলেন সম্পদ ও সন্তান বেড়ে যাওয়ার কথা। কুরতুবী দুটি ব্যাখ্যা দেন: আল্লাহ তাঁদের উপর নেয়ামত দ্বিগুণ করেছেন, অথবা তাঁদের সন্তানসন্ততি অনেক করেছেন। বাগাভী দুজনের জন্য আলাদা করে বলেন। ইবরাহীম (আঃ)-এর বরকত তাঁর সন্তানদের মধ্যে, আর ইসহাক (আঃ)-এর বরকত এই যে অধিকাংশ নবী এসেছেন তাঁর বংশে।"
+          },
+          {
+            "en": "Ar-Razi gives two views. One is that all the prophets of the Children of Israel came from Ishaq (AS). The other is that Allah kept good praise of both men alive until the Day of Resurrection, because baraka means lasting and staying firm. Ibn 'Ashur explains baraka as an increase of good in its various forms, and he listens to the small word 'ala, upon. It is used figuratively, he says, for a blessing so settled on the two of them that it surrounds them. The word itself is discussed in the reflections on 6:92 and 7:98.",
+            "bn": "রাযী দুটি মত আনেন। একটি হলো, বনী ইসরাঈলের সব নবী এসেছেন ইসহাক (আঃ)-এর বংশ থেকে। অন্যটি হলো, আল্লাহ দুজনের সুনাম কিয়ামত পর্যন্ত বাঁচিয়ে রেখেছেন, কারণ বরকত মানে টিকে থাকা, স্থির থাকা। ইবন আশূরের কাছে বরকত হলো নানা দিক থেকে কল্যাণ বেড়ে যাওয়া। ছোট্ট ‘আলা’, অর্থাৎ ‘উপর’ শব্দটিও তাঁর নজর এড়ায় না। তিনি বলেন, শব্দটি এখানে রূপক অর্থে এসেছে: বরকত তাঁদের উপর এমনভাবে বসে গেছে যে চারপাশ থেকে ঘিরে রেখেছে। শব্দটির নিজের আলোচনা আছে ৬:৯২ ও ৭:৯৮ আয়াতের লেখায়।"
+          },
+          {
+            "en": "One observation is this article's own. The form barakna, We blessed, comes six times in the Qur'an. In 7:137, 21:71, 21:81 and 34:18 it is said of a land or its towns, and in 17:1 of what lies around al-Masjid al-Aqsa. Only here is it said of people. Land that is blessed yields what is sown in it. People who are blessed have children, and a child can answer yes or no. Perhaps that is why this blessing, alone among the six, is followed straight away by two kinds of descendant.",
+            "bn": "একটি পর্যবেক্ষণ এ লেখার নিজের। ‘বারাকনা’, আমি বরকত দিয়েছি, এই রূপটি কুরআনে এসেছে ছয়বার। ৭:১৩৭, ২১:৭১, ২১:৮১ ও ৩৪:১৮ আয়াতে কথাটি কোনো ভূমি বা তার জনপদ নিয়ে, আর ১৭:১ আয়াতে মাসজিদুল আকসার চারপাশ নিয়ে। মানুষ নিয়ে কথাটি এসেছে শুধু এখানে। বরকতময় জমিতে যা বোনা হয়, তা-ই ফলে। কিন্তু বরকতময় মানুষের সন্তান হয়, আর সন্তান ডাকে সাড়া দিতেও পারে, না-ও দিতে পারে। হয়তো সে কারণেই ছয়টির মধ্যে শুধু এই বরকতের ঠিক পরেই এসেছে দুই রকম বংশধরের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Upon Him: The Father or Isma'il?",
+          "bn": "‘তাঁর উপর’: পিতা, নাকি ইসমাঈল?"
+        },
+        "p": [
+          {
+            "en": "The verse names Ishaq (AS), but for the other man it says only him. At-Tabari fills in the name at once: We blessed Ibrahim and Ishaq. Al-Baghawi, as-Sam'ani and Abu as-Su'ud say the same. Al-Qurtubi records a second view, that the pronoun goes back to Isma'il (AS), and gives its argument from al-Mufaddal: on his reading of the story just told, Isma'il had already been mentioned, so a pronoun was enough. Their descendants would then be those of two brothers.",
+            "bn": "আয়াতে ইসহাক (আঃ)-এর নাম আছে, অন্যজনের বেলায় আছে শুধু ‘তাঁর উপর’। তাবারী সঙ্গে সঙ্গে নামটা বসিয়ে দেন: আমি বরকত দিলাম ইবরাহীম ও ইসহাককে। বাগাভী, সামআনী ও আবুস সুঊদও তা-ই বলেন। কুরতুবী আরেকটি মত তুলে আনেন: সর্বনামটি ফিরছে ইসমাঈল (আঃ)-এর দিকে। এর যুক্তি তিনি দেন মুফাদ্দালের কথা থেকে। এইমাত্র বলা কাহিনিটি তিনি যেভাবে পড়েন, তাতে ইসমাঈলের প্রসঙ্গ আগেই এসে গেছে, তাই সর্বনামই যথেষ্ট। তাহলে ‘দুজনের বংশধর’ মানে দাঁড়ায় দুই ভাইয়ের বংশধর।"
+          },
+          {
+            "en": "Al-Biqa'i prefers a reading close to that one. The pronoun means the forbearing boy, he says, since the whole passage was about him and the praise of Ibrahim (AS) was already complete; and it is more natural to pair two brothers when speaking of descendants than to pair a father with his own son. Al-Qurtubi answers the view he recorded: Isma'il (AS) is not mentioned in the verse for a pronoun to return to, so it belongs to Ibrahim (AS). Ash-Shawkani also finds the reference to Isma'il far-fetched.",
+            "bn": "বিকাঈ এর কাছাকাছি একটি পাঠ পছন্দ করেন। তাঁর মতে সর্বনামটি সেই সহনশীল ছেলের জন্য, কারণ পুরো আলোচনাটাই চলছিল তাঁকে নিয়ে, আর ইবরাহীম (আঃ)-এর প্রশংসা আগেই পূর্ণ হয়ে গেছে। তা ছাড়া বংশধরের কথা বলতে গিয়ে পিতার সঙ্গে তাঁরই ছেলেকে জোড়ার চেয়ে দুই ভাইকে জোড়া বেশি স্বাভাবিক। কুরতুবী তাঁর তুলে আনা মতটির জবাব দেন: এ আয়াতে ইসমাঈল (আঃ)-এর উল্লেখই নেই যে সর্বনাম তাঁর দিকে ফিরবে, তাই এটি ইবরাহীম (আঃ)-এর জন্য। শাওকানীর কাছেও ইসমাঈলের দিকে ফেরানোটা দূরবর্তী ব্যাখ্যা।"
+          },
+          {
+            "en": "Behind this stands the older question of which son was to be sacrificed. The commentators differ on it, with names on both sides, and the reflections on 37:107 and 37:112 set them out; nothing is decided here. What the verse says holds on either reading. Two honoured men were blessed, and the people who came from them went two ways.",
+            "bn": "এর পেছনে আছে আরও পুরোনো একটি প্রশ্ন: কোন ছেলেকে কুরবানী করার কথা ছিল? এ নিয়ে তাফসীরকারদের মতভেদ আছে, দুই দিকেই বড় বড় নাম। ৩৭:১০৭ ও ৩৭:১১২ আয়াতের লেখায় সেসব সাজানো আছে, এখানে কোনো ফয়সালা করা হচ্ছে না। আয়াতের কথাটি দুই পাঠেই ঠিক থাকে। সম্মানিত দুজন মানুষ বরকত পেয়েছেন, আর তাঁদের থেকে আসা মানুষেরা গেছে দুই পথে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Prophets Who Are Ours Too",
+          "bn": "সেই নবীরা আমাদেরও"
+        },
+        "p": [
+          {
+            "en": "Ibn al-Qayyim pauses over the name that is spoken. Here the Qur'an mentions the blessing on Ishaq (AS), he says, to draw our attention to what came to his children: the prophethood of Musa (AS) and others, and the Book and knowledge they were given. It asks us to believe in that and not to neglect what we owe this house. Nobody should say, he writes, that these are the prophets of the Children of Israel and we have no tie to them. We are to honour them, believe in them, love them and praise them.",
+            "bn": "যে নামটি আয়াতে উচ্চারিত হয়েছে, ইবনুল কাইয়্যিম সেখানে একটু থামেন। তিনি বলেন, কুরআন এখানে ইসহাক (আঃ)-এর বরকতের কথা বলে আমাদের নজর ফেরায় তাঁর সন্তানেরা কী পেয়েছিলেন সেদিকে: মূসা (আঃ) ও অন্যদের নবুওয়াত, আর তাঁদের দেওয়া কিতাব ও জ্ঞান। আমাদের কাছে চাওয়া হচ্ছে, আমরা যেন তাতে ঈমান আনি এবং এই ঘরের হক ভুলে না যাই। তিনি লেখেন, কেউ যেন না বলে, এঁরা বনী ইসরাঈলের নবী, এঁদের সঙ্গে আমাদের কোনো সম্পর্ক নেই। আমাদের কর্তব্য তাঁদের সম্মান করা, তাঁদের উপর ঈমান আনা, তাঁদের ভালোবাসা ও প্রশংসা করা।"
+          },
+          {
+            "en": "As-Sa'di looks at how widely the family spread. From the offspring of the two, he says, Allah brought out three great nations: the Arabs from Isma'il (AS), and the Children of Israel and the Rum from Ishaq (AS). That is his count, and the verse gives no list. A reader from any of those lands, or from none of them, meets in this verse a household whose prophets every Muslim is asked to love.",
+            "bn": "পরিবারটি কত দূর ছড়িয়েছিল, সা'দী তাকান সেদিকে। তিনি বলেন, দুজনের বংশ থেকে আল্লাহ তিনটি বড় জাতি ছড়িয়ে দিয়েছেন: ইসমাঈল (আঃ)-এর বংশে আরব, আর ইসহাক (আঃ)-এর বংশে বনী ইসরাঈল ও রূম। হিসাবটি তাঁর নিজের, আয়াত কোনো তালিকা দেয় না। পাঠক এসব দেশের হোন বা অন্য কোথাকার, এ আয়াতে তিনি এমন এক পরিবারের দেখা পান, যার নবীদের ভালোবাসতে বলা হয়েছে প্রত্যেক মুসলিমকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Muhsin, One Among Them",
+          "bn": "তাদের মধ্যে যে মুহসিন"
+        },
+        "p": [
+          {
+            "en": "The first descendant described is muhsin. At-Tabari explains him as the believer who obeys Allah and does well in that obedience. Al-Muyassar says: whoever obeys his Lord and does good to himself. An-Nasafi begins with believer, then allows another sense, someone who does good to people. As-Samarqandi gives names: Musa, Harun, Dawud, Sulayman and 'Isa (AS), and with them the believers among the People of the Book. So the word covers prophets, and it covers people whose names nobody kept.",
+            "bn": "বংশধরদের মধ্যে প্রথমে যাঁর কথা এল, তিনি মুহসিন। তাবারীর ব্যাখ্যায় তিনি সেই মুমিন, যিনি আল্লাহর আনুগত্য করেন এবং সেই আনুগত্য সুন্দর করে করেন। মুয়াসসার বলে: যিনি রবের অনুগত, নিজের প্রতি কল্যাণকারী। নাসাফী প্রথমে বলেন মুমিন, তারপর আরেকটি অর্থের সুযোগ রাখেন: যিনি মানুষের উপকার করেন। সামারকান্দী কয়েকটি নাম দেন: মূসা, হারূন, দাঊদ, সুলাইমান ও ঈসা (আঃ), আর তাঁদের সঙ্গে আহলে কিতাবের মুমিনেরা। তাই শব্দটির ভেতরে নবীরা আছেন, আবার এমন মানুষও আছেন, যাঁদের নাম কেউ মনে রাখেনি।"
+          },
+          {
+            "en": "This article notices where else the single word muhsin stands. It comes in three other verses, 2:112, 4:125 and 31:22, and in each of them the doer of good is someone who has submitted his face to Allah. 4:125 adds that he follows the way of Ibrahim (AS). Set beside our verse, that opens a door. Being descended from Ibrahim is given to some and not to others. Following him is open to anyone, in any family, today.",
+            "bn": "একবচনে ‘মুহসিন’ শব্দটি আর কোথায় আছে, এ লেখা নিজে তা মিলিয়ে দেখেছে। আছে আরও তিনটি আয়াতে: ২:১১২, ৪:১২৫ ও ৩১:২২। তিন জায়গাতেই মুহসিন এমন একজন, যে নিজের চেহারা আল্লাহর কাছে সঁপে দিয়েছে। ৪:১২৫ আয়াত আরও বলে, সে ইবরাহীম (আঃ)-এর পথ অনুসরণ করে। আমাদের আয়াতের পাশে রাখলে একটা দরজা খুলে যায়। ইবরাহীমের বংশে জন্ম কেউ পায়, কেউ পায় না। তাঁর পথে চলা কিন্তু সবার জন্য খোলা, যে কোনো পরিবারে, আজই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One It Hurts First",
+          "bn": "ক্ষতিটা আগে যার"
+        },
+        "p": [
+          {
+            "en": "The second descendant is zalimun li-nafsihi, one who wrongs himself. At-Tabari takes this as the one who disbelieves in Allah and by that brings punishment on himself. He then relates from as-Suddi a wider word: the one who disobeys Allah. Ar-Razi places both the disbeliever and the sinner under it, and al-Alusi notes that wronging other people comes in as well. So the phrase does not mean a private harm that touches nobody else. It says who is hurt first, whatever the wrong.",
+            "bn": "দ্বিতীয়জন যালিমুন লিনাফসিহী, নিজের উপর যুলুমকারী। তাবারীর মতে সে এমন একজন, যে আল্লাহকে অস্বীকার করে নিজের উপরেই শাস্তি ডেকে আনে। এরপর সুদ্দী থেকে তিনি আরও প্রশস্ত একটি কথা বর্ণনা করেন: যে আল্লাহর অবাধ্য। রাযী এর মধ্যে কাফির আর ফাসিক, দুজনকেই ধরেন। আলূসী বলেন, অন্যের উপর যুলুমও এর ভেতরে পড়ে। কথাটার মানে তাই এমন গোপন ক্ষতি নয়, যা আর কাউকে ছোঁয় না। যুলুম যেমনই হোক, ক্ষতিটা সবার আগে কার হয়, কথাটা তা-ই জানায়।"
+          },
+          {
+            "en": "Mubin, plain, is the last word. Al-Baghawi glosses it as evident, and for at-Tabari the man has made his wrong to himself plain by his disbelief. Al-Biqa'i hears a limit in it, and a kindness. Nobody, however hard he tries, can do without forgiveness, he says, so what is meant here is going past the bounds, and he sets 4:31 beside it, where avoiding the great sins brings pardon for lesser ones. A reader troubled by daily slips need not look for himself in this word. He can repent, and carry on.",
+            "bn": "শেষ শব্দটি মুবীন, স্পষ্ট। বাগাভী অর্থ করেন ‘প্রকাশ্য’, আর তাবারীর কাছে এর মানে, আল্লাহকে অস্বীকার করে লোকটি নিজের উপর নিজের যুলুমকে প্রকাশ করে দিয়েছে। বিকাঈ শব্দটিতে একটি সীমারেখা দেখেন, তার সঙ্গে দয়াও। তিনি বলেন, মানুষ যত চেষ্টাই করুক, ক্ষমা ছাড়া তার চলে না। তাই এখানে উদ্দেশ্য সীমা ছাড়িয়ে যাওয়া। পাশে তিনি রাখেন ৪:৩১ আয়াত, যেখানে বড় গুনাহ এড়িয়ে চললে ছোটগুলো মাফ হওয়ার কথা আছে। রোজকার ছোটখাটো ভুলে যে পাঠক অস্থির, এ শব্দে নিজেকে খোঁজার দরকার নেই তাঁর। তিনি তওবা করবেন, আর এগিয়ে যাবেন।"
+          },
+          {
+            "en": "The same words, one who wrongs himself, appear in two other verses. In 18:35 a man walks into his garden sure that it will never perish. In 35:32 the one who wrongs himself is named among the heirs of the Book, and the reflection there tells how differently the commentators weigh his case. So its setting has to be read each time. That comparison is this article's own.",
+            "bn": "নিজের উপর যুলুমকারী, এই একই কথা আরও দুটি আয়াতে আছে। ১৮:৩৫ আয়াতে এক লোক নিজের বাগানে ঢোকে এই নিশ্চয়তা নিয়ে যে তা কখনো ধ্বংস হবে না। ৩৫:৩২ আয়াতে নিজের উপর যুলুমকারীর নাম আসে কিতাবের উত্তরাধিকারীদের মধ্যেই। তার ব্যাপারটা তাফসীরকারেরা কত ভিন্নভাবে দেখেছেন, সেখানকার লেখায় তা আছে। তাই কথাটি প্রতিবার আগে-পরের প্রসঙ্গ দেখে পড়তে হয়। এই তুলনা এ লেখার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Bloodline Cannot Decide",
+          "bn": "রক্তের ধারা যা ঠিক করে না"
+        },
+        "p": [
+          {
+            "en": "On the lesson several commentators speak alike. Al-Baydawi: lineage has no effect on guidance or misguidance. Az-Zamakhshari: good and bad do not run by stock and origin, for a righteous person may have a wicked child, and the wicked may have a righteous child. Az-Zamakhshari and Ibn 'Ashur both point to 2:124, where Ibrahim (AS) asked about his descendants and was told that Allah's covenant does not reach the wrongdoers. Ibn Kathir compares 11:48, where blessings come to Nuh (AS) and some later nations are warned of punishment.",
+            "bn": "শিক্ষার জায়গায় এসে কয়েকজন তাফসীরকারের কথা মিলে যায়। বায়যাবী: হেদায়েত বা গোমরাহিতে বংশের কোনো হাত নেই। যামাখশারী: ভালো-মন্দ জাত বা উৎস ধরে চলে না। নেক মানুষের ঘরে পাপী সন্তান হতে পারে, পাপীর ঘরেও নেক সন্তান। যামাখশারী ও ইবন আশূর দুজনেই ২:১২৪ আয়াতের কথা মনে করান। সেখানে ইবরাহীম (আঃ) নিজের বংশধরদের কথা জিজ্ঞেস করেছিলেন, আর জবাব এসেছিল, আল্লাহর অঙ্গীকার যালিমদের কাছে পৌঁছায় না। ইবন কাসীর তুলনা করেন ১১:৪৮ আয়াতের সঙ্গে, যেখানে নূহ (আঃ)-এর উপর বরকতের কথা আছে, আবার পরের কিছু জাতির জন্য শাস্তির সতর্কবার্তাও আছে।"
+          },
+          {
+            "en": "Who needed to hear it? Several commentaries here name communities, from both lines of descent. Al-Qurtubi's point covers the line of Ishaq (AS) and the line of Isma'il (AS) alike: in each, the doer of good has to be told apart from the wrongdoer. Ibn 'Ashur thinks of the idolaters of Makkah, who took pride in coming from Ibrahim (AS), and cites 3:68, that the people nearest to Ibrahim are those who followed him. The verse itself gives no such name, and nobody alive today can be judged from it by ancestry.",
+            "bn": "কথাটা কাদের শোনার দরকার ছিল? কয়েকটি তাফসীর এখানে দুই দিকের বংশধারা থেকেই বিভিন্ন সম্প্রদায়ের নাম নেয়। কুরতুবীর কথা ইসহাক (আঃ)-এর বংশ আর ইসমাঈল (আঃ)-এর বংশ, দুটির বেলাতেই সমান খাটে। দুই জায়গাতেই সৎকর্মশীলকে যালিম থেকে আলাদা করে দেখতে হবে। ইবন আশূরের মনে আসে মক্কার মুশরিকদের কথা, ইবরাহীম (আঃ)-এর বংশধর বলে যারা গর্ব করত। তিনি ৩:৬৮ আয়াত আনেন: ইবরাহীমের সবচেয়ে কাছের মানুষ তারাই, যারা তাঁকে অনুসরণ করেছে। আয়াতে নিজে এমন কোনো নাম নেই। বংশ দেখে আজকের কোনো মানুষের বিচার এ আয়াত দিয়ে করা যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Stain Passed Upward",
+          "bn": "দাগ উপরের দিকে ওঠে না"
+        },
+        "p": [
+          {
+            "en": "Az-Zamakhshari, al-Baydawi and Abu as-Su'ud draw a second lesson, and there is mercy in it. The wrong done by some who came after Ibrahim and Ishaq (AS) brings no fault or blemish back on them. A person is blamed for the evil he does himself, az-Zamakhshari writes, and not for what is found in his root or his branch.",
+            "bn": "যামাখশারী, বায়যাবী ও আবুস সুঊদ আরেকটি শিক্ষা বের করেন, আর তাতে দয়া আছে। ইবরাহীম ও ইসহাক (আঃ)-এর পরে আসা কিছু মানুষ যে যুলুম করেছে, তাতে তাঁদের দুজনের গায়ে কোনো দোষ বা খুঁত লাগে না। যামাখশারী লেখেন, মানুষ দোষী হয় নিজের মন্দ কাজের জন্য, তার শিকড়ে বা শাখায় যা পাওয়া যায় তার জন্য নয়।"
+          },
+          {
+            "en": "A parent who taught a child to pray, and now watches that child stay away, can rest some of the weight here. Keep the door open and keep asking Allah; the verse does not hand you the blame. There is kindness here too for someone raised in a hard home. By the same principle, what others did there is not your fault, and it does not decide what you will be. Az-Zamakhshari has already said that the righteous may be born even to those who did wrong. The door to Allah is as open to you as to a prophet's own descendants. Applying the verse this way is ours.",
+            "bn": "যে মা বা বাবা সন্তানকে নামায শিখিয়েছেন, আর এখন দেখছেন সে দূরে সরে আছে, বুকের ভার তাঁরা এখানে কিছুটা নামাতে পারেন। দরজা খোলা রাখুন, আল্লাহর কাছে চাইতে থাকুন। দোষটা এ আয়াত আপনার হাতে তুলে দেয় না। কঠিন ঘরে বড় হওয়া মানুষটির জন্যও এখানে মমতা আছে। একই নীতিতে, সেখানে অন্যরা যা করেছে তা আপনার দোষ নয়, আর আপনি কেমন মানুষ হবেন, তা-ও তাতে ঠিক হয়ে যায় না। যামাখশারীর কথা তো আগেই এল, যারা অন্যায় করেছে তাদের ঘরেও নেক সন্তান জন্মাতে পারে। আল্লাহর দিকে যাওয়ার দরজা একজন নবীর বংশধরের জন্য যতটা খোলা, আপনার জন্যও ততটাই। আয়াতটিকে এভাবে জীবনে মিলিয়ে দেখা আমাদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ask for It, Then Live It",
+          "bn": "বরকত চান, তারপর সেভাবে চলুন"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here explains the blessing or the two kinds of descendant by a saying of the Prophet ﷺ, and none gives an occasion for the verse. Two general narrations stand near its theme, though neither speaks of this verse. Muslim's Sahih (2699) has the saying that descent does not hurry anyone whose deeds hold him back; the reflection on 23:101 carries it. And the blessing given to Ibrahim's (AS) family is still asked for. The Prophet ﷺ taught his Companions to ask Allah to bless Muhammad and his family as He blessed Ibrahim's family; the words are in the reflection on 11:73.",
+            "bn": "এখানে পড়া কোনো তাফসীর এই বরকত বা দুই রকম বংশধরের ব্যাখ্যায় নবী ﷺ-এর কোনো কথা আনেনি, নাযিলের কোনো উপলক্ষও বলেনি। এর বিষয়ের কাছাকাছি দুটি সাধারণ বর্ণনা আছে, তবে কোনোটিই এ আয়াত নিয়ে নয়। সহীহ মুসলিমে (২৬৯৯) আছে, আমল যাকে পিছিয়ে রাখে, বংশ তাকে এগিয়ে দেয় না। ২৩:১০১ আয়াতের লেখায় কথাটি আছে। আর ইবরাহীম (আঃ)-এর পরিবারকে দেওয়া সেই বরকত আজও চাওয়া হয়। নবী ﷺ সাহাবীদের শিখিয়েছেন আল্লাহর কাছে চাইতে, তিনি যেন মুহাম্মাদ ﷺ ও তাঁর পরিবারকে বরকত দেন, যেমন দিয়েছেন ইবরাহীমের পরিবারকে। সেই শব্দগুলো আছে ১১:৭৩ আয়াতের লেখায়।"
+          },
+          {
+            "en": "So when you next say those words in prayer, let them carry two requests, a thought of this article's own: that Allah bless your home, and that He make you one of those in it who do good. Then choose one thing you were given by birth or upbringing, a habit of giving, a love of the Qur'an, a patient way of speaking, and do it once this week because you chose it. What we inherit becomes ours when we act on it.",
+            "bn": "পরের বার নামাযে কথাগুলো বলার সময় মনে মনে দুটি চাওয়া রাখুন। ভাবনাটা এ লেখার নিজের। এক, আল্লাহ যেন আপনার ঘরে বরকত দেন। দুই, সে ঘরের যারা সৎকর্ম করে, আপনাকে যেন তাদের একজন করেন। তারপর জন্মসূত্রে বা বেড়ে ওঠার ভেতর দিয়ে পাওয়া একটি জিনিস বেছে নিন: দান করার অভ্যাস, কুরআনের প্রতি ভালোবাসা, ধৈর্য ধরে কথা বলা। এ সপ্তাহে একবার সেটা করুন, নিজে বেছে নিয়ে। উত্তরাধিকারে যা পাই, আমল করলেই তা আমাদের নিজের হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "37:116": {
     "sections": [
       {
