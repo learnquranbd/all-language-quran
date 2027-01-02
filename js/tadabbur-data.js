@@ -80957,6 +80957,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Build what you and others need, and build it well, but do not let it persuade you that you are staying. What we make may outlast us; it cannot keep us here.",
     "lessonBn": "নিজের ও অন্যের যা দরকার তা গড়ুন, ভালো করেই গড়ুন, কিন্তু সে জিনিস যেন আপনাকে না বোঝায় যে আপনি থেকে যাবেন। আমাদের গড়া জিনিস আমাদের পরেও থাকতে পারে, আমাদের এখানে ধরে রাখতে পারে না।"
+  },
+  "35:45": {
+    "reflectionEn": "Not one creature left on the back of the earth: that is what this verse says would follow if Allah took people to task for what they have earned. Then it turns: but He gives them time. The morning I woke up to, the birds outside my window, the person I hurt who is still here to hear an apology, all of it stands inside that 'but'. The time is not endless. It runs to a term He has named, and the surah closes by saying that He sees His servants. Nothing here explains another person's pain; the verse speaks of what has been held back. It leaves me with a question about myself: what am I doing with a respite that has an end date?",
+    "reflectionBn": "যমীনের পিঠে একটা প্রাণীও নেই। মানুষ যা কামাই করেছে তার জন্য আল্লাহ যদি তাদের পাকড়াও করতেন, তাহলে এমনটাই হতো, এ আয়াত তা-ই বলে। তারপরই কথা ঘুরে যায়: কিন্তু তিনি তাদের সময় দেন। আজ যে সকালে আমার ঘুম ভাঙল, জানালার বাইরে যে পাখিগুলো ডাকছে, যাকে কষ্ট দিয়েছি সে যে আজও আছে আমার মাফ চাওয়া শোনার জন্য, সবই টিকে আছে ওই 'কিন্তু'র ভেতরে। এ সময় অফুরন্ত নয়। তাঁর ঠিক করা একটা মেয়াদ পর্যন্ত তা চলে, আর সূরা শেষ হয় এই বলে যে তিনি তাঁর বান্দাদের দেখছেন। অন্য কারও কষ্টের ব্যাখ্যা এখানে নেই; আয়াত বলছে সেই শাস্তির কথা, যা আটকে রাখা হয়েছে। আমার জন্য থাকে নিজেকে নিয়ে একটা প্রশ্ন: যে অবকাশের শেষ তারিখ আছে, তা দিয়ে আমি কী করছি?",
+    "pointsEn": [
+      "Which wrong of mine has been followed by nothing at all, and what have I let that silence tell me?",
+      "Who is still alive and within reach to hear an apology, or to receive back what I owe?",
+      "Where do I tell myself that my wrongdoing is nobody's concern but mine, and who else might it be hurting?",
+      "When hardship reaches someone I know, do I look for a fault in them or for a way to help?",
+      "If I knew that Allah was looking at this hour of my day, and He is, what would I do differently in it?"
+    ],
+    "pointsBn": [
+      "আমার কোন অন্যায়ের পর কিছুই ঘটেনি, আর সেই নীরবতা থেকে আমি কী বুঝে নিয়েছি?",
+      "কে এখনো বেঁচে আছে, নাগালের মধ্যে আছে, যার কাছে মাফ চাওয়া যায় কিংবা যার পাওনা ফিরিয়ে দেওয়া যায়?",
+      "কোন জায়গায় আমি নিজেকে বোঝাই যে আমার গুনাহ কেবল আমারই ব্যাপার? এতে হয়তো আর কারও ক্ষতি হচ্ছে, সে কে?",
+      "চেনা কারও উপর কষ্ট নেমে এলে আমি কি তার দোষ খুঁজি, নাকি তাকে সাহায্য করার পথ খুঁজি?",
+      "আল্লাহ আমার দিনের এই ঘণ্টাটা দেখছেন, এ কথা মনে থাকলে আমি এ সময়টুকুতে কী অন্যভাবে করতাম?"
+    ],
+    "lessonEn": "Each day that wrongs go unanswered is time given by One who sees; use it to repent and repair, and never read another person's hardship as proof of sin.",
+    "lessonBn": "অন্যায়ের জবাব আসেনি, এমন প্রতিটি দিন সেই আল্লাহর দেওয়া সময়, যিনি সব দেখছেন। সে সময় তওবায় আর ভুল শোধরানোয় লাগান, আর অন্যের কষ্টকে কখনো তার গুনাহের প্রমাণ ভাববেন না।"
   }
 };
 

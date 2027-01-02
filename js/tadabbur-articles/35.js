@@ -4042,5 +4042,157 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "35:45": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where Surah Fatir Comes to Rest",
+          "bn": "সূরা ফাতির যেখানে এসে থামে"
+        },
+        "p": [
+          {
+            "en": "Surah Fatir ends here. The verse before it, 35:44, spoke of power: nothing in the heavens or on the earth can frustrate Allah, and peoples stronger than these were not saved by their strength. A listener might then ask why so much wrong goes on unanswered. The last verse replies. Tantawi, in al-Tafsir al-Wasit, says that Allah closes the noble surah by showing a side of His mercy to His servants. As-Sa'di says He mentions here the perfection of His forbearance, and how greatly He gives time to those who commit crimes and sins.",
+            "bn": "সূরা ফাতির এখানেই শেষ। আগের আয়াত ৩৫:৪৪ বলেছে ক্ষমতার কথা: আসমান-যমীনের কিছুই আল্লাহকে ঠেকাতে পারে না, এদের চেয়ে শক্তিশালী জাতিকেও তাদের শক্তি বাঁচায়নি। শ্রোতার মনে তখন প্রশ্ন আসতে পারে, তাহলে এত অন্যায় জবাব ছাড়া চলছে কেন? শেষ আয়াত তার উত্তর দেয়। আল-ওয়াসীত তাফসীরে তানতাবী বলেন, বান্দাদের প্রতি নিজের রহমতের একটা দিক দেখিয়ে আল্লাহ এই মহান সূরার ইতি টানছেন। সা'দীর কথায়, আল্লাহ এখানে তাঁর সহনশীলতার পূর্ণতার কথা বলছেন, আর বলছেন অপরাধী ও গুনাহগারদের তিনি কত বেশি সময় দেন।"
+          },
+          {
+            "en": "The sentence has a near twin in 16:61, and the reflection there tells of the shared half. What belongs to this verse is in the differences. There people are taken for their wrongdoing, here for what they earned. There no creature would be left upon it, here upon its back. And there the ending says that the term will not move by an hour, while here it says that Allah sees His servants. This article follows those words, which the surah keeps for its last breath.",
+            "bn": "এ বাক্যের প্রায় যমজ একটি বাক্য আছে ১৬:৬১ আয়াতে, দুটির মিলের অংশ সেখানকার আলোচনায় এসেছে। এ আয়াতের নিজের কথা পাওয়া যায় অমিলগুলোয়। সেখানে পাকড়াওয়ের কারণ মানুষের জুলুম, এখানে তাদের কামাই। সেখানে বলা হয়েছে 'তার উপর' কোনো প্রাণী থাকত না, এখানে 'তার পিঠে'। সেখানে শেষ কথা, মেয়াদ এক মুহূর্তও নড়বে না। এখানে শেষ কথা, আল্লাহ তাঁর বান্দাদের দেখছেন। সূরা তার শেষ নিঃশ্বাসে যে শব্দগুলো রেখেছে, এ লেখা সেগুলো ধরেই এগোবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Whole Bill at Once",
+          "bn": "পুরো হিসাব একবারে চাইলে"
+        },
+        "p": [
+          {
+            "en": "Wa-law yu'akhidhu Allahu an-nasa bima kasabu: and if Allah were to take people to task for what they earned. At-Tabari explains the verb as punishing them and requiting them. What they earned is, in his words, the sins and acts of disobedience they did and the wrongs they committed. Al-Baghawi has one word for it, crimes, and al-Qurtubi has another, sins. Ibn Kathir adds the measure that makes the sentence so heavy: if He took them to task for all of their sins.",
+            "bn": "ওয়া লাও ইউআখিযুল্লাহুন নাসা বিমা কাসাবূ: আর মানুষ যা কামাই করেছে তার জন্য আল্লাহ যদি তাদের পাকড়াও করতেন। তাবারীর ব্যাখ্যায় এ পাকড়াও মানে শাস্তি দেওয়া, কাজের বদলা দেওয়া। আর কামাই মানে তাদের করা গুনাহ, নাফরমানি আর অপরাধ। বাগাভী এক শব্দে বলেন, অপরাধ। কুরতুবীও এক শব্দে বলেন, গুনাহ। ইবন কাসীর এমন একটা মাপ জুড়ে দেন, যাতে বাক্যটা ভারী হয়ে ওঠে: যদি তিনি তাদের সব গুনাহের জন্যই ধরতেন।"
+          },
+          {
+            "en": "All of them is the point. Most of us can name a few faults that we would be ready to answer for. The verse imagines the full list, including what was forgotten, excused or never noticed, and every person's list laid beside it. It says an-nas, people, and singles out no nation. The reader is therefore inside the sentence from its first words. The if is there too, and it stays an if: this is what has not been done.",
+            "bn": "আসল কথা ওই 'সব' শব্দে। কিছু দোষের নাম আমরা প্রায় সবাই বলতে পারি, যেগুলোর জবাব দিতে রাজি আছি। আয়াত ভাবতে বলছে পুরো তালিকার কথা। যা ভুলে গেছি, যার অজুহাত বানিয়ে নিয়েছি, যা খেয়ালই করিনি, সবই তাতে আছে, আর পাশে রাখা আছে বাকি সবার তালিকাও। আয়াত বলে আন-নাস, মানুষ; কোনো জাতিকে আলাদা করে না। তাই পাঠক প্রথম শব্দ থেকেই এ বাক্যের ভেতরে। আবার 'যদি' কথাটাও আছে, আর তা 'যদি'ই থেকে যায়: এমনটা করা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "On the Back of the Earth",
+          "bn": "যমীনের পিঠের উপর"
+        },
+        "p": [
+          {
+            "en": "Ma taraka 'ala zahriha: He would not have left upon its back. Whose back? The verse does not say. Al-Baghawi explains that it is the back of the earth, a pronoun for something not mentioned, and al-Muyassar and Tantawi name the earth as well. The reflection on 38:32 shows how Arabic can point in this way. By our count this is the only verse in the Qur'an that speaks of the earth's back. In 42:33 it is the sea that has a back, and ships would lie still on it if He stilled the wind.",
+            "bn": "মা তারাকা 'আলা যাহরিহা: তার পিঠে তিনি রাখতেন না। কার পিঠ? আয়াত তা বলে দেয় না। বাগাভী বোঝান, এ হলো যমীনের পিঠ, সর্বনাম এখানে এমন কিছুর দিকে ইশারা করছে যার নাম নেওয়া হয়নি। মুয়াসসার আর তানতাবীও যমীনের কথাই বলেন। আরবি এভাবে কীভাবে ইশারা করে, ৩৮:৩২ আয়াতের আলোচনায় তা আছে। আমাদের গণনায় গোটা কুরআনে কেবল এ আয়াতেই যমীনের পিঠের কথা আছে। ৪২:৩৩ আয়াতে পিঠ সাগরের, তিনি বাতাস থামিয়ে দিলে জাহাজ তার উপর নিশ্চল পড়ে থাকত।"
+          },
+          {
+            "en": "The image is ours to ponder, since the commentaries read here pass over it. A back is what carries. Everything that walks is being borne on that back at this moment, and 35:41 has just said that Allah holds the heavens and the earth themselves lest they cease. In the picture drawn here the back stays, and it is bare. To be on it at all, with other living things around us, is already to have been spared.",
+            "bn": "ছবিটা নিয়ে এ ভাবনা আমাদের নিজেদের, কারণ এখানে পড়া তাফসীরগুলো এটা নিয়ে থামেনি। পিঠ হলো তা-ই, যা বোঝা বয়। যা কিছু হেঁটে বেড়ায়, এ মুহূর্তে এই পিঠই তাকে বয়ে চলেছে। একটু আগেই ৩৫:৪১ বলেছে, খোদ আসমান-যমীনকেও আল্লাহ ধরে রাখেন, যাতে তারা সরে না যায়। আর এখানকার ছবিতে পিঠটাই শুধু থাকে, তার উপর আর কিছু নেই। চারপাশের প্রাণীদের নিয়ে আমরা যে এখনো এ পিঠে আছি, এটাই তো এক রেহাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Animal, or Only People?",
+          "bn": "সব প্রাণী, নাকি শুধু মানুষ?"
+        },
+        "p": [
+          {
+            "en": "Min dabbatin: any creature. How wide is the word? Al-Qurtubi lists three answers. Ibn Mas'ud (RA) said it means all animals, whatever creeps and whatever walks. Al-Kalbi said it means the jinn and mankind and nothing else, because they are held accountable through reason. The third view makes it people alone, and al-Qurtubi gives it to Ibn Jarir, who is at-Tabari, to al-Akhfash and to al-Husayn ibn al-Fadl. He himself finds the first more evident, since it comes from a great Companion.",
+            "bn": "মিন দাব্বাহ: কোনো প্রাণী। শব্দটা কত দূর পর্যন্ত যায়? কুরতুবী তিনটি উত্তর তুলে ধরেন। ইবন মাসউদ (রাঃ) বলেন, এর মানে সব জীবজন্তু, যা কিছু বুকে হাঁটে আর যা কিছু পায়ে চলে। কালবী বলেন, শুধু জিন আর মানুষ, আর কিছু নয়, কারণ বিবেকবুদ্ধি আছে বলে তাদেরই জবাবদিহি আছে। তৃতীয় মতে কেবল মানুষ। কুরতুবী এ মত দেন ইবন জারীর, অর্থাৎ তাবারীর নামে, সঙ্গে আখফাশ আর হুসাইন ইবনুল ফাদলের নামে। কুরতুবীর নিজের কাছে প্রথমটিই বেশি স্পষ্ট, কারণ তা এসেছে এক বড় সাহাবীর কাছ থেকে।"
+          },
+          {
+            "en": "At-Tabari's own comment on this verse, as we have it, says only a creature that treads upon it, without narrowing the word. Others bring the animals in. As-Sa'di says the punishment would have taken in everything, even the animals that carry no duty. Ibn Kathir says He would have destroyed all the people of the earth, with the beasts and provisions they own. Earlier in this surah, 35:28 names people, moving creatures and cattle side by side. We leave the question where these scholars leave it, with each view under its name.",
+            "bn": "এ আয়াতে তাবারীর নিজের যে মন্তব্য আমাদের হাতে আছে, তাতে শুধু আছে: যমীনের উপর চলে এমন প্রাণী। শব্দটাকে তিনি সেখানে সংকীর্ণ করেননি। অন্যরা জীবজন্তুকেও এর ভেতরে আনেন। সা'দী বলেন, শাস্তি সবাইকে ঘিরে ফেলত, এমনকি যেসব জীবজন্তুর উপর কোনো দায়িত্ব নেই তাদেরও। ইবন কাসীর বলেন, আল্লাহ যমীনের সব মানুষকে ধ্বংস করতেন, সঙ্গে তাদের মালিকানার পশু আর রিযিকও। এ সূরারই ৩৫:২৮ আয়াতে মানুষ, চলমান প্রাণী আর গবাদিপশুর নাম পাশাপাশি এসেছে। আলেমরা প্রশ্নটা যেখানে রেখেছেন, আমরাও সেখানেই রাখি, প্রতিটি মত তার প্রবক্তার নামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Rain Were Held Back",
+          "bn": "বৃষ্টি যদি আটকে দেওয়া হতো"
+        },
+        "p": [
+          {
+            "en": "If animals are meant, how would they die for what people did? Several early voices give the same answer: through the sky. Ibn Kathir reports from Sa'id ibn Jubayr and as-Suddi that Allah would have given them no rain, and so all the animals would have died. Al-Qurtubi has it from ath-Thumali and Yahya ibn Sallam: Allah holds back the rain, and everything perishes. He links this to 2:159, where 'Ikrima and Mujahid took those who curse to be insects and beasts struck by drought; the reflection on 2:159 and 2:160 lays out that dispute.",
+            "bn": "জীবজন্তুও যদি এর মধ্যে পড়ে, তবে মানুষের কাজের জন্য তারা মরবে কীভাবে? প্রথম যুগের কয়েকজনের উত্তর একই: আকাশের পথে। ইবন কাসীর সাঈদ ইবন জুবাইর আর সুদ্দীর কথা আনেন: আল্লাহ তাদের বৃষ্টি দিতেন না, ফলে সব জীবজন্তু মারা যেত। কুরতুবী একই কথা পান সুমালী আর ইয়াহইয়া ইবন সাল্লামের কাছে: আল্লাহ বৃষ্টি আটকে দেন, আর সবকিছু শেষ হয়ে যায়। তিনি একে জুড়ে দেন ২:১৫৯ আয়াতের সঙ্গে। সেখানে ইকরিমা আর মুজাহিদ লানতকারী বলতে বুঝেছেন খরায় ভোগা পোকামাকড় আর পশুদের। সে মতভেদ ২:১৫৯ ও ২:১৬০ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "Others thought of water that came, not water withheld. Qatada, in at-Tabari's chain, adds an exception to the verse: except what Nuh (AS) carried in the ship. In al-Qurtubi he says that Allah did this in the time of Nuh, a remark the reflection on 16:61 also has, and al-Baghawi writes the same: whatever was on the back of the earth was destroyed, except those in his ship. So for them the if has one precedent. Even then, as 11:40 tells, a pair of every kind was taken on board, and life on the earth went on.",
+            "bn": "অন্যরা ভেবেছেন আটকে দেওয়া পানির কথা নয়, নেমে আসা পানির কথা। তাবারীর সনদে কাতাদা আয়াতের সঙ্গে একটা ব্যতিক্রম জুড়ে দেন: নূহ (আঃ) জাহাজে যা তুলেছিলেন তা বাদে। কুরতুবীর বর্ণনায় তিনি বলেন, নূহের যুগে আল্লাহ এমনটা করেছেন; কথাটা ১৬:৬১ আয়াতের আলোচনাতেও আছে। বাগাভীও তা-ই লেখেন: যমীনের পিঠে যা ছিল সব ধ্বংস হয়েছিল, কেবল তাঁর জাহাজে যারা ছিল তারা বাদে। তাঁদের কাছে তাই এ 'যদি'র একটা নজির আছে। তবু তখনো, ১১:৪০ যেমন জানায়, প্রতিটি জাতের এক জোড়া জাহাজে তোলা হয়েছিল, আর যমীনে প্রাণ টিকে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Man Who Said Mind Yourself",
+          "bn": "যে বলেছিল, নিজেকে নিয়ে ভাবুন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi tells a short scene here, from Yahya ibn Abi Kathir. A man was urging what is right and forbidding what is wrong, and someone told him: look to yourself, for the wrongdoer harms no one but himself. Abu Hurayra (RA) answered sharply that this was untrue. He swore by Allah that a bustard wastes away and dies in its nest through the wrongdoing of the wrongdoer. The reflection on 16:61 has another telling of his words, and Ibn Mas'ud's (RA) saying about the dung beetle, which al-Qurtubi and Ibn Kathir repeat here.",
+            "bn": "কুরতুবী এখানে ছোট্ট একটা দৃশ্য শোনান, ইয়াহইয়া ইবন আবী কাসীরের বর্ণনায়। এক লোক ভালো কাজের কথা বলছিল, মন্দ কাজে বাধা দিচ্ছিল। আরেকজন তাকে বলল, নিজেকে নিয়ে ভাবুন, জালিম তো কেবল নিজেরই ক্ষতি করে। আবু হুরায়রা (রাঃ) কড়া গলায় জবাব দিলেন, কথাটা সত্য নয়। আল্লাহর কসম করে তিনি বললেন, জালিমের জুলুমে হুবারা পাখিও নিজের বাসায় শুকিয়ে মারা যায়। তাঁর কথার আরেকটি বর্ণনা আছে ১৬:৬১ আয়াতের আলোচনায়। গুবরে পোকা নিয়ে ইবন মাসউদ (রাঃ)-এর কথাও সেখানে আছে, কুরতুবী আর ইবন কাসীর যা এখানেও এনেছেন।"
+          },
+          {
+            "en": "The setting matters. The excuse was offered to silence someone who was speaking up, and it sounded modest: his sin is his own affair. These are a Companion's words and not a hadith of the Prophet ﷺ, and no commentary read here attaches a hadith or an occasion to this verse; the one hadith al-Qurtubi recalls here is about 2:159. A general narration in al-Bukhari (6512), from Abu Qatada (RA), comes near in meaning: when a wicked person dies, people, land, trees and animals find relief. The reflection on 30:41 quotes it in full.",
+            "bn": "কথাটা কোথায় বলা হয়েছিল, সেটা জরুরি। যে লোক মুখ খুলেছিল, তাকে চুপ করাতেই এ অজুহাত, আর শুনতে তা বেশ বিনয়ী: ওর গুনাহ ওর নিজের ব্যাপার। মনে রাখা দরকার, জবাবটা একজন সাহাবীর কথা, নবী ﷺ-এর হাদীস নয়। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস বা নাযিলের উপলক্ষ যুক্ত করেনি; কুরতুবী এখানে যে একটি হাদীসের কথা মনে করান, তা ২:১৫৯ আয়াত নিয়ে। বুখারীতে (৬৫১২) আবু কাতাদা (রাঃ)-এর একটি সাধারণ বর্ণনা অর্থের দিক থেকে কাছাকাছি: পাপাচারী কেউ মারা গেলে মানুষ, যমীন, গাছপালা আর জীবজন্তু স্বস্তি পায়। ৩০:৪১ আয়াতের আলোচনায় তা পুরো উদ্ধৃত আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Time With an Edge",
+          "bn": "যে সময়ের কিনারা আছে"
+        },
+        "p": [
+          {
+            "en": "Wa-lakin yu'akhkhiruhum ila ajalin musamma: but He defers them to a named term. At-Tabari says what is deferred is their punishment, until a term known to Him and bounded: they will not fall short of it, nor go past it once they reach it. As-Sa'di puts the delay in two verbs that sound alike, yumhiluhum and la yuhmiluhum: He gives them time, and He does not neglect them. Someone wronged may need the second verb as much as the wrongdoer needs the first. The reflection on 18:58, which also says what they earned, has his answer on its purpose: He calls them to repent, and forgives them if they do.",
+            "bn": "ওয়ালাকিন ইউআখখিরুহুম ইলা আজালিম মুসাম্মা: কিন্তু তিনি তাদের একটা নির্ধারিত মেয়াদ পর্যন্ত পিছিয়ে দেন। তাবারী বলেন, পিছিয়ে দেওয়া হয় তাদের শাস্তি, এমন এক মেয়াদ পর্যন্ত যা আল্লাহর জানা আর যার সীমা বাঁধা। তারা এর আগে থেমে যাবে না, আবার পৌঁছে গেলে একে পেরিয়েও যাবে না। সা'দী দেরিটা বোঝান প্রায় একই রকম শোনায় এমন দুটি ক্রিয়ায়, ইউমহিলুহুম আর লা ইউহমিলুহুম: তিনি তাদের সময় দেন, কিন্তু তাদের ছেড়ে দেন না। জালিমের যতটা দরকার প্রথম কথাটা, মজলুমের হয়তো ততটাই দরকার দ্বিতীয়টা। ১৮:৫৮ আয়াতেও মানুষের কামাইয়ের কথা আছে। এ সময় কীসের জন্য, সা'দীর সেই উত্তর আছে সেখানকার আলোচনায়: আল্লাহ মানুষকে তওবার দিকে ডাকেন, আর তারা তওবা করলে তিনি মাফ করে দেন।"
+          },
+          {
+            "en": "When does it fall? Ibn Kathir says the Day of Resurrection, when He will call them to account and pay every worker for his work, and Tantawi names the same Day; al-Qurtubi reports it from Yahya. Muqatil, also in al-Qurtubi, says the term is what He promised them in the Preserved Tablet. Al-Muyassar says only a time known to Him. The reflection on 16:61 adds the view that it is each person's death. We also notice that in 35:13 the sun and the moon run to a named term.",
+            "bn": "সে মেয়াদ কখন ফুরাবে? ইবন কাসীর বলেন কিয়ামতের দিন, যেদিন আল্লাহ তাদের হিসাব নেবেন আর প্রত্যেককে তার কাজের পুরো পাওনা দেবেন। তানতাবীও সেই দিনের কথাই বলেন, আর কুরতুবী ইয়াহইয়ার কাছ থেকে একই কথা আনেন। কুরতুবীতে মুকাতিলের মতও আছে: এ মেয়াদ হলো লাওহে মাহফুজে তাদের যে ওয়াদা দেওয়া হয়েছে। মুয়াসসার শুধু বলে, আল্লাহর জানা এক সময়। ১৬:৬১ আয়াতের আলোচনায় আরেকটি মত আছে, প্রত্যেকের নিজের মৃত্যু। আমরা আরও লক্ষ করি, ৩৫:১৩ আয়াতে সূর্য আর চাঁদও চলে নির্ধারিত মেয়াদ পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Last Word Is Seeing",
+          "bn": "শেষ শব্দটি দেখার"
+        },
+        "p": [
+          {
+            "en": "Fa-idha ja'a ajaluhum: and when their term comes. We expect the sentence to end with what will be done to them. It ends instead with fa-inna Allaha kana bi-'ibadihi basira: then Allah is ever Seeing of His servants. At-Tabari unfolds the seeing. Allah sees who deserves to be punished and who has earned honour, who obeyed Him in the world and who associated others with Him. Not one of them is hidden from Him, and no knowledge of their affairs escapes Him. As-Sa'di draws out the result: He repays them according to what He knows of them, good and evil.",
+            "bn": "ফাইযা জাআ আজালুহুম: তারপর যখন তাদের মেয়াদ এসে যাবে। আমরা ভাবি, বাক্য এবার বলবে তাদের সঙ্গে কী করা হবে। কিন্তু বাক্য শেষ হয় এভাবে, ফাইন্নাল্লাহা কানা বিইবাদিহী বাসীরা: আল্লাহ তো তাঁর বান্দাদের সবসময়ই দেখছেন। এ দেখার ভেতরটা তাবারী খুলে দেন। আল্লাহ দেখেন কে শাস্তির যোগ্য আর কে সম্মানের, দুনিয়ায় কে তাঁর আনুগত্য করেছে আর কে তাঁর সঙ্গে শরীক করেছে। তাদের একজনও তাঁর কাছে লুকানো নয়, তাদের কোনো বিষয়ই তাঁর জ্ঞানের বাইরে যায় না। ফলটা টানেন সা'দী: তাদের ভালো-মন্দ যা তিনি জানেন, সে অনুযায়ী তিনি প্রতিদান দেবেন।"
+          },
+          {
+            "en": "Who are His servants here? Al-Baghawi reports from Ibn 'Abbas (RA) that the verse means both the people who obey Him and the people who disobey Him. Al-Qurtubi explains the Seeing as of those among them who deserve punishment, and adds a point of grammar: the word when is not governed by Seeing but by comes. We take from this, as our own remark, that the seeing does not start on that day. It is the term that arrives; the sight was there all along, through every year in which nothing seemed to happen.",
+            "bn": "এখানে 'তাঁর বান্দা' কারা? বাগাভী ইবন আব্বাস (রাঃ)-এর কথা আনেন: যারা তাঁর আনুগত্য করে আর যারা নাফরমানি করে, দুই দলই উদ্দেশ্য। কুরতুবীর ব্যাখ্যায় এ দেখা তাদের মধ্যে যারা শাস্তির যোগ্য, তাদের দেখা। সঙ্গে তিনি ব্যাকরণের একটা কথা যোগ করেন: 'যখন' শব্দটির সম্পর্ক 'দেখছেন'-এর সঙ্গে নয়, 'আসবে'-র সঙ্গে। এ থেকে আমরা যা বুঝি, তা আমাদের নিজেদের কথা: দেখাটা সেদিন শুরু হবে না। সেদিন আসবে মেয়াদ। দেখা চলছিল আগে থেকেই, সেই সব বছর জুড়েও, যখন মনে হতো কিছুই ঘটছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hardship Is Not a Charge Sheet",
+          "bn": "কষ্ট কারও অপরাধের দলিল নয়"
+        },
+        "p": [
+          {
+            "en": "One thing must be said plainly. This verse does not make anyone's hardship a proof of that person's sin. It speaks of a reckoning that has been put off, so an illness, a drought, a flood or a lost child cannot be presented from it as that reckoning arriving. Nor is an easy life a sign of innocence, since the verse says that everyone is living on deferred time. It licenses nothing against any living person or community.",
+            "bn": "একটা কথা স্পষ্ট করে বলা দরকার। কারও কষ্ট তার গুনাহের প্রমাণ, এ আয়াত তা বলে না। আয়াত বলছে এমন এক হিসাবের কথা, যা পিছিয়ে দেওয়া হয়েছে। তাই কারও অসুখ, খরা, বন্যা বা সন্তান হারানোকে এ আয়াত দেখিয়ে বলা যায় না যে সেই হিসাব এসে গেছে। আরামের জীবনও নির্দোষ হওয়ার চিহ্ন নয়, কারণ আয়াতের কথায় সবাই বেঁচে আছে পিছিয়ে দেওয়া সময়ের ভেতরে। কোনো জীবিত মানুষ বা সমাজের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না।"
+          },
+          {
+            "en": "If you are ill or grieving as you read this, nothing in this verse accuses you. In 42:30 affliction is tied to what hands have earned, and even there the reflection on it says that no reader may tell someone who is sick or bereaved that the suffering is a punishment for their sins. The reflection on 29:2 and 29:3 quotes a narration that the prophets are tried most severely.",
+            "bn": "আপনি যদি অসুস্থ অবস্থায় বা শোকের ভেতরে এ লেখা পড়েন, তবে জানবেন, এ আয়াতের কিছুই আপনাকে দোষী করছে না। ৪২:৩০ আয়াতে বিপদকে জুড়ে দেওয়া হয়েছে হাতের কামাইয়ের সঙ্গে। সেখানকার আলোচনাও বলে, অসুস্থ বা স্বজনহারা কাউকে কোনো পাঠক বলতে পারে না যে তার কষ্ট তার গুনাহের শাস্তি। নবীদের পরীক্ষাই সবচেয়ে কঠিন হয়, এ বর্ণনা ২৯:২ ও ২৯:৩ আয়াতের আলোচনায় উদ্ধৃত আছে।"
+          },
+          {
+            "en": "What remains is a use for the time. If I am the one who did wrong, today is part of the deferral, and it can hold a tawba, a returned right, a message I have put off sending. If I am the one who was wronged, the silence does not mean that nobody saw. And if I am only a bystander, the bird in its nest is a reason to speak up kindly and not to say that it is none of my business. The surah leaves each of us under the same sight.",
+            "bn": "বাকি থাকে সময়টা কাজে লাগানো। অন্যায়টা যদি আমার হয়, তবে আজকের দিনটা সেই পিছিয়ে দেওয়া সময়েরই অংশ। এতে তওবার জায়গা আছে, কারও হক ফিরিয়ে দেওয়ার জায়গা আছে, যে বার্তাটা পাঠাব পাঠাব করেও পাঠাইনি তারও জায়গা আছে। অন্যায়টা যদি আমার সঙ্গে হয়ে থাকে, তবে এ নীরবতার মানে এই নয় যে কেউ দেখেনি। আর আমি যদি নিছক পাশে দাঁড়ানো মানুষ হই, বাসায় মরতে বসা পাখিটা আমাকে বলে নরম গলায় মুখ খুলতে, 'আমার কী' বলে সরে না যেতে। সূরা আমাদের প্রত্যেককে রেখে যায় একই দৃষ্টির সামনে।"
+          }
+        ]
+      }
+    ]
   }
 });
