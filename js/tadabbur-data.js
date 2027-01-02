@@ -79939,6 +79939,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The appointment with your Lord is already set, whether or not it is on your mind. Prepare for it today with deeds you would be glad to bring to it.",
     "lessonBn": "আপনার রবের সঙ্গে সাক্ষাতের সময় ঠিক হয়েই আছে, আপনার মনে থাকুক বা না থাকুক। আজই এমন আমল দিয়ে তৈরি হোন, যা নিয়ে সেখানে দাঁড়াতে আপনার ভালো লাগবে।"
+  },
+  "27:51": {
+    "reflectionEn": "Nine men had everything ready: the night, the oath, even the sentence they would say afterwards. What they had not prepared for was the end. The verse does not take us into that night. It asks us to look at how the plan turned out: We destroyed them and their people, all. They had meant to wipe out a prophet and those close to him, and the ruin they arranged for others came to them instead. It is a past event, and nobody living is named in it. But every plan I make also has an end I cannot see from where I stand. Before I ask whether it will work, I can ask where it is going, and whether I would want to be found there.",
+    "reflectionBn": "নয়জন লোকের সবকিছু তৈরি ছিল: রাত, শপথ, এমনকি কাজ শেষে কী বলবে সেই বাক্যটাও। শুধু পরিণতির জন্য কোনো প্রস্তুতি ছিল না। আয়াতটি আমাদের সেই রাতের ভেতরে নিয়ে যায় না। বলে, দেখুন, চক্রান্তটা শেষে কোথায় গিয়ে দাঁড়াল: আমি তাদের আর তাদের সম্প্রদায়কে, সবাইকে ধ্বংস করে দিলাম। তারা মুছে দিতে চেয়েছিল একজন নবীকে আর তাঁর কাছের মানুষদের। অন্যের জন্য সাজানো সেই ধ্বংস এসে পড়ল তাদের নিজেদের উপরেই। ঘটনাটি অতীতের, জীবিত কারও নাম এতে নেই। তবে আমার প্রতিটি পরিকল্পনারও একটা শেষ আছে, যা এখান থেকে আমি দেখতে পাই না। কাজটা সফল হবে কি না, সে প্রশ্নের আগে তাই নিজেকে জিজ্ঞেস করতে পারি: এটা আমাকে কোথায় নিয়ে যাচ্ছে? সেখানে নিজেকে দেখতে কি আমি চাইব?",
+    "pointsEn": [
+      "Which plan of mine have I checked for whether it will work, but never for where it will leave me?",
+      "Is there someone whose loss I have quietly hoped for or helped along, and what would it mean to stop today?",
+      "When I read how a wrongdoer ended, do I look for myself in the story or only for other people?",
+      "What wrong around me do I go along with because others started it, as though my own share did not count?",
+      "If one of my deeds had to stand as the last thing told about me, which would I choose, and which would I want to mend first?"
+    ],
+    "pointsBn": [
+      "আমার কোন পরিকল্পনার বেলায় শুধু ভেবেছি কাজ হবে কি না, অথচ একবারও ভাবিনি শেষে তা আমাকে কোথায় দাঁড় করাবে?",
+      "এমন কেউ কি আছে, যার ক্ষতি আমি মনে মনে চেয়েছি বা ঘটতে সাহায্য করেছি? আজই থেমে গেলে কী বদলাবে?",
+      "কোনো জালিমের পরিণতি পড়ার সময় আমি কি কাহিনিতে নিজেকে খুঁজি, নাকি শুধু অন্যদের?",
+      "অন্যরা শুরু করেছে বলে চারপাশের কোন অন্যায়ে আমিও তাল মেলাচ্ছি, যেন আমার নিজের ভাগটুকুর কোনো হিসাব নেই?",
+      "আমার একটা কাজই যদি আমার সম্পর্কে শেষ কথা হয়ে থাকে, কোনটা বেছে নেব? আর কোনটা আগে শুধরে নিতে চাইব?"
+    ],
+    "lessonEn": "Judge a plan by where it ends, not by how well it is laid. Harm arranged for others does not stay with them; leave it while you can, and mend what you have begun.",
+    "lessonBn": "পরিকল্পনা কত নিখুঁত তা দিয়ে নয়, তার শেষ কোথায় তা দিয়ে বিচার করুন। অন্যের জন্য সাজানো ক্ষতি তার কাছেই থেমে থাকে না। সময় থাকতে সরে আসুন, যা শুরু করেছেন তা শুধরে নিন।"
   }
 };
 

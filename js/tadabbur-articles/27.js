@@ -5679,6 +5679,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:51": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Ending Named After a Deed",
+          "bn": "কাজের নামে এক পরিণতি"
+        },
+        "p": [
+          {
+            "en": "Fa-nzur kayfa kana 'aqibatu makrihim: so look how the end of their plot was. The verse is nine Arabic words, and it closes the account of the nine men who swore in 27:49 to fall on Salih (AS) and his household by night. What their plot was, and what is meant by Allah's planning in reply, is read at 27:50. Here the story has passed the deed and arrived at the result, and the listener is told to look at that.",
+            "bn": "ফানজুর কাইফা কানা আকিবাতু মাকরিহিম: অতএব দেখুন, তাদের চক্রান্তের পরিণতি কেমন হলো। আয়াতটিতে নয়টি আরবি শব্দ। ২৭:৪৯ আয়াতে যে নয়জন শপথ করেছিল রাতে সালিহ (আঃ) ও তাঁর পরিবারের উপর হামলা করবে, তাদের কাহিনি এখানে এসে শেষ হয়। তাদের চক্রান্ত কী ছিল, আর জবাবে আল্লাহর কৌশল বলতে কী বোঝায়, তা আছে ২৭:৫০ আয়াতের আলোচনায়। এখানে কাহিনি কাজটা পেরিয়ে ফলাফলে পৌঁছে গেছে। শ্রোতাকে বলা হচ্ছে সেদিকেই তাকাতে।"
+          },
+          {
+            "en": "The opening is a recurring phrase. Fa-nzur kayfa kana 'aqibatu, addressed to one person, comes in nine verses of the Qur'an, and in eight of them the next word names people: the criminals in 7:84, the corrupters in 7:103 and 27:14, the wrongdoers in 10:39 and 28:40, those who were warned in 10:73 and 37:73, the deniers in 43:25. Only here does the word name something people did. The end in 27:51 belongs to a plot, and the plotters are reached through it.",
+            "bn": "শুরুর কথাটা কুরআনের এক চেনা বাক্য। ফানজুর কাইফা কানা আকিবাতু, একজনকে উদ্দেশ করে বলা, এসেছে নয়টি আয়াতে। তার আটটিতে পরের শব্দটি মানুষের পরিচয় দেয়: ৭:৮৪ আয়াতে অপরাধীরা, ৭:১০৩ ও ২৭:১৪ আয়াতে বিপর্যয় সৃষ্টিকারীরা, ১০:৩৯ ও ২৮:৪০ আয়াতে জালিমরা, ১০:৭৩ ও ৩৭:৭৩ আয়াতে যাদের সতর্ক করা হয়েছিল, ৪৩:২৫ আয়াতে মিথ্যা সাব্যস্তকারীরা। শুধু এখানেই শব্দটি মানুষের নয়, মানুষের করা কাজের নাম। ২৭:৫১ আয়াতে পরিণতিটা এক চক্রান্তের, আর চক্রান্তকারীদের কাছে পৌঁছানো হয় তারই পথ ধরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Did They Get What They Sought?",
+          "bn": "যা চেয়েছিল, তা কি পেল?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes the command as spoken to the Prophet ﷺ: look, O Muhammad, with the eye of your heart, at the end of Thamud's treachery towards their prophet Salih (AS). How was it, and what did their aggression, their tyranny and their denial bring upon them? Al-Muyassar also hears the Messenger ﷺ addressed, and calls the look nazrata i'tibar, a look that takes a lesson. Neither describes a scene for the eye. What is asked for is a judgement about how a thing turned out.",
+            "bn": "তাবারীর মতে কথাটা নবী ﷺ-কে বলা: হে মুহাম্মাদ, আপনি অন্তরের চোখ দিয়ে দেখুন, নিজেদের নবী সালিহ (আঃ)-এর সঙ্গে সামূদের বিশ্বাসঘাতকতার শেষ কী হলো। কেমন ছিল সেই পরিণতি? তাদের সীমালঙ্ঘন, ঔদ্ধত্য আর অস্বীকার তাদের উপর কী ডেকে আনল? মুয়াসসারও পড়েছে রাসূল ﷺ-কে সম্বোধন হিসেবে, আর এই দেখার নাম দিয়েছে নাযরাতা ই'তিবার, শিক্ষা নেওয়ার দৃষ্টি। চোখের সামনে কোনো দৃশ্য তাঁরা কেউ আঁকেন না। চাওয়া হচ্ছে বিচার করে দেখা, ব্যাপারটা শেষ পর্যন্ত কী দাঁড়াল।"
+          },
+          {
+            "en": "As-Sa'di turns the look into a question with two answers. Did what they intended come about, and did they reach by that plot the thing they were after? Or was the whole matter undone against them? That, he says, is why the verse goes on as it does, and he glosses the rest: We destroyed them and pulled them out by the root. His question judges the plot by its own aim. Set that aim beside the result, and the plan had failed even by the measure of the men who made it.",
+            "bn": "সা'দী এই দেখাকে একটা প্রশ্ন বানিয়ে দেন, যার উত্তর হতে পারে দুটি। তাদের উদ্দেশ্য কি পূরণ হলো, ওই চক্রান্ত দিয়ে তারা কি যা চেয়েছিল তা পেল? নাকি পুরো ব্যাপারটাই তাদের বিরুদ্ধে ভেঙে পড়ল? তাঁর কথায়, এ কারণেই আয়াত পরের অংশটুকু বলেছে। তার ব্যাখ্যায় তিনি লেখেন: আমি তাদের ধ্বংস করলাম, সমূলে উপড়ে ফেললাম। প্রশ্নটা চক্রান্তকে মাপে তার নিজের লক্ষ্য দিয়ে। সেই লক্ষ্যের পাশে ফলাফল রাখলে দেখা যায়, যারা পরিকল্পনাটা করেছিল, তাদের নিজেদের মাপেও তা ব্যর্থ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Anna or Inna",
+          "bn": "আন্না, নাকি ইন্না"
+        },
+        "p": [
+          {
+            "en": "The second half of the verse is recited in two ways, and they differ by one vowel. Al-Qurtubi names 'Asim, Hamza and al-Kisa'i among those who read anna dammarnahum, with a fatha on the alif, and Ibn Kathir the reciter, Nafi' and Abu 'Amr as reading inna dammarnahum, with a kasra. At-Tabari describes the same division by region: most reciters of Kufa on one side, most of the Hijaz and Basra on the other. Al-Baghawi likewise sets the people of Kufa against the rest.",
+            "bn": "আয়াতের দ্বিতীয় অংশ দুইভাবে পড়া হয়, আর তফাত মাত্র একটি হরকতে। কুরতুবী জানান, আলিফে যবর দিয়ে আন্না দাম্মারনাহুম যাঁরা পড়েছেন, তাঁদের মধ্যে আছেন আসিম, হামযা ও কিসাঈ। আর যের দিয়ে ইন্না দাম্মারনাহুম পড়েছেন কারী ইবন কাসীর, নাফি' ও আবু আমর। একই ভাগটা তাবারী দেখান অঞ্চল ধরে: এক দিকে কুফার অধিকাংশ কারী, অন্য দিকে হিজায ও বসরার অধিকাংশ। বাগাভীও কুফাবাসীদের এক পাশে রেখে বাকিদের রাখেন অন্য পাশে।"
+          },
+          {
+            "en": "With the kasra, all three commentators say, a new sentence begins: look how the end of their plot was. We destroyed them. The question is left open for a moment, and the answer then comes as a statement of its own. With the fatha the clause is tied to what stands before it. Al-Baghawi gives the sense: the end was that We destroyed them. At-Tabari sets out two ways of parsing that link, one through the word 'aqiba and one through kayfa, and al-Qurtubi collects several more from the grammarians.",
+            "bn": "যের দিয়ে পড়লে, তিনজন তাফসীরকারই বলেন, এখান থেকে নতুন বাক্য শুরু হয়: দেখুন, তাদের চক্রান্তের পরিণতি কেমন হলো। আমি তাদের ধ্বংস করে দিয়েছি। প্রশ্নটা এক মুহূর্ত খোলা থাকে, তারপর উত্তর আসে আলাদা এক ঘোষণা হয়ে। যবর দিয়ে পড়লে অংশটি আগের কথার সঙ্গে বাঁধা থাকে। বাগাভী অর্থটা বলেন এভাবে: পরিণতি হলো এই যে, আমি তাদের ধ্বংস করেছি। এই বাঁধন ব্যাকরণে কীভাবে বোঝা যায়, তাবারী তার দুটি পথ দেখান, একটি আকিবাহ শব্দ ধরে, অন্যটি কাইফা ধরে। কুরতুবী ব্যাকরণবিদদের কাছ থেকে আরও কয়েকটি জড়ো করেন।"
+          },
+          {
+            "en": "The vowel also decides where a reciter may stop. Al-Qurtubi quotes Ibn al-Anbari: on the reading with fatha it is not good to pause at makrihim, their plot, because what follows completes the sentence. On the reading with kasra, al-Qurtubi says, the pause there is good. At-Tabari gives no preference. Both, he writes, are well-known readings among the reciters of the great cities, close to each other in meaning, and whichever of the two a reciter uses, he is right.",
+            "bn": "কারী কোথায় থামতে পারবেন, সেটাও ঠিক হয় এই হরকতে। কুরতুবী ইবনুল আম্বারীর কথা আনেন: যবরের পাঠে মাকরিহিম, তাদের চক্রান্ত, শব্দে থামা ভালো নয়, কারণ পরের অংশ দিয়েই বাক্যটা পূর্ণ হয়। আর যেরের পাঠে, কুরতুবী বলেন, সেখানে থামা ভালো। তাবারী কোনোটিকে এগিয়ে রাখেন না। তিনি লেখেন, বড় শহরগুলোর কারীদের মধ্যে দুটিই সুপরিচিত পাঠ, অর্থেও কাছাকাছি। যে পাঠেই পড়া হোক, কারী সঠিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Pairs, One Reversal",
+          "bn": "দুই জোড়া, এক উল্টো ফল"
+        },
+        "p": [
+          {
+            "en": "Dammarnahum wa-qawmahum ajma'in: We destroyed them and their people, all. Who are they? Al-Baghawi answers in a word, the nine. At-Tabari spells it out: We destroyed the nine men who spread corruption in the land, from the people of Salih (AS), and their own people of Thamud, all together, and We left not one of them. Al-Muyassar also begins with the band and then adds their people. The verb, which speaks of utter ruin, is looked at more closely at 26:172 and 37:136.",
+            "bn": "দাম্মারনাহুম ওয়া কাওমাহুম আজমাঈন: আমি তাদের আর তাদের সম্প্রদায়কে, সবাইকে ধ্বংস করেছি। এই 'তাদের' কারা? বাগাভী এক কথায় বলেন, সেই নয়জন। তাবারী খুলে বলেন: সালিহ (আঃ)-এর জাতির যে নয়জন দেশে ফাসাদ ছড়াত তাদের, আর সামূদের মধ্যে তাদের নিজেদের লোকদের, সবাইকে ধ্বংস করেছি, একজনকেও বাকি রাখিনি। মুয়াসসারও আগে সেই দলটির কথা বলে, তারপর যোগ করে তাদের সম্প্রদায়। ক্রিয়াটি পুরোপুরি ধ্বংসের কথা বলে; এর আরও আলোচনা আছে ২৬:১৭২ ও ৩৭:১৩৬ আয়াতে।"
+          },
+          {
+            "en": "Set this beside the oath. In 27:49 the nine named two targets, him and his ahl, his household, and al-Baghawi explains ahl there as his people who had accepted Islam with him. In 27:51 two are named again, them and their qawm. They had planned to end a prophet and those who belonged with him; the verse reports the end of the plotters and those who belonged with them. They had even prepared a sentence about the destruction of his family. The pairing is our observation, not a commentator's.",
+            "bn": "এবার শপথটা পাশে রাখুন। ২৭:৪৯ আয়াতে নয়জন দুটি লক্ষ্যের কথা বলেছিল: সালিহ (আঃ) আর তাঁর আহল, তাঁর পরিবার। বাগাভী সেখানে আহল বলতে বোঝেন তাঁর জাতির সেই মানুষদের, যারা তাঁর সঙ্গে ইসলাম গ্রহণ করেছিল। ২৭:৫১ আয়াতে আবারও দুই পক্ষের কথা: তারা আর তাদের কাওম। তারা শেষ করতে চেয়েছিল এক নবী আর তাঁর আপনজনদের। আয়াত জানায় চক্রান্তকারী আর তাদের আপনজনদের শেষ হওয়ার খবর। সালিহের পরিবারের ধ্বংস নিয়ে কী বলবে, সেই বাক্যও তারা তৈরি করে রেখেছিল। জোড়া দুটি মিলিয়ে দেখা আমাদের, কোনো তাফসীরকারের কথা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Did All Fall Together?",
+          "bn": "সবাই কি একসঙ্গে শেষ হলো?"
+        },
+        "p": [
+          {
+            "en": "The verse joins the nine and their people under one verb, and the commentators ask whether one blow is meant. Al-Qurtubi sets out both answers. It has been said, he writes, that the destruction of all of them was by the cry of Jibril (AS). But what seems more apparent to him is that the nine perished by a separate punishment, and that the rest perished afterwards by the cry and by the crushing, damdama, a word that echoes the verb used of Thamud's end in 91:14.",
+            "bn": "আয়াত নয়জন আর তাদের সম্প্রদায়কে এক ক্রিয়ায় জুড়ে দিয়েছে। তাফসীরকারেরা তাই জানতে চান, আঘাতও কি একটাই ছিল? কুরতুবী দুটি উত্তরই সামনে রাখেন। তিনি লেখেন, বলা হয়েছে, সবার ধ্বংস হয়েছিল জিবরীল (আঃ)-এর এক বিকট আওয়াজে। তবে তাঁর কাছে বেশি স্পষ্ট মনে হয় অন্যটি: নয়জন শেষ হয়েছিল আলাদা এক শাস্তিতে, তারপর বাকিরা সেই আওয়াজে আর দামদামায়, অর্থাৎ পিষে ফেলা আযাবে। শব্দটি মনে করিয়ে দেয় ৯১:১৪ আয়াতের ক্রিয়াটিকে, যা সামূদের শেষ নিয়েই বলা।"
+          },
+          {
+            "en": "Al-Baghawi divides them in the same way. On them, the nine, he notes that people differed over how they died, and he names two accounts, one from Ibn 'Abbas (RA) and one from Muqatil, which do not match. On their people he is brief: Allah destroyed them with the cry. Ibn Zayd, whom at-Tabari quotes on 27:50, also has two places: Allah punished these here and those there, and saved Salih (AS) and those with him.",
+            "bn": "বাগাভীও একইভাবে ভাগ করেন। 'তাদের', অর্থাৎ নয়জনের বেলায় তিনি জানান, কীভাবে তারা মরেছিল তা নিয়ে মতভেদ আছে। দুটি বর্ণনার কথা বলেন, একটি ইবন আব্বাস (রাঃ) থেকে, অন্যটি মুকাতিল থেকে, আর দুটি মেলে না। 'তাদের সম্প্রদায়' নিয়ে তাঁর কথা ছোট: আল্লাহ তাদের ধ্বংস করেছেন সেই বিকট আওয়াজে। ২৭:৫০ আয়াতে তাবারী যাঁর কথা আনেন, সেই ইবন যায়দও দুই জায়গার কথা বলেন: আল্লাহ এদের শাস্তি দিলেন এখানে, ওদের ওখানে, আর রক্ষা করলেন সালিহ (আঃ) ও তাঁর সঙ্গীদের।"
+          },
+          {
+            "en": "As-Sa'di draws no such line. A cry of punishment came to them, he says, and they were destroyed to the last of them. At-Tabari, on this verse, does not say by what means any of them died. So the disagreement stands, and so do the differing reports on the nine, which are set side by side at 27:50; none of them is a saying of the Prophet ﷺ. How the cry and the quake are spoken of in other surahs is read at 7:78 and 11:67.",
+            "bn": "সা'দী এমন কোনো ভাগ করেন না। তাঁর কথায়, আযাবের এক বিকট আওয়াজ তাদের কাছে এল, আর তারা শেষ মানুষটি পর্যন্ত ধ্বংস হলো। তাবারী এ আয়াতে বলেনই না, কে কীসের আঘাতে মরেছিল। মতভেদটা তাই থেকে যায়। নয়জনকে নিয়ে ভিন্ন ভিন্ন বর্ণনাগুলোও তেমনই আছে; ২৭:৫০ আয়াতের আলোচনায় সেগুলো পাশাপাশি রাখা হয়েছে। এর কোনোটিই নবী ﷺ-এর কথা নয়। অন্য সূরায় এই আওয়াজ আর ভূমিকম্পের কথা কীভাবে এসেছে, তা আছে ৭:৭৮ ও ১১:৬৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Town Answered For",
+          "bn": "শহরবাসীর নিজেদের দায়"
+        },
+        "p": [
+          {
+            "en": "A fair reader will stop at wa-qawmahum, and their people. Nine men swore the oath; why does the end reach a whole people? As-Sa'di sharpens the question on 27:50, where he says the nine kept the scheme hidden even from their own people. Yet at-Tabari's wording here already points to an answer. The treachery he speaks of is Thamud's, and what brought the end on them was aggression, tyranny and denial, which he ascribes to Thamud and not to the nine alone. As-Sa'di likewise calls them, on 27:50, his people who denied him.",
+            "bn": "মনোযোগী পাঠক ওয়া কাওমাহুম, 'আর তাদের সম্প্রদায়কে', এখানে এসে থামবেন। শপথ করেছিল নয়জন, তাহলে শেষটা গোটা সম্প্রদায় পর্যন্ত পৌঁছাল কেন? ২৭:৫০ আয়াতে সা'দীর কথায় প্রশ্নটা আরও ধারালো হয়: নয়জন তাদের ফন্দি নিজেদের লোকদের কাছ থেকেও লুকিয়ে রেখেছিল। তবে তাবারীর ভাষাতেই উত্তরের ইশারা আছে। তিনি যে বিশ্বাসঘাতকতার কথা বলেন তা সামূদের। যা তাদের এই পরিণতি ডেকে এনেছিল তা সীমালঙ্ঘন, ঔদ্ধত্য আর অস্বীকার, আর এগুলো তিনি বলেন সামূদের কথা হিসেবে, শুধু নয়জনের নয়। সা'দীও ২৭:৫০ আয়াতে তাদের বলেন সালিহ (আঃ)-এর সেই জাতি, যারা তাঁকে মিথ্যা বলেছিল।"
+          },
+          {
+            "en": "The Qur'an's own account says the same. In 54:29 they called their companion, and he hamstrung the she-camel; at-Tabari explains that Thamud called him to urge him on to it. The next verse, 27:52, gives the cause of the empty houses as the wrong they did. So nothing here shows the people paying for an oath that, as as-Sa'di has it, was kept from them. They had their own denial and their own part. The Qur'an says this of Thamud, and it makes no people today guilty for what a few did: 6:164 keeps the rule that no soul carries another's burden. Joining these verses is our reading.",
+            "bn": "কুরআনের নিজের বর্ণনাও একই কথা বলে। ৫৪:২৯ আয়াতে তারা তাদের সঙ্গীকে ডাকল, আর সে উটনীর পা কেটে দিল। তাবারী বুঝিয়ে দেন, সামূদ তাকে ডেকেছিল এ কাজে উসকে দিতে। পরের আয়াত, ২৭:৫২, জানায় ঘরগুলো শূন্য হওয়ার কারণ তাদেরই জুলুম। তাই সা'দীর কথামতো যে শপথ তাদের কাছে লুকানো ছিল, তার দাম তারা দিচ্ছে, এখানে এমন কিছু দেখানো হয়নি। তাদের নিজেদের অস্বীকার ছিল, নিজেদের ভাগও ছিল। কুরআন এ কথা বলেছে সামূদ সম্পর্কে। কয়েকজনের কাজের জন্য আজকের কোনো জাতি এতে দোষী হয়ে যায় না। ৬:১৬৪ আয়াতের নিয়ম অটুট থাকে: কেউ অন্যের বোঝা বইবে না। আয়াতগুলো এভাবে মিলিয়ে পড়া আমাদের।"
+          },
+          {
+            "en": "Nor does all, ajma'in, swallow those who believed. Two verses on, 27:53 says: and We saved those who believed and were mindful of Allah. At-Tabari explains there that Salih (AS) and the believers with him were saved from the punishment that was brought down on Thamud. And the door had stood open to the rest. In 27:46 Salih (AS) was still asking them why they would not seek Allah's forgiveness, so that they might be shown mercy.",
+            "bn": "'সবাইকে', আজমাঈন, শব্দটি ঈমানদারদেরও গিলে ফেলে না। দুই আয়াত পরে ২৭:৫৩ বলে: আর যারা ঈমান এনেছিল ও তাকওয়া অবলম্বন করত, তাদের আমি রক্ষা করেছি। সেখানে তাবারী বলেন, সামূদের উপর যে আযাব নামানো হয়েছিল, তা থেকে সালিহ (আঃ) ও তাঁর সঙ্গের মুমিনদের বাঁচানো হয়েছিল। বাকিদের জন্যও দরজা খোলা ছিল। ২৭:৪৬ আয়াতে সালিহ (আঃ) তখনো তাদের জিজ্ঞেস করছেন, কেন তারা আল্লাহর কাছে ক্ষমা চায় না, যাতে তাদের উপর রহম করা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "So Warn Your People",
+          "bn": "তাই আপনার কওমকে সতর্ক করুন"
+        },
+        "p": [
+          {
+            "en": "Why should the Prophet ﷺ be told to look at Thamud? At-Tabari says the end they met is Our sunna, Our settled way, with those who deny Our messengers and rebel against Us. Then he gives the look its purpose: so warn your people of Quraysh, lest by denying you they meet what Thamud met by denying Salih (AS). The news of an ending is handed over as a warning, and a warning is meant for people who can still turn back.",
+            "bn": "নবী ﷺ-কে সামূদের দিকে তাকাতে বলা হলো কেন? তাবারী বলেন, যারা আমার রাসূলদের মিথ্যা বলে আর আমার সঙ্গে ঔদ্ধত্য করে, তাদের বেলায় এটাই আমার সুন্নাহ, আমার স্থির রীতি। এরপর তিনি দেখার উদ্দেশ্যটা বলে দেন: তাই আপনার কওম কুরাইশকে সতর্ক করুন, সালিহ (আঃ)-কে মিথ্যা বলে সামূদ যা পেয়েছিল, আপনাকে মিথ্যা বলে তারাও যেন তা না পায়। এক পরিণতির খবর এখানে তুলে দেওয়া হচ্ছে সতর্কবার্তা হিসেবে। আর সতর্ক তাকেই করা হয়, যার ফেরার সময় এখনো আছে।"
+          },
+          {
+            "en": "There was comfort in it too. On 27:53 at-Tabari has Allah say that He will save Muhammad ﷺ and his followers in the same way, when His punishment comes down on the idolaters of his people. Later in this surah the same root returns, when the Prophet ﷺ is told not to grieve over his deniers, nor to be distressed by what they plot, mimma yamkurun (27:70). And 8:30 recalls a plot by his opponents to confine him, kill him or drive him out. He knew what it was to have men plan in secret against him. The connection between these verses is ours.",
+            "bn": "এতে সান্ত্বনাও ছিল। ২৭:৫৩ আয়াতে তাবারীর ব্যাখ্যা হলো, আল্লাহ মুহাম্মাদ ﷺ ও তাঁর অনুসারীদেরও এভাবেই রক্ষা করবেন, যখন তাঁর কওমের মুশরিকদের উপর শাস্তি নামবে। এই সূরাতেই পরে একই ধাতু ফিরে আসে। নবী ﷺ-কে বলা হয়, অস্বীকারকারীদের জন্য আপনি দুঃখ করবেন না, আর তারা যে চক্রান্ত করে, মিম্মা ইয়ামকুরূন, তাতে মন ছোট করবেন না (২৭:৭০)। ৮:৩০ আয়াত মনে করায়, বিরোধীরা তাঁকে বন্দি করার, হত্যা করার বা বের করে দেওয়ার চক্রান্ত করেছিল। আড়ালে বসে কেউ তাঁর বিরুদ্ধে ফন্দি আঁটলে কেমন লাগে, তা তিনি জানতেন। আয়াতগুলোর এই যোগসূত্র আমাদের টানা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before My Own Plan Ends",
+          "bn": "আমার পরিকল্পনা শেষ হওয়ার আগে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. A general narration on harming others, not tied to it, comes from Abu Sirmah (RA). Abu Dawud (3635) and Ibn Majah (2342) record it and give no grading, while at-Tirmidhi (1940) grades it hasan gharib. Since the collector who grades it calls it gharib, it is only mentioned here and nothing is built on it. The Qur'an has its own words on the matter: the evil plot closes in on none but its own people. That clause is read closely in the reflection on 35:43.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। অন্যের ক্ষতি করা নিয়ে সাধারণ একটি বর্ণনা আছে আবু সিরমা (রাঃ) থেকে, যা এ আয়াতের সঙ্গে বাঁধা নয়। আবু দাউদ (৩৬৩৫) ও ইবন মাজাহ (২৩৪২) তা এনেছেন, কোনো মান উল্লেখ করেননি। তিরমিযী (১৯৪০) একে বলেছেন হাসান গরীব। যিনি মান দিয়েছেন তিনিই গরীব বলেছেন, তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হয়নি। এ বিষয়ে কুরআনের নিজের কথাই আছে: মন্দ চক্রান্ত কেবল চক্রান্তকারীদেরই ঘিরে ধরে। এই বাক্যের বিস্তারিত আলোচনা আছে ৩৫:৪৩ আয়াতে।"
+          },
+          {
+            "en": "One thing must be said plainly. The verse describes the end of Thamud, a people of the past who denied their prophet, and it licenses nothing against any living person or community. The destroying is Allah's act, We destroyed, and no one is given a share in it. No one alive is meant by them or by their people, and no earthquake, storm or collapse in our time shows that those it struck were guilty. Nor may anyone punish a family or a town for what a few of its members did.",
+            "bn": "একটা কথা পরিষ্কার করে বলা দরকার। আয়াতটি সামূদের পরিণতির বর্ণনা দেয়, অতীতের এক জাতি, যারা নিজেদের নবীকে মিথ্যা বলেছিল। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। ধ্বংস করা আল্লাহর কাজ, 'আমি ধ্বংস করেছি', এতে কাউকে ভাগ দেওয়া হয়নি। 'তাদের' বা 'তাদের সম্প্রদায়' বলতে আজকের কাউকে বোঝানো হয়নি। আমাদের সময়ের কোনো ভূমিকম্প, ঝড় বা ধস প্রমাণ করে না যে যাদের উপর তা এসেছে তারা দোষী ছিল। কয়েকজনের কাজের জন্য তাদের পরিবার বা শহরকে শাস্তি দেওয়ার অধিকারও কারও নেই।"
+          },
+          {
+            "en": "What is left for the reader is the word 'aqiba, the end. The nine had thought about the night, the blow and what to say the morning after, and never about where the whole thing was going. I can ask that of my own plans while they are still plans. If this succeeds exactly as I want, whom will it have harmed, and what will I have become? An end that has not yet arrived can still be changed, by dropping the plan, putting right what it has already damaged, and turning back to Allah.",
+            "bn": "পাঠকের জন্য রয়ে যায় একটি শব্দ, আকিবাহ, পরিণতি। নয়জন ভেবেছিল রাতের কথা, আঘাতের কথা, পরদিন কী বলবে তার কথা। পুরো ব্যাপারটা কোথায় যাচ্ছে, তা ভাবেনি। আমার পরিকল্পনাগুলো যতক্ষণ শুধু পরিকল্পনা, ততক্ষণ এই প্রশ্ন আমি করতে পারি। সব যদি ঠিক আমার ইচ্ছেমতো হয়, তাতে কার ক্ষতি হবে? আর আমি নিজে কেমন মানুষ হয়ে যাব? যে পরিণতি এখনো আসেনি, তা বদলানো যায়: পরিকল্পনাটা ছেড়ে দিয়ে, যা নষ্ট হয়েছে তা শুধরে, আর আল্লাহর দিকে ফিরে এসে।"
+          }
+        ]
+      }
+    ]
+  },
   "27:52": {
     "sections": [
       {
