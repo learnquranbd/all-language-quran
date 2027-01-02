@@ -83615,6 +83615,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The truth of the Qur'an will be known to everyone in its time. Take its word now, while knowing it can still change how you live.",
     "lessonBn": "কুরআনের সত্যতা সময় হলে সবাই জানবে। তাই তার কথা এখনই মেনে নিন, যখন সেই জানা আপনার জীবনকে বদলাতে পারে।"
+  },
+  "6:149": {
+    "reflectionEn": "The idolaters said that if Allah had willed, they would never have worshipped others. The answer is short: the argument that truly arrives belongs to Allah. His messengers came, His words were recited, and a mind was given to weigh them. Then comes a sentence that sounds like theirs and does the opposite work: had He willed, He would have guided you all. In their mouths His will was a reason to stay as they were. Here it is a reminder of whose gift guidance is. I notice how rarely I accept 'it was meant to be' from someone who has hurt me, and how easily I offer it for myself. What I cannot excuse in others I can stop excusing in me, then ask Him to guide me.",
+    "reflectionBn": "মুশরিকরা বলেছিল, আল্লাহ চাইলে তারা কখনো শিরক করত না। জবাবটা ছোট: যে যুক্তি সত্যিই গন্তব্যে পৌঁছায়, তা আল্লাহর। তাঁর রাসূলগণ এসেছেন, তাঁর বাণী পড়ে শোনানো হয়েছে, আর তা বিচার করার মতো বুদ্ধিও দেওয়া হয়েছে। এরপর আসে এমন এক বাক্য, শুনতে তাদের কথার মতোই, অথচ কাজ করে উল্টো: তিনি চাইলে তোমাদের সবাইকে হিদায়াত দিতেন। তাদের মুখে আল্লাহর ইচ্ছা ছিল যেমন আছি তেমন থাকার অজুহাত। এখানে তা মনে করিয়ে দেয়, হিদায়াত কার দান। খেয়াল করি, কেউ আমাকে কষ্ট দিয়ে 'কপালে ছিল' বললে আমি প্রায় কখনোই মানি না, অথচ নিজের বেলায় কথাটা কত সহজে বলি। অন্যের যে অজুহাত মানতে পারি না, নিজের বেলাতেও তা ছাড়তে পারি। তারপর তাঁর কাছেই পথ চাইতে পারি।",
+    "pointsEn": [
+      "What has already reached me clearly, so that I can no longer say I did not know?",
+      "Would I accept the excuse I give for my own fault if someone who had wronged me gave it to my face?",
+      "Which thing do I call impossible to leave, when the truth is that I have not yet wanted to leave it?",
+      "When did I last ask Allah for guidance as something I need, and not as words I am used to saying?",
+      "Have I ever told a person who was hurt that it was written, when what they needed was fairness?"
+    ],
+    "pointsBn": [
+      "কোন কথাটা আমার কাছে এত পরিষ্কারভাবে পৌঁছে গেছে যে 'জানতাম না' বলার আর সুযোগ নেই?",
+      "নিজের দোষের জন্য যে অজুহাত দিই, আমার উপর অন্যায় করে কেউ মুখের উপর সেটাই বললে আমি কি মেনে নিতাম?",
+      "কোন জিনিসটা ছাড়া অসম্ভব বলে চালাচ্ছি, অথচ সত্যি কথা হলো, ছাড়তে এখনো চাইনি?",
+      "শেষ কবে আল্লাহর কাছে হিদায়াত চেয়েছি দরকারি জিনিস হিসেবে, শুধু মুখস্থ কথা হিসেবে নয়?",
+      "কষ্ট পাওয়া কাউকে কি কখনো বলেছি 'কপালে লেখা ছিল', অথচ তার দরকার ছিল ইনসাফ?"
+    ],
+    "lessonEn": "Do not plead for yourself an excuse you would refuse from someone who wronged you; own what you chose, and ask Allah, who guides, to guide you.",
+    "lessonBn": "আপনার উপর অন্যায় করা মানুষের যে অজুহাত আপনি মানতেন না, নিজের জন্য তা পেশ করবেন না। যা নিজে বেছে নিয়েছেন তার দায় নিন, আর হিদায়াতের মালিক আল্লাহর কাছে হিদায়াত চান।"
   }
 };
 

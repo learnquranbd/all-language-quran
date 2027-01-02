@@ -18171,6 +18171,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:149": {
+    "sections": [
+      {
+        "h": {
+          "en": "When No Knowledge Was Produced",
+          "bn": "জ্ঞান যখন বের হলো না"
+        },
+        "p": [
+          {
+            "en": "The verse before this one left a question standing: do you have any knowledge that you can bring out for us (6:148)? Now the Prophet ﷺ is told to speak again: qul fa-lillahi al-hujjatu al-balighah, say, then to Allah belongs the argument that reaches its mark. At-Tabari ties it to that question. Say this to them, he explains, if they fail to establish an argument when you ask for their knowledge; and fail they would, he adds, because what they claimed was false and had no reality. The reflection on 6:148 weighs the plea itself; this one stays with the answer.",
+            "bn": "আগের আয়াতে একটা প্রশ্ন রেখে দেওয়া হয়েছিল: তোমাদের কাছে কি কোনো জ্ঞান আছে, যা আমাদের সামনে বের করতে পারো (৬:১৪৮)? এবার নবী ﷺ-কে আবার বলতে বলা হচ্ছে: কুল ফালিল্লাহিল হুজ্জাতুল বালিগাহ, বলুন, তাহলে যে যুক্তি লক্ষ্যে পৌঁছায় তা আল্লাহরই। তাবারী একে সেই প্রশ্নের সঙ্গে জুড়ে দেন। তাঁর ব্যাখ্যায়, আপনি তাদের জ্ঞান চাওয়ার পর তারা যদি কোনো যুক্তি দাঁড় করাতে না পারে, তখন এ কথা বলুন। আর পারবে না যে তা নিশ্চিত, কারণ তাদের দাবি ছিল মিথ্যা, তার কোনো বাস্তবতা নেই। অজুহাতটির বিচার আছে ৬:১৪৮ আয়াতের আলোচনায়। এ লেখা থাকছে জবাবটুকু নিয়ে।"
+          },
+          {
+            "en": "At-Tabari names the people being answered: those who set up idols as equals to their Lord and spoke falsely about Him when they forbade crops and cattle. The verse describes what it describes and licenses nothing against any living person or community. This article adds only that it is no line for winning a quarrel today, and no ground for telling anyone that guidance is closed to him.",
+            "bn": "জবাবটা কাদের, তাবারী তা বলে দেন: যারা মূর্তিকে রবের সমকক্ষ বানিয়েছিল, আর ফসল ও গবাদিপশু হারাম করতে গিয়ে তাঁর নামে মিথ্যা বলেছিল। আয়াতটি যা বর্ণনা করে তা-ই বর্ণনা করে, জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুর অনুমতি দেয় না। এ লেখা শুধু এটুকু যোগ করে: আজকের কোনো তর্কে কাউকে হারানোর জন্য এ আয়াত নয়। কারও জন্য হিদায়াতের দরজা বন্ধ, এমন কথা বলার ভিত্তিও এটি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Allah's, and Not Yours",
+          "bn": "আল্লাহর, তোমাদের নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Ashur looks at the order of the words. Lillah, to Allah, stands ahead of al-hujjah, the argument, and he says that this order restricts it: to Allah, not to you. Al-Biqa'i hears the same restriction and writes that the clear argument belongs to Him alone. The idolaters had been speaking as people with a case to bring. One phrase later, the case is on the other side. That picture is this article's own; the restriction is theirs.",
+            "bn": "ইবন আশূর তাকান শব্দের ক্রমের দিকে। লিল্লাহ, অর্থাৎ 'আল্লাহর', এসেছে হুজ্জাহ বা যুক্তির আগে। তাঁর মতে এ ক্রম কথাটাকে সীমাবদ্ধ করে দেয়: আল্লাহর, তোমাদের নয়। বিকাঈও একই সীমারেখা শোনেন, লেখেন যে স্পষ্ট যুক্তি একমাত্র তাঁরই। মুশরিকরা এতক্ষণ কথা বলছিল এমনভাবে, যেন মামলাটা তাদেরই। একটা বাক্যাংশ পরেই মামলা চলে গেল অন্য পক্ষে। এই ছবিটা এ লেখার নিজের, সীমারেখার কথাটা তাঁদের।"
+          },
+          {
+            "en": "And what is a hujjah? The reflection on 4:165 traces the word through ar-Raghib, whom Tantawi quotes here too: an indication that makes the straight aim plain. Abu as-Su'ud says it is as though the argument aims at establishing a ruling and seeks it out. Ibn 'Ashur defines it by what it does: it shows that someone is truthful in his claim, and that the one who reasons has met the truth.",
+            "bn": "হুজ্জাহ তাহলে কী? ৪:১৬৫ আয়াতের আলোচনায় শব্দটির খোঁজ আছে রাগিবের কথায়। তানতাবী এখানেও তাঁকে উদ্ধৃত করেন: এমন নির্দেশনা, যা সোজা গন্তব্যকে স্পষ্ট করে দেয়। আবুস সুঊদ বলেন, যুক্তি যেন একটা হুকুম প্রতিষ্ঠার দিকে লক্ষ্য রাখে আর তা খুঁজে ফেরে। ইবন আশূর সংজ্ঞা দেন কাজ দিয়ে: যা দেখিয়ে দেয় যে দাবিদার তার দাবিতে সত্যবাদী, আর যে দলিল দিচ্ছে সে সত্যের নাগাল পেয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "It Gets Where It Aims",
+          "bn": "যে যুক্তি গিয়ে পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "Al-balighah carries the idea of arriving. At-Tabari explains that this argument reaches what Allah intends by it: it stands firm against whoever of His creation it is brought against, and it cuts off his excuse once it has come to him. For Ibn 'Ashur it arrives at the purpose it was made for, which is to overcome the opponent and undo his argument, and he compares hikmatun balighah, wisdom that reaches, in 54:5. Abu as-Su'ud allows two senses: clear evidence that has reached the utmost in strength and firmness, or evidence by which its holder reaches the truth of his claim.",
+            "bn": "বালিগাহ শব্দে আছে পৌঁছে যাওয়ার ভাব। তাবারী বোঝান, এ যুক্তি দিয়ে আল্লাহ যা চান, তা সেখানে পৌঁছায়। সৃষ্টির যার বিরুদ্ধেই তা আনা হোক, তা অটল থাকে। আর তার কাছে পৌঁছে গেলে তার ওজর কেটে দেয়। ইবন আশূরের মতে, যে উদ্দেশ্যে এ যুক্তি, তা সেখানে গিয়ে পৌঁছায়: প্রতিপক্ষকে হারানো আর তার যুক্তি বাতিল করা। তিনি তুলনা করেন ৫৪:৫ আয়াতের হিকমাতুন বালিগাহ, পৌঁছে যাওয়া প্রজ্ঞার সঙ্গে। আবুস সুঊদ দুটি অর্থের জায়গা রাখেন: এমন স্পষ্ট প্রমাণ যা শক্তি ও দৃঢ়তার চূড়ায় পৌঁছেছে, অথবা এমন প্রমাণ যা দিয়ে তার অধিকারী নিজের দাবির সত্যতায় পৌঁছান।"
+          },
+          {
+            "en": "Al-Qurtubi's gloss does two things: it is the argument that cuts off the excuse of the person argued against, and that removes doubt from whoever looks into it. The second part deserves a pause, and what follows is this article's own reflection. An argument can be built only to defeat someone. In his words, this argument also serves the person willing to look, because it takes his doubt away. So whoever comes to it with an honest question is not being shouted down. He is being offered what he came for.",
+            "bn": "কুরতুবীর ব্যাখ্যায় এর কাজ দুটি: যার বিরুদ্ধে যুক্তি দেওয়া হচ্ছে তার ওজর কেটে দেয়, আর যে এটি নিয়ে ভেবে দেখে তার সন্দেহ দূর করে। দ্বিতীয় কথাটায় একটু থামা দরকার, আর এরপরের ভাবনাটুকু এ লেখার নিজের। শুধু কাউকে হারানোর জন্যও যুক্তি বানানো যায়। কিন্তু কুরতুবীর কথায়, যে তাকাতে রাজি, এ যুক্তি তারও কাজে আসে, কারণ তার সন্দেহ সরিয়ে দেয়। তাই খাঁটি প্রশ্ন নিয়ে যে আসে, তাকে ধমকে থামানো হচ্ছে না। সে যা খুঁজতে এসেছে, তা-ই তার সামনে ধরা হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Argument Consists Of",
+          "bn": "সে যুক্তিতে কী কী আছে"
+        },
+        "p": [
+          {
+            "en": "The verse does not list what the argument contains, so the commentators do. For al-Baghawi it is complete over Allah's creation through the Book, the Messenger and the explanation, and Abu as-Su'ud names the same three. Al-Qurtubi says it is the showing of His oneness, and the sending of messengers and prophets: He made that oneness plain to those who look at created things, and He supported the messengers with miracles.",
+            "bn": "যুক্তিটির ভেতরে কী আছে, আয়াত তার তালিকা দেয় না, দেন মুফাসসিরগণ। বাগাভীর মতে কিতাব, রাসূল ও স্পষ্ট বর্ণনার মাধ্যমে সৃষ্টির উপর তা পূর্ণ হয়েছে। আবুস সুঊদও এ তিনটিরই নাম নেন। কুরতুবী বলেন, এ হলো আল্লাহ যে এক তা স্পষ্ট করে দেওয়া, আর রাসূল ও নবীগণকে পাঠানো। সৃষ্টির দিকে তাকিয়ে দেখার মধ্য দিয়ে তিনি তাওহীদ স্পষ্ট করেছেন, আর রাসূলগণকে মুজিযা দিয়ে শক্তি জুগিয়েছেন।"
+          },
+          {
+            "en": "Others add what the listener already carries. Abu Hayyan says Allah created minds to think with, hearing to hear with and sight to see with, and that all of these are ways to grasp His oneness and to follow what the messengers brought from Him. As-Sa'di gathers a wide company of witnesses: the prophets and messengers agreed on this argument, and so did the divine books, the prophetic reports, sound minds, upright natures and right character. Whatever opposes such decisive proofs, he concludes, is false.",
+            "bn": "অন্যরা যোগ করেন শ্রোতা নিজে যা বয়ে বেড়ায়, তা। আবু হাইয়ান বলেন, আল্লাহ বুদ্ধি সৃষ্টি করেছেন যা দিয়ে ভাবা যায়, শ্রবণশক্তি যা দিয়ে শোনা যায়, দৃষ্টি যা দিয়ে দেখা যায়। তাওহীদ বোঝা আর রাসূলগণ আল্লাহর কাছ থেকে যা এনেছেন তা মেনে চলার পথ এগুলোই। সা'দী জড়ো করেন সাক্ষীদের বড় এক দল: এ যুক্তিতে একমত হয়েছেন নবী ও রাসূলগণ, একমত আসমানী কিতাব, নববী বর্ণনা, সুস্থ বুদ্ধি, সরল স্বভাব আর সঠিক চরিত্র। তাঁর সিদ্ধান্ত, এমন অকাট্য দলিলের যা উল্টো তা বাতিল।"
+          },
+          {
+            "en": "Ibn Kathir reads the phrase from another side. To Allah, he says, belong complete wisdom and the far-reaching argument in guiding those He guided and in leaving astray those He left astray. For the others, the argument is what has reached us. For him, it also covers how Allah deals with His servants. This article leaves the readings side by side. As it hears them, they meet different worries. One says: you were told. The other says: nothing He does is without wisdom.",
+            "bn": "ইবন কাসীর কথাটা পড়েন আরেক দিক থেকে। তিনি বলেন, যাদের আল্লাহ হিদায়াত দিয়েছেন আর যাদের পথহারা রেখেছেন, দুই ক্ষেত্রেই পূর্ণ হিকমত ও পৌঁছে যাওয়া যুক্তি তাঁরই। অন্যদের কাছে যুক্তি মানে যা আমাদের কাছে এসে পৌঁছেছে। তাঁর কাছে এর মধ্যে বান্দাদের সঙ্গে আল্লাহর আচরণও পড়ে। এ লেখা ব্যাখ্যাগুলো পাশাপাশি রাখছে। এ লেখার কানে এগুলো আলাদা আলাদা দুশ্চিন্তার জবাব। একটি বলে: তোমাকে জানানো হয়েছিল। অন্যটি বলে: তাঁর কোনো কাজই হিকমত ছাড়া নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Would Have Guided You All",
+          "bn": "তোমাদের সবাইকে পথ দেখাতেন"
+        },
+        "p": [
+          {
+            "en": "The second half follows: fa-law sha'a la-hadakum ajma'in, so had He willed, He would have guided you all. At-Tabari explains: He would have granted you all success, so that you agreed in worshipping Him alone, in allowing what He allowed and forbidding what He forbade. He did not will that, at-Tabari goes on, and so among them are believers and disbelievers. Ibn Kathir says all of it is by His power, His will and His choice, and that even so He is pleased with the believers and not with those who disbelieve. He sets 6:35, 10:99 and 11:118 beside it.",
+            "bn": "এরপর আয়াতের দ্বিতীয় অর্ধেক: ফালাও শাআ লাহাদাকুম আজমাঈন, তিনি চাইলে তোমাদের সবাইকে হিদায়াত দিতেন। তাবারীর ব্যাখ্যা: তিনি তোমাদের সবাইকে তাওফীক দিতেন, ফলে একমাত্র তাঁর ইবাদতে, তাঁর হালালকে হালাল আর হারামকে হারাম মানায় তোমরা এক হতে। তাবারী এরপর বলেন, তিনি তা চাননি, তাই মানুষের মধ্যে মুমিনও আছে, কাফিরও আছে। ইবন কাসীর বলেন, সবই তাঁর ক্ষমতা, ইচ্ছা ও পছন্দে ঘটে, তবু তিনি সন্তুষ্ট মুমিনদের উপর, কাফিরদের উপর নন। পাশে তিনি রাখেন ৬:৩৫, ১০:৯৯ ও ১১:১১৮।"
+          },
+          {
+            "en": "What guidance would that have been? At-Tabari and al-Muyassar say tawfiq, the granting of success. Ibn 'Ashur says something beyond the sending of the Messenger, such as altering their minds or breaking the usual order for their sake. Nothing is beyond Allah, he writes, but in His wisdom that special care is for some, and His way of guiding stands: minds given, proofs set up, messengers calling. Tantawi explains it as guidance imposed by force, which Allah did not will, just as He forced no one into error. As-Suddi, in Ibn al-Jawzi, ties the words to the day the covenant was taken. This article takes no side.",
+            "bn": "সেই হিদায়াত কেমন হতো? তাবারী ও মুয়াসসার বলেন তাওফীক। ইবন আশূরের মতে তা হতো রাসূল পাঠানোরও বাড়তি কিছু, যেমন তাদের বুদ্ধি বদলে দেওয়া বা তাদের জন্য স্বাভাবিক নিয়ম ভেঙে দেওয়া। তিনি লেখেন, আল্লাহর অসাধ্য কিছু নেই, তবে তাঁর হিকমতে সেই বিশেষ যত্ন কারও কারও জন্য, আর তাঁর পথ দেখানোর নিয়মও বহাল থাকে: বুদ্ধি দেওয়া, দলিল দাঁড় করানো, রাসূলগণের ডাক। তানতাবী একে বোঝেন জোর করে চাপানো হিদায়াত হিসেবে। আল্লাহ তা চাননি, যেমন কাউকে জোর করে ভুল পথেও ঠেলেননি। ইবনুল জাওযী সুদ্দী থেকে আনেন, কথাটা অঙ্গীকার নেওয়ার দিনকে নিয়ে। এ লেখা কোনো পক্ষ নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Alike in Words, Not in Use",
+          "bn": "কথা এক, কাজ আলাদা"
+        },
+        "p": [
+          {
+            "en": "A careful reader may be puzzled here. The idolaters said, had Allah willed, and were answered; then the answer itself says, had He willed. Ibn 'Ashur raises exactly this. If both sentences meant the same by will, he argues, something denied to them would be affirmed straight after, and the argument would contradict itself. So for him the will in the reply is the hidden one, by which things are brought into being. What was rejected in them was reasoning from what exists to what Allah approves and loves.",
+            "bn": "মনোযোগী পাঠকের এখানে খটকা লাগতে পারে। মুশরিকরা বলেছিল, আল্লাহ যদি চাইতেন, আর তার জবাব দেওয়া হলো। তারপর সেই জবাবেই বলা হচ্ছে, তিনি যদি চাইতেন। ইবন আশূর ঠিক এ প্রশ্নটাই তোলেন। তাঁর যুক্তি, দুই বাক্যে ইচ্ছা বলতে একই জিনিস বোঝালে তাদের যা অস্বীকার করা হলো, পরক্ষণেই তা মেনে নেওয়া হতো, আর যুক্তি নিজের সঙ্গেই বিরোধে পড়ত। কাজেই তাঁর মতে জবাবের ইচ্ছাটা সেই গোপন ইচ্ছা, যা দিয়ে সবকিছু অস্তিত্বে আসে। আর তাদের যা বাতিল হলো তা হচ্ছে, যা ঘটছে তা দেখে আল্লাহর সন্তুষ্টি ও ভালোবাসা প্রমাণ করা।"
+          },
+          {
+            "en": "Al-Qurtubi looks at the speakers. Allah blamed them, he says, for giving up the effort to seek the truth, and they spoke in mockery and play. Said out of reverence and knowledge of Him, the same words carry no fault, a point the reflection on 6:148 also records. He also writes that Allah's knowledge and will are unseen, and that no servant looks into them except a messenger He approves. This article draws a plain consequence. What is written for me tomorrow is not something I have read, so it cannot be my reason to give up today.",
+            "bn": "কুরতুবী তাকান বক্তাদের দিকে। তিনি বলেন, আল্লাহ তাদের নিন্দা করেছেন সত্য খোঁজার চেষ্টা ছেড়ে দেওয়ার জন্য, আর তারা কথাটা বলেছিল ঠাট্টা ও খেলার ছলে। আল্লাহকে চিনে, শ্রদ্ধা নিয়ে বললে একই কথায় দোষ ধরা হতো না। ৬:১৪৮ আয়াতের আলোচনাতেও এ কথা আছে। তিনি আরও লেখেন, আল্লাহর জ্ঞান ও ইচ্ছা গায়েবের বিষয়, তাঁর পছন্দ করা কোনো রাসূল ছাড়া কোনো বান্দা তা জানতে পারে না। এ লেখা এখান থেকে একটা সহজ কথা বুঝে নেয়। আগামীকাল আমার জন্য কী লেখা আছে তা আমি পড়িনি, তাই আজ হাল ছেড়ে দেওয়ার কারণ হিসেবে তা দেখাতেও পারি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Trembling Hand, Reaching Hand",
+          "bn": "কাঁপা হাত আর বাড়ানো হাত"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di turns the verse into lessons. One is that Allah gave every creature a power and a will by which it can do what it has been charged with. He made nothing binding on anyone that he cannot do, and forbade no one what he is unable to leave. To plead the decree after this, he says, is pure injustice and sheer stubbornness. Al-Qurtubi puts the measure in a single line: for a servant to be held responsible, it is enough that, if he wanted to do what he was commanded, he could.",
+            "bn": "সা'দী আয়াতটি থেকে একে একে শিক্ষা বের করেন। একটি হলো, আল্লাহ প্রত্যেক সৃষ্টিকে দিয়েছেন ক্ষমতা ও ইচ্ছা, যা দিয়ে সে তার উপর অর্পিত কাজ করতে পারে। যা কেউ করতে পারে না তা তার উপর ফরয করেননি, যা ছাড়তে পারে না তা তার জন্য হারাম করেননি। এরপরও তাকদীরের দোহাই দেওয়া তাঁর ভাষায় নিছক যুলুম আর খাঁটি একগুঁয়েমি। কুরতুবী মাপকাঠিটা বলেন এক লাইনে: বান্দাকে দায়িত্ব দেওয়ার জন্য এটুকুই যথেষ্ট যে, আদেশ পাওয়া কাজটা করতে চাইলে সে করতে পারত।"
+          },
+          {
+            "en": "Then as-Sa'di appeals to something anyone can check. Allah did not force servants into their deeds; He made the deeds follow their choosing. Everyone tells apart a movement he chooses from one forced on him, though both fall under Allah's will. This article adds a picture: a hand trembling with fever, and a hand reaching for what belongs to someone else. Its owner knows which is which. As this article reads it, a person overpowered by illness or by another's force is not the one being questioned here.",
+            "bn": "এরপর সা'দী এমন কথা তোলেন যা যে কেউ যাচাই করতে পারে। আল্লাহ বান্দাদের কাজে বাধ্য করেননি, কাজকে করেছেন তাদের বেছে নেওয়ার অনুগামী। নিজের ইচ্ছায় নড়া আর জোর করে নাড়ানো, এ তফাত সবাই বোঝে, যদিও দুটোই আল্লাহর ইচ্ছার অধীন। এ লেখা একটা ছবি যোগ করছে: জ্বরে কাঁপতে থাকা হাত, আর অন্যের জিনিসের দিকে বাড়ানো হাত। কোনটা কী, হাতের মালিক জানে। এ লেখা যেভাবে বোঝে, অসুখ বা অন্যের জবরদস্তির কাছে যে অসহায়, এখানে প্রশ্ন তাকে করা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Plea Nobody Accepts",
+          "bn": "যে অজুহাত কেউ মানে না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's sharpest lesson is taken from ordinary life. People who plead the decree for their sins contradict themselves, he says, because they cannot keep it up. If someone wronged them with a blow, or took their money, and then pleaded the decree, they would not accept it from him and would be furious. How strange, he writes, that they use it for what angers Allah and will not have it used for what angers them.",
+            "bn": "সা'দীর সবচেয়ে ধারালো শিক্ষাটা রোজকার জীবন থেকে নেওয়া। তিনি বলেন, গুনাহের পক্ষে যারা তাকদীরের দোহাই দেয়, তারা নিজেদেরই বিরোধিতা করে, কারণ সব জায়গায় তা চালাতে পারে না। কেউ তাদের মারলে বা টাকা কেড়ে নিয়ে তাকদীরের দোহাই দিলে তারা মানত না, রেগে আগুন হতো। তিনি অবাক হন: আল্লাহ যাতে অসন্তুষ্ট সেখানে এ যুক্তি দেয়, অথচ নিজেরা যাতে অসন্তুষ্ট সেখানে কারও মুখে তা শুনতে রাজি নয়।"
+          },
+          {
+            "en": "This article finds some comfort here for people who have been wronged. If the plea fails for an idolater defending his idols, it fails as well for someone who struck, cheated or humiliated another person and then says it was written. The decree does not clear him, and nobody should use this verse to tell a hurt person to stop asking for justice. Patience with what has happened does not release the wrongdoer from answering for it.",
+            "bn": "যাদের উপর অন্যায় হয়েছে, এ লেখা তাদের জন্য এখানে একটু সান্ত্বনা খুঁজে পায়। মূর্তির পক্ষে দাঁড়ানো মুশরিকের মুখে যে অজুহাত টেকে না, তা তার মুখেও টেকে না, যে কাউকে মেরেছে, ঠকিয়েছে বা অপমান করেছে আর পরে বলছে, কপালে লেখা ছিল। তাকদীর তাকে দায়মুক্ত করে না। এ আয়াত দেখিয়ে কষ্ট পাওয়া মানুষকে ইনসাফ চাওয়া থামাতে বলাও কারও উচিত নয়। যা ঘটে গেছে তাতে সবর করলেই অন্যায়কারীর জবাবদিহি মাফ হয়ে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Excuse, but Something to Ask",
+          "bn": "ওজর নেই, চাওয়ার আছে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari relays from ar-Rabi' ibn Anas, and Ibn Kathir from ad-Dahhak, the same sentence: no one who disobeys Allah has an argument, but Allah has the far-reaching argument over His servants. None of the commentaries read here attaches a hadith or an occasion to the verse. A general narration in Sahih Muslim (2760) touches its theme. 'Abdullah ibn Mas'ud (RA) relates from the Prophet ﷺ, in gist, that no one loves excuse more than Allah, and that for this He sent down the Book and sent the messengers. The published English speaks there of accepting people's apologies; the reflection on 4:165 takes it as warning them first.",
+            "bn": "তাবারী রাবী' ইবন আনাস থেকে আর ইবন কাসীর দাহহাক থেকে একই বাক্য আনেন: যে আল্লাহর নাফরমানি করে তার কোনো যুক্তি নেই, বরং বান্দাদের উপর পৌঁছে যাওয়া যুক্তি আল্লাহরই। এখানে পড়া কোনো তাফসীর আয়াতটির সঙ্গে হাদীস বা নাযিলের উপলক্ষ জোড়েনি। সহীহ মুসলিমের (২৭৬০) একটি সাধারণ বর্ণনা এর বিষয় ছুঁয়ে যায়। আবদুল্লাহ ইবন মাসউদ (রাঃ) নবী ﷺ থেকে যা বর্ণনা করেন তার সারকথা, আল্লাহর চেয়ে ওজর বেশি ভালোবাসে এমন কেউ নেই, আর এজন্যই তিনি কিতাব নাযিল করেছেন, রাসূলগণকে পাঠিয়েছেন। প্রকাশিত ইংরেজি অনুবাদে কথাটা এসেছে মানুষের ওজর কবুল করার অর্থে। ৪:১৬৫ আয়াতের আলোচনায় এসেছে আগে থেকে সতর্ক করে দেওয়ার অর্থে।"
+          },
+          {
+            "en": "Two thoughts can hurt here, and this article answers them in its own words. One says: had He willed, I would be guided. But neither you nor I have seen that will, so you cannot read yourself out of it, and a wish to be guided is already something to act on. The other is grief for a child or a friend far from faith. The verse names no one, and nobody may say that Allah has refused that person. The reflection on 6:39 records al-Qurtubi's remark that Allah guides some of the very deniers. So keep speaking kindly, and ask Allah, by name, to guide them.",
+            "bn": "দুটি চিন্তা এখানে কষ্ট দিতে পারে, এ লেখা নিজের ভাষায় তার জবাব দিচ্ছে। একটি বলে: তিনি চাইলে তো আমি হিদায়াত পেতাম। কিন্তু সেই ইচ্ছা আপনিও দেখেননি, আমিও না, তাই নিজেকে আপনি তার বাইরে ধরে নিতে পারেন না। আর হিদায়াত পাওয়ার ইচ্ছা যদি মনে থাকে, তা নিয়েই এগোনো যায়। অন্যটি সন্তান বা বন্ধুর জন্য কষ্ট, যে ঈমান থেকে দূরে। আয়াতটি কারও নাম নেয় না, আল্লাহ তাকে ফিরিয়ে দিয়েছেন এমন কথাও কেউ বলতে পারে না। ৬:৩৯ আয়াতের আলোচনায় কুরতুবীর একটি কথা আছে: অস্বীকারকারীদেরই কাউকে কাউকে আল্লাহ হিদায়াত দেন। তাই নরমভাবে কথা বলে যান, আর নাম ধরে আল্লাহর কাছে তাদের হিদায়াত চান।"
+          },
+          {
+            "en": "If guidance is His to give, it can be asked for. In another general narration, Sahih Muslim (2577), Abu Dharr (RA) relates from the Prophet ﷺ that Allah calls all His servants astray except those He has guided, and bids them seek guidance from Him, and promises to guide them; the reflection on 10:44 quotes that line. The idolaters made a wall out of the same truth. I can make a request out of it. Tonight I can name one thing I have been explaining away, leave out the explanation, and ask the One who could have guided us all to guide me.",
+            "bn": "হিদায়াত যখন তাঁরই দেওয়ার জিনিস, তখন তা চাওয়াও যায়। আরেকটি সাধারণ বর্ণনা আছে সহীহ মুসলিমে (২৫৭৭)। আবু যার (রাঃ) নবী ﷺ থেকে বর্ণনা করেন, আল্লাহ বলেন যে তিনি যাদের পথ দেখিয়েছেন তারা ছাড়া তাঁর সব বান্দাই পথহারা, আর তাদের বলেন তাঁর কাছে হিদায়াত চাইতে, তিনি হিদায়াত দেবেন। কথাটা উদ্ধৃত আছে ১০:৪৪ আয়াতের আলোচনায়। একই সত্য দিয়ে মুশরিকরা দেয়াল তুলেছিল, আমি তা দিয়ে দোয়া করতে পারি। আজ রাতে এমন একটা দোষের নাম নিতে পারি, যা এতদিন ব্যাখ্যা দিয়ে ঢেকেছি। এবার ব্যাখ্যাটা বাদ থাক। যিনি চাইলে আমাদের সবাইকে পথ দেখাতেন, তাঁর কাছেই চাই, তিনি যেন আমাকে পথ দেখান।"
+          }
+        ]
+      }
+    ]
+  },
   "6:150": {
     "sections": [
       {
