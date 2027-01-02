@@ -9603,6 +9603,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:84": {
+    "sections": [
+      {
+        "h": {
+          "en": "Each One, Then Your Lord",
+          "bn": "প্রত্যেকে, তারপর তোমাদের রব"
+        },
+        "p": [
+          {
+            "en": "Qul kullun ya'malu 'ala shakilatihi, fa-rabbukum a'lamu bi-man huwa ahda sabila: say, each acts upon his shakila, and your Lord knows best who is better guided in the way. At-Tabari names the audience: say it, Muhammad, to the people. The first half is about every person and what he does, the second about Him who knows. The word shakila is left untranslated here on purpose, because the commentators do not all explain it in the same way.",
+            "bn": "কুল কুল্লুই ইয়া'মালু আলা শাকিলাতিহী, ফারাব্বুকুম আ'লামু বিমান হুয়া আহদা সাবীলা: বলুন, প্রত্যেকে কাজ করে তার শাকিলার উপর, আর কে পথের দিক থেকে বেশি হিদায়াতপ্রাপ্ত তা তোমাদের রবই সবচেয়ে ভালো জানেন। কাদের বলতে হবে, তাবারী তা জানান: হে মুহাম্মাদ, মানুষকে বলুন। প্রথম অংশে আছে প্রতিটি মানুষ আর তার কাজ। দ্বিতীয় অংশে আছেন তিনি, যিনি জানেন। শাকিলা শব্দটির অনুবাদ এখানে ইচ্ছা করেই করা হলো না, কারণ তাফসীরকারেরা সবাই এর এক ব্যাখ্যা দেননি।"
+          },
+          {
+            "en": "The verse just before, 17:83, showed man turning away in ease and despairing in hardship. Now the speech widens to kull, each, which as-Sa'di explains as each of the people. Al-Qurtubi relays from al-Mahdawi that the two verses came down about a particular man. He gives no chain for it, and the other commentaries quoted here do not mention it. So the name is left out, and the word each keeps its full width, the reader included.",
+            "bn": "ঠিক আগের আয়াত ১৭:৮৩ দেখিয়েছে এমন মানুষকে, যে সুখে মুখ ফেরায়, দুঃখে নিরাশ হয়। এবার কথাটা ছড়িয়ে যায় 'কুল্ল', অর্থাৎ প্রত্যেকের দিকে। সা'দী এর ব্যাখ্যা করেন, মানুষের মধ্যে প্রত্যেকে। কুরতুবী মাহদাভীর বরাতে জানান, আয়াত দুটি নাযিল হয়েছিল নির্দিষ্ট এক ব্যক্তিকে নিয়ে। কিন্তু এর কোনো সনদ তিনি দেন না, আর এখানে উদ্ধৃত অন্য তাফসীরগুলোতে কথাটা নেই। তাই নামটি বাদ থাকল। 'প্রত্যেকে' শব্দটিও থাকল তার পুরো বিস্তার নিয়ে, পাঠক নিজেও যার ভেতরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Side, Nature, Intention, Religion",
+          "bn": "দিক, স্বভাব, নিয়ত, দ্বীন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari puts his own paraphrase first: 'ala nahiyatihi wa tariqatihi, on his side and his way. He then names the early voices. Ibn 'Abbas (RA) said: on his side. Mujahid is reported there twice, once with the same words and once saying on his nature, on his own. Qatada said: on his side and on what he intends. After these at-Tabari marks off another view with the words others said. Ibn Zayd held that the shakila is the religion, so that each acts on his religion.",
+            "bn": "তাবারী আগে নিজের ব্যাখ্যাটা দেন: আলা নাহিয়াতিহী ওয়া তারীকাতিহী, অর্থাৎ তার দিক ও তার পথের উপর। তারপর আনেন আগের যুগের মানুষদের কথা। ইবন আব্বাস (রাঃ) বলেছেন, তার দিকের উপর। মুজাহিদের কথা সেখানে এসেছে দুবার। একবার হুবহু এই কথাই, আরেকবার: তার স্বভাবের উপর, যার যার মতো। কাতাদা বলেছেন, তার দিকের উপর, আর সে যা নিয়ত করে তার উপর। এরপর 'অন্যরা বলেছেন' বলে তাবারী আলাদা একটি মত আনেন। ইবন যায়দের মতে শাকিলা মানে দ্বীন, তাই প্রত্যেকে কাজ করে তার দ্বীনের উপর।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi lengthen the list. Both give intention from al-Hasan and Qatada together. For Muqatil al-Qurtubi has jibilla, natural make, and al-Baghawi has khaliqa, disposition. Al-Farra' said: the way he was formed upon. Al-Qutaybi, in al-Baghawi, said his nature and natural make. Then each of the two adds a view with no name, under the words it is said. Al-Baghawi's is the path a person has chosen for himself. Al-Qurtubi's is that each does what seems to him more fitting, and nearer to right in his own belief.",
+            "bn": "কুরতুবী ও বাগাভীর হাতে তালিকাটা আরও লম্বা হয়। দুজনেই হাসান ও কাতাদার নামে 'নিয়ত' ব্যাখ্যাটি দেন। মুকাতিলের নামে কুরতুবী আনেন 'জিবিল্লা', জন্মগত গড়ন, আর বাগাভী আনেন 'খালীকা', স্বভাব। ফাররা বলেছেন, যে পথের উপর তাকে গড়া হয়েছে। বাগাভীর বর্ণনায় কুতাইবী বলেছেন, তার স্বভাব ও জন্মগত গড়ন। এরপর দুজনেই 'বলা হয়েছে' বলে নাম ছাড়া একটি করে মত যোগ করেন। বাগাভীরটি হলো, যে পথ মানুষ নিজের জন্য বেছে নিয়েছে। কুরতুবীরটি হলো, প্রত্যেকে তা-ই করে যা তার কাছে বেশি মানানসই, আর তার নিজের বিশ্বাসে বেশি সঠিক।"
+          },
+          {
+            "en": "These glosses do not all stand in the same place. Nature and natural make are things a person was given. Intention, and a path he chose, are things he does himself. That observation is ours. Ibn Kathir, al-Qurtubi and al-Baghawi each remark that the sayings are close to one another in meaning, and this reflection chooses none of them. On every one of them a deed is tied to something behind it.",
+            "bn": "ব্যাখ্যাগুলো সব এক জায়গায় দাঁড়িয়ে নেই। স্বভাব আর জন্মগত গড়ন মানুষ পায়। নিয়ত, কিংবা বেছে নেওয়া পথ, সে নিজে ঠিক করে। এই পর্যবেক্ষণ আমাদের। ইবন কাসীর, কুরতুবী ও বাগাভী তিনজনই বলেছেন, কথাগুলো অর্থের দিক থেকে কাছাকাছি। এ লেখা এগুলোর কোনোটিকে বেছে নিচ্ছে না। তবে প্রতিটি ব্যাখ্যাতেই আমল বাঁধা থাকে তার পেছনের কিছু একটার সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Road With Many Branches",
+          "bn": "যে রাস্তা থেকে শাখা বেরোয়"
+        },
+        "p": [
+          {
+            "en": "Where does the word come from? Al-Qurtubi and al-Baghawi both record a link with shakl, likeness, and both give the same everyday sentence for it: you are not on my shakl, nor on my shakila. Al-Qurtubi explains shakl as the like, the counterpart and the sort, and he cites 38:58, and another of its shakl, in pairs. By our count, these are the only two verses in the Qur'an with a word from this root.",
+            "bn": "শব্দটা এসেছে কোথা থেকে? কুরতুবী ও বাগাভী দুজনেই একে জুড়েছেন 'শাকল' শব্দের সঙ্গে, যার অর্থ সাদৃশ্য। দুজনেই এর জন্য রোজকার একই বাক্য আনেন: তুমি আমার শাকলের নও, আমার শাকিলারও নও। কুরতুবী শাকলের ব্যাখ্যা দেন সদৃশ, সমকক্ষ ও একই ধরনের বলে। প্রমাণ হিসেবে আনেন ৩৮:৫৮ আয়াত: তার শাকলের আরও কিছু, জোড়ায় জোড়ায়। আমাদের গণনায় কুরআনের শুধু এ দুটি আয়াতেই এই মূলের শব্দ আছে।"
+          },
+          {
+            "en": "Al-Baghawi puts the sense in a few words: each acts on what resembles him. He compares a proverb, every man's deed resembles him. Al-Qurtubi has those words as half a line of verse, and its other half says that whatever a man does, he is worthy of it. Al-Baghawi also keeps an Arab usage: tariqun dhu shawakil, a road with shawakil, when other roads branch off from it.",
+            "bn": "বাগাভী অর্থটা বলেন অল্প কথায়: প্রত্যেকে এমন কাজ করে, যা তার নিজের সঙ্গে মেলে। তিনি একটি প্রবাদের কথা তোলেন: প্রতিটি মানুষের কাজ তারই মতো। কুরতুবীর কাছে কথাটি কবিতার এক পঙক্তির অর্ধেক। বাকি অর্ধেক বলে, মানুষ যা করে, সে তারই যোগ্য। আরবদের আরেকটি ব্যবহারও বাগাভী ধরে রেখেছেন: 'তারীকুন যূ শাওয়াকিল', শাওয়াকিলওয়ালা রাস্তা, মানে যে রাস্তা থেকে নানা রাস্তা বেরিয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How a Habit Becomes Us",
+          "bn": "অভ্যাস যেভাবে স্বভাব হয়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an draws out a practical point. Disposition, habit, instinct, intention, manner: all of these, it says with a reference to al-Qurtubi, turn into a second nature through the circumstances, habits and customs a person lives with, and what he does then stays subservient to it. From al-Jassas it takes the warning that follows. People must keep away from bad surroundings, bad company and bad habits, and take to good company and good habits, because these shape how he responds.",
+            "bn": "মাআরিফুল কুরআন এসব ব্যাখ্যা থেকে একটা কাজের কথা বের করে আনে। মেজাজ, অভ্যাস, সহজাত প্রবণতা, নিয়ত, ধরন: কুরতুবীর বরাত দিয়ে তাফসীরটি বলে, মানুষ যে পরিবেশ, অভ্যাস আর রীতির মধ্যে থাকে, তার ভেতর দিয়ে এসবই দ্বিতীয় স্বভাব হয়ে দাঁড়ায়। তখন তার কাজ চলে সেই স্বভাবের অধীনে। এরপর জাসসাসের কাছ থেকে নেয় একটি সতর্কবাণী। মন্দ পরিবেশ, মন্দ সঙ্গ আর মন্দ অভ্যাস থেকে দূরে থাকতে হবে, ধরতে হবে ভালো সঙ্গ ও ভালো অভ্যাস। কারণ মানুষ কীসে কেমন সাড়া দেবে, তা গড়ে ওঠে এগুলো থেকেই।"
+          },
+          {
+            "en": "Al-Jassas gave shakila a second meaning as well, likeness. On it, the verse says that a person is at ease with someone who suits his own temperament: the good find the good familiar, and the wicked find the wicked familiar. Ma'arif compares 24:26 and repeats the warning. Two narrations, neither tied to this verse by a commentary read here, speak of the same pull: souls like gathered troops (8:63), and the musk carrier and the blower of bellows (25:29).",
+            "bn": "জাসসাস শাকিলার আরেকটি অর্থও দিয়েছেন: সদৃশ। সে হিসেবে আয়াতটি বলছে, নিজের মেজাজের সঙ্গে যার মেলে, মানুষ তার কাছেই স্বস্তি পায়। ভালো মানুষের কাছে ভালো মানুষ আপন লাগে, মন্দের কাছে মন্দ। মাআরিফুল কুরআন এখানে ২৪:২৬ আয়াতের কথা আনে, আর সঙ্গ নিয়ে সতর্কবাণীটা আবার শোনায়। এই টানের কথা আছে দুটি হাদীসেও, যদিও এখানে পড়া কোনো তাফসীর সেগুলোকে এ আয়াতের সঙ্গে জোড়েনি। একটিতে রূহ যেন সমবেত বাহিনী, তা আছে ৮:৬৩ আয়াতের আলোচনায়। অন্যটিতে কস্তুরীওয়ালা আর হাপরে ফুঁ দেওয়া লোক, তা আছে ২৫:২৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "As-Sa'di and al-Muyassar explain the phrase by the states that suit a person, and as-Sa'di fills this out. If people are among the chosen and righteous, nothing suits them but working for the Lord of the worlds. If they are among those left without His help, nothing suits them but working for created beings and for their own aims. As we read it, his line does not run between quick people and slow ones, or loud ones and quiet ones. It runs between two answers to a question: for whom?",
+            "bn": "সা'দী ও মুয়াসসার কথাটির ব্যাখ্যা করেন এভাবে: মানুষ কাজ করে নিজের সঙ্গে মানানসই অবস্থা অনুযায়ী। সা'দী তা খুলে বলেন। যারা বাছাই করা নেককার, রাব্বুল আলামীনের জন্য কাজ করা ছাড়া আর কিছুই তাদের মানায় না। আর যারা আল্লাহর সাহায্য থেকে বঞ্চিত, সৃষ্টির জন্য আর নিজের মতলবের জন্য কাজ করা ছাড়া আর কিছু তাদের মানায় না। আমরা যেভাবে পড়ি, চটপটে আর ধীরস্থির, কিংবা মুখর আর চুপচাপ মানুষের মাঝে তিনি দাগ টানেননি। দাগটা পড়েছে একটি প্রশ্নের দুই উত্তরের মাঝে: কাজটা কার জন্য?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Permission Nor Approval",
+          "bn": "অনুমতি নয়, সমর্থনও নয়"
+        },
+        "p": [
+          {
+            "en": "Heard alone, the first half could be turned into a shrug: everyone has his way, so let it be. Ibn Kathir does not hear it like that. The verse, he says, adding that Allah knows best, is a threat and a warning to the idolaters, like 11:121 and 11:122, where those who do not believe are told: work as you are, we are working; wait, we are waiting. Allah will repay everyone for his work, he adds, for nothing is hidden from Him. Al-Qurtubi hears in it blame for the disbeliever and praise for the believer.",
+            "bn": "শুধু প্রথম অংশটা শুনলে কেউ কাঁধ ঝাঁকিয়ে বলতে পারে: যার যার পথ তার তার কাছে, থাকুক। ইবন কাসীর কথাটা সেভাবে শোনেন না। 'আল্লাহই ভালো জানেন' বলে তিনি জানান, এ আয়াত মুশরিকদের জন্য হুমকি ও সতর্কবাণী। তিনি মিলিয়ে দেখান ১১:১২১ ও ১১:১২২ আয়াতের সঙ্গে। সেখানে যারা ঈমান আনে না তাদের বলা হয়েছে, তোমরা নিজের অবস্থায় কাজ করো, আমরাও করছি; তোমরা অপেক্ষা করো, আমরাও অপেক্ষা করছি। তিনি আরও বলেন, আল্লাহ প্রত্যেককে তার কাজের প্রতিদান দেবেন, কারণ কিছুই তাঁর কাছে গোপন নয়। কুরতুবী এতে শোনেন কাফিরের নিন্দা আর মুমিনের প্রশংসা।"
+          },
+          {
+            "en": "Nor does the verse say that all ways are equal. Ahda, better guided, is a comparison, and it would say nothing if every road reached the same place. Ibn Kathir explains the ending with the words of us and of you: Allah knows which side is better guided. The reflection on 34:24 weighs a similar sentence. The claim of truth is kept, and the judgement is handed to Him.",
+            "bn": "সব পথ সমান, এমন কথাও আয়াতটি বলে না। 'আহদা', বেশি হিদায়াতপ্রাপ্ত, একটা তুলনা। সব রাস্তা একই জায়গায় পৌঁছালে এ তুলনার কোনো মানেই থাকত না। শেষ অংশের ব্যাখ্যায় ইবন কাসীর বলেন, আমাদের মধ্যে আর তোমাদের মধ্যে: কোন পক্ষ বেশি সঠিক পথে, আল্লাহ তা জানেন। এমনই আরেকটি বাক্যের আলোচনা আছে ৩৪:২৪ আয়াতে। সত্যের দাবিটা বহাল থাকে, আর ফায়সালা তুলে দেওয়া হয় আল্লাহর হাতে।"
+          },
+          {
+            "en": "That warning describes what it describes: people who heard the Prophet ﷺ and set partners beside Allah. It licenses nothing against any living person or community. Nobody may use the word shakila to call a family, a people or a neighbour bad by nature, or to say that someone will never come right. The verse names nobody, and its own last words take that kind of knowledge out of our hands.",
+            "bn": "ওই সতর্কবাণী যাদের কথা বলে, তাদের কথাই বলে: যারা নবী ﷺ-এর কথা শুনেছিল, আবার আল্লাহর সঙ্গে শরিকও করেছিল। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। 'শাকিলা' শব্দটি টেনে কোনো পরিবার, জাতি বা প্রতিবেশীকে স্বভাবেই খারাপ বলা যাবে না। কেউ আর কোনোদিন ঠিক হবে না, এ কথাও বলা যাবে না। আয়াতটি কারও নাম নেয়নি, আর তার শেষ কথাগুলো এ ধরনের জ্ঞান আমাদের হাত থেকে সরিয়েই নিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No List Was Handed Over",
+          "bn": "কোনো তালিকা আমাদের হাতে নেই"
+        },
+        "p": [
+          {
+            "en": "Who is ahda sabila? At-Tabari says: whoever among you is better guided than others in the way to the truth, and al-Muyassar says much the same. Al-Baghawi says clearer in way. Al-Qurtubi takes it that Allah knows the believer and the disbeliever and what will come from each of them. Then, twice under the words it is said, he adds quicker to accept, and better in religion. They differ over what makes a way better, and they agree on who knows it.",
+            "bn": "'আহদা সাবীলা' কে? তাবারী বলেন, তোমাদের মধ্যে যে অন্যদের চেয়ে সত্যের পথে বেশি হিদায়াতপ্রাপ্ত। মুয়াসসারের কথাও প্রায় এক। বাগাভী বলেন, যার পথ বেশি স্পষ্ট। কুরতুবীর ব্যাখ্যায় আল্লাহ মুমিন ও কাফিরকে জানেন, আর কার কাছ থেকে কী আসবে তা-ও জানেন। এরপর দুবার 'বলা হয়েছে' বলে তিনি আরও দুটি অর্থ আনেন: যে তাড়াতাড়ি কবুল করে, আর যার দ্বীন বেশি সুন্দর। পথ কিসে ভালো হয়, তা নিয়ে তাঁরা আলাদা। কে তা জানেন, তা নিয়ে একমত।"
+          },
+          {
+            "en": "As-Sa'di adds a weighty sentence. Allah knows who is fit for guidance, and guides him; and He knows who is not fit for it, and leaves him without help and does not guide him. It is a sentence about Allah's knowledge. No list of the two sorts has been handed to us, neither for other people nor for ourselves. So the verse gives nobody ground to say: I must be among those who cannot be guided. Whoever fears that can still ask Him who knows.",
+            "bn": "সা'দী এখানে একটি ভারী কথা যোগ করেন। কে হিদায়াতের উপযুক্ত আল্লাহ তা জানেন, তাই তাকে হিদায়াত দেন। কে উপযুক্ত নয়, তা-ও জানেন; তাকে তিনি সাহায্য ছাড়া ছেড়ে দেন, হিদায়াত দেন না। কথাটা আল্লাহর জ্ঞান নিয়ে। এই দুই দলের কোনো তালিকা আমাদের হাতে দেওয়া হয়নি, অন্যদেরও না, নিজেদেরও না। তাই 'আমি নিশ্চয়ই তাদের একজন, যাদের হিদায়াত হয় না', এমন কথা বলার কোনো ভিত্তি এ আয়াত কাউকে দেয় না। যার মনে এ ভয় আসে, সে এখনো চাইতে পারে তাঁরই কাছে, যিনি জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking for a Better Character",
+          "bn": "ভালো চরিত্র চেয়ে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Can a shakila be mended? None of the commentaries read here says that it cannot. The advice taken from al-Jassas makes sense only if habits can be left and others learned. Al-Qurtubi's summary speaks of a person's origin, and also of the character he has grown used to. On 68:4 he separates the character a person works for from the nature he is born with. The narration at 11:115 gives patience itself to whoever strives for it.",
+            "bn": "শাকিলা কি শোধরানো যায়? যায় না, এমন কথা এখানে পড়া কোনো তাফসীরে নেই। জাসসাসের কাছ থেকে নেওয়া উপদেশটির মানে হয় তখনই, যখন এক অভ্যাস ছেড়ে আরেক অভ্যাস শেখা যায়। কুরতুবী তাঁর সারকথায় মানুষের মূলের কথা বলেন, আবার বলেন সেই চরিত্রের কথাও, যাতে সে অভ্যস্ত হয়ে গেছে। ৬৮:৪ আয়াতে তিনি চেষ্টা করে গড়া চরিত্র আর জন্মগত স্বভাবকে আলাদা করেন। আর ১১:১১৫ আয়াতের আলোচনায় উদ্ধৃত হাদীসে আছে, যে ধৈর্যের চেষ্টা করে, ধৈর্য তাকেই দেওয়া হয়।"
+          },
+          {
+            "en": "And it can be asked for. An-Nasa'i (896) relates from Jabir ibn 'Abdullah (RA): \"When the Prophet ﷺ opened the prayer he would say the takbir, then say: Indeed my prayer, my rite of sacrifice, my living and my dying are for Allah, Lord of the worlds. He has no partner. With that I was commanded, and I am one of the Muslims. O Allah, guide me to the best of deeds and the best of character; none guides to the best of them but You. And protect me from bad deeds and bad character; none protects from the bad of them but You\" (our translation).",
+            "bn": "আর তা চেয়েও নেওয়া যায়। নাসাঈতে (৮৯৬) জাবির ইবন আবদুল্লাহ (রাঃ) বর্ণনা করেন: \"নবী ﷺ যখন নামায শুরু করতেন, তাকবীর বলতেন, তারপর বলতেন: নিশ্চয়ই আমার নামায, আমার কুরবানি, আমার বেঁচে থাকা ও আমার মৃত্যু আল্লাহর জন্য, যিনি সব জগতের রব। তাঁর কোনো শরিক নেই। আমাকে এরই হুকুম দেওয়া হয়েছে, আর আমি মুসলিমদের একজন। হে আল্লাহ, আমাকে সবচেয়ে ভালো আমল আর সবচেয়ে ভালো চরিত্রের পথ দেখান; এর মধ্যে সবচেয়ে ভালোটির পথ আপনি ছাড়া কেউ দেখায় না। আর আমাকে মন্দ আমল ও মন্দ চরিত্র থেকে বাঁচান; এর মন্দ থেকে আপনি ছাড়া কেউ বাঁচায় না\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "An-Nasa'i states no grading with it, and no commentary read here attaches it to this verse. Muslim has a similar request from 'Ali (RA), given at 7:12. The words guide me share a root with ahda. A caution belongs here. Being shy, quick, slow or anxious is not a verdict on anyone's religion, and an illness of the mind is not a shakila to be blamed for. Someone who is unwell needs care, treatment and patience from others, and can say this same du'a.",
+            "bn": "এর সঙ্গে নাসাঈ কোনো মান উল্লেখ করেননি। এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি। আলী (রাঃ) থেকে মুসলিমেও এমন একটি দোয়া আছে, তা পাবেন ৭:১২ আয়াতের আলোচনায়। 'আমাকে পথ দেখান' কথাটি আর আয়াতের 'আহদা' একই মূল থেকে আসা। এখানে একটা সাবধানতা দরকার। কেউ লাজুক, চটপটে, ধীর বা উদ্বিগ্ন স্বভাবের হলে তা তার দ্বীনের উপর কোনো রায় নয়। মনের অসুখও এমন কোনো শাকিলা নয়, যার জন্য দোষ দেওয়া যায়। যিনি অসুস্থ, তাঁর দরকার যত্ন, চিকিৎসা আর আশপাশের মানুষের ধৈর্য। এই দোয়াটি সবার সঙ্গে তিনিও পড়তে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Companions Trading Verses of Hope",
+          "bn": "সাহাবীদের মুখে আশার আয়াত"
+        },
+        "p": [
+          {
+            "en": "Under this verse al-Qurtubi tells a story, with the words it is related and no chain. The Companions were going over the Qur'an together. Abu Bakr (RA) said that he had read it from beginning to end and seen no verse more hopeful or more beautiful than the opening of Surah Ghafir, 40:1 to 40:3, where the forgiving of sin is put before the accepting of repentance. 'Uthman (RA) said the same of 15:49, and 'Ali (RA) of 39:53. Then al-Qurtubi speaks for himself: he too has read it all, and his verse is 6:82.",
+            "bn": "এ আয়াতের নিচে কুরতুবী একটি ঘটনা আনেন, শুধু 'বর্ণিত আছে' বলে, সনদ ছাড়া। সাহাবীরা একসঙ্গে কুরআন নিয়ে আলোচনা করছিলেন। আবু বকর (রাঃ) বললেন, তিনি শুরু থেকে শেষ পর্যন্ত কুরআন পড়েছেন, কিন্তু সূরা গাফিরের শুরুর চেয়ে বেশি আশার ও সুন্দর আয়াত দেখেননি। সেটি ৪০:১ থেকে ৪০:৩, যেখানে তওবা কবুলের আগে এসেছে গুনাহ মাফের কথা। উসমান (রাঃ) একই কথা বললেন ১৫:৪৯ নিয়ে, আর আলী (রাঃ) ৩৯:৫৩ নিয়ে। এরপর কুরতুবী বলেন নিজের কথা: তিনিও পুরোটা পড়েছেন, আর তাঁর আয়াত ৬:৮২।"
+          },
+          {
+            "en": "These are words ascribed to Companions, not a hadith of the Prophet ﷺ, and al-Qurtubi says nothing of the story's strength. In his telling none of them names 17:84, and he does not explain why he placed it here. Other reports give 'Ali (RA) other choices, as the reflections on 4:48 and 42:30 show, so no ranking can rest on this. Still, each of the four places speaks of His forgiveness or of safety from Him.",
+            "bn": "কথাগুলো সাহাবীদের নামে বলা, নবী ﷺ-এর হাদীস নয়। ঘটনাটি কতটা মজবুত, কুরতুবী সে বিষয়ে কিছু বলেননি। তাঁর এই বর্ণনায় কেউ ১৭:৮৪ আয়াতের নাম নেন না। ঘটনাটি এখানে কেন আনলেন, তা-ও তিনি জানান না। আলী (রাঃ)-এর নামে অন্য পছন্দের কথাও বর্ণিত আছে, যেমন দেখা যায় ৪:৪৮ ও ৪২:৩০ আয়াতের আলোচনায়। তাই এর উপর দাঁড়িয়ে কোনো ক্রম সাজানো যায় না। তবু চারটি জায়গার প্রতিটিতেই আছে আল্লাহর ক্ষমার কথা, কিংবা তাঁর দেওয়া নিরাপত্তার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading My Own Deeds First",
+          "bn": "আগে নিজের আমলটা পড়া"
+        },
+        "p": [
+          {
+            "en": "If a deed resembles its doer, I can read my deeds back towards myself. Take one thing done this week almost without thought, and put the commentators' words to it as questions. Which side was I leaning to? What came easily to me, and since when? What did I intend? Did my religion have any say in it? No scholar's view has to be dropped for that. This use of the list is ours, and it works only on my own deeds.",
+            "bn": "কাজ যদি হয় তার মালিকের মতোই, তাহলে আমার কাজ ধরে ধরে আমি নিজের কাছে ফিরতে পারি। এ সপ্তাহে প্রায় না ভেবে করা একটা কাজ নিন। তারপর তাফসীরকারদের কথাগুলোকেই প্রশ্ন বানিয়ে তার সামনে রাখুন। আমি কোন দিকে ঝুঁকে ছিলাম? কোন জিনিসটা আমার কাছে সহজ, আর কবে থেকে? আমার নিয়ত কী ছিল? আমার দ্বীনের কি এতে কোনো কথা ছিল? এর জন্য কারও মত বাদ দিতে হয় না। তালিকাটা এভাবে কাজে লাগানো আমাদের ভাবনা, আর তা খাটে শুধু নিজের আমলের বেলায়।"
+          },
+          {
+            "en": "Then change one thing that feeds it. Ma'arif named three: surroundings, company, habit. Choose one place to visit less, one person to sit with more, or one small act to repeat daily, and ask Allah for the rest in the words above. As for the people whose way worries me, I can advise them kindly and pray for them. Who among us is better guided, our Lord knows best. It is a relief not to have to know it.",
+            "bn": "তারপর আমলটা যা থেকে জন্ম নেয়, তার একটা বদলান। মাআরিফুল কুরআন তিনটির নাম নিয়েছে: পরিবেশ, সঙ্গ, অভ্যাস। এমন একটা জায়গা বাছুন যেখানে কম যাবেন, কিংবা এমন একজন মানুষ যার পাশে বেশি বসবেন। অথবা ছোট একটা আমল রোজ করুন। বাকিটা আল্লাহর কাছে চান উপরের দোয়ার ভাষায়। আর যাদের পথ নিয়ে আমার দুশ্চিন্তা, তাদের আমি নরমভাবে বোঝাতে পারি, তাদের জন্য দোয়া করতে পারি। আমাদের মধ্যে কে বেশি সঠিক পথে, তা আমাদের রবই সবচেয়ে ভালো জানেন। আমাকে তা জানতে হবে না, এটাও এক স্বস্তি।"
+          }
+        ]
+      }
+    ]
+  },
   "17:85": {
     "sections": [
       {

@@ -81557,6 +81557,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You will be presented to the One who already knows everything you hide. Bring it to Him yourself today, and leave other people's secrets to Him.",
     "lessonBn": "আপনি যা কিছু লুকান, সবই যাঁর জানা, তাঁর সামনেই একদিন হাজির হতে হবে। আজ নিজেই তা নিয়ে তাঁর কাছে যান, আর অন্যের গোপন কথা তাঁর উপর ছেড়ে দিন।"
+  },
+  "17:84": {
+    "reflectionEn": "Say: each one acts upon his shakila, and your Lord knows best who is better guided in the way. The commentators explain shakila in several ways: a person's side, his nature, his way, his intention, his religion. However it is taken, a deed does not come from nowhere. Something stands behind it. The verse does not go on to say that every way is as good as another. It says that one is better guided than another, and that the One who knows which is your Lord. So I have two tasks. I can look at what my own deeds rest on, and mend it while there is time. And I can stop handing out verdicts that were never given to me.",
+    "reflectionBn": "বলুন, প্রত্যেকে কাজ করে তার শাকিলার উপর, আর কে বেশি সঠিক পথে আছে তা তোমাদের রবই সবচেয়ে ভালো জানেন। শাকিলা কথাটির ব্যাখ্যা তাফসীরকারেরা কয়েকভাবে দিয়েছেন: মানুষের দিক, তার স্বভাব, তার পথ, তার নিয়ত, তার দ্বীন। যে ব্যাখ্যাই ধরা হোক, আমল হঠাৎ করে শূন্য থেকে আসে না। তার পেছনে কিছু একটা থাকে। তাই বলে আয়াতটি বলছে না যে সব পথই সমান। বলছে, কেউ কারও চেয়ে বেশি সঠিক পথে আছে, আর সে কে, তা জানেন তোমাদের রব। আমার কাজ তাহলে দুটি। আমার আমল কিসের উপর দাঁড়িয়ে আছে, তা দেখা, আর সময় থাকতে শুধরে নেওয়া। আর যে রায় দেওয়ার ভার আমাকে কেউ দেয়নি, সেই রায় বিলানো বন্ধ করা।",
+    "pointsEn": [
+      "What did I do this week almost without thinking, and what does it show about what my deeds rest on?",
+      "Which habit of mine do I excuse with the words 'this is just how I am'?",
+      "Who do I feel most at ease with, and what are they slowly teaching me?",
+      "About whom have I already decided that they will never be guided, and who gave me that knowledge?",
+      "When I last did something good, whom was it really for?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে প্রায় না ভেবেই আমি কী কী করেছি? আমার আমল কিসের উপর দাঁড়িয়ে আছে, তা থেকে কী বোঝা যায়?",
+      "নিজের কোন অভ্যাসটাকে আমি 'আমি তো এমনই' বলে ছাড় দিয়ে যাচ্ছি?",
+      "কার সঙ্গে আমি সবচেয়ে স্বস্তি পাই, আর তার কাছ থেকে একটু একটু করে কী শিখছি?",
+      "কার ব্যাপারে আমি ধরেই নিয়েছি যে সে কোনোদিন হিদায়াত পাবে না? এ খবর আমাকে কে দিল?",
+      "শেষ যে ভালো কাজটা করেছি, সেটা আসলে কার জন্য ছিল?"
+    ],
+    "lessonEn": "Look at what your deeds rest on and mend it while you can; who is better guided is for your Lord to say, for He knows best.",
+    "lessonBn": "আপনার আমল কিসের উপর দাঁড়িয়ে আছে তা দেখুন, সময় থাকতে শুধরে নিন; কে বেশি সঠিক পথে, সে কথা আপনার রবের, কারণ তিনিই সবচেয়ে ভালো জানেন।"
   }
 };
 
