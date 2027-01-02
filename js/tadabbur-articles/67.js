@@ -2063,6 +2063,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "67:27": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Asking When to Seeing",
+          "bn": "‘কবে’ থেকে চোখের দেখা"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma ra'awhu zulfatan si'at wujuhu lladhina kafaru wa-qila hadha lladhi kuntum bihi tadda'un: but when they see it close, the faces of those who disbelieve are grieved, and it is said, this is what you used to call for. Two verses earlier they had asked when the promise would come. In 67:26, which has its own reflection, they were told that the knowledge is with Allah. This verse gives no date either. It goes straight to the moment when a date no longer matters.",
+            "bn": "ফালাম্মা রাআওহু যুলফাতান সীআত উজূহুল্লাযীনা কাফারূ ওয়া কীলা হাযাল্লাযী কুনতুম বিহী তাদ্দাঊন। অর্থ: অতঃপর যখন তারা তা কাছে দেখবে, কাফিরদের চেহারা বিষণ্ন হয়ে যাবে, আর বলা হবে, এ-ই তো তা, যা তোমরা ডাকতে। দুই আয়াত আগে তারা জানতে চেয়েছিল ওয়াদাটা কবে আসবে। ৬৭:২৬ আয়াতে জবাব এসেছে, সে জ্ঞান আল্লাহর কাছে; সেই আয়াতের আলাদা আলোচনা আছে। এ আয়াতও কোনো তারিখ দেয় না। সোজা নিয়ে যায় সেই মুহূর্তে, যখন তারিখের আর কোনো দাম থাকে না।"
+          },
+          {
+            "en": "Thirteen Arabic words hold three things: a sight, a change in the face, and a sentence spoken. Almost every one of them has been explained in more than one way. What exactly do they see? Is zulfa nearness, or presence, or plain sight? Who speaks? And is the last word about something they asked for, or something they denied? The commentaries read here agree on the outline and differ on these points, so the sections below take them one at a time and leave open what the commentators leave open.",
+            "bn": "তেরোটি আরবি শব্দে তিনটি জিনিস ধরা আছে: একটা দৃশ্য, চেহারার বদলে যাওয়া, আর একটা উচ্চারিত বাক্য। এর প্রায় প্রতিটির ব্যাখ্যা এসেছে একাধিক। তারা ঠিক কী দেখে? যুলফা মানে কি কাছে আসা, নাকি হাজির হওয়া, নাকি চোখের সামনে দেখা? কথাটা কে বলে? আর শেষ শব্দে কি তাদের চাওয়া কিছুর কথা, নাকি অস্বীকার করা কিছুর কথা? এখানে দেখা তাফসীরগুলো মূল ছবিটি নিয়ে একমত, মতভেদ এসব প্রশ্নে। নিচে তাই একটি একটি করে দেখা হবে, আর তাফসীরকারেরা যা খোলা রেখেছেন তা খোলাই থাকবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Zulfa: Near, Present, Plain",
+          "bn": "যুলফা: কাছে, হাজির, চোখের সামনে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi calls zulfa a verbal noun used in the sense of muzdalif, something that has drawn near, and he credits Mujahid with the gloss 'near'. At-Tabari relates Mujahid's words with a chain: qad iqtaraba, it has come close. Ibn Kathir, as-Sa'di, al-Baghawi and al-Muyassar all write the same plain word, qariban. The root is the one behind the Garden that is brought near in 26:90 and 50:31, where the reflections follow it at length. There the nearness is a welcome. Here the same root carries dread.",
+            "bn": "কুরতুবীর ভাষায় যুলফা একটি ক্রিয়ামূল, এখানে এসেছে মুযদালিফ অর্থে, অর্থাৎ যা কাছে এসে গেছে। ‘কাছে’ অর্থটি তিনি মুজাহিদের নামে আনেন। তাবারী মুজাহিদের কথাটি সনদসহ বর্ণনা করেন: কাদিকতারাবা, তা কাছে এসে পড়েছে। ইবন কাসীর, সা'দী, বাগাভী ও মুয়াসসার সবাই লেখেন একই সহজ শব্দ, কারীবান। ২৬:৯০ ও ৫০:৩১ আয়াতে জান্নাত কাছে আনার কথাও এসেছে এই ধাতু থেকেই, সেখানকার আলোচনায় তা বিস্তারিত আছে। সেখানে কাছে আসা মানে অভ্যর্থনা। এখানে একই ধাতু বয়ে আনে আতঙ্ক।"
+          },
+          {
+            "en": "Al-Hasan moves from distance to eyesight. Asked about the phrase by Abu Raja', he answered with one word, mu'ayana, seeing face to face, and al-Qurtubi gives his gloss as 'iyanan, before the eyes. Qatada speaks in the same way in at-Tabari: what they saw with their own eyes of Allah's punishment. Ibn Zayd goes a step further and explains zulfa as hadir, present: the punishment has already arrived among them. At-Tabari's own paraphrase joins the first two, near, and seen by them directly.",
+            "bn": "হাসান দূরত্ব থেকে সরে আসেন চোখের দেখায়। আবু রাজা তাঁকে এই অংশ নিয়ে জিজ্ঞেস করলে তিনি একটি শব্দে উত্তর দেন: মুআইয়ানা, সামনাসামনি দেখা। কুরতুবী তাঁর ব্যাখ্যা আনেন ইয়ানান শব্দে, চোখের সামনে। তাবারীর বর্ণনায় কাতাদাও এভাবেই বলেন: আল্লাহর শাস্তির যা তারা নিজের চোখে দেখল। ইবন যায়দ আরও এক ধাপ এগিয়ে যুলফার অর্থ করেন হাযির, উপস্থিত; শাস্তি তাদের কাছে এসেই গেছে। তাবারীর নিজের ব্যাখ্যায় প্রথম দুটি একসঙ্গে মেলে: কাছে, আর তারা তা সরাসরি দেখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Small Pronoun, Five Answers",
+          "bn": "ছোট্ট সর্বনাম, পাঁচটি উত্তর"
+        },
+        "p": [
+          {
+            "en": "They see 'it', and the verse does not stop to name it. Most commentators, say both al-Qurtubi and al-Baghawi, take it as the punishment of the Hereafter. At-Tabari, as-Sa'di and al-Muyassar also write 'the punishment', as-Sa'di placing it on the Day of recompense. Mujahid, in the same two books that report the majority, says it is the punishment at Badr, so that the sight belongs to this world. Al-Qurtubi and al-Baghawi record his view beside the other without arguing against it.",
+            "bn": "তারা ‘তা’ দেখে, কিন্তু সেটা কী, আয়াত থেমে তার নাম বলে না। কুরতুবী ও বাগাভী দুজনেই জানান, বেশির ভাগ মুফাসসিরের মতে এ হলো আখিরাতের শাস্তি। তাবারী, সা'দী ও মুয়াসসারও লেখেন ‘শাস্তি’, আর সা'দী একে রাখেন প্রতিদানের দিনে। যে দুই কিতাবে অধিকাংশের মত আছে, সেখানেই মুজাহিদের কথা আছে যে এ হলো বদরের শাস্তি। তাহলে দেখাটা এই দুনিয়ারই। কুরতুবী ও বাগাভী তাঁর মতটি অন্যটির পাশে রেখে দেন, এর বিরুদ্ধে কোনো যুক্তি তোলেন না।"
+          },
+          {
+            "en": "Al-Qurtubi adds two more answers. Under 'it is said', they see the gathering they were promised, now near them, and he notes that the word tuhsharun, you will be gathered, supports it; that word closes 67:24. Then he cites Ibn 'Abbas (RA): when they saw their evil deeds near. Ibn Kathir's wording is broader than any single item. The Resurrection has risen, the disbelievers witness it, and they see that the matter was close all along. Punishment, battle, gathering, deeds, the Day itself: the verse's small pronoun has carried them all.",
+            "bn": "কুরতুবী আরও দুটি উত্তর যোগ করেন। ‘বলা হয়’ বলে তিনি জানান, তারা দেখে ওয়াদা করা সেই হাশর, যা এখন তাদের কাছে। এর পক্ষে তিনি তুহশারূন শব্দটির কথা বলেন, তোমাদের সমবেত করা হবে; ৬৭:২৪ আয়াত শেষ হয়েছে এই শব্দেই। এরপর তিনি আনেন ইবন আব্বাস (রাঃ)-এর কথা: যখন তারা নিজেদের মন্দ আমল কাছে দেখল। ইবন কাসীরের ভাষা কোনো একটি জিনিসে আটকে থাকে না। কিয়ামত কায়েম হয়েছে, কাফিররা তা দেখছে, আর বুঝছে যে ব্যাপারটা আসলে কাছেই ছিল। শাস্তি, যুদ্ধ, হাশর, আমল, স্বয়ং সেই দিন: আয়াতের ছোট্ট সর্বনামটি এ সবকিছুরই ভার বয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Long Awaited, Then Here",
+          "bn": "দেরি যতই হোক, আসবেই"
+        },
+        "p": [
+          {
+            "en": "Why should they be shaken by something they had been told about so often? Ibn Kathir answers with a rule: kullu ma huwa atin atin wa-in tala zamanuh, all that is coming will come, even if its time is long. Perhaps the wait had felt to them like a proof that nothing was there. When what they denied takes place it grieves them, he says, because they know what evil awaits them, and there comes to them from Allah's command what had never been in their minds or their reckoning.",
+            "bn": "যে কথা এতবার শোনানো হয়েছে, তা দেখে তারা এমন ভেঙে পড়বে কেন? ইবন কাসীর উত্তর দেন এক নিয়ম দিয়ে: কুল্লু মা হুয়া আতিন আতিন ওয়া ইন তালা যামানুহ, যা আসার তা আসবেই, সময় যত লম্বাই হোক। অপেক্ষাটাকেই তারা হয়তো ধরে নিয়েছিল কিছু না থাকার প্রমাণ। যা তারা অস্বীকার করত তা যখন ঘটে যায়, তখন তারা কষ্ট পায়। কারণ হিসেবে তিনি বলেন, তারা জানে সেখানে কী মন্দ অপেক্ষা করছে, আর আল্লাহর হুকুমে এমন কিছু এসে পড়ে যা তাদের মনেও ছিল না, হিসাবেও ছিল না।"
+          },
+          {
+            "en": "He sets 39:47 and 39:48 beside the verse: there will appear to them from Allah what they had not been reckoning, the evils of what they earned will appear to them, and what they used to mock will surround them. As-Sa'di draws the same line between two places. Their denial and their self-deception about the promise, he says, had room only while they were in the world. Once the Day of recompense comes and they see the punishment near, that room is gone, and the matter has become clear to them.",
+            "bn": "আয়াতটির পাশে তিনি রাখেন ৩৯:৪৭ ও ৩৯:৪৮। সেখানে আছে, আল্লাহর পক্ষ থেকে তাদের সামনে এমন কিছু প্রকাশ পাবে যা তারা হিসাবেই ধরেনি, তাদের কামাইয়ের মন্দ দিকগুলো প্রকাশ হয়ে পড়বে, আর যা নিয়ে তারা ঠাট্টা করত তা-ই তাদের ঘিরে ধরবে। সা'দীও একই দাগ টানেন দুই জায়গার মাঝখানে। তাঁর কথায়, ওয়াদা নিয়ে তাদের অস্বীকার আর আত্মপ্রতারণার জায়গা ছিল কেবল দুনিয়ায় থাকা পর্যন্ত। প্রতিদানের দিন এলে, শাস্তি কাছে দেখা গেলে, সে জায়গা আর থাকে না। ব্যাপারটা তাদের কাছে পরিষ্কার হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Si'at: Grief Reaches the Face",
+          "bn": "সীআত: মনের কষ্ট মুখে"
+        },
+        "p": [
+          {
+            "en": "The verse does not say that they were grieved. It says that their faces were. At-Tabari explains si'at as Allah bringing distress by this upon the faces of the disbelievers. Az-Zajjaj, in al-Qurtubi, says the distress became plain in them: that punishment grieved them, and a mark pointing to their disbelief showed on their faces. Al-Muyassar names what showed as humiliation and gloom. As-Sa'di starts further in. It grieved and appalled them and shook their hearts, and because of that their faces changed.",
+            "bn": "আয়াত বলে না যে তারা কষ্ট পেল। বলে, কষ্ট পেল তাদের চেহারা। তাবারীর ব্যাখ্যায় সীআত মানে, আল্লাহ এর মাধ্যমে কাফিরদের চেহারায় কষ্ট এনে দিলেন। কুরতুবীর উদ্ধৃতিতে যাজ্জাজ বলেন, কষ্টটা তাদের চেহারায় ফুটে উঠল; সেই শাস্তি তাদের পীড়া দিল, আর মুখে দেখা দিল এমন এক ছাপ, যা তাদের কুফরের দিকে ইঙ্গিত করে। মুখে যা ফুটে উঠল, মুয়াসসার তার নাম দেয় লাঞ্ছনা ও বিষণ্নতা। সা'দী শুরু করেন আরও ভেতর থেকে। ব্যাপারটা তাদের পীড়া দিল, আতঙ্কিত করল, অন্তর কাঁপিয়ে দিল, আর তাতেই বদলে গেল চেহারা।"
+          },
+          {
+            "en": "Al-Baghawi says the faces darkened and gloom lay on them, and al-Qurtubi compares 3:106, the Day when some faces will be bright and some dark. Neither is speaking of the colour a person is born with. This is a state that comes over a face on that Day, and nothing here allows contempt for anyone's skin; the reflection on 80:40 says more on this. A face is also where a secret is hard to keep. That last remark is ours, but it fits as-Sa'di's order, heart first and then face.",
+            "bn": "বাগাভী বলেন, চেহারাগুলো কালো হয়ে গেল, তার উপর নেমে এল বিষাদ। কুরতুবী তুলনা টানেন ৩:১০৬ আয়াতের সঙ্গে, যেদিন কিছু চেহারা উজ্জ্বল হবে আর কিছু চেহারা কালো। মানুষ যে রং নিয়ে জন্মায়, দুজনের কেউ তার কথা বলছেন না। এ এমন এক অবস্থা যা সেদিন মুখের উপর নেমে আসবে। কারও গায়ের রংকে তুচ্ছ করার কোনো সুযোগ এখানে নেই; ৮০:৪০ আয়াতের আলোচনায় এ নিয়ে আরও কথা আছে। গোপন কথা লুকিয়ে রাখা সবচেয়ে কঠিন মুখের পক্ষেই। শেষ কথাটি আমাদের, তবে সা'দীর ক্রমের সঙ্গে মেলে: আগে অন্তর, তারপর চেহারা।"
+          },
+          {
+            "en": "The word is also recited in two ways. Al-Qurtubi reports that Nafi', Ibn 'Amir and al-Kisa'i gave its first letter ishmam, a trace of the u vowel, while the others read it with a plain i. He explains both: whoever brought in the u was looking to the word's origin, and the rest left it out for lightness on the tongue. He mentions no difference in meaning. Either way the faces are acted upon; as he puts it, distress was done to them.",
+            "bn": "শব্দটি পড়াও হয় দুভাবে। কুরতুবী জানান, নাফি, ইবন আমির ও কিসাঈ প্রথম অক্ষরে ইশমাম করেছেন, অর্থাৎ পেশের একটু আভাস দিয়েছেন। বাকিরা পড়েছেন সোজা যের দিয়ে। দুটিরই কারণ তিনি বলেন: যাঁরা পেশের আভাস এনেছেন তাঁরা শব্দের মূল রূপের দিকে তাকিয়েছেন, আর বাকিরা তা ছেড়েছেন উচ্চারণ সহজ রাখতে। অর্থের কোনো তফাতের কথা তিনি বলেননি। দুভাবেই চেহারার উপর কিছু একটা ঘটানো হয়েছে; তাঁর ভাষায়, চেহারাগুলোতে কষ্ট এনে দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sentence Without a Named Speaker",
+          "bn": "কথাটা কার, আয়াত বলেনি"
+        },
+        "p": [
+          {
+            "en": "Wa-qila, and it is said: the verse does not tell us by whom. At-Tabari supplies the speaker: Allah said to them. Al-Baghawi names the khazana, the keepers. Ibn Kathir keeps the verb without a speaker, yuqalu lahum, it is said to them, and tells us the tone instead: by way of reproach and rebuke. As-Sa'di and al-Muyassar likewise speak of rebuke and name no one. The two named answers stand side by side in these books, and none of them weighs one against the other.",
+            "bn": "ওয়া কীলা, আর বলা হবে। কে বলবে, আয়াত তা জানায় না। তাবারী বক্তার কথা জানিয়ে দেন: আল্লাহ তাদের বললেন। বাগাভী নাম নেন খাযানার, অর্থাৎ প্রহরীদের। ইবন কাসীর ক্রিয়াটি রাখেন বক্তা ছাড়াই, ইউকালু লাহুম, তাদের বলা হবে। তবে সুরটা তিনি জানিয়ে দেন: ধমক ও তিরস্কারের সুর। সা'দী ও মুয়াসসারও তিরস্কারের কথা বলেন, কারও নাম নেন না। নাম ধরা উত্তর দুটি এসব কিতাবে পাশাপাশি আছে, কেউ একটিকে অন্যটির সঙ্গে মিলিয়ে বিচার করেননি।"
+          },
+          {
+            "en": "What is said is very short, and it begins by pointing: hadha, this. As we read it, no new information is given. They had been told of this thing already, and the sentence only joins what they see to what they used to say. As-Sa'di fills it out: today you have seen it with your own eyes, the matter has become clear to you, and your ties have been cut. The rebuke needs no list of charges, because their own words are enough.",
+            "bn": "কথাটা খুব ছোট, আর শুরু হয় আঙুল তুলে দেখানো দিয়ে: হাযা, এই যে। আমরা যেভাবে বুঝি, এখানে নতুন কোনো খবর দেওয়া হচ্ছে না। এ কথা তাদের আগেই শোনানো হয়েছিল। বাক্যটি শুধু চোখের দেখার সঙ্গে জুড়ে দেয় তাদের পুরোনো মুখের কথা। সা'দী সেটি ভরে দেন এভাবে: আজ তোমরা তা নিজের চোখে দেখলে, ব্যাপারটা তোমাদের কাছে পরিষ্কার হলো, আর তোমাদের সব সম্পর্কসূত্র ছিঁড়ে গেল। এ তিরস্কারে অভিযোগের লম্বা তালিকা লাগে না, তাদের নিজের কথাই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Called For, or Called False?",
+          "bn": "ডেকেছিল, নাকি অস্বীকার করেছিল?"
+        },
+        "p": [
+          {
+            "en": "Everything turns on the last word, tadda'un. Al-Farra', quoted by al-Qurtubi, derives it from du'a, calling or asking, and al-Qurtubi says most scholars hold this: you used to wish for it and ask for it. At-Tabari has, this is the punishment that you used to mention to your Lord, asking Him to hurry it for you, and he relates from Ibn Zayd that it means their demand for haste. Ibn Kathir and al-Muyassar explain it by the same haste, and al-Baghawi by asking and wishing that it be hurried.",
+            "bn": "সবকিছু ঘুরছে শেষ শব্দটি ঘিরে: তাদ্দাঊন। কুরতুবীর উদ্ধৃতিতে ফাররা একে আনেন দুআ থেকে, অর্থাৎ ডাকা বা চাওয়া। কুরতুবী বলেন, বেশির ভাগ আলিমের মত এটাই: তোমরা এর আকাঙ্ক্ষা করতে, এটা চাইতে। তাবারীর কথায়, এ সেই শাস্তি যার কথা তোমরা তোমাদের রবের কাছে বলতে, যেন তিনি তা তাড়াতাড়ি এনে দেন। ইবন যায়দ থেকে তিনি বর্ণনা করেন, এ হলো তাদের তাড়াহুড়ার দাবি। ইবন কাসীর ও মুয়াসসারও সেই তাড়াহুড়া দিয়েই ব্যাখ্যা করেন, আর বাগাভী বলেন চাওয়া ও আকাঙ্ক্ষার কথা, যেন তা জলদি আসে।"
+          },
+          {
+            "en": "Al-Qurtubi also cites Ibn 'Abbas (RA) for a different sense: tukadhdhibun, you used to deny. Az-Zajjaj explains how the words can bear it: this is the thing on account of which you used to claim falsehoods and tales. Here the verb is heard as claiming, not as calling. As-Sa'di words the rebuke the same way, this is what you used to deny. So one group hears an old request handed back, and the other an old denial answered. In the lives of those who mocked, the two could easily have been one sentence, though that remark is ours.",
+            "bn": "কুরতুবী ইবন আব্বাস (রাঃ) থেকে অন্য একটি অর্থও আনেন: তুকাযযিবূন, তোমরা একে মিথ্যা বলে উড়িয়ে দিতে। শব্দটি কীভাবে এ অর্থ দেয়, যাজ্জাজ তা বোঝান: এ সেই জিনিস, যার কারণে তোমরা নানা বাতিল কথা আর গল্প দাবি করতে। এখানে ক্রিয়াটি শোনা হচ্ছে দাবি করা অর্থে, ডাকা অর্থে নয়। সা'দীও তিরস্কারটি এভাবেই লেখেন: এ-ই তো তা, যা তোমরা অস্বীকার করতে। একদল তাই শোনেন পুরোনো এক চাওয়া ফেরত আসতে, অন্যদল শোনেন পুরোনো এক অস্বীকারের জবাব। যারা ঠাট্টা করত, তাদের মুখে এ দুটি কথা হয়তো এক বাক্যেই মিশে থাকত; এ মন্তব্যটুকু অবশ্য আমাদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Doubled Letter, a Repeated Cry",
+          "bn": "দালের তাশদীদ, বারবার ডাকা"
+        },
+        "p": [
+          {
+            "en": "Most reciters double the letter dal, tadda'un. Ya'qub read it light, tad'un, and so, al-Qurtubi and at-Tabari report, did Qatada and ad-Dahhak. At-Tabari himself holds to the doubled form, as the reading of the reciters of the great cities. Al-Baghawi says the two mean the same. An-Nahhas agrees, comparing other Arabic verbs that exist in both shapes, but he hears one shade of difference: the longer form suggests a thing done time after time, while the shorter covers little and much alike.",
+            "bn": "বেশির ভাগ কারী দাল অক্ষরে তাশদীদ দিয়ে পড়েন, তাদ্দাঊন। ইয়াকুব পড়েছেন হালকা করে, তাদঊন। কুরতুবী ও তাবারী জানান, কাতাদা ও দাহহাকও এভাবে পড়েছেন। তাবারী নিজে তাশদীদের পাঠই ধরেন, কারণ বড় বড় শহরের কারীদের পাঠ এটি। বাগাভী বলেন, দুটির অর্থ একই। নাহহাসও একমত, তিনি এমন আরও আরবি ক্রিয়ার তুলনা দেন যেগুলো দুই রূপেই চলে। তবে একটা সূক্ষ্ম তফাত তাঁর কানে বাজে: লম্বা রূপটিতে বারবার করার ইঙ্গিত আছে, আর ছোট রূপটি অল্প ও বেশি দুটোর জন্যই খাটে।"
+          },
+          {
+            "en": "Did they really call for it? Two sentences preserved in the Qur'an are brought as examples. In al-Qurtubi, Qatada points to 38:16, where they ask their Lord to hurry their share, and ad-Dahhak to 8:32, where they pray for stones from the sky if this is the truth. In at-Tabari it is Qatada who, after reciting the light form, says they used to call for the punishment and then recites 8:32. Each of those verses has its own reflection. Here they come back as evidence, in the speakers' own words.",
+            "bn": "তারা কি সত্যিই তা ডেকেছিল? কুরআনে রক্ষিত দুটি কথা উদাহরণ হিসেবে আনা হয়। কুরতুবীর কিতাবে কাতাদা দেখান ৩৮:১৬, যেখানে তারা রবের কাছে নিজেদের অংশ তাড়াতাড়ি চায়। দাহহাক দেখান ৮:৩২, যেখানে তারা বলে, এ যদি সত্য হয় তবে আকাশ থেকে পাথর নামুক। তাবারীর কিতাবে আবার কাতাদাই হালকা পাঠটি পড়ে বলেন, তারা শাস্তিকে ডাকত, তারপর তিলাওয়াত করেন ৮:৩২। আয়াত দুটির আলাদা আলোচনা আছে। এখানে তারা ফিরে আসে সাক্ষ্য হয়ে, বক্তাদের নিজেদের মুখের কথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking for the Better Thing",
+          "bn": "চাইতে হলে ভালোটা চাই"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse, and none reports an occasion for it. Two general narrations, not tied to it, show a different kind of asking. In at-Tirmidhi (3514), who grades it sahih, al-'Abbas (RA) twice asks the Prophet ﷺ what he should ask of Allah, and both times the answer is 'afiya, well-being; the wording is in the reflection on 12:33. In Muslim (2739), the Prophet ﷺ himself seeks refuge from Allah's sudden punishment, in words given at 7:91.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে হাদীস জোড়েনি, নাযিলের কোনো উপলক্ষও জানায়নি। দুটি সাধারণ বর্ণনা আছে, এ আয়াতের সঙ্গে বাঁধা নয়, তবে তাতে অন্য রকম এক চাওয়া দেখা যায়। তিরমিযী (৩৫১৪) যে হাদীসকে সহীহ বলেছেন, সেখানে আব্বাস (রাঃ) নবী ﷺ-কে দুবার জিজ্ঞেস করেন আল্লাহর কাছে কী চাইবেন, আর দুবারই উত্তর আসে আফিয়াত; কথাগুলো আছে ১২:৩৩ আয়াতের আলোচনায়। মুসলিমের (২৭৩৯) বর্ণনায় নবী ﷺ নিজেই আল্লাহর আকস্মিক শাস্তি থেকে আশ্রয় চান; সেই শব্দগুলো ৭:৯১ আয়াতের আলোচনায় দেওয়া আছে।"
+          },
+          {
+            "en": "The verse describes people who met a clear warning with denial and mockery, and what they will see and hear. It licenses nothing against any living person or community. It gives no one the right to read disbelief in a sad face, or to tell another that his punishment is near. How anyone's life will end is known to Allah, and while life lasts the way back to Him is open. The verse is better used as a question put to oneself.",
+            "bn": "আয়াতটি এমন লোকদের বর্ণনা দেয়, যারা স্পষ্ট সতর্কবাণীর জবাব দিয়েছিল অস্বীকার আর ঠাট্টায়; আর বলে তারা কী দেখবে, কী শুনবে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কারও মলিন মুখ দেখে তাতে কুফর খুঁজে বের করার অধিকার কেউ পায় না, কাউকে ‘তোমার শাস্তি কাছে’ বলারও না। কার জীবন কীভাবে শেষ হবে তা আল্লাহ জানেন, আর জীবন থাকতে তাঁর দিকে ফেরার পথ খোলা। আয়াতটি বরং নিজেকে করা প্রশ্ন হিসেবেই বেশি কাজে লাগে।"
+          },
+          {
+            "en": "What am I calling for, by what I say and by how I live? People call things down in anger, joke about the grave, and put off repentance as though the distance were guaranteed. Ibn Kathir's rule works in both directions: all that is coming will come, and that includes the mercy Allah has promised to those who turn to Him. The sight in this verse has not reached us yet. So let the asking change now, from 'when will it be?' to 'my Lord, make me ready, and keep me safe'.",
+            "bn": "আমার কথা দিয়ে, আমার চলা দিয়ে আমি কী ডেকে আনছি? মানুষ রাগের মাথায় নিজের উপর বিপদ ডেকে আনে, কবর নিয়ে ঠাট্টা করে, তওবা পিছিয়ে দেয়, যেন দূরত্বটা পাকা হয়ে আছে। ইবন কাসীরের নিয়মটি দুদিকেই খাটে: যা আসার তা আসবেই, আর তার মধ্যে আছে সেই রহমতও, যার ওয়াদা আল্লাহ দিয়েছেন তাঁর দিকে ফিরে আসা মানুষকে। এ আয়াতের দৃশ্য এখনো আমাদের সামনে আসেনি। চাওয়াটা তাই এখনই বদলাক। ‘কবে হবে?’ না বলে বলি, হে আমার রব, আমাকে প্রস্তুত করুন, আমাকে নিরাপদ রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "67:28": {
     "sections": [
       {

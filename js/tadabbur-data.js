@@ -79899,6 +79899,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not let nearness and ease decide which good you follow; and when you hold back, tell Allah the real reason before you offer people a better-sounding one.",
     "lessonBn": "কোন নেক কাজে এগোবেন, কাছের আর সহজ হওয়া যেন তা ঠিক করে না দেয়। আর পিছিয়ে গেলে মানুষকে সাজানো কারণ শোনানোর আগে আসল কারণটা আল্লাহর কাছে বলুন।"
+  },
+  "67:27": {
+    "reflectionEn": "When is this promise, they had asked, as if a thing without a date could not be true. Here the asking is over. It stands close, and no one needs to describe it any more. Their faces answer before their tongues do: grief settles on them, and it is said, this is what you used to call for. Some hear in that last word their old demand that it be hurried; others hear their old denial. Either way, something said lightly has come back as something seen. I have my own light words about the grave, and my own long list of things for later. The Day is still out of my sight today, and that is mercy. What would I want to have asked for, before I see it?",
+    "reflectionBn": "এ ওয়াদা কবে, তারা জিজ্ঞেস করেছিল। ভাবখানা এমন, তারিখ না থাকলে কথাটা যেন সত্যই হতে পারে না। এখানে এসে সেই জিজ্ঞাসা শেষ। তা এখন একেবারে কাছে, কাউকে আর বর্ণনা করে বোঝাতে হয় না। মুখ খোলার আগেই জবাব দেয় তাদের চেহারা। সেখানে বিষাদ নেমে আসে, আর বলা হয়: এ-ই তো সেই জিনিস, যা তোমরা ডেকে ফিরতে। শেষ শব্দটিতে কেউ শোনেন তাদের পুরোনো দাবি, জিনিসটা তাড়াতাড়ি আসুক। কেউ শোনেন তাদের পুরোনো অস্বীকার। যেভাবেই পড়ি, হালকা মুখে বলা কথা ফিরে এসেছে চোখে দেখা জিনিস হয়ে। কবর নিয়ে আমারও কিছু হালকা কথা আছে, আর আছে ‘পরে করব’ বলে জমিয়ে রাখা লম্বা তালিকা। সেই দিন আজও আমার চোখের আড়ালে, এটুকুই রহমত। দেখে ফেলার আগে কোন জিনিসটা চেয়ে রাখলে ভালো হতো?",
+    "pointsEn": [
+      "What have I said lightly about death, the grave or the Hereafter that I would not want repeated to me on that Day?",
+      "Which command of Allah am I treating as distant only because I cannot see its outcome yet?",
+      "When I am angry or worn out, what do I call down on myself, and what could I ask for instead?",
+      "If someone who loves me read my face today, what would it tell them about the state of my heart?",
+      "What one thing would I settle this week if I knew how near the meeting was?"
+    ],
+    "pointsBn": [
+      "মৃত্যু, কবর বা আখিরাত নিয়ে হালকা মুখে এমন কী বলেছি, যা সেদিন আমাকে আবার শোনানো হোক তা চাইব না?",
+      "আল্লাহর কোন হুকুমকে আমি দূরের ব্যাপার ভাবছি, শুধু এই কারণে যে এর ফল এখনো চোখে দেখিনি?",
+      "রাগে বা ক্লান্তিতে আমি নিজের উপর কী ডেকে আনি? তার বদলে কী চাইতে পারতাম?",
+      "যে আমাকে ভালোবাসে, সে আজ আমার মুখের দিকে তাকালে আমার মনের কোন অবস্থাটা পড়তে পারত?",
+      "সাক্ষাৎ কত কাছে তা জানা থাকলে এ সপ্তাহেই কোন একটা ব্যাপার মিটিয়ে ফেলতাম?"
+    ],
+    "lessonEn": "Take the promise of the Hereafter seriously while it is still unseen, and ask Allah now for mercy and well-being, so that you are not grieved then by what you took lightly.",
+    "lessonBn": "আখিরাতের ওয়াদা চোখের আড়ালে থাকতেই তাকে গুরুত্ব দিন, আর আল্লাহর কাছে এখনই রহমত ও আফিয়াত চান, যাতে একদিন যাকে হালকা ভেবেছিলেন তা দেখে সেদিন বিষাদে পড়তে না হয়।"
   }
 };
 
