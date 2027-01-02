@@ -8467,6 +8467,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:86": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Claim of Ownership Denied",
+          "bn": "যে মালিকানা কারও নেই"
+        },
+        "p": [
+          {
+            "en": "The previous verse, 43:85, said that the kingdom of the heavens and the earth is Allah's. This verse turns to those whom people were calling on beside Him and says what they do not hold: wa-la yamliku alladhina yad'una min dunihi ash-shafa'ah, and those whom they call on besides Him do not own intercession. Then comes an exception, illa man shahida bi-l-haqqi wa-hum ya'lamun, except whoever testified to the truth, and they know. Ibn Kathir's gloss on the denial is short: they are not able to intercede for them.",
+            "bn": "আগের আয়াত ৪৩:৮৫ বলেছে, আসমান ও জমিনের রাজত্ব আল্লাহর। এ আয়াত তাকায় তাদের দিকে, আল্লাহকে ছেড়ে মানুষ যাদের ডাকত, আর জানিয়ে দেয় তাদের হাতে কী নেই: ওয়ালা ইয়ামলিকুল্লাযীনা ইয়াদঊনা মিন দূনিহিশ শাফাআহ, আল্লাহকে ছেড়ে তারা যাদের ডাকে, সুপারিশের মালিক তারা নয়। এরপর আসে ব্যতিক্রম: ইল্লা মান শাহিদা বিলহাক্কি ওয়া হুম ইয়ালামূন, তবে যে সত্যের সাক্ষ্য দিয়েছে, আর তারা জানে। না-সূচক অংশটির ব্যাখ্যা ইবন কাসীর দেন অল্প কথায়: তাদের জন্য সুপারিশ করার সামর্থ্য ওদের নেই।"
+          },
+          {
+            "en": "The Qur'an returns to this subject elsewhere. In 19:87 the exception is for whoever took a covenant with the Most Merciful, in 39:44 all intercession is His, and in 53:26 the angels' pleading avails only after His leave. Those reflections carry the wider subject, as do the ones on 2:255 and 21:28. Here we keep to the words of 43:86 itself: a testimony, and the knowledge behind it. The next verse, 43:87, then puts a question to the callers themselves.",
+            "bn": "কুরআন এ প্রসঙ্গে কয়েক জায়গায় ফিরে আসে। ১৯:৮৭ আয়াতে ব্যতিক্রম সে, যে দয়াময়ের কাছ থেকে অঙ্গীকার নিয়েছে। ৩৯:৪৪ বলে, সমস্ত সুপারিশ আল্লাহর। ৫৩:২৬ বলে, তাঁর অনুমতির আগে ফেরেশতাদের সুপারিশও কোনো কাজে আসে না। বড় আলোচনাটা আছে ওই আয়াতগুলোর লেখায়, আর ২:২৫৫ ও ২১:২৮ আয়াতের লেখাতেও। এখানে আমরা থাকব ৪৩:৮৬ আয়াতের নিজের শব্দের কাছে: একটা সাক্ষ্য, আর তার পেছনের জানা। পরের আয়াত ৪৩:৮৭ প্রশ্ন রাখে যারা ডাকত, খোদ তাদেরই সামনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names Behind the Calling",
+          "bn": "কাদের ডাকা হতো"
+        },
+        "p": [
+          {
+            "en": "Who were they calling on? Mujahid, whose gloss at-Tabari carries through Ibn Abi Najih, names three: 'Isa (AS), 'Uzayr and the angels. Al-Qurtubi and al-Baghawi mention the same three. Ibn Kathir reads the phrase another way, as the idols and images. As-Sa'di makes it as wide as it can go: everyone who is called on besides Allah, the prophets, the angels and others. So some of these readings point to honoured servants of Allah, and another to carved figures.",
+            "bn": "তারা ডাকত কাদের? মুজাহিদ তিনটি নাম বলেন: ঈসা (আঃ), উযাইর আর ফেরেশতারা। ইবন আবী নাজীহের সূত্রে তাবারী তাঁর এ ব্যাখ্যা বর্ণনা করেছেন। কুরতুবী ও বাগাভীও এই তিনের কথা বলেন। ইবন কাসীর পড়েন অন্যভাবে, তাঁর কাছে এরা মূর্তি ও প্রতিমা। সা'দী কথাটাকে যতদূর যায় ততদূর ছড়িয়ে দেন: আল্লাহকে ছেড়ে যাকেই ডাকা হয়, নবীরা, ফেরেশতারা, অন্যরাও। তাহলে এক ব্যাখ্যায় শব্দগুলো আল্লাহর সম্মানিত বান্দাদের দিকে যায়, আরেক ব্যাখ্যায় যায় হাতে গড়া মূর্তির দিকে।"
+          },
+          {
+            "en": "At-Tabari weighs the reports and declines to narrow the phrase. The verse, he says, did not single out some of those who were worshipped, so it covers all whom Quraysh worshipped besides Allah on the day it came down, and others as well. Some of those people worshipped gods they had taken, and some the angels and others. All are inside the opening words, and the exception then says who stands apart.",
+            "bn": "তাবারী বর্ণনাগুলো যাচাই করেন, কিন্তু কথাটাকে ছোট করে আনতে রাজি হন না। তাঁর যুক্তি, যাদের ইবাদত করা হতো তাদের কয়েকজনকে আয়াত আলাদা করে বেছে নেয়নি। তাই যেদিন এ আয়াত নাযিল হয়, সেদিন আল্লাহকে ছেড়ে কুরাইশ যাদের ইবাদত করত তারা সবাই এর ভেতরে, অন্যরাও। ওই মানুষদের কেউ ইবাদত করত নিজেদের বানানো উপাস্যের, কেউ ফেরেশতাদের ও অন্যদের। সবাই আয়াতের প্রথম কথাটির আওতায় পড়ে। এরপর কে আলাদা, তা বলার ভার থাকে ব্যতিক্রমের উপর।"
+          },
+          {
+            "en": "Al-Qurtubi also passes on, under the words it is said, a story about what occasioned the verse. Some men of Quraysh, an-Nadr ibn al-Harith among them, are said to have declared that they would turn to the angels as the ones to plead for them. He gives no chain and does not say who told it, and the other commentaries read here do not mention it. So it is noted, and nothing is built on it.",
+            "bn": "আয়াতটি কোন ঘটনায় নাযিল হয়েছিল, সে বিষয়ে কুরতুবী 'বলা হয়' কথাটি দিয়ে একটা কাহিনি উল্লেখ করেন। নাদর ইবনুল হারিসসহ কুরাইশের কয়েকজন নাকি বলেছিল, তাদের হয়ে সুপারিশের জন্য তারা ফেরেশতাদেরই ধরবে। কাহিনিটির কোনো সনদ তিনি দেননি, কে বলেছেন তাও জানাননি। এখানে পড়া অন্য তাফসীরগুলোতেও এর উল্লেখ নেই। তাই কথাটা শুধু জানিয়ে রাখা হলো, এর উপর কিছু দাঁড় করানো হলো না।"
+          },
+          {
+            "en": "A word of care belongs here. Nothing in this sentence lowers 'Isa (AS), 'Uzayr or the angels. The calling was done by others, and the verse speaks about that. Earlier the surah called the angels servants of the Most Merciful (43:19) and the son of Maryam a servant on whom Allah bestowed favour (43:59). That honour comes from Him. What the verse denies is that anyone besides Allah holds intercession as a property of his own.",
+            "bn": "এখানে একটা সতর্কতার কথা বলা দরকার। আয়াতের কোনো শব্দ ঈসা (আঃ), উযাইর বা ফেরেশতাদের মর্যাদা কমায় না। ডাকার কাজটা করেছে অন্যরা, আয়াতের কথাও সেটা নিয়েই। এই সূরাতেই এর আগে ফেরেশতাদের বলা হয়েছে দয়াময়ের বান্দা (৪৩:১৯)। মারইয়ামের পুত্রকে বলা হয়েছে এমন এক বান্দা, যাঁর উপর আল্লাহ অনুগ্রহ করেছেন (৪৩:৫৯)। এ তো সম্মান, আর সে সম্মান আল্লাহরই দেওয়া। আয়াত শুধু এটুকু নাকচ করে যে, আল্লাহ ছাড়া আর কেউ সুপারিশকে নিজের সম্পত্তি হিসেবে হাতে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pleaded For, or Pleading",
+          "bn": "যার জন্য, নাকি যে করে"
+        },
+        "p": [
+          {
+            "en": "The exception has been heard in two ways, and the difference rests on a small word, man, whoever. In the first, al-Qurtubi explains, man is in the genitive, as if the verse said: except for whoever testified. Those called on intercede only for a person who testified to the truth and believed with knowledge and insight. He gives this as the view of Sa'id ibn Jubayr and others. Mujahid's gloss in at-Tabari runs the same way. Here the witness is the one pleaded for.",
+            "bn": "ব্যতিক্রমটি দুই ভাবে পড়া হয়েছে। তফাতটা দাঁড়িয়ে আছে ছোট্ট একটা শব্দের উপর: মান, অর্থাৎ 'যে'। প্রথম পাঠে, কুরতুবী বুঝিয়ে দেন, শব্দটি খাফদ (যের) অবস্থায় আছে। আয়াত যেন বলছে: তবে তার জন্য, যে সাক্ষ্য দিয়েছে। যাদের ডাকা হয় তারা সুপারিশ করবে কেবল এমন মানুষের জন্য, যে সত্যের সাক্ষ্য দিয়েছে আর জেনে-বুঝে ঈমান এনেছে। তিনি এটিকে সাঈদ ইবন জুবাইর ও অন্যদের মত বলে জানান। তাবারীর বর্ণনায় মুজাহিদের ব্যাখ্যাও এই দিকে যায়। এখানে সাক্ষ্যদাতার জন্যই সুপারিশ করা হবে।"
+          },
+          {
+            "en": "In the second, man is in the nominative, and the witness himself pleads. At-Tabari carries this from Qatada: the angels, 'Isa (AS) and 'Uzayr were worshipped besides Allah, and they have intercession with Allah and a standing. So those called on do not own intercession, except these witnesses to the truth. Al-Baghawi opens with this reading, gives the other under the words it is said, and states his choice: the first is more correct. Al-Qurtubi records both and does not say which he prefers.",
+            "bn": "দ্বিতীয় পাঠে শব্দটি রাফ (পেশ) অবস্থায়, আর সাক্ষ্যদাতা নিজেই সুপারিশকারী। কাতাদা থেকে তাবারী বর্ণনা করেন: আল্লাহকে ছেড়ে ফেরেশতা, ঈসা (আঃ) ও উযাইরের ইবাদত করা হয়েছে, অথচ আল্লাহর কাছে তাঁদের সুপারিশ আছে, মর্যাদাও আছে। অর্থাৎ যাদের ডাকা হয় তারা সুপারিশের মালিক নয়, তবে এঁরা ছাড়া, কারণ এঁরা সত্যের সাক্ষ্য দিয়েছেন। বাগাভী এই পাঠ দিয়েই শুরু করেন, অন্যটি আনেন 'বলা হয়' কথাটি দিয়ে, আর নিজের পছন্দ জানিয়ে দেন: প্রথমটিই বেশি সঠিক। কুরতুবী দুটোই লেখেন, কোনটি তাঁর পছন্দ তা বলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "By His Leave, in Two Accounts",
+          "bn": "তাঁর অনুমতিতে, দুই বর্ণনায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own choice joins the two halves of the verse. First comes the wide denial: none of those whom the idolaters worship owns intercession with Allah for anyone. Then the exception: those who bear the testimony of truth, affirm the oneness of Allah and keep it purely for Him, upon knowledge and certainty, do own intercession with Him, by His leave. He sets 21:28 beside it. By this exception, he concludes, Allah affirmed for the angels, 'Isa (AS) and 'Uzayr what He denied to the gods and idols.",
+            "bn": "তাবারী যে মতটি নেন, তা আয়াতের দুই অংশকে জুড়ে দেয়। আগে ব্যাপক অস্বীকৃতি: মুশরিকরা যাদের ইবাদত করে, আল্লাহর কাছে কারও জন্য সুপারিশের মালিক তারা কেউ নয়। তারপর ব্যতিক্রম: যারা সত্যের সাক্ষ্য দেয়, জ্ঞান ও ইয়াকীনের সঙ্গে আল্লাহকে এক বলে মানে আর সেই একত্ব শুধু তাঁরই জন্য রাখে, তাঁর অনুমতিতে তারা তাঁর কাছে সুপারিশের মালিক হয়। পাশে তিনি রাখেন ২১:২৮ আয়াতটি। তাঁর উপসংহার, উপাস্য ও মূর্তিদের বেলায় আল্লাহ যা নাকচ করেছেন, এই ব্যতিক্রম দিয়ে ফেরেশতা, ঈসা (আঃ) ও উযাইরের জন্য তা সাব্যস্ত করেছেন।"
+          },
+          {
+            "en": "As-Sa'di looks at the other side of the same scene. None of those called on owns intercession; they intercede only by Allah's leave and only for the person He has approved. For this reason, he says, the verse goes on to mention whoever testified to the truth. Such people benefit from the intercession of the intercessors, are saved from Allah's punishment and gain His reward. At-Tabari's witness speaks for others, and as-Sa'di's is spoken for. In both accounts it is His leave that opens the way.",
+            "bn": "সা'দী একই দৃশ্য দেখেন অন্য পাশ থেকে। যাদের ডাকা হয় তাদের কেউ সুপারিশের মালিক নয়। তারা সুপারিশ করে শুধু আল্লাহর অনুমতিতে, আর শুধু তার জন্য যার প্রতি তিনি সন্তুষ্ট। তাঁর কথায়, এ কারণেই আয়াত এরপর সত্যের সাক্ষ্যদাতার কথা তোলে। সুপারিশকারীদের সুপারিশ এমন মানুষেরই উপকারে আসে, আল্লাহর আযাব থেকে এরাই রেহাই পায়, তাঁর সওয়াবও এরাই পায়। তাবারীর সাক্ষ্যদাতা অন্যের হয়ে কথা বলে, সা'দীর সাক্ষ্যদাতার হয়ে অন্যে বলে। দুই বর্ণনাতেই পথ খোলে আল্লাহর অনুমতিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "But Whoever, or Except Whoever",
+          "bn": "'তবে', নাকি 'ছাড়া'"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir names the exception munqati', cut off from what stands before it, so that illa means but: but whoever testifies to the truth with insight and knowledge, his intercession benefits with Allah, by His leave. That fits the way he read the opening. If those called on are idols and images, a witness to the truth was never one of them, and the sentence has to step outside the group to reach him. The reflection on 15:42 explains the term.",
+            "bn": "ইবন কাসীর এ ব্যতিক্রমকে বলেন মুনকাতি, মানে আগের কথা থেকে বিচ্ছিন্ন। তখন ইল্লা শব্দের অর্থ হয় 'তবে': তবে যে অন্তর্দৃষ্টি ও জ্ঞানের সঙ্গে সত্যের সাক্ষ্য দেয়, আল্লাহর কাছে তাঁর অনুমতিতে তার সুপারিশ কাজে আসে। আয়াতের শুরুটা তিনি যেভাবে পড়েছেন, তার সঙ্গে এটা মেলে। যাদের ডাকা হয় তারা যদি মূর্তি ও প্রতিমা হয়, তাহলে সত্যের সাক্ষ্যদাতা কোনোদিনই তাদের একজন ছিল না। তার কাছে পৌঁছাতে বাক্যকে ওই দলের বাইরে পা রাখতে হয়। পরিভাষাটির ব্যাখ্যা আছে ১৫:৪২ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Al-Qurtubi leaves room for both kinds. He reports a reading in which the ones left without help are the worshippers: no one will intercede for them, but whoever testified to the truth is interceded for, and here too illa means but. Yet the exception may also be connected, he says, because the angels are among those called on, and so the witness can be found inside the group. The grammar follows the choice of people. He also explains those excepted as the believers, when leave is given them.",
+            "bn": "কুরতুবী দুই রকমের জন্যই জায়গা রাখেন। তিনি এমন একটি পাঠের কথা জানান, যেখানে সহায়হীন থাকে উপাসকেরাই: তাদের জন্য কেউ সুপারিশ করবে না, তবে যে সত্যের সাক্ষ্য দিয়েছে তার জন্য করা হবে। এখানেও ইল্লা মানে 'তবে'। আবার তিনি বলেন, ব্যতিক্রমটি যুক্তও হতে পারে। কারণ যাদের ডাকা হতো তাদের মধ্যে ফেরেশতারাও আছেন, কাজেই সাক্ষ্যদাতাকে দলের ভেতরেই পাওয়া যায়। কাদের কথা হচ্ছে তা ঠিক হলে ব্যাকরণও ঠিক হয়ে যায়। ব্যতিক্রমের ভেতরে কারা, তার ব্যাখ্যায় তিনি মুমিনদের কথাও বলেন, যখন তাদের অনুমতি দেওয়া হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Testimony Says",
+          "bn": "সত্যের সাক্ষ্যে কী আছে"
+        },
+        "p": [
+          {
+            "en": "What is the truth they testified to? Here the commentaries agree closely. Mujahid calls it kalimat al-ikhlas, the word of sincerity. Sa'id ibn Jubayr, in al-Qurtubi, says the testimony of truth is la ilaha illa Allah, there is no god but Allah. Al-Baghawi says the same, calling it the word of tawhid. At-Tabari defines it as affirming the oneness of Allah. Ibn 'Abbas (RA), as al-Qurtubi reports him, gives both halves: that there is no god but Allah, and that Muhammad is the Messenger of Allah.",
+            "bn": "কোন সত্যের সাক্ষ্য? এখানে তাফসীরকারেরা খুব কাছাকাছি। মুজাহিদ একে বলেন কালিমাতুল ইখলাস, ইখলাসের কালিমা। কুরতুবীর বর্ণনায় সাঈদ ইবন জুবাইর বলেন, সত্যের সাক্ষ্য হলো লা ইলাহা ইল্লাল্লাহ, আল্লাহ ছাড়া কোনো ইলাহ নেই। বাগাভীও একই কথা বলেন, আর এর নাম দেন তাওহীদের কালিমা। তাবারীর সংজ্ঞায় এটি আল্লাহর একত্ব স্বীকার করা। ইবন আব্বাস (রাঃ) থেকে কুরতুবী দুটি অংশই আনেন: আল্লাহ ছাড়া কোনো ইলাহ নেই, আর মুহাম্মাদ আল্লাহর রাসূল।"
+          },
+          {
+            "en": "The Muyassar likewise joins the oneness of Allah to the prophethood of Muhammad ﷺ. As-Sa'di opens it wider: Allah's oneness, the prophethood and message of His messengers, and the soundness of all they brought. Al-Qurtubi keeps a further reading, under it is said, that turns the picture round: except the person for whom the angels testify that he was upon the truth in this world. They know it because Allah told them, or because they saw him upon faith. There the witnesses are angels, and the human being is witnessed for.",
+            "bn": "মুয়াসসারও আল্লাহর একত্বের সঙ্গে মুহাম্মাদ ﷺ-এর নবুয়ত জুড়ে দেয়। সা'দী আরও খুলে বলেন: আল্লাহর একত্ব, তাঁর রাসূলদের নবুয়ত ও রিসালাত, আর তাঁরা যা এনেছেন তার সবটুকুর সত্যতা। কুরতুবী 'বলা হয়' কথাটি দিয়ে আরেকটি পাঠ রাখেন, যেখানে ছবিটা উল্টে যায়: তবে সে ছাড়া, যার পক্ষে ফেরেশতারা সাক্ষ্য দেবেন যে দুনিয়ায় সে সত্যের উপর ছিল। তাঁরা তা জানেন, কারণ আল্লাহ তাঁদের জানিয়েছেন, অথবা তাঁরা নিজেরা তাকে ঈমানের উপর দেখেছেন। সেখানে মানুষটির পক্ষে সাক্ষ্য দেওয়া হয়, আর সাক্ষী হন ফেরেশতারা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "And They Know, Said Last",
+          "bn": "শেষ কথা, 'তারা জানে'"
+        },
+        "p": [
+          {
+            "en": "The sentence could have ended at the truth. It goes on: wa-hum ya'lamun, and they know. In the Arabic, testified is singular and they know is plural; the commentaries read here make no remark on it. What do they know? At-Tabari answers: the reality of His oneness. The Muyassar says: the reality of what they affirmed and testified to. Al-Baghawi shares the act between two parts of a person: they know with their hearts what they testified to with their tongues.",
+            "bn": "'সত্যের সাক্ষ্য' বলেই বাক্যটা থামতে পারত। কিন্তু থামে না: ওয়া হুম ইয়ালামূন, আর তারা জানে। আরবিতে 'সাক্ষ্য দিয়েছে' একবচন, আর 'তারা জানে' বহুবচন। এখানে পড়া তাফসীরগুলো এ নিয়ে কিছু বলে না। তারা জানে কী? তাবারীর উত্তর: আল্লাহর একত্বের হাকীকত। মুয়াসসার বলে: যা তারা স্বীকার করেছে, যার সাক্ষ্য দিয়েছে, তার হাকীকত। বাগাভী কাজটা মানুষের দুই অঙ্গে ভাগ করে দেন: মুখে যার সাক্ষ্য দিয়েছে, অন্তরে তারা তা জানে।"
+          },
+          {
+            "en": "As-Sa'di finds three things in one testimony: he spoke it with his tongue, affirmed it in his heart, and knew what he was testifying to. In 63:1 the hypocrites' sentence was true and they were called liars, and the reflection there tells why. Al-Qurtubi draws two points from our clause. Intercession by the truth brings no benefit without knowledge, and following others is not enough when one does not know that the statement is sound. And in every testimony, over people's rights and other matters, the witness must know what he testifies to.",
+            "bn": "একটি সাক্ষ্যের ভেতরে সা'দী তিনটি জিনিস পান: মুখে উচ্চারণ করেছে, অন্তরে স্বীকার করেছে, আর কিসের সাক্ষ্য দিচ্ছে তা জেনেছে। ৬৩:১ আয়াতে মুনাফিকদের বাক্য ছিল সত্য, তবু তাদের বলা হয়েছে মিথ্যাবাদী। কেন, তা আছে সে আয়াতের লেখায়। আমাদের আয়াতের এই অংশ থেকে কুরতুবী দুটি কথা বের করেন। সত্যের ভিত্তিতে সুপারিশ জ্ঞান ছাড়া উপকারে আসে না, আর কথাটা যে সঠিক তা না জেনে শুধু অন্যের অনুসরণ যথেষ্ট নয়। দ্বিতীয়ত, মানুষের হক হোক বা অন্য কিছু, যেকোনো সাক্ষ্যেই সাক্ষীকে জানতে হবে সে কিসের সাক্ষ্য দিচ্ছে।"
+          },
+          {
+            "en": "He makes the second point at 12:81 too, where he cites this verse, and that reflection follows it further. The debate over taqlid, following others in trust, is set out at 43:22 and 16:43, and no ruling is given here. Beside the second point he also brings a report raised to the Prophet ﷺ on the same theme, with no chain, collector or grading, so it is only mentioned here.",
+            "bn": "দ্বিতীয় কথাটি তিনি ১২:৮১ আয়াতেও বলেন, সেখানে তিনি এ আয়াতটিই দলিল হিসেবে আনেন। বাকি আলোচনা আছে ওই লেখায়। তাকলীদ, অর্থাৎ ভরসা করে অন্যের অনুসরণ নিয়ে যে আলোচনা, তা আছে ৪৩:২২ ও ১৬:৪৩ আয়াতের লেখায়। এখানে কোনো ফয়সালা দেওয়া হচ্ছে না। দ্বিতীয় কথাটির পাশে কুরতুবী একই বিষয়ে নবী ﷺ-এর নামে একটি বর্ণনাও আনেন। তবে সেখানে কোনো সনদ, সংকলকের নাম বা মান দেওয়া নেই। তাই শুধু উল্লেখ করেই থামা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dying With This Knowledge",
+          "bn": "এই জানা নিয়ে মৃত্যু"
+        },
+        "p": [
+          {
+            "en": "Beyond the report just mentioned, the commentaries read here bring no hadith to this verse. A general narration, not tied to it, stands close to its last words. Sahih Muslim (26) has, on the authority of 'Uthman (RA), that the Messenger of Allah ﷺ said: \"He who died knowing (fully well) that there is no god but Allah entered Paradise.\" The words in brackets are the translator's. The Arabic has wa-huwa ya'lamu, while he knows, the same verb that closes our verse in the plural. Muslim adds no separate grading.",
+            "bn": "একটু আগে বলা বর্ণনাটি ছাড়া এখানে পড়া তাফসীরগুলো এ আয়াতের সঙ্গে আর কোনো হাদীস আনেনি। তবে একটি সাধারণ হাদীস আয়াতের শেষ শব্দগুলোর খুব কাছে, যদিও তা এ আয়াত প্রসঙ্গে বলা নয়। সহীহ মুসলিমে (২৬) উসমান (রাঃ) থেকে বর্ণিত, রাসূলুল্লাহ ﷺ বলেছেন: \"যে ব্যক্তি এ কথা জেনে মারা গেল যে আল্লাহ ছাড়া কোনো ইলাহ নেই, সে জান্নাতে প্রবেশ করল।\" (আমাদের অনুবাদ) আরবিতে আছে ওয়া হুওয়া ইয়ালামু, 'এ অবস্থায় যে সে জানে'। আমাদের আয়াত শেষ হয়েছে এই ক্রিয়ারই বহুবচনে। ইমাম মুসলিম আলাদা করে কোনো মান লেখেননি।"
+          },
+          {
+            "en": "Another general narration brings testimony and intercession together. In Sahih al-Bukhari (99), from Abu Hurayrah (RA), the question is who will be most fortunate in the Prophet's ﷺ intercession on the Day of Resurrection, and the answer turns on this same testimony, said sincerely from the heart. Its wording is in the reflection on 2:139. The first narration speaks of knowing, this of sincerity. As-Sa'di's description of the witness, given above, has room for both.",
+            "bn": "আরেকটি সাধারণ হাদীসে সাক্ষ্য আর সুপারিশ এসেছে একসঙ্গে। সহীহ বুখারীতে (৯৯) আবু হুরাইরা (রাঃ)-এর বর্ণনায় প্রশ্নটা এই: কিয়ামতের দিন নবী ﷺ-এর সুপারিশ পেয়ে সবচেয়ে ভাগ্যবান হবে কে? উত্তর ঘোরে এই সাক্ষ্যকে ঘিরেই, যখন তা খাঁটি মনে অন্তর থেকে বলা হয়। হাদীসটির পুরো কথা আছে ২:১৩৯ আয়াতের লেখায়। আগের হাদীসে জানার কথা, এটিতে ইখলাসের কথা। সা'দী সাক্ষ্যদাতার যে বর্ণনা দিয়েছেন, তাতে দুটোরই জায়গা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words My Heart Can Sign",
+          "bn": "যা বলি, তা কি জানি"
+        },
+        "p": [
+          {
+            "en": "One thing must be said plainly. The verse describes the callers of its time and the hope they placed in those they called on. It licenses nothing against any living person or community, and it is not a line for one Muslim to aim at another. Who testified with knowledge, and who only repeated a sound, is known to Allah. The reader is asked about one testimony, his own.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি তার সময়ের সেই মানুষদের বর্ণনা দেয়, যারা আল্লাহকে ছেড়ে অন্যদের ডাকত আর তাদের উপর আশা রাখত। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। এক মুসলিম আরেক মুসলিমের দিকে ছুড়ে মারবে, এমন কথাও এটি নয়। কে জেনে সাক্ষ্য দিয়েছে আর কে শুধু শব্দ আওড়েছে, তা আল্লাহ জানেন। পাঠককে জিজ্ঞেস করা হচ্ছে একটাই সাক্ষ্যের কথা, তার নিজেরটা।"
+          },
+          {
+            "en": "That question can be carried into the next prayer. The testimony comes round so often that its words can pass without being heard. Slow down at them once. What am I denying when I say there is no god? Whom am I affirming when I say but Allah? Someone who finds that he knows little need not despair. He can ask, read a page, sit with someone who knows, and say the words again with more behind them.",
+            "bn": "প্রশ্নটা পরের নামাযেই সঙ্গে নেওয়া যায়। সাক্ষ্যের কথাগুলো বারবার ফিরে আসে। এত চেনা যে কানে না ঢুকেই পেরিয়ে যেতে পারে। একবার সেখানে একটু ধীর হোন। 'কোনো ইলাহ নেই' বলে আমি কী অস্বীকার করছি? 'আল্লাহ ছাড়া' বলে কাকে মেনে নিচ্ছি? কেউ যদি দেখে তার জানা খুব অল্প, নিরাশ হওয়ার কিছু নেই। সে জিজ্ঞেস করতে পারে, একটা পাতা পড়তে পারে, জানেন এমন কারও পাশে বসতে পারে। তারপর কথাগুলো আবার বলবে, এবার আরেকটু বুঝে।"
+          },
+          {
+            "en": "The verse closes one hope and points to a better one. Those whom people leaned on own nothing to lean on, yet the way of Allah's leave stays open, for those He permits to speak and for those they may speak for. Neither place can be seized or bought. What lies within reach is what the verse names: a testimony to the truth, from someone who knows what he is saying and means it.",
+            "bn": "আয়াতটি একটা আশা বন্ধ করে তার চেয়ে ভালো আশার দিকে দেখায়। যারা অন্যের উপর ভর দিয়েছিল তাদের জানিয়ে দেয়, ভর দেওয়ার মতো কিছু ওদের হাতে নেই। আর খোলা রাখে আল্লাহর অনুমতির পথ, যাদের তিনি বলতে দেবেন তাদের জন্য, আর যাদের হয়ে বলতে দেবেন তাদের জন্যও। এর কোনোটাই জোর করে নেওয়া যায় না, কেনাও যায় না। নাগালের মধ্যে আছে সেটাই, আয়াত যার নাম নেয়: সত্যের সাক্ষ্য, এমন একজনের মুখে, যে জানে সে কী বলছে, আর মন থেকেই বলছে।"
+          }
+        ]
+      }
+    ]
+  },
   "43:87": {
     "sections": [
       {

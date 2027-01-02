@@ -79361,6 +79361,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let what Allah has already given you open you to more of His guidance, not close you to it. And be glad for whoever believes, wherever they come from.",
     "lessonBn": "আল্লাহ আপনাকে আগে যা দিয়েছেন, তা যেন তাঁর আরও হিদায়াতের দরজা খুলে দেয়, বন্ধ না করে। আর যে-ই ঈমান আনুক, যেখান থেকেই আসুক, তার জন্য খুশি হোন।"
+  },
+  "43:86": {
+    "reflectionEn": "Most of us hope that someone will speak up for us when we cannot speak for ourselves. This verse turns to those whom people were calling on beside Allah, hoping for exactly that, and says they do not own it. Then it opens one place: whoever testified to the truth, and they know. Not the loudest, not the best connected. A testimony, with knowledge behind it. I have said the words of that testimony countless times, in prayer, after the call to prayer, sometimes half asleep. The verse makes me ask what stood behind them. Do I know what I am saying? Would my heart put its name to what my tongue declares? The pleading is in Allah's hands. The testimony He has left for me to give, today.",
+    "reflectionBn": "নিজের কথা নিজে বলার অবস্থা যখন থাকবে না, তখন কেউ আমার হয়ে দুটো কথা বলুক, এ আশা প্রায় সবারই। ঠিক এই আশাতেই মানুষ আল্লাহকে ছেড়ে অন্যদের ডাকত। আয়াতটি তাদের দিকে তাকিয়ে বলে, সুপারিশের মালিক তারা নয়। তারপর একটা জায়গা খোলা রাখে: যে সত্যের সাক্ষ্য দিয়েছে, জেনেশুনে। গলার জোর নয়, বড় কারও সঙ্গে খাতিরও নয়। লাগবে একটা সাক্ষ্য, আর তার পেছনে জানা। সেই সাক্ষ্যের কথাগুলো আমি কতবার বলেছি তার হিসাব নেই। নামাযে বলেছি, আযানের পরে বলেছি, কখনো আধো ঘুমে। আয়াতটি আমাকে ভাবায়, তখন কথাগুলোর পেছনে কী ছিল? আমি কি জানি আমি কী বলছি? মুখ যা ঘোষণা করে, অন্তর কি তাতে সই দেবে? সুপারিশ আল্লাহর হাতে। আর সাক্ষ্যটা তিনি আমার জন্য রেখেছেন, আজই দেওয়ার জন্য।",
+    "pointsEn": [
+      "When I say there is no god but Allah, what do I actually know about those words, and what have I never stopped to learn?",
+      "On whose name, family or connection am I quietly leaning, as if it could carry me without Allah's leave?",
+      "When did my tongue last testify while my heart was somewhere else, and what would help the two meet?",
+      "Do I love the prophets and the righteous in a way that leads me to the One they worshipped?",
+      "Is there something I vouch for in front of others without really knowing it to be true?"
+    ],
+    "pointsBn": [
+      "আমি যখন বলি আল্লাহ ছাড়া কোনো ইলাহ নেই, কথাটা সম্পর্কে আসলে কতটুকু জানি? কোন দিকটা কখনো থেমে শিখে নেওয়া হয়নি?",
+      "কার নাম, কোন পরিবার বা কোন পরিচয়ের উপর আমি চুপচাপ ভর দিয়ে আছি, যেন আল্লাহর অনুমতি ছাড়াই তা আমাকে পার করে দেবে?",
+      "শেষ কবে মুখ সাক্ষ্য দিয়েছে অথচ মন ছিল অন্য কোথাও? দুটোকে এক জায়গায় আনতে কী করতে পারি?",
+      "নবীদের আর নেককার মানুষদের প্রতি আমার ভালোবাসা কি আমাকে তাঁর দিকেই নিয়ে যায়, যাঁর ইবাদত তাঁরা করতেন?",
+      "এমন কিছু কি আছে, যা সত্য বলে নিশ্চিত না জেনেই আমি মানুষের সামনে তার পক্ষে সাক্ষ্য দিয়ে ফেলি?"
+    ],
+    "lessonEn": "No one owns a say with Allah apart from His leave; place your hope in Him, and make your testimony to His oneness something your heart knows, not only something your tongue repeats.",
+    "lessonBn": "আল্লাহর অনুমতি ছাড়া তাঁর কাছে সুপারিশের মালিক কেউ নয়। তাই আশা রাখুন তাঁরই কাছে, আর তাঁর একত্বের সাক্ষ্য যেন শুধু মুখে না থাকে, অন্তরও যেন তা জেনে নেয়।"
   }
 };
 
