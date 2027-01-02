@@ -4651,6 +4651,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:41": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Thanks to an Order",
+          "bn": "শোকরের পরেই হুকুম"
+        },
+        "p": [
+          {
+            "en": "In 27:40 Sulayman (AS) saw the queen's throne standing before him and called it a favour from his Lord. The next verse opens with qala, he said, though he was already speaking. Abu as-Su'ud asks why the word is repeated, and answers that the two speeches differ in kind: the first was thanks to Allah, the second is an order to those who served him. Al-Biqa'i notices which came first. He put thanks before anything else, as is the habit of the righteous, and then turned to the purpose for which he had brought the throne.",
+            "bn": "২৭:৪০ আয়াতে সুলাইমান (আঃ) রানির সিংহাসন সামনে দেখে একে বলেছিলেন রবের অনুগ্রহ। পরের আয়াতও শুরু হয় কালা দিয়ে, তিনি বললেন, অথচ কথা তো তিনিই বলছিলেন। শব্দটা আবার কেন এল? আবুস সুঊদের জবাব, দুটো কথা দুই জাতের। প্রথমটা আল্লাহর শোকর, দ্বিতীয়টা তাঁর খেদমতে থাকা লোকদের প্রতি হুকুম। বিকাঈ এতে নেক মানুষের অভ্যাস দেখতে পান। নেককারদের মতোই তিনি আগে শোকর করলেন, তারপর মন দিলেন সেই কাজে, যার জন্য সিংহাসনটি আনিয়েছিলেন।"
+          },
+          {
+            "en": "The order is short: nakkiru laha 'arshaha, disguise her throne for her. At-Tabari says he spoke to his troops; Ibn 'Ashur says to those of his council who were able to do it. Then comes the reason: nanzur, we will see, a-tahtadi, whether she is guided, am takunu mina lladhina la yahtadun, or will be of those who are not guided. Why he wanted this throne is told in the reflection on 27:38, and how she answered in the one on 27:42. The verse reports one test, of one queen, in one story, and it licenses nothing against any living person or community.",
+            "bn": "হুকুমটা ছোট: নাক্কিরূ লাহা আরশাহা, তার জন্য তার সিংহাসনের চেহারা বদলে দাও। তাবারী বলেন, কথাটা তাঁর বাহিনীকে বলা। ইবন আশূর বলেন, পরিষদের মধ্যে যারা কাজটা করতে পারে তাদের বলা। এরপর আসে কারণ: নানযুর, আমরা দেখব, আতাহতাদী, সে পথ পায় কি না, আম তাকূনু মিনাল্লাযীনা লা ইয়াহতাদূন, নাকি যারা পথ পায় না তাদের একজন হয়। এই সিংহাসনই তিনি কেন চেয়েছিলেন, তা আছে ২৭:৩৮ আয়াতের আলোচনায়। রানি কী জবাব দিয়েছিলেন, তা আছে ২৭:৪২ আয়াতের আলোচনায়। এ আয়াত এক কাহিনিতে একজন রানির একটি পরীক্ষার কথা জানায়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nakkiru, Make It Strange",
+          "bn": "নাক্কিরূ: চেনাকে অচেনা করা"
+        },
+        "p": [
+          {
+            "en": "What does nakkiru ask for? At-Tantawi sets tankir against its opposite, ta'rif, making something known: it is to give a thing a form unlike its earlier form, so that it is not recognised. Al-Baghawi explains the order in the same spirit: change her seat to a state she will find strange when she sees it. Az-Zamakhshari offers a picture from daily life, and ar-Razi and Abu Hayyan use it too. It is as when a man disguises himself from people so that they will not know who he is.",
+            "bn": "নাক্কিরূ শব্দে আসলে কী চাওয়া হচ্ছে? তানতাবী তানকীর শব্দটাকে দাঁড় করান তার উল্টো শব্দ তা'রীফের পাশে। তা'রীফ মানে চিনিয়ে দেওয়া, আর তানকীর মানে কোনো জিনিসকে আগের চেয়ে আলাদা চেহারা দেওয়া, যাতে তা চেনা না যায়। বাগাভীর ব্যাখ্যাও কাছাকাছি: তার আসন এমন করে দাও যে দেখলে তার অচেনা লাগে। যামাখশারী রোজকার জীবন থেকে একটা ছবি দেন, রাযী ও আবু হাইয়ানও তা ব্যবহার করেন। মানুষ যেমন ছদ্মবেশ নেয়, যাতে লোকে তাকে চিনতে না পারে, ব্যাপারটা তেমন।"
+          },
+          {
+            "en": "An observation of our own: the same root appears in another story of a court and its travellers. When the brothers of Yusuf (AS) came before him in 12:58, he knew them, while they did not know him. There, years and a changed station had made a familiar face strange. Here the strangeness is made on purpose, and for a stated reason. Words from this root run through the Qur'an, but by our count this is the only place where it takes this form, an order to make something hard to recognise.",
+            "bn": "একটা কথা আমাদের নিজেদের চোখে পড়েছে। একই ধাতুর শব্দ আছে আরেক কাহিনিতে, সেখানেও এক দরবার, সেখানেও দূর থেকে আসা মানুষ। ১২:৫৮ আয়াতে ইউসুফ (আঃ)-এর ভাইয়েরা তাঁর সামনে এলে তিনি তাদের চিনলেন, তারা তাঁকে চিনল না। সেখানে বহু বছর আর বদলে যাওয়া মর্যাদা চেনা মুখকে অচেনা করে দিয়েছিল। এখানে অচেনা করা হচ্ছে ইচ্ছে করে, আর কারণটাও বলে দেওয়া হচ্ছে। এ ধাতুর শব্দ কুরআনের নানা জায়গায় আছে। তবে আমাদের গণনায় শব্দটি এই রূপে, কোনো কিছুকে চেনা কঠিন করে দেওয়ার হুকুম হয়ে, এসেছে শুধু এখানেই।"
+          },
+          {
+            "en": "Then there is laha, for her. Al-Alusi says the small word makes clear that she in particular is the one the disguise is meant for. Had she arrived yet? Ibn Kathir places the order before her coming, and the next verse opens with when she came; at-Tabari's wording has her already there. The verse does not give her name, only her throne and the pronoun. As we read it, one small word lets us see a prophet thinking carefully about how to receive one guest.",
+            "bn": "এরপর লাহা, তার জন্য। আলূসী বলেন, ছোট এই শব্দটা স্পষ্ট করে দেয় যে চেহারা বদলানোটা বিশেষভাবে তাঁর কথা ভেবেই। তিনি কি ততক্ষণে এসে গেছেন? ইবন কাসীর হুকুমটাকে রাখেন তাঁর আসার আগে, আর পরের আয়াতও শুরু হয় 'যখন সে এল' দিয়ে। তাবারীর ভাষায় কিন্তু তিনি এসে গেছেন। আয়াতে তাঁর নাম নেই, আছে শুধু তাঁর সিংহাসনের কথা আর একটা সর্বনাম। আমরা যেমন বুঝি, ছোট একটা শব্দেই দেখা যায় একজন নবীকে, যিনি যত্ন করে ভাবছেন একজন মেহমানকে কীভাবে গ্রহণ করবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Jewels, Colours, or Front to Back",
+          "bn": "রত্ন, রং, নাকি সামনে-পেছনে"
+        },
+        "p": [
+          {
+            "en": "What was changed? The verse is silent, and the reports differ. From Ibn 'Abbas (RA) alone more than a single report comes: in at-Tabari, something was added to the throne and something taken away; in Ibn Kathir, its stones and fittings were removed. Mujahid speaks of colours exchanged, and Qatada of top and bottom, front and back reversed. As-Suddi, as as-Suyuti relays him, says its ornaments and furnishings were put where they did not belong. Al-Mawardi and Ibn al-Jawzi add from Abu Salih that figures of fish were worked into it.",
+            "bn": "ঠিক কী বদলানো হয়েছিল? আয়াত চুপ, আর বর্ণনাগুলো এক নয়। শুধু ইবন আব্বাস (রাঃ) থেকেই আছে একাধিক কথা। তাবারীতে আছে, সিংহাসনে কিছু যোগ করা হয়েছিল, কিছু কমানো হয়েছিল। ইবন কাসীরে আছে, এর রত্ন ও সাজ খুলে নেওয়া হয়েছিল। মুজাহিদ বলেন রং অদলবদলের কথা। কাতাদা বলেন উপর-নিচ আর সামনে-পেছনে উল্টে দেওয়ার কথা। সুয়ূতী সুদ্দী থেকে আনেন, এর অলংকার আর বিছানোর জিনিস সরিয়ে বসানো হয়েছিল অন্য জায়গায়। মাওয়ার্দী ও ইবনুল জাওযী আবু সালিহ থেকে যোগ করেন, এতে মাছের আকৃতি বসানো হয়েছিল।"
+          },
+          {
+            "en": "Ibn 'Atiyya does not simply pass these on. He describes the disguise as altering the throne's appearance and covering part of it, and he raises an objection to the report of adding and removing. If that is what was done, he says, she would have been entitled to answer that it was not her throne, and she would have been truthful. He leaves the objection standing. It is a useful reminder that these are attempts to picture a scene the Qur'an did not describe, and that the verse gives us only the order and its purpose.",
+            "bn": "ইবন আতিয়্যা বর্ণনাগুলো শুধু তুলে দিয়েই থামেন না। তাঁর ভাষায় তানকীর হলো সিংহাসনের চেহারা বদলানো, কিছু অংশ ঢেকে দেওয়া, এ রকম কিছু। আর যোগ-বিয়োগের বর্ণনা নিয়ে তিনি একটা আপত্তি তোলেন। তেমনটা হয়ে থাকলে রানি বলতেই পারতেন, এটা আমার সিংহাসন নয়, আর তাঁর কথা সত্যই হতো। আপত্তিটার কোনো মীমাংসা তিনি দেন না। এতে মনে পড়ে, কুরআন যে দৃশ্যের বিবরণ দেয়নি, এসব বর্ণনা তারই ছবি আঁকার চেষ্টা। আয়াত আমাদের জানায় শুধু হুকুমটা, আর তার উদ্দেশ্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Not Leave It Alone?",
+          "bn": "যেমন ছিল তেমন রাখলে কী হতো"
+        },
+        "p": [
+          {
+            "en": "The throne had already crossed a great distance. Was that not enough? Ar-Razi explains what the disguise adds. Had it been left as it was, he says, she would certainly have known it, and her knowing it would have shown nothing about the soundness of her judgement. Once it has been altered, it is different. Whether she recognises it or holds back from deciding, either response shows the quality of her mind. To put it in our own words, anyone can name what looks exactly as it always did. Thought begins when part of it fits and part of it does not.",
+            "bn": "সিংহাসনটা তো এমনিতেই বহু দূরের পথ পেরিয়ে এসেছে। সেটাই কি যথেষ্ট ছিল না? চেহারা বদলে বাড়তি কী পাওয়া গেল, রাযী তা বুঝিয়ে দেন। যেমন ছিল তেমন রাখলে রানি নিশ্চয়ই চিনে ফেলতেন, আর সেই চেনা থেকে তাঁর বিচারবুদ্ধির দৃঢ়তা বোঝা যেত না। বদলে দেওয়ার পর হিসাব আলাদা। তিনি চিনে ফেলুন বা রায় না দিয়ে থেমে যান, দুটোতেই তাঁর বুদ্ধির মান ধরা পড়বে। আমাদের ভাষায় বললে, যা হুবহু আগের মতো, তা যে কেউ চিনতে পারে। ভাবনা শুরু হয় তখন, যখন কিছুটা মেলে আর কিছুটা মেলে না।"
+          },
+          {
+            "en": "At-Tantawi sees two purposes side by side. One is to learn her intelligence and how she conducts herself when she is suddenly shown a throne she had left behind in her own country. The other is to let her stand before the signs of Allah's power, and the miracles He had granted Sulayman (AS). So the same object does two jobs: it asks her something, and it tells her something. Al-Biqa'i adds that she had tested him first, with what she sent. The reflection on 27:35 tells of that gift, and of how she waited to see his answer.",
+            "bn": "তানতাবী পাশাপাশি দুটি উদ্দেশ্য দেখেন। একটি হলো রানির বুদ্ধি জানা, আর নিজের দেশে ফেলে আসা সিংহাসন হঠাৎ সামনে দেখলে তিনি কেমন আচরণ করেন তা দেখা। অন্যটা হলো তাঁকে আল্লাহর কুদরতের নিদর্শন দেখানো, আর সুলাইমান (আঃ)-কে আল্লাহ যেসব মুজিযা দিয়েছেন সেগুলোর সামনে দাঁড় করানো। একই জিনিস তাই দুটি কাজ করে: তাঁকে প্রশ্ন করে, আবার তাঁকে কিছু জানিয়েও দেয়। বিকাঈ যোগ করেন, আগে তো রানিই তাঁকে পরীক্ষা করেছিলেন, যা পাঠিয়েছিলেন তা দিয়ে। সেই উপহার আর রানির অপেক্ষার কথা আছে ২৭:৩৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a saying of the Prophet ﷺ to this verse. A narration in Sahih al-Bukhari (6769), from Abu Hurayra (RA), is not about it either, but as we read it the method is close. When two women claimed the same child, Sulayman (AS) said something that drew out an answer, and he gave the child to the woman who would give up her claim rather than see him hurt. On Dawud (AS) and Sulayman (AS) as judges, both honoured in the Qur'an, see the reflection on 21:79.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটি এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি। সহীহ বুখারীতে (৬৭৬৯) আবু হুরায়রা (রাঃ) থেকে একটি হাদীস আছে। সেটিও এ আয়াত নিয়ে নয়, তবে আমরা যেমন বুঝি, পদ্ধতিটা কাছাকাছি। দুই নারী একই শিশুকে নিজের বলে দাবি করলে সুলাইমান (আঃ) এমন একটা কথা বললেন, যাতে ভেতরের জবাবটা বেরিয়ে এল। শিশুটির ক্ষতি হতে দেওয়ার চেয়ে যিনি নিজের দাবি ছেড়ে দিতে রাজি ছিলেন, শিশুটি তিনি তাঁকেই দিলেন। বিচারক হিসেবে দাঊদ (আঃ) ও সুলাইমান (আঃ) দুজনকেই কুরআন সম্মান দিয়েছে; তা আছে ২১:৭৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Whisper Some Reports Mention",
+          "bn": "কিছু বর্ণনায় এক কানাকানি"
+        },
+        "p": [
+          {
+            "en": "Some commentators give the test a background. Al-Qurtubi and an-Nahhas quote al-Farra': the order was given because the devils had told Sulayman (AS) that something was wrong with her mind, and he wished to examine her. At-Tabari carries a report like it, after the words it was said. Ar-Razi says such a story is not impossible, and supplies the motive: the charge would have been made out of envy, so that he would not marry her or she would not find favour with him. None of these four gives the report a chain. Other tales told around this verse are left out here, for the verse says nothing of them.",
+            "bn": "কয়েকজন তাফসীরকার পরীক্ষাটার একটা পটভূমি দেন। কুরতুবী ও নাহহাস ফাররার কথা আনেন: শয়তানেরা সুলাইমান (আঃ)-কে বলেছিল, রানির বুদ্ধিতে কিছু গোলমাল আছে, তাই তিনি তাঁকে যাচাই করতে চাইলেন। তাবারীতেও 'বলা হয়েছে' কথাটির পর এমন একটি বর্ণনা আছে। রাযীর মতে এমন কিছু ঘটা অসম্ভব নয়, আর এর পেছনের কারণও তিনি বলেন। কথাটা ছড়ানো হয়েছিল হিংসা থেকে, যাতে সুলাইমান তাঁকে বিয়ে না করেন, বা তাঁর কাছে রানির কদর না হয়। এই চারজনের কেউই বর্ণনাটির কোনো সনদ দেননি। এ আয়াত ঘিরে আরও যেসব গল্প চালু আছে, সেগুলো এখানে বাদ রাখা হলো, কারণ আয়াত সে বিষয়ে কিছুই বলে না।"
+          },
+          {
+            "en": "The verse does not depend on this report. But suppose the whisper did reach him. What he does with it, and this is our own reflection, is worth learning. The verse does not show him repeating it or treating it as settled. He arranges for her to answer it herself. As for the result, at-Tabari relays from Ibn 'Abbas (RA) that the throne was added to and taken from so that her mind might be seen, and she was found to be firm of mind.",
+            "bn": "আয়াতের অর্থ এ বর্ণনার উপর দাঁড়িয়ে নেই। তবু ধরা যাক, কানাকানিটা সত্যিই তাঁর কানে পৌঁছেছিল। তখন তিনি যা করলেন, তা থেকে শেখার আছে; এ ভাবনা আমাদের নিজেদের। আয়াতে তাঁকে কথাটা ছড়াতে দেখা যায় না, সত্য বলে ধরে নিতেও দেখা যায় না। তিনি এমন আয়োজন করেন যাতে রানি নিজেই এর জবাব দিতে পারেন। ফল কী হলো? তাবারী ইবন আব্বাস (রাঃ) থেকে আনেন, রানির বুদ্ধি দেখার জন্যই সিংহাসনে যোগ-বিয়োগ করা হয়েছিল, আর দেখা গেল তাঁর বুদ্ধি সুস্থির।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Finds Her Way to What?",
+          "bn": "কীসের পথ পাবেন তিনি"
+        },
+        "p": [
+          {
+            "en": "A-tahtadi: will she be guided? The verse does not say to what, and here the commentators truly divide. One answer is the throne itself. Mujahid, in at-Tabari, explains the word as will she recognise it, and al-Baghawi and the Muyassar read it so. At-Tabari puts it in terms of reason: will she think, and establish that this throne is hers? Az-Zamakhshari and al-Baydawi mention another object, the right answer when she is asked. Abu Hayyan lists these readings with a third and calls recognition the apparent sense.",
+            "bn": "আতাহতাদী: সে কি পথ পাবে? কীসের পথ, আয়াত তা বলে না, আর এখানেই তাফসীরকারদের মধ্যে সত্যিকারের মতভেদ। একটা জবাব, সিংহাসনটাই। তাবারীতে মুজাহিদ শব্দটির অর্থ করেন, সে কি এটা চিনতে পারবে? বাগাভী ও মুয়াসসারও এভাবেই পড়েন। তাবারী কথাটা বলেন বুদ্ধির ভাষায়: সে কি ভেবে নিশ্চিত হতে পারবে যে এ সিংহাসন তারই? যামাখশারী ও বায়যাবী আরেকটি সম্ভাবনার কথা বলেন, জিজ্ঞেস করা হলে সঠিক জবাবের পথ। আবু হাইয়ান এ দুটির সঙ্গে তৃতীয় একটি পাঠ যোগ করেন, আর বলেন, চিনতে পারাটাই বাহ্যত বোঝা যায়।"
+          },
+          {
+            "en": "The third is faith. Close to it is what al-Mawardi gives as the sense of Ibn Ruman's words: will she be guided to the truth by her mind? An-Nahhas sets it beside the first reading: will she be guided by this great sign, know that only a prophet from Allah brings such a thing, and leave error behind? Ar-Razi, who words it as recognising that Sulayman (AS) is a prophet, gives the argument for it: the closing words, of those who are not guided, are like blame, and that fits only where a proof is being weighed.",
+            "bn": "তৃতীয় পাঠটি ঈমান। এর কাছাকাছি একটা কথা মাওয়ার্দী দেন ইবন রূমানের বক্তব্যের অর্থ হিসেবে: নিজের বুদ্ধি দিয়ে সে কি সত্যের পথ পাবে? নাহহাস একে প্রথম পাঠের পাশেই রাখেন: সে কি এই বিরাট নিদর্শন দেখে পথ পাবে, বুঝবে যে আল্লাহর পাঠানো নবী ছাড়া কেউ এমন কিছু আনতে পারে না, আর ভুল পথ ছেড়ে দেবে? রাযীর ভাষায় প্রশ্নটা হলো, সে কি এ থেকে সুলাইমান (আঃ)-কে নবী বলে চিনবে? এর পক্ষের যুক্তিটাও তিনি দেন: শেষের কথাটা, যারা পথ পায় না তাদের একজন, অনেকটা নিন্দার মতো, আর তা মানায় কেবল সেখানেই যেখানে কোনো প্রমাণ বিচার করা হচ্ছে।"
+          },
+          {
+            "en": "Abu as-Su'ud does not accept this. The verse ties the looking to the disguise, he argues, and a disguise has no part in bringing someone to believe. The reading he is answering rests on the throne's arrival from so far away. Al-Alusi makes the same point. Al-Biqa'i, for his part, joins both readings: guided to recognise it, so that this becomes a cause of her being guided in religion. As-Sa'di keeps to a wide word, guided to what is right. We leave the question open. On every reading, something true is in front of her, and the question is whether she will see it.",
+            "bn": "আবুস সুঊদ এ মত মানেন না। তাঁর যুক্তি, আয়াতে দেখার ব্যাপারটা জুড়ে আছে চেহারা বদলানোর সঙ্গে, আর কাউকে ঈমানের দিকে আনায় চেহারা বদলানোর কোনো ভূমিকা নেই। যে মতের জবাব তিনি দিচ্ছেন, তার ভিত্তি হলো এত দূর থেকে সিংহাসনটার চলে আসা। আলূসীও একই কথা বলেন। বিকাঈ আবার দুটোকে মিলিয়ে দেন: সে এটা চিনবে, আর সেই চেনাই হবে দ্বীনের পথ পাওয়ার কারণ। সা'দী বলেন একটা প্রশস্ত কথা, সঠিকের পথ পাওয়া। প্রশ্নটা আমরা খোলা রাখছি। যে পাঠই নেওয়া হোক, রানির সামনে সত্য কিছু একটা আছে, আর প্রশ্ন হলো তিনি তা দেখতে পাবেন কি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question With Both Doors Open",
+          "bn": "দুই দরজাই খোলা যে প্রশ্নে"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Ashur notes that of those who are not guided is a stronger denial than she is not guided would have been. Yet Abu as-Su'ud is careful about what the test can do. It does not make her one of them. Whatever she is, she already is; what is new is that it will become clear to Sulayman (AS) and his people. The sentence has a twin in the surah, as we read it. To the hoopoe he said in 27:27, we will see whether you told the truth or were of the liars. Bird and queen are met with the same open question.",
+            "bn": "ইবন আশূর লক্ষ করেন, 'যারা পথ পায় না তাদের একজন' কথাটা 'সে পথ পায় না' বলার চেয়ে জোরালো। তবে পরীক্ষা কতটুকু করতে পারে, সে ব্যাপারে আবুস সুঊদ সতর্ক। পরীক্ষা রানিকে তাদের একজন বানিয়ে দেয় না। তিনি যা, তা তিনি আগে থেকেই। নতুন শুধু এটুকু যে সুলাইমান (আঃ) ও তাঁর লোকদের কাছে তা স্পষ্ট হবে। আমাদের পাঠে এই সূরাতেই বাক্যটির এক জোড়া আছে। ২৭:২৭ আয়াতে হুদহুদকে তিনি বলেছিলেন, দেখব তুমি সত্য বলেছ, নাকি তুমি মিথ্যাবাদীদের একজন। পাখি আর রানি, দুজনের সামনেই একই খোলা প্রশ্ন।"
+          },
+          {
+            "en": "There is an echo too, and this is again our own reading. In 27:24 the hoopoe had said of her and her people, they are not guided. Sulayman (AS) takes up the same words and turns them into a question about her alone. Her story ends, in 27:44, with her own surrender to Allah. So this must be said plainly: nobody may use this verse to call a living person unguided, to doubt the minds of women, or to trick and humiliate anyone in the name of a test.",
+            "bn": "একটা প্রতিধ্বনিও আছে, এটাও আমাদের নিজেদের পাঠ। ২৭:২৪ আয়াতে হুদহুদ রানি ও তাঁর জাতি সম্পর্কে বলেছিল, তারা পথ পায় না। সুলাইমান (আঃ) সেই শব্দগুলোই নিয়ে শুধু রানির ব্যাপারে একটা প্রশ্ন বানালেন। আর রানির কাহিনি শেষ হয় ২৭:৪৪ আয়াতে, আল্লাহর কাছে তাঁর নিজের আত্মসমর্পণে। তাই কথাটা সোজাসুজি বলা দরকার: এ আয়াতের জোরে জীবিত কাউকে পথহারা বলা যায় না, নারীদের বুদ্ধি নিয়ে সন্দেহ করা যায় না, পরীক্ষার নামে কাউকে ধোঁকা দেওয়া বা অপমান করাও যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before I Make Up My Mind",
+          "bn": "মন স্থির করার আগে"
+        },
+        "p": [
+          {
+            "en": "What can we take home? This is our own reflection. Sulayman (AS) was a prophet, and still he said we will see. He did not announce what she was. Most of us decide much faster, from a rumour, an accent, a first meeting. When it matters, give the person something real to respond to, make it fair, and be as ready to be pleased as to be disappointed.",
+            "bn": "আমরা কী নিয়ে ফিরব? এ ভাবনা আমাদের নিজেদের। সুলাইমান (আঃ) নবী ছিলেন, তবু বললেন, আমরা দেখব। রানি কেমন মানুষ, তা আগেভাগে ঘোষণা করে দেননি। আমরা বেশির ভাগই এর চেয়ে অনেক তাড়াতাড়ি রায় দিই। একটা গুজব, কথার টান, প্রথম দেখা, এটুকুই যথেষ্ট হয়ে যায়। ব্যাপারটা জরুরি হলে মানুষটিকে সত্যিকারের কিছু একটা দিন, যাতে সে সাড়া দিতে পারে। সুযোগটা যেন ন্যায্য হয়। আর হতাশ হওয়ার জন্য যতটা তৈরি থাকেন, খুশি হওয়ার জন্যও ততটাই তৈরি থাকুন।"
+          },
+          {
+            "en": "And sometimes we are the ones standing before the throne. Something we have known for years comes back altered: a duty in a harder season, advice from a voice we did not expect, a blessing that no longer looks like one. Haste says at once that it is ours, or that it is not. This verse asks for a slower look, and for the prayer we repeat each day, that Allah guide us to the straight path (1:6).",
+            "bn": "কখনো আবার সিংহাসনের সামনে দাঁড়িয়ে থাকি আমরাই। বহু বছরের চেনা কিছু ফিরে আসে বদলে যাওয়া চেহারায়। কঠিন সময়ে পুরোনো কোনো দায়িত্ব, অপ্রত্যাশিত কারও মুখে একটা উপদেশ, কিংবা এমন নেয়ামত যাকে আর নেয়ামত বলে মনে হয় না। তাড়াহুড়ো সঙ্গে সঙ্গে বলে দেয়, এ আমার, কিংবা এ আমার নয়। এ আয়াত চায় আরেকটু ধীর চোখে তাকানো। আর চায় সেই দোয়া, যা আমরা প্রতিদিন করি: আল্লাহ যেন আমাদের সরল পথ দেখান (১:৬)।"
+          }
+        ]
+      }
+    ]
+  },
   "27:42": {
     "sections": [
       {

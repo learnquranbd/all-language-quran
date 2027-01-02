@@ -84015,6 +84015,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let what you hide and what you show both be fit for Allah, because He knows them alike, and what you earn today is still yours to choose.",
     "lessonBn": "যা লুকিয়ে রাখেন আর যা দেখান, দুটোই যেন আল্লাহর সামনে পেশ করার মতো হয়। দুটোই তিনি সমানভাবে জানেন, আর আজ কী উপার্জন করবেন সে বাছাই এখনো আপনার হাতে।"
+  },
+  "27:41": {
+    "reflectionEn": "The throne is standing in front of him, and the queen has yet to see it. Sulayman (AS) has just thanked his Lord for it. Now he gives an order: change its look for her, and we will see whether she finds her way, or is one of those who do not. He could have told his court what sort of person was coming. Instead he lets her show it herself, with something she knows better than anyone there. We are often quicker. A rumour reaches us, or a first glance, and we have already decided who someone is. This verse asks me: whom have I judged without ever giving them a fair chance to show me? And if something familiar came to me looking different, would I look twice?",
+    "reflectionBn": "সিংহাসন তাঁর সামনে, রানি তখনো তা দেখেননি। এইমাত্র এর জন্য রবের শোকর আদায় করেছেন সুলাইমান (আঃ)। এবার তাঁর হুকুম: তার জন্য এর চেহারা বদলে দাও, দেখি সে পথ পায়, নাকি যারা পথ পায় না তাদের একজন হয়। কেমন মানুষ আসছেন, দরবারকে তা তিনি আগেই বলে দিতে পারতেন। তা না করে সুযোগটা দিলেন রানিকেই, এমন এক জিনিস দিয়ে যা সেখানে তাঁর চেয়ে ভালো কেউ চেনে না। আমরা প্রায়ই এত ধৈর্য ধরি না। একটা গুজব কানে আসে, কিংবা একবার চোখ পড়ে, আর মানুষটা কেমন তা আমরা ঠিক করে ফেলি। এ আয়াত আমাকে ভাবায়: কাকে আমি বিচার করে বসে আছি, অথচ নিজেকে দেখানোর ন্যায্য সুযোগ তাকে কখনো দিইনি? আর চেনা কিছু যদি অচেনা চেহারায় সামনে আসে, আমি কি দ্বিতীয়বার তাকাব?",
+    "pointsEn": [
+      "Whose ability or sincerity have I settled in my mind from what others said, without seeing it for myself?",
+      "When I want to know what someone is like, do I give them a fair chance to show it, or a trap to fall into?",
+      "What good thing did I last thank Allah for, and what did I then do with it?",
+      "When something true reaches me in a shape I did not expect, do I look again or turn away?",
+      "If my own judgement were quietly tested this week, would haste show in it, or care?"
+    ],
+    "pointsBn": [
+      "কার যোগ্যতা বা আন্তরিকতা নিয়ে আমি লোকের কথা শুনেই রায় দিয়ে রেখেছি, নিজে দেখিনি?",
+      "কেউ কেমন মানুষ তা জানতে চাইলে আমি কি তাকে ন্যায্য সুযোগ দিই, নাকি ফাঁদ পেতে বসে থাকি?",
+      "শেষ কোন নেয়ামতের জন্য আল্লাহর শোকর করেছি, আর তারপর সেটা দিয়ে কী করেছি?",
+      "সত্য কোনো কথা অচেনা চেহারায় এলে আমি কি আবার তাকাই, নাকি মুখ ফিরিয়ে নিই?",
+      "এ সপ্তাহে কেউ যদি চুপচাপ আমার বিচারবুদ্ধি যাচাই করত, সেখানে কি তাড়াহুড়ো ধরা পড়ত, না যত্ন?"
+    ],
+    "lessonEn": "Do not settle what a person is from rumour or a first glance; give them a fair chance to show it, and look twice before you judge anything that seems strange.",
+    "lessonBn": "গুজব শুনে বা একবার দেখে কারও ব্যাপারে রায় দেবেন না; নিজেকে চেনানোর ন্যায্য সুযোগ তাকে দিন, আর অচেনা কিছু বিচার করার আগে দ্বিতীয়বার তাকান।"
   }
 };
 
