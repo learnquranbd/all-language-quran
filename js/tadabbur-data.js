@@ -80479,6 +80479,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Eyes can be open and still see nothing; when you are called to guidance, or stand before someone who needs you, look again until you truly see, and ask Allah for that sight.",
     "lessonBn": "চোখ খোলা থাকলেই দেখা হয় না। হেদায়েতের ডাক এলে, কিংবা আপনাকে দরকার এমন কারও সামনে দাঁড়ালে, আবার তাকান, যতক্ষণ না সত্যিই দেখতে পান। আর সেই দৃষ্টি আল্লাহর কাছে চেয়ে নিন।"
+  },
+  "2:105": {
+    "reflectionEn": "Someone receives good, and a person who loses nothing by it is still unhappy. The verse shows that heart in its own time: those who disbelieved among the People of the Book, and the idolaters, did not want any good to come down to the believers from their Lord. It tells what those people felt, and gives me no verdict on any neighbour today. Then it turns from their wish to Allah: He singles out for His mercy whom He wills, and His bounty is great. What He sends does not wait for anyone's approval. That steadies me when I am resented. It also questions me: when good comes to someone I do not like, what does my heart want to happen next?",
+    "reflectionBn": "কারও ভালো হলো, আর তাতে যার কিছুই খোয়া গেল না সেও মন খারাপ করে বসে রইল। আয়াতটি তার নিজের সময়ের এমন কিছু মনের খবর দেয়। আহলে কিতাবের মধ্যে যারা কুফরী করেছিল তারা, আর মুশরিকরা চাইত না যে মুমিনদের উপর তাদের রবের কাছ থেকে কোনো কল্যাণ নেমে আসুক। এ কথা সেই মানুষগুলোর মনের কথা। আজকের কোনো প্রতিবেশীকে নিয়ে রায় দেওয়ার অধিকার এতে আমি পাই না। এরপর আয়াত তাদের চাওয়া ছেড়ে আল্লাহর কথায় চলে যায়: তিনি যাকে চান নিজের রহমতের জন্য বেছে নেন, আর তাঁর অনুগ্রহ বিশাল। তিনি যা পাঠান, তা কারও সম্মতির অপেক্ষায় থাকে না। কেউ আমার ভালো সইতে না পারলে কথাটা আমাকে স্থির রাখে। আবার আমাকেই প্রশ্ন করে: যাকে আমার ভালো লাগে না তার ঘরে যখন কল্যাণ আসে, আমার মন তখন কী চায়?",
+    "pointsEn": [
+      "Whose good news this month did I hear with a smile and then quietly wish had not happened?",
+      "Is there a good thing I have delayed asking Allah for, because I felt certain people would never let it reach me?",
+      "When I count my own gifts, do I speak as if I earned them, or as someone who was given them?",
+      "Do I ever take a verse about certain people long ago and lay it on someone I know today?",
+      "For which person I find hard to like could I ask Allah for something good tonight?"
+    ],
+    "pointsBn": [
+      "এ মাসে কার সুখবর আমি হাসিমুখে শুনেছি, অথচ মনে মনে চেয়েছি খবরটা সত্যি না হলেই ভালো হতো?",
+      "এমন কোনো কল্যাণ কি আছে, যা আল্লাহর কাছে চাইতে আমি দেরি করছি, কারণ ধরেই নিয়েছি কিছু মানুষ তা আমার কাছে পৌঁছাতে দেবে না?",
+      "নিজের পাওয়া জিনিসগুলো যখন গুনি, তখন কি এমনভাবে বলি যেন সব আমার অর্জন, নাকি এমনভাবে যেন আমাকে দেওয়া হয়েছে?",
+      "অনেক আগের কিছু মানুষকে নিয়ে বলা কোনো আয়াত আমি কি কখনো আজকের চেনা কারও উপর চাপিয়ে দিই?",
+      "যাকে পছন্দ করা আমার জন্য কঠিন, এমন কার জন্য আজ রাতে আমি আল্লাহর কাছে ভালো কিছু চাইতে পারি?"
+    ],
+    "lessonEn": "No one's ill will can hold back what Allah sends, and no one's wishing earns it; so ask Him for His mercy, and be glad when it reaches someone else.",
+    "lessonBn": "আল্লাহ যা পাঠান, কারও অনিচ্ছা তা আটকাতে পারে না, আবার শুধু আশা করে কেউ তা আদায়ও করতে পারে না। তাই তাঁর কাছে রহমত চান, আর তা অন্যের কাছে পৌঁছালে খুশি হন।"
   }
 };
 

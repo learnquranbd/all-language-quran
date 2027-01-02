@@ -11491,6 +11491,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:105": {
+    "sections": [
+      {
+        "h": {
+          "en": "Their Wish, Then His Choice",
+          "bn": "তাদের চাওয়া, তারপর তাঁর বাছাই"
+        },
+        "p": [
+          {
+            "en": "Ma yawaddu lladhina kafaru min ahli l-kitabi wa-la l-mushrikin: those who disbelieved among the People of the Book, and the idolaters, do not like that any good should be sent down to you from your Lord. The verse is twenty-five Arabic words, and it moves in two steps. The first step reports what certain people did not want. The second leaves them and speaks only of Allah: He singles out for His mercy whom He wills, and He is the possessor of great bounty. Their dislike is stated and, as we read it, given no power over what follows.",
+            "bn": "মা ইয়াওয়াদ্দুল্লাযীনা কাফারূ মিন আহলিল কিতাবি ওয়ালাল মুশরিকীন: আহলে কিতাবের মধ্যে যারা কুফরী করেছে তারা, আর মুশরিকরা পছন্দ করে না যে তোমাদের রবের কাছ থেকে তোমাদের উপর কোনো কল্যাণ নাযিল হোক। আরবিতে পঁচিশটি শব্দ, চলে দুই ধাপে। প্রথম ধাপে আছে কিছু মানুষ কী চাইত না, তার খবর। দ্বিতীয় ধাপ তাদের ছেড়ে শুধু আল্লাহর কথা বলে: তিনি যাকে চান নিজের রহমতের জন্য বেছে নেন, আর তিনি বিশাল অনুগ্রহের মালিক। আমরা এভাবে পড়ি: তাদের অপছন্দের কথা বলা হলো ঠিকই, কিন্তু পরে যা আসে তার উপর সেই অপছন্দের কোনো জোর আয়াত মানে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an marks the join with 2:104: there the subject was how some Jews behaved towards the Prophet ﷺ, here it is their attitude to the Muslims in general. The word khayr, good, then carries on into 2:106, where Allah promises something better than a verse He replaces, or its like. The verb has neighbours too. In 2:96 it is used of a wish to live a thousand years, and in 2:109 of a wish to turn the believers back. Here the question is what was not wished, and why that did not matter.",
+            "bn": "২:১০৪ আয়াতের সঙ্গে যোগটা ধরিয়ে দেয় মাআরিফুল কুরআন। সেখানে কথা ছিল নবী ﷺ-এর সঙ্গে কিছু ইয়াহূদীর আচরণ নিয়ে, আর এখানে কথা সাধারণ মুসলিমদের প্রতি তাদের মনোভাব নিয়ে। খাইর, অর্থাৎ কল্যাণ বা উত্তম, শব্দটি এরপর ২:১০৬ আয়াতেও চলে আসে। সেখানে আল্লাহ কথা দেন, কোনো আয়াত বদলালে তিনি তার চেয়ে উত্তম কিংবা তার মতো কিছু আনেন। ক্রিয়াটিরও প্রতিবেশী আছে। ২:৯৬ আয়াতে তা হাজার বছর বাঁচার কামনা, ২:১০৯ আয়াতে মুমিনদের ফিরিয়ে নেওয়ার কামনা। এখানে প্রশ্ন হলো কী চাওয়া হয়নি, আর তাতে কেন কিছু এসে যায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yawaddu, and Min Around Good",
+          "bn": "ইয়াওয়াদ্দু, আর খাইরের দুপাশে মিন"
+        },
+        "p": [
+          {
+            "en": "Yawaddu is a verb of the heart. At-Tabari explains it as yuhibbu, to love or like, and names mawaddah, affection, among its nouns. Al-Qurtubi explains it as yatamanna, to wish for, and al-Baghawi gives both. So the verse is not listing what these people did to the believers. It opens a feeling that could have stayed hidden. At-Tabari says so: Allah let the believers see the rancour and envy these people kept inside, even if their tongues showed something else.",
+            "bn": "ইয়াওয়াদ্দু মনের ক্রিয়া। তাবারী এর অর্থ করেন ইউহিব্বু, ভালোবাসা বা পছন্দ করা, আর এর বিশেষ্যগুলোর মধ্যে মাওয়াদ্দাহ, মানে মমতা, শব্দটিও আনেন। কুরতুবীর অর্থ ইয়াতামান্না, কামনা করা। বাগাভী দুটোই দেন। তাই এই মানুষগুলো মুমিনদের সঙ্গে কী কী করেছিল, আয়াত তার তালিকা দিচ্ছে না। যে অনুভূতি লুকানোই থেকে যেতে পারত, সেটা খুলে দেখাচ্ছে। তাবারীও তা-ই বলেন: মুখে অন্য কিছু দেখালেও ভেতরে তারা যে বিদ্বেষ আর হিংসা পুষে রাখত, আল্লাহ মুমিনদের তা জানিয়ে দিলেন।"
+          },
+          {
+            "en": "Around khayr a small word comes twice. In min khayrin, al-Qurtubi calls the min an added particle and al-Baghawi a connecting one. What it does to the meaning shows in two short glosses. As-Sa'di says: neither a little nor a lot. Al-Muyassar says: the least good. The second min, in min rabbikum, points to the source, from your Lord. It was not a large success they disliked. Any good at all was unwelcome, if it came down to the believers from Him.",
+            "bn": "খাইর শব্দটির দুপাশে ছোট একটা শব্দ আসে দুবার। মিন খাইরিন-এর মিন-কে কুরতুবী বলেন অতিরিক্ত অব্যয়, বাগাভী বলেন সংযোগের অব্যয়। অর্থে এর কাজটা ধরা পড়ে দুটি ছোট ব্যাখ্যায়। সা'দী বলেন, কমও নয়, বেশিও নয়। মুয়াসসার বলে, সামান্যতম কল্যাণ। দ্বিতীয় মিন, মিন রাব্বিকুম, উৎস দেখায়: তোমাদের রবের কাছ থেকে। বড় কোনো সাফল্য দেখে তাদের খারাপ লেগেছিল, কথা এমন নয়। তাঁর কাছ থেকে মুমিনদের উপর নেমে এলে যেকোনো কল্যাণই তাদের অপছন্দ ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Good Was Coming Down",
+          "bn": "কোন কল্যাণ নেমে আসছিল"
+        },
+        "p": [
+          {
+            "en": "The commentators give that good different widths. At-Tabari names revelation: they wished that Allah would not send down the Furqan, and the rulings and signs He revealed to Muhammad ﷺ. Al-Baghawi says good and prophethood. Al-Muyassar opens the word further, to Qur'an or knowledge, help or glad tidings, and Ma'arif al-Qur'an to any kind of blessing whatsoever. As-Sa'di names what actually arrived: a Book sent to their Messenger, to purify them, to teach them the Book and wisdom, and to teach them what they had not known. Ibn Kathir calls it the complete and perfect law.",
+            "bn": "সেই কল্যাণ কতটা চওড়া, তাফসীরকারেরা তা নানাভাবে বলেন। তাবারী ওহীর নাম নেন: তারা চাইত আল্লাহ যেন ফুরকান না পাঠান, আর মুহাম্মাদ ﷺ-এর কাছে যে বিধান ও নিদর্শন ওহী করেছেন তাও না পাঠান। বাগাভী বলেন, কল্যাণ ও নবুওয়াত। মুয়াসসার শব্দটাকে আরও খুলে দেয়: কুরআন বা ইলম, সাহায্য বা সুসংবাদ। মাআরিফুল কুরআনের কথায়, যেকোনো রকমের নিয়ামত। বাস্তবে কী এসে পৌঁছেছিল, সা'দী তা বলেন: তাদের রাসূলের উপর এক কিতাব, যা তাদের পবিত্র করবে, কিতাব ও হিকমত শেখাবে, আর যা তারা জানত না তা শেখাবে। ইবন কাসীর একে বলেন পূর্ণাঙ্গ ও নিখুঁত শরীয়ত।"
+          },
+          {
+            "en": "Why would anyone mind? At-Tabari answers with hasad and baghy, envy and overstepping against the believers. As-Sa'di says it was envy, and hatred that Allah should single you out with His bounty. What envy is, and how it differs from wanting the same good for yourself, is set out in the reflection on 2:109, and baghy in the one on 2:90. One further thought is ours, not a commentator's. If the good is the revelation at-Tabari names, it is guidance, and guidance is not a field with one harvest. Had they welcomed it, it could have been theirs as well.",
+            "bn": "এতে কারও খারাপ লাগবে কেন? তাবারীর জবাব হাসাদ ও বাগয়: মুমিনদের প্রতি হিংসা আর সীমালঙ্ঘন। সা'দী বলেন হিংসার কথা, আর এই ঘৃণার কথা যে আল্লাহ তোমাদেরই তাঁর অনুগ্রহের জন্য বেছে নিলেন। হিংসা কী, আর নিজের জন্যও একই ভালো চাওয়ার সঙ্গে তার তফাত কোথায়, তা আছে ২:১০৯ আয়াতের আলোচনায়। বাগয়ের কথা আছে ২:৯০ আয়াতে। আরও একটা কথা আমাদের নিজেদের, কোনো তাফসীরকারের নয়। কল্যাণ বলতে যদি তাবারীর বলা সেই ওহী বোঝায়, তবে তা হেদায়েত, আর হেদায়েত এমন জমি নয় যাতে ফসল একবারই ওঠে। স্বাগত জানালে তা তাদেরও হতে পারত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Only It Were Better",
+          "bn": "আরও ভালো হলে তো মানতাম"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi opens with a conversation. When Muslims said to their allies among the Jews, believe in Muhammad ﷺ, they answered that what they were being called to was no better than what they already had, and that they would have been glad had it been good. Allah then sent down this verse to show that the claim was untrue. Al-Wahidi carries the same account from the commentators. Neither gives a chain here. Ma'arif al-Qur'an says the verse answers their claim of goodwill, not their claim to a better religion.",
+            "bn": "বাগাভী শুরু করেন একটা কথোপকথন দিয়ে। মুসলিমরা যখন তাদের ইয়াহূদী মিত্রদের বলতেন, মুহাম্মাদ ﷺ-এর উপর ঈমান আনো, তারা জবাব দিত: যেদিকে ডাকছ তা আমাদের যা আছে তার চেয়ে ভালো নয়, ভালো হলে তো আমরা খুশিই হতাম। তখন আল্লাহ এই আয়াত নাযিল করে জানিয়ে দিলেন, দাবিটা সত্য নয়। ওয়াহিদীও মুফাসসিরদের বরাতে একই বিবরণ দেন। এখানে দুজনের কেউই সনদ দেননি। মাআরিফুল কুরআন বলে, আয়াত জবাব দেয় তাদের শুভকামনার দাবির, তাদের ধর্ম উত্তম হওয়ার দাবির নয়।"
+          },
+          {
+            "en": "Al-Baghawi adds another account, introduced with it is said. Prophets had been sent from the children of Ishaq (AS), and when the Prophet ﷺ was sent from the children of Isma'il (AS), this was not what those Jews had wished or liked, so the verse came down. The idolaters had a reason of their own: he came declaring that they were astray and finding fault with their gods. One group minded where he came from, the other what he said about their idols. They met in a single feeling. Both accounts stand here as reports, and neither as the settled occasion.",
+            "bn": "'বলা হয়' কথাটি দিয়ে বাগাভী আরও একটি বিবরণ আনেন। নবীগণ এসেছিলেন ইসহাক (আঃ)-এর বংশ থেকে। নবী ﷺ যখন এলেন ইসমাঈল (আঃ)-এর বংশ থেকে, সেই ইয়াহূদীদের তা মনমতো হয়নি, পছন্দও হয়নি। তাই আয়াতটি নাযিল হয়। মুশরিকদের কারণ ছিল আলাদা: তিনি এসে জানালেন তারা পথভ্রষ্ট, আর তাদের উপাস্যদের দোষ ধরলেন। এক দলের আপত্তি তিনি কোন বংশের, অন্য দলের আপত্তি মূর্তি নিয়ে তাঁর কথায়। অনুভূতিটা গিয়ে মিলল এক জায়গায়। দুটি বিবরণই এখানে বর্ণনা হিসেবে আনা হলো, কোনোটিকেই নাযিলের নিশ্চিত প্রেক্ষাপট বলা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Drawn Around Some, Not Everyone",
+          "bn": "কিছু মানুষের কথা, সবার নয়"
+        },
+        "p": [
+          {
+            "en": "The sentence does not say the People of the Book. It says those who disbelieved among them, and at-Tabari, turning it into plain prose, writes that many of the People of the Book do not like this. Al-Baghawi and as-Sa'di take the people meant to be Jews. As the commentaries tell it, these were people around the first believers. The verse describes what they felt, and it licenses nothing against any living person or community: no suspicion of a Jewish, Christian or any other neighbour, no contempt, no harm. Elsewhere the Qur'an says of the People of the Book that they are not all the same (3:113).",
+            "bn": "বাক্যটি 'আহলে কিতাব' বলে থেমে যায়নি। বলেছে, তাদের মধ্যে যারা কুফরী করেছে। সহজ গদ্যে বলতে গিয়ে তাবারীও লেখেন, আহলে কিতাবের অনেকে এটা পছন্দ করে না। বাগাভী ও সা'দীর মতে এখানে উদ্দেশ্য ইয়াহূদীরা। তাফসীরগুলোর বিবরণে এরা প্রথম যুগের মুমিনদের আশপাশের মানুষ। আয়াত তাদের মনের অবস্থা বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না: ইয়াহূদী, খ্রিস্টান বা অন্য কোনো প্রতিবেশীকে সন্দেহ নয়, অবজ্ঞা নয়, ক্ষতিও নয়। অন্যত্র কুরআন আহলে কিতাব সম্পর্কে বলে, তারা সবাই এক রকম নয় (৩:১১৩)।"
+          },
+          {
+            "en": "At-Tabari draws a warning from this for the believers of that day: Allah forbade them to lean on those who were their enemies among these two groups, or to accept what these brought them as advice. Ibn Kathir says the verse shows how intense that enmity was, to cut affection between the two sides. We read both as words about that time, not as advice about anyone today. Beside them, as our own cross-reference, stands 60:8: Allah does not forbid kindness and justice to those who have not fought you over religion or driven you from your homes. Its readings are set out there.",
+            "bn": "তাবারী এখান থেকে সে সময়ের মুমিনদের জন্য একটা সতর্কতা বের করেন: এই দুই দলের মধ্যে যারা তাঁদের শত্রু ছিল, তাদের উপর নির্ভর করতে আর উপদেশ হিসেবে তারা যা নিয়ে আসত তা মেনে নিতে আল্লাহ তাঁদের নিষেধ করলেন। ইবন কাসীর বলেন, আয়াতটি দেখায় সেই শত্রুতা কত তীব্র ছিল, যাতে দুই পক্ষের মধ্যকার মমতা ছিন্ন হয়। দুটি কথাকেই আমরা সেই সময়ের কথা হিসেবে পড়ি, আজকের কারও ব্যাপারে উপদেশ হিসেবে নয়। এর পাশে আমরা নিজেরা মিলিয়ে রাখছি ৬০:৮ আয়াত: দীনের কারণে যারা তোমাদের সঙ্গে লড়েনি, ঘর থেকেও বের করে দেয়নি, তাদের প্রতি সদাচার ও ইনসাফ করতে আল্লাহ নিষেধ করেন না। সে আয়াতের ব্যাখ্যাগুলো তার নিজের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy: One Word, Several Answers",
+          "bn": "রহমত: এক শব্দ, কয়েকটি উত্তর"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu yakhtassu bi-rahmatihi man yasha': and Allah singles out for His mercy whom He wills. What is the mercy? Al-Qurtubi gives the answer of 'Ali ibn Abi Talib (RA) first: His prophethood, for which He singled out Muhammad ﷺ. Al-Baghawi also begins with prophethood, and al-Muyassar says prophethood and the message. At-Tabari says the same, then lets the sentence reach further: Allah sends as messenger whom He wills, and He grants faith to whom He loves and guides him to it. On his reading a prophet and an ordinary believer are both inside this mercy.",
+            "bn": "ওয়াল্লাহু ইয়াখতাসসু বিরাহমাতিহী মাইঁ ইয়াশা: আর আল্লাহ যাকে চান নিজের রহমতের জন্য বেছে নেন। এই রহমত কী? কুরতুবী প্রথমে আনেন আলী ইবন আবী তালিব (রাঃ)-এর উত্তর: তাঁর নবুওয়াত, যার জন্য তিনি মুহাম্মাদ ﷺ-কে বেছে নিয়েছেন। বাগাভীও নবুওয়াত দিয়েই শুরু করেন, আর মুয়াসসার বলে নবুওয়াত ও রিসালাত। তাবারীও তা-ই বলেন, তারপর বাক্যটিকে আরও দূরে নিয়ে যান: আল্লাহ যাকে চান রাসূল করে পাঠান, আর যাকে ভালোবাসেন তাকে ঈমান দান করেন ও সেদিকে পথ দেখান। তাঁর ব্যাখ্যায় একজন নবী আর একজন সাধারণ মুমিন, দুজনেই এই রহমতের ভেতরে।"
+          },
+          {
+            "en": "There are other answers. Some said the mercy is the Qur'an, al-Qurtubi reports, and it is also said to be general, every kind of mercy Allah has granted His servants in the past and the present. Al-Baghawi passes on, as something said, Islam and guidance. These answers stand side by side, and this article does not choose. Almost the whole sentence returns in 3:74. In 43:32 the question is asked of people who wanted to place revelation themselves: is it they who apportion your Lord's mercy? There too the word has several explanations.",
+            "bn": "উত্তর আরও আছে। কুরতুবী জানান, কিছু লোকের মতে রহমত হলো কুরআন। এও বলা হয় যে কথাটা ব্যাপক: আগে ও পরে আল্লাহ তাঁর বান্দাদের যত রকম রহমত দিয়েছেন, সবই এর মধ্যে। বাগাভী 'বলা হয়' বলে আনেন ইসলাম ও হেদায়েতের কথা। উত্তরগুলো পাশাপাশিই থাকল, এ লেখা কোনোটিকে বেছে নিচ্ছে না। প্রায় পুরো বাক্যটি আবার আসে ৩:৭৪ আয়াতে। আর ৪৩:৩২ আয়াতে প্রশ্নটা করা হয় তাদের, যারা ওহী কার কাছে আসবে তা নিজেরাই ঠিক করতে চেয়েছিল: আপনার রবের রহমত কি তারা বণ্টন করে? সেখানেও শব্দটির ব্যাখ্যা একাধিক।"
+          },
+          {
+            "en": "Why call a message or a person's guidance mercy at all? At-Tabari explains: because by it Allah brings whoever receives it to His pleasure and love, to the winning of the Garden, and to His praise. All of that, he says, is mercy from Allah to him. Al-Qurtubi describes Allah's mercy to His servants in two words, in'am and 'afw, His favour to them and His pardon. So the gift is named by where it leads.",
+            "bn": "কিন্তু রিসালাত বা কারও হেদায়েত পাওয়াকে রহমত বলা কেন? তাবারী বুঝিয়ে দেন: কারণ আল্লাহ এর মাধ্যমেই বান্দাকে পৌঁছে দেন তাঁর সন্তুষ্টি ও ভালোবাসায়, জান্নাত পাওয়ার সাফল্যে, আর তাঁর প্রশংসায়। তাঁর কথায়, এর সবটাই বান্দার প্রতি আল্লাহর রহমত। বান্দার প্রতি আল্লাহর রহমতকে কুরতুবী দুটি শব্দে বোঝান: ইনআম ও আফউ, তাদের নিয়ামত দেওয়া আর ক্ষমা করা। অর্থাৎ দানটি যেখানে নিয়ে যায়, নামটা এসেছে সেখান থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Gift No Longing Can Claim",
+          "bn": "শুধু আশায় যা মেলে না"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu dhu l-fadli l-'azim: and Allah is the possessor of great bounty. Al-Baghawi defines fadl as starting to do good to someone with no cause that calls for it. At-Tabari applies it to everyone: whatever good His servants reach, in their religion or in their worldly life, comes from Him, begun by Him as a favour, without their having a right to it from Him. Al-Muyassar speaks of giving that is plentiful and wide. Beside the first half of the verse, we hear it as an answer. Some hearts disliked even the least good, and He who gives is vast in giving.",
+            "bn": "ওয়াল্লাহু যুল ফাদলিল আযীম: আর আল্লাহ বিশাল অনুগ্রহের মালিক। বাগাভী ফাদলের সংজ্ঞা দেন এভাবে: কোনো কারণ ছাড়াই নিজে থেকে কারও উপকার শুরু করা। তাবারী কথাটা সবার বেলায় খাটান। বান্দারা দীনে বা দুনিয়ায় যে কল্যাণই পায়, তা আল্লাহর কাছ থেকে। তিনিই অনুগ্রহ করে তার সূচনা করেন, তাঁর কাছে সেটা তাদের কোনো পাওনা নয়। মুয়াসসার বলে অঢেল ও প্রশস্ত দানের কথা। আয়াতের প্রথম অর্ধেকের পাশে রাখলে শব্দটা আমাদের কানে জবাবের মতো শোনায়। কিছু মন সামান্যতম কল্যাণও সইতে পারছিল না, আর যিনি দেন তাঁর দান বিশাল।"
+          },
+          {
+            "en": "At-Tabari hears a hint in this ending, directed at the People of the Book: the guidance given to the Prophet ﷺ and the believers is a favour, and Allah's blessings are not reached by wishes; they are gifts He assigns to whom He wills. The Qur'an uses his word, amani, of a claim on Paradise in 2:111. Ma'arif al-Qur'an adds the comfort in it, that this jealousy can do the Muslims no harm. But the hint cuts both ways, and this is our own inference: if guidance is not won by wishing, we have nothing here to boast about, and the verse tells no one that they were passed over.",
+            "bn": "এই সমাপ্তিতে তাবারী আহলে কিতাবের প্রতি একটা ইঙ্গিত শুনতে পান। নবী ﷺ ও মুমিনদের যে হেদায়েত দেওয়া হয়েছে তা অনুগ্রহ। আল্লাহর নিয়ামত আশা-আকাঙ্ক্ষা দিয়ে পাওয়া যায় না, এ তাঁর দান, যাকে চান তাকেই দেন। তাঁর ব্যবহার করা আমানী শব্দটি ২:১১১ আয়াতে আছে জান্নাতের এক দাবি প্রসঙ্গে। মাআরিফুল কুরআন এর সান্ত্বনার দিকটা যোগ করে: এই হিংসা মুসলিমদের কোনো ক্ষতি করতে পারে না। তবে ইঙ্গিতটা দুদিকেই কাটে, আর এ কথা আমাদের নিজেদের। হেদায়েত যদি আশা করে জেতা না যায়, তবে এখানে আমাদের গর্ব করার কিছু নেই। আর কাউকে বাদ দেওয়া হয়েছে, এমন কথাও আয়াত কাউকে বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked For at the Door",
+          "bn": "দরজায় দাঁড়িয়ে যা চাওয়া"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. Two general narrations, not reported about it, still sit close to its words. In Sahih Muslim (713) the Prophet ﷺ taught a short prayer for entering the mosque and another for leaving it. The first asks for the gates of Allah's mercy, the second for His bounty: rahmah going in, fadl coming out, the two words of our verse in the same order, as we notice. The wording is in the reflection on 2:64.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। তবে দুটি সাধারণ বর্ণনা আছে, এ আয়াত প্রসঙ্গে নয়, কিন্তু এর শব্দগুলোর খুব কাছাকাছি। সহীহ মুসলিমে (৭১৩) নবী ﷺ মসজিদে ঢোকার একটি ছোট দোয়া শিখিয়েছেন, বেরোনোর আরেকটি। প্রথমটিতে চাওয়া হয় আল্লাহর রহমতের দরজা, দ্বিতীয়টিতে তাঁর অনুগ্রহ। ঢুকতে রাহমাহ, বেরোতে ফাদল: আমাদের আয়াতের দুটি শব্দ, একই ক্রমে। এই মিলটুকু আমাদের চোখে পড়া। কথাগুলো আছে ২:৬৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The second is in Sahih al-Bukhari (6010), from Abu Hurayrah (RA). A bedouin in the congregation prayed aloud for mercy on himself and Muhammad ﷺ and no one else. Afterwards the Prophet ﷺ told him he had narrowed a thing that is wide. The wording is at 7:185. He is not like the people of our verse. Still, his prayer shows how easily a good heart can want mercy with a fence around it. Singling out belongs to Allah, and no servant is asked to do it for Him.",
+            "bn": "দ্বিতীয়টি সহীহ বুখারীতে (৬০১০), আবু হুরায়রা (রাঃ) থেকে। জামাতে দাঁড়িয়ে এক বেদুইন উঁচু গলায় রহমত চাইল শুধু নিজের জন্য আর মুহাম্মাদ ﷺ-এর জন্য, আর কারও জন্য নয়। পরে নবী ﷺ তাকে জানালেন, প্রশস্ত একটা জিনিসকে সে সংকীর্ণ করে ফেলেছে। কথাগুলো আছে ৭:১৮৫ আয়াতের আলোচনায়। আমাদের আয়াতের মানুষদের মতো সে নয়। তবু তার দোয়া দেখায়, ভালো মনও কত সহজে বেড়া দেওয়া রহমত চেয়ে বসে। কাকে বেছে নেওয়া হবে, তা আল্লাহর ব্যাপার। বান্দাকে সে কাজ করতে বলা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Good Lands Next Door",
+          "bn": "কল্যাণ যখন পাশের ঘরে"
+        },
+        "p": [
+          {
+            "en": "A colleague is promoted, a cousin's child finishes memorising the Qur'an, a family we once quarrelled with finds peace. None of it was taken from me, yet something in me may wish it had not come. To us that is a place to begin, not a verdict, and I can at least name whose gift it is. Al-Bukhari (13) records a general measure for faith, quoted at 4:73: wanting for a brother what one wants for oneself. When others dislike my good, I need not live in fear of them or argue them into liking it. They were never the ones sending it.",
+            "bn": "সহকর্মীর পদোন্নতি হলো, চাচাতো ভাইয়ের সন্তান হিফজ শেষ করল, একসময় যাদের সঙ্গে ঝগড়া ছিল তাদের ঘরে শান্তি এল। এর কিছুই আমার কাছ থেকে কেড়ে নেওয়া হয়নি। তবু ভেতরে কেউ হয়তো বলে, না এলেই ভালো হতো। আমাদের কাছে এটা শুরু করার জায়গা, রায় নয়। তখন অন্তত এটুকু মনে করতে পারি, দানটা কার। বুখারী (১৩) সাধারণভাবে ঈমানের একটা মাপকাঠি বর্ণনা করেছেন, যা ৪:৭৩ আয়াতের আলোচনায় আছে: নিজের জন্য যা চাই, ভাইয়ের জন্যও তা চাওয়া। আর আমার ভালো যখন অন্যদের সয় না, তখন তাদের ভয়ে থাকতে হবে না, তর্ক করে তাদের খুশিও করাতে হবে না। যা এসেছে, তারা তো কখনো তার প্রেরক ছিল না।"
+          },
+          {
+            "en": "So the verse leaves two things to do. First, look at what has come down to me, beginning with the Book I am reading now, and be glad of Allah's bounty and mercy, as 10:58 commands. Second, ask. Here is a prayer in our own words, not narrated: O Allah, Possessor of great bounty, single me out for Your mercy though I have no claim on it. Clear my heart of any wish that Your good should miss someone. Whose good, tonight, will I find it hardest to say amin to?",
+            "bn": "আয়াতটি তাই দুটি কাজ হাতে দিয়ে যায়। এক, আমার উপর যা নেমে এসেছে তার দিকে তাকানো, এখন যে কিতাব পড়ছি সেটি দিয়েই শুরু করে, আর তাতে খুশি হওয়া। আল্লাহর অনুগ্রহ ও রহমতে খুশি হওয়ার আদেশ আছে ১০:৫৮ আয়াতে। দুই, চাওয়া। এই দোয়াটি আমাদের নিজেদের ভাষায়, হাদীসে বর্ণিত নয়: হে আল্লাহ, বিশাল অনুগ্রহের মালিক, কোনো দাবি না থাকলেও আমাকে আপনার রহমতের জন্য বেছে নিন। আপনার কল্যাণ কারও কাছে না পৌঁছাক, এমন চাওয়া থেকে আমার মন পরিষ্কার করে দিন। আজ রাতে কার কল্যাণে আমীন বলতে আমার সবচেয়ে বেশি কষ্ট হবে?"
+          }
+        ]
+      }
+    ]
+  },
   "2:106": {
     "sections": [
       {
