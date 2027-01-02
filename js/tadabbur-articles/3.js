@@ -20355,6 +20355,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:197": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Warning Rests On",
+          "bn": "সতর্ক করার কারণটা কী"
+        },
+        "p": [
+          {
+            "en": "Mata'un qalilun thumma ma'wahum jahannamu wa-bi'sa l-mihad: a small enjoyment, then their refuge is Hell, and wretched is the resting place. The verse before it told the listener not to be deceived by the movement of those who disbelieve through the land, and the reflection on 3:196 asks who is addressed and what that movement was. This verse gives the reason. Ibn 'Ashur says that the whole sentence explains the words do not let it deceive you. What looked large is measured, and then followed to its end.",
+            "bn": "মাতাউন কালীলুন ছুম্মা মা'ওয়াহুম জাহান্নামু ওয়া বি'সাল মিহাদ: সামান্য ভোগ, তারপর তাদের ঠিকানা জাহান্নাম, আর কত মন্দ সে বিছানা। যারা কুফরি করেছে, দেশে দেশে তাদের চলাফেরা যেন শ্রোতাকে ধোঁকা না দেয়, আগের আয়াত তা বলে রেখেছে। কথাটা কাকে বলা, চলাফেরাটাই বা কী, তা আছে ৩:১৯৬ আয়াতের আলোচনায়। এ আয়াত দেয় কারণ। ইবন আশূর বলেন, ধোঁকা যেন না দেয়, এ কথাটিরই ব্যাখ্যা পুরো বাক্যটি। চোখে যা বড় লেগেছিল, আগে তার মাপ নেওয়া হলো, তারপর দেখানো হলো তার শেষ কোথায়।"
+          },
+          {
+            "en": "The Arabic opens on the verdict, a small enjoyment, and leaves the listener to supply what is being called small. At-Tabari supplies their movement about the land and their dealings in it, and al-Qurtubi too says their movement. Ar-Razi passes on az-Zajjaj's answer, that it is the earning and the profit. As-Sa'di says all of this, and Ibn Kathir, everything they are in. The answers widen from the journey to the income to a whole way of living, and the same two words are laid over each.",
+            "bn": "আরবি বাক্য শুরু হয় রায় দিয়ে: সামান্য ভোগ। কোন জিনিসকে সামান্য বলা হচ্ছে, সেটা শ্রোতাকে বুঝে নিতে হয়। তাবারীর মতে তা দেশে দেশে তাদের চলাফেরা আর কাজকারবার। কুরতুবীও চলাফেরার কথাই বলেন। রাযী যাজ্জাজের জবাবটি আনেন: তা হলো আয় আর মুনাফা। সা'দী বলেন, এর সবটাই। ইবন কাসীর বলেন, তারা যা কিছুর মধ্যে আছে তার সব। জবাবগুলো ক্রমে চওড়া হয়, সফর থেকে আয়ে, আয় থেকে গোটা জীবনযাপনে। আর প্রতিটির উপর বসে একই দুটি শব্দ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bought to Be Used",
+          "bn": "ব্যবহারের জন্যই কেনা"
+        },
+        "p": [
+          {
+            "en": "What is mata'? Ibn 'Ashur gives the word two senses here. It is a thing bought in order to be enjoyed, and it is a benefit close at hand; for the second he points to 3:185, where the life of this world is called mata'. Al-Qurtubi says nearly the same: mata' is whatever gives its benefit quickly. The reflection on 3:185 lists the household goods that commentators gave as examples. Neither definition calls the benefit false. The word says when it comes, which is soon, and here.",
+            "bn": "মাতা' মানে কী? ইবন আশূর এখানে শব্দটির দুটি অর্থ দেন। এক, উপভোগ করার জন্য যে জিনিস কেনা হয়। দুই, হাতের কাছের নগদ উপকার। দ্বিতীয় অর্থের জন্য তিনি ৩:১৮৫ আয়াত দেখান, যেখানে দুনিয়ার জীবনকেই মাতা' বলা হয়েছে। কুরতুবীর কথাও কাছাকাছি: যা থেকে চটজলদি উপকার মেলে, তা-ই মাতা'। ঘরের কোন কোন জিনিস দিয়ে তাফসীরকারেরা এর উদাহরণ দিয়েছেন, তা আছে ৩:১৮৫ আয়াতের আলোচনায়। উপকারটা মিথ্যা, এমন কথা কোনো সংজ্ঞাতেই নেই। শব্দটি শুধু জানায় উপকারটা কখন আসে: তাড়াতাড়ি, আর এখানেই।"
+          },
+          {
+            "en": "Al-Baghawi sets three phrases side by side: a small enjoyment, a bare sufficiency that perishes, and a pleasure that passes away. Al-Muyassar says small and passing. As-Sa'di says that it has no firmness and does not stay. At-Tabari gives it a limit: they are allowed to enjoy it for a little, until they reach their terms and death takes them. Read together, these are not complaints about the goods. They sound to us like the description of something borrowed, useful today and due back on a day already fixed.",
+            "bn": "বাগাভী পাশাপাশি তিনটি কথা রাখেন: সামান্য ভোগ, কোনোমতে চলার মতো সম্বল যা ফুরিয়ে যায়, আর এমন আনন্দ যা মিলিয়ে যায়। মুয়াসসার বলে, সামান্য ও ক্ষণস্থায়ী। সা'দী বলেন, এর কোনো স্থিরতা নেই, টিকে থাকাও নেই। তাবারী সীমাটা বলে দেন: অল্প কিছুদিন তাদের এটা ভোগ করতে দেওয়া হয়, যতক্ষণ না মেয়াদ ফুরায় আর মৃত্যু এসে তাদের নিয়ে যায়। সব মিলিয়ে পড়লে এগুলো জিনিসপত্রের নামে নালিশ নয়। আমাদের কাছে শোনায় ধার করা জিনিসের বর্ণনার মতো: আজ কাজে লাগছে, ফেরত দেওয়ার দিনটাও ঠিক করা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Measures of Small",
+          "bn": "সামান্য, কিসের তুলনায়"
+        },
+        "p": [
+          {
+            "en": "Small beside what? Az-Zamakhshari offers three ways to fill that in. It may be small beside what they have missed of the bliss of the Hereafter. It may be small beside the reward Allah has prepared for the believers. Or it may be small in itself, because it comes to an end, and whatever passes is small. Al-Baydawi keeps to the second and names the shortness of its time; al-Qurtubi gives the third. As-Sa'di measures it by what follows: they enjoy it for a little, and are punished for it for long.",
+            "bn": "সামান্য, কিন্তু কিসের তুলনায়? যামাখশারী তিনটি জবাব দেন। হতে পারে, আখিরাতের যে সুখ তারা হারাল তার তুলনায়। হতে পারে, মুমিনদের জন্য আল্লাহ যে প্রতিদান তৈরি রেখেছেন তার তুলনায়। আবার হতে পারে, জিনিসটা নিজেই সামান্য, কারণ তা ফুরিয়ে যায়, আর যা ফুরায় তা-ই সামান্য। বায়যাবী দ্বিতীয়টি নেন, আর বলেন এর মেয়াদ কত ছোট। কুরতুবী দেন তৃতীয়টি। সা'দী মাপেন পরে যা আসছে তা দিয়ে: তারা ভোগ করে অল্প সময়, আর এর জন্য শাস্তি পায় দীর্ঘ সময়।"
+          },
+          {
+            "en": "Ar-Razi looks inside the enjoyment before he looks at its length. It is called small, he says, because the bliss of this world is mixed with troubles and regrets, and then in the end it is cut off and finished. After that he draws a line of time. There was an age without beginning in which it did not exist, and there will be an age without end in which it no longer exists. Hold the span of its existence against those two, he says, and it is too little even to be called small.",
+            "bn": "রাযী কতদিনের হিসাবে যাওয়ার আগে ভোগের ভেতরটা দেখেন। তিনি বলেন, একে সামান্য বলার কারণ, দুনিয়ার সুখে বিপদ আর আফসোস মিশে থাকে, তার উপর শেষমেশ তা কেটে যায়, ফুরিয়ে যায়। এরপর তিনি টানেন সময়ের রেখা। পেছনে আছে এমন এক কাল যার শুরু নেই, তখন এ সুখ ছিল না। সামনে আছে এমন এক কাল যার শেষ নেই, তখন এ সুখ থাকবে না। এই দুইয়ের পাশে তার টিকে থাকার সময়টুকু রাখুন। তিনি বলেন, তা এতই কম যে সামান্য বললেও ঠিকমতো বলা হয় না।"
+          },
+          {
+            "en": "Al-Qurtubi, az-Zamakhshari and al-Baydawi all bring one saying of the Prophet ﷺ here, in which this world beside the Hereafter is what a finger brings back from the sea. Al-Qurtubi names at-Tirmidhi for it. It is in his Jami' (2323), from al-Mustawrid (RA), and he grades it hasan sahih. Muslim's version is quoted in the reflection on 9:38. The saying speaks of this world as a whole and does not mention this verse, so its measure falls on a believer's goods as much as on anyone else's.",
+            "bn": "কুরতুবী, যামাখশারী ও বায়যাবী তিনজনই এখানে নবী ﷺ-এর একটি কথা আনেন, যেখানে আখিরাতের পাশে দুনিয়া হলো সমুদ্রে আঙুল ডুবিয়ে তুললে তাতে যেটুকু উঠে আসে। কুরতুবী এর জন্য তিরমিযীর নাম নেন। তাঁর জামে গ্রন্থে (২৩২৩) তা আছে মুসতাওরিদ (রাঃ) থেকে, আর তিনি একে হাসান সহীহ বলেছেন। মুসলিমের ভাষ্যটি উদ্ধৃত আছে ৯:৩৮ আয়াতের আলোচনায়। কথাটি গোটা দুনিয়াকে নিয়ে, এ আয়াতের উল্লেখ তাতে নেই। তাই এর মাপ অন্যের সম্পদের উপর যতটা খাটে, মুমিনের সম্পদের উপরও ততটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Then, in the Middle",
+          "bn": "মাঝখানে একটি তারপর"
+        },
+        "p": [
+          {
+            "en": "Between the enjoyment and the refuge stands one word, thumma, then. At-Tabari places it at death: the enjoyment runs until their terms, and the refuge comes after their dying. Ma'wa, he explains, is the destination to which they will betake themselves on the Day of Resurrection. Al-Baghawi and al-Muyassar also say destination. So the verse does not promise that the comfort will break down in this life. An onlooker who keeps waiting for someone's fall, as if that would settle the matter, is waiting for something these words never said.",
+            "bn": "ভোগ আর ঠিকানার মাঝখানে দাঁড়িয়ে আছে একটি শব্দ: ছুম্মা, তারপর। তাবারী একে বসান মৃত্যুর মুহূর্তে। ভোগ চলে তাদের মেয়াদ পর্যন্ত, আর সেই ঠিকানা আসে মরণের পরে। মা'ওয়া মানে, তিনি বলেন, কিয়ামতের দিন তারা যে গন্তব্যে গিয়ে উঠবে। বাগাভী ও মুয়াসসারও বলেন গন্তব্য। এ দুনিয়াতেই আরাম ভেঙে পড়বে, এমন কোনো কথা তাই আয়াত দেয় না। কেউ যদি কারও পতনের অপেক্ষায় বসে থাকে, যেন তাতেই সব মীমাংসা হবে, সে এমন কিছুর অপেক্ষা করছে যা এ আয়াতে বলাই হয়নি।"
+          },
+          {
+            "en": "Ibn Kathir introduces the verse by saying that what is extended to them is a drawing-on by degrees, a term the reflection on 7:182 explains. Then he lines up verses like it. In three of them, we notice, the same word stands at the same joint. In 10:70 there is enjoyment in this world, then the return to Allah. In 31:24 they enjoy for a little, then they are driven to a harsh punishment. In 28:61 a man is given the enjoyment of worldly life, then he is among those brought. Each verse grants the enjoyment first, and none lets it have the last word.",
+            "bn": "ইবন কাসীর আয়াতটি আনেন এ কথা বলে যে, তাদের যা দেওয়া হচ্ছে তা ধাপে ধাপে টেনে নেওয়া। এর মানে খুলে বলা আছে ৭:১৮২ আয়াতের আলোচনায়। এরপর তিনি একই ধরনের কয়েকটি আয়াত সাজান। আমাদের চোখে পড়ে, তার তিনটিতে ঠিক একই জোড়ের মুখে একই শব্দ। ১০:৭০ আয়াতে দুনিয়ায় ভোগ, তারপর আল্লাহর কাছে ফেরা। ৩১:২৪ আয়াতে অল্প কিছুদিনের ভোগ, তারপর কঠিন শাস্তির দিকে বাধ্য হয়ে যাওয়া। ২৮:৬১ আয়াতে একজনকে দুনিয়ার জীবনের ভোগ দেওয়া হলো, তারপর সে হাজির করা লোকদের একজন। প্রতিটি আয়াত ভোগটা আগে মেনে নেয়, কিন্তু শেষ কথা তাকে বলতে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Spread This Bed",
+          "bn": "এ বিছানা পাতল কে"
+        },
+        "p": [
+          {
+            "en": "Wa-bi'sa l-mihad: and wretched is the resting place. At-Tabari explains the word as a bed and a place to lie down, and says that Hell is what is meant. Al-Qurtubi's gloss turns to those who made it: wretched is what they smoothed out for themselves by their disbelief, and what Allah smoothed out for them of the Fire. Az-Zamakhshari and al-Baydawi give only the first half, what they smoothed for themselves. The reflection on 30:44 follows the same root to its better use, where people who do good are smoothing a place of their own.",
+            "bn": "ওয়া বি'সাল মিহাদ: আর কত মন্দ সে বিছানা। তাবারী শব্দটির অর্থ করেন বিছানা ও শোয়ার জায়গা, আর বলেন এখানে উদ্দেশ্য জাহান্নাম। কুরতুবীর ব্যাখ্যা তাকায় যারা বিছানাটা পেতেছে তাদের দিকে: কত মন্দ তা, যা তারা নিজেদের কুফর দিয়ে নিজেদের জন্য বিছিয়েছে, আর আল্লাহ তাদের জন্য আগুনের যা বিছিয়ে রেখেছেন। যামাখশারী ও বায়যাবী শুধু প্রথম অংশটুকু দেন, যা তারা নিজেদের জন্য বিছিয়েছে। একই ধাতুর ভালো ব্যবহারটা দেখা যায় ৩০:৪৪ আয়াতের আলোচনায়, সেখানে নেক আমলকারীরা নিজেদের জন্য জায়গা বিছাচ্ছে।"
+          },
+          {
+            "en": "As we hear them, two nouns of the verse answer each other. Mata' is the comfort that can be had at once. Mihad is the comfort a person expects at the end, when the travelling is over and he lies down. People who went freely about the land are shown the one place where the going stops. The homely word is what makes the sentence so grave. It also leaves a living reader some room, because a bed is made beforehand, and what someone is laying down today can still be changed.",
+            "bn": "আমাদের কানে আয়াতের দুটি বিশেষ্য একে অন্যের জবাব দেয়। মাতা' হলো সেই আরাম, যা এখনই পাওয়া যায়। মিহাদ হলো সেই আরাম, যা মানুষ আশা করে সব শেষে, পথচলা ফুরালে যখন গা এলিয়ে দেয়। যারা দেশে দেশে ইচ্ছেমতো ঘুরেছে, তাদের দেখানো হলো সেই একটা জায়গা যেখানে ঘোরাঘুরি থামে। শব্দটা এত ঘরোয়া বলেই বাক্যটা এত ভারী। আবার যে পাঠক এখনো বেঁচে আছে, তার জন্য এতে একটু ফাঁকও থাকে। বিছানা তো আগেই পাতা হয়, আর আজ কেউ যা পাতছে তা এখনো বদলানো যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Honey With Poison in It",
+          "bn": "বিষ মেশানো মধু"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then raises a question: was that enjoyment a favour, a ni'ma, from Allah to them? A group of scholars said that they are not favoured in this world, and he reports this as the view of Shaykh Abu al-Hasan al-Ash'ari. The evidence is this verse and others like it: 3:178 on respite, 7:182 and 7:183 on being led on by degrees, 23:55 on wealth and children. A true favour, in this argument, is one clear of every tinge of harm, now or later, and what the disbelievers have is mixed with pains and punishments.",
+            "bn": "কুরতুবী এরপর একটা প্রশ্ন তোলেন: এই ভোগ কি তাদের প্রতি আল্লাহর নিয়ামত ছিল? একদল আলেম বলেছেন, দুনিয়ায় তাদের নিয়ামত দেওয়া হয়নি। কুরতুবী জানান, এটা শায়খ আবুল হাসান আশআরীর মত। দলিল এ আয়াত, আর এর মতো আরও কয়েকটি: অবকাশ নিয়ে ৩:১৭৮, ধাপে ধাপে টেনে নেওয়া নিয়ে ৭:১৮২ ও ৭:১৮৩, ধন আর সন্তান নিয়ে ২৩:৫৫। এ যুক্তিতে আসল নিয়ামত তা-ই, যাতে এখন বা পরে ক্ষতির কোনো মিশেল নেই। আর কাফিরদের হাতে যা আছে, তাতে কষ্ট আর শাস্তি মিশে আছে।"
+          },
+          {
+            "en": "They draw a picture of it. Someone sets before another a sweet made of honey, and there is poison in it. The one who eats may enjoy the taste, yet nobody says that he was done a favour, because his life is lost in it. Ar-Razi, on this same verse, reasons in that direction without mentioning a dispute: a small favour that becomes the cause of a great harm is not counted as a favour, and he too cites 3:178 and 7:183. On this view the pleasure was felt, but its end decides what it should be called.",
+            "bn": "তাঁরা একটা ছবি আঁকেন। কেউ কারও সামনে মধুর মিষ্টান্ন রাখল, তাতে বিষ মেশানো। যে খেল, স্বাদটা তার ভালো লাগতে পারে। তবু কেউ বলবে না যে তার উপকার করা হয়েছে, কারণ তাতেই তার প্রাণ যায়। রাযীও এ আয়াতের আলোচনায় একই দিকে যুক্তি দেন, যদিও কোনো মতভেদের কথা তোলেন না: ছোট একটা নিয়ামত যখন বিরাট ক্ষতির কারণ হয়, তখন তাকে আর নিয়ামত গোনা হয় না। তিনিও আনেন ৩:১৭৮ ও ৭:১৮৩। এ মতে স্বাদটা পাওয়া গেছে ঠিকই, তবে নাম কী হবে তা ঠিক করে দেয় শেষটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Softness, Flour and Thanks",
+          "bn": "কোমলতা, মিহি আটা আর শোকর"
+        },
+        "p": [
+          {
+            "en": "Another group, the Qadi Abu Bakr among them, held that Allah did favour them in this world. They begin from the word. Ni'ma, they say, goes back to na'ma, softness of living, the word 44:27 uses for the comfort Pharaoh's people left behind, and flour is called na'im when it has been ground very fine. Al-Qurtubi's own preference is this one, and he calls it the sound view. His proof is that Allah required those who disbelieve, and everyone answerable to Him, to thank Him, and thanks is only ever given for a favour.",
+            "bn": "আরেক দল, কাযী আবু বকর তাঁদের একজন, বলেছেন, দুনিয়ায় আল্লাহ তাদের নিয়ামত দিয়েছেন। তাঁরা শুরু করেন শব্দ থেকে। নি'মা শব্দটি এসেছে না'মা থেকে, যার মানে জীবনের কোমলতা, আরাম। ফেরাউনের লোকেরা যে আরাম ফেলে গিয়েছিল, ৪৪:২৭ আয়াতে তার জন্য এ শব্দই আছে। আটা খুব মিহি করে পেষা হলে তাকেও বলে না'ইম। কুরতুবীর নিজের পছন্দ এ মতটিই, একেই তিনি সঠিক বলেন। তাঁর দলিল, যারা কুফরি করেছে তাদের উপর, আর যাদের উপরই দায়িত্ব আছে তাদের সবার উপর, আল্লাহ তাঁর শোকর ফরজ করেছেন। আর শোকর তো হয় কেবল নিয়ামতেরই।"
+          },
+          {
+            "en": "He brings verses for it. In 7:74 Thamud are told to remember the favours of Allah. In 28:77 Qarun is told to do good as Allah has done good to him. In 16:112 a safe and well-fed town denies the favours of Allah, in 16:83 people know His favour and then deny it, and 35:3 calls on all mankind to remember it. As for the poisoned sweet, he answers that whoever hid the poison in something sweet, and did not make the man swallow it plain, was gentle with him for the moment, so calling it a favour is not far-fetched.",
+            "bn": "এর পক্ষে তিনি আয়াত আনেন। ৭:৭৪ আয়াতে সামূদকে বলা হয়, আল্লাহর নিয়ামতগুলো মনে করো। ২৮:৭৭ আয়াতে কারূনকে বলা হয়, আল্লাহ যেমন তোমার ভালো করেছেন, তুমিও তেমন ভালো করো। ১৬:১১২ আয়াতে নিরাপদ, সচ্ছল এক জনপদ আল্লাহর নিয়ামত অস্বীকার করে। ১৬:৮৩ আয়াতে মানুষ তাঁর নিয়ামত চেনে, তারপর অস্বীকার করে। আর ৩৫:৩ সব মানুষকে ডেকে বলে তা মনে করতে। বিষ মেশানো মিষ্টির জবাবে তিনি বলেন, যে নিরেট বিষ না গিলিয়ে তা মিষ্টির ভেতরে রাখল, সে ওই মুহূর্তটুকুর জন্য তো নরম আচরণই করল। একে নিয়ামত বলা তাই খুব দূরের কথা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Two Sides Meet",
+          "bn": "দুই মত যেখানে মেলে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi closes by sorting favours into two kinds. Some bring benefit, the pleasures that reached them. Others turn harm away, the troubles that were kept from them. On the second kind, he says, there is one view only: every pain and illness held back from them was a favour. Nor do they dispute that He did not favour them with the favour of His religion. So the disagreement is narrower than it first looked. It is over the pleasures alone, and whether favour is the right name for them.",
+            "bn": "শেষে কুরতুবী নিয়ামতকে দুই ভাগ করেন। এক ভাগ উপকার এনে দেয়: যেসব স্বাদ-আনন্দ তাদের কাছে পৌঁছেছে। আরেক ভাগ ক্ষতি ঠেকায়: যেসব বিপদ তাদের থেকে সরিয়ে রাখা হয়েছে। তিনি বলেন, দ্বিতীয় ভাগ নিয়ে মত একটাই। যত ব্যথা আর অসুখ তাদের থেকে দূরে রাখা হয়েছে, তা তাদের উপর নিয়ামত। আর তাঁর দীনের নিয়ামত যে তাদের দেওয়া হয়নি, তা নিয়েও তাঁদের মধ্যে কোনো মতভেদ নেই। মতভেদটা তাই শুরুতে যত বড় লেগেছিল, তত বড় নয়। প্রশ্ন শুধু ওই স্বাদ-আনন্দ নিয়ে: নিয়ামত নামটা তাকে মানায় কি না।"
+          },
+          {
+            "en": "We set the two views down and do not choose. To us each guards against something. The first guards against envy: do not call a thing good before you have seen where it ends. The second guards against ingratitude: whatever ease reaches anyone has come from Allah, and He is owed thanks for it. Neither side says that ease is a sign of His approval. An onlooker who was shaken by what he saw in 3:196 hears the same reply from both, that what he is looking at is not yet the whole.",
+            "bn": "দুটি মতই আমরা এখানে রাখলাম, কোনোটি বেছে নিলাম না। আমাদের চোখে প্রতিটি মত একটা বিপদ থেকে বাঁচায়। প্রথমটি বাঁচায় হিংসা থেকে: শেষ কোথায় তা না দেখে কোনো জিনিসকে ভালো বলে বসবেন না। দ্বিতীয়টি বাঁচায় নাশোকরি থেকে: যার কাছে যে আরামই পৌঁছাক, তা এসেছে আল্লাহর কাছ থেকে, আর এর জন্য শোকর তাঁরই পাওনা। আরাম তাঁর সন্তুষ্টির চিহ্ন, এ কথা কোনো পক্ষই বলে না। ৩:১৯৬ আয়াতের দৃশ্য দেখে যার মন টলেছিল, দুই মতের কাছেই সে একই জবাব পায়: চোখের সামনে যা আছে, সেটাই পুরোটা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said of Them, Asked of Me",
+          "bn": "কথা তাদের, প্রশ্ন আমার কাছে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks of people who disbelieved, whom Ibn 'Ashur takes to be the idolaters, and it states an end that is Allah's alone to give. It licenses nothing against any living person or community. Another person's house, salary or good health is no proof that Allah is angry with him, and no proof that He is pleased. We do not know how any life will close, and someone far from faith today may yet die a believer. What is ours is to wish that for him, and to ask Allah for it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলছে এমন মানুষদের কথা যারা কুফরি করেছিল, ইবন আশূরের মতে তারা মুশরিক। আর যে পরিণতির কথা বলছে, তা দেওয়ার মালিক একমাত্র আল্লাহ। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কারও বাড়ি, বেতন বা সুস্বাস্থ্য প্রমাণ করে না যে আল্লাহ তার উপর রাগ করেছেন, আবার এটাও প্রমাণ করে না যে তিনি খুশি। কোন জীবন কীভাবে শেষ হবে আমরা জানি না। আজ যে ঈমান থেকে অনেক দূরে, সে-ও মুমিন হয়ে মারা যেতে পারে। আমাদের কাজ তার জন্য সেটাই চাওয়া, আল্লাহর কাছে দোয়া করা।"
+          },
+          {
+            "en": "My own goods are mata' as well: the phone, the new room, the good month at work, each quick to please and already on its way out. The scholars' question can be put to every one of them. Where is this taking me? If it makes me put off a prayer or cover up a wrong, there is something in the honey. And have I thanked Allah for it? The next verse, 3:198, turns to those who feared their Lord, and to what stays. So enjoy the lawful thing, thank its Giver, and share some of it while it is still in your hand.",
+            "bn": "আমার নিজের জিনিসপত্রও তো মাতা'। হাতের ফোন, নতুন ঘর, কাজে ভালো একটা মাস: সবই চট করে মন ভরায়, আর এখনই বিদায়ের পথে। আলেমদের প্রশ্নটা এর প্রতিটিকে করা যায়। এটা আমাকে কোথায় নিচ্ছে? এর টানে যদি নামায পিছিয়ে দিই বা কোনো অন্যায় ঢেকে রাখি, তবে মধুতে কিছু একটা মেশানো আছে। আর এর জন্য আল্লাহর শোকর কি করেছি? পরের আয়াত, ৩:১৯৮, ফেরে তাদের দিকে যারা রবকে ভয় করেছে, আর সেই জিনিসের দিকে যা থেকে যায়। তাই হালাল জিনিস উপভোগ করুন, যিনি দিয়েছেন তাঁর শোকর করুন, আর হাতে থাকতে থাকতেই কিছুটা ভাগ করে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "3:198": {
     "sections": [
       {

@@ -80777,6 +80777,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Leave the verdict on who has strayed and who is guided to the One who knows, follow what He sent down, and keep asking Him to guide your own steps.",
     "lessonBn": "কে পথ হারিয়েছে আর কে পথ পেয়েছে, সে রায় ছেড়ে দিন যিনি জানেন তাঁর হাতে। আপনি তাঁর নাযিল করা কথা মেনে চলুন, আর নিজের জন্য হিদায়াত চাইতে থাকুন।"
+  },
+  "3:197": {
+    "reflectionEn": "Think of something that pleased you a year ago, a purchase or a good week. How much of it is still with you? This verse takes the ease that might deceive an onlooker and calls it a small enjoyment, then names what comes after it for those who refused their Lord. It does not say that the enjoyment was unreal. It says that it is not the end of the story. The sentence is about them, and it gives me no right to guess how anyone's life will close. But I live among small enjoyments too. Before I envy another person's share, or settle down inside my own, I can ask two things: where is this taking me, and have I thanked the One who gave it?",
+    "reflectionBn": "এক বছর আগে কোন জিনিসটা পেয়ে খুব ভালো লেগেছিল, মনে করে দেখুন। হয়তো শখের কোনো কেনাকাটা, হয়তো সুন্দর একটা সপ্তাহ। তার কতটুকু এখনো সঙ্গে আছে? যে আরাম দেখে মানুষের চোখে ধাঁধা লাগতে পারে, এ আয়াত তার নাম দেয় সামান্য ভোগ। তারপর বলে, যারা রবকে মানতে চায়নি তাদের সামনে কী আছে। ভোগটা মিথ্যা ছিল, এমন কথা আয়াত বলে না। বলে, গল্প এখানে শেষ নয়। কথাটা তাদের নিয়ে। কার জীবন কীভাবে শেষ হবে, তা আন্দাজ করার অধিকার এ থেকে আমি পাই না। তবে ছোট ছোট ভোগ তো আমার চারপাশেও আছে। অন্যের ভাগ দেখে হিংসা করার আগে, কিংবা নিজেরটা নিয়ে নিশ্চিন্তে গা এলিয়ে দেওয়ার আগে দুটো কথা জিজ্ঞেস করতে পারি: এটা আমাকে কোথায় নিচ্ছে? আর যিনি দিয়েছেন, তাঁর শোকর কি করেছি?",
+    "pointsEn": [
+      "Which pleasure of last year did I think would change my life, and where is it now?",
+      "What do I own that is quietly taking me away from prayer, honesty or my family?",
+      "For which comfort have I never once thanked Allah by name?",
+      "When I see someone living well without faith, do I envy them, judge them, or pray for them?",
+      "If tonight were the end of my share, what would I be glad to have given away?"
+    ],
+    "pointsBn": [
+      "গত বছর কোন আনন্দটা পেয়ে ভেবেছিলাম জীবন বদলে যাবে? সেটা এখন কোথায়?",
+      "আমার কোন জিনিসটা চুপচাপ আমাকে নামায, সততা বা পরিবার থেকে দূরে সরিয়ে নিচ্ছে?",
+      "কোন আরামটার জন্য আমি আজ পর্যন্ত একবারও আল্লাহর শোকর করিনি?",
+      "ঈমান ছাড়াই কেউ ভালো আছে দেখলে আমি কী করি: হিংসা করি, বিচার করি, নাকি তার জন্য দোয়া করি?",
+      "আজ রাতেই যদি আমার ভাগ ফুরিয়ে যায়, কোন জিনিসটা দান করে গিয়েছি ভেবে খুশি হতাম?"
+    ],
+    "lessonEn": "Enjoy what is lawful as something small and passing, thank Allah for it, and look at where it is leading you before you envy what anyone else has.",
+    "lessonBn": "হালাল জিনিস উপভোগ করুন, তবে তা সামান্য আর অল্প দিনের জেনে। এর জন্য আল্লাহর শোকর করুন। অন্যের যা আছে তা দেখে হিংসা করার আগে দেখুন, নিজেরটা আপনাকে কোথায় নিয়ে যাচ্ছে।"
   }
 };
 
