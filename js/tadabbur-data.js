@@ -80039,6 +80039,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep good in the places no one sees, and leave other people's secrets to Allah; the Day of testing is His, and your own heart is what you can prepare.",
     "lessonBn": "যেখানে কেউ দেখে না, সেখানেও ভালো কিছু রাখুন, আর অন্যের গোপন বিষয় আল্লাহর হাতে ছেড়ে দিন। যাচাইয়ের দিন তাঁর, আপনি তৈরি করতে পারেন শুধু নিজের অন্তর।"
+  },
+  "76:6": {
+    "reflectionEn": "Behind the cup there is a spring. The verse before promised the righteous a drink; this one speaks of water that does not run out, and of people who make it gush wherever they please. Here it is the other way round. I go to the water, I wait for it, I worry that it will end, and an hour later I am thirsty again. Look at what the people beside that spring are called. Not owners, not masters, but servants of Allah. Those who let Him direct their days are given a stream they may direct as they like. So what am I rationing out of fear today, and whose servant do I show myself to be when I decide where it goes?",
+    "reflectionBn": "পেয়ালার পেছনে আছে এক ঝরনা। আগের আয়াত নেককারদের পানীয়ের কথা দিয়েছে। এ আয়াত বলে এমন পানির কথা, যা ফুরায় না, আর এমন মানুষের কথা, যারা যেখানে খুশি তা বইয়ে দেয়। এখানে ব্যাপারটা উল্টো। পানির কাছে আমাকেই যেতে হয়, অপেক্ষা করতে হয়, ফুরিয়ে যাওয়ার ভয় করতে হয়। ঘণ্টাখানেক পরে আবার তৃষ্ণা পায়। সেই ঝরনার পাশের মানুষগুলোকে কী নামে ডাকা হলো দেখুন। মালিক নয়, কর্তা নয়, আল্লাহর বান্দা। নিজের দিনগুলো যারা তাঁর হুকুমে চালিয়েছে, তাদের হাতে দেওয়া হয় ইচ্ছেমতো চালানোর মতো এক স্রোত। তাহলে আজ কোন জিনিস আমি ভয়ে ভয়ে আগলে রাখছি? আর তা কোথায় যাবে ঠিক করার সময় আমি নিজেকে কার বান্দা বলে দেখাই?",
+    "pointsEn": [
+      "What do I hold back because I fear it will run out, and who taught me that fear?",
+      "If someone watched how I spent this week, whose servant would they say I am?",
+      "Which thirst in me keeps returning however often I feed it, and have I told Allah about it?",
+      "Is there water, food or time in my hands today that I could send towards someone who is waiting?",
+      "When I am finally free to choose, do my choices still look like those of a servant of Allah?"
+    ],
+    "pointsBn": [
+      "ফুরিয়ে যাবে ভেবে কোন জিনিসটা আমি আটকে রাখি? এই ভয় আমাকে শেখাল কে?",
+      "এ সপ্তাহটা আমি কীভাবে কাটিয়েছি, কেউ যদি তা দেখত, আমাকে কার বান্দা বলত?",
+      "আমার ভেতরের কোন তৃষ্ণা যতবার মেটাই, ততবার ফিরে আসে? সে কথা কি আল্লাহকে বলেছি?",
+      "আজ আমার হাতে কি এমন পানি, খাবার বা সময় আছে, যা অপেক্ষায় থাকা কারও দিকে পাঠিয়ে দিতে পারি?",
+      "নিজের ইচ্ছেমতো বেছে নেওয়ার সুযোগ যখন পাই, তখনো কি আমার বাছাই আল্লাহর বান্দার মতো থাকে?"
+    ],
+    "lessonEn": "Allah's servants are promised a spring that never fails and goes where they wish; let Him direct your days now, and send what He has given you towards someone in need.",
+    "lessonBn": "আল্লাহর বান্দাদের জন্য আছে এমন এক ঝরনার ওয়াদা, যা শুকায় না আর তাদের ইচ্ছেমতো বয়ে চলে। আজকের দিনগুলো তাঁর হুকুমে চালান, আর তিনি যা দিয়েছেন তা থেকে অভাবী কারও দিকে কিছু পাঠিয়ে দিন।"
   }
 };
 

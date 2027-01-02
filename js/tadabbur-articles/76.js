@@ -627,6 +627,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "76:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Cup Has a Source",
+          "bn": "পেয়ালার পেছনে এক উৎস"
+        },
+        "p": [
+          {
+            "en": "'Aynan yashrabu biha 'ibadu llahi yufajjirunaha tafjira: a spring from which the servants of Allah drink, making it gush forth. The verse has seven Arabic words and opens with a noun, not with a new statement, so it leans on what came before. 76:5 gave the righteous a cup whose mixture is kafur. This verse goes behind the cup, to the water. The reflection on 76:5 tells what as-Sa'di hears in that step: no fear of the drink running out, because its supply is never cut off.",
+            "bn": "আইনান ইয়াশরাবু বিহা ইবাদুল্লাহি ইউফাজ্জিরূনাহা তাফজীরা: এক ঝরনা, যা থেকে আল্লাহর বান্দারা পান করবে, আর তারা তা উৎসারিত করে বইয়ে দেবে। আরবিতে এর শব্দ সাতটি। শুরু হয়েছে একটা নাম দিয়ে, নতুন কোনো বাক্য দিয়ে নয়। তাই আগের কথার উপর ভর দিয়েই একে পড়তে হয়। ৭৬:৫ নেককারদের হাতে দিয়েছে এমন পেয়ালা, যার মিশ্রণ কাফূর। এ আয়াত যায় পেয়ালার পেছনে, পানির কাছে। সা'দী এখানে যে ভরসার কথা শোনেন, তা আছে ৭৬:৫-এর আলোচনায়: পানীয় ফুরিয়ে যাওয়ার ভয় নেই, কারণ এর জোগান কখনো বন্ধ হয় না।"
+          },
+          {
+            "en": "What kafur is, whether a substance, a likeness or a spring's own name, is set out in the reflection on 76:5, and the question stays open there. This page stays with three things the present verse says: that they drink bi-ha, literally by it; that the drinkers are called servants of Allah; and that they themselves make the spring gush. Each of the three made the commentators stop and explain. Their answers differ, and the differences are kept.",
+            "bn": "কাফূর আসলে কী, কোনো বস্তু, উপমা, নাকি কোনো ঝরনার নাম, তা নিয়ে কথা আছে ৭৬:৫-এর আলোচনায়। প্রশ্নটা সেখানে খোলাই রাখা হয়েছে। এ লেখা থাকবে এ আয়াতের তিনটি কথা নিয়ে। তারা পান করে 'বিহা', শাব্দিক অর্থে তা দিয়ে। যারা পান করে, তাদের নাম আল্লাহর বান্দা। আর ঝরনাটা উৎসারিত করে তারা নিজেরাই। তিনটি জায়গাতেই তাফসীরকারেরা থেমে ব্যাখ্যা করেছেন। তাঁদের উত্তর এক নয়। সেই ভিন্নতা নিচে যেমন আছে তেমনই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Hangs on One Ending",
+          "bn": "একটি যবরের উপর কত কথা"
+        },
+        "p": [
+          {
+            "en": "The word 'aynan is in the accusative, and the commentators give several reasons. At-Tabari, on this verse, ties it to the cup's mixture as a hal, a word describing a state: the mixture comes from a spring. Ibn Kathir calls it tamyiz, a word that specifies. Al-Qurtubi lists more. It may stand in place of kafur, if that is a spring's name, as al-Farra' held; or in place of the cup; or it may be praise, with 'I mean' understood. Al-Baghawi passes on az-Zajjaj's preference: the meaning is 'from a spring'.",
+            "bn": "'আইনান' শব্দে যবর কেন, তাফসীরকারেরা তার কয়েকটি কারণ দেখান। তাবারী এ আয়াতে শব্দটিকে জোড়েন পেয়ালার মিশ্রণের সঙ্গে, 'হাল' হিসেবে, অর্থাৎ অবস্থা বোঝানো শব্দ: মিশ্রণটা আসে এক ঝরনা থেকে। ইবন কাসীর একে বলেন 'তাময়ীয', যে শব্দ নির্দিষ্ট করে দেয়। কুরতুবীর তালিকা আরও লম্বা। কাফূর যদি ঝরনার নাম হয়, যেমন ফাররার মত, তবে শব্দটি কাফূরের বদলে এসেছে। পেয়ালার বদলেও আসতে পারে। আবার প্রশংসার জন্যও হতে পারে, যেখানে 'আমি বোঝাচ্ছি' কথাটা উহ্য। বাগাভী জানান যাজ্জাজের পছন্দ: অর্থটা হলো 'এক ঝরনা থেকে'।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an shows why this matters to a reader who is no grammarian. If 'spring' explains kafur, it says, then it becomes certain that Kafur is the name of a spring. If 'spring' explains the cup, the cup holds a drink from a spring specified for Allah's servants. On the first reading we learn what the cup is mixed with; on the second, where the drink itself comes from. Al-Qurtubi sets such possibilities side by side and chooses none, and the reflection on 83:28 follows a similar debate over the spring named there.",
+            "bn": "ব্যাকরণ যার বিষয় নয়, তার কাছেও কথাটার দাম কোথায়, মাআরিফুল কুরআন তা দেখিয়ে দেয়। 'ঝরনা' শব্দটা যদি কাফূরের ব্যাখ্যা হয়, তবে নিশ্চিত হয়ে যায় যে কাফূর এক ঝরনার নাম। আর যদি পেয়ালার ব্যাখ্যা হয়, তবে পেয়ালায় আছে এমন ঝরনার পানীয়, যা আল্লাহর বান্দাদের জন্য নির্দিষ্ট। প্রথম পাঠে জানা যায় পেয়ালায় কী মেশানো হয়েছে, দ্বিতীয় পাঠে জানা যায় পানীয়টাই কোথা থেকে এসেছে। কুরতুবী এমন সম্ভাবনাগুলো পাশাপাশি রাখেন, কোনোটা বেছে নেন না। ৮৩:২৮-এর আলোচনায় সেখানকার ঝরনা নিয়েও প্রায় একই রকম বিতর্ক আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Ways to Hear Biha",
+          "bn": "'বিহা' শোনার তিন ধরন"
+        },
+        "p": [
+          {
+            "en": "One might expect yashrabu minha, he drinks from it. The verse says biha. The reflection on 76:5 gives al-Farra's answer in brief: drinking by it and drinking it mean the same. Al-Qurtubi also keeps his everyday parallel: a man speaks with good speech, bi-kalamin hasan, and a man speaks good speech, kalaman hasanan. At-Tabari carries the same example, and the same old line of verse, which opens sharibna bi-ma'i l-bahr, 'they drank of the sea's water' (our translation). On this view the two phrasings come to one sense.",
+            "bn": "মনে হতে পারে, কথাটা হওয়ার ছিল 'ইয়াশরাবু মিনহা', তা থেকে পান করে। আয়াত বলছে 'বিহা'। ফাররার উত্তর সংক্ষেপে আছে ৭৬:৫-এর আলোচনায়: 'তা দিয়ে পান করা' আর 'তা পান করা' অর্থে সমান। রোজকার কথা থেকে নেওয়া তাঁর নমুনাটিও কুরতুবী রাখেন: কেউ 'সুন্দর কথা দিয়ে' কথা বলে, আবার কেউ 'সুন্দর কথা' বলে। তাবারীও এই নমুনা আনেন, সঙ্গে আনেন একই পুরোনো কবিতার চরণ, যার শুরু 'শারিবনা বিমাইল বাহর': 'তারা পান করল সাগরের পানি' (আমাদের অনুবাদ)। এ মতে দুই রকম বলার অর্থ শেষে একই।"
+          },
+          {
+            "en": "Others put it more briefly. Al-Qurtubi records, as something said, that the meaning is 'they drink it' and the ba is extra. He then records that the ba stands in place of min, so that they drink from it, and names al-Qutabi for this. Al-Baghawi gives the same two options without choosing, and the Muyassar's paraphrase simply says minha, from it. The reflection on 68:6 meets this little letter again, and there al-Qurtubi cites the present verse as a parallel.",
+            "bn": "অন্যরা আরও সংক্ষেপে বলেন। কুরতুবী 'বলা হয়' কথাটি দিয়ে একটি মত আনেন: অর্থ হলো 'তারা তা পান করে', আর 'বা' অক্ষরটি অতিরিক্ত। তারপর আনেন আরেকটি মত: 'বা' এসেছে 'মিন'-এর জায়গায়, মানে তারা তা থেকে পান করে। এ মতের সঙ্গে তিনি কুতাবীর নাম দেন। বাগাভী এ দুটি সম্ভাবনাই তুলে ধরেন, কোনোটা বেছে নেন না। মুয়াসসার সোজা বলে 'মিনহা', তা থেকে। ৬৮:৬-এর আলোচনায় এই ছোট্ট অক্ষরটির সঙ্গে আবার দেখা হয়। সেখানে কুরতুবী এ আয়াতকেই নমুনা হিসেবে আনেন।"
+          },
+          {
+            "en": "The third way hears more in the letter. At-Tabari's own first gloss on yashrabu biha is yurwa biha: they are watered by it until their thirst is quenched. Al-Farra's words in al-Qurtubi touch this too: it is as though to drink by it is to be quenched by it. Ibn Kathir explains the grammar. The verb 'drink' has been made to hold the verb 'be quenched' inside it, and that is why it is joined to its object by bi. Read so, the verse says more than that they drink. It says the drink does what a drink is for.",
+            "bn": "তৃতীয় ধরনটি অক্ষরটির ভেতরে আরও কিছু শোনে। 'ইয়াশরাবু বিহা'র যে ব্যাখ্যা তাবারী নিজে সবার আগে দেন, তা হলো 'ইউরওয়া বিহা': তা দিয়ে তাদের তৃষ্ণা মিটিয়ে দেওয়া হয়। কুরতুবীতে ফাররার কথাতেও এর ছোঁয়া আছে: তা দিয়ে পান করা যেন তা দিয়ে তৃপ্ত হওয়া। ব্যাকরণটা বুঝিয়ে বলেন ইবন কাসীর। 'পান করা' ক্রিয়াটির ভেতরে 'তৃপ্ত হওয়া'র অর্থ পুরে দেওয়া হয়েছে, তাই সেটি 'বি' দিয়ে যুক্ত হয়েছে। এভাবে পড়লে আয়াত শুধু পান করার কথা বলে না। বলে, পানীয়ের যা কাজ, এ পানীয় তা পুরোপুরি করে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Drinking Until Thirst Is Gone",
+          "bn": "তৃষ্ণা একেবারে মিটে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a graded hadith to this verse. Al-Qurtubi relays one report, which al-Hasan raises to the Prophet ﷺ, from al-Hakim at-Tirmidhi's Nawadir al-Usul. Its topic is the springs of Paradise. Al-Qurtubi gives no grading, so its wording is left out and nothing here rests on it. What follows is a general narration about a different water, and no commentary read here ties it to 76:6.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে মান উল্লেখ করে কোনো হাদীস জোড়েনি। কুরতুবী একটি বর্ণনা আনেন হাকীম তিরমিযীর 'নাওয়াদিরুল উসূল' থেকে। হাসান তা নবী ﷺ-এর কথা হিসেবে বর্ণনা করেছেন। বিষয় জান্নাতের ঝরনা। কুরতুবী এর কোনো মান বলেন না। তাই কথাগুলো এখানে তোলা হলো না, এর উপর কিছু দাঁড় করানোও হলো না। নিচের হাদীসটি সাধারণ, অন্য এক পানির কথা। এখানে পড়া কোনো তাফসীর একে ৭৬:৬-এর সঙ্গে জোড়েনি।"
+          },
+          {
+            "en": "Al-Bukhari (6579) records from 'Abdullah ibn 'Amr (RA) that the Prophet ﷺ said: \"My Lake-Fount is (so large that it takes) a month's journey to cross it. Its water is whiter than milk, and its smell is nicer than musk (a kind of Perfume), and its drinking cups are (as numerous) as the (number of) stars of the sky; and whoever drinks from it, will never be thirsty.\" The Lake-Fount is the Prophet's ﷺ own and is not the spring of this verse. Its last clause, though, in our own comparison, puts plainly what at-Tabari and Ibn Kathir heard in yashrabu biha: a drink that ends thirst.",
+            "bn": "বুখারী (৬৫৭৯) আবদুল্লাহ ইবন আমর (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: \"আমার হাউজ এক মাসের পথ। তার পানি দুধের চেয়ে সাদা, তার ঘ্রাণ মিশকের চেয়ে সুগন্ধি, আর তার পানপাত্রগুলো আকাশের তারার মতো। যে তা থেকে পান করবে, সে আর কখনো তৃষ্ণার্ত হবে না।\" (আমাদের অনুবাদ) এই হাউজ নবী ﷺ-এর নিজের। এ আয়াতের ঝরনা সেটি নয়। তবে তাবারী ও ইবন কাসীর 'ইয়াশরাবু বিহা'র ভেতরে যা শুনেছেন, আমাদের নিজেদের তুলনায় হাদীসের শেষ কথাটা তা-ই সোজা ভাষায় বলে: এমন পানীয়, যা তৃষ্ণার শেষ টেনে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Servants Are Meant",
+          "bn": "কোন বান্দাদের কথা বলা হচ্ছে"
+        },
+        "p": [
+          {
+            "en": "Who are 'ibad Allah, the servants of Allah? The reflection on 76:5 gives three glosses: the friends of Allah, from Ibn 'Abbas (RA); those whom He admits into Paradise, from at-Tabari; those brought near, from Ibn Kathir. Do 76:5 and 76:6 then describe one company or two? Ibn Kathir tells them apart: the near ones drink the spring pure, and for the righteous it is blended. Ma'arif al-Qur'an says only that, if 'spring' explains the cup, the phrase may refer to a category other than the righteous. At-Tabari's gloss draws no such line. This page does not decide.",
+            "bn": "'ইবাদুল্লাহ', আল্লাহর বান্দা, কারা? ৭৬:৫-এর আলোচনায় তিনটি ব্যাখ্যা আছে: ইবন আব্বাস (রাঃ) থেকে, আল্লাহর ওলিরা; তাবারী থেকে, যাদের তিনি জান্নাতে দাখিল করবেন; ইবন কাসীর থেকে, নৈকট্যপ্রাপ্তরা। তাহলে ৭৬:৫ ও ৭৬:৬ আয়াতে একটি দলের কথা, নাকি দুটি দলের? ইবন কাসীর তাদের আলাদা করেন: নৈকট্যপ্রাপ্তরা এ ঝরনা থেকে পান করবে খাঁটি, আর নেককারদের জন্য তা মেশানো হবে। মাআরিফুল কুরআন শুধু বলে, 'ঝরনা' যদি পেয়ালার ব্যাখ্যা হয়, তবে কথাটা নেককারদের বাইরে আরেক শ্রেণিকে বোঝাতে পারে। তাবারীর ব্যাখ্যায় এমন কোনো ভাগ নেই। এ লেখাও কোনো রায় দেয় না।"
+          },
+          {
+            "en": "Two of them come back to this phrase at 39:7. Al-Qurtubi, explaining there a view of Ibn 'Abbas (RA) and as-Suddi, quotes 76:6 and glosses the servants as the believers. Al-Baghawi, on the same view, says such wording is general in expression and particular in meaning: some of the servants are intended. Every being in the heavens and the earth comes to the Most Merciful as a servant, as 19:93 says. Here the common name has become an honour, and the reflection on 25:63 explains those two kinds of servanthood.",
+            "bn": "৩৯:৭-এ এসে দুজন তাফসীরকার এ কথাটিতে আবার ফেরেন। সেখানে ইবন আব্বাস (রাঃ) ও সুদ্দীর একটি মত বোঝাতে গিয়ে কুরতুবী ৭৬:৬ উদ্ধৃত করেন, আর বান্দাদের অর্থ করেন মুমিনরা। একই মত প্রসঙ্গে বাগাভী বলেন, এমন কথা শব্দে ব্যাপক, অর্থে নির্দিষ্ট: এখানে কিছু বান্দাকে বোঝানো হয়েছে। ১৯:৯৩ বলে, আসমান ও জমিনের প্রত্যেকেই দয়াময়ের কাছে বান্দা হয়ে হাজির হবে। সবার সেই সাধারণ নামটাই এখানে হয়ে উঠেছে সম্মানের নাম। বান্দা হওয়ার এই দুই অর্থের কথা আছে ২৫:৬৩-এর আলোচনায়।"
+          },
+          {
+            "en": "By our count the exact phrase 'ibad Allah comes seven times in the Qur'an. Five are in Surat as-Saffat, at 37:40, 37:74, 37:128, 37:160 and 37:169, each followed by al-mukhlasin, a word the reflection on 37:43 studies. Two stand without that word: 44:18, in a messenger's words to Pharaoh's people, and this verse. 76:5 named people by their goodness; this verse names people by Him to whom they belong. The name is Allah's to give, and nothing in this verse lets anyone tell others that they are shut out of it.",
+            "bn": "আমাদের গণনায় 'ইবাদুল্লাহ' কথাটা কুরআনে হুবহু এসেছে ৭ বার। পাঁচবার সূরা সাফফাতে: ৩৭:৪০, ৩৭:৭৪, ৩৭:১২৮, ৩৭:১৬০ ও ৩৭:১৬৯ আয়াতে। প্রতিবারই তার পরে আছে 'আল-মুখলাসীন', যে শব্দের আলোচনা আছে ৩৭:৪৩-এর লেখায়। দুটি জায়গায় শব্দটি নেই: ৪৪:১৮ আয়াতে, ফেরাউনের কওমের উদ্দেশে এক রাসূলের কথায়, আর এ আয়াতে। ৭৬:৫ মানুষকে ডেকেছে তাদের নেকির নামে। এ আয়াত ডাকে তারা যাঁর, তাঁর নামে। এ নাম দেওয়ার মালিক আল্লাহ। এ আয়াতের জোরে কেউ অন্য কাউকে বলতে পারে না যে, সে এ নামের বাইরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Split, Pour and Steer",
+          "bn": "চিরে আনা, বইয়ে দেওয়া, চালিয়ে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Yufajjirunaha tafjira: the verb is followed by its own verbal noun. At-Tabari explains tafjir as making water flow and making it run. Ibn Kathir explains it as making it well up, and sets 17:90 and 18:33 beside it. Al-Qurtubi's word is splitting: they split it open as a man lets a river out here and there, to wherever he wants. Al-Baghawi has the same comparison, of someone who owns a river. The Muyassar adds ease: they make it run wherever they wish, an easy running.",
+            "bn": "ইউফাজ্জিরূনাহা তাফজীরা: ক্রিয়ার পরেই এসেছে সেই ক্রিয়ার নিজের মূল শব্দ। তাবারী 'তাফজীর'-এর অর্থ করেন পানি বইয়ে দেওয়া, চালু করে দেওয়া। ইবন কাসীর অর্থ করেন মাটি থেকে উৎসারিত করা, আর পাশে রাখেন ১৭:৯০ ও ১৮:৩৩। কুরতুবীর শব্দ হলো চেরা: তারা তা চিরে বের করে, যেমন মানুষ নদীর পানি এদিকে ওদিকে কেটে নেয়, যেখানে তার দরকার। বাগাভীও একই তুলনা দেন, যার নিজের একটা নদী আছে তার সঙ্গে। মুয়াসসার যোগ করে সহজতার কথা: তারা যেখানে চায়, সেখানে তা অনায়াসে বইয়ে দেয়।"
+          },
+          {
+            "en": "The early voices dwell less on the bursting than on the steering. The reflection on 76:5 quotes Mujahid, Qatada and Sufyan: the water is led, it obeys, it is turned. At-Tabari has another wording from Mujahid as well: they direct it where they wish. Ibn Kathir adds 'Ikrimah's name to this group. The phrase all of them share is haythu sha'u, where they wish. Here water runs where the slope sends it; there, on these glosses, it goes by the wish of the people.",
+            "bn": "প্রথম যুগের আলেমরা উৎসারণের চেয়ে বেশি কথা বলেন চালানো নিয়ে। ৭৬:৫-এর আলোচনায় মুজাহিদ, কাতাদা ও সুফইয়ানের কথা আছে: পানিকে নিয়ে যাওয়া হয়, পানি বাধ্য থাকে, পানিকে ঘুরিয়ে দেওয়া হয়। তাবারীতে মুজাহিদের আরেকটি ভাষ্যও আছে: তারা যেদিকে চায় সেদিকে তা ফেরায়। ইবন কাসীর এ দলে ইকরিমার নামও যোগ করেন। সবার মুখে একটা কথা এক: 'হাইসু শাঊ', যেখানে তারা চায়। এ দুনিয়ায় পানি গড়ায় ঢাল যেদিকে। এসব ব্যাখ্যায় ওখানে পানি চলে মানুষের ইচ্ছায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Makes the Water Burst",
+          "bn": "পানি উৎসারিত করে কে"
+        },
+        "p": [
+          {
+            "en": "By our count this root is used of water in nine verses. In three of them Allah says that He did it: a river between two gardens (18:33), springs in the land (36:34), the earth in the flood (54:12). Elsewhere water bursts from the rock Musa (AS) struck (2:60) and from stones (2:74), and the seas are burst (82:3). At 17:90 and 17:91 deniers demand it of the Prophet ﷺ before they will believe. Only in 76:6 are the doers the servants in the Garden. Ibn Kathir cites 17:90 and 18:33; the rest of the comparison is our own.",
+            "bn": "আমাদের গণনায় এই ধাতু পানির বেলায় এসেছে নয়টি আয়াতে। তার তিনটিতে আল্লাহ বলেন, কাজটা তিনি করেছেন: দুই বাগানের মাঝে নদী (১৮:৩৩), জমিনে ঝরনা (৩৬:৩৪), প্লাবনের সময় মাটি (৫৪:১২)। অন্য জায়গায় পানি ফেটে বেরোয় মূসা (আঃ)-এর আঘাত করা পাথর থেকে (২:৬০), আর পাথরের বুক থেকে (২:৭৪)। সাগরও ফাটিয়ে দেওয়া হয় (৮২:৩)। ১৭:৯০ ও ১৭:৯১ আয়াতে অস্বীকারকারীরা ঈমান আনার শর্ত হিসেবে নবী ﷺ-এর কাছে তা দাবি করে। শুধু ৭৬:৬-এ কাজটা করে জান্নাতের বান্দারা। ১৭:৯০ ও ১৮:৩৩ ইবন কাসীরের আনা, তুলনার বাকিটা আমাদের নিজেদের।"
+          },
+          {
+            "en": "The servants are not given a power beside Allah's. In at-Tabari's gloss they are people whom He admitted; the spring is His, and the wish they follow is a gift from Him. The same surah says to people in this life that they do not will unless Allah wills (76:30). As-Sa'di carries this verse's verb to other springs of Paradise, at 51:15, 55:50 and 88:12. So in his reading the freedom promised here is not tied to one spring only.",
+            "bn": "তাই বলে বান্দাদের হাতে আল্লাহর পাশাপাশি আলাদা কোনো ক্ষমতা এসে যায় না। তাবারীর ব্যাখ্যায় এরা সেই মানুষ, যাদের তিনি জান্নাতে দাখিল করেছেন। ঝরনা তাঁর, আর যে ইচ্ছায় তারা চলে তা-ও তাঁর দান। এ সূরাই দুনিয়ার মানুষকে বলে, আল্লাহ না চাইলে তোমরা চাইতেও পারো না (৭৬:৩০)। সা'দী এ আয়াতের ক্রিয়াটি জান্নাতের অন্য ঝরনার বেলাতেও আনেন, ৫১:১৫, ৫৫:৫০ ও ৮৮:১২ আয়াতে। অর্থাৎ তাঁর পাঠে এই স্বাধীনতা একটামাত্র ঝরনায় আটকে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Water That Follows Along",
+          "bn": "সঙ্গে সঙ্গে চলা পানি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens his comment on the gushing with a picture, introduced only by 'it is said'. One of them walks among his houses and goes up to his palaces with a stick in his hand, pointing to the water. It runs with him wherever he turns, on level ground with no channel cut, and follows him up to the highest of his palaces. He names no one for it, so it stays an image here; the reflection on 101:7 has a shorter one like it. From Mujahid al-Qurtubi adds: it follows them, and whichever way they lean, it leans with them.",
+            "bn": "উৎসারণের ব্যাখ্যা কুরতুবী শুরু করেন একটি ছবি দিয়ে, যার আগে শুধু 'বলা হয়' কথাটুকু আছে। তাদের একজন নিজের ঘরগুলোর মাঝে হাঁটে, প্রাসাদে ওঠে। হাতে একটি ছড়ি, তা দিয়ে সে পানির দিকে ইশারা করে। সে যেদিকে ঘোরে, পানি তার সঙ্গে চলে, সমান মাটির উপর দিয়ে, কোনো নালা ছাড়াই। সবচেয়ে উঁচু প্রাসাদে উঠলেও পিছু পিছু ওঠে। কথাটা কার, কুরতুবী তা বলেন না। তাই এখানে তা একটা ছবি হিসেবেই রইল। এমন আরেকটি ছোট ছবি আছে ১০১:৭-এর আলোচনায়। মুজাহিদ থেকে কুরতুবী যোগ করেন: পানি তাদের পিছু চলে, তারা যেদিকে ঝোঁকে, পানিও সেদিকে ঝোঁকে।"
+          },
+          {
+            "en": "Ibn Kathir and as-Sa'di need no stick, only places. Ibn Kathir lists palaces, houses, sitting places and quarters: they have the use of the spring wherever they wish. As-Sa'di lists gardens in bloom, fresh meadows, the spaces between palaces and dwellings, or any side they find lovely. Among these places are the majalis, where people sit together, so, as we read it, the water is not for solitary drinkers alone. How such water runs, and what it is like, the verse does not say, and this page leaves it with Allah.",
+            "bn": "ইবন কাসীর ও সা'দীর ছবিতে কোনো ছড়ি নেই, আছে শুধু জায়গার নাম। ইবন কাসীর বলেন প্রাসাদ, ঘর, বসার মজলিস আর থাকার জায়গার কথা: যেখানে চায়, সেখানেই তারা ঝরনাটা কাজে লাগায়। সা'দী বলেন ফুলে ভরা বাগান, সতেজ চারণভূমি, প্রাসাদ আর বাসস্থানের ফাঁকে ফাঁকে জায়গা, কিংবা যেদিকটা তাদের ভালো লাগে। এসব জায়গার মধ্যে মজলিসও আছে, যেখানে মানুষ একসঙ্গে বসে। তাই আমাদের পাঠে ছবিটা শুধু একা বসে পান করার নয়। সে পানি কীভাবে চলে, কেমন তার রূপ, আয়াত তা বলে না। এ লেখাও তা আল্লাহর কাছে ছেড়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Led First, Then Leading",
+          "bn": "আগে নিজে চলা, পরে চালানো"
+        },
+        "p": [
+          {
+            "en": "What follows is this page's own reflection. The next verses turn to what these people did: they kept their vows, feared a Day, and gave food they loved without asking for thanks (76:7, 76:8 and 76:9). They spent their lives being led, by a command, by a promise, by another person's hunger. Then a spring is put before them and they do the leading. A servant's whole work is to go where he is sent. In the Garden, the water goes where the servant sends it.",
+            "bn": "এবারের কথাগুলো এ লেখার নিজস্ব ভাবনা। পরের আয়াতগুলো বলে এ মানুষগুলো কী করত। তারা মানত পূরণ করত, এক দিনকে ভয় করত, নিজের প্রিয় খাবার অন্যকে খাওয়াত, কৃতজ্ঞতা চাইত না (৭৬:৭, ৭৬:৮ ও ৭৬:৯)। সারা জীবন তাদের চালিয়েছে কখনো রবের হুকুম, কখনো নিজের দেওয়া কথা, কখনো আরেকজনের ক্ষুধা। তারপর তাদের সামনে এক ঝরনা, আর এবার চালানোর ভার তাদের। বান্দার কাজই হলো যেখানে পাঠানো হয় সেখানে যাওয়া। জান্নাতে বান্দা যেখানে পাঠায়, পানি সেখানে যায়।"
+          },
+          {
+            "en": "The name in this verse can be lived in before that day. The Prophet ﷺ called Muslims servants of Allah in the very sentence where he told them to be brothers; the reflection on 26:161 gives the wording. So I can ask where I am sending what is in my hands: water, money, an hour, a kind word. The verse is a promise and not a measuring stick. It describes a reward with Allah, and it licenses no one to rank living people or to look down on any person or community.",
+            "bn": "এ আয়াতের নামটা সেই দিনের আগেই জীবনে বয়ে বেড়ানো যায়। নবী ﷺ মুসলিমদের যে বাক্যে ভাই ভাই হতে বলেছেন, সেই বাক্যেই তাদের ডেকেছেন আল্লাহর বান্দা বলে। পুরো কথাটা আছে ২৬:১৬১-এর আলোচনায়। তাই নিজেকে জিজ্ঞেস করতে পারি, আমার হাতে যা আছে তা কোন দিকে পাঠাচ্ছি: পানি, টাকা, এক ঘণ্টা সময়, একটা নরম কথা। আয়াতটি ওয়াদা, মানুষ মাপার ফিতা নয়। এ আল্লাহর কাছে থাকা এক পুরস্কারের বর্ণনা। জীবিত কাউকে উঁচু-নিচু সাজানোর, কিংবা কোনো মানুষ বা গোষ্ঠীকে ছোট করে দেখার অনুমতি এতে নেই।"
+          }
+        ]
+      }
+    ]
+  },
   "76:7": {
     "sections": [
       {
