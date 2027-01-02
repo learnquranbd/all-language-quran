@@ -4323,6 +4323,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:37": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between a Guess and a Dare",
+          "bn": "আন্দাজ আর চ্যালেঞ্জের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Verse 10:36 has just said that most of them follow nothing but supposition, and that supposition avails nothing against the truth. Verse 10:38 will take up their accusation, he invented it, and answer with a challenge to bring one surah like it. Our verse stands between them, before any challenge is made. It states, in twenty-two Arabic words, what this Qur'an cannot be and what it is. The reflections on 10:36 and 11:13 follow the guesswork and the challenge; this one stays with the statement itself.",
+            "bn": "১০:৩৬ আয়াত এইমাত্র বলেছে, তাদের অধিকাংশ কেবল ধারণার পেছনে চলে, আর সত্যের সামনে ধারণা কোনো কাজে আসে না। ১০:৩৮ আয়াতে আসবে তাদের অভিযোগ, সে এটা বানিয়েছে, আর তার জবাবে এর মতো একটি সূরা আনার চ্যালেঞ্জ। আমাদের আয়াত দুয়ের মাঝখানে। এখানে এখনো কাউকে চ্যালেঞ্জ করা হয়নি। আরবি বাইশটি শব্দে আয়াতটি শুধু জানিয়ে দেয়, এ কুরআন কী হতে পারে না আর আসলে কী। ধারণার কথা আছে ১০:৩৬ আয়াতের আলোচনায়, চ্যালেঞ্জের কথা ১১:১৩ আয়াতের আলোচনায়। এখানে আমরা থাকব মূল ঘোষণাটির সঙ্গে।"
+          },
+          {
+            "en": "The sentence turns on wa-lakin, but. Before it stands one denial: wa ma kana hadha l-qur'anu an yuftara min duni llah, this Qur'an was not such as to be forged and come from other than Allah. After it come the descriptions: a confirmation of what was before it, a detailing of the Book, no doubt in it, from the Lord of the worlds. The denial alone would answer a charge. The verse goes on, and tells the listeners what has actually reached them.",
+            "bn": "বাক্যটা মোড় নেয় ওয়ালাকিন শব্দে, অর্থাৎ বরং। তার আগে আছে একটাই অস্বীকৃতি: ওয়ামা কানা হাযাল কুরআনু আই ইউফতারা মিন দূনিল্লাহ, এ কুরআন এমন নয় যে আল্লাহ ছাড়া অন্য কারও কাছ থেকে বানিয়ে আনা হবে। তার পরে আসে একে একে পরিচয়: আগে যা ছিল তার সত্যায়ন, কিতাবের বিশদ বিবরণ, এতে সন্দেহ নেই, জগৎসমূহের রবের কাছ থেকে। অভিযোগের জবাব দিতে প্রথম অংশটুকুই যথেষ্ট ছিল। আয়াত তবু সেখানে থামে না। শ্রোতার হাতে আসলে কী এসেছে, সেটাও জানিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Invented, Not Fitting, Not Possible",
+          "bn": "বানানো নয়, মানায় না, সম্ভবও নয়"
+        },
+        "p": [
+          {
+            "en": "How strong is ma kana an yuftara? Al-Qurtubi gathers the answers. Al-Kisa'i takes an with its verb as a verbal noun, so the sense is plain fact: this Qur'an was not an invention. Al-Farra' hears more in it: it is not fitting for this Qur'an to be invented. He compares two other verses built on ma kana, 3:161 about a prophet and betrayal, and 9:122 about the believers all marching out together. Al-Baghawi opens his comment with this same view of al-Farra'.",
+            "bn": "মা কানা আই ইউফতারা কথাটা কতটা জোরালো? কুরতুবী এর উত্তরগুলো এক জায়গায় জড়ো করেছেন। কিসাঈর মতে আন আর তার ক্রিয়া মিলে এখানে একটি ক্রিয়াবাচক বিশেষ্যের অর্থ দেয়। তাই কথাটা সোজা তথ্য: এ কুরআন কোনো বানানো জিনিস নয়। ফাররা এতে আরও কিছু শোনেন: এ কুরআন বানানো হবে, এমনটা একে মানায়ই না। মা কানা দিয়ে গড়া আরও দুটি আয়াতের সঙ্গে তিনি একে মেলান। একটি ৩:১৬১, নবী ও খিয়ানত নিয়ে। অন্যটি ৯:১২২, মুমিনদের সবার একসঙ্গে বেরিয়ে পড়া নিয়ে। বাগাভীও তাঁর আলোচনা শুরু করেন ফাররার এই মত দিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi then lists more, each under it is said. One reads an as though it were the letter lam: this Qur'an was not there to be invented. Another reads it simply as la, it is not invented. The last goes furthest: it was not open to anyone to bring the like of this Qur'an from other than Allah and then ascribe it to Allah, because of its inimitability, in its description, its meanings and its composition. Al-Muyassar explains the verse in nearly those words, and adds that no creature is capable of it.",
+            "bn": "কুরতুবী এরপর 'বলা হয়েছে' বলে আরও কয়েকটি মত আনেন। একটিতে আন এসেছে লামের অর্থে: এ কুরআন বানিয়ে ফেলার মতো জিনিস ছিল না। আরেকটিতে তার মানে সোজাসুজি 'না': এ বানানো হয় না। শেষ মতটি সবচেয়ে দূর পর্যন্ত যায়। সে মতে, আল্লাহ ছাড়া অন্য কারও কাছ থেকে এ কুরআনের মতো কিছু এনে তা আল্লাহর নামে চালানো কারও সাধ্যে ছিল না। কারণ হিসেবে সেখানে বলা হয় কুরআনের অননুকরণীয়তার কথা: এর বর্ণনায়, এর অর্থে, এর গাঁথুনিতে। মুয়াসসার প্রায় এ ভাষাতেই আয়াতটি বোঝায়, আর যোগ করে: কোনো সৃষ্টিই এ কাজ পারে না।"
+          },
+          {
+            "en": "At-Tabari stands with the second sense and the last. His gloss is ma yanbaghi, it is not fitting, and he too points to 3:161. Yet he gives a reason that is about ability: no one in creation has power over such a thing. As-Sa'di uses the widest words of all, neither possible nor conceivable. So the commentators move from it did not happen, to it does not befit, to it could not be. They record these beside one another, and none of them uses one to cancel another.",
+            "bn": "তাবারীর কথায় দ্বিতীয় আর শেষ অর্থ দুটোই মেলে। তিনি ব্যাখ্যা করেন মা ইয়ামবাগী শব্দে, অর্থাৎ মানায় না, আর তিনিও ৩:১৬১ আয়াতের দিকে দেখান। কিন্তু কারণ হিসেবে বলেন সামর্থ্যের কথা: সৃষ্টির কেউ এ কাজের ক্ষমতা রাখে না। সবচেয়ে ব্যাপক ভাষা সা'দীর: এ সম্ভব নয়, কল্পনাও করা যায় না। তাহলে মুফাসসিরদের কথা তিন ধাপে এগোয়: এমন ঘটেনি, এমন মানায় না, এমন হতেই পারে না। মতগুলো তাঁরা পাশাপাশি রাখেন। একটা দিয়ে আরেকটা বাতিল করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Denial Was Answering",
+          "bn": "কাদের কথার জবাব এটা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari names the talk this verse contradicts. It is a report from Allah, he says, that the Qur'an is from Him, sent down to Muhammad ﷺ, His servant; and it gives the lie to two sets of idolaters. Some said it was poetry and soothsaying. Others said Muhammad ﷺ only learns it from a Roman, whom at-Tabari calls Yuhannas. The two stories do not agree. One makes the Qur'an the performance of a poet or a soothsayer, the other a lesson taken down from a teacher.",
+            "bn": "কোন কথার প্রতিবাদে এ আয়াত, তাবারী তা নাম ধরে বলেন। তাঁর ভাষায় এ আল্লাহর দেওয়া খবর যে কুরআন তাঁরই কাছ থেকে, তিনিই তা নাযিল করেছেন তাঁর বান্দা মুহাম্মাদ ﷺ-এর উপর। একই সঙ্গে এ দুই দল মুশরিকের কথাকে মিথ্যা বলে। এক দল বলত, এ হলো কবিতা আর গণকের কথা। আরেক দল বলত, মুহাম্মাদ ﷺ এসব শেখেন এক রোমান লোকের কাছে। তাবারী লোকটির নাম বলেন ইউহান্নাস। গল্প দুটি নিজেদের মধ্যেই মেলে না। এক গল্পে কুরআন কবি বা গণকের মুখের কথা, অন্য গল্পে শিক্ষকের কাছ থেকে তুলে নেওয়া পাঠ।"
+          },
+          {
+            "en": "The Qur'an answers each of them elsewhere. 69:41 and 69:42 say it is not the word of a poet, nor the word of a soothsayer, and 69:43 closes with the source our verse closes with, the Lord of the worlds. 16:103 answers the story of the teacher: the man they point to speaks a foreign tongue, and this is clear Arabic. The reflection on 16:103 sets out the several names the reports give him. Here one denial covers every version, because min duni llah, besides Allah, leaves no one out.",
+            "bn": "দুই দলের জবাবই কুরআনের অন্য জায়গায় আছে। ৬৯:৪১ ও ৬৯:৪২ বলে, এ কোনো কবির কথা নয়, কোনো গণকের কথাও নয়। আর ৬৯:৪৩ শেষ হয় আমাদের আয়াতের সেই একই উৎসে, জগৎসমূহের রবের কাছে। শিক্ষকের গল্পের জবাব ১৬:১০৩ আয়াতে: যার দিকে তারা ইঙ্গিত করে তার ভাষা অনারব, আর এ তো স্পষ্ট আরবি। লোকটির নাম নিয়ে নানা বর্ণনা আছে, সেগুলো ১৬:১০৩ আয়াতের আলোচনায় পাবেন। এখানে একটি অস্বীকৃতিই সব গল্পের জন্য যথেষ্ট। কারণ মিন দূনিল্লাহ, আল্লাহ ছাড়া, কথাটা কাউকেই বাদ রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Speech Takes the Speaker's Measure",
+          "bn": "বক্তা যেমন, কথাও তেমন"
+        },
+        "p": [
+          {
+            "en": "Why could no creature do it? As-Sa'di answers with a principle: al-kalamu tabi'un li-'azamati l-mutakallimi wa-wasfih, speech follows the greatness and the description of the one who speaks. This is the Book of Allah, which the Lord of the worlds Himself spoke. So how could anyone in creation speak its like, or anything near it? Only if someone were equal to Allah in His greatness and His perfect attributes could he bring the like of this Qur'an. Seen this way, calling it invented is a mistake about Allah before it is a mistake about a book.",
+            "bn": "কোনো সৃষ্টি কেন তা পারে না? সা'দী উত্তর দেন একটি মূলনীতি দিয়ে: আল-কালামু তাবিউন লি আযামাতিল মুতাকাল্লিমি ওয়া ওয়াসফিহ, কথা চলে বক্তার মহত্ত্ব আর গুণের মাপে। এ আল্লাহর কিতাব, জগৎসমূহের রব নিজে এ কথা বলেছেন। তাহলে সৃষ্টির কেউ কীভাবে এর মতো, কিংবা এর কাছাকাছি কিছু বলবে? মহত্ত্বে আর পূর্ণ গুণাবলিতে কেউ যদি আল্লাহর সমান হতো, তবেই সে এ কুরআনের মতো কিছু আনতে পারত। এভাবে দেখলে, কুরআন বানানো বলাটা কিতাব নিয়ে ভুল হওয়ার আগে আল্লাহকে নিয়েই ভুল।"
+          },
+          {
+            "en": "Ibn Kathir reaches the same place from the text. He names its eloquence, its concision and its sweetness, and the rich meanings that benefit people in this world and the next. Such a thing, he says, can only be from Allah, whom nothing resembles in His essence, His attributes, His acts or His words; so His speech does not resemble the speech of created beings. For him this verse makes plain why human beings cannot bring ten surahs like it, or even one. The reflection on 17:88 dwells on that gap.",
+            "bn": "ইবন কাসীর একই জায়গায় পৌঁছান কুরআনের পাঠ ধরে। তিনি বলেন এর ভাষার সৌন্দর্য, অল্প কথায় অনেক বলা আর মিষ্টতার কথা। বলেন সেই গভীর অর্থগুলোর কথাও, যা দুনিয়া ও আখিরাতে মানুষের উপকারে আসে। তাঁর মতে এমন জিনিস কেবল আল্লাহর কাছ থেকেই হতে পারে, যাঁর সত্তা, গুণ, কাজ বা কথার সঙ্গে কোনো কিছুর মিল নেই। তাই তাঁর কথা সৃষ্টির কথার মতো হয় না। মানুষ কেন এর মতো দশটি সূরা, এমনকি একটিও আনতে পারে না, তাঁর কাছে এ আয়াত সেটাই খুলে বলে। ১৭:৮৮ আয়াতের আলোচনায় এ ব্যবধানের কথা আরও আছে।"
+          },
+          {
+            "en": "As-Sa'di adds one more step, purely for the sake of argument. Suppose someone did forge words and lay them on the Lord of the worlds: He would have been swift to punish him. The supposition is there only to be knocked down. It casts no shadow on the Prophet ﷺ, whose truthfulness it defends. 69:44 to 69:47 reason in the same way, and the reflection on 69:45 adds a caution: such an if is not a general rule, and no one is to be judged by whether calamity has struck them.",
+            "bn": "সা'দী আরও এক ধাপ এগোন, কেবল যুক্তির খাতিরে। ধরা যাক, কেউ কথা বানিয়ে জগৎসমূহের রবের নামে চালাল। তাহলে তিনি দেরি না করেই তাকে শাস্তি দিতেন। এ ধরে নেওয়াটা আনা হয়েছে কেবল ভেঙে দেওয়ার জন্য। নবী ﷺ-এর উপর এতে কোনো ছায়া পড়ে না, বরং তাঁর সত্যবাদিতার পক্ষেই এ যুক্তি। ৬৯:৪৪ থেকে ৬৯:৪৭ আয়াতেও যুক্তি চলে একই পথে। ৬৯:৪৫ আয়াতের আলোচনায় একটা সতর্কতাও আছে: এমন 'যদি' কোনো সাধারণ নিয়ম নয়, আর কারও উপর বিপদ এসেছে কি না তা দেখে তাকে বিচার করা যাবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Stood Before It",
+          "bn": "এর সামনে যা ছিল"
+        },
+        "p": [
+          {
+            "en": "Wa-lakin tasdiqa alladhi bayna yadayhi: but a confirmation of what is before it. Before it means before the Qur'an, al-Baghawi says, and every commentary read here first takes this as the earlier Books. At-Tabari: the Books sent down to the prophets of Allah, such as the Torah and the Gospel. Al-Qurtubi and al-Baghawi name the same two. Al-Muyassar gives the reason in a few words, because the religion of Allah is one. Al-Kisa'i, al-Farra' and Muhammad ibn Sa'dan, in al-Qurtubi, fill in a small verb to complete the grammar: but it was a confirmation.",
+            "bn": "ওয়ালাকিন তাসদীকাল্লাযী বাইনা ইয়াদাইহ: বরং এর সামনে যা আছে তার সত্যায়ন। বাগাভী বলেন, 'এর সামনে' মানে কুরআনের সামনে। এখানে পড়া প্রতিটি তাফসীর প্রথমে একে আগের কিতাবগুলোর কথা হিসেবেই নেয়। তাবারীর ভাষায়, আল্লাহর নবীদের উপর নাযিল হওয়া কিতাব, যেমন তাওরাত ও ইনজীল। কুরতুবী আর বাগাভীও এ দুটির নাম নেন। মুয়াসসার অল্প কথায় কারণটা বলে দেয়: আল্লাহর দ্বীন তো একটাই। কুরতুবীর বর্ণনায় কিসাঈ, ফাররা ও মুহাম্মাদ ইবন সা'দান বাক্যের গঠন পুরো করতে ছোট একটা ক্রিয়া ধরে নেন: বরং এ ছিল সত্যায়ন।"
+          },
+          {
+            "en": "How does a later Book confirm those before it? Al-Qurtubi answers that those Books had given good news of it, so by coming it proved that good news true. It also confirms them in their call to the oneness of Allah and to belief in the Resurrection. As-Sa'di says it agreed with those Books and confirmed what they testified to; they had foretold its descent, and it happened as they said. So the confirming is partly agreement and partly fulfilment. The reflection on 26:197 tells of learned people who recognised it.",
+            "bn": "পরের কিতাব আগের কিতাবকে সত্যায়ন করে কীভাবে? কুরতুবী বলেন, ওই কিতাবগুলো এর সুসংবাদ দিয়েছিল। কুরআন এসে সেই সুসংবাদকে সত্য করে দিল। আল্লাহর একত্ব আর কিয়ামতে ঈমানের যে ডাক ওগুলোতে ছিল, কুরআন সেটাকেও সত্য বলে। সা'দী বলেন, কুরআন ওই কিতাবগুলোর সঙ্গে মিলেছে, আর সেগুলো যে সাক্ষ্য দিয়েছিল তাকে সত্যায়ন করেছে। ওগুলো এর নাযিল হওয়ার সুসংবাদ দিয়েছিল, আর যেমন বলেছিল তেমনই হয়েছে। তাহলে এ সত্যায়নের এক দিক মিল, আরেক দিক পূর্ণ হওয়া। যে আলেমরা একে চিনতে পেরেছিলেন, তাঁদের কথা আছে ২৬:১৯৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Two other readings are recorded, each under it is said. In al-Baghawi, what is before the Qur'an is what lies ahead, the Resurrection and the raising of the dead, and the Book confirms that it will come. In al-Qurtubi, what came before it is the Prophet ﷺ himself, because people had seen him before they heard the Qur'an from him. On that view the Book vouches for the man they already knew. Neither commentator argues against the view he records; each simply places it after the earlier Books.",
+            "bn": "আরও দুটি মত পাওয়া যায়, দুটিই এসেছে 'বলা হয়েছে' বলে। বাগাভীর উল্লেখ করা মতে, কুরআনের সামনে যা আছে তা হলো আগামী দিনের কথা, কিয়ামত আর মৃতদের আবার ওঠানো। কিতাবটি জানিয়ে দেয়, তা আসবেই। কুরতুবীর উল্লেখ করা মতে, সামনে যিনি ছিলেন তিনি স্বয়ং নবী ﷺ, কারণ তাঁর মুখে কুরআন শোনার আগেই মানুষ তাঁকে দেখেছে। সে হিসেবে মানুষ যাঁকে আগে থেকেই চিনত, এ কিতাব তাঁরই সত্যতার সাক্ষ্য দেয়। দুই মুফাসসিরের কেউই নিজের উল্লেখ করা মতের বিরুদ্ধে যুক্তি দেন না। দুজনেই কেবল আগের কিতাবের কথা আগে বলে মতটি তার পরে রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Book Is Being Detailed",
+          "bn": "কোন কিতাবের বিশদ বিবরণ"
+        },
+        "p": [
+          {
+            "en": "Wa-tafsila l-kitab: and a detailing of the Book. Tafsil, al-Qurtubi says, is making plain. But which Book is made plain? He first says the Qur'an clarifies what is in the earlier Books of Allah, and that al-kitab here is a word for the whole kind. Then, under it is said, he gives another view: what is meant is the rulings set out in the Qur'an itself. He leaves the two side by side.",
+            "bn": "ওয়া তাফসীলাল কিতাব: আর কিতাবের বিশদ বিবরণ। কুরতুবী বলেন, তাফসীল মানে খুলে বলা। কিন্তু কোন কিতাব খুলে বলা? প্রথমে তিনি বলেন, আল্লাহর আগের কিতাবগুলোতে যা আছে, কুরআন তা পরিষ্কার করে। আল-কিতাব এখানে একটি কিতাবের নাম নয়, গোটা শ্রেণির নাম। তারপর 'বলা হয়েছে' বলে আরেকটি মত দেন: উদ্দেশ্য হলো কুরআনের ভেতরেই খুলে বলা বিধানগুলো। মত দুটি তিনি পাশাপাশিই রেখে দেন।"
+          },
+          {
+            "en": "At-Tabari hears kitab as what is written in the sense of decreed: the clarifying of the Book that Allah wrote for the community of Muhammad ﷺ, and the duties He laid on them in His prior knowledge. Al-Muyassar likewise speaks of what Allah laid down for them. Al-Baghawi says it makes plain the lawful, the unlawful, the duties and the rulings in the Book. Ibn Kathir calls it a healing, sufficient and true explanation of them. As-Sa'di goes wider: the lawful and the unlawful, rulings of religion and of decree, and true reports. 12:111 has a detailing of everything instead, and its reflection weighs that phrase.",
+            "bn": "তাবারী কিতাব শব্দে শোনেন লিখে দেওয়ার অর্থ, মানে বিধান করে দেওয়া। তাঁর ব্যাখ্যায় এ হলো মুহাম্মাদ ﷺ-এর উম্মতের জন্য আল্লাহ যে কিতাব লিখে দিয়েছেন, আর নিজের পূর্বজ্ঞানে যেসব ফরজ তাদের উপর রেখেছেন, তার স্পষ্ট বর্ণনা। মুয়াসসারও বলে এ উম্মতের জন্য আল্লাহর দেওয়া বিধানের কথা। বাগাভী বলেন, কিতাবে থাকা হালাল, হারাম, ফরজ ও বিধান এতে পরিষ্কার হয়। ইবন কাসীর একে বলেন এসবের তৃপ্তিদায়ক, যথেষ্ট ও সত্য বর্ণনা। সা'দীর পরিধি আরও বড়: হালাল ও হারাম, দ্বীনের বিধান, তাকদীরের ফয়সালা আর সত্য খবর। ১২:১১১ আয়াতে এ জায়গায় আছে সবকিছুর বিশদ বিবরণ, সে আয়াতের আলোচনায় কথাটা খতিয়ে দেখা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the Lord Who Raises",
+          "bn": "লালনকারী রবের কাছ থেকে"
+        },
+        "p": [
+          {
+            "en": "La rayba fihi min rabbi l-'alamin: no doubt in it, from the Lord of the worlds. In it means in the Qur'an, says al-Qurtubi, and the doubt denied is about its coming down from Allah. At-Tabari gathers the whole verse into the clause: there is no doubt that it is the confirmation and the detailing, from the Lord of the worlds, and not anyone's forgery. The same six words stand at 32:2. People did doubt it; the reflection on 2:2 explains how a Book can be free of doubt while its hearers are not.",
+            "bn": "লা রাইবা ফীহি মির রাব্বিল আলামীন: এতে কোনো সন্দেহ নেই, জগৎসমূহের রবের কাছ থেকে। কুরতুবী বলেন, 'এতে' মানে কুরআনে, আর যে সন্দেহ নাকচ হচ্ছে তা হলো আল্লাহর কাছ থেকে এর নাযিল হওয়া নিয়ে। তাবারী গোটা আয়াতকে এ বাক্যে এনে মেলান: এ যে সেই সত্যায়ন আর সেই বিশদ বিবরণ, এসেছে জগৎসমূহের রবের কাছ থেকে, কারও জাল করা নয়, তাতে সন্দেহ নেই। আরবিতে হুবহু এ ছয়টি শব্দ আছে ৩২:২ আয়াতেও। মানুষ অবশ্য সন্দেহ করেছে। শ্রোতার মনে সন্দেহ থাকলেও কিতাব কীভাবে সন্দেহমুক্ত থাকে, তা আছে ২:২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "As-Sa'di lingers on the name. The Lord of the worlds is the One who raised all creation with His favours, and among the greatest forms of that raising is that He sent down to them this Book, in which lie their good in religion and in worldly life, noble character and fine deeds. The verse began by saying who could not have made the Qur'an. It ends with who sent it, and as-Sa'di tells us why: to bring us up well.",
+            "bn": "সা'দী রব নামটির কাছে একটু থামেন। রাব্বুল আলামীন তিনি, যিনি নিজের নেয়ামত দিয়ে গোটা সৃষ্টিকে লালন করেছেন। সেই লালনের সবচেয়ে বড় রূপগুলোর একটি এ কিতাব নাযিল করা। এতে আছে মানুষের দ্বীন ও দুনিয়ার কল্যাণ, উন্নত চরিত্র আর সুন্দর আমলের শিক্ষা। আয়াত শুরু হয়েছিল কে কুরআন বানাতে পারত না সে কথা দিয়ে। শেষ হয় কে পাঠিয়েছেন সে কথায়। আর কেন পাঠিয়েছেন, সা'দীর কথায় তার উত্তর মেলে: আমাদের ভালোভাবে গড়ে তুলতে।"
+          },
+          {
+            "en": "Ibn Kathir recalls here a narration about the Qur'an that al-Harith al-A'war reports from 'Ali (RA). Jami' at-Tirmidhi has it as number 2906, and at-Tirmidhi himself calls it gharib, known to him only through Hamza az-Zayyat, with an unknown chain, and adds that al-Harith's narration is open to question. So it is only mentioned here. The other commentaries read here bring no hadith under this verse. Ibn Kathir's discussion of the next verse brings a hadith from the Sahih on revelation as the sign given to the Prophet ﷺ, and the reflection on 10:39 carries its wording.",
+            "bn": "ইবন কাসীর এখানে কুরআন নিয়ে একটি বর্ণনার কথা মনে করিয়ে দেন, যা হারিস আল-আ'ওয়ার বর্ণনা করেন আলী (রাঃ) থেকে। জামি' তিরমিযীতে এর নম্বর ২৯০৬। তিরমিযী নিজেই একে গরিব বলেছেন, জানিয়েছেন যে হামযা আয-যাইয়াতের সূত্র ছাড়া তিনি এটি জানেন না, আর এর সনদকে বলেছেন অজ্ঞাত। হারিসের হাদীস নিয়ে কথা আছে, সেটাও তিনি যোগ করেছেন। তাই এখানে শুধু উল্লেখটুকুই থাকল। এখানে পড়া অন্য তাফসীরগুলো এ আয়াতের অধীনে কোনো হাদীস আনে না। পরের আয়াতের আলোচনায় ইবন কাসীর সহীহ থেকে একটি হাদীস আনেন, নবী ﷺ-কে দেওয়া নিদর্শন হিসেবে ওহির কথা নিয়ে। তার ভাষা পাবেন ১০:৩৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Confirming Is Not Belittling",
+          "bn": "সত্যায়ন মানে ছোট করা নয়"
+        },
+        "p": [
+          {
+            "en": "The verse answers people of that time who called the Qur'an an invention. It licenses nothing against any living person or community, and no contempt for the scriptures Allah sent before, or for those who read them today. Ibn Kathir does add that the Qur'an watches over the earlier Books and makes clear the altering, reinterpreting and replacing that occurred in them; the reflection on 5:48 takes up that role. The verse's own word is confirmation. A Muslim who honours the Qur'an honours what Allah revealed to Musa and 'Isa (AS).",
+            "bn": "সে সময়ের যে মানুষেরা কুরআনকে বানানো বলত, আয়াতটি তাদের কথার জবাব দেয়। আজকের জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এতে কোনো কিছুর অনুমতি নেই। আল্লাহর পাঠানো আগের কিতাবকে, কিংবা আজ যাঁরা তা পড়েন তাঁদের তুচ্ছ করার অনুমতিও নেই। ইবন কাসীর অবশ্য যোগ করেন যে কুরআন আগের কিতাবগুলোর তত্ত্বাবধান করে, আর সেগুলোতে যে বিকৃতি, ভিন্ন ব্যাখ্যা ও বদল ঘটেছে তা স্পষ্ট করে দেয়। কুরআনের এ ভূমিকার কথা আছে ৫:৪৮ আয়াতের আলোচনায়। এ আয়াতের নিজের শব্দটি হলো সত্যায়ন। যে মুসলিম কুরআনকে সম্মান করেন, মূসা (আঃ) ও ঈসা (আঃ)-এর উপর আল্লাহ যা নাযিল করেছেন তাকেও তিনি সম্মান করেন।"
+          },
+          {
+            "en": "For the reader, each description asks for something small. If it is from the Lord of the worlds, pause before the first line and remember who is speaking. If it is a detailing, take one matter you have been guessing about and ask someone qualified what the Qur'an says of it. If it has no doubt in it, bring your own doubts to it honestly and keep reading. This prayer is ours, from the verse's own words: O Allah, Lord of the worlds, make plain to us what You have sent down, and raise us by it.",
+            "bn": "আয়াতের প্রতিটি পরিচয় পাঠকের কাছে ছোট একটা কাজ চায়। এ যদি জগৎসমূহের রবের কাছ থেকে আসে, তবে প্রথম লাইন পড়ার আগে একটু থামুন, মনে করুন কে বলছেন। এ যদি বিশদ বিবরণ হয়, তবে যে ব্যাপারে এত দিন আন্দাজে চলছেন তার একটি বেছে নিন, আর জানেন এমন কাউকে জিজ্ঞেস করুন কুরআন সে বিষয়ে কী বলে। এতে যদি সন্দেহ না থাকে, তবে নিজের সংশয়গুলো সৎভাবে এর সামনে আনুন, আর পড়া চালিয়ে যান। আয়াতের শব্দ থেকে নেওয়া এ দু'আ আমাদের নিজেদের: হে আল্লাহ, জগৎসমূহের রব, আপনি যা নাযিল করেছেন তা আমাদের কাছে স্পষ্ট করে দিন, আর তা দিয়ে আমাদের গড়ে তুলুন।"
+          }
+        ]
+      }
+    ]
+  },
   "10:39": {
     "sections": [
       {

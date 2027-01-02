@@ -79601,6 +79601,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a true word of yours is called a lie, stay honest and patient, for Allah knows what hearts hold, wipes out falsehood and makes the truth stand.",
     "lessonBn": "আপনার সত্য কথাকে কেউ মিথ্যা বললে সততা আর সবর ধরে রাখুন। অন্তরের খবর আল্লাহ জানেন, মিথ্যাকে তিনিই মুছে দেন, সত্যকে তিনিই দাঁড় করান।"
+  },
+  "10:37": {
+    "reflectionEn": "We read a letter differently once we see who sent it. This verse tells me who sent the Qur'an before it tells me anything else: it could not have come from anyone but Him. Then it says what the Book is. It confirms what was sent before it, it spells out what Allah has laid down, and it comes, without any doubt, from the Lord of the worlds. So it did not come as a stranger to the earlier messengers; it came standing with them. And it did not leave me to guess. Yet I often open it in a hurry, like one more thing on the day's list. What would change in today's reading if I kept in mind whose words these are?",
+    "reflectionBn": "চিঠিটা কে পাঠিয়েছেন জানলে পড়ার ধরনটাই বদলে যায়। এ আয়াত সবার আগে কুরআনের প্রেরকের কথাই জানায়: আল্লাহ ছাড়া আর কারও কাছ থেকে এ আসতে পারত না। তারপর বলে কিতাবটি কী। আগে যা নাযিল হয়েছে, এ তার সত্যতার সাক্ষ্য দেয়। আল্লাহ যা বিধান দিয়েছেন, তা খুলে বলে। আর এসেছে জগৎসমূহের রবের কাছ থেকে, এতে সন্দেহের কোনো জায়গা নেই। তাই আগের রাসূলদের কাছে এ কিতাব অচেনা কেউ নয়, এ এসেছে তাঁদেরই পাশে দাঁড়াতে। আমাকেও এ আন্দাজের উপর ছেড়ে দেয়নি। অথচ কতবার তাড়াহুড়ায় কুরআন খুলি, যেন দিনের কাজের তালিকায় আরেকটা কাজ। এ কার কথা, সেটুকু মনে রাখলে আজকের পড়াটা কেমন হতো?",
+    "pointsEn": [
+      "When I open the Qur'an, what reminds me whose words I am about to read?",
+      "Which matter in my life am I still guessing about, though the Qur'an has already made it clear?",
+      "How do I speak about the earlier prophets and the Books they were given?",
+      "If a doubt about the Qur'an troubles me, whom could I honestly ask, instead of hiding it?",
+      "What has this Book already taught me that made me a gentler or more truthful person?"
+    ],
+    "pointsBn": [
+      "কুরআন খোলার সময় কোন জিনিসটা আমাকে মনে করিয়ে দেয়, কার কথা পড়তে যাচ্ছি?",
+      "জীবনের কোন ব্যাপারে আমি এখনো আন্দাজে চলছি, যদিও কুরআন তা পরিষ্কার করে দিয়েছে?",
+      "আগের নবীদের কথা, তাঁদের দেওয়া কিতাবের কথা আমি কেমন ভাষায় বলি?",
+      "কুরআন নিয়ে কোনো সংশয় মনে খচখচ করলে তা লুকিয়ে না রেখে কার কাছে মন খুলে জিজ্ঞেস করতে পারি?",
+      "এ কিতাবের কোন শিক্ষাটা আমাকে আগের চেয়ে নরম বা সত্যবাদী করেছে?"
+    ],
+    "lessonEn": "No one but Allah could have sent this Book. Read it as His words to you, honour the revelation that came before it, and let its detail settle what you would otherwise guess.",
+    "lessonBn": "এ কিতাব আল্লাহ ছাড়া আর কারও কাছ থেকে আসতে পারে না। একে আপনার রবের কথা হিসেবেই পড়ুন, আগের ওহিকে সম্মান করুন, আর যেখানে আন্দাজে চলতেন সেখানে এর স্পষ্ট কথা মেনে নিন।"
   }
 };
 
