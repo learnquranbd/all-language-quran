@@ -82077,6 +82077,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When someone in front of you is overwhelmed, begin gently: say their name and ask about something they know. And speak to Allah about what is in your hands, though He already knows it.",
     "lessonBn": "সামনের মানুষটি যখন দিশেহারা, তখন কোমলভাবে শুরু করুন। নাম ধরে ডাকুন, তার চেনা কিছু নিয়ে জিজ্ঞেস করুন। আর আপনার হাতে যা আছে, আল্লাহ জানলেও তাঁকে সে কথা বলুন।"
+  },
+  "54:13": {
+    "reflectionEn": "The verse could have said: We carried him on the ark. Instead it names what the ark was made of: planks, and dusur, a word explained as nails, as cords, as the breast that meets the waves, and in other ways too. No size, no splendour, only the plain parts of a boat. Water had come from above and from below, and between it and Nuh (AS) there was wood. Yet the verse does not say that he sailed. It says: We carried him. He had built as he was told, and the carrying was Allah's. What plain thing has been put into my hands that I keep calling too small? And when it holds, do I thank only the planks, or the One who carried me on them?",
+    "reflectionBn": "আয়াতে বলা যেত: আমি তাঁকে নৌকায় বহন করলাম। তা না বলে বলা হলো নৌকাটা কী দিয়ে গড়া: তক্তা আর দুসুর। দুসুর শব্দটির ব্যাখ্যায় কেউ বলেছেন পেরেক, কেউ বলেছেন দড়ি, কেউ বলেছেন নৌকার বুক যা ঢেউয়ের মুখোমুখি হয়, এ ছাড়া আরও ব্যাখ্যা আছে। কত বড়, কত জমকালো, সে কথা নেই। আছে শুধু নৌকার সাদামাটা কিছু অংশ। পানি এসেছিল উপর থেকে, নিচ থেকেও। সেই পানি আর নূহ (আঃ)-এর মাঝখানে ছিল কাঠ। তবু আয়াত বলে না যে তিনি ভেসে গেলেন। বলে: আমি তাঁকে বহন করলাম। তিনি হুকুমমতো গড়েছিলেন, আর বহন করেছিলেন আল্লাহ। আমার হাতে কোন সাদামাটা জিনিসটা দেওয়া হয়েছে, যাকে আমি বারবার তুচ্ছ বলছি? আর সেটা যখন টিকে যায়, আমি কি শুধু তক্তাকেই ধন্যবাদ দিই, নাকি তাঁকে, যিনি তার উপর আমাকে বহন করলেন?",
+    "pointsEn": [
+      "What small means do I already have that I have been dismissing because it does not look like a rescue?",
+      "Which piece of work in my life is still loose, and what would it take to fasten it properly this week?",
+      "When something I made holds up under pressure, whom do I think of first?",
+      "Who was carried along with me in a hard time, or carried me along with them, and have I thanked Allah for that company?",
+      "Can I do my part carefully and still leave the outcome with Allah, without using one as an excuse to drop the other?"
+    ],
+    "pointsBn": [
+      "আমার হাতে আগে থেকেই কোন ছোট উপায়টা আছে, যাকে দেখতে উদ্ধারের মতো লাগে না বলে আমি পাত্তা দিচ্ছি না?",
+      "জীবনের কোন কাজটা এখনো ঢিলে হয়ে আছে? এ সপ্তাহে সেটা ঠিকমতো আঁটতে কী লাগবে?",
+      "আমার গড়া কিছু যখন চাপের মুখেও টিকে যায়, প্রথমে কার কথা মনে আসে?",
+      "কঠিন সময়ে কে আমার সঙ্গে পার হয়েছে, কিংবা কার সঙ্গে থেকে আমি পার হয়েছি? সেই সঙ্গের জন্য কি আল্লাহর শোকর করেছি?",
+      "নিজের কাজটুকু যত্ন করে সেরে ফলটা কি আল্লাহর হাতে ছেড়ে দিতে পারি? একটাকে অজুহাত বানিয়ে অন্যটা বাদ দিচ্ছি না তো?"
+    ],
+    "lessonEn": "Do your work soundly with the plain means you have been given, and trust Allah to carry you: Nuh (AS) built with planks, and the carrying was his Lord's.",
+    "lessonBn": "যে সাদামাটা উপায় হাতে আছে তা দিয়েই কাজটা মজবুত করে করুন, আর বহনের ভার আল্লাহর উপর ছাড়ুন: নূহ (আঃ) গড়েছিলেন তক্তা দিয়ে, আর তাঁকে বহন করেছিলেন তাঁর রব।"
   }
 };
 

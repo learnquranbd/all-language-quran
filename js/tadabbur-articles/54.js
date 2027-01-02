@@ -1211,6 +1211,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "54:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "Lifted Above Two Waters",
+          "bn": "দুই পানির উপরে একজন"
+        },
+        "p": [
+          {
+            "en": "Wa-hamalnahu 'ala dhati alwahin wa-dusur: and We carried him on a thing of planks and dusur. The verse is five Arabic words. The last of them is left in Arabic here, because the commentators explain it in several ways: nails, cords, the breast of a ship, its ribs, its ends. The two verses before this one opened the sky and split the earth, and the reflection on 54:12 tells how those waters met. This verse lifts one man above them.",
+            "bn": "ওয়া হামালনাহু আলা যাতি আলওয়াহিন ওয়া দুসুর: আর আমি তাঁকে বহন করলাম তক্তা আর দুসুরওয়ালা এক বাহনে। আরবিতে পাঁচটি শব্দ। শেষ শব্দটি এখানে আরবিতেই রাখা হলো, কারণ তাফসীরকারেরা এর ব্যাখ্যা দেন নানাভাবে: পেরেক, দড়ি, নৌকার বুক, তার পাঁজর, তার দুই মাথা। আগের দুই আয়াতে আকাশ খুলেছে, জমিন ফেটেছে। সেই দুই পানি কীভাবে মিলল, তা ৫৪:১২-এর আলোচনায় আছে। এ আয়াত সেই পানির উপরে একজন মানুষকে তুলে ধরে।"
+          },
+          {
+            "en": "Ibn 'Ashur explains why the sentence comes exactly here. The verses have told of water sent against a people, and now they pass to the saving of Nuh (AS) from that great distress. He calls this joining ihtiras, a term for guarding a statement against being misheard, and sums up the sense: We drowned them, and We saved him.",
+            "bn": "বাক্যটি ঠিক এখানেই কেন, ইবন আশূর তা বুঝিয়ে দেন। এতক্ষণ বলা হচ্ছিল এক জাতির উপর পাঠানো পানির কথা। এবার কথা ঘুরে যায় সেই মহা বিপদ থেকে নূহ (আঃ)-এর রক্ষা পাওয়ার দিকে। এই জুড়ে দেওয়াকে তিনি বলেন ইহতিরাস, অর্থাৎ কথাটা যেন কেউ ভুল না বোঝে সেই সতর্কতা। সারকথা তিনি এভাবে দেন: আমি তাদের ডুবিয়ে দিলাম, আর তাঁকে বাঁচালাম।"
+          },
+          {
+            "en": "As-Sa'di's gloss is: We saved Our servant Nuh on the ship. Our servant is what Allah called him in 54:9, in the same breath in which his people called him mad, so, as we read it, the gloss lets the rescue answer the insult. Al-Mawardi gives, among the meanings of the recompense in 54:14, a repayment to Nuh (AS), when his people rejected him, in that he was carried on a thing of planks and dusur.",
+            "bn": "সা'দীর ব্যাখ্যা: আমি আমার বান্দা নূহকে নৌকায় চড়িয়ে বাঁচালাম। ৫৪:৯ আয়াতে আল্লাহ তাঁকে এই নামেই ডেকেছেন, আমার বান্দা, আর সেখানেই তাঁর জাতি তাঁকে বলেছে পাগল। তাই আমাদের মনে হয়, এ ব্যাখ্যায় উদ্ধারটাই যেন সেই অপমানের জবাব হয়ে ওঠে। ৫৪:১৪ আয়াতের প্রতিদানের যে অর্থগুলো মাওয়ারদী দেন, তার একটি এই: জাতি যখন নূহ (আঃ)-কে প্রত্যাখ্যান করল, তখন তাঁর প্রতিদান হলো তক্তা আর দুসুরের বাহনে তাঁকে বহন করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Ship Without Its Name",
+          "bn": "নাম না নেওয়া নৌকা"
+        },
+        "p": [
+          {
+            "en": "The verse never says ship. Al-Baghawi notes it briefly: the description is mentioned and the name is left out. Elsewhere the Qur'an does name the vessel. It is al-fulk, the ship, in 11:37 and 23:28; al-jariya, that which runs, in 69:11; and as-safina, again the ship, in 29:15. Here it is called by what it was made of.",
+            "bn": "আয়াতে কোথাও নৌকা শব্দটি নেই। বাগাভী অল্প কথায় বলেন, গুণের কথা বলা হয়েছে, নামটা ছেড়ে দেওয়া হয়েছে। অন্য জায়গায় কুরআন বাহনটির নাম নিয়েছে। ১১:৩৭ ও ২৩:২৮ আয়াতে আল-ফুলক, মানে নৌযান। ৬৯:১১ আয়াতে আল-জারিয়া, মানে যা ভেসে চলে। ২৯:১৫ আয়াতে আস-সাফীনা, সেটারও মানে নৌকা। আর এখানে তার পরিচয় দেওয়া হলো সে কী দিয়ে গড়া, তা বলে।"
+          },
+          {
+            "en": "Az-Zamakhshari explains how the Arabic works. Some descriptions stand in the place of the thing described and do its work, and this is such a case. He compares a poet who says that his shirt is woven of iron and means a coat of mail. Set the noun beside such a description, he adds, and it would not be right. Al-Alusi calls it kinaya, allusion, as when someone says upright in build and broad of nail, and means a human being.",
+            "bn": "আরবি বাক্যটি কীভাবে কাজ করে, যামাখশারী তা খুলে বলেন। কিছু গুণ আছে যা খোদ জিনিসটার জায়গায় বসে তার কাজ সেরে দেয়। এখানেও তাই। তিনি এক কবির তুলনা দেন, যিনি বলেন তাঁর জামা লোহায় বোনা, আর বোঝান বর্ম। এমন গুণের পাশে নামটাও বসিয়ে দিলে, তিনি বলেন, কথাটা আর ঠিক থাকত না। আলূসী একে বলেন কিনায়া, ইশারায় বলা। যেমন কেউ বলল, খাড়া গড়ন, চওড়া নখ, আর বোঝাল মানুষ।"
+          },
+          {
+            "en": "Al-Baydawi and Abu's-Su'ud give a shorter reason: the description takes the ship's place because it is like an explanation of it. Ibn 'Ashur adds a habit of eloquent speakers. When a quality needs mentioning, and mentioning it already shows what it belongs to, they leave the noun out for brevity. His example is 34:11, where Dawud (AS) is told to make full-length ones, and coats of mail are meant.",
+            "bn": "বায়যাবী ও আবুস সুঊদ কারণটা দেন আরও ছোট করে: গুণটা নৌকার জায়গায় বসেছে, কারণ তা যেন নৌকারই ব্যাখ্যা। ইবন আশূর যোগ করেন বাকপটু মানুষদের এক রীতি। কোনো গুণ যখন বলা দরকার, আর গুণটা বললেই বোঝা যায় কার কথা, তখন কথা ছোট রাখতে তাঁরা নামটা বাদ দেন। তাঁর উদাহরণ ৩৪:১১। সেখানে দাঊদ (আঃ)-কে বলা হয় পূর্ণ মাপের তৈরি করতে, আর বোঝানো হয় বর্ম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Built Firm, or Easily Undone",
+          "bn": "মজবুত, নাকি সহজেই খুলে যাওয়ার মতো"
+        },
+        "p": [
+          {
+            "en": "What does the description tell us about the vessel? Two commentators draw nearly opposite pictures from the same words. For Ibn 'Ashur, planks and dusur show how solid the ship was and how well it was made. In that he sees Allah's care for the rescue of Nuh (AS) and those with him, since Allah commanded him to build it and revealed to him how, and he cites 11:36 and 11:37. No ship, he writes, was known before it.",
+            "bn": "এ বর্ণনা থেকে নৌকাটা সম্পর্কে কী জানা যায়? একই শব্দ থেকে দুই তাফসীরকার প্রায় উল্টো দুটি ছবি আঁকেন। ইবন আশূরের কাছে তক্তা আর দুসুর বলে দেয় নৌকাটা কত মজবুত ছিল, কত নিপুণ ছিল তার গড়ন। এতে তিনি দেখেন নূহ (আঃ) ও তাঁর সঙ্গীদের বাঁচানোর ব্যাপারে আল্লাহর যত্ন। কারণ বানানোর হুকুম আল্লাহই দিয়েছিলেন, কীভাবে বানাতে হবে তাও ওহী করেছিলেন। দলিল হিসেবে তিনি ১১:৩৬ ও ১১:৩৭ আনেন। তিনি লেখেন, এর আগে কোনো নৌকা কারও জানা ছিল না।"
+          },
+          {
+            "en": "Ar-Razi looks at the same planks and sees how easily they might have failed. The noun was dropped, he says, to point out that the vessel was made of planks put together and fastened, and that for it to come apart would have been extremely easy. Yet that did not happen, fa-huwa bi-fadli llah, so it was by the favour of Allah. In his comment the weight moves from the workmanship to the One who kept it whole.",
+            "bn": "রাযী সেই একই তক্তার দিকে তাকিয়ে দেখেন, কত সহজেই তা ভেঙে পড়তে পারত। তাঁর মতে নামটা বাদ দেওয়া হয়েছে একটা ইশারা হিসেবে: বাহনটা ছিল জোড়া দেওয়া, আঁটা কিছু তক্তা, আর তার খুলে যাওয়াটা ছিল একেবারেই সহজ। তবু তা ঘটেনি। ফাহুয়া বিফাদলিল্লাহ, তিনি বলেন, কাজেই এ আল্লাহর অনুগ্রহে। তাঁর কথায় জোরটা কারিগরি থেকে সরে যায় তাঁর দিকে, যিনি নৌকাটাকে আস্ত রেখেছিলেন।"
+          },
+          {
+            "en": "The two are left here side by side, for neither commentator answers the other. Yet, as we read them, neither gives the credit to the wood. In Ibn 'Ashur's reading the skill itself was taught by revelation; in ar-Razi's the joints held by Allah's favour. A reader who builds anything, a house, a family, a piece of work, can keep both. Make it as sound as you know how, and do not suppose that soundness alone is what holds it together.",
+            "bn": "দুটি কথা এখানে পাশাপাশিই রইল, কারণ দুজনের কেউ অন্যজনের জবাব দেননি। তবে আমরা যতটুকু বুঝি, কৃতিত্বটা কাঠকে কেউ দেন না। ইবন আশূরের কথায় কারিগরিটাই ওহীর শেখানো। রাযীর কথায় জোড়াগুলো টিকে ছিল আল্লাহর অনুগ্রহে। যিনি কিছু গড়ছেন, ঘর হোক, সংসার হোক, কোনো কাজ হোক, তিনি দুটোই সঙ্গে রাখতে পারেন। যতটা জানেন ততটা মজবুত করে গড়ুন। কিন্তু ভাববেন না যে শুধু সেই মজবুতিই সব ধরে রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Broad Timbers, Driven Nails",
+          "bn": "চওড়া কাঠ, ঠুকে দেওয়া পেরেক"
+        },
+        "p": [
+          {
+            "en": "The planks cause less trouble than the word beside them. Al-Baghawi says they are the broad timbers of the ship. Ibn 'Ashur explains alwah as the plural of lawh, a levelled piece of wood. Qatada, in at-Tabari's report, calls them ma'arid as-safina, which we render as the ship's cross-timbers. For dusur, nails is the answer with the longest list of names behind it.",
+            "bn": "তক্তা শব্দটি নিয়ে ঝামেলা কম, তার পাশের শব্দটি নিয়েই বেশি। বাগাভী বলেন, এ হলো নৌকার চওড়া কাঠগুলো। ইবন আশূর জানান, আলওয়াহ হলো লাওহ-এর বহুবচন, মানে সমান করা কাঠের টুকরা। তাবারীর বর্ণনায় কাতাদা একে বলেন মাআরীদুস সাফীনা, আমাদের অনুবাদে নৌকার আড়াআড়ি কাঠ। আর দুসুরের বেলায় সবচেয়ে বেশি নাম পাওয়া যায় পেরেক ব্যাখ্যাটির পেছনে।"
+          },
+          {
+            "en": "At-Tabari reports nails from al-Qurazi, Qatada and Ibn Zayd, and from Ibn 'Abbas (RA) by one of the two routes he brings from him. Al-Qurtubi adds Ibn Jubayr. Ibn Kathir names these five together and says that Ibn Jarir, who is at-Tabari, chose this view. Al-Alusi calls it the view of the majority. As-Sa'di, who also says nails, adds that with them the planks were nailed and the frame made tight.",
+            "bn": "তাবারী পেরেকের ব্যাখ্যাটি আনেন কুরাযী, কাতাদা ও ইবন যায়দ থেকে। ইবন আব্বাস (রাঃ) থেকে তিনি দুটি সূত্র আনেন, তার একটিতেও এ কথা আছে। কুরতুবী যোগ করেন ইবন জুবাইরের নাম। ইবন কাসীর এই পাঁচজনের নাম একসঙ্গে নেন। তিনি জানান, ইবন জারীর, অর্থাৎ তাবারী, এ মতটিই বেছে নিয়েছেন। আলূসী একে বলেন অধিকাংশের মত। সা'দীও বলেন পেরেক, আর তার কাজটাও জানিয়ে দেন: এ দিয়ে তক্তাগুলো গাঁথা হয়েছিল, কাঠামোটা আঁটসাঁট করা হয়েছিল।"
+          },
+          {
+            "en": "At-Tabari begins from the word itself. Dusur is the plural of disar, and the singular may also be dasir, as people say both habik and hibak. A disar is the nail with which a ship is made fast, and people say dasartu as-safina after fastening it with nails or with something else. To us, those last words leave a little room, even in the account of the commentator who prefers nails.",
+            "bn": "তাবারী শুরু করেন শব্দটা থেকেই। দুসুর হলো দিসার-এর বহুবচন। একবচনে দাসীরও বলা চলে, যেমন লোকে হাবীকও বলে, হিবাকও বলে। দিসার মানে সেই পেরেক, যা দিয়ে নৌকা শক্ত করে আঁটা হয়। আর পেরেক বা অন্য কিছু দিয়ে নৌকা আঁটলে বলা হয় দাসারতুস সাফীনা। ওই 'অন্য কিছু' কথাটুকু আমাদের চোখে একটু জায়গা খোলা রাখে, যদিও তিনি নিজে পেরেকের মতটিই পছন্দ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Breast That Meets Waves",
+          "bn": "ঢেউয়ের সামনে নৌকার বুক"
+        },
+        "p": [
+          {
+            "en": "Another group hears a different part of the ship. Al-Hasan, in at-Tabari's report, says that it thrusts the water with its breast, tadsuru al-ma'a bi-sadriha. At-Tabari gives the reason offered for this view: the breast of the ship was described so because it pushes the water away. Al-Qurtubi names Shahr ibn Hawshab and 'Ikrima beside al-Hasan, and has them say that dusur is the breast of the ship, with which the waves are struck.",
+            "bn": "আরেক দল শব্দটিতে শোনেন নৌকার অন্য এক অংশের কথা। তাবারীর বর্ণনায় হাসান বলেন, নৌকা তার বুক দিয়ে পানি ঠেলে দেয়, তাদসুরুল মাআ বিসাদরিহা। এ মতের পক্ষে যে কারণ দেওয়া হয়, তাবারী তাও জানান: নৌকার বুককে এ নামে ডাকা হয়েছে, কারণ তা পানিকে ঠেলে সরিয়ে দেয়। কুরতুবী হাসানের পাশে শাহর ইবন হাওশাব ও ইকরিমার নাম নেন। তাঁদের কথায় দুসুর হলো নৌকার বুক, যা দিয়ে ঢেউয়ে আঘাত করা হয়।"
+          },
+          {
+            "en": "Ibn 'Abbas (RA) is named on this side too. Through al-'Awfi he is reported to have said that dusur is the kalkal of the ship, which is again its breast. So two explanations go back to one Companion: nails through al-Walibi, and the breast through al-'Awfi. Al-Qurtubi and Ibn al-Jawzi set down both reports without weighing one against the other, and this article leaves them as they stand.",
+            "bn": "এ পক্ষেও ইবন আব্বাস (রাঃ)-এর নাম আছে। আওফীর সূত্রে বর্ণিত, তিনি বলেছেন দুসুর হলো নৌকার কালকাল, মানে সেই বুকই। তাহলে একজন সাহাবী থেকেই দুটি ব্যাখ্যা পাওয়া গেল: ওয়ালিবীর সূত্রে পেরেক, আর আওফীর সূত্রে বুক। কুরতুবী ও ইবনুল জাওযী দুটি বর্ণনাই লিখে রাখেন, একটিকে অন্যটির সঙ্গে ওজন করেন না। এখানেও দুটি যেমন আছে তেমনই রইল।"
+          },
+          {
+            "en": "Both explanations lean on one root. Dasr is pushing, says al-Qurtubi, and he quotes Ibn 'Abbas (RA) on ambergris: it is only a thing that the sea thrusts out. Al-Alusi and Tantawi bring the nail under the same sense, because it is hammered and so driven with force. Ibn al-Jawzi quotes az-Zajjaj: whatever is like nailing, or putting one thing into another with strength, is dasr. The ship's breast pushes the sea, and the nail is pushed into the plank.",
+            "bn": "দুটি ব্যাখ্যাই দাঁড়িয়ে আছে একই ধাতুর উপর। কুরতুবী বলেন, দাসর মানে ঠেলা। আম্বর নিয়ে ইবন আব্বাস (রাঃ)-এর একটি কথাও তিনি আনেন: এ তো এমন জিনিস, যা সাগর ঠেলে বের করে দেয়। আলূসী ও তানতাবী পেরেককেও এই অর্থের ভেতরে আনেন, কারণ তা ঠোকা হয়, আর তাই জোরে ঢুকে যায়। ইবনুল জাওযী উদ্ধৃত করেন যাজ্জাজকে: পেরেক মারার মতো যা কিছু, কিংবা জোর খাটিয়ে এক জিনিস আরেক জিনিসে ঢোকানো, সবই দাসর। নৌকার বুক সাগরকে ঠেলে, আর পেরেককে ঠেলে দেওয়া হয় তক্তার ভেতরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ribs, Ends and Palm Cord",
+          "bn": "পাঁজর, দুই মাথা, খেজুর আঁশের দড়ি"
+        },
+        "p": [
+          {
+            "en": "Mujahid is reported in two ways. At-Tabari has from him that dusur are the ship's 'awarid, which al-Alusi explains as timbers laid across its middle, and, by a second route, that they are its ribs. Ad-Dahhak divides the vessel between the two words. In al-Baghawi's wording from him, the planks are its two sides, and the dusur are its base and its two ends.",
+            "bn": "মুজাহিদের কথা এসেছে দুইভাবে। তাবারী তাঁর থেকে আনেন, দুসুর হলো নৌকার আওয়ারিদ। আলূসী এর মানে করেন নৌকার মাঝ বরাবর আড়াআড়ি বসানো কাঠ। দ্বিতীয় সূত্রে আছে, দুসুর হলো নৌকার পাঁজর। দাহহাক গোটা বাহনটাকে দুই শব্দের মধ্যে ভাগ করে দেন। বাগাভীর ভাষায় তাঁর কথা: তক্তা হলো নৌকার দুই পাশ, আর দুসুর হলো তার তলা ও দুই মাথা।"
+          },
+          {
+            "en": "Others think of rope. Al-Qurtubi quotes al-Layth: a disar is a cord of palm fibre with which the planks of a ship are tied. He also quotes the dictionary as-Sihah, where dusur are cords that bind the planks, and where it is added that they are said to be nails. Ma'arif al-Qur'an gives the nail first and then the cord of palm fibre.",
+            "bn": "অন্যরা ভাবেন দড়ির কথা। কুরতুবী লাইসের কথা আনেন: দিসার হলো খেজুর আঁশের দড়ি, যা দিয়ে নৌকার তক্তা বাঁধা হয়। সিহাহ অভিধানের কথাও তিনি আনেন। সেখানে দুসুর হলো তক্তা বাঁধার দড়ি, আর সঙ্গে বলা আছে, কেউ কেউ একে পেরেকও বলেন। মাআরিফুল কুরআন আগে পেরেকের কথা বলে, তারপর খেজুর আঁশের দড়ির কথা।"
+          },
+          {
+            "en": "So the word has been taken for what joins the planks, for what meets the sea, and for the frame and its ends. None of the commentaries read here attaches to this verse a hadith of the Prophet ﷺ that would settle it, and this article leaves each answer with those who gave it. All of them describe ordinary parts of a boat. None of them treats the word as a marvel, and none of them, at this verse, adds a length, a height or a kind of wood.",
+            "bn": "শব্দটির মানে তাহলে কেউ ধরেছেন যা তক্তা জোড়ে, কেউ ধরেছেন যা সাগরের মুখোমুখি হয়, কেউ ধরেছেন কাঠামো আর তার দুই মাথা। যে তাফসীরগুলো এখানে দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর এমন কোনো হাদীস আনে না যা বিষয়টা মিটিয়ে দেয়। তাই যাঁর ব্যাখ্যা তাঁর নামেই রইল। তবে সবাই বলছেন নৌকার সাধারণ অংশেরই কথা। শব্দটিকে কেউ আজব কিছু বানান না। এ আয়াতে এসে কেউ দৈর্ঘ্য, উচ্চতা বা কাঠের জাতও যোগ করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why It Says Only Him",
+          "bn": "কেন শুধু তাঁর কথা"
+        },
+        "p": [
+          {
+            "en": "The pronoun is singular: We carried him. Yet Nuh (AS) was not alone on board. Al-Muyassar says so in its gloss, We carried Nuh and those with him, and 23:28 speaks to him of you and those with you upon the ship. Tantawi and Ibn 'Ashur both explain why he alone is mentioned here, and they give the same reason: this carrying was the response to his prayer. That prayer is in 54:10, I am overpowered, so help.",
+            "bn": "সর্বনামটি একবচন: আমি তাঁকে বহন করলাম। অথচ নৌকায় নূহ (আঃ) একা ছিলেন না। মুয়াসসার ব্যাখ্যাতেই তা বলে দেয়: আমি নূহ ও তাঁর সঙ্গীদের বহন করলাম। ২৩:২৮ আয়াতেও তাঁকে বলা হয়েছে, আপনি ও আপনার সঙ্গীরা যখন নৌকায় স্থির হয়ে বসবেন। এখানে শুধু তাঁর কথা কেন, তানতাবী ও ইবন আশূর দুজনেই তা বলেন, আর কারণও দেন একই: এই বহন ছিল তাঁর দোয়ার জবাব। সে দোয়া আছে ৫৪:১০ আয়াতে: আমি পরাস্ত, তুমি সাহায্য করো।"
+          },
+          {
+            "en": "Ibn 'Ashur goes further. Nuh (AS) was the first intended by this rescue, and the rescue of his people came through their being with him. He finds support in 54:14, a recompense for him who had been denied, since he takes this to be Nuh (AS), whom his people rejected; the reflection on 54:14 sets out the other views. We find comfort here for anyone who keeps good company. The passengers are not named in the verse, and they were carried all the same.",
+            "bn": "ইবন আশূর আরও এগিয়ে বলেন, এই উদ্ধারের প্রথম লক্ষ্য ছিলেন নূহ (আঃ)। তাঁর জাতির যাঁরা রক্ষা পেলেন, তা তাঁর সঙ্গে থাকার সুবাদেই। এর সমর্থন তিনি পান ৫৪:১৪ আয়াতে: যাঁকে অস্বীকার করা হয়েছিল তাঁর প্রতিদান। তাঁর মতে সেই ব্যক্তি নূহ (আঃ), যাঁকে তাঁর জাতি মানেনি। অন্য মতগুলো ৫৪:১৪-এর আলোচনায় আছে। যিনি ভালো মানুষের সঙ্গ ধরে থাকেন, তাঁর জন্য আমরা এখানে সান্ত্বনা খুঁজে পাই। আয়াতে সেই যাত্রীদের উল্লেখ নেই, তবু তাঁদেরও বহন করা হয়েছিল।"
+          },
+          {
+            "en": "He also pauses over 'ala, on. A passenger sits in the hollow of a ship, and elsewhere the Qur'an says in: load in it, in 11:40, and in the running ship, in 69:11. So on, here as in 23:28, is figurative, he says, and means being firmly settled. As for the verb, it does not say that Nuh (AS) boarded or that he sailed. It says We carried, a wording that the reflections on 17:3 and 36:41 dwell on.",
+            "bn": "আলা, মানে উপর, এ শব্দটিতেও ইবন আশূর একটু থামেন। যাত্রী তো বসে নৌকার খোলের ভেতরে। অন্য জায়গায় কুরআন ভেতরেই বলে: ১১:৪০ আয়াতে এর ভেতরে তুলে নাও, আর ৬৯:১১ আয়াতে ভেসে চলা নৌকার ভেতরে। তাই এখানে, আর ২৩:২৮ আয়াতেও, উপর কথাটা রূপক, তিনি বলেন, এর মানে স্থির হয়ে জমে বসা। আর ক্রিয়াটি বলে না যে নূহ (আঃ) চড়লেন, বা ভেসে গেলেন। বলে, আমি বহন করলাম। এ কথাটি নিয়ে বিশদ আলোচনা আছে ১৭:৩ ও ৩৬:৪১-এ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fastening What You Were Given",
+          "bn": "হাতে যা আছে, তা-ই আঁটা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse belongs to the account of the people of Nuh (AS), a past people who denied their prophet and were drowned, and it licenses nothing against any living person or community. Nobody caught in a flood today may be told that they were left uncarried because of what they are. Nor does the verse send anyone on a search. The commentators here explain what the parts were, and this article makes no claim about any remains.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নূহ (আঃ)-এর জাতির কাহিনির অংশ। তারা অতীতের এক জাতি, নিজেদের নবীকে অস্বীকার করেছিল, তারপর ডুবে গিয়েছিল। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজ বন্যায় আটকে পড়া কাউকে বলা যাবে না যে সে এমন বলেই তাকে বহন করা হয়নি। আয়াতটি কাউকে খোঁজে বেরোতেও বলে না। তাফসীরকারেরা এখানে বলেছেন অংশগুলো কী ছিল। কোনো ধ্বংসাবশেষ নিয়ে এ লেখার কোনো দাবি নেই।"
+          },
+          {
+            "en": "What we take from the verse is a way of looking at plain means. Nuh (AS) had been told to build, and he built, while the chiefs of his people laughed as they passed, as 11:38 tells. When the water came the planks were there, and still the verse says We carried him. The work was his and the carrying was Allah's. Neither cancels the other.",
+            "bn": "আয়াতটি থেকে আমরা শিখি সাদামাটা উপায়ের দিকে কীভাবে তাকাতে হয়। নূহ (আঃ)-কে গড়তে বলা হয়েছিল, তিনি গড়েছেন। তাঁর জাতির নেতারা পাশ দিয়ে যেতে যেতে হেসেছে, ১১:৩৮ আয়াতে যেমন আছে। পানি যখন এল, তক্তাগুলো তৈরি ছিল। তবু আয়াত বলে, আমি তাঁকে বহন করলাম। কাজটা ছিল তাঁর, বহন করাটা আল্লাহর। একটি অন্যটিকে বাতিল করে না।"
+          },
+          {
+            "en": "Most of us are handed planks: a small income, a few free hours, a skill still being learned, a few people who stand with us. This week, choose one of these and fasten it properly. Finish the task you left loose, or mend what has begun to come apart at home or in your prayer. Then ask Allah to carry you on it. And when you reach the far side of a hard day, say what Nuh (AS) was told to say in 23:28: al-hamdu li-llah.",
+            "bn": "আমাদের বেশির ভাগের হাতে আসে কিছু তক্তাই: অল্প আয়, কয়েক ঘণ্টা অবসর, আধশেখা কোনো কাজ, পাশে থাকা কয়েকজন মানুষ। এ সপ্তাহে এর একটা বেছে নিয়ে ঠিকমতো আঁটুন। যে কাজটা ঢিলে করে ফেলে রেখেছেন সেটা শেষ করুন, কিংবা ঘরে বা নামাযে যা খুলে আসতে শুরু করেছে তা সারিয়ে নিন। তারপর আল্লাহর কাছে চান, তিনি যেন এর উপর আপনাকে বহন করেন। আর কঠিন একটা দিন পার হয়ে গেলে বলুন সেই কথা, ২৩:২৮ আয়াতে নূহ (আঃ)-কে যা বলতে বলা হয়েছিল: আলহামদুলিল্লাহ।"
+          }
+        ]
+      }
+    ]
+  },
   "54:14": {
     "sections": [
       {
