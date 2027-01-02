@@ -2947,6 +2947,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "41:32": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words to End On",
+          "bn": "শেষ কথাটি চার শব্দের"
+        },
+        "p": [
+          {
+            "en": "Nuzulan min ghafurin rahim: a welcome from One Forgiving, Merciful. The verse is four Arabic words long and has no verb of its own. It leans on the sentence before it, where those who said our Lord is Allah and held to it are told that whatever their souls desire, and whatever they call for, is theirs. The reflection on 41:30 tells of the angels' descent, and the one on 41:31 of the alliance and the two promises. This verse says what all of that is, and from whom it comes.",
+            "bn": "নুযুলাম মিন গাফূরির রাহীম: পরম ক্ষমাশীল, পরম দয়ালুর পক্ষ থেকে আপ্যায়ন। আয়াতটিতে আরবি শব্দ মাত্র চারটি, নিজের একটি ক্রিয়াও নেই। আগের বাক্যের গায়ে ভর দিয়ে এটি দাঁড়িয়ে আছে। সেখানে যারা বলেছে আমাদের রব আল্লাহ আর তাতে অটল থেকেছে, তাদের বলা হচ্ছে, মন যা চায় আর তোমরা যা চেয়ে নাও, সবই তোমাদের। ফেরেশতাদের নেমে আসার কথা আছে ৪১:৩০ আয়াতের আলোচনায়, আর তাঁদের বন্ধুত্ব ও দুই প্রতিশ্রুতির কথা ৪১:৩১ আয়াতের আলোচনায়। এত কিছু আসলে কী, আর কার কাছ থেকে আসছে, সেটা জানায় এই আয়াত।"
+          },
+          {
+            "en": "Whose voice is this? The Muyassar, which explains 41:31 and 41:32 together, keeps it all in the angels' mouths, down to the closing names. Ibn Kathir and as-Sa'di gloss the verse in the second person, your sins, your good deeds, without stopping to name the speaker again. The reflection on 41:31 records al-Qurtubi's other possibility, that the words there are Allah's own. Either way the four words point past whoever is speaking, to the One who gives the welcome.",
+            "bn": "কথাটা কার মুখের? মুয়াসসার ৪১:৩১ ও ৪১:৩২ আয়াতের ব্যাখ্যা একসঙ্গে দেয়, আর শেষের দুই নাম পর্যন্ত পুরোটাই ফেরেশতাদের কথা হিসেবে রাখে। ইবন কাসীর ও সা'দী ব্যাখ্যা করেন সরাসরি সম্বোধনে, তোমাদের গুনাহ, তোমাদের ভালো কাজ। বক্তা কে, তা তাঁরা এখানে নতুন করে বলেন না। কুরতুবী আরেকটি সম্ভাবনার কথা বলেছিলেন, সেখানকার কথাগুলো স্বয়ং আল্লাহর হতে পারে। সেটি আছে ৪১:৩১ আয়াতের আলোচনায়। বক্তা যিনিই হোন, এই চারটি শব্দ একই দিকে আঙুল তোলে: তাঁর দিকে, যিনি আপ্যায়ন করছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Provision, Hospitality, Gift",
+          "bn": "রিযিক, আপ্যায়ন, উপহার"
+        },
+        "p": [
+          {
+            "en": "The commentaries stay close together on nuzul, though each weights it a little differently. Al-Baghawi gives one word, rizqan, provision. Al-Qurtubi gives two, rizqan wa diyafatan, provision and hospitality, and sends the reader back to Al 'Imran, where he had treated the word already; the reflection on 3:198 sets out what he says there. Ibn Kathir has three: hospitality, gift and favour. As-Sa'di puts the noun to work in a sentence: this abundant reward and lasting bliss is a nuzul and a hospitality.",
+            "bn": "নুযুল শব্দের ব্যাখ্যায় তাফসীরগুলো কাছাকাছিই থাকে, তবে জোরটা একেকজন একেক জায়গায় দেন। বাগাভী একটি শব্দই বলেন: রিযকান, রিযিক। কুরতুবী বলেন দুই শব্দে: রিযকান ওয়া দিয়াফাতান, রিযিক ও আপ্যায়ন। তারপর তিনি পাঠককে ফিরিয়ে নেন সূরা আলে ইমরানে, যেখানে শব্দটির আলোচনা তিনি আগেই করেছেন। সে আলোচনা আছে ৩:১৯৮ আয়াতের লেখায়। ইবন কাসীরের ব্যাখ্যায় তিনটি শব্দ: আপ্যায়ন, দান ও অনুগ্রহ। সা'দী শব্দটিকে বাক্যে বসিয়ে দেন: এই বিপুল সওয়াব আর স্থায়ী নিয়ামত হলো নুযুল ও আপ্যায়ন।"
+          },
+          {
+            "en": "Provision is what keeps a person alive. Hospitality is what a person is given because someone is glad to have him. Al-Qurtubi's pair holds both, and as-Sa'di's sentence adds a third thing, reward. A reward can be paid without warmth, and a guest can be fed without having earned it. Here, on as-Sa'di's wording, one and the same gift is called a reward and a hospitality. What a host sets out at the first arrival, as Ma'arif al-Qur'an explains the word, is told in the reflection on 41:31.",
+            "bn": "রিযিক মানুষকে বাঁচিয়ে রাখে। আর আপ্যায়ন মানুষ পায়, কারণ তার আসায় কেউ খুশি হয়েছে। কুরতুবীর জোড়া শব্দে দুটোই আছে, আর সা'দীর বাক্যে যোগ হয় আরেকটি কথা: সওয়াব, অর্থাৎ প্রতিদান। প্রতিদান কোনো উষ্ণতা ছাড়াও মিটিয়ে দেওয়া যায়। আবার মেহমান কিছু অর্জন না করেও খাবার পায়। সা'দীর কথায় এখানে একই দানের নাম প্রতিদানও, আপ্যায়নও। মেহমান এসে পৌঁছালে মেজবান প্রথমে কী সামনে আনেন, মাআরিফুল কুরআনের সেই ব্যাখ্যা আছে ৪১:৩১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verb At-Tabari Hears",
+          "bn": "তাবারী যে ক্রিয়াটি শোনেন"
+        },
+        "p": [
+          {
+            "en": "Why does the word end as it does, nuzulan, in the accusative, with no verb in sight? At-Tabari answers that it is a masdar, a verbal noun, drawn from the meaning of the sentence before. To say that you have there what your souls desire and what you call for, he explains, amounts to saying: your Lord has lodged you, anzalakum rabbukum, with the bliss they desire, nuzulan. The verb is not on the page. He finds it inside the promise.",
+            "bn": "শব্দটির শেষে যবর কেন, নুযুলান কেন, যখন সামনে কোনো ক্রিয়াই নেই? তাবারীর উত্তর, এটি মাসদার, অর্থাৎ ক্রিয়া থেকে আসা বিশেষ্য। আর এটি এসেছে আগের বাক্যের অর্থ থেকে। তিনি বুঝিয়ে বলেন, মন যা চায় আর তোমরা যা চেয়ে নাও সেখানে তা তোমাদের, এ কথার মানেই হলো: তোমাদের রব তোমাদের থাকার জায়গা দিয়েছেন, আনযালাকুম রব্বুকুম, তাদের পছন্দের নিয়ামত দিয়ে, নুযুলান। ক্রিয়াটি আয়াতে লেখা নেই। প্রতিশ্রুতির ভেতরেই তিনি সেটি খুঁজে পান।"
+          },
+          {
+            "en": "That small point of grammar changes the picture. In 41:31 the sentences speak of what the believers have: for you is this, and for you is that. At-Tabari's paraphrase of 41:32 puts the Giver first: a'takum dhalika rabbukum, your Lord has given you that, as a nuzul for you. The possessions turn out to be the near side of an act, and the act belongs to Allah. Al-Qurtubi lists the same parsing before any other, with the verb in the first person plural: anzalnahu nuzulan, We sent it down as a nuzul.",
+            "bn": "ব্যাকরণের এই ছোট কথাটায় ছবিটা বদলে যায়। ৪১:৩১ আয়াতের বাক্যগুলো বলে মুমিনদের কী আছে: তোমাদের জন্য এটা, তোমাদের জন্য ওটা। ৪১:৩২ আয়াতের ব্যাখ্যায় তাবারী দাতাকে সামনে আনেন: আ'তাকুম যালিকা রব্বুকুম, তোমাদের রব তোমাদের তা দিয়েছেন, তোমাদের জন্য নুযুল হিসেবে। যা পাওয়া গেল, তার ওপাশে তাহলে একটি কাজ আছে, আর কাজটি আল্লাহর। কুরতুবীও সবার আগে এই বিশ্লেষণটিই দেন। তাঁর বাক্যে ক্রিয়াটি আসে 'আমরা' রূপে: আনযালনাহু নুযুলান, আমরা তা নাযিল করেছি নুযুল হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or the Guests Themselves",
+          "bn": "নাকি মেহমানদের কথাই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi does not stop at one parsing. He adds, with it is said, that nuzulan may be a hal, a word describing the state something is in. He does not spell that out here. On 32:19, where he parses the same word the same way, he does, as the reflection there tells: the gardens are theirs already prepared. Carried over to this verse, and the carrying over is ours, the sense would be that what they desire and call for is theirs in the state of a welcome made ready.",
+            "bn": "কুরতুবী একটি বিশ্লেষণেই থেমে যান না। 'বলা হয়েছে' বলে তিনি যোগ করেন, নুযুলান হতে পারে হাল, অর্থাৎ এমন শব্দ যা কোনো কিছুর অবস্থা বোঝায়। এখানে তিনি কথাটা খুলে বলেন না। তবে ৩২:১৯ আয়াতে একই শব্দের একই বিশ্লেষণ দিতে গিয়ে খুলে বলেন, সেখানকার আলোচনায় তা আছে: বাগানগুলো তাদের জন্য আগে থেকেই প্রস্তুত। সেই কথা এই আয়াতে এনে বসানোটা আমাদের কাজ। তাতে অর্থ দাঁড়ায়, তারা যা চায় আর যা চেয়ে নেয়, তা তাদের জন্য তৈরি রাখা আপ্যায়নের অবস্থায় আছে।"
+          },
+          {
+            "en": "Then comes the most surprising of his options, again with it is said. Nuzul may be the plural of nazil, a person who arrives and alights. Now the word no longer names what is served. It names the people. He paraphrases: lakum ma tadda'una nazilin, yours is whatever you call for, as arriving guests. Grammatically, he notes, it then describes either the you inside the verb tadda'un, you who call, or the you in lakum, for you.",
+            "bn": "এরপর আসে তাঁর সবচেয়ে চমকে দেওয়া সম্ভাবনাটি, এবারও 'বলা হয়েছে' বলে। নুযুল হতে পারে নাযিল শব্দের বহুবচন, আর নাযিল মানে যে এসে নামে, যে এসে ওঠে। তখন শব্দটি আর পরিবেশন করা জিনিসের নাম থাকে না, হয়ে যায় মানুষগুলোর নাম। তিনি অর্থটা বলেন এভাবে: লাকুম মা তাদ্দাঊনা নাযিলীন, তোমরা যা চাও তা তোমাদের, এসে নামা মেহমান হিসেবে। ব্যাকরণের দিক থেকে তখন শব্দটি বর্ণনা করে হয় তাদ্দাঊন ক্রিয়ার ভেতরের 'তোমরা'-কে, যারা চাইছ, নয়তো লাকুম-এর 'তোমাদের'-কে।"
+          },
+          {
+            "en": "None of the other commentaries read here takes up that reading, and al-Qurtubi does not choose between his three, though he opens with provision and hospitality. So the word can be heard from two sides. In one hearing the believers are met by something laid out for them. In the other they themselves are the nuzul, the ones who have come in from the road and may ask. Both hearings keep an arrival in view, and both keep the same names at the end.",
+            "bn": "এখানে পড়া অন্য কোনো তাফসীরে এই অর্থ আসেনি। কুরতুবী নিজেও তিনটির মধ্যে একটিকে বেছে নেন না, যদিও শুরু করেন রিযিক ও আপ্যায়ন দিয়ে। শব্দটি তাই দুই দিক থেকে শোনা যায়। এক অর্থে মুমিনদের সামনে এমন কিছু আসে, যা তাদের জন্য সাজানো। অন্য অর্থে তারা নিজেরাই নুযুল, পথ পেরিয়ে এসে পৌঁছানো সেই মেহমান, যারা চাইতে পারে। দুই অর্থেই কারও এসে পৌঁছানোর কথা আছে, আর দুটিরই শেষে আছে একই দুই নাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was Lifted, What Was Given",
+          "bn": "কী সরল, কী মিলল"
+        },
+        "p": [
+          {
+            "en": "The host is named twice, and the commentators ask what each name does here. At-Tabari: a Lord forgiving of your sins, and merciful to you, so that He does not punish you after your repentance. Notice the last words. In his gloss the people being welcomed are not people who never sinned. They are people who sinned and turned back, and mercy means that the matter is not reopened once they have. On that reading, the uprightness of 41:30 has room in it for repentance.",
+            "bn": "মেজবানের নাম এসেছে দুটি। কোন নাম এখানে কী কাজ করছে, তাফসীরকারেরা তা খুঁজে দেখেন। তাবারী বলেন: এমন রব, যিনি তোমাদের গুনাহ ক্ষমা করেন, আর তোমাদের প্রতি দয়ালু, তাই তোমাদের তওবার পর আর শাস্তি দেন না। শেষ কথাটি খেয়াল করার মতো। তাঁর ব্যাখ্যায় যাদের আপ্যায়ন করা হচ্ছে, তারা এমন মানুষ নয় যারা কখনো গুনাহ করেনি। তারা গুনাহ করেছে, আবার ফিরে এসেছে। আর রহমত মানে, ফিরে আসার পর সে হিসাব আর খোলা হয় না। এই ব্যাখ্যায় ৪১:৩০ আয়াতের অটল থাকার মধ্যে তওবারও জায়গা আছে।"
+          },
+          {
+            "en": "As-Sa'di divides the work between the names. Forgiving: He forgave you your bad deeds. Merciful: He enabled you to do the good deeds, and then accepted them from you. He sums it up in a balanced pair: by His forgiveness He removed from you what you dreaded, and by His mercy He brought you to what you sought. Even the good deeds stand on the side of mercy in this account. The guest's own gift to the house was first put into his hands by the host.",
+            "bn": "সা'দী দুই নামের মধ্যে কাজ ভাগ করে দেন। ক্ষমাশীল: তিনি তোমাদের মন্দ কাজগুলো ক্ষমা করেছেন। দয়ালু: তিনি তোমাদের ভালো কাজের তাওফীক দিয়েছেন, তারপর তা কবুলও করেছেন। শেষে দুটি সমান বাক্যে কথাটা গুছিয়ে দেন: মাগফিরাত দিয়ে তিনি তোমাদের থেকে সরিয়ে দিয়েছেন যা তোমরা ভয় করতে, আর রহমত দিয়ে পৌঁছে দিয়েছেন যা তোমরা চাইতে। এই হিসাবে নেক আমলও রহমতের ঘরেই পড়ে। মেহমান হাতে করে যা এনেছে, মেজবানই তা আগে তার হাতে তুলে দিয়েছিলেন।"
+          },
+          {
+            "en": "Ibn Kathir strings four verbs together: ghafara, wa satara, wa rahima, wa latafa, He forgave, and covered, and had mercy, and was gentle. Covering is a courtesy every guest understands, since a good host does not announce a visitor's faults to the room. And as-Sa'di's pair, the dreaded removed and the sought granted, answers the way the angels' message opened in 41:30: no fear and no grief first, and then the good news of the Garden. That echo is our own observation, not theirs.",
+            "bn": "ইবন কাসীর পরপর চারটি ক্রিয়া গেঁথে দেন: গাফারা, ওয়া সাতারা, ওয়া রাহিমা, ওয়া লাতাফা। তিনি ক্ষমা করেছেন, ঢেকে দিয়েছেন, দয়া করেছেন, কোমল আচরণ করেছেন। দোষ ঢেকে রাখার সৌজন্য সব মেহমানই বোঝে, কারণ ভালো মেজবান ঘরভর্তি মানুষের সামনে মেহমানের দোষ বলে বেড়ান না। আর সা'দীর জোড়া কথাটি, ভয়ের জিনিস সরানো আর চাওয়ার জিনিস দেওয়া, মিলে যায় ৪১:৩০ আয়াতে ফেরেশতাদের কথার শুরুর সঙ্গে: আগে ভয় নেই, দুঃখ নেই, তারপর জান্নাতের সুসংবাদ। এই মিলটা আমাদের চোখে পড়া, তাঁদের বলা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Noun, Two Receptions",
+          "bn": "এক শব্দ, দুই অভ্যর্থনা"
+        },
+        "p": [
+          {
+            "en": "The noun comes eight times in the Qur'an, and it does not always welcome. In 18:102 it is used of Hell, and in 56:56 and 56:93 of what the deniers are given there; 37:62 sets the two kinds side by side as a question. On 56:56 Ibn Kathir explains hospitality with their Lord on the day of their reckoning, and at once quotes 18:107, where the same word is hospitality and honour for believers; the reflection on 18:107 tells more of that pair. These verses describe deniers as the text describes them, and the passage licenses nothing against any living person or community.",
+            "bn": "কুরআনের আটটি জায়গায় এই বিশেষ্যটি এসেছে, আর সব জায়গায় তা স্বাগত জানায় না। ১৮:১০২ আয়াতে শব্দটি জাহান্নামের জন্য, আর ৫৬:৫৬ ও ৫৬:৯৩ আয়াতে অস্বীকারকারীরা সেখানে যা পাবে তার জন্য। ৩৭:৬২ আয়াত দুই রকমকে পাশাপাশি রেখে প্রশ্ন করে। ৫৬:৫৬ আয়াতে ইবন কাসীর অর্থ বলেন, হিসাবের দিনে তাদের রবের কাছে তাদের আপ্যায়ন। সঙ্গে সঙ্গেই তিনি ১৮:১০৭ উদ্ধৃত করেন, যেখানে একই শব্দ মুমিনদের জন্য আপ্যায়ন ও সম্মান। এই জোড়া নিয়ে আরও কথা আছে ১৮:১০৭ আয়াতের আলোচনায়। ঐ আয়াতগুলো অস্বীকারকারীদের বর্ণনা দেয় আয়াতের নিজের ভাষায়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি তা দেয় না।"
+          },
+          {
+            "en": "As-Sa'di, on 56:56, says something that reaches back to our verse. That reception, he writes, is the one they sent ahead for themselves, and preferred to Allah's hospitality for His allies. The verses of good welcome also differ in what they attach to the word. In 3:198 the nuzul is from Allah; in 32:19 it is for what they used to do. Here it is from One Forgiving, Merciful, and in these four words the deeds go unmentioned.",
+            "bn": "৫৬:৫৬ আয়াতে সা'দী এমন একটি কথা বলেন, যা আমাদের আয়াত পর্যন্ত এসে পৌঁছায়। তিনি লেখেন, ঐ আপ্যায়ন তারা নিজেরাই নিজেদের জন্য আগে পাঠিয়েছে, আর আল্লাহ তাঁর বন্ধুদের যে আপ্যায়ন দেন তার চেয়ে সেটাকেই বেশি পছন্দ করেছে। ভালো আপ্যায়নের আয়াতগুলোও শব্দটির সঙ্গে একই কথা জোড়ে না। ৩:১৯৮ আয়াতে নুযুল আল্লাহর কাছ থেকে। ৩২:১৯ আয়াতে তা তাদের আমলের বিনিময়ে। আর এখানে তা পরম ক্ষমাশীল, পরম দয়ালুর পক্ষ থেকে, এই চারটি শব্দে আমলের কথা আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Reports Ibn Kathir Adds",
+          "bn": "ইবন কাসীর যে দুটি বর্ণনা জুড়েছেন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir is the only one of the commentators read here who brings long narrations under this verse. The first he takes from Ibn Abi Hatim, who placed it at the close of 41:31 and these very words: a report through Abu Hurayrah (RA) about a market in Paradise. At-Tirmidhi records it too (2549), and calls it gharib, saying he knows it only by this route. It is mentioned here for its topic only, and nothing in this reflection rests on it. The two short reports in Ma'arif al-Qur'an are weighed in the reflection on 41:31.",
+            "bn": "এখানে পড়া তাফসীরকারদের মধ্যে এই আয়াতের নিচে লম্বা বর্ণনা এনেছেন কেবল ইবন কাসীর। প্রথমটি তিনি নেন ইবন আবী হাতিম থেকে, যিনি ৪১:৩১ আয়াতের শেষাংশ আর ঠিক এই শব্দগুলোর জায়গাতেই সেটি রেখেছিলেন। আবু হুরায়রা (রাঃ)-এর সূত্রে আসা সেই বর্ণনা জান্নাতের এক বাজার নিয়ে। তিরমিযীও এটি এনেছেন (২৫৪৯), আর একে গরীব বলেছেন। তাঁর কথা, এই একটি সূত্র ছাড়া তিনি এটি জানেন না। এখানে শুধু বিষয়টুকু জানানো হলো, এই লেখার কিছুই তার উপর দাঁড়িয়ে নেই। মাআরিফুল কুরআনের ছোট দুটি বর্ণনা নিয়ে কথা আছে ৪১:৩১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The second he gives from Ahmad, through Anas (RA), and notes that the Sahih has it by another route. Its subject is loving to meet Allah. Al-Bukhari's and Muslim's narrations on that theme are given in the reflections on 2:94 and 56:89, and neither names our verse. In both, the Prophet ﷺ explains that the ordinary dislike of death is not what he meant, and speaks of the good news a believer is given when death comes. So a reader who is afraid of dying is not being blamed here. A guest who hears what kind of house he is nearing may find the door less frightening.",
+            "bn": "দ্বিতীয়টি তিনি আনেন আহমাদ থেকে, আনাস (রাঃ)-এর সূত্রে, আর জানান যে সহীহ গ্রন্থে এটি অন্য সূত্রে এসেছে। এর বিষয় আল্লাহর সঙ্গে সাক্ষাৎ ভালোবাসা। এ বিষয়ে বুখারী ও মুসলিমের বর্ণনা আছে ২:৯৪ ও ৫৬:৮৯ আয়াতের আলোচনায়, কোনোটিতেই আমাদের আয়াতের নাম নেই। দুটিতেই নবী ﷺ বুঝিয়ে দেন, মৃত্যুকে স্বাভাবিকভাবে অপছন্দ করার কথা তিনি বলেননি। মৃত্যু এলে মুমিনকে যে সুসংবাদ দেওয়া হয়, সে কথাও তিনি বলেন। তাই মরতে ভয় পান এমন পাঠককে এখানে দোষ দেওয়া হচ্ছে না। কেমন ঘরের কাছে সে পৌঁছাচ্ছে, তা শুনলে মেহমানের কাছে দরজাটা হয়তো কম ভয়ের লাগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Nuzul Asked for the Dead",
+          "bn": "জানাযায় চাওয়া এক নুযুল"
+        },
+        "p": [
+          {
+            "en": "A general narration, not attached to this verse, puts its three ideas into one prayer. Muslim records (963) that 'Awf ibn Malik (RA) heard the Prophet ﷺ pray over someone who had died, and remembered the prayer, which begins: \"O Allah! forgive him, have mercy upon him, give him peace and absolve him. Receive him with honour and make his grave spacious; wash him with water, snow and hail. Cleanse him from faults as Thou wouldst cleanse a white garment from impurity.\" Forgiveness comes first, mercy second, and the reception soon after.",
+            "bn": "একটি সাধারণ বর্ণনা, এই আয়াতের সঙ্গে যুক্ত নয়, আয়াতের তিনটি কথাকে এক দোয়ায় এনে দেয়। মুসলিম (৯৬৩) বর্ণনা করেন, আওফ ইবন মালিক (রাঃ) নবী ﷺ-কে এক মৃত ব্যক্তির জানাযা পড়াতে শুনেছিলেন আর তাঁর দোয়া মনে রেখেছিলেন। দোয়াটির শুরু এভাবে: \"হে আল্লাহ! তাকে ক্ষমা করুন, তাকে দয়া করুন, তাকে নিরাপদ রাখুন, তাকে মাফ করে দিন। তার আপ্যায়ন সম্মানের করুন, তার প্রবেশের জায়গা প্রশস্ত করুন। তাকে পানি, বরফ আর শিলা দিয়ে ধুয়ে দিন। তাকে ভুলত্রুটি থেকে পরিষ্কার করুন, যেমন সাদা কাপড়কে ময়লা থেকে পরিষ্কার করেছেন।\" (আমাদের অনুবাদ) আগে ক্ষমা, তারপর রহমত, একটু পরেই আপ্যায়ন।"
+          },
+          {
+            "en": "The prayer goes on, and ends: \"Requite him with an abode more excellent than his abode, with a family better than his family, and with a mate better than his mate. Admit him to the Garden, and protect him from the torment of the grave and the torment of the Fire.\" 'Awf (RA) said he wished that he had been the one who died; another of Muslim's routes gives the reason, the Prophet's ﷺ prayer. In the Arabic, receive him with honour is akrim nuzulahu, make his nuzul a generous one (our translation). It is the very noun of 41:32, asked for on behalf of someone else.",
+            "bn": "দোয়াটির বাকি অংশ, শেষ পর্যন্ত: \"তার ঘরের বদলে তাকে আরও ভালো ঘর দিন, তার পরিবারের বদলে আরও ভালো পরিবার, তার জীবনসঙ্গীর বদলে আরও ভালো জীবনসঙ্গী। তাকে জান্নাতে প্রবেশ করান, আর তাকে কবরের আযাব থেকে কিংবা আগুনের আযাব থেকে রক্ষা করুন।\" (আমাদের অনুবাদ) আওফ (রাঃ) বলেন, তাঁর ইচ্ছা হয়েছিল, মৃত মানুষটি যদি তিনিই হতেন। মুসলিমের আরেকটি সূত্রে কারণটাও আছে: নবী ﷺ-এর সেই দোয়া। আরবিতে আপ্যায়নের কথাটি হলো আকরিম নুযুলাহূ, তার নুযুলকে সম্মানের করুন। ৪১:৩২ আয়াতের সেই বিশেষ্যই এটি, এবার চাওয়া হচ্ছে অন্য একজনের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hoped For, Never Certified",
+          "bn": "আশা আছে, সনদ নেই"
+        },
+        "p": [
+          {
+            "en": "That prayer shows how to carry this verse. The Prophet ﷺ asked for the nuzul; the words are a request from beginning to end. 41:32 promises a welcome to those described in 41:30, and it names nobody. It gives no one a certificate for himself or for a person he admires, and no one a licence to say of another that no welcome waits for him. Who will be received, and how, belongs to the Forgiving, the Merciful. Hope is open to everyone who turns to Him, and a grieving reader may find words to lean on in that prayer.",
+            "bn": "এই আয়াত কীভাবে বুকে রাখতে হয়, দোয়াটি তা দেখিয়ে দেয়। নবী ﷺ নুযুল চেয়েছিলেন; কথাগুলো শুরু থেকে শেষ পর্যন্ত চাওয়া। ৪১:৩২ আয়াত আপ্যায়নের প্রতিশ্রুতি দেয় ৪১:৩০ আয়াতে যাদের বর্ণনা আছে তাদের, কারও নাম বলে না। নিজের জন্য বা পছন্দের কোনো মানুষের জন্য কেউ এখান থেকে সনদ পায় না। অন্য কারও জন্য কোনো আপ্যায়ন অপেক্ষা করছে না, এমন কথা বলার অনুমতিও কেউ পায় না। কাকে কীভাবে গ্রহণ করা হবে, সেটা পরম ক্ষমাশীল, পরম দয়ালুর হাতে। আর যে তাঁর দিকে ফেরে, আশা তার জন্য খোলা। প্রিয়জন হারানোর কষ্টে আছেন এমন পাঠকও ঐ দোয়ায় ভরসা করার মতো কথা খুঁজে পেতে পারেন।"
+          },
+          {
+            "en": "What can be done with four words on an ordinary day? At-Tabari's gloss suggests one thing: turn back, since the welcome he describes is for people who sinned and then repented. As-Sa'di's suggests another: when a good deed comes easily, thank the One who made it possible and ask Him to accept it. And the noun itself suggests a third. Someone who hopes to be received this way can begin by receiving others well. The next verse, 41:33, turns from how the guests are welcomed to those who go out and invite.",
+            "bn": "সাধারণ একটা দিনে এই চারটি শব্দ নিয়ে কী করা যায়? তাবারীর ব্যাখ্যা একটা পথ দেখায়: ফিরে আসা, কারণ তিনি যে আপ্যায়নের কথা বলেন তা তাদের জন্য, যারা গুনাহের পর তওবা করেছে। সা'দীর ব্যাখ্যা দেখায় আরেকটা: কোনো নেক কাজ সহজে হয়ে গেলে, যিনি তার তাওফীক দিলেন তাঁর শোকর করা আর কবুলের দোয়া করা। আর শব্দটি নিজেই দেখায় তৃতীয় পথ। এভাবে গৃহীত হওয়ার আশা যার আছে, সে শুরু করতে পারে অন্যদের ভালোভাবে গ্রহণ করে। পরের আয়াত ৪১:৩৩ মেহমানদের অভ্যর্থনা থেকে ঘুরে যায় তাদের দিকে, যারা বেরিয়ে গিয়ে দাওয়াত দেয়।"
+          }
+        ]
+      }
+    ]
+  },
   "41:33": {
     "sections": [
       {

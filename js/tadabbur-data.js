@@ -80119,6 +80119,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do the good you are able to do, take any rank as a gift from Allah, and keep asking for His forgiveness and mercy however far you have come.",
     "lessonBn": "যতটুকু পারেন নেক কাজ করুন, মর্যাদা পেলে তা আল্লাহর দান বলে জানুন, আর যত দূরই এগিয়ে থাকুন, তাঁর মাগফিরাত ও রহমত চাইতে থাকুন।"
+  },
+  "41:32": {
+    "reflectionEn": "The promise that began with do not fear and do not grieve closes on four words: a welcome, from One Forgiving, Merciful. The word can speak of hosts and guests, and it brings to mind what is set out for someone who has just arrived. Heard that way, the reward comes with warmth, the way a generous house receives a tired traveller. And the two names tell me who stands behind it. He forgives, and He is merciful. A guest who knows his own faults needs both. I cannot say how I will be received, nor how anyone else will. But I can ask for it, turn back today, and learn to open my own door more kindly.",
+    "reflectionBn": "যে প্রতিশ্রুতি শুরু হয়েছিল ভয় কোরো না, দুঃখ কোরো না দিয়ে, তা শেষ হয় চারটি শব্দে: এ এক আপ্যায়ন, পরম ক্ষমাশীল, পরম দয়ালুর পক্ষ থেকে। শব্দটা মেজবান আর মেহমানের কথা বলতে পারে। কেউ এসে পৌঁছালে তার সামনে যা সাজিয়ে দেওয়া হয়, শব্দটা তা মনে করিয়ে দেয়। সেভাবে শুনলে প্রতিদানটা আসে মমতা নিয়ে, উদার কোনো ঘর যেভাবে ক্লান্ত মুসাফিরকে বরণ করে। আর এর পেছনে কে আছেন, দুটি নাম তা জানিয়ে দেয়। তিনি ক্ষমা করেন, তিনি দয়া করেন। যে মেহমান নিজের দোষ জানে, তার দুটোই দরকার। আমাকে কীভাবে গ্রহণ করা হবে আমি বলতে পারি না, অন্য কারও বেলায়ও না। তবে আমি চাইতে পারি, আজই ফিরে আসতে পারি, আর নিজের দরজাটা আরেকটু মমতা নিয়ে খুলতে শিখতে পারি।",
+    "pointsEn": [
+      "When I think of Paradise, do I picture something owed to me, or a welcome I could never have arranged for myself?",
+      "Which fault of mine have I still not brought to the One who is named Forgiving here?",
+      "Do I lean on His mercy to come back to Him, or to put off coming back?",
+      "How do I receive the people who come to my door, and would I want to be received that way?",
+      "For whom, living or dead, could I ask forgiveness, mercy and a generous welcome today?"
+    ],
+    "pointsBn": [
+      "জান্নাতের কথা ভাবলে আমার মনে কী আসে: আমার কোনো পাওনা, নাকি এমন এক আপ্যায়ন যার আয়োজন আমি নিজে কোনোদিন করতে পারতাম না?",
+      "এখানে যাঁর নাম ক্ষমাশীল, আমার কোন দোষটা নিয়ে আমি এখনো তাঁর কাছে যাইনি?",
+      "তাঁর রহমতের ভরসায় আমি কি তাঁর কাছে ফিরি, নাকি ফেরাটা পিছিয়ে দিই?",
+      "আমার দরজায় যারা আসে তাদের আমি কীভাবে গ্রহণ করি? আমি কি চাইতাম আমাকেও সেভাবে গ্রহণ করা হোক?",
+      "জীবিত বা মৃত, আজ কার জন্য আমি ক্ষমা, রহমত আর সম্মানের আপ্যায়ন চাইতে পারি?"
+    ],
+    "lessonEn": "Paradise is promised as a welcome from One who forgives and has mercy; turn back to Him with hope, keep to the right course, and never claim the welcome as your due.",
+    "lessonBn": "জান্নাতের প্রতিশ্রুতি আসে ক্ষমাশীল, দয়ালু রবের আপ্যায়ন হিসেবে। তাই আশা নিয়ে তাঁর দিকে ফিরুন, সোজা পথে অটল থাকুন, আর সে আপ্যায়নকে কখনো নিজের পাওনা ভাববেন না।"
   }
 };
 
