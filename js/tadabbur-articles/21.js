@@ -3979,6 +3979,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:42": {
+    "sections": [
+      {
+        "h": {
+          "en": "Mockers Given a Question",
+          "bn": "ঠাট্টাকারীদের সামনে এক প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The verse opens with Say. In 21:36 the deniers meet the Prophet ﷺ with ridicule, in 21:38 they ask when the promise will come, and 21:41 reminds him that messengers before him were mocked too. At-Tabari names the people now addressed: those who were hurrying the punishment on. Tantawi hears two purposes in the command: to remind them of Allah's favours and to warn them if they persist. Ibn 'Ashur adds that the delay which had misled them was itself a mercy from Allah. The question is put to those who mocked the Prophet ﷺ; it licenses nothing against any living person or community.",
+            "bn": "আয়াতের শুরু ‘বলুন’ দিয়ে। ২১:৩৬ আয়াতে অস্বীকারকারীরা নবী ﷺ-কে দেখে ঠাট্টা করে, ২১:৩৮ আয়াতে জানতে চায় প্রতিশ্রুতি কবে ফলবে, আর ২১:৪১ আয়াত তাঁকে মনে করিয়ে দেয়, আগের রাসূলদের নিয়েও ঠাট্টা হয়েছিল। এবার কাদের বলা হচ্ছে, তাবারী তা চিনিয়ে দেন: যারা শাস্তির জন্য তাড়াহুড়া করছিল। তানতাবী এ আদেশে দুটি উদ্দেশ্য দেখেন। এক, এই অস্বীকারকারীদের আল্লাহর নেয়ামতের কথা মনে করানো। দুই, জেদ ধরে থাকলে তাঁর পাকড়াওয়ের ব্যাপারে সাবধান করা। ইবন আশূর যোগ করেন, যে অবকাশ পেয়ে তারা ধোঁকায় পড়েছিল, সেটাও ছিল আল্লাহর রহমত। প্রশ্নটি তাদের জন্য, যারা নবী ﷺ-কে নিয়ে ঠাট্টা করত। আজকের জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না।"
+          },
+          {
+            "en": "Ar-Razi links the question to 21:39, where the disbelievers cannot hold the Fire off their faces. That was the Hereafter, he explains; in this world too they would not have stayed safe, had Allah not been guarding them. Ibn Kathir begins his comment from the kindness itself: Allah mentions His favour to His servants in keeping them by night and by day. That care, we may add, had gone on all the while they laughed.",
+            "bn": "রাযী প্রশ্নটিকে জোড়েন ২১:৩৯ আয়াতের সঙ্গে, যেখানে কাফিররা নিজেদের মুখ থেকে আগুন ঠেকাতে পারে না। তিনি বলেন, সে কথা ছিল আখিরাত নিয়ে। এখানে জানানো হচ্ছে, আল্লাহ পাহারা না দিলে, আগলে না রাখলে দুনিয়াতেও তারা নিরাপদ থাকত না। ইবন কাসীর তাঁর আলোচনা শুরু করেন অনুগ্রহের কথা দিয়েই: রাতে ও দিনে বান্দাদের হেফাজত করা আল্লাহর নেয়ামত, আর তিনি এখানে তা উল্লেখ করছেন। আমরা যোগ করতে পারি, তাদের হাসাহাসির পুরো সময়টা জুড়েই এ যত্ন চলছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb for Standing Guard",
+          "bn": "পাহারায় থাকার ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Man yakla'ukum: who guards you? The root of this verb comes nowhere else in the Qur'an. At-Tabari explains it with two verbs, yahfazukum wa yahrusukum, keeps you and guards you, and gives the everyday use: kala'tu al-qawm, I guarded the people, when you have stood watch over them. From Ibn 'Abbas (RA) he relates one word, yahrusukum, guards you; from Qatada, who keeps you. He also quotes the poet Ibn Harma, who speaks of a woman named Sulayma and adds, wallahu yakla'uha, Allah guard her.",
+            "bn": "মান ইয়াকলাউকুম: কে তোমাদের পাহারা দেয়? এ ক্রিয়ার মূল ধাতুটি কুরআনে আর কোথাও আসেনি। তাবারী দুটি ক্রিয়া দিয়ে এর অর্থ বোঝান, ইয়াহফাযুকুম ওয়া ইয়াহরুসুকুম: তোমাদের হেফাজত করে, তোমাদের পাহারা দেয়। রোজকার ব্যবহারও দেখান: কারও পাহারায় থাকলে আরবরা বলে কালা'তুল কাওম, আমি লোকদের পাহারা দিলাম। ইবন আব্বাস (রাঃ) থেকে তিনি একটি শব্দ আনেন, ইয়াহরুসুকুম, তোমাদের পাহারা দেয়। আর কাতাদা থেকে আনেন: কে তোমাদের হেফাজত করে। কবি ইবন হারমার একটি চরণও তিনি শোনান। সেখানে সুলাইমা নামের এক নারীর কথা বলতে গিয়ে কবি জুড়ে দেন, ওয়াল্লাহু ইয়াকলাউহা, আল্লাহ তাকে হেফাজত করুন।"
+          },
+          {
+            "en": "Al-Qurtubi records what people say: idhhab fi kila'ati Allah, go in Allah's keeping. In al-Basit, al-Wahidi records the same root used of an eye that stays open because its owner is wary of something and cannot sleep. Used of people, then, the verb suggests to this article someone who stays awake for another's sake. Al-Biqa'i widens it: who keeps you, gives you time and increases your provision?",
+            "bn": "লোকের মুখের একটি কথা কুরতুবী তুলে দেন: ইযহাব ফী কিলাআতিল্লাহ, আল্লাহর হেফাজতে যাও। আল-বাসীত গ্রন্থে ওয়াহিদী দেখান, কোনো কিছুর আশঙ্কায় যে চোখে ঘুম নেই, তার বেলায়ও এই ধাতু চলে। তাই মানুষের বেলায় ক্রিয়াটি এ লেখাকে মনে করায় এমন কারও কথা, যে অন্যের জন্য জেগে থাকে। বিকাঈ অর্থটা আরও ছড়িয়ে দেন: কে তোমাদের হেফাজত করে, সময় দেয়, রিযিক বাড়ায়?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Night Watch on the Road",
+          "bn": "সফরের পথে রাতের পাহারা"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Atiyya explains the verb through a request of the Prophet ﷺ that someone keep watch for the dawn, though he names no book. The same verb stands in Sahih Muslim (680), where Bilal (RA) is asked to guard the night on the way back from Khaybar, and in Sunan Abu Dawud (447), set in the time of al-Hudaybiyya. There the Prophet ﷺ asks who will keep watch for them, man yakla'una; our verse asks man yakla'ukum. Abu Dawud gives no grading with it. Whether both describe one night is left open here. No commentary read here ties the second to this verse; that link is ours.",
+            "bn": "ক্রিয়াটি বোঝাতে ইবন আতিয়্যা নবী ﷺ-এর একটি অনুরোধের কথা আনেন, কেউ যেন ফজরের জন্য পাহারায় থাকে। তবে তিনি কোনো কিতাবের নাম বলেননি। একই ক্রিয়া আছে সহীহ মুসলিমে (৬৮০), যেখানে খায়বার থেকে ফেরার পথে বিলাল (রাঃ)-কে রাতটা পাহারা দিতে বলা হয়। আছে সুনান আবু দাউদেও (৪৪৭), সে বর্ণনা হুদাইবিয়ার সময়ের। দ্বিতীয়টিতে নবী ﷺ জানতে চান, কে তাঁদের পাহারা দেবে: মান ইয়াকলাউনা। আমাদের আয়াতের প্রশ্ন মান ইয়াকলাউকুম। আবু দাউদ এর সঙ্গে কোনো মান উল্লেখ করেননি। দুই বর্ণনা একই রাতের কি না, সে প্রশ্ন এখানে খোলা রইল। এখানে পড়া কোনো তাফসীর দ্বিতীয় বর্ণনাটিকে এ আয়াতের সঙ্গে জোড়েনি, যোগটা আমাদের।"
+          },
+          {
+            "en": "In both reports Bilal (RA) took on the watch, sleep came over everyone, and the sun was up before they woke. The reflections on 39:42 and 15:42 tell of such a night. Of another watch, Ibn Kathir writes on our verse that Allah guards His servants bi-'aynihi allati la tanam, with His Eye that never sleeps, and 2:255 says that neither drowsiness nor sleep overtakes Him. Setting Bilal's night beside that sentence is this article's own step, and no criticism of him (RA).",
+            "bn": "দুই বর্ণনাতেই বিলাল (রাঃ) পাহারার দায়িত্ব নেন, সবার চোখে ঘুম নেমে আসে, আর তাঁরা জাগার আগেই সূর্য উঠে যায়। এমন এক রাতের কথা আছে ৩৯:৪২ ও ১৫:৪২ আয়াতের আলোচনায়। অন্য এক পাহারার কথা ইবন কাসীর আমাদের আয়াতের আলোচনায় লেখেন: আল্লাহ বান্দাদের পাহারা দেন বিআইনিহিল লাতী লা তানাম, তাঁর সেই চোখ দিয়ে যা ঘুমায় না। ২:২৫৫ আয়াতও বলে, তন্দ্রা বা ঘুম তাঁকে ছোঁয় না। বিলাল (রাঃ)-এর রাতটিকে এ কথার পাশে রাখা এ লেখার নিজের কাজ, আর তাতে তাঁর কোনো সমালোচনা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Him, or Instead of Him?",
+          "bn": "তাঁর থেকে, নাকি তাঁর বদলে?"
+        },
+        "p": [
+          {
+            "en": "The commentators hear mina ar-Rahman differently. Some take it as from Him, from what He may send down. At-Tabari explains: from the command of the Most Merciful if it comes down on you, and from His punishment if it settles on you; the word command is left out because the listeners know what is meant. Al-Qurtubi, the Muyassar, Tantawi and Ibn 'Ashur read it in this direction. Al-Qurtubi compares 11:63, who would help me against Allah, meaning against His punishment. Al-Baghawi gives Ibn 'Abbas (RA) the wording: who holds off from you the punishment of the Most Merciful?",
+            "bn": "মিনার রাহমান কথাটির ব্যাখ্যায় তাফসীরকারেরা আলাদা হয়েছেন। কেউ কেউ অর্থ করেন ‘তাঁর থেকে’, অর্থাৎ তিনি যা নামাতে পারেন তা থেকে। তাবারীর ব্যাখ্যা: রহমানের হুকুম যদি তোমাদের ওপর নেমে আসে তা থেকে, তাঁর শাস্তি যদি তোমাদের ওপর এসে পড়ে তা থেকে। ‘হুকুম’ শব্দটি উহ্য আছে, কারণ শ্রোতারা জানে কী বোঝানো হচ্ছে। কুরতুবী, মুয়াসসার, তানতাবী ও ইবন আশূরও কথাটিকে এদিকেই নেন। কুরতুবী তুলনা দেন ১১:৬৩ আয়াতের সঙ্গে: আল্লাহর বিরুদ্ধে কে আমাকে সাহায্য করবে, অর্থাৎ তাঁর শাস্তির বিরুদ্ধে। বাগাভী ইবন আব্বাস (রাঃ)-এর ভাষ্য দেন: রহমানের শাস্তি কে তোমাদের থেকে ঠেকিয়ে রাখে?"
+          },
+          {
+            "en": "Others take it as instead of Him. Ibn Kathir says the phrase means in place of the Most Merciful, other than Him, and quotes a line about a girl who never tasted pistachios min al-buqul, that is, in place of greens. As-Sa'di asks it the same way: does anyone other than Him keep you? Al-Wahidi reports from Mujahid, who defends you by night and by day except the Most Merciful, but does not accept it. He keeps to the first sense: who could keep you from the punishments of this world and the next that He may will to bring upon you.",
+            "bn": "অন্যরা অর্থ করেন ‘তাঁর বদলে’। ইবন কাসীর বলেন, কথাটির মানে রহমানের বদলে, তিনি ছাড়া অন্য কেউ। প্রমাণ হিসেবে তিনি একটি কবিতার চরণ আনেন। সেখানে এক মেয়ে মিনাল বুকূল পেস্তা চেখে দেখেনি, অর্থাৎ শাকের বদলে পেস্তা। সা'দীও প্রশ্নটি এভাবেই করেন: তিনি ছাড়া আর কেউ কি তোমাদের হেফাজত করে? ওয়াহিদী মুজাহিদ থেকে একটি ভাষ্য আনেন: রহমান ছাড়া কে রাতে ও দিনে তোমাদের রক্ষা করে? তবে ওয়াহিদী নিজে তা মানেন না। তিনি প্রথম অর্থেই থাকেন: দুনিয়া ও আখিরাতের যে শাস্তি তিনি তোমাদের ওপর আনতে চাইবেন, তা থেকে কে তোমাদের বাঁচাবে।"
+          },
+          {
+            "en": "This article does not choose. As-Samarqandi's paraphrase touches both: who holds off from you the punishment of the Most Merciful, except the Most Merciful? As-Sam'ani says it in a line: Allah keeps His servants from His own punishment. On the first reading nobody can shield a person from Allah; on the second nobody shields a person but Allah. Either way, we observe, the same door is left to knock at. The bedtime prayer in the reflection on 11:43 says it too: no refuge from Him except towards Him.",
+            "bn": "এ লেখা কোনো ব্যাখ্যাকে বেছে নিচ্ছে না। সামারকান্দীর কথায় দুটিরই ছোঁয়া আছে: রহমানের শাস্তি তোমাদের থেকে কে ঠেকায়, রহমান ছাড়া? সামআনী এক লাইনে বলেন, আল্লাহ বান্দাদের তাঁর নিজের শাস্তি থেকে হেফাজত করেন। প্রথম ব্যাখ্যায় আল্লাহর হাত থেকে কেউ কাউকে আড়াল করতে পারে না। দ্বিতীয়টিতে আল্লাহ ছাড়া কেউ কাউকে আড়াল দেয় না। আমাদের নিজেদের পর্যবেক্ষণ হলো, দুদিক থেকেই কড়া নাড়ার দরজা থাকে একটাই। ১১:৪৩ আয়াতের আলোচনায় ঘুমানোর আগের যে দোয়া আছে, সেখানেও এ কথা: তাঁর থেকে আশ্রয়ের জায়গা নেই, তাঁর দিকে ছাড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Night Is Named First",
+          "bn": "রাতের নাম কেন আগে"
+        },
+        "p": [
+          {
+            "en": "Bi-l-layli wa-n-nahar, by night and by day. At-Tabari fills in the two halves: by night when you sleep, and by day when you go about your affairs. As-Sa'di draws the first more closely: asleep on your beds, with your senses gone; the second is the time when you spread out and grow heedless. Ar-Razi says each time has harms of its own. Al-Biqa'i adds that being watchful or unaware makes no difference before Allah's power, and so sleeper and waker are both named, since neither can push His punishment away.",
+            "bn": "বিল্লাইলি ওয়ান নাহার: রাতে ও দিনে। দুই অংশের ছবি তাবারী এঁকে দেন: রাতে যখন তোমরা ঘুমাও, আর দিনে যখন কাজকর্মে চলাফেরা করো। সা'দী প্রথমটিকে আরও কাছ থেকে দেখান: বিছানায় ঘুমিয়ে আছ, ইন্দ্রিয় আর কাজ করছে না। দ্বিতীয়টি হলো ছড়িয়ে পড়ার আর বেখেয়াল থাকার সময়। রাযী বলেন, দুটি সময়েরই এমন কিছু বিপদ আছে যা কেবল সে সময়ের। বিকাঈ যোগ করেন, আল্লাহর ক্ষমতার সামনে মানুষের সতর্ক থাকা আর বেখেয়াল থাকা সমান। তাই ঘুমন্ত ও জাগ্রত দুজনের কথাই এসেছে, কারণ তাঁর শাস্তি ঠেকানোর সাধ্য কারোরই নেই।"
+          },
+          {
+            "en": "Ibn 'Ashur takes the pair as covering all time, as if to say, who guards you at every moment? Night comes first, he says, because it is the time of fears: darkness helps the causes of harm to reach their aim, whether they come from people, from animals or from the body's illnesses. Abu as-Su'ud, al-Alusi and Tantawi give a similar reason, that calamities are more frequent by night and strike harder. So a person who grows uneasy after dark, we may add, is not being foolish.",
+            "bn": "ইবন আশূরের মতে জোড়াটি সব সময়কে ঘিরে ফেলে, যেন বলা হচ্ছে, প্রতিটি মুহূর্তে কে তোমাদের পাহারা দেয়? রাত আগে এসেছে, কারণ রাত ভয়ের সময়। অন্ধকার ক্ষতির কারণগুলোকে লক্ষ্যে পৌঁছাতে সাহায্য করে, তা মানুষের দিক থেকে হোক, পশুর দিক থেকে হোক বা শরীরের রোগ হোক। আবুস সুঊদ, আলূসী ও তানতাবীও কাছাকাছি কারণ দেন: রাতে বিপদ বেশি আসে, আঘাতও হয় কঠিন। তাই আমরা বলতে পারি, সন্ধ্যার পর যার বুক কাঁপে সে বোকামি করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy in the Guardian's Name",
+          "bn": "পাহারাদারের নামেই রহমত"
+        },
+        "p": [
+          {
+            "en": "Why call Him the Most Merciful in a question about punishment? Ar-Razi says the name prompts the answer, so that a person of sense replies: You are the guardian, our God, of every creature, by Your mercy. Al-Baydawi and Abu as-Su'ud say the name points out that nothing guards these people except His general mercy. As-Sa'di describes that mercy as reaching the righteous and the wicked alike, in their night and in their day.",
+            "bn": "শাস্তি নিয়ে প্রশ্ন, অথচ সেখানে রহমান নামটি কেন? রাযী বলেন, নামটিই উত্তর ধরিয়ে দেয়। বুদ্ধিমান মানুষ তখন বলে উঠবে: হে আমাদের ইলাহ, আপনার রহমতে আপনিই সব সৃষ্টির পাহারাদার। বায়যাবী ও আবুস সুঊদ বলেন, নামটি জানিয়ে দেয়, আল্লাহর ব্যাপক রহমত ছাড়া আর কিছুই এদের পাহারা দিচ্ছে না। সা'দী সে রহমতের বর্ণনা দেন: রাতে ও দিনে তা নেককার ও পাপী সবার কাছেই পৌঁছায়।"
+          },
+          {
+            "en": "Tantawi hears a reproach in it: they live inside His good and His mercy, and still do not thank Him. Al-Alusi passes on one more explanation, that His might is severe when He wills it, and recalls a saying: we seek refuge in Allah from the anger of the forbearing. Ibn 'Atiyya, echoing 21:36, describes the people addressed as those who disbelieve in the mention of the Most Merciful. So the name placed in the question, we notice, is the very one they refused.",
+            "bn": "তানতাবী এতে অনুযোগ শোনেন: তারা আল্লাহর দেওয়া কল্যাণ ও রহমতের ভেতরেই বেঁচে আছে, তবু তাঁর শোকর করে না। আলূসী আরেকটি ব্যাখ্যা পৌঁছে দেন: আল্লাহ যখন পাকড়াও করতে চান, তা কঠিন হয়। সেই সূত্রে তিনি একটি প্রচলিত কথা মনে করান: সহনশীলের রাগ থেকে আমরা আল্লাহর কাছে আশ্রয় চাই। ইবন আতিয়্যা ২১:৩৬ আয়াতের কথা টেনে এদের পরিচয় দেন: এরা সেই লোক, যারা রহমানের উল্লেখ অস্বীকার করে। তাই আমরা লক্ষ করি, প্রশ্নের ভেতরে রাখা হয়েছে ঠিক সেই নামটিই, যা তারা মানতে চায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Silence Before Bal",
+          "bn": "‘বাল’ শব্দের আগের নীরবতা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi says the sentence has the form of a question and the sense of a denial: you have no keeper. Ar-Razi compares a man speaking to someone already in his grip: where will you run from me? Who is being asked? Al-Qurtubi says those among them who acknowledged the Maker: once you grant that He is the Creator, He is able to bring down the punishment you are hurrying. The Jalalayn takes another line, that those addressed have no fear of Allah's punishment, because they deny it.",
+            "bn": "কুরতুবী বলেন, বাক্যটির চেহারা প্রশ্নের, কিন্তু অর্থ অস্বীকৃতির: তোমাদের কোনো হেফাজতকারী নেই। রাযী তুলনা দেন এমন একজনের সঙ্গে, যার মুঠোয় কেউ ধরা পড়ে গেছে, আর সে বলছে: আমার কাছ থেকে পালাবে কোথায়? প্রশ্নটা কাদের? কুরতুবীর মতে, তাদের মধ্যে যারা স্রষ্টাকে স্বীকার করত। তিনিই স্রষ্টা, এ কথা মানলে যে শাস্তির জন্য তাড়া দিচ্ছ, তা নামাতেও তিনি সক্ষম। জালালাইন অন্য কথা বলে: যাদের বলা হচ্ছে, তারা আল্লাহর শাস্তিকে ভয় করে না, কারণ তারা তা অস্বীকার করে।"
+          },
+          {
+            "en": "Then comes bal, and the address shifts from you to they. Ibn 'Ashur says the rebuke had made them people fit to be turned away from, and compares the shift in 10:22. At-Tabari explains that bal confirms a denial the listeners already knew, though it is not spoken here: why should they not know that they have no guard against Allah's command? Ibn 'Atiyya also supplies an unspoken line: they have no one to hold it off and no guard. The answer, we may say, lives in the gap between the two sentences.",
+            "bn": "এরপর আসে ‘বাল’, আর সম্বোধন ‘তোমরা’ থেকে সরে যায় ‘তারা’-তে। ইবন আশূর বলেন, ওই তিরস্কারের পর তারা এমন লোক হয়ে দাঁড়াল, যাদের দিক থেকে মুখ ফিরিয়ে নেওয়াই মানায়। এমন বদলের আরেকটি নমুনা তিনি দেখান ১০:২২ আয়াতে। তাবারীর ব্যাখ্যায় ‘বাল’ এমন এক অস্বীকৃতিকে পাকা করে যা এখানে মুখে বলা হয়নি, তবে শ্রোতারা জানত: আল্লাহর হুকুম থেকে তাদের কোনো পাহারাদার নেই, এ কথা তারা জানবে না কেন? ইবন আতিয়্যাও একটি না-বলা লাইন জুড়ে দেন: তা ঠেকানোর কেউ তাদের নেই, পাহারাদারও নেই। আমরা বলতে পারি, উত্তরটা আছে দুই বাক্যের মাঝের ফাঁকটুকুতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Safety They Never Called Safety",
+          "bn": "যে নিরাপত্তা চোখেই পড়েনি"
+        },
+        "p": [
+          {
+            "en": "'An dhikri rabbihim mu'ridun: from the remembrance of their Lord they turn away. What is this dhikr? Muqatil and the Jalalayn say the Qur'an. Al-Baghawi says the Qur'an and Allah's admonitions. At-Tabari says His admonitions and the proofs He set before them, which they do not ponder. Al-Qurtubi lists three views: the Qur'an, their Lord's admonitions, and knowledge of Him. Ibn Kathir explains the whole clause by gratitude: they do not acknowledge His blessings and His kindness to them, and turn from His signs and His gifts.",
+            "bn": "আন যিকরি রাব্বিহিম মু'রিদূন: নিজেদের রবের জিকির থেকে তারা মুখ ফিরিয়ে আছে। এই জিকির কী? মুকাতিল ও জালালাইন বলেন, কুরআন। বাগাভী বলেন, কুরআন ও আল্লাহর উপদেশ। তাবারী বলেন, তাঁর উপদেশ আর তাদের সামনে রাখা তাঁর দলিল-প্রমাণ, যা নিয়ে তারা ভাবে না। কুরতুবী তিনটি মত গোনেন: কুরআন, তাদের রবের উপদেশ, আর তাঁকে চেনা। ইবন কাসীর পুরো বাক্যটি বোঝান শোকরের দিক থেকে: তারা নিজেদের ওপর আল্লাহর নেয়ামত ও অনুগ্রহ স্বীকার করে না, তাঁর নিদর্শন ও দান থেকে মুখ ফিরিয়ে নেয়।"
+          },
+          {
+            "en": "Az-Zamakhshari says He does not even cross their minds, let alone that they should fear His might. Had they feared it and then been kept safe, they would have known the Keeper and been fit to be asked about Him. Abu as-Su'ud sharpens this: they did not count the safety and ease they lived in as being guarded at all. He notes, too, the words their Lord: they turn from Him in whose dominion, planning and care they stand.",
+            "bn": "যামাখশারী বলেন, আল্লাহর কথা তাদের মনেই আসে না, তাঁর পাকড়াওকে ভয় করা তো দূরের কথা। ভয় থাকলে তা থেকে বেঁচে গিয়ে তারা হেফাজতকারীকে চিনত, তাঁর সম্পর্কে প্রশ্ন করার যোগ্যও হতো। আবুস সুঊদ কথাটা আরও ধারালো করেন: যে নিরাপত্তা ও আরামে তারা ছিল, সেটাকে তারা পাহারা বলে গুনতই না। ‘তাদের রব’ কথাটিও তিনি লক্ষ করেন। যাঁর রাজত্বে, ব্যবস্থাপনায় ও লালনে তারা আছে, তাঁর কাছ থেকেই তারা মুখ ফেরায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Whoever Lies Awake Afraid",
+          "bn": "ভয়ে যার ঘুম আসে না"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here gives an occasion of revelation for this verse. Its rebuke belongs to the mockers this passage describes. Nobody may say that Allah has stopped guarding a neighbour, or tell someone who was harmed in the night that they must have turned away. Even here as-Sa'di leaves a way back in view: had they turned to the remembrance of their Lord and accepted His counsel, they would have been guided to what is right and helped in their affairs.",
+            "bn": "এ আয়াত কোন ঘটনায় নাযিল হলো, এখানে পড়া কোনো তাফসীরে তা নেই। এর তিরস্কার সেই ঠাট্টাকারীদের জন্য, এ অংশে যাদের বর্ণনা আছে। প্রতিবেশী সম্পর্কে কেউ বলতে পারে না যে আল্লাহ তার পাহারা তুলে নিয়েছেন। রাতে যার ক্ষতি হয়েছে, তাকেও বলা যায় না যে সে নিশ্চয়ই মুখ ফিরিয়ে ছিল। এখানেও সা'দী ফেরার পথটা চোখের সামনে রাখেন: তারা যদি রবের স্মরণের দিকে ফিরত আর তাঁর উপদেশ নিত, তবে সঠিক পথের দিশা পেত, নিজেদের কাজেও সাহায্য পেত।"
+          },
+          {
+            "en": "This article's own word to a reader afraid at night: being guarded does not mean nothing painful ever comes, and trusting the Guardian does not forbid a lock, a lamp or a friend on the phone; the Prophet ﷺ himself asked who would keep watch. If a person makes the night unsafe, getting away and asking for help is no lack of trust. Above all of these is Allah, whom sleep never overtakes. Two supplications fit the hour: that at 39:42, on lying down, asks Him to guard the soul as He guards His righteous servants; that at 7:17, for evening and morning, asks for guarding on every side.",
+            "bn": "বাকিটা এ লেখার নিজের কথা, রাতে যে পাঠক ভয় পান তাঁর জন্য। আল্লাহর পাহারায় থাকার মানে এই নয় যে কষ্টের কিছু কখনো আসবে না। পাহারাদারের ওপর ভরসা করলে তালা দেওয়া, বাতি জ্বালানো বা ফোনে কোনো বন্ধুকে পাশে রাখাও মানা হয়ে যায় না। নবী ﷺ নিজেই জানতে চেয়েছিলেন, কে পাহারা দেবে। রাতটা যদি কোনো মানুষের কারণে অনিরাপদ হয়, তবে সেখান থেকে সরে যাওয়া আর সাহায্য চাওয়া ভরসার অভাব নয়। এ সবকিছুর ওপরে আছেন আল্লাহ, যাঁকে ঘুম ছোঁয় না। এ সময়ের জন্য দুটি দোয়া মানায়। ৩৯:৪২ আয়াতের আলোচনায় আছে শোয়ার সময়ের দোয়া। তাতে চাওয়া হয়, আল্লাহ যেভাবে নেক বান্দাদের হেফাজত করেন, সেভাবে যেন এই প্রাণটিরও করেন। ৭:১৭ আয়াতের আলোচনায় আছে সন্ধ্যা ও সকালের দোয়া। তাতে সব দিক থেকে হেফাজত চাওয়া হয়।"
+          },
+          {
+            "en": "For the reader whose nights are quiet, the same article suggests a small task. These people were asked who was keeping them, and in az-Zamakhshari's account the thought never crossed their minds. Let it cross ours today. On waking, before reaching for anything, name something that could have gone wrong in the dark and did not, and thank Him for it. Do the same at noon, for the day is in the question too.",
+            "bn": "আর যে পাঠকের রাত নিশ্চিন্তে কাটে, তাঁর জন্য এ লেখার প্রস্তাব ছোট একটি কাজ। ওই লোকদের কাছে জানতে চাওয়া হয়েছিল, কে তাদের আগলে রাখছে। যামাখশারীর ব্যাখ্যায় কথাটা তাদের মনেই আসেনি। আজ আমাদের মনে আসুক। ঘুম ভাঙার পর হাত বাড়িয়ে কিছু নেওয়ার আগে একটা জিনিসের নাম নিন, যা অন্ধকারে বিগড়ে যেতে পারত কিন্তু যায়নি। তার জন্য আল্লাহর শোকর করুন। দুপুরেও একবার তা-ই করুন, কারণ প্রশ্নটার মধ্যে দিনের কথাও আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "21:43": {
     "sections": [
       {

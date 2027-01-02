@@ -83535,6 +83535,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Go out for what is needed, and when you do not yet understand what has happened, keep asking Allah; do not fill with guesses what He has not yet made clear.",
     "lessonBn": "প্রয়োজনের কাজে বেরিয়ে পড়ুন। যা ঘটেছে তা এখনো বুঝে উঠতে না পারলে আল্লাহর কাছে চাইতে থাকুন। তিনি যা এখনো স্পষ্ট করেননি, আন্দাজ দিয়ে তা ভরাট করবেন না।"
+  },
+  "21:42": {
+    "reflectionEn": "Night falls and the house goes quiet. You check the lock, put the phone down and close your eyes, and for some hours you can watch over nothing. Morning comes and you are still here. Who kept you? The verse puts that question to people who were laughing at a warning and asking when it would arrive. It names the night, the day and the Most Merciful, and then shows them turning away from the remembrance of their Lord. Perhaps they had been safe for so long that safety no longer looked like a gift. I can do the same with a quiet night. And if tonight is a frightening one, the question has a gentler side: the One who guards never falls asleep.",
+    "reflectionBn": "রাত নামে, ঘর চুপচাপ হয়ে যায়। আপনি দরজার তালা দেখে নেন, ফোনটা রেখে চোখ বোজেন। তারপর কয়েক ঘণ্টা কোনো কিছুর ওপর নজর রাখার সাধ্য আপনার থাকে না। সকাল হয়, আপনি এখনো আছেন। কে আগলে রাখল? আয়াতটি এই প্রশ্ন করে এমন লোকদের, যারা সতর্কবাণী নিয়ে হাসছিল আর জানতে চাইছিল সেটা কবে আসবে। আয়াতে আসে রাতের কথা, দিনের কথা, রহমানের কথা। তারপর দেখা যায়, তারা নিজেদের রবের স্মরণ থেকে মুখ ফিরিয়ে আছে। হয়তো এত দিন নিরাপদে ছিল যে নিরাপত্তাকে আর দান বলে মনে হতো না। নিশ্চিন্তে কাটা একটা রাত নিয়ে আমিও তো তা-ই করতে পারি। আর আজকের রাতটা যদি ভয়ের হয়, তবে এ প্রশ্নের একটা কোমল দিকও আছে: যিনি পাহারা দেন, তিনি কখনো ঘুমান না।",
+    "pointsEn": [
+      "When I woke this morning, did it cross my mind that I had been looked after while I could not look after myself?",
+      "What harm passed me by this year that I put down to luck and never gave thanks for?",
+      "What do I check last before I sleep, and is the remembrance of Allah anywhere near that moment?",
+      "Which long stretch of ease has made me slow to remember the One who gave it?",
+      "Who near me is afraid at night, and how could I keep them company or pray for them?"
+    ],
+    "pointsBn": [
+      "আজ সকালে ঘুম ভেঙে কি একবারও মনে হয়েছে, যে সময়টায় নিজের খেয়াল রাখতে পারিনি, তখনও কেউ আমার খেয়াল রেখেছেন?",
+      "এ বছর কোন বিপদ আমার পাশ কাটিয়ে গেছে, যাকে আমি ভাগ্য বলে ধরে নিয়েছি, শোকর করিনি?",
+      "ঘুমানোর আগে সবশেষে আমি কী দেখে নিই? আল্লাহর স্মরণ কি সেই মুহূর্তের ধারেকাছে থাকে?",
+      "কোন লম্বা স্বস্তির সময় আমাকে তার দাতার কথা ভুলিয়ে দিচ্ছে?",
+      "আমার কাছের কে রাতে ভয় পায়? আমি কীভাবে তাকে সঙ্গ দিতে বা তার জন্য দোয়া করতে পারি?"
+    ],
+    "lessonEn": "You are looked after through every night and day by the Most Merciful. Notice it, thank Him, and let His remembrance be near you when you lie down and when you rise.",
+    "lessonBn": "প্রতিটি রাত ও দিনে রহমান আপনাকে আগলে রাখছেন। সেটা খেয়াল করুন, তাঁর শোকর করুন, আর শোয়ার সময় ও ওঠার সময় তাঁর স্মরণ কাছে রাখুন।"
   }
 };
 
