@@ -7083,6 +7083,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:76": {
+    "sections": [
+      {
+        "h": {
+          "en": "Hardship Had Already Come",
+          "bn": "কষ্ট তো আগেই এসেছিল"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad akhadhnahum bi-l-'adhab: and We had already seized them with the punishment. The verse before it, 23:75, looked at relief: even if the affliction were lifted, they would go on in their defiance. This verse looks the other way: suffering had already come, and had not turned them either. Ibn 'Ashur reads the two as a claim and its evidence. Since the people described did not accept these words as true, the proof comes from their own past: they had been struck before, and they kept to their idols and did not turn to Allah for refuge.",
+            "bn": "ওয়ালাকাদ আখাযনাহুম বিল আযাব: আর আমি তো আগেই তাদের শাস্তি দিয়ে পাকড়াও করেছিলাম। আগের আয়াত ২৩:৭৫ বলেছিল স্বস্তির কথা। দুর্দশা সরিয়ে নিলেও তারা অবাধ্যতায় লেগে থাকত। এ আয়াত তাকায় উল্টো দিকে। কষ্টও তো এসেছিল, তাতেও তারা ফেরেনি। ইবন আশূর আয়াত দুটিকে পড়েন দাবি আর তার প্রমাণ হিসেবে। তাঁর ব্যাখ্যায়, যাদের কথা বলা হচ্ছে তারা এ বাণীকে সত্য মানত না, তাই প্রমাণ আনা হলো তাদেরই অতীত থেকে। আগেও তারা ধরা পড়েছে, তবু শিরক আঁকড়ে থেকেছে, আল্লাহর কাছে আশ্রয় চায়নি।"
+          },
+          {
+            "en": "The verse does not say how long the hardship lasted or what it was. It gives the blow, then the answer that never came. As-Sa'di gives the purpose from the commentators: Allah tried them with it so that they would return to Him in lowliness and surrender, and it did them no good. The Qur'an states such a purpose itself in 43:48, about Pharaoh's people. The opening is the same, akhadhnahum bi-l-'adhab, We seized them with the punishment, and there it continues: so that they might return. Here the same words are followed by a refusal. The comparison is ours.",
+            "bn": "কষ্টটা কত দিন ছিল, কী ছিল, আয়াত তা বলে না। বলে আঘাতের কথা, তারপর যে সাড়া আসেনি তার কথা। উদ্দেশ্যটা সা'দী জানান তাফসীরকারদের কথা হিসেবে: আল্লাহ এ দিয়ে তাদের পরীক্ষা করেছিলেন, যাতে তারা বিনয় আর আত্মসমর্পণ নিয়ে তাঁর কাছে ফেরে, কিন্তু তাদের কোনো উপকার হয়নি। ৪৩:৪৮ আয়াতে ফেরাউনের লোকদের প্রসঙ্গে কুরআন নিজেই এমন উদ্দেশ্য জানায়। শুরুর কথাটা একই, আখাযনাহুম বিল আযাব, আমি তাদের শাস্তি দিয়ে পাকড়াও করলাম। সেখানে এর পরে আছে: যাতে তারা ফিরে আসে। এখানে একই শব্দের পরে আসে না মানার খবর। তুলনাটা আমাদের নিজেদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hunger, Sword, or Older Nations",
+          "bn": "ক্ষুধা, তলোয়ার, নাকি আগের জাতি"
+        },
+        "p": [
+          {
+            "en": "What was the punishment? The answers do not agree. Ad-Dahhak, in al-Qurtubi, says hunger. Ibn Jurayj, in at-Tabari, says hunger and drought. As-Sa'di passes on from the commentators that it was the hunger that struck them for 7 years. Al-Qurtubi adds two answers without naming anyone: illness, need and hunger; and killing together with hunger. At-Tabari's own paraphrase is close to the last of these. Allah made their living narrow and their land barren, he writes, and had their leading men killed by the sword.",
+            "bn": "শাস্তিটা কী ছিল? উত্তরগুলো এক নয়। কুরতুবীর বর্ণনায় দাহহাক বলেন, ক্ষুধা। তাবারীর বর্ণনায় ইবন জুরাইজ বলেন, ক্ষুধা ও খরা। সা'দী তাফসীরকারদের কথা হিসেবে জানান, ৭ বছর ধরে যে ক্ষুধা তাদের পেয়ে বসেছিল, সেটাই। কুরতুবী কারও নাম না নিয়ে আরও দুটি মত আনেন: রোগ, অভাব ও ক্ষুধা; আর হত্যা ও ক্ষুধা একসঙ্গে। তাবারীর নিজের ব্যাখ্যা এই শেষ মতটির কাছাকাছি। তিনি লেখেন, আল্লাহ তাদের জীবিকা সংকীর্ণ করেছিলেন, জমি শুকিয়ে দিয়েছিলেন, আর তাদের নেতাদের তলোয়ারে নিহত করেছিলেন।"
+          },
+          {
+            "en": "Ar-Razi lists further answers. From al-Asamm he reports that it was the killing and capture that befell them on the day of Badr: harsh as it was, it did not call them to faith. From al-Hasan he reports a wider view. Those who were punished are the nations that had passed away, and those who did not yield to their Lord are the idolaters of the Arabs. On that reading two peoples stand inside the verse: the first was struck long ago, and the second, coming later, did not bend.",
+            "bn": "রাযী আরও কয়েকটি উত্তর আনেন। আল-আসাম্মের মত হিসেবে তিনি জানান, এটি বদরের দিনের হত্যা আর বন্দিত্ব। এত কঠিন হয়েও তা তাদের ঈমানের দিকে ডাকতে পারেনি। আল-হাসান থেকে তিনি আনেন আরও প্রশস্ত এক মত। যাদের শাস্তি দেওয়া হয়েছিল তারা আগে গত হওয়া জাতিগুলো, আর যারা রবের সামনে নত হয়নি তারা আরবের মুশরিকরা। এভাবে পড়লে আয়াতে দুই আলাদা জাতি পাশাপাশি দাঁড়ায়। প্রথমটি আঘাত পেয়েছিল বহু আগে। দ্বিতীয়টি এসেছে পরে, তবু নত হয়নি।"
+          },
+          {
+            "en": "Others leave it open. Ibn Kathir says only calamities and hardships, and the Muyassar, all kinds of misfortunes. Ibn 'Ashur looks at the grammar. The word carries the article, al-'adhab, the punishment, so here he takes it back to the punishment named in 23:64, where the affluent are seized. Some, he adds, took it as a separate and earlier punishment, and his own comment on 23:64 leans that way. The views on that verse are at 23:64. No answer is chosen here. Whatever it was, in no reading do they bend to their Lord.",
+            "bn": "কেউ কেউ নামটা খোলাই রাখেন। ইবন কাসীর বলেন শুধু বিপদ-আপদ আর কষ্টের কথা, মুয়াসসার বলে নানা রকম মুসিবতের কথা। ইবন আশূর তাকান শব্দের গড়নে। শব্দটি আল-আযাব, অর্থাৎ নির্দিষ্ট সেই শাস্তি। তাই এখানে তিনি ইশারাটা ধরেন ২৩:৬৪ আয়াতের দিকে, যেখানে বিত্তশালীরা ধরা পড়ে। কেউ কেউ যে একে তারও আগের আলাদা শাস্তি বলেছেন, সে কথাও তিনি জানান, আর ২৩:৬৪ আয়াতে তাঁর নিজের ব্যাখ্যা সেদিকেই ঝোঁকে। ওই আয়াতের মতগুলো আছে ২৩:৬৪ আয়াতের আলোচনায়। এখানে কোনো মত বেছে নেওয়া হচ্ছে না। শাস্তি যা-ই হোক, কোনো মতেই তারা রবের সামনে নত হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Famine in the Reports",
+          "bn": "বর্ণনায় মক্কার দুর্ভিক্ষ"
+        },
+        "p": [
+          {
+            "en": "Those who say hunger have reports about Quraysh beside them. At-Tabari carries two, both through 'Ikrima from Ibn 'Abbas (RA). In one, Abu Sufyan (RA), who accepted Islam only later, comes to the Prophet ﷺ about the famine, and this verse is sent down. The other brings in Thumama ibn Uthal (RA), who after his release kept the grain of al-Yamama from Makkah. Ibn Kathir has the first from Ibn Abi Hatim and says that an-Nasa'i relates it as well. Neither gives a grading at this verse, so what was said is left out.",
+            "bn": "যাঁরা ক্ষুধার কথা বলেন, তাঁদের পাশে আছে কুরাইশ নিয়ে কয়েকটি বর্ণনা। তাবারী আনেন দুটি, দুটিই ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) থেকে। একটিতে আবু সুফিয়ান (রাঃ), যিনি ইসলাম গ্রহণ করেন পরে, দুর্ভিক্ষের কথা নিয়ে নবী ﷺ-এর কাছে আসেন, আর এ আয়াত নাযিল হয়। অন্যটিতে আসেন সুমামা ইবন উসাল (রাঃ)। মুক্তি পাওয়ার পর তিনি ইয়ামামার শস্য মক্কায় যেতে দেননি। ইবন কাসীর প্রথমটি আনেন ইবন আবী হাতিম থেকে, আর বলেন নাসাঈও তা বর্ণনা করেছেন। এ আয়াতের আলোচনায় দুজনের কেউ মান বলেননি, তাই কী কথা হয়েছিল তা এখানে আনা হলো না।"
+          },
+          {
+            "en": "The books do not agree on the moment of revelation. In at-Tabari's two reports it comes down upon the appeal. Al-Baghawi puts it after the Prophet ﷺ had prayed and the drought had been lifted, and so does Ma'arif al-Qur'an. Al-Qurtubi tells the story of Thumama (RA) under this verse, yet ends it with the words of 23:75 coming down. The dates differ too. Ibn 'Ashur, on 23:64, describes two hungers: one while the Prophet ﷺ still lived in Makkah, which Allah lifted, and one after his hijra, when Thumama held back the grain. The reflection on 23:77 leaves the question open, and so does this one.",
+            "bn": "আয়াতটি ঠিক কখন নাযিল হলো, বইগুলো এক কথা বলে না। তাবারীর দুটি বর্ণনায় তা নামে আবেদনের পরেই। বাগাভীর কাছে তা নামে নবী ﷺ দোয়া করার পর, খরা কেটে গেলে। মাআরিফুল কুরআনও তা-ই বলে। কুরতুবী এ আয়াতের নিচেই সুমামার (রাঃ) ঘটনা বলেন, কিন্তু শেষ করেন ২৩:৭৫ আয়াতের কথাগুলো নাযিল হওয়ার খবর দিয়ে। সময় নিয়েও মিল নেই। ২৩:৬৪ আয়াতের আলোচনায় ইবন আশূর দুটি ক্ষুধার কথা লেখেন। একটি নবী ﷺ মক্কায় থাকতেই, যা আল্লাহ সরিয়ে দেন। অন্যটি হিজরতের পরে, যখন সুমামা শস্য আটকে দেন। ২৩:৭৭ আয়াতের আলোচনায় প্রশ্নটা খোলা রাখা হয়েছে, এখানেও কোনো মীমাংসা করা হচ্ছে না।"
+          },
+          {
+            "en": "Ibn Kathir says the basis of the report is in the two Sahihs. In Sahih al-Bukhari (4824) 'Abdullah tells how the Prophet ﷺ prayed against Quraysh when they opposed him, how a year of drought followed, and how Abu Sufyan (RA) came to ask for his prayer. The wording is at 12:99. That report speaks of verses in surah 44 and does not mention 23:76. Its ending should never be left out. Asked to pray for the very people who had stood against him, the Prophet ﷺ prayed for them.",
+            "bn": "ইবন কাসীর বলেন, বর্ণনাটির মূল আছে দুই সহীহ গ্রন্থে। সহীহ বুখারীতে (৪৮২৪) আবদুল্লাহ জানান, কুরাইশ বিরোধিতায় নামলে নবী ﷺ তাদের বিরুদ্ধে দোয়া করেন, তারপর এক বছরের খরা আসে, আর আবু সুফিয়ান (রাঃ) এসে তাঁর কাছে দোয়া চান। হাদীসটির কথাগুলো আছে ১২:৯৯ আয়াতের আলোচনায়। বর্ণনাটি ৪৪ নম্বর সূরার আয়াতের কথা বলে, ২৩:৭৬ আয়াতের নাম নেয় না। ঘটনার শেষটুকু কখনো বাদ দেওয়া উচিত নয়। যারা নবী ﷺ-এর বিরুদ্ধে দাঁড়িয়েছিল, তাদের জন্যই যখন দোয়া চাওয়া হলো, তিনি তাদের জন্য দোয়া করলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Be Still, To Be His",
+          "bn": "থেমে যাওয়া, তাঁর হয়ে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Fa-ma stakanu li-rabbihim: yet they did not yield to their Lord. Al-Baghawi says they did not submit and did not lower themselves before their Lord; Ibn Kathir says they did not become humble. At-Tabari says what the yielding would have led to. They did not submit to their Lord, he writes, so as to comply with His command and His prohibition and turn back to obeying Him. So it would have been seen in what they did next.",
+            "bn": "ফামাসতাকানূ লিরাব্বিহিম: তবু তারা তাদের রবের সামনে নত হলো না। বাগাভী বলেন, তারা রবের সামনে মাথা নোয়ায়নি, নিজেদের ছোট করেনি। ইবন কাসীর বলেন, তারা বিনীত হয়নি। এই নত হওয়া তাদের কোথায় নিয়ে যেত, তাবারী সেটাও বলেন। তিনি লেখেন, তারা রবের সামনে এমনভাবে নত হয়নি যে তাঁর আদেশ-নিষেধ মেনে চলবে আর তাঁর আনুগত্যে ফিরে আসবে। তা তাই চোখে পড়ত তাদের পরের কাজে।"
+          },
+          {
+            "en": "Where the word comes from is disputed. Al-Baghawi says its original sense is seeking sukun, stillness. Ibn 'Ashur agrees and gives the reason: whoever submits stops moving before him to whom he submits. Ibn 'Atiyya allows this but finds it clearer to take the word from kana, to be. The meaning is then that they did not seek to be, for their Lord, people of obedience and good servants. Ar-Razi gives that derivation first, as a passing into another state of being, and permits stillness too. Ibn 'Ashur considers the derivation from kana unlikely.",
+            "bn": "শব্দটা কোথা থেকে এল, তা নিয়ে মতভেদ আছে। বাগাভী বলেন, এর মূল অর্থ সুকূন চাওয়া, মানে স্থির হওয়া। ইবন আশূরও একে স্থিরতা থেকেই ধরেন, কারণও দেন: যে নত হয়, সে যার সামনে নত হলো তার সামনে নড়াচড়া থামিয়ে দেয়। ইবন আতিয়্যা এটা সম্ভব মানেন, তবে তাঁর কাছে বেশি স্পষ্ট হলো শব্দটি এসেছে কানা থেকে, অর্থাৎ হওয়া। তখন মানে দাঁড়ায়, তারা তাদের রবের অনুগত মানুষ ও ভালো বান্দা হতে চায়নি। রাযী এই উৎসটিই আগে বলেন, আরেক অবস্থায় চলে যাওয়া অর্থে, আর স্থিরতার মতটিকেও জায়গা দেন। কানা থেকে আসার কথাটা ইবন আশূরের কাছে দূরের।"
+          },
+          {
+            "en": "Outside this verse the verb comes only in 3:146, and there too it is negated. Believers fighting beside a prophet were hurt, and ma stakanu, they did not give in. That is praise, and the verse closes with Allah's love for the patient. Here the same two words are a reproach. What changes them is what follows: li-rabbihim, to their Lord. Refusing to bow to an enemy can be courage; refusing to bow to your Maker is something else. This comparison too is ours.",
+            "bn": "এ আয়াতের বাইরে ক্রিয়াটি এসেছে কেবল ৩:১৪৬ আয়াতে, সেখানেও না-বাচক রূপে। নবীর পাশে লড়াই করা মুমিনরা আঘাত পেয়েছিলেন, তবু মাসতাকানূ, তাঁরা নতি স্বীকার করেননি। সেখানে এটা প্রশংসা, আর আয়াত শেষ হয় ধৈর্যশীলদের প্রতি আল্লাহর ভালোবাসার কথায়। এখানে ওই শব্দ দুটিই তিরস্কার। তফাত গড়ে দেয় তার পরের কথাটা: লিরাব্বিহিম, তাদের রবের সামনে। শত্রুর সামনে মাথা না নোয়ানো সাহস হতে পারে। যিনি আপনাকে বানিয়েছেন, তাঁর সামনে মাথা না নোয়ানো অন্য জিনিস। এ তুলনাটাও আমাদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Crying Out Without Turning",
+          "bn": "চিৎকার আছে, ফেরা নেই"
+        },
+        "p": [
+          {
+            "en": "Wa-ma yatadarra'un: nor do they plead humbly, or as Ibn Kathir puts it, they did not call on Him. The word itself is opened up at 6:43. The first verb was past; the second is present. Ar-Razi asks why, and answers in the voice of the verse: We tested them, and straight after the test We found no yielding in them, and it is not the habit of these people to plead until the door of severe punishment is opened over them. Ibn 'Ashur hears in the present form a failure to plead that keeps renewing itself.",
+            "bn": "ওয়ামা ইয়াতাদাররাঊন: আর তারা কাকুতি-মিনতিও করে না। ইবন কাসীরের সোজা কথায়, তারা তাঁকে ডাকেনি। শব্দটির আলোচনা আছে ৬:৪৩ আয়াতের লেখায়। আগের ক্রিয়াটি ছিল অতীতের, এটি বর্তমানের। রাযী থেমে জিজ্ঞেস করেন, কেন? উত্তর দেন আয়াতের জবানিতেই: আমি তাদের পরীক্ষা করলাম, পরীক্ষার ঠিক পরে তাদের মধ্যে নত হওয়া পেলাম না, আর কঠিন শাস্তির দরজা না খোলা পর্যন্ত কাকুতি-মিনতি করা এদের অভ্যাসই নয়। বর্তমান রূপে ইবন আশূর শোনেন বারবার ঘটার কথা, কারণ তাদের না-চাওয়াটা নতুন করে চলতেই থাকে।"
+          },
+          {
+            "en": "In 23:64 the affluent are seized, and at once they cry aloud. How can the surah now say they do not plead? Ibn 'Ashur, who here takes both verses to speak of the same punishment, gives an answer. When they were seized, he explains, their only share was wailing and crying out, without repentance and without asking forgiveness. As we read it, the surah tells apart two things that can sound alike: a voice raised because something hurts, and a voice raised to Allah.",
+            "bn": "২৩:৬৪ আয়াতে বিত্তশালীরা ধরা পড়ে, আর সঙ্গে সঙ্গে চিৎকার করে ওঠে। তাহলে সূরাটি এখন কীভাবে বলে, তারা কাকুতি-মিনতি করে না? ইবন আশূর এখানে দুই আয়াতকে একই শাস্তির কথা ধরেন, আর উত্তরও দেন। তাঁর ব্যাখ্যায়, শাস্তি যখন তাদের ধরল, তাদের ভাগে ছিল শুধু বিলাপ আর আর্তনাদ। তওবা ছিল না, মাফ চাওয়াও ছিল না। আমরা যেভাবে পড়ি, শুনতে একরকম লাগে এমন দুটি জিনিসকে সূরাটি আলাদা করছে: ব্যথায় ওঠা আওয়াজ, আর আল্লাহর দিকে তোলা আওয়াজ।"
+          },
+          {
+            "en": "None of this makes weeping a fault. Ya'qub (AS) grieved until his eyes turned white (12:84), and in 12:86 he says that he complains of his suffering and his grief only to Allah. His sorrow had an address. What the verse blames in these people is that they would not plead. As-Sa'di describes how it ended for them: it passed over them and went away as if it had never struck them, and they remained in their error. Al-Hasan's counsel, which he gave with this verse, is at 23:77.",
+            "bn": "এর মানে এই নয় যে কান্না দোষের। ইয়াকুব (আঃ) শোকে কাতর ছিলেন, তাঁর চোখ সাদা হয়ে গিয়েছিল (১২:৮৪)। আর ১২:৮৬ আয়াতে তিনি বলেন, নিজের দুঃখ আর শোকের কথা তিনি কেবল আল্লাহকেই জানান। সে শোক জানত কার কাছে যেতে হয়। আয়াত এই লোকগুলোর যে দোষ ধরে, তা হলো তারা মিনতি করতে চায়নি। তাদের বেলায় কষ্টটা কীভাবে ফুরাল, সা'দী তা বলেন। তা তাদের উপর দিয়ে গেল, তারপর এমনভাবে কেটে গেল যেন কখনো ছোঁয়ইনি, আর তারা ভুলের মধ্যেই রয়ে গেল। এ আয়াতের সঙ্গে আল-হাসান যে পরামর্শ দেন, তা আছে ২৩:৭৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Wahb Did in Prison",
+          "bn": "কারাগারে ওয়াহব যা করলেন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes his comment with a small story, which he carries from Ibn Abi Hatim without grading it. Wahb ibn Munabbih was put in prison, and a man offered to recite him a line of poetry. Wahb answered: 'We are at an edge of Allah's punishment' (our translation), and he recited this verse. Then he fasted for three days in succession. Someone asked him what this fasting was. He replied: 'Something new was brought upon us, so we brought something new' (our translation). The report explains it: prison was the new thing done to them, and they answered it with added worship.",
+            "bn": "ইবন কাসীর তাঁর আলোচনা শেষ করেন ছোট একটা ঘটনা দিয়ে, যা তিনি এনেছেন ইবন আবী হাতিম থেকে, এর মান কিছু বলেননি। ওয়াহব ইবন মুনাব্বিহকে কারাগারে আটকে রাখা হয়েছিল। একজন তাঁকে কবিতার একটা পঙ্‌ক্তি শোনাতে চাইল। ওয়াহব বললেন: 'আমরা আল্লাহর আযাবের এক কিনারে আছি' (আমাদের অনুবাদ), তারপর এ আয়াতটি পড়লেন। এরপর তিনি পরপর ৩ দিন রোজা রাখলেন। কেউ জিজ্ঞেস করল, এ কেমন রোজা? তিনি উত্তর দিলেন: 'আমাদের জন্য নতুন কিছু ঘটানো হলো, তাই আমরাও নতুন কিছু করলাম' (আমাদের অনুবাদ)। বর্ণনাতেই এর ব্যাখ্যা আছে: নতুন ঘটনা হলো কারাবাস, আর তার জবাবে তাঁরা বাড়ালেন ইবাদত।"
+          },
+          {
+            "en": "Notice where he pointed the verse: not at his jailer, not at another prisoner. He said we, and placed himself inside it. That was his word about his own case, not a measure for anyone else's. The people of the verse were seized and did not plead; seized himself, he did what they had left undone. His fast is his own practice; no rule is attached. What anyone can carry away is smaller: a new trouble was met with a new act of worship.",
+            "bn": "আয়াতটি তিনি কার দিকে ধরলেন, খেয়াল করুন। কারারক্ষীর দিকে নয়, অন্য কোনো বন্দির দিকেও নয়। তিনি বললেন আমরা, আর নিজেকেই আয়াতের ভেতরে দাঁড় করালেন। এটা তাঁর নিজের অবস্থা নিয়ে নিজের কথা, অন্য কাউকে মাপার মাপকাঠি নয়। আয়াত বলছে এমন মানুষের কথা, যারা ধরা পড়েও মিনতি করেনি। তিনি ধরা পড়ে ঠিক সেই কাজটাই করলেন, যা তারা করেনি। এই রোজা তাঁর নিজের আমল, এর সঙ্গে কোনো বিধান জুড়ে দেওয়া নেই। সবাই যা সঙ্গে নিতে পারে তা আরও ছোট: নতুন কষ্টের জবাব তিনি দিলেন নতুন ইবাদত দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Sentence on the Suffering",
+          "bn": "কষ্টে থাকা মানুষের উপর রায় নয়"
+        },
+        "p": [
+          {
+            "en": "The verse describes what the text describes: people who refused the message, were struck, and did not turn to their Lord. It licenses nothing against any living person or community. A famine, a siege, an illness or a flood today tells us nothing about the guilt of those inside it. About these people Allah Himself has spoken, and that is the only reason we can say what their hardship was for. About our neighbour's hardship, or our own, we have been told no such thing, and pain by itself is no sign of His anger.",
+            "bn": "আয়াতটি যাদের কথা বলে, তাদের কথাই বলে: যারা বাণী মানেনি, আঘাত পেয়েছে, তবু রবের দিকে ফেরেনি। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। আজকের কোনো দুর্ভিক্ষ, অবরোধ, রোগ বা বন্যা থেকে তার ভেতরের মানুষদের দোষ সম্পর্কে কিছুই জানা যায় না। এই লোকগুলোর ব্যাপারে আল্লাহ নিজে বলেছেন, কেবল সে কারণেই আমরা জানি তাদের কষ্টটা কীসের জন্য ছিল। প্রতিবেশীর কষ্ট বা আমাদের নিজেদের কষ্ট নিয়ে এমন কিছু জানানো হয়নি, আর কষ্ট নিজে থেকে তাঁর রাগের চিহ্ন নয়।"
+          },
+          {
+            "en": "The Qur'an itself stands in the way of such a judgement. In 2:155 Allah tells believers that He will test them with something of fear and hunger and with loss, and then gives good news to the patient. The hunger that some hear as punishment here is there a trial for believers, with good news after it. The reflection on 6:42 takes this further. What a hungry person needs from us is food, company and du'a.",
+            "bn": "এমন রায়ের পথে কুরআন নিজেই বাধা হয়ে দাঁড়ায়। ২:১৫৫ আয়াতে আল্লাহ মুমিনদের জানান, তিনি তাদের কিছু ভয়, ক্ষুধা আর ক্ষতি দিয়ে পরীক্ষা করবেন, তারপর ধৈর্যশীলদের সুসংবাদ দেন। এখানে কেউ কেউ যে ক্ষুধাকে শাস্তি হিসেবে বোঝেন, সেখানে তা মুমিনদের পরীক্ষা, আর তার পরে আছে সুসংবাদ। ৬:৪২ আয়াতের আলোচনায় এ নিয়ে আরও কথা আছে। ক্ষুধার্ত মানুষ আমাদের কাছে চায় খাবার, সঙ্গ আর দোয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bending While It Still Hurts",
+          "bn": "ব্যথা থাকতেই নত হওয়া"
+        },
+        "p": [
+          {
+            "en": "Even in its reproach the verse calls Him rabbihim, their Lord. They had turned away; the word still says whose they were. Anyone who is hurting can begin there. Take the trouble that is pressing now, and before describing it to another person, describe it to Him. Go down in sujud, say in your own language what hurts, and ask for relief and forgiveness. That door is open now. See the doctor and ring the friend as well; pleading with Allah replaces neither.",
+            "bn": "তিরস্কারের মধ্যেও আয়াত তাঁকে বলে রাব্বিহিম, তাদের রব। তারা মুখ ফিরিয়ে নিয়েছিল, তবু শব্দটা জানিয়ে দেয় তারা কার। যে কষ্টে আছে, সে এখান থেকেই শুরু করতে পারে। এখন যে কষ্টটা চেপে আছে সেটাই ধরুন। অন্য কাউকে বলার আগে তাঁকে বলুন। সিজদায় গিয়ে নিজের ভাষায় জানান কোথায় ব্যথা, স্বস্তি চান, মাফও চান। সে দরজা এখনই খোলা। ডাক্তারও দেখান, বন্ধুকেও ফোন করুন, কারণ আল্লাহর কাছে মিনতি এ দুটোর কোনোটারই বদলি নয়।"
+          },
+          {
+            "en": "Then, as Wahb did, add something that was not there before the trouble came, small enough to last: two rak'as before sleep, a page of the Qur'an, a little charity each morning. When the hardship lifts, the real question of the verse arrives. As-Sa'di wrote of people over whom it passed as if it had never touched them. If the small act is still there when the pain has gone, something of that closeness has stayed.",
+            "bn": "তারপর ওয়াহবের মতো এমন কিছু যোগ করুন, যা এ কষ্ট আসার আগে ছিল না। ছোট রাখুন, যাতে টেকে: ঘুমের আগে দুই রাকাত, কুরআনের এক পৃষ্ঠা, কিংবা রোজ সকালে সামান্য দান। কষ্ট যেদিন কেটে যাবে, আয়াতের আসল প্রশ্নটা আসবে সেদিনই। সা'দী লিখেছেন এমন মানুষের কথা, যাদের উপর দিয়ে কষ্ট চলে গেল যেন কখনো ছোঁয়ইনি। ব্যথা চলে যাওয়ার পরেও যদি ছোট আমলটা থেকে যায়, তাহলে সেই কাছে আসার কিছুটা থেকে গেল।"
+          }
+        ]
+      }
+    ]
+  },
   "23:77": {
     "sections": [
       {

@@ -80299,6 +80299,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Faith and defiance are never the same before Allah, so weigh your own day by obedience to Him, and leave the verdict on other people to the One who knows them.",
     "lessonBn": "আল্লাহর কাছে ঈমান আর নাফরমানি কখনো এক নয়। তাই নিজের দিনটা মাপুন তাঁর আনুগত্য দিয়ে, আর অন্যদের রায় ছেড়ে দিন তাঁর হাতে, যিনি তাদের জানেন।"
+  },
+  "23:76": {
+    "reflectionEn": "Hardship had come, and it had hurt. The verse says that much and leaves the hardship without a name. Then it says what did not come: they did not yield to their Lord, and they do not plead with Him. Pain can make a person groan, argue and count the days, and still leave him facing the same way as before. So this is no ruler for measuring anyone else. When a neighbour suffers, the verse gives me nothing to say about why. When I suffer, it gives me a question. I have told my friends, searched for answers, lain awake. Have I gone down before my Lord yet, and simply asked? The asking is still open. Even of those who refused, the verse still says: their Lord.",
+    "reflectionBn": "কষ্ট এসেছিল, ব্যথাও দিয়েছিল। আয়াত এটুকু বলে, কিন্তু কষ্টটার নাম বলে না। তারপর জানায় কী আসেনি: তারা তাদের রবের সামনে নত হয়নি, তাঁর কাছে কাকুতি-মিনতিও করে না। ব্যথায় মানুষ কাতরায়, তর্ক করে, দিন গোনে। তবু তার মুখ আগের দিকেই ফেরানো থাকতে পারে। তাই অন্য কাউকে মাপার ফিতা এটা নয়। প্রতিবেশী কষ্টে পড়লে কেন পড়ল, সে বিষয়ে এ আয়াত আমার মুখে কোনো কথা তুলে দেয় না। আমি কষ্টে পড়লে সে আমাকে প্রশ্ন করে। বন্ধুদের বলেছি, উপায় খুঁজেছি, রাত জেগেছি। রবের সামনে কি এখনো লুটিয়ে পড়েছি, সোজা করে চেয়েছি? চাওয়ার দরজা এখনো খোলা। যারা মানেনি, তাদের বেলাতেও আয়াত বলছে: তাদের রব।",
+    "pointsEn": [
+      "In the trouble I am in now, who heard about it first, and how long was it before I told Allah?",
+      "Which hard season of my life passed and left me exactly as I was before it?",
+      "What would yielding look like for me this week: something to start, something to stop, or someone to make peace with?",
+      "When I hear of people struck by hunger or disaster, is my first thought a judgement or a du'a?",
+      "What one act of worship could I add because of this difficulty, and keep when it is over?"
+    ],
+    "pointsBn": [
+      "এখন যে ঝামেলার ভেতর আছি, তার কথা সবার আগে কে শুনেছে? আল্লাহকে বলতে আমার কত দিন লেগেছে?",
+      "জীবনের কোন কঠিন সময়টা কেটে গেছে, অথচ আমি ঠিক আগের মতোই রয়ে গেছি?",
+      "এ সপ্তাহে নত হওয়া বলতে আমার বেলায় কী বোঝাবে: কিছু শুরু করা, কিছু ছেড়ে দেওয়া, নাকি কারও সঙ্গে মিটমাট করা?",
+      "ক্ষুধা বা দুর্যোগে পড়া মানুষের খবর শুনলে আমার মনে আগে কী আসে, রায় নাকি দোয়া?",
+      "এই কষ্টের কারণে কোন আমলটা নতুন করে শুরু করতে পারি, যা কষ্ট কেটে গেলেও ধরে রাখব?"
+    ],
+    "lessonEn": "Hardship does not bend a heart by itself; while it still hurts, go down before your Lord and ask, and never read another person's suffering as proof against them.",
+    "lessonBn": "কষ্ট নিজে থেকে মনকে নত করে না। ব্যথা থাকতে থাকতেই রবের সামনে লুটিয়ে পড়ে চান, আর অন্যের কষ্টকে কখনো তার দোষের প্রমাণ ভাববেন না।"
   }
 };
 
