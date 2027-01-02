@@ -287,6 +287,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Power, Knowledge",
+          "bn": "ক্ষমতার পর জ্ঞানের কথা"
+        },
+        "p": [
+          {
+            "en": "Surah al-An'am opens in three steps. 6:1 praises the One who created the heavens and the earth. 6:2 says He made you from clay and decreed a term. 6:3, in twelve Arabic words, says who He is and what He knows: wa huwa Allahu fi s-samawati wa fi l-ard, and He is Allah in the heavens and in the earth; He knows what you keep secret and what you make open, and He knows what you earn. Ibn 'Ashur gives the link in a line: He created you, and He did not neglect to watch over you, so He knows all your states.",
+            "bn": "সূরা আল-আনআমের শুরুটা তিনটি ধাপে এগোয়। ৬:১ আয়াতে প্রশংসা তাঁর, যিনি আসমানসমূহ ও যমীন সৃষ্টি করেছেন। ৬:২ আয়াত বলে, তিনি তোমাদের মাটি থেকে বানিয়েছেন আর একটি মেয়াদ ঠিক করে দিয়েছেন। এরপর ৬:৩, আরবিতে মাত্র ১২ শব্দে, জানায় তিনি কে আর কী জানেন। ওয়া হুয়াল্লাহু ফিস সামাওয়াতি ওয়া ফিল আরদ: আসমানসমূহে ও যমীনে তিনিই আল্লাহ; তিনি তোমাদের গোপন ও প্রকাশ্য জানেন, আর জানেন তোমরা যা উপার্জন করো। যোগসূত্রটা ইবন আশূর এক কথায় ধরিয়ে দেন: তিনি তোমাদের সৃষ্টি করেছেন, কিন্তু তোমাদের দেখাশোনায় অবহেলা করেননি, তাই তোমাদের সব অবস্থাই তাঁর জানা।"
+          },
+          {
+            "en": "Ar-Razi sees a plan in the order. The two verses before show complete power, and this one shows complete knowledge. He adds that if those verses are read as an argument for the Resurrection, this one finishes it. Some who denied it, he says, supposed that Allah does not know particulars, and so could not tell the obedient from the disobedient, or the parts of one man's body from another's. Al-Biqa'i agrees: for the One whose knowledge takes in everything, telling soil from soil is not hard.",
+            "bn": "এই ক্রমের ভেতরে রাযী একটা পরিকল্পনা দেখতে পান। আগের দুই আয়াতে এসেছে পূর্ণ ক্ষমতার কথা, এ আয়াতে এল পূর্ণ জ্ঞানের কথা। তিনি আরও বলেন, ওই দুই আয়াতকে যদি পুনরুত্থানের দলীল হিসেবে পড়া হয়, তবে এ আয়াত সেই দলীল পূর্ণ করে। তাঁর কথায়, পুনরুত্থান অস্বীকারকারীদের কেউ কেউ ভাবত, আল্লাহ খুঁটিনাটি জানেন না। তাহলে কে অনুগত আর কে অবাধ্য, কোন দেহের কণা কোনটা, তা আলাদা করা যাবে কীভাবে? বিকাঈও একই পথে হাঁটেন। যাঁর জ্ঞান সবকিছু ঘিরে আছে, এক মাটি থেকে আরেক মাটি আলাদা করা তাঁর জন্য কঠিন নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name They Already Knew",
+          "bn": "যে নাম তাদের চেনা ছিল"
+        },
+        "p": [
+          {
+            "en": "And He is Allah. Ibn 'Ashur stops to ask what this tells anyone. The pronoun already points back to the Name in 6:1, and the listeners knew that Name and did not confuse it with any other. So the sentence is not an introduction. He takes it as a kind of conclusion to all that came before: the One who did these things is the owner of this Name, and nobody else is. It shows the error of those who gave godhood to others and praised their gods, and it leaves nothing in creation that shares His attributes.",
+            "bn": "তিনিই আল্লাহ। ইবন আশূর এখানে থেমে ভাবেন, এ কথায় নতুন কী জানা গেল? 'তিনি' সর্বনামটি তো ৬:১ আয়াতের আল্লাহ নামের দিকেই ফিরছে। আর শ্রোতারা নামটা চিনত, অন্য কারও নামের সঙ্গে গুলিয়ে ফেলত না। কাজেই বাক্যটি পরিচয় করিয়ে দেওয়ার জন্য আসেনি। তাঁর মতে এটি আগের সব কথার ফলাফলের মতো: এসব যিনি করেছেন, এই নাম একমাত্র তাঁরই, আর কারও নয়। যারা অন্যকে ইলাহ মেনেছিল আর নিজেদের উপাস্যদের প্রশংসা করত, তাদের ভুলটা এতে ধরা পড়ে। গোটা সৃষ্টিতে তাঁর গুণে কারও কোনো ভাগ রইল না।"
+          },
+          {
+            "en": "At-Tabari ties the sentence to the praise of 6:1. The One to whom godhood belongs, and to whom you owe unmixed praise for His favours, is Allah, from whom nothing is hidden. Then he draws the contrast: not one who can do you neither harm nor good, who does nothing at all, and who cannot push away a harm intended for himself. An observation of our own: a verse opens with the words wa huwa Allahu in only one other place, 28:70. There too the verse before it, 28:69, says that He knows what hearts conceal and what people declare.",
+            "bn": "তাবারী বাক্যটিকে জোড়েন ৬:১ আয়াতের প্রশংসার সঙ্গে। ইলাহ হওয়া যাঁর একার হক, যাঁর নিয়ামতের জন্য তোমাদের খাঁটি প্রশংসা প্রাপ্য, তিনি আল্লাহ, তাঁর কাছে কিছুই গোপন নয়। এরপর তিনি উল্টো দিকটা দেখান: এমন কেউ নয়, যে তোমাদের ক্ষতিও করতে পারে না, উপকারও না, যে কোনো কাজই করে না, নিজের উপর আসা ক্ষতিটুকুও ঠেকাতে পারে না। আমাদের নিজেদের একটি পর্যবেক্ষণ: 'ওয়া হুয়াল্লাহু' দিয়ে শুরু হওয়া আয়াত আর মাত্র একটিই আছে, ২৮:৭০। সেখানেও ঠিক আগের আয়াতে, ২৮:৬৯-এ, বলা হয়েছে, বুক যা লুকায় আর মানুষ যা প্রকাশ করে, তিনি তা জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Two Places Describe",
+          "bn": "দুই জায়গার কথায় কী বোঝায়"
+        },
+        "p": [
+          {
+            "en": "What do the words in the heavens and in the earth describe? The commentators differ, and each answer stays under its holder's name. Ibn Kathir calls this one the most correct: He is the One called upon as Allah in both. Those in the heavens and those on the earth worship Him, affirm that He is one, and call on Him in hope and fear, except the jinn and humans who disbelieve. He likens it to 43:84, God in the heaven and God on the earth, which he explains as the God of those in both. Al-Baghawi cites the same verse.",
+            "bn": "'আসমানসমূহে ও যমীনে' কথাটি কীসের বর্ণনা? তাফসীরকারদের উত্তর একটি নয়। যাঁর যে মত, এখানে তাঁর নামেই থাকল। ইবন কাসীর যেটিকে সবচেয়ে সঠিক বলেন, তা হলো: দুই জায়গাতেই আল্লাহ বলে ডাকা হয় তাঁকে। আসমানে যারা আছে আর যমীনে যারা আছে, তারা তাঁর ইবাদত করে, তাঁকে এক বলে মানে, আশা আর ভয় নিয়ে তাঁকেই ডাকে। ব্যতিক্রম শুধু কুফরী করা জিন ও মানুষ। তিনি একে মেলান ৪৩:৮৪ আয়াতের সঙ্গে, যেখানে আছে, তিনি আসমানেও ইলাহ, যমীনেও ইলাহ। তাঁর ব্যাখ্যায় এর মানে, দুই জায়গায় যারা আছে, তিনি তাদের সবার ইলাহ। বাগাভীও সে আয়াতটিই আনেন।"
+          },
+          {
+            "en": "As-Sa'di fills both places with people at worship: the angels brought near, the prophets and messengers, the truthful, the martyrs and the righteous, all of them humble before His greatness. Ibn al-Qayyim, who also takes the verse this way, looks at the plural. The verse says heavens, not heaven, and he finds that fuller and finer here, since He is worshipped in each of them.",
+            "bn": "সা'দী দুই জায়গাই ভরে দেন ইবাদতকারীদের দিয়ে: নৈকট্যপ্রাপ্ত ফেরেশতা, নবী ও রাসূল, সিদ্দীক, শহীদ আর নেককার মানুষ, সবাই তাঁর মহিমার সামনে বিনীত। ইবনুল কাইয়্যিমও আয়াতটি এভাবেই বোঝেন, তবে তাঁর চোখ যায় বহুবচনের দিকে। আয়াতে 'আসমান' নয়, আছে 'আসমানসমূহ'। তাঁর কাছে এখানে সেটাই বেশি পূর্ণ, বেশি সুন্দর, কারণ এর মানে দাঁড়ায়, প্রতিটি আসমানেই ইবাদত পান তিনি।"
+          },
+          {
+            "en": "Az-Zajjaj ties the words to the meanings held in the Name itself: He alone manages the affairs of both. As an example of such wording he gives a man named caliph in the east and the west, where the words speak of his rule. Ibn 'Atiyya prefers this view, calling it the best of them and the one that keeps most of the eloquence of the wording. In his reading the single Name stands for everything it carries, the Creator, the Provider, the Giver of life, the One who encompasses, and all of that holds in the heavens and in the earth.",
+            "bn": "যাজ্জাজ কথাটিকে জোড়েন আল্লাহ নামের ভেতরে থাকা অর্থের সঙ্গে: দুই জায়গার সব ব্যবস্থাপনা একা তাঁরই হাতে। এমন বাক্যের উদাহরণ হিসেবে তিনি বলেন, কাউকে যখন পূর্ব ও পশ্চিমের খলীফা বলা হয়, কথাটা তখন তাঁর শাসন নিয়ে। ইবন আতিয়্যা এ মতটিকেই এগিয়ে রাখেন। তাঁর চোখে এটিই সবচেয়ে ভালো মত, শব্দের অলংকারও এতেই সবচেয়ে বেশি রক্ষা পায়। তাঁর পাঠে ওই একটি নামের ভেতরেই আছে তার সব অর্থ: তিনি স্রষ্টা, রিযিকদাতা, জীবনদাতা, সবকিছু ঘিরে রাখা সত্তা। আর এর সবটাই সত্য আসমানসমূহে ও যমীনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Voice May Stop",
+          "bn": "কণ্ঠ কোথায় থামবে"
+        },
+        "p": [
+          {
+            "en": "Others join the two places to the verb that follows, so the first sentence ends at the Name: and He is Allah; He knows what you keep secret and make open in the heavens and in the earth. Ibn Kathir lists this as the second view, and al-Qurtubi quotes an-Nahhas, who counted it among the best things said on the verse. A third view stops completely after in the heavens and then begins again: and in the earth He knows what you keep secret and make open. Ibn Kathir says at-Tabari chose it, and al-Qurtubi and al-Baghawi also report it from him.",
+            "bn": "অন্যরা জায়গা দুটিকে জোড়েন পরের ক্রিয়ার সঙ্গে, তাই প্রথম বাক্যটি শেষ হয় আল্লাহ নামেই: তিনিই আল্লাহ; আসমানসমূহে ও যমীনে তোমাদের গোপন ও প্রকাশ্য তিনি জানেন। ইবন কাসীরের তালিকায় এটি দ্বিতীয় মত। কুরতুবী নাহহাসের কথা আনেন, যিনি একে এ আয়াত নিয়ে বলা সবচেয়ে সুন্দর কথাগুলোর মধ্যে গুনতেন। তৃতীয় মতে 'আসমানসমূহে' বলে পুরোপুরি থামতে হয়, তারপর নতুন করে শুরু: আর যমীনে তিনি জানেন তোমাদের গোপন ও প্রকাশ্য। ইবন কাসীর জানান, তাবারী এটিই বেছে নিয়েছেন। কুরতুবী আর বাগাভীও তাঁর নামে এ মত বর্ণনা করেন।"
+          },
+          {
+            "en": "Each has its critics. Ibn 'Ashur rejects tying in the heavens to He knows, because people's secrets, speech and earnings all happen on the earth. Ibn 'Atiyya says that whoever holds it must let the word your address every creature, angels included. Abu as-Su'ud offers a different answer, with a perhaps: naming both places widens the circle, and nothing said or hidden escapes Him, wherever it is. Ibn al-Qayyim calls the full stop after the heavens a misreading of the verse. The disagreement is left as it stands.",
+            "bn": "দুটি মতেরই সমালোচক আছেন। ইবন আশূর 'আসমানসমূহে' কথাটিকে 'জানেন'-এর সঙ্গে জুড়তে রাজি নন, কারণ মানুষের গোপন কথা, প্রকাশ্য কথা আর উপার্জন সবই ঘটে যমীনে। ইবন আতিয়্যা বলেন, এ মত ধরলে মানতে হবে 'তোমাদের' বলে ডাকা হচ্ছে সব সৃষ্টিকে, ফেরেশতাদেরও। আবুস সুঊদ 'হয়তো' বলে অন্য একটি উত্তর দেন: দুই জায়গার নাম নেওয়া হয়েছে পরিধিটা বড় করতে; গোপন হোক বা প্রকাশ্য, যেখানেই হোক, কিছুই তাঁর জ্ঞান এড়ায় না। ওদিকে 'আসমানসমূহে' বলে পুরো থেমে যাওয়াকে ইবনুল কাইয়্যিম বলেন আয়াত বোঝার ভুল। মতভেদটি যেমন আছে, এখানে তেমনই রইল।"
+          },
+          {
+            "en": "Two of the commentators add a caution here. Before listing the views, Ibn Kathir says that those who explained this verse agree in rejecting the claim of a group who took it to mean that Allah is in every place. Al-Qurtubi, after his list, states as a rule that Allah is far above movement, moving from place to place and occupying places. Both statements are theirs, and this page adds no explanation of its own. However the sentence is divided, it goes on to what He knows about us.",
+            "bn": "দুজন তাফসীরকার এখানে একটি করে সতর্কতার কথা যোগ করেন। মতগুলো সাজানোর আগে ইবন কাসীর বলেন, একদল লোক এ আয়াত থেকে বুঝেছিল আল্লাহ সব জায়গায় আছেন, আর সে দাবি যে ভুল, এ ব্যাপারে আয়াতটির তাফসীরকারেরা একমত। কুরতুবী তাঁর তালিকা শেষ করে একটি মূলনীতি লেখেন: নড়াচড়া, এক জায়গা থেকে আরেক জায়গায় যাওয়া আর জায়গা দখল করা, এসব থেকে আল্লাহ পবিত্র। দুটি কথাই তাঁদের, এ লেখা নিজে থেকে কোনো ব্যাখ্যা যোগ করছে না। বাক্যটি যেভাবেই ভাগ করা হোক, এরপর তা এগোয় আমাদের সম্পর্কে তিনি কী জানেন সেদিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What You Tell Yourself",
+          "bn": "নিজেকে মনে মনে যা বলি"
+        },
+        "p": [
+          {
+            "en": "Sirrakum wa jahrakum: your secret and what you make open. Ibn Abi Hatim relays from Ibn 'Abbas (RA) that the secret is what a child of Adam keeps hidden within himself, and from Sa'id ibn Jubayr that it is what you tell yourself. Muqatil speaks of deeds, done in secret or in the open, and Abu as-Su'ud leaves room for both words and deeds. Ar-Razi goes further in: the secret is what stirs in the heart, the urges and the restraints, and the open is the work of the limbs. Where secret speech begins is told in the reflection on 13:10.",
+            "bn": "সিররাকুম ওয়া জাহরাকুম: তোমাদের গোপন আর তোমাদের প্রকাশ্য। ইবন আবী হাতিম ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, গোপন হলো আদমসন্তান যা নিজের ভেতরে লুকিয়ে রাখে। সাঈদ ইবন জুবাইর থেকে তাঁর বর্ণনা: মনে মনে নিজেকে যা বলা হয়। মুকাতিল বলেন কাজের কথা, লুকিয়ে করা আর সবার সামনে করা। আবুস সুঊদ কথা আর কাজ দুটোরই জায়গা রাখেন। রাযী যান আরও ভেতরে: গোপন হলো মনের টান আর মনের বাধা, আর প্রকাশ্য হলো হাত-পায়ের কাজ। গোপন কথার শুরু কোথায়, সে আলোচনা আছে ১৩:১০ আয়াতে।"
+          },
+          {
+            "en": "Why does the secret come first? Ar-Razi says the inner urge is what moves the limbs, so the cause is named before its effect. Why then mention the open at all? Ibn 'Ashur answers that knowing the secret proves how complete the knowledge is, and the open is added so that no kind of speech is left out. Al-Biqa'i adds that loud talk can be lost too, when voices mix and the words cannot be made out. With Allah the hidden and the plain stand at the same level.",
+            "bn": "গোপনের কথা আগে কেন? রাযী বলেন, মনের টানই হাত-পা চালায়, তাই ফলের আগে এসেছে কারণের নাম। তাহলে প্রকাশ্যের কথা আলাদা করে বলার দরকার কী? ইবন আশূরের উত্তর: গোপন জানাটা প্রমাণ করে তাঁর জ্ঞান কত ব্যাপক, আর প্রকাশ্য যোগ হয়েছে যাতে কোনো ধরনের কথাই বাদ না থাকে। বিকাঈ যোগ করেন, জোরে বলা কথাও হারিয়ে যেতে পারে, যখন অনেক গলা একসঙ্গে চড়ে আর শ্রোতা কোনো কথাই ধরতে পারে না। আল্লাহর কাছে লুকানো আর প্রকাশ্য দুটোই সমান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knows, Said a Second Time",
+          "bn": "'জানেন' এল দ্বিতীয়বার"
+        },
+        "p": [
+          {
+            "en": "Then the verb returns: wa ya'lamu ma taksibun, and He knows what you earn. Kasb, al-Qurtubi explains, is an act done to bring some benefit or keep off some harm, and for that reason an act of Allah is not called kasb. But if secret and open already cover everything a person does, what is left for earn to add? Ar-Razi raises the question himself and answers that it means what the deeds bring in, the reward or the punishment, as people say that this wealth is a man's earning.",
+            "bn": "তারপর ক্রিয়াটি ফিরে আসে: ওয়া ইয়া'লামু মা তাকসিবূন, আর তিনি জানেন তোমরা যা উপার্জন করো। কুরতুবী বোঝান, কাসব হলো এমন কাজ, যা করা হয় কোনো লাভ আনতে বা কোনো ক্ষতি ঠেকাতে। এ কারণেই আল্লাহর কাজকে কাসব বলা হয় না। কিন্তু গোপন আর প্রকাশ্য মিলিয়েই তো মানুষের সব কাজ বলা হয়ে গেল, উপার্জন কথাটা তাহলে নতুন কী আনল? প্রশ্নটা রাযী নিজেই তোলেন। তাঁর উত্তর: এখানে বোঝানো হয়েছে কাজের বিনিময়ে যা জমা হয়, সওয়াব অথবা শাস্তি, যেমন লোকে বলে, এই সম্পদ অমুকের উপার্জন।"
+          },
+          {
+            "en": "Others keep the word with the deeds. Al-Baydawi suggests, with a perhaps, that the secret and the open are the hidden and visible states of the soul, while the earnings are the works of the limbs. Al-Alusi says that reading the earnings as recompense is not evident. For Abu as-Su'ud, deeds are singled out because repayment hangs on them, and that is why He knows is said again. At-Tabari says He counts them for you, to repay you when you return to Him, and al-Qurtubi includes the good with the bad.",
+            "bn": "অন্যরা শব্দটিকে কাজের অর্থেই রাখেন। বায়যাবী 'হয়তো' জুড়ে দিয়ে বলেন, গোপন ও প্রকাশ্য মানে মনের লুকানো ও দৃশ্যমান অবস্থা, আর উপার্জন মানে হাত-পায়ের কাজ। আলূসী বলেন, উপার্জনকে প্রতিদান অর্থে নেওয়াটা স্পষ্ট নয়। আবুস সুঊদের মতে কাজের কথা আলাদা করে এসেছে, কারণ প্রতিদান নির্ভর করে কাজেরই উপর। 'জানেন' কথাটা আবার বলার রহস্যও তাঁর কাছে সেটাই। তাবারী বলেন, তিনি এসব তোমাদের জন্য গুনে রাখেন, যাতে তাঁর কাছে ফেরার দিন প্রতিদান দেন। কুরতুবী এর মধ্যে ভালো-মন্দ দুটোই ধরেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Account Still Open",
+          "bn": "খাতা এখনো খোলা"
+        },
+        "p": [
+          {
+            "en": "One more observation is ours, not the commentators'. Four verses of the Qur'an end with the word taksibun. In 7:39, 10:52 and 39:24 it stands behind kuntum, what you used to earn, and each time the people addressed are told to taste what it brought. Their earning is over. Only here does the word stand without that past. In 6:3 it is what you earn, now, said to people who can still change what goes in. Heard beside the other three, the verse is a warning that has come early enough to be useful.",
+            "bn": "আরও একটি পর্যবেক্ষণ আমাদের নিজেদের, তাফসীরকারদের নয়। কুরআনের চারটি আয়াত শেষ হয়েছে 'তাকসিবূন' শব্দে। ৭:৩৯, ১০:৫২ ও ৩৯:২৪ আয়াতে এর আগে আছে 'কুনতুম', মানে তোমরা যা উপার্জন করতে। তিন জায়গাতেই যাদের বলা হচ্ছে, তাদের প্রতি হুকুম হলো তার ফলের স্বাদ নেওয়ার। তাদের উপার্জনের পালা শেষ। শুধু এ আয়াতে শব্দটির গায়ে অতীতের সেই ছাপ নেই। ৬:৩ আয়াতে কথাটা হলো, তোমরা যা উপার্জন করছ। বলা হচ্ছে এমন মানুষকে, যারা চাইলে এখনো খাতার লেখা বদলাতে পারে। বাকি তিনটির পাশে রেখে শুনলে মনে হয়, সতর্কবাণীটি এসেছে সময় থাকতেই।"
+          },
+          {
+            "en": "Who is the you? Ibn 'Ashur says everyone who hears. The deniers are meant first, and for them it is teaching and a call to wake; for believers it is a reminder. He hears both promise and threat in what you earn. Ibn 'Atiyya hears a warning and a deterrent, and as-Sa'di turns it into counsel: beware of disobeying Him, and want the deeds that bring you near to Him. The verse speaks of what Allah knows. It gives no one a view into another person's secrets, and it licenses nothing against any living person or community.",
+            "bn": "এই 'তোমরা' কারা? ইবন আশূর বলেন, যারা শুনছে তারা সবাই। সবার আগে লক্ষ্য অস্বীকারকারীরা, তাদের জন্য এটি শিক্ষা আর জাগিয়ে তোলার ডাক। মুমিনদের জন্য এটি স্মরণ করিয়ে দেওয়া। 'যা উপার্জন করো' কথায় তিনি সুসংবাদ আর হুঁশিয়ারি দুটোরই ইশারা পান। ইবন আতিয়্যা শোনেন সাবধানবাণী আর বারণ। সা'দী একে উপদেশ বানিয়ে দেন: তাঁর নাফরমানি থেকে সাবধান থাকো, আর যে আমল তাঁর কাছে নিয়ে যায় তার আগ্রহ রাখো। আয়াতটি বলছে আল্লাহ কী জানেন। অন্যের মনের গোপন কথা জানার ক্ষমতা এটি কাউকে দেয় না, আর জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতিও এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Thought Nobody Invited",
+          "bn": "না চাইতেই আসা ভাবনা"
+        },
+        "p": [
+          {
+            "en": "If the secret is what you tell yourself, what of a thought that arrives unwanted and brings distress? None of the commentaries used here reports the Prophet ﷺ explaining this verse, so we set beside it ourselves a general narration, not about 6:3. In Sahih Muslim (132), Abu Hurayra (RA) relates that some Companions told the Prophet ﷺ of things in their minds too grave to speak of, and he told them that this was plain faith. The reflection on 7:200 gives the wording and explains it. Such a reader need not be frightened by 6:3. He knows the thought, and He knows that it was not welcome.",
+            "bn": "গোপন যদি হয় মনে মনে নিজেকে যা বলি, তাহলে সেই ভাবনার কী হবে, যা না চাইতেই আসে আর মানুষটিকে কষ্ট দেয়? এখানে ব্যবহার করা কোনো তাফসীরে এ আয়াতের ব্যাখ্যা হিসেবে নবী ﷺ-এর কোনো কথা আসেনি, তাই আমরা নিজেরাই পাশে রাখছি একটি সাধারণ বর্ণনা, যা ৬:৩ আয়াত নিয়ে নয়। সহীহ মুসলিমে (১৩২) আবু হুরায়রা (রাঃ) বর্ণনা করেন, কয়েকজন সাহাবী নবী ﷺ-কে জানালেন, তাঁদের মনে এমন কথা আসে যা মুখে আনাও তাঁদের কাছে গুরুতর। তিনি তাঁদের বললেন, এটা স্পষ্ট ঈমান। শব্দগুলো আর তার ব্যাখ্যা আছে ৭:২০০ আয়াতের আলোচনায়। এমন পাঠকের ৬:৩ আয়াতে ভয় পাওয়ার দরকার নেই। ভাবনাটা তিনি জানেন, আর সেটা যে আপনি চাননি, তা-ও জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bringing Him What I Hide",
+          "bn": "যা লুকাই, তাঁর কাছেই আনি"
+        },
+        "p": [
+          {
+            "en": "Much of a day goes into keeping the secret and the open apart. I answer politely and complain under my breath. I do a kindness and wait to see whether it was noticed. The verse makes that labour pointless, and it also offers rest. A fear I cannot explain to my family needs no explaining to Him. One small practice may help: before sending a message or beginning a task, ask what I am telling myself about it. If I would be ashamed of that sentence, I can mend the intention first, while the work is still in my hands.",
+            "bn": "দিনের অনেকটা সময় যায় গোপন আর প্রকাশ্যকে আলাদা রাখতে। মুখে ভদ্রভাবে উত্তর দিই, মনে মনে গজগজ করি। কারও উপকার করে অপেক্ষায় থাকি, কেউ দেখল কি না। আয়াতটি এ খাটুনিকে অর্থহীন করে দেয়, আবার স্বস্তিও দেয়। যে ভয়ের কথা ঘরের মানুষকে বোঝাতে পারি না, তাঁকে তা বোঝাতে হয় না। ছোট একটা অভ্যাস কাজে আসতে পারে। কোনো বার্তা পাঠানোর আগে বা কাজ শুরুর আগে নিজেকে জিজ্ঞেস করা, এ নিয়ে আমি মনে মনে কী বলছি? সে কথায় লজ্জা পাওয়ার মতো কিছু থাকলে আগে নিয়তটা ঠিক করে নেওয়া যায়, কাজ তো তখনো আমার হাতেই।"
+          },
+          {
+            "en": "What we hide can also be brought to Him in prayer. Abu Hurayra (RA) relates in Sahih Muslim (483) how the Prophet ﷺ prayed for forgiveness in prostration, naming the open and the secret; the reflection on 6:120 gives the words. Before sleeping I can ask three things. What did I keep to myself today that I should put right? What did I say aloud that I would take back? And what good did I earn that nobody saw?",
+            "bn": "যা লুকিয়ে রাখি, দোয়ায় তা তাঁর কাছেই তুলে ধরা যায়। সহীহ মুসলিমে (৪৮৩) আবু হুরায়রা (রাঃ) বর্ণনা করেন, নবী ﷺ সিজদায় মাফ চেয়ে দোয়া করতেন, আর তাতে প্রকাশ্য ও গোপন দুটোরই নাম নিতেন। দোয়ার শব্দগুলো আছে ৬:১২০ আয়াতের আলোচনায়। ঘুমানোর আগে নিজেকে তিনটি প্রশ্ন করতে পারি। আজ মনে এমন কী চেপে রেখেছি, যা শুধরে নেওয়া দরকার? মুখে এমন কী বলেছি, যা ফিরিয়ে নিতে চাই? আর এমন কী ভালো কিছু উপার্জন করলাম, যা কেউ দেখেনি?"
+          }
+        ]
+      }
+    ]
+  },
   "6:5": {
     "sections": [
       {

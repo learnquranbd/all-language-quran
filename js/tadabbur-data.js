@@ -83995,6 +83995,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No words people say can lower Allah, and all might is His. Seek your worth with Him, and say of Him only what you know.",
     "lessonBn": "মানুষের কোনো কথা আল্লাহকে খাটো করতে পারে না, আর সব পরাক্রম তাঁরই। নিজের মর্যাদা তাঁর কাছেই খুঁজুন, আর তাঁর সম্পর্কে শুধু তা-ই বলুন যা আপনি জানেন।"
+  },
+  "6:3": {
+    "reflectionEn": "One short sentence says who He is, and the next says what He knows: what I keep to myself, what I say aloud, and what I earn. I spend a good deal of effort managing the distance between the first two. A polite reply covers an unkind thought. A good deed passes unseen and I wish someone had noticed. Before Him there is no such distance to manage. That can trouble me, and it can also comfort me. The worry I could not put into words is already known. So is the small good I did when nobody was there. And the last word, earn, is in the present. The account is still open, and what I add to it today is mine to choose.",
+    "reflectionBn": "ছোট্ট একটি বাক্য জানায় তিনি কে। তারপরই আসে তিনি কী জানেন: আমি যা মনে চেপে রাখি, যা মুখে বলি, আর যা উপার্জন করি। প্রথম দুটোর মাঝের ফাঁকটুকু সামলাতে আমার কত চেষ্টা! ভদ্র একটা উত্তরের নিচে চাপা দিই রুক্ষ কোনো ভাবনা। ভালো কাজটা কারও চোখে না পড়লে মন খারাপ হয়, কেউ যদি দেখত! তাঁর কাছে এমন কোনো ফাঁক নেই যে সামলাতে হবে। কথাটা ভাবলে অস্বস্তি লাগে, আবার ভরসাও পাই। যে দুশ্চিন্তা মুখ ফুটে বলতে পারিনি, তিনি তা আগে থেকেই জানেন। কেউ যখন পাশে ছিল না, তখনকার ছোট্ট ভালো কাজটাও জানেন। আর শেষ শব্দটা, উপার্জন করো, বর্তমানের কথা। হিসাবের খাতা এখনো খোলা। আজ তাতে কী যোগ করব, সে বাছাই আমার।",
+    "pointsEn": [
+      "What do I show people that is furthest from what I keep to myself, and what would it take to bring the two closer?",
+      "Which worry have I never managed to say aloud, and does it ease me that He already knows it?",
+      "When a good deed of mine goes unnoticed, is it enough for me that He knows?",
+      "If today's words, thoughts and work are all being earned, which of them do I want to keep?",
+      "Do I ever speak as if I knew what is hidden in someone else's heart?"
+    ],
+    "pointsBn": [
+      "মানুষকে আমি যা দেখাই আর মনে যা রাখি, কোথায় দুটোর ফারাক সবচেয়ে বেশি? দুটোকে কাছাকাছি আনতে কী করা দরকার?",
+      "কোন দুশ্চিন্তার কথা আজও কাউকে বলতে পারিনি? তিনি তা জানেন, এটুকু ভেবে কি মন হালকা হয়?",
+      "আমার কোনো ভালো কাজ কারও নজরে না এলে, তিনি জানেন, এটাই কি আমার জন্য যথেষ্ট?",
+      "আজকের কথা, ভাবনা আর কাজ সবই যদি আমার উপার্জন হয়, তার কোনটা আমি নিজের কাছে রাখতে চাই?",
+      "আমি কি কখনো এমনভাবে কথা বলি, যেন অন্যের মনের গোপন খবর আমার জানা?"
+    ],
+    "lessonEn": "Let what you hide and what you show both be fit for Allah, because He knows them alike, and what you earn today is still yours to choose.",
+    "lessonBn": "যা লুকিয়ে রাখেন আর যা দেখান, দুটোই যেন আল্লাহর সামনে পেশ করার মতো হয়। দুটোই তিনি সমানভাবে জানেন, আর আজ কী উপার্জন করবেন সে বাছাই এখনো আপনার হাতে।"
   }
 };
 
