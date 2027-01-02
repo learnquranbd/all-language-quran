@@ -2287,6 +2287,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Other Party, at Last",
+          "bn": "অবশেষে অন্য দলটির কথা"
+        },
+        "p": [
+          {
+            "en": "From 11:18 to 11:22 the surah has spoken of people who invent lies about Allah, bar others from His way and end as the greatest losers. Then it turns: inna alladhina amanu wa-'amilu as-salihati wa-akhbatu ila rabbihim, those who believed, did righteous deeds, and did a third thing toward their Lord, akhbatu, a verb that needs some time. Ula'ika ashabu al-jannati hum fiha khalidun: those are the companions of Paradise; they will abide in it forever. The Arabic is fourteen words long, and eight of them describe these people before the promise begins.",
+            "bn": "১১:১৮ থেকে ১১:২২ পর্যন্ত সূরাটি এমন লোকদের কথা বলেছে যারা আল্লাহর নামে মিথ্যা বানায়, তাঁর পথে অন্যদের বাধা দেয়, আর শেষে হয় সবচেয়ে বড় ক্ষতিগ্রস্ত। এবার কথা ঘুরে যায়: ইন্নাল্লাযীনা আমানূ ওয়া আমিলুস সালিহাতি ওয়া আখবাতূ ইলা রাব্বিহিম। যারা ঈমান এনেছে, নেক আমল করেছে, আর রবের দিকে তৃতীয় আরেকটি কাজ করেছে: আখবাতূ। এই ক্রিয়াটি বুঝতে একটু সময় লাগবে। উলাইকা আসহাবুল জান্নাহ, হুম ফীহা খালিদূন: তারাই জান্নাতের অধিবাসী, সেখানে তারা চিরকাল থাকবে। আরবিতে আয়াতটি চৌদ্দ শব্দের। তার আটটিই এই মানুষদের পরিচয়, প্রতিশ্রুতি আসে এরপর।"
+          },
+          {
+            "en": "Ibn Kathir explains the order simply: having mentioned the state of the wretched, Allah follows it with the blessed. Ar-Razi likewise sets the believers' condition after the deniers' punishment and loss. Ibn 'Ashur looks at the listener. When people hear the ruling on a thing, he says, their souls crane to know the ruling on its opposite, and this sentence answers that unspoken question. None of the commentaries drawn on here gives an occasion of revelation or attaches a hadith to the verse. What they do have is one rare word, and a good deal to say about it.",
+            "bn": "এই বিন্যাসের কারণ ইবন কাসীর সহজ করে বলেন: হতভাগ্যদের অবস্থা বলার পর আল্লাহ সৌভাগ্যবানদের কথা এনেছেন। রাযীও বলেন, অস্বীকারকারীদের শাস্তি আর ক্ষতির পরে এসেছে মুমিনদের অবস্থা। ইবন আশূরের নজর শ্রোতার দিকে। কোনো কিছুর পরিণাম শুনলে মানুষের মন তার উল্টোটার পরিণাম জানতে উদগ্রীব হয়, আর এ বাক্য সেই না-বলা প্রশ্নের জবাব। এখানে যেসব তাফসীর থেকে নেওয়া হয়েছে, তার কোনোটিতে নাযিলের বিশেষ উপলক্ষ নেই, আয়াতটির সঙ্গে কোনো হাদীসও জুড়ে দেওয়া হয়নি। আছে একটি বিরল শব্দ, আর তা নিয়ে অনেক কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Belief, Deeds, and One Thing More",
+          "bn": "ঈমান, আমল, তারপর আরও কিছু"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the first two verbs plainly: they held Allah and His Messenger to be true, and in this world they acted in obedience to Allah. As-Sa'di fills them out. They believed with their hearts, affirming and acknowledging what Allah commanded them to believe, and their righteous deeds take in the works of the heart and the limbs and the words of the tongue. Ibn Kathir has the hearts believing and the limbs at work, in word and in act, carrying out what is asked and leaving what is wrong.",
+            "bn": "প্রথম দুটি ক্রিয়া তাবারী সোজাসুজি পড়েন: তারা আল্লাহ ও তাঁর রাসূলকে সত্য বলে মেনেছে, আর দুনিয়ায় আল্লাহর আনুগত্যে কাজ করেছে। সা'দী কথাটা ভরাট করেন। আল্লাহ যা বিশ্বাস করতে বলেছেন, তারা তা অন্তর দিয়ে সত্য বলে মেনেছে ও স্বীকার করেছে। আর তাদের নেক আমলের মধ্যে আছে অন্তরের কাজ, অঙ্গপ্রত্যঙ্গের কাজ, জিহ্বার কথাও। ইবন কাসীরের ভাষায়, অন্তর ঈমান এনেছে আর অঙ্গপ্রত্যঙ্গ আমল করেছে, কথায় ও কাজে: যা করার তা করেছে, যা মন্দ তা ছেড়েছে।"
+          },
+          {
+            "en": "Why, then, a third verb? Al-Qurtubi notes that it is joined to the ones before it, inside a single description, and that ula'ika, those, begins what is said about the people so described. At-Tantawi divides the work: believing and doing righteous deeds points to all the acts of the limbs, and akhbatu to the acts of the heart. Ar-Razi goes further. The third verb shows that such deeds are of use in the Hereafter only together with states of the heart, and whoever has all three qualities belongs to the Garden. As-Sa'di, too, says the promise is for those who joined these qualities.",
+            "bn": "তাহলে তৃতীয় ক্রিয়াটি কেন? কুরতুবী দেখান, এটি আগের কথার সঙ্গেই যুক্ত, সব মিলে একটিই পরিচয়; আর উলাইকা, অর্থাৎ 'তারাই', দিয়ে শুরু হয় সেই মানুষদের সম্পর্কে মূল খবরটি। তানতাবী কাজ ভাগ করে দেন: ঈমান ও নেক আমলের কথায় ইঙ্গিত আছে অঙ্গপ্রত্যঙ্গের সব কাজের দিকে, আর আখবাতূ ইঙ্গিত করে অন্তরের কাজের দিকে। রাযী আরও এগিয়ে যান। তাঁর মতে তৃতীয় ক্রিয়াটি জানায়, অন্তরের অবস্থা সঙ্গে থাকলে তবেই এসব আমল আখিরাতে কাজে আসে। যার মধ্যে তিনটি গুণই আছে, জান্নাত তার। সা'দীও বলেন, এ প্রতিশ্রুতি তাদের জন্য যারা এই গুণগুলো একত্র করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verb, Many Early Voices",
+          "bn": "এক ক্রিয়া, প্রথম যুগের নানা কণ্ঠ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens by saying that the interpreters differed over ikhbat, and he sorts their answers into four. They turned back to their Lord: so Ibn 'Abbas (RA) in one report, and Qatada in one. They feared: Ibn 'Abbas (RA) again, by another chain. They were at rest, itma'annu: Mujahid, by several chains. They were humbled, khasha'u: Qatada again, who in this report explains ikhbat as humility and lowliness. So two of the early authorities are each reported with two answers, and at-Tabari sets all of them down.",
+            "bn": "তাবারী শুরুতেই বলেন, ইখবাতের অর্থ নিয়ে ব্যাখ্যাকারদের মধ্যে মতভেদ আছে। তাদের জবাব তিনি চারটি ভাগে সাজান। এক, তারা রবের দিকে ফিরেছে: একটি বর্ণনায় ইবন আব্বাস (রাঃ), আরেক বর্ণনায় কাতাদা। দুই, তারা ভয় করেছে: এটিও ইবন আব্বাস (রাঃ) থেকে, অন্য সূত্রে। তিন, তারা প্রশান্ত হয়েছে, ইতমাআন্নূ: মুজাহিদ থেকে, কয়েকটি সূত্রে। চার, তারা বিনীত হয়েছে, খাশাঊ: এটিও কাতাদা থেকে, এ বর্ণনায় তিনি ইখবাতের অর্থ করেন বিনয় ও নম্রতা। অর্থাৎ প্রথম যুগের দুজনের প্রত্যেকের কাছ থেকে দুটি করে উত্তর এসেছে, আর তাবারী সবগুলোই লিখে রেখেছেন।"
+          },
+          {
+            "en": "Other commentaries hand the names round differently. Al-Qurtubi has they turned back from Ibn 'Abbas (RA), they obeyed from Mujahid, they were humbled and submitted from Qatada, they were sincere from Muqatil, and from al-Hasan a humility that comes of fear settled in the heart. Al-Baghawi gives fear to Ibn 'Abbas (RA), turning back to Qatada and rest to Mujahid, and adds humility without a name. Whoever meets one gloss under one name has met one report, not the whole record.",
+            "bn": "অন্য তাফসীরে নামগুলো অন্যভাবে বসেছে। কুরতুবীর কাছে 'তারা ফিরেছে' ইবন আব্বাস (রাঃ)-এর, 'তারা আনুগত্য করেছে' মুজাহিদের, 'তারা বিনীত ও অনুগত হয়েছে' কাতাদার, 'তারা একনিষ্ঠ হয়েছে' মুকাতিলের। আর হাসানের মতে এ হলো সেই বিনয়, যা আসে অন্তরে গেঁথে থাকা ভয় থেকে। বাগাভী ভয়ের অর্থটি দেন ইবন আব্বাস (রাঃ)-এর নামে, ফিরে আসা কাতাদার নামে, প্রশান্তি মুজাহিদের নামে; বিনয়ের অর্থটি আনেন কারও নাম ছাড়া। তাই একটি নামের পাশে একটি অর্থ দেখলে বুঝতে হবে, একটি বর্ণনা পাওয়া গেছে, পুরো বিবরণ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far Apart Are They?",
+          "bn": "অর্থগুলো কি খুব দূরের?"
+        },
+        "p": [
+          {
+            "en": "Are these answers rivals? At-Tabari thinks they stand close together. The sayings are near in meaning, he writes, though their words differ, because turning to Allah comes from fear of Him and from humbling oneself before Him in obedience, and rest in Him comes from humility toward Him. He adds one reservation about the language: among the Arabs, ikhbat itself is humility and lowliness. Ibn 'Atiyya also says that these sayings are close to one another. Makki, after listing several himself, calls the meanings near one another.",
+            "bn": "উত্তরগুলো কি একে অন্যের বিরোধী? তাবারীর মতে এগুলো কাছাকাছি। শব্দ আলাদা হলেও অর্থ কাছের, কারণ আল্লাহর দিকে ফেরা আসে তাঁর ভয় থেকে, আর আনুগত্যে তাঁর সামনে বিনীত হওয়া থেকে; তাঁর কাছে প্রশান্তিও আসে তাঁর প্রতি বিনয় থেকে। তবে ভাষা নিয়ে তিনি একটি কথা আলাদা করে বলেন: আরবদের কাছে ইখবাত শব্দটির নিজের অর্থ বিনয় ও নম্রতা। ইবন আতিয়্যাও বলেন, এসব মত একটি আরেকটির কাছাকাছি। মাক্কী নিজে কয়েকটি অর্থ সাজিয়ে বলেন, এগুলো পরস্পরের নিকটবর্তী।"
+          },
+          {
+            "en": "Ibn al-Qayyim, writing on the root and on the name al-mukhbitin in 22:34, not on this verse, gathers the early sayings about that name around two meanings: lowliness, and stillness toward Allah. As-Sa'di joins several: they submitted to Him, yielded to His greatness, were lowly before His authority, and turned to Him with love, fear, hope and pleading. Ibn 'Ashur gives submission and lowliness, and sums it up as obeying their Lord with the best obedience. The Muyassar speaks of submitting to Allah in everything they were commanded and forbidden. The glosses are left here side by side, each under its holder's name.",
+            "bn": "ইবনুল কাইয়্যিমের কথাটি এ আয়াত নিয়ে নয়, শব্দমূলটি আর ২২:৩৪ আয়াতের আল-মুখবিতীন নামটি নিয়ে। ওই নামের ব্যাখ্যায় আগেকার কথাগুলোকে তিনি দুটি অর্থের চারপাশে জড়ো করেন: নম্রতা, আর আল্লাহর কাছে স্থিরতা। সা'দী কয়েকটি অর্থ একসঙ্গে আনেন: তারা তাঁর অনুগত হয়েছে, তাঁর মহত্ত্বের সামনে নত হয়েছে, তাঁর কর্তৃত্বের সামনে নিজেকে ছোট করেছে, আর ভালোবাসা, ভয়, আশা ও কাকুতি নিয়ে তাঁর দিকে ফিরেছে। ইবন আশূর বলেন আনুগত্য ও নম্রতার কথা, সারকথা: তারা রবকে মেনেছে সবচেয়ে সুন্দরভাবে। মুয়াসসারের ভাষায়, প্রতিটি আদেশ ও নিষেধে আল্লাহর সামনে নত হওয়া। অর্থগুলো এখানে পাশাপাশিই রইল, যাঁর কথা তাঁর নামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Coming Down to Level Ground",
+          "bn": "সমতল জমিনে নেমে আসা"
+        },
+        "p": [
+          {
+            "en": "Behind the verb several of these commentators see a piece of land. Khabt, al-Qurtubi says, is level, wide ground, and the root idea of ikhbat is levelness; so it is humility and rest, or a turning to Allah that continues on an even course. Az-Zamakhshari and ar-Razi describe the khabt as low, settled ground, and ar-Razi explains the form of the verb: akhbata is to enter the khabt, as anjada is said of someone who has reached Najd and at-hama of someone who has reached Tihama. As we picture it, the person has come down and arrived.",
+            "bn": "এই ক্রিয়ার পেছনে কয়েকজন তাফসীরকার দেখেন এক টুকরো জমিন। কুরতুবী বলেন, খাবত মানে সমতল, প্রশস্ত ভূমি, আর ইখবাতের মূল ভাব হলো সমান হওয়া। তাই এর অর্থ বিনয় ও প্রশান্তি, অথবা আল্লাহর দিকে এমন ফেরা যা সমান তালে চলতে থাকে। যামাখশারী ও রাযীর কাছে খাবত হলো নিচু, শান্ত জমিন। ক্রিয়াটির গড়নও রাযী বুঝিয়ে দেন: আখবাতা মানে খাবতে প্রবেশ করা, যেমন কেউ নাজদে পৌঁছালে বলা হয় আনজাদা, তিহামায় পৌঁছালে আতহামা। আমাদের চোখে ছবিটা এমন একজনের, যে উঁচু থেকে নেমে এসে পৌঁছে গেছে।"
+          },
+          {
+            "en": "Ibn 'Atiyya stays longest in the landscape. For him the khabt is bare, empty, level country, and it is as though the one who stands in it has been exposed and has surrendered; the humble person is likened to that. Then he records another view, that the word was taken from the ground's evenness and its settled calm. To our eye, one picture shows somebody with nothing left to hide behind, the other somebody at peace where he stands. The reflection on 22:34 tells more about this root and the people named from it.",
+            "bn": "এই দৃশ্যে সবচেয়ে বেশি সময় কাটান ইবন আতিয়্যা। তাঁর কাছে খাবত হলো খোলা, জনশূন্য, সমতল প্রান্তর। সেখানে যে দাঁড়ায় সে যেন একেবারে উন্মুক্ত হয়ে গেছে, নিজেকে সঁপে দিয়েছে; বিনীত মানুষের তুলনা তার সঙ্গেই। এরপর তিনি আরেকটি মত আনেন: শব্দটি নেওয়া হয়েছে ওই জমিনের সমতা আর শান্ত ভাব থেকে। আমাদের চোখে একটি ছবিতে এমন মানুষ, যার লুকানোর আর কোনো আড়াল নেই। অন্য ছবিতে এমন মানুষ, যে নিজের জায়গায় দাঁড়িয়েই শান্ত। এই শব্দমূল আর এর নামে যাঁদের নাম, তাঁদের কথা আরও আছে ২২:৩৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Him, or Toward Him",
+          "bn": "তাঁর জন্য, না তাঁর দিকে"
+        },
+        "p": [
+          {
+            "en": "The small word after the verb is noticed too. The verse says ila rabbihim, toward their Lord, where li-rabbihim, to their Lord, was also possible. At-Tabari says the Arabs often put each of these in the other's place, as in 99:5, where awha laha means awha ilayha, He inspired it. Al-Baghawi and Makki read it that way, and al-Qurtubi reports from al-Farra' that the two are one. Yet at-Tabari leaves room for a second thought: it may have been said like this because these people are described as directing their ikhbat to Allah. Al-Qurtubi and Ibn 'Atiyya record that sense as well.",
+            "bn": "ক্রিয়ার পরের ছোট শব্দটিও নজর এড়ায়নি। আয়াতে আছে ইলা রাব্বিহিম, রবের দিকে; অথচ লি রাব্বিহিম, রবের জন্য, এভাবেও বলা যেত। তাবারী বলেন, আরবরা প্রায়ই এ দুটির একটির জায়গায় আরেকটি বসায়। যেমন ৯৯:৫ আয়াতে আওহা লাহা মানে আওহা ইলাইহা, তিনি তাকে ওহি করেছেন। বাগাভী ও মাক্কী এভাবেই পড়েন, আর কুরতুবী ফাররার কথা আনেন যে দুটি একই। তবু তাবারী আরেকটি সম্ভাবনা খোলা রাখেন: হয়তো এভাবে বলা হয়েছে কারণ তাদের পরিচয়ই এই যে, তাদের ইখবাতের লক্ষ্য আল্লাহ। এই অর্থটি কুরতুবী ও ইবন আতিয়্যাও উল্লেখ করেছেন।"
+          },
+          {
+            "en": "Ar-Razi hears a difference of sense. Akhbata ila means that a person came to rest in something; akhbata lahu means that he humbled himself to it. At-Tantawi quotes the same distinction from al-Jamal, and his own paraphrase keeps both: they were at rest with their Lord's decree and humbled themselves before Him. Ibn al-Qayyim, in the same passage on the root, says it takes ila because it carries within it the sense of rest, of turning back and of stillness toward Allah. One observation of our own: whichever account is followed, this is not lowness before people. It faces the Lord.",
+            "bn": "রাযী অর্থেই একটা তফাত শোনেন। আখবাতা ইলা মানে কোনো কিছুতে প্রশান্তি পাওয়া, আর আখবাতা লাহু মানে তার সামনে বিনীত হওয়া। তানতাবী একই পার্থক্য আল-জামাল থেকে উদ্ধৃত করেন। তাঁর নিজের ব্যাখ্যায় দুটিই থাকে: তারা রবের ফয়সালায় প্রশান্ত হয়েছে আর তাঁর সামনে বিনীত হয়েছে। শব্দমূল নিয়ে সেই একই আলোচনায় ইবনুল কাইয়্যিম বলেন, এর সঙ্গে ইলা বসে, কারণ এর ভেতরেই আছে প্রশান্তি, ফিরে আসা আর আল্লাহর কাছে স্থির হওয়ার অর্থ। একটি কথা আমাদের নিজেদের পর্যবেক্ষণ: যে ব্যাখ্যাই ধরা হোক, মানুষের সামনে ছোট হওয়ার কথা এখানে নেই, এর মুখ রবের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Twice More in the Qur'an",
+          "bn": "কুরআনে আরও দুইবার"
+        },
+        "p": [
+          {
+            "en": "The root is rare: the Qur'an has it only here, in 22:34 and in 22:54. In 22:34 it is a name, al-mukhbitin, for people who are to be given good tidings, and 22:35 goes on to describe them. In 22:54 it belongs to hearts. Those given knowledge come to know that the revelation is the truth from their Lord, \"and their hearts humbly submit to it\". There al-Qurtubi says their hearts are humbled and grow still, al-Baghawi that they grow still, and Ibn Kathir that they submit and are lowly. The range of meaning travels with the word.",
+            "bn": "শব্দমূলটি বিরল: কুরআনে আছে কেবল এখানে, ২২:৩৪ আয়াতে আর ২২:৫৪ আয়াতে। ২২:৩৪ আয়াতে তা একটি নাম, আল-মুখবিতীন; তাদের সুসংবাদ দিতে বলা হয়েছে, আর ২২:৩৫ আয়াত তাদের পরিচয় দেয়। ২২:৫৪ আয়াতে শব্দটি অন্তরের। যাদের জ্ঞান দেওয়া হয়েছে তারা জানতে পারে, ওহি তাদের রবের পক্ষ থেকে আসা সত্য, আর তাদের অন্তর তার সামনে বিনীত হয়। সেখানে কুরতুবী বলেন, তাদের অন্তর বিনীত হয় ও স্থির হয়; বাগাভী বলেন, স্থির হয়; ইবন কাসীর বলেন, অনুগত ও নত হয়। অর্থের এই বিস্তার শব্দটির সঙ্গে সঙ্গেই চলে।"
+          },
+          {
+            "en": "The word also stands in a supplication of the Prophet ﷺ. Ibn 'Abbas (RA) relates it, and at-Tirmidhi records it (3551) and grades it hasan sahih; the reflection on 3:54 gives its wording. In a run of requests he asks his Lord to make him grateful, mindful, fearful and obedient, and then mukhbit. At-Tirmidhi's Arabic has laka mukhbitan, while Abu Dawud (1510) and Ibn Majah (3830) have ilayka mukhbitan, with the preposition of this verse; neither of them adds a grading. None of the commentaries drawn on here ties the supplication to 11:23; the link, which is ours, is the word. It shows that this quality can be asked for.",
+            "bn": "শব্দটি আছে নবী ﷺ-এর এক দোয়াতেও। বর্ণনা করেছেন ইবন আব্বাস (রাঃ), তিরমিযী তা এনেছেন (৩৫৫১) আর হাসান সহীহ বলেছেন; দোয়াটির পূর্ণ কথা আছে ৩:৫৪ আয়াতের আলোচনায়। একের পর এক চাওয়ার মধ্যে তিনি রবের কাছে চান, তাঁকে যেন কৃতজ্ঞ, জিকিরকারী, ভীত ও অনুগত করা হয়, তারপর মুখবিত। তিরমিযীর আরবিতে আছে লাকা মুখবিতান; আবু দাউদ (১৫১০) ও ইবন মাজাহ (৩৮৩০) এনেছেন ইলাইকা মুখবিতান, অর্থাৎ এ আয়াতের ইলা শব্দটি নিয়েই; তাঁরা দুজন কোনো মান উল্লেখ করেননি। এখানে ব্যবহৃত কোনো তাফসীর দোয়াটিকে ১১:২৩ আয়াতের সঙ্গে জোড়েনি, শব্দের এই মিলটুকু আমাদের দেখা। তবে বোঝা যায়, এ গুণ চেয়ে নেওয়ার জিনিস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Heart Feels Flat",
+          "bn": "অন্তর যখন অসাড় লাগে"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi says what the third verb looks like in practice, taking two senses in turn. If it means rest, these people worship while their hearts are at rest in the remembrance of Allah, empty of turning to anything else; or their hearts are at rest about the truth of all He promised of reward and punishment. If it means humility, they bring their good deeds while fearful that something in them was lacking or fell short. So, as we read him, the calm worshipper is in his account, and so is whoever rises from prayer worried about how it went.",
+            "bn": "তৃতীয় ক্রিয়াটি কাজে কেমন দেখায়, রাযী তা বলেন দুই অর্থ ধরে দুইভাবে। অর্থ যদি প্রশান্তি হয়, তবে তারা ইবাদত করে এমন অবস্থায় যে আল্লাহর জিকিরে তাদের অন্তর শান্ত, অন্য কিছুর দিকে মন নেই; অথবা আল্লাহ সওয়াব ও শাস্তির যত ওয়াদা করেছেন, তার সত্যতা নিয়ে তাদের অন্তর নিশ্চিন্ত। আর অর্থ যদি বিনয় হয়, তবে তারা নেক আমল করে এই ভয় নিয়ে যে তাতে হয়তো ত্রুটি বা কমতি রয়ে গেল। তাই আমরা যেমন বুঝি, তাঁর ব্যাখ্যায় শান্ত ইবাদতকারীর জায়গা আছে, আবার নামায শেষে যে ভাবে নামাযটা কেমন হলো, তারও জায়গা আছে।"
+          },
+          {
+            "en": "That matters for whoever is tired, ill, grieving or unable to feel much at all. None of the commentaries drawn on here sets a level of emotion to be reached, and a numb week is not proof that someone has been left out. We set another verse beside this one; the link is our own, not a commentator's. The promise of 7:42 closes in the same words, and inside it stands a clause: \"We charge no soul except [within] its capacity.\" Whoever can manage only a short du'a and a wish to be nearer can bring that, turned toward Him, and ask Him for the rest.",
+            "bn": "যে ক্লান্ত, অসুস্থ, শোকার্ত, কিংবা যার মনে তেমন কোনো অনুভূতিই জাগছে না, তার জন্য কথাটা জরুরি। এখানে ব্যবহৃত কোনো তাফসীর অনুভূতির কোনো মাত্রা বেঁধে দেয়নি যেখানে পৌঁছাতেই হবে। একটা সপ্তাহ মন অসাড় থাকল মানেই কেউ বাদ পড়ে গেছে, তা নয়। এর পাশে আমরা আরেকটি আয়াত রাখছি; যোগসূত্রটি আমাদের নিজেদের, কোনো তাফসীরকারের নয়। ৭:৪২ আয়াতের প্রতিশ্রুতি শেষ হয় এ আয়াতের কথাগুলো দিয়েই, আর তার মাঝখানে আছে একটি বাক্য: আমি কারও উপর তার সাধ্যের বাইরে দায়িত্ব দিই না। যে শুধু ছোট একটা দোয়া আর কাছে আসার ইচ্ছাটুকু জোগাড় করতে পারে, সে তা-ই নিয়ে তাঁর দিকে ফিরুক, আর বাকিটা তাঁর কাছেই চেয়ে নিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Called Companions of the Garden",
+          "bn": "জান্নাতের সঙ্গী বলে ডাকা"
+        },
+        "p": [
+          {
+            "en": "The promise is six words, and the same six close three other verses, 2:82, 7:42 and 10:26: ula'ika ashabu al-jannati hum fiha khalidun. Ibn 'Ashur says the last three explain the first three. A person is most truly called the companion of a place when he stays in it for good, since places are sought only to be lived in. At-Tabari: they dwell in the Garden, do not leave it and do not die in it, staying without end. Ibn Kathir adds that they do not age or fall ill, and that they look upon the Creator of the earth and the heavens.",
+            "bn": "প্রতিশ্রুতিটিতে আছে ছয়টি শব্দ, আর ঠিক এই শব্দগুলোতেই শেষ হয়েছে আরও তিনটি আয়াত, ২:৮২, ৭:৪২ ও ১০:২৬: উলাইকা আসহাবুল জান্নাহ, হুম ফীহা খালিদূন। ইবন আশূর বলেন, শেষের তিন শব্দ প্রথম তিনটিকে খুলে বলে। কাউকে কোনো জায়গার সঙ্গী বলা সবচেয়ে বেশি সাজে তখন, যখন সে সেখানে স্থায়ী হয়; কারণ মানুষ জায়গা খোঁজে থাকার জন্যই। তাবারী বলেন, তারা জান্নাতের বাসিন্দা, সেখান থেকে বের হবে না, সেখানে মরবেও না, থাকবে অন্তহীন কাল। ইবন কাসীর যোগ করেন, তারা বুড়ো হবে না, অসুস্থ হবে না, আর তারা আসমান ও জমিনের স্রষ্টাকে দেখবে।"
+          },
+          {
+            "en": "As-Sa'di gives a reason for the gift: they left no good thing worth seeking without reaching it, and no good without hurrying ahead to it. The verse describes a kind of person and names nobody, and the same is true of the losers described before it. It licenses nothing against any living person or community, and it gives no one leave to declare himself among the people of the Garden. The likeness of the two parties is read at 11:24. What it leaves is a question for oneself. I say that I believe, and I do some good. Which way is my heart facing while I do it?",
+            "bn": "এই দানের একটা কারণ সা'দী বলেন: চাওয়ার মতো এমন কোনো কল্যাণ নেই যা তারা হাসিল করেনি, এমন কোনো ভালো কাজ নেই যার দিকে তারা আগে ছুটে যায়নি। আয়াতটি এক ধরনের মানুষের পরিচয় দেয়, কারও নাম নেয় না; আগের আয়াতগুলোর ক্ষতিগ্রস্তদের বেলায়ও তা-ই। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না, আর নিজেকে জান্নাতবাসী বলে ঘোষণা করার অনুমতিও কাউকে দেয় না। দুই দলের উপমার কথা আছে ১১:২৪ আয়াতের আলোচনায়। এ আয়াত রেখে যায় নিজের জন্য একটি প্রশ্ন। আমি বলি আমি ঈমান এনেছি, কিছু ভালো কাজও করি। তা করার সময় আমার মনের মুখ কোন দিকে থাকে?"
+          }
+        ]
+      }
+    ]
+  },
   "11:24": {
     "sections": [
       {

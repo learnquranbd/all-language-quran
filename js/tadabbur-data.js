@@ -81977,6 +81977,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you need someone, let patience do what a raised voice cannot; and if you have already been rude, turn back to Allah, who is Forgiving and Merciful.",
     "lessonBn": "কাউকে দরকার হলে চড়া গলার বদলে সবরকে কাজ করতে দিন। আর রূঢ় আচরণ হয়েই গেলে আল্লাহর দিকে ফিরে আসুন, তিনি ক্ষমাশীল, দয়ালু।"
+  },
+  "11:23": {
+    "reflectionEn": "The passage has just finished with people who lost themselves. Now it describes the others in three steps: they believed, they did good, and then something happened between them and their Lord. The Arabic word for that third step comes from a word for low, open ground, and it has been explained in more than one way: they were humbled, they turned back to Him, they feared Him, they were at rest with Him. Each of these faces the same direction. I can believe and be busy with good works while my heart looks elsewhere, at who noticed, at what comes next. So I ask which way it is facing. And if it feels tired or silent today, I can still turn it, and ask Him for the rest.",
+    "reflectionBn": "যারা নিজেদেরই হারিয়ে ফেলেছে, তাদের কথা এইমাত্র শেষ হলো। এবার অন্যদের পালা। তাদের পরিচয় আসে তিন ধাপে: তারা ঈমান এনেছে, ভালো কাজ করেছে, তারপর তাদের আর তাদের রবের মাঝে আরও কিছু ঘটেছে। এই তৃতীয় ধাপের আরবি শব্দটি এসেছে নিচু, খোলা জমিনের নাম থেকে। এর ব্যাখ্যাও একাধিক: তারা বিনীত হয়েছে, তাঁর দিকে ফিরেছে, তাঁকে ভয় করেছে, তাঁর কাছে স্বস্তি পেয়েছে। সবগুলোর মুখ একই দিকে। ঈমান আছে, ভালো কাজের ব্যস্ততাও আছে, অথচ মন তাকিয়ে আছে অন্য কোথাও, কে দেখল বা এরপর কী, এমন তো হতেই পারে। তাই নিজেকে জিজ্ঞেস করি, আমার মনের মুখ কোন দিকে? আজ যদি মন ক্লান্ত বা নিশ্চুপ লাগে, তবু তাকে ফেরানো যায়, আর বাকিটুকু তাঁর কাছেই চাওয়া যায়।",
+    "pointsEn": [
+      "While I was doing my last good deed, where was my heart looking?",
+      "Humbled, turning back, fearful, at rest: which of these do I know best before Allah, and which is a stranger to me?",
+      "What do I keep standing behind so that I do not have to come before my Lord as I am?",
+      "When my heart feels numb, do I give up the deed, or bring it anyway and ask Him for what is missing?",
+      "If I hope to live in the Garden for good, what in today's routine already belongs there?"
+    ],
+    "pointsBn": [
+      "শেষ যে ভালো কাজটি করলাম, তখন আমার মন কোন দিকে তাকিয়ে ছিল?",
+      "বিনয়, ফিরে আসা, ভয়, স্বস্তি: আল্লাহর সামনে এর কোনটি আমার সবচেয়ে চেনা, আর কোনটি একেবারে অচেনা?",
+      "কিসের আড়ালে দাঁড়িয়ে থাকি, যাতে নিজের আসল অবস্থা নিয়ে রবের সামনে আসতে না হয়?",
+      "মন যখন অসাড় লাগে, আমি কি আমলটাই ছেড়ে দিই, নাকি তা নিয়েই হাজির হই আর যা নেই তা তাঁর কাছে চাই?",
+      "জান্নাতে চিরদিন থাকার আশা যদি করি, আমার আজকের দিনের কোন কাজটি সেখানকার মানুষের সঙ্গে মানায়?"
+    ],
+    "lessonEn": "Belief and good deeds come with a heart that faces its Lord. Turn yours to Him as it is today, strong or tired, and ask Him for what it lacks.",
+    "lessonBn": "ঈমান আর নেক আমলের সঙ্গে চাই এমন মন, যার মুখ রবের দিকে। সবল হোক বা ক্লান্ত, আজ মন যেমন আছে তেমনই তাঁর দিকে ফেরান, আর যা নেই তা তাঁর কাছেই চান।"
   }
 };
 
