@@ -81197,6 +81197,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Believe, do good and worship Allah without pride: He pays every wage in full and adds more from His bounty, and apart from Him no one can protect or help.",
     "lessonBn": "ঈমান আনুন, নেক আমল করুন, অহংকার ছেড়ে আল্লাহর ইবাদত করুন; তিনি প্রতিটি মজুরি পুরোপুরি দেন, নিজ অনুগ্রহ থেকে আরও বাড়িয়ে দেন, আর তিনি ছাড়া কেউ রক্ষা বা সাহায্য করতে পারে না।"
+  },
+  "7:35": {
+    "reflectionEn": "Before the surah turns to those who refuse, it calls: O children of Adam. I carry that name too. If messengers come to you from among you, telling you My verses, then whoever is mindful and sets things right, no fear will be upon them, nor will they grieve. Those messengers have come, the last of them Muhammad ﷺ. They were people among people, whose lives could be seen and whose words could be weighed. And the promise is not kept for those who never went wrong. To set right is to mend something. So however much lies behind me, I can answer now. I can leave one thing today because He forbade it, and repair one thing that I spoiled. Which of the two have I been putting off?",
+    "reflectionBn": "যারা মুখ ফেরায় তাদের কথায় যাওয়ার আগে সূরাটি ডাক দেয়: হে আদম সন্তান। এই নাম তো আমারও। তোমাদের কাছে যদি তোমাদেরই মধ্য থেকে রাসূলেরা আসেন, তোমাদের আমার আয়াত শোনান, তবে যে তাকওয়া অবলম্বন করবে আর শুধরে নেবে, তাদের কোনো ভয় নেই, তারা দুঃখও পাবে না। সেই রাসূলেরা এসে গেছেন, তাঁদের শেষজন মুহাম্মাদ ﷺ। তাঁরা ছিলেন মানুষের মাঝের মানুষ, যাঁদের জীবন চোখে দেখা যেত, কথা যাচাই করা যেত। আর প্রতিশ্রুতিটি শুধু তাদের জন্য নয়, যারা কোনোদিন ভুল করেনি। শুধরে নেওয়া মানে কিছু একটা মেরামত করা। তাই পেছনে যত কিছুই থাকুক, আমি এখনই সাড়া দিতে পারি। তিনি নিষেধ করেছেন বলে আজ একটা জিনিস ছাড়তে পারি, আর নিজের নষ্ট করা একটা জিনিস ঠিক করতে পারি। দুটির কোনটি আমি এতদিন ফেলে রেখেছি?",
+    "pointsEn": [
+      "If I heard \"O children of Adam\" as a call to me by name, what would I stop doing in order to listen?",
+      "What is one thing I could leave this week for no other reason than that Allah forbade it?",
+      "Which deed, trust or relationship have I been spoiling, and what would the first step of repair look like?",
+      "Do I keep my distance from Allah's promise because of my past, as if it were only for people who never slipped?",
+      "What did I give up for His sake that I still look back at, and can I trust Him with that loss?"
+    ],
+    "pointsBn": [
+      "'হে আদম সন্তান' ডাকটা যদি নিজের নাম ধরে ডাকা বলে শুনতাম, তাহলে মন দিয়ে শোনার জন্য কোন কাজটা থামাতাম?",
+      "শুধু আল্লাহ নিষেধ করেছেন বলেই, আর কোনো কারণে নয়, এ সপ্তাহে কোন একটা জিনিস ছাড়তে পারি?",
+      "কোন আমল, কোন আমানত বা কোন সম্পর্ক আমি নষ্ট করে চলেছি? মেরামতের প্রথম কাজটা কী হতে পারে?",
+      "নিজের অতীতের কথা ভেবে আমি কি আল্লাহর প্রতিশ্রুতি থেকে দূরে থাকি, যেন তা কেবল তাদের জন্য যাদের কখনো পা পিছলায়নি?",
+      "তাঁর জন্য কী ছেড়েছিলাম, যার দিকে এখনো ফিরে তাকাই? সেই হারানোটুকু কি তাঁর উপর ছেড়ে দিতে পারি?"
+    ],
+    "lessonEn": "Answer the messengers with two things, leaving what Allah forbade and mending what you spoiled, and trust Him with both what lies ahead and what you left behind.",
+    "lessonBn": "রাসূলদের ডাকে সাড়া দিন দুই কাজে: আল্লাহ যা নিষেধ করেছেন তা ছাড়ুন, যা নষ্ট করেছেন তা মেরামত করুন। সামনের দিন আর পেছনে ফেলে আসা সবকিছু তাঁর উপর ছেড়ে দিন।"
   }
 };
 

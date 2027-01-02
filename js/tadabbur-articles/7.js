@@ -4191,6 +4191,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:35": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Last of Four Calls",
+          "bn": "চার ডাকের শেষ ডাক"
+        },
+        "p": [
+          {
+            "en": "Ya bani Adama imma ya'tiyannakum rusulun minkum yaqussuna 'alaykum ayati: O children of Adam, if messengers come to you from among you, telling you My verses, then whoever is mindful and sets things right, no fear will be upon them, nor will they grieve. It is the fourth time this surah calls the children of Adam in these words, after 7:26, 7:27 and 7:31, and the last. The only other such call is in 36:60. The first three spoke of clothing, of the enemy who stripped the first parents of it, and of adornment at every place of prayer. The fourth speaks of messengers.",
+            "bn": "ইয়া বানী আদামা ইম্মা ইয়া'তিয়ান্নাকুম রুসুলুম মিনকুম ইয়াকুসসূনা আলাইকুম আয়াতী: হে আদম সন্তান, তোমাদের কাছে যদি তোমাদেরই মধ্য থেকে রাসূলেরা আসেন, তোমাদের আমার আয়াত শোনান, তবে যে তাকওয়া অবলম্বন করবে আর শুধরে নেবে, তাদের কোনো ভয় নেই, তারা দুঃখও পাবে না। এই সূরায় আদম সন্তানকে এভাবে ডাকা হলো চতুর্থবার, আর এটাই শেষ। আগের তিনবার ৭:২৬, ৭:২৭ ও ৭:৩১ আয়াতে। এর বাইরে এমন ডাক আছে কেবল ৩৬:৬০ আয়াতে। প্রথম তিন ডাকে ছিল পোশাকের কথা, আদি পিতা-মাতার পোশাক যে শত্রু খুলিয়েছিল তার কথা, আর প্রতিটি নামাযের জায়গায় সাজসজ্জার কথা। চতুর্থ ডাকে এল রাসূলদের কথা।"
+          },
+          {
+            "en": "Al-Wasit, a modern commentary, counts the same way: the fourth and final call to the children of Adam, urging them to follow the messengers and walk the straight road. Ar-Razi looks at the verse just before. Once 7:34 has shown that each has a fixed term, neither early nor late, this passage tells what follows death: for the obedient no fear and no grief, for the defiant the severest punishment. The warning half, 7:36, has its own reflection, which already carries much of what at-Tabari, al-Baghawi and as-Sa'di say on this verse. This one stays with the promise.",
+            "bn": "আধুনিক তাফসীর আল-ওয়াসীতও একইভাবে গোনে: আদম সন্তানের প্রতি চতুর্থ ও শেষ ডাক, যাতে রাসূলদের অনুসরণ করতে আর সোজা পথে চলতে উৎসাহ দেওয়া হয়েছে। রাযী তাকান ঠিক আগের আয়াতের দিকে। ৭:৩৪ জানিয়ে দিয়েছে, প্রত্যেকের মেয়াদ বাঁধা, তা আগেও আসে না, পরেও না। এবার বলা হচ্ছে মৃত্যুর পরে কী: অনুগতদের ভয় নেই, দুঃখ নেই, আর অবাধ্যদের জন্য কঠিনতম আযাব। সতর্কবাণীর অংশ ৭:৩৬, তার আলাদা আলোচনা আছে। এই আয়াত নিয়ে তাবারী, বাগাভী ও সা'দীর অনেক কথাও সেখানেই বলা হয়েছে। এই লেখা থাকছে প্রতিশ্রুতির সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Small If, Twice Strengthened",
+          "bn": "ছোট্ট 'যদি', দুবার জোর"
+        },
+        "p": [
+          {
+            "en": "Imma is two words joined. Ar-Razi takes it apart: in, the if of a condition, and ma, added to strengthen the sense of that condition, which is why the verb must carry the heavy nun, ya'tiyannakum. Al-Qurtubi says much the same: this is a condition, and the nun entered for emphasis because ma had entered. He also records a view that ma is only a connecting extra, so that the phrase means in ya'tikum, if they come to you. At-Tabari restates it with that plain if. Al-Muyassar writes idha, when: when My messengers come to you.",
+            "bn": "ইম্মা আসলে দুটি শব্দের জোড়া। রাযী তা খুলে দেখান: ইন, অর্থাৎ শর্তের 'যদি', আর মা, যা সেই শর্তের অর্থকে জোরালো করতে যোগ হয়েছে। এ কারণেই ক্রিয়ার শেষে ভারী নূন আসতে হয়েছে, ইয়া'তিয়ান্নাকুম। কুরতুবীর কথাও প্রায় একই: এটি শর্ত, আর মা এসেছে বলেই জোর দিতে নূন এসেছে। তিনি আরেকটি মতও উল্লেখ করেন, তাতে মা কেবল জুড়ে দেওয়া বাড়তি শব্দ, অর্থ দাঁড়ায় ইন ইয়া'তিকুম, যদি তাঁরা তোমাদের কাছে আসেন। তাবারী সেই সাদামাটা 'যদি' দিয়েই কথাটা বলেন। মুয়াসসার লেখে ইযা, অর্থাৎ 'যখন': যখন আমার রাসূলেরা তোমাদের কাছে আসেন।"
+          },
+          {
+            "en": "None of the commentaries read here treats the if as doubt that messengers would come. Al-Qurtubi says Allah informed people that He sends messengers to them; Ibn Kathir, that He warned them He would. Nor does the if leave another to wait for. Al-Wasit hears this passage telling all the children of Adam that Allah's messengers have delivered the message, and ar-Razi, commenting here, calls Muhammad ﷺ the seal of the prophets; no prophet comes after him, as the reflection on 33:40 explains. Where the condition finds its answer was debated, as the reflection on 7:36 shows; ar-Razi finds it in whoever is mindful, a view al-Qurtubi credits to az-Zajjaj.",
+            "bn": "রাসূল আদৌ আসবেন কি না, এই 'যদি'-তে তেমন কোনো সংশয় আছে, এখানে পড়া কোনো তাফসীরই তা বলে না। কুরতুবী বলেন, আল্লাহ মানুষকে জানিয়েছেন যে তিনি তাদের কাছে রাসূল পাঠান। ইবন কাসীর বলেন, তিনি তাদের সতর্ক করেছেন যে তিনি পাঠাবেন। এই 'যদি' নতুন কারও অপেক্ষাতেও রাখে না। আল-ওয়াসীতের মতে এখানে সব আদম সন্তানকে জানানো হচ্ছে, আল্লাহর রাসূলেরা বার্তা পৌঁছে দিয়েছেন। রাযীও এই আয়াতের আলোচনায় মুহাম্মাদ ﷺ-কে বলেন শেষ নবী। তাঁর পরে কোনো নবী নেই, ৩৩:৪০ আয়াতের আলোচনায় তা বুঝিয়ে বলা আছে। শর্তটির জবাব কোথায়, তা নিয়ে মতভেদ আছে, ৭:৩৬ আয়াতের আলোচনায় তা দেখানো আছে। রাযী জবাবটি পান 'যে তাকওয়া অবলম্বন করবে আর শুধরে নেবে' কথাটিতে। কুরতুবী এই মতের সঙ্গে যাজ্জাজের নাম দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Messenger, or All of Them",
+          "bn": "একজন রাসূল, নাকি সবাই"
+        },
+        "p": [
+          {
+            "en": "Who is meant? The reflection on 7:36 has the two views al-Baghawi leaves side by side: all the messengers, or Muhammad ﷺ alone. Al-Wasit quotes al-Jamal on what each would mean. If one is meant, the plural honours him, the last of the prophets, sent to all creation, and the call is to the people of Makkah and those joined to them. If all are meant, it is general to every child of Adam. Ar-Razi takes the wording as concerning the Prophet ﷺ, but explains the plural by Allah's way with the nations, which the speech follows.",
+            "bn": "কাদের কথা বলা হচ্ছে? বাগাভী দুটি মত পাশাপাশি রাখেন, ৭:৩৬ আয়াতের আলোচনায় তা আছে: সব রাসূল, অথবা কেবল মুহাম্মাদ ﷺ। কোন মতে কী দাঁড়ায়, আল-ওয়াসীত তা আল-জামালের কথায় জানায়। একজন উদ্দেশ্য হলে বহুবচন এসেছে তাঁর সম্মানে, কারণ তিনি শেষ নবী, সমস্ত সৃষ্টির কাছে প্রেরিত। তখন ডাকটি মক্কাবাসী ও তাদের সঙ্গে যারা যুক্ত তাদের প্রতি। সবাই উদ্দেশ্য হলে ডাকটি প্রত্যেক আদম সন্তানের জন্য। রাযী কথাটিকে নবী ﷺ সম্পর্কেই ধরেন, তবে বহুবচনের কারণ বলেন অন্যভাবে: জাতিগুলোর সঙ্গে আল্লাহর যে রীতি, কথাটি সেই ধারাতেই বলা হয়েছে।"
+          },
+          {
+            "en": "What moment does it belong to? As-Sa'di's placing, after the departure from the Garden, is in the reflection on 7:36. Ma'arif al-Qur'an, in its comment on 7:40, goes further back. It reads 7:35 to 7:37 as a pledge taken from every human being in the world of spirits, before birth: when the prophets came with guidance, they would listen in earnest and act on it. Those who kept the pledge were promised rescue from sorrow, and lasting peace. On that reading the messengers were still to come because no one had yet been born. The verse itself names no moment.",
+            "bn": "কথাটি কোন সময়ের? সা'দী একে রাখেন জান্নাত থেকে বের হওয়ার পরে, ৭:৩৬ আয়াতের আলোচনায় তা আছে। মাআরিফুল কুরআন ৭:৪০ আয়াতের আলোচনায় যায় আরও পেছনে। ৭:৩৫ থেকে ৭:৩৭ পর্যন্ত অংশটিকে সে পড়ে এক অঙ্গীকার হিসেবে। দুনিয়ায় জন্মের আগে রূহের জগতে প্রত্যেক মানুষের কাছ থেকে তা নেওয়া হয়েছিল: নবীরা হিদায়াত নিয়ে এলে তারা মন দিয়ে শুনবে আর সেই মতো চলবে। যারা অঙ্গীকার রাখবে, তাদের জন্য ছিল দুঃখ থেকে মুক্তি আর স্থায়ী শান্তির কথা। এভাবে পড়লে রাসূলদের আসা তখনো বাকি, কারণ তখনো কারও জন্মই হয়নি। আয়াতটি নিজে কোনো সময়ের নাম বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Face They Already Knew",
+          "bn": "যে মুখ আগে থেকেই চেনা"
+        },
+        "p": [
+          {
+            "en": "Minkum, from among you. At-Tabari's gloss, from your own clans and tribes, is in the reflection on 7:36. Al-Qurtubi gives the purpose in a few words: so that their response would be nearer. Ar-Razi says it leaves less excuse and makes the proof clearer, and gives three reasons. People already know such a messenger's circumstances and his purity. They already know what lies within his power, so when a miracle appears through him, no doubt remains that it came by Allah's power and not his own. And the heart finds familiarity and rest with its own kind, which it does not find with another.",
+            "bn": "মিনকুম, তোমাদেরই মধ্য থেকে। তাবারী এর অর্থ করেন, তোমাদেরই বংশ ও গোত্র থেকে, ৭:৩৬ আয়াতের আলোচনায় তা আছে। উদ্দেশ্যটা কুরতুবী বলেন অল্প কথায়: যাতে তাদের সাড়া দেওয়া সহজে কাছে আসে। রাযীর মতে এতে অজুহাতের পথ আরও বন্ধ হয়, প্রমাণ আরও পরিষ্কার হয়। তিনি তিনটি কারণ দেন। এমন রাসূলের জীবন ও পবিত্রতা মানুষ আগে থেকেই জানে। তাঁর সাধ্য কতটুকু, তা-ও জানে। তাই তাঁর হাতে মুজিযা প্রকাশ পেলে সন্দেহ থাকে না যে তা আল্লাহর ক্ষমতায় ঘটেছে, তাঁর নিজের ক্ষমতায় নয়। আর মানুষের মন মানুষের কাছে যে টান ও স্বস্তি পায়, মানুষ নয় এমন কারও কাছে তা পায় না।"
+          },
+          {
+            "en": "For the second reason he cites 6:9: had We made him an angel, We would have made him a man. Al-Jamal, in al-Wasit, argues alike, from people's knowing the messenger and his circumstances. By our count the phrase rusulun minkum comes in three verses. Here it is said in advance. In 6:130 and 39:71 (each has its reflection) it returns as a question put on the Day of Resurrection: did messengers not come to you from among you? In 6:130 even the next words, yaqussuna 'alaykum ayati, are the words of this verse. Setting them together is our own observation: what is announced here will be asked about there.",
+            "bn": "দ্বিতীয় কারণটির পক্ষে তিনি ৬:৯ আয়াত আনেন: আমি তাকে ফেরেশতা বানালেও মানুষের রূপেই বানাতাম। আল-ওয়াসীতে আল-জামালের যুক্তিও এমনই: মানুষ রাসূলকে চেনে, তাঁর হাল-অবস্থাও জানে। আমাদের গণনায় রুসুলুম মিনকুম কথাটি এসেছে তিনটি আয়াতে। এখানে তা আগাম জানানো। ৬:১৩০ ও ৩৯:৭১ আয়াতে (দুটিরই আলাদা আলোচনা আছে) তা ফিরে আসে কিয়ামতের দিনের প্রশ্ন হয়ে: তোমাদের কাছে কি তোমাদেরই মধ্য থেকে রাসূলেরা আসেননি? ৬:১৩০ আয়াতে এর পরের কথাটুকুও, ইয়াকুসসূনা আলাইকুম আয়াতী, হুবহু এই আয়াতের। তিনটিকে পাশাপাশি রাখা আমাদের নিজেদের পর্যবেক্ষণ: এখানে যার ঘোষণা, সেখানে তারই জিজ্ঞাসা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told Piece by Piece",
+          "bn": "একের পর এক শোনানো"
+        },
+        "p": [
+          {
+            "en": "Yaqussuna 'alaykum ayati: they tell you My verses. Al-Qurtubi defines qasas as making the parts of an account follow each other. Al-Muyassar adds that the messengers make plain the proofs that what they brought is true, and as-Sa'di that they make Allah's rulings clear. At-Tabari's fuller wording is in the reflection on 7:36. So the telling is more than reading aloud: the listener is also shown what the words rest on and what they ask.",
+            "bn": "ইয়াকুসসূনা আলাইকুম আয়াতী: তাঁরা তোমাদের আমার আয়াত শোনান। কুরতুবীর সংজ্ঞায় কাসাস মানে কথার অংশগুলোকে একের পিছু পিছু আনা। মুয়াসসার যোগ করে, রাসূলেরা যা এনেছেন তা যে সত্য, তার প্রমাণও তাঁরা পরিষ্কার করে দেন। সা'দী বলেন, তাঁরা আল্লাহর হুকুম-আহকাম স্পষ্ট করে দেন। তাবারীর আরও বিস্তারিত কথাটি ৭:৩৬ আয়াতের আলোচনায় আছে। শোনানো মানে তাই শুধু পড়ে যাওয়া নয়। কথাটা কীসের উপর দাঁড়িয়ে আছে আর কী চায়, শ্রোতাকে তা-ও দেখিয়ে দেওয়া হয়।"
+          },
+          {
+            "en": "And what are the ayat? Al-Qurtubi answers, My obligations and My rulings, a gloss the reflection on 7:36 gives from Ibn 'Abbas (RA). Ar-Razi lists three answers, the Qur'an, the proofs, or the rulings and laws, and then prefers not to choose among them. It is better, he says, that all of it be included, because all of these are signs of Allah, and messengers, when they come, must mention every one of these kinds. If so, we may add, a person who enjoys their arguments and sets aside their commands has heard only part of what was told.",
+            "bn": "আর আয়াত বলতে কী বোঝানো হলো? কুরতুবীর উত্তর: আমার ফরজ বিধান ও আমার হুকুম-আহকাম। ৭:৩৬ আয়াতের আলোচনায় এই অর্থটিই আছে ইবন আব্বাস (রাঃ) থেকে। রাযী তিনটি উত্তর তুলে ধরেন: কুরআন, অথবা দলিল-প্রমাণ, অথবা হুকুম ও শরীআত। তারপর এর একটিকে বেছে নিতে চান না। তাঁর মতে সবগুলোকে ধরাই ভালো, কারণ এর সবই আল্লাহর আয়াত, আর রাসূলেরা এলে এর প্রতিটি কথাই তাঁদের বলতে হয়। তা-ই যদি হয়, তবে আমরা যোগ করতে পারি, যে তাঁদের যুক্তি শুনে মুগ্ধ হয় অথচ হুকুমগুলো সরিয়ে রাখে, সে শুনেছে কথার একটা অংশ মাত্র।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mending What Was Spoiled Before",
+          "bn": "আগের নষ্ট কাজ মেরামত"
+        },
+        "p": [
+          {
+            "en": "Fa-man ittaqa wa-aslaha: whoever is mindful and sets right. The reflection on 7:36 gathers most of the glosses on this pair, among them at-Tabari's: what is set right is a person's own deeds, spoiled before that by disobedience. Al-Wasit has him set right both himself and his deeds; al-Qurtubi, what lies between Allah and him. Read at-Tabari's way, the promise is not kept for people with nothing behind them. Something was damaged, and the verse asks for the repair. It names no amount that is too much to mend, so, as we read it, someone who has sinned a great deal is being called here too.",
+            "bn": "ফামানিত্তাকা ওয়া আসলাহা: যে তাকওয়া অবলম্বন করবে আর শুধরে নেবে। এই জোড়ার বেশির ভাগ ব্যাখ্যা ৭:৩৬ আয়াতের আলোচনায় আছে, তাবারীরটিও: শুধরে নেওয়ার জিনিসটি মানুষের নিজেরই আমল, যা এর আগে নাফরমানিতে নষ্ট হয়েছিল। আল-ওয়াসীতের কথায় সে শুধরে নেয় নিজেকে ও নিজের আমলকে। কুরতুবীর কথায়, আল্লাহ আর তার মাঝে যা আছে তাকে। তাবারীর মতো করে পড়লে প্রতিশ্রুতিটি কেবল নিষ্কলঙ্ক অতীতের মানুষের জন্য তোলা থাকে না। কিছু একটা নষ্ট হয়েছিল, আয়াতটি চায় তার মেরামত। কতটা নষ্ট হলে আর মেরামত চলে না, তেমন কোনো সীমা এখানে বলা নেই। তাই আমরা যেভাবে পড়ি, অনেক গুনাহ করে ফেলা মানুষটিকেও এখানে ডাকা হচ্ছে।"
+          },
+          {
+            "en": "Why are both verbs there? Ar-Razi answers. The mindful one guards against all that Allah forbade; setting right takes in doing all that He commanded. The two states joined, he says, are among what brings the reward. One verb clears the hand, the other fills it. Other promises reach the same ending: 2:38 has whoever follows My guidance, and 6:48, which has its own reflection, whoever believes and sets right. By our count this closing phrase, no fear upon them nor will they grieve, comes in twelve verses.",
+            "bn": "দুটি ক্রিয়াই কেন আছে? উত্তর দেন রাযী। আল্লাহ যা কিছু নিষেধ করেছেন, মুত্তাকী তার সবটা থেকে বেঁচে থাকে। আর শুধরে নেওয়ার ভেতরে পড়ে তাঁর সব আদেশ পালন করা। তাঁর মতে যা সওয়াব আনে, এই দুই অবস্থার একসঙ্গে মেলা তার মধ্যে পড়ে। এক ক্রিয়া হাত খালি করে, অন্যটি তা ভরে দেয়। একই সমাপ্তিতে পৌঁছানো আরও প্রতিশ্রুতি আছে। ২:৩৮ বলে, যে আমার হিদায়াত অনুসরণ করবে। ৬:৪৮ বলে, যে ঈমান আনবে আর শুধরে নেবে, তার আলাদা আলোচনা আছে। আমাদের গণনায় 'তাদের কোনো ভয় নেই, তারা দুঃখও পাবে না' এই সমাপ্তি এসেছে বারোটি আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Grief Is Named Separately",
+          "bn": "দুঃখের কথা আলাদা করে কেন"
+        },
+        "p": [
+          {
+            "en": "Fear and grief face opposite ways. Ar-Razi explains how each arises: a person who thinks harm may reach him in time to come is afraid, and when he looks back and knows that something unwelcome has reached him, he is sad. So no fear concerns what lies ahead, and no grief what lies behind. Ibn Kathir and as-Sa'di divide the pair in the same way in the reflection on 6:48. What at-Tabari puts under each, Allah's punishment and the world left behind, is in the reflection on 7:36.",
+            "bn": "ভয় আর দুঃখের মুখ দুই দিকে। কোনটি কীভাবে জন্মায়, রাযী তা বুঝিয়ে বলেন। সামনে কোনো ক্ষতি আসতে পারে ভাবলে মানুষ ভয় পায়। আর পেছনে তাকিয়ে যখন দেখে অপ্রিয় কিছু ঘটে গেছে, তখন তার মন খারাপ হয়। তাই ভয় না থাকার কথাটি সামনের জন্য, দুঃখ না থাকার কথাটি পেছনের জন্য। ইবন কাসীর ও সা'দীও জোড়াটিকে এভাবেই ভাগ করেন, ৬:৪৮ আয়াতের আলোচনায় তা আছে। তাবারী কোনটির নিচে কী রাখেন, আল্লাহর আযাব আর পেছনে ফেলে আসা দুনিয়া, তা আছে ৭:৩৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ar-Razi then asks a finer question. Grief over what? If it meant grief over punishment in the Hereafter, the words would add nothing, since that has already gone along with the fear. It is better to let them say something more: he does not grieve over what passed him by in the world. Al-Wasit has no grief at parting from this life. Ar-Razi draws the conclusion that such a person's state in the Hereafter differs from his state in this world. Here, fear and grief still visit him.",
+            "bn": "রাযী এরপর আরও সূক্ষ্ম একটি প্রশ্ন তোলেন। দুঃখটা কীসের? আখিরাতের আযাব নিয়ে দুঃখ ধরলে কথাটিতে নতুন কিছু যোগ হয় না, কারণ ভয় চলে যাওয়ার সঙ্গেই তা চলে গেছে। তাই বাড়তি কিছু বোঝায়, এমন অর্থ নেওয়াই ভালো: দুনিয়ায় যা তার হাতছাড়া হয়েছে, তা নিয়ে সে দুঃখ করবে না। আল-ওয়াসীতের ভাষায়, দুনিয়া ছেড়ে আসার দুঃখ থাকবে না। রাযী এ থেকে সিদ্ধান্ত টানেন, আখিরাতে এমন মানুষের অবস্থা তার দুনিয়ার অবস্থা থেকে আলাদা। দুনিয়ায় ভয় আর দুঃখ তার কাছে এখনো আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Will That Day Frighten Them?",
+          "bn": "সেদিন কি তারা ঘাবড়াবে?"
+        },
+        "p": [
+          {
+            "en": "Does the promise mean that believers feel no alarm at all on that Day, or that the alarm passes? Scholars differed, ar-Razi says, about the believers who obey. Some held that neither fear nor grief touches them amid its terrors. Their evidence is this verse, and 21:103, where the greatest terror does not grieve those it speaks of. Al-Qurtubi gives this view first in his own comment: the verse is a proof that the believers will not fear or grieve on the Day of Resurrection, and that no fright or alarm will reach them.",
+            "bn": "এই প্রতিশ্রুতির মানে কি সেদিন মুমিনদের মনে কোনো আতঙ্কই জাগবে না, নাকি আতঙ্ক এসে কেটে যাবে? রাযী বলেন, আনুগত্যশীল মুমিনদের ব্যাপারে আলেমরা এখানে ভিন্ন ভিন্ন মত দিয়েছেন। একদলের মতে সেদিনের বিভীষিকার মাঝেও ভয় বা দুঃখ তাদের ছোঁবে না। তাঁদের দলিল এই আয়াত, আর ২১:১০৩, যেখানে মহা আতঙ্ক যাদের কথা বলা হচ্ছে তাদের দুঃখ দেয় না। কুরতুবী নিজের আলোচনায় এই মতটিই আগে আনেন: আয়াতটি প্রমাণ করে যে কিয়ামতের দিন মুমিনরা ভয় পাবে না, দুঃখও পাবে না, কোনো ত্রাস বা আতঙ্ক তাদের নাগাল পাবে না।"
+          },
+          {
+            "en": "Others held that the fright does reach them, because 22:2 shows every nursing mother forgetting her nursling, and people who seem drunk and are not. They explained our verse by where things end: in safety and joy. Ar-Razi passes on their comparison, a physician telling a patient, no harm upon you, meaning that he will come through to health, though at that hour the illness still hurts. Al-Qurtubi records this view too: terrors may reach them, but their outcome is safety. Neither view doubts that end. None of the commentaries read here attaches a hadith of the Prophet ﷺ to the verse, so none is quoted.",
+            "bn": "অন্যদের মতে সেই আতঙ্ক তাদেরও ছোঁবে। কারণ ২২:২ দেখায়, প্রত্যেক স্তন্যদায়ী মা তার দুধের শিশুকে ভুলে যাবে, মানুষকে মনে হবে মাতাল, অথচ তারা মাতাল নয়। আমাদের আয়াতটি তাঁরা বোঝেন শেষ পরিণতি দিয়ে: নিরাপত্তা আর আনন্দ। তাঁদের দেওয়া উপমাটি রাযী তুলে ধরেন। চিকিৎসক রোগীকে বলেন, আপনার কোনো ক্ষতি হবে না। মানে, আপনি সেরে উঠবেন, যদিও ঠিক সেই সময়ে রোগের কষ্টটা আছে। কুরতুবীও এই মত উল্লেখ করেন: বিভীষিকা তাদের ছুঁতে পারে, তবে শেষটা নিরাপত্তার। সেই শেষ নিয়ে কোনো মতেই সংশয় নেই। এখানে পড়া কোনো তাফসীর আয়াতটির সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি, তাই কোনো হাদীস উদ্ধৃত করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Verbs for Today",
+          "bn": "আজকের জন্য দুটি ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "The call is to all the children of Adam, and the verse gives them a promise and its condition. It does not tell a reader which of the people around them have met it. Neither this verse nor the warning to deniers in 7:36 is a verdict on anyone alive: the passage licenses nothing against any living person or community. Nor is present sadness a sign of having missed the promise. Al-Muyassar and al-Wasit place its freedom from fear on the Day of Resurrection, so a believer who is anxious, depressed or grieving now has not been told here that their faith has failed.",
+            "bn": "ডাকটি সব আদম সন্তানের প্রতি, আর আয়াতটি তাদের দেয় একটি প্রতিশ্রুতি ও তার শর্ত। আশপাশের কে সেই শর্ত পূরণ করেছে, পাঠককে তা বলে দেয় না। এই আয়াত বা ৭:৩৬ আয়াতে অস্বীকারকারীদের প্রতি সতর্কবাণী, কোনোটিই জীবিত কারও ব্যাপারে রায় নয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এ কথাগুলো দেয় না। আজকের মন খারাপও প্রতিশ্রুতি হারানোর আলামত নয়। মুয়াসসার ও আল-ওয়াসীত ভয়মুক্তির কথাটি রাখে কিয়ামতের দিনে। তাই যে মুমিন এখন দুশ্চিন্তায়, বিষণ্নতায় বা শোকে আছেন, তাঁর ঈমান ব্যর্থ হয়েছে, এমন কথা এ আয়াত বলে না।"
+          },
+          {
+            "en": "What remains is the two verbs, and each can be made small enough for one day. One thing left because Allah forbade it. One thing repaired that I had been spoiling: a prayer kept carelessly, a debt left hanging, a word that hurt someone at home. At-Tabari's picture of the safe is of people who gave up what they wanted and, seeing what Allah has for them, do not miss it. That is worth recalling at the hour of giving up, when only the loss is in sight.",
+            "bn": "হাতে থাকে ওই দুটি ক্রিয়া, আর দুটিকেই এক দিনের মাপে ছোট করে নেওয়া যায়। আল্লাহ নিষেধ করেছেন বলে একটা জিনিস ছাড়া। আর যা নিজেই নষ্ট করছিলাম, তার একটা মেরামত করা: হেলাফেলায় পড়া নামায, ঝুলে থাকা দেনা, ঘরের কাউকে কষ্ট দেওয়া একটা কথা। তাবারীর আঁকা ছবিতে নিরাপদ মানুষ তারাই, যারা পছন্দের জিনিস ছেড়ে এসেছিল, আর আল্লাহর কাছে যা আছে তা দেখার পর সেগুলোর জন্য আর মন কাঁদে না। ছাড়ার মুহূর্তে কথাটা মনে রাখার মতো। তখন চোখের সামনে থাকে কেবল ক্ষতিটাই।"
+          }
+        ]
+      }
+    ]
+  },
   "7:36": {
     "sections": [
       {
