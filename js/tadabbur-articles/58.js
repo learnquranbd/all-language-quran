@@ -2099,6 +2099,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "58:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "Which Sentence the Day Completes",
+          "bn": "কোন বাক্য পূর্ণ করে এই দিন"
+        },
+        "p": [
+          {
+            "en": "The verse begins with a day and no main clause in front of it: yawma yab'athuhumu-llahu jami'an, the day Allah will raise them all. So a listener asks what the day belongs to. The two verses before it offer two places. 58:16 ends with a humiliating punishment, and 58:17 ends with the companions of the Fire, who abide in it. Both are already told in the reflections on those verses. Here the question is only which of them this day completes.",
+            "bn": "আয়াতটি শুরু হয় একটি দিনের কথা দিয়ে: ইয়াওমা ইয়াবআসুহুমুল্লাহু জামীআ, যেদিন আল্লাহ তাদের সবাইকে ওঠাবেন। এর আগে কোনো মূল বাক্য নেই। শ্রোতার মনে তাই প্রশ্ন জাগে, দিনটি কোন কথার সঙ্গে জোড়া? আগের দুটি আয়াতে দুটি জায়গা পাওয়া যায়। ৫৮:১৬ শেষ হয়েছে অপমানজনক শাস্তির কথায়। ৫৮:১৭ শেষ হয়েছে আগুনের অধিবাসীদের কথায়, যারা সেখানে থাকবে। এই দুই আয়াতের আলোচনা তাদের নিজেদের জায়গায় আছে। এখানে প্রশ্ন শুধু এটুকু: দিনটি দুটির মধ্যে কোনটিকে পূর্ণ করছে?"
+          },
+          {
+            "en": "At-Tabari ties it to the nearer phrase. Those just mentioned are the companions of the Fire on the day Allah raises them all, and he says outright that the word day is connected to companions of the Fire. Al-Qurtubi reaches a verse further back: for them is a humiliating punishment on the day He raises them. The sense stays close either way. On the first, the day says when they are the Fire's people; on the second, when the humiliation meets them. Neither mentions the other's choice, and both are left standing here.",
+            "bn": "তাবারী দিনটিকে জোড়েন কাছের কথাটির সঙ্গে। এইমাত্র যাদের কথা বলা হলো, তারা আগুনের অধিবাসী সেদিন, যেদিন আল্লাহ তাদের সবাইকে ওঠাবেন। তিনি স্পষ্ট বলেন, 'দিন' শব্দটি 'আগুনের অধিবাসী' কথার সঙ্গে যুক্ত। কুরতুবী যান আরও এক আয়াত পেছনে: যেদিন আল্লাহ তাদের ওঠাবেন, সেদিন তাদের জন্য আছে অপমানজনক শাস্তি। দুভাবেই অর্থ কাছাকাছি থাকে। প্রথমটিতে জানা যায় তারা কবে আগুনের অধিবাসী, দ্বিতীয়টিতে জানা যায় অপমান কবে তাদের সামনে আসবে। কেউ অন্যজনের মতের কথা তোলেননি। এখানেও দুটিই নিজ নিজ জায়গায় রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "All of Them, and Alive",
+          "bn": "সবাই, আর জীবিত অবস্থায়"
+        },
+        "p": [
+          {
+            "en": "On yab'athuhum, He will raise them, at-Tabari gives the picture in a few words: from their graves, alive, in the form they had before they died. Al-Muyassar says the same more briefly, alive from their graves. On jami'an, all together, Ibn Kathir supplies the measure. Allah gathers them on the Day of Resurrection to the very last of them, and does not leave one out. As we read it, nobody slips past in the crowd.",
+            "bn": "ইয়াবআসুহুম, তিনি তাদের ওঠাবেন, কথাটির ছবি তাবারী অল্প কথায় আঁকেন: কবর থেকে, জীবিত অবস্থায়, মৃত্যুর আগে যে চেহারায় ছিল ঠিক সেভাবে। মুয়াসসার আরও সংক্ষেপে একই কথা বলে, কবর থেকে জীবিত। জামীআ, মানে সবাইকে একসঙ্গে, এর মাপ জানান ইবন কাসীর। কিয়ামতের দিন আল্লাহ তাদের শেষ জনটি পর্যন্ত একত্র করবেন, একজনকেও বাদ রাখবেন না। আমরা এভাবে বুঝি: ভিড়ের ফাঁকে কেউ সরে পড়তে পারবে না।"
+          },
+          {
+            "en": "Who are they? The verse gives only the pronoun, and it runs back to the people of 58:14, who swear to untruth while they know it. Al-Muyassar and as-Sa'di name them here as the hypocrites, and so does Qatada in both of the reports at-Tabari brings. At-Tabari himself says here only those whom He mentioned. The reflection on 58:17 follows that pronoun and tells what is reported about particular men. This article keeps to what the verse says they will do.",
+            "bn": "কারা এরা? আয়াতে আছে শুধু সর্বনাম। সেটা ফিরে যায় ৫৮:১৪ আয়াতের লোকদের দিকে, যারা জেনেশুনে মিথ্যার উপর কসম খায়। মুয়াসসার আর সা'দী এখানে তাদের মুনাফিক বলে চিহ্নিত করেন। তাবারী কাতাদার যে দুটি বর্ণনা এনেছেন, সে দুটিতেও তা-ই আছে। তাবারী নিজে এখানে শুধু বলেন, যাদের কথা আল্লাহ উল্লেখ করেছেন। ৫৮:১৭ আয়াতের আলোচনায় এই সর্বনামের সূত্র ধরে নির্দিষ্ট কিছু লোকের ব্যাপারে যা বর্ণিত, তা বলা আছে। এ লেখা থাকছে শুধু সেই কাজে, যা আয়াত বলছে তারা করবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Will Swear To",
+          "bn": "কসমের ভেতরের কথাটা কী"
+        },
+        "p": [
+          {
+            "en": "Fa-yahlifuna lahu: and they will swear to Him. The verse reports the act and leaves out the content, so the commentators fill it in, and not all in the same words. Ibn Kathir: they will swear by Allah that they had been upon guidance and uprightness. Al-Muyassar: that they had been believers. As-Sa'di agrees with that in effect, since he says they swear to Allah as they swore to the believers, and what they swore to the believers was that they were believers themselves. In these three the oath is a claim to something good.",
+            "bn": "ফাইয়াহলিফূনা লাহু: তখন তারা তাঁর কাছে কসম খাবে। আয়াত কাজটা জানায়, কসমের কথাটা জানায় না। মুফাসসিররা সেই জায়গা পূরণ করেন, তবে সবাই এক বাক্যে নয়। ইবন কাসীর বলেন, তারা আল্লাহর নামে কসম খাবে যে তারা হেদায়েত আর সরল পথের উপর ছিল। মুয়াসসার বলে, কসম খাবে যে তারা মুমিন ছিল। সা'দীর কথাও কার্যত তা-ই। তিনি বলেন, তারা আল্লাহর কাছে সেভাবেই কসম খাবে যেভাবে মুমিনদের কাছে খেয়েছিল, আর মুমিনদের কাছে তাদের কসম ছিল যে তারা নিজেরাও মুমিন। এই তিনজনের কথায় কসমটা ভালো কিছুর দাবি।"
+          },
+          {
+            "en": "Al-Baghawi words it as a denial: they swear, lying, that they had not been associators. Al-Qurtubi reports the same direction from Ibn 'Abbas (RA), who said that this oath is their saying, by Allah, our Lord, we were not associators. Those are the words of 6:23, the reply of those asked in 6:22 about their partners. Ibn Kathir also brings 6:23 and 6:24 here, but as a comparison: the state of these people is like what Allah tells of the associators. Whether the two passages show one group or two is taken up in the reflection on 6:21.",
+            "bn": "বাগাভী কথাটা সাজান অস্বীকার হিসেবে: তারা মিথ্যা কসম খাবে যে তারা মুশরিক ছিল না। কুরতুবী ইবন আব্বাস (রাঃ) থেকে একই দিকের কথা আনেন। তিনি বলেছেন, কসমটা হলো তাদের এই উক্তি: আমাদের রব আল্লাহর কসম, আমরা মুশরিক ছিলাম না। এগুলো ৬:২৩ আয়াতের শব্দ। ৬:২২ আয়াতে যাদের কাছে তাদের শরিকদের কথা জানতে চাওয়া হয়, এটা তাদেরই জবাব। ইবন কাসীরও এখানে ৬:২৩ ও ৬:২৪ আনেন, তবে তুলনা হিসেবে: এদের অবস্থা তেমনই, যেমন আল্লাহ মুশরিকদের ব্যাপারে জানিয়েছেন। দুই জায়গায় একই দলের কথা, নাকি দুই দলের, সে আলোচনা আছে ৬:২১ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Oath, Another Listener",
+          "bn": "একই কসম, শুধু শ্রোতা আলাদা"
+        },
+        "p": [
+          {
+            "en": "The hinge of the verse is one small word, kama, as. They will swear lahu, to Him, as they swear lakum, to you. At-Tabari lets the likeness cover the falsehood too: they swear to Him as they swear to you, lying and speaking vainly in it. Al-Qurtubi adds the word today after to you, so that the two halves become a today and a tomorrow. The verb is the same in both halves. As we read it, only the one addressed has changed, and that changes everything about the oath.",
+            "bn": "আয়াতের কব্জা ছোট্ট একটি শব্দ: কামা, মানে যেমন। তারা কসম খাবে লাহু, তাঁর কাছে, যেমন কসম খায় লাকুম, তোমাদের কাছে। তাবারীর ব্যাখ্যায় এই মিল মিথ্যার বেলায়ও খাটে: তোমাদের কাছে যেমন খায়, তাঁর কাছেও তেমনি খাবে, মিথ্যা বলে, বাতিল কথা বলে। কুরতুবী 'তোমাদের কাছে' কথার পরে যোগ করেন 'আজ' শব্দটি। ফলে দুই অংশ হয়ে যায় আজ আর আগামীকাল। দুই অংশেই ক্রিয়া একটাই। আমাদের চোখে, বদলেছে শুধু যাঁর সামনে বলা হচ্ছে, আর তাতেই কসমটার সবকিছু বদলে যায়।"
+          },
+          {
+            "en": "To whom did they swear in this world? Al-Muyassar and as-Sa'di say the believers, and Ibn Kathir says people. Qatada, in at-Tabari's two reports, uses a word of his own: the hypocrite swears to his Lord on the Day of Resurrection as he swore to his awliya', his allies, in the world. One report opens with an oath from Qatada himself, by Allah. He does not say there whom he means by allies, and at-Tabari adds no note, so the word is left here as he spoke it.",
+            "bn": "দুনিয়ায় তারা কাদের কাছে কসম খেত? মুয়াসসার আর সা'দী বলেন, মুমিনদের কাছে। ইবন কাসীর বলেন, মানুষের কাছে। তাবারীর আনা দুটি বর্ণনায় কাতাদার শব্দটা আলাদা: মুনাফিক কিয়ামতের দিন তার রবের কাছে কসম খাবে, যেমন দুনিয়ায় খেয়েছিল তার আউলিয়া, অর্থাৎ মিত্রদের কাছে। একটি বর্ণনায় কাতাদা নিজেই কথা শুরু করেন আল্লাহর কসম দিয়ে। মিত্র বলতে কাদের বোঝাচ্ছেন, সেখানে তা তিনি বলেননি, তাবারীও কোনো টীকা দেননি। তাই শব্দটা এখানে তাঁর মুখের কথা হিসেবেই রাখা হলো।"
+          },
+          {
+            "en": "Ibn Kathir explains why they would expect it to work. In the world the oath had served them. People accepted it and applied to them the rulings that go by what is outward, and so they believe it will help them with Allah as it helped them with people. Nothing in this, as we read it, blames those who accepted it. A human being has only the outward to go by. The mistake is theirs, in taking a limit on human sight for a limit on His.",
+            "bn": "তারা কেন ভাববে যে এতে কাজ হবে? ইবন কাসীর কারণটা বলেন। দুনিয়ায় কসম তাদের কাজে লেগেছিল। মানুষ তা মেনে নিত, আর বাইরে যা দেখা যায় সে অনুযায়ী তাদের উপর হুকুম প্রয়োগ করত। তাই তাদের বিশ্বাস, মানুষের কাছে যেমন কাজে লেগেছে, আল্লাহর কাছেও তেমনি লাগবে। আমরা যেভাবে পড়ি, যারা কসম মেনে নিয়েছিল, এখানে তাদের কোনো দোষ ধরা হয়নি। মানুষের হাতে তো বাইরের দিকটুকুই থাকে। ভুলটা ওদের। মানুষের দেখার সীমাকে তারা আল্লাহর দেখার সীমা ভেবে বসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Habit That Outlives Death",
+          "bn": "যে অভ্যাস মৃত্যুতেও ছাড়ে না"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi stops to call this an astonishing matter. Tomorrow they will try to mislead with an oath, he says, when what is known has by then become something no one can help knowing. The excuse of uncertainty is gone, and they swear all the same. Whether a lie can be told on that Day at all, and how, is a question the commentators argued over; the two sides are given at 6:21, and al-Qurtubi's use of this very verse in the argument is at 30:55.",
+            "bn": "কুরতুবী এখানে থেমে বলেন, ব্যাপারটা আশ্চর্যের। আগামীকাল তারা কসম দিয়ে ধোঁকা দিতে চাইবে, অথচ ততক্ষণে জানার বিষয়গুলো এমন হয়ে গেছে যে না জেনে উপায় নেই। সন্দেহের অজুহাত আর নেই, তবু তারা কসম খাবে। সেদিন আদৌ মিথ্যা বলা যায় কি না, গেলে কীভাবে, তা নিয়ে মুফাসসিরদের মধ্যে মতভেদ আছে। দুই পক্ষের কথা আছে ৬:২১ আয়াতের লেখায়। আর সেই আলোচনায় কুরতুবী ঠিক এ আয়াতটিকেই কীভাবে দলিল করেছেন, তা আছে ৩০:৫৫ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Two commentators look for the reason inside the person. Ibn Kathir puts it as a rule: whoever lives upon a thing dies upon it and is raised upon it. As-Sa'di describes how the thing takes hold. Their disbelief, their hypocrisy and their false beliefs kept settling in their minds little by little, until these deceived them. On his account the deception did not stop with other people. What began as a front for others ended as something they relied on themselves.",
+            "bn": "দুজন মুফাসসির কারণটা খোঁজেন মানুষের ভেতরে। ইবন কাসীর একে নিয়মের মতো করে বলেন: যে যার উপর জীবন কাটায়, তার উপরই তার মৃত্যু হয়, তার উপরই তাকে ওঠানো হয়। জিনিসটা কীভাবে চেপে বসে, সা'দী তা দেখান। তাদের কুফর, নিফাক আর বাতিল আকিদা একটু একটু করে মনে গেঁথে যেতে থাকে, শেষে সেগুলোই তাদের ধোঁকায় ফেলে। তাঁর বর্ণনা ধরলে দেখা যায়, ধোঁকাটা অন্যদের দিয়েই শেষ হয়নি। যা শুরু হয়েছিল লোক দেখানোর পর্দা হিসেবে, শেষে তারা নিজেরাই তার উপর ভর দিয়ে দাঁড়িয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Something They Stand On",
+          "bn": "কিসের উপর তাদের এত ভরসা"
+        },
+        "p": [
+          {
+            "en": "Wa-yahsabuna annahum 'ala shay': and they think that they are on something. The verse does not say what the something is. At-Tabari takes it as truth: they suppose that in their oaths, sworn falsely by Allah, they are upon something of what is right. As-Sa'di hears a hope of payment in it, something that counts and to which reward is attached. Al-Baghawi ties it to their lying oaths. Al-Qurtubi quotes Ibn Zayd for benefit: they supposed it would help them in the Hereafter. Ibn Kathir and al-Muyassar also speak of help, as it had helped them before.",
+            "bn": "ওয়া ইয়াহসাবূনা আন্নাহুম আলা শাই: আর তারা মনে করে, তারা কিছু একটার উপর আছে। সেই কিছুটা কী, আয়াত তা বলে না। তাবারীর কাছে তা হক: আল্লাহর নামে মিথ্যা কসম খেয়েও তারা ভাবে, এই কসমে তারা সত্যের কিছু একটার উপর আছে। সা'দী এতে প্রতিদানের আশা দেখেন, এমন কিছু যা গোনায় ধরা হয়, যার সঙ্গে সওয়াব জুড়ে থাকে। বাগাভী একে জোড়েন তাদের মিথ্যা কসমের সঙ্গে। কুরতুবী ইবন যায়দের কথা আনেন, সেখানে অর্থটা উপকার: তারা ভেবেছিল, আখিরাতে এটা তাদের কাজে আসবে। ইবন কাসীর আর মুয়াসসারও কাজে আসার কথাই বলেন, যেমন আগে এসেছিল।"
+          },
+          {
+            "en": "There is a second difference, about when they think it. Al-Qurtubi's own gloss joins the thought to their denying and swearing, which is to say on that Day. Then he reports another view, introduced only with it is said: they think it in this world, because in the Hereafter they will know the truth and cannot help knowing it. He adds that the first is the more apparent. That is his preference, given as his. On the other view the clause describes the confidence they carry now, before the Day has come.",
+            "bn": "আরেকটা মতভেদ আছে সময় নিয়ে: এই ভাবনাটা কখনকার? কুরতুবীর নিজের ব্যাখ্যায় ভাবনাটা জড়িয়ে আছে তাদের অস্বীকার আর কসমের সঙ্গে, অর্থাৎ সেই দিনের কথা। তারপর শুধু 'বলা হয়েছে' বলে তিনি আরেকটি মত আনেন: তারা এটা ভাবে দুনিয়ায়, কারণ আখিরাতে তারা সত্য জানবে, না জেনে উপায় থাকবে না। তিনি যোগ করেন, প্রথম মতটিই বেশি স্পষ্ট। এটা তাঁর নিজের পছন্দ, এখানে সেভাবেই জানানো হলো। অন্য মতে এ বাক্য তাদের আজকের আত্মবিশ্বাসের ছবি, সেই দিন আসার আগেকার।"
+          },
+          {
+            "en": "The phrase has a counterpart. In 5:68 the People of the Book are told that they are not on anything until they uphold what was sent down to them, and the reflection on that verse gives the commentators' words for what is missing. That sentence carries a condition. Here a group imagines a footing for itself. Set side by side, the two verses suggest a plain test, which is ours and not a commentator's, and is for the reader, not against the People of the Book: what matters is not whether I feel something under my feet, but whether Allah says it is there.",
+            "bn": "কথাটার জোড়া পাওয়া যায় আরেক জায়গায়। ৫:৬৮ আয়াতে আহলে কিতাবকে বলা হয়, তাদের প্রতি যা নাযিল হয়েছে তা প্রতিষ্ঠা না করা পর্যন্ত তারা কোনো কিছুর উপর নেই। সেখানে কী নেই, মুফাসসিরদের ভাষায় তা আছে ওই আয়াতের লেখায়। ওই কথার সঙ্গে একটা শর্ত আছে। এখানে একদল নিজেরাই পায়ের নিচে মাটি আছে বলে কল্পনা করে নেয়। দুটি আয়াত পাশাপাশি রাখলে সোজা একটা মাপকাঠি মেলে, যা কোনো মুফাসসিরের নয়, আমাদের। মাপকাঠিটা পাঠকের নিজের জন্য, আহলে কিতাবের বিরুদ্ধে নয়। পায়ের নিচে কিছু আছে বলে আমার মনে হচ্ছে কি না, সেটা বড় কথা নয়। বড় কথা হলো, আল্লাহ বলছেন কি না যে তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer to the Supposing",
+          "bn": "সেই ধারণার জবাব"
+        },
+        "p": [
+          {
+            "en": "Ala innahum humu-l-kadhibun: unquestionably, it is they who are the liars. Ibn Kathir says what this sentence is doing. Allah is rejecting what they supposed, and He stresses the report that they lie. So the closing words answer the thinking as well as the oath. At-Tabari fixes what the lie is about: they are liars in that which they swear to. Al-Muyassar hears a degree in it, that they have reached a limit in lying that no one else has reached.",
+            "bn": "আলা ইন্নাহুম হুমুল কাযিবূন: জেনে রেখো, তারাই মিথ্যাবাদী। বাক্যটা কী কাজ করছে, ইবন কাসীর তা বলে দেন। তারা যা ভেবে বসেছিল, আল্লাহ তা নাকচ করছেন, আর তাদের মিথ্যা বলার খবরটা জোর দিয়ে জানাচ্ছেন। তাই শেষের এই কথা শুধু কসমের নয়, ভাবনারও জবাব। মিথ্যাটা কী নিয়ে, তাবারী তা নির্দিষ্ট করেন: যে বিষয়ে তারা কসম খায়, সে বিষয়েই তারা মিথ্যাবাদী। মুয়াসসার এতে একটা মাত্রাও শোনে: মিথ্যায় তারা এমন সীমায় পৌঁছেছে, যেখানে আর কেউ পৌঁছায়নি।"
+          },
+          {
+            "en": "As-Sa'di closes on the One who hears the oath. It is well known, he says, that a lie does not pass with the Knower of the unseen and the seen. As we read it, everything the oath had going for it in this world depended on something hidden, and before Him nothing is. 58:14 had already called their swearing a lie told knowingly, when it was spoken to people. Here the same habit is judged again, in the presence of the One it could never have deceived.",
+            "bn": "সা'দী শেষ করেন তাঁর কথা দিয়ে, যিনি কসমটা শুনছেন। তিনি বলেন, এ তো জানা কথা যে গায়েব ও প্রকাশ্য সবকিছু যিনি জানেন, তাঁর কাছে মিথ্যা চলে না। আমরা এভাবে বুঝি: দুনিয়ায় কসমের যতটুকু জোর ছিল, তার সবটাই দাঁড়িয়ে ছিল কিছু একটা গোপন থাকার উপর। তাঁর সামনে গোপন কিছুই নেই। মানুষের সামনে খাওয়া তাদের কসমকে ৫৮:১৪ আগেই জেনেশুনে বলা মিথ্যা বলেছে। এখানে সেই একই অভ্যাসের বিচার হচ্ছে আবার, এবার তাঁর সামনে, যাঁকে এই মিথ্যা কোনোদিনই ভোলাতে পারত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Occasion and a Likeness",
+          "bn": "একটি উপলক্ষ, একটি মিল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari and Ibn Kathir both bring an occasion for this verse, about men who swore to the Prophet ﷺ that they had not reviled him. At-Tabari's chain here stops at Sa'id ibn Jubayr and names no Companion; Ibn Kathir, citing Ibn Abi Hatim, has Sa'id take it from Ibn 'Abbas (RA). The story is told in the reflection on 58:17, along with the disagreement over which verse of this passage it belongs to. It is only named here, and nothing in this article rests on it.",
+            "bn": "তাবারী আর ইবন কাসীর দুজনেই এ আয়াতের একটি উপলক্ষ আনেন। কিছু লোক নবী ﷺ-এর কাছে কসম খেয়েছিল যে তারা তাঁকে গালমন্দ করেনি। তাবারীর সনদ এখানে থামে সাঈদ ইবন জুবাইরে, কোনো সাহাবীর নাম আসে না। ইবন কাসীর ইবন আবী হাতিমের সূত্রে আনেন, সেখানে সাঈদ কথাটা নিয়েছেন ইবন আব্বাস (রাঃ) থেকে। ঘটনাটি বলা আছে ৫৮:১৭ আয়াতের লেখায়। এ অংশের কোন আয়াতের সঙ্গে এর সম্পর্ক, সেই মতভেদও সেখানে আছে। এখানে শুধু নামটুকু নেওয়া হলো, এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "A general narration, which none of the commentaries read here attaches to this verse, shows a scene close to it, though without an oath. In Sahih Muslim (2968), from Abu Hurayra (RA), the Prophet ﷺ describes a man who on that Day tells his Lord of his faith, his prayer, his fasting and his charity, and praises himself as far as he is able. Then his mouth is sealed, his own body speaks of what he did, and the hadith calls him a hypocrite. Its gist is given more fully at 75:14 and 6:21.",
+            "bn": "একটি সাধারণ হাদীসে এর কাছাকাছি একটি দৃশ্য আছে, তবে সেখানে কসম নেই। এখানে পড়া কোনো তাফসীর সেটিকে এ আয়াতের সঙ্গে জুড়ে দেয়নি। সহীহ মুসলিমে (২৯৬৮) আবু হুরায়রা (রাঃ) থেকে বর্ণিত, নবী ﷺ জানান, সেদিন এক লোক তার রবকে নিজের ঈমান, নামায, রোজা আর সদকার কথা বলবে, আর যতটা পারে নিজের প্রশংসা করবে। তারপর তার মুখে মোহর পড়বে, তার নিজের শরীরই বলে দেবে সে কী করেছে। হাদীসটি তাকে মুনাফিক বলে। এর সারকথা আরও বিস্তারিত আছে ৭৫:১৪ ও ৬:২১ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saying It Now, to Him",
+          "bn": "আজই তাঁকে বলে ফেলা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the people of this passage as the text describes them, and it licenses nothing against any living person or community. It does not let anyone call a present-day person a hypocrite, not even someone who breaks an oath or lies out of fear, or treat a sworn word as a sign of lying. Ibn Kathir's own explanation shows where people stood even then: they went by what was outward. What lay beneath was for Allah to disclose, and here it is He who discloses it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ অংশের লোকদের আয়াত যেভাবে বর্ণনা করেছে, তা তাদেরই বর্ণনা। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার বা বলার অনুমতি এতে নেই। আজকের কাউকে মুনাফিক ডাকার অনুমতি এ আয়াত দেয় না, সে কসম ভাঙলেও না, ভয়ে মিথ্যা বললেও না। কেউ কসম খেলেই তাকে মিথ্যাবাদী ধরে নেওয়ারও অনুমতি নেই। তখনও মানুষের সীমা কোথায় ছিল, ইবন কাসীরের ব্যাখ্যাতেই তা আছে: তারা চলত বাইরেরটা দেখে। ভেতরের কথা প্রকাশ করা আল্লাহর কাজ, আর এখানে তিনিই তা প্রকাশ করছেন।"
+          },
+          {
+            "en": "For the reader the verse leaves a smaller and harder task. As-Sa'di's little by little can also warn us, and this is our own reflection, about anything repeated without being checked: I meant well, I had no choice, I am not like that. Such a sentence may be true. The way to find out is to say it first where it cannot impress anyone, alone, to the One who knows. If it holds there, it can be said to people without an oath. If it does not, the door is still open: whoever does wrong or wrongs himself, then seeks Allah's forgiveness, will find Him Forgiving and Merciful (4:110).",
+            "bn": "পাঠকের জন্য আয়াতটি রেখে যায় ছোট কিন্তু কঠিন একটা কাজ। সা'দীর 'একটু একটু করে' কথাটা আমাদেরও সতর্ক করতে পারে, আর এটা আমাদের নিজেদের ভাবনা, সেসব কথার ব্যাপারে, যা আমরা যাচাই না করে বারবার বলি: আমার নিয়ত ভালো ছিল, আমার উপায় ছিল না, আমি তো অমন মানুষ নই। কথাটা সত্যও হতে পারে। জানার উপায় হলো, আগে সেখানে বলা যেখানে কাউকে মুগ্ধ করার নেই: একা, তাঁর কাছে, যিনি জানেন। সেখানে টিকে গেলে মানুষের কাছে তা কসম ছাড়াই বলা যায়। না টিকলেও দরজা খোলা: যে মন্দ কাজ করে বা নিজের উপর জুলুম করে, তারপর আল্লাহর কাছে ক্ষমা চায়, সে আল্লাহকে পাবে ক্ষমাশীল, পরম দয়ালু (৪:১১০)।"
+          }
+        ]
+      }
+    ]
+  },
   "58:19": {
     "sections": [
       {

@@ -80697,6 +80697,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give for your Lord's sake and leave the reward with Him; the surah ends by promising that being pleased will surely come, even if no one thanks you today.",
     "lessonBn": "রবের জন্য দিন, প্রতিদানটা তাঁর কাছেই রেখে দিন। আজ কেউ ধন্যবাদ না দিলেও সূরাটি শেষ হয়েছে এই ওয়াদায় যে সন্তুষ্টি অবশ্যই আসবে।"
+  },
+  "58:18": {
+    "reflectionEn": "An oath works between people because people cannot see inside one another. I swear, you take my word, and the matter rests. These verses describe people who had lived on that arrangement. On the Day Allah raises them all, they will swear to Him as they swear to you, and they think that they are on something. The listener has changed; the habit has not. Then comes the answer: it is they who are the liars. I am not told who such people are today, and I am not asked to guess. I am asked what I am rehearsing. The excuses I repeat, the picture of myself I keep repairing for others: would I say any of it, word for word, to the One who already knows?",
+    "reflectionBn": "মানুষের মধ্যে কসম কাজ করে, কারণ কেউ কারও ভেতরটা দেখতে পায় না। আমি কসম খাই, আপনি মেনে নেন, কথা সেখানেই মিটে যায়। এ আয়াতগুলো যাদের কথা বলছে, তাদের জীবন চলেছে এই ভরসায়। যেদিন আল্লাহ তাদের সবাইকে ওঠাবেন, সেদিন তারা তাঁর কাছেও কসম খাবে, যেমন তোমাদের কাছে খায়। আর তারা মনে করে, তারা কিছু একটার উপর আছে। শ্রোতা বদলে গেছে, অভ্যাস বদলায়নি। তারপর জবাব আসে: মিথ্যাবাদী তো তারাই। আজ এমন মানুষ কারা, আমাকে তা বলা হয়নি, আন্দাজ করতেও বলা হয়নি। আমার কাছে প্রশ্ন একটাই: আমি কোন কথাগুলো মুখস্থ করে চলেছি? যে অজুহাত বারবার দিই, নিজের যে ছবিটা অন্যদের জন্য বারবার ঠিকঠাক করি, তার কোনোটা কি হুবহু তাঁর সামনে বলতে পারব, যিনি আগে থেকেই সব জানেন?",
+    "pointsEn": [
+      "Which explanation of mine has worked on people so often that I have stopped checking whether it is true?",
+      "If I had to repeat today's conversations before Allah, which sentence would I want to take back first?",
+      "What do I feel sure I am standing on, and when did I last hold it up against the Qur'an?",
+      "Is there someone who trusts me only because I spoke well, and what do I owe them now?",
+      "When I read about people who swore falsely, does my mind go to someone else before it comes to me?"
+    ],
+    "pointsBn": [
+      "আমার কোন ব্যাখ্যাটা মানুষের কাছে এতবার চলে গেছে যে সেটা সত্য কি না, তা আর যাচাই করি না?",
+      "আজকের কথাগুলো যদি আল্লাহর সামনে আবার বলতে হতো, কোন বাক্যটা সবার আগে ফিরিয়ে নিতে চাইতাম?",
+      "কিসের উপর দাঁড়িয়ে আছি বলে আমি এত নিশ্চিত? শেষ কবে সেটা কুরআনের সঙ্গে মিলিয়ে দেখেছি?",
+      "এমন কেউ কি আছে, যে শুধু আমার গুছিয়ে বলা কথার জোরে আমাকে বিশ্বাস করে? তার প্রতি এখন আমার কী করণীয়?",
+      "মিথ্যা কসমের কথা পড়লে আমার মন কি নিজের কাছে আসার আগে অন্য কারও দিকে ছোটে?"
+    ],
+    "lessonEn": "Say nothing about yourself to people that you could not say to Allah, for a word that satisfies them changes nothing before the One who knows what is hidden.",
+    "lessonBn": "নিজের সম্পর্কে মানুষকে এমন কিছু বলবেন না, যা আল্লাহর সামনে বলতে পারবেন না। যে কথায় মানুষ সন্তুষ্ট হয়ে যায়, গোপন সবকিছু যিনি জানেন তাঁর কাছে তা কিছুই বদলায় না।"
   }
 };
 
