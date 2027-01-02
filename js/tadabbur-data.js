@@ -80677,6 +80677,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do the part that has been given to you, even while the way ahead still looks like water, and carry your fear to Allah instead of letting it decide for you.",
     "lessonBn": "সামনের পথ এখনো পানির মতো দেখালেও আপনার ভাগের কাজটুকু করুন। ভয়কে সিদ্ধান্ত নিতে না দিয়ে তা আল্লাহর কাছে নিয়ে যান।"
+  },
+  "92:21": {
+    "reflectionEn": "The surah has asked much of this giver: let the wealth go, look for no repayment, seek only the face of his Lord. Then it ends in two Arabic words: and surely he will be pleased. Pleased with what, it does not say. Many hear in it the giver's own joy when he meets his Lord and finds what was kept for him. Another reading hears his Lord being pleased with him. Both are worth hoping for. The promise is sure, but it lies ahead. Today the gift may bring no thanks, and the purse is lighter. Can I live in that gap without asking people to fill it? What I keep wanting from them, I am asked to await from Him.",
+    "reflectionBn": "এই দাতার কাছে সূরাটি অনেক কিছু চেয়েছে: সম্পদ ছেড়ে দিতে হবে, শোধের আশা রাখা যাবে না, চাইতে হবে শুধু রবের চেহারা। তারপর দুটি আরবি শব্দে কথা শেষ: আর অবশ্যই সে সন্তুষ্ট হবে। কী পেয়ে সন্তুষ্ট, তা বলা হয়নি। অনেকে এতে শোনেন দাতার নিজের আনন্দ, যেদিন সে রবের সামনে দাঁড়াবে আর দেখবে তার জন্য কী রাখা ছিল। আরেক ব্যাখ্যায় শোনা যায়, তার রব তার উপর সন্তুষ্ট হবেন। দুটোই আশা করার মতো। ওয়াদাটা নিশ্চিত, তবে সামনের দিনের। আজ হয়তো দানের বদলে একটা ধন্যবাদও জুটবে না, পকেটও হালকা হবে। মাঝের এই ফাঁকটুকু মানুষ ভরে দিক, এমন দাবি না করে কি আমি থাকতে পারি? মানুষের কাছে যা বারবার চাই, তার জন্য আমাকে অপেক্ষা করতে বলা হচ্ছে তাঁর কাছে।",
+    "pointsEn": [
+      "When a good deed of mine goes unnoticed, how long does the disappointment stay with me?",
+      "Whose approval would I find hardest to live without, and what does that tell me?",
+      "Do I give in a way that leaves the other person free, or do I expect them to stay grateful?",
+      "Am I content with what I have been given today, or always waiting for more before I will be pleased?",
+      "When did I last ask Allah to be pleased with me, and to make me pleased with what He gives?"
+    ],
+    "pointsBn": [
+      "আমার কোনো ভালো কাজ কারও চোখে না পড়লে মন খারাপটা কতদিন থাকে?",
+      "কার প্রশংসা ছাড়া চলা আমার জন্য সবচেয়ে কঠিন? তাতে আমার সম্পর্কে কী ধরা পড়ে?",
+      "আমি কি এমনভাবে দিই যে অন্য মানুষটি স্বাধীন থাকে, নাকি আশা করি সে সারাজীবন কৃতজ্ঞ হয়ে থাকবে?",
+      "আজ যা পেয়েছি তাতে কি আমি খুশি, নাকি আরও কিছু না পেলে খুশি হব না বলে বসে আছি?",
+      "শেষ কবে আল্লাহর কাছে চেয়েছি, তিনি যেন আমার উপর সন্তুষ্ট হন আর তাঁর দেওয়া জিনিসে আমাকেও সন্তুষ্ট রাখেন?"
+    ],
+    "lessonEn": "Give for your Lord's sake and leave the reward with Him; the surah ends by promising that being pleased will surely come, even if no one thanks you today.",
+    "lessonBn": "রবের জন্য দিন, প্রতিদানটা তাঁর কাছেই রেখে দিন। আজ কেউ ধন্যবাদ না দিলেও সূরাটি শেষ হয়েছে এই ওয়াদায় যে সন্তুষ্টি অবশ্যই আসবে।"
   }
 };
 

@@ -1850,5 +1850,153 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "92:21": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Promise to Finish On",
+          "bn": "ওয়াদা দিয়ে শেষ"
+        },
+        "p": [
+          {
+            "en": "Wa-la-sawfa yarda: and surely he will be pleased. Two Arabic words close the surah. Behind them stand two portraits: the most wretched one, who denied and turned away (92:15, 92:16), and the most God-fearing one, kept far from the Fire (92:17), who gives his wealth to be purified (92:18), repays no one's favour by it (92:19), and seeks only the face of his Lord (92:20). The last three of these have reflections of their own. This one stays with the promise: who will be pleased, with what, and when.",
+            "bn": "ওয়ালাসাওফা ইয়ারদা: আর অবশ্যই সে সন্তুষ্ট হবে। দুটি আরবি শব্দে সূরাটি শেষ। এর আগে আঁকা হয়েছে দুজন মানুষের ছবি। একজন চরম হতভাগা, যে অস্বীকার করেছে আর মুখ ফিরিয়ে নিয়েছে (৯২:১৫, ৯২:১৬)। অন্যজন সবচেয়ে আল্লাহভীরু, যাকে আগুন থেকে দূরে রাখা হবে (৯২:১৭)। সে পবিত্র হতে সম্পদ দেয় (৯২:১৮), তা দিয়ে কারও অনুগ্রহ শোধ করে না (৯২:১৯), চায় শুধু তার রবের চেহারা (৯২:২০)। শেষ তিনটি আয়াতের আলাদা আলোচনা আছে। এখানে কথা শুধু ওয়াদাটি নিয়ে: কে সন্তুষ্ট হবে, কী পেয়ে, আর কবে।"
+          },
+          {
+            "en": "Ibn 'Ashur explains why the surah does not stop sooner. What 92:17 told us, he says, is only that this person is saved from the punishment of the Fire. Its place called for no more than that, since it was set against 92:15, where none but the most wretched enters. So the picture is completed here with the good things made ready for him. To be spared, we may add, is not yet to be pleased. 92:17 is also two words in Arabic: there we hear what he is kept from, and here what he is brought to.",
+            "bn": "সূরাটি আরও আগে থামেনি কেন, ইবন আশুর তা বুঝিয়ে বলেন। তাঁর কথায়, ৯২:১৭ আয়াত থেকে শুধু এটুকু জানা গিয়েছিল যে এই মানুষটি আগুনের আযাব থেকে বেঁচে যাবে। সেখানে এর বেশি বলার জায়গাও ছিল না, কারণ কথাটা দাঁড়িয়েছিল ৯২:১৫ আয়াতের মুখোমুখি, যেখানে চরম হতভাগা ছাড়া কেউ ঢোকে না। তাই তার জন্য যেসব কল্যাণ তৈরি আছে, তার উল্লেখ করে ছবিটা এখানে পূর্ণ করা হলো। আমরা যোগ করতে পারি, শুধু বেঁচে গেলেই তো সন্তুষ্ট হওয়া হয় না। ৯২:১৭ আয়াতও আরবিতে দুই শব্দের। সেখানে শোনা যায় তাকে কী থেকে দূরে রাখা হবে, আর এখানে সে কী পাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Sure, and How Soon",
+          "bn": "কতটা নিশ্চিত, কত দূরে"
+        },
+        "p": [
+          {
+            "en": "Before the pleasure comes one small joined word, wa-la-sawfa. Its la is explained in two ways. Ash-Shawkani takes it as preparing for an oath: by Allah, he will surely be pleased. Al-Alusi likewise calls the sentence the answer to an oath left unspoken. Ibn 'Ashur calls it the la of beginning, which is there to stress what follows. They differ over whether an oath lies hidden in it. If it does, a surah that opened by swearing also closes that way, though that remark is ours.",
+            "bn": "সন্তুষ্টির কথা আসার আগে আছে জোড়া লাগানো ছোট একটি শব্দ, ওয়ালাসাওফা। এর 'লা' অংশটির ব্যাখ্যা দুই রকম। শাওকানীর মতে এটি কসমের ভূমিকা: আল্লাহর কসম, সে অবশ্যই সন্তুষ্ট হবে। আলূসীও বাক্যটিকে বলেন একটি না-বলা কসমের জবাব। ইবন আশুর একে বলেন বাক্য শুরুর 'লা', যার কাজ পরের কথায় জোর দেওয়া। তাঁদের মতভেদ এখানে: ভেতরে কোনো কসম লুকিয়ে আছে কি না। থাকলে বলতে হয়, যে সূরা কসম দিয়ে শুরু, তার শেষও কসমে। অবশ্য এ মন্তব্য আমাদের।"
+          },
+          {
+            "en": "Sawfa points ahead. For Ibn 'Ashur it makes the promise certain in time to come, as when Ya'qub (AS) tells his sons in 12:98 that he will ask his Lord to forgive them; and Ibn 'Ashur hears in it a pleasure that keeps on through the long ages of the future. Al-Biqa'i hears both the certainty and the wait. It is a promise that cannot be broken, he says, and it is kept after a time of lowliness, which is what this particle of delay hints at.",
+            "bn": "সাওফা শব্দটি সামনের দিকে আঙুল তোলে। ইবন আশুরের কথায়, এটি ভবিষ্যতের ওয়াদাকে নিশ্চিত করে। যেমন ১২:৯৮ আয়াতে ইয়াকুব (আঃ) ছেলেদের বলেন, তিনি তাদের জন্য রবের কাছে মাফ চাইবেন। শব্দটিতে ইবন আশুর এমন এক সন্তুষ্টিও শোনেন, যা ভবিষ্যতের দীর্ঘ কাল জুড়ে চলতেই থাকে। বিকাঈ শোনেন নিশ্চয়তা আর অপেক্ষা দুটোই। তিনি বলেন, এ ওয়াদার কোনো খেলাপ নেই। তবে তা পূরণ হবে কিছুকাল নত অবস্থায় থাকার পরে, আর দেরি বোঝানো এই শব্দটিই সেদিকে ইশারা করে।"
+          },
+          {
+            "en": "So the word tells a giver two things at once: this is sure, and this is not yet. It does not promise an easy life here; several commentaries place the pleasure in the Hereafter or in the Garden. Between the gift and the pleasure lies a stretch of ordinary days in which there may be nothing to show for it. A day with no visible return is no sign that the gift was lost. That last thought is our own, drawn from the two readings above.",
+            "bn": "তাহলে শব্দটি দাতাকে একসঙ্গে দুটি কথা জানায়: এটা নিশ্চিত, আর এটা এখনই নয়। দুনিয়ার জীবন সহজ হবে, এমন ওয়াদা এতে নেই। কয়েকটি তাফসীরে এই সন্তুষ্টির জায়গা আখিরাত বা জান্নাত। দান আর সন্তুষ্টির মাঝখানে পড়ে থাকে সাধারণ অনেকগুলো দিন, যখন দেখানোর মতো হয়তো কিছুই হাতে থাকবে না। কোনো একটা দিন চোখে পড়ার মতো প্রতিদান ছাড়া কেটে গেলে ধরে নেওয়ার কারণ নেই যে দানটা হারিয়ে গেছে। শেষের এই ভাবনাটুকু আমাদের, উপরের দুটি ব্যাখ্যা থেকে নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was Kept for Him",
+          "bn": "তার জন্য যা জমা ছিল"
+        },
+        "p": [
+          {
+            "en": "Most of the commentators read here take the one who is pleased to be the giver himself. At-Tabari puts it in one sentence: this man, who gives his wealth in the rights of Allah and purifies himself, will be pleased with what Allah rewards him with in the Hereafter, in exchange for what he gave in this world in His path, when he meets his Lord. In 92:19 he looked for no return from people. A return was there all the same, and it was with his Lord.",
+            "bn": "এখানে যাঁদের তাফসীর পড়া হয়েছে, তাঁদের বেশির ভাগের মতে যে সন্তুষ্ট হবে সে দাতা নিজেই। তাবারী একটি বাক্যে বলেন: যে মানুষ আল্লাহর হক আদায়ে সম্পদ দেয় আর পবিত্র হয়, সে তার রবের সঙ্গে দেখা হওয়ার সময় সন্তুষ্ট হবে। দুনিয়ায় আল্লাহর পথে সে যা দিয়েছিল, তার বদলে আখিরাতে আল্লাহ যে প্রতিদান দেবেন, তা পেয়েই এই সন্তুষ্টি। ৯২:১৯ আয়াতে সে মানুষের কাছে কোনো প্রতিদান খোঁজেনি। প্রতিদান তবু ছিল, আর তা ছিল তার রবের কাছে।"
+          },
+          {
+            "en": "Others say more about the reward. Al-Baghawi names the Garden and honour, given in the Hereafter as recompense for what he did. As-Sa'di speaks of many kinds of honours and rewards. Al-Qurtubi says Allah will give him in the Garden what pleases him, because He gives him many times over what he spent. Az-Zamakhshari calls it the promise of a reward that will please him and cool his eye. Ibn Kathir leaves the gift unnamed and says only that whoever has these qualities will be pleased.",
+            "bn": "প্রতিদানটি কেমন, অন্যরা তা আরেকটু খুলে বলেন। বাগাভী বলেন জান্নাত ও সম্মানের কথা, যা আখিরাতে তার কাজের প্রতিদান হিসেবে দেওয়া হবে। সা'দী বলেন নানা রকমের সম্মান ও সওয়াবের কথা। কুরতুবীর মতে আল্লাহ জান্নাতে তাকে খুশি হওয়ার মতো জিনিস দেবেন, কারণ সে যা খরচ করেছে তিনি তাকে দেবেন তার বহু গুণ। যামাখশারীর ভাষায় এ এমন সওয়াবের ওয়াদা, যা তাকে সন্তুষ্ট করবে আর তার চোখ জুড়াবে। ইবন কাসীর পুরস্কারের নাম নেন না। শুধু বলেন, এসব গুণ যার মধ্যে আছে সে সন্তুষ্ট হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Pleased One Is Allah",
+          "bn": "যদি সন্তুষ্টি হয় আল্লাহর"
+        },
+        "p": [
+          {
+            "en": "The verb yarda carries its subject inside itself and names nobody. Ar-Razi first gives the reading above, that Allah will please him in the Hereafter with His reward. Then he adds, in my view there is another way to take it. The man spent only in search of Allah's good pleasure, and Allah will surely be pleased with him. Ar-Razi holds this to be greater than the first, and gives his reason: that Allah is pleased with His servant is more perfect for the servant than his own being pleased with his Lord.",
+            "bn": "ইয়ারদা ক্রিয়াটির কর্তা তার ভেতরেই থাকে, আলাদা করে কারও নাম বলা নেই। রাযী প্রথমে উপরের ব্যাখ্যাটিই দেন: আল্লাহ আখিরাতে তাঁর প্রতিদান দিয়ে তাকে সন্তুষ্ট করবেন। তারপর বলেন, আমার মতে এর আরেকটি দিক আছে। মানুষটি খরচ করেছে কেবল আল্লাহর সন্তুষ্টির খোঁজে, আর আল্লাহ অবশ্যই তার উপর সন্তুষ্ট হবেন। রাযীর কাছে এটি প্রথমটির চেয়ে বড়। কারণটাও তিনি বলেন: বান্দা তার রবের উপর সন্তুষ্ট, এর চেয়ে আল্লাহ তাঁর বান্দার উপর সন্তুষ্ট, এটাই বান্দার জন্য বেশি পূর্ণতার।"
+          },
+          {
+            "en": "Both have to come about, he concludes, as Allah says in 89:28: well pleased, and well pleasing. That pair of words has its own place in the reflection on 89:27 to 89:30. On 92:20 several commentators speak of seeking His pleasure, and Ibn Kathir of the hope of seeing Him. On ar-Razi's reading, the pleasure the giver sought there is what he is promised here.",
+            "bn": "রাযীর শেষ কথা, দুটোই ঘটতে হবে, যেমন আল্লাহ ৮৯:২৮ আয়াতে বলেছেন: সন্তুষ্ট হয়ে, সন্তোষভাজন হয়ে। এ দুটি শব্দের আলোচনা আছে ৮৯:২৭ থেকে ৮৯:৩০ আয়াতের আলোচনায়। ৯২:২০ আয়াতে কয়েকজন তাফসীরকার তাঁর সন্তুষ্টি খোঁজার কথা বলেন, আর ইবন কাসীর বলেন তাঁকে দেখতে পাওয়ার আশার কথা। রাযীর ব্যাখ্যা ধরলে দাতা সেখানে যে সন্তুষ্টি খুঁজেছিল, এখানে তাকে তারই ওয়াদা দেওয়া হচ্ছে।"
+          },
+          {
+            "en": "Al-Alusi quotes this from ar-Razi and prefers the other side. The pronoun goes back to the most God-fearing one, he says, since he is the one being spoken of, and the first reading is the apparent one. As for what ar-Razi drew from 89:28, al-Alusi does not think it is the only way to take that verse. So the two views remain, most of the commentators reading it of the giver, and no side is taken here. On neither view does he go away with nothing.",
+            "bn": "আলূসী রাযীর এ কথা উদ্ধৃত করে অন্য দিকটাকেই এগিয়ে রাখেন। তাঁর মতে সর্বনামটি ফিরে যায় সবচেয়ে আল্লাহভীরু মানুষটির দিকে, কারণ কথা হচ্ছে তাকে নিয়েই, আর প্রথম ব্যাখ্যাটিই বাহ্যত স্পষ্ট। রাযী ৮৯:২৮ আয়াত থেকে যা টেনেছেন, আলূসীর মতে সেটাই ওই আয়াতের একমাত্র অর্থ নয়। তাই দুটি মতই রইল। বেশির ভাগ তাফসীরকার কথাটা দাতার বলেই ধরেন, আর এ লেখা কোনো পক্ষ নিচ্ছে না। কোনো মতেই দাতা খালি হাতে ফেরে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Plenty, or a Contented Heart",
+          "bn": "প্রাচুর্য, নাকি তৃপ্ত মন"
+        },
+        "p": [
+          {
+            "en": "Al-Mawardi asks something else: what is it that makes him pleased? The verse, he says, may carry two answers. In the first, he is pleased with what he has been given because it is so ample. In the second, he is pleased with it because of his own contentment, qana'a; and al-Mawardi adds the reason, that a person who is content without being given anything is the more obedient to Allah. He names no one for either answer and does not choose.",
+            "bn": "মাওয়ার্দীর প্রশ্নটা অন্য: কীসের কারণে সে সন্তুষ্ট হবে? তিনি বলেন, আয়াতটিতে দুটি উত্তরের সম্ভাবনা আছে। প্রথমটিতে, তাকে যা দেওয়া হয়েছে তা এত প্রচুর বলে সে খুশি। দ্বিতীয়টিতে সে খুশি তার নিজের কানাআতের কারণে, মানে অল্পে তুষ্ট থাকার গুণে। এর কারণও মাওয়ার্দী জানান: কিছু না পেয়েও যে তুষ্ট থাকে, সে আল্লাহর বেশি অনুগত। কোনো উত্তরের পাশেই তিনি কারও নাম দেননি, দুটির মধ্যে কোনোটি বেছেও নেননি।"
+          },
+          {
+            "en": "The first answer looks at the gift, the second at the person who receives it. Two people can be handed the same thing, and only one of them is satisfied. This giver, we may add, has had some practice. He let go of wealth and asked no one for anything back, and whoever can do that has already begun to loosen the link between having and being happy. On the second answer, then, being pleased can be learned here, a little at a time.",
+            "bn": "প্রথম উত্তরের নজর দানের দিকে, দ্বিতীয়টির নজর যে পাচ্ছে তার দিকে। দুজনের হাতে একই জিনিস দিলেও অনেক সময় খুশি হয় শুধু একজন। আমাদের মনে হয়, এই দাতার কিছুটা অভ্যাস আগেই হয়ে গেছে। সে সম্পদ ছেড়েছে, কারও কাছে কিছু ফেরতও চায়নি। যে এটা পারে, 'হাতে থাকলে তবেই সুখ' এই বাঁধন তার ভেতরে আলগা হতে শুরু করেছে। তাই দ্বিতীয় উত্তরটি ধরলে সন্তুষ্ট হতে এখানে থেকেই একটু একটু করে শেখা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Gift Without a List",
+          "bn": "যে দানের তালিকা নেই"
+        },
+        "p": [
+          {
+            "en": "What exactly will please him? The verse gives no list. Ibn 'Ashur counts the sentence among the jawami' al-kalim, few words that gather much, because everything that people could wish for comes in under it. Al-Alusi calls it a generous promise that he will reach all he is seeking, in the most complete and beautiful way, since only then does being pleased truly come about. As we read it, this promise is measured by the person being pleased, and not by a number of things.",
+            "bn": "ঠিক কী পেয়ে সে সন্তুষ্ট হবে? আয়াতে কোনো তালিকা নেই। ইবন আশুর বাক্যটিকে জাওয়ামিউল কালিমের মধ্যে ধরেন, মানে অল্প কথায় অনেক অর্থ। কারণ মানুষ যা কিছু চাইতে পারে, সবই এর ভেতরে পড়ে। আলূসীর ভাষায় এ এক উদার ওয়াদা: সে যা চায় তার সবটুকুই পাবে, সবচেয়ে পূর্ণ ও সুন্দরভাবে, কারণ সন্তুষ্টি সত্যি সত্যি আসে তখনই। আমরা যেভাবে পড়ি, এ ওয়াদার মাপ জিনিসের সংখ্যায় নয়, মানুষটির সন্তুষ্ট হওয়ায়।"
+          },
+          {
+            "en": "The next surah opens a promise with the same word, this time to the Prophet ﷺ: your Lord will give you, and you will be pleased (93:5). Ar-Razi sets the two verses side by side. What was promised to him there is followed in the reflection on 93:3 to 93:5, and his rank is his own. As we read it, only the shape of the promise is shared. There the Giver is named, and here the verb stands by itself, which is part of why the question of who is pleased could be asked at all.",
+            "bn": "পরের সূরায় একই শব্দে আরেকটি ওয়াদা শুরু হয়, এবার নবী ﷺ-এর জন্য: আপনার রব আপনাকে দেবেন, আর আপনি সন্তুষ্ট হবেন (৯৩:৫)। রাযী আয়াত দুটিকে পাশাপাশি রাখেন। সেখানে নবীজি ﷺ-কে কীসের ওয়াদা দেওয়া হয়েছিল, তা আছে ৯৩:৩ থেকে ৯৩:৫ আয়াতের আলোচনায়। তাঁর মর্যাদা তাঁরই। আমরা যেভাবে পড়ি, মিলটা শুধু ওয়াদার গড়নে। সেখানে দাতা হিসেবে রবের নাম আছে, এখানে ক্রিয়াটি একা দাঁড়িয়ে। কে সন্তুষ্ট হবেন, সে প্রশ্ন যে তোলা গেছে, তার একটা কারণ এটাই।"
+          },
+          {
+            "en": "A general narration, not tied to this verse, is in Sahih al-Bukhari (6549), from Abu Sa'id al-Khudri (RA): the Prophet ﷺ tells that Allah will ask the people of Paradise whether they are pleased, and will then give them something better than what they have, His own pleasure. Its wording is in the reflection on 43:68. It does not decide between ar-Razi and al-Alusi, but, as we read it, both kinds of pleasure stand in one scene: people pleased with what they were given, and Allah pleased with them.",
+            "bn": "সাধারণ একটি বর্ণনা আছে সহীহ বুখারীতে (৬৫৪৯), আবু সাঈদ খুদরী (রাঃ) থেকে, যা এ আয়াতের সঙ্গে বাঁধা নয়। নবী ﷺ জানান, আল্লাহ জান্নাতবাসীদের জিজ্ঞেস করবেন তারা সন্তুষ্ট কি না। তারপর তারা যা পেয়েছে তার চেয়েও উত্তম একটি জিনিস দেবেন, তাঁর নিজের সন্তুষ্টি। পুরো বর্ণনাটি আছে ৪৩:৬৮ আয়াতের আলোচনায়। রাযী আর আলূসীর মতভেদ এতে মেটে না, তবে আমরা যেভাবে পড়ি, একই দৃশ্যে দুই রকম সন্তুষ্টিই আছে: মানুষ যা পেয়েছে তাতে সন্তুষ্ট, আর আল্লাহ তাদের উপর সন্তুষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question From Bilal",
+          "bn": "বিলালের একটি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Most hold that the surah came down about Abu Bakr (RA), al-Qurtubi says under this verse. He also relays, from 'Ata' through ath-Tha'labi, another account, about Abu d-Dahdah (RA) and a palm tree. He grades none of these reports. The freeing of Bilal (RA) and others is told in the reflections on 92:20 and 92:7. Ma'arif al-Qur'an, which calls the link with Abu Bakr (RA) confirmed, draws out what it means for this last verse: splendid news and an honour, given to him while he was still in this world.",
+            "bn": "কুরতুবী এ আয়াতের নিচে বলেন, বেশির ভাগের মতে সূরাটি নাযিল হয়েছে আবু বকর (রাঃ)-কে নিয়ে। সা'লাবীর মাধ্যমে আতা থেকে তিনি আরেকটি বর্ণনাও আনেন, আবুদ দাহদাহ (রাঃ) আর একটি খেজুরগাছ নিয়ে। এসব বর্ণনার কোনোটিরই মান তিনি জানাননি। বিলাল (রাঃ) ও অন্যদের মুক্ত করার কাহিনি আছে ৯২:২০ আর ৯২:৭ আয়াতের আলোচনায়। মাআরিফুল কুরআনের মতে আবু বকর (রাঃ)-এর সঙ্গে এ সম্পর্ক প্রমাণিত। এই শেষ আয়াতের জন্য তার মানে কী, তা-ও সেখানে আছে: তাঁর জন্য এ ছিল বিরাট সুসংবাদ আর এক সম্মান, যা দুনিয়ায় থাকতেই তাঁকে দেওয়া হয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi also lets Bilal (RA) speak. When Abu Bakr (RA) bought him, to rescue him from torment as al-Biqa'i relays, Bilal asked whether it was for Abu Bakr's own work or for Allah's. For Allah's, came the answer. Then leave me to Allah's work, he said, and he was freed. Close to this is a report in Sahih al-Bukhari (3755), from Qays, which does not mention the surah or say when the words were spoken: Bilal said to Abu Bakr, \"If you have bought me for yourself then keep me (for yourself), but if you have bought me for Allah's Sake, then leave me for Allah's Work.\"",
+            "bn": "কুরতুবী বিলাল (রাঃ)-এর মুখের কথাও আনেন। বিকাঈর বর্ণনায়, আবু বকর (রাঃ) তাঁকে কিনেছিলেন নির্যাতন থেকে উদ্ধার করতে। কুরতুবী জানান, বিলাল জানতে চাইলেন, কেনাটা কি আবু বকরের নিজের কাজের জন্য, নাকি আল্লাহর কাজের জন্য? উত্তর এল, আল্লাহর কাজের জন্য। তিনি বললেন, তবে আমাকে আল্লাহর কাজের জন্য ছেড়ে দিন। তারপর তিনি মুক্ত হলেন। এর কাছাকাছি একটি বর্ণনা আছে সহীহ বুখারীতে (৩৭৫৫), কায়স থেকে। তাতে সূরাটির উল্লেখ নেই, কথাটা কখন বলা হয়েছিল তা-ও নেই। বিলাল আবু বকরকে বললেন, \"আপনি যদি আমাকে নিজের জন্যই কিনে থাকেন, তবে আমাকে রেখে দিন। আর যদি আল্লাহর জন্যই কিনে থাকেন, তবে আমাকে আল্লাহর কাজের জন্য ছেড়ে দিন।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "As we read it, he speaks as a man with his own work to do for Allah, and his question tests a gift from the receiver's side. If it was for Allah, the receiver is free. No one can demand that he stay near, or serve, or keep saying thank you. A giver who waits for his Lord to please him, or to be pleased with him, has no need to collect that pleasure from the person he helped. The life of Bilal (RA) is told among the Companions, and how 'Umar (RA) later spoke of these two men in the reflection on 46:11.",
+            "bn": "আমাদের চোখে, তিনি কথা বলছেন এমন একজন মানুষ হিসেবে, আল্লাহর জন্য যাঁর নিজের কাজ আছে। তাঁর প্রশ্ন দানকে যাচাই করে যে পেয়েছে তার দিক থেকে। দান যদি আল্লাহর জন্য হয়, তবে যে পেল সে মুক্ত। সে কাছে থাকুক, সেবা করুক, বারবার ধন্যবাদ দিক, এমন দাবি কেউ করতে পারে না। যে দাতা অপেক্ষায় আছে তার রব তাকে সন্তুষ্ট করবেন, কিংবা তার উপর সন্তুষ্ট হবেন, সাহায্য পাওয়া মানুষটির কাছ থেকে সেই সন্তুষ্টি আদায় করার দরকার তার নেই। বিলাল (রাঃ)-এর জীবনের কথা আছে সাহাবীদের অংশে। উমর (রাঃ) পরে এই দুজনকে নিয়ে কী বলতেন, তা আছে ৪৬:১১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Open to Any Such Giver",
+          "bn": "এমন যে কোনো দাতার জন্য"
+        },
+        "p": [
+          {
+            "en": "The promise does not stop with one man. Ibn Kathir says Abu Bakr (RA) is certainly included and has the best claim in the community to these verses, but their wording is general. The Jalalayn says the verse takes in whoever does as he did. What it is tied to is a set of qualities, and only Allah knows in whom they are true. So it gives no one leave to declare which living person is the pleased one and which the wretched, and it licenses nothing against any living person or community.",
+            "bn": "ওয়াদাটি একজন মানুষে এসে থেমে যায় না। ইবন কাসীর বলেন, আবু বকর (রাঃ) নিঃসন্দেহে এর মধ্যে আছেন, উম্মতের মধ্যে এসব আয়াতের সবচেয়ে বড় হকদারও তিনি, তবে শব্দগুলো সবার জন্য খোলা। জালালাইন বলে, তাঁর মতো কাজ যে করবে, আয়াতটি তাকেও শামিল করে। ওয়াদাটি বাঁধা কিছু গুণের সঙ্গে, আর সেগুলো কার মধ্যে সত্যি আছে তা জানেন কেবল আল্লাহ। তাই জীবিত কোন মানুষ সন্তুষ্টদের একজন আর কে হতভাগা, তা ঘোষণা করার অনুমতি এ আয়াত কাউকে দেয় না। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধেও কোনো কিছুর অনুমতি দেয় না।"
+          },
+          {
+            "en": "Al-Biqa'i notices that the end of the surah returns to its beginning. 92:4 said that people's strivings are diverse, and now this giver's striving stands as far as can be from that of the most wretched one. A practice of our own for this week: give something, which need not be money (see 92:5), to a person who cannot thank you, or who will never know it was you. When the wish to be thanked rises, answer it with the two words of this verse. Then ask Allah for both things, that He be pleased with you and that He make you pleased.",
+            "bn": "বিকাঈ খেয়াল করেন, সূরার শেষটা ফিরে আসে তার শুরুতে। ৯২:৪ আয়াত বলেছিল, মানুষের চেষ্টা নানা রকমের। এখন দেখা গেল, এই দাতার চেষ্টা আর চরম হতভাগার চেষ্টার মধ্যে যতদূর সম্ভব ততটাই ফারাক। এ সপ্তাহের জন্য আমাদের একটি পরামর্শ: এমন কাউকে কিছু দিন (টাকাই হতে হবে তা নয়, ৯২:৫ আয়াতের আলোচনা দেখুন), যে আপনাকে ধন্যবাদ দিতে পারবে না, কিংবা কোনোদিন জানবেই না যে আপনি দিয়েছেন। ধন্যবাদ পাওয়ার ইচ্ছা মাথা তুললে এ আয়াতের দুটি শব্দ দিয়ে তার জবাব দিন। তারপর আল্লাহর কাছে দুটোই চান: তিনি যেন আপনার উপর সন্তুষ্ট হন, আর আপনাকেও সন্তুষ্ট করেন।"
+          }
+        ]
+      }
+    ]
   }
 });
