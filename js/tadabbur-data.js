@@ -81417,6 +81417,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let what happened to others reach your own conduct: when you pass the remains of a life gone wrong, judge no one, and change one thing in yourself while you can.",
     "lessonBn": "অন্যের পরিণতি থেকে নিজের চলাফেরার শিক্ষা নিন। কারও ভেঙে পড়া জীবনের পাশ দিয়ে গেলে তার বিচার করবেন না, সময় থাকতে নিজের একটা কিছু শুধরে নিন।"
+  },
+  "36:32": {
+    "reflectionEn": "The verse before this one says that those who are gone do not come back. Someone might think the matter is closed: a life ends, its wrongs and its kindnesses end with it, and nobody asks again. Then come six short words: all of them, together, will be brought before Us. Not one group while another slips away. I will be there too. I have things I hope will be asked about gently, and good that no one saw. Both are safe with Him. He does not wrong anyone by the weight of a speck, and He multiplies what is good. So the thought that I will stand there can frighten me and steady me at once. What would I like to have with me when I am brought?",
+    "reflectionBn": "আগের আয়াত বলেছে, যারা চলে গেছে তারা আর ফিরে আসে না। কারও মনে হতে পারে, তাহলে তো সব চুকে গেল। জীবন শেষ, সঙ্গে শেষ তার অন্যায় আর তার দয়া, কেউ আর কিছু জিজ্ঞেস করবে না। তখনই আসে ছোট ছয়টি শব্দ: সবাইকে, একসঙ্গে, আমার সামনে হাজির করা হবে। একদল আসবে আর আরেক দল ফসকে যাবে, এমন নয়। আমিও থাকব সেখানে। আমার এমন কিছু আছে, যার হিসাব সহজ হোক বলে আশা করি। এমন ভালো কাজও আছে, যা কেউ দেখেনি। দুটোই তাঁর কাছে সুরক্ষিত। তিনি কারও উপর কণা পরিমাণ জুলুম করেন না, আর ভালো কাজকে বাড়িয়ে দেন। তাই সেখানে দাঁড়ানোর কথা ভাবলে ভয় হয়, আবার মনও স্থির হয়। যেদিন আমাকে হাজির করা হবে, সেদিন সঙ্গে কী থাকলে আমার ভালো লাগবে?",
+    "pointsEn": [
+      "Is there something I have quietly treated as over, only because nobody is left who would ask me about it?",
+      "Which wrong done to me could I stop carrying alone, knowing that everyone will be brought before Allah?",
+      "What good have I done that no one noticed, and can I be content that He did?",
+      "If I picture everyone I know standing there together, whom would I want to have made peace with first?",
+      "What one thing could I begin today that I would be glad to find with me on that Day?"
+    ],
+    "pointsBn": [
+      "এমন কিছু কি আছে, যা আমি চুপচাপ চুকে গেছে বলে ধরে নিয়েছি, শুধু এ কারণে যে জিজ্ঞেস করার মতো কেউ আর নেই?",
+      "সবাইকে আল্লাহর সামনে হাজির করা হবে, এ কথা জানার পর আমার উপর হওয়া কোন অন্যায়ের বোঝা আমি আর একা না বইলেও পারি?",
+      "আমার কোন ভালো কাজ কারও চোখে পড়েনি? আল্লাহ দেখেছেন, এটুকুতেই কি আমি সন্তুষ্ট থাকতে পারি?",
+      "চেনা মানুষ সবাই সেখানে একসঙ্গে দাঁড়িয়ে আছে, এমন ভাবলে কার সঙ্গে সবার আগে মিটমাট করে নিতে মন চায়?",
+      "আজ কোন একটা কাজ শুরু করতে পারি, যা সেদিন নিজের সঙ্গে পেলে খুশি হব?"
+    ],
+    "lessonEn": "Nobody is lost to Allah and nobody slips past Him. Live as one who will be brought before a Judge who wrongs no one and multiplies every good deed.",
+    "lessonBn": "আল্লাহর কাছে কেউ হারায় না, কেউ তাঁকে এড়িয়েও যায় না। এমনভাবে চলুন, যেন আপনাকে হাজির হতে হবে এমন বিচারকের সামনে, যিনি কারও উপর জুলুম করেন না আর প্রতিটি ভালো কাজ বাড়িয়ে দেন।"
   }
 };
 

@@ -2643,6 +2643,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "36:32": {
+    "sections": [
+      {
+        "h": {
+          "en": "Absence Is Not the End",
+          "bn": "ফেরে না, কিন্তু শেষও নয়"
+        },
+        "p": [
+          {
+            "en": "Wa in kullun lamma jami'un ladayna muhdarun: and all of them, together, will be brought before Us. Six Arabic words follow straight on from a verse about absence. 36:31 asked the listeners whether they had not seen how many generations were destroyed before them, and that they do not return to them. The reflection on 36:31 tells who those generations were and which return is denied. This verse starts from there with a plain wa, and.",
+            "bn": "ওয়া ইন কুল্লুন লাম্মা জামীউন লাদাইনা মুহদারূন: আর তাদের সবাইকে, একসঙ্গে, আমার সামনে হাজির করা হবে। আরবিতে ছয়টি শব্দ, এসেছে এমন এক আয়াতের ঠিক পরে যার বিষয় অনুপস্থিতি। ৩৬:৩১ আয়াত শ্রোতাদের জিজ্ঞেস করেছিল, তারা কি দেখেনি, তাদের আগে কত প্রজন্ম ধ্বংস হয়েছে, আর তারা এদের কাছে ফিরে আসে না? সেই প্রজন্ম কারা, আর কোন ফেরার কথা নাকচ করা হলো, তা ৩৬:৩১ আয়াতের আলোচনায় আছে। এই আয়াত সেখান থেকেই শুরু হয় ছোট্ট একটি 'ওয়া' দিয়ে, মানে 'আর'।"
+          },
+          {
+            "en": "Ibn 'Ashur thinks that small joining word does careful work. In his view the verse is an ihtiras, a guard against misunderstanding. The first listeners did not believe in the resurrection, and they might have taken they do not return to them as support for their own view. So the next sentence closes that door at once. Ar-Razi reads the wa as setting one statement beside another, as though He were saying: I have made clear to you what I mentioned, and I make clear that all will be brought before Us.",
+            "bn": "ইবন আশুর মনে করেন, এই ছোট সংযোগটুকু খুব সতর্ক একটা কাজ করছে। তাঁর মতে আয়াতটি একটি ইহতিরাস, ভুল বোঝা ঠেকানোর ব্যবস্থা। প্রথম শ্রোতারা পুনরুত্থান মানত না। 'তারা এদের কাছে ফিরে আসে না' শুনে তারা ভাবতে পারত, কথাটা তাদের বিশ্বাসেরই পক্ষে গেল। পরের বাক্য তাই সঙ্গে সঙ্গে সে পথ বন্ধ করে দেয়। রাযীর কাছে এই 'ওয়া' একটি বক্তব্যের পাশে আরেকটি বক্তব্য বসায়। যেন বলা হচ্ছে: যা উল্লেখ করেছি তা আপনাকে স্পষ্ট করে দিয়েছি, আর এটাও স্পষ্ট করছি যে সবাইকে আমার সামনে হাজির করা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Lines on Death and Rest",
+          "bn": "মৃত্যুই যদি বিশ্রাম হতো"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi draws out what the two verses say together. Having made the destruction clear, he writes, Allah makes clear that whoever He destroyed has not simply been left. After it come a gathering, a reckoning, detention and punishment; had the destroyed been left alone, death would have been a rest for them. He then quotes two lines without naming the poet: \"If we, once dead, were simply left, death would be rest for all who live; but when we die we are raised again, and then are asked about everything.\" (our translation)",
+            "bn": "দুই আয়াত মিলে কী বলছে, রাযী তা খুলে দেখান। তিনি লেখেন, ধ্বংসের কথা স্পষ্ট করার পর আল্লাহ জানিয়ে দিলেন, যাকে তিনি ধ্বংস করেছেন তাকে এমনি ছেড়ে দেওয়া হয়নি। এর পরে আছে একত্র করা, হিসাব, আটক আর শাস্তি। ধ্বংসপ্রাপ্তদের যদি ছেড়ে দেওয়া হতো, মৃত্যু তাদের জন্য বিশ্রামই হয়ে যেত। তারপর কবির নাম না বলে তিনি দুটি চরণ আনেন: \"মরে গেলে আমাদের যদি ছেড়েই দেওয়া হতো, মৃত্যু হতো প্রতিটি জীবিতের বিশ্রাম। কিন্তু মরলে আমাদের আবার ওঠানো হয়, আর তারপর জিজ্ঞেস করা হয় সবকিছু নিয়ে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "His words are about the destroyed generations of 36:31, and they are not a comment on anyone's grief or on any person who has died. What they take away is the idea that dying settles an account. For a reader, that cuts two ways. Nobody escapes an unanswered wrong by reaching the end of life. And nobody who was wronged, and died with no one to take their side, has been forgotten. The grave is not where the matter closes, for either of them.",
+            "bn": "রাযীর কথাগুলো ৩৬:৩১ আয়াতের সেই ধ্বংস হওয়া প্রজন্মগুলো নিয়ে। কারও শোক নিয়ে বা কোনো মৃত মানুষকে নিয়ে এটি মন্তব্য নয়। কথাগুলো শুধু এই ধারণাটা সরিয়ে দেয় যে মরে গেলেই হিসাব চুকে যায়। পাঠকের জন্য এর দুটো দিক আছে। জীবন ফুরিয়ে গেল বলে কেউ অন্যায়ের জবাব এড়িয়ে যেতে পারে না। আবার যার উপর জুলুম হয়েছে, যে মারা গেছে অথচ পাশে দাঁড়ানোর কেউ ছিল না, তাকেও ভুলে যাওয়া হয়নি। দুজনের কারও বেলাতেই কবরে এসে ব্যাপারটা শেষ হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Wide Is Kullun?",
+          "bn": "কুল্লুন কত দূর ছড়ায়"
+        },
+        "p": [
+          {
+            "en": "Kullun means all, or each, and the verse does not say all of whom. Az-Zamakhshari and Ibn 'Ashur both note that the tanwin, the doubled vowel at the end of the word, stands in place of a noun left unsaid. Ibn 'Ashur offers two ways to fill the gap: all the generations, or all who have been mentioned, both those generations and the people being addressed. On the second, the listeners who were asked to look at others find that they are in the sentence themselves.",
+            "bn": "কুল্লুন মানে সব, বা প্রত্যেকে। কিন্তু কাদের সবাই, আয়াত তা বলে দেয় না। যামাখশারী আর ইবন আশুর দুজনেই বলেন, শব্দের শেষের তানবীন বসেছে একটি না-বলা বিশেষ্যের জায়গায়। সেই ফাঁকা জায়গা ভরার দুটি পথ দেখান ইবন আশুর: সব প্রজন্ম, অথবা যাদের কথা এসেছে তাদের সবাই, মানে সেই প্রজন্মগুলো আর যাদের সম্বোধন করা হচ্ছে তারাও। দ্বিতীয় পথ ধরলে, যে শ্রোতাদের অন্যদের দিকে তাকাতে বলা হয়েছিল, তারা দেখে বাক্যটির ভেতরে তারা নিজেরাও আছে।"
+          },
+          {
+            "en": "The other commentaries do not stop at the destroyed either. At-Tabari: all these generations that We destroyed, those We did not destroy, and others besides them, will all be brought before Us on the Day of Resurrection. From Qatada he brings one short gloss, that they are so on the Day of Resurrection. Ibn Kathir has all the nations, past and still to come. Al-Muyassar has these generations and others. Tantawi writes that there is no nation or group, earlier or later, whose return is not to Him.",
+            "bn": "অন্য তাফসীরকারেরাও শুধু ধ্বংসপ্রাপ্তদের মধ্যে থেমে থাকেন না। তাবারী বলেন: যেসব প্রজন্মকে আমি ধ্বংস করেছি, যাদের ধ্বংস করিনি, আর তাদের ছাড়া অন্যরাও, কিয়ামতের দিন সবাইকে আমার সামনে হাজির করা হবে। কাতাদা থেকে তিনি ছোট একটি ব্যাখ্যা আনেন: তারা এমন হবে কিয়ামতের দিন। ইবন কাসীরের কথায়, অতীতের আর সামনে যারা আসবে এমন সব জাতি। মুয়াসসার বলে, এই প্রজন্মগুলো আর অন্যরা। তানতাবী লেখেন, আগের বা পরের এমন কোনো জাতি বা দল নেই, যার ফেরার জায়গা তিনি নন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Lam That Prevents a Mistake",
+          "bn": "যে লাম ভুল হতে দেয় না"
+        },
+        "p": [
+          {
+            "en": "The third word is recited in two ways, with the mim light, lama, or doubled, lamma. At-Tabari gives the light form to the reciters of Madinah and Basra in general and some of Kufa, and the doubled form to the reciters of Kufa in general. Al-Qurtubi names Ibn 'Amir, 'Asim and Hamza for the doubled form and leaves the light form to the rest. Ibn 'Ashur adds Abu Ja'far to those three, while al-Baghawi names Abu Ja'far for the doubling only in the similar verse of Surat at-Tariq, 86:4.",
+            "bn": "তৃতীয় শব্দটি দুইভাবে পড়া হয়: হালকা মীমে 'লামা', আর তাশদীদ দিয়ে 'লাম্মা'। তাবারীর হিসাবে হালকা পাঠ মদীনা ও বসরার কারীদের সাধারণ পাঠ, কূফারও কয়েকজনের। আর তাশদীদের পাঠ কূফার কারীদের সাধারণ পাঠ। কুরতুবী তাশদীদের পাঠে নাম দেন ইবন আমির, আসিম ও হামযার, আর বাকিদের রাখেন হালকা পাঠে। ইবন আশুর এই তিনজনের সঙ্গে আবু জাফরকেও যোগ করেন। বাগাভী কিন্তু আবু জাফরের তাশদীদের কথা বলেন শুধু সূরা তারিকের কাছাকাছি গড়নের আয়াতে, ৮৬:৪-এ।"
+          },
+          {
+            "en": "On the light reading, the in joined to the opening wa is a shortened form of inna, which affirms. Here lies a risk, because Arabic also has an in that means not. Al-Qurtubi, ar-Razi, al-Baydawi and Ibn 'Ashur all explain the lam of lama as the letter that tells the two apart. Ibn 'Ashur gives the reason: without it a stressed statement could be confused with a denial, the opposite of what the speaker intends. The ma is added, for emphasis say az-Zamakhshari, ar-Razi, al-Baydawi and Ibn 'Ashur. Al-Baghawi's paraphrase is brief: and all are gathered.",
+            "bn": "হালকা পাঠে শুরুর 'ওয়া'র সঙ্গে জোড়া 'ইন' হলো 'ইন্না'র সংক্ষিপ্ত রূপ, যা কথাকে নিশ্চিত করে। ঝুঁকিটা এখানেই, কারণ আরবিতে আরেকটি 'ইন' আছে যার মানে 'না'। কুরতুবী, রাযী, বায়যাভী ও ইবন আশুর চারজনই বলেন, 'লামা'র লাম অক্ষরটি এই দুই 'ইন'কে আলাদা করে দেয়। কারণটা দেখান ইবন আশুর: লাম না থাকলে জোর দিয়ে বলা কথাকে কেউ অস্বীকার ভেবে বসতে পারে, যা বক্তার উদ্দেশ্যের ঠিক উল্টো। আর 'মা' অতিরিক্ত, যামাখশারী, রাযী, বায়যাভী ও ইবন আশুরের মতে জোর দেওয়ার জন্য। বাগাভী অল্প কথায় অর্থ করেন: আর সবাই একত্র।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whichever He Recites, He Is Right",
+          "bn": "যেটিই পড়ুন, ঠিক পড়েছেন"
+        },
+        "p": [
+          {
+            "en": "On the doubled reading, in is the word for not, and lamma has the sense of illa, except: not one of them but will be brought, all together, before Us. Al-Baghawi, Ibn Kathir and al-Qurtubi, who takes it from al-Farra', all report this. Can lamma really mean except? Al-Qurtubi passes on a spoken example from Sibawayh: I ask you by Allah, lamma you do it. Ar-Razi cites Sibawayh for this too, and explains lamma there as except. Al-Qurtubi adds that al-Kisa'i claimed not to know of such a use. The reflection on 86:4 names the tribe said to speak this way.",
+            "bn": "তাশদীদের পাঠে 'ইন' মানে 'না', আর 'লাম্মা' মানে 'ইল্লা', অর্থাৎ 'ছাড়া': তাদের এমন কেউ নেই, যাকে সবার সঙ্গে আমার সামনে হাজির করা হবে না। বাগাভী, ইবন কাসীর আর কুরতুবী এ ব্যাখ্যা আনেন, কুরতুবী আনেন ফাররার সূত্রে। লাম্মা কি সত্যিই 'ছাড়া' বোঝাতে পারে? কুরতুবী সীবাওয়াইহ থেকে মুখের ভাষার একটি নমুনা আনেন: আল্লাহর দোহাই দিয়ে চাইছি, 'লাম্মা' তুমি এটা করো। রাযীও এ কথায় সীবাওয়াইহের নাম নেন, আর বলেন, সেখানে লাম্মা মানে 'ছাড়া'। কুরতুবী এটাও জানান, কিসাঈ দাবি করেছিলেন যে এমন ব্যবহার তাঁর জানা নেই। কোন গোত্র এভাবে বলত, তা ৮৬:৪ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "At-Tabari gives those who double the mim two explanations: either a longer word lost one of its crowded mims, or lamma serves as illa after in. He also records someone who said he knew of no reason for the doubling. Then he declines to choose between the readings. Both are well known, he says, and close in meaning, and whichever of them a reciter recites, he is right. Ibn Kathir ends in the same place: the meaning of the two readings is one, and Allah knows best. This reflection leaves them side by side, as those two did.",
+            "bn": "যাঁরা তাশদীদ দিয়ে পড়েন, তাঁদের পক্ষে তাবারী দুটি ব্যাখ্যা দেন: হয় লম্বা একটি শব্দে অনেকগুলো মীম জমে যাওয়ায় একটি পড়ে গেছে, নয়তো 'ইন'-এর পরে লাম্মা 'ইল্লা'র কাজ করছে। আরেকজনের কথাও তিনি আনেন, যিনি বলতেন, তাশদীদের কোনো কারণ তাঁর জানা নেই। এরপর তাবারী দুই কিরাআতের কোনো একটিকে বেছে নেন না। তিনি বলেন, দুটোই সুপরিচিত, অর্থও কাছাকাছি, আর কারী যেটিই পড়ুন, তিনি ঠিক পড়েছেন। ইবন কাসীরও একই জায়গায় থামেন: দুই কিরাআতের অর্থ এক, আর আল্লাহই ভালো জানেন। এই দুজনের মতো এ আলোচনাও দুটিকে পাশাপাশি রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every One, and Together",
+          "bn": "প্রত্যেকে, আবার একসঙ্গে"
+        },
+        "p": [
+          {
+            "en": "Az-Zamakhshari asks what a careful reader might ask: if kull and jami' both mean all, how can one be used to tell us something about the other? They are not one meaning, he answers. Kull gives the sense of encompassing, that not one of them slips away. Jami' means being assembled, and says that the place of gathering brings them together. He explains its form as passive in sense, gathered. The first word counts every person; the second puts them in one place.",
+            "bn": "মনোযোগী পাঠকের মনে যে প্রশ্ন উঠতে পারে, যামাখশারী সেটাই তোলেন: 'কুল্ল' আর 'জামী' দুটোর মানেই যদি 'সব' হয়, তাহলে একটি দিয়ে আরেকটি সম্পর্কে নতুন কী জানানো হলো? তাঁর জবাব, দুটোর অর্থ এক নয়। কুল্ল বোঝায় ঘিরে ফেলা, যাতে তাদের একজনও ফসকে না যায়। জামী বোঝায় একত্র হওয়া, অর্থাৎ হাশরের ময়দান তাদের এক জায়গায় আনবে। তিনি বলেন, শব্দটির গড়ন কর্মবাচ্যের অর্থ দেয়: যাদের একত্র করা হয়েছে। প্রথম শব্দ প্রতিটি মানুষকে গোনে, দ্বিতীয় শব্দ তাদের এক জায়গায় দাঁড় করায়।"
+          },
+          {
+            "en": "Ibn 'Ashur makes the same distinction with a test. Suppose the sentence had said that most of them will be brought, all together. There would be no contradiction, because most would describe how many and together would describe how. So neither word can do the other's work. He adds that they are not brought at different times or in scattered places. Ar-Razi reports az-Zamakhshari's answer but prefers another: muhdarun describes jami', as people say the man is a learned man.",
+            "bn": "একই পার্থক্য ইবন আশুর দেখান একটা পরীক্ষা দিয়ে। ধরা যাক, বাক্যে বলা হলো, তাদের বেশির ভাগকে একসঙ্গে হাজির করা হবে। তাতে কোনো বিরোধ থাকত না। 'বেশির ভাগ' বলত কতজন, আর 'একসঙ্গে' বলত কীভাবে। তাই এক শব্দ দিয়ে অন্য শব্দের কাজ চলে না। তিনি আরও বলেন, তাদের আলাদা আলাদা সময়ে বা নানা জায়গায় হাজির করা হবে না। রাযী যামাখশারীর জবাবটি আনেন, তবে তাঁর পছন্দ অন্যটি: 'মুহদারূন' শব্দটি জামীর গুণ বলে দেয়। যেমন লোকে বলে, লোকটি একজন জ্ঞানী লোক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brought Before Us, and Why",
+          "bn": "আমার সামনে, কিন্তু কেন"
+        },
+        "p": [
+          {
+            "en": "Ladayna means before Us, in Our presence. Al-Baydawi says it may belong to either of its neighbours: gathered before Us, or brought before Us. The last word, muhdarun, is passive, those who are brought, and the commentators say what they are brought for. Al-Qurtubi and al-Baydawi say for recompense. Al-Muyassar and Tantawi say for reckoning and recompense. Ibn Kathir says they will be present for the reckoning before Allah, and He will repay them for all their deeds, the good and the bad.",
+            "bn": "লাদাইনা মানে আমার কাছে, আমার সামনে। বায়যাভী বলেন, শব্দটি দুই পাশের যেকোনোটির সঙ্গে যুক্ত হতে পারে: আমার সামনে একত্র, অথবা আমার সামনে হাজির। শেষ শব্দ 'মুহদারূন' কর্মবাচ্য, মানে যাদের হাজির করা হয়। কীসের জন্য, তা তাফসীরকারেরা বলে দেন। কুরতুবী ও বায়যাভীর কথায় প্রতিদানের জন্য। মুয়াসসার ও তানতাবীর কথায় হিসাব ও প্রতিদানের জন্য। ইবন কাসীর বলেন, তারা আল্লাহর সামনে হিসাবের জন্য উপস্থিত হবে, আর তিনি তাদের সব আমলের প্রতিদান দেবেন, ভালোরও, মন্দেরও।"
+          },
+          {
+            "en": "A harsher sense is recorded too. Ibn 'Ashur lists reckoning, recompense and punishment. Az-Zamakhshari first explains the word as brought for the reckoning, then adds, under it was said, that it means punished. The word does carry that weight elsewhere, as the reflections on 30:16 and 37:127 show. Here, though, most of the glosses read for this verse keep to a gathering that takes in everyone. At 36:53 nearly the same words return as a scene, after a single cry, and the reflection there describes it.",
+            "bn": "কঠিন একটি অর্থও বর্ণিত আছে। ইবন আশুর হিসাব, প্রতিদান আর শাস্তি, তিনটিরই নাম নেন। যামাখশারী প্রথমে বলেন, হিসাবের জন্য হাজির করা। তারপর 'বলা হয়েছে' কথাটি দিয়ে যোগ করেন, এর মানে শাস্তিপ্রাপ্ত। অন্য জায়গায় শব্দটি সত্যিই এমন ভার বয়, ৩০:১৬ আর ৩৭:১২৭ আয়াতের আলোচনায় তা দেখা যায়। তবে এ আয়াতের যেসব ব্যাখ্যা এখানে পড়া হয়েছে, তার বেশির ভাগ থাকে সবাইকে নিয়ে এক সমাবেশের কথায়। ৩৬:৫৩ আয়াতে প্রায় একই শব্দগুলো ফিরে আসে একটি দৃশ্য হয়ে, এক বিকট আওয়াজের পরে। সে দৃশ্যের বিবরণ সেখানকার আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Justice First, Then Increase",
+          "bn": "আগে ইনসাফ, তারপর বাড়তি দান"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's comment is one sentence, and it is the one to hold when the thought of that Day is frightening. They are brought before Him, he says, so that He may judge between them with His just judgement, which does not wrong by the weight of a speck. Then he finishes with words of 4:40: and if there is a good deed, He multiplies it and gives from Himself a great reward. He could have stopped at justice. He goes on to generosity.",
+            "bn": "সা'দীর মন্তব্য মাত্র এক বাক্যের। সেই দিনের কথা ভেবে ভয় লাগলে এ বাক্যটাই ধরে রাখার মতো। তিনি বলেন, তাদের আল্লাহর সামনে হাজির করা হবে, যাতে তিনি তাদের মধ্যে তাঁর ন্যায়বিচার দিয়ে ফয়সালা করেন, যে বিচারে কণা পরিমাণ জুলুমও হয় না। তারপর শেষ করেন ৪:৪০ আয়াতের কথা দিয়ে: আর যদি একটি ভালো কাজ থাকে, তিনি তা বাড়িয়ে দেন, আর নিজের কাছ থেকে দেন বিরাট প্রতিদান। ইনসাফের কথা বলেই তিনি থামতে পারতেন। তিনি এগিয়ে যান দয়া ও দানের কথায়।"
+          },
+          {
+            "en": "On 4:40 itself he explains both halves. Not wronging means that nothing is taken from a servant's good deeds and nothing is added to his bad ones. Multiplying means 10 times over, and more than that, according to the deed's state and benefit and its doer's sincerity, love and thoroughness. Ibn Kathir and Tantawi set 11:111 beside our verse: your Lord will surely repay each of them their deeds in full. Fairness is where that meeting begins, and on as-Sa'di's reading it does not stop there.",
+            "bn": "৪:৪০ আয়াতের তাফসীরে তিনি দুটো অংশই বুঝিয়ে দেন। জুলুম না করার মানে, বান্দার নেকি থেকে কিছু কমানো হবে না, আর তার গুনাহের সঙ্গে কিছু জুড়ে দেওয়া হবে না। বাড়িয়ে দেওয়ার মানে ১০ গুণ, এমনকি তার চেয়েও বেশি। কতটা, তা নির্ভর করে কাজটির অবস্থা ও উপকারের উপর, আর যে করেছে তার ইখলাস, ভালোবাসা ও পূর্ণতার উপর। ইবন কাসীর ও তানতাবী এ আয়াতের পাশে রাখেন ১১:১১১ আয়াত: আপনার রব অবশ্যই তাদের প্রত্যেককে তাদের আমলের পুরো প্রতিদান দেবেন। সেই সাক্ষাতের শুরু ইনসাফ দিয়ে, আর সা'দীর ব্যাখ্যায় তা সেখানেই থেমে থাকে না।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse or gives an occasion for its revelation. A general narration, not tied to it, speaks to the same fear. In Sahih al-Bukhari (2441), Ibn 'Umar (RA) reports from the Prophet ﷺ that a believer is drawn near and questioned about his sins until he thinks he is ruined, and then hears that they are forgiven. Its wording is in the reflection on 69:19. To be brought before Him is, for that person, to be brought to pardon.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয় না, নাযিলের কোনো উপলক্ষও বলে না। তবে একই ভয়ের কথা আছে একটি সাধারণ বর্ণনায়, যা এ আয়াতের সঙ্গে যুক্ত নয়। সহীহ বুখারীতে (২৪৪১) ইবন উমর (রাঃ) নবী ﷺ থেকে বর্ণনা করেন, এক মুমিনকে কাছে টেনে নেওয়া হয়, তার গুনাহ নিয়ে জিজ্ঞেস করা হয়। শেষে সে ভাবে, আমি তো শেষ। তখনই সে শোনে, সেগুলো মাফ। হাদীসটির ভাষা আছে ৬৯:১৯ আয়াতের আলোচনায়। সেই মানুষটির জন্য আল্লাহর সামনে হাজির হওয়া মানে ক্ষমার কাছে পৌঁছে যাওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keeping the Appointment in Mind",
+          "bn": "সেই সাক্ষাৎ মনে রেখে চলা"
+        },
+        "p": [
+          {
+            "en": "The verse speaks of generations that were destroyed and says that they, with everyone else, will be brought before Allah. It describes what it describes, and it licenses nothing against any living person or community. It hands nobody a list of who will fare badly there. Nor does it let us pass sentence on anyone who has died, since it places them all before a Judge who is not us. Whatever we think we know about another person's end, this verse leaves the decision with Him.",
+            "bn": "আয়াতটি ধ্বংস হওয়া প্রজন্মগুলোর কথা বলে, আর বলে যে অন্য সবার সঙ্গে তাদেরও আল্লাহর সামনে হাজির করা হবে। যা বর্ণনা করার, আয়াত সেটুকুই বর্ণনা করে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। সেখানে কার অবস্থা খারাপ হবে, তার কোনো তালিকাও এটি কারও হাতে দেয় না। যিনি মারা গেছেন, তাঁর ব্যাপারে রায় দেওয়ার সুযোগও দেয় না। কারণ প্রত্যেককে দাঁড় করানো হচ্ছে এমন বিচারকের সামনে, যিনি আমরা নই। অন্যের পরিণতি নিয়ে আমরা যা-ই ভাবি, আয়াতটি ফয়সালা তাঁর হাতেই রেখে দেয়।"
+          },
+          {
+            "en": "What is left to us is our own place in kullun. The very next verse, 36:33, turns to dead earth that is given life and brings forth grain, a sign within reach of anyone who doubts the gathering. Meanwhile the days before it are still open. A debt can be returned, an apology made, a small kindness done where nobody is looking. None of it will be lost on the way. Someone who lives like this can think of that meeting with fear and with hope, and go on with the day's work.",
+            "bn": "আমাদের হাতে থাকে 'কুল্লুন' শব্দের ভেতরে নিজের জায়গাটুকু। ঠিক পরের আয়াত, ৩৬:৩৩, মৃত জমিনের কথা বলে, যা প্রাণ পায় আর শস্য ফলায়। সেই সমাবেশ নিয়ে যার সন্দেহ, নিদর্শনটি তার চোখের সামনেই। এদিকে তার আগের দিনগুলো এখনো খোলা। দেনা শোধ করা যায়, মাফ চাওয়া যায়, কেউ দেখছে না এমন জায়গায় ছোট একটা উপকার করা যায়। এর কিছুই পথে হারাবে না। যে এভাবে চলে, সে সেই সাক্ষাতের কথা ভয় আর আশা দুটো নিয়েই ভাবতে পারে, তারপর দিনের কাজে মন দিতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "36:34": {
     "sections": [
       {
