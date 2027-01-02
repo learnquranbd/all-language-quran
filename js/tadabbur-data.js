@@ -82617,6 +82617,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah lays out His signs in detail, and the way back to Him is open; take one sign at a time, understand it, and let it turn you towards home.",
     "lessonBn": "আল্লাহ তাঁর নিদর্শনগুলো খুলে খুলে বলেন, আর তাঁর কাছে ফেরার পথ খোলা। একবারে একটি নিদর্শন নিন, বুঝুন, আর সেটিকে আপনার মুখ ঘরের দিকে ফিরিয়ে দিতে দিন।"
+  },
+  "47:35": {
+    "reflectionEn": "Two people may say the same words, let us stop, and mean different things. One has weighed the good and wants the harm to end. The other is simply tired. To believers facing an enemy in the Prophet's time, this verse says: do not weaken and call for peace. It gives them three things to stand on: you are the higher, Allah is with you, and none of your deeds will be taken from you. Elsewhere the same Book says to lean towards peace when the other side does, and scholars explain in several ways how the two fit. Nothing here argues against peace today. I take home a smaller question. When I quietly dropped a good deed, was it wisdom, or had I forgotten Who was with me?",
+    "reflectionBn": "'এবার থামি', একই কথা দুজন বলতে পারে দুই কারণে। একজন ভেবেচিন্তে ভালোটা বুঝেছে, সে চায় ক্ষতি বন্ধ হোক। অন্যজন শুধু ক্লান্ত। নবী ﷺ-এর যুগে শত্রুর মুখোমুখি মুমিনদের এ আয়াত বলে: দুর্বল হয়ো না, আর সন্ধির ডাক দিয়ো না। আয়াত তাদের দাঁড়ানোর তিনটি জায়গা দেয়। তোমরাই উঁচুতে, আল্লাহ তোমাদের সঙ্গে আছেন, আর তোমাদের কোনো আমল কেড়ে নেওয়া হবে না। এই কিতাবই অন্য জায়গায় বলে, অপর পক্ষ সন্ধির দিকে ঝুঁকলে সেদিকে ঝুঁকতে। দুটি কথা কীভাবে মেলে, আলিমরা তা কয়েকভাবে বুঝিয়েছেন। আজ শান্তির বিরুদ্ধে কোনো দলিল এখানে নেই। আমি ঘরে নিয়ে যাই ছোট একটা প্রশ্ন। চুপচাপ যখন কোনো ভালো কাজ ছেড়ে দিয়েছি, তা কি বুঝেশুনে, নাকি ভুলে গিয়েছিলাম কে আমার সঙ্গে আছেন?",
+    "pointsEn": [
+      "Which good thing did I give up this year, and was the reason wisdom or only tiredness?",
+      "After a small quarrel at home, do I make up out of care for the other person, or only to get past an awkward hour?",
+      "What would I do differently today if I truly believed that Allah is with me in it?",
+      "Which deed of mine do I fear was wasted because nobody noticed, and can I leave it with the One who does not lose it?",
+      "Do I ever use being a believer as a reason to look down on someone, when it was given as a reason not to lose heart?"
+    ],
+    "pointsBn": [
+      "এ বছর কোন ভালো কাজটা আমি ছেড়ে দিয়েছি? কারণটা কি বিবেচনা ছিল, নাকি শুধু ক্লান্তি?",
+      "ঘরে ছোটখাটো ঝগড়ার পর যখন মিটমাট করি, তা কি অপর মানুষটার প্রতি মমতা থেকে, নাকি শুধু অস্বস্তির সময়টা পার করতে?",
+      "আল্লাহ এ কাজে আমার সঙ্গে আছেন, এ কথা সত্যিই বিশ্বাস করলে আজ আমি কোন কাজটা অন্যভাবে করতাম?",
+      "কেউ দেখেনি বলে আমার কোন আমলটা বৃথা গেছে মনে হয়? যিনি কিছুই হারান না, তাঁর কাছে কি তা রেখে দিতে পারি?",
+      "মুমিন হওয়ার কথাটা এসেছিল মনোবল না হারানোর কারণ হিসেবে। আমি কি কখনো তা দিয়ে কাউকে ছোট করে দেখি?"
+    ],
+    "lessonEn": "Do not let tiredness alone talk you out of a good deed; remember that Allah is with you and that no deed done for Him will be taken from you.",
+    "lessonBn": "শুধু ক্লান্তির কথায় কোনো ভালো কাজ ছেড়ে দেবেন না। মনে রাখুন, আল্লাহ আপনার সঙ্গে আছেন, আর তাঁর জন্য করা কোনো আমল আপনার কাছ থেকে কেড়ে নেওয়া হবে না।"
   }
 };
 

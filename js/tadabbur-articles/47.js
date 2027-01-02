@@ -3267,6 +3267,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "47:35": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Bans, Three Supports",
+          "bn": "দুই নিষেধ, তিন ভরসা"
+        },
+        "p": [
+          {
+            "en": "Fa-la tahinu wa tad'u ila s-salm: so do not weaken and call for peace. The verse speaks to the believers of the Prophet's time, with an enemy in front of them. It licenses nothing against any living person or community, and it is no argument against peace today. The verse before it, 47:34, was about people who turned others from Allah's path and died in disbelief. With fa, so, the speech comes round to the believers, as it had in 47:33. Ibn Kathir marks the change of audience: then He said to His believing servants. Two things are forbidden together, a weakening and a call.",
+            "bn": "ফালা তাহিনূ ওয়া তাদঊ ইলাস সালম: কাজেই তোমরা দুর্বল হয়ো না, আর সন্ধির ডাক দিয়ো না। কথাটা নবী ﷺ-এর যুগের মুমিনদের বলা, যাদের সামনে তখন শত্রু দাঁড়িয়ে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না, আজ শান্তির বিরুদ্ধে দলিলও নয়। আগের আয়াত ৪৭:৩৪ ছিল তাদের নিয়ে, যারা মানুষকে আল্লাহর পথ থেকে ফিরিয়েছে আর কুফরের উপরই মারা গেছে। এবার 'ফা', অর্থাৎ 'কাজেই', বলে কথা ফিরে আসে মুমিনদের দিকে, যেমন এসেছিল ৪৭:৩৩ আয়াতে। শ্রোতা যে বদলে গেল, ইবন কাসীর তা ধরিয়ে দেন: তারপর তিনি তাঁর মুমিন বান্দাদের বললেন। দুটি জিনিস একসঙ্গে নিষেধ হলো, দুর্বল হওয়া আর ডাক দেওয়া।"
+          },
+          {
+            "en": "Then come three short clauses: you are the higher, Allah is with you, and He will never deprive you of your deeds. As-Sa'di counts them. Each of these three matters, he says, calls for patience and for not weakening, so what must follow when all three are gathered together? He calls the passage Allah's encouragement of His servants and a strengthening of their souls.",
+            "bn": "এরপর আসে ছোট ছোট তিনটি কথা: তোমরাই উঁচুতে, আল্লাহ তোমাদের সঙ্গে আছেন, আর তিনি তোমাদের আমল থেকে তোমাদের কখনো বঞ্চিত করবেন না। সা'দী এগুলো গুনে দেখান। তিনি বলেন, এ তিনটি বিষয়ের প্রতিটিই ধৈর্য ধরতে আর দুর্বল না হতে বলে। তাহলে তিনটি একসঙ্গে জড়ো হলে কী দাঁড়ায়? তাঁর চোখে এ হলো বান্দাদের প্রতি আল্লাহর উৎসাহ, তাদের মনের জোর বাড়ানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Fear Takes Over",
+          "bn": "ভয় যখন পেয়ে বসে"
+        },
+        "p": [
+          {
+            "en": "Tahinu comes from wahn, which al-Qurtubi explains as weakness. The verb, he notes, works both ways: a person weakens, and something else weakens him. At-Tabari reads it as do not grow weak in striving against the idolaters and lose courage in fighting them, and carries the bare gloss, do not weaken, from Mujahid. The same verb was spoken to the wounded after Uhud in 3:139 and to those sent in pursuit in 4:104, and its everyday use is explained in the reflections there.",
+            "bn": "তাহিনূ এসেছে ওয়াহন থেকে। কুরতুবী এর অর্থ করেন দুর্বলতা। তিনি লক্ষ করান, ক্রিয়াটি দুভাবেই চলে: মানুষ নিজে দুর্বল হয়, আবার অন্য কিছু তাকে দুর্বল করে দেয়। তাবারীর ব্যাখ্যা: মুশরিকদের বিরুদ্ধে জিহাদে দুর্বল হয়ো না, তাদের সঙ্গে লড়তে সাহস হারিয়ো না। মুজাহিদ থেকে তিনি শুধু এটুকু আনেন, দুর্বল হয়ো না। এই একই ক্রিয়া উহুদের পর আহতদের বলা হয়েছিল ৩:১৩৯ আয়াতে, আর পিছু ধাওয়া করতে পাঠানো দলকে ৪:১০৪ আয়াতে। রোজকার কথায় এর ব্যবহার সেখানকার লেখায় আছে।"
+          },
+          {
+            "en": "As-Sa'di looks at what goes on inside the person. Do not weaken in fighting your enemy, he writes, so that fear takes possession of you; be patient, stand firm and settle yourselves to the fighting, seeking your Lord's pleasure. Later he adds an observation about people in general. A human being weakens only when he is lower than another and has less in numbers, equipment and strength. The next clauses of the verse answer that feeling.",
+            "bn": "সা'দী তাকান মানুষের ভেতরে কী ঘটে সেদিকে। তিনি লেখেন, শত্রুর সঙ্গে লড়াইয়ে এমন দুর্বল হয়ো না যে ভয় তোমাদের উপর চেপে বসে। বরং ধৈর্য ধরো, অটল থাকো, লড়াইয়ের জন্য নিজেদের মনকে তৈরি করো, তোমাদের রবের সন্তুষ্টি চেয়ে। পরে তিনি সাধারণভাবে মানুষের একটা স্বভাবের কথা বলেন। মানুষ দুর্বল হয় তখনই, যখন সে অন্যের চেয়ে নিচু থাকে, আর সংখ্যা, সরঞ্জাম ও শক্তিতে কম থাকে। আয়াতের পরের কথাগুলো এই অনুভূতিরই জবাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The First Side to Bow",
+          "bn": "আগে নত হওয়া পক্ষ"
+        },
+        "p": [
+          {
+            "en": "As-salm here is explained as sulh, reconciliation, by al-Qurtubi and al-Baghawi, and Ibn Kathir adds truce and the setting down of fighting. At-Tabari joins the two verbs: do not weaken before them and call them to peace while you are the ones prevailing. In grammar he allows two ways of parsing wa tad'u. One makes it a second ban, do not weaken and do not call. He names the other without spelling out its sense, so it is only mentioned here.",
+            "bn": "কুরতুবী ও বাগাভী এখানে আস-সালমের অর্থ করেন সুলহ, অর্থাৎ মীমাংসা। ইবন কাসীর যোগ করেন যুদ্ধবিরতি আর লড়াই নামিয়ে রাখার কথা। তাবারী ক্রিয়া দুটিকে জুড়ে দেন: তাদের সামনে দুর্বল হয়ে সন্ধির দিকে ডেকো না, যখন তোমরাই প্রবল। ব্যাকরণে 'ওয়া তাদঊ' কথাটির দুটি বিশ্লেষণ তিনি মেনে নেন। একটিতে এটি দ্বিতীয় নিষেধ: দুর্বল হয়ো না, আর ডেকোও না। অন্যটির নাম তিনি করেন, কিন্তু অর্থ খুলে বলেন না। তাই এখানে সেটির শুধু উল্লেখ থাকল।"
+          },
+          {
+            "en": "Qatada, in al-Qurtubi's text, says: do not be the first of the two parties to humble itself before the other. At-Tabari's text writes that verb differently, and his fuller report adds: and calls it to a truce, while you are nearer to Allah than they are. Al-Baghawi says, do not call for peace ibtida'an, as the ones who begin. He goes further: Allah barred the Muslims from inviting the disbelievers to peace and ordered war on them until they accept Islam. That is his view, reported here as history; others, below, read the verse differently. As-Sa'di names a motive: the call he forbids is made talaban li-r-raha, seeking rest.",
+            "bn": "কুরতুবীর উদ্ধৃতিতে কাতাদার কথা: দুই দলের মধ্যে তোমরাই প্রথম হয়ো না, যে অন্যের সামনে নত হয়। তাবারীর বইয়ে ক্রিয়াটি লেখা আছে অন্যভাবে, আর তাঁর দীর্ঘতর বর্ণনায় আরও আছে: আর তাকে যুদ্ধবিরতির দিকে ডাকে, অথচ তাদের চেয়ে তোমরাই আল্লাহর বেশি কাছের। বাগাভী বলেন, ইবতিদাআন, অর্থাৎ নিজেরা শুরু করে, সন্ধির ডাক দিয়ো না। তিনি আরও এগিয়ে বলেন, কাফিরদের সন্ধির দিকে ডাকতে আল্লাহ মুসলিমদের নিষেধ করেছেন, আর তারা ইসলাম গ্রহণ না করা পর্যন্ত তাদের সঙ্গে যুদ্ধের আদেশ দিয়েছেন। এটি তাঁর মত, এখানে ইতিহাস হিসেবে তুলে ধরা হলো। অন্যরা আয়াতটি ভিন্নভাবে পড়েন, পরের অংশগুলোতে তা আসছে। সা'দী বলেন উদ্দেশ্যের কথা: নিষেধ সেই ডাক, যা দেওয়া হয় তালাবান লির-রাহাহ, আরাম খুঁজতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Beside the Verse of Leaning",
+          "bn": "ঝুঁকে পড়ার আয়াতের পাশে"
+        },
+        "p": [
+          {
+            "en": "Another verse says: if they lean towards peace, then lean towards it (8:61). How do the two fit? Al-Qurtubi says the scholars differed, and lists answers without names. Some said 47:35 abrogates 8:61, since Allah barred leaning to peace when Muslims have no need of it. Some said the reverse. Some said 47:35 is muhkam, standing in force, and the two came down at two times whose circumstances differed. Others said 8:61 concerned a particular people, while this verse is general. He then writes: a truce with disbelievers is not allowed except in necessity, when Muslims are too weak to resist. That too is his view, reported as history.",
+            "bn": "অন্য এক আয়াত বলে: তারা যদি সন্ধির দিকে ঝোঁকে, তবে আপনিও সেদিকে ঝুঁকুন (৮:৬১)। দুটি আয়াত পাশাপাশি দাঁড়ায় কীভাবে? কুরতুবী সোজাসুজি বলেন, আলিমরা এ নিয়ে একমত হননি। তারপর নাম না করে তাঁদের জবাবগুলো সাজান। কেউ বলেন, ৪৭:৩৫ রহিত করেছে ৮:৬১-কে, কারণ মুসলিমদের প্রয়োজন না থাকলে সন্ধির দিকে ঝুঁকতে আল্লাহ নিষেধ করেছেন। কেউ বলেন উল্টোটা। কারও মতে ৪৭:৩৫ মুহকাম, অর্থাৎ বহাল, আর আয়াত দুটি নেমেছে দুই সময়ে, যখন অবস্থা ছিল ভিন্ন। কেউ বলেন, ৮:৬১ ছিল নির্দিষ্ট এক দলের ব্যাপারে, আর এ আয়াত সাধারণ। এরপর তিনি লেখেন, কাফিরদের সঙ্গে যুদ্ধবিরতি জায়েয নয়, তবে নিরুপায় অবস্থায়, যখন মুসলিমরা দুর্বলতার কারণে প্রতিরোধে অক্ষম। এটিও তাঁর মত, ইতিহাস হিসেবে বলা হলো।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari's report, holds yet another position. He places 47:35 in the days when there were treaties and a truce between the Prophet ﷺ and the idolaters, before the fighting, and says the later command to fight abrogated it. At-Tabari passes this on without comment. So the same verse is called abrogating, abrogated by one verse, abrogated by a later command, and not abrogated at all. This article reports the positions and chooses none. The parallel dispute over 8:61 is in the reflections on 8:61 and 8:62; the second names Ibn 'Abbas (RA) for the view that 47:35 abrogates it.",
+            "bn": "তাবারীর বর্ণনায় ইবন যায়দের অবস্থান আবার আলাদা। তিনি ৪৭:৩৫-কে রাখেন সেই দিনগুলোতে, যখন নবী ﷺ ও মুশরিকদের মধ্যে চুক্তি আর যুদ্ধবিরতি চলছিল, লড়াই শুরুর আগে। তাঁর কথা, পরে আসা লড়াইয়ের আদেশ একে রহিত করেছে। তাবারী কোনো মন্তব্য ছাড়াই কথাটা পৌঁছে দেন। তাহলে একই আয়াতকে কেউ বলছেন রহিতকারী, কেউ বলছেন অন্য আয়াতে রহিত, কেউ বলছেন পরের আদেশে রহিত, আর কেউ বলছেন মোটেই রহিত নয়। এ লেখা মতগুলো তুলে ধরে, কোনোটি বেছে নেয় না। ৮:৬১ নিয়ে একই রকম মতভেদের বিবরণ আছে ৮:৬১ ও ৮:৬২-এর লেখায়। ৪৭:৩৫ তাকে রহিত করেছে, এ মতটি যে ইবন আব্বাস (রাঃ)-এর নামে এসেছে, তা আছে দ্বিতীয়টিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strength, or the Reason Behind It",
+          "bn": "শক্তির হিসাব, নাকি মনের কারণ"
+        },
+        "p": [
+          {
+            "en": "Two commentators look for an answer inside the verse. Ibn Kathir leans on the clause while you are the higher. He reads it as a circumstance: the ban is for a time when the believers are strong and many. If the other side has the greater strength and numbers, and the leader sees a benefit in a treaty, he may make one. His proof is the Prophet ﷺ himself, whom Quraysh kept from Makkah and then invited to a peace of ten years, and who agreed. That treaty is told at 48:1, and other figures for its length at 8:61.",
+            "bn": "দুজন তাফসীরকার জবাব খোঁজেন আয়াতের ভেতরেই। ইবন কাসীর ভর দেন 'যখন তোমরাই উঁচুতে' কথাটির উপর। তাঁর কাছে এটি একটি অবস্থার বর্ণনা: নিষেধটা সেই সময়ের, যখন মুমিনরা শক্তিশালী ও সংখ্যায় বেশি। অপর পক্ষের শক্তি ও সংখ্যা বেশি হলে, আর নেতা চুক্তিতে কল্যাণ দেখলে, তিনি চুক্তি করতে পারেন। তাঁর প্রমাণ স্বয়ং নবী ﷺ। কুরাইশ তাঁকে মক্কায় ঢুকতে দেয়নি, পরে ১০ বছরের সন্ধির দিকে ডেকেছে, আর তিনি রাজি হয়েছেন। সেই চুক্তির কথা আছে ৪৮:১-এর লেখায়, আর মেয়াদ নিয়ে অন্য হিসাবগুলো ৮:৬১-এর লেখায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an leans on the other clause, do not weaken. It first reports scholars who divide the verses by who begins: 8:61 permits peace when the other side asks, and 47:35 forbids being first to ask. Then it gives the ruling it considers authentic. Even taking the first step is permissible when it serves the good of the Muslims. What the opening words forbid is an appeal that comes from cowardice and a life of ease. In this reading too, it says, the two verses do not conflict.",
+            "bn": "মাআরিফুল কুরআন ভর দেয় অন্য কথাটির উপর: দুর্বল হয়ো না। প্রথমে সে আনে সেই আলিমদের মত, যাঁরা আয়াত দুটিকে ভাগ করেন কে আগে বলছে তা দিয়ে। অপর পক্ষ চাইলে ৮:৬১ সন্ধির অনুমতি দেয়, আর নিজে আগে চাইতে নিষেধ করে ৪৭:৩৫। তারপর সে জানায় কোন বিধানটি তার কাছে সঠিক। মুসলিমদের কল্যাণ থাকলে প্রথম পা বাড়ানোও জায়েয। আয়াতের শুরুর কথা নিষেধ করে সেই আবেদন, যা আসে ভীরুতা আর আরামের জীবন থেকে। এভাবে পড়লেও, তার কথায়, দুই আয়াতে কোনো বিরোধ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Above Whom, and in What",
+          "bn": "কার উপরে, কোন দিক থেকে"
+        },
+        "p": [
+          {
+            "en": "Wa antumu l-a'lawn: while you are the higher. At-Tabari says the early commentators differed here. Mujahid takes it as the ones who prevail; Ibn Zayd, as mightier than they are. Qatada takes it as nearer to Allah than they are. Al-Qurtubi adds more: you know Allah better than they do, or you are higher in argument, or you prevail because you believe, even if they defeat you outwardly in some situations. Al-Baghawi has al-Kalbi looking to the end: the last of the affair is yours, even if they overcome you at times.",
+            "bn": "ওয়া আনতুমুল আ'লাওন: অথচ তোমরাই উঁচুতে। তাবারী বলেন, প্রথম যুগের তাফসীরকারেরা এখানে একমত হননি। মুজাহিদের কাছে এর অর্থ যারা বিজয়ী, ইবন যায়দের কাছে তাদের চেয়ে বেশি পরাক্রমশালী। কাতাদার কাছে অর্থ, তাদের চেয়ে আল্লাহর বেশি কাছের। কুরতুবী আরও কয়েকটি মত আনেন: তোমরা তাদের চেয়ে আল্লাহকে বেশি জানো, অথবা তোমরা যুক্তি-প্রমাণে উঁচুতে, অথবা মুমিন বলেই তোমরা বিজয়ী, বাইরে থেকে কোনো কোনো অবস্থায় তারা তোমাদের হারালেও। বাগাভী কালবীর কথা আনেন, যাঁর চোখ শেষের দিকে: মাঝে মাঝে তারা জিতলেও শেষ পরিণতি তোমাদেরই।"
+          },
+          {
+            "en": "If the height is present strength, the clause describes a moment, and Ibn Kathir can ask what happens when the moment changes. If it is nearness to Allah or the final outcome, it can be said even to people who have just lost. 3:139 says the same words after Uhud. This comparison is the article's own. Under every reading, though, the clause is given as a reason not to lose heart. None of the commentaries read here turns it into permission to look down on anyone.",
+            "bn": "উঁচুতে থাকা মানে যদি হাতের শক্তি হয়, তবে কথাটি একটি মুহূর্তের বর্ণনা। তখন ইবন কাসীর প্রশ্ন তুলতে পারেন, মুহূর্তটা বদলে গেলে কী হবে। আর মানে যদি হয় আল্লাহর নৈকট্য বা শেষ পরিণতি, তবে সদ্য হেরে আসা মানুষকেও তা বলা যায়। উহুদের পর ৩:১৩৯ আয়াতে ঠিক এই কথাই বলা হয়েছে। এ তুলনা এই লেখার নিজের। তবে যে অর্থই নেওয়া হোক, কথাটা এসেছে মনোবল না হারানোর কারণ হিসেবে। এখানে পড়া কোনো তাফসীর একে কাউকে ছোট করে দেখার অনুমতি বানায়নি।"
+          },
+          {
+            "en": "Wa-llahu ma'akum: and Allah is with you. At-Tabari explains, with help for you against them. Al-Qurtubi says with help and support, and sets beside it 29:69, Allah is with those who do good. Ibn Kathir hears in it great good news of victory. As-Sa'di draws out what the words do to a listener: Allah is with the believers in aid, help and backing, and this must strengthen their hearts.",
+            "bn": "ওয়াল্লাহু মাআকুম: আর আল্লাহ তোমাদের সঙ্গে আছেন। তাবারীর ব্যাখ্যা, তাদের বিরুদ্ধে তোমাদের সাহায্য করে। কুরতুবী বলেন সাহায্য ও সহায়তা দিয়ে, আর পাশে রাখেন ২৯:৬৯ আয়াতের কথা, আল্লাহ সৎকর্মশীলদের সঙ্গে আছেন। ইবন কাসীর এতে শোনেন বিজয়ের বিরাট সুসংবাদ। কথাটা শ্রোতার মনে কী করে, সা'দী তা বলেন: আল্লাহ সাহায্য, সহায়তা ও সমর্থন নিয়ে মুমিনদের সঙ্গে আছেন, আর এতে তাদের অন্তর শক্ত হওয়ারই কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never Robbed of a Deed",
+          "bn": "কোনো আমল খোয়া যাবে না"
+        },
+        "p": [
+          {
+            "en": "Wa lan yatirakum a'malakum: and He will never deprive you of your deeds. At-Tabari gives Ibn 'Abbas (RA) saying, He will never wrong you of the wages of your deeds, and Mujahid saying, He will never reduce you. He also shows where the verb comes from. The Arabs say watartu r-rajul, he writes, of someone who has killed a man's relative and seized property from him by force. Al-Qurtubi adds the noun: the mawtur is a person whose kinsman was killed and who never obtained redress for the blood.",
+            "bn": "ওয়া লাই ইয়াতিরাকুম আ'মালাকুম: আর তিনি তোমাদের আমল থেকে তোমাদের কখনো বঞ্চিত করবেন না। তাবারী ইবন আব্বাস (রাঃ) থেকে আনেন: তোমাদের আমলের প্রতিদান দিতে তিনি কখনো তোমাদের উপর জুলুম করবেন না। মুজাহিদ থেকে আনেন: তোমাদের কখনো কম দেবেন না। ক্রিয়াটি কোথা থেকে এল, তা-ও তিনি দেখান। আরবরা বলে ওয়াতারতুর রাজুল, যখন কেউ কারও আত্মীয়কে হত্যা করে আর জোর করে তার সম্পদ ছিনিয়ে নেয়। কুরতুবী বিশেষ্যটিও দেন: মাওতূর সেই মানুষ, যার আপনজন নিহত হয়েছে অথচ সেই রক্তের কোনো প্রতিকার মেলেনি।"
+          },
+          {
+            "en": "Al-Qurtubi also passes on a different origin from al-Farra': the word is from witr, a single thing, so the sense is that He will not leave you alone, without reward. Ibn Kathir explains by opposites: He will not void your deeds or strip you of them, but will pay their reward in full. Two verses earlier, 47:33 told the believers not to void their own deeds; the reflection there sets the pair side by side. Here the opposite fear is answered: nothing is lost in Allah's keeping.",
+            "bn": "কুরতুবী ফাররা থেকে অন্য এক উৎসের কথাও আনেন। শব্দটি এসেছে বিতর থেকে, মানে একা, বিজোড়। তাহলে অর্থ দাঁড়ায়, তিনি তোমাদের প্রতিদানহীন একলা ফেলে রাখবেন না। ইবন কাসীর বোঝান বিপরীত দিয়ে: তিনি তোমাদের আমল বাতিল করবেন না, কেড়েও নেবেন না, বরং পুরো সওয়াব বুঝিয়ে দেবেন। দুই আয়াত আগে ৪৭:৩৩ মুমিনদের বলেছিল নিজেদের আমল নষ্ট না করতে। সেখানকার লেখায় আয়াত দুটি পাশাপাশি রাখা আছে। এখানে উল্টো দিকের ভয়টার জবাব: আল্লাহর কাছে জমা থাকা কিছুই হারায় না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws comfort from this for believers who are hurt along the way. Pain or loss suffered in this world will meet a great reward in the next, so a believer is never unsuccessful, even in difficulty. As-Sa'di supports the promise with 9:120 and 9:121, where thirst, tiredness, hunger, a small expense and a valley crossed are all written down; those verses have their own reflections. A person who knows his work is not being lost, he says, finds energy for it.",
+            "bn": "পথে যে মুমিন কষ্ট পেয়েছে, মাআরিফুল কুরআন এখান থেকে তার জন্য সান্ত্বনা খুঁজে আনে। দুনিয়ার ব্যথা বা ক্ষতির বদলে আখিরাতে আছে বিরাট প্রতিদান। তাই মুমিন কষ্টের ভেতরেও কখনো ব্যর্থ নয়। সা'দী এ প্রতিশ্রুতির পাশে আনেন ৯:১২০ ও ৯:১২১ আয়াত। সেখানে পিপাসা, ক্লান্তি, ক্ষুধা, ছোট একটা খরচ, একটা উপত্যকা পার হওয়া, সবই লিখে রাখা হয়। আয়াত দুটির আলাদা লেখা আছে। সা'দী বলেন, যে জানে তার কাজ বৃথা যাচ্ছে না, সে কাজে উদ্যম পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Verb at Asr",
+          "bn": "আসরের হাদীসে একই ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "To explain the verb, al-Qurtubi cites a saying of the Prophet ﷺ about a missed prayer. It is not about this verse; it shares the verb. In Sahih Muslim (626), from Ibn 'Umar (RA), the Messenger of Allah ﷺ said: \"He who misses the afternoon prayer, it is as though he has been deprived of his family and his property.\" The Arabic for deprived is wutira, from the same root as yatirakum. Al-Qurtubi explains it as both of them being taken away.",
+            "bn": "ক্রিয়াটি বোঝাতে কুরতুবী নবী ﷺ-এর একটি হাদীস আনেন, ছুটে যাওয়া নামায নিয়ে। হাদীসটি এ আয়াত সম্পর্কে নয়, মিল শুধু ক্রিয়ায়। সহীহ মুসলিমে (৬২৬) ইবন উমর (রাঃ) থেকে বর্ণিত, আল্লাহর রাসূল ﷺ বলেছেন: \"যার আসরের নামায ছুটে যায়, তার যেন পরিবার আর সম্পদ কেড়ে নেওয়া হলো।\" (আমাদের অনুবাদ) 'কেড়ে নেওয়া হলো' কথাটির আরবি উতিরা, ইয়াতিরাকুমের সঙ্গে একই ধাতুর। কুরতুবী এর ব্যাখ্যা করেন, দুটোই তার হাত থেকে চলে গেল।"
+          },
+          {
+            "en": "Set side by side, the two uses suggest a thought that no commentary read here states, so take it as this article's own. The verse promises believers that Allah will never do this to their deeds. The hadith shows how precious one hour of prayer is, by the size of the loss. It is set here to explain a word, not to pass a verdict on anyone who has missed a prayer. If that is you, let it be a reason to guard the next one, not to lose hope: 39:53 forbids despairing of Allah's mercy.",
+            "bn": "দুটি ব্যবহার পাশাপাশি রাখলে একটা কথা মনে আসে। এখানে পড়া কোনো তাফসীর তা বলেনি, তাই একে এ লেখার নিজের ভাবনা বলেই ধরুন। আয়াত মুমিনদের কথা দেয়, তাদের আমলের বেলায় আল্লাহ কখনো এমন করবেন না। হাদীস ক্ষতির মাপ দিয়ে দেখায়, এক ওয়াক্ত নামায কত দামি। এখানে হাদীসটি আনা হয়েছে একটি শব্দ বোঝাতে, যার নামায ছুটেছে তার উপর রায় দিতে নয়। আপনার যদি এমন হয়ে থাকে, তবে এ কথা পরের নামাযটি আগলে রাখার কারণ হোক, আশা হারানোর নয়। আল্লাহর রহমত থেকে নিরাশ হতে ৩৯:৫৩ নিষেধ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Argument Against Peace",
+          "bn": "শান্তির বিরুদ্ধে দলিল নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse spoke to the believers of the Prophet's time about an enemy they were facing. It licenses nothing against any living person or community. It is no call to fight today, no verdict on any treaty or truce, and no reason to refuse a neighbour who wants peace. The same Qur'an holds 8:61, and the commentators who read the two together disagreed about how, as shown above. Rulings for states and wars are not drawn here.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর যুগের মুমিনদের বলা, তাদের সামনে থাকা এক শত্রুর ব্যাপারে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। এটি আজ কারও সঙ্গে লড়াইয়ের ডাক নয়, কোনো চুক্তি বা যুদ্ধবিরতির উপর রায় নয়, শান্তি চাওয়া প্রতিবেশীকে ফিরিয়ে দেওয়ার কারণও নয়। এই কুরআনেই ৮:৬১ আছে। আয়াত দুটি একসঙ্গে কীভাবে পড়তে হবে, তা নিয়ে তাফসীরকারদের মতভেদ উপরে দেখানো হয়েছে। রাষ্ট্র বা যুদ্ধের কোনো বিধান এখানে টানা হচ্ছে না।"
+          },
+          {
+            "en": "What an ordinary reader can carry away is smaller, and it is this article's own suggestion. Before giving up something good, ask what is speaking: judgement, or only tiredness. Getting away from harm is not the giving up meant here, and fear can be a true warning. A parent still patient with a difficult child, or someone keeping up a charity nobody thanks them for, may need the verse's last two clauses more than any advice. Allah is with you; your deeds will not be taken. And making up after an ordinary quarrel, for Allah's sake, is no weakness at all.",
+            "bn": "সাধারণ পাঠক যা নিয়ে যেতে পারেন তা এর চেয়ে ছোট, আর পরামর্শটা এ লেখার নিজের। কোনো ভালো কাজ ছেড়ে দেওয়ার আগে নিজেকে জিজ্ঞেস করুন, ভেতর থেকে কথা বলছে কে: বিবেচনা, নাকি শুধু ক্লান্তি? ক্ষতি থেকে সরে আসা এখানে বলা ছেড়ে দেওয়া নয়, আর ভয় কখনো সত্যিকারের সতর্কবার্তাও হতে পারে। জেদি সন্তানের সঙ্গে আজও ধৈর্য ধরে আছেন যে মা-বাবা, কিংবা ধন্যবাদ না পেয়েও যিনি দান চালিয়ে যাচ্ছেন, তাঁদের হয়তো উপদেশের চেয়ে বেশি দরকার আয়াতের শেষ দুটি কথা। আল্লাহ আপনার সঙ্গে আছেন, আপনার আমল কেড়ে নেওয়া হবে না। আর সাধারণ ঝগড়ার পর আল্লাহর জন্য মিটমাট করা মোটেই দুর্বলতা নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "47:36": {
     "sections": [
       {
