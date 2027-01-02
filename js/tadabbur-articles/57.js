@@ -1047,6 +1047,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "57:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Why Not to Who Will",
+          "bn": "কেন নয় থেকে কে দেবে"
+        },
+        "p": [
+          {
+            "en": "Man dha lladhi yuqridu llaha qardan hasanan fa-yuda'ifahu lahu wa lahu ajrun karim: who is it that will lend Allah a goodly loan, so that He multiplies it for him, and his is a noble reward? The verse has twelve Arabic words. The verse before it asked what was the matter with people that they did not spend, a question al-Qurtubi hears as a rebuke (see the reflection on 57:10). Now the tone changes. Al-Qurtubi calls this verse nadb, an encouragement to spend in the way of Allah. The first question faces those who hold back; the second looks for someone to step forward.",
+            "bn": "মান যাল্লাযী ইউকরিদুল্লাহা কারদান হাসানান ফাইউদা'ইফাহু লাহু ওয়া লাহু আজরুন কারীম: কে আছে যে আল্লাহকে উত্তম ঋণ দেবে, ফলে তিনি তার জন্য তা বহুগুণ বাড়িয়ে দেবেন, আর তার জন্য থাকবে সম্মানজনক প্রতিদান? আয়াতটিতে আরবি শব্দ বারোটি। আগের আয়াতে প্রশ্ন ছিল, তোমাদের কী হলো যে তোমরা খরচ করো না? কুরতুবী সে প্রশ্নে তিরস্কার শোনেন (৫৭:১০ আয়াতের আলোচনা দেখুন)। এবার সুর বদলে যায়। কুরতুবী এ আয়াতকে বলেন নাদব, আল্লাহর পথে খরচের উৎসাহ। প্রথম প্রশ্নের চোখ তাদের দিকে, যারা হাত গুটিয়ে রাখে। দ্বিতীয় প্রশ্ন খোঁজে এমন কাউকে, যে এগিয়ে আসবে।"
+          },
+          {
+            "en": "As-Sa'di also calls it an urging, and gives a reason: jihad depends on spending, and on wealth given to equip it. The surah's first listeners heard that under the Prophet ﷺ himself. The verse licenses no present-day cause to claim it, and no harm to anyone. At-Tabari keeps the question on the person. Who is this, he paraphrases, who spends in the way of Allah in this world, counting on the reward of what he spends and seeking what is with Allah? That, he says, is the goodly loan.",
+            "bn": "সা'দীও একে উৎসাহ বলেন, আর কারণ দেখান: জিহাদ নির্ভর করে খরচের উপর, তার প্রস্তুতিতে দেওয়া সম্পদের উপর। সূরার প্রথম শ্রোতারা এ কথা শুনেছিলেন স্বয়ং নবী ﷺ-এর নেতৃত্বে থেকে। আজকের কোনো পক্ষকে এ আয়াত নিজের বলে দাবি করার অনুমতি দেয় না, কারও ক্ষতি করার অনুমতিও দেয় না। তাবারী প্রশ্নটা রাখেন মানুষটির উপর। তাঁর ভাষায়: কে সে, যে দুনিয়ায় আল্লাহর পথে খরচ করে, সে খরচের সওয়াবের আশা রাখে, আর আল্লাহর কাছে যা আছে তা-ই চায়? তিনি বলেন, এটাই উত্তম ঋণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Given Out to Come Back",
+          "bn": "দেওয়া হয় ফেরত পেতে"
+        },
+        "p": [
+          {
+            "en": "Why call a gift a loan? Al-Qurtubi's reason here is short: it is called qard because a loan is handed out so that a substitute may be recovered. So he paraphrases the question: who will spend in the way of Allah, so that Allah gives him many times as much in its place? The word keeps the gift and its return in one thought. Whoever lends knows that something is still to come. The cutting that lies at the root of the word is explained in the reflections on 2:245 and 64:17.",
+            "bn": "দানকে ঋণ বলা কেন? কুরতুবীর কারণটা এখানে ছোট: একে কারদ বলা হয়েছে, কারণ ঋণ হাতছাড়া করা হয় তার বদলা ফিরে পাওয়ার জন্য। তাই প্রশ্নটা তিনি এভাবে বুঝিয়ে দেন: কে আল্লাহর পথে খরচ করবে, যাতে আল্লাহ তার জায়গায় তাকে বহুগুণ দেন? দেওয়া আর ফেরত পাওয়া, দুটোকেই শব্দটি এক চিন্তায় ধরে রাখে। যে ঋণ দেয়, সে জানে কিছু একটা এখনো পাওনা আছে। শব্দটির মূলে যে কাটার অর্থ, তার ব্যাখ্যা আছে ২:২৪৫ ও ৬৪:১৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The Arabs also used the word for conduct. Of anyone who did a good deed, al-Qurtubi writes, they would say he has lent, and he quotes a line of verse: when you are paid a loan, repay it; it is the man who repays, not the camel. At-Tabari has a grammarian of Basra compare the phrase to another Arab saying, I have a good loan with you, or a bad one, and cite ash-Shanfara's line about paying people their loan for what their own hands sent ahead. Here a loan is a deed that will be answered.",
+            "bn": "আরবরা শব্দটি আচরণের বেলায়ও বলত। কুরতুবী লেখেন, কেউ ভালো কাজ করলেই তারা বলত, সে ঋণ দিয়েছে। তিনি কবিতার একটি চরণ আনেন: তোমাকে ঋণ দেওয়া হলে তা শোধ করো, শোধ তো করে মানুষ, উট নয়। তাবারীর উদ্ধৃতিতে বসরার এক ব্যাকরণবিদ কথাটিকে মেলান আরবদের আরেক কথার সঙ্গে: তোমার কাছে আমার একটা ভালো ঋণ আছে, কিংবা একটা মন্দ ঋণ। প্রমাণ হিসেবে তিনি শানফারার একটি চরণ আনেন, যেখানে মানুষকে তাদের নিজেদের হাতে আগে পাঠানো কাজের ঋণ শোধ করার কথা আছে। এ ব্যবহারে ঋণ মানে এমন কাজ, যার জবাব আসবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Wealth, His Servant, Your Loan",
+          "bn": "সম্পদ তাঁর, বান্দা তাঁর, ঋণ আপনার"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di stops at the word itself. It is part of Allah's generosity, he says, that He called this a loan, when the wealth is His wealth and the servant is His servant. The surah has already said as much about ownership: 57:7 speaks of wealth in which people were only made successors, and 57:10 of an inheritance that is all Allah's. After both of those, 57:11 could simply have asked for the property back. Instead it lets the person holding it be called a lender.",
+            "bn": "সা'দী থেমে যান শব্দটির কাছেই। তিনি বলেন, একে ঋণ নাম দেওয়াটা আল্লাহরই উদারতা, কারণ সম্পদ তো তাঁর সম্পদ, আর বান্দাও তাঁর বান্দা। মালিকানার কথা সূরাটি আগেই বলে রেখেছে। ৫৭:৭ বলেছে এমন সম্পদের কথা, যাতে মানুষকে শুধু উত্তরাধিকারী করা হয়েছে। ৫৭:১০ বলেছে সেই মীরাসের কথা, যার সবটাই আল্লাহর। এরপর ৫৭:১১ সোজা সম্পদটা ফেরত চাইতে পারত। তার বদলে যার হাতে তা আছে, তাকেই সে ঋণদাতার মর্যাদা দেয়।"
+          },
+          {
+            "en": "He then adds the promise to the name: Allah pledged to multiply it many times over, and He is the Generous, the Giver, al-Karim al-Wahhab. On his reading, then, the verse holds two kindnesses: our giving receives a name it did not earn, and the return is larger than the loan. The word is no sign of need in Allah, who needs nothing. At-Tabari's words on this are in the reflection on 2:245, and al-Qurtubi's in that on 64:17.",
+            "bn": "নামের পর তিনি আনেন প্রতিশ্রুতি: আল্লাহ তা বহুগুণ বাড়িয়ে দেওয়ার কথা দিয়েছেন, আর তিনিই আল-কারীম, আল-ওয়াহহাব, মহানুভব ও পরম দাতা। তাঁর এ ব্যাখ্যায় আয়াতে দুটি অনুগ্রহ: আমাদের দান এমন নাম পেল যা সে নিজে অর্জন করেনি, আর ফেরতটা ঋণের চেয়ে বড়। শব্দটি আল্লাহর কোনো প্রয়োজনের চিহ্ন নয়, তাঁর কিছুরই প্রয়োজন নেই। এ নিয়ে তাবারীর কথা আছে ২:২৪৫ আয়াতের আলোচনায়, আর কুরতুবীর কথা ৬৪:১৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Counts as the Loan",
+          "bn": "কোন কোন কাজ এ ঋণ"
+        },
+        "p": [
+          {
+            "en": "The commentators do not give one answer. Ibn Kathir reports from 'Umar ibn al-Khattab (RA) that the loan is spending in the way of Allah, and then, with only 'it is said' before it, that it is spending on one's dependants. Al-Qurtubi puts a name to the second view: Zayd ibn Aslam said it is spending on the family. He also relays al-Hasan, who took it as voluntary acts of worship, and an unnamed view that it is the doing of good. Al-Kalbi kept to the two words: the loan is charity, and goodly means hoping for its reward from the heart, without reminders or hurt.",
+            "bn": "মুফাসসিরদের জবাব এক নয়। ইবন কাসীর উমর ইবনুল খাত্তাব (রাঃ) থেকে জানান, এ ঋণ হলো আল্লাহর পথে খরচ। তারপর 'বলা হয়' দিয়ে আনেন, এ হলো পরিবার-পরিজনের জন্য খরচ। দ্বিতীয় মতটির সঙ্গে কুরতুবী একটি নাম জুড়ে দেন: যায়দ ইবন আসলাম বলেছেন, এ হলো পরিবারের জন্য খরচ। তিনি হাসানের কথাও আনেন, যাঁর মতে এ হলো নফল ইবাদত। আর নাম ছাড়া একটি মত আনেন: এ হলো ভালো কাজ করা। কালবী থাকেন শব্দ দুটির কাছে: ঋণ মানে সদকা, আর উত্তম মানে খোঁটা ও কষ্ট না দিয়ে অন্তর থেকে সওয়াবের আশা রাখা।"
+          },
+          {
+            "en": "Ibn Kathir does more than list. What is sound, he says, is that the verse is wider than that: everyone who spends in the way of Allah with a pure intention and a true resolve enters into its general sense. He keeps 'Umar's answer and the family's share, and lets neither close the door. His measure is the intention and the resolve, not the address on the gift. Still, he is speaking of spending. Another view in al-Qurtubi steps outside money altogether.",
+            "bn": "ইবন কাসীর শুধু তালিকা দিয়ে থামেন না। তিনি বলেন, সঠিক কথা হলো আয়াতটি এর চেয়ে ব্যাপক: খাঁটি নিয়ত ও সত্যিকারের সংকল্প নিয়ে যে-ই আল্লাহর পথে খরচ করে, সে-ই এর সাধারণ অর্থের ভেতরে পড়ে। উমর (রাঃ)-এর জবাব আর পরিবারের অংশ, দুটোই তিনি রাখেন, কিন্তু কোনোটাকে দিয়ে দরজা বন্ধ করতে দেন না। তাঁর মাপকাঠি নিয়ত আর সংকল্প, দানটা কার ঠিকানায় গেল তা নয়। তবু তিনি কথা বলছেন খরচ নিয়েই। কুরতুবীর আনা পরের মতটি টাকাপয়সার সীমা একেবারে ছাড়িয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Pocket Is Empty",
+          "bn": "পকেট যখন খালি"
+        },
+        "p": [
+          {
+            "en": "It is said, al-Qurtubi writes, that the goodly loan is to say subhan Allah, al-hamdu lillah, la ilaha illa llah and Allahu akbar; Sufyan transmitted it from Abu Hayyan. No commentary read here attaches a hadith to that view. A general narration, not about this verse, does count the same four phrases as charity. Muslim (720) has it from Abu Dharr (RA), and it follows here in full. As for the family's share, the reflection on 24:38 has the wording of al-Bukhari (5351) on spending at home as sadaqa.",
+            "bn": "কুরতুবী লেখেন, বলা হয় উত্তম ঋণ হলো সুবহানাল্লাহ, আলহামদুলিল্লাহ, লা ইলাহা ইল্লাল্লাহ ও আল্লাহু আকবার বলা। আবু হাইয়ান থেকে সুফিয়ান এটি বর্ণনা করেছেন। এখানে পড়া কোনো তাফসীর এ মতের সঙ্গে হাদীস জুড়ে দেয়নি। তবে এ আয়াত নিয়ে নয়, এমন একটি সাধারণ হাদীস এই চারটি কথাকেই সদকা গণ্য করে। মুসলিম (৭২০) তা আবু যর (রাঃ) থেকে এনেছেন, পুরোটা নিচে দেওয়া হলো। আর পরিবারের অংশ নিয়ে, ঘরের খরচও যে সদকা, বুখারীর (৫৩৫১) সে হাদীসের ভাষা আছে ২৪:৩৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The Prophet ﷺ said: \"Each morning a charity is due on every joint of each of you. So every tasbih is a charity, every tahmid is a charity, every tahlil is a charity, every takbir is a charity, enjoining what is right is a charity, and forbidding what is wrong is a charity. And two rak'as that one prays in the forenoon suffice for that.\" (our translation) Tasbih is saying subhan Allah, tahmid al-hamdu lillah, tahlil la ilaha illa llah, and takbir Allahu akbar.",
+            "bn": "নবী ﷺ বলেছেন: \"তোমাদের প্রত্যেকের প্রতিটি জোড়ার উপর প্রতিদিন সকালে একটি সদকা ধার্য হয়। তাই প্রতিটি তাসবীহ সদকা, প্রতিটি তাহমীদ সদকা, প্রতিটি তাহলীল সদকা, প্রতিটি তাকবীর সদকা, ভালো কাজের আদেশ সদকা, মন্দ কাজের নিষেধ সদকা। আর চাশতের সময় পড়া দুই রাকাত নামায এসবের জন্য যথেষ্ট হয়ে যায়।\" (আমাদের অনুবাদ) তাসবীহ হলো সুবহানাল্লাহ বলা, তাহমীদ আলহামদুলিল্লাহ, তাহলীল লা ইলাহা ইল্লাল্লাহ, আর তাকবীর আল্লাহু আকবার।"
+          },
+          {
+            "en": "So the question of 57:11 need not embarrass anyone who is poor. In another general narration, in al-Bukhari (1445), people ask the Prophet ﷺ about someone who finds nothing to give, and he lowers the step each time: work and give from it, then help a person in distress, then do good and hold back from harm. The verse invites; it does not bill. Nobody may use it to shame a person who has little, to squeeze a gift out of a household in debt, or to measure anyone's faith by the amount.",
+            "bn": "তাই ৫৭:১১ আয়াতের প্রশ্নে কোনো গরিব মানুষের লজ্জা পাওয়ার কিছু নেই। বুখারীর (১৪৪৫) আরেকটি সাধারণ হাদীসে লোকেরা নবী ﷺ-কে জিজ্ঞেস করেন এমন মানুষের কথা, যার দেওয়ার কিছুই নেই। তিনি প্রতিবার ধাপটা নামিয়ে দেন: কাজ করে সেখান থেকে দেওয়া, তারপর বিপদে পড়া মানুষকে সাহায্য করা, তারপর ভালো কাজ করা আর অনিষ্ট থেকে বিরত থাকা। আয়াতটি ডাক দেয়, বিল ধরিয়ে দেয় না। যার অল্প আছে তাকে লজ্জা দিতে, দেনায় ডোবা সংসার থেকে চাপ দিয়ে দান তুলতে, কিংবা টাকার অঙ্কে কারও ঈমান মাপতে এ আয়াত ব্যবহার করা চলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clean Money and a Glad Heart",
+          "bn": "হালাল টাকা, খুশি মন"
+        },
+        "p": [
+          {
+            "en": "What makes the loan goodly? Al-Qurtubi lists the conditions, beginning from al-Qushayri, without marking where that quotation ends. The list begins inside: the giver should be true in intention and glad at heart, seeking by it the face of Allah and not show or reputation. Then it turns to the money, which should come from what is lawful. As-Sa'di's gloss covers the same ground: spending purely for Allah's face, in keeping with what pleases Him, from wealth that is lawful and good, with the soul content to part with it.",
+            "bn": "ঋণটি উত্তম হয় কিসে? কুরতুবী শর্তগুলোর একটি তালিকা দেন। শুরু করেন কুশাইরীর কথা দিয়ে, তবে সে উদ্ধৃতি কোথায় শেষ, তা চিহ্নিত করেননি। শুরুটা ভেতর থেকে: দাতার নিয়ত হবে সত্য, মন হবে খুশি। সে চাইবে আল্লাহর সন্তুষ্টি, লোক দেখানো বা নামডাক নয়। তারপর আসে টাকার কথা, তা হতে হবে হালাল। সা'দীর ব্যাখ্যা নিজের ভাষায় একই জায়গা ছুঁয়ে যায়: এমন খরচ যা খাঁটিভাবে আল্লাহর জন্য, তাঁর পছন্দের সঙ্গে মেলে, হালাল ও পবিত্র সম্পদ থেকে আসে, আর যা দিতে মন রাজি থাকে।"
+          },
+          {
+            "en": "The next item is about quality. Part of a goodly loan, al-Qurtubi's list says, is not to go looking for the poor stuff and hand that over, and it cites 2:267: do not aim at the bad of it to spend from. The fault it names is the aiming. A person with only worn things may give worn things; the verse it quotes speaks of someone who has both and reaches for the worse. The reflection on 2:267 tells more of it. Here it leaves a question to ask before giving: would I be glad to receive this?",
+            "bn": "পরের কথাটি মান নিয়ে। কুরতুবীর তালিকা বলে, উত্তম ঋণের একটি দিক হলো বেছে বেছে খারাপ জিনিসটা বের করে না দেওয়া। দলিল আসে ২:২৬৭ থেকে: খরচ করতে গিয়ে নিকৃষ্ট জিনিসের দিকে হাত বাড়িয়ো না। তালিকা যে দোষটার নাম নেয়, তা হলো ওই বাছাই। যার কাছে শুধু পুরোনো জিনিসই আছে, সে পুরোনোটাই দিতে পারে। তালিকায় আনা আয়াতটি বলে তার কথা, যার কাছে দুটোই আছে অথচ সে খারাপটা ধরে। বাকি কথা আছে ২:২৬৭ আয়াতের আলোচনায়। এখানে দেওয়ার আগে নিজেকে একটা প্রশ্ন: এটা পেলে আমি কি খুশি হতাম?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Early, Hidden and Never Mentioned",
+          "bn": "আগেভাগে, গোপনে, খোঁটা ছাড়া"
+        },
+        "p": [
+          {
+            "en": "Then comes timing. Give, the list says, while you still hope to live. It rests this on the Prophet's ﷺ answer about the best charity: the gift of someone healthy and tight-fisted, who has not put it off until the soul is at the throat and the wealth is already passing to others. The full wording, from al-Bukhari (1419), is in the reflection on 76:8. A loan made while the money still feels needed costs the lender something.",
+            "bn": "এরপর সময়ের কথা। তালিকাটি বলে, দান করতে হবে বেঁচে থাকার আশা থাকতে থাকতেই। এর ভিত্তি শ্রেষ্ঠ সদকা নিয়ে নবী ﷺ-এর জবাব: সেই মানুষের দান, যে সুস্থ, টাকা ছাড়তে যার কষ্ট হয়, আর যে দেরি করতে করতে এমন সময়ে পৌঁছায়নি যখন প্রাণ কণ্ঠনালিতে আর সম্পদ অন্যের হাতে যেতে শুরু করেছে। পুরো ভাষা বুখারী (১৪১৯) থেকে দেওয়া আছে ৭৬:৮ আয়াতের আলোচনায়। টাকাটা এখনো দরকারি মনে হচ্ছে, এমন সময়ের ঋণে দাতার কিছু খরচ হয়।"
+          },
+          {
+            "en": "Two items guard the gift after it leaves the hand. Hide it, for 2:271 says that if you conceal charity and give it to the poor, that is better for you. And do not remind anyone of it, for 2:264 says: do not cancel your charities with reminders and hurt. Al-Muyassar keeps this in his short gloss of our verse: spending in Allah's way, hoping for the reward from the heart, with no reminder and no hurt. The giver asks nothing back for it, neither thanks nor silence nor loyalty.",
+            "bn": "দুটি কথা দানটিকে হাত ছাড়ার পরও পাহারা দেয়। প্রথমটি, তা গোপন রাখা। কারণ ২:২৭১ বলে, সদকা গোপন করে গরিবদের দিলে তা তোমাদের জন্য আরও ভালো। দ্বিতীয়টি, খোঁটা না দেওয়া। কারণ ২:২৬৪ বলে, খোঁটা আর কষ্ট দিয়ে তোমাদের সদকা নষ্ট কোরো না। মুয়াসসারও এ আয়াতের ছোট ব্যাখ্যায় কথাটি রাখেন: আল্লাহর পথে খরচ করা, অন্তর থেকে সওয়াবের আশা রেখে, খোঁটা ও কষ্ট ছাড়া। দাতা এর বদলে কিছুই চাইবে না, না কৃতজ্ঞতা, না চুপ থাকা, না আনুগত্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Much Given, Counted as Little",
+          "bn": "বেশি দিয়েও কম মনে করা"
+        },
+        "p": [
+          {
+            "en": "The last items look at how the giver sees the amount. He should count as little even the much that he gives, the list says, because this whole world is little. The gift should come from the wealth he loves most, and here 3:92 is cited: you will not reach piety until you spend from what you love. And it should be plentiful. For that the list brings the Prophet's ﷺ answer about which slaves are best to free, the dearest in price and most precious to their owners; al-Bukhari (2518) records it from Abu Dharr (RA), among questions about the best deeds.",
+            "bn": "শেষ কথাগুলো দাতা নিজের দানের পরিমাণকে কোন চোখে দেখে, তা নিয়ে। তালিকাটি বলে, অনেক দিলেও সে যেন তা কম মনে করে, কারণ গোটা দুনিয়াটাই তো কম। দানটা হবে তার সবচেয়ে প্রিয় সম্পদ থেকে। এখানে আনা হয় ৩:৯২: তোমরা যা ভালোবাসো তা থেকে খরচ না করা পর্যন্ত নেকি পাবে না। আর তা হবে বেশি পরিমাণে। এর জন্য আনা হয় নবী ﷺ-এর সেই জবাব, কোন দাস মুক্ত করা সবচেয়ে ভালো: যার দাম সবচেয়ে বেশি, মালিকের কাছে যে সবচেয়ে মূল্যবান। বুখারী (২৫১৮) তা আবু যর (রাঃ) থেকে এনেছেন, সেরা আমল নিয়ে নানা প্রশ্নের মধ্যে।"
+          },
+          {
+            "en": "Read as a whole, this list is not a form that somebody else fills in about us. Most of it concerns what only the giver and Allah can see: the intention, the gladness, the hoping, the choosing, the smallness of the gift in one's own eyes. It gives no one grounds to call another person's charity unfit. Nor does plentiful fix a sum. For a person with two coins, a single coin is plenty.",
+            "bn": "পুরোটা মিলিয়ে দেখলে, তালিকাটি এমন কোনো ফরম নয় যা আমাদের হয়ে অন্য কেউ পূরণ করবে। এর বেশির ভাগ কথা এমন জিনিস নিয়ে, যা শুধু দাতা আর আল্লাহই দেখেন: নিয়ত, মনের খুশি, আশা, বাছাই, নিজের চোখে নিজের দানকে ছোট দেখা। অন্যের দানকে অযোগ্য বলার কোনো সুযোগ এ তালিকা কাউকে দেয় না। বেশি বলতে কোনো অঙ্কও বেঁধে দেওয়া হয়নি। যার কাছে দুটি মুদ্রা, তার জন্য একটিই অনেক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Repaid When Need Is Greatest",
+          "bn": "সবচেয়ে অভাবের দিনে শোধ"
+        },
+        "p": [
+          {
+            "en": "Fa-yuda'ifahu lahu: so that He multiplies it for him. The verse names no figure. At-Tabari says seven hundred for each one; al-Qurtubi says from seven to seven hundred, up to whatever multiples Allah wills. He also records how the verb is recited. Ibn Kathir, the reciter, and Ibn 'Amir read it without the alif; Nafi' and the readers of Kufa and Basra read it with the alif. 'Asim, Ibn 'Amir and Ya'qub end it with a fatha, as the answer to the question, and the rest with a damma, joined to yuqridu. The reflection on 2:245 sets the readings out.",
+            "bn": "ফাইউদা'ইফাহু লাহু: ফলে তিনি তার জন্য তা বহুগুণ বাড়িয়ে দেবেন। আয়াত কোনো অঙ্ক বলে না। তাবারী বলেন, প্রতি একটির বদলে ৭০০। কুরতুবী বলেন ৭ থেকে ৭০০, আর আল্লাহ যত গুণ চান তত পর্যন্ত। ক্রিয়াটি কীভাবে পড়া হয়, তা-ও তিনি জানান। কারী ইবন কাসীর ও ইবন আমির পড়েছেন আলিফ ছাড়া, নাফি' এবং কূফা ও বসরার কারীরা আলিফ সহ। আসিম, ইবন আমির ও ইয়াকুব শেষে যবর দেন, প্রশ্নের জবাব হিসেবে। বাকিরা দেন পেশ, ইউকরিদু ক্রিয়ার সঙ্গে জুড়ে। পাঠগুলো সাজানো আছে ২:২৪৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Wa lahu ajrun karim: and his is a noble reward. At-Tabari, al-Qurtubi and al-Muyassar all say it is the Garden. As-Sa'di says when the multiplying happens, and why that matters: its place is the Day of Resurrection, a day when everyone's poverty becomes plain and each person needs the least bit of good recompense. Here the lender has and the poor person lacks. On that Day every lender will be poor, and exactly then the loan comes back. The next verse, 57:12, opens on that Day.",
+            "bn": "ওয়া লাহু আজরুন কারীম: আর তার জন্য থাকবে সম্মানজনক প্রতিদান। তাবারী, কুরতুবী ও মুয়াসসার তিনজনই বলেন, তা জান্নাত। বাড়িয়ে দেওয়াটা কবে হবে, আর তাতে কী আসে যায়, তা বলেন সা'দী: এর জায়গা কিয়ামতের দিন, যেদিন প্রত্যেকের অভাব প্রকাশ হয়ে পড়বে আর প্রত্যেকেরই দরকার হবে উত্তম প্রতিদানের সামান্যতম অংশটুকুও। এখানে ঋণদাতার আছে, গরিবের নেই। সেদিন প্রত্যেক ঋণদাতাই হবে অভাবী, আর ঋণটা ফিরে আসবে ঠিক তখনই। পরের আয়াত ৫৭:১২ শুরু হয় সেই দিনের কথা দিয়ে।"
+          },
+          {
+            "en": "Ibn Kathir closes his note here with a report from Ibn Mas'ud (RA), through Ibn Abi Hatim: when this verse came down, Abu d-Dahdah (RA) gave away a garden of palms. Ibn Kathir gives no grading, so it is only mentioned, as in the reflections on 2:245 and 64:17. The verse's own question still has no name in it. A meal, a debt quietly forgiven or a word of praise, offered for His face today, could be a reply.",
+            "bn": "ইবন কাসীর এখানে তাঁর আলোচনা শেষ করেন ইবন আবী হাতিমের সূত্রে ইবন মাসউদ (রাঃ)-এর একটি বর্ণনা দিয়ে: এ আয়াত নাযিল হলে আবুদ দাহদাহ (রাঃ) তাঁর খেজুরবাগান দান করে দেন। ইবন কাসীর এর মান জানাননি। তাই ২:২৪৫ ও ৬৪:১৭ আয়াতের আলোচনার মতো এখানেও তার শুধু উল্লেখ রইল। আয়াতটির নিজের প্রশ্নে এখনো কারও নাম বসানো নেই। আজ শুধু তাঁর জন্য এক বেলার খাবার, চুপচাপ মাফ করে দেওয়া একটা পাওনা, কিংবা প্রশংসার একটি কথা, তা-ও হতে পারে একটি জবাব।"
+          }
+        ]
+      }
+    ]
+  },
   "57:12": {
     "sections": [
       {

@@ -79701,6 +79701,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you give way to a promise or a threat, measure how far it can reach; then hold to the truth you have been shown, and trust the One who made you.",
     "lessonBn": "কোনো লোভ বা হুমকির কাছে নত হওয়ার আগে মেপে দেখুন তার দৌড় কতদূর। তারপর আঁকড়ে থাকুন সেই সত্যকে, যা আপনাকে দেখানো হয়েছে, আর ভরসা রাখুন তাঁর উপর, যিনি আপনাকে সৃষ্টি করেছেন।"
+  },
+  "57:11": {
+    "reflectionEn": "Who will lend to Allah? The question has no name attached. It does not say who is rich enough, or good enough. It waits for an answer. What I would be lending was never mine: the wealth is His, and so am I. Still He calls it my loan, promises to return it many times over, and adds a noble reward. Then I wonder whether small things might count: a meal bought for the family with Him in mind, a quiet transfer nobody hears about, a few words of His praise on a day when my pocket is empty. What spoils the loan is rarely its size. It is the wish to be seen, the leftover I would not keep myself, the reminder I let slip later.",
+    "reflectionBn": "আল্লাহকে ঋণ দেবে কে? প্রশ্নটায় কারও নাম বসানো নেই। কে যথেষ্ট ধনী, কে যথেষ্ট ভালো, সে কথা এখানে নেই। আছে শুধু জবাবের অপেক্ষা। যা ঋণ দেব, তা তো কখনো আমার ছিলই না। সম্পদ তাঁর, আমিও তাঁর। তবু তিনি একে বলেন আমার দেওয়া ঋণ, বহুগুণ বাড়িয়ে ফেরত দেওয়ার কথা দেন, সঙ্গে রাখেন সম্মানজনক প্রতিদান। তখন ভাবি, হয়তো ছোট ছোট জিনিসও এর মধ্যে পড়ে: তাঁর কথা মনে রেখে পরিবারের জন্য কেনা খাবার, কাউকে না জানিয়ে পাঠানো কিছু টাকা, পকেট খালি থাকার দিনে তাঁর প্রশংসার দুটো কথা। ঋণটা পরিমাণে কম বলে নষ্ট হয় কমই। নষ্ট করে লোকে দেখুক এই ইচ্ছা, নিজে রাখতাম না এমন উচ্ছিষ্ট জিনিস, আর পরে মুখ ফসকে বলে ফেলা খোঁটা।",
+    "pointsEn": [
+      "If this question were put to me by name today, what would I answer, and with what in my hand?",
+      "Which of my ordinary expenses could become a loan to Allah if I only remembered Him while paying?",
+      "When I give things away, do I choose what I would still be glad to own, or what I wanted out of the house?",
+      "Is there a gift I have mentioned since giving it, and can I resolve never to mention it again?",
+      "On days when I have nothing to spend, what good word or act can I still offer Him?"
+    ],
+    "pointsBn": [
+      "আজ যদি নাম ধরে আমাকেই এ প্রশ্ন করা হতো, আমি কী জবাব দিতাম? হাতে তখন কী থাকত?",
+      "রোজকার কোন খরচটা আল্লাহকে দেওয়া ঋণ হয়ে যেতে পারে, যদি দেওয়ার সময় শুধু তাঁকে মনে রাখি?",
+      "কিছু দান করার সময় আমি কি এমন জিনিস বাছি যা নিজের কাছে থাকলেও খুশি হতাম, নাকি যা ঘর থেকে বিদায় করতে চাইছিলাম?",
+      "কাউকে কিছু দেওয়ার পর সে কথা কি আবার তুলেছি? আর কখনো তুলব না, এ সিদ্ধান্ত কি নিতে পারি?",
+      "যেদিন খরচ করার মতো কিছুই থাকে না, সেদিনও কোন ভালো কথা বা কাজ তাঁর জন্য করতে পারি?"
+    ],
+    "lessonEn": "Answer Allah's question with what you have: give it clean, glad and quiet, and trust Him to return it many times over on the Day you need it most.",
+    "lessonBn": "আপনার যা আছে তা দিয়েই আল্লাহর প্রশ্নের জবাব দিন: হালাল থেকে, খুশিমনে, নীরবে। আর ভরসা রাখুন, যেদিন সবচেয়ে বেশি দরকার হবে, সেদিন তিনি তা বহুগুণে ফেরত দেবেন।"
   }
 };
 
