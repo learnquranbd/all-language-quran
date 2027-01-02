@@ -1635,6 +1635,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "32:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Easy Question, Still Answered",
+          "bn": "সহজ প্রশ্ন, তবু জবাব এল"
+        },
+        "p": [
+          {
+            "en": "A-fa-man kana mu'minan ka-man kana fasiqan, la yastawun: is someone who was a believer like someone who was defiantly disobedient? They are not equal. Six of the eight Arabic words ask, and the last two settle it. The question comes straight after 32:17 has said that no soul knows what is hidden for the worshippers of 32:16. The two verses that follow show where each side ends, and the reflection on 32:19 follows them there. This reflection stays with the comparison itself.",
+            "bn": "আফামান কানা মু'মিনান কামান কানা ফাসিকান, লা ইয়াসতাউন: যে মুমিন ছিল, সে কি তার মতো, যে ছিল ফাসিক, অর্থাৎ অবাধ্য? তারা সমান নয়। আরবি ৮টি শব্দের ৬টিতে প্রশ্ন, শেষ ২টিতে মীমাংসা। এর ঠিক আগে ৩২:১৭ আয়াত বলেছে, ৩২:১৬ আয়াতের ইবাদতকারীদের জন্য কী লুকিয়ে রাখা আছে তা কেউ জানে না। পরের দুটি আয়াত দেখায় কোন পক্ষ কোথায় গিয়ে পৌঁছায়, আর ৩২:১৯ আয়াতের আলোচনা সেদিকেই এগিয়েছে। এ লেখা থাকছে শুধু তুলনাটুকু নিয়ে।"
+          },
+          {
+            "en": "Why ask something so plain? As-Sa'di says Allah is alerting minds to what is already settled in them: two things that differ and stand far apart are not equal, and His wisdom requires that they not be. At-Tabari voices the reply as kalla, no, they are not equal before Allah. In 38:28 a close question is left for the listener to answer. Here the answer is spoken, so nobody who hears the verse is left to guess at it.",
+            "bn": "এত সোজা কথা জিজ্ঞেস করা কেন? সা'দী বলেন, মানুষের বুদ্ধিতে যা আগে থেকেই গাঁথা আছে, আল্লাহ সেটাই জাগিয়ে দিচ্ছেন। যে দুটি জিনিস আলাদা আর পরস্পর থেকে অনেক দূরে, তারা সমান হয় না, আর সমান না হওয়াটাই তাঁর হিকমতের দাবি। তাবারী জবাবটা শোনান 'কাল্লা' বলে: কখনো না, আল্লাহর কাছে তারা সমান নয়। ৩৮:২৮ আয়াতে প্রায় এমনই এক প্রশ্নের উত্তর শ্রোতার উপর ছেড়ে দেওয়া হয়েছে। এখানে উত্তরটা মুখেই বলে দেওয়া, কাউকে আন্দাজ করতে হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Promise, Warning, Command, Prohibition",
+          "bn": "ওয়াদা, হুঁশিয়ারি, আদেশ, নিষেধ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari measures the two people against the same four things. On one side he puts the disbeliever who denies Allah's promise and His warning and goes against His command and His prohibition. On the other is the believer in Allah, who affirms that promise and that warning and obeys Him in what He commands and what He forbids. In this telling both have been promised, warned, commanded and forbidden. What separates them is what each one did with it.",
+            "bn": "তাবারী দুজনকে মাপেন একই চারটি জিনিস দিয়ে। এক পাশে সেই কাফির, যে আল্লাহর ওয়াদা আর হুঁশিয়ারিকে মিথ্যা বলে, তাঁর আদেশ আর নিষেধের উল্টো পথে চলে। অন্য পাশে আল্লাহতে বিশ্বাসী মুমিন। সে ওই ওয়াদা আর হুঁশিয়ারিকে সত্য বলে মানে, আদেশেও তাঁর কথা শোনে, নিষেধেও শোনে। এই বর্ণনায় ওয়াদা, হুঁশিয়ারি, আদেশ, নিষেধ দুজনের সামনেই এসেছে। তফাত হয়েছে এগুলো পেয়ে কে কী করল, সেখানে।"
+          },
+          {
+            "en": "The others draw the believer in similar lines. Ibn Kathir: he believed in Allah's signs and followed His messengers. The Muyassar: he obeyed Allah and His Messenger and affirmed His promise and His warning. Each pairs something held true with something done. As-Sa'di adds what is left undone. Among the effects of this man's faith he counts giving up the things that anger Allah, things whose presence, he says, does harm to faith. Obedience here includes the word or the deal a person walked away from.",
+            "bn": "অন্যরাও মুমিনের ছবি আঁকেন কাছাকাছি রেখায়। ইবন কাসীর: সে আল্লাহর নিদর্শনে ঈমান এনেছে আর তাঁর রাসূলদের অনুসরণ করেছে। মুয়াসসার: সে আল্লাহ ও তাঁর রাসূলের অনুগত, তাঁর ওয়াদা আর হুঁশিয়ারিকে সত্য বলে মানে। প্রত্যেকেই মনে মানার সঙ্গে কাজে করাকে জুড়েছেন। সা'দী যোগ করেন ছেড়ে দেওয়ার কথা। যা আল্লাহকে অসন্তুষ্ট করে তা ছেড়ে দেওয়াকে তিনি এই মানুষটির ঈমানের ফল হিসেবে ধরেন, কারণ তাঁর কথায় ওসব থাকলে ঈমানের ক্ষতি হয়। যে কথাটা বলতে গিয়ে কেউ থেমে গেল, যে লেনদেন থেকে সরে এল, সেটাও তাই আনুগত্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far Does Fasiq Reach?",
+          "bn": "ফাসিক শব্দের সীমা কতদূর?"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains fasiq here as someone who has gone out of obedience to his Lord and denies the messengers sent to him. The idea of going out belongs to the root, and the reflection on 2:26 tells its story. The word can cover more than a single degree: 49:7 names disbelief, fusuq and disobedience in a row, and the commentators there differ over what the middle word means. So it is fair to ask which fasiq is meant in this verse.",
+            "bn": "ইবন কাসীর এখানে ফাসিকের অর্থ করেন: যে তার রবের আনুগত্য থেকে বেরিয়ে গেছে, আর তার কাছে পাঠানো রাসূলদের মিথ্যা বলে। বেরিয়ে যাওয়ার অর্থটা শব্দের মূলেই আছে, সে কথা ২:২৬ আয়াতের আলোচনায় এসেছে। শব্দটির ভেতরে একাধিক স্তর থাকতে পারে। ৪৯:৭ আয়াত কুফর, ফুসূক আর অবাধ্যতার নাম পরপর নিয়েছে, আর মাঝেরটির অর্থ নিয়ে সেখানে মুফাসসিরদের মতভেদ আছে। তাই প্রশ্ন ওঠা স্বাভাবিক, এ আয়াতে কোন ফাসিকের কথা?"
+          },
+          {
+            "en": "Several answer: a person whose defiance is disbelief. Al-Qurtubi argues from the passage itself. Their fisq was by kufr, he says, because the denial mentioned at its end, in 32:20, requires that. At-Tabari's word is the disbeliever, and on 32:20 he explains those who did fisq as people who disbelieved in Allah and parted from obedience to Him, adding Qatada's gloss that they associated partners with Him. The Muyassar describes someone who disbelieved in Allah and His messengers and denied the Last Day.",
+            "bn": "কয়েকজনের উত্তর: যার অবাধ্যতা আসলে কুফর। কুরতুবী যুক্তি নেন আয়াতগুলোর ভেতর থেকেই। তাঁর মতে তাদের ফিসক ছিল কুফরের কারণে, কেননা শেষে ৩২:২০ আয়াতে যে মিথ্যা বলার কথা আছে, তা এটাই দাবি করে। তাবারী সরাসরি কাফির শব্দটিই ব্যবহার করেন। ৩২:২০ আয়াতে এসে তিনি বলেন, ফিসক করেছে তারা, যারা আল্লাহকে অস্বীকার করেছে আর তাঁর আনুগত্য থেকে আলাদা হয়ে গেছে। সঙ্গে আনেন কাতাদার ব্যাখ্যা: তারা শিরক করেছে। মুয়াসসারের বর্ণনায় সে আল্লাহ ও তাঁর রাসূলদের অস্বীকার করেছে, শেষ দিনকে মিথ্যা বলেছে।"
+          },
+          {
+            "en": "As-Sa'di does not use the word disbeliever here. He describes a heart emptied of faith, with limbs that hurry into every sin, and says that by his fisq the man went out of obedience to Allah. In their glosses of the word, none of these commentators describes a believer who slipped and is sorry. That is worth knowing for anyone who hears this verse on a bad day and fears it has shut a door. Three verses later even the nearer punishment comes with a hope attached: perhaps they will return (32:21).",
+            "bn": "সা'দী এখানে কাফির শব্দটি বলেন না। তিনি বলেন এমন এক অন্তরের কথা, যা ঈমানশূন্য, আর এমন হাত-পায়ের কথা, যা সব রকম গুনাহের দিকে ছোটে। নিজের ফিসকের কারণেই সে আল্লাহর আনুগত্য থেকে বেরিয়ে গেছে। শব্দটির ব্যাখ্যায় এঁদের কেউই এমন মুমিনের বর্ণনা দেন না, যে পা পিছলে পড়েছে আর তাতে অনুতপ্ত। মন খারাপের দিনে এ আয়াত শুনে যার ভয় হয় যে দরজা বুঝি বন্ধ হয়ে গেল, কথাটা তার জানা থাকা ভালো। তিনটি আয়াত পরে কাছের শাস্তির কথাটিও আসে একটা আশা নিয়ে: হয়তো তারা ফিরে আসবে (৩২:২১)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Singulars and a Plural",
+          "bn": "দুটি একবচন, একটি বহুবচন"
+        },
+        "p": [
+          {
+            "en": "The verse speaks of one believer and one fasiq, then says they are not equal with a plural verb. The reflection on 32:19 gives the reason at-Tabari and al-Baghawi share: all believers and all the defiant are meant, not two individuals. At-Tabari also appeals to how Arabs talk. When two are mentioned and no particular two are being aimed at, he says, the Arabs treat them the way they treat a plural. On this explanation the grammar itself keeps the verse from closing around two names.",
+            "bn": "আয়াত বলছে একজন মুমিন আর একজন ফাসিকের কথা, অথচ 'তারা সমান নয়' বলার ক্রিয়াটি বহুবচন। তাবারী ও বাগাভী যে কারণে একমত, ৩২:১৯ আয়াতের আলোচনায় তা আছে: উদ্দেশ্য দুজন ব্যক্তি নয়, সব মুমিন আর সব ফাসিক। তাবারী আরবদের কথা বলার রীতিও টেনে আনেন। তিনি বলেন, দুজনের কথা এলে যদি নির্দিষ্ট কোনো দুজন লক্ষ্য না হয়, আরবরা তাদের সঙ্গে বহুবচনের মতোই আচরণ করে। এই ব্যাখ্যায় আয়াতের ভাষাই অর্থকে দুটি নামের মধ্যে আটকে যেতে দেয় না।"
+          },
+          {
+            "en": "Al-Qurtubi collects two accounts from the grammarians. Az-Zajjaj and others say the word man (whoever) suits one person and many; an-Nahhas says its wording stands for a group, which is why the verb is plural, and calls this the view of many grammarians. Others say the plural is for two, because one joined to another is already a plural, and az-Zajjaj said this as well. Al-Qurtubi thinks the report about two men points to the second account.",
+            "bn": "কুরতুবী ব্যাকরণবিদদের কাছ থেকে দুটি ব্যাখ্যা জড়ো করেন। যাজ্জাজ ও অন্যরা বলেন, 'মান' অর্থাৎ 'যে' শব্দটি একজনের বেলায়ও চলে, অনেকের বেলায়ও। নাহহাস বলেন, শব্দটি একটি দলের অর্থ দেয়, ক্রিয়া বহুবচন সেজন্যই, আর অনেক ব্যাকরণবিদের মত এটাই। অন্যরা বলেন, বহুবচনটি দুজনের জন্যই, কারণ একের সঙ্গে আরেকজন যোগ হলেই তো বহু হয়ে গেল। যাজ্জাজ এ কথাও বলেছেন। দুজন মানুষকে নিয়ে যে বর্ণনা আছে, কুরতুবীর মতে তা দ্বিতীয় ব্যাখ্যার দিকেই ইঙ্গিত করে।"
+          },
+          {
+            "en": "As his example of two people followed by plural verbs he quotes an unnamed poet: \"Is death not equal between the two of them, once they have died and come to be in the graves?\" (our translation). He cites it for its grammar. Its subject, though, is the very thing that makes this verse hard to feel. At a graveside two lives do look level. The poet tells us what the eye sees there, and the verse speaks of what Allah knows.",
+            "bn": "দুজনের পরে বহুবচন ক্রিয়ার উদাহরণ দিতে তিনি এক কবির পঙক্তি আনেন, কবির নাম বলেন না: \"মৃত্যু কি তাদের দুজনের মাঝে সমান নয়, যখন তারা মারা গেছে আর কবরে গিয়ে পৌঁছেছে?\" (আমাদের অনুবাদ)। তিনি পঙক্তিটি এনেছেন ব্যাকরণের খাতিরে। কিন্তু এর বিষয়টাই এমন, যার কারণে এ আয়াত মন দিয়ে টের পাওয়া কঠিন হয়। কবরের পাশে দাঁড়ালে দুটি জীবনকে সত্যিই সমান মনে হয়। কবি বলছেন চোখ সেখানে যা দেখে তার কথা, আর আয়াত বলছে আল্লাহ যা জানেন তার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How the Report Reached Us",
+          "bn": "বর্ণনাটি যে পথে এসেছে"
+        },
+        "p": [
+          {
+            "en": "Some commentators tie the verse to a quarrel between 'Ali ibn Abi Talib (RA) and another man. The reflection on 32:19 tells it, so only its route is described here. At-Tabari begins with 'it has been mentioned', and his chain runs through Ibn Ishaq from some of his companions, who are not named, from 'Ata' ibn Yasar. Al-Wahidi brings it by another chain, through Sa'id ibn Jubayr from Ibn 'Abbas (RA). Al-Baghawi tells it with no chain. No commentary read here grades it.",
+            "bn": "কয়েকজন মুফাসসির আয়াতটিকে আলী ইবন আবী তালিব (রাঃ) ও আরেকজনের এক কথা কাটাকাটির সঙ্গে জোড়েন। ঘটনাটি আছে ৩২:১৯ আয়াতের আলোচনায়, এখানে শুধু বর্ণনার পথটা দেখা যাক। তাবারী শুরু করেন 'উল্লেখ করা হয়েছে' বলে। তাঁর সনদ গেছে ইবন ইসহাক হয়ে তাঁর কয়েকজন সঙ্গীর মাধ্যমে আতা ইবন ইয়াসার পর্যন্ত, আর ওই সঙ্গীদের নাম বলা নেই। ওয়াহিদী আনেন আরেক সনদে, সাঈদ ইবন জুবাইর হয়ে ইবন আব্বাস (রাঃ) থেকে। বাগাভী বলেন সনদ ছাড়াই। এখানে পড়া কোনো তাফসীরই বর্ণনাটির মান বলেনি।"
+          },
+          {
+            "en": "Nor do they agree on the second man. At-Tabari, al-Wahidi and al-Baghawi name al-Walid ibn 'Uqbah (RA), and al-Qurtubi gives that name first, from Ibn 'Abbas (RA) and 'Ata' ibn Yasar. Ibn Kathir names 'Uqbah ibn Abi Mu'ayt, citing the same 'Ata', as-Suddi and others, and al-Qurtubi records that view from az-Zajjaj and an-Nahhas. As-Sa'di and the Muyassar mention no occasion. Al-Qurtubi notes an objection to the first account: it puts the word fasiq on al-Walid. He was a Companion, and no verdict on him is offered here. The reflection on 49:6 sets out what was said about that word and his name.",
+            "bn": "দ্বিতীয় মানুষটি কে, তা নিয়েও তাঁরা একমত নন। তাবারী, ওয়াহিদী ও বাগাভী নাম নেন ওয়ালীদ ইবন উকবা (রাঃ)-এর। কুরতুবীও ইবন আব্বাস (রাঃ) ও আতা ইবন ইয়াসারের বরাতে প্রথমে এ নামটিই আনেন। ইবন কাসীর বলেন উকবা ইবন আবী মুয়াইতের কথা, সেই আতা, সুদ্দী ও অন্যদের বরাতে। কুরতুবী যাজ্জাজ ও নাহহাস থেকে এ মতও লিখেছেন। সা'দী আর মুয়াসসার কোনো প্রেক্ষাপটের কথা তোলেন না। কুরতুবী প্রথম বর্ণনাটির উপর একটি আপত্তির কথা জানান: তাতে ফাসিক শব্দটি ওয়ালীদের উপর এসে পড়ে। তিনি একজন সাহাবী, তাঁর ব্যাপারে এখানে কোনো রায় দেওয়া হচ্ছে না। ওই শব্দ আর তাঁর নাম নিয়ে কে কী বলেছেন, তা ৪৯:৬ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "One thing can be noticed without judging anybody. The claims made in that exchange, as the reflection on 32:19 gives them, are about speech and strength in battle. The verse that is said to have followed takes up neither. It asks about faith and about leaving obedience, and about nothing else. Whichever account is right, the listener can carry that away: the things people usually compare when they want to win an argument are not in the question Allah asks.",
+            "bn": "কাউকে বিচার না করেও একটা জিনিস চোখে পড়ে। ৩২:১৯ আয়াতের আলোচনায় ওই কথা কাটাকাটির যে দাবিগুলো আছে, সেগুলো কথার জোর আর যুদ্ধের শক্তি নিয়ে। এর পরে যে আয়াত নাযিল হয়েছে বলা হয়, তা এ দুটির কোনোটিই তোলে না। আয়াতের প্রশ্ন শুধু ঈমান নিয়ে, আর আনুগত্য ছেড়ে বেরিয়ে যাওয়া নিয়ে। যে বর্ণনাই ঠিক হোক, শ্রোতা এটুকু সঙ্গে নিয়ে যেতে পারেন: তর্কে জিততে মানুষ সাধারণত যা যা মেলায়, আল্লাহর প্রশ্নে সেগুলোর নামগন্ধও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Here, at Death, and Hereafter",
+          "bn": "দুনিয়ায়, মৃত্যুতে, আখিরাতে"
+        },
+        "p": [
+          {
+            "en": "Not equal in what, and when? At-Tabari looks ahead: those who disbelieve and those who believe are not level before Allah in what He will do with them on the Day of Resurrection. Ibn Kathir says the same, before Allah on that Day, and calls it His justice. Qatada, whom at-Tabari quotes through his chain, speaks of more than that Day: \"No, by Allah, they were not equal in this world, nor at death, nor in the Hereafter\" (our translation).",
+            "bn": "কীসে সমান নয়, আর কখন? তাবারী তাকান সামনের দিকে: যারা কুফর করে আর যারা ঈমান আনে, কিয়ামতের দিন আল্লাহ তাদের সঙ্গে যা করবেন তাতে তারা তাঁর কাছে এক কাতারে থাকবে না। ইবন কাসীরও তা-ই বলেন: সেদিন আল্লাহর কাছে। আর একে তিনি বলেন আল্লাহর ইনসাফ। তাবারী নিজের সনদে কাতাদার যে কথা আনেন, তাতে শুধু সেই দিনের কথা নয়: \"না, আল্লাহর কসম, তারা দুনিয়াতে সমান ছিল না, মৃত্যুর সময়েও না, আখিরাতেও না\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "One phrase keeps coming back in these comments: before Allah. At-Tabari has it, Ibn Kathir has it, and so does the Muyassar. As-Sa'di says the two are unequal by reason and by revelation, and that their reward in the Hereafter is unequal too. The difference they describe is one that Allah knows and Allah repays. Nothing written here should be taken to mean that one person's life, safety or rights are worth less than another's. Fairness is owed to both, as the next section says.",
+            "bn": "এসব ব্যাখ্যায় একটি কথা বারবার ফিরে আসে: আল্লাহর কাছে। তাবারী কথাটা বলেছেন, ইবন কাসীর বলেছেন, মুয়াসসারেও আছে। সা'দী বলেন, বুদ্ধির বিচারেও দুজন সমান নয়, শরীয়তের বিচারেও নয়, আখিরাতে তাদের প্রতিদানও সমান নয়। তাঁরা যে তফাতের কথা বলছেন, তা আল্লাহ জানেন, তার প্রতিদানও আল্লাহই দেন। এ লেখার কোনো কথা থেকে যেন কেউ না ভাবেন যে একজনের জীবন, নিরাপত্তা বা অধিকারের দাম আরেকজনের চেয়ে কম। ইনসাফ দুজনেরই পাওনা, পরের অংশে সে কথাই আসছে।"
+          },
+          {
+            "en": "Ibn Kathir sets three other verses beside ours: 45:21, 38:28 and 59:20. The first two have their own reflections. The third reads: not equal are the companions of the Fire and the companions of the Garden; the companions of the Garden are those who succeed. Al-Qurtubi explains unequal there as in merit and in rank, and sends his reader back to what he wrote on our verse, among others. At-Tabari explains success: they reached what they sought and were saved from what they feared.",
+            "bn": "ইবন কাসীর এ আয়াতের পাশে আরও তিনটি আয়াত রাখেন: ৪৫:২১, ৩৮:২৮ আর ৫৯:২০। প্রথম দুটির আলাদা আলোচনা আছে। তৃতীয়টির অর্থ: জাহান্নামের অধিবাসী আর জান্নাতের অধিবাসী সমান নয়, জান্নাতের অধিবাসীরাই সফল। সেখানে সমান নয় কথাটার ব্যাখ্যায় কুরতুবী বলেন, ফযীলতে আর মর্যাদায়। বাকিটার জন্য তিনি পাঠককে ফেরত পাঠান আমাদের আয়াতসহ কয়েকটি আয়াতে তাঁর আগের লেখার কাছে। সফল হওয়ার মানে তাবারী বলেন এভাবে: তারা যা চেয়েছিল তা পেয়েছে, আর যা ভয় করত তা থেকে বেঁচে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name That Can Come Back",
+          "bn": "যে অভিযোগ নিজের দিকেই ফেরে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a saying of the Prophet ﷺ to this verse. A general narration, which is not about the verse or the quarrel above, does concern its word. In Sahih al-Bukhari (6045), Abu Dharr (RA) heard the Prophet ﷺ say: \"No man accuses another man of fusuq, nor accuses him of kufr, but it comes back upon him, if his companion is not like that\" (our translation). The accusation does not disappear when it is false. It returns to the one who made it.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয় না। তবে একটি সাধারণ হাদীস আছে, যা এ আয়াত বা উপরের কথা কাটাকাটি নিয়ে নয়, কিন্তু আয়াতের শব্দটি নিয়ে। সহীহ বুখারীতে (৬০৪৫) আবূ যর (রাঃ) নবী ﷺ-কে বলতে শুনেছেন: \"কোনো ব্যক্তি আরেক ব্যক্তির বিরুদ্ধে ফুসূকের অভিযোগ তুললে, কিংবা তার বিরুদ্ধে কুফরের অভিযোগ তুললে, তা তার নিজের উপরই ফিরে আসে, যদি তার সঙ্গী তেমন না হয়\" (আমাদের অনুবাদ)। অভিযোগ মিথ্যা হলে হাওয়ায় মিলিয়ে যায় না। যে দিয়েছিল, তার কাছেই ফেরত আসে।"
+          },
+          {
+            "en": "So the limit of this verse needs saying plainly. It describes two ways of standing before Allah, and it licenses nothing against any living person or community. It gives no one the right to point across a room and say, that is the fasiq of 32:18. Nor does 'not equal' mean that fairness may be dropped. The Qur'an orders justice even towards people we dislike, in 5:8. How Allah will judge between two people is His to settle; being fair to both of them is ours.",
+            "bn": "তাই এ আয়াতের সীমাটা সোজাসুজি বলা দরকার। আয়াতটি আল্লাহর সামনে দাঁড়ানোর দুটি অবস্থার বর্ণনা দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি দেয় না। ঘরের ওপাশে কাউকে দেখিয়ে 'ওই যে ৩২:১৮ আয়াতের ফাসিক' বলার অধিকারও কাউকে দেয় না। আবার 'সমান নয়' মানে এ-ও নয় যে ইনসাফ ছেড়ে দেওয়া যাবে। যাদের অপছন্দ করি, তাদের সঙ্গেও ইনসাফের হুকুম কুরআনেই আছে, ৫:৮ আয়াতে। দুজনের মধ্যে আল্লাহ কী ফয়সালা করবেন তা তাঁর ব্যাপার, দুজনের সঙ্গেই ইনসাফ করা আমাদের দায়িত্ব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lived In, or Left to Fall",
+          "bn": "আবাদ ঘর, নাকি পোড়ো বাড়ি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's two portraits, which the reflection on 32:19 sets out, rest on two verbs that would suit a house as well. Faith has made the believer's heart inhabited; the other heart has gone to ruin. The picture can be taken a step further, though the step is ours and not his. A house is seldom ruined in one night. Usually a small leak is left, then a room is shut, and at last nobody lives there. A heart may also be lost by repairs put off.",
+            "bn": "৩২:১৯ আয়াতের আলোচনায় সা'দীর আঁকা যে দুটি ছবি আছে, তার ভিত্তি দুটি ক্রিয়া, যা একটা বাড়ির বেলায়ও মানিয়ে যায়। ঈমান মুমিনের অন্তরকে আবাদ করেছে, আর অন্য অন্তরটি হয়ে গেছে বিরান। ছবিটাকে আরেক ধাপ এগিয়ে নেওয়া যায়, তবে সেই ধাপ আমাদের, তাঁর নয়। বাড়ি এক রাতে ভেঙে পড়ে কমই। প্রথমে ছাদের একটা ফুটো পড়ে থাকে, তারপর একটা ঘরে তালা পড়ে, শেষে আর কেউ থাকে না। মেরামত কাল-পরশু করতে করতে অন্তরও এভাবে হাতছাড়া হতে পারে।"
+          },
+          {
+            "en": "In his account the limbs follow the heart, in both people. That gives a reader something to check that is close at hand. Where did my hands, my eyes and my words go today, and how quickly? Then choose one repair before sleeping. Leave one thing because it displeases Allah, and let no one know you left it. Carry out one command you have been postponing. The question of 32:18 is easy to answer with the tongue, and a day lived in obedience answers it better.",
+            "bn": "তাঁর বর্ণনায় দুজনের বেলাতেই হাত-পা চলে অন্তরের পিছু পিছু। এতে পাঠক হাতের কাছেই যাচাই করার মতো একটা জিনিস পান। আজ আমার হাত, চোখ আর মুখের কথা কোন দিকে গেছে, আর কত তাড়াতাড়ি? তারপর ঘুমানোর আগে একটা মেরামত বেছে নিন। আল্লাহ অপছন্দ করেন বলে একটা জিনিস ছেড়ে দিন, আর ছেড়েছেন যে তা কাউকে জানাবেন না। যে হুকুমটা পিছিয়ে দিচ্ছিলেন, তার একটা আজ পালন করুন। ৩২:১৮ আয়াতের প্রশ্নের উত্তর মুখে দেওয়া সহজ। তার চেয়ে ভালো উত্তর আনুগত্যে কাটানো একটা দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "32:19": {
     "sections": [
       {

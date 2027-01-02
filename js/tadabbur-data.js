@@ -80279,6 +80279,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Tell the truth about your pain and keep hoping in your Lord, and prepare now for the day it lifts, because He will see what you do with the ease.",
     "lessonBn": "নিজের কষ্টের কথা সত্য করেই বলুন, আর রবের উপর আশা রাখুন। কষ্ট সরে যাওয়ার দিনটির জন্য এখনই তৈরি হোন, কারণ সহজ সময়ে আপনি কী করেন, তিনি তা দেখবেন।"
+  },
+  "32:18": {
+    "reflectionEn": "The question is almost too easy. Is someone who believed like someone who broke away from obedience? Any listener could answer, yet the verse answers anyway: they are not equal. Perhaps I need to hear it, because life can look as if it makes no difference. The honest and the careless wait in the same queues, fall ill in the same wards, and are buried in the same ground. Before Allah the difference is real. The verse does not hand me a list of names, and it does not ask me to sort my neighbours. It speaks of two ways of living, and only one life is mine to examine. So which way did I lean today, when obeying Him cost me something and nobody would have known?",
+    "reflectionBn": "প্রশ্নটা এতই সহজ যে উত্তর খুঁজতে হয় না। যে ঈমান এনেছে, সে কি তার মতো, যে আনুগত্য ছেড়ে বেরিয়ে গেছে? যে কেউ বলে দিতে পারে, তবু আয়াত নিজেই জবাব দেয়: তারা সমান নয়। কথাটা হয়তো আমার শোনা দরকার, কারণ বাইরে থেকে দেখলে মনে হয় এতে কিছু আসে যায় না। সৎ আর বেপরোয়া মানুষ একই লাইনে দাঁড়ায়, একই ওয়ার্ডে শুয়ে থাকে, একই মাটিতে তাদের কবর হয়। কিন্তু আল্লাহর কাছে তফাতটা সত্যি। আয়াত আমার হাতে কোনো নামের তালিকা দেয় না, প্রতিবেশীদের ভাগ করতেও বলে না। বলে জীবন কাটানোর দুটি পথের কথা, আর যাচাই করার মতো জীবন আমার হাতে একটাই। আজ যখন তাঁর কথা মানতে গিয়ে কিছু হারাতে হচ্ছিল আর কেউ জানতও না, তখন আমি কোন দিকে ঝুঁকেছিলাম?",
+    "pointsEn": [
+      "Where have I quietly begun to live as if obeying Allah and ignoring Him come to the same thing?",
+      "What did I leave this week only because it displeases Allah, when nobody else would have noticed?",
+      "When I want to prove my worth, do I reach for my tongue, my strength or my standing, and would any of that weigh with Allah?",
+      "Is there someone I have given a harsh name in my heart, and what would it take for me to put that name down?",
+      "If my hands, eyes and words today showed the state of my heart, what would they say about it?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন জায়গায় আমি চুপচাপ এমনভাবে চলতে শুরু করেছি, যেন আল্লাহকে মানা আর না মানা একই কথা?",
+      "এ সপ্তাহে কোন কাজটা শুধু আল্লাহ অপছন্দ করেন বলেই ছেড়েছি, যখন অন্য কেউ টেরও পেত না?",
+      "নিজের দাম প্রমাণ করতে চাইলে আমি কীসের দিকে হাত বাড়াই: কথার জোর, গায়ের জোর, নাকি মানসম্মান? আল্লাহর কাছে এর কোনোটার কি ওজন আছে?",
+      "মনে মনে কাউকে কি কঠিন কোনো নাম দিয়ে রেখেছি? নামটা নামিয়ে রাখতে আমার কী লাগবে?",
+      "আজ আমার হাত, চোখ আর মুখের কথা যদি অন্তরের অবস্থা বলে দিত, তারা কী বলত?"
+    ],
+    "lessonEn": "Faith and defiance are never the same before Allah, so weigh your own day by obedience to Him, and leave the verdict on other people to the One who knows them.",
+    "lessonBn": "আল্লাহর কাছে ঈমান আর নাফরমানি কখনো এক নয়। তাই নিজের দিনটা মাপুন তাঁর আনুগত্য দিয়ে, আর অন্যদের রায় ছেড়ে দিন তাঁর হাতে, যিনি তাদের জানেন।"
   }
 };
 
