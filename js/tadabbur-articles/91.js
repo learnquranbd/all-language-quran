@@ -1319,6 +1319,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "91:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Verbs and One Letter",
+          "bn": "চার ক্রিয়া, এক অক্ষর"
+        },
+        "p": [
+          {
+            "en": "Fa-kadhdhabuhu fa-'aqaruha fa-damdama 'alayhim rabbuhum bi-dhanbihim fa-sawwaha. They denied him and they hamstrung her; then, for their sin, their Lord did to them what two more verbs describe, damdama and sawwaha. The verse has 7 Arabic words, and four of them are verbs, each opening with the same small letter, fa: and so, and then. A story that other surahs unfold over many verses is told here in four quick steps. The first two belong to the people. The last two belong to their Lord, and over their meaning the commentators differ.",
+            "bn": "ফাকাযযাবূহু ফাআকারূহা ফাদামদামা আলাইহিম রাব্বুহুম বিযামবিহিম ফাসাওওয়াহা। তারা তাঁকে অস্বীকার করল, উটনির পায়ের রগ কেটে দিল। তারপর তাদের পাপের কারণে তাদের রব তাদের সঙ্গে যা করলেন, তা বলছে আরও দুটি ক্রিয়া: দামদামা আর সাওওয়াহা। আয়াতে আরবি শব্দ ৭টি। এর মধ্যে চারটিই ক্রিয়া, আর চারটিরই শুরুতে একই ছোট্ট অক্ষর, ফা: তাই, তারপর। যে কাহিনি অন্য সূরায় বহু আয়াত জুড়ে খুলে বলা হয়েছে, এখানে তা শেষ হয় চারটি দ্রুত পদক্ষেপে। প্রথম দুটি সেই জাতির কাজ। শেষ দুটি তাদের রবের, আর এ দুটির অর্থ নিয়েই তাফসীরকারদের মতভেদ।"
+          },
+          {
+            "en": "The pronouns lean on the verse before. Him is Salih (AS), as at-Tabari, al-Qurtubi and al-Baghawi all say, and her is the she-camel. What Salih (AS) warned them of, in two nouns, is read in the reflection on 91:13, and the next verse is read at 91:15. Here the questions are three: what exactly was denied, what the last two verbs mean, and why the words for their sin are spoken aloud.",
+            "bn": "সর্বনামগুলো দাঁড়িয়ে আছে আগের আয়াতের উপর। 'তাঁকে' মানে সালিহ (আঃ)-কে। তাবারী, কুরতুবী ও বাগাভী তিনজনেই তা বলেন। আর যার রগ কাটা হলো, সে সেই উটনি। সালিহ (আঃ) দুটি বিশেষ্যে কী সতর্ক করেছিলেন, তা পড়া হয়েছে ৯১:১৩ আয়াতের আলোচনায়। পরের আয়াতের কথা আছে ৯১:১৫-এ। এখানে প্রশ্ন তিনটি: ঠিক কী অস্বীকার করা হলো, শেষ দুটি ক্রিয়ার মানে কী, আর 'তাদের পাপের কারণে' কথাটা মুখ ফুটে বলা হলো কেন?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Denied a Second Time",
+          "bn": "দ্বিতীয়বারের অস্বীকার"
+        },
+        "p": [
+          {
+            "en": "The passage opened, at 91:11, by saying that Thamud denied. Why say it again? Ibn 'Ashur answers that this is a second denial. The first was of the messenger; this is of the threat inside his warning. Strictly, he notes, a warning is not a statement that can be called false. What they could call false was the notice it carried, that punishment would come if they harmed her, and he points to 7:73, where that notice is given in words. He also allows that the opening tells the story in brief and these verses tell it in detail.",
+            "bn": "প্রসঙ্গটা শুরু হয়েছিল ৯১:১১ আয়াতে, সেখানেই বলা হয়েছে সামূদ অস্বীকার করেছিল। তাহলে আবার বলা কেন? ইবন আশূরের জবাব, এটা দ্বিতীয় অস্বীকার। প্রথমবার তারা অস্বীকার করেছিল রাসূলকে। এবার অস্বীকার করল তাঁর সতর্কবাণীর ভেতরের শাস্তির খবরকে। তিনি খেয়াল করান, 'সাবধান' কথাটাকে তো আর মিথ্যা বলা যায় না। মিথ্যা বলা যায় তার ভেতরের খবরটাকে: উটনির ক্ষতি করলে শাস্তি আসবে। খবরটা যেখানে স্পষ্ট ভাষায় আছে, সেই ৭:৭৩ আয়াত তিনি দেখিয়ে দেন। আরেকভাবে সাজানোর সুযোগও তিনি রাখেন: শুরুতে কাহিনিটা সংক্ষেপে বলা হলো, আর এ আয়াতগুলোতে এল তার বিস্তার।"
+          },
+          {
+            "en": "Others describe what was denied in their own ways. Al-Qurtubi: his words to them that they would be punished if they hamstrung her. At-Tabari: his report that Allah had given her a day to drink and them a known day, and that Allah would bring His vengeance down on them if they hamstrung her. Ibn Kathir keeps it widest: they denied him in what he brought them. Al-Alusi adds a view he sees no harm in: Salih (AS) was speaking as a messenger and passing on Allah's own words, so it was that message they called a lie.",
+            "bn": "কী অস্বীকার করা হয়েছিল, অন্যরা তা নিজের নিজের ভাষায় বলেন। কুরতুবী: উটনির রগ কাটলে তোমাদের শাস্তি দেওয়া হবে, তাঁর এই কথা। তাবারী: তাঁর দেওয়া এই খবর যে আল্লাহ উটনির জন্য পানির এক দিন আর তাদের জন্য জানা এক দিন ঠিক করে দিয়েছেন, আর রগ কাটলে আল্লাহ তাদের উপর তাঁর শাস্তি নামাবেন। সবচেয়ে ব্যাপক কথা ইবন কাসীরের: তিনি যা নিয়ে এসেছিলেন, তাতেই তারা তাঁকে অস্বীকার করল। আলূসী আরেকটি মত আনেন, যাতে তিনি আপত্তির কিছু দেখেন না: সালিহ (আঃ) কথা বলছিলেন রাসূল হিসেবে, আল্লাহর কথাই পৌঁছে দিচ্ছিলেন। তারা মিথ্যা বলেছিল সেই বার্তাকেই।"
+          },
+          {
+            "en": "At-Tabari then opens another door. The denial may have been the hamstringing itself. In that case either verb could come first, as one may say I gave and so did good, or I did good and so gave, because the giving is the good. On this hearing the blade did not follow their disbelief; it was their disbelief, acted out. He also reports that some took they denied him as a sentence complete in itself, and they hamstrung her as the answer to 91:12, when the most wretched of them rose up.",
+            "bn": "এরপর তাবারী আরেকটা দরজা খোলেন। হতে পারে রগ কাটাটাই ছিল অস্বীকার। তাহলে দুটি ক্রিয়ার যেকোনোটি আগে আসতে পারে। যেমন বলা যায়, আমি দিলাম, তাই ভালো করলাম; আবার বলা যায়, আমি ভালো করলাম, তাই দিলাম। দেওয়াটাই তো এখানে ভালো কাজ। এভাবে শুনলে ছুরিটা তাদের অবিশ্বাসের পরে আসেনি, ছুরিটাই ছিল অবিশ্বাসের কাজে-করা রূপ। তিনি আরও জানান, কেউ কেউ 'তারা তাঁকে অস্বীকার করল' কথাটাকে আলাদা একটা পূর্ণ বাক্য ধরেছেন, আর 'রগ কেটে দিল' কথাটাকে জুড়েছেন ৯১:১২ আয়াতের সঙ্গে, যখন তাদের সবচেয়ে হতভাগা লোকটি উঠে দাঁড়াল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Agreement They Walked Back",
+          "bn": "মেনে নিয়ে পিছিয়ে আসা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari puts a fair question to the verse. How can it say that they denied him and then hamstrung her, when before her killing they had accepted the terms, a day of water for her and a day for them? The report that has come, he answers, is that after accepting this they agreed together to keep her from drinking and were content that she be killed. With the consent of them all, her killer killed her, and that is why both the denial and the hamstringing are ascribed to all of them.",
+            "bn": "আয়াতটির সামনে তাবারী একটা ন্যায্য প্রশ্ন রাখেন। উটনিকে মারার আগে তারা তো শর্ত মেনেই নিয়েছিল: এক দিন পানি তার, আরেক দিন তাদের। তাহলে কী করে বলা হলো, তারা অস্বীকার করল, তারপর রগ কাটল? তাঁর জবাব, যে খবর এসেছে তাতে আছে, মেনে নেওয়ার পরে তারা একজোট হয়ে ঠিক করল উটনিকে পানি খেতে দেবে না, আর তার মৃত্যুতেও তারা রাজি হলো। সবার সম্মতি নিয়েই হত্যাকারী তাকে মারল। এ কারণেই অস্বীকার আর রগ কাটা দুটোই তাদের সবার নামে এসেছে।"
+          },
+          {
+            "en": "So the verb is plural though the hand was not. Al-Qurtubi writes that the most wretched of them did it, and that it was ascribed to all because they were pleased with his act. Ar-Razi says a deed may be credited to the one who carries it out, as in 54:29, and to a group because they approved of what that one did. Qatada's report of how old and young, men and women, went along with the killer is attached to this verse too; it is told in the reflection on 7:77.",
+            "bn": "তাই হাত বহুজনের না হলেও ক্রিয়াটা বহুবচন। কুরতুবী লেখেন, কাজটা করেছিল তাদের সবচেয়ে হতভাগা লোকটি, আর তা সবার নামে এসেছে কারণ তার কাজে তারা খুশি ছিল। রাযী বলেন, কাজ তার নামে বলা যায় যে নিজের হাতে তা করে, যেমন ৫৪:২৯ আয়াতে। আবার একটা দলের নামেও যেতে পারে, কারণ সেই একজনের কাজে তারা রাজি ছিল। ছোট-বড়, নারী-পুরুষ কীভাবে হত্যাকারীর সঙ্গে একমত হয়েছিল, কাতাদার সেই বর্ণনা এ আয়াতের সঙ্গেও এসেছে। সেটি বলা আছে ৭:৭৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearing the Word Damdama",
+          "bn": "দামদামা শব্দটি কান পেতে"
+        },
+        "p": [
+          {
+            "en": "Damdama comes nowhere else in the Qur'an, and the commentators reach for its meaning from several sides. One is covering. Az-Zajjaj, quoted by ar-Razi and Ibn al-Jawzi, says it means He closed the punishment over them: the word is used when a thing is covered, and then covered again. A she-camel clothed in fat, the passage in ar-Razi adds, is called madmuma. Ibn 'Ashur reports that most commentators read it as the earth being closed over them.",
+            "bn": "দামদামা শব্দটি কুরআনে আর কোথাও আসেনি। তাফসীরকারেরা এর অর্থ খোঁজেন কয়েক দিক থেকে। একটা দিক ঢেকে ফেলার। রাযী ও ইবনুল জাওযীর উদ্ধৃতিতে যাজ্জাজ বলেন, এর মানে তিনি তাদের উপর শাস্তি চেপে দিলেন। কোনো কিছু ঢেকে দিয়ে আবার ঢাকলে এই শব্দটা বলা হয়। রাযীর ওই অংশে আরও আছে, চর্বিতে মোড়া উটনিকে বলা হয় মাদমূমা। ইবন আশূর জানান, বেশির ভাগ তাফসীরকার এর অর্থ করেছেন তাদের উপর মাটি চেপে দেওয়া।"
+          },
+          {
+            "en": "Another side is ruin. Al-Qurtubi relays through ad-Dahhak from Ibn 'Abbas (RA) that it means He destroyed them, and at-Tabari glosses it so. Mu'arrij, in al-Baghawi and al-Qurtubi, is sharper: a destruction that uproots. A third side is anger. Ibn al-Anbari, in al-Qurtubi, takes the verb as He was angry, and says damdama is speech that alarms a man. Ibn Kathir joins ruin to anger: He was angry with them, and so He destroyed them.",
+            "bn": "আরেকটা দিক ধ্বংসের। দাহহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকে কুরতুবী আনেন, এর মানে তিনি তাদের ধ্বংস করে দিলেন। তাবারীও অর্থটা এভাবেই দেন। বাগাভী ও কুরতুবীর উদ্ধৃতিতে মুআররিজের কথা আরও ধারালো: এমন ধ্বংস, যা শিকড়সুদ্ধ উপড়ে ফেলে। তৃতীয় দিকটা ক্রোধের। কুরতুবীর উদ্ধৃতিতে ইবনুল আম্বারী ক্রিয়াটার অর্থ করেন তিনি ক্রুদ্ধ হলেন, আর বলেন, দামদামা হলো এমন কথা যা মানুষকে বিচলিত করে দেয়। ইবন কাসীর দুটোকে এক করেন: তিনি তাদের উপর ক্রুদ্ধ হলেন, তাই তাদের ধ্বংস করলেন।"
+          },
+          {
+            "en": "Then there is sound and shaking. Al-Farra', in al-Qurtubi and ar-Razi, hears a quake in it. Ibn 'Ashur explains it as a cry of anger: the noise of the thunderbolt and the quake that destroyed them, ascribed to Allah because He created that cry. Al-Qurtubi says the word properly means doubling the punishment and repeating it, and Ma'arif al-Qur'an likewise speaks of a scourge let loose again and again until it crushes completely. No meaning is chosen here.",
+            "bn": "এরপর আছে শব্দ আর কাঁপুনি। কুরতুবী ও রাযীর উদ্ধৃতিতে ফাররা এতে শোনেন ভূকম্পন। ইবন আশূর ব্যাখ্যা করেন ক্রোধের এক প্রচণ্ড ধ্বনি হিসেবে: যে বজ্র আর কম্পনে তারা ধ্বংস হলো, তার আওয়াজ। তা আল্লাহর নামে বলা হয়েছে, কারণ সেই আওয়াজ তাঁরই সৃষ্টি। কুরতুবীর মতে শব্দটার আসল অর্থ শাস্তিকে দ্বিগুণ করা, বারবার ফিরিয়ে আনা। মাআরিফুল কুরআনও বলে এমন আযাবের কথা, যা বারবার এসে শেষ পর্যন্ত পুরোপুরি পিষে দেয়। এখানে কোনো একটি অর্থ বেছে নেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Levelled, but What Was Levelled?",
+          "bn": "সমান হলো কোন জিনিস?"
+        },
+        "p": [
+          {
+            "en": "Fa-sawwaha: and He made it level, or made them level. Everything turns on the small ha at the end. For many it is the blow itself. At-Tabari: He spread the damdama evenly over them all, and not one of them escaped. Ibn Kathir: He made the punishment come down on them alike. Az-Zamakhshari first refers the pronoun to the damdama, shared among them so that neither small nor great slipped away. As-Sa'di and al-Muyassar also speak of a punishment that was equal for them.",
+            "bn": "ফাসাওওয়াহা: তিনি সেটাকে সমান করে দিলেন, কিংবা তাদের সমান করে দিলেন। সবকিছু ঘোরে শেষের ছোট্ট 'হা'-কে ঘিরে। অনেকের কাছে এটা সেই আঘাতটাই। তাবারী: তিনি দামদামাকে তাদের সবার উপর সমানভাবে ছড়িয়ে দিলেন, তাদের একজনও রেহাই পেল না। ইবন কাসীর: তিনি শাস্তিকে তাদের উপর সমানভাবে নামালেন। যামাখশারী প্রথমে বলেন, সর্বনামটা দামদামার, যা তাদের মধ্যে এমনভাবে ভাগ হলো যে ছোট-বড় কেউ ফসকে যায়নি। সা'দী আর মুয়াসসারও বলেন এমন শাস্তির কথা, যা তাদের জন্য ছিল সমান।"
+          },
+          {
+            "en": "For others it is the people. Al-Farra', in al-Baghawi, says He levelled the nation, sending the punishment on its small and its great, and a like view in al-Qurtubi adds the lowly and the noble. Az-Zamakhshari leaves room for this, and so does al-Alusi, since a tribe can take a feminine pronoun. For others again it is the ground. Al-Qurtubi gives He levelled the earth over them. Ibn 'Ashur explains that on this view it was made so even that neither their bodies nor their land showed, and he compares 4:42.",
+            "bn": "কারও কারও কাছে 'হা' মানে সেই জাতি। বাগাভীর উদ্ধৃতিতে ফাররা বলেন, তিনি জাতিটাকে সমান করে দিলেন, শাস্তি নামালেন তাদের ছোট-বড় সবার উপর। কুরতুবীর আনা একই রকম একটা মতে যোগ হয় নীচু আর সম্ভ্রান্তের কথাও। যামাখশারী এ অর্থের সুযোগ রাখেন, আলূসীও রাখেন, কারণ গোত্রের জন্য স্ত্রীলিঙ্গের সর্বনাম আসতে পারে। আবার কারও কাছে এটা মাটি। কুরতুবী আনেন, তিনি তাদের উপর জমিন সমান করে দিলেন। ইবন আশূর বুঝিয়ে দেন, এই মতে মাটি এমন সমান হয়ে গেল যে তাদের দেহ বা তাদের জনপদ কিছুই আর চোখে পড়ে না। তুলনায় তিনি আনেন ৪:৪২ আয়াত।"
+          },
+          {
+            "en": "Ar-Razi shows how the two verbs lean on each other, and al-Qurtubi pairs them in much the same way. If damdama is covering, then sawwaha says the covering reached every one of them equally. If damdama is levelling, as when earth is smoothed over the dead, then sawwaha says the ground was made flat above them. Tantawi reads it as the earth closed over them and levelled, and adds what the verse leaves unsaid: that Allah, by His favour and mercy, saved Salih (AS) and those who believed with him.",
+            "bn": "দুটি ক্রিয়া কীভাবে একে অন্যের উপর ভর দেয়, রাযী তা দেখান। কুরতুবীও প্রায় একইভাবে দুটিকে জোড়া দেন। দামদামা যদি হয় ঢেকে ফেলা, তাহলে সাওওয়াহা বলছে, সেই ঢাকনা তাদের প্রত্যেকের কাছে সমানভাবে পৌঁছেছে। আর দামদামা যদি হয় সমান করা, যেমন মৃতের উপর মাটি সমান করা হয়, তাহলে সাওওয়াহা বলছে, তাদের উপরের জমিন সমতল হয়ে গেছে। তানতাবী পড়েন, জমিন তাদের উপর চেপে সমান করে দেওয়া হলো। আয়াত যা মুখে বলেনি, তিনি তা যোগ করেন: আল্লাহ নিজের অনুগ্রহ ও রহমতে সালিহ (আঃ) আর তাঁর সঙ্গী মুমিনদের রক্ষা করেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sawwaha at Both Ends",
+          "bn": "দুই প্রান্তে সাওওয়াহা"
+        },
+        "p": [
+          {
+            "en": "The surah has used this verb already. In 91:7 the oath was by the soul and the One who sawwaha, who formed it evenly and well. Ibn 'Ashur points out the echo: between that sawwaha and this one there is a complete jinas, the same sound carrying a different sense. What follows is our own reflection and not his. The surah uses one verb for a soul set right at its beginning and for the end of a people who buried theirs. The first levelling was a gift given before anyone had chosen anything. The second came after a warning, and after a choice.",
+            "bn": "এই সূরার পাঠক ক্রিয়াটা আগেই একবার দেখেছেন। ৯১:৭ আয়াতে কসম ছিল আত্মার, আর তাঁর, যিনি সাওওয়াহা, যিনি তাকে সুন্দর ও সুসমভাবে গড়েছেন। প্রতিধ্বনিটা ইবন আশূর ধরিয়ে দেন: সেই সাওওয়াহা আর এই সাওওয়াহার মধ্যে আছে পূর্ণ জিনাস, একই আওয়াজ কিন্তু অর্থ আলাদা। এরপরের কথাটুকু আমাদের নিজের ভাবনা, তাঁর নয়। শুরুতে একটি আত্মাকে ঠিকঠাক গড়ে দেওয়া, আর যারা নিজের আত্মাকে চাপা দিয়েছিল তাদের শেষ, দুটোর জন্যই সূরাটি একই ক্রিয়া আনে। প্রথমটা ছিল উপহার, কেউ কিছু বেছে নেওয়ারও আগে পাওয়া। দ্বিতীয়টা এসেছে সতর্কবাণীর পরে, আর একটা সিদ্ধান্তের পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reason Said Out Loud",
+          "bn": "কারণটা মুখ ফুটে বলা"
+        },
+        "p": [
+          {
+            "en": "Bi-dhanbihim: for their sin. The letter fa had already tied the blow to the deed, so the phrase could have been left out. Abu as-Su'ud and al-Alusi both notice this and give the same reason for it: the sin is named outright to warn of where sin ends, so that every sinner may take heed. Az-Zamakhshari had said it before them: here is a tremendous warning about the outcome of sin. The word is singular. Al-Baghawi fills it with two things, their denial of the messenger and their hamstringing of the she-camel; al-Qurtubi names three, disbelief, denial and the hamstringing.",
+            "bn": "বিযামবিহিম: তাদের পাপের কারণে। আঘাতটাকে কাজের সঙ্গে আগেই বেঁধে দিয়েছে ফা অক্ষরটা। কথাটা তাই বাদও দেওয়া যেত। আবুস সুঊদ আর আলূসী দুজনেরই তা চোখে পড়ে, আর দুজনেই একই কারণ বলেন: পাপের নাম স্পষ্ট করে নেওয়া হয়েছে পাপের পরিণাম সম্পর্কে সতর্ক করতে, যাতে প্রত্যেক গুনাহগার শিক্ষা নেয়। যামাখশারী তাঁদের আগেই বলে গেছেন, এখানে পাপের পরিণাম নিয়ে বিরাট এক সতর্কবাণী আছে। শব্দটা একবচন। বাগাভী এর ভেতরে দেখেন দুটি জিনিস: রাসূলকে অস্বীকার করা আর উটনির রগ কাটা। কুরতুবী নাম নেন তিনটির: কুফর, অস্বীকার আর রগ কাটা।"
+          },
+          {
+            "en": "Notice, too, who acts. The verse says rabbuhum, their Lord. This is our own observation: their Judge is named by His bond with them, the Lord who had sent them a messenger, a sign and a clear warning before anything fell. Whoever hears this verse alive is still standing where Thamud stood at the end of 91:13, with the warning spoken and the next step not yet taken. For him the door of tawba is open, and the next verb is still his to choose.",
+            "bn": "কাজটা কে করছেন, সেটাও খেয়াল করার মতো। আয়াত বলছে রাব্বুহুম, তাদের রব। এ আমাদের নিজের পর্যবেক্ষণ: যিনি তাদের বিচার করলেন, তাঁর নাম এসেছে তাদের সঙ্গে তাঁর সম্পর্ক ধরে। কিছু নেমে আসার আগে এই রবই তাদের কাছে পাঠিয়েছিলেন রাসূল, নিদর্শন আর স্পষ্ট সতর্কবাণী। যে বেঁচে থেকে এ আয়াত শুনছে, সে এখনো দাঁড়িয়ে আছে ৯১:১৩ আয়াতের শেষে সামূদ যেখানে ছিল সেখানে। সতর্কবাণী বলা হয়ে গেছে, পরের পা এখনো পড়েনি। তার জন্য তওবার দরজা খোলা, আর পরের ক্রিয়াটা বেছে নেওয়া এখনো তারই হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Agreeing Begins",
+          "bn": "সায় দেওয়ার শুরু যেখানে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse itself. A general one, not about Thamud, helps with its plural verb. In Abu Dawud's Sunan (4345), al-'Urs ibn 'Amirah al-Kindi (RA) narrates from the Prophet ﷺ that whoever is there when a sin is done and dislikes it is like someone who was absent, while whoever was absent and is pleased with it is like someone who was there. Abu Dawud gives it no grading of his own, and its wording is in the reflection on 3:181.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই খোদ এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি। তবে সাধারণ একটি হাদীস, যা সামূদকে নিয়ে নয়, আয়াতের বহুবচন ক্রিয়াটা বুঝতে সাহায্য করে। সুনানে আবু দাউদে (৪৩৪৫) উরস ইবন আমীরা আল-কিন্দী (রাঃ) নবী ﷺ থেকে বর্ণনা করেন: গুনাহের সময় উপস্থিত থেকেও যে তা অপছন্দ করে, সে অনুপস্থিত মানুষের মতো। আর অনুপস্থিত থেকেও যে তাতে খুশি হয়, সে উপস্থিত মানুষের মতো। আবু দাউদ নিজে এর কোনো মান উল্লেখ করেননি। হাদীসটির ভাষ্য আছে ৩:১৮১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "That matters for anyone who has watched a wrong they had no power to stop. What al-Qurtubi and ar-Razi count against Thamud is that they were pleased. But this is said of Thamud, whose story Allah Himself has told us. It makes no whole people of today guilty of what one person did. Who is secretly pleased with a wrong is known to Allah, not to us. And 6:164 says that no bearer of burdens bears the burden of another, so it is not for us to punish anyone for someone else's act.",
+            "bn": "চোখের সামনে অন্যায় ঘটতে দেখেছেন অথচ থামানোর ক্ষমতা ছিল না, এমন মানুষের জন্য কথাটা জরুরি। কুরতুবী ও রাযী সামূদের বিরুদ্ধে যা ধরেন, তা হলো তাদের খুশি হওয়া। তবে এ কথা সামূদকে নিয়ে, যাদের কাহিনি আল্লাহ নিজেই আমাদের জানিয়েছেন। একজনের কাজের জন্য আজকের কোনো গোটা জাতি এতে অপরাধী হয়ে যায় না। কোনো অন্যায়ে কে মনে মনে খুশি, তা আল্লাহ জানেন, আমরা জানি না। আর ৬:১৬৪ আয়াত বলে, কোনো ভারবাহী অন্যের ভার বইবে না। তাই একজনের কাজের জন্য আরেকজনকে শাস্তি দেওয়ার অধিকার আমাদের নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Verdict on Anyone's Ruins",
+          "bn": "কারও ধ্বংসস্তূপ নিয়ে রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This must be said plainly. The verse describes a people of the distant past, and it licenses nothing against any living person or community. We know why Thamud fell only because Allah says for their sin. No verse has come down to tell us why an earthquake flattened this town or a flood took another, so no one may say these words over its dead. The Prophet ﷺ counted among the martyrs a person who dies under a fallen building (al-Bukhari 2829); the wording is at 3:169. What people in ruins are owed is rescue, bread, company and du'a.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বহু আগের এক জাতির কথা বলে। আজকের জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এতে নেই। সামূদ কেন ধ্বংস হলো, তা আমরা জানি শুধু এ কারণে যে আল্লাহ নিজেই বলেছেন, তাদের পাপের কারণে। কোন শহর কেন ভূমিকম্পে মিশে গেল, কোনটা কেন বন্যায় ভেসে গেল, তা জানিয়ে কোনো আয়াত নাযিল হয়নি। তাই সেখানকার মৃতদের উপর এ কথা বসানোর অধিকার কারও নেই। ভবন ধসে যে মারা যায়, নবী ﷺ তাকে শহীদদের মধ্যে গণ্য করেছেন (বুখারী ২৮২৯)। সেই ভাষ্য আছে ৩:১৬৯ আয়াতের আলোচনায়। ধ্বংসস্তূপের মানুষের পাওনা হলো উদ্ধার, খাবার, পাশে থাকা আর দোয়া।"
+          },
+          {
+            "en": "A tender question remains. Ma'arif al-Qur'an says the scourge overtook men, women and children. What of the children? A narration in al-Bukhari, given in the reflection on 7:91, says that when a punishment descends it takes in all who are there, and that they are then raised and judged by their own deeds. The end of a town in this world is not the last word on each soul in it. For the reader the lesson stays close to home: to believe a warning while it is still a sentence, before it needs a second verb.",
+            "bn": "একটা কোমল প্রশ্ন থেকে যায়। মাআরিফুল কুরআন বলে, আযাব ধরেছিল নারী, পুরুষ, শিশু সবাইকে। তাহলে শিশুদের কী হবে? ৭:৯১ আয়াতের আলোচনায় বুখারীর একটি বর্ণনা আছে। তাতে বলা হয়েছে, শাস্তি নামলে সেখানকার সবাইকেই তা ধরে, তারপর তাদের ওঠানো হয় আর বিচার হয় যার যার আমল অনুযায়ী। দুনিয়ায় একটি জনপদের শেষ মানে তার প্রতিটি মানুষের ব্যাপারে শেষ কথা নয়। পাঠকের জন্য শিক্ষাটা ঘরের কাছেই থাকে: সতর্কবাণী যতক্ষণ কেবল একটা বাক্য, দ্বিতীয় কোনো ক্রিয়ার দরকার পড়ার আগেই, তা বিশ্বাস করা।"
+          }
+        ]
+      }
+    ]
+  },
   "91:15": {
     "sections": [
       {

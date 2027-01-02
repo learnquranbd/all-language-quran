@@ -82017,6 +82017,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Notice how Allah has measured and guided what He made, thank Him for it, and take the good step He has already shown you instead of blaming the decree for standing still.",
     "lessonBn": "আল্লাহ তাঁর সৃষ্টিকে কীভাবে মেপে দিয়েছেন আর পথ দেখিয়েছেন, তা খেয়াল করুন ও শুকরিয়া আদায় করুন। যে ভালো পদক্ষেপ তিনি আগেই দেখিয়েছেন তা নিন, থেমে থাকার দায় তাকদীরের উপর চাপাবেন না।"
+  },
+  "91:14": {
+    "reflectionEn": "The warning has been given, and for a moment nothing has happened yet. Then the verse moves in short steps, each one opening with and so. They denied him, and so they hamstrung her. Then, for their sin, their Lord brought upon them an end that readers of the Qur'an have pictured in more than one way. The deed did not begin with a blade. It began when a warning was treated as empty. This is the story of one ancient people, and it explains no one's disaster today. It turns me to my own life instead. Which warning have I stopped believing? And what has become easier to do since I stopped?",
+    "reflectionBn": "সতর্কবাণী দেওয়া হয়ে গেছে, আর একটুক্ষণ কিছুই ঘটেনি। তারপর আয়াতটি ছোট ছোট পায়ে এগোয়, প্রতিটি পা শুরু হয় 'তারপর' দিয়ে। তারা তাঁকে অস্বীকার করল, তারপর উটনির পায়ের রগ কেটে দিল। এরপর তাদের পাপের কারণে তাদের রব তাদের উপর এমন পরিণতি আনলেন, যার ছবি কুরআনের পাঠকেরা একাধিকভাবে এঁকেছেন। কাজটার শুরু কিন্তু ছুরি দিয়ে হয়নি। শুরু হয়েছিল তখন, যখন একটা সতর্কবাণীকে ফাঁকা কথা মনে করা হলো। এ এক প্রাচীন জাতির কাহিনি, আজকের কারও বিপদের ব্যাখ্যা এতে নেই। আয়াতটি আমাকে ফেরায় আমার নিজের জীবনের দিকে। কোন সতর্কবাণী আমি আর বিশ্বাস করি না? আর বিশ্বাস করা ছেড়ে দেওয়ার পর কোন কাজটা আমার জন্য সহজ হয়ে গেছে?",
+    "pointsEn": [
+      "Which warning in the Qur'an do I hear so often that I have stopped expecting it to be true of me?",
+      "What did I once agree to keep, and then slowly talk myself out of keeping?",
+      "When people around me settle on a wrong, does my face say yes even when my mouth says nothing?",
+      "When I hear of a town struck by disaster, is my first thought a prayer for its people or a guess about their sins?",
+      "What would I do differently today if I treated one reminder as meant for me, while it is still only words?"
+    ],
+    "pointsBn": [
+      "কুরআনের কোন সতর্কবাণী এতবার শুনেছি যে সেটা আমার বেলায়ও সত্যি হতে পারে, এ কথা আর মনেই আসে না?",
+      "কোন কথাটা একদিন মেনে নিয়েছিলাম, তারপর একটু একটু করে নিজেকে বুঝিয়ে তা থেকে সরে এসেছি?",
+      "আশপাশের মানুষ যখন কোনো অন্যায়ে একমত হয়, মুখে কিছু না বললেও আমার চেহারা কি তখন সায় দেয়?",
+      "কোনো জনপদে দুর্যোগ নেমেছে শুনলে আমার মনে প্রথমে কী আসে: সেখানকার মানুষের জন্য দোয়া, নাকি তাদের গুনাহ নিয়ে অনুমান?",
+      "একটা উপদেশ যতক্ষণ কেবল কথা হয়ে আছে, তার মধ্যেই যদি সেটা আমার জন্য বলে ধরে নিতাম, আজ কোন কাজটা অন্যভাবে করতাম?"
+    ],
+    "lessonEn": "Wrong comes easily once its warning is no longer believed; take the warning to heart while it is still only words.",
+    "lessonBn": "সতর্কবাণীর উপর বিশ্বাস উঠে গেলে অন্যায় করা সহজ হয়ে যায়; তাই সতর্কবাণী যখন কেবল কথা, তখনই তা মনে গেঁথে নিন।"
   }
 };
 
