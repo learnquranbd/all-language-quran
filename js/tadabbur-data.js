@@ -80757,6 +80757,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you recognise something as true, act on it while it is still clear to you, and leave what other hearts know or refuse to Allah.",
     "lessonBn": "কোনো কিছু সত্য বলে চিনতে পারলে, স্পষ্ট থাকতে থাকতেই সে অনুযায়ী কাজ করুন। আর কার অন্তর কী জানে বা কী ফিরিয়ে দেয়, সে হিসাব আল্লাহর উপর ছেড়ে দিন।"
+  },
+  "6:117": {
+    "reflectionEn": "I have just been warned that a crowd can lead me off the road. My first instinct is to start sorting: who in that crowd is lost, and who is safe? This verse takes the list out of my hands. Your Lord knows best who strays from His way, and He knows best those who are guided. Both halves belong to Him. So I can hold to what He has sent down without needing to rank the people around me. I can worry about someone I love without announcing how their story ends. And on the days when nobody notices that I am trying, I am not missing from His knowledge. What is left for me is to check my own steps, and to ask Him to keep them straight.",
+    "reflectionBn": "এইমাত্র আমাকে সাবধান করা হলো, ভিড়ের পেছনে চললে পথ হারাতে পারি। শুনেই মন বাছাই করতে বসে যায়: এই ভিড়ে কে পথহারা, কে নিরাপদ? এ আয়াত তালিকাটা আমার হাত থেকে নিয়ে নেয়। আপনার রবই ভালো জানেন কে তাঁর পথ থেকে সরে যায়, আর তিনিই ভালো জানেন কারা হিদায়াতপ্রাপ্ত। দুই দিকের জ্ঞানই তাঁর। তাই তিনি যা নাযিল করেছেন তা আঁকড়ে থাকতে গিয়ে আশপাশের মানুষকে নম্বর দেওয়ার দরকার পড়ে না। প্রিয় কারও জন্য দুশ্চিন্তা করতে পারি, কিন্তু তার শেষটা কী হবে সে ঘোষণা আমার নয়। আর যেদিন আমার চেষ্টাটুকু কারও চোখে পড়ে না, সেদিনও আমি তাঁর জ্ঞানের বাইরে নই। আমার কাজ শুধু নিজের পা কোথায় পড়ছে তা দেখা, আর তা সোজা রাখার জন্য তাঁর কাছে চাওয়া।",
+    "pointsEn": [
+      "Whom have I quietly written off as lost, and what would change if I left that verdict with Allah?",
+      "When I want to know whether something is true, do I look at the evidence first or at how many people agree?",
+      "Have I ever taken comfort in belonging to a small group, as if being few were itself a proof?",
+      "When I praise someone's faith, do I speak as if I could see inside them?",
+      "What good am I doing that nobody has noticed, and is it enough for me that my Lord knows?"
+    ],
+    "pointsBn": [
+      "মনে মনে কাকে আমি পথহারা বলে বাদ দিয়ে রেখেছি? রায়টা আল্লাহর হাতে ছেড়ে দিলে তার সঙ্গে আমার আচরণে কী বদলাত?",
+      "কোনো কথা সত্য কি না জানতে চাইলে আগে কী দেখি: দলিল, নাকি কতজন তা মানে?",
+      "ছোট একটা দলের মানুষ বলে কখনো কি স্বস্তি পেয়েছি, যেন সংখ্যায় কম হওয়াটাই ঠিক পথে থাকার প্রমাণ?",
+      "কারও ঈমানের প্রশংসা করতে গিয়ে কি এমনভাবে বলি, যেন তার ভেতরটা দেখতে পাচ্ছি?",
+      "আমার কোন ভালো কাজটা কারও চোখে পড়েনি? আমার রব তা জানেন, এটুকু কি আমার জন্য যথেষ্ট?"
+    ],
+    "lessonEn": "Leave the verdict on who has strayed and who is guided to the One who knows, follow what He sent down, and keep asking Him to guide your own steps.",
+    "lessonBn": "কে পথ হারিয়েছে আর কে পথ পেয়েছে, সে রায় ছেড়ে দিন যিনি জানেন তাঁর হাতে। আপনি তাঁর নাযিল করা কথা মেনে চলুন, আর নিজের জন্য হিদায়াত চাইতে থাকুন।"
   }
 };
 

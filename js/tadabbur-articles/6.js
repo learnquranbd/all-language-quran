@@ -13483,6 +13483,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:117": {
+    "sections": [
+      {
+        "h": {
+          "en": "Who Stands Behind the Warning",
+          "bn": "সতর্কবাণীর পেছনে কার জ্ঞান"
+        },
+        "p": [
+          {
+            "en": "Inna rabbaka huwa a'lamu man yadillu 'an sabilihi, wa huwa a'lamu bi-l-muhtadin: your Lord knows best who strays from His way, and He knows best the guided. The verse comes straight after 6:116, which warned the Prophet ﷺ that obeying most of those on the earth would take him off the way of Allah. That warning leaves a question open. If numbers cannot be trusted, whose knowledge of people can? Eleven Arabic words answer it, and they name no group. They name the One who knows.",
+            "bn": "ইন্না রাব্বাকা হুয়া আ'লামু মাই ইয়াদিল্লু আন সাবীলিহী, ওয়া হুয়া আ'লামু বিলমুহতাদীন: আপনার রবই ভালো জানেন কে তাঁর পথ থেকে সরে যায়, আর তিনিই ভালো জানেন কারা হিদায়াতপ্রাপ্ত। ঠিক আগের আয়াত ৬:১১৬ নবী ﷺ-কে সতর্ক করেছিল: পৃথিবীর অধিকাংশ লোকের কথা মানলে তারা আপনাকে আল্লাহর পথ থেকে সরিয়ে নেবে। তাতে একটা প্রশ্ন থেকে যায়। সংখ্যার উপর যদি ভরসা করা না চলে, তাহলে মানুষের ব্যাপারে কার জ্ঞানের উপর ভরসা করব? জবাব আসে ১১টি আরবি শব্দে। সেখানে কোনো দলের নাম নেই। আছে কেবল তাঁর কথা, যিনি জানেন।"
+          },
+          {
+            "en": "At-Tabari joins the two verses in one sentence. Your Lord, who forbade you to obey those people so that they would not lead you from His way, knows better than you, and better than all His creation, which of His creatures strays. He then hears a command inside the statement: follow what I ordered, and do not obey those I told you not to obey, for I know better than you who guides and who misleads among My creation. In this reading the order rests on knowledge. The reflection on 6:116 gives the rest of his comment.",
+            "bn": "তাবারী দুই আয়াতকে এক বাক্যে জুড়ে দেন। যে রব আপনাকে ওই লোকদের কথা মানতে নিষেধ করেছেন, যাতে তারা আপনাকে তাঁর পথ থেকে না সরায়, তিনি আপনার চেয়ে এবং তাঁর গোটা সৃষ্টির চেয়ে ভালো জানেন, সৃষ্টির মধ্যে কে পথ হারায়। এরপর খবরটির ভেতরে তিনি একটা নির্দেশও শোনেন: আমি যা আদেশ করেছি তা মেনে চলুন, আর যাদের মানতে নিষেধ করেছি তাদের মানবেন না। কারণ আমার সৃষ্টির মধ্যে কে পথ দেখায় আর কে বিপথে নেয়, তা আমি আপনার চেয়ে ভালো জানি। এ পাঠে আদেশটি দাঁড়িয়ে আছে জ্ঞানের উপর। তাঁর বাকি কথা আছে ৬:১১৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "As-Sa'di turns the same point towards every believer. Allah is the most truthful in what He says, he writes, and knows best who strays and who takes guidance. So you must follow His counsels, His commands and His prohibitions, because He knows better what is good for you, and He is more merciful to you than you are to yourselves. That last clause sets the tone for the whole verse. The One who knows where each of us stands is also the One who wants our good more than we do.",
+            "bn": "সা'দী একই কথা ঘুরিয়ে দেন প্রত্যেক মুমিনের দিকে। তিনি লেখেন, কথায় আল্লাহর চেয়ে সত্যবাদী কেউ নেই। কে পথ হারায় আর কে হিদায়াত গ্রহণ করে, তা তিনিই ভালো জানেন। তাই তাঁর উপদেশ, আদেশ ও নিষেধ মেনে চলা আপনাদের জন্য জরুরি। কারণ আপনাদের ভালো কিসে তা তিনি বেশি জানেন, আর আপনাদের উপর তাঁর দয়া আপনাদের নিজেদের দয়ার চেয়েও বেশি। শেষের এ কথাটুকু গোটা আয়াতের সুর বেঁধে দেয়। আমরা কে কোথায় দাঁড়িয়ে আছি যিনি জানেন, আমাদের ভালোও তিনি আমাদের চেয়ে বেশি চান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Missing Ba, Several Answers",
+          "bn": "একটি বা নেই, জবাব কয়েকটি"
+        },
+        "p": [
+          {
+            "en": "In its second half the verse joins knowing to its object with a small letter, ba: a'lamu bi-l-muhtadin. In the first half the letter is absent. It says a'lamu man yadillu, not bi-man. The commentators stop over this. At-Tabari reports some grammarians of Basra: the ba is meant though unspoken, so man, who, stands in the genitive, the case a word takes after such a letter. Some grammarians of Kufa say instead that man has the sense of ayy, which, and is nominative, the case of a subject, raised by the verb yadillu, strays.",
+            "bn": "আয়াতের দ্বিতীয় অংশে জানার সঙ্গে যাদের জানা হচ্ছে তাদের জুড়েছে ছোট্ট এক হরফ, বা: আ'লামু বিলমুহতাদীন। প্রথম অংশে হরফটি নেই। সেখানে আছে আ'লামু মাই ইয়াদিল্লু, বি-মান নয়। তাফসীরকারেরা এখানে থামেন। তাবারী বসরার কিছু ব্যাকরণবিদের কথা জানান: বা মুখে আসেনি, কিন্তু উদ্দেশ্যে আছে। মান (যে) শব্দটি তাই যেরের অবস্থানে, এমন হরফের পরে শব্দ যে অবস্থা নেয়। কুফার কিছু ব্যাকরণবিদ বলেন অন্য কথা। এখানে মান এসেছে আইয়ু, অর্থাৎ 'কোন জন' অর্থে। শব্দটি পেশের অবস্থানে, যা বাক্যের কর্তার অবস্থা, আর সে পেশ এসেছে ইয়াদিল্লু (পথ হারায়) ক্রিয়া থেকে।"
+          },
+          {
+            "en": "At-Tabari judges the second view correct. The speech of the Arabs, he argues, knows no noun that is genitive with nothing present to make it so. Al-Qurtubi also opens with man as ayy, raised by yadillu, then adds two views under the words it is said. In the first, man is accusative, the case of an object, and a'lamu governs it. In the second it is accusative because the ba was dropped; some Basrans said so, he notes, and it is good. So at-Tabari turns down an unspoken ba that leaves a genitive, and al-Qurtubi calls good a dropped ba that leaves an accusative.",
+            "bn": "তাবারীর মতে দ্বিতীয় কথাটিই ঠিক। তাঁর যুক্তি, যের দেওয়ার মতো কিছু সামনে নেই অথচ শব্দে যের, আরবদের কথায় এমন কোনো নাম জানা নেই। কুরতুবীও শুরু করেন মানকে আইয়ু অর্থে ধরে, যার পেশ এসেছে ইয়াদিল্লু থেকে। তারপর 'বলা হয়েছে' বলে আরও দুটি মত আনেন। প্রথমটিতে মান যবরের অবস্থানে, যা কর্মের অবস্থা, আর তা এসেছে আ'লামু থেকে। দ্বিতীয়টিতে যবর এসেছে বা বাদ পড়ায়। তিনি জানান, বসরার কেউ কেউ এ কথা বলেছেন, আর কথাটা ভালো। অর্থাৎ বা উহ্য থেকে যের দেয়, এ মত তাবারী নেননি। আর বা বাদ পড়ে যবর হয়, এ মতকে কুরতুবী ভালো বলেছেন।"
+          },
+          {
+            "en": "Al-Baghawi also mentions the accusative with a dropped letter, as something said, and then gives az-Zajjaj's answer: man is nominative as the beginning of its own clause, and its wording is the wording of a question. Your Lord knows best: which of the people strays from His way? These views differ over how the sentence is built, and they are left side by side here. Where man is heard as which, a reader may notice something more. The verse lets the question be asked, who is it that strays, and gives the answer to Allah before anyone else can speak.",
+            "bn": "হরফ বাদ পড়ে যবর হওয়ার মতটি বাগাভীও 'বলা হয়েছে' বলে উল্লেখ করেন। তারপর আনেন যাজ্জাজের জবাব: মান পেশের অবস্থানে, কারণ নতুন বাক্যাংশ শুরু হয়েছে তাকে দিয়ে, আর তার ভাষাটা প্রশ্নের ভাষা। আপনার রবই ভালো জানেন, মানুষের মধ্যে কে তাঁর পথ থেকে সরে যায়? মতগুলোর তফাত বাক্যের গড়ন নিয়ে, এখানে সেগুলো পাশাপাশিই রাখা হলো। যেখানে মানকে 'কোন জন' অর্থে শোনা হয়, পাঠক সেখানে আরেকটা জিনিস খেয়াল করতে পারেন। কে পথ হারায়, প্রশ্নটা আয়াত উঠতে দেয়। আর কেউ মুখ খোলার আগেই উত্তরটা তুলে দেয় আল্লাহর হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knows Better, or Simply Knows",
+          "bn": "বেশি জানেন, নাকি শুধু জানেন"
+        },
+        "p": [
+          {
+            "en": "A second question is about a'lamu, which has the form of a comparison: more knowing, most knowing. At-Tabari reports that some took it here to mean only ya'lamu, He knows, and brought poetry to support it. One witness is Hatim at-Ta'i, speaking of the tribe of Tayyi': wa-llahu a'lamu ma kunna lahum khudhla, and Allah knows we were not ones to desert them (our translation). The other is al-Khansa', praising a man whose great bowl of food goes out on a windy morning or travels by night.",
+            "bn": "দ্বিতীয় প্রশ্নটা আ'লামু শব্দ নিয়ে। শব্দটির গড়ন তুলনার: বেশি জানেন, সবচেয়ে বেশি জানেন। তাবারী জানান, কেউ কেউ এখানে এর অর্থ ধরেছেন শুধু ইয়া'লামু, অর্থাৎ জানেন। প্রমাণ হিসেবে তাঁরা কবিতা এনেছেন। এক সাক্ষী হাতিম তাঈ, তাঈ গোত্র নিয়ে তাঁর চরণ: ওয়াল্লাহু আ'লামু মা কুন্না লাহুম খুযলা, আল্লাহ জানেন, আমরা তাদের ছেড়ে যাওয়ার লোক ছিলাম না (আমাদের অনুবাদ)। আরেক সাক্ষী কবি খানসা। তিনি এমন একজনের প্রশংসা করছেন, যার খাবারের বিশাল পাত্র ঝোড়ো হাওয়ার সকালে বেরিয়ে পড়ে, কিংবা রাতে পথ চলে।"
+          },
+          {
+            "en": "At-Tabari grants that Arabic allows this use, and denies that the verse is a case of it. His evidence is the same small letter. The next clause says a'lamu bi-l-muhtadin, with ba, and the plain verb would not take one: nobody says huwa ya'lamu bi-Zayd to mean that he knows Zayd. Al-Qurtubi also finds no proof in the two lines. The plain sense, he says, does not match He knows best the guided, and the word may stand on its original meaning.",
+            "bn": "আরবি ভাষায় এমন ব্যবহার চলে, তাবারী তা মানেন। কিন্তু এ আয়াত তার উদাহরণ, এটা মানেন না। তাঁর প্রমাণ সেই একই ছোট্ট হরফ। পরের অংশে আছে আ'লামু বিলমুহতাদীন, বা-সহ। সাধারণ ক্রিয়ার সঙ্গে এ বা বসে না। যায়দকে চেনে বোঝাতে কেউ হুয়া ইয়া'লামু বিযায়দ বলে না। চরণ দুটিতে কুরতুবীও কোনো প্রমাণ দেখেন না। তিনি বলেন, 'তিনিই ভালো জানেন কারা হিদায়াতপ্রাপ্ত' কথাটির সঙ্গে ওই সাদামাটা অর্থ মেলে না। তা ছাড়া শব্দটি নিজের মূল অর্থেই থাকতে পারে।"
+          },
+          {
+            "en": "At-Tabari, then, keeps the comparison, and al-Qurtubi finds no proof against it. At-Tabari also says with whom. Of those who stray, Allah knows more than you and more than all His creation. Of the guided, He knows more than you and more than they do. People do know something about each other, and the verse does not deny it. A parent or a friend may see real drift, or real goodness. What the word a'lamu does is put all such knowledge in its place: it is less than His.",
+            "bn": "তাবারী তাহলে তুলনাটা বহাল রাখেন, আর কুরতুবী এর বিপক্ষে কোনো প্রমাণ পান না। কার সঙ্গে তুলনা, তাবারী তা-ও বলে দেন। যারা পথ হারায় তাদের কথা আল্লাহ আপনার চেয়ে এবং তাঁর সব সৃষ্টির চেয়ে বেশি জানেন। যারা হিদায়াতপ্রাপ্ত তাদের কথা জানেন আপনার চেয়ে বেশি, ওদের চেয়েও বেশি। মানুষ একে অন্যের ব্যাপারে কিছুই জানে না, আয়াত এমন কথা বলে না। মা-বাবা বা বন্ধুর চোখে সত্যিই ধরা পড়তে পারে কেউ দূরে সরে যাচ্ছে, কিংবা কারও ভেতরে সত্যিই ভালো আছে। আ'লামু শব্দটি শুধু সেই জানাকে তার জায়গায় বসায়। তাঁর জানার তুলনায় সে জানা কম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Sentence in Other Surahs",
+          "bn": "বাক্যটি আর যেখানে যেখানে আছে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi sets beside our verse the end of Surah an-Nahl, 16:125: inna rabbaka huwa a'lamu bi-man dalla 'an sabilihi, wa huwa a'lamu bi-l-muhtadin. Nearly the same sentence returns in 53:30 and 68:7. Laying the four side by side ourselves, we find small differences. Those three verses all have the ba, bi-man; here man stands alone. Those three have dalla, strayed, in the past; here it is yadillu, strays. And 53:30 uses a verb for the guided, where the others use a noun. Our verse is not quite alone without its ba: 28:85 also has a'lamu man.",
+            "bn": "কুরতুবী এ আয়াতের পাশে রাখেন সূরা নাহলের শেষ দিকের ১৬:১২৫: ইন্না রাব্বাকা হুয়া আ'লামু বি-মান দাল্লা আন সাবীলিহী, ওয়া হুয়া আ'লামু বিলমুহতাদীন। প্রায় একই বাক্য ফিরে আসে ৫৩:৩০ ও ৬৮:৭ আয়াতে। চারটি আয়াত আমরা নিজেরা পাশাপাশি রাখলে সামান্য কিছু তফাত চোখে পড়ে। ওই তিনটি আয়াতেই বা আছে: বি-মান। এখানে মান একা। ওই তিন জায়গায় দাল্লা, মানে পথ হারিয়েছে, অতীতের কথা। এখানে ইয়াদিল্লু, পথ হারায়। আর ৫৩:৩০ হিদায়াতপ্রাপ্তদের কথা বলে ক্রিয়া দিয়ে, বাকিগুলো নাম-শব্দ দিয়ে। বা ছাড়া অবশ্য এ আয়াত একেবারে একা নয়, ২৮:৮৫ আয়াতেও আছে আ'লামু মান।"
+          },
+          {
+            "en": "None of the commentaries read here on our verse explains the change from strayed to strays, so nothing is built on it in this reflection. The settings, though, differ plainly. In 16:125 it closes advice on how to invite people, and that verse has its own reflection. In 53:30 it follows a command to turn away from those who want only this life. Here it follows a warning about the many.",
+            "bn": "'পথ হারিয়েছে' থেকে 'পথ হারায়', এ বদলের কারণ এ আয়াতে এখানে পড়া তাফসীরগুলোর কোনোটি বলে না। তাই এ আলোচনাতেও তার উপর কিছু দাঁড় করানো হলো না। তবে প্রসঙ্গের তফাতটা পরিষ্কার। ১৬:১২৫ আয়াতে বাক্যটি দাওয়াত দেওয়ার আদব শেখানোর পর আসে, সে আয়াতের আলাদা আলোচনা আছে। ৫৩:৩০ আয়াতে আসে যারা শুধু দুনিয়া চায় তাদের থেকে মুখ ফেরানোর নির্দেশের পর। আর এখানে আসে অধিকাংশ মানুষকে নিয়ে এক সতর্কবাণীর পর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "None of Them Hidden From Him",
+          "bn": "তাঁর কাছে কেউ আড়াল নয়"
+        },
+        "p": [
+          {
+            "en": "For al-muhtadin, the guided, at-Tabari has a plain description: whoever was upon istiqamah and sadad, uprightness and soundness. Then he adds that none of them is hidden from Him. The Muyassar says the same, speaking to everyone at once: He knows better than you and than them who was upright and sound, and not a single person among them is hidden. If the first half of the verse can feel like a warning, this half is a comfort. Someone whose goodness no one has noticed, or whom others have misread, is not missing here.",
+            "bn": "আল-মুহতাদীন, মানে হিদায়াতপ্রাপ্তরা কারা? তাবারী সহজ করে বলেন: যে ছিল ইস্তিকামাত আর সাদাদের উপর, অর্থাৎ অবিচল ও সঠিক। তারপর যোগ করেন, তাদের কেউই আল্লাহর কাছে আড়াল নয়। মুয়াসসারও একই কথা বলে, সবাইকে একসঙ্গে সম্বোধন করে: কে অবিচল ও সঠিক ছিল তা তিনি আপনাদের চেয়ে আর তাদের চেয়ে ভালো জানেন, তাদের একজনও তাঁর কাছে গোপন নয়। আয়াতের প্রথম অংশ যদি সতর্কবাণীর মতো শোনায়, এ অংশ সান্ত্বনা। যার ভালোটুকু কারও চোখে পড়েনি, কিংবা যাকে লোকে ভুল বুঝেছে, সে এখান থেকে বাদ পড়েনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What His Knowing Leads To",
+          "bn": "এ জ্ঞানের পর কী আসে"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi goes from the knowledge to its result. Allah tells us that He knows both parties best, and so He repays each with what it deserves. Ma'arif al-Qur'an, commenting on 6:116 and 6:117 together, adds the same consequence: those who go astray will be punished, and the people of the straight path rewarded. Read this way, the verse is about justice. The charge in 6:116 was that people follow supposition and guess. The One who repays does not guess about anyone.",
+            "bn": "বাগাভী জ্ঞান থেকে যান তার ফলাফলে। আল্লাহ জানাচ্ছেন, দুই দলকেই তিনি সবচেয়ে ভালো জানেন, তাই প্রত্যেককে তার প্রাপ্য প্রতিদান দেন। মাআরিফুল কুরআন ৬:১১৬ ও ৬:১১৭ আয়াতের আলোচনা একসঙ্গে করে, আর একই পরিণতির কথা যোগ করে: যারা পথ হারায় তারা শাস্তি পাবে, সরল পথের মানুষ পাবে পুরস্কার। এভাবে পড়লে আয়াতটি ন্যায়বিচারের কথা। ৬:১১৬ আয়াতে অভিযোগ ছিল, মানুষ ধারণার পেছনে চলে আর আন্দাজ করে। প্রতিদান যিনি দেন, তিনি কারও ব্যাপারেই আন্দাজ করেন না।"
+          },
+          {
+            "en": "Ibn Kathir reads in another direction. He knows best who strays from His way, and eases him to that; He knows best the guided, and eases them to that; and each is eased to what he was created for. His closing words are close to a general hadith, one he does not cite here. In Sahih al-Bukhari (4949) people ask whether, if their places are already written, they should give up deeds. In gist, the Prophet ﷺ tells them to keep working; the wording is in the reflection on 80:19. It is not about this verse, but the answer they were given was to work, not to give up.",
+            "bn": "ইবন কাসীরের পাঠ যায় আরেক দিকে। কে তাঁর পথ থেকে সরে যায় তিনি ভালো জানেন, আর তার জন্য সেদিকটাই সহজ করে দেন। হিদায়াতপ্রাপ্তদেরও তিনি ভালো জানেন, আর তাদের জন্য সেদিক সহজ করে দেন। যাকে যার জন্য সৃষ্টি করা হয়েছে, তার জন্য তা-ই সহজ করা হয়। শেষ কথাটি একটি সাধারণ হাদীসের খুব কাছাকাছি। হাদীসটি এ আয়াত নিয়ে নয়, এখানে তিনি তা উল্লেখও করেননি। সহীহ বুখারীতে (৪৯৪৯) লোকেরা জানতে চায়, ঠিকানা যখন লেখাই হয়ে গেছে, তখন কি আমল ছেড়ে দেব? নবী ﷺ যা বললেন তার সারকথা, আমল করে যাও। পুরো ভাষ্য আছে ৮০:১৯ আয়াতের আলোচনায়। তাঁরা যে জবাব পেলেন তা কাজ করার, হাল ছাড়ার নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Count Is Not a Proof",
+          "bn": "মাথা গুনে সত্য মেলে না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di takes a principle from this verse: the truth is not proved by how many people hold it. Then he shuts the opposite door as well. That few people walk a road does not show it to be anything but the truth; in fact, he writes, the people of truth are the fewer in number and the greater in worth and reward with Allah. What is required is to tell truth from falsehood by the ways that lead to it.",
+            "bn": "সা'দী এ আয়াত থেকে একটা মূলনীতি তুলে আনেন: কত মানুষ মানে, তা দিয়ে সত্য প্রমাণ হয় না। তারপর উল্টো দিকের দরজাটাও বন্ধ করেন। কোনো পথে অল্প মানুষ চলে বলেই সে পথ সত্য নয়, এমনও বলা যায় না। বরং তিনি লেখেন, সত্যের অনুসারীরা সংখ্যায় কম, কিন্তু আল্লাহর কাছে মর্যাদায় ও প্রতিদানে বড়। আসল করণীয় হলো সত্য আর মিথ্যা চেনা সেই সব উপায়ে, যা সত্য পর্যন্ত পৌঁছে দেয়।"
+          },
+          {
+            "en": "His last clause guards what comes before it. Whoever argues, we are few, therefore we are right, is counting heads again, only from the other end. A small circle can be as mistaken as a big crowd, and its smallness can come to feel like a medal. As-Sa'di describes the people of truth as few; he does not offer fewness as the way to recognise them. What he asks for is evidence, sought by the routes that reach it.",
+            "bn": "শেষ কথাটি আগের কথাকে পাহারা দেয়। কেউ যদি বলে, আমরা কম, তাই আমরাই ঠিক, সে-ও আসলে মাথাই গুনছে, শুধু উল্টো দিক থেকে। বড় দলের মতো ছোট দলও ভুল করতে পারে। আর ছোট হওয়াটাই একসময় মেডেলের মতো লাগতে শুরু করে। সত্যের অনুসারীরা কম, সা'দী এটুকু জানিয়েছেন। কম দেখে তাদের চিনে নিতে বলেননি। তিনি চান দলিল, আর তা খুঁজতে হবে সঠিক পথে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A List We Were Never Given",
+          "bn": "যে তালিকা আমাদের দেওয়া হয়নি"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks to the Prophet ﷺ about those who were calling him away from Allah's way, and it licenses nothing against any living person or community. It gives no reader a list of the strayed. The comparison inside it says that Allah knows this better than we do. To hold the verse up against a named person, as if it had told us where that person stands, is to claim the very knowledge it keeps with Allah.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। যারা নবী ﷺ-কে আল্লাহর পথ থেকে সরে আসতে ডাকছিল, আয়াতটি তাদের প্রসঙ্গে তাঁকে বলা। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। পথহারাদের কোনো তালিকা পাঠকের হাতে তুলে দেয় না। আয়াতের ভেতরের তুলনাটাই বলে, এ কথা আমাদের চেয়ে আল্লাহ ভালো জানেন। কারও নাম ধরে তার সামনে এ আয়াত তুলে ধরা, যেন সে কোথায় দাঁড়িয়ে আছে আয়াত আমাদের তা জানিয়ে দিয়েছে, মানে সেই জ্ঞানেরই দাবি করা, যা আয়াত রেখেছে আল্লাহর কাছে।"
+          },
+          {
+            "en": "None of these commentaries quotes a hadith for the verse. Two general narrations, neither about it, show the Prophet ﷺ guarding both of its halves. In Sahih al-Bukhari (425) an absent man is called a hypocrite, and the Prophet ﷺ tells the speaker not to say so; the reflection on 47:16 relates it. In Sahih al-Bukhari (2662) a man praises another, and is taught, if he must praise, to say only what he thinks, to leave the reckoning to Allah, and to declare no one pure before Him; the wording is in the reflection on 4:49.",
+            "bn": "এ আয়াতের আলোচনায় এখানে পড়া তাফসীরগুলোর কোনোটি কোনো হাদীস উদ্ধৃত করেনি। দুটি সাধারণ বর্ণনা আছে, কোনোটিই এ আয়াত নিয়ে নয়। তবে তাতে দেখা যায়, নবী ﷺ আয়াতের দুই দিকই আগলে রেখেছেন। সহীহ বুখারীতে (৪২৫) একজন অনুপস্থিত মানুষকে মুনাফিক বলা হলো, আর নবী ﷺ বক্তাকে এমন কথা বলতে মানা করলেন। ঘটনাটি আছে ৪৭:১৬ আয়াতের আলোচনায়। সহীহ বুখারীতে (২৬৬২) একজন আরেকজনের প্রশংসা করল। তাকে শেখানো হলো, প্রশংসা করতেই হলে বলবে শুধু নিজের ধারণাটুকু, হিসাব ছেড়ে দেবে আল্লাহর হাতে, আর আল্লাহর সামনে কাউকে পবিত্র বলে ঘোষণা করবে না। ভাষ্যটি আছে ৪:৪৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Someone You Fear Is Drifting",
+          "bn": "কাছের কেউ যখন দূরে সরছে"
+        },
+        "p": [
+          {
+            "en": "Many of us bring this verse a particular face: a child who has stopped praying, a friend who no longer answers. The verse does not say that this person is safe, and it does not say that this person is lost. It says your Lord knows. So the worry can become a prayer with a name in it, a door left open, a kind word at the right time. The one sentence we can leave out is the sentence that closes the matter.",
+            "bn": "অনেকেই এ আয়াতের কাছে আসি কোনো একটা মুখ মনে নিয়ে। হয়তো সন্তান নামায ছেড়ে দিয়েছে, হয়তো বন্ধু আর ফোন ধরে না। আয়াত বলে না সে নিরাপদ, এ-ও বলে না সে পথহারা। বলে, আপনার রব জানেন। দুশ্চিন্তাটা তাই হয়ে উঠতে পারে তার নাম ধরে করা দোয়া, খোলা রাখা দরজা, সময়মতো বলা একটা নরম কথা। বাদ দেওয়া যায় শুধু সেই বাক্যটা, যা সব শেষ বলে রায় দিয়ে দেয়।"
+          },
+          {
+            "en": "The same restraint applies to myself. Being sure that I am among the guided is a verdict, and so is being sure that I am beyond guidance. Al-Fatihah gives a better sentence, guide us to the straight path (1:6), and we say it again in every prayer. Whoever is still asking has not announced the result. After that there is ordinary work: look for evidence before supporters, say I think where I do not know, and keep walking.",
+            "bn": "নিজের বেলাতেও একই সংযম লাগে। আমি হিদায়াতপ্রাপ্তদের একজন, এ নিয়ে নিশ্চিত হয়ে যাওয়া একটা রায়। আমার আর হিদায়াত হবে না, এ নিশ্চয়তাও রায়। সূরা ফাতিহা এর চেয়ে ভালো একটা কথা শেখায়: আমাদের সরল পথ দেখান (১:৬)। প্রতি নামাযে আমরা তা আবার বলি। যে এখনো চাইছে, সে তো ফল ঘোষণা করে দেয়নি। তারপর থাকে রোজকার কাজ: সমর্থক খোঁজার আগে দলিল খোঁজা, না জানলে 'আমার মনে হয়' বলা, আর চলতে থাকা।"
+          }
+        ]
+      }
+    ]
+  },
   "6:119": {
     "sections": [
       {
