@@ -8087,6 +8087,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:63": {
+    "sections": [
+      {
+        "h": {
+          "en": "Back Through Their Father's Door",
+          "bn": "আবার বাবার দরজায়"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma raja'u ila abihim: so when they returned to their father. The verse has sixteen Arabic words, and the road from Egypt takes up none of them. At once the brothers are speaking, and their speech has four parts. They report: measure has been denied to us. They ask: send our brother with us. They give the reason: so that the grain may be measured out. They promise: we will surely guard him. The payment hidden in their packs is not mentioned; they find it in 12:65.",
+            "bn": "ফা লাম্মা রাজাঊ ইলা আবীহিম: তারপর তারা যখন বাবার কাছে ফিরল। আয়াতে ষোলোটি আরবি শব্দ, তার একটিও মিসর থেকে ফেরার পথ নিয়ে নয়। ফিরেই ভাইয়েরা কথা বলছে, আর সে কথার চারটি ভাগ। তারা খবর দেয়: আমাদের জন্য মাপ নিষিদ্ধ করা হয়েছে। অনুরোধ করে: ভাইকে আমাদের সঙ্গে পাঠান। কারণ বলে: যাতে শস্য মেপে পাওয়া যায়। আর কথা দেয়: আমরা অবশ্যই তার হেফাজত করব। মালপত্রে লুকানো দামের কথা এখানে নেই, তা তারা পায় ১২:৬৫ আয়াতে।"
+          },
+          {
+            "en": "Where was this home? At-Tabari relays an answer from Ibn Ishaq, who passes it on from some of the people of knowledge: al-'Arabat in the land of Palestine, in the lowland of al-Sham. Others, he says, put it at al-Awlaj, below Hisma. Ya'qub (AS) is described there as a man of the open country who had sheep and camels. Ibn Ishaq leaves the two places side by side; al-Baghawi's answer is at 12:58. The verse gives no name at all. It calls the place they came back to only by the person in it: their father.",
+            "bn": "এ ঘর কোথায় ছিল? তাবারী ইবন ইসহাকের সূত্রে একটি জবাব আনেন, আর তিনি তা বলেন কয়েকজন আলেমের কথা হিসেবে: ফিলিস্তিনের আল-আরাবাত, শামের নিচু অঞ্চলে। তিনি আরও বলেন, কারও কারও মতে জায়গাটি আল-আওলাজ, হিসমার নিচের দিকে। সেখানে ইয়াকুব (আঃ)-এর পরিচয় খোলা প্রান্তরের মানুষ হিসেবে, যাঁর ভেড়া আর উট ছিল। ইবন ইসহাক দুটি জায়গার নাম পাশাপাশি রেখে দেন, আর বাগাভীর জবাবটি আছে ১২:৫৮ আয়াতের আলোচনায়। আয়াত কোনো নামই দেয় না। তারা কোথায় ফিরল, তা বলে শুধু সেখানকার মানুষটিকে দিয়ে: তাদের বাবা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Honoured Like Family, They Said",
+          "bn": "আপনজনের মতো সম্মান"
+        },
+        "p": [
+          {
+            "en": "The commentators fill in what the sons told him first. In as-Suddi's report, which at-Tabari carries, they say: our father, the king of Egypt honoured us with such honour that, had he been a man from the children of Ya'qub, he would not have honoured us as he did. Al-Baghawi has nearly the same sentence and opens it with: we came to the best of men. In Ibn Ishaq's report they say that he lodged them well, measured for them in full and did not short them.",
+            "bn": "ছেলেরা বাবাকে প্রথমে কী বলেছিল, তাফসীরকারেরা তা জানান। তাবারীর আনা সুদ্দীর বর্ণনায় তারা বলে: বাবা, মিসরের বাদশাহ আমাদের এমন সম্মান করেছেন যে, তিনি ইয়াকুবের সন্তানদের কেউ হলেও আমাদের এত সম্মান করতেন না। বাগাভী প্রায় একই কথা আনেন, শুরুটা এভাবে: আমরা গিয়েছিলাম সেরা এক মানুষের কাছে। ইবন ইসহাকের বর্ণনায় তারা বলে, তিনি তাদের ভালোভাবে থাকতে দিয়েছেন, পুরো মেপে দিয়েছেন, একটুও কম দেননি।"
+          },
+          {
+            "en": "These are early reports about the scene, not words of the Qur'an or of the Prophet ﷺ. Still, that comparison stops a listener who knows the surah. They reach for the warmest thing they know, the way a son of Ya'qub (AS) would treat his own, and they use it to praise a man they take for a stranger. He was a son of Ya'qub (AS), Yusuf (AS) himself, and 12:58 has said that they did not know him. They stood nearer the truth than they knew. This last thought is ours, not a commentator's, and it is no jibe at brothers whom he will forgive in 12:92.",
+            "bn": "এগুলো ঘটনাটি নিয়ে প্রথম যুগের বর্ণনা, কুরআনের বা নবী ﷺ-এর কথা নয়। তবু সূরাটি যার জানা, সে ওই তুলনায় এসে থমকে যাবে। ইয়াকুব (আঃ)-এর কোনো ছেলে আপনজনকে যেভাবে আদর করত, তার চেয়ে উষ্ণ কিছু তাদের জানা ছিল না। সেই তুলনা দিয়েই তারা এমন একজনের প্রশংসা করছে, যাঁকে তারা অচেনা ভাবে। অথচ তিনি ইয়াকুব (আঃ)-এরই ছেলে, স্বয়ং ইউসুফ (আঃ)। ১২:৫৮ আয়াত আগেই জানিয়েছে, তারা তাঁকে চিনতে পারেনি। সত্যের কত কাছে তারা দাঁড়িয়ে, তা তারা জানত না। শেষের এই ভাবনাটি আমাদের, কোনো তাফসীরকারের নয়। ভাইদের খোঁচা দেওয়ার জন্যও নয়, ১২:৯২ আয়াতে তিনি তো তাদের ক্ষমাই করবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Greeting Sent to Egypt",
+          "bn": "মিসরের পথে এক সালাম"
+        },
+        "p": [
+          {
+            "en": "As-Suddi and al-Baghawi also give Ya'qub (AS) a gracious reply. When you come to the king of Egypt, he tells his sons, give him my greeting of peace, and say: our father prays for you and asks good for you because of what you have done for us. As-Suddi places this after the father's answer in 12:64; al-Baghawi places it at the start, as soon as the praise is spoken. So in these tellings a father sends salam and prayer to a generous ruler, called in them only the king of Egypt.",
+            "bn": "সুদ্দী ও বাগাভীর বর্ণনায় ইয়াকুব (আঃ)-এর একটি সৌজন্যভরা জবাবও আছে। ছেলেদের তিনি বলেন, মিসরের বাদশাহর কাছে গেলে তাঁকে আমার সালাম দিয়ো, আর বোলো: আপনি আমাদের সঙ্গে যে ভালো ব্যবহার করেছেন, সে জন্য আমাদের বাবা আপনার জন্য দোয়া করেন, আপনার কল্যাণ চান। সুদ্দী কথাটি আনেন ১২:৬৪ আয়াতে বাবার উত্তরের পরে। বাগাভী আনেন শুরুতেই, প্রশংসা শোনার সঙ্গে সঙ্গে। এসব বর্ণনায় তাই এক বাবা সালাম আর দোয়া পাঠাচ্ছেন এক উদার শাসককে, বর্ণনায় যাঁর পরিচয় শুধু মিসরের বাদশাহ।"
+          },
+          {
+            "en": "Then, in al-Baghawi, he notices an absence: where is Sham'un? They answer that the king has kept him as a pledge. As-Suddi and al-Qurtubi mention this too, and al-Qurtubi gives the purpose: until he should know that they had spoken truly. The verse says nothing of a pledge, and the reflections on 12:58 and 12:60 tell how the reports differ. What al-Baghawi's version adds is a small human detail. His sons come in full of news, and the father sees who is missing.",
+            "bn": "এরপর বাগাভীর বর্ণনায় তাঁর চোখে পড়ে একজন নেই: শামউন কোথায়? তারা জানায়, বাদশাহ তাকে জামিন হিসেবে রেখে দিয়েছেন। সুদ্দী আর কুরতুবীও এ কথা বলেন, আর কুরতুবী উদ্দেশ্যটা জানান: তারা সত্য বলেছে কি না তা জানা পর্যন্ত। আয়াতে জামিনের কোনো কথা নেই। বর্ণনাগুলো কোথায় আলাদা, ১২:৫৮ আর ১২:৬০ আয়াতের আলোচনায় তা বলা আছে। বাগাভীর বর্ণনা বাড়তি দেয় ছোট্ট এক মানবিক ছবি। ছেলেরা ঘরে ঢুকেছে একরাশ খবর নিয়ে, আর বাবা দেখছেন, কে ফেরেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Denied Already, or Denied Ahead?",
+          "bn": "নিষেধ হয়ে গেছে, নাকি হবে?"
+        },
+        "p": [
+          {
+            "en": "Muni'a minna l-kayl: measure has been denied to us. The verb is in the past, yet they have just come home with grain. What was denied, then? At-Tabari keeps the past tense and narrows the thing refused. It was the measure beyond what had been measured for them, since each man was given one camel-load and no more. The extra load would have been their brother's. Al-Baghawi records a similar view under the words it is said: a load was given in the name of each one, and Binyamin's was withheld.",
+            "bn": "মুনিআ মিন্নাল কাইল: আমাদের জন্য মাপ নিষিদ্ধ করা হয়েছে। ক্রিয়াটি অতীতের, অথচ তারা সবে শস্য নিয়েই ঘরে ফিরেছে। তাহলে নিষিদ্ধ হলো কী? তাবারী অতীত কালই ধরে রাখেন, আর কোন মাপ নিষিদ্ধ তা নির্দিষ্ট করে দেন। যা তাদের মেপে দেওয়া হয়েছিল তার বাড়তি মাপ, কারণ প্রত্যেকে পেয়েছিল এক উটের বোঝা, তার বেশি নয়। বাড়তি বোঝাটি হতো তাদের ভাইয়ের। বাগাভীও 'বলা হয়' কথাটি দিয়ে কাছাকাছি একটি মত আনেন: প্রত্যেকের নামে এক বোঝা দেওয়া হয়েছিল, আর বিনইয়ামীনের বোঝা আটকে রাখা হয়েছিল।"
+          },
+          {
+            "en": "Others hear the sentence looking ahead. Ibn Kathir explains: they mean after this time, if you do not send our brother Binyamin with us. As-Sa'di supplies the same condition, and al-Baghawi opens with it before he gives the other view. The Muyassar words it as a plain future: he will not give to us from now on unless our brother is with us. Al-Qurtubi does not say which time is meant; he ties their statement to what they had been told in 12:60, that without him there would be no measure for them.",
+            "bn": "অন্যেরা কথাটিকে সামনের দিকে তাকানো কথা হিসেবে শোনেন। ইবন কাসীরের ব্যাখ্যা: তারা বোঝাচ্ছে এবারের পরের কথা, যদি আপনি আমাদের ভাই বিনইয়ামীনকে সঙ্গে না পাঠান। সা'দীও একই শর্ত জুড়ে দেন। বাগাভী অন্য মতটি আনার আগে এই শর্ত দিয়েই শুরু করেন। মুয়াসসার একে সোজা ভবিষ্যতের কথায় বলে: আমাদের ভাই সঙ্গে না থাকলে তিনি এরপর আর আমাদের দেবেন না। কোন সময়ের কথা, কুরতুবী তা বলেন না। তিনি তাদের কথাকে জুড়ে দেন ১২:৬০ আয়াতে যা বলা হয়েছিল তার সঙ্গে: তাকে ছাড়া তাদের জন্য কোনো মাপ নেই।"
+          },
+          {
+            "en": "So the first view points to a share already held back, the second to a door that will close on the next journey. Both stand here under their names, and neither is chosen. On neither view do the commentaries read here accuse the brothers of bending the facts. Notice too, and this is our remark, that the verb does not say who did the denying. It is the commentators who supply him, as the king, as the 'Aziz, or as the man who had set the condition.",
+            "bn": "প্রথম মতে তাই কথাটা আগেই আটকে রাখা অংশ নিয়ে, দ্বিতীয় মতে এমন দরজা নিয়ে যা পরের সফরে বন্ধ হয়ে যাবে। দুটি মতই এখানে যার যার নামে থাকল, কোনোটি বেছে নেওয়া হলো না। এখানে পড়া তাফসীরগুলো কোনো মতেই ভাইদের বিরুদ্ধে কথা ঘুরিয়ে বলার অভিযোগ আনে না। আরেকটি জিনিস চোখে পড়ে, এটি আমাদের কথা: কে নিষেধ করেছেন, ক্রিয়াটি তা বলে না। তাফসীরকারেরাই তাঁকে এনে দেন, কেউ বাদশাহ বলে, কেউ আযীয বলে, কেউ বলেন যিনি শর্ত দিয়েছিলেন তিনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Measures, or We Do",
+          "bn": "সে মেপে নেবে, নাকি আমরা"
+        },
+        "p": [
+          {
+            "en": "The next verb is recited in two ways. With nun it is naktal, we will take our measure, as the text printed here has it. Al-Qurtubi gives this to the people of the two sanctuaries, Abu 'Amr and 'Asim; at-Tabari gives it to most readers of Madinah and some of Makkah and Kufa. With ya' it is yaktal, he will take his measure. Al-Baghawi names Hamza and al-Kisa'i for it, al-Qurtubi the rest of the Kufans, and at-Tabari most of the readers of Kufa.",
+            "bn": "পরের ক্রিয়াটি দুভাবে পড়া হয়। নূন দিয়ে পড়লে নাকতাল, আমরা মেপে নেব, এখানে ছাপা পাঠে যেমন আছে। কুরতুবী এ পাঠ দেন দুই হারামের লোকদের, আবু আমর ও আসিমের নামে। তাবারী দেন মদীনার অধিকাংশ কারী আর মক্কা ও কুফার কিছু কারীর নামে। ইয়া দিয়ে পড়লে ইয়াকতাল, সে মেপে নেবে। এ পাঠের জন্য বাগাভী নাম করেন হামযা ও কিসাঈর, কুরতুবী কুফার বাকি কারীদের, আর তাবারী কুফার অধিকাংশ কারীর।"
+          },
+          {
+            "en": "Does the letter change who is fed? Abu 'Ubayd, al-Qurtubi says, chose the nun so that all of them would be among those who receive, and claimed that with ya' the measure is for the brother alone. An-Nahhas answers that this does not follow. Either the sense is, send our brother with us and he will take his measure along with us, which covers everyone; or the sentence stays in its order, and the earlier warning, no measure for you without him, already shows that all are meant.",
+            "bn": "একটি অক্ষরে কি বদলে যায়, কে শস্য পাবে? কুরতুবী জানান, আবু উবাইদ নূনের পাঠ বেছে নিয়েছিলেন, যাতে সবাই মেপে পাওয়া লোকদের মধ্যে থাকে। তাঁর দাবি, ইয়া দিয়ে পড়লে মাপটা শুধু ভাইয়ের একার। নাহহাস জবাব দেন, কথাটা তা দাঁড়ায় না। হয় অর্থ এই: ভাইকে পাঠান, সে আমাদের সঙ্গে মেপে নেবে, তাতে সবাই এসে যায়। নয়তো বাক্যের ক্রম যেমন আছে তেমনই থাকবে, আর আগের সতর্কবাণীই বলে দেয় যে সবার কথা হচ্ছে: তাকে ছাড়া তোমাদের জন্য কোনো মাপ নেই।"
+          },
+          {
+            "en": "At-Tabari comes to rest in the same place. Both are well-known readings, he writes, and they agree in meaning, so whichever a reciter uses, he is right. When the brother takes measure for himself and they take it for themselves, he has entered their number, and it makes no difference whether the verb speaks of him or of them all. His gloss for the nun is we and he; for the ya', he and al-Baghawi both say: he for himself, as we do for ourselves. Al-Baghawi adds another sense for the nun, under it is said: we will take the measure for him.",
+            "bn": "তাবারীও একই জায়গায় এসে থামেন। তিনি লেখেন, দুটিই সুপরিচিত পাঠ, অর্থেও এক, তাই কারী যেটিই পড়ুন, তিনি সঠিক। ভাই যখন নিজের জন্য মেপে নেয় আর তারা নেয় নিজেদের জন্য, তখন সে তাদের সংখ্যার ভেতরেই ঢুকে গেছে। ক্রিয়াটি একা তাকে নিয়ে হোক বা সবাইকে নিয়ে, তাতে তফাত হয় না। নূনের পাঠে তাঁর ব্যাখ্যা: আমরা আর সে। ইয়ার পাঠে তিনি ও বাগাভী দুজনেই বলেন: সে নিজের জন্য, যেমন আমরা নিজেদের জন্য। নূনের পাঠে বাগাভী 'বলা হয়' বলে আরেকটি অর্থও যোগ করেন: আমরা তার জন্য মেপে নেব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Measure, a Name for Food",
+          "bn": "খাবারেরই আরেক নাম মাপ"
+        },
+        "p": [
+          {
+            "en": "Why say measure when they mean food? Al-Baghawi answers in a few words: what is meant by kayl is food, because food is measured. The verb naktal comes from the same root. Al-Qurtubi traces its shape: it was naktalu, with a long a, until the jussive removed the last vowel, and then the alif dropped so that two silent letters would not meet. As-Sa'di explains what the verb is doing here: send him, so that this may be a cause of our being given measure.",
+            "bn": "খাবার বোঝাতে গিয়ে মাপ বলা কেন? বাগাভী অল্প কথায় জবাব দেন: কাইল বলতে এখানে খাবার বোঝানো হয়েছে, কারণ খাবার মেপে দেওয়া হয়। নাকতাল ক্রিয়াটিও একই ধাতুর। এর গড়ন কুরতুবী খুলে দেখান: মূলে ছিল নাকতালু, মাঝে লম্বা আ। জযম এসে শেষের স্বরটি সরিয়ে দিল, তারপর দুটি সাকিন অক্ষর যাতে পাশাপাশি না পড়ে, সে জন্য আলিফও পড়ে গেল। ক্রিয়াটি এখানে কী কাজ করছে, সা'দী তা বলেন: তাকে পাঠান, যাতে এটাই আমাদের মাপ পাওয়ার কারণ হয়।"
+          },
+          {
+            "en": "A household's hunger sits behind this trade word. We may notice that its root is heard twice in one breath: al-kayl is what they say was denied, and naktal is what they hope for. The reflection on 12:60 follows the noun through the verses around this one. None of the commentaries read here attaches a hadith to the verse. Measuring out grain can look like cold counting, yet in a year of need it is how a share reaches everyone.",
+            "bn": "বেচাকেনার এই শব্দের আড়ালে আছে একটি পরিবারের ক্ষুধা। আমাদের চোখে পড়ে, এক নিঃশ্বাসে এর ধাতুটি এসেছে দুবার: আল-কাইল, যা তাদের কথায় নিষিদ্ধ হয়েছে, আর নাকতাল, যা পাওয়ার আশা তারা করছে। আশপাশের আয়াতগুলোতে শব্দটি কীভাবে ফিরে আসে, তা আছে ১২:৬০ আয়াতের আলোচনায়। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে হাদীস জোড়েনি। শস্য মেপে দেওয়াকে শুকনো হিসাব মনে হতে পারে। কিন্তু অভাবের বছরে এভাবেই সবার হাতে ভাগ পৌঁছায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From His Father to Our Father",
+          "bn": "'তার বাবা' থেকে 'আমাদের বাবা'"
+        },
+        "p": [
+          {
+            "en": "Listen to the family words. In Egypt the brothers had said, in 12:61, that they would try to win the boy from abahu, his father. Standing at home they say ya abana, our father, and akhana, our brother. The commentaries read here explain who is meant, Binyamin, and do not comment on the change, so what follows is our own observation. A person can speak of family at arm's length before a stranger, then walk through the door and find the nearer word waiting.",
+            "bn": "পরিবারের শব্দগুলো খেয়াল করুন। মিসরে দাঁড়িয়ে, ১২:৬১ আয়াতে, ভাইয়েরা বলেছিল ছেলেটিকে আনতে তারা আবাহুকে, মানে তার বাবাকে, রাজি করানোর চেষ্টা করবে। ঘরে এসে বলছে ইয়া আবানা, হে আমাদের বাবা। বলছে আখানা, আমাদের ভাই। এখানে পড়া তাফসীরগুলো জানায় যে বিনইয়ামীনের কথা হচ্ছে, কিন্তু শব্দের এই বদল নিয়ে কিছু বলে না। তাই এরপরের কথা আমাদের নিজেদের। অচেনা মানুষের সামনে কেউ নিজের পরিবারের কথা একটু দূর থেকে বলতে পারে। তারপর দরজা পেরোলেই কাছের শব্দটা মুখে চলে আসে।"
+          },
+          {
+            "en": "Is it persuasion or affection? The verse does not open their hearts, and we should not claim to. In 12:8 they had resented this brother together with Yusuf (AS), and in 12:77 they will again speak from a distance, as the reflection there tells. Here they say our brother, and 12:65 repeats it. It would be unfair to sneer at the word, and careless to build a change of heart on it alone. It is enough to hear it, and to ask which word we use for our own.",
+            "bn": "এ কি মন গলানোর কৌশল, নাকি মমতা? আয়াত তাদের মনের ভেতরটা খুলে দেখায় না, আমাদেরও সে দাবি করা উচিত নয়। ১২:৮ আয়াতে ইউসুফ (আঃ)-এর সঙ্গে এই ভাইকে নিয়েও তাদের ক্ষোভ ছিল। ১২:৭৭ আয়াতে তারা আবার দূর থেকে কথা বলবে, সেখানকার আলোচনায় তা আছে। এখানে তারা বলছে আমাদের ভাই, ১২:৬৫ আয়াতেও তাই। শব্দটি নিয়ে বাঁকা হাসি হাসা অন্যায় হবে, আবার শুধু এটুকুর উপর মন বদলের গল্প দাঁড় করানোও হবে অসতর্কতা। শব্দটা শোনাই যথেষ্ট। আর ভাবা যায়, নিজের মানুষদের আমরা কোন নামে ডাকি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far the Promise Reaches",
+          "bn": "প্রতিশ্রুতির সীমা কতদূর"
+        },
+        "p": [
+          {
+            "en": "Wa-inna lahu la-hafizun: and we will surely guard him. The glosses are close, but not equal in reach. At-Tabari limits it to the trip: from anything unpleasant touching him on his journey. Al-Qurtubi says from any harm reaching him, and as-Sa'di, from anything he would dislike. The Muyassar makes it an undertaking: we pledge to you that we will keep him. Ibn Kathir's wording goes furthest, for it promises an outcome: do not fear for him, he will come back to you.",
+            "bn": "ওয়া ইন্না লাহু লা হাফিযূন: আর আমরা অবশ্যই তার হেফাজত করব। ব্যাখ্যাগুলো কাছাকাছি, তবে সবার পরিধি এক নয়। তাবারী একে সফরের মধ্যে রাখেন: পথে যেন অপ্রিয় কিছু তাকে না ছোঁয়। কুরতুবী বলেন, কোনো অনিষ্ট যেন তার কাছে না পৌঁছায়। সা'দী বলেন, সে অপছন্দ করে এমন কিছু যেন তার সামনে না আসে। মুয়াসসারে এটি অঙ্গীকার: আপনার কাছে কথা দিচ্ছি, তাকে আগলে রাখব। ইবন কাসীরের কথাটি যায় সবচেয়ে দূরে, কারণ তা পরিণামের কথা দেয়: তার জন্য ভয় করবেন না, সে আপনার কাছে ফিরে আসবে।"
+          },
+          {
+            "en": "Ibn Kathir then recalls that these are the words they had used about Yusuf (AS) in 12:12. What the father made of hearing them again is told at 12:64, and what they could and could not guard in the end is told at 12:81. This verse records one family's conversation in one hard year. It licenses nothing against any living person or community: no suspicion of brothers or half-brothers, and no contempt for anyone who once failed a trust and now offers to carry another.",
+            "bn": "ইবন কাসীর এরপর মনে করিয়ে দেন, ১২:১২ আয়াতে ইউসুফ (আঃ)-এর বেলায়ও তারা এই কথাই বলেছিল। কথাটা আবার শুনে বাবার কী মনে হলো, তা আছে ১২:৬৪ আয়াতে। শেষ পর্যন্ত কী তারা আগলাতে পারল আর কী পারল না, তা আছে ১২:৮১ আয়াতে। এ আয়াত এক কঠিন বছরে একটি পরিবারের আলাপের বিবরণ। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। ভাই বা সৎভাইকে সন্দেহ করার নয়, আর যে একবার আমানত রাখতে পারেনি অথচ আজ আরেকটি বইতে চায়, তাকে তুচ্ছ করারও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking Someone Who Remembers",
+          "bn": "যাঁর মনে আছে, তাঁর কাছে চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Most of us will stand on one side of this doorway. Sometimes we bring the hard news: the money will stop, or someone dear must go away for a while. The brothers' speech gives a plain order to follow. Say what has happened, say what you need, say why, and say what you will take on yourself. What their words leave out, as we read them, is the past. If the person in front of you was hurt once before, a sentence that shows you remember may matter more than a firm promise.",
+            "bn": "আমাদের প্রায় সবাইকে কোনো না কোনো দিন এই দরজার এপাশে বা ওপাশে দাঁড়াতে হয়। কখনো কঠিন খবরটা আমরাই আনি: টাকা আসা বন্ধ হবে, কিংবা প্রিয় কাউকে কিছুদিনের জন্য ছাড়তে হবে। ভাইদের কথায় একটা সোজা ক্রম আছে। কী হয়েছে বলুন, কী দরকার বলুন, কেন দরকার বলুন, নিজে কোন দায় নিচ্ছেন তাও বলুন। আমাদের পড়ায়, তাদের কথায় যা নেই তা হলো অতীত। সামনের মানুষটি যদি আগে একবার কষ্ট পেয়ে থাকেন, তবে জোরালো প্রতিশ্রুতির চেয়ে বেশি কাজে লাগতে পারে এমন একটি কথা, যাতে বোঝা যায় আপনি তা ভোলেননি।"
+          },
+          {
+            "en": "Sometimes we are the one being asked. A need can be real and a fear can be real at the same moment. If trust is slow to return after a hurt, that is no fault; no commentary read here blames Ya'qub (AS) at this verse. We may take time, ask questions and seek firmer assurance, as he does in 12:66. If the promise is ours to make, we can offer what is ours to give, which is care, attention and honesty. Whether the one we love comes home is with Allah, and we can say that aloud too.",
+            "bn": "কখনো আবার চাওয়াটা আসে আমাদেরই কাছে। একই মুহূর্তে প্রয়োজনটা সত্যি হতে পারে, ভয়টাও সত্যি হতে পারে। একবার কষ্ট পাওয়ার পর বিশ্বাস ফিরতে দেরি হলে তা দোষের নয়। এখানে পড়া কোনো তাফসীর এ আয়াতে ইয়াকুব (আঃ)-কে দোষ দেয়নি। আমরা সময় নিতে পারি, প্রশ্ন করতে পারি, আরও পাকা কথা চাইতে পারি, ১২:৬৬ আয়াতে তিনি যেমন চেয়েছেন। আর কথা দেওয়ার পালা আমাদের হলে দিতে পারি যা আমাদের হাতে আছে: যত্ন, মনোযোগ, সততা। প্রিয় মানুষটি ঘরে ফিরবে কি না, তা আল্লাহর হাতে। এ কথাটাও মুখে বলা যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "12:64": {
     "sections": [
       {

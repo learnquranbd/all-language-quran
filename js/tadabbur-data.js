@@ -81237,6 +81237,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your words about yourself be no bigger than your life. Where you have claimed too much, correct it; where you have meant a good you have not yet done, begin it.",
     "lessonBn": "নিজের সম্পর্কে বলা কথা যেন নিজের জীবনের চেয়ে বড় না হয়। বেশি দাবি করে থাকলে শুধরে নিন, আর যে নেক কাজের কথা ভেবেও করা হয়নি, তা শুরু করে দিন।"
+  },
+  "12:63": {
+    "reflectionEn": "They come home with grain and a condition, and they put it to their father: measure has been denied to us, so send our brother with us. Then they promise: we will surely guard him. He has heard those last words before, about another son. Nobody in this scene is pretending the hunger away. The family must eat, the ruler's terms are plain, and only the father can say yes. I know both places. I have carried home news I did not choose and asked for what was hard to give. I have also been the one asked, with an old loss still awake in me. When I ask, do I remember what my words may stir? When I promise, do I promise care, or a future I cannot hold?",
+    "reflectionBn": "তারা ঘরে ফেরে শস্য নিয়ে, সঙ্গে একটা শর্তও। বাবাকে বলে: আমাদের জন্য মাপ নিষিদ্ধ করা হয়েছে, তাই ভাইকে আমাদের সঙ্গে পাঠান। তারপর কথা দেয়: আমরা অবশ্যই তার হেফাজত করব। শেষের কথাগুলো বাবা আগেও শুনেছেন, আরেক ছেলের বেলায়। এখানে কেউ ক্ষুধাকে লুকাচ্ছে না। পরিবারকে খেতে হবে, শাসকের শর্ত স্পষ্ট, আর হ্যাঁ বলতে পারেন শুধু বাবা। দুটি জায়গাই আমার চেনা। যে খবর আমি বেছে নিইনি তা ঘরে বয়ে এনেছি, যা দেওয়া কঠিন তা চেয়েছি। আবার আমার কাছেও চাওয়া হয়েছে, যখন পুরোনো এক হারানোর ব্যথা ভেতরে জেগে আছে। চাওয়ার সময় কি মনে রাখি, আমার কথায় কার কী মনে পড়ে যেতে পারে? আর কথা দেওয়ার সময় কি যত্নের কথা দিই, নাকি এমন ভবিষ্যতের, যা আমার হাতে নেই?",
+    "pointsEn": [
+      "What hard news am I carrying that someone at home needs to hear plainly, and today?",
+      "When I ask for something costly, do I give the real reason, or only the part that helps my case?",
+      "Whose old hurt might my request wake up, and how could I speak so that they feel it is remembered?",
+      "What have I promised lately that was never in my power to guarantee?",
+      "Who is in my care this week, and what does guarding them look like in ordinary acts?"
+    ],
+    "pointsBn": [
+      "কোন কঠিন খবর আমি বয়ে বেড়াচ্ছি, যা ঘরের কারও আজই সোজাসুজি শোনা দরকার?",
+      "বড় কিছু চাওয়ার সময় আমি কি আসল কারণটা বলি, নাকি শুধু সেটুকু, যাতে আমার সুবিধা?",
+      "আমার অনুরোধে কার পুরোনো কষ্ট জেগে উঠতে পারে? কীভাবে বললে তিনি বুঝবেন, সে কষ্ট আমি ভুলিনি?",
+      "ইদানীং এমন কী কথা দিয়েছি, যার নিশ্চয়তা দেওয়ার ক্ষমতা আমার কখনোই ছিল না?",
+      "এ সপ্তাহে কার দেখাশোনার ভার আমার উপর? রোজকার ছোট ছোট কাজে সেই হেফাজত কেমন দেখায়?"
+    ],
+    "lessonEn": "Bring hard news honestly, ask gently of anyone who has been hurt before, and promise only the care you can truly give, leaving the outcome to Allah.",
+    "lessonBn": "কঠিন খবর সততার সঙ্গে জানান, আগে কষ্ট পাওয়া মানুষের কাছে নরম করে চান, আর ততটুকু যত্নেরই কথা দিন যা সত্যিই আপনার সাধ্যে। ফল আল্লাহর হাতে ছেড়ে দিন।"
   }
 };
 
