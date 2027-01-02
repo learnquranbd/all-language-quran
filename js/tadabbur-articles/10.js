@@ -9043,6 +9043,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:91": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words Come Back",
+          "bn": "ফিরে এল সাতটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "A-l-ana wa-qad 'asayta qablu wa-kunta mina l-mufsidin: now? When you had disobeyed before, and were one of the corrupters? In 10:90 Pharaoh, with the drowning upon him, declares that there is no god but the One in whom the Children of Israel believe. This verse is the reply, seven Arabic words, and 10:92 goes on to speak of his body. The reflections on those two verses tell of the crossing and of the shore. This one stays with the reply itself: who gives it, what it asks, and what it holds against him.",
+            "bn": "আ-ল-আনা ওয়া কাদ আসাইতা কাবলু ওয়া কুনতা মিনাল মুফসিদীন: এখন? অথচ আগে তো তুমি অমান্য করেছ, আর ছিলে ফাসাদকারীদের একজন! ১০:৯০ আয়াতে ডুবতে ডুবতে ফেরাউন ঘোষণা করে, বানী ইসরাঈল যাঁর উপর ঈমান এনেছে তিনি ছাড়া কোনো ইলাহ নেই। এ আয়াত তার জবাব, আরবিতে সাতটি শব্দ। এরপর ১০:৯২ আয়াতে আসে তার দেহের কথা। সাগর পার হওয়া আর তীরের ঘটনা ওই দুই আয়াতের আলোচনায় আছে। এখানে আমরা থাকব শুধু জবাবটুকু নিয়ে: কে দিচ্ছে, কী জানতে চাইছে, আর তার বিরুদ্ধে কী তুলে ধরছে।"
+          },
+          {
+            "en": "None of the commentaries read here reports an occasion of revelation for the verse, so its place in the story is its context. Ibn Kathir adds a remark about how we know of it at all. What Allah relates here, Pharaoh's words in that state of his, belongs to the secrets of the unseen that Allah made known to His Messenger ﷺ. By the account in 10:90 the sea had closed on the speaker. His sentence and its answer reach the reader through revelation.",
+            "bn": "এখানে দেখা কোনো তাফসীরই আয়াতটি নাযিল হওয়ার আলাদা কোনো উপলক্ষ জানায় না। তাই কাহিনির ভেতরে এর জায়গাটাই এর প্রেক্ষাপট। এ খবর আমরা পেলাম কীভাবে, ইবন কাসীর সে কথাও তোলেন। ওই অবস্থায় ফেরাউন যা বলেছিল আর আল্লাহ এখানে যা জানাচ্ছেন, তা গায়েবের সেইসব গোপন কথার একটি, যা আল্লাহ তাঁর রাসূল ﷺ-কে জানিয়েছেন। ১০:৯০ আয়াতের বিবরণে বক্তাকে তখন সাগর ঘিরে ফেলেছে। তার কথা আর সেই কথার জবাব পাঠকের কাছে পৌঁছেছে ওহীর পথে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reply Without a Name",
+          "bn": "জবাব আছে, নাম নেই"
+        },
+        "p": [
+          {
+            "en": "The verse does not say who is speaking. At-Tabari takes the words as Allah's, making Pharaoh see how ugly his conduct had been. Ibn Kathir calls them Allah's answer to Pharaoh, as-Sa'di opens with Allah Most High said, and Ma'arif al-Qur'an says the answer came from Allah Himself. Al-Baghawi, whose comment on 10:90 ends with Jibril (AS), writes only and he said, and does not say whose words they are. The Muyassar explains the sentence and names no speaker.",
+            "bn": "কথাটা কে বলছেন, আয়াতে তা বলা নেই। তাবারী একে আল্লাহর কথা হিসেবে নেন, যার উদ্দেশ্য ফেরাউনকে চিনিয়ে দেওয়া তার আচরণ কত কুৎসিত ছিল। ইবন কাসীরের ভাষায় এটা ফেরাউনকে দেওয়া আল্লাহর জবাব। সা'দী শুরুই করেন 'আল্লাহ তাআলা বলেছেন' দিয়ে। মাআরিফুল কুরআন বলে, জবাবটা এসেছে স্বয়ং আল্লাহর কাছ থেকে। বাগাভীর ১০:৯০ আয়াতের আলোচনা শেষ হয় জিবরীল (আঃ)-এর প্রসঙ্গে। এখানে তিনি শুধু লেখেন 'আর বললেন', কথাটা কার তা খুলে বলেন না। মুয়াসসার বাক্যটির ব্যাখ্যা দেয়, বক্তার নাম নেয় না।"
+          },
+          {
+            "en": "Al-Qurtubi gives the widest list, each item under it is said. The words are Allah's. Or they are Jibril's (AS). Or they belong to Mika'il (AS), or to other angels besides these two. Or they are Pharaoh's own, said within himself: no tongue spoke them, but the thought fell into his heart when regret could no longer help him. He puts no one of the four ahead of the rest. The difference is therefore left standing here as he leaves it, beside the commentators who name Allah outright.",
+            "bn": "সবচেয়ে লম্বা তালিকা কুরতুবীর, প্রতিটি মতের আগে 'বলা হয়েছে' কথাটি আছে। এক, কথাটা আল্লাহর। দুই, জিবরীল (আঃ)-এর। তিন, মীকাঈল (আঃ)-এর, অথবা এ দুজন ছাড়া অন্য ফেরেশতাদের। চার, এটা ফেরাউনের নিজেরই কথা, মনে মনে বলা। মুখে কিছু উচ্চারিত হয়নি, অনুতাপ যখন আর কাজে আসে না তখন কথাটা তার অন্তরে এসে পড়েছে। চারটির কোনোটিকে তিনি অন্যগুলোর আগে রাখেন না। তিনি যেভাবে রেখেছেন, মতভেদটা এখানেও সেভাবেই থাকল। পাশে রইলেন সেই মুফাসসিররা, যাঁরা সরাসরি আল্লাহর নাম নিয়েছেন।"
+          },
+          {
+            "en": "For the last view al-Qurtubi offers a parallel. In 76:9 the righteous say, we feed you only for the face of Allah, and he explains that their Lord praised them for what was in their hearts, not because they had spoken those words aloud. On that reading the reply in 10:91 would be a man's own verdict on himself, heard by nobody else, in which you means me. Our own observation: whoever the speaker is, the same question arrives at the same hour.",
+            "bn": "শেষ মতটির জন্য কুরতুবী একটি নজির দেন। ৭৬:৯ আয়াতে নেককারেরা বলেন, আমরা তোমাদের খাওয়াই কেবল আল্লাহর সন্তুষ্টির জন্য। কুরতুবীর ব্যাখ্যা, কথাটা তাঁরা মুখে বলেছিলেন বলে নয়, তাঁদের অন্তরে যা ছিল তার জন্যই রব তাঁদের প্রশংসা করেছেন। এই মতে ১০:৯১ আয়াতের জবাব একজন মানুষের নিজের উপর নিজেরই রায়। আর কেউ তা শোনেনি, আর 'তুমি' মানে সেখানে 'আমি'। আমাদের নিজেদের পর্যবেক্ষণ: বক্তা যিনিই হোন, একই প্রশ্ন এসেছে একই মুহূর্তে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verb Nobody Needed to Say",
+          "bn": "যে ক্রিয়াটি বলার দরকার পড়েনি"
+        },
+        "p": [
+          {
+            "en": "The question is a single word, a-l-ana, and it has no verb. The commentators each supply one. At-Tabari fills it out most fully: now you affirm that you are Allah's servant, give yourself up to Him in humility, and make godhood His alone? Ibn Kathir has, is it at this time that you say it? As-Sa'di has, now you believe, and affirm Allah's messenger? The Muyassar adds the circumstance: now, Pharaoh, when death has come down on you?",
+            "bn": "প্রশ্নটা একটিমাত্র শব্দে, আ-ল-আনা, এখন? সঙ্গে কোনো ক্রিয়া নেই। মুফাসসিররা প্রত্যেকে নিজের মতো করে তা বসিয়ে দেন। সবচেয়ে বিস্তারিত তাবারী: এখন তুমি মানছ যে তুমি আল্লাহর বান্দা, বিনয়ে তাঁর কাছে নিজেকে সঁপে দিচ্ছ, আর ইলাহ বলে মানছ একমাত্র তাঁকেই? ইবন কাসীরের ভাষায়: এই সময়ে এসে তুমি এ কথা বলছ? সা'দীর ভাষায়: এখন ঈমান আনছ, আল্লাহর রাসূলকে স্বীকার করছ? মুয়াসসার অবস্থাটাও জুড়ে দেয়: এখন, হে ফেরাউন, যখন মৃত্যু তোমার উপর নেমে এসেছে?"
+          },
+          {
+            "en": "Our own observation: none of these four quarrels with the sentence Pharaoh spoke, or says that his creed was worded badly. Everything turns on the time. The same single word meets the deniers of Makkah in 10:51, when the punishment they asked to be hurried has fallen, and the reflection on 10:51 and 10:52 looks into the word itself and what al-Qurtubi records about it. Surah Yunus asks it twice, once of a crowd and once of a single ruler.",
+            "bn": "আমাদের নিজেদের পর্যবেক্ষণ: এই চারটি ব্যাখ্যার কোথাও ফেরাউনের বাক্যটা নিয়ে আপত্তি নেই, কেউ বলেননি যে তার কালেমার শব্দে ভুল ছিল। সব কথা ঘুরছে সময়কে ঘিরে। ১০:৫১ আয়াতে মক্কার অস্বীকারকারীরাও এই একটি শব্দের মুখে পড়ে, যে শাস্তির জন্য তারা তাড়া দিচ্ছিল তা যখন নেমে এসেছে। শব্দটা নিজে কী, আর কুরতুবী এ নিয়ে কী কী জানান, তা ১০:৫১ ও ১০:৫২ আয়াতের আলোচনায় আছে। সূরা ইউনুস প্রশ্নটা করে দুবার, একবার একদল মানুষকে, একবার একজন শাসককে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "All the Days Called Before",
+          "bn": "'আগে' বলতে যত দিন"
+        },
+        "p": [
+          {
+            "en": "Wa-qad 'asayta qablu: when you had disobeyed before. Ibn Kathir reads it as disobeying Allah before this, in what lay between you and Him. At-Tabari dates the before: it is the time before Allah's retribution came down on you, when you brought His anger on yourself. As-Sa'di hears open defiance in the verb: you came out against Him with sins, disbelief and denial. In two other places the Qur'an uses this verb of Pharaoh by himself: in 79:21 he denied and disobeyed, and in 73:16 he disobeyed the messenger.",
+            "bn": "ওয়া কাদ আসাইতা কাবলু: অথচ আগে তো তুমি অমান্য করেছ। ইবন কাসীরের ব্যাখ্যা, এর আগে তুমি আল্লাহর নাফরমানি করেছ, তোমার আর তাঁর মাঝের ব্যাপারে। 'আগে' কোন সময়টা, তাবারী তা বলে দেন: আল্লাহর শাস্তি নেমে আসার আগের সময়, যখন তুমি নিজের উপর তাঁর ক্রোধ ডেকে এনেছ। সা'দী ক্রিয়াটিতে শোনেন প্রকাশ্য বিদ্রোহ: গুনাহ, কুফর আর অস্বীকার নিয়ে তুমি তাঁর মুখোমুখি দাঁড়িয়েছিলে। কুরআন আরও দুই জায়গায় একা ফেরাউনের বেলায় এই ক্রিয়া এনেছে। ৭৯:২১ আয়াতে সে অস্বীকার করল ও অমান্য করল, আর ৭৩:১৬ আয়াতে সে রাসূলকে অমান্য করল।"
+          },
+          {
+            "en": "At-Tabari ends with a question of his own, and it looks back at what could have been: \"Why then, while you were in respite, and the door of repentance stood open to you, did you not affirm what you are now affirming?\" (our translation). He had begun in the same key, saying that Pharaoh is being shown the wrong he did to himself in the days of his health. So on this reading the rebuke contains a piece of news. There had been a door. It had been open to this man too.",
+            "bn": "তাবারী শেষ করেন নিজের একটি প্রশ্ন দিয়ে, যা ফিরে তাকায় সেই সুযোগের দিকে, যা তখন ছিল: \"তবে কেন, যখন তুমি অবকাশে ছিলে আর তওবার দরজা তোমার জন্য খোলা ছিল, তখন তা স্বীকার করলে না, যা এখন স্বীকার করছ?\" (আমাদের অনুবাদ)। শুরুটাও তিনি একই সুরে করেছিলেন: সুস্থ থাকার দিনগুলোতে সে নিজের উপর যে অন্যায় করেছে, ফেরাউনকে তা দেখিয়ে দেওয়া হচ্ছে। তাই এই পাঠে ধমকের ভেতরে একটা খবরও আছে। একটা দরজা ছিল। এই মানুষটার জন্যও তা খোলা ছিল।"
+          },
+          {
+            "en": "The Qur'an shows that door more than once; setting these verses side by side is our own step. In 20:44 Musa and Harun (AS) are told to speak to Pharaoh gently, that perhaps he may remember or fear. In 79:18 the message to him is an invitation: would you purify yourself? In 7:134 and 7:135 his people, with a punishment upon them, promise Musa (AS) that they will surely believe if it is removed; it is removed, and at once they break their word. So a promise of faith had been heard before the sea, and those who made it did not keep it.",
+            "bn": "সেই দরজা কুরআন একাধিকবার দেখিয়েছে। আয়াতগুলো পাশাপাশি রাখা আমাদের নিজেদের কাজ। ২০:৪৪ আয়াতে মূসা ও হারূন (আঃ)-কে বলা হয়েছে ফেরাউনের সঙ্গে নরম ভাষায় কথা বলতে, হয়তো সে উপদেশ নেবে বা ভয় করবে। ৭৯:১৮ আয়াতে তার কাছে পাঠানো বার্তাটা এক আমন্ত্রণ: তুমি কি পবিত্র হতে চাও? ৭:১৩৪ ও ৭:১৩৫ আয়াতে শাস্তির মুখে পড়ে তার লোকেরা মূসা (আঃ)-কে কথা দেয়, এটা সরে গেলে তারা অবশ্যই ঈমান আনবে। শাস্তি সরে যায়, আর সঙ্গে সঙ্গে তারা কথা ভাঙে। ঈমানের প্রতিশ্রুতি তাই সাগরের আগেও শোনা গেছে, আর যারা তা দিয়েছিল তারা রাখেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Harm That Reached Others",
+          "bn": "যে ক্ষতি অন্যদেরও ছুঁয়েছে"
+        },
+        "p": [
+          {
+            "en": "Wa-kunta mina l-mufsidin: and you were one of the corrupters. The first charge was between him and Allah; this one brings in other people. At-Tabari and the Muyassar explain the corrupters here as those who turn people away from Allah's path. Ibn Kathir says, in the land, those who led people astray, and sets 28:41 beside it: We made them leaders inviting to the Fire, and on the Day of Resurrection they will not be helped. Our own reflection: a late sentence from this leader did not bring back those he had already led.",
+            "bn": "ওয়া কুনতা মিনাল মুফসিদীন: আর ছিলে ফাসাদকারীদের একজন। প্রথম অভিযোগটা ছিল তার আর আল্লাহর মাঝের। এবারেরটায় অন্য মানুষও এসে পড়ে। তাবারী ও মুয়াসসারের ব্যাখ্যায় ফাসাদকারী এখানে তারা, যারা মানুষকে আল্লাহর পথ থেকে ফিরিয়ে রাখে। ইবন কাসীর বলেন, জমিনে ফাসাদকারী, যারা মানুষকে পথভ্রষ্ট করেছে। পাশে তিনি রাখেন ২৮:৪১ আয়াত: আমি তাদের এমন নেতা বানিয়েছিলাম যারা আগুনের দিকে ডাকত, আর কিয়ামতের দিন তাদের সাহায্য করা হবে না। আমাদের নিজেদের ভাবনা: এই নেতার দেরিতে বলা একটি বাক্য তাদের ফিরিয়ে আনেনি, যাদের সে আগেই ওই পথে নিয়ে গেছে।"
+          },
+          {
+            "en": "The word was already tied to him; the link is our own observation. In 28:4 the Qur'an lists what he did: he divided the people of the land into factions, held one group of them down, slaughtered their sons and kept their women alive; and it closes, he was one of the corrupters. Here the same phrase comes in the second person: you were. The reflection on 10:40 follows the word through Surah Yunus, where it also falls on the sorcerers' work in 10:81. So the reply names both the sin against Allah and the damage done among people.",
+            "bn": "শব্দটা আগে থেকেই তার সঙ্গে জুড়ে আছে, এই যোগসূত্র আমাদের নিজেদের পর্যবেক্ষণ। ২৮:৪ আয়াতে কুরআন তার কাজের তালিকা দেয়: দেশের মানুষকে সে দলে দলে ভাগ করেছিল, তাদের একদলকে দাবিয়ে রেখেছিল, তাদের ছেলেদের জবাই করত আর নারীদের বাঁচিয়ে রাখত। শেষে বলা হয়, সে ছিল ফাসাদকারীদের একজন। এখানে সেই একই কথা এল 'তুমি' সম্বোধনে। সূরা ইউনুসে শব্দটা কোথায় কোথায় এসেছে, ১০:৮১ আয়াতে যাদুকরদের কাজের বেলায়ও, তা ১০:৪০ আয়াতের আলোচনায় আছে। জবাবটা তাই দুটো দিকই ধরে: আল্লাহর নাফরমানি, আর মানুষের মাঝে ছড়ানো ক্ষতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Belief Becomes Eyesight",
+          "bn": "ঈমান যখন চোখের দেখা"
+        },
+        "p": [
+          {
+            "en": "Why would a true sentence not help? As-Sa'di says the verse makes clear that faith in this state is of no benefit to him, and he gives the reason. It is Allah's custom that when disbelievers reach this state, where they are compelled, their faith does not help them, because it has become a witnessed faith, like the faith of someone who has arrived at the Resurrection. What benefits, he says, is only faith in the unseen. The Muyassar puts it to Pharaoh in one line: repentance does not help you in the throes of death, when death and punishment are in view.",
+            "bn": "সত্য একটা বাক্য কাজে এল না কেন? সা'দী বলেন, আয়াতটি পরিষ্কার করে দেয় যে এই অবস্থার ঈমান তার কোনো উপকারে আসবে না। কারণটাও তিনি বলেন। আল্লাহর চলে আসা নিয়ম হলো, কাফিররা যখন এমন নিরুপায় অবস্থায় পৌঁছায়, তখন তাদের ঈমান আর কাজে আসে না। কেননা সে ঈমান তখন চোখে দেখা ঈমান, কিয়ামতে হাজির হওয়া মানুষের ঈমানের মতো। তাঁর কথায়, উপকার করে কেবল গায়েবের প্রতি ঈমান। মুয়াসসার ফেরাউনকে উদ্দেশ করে এক লাইনে বলে: মৃত্যুযন্ত্রণার সময়, যখন মৃত্যু আর শাস্তি চোখের সামনে, তখন তওবা তোমার কোনো কাজে আসবে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an places the line at the drawing out of the soul, when angels appear before the dying and this world, the home of deeds, is over. It cites there a narration on how long repentance stays open. At-Tirmidhi records it (3537) and grades it hasan gharib, so it is only mentioned here, and the reflection on 4:17 discusses it. The Qur'an states the same limit in 4:18 and 40:85, each with its own reflection. Until that line, by the same commentary, everything a person does still counts.",
+            "bn": "মাআরিফুল কুরআন সীমারেখাটা টানে রূহ বের করে নেওয়ার সময়ে। ফেরেশতারা তখন মৃত্যুপথযাত্রীর সামনে এসে হাজির হন, আর আমলের ঘর এই দুনিয়া শেষ হয়ে যায়। তওবার দরজা কতক্ষণ খোলা থাকে, সে বিষয়ে এখানে তারা একটি বর্ণনা আনে। তিরমিযী সেটি এনেছেন (৩৫৩৭) এবং হাসান গরীব বলেছেন। তাই এখানে শুধু উল্লেখ থাকল, আলোচনা আছে ৪:১৭ আয়াতের পাতায়। একই সীমা কুরআন জানিয়েছে ৪:১৮ ও ৪০:৮৫ আয়াতে, দুটিরই নিজস্ব আলোচনা আছে। ওই রেখার আগ পর্যন্ত, এই তাফসীরেরই কথায়, মানুষের সব আমল গণ্য হয়।"
+          },
+          {
+            "en": "Ibn Kathir and al-Baghawi also bring under this verse the report of Ibn 'Abbas (RA) in which Jibril (AS) tells the Prophet ﷺ about the mud of the sea and Pharaoh's mouth. At-Tirmidhi records it (3107) and grades it hasan. It concerns the moment of the confession, so its full wording and its other routes are given in the reflection on 10:90. None of the reasons quoted above depends on it. They rest on the hour, the disobedience before it, and the corruption.",
+            "bn": "ইবন কাসীর ও বাগাভী এ আয়াতে ইবন আব্বাস (রাঃ)-এর সেই বর্ণনাটিও আনেন, যেখানে জিবরীল (আঃ) নবী ﷺ-কে সাগরের কাদা আর ফেরাউনের মুখের কথা জানান। তিরমিযী এটি এনেছেন (৩১০৭) এবং হাসান বলেছেন। বর্ণনাটি স্বীকারোক্তির মুহূর্ত নিয়ে, তাই এর পুরো ভাষ্য ও অন্য সূত্রগুলো আছে ১০:৯০ আয়াতের আলোচনায়। উপরে বলা কারণগুলোর কোনোটিই এ বর্ণনার উপর নির্ভর করে না। সেগুলো দাঁড়িয়ে আছে সময়টা, তার আগের নাফরমানি আর ফাসাদের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Our Question to Ask",
+          "bn": "এ প্রশ্ন করার অধিকার আমাদের নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes one man, at one moment, and the reply given to him. It licenses nothing against any living person or community. It gives no one leave to call a living person a Pharaoh, to take pleasure in anyone's death, or to say now? over another person's repentance. That reply was not ours to give to him, and it is not ours to repeat to others.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে একজন মানুষ, একটি মুহূর্ত, আর তাকে দেওয়া জবাব। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কোনো জীবিত মানুষকে ফেরাউন বলার, কারও মৃত্যুতে খুশি হওয়ার, বা অন্য কারও তওবার উপর 'এখন?' বলার অধিকারও কাউকে দেয় না। তাকে এ জবাব আমরা দিইনি, অন্যদের তা শোনানোও আমাদের কাজ নয়।"
+          },
+          {
+            "en": "We cannot know another person's last moment. Ma'arif al-Qur'an ends its comment with a caution for those who sit with the dying: it is possible to be mistaken about which stage a person has reached. So what looks from outside like the last breath may still be a time when faith and repentance are accepted. If someone you love came to faith or turned back late, seriously ill or near death, this verse does not tell you that the door was shut for them. Hope for them in Allah's mercy.",
+            "bn": "অন্য কারও শেষ মুহূর্ত কোনটি, তা আমরা জানতে পারি না। মৃত্যুপথযাত্রীর পাশে যাঁরা থাকেন, মাআরিফুল কুরআন শেষে তাঁদের সাবধান করে: মানুষটি কোন পর্যায়ে পৌঁছেছেন, তা বুঝতে ভুল হতে পারে। তাই বাইরে থেকে যা শেষ নিঃশ্বাস মনে হয়, হতে পারে তখনো ঈমান ও তওবা কবুল হওয়ার সময় আছে। আপনার প্রিয় কেউ যদি দেরিতে, কঠিন অসুখে বা মৃত্যুর কাছাকাছি এসে ঈমান এনে থাকেন বা তওবা করে থাকেন, এ আয়াত আপনাকে বলে না যে তাঁর জন্য দরজা বন্ধ ছিল। তাঁর জন্য আল্লাহর রহমতের আশা রাখুন।"
+          },
+          {
+            "en": "A narration that no commentary read here ties to this verse shows what the Prophet ﷺ did at a sickbed. In Sahih al-Bukhari (1356), Anas (RA) tells how he sat by a boy who was ill and invited him to Islam, and the boy accepted; the wording is under 2:119. Nor should anyone hear this verse as a door closing on them. 39:53 tells those who have wronged themselves not to despair of Allah's mercy. The door is open while we live, and the answer is still yours to give.",
+            "bn": "অসুস্থ মানুষের বিছানার পাশে নবী ﷺ কী করেছিলেন, তা দেখায় একটি বর্ণনা। এখানে দেখা কোনো তাফসীর অবশ্য একে এ আয়াতের সঙ্গে জোড়েনি। সহীহ বুখারীতে (১৩৫৬) আনাস (রাঃ) জানান, তিনি এক অসুস্থ কিশোরের পাশে বসে তাকে ইসলামের দাওয়াত দেন, আর সে তা গ্রহণ করে। পুরো ভাষ্য আছে ২:১১৯ আয়াতের আলোচনায়। এ আয়াত পড়ে কেউ যেন না ভাবেন, তাঁর নিজের দরজাটা বন্ধ হয়ে গেল। যারা নিজেদের উপর বাড়াবাড়ি করেছে, ৩৯:৫৩ আয়াত তাদের বলে আল্লাহর রহমত থেকে নিরাশ না হতে। যত দিন আমরা বেঁচে আছি, দরজা খোলা। জবাব দেওয়ার সুযোগ এখনো আপনার হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answering Before I Am Asked",
+          "bn": "প্রশ্ন আসার আগেই জবাব"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's phrase, the days of his health, is a good place to begin. Most of what I put off, I put off on ordinary days, when I am well and nobody is pressing me. Those are the very days this verse calls before. So take one thing out of them today. If it is between you and Allah, such as a missed prayer, turn back in it now. If it has spread to others, such as a lie you passed on or a right you withheld, go and put that part right as well.",
+            "bn": "তাবারীর একটি কথা, 'তার সুস্থ থাকার দিনগুলো', এখান থেকেই শুরু করা যায়। যা কিছু ফেলে রাখি, বেশির ভাগই ফেলে রাখি সাধারণ দিনে, যখন শরীর ভালো আর কেউ তাড়া দিচ্ছে না। এ আয়াত ঠিক এই দিনগুলোকেই বলছে 'আগে'। তাই আজই সেখান থেকে একটা জিনিস তুলে নিন। ব্যাপারটা যদি আপনার আর আল্লাহর মাঝে হয়, যেমন ছুটে যাওয়া নামায, তবে এখনই ফিরে আসুন। আর যদি তা অন্যদের মাঝেও ছড়িয়ে থাকে, যেমন ছড়িয়ে দেওয়া কোনো মিথ্যা বা আটকে রাখা কারও হক, তবে গিয়ে সেটুকুও শুধরে দিন।"
+          },
+          {
+            "en": "A supplication can be made from the verse's words, offered as such and not as a transmitted du'a: O Allah, let my yes to You come while I am still free to say it; forgive what I disobeyed before, and mend through me whatever I have spoiled. Then a question for tonight. If someone asked me now? about the good I keep postponing, would the word shame me, or would I be glad to answer, yes, now, while it is still before?",
+            "bn": "আয়াতের শব্দ দিয়েই একটি দোয়া করা যায়। এটা সেভাবেই পেশ করা হলো, বর্ণিত কোনো দোয়া হিসেবে নয়: হে আল্লাহ, বলার স্বাধীনতা থাকতে থাকতেই যেন আপনার ডাকে 'হ্যাঁ' বলতে পারি। আগে যত নাফরমানি করেছি মাফ করে দিন, আর যা নষ্ট করেছি তা আমার হাত দিয়েই শুধরে দিন। তারপর আজ রাতের জন্য একটি প্রশ্ন। যে ভালো কাজটা বারবার পিছিয়ে দিচ্ছি, তা নিয়ে কেউ যদি আমাকে বলে 'এখন?', শব্দটায় কি আমি লজ্জা পাব? নাকি খুশি মনে বলতে পারব: হ্যাঁ, এখনই, 'আগে' থাকতে থাকতেই?"
+          }
+        ]
+      }
+    ]
+  },
   "10:92": {
     "sections": [
       {

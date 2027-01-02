@@ -80319,6 +80319,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hardship does not bend a heart by itself; while it still hurts, go down before your Lord and ask, and never read another person's suffering as proof against them.",
     "lessonBn": "কষ্ট নিজে থেকে মনকে নত করে না। ব্যথা থাকতে থাকতেই রবের সামনে লুটিয়ে পড়ে চান, আর অন্যের কষ্টকে কখনো তার দোষের প্রমাণ ভাববেন না।"
+  },
+  "10:91": {
+    "reflectionEn": "The water is over Pharaoh, and he has just said the words he refused all his life. What comes back is a question of seven Arabic words: now? When you had disobeyed before, and were one of the corrupters? Nobody tells him that his sentence was wrong. What is put to him is its hour, and the long time before it, when a messenger stood in front of him and called him gently. I read this from dry land. No wave is closing over me, so the same small word can be kinder to me than it was to him. If someone asks me, now?, about a prayer, a debt or an apology, I can still say: yes, now.",
+    "reflectionBn": "পানি ফেরাউনের মাথার উপরে। সারা জীবন যে কথা সে মানেনি, এইমাত্র তা-ই মুখে এনেছে। জবাবে ফিরে এল আরবি সাত শব্দের এক প্রশ্ন: এখন? অথচ আগে তো অমান্য করেছ, ছিলে ফাসাদকারীদের একজন! তার কথাটা ভুল ছিল, এমন কিছু তাকে বলা হলো না। ধরা হলো সময়টা, আর তার আগের লম্বা দিনগুলো, যখন একজন রাসূল সামনে দাঁড়িয়ে নরম ভাষায় তাকে ডাকছিলেন। আমি আয়াতটা পড়ছি শুকনো মাটিতে দাঁড়িয়ে। কোনো ঢেউ আমাকে ঢেকে ফেলছে না। তাই ছোট্ট এই শব্দটা তার জন্য যত কঠিন ছিল, আমার জন্য তত কঠিন নয়। কোনো নামায, কোনো দেনা বা কারও কাছে মাফ চাওয়া নিয়ে কেউ যদি আমাকে বলে, এখন? আমি এখনো বলতে পারি: হ্যাঁ, এখনই।",
+    "pointsEn": [
+      "What good thing do I already believe in fully, yet keep for a day when I will have no choice?",
+      "If I were asked about my before, which stretch of healthy, unhurried days would I find hardest to explain?",
+      "Has anyone spoken gently to me about a fault lately, and did I take the gentleness as a chance or as a reason to wait?",
+      "Has a wrong of mine spread to other people, so that my own regret does not yet repair it?",
+      "Do I ever say 'too late' over myself, or over someone else, when Allah has not said it?"
+    ],
+    "pointsBn": [
+      "কোন ভালো কাজটায় আমার পুরো বিশ্বাস আছে, তবু তুলে রেখেছি এমন দিনের জন্য, যেদিন আর উপায় থাকবে না?",
+      "আমার 'আগের' দিনগুলোর হিসাব চাইলে সুস্থ, নিশ্চিন্ত কোন সময়টার জবাব দেওয়া সবচেয়ে কঠিন হবে?",
+      "সম্প্রতি কেউ কি নরম ভাষায় আমার কোনো ভুল ধরিয়ে দিয়েছে? সেই নরম কথাকে আমি সুযোগ ভেবেছি, নাকি আরও দেরি করার অজুহাত?",
+      "আমার কোনো অন্যায় কি অন্যদের মাঝেও ছড়িয়েছে, যা শুধু আমার মনের অনুতাপে এখনো শুধরায়নি?",
+      "আল্লাহ যা বলেননি, সেই 'অনেক দেরি হয়ে গেছে' কথাটা আমি কি নিজের উপর বা অন্য কারও উপর চাপিয়ে দিই?"
+    ],
+    "lessonEn": "Say yes to Allah while you are well, unhurried and free to refuse. And if you come late, come all the same: while we live, the door is open.",
+    "lessonBn": "সুস্থ থাকতে, হাতে সময় থাকতে, 'না' বলার সুযোগ থাকতেই আল্লাহর ডাকে সাড়া দিন। আর দেরি হয়ে গেলেও ফিরে আসুন: যত দিন আমরা বেঁচে আছি, দরজা খোলা।"
   }
 };
 
