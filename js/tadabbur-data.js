@@ -79801,6 +79801,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Wonder is not unbelief. Say honestly how far a promise lies beyond what you have seen, and do not make your own experience the measure of what Allah can do.",
     "lessonBn": "বিস্ময় মানে অবিশ্বাস নয়। কোনো প্রতিশ্রুতি আপনার দেখা জগৎ থেকে কত দূরে, তা সৎভাবে বলুন। তবে নিজের অভিজ্ঞতা দিয়ে আল্লাহর ক্ষমতা মাপতে যাবেন না।"
+  },
+  "53:18": {
+    "reflectionEn": "After the tree, the covering and the steady eye, one line tells us what was seen: of the greatest signs of his Lord. I wait for the description, and it does not come. I am told whose signs they were and how great they were, and there the verse stops. Even at that height, what was shown is called a sign, something that leads on to the One it belongs to. I will not see in this life what the Prophet ﷺ saw there. But signs of the same Lord stand around me: a sky that lightens every morning, a breath I did not arrange. Do I let them lead me anywhere, or do I look, enjoy, and walk on as if they pointed to no one?",
+    "reflectionBn": "গাছ, গাছকে ঢেকে দেওয়া সেই কিছু, আর স্থির দৃষ্টির কথা বলা শেষ। এবার এক লাইনে জানা যায় কী দেখা হয়েছিল: তাঁর রবের বড় বড় নিদর্শন। আমি বর্ণনার অপেক্ষায় থাকি, বর্ণনা আসে না। নিদর্শনগুলো কার, আর কত বড়, এটুকু বলেই আয়াত থেমে যায়। অত উঁচুতেও যা দেখানো হলো, তার নাম নিদর্শন। মানে এমন কিছু, যা তার মালিকের দিকে নিয়ে যায়। নবীজি ﷺ সেখানে যা দেখেছেন, এ জীবনে আমি তা দেখব না। কিন্তু সেই একই রবের নিদর্শন আমার চারপাশেও আছে: রোজ ভোরে ফর্সা হয়ে ওঠা আকাশ, আর এই নিঃশ্বাস, যার ব্যবস্থা আমি করিনি। এগুলো কি আমাকে কোথাও নিয়ে যায়? নাকি আমি দেখি, ভালো লাগে, তারপর এমনভাবে হেঁটে চলে যাই যেন এরা কারও কথাই বলছিল না?",
+    "pointsEn": [
+      "What have I seen this week that could have turned my heart to Allah, and did I give it even a minute?",
+      "When I speak about the unseen, do I stop where the texts stop, or do I add colour to make the story better?",
+      "Is there a blessing I admire so much that I have stopped thinking of the One who gave it?",
+      "When good people differ over something none of us witnessed, can I name both answers kindly and leave it there?",
+      "If I were shown something far greater than I have seen so far, what makes me think I would obey more than I do now?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে এমন কী দেখেছি যা আমার মনকে আল্লাহর দিকে ফেরাতে পারত? তাকে কি অন্তত একটা মিনিট দিয়েছি?",
+      "গায়েবের কথা বলতে গিয়ে কুরআন-হাদীস যেখানে থামে আমিও কি সেখানে থামি, নাকি গল্প জমাতে একটু রং চড়াই?",
+      "এমন কোনো নেয়ামত কি আছে, যাকে নিয়ে এতই মুগ্ধ যে যিনি দিয়েছেন তাঁর কথা আর মনে পড়ে না?",
+      "যা আমরা কেউ চোখে দেখিনি, তা নিয়ে ভালো মানুষদের মধ্যে মতভেদ হলে আমি কি দুই পক্ষের কথাই সম্মান করে বলে সেখানেই থামতে পারি?",
+      "এ পর্যন্ত যা দেখেছি তার চেয়ে অনেক বড় কিছু দেখানো হলে আমি এখনকার চেয়ে বেশি মানতাম, এ কথা আমি কোন ভরসায় ভাবি?"
+    ],
+    "lessonEn": "Let every sign you are given lead you to the Lord it belongs to, and say about the unseen only what you have been told.",
+    "lessonBn": "যে নিদর্শনই চোখে পড়ুক, তা যেন আপনাকে তার মালিক রবের কাছে নিয়ে যায়। আর গায়েবের ব্যাপারে ততটুকুই বলুন, যতটুকু জানানো হয়েছে।"
   }
 };
 

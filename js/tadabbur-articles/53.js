@@ -2263,6 +2263,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Steady Eye Took In",
+          "bn": "স্থির চোখ যা দেখল"
+        },
+        "p": [
+          {
+            "en": "Laqad ra'a min ayati rabbihi al-kubra: he certainly saw of the greatest signs of his Lord. Six Arabic words close the passage about the Lote Tree. The verses before it have given the second sighting (53:13), its place (53:14), the Garden near it (53:15), the covering (53:16) and the eye that neither swerved nor overstepped (53:17). Now a single line says what that eye took in. It offers no list. It gives a name for what was seen, signs, and a rank, the greatest, and it says whose they are.",
+            "bn": "লাকাদ রাআ মিন আয়াতি রব্বিহিল কুবরা: তিনি অবশ্যই তাঁর রবের বড় বড় নিদর্শন দেখেছেন। আরবিতে ছয়টি শব্দ, আর তাতেই সিদরাতুল মুনতাহার প্রসঙ্গ শেষ। আগের আয়াতগুলো একে একে জানিয়েছে দ্বিতীয়বার দেখার কথা (৫৩:১৩), তার জায়গা (৫৩:১৪), পাশের জান্নাত (৫৩:১৫), গাছকে ঢেকে দেওয়া সেই কিছু (৫৩:১৬), আর সেই দৃষ্টি যা বাঁকেনি, সীমাও ছাড়ায়নি (৫৩:১৭)। এবার এক লাইনে বলা হলো সে দৃষ্টি কী দেখেছিল। কোনো তালিকা নেই। যা দেখা হলো তার নাম আছে, নিদর্শন। তার মাপ আছে, সবচেয়ে বড়। আর আছে সেগুলো কার।"
+          },
+          {
+            "en": "Al-Muyassar explains 53:13 to 53:18 as a single piece, and it begins from the quarrel of 53:12: do you deny Muhammad ﷺ and argue with him over the signs of his Lord that he sees? It ends on this verse, with the greatest signs of his Lord. So in its telling the word signs stands at both ends, first as the thing disputed and last as the thing seen. The deniers had argued about it from a distance. The closing line answers them with a plain report: he saw. None of the commentaries read here gives an occasion of revelation for the verse.",
+            "bn": "মুয়াসসার ৫৩:১৩ থেকে ৫৩:১৮ পর্যন্ত একসঙ্গে ব্যাখ্যা করে, আর শুরু করে ৫৩:১২ আয়াতের সেই বিবাদ থেকে: তোমরা কি মুহাম্মাদ ﷺ-কে মিথ্যাবাদী বলছ, আর তিনি তাঁর রবের যেসব নিদর্শন দেখেন তা নিয়ে তাঁর সঙ্গে তর্ক করছ? শেষ হয় এই আয়াতে এসে, রবের বড় বড় নিদর্শনে। তাই এ ব্যাখ্যার দুই মাথাতেই নিদর্শন কথাটা আছে। শুরুতে তা তর্কের বিষয়, শেষে তা চোখে দেখা জিনিস। অস্বীকারকারীরা তর্ক করছিল দূরে বসে। শেষ লাইন তাদের সোজা খবর দেয়: তিনি দেখেছেন। এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের শানে নুযূল উল্লেখ করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Markers of Someone Greater",
+          "bn": "চিহ্ন, যা মালিকের কথা বলে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses ayat, signs, with two words: a'lam, markers, and adilla, proofs. Muhammad ﷺ saw there, he writes, the greatest of his Lord's markers and proofs. Ibn Kathir says what they are proofs of, Allah's power and His greatness, and al-Muyassar names the same two things. Al-Baghawi explains the phrase as the immense signs. So even what was shown beside the Lote Tree is called a sign. It is as great as a sign can be, and its work is still to point beyond itself, to the Lord named in the same breath.",
+            "bn": "আয়াত মানে নিদর্শন। তাবারী একে বোঝান দুটি শব্দে: আ'লাম, অর্থাৎ চিহ্ন, আর আদিল্লা, অর্থাৎ প্রমাণ। তাঁর কথায়, মুহাম্মাদ ﷺ সেখানে তাঁর রবের সবচেয়ে বড় চিহ্ন ও প্রমাণগুলো দেখেছেন। কীসের প্রমাণ? ইবন কাসীর বলেন, আল্লাহর কুদরত ও মহত্ত্বের। মুয়াসসারও এ দুটির নামই নেয়। বাগাভী কথাটির অর্থ করেন বিরাট বিরাট নিদর্শন। সিদরার পাশে যা দেখানো হলো, তাকেও তাহলে নিদর্শনই বলা হচ্ছে। নিদর্শন যত বড় হতে পারে তত বড়, তবু তার কাজ নিজেকে ছাড়িয়ে সেই রবের দিকে দেখানো, যাঁর নাম একই বাক্যে এসেছে।"
+          },
+          {
+            "en": "Ibn Kathir hears an echo of 20:23, where Allah tells Musa (AS) why he has been given the staff and the hand that comes out white: that We may show you of Our greatest signs. The phrase is almost the same for the two prophets, of Our greatest signs there and of the greatest signs of his Lord here. Al-Baghawi and al-Qurtubi bring 17:1 instead, where the purpose of the night journey is to show him of Our signs. That verse gives the purpose. Ours reports that it was done.",
+            "bn": "ইবন কাসীর এখানে ২০:২৩ আয়াতের প্রতিধ্বনি শোনেন। লাঠি আর ধবধবে সাদা হয়ে বেরিয়ে আসা হাত কেন দেওয়া হলো, আল্লাহ সেখানে মূসা (আঃ)-কে তা জানান: যাতে আমি আপনাকে আমার বড় বড় নিদর্শন দেখাই। দুই নবীর বেলায় কথাটা প্রায় এক। সেখানে আমার বড় বড় নিদর্শন, এখানে তাঁর রবের বড় বড় নিদর্শন। বাগাভী ও কুরতুবী আনেন ১৭:১ আয়াত, যেখানে রাতের সফরের উদ্দেশ্য বলা আছে: তাঁকে আমার নিদর্শন দেখানোর জন্য। ওই আয়াত উদ্দেশ্য জানায়। এই আয়াত জানায়, তা পূরণ হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Does al-Kubra Describe?",
+          "bn": "'কুবরা' কাকে বলা হলো?"
+        },
+        "p": [
+          {
+            "en": "English readers meet a smooth phrase, of the greatest signs. Al-Qurtubi shows that the Arabic can be held together in several ways. The word min, of, may mean some of. Then al-kubra is the thing he saw: out of the signs of his Lord, he saw the greatest. Or, in a view he relays, it describes a noun left unsaid. Al-Baghawi, under it is said, supplies the noun: of the signs of his Lord, the greatest sign. Or min may be additional, and the sense is that he saw his Lord's greatest signs. Others take the words in a different order: he saw the greatest of his Lord's signs.",
+            "bn": "অনুবাদে কথাটা মসৃণ: বড় বড় নিদর্শন। কুরতুবী দেখান, আরবি বাক্যটিকে একাধিকভাবে মেলানো যায়। মিন শব্দের অর্থ হতে পারে কিছু অংশ। তখন কুবরা হলো সেই জিনিস যা তিনি দেখেছেন: রবের নিদর্শনগুলোর মধ্যে যা সবচেয়ে বড়। তাঁর আনা আরেক মতে, কুবরা এমন একটি বিশেষ্যের বিশেষণ যা উহ্য আছে। বাগাভী 'বলা হয়' বলে সেই বিশেষ্যটি বসিয়ে দেন: রবের নিদর্শনগুলোর মধ্যে সবচেয়ে বড় নিদর্শনটি। আবার মিন অতিরিক্তও হতে পারে। তখন অর্থ: তিনি তাঁর রবের সবচেয়ে বড় নিদর্শনগুলো দেখেছেন। আরেক মতে শব্দগুলো আগে-পরে করে বুঝতে হবে: তাঁর রবের নিদর্শনগুলোর মধ্যে যা সবচেয়ে বড়, তিনি তা দেখেছেন।"
+          },
+          {
+            "en": "If the signs are many, why is al-kubra singular? Al-Qurtubi answers that in origin it describes the signs, and was made singular to suit the endings of the verses. He adds that a group may be described by a feminine singular, as in 20:18, where Musa (AS) says ma'aribu ukhra, other uses. The grammar matters for what follows. The wording al-Baghawi passes on speaks of a single greatest sign; the others leave room for many. Al-Qurtubi lays the choices out and does not say here which is right, so a reader should not be surprised that the early answers name now one thing, now several.",
+            "bn": "নিদর্শন যদি অনেক হয়, কুবরা তবে একবচন কেন? কুরতুবীর উত্তর, শব্দটি আসলে নিদর্শনগুলোরই বিশেষণ, আয়াতের শেষের মিল রাখতে একবচনে এসেছে। তিনি আরও বলেন, বহুবচনের বিশেষণ স্ত্রীলিঙ্গের একবচনে আসতে পারে। যেমন ২০:১৮ আয়াতে মূসা (আঃ) বলেন মাআরিবু উখরা, আরও নানা কাজ। ব্যাকরণের এ কথাটা সামনে কাজে লাগবে। বাগাভীর আনা অর্থে বোঝায় একটিই সবচেয়ে বড় নিদর্শন, অন্যগুলোতে অনেক নিদর্শনের জায়গা থাকে। কুরতুবী সব কটি সম্ভাবনা সামনে রাখেন, কোনটি ঠিক তা এখানে বলেন না। তাই প্রথম যুগের উত্তরগুলোতে কখনো একটি জিনিসের নাম, কখনো কয়েকটির নাম দেখলে অবাক হওয়ার কিছু নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Green Across the Horizon",
+          "bn": "দিগন্তজোড়া সবুজ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says that the people of interpretation differed over these greatest signs, and he puts first those who answered: a green rafraf that had filled the horizon. His chains go back to Ibn Mas'ud (RA), and some of them add that it was from the Garden. Al-Bukhari (4858) has the report on the words of this verse, from 'Abdullah: \"The Prophet (ﷺ) saw a green screen covering the horizon.\" Al-Bukhari gives it in his Sahih with no separate grading. It is a Companion's explanation, and it does not quote the Prophet ﷺ. Al-Qurtubi has a like answer from Ibn 'Abbas (RA).",
+            "bn": "তাবারী বলেন, এই বড় বড় নিদর্শন কী, তা নিয়ে ব্যাখ্যাকারদের মতভেদ হয়েছে। প্রথমে তিনি রাখেন তাঁদের কথা, যাঁদের উত্তর: সবুজ রাফরাফ, যা দিগন্ত ভরে দিয়েছিল। তাঁর সনদগুলো পৌঁছায় ইবন মাসউদ (রাঃ) পর্যন্ত, কয়েকটিতে আছে যে তা জান্নাতের। বুখারী (৪৮৫৮) এ আয়াতের কথাগুলোর ব্যাখ্যায় আবদুল্লাহ থেকে বর্ণনাটি এনেছেন: \"নবী ﷺ সবুজ রাফরাফ দেখেছেন, যা দিগন্ত ঢেকে দিয়েছিল\" (আমাদের অনুবাদ)। বুখারী এটি তাঁর সহীহ গ্রন্থে এনেছেন, আলাদা কোনো মান বলেননি। এটি একজন সাহাবির ব্যাখ্যা, এতে নবী ﷺ-এর কোনো উক্তি উদ্ধৃত হয়নি। কুরতুবী ইবন আব্বাস (রাঃ) থেকেও কাছাকাছি উত্তর এনেছেন।"
+          },
+          {
+            "en": "The word behind screen is rafraf, and it is not easy to translate. Al-Bukhari brings the report again (3233), and there the published English says carpet. The commentators do not settle it either. Al-Qurtubi, citing al-Bayhaqi on this report, gives three meanings: a carpet that is spread out, a mattress, or a garment that was worn. The same word comes in 55:76, where the people of the Garden recline on green rafraf, and the reflection on that verse sets out its meanings. What the two wordings in al-Bukhari agree on is smaller and clearer: it was green, and it filled the horizon.",
+            "bn": "রাফরাফ শব্দটির অনুবাদ সহজ নয়। ৪৮৫৮ নম্বরে প্রকাশিত ইংরেজি অনুবাদ বলে পর্দা, আর বুখারী যেখানে বর্ণনাটি আবার আনেন (৩২৩৩), সেখানে বলে গালিচা। তাফসীরেও অর্থ একটায় এসে থামে না। এই বর্ণনা প্রসঙ্গে বায়হাকীর বরাতে কুরতুবী তিনটি অর্থ দেন: বিছানো গালিচা, শোয়ার বিছানা, অথবা গায়ে পরা কাপড়। ৫৫:৭৬ আয়াতেও শব্দটি আছে, জান্নাতবাসীরা সেখানে সবুজ রাফরাফে হেলান দিয়ে বসবেন। ওই আয়াতের আলোচনায় এর অর্থগুলো দেখা যাবে। বুখারীর দুই বর্ণনা যেটুকুতে একমত, তা ছোট কিন্তু পরিষ্কার: জিনিসটা ছিল সবুজ, আর তা দিগন্ত ভরে দিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Companion, Two Answers",
+          "bn": "একই সাহাবি, দুই উত্তর"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's second group said that he saw Jibril (AS) in his own form, and for this he quotes Ibn Zayd: Jibril as he is in the heavens. Al-Qurtubi adds Muqatil ibn Hayyan. Ibn Mas'ud (RA) is on this side too. In Sahih Muslim (174), 'Abdullah explains the words of this very verse by saying that he saw Jibril in his form, with six hundred wings. The wings are told in the reflection on 53:10. Al-Baghawi sets this report and the green rafraf side by side, the first through Muslim's chain and the second through al-Bukhari's.",
+            "bn": "তাবারীর দ্বিতীয় দলের কথা, তিনি জিবরীল (আঃ)-কে তাঁর নিজের রূপে দেখেছেন। এর পক্ষে তিনি ইবন যায়দের উক্তি আনেন: জিবরীলকে সেই রূপে, যে রূপে তিনি আসমানে থাকেন। কুরতুবী এখানে মুকাতিল ইবন হাইয়ানের নামও যোগ করেন। ইবন মাসউদ (রাঃ) এ পক্ষেও আছেন। সহীহ মুসলিমে (১৭৪) আবদুল্লাহ ঠিক এই আয়াতের কথাগুলোর ব্যাখ্যায় বলেন, তিনি জিবরীলকে তাঁর রূপে দেখেছেন, ছয়শো ডানাসহ। ডানার কথা ৫৩:১০ আয়াতের আলোচনায় আছে। বাগাভী এই বর্ণনা আর সবুজ রাফরাফের বর্ণনা পাশাপাশি রাখেন, প্রথমটি মুসলিমের সনদে, দ্বিতীয়টি বুখারীর সনদে।"
+          },
+          {
+            "en": "How can both come from one man? Al-Qurtubi passes on al-Bayhaqi's reply: by the rafraf, the report means Jibril (AS) himself, in his form, in a rafraf. Al-Qurtubi then adds his own thought. It is not far-fetched, he says, that Jibril was dressed in a garment of rafraf and was also upon a rafraf, and he ends with Allah knows best. At-Tirmidhi's report of that garment is quoted in the reflection on 53:11. Read this way, the two answers describe one sight. At-Tabari does not join them; he lists both and states no preference.",
+            "bn": "একজনের কাছ থেকে দুই উত্তর এল কীভাবে? কুরতুবী বায়হাকীর জবাবটি তুলে ধরেন: বর্ণনায় রাফরাফ বলতে জিবরীল (আঃ)-কেই বোঝানো হয়েছে, তাঁর নিজ রূপে, এক রাফরাফের মধ্যে। এরপর কুরতুবী নিজের কথা যোগ করেন। তাঁর মতে এটা অসম্ভব কিছু নয় যে জিবরীলের গায়ে ছিল রাফরাফের পোশাক, আবার তিনি ছিলেনও এক রাফরাফের উপর। শেষে বলেন, আল্লাহই ভালো জানেন। সেই পোশাকের কথা তিরমিযীর যে বর্ণনায় আছে, তা ৫৩:১১ আয়াতের আলোচনায় উদ্ধৃত হয়েছে। এভাবে পড়লে দুই উত্তর আসলে একই দৃশ্যের কথা বলে। তাবারী অবশ্য দুটিকে মেলান না। তিনি দুটিই লিখে রাখেন, কোনোটিকে এগিয়ে দেন না।"
+          },
+          {
+            "en": "Two further reports are only mentioned here. Al-Qurtubi relays one from Ibn 'Abbas (RA) about a rafraf and the night of the ascent, without saying how sound it is. Ibn Kathir relays one from Imam Ahmad about the occasions on which Jibril (AS) was seen in his form, and he himself calls it gharib, a term that marks a report as unusual. Their wording is not given, and nothing in this article rests on them.",
+            "bn": "আরও দুটি বর্ণনার শুধু উল্লেখ থাকল। একটি কুরতুবী এনেছেন ইবন আব্বাস (রাঃ) থেকে, রাফরাফ আর মিরাজের রাত নিয়ে। সেটি কতটা নির্ভরযোগ্য, তা তিনি বলেননি। অন্যটি ইবন কাসীর এনেছেন ইমাম আহমাদ থেকে, জিবরীল (আঃ)-কে তাঁর নিজ রূপে কবে কবে দেখা গেছে সে বিষয়ে। ইবন কাসীর নিজেই একে গরীব বলেছেন, অর্থাৎ বর্ণনাটি প্রচলিত ধরনের নয়। এগুলোর ভাষা এখানে দেওয়া হলো না, এ লেখার কোনো কথাও এদের উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Tree, or the Whole Night",
+          "bn": "একটি গাছ, নাকি পুরো রাত"
+        },
+        "p": [
+          {
+            "en": "The other answers stay closer to the passage or reach wider. Ad-Dahhak, in al-Qurtubi, said that he saw the Lote Tree itself. From Ibn Mas'ud (RA) al-Mawardi relays a further answer, the moths of gold that covered the tree, whose report is given at 53:14. Another view, with no name on it, says that he saw the Mi'raj. As-Sa'di writes of the Garden and the Fire and the other things he ﷺ saw on the night he was taken, and al-Muyassar words it in nearly the same way, adding that all of it points to Allah's power and greatness.",
+            "bn": "বাকি উত্তরগুলোর কোনোটি এই আয়াতগুলোর আরও কাছে থাকে, কোনোটি আরও দূর পর্যন্ত যায়। কুরতুবীর বর্ণনায় দাহহাক বলেন, তিনি সিদরাতুল মুনতাহা গাছটিই দেখেছেন। ইবন মাসউদ (রাঃ) থেকে মাওয়ার্দী আরেকটি উত্তর আনেন: গাছকে ঢেকে দেওয়া সোনার পতঙ্গ। সে বর্ণনা ৫৩:১৪ আয়াতের আলোচনায় আছে। নামহীন আরেক মতে, তিনি মিরাজ দেখেছেন। সা'দী লেখেন জান্নাত, জাহান্নাম আর অন্য যা কিছু তিনি ﷺ সেই সফরের রাতে দেখেছেন তার কথা। মুয়াসসারের ভাষাও প্রায় এক, সঙ্গে এটুকু যোগ করে যে এসবই আল্লাহর কুদরত ও মহত্ত্বের প্রমাণ।"
+          },
+          {
+            "en": "The widest answer takes in everything he saw that night, on his way there and on his way back. Al-Baghawi reports it under it is said. Al-Qurtubi calls it the better view, and his evidence is the phrase from 17:1, to show him of Our signs. On this reading the narrower answers need not cancel one another: the tree, what covered it, Jibril in his form and the green across the horizon can each be one of the signs. That last step is a reader's inference. The preference is al-Qurtubi's own; the others read here do not rank the views.",
+            "bn": "সবচেয়ে বিস্তৃত উত্তরটি সে রাতের সবকিছুকে ধরে, যাওয়ার পথে যা দেখেছেন আর ফেরার পথে যা দেখেছেন। বাগাভী একে 'বলা হয়' বলে আনেন। কুরতুবী বলেন, এ মতটিই বেশি ভালো। তাঁর প্রমাণ ১৭:১ আয়াতের সেই কথা: তাঁকে আমার নিদর্শন দেখানোর জন্য। এভাবে পড়লে ছোট উত্তরগুলোর একটি আরেকটিকে বাতিল করে না। গাছটি, গাছকে যা ঢেকেছিল, নিজ রূপে জিবরীল (আঃ), দিগন্তজোড়া সবুজ, প্রতিটিই হতে পারে নিদর্শনগুলোর একটি। শেষ কথাটা পাঠকের নিজের সিদ্ধান্ত। আর পছন্দটা কুরতুবীর একার, এখানে পড়া অন্যরা মতগুলোর মধ্যে তুলনা করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recited to 'A'ishah",
+          "bn": "আয়েশা (রাঃ)-এর সামনে পড়া আয়াত"
+        },
+        "p": [
+          {
+            "en": "This verse also entered the question of whether the Prophet ﷺ saw his Lord. In at-Tirmidhi (3278), Masruq puts that question to 'A'ishah (RA), then recites our verse, and she answers that it was only Jibril (AS). At-Tirmidhi gives no grading there, noting only a shorter route. The other collections' wording is at 42:51 and 53:13; Ibn 'Abbas's (RA) answer, that he did see Him, in some reports with his heart, is at 53:13. Ibn Kathir reports that some scholars drew on this verse and 20:23 to say that no such seeing took place that night: had it happened, they reasoned, it would have been told.",
+            "bn": "নবী ﷺ তাঁর রবকে দেখেছেন কি না, সে প্রশ্নেও এ আয়াত আনা হয়েছে। তিরমিযীতে (৩২৭৮) মাসরূক আয়েশা (রাঃ)-কে এ প্রশ্ন করেন, তারপর তাঁকে আমাদের আয়াতটি পড়ে শোনান। তিনি জবাব দেন, উনি ছিলেন জিবরীল (আঃ)-ই। তিরমিযী সেখানে কোনো মান বলেননি, শুধু জানিয়েছেন যে অন্য এক সূত্রের বর্ণনা আরও ছোট। অন্য কিতাবে মাসরূককে বলা তাঁর কথাগুলো ৪২:৫১ ও ৫৩:১৩ আয়াতের আলোচনায় আছে। ইবন আব্বাস (রাঃ)-এর উত্তর, যে তিনি দেখেছেন, কোনো কোনো বর্ণনায় অন্তর দিয়ে, সেটিও আছে ৫৩:১৩ আয়াতের আলোচনায়। ইবন কাসীর জানান, কিছু আলেম এ আয়াত আর ২০:২৩ থেকে দলিল নিয়ে বলেছেন, সে রাতে এই দেখা ঘটেনি। তাঁদের যুক্তি, ঘটলে তা জানানো হতো।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an holds that the verses about seeing on that night can be understood either way, of Jibril (AS) or of Allah, and that the Companions and those after them differed. Its teacher's reconciliation is told at 53:17. Ma'arif then relays, through Fath al-Bari, that the author of al-Mufhim preferred silence: this is a matter of belief, which needs decisive proof, and no practical duty hangs on it. It calls that the soundest and most careful course. This article names the answers and stops there too. A difference among such people gives no one leave to speak ill of a Companion, a scholar or a living Muslim.",
+            "bn": "মাআরিফুল কুরআনের মতে, সে রাতের দেখা নিয়ে যেসব আয়াত, সেগুলো দুভাবেই বোঝা যায়, জিবরীল (আঃ)-কে দেখা অথবা আল্লাহকে দেখা। সাহাবিরা আর তাঁদের পরের লোকেরা এ নিয়ে ভিন্নমত হয়েছেন। মতগুলোকে মেলানোর যে পথ এর লেখকের শিক্ষক দেখিয়েছেন, তা আছে ৫৩:১৭ আয়াতের আলোচনায়। এরপর ফাতহুল বারীর সূত্রে সেখানে বলা হয়, আল-মুফহিম গ্রন্থের লেখক এ বিষয়ে চুপ থাকাই পছন্দ করেছেন। কারণ এটি আকীদার বিষয়, এতে অকাট্য প্রমাণ লাগে, আর এর উপর কোনো আমল নির্ভর করে না। মাআরিফ একেই সবচেয়ে সঠিক ও সতর্ক পথ বলে। এ লেখাও উত্তরগুলোর নাম জানিয়ে সেখানেই থামে। এমন মানুষদের মতভেদকে অজুহাত করে কোনো সাহাবি, আলেম বা জীবিত মুসলিমকে মন্দ বলার সুযোগ কারও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Great Signs, Different Answers",
+          "bn": "বড় নিদর্শন, ভিন্ন সাড়া"
+        },
+        "p": [
+          {
+            "en": "The Qur'an uses the same adjective of another showing. In 79:20 Musa (AS) shows Fir'awn al-ayata al-kubra, the greatest sign, and 79:21 gives the reply: he denied and disobeyed. Here the Prophet ﷺ is shown of the greatest signs, and 53:17 has already praised the steadiness of his eye. The two stand here as opposites, not as a likeness. This comparison is drawn from the wording of the verses, not from the commentaries read here. It suggests that a sign, however great, does not do the heart's work for it. The passage about Fir'awn describes one man of the past and licenses nothing against any living person or community.",
+            "bn": "কুবরা বিশেষণটি কুরআনে আরেকবার দেখানোর প্রসঙ্গেও এসেছে। ৭৯:২০ আয়াতে মূসা (আঃ) ফেরাউনকে দেখান আল-আয়াতাল কুবরা, সবচেয়ে বড় নিদর্শন। ৭৯:২১ আয়াতে তার সাড়া: সে অস্বীকার করল আর অবাধ্য হলো। আর এখানে নবী ﷺ-কে বড় বড় নিদর্শন দেখানো হয়েছে, ৫৩:১৭ আয়াতেই তাঁর দৃষ্টির স্থিরতার প্রশংসা এসে গেছে। দুজনকে এখানে আনা হলো বিপরীত হিসেবে, মিল দেখাতে নয়। তুলনাটা আয়াতের শব্দ থেকে নেওয়া, এখানে পড়া কোনো তাফসীর থেকে নয়। এতে মনে হয়, নিদর্শন যত বড়ই হোক, অন্তরের কাজটা সে করে দেয় না। ফেরাউনের আয়াতগুলো অতীতের একজন মানুষের কথা বলে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি তা দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Signs on My Own Road",
+          "bn": "আমার পথের নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "None of us has stood at that tree. Yet the word this verse uses for what was seen there is the word the Qur'an uses for things near us. 41:53 promises signs in the horizons and within people themselves, and 12:105 speaks of the many signs in the heavens and the earth that people pass by while turning away. At-Tabari's two words help here. A marker is of use only to someone who follows where it points, and a proof only to someone who lets it settle the matter.",
+            "bn": "আমরা কেউ সেই গাছের কাছে দাঁড়াইনি। অথচ সেখানে যা দেখা হলো তার জন্য এ আয়াতে যে শব্দ, কুরআন আমাদের কাছের জিনিসের জন্যও সেই শব্দই বলে। ৪১:৫৩ আয়াত দিগন্তে আর মানুষের নিজেদের ভেতরে নিদর্শন দেখানোর ওয়াদা দেয়। ১২:১০৫ আয়াত বলে আসমান-জমিনের সেই বহু নিদর্শনের কথা, যেগুলোর পাশ দিয়ে মানুষ মুখ ফিরিয়ে চলে যায়। তাবারীর শব্দ দুটি এখানে কাজে আসে। চিহ্ন তারই কাজে লাগে, যে চিহ্ন ধরে এগোয়। প্রমাণ তারই কাজে লাগে, যে প্রমাণ পেয়ে মেনে নেয়।"
+          },
+          {
+            "en": "So choose one sign today, the light coming up, a child's hand, rain on a roof, and stay with it long enough to ask whose it is. Let the answer become a word of praise or a prayer on time. And when someone at home asks what the Prophet ﷺ saw that night, say what this verse says, then what Ibn Mas'ud (RA) and the others said, each with his name. Where they stop, stop. The verse told us that the signs were the greatest and did not describe them, and a listener can be given that much honestly.",
+            "bn": "আজ তাই একটা নিদর্শন বেছে নিন। ভোরের আলো, কোনো শিশুর হাত, চালের উপর বৃষ্টি। একটু সময় দিন, যেন মনে প্রশ্ন জাগে, এটা কার? উত্তরটা হয়ে উঠুক একবার আলহামদুলিল্লাহ, কিংবা সময়মতো পড়া এক ওয়াক্ত নামায। আর ঘরের কেউ যদি জানতে চায়, সে রাতে নবী ﷺ কী দেখেছিলেন, আগে আয়াত যা বলে তা বলুন। তারপর বলুন ইবন মাসউদ (রাঃ) আর অন্যরা কে কী বলেছেন, প্রত্যেকের নামসহ। তাঁরা যেখানে থেমেছেন, আপনিও থামুন। আয়াত জানিয়েছে নিদর্শনগুলো সবচেয়ে বড়, বর্ণনা দেয়নি। শ্রোতাকে সততার সঙ্গে এটুকুই দেওয়া যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "53:19": {
     "sections": [
       {
