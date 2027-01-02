@@ -17411,6 +17411,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:226": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Words Finish the Portrait",
+          "bn": "পাঁচ শব্দে ছবি শেষ"
+        },
+        "p": [
+          {
+            "en": "Wa-annahum yaquluna ma la yaf'alun: and that they say what they do not do. The verse is five words in Arabic, and it does not stand alone. Its opening, and that they, continues the question of 26:225: do you not see? So two things about these poets are held up to be seen. The first is how they move, roaming in every valley. The second is what lies behind the words once they are spoken, and the answer is that the deed is missing.",
+            "bn": "ওয়া আন্নাহুম ইয়াকূলূনা মা লা ইয়াফআলূন: আর তারা এমন কথা বলে, যা তারা করে না। আরবিতে আয়াতটি পাঁচ শব্দের, আর এটি একা দাঁড়ায় না। ২৬:২২৫ আয়াতের প্রশ্নটাই এখানে চলছে: আপনি কি দেখেন না? এই কবিদের দুটি দিক তাই চোখের সামনে তুলে ধরা হলো। প্রথমটি তাদের চলন, প্রতিটি উপত্যকায় ঘুরে বেড়ানো। দ্বিতীয়টি তাদের কথার পেছনের অবস্থা। সেখানে খুঁজতে গেলে দেখা যায়, কাজটাই নেই।"
+          },
+          {
+            "en": "At-Tabari gives the sense briefly, at the end of his comment on 26:225: most of what they say is falsehood and lies. He supports it from Ibn 'Abbas (RA), through 'Ali ibn Abi Talha: in most of their speech they lie. Both sentences say most, and neither says all. He then names the people meant, the poets of the idolaters. The rest of their portrait, the crowd behind them and the valleys they wander, is drawn in the reflections on 26:224 and 26:225.",
+            "bn": "তাবারী ২৬:২২৫ আয়াতের আলোচনার শেষে সংক্ষেপে এ আয়াতের অর্থটা বলে দেন: তাদের বেশির ভাগ কথাই বাতিল ও মিথ্যা। এর পক্ষে তিনি আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর কথা আনেন: তাদের বেশির ভাগ কথায় তারা মিথ্যা বলে। দুটি বাক্যেই আছে ‘বেশির ভাগ’, কোনোটিতেই ‘সব’ নেই। এরপর তিনি জানিয়ে দেন কাদের কথা হচ্ছে: মুশরিকদের কবিদের। ছবির বাকি অংশ, তাদের পেছনের ভিড় আর তাদের ঘুরে বেড়ানোর উপত্যকা, আছে ২৬:২২৪ ও ২৬:২২৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "We Did, and We Did",
+          "bn": "আমরা করেছি, আমরা করেছি"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi explains the verse by letting us hear the poets' voice. They lie in their poetry, he says; they say, we did and we did, and they are liars. His gloss does not mention a subject or a style. It catches a tone that anyone who has sat among boasters will recognise. There is a speaker at the centre, a string of deeds fastened to his name, and nothing that actually happened behind them.",
+            "bn": "বাগাভী কবিদের গলাটাই আমাদের শুনিয়ে দিয়ে আয়াতটি বোঝান। তিনি বলেন, তারা কবিতায় মিথ্যা বলে। বলে, আমরা করেছি, আমরা করেছি, অথচ তারা মিথ্যাবাদী। কবিতার বিষয় বা ধরন নিয়ে তিনি কিছু বলেন না, ধরিয়ে দেন শুধু সুরটা। বড়াই করা লোকের আসরে যে একবার বসেছে, এ সুর তার চেনা। মাঝখানে বক্তা নিজে, তার নামের সঙ্গে গাঁথা একের পর এক কীর্তি, আর সেসবের পেছনে সত্যি সত্যি ঘটা কিছুই নেই।"
+          },
+          {
+            "en": "Ibn Kathir says that what Ibn 'Abbas (RA) stated is how the matter really stands. Poets, he explains, boast of sayings and deeds that never came from them, and so they make themselves rich in what is not theirs. Al-Qurtubi looks at the same habit from the side of virtue: with their words they point to generosity and goodness, and they do not do it. In his gloss the thing praised is truly good. What is missing is the person who should be standing behind it.",
+            "bn": "ইবন কাসীর বলেন, ইবন আব্বাস (রাঃ) যা বলেছেন, বাস্তব অবস্থা ঠিক তা-ই। তাঁর ব্যাখ্যায় কবিরা এমন সব কথা ও কাজের বড়াই করে, যা কখনো তাদের থেকে প্রকাশই পায়নি। এভাবে যা নিজের নয়, তা দিয়ে তারা নিজেদের ভাণ্ডার ভারী করে। কুরতুবী একই অভ্যাসকে দেখেন গুণের দিক থেকে: কথায় তারা দানশীলতা ও কল্যাণের পথ দেখায়, কিন্তু নিজেরা তা করে না। তাঁর ব্যাখ্যায় যে জিনিসের প্রশংসা হচ্ছে তা সত্যিই ভালো। নেই শুধু সেই মানুষটা, কথার পেছনে যার দাঁড়ানোর কথা ছিল।"
+          },
+          {
+            "en": "The Muyassar places the fault elsewhere, in what these poets say about others: they exaggerate in praising the people of falsehood, and they belittle the people of truth. So the commentators do not all point to the same untruth. For al-Baghawi and Ibn Kathir it is a false account of oneself. For the Muyassar it is a false measure of other people. This page does not choose between them, and a reader has reason to look for both.",
+            "bn": "মুয়াসসার দোষটা দেখে অন্য জায়গায়, অন্যদের নিয়ে বলা কথায়: বাতিলপন্থীদের প্রশংসায় তারা বাড়াবাড়ি করে, আর সত্যপন্থীদের খাটো করে। তাফসীরকারেরা তাই সবাই একই মিথ্যার দিকে আঙুল তোলেন না। বাগাভী ও ইবন কাসীরের কাছে সেটা নিজের সম্পর্কে মিথ্যা বিবরণ। মুয়াসসারের কাছে তা অন্য মানুষকে মাপার মিথ্যা মাপকাঠি। এ আলোচনা দুটির কোনোটিকে বেছে নিচ্ছে না। পাঠক নিজের ভেতরে দুটোই খুঁজে দেখতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brave Only on the Page",
+          "bn": "সাহস শুধু পঙ্‌ক্তিতে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di gives the fullest picture, and he builds it around the listener. When you hear the poet in tender love verse, he writes, you say: this is the most lovesick of people, while his heart is empty of it. When you hear him praise or blame, you say: this is true, and it is a lie. Each time, someone has been persuaded. The gap between word and deed is not the speaker's private matter, because it changes what the hearer believes.",
+            "bn": "সবচেয়ে পূর্ণ ছবিটা আঁকেন সা'দী, আর তিনি শুরু করেন শ্রোতাকে দিয়ে। তিনি লেখেন, কবিকে যখন কোমল প্রেমের কবিতা বলতে শোনেন, আপনি বলেন: এর চেয়ে বড় প্রেমিক আর নেই। অথচ তার মন সে প্রেম থেকে খালি। যখন তাকে প্রশংসা বা নিন্দা করতে শোনেন, বলেন: এ তো সত্য। অথচ তা মিথ্যা। প্রতিবারই কেউ না কেউ বিশ্বাস করে বসেছে। কথা আর কাজের ফাঁকটা তাই বক্তার একার ব্যাপার থাকে না, শ্রোতার বিশ্বাসও তাতে বদলে যায়।"
+          },
+          {
+            "en": "Then he turns to self-praise. The poet boasts of deeds he never did, and of things given up that he never gave up; of a generosity whose courtyard he never came near, and of a courage that lifts him above the horsemen, while you see him more cowardly than any coward. As-Sa'di's list covers what we do, what we leave, what we spend and what we risk. Those are the very places where a claim is easy to make and only a life can confirm it.",
+            "bn": "এরপর আসে নিজের প্রশংসা। কবি এমন কাজের বড়াই করে যা সে করেনি, এমন জিনিস ছাড়ার কথা বলে যা সে ছাড়েনি। এমন দানশীলতার কথা বলে, যার আঙিনার ধারেকাছেও সে যায়নি। এমন বীরত্বের কথা বলে, যা তাকে ঘোড়সওয়ারদের উপরে তুলে দেয়, অথচ আপনি দেখেন সে সব ভীরুর চেয়েও ভীরু। সা'দীর তালিকায় সবই এসে গেছে: আমরা কী করি, কী ছাড়ি, কী খরচ করি আর কোথায় ঝুঁকি নিই। এসব জায়গাতেই দাবি করা সহজ, আর তার প্রমাণ দিতে পারে শুধু মানুষের জীবন।"
+          },
+          {
+            "en": "Al-Qurtubi, in his long discussion at 26:224, describes the verse that deserves blame. Its makers speak falsehood until they rank the greatest coward above 'Antara and the greatest miser above Hatim. They slander the innocent and call the God-fearing corrupt. They go too far in claiming what a person has not done, out of a wish to amuse themselves and to make the words beautiful. The slander is plainly ugly. The last two motives are more ordinary, and nearer to most of us: a little pleasure, and a sentence that sounds better.",
+            "bn": "কুরতুবী ২৬:২২৪ আয়াতের দীর্ঘ আলোচনায় নিন্দনীয় কবিতার বর্ণনা দেন। এর রচয়িতারা বাতিল কথা বলতে বলতে সবচেয়ে ভীরু লোককে আনতারার উপরে, আর সবচেয়ে কৃপণ লোককে হাতিমের উপরে তুলে দেয়। নির্দোষ মানুষকে অপবাদ দেয়, মুত্তাকীকে বলে ফাসিক। মানুষ যা করেনি, তা নিয়ে বাড়িয়ে বলে। কারণ হিসেবে তিনি বলেন, মনকে একটু আনন্দ দেওয়া আর কথাকে সুন্দর করার ইচ্ছা। অপবাদের কদর্যতা তো স্পষ্ট। কিন্তু শেষ দুটি কারণ অনেক সাধারণ, আমাদের বেশির ভাগের কাছাকাছি: একটু আনন্দ, আর শুনতে আরেকটু ভালো লাগা একটা বাক্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Governor of Maysan",
+          "bn": "মায়সানের শাসক"
+        },
+        "p": [
+          {
+            "en": "Under this verse Ibn Kathir tells a story that he takes from Ibn Ishaq, Ibn Sa'd and az-Zubayr ibn Bakkar. It concerns an-Nu'man ibn 'Adi (RA), a Companion whom Ibn 'Abd al-Barr counts among the emigrants to Abyssinia, where he went with his father. 'Umar ibn al-Khattab (RA) put him in charge of Maysan, in the land of Basra. He composed some lines that pictured him there with a cup and a drinking companion, and added that perhaps the Commander of the Believers would be displeased. 'Umar was displeased, and relieved him of the post.",
+            "bn": "এ আয়াতের নিচে ইবন কাসীর একটি ঘটনা বলেন, যা তিনি নিয়েছেন ইবন ইসহাক, ইবন সা'দ ও যুবাইর ইবন বাক্কার থেকে। ঘটনাটি সাহাবী নু'মান ইবন আদী (রাঃ)-কে নিয়ে। ইবন আবদিল বার তাঁকে হাবশার মুহাজিরদের মধ্যে গণ্য করেন, সেখানে তিনি গিয়েছিলেন বাবার সঙ্গে। উমর ইবনুল খাত্তাব (রাঃ) তাঁকে বসরা এলাকার মায়সানের দায়িত্ব দিয়েছিলেন। তিনি কয়েকটি পঙ্‌ক্তি লিখলেন, যাতে তাঁকে দেখা যায় পানপাত্র হাতে, পানের সঙ্গীর পাশে। সঙ্গে জুড়ে দিলেন, আমীরুল মুমিনীন হয়তো এতে অসন্তুষ্ট হবেন। উমর অসন্তুষ্ট হলেন এবং তাঁকে দায়িত্ব থেকে সরিয়ে নিলেন।"
+          },
+          {
+            "en": "When an-Nu'man (RA) came to him, he swore that he had never drunk it; the lines were only something that had spilled over onto his tongue. I think so too, 'Umar (RA) answered, though he gave him no further post. In al-Qurtubi's telling, at 26:224, an-Nu'man cites this very passage: he had done nothing of what he said. Neither commentator grades the report, and al-Qurtubi introduces it only as something related. Ibn 'Abd al-Barr adds that an-Nu'man then settled in Basra and kept going out on campaign with the Muslims until he died.",
+            "bn": "নু'মান (রাঃ) তাঁর কাছে এসে কসম করে বললেন, তিনি কখনো তা পান করেননি। ওটা ছিল স্রেফ জিহ্বা উপচে বেরিয়ে আসা কিছু কথা। উমর (রাঃ) জবাব দিলেন, আমারও তা-ই মনে হয়। তবে তাঁকে আর কোনো দায়িত্ব দেননি। কুরতুবী ঘটনাটি আনেন ২৬:২২৪ আয়াতের আলোচনায়। তাঁর বর্ণনায় নু'মান এই আয়াতগুলোই তুলে ধরেন: তিনি যা বলেছেন, তার কিছুই করেননি। দুজনের কেউই বর্ণনাটির মান উল্লেখ করেননি, আর কুরতুবী শুধু বলেন, ‘বর্ণিত আছে’। ইবন আবদিল বার আরও জানান, নু'মান এরপর বসরায় থেকে যান এবং মৃত্যু পর্যন্ত মুসলিমদের সঙ্গে অভিযানে বের হতে থাকেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Believed Over His Own Poem",
+          "bn": "কবিতার চেয়ে মানুষটিকে বিশ্বাস"
+        },
+        "p": [
+          {
+            "en": "What we take from the report is our own reflection, not the commentators', and it is no verdict on an-Nu'man (RA). 'Umar (RA) did not treat a line of verse as proof of the deed. He believed the man over the man's own poem, and that is a caution for anyone who reads another person's lines as a confession. Yet the words still counted for something. People who are trusted are also known by the picture of themselves that they send out into the world.",
+            "bn": "বর্ণনাটি থেকে আমরা যা নিচ্ছি, তা আমাদের নিজেদের ভাবনা, তাফসীরকারদের কথা নয়, আর নু'মান (রাঃ) সম্পর্কে কোনো রায়ও নয়। উমর (রাঃ) কবিতার পঙ্‌ক্তিকে কাজের প্রমাণ ধরেননি। মানুষটির কবিতার চেয়ে মানুষটির কথাই তিনি বিশ্বাস করেছেন। অন্যের লেখা পড়ে যারা সেটাকে স্বীকারোক্তি ধরে নেয়, তাদের জন্য এখানে সতর্কতা আছে। তবু কথাগুলোর একটা ওজন ছিল। যাঁদের উপর মানুষ ভরসা করে, নিজের যে ছবি তাঁরা দুনিয়ায় ছেড়ে দেন, তা দিয়েও মানুষ তাঁদের চেনে।"
+          },
+          {
+            "en": "So the verse explains how a line can be untrue; it does not praise the untruth. Al-Baghawi and Ibn Kathir both set beside it the Prophet's ﷺ warning about an inside filled with poetry, which al-Baghawi brings by his own chain from Abu Hurayrah (RA). Al-Bukhari records it (6155), and its wording is given in the reflection on 26:225, with the reading that it speaks of poetry that has crowded out the remembrance of Allah, the Qur'an and learning.",
+            "bn": "আয়াতটি তাই বুঝিয়ে দেয় একটা পঙ্‌ক্তি কীভাবে অসত্য হতে পারে, কিন্তু সেই অসত্যের প্রশংসা করে না। কবিতায় ভরে যাওয়া পেট নিয়ে নবী ﷺ যে সতর্কবাণী দিয়েছেন, বাগাভী ও ইবন কাসীর দুজনেই তা এ আয়াতের পাশে রাখেন। বাগাভী আনেন আবু হুরায়রা (রাঃ) থেকে নিজের সনদে। বুখারীও এটি বর্ণনা করেছেন (৬১৫৫)। এর পুরো ভাষা আছে ২৬:২২৫ আয়াতের আলোচনায়। সেখানে এই ব্যাখ্যাও আছে যে কথাটি সেই কবিতা নিয়ে, যা আল্লাহর জিকির, কুরআন ও ইলমকে সরিয়ে নিজেই সব জায়গা দখল করে নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Reports, Neither Leaned On",
+          "bn": "দুটি বর্ণনা, ভর কোনোটিতে নয়"
+        },
+        "p": [
+          {
+            "en": "Did the verse come down about someone in particular? Al-Qurtubi adds, after the words it was said, that it concerned Abu 'Azza al-Jumahi, who composed lines granting that the Prophet ﷺ is true, yet saying that his bones and skin groan when he remembers Badr and its people. Al-Qurtubi does not say whose view this is, gives no chain, and does not explain the link with the verse.",
+            "bn": "আয়াতটি কি বিশেষ কারও সম্পর্কে নাযিল হয়েছিল? কুরতুবী ‘বলা হয়েছে’ কথাটি দিয়ে জানান, এটি আবু আযযা আল-জুমাহীর ব্যাপারে। কয়েকটি পঙ্‌ক্তিতে সে মেনে নিয়েছিল যে নবী ﷺ সত্য, আবার বলেছিল, বদর ও তার লোকদের কথা মনে পড়লে তার হাড় আর চামড়া আর্তনাদ করে ওঠে। মতটি কার, কুরতুবী তা বলেন না, সনদ দেন না, আয়াতের সঙ্গে সম্পর্কটাও খুলে বলেন না।"
+          },
+          {
+            "en": "Ibn Kathir opens his comment with another report, through al-'Awfi from Ibn 'Abbas (RA), of two men who traded satire in the Prophet's ﷺ time, one of them from the Ansar. Yet on 26:227 he himself asks how the poets of the Ansar could be the occasion when the surah is Makkan. A couplet that remembers Badr, a battle fought after the Hijra, seems to us to invite the same question; that remark is ours, not al-Qurtubi's. Neither report is graded where we read it, and nothing is built on either.",
+            "bn": "ইবন কাসীর তাঁর আলোচনা শুরু করেন আরেকটি বর্ণনা দিয়ে, আওফীর সূত্রে ইবন আব্বাস (রাঃ) থেকে: নবী ﷺ-এর যুগে দুই ব্যক্তি একে অন্যকে ব্যঙ্গ করে কবিতা বলেছিল, তাদের একজন ছিলেন আনসারদের। অথচ ২৬:২২৭ আয়াতে এসে তিনি নিজেই প্রশ্ন তোলেন, সূরাটি মক্কী, আনসারদের কবিরা তাহলে এর উপলক্ষ হন কীভাবে? বদরের যুদ্ধ হয়েছে হিজরতের পরে, তাই আমাদের মনে হয়, বদর মনে করা পঙ্‌ক্তি নিয়েও একই প্রশ্ন ওঠে। এ মন্তব্য আমাদের, কুরতুবীর নয়। যেখানে আমরা পড়েছি, সেখানে দুটি বর্ণনার কোনোটিরই মান বলা নেই, তাই কোনোটির উপর কিছু দাঁড় করানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Worried Man Asks",
+          "bn": "এক চিন্তিত মানুষের প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari keeps a small scene here. 'Abd ar-Rahman ibn Zayd relates that a man recited 26:224 to 26:226 to his father and asked him, Abu Usama, what do you make of these words? His father answered: this is only for the poets of the idolaters, and not the poets of the believers. Do you not see that He says, except those who believe and do righteous deeds? The man said: you have relieved me, Abu Usama; may Allah relieve you.",
+            "bn": "তাবারী এখানে ছোট্ট একটি দৃশ্য ধরে রেখেছেন। আবদুর রহমান ইবন যায়দ বলেন, এক লোক তাঁর বাবাকে ২৬:২২৪ থেকে ২৬:২২৬ আয়াত শুনিয়ে জিজ্ঞেস করল: আবু উসামা, এ কথাগুলো সম্পর্কে আপনি কী বলেন? তিনি জবাব দিলেন: এ তো কেবল মুশরিকদের কবিদের জন্য, মুমিনদের কবিদের জন্য নয়। দেখেন না, আল্লাহ বলছেন, তবে তারা নয় যারা ঈমান এনেছে ও নেক আমল করেছে? লোকটি বলল: আবু উসামা, আপনি আমার বুকের ভার নামিয়ে দিলেন, আল্লাহ আপনার ভার নামিয়ে দিন।"
+          },
+          {
+            "en": "His relief rests on 26:227, and the reflection on that verse explains the exception and its limits. Poetry is not condemned here. The verse describes what the text describes, poets whose verse served falsehood against the message, and it licenses nothing against any living person or community. It is not a name to fasten on a poet, a writer or an artist today. If a worried questioner could be answered with such gentleness, those who love good verse today can be answered in the same way.",
+            "bn": "লোকটির স্বস্তির ভিত্তি ২৬:২২৭ আয়াত। ব্যতিক্রমটা কী আর তার সীমা কোথায়, সে আয়াতের আলোচনায় তা বলা আছে। কবিতাকে এখানে নিন্দা করা হয়নি। আয়াতটি কেবল তাদেরই বর্ণনা, যাদের কথা এখানে বলা হয়েছে: যে কবিদের কবিতা বার্তার বিরুদ্ধে মিথ্যার কাজে লেগেছিল। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। আজকের কোনো কবি, লেখক বা শিল্পীর গায়ে সেঁটে দেওয়ার নামও এটি নয়। চিন্তিত এক প্রশ্নকারীকে যদি এত কোমল জবাব দেওয়া যায়, আজ যারা ভালো কবিতা ভালোবাসেন, তাঁদেরও সেভাবেই জবাব দেওয়া যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First to Do What He Said",
+          "bn": "যা বলতেন, আগে নিজে করতেন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws the poets' portrait in order to set another beside it. Look, he says: does this match the state of the Messenger Muhammad ﷺ, whose deeds did not contradict his words? He told of nothing except truthfully. He commanded nothing without being the first to do it, and forbade nothing without being the first to leave it. Ibn Kathir arrives at the same contrast through 36:69 and 69:40 to 69:43: his state was plainly unlike that of a poet or a soothsayer. The reflection on 36:69 says more.",
+            "bn": "সা'দী কবিদের ছবিটা আঁকেন আরেকটি ছবি পাশে রাখার জন্য। তিনি বলেন, দেখুন তো, এর সঙ্গে কি রাসূল মুহাম্মাদ ﷺ-এর অবস্থা মেলে, যাঁর কাজ কখনো তাঁর কথার উল্টো হয়নি? তিনি যে খবরই দিয়েছেন, সত্য দিয়েছেন। যে আদেশই করেছেন, সবার আগে নিজে তা পালন করেছেন। যা নিষেধ করেছেন, সবার আগে নিজে তা ছেড়েছেন। ইবন কাসীর ৩৬:৬৯ এবং ৬৯:৪০ থেকে ৬৯:৪৩ আয়াত ধরে একই পার্থক্যে পৌঁছান: তাঁর অবস্থা কবি বা গণকের অবস্থা থেকে স্পষ্টতই আলাদা। ৩৬:৬৯ আয়াতের আলোচনায় এ নিয়ে আরও কথা আছে।"
+          },
+          {
+            "en": "Verse, too, can keep company with deeds. Two narrations in al-Bukhari, which the commentaries read here do not attach to this verse, show it. In one, from Abu Hurayrah (RA) (1155), lines by Ibn Rawaha (RA) describe the Prophet ﷺ keeping his side from his bed at night; the reflection on 32:16 tells it. In the other, from al-Bara' ibn 'Azib (RA) (6620), the Prophet ﷺ asks Allah for calm and firm feet while he carries earth at the Trench; the reflection on 7:89 gives the words. Another narration from al-Bara' (4106) says these too were Ibn Rawaha's verses.",
+            "bn": "কবিতাও কাজের সঙ্গী হতে পারে। বুখারীর দুটি বর্ণনায় তা দেখা যায়, যদিও এখানে পড়া তাফসীরগুলো সেগুলোকে এ আয়াতের সঙ্গে জোড়েনি। একটি আবু হুরায়রা (রাঃ) থেকে (১১৫৫)। সেখানে ইবন রাওয়াহা (রাঃ)-এর পঙ্‌ক্তি বলছে, নবী ﷺ রাত কাটান বিছানা থেকে পাঁজর আলগা রেখে। ৩২:১৬ আয়াতের আলোচনায় তা আছে। অন্যটি বারা ইবন আযিব (রাঃ) থেকে (৬৬২০)। সেখানে খন্দকের দিনে নবী ﷺ মাটি বইছেন, আর আল্লাহর কাছে প্রশান্তি ও অবিচল পা চাইছেন। সে কথাগুলো আছে ৭:৮৯ আয়াতের আলোচনায়। বারা (রাঃ)-এর আরেকটি বর্ণনায় (৪১০৬) আছে, এগুলোও ইবন রাওয়াহার পঙ্‌ক্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Falling Short Is Not Pretending",
+          "bn": "পিছিয়ে পড়া মানে ভান নয়"
+        },
+        "p": [
+          {
+            "en": "A tender conscience may hear this verse and fear every good word it has not yet lived up to. As we read them, the commentaries here speak of something else: deeds claimed and never done, praise and blame that are false. Someone who speaks of patience, loses it and returns to it is not their subject, and nobody may use this verse to call them a hypocrite. Nor is anyone told to stop speaking of good. The reflections on 61:2 and 61:3 pass on the counsel of Ma'arif al-Qur'an: a person lax in a good deed should not give up urging it. The gap is there to be closed.",
+            "bn": "নরম মনের কেউ এ আয়াত শুনে ভয় পেতে পারেন, যত ভালো কথা বলেছেন অথচ এখনো করে উঠতে পারেননি, সব বুঝি এর মধ্যে পড়ে গেল। আমরা যেভাবে পড়ি, তাফসীরগুলো এখানে অন্য জিনিসের কথা বলছে: না করা কাজের দাবি, মিথ্যা প্রশংসা আর মিথ্যা নিন্দা। যে মানুষ সবরের কথা বলে, সবর হারায়, আবার সবরে ফিরে আসে, আলোচনা তাকে নিয়ে নয়। এ আয়াত দেখিয়ে তাকে মুনাফিক বলার অধিকার কারও নেই। ভালো কথা বলা থামিয়ে দিতেও কাউকে বলা হচ্ছে না। ৬১:২ ও ৬১:৩ আয়াতের আলোচনায় মাআরিফুল কুরআনের পরামর্শটি আছে: কোনো নেক কাজে যার ঢিলেমি আছে, সে যেন অন্যকে সেদিকে ডাকা ছেড়ে না দেয়। ফাঁকটা আছে পূরণ করার জন্যই।"
+          },
+          {
+            "en": "What the verse can do is make us honest narrators of ourselves. As-Sa'di's list turns easily into questions. Did I do this? Did I really give that up? Was I as generous, or as brave, as I make it sound? If the answer is no, two repairs are open. The sentence can be made smaller, or the deed can be made real. Either way, the word and the person who says it come back to the same place.",
+            "bn": "আয়াতটি আমাদের নিজেদের সৎ বর্ণনাকারী বানাতে পারে। সা'দীর তালিকাটা সহজেই প্রশ্ন হয়ে যায়। কাজটা কি আমি করেছি? জিনিসটা কি সত্যিই ছেড়েছি? যেমন শোনাচ্ছি, আমি কি ততটাই দানশীল, ততটাই সাহসী ছিলাম? উত্তর যদি ‘না’ হয়, শোধরানোর দুটি পথ খোলা আছে। কথাটা ছোট করে আনা যায়, কিংবা কাজটা সত্যিই করে ফেলা যায়। যে পথই নিন, কথা আর কথার মানুষটা আবার এক জায়গায় এসে দাঁড়ায়।"
+          }
+        ]
+      }
+    ]
+  },
   "26:227": {
     "sections": [
       {

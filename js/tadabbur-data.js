@@ -81217,6 +81217,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer the messengers with two things, leaving what Allah forbade and mending what you spoiled, and trust Him with both what lies ahead and what you left behind.",
     "lessonBn": "রাসূলদের ডাকে সাড়া দিন দুই কাজে: আল্লাহ যা নিষেধ করেছেন তা ছাড়ুন, যা নষ্ট করেছেন তা মেরামত করুন। সামনের দিন আর পেছনে ফেলে আসা সবকিছু তাঁর উপর ছেড়ে দিন।"
+  },
+  "26:226": {
+    "reflectionEn": "And that they say what they do not do? With these five words the portrait of the poets is complete. A line of verse can make its speaker brave, generous or broken-hearted, and it costs him nothing. The passage has in view poets who turned their verse to falsehood, and the very next verse spares the believers among them, so this is no sentence on poetry. Nor is it a name for someone who means well and falls short. It asks me about something nearer: the version of me that lives only in my words. Where have I told a story in which I was kinder, braver or busier with good than I really was? That sentence can still be made smaller, or made true.",
+    "reflectionBn": "আর তারা এমন কথা বলে, যা তারা করে না। আরবিতে এই পাঁচটি শব্দে কবিদের ছবিটা পূর্ণ হয়। কবিতার একটা পঙ্‌ক্তি মানুষকে সাহসী, দানশীল বা প্রেমে কাতর বানিয়ে দিতে পারে, অথচ তাতে তার কিছুই খরচ হয় না। এখানে সেই কবিদের কথা, যারা কবিতাকে মিথ্যার কাজে লাগিয়েছিল। ঠিক পরের আয়াতেই তাদের মধ্যকার মুমিনেরা রেহাই পেয়েছেন, তাই কবিতার উপর এ কোনো রায় নয়। যে মানুষ ভালো কিছু চেয়েও পেরে ওঠে না, তার গায়ে লাগানোর নামও এটি নয়। আয়াতটি আমাকে আরও কাছের একটা কথা জিজ্ঞেস করে: আমার যে চেহারাটা শুধু আমার কথার ভেতরেই বেঁচে আছে, সেটা কেমন? কোন গল্পে আমি নিজেকে আসলের চেয়ে বেশি দয়ালু, বেশি সাহসী বা নেক কাজে বেশি ব্যস্ত দেখিয়েছি? সেই কথাটা এখনো ছোট করে আনা যায়, কিংবা কাজ দিয়ে সত্য করে তোলা যায়।",
+    "pointsEn": [
+      "Which story do I tell about myself that has grown a little better each time I told it?",
+      "What good do I speak of often but have not done in the last month, and what small part of it could I do today?",
+      "Have I praised someone as more than they are, or made someone less than they are, because it sounded good?",
+      "When others think better of me than is true, do I let it stand or gently correct it?",
+      "Do I call others false when they fall short of their words, while asking patience for my own failings?"
+    ],
+    "pointsBn": [
+      "নিজেকে নিয়ে কোন গল্পটা আমি বলি, যা প্রতিবার বলার সময় একটু একটু করে আরও সুন্দর হয়ে উঠেছে?",
+      "কোন নেক কাজের কথা আমি প্রায়ই বলি, অথচ গত এক মাসে করিনি? তার ছোট একটা অংশ কি আজই করা যায়?",
+      "শুনতে ভালো লাগে বলে আমি কি কাউকে আসলের চেয়ে বড় করে বলেছি, কিংবা কাউকে ছোট করেছি?",
+      "মানুষ যখন আমাকে আসলের চেয়ে ভালো ভাবে, আমি কি চুপ করে তা মেনে নিই, নাকি নরমভাবে শুধরে দিই?",
+      "অন্যেরা নিজের কথা রাখতে না পারলে আমি কি তাদের মিথ্যুক ভাবি, অথচ নিজের ঘাটতির বেলায় ধৈর্য চাই?"
+    ],
+    "lessonEn": "Let your words about yourself be no bigger than your life. Where you have claimed too much, correct it; where you have meant a good you have not yet done, begin it.",
+    "lessonBn": "নিজের সম্পর্কে বলা কথা যেন নিজের জীবনের চেয়ে বড় না হয়। বেশি দাবি করে থাকলে শুধরে নিন, আর যে নেক কাজের কথা ভেবেও করা হয়নি, তা শুরু করে দিন।"
   }
 };
 
