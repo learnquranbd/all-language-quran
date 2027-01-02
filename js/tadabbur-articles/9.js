@@ -14739,6 +14739,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:123": {
+    "sections": [
+      {
+        "h": {
+          "en": "Sixteen Words From Wartime",
+          "bn": "যুদ্ধের দিনের ষোলোটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha alladhina amanu qatilu alladhina yalunakum mina al-kuffar: O you who believe, fight those of the disbelievers who are near you. Then wa-l-yajidu fikum ghilza: and let them find ghilza, harshness or firmness, in you. 9:122 has just said that the believers should not all march out together. As-Sa'di reads this verse as another piece of guidance after that: the believers were told how to arrange who goes out, and now they are told where to begin. Sixteen Arabic words hold three commands: fight, let them find, and know.",
+            "bn": "ইয়া আইয়ুহাল্লাযীনা আমানূ কাতিলুল্লাযীনা ইয়ালূনাকুম মিনাল কুফফার: হে ঈমানদারগণ, কাফিরদের মধ্যে যারা তোমাদের কাছে, তাদের সঙ্গে লড়াই করো। তারপর ওয়ালইয়াজিদূ ফীকুম গিলযাহ: আর তারা যেন তোমাদের মধ্যে গিলযাহ, অর্থাৎ কঠোরতা বা দৃঢ়তা পায়। ঠিক আগে ৯:১২২ বলেছে, মুমিনদের সবার একসঙ্গে বেরিয়ে পড়া উচিত নয়। সা'দীর পাঠে এ আয়াত তার পরের আরেকটি দিকনির্দেশনা। কারা বেরোবে তার ব্যবস্থা আগে শেখানো হয়েছে, এবার শেখানো হলো শুরু কোথা থেকে। ষোলোটি আরবি শব্দে আদেশ তিনটি: লড়াই করো, তারা যেন পায়, আর জেনে রেখো।"
+          },
+          {
+            "en": "Before anything else, this needs saying plainly. The command was given in a time of armies, and we read it as belonging to the campaigns this surah describes. It licenses nothing against any living person or community: no neighbour, no country, no people of another faith. The commentaries below name peoples of their own centuries, and those names are kept here as history. This reflection draws no ruling for the present from them, and it gives no reader a call to take up arms.",
+            "bn": "সবার আগে একটা কথা সোজাসুজি বলা দরকার। এ আদেশ দেওয়া হয়েছিল সেনাবাহিনী আর যুদ্ধের এক সময়ে। আমরা একে পড়ি এই সূরায় বর্ণিত অভিযানগুলোর আদেশ হিসেবে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না: কোনো প্রতিবেশী নয়, কোনো দেশ নয়, অন্য ধর্মের কোনো মানুষও নয়। নিচে তাফসীরকারেরা নিজেদের যুগের কিছু জাতির নাম নিয়েছেন। নামগুলো এখানে রাখা হলো ইতিহাস হিসেবে। এ লেখা সেখান থেকে বর্তমানের কোনো বিধান বের করছে না, আর কোনো পাঠককে অস্ত্র ধরতেও বলছে না।"
+          },
+          {
+            "en": "Ibn 'Ashur places it after Tabuk. Arabia had come under Islam, and its borders now touched Syria, where Christian Arabs lived under Roman rule. To him the verse is like a parting counsel that the campaigns should go on. It addresses those who believe and not the Prophet ﷺ, and he hears a hint in that: he ﷺ would lead no campaign after this, and his time was near. Perhaps, he adds, the closing words also console them for losing him.",
+            "bn": "ইবন আশূরের মতে এর সময় তাবুকের পরে। আরব তখন ইসলামের অধীনে, তার সীমানা গিয়ে ঠেকেছে শামে, যেখানে রোমান শাসনের নিচে খ্রিস্টান আরবরা বাস করত। তাঁর চোখে আয়াতটি যেন বিদায়ী অসিয়ত: অভিযান যেন চলতে থাকে। সম্বোধন করা হয়েছে মুমিনদের, নবী ﷺ-কে নয়। এতে তিনি একটা ইঙ্গিত পান: এরপর নবী ﷺ আর কোনো অভিযানে নেতৃত্ব দেবেন না, তাঁর সময় ঘনিয়ে এসেছে। ইবন আশূর আরও বলেন, শেষ কথাটিতে হয়তো তাঁকে হারানোর সান্ত্বনাও আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Near Was Measured By",
+          "bn": "কাছের মাপ কী দিয়ে"
+        },
+        "p": [
+          {
+            "en": "Yalunakum comes from a root of nearness; Tantawi's everyday example is sitting next to someone. At-Tabari measures the nearness by home: begin with those whose dwelling is closest, then the next closest, before the far. Al-Baghawi measures it twice, nearest in home and in lineage. Abu Hayyan calls nearness of place the apparent sense. Al-Alusi agrees: adding lineage goes against the apparent wording, he says, and limiting the verse to lineage is plainly weak.",
+            "bn": "ইয়ালূনাকুম এসেছে নৈকট্যের ধাতু থেকে। তানতাবীর দেওয়া রোজকার উদাহরণ হলো কারও পাশ ঘেঁষে বসা। তাবারী নৈকট্য মাপেন ঘর দিয়ে: যাদের বাস সবচেয়ে কাছে তাদের দিয়ে শুরু, তারপর তার পরের কাছের, দূরেরটা শেষে। বাগাভীর মাপ দুটি: ঘরের দিক থেকে কাছে, বংশের দিক থেকেও কাছে। আবু হাইয়ানের মতে জায়গার নৈকট্যই স্পষ্ট অর্থ। আলূসীও তা-ই মনে করেন: বংশকে জুড়ে দেওয়া শব্দের স্পষ্ট অর্থের বিপরীত, আর শুধু বংশে আটকে রাখার মতটি স্পষ্টতই দুর্বল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an keeps both measures and gives a reason for the second. This striving, it says, is carried out for those people's own well-being, so relatives come first in it as they come first in care, just as the Prophet ﷺ was told to warn his nearest kin. Al-Baydawi makes the same comparison in a line: the nearest have the better claim to compassion and to being set right. That is the two commentaries' own reasoning. The warning they compare it to was given in words, not with weapons, and it is told at 26:214.",
+            "bn": "মাআরিফুল কুরআন দুটি মাপই রাখে, আর দ্বিতীয়টির একটা কারণ দেয়। সেখানে বলা হয়, এই চেষ্টা আসলে ওই মানুষগুলোরই কল্যাণের জন্য। তাই যত্নে যেমন আত্মীয়রা আগে, এখানেও তারা আগে, যেমন নবী ﷺ-কে বলা হয়েছিল নিকটতম আত্মীয়দের সতর্ক করতে। বায়যাবী একই তুলনা টানেন এক লাইনে: সবচেয়ে কাছের মানুষেরাই মমতা ও সংশোধনের বেশি হকদার। এ যুক্তি এই দুই তাফসীরের নিজেদের। যে সতর্ক করার সঙ্গে তাঁরা তুলনা টানেন, তা করা হয়েছিল কথা দিয়ে, অস্ত্র দিয়ে নয়। ঘটনাটি আছে ২৬:২১৪-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Frontier Had Its Name",
+          "bn": "প্রতিটি সীমান্তের আলাদা নাম"
+        },
+        "p": [
+          {
+            "en": "So who were they? Ibn 'Abbas (RA), in al-Baghawi, answers with examples from around Madinah: the likes of Banu Qurayza, an-Nadir and Khaybar. At-Tabari says the people near those first addressed were the Romans, since they lived in Syria, and Syria was nearer to Madinah than Iraq. Ibn Zayd, whom at-Tabari quotes, says they were the Arabs the Prophet ﷺ was then fighting, and that 9:29, on the People of the Book, came after that.",
+            "bn": "তাহলে তারা কারা ছিল? বাগাভীর আনা কথায় ইবন আব্বাস (রাঃ) উদাহরণ দেন মদীনার আশপাশ থেকে: বনু কুরাইযা, বনু নাযীর, খায়বার ও এমন আরও। তাবারী বলেন, যাদের প্রথম সম্বোধন করা হয়েছিল তাদের কাছের লোক ছিল রোমানরা। কারণ তারা থাকত শামে, আর শাম ইরাকের চেয়ে মদীনার কাছে। তাবারীর উদ্ধৃত ইবন যায়দের মতে তারা সেই আরবরা, যাদের সঙ্গে নবী ﷺ-এর তখন লড়াই চলছিল। আহলে কিতাবকে নিয়ে ৯:২৯ এসেছে তার পরে।"
+          },
+          {
+            "en": "A later generation asked about its own frontiers. At-Tabari and az-Zamakhshari carry the order to later Muslim regions, each facing those nearest it; we record that as history, not a duty for today. At-Tabari has a report, through a man of Banu Tamim who is not named, that Ibn 'Umar (RA) was asked about fighting the Daylam, a people on a later frontier, and pointed him to the Romans instead. Al-Hasan took the verse to mean the Romans and the Daylam, and Ibn 'Atiyya explains that he meant in his own time. Qatada named nobody: the nearest, then the nearest. Al-Qurtubi calls that the apparent sense of the verse.",
+            "bn": "পরের প্রজন্ম প্রশ্ন করেছে নিজেদের সীমান্ত নিয়ে। তাবারী ও যামাখশারী আদেশটিকে পরের সময়ের মুসলিম অঞ্চলগুলোর জন্যও ধরেছেন, প্রত্যেকে তার সবচেয়ে কাছের শত্রুর মুখোমুখি। আমরা কথাটি ইতিহাস হিসেবে জানাচ্ছি, এখান থেকে আজকের জন্য কোনো দায়িত্ব বের করছি না। তাবারী বনু তামীমের এক লোকের সূত্রে একটি বর্ণনা আনেন, লোকটির নাম সেখানে নেই। ইবন উমর (রাঃ)-কে দায়লামদের সঙ্গে লড়াইয়ের কথা জিজ্ঞেস করা হয়েছিল, যারা ছিল পরের যুগের এক সীমান্তের জাতি। তিনি তাকে রোমানদের দিকে যেতে বলেন। হাসানের মতে আয়াতে রোমান ও দায়লামদের কথা বলা হয়েছে। ইবন আতিয়্যা বুঝিয়ে দেন, হাসান বলছিলেন তাঁর নিজের সময়ের কথা। কাতাদা কারও নাম নেননি: যে সবচেয়ে কাছে, তারপর যে কাছে। কুরতুবীর মতে আয়াতের স্পষ্ট অর্থ এটাই।"
+          },
+          {
+            "en": "Read side by side, these answers look less like a quarrel over one people than like several men, each looking out from his own border. That is this article's observation, not a commentator's. The names changed as the borders did. They belong to those years, so none of them can be lifted out of the books and laid on a people living now.",
+            "bn": "উত্তরগুলো পাশাপাশি রাখলে একটা জাতি নিয়ে ঝগড়া মনে হয় না। মনে হয় কয়েকজন মানুষ যার যার সীমান্তে দাঁড়িয়ে সামনে তাকাচ্ছেন। এ পর্যবেক্ষণ এই লেখার নিজের, কোনো তাফসীরকারের নয়। সীমানা বদলেছে, সঙ্গে নামও বদলেছে। নামগুলো সেই বছরগুলোর। তাই বই থেকে তুলে এনে আজকের কোনো জাতির গায়ে এর একটিও বসানো যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A First Step, or Guidance",
+          "bn": "শুরুর ধাপ, নাকি পথনির্দেশ"
+        },
+        "p": [
+          {
+            "en": "When did it come down? Al-Qurtubi relays from al-Hasan that it came before the Prophet ﷺ was commanded to fight the idolaters, as one of the gradual steps. Ar-Razi reports the same view with its conclusion: 9:36, which speaks of fighting the idolaters all together, later abrogated it. Ibn 'Atiyya finds the early date weak, because this verse is among the last revealed. Ar-Razi says the exacting scholars denied any abrogation: once the general command stood, this verse guided them to the sounder way of carrying it out.",
+            "bn": "আয়াতটি কখন নাযিল হয়? কুরতুবী হাসানের মত আনেন: নবী ﷺ-কে মুশরিকদের সঙ্গে লড়াইয়ের আদেশ দেওয়ার আগে এটি এসেছিল, ধাপে ধাপে এগোনোর একটি ধাপ হিসেবে। রাযী একই মত তার পরিণতিসহ জানান: মুশরিকদের সবার সঙ্গে লড়াইয়ের কথা বলা ৯:৩৬ পরে একে রহিত করেছে। ইবন আতিয়্যার কাছে এত আগের সময় দুর্বল, কারণ আয়াতটি শেষের দিকে নাযিল হওয়া আয়াতগুলোর একটি। রাযী বলেন, গভীর গবেষক আলেমরা রহিত হওয়ার কথা মানেননি। সাধারণ আদেশটি আসার পর এ আয়াত তা পালনের আরও সঠিক পথ দেখিয়েছে।"
+          },
+          {
+            "en": "Another setting is mentioned. Az-Zajjaj passes on, as something said, that the Prophet ﷺ sometimes went past a nearer enemy to reach another, so as to be held in greater awe, and was then told to fight those nearest, so that others would follow that practice. He names nobody for it, and the commentaries read here give it no chain, so this reflection claims no occasion of revelation.",
+            "bn": "আরও একটি পটভূমির কথা আসে। যাজ্জাজ 'বলা হয়েছে' বলে জানান, নবী ﷺ কখনো কখনো কাছের শত্রুকে পাশ কাটিয়ে অন্য শত্রুর দিকে যেতেন, যাতে তাঁর প্রভাব আরও বেশি পড়ে। পরে তাঁকে কাছের শত্রুর সঙ্গেই লড়তে বলা হলো, যাতে অন্যরাও এই নিয়ম অনুসরণ করে। কথাটি কার, তা তিনি বলেন না, আর এখানে পড়া তাফসীরগুলোতে এর কোনো সনদ নেই। তাই এ লেখা নাযিলের নির্দিষ্ট কোনো প্রেক্ষাপট দাবি করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Begin With the Nearest",
+          "bn": "সবচেয়ে কাছের থেকে শুরু কেন"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi gives eight reasons for the order, and most of them are the practical reckoning of armies. Everyone cannot be faced at once. A short road costs less. Passing over a nearer enemy leaves the families at home exposed. Tantawi adds a purpose: fighting was prescribed to make the call to Islam secure, so they began with those beside them, to be safe from their harm. None of this speaks to a single reader about the people next door; that remark is this article's own.",
+            "bn": "এই ক্রমের পক্ষে রাযী আটটি কারণ দেন, বেশির ভাগই সেনাবাহিনীর বাস্তব হিসাব। সবার মুখোমুখি একসঙ্গে হওয়া যায় না। কাছের পথে খরচ কম। কাছের শত্রুকে ফেলে এগিয়ে গেলে ঘরে থাকা পরিবার বিপদে পড়ে। তানতাবী একটা উদ্দেশ্যও যোগ করেন: লড়াইয়ের বিধান এসেছে ইসলামের দাওয়াতকে নিরাপদ করতে। তাই তারা পাশের লোকদের দিয়ে শুরু করেছিল, যাতে তাদের ক্ষতি থেকে বাঁচা যায়। এর কোনোটাই একা একজন পাঠককে তার পাশের বাড়ির মানুষ নিয়ে কিছু বলছে না। এ মন্তব্য এই লেখার নিজের।"
+          },
+          {
+            "en": "Not everyone took the order as absolute. As-Sa'di says the wording is general but is limited by benefit: it gives way where the good lies in a different order, and the kinds of benefit are very many. At-Tabari relays a quieter reading from Abu 'Amr and Sa'id ibn 'Abd al-'Aziz: let each people keep watch at the posts and forts nearest them. In this article's own words, that is the nearness of a guard to his own wall.",
+            "bn": "সবাই এই ক্রমকে অটল নিয়ম ধরেননি। সা'দী বলেন, কথাটা সাধারণ, তবে কল্যাণের বিচারে তা সীমিত: কল্যাণ অন্য কোনো ক্রমে থাকলে এ ক্রম আর খাটে না, আর কল্যাণের ধরন অনেক। আবু আমর ও সাঈদ ইবন আবদুল আযীযের একটা শান্ত পাঠ আনেন তাবারী: প্রত্যেক জনগোষ্ঠী তার কাছের চৌকি ও দুর্গে পাহারা দিক। এই লেখার নিজের ভাষায়, এ নৈকট্য নিজের দেয়ালের কাছে এক পাহারাদারের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Let Them Find It in You",
+          "bn": "তোমাদের মধ্যেই যেন পায়"
+        },
+        "p": [
+          {
+            "en": "The second command has an odd shape: let them find. Al-Alusi compares it to saying, let me not see you here, which is really an order to the listener. The believers are being told to have a quality until others meet it in them. Ibn 'Ashur adds that nothing is found unless it shows and is felt, so the wording presses harder than a plain be firm. He links the emphasis to the strength of the enemy he takes to be meant, the Christian Arabs and the Romans behind them.",
+            "bn": "দ্বিতীয় আদেশের গড়ন একটু অন্যরকম: তারা যেন পায়। আলূসী একে মেলান 'তোমাকে যেন এখানে না দেখি' কথাটির সঙ্গে, যা আসলে শ্রোতাকেই দেওয়া আদেশ। মুমিনদের বলা হচ্ছে এমন এক গুণ নিজেদের মধ্যে রাখতে, যা অন্যরা সামনে এলে টের পাবে। ইবন আশূর যোগ করেন, কোনো কিছু প্রকাশ না পেলে, অনুভব করা না গেলে তা পাওয়া যায় না। তাই সোজাসুজি 'দৃঢ় হও' বলার চেয়ে এ কথার জোর বেশি। তাঁর মতে এখানে বলা হচ্ছে খ্রিস্টান আরব আর তাদের পেছনের রোমানদের কথা। সেই শত্রু শক্তিশালী ছিল বলেই কথায় এত জোর।"
+          },
+          {
+            "en": "And what is ghilza? At-Tabari says strength against them. Ibn 'Abbas (RA), in al-Wahidi, says courage. Al-Hasan, in al-Baghawi, says patience in striving against them. Muqatil places it in speech. Az-Zamakhshari's is the hardest list: boldness, endurance in fighting, intense enmity and severity in battle. Abu Hayyan notes that the word properly describes bodies, and is borrowed here for strength in war. Its root comes in thirteen places in the Qur'an, but this noun only here.",
+            "bn": "গিলযাহ তাহলে কী? তাবারী বলেন, তাদের বিরুদ্ধে শক্ত থাকা। ওয়াহিদীর আনা কথায় ইবন আব্বাস (রাঃ) বলেন, সাহস। বাগাভীর উদ্ধৃতিতে হাসান বলেন, তাদের বিরুদ্ধে জিহাদে ধৈর্য। মুকাতিল একে রাখেন কথায়। যামাখশারীর তালিকাটি সবচেয়ে কঠিন: সাহসিকতা, লড়াইয়ে টিকে থাকা, তীব্র শত্রুতা আর যুদ্ধের ময়দানে কঠোরতা। আবু হাইয়ান জানান, শব্দটি আসলে শরীরের বর্ণনা, এখানে ধার নেওয়া হয়েছে যুদ্ধের শক্তি বোঝাতে। এর ধাতু কুরআনে এসেছে তেরো জায়গায়, কিন্তু এই বিশেষ্যটি শুধু এখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Firmness Ends",
+          "bn": "দৃঢ়তার সীমা যেখানে"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi will not let the word stand alone. The matter is not uniform, he writes: at times it needs gentleness and at times force, and keeping to harshness only is not allowed, because it drives people off and scatters them. He hears this in the wording itself. To say they should find some harshness in you, if they searched your character, makes sense only of someone whose usual state is mercy and kindness.",
+            "bn": "রাযী শব্দটিকে একা দাঁড়াতে দেন না। তিনি লেখেন, ব্যাপারটা সব সময় এক রকম নয়। কখনো দরকার নম্রতা, কখনো কঠোরতা। শুধু কঠোরতা ধরে বসে থাকা জায়েয নয়, কারণ তাতে মানুষ দূরে সরে যায়, ছত্রভঙ্গ হয়ে পড়ে। আয়াতের শব্দের মধ্যেই তিনি এ কথা শোনেন। তোমাদের স্বভাব খুঁজে দেখলে তারা যেন কিছুটা কঠোরতাও পায়, এমন কথা কেবল তাকেই মানায়, যার বেশির ভাগ অবস্থা দয়া ও মমতার।"
+          },
+          {
+            "en": "Then he marks the border. This harshness concerns only what touches the call to the religion, whether by proof or by fighting. In buying and selling, in sitting together and eating together, he says, no. Another verse, 60:8, does not forbid kindness and fairness toward those who did not fight the believers over religion; the views on it are in its own article. How al-Qurtubi keeps harshness out of the tongue is told at 9:73. So, in this article's own words, rudeness to a shopkeeper or a neighbour of another faith finds no cover here.",
+            "bn": "এরপর তিনি সীমানা টেনে দেন। এই কঠোরতা শুধু সেখানে, যা দ্বীনের দাওয়াতের সঙ্গে জড়িত, তা দলিল দিয়ে হোক বা লড়াই দিয়ে। বেচাকেনায়, একসঙ্গে বসায়, একসঙ্গে খাওয়ায়? তিনি বলেন, না। আরেকটি আয়াত, ৬০:৮, দ্বীনের কারণে যারা মুমিনদের সঙ্গে লড়েনি তাদের প্রতি সদাচরণ ও ন্যায়বিচার নিষেধ করে না। এ নিয়ে মতগুলো আছে সেই আয়াতের আলোচনায়। কুরতুবী কীভাবে কঠোরতাকে জিহ্বা থেকে দূরে রাখেন, তা আছে ৯:৭৩-এ। তাই এ লেখার নিজের ভাষায়: অন্য ধর্মের দোকানদার বা প্রতিবেশীর সঙ্গে রূঢ় আচরণের কোনো আড়াল এ আয়াতে নেই।"
+          },
+          {
+            "en": "Even the campaigns had rules. A general narration in Sahih Muslim (1731), from Buraydah (RA) and not attached to this verse, tells what the Prophet ﷺ said when he appointed a commander. He charged him to fear Allah and to be good to the Muslims with him. Then, among his orders for the fighting, he forbade stealing from the spoils, breaking pledges, mutilating bodies and killing children. Another part of it is quoted at 9:97. Taqwa came first in that instruction, as it comes last in our verse. None of the commentaries read here quotes a graded hadith as the explanation of this verse.",
+            "bn": "অভিযানেরও নিয়ম ছিল। সহীহ মুসলিমে (১৭৩১) বুরাইদা (রাঃ)-এর একটি সাধারণ বর্ণনা আছে, এ আয়াতের সঙ্গে যুক্ত নয়। কাউকে সেনাপতি বানালে নবী ﷺ কী বলতেন, সেখানে তা এসেছে। তিনি তাঁকে আল্লাহকে ভয় করতে আর সঙ্গের মুসলমানদের সঙ্গে ভালো ব্যবহার করতে বলতেন। তারপর লড়াইয়ের নির্দেশের মধ্যে নিষেধ করতেন গনীমতের মাল চুরি করতে, অঙ্গীকার ভাঙতে, লাশ বিকৃত করতে আর শিশু হত্যা করতে। বর্ণনাটির আরেক অংশ উদ্ধৃত আছে ৯:৯৭-এ। সেই নির্দেশে তাকওয়ার কথা ছিল সবার আগে, আমাদের আয়াতে তা সবার শেষে। এখানে পড়া কোনো তাফসীর আয়াতটির ব্যাখ্যা হিসেবে মান উল্লেখ করা কোনো হাদীস আনে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taqwa Has the Last Word",
+          "bn": "শেষ কথাটি তাকওয়ার"
+        },
+        "p": [
+          {
+            "en": "Wa-'lamu anna Allaha ma'a al-muttaqin: and know that Allah is with those who have taqwa. The same words close 2:194 and 9:36, which also speak of fighting. At-Tabari explains: be certain that Allah is with you if you fear Him by doing what He made binding and avoiding disobedience. As-Sa'di says help comes down in the measure of taqwa. Abu Hayyan says the clause shows what must move a person to fight and be firm: taqwa, and not booty, pride or a display of bravery. So the promise is a limit too, in this article's own words: whoever breaks a pledge or harms a child cannot claim it.",
+            "bn": "ওয়া'লামূ আন্নাল্লাহা মা'আল মুত্তাকীন: আর জেনে রেখো, আল্লাহ মুত্তাকীদের সঙ্গে আছেন। একই কথায় শেষ হয়েছে ২:১৯৪ ও ৯:৩৬, সেখানেও লড়াইয়ের প্রসঙ্গ। তাবারীর ব্যাখ্যা: নিশ্চিত জেনো, আল্লাহ তোমাদের সঙ্গে আছেন, যদি তাঁর ফরয আদায় করে আর নাফরমানি এড়িয়ে তাঁকে ভয় করো। সা'দী বলেন, সাহায্য নামে তাকওয়ার পরিমাণ অনুযায়ী। আবু হাইয়ানের মতে এ কথা দেখিয়ে দেয়, লড়াই আর দৃঢ়তার পেছনে কী থাকা চাই: তাকওয়া। গনীমত নয়, গর্ব নয়, বীরত্ব দেখানোও নয়। তাই এই লেখার নিজের ভাষায়, এ প্রতিশ্রুতি একটা সীমাও: যে অঙ্গীকার ভাঙে বা শিশুর ক্ষতি করে, সে এর দাবিদার হতে পারে না।"
+          },
+          {
+            "en": "Abu as-Su'ud leaves two meanings open: those who have taqwa are either the people addressed, or all such people, with these among the first. Ibn 'Atiyya passes on a saying from one of the Companions, whom he does not name: you fight people only with your deeds. Ibn Kathir turns the clause on Muslims themselves. Their later kings fell into desires and disputes and were busy with one another, he writes, and help came to a king only in the measure of his obedience to Allah and his reliance on Him.",
+            "bn": "আবুস সুঊদ দুটি অর্থ খোলা রাখেন: মুত্তাকী মানে হয় যাদের সম্বোধন করা হয়েছে তারা, নয়তো সব মুত্তাকী, আর এরা তাদের প্রথম সারিতে। ইবন আতিয়্যা একজন সাহাবীর কথা আনেন, তাঁর নাম বলেন না: তোমরা মানুষের সঙ্গে লড়ো কেবল তোমাদের আমল দিয়ে। আয়াতের এই শেষ কথা দিয়ে ইবন কাসীর মাপেন মুসলমানদের নিজেদেরই। তিনি লেখেন, পরের যুগের বাদশাহরা খেয়ালখুশি আর মতবিরোধে জড়িয়ে একে অন্যকে নিয়ে ব্যস্ত হয়ে পড়েন। আর কোনো বাদশাহ সাহায্য পেয়েছেন শুধু ততটুকুই, যতটুকু তিনি আল্লাহর আনুগত্য করেছেন আর তাঁর উপর ভরসা রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Nearest Work First",
+          "bn": "আগে হাতের কাছের কাজ"
+        },
+        "p": [
+          {
+            "en": "What is left for a reader far from any of those campaigns? Ar-Razi opens a door when he says that in calling people to what is right, the one who is present comes before a journey to distant lands. The rest is this article's own reflection. My nearest work is the prayer I keep delaying, the promise made at home, the apology owed to someone in the next room. It is easier to be strict about people I will never meet.",
+            "bn": "সেই অভিযানগুলো থেকে বহু দূরের একজন পাঠকের জন্য তাহলে কী থাকে? রাযী একটা দরজা খুলে দেন। তিনি বলেন, সৎকাজের আদেশেও দূর দেশে যাওয়ার আগে আসে সামনে থাকা মানুষটি। বাকিটুকু এ লেখার নিজের ভাবনা। আমার সবচেয়ে কাছের কাজ হয়তো এগুলোই: যে নামায পিছিয়েই যাচ্ছি, ঘরে দেওয়া যে কথাটা রাখা হয়নি, পাশের ঘরের মানুষটার কাছে যে মাফ চাওয়া বাকি। যাদের সঙ্গে কোনো দিন দেখা হবে না, তাদের ব্যাপারে কড়া হওয়া অনেক সহজ।"
+          },
+          {
+            "en": "The other two commands can be turned inward as well, again as our own reflection. Firmness can be something my excuses find in me when they come asking for another day. And when anger wants to borrow this verse, its last sentence is there to stop it. Allah did not say that He is with the harsh. He said that He is with those who have taqwa, and that is a company anyone can ask to join tonight.",
+            "bn": "বাকি দুটি আদেশও নিজের দিকে ফেরানো যায়। এটাও আমাদের নিজেদের ভাবনা। আমার অজুহাতগুলো যখন আরেকটা দিন সময় চাইতে আসে, তারা যেন আমার মধ্যে দৃঢ়তা পায়। আর রাগ যখন এ আয়াত ধার নিতে চায়, শেষ বাক্যটাই তাকে থামিয়ে দেয়। আল্লাহ বলেননি যে তিনি রূঢ় মানুষদের সঙ্গে আছেন। তিনি বলেছেন, তিনি মুত্তাকীদের সঙ্গে আছেন। সেই দলে শামিল হওয়ার দোয়া যে কেউ আজ রাতেই করতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "9:124": {
     "sections": [
       {

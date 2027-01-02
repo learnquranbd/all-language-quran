@@ -82577,6 +82577,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take the warning to heart while you can still turn back, ask Allah firmly for mercy, and leave what He has kept with Himself, and everyone's final end, to Him.",
     "lessonBn": "ফেরার সময় থাকতেই সতর্কবাণীটা মনে নিন, দৃঢ়ভাবে আল্লাহর রহমত চান। আর যা তিনি নিজের কাছে রেখেছেন, সেটা আর প্রত্যেকের শেষ পরিণতি তাঁর হাতেই ছেড়ে দিন।"
+  },
+  "9:123": {
+    "reflectionEn": "This is a command from a time of war, given to the believers around the Messenger ﷺ, and it is not mine to aim at anyone today, least of all a neighbour. What I can carry from it is its shape. It begins with what is near before what is far. It asks for a firmness that can be felt, not one that is only talked about. And it ends with taqwa: know that Allah is with those who are mindful of Him. I often do the reverse. I have strong opinions about distant things and leave the duty at my own door undone. I am hard on the people at home and soft on my own excuses. Which of these would taqwa turn around today?",
+    "reflectionBn": "এ আদেশ এক যুদ্ধের সময়ের, দেওয়া হয়েছিল রাসূল ﷺ-এর পাশের মুমিনদের। আজকের কারও দিকে এ আয়াত তাক করার অধিকার আমার নেই, প্রতিবেশীর দিকে তো নয়ই। আমি নিতে পারি এর গড়নটুকু। এখানে দূরের আগে কাছের কথা। এখানে এমন দৃঢ়তা চাওয়া হয়েছে যা টের পাওয়া যায়, শুধু মুখে বলা দৃঢ়তা নয়। আর কথা শেষ হয় তাকওয়ায়: জেনে রেখো, আল্লাহ মুত্তাকীদের সঙ্গে আছেন। আমি প্রায়ই উল্টোটা করি। দূরের বিষয়ে আমার জোরালো মত থাকে, অথচ নিজের দরজার কাছের কর্তব্য পড়ে থাকে। ঘরের মানুষের সঙ্গে আমি শক্ত, নিজের অজুহাতের বেলায় নরম। তাকওয়া আজ এর কোনটাকে ঘুরিয়ে দিত?",
+    "pointsEn": [
+      "Which duty is nearest to me right now, and what far-off matter am I using to avoid it?",
+      "Where in my life is firmness only something I say, and not something anyone could find in me?",
+      "With whom have I been harsh this week where nothing in my religion asked for it?",
+      "When I take a hard stand, is it for Allah, or for pride and for being seen as brave?",
+      "Is there a neighbour who thinks differently from me and is still owed my kindness and fairness?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে আমার সবচেয়ে কাছের কর্তব্য কোনটা? আর দূরের কোন বিষয় নিয়ে ব্যস্ত থেকে আমি সেটা এড়িয়ে যাচ্ছি?",
+      "জীবনের কোথায় আমার দৃঢ়তা শুধু মুখের কথা, কেউ খুঁজলে আমার ভেতরে পাবে না?",
+      "এ সপ্তাহে কার সঙ্গে আমি রূঢ় হয়েছি, যেখানে আমার দ্বীন তা চায়নি?",
+      "আমি যখন শক্ত অবস্থান নিই, তা কি আল্লাহর জন্য, নাকি অহংকার আর সাহসী বলে পরিচিত হওয়ার জন্য?",
+      "এমন কোনো প্রতিবেশী কি আছেন, যিনি আমার মতো ভাবেন না, তবু আমার কাছে সদাচরণ ও ন্যায্য ব্যবহার পাওনা?"
+    ],
+    "lessonEn": "Begin with the duty nearest to you, be firm with your own excuses, and hold on to taqwa, because He is with those who have it.",
+    "lessonBn": "সবচেয়ে কাছের কর্তব্য দিয়ে শুরু করুন, নিজের অজুহাতের সঙ্গে দৃঢ় হোন, আর তাকওয়া ধরে রাখুন। কারণ যাদের তাকওয়া আছে, আল্লাহ তাদের সঙ্গেই আছেন।"
   }
 };
 
