@@ -159,6 +159,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "64:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Maker Behind Both Answers",
+          "bn": "দুই সাড়ার পেছনে এক স্রষ্টা"
+        },
+        "p": [
+          {
+            "en": "Huwa alladhi khalaqakum fa-minkum kafirun wa minkum mu'min, wallahu bima ta'maluna basir: it is He who created you, and among you is a disbeliever, and among you is a believer, and Allah sees what you do. The verse has eleven Arabic words in three steps. First comes one act of Allah, creating. Then come two kinds of people, each introduced by minkum, among you. Last comes a sentence about deeds, with Allah as the One who sees them.",
+            "bn": "হুয়াল্লাযী খালাকাকুম ফামিনকুম কাফিরুওঁ ওয়া মিনকুম মু'মিন, ওয়াল্লাহু বিমা তা'মালূনা বাসীর: তিনিই তোমাদের সৃষ্টি করেছেন, অতঃপর তোমাদের মধ্যে কেউ কাফির, কেউ মুমিন, আর তোমরা যা করো আল্লাহ তা দেখেন। আরবিতে ১১টি শব্দ, আর তাতে তিনটি ধাপ। প্রথমে আল্লাহর একটি কাজ: সৃষ্টি করা। তারপর দুই ধরনের মানুষ, দুজনের আগেই আছে মিনকুম, তোমাদের মধ্যে। সবশেষে আমলের কথা, যা আল্লাহ দেখছেন।"
+          },
+          {
+            "en": "Four verses of the Qur'an open with the same three words, huwa alladhi khalaqakum. In 6:2 the next words are of clay, in 7:189 of a single soul, in 40:67 of dust. Here no material is named. The sentence goes straight from being created to how the created respond. The comparison is this reflection's own. At-Tabari hears the address as wide as it can be, O people, so the you that was created is the same you that is then found to hold both the one who denies and the one who believes.",
+            "bn": "হুয়াল্লাযী খালাকাকুম, এই তিনটি শব্দ দিয়ে কুরআনের চারটি আয়াত শুরু হয়েছে। ৬:২ আয়াতে এর পরেই আসে মাটির কথা, ৭:১৮৯ আয়াতে একটি প্রাণের কথা, ৪০:৬৭ আয়াতে ধূলিমাটির কথা। এখানে কোনো উপাদানের নাম নেই। সৃষ্টির কথা বলেই বাক্যটি চলে যায় সৃষ্ট মানুষ কী সাড়া দিল সেদিকে। তুলনাটা এ লেখার নিজের। তাবারীর ব্যাখ্যায় সম্বোধনটা সবার জন্য: হে মানুষ। তাই যাদের সৃষ্টি করা হলো, তাদেরই মধ্যে পাওয়া যায় অস্বীকারকারীকেও, ঈমানদারকেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Denier Denies",
+          "bn": "অস্বীকারকারী কী অস্বীকার করে"
+        },
+        "p": [
+          {
+            "en": "Kafir and mu'min stand here without an object. The verse does not say disbeliever in what, or believer in what. At-Tabari fills the gap from the words just before. Among you, he writes, is one who disbelieves in his Creator and in the fact that He created him; and among you is one who affirms Him and is certain that He is his Creator and Maker. On this gloss the first half of the verse states a fact, and the second half tells us that people part ways over that very fact.",
+            "bn": "কাফির আর মুমিন, শব্দ দুটো এখানে একা দাঁড়িয়ে আছে। কিসে অবিশ্বাস, কিসে বিশ্বাস, আয়াত তা খুলে বলে না। তাবারী সেই ফাঁক ভরেন ঠিক আগের কথা দিয়ে। তিনি লেখেন, তোমাদের মধ্যে কেউ তার স্রষ্টাকে অস্বীকার করে, আর তিনি যে তাকে সৃষ্টি করেছেন তা-ও অস্বীকার করে। আবার তোমাদের মধ্যে কেউ তাঁকে সত্য বলে মানে, নিশ্চিত জানে যে তিনিই তার স্রষ্টা ও নির্মাতা। এ ব্যাখ্যায় আয়াতের প্রথম অংশ একটা সত্য জানায়, আর দ্বিতীয় অংশ বলে, ঠিক সেই সত্যকে ঘিরেই মানুষ দুই দিকে গেছে।"
+          },
+          {
+            "en": "Al-Baghawi records a reading close to this one among others, introduced only with it is said. Al-Muyassar words the matter more widely. Some of you, it says, deny His right to be worshipped, and some of you affirm Him and act by His law. At-Tabari keeps the eye on who made us; al-Muyassar moves it to who is worshipped, and adds practice to belief. The second also prepares the ear for the last part of the verse, which is about what people do.",
+            "bn": "বাগাভী অন্য কয়েকটি মতের সঙ্গে এর কাছাকাছি একটি ব্যাখ্যাও আনেন, শুধু 'বলা হয়' বলে। মুয়াসসারের কথা আরেকটু ছড়ানো: তোমাদের কেউ তাঁর ইবাদতের হককে অস্বীকার করে, আর কেউ তাঁকে সত্য বলে মানে ও তাঁর শরীয়ত অনুযায়ী আমল করে। তাবারী নজর রাখেন, কে আমাদের বানিয়েছেন সেদিকে। মুয়াসসার নিয়ে যায় ইবাদত কার জন্য সেদিকে, আর বিশ্বাসের সঙ্গে আমলকেও জুড়ে দেয়। মুয়াসসারের কথা আয়াতের শেষ অংশের জন্য কানও তৈরি করে দেয়, যেখানে প্রসঙ্গ মানুষের কাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pause After 'Created You'",
+          "bn": "'সৃষ্টি করেছেন' বলে একটু থামা"
+        },
+        "p": [
+          {
+            "en": "How does the creating relate to the two kinds of people? One answer turns on where the sentence rests. A group of scholars, in al-Qurtubi and al-Baghawi, say that Allah created the creation, and then they disbelieved and believed. For them, al-Qurtubi explains, the statement is complete at He created you, and what follows describes people by what they themselves do. They compare 24:45: Allah created every creature from water, and some of them walk on their bellies. Allah created them, and the walking is their act.",
+            "bn": "সৃষ্টির সঙ্গে এই দুই ধরনের মানুষের সম্পর্ক কী? একটা উত্তর নির্ভর করে বাক্যটা কোথায় গিয়ে থামে তার উপর। কুরতুবী ও বাগাভী একদল আলেমের কথা আনেন: আল্লাহ সৃষ্টিকে সৃষ্টি করেছেন, তারপর তারা কুফরি করেছে, ঈমান এনেছে। কুরতুবী বুঝিয়ে বলেন, তাঁদের মতে 'তিনি তোমাদের সৃষ্টি করেছেন' পর্যন্ত এসে কথা পূর্ণ হয়ে যায়। পরের অংশ মানুষের পরিচয় দেয় তাদের নিজেদের কাজ দিয়ে। তাঁরা তুলনা করেন ২৪:৪৫ আয়াতের সঙ্গে: আল্লাহ সব প্রাণী পানি থেকে সৃষ্টি করেছেন, তাদের কেউ পেটে ভর দিয়ে চলে। সৃষ্টি করেছেন আল্লাহ, আর চলাটা তাদের কাজ।"
+          },
+          {
+            "en": "Al-Qurtubi says al-Husayn ibn al-Fadl chose this view, and gives his reasoning: had Allah created them as believers and disbelievers, He would not have described them by their own act in saying among you is a disbeliever and among you is a believer. Those who hold it also bring the hadith that every child is born upon the fitra, worded at 7:172. Ma'arif al-Qur'an reads along the same line. The particle fa, it says, marks one thing after another: there were no disbelievers when creation began, and the division came later, through the free will and choice Allah gave.",
+            "bn": "কুরতুবী বলেন, হুসাইন ইবনুল ফাদল এ মতটিই বেছে নিয়েছেন। তাঁর যুক্তি, আল্লাহ যদি তাদের মুমিন ও কাফির করেই সৃষ্টি করতেন, তাহলে 'তোমাদের কেউ কাফির, কেউ মুমিন' বলে তাদের নিজেদের কাজ দিয়ে তাদের পরিচয় দিতেন না। এ মতের লোকেরা সেই হাদীসও আনেন, যাতে আছে প্রতিটি শিশু ফিতরার উপর জন্মায়। হাদীসটির ভাষা আছে ৭:১৭২ আয়াতের আলোচনায়। মাআরিফুল কুরআনের ব্যাখ্যাও এই ধারার। সেখানে বলা হয়েছে, ফা অক্ষরটি বোঝায় একটার পরে আরেকটা ঘটা। সৃষ্টির শুরুতে কোনো কাফির ছিল না। ভাগটা এসেছে পরে, আল্লাহর দেওয়া স্বাধীন ইচ্ছা ও পছন্দের পথ ধরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known and Willed Beforehand",
+          "bn": "আগে থেকেই তাঁর জ্ঞানে, ইচ্ছায়"
+        },
+        "p": [
+          {
+            "en": "Another answer begins from Allah's knowledge and will. Al-Qurtubi and al-Baghawi both report from Ibn 'Abbas (RA) that Allah created the children of Adam as believer and disbeliever, and will bring them back so on the Day of Resurrection. The reflection on 7:29 follows that saying further. Ibn Kathir explains the verse in this direction: He created you with this description and willed it for you, so there must be a believer and a disbeliever, and He sees who deserves guidance and who deserves to be left astray.",
+            "bn": "আরেক উত্তরের শুরু আল্লাহর জ্ঞান আর ইচ্ছা থেকে। কুরতুবী ও বাগাভী দুজনেই ইবন আব্বাস (রাঃ)-এর কথা আনেন: আল্লাহ আদমসন্তানকে মুমিন ও কাফির হিসেবে সৃষ্টি করেছেন, আর কিয়ামতের দিন সেভাবেই ফিরিয়ে আনবেন। কথাটির বিস্তারিত আলোচনা আছে ৭:২৯ আয়াতে। ইবন কাসীর আয়াতটি এদিক থেকেই বোঝান। তিনিই তোমাদের এই বৈশিষ্ট্যে সৃষ্টি করেছেন আর তোমাদের জন্য তা চেয়েছেন, তাই মুমিনও থাকবে, কাফিরও থাকবে। কে হেদায়েতের যোগ্য আর কে পথহারা থাকার যোগ্য, তা তিনি দেখেন।"
+          },
+          {
+            "en": "Several narrations are set beside the verse on this side. Al-Baghawi brings, through al-Bukhari, Anas's (RA) report of the angel placed over the womb, who asks what is to be written for the child (Bukhari 6595). The reflection on 79:5 quotes it from another place in the same Sahih. He also cites the hadith about the boy in the story of al-Khidr (AS), which belongs to 18:80. At-Tabari's only report here, on the same subject as the angel's, is in the words of Abu Dharr (RA), not raised to the Prophet ﷺ; he adds no judgement on it, so it is only mentioned.",
+            "bn": "এ পক্ষে আয়াতের পাশে কয়েকটি বর্ণনাও রাখা হয়েছে। বাগাভী বুখারীর সূত্রে আনাস (রাঃ)-এর হাদীস আনেন: মাতৃগর্ভের দায়িত্বে এক ফেরেশতা আছেন, শিশুটির জন্য কী লেখা হবে তিনি তা জিজ্ঞেস করেন (বুখারী ৬৫৯৫)। ৭৯:৫ আয়াতের আলোচনায় একই সহীহর অন্য জায়গা থেকে হাদীসটি উদ্ধৃত আছে। খিযির (আঃ)-এর কাহিনির সেই বালকের হাদীসও তিনি আনেন, যার জায়গা ১৮:৮০ আয়াতে। তাবারী এখানে একটিমাত্র বর্ণনা এনেছেন, বিষয় ওই ফেরেশতারই কথা। কথাগুলো আবু যর (রাঃ)-এর নিজের, নবী ﷺ পর্যন্ত পৌঁছানো নয়। তাবারী এর মান নিয়ে কিছু বলেননি, তাই এখানে শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Act That Stays Yours",
+          "bn": "কাজটা তবু মানুষেরই"
+        },
+        "p": [
+          {
+            "en": "A third voice tries to keep both sides in one sentence. Az-Zajjaj, as al-Qurtubi relays him, says that Allah created the disbeliever, and his disbelief is his own act and earning, although Allah is the Creator of disbelief; and He created the believer, and his faith is his own act and earning, although Allah is the Creator of faith. The disbeliever chooses disbelief after being created, because Allah had decreed that for him and known it of him. Al-Qurtubi calls this the best view and says the imams and most of the community hold it.",
+            "bn": "তৃতীয় একটি কণ্ঠ দুই দিককে এক বাক্যে ধরে রাখতে চায়। কুরতুবীর বর্ণনায় যাজ্জাজ বলেন, আল্লাহ কাফিরকে সৃষ্টি করেছেন, আর তার কুফরি তার নিজের কাজ ও অর্জন, যদিও কুফরির স্রষ্টাও আল্লাহ। তিনি মুমিনকে সৃষ্টি করেছেন, আর তার ঈমান তার নিজের কাজ ও অর্জন, যদিও ঈমানের স্রষ্টাও আল্লাহ। আল্লাহ সৃষ্টি করার পর কাফির নিজেই কুফরি বেছে নেয়, কারণ আল্লাহ তার জন্য তা নির্ধারণ করেছেন ও তার সম্পর্কে তা জেনেছেন। কুরতুবীর মতে এটিই সবচেয়ে সুন্দর মত, আর ইমামগণ ও উম্মতের অধিকাংশ এর উপর।"
+          },
+          {
+            "en": "Al-Baghawi closes his comment in nearly the same words: each of the two has an earning and a choice, and these are by Allah's decree and will. As-Sa'di says it from the side of what a person is given. Their faith and their disbelief are all by Allah's decree, he writes, and He is the One who willed it, in that He gave them an ability and a will by which they can do whatever they want of what is commanded and forbidden.",
+            "bn": "বাগাভীও প্রায় একই ভাষায় আলোচনা শেষ করেন: দুই পক্ষের প্রত্যেকের নিজের অর্জন আছে, নিজের পছন্দ আছে, আর সেই অর্জন ও পছন্দ আল্লাহর নির্ধারণ ও ইচ্ছাতেই। সা'দী কথাটা বলেন মানুষকে কী দেওয়া হয়েছে সেদিক থেকে। তিনি লেখেন, তাদের ঈমান ও কুফরি সবই আল্লাহর ফায়সালা ও তাকদীরে, আর তিনিই তা চেয়েছেন। চেয়েছেন এভাবে যে, তিনি তাদের সামর্থ্য ও ইচ্ছাশক্তি দিয়েছেন। তা দিয়ে আদেশ-নিষেধের ব্যাপারে তারা যা চায় তা-ই করতে পারে।"
+          },
+          {
+            "en": "This page does not rule between these readings. Al-Qurtubi himself ends with a story of restraint. A bedouin came to Basra and was asked what he had to say about the decree. It is a matter, he answered, in which guesses have run to excess and disputants have differed, so our duty is to return whatever is unclear to us of His ruling to what has gone before of His knowledge. He did not pretend to see the join.",
+            "bn": "এ লেখা এই মতগুলোর মধ্যে কোনো ফায়সালা দেয় না। কুরতুবী নিজেও শেষ করেন সংযমের এক ঘটনা দিয়ে। এক বেদুইন বসরায় এলে তাকে জিজ্ঞেস করা হলো, তাকদীর নিয়ে আপনি কী বলেন? সে বলল, এ এমন বিষয়, যাতে ধারণা সীমা ছাড়িয়েছে আর তর্ককারীরা নানা মতে ভাগ হয়েছে। তাঁর হুকুমের যেটুকু আমাদের কাছে অস্পষ্ট, তা তাঁর পূর্ব জ্ঞানের কাছে ফিরিয়ে দেওয়াই আমাদের কর্তব্য। দুই দিক কোথায় মিলেছে, তা দেখে ফেলার দাবি সে করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hidden Inside, Shown Outside",
+          "bn": "ভেতরে এক, বাইরে আরেক"
+        },
+        "p": [
+          {
+            "en": "Other early readers ask what sort of disbeliever and believer is meant. Abu Sa'id al-Khudri (RA), in al-Baghawi, is reported to have read it across a lifetime: a disbeliever during his life who is a believer at the end, and a believer during his life who is a disbeliever at the end. Ad-Dahhak, in al-Qurtubi, reads it across the skin: one disbelieves in secret and believes in public, like the hypocrite, and one believes in secret and disbelieves in public, like 'Ammar (RA) and those with him. His story, and the faith that stayed in his heart, are told at 16:106.",
+            "bn": "প্রথম যুগের আরও কয়েকজন প্রশ্ন করেন, এখানে কেমন কাফির আর কেমন মুমিনের কথা বলা হচ্ছে। বাগাভীর কিতাবে আবু সাঈদ খুদরী (রাঃ) থেকে বর্ণিত ব্যাখ্যা গোটা জীবন জুড়ে: কেউ জীবনভর কাফির, শেষে মুমিন। কেউ জীবনভর মুমিন, শেষে কাফির। কুরতুবীর কিতাবে দাহহাকের ব্যাখ্যা ভেতর আর বাহির নিয়ে: একজন গোপনে কাফির, প্রকাশ্যে মুমিন, যেমন মুনাফিক। আরেকজন গোপনে মুমিন, প্রকাশ্যে কাফির, যেমন আম্মার (রাঃ) ও তাঁর সঙ্গীরা। তাঁর কাহিনি, আর অন্তরে ঈমান কীভাবে অটল ছিল, সে কথা আছে ১৬:১০৬ আয়াতে।"
+          },
+          {
+            "en": "'Ata' ibn Abi Rabah takes the two words to rain. One disbelieves in Allah and believes in the stars, and one believes in Allah and disbelieves in the stars; al-Qurtubi adds that he means the matter of crediting rain to star-settings. The narration from Hudaybiyya that uses such words is quoted at 10:21. Al-Hasan hears a third person left unsaid, the fasiq, the disobedient one, since the wording already points to him. Others answer that nothing has been left out, because the purpose was to mention the two ends.",
+            "bn": "আতা ইবন আবী রাবাহ শব্দ দুটোকে নিয়ে যান বৃষ্টির প্রসঙ্গে। কেউ আল্লাহকে অস্বীকার করে নক্ষত্রে বিশ্বাস করে, কেউ আল্লাহর উপর ঈমান রেখে নক্ষত্রকে অস্বীকার করে। কুরতুবী বুঝিয়ে দেন, তিনি বলছেন নক্ষত্রের উদয়-অস্তকে বৃষ্টির কৃতিত্ব দেওয়ার কথা। হুদায়বিয়ার যে হাদীসে এমন কথা আছে, তা উদ্ধৃত হয়েছে ১০:২১ আয়াতে। হাসানের মতে এখানে তৃতীয় একজন উহ্য আছে: ফাসিক, অর্থাৎ নাফরমান। বাক্যের ধরনই তার দিকে ইশারা করে। অন্যরা বলেন, কিছুই বাদ পড়েনি, উদ্দেশ্য ছিল দুই প্রান্তের কথা বলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Endings No Onlooker Can Read",
+          "bn": "যে শেষ দর্শকের চোখে পড়ে না"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi brings two more narrations that turn the verse towards endings. One, from Abu Sa'id al-Khudri (RA), describes people who are born and live on one side and die on the other, as well as those who never cross; at-Tirmidhi records it inside a long sermon (2191) and grades it hasan. The other is in Sahih Muslim (112), from Sahl ibn Sa'd (RA). In gist, a man may do what looks to people like the work of Paradise, or of the Fire, and belong to the other. The event behind it is told at 38:74.",
+            "bn": "কুরতুবী আরও দুটি বর্ণনা আনেন, যা আয়াতটিকে নিয়ে যায় জীবনের শেষের দিকে। একটি আবু সাঈদ খুদরী (রাঃ) থেকে। তাতে এমন মানুষের কথা আছে, যারা এক দিকে জন্মায় ও বাঁচে, কিন্তু মারা যায় অন্য দিকে। যারা কখনো দিক বদলায় না, তাদের কথাও আছে। তিরমিযী এটি এনেছেন এক দীর্ঘ খুতবার ভেতরে (২১৯১), আর একে হাসান বলেছেন। অন্যটি সহীহ মুসলিমে (১১২), সাহল ইবন সা'দ (রাঃ) থেকে। সারকথা, কারও কাজ মানুষের চোখে জান্নাতিদের মতো মনে হতে পারে, অথবা জাহান্নামিদের মতো, অথচ সে আসলে অন্য দলের। পেছনের ঘটনাটি বলা হয়েছে ৩৮:৭৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "A general narration, which none of the commentaries read here ties to this verse, says the same about time. Muslim records it in his Sahih (2651) from Abu Hurayra (RA), who reported Allah's Messenger ﷺ as saying: \"Verily, a man would perform the deeds of the people of Paradise for a long time, then his deeds would be concluded with the deeds of the people of Hell. And verily, a man would perform the deeds of the people of Hell for a long time, and then his deeds would be concluded with the deeds of the people of Paradise.\"",
+            "bn": "সময়ের দিক থেকে একই কথা বলে একটি সাধারণ হাদীস। এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি। মুসলিম তাঁর সহীহতে (২৬৫১) আবু হুরায়রা (রাঃ) থেকে এনেছেন, আল্লাহর রাসূল ﷺ বলেছেন: \"নিশ্চয়ই কোনো লোক দীর্ঘকাল জান্নাতিদের আমল করে, তারপর তার আমলের সমাপ্তি হয় জাহান্নামিদের আমল দিয়ে। আর নিশ্চয়ই কোনো লোক দীর্ঘকাল জাহান্নামিদের আমল করে, তারপর তার আমলের সমাপ্তি হয় জান্নাতিদের আমল দিয়ে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The hadith cuts in two directions, and both are needed. Whoever has prayed for years has no ground for feeling safe, and whoever has been far away for years has no ground for despair. Nor does it make effort pointless: the close it speaks of is itself made of deeds. If a long stretch of a life does not tell us how it will close, then neither word in this verse is a label to fix on a passer-by after a glance. The verse says such people exist, not that we can sort them.",
+            "bn": "হাদীসটি দুই দলকেই কিছু বলে, আর দুটো কথাই দরকার। যে বহু বছর ধরে নামায পড়ছে, তার নিশ্চিন্ত হয়ে বসার কারণ নেই। যে বহু বছর ধরে দূরে, তারও নিরাশ হওয়ার কারণ নেই। চেষ্টা বৃথা, এমন কথাও হাদীসটি বলে না: যে সমাপ্তির কথা এতে আছে, তা-ও তো আমল দিয়েই। জীবনের লম্বা একটা অংশ দেখেও যদি বোঝা না যায় শেষটা কেমন হবে, তাহলে এক নজর দেখে পথের কোনো মানুষের গায়ে এ আয়াতের কোনো শব্দই সেঁটে দেওয়া যায় না। আয়াত বলে, এমন মানুষ আছে। তাদের বাছাই করার কাজ আমাদের, এ কথা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Then the Verse Mentions Deeds",
+          "bn": "তারপর এল আমলের কথা"
+        },
+        "p": [
+          {
+            "en": "Wallahu bima ta'maluna basir: and Allah sees what you do. At-Tabari explains that He who created you sees and knows your deeds, that none is hidden from Him, and that He will repay you for them, so beware of opposing His command or His prohibition. Ibn Kathir calls Him a witness over the deeds of His servants, who will repay them in full. Al-Qurtubi reports from the scholars that basir means He who knows the hidden side of things; more on the word is at 2:96.",
+            "bn": "ওয়াল্লাহু বিমা তা'মালূনা বাসীর: আর তোমরা যা করো আল্লাহ তা দেখেন। তাবারীর ব্যাখ্যায়, যিনি তোমাদের সৃষ্টি করেছেন, তিনি তোমাদের আমল দেখেন ও জানেন। এর কিছুই তাঁর কাছে লুকানো নয়, আর তিনি এর প্রতিদান দেবেন। কাজেই তাঁর আদেশ বা নিষেধের বিরোধিতা থেকে বেঁচে থাকো। ইবন কাসীর বলেন, তিনি বান্দাদের আমলের সাক্ষী, আর তিনি পুরোপুরি প্রতিদান দেবেন। কুরতুবী আলেমদের থেকে বাসীর শব্দের অর্থ আনেন, যিনি সবকিছুর গোপন দিক জানেন। শব্দটি নিয়ে আরও কথা আছে ২:৯৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi also passes on a less familiar reading, with it is said: Allah is basir of His servants in the sense that He makes them see, having created in them the means and the strength to perceive. Set at the end of this verse, that reading puts another gift beside being created. The link is this reflection's own, but it sharpens the question: a person given sight has been given something to answer with. 64:3 goes on to the form He gave.",
+            "bn": "কুরতুবী কম পরিচিত আরেকটি ব্যাখ্যাও আনেন, 'বলা হয়' বলে: আল্লাহ বান্দাদের ব্যাপারে বাসীর এই অর্থে যে, তিনি তাদের দেখতে দেন। দেখার উপকরণ আর শক্তি তিনিই তাদের মধ্যে সৃষ্টি করেছেন। এ আয়াতের শেষে বসালে এই ব্যাখ্যা সৃষ্টির নিয়ামতের পাশে আরেকটি নিয়ামত এনে রাখে। যোগসূত্রটা এ লেখার নিজের, তবে প্রশ্নটা এতে আরও ধারালো হয়। যাকে দৃষ্টি দেওয়া হয়েছে, সাড়া দেওয়ার উপায়ও তো তাকে দেওয়া হয়েছে। এরপর ৬৪:৩ আয়াত বলে তাঁর দেওয়া আকৃতির কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No List in My Hand",
+          "bn": "আমার হাতে কোনো তালিকা নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: human beings, all made by one Lord, among whom some disbelieve and some believe. It names nobody, and it licenses nothing against any living person or community. It gives no one the right to pronounce on a neighbour's heart or to announce a stranger's end. Nor is it an excuse, as though a person could point to what was written and put down the choice that az-Zajjaj, al-Baghawi and as-Sa'di, while affirming the decree, leave in his hands.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বলার তা-ই বলছে: সব মানুষের স্রষ্টা একজন, আর তাদের মধ্যে কেউ কুফরি করে, কেউ ঈমান আনে। আয়াতে কারও নাম নেই। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। প্রতিবেশীর অন্তর নিয়ে রায় দেওয়ার, বা অচেনা কারও শেষ পরিণতি ঘোষণা করার অধিকারও কাউকে দেয় না। আয়াতটি অজুহাতও নয়। যাজ্জাজ, বাগাভী ও সা'দী তাকদীর মেনেই পছন্দটা মানুষের হাতে রেখেছেন। 'লেখা ছিল' বলে সেই পছন্দের দায় নামিয়ে রাখা চলে না।"
+          },
+          {
+            "en": "What is left is close at hand. I did not make myself. Whether my day agrees with that fact is still being decided, in small things: how I earn, what I say when I am angry, whether I thank Him for faith as a gift or wear it as a rank. And because nobody has seen his own ending, the fitting response is a request. Ask to be kept firm. The supplication for that, O Changer of the hearts, is given at 3:8.",
+            "bn": "বাকি থাকে যা, তা হাতের কাছেই। আমি নিজেকে বানাইনি। আমার দিনটা সেই সত্যের সঙ্গে মেলে কি না, তা ঠিক হচ্ছে এখনো, ছোট ছোট বিষয়ে: কীভাবে রোজগার করি, রাগলে কী বলি, ঈমানকে দান ভেবে শোকর করি, নাকি মর্যাদার তকমা বানিয়ে পরি। আর নিজের শেষ যেহেতু কেউ দেখেনি, তাই মানানসই সাড়া হলো চাওয়া। অটল থাকার দোয়া করুন। সেই দোয়া, হে অন্তর পরিবর্তনকারী, আছে ৩:৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      }
+    ]
+  },
   "64:3": {
     "sections": [
       {

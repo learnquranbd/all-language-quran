@@ -79441,6 +79441,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do good on the strength of Allah's word: forgiveness comes first and the reward is beyond measure, so hope for it humbly and leave the names to Him.",
     "lessonBn": "আল্লাহর কথার উপর ভরসা করে নেক কাজ করে যান। আগে আছে মাগফিরাত, তারপর মাপহীন পুরস্কার। বিনয়ের সঙ্গে তার আশা রাখুন, আর কে তা পাবে সে হিসাব তাঁর হাতেই ছেড়ে দিন।"
+  },
+  "64:2": {
+    "reflectionEn": "Eleven words hold a whole crowd. One Maker stands at the beginning, and then come two answers: some of you deny Him, and some of you believe in Him. Nobody in that crowd made himself, not even the one who says no. Then the verse turns from what people are to what people do, and says that Allah sees it. It gives no names and hands no one a list. I cannot see how my neighbour's story will end, and I have not seen the end of my own. That leaves me the one person I can work on. If I say that He made me, what in today would show it? And if He sees what I do, why do I spend so long watching others?",
+    "reflectionBn": "মাত্র এগারোটি শব্দ, অথচ তাতে গোটা মানবসমাজ। শুরুতে একজন স্রষ্টা, তারপর দুই রকম সাড়া: কেউ তাঁকে অস্বীকার করে, কেউ তাঁর উপর ঈমান আনে। এই ভিড়ের কেউ নিজেকে বানায়নি, যে 'না' বলে সে-ও নয়। এরপর আয়াত মানুষের পরিচয় থেকে চলে যায় মানুষের কাজের দিকে, আর জানিয়ে দেয়, আল্লাহ তা দেখছেন। কারও নাম এখানে নেই, কারও হাতে কোনো তালিকাও তুলে দেওয়া হয়নি। প্রতিবেশীর জীবনের শেষটা কেমন হবে, আমি দেখতে পাই না। নিজের শেষটাও তো দেখিনি। তাহলে হাতে থাকে একজনই, যাকে নিয়ে আমি কাজ করতে পারি। মুখে যদি বলি তিনিই আমাকে বানিয়েছেন, আমার আজকের দিনে তার কী প্রমাণ আছে? আর তিনি যদি আমার কাজ দেখেন, আমি কেন এত সময় ধরে অন্যদের দেখি?",
+    "pointsEn": [
+      "If someone watched only my day and never heard my words, would they guess that I believe I was made by Allah?",
+      "Whose ending have I already decided in my mind, and what do I really know about it?",
+      "Is there something I am in secret that does not match what people see of me?",
+      "When did I last thank Allah for my faith, and ask Him to keep me on it until the end?",
+      "Do I ever blame what was written for a choice I know I made myself?"
+    ],
+    "pointsBn": [
+      "কেউ যদি আমার কথা না শুনে শুধু আমার দিনটা দেখত, সে কি বুঝত যে আমি আল্লাহকে আমার স্রষ্টা মানি?",
+      "কার শেষ পরিণতি আমি মনে মনে ঠিক করে ফেলেছি? সে ব্যাপারে আসলে আমি কতটুকু জানি?",
+      "গোপনে আমি যেমন, আর মানুষ আমাকে যেমন দেখে, এ দুয়ের মধ্যে কি কোথাও অমিল আছে?",
+      "ঈমানের জন্য শেষ কবে আল্লাহর শোকর করেছি? শেষ পর্যন্ত এর উপর রাখার দোয়াই বা কবে করেছি?",
+      "যে কাজ নিজে বেছে নিয়েছি বলে জানি, তার দায় কি কখনো তাকদীরের উপর চাপাই?"
+    ],
+    "lessonEn": "One Lord made everyone you meet, and He sees what each of them does. Tend your own faith and deeds, and leave what is hidden and what is final to Him.",
+    "lessonBn": "যার সঙ্গেই আপনার দেখা হয়, তাকে বানিয়েছেন একই রব, আর প্রত্যেকের কাজ তিনি দেখছেন। নিজের ঈমান ও আমলের যত্ন নিন। যা গোপন আর যা শেষে ঘটবে, তা তাঁর উপর ছেড়ে দিন।"
   }
 };
 
