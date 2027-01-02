@@ -1763,6 +1763,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "75:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Frame Stays, the Ending Turns",
+          "bn": "কাঠামো একই, শেষটা উল্টো"
+        },
+        "p": [
+          {
+            "en": "Wa wujuhun yawma'idhin basira: and faces, that Day, will be basira. The verse is three Arabic words, and two of them have just been heard. In 75:22 the surah said wujuhun yawma'idhin nadira, faces that Day will be radiant. Now the frame returns with an and in front, and only the closing word is new. Nothing else is announced: no name, no reason, no sentence passed. The whole difference between the two groups is carried by what one word says about a face.",
+            "bn": "ওয়া উজূহুন ইয়াওমাইযিন বাসিরা: আর কিছু মুখ সেদিন হবে বাসিরা। আরবিতে তিনটি শব্দ, তার দুটি একটু আগেই শোনা গেছে। ৭৫:২২ আয়াতে ছিল উজূহুন ইয়াওমাইযিন নাদিরা, কিছু মুখ সেদিন হবে উজ্জ্বল। সেই কাঠামোই ফিরে এল, সামনে একটা 'আর' নিয়ে। নতুন শুধু শেষ শব্দ। আর কিছুই জানানো হলো না: কারও নাম নয়, কারণ নয়, কোনো রায়ও নয়। দুই দলের সব তফাত ধরা আছে একটি শব্দে, যে শব্দ মুখের অবস্থা বলে।"
+          },
+          {
+            "en": "A reader of the surah in English letters may stumble here, because 75:14 also ends in a word written basira. They are different words. In 75:14 it is spelled with the letter sad and speaks of insight, or of a witness; here it is spelled with sin and speaks of a look on a face. What the radiant faces are turned towards is told in the reflection on 75:23, and what these faces expect is told in the reflection on 75:25. This page stays with the one word between them.",
+            "bn": "বাংলা হরফে সূরাটি পড়লে এখানে একটু খটকা লাগতে পারে, কারণ ৭৫:১৪ আয়াতের শেষ শব্দটিও শুনতে কাছাকাছি: বাসীরাহ। দুটি আলাদা শব্দ। ৭৫:১৪ আয়াতে বানান সোয়াদ দিয়ে, কথা হচ্ছে অন্তর্দৃষ্টি বা সাক্ষী নিয়ে। এখানে বানান সীন দিয়ে, কথা হচ্ছে মুখের চেহারা নিয়ে। উজ্জ্বল মুখগুলো কার দিকে ফেরানো, তা আছে ৭৫:২৩ আয়াতের আলোচনায়। আর এ মুখগুলো কীসের আশঙ্কা করছে, তা আছে ৭৫:২৫ আয়াতের আলোচনায়। এ পাতা থাকবে মাঝখানের একটিমাত্র শব্দ নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Scowl, Bared Teeth, Changed Colour",
+          "bn": "ভ্রুকুটি, বেরোনো দাঁত, বদলানো রং"
+        },
+        "p": [
+          {
+            "en": "The early explainers answer in single words. Ibn Zayd says 'abisa, frowning. Qatada is reported by at-Tabari twice, once with kaliha, grim, and once with 'abisa; Ibn Kathir keeps the first. Mujahid, through Ibn Abi Najih, says kashira and leaves it unexplained; the reflection on 75:25 takes it as grimacing with the teeth bared, and we follow that here. These three look at what the features do: the brow, the mouth, the set of the face. As-Suddi looks at something else. In Ibn Kathir his gloss is that their colours change, and in al-Qurtubi it is one word, mutaghayyira, altered.",
+            "bn": "প্রথম যুগের ব্যাখ্যাকারেরা উত্তর দেন এক-একটি শব্দে। ইবন যায়দ বলেন আবিসা, ভ্রু কুঁচকানো। কাতাদার কথা তাবারী এনেছেন দুবার: একবার কালিহা, থমথমে; আরেকবার আবিসা। ইবন কাসীর রেখেছেন প্রথমটি। মুজাহিদ, ইবন আবী নাজীহের সূত্রে, বলেন কাশিরা, তবে শব্দটির ব্যাখ্যা দেন না। ৭৫:২৫ আয়াতের আলোচনায় এর অর্থ ধরা হয়েছে দাঁত বের করে মুখ কুঁচকানো, এখানেও আমরা সেটাই নিচ্ছি। এ তিনজনের নজর মুখের ভঙ্গিতে: ভ্রু, ঠোঁট, চেহারার টান। সুদ্দী দেখেন অন্য দিক। ইবন কাসীরের বর্ণনায় তাঁর কথা হলো, মুখগুলোর রং বদলে যাবে। কুরতুবীর বর্ণনায় একটিই শব্দ: মুতাগাইয়িরা, বদলে যাওয়া।"
+          },
+          {
+            "en": "The commentators then put the two sides together. At-Tabari's own wording starts from colour: altered in their colours, blackened, grim. Al-Baghawi strings four words in a row: frowning, grim, dust-covered, blackened. Al-Qurtubi has grim, dimmed and frowning. The Muyassar keeps to frowning and grim. As-Sa'di begins at the brow and ends somewhere deeper, with frowning and clouded, then humbled and abased. Ma'arif al-Qur'an comments on 75:22 to 75:25 together but speaks only of the radiant faces, and explains nothing in our verse.",
+            "bn": "তাফসীরকারেরা এরপর দুই দিক এক জায়গায় আনেন। তাবারীর নিজের কথা শুরু হয় রং দিয়ে: রং বদলে যাওয়া, কালো হয়ে যাওয়া, থমথমে। বাগাভী পরপর চারটি শব্দ বসান: ভ্রু কুঁচকানো, থমথমে, ধুলোমাখা, কালো হয়ে যাওয়া। কুরতুবীর তালিকায় আছে থমথমে, নিষ্প্রভ, ভ্রু কুঁচকানো। মুয়াসসার থামে ভ্রুকুটি আর থমথমে ভাবেই। সা'দী শুরু করেন ভ্রু থেকে, শেষ করেন আরও গভীরে: ভ্রু কুঁচকানো ও মলিন, তারপর অবনত ও লাঞ্ছিত। মাআরিফুল কুরআন ৭৫:২২ থেকে ৭৫:২৫ একসঙ্গে ধরে, তবে কথা বলে শুধু উজ্জ্বল মুখগুলো নিয়ে। আমাদের আয়াতের কোনো ব্যাখ্যা সেখানে নেই।"
+          },
+          {
+            "en": "Is this a disagreement? Al-Qurtubi, having given grim, dimmed and frowning as his own explanation and then as-Suddi's altered, closes with wa-l-ma'na wahid: and the meaning is one. He is the only writer read here who says so outright. The others simply set the glosses side by side, and none of them argues against another. So the word can be heard with both halves in it, a face drawn tight and a face that has lost its light, without a reader having to choose a winner.",
+            "bn": "এটা কি মতভেদ? কুরতুবী নিজের ব্যাখ্যায় বলেন থমথমে, নিষ্প্রভ, ভ্রু কুঁচকানো। তারপর আনেন সুদ্দীর 'বদলে যাওয়া'। শেষে লেখেন ওয়াল মা'না ওয়াহিদ: অর্থ একই। এখানে পড়া লেখকদের মধ্যে কথাটা সরাসরি বলেছেন শুধু তিনি। বাকিরা ব্যাখ্যাগুলো পাশাপাশি রেখে দেন, কেউ কারও বিরুদ্ধে যুক্তি দেন না। তাই শব্দটির ভেতরে দুটি দিকই শোনা যায়: টান ধরা এক মুখ, আবার আলো হারানো এক মুখ। কে জিতল, পাঠককে তা ঠিক করতে হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Arabs Used This Verb",
+          "bn": "আরবদের মুখে এই ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari stops on the grammar. One says basartu wajhahu, absuruhu basran, when one has done that to a face; and one says a face is basir, its busur plain to see. So the word covers both an act and the state it leaves behind. Al-Qurtubi goes to a dictionary, as-Sihah, for the same family: a man basara his face, busuran, means he made it grim. Then comes the pair that people say together, 'abasa wa basara, he frowned and he scowled.",
+            "bn": "তাবারী থামেন ব্যাকরণে। কোনো মুখের এমন অবস্থা করলে আরবরা বলে বাসারতু ওয়াজহাহু, আবসুরুহু বাসরান। আবার মুখটিকে বলা হয় বাসির, যার বুসূর স্পষ্ট চোখে পড়ে। অর্থাৎ শব্দটিতে কাজও আছে, কাজের পরে থেকে যাওয়া অবস্থাও আছে। একই শব্দ-পরিবারের খোঁজে কুরতুবী যান অভিধানে, আস-সিহাহ গ্রন্থে: মানুষ নিজের মুখ বাসারা করল, বুসূরান, মানে মুখ থমথমে করে তুলল। তারপর আসে লোকমুখের জোড়া কথাটি: আবাসা ওয়া বাসারা, সে ভ্রু কুঁচকাল, মুখ থমথমে করল।"
+          },
+          {
+            "en": "The same dictionary entry, as al-Qurtubi copies it, also gives the verb a use from the life of herders. He puts it next to the meaning about the face and says nothing about how the two are related, so nothing is built on it here. What is worth noticing is his method. Beside what he says of the Day he sets the word as ordinary people used it, in their yards and about each other's faces.",
+            "bn": "কুরতুবী অভিধানের যে অংশ তুলে এনেছেন, তাতে পশুপালকদের জীবন থেকে শব্দটির আরেকটি ব্যবহারও আছে। মুখের অর্থের পাশে তিনি সেটি রাখেন, কিন্তু দুটির সম্পর্ক কী তা বলেন না। তাই এখানেও এর উপর কিছু দাঁড় করানো হচ্ছে না। খেয়াল করার মতো হলো তাঁর পদ্ধতিটা। সেই দিনের কথার পাশে তিনি রাখেন সাধারণ মানুষের ব্যবহার: খামারে আর একে অন্যের মুখ নিয়ে তারা শব্দটি কীভাবে বলত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Man's Scowl in Makkah",
+          "bn": "মক্কায় একজনের মুখভার"
+        },
+        "p": [
+          {
+            "en": "The root b-s-r comes in only two verses of the Qur'an, this one and 74:22: thumma 'abasa wa basar, then he frowned and scowled. That verse describes one man weighing what he would say against the Qur'an; the reflection on 74:23 follows what he did next. Ibn Kathir explains basara there as being grim and showing dislike. Al-Baghawi says he looked with intense aversion, like someone worried and deep in thought over something. As-Sa'di reads through the face to what is under it: outwardly he shrank from the truth, in hatred of it.",
+            "bn": "ব-স-র ধাতুটি কুরআনে এসেছে মাত্র দুই আয়াতে: এখানে, আর ৭৪:২২ আয়াতে। সেখানে আছে সুম্মা আবাসা ওয়া বাসার, তারপর সে ভ্রু কুঁচকাল ও মুখ থমথমে করল। আয়াতটি একজন মানুষের বর্ণনা, যে ভাবছিল কুরআনের বিরুদ্ধে কী বলবে। এরপর সে কী করল, তা আছে ৭৪:২৩ আয়াতের আলোচনায়। ইবন কাসীর সেখানে বাসারার অর্থ করেন মুখ থমথমে করা ও অপছন্দ করা। বাগাভী বলেন, সে তাকিয়েছিল তীব্র বিতৃষ্ণায়, কোনো কিছু নিয়ে দুশ্চিন্তায় ডুবে থাকা মানুষের মতো। সা'দী মুখ পেরিয়ে ভেতরটা পড়েন: বাইরে থেকেই বোঝা যাচ্ছিল, সত্যের প্রতি তার বিমুখতা আর ঘৃণা।"
+          },
+          {
+            "en": "Al-Qurtubi's note on that verse is fuller. He credits Qatada and as-Suddi with reading basara as making the face grim and its colour changing, which joins the two halves met above. He quotes a poet on a woman's coldness: 'I was troubled by a turning away I saw in her, and her avoiding of my need, and her scowl' (our translation). He also passes on, without a name, that the frown shows on a face after an exchange of words, and the scowl before it.",
+            "bn": "ওই আয়াতে কুরতুবীর আলোচনা বেশি বিস্তৃত। তিনি কাতাদা ও সুদ্দীর নামে বলেন, বাসারা মানে মুখ থমথমে করা এবং তার রং বদলে যাওয়া। উপরে যে দুই দিক আলাদা দেখা গেছে, এখানে তা এক ব্যাখ্যায় এসে মিলল। এক নারীর শীতলতা নিয়ে এক কবির পঙ্‌ক্তিও তিনি আনেন: 'তার যে মুখ ফেরানো দেখলাম, আমার প্রয়োজন এড়িয়ে যাওয়া আর তার থমথমে মুখ, তা আমাকে অস্থির করেছে' (আমাদের অনুবাদ)। কারও নাম না করে তিনি আরও জানান, ভ্রুকুটি মুখে আসে কথাবার্তার পরে, আর মুখ থমথমে হয় তার আগেই।"
+          },
+          {
+            "en": "Set side by side, the two verses show one look in two places. This comparison is ours; the commentaries read here do not draw it. In 74:22 the scowl is something a man does. He had heard, he was free to soften, and he turned his face against what he heard. In 75:24 no one is doing anything. Basira is simply how those faces are. What could once be put on and taken off in a moment has become, on that Day, the state of the face itself.",
+            "bn": "আয়াত দুটি পাশাপাশি রাখলে একই চেহারা দেখা যায় দুই জায়গায়। তুলনাটা আমাদের নিজেদের, এখানে পড়া তাফসীরগুলো তা করে না। ৭৪:২২ আয়াতে মুখ থমথমে করাটা একজন মানুষের কাজ। সে শুনেছিল, নরম হওয়ার সুযোগ তার ছিল, তবু যা শুনল তার বিরুদ্ধে মুখ কঠিন করল। ৭৫:২৪ আয়াতে কেউ কিছু করছে না। মুখগুলো এমনই, বাসিরা শব্দে শুধু সেটুকু বলা। যে চেহারা একসময় মুহূর্তে ধরা যেত, মুহূর্তে ছাড়াও যেত, সেদিন সেটাই হয়ে গেছে মুখের নিজের অবস্থা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Meant, Book by Book",
+          "bn": "কোন তাফসীরে কাদের কথা"
+        },
+        "p": [
+          {
+            "en": "The verse leaves the owners of these faces unnamed, and the commentators fill the space differently. Ibn Kathir: the faces of al-fujjar, the wicked. Al-Qurtubi: the faces of the disbelievers. The Muyassar: the faces of al-ashqiya', the wretched. At-Tabari and al-Baghawi, in explaining the word, name no group at all. As-Sa'di describes them by a choice. This, he writes, was said about those who preferred the immediate to what comes later, and he had introduced the radiant faces as the reward of those who preferred the Hereafter.",
+            "bn": "এ মুখগুলো কাদের, আয়াত তা বলে না। তাফসীরকারেরা জায়গাটা ভরেন নানাভাবে। ইবন কাসীর: ফুজ্জারের মুখ, অর্থাৎ পাপাচারীদের। কুরতুবী: কাফিরদের মুখ। মুয়াসসার: আশকিয়ার মুখ, অর্থাৎ হতভাগাদের। তাবারী ও বাগাভী শব্দটি বোঝাতে গিয়ে কোনো দলেরই নাম নেন না। সা'দী এদের চেনান একটি বাছাই দিয়ে। তাঁর কথায়, এটি বলা হয়েছে তাদের সম্পর্কে, যারা পরেরটার চেয়ে নগদটাকে বেশি পছন্দ করেছে। আর উজ্জ্বল মুখগুলোর কথা তিনি এনেছিলেন আখিরাতকে যারা বেছে নিয়েছে তাদের প্রতিদান হিসেবে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes faces on the Day of Resurrection, and it licenses nothing against any living person or community. No one may read another person's face as a verdict. Nor is skin colour meant. The commentators set blackened or altered colour beside dust, gloom and humiliation, and as-Sa'di, on 75:25, ties the change to the punishment those faces expect on that Day; the reflection on 80:40 says more. A dark complexion, a scar, a skin condition, a paralysed face, illness, worry, depression or grief is not what this word describes. None of them tells us anything about a person's end.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি কিয়ামতের দিনের কিছু মুখের বর্ণনা। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। অন্যের মুখ দেখে কেউ তার সম্পর্কে রায় দিতে পারে না। গায়ের রঙের কথাও এখানে বলা হয়নি। তাফসীরকারেরা কালো হয়ে যাওয়া বা বদলে যাওয়া রঙের পাশে রাখেন ধুলো, মলিনতা আর লাঞ্ছনার কথা। ৭৫:২৫ আয়াতে সা'দী এই বদলকে যুক্ত করেন সেদিন ওই মুখগুলো যে শাস্তির আশঙ্কা করবে তার সঙ্গে। এ নিয়ে আরও কথা আছে ৮০:৪০ আয়াতের আলোচনায়। গায়ের কালো রং, মুখের দাগ, চর্মরোগ, পক্ষাঘাতগ্রস্ত মুখ, অসুস্থতা, দুশ্চিন্তা, বিষণ্ণতা বা শোক: এ শব্দ এসবের কোনোটির বর্ণনা নয়। কারও শেষ পরিণতি সম্পর্কে এগুলো কিছুই বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Same Voices, Two Opposite Words",
+          "bn": "একই কণ্ঠ, বিপরীত দুই শব্দ"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi lists what the early explainers said about nadira in 75:22, and three of the names are ones we have just met. Put their two answers together and the contrast sharpens; the pairing is ours, the glosses are theirs. Ibn Zayd: soft with ease, against frowning. As-Suddi: lit up, against a colour that changes. Mujahid: glad, against teeth bared. As we hear them, each man kept to the same side of the face in both answers. One listened for comfort and its loss, one for light and its loss, one for the mood that the mouth gives away.",
+            "bn": "৭৫:২২ আয়াতের নাদিরা শব্দ নিয়ে প্রথম যুগের ব্যাখ্যাকারেরা কী বলেছেন, বাগাভী তার তালিকা দেন। তার মধ্যে তিনটি নাম আমাদের চেনা। তাঁদের দুই উত্তর পাশাপাশি রাখলে তফাতটা আরও স্পষ্ট হয়। পাশাপাশি রাখার কাজটা আমাদের, ব্যাখ্যা তাঁদের। ইবন যায়দ: আরামে কোমল, বিপরীতে ভ্রু কুঁচকানো। সুদ্দী: আলোকিত, বিপরীতে বদলে যাওয়া রং। মুজাহিদ: আনন্দিত, বিপরীতে দাঁত বেরোনো মুখ। আমাদের মনে হয়, দুই উত্তরেই প্রত্যেকে মুখের একই দিকে নজর রেখেছেন। একজন দেখেছেন স্বস্তি আর তা হারানো, একজন আলো আর তা হারানো, আরেকজন মুখের ভঙ্গিতে ধরা পড়া মনের অবস্থা।"
+          },
+          {
+            "en": "As-Sa'di explains where the radiance comes from, and he looks inward for it: the bright faces have splendour and light from the bliss of their hearts, the joy of their souls and the delight of their spirits. On 75:25 he gives the scowl a cause as well, which the reflection on that verse follows. As we read him, then, the face on that Day is the last place a thing arrives, not the first. It is only where the inside finally becomes visible to everyone.",
+            "bn": "উজ্জ্বলতাটা আসে কোথা থেকে, সা'দী তা বলেন, আর খোঁজেন ভেতরের দিকে: উজ্জ্বল মুখগুলোর জৌলুস ও নূর আসে অন্তরের সুখ, প্রাণের খুশি আর রূহের তৃপ্তি থেকে। ৭৫:২৫ আয়াতে তিনি ভ্রুকুটিরও কারণ দেখান, ওই আয়াতের আলোচনায় তা আছে। তাঁর কথা আমরা যেভাবে বুঝি, সেদিন মুখ হলো শেষ গন্তব্য, শুরু নয়। ভেতরে যা ছিল, মুখে এসে তা শুধু সবার চোখে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Humbled Then, or Humble Now",
+          "bn": "সেদিন অবনত, নাকি আজ বিনয়ী"
+        },
+        "p": [
+          {
+            "en": "Two of as-Sa'di's four words leave the look of the face behind: khashi'a dhalila, humbled and abased. The first of them is the Qur'an's own word for faces in 88:2, wujuhun yawma'idhin khashi'a, built on the same frame as our verse, and Ibn Kathir, on 75:25, names that passage among the parallels. So a scowl is not the whole picture. Under the tightness, as as-Sa'di hears it, there is a face that has been brought low.",
+            "bn": "সা'দীর চারটি শব্দের দুটি মুখের ভঙ্গি ছাড়িয়ে যায়: খাশিআ যালীলা, অবনত ও লাঞ্ছিত। প্রথমটি কুরআনেরই শব্দ, ৮৮:২ আয়াতে মুখের বর্ণনায় এসেছে: উজূহুন ইয়াওমাইযিন খাশিআ। কাঠামোও আমাদের আয়াতের মতো। ৭৫:২৫ আয়াতে ইবন কাসীর সমান্তরাল আয়াতের মধ্যে ওই অংশের নামও নেন। তাই শুধু ভ্রুকুটি দিয়ে ছবিটা শেষ হয় না। সা'দীর পাঠে মুখের ওই টানের নিচে আছে এমন এক মুখ, যাকে নত করে দেওয়া হয়েছে।"
+          },
+          {
+            "en": "That same root has another life in the Qur'an. In 23:2 the believers who succeed are those who are khashi'un in their prayer, humbled before Allah while they stand in front of Him. This link is our own observation. The one word names something a person may bring freely today, and something that, in 88:2, settles on some faces on that Day. A forehead lowered to the ground in an ordinary prayer is a small act, but it is humility while humility is still a gift one can offer.",
+            "bn": "এই একই ধাতু কুরআনে অন্য এক রূপেও আছে। ২৩:২ আয়াতে সফল মুমিনদের পরিচয়, তারা নিজেদের নামাযে খাশিউন, আল্লাহর সামনে দাঁড়িয়ে বিনয়ী। এ যোগসূত্র আমাদের নিজেদের পর্যবেক্ষণ। একই শব্দ এমন জিনিসের নাম, যা মানুষ আজ নিজের ইচ্ছায় আনতে পারে। আবার এমন জিনিসেরও নাম, যা ৮৮:২ আয়াতে সেদিন কিছু মুখের উপর নেমে আসে। সাধারণ এক ওয়াক্ত নামাযে মাটিতে কপাল রাখা ছোট কাজ। কিন্তু সে বিনয় পেশ করা হচ্ছে এমন সময়ে, যখন তা পেশ করার সুযোগ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Radiance for Those Who Feared",
+          "bn": "যারা ভয় করেছিল, তাদের উজ্জ্বলতা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith or an occasion of revelation to this verse. On 75:22, though, al-Qurtubi explains nadira by a hadith that uses its verb, naddara, to make radiant. At-Tirmidhi (2657) records a report with that verb from 'Abdullah ibn Mas'ud (RA) and calls it hasan sahih. In it the Prophet ﷺ prays for a person who hears something from him and conveys it as he heard it; the reflection on 69:12 has the wording. So the brightness these verses set against the scowl is also something he ﷺ asked for, for those who listen and pass it on.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস বা নাযিলের উপলক্ষ যুক্ত করেনি। তবে ৭৫:২২ আয়াতে নাদিরা বোঝাতে কুরতুবী একটি হাদীস আনেন, যাতে একই ধাতুর ক্রিয়া নাদ্দারা আছে, অর্থাৎ উজ্জ্বল করা। এই ক্রিয়া নিয়ে একটি বর্ণনা তিরমিযী (২৬৫৭) এনেছেন আবদুল্লাহ ইবন মাসউদ (রাঃ) থেকে এবং একে বলেছেন হাসান সহীহ। সেখানে নবী ﷺ এমন মানুষের জন্য দোয়া করেন, যে তাঁর কাছ থেকে কিছু শোনে আর যেমন শুনেছে তেমনই পৌঁছে দেয়। কথাগুলো আছে ৬৯:১২ আয়াতের আলোচনায়। থমথমে মুখের বিপরীতে যে উজ্জ্বলতা, নবী ﷺ নিজেই তা চেয়েছেন তাদের জন্য, যারা শোনে আর পৌঁছে দেয়।"
+          },
+          {
+            "en": "Someone may read this verse with a tight chest and wonder which face will be theirs. How they look or feel today does not answer that. The next surah has a word for them; the link is ours, and the reflection on 76:11 says more about the gift. In 76:10 people who feed the needy say they fear from their Lord a frowning Day. In 76:11 Allah shields them from its evil and gives them nadra, radiance, from the same root as nadira in 75:22. They were not told that their fear was a bad sign. They were afraid, they fed someone, and the radiance was given to them.",
+            "bn": "এ আয়াত পড়ে কারও বুক ভারী হয়ে আসতে পারে। মনে হতে পারে, আমার মুখ হবে কোনটা? আজ তাকে কেমন দেখাচ্ছে বা তার কেমন লাগছে, তাতে এর উত্তর নেই। তার জন্য কথা আছে পরের সূরাতেই। যোগসূত্রটা আমাদের, আর ওই উপহার নিয়ে আরও কথা আছে ৭৬:১১ আয়াতের আলোচনায়। ৭৬:১০ আয়াতে অভাবীকে যারা খাওয়ায় তারা বলে, আমরা আমাদের রবের পক্ষ থেকে এক ভ্রুকুটিভরা দিনের ভয় করি। ৭৬:১১ আয়াতে আল্লাহ সেদিনের অনিষ্ট থেকে তাদের রক্ষা করেন আর দেন নাদরা, উজ্জ্বলতা। ৭৫:২২ আয়াতের নাদিরাও এই ধাতুরই শব্দ। তাদের বলা হয়নি যে ভয় পাওয়াটা খারাপ লক্ষণ। তারা ভয় পেয়েছিল, কাউকে খাইয়েছিল, আর উজ্জ্বলতা তাদেরই দেওয়া হলো।"
+          },
+          {
+            "en": "So the verse can be used the way a mirror is used, before leaving the house and not after. A correction comes from a spouse, a child or a colleague, and something in us begins to close. That is the moment to notice. A reminder of Allah arrives while the hand is busy with something quicker, and the eyes slide away. That is another. Neither moment has to be the last word, and each of them can be turned around. What has to soften is the heart, whatever the face is able to show, and while life lasts there is time to answer the Lord who calls us back.",
+            "bn": "আয়াতটিকে তাই আয়নার মতো কাজে লাগানো যায়, ঘর থেকে বেরোনোর আগে, পরে নয়। স্বামী বা স্ত্রী, সন্তান কিংবা সহকর্মী একটা ভুল ধরিয়ে দিলেন, আর ভেতরে কিছু একটা কঠিন হতে শুরু করল। খেয়াল করার মুহূর্ত সেটাই। হাত ব্যস্ত অন্য কিছুতে, এমন সময় আল্লাহর কথা কেউ মনে করিয়ে দিল, আর চোখ সরে গেল। এও তেমন এক মুহূর্ত। এর কোনোটিকেই শেষ কথা হতে হবে এমন নয়, প্রতিটি থেকেই ফেরা যায়। নরম হওয়া দরকার অন্তরের, মুখে তা যতটুকুই ফুটুক। আর জীবন যতক্ষণ আছে, ফিরে আসার জন্য রবের ডাকে সাড়া দেওয়ার সুযোগও আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "75:25": {
     "sections": [
       {

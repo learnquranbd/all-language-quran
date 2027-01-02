@@ -80439,6 +80439,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give Allah the weight He is due in your heart: hold Him in awe, hope for good from Him, and never let His greatness become something you no longer notice.",
     "lessonBn": "অন্তরে আল্লাহকে তাঁর প্রাপ্য মর্যাদা দিন। তাঁকে ভয় ও সম্মান করুন, তাঁর কাছেই ভালো কিছুর আশা রাখুন, আর তাঁর মহত্ত্ব যেন কখনো আপনার নজর এড়িয়ে না যায়।"
+  },
+  "75:24": {
+    "reflectionEn": "Two verses ago some faces were radiant. Now the same words come back, and only the last one is different. Early voices explained that last word in more than one way: a scowl, a grimness, a colour that has changed. All of them describe a face that has lost its ease. I have worn small versions of that look, when someone told me a truth I did not want. Here I could still soften, listen and come back. The verse shows a Day when the face can no longer be arranged. It does not ask me to study anyone else's expression, and a tired or grieving face is no sign of anything. It asks what I turn my own face towards, while turning is still mine to do.",
+    "reflectionBn": "দুই আয়াত আগে কিছু মুখ ছিল উজ্জ্বল। এবার সেই শব্দগুলোই ফিরে এল, বদলাল শুধু শেষেরটা। প্রথম যুগের মানুষেরা শেষ শব্দটা বুঝিয়েছেন একাধিকভাবে: ভ্রুকুটি, থমথমে ভাব, বদলে যাওয়া রং। সব বর্ণনাতেই মুখটা তার স্বস্তি হারিয়েছে। এমন চেহারা ছোট আকারে আমারও হয়েছে, যখন কেউ এমন সত্য বলেছে যা শুনতে চাইনি। এখানে তবু নরম হওয়া যেত, শোনা যেত, ফিরে আসা যেত। আয়াত দেখায় সেই দিন, যেদিন মুখ আর নিজের ইচ্ছেমতো সাজিয়ে রাখা যাবে না। অন্য কারও চেহারা পড়তে আয়াতটি আমাকে বলে না। ক্লান্ত বা শোকার্ত মুখ কোনো কিছুর আলামতও নয়। প্রশ্নটা আমাকে নিয়ে: ফেরার সুযোগ যতদিন আমার হাতে, নিজের মুখটা আমি কোন দিকে ফেরাচ্ছি?",
+    "pointsEn": [
+      "Whose honest word made my face close this month, and have I gone back to listen to it?",
+      "What do I turn towards first when I wake, and what is that habit slowly making of me?",
+      "Who in my home reads my face before I speak, and what do they usually find there?",
+      "When fear of that Day comes to me, does it push me towards Allah or away from Him?",
+      "Have I ever taken someone's sad or tired face as a sign of their standing with Allah?"
+    ],
+    "pointsBn": [
+      "এ মাসে কার সত্যি কথায় আমার মুখ কঠিন হয়ে গিয়েছিল? পরে কি ফিরে গিয়ে কথাটা শুনেছি?",
+      "ঘুম ভাঙলে প্রথমে কীসের দিকে মুখ ফেরাই? সেই অভ্যাস ধীরে ধীরে আমাকে কেমন মানুষ বানাচ্ছে?",
+      "আমি মুখ খোলার আগেই ঘরের কে আমার চেহারা পড়ে নেয়? সেখানে সে সাধারণত কী দেখে?",
+      "সেই দিনের ভয় যখন মনে আসে, তা কি আমাকে আল্লাহর দিকে এগিয়ে দেয়, নাকি তাঁর কাছ থেকে দূরে সরায়?",
+      "কারও মলিন বা ক্লান্ত মুখ দেখে কি কখনো ভেবেছি, আল্লাহর কাছে তার অবস্থান ভালো নয়?"
+    ],
+    "lessonEn": "When a truth makes your face close, let it open again and listen. Turning back is possible today, and the verse speaks of a Day when a face only shows what it has become.",
+    "lessonBn": "সত্য কথায় মুখ কঠিন হয়ে গেলে আবার নরম হোন, কথাটা শুনুন। ফিরে আসার সুযোগ আজ আছে। আয়াত বলছে এমন এক দিনের কথা, যেদিন মুখ শুধু দেখাবে সে কী হয়ে গেছে।"
   }
 };
 
