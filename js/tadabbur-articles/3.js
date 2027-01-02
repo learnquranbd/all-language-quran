@@ -13775,6 +13775,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:141": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Verbs Close the List",
+          "bn": "দুটি ক্রিয়ায় কারণের শেষ"
+        },
+        "p": [
+          {
+            "en": "Wa-li-yumahhisa Allahu alladhina amanu wa-yamhaqa al-kafirin: and so that Allah may purify those who believe and efface the disbelievers. These six Arabic words finish a sentence that began in 3:140, where Allah told the people of Uhud that He turns the days among people. At-Tantawi counts four wisdoms across the two verses: that those who believe be made known, that some of them be honoured with martyrdom, that the believers be purified, and that the disbelievers be effaced. The first two are explained in the reflection on 3:140. The last two are here. The verse speaks of that one battle, and it licenses nothing against any living person or community.",
+            "bn": "ওয়া লিয়ুমাহহিসাল্লাহুল্লাযীনা আমানূ ওয়া ইয়ামহাকাল কাফিরীন: আর যাতে আল্লাহ মুমিনদের পরিশুদ্ধ করেন এবং কাফিরদের নিশ্চিহ্ন করেন। ৩:১৪০ আয়াতে আল্লাহ উহুদের মানুষদের জানিয়েছিলেন, তিনি মানুষের মধ্যে দিনগুলো ঘুরিয়ে দেন। সেখানে শুরু হওয়া বাক্যটাই ছয়টি আরবি শব্দে এখানে শেষ হলো। তানতাবী দুই আয়াত মিলিয়ে চারটি হিকমত গোনেন: কারা ঈমান এনেছে তা প্রকাশ পাওয়া, তাঁদের কাউকে কাউকে শাহাদাতের সম্মান দেওয়া, মুমিনদের পরিশুদ্ধ করা আর কাফিরদের নিশ্চিহ্ন করা। প্রথম দুটির ব্যাখ্যা আছে ৩:১৪০ আয়াতের আলোচনায়। শেষ দুটি এখানে। আয়াতটি ওই একটি যুদ্ধ নিয়ে, আর জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না।"
+          },
+          {
+            "en": "Between the two pairs stands a short clause: Allah does not love the wrongdoers. Abu as-Su'ud says that because of this interruption the lam of purpose, so that, is spoken again, to remind us that reasons are still being given. He notices that Allah is named afresh where a pronoun would have served, and sees in it an added care for this purifying. Perhaps, he says, it was held back until after the clause so that nobody would count believers who had sinned among those wrongdoers.",
+            "bn": "দুই জোড়ার মাঝখানে আছে ছোট একটি বাক্য: আল্লাহ যালিমদের ভালোবাসেন না। আবুস সুঊদ বলেন, মাঝখানে এ ছেদ পড়েছে বলেই উদ্দেশ্য বোঝানোর লাম, অর্থাৎ 'যাতে', আবার উচ্চারিত হয়েছে। শ্রোতাকে মনে করিয়ে দেওয়া হলো, কারণ বলা এখনো চলছে। তিনি আরও খেয়াল করেন, সর্বনাম দিলেই চলত, তবু আল্লাহর নাম নতুন করে এসেছে। এতে তিনি দেখেন এই পরিশুদ্ধির প্রতি বাড়তি যত্ন। তাঁর মতে, কথাটা হয়তো ওই বাক্যের পরে আনা হয়েছে যাতে গুনাহ করে ফেলা মুমিনদের কেউ ওই যালিমদের মধ্যে না গোনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tested, Cleansed, or Drawn Clear",
+          "bn": "যাচাই, ধোয়া, নাকি ছেঁকে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "What does tamhis mean? Al-Qurtubi lists three answers, and the first is testing. At-Tabari records it from Ibn 'Abbas (RA), Mujahid and as-Suddi, each in a word or two: He tries them. His own explanation is close to theirs. Allah tests those who held Allah and His Messenger to be true by letting the idolaters have the upper hand over them, until the believer whose faith is sincere and sound stands clear of the hypocrite. Ibn Ishaq says that He tests them until He makes them pure through the trial that came down on them.",
+            "bn": "তামহীস মানে কী? কুরতুবী তিনটি উত্তর দেন। প্রথমটি হলো যাচাই করা। তাবারী এ অর্থ এনেছেন ইবন আব্বাস (রাঃ), মুজাহিদ ও সুদ্দী থেকে, প্রত্যেকের এক-দুই শব্দের কথায়: তিনি তাদের পরীক্ষা করেন। তাবারীর নিজের ব্যাখ্যাও এর কাছাকাছি। যারা আল্লাহ ও তাঁর রাসূলকে সত্য বলে মেনেছে, মুশরিকদের সাময়িকভাবে তাদের উপর প্রবল করে আল্লাহ তাদের যাচাই করেন, যতক্ষণ না খাঁটি ও নির্ভেজাল ঈমানের মুমিন মুনাফিক থেকে আলাদা হয়ে যায়। ইবন ইসহাক বলেন, যে বিপদ তাদের উপর নেমেছে তা দিয়ে খাঁটি করা পর্যন্ত আল্লাহ তাদের যাচাই করেন।"
+          },
+          {
+            "en": "The second answer is cleansing. Al-Farra' hears an unspoken word in the verse, sins: so that Allah may clear away the sins of those who believe. The third is takhlis, freeing a thing until only the thing itself is left; az-Zajjaj passes it on from al-Khalil. On this third reading, al-Qurtubi says, the sense is: to try the believers, so that He may reward them and free them of their sins. The commentators differ over which sense is meant, and this page does not rule between them.",
+            "bn": "দ্বিতীয় উত্তর হলো ধুয়ে পরিষ্কার করা। ফাররা আয়াতে একটা উহ্য শব্দ শুনতে পান, গুনাহ: যাতে আল্লাহ মুমিনদের গুনাহ মুছে দেন। তৃতীয় উত্তর তাখলীস, কোনো জিনিসকে এমনভাবে ভেজালমুক্ত করা যেন শুধু আসলটুকু থাকে। খলীলের সূত্রে এ অর্থ জানান যাজ্জাজ। কুরতুবী বলেন, এই তৃতীয় অর্থ ধরলে কথাটা দাঁড়ায়: মুমিনদের পরীক্ষা করা, যাতে তিনি তাদের সওয়াব দেন আর গুনাহ থেকে মুক্ত করেন। এখানে কোন অর্থটা উদ্দেশ্য, তা নিয়ে তাফসীরকারদের মত এক নয়, আর এ পাতা তাঁদের মধ্যে ফয়সালা করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rope Worn Smooth",
+          "bn": "হাতে হাতে মসৃণ রশি"
+        },
+        "p": [
+          {
+            "en": "Behind the word stand things that people handled every day. A rope is said to be mahis, Ibn 'Atiyya explains, when it has passed through the hand so often that its fuzz is gone and it runs smooth. At-Tantawi brings in gold. The same verb is used when gold is put to the fire and whatever base matter was mixed into it is taken away.",
+            "bn": "শব্দটির পেছনে আছে এমন সব জিনিস, যা মানুষ রোজ হাতে নিত। ইবন আতিয়্যা বোঝান, রশিকে এ শব্দে বর্ণনা করা হয় তখন, যখন বারবার হাতের ভেতর দিয়ে যেতে যেতে তার আঁশ উঠে যায় আর সেটা মসৃণ হয়ে পড়ে। তানতাবী আনেন সোনার উদাহরণ। সোনা আগুনে দিয়ে তার ভেতরের খাদ বের করে ফেললে সে বেলায়ও এই একই ক্রিয়া চলে।"
+          },
+          {
+            "en": "Those who take the word as testing have a picture too. Ibn al-Jawzi cites a line of verse about a man called Fudayl, who was like a thing wrapped up, \"and tamhis uncovered him until he became plain to me\" (our translation). One thing is common to these pictures, and the observation is ours. Nobody throws away the rope, the gold or the man. The handling is rough and it takes time, but what is being worked on is being kept. What goes is only what was clinging to it.",
+            "bn": "যাঁরা শব্দটিকে যাচাই অর্থে নেন, তাঁদের হাতেও একটা ছবি আছে। ইবনুল জাওযী একটি কবিতার চরণ আনেন ফুদাইল নামের এক লোককে নিয়ে। সে ছিল মোড়কে জড়ানো জিনিসের মতো, 'তারপর তামহীস তাকে খুলে দিল, শেষে সে আমার কাছে স্পষ্ট হয়ে গেল' (আমাদের অনুবাদ)। এ ছবিগুলোর একটা জায়গায় মিল আছে, এ পর্যবেক্ষণ আমাদের নিজেদের। রশি, সোনা বা মানুষটা, কাউকেই ফেলে দেওয়া হয় না। ঘষামাজাটা শক্ত, সময়ও লাগে। কিন্তু যার উপর কাজ চলছে, তাকে রেখে দেওয়ার জন্যই কাজ চলছে। যায় শুধু সেটুকু, যা গায়ে লেগে ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cleared of What, and of Whom",
+          "bn": "কী থেকে মুক্ত, কাদের থেকে মুক্ত"
+        },
+        "p": [
+          {
+            "en": "Cleared of what, then? Al-Baghawi answers: of sins. As-Sa'di says of their sins and their faults. He adds a second clearing: the believers are cleared of the hypocrites among them, are rid of them, and can now recognise them. Al-Muyassar puts both into a sentence about the defeat at Uhud: it was a test and a refining for the believers, and it freed them from the hypocrites.",
+            "bn": "তাহলে কী থেকে মুক্ত করা? বাগাভীর উত্তর: গুনাহ থেকে। সা'দী বলেন, তাদের গুনাহ ও দোষত্রুটি থেকে। এরপর তিনি দ্বিতীয় আরেক মুক্তির কথা বলেন। মুমিনরা তাদের ভেতরে মিশে থাকা মুনাফিকদের থেকেও মুক্ত হয়, তাদের হাত থেকে রেহাই পায়, আর কে কোনজন তা চিনতে পারে। আল-মুয়াসসার উহুদের পরাজয় নিয়ে দুটি কথাই এক বাক্যে আনে: তা ছিল মুমিনদের জন্য পরীক্ষা ও শোধন, আর মুনাফিকদের থেকে তাদের মুক্তি।"
+          },
+          {
+            "en": "Ibn 'Atiyya shares the two out between the dead and the living. When the turn goes against the believers, Allah clears those who fell as martyrs of their sins, and clears those still alive of the hypocrites in their midst by setting them apart. How that sorting showed itself is told in the reflection on 3:166. The Qur'an uses this verb in one other place, 3:154, where what is sifted lies in the hearts. The sorting is Allah's act, and this verse gives nobody leave to call a living person a hypocrite.",
+            "bn": "ইবন আতিয়্যা দুটিকে ভাগ করে দেন শহীদ ও জীবিতদের মধ্যে। পালা যখন মুমিনদের বিপক্ষে যায়, আল্লাহ তখন শহীদদের তাঁদের গুনাহ থেকে মুক্ত করেন। আর যাঁরা বেঁচে আছেন, তাঁদের মুক্ত করেন ভেতরের মুনাফিকদের আলাদা করে দিয়ে। সেই বাছাই কীভাবে প্রকাশ পেয়েছিল, তা আছে ৩:১৬৬ আয়াতের আলোচনায়। কুরআনে এ ক্রিয়া আর একটি জায়গাতেই আছে, ৩:১৫৪ আয়াতে। সেখানে যা ছেঁকে নেওয়া হয়, তা থাকে অন্তরে। বাছাইটা আল্লাহর কাজ, আর জীবিত কোনো মানুষকে মুনাফিক বলার অনুমতি এ আয়াত কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If They Had Any Sins",
+          "bn": "গুনাহ যদি থেকে থাকে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir puts an if into his explanation, and it matters. Allah expiates their sins, he writes, if they had sins; and if not, He raises them in rank according to what struck them. So even here, speaking of Uhud, he does not say that every wound answered to a sin. Al-Wahidi relays from Ibn 'Abbas (RA), without giving a chain, where the cleansing is heading: Allah clears their sins until they meet Him with no evil deed left for which He would punish them.",
+            "bn": "ইবন কাসীর তাঁর ব্যাখ্যায় একটা 'যদি' রাখেন, আর সেটা গুরুত্বপূর্ণ। তিনি লেখেন, তাদের গুনাহ থাকলে আল্লাহ তা মোচন করেন, আর না থাকলে যে আঘাত তারা পেয়েছে সে অনুযায়ী তাদের মর্যাদা বাড়িয়ে দেন। অর্থাৎ খোদ উহুদের কথা বলতে গিয়েও তিনি বলেন না যে প্রতিটি ক্ষতের পেছনে একটা গুনাহ ছিল। এ পরিশুদ্ধি কোথায় গিয়ে পৌঁছায়, ইবন আব্বাস (রাঃ)-এর নামে ওয়াহিদী তা জানান, কোনো সনদ উল্লেখ না করে: আল্লাহ তাদের গুনাহ মুছতে থাকেন, শেষে তারা তাঁর সঙ্গে দেখা করে এমন অবস্থায় যে শাস্তি পাওয়ার মতো কোনো মন্দ কাজ আর বাকি নেই।"
+          },
+          {
+            "en": "None of the commentaries read here brings a graded hadith for this verse. A general narration, not attached to it, says something very close to that report. At-Tirmidhi records it (2399) and grades it hasan sahih. Abu Hurayrah (RA) narrates that the Messenger of Allah ﷺ said: \"Trials will not cease afflicting the believing man and the believing woman in their self, children, and wealth, until they meet Allah without having any sin.\" The sentence is about where the road ends.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের জন্য মান উল্লেখ করা কোনো হাদীস আনেনি। তবে এ আয়াতের সঙ্গে যুক্ত নয় এমন একটি সাধারণ হাদীসে ওই কথার খুব কাছাকাছি কথা আছে। তিরমিযী এটি এনেছেন (২৩৯৯) এবং হাসান সহীহ বলেছেন। আবু হুরাইরা (রাঃ) বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: 'মুমিন পুরুষ ও মুমিন নারীর নিজের উপর, তার সন্তানের উপর ও তার সম্পদের উপর বিপদ লেগেই থাকে, যতক্ষণ না সে আল্লাহর সঙ্গে এমন অবস্থায় দেখা করে যে তার কোনো গুনাহ নেই' (আমাদের অনুবাদ)। কথাটা পথের শেষ কোথায়, তা নিয়ে।"
+          },
+          {
+            "en": "Another general narration comes from a sickroom. In Muslim (2575), Jabir ibn 'Abdullah (RA) reports that the Prophet ﷺ visited a woman named as Umm as-Sa'ib or Umm al-Musayyab (RA) and asked why she was shivering. Fever, she said, may Allah not bless it. He answered: \"Don't curse fever for it expiates the sin of the children of Adam just as furnace removes the alloy of iron.\" The Arabic for what leaves the iron is khabath, dross, the word at-Tantawi uses for what leaves the gold.",
+            "bn": "আরেকটি সাধারণ হাদীস এসেছে এক রোগীর ঘর থেকে। মুসলিমে (২৫৭৫) জাবির ইবন আবদুল্লাহ (রাঃ) জানান, নবী ﷺ এক নারীকে দেখতে গেলেন, বর্ণনায় যাঁর নাম উম্মুস সাইব অথবা উম্মুল মুসাইয়াব (রাঃ)। জিজ্ঞেস করলেন, তিনি কাঁপছেন কেন। তিনি বললেন, জ্বর, আল্লাহ এতে বরকত না দিন। নবী ﷺ বললেন: 'জ্বরকে গালি দেবেন না, কারণ তা আদমসন্তানের গুনাহ দূর করে দেয়, যেমন কামারের হাপর লোহার খাদ দূর করে' (আমাদের অনুবাদ)। লোহা থেকে যা বেরিয়ে যায়, আরবিতে তার নাম খাবাস, খাদ। সোনা থেকে যা বেরোয়, তার জন্যও তানতাবী এ শব্দটিই ব্যবহার করেন।"
+          },
+          {
+            "en": "These words are medicine, and they can be misused as a blow. If you are ill, or grieving, or have been hurt by someone, nobody can tell you from this verse that your pain proves a sin or Allah's anger, or that you needed it. Ibn Kathir's if stands against that, and the narrations say what a trial carries away, not why it came. Nor, we add, does anything here ask you to refuse treatment or to stay in a harm you can leave. The reflection on 3:165 says more about this, and a narration in which even a thorn raises a rank is at 42:30.",
+            "bn": "এ কথাগুলো ওষুধ, কিন্তু ভুল হাতে আঘাতও হয়ে যেতে পারে। আপনি যদি অসুস্থ হন, শোকে থাকেন বা কারও হাতে আঘাত পেয়ে থাকেন, এ আয়াত দেখিয়ে কেউ আপনাকে বলতে পারে না যে আপনার কষ্ট কোনো গুনাহের বা আল্লাহর রাগের প্রমাণ, কিংবা এ কষ্ট আপনার দরকার ছিল। ইবন কাসীরের ওই 'যদি' এমন কথার বিপক্ষেই দাঁড়ায়। আর হাদীস দুটি বলে বিপদ কী নিয়ে যায়, কেন এল তা বলে না। আমরা এটুকু যোগ করি: চিকিৎসা না নিতে, কিংবা যে ক্ষতি থেকে সরে আসা যায় তার মধ্যে পড়ে থাকতে, এখানকার কোনো কথাই আপনাকে বলে না। এ নিয়ে আরও কথা আছে ৩:১৬৫ আয়াতের আলোচনায়। আর ৪২:৩০ আয়াতের আলোচনায় আছে এমন এক হাদীস, যেখানে সামান্য কাঁটাতেও মর্যাদা বাড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Less and Less, Then Nothing",
+          "bn": "কমতে কমতে শেষ"
+        },
+        "p": [
+          {
+            "en": "The second verb is yamhaq. At-Tabari explains that Allah decreases them and brings them to an end. From Ibn 'Abbas (RA) he records a single word, He decreases them. The moon's muhaq, its last thinning, is from the same root; the reflection on 2:276, the only other verse with this verb, describes it. At-Tantawi gives the root sense as lessening little by little until nothing remains. Al-Mufaddal, quoted by ar-Razi, looks at the end: the whole thing goes, until none of it is seen.",
+            "bn": "দ্বিতীয় ক্রিয়াটি ইয়ামহাক। তাবারী বোঝান, আল্লাহ তাদের কমিয়ে দেন ও নিঃশেষ করেন। ইবন আব্বাস (রাঃ) থেকে তিনি আনেন এক শব্দের ব্যাখ্যা, তিনি তাদের কমিয়ে দেন। মাসের শেষে চাঁদের ক্ষয়, মুহাক, একই মূলের শব্দ। এ ক্রিয়া কুরআনে আর আছে শুধু ২:২৭৬ আয়াতে, চাঁদের ছবিটাও সেখানকার আলোচনায় আছে। তানতাবীর মতে মূল অর্থ হলো একটু একটু করে কমতে কমতে নিঃশেষ হওয়া। রাযীর উদ্ধৃতিতে মুফাদ্দাল তাকান শেষটার দিকে: পুরো জিনিসটাই চলে যায়, তার কিছুই আর চোখে পড়ে না।"
+          },
+          {
+            "en": "What exactly is worn away? Ibn al-Jawzi gathers four answers. Allah destroys them, from Ibn 'Abbas (RA); He takes away their call, from Muqatil; He decreases them and makes them few, from al-Farra'; He makes their deeds come to nothing, which az-Zajjaj mentions as possible. Ibn Ishaq, in at-Tabari, looks in another direction: Allah undoes what the hypocrites say with their tongues and do not hold in their hearts, until the disbelief they were hiding shows. Ibn Zayd looks past this life. Some are effaced in this world, he says, and the rest in the Hereafter, in the Fire.",
+            "bn": "ঠিক কী ক্ষয়ে যায়? ইবনুল জাওযী চারটি উত্তর জড়ো করেন। আল্লাহ তাদের ধ্বংস করেন, এ কথা ইবন আব্বাস (রাঃ) থেকে। তাদের ডাক বা প্রচার মুছে দেন, এ কথা মুকাতিলের। তাদের কমিয়ে দেন ও সংখ্যায় অল্প করে দেন, এটি ফাররার। তাদের আমল নিষ্ফল করে দেন, যাজ্জাজ এটিকে সম্ভব বলে উল্লেখ করেন। তাবারীর বর্ণনায় ইবন ইসহাক তাকান অন্য দিকে: মুনাফিকরা মুখে যা বলে অথচ অন্তরে রাখে না, আল্লাহ তা বাতিল করে দেন, শেষে তাদের লুকানো কুফরি বেরিয়ে পড়ে। ইবন যায়দ তাকান দুনিয়ার ওপারে। তিনি বলেন, কেউ নিশ্চিহ্ন হয় দুনিয়াতেই, বাকিরা আখিরাতে, আগুনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Removals, Face to Face",
+          "bn": "মুখোমুখি দুই মুছে ফেলা"
+        },
+        "p": [
+          {
+            "en": "Az-Zajjaj, as ar-Razi relates him, sets the two verbs opposite each other. If the turn goes to the disbelievers, its purpose is to clear the believers' sins; if it goes to the believers, its purpose is to efface those disbelievers. In the first case sins perish, in the second the people themselves, and ar-Razi's text calls the pairing a subtle one. Al-Alusi says that both words mean a removal: one takes away traces and stains, the other takes away the thing itself.",
+            "bn": "রাযীর বর্ণনায় যাজ্জাজ ক্রিয়া দুটিকে মুখোমুখি বসান। পালা যদি কাফিরদের হাতে যায়, উদ্দেশ্য মুমিনদের গুনাহ মোছা। আর মুমিনদের হাতে গেলে উদ্দেশ্য ওই কাফিরদের নিশ্চিহ্ন করা। প্রথম ক্ষেত্রে শেষ হয় গুনাহ, দ্বিতীয় ক্ষেত্রে মানুষগুলো নিজেরাই। রাযীর ভাষ্যে এ এক সূক্ষ্ম মিল। আলূসী বলেন, দুটি শব্দেই কিছু একটা সরানোর অর্থ আছে। একটিতে সরে দাগ আর ময়লা, অন্যটিতে খোদ জিনিসটাই।"
+          },
+          {
+            "en": "How could a day the other side won help to efface them? Ibn Kathir answers that when they gain the upper hand they transgress and grow arrogant, and this becomes the cause of their ruin. Ibn 'Ashur thinks of Uhud itself. They had put the blow of Badr out of mind, and their success now made them surer of themselves, supposing that the Muslims' strength was gone, while the believers were in fact increasing. Uhud as respite is discussed in the reflection on 3:137.",
+            "bn": "যে দিন ওপক্ষ জিতল, সে দিন কীভাবে তাদেরই নিশ্চিহ্ন হওয়ার কারণ হয়? ইবন কাসীরের জবাব: তারা জয়ী হলে সীমা ছাড়ায় ও দম্ভে মাতে, আর সেটাই হয়ে দাঁড়ায় তাদের ধ্বংসের কারণ। ইবন আশূর ভাবেন খোদ উহুদের কথা। বদরের আঘাত তারা ভুলে বসেছিল। এবারের সাফল্যে নিজেদের উপর তাদের ভরসা আরও বাড়ে, তারা ধরে নেয় মুসলিমদের শক্তি শেষ। অথচ মুমিনরা তখন বেড়েই চলেছেন। উহুদকে অবকাশ হিসেবে দেখার কথা আছে ৩:১৩৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Lived On in Disbelief",
+          "bn": "অনেকে তো রয়েই গেল"
+        },
+        "p": [
+          {
+            "en": "Yet many who did not believe lived on, and the commentators say so themselves. Abu Hayyan finds it evident that the word disbelievers, though general in form, is meant of a particular group: those who fought the Messenger of Allah ﷺ. His reason is plain. Allah did not efface every disbeliever, and many of them remained as they were. Ar-Razi calls this the likelier view and names the day, Uhud. Abu as-Su'ud draws the line closer still. They are those who fought him on that day and then persisted in disbelief.",
+            "bn": "অথচ ঈমান না আনা বহু মানুষ এরপরও বেঁচে ছিল, আর তাফসীরকাররা নিজেরাই সে কথা বলেন। আবু হাইয়ানের কাছে এটাই স্পষ্ট যে 'কাফিরগণ' শব্দটি দেখতে সাধারণ হলেও এখানে উদ্দেশ্য নির্দিষ্ট একটা দল, যারা রাসূলুল্লাহ ﷺ-এর বিরুদ্ধে যুদ্ধ করেছিল। তাঁর যুক্তি সোজা। আল্লাহ প্রত্যেক কাফিরকে নিশ্চিহ্ন করেননি, তাদের অনেকেই আগের মতো রয়ে গেছে। রাযী একেই বেশি কাছাকাছি মত বলেন, আর দিনটার নামও নেন, উহুদ। আবুস সুঊদ সীমা আরও ছোট করেন: যারা সেদিন তাঁর বিরুদ্ধে লড়েছিল এবং তারপরও কুফরিতে অটল থেকেছে।"
+          },
+          {
+            "en": "That last condition leaves a door open, and some walked through it. Abu Sufyan spoke for the other side at Uhud and later entered Islam, as the reflection on 3:140 recalls; the one on 3:128 names more such men. The verse speaks of one battle in the Prophet's ﷺ lifetime, and the One who effaces in it is Allah. Nobody may appoint himself its instrument, turn it on a neighbour of another faith, or read the outcome of a present-day conflict out of it.",
+            "bn": "শেষ শর্তটা একটা দরজা খোলা রাখে, আর কেউ কেউ সে দরজা দিয়ে ঢুকেছেনও। উহুদে আবু সুফিয়ান কথা বলেছিলেন ওপক্ষের হয়ে, পরে তিনি ইসলাম গ্রহণ করেন। ৩:১৪০ আয়াতের আলোচনায় তা আছে, আর ৩:১২৮ আয়াতের আলোচনায় আছে এমন আরও কয়েকজনের নাম। আয়াতটি নবী ﷺ-এর জীবদ্দশার একটি যুদ্ধ নিয়ে, আর এখানে নিশ্চিহ্ন করার কাজটা আল্লাহর। কেউ নিজেকে এ আয়াতের হাতিয়ার ভাবতে পারে না, ভিন্ন ধর্মের প্রতিবেশীর উপর একে চালাতে পারে না, আজকের কোনো সংঘাতের ফলও এখান থেকে পড়তে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Sirin's Short Prayer",
+          "bn": "ইবন সীরীনের ছোট্ট দোয়া"
+        },
+        "p": [
+          {
+            "en": "What did these words do for those who had just buried their friends? Abu Hayyan hears comfort in them, and good news. The turn against the believers, he says, was not because they were of little worth, and it took nothing from their standing. Al-Biqa'i adds that Allah makes their misfortune a cause of their strength. None of that is easy to feel on the day itself, and nobody in fresh grief should be hurried towards it. The words will still be there when they can be heard. That remark is ours.",
+            "bn": "সদ্য আপনজনদের দাফন করে আসা মানুষগুলোর কাছে এ কথাগুলো কী নিয়ে এসেছিল? আবু হাইয়ান এতে শোনেন সান্ত্বনা আর সুসংবাদ। তিনি বলেন, পালাটা মুমিনদের বিপক্ষে গেছে তাঁরা তুচ্ছ বলে নয়, আর এতে তাঁদের মর্যাদাও একটুও কমেনি। বিকাঈ যোগ করেন, আল্লাহ তাঁদের বিপদকেই তাঁদের শক্তির কারণ বানিয়ে দেন। ঘটনার দিনে এসব অনুভব করা সহজ নয়, আর সদ্য শোক পাওয়া কাউকে সেদিকে তাড়া দেওয়াও ঠিক নয়। কথাগুলো থেকে যাবে, যেদিন শোনার মতো অবস্থা হবে সেদিনের জন্য। এ মন্তব্য আমাদের নিজেদের।"
+          },
+          {
+            "en": "As-Suyuti relays from Ibn Sa'd, without a grading, that when Muhammad ibn Sirin recited this verse he would say: \"O Allah, purify us, and do not make us disbelievers\" (our translation). He asks for the first half of the verse and asks to be kept from the second. He does not ask for hardship, and that remark is ours; the reflection on 3:142 has the narration on asking Allah for well-being. His prayer can be ours tonight. Then begin where a beginning is possible: one sin named before Allah and left, one right given back, one person in pain visited with no explanation in hand.",
+            "bn": "ইবন সা'দের সূত্রে, কোনো মান উল্লেখ না করে, সুয়ূতী জানান, মুহাম্মাদ ইবন সীরীন এ আয়াত তিলাওয়াত করলে বলতেন: 'হে আল্লাহ, আমাদের পরিশুদ্ধ করুন, আর আমাদের কাফির বানাবেন না' (আমাদের অনুবাদ)। আয়াতের প্রথম অংশটা তিনি নিজের জন্য চান, আর দ্বিতীয় অংশ থেকে বাঁচতে চান। কষ্ট তিনি চান না, এ মন্তব্য আমাদের। আল্লাহর কাছে নিরাপত্তা চাওয়ার হাদীসটি আছে ৩:১৪২ আয়াতের আলোচনায়। আজ রাতে তাঁর দোয়াটা আমাদেরও হতে পারে। তারপর শুরু করা যায় যেখান থেকে সম্ভব: আল্লাহর সামনে একটা গুনাহের নাম নিয়ে সেটা ছেড়ে দেওয়া, কারও একটা হক ফিরিয়ে দেওয়া, কষ্টে থাকা একজনকে দেখতে যাওয়া, কোনো ব্যাখ্যা সঙ্গে না নিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "3:142": {
     "sections": [
       {

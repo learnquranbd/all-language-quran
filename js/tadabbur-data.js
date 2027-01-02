@@ -83555,6 +83555,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You are looked after through every night and day by the Most Merciful. Notice it, thank Him, and let His remembrance be near you when you lie down and when you rise.",
     "lessonBn": "প্রতিটি রাত ও দিনে রহমান আপনাকে আগলে রাখছেন। সেটা খেয়াল করুন, তাঁর শোকর করুন, আর শোয়ার সময় ও ওঠার সময় তাঁর স্মরণ কাছে রাখুন।"
+  },
+  "3:141": {
+    "reflectionEn": "They had come down from Uhud with wounds to dress and friends left behind. Then they heard why the day had turned: so that Allah may purify those who believe. Purify, not discard. An old rope grows smooth because so many hands have pulled it, and gold is put to the fire because someone means to keep it. I would rather be cleaned gently, and I am allowed to ask for that. The verse does not tell me to look at another person's pain and guess at its reason. Only their Lord knows that. My part is nearer: to stay near Him on a hard day, to let go of what is coming off, and to ask Him to make me clean.",
+    "reflectionBn": "উহুদ থেকে তাঁরা নেমে এসেছিলেন ক্ষত নিয়ে, আপনজনদের হারিয়ে। তারপর শুনলেন দিনটা কেন ঘুরে গিয়েছিল: আল্লাহ যেন মুমিনদের পরিশুদ্ধ করেন। পরিশুদ্ধ করেন, ফেলে দেন না। পুরোনো রশি মসৃণ হয় বহু হাতের টানে। আর সোনা আগুনে দেওয়া হয়, কারণ কেউ সেটা রেখে দিতে চায়। আমি চাই পরিষ্কার হওয়াটা সহজে হোক, আর সেটা চাইতে আমার মানা নেই। অন্যের কষ্ট দেখে তার কারণ আন্দাজ করতেও আয়াতটা আমাকে বলে না। সে কথা শুধু তার রবই জানেন। আমার কাজ আরও কাছের: কঠিন দিনে তাঁর কাছাকাছি থাকা, যা খসে পড়ছে তা আঁকড়ে না ধরা, আর তাঁর কাছেই চাওয়া, তিনি যেন আমাকে পরিষ্কার করে দেন।",
+    "pointsEn": [
+      "Which habit or grudge has a hard season been loosening in me, and am I still gripping it?",
+      "Have I ever explained someone's illness or loss to them when they only needed me to sit with them?",
+      "When something goes well for me, does it make me gentler or more sure of myself?",
+      "What would I be ashamed to still be carrying when I meet Allah?",
+      "Do I take a painful day as proof that Allah has turned from me, and where did I learn to think so?"
+    ],
+    "pointsBn": [
+      "কঠিন সময়টা আমার কোন অভ্যাস বা কোন মনের ক্ষোভ আলগা করে দিচ্ছে? আমি কি এখনো সেটা মুঠোয় ধরে আছি?",
+      "কারও শুধু পাশে বসার একজন মানুষ দরকার ছিল, আর আমি তাকে তার অসুখ বা ক্ষতির কারণ বোঝাতে বসেছি, এমন কি হয়েছে?",
+      "আমার কোনো কিছু ভালো চললে আমি কি আরও নরম হই, নাকি নিজের উপর ভরসা বেড়ে যায়?",
+      "আল্লাহর সামনে দাঁড়ানোর দিনও কোন জিনিসটা সঙ্গে রয়ে গেলে আমি লজ্জা পাব?",
+      "কষ্টের দিনকে কি আমি আল্লাহর মুখ ফিরিয়ে নেওয়ার প্রমাণ ভাবি? এমন ভাবতে আমি শিখলাম কোথায়?"
+    ],
+    "lessonEn": "Ask Allah to cleanse you, let hard days loosen what should go, and never tell a person in pain that it proves a sin.",
+    "lessonBn": "আল্লাহর কাছে পরিশুদ্ধি চান, যা যাওয়ার তা কঠিন দিনে ছেড়ে দিন, আর কষ্টে থাকা কাউকে কখনো বলবেন না যে এ কষ্ট তার গুনাহের প্রমাণ।"
   }
 };
 
