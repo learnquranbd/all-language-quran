@@ -4179,6 +4179,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "50:38": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Larger Work Than You",
+          "bn": "আপনার চেয়েও বড় এক সৃষ্টি"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad khalaqna as-samawati wal-arda wa-ma baynahuma fi sittati ayyam, wa-ma massana min lughub: We created the heavens and the earth and what is between them in six days, and no weariness touched Us. Thirteen Arabic words make two statements. The first tells what was made, and in how long. The second tells what the making did not do to the Maker. Seven verses of the Qur'an mention these six days, and this is the only one of them that goes on to deny tiredness.",
+            "bn": "ওয়া লাকাদ খালাকনাস সামাওয়াতি ওয়াল আরদা ওয়ামা বাইনাহুমা ফী সিত্তাতি আইয়্যাম, ওয়ামা মাসসানা মিন লুগূব: আমি আসমান, যমীন আর এ দুয়ের মাঝে যা আছে তা ছয়টি দিনে সৃষ্টি করেছি, আর কোনো ক্লান্তি আমাকে স্পর্শ করেনি। আরবির তেরোটি শব্দে দুটি কথা। প্রথমটি জানায় কী সৃষ্টি হলো, আর কত সময়ে। দ্বিতীয়টি জানায়, এই সৃষ্টি স্রষ্টার উপর কোন ছাপটা ফেলেনি। কুরআনের সাতটি আয়াতে এই ছয় দিনের কথা আছে। তার মধ্যে শুধু এই একটি আয়াতই এরপর ক্লান্তির কথা নাকচ করে।"
+          },
+          {
+            "en": "Al-Biqa'i, in Nazm ad-Durar, hears it joined to 50:16, which opened with the same two words, wa-laqad khalaqna, about the human being. Having spoken of a person, the surah now speaks of what is larger than a person in measure, and the emphatic opening, he says, is there to wake those who deny the rising. Ibn 'Ashur reaches back to 50:6, where the deniers were asked whether they had not looked at the sky above them and how it was built. For him this verse completes that description, so as to arrive at its own closing clause.",
+            "bn": "বিকাঈ তাঁর নাযমুদ দুরার কিতাবে এ আয়াতকে জুড়ে দেন ৫০:১৬ আয়াতের সঙ্গে। সেটিও শুরু হয়েছিল এই দুটি শব্দেই, ওয়া লাকাদ খালাকনা, তবে সেখানে কথা ছিল মানুষকে নিয়ে। মানুষের কথার পর সূরা এবার বলছে আকারে মানুষের চেয়ে বড় সৃষ্টির কথা। শুরুতে এত জোর কেন? তিনি বলেন, যারা পুনরুত্থান মানে না, তাদের জাগিয়ে দিতে। ইবন আশূর ফিরে যান ৫০:৬ আয়াতে। সেখানে প্রশ্ন ছিল, তারা কি তাদের উপরের আকাশের দিকে তাকায়নি, কীভাবে তা বানানো হয়েছে? তাঁর মতে এ আয়াত সেই বর্ণনা পূর্ণ করে, আর তা করে নিজের শেষ বাক্যটিতে পৌঁছানোর জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whatever Lies in the Middle",
+          "bn": "মাঝখানে যা কিছু আছে"
+        },
+        "p": [
+          {
+            "en": "What is between them? At-Tabari says the created beings between the seven heavens and the earth, and the Muyassar says the various kinds of creatures. Al-Biqa'i describes the middle by what it does: it holds the things without which life could not keep its order, as causes lead to their effects. None of them draws up a list. We can add, as our own note, that the middle is our address. The air we breathe, the cloud and the bird are all in that short phrase, and nothing we meet in a day falls outside what was made without weariness.",
+            "bn": "এ দুয়ের মাঝে কী আছে? তাবারী বলেন, সাতটি আসমান আর যমীনের মাঝের সৃষ্টিকুল। মুয়াসসার বলে, নানা জাতের সৃষ্টি। বিকাঈ মাঝখানটা চেনান তার কাজ দিয়ে: কারণ থেকে ফল, এই নিয়মে জীবন চলে, আর যেসব জিনিস না থাকলে সেই শৃঙ্খলা টিকত না, সেগুলো এখানেই। কেউই কোনো তালিকা দেননি। আমাদের নিজেদের একটা কথা যোগ করা যায়: এই মাঝখানটাই আমাদের ঠিকানা। যে বাতাসে শ্বাস নিই, যে মেঘ আর যে পাখি দেখি, সবই এই ছোট্ট কথাটুকুর ভেতরে। সারা দিনে যা কিছুর দেখা পাই, তার কোনোটাই ক্লান্তিহীন সেই সৃষ্টির বাইরে নয়।"
+          },
+          {
+            "en": "On the six days the comments are short, and they differ. As-Sa'di says the first was Sunday and the last Friday. Ad-Dahhak, in at-Tabari, gives each the measure of a thousand years of our counting. Ar-Razi reasons that a day in ordinary speech runs from sunrise to sunset, and before the heavens there was no sun, so he takes the six days as pointing to six stages. This page sets the views side by side and chooses none; the reflections on 10:3, 32:4 and 41:12 tell more. The verse gives the number and moves on to what it came to say.",
+            "bn": "ছয় দিন নিয়ে মুফাসসিরদের কথা এখানে সংক্ষিপ্ত, আর সবার কথা এক নয়। সা'দী বলেন, প্রথম দিনটি রবিবার, শেষটি শুক্রবার। তাবারীর বর্ণনায় দাহহাক প্রতিটি দিনের মাপ ধরেন আমাদের গণনার এক হাজার বছর। রাযীর যুক্তি অন্য: সাধারণ ভাষায় দিন মানে সূর্যোদয় থেকে সূর্যাস্ত, অথচ আসমান সৃষ্টির আগে সূর্যই ছিল না। তাই তিনি ছয় দিনকে ধরেন ছয়টি পর্যায়ের ইঙ্গিত হিসেবে। এখানে মতগুলো পাশাপাশি রাখা হলো, কোনোটি বেছে নেওয়া হয়নি। আরও কথা আছে ১০:৩, ৩২:৪ ও ৪১:১২ আয়াতের আলোচনায়। আয়াত সংখ্যাটা বলে দিয়েই এগিয়ে যায় তার আসল কথার দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lughub, a Rare Word",
+          "bn": "লুগূব, এক বিরল শব্দ"
+        },
+        "p": [
+          {
+            "en": "The word for weariness here is lughub, and the Qur'an uses it in only two verses, this one and 35:35. Al-Qurtubi explains it as tiredness and exhaustion and gives its verb, laghaba, yalghubu. Al-Mawardi quotes a line of rajaz verse in which a driver's mounts are described, with a word from the same root, as worn out. Ibn 'Ashur is the most exact: lughub is the exhaustion that comes from running and from hard labour. It is a word, then, for creatures whose strength has an edge, and who have come up against it.",
+            "bn": "এখানে ক্লান্তির জন্য এসেছে লুগূব শব্দটি। কুরআনে এর ব্যবহার কেবল দুটি আয়াতে, এখানে আর ৩৫:৩৫ আয়াতে। কুরতুবী এর অর্থ করেন ক্লান্তি ও অবসাদ, আর ক্রিয়াটাও জানিয়ে দেন: লাগাবা, ইয়ালগুবু। মাওয়ার্দী রাজায ছন্দের একটি পঙ্‌ক্তি আনেন, যেখানে এক চালকের বাহনগুলোকে একই মূলের একটি শব্দে ক্লান্ত বলা হয়েছে। সবচেয়ে মাপা কথা ইবন আশূরের: দৌড়ানো আর কঠিন খাটুনি থেকে যে অবসাদ আসে, তা-ই লুগূব। অর্থাৎ শব্দটা সেই সৃষ্টির, যার শক্তির একটা সীমা আছে, আর সে সেই সীমায় গিয়ে ঠেকেছে।"
+          },
+          {
+            "en": "The early explanations in at-Tabari touch different sides of it. Mujahid says nasab, fatigue, and so does Ibn 'Abbas (RA) in one report. Ibn Zayd says 'ana', toil. Sufyan says sa'ama, being weary of a thing, as when someone has simply had enough of it. Ibn 'Atiyya gathers exhaustion, fatigue and that weariness of a thing into a single definition. Strength can run out, and so can willingness. Taken together, these glosses deny both: making the heavens and the earth neither drained their Maker nor made Him weary of His work.",
+            "bn": "তাবারীর আনা প্রথম যুগের ব্যাখ্যাগুলো শব্দটির আলাদা আলাদা দিক ছোঁয়। মুজাহিদ বলেন নাসাব, মানে শ্রান্তি। একটি বর্ণনায় ইবন আব্বাস (রাঃ)-ও তা-ই বলেন। ইবন যায়দ বলেন আনা, মানে খাটুনির কষ্ট। সুফিয়ান বলেন সাআমা, মানে কোনো কিছুতে মন উঠে যাওয়া, যখন মানুষ বলে, আর ভালো লাগছে না। অবসাদ, শ্রান্তি আর এই মন উঠে যাওয়া, ইবন আতিয়্যা তিনটিকেই এক সংজ্ঞায় ধরেন। শক্তি ফুরাতে পারে, আগ্রহও ফুরাতে পারে। সব মিলিয়ে দেখলে দুটোই এখানে নাকচ: আসমান-যমীন গড়তে গিয়ে স্রষ্টার ক্ষমতায় টান পড়েনি, আর নিজের কাজে তাঁর বিরক্তিও আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Denied Down to a Touch",
+          "bn": "সামান্য ছোঁয়াটুকুও নেই"
+        },
+        "p": [
+          {
+            "en": "Why say that weariness did not touch, when it could have said, We did not tire? Ibn 'Ashur answers from the verb. Mass, he says, is at root a light laying of the hand on something, unlike a push or a slap. To deny the touch is to deny the faintest way a thing can reach someone, so its stronger forms are denied all the more. Al-Alusi hears the same thing in the last word, whose indefinite ending makes it small: any weariness at all. The verb and the noun are both brought down to their least, and even that least is absent.",
+            "bn": "'আমি ক্লান্ত হইনি' বললেই তো হতো, তাহলে 'ক্লান্তি স্পর্শ করেনি' বলা কেন? ইবন আশূর উত্তর খোঁজেন ক্রিয়াটিতে। তিনি বলেন, মাস-এর আসল অর্থ কোনো কিছুর উপর আলতো করে হাত রাখা, ধাক্কা বা চড়ের মতো নয়। কোনো কিছু কারও কাছে পৌঁছানোর সবচেয়ে হালকা ধরন হলো ছোঁয়া। সেটাই যখন নেই, তখন জোরালো কিছু তো আরও নেই। আলূসী একই কথা শোনেন শেষ শব্দটিতে। এর অনির্দিষ্ট রূপ অর্থকে ছোট করে আনে: এতটুকু ক্লান্তিও নয়। ক্রিয়া আর বিশেষ্য দুটোকেই নামিয়ে আনা হয়েছে সবচেয়ে অল্পে, আর সেই অল্পটুকুও নেই।"
+          },
+          {
+            "en": "The small wa before the clause matters too. Abu Hayyan allows two ways of taking it, as a description of the state in which the creating happened, or as a fresh statement. Ibn 'Ashur holds to the first and gives it great weight here: so vast a creation, in so short a span, while its Creator was not fatigued. On that reading the verse does more than report that nothing was felt afterwards. At no point while the heavens were being made was there any strain in the making.",
+            "bn": "বাক্যটির আগের ছোট্ট ওয়াও অক্ষরটিরও গুরুত্ব আছে। আবু হাইয়ান একে দুই অর্থে নেওয়ার সুযোগ রাখেন: হয় এটা বলছে কোন অবস্থায় সৃষ্টির কাজটা হলো, নয়তো এখান থেকে নতুন একটা কথা শুরু। ইবন আশূর প্রথমটি ধরেন, আর এখানে একে খুব ওজনদার মনে করেন: এত বিশাল সৃষ্টি, এত অল্প সময়ে, আর তাতে স্রষ্টার কোনো ক্লান্তি নেই। এভাবে পড়লে আয়াত শুধু এটুকু বলে না যে কাজের শেষে ক্লান্তি আসেনি। আসমান যখন সৃষ্টি হচ্ছিল, তখনও কোনো মুহূর্তে তাতে কোনো কষ্ট ছিল না।"
+          },
+          {
+            "en": "None of this invites us to picture how He creates. We know work from the inside as something that costs us, and 42:11 says there is nothing like Him. The commentators keep to denial: as-Sa'di stacks up four words, no tiredness, no fatigue, no weariness, no exhaustion, and offers no picture. What the verse says of the making, 2:255 says of the keeping, that guarding the heavens and the earth does not burden Him, and the reflection there explains that phrase.",
+            "bn": "তিনি কীভাবে সৃষ্টি করেন, তা কল্পনা করার ডাক এখানে নেই। আমাদের কাছে কাজ মানেই নিজের কিছু খরচ হয়ে যাওয়া। অথচ ৪২:১১ আয়াত বলে, তাঁর মতো কিছুই নেই। মুফাসসিরেরা থাকেন নাকচ করার মধ্যেই। সা'দী একের পর এক চারটি শব্দ বসান: ক্লান্তি নেই, শ্রান্তি নেই, অবসন্নতা নেই, অবসাদ নেই। কোনো ছবি তিনি আঁকেন না। এ আয়াত সৃষ্টি করা নিয়ে যা বলে, ২:২৫৫ আয়াত তা বলে রক্ষা করা নিয়ে: আসমান-যমীনের হেফাজত তাঁর উপর ভারী হয় না। কথাটির ব্যাখ্যা আছে সেখানকার আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Saying That Is Answered",
+          "bn": "যে কথার জবাব এসেছে"
+        },
+        "p": [
+          {
+            "en": "Many commentators say the closing words answer a claim. In at-Tabari and Ibn Kathir, Qatada relates it as a claim made among Jews of that time: that Allah created the heavens and the earth in six days and then rested on the seventh, the Sabbath. Allah, he says, showed this to be untrue: no weariness touched Us. Al-Qurtubi has it from Qatada and al-Kalbi, and Ibn al-Jawzi from the commentators at large. Al-Baghawi and at-Tabari also carry a report of a conversation with the Prophet ﷺ about what was made on which day. Neither grades it, so it is only mentioned here.",
+            "bn": "অনেক মুফাসসির বলেন, শেষের কথাটা একটা দাবির জবাব। তাবারী ও ইবন কাসীরে কাতাদার বর্ণনা আছে: সে সময়ের ইহুদিদের মধ্যে একটা দাবি ছিল, আল্লাহ ছয়টি দিনে আসমান ও যমীন সৃষ্টি করে সপ্তম দিনে, অর্থাৎ শনিবারে, বিশ্রাম নিয়েছেন। কাতাদা বলেন, আল্লাহ জানিয়ে দিলেন কথাটা সত্য নয়: কোনো ক্লান্তি আমাকে স্পর্শ করেনি। কুরতুবী এটি আনেন কাতাদা ও কালবী থেকে, ইবনুল জাওযী সাধারণভাবে মুফাসসিরদের থেকে। কোন দিনে কী সৃষ্টি হয়েছে, তা নিয়ে নবী ﷺ-এর সঙ্গে এক কথোপকথনের বর্ণনাও আছে বাগাভী ও তাবারীতে। দুজনের কেউই এর মান জানাননি, তাই এখানে শুধু উল্লেখটুকুই থাকল।"
+          },
+          {
+            "en": "Where was it said? Qatada and al-Kalbi speak of Madinah. Ibn 'Atiyya places the saying in Makkah, before the Hijra. Ibn 'Ashur speaks of some Jews in Makkah, and thinks the Madinah view strained, because the surah is held to be Makkan and Jews used to travel there. The reflection on 50:1 records an opinion that sets this one verse apart from the rest. The question stays open here. What the verse corrects is a sentence about Allah. It describes what was said then, and it licenses nothing against any living person or community.",
+            "bn": "কথাটা বলা হয়েছিল কোথায়? কাতাদা ও কালবী বলেন মদীনার কথা। ইবন আতিয়্যার মতে তা মক্কায়, হিজরতের আগে। ইবন আশূর বলেন মক্কার কিছু ইহুদির কথা। মদীনার মতটা তাঁর কাছে টেনে আনা ব্যাখ্যা মনে হয়, কারণ সূরাটিকে মক্কী বলেই ধরা হয়, আর ইহুদিরা মক্কাতেও যাতায়াত করত। ৫০:১ আয়াতের আলোচনায় এমন একটি মতও আছে, যা শুধু এই একটি আয়াতকে সূরার বাকি অংশ থেকে আলাদা ধরে। প্রশ্নটা এখানে খোলাই থাকল। আয়াত শুধরে দিচ্ছে আল্লাহকে নিয়ে বলা একটা কথা। তখন যা বলা হয়েছিল, আয়াত তারই বর্ণনা দেয়। আজকের কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Doubt About the Rising",
+          "bn": "নাকি পুনরুত্থান নিয়ে সংশয়"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi knows that account and passes it on, and then says what seems to him the apparent sense: the reply is to the idolater, and the heavens and the earth are brought as evidence. We did not tire at the first creation, he paraphrases, so as to be unable to repeat it. He sets it beside 50:15, where Allah asks, were We wearied by the first creation? The doubt itself was voiced near the start of the surah. In 50:3 the deniers spoke of dying and becoming dust, and called the return far-fetched.",
+            "bn": "রাযী ওই বর্ণনা জানেন, উল্লেখও করেন। তারপর বলেন, তাঁর কাছে যে অর্থটা বেশি প্রকাশ্য: জবাবটা মুশরিককে দেওয়া, আর আসমান-যমীন আনা হয়েছে প্রমাণ হিসেবে। নিজের ভাষায় তিনি অর্থ করেন, প্রথমবার সৃষ্টি করতে গিয়ে আমি এমন ক্লান্ত হইনি যে আবার তা করতে পারব না। পাশে রাখেন ৫০:১৫ আয়াত, যেখানে আল্লাহ জিজ্ঞেস করেন, প্রথমবার সৃষ্টি করে আমি কি ক্লান্ত হয়ে পড়েছি? সংশয়টা উঠেছিল সূরার শুরুর দিকেই। ৫০:৩ আয়াতে অস্বীকারকারীরা বলেছিল মরে মাটি হয়ে যাওয়ার কথা, আর ফিরে আসাকে বলেছিল সুদূর ব্যাপার।"
+          },
+          {
+            "en": "Ibn Kathir opens with the same point: the verse establishes the return, since whoever could create the heavens and the earth without tiring is all the more able to give life to the dead. As-Sa'di and the Muyassar reason in the same way. Ibn Kathir supports it with 46:33 and 40:57, whose own reflections follow that argument, and then relates Qatada's account as well. Ibn 'Ashur too keeps both, saying that the deniers' objection came down to imagining Allah's power as too narrow for the task. This page chooses neither over the other.",
+            "bn": "ইবন কাসীর শুরুই করেন এই কথা দিয়ে: আয়াতটি পুনরুত্থান সাব্যস্ত করে। যিনি ক্লান্ত না হয়ে আসমান-যমীন সৃষ্টি করতে পারেন, মৃতকে জীবিত করা তো তিনি আরও বেশি পারেন। সা'দী ও মুয়াসসারের যুক্তিও এটাই। ইবন কাসীর সমর্থনে আনেন ৪৬:৩৩ ও ৪০:৫৭, আর সে যুক্তির বিস্তার আছে ওই দুই আয়াতের আলোচনায়। এরপর তিনি কাতাদার বর্ণনাও আনেন। ইবন আশূরও দুটো কথাই রাখেন। তিনি বলেন, অস্বীকারকারীদের আপত্তির গোড়ায় ছিল একটা ধারণা, এ কাজের জন্য আল্লাহর ক্ষমতা যেন যথেষ্ট প্রশস্ত নয়। এ লেখা কোনোটিকে অন্যটির উপরে রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Trace in the Work",
+          "bn": "সৃষ্টিতে ক্লান্তির ছাপ নেই"
+        },
+        "p": [
+          {
+            "en": "Al-Biqa'i offers a way to test the claim by looking. Had there been any exhaustion, he reasons, it would have meant weakness, and weakness would have meant spoiling. Some part of creation would then have come out other than He willed, handled differently from the rest. Yet you see the whole of it on one level, he says, the command carried through and the handling complete. He ends with the root of the word: the Arabs also call a poor, spoiled feather lughab.",
+            "bn": "দাবিটা চোখে দেখে মিলিয়ে নেওয়ার একটা পথ দেখান বিকাঈ। তাঁর যুক্তি, অবসাদ যদি থাকত, তাহলে দুর্বলতা আসত, আর দুর্বলতা থেকে আসত খুঁত। তখন সৃষ্টির কোনো না কোনো অংশ হতো তাঁর ইচ্ছার চেয়ে অন্য রকম, বাকিগুলোর সঙ্গে তার মিল থাকত না। অথচ আপনারা দেখছেন সবকিছু সমান: সবখানে হুকুম কার্যকর, সবখানে নিয়ন্ত্রণ পূর্ণ। শেষে তিনি যান শব্দটির মূলে। আরবরা বাজে, নষ্ট পালককেও বলে লুগাব।"
+          },
+          {
+            "en": "Anyone who has worked late knows what he means. Our tiredness shows in what we make: the last rows of stitching wander, the final page is copied carelessly. That comparison is ours, and it is about us only. In 67:3 the Qur'an invites the same kind of look, saying that you will see no unevenness in what the Most Merciful has created, and telling the reader to turn the eyes back and check. Looking that way, we might add, the nearest leaf is as complete in its making as the farthest star.",
+            "bn": "রাত জেগে যিনি কাজ করেছেন, তিনি কথাটা বুঝবেন। আমাদের ক্লান্তি ধরা পড়ে আমাদের কাজে: শেষ দিকের সেলাই বেঁকে যায়, শেষ পাতাটা লেখা হয় অযত্নে। তুলনাটা আমাদের, আর তা কেবল আমাদের নিয়েই। ৬৭:৩ আয়াতে কুরআন এমন করেই তাকাতে বলে: পরম দয়াময়ের সৃষ্টিতে আপনি কোনো অসামঞ্জস্য দেখবেন না, আবার চোখ ফিরিয়ে দেখুন। সেভাবে তাকিয়ে আমরা বলতে পারি, হাতের কাছের পাতাটির সৃষ্টি যতটা পূর্ণ, সবচেয়ে দূরের তারাটির সৃষ্টিও ততটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When You Are Worn Out",
+          "bn": "আপনি যখন আর পারছেন না"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here explains this verse with a hadith whose grading it gives. A general one, not tied to it, speaks of our side of tiredness. Al-Bukhari (1151) records from 'A'isha (RA): \"A woman from the tribe of Bani Asad was sitting with me and Allah's Apostle (p.b.u.h) came to my house and said, 'Who is this?' I said, '(She is) So and so. She does not sleep at night because she is engaged in prayer.' The Prophet (ﷺ) said disapprovingly: Do (good) deeds which is within your capacity as Allah never gets tired of giving rewards till you get tired of doing good deeds.\"",
+            "bn": "এখানে দেখা কোনো তাফসীর মান জানিয়ে কোনো হাদীস দিয়ে এ আয়াতের ব্যাখ্যা করেনি। তবে আমাদের দিকের ক্লান্তি নিয়ে একটি সাধারণ হাদীস আছে, যা এ আয়াতের সঙ্গে যুক্ত নয়। বুখারী (১১৫১) আয়েশা (রাঃ) থেকে বর্ণনা করেন: \"আমার কাছে বনী আসাদ গোত্রের এক মহিলা বসে ছিলেন। তখন রাসূলুল্লাহ ﷺ আমার ঘরে এলেন, বললেন, 'ইনি কে?' আমি বললাম, 'অমুক। তিনি রাতে ঘুমান না।' তারপর তাঁর নামাযের কথা বলা হলো। তিনি বললেন, 'থামো! যতটুকু আমল তোমাদের সাধ্যে কুলায়, ততটুকুই করো। কারণ আল্লাহ (সওয়াব দিতে) ক্লান্ত হন না, যতক্ষণ না তোমরা (আমল করতে) ক্লান্ত হয়ে পড়ো।'\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The Arabic says only that Allah does not weary until you weary; the words about rewards and good deeds come from the published English. Nothing in it is taken here as ascribing tiredness to Allah. Our own reading, beside this verse, is that the tiredness in that sentence belongs to people alone, since no weariness touches Him. She was spending her nights in prayer, and the Prophet ﷺ spoke of taking on what one is able to carry. So, as we understand it, being worn out is no sign that your faith has failed. You were made with a limit, and the Prophet's ﷺ advice takes that limit into account.",
+            "bn": "আরবিতে শুধু এটুকু আছে: আল্লাহ ক্লান্ত হন না, যতক্ষণ না তোমরা ক্লান্ত হও। সওয়াব আর আমলের কথা এসেছে প্রকাশিত ইংরেজি অনুবাদ থেকে, আমাদের অনুবাদে সেগুলো বন্ধনীতে। আল্লাহ ক্লান্ত হন, এমন কোনো অর্থ এখানে নেওয়া হচ্ছে না। এ আয়াতের পাশে রেখে আমাদের নিজেদের উপলব্ধি হলো, ওই বাক্যের ক্লান্তি কেবল মানুষেরই, কারণ তাঁকে কোনো ক্লান্তি স্পর্শ করে না। মহিলাটি রাত কাটাতেন নামাযে। নবী ﷺ বললেন ততটুকু আমলের কথা, যতটুকু বয়ে নেওয়া যায়। তাই আমরা বুঝি, ক্লান্ত হয়ে পড়া মানে ঈমান হেরে যাওয়া নয়। আপনাকে একটা সীমা দিয়েই বানানো হয়েছে, আর নবী ﷺ-এর উপদেশ সে সীমার খেয়াল রেখেই দেওয়া।"
+          },
+          {
+            "en": "The hope that follows is our own reading. If illness, a newborn, caring for someone, work or grief has emptied you, the One you call on tonight has not been emptied by anything. Your request does not reach Him at the end of a long day. Ask again for what you have already asked, and sleep without shame, for rest is a human need and no fault. Keep one small good deed that you can still manage tomorrow. The next verse, 50:39, turns to patience with what people say and to praise at both edges of the day, and its reflection takes up the thread.",
+            "bn": "এরপর যে আশার কথা, তা আমাদের নিজেদের উপলব্ধি। অসুখ, কোলের নবজাতক, কারও সেবা, কাজের চাপ কিংবা শোক যদি আপনাকে নিঃশেষ করে দিয়ে থাকে, আজ রাতে যাঁকে ডাকছেন, কোনো কিছুই তাঁকে নিঃশেষ করেনি। আপনার চাওয়া তাঁর কাছে কোনো দীর্ঘ দিনের শেষে গিয়ে পৌঁছায় না। যা আগেও চেয়েছেন, আবার চান। লজ্জা না রেখে ঘুমান, কারণ বিশ্রাম মানুষের প্রয়োজন, কোনো দোষ নয়। আর এমন একটি ছোট নেক আমল ধরে রাখুন, যা কালও করতে পারবেন। পরের আয়াত ৫০:৩৯ বলে মানুষের কথায় ধৈর্য ধরতে, আর দিনের দুই প্রান্তে তাসবীহ পড়তে। সেখানকার আলোচনা কথাটা ওখান থেকেই ধরে।"
+          }
+        ]
+      }
+    ]
+  },
   "50:39": {
     "sections": [
       {

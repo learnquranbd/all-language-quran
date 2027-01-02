@@ -82157,6 +82157,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask Allah for the way back today, while there is still time to walk it, and never decide for yourself or for anyone living that the door has already closed.",
     "lessonBn": "ফেরার পথ আল্লাহর কাছে আজই চেয়ে নিন, হাঁটার সময় এখনো আছে। আর নিজের বা জীবিত কারও ব্যাপারে কখনো ধরে নেবেন না যে দরজা বন্ধ হয়ে গেছে।"
+  },
+  "50:38": {
+    "reflectionEn": "Everything I make costs me something. I cook, build, write, look after someone, and by evening the work has taken its share of me. So I half expect that whatever is enormous must have worn out the one who made it. This verse points to the heavens, the earth and all that lies between them, and says that no weariness touched their Maker. His power was not used up on the sky, and it is not in shorter supply when it comes to raising the dead, or to hearing me tonight. I am made with a limit, and that is no disgrace. Do I carry my tiredness to Him, or do I stay away, as if I might be one request too many?",
+    "reflectionBn": "আমি যা-ই বানাই, তার একটা দাম দিতে হয়। রান্না করি, ঘর গড়ি, লিখি, কারও দেখাশোনা করি, আর সন্ধ্যা নামতে নামতে কাজ আমার কাছ থেকে তার ভাগটা নিয়ে নেয়। তাই মনে মনে ধরে নিই, বিশাল কিছু যিনি গড়েছেন, তিনিও নিশ্চয় ক্লান্ত হয়েছেন। এ আয়াত দেখায় আসমান, যমীন আর এ দুয়ের মাঝের সবকিছু, তারপর বলে, কোনো ক্লান্তি এসবের স্রষ্টাকে স্পর্শ করেনি। আসমান গড়তে গিয়ে তাঁর ক্ষমতা ফুরিয়ে যায়নি। মৃতকে জীবিত করতে কিংবা আজ রাতে আমার কথা শুনতেও তাতে কোনো টান পড়ে না। আমাকে একটা সীমা দিয়েই বানানো হয়েছে, এতে লজ্জার কিছু নেই। আমি কি আমার ক্লান্তি তাঁর কাছে নিয়ে যাই, নাকি দূরে সরে থাকি, যেন আমার চাওয়াটা বাড়তি এক বোঝা?",
+    "pointsEn": [
+      "What have I stopped asking Allah for, because some part of me feels I have asked too often?",
+      "When I look at the sky tonight, can I hold on to the thought that making it did not tire Him?",
+      "Which promise of Allah do I quietly treat as too large or too late to be kept?",
+      "Where am I ashamed of needing rest, as though having a limit were a fault in me?",
+      "What good deed could I make small enough to carry every day, so that I do not drop it altogether?"
+    ],
+    "pointsBn": [
+      "অনেকবার চেয়ে ফেলেছি ভেবে আল্লাহর কাছে কোন জিনিসটা চাওয়া আমি ছেড়ে দিয়েছি?",
+      "আজ রাতে আকাশের দিকে তাকিয়ে আমি কি মনে রাখতে পারি, এটা গড়তে তাঁর কোনো ক্লান্তি হয়নি?",
+      "আল্লাহর কোন ওয়াদাকে আমি চুপচাপ ধরে নিয়েছি বেশি বড়, কিংবা বেশি দেরি হয়ে গেছে বলে?",
+      "বিশ্রাম লাগে বলে আমি কোথায় লজ্জা পাই, যেন সীমা থাকাটাই আমার দোষ?",
+      "কোন নেক আমলটা আমি এতটা ছোট করে নিতে পারি যে প্রতিদিন বইতে পারব, একেবারে ছেড়ে দিতে হবে না?"
+    ],
+    "lessonEn": "Bring your tiredness to the One whom no tiredness touches, and keep to the good you are able to carry, without shame that you need rest.",
+    "lessonBn": "যাঁকে কোনো ক্লান্তি স্পর্শ করে না, নিজের ক্লান্তি তাঁর কাছেই নিয়ে যান। যতটুকু নেক আমল বইতে পারেন ততটুকু ধরে রাখুন, আর বিশ্রাম লাগে বলে লজ্জা পাবেন না।"
   }
 };
 
