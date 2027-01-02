@@ -6339,6 +6339,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:69": {
+    "sections": [
+      {
+        "h": {
+          "en": "Before the Plan, a Wish",
+          "bn": "ফন্দির আগে মনের ইচ্ছা"
+        },
+        "p": [
+          {
+            "en": "Waddat ta'ifatun min ahli l-kitabi law yudillunakum: a faction of the People of the Book wished they could lead you astray. At-Tabari and al-Muyassar both gloss waddat as tamannat, they wished for it. In thirteen Arabic words the verse reports no speech and no act. It reports what was in some hearts, and then what that came to. Two verses on, 3:71 will ask about truth mixed with falsehood, and 3:72 will tell a plan aloud; those have their own reflections. Here there is only the wanting.",
+            "bn": "ওয়াদ্দাত তা-ইফাতুম মিন আহলিল কিতাবি লাও ইউদিল্লূনাকুম: আহলে কিতাবের একটি দল চাইল, যদি তোমাদের পথভ্রষ্ট করতে পারত। তাবারী ও মুয়াসসার দুজনেই ওয়াদ্দাত শব্দের অর্থ বলেন তামান্নাত, মানে তারা মনে মনে কামনা করেছিল। তেরোটি আরবি শব্দের এ আয়াতে কারও মুখের কথা নেই, কোনো কাজের বিবরণও নেই। আছে কিছু অন্তরের খবর, আর তার পরিণাম। দুই আয়াত পরে ৩:৭১ প্রশ্ন তুলবে সত্যের সঙ্গে মিথ্যা মেশানো নিয়ে, আর ৩:৭২ শোনাবে একটা ফন্দির কথা। সেগুলোর আলোচনা আলাদা। এখানে আছে শুধু চাওয়াটুকু।"
+          },
+          {
+            "en": "Why tell believers about a wish? As-Sa'di hears a warning in it. It is well known, he says, that whoever wants a thing works hard to get it. So he describes this group as striving to turn the believers back, and bringing doubts to them by every road it can find. He sets 2:109 beside the verse, and al-Qurtubi calls the two verses counterparts. In 2:109 the wish is given a cause, envy, and the believers are given an answer, pardon; the reflection there follows both.",
+            "bn": "একটা ইচ্ছার খবর মুমিনদের জানানো কেন? সা'দী এতে সতর্কবাণী শোনেন। তিনি বলেন, জানা কথা, যে যা চায় তা পেতে সে সাধ্যমতো চেষ্টা করে। তাই তাঁর বর্ণনায় এ দলটি মুমিনদের ফিরিয়ে নিতে খাটছে, যে পথ পাচ্ছে সে পথেই তাদের মনে সংশয় ঢোকাচ্ছে। আয়াতটির পাশে তিনি ২:১০৯ রাখেন, আর কুরতুবী দুই আয়াতকে বলেন একে অন্যের জুড়ি। ২:১০৯ আয়াতে এ চাওয়ার কারণ বলা আছে, হিংসা। মুমিনদের কী করণীয় তা-ও বলা আছে, ক্ষমা। দুটোই সেখানকার আলোচনায় পাবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Small Word, Min",
+          "bn": "ছোট্ট একটি শব্দ, মিন"
+        },
+        "p": [
+          {
+            "en": "Who were they? At-Tabari glosses ta'ifa as a group, and explains the People of the Book as the people of the Torah among the Jews and the people of the Gospel among the Christians. Al-Muyassar likewise says a group of the Jews and the Christians. Al-Baghawi says it means the Jews, and Ibn Kathir explains the verse of Jews who envied the believers. The commentators do not agree, then, on how far even this one phrase reaches, and the verse itself gives no name.",
+            "bn": "কারা ছিল তারা? তাবারী তা-ইফা শব্দের অর্থ করেন একদল লোক। আর আহলে কিতাব বলতে তিনি বোঝেন ইহুদিদের মধ্যে তাওরাতের অনুসারী আর খ্রিস্টানদের মধ্যে ইনজিলের অনুসারীদের। মুয়াসসারও বলে, ইহুদি ও খ্রিস্টানদের একটি দল। বাগাভীর মতে উদ্দেশ্য ইহুদিরা। ইবন কাসীরও আয়াতটির ব্যাখ্যা করেন মুমিনদের প্রতি হিংসা পোষণকারী ইহুদিদের নিয়ে। অর্থাৎ এই একটি কথার পরিধি কতটুকু, তা নিয়েও তাফসীরকারেরা একমত নন। আর আয়াত নিজে কারও নাম নেয় না।"
+          },
+          {
+            "en": "Al-Qurtubi points to the little word min, of or from. On the view he gives first, he says, min marks a part: some of the People of the Book. Then, with it is said, he records another: all the People of the Book are meant, and min only explains what kind of people the group is. He does not say here which is right, and this reflection does not decide for him. On either view the sentence describes people of that time.",
+            "bn": "কুরতুবী নজর দেন ছোট্ট শব্দ মিন-এর দিকে, যার অর্থ 'থেকে' বা 'মধ্য থেকে'। প্রথমে যে মত তিনি আনেন, সে মতে মিন এখানে অংশ বোঝায়: আহলে কিতাবের কিছু লোক। তারপর 'বলা হয়' কথাটি দিয়ে আরেকটি মত তোলেন। সে মতে উদ্দেশ্য আহলে কিতাবের সবাই, মিন শুধু জানিয়ে দেয় দলটি কোন ধরনের মানুষ। কোনটি ঠিক, তিনি এখানে তা বলেন না, আমরাও তাঁর হয়ে রায় দিচ্ছি না। দুই মতেই বাক্যটি সে সময়ের মানুষদের বর্ণনা।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi also say the verse came down about three Companions, Mu'adh ibn Jabal, Hudhayfa ibn al-Yaman and 'Ammar ibn Yasir (RA), whom some Jews had invited to their religion. Al-Wahidi and the Jalalayn say the same. On this verse none of them gives a chain of narrators or a grading, so the report is only mentioned here, and nothing below rests on it. At-Tabari brings no such report at this verse.",
+            "bn": "কুরতুবী ও বাগাভী আরও বলেন, আয়াতটি নাযিল হয়েছে তিনজন সাহাবীকে ঘিরে: মুআয ইবন জাবাল, হুযাইফা ইবনুল ইয়ামান ও আম্মার ইবন ইয়াসির (রাঃ)। কিছু ইহুদি তাঁদের নিজেদের ধর্মে ডেকেছিল। ওয়াহিদী ও জালালাইনেও একই কথা আছে। কিন্তু এ আয়াতের আলোচনায় তাঁদের কেউ বর্ণনাকারীদের সনদ দেননি, মানও জানাননি। তাই এখানে শুধু উল্লেখ করা হলো, নিচের কোনো কথা এর উপর দাঁড়িয়ে নেই। তাবারী এ আয়াতে এমন কোনো বর্ণনা আনেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No One Community's Fault",
+          "bn": "এ দোষ কোনো এক সম্প্রদায়ের নয়"
+        },
+        "p": [
+          {
+            "en": "This must be said plainly. The verse describes some people in the time of the Prophet ﷺ and what they wished. It licenses nothing against any living person or community: no suspicion of a Jewish or Christian neighbour, no contempt, no harm. Six verses later, 3:75 begins with a person of the Book who returns a heap of wealth entrusted to him. 3:113 says they are not all alike and praises those who recite Allah's verses at night. 60:8 keeps kindness and justice open towards those who have not fought the believers over religion or driven them from their homes.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর যুগের কিছু মানুষ আর তাদের চাওয়ার বর্ণনা দেয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। ইহুদি বা খ্রিস্টান প্রতিবেশীকে সন্দেহ করা নয়, তাচ্ছিল্য নয়, ক্ষতি করা তো নয়ই। ছয়টি আয়াত পরে ৩:৭৫ শুরুই হয় আহলে কিতাবের এমন মানুষকে দিয়ে, যে আমানত রাখা সম্পদের স্তূপ ফিরিয়ে দেয়। ৩:১১৩ বলে তারা সবাই সমান নয়, আর প্রশংসা করে তাদের, যারা রাতে আল্লাহর আয়াত পড়ে। যারা দ্বীনের কারণে মুমিনদের সঙ্গে যুদ্ধ করেনি, তাদের ঘরছাড়াও করেনি, ৬০:৮ তাদের প্রতি সদাচার ও ইনসাফের পথ খোলা রাখে।"
+          },
+          {
+            "en": "The Qur'an also uses this verse's words of others. Ma yudilluna illa anfusahum, they lead none astray but themselves, comes in one other place, 4:113, and there the commentators speak of a party in Madinah who backed a dishonest man of their own; the man wrongly accused, in al-Qurtubi's telling, was a Jew. 2:9 says of the hypocrites that they deceive none but themselves and do not perceive it. So the fault has no single address. It can live in people who say they believe.",
+            "bn": "এ আয়াতের কথাগুলো কুরআন অন্যদের বেলাতেও বলেছে। মা ইউদিল্লূনা ইল্লা আনফুসাহুম, তারা নিজেদের ছাড়া কাউকে পথভ্রষ্ট করে না, এ বাক্য আছে আর একটিমাত্র জায়গায়, ৪:১১৩ আয়াতে। তাফসীরকারেরা সেখানে মদিনার এমন একদল লোকের কথা বলেন, যারা নিজেদের এক অসৎ লোকের পক্ষ নিয়েছিল। কুরতুবীর বর্ণনায়, মিথ্যা অপবাদ যার ঘাড়ে চাপছিল তিনি ছিলেন একজন ইহুদি। ২:৯ মুনাফিকদের সম্পর্কে বলে, তারা নিজেদেরই ধোঁকা দেয়, অথচ টের পায় না। কাজেই এ দোষের কোনো একটা ঠিকানা নেই। মুখে ঈমানের কথা বলা মানুষের ভেতরেও তা বাসা বাঁধতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Led Astray, or Brought to Ruin",
+          "bn": "বিপথে নেওয়া, না ধ্বংস করা"
+        },
+        "p": [
+          {
+            "en": "What exactly did they want to do to the believers? At-Tabari answers in two steps. They wanted to bar them from Islam and turn them back from it to their own unbelief, and by that to destroy them. Then he fixes the word: idlal in this place means ihlak, bringing to ruin. He proves it from 32:10, where the deniers ask about being dalalna, lost in the earth, and he takes that as having perished. Al-Qurtubi gives the same gloss from Ibn Jurayj: they destroy you.",
+            "bn": "মুমিনদের নিয়ে তারা আসলে কী করতে চেয়েছিল? তাবারী উত্তর দেন দুই ধাপে। তারা চেয়েছিল মুমিনদের ইসলাম থেকে আটকে দিতে, ফিরিয়ে নিতে নিজেদের কুফরীতে, আর এভাবে তাদের ধ্বংস করতে। তারপর তিনি শব্দটির অর্থ ঠিক করে দেন: এখানে ইদলাল মানে ইহলাক, অর্থাৎ ধ্বংস করা। প্রমাণ আনেন ৩২:১০ থেকে। সেখানে অস্বীকারকারীরা মাটিতে দালালনা, অর্থাৎ হারিয়ে যাওয়ার কথা তোলে, আর তিনি তার অর্থ ধরেন ধ্বংস হয়ে যাওয়া। কুরতুবীও ইবন জুরাইজ থেকে একই অর্থ আনেন: তারা তোমাদের ধ্বংস করে দেবে।"
+          },
+          {
+            "en": "Both bring the line of al-Akhtal that the reflection on 32:10 quotes, about a speck lost in a flood. At-Tabari adds a line of an-Nabigha, in which resolve and generosity are left behind at al-Jawlan, and hears in its word mudilluhu those who destroyed him. On 32:10 al-Qurtubi relays that very line from Qutrub to support another sense, being hidden in the earth. Al-Qurtubi's own gloss on our verse is less stark: they would make you earn disobedience, by going back from the religion of Islam and opposing it.",
+            "bn": "দুজনেই আখতালের একটি পঙ্‌ক্তি আনেন, বানের জলে হারিয়ে যাওয়া কুটোর ছবি। ৩২:১০-এর আলোচনায় সেটি উদ্ধৃত আছে। তাবারী সঙ্গে যোগ করেন নাবিগার একটি পঙ্‌ক্তি, যেখানে দৃঢ়তা আর বদান্যতা পড়ে থাকে জাওলানে। তার মুদিল্লূহু শব্দে তিনি শোনেন 'যারা তাকে ধ্বংস করেছে'। অথচ ৩২:১০ আয়াতে কুরতুবী ঠিক এ পঙ্‌ক্তিটিই কুতরুব থেকে আনেন আরেক অর্থের পক্ষে, মাটির ভেতরে আড়াল হয়ে যাওয়া। আমাদের আয়াতে কুরতুবীর নিজের ব্যাখ্যা এতটা কঠিন নয়: ইসলাম থেকে ফিরে গিয়ে আর তার বিরোধিতা করে তোমরা যেন গুনাহ কামাও, তারা সেটাই চায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Counts as Themselves",
+          "bn": "'নিজেরা' বলতে কারা"
+        },
+        "p": [
+          {
+            "en": "Wa-ma yudilluna illa anfusahum. Al-Qurtubi names the form in two words, a denial and an affirmation: no one is led astray, except themselves. Who are themselves? At-Tabari widens the word to take in their followers and those who share their creed, and al-Muyassar also says themselves and their followers. So, as at-Tabari reads it, the harm did reach other people, but these were people already on their side, not the believers they were aiming at.",
+            "bn": "ওয়া মা ইউদিল্লূনা ইল্লা আনফুসাহুম। বাক্যের গড়নটা কুরতুবী দুই শব্দে বলে দেন: একবার অস্বীকার, একবার স্বীকার। পথভ্রষ্ট কেউ হয় না, হয় শুধু তারা নিজেরা। এই 'নিজেরা' কারা? তাবারী শব্দটির ভেতরে তাদের অনুসারীদেরও ধরেন, যারা একই মতাদর্শের লোক। মুয়াসসারও বলে, নিজেদের আর নিজেদের অনুসারীদের। তাবারীর পাঠ ধরলে ক্ষতিটা আরও কিছু মানুষের কাছে পৌঁছেছিল ঠিকই, তবে তারা আগে থেকেই তাদের দলের লোক। যে মুমিনদের দিকে তাক করা হয়েছিল, তারা নয়।"
+          },
+          {
+            "en": "How does a wish against others ruin whoever wishes it? At-Tabari says that by this attempt they made Allah's displeasure and anger due upon themselves, for rejecting Him and for breaking the covenant in their own Book to follow and affirm Muhammad ﷺ. The Jalalayn is brief: the sin of leading others astray falls on them, while the believers do not heed them. Ibn Kathir says the evil outcome of it returns only to themselves.",
+            "bn": "অন্যের বিরুদ্ধে করা চাওয়া নিজের সর্বনাশ ডেকে আনে কীভাবে? তাবারী বলেন, এ চেষ্টার কারণে তারা নিজেদের উপর আল্লাহর অসন্তোষ ও ক্রোধ অবধারিত করে নিয়েছে। কারণ তারা তাঁকে অস্বীকার করেছে। নিজেদের কিতাবে মুহাম্মাদ ﷺ-এর অনুসরণ আর তাঁকে সত্য বলে মানার যে অঙ্গীকার ছিল, তা-ও ভেঙেছে। জালালাইনের কথা ছোট: অন্যকে পথভ্রষ্ট করার গুনাহ এসে পড়ে তাদেরই উপর, আর মুমিনরা তাদের কথায় কান দেয় না। ইবন কাসীর বলেন, এর মন্দ পরিণাম ফিরে আসে কেবল তাদের নিজেদের উপর।"
+          },
+          {
+            "en": "As-Sa'di finds kindness here. It is from Allah's gentleness, he says, that an evil scheme closes in only on its own people, which are the words of 35:43. Their labour to mislead the believers adds straying to their own straying and punishment to their punishment, and for this he quotes 16:88. So the sentence has two sides. For whoever schemes it is a warning, and for whoever is schemed against it is care he may not even have known he was receiving.",
+            "bn": "সা'দী এখানে খুঁজে পান আল্লাহর মমতা। তিনি বলেন, এ আল্লাহরই সূক্ষ্ম দয়া যে মন্দ ফন্দি শুধু ফন্দিবাজদেরই ঘিরে ধরে। কথাটা ৩৫:৪৩ আয়াতের। মুমিনদের বিপথে নেওয়ার খাটুনি তাদের নিজেদের ভ্রষ্টতার উপর আরও ভ্রষ্টতা আর আযাবের উপর আরও আযাব বাড়ায়। এর পক্ষে তিনি ১৬:৮৮ উদ্ধৃত করেন। বাক্যটির তাই দুটি দিক। ফন্দি যে আঁটে, তার জন্য এ এক হুঁশিয়ারি। আর যার বিরুদ্ধে আঁটা হয়, তার জন্য এ এমন এক হেফাজত, যার খবর হয়তো সে নিজেও রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Exactly Went Unnoticed",
+          "bn": "ঠিক কোন জিনিসটা টের পেল না"
+        },
+        "p": [
+          {
+            "en": "Wa-ma yash'urun: and they do not perceive. At-Tabari glosses it as not knowing, and fills in what: that by trying to lead you astray they lead only themselves astray. They act, he says, in ignorance of the punishment Allah has in store for them. As-Sa'di says they do not perceive that they are working towards their own harm and do you no harm at all. Ibn Kathir turns the picture over: they do not perceive that they are the ones being schemed against.",
+            "bn": "ওয়া মা ইয়াশউরূন: আর তারা টের পায় না। তাবারী এর অর্থ করেন, তারা জানে না। কী জানে না, তা-ও তিনি বলে দেন: তোমাদের পথভ্রষ্ট করতে গিয়ে তারা যে কেবল নিজেদেরই পথভ্রষ্ট করছে। তাঁর কথায়, আল্লাহ তাদের জন্য যে শাস্তি জমা রেখেছেন, তা না জেনেই তারা এসব করে। সা'দী বলেন, তারা বোঝে না যে তারা নিজেদেরই ক্ষতির জন্য খাটছে, তোমাদের কোনো ক্ষতিই করতে পারছে না। ইবন কাসীর ছবিটা উল্টে দেন: তারা টের পায় না যে কৌশলের ফাঁদে পড়ে আছে আসলে তারাই।"
+          },
+          {
+            "en": "Al-Qurtubi gives two answers. They do not grasp that they will never get as far as misleading the believers. Or, it is said, they do not know that Islam is sound, though they were bound to know it, since the proofs are plain and the arguments dazzling. The first is ignorance of how the attempt will end. The second is ignorance of the truth itself, and al-Qurtubi's wording does not let it pass as an excuse.",
+            "bn": "কুরতুবী দুটি উত্তর দেন। এক, তারা বোঝে না যে মুমিনদের পথভ্রষ্ট করা পর্যন্ত তারা কখনো পৌঁছাতেই পারবে না। দুই, আরেকটি মতে, ইসলাম যে সত্য, তা তারা জানে না। অথচ জানা তাদের উপর জরুরি ছিল, কারণ দলিল স্পষ্ট, প্রমাণ উজ্জ্বল। প্রথম উত্তরে না-জানাটা চেষ্টার শেষ ফল নিয়ে। দ্বিতীয় উত্তরে না-জানাটা খোদ সত্যকে নিয়ে, আর কুরতুবীর কথায় তা অজুহাত হিসেবে পার পায় না।"
+          },
+          {
+            "en": "The next two verses seem to say the opposite: 3:70 ends with while you bear witness, and 3:71 with while you know. Setting them side by side, which is this reflection's own step, suggests that two kinds of knowing are in play. A person can know perfectly well what is true and still have no idea what fighting it is doing to him. Many of us have met that gap in ourselves: the fact was clear, and only the damage went unseen.",
+            "bn": "পরের দুই আয়াত যেন উল্টো কথা বলে। ৩:৭০ শেষ হয় 'অথচ তোমরা সাক্ষ্য দাও' দিয়ে, ৩:৭১ শেষ হয় 'অথচ তোমরা জানো' দিয়ে। আয়াতগুলো পাশাপাশি রাখলে মনে হয়, জানা এখানে দুই রকমের। এ মিলিয়ে দেখাটা আমাদের নিজেদের। কোনটা সত্য, মানুষ তা ভালো করেই জানতে পারে, অথচ সেই সত্যের সঙ্গে লড়াই তার নিজের কী হাল করছে, সে খবর তার নেই। নিজের ভেতরেও এ ফাঁকটা আমরা অনেকেই দেখেছি। ঘটনা পরিষ্কার ছিল, শুধু ক্ষতিটা চোখে পড়েনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Wanting to Fall Alone",
+          "bn": "একা না পড়ার সাধ"
+        },
+        "p": [
+          {
+            "en": "Al-Qushayri looks at the wish from inside. In the published English of his commentary, those whom temptation had seduced wished for all people what had befallen them. The same longing is voiced in 4:89, about people who had claimed faith: they wish you would disbelieve as they disbelieved, so that you would be alike. Only that wish is taken up here. The rest of the verse is a wartime ruling about particular people, with exceptions in 4:90, and the reflection on 4:88 to 4:91 reads it whole. What matters here is the phrase about being alike. Perhaps it makes the loss feel easier to bear.",
+            "bn": "কুশাইরী চাওয়াটাকে দেখেন ভেতর থেকে। তাঁর তাফসীরের প্রকাশিত ইংরেজি অনুবাদে আছে, প্রলোভন যাদের ভুলিয়ে নিয়েছিল, নিজেদের যা হয়েছে তারা সব মানুষের জন্যই তা চেয়েছিল। একই সাধ শোনা যায় ৪:৮৯ আয়াতে, ঈমানের দাবিদার কিছু লোকের বেলায়: তারা চায়, তারা যেমন কুফরী করেছে তোমরাও তেমনি করো, যাতে তোমরা সমান হয়ে যাও। এখানে নেওয়া হলো শুধু এই চাওয়াটুকু। আয়াতের বাকি অংশ যুদ্ধের সময়ে নির্দিষ্ট কিছু লোকের বিষয়ে দেওয়া বিধান, ৪:৯০ আয়াতে তার ব্যতিক্রমও আছে। ৪:৮৮ থেকে ৪:৯১ আয়াতের আলোচনায় পুরোটা একসঙ্গে পড়া হয়েছে। এখানে কাজের কথা হলো সমান হয়ে যাওয়ার কথাটা। সবাই সমান হয়ে গেলে নিজের লোকসানটা হয়তো সহ্য করা সহজ মনে হয়।"
+          },
+          {
+            "en": "That is a feeling many people will recognise on a smaller scale. Someone who has let the prayer go may be uneasy beside a friend who has not. Someone who cheats a little at work may prefer colleagues who do the same, and say, everyone does it. No hatred is needed, only discomfort. We hold out the thing that is harming us and call it friendship. This verse lets us hear what the offer is worth, and who is hurt by it first.",
+            "bn": "ছোট আকারে এ অনুভূতি অনেকেরই চেনা। যে নামায ছেড়ে দিয়েছে, নামাযি বন্ধুর পাশে তার অস্বস্তি লাগতে পারে। অফিসে যে একটু-আধটু ফাঁকি দেয়, সে হয়তো চায় সহকর্মীরাও তা-ই করুক, আর বলে, সবাই তো করে। এর জন্য বিদ্বেষ লাগে না, ভেতরের অস্বস্তিটুকুই যথেষ্ট। যে জিনিস আমাদের ক্ষতি করছে, সেটাই আমরা বাড়িয়ে দিই আর নাম দিই বন্ধুত্ব। সেই উপহারের আসল দাম কত, আর তাতে সবার আগে কে আহত হয়, এ আয়াত তা শুনিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Believer's Safety Lies",
+          "bn": "মুমিনের নিরাপত্তা কোথায়"
+        },
+        "p": [
+          {
+            "en": "Does the verse mean that no believer can ever be shaken? The surah itself does not leave it there. 3:100 warns the believers that if they obey a party of those given the Book, that party will turn them back to disbelief after they have believed, and 3:101 names the remedy: whoever holds fast to Allah has been guided to a straight path. Read together, they suggest that the wish by itself has no power over the believers, and that obeying it is what would open the door. The reflections on those verses follow this further.",
+            "bn": "তবে কি কোনো মুমিন কখনো টলবেই না? সূরাটি নিজেই কথা এখানে শেষ করে না। ৩:১০০ মুমিনদের সাবধান করে, কিতাবপ্রাপ্তদের কোনো দলের কথা মেনে নিলে ঈমান আনার পর তারা তোমাদের আবার কুফরীতে ফিরিয়ে নেবে। আর ৩:১০১ প্রতিকার বলে দেয়: যে আল্লাহকে শক্ত করে আঁকড়ে ধরে, সে সরল পথের দিশা পেয়ে গেছে। দুটো মিলিয়ে পড়লে মনে হয়, শুধু চাওয়ার কোনো জোর মুমিনের উপর চলে না, দরজা খোলে সেই চাওয়া মেনে নিলে। ওই আয়াতগুলোর আলোচনায় এ কথা আরও এগিয়েছে।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a saying of the Prophet ﷺ to this verse. A general narration, not tied to it, describes the heart that is hard to pull away: in Sahih al-Bukhari (21), from Anas (RA), the Prophet ﷺ names hating to return to disbelief, after Allah has brought a person out of it, as one of three things by which the sweetness of faith is found. The reflection on 29:10 gives the wording. And 3:8 teaches believers to ask that their hearts not be turned aside after they were guided.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি। একটি সাধারণ বর্ণনা আছে, এ আয়াতের সঙ্গে বাঁধা নয়। যে অন্তরকে সহজে টেনে সরানো যায় না, তার পরিচয় তাতে মেলে। সহীহ বুখারীতে (২১) আনাস (রাঃ) থেকে এসেছে, নবী ﷺ জানিয়েছেন, আল্লাহ কাউকে কুফর থেকে বের করে আনার পর তাতে ফিরে যাওয়াকে ঘৃণা করা সেই তিনটি গুণের একটি, যা দিয়ে ঈমানের স্বাদ মেলে। পুরো কথাটি আছে ২৯:১০-এর আলোচনায়। আর ৩:৮ মুমিনদের চাইতে শেখায়, হেদায়াতের পর যেন তাদের অন্তর বাঁকা না হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Calling Someone Back Instead",
+          "bn": "টেনে নামানো নয়, ফিরিয়ে আনা"
+        },
+        "p": [
+          {
+            "en": "The verse can be carried in two directions. When someone keeps working on my faith, with mockery or with a clever clip, I do not have to hate that person or win every argument. I can go back to the Qur'an, ask someone who knows, and keep my next prayer. When I have slipped myself, I can leave my friends out of it. And if I once led someone into a wrong, I can go first on the way out, tell them plainly that I regret it, and ask Allah to bring us both back.",
+            "bn": "আয়াতটি দুই দিকে কাজে লাগে। কেউ যখন ঠাট্টা করে বা চতুর কোনো ভিডিও পাঠিয়ে আমার ঈমানে বারবার ঘা দেয়, তখন তাকে ঘৃণা করতে হবে না, প্রতিটি তর্কে জিততেও হবে না। আমি কুরআনের কাছে ফিরতে পারি, যিনি জানেন তাঁকে জিজ্ঞেস করতে পারি, পরের নামাযটা ঠিকমতো পড়তে পারি। আর নিজে পিছলে গেলে বন্ধুদের তার বাইরে রাখতে পারি। কোনো একদিন কাউকে যদি অন্যায়ের পথে এনে থাকি, বেরোনোর পথে আগে পা বাড়াতে পারি আমিই। তাকে খোলাখুলি বলতে পারি যে আমি অনুতপ্ত, আর আল্লাহর কাছে চাইতে পারি, তিনি যেন আমাদের দুজনকেই ফিরিয়ে আনেন।"
+          }
+        ]
+      }
+    ]
+  },
   "3:70-71": {
     "sections": [
       {

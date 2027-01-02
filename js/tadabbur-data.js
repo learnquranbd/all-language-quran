@@ -79161,6 +79161,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Running hard does not help when you have lost the road. While Allah still shows it to you, look first, ask Him to guide you, and then hurry.",
     "lessonBn": "পথ হারিয়ে ফেললে জোরে দৌড়েও লাভ নেই। আল্লাহ যতক্ষণ পথ দেখাচ্ছেন, আগে তাকান, তাঁর কাছে হেদায়েত চান, তারপর ছুটুন।"
+  },
+  "3:69": {
+    "reflectionEn": "The verse opens inside other people's hearts. Some of the People of the Book in those days wished they could draw the believers away from their faith. No plan is told yet, only the wish, and the answer comes at once: they lead none astray but themselves, and they do not feel it. Those words speak of some people at one time, and the same surah praises others among them. So I have no licence to suspect my neighbour. I have a promise and a mirror. The promise: another person's wish does not own my heart. The mirror: when I have slipped, do I call someone to come and slip with me, so that I will not be alone in it? I might be the one who does not notice.",
+    "reflectionBn": "আয়াতটি শুরু হয় অন্য মানুষের মনের ভেতর থেকে। সে সময়ের আহলে কিতাবের কিছু লোক চাইত, মুমিনদের যদি ঈমান থেকে সরিয়ে নেওয়া যেত। কোনো ফন্দির কথা এখনো আসেনি, এসেছে শুধু ইচ্ছাটুকু। জবাবও এসে যায় সঙ্গে সঙ্গে: তারা নিজেদের ছাড়া কাউকে পথহারা করে না, অথচ টেরও পায় না। কথাটা এক বিশেষ সময়ের কিছু মানুষকে নিয়ে, আর এই সূরাই তাদের অন্য কিছু মানুষের প্রশংসা করে। তাই প্রতিবেশীকে সন্দেহ করার ছাড়পত্র এখানে নেই। আছে এক আশ্বাস আর এক আয়না। আশ্বাস এই যে, অন্যের ইচ্ছা আমার অন্তরের মালিক নয়। আর আয়না জিজ্ঞেস করে: আমি যখন পিছলে পড়ি, তখন একা না থাকার জন্য কি আরেকজনকেও ডেকে নামাই? টের না পাওয়া মানুষটা তো আমিও হতে পারি।",
+    "pointsEn": [
+      "When I do something I know is wrong, do I feel easier once a friend has joined me in it?",
+      "Who has been loosening my hold on the prayer or on the truth, and what has kept me steady so far?",
+      "Is there someone I invited into a habit I now regret, and how could I help them out of it?",
+      "Do I let a verse about some people long ago colour how I treat the person next door?",
+      "What do I hold on to, in an ordinary week, so that my faith does not rest on the company I keep?"
+    ],
+    "pointsBn": [
+      "ভুল জেনেও যখন কিছু করি, কোনো বন্ধু তাতে শরিক হলে কি আমার মনটা হালকা লাগে?",
+      "নামায বা সত্যের উপর আমার মুঠি কে আলগা করে দিচ্ছে? আর এতদিন কোন জিনিস আমাকে স্থির রেখেছে?",
+      "যে অভ্যাস নিয়ে আজ আমার আফসোস, তাতে কি কাউকে ডেকে এনেছিলাম? তাকে বেরিয়ে আসতে কীভাবে সাহায্য করতে পারি?",
+      "বহু আগের কিছু মানুষকে নিয়ে বলা একটি আয়াত কি পাশের বাড়ির মানুষটির সঙ্গে আমার ব্যবহার বদলে দিচ্ছে?",
+      "আমার ঈমান যেন সঙ্গীদের উপর ভর করে না দাঁড়ায়, সেজন্য সাধারণ একটা সপ্তাহে আমি কী আঁকড়ে থাকি?"
+    ],
+    "lessonEn": "Another person's wish cannot take your faith while you hold to Allah; and when you yourself slip, never pull someone down to keep you company.",
+    "lessonBn": "আপনি আল্লাহকে আঁকড়ে থাকলে অন্যের ইচ্ছা আপনার ঈমান কেড়ে নিতে পারে না; আর নিজে পিছলে গেলে সঙ্গী পাওয়ার জন্য কাউকে টেনে নামাবেন না।"
   }
 };
 
