@@ -1607,6 +1607,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Question Without Its Verb",
+          "bn": "ক্রিয়া ছাড়া এক প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "A-wa-man yunashsha'u fi-l-hilyati wa huwa fi-l-khisami ghayru mubin: and is it one who is brought up in ornament, and who in dispute is not clear? In 43:16 the idolaters were asked whether Allah had taken daughters and chosen sons for them, and 43:17 showed the face of one of them at a daughter's birth. Now the questioning starts again. Abu as-Su'ud calls it a repeating of the denial and a doubling of the rebuke. Tantawi says it adds one more reproach to those before it.",
+            "bn": "আওয়া মাইঁ ইউনাশশাউ ফিল হিলয়াতি ওয়া হুয়া ফিল খিসামি গাইরু মুবীন: তবে কি সে, যে বেড়ে ওঠে অলংকারে, আর বিতর্কে যার কথা স্পষ্ট নয়? ৪৩:১৬ আয়াতে মুশরিকদের জিজ্ঞেস করা হয়েছিল, আল্লাহ কি নিজের জন্য কন্যা নিলেন আর তাদের জন্য পুত্র বাছলেন? ৪৩:১৭ দেখিয়েছে, মেয়ে জন্মালে তাদের একজনের মুখ কেমন হয়। এবার প্রশ্ন আবার শুরু হলো। আবুস সুঊদ একে বলেন অস্বীকৃতির পুনরাবৃত্তি আর ধমক দ্বিগুণ করা। তানতাবী বলেন, আগের তিরস্কারের সঙ্গে এখানে আরেকটা যোগ হলো।"
+          },
+          {
+            "en": "The sentence never says what is being asked about this person. At-Tabari notes that something has been left out because the words already point to it: such a one you have made Allah's portion of His creation, and claimed to be His share of it? Al-Qurtubi and al-Baghawi give several ways to parse it. Abu as-Su'ud sets out two missing verbs. If it is \"have they made\", the question condemns what they did. If it is \"has He taken\", it denies that such a thing could be.",
+            "bn": "এই মানুষটিকে নিয়ে প্রশ্নটা ঠিক কী, বাক্যে তা বলা নেই। তাবারী বলেন, এখানে কিছু কথা উহ্য, কারণ যা বলা হয়েছে তা-ই সেদিকে ইশারা করে: এমন একজনকে তোমরা আল্লাহর সৃষ্টি থেকে তাঁর অংশ বানালে, আর দাবি করলে এ-ই তাঁর ভাগ? কুরতুবী ও বাগাভী বাক্যটি বিশ্লেষণের কয়েকটি পথ দেখান। আবুস সুঊদ দুটি উহ্য ক্রিয়ার কথা বলেন। ক্রিয়াটি 'তারা কি বানিয়েছে' হলে প্রশ্নটি তাদের কাজের নিন্দা করে। আর 'তিনি কি গ্রহণ করেছেন' হলে এমন কিছু যে হতেই পারে না, সে কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Daughters, or Idols of Gold",
+          "bn": "কন্যা, নাকি সোনার মূর্তি"
+        },
+        "p": [
+          {
+            "en": "The verse names nobody. It says only man, whoever. At-Tabari reports two answers about who is meant. The first is girls and women, and he carries it from Ibn 'Abbas (RA), Mujahid, Qatada and as-Suddi. Mujahid's version speaks straight to the people who made the claim: the girls, you made them children of the Most Merciful; how do you judge? Qatada, in one report, ties the verse to the one before it: they assigned daughters to Him, while the face of any of them darkened at the news of one.",
+            "bn": "আয়াতে কারও নাম নেই। আছে শুধু 'মান', অর্থাৎ এমন একজন যে। কাকে বোঝানো হয়েছে, এ নিয়ে তাবারী দুটি মত আনেন। প্রথমটি হলো মেয়ে ও নারী। এ মত তিনি বর্ণনা করেন ইবন আব্বাস (রাঃ), মুজাহিদ, কাতাদা ও সুদ্দীর কাছ থেকে। মুজাহিদের কথাটা সরাসরি দাবিদারদের উদ্দেশে: মেয়েদের তোমরা দয়াময়ের সন্তান বানিয়ে দিলে, এ কেমন বিচার তোমাদের? এক বর্ণনায় কাতাদা আয়াতটিকে আগের আয়াতের সঙ্গে জোড়েন: তারা তাঁর জন্য কন্যা ঠিক করল, অথচ কন্যার খবর পেলে তাদের যে কারও মুখ কালো হয়ে যেত।"
+          },
+          {
+            "en": "The second answer is idols. Ibn Zayd, in at-Tabari, says these are the images they cast from silver and gold: they made them out of that ornament with their own hands, then worshipped them. \"Not clear\" then means that the idol does not speak. He recited beside it the words fa-idha huwa khasimun mubin, and at once he is an open disputant, which the Qur'an says of man in 16:4 and 36:77. Al-Qurtubi gives this view from ad-Dahhak as well, and explains the phrase on it as silent, giving no answer.",
+            "bn": "দ্বিতীয় মত হলো মূর্তি। তাবারীর বর্ণনায় ইবন যায়দ বলেন, এগুলো সেই প্রতিমা যা তারা রুপা ও সোনা ঢালাই করে গড়ত। সেই অলংকার দিয়ে নিজের হাতে বানাত, তারপর তারই পূজা করত। তখন 'স্পষ্ট নয়' কথার মানে দাঁড়ায়, মূর্তি কথা বলে না। এর পাশে তিনি তিলাওয়াত করেন ফা ইযা হুয়া খাসীমুম মুবীন: অমনি সে হয়ে গেল প্রকাশ্য তর্ককারী। কুরআন মানুষের ব্যাপারে এ কথা বলেছে ১৬:৪ ও ৩৬:৭৭ আয়াতে। কুরতুবী এ মত দাহহাক থেকেও আনেন, আর এ মতে কথাটির অর্থ করেন নিশ্চুপ, কোনো জবাব দেয় না।"
+          },
+          {
+            "en": "At-Tabari prefers the first. The verse comes right after the report that they ascribed to Him the daughters they disliked for themselves, he argues, and it suits that better than something not yet mentioned. Abu Hayyan thinks the clause about dispute makes the idols unlikely, unless it means that they do not dispute at all, and al-Alusi finds that view far-fetched. Al-Mawardi and al-Qurtubi list it without arguing against it. This article reports the two and settles neither. On both, something is being given to Allah that does not belong to Him; that last remark is ours.",
+            "bn": "তাবারী প্রথম মতকে এগিয়ে রাখেন। তাঁর যুক্তি, ঠিক আগেই বলা হয়েছে যে নিজেদের অপছন্দের কন্যা তারা আল্লাহর প্রতি আরোপ করেছে। যে জিনিসের উল্লেখই হয়নি তার চেয়ে এ প্রসঙ্গের সঙ্গেই আয়াতটি বেশি মেলে। আবু হাইয়ানের মতে বিতর্কের কথাটির কারণে মূর্তির মত দূরবর্তী হয়ে যায়, যদি না অর্থ হয় তারা আদৌ বিতর্ক করে না। আলূসীর কাছেও মতটি দূরের। মাওয়ারদী ও কুরতুবী এর বিরুদ্ধে যুক্তি না দিয়ে শুধু উল্লেখ করেন। এ লেখা দুটিই জানায়, কোনোটি চূড়ান্ত করে না। দুই মতেই আল্লাহর নামে এমন কিছু দেওয়া হচ্ছে যা তাঁর নয়। শেষ এই মন্তব্যটি আমাদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Growing Up, or Being Raised",
+          "bn": "বেড়ে ওঠা, নাকি বড় করা"
+        },
+        "p": [
+          {
+            "en": "Two readings are recited here. Hafs, Hamza, al-Kisa'i and Khalaf read yunashsha'u, with a damma and a doubled shin: is raised, is brought up. Al-Qurtubi names Ibn 'Abbas (RA) among those who read it so, and says Abu 'Ubayd chose it because its chain is higher. The others read yansha'u, grows up, and Abu Hatim chose that. At-Tabari calls both well-known readings of the great cities, close in meaning, since whoever is raised also grows; whichever a reader recites, he is right.",
+            "bn": "এখানে দুটি কিরাআত পড়া হয়। হাফস, হামযা, কিসাঈ ও খালাফ পড়েন ইউনাশশাউ, শুরুতে পেশ আর শীনে তাশদীদ: যাকে বড় করা হয়, লালন করা হয়। কুরতুবী এ কিরাআতের পাঠকদের মধ্যে ইবন আব্বাস (রাঃ)-এর নামও বলেন। তিনি আরও বলেন, আবু উবাইদ এটি বেছে নিয়েছেন, কারণ এর সনদ বেশি উঁচু। অন্যরা পড়েন ইয়ানশাউ, যে বেড়ে ওঠে। আবু হাতিমের পছন্দ এটি। তাবারীর মতে দুটিই বড় বড় শহরের পরিচিত কিরাআত, অর্থও কাছাকাছি, কারণ যাকে বড় করা হয় সে বেড়েও ওঠে। পাঠক যেটিই পড়ুন, ঠিক পড়েছেন।"
+          },
+          {
+            "en": "Al-Biqa'i hears a small difference between them. With the lighter verb, this is someone who grows up in ornament as your customs have it. With the heavier verb, it is someone whom you yourselves raise and adorn with your own effort. The Muyassar also looks to the upbringing: this person does not make the argument clear because of having grown up in adornment and comfort. Put side by side, and this is our own observation, these two comments turn our eyes from the child to the household that did the raising.",
+            "bn": "বিকাঈ দুই কিরাআতের মধ্যে সূক্ষ্ম এক তফাত ধরেন। হালকা ক্রিয়ায় এ এমন কেউ, যে তোমাদের রীতি অনুযায়ী অলংকারের মধ্যে বেড়ে ওঠে। ভারী ক্রিয়ায় এ এমন কেউ, যাকে তোমরা নিজেরাই খেটেখুটে বড় করো আর সাজাও। মুয়াসসারও তাকায় লালন-পালনের দিকে: সাজসজ্জা আর আরামের মধ্যে বড় হওয়ার কারণেই সে নিজের যুক্তি স্পষ্ট করতে পারে না। দুটি কথা পাশাপাশি রাখলে চোখ সন্তানের উপর থেকে সরে যায় সেই ঘরের দিকে, যে ঘর তাকে বড় করেছে। এটুকু আমাদের নিজস্ব পর্যবেক্ষণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ornament From the First Days",
+          "bn": "জন্মের শুরু থেকেই অলংকার"
+        },
+        "p": [
+          {
+            "en": "Hilya is what a person is adorned with. Ibn 'Ashur gives that meaning and points to 16:14, ornaments brought out of the sea; Ibn 'Atiyya lists gold, silver and stones. Why does the verse say in ornament, and not with it? Ibn 'Ashur answers that the preposition fi carries the sense of keeping company. Jewellery is prepared for a girl from the start of her life and stays with her through its stages, and he mentions the ears pierced for earrings. The phrase, he adds, is an indirect way of saying weak at handling hard tasks, by customary association.",
+            "bn": "হিলয়া মানে যা দিয়ে মানুষ সাজে। ইবন আশূর এ অর্থ দিয়ে ১৬:১৪ আয়াতের দিকে ইশারা করেন, যেখানে সাগর থেকে অলংকার তোলার কথা আছে। ইবন আতিয়্যা সোনা, রুপা ও পাথরের নাম করেন। আয়াত 'অলংকার দিয়ে' না বলে 'অলংকারের মধ্যে' বলল কেন? ইবন আশূরের জবাব, 'ফী' অব্যয়টি এখানে সঙ্গে লেগে থাকার অর্থ দেয়। মেয়ের জন্য গয়না তৈরি হয় জীবনের শুরুতেই, আর জীবনের সব ধাপে তা সঙ্গে থাকে। দুল পরানোর জন্য কান ফোঁড়ানোর কথাও তিনি বলেন। তিনি আরও বলেন, প্রচলিত ধারণার সূত্রে কথাটি ঘুরিয়ে বোঝায় কঠিন কাজ সামলানোয় দুর্বলতা।"
+          },
+          {
+            "en": "None of this makes jewellery a fault. Mujahid, in at-Tabari, recited this verse while saying that silk and gold were permitted to women, and al-Qurtubi quotes Ilkiya that there is consensus on women wearing jewellery. Questions of ruling belong with a qualified scholar. We add one observation: the Qur'an uses words from the same root for the people of the Garden, who are adorned with bracelets in 18:31, 22:23, 35:33 and 76:21. There, ornament is an honour.",
+            "bn": "এর কোনোটিই গয়নাকে দোষের জিনিস বানায় না। তাবারীর বর্ণনায় মুজাহিদ নারীদের জন্য রেশম ও সোনার অনুমতির কথা বলতে গিয়ে এ আয়াতই তিলাওয়াত করেন। কুরতুবী ইলকিয়ার কথা উদ্ধৃত করেন যে নারীদের গয়না পরা নিয়ে ইজমা আছে। বিধানের প্রশ্ন যোগ্য আলেমের কাছে নেওয়ার বিষয়। আমরা একটি পর্যবেক্ষণ যোগ করি: জান্নাতবাসীদের বেলায় কুরআন এই একই ধাতুর শব্দ আনে। ১৮:৩১, ২২:২৩, ৩৫:৩৩ ও ৭৬:২১ আয়াতে তাদের কঙ্কণে সাজানো হয়। সেখানে অলংকার সম্মানের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Mubin Is Denied Here",
+          "bn": "মুবীন নয় মানে কী"
+        },
+        "p": [
+          {
+            "en": "Khisam is dispute. Al-Qurtubi explains it as arguing and putting forward a proof, and the Muyassar as debate. Ghayru mubin, not clear, is filled in by most as not making the argument clear. Al-Mawardi collects three explanations: little eloquence, from as-Suddi; a weak argument, from Qatada; and silence in place of an answer, from ad-Dahhak and Ibn Zayd, who take the verse to be about idols. As-Sa'di describes a person who does not bring out what the heart holds.",
+            "bn": "খিসাম মানে বিতর্ক। কুরতুবী এর ব্যাখ্যা করেন তর্ক করা আর প্রমাণ পেশ করা, মুয়াসসার বলে বাদানুবাদ। 'গাইরু মুবীন', স্পষ্ট নয়, কথাটিকে বেশির ভাগ তাফসীরকার পূর্ণ করেন এভাবে: নিজের যুক্তি স্পষ্ট করে না। মাওয়ারদী তিনটি ব্যাখ্যা জড়ো করেন। সুদ্দী থেকে বাগ্মিতার কমতি, কাতাদা থেকে যুক্তির দুর্বলতা, আর দাহহাক ও ইবন যায়দ থেকে জবাবের বদলে নীরবতা। শেষ দুজনের মতে আয়াতটি মূর্তির ব্যাপারে। সা'দী এমন একজনের কথা বলেন, যে মনের ভেতরের কথা খুলে বলতে পারে না।"
+          },
+          {
+            "en": "Ibn 'Ashur offers a further possibility and marks it as his own. The word for an opponent is also used of someone who fights, he says, and he cites 22:19, these are two opponents who disputed about their Lord, explained as men who fought on the day of Badr. Khisam could then mean defending by hand, and not clear would mean not sure of winning. He still says that the commentators as a whole took the verse to be about girls and about speech, so his suggestion stands beside their reading, not in its place.",
+            "bn": "ইবন আশূর আরেকটি সম্ভাবনার কথা বলেন, আর জানিয়ে দেন যে এটি তাঁর নিজের। তাঁর কথায়, 'প্রতিপক্ষ' শব্দটি লড়াইয়ে নামা মানুষের বেলায়ও চলে। এর পক্ষে তিনি আনেন ২২:১৯, এরা দুই প্রতিপক্ষ, যারা তাদের রবকে নিয়ে বিবাদ করেছে। এর ব্যাখ্যায় বলা হয়েছে, তারা বদরের দিনে লড়েছিল। তাহলে খিসাম মানে হতে পারে হাতে লড়ে আত্মরক্ষা, আর স্পষ্ট নয় মানে জয় নিশ্চিত নয়। তবু তিনি জানান, তাফসীরকারেরা সবাই আয়াতটিকে মেয়েদের আর কথা বলার প্রসঙ্গেই নিয়েছেন। তাই তাঁর প্রস্তাব তাঁদের পাঠের পাশে থাকে, জায়গা নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Argument on Their Terms",
+          "bn": "তাদের মাপেই তাদের জবাব"
+        },
+        "p": [
+          {
+            "en": "What kind of argument is this? Ibn 'Ashur answers directly. The sense, he says, is built on what those people themselves took for granted: in their eyes daughters bring no support, so there would be no gain in taking them. He calls it a persuasive argument aimed at its hearers. Its purpose, he goes on, is to expose their false belief and how badly they had thought it through. Otherwise, when they ascribed children to Allah, they would not have given Him daughters, while they themselves counted females as disliked and weak.",
+            "bn": "এ কেমন যুক্তি? ইবন আশূর সোজা জবাব দেন। তাঁর কথায়, এর অর্থ দাঁড়িয়ে আছে ওই লোকদের নিজেদের প্রচলিত ধারণার উপর: তাদের চোখে কন্যারা কোনো শক্তি জোগায় না, তাই তাদের গ্রহণ করে কোনো লাভ নেই। একে তিনি বলেন শ্রোতাকে মানানোর যুক্তি। এর উদ্দেশ্য তাদের ভুল বিশ্বাস ফাঁস করে দেওয়া, আর তারা যে নিজেদের বিশ্বাস নিয়ে ঠিকমতো ভাবেনি তা দেখানো। তা না হলে আল্লাহর নামে সন্তান দাবি করার সময় তারা তাঁকে কন্যা দিত না, যখন নিজেরাই মেয়েদের অপছন্দের ও দুর্বল বলে গুনত।"
+          },
+          {
+            "en": "Others describe the aim in much the same way. Al-Alusi says the whole run from 43:16 to here adds to the rebuke of a people whose habit was to contradict themselves and throw out words without knowledge. As-Sam'ani says the verse came to reject what they did: they assigned such a share to Allah, and kept sons as their own. The abridged English of Ibn Kathir asks how they can dislike something so much and yet attribute it to Allah. Their claim about the angels is taken up in 43:19.",
+            "bn": "অন্যরাও উদ্দেশ্যটা প্রায় একইভাবে বলেন। আলূসীর মতে ৪৩:১৬ থেকে এ পর্যন্ত পুরো কথাটা এমন এক দলকে আরও কড়া ধমক, যাদের অভ্যাস নিজের কথা নিজেই কাটা আর না জেনে কথা ছুড়ে দেওয়া। সামআনী বলেন, আয়াতটি এসেছে তাদের এ কাজ প্রত্যাখ্যান করতে: এমন ভাগ তারা ঠিক করল আল্লাহর জন্য, আর নিজেদের জন্য রাখল ছেলে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণের প্রশ্ন, যা তারা এত অপছন্দ করে, তা আল্লাহর প্রতি আরোপ করে কীভাবে? ফেরেশতাদের নিয়ে তাদের দাবির কথা এসেছে ৪৩:১৯ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Verdict on Any Girl",
+          "bn": "কোনো মেয়ের উপর রায় নয়"
+        },
+        "p": [
+          {
+            "en": "A reader who opens the commentaries will find more than this. Ibn Kathir, al-Baghawi and as-Sa'di, among others, explain the two phrases by a weakness or a lack which they ascribe to women, and a remark of Qatada about women and argument is repeated in several books. We say so plainly, and leave those explanations with the people who gave them. Ma'arif al-Qur'an limits what it says to most women, not all, and adds: \"If some women are eloquent in their speech and excel even men in this regard, it does not go against this verse\".",
+            "bn": "তাফসীর খুললে পাঠক এর চেয়ে বেশি কিছু পাবেন। ইবন কাসীর, বাগাভী, সা'দী ও আরও কেউ কেউ কথা দুটির ব্যাখ্যা দেন নারীদের প্রতি আরোপ করা এক দুর্বলতা বা কমতি দিয়ে। নারী ও তর্ক নিয়ে কাতাদার একটি মন্তব্যও কয়েকটি কিতাবে ঘুরে আসে। কথাটা আমরা খোলাখুলি জানালাম, আর সে ব্যাখ্যা যাঁরা দিয়েছেন তাঁদের কাছেই রেখে দিলাম। মাআরিফুল কুরআন তার কথা সব নারীর বেলায় নয়, বেশির ভাগের বেলায় সীমিত রাখে, তারপর যোগ করে: কিছু নারী যদি কথায় বাগ্মী হন, এমনকি এ ক্ষেত্রে পুরুষকেও ছাড়িয়ে যান, তা এ আয়াতের বিরুদ্ধে যায় না।"
+          },
+          {
+            "en": "The verse itself is shorter than its explanations, and this is our own observation. It asks about one who is raised in ornament and is not clear in dispute. It does not say that every woman is so, and it does not say that such a person is worth less before Allah. It describes a claim made by certain idolaters and answers it. It licenses nothing against any living person or community, and it gives no father, husband or brother a phrase with which to silence a woman. In 3:195 Allah lets no worker's deed be lost, male or female.",
+            "bn": "আয়াতের কথা তার ব্যাখ্যাগুলোর চেয়ে ছোট, এটি আমাদের নিজস্ব পর্যবেক্ষণ। এখানে প্রশ্ন এমন একজনকে নিয়ে, যে অলংকারে বড় হয় আর বিতর্কে স্পষ্ট নয়। সব নারীই এমন, এ কথা আয়াত বলে না। এমন মানুষের দাম আল্লাহর কাছে কম, তাও বলে না। কিছু মুশরিকের একটি দাবি তুলে ধরে আয়াত তার জবাব দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। কোনো বাবা, স্বামী বা ভাইয়ের হাতে নারীকে চুপ করানোর বাক্যও এটি তুলে দেয় না। ৩:১৯৫ আয়াতে আল্লাহ জানান, পুরুষ হোক বা নারী, কোনো আমলকারীর আমল তিনি নষ্ট করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "She Argued, and Was Heard",
+          "bn": "তিনি তর্ক করলেন, আল্লাহ শুনলেন"
+        },
+        "p": [
+          {
+            "en": "Here we set another verse beside this one; the link is ours, not a commentator's. Al-Qurtubi explains khisam by the word mujadala, arguing. Surah 58 opens with that very verb, and the one arguing is a woman: Allah has heard the words of her who argues with you about her husband, and complains to Allah (58:1). Her plea is told in the reflection on that verse. She brought her case to the Prophet ﷺ himself, and the surah first tells us that she was heard; the ruling follows.",
+            "bn": "এখানে আমরা আরেকটি আয়াত পাশে রাখছি। সংযোগটা আমাদের, কোনো তাফসীরকারের নয়। কুরতুবী খিসামের ব্যাখ্যা করেন 'মুজাদালা' শব্দে, মানে তর্ক। ৫৮ নম্বর সূরা শুরুই হয়েছে সেই ক্রিয়া দিয়ে, আর তর্ক করছেন একজন নারী: আল্লাহ শুনেছেন সেই নারীর কথা, যিনি স্বামীর ব্যাপারে আপনার সঙ্গে তর্ক করছেন আর আল্লাহর কাছে ফরিয়াদ জানাচ্ছেন (৫৮:১)। তাঁর আবেদনের কাহিনি আছে ওই আয়াতের লেখায়। নিজের কথা তিনি খোদ নবী ﷺ-এর কাছে তুলেছিলেন। সূরাটি আগে জানায় যে আল্লাহ তা শুনেছেন, বিধান আসে তার পরে।"
+          },
+          {
+            "en": "The commentaries quoted in this article bring no hadith of the Prophet ﷺ to explain this verse, and none gives an occasion for its revelation. One general narration, not attached to it, belongs to the same thought. In Sahih al-Bukhari (1249), from Abu Sa'id al-Khudri (RA), the women ask the Prophet ﷺ for a day of their own, and he teaches them. He tells them that a mother's three children who died will be her screen from the Fire. One woman asks about two, and his answer takes in two as well. The reflection on 18:81 gives its wording.",
+            "bn": "এ লেখায় যেসব তাফসীরের কথা এসেছে, সেগুলো এ আয়াতের ব্যাখ্যায় নবী ﷺ-এর কোনো হাদীস আনেনি, নাযিলের কোনো উপলক্ষও বলেনি। একটি সাধারণ বর্ণনা এই ভাবনার সঙ্গে মেলে, যদিও তা এ আয়াতের সঙ্গে যুক্ত নয়। সহীহ বুখারীতে (১২৪৯) আবু সাঈদ খুদরী (রাঃ) থেকে এসেছে, নারীরা নবী ﷺ-এর কাছে নিজেদের জন্য একটি দিন চাইলেন, আর তিনি তাঁদের শিক্ষা দিলেন। তিনি জানালেন, যে মায়ের তিনটি সন্তান মারা গেছে, তারা তাঁর জন্য আগুন থেকে আড়াল হবে। একজন নারী জানতে চাইলেন, দুজন হলে? তাঁর জবাবে দুজনও শামিল হলো। হাদীসটির পাঠ আছে ১৮:৮১-এর লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pharaoh Weighed Musa This Way",
+          "bn": "ফেরাউনও এভাবেই মেপেছিল"
+        },
+        "p": [
+          {
+            "en": "Later in this surah, gold and clear speech meet again, and we notice who is speaking. In 43:52 Pharaoh says of Musa (AS) that he hardly makes himself clear, yubin, from the same root as mubin here. In 43:53 he asks why no bracelets of gold were cast upon him. Pharaoh took ornament and a ready tongue as the measure of a man, and he was wrong about the man. The reflections on those two verses give the commentators' replies. The comparison with 43:18 is our own.",
+            "bn": "এ সূরায় পরে সোনা আর স্পষ্ট কথা আবার একসঙ্গে আসে, আর তখন কে বলছে তা আমাদের চোখে পড়ে। ৪৩:৫২ আয়াতে মূসা (আঃ) সম্পর্কে ফেরাউন বলে, সে তো নিজের কথা প্রায় স্পষ্টই করতে পারে না। সেখানে শব্দটি 'ইউবীন', এখানকার মুবীনের একই ধাতু থেকে। ৪৩:৫৩ আয়াতে সে জিজ্ঞেস করে, তাঁর উপর সোনার কঙ্কণ ফেলা হলো না কেন। ফেরাউনের কাছে মানুষ মাপার মাপকাঠি ছিল অলংকার আর চটপটে কথা, আর মানুষটিকে সে ভুল মেপেছিল। তাফসীরকারদের জবাব আছে ওই দুই আয়াতের লেখায়। ৪৩:১৮-এর সঙ্গে এই তুলনা আমাদের নিজের।"
+          },
+          {
+            "en": "So the verse leaves a reader with work to do on both sides. Towards Allah: say of Him only what He has said of Himself, and never hand Him what you would push away. Towards people: a fluent case is not always true, as the hadith quoted at 47:29 warns. At home, let a daughter finish her sentence, teach her to put her case, and ask what she thinks before deciding for her. And if a girl has gone unheard at home, Allah has heard her.",
+            "bn": "আয়াতটি তাই পাঠকের হাতে দুই দিকের কাজ রেখে যায়। আল্লাহর দিকে: তিনি নিজের সম্পর্কে যা বলেছেন শুধু তা-ই বলুন, আর নিজে যা ঠেলে সরিয়ে দিতেন তা তাঁর নামে দেবেন না। মানুষের দিকে: গুছিয়ে বলা কথা সব সময় সত্য হয় না, ৪৭:২৯-এর লেখায় উদ্ধৃত হাদীস সে কথাই মনে করায়। ঘরে মেয়েকে তার কথা শেষ করতে দিন, নিজের যুক্তি তুলে ধরতে শেখান, আর তার হয়ে সিদ্ধান্ত নেওয়ার আগে তার মত জিজ্ঞেস করুন। আর ঘরে যে মেয়ের কথা কেউ শোনেনি, আল্লাহ তার কথা শুনেছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "43:19": {
     "sections": [
       {

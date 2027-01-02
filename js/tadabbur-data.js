@@ -82657,6 +82657,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Value the prayers others make for you, but do your own turning to Allah; and do not stop praying for anyone on a suspicion, for hearts and endings are known only to Him.",
     "lessonBn": "অন্যের দোয়াকে মূল্য দিন, তবে আল্লাহর দিকে ফেরার কাজটা নিজেই করুন; আর সন্দেহের বশে কারও জন্য দোয়া থামাবেন না, কারণ অন্তর ও শেষ পরিণতি শুধু তিনিই জানেন।"
+  },
+  "43:18": {
+    "reflectionEn": "A question hangs in the air, its ending left to the listener. Would you give to Allah what you would not choose for yourselves? The people being asked prized sons, grieved over daughters, and then named daughters as His share. The passage holds up their own measure and lets them hear how it sounds. It does not hand that measure to me. So I look at the ones I hold. Whose words do I wait for, and whose do I finish for them? Do I take a quick tongue for a true one? When a girl in my family speaks slowly, or dresses brightly, do I think less of her before she has finished? Allah needs no child at all. And the one I overlook is heard by Him.",
+    "reflectionBn": "প্রশ্নটা মাঝপথে থেমে আছে, শেষটুকু শ্রোতাকেই ভেবে নিতে হয়। নিজেদের জন্য যা বেছে নিতে না, তা কি আল্লাহর ভাগে দেবে? যাদের প্রশ্ন করা হচ্ছে, তারা ছেলে নিয়ে গর্ব করত, মেয়ে হলে দুঃখে ভেঙে পড়ত, আবার মেয়েকেই বলত আল্লাহর ভাগ। এখানকার আয়াতগুলো তাদের নিজেদের মাপকাঠিটাই সামনে তুলে ধরে, যেন তারা শোনে কথাটা কেমন শোনায়। সে মাপকাঠি আমার হাতে তুলে দেয় না। তাই আমি নিজের মাপকাঠিগুলোর দিকে তাকাই। কার কথা শেষ হওয়ার অপেক্ষা করি, আর কার কথা মাঝপথে নিজেই শেষ করে দিই? চটপটে কথাকে কি সত্য কথা ভেবে বসি? আমার ঘরের কোনো মেয়ে ধীরে কথা বললে বা উজ্জ্বল সাজলে, তার কথা ফুরানোর আগেই কি তাকে কম ভাবি? আল্লাহর কোনো সন্তানেরই দরকার নেই। আর যাকে আমি খেয়াল করি না, তার কথা তিনি শোনেন।",
+    "pointsEn": [
+      "Whose sentence did I finish for them this week, instead of waiting to hear what they meant?",
+      "Do I believe the person who argues best, or do I look for what is true?",
+      "What did I learn at home about sons and daughters that I have never tested against what Allah says?",
+      "Is there something I would refuse for myself, yet offer to Allah in my time, my prayer or my charity?",
+      "Which girl or woman near me needs to hear today that her opinion is wanted?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কার কথা শেষ পর্যন্ত না শুনে নিজেই শেষ করে দিয়েছি?",
+      "যে সবচেয়ে ভালো তর্ক করে, আমি কি তাকেই বিশ্বাস করি, নাকি সত্যটা খুঁজি?",
+      "ছেলে আর মেয়ে নিয়ে ঘরে এমন কী শিখেছি, যা আল্লাহর কথার সঙ্গে কখনো মিলিয়ে দেখিনি?",
+      "এমন কিছু কি আছে যা নিজের জন্য নিতাম না, অথচ সময়ে, নামাযে বা দানে আল্লাহর জন্য রেখে দিই?",
+      "আমার কাছের কোন মেয়ে বা নারীর আজ শোনা দরকার যে তার মতামতের দাম আছে?"
+    ],
+    "lessonEn": "Never ascribe to Allah what you would refuse for yourself, and never measure a person's worth by ornament or by a ready tongue.",
+    "lessonBn": "যা নিজের জন্য মেনে নিতেন না, তা আল্লাহর নামে বলবেন না। আর সাজসজ্জা বা চটপটে কথা দিয়ে কোনো মানুষের দাম মাপবেন না।"
   }
 };
 
