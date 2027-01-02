@@ -81337,6 +81337,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your Lord taught the bee where to build before she gathered anything. Thank Him for every skill you have, and ask Him to guide the first step, not only the result.",
     "lessonBn": "কিছু জোগাড় করার আগেই আপনার রব মৌমাছিকে শিখিয়েছেন কোথায় ঘর বাঁধতে হবে। নিজের প্রতিটি দক্ষতার জন্য তাঁর শোকর করুন। শুধু ফল নয়, প্রথম পা ফেলার দিশাটুকুও তাঁর কাছে চান।"
+  },
+  "14:31": {
+    "reflectionEn": "Allah calls them My servants, and then tells them what to do with the time they have: keep up the prayer, and give from what He gave them, in secret and in the open. Both are ordinary today. I can stand for prayer because my body still answers me. I can give because something is still in my hand. The verse looks ahead to a Day when neither will be true: nothing can be bought back, and no friendship is there to fall back on. It does not shame anyone for having little; it asks for a share of whatever came from Him. So I ask myself what I keep putting off, as if this door had no closing time. And my friendships, what are they for?",
+    "reflectionBn": "আল্লাহ তাদের ডাকছেন ‘আমার বান্দা’ বলে। তারপর জানিয়ে দিচ্ছেন হাতের সময়টুকু দিয়ে কী করতে হবে: নামায কায়েম রাখা, আর তিনি যা দিয়েছেন তা থেকে গোপনে ও প্রকাশ্যে খরচ করা। আজ দুটোই মামুলি ব্যাপার। শরীর এখনো কথা শোনে, তাই নামাযে দাঁড়াতে পারি। হাতে এখনো কিছু আছে, তাই দিতে পারি। আয়াতটি এমন এক দিনের কথা বলে, যেদিন এর কোনোটাই থাকবে না। কিছু দিয়ে নিজেকে ছাড়িয়ে আনা যাবে না, ভরসা করার মতো কোনো বন্ধুত্বও থাকবে না। যার অল্প আছে তাকে এখানে লজ্জা দেওয়া হয়নি। তাঁর কাছ থেকে যা এসেছে, চাওয়া হয়েছে তারই একটা অংশ। তাই নিজেকে জিজ্ঞেস করি, কোন কাজটা আমি বারবার পিছিয়ে দিচ্ছি, যেন এ দরজা কোনোদিন বন্ধ হবে না? আর আমার বন্ধুত্বগুলো, সেগুলো কীসের জন্য?",
+    "pointsEn": [
+      "When I hear the call to prayer, how long is the gap between hearing it and standing up?",
+      "Which part of my prayer is only outward at the moment, and what would help my heart to be there too?",
+      "What could I give this week that nobody will hear about, and what could I give openly to make it easier for someone else?",
+      "What good have I been keeping for later, as though later had been promised to me?",
+      "Which of my friendships helps me towards Allah, and am I that kind of friend to anyone?"
+    ],
+    "pointsBn": [
+      "আযান কানে আসার পর উঠে দাঁড়াতে আমার কতক্ষণ লাগে?",
+      "আমার নামাযের কোন অংশটা এখন শুধু বাইরের? মনটাকেও সেখানে আনতে কী করলে সুবিধা হবে?",
+      "এ সপ্তাহে এমন কী দিতে পারি যার কথা কেউ জানবে না? আর প্রকাশ্যে কী দিতে পারি, যাতে অন্য কারও দেওয়াটা সহজ হয়?",
+      "কোন ভালো কাজটা আমি ‘পরে করব’ বলে রেখে দিয়েছি, যেন সেই ‘পরে’ আমাকে দেওয়া হবেই?",
+      "আমার কোন বন্ধুত্ব আমাকে আল্লাহর দিকে এগিয়ে দেয়? আমি নিজে কি কারও তেমন বন্ধু?"
+    ],
+    "lessonEn": "Keep up your prayer and give something from what Allah gave you today, seen or unseen, while your body, your means and your time are still in your hands.",
+    "lessonBn": "শরীর, সামর্থ্য আর সময় হাতে থাকতেই নামায ধরে রাখুন, আর আল্লাহ যা দিয়েছেন তা থেকে আজই কিছু দিন, কেউ দেখুক বা না দেখুক।"
   }
 };
 

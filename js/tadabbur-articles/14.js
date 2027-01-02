@@ -3467,6 +3467,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "14:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "Turning to Those Who Believed",
+          "bn": "এবার যারা ঈমান এনেছে"
+        },
+        "p": [
+          {
+            "en": "In 14:28 came people who exchanged the favour of Allah for disbelief, and 14:30 ended with the Fire. Now the Prophet ﷺ is told to speak to others: qul li-'ibadiya alladhina amanu, tell My servants who have believed. Al-Qurtubi joins both groups in a single sentence: the people of Makkah exchanged Allah's favour for disbelief, so tell those who believed and made their servanthood real to establish the prayer. The earlier verses describe the people they describe, and they license nothing against any living person or community.",
+            "bn": "১৪:২৮ আয়াতে ছিল তাদের কথা, যারা আল্লাহর নিয়ামতের বদলে কুফর নিয়েছে। ১৪:৩০ শেষ হয়েছে জাহান্নামের কথায়। এবার নবী ﷺ-কে বলা হচ্ছে অন্যদের সঙ্গে কথা বলতে: কুল লিইবাদিয়াল্লাযীনা আমানূ, আমার যে বান্দারা ঈমান এনেছে তাদের বলুন। কুরতুবী দুটোকে এক বাক্যে জুড়ে দেন। মক্কাবাসী আল্লাহর নিয়ামতকে কুফর দিয়ে বদলে ফেলেছে, কাজেই যারা ঈমান এনেছে আর নিজের বন্দেগিকে সত্য করে তুলেছে, তাদের বলুন নামায কায়েম করতে। আগের আয়াতগুলো যাদের কথা বলেছে, তাদের কথাই বলেছে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে সেগুলো কোনো কিছুর অনুমতি দেয় না।"
+          },
+          {
+            "en": "Before any command, these people are given two descriptions. They are My servants, which Ma'arif al-Qur'an counts as a great honour. And they have believed, which at-Tabari spells out: they believed in you, O Muhammad, and affirmed that what you brought them is from Me. As-Sa'di then looks at what the command is for. It holds the fullest good for them, he says, and they are to seize the opportunity before it is no longer possible. Read with him, the command sounds like advice from a Lord who wants them to do well.",
+            "bn": "আদেশের আগেই তাদের দুটি পরিচয় দেওয়া হলো। তারা ‘আমার বান্দা’, মাআরিফুল কুরআন এটিকে বড় এক সম্মান হিসেবে দেখে। আর তারা ঈমান এনেছে। তাবারী কথাটা খুলে বলেন: হে মুহাম্মাদ, তারা আপনার উপর ঈমান এনেছে, আর মেনে নিয়েছে যে আপনি যা এনেছেন তা আমার কাছ থেকেই। সা'দী তাকান আদেশটা কীসের জন্য সেদিকে। তাঁর কথায়, এতে আছে তাদের সবচেয়ে বড় কল্যাণ, আর সুযোগ হাতছাড়া হওয়ার আগেই তা কাজে লাগাতে বলা হচ্ছে। তাঁর সঙ্গে পড়লে আদেশটি উপদেশের মতো শোনায়, এমন এক রবের উপদেশ যিনি তাদের ভালো চান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Say It, and They Do",
+          "bn": "বলুন, আর তারা করে"
+        },
+        "p": [
+          {
+            "en": "After qul, say, a listener expects the words themselves: establish the prayer. Instead comes yuqimu, they establish, with the end of the verb cut short. Why that form? Al-Qurtubi gives al-Farra's answer. A command can carry an unspoken condition, as in: obey Allah, He will admit you to the Garden. It means, if you obey Him, He will admit you. The shortened verb marks the result that follows. Al-Baghawi reports the same view from al-Farra.",
+            "bn": "কুল, মানে বলুন। এরপর শ্রোতা আশা করেন সরাসরি কথাটা আসবে: নামায কায়েম করো। তার বদলে এসেছে ইউকীমূ, তারা কায়েম করে। আর ক্রিয়াটির শেষটুকু ছোট করা। কেন এমন রূপ? কুরতুবী এখানে ফাররার জবাব আনেন। আদেশের ভেতরে না-বলা একটা শর্ত থাকতে পারে। যেমন বলা হয়, আল্লাহর আনুগত্য করো, তিনি তোমাকে জান্নাতে নেবেন। মানে, যদি আনুগত্য করো, তবে নেবেন। ক্রিয়ার ছোট রূপটি বোঝায়, এটি আগের কথার ফল। বাগাভী ফাররার একই মত জানান।"
+          },
+          {
+            "en": "Az-Zajjaj, also in al-Qurtubi, explains it differently. The sense is let them establish, and the small letter lam that says let was dropped, because qul already shows that absent people are meant. He allows another possibility: the verb answers a command left unsaid, tell them to establish the prayer, and they will establish it. At-Tabari's short note has something of both sides. The form is that of a response, he says, and the meaning is a command: tell them to establish the prayer. Al-Qurtubi sets the explanations side by side and does not choose between them.",
+            "bn": "যাজ্জাজের ব্যাখ্যা অন্য রকম, সেটিও কুরতুবীতেই আছে। অর্থ হলো, তারা যেন কায়েম করে। যে ছোট্ট লাম হরফটি ‘যেন’ বোঝায়, সেটি বাদ পড়েছে, কারণ কুল শব্দেই বোঝা যায় কথাটা অনুপস্থিত লোকদের নিয়ে। তিনি আরেকটি সম্ভাবনাও রাখেন: ক্রিয়াটি না-বলা এক আদেশের জবাব। তাদের বলুন নামায কায়েম করতে, তারা কায়েম করবে। তাবারীর ছোট মন্তব্যে দুই দিকেরই কিছুটা আছে। তাঁর মতে রূপটা জবাবের, কিন্তু অর্থ আদেশের: তাদের বলুন, তারা যেন নামায কায়েম করে। কুরতুবী ব্যাখ্যাগুলো পাশাপাশি রাখেন, কোনোটি বেছে নেন না।"
+          },
+          {
+            "en": "On each of these accounts, believers are being asked to pray and to give. Still, the form al-Farra describes leaves room for a thought, which is ours and not his. The sentence runs straight from telling to doing, as though for these servants very little stands in between. A reader can measure that distance in an ordinary day: the minutes between hearing the call to prayer and getting up for it.",
+            "bn": "ব্যাখ্যা যেটিই হোক, মুমিনদের কাছে নামায আর দানই চাওয়া হচ্ছে। তবু ফাররা যে রূপের কথা বলেন, তা থেকে একটা ভাবনা আসে। ভাবনাটা আমাদের, তাঁর নয়। বাক্যটি বলা থেকে সোজা করায় চলে যায়, যেন এই বান্দাদের বেলায় দুয়ের মাঝে প্রায় কোনো ফাঁক নেই। সাধারণ একটা দিনে পাঠক নিজের ফাঁকটুকু মেপে দেখতে পারেন: আযান শোনা আর নামাযের জন্য ওঠার মাঝখানে কত মিনিট যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Prayer Outward and Inward",
+          "bn": "বাইরের নামায, ভেতরের নামায"
+        },
+        "p": [
+          {
+            "en": "Yuqimu s-salah: which prayer, and what does establishing it involve? At-Tabari says the five prayers made obligatory on them, with their limits, and he gives with a chain the words of Ibn 'Abbas (RA), that it means the five prayers. Al-Qurtubi says the same. Ibn Kathir describes prayer here as the worship of Allah alone, with no partner. To establish it, he says, is to keep its time and its limits, its bowing, its humility and its prostration. As-Sa'di uses two words: outwardly and inwardly.",
+            "bn": "ইউকীমুস সালাহ: কোন নামায, আর কায়েম করা বলতে কী বোঝায়? তাবারী বলেন, তাদের উপর ফরয করা পাঁচ ওয়াক্ত নামায, তার সব সীমা মেনে। সনদসহ তিনি ইবন আব্বাস (রাঃ)-এর কথাও আনেন: উদ্দেশ্য পাঁচ ওয়াক্ত নামায। কুরতুবীও তা-ই বলেন। ইবন কাসীর এখানে নামাযের পরিচয় দেন এক আল্লাহর ইবাদত বলে, যাঁর কোনো শরিক নেই। তাঁর মতে কায়েম করা মানে সময় ও সীমা ঠিক রাখা, রুকু, খুশু আর সিজদা ঠিক রাখা। সা'দী বলেন মাত্র দুটি কথা: বাইরে এবং ভেতরে।"
+          },
+          {
+            "en": "Those two words sort Ibn Kathir's list, though the sorting is ours. The time, the bowing and the prostration can be seen by whoever stands beside us. Humility cannot. Someone is on time yet plans the afternoon from takbir to salam; another feels deeply and keeps postponing. The verse asks for the whole prayer. It also sets beside it a second duty that faces people, and Ibn Kathir opens with the same pair: fulfilling what is due to Allah, and doing good to His creatures.",
+            "bn": "ইবন কাসীরের তালিকাটা এই দুই কথায় ভাগ হয়ে যায়, তবে ভাগটা আমাদের করা। সময়, রুকু আর সিজদা পাশে দাঁড়ানো মানুষটিও দেখতে পান। খুশু কেউ দেখে না। কেউ হয়তো ঠিক সময়ে দাঁড়ান, অথচ প্রথম তাকবীর থেকে শেষ সালাম পর্যন্ত বিকেলের কাজের ছক কষেন। আবার কারও মন গলে যায়, কিন্তু নামায পেছাতেই থাকে। আয়াতটি চায় পুরো নামায। তার পাশে রাখে আরেকটি দায়িত্ব, যার মুখ মানুষের দিকে। ইবন কাসীরও শুরু করেন এই জোড়া দিয়ে: আল্লাহর হক আদায়, আর তাঁর সৃষ্টির প্রতি সদাচার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Some of What We Gave",
+          "bn": "আমার দেওয়া থেকেই কিছু"
+        },
+        "p": [
+          {
+            "en": "Wa-yunfiqu mimma razaqnahum: and spend from what We have provided them. At-Tabari adds that it was placed in their hands out of Allah's bounty. Which spending is it? Ibn 'Abbas (RA), in at-Tabari's report, says the zakat of their wealth, and al-Qurtubi gives that from him and others. Ibn Kathir names paying the zakat, spending on relatives and kindness to those who are not kin. As-Sa'di includes what is obligatory, zakat and the upkeep of dependants, and what is recommended, such as charity. The Muyassar also names both kinds.",
+            "bn": "ওয়া ইউনফিকূ মিম্মা রাযাকনাহুম: আর আমি তাদের যা দিয়েছি তা থেকে যেন খরচ করে। তাবারী যোগ করেন, আল্লাহ নিজের অনুগ্রহে তা তাদের হাতে তুলে দিয়েছেন। কোন খরচ? তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, তাদের সম্পদের যাকাত। কুরতুবীও এ কথা তাঁর ও অন্যদের সূত্রে আনেন। ইবন কাসীর বলেন যাকাত আদায়, আত্মীয়দের জন্য খরচ আর অনাত্মীয়দের সঙ্গে সদাচারের কথা। সা'দীর হিসাবে ফরয খরচ আছে, যেমন যাকাত ও যাদের ভরণপোষণ নিজের দায়িত্বে তাদের খরচ। মুস্তাহাবও আছে, যেমন সদকা। মুয়াসসারও দুই রকমের কথাই বলেন।"
+          },
+          {
+            "en": "As-Sa'di adds a phrase beside Allah's blessings to them: little or much. The Muyassar says some of what We gave them. No sum is named, and the verse does not scold anyone whose hand is nearly empty. Someone counting coins for the rent is not accused here, and if that rent shelters children or an aged parent, as-Sa'di has already counted the upkeep of dependants as spending. Someone with no money at all is not asked for any, as we read it, and the kindness Ibn Kathir names is still theirs to give. What leaves my hand had first been put into it.",
+            "bn": "আল্লাহর দেওয়া নিয়ামতের কথায় সা'দী জুড়ে দেন আরেকটু: অল্প হোক বা বেশি। মুয়াসসার বলেন, আমি যা দিয়েছি তার কিছু অংশ। কোনো অঙ্ক বলা হয়নি, আর যার হাত প্রায় খালি তাকে আয়াতটি বকছেও না। বাড়িভাড়ার টাকা যিনি গুনে গুনে মেলাচ্ছেন, এখানে তাঁর বিরুদ্ধে কোনো অভিযোগ নেই। সেই ভাড়ায় যদি সন্তান বা বৃদ্ধ মা-বাবার মাথা গোঁজার ঠাঁই হয়, তবে সা'দী তো পোষ্যদের ভরণপোষণকেও এই খরচের মধ্যে ধরেছেন। যাঁর কাছে একেবারেই টাকা নেই, আমাদের বোঝায় তাঁর কাছে টাকা চাওয়াও হচ্ছে না। ইবন কাসীর যে সদাচারের কথা বলেন, তা তিনিও দিতে পারেন। আমার হাত থেকে যা যাচ্ছে, তা আগে আমার হাতে দেওয়া হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Words on How to Give",
+          "bn": "দেওয়ার ধরন নিয়ে দুটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Sirran wa-'alaniyatan: secretly and openly. Al-Qurtubi records two views of the pair. Most say simply that the secret is what is hidden and the open is what is seen. Al-Qasim ibn Yahya says the secret is voluntary giving and the open is obligatory giving. At-Tabari does not divide the words that way: let them pay the dues I made binding on them, he paraphrases, secretly and openly, so both words fall on what is owed. As-Sa'di and the Muyassar let obligatory and recommended giving stand under both.",
+            "bn": "সিররাও ওয়া আলানিয়াতান: গোপনে ও প্রকাশ্যে। এই জোড়া নিয়ে কুরতুবী দুটি মত লেখেন। বেশির ভাগের কথা সোজা: যা আড়ালে থাকে তা গোপন, যা দেখা যায় তা প্রকাশ্য। কাসিম ইবন ইয়াহইয়া বলেন, গোপন মানে নফল দান, আর প্রকাশ্য মানে ফরয। তাবারী শব্দ দুটিকে এভাবে ভাগ করেন না। তাঁর ব্যাখ্যায়, আমি তাদের উপর যে হক ফরয করেছি, তারা যেন তা গোপনে ও প্রকাশ্যে আদায় করে। অর্থাৎ দুটি শব্দই ফরয হকের সঙ্গে যুক্ত। সা'দী আর মুয়াসসারের কথায় ফরয ও মুস্তাহাব দুই দানই দুই শব্দের আওতায় থাকে।"
+          },
+          {
+            "en": "These are readings of two words, and no ruling is drawn from them here. Which way is better, and for which kind of giving, is discussed with 2:271; the praise of people who give in both ways is read at 2:274. On this verse Ma'arif al-Qur'an says that both are allowed. A transfer no one will hear of is one way. A first contribution to a shared collection, which makes it easier for the next person, is the other.",
+            "bn": "এগুলো দুটি শব্দের ব্যাখ্যা, এখান থেকে আমরা কোনো বিধান টানছি না। কোন দান কীভাবে দেওয়া ভালো, সে আলোচনা আছে ২:২৭১ আয়াতের সঙ্গে। যারা দুভাবেই দেয়, তাদের প্রশংসা পড়া যাবে ২:২৭৪ আয়াতে। এ আয়াতের আলোচনায় মাআরিফুল কুরআন বলে, দুভাবেই দেওয়া যায়। এমনভাবে টাকা পাঠানো, যার কথা কেউ জানবে না, একটি পথ। কোনো যৌথ তহবিলে সবার আগে দেওয়া, যাতে পরের জনের দেওয়াটা সহজ হয়, এটি অন্য পথ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Left to Trade With",
+          "bn": "বিনিময়ে দেওয়ার কিছু নেই"
+        },
+        "p": [
+          {
+            "en": "Min qabli an ya'tiya yawmun la bay'un fih: before a Day comes with no trade in it. At-Tabari takes the trade as ransom. No ransom or exchange will be accepted from a soul that has earned Allah's punishment by disobeying Him in the world, so that it might be let off. Ibn Kathir says the same and sets 57:15 beside it: today no ransom will be taken from you, nor from those who disbelieved. As-Sa'di puts it more widely: there will be no way to recover what was missed, not by any exchange, buying or selling.",
+            "bn": "মিন কাবলি আইঁ ইয়াতিয়া ইয়াওমুল লা বাইউন ফীহ: সেই দিন আসার আগে, যেদিন কোনো বেচাকেনা নেই। তাবারীর মতে এখানে বেচাকেনা মানে মুক্তিপণ। দুনিয়ায় রবের নাফরমানি করে যে নিজের উপর শাস্তি ডেকে এনেছে, তার কাছ থেকে এমন কোনো মুক্তিপণ বা বিনিময় নেওয়া হবে না, যা দিয়ে সে ছাড়া পেয়ে যায়। ইবন কাসীরও তা-ই বলেন, পাশে আনেন ৫৭:১৫ আয়াত: আজ তোমাদের কাছ থেকে কোনো মুক্তিপণ নেওয়া হবে না, যারা কুফর করেছে তাদের কাছ থেকেও না। সা'দীর কথা আরও ব্যাপক: যা হাতছাড়া হয়েছে তা ফিরে পাওয়ার কোনো পথ থাকবে না, কোনো বিনিময় বা কেনাবেচা দিয়েও না।"
+          },
+          {
+            "en": "Which Day? Ibn Kathir and the Muyassar say the Day of Resurrection. Ma'arif al-Qur'an calls that the obvious meaning and adds that it may also be the day of one's death, when a person can do nothing more and wealth leaves its owner. It ties the Day to both commands, prayer and giving, and advises whoever missed prayers through neglect to make them up now; the details belong to a scholar. If years have been missed, the door is still open today, and the next prayer is a place to begin; these words are ours. The reflection on 2:254, with almost the same words, looks longer at the closing market.",
+            "bn": "কোন দিন? ইবন কাসীর ও মুয়াসসার বলেন কিয়ামতের দিন। মাআরিফুল কুরআনের মতে এটাই স্পষ্ট অর্থ, তবে মৃত্যুর দিনও বোঝানো হতে পারে। তখন মানুষ আর কিছু করতে পারে না, সম্পদও মালিকের হাত ছেড়ে যায়। গ্রন্থটি দিনটিকে নামায ও দান, দুই আদেশের সঙ্গেই জুড়ে দেয়। অবহেলায় যার নামায ছুটেছে, তাকে এখনই কাযা করে নেওয়ার পরামর্শ দেয়। খুঁটিনাটি জানতে হবে আলেমের কাছে। বছরের পর বছর ছুটে গিয়ে থাকলেও দরজা আজও খোলা, শুরু করা যায় পরের নামাযটি দিয়েই। এ কথাগুলো আমাদের। প্রায় একই কথা আছে ২:২৫৪ আয়াতে, বাজার বন্ধ হওয়ার ছবিটি সেখানকার আলোচনায় আরও বিস্তারে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Khilal: What Friendship Was For",
+          "bn": "খিলাল: বন্ধুত্বটা কীসের জন্য ছিল"
+        },
+        "p": [
+          {
+            "en": "Wa-la khilal: and no friendship. Ma'arif al-Qur'an allows two accounts of the word. It may be the plural of khulla, selfless friendship; al-Qurtubi too takes it as a plural. Or it may be a verbal noun for friendship that is mutual and sincere; at-Tabari, whom Ibn Kathir quotes, takes it as a verbal noun. The line is also recited in two ways. Al-Qurtubi notes on 2:254 that Ibn Kathir the reciter and Abu 'Amr read la bay'a fihi wa-la khilala here, and the others read with tanwin; the reflection on 2:254 explains the difference.",
+            "bn": "ওয়া লা খিলাল: আর কোনো বন্ধুত্ব নেই। মাআরিফুল কুরআন শব্দটির দুটি ব্যাখ্যা রাখে। এটি খুল্লার বহুবচন হতে পারে, যার মানে নিঃস্বার্থ বন্ধুত্ব। কুরতুবীও একে বহুবচন ধরেন। আবার এটি মাসদার, মানে ক্রিয়ার নামরূপও হতে পারে, তখন মানে দাঁড়ায় দুই দিক থেকে আসা আন্তরিক বন্ধুত্ব। তাবারী একে মাসদার ধরেন, ইবন কাসীর তাঁর কথাই উদ্ধৃত করেন। কথাটির কিরাআতও দুই রকম। কুরতুবী ২:২৫৪ আয়াতের আলোচনায় জানান, কারী ইবন কাসীর ও আবু আমর এখানে পড়েন লা বাইআ ফীহি ওয়া লা খিলালা। বাকিরা পড়েন তানবীন দিয়ে। পার্থক্যটা কোথায়, তা বলা আছে ২:২৫৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "What exactly is denied? At-Tabari says that no friend's friendship will win a pardon there for someone who has earned punishment; there is only justice and fairness. As-Sa'di says what was missed cannot be recovered through a gift from a friend either, because each person will have enough to occupy him. Ibn Kathir draws the line by faith: no ransom, no friendship and no intercession will benefit anyone who meets Allah as a disbeliever, and he cites 2:123 and 2:254.",
+            "bn": "ঠিক কী নেই বলা হচ্ছে? তাবারী বলেন, যে শাস্তির উপযুক্ত হয়েছে, কোনো বন্ধুর বন্ধুত্বের খাতিরে সেখানে তাকে মাফ করা হবে না। সেখানে আছে শুধু ন্যায় আর ইনসাফ। সা'দী বলেন, যা হাতছাড়া হয়েছে তা কোনো বন্ধুর উপহারেও ফিরবে না, কারণ প্রত্যেকে থাকবে নিজের অবস্থা নিয়ে ব্যস্ত। ইবন কাসীর সীমারেখা টানেন ঈমান দিয়ে: যে কাফির অবস্থায় আল্লাহর সামনে যাবে, মুক্তিপণ, বন্ধুত্ব বা সুপারিশ কিছুই তার কাজে আসবে না। তিনি ২:১২৩ ও ২:২৫৪ আয়াত আনেন।"
+          },
+          {
+            "en": "Does that end every friendship? Qatada, in at-Tabari and Ibn Kathir, turns the clause into advice: let a man look at whom he befriends and on what basis he keeps company; if it is for Allah, let him continue, and if it is for other than Allah, it will be cut off. Ma'arif al-Qur'an says friendships built only on material interest will fail, while those kept for Allah's sake will still help, as servants He accepts intercede for others, and it cites 43:67, which has its own reflection. This is a question to ask about my own ties. It gives no one leave to judge another's.",
+            "bn": "তাহলে কি সব বন্ধুত্বই শেষ? তাবারী ও ইবন কাসীরের বর্ণনায় কাতাদা কথাটাকে উপদেশে নিয়ে আসেন। মানুষ দেখুক সে কাকে বন্ধু বানাচ্ছে, কীসের উপর তার সঙ্গ। আল্লাহর জন্য হলে তা ধরে রাখুক। আর অন্য কিছুর জন্য হলে তা ছিন্ন হয়ে যাবে। মাআরিফুল কুরআন বলে, শুধু দুনিয়ার স্বার্থে গড়া বন্ধুত্ব সেদিন অচল। আল্লাহর জন্য রাখা বন্ধুত্ব তখনো কাজে আসবে, কারণ তাঁর কাছে কবুল হওয়া বান্দারা অন্যদের জন্য সুপারিশ করবেন। প্রমাণ হিসেবে গ্রন্থটি আনে ৪৩:৬৭ আয়াত, যার আলোচনা আলাদা আছে। প্রশ্নটা নিজের সম্পর্কগুলো নিয়ে করার। অন্যের বন্ধুত্ব বিচার করার অনুমতি এতে কেউ পায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If You Had Come Yesterday",
+          "bn": "গতকাল যদি আসতেন"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a particular hadith to this verse, or an occasion for its revelation. Sahih al-Bukhari (1411) has a general narration, not tied to the verse. Haritha ibn Wahb (RA) heard the Prophet ﷺ saying, \"O people! Give in charity as a time will come upon you when a person will wander about with his object of charity and will not find anybody to accept it, and one (who will be requested to take it) will say, 'If you had brought it yesterday, would have taken it, but today I am not in need of it.'\" (The published English drops 'I' before 'would'.)",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে নির্দিষ্ট কোনো হাদীস জুড়ে দেয় না, নাযিলের কোনো উপলক্ষও জানায় না। সহীহ বুখারীতে (১৪১১) একটি সাধারণ হাদীস আছে, আয়াতটির সঙ্গে যুক্ত নয়। হারিসা ইবন ওয়াহব (রাঃ) নবী ﷺ-কে বলতে শুনেছেন: ‘তোমরা সদকা করো। কারণ তোমাদের উপর এমন এক সময় আসবে, যখন মানুষ নিজের সদকা নিয়ে হেঁটে বেড়াবে, কিন্তু তা নেওয়ার কাউকে পাবে না। একজন বলবে, গতকাল আনলে আমি নিতাম, কিন্তু আজ আমার এর কোনো দরকার নেই।’ (আমাদের অনুবাদ) (প্রকাশিত ইংরেজি অনুবাদে এখানে ‘আমি’ শব্দটি বাদ পড়েছে।)"
+          },
+          {
+            "en": "That hadith speaks of a time in this world, and the verse of a Day after it; placing them together is our own step. The man has the money, he is willing, and he goes looking. All he lacks is yesterday. The neighbour's medicine is wanted this week, the school fee before the term begins, and the lonely relative would welcome the visit while she can still enjoy it. Even a generous gift can arrive after the need has gone.",
+            "bn": "হাদীসটি বলছে এই দুনিয়ারই এক সময়ের কথা, আর আয়াতটি বলছে তার পরের এক দিনের কথা। দুটোকে পাশাপাশি রাখাটা আমাদের কাজ। লোকটির টাকা আছে, ইচ্ছা আছে, তিনি খুঁজেও বেড়াচ্ছেন। নেই শুধু গতকালটা। প্রতিবেশীর ওষুধ লাগবে এ সপ্তাহেই, স্কুলের বেতন লাগবে ক্লাস শুরুর আগে। একা থাকা আত্মীয়াটির কাছে যেতে হবে তিনি বেড়ানোর আনন্দটুকু নিতে পারার মতো থাকতেই। মন খুলে দেওয়া দানও কখনো এমন সময়ে পৌঁছায়, যখন দরকারটাই ফুরিয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Greater Reckoning",
+          "bn": "বড় হিসাবের আগে ছোট হিসাব"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes his comment on the verse with advice. Let the servant send something ahead for himself, look at what he has put forward for tomorrow, go over his deeds and call himself to account, before the greater reckoning. The verse gives that review its two headings, and, as we read it, its last word suggests a third. How was today's prayer, outwardly and inwardly? What left my hand today, seen or unseen? And the people I spent the day with: did we make it easier for each other to obey Allah, or harder?",
+            "bn": "সা'দী আয়াতটির আলোচনা শেষ করেন উপদেশ দিয়ে। বান্দা নিজের জন্য কিছু আগে পাঠাক, দেখুক আগামীকালের জন্য কী পাঠিয়েছে, নিজের আমল খতিয়ে দেখুক, নিজের হিসাব নিজেই নিক, বড় হিসাবের আগে। সেই হিসাবের দুটি প্রশ্ন আয়াতেই আছে, আমাদের পাঠে শেষ শব্দটি থেকে আসে তৃতীয়টি। আজকের নামায কেমন হলো, বাইরে আর ভেতরে? আজ আমার হাত থেকে কী গেল, কেউ দেখুক বা না দেখুক? আর যাদের সঙ্গে দিনটা কাটল, আমরা কি একে অপরের জন্য আল্লাহর আনুগত্য সহজ করলাম, নাকি কঠিন?"
+          },
+          {
+            "en": "None of this needs a large beginning. Pray the next prayer near the start of its time and stay with its words. Put aside one amount, however small, before the day's other spending swallows it. Send one message to a friend whose company brings you closer to Allah. The next verse, 14:32, begins to list what He has given. O Allah, let us pray and give while we still can. (This du'a is composed here, not narrated.)",
+            "bn": "এর কোনোটার জন্যই বড় করে শুরু করা লাগে না। পরের নামাযটা ওয়াক্তের শুরুর দিকে পড়ুন, মনটা কথাগুলোর সঙ্গে রাখুন। দিনের অন্য খরচে মিলিয়ে যাওয়ার আগে কিছু টাকা আলাদা করুন, যত অল্পই হোক। যে বন্ধুর সঙ্গ আপনাকে আল্লাহর কাছে টানে, তাকে একটা বার্তা পাঠান। পরের আয়াত ১৪:৩২ থেকে শুরু হয় তাঁর দেওয়া নিয়ামতের তালিকা। হে আল্লাহ, সামর্থ্য থাকতে থাকতে আমাদের নামায পড়ার আর দান করার তাওফীক দিন। (এই দোয়াটি এখানে রচিত, বর্ণিত নয়।)"
+          }
+        ]
+      }
+    ]
+  },
   "14:32": {
     "sections": [
       {
