@@ -749,7 +749,7 @@ Object.assign(TADABBUR_ARTICLES, {
           },
           {
             "en": "Al-Qurtubi also cites, without a source, a report that 'A'isha (RA) used to tahtabik under her shift in prayer, which he explains as fastening her waist-wrapper securely; it stands here only for the verb, ungraded, and nothing rests on it. Through al-Mahdawi he lists several vowelings of the word reported from al-Hasan and others, calling one of them irregular. None of the commentaries consulted here attaches a hadith to this verse, so this article rests on the tafsir and the language the tafsir cites.",
-            "bn": "কুরতুবী কোনো উৎস ছাড়া একটি বর্ণনাও উল্লেখ করেছেন যে আয়িশা (রাঃ) নামাজে জামার নিচে 'তাহতাবিক' করতেন। তিনি এর অর্থ করেছেন, কোমরের কাপড় শক্ত করে বেঁধে নেওয়া। এখানে বর্ণনাটি এসেছে কেবল ক্রিয়াপদটির জন্য। এর কোনো মান জানানো হয়নি, আর এর উপর কিছু দাঁড় করানো হয়নি। মাহদাভীর বরাতে কুরতুবী হাসান ও অন্যদের থেকে শব্দটির কয়েকটি স্বরভেদও তালিকা করেছেন, আর তার একটিকে বলেছেন অনিয়মিত। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। তাই এ লেখার ভিত্তি তাফসীর, আর তাফসীর যে ভাষার সাক্ষ্য দেয়, সেটুকু।"
+            "bn": "কুরতুবী কোনো উৎস ছাড়া একটি বর্ণনাও উল্লেখ করেছেন যে আয়েশা (রাঃ) নামাজে জামার নিচে 'তাহতাবিক' করতেন। তিনি এর অর্থ করেছেন, কোমরের কাপড় শক্ত করে বেঁধে নেওয়া। এখানে বর্ণনাটি এসেছে কেবল ক্রিয়াপদটির জন্য। এর কোনো মান জানানো হয়নি, আর এর উপর কিছু দাঁড় করানো হয়নি। মাহদাভীর বরাতে কুরতুবী হাসান ও অন্যদের থেকে শব্দটির কয়েকটি স্বরভেদও তালিকা করেছেন, আর তার একটিকে বলেছেন অনিয়মিত। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। তাই এ লেখার ভিত্তি তাফসীর, আর তাফসীর যে ভাষার সাক্ষ্য দেয়, সেটুকু।"
           }
         ]
       },

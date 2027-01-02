@@ -557,7 +557,7 @@ Object.assign(TADABBUR_ARTICLES, {
           },
           {
             "en": "In al-Bukhari's wording: Narrated Aisha: Allah's Messenger (ﷺ) heard a man reciting the Qur'an at night, and said, \"May Allah bestow His Mercy on him, as he has reminded me of such-and-such Verses of such-and-such Suras, which I was caused to forget.\" (Sahih al-Bukhari 5038) The Arabic verb in this wording, unsituha, is passive: I was caused to forget. The verses came back through a man's recitation at night, for which the Prophet ﷺ asked Allah's mercy on him.",
-            "bn": "বুখারীর ভাষ্যে: আয়িশা (রাঃ) বলেন, রাসূলুল্লাহ ﷺ রাতে এক ব্যক্তিকে একটি সূরা তিলাওয়াত করতে শুনলেন। তিনি বললেন: \"আল্লাহ তার ওপর রহম করুন, সে আমাকে অমুক অমুক আয়াত মনে করিয়ে দিয়েছে, যা অমুক অমুক সূরা থেকে আমাকে ভুলিয়ে দেওয়া হয়েছিল।\" (সহীহ বুখারী ৫০৩৮) এ বর্ণনায় আরবি ক্রিয়াটি উনসীতুহা, কর্মবাচ্যে: আমাকে ভুলিয়ে দেওয়া হয়েছিল। আয়াতগুলো মনে ফিরে এসেছে এক ব্যক্তির রাতের তিলাওয়াতের মাধ্যমে, আর সেজন্য নবী ﷺ তার জন্য আল্লাহর রহমত চেয়েছেন।"
+            "bn": "বুখারীর ভাষ্যে: আয়েশা (রাঃ) বলেন, রাসূলুল্লাহ ﷺ রাতে এক ব্যক্তিকে একটি সূরা তিলাওয়াত করতে শুনলেন। তিনি বললেন: \"আল্লাহ তার ওপর রহম করুন, সে আমাকে অমুক অমুক আয়াত মনে করিয়ে দিয়েছে, যা অমুক অমুক সূরা থেকে আমাকে ভুলিয়ে দেওয়া হয়েছিল।\" (সহীহ বুখারী ৫০৩৮) এ বর্ণনায় আরবি ক্রিয়াটি উনসীতুহা, কর্মবাচ্যে: আমাকে ভুলিয়ে দেওয়া হয়েছিল। আয়াতগুলো মনে ফিরে এসেছে এক ব্যক্তির রাতের তিলাওয়াতের মাধ্যমে, আর সেজন্য নবী ﷺ তার জন্য আল্লাহর রহমত চেয়েছেন।"
           }
         ]
       },

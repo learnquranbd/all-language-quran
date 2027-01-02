@@ -85,7 +85,7 @@ Object.assign(TADABBUR_ARTICLES, {
           },
           {
             "en": "The second, also in the Sahih (751), is from 'A'isha (RA): I asked Allah's Messenger ﷺ about looking hither and thither in prayer. He replied, 'It is a way of stealing by which Satan takes away (a portion) from the prayer of a person.' Neither hadith names 23:2; al-Baghawi places them under it. Ibn Sirin, in at-Tabari, reports a saying of his time: the gaze should not pass the place of prayer.",
-            "bn": "দ্বিতীয়টিও সহীহ বুখারীতে (৭৫১), আয়িশা (রাঃ) থেকে: আমি রাসূলুল্লাহ ﷺ-কে নামাযে এদিক-ওদিক তাকানো সম্পর্কে জিজ্ঞেস করলাম। তিনি বললেন, \"এটা এক ধরনের ছিনতাই, যার মাধ্যমে শয়তান বান্দার নামায থেকে (কিছু অংশ) ছিনিয়ে নেয়।\" দুটি হাদীসের কোনোটিতেই ২৩:২ আয়াতের নাম নেই। বাগাভী এগুলো এই আয়াতের আলোচনায় রেখেছেন। তাবারীর বর্ণনায় ইবন সীরীন জানান, তখনকার লোকেরা বলত: দৃষ্টি যেন নামাযের জায়গা ছাড়িয়ে না যায়।"
+            "bn": "দ্বিতীয়টিও সহীহ বুখারীতে (৭৫১), আয়েশা (রাঃ) থেকে: আমি রাসূলুল্লাহ ﷺ-কে নামাযে এদিক-ওদিক তাকানো সম্পর্কে জিজ্ঞেস করলাম। তিনি বললেন, \"এটা এক ধরনের ছিনতাই, যার মাধ্যমে শয়তান বান্দার নামায থেকে (কিছু অংশ) ছিনিয়ে নেয়।\" দুটি হাদীসের কোনোটিতেই ২৩:২ আয়াতের নাম নেই। বাগাভী এগুলো এই আয়াতের আলোচনায় রেখেছেন। তাবারীর বর্ণনায় ইবন সীরীন জানান, তখনকার লোকেরা বলত: দৃষ্টি যেন নামাযের জায়গা ছাড়িয়ে না যায়।"
           }
         ]
       },
@@ -5817,7 +5817,7 @@ Object.assign(TADABBUR_ARTICLES, {
           },
           {
             "en": "Why is the word singular when many are meant? At-Tabari answers that it stands in the place of the time, as if to say: you talk so by night. Some of the scholars of Basra, he notes, took it as a singular with a plural meaning, like tifl, child, used for children, and al-Baghawi cites 22:5 for that use. As for the gatherings, Ibn 'Abbas (RA) says they talked around the House, and Ibn Zayd says they played and talked of poetry, soothsaying and things they did not know.",
-            "bn": "মানুষ অনেক, অথচ শব্দটা একবচন কেন? তাবারীর উত্তর: শব্দটা এখানে সময়ের জায়গায় বসেছে, যেন বলা হচ্ছে, তোমরা রাতের বেলায় এমন কথা বলো। তিনি জানান, বসরার কেউ কেউ একে একবচন ধরেও বহুবচনের অর্থ নিয়েছেন, যেমন তিফল, শিশু, শব্দটা শিশুদের বোঝাতেও আসে। বাগাভী এর নজির দেন ২২:৫ আয়াত থেকে। আর আসরগুলো কেমন ছিল? ইবন আব্বাস (রাঃ) বলেন, তারা কা'বাঘরের চারপাশে গল্প করত। ইবন যায়েদ বলেন, তারা খেলাধুলা করত আর কথা বলত কবিতা, গণকের কথা ও এমন সব বিষয় নিয়ে, যা তারা জানত না।"
+            "bn": "মানুষ অনেক, অথচ শব্দটা একবচন কেন? তাবারীর উত্তর: শব্দটা এখানে সময়ের জায়গায় বসেছে, যেন বলা হচ্ছে, তোমরা রাতের বেলায় এমন কথা বলো। তিনি জানান, বসরার কেউ কেউ একে একবচন ধরেও বহুবচনের অর্থ নিয়েছেন, যেমন তিফল, শিশু, শব্দটা শিশুদের বোঝাতেও আসে। বাগাভী এর নজির দেন ২২:৫ আয়াত থেকে। আর আসরগুলো কেমন ছিল? ইবন আব্বাস (রাঃ) বলেন, তারা কা'বাঘরের চারপাশে গল্প করত। ইবন যায়দ বলেন, তারা খেলাধুলা করত আর কথা বলত কবিতা, গণকের কথা ও এমন সব বিষয় নিয়ে, যা তারা জানত না।"
           },
           {
             "en": "Qatadah hears the boast even in this word. Samir, he says, is a night-talker from the people of the Haram, safe and unafraid, for they used to say: we are the people of the Haram, we have no fear. Al-Qurtubi writes that Quraysh held their night sittings around the Ka'bah in their falsehoods and their unbelief, and that Allah faulted them for that. The blame, then, does not fall on the hour or on the company. It falls on what they brought into the circle.",
@@ -5837,7 +5837,7 @@ Object.assign(TADABBUR_ARTICLES, {
           },
           {
             "en": "Those who hear speech in the word describe it in their own ways. Mujahid: evil talk about the Qur'an. Sa'id ibn Jubayr: they would talk by night, plunging into falsehood. Ibn Zayd: raving, like a sick man who speaks without knowing what he says. At-Tabari notes that explanations have come down with both meanings, leaving and raving, and he lists the voices for each without choosing. The two can easily share an evening. Whoever walks away from the Qur'an still has the hours to fill, and something will fill them.",
-            "bn": "যাঁরা শব্দটায় কথা বলার অর্থ শোনেন, তাঁরা একেকজন একেকভাবে তা বোঝান। মুজাহিদ: কুরআন নিয়ে মন্দ কথা। সাঈদ ইবন জুবাইর: তারা রাত জেগে গল্প করত আর বাতিলে ডুবে থাকত। ইবন যায়েদ: প্রলাপ, যেমন অসুস্থ মানুষ না বুঝে কথা বলে যায়। তাবারী জানান, ছেড়ে যাওয়া আর প্রলাপ বকা, দুই অর্থেই ব্যাখ্যা এসেছে। কার কোন মত তা তিনি সাজিয়ে দেন, কিন্তু কোনোটা বেছে নেন না। একই সন্ধ্যায় দুটোরই জায়গা হতে পারে। কুরআন ছেড়ে যে উঠে যায়, তার হাতে সময়টা তো থেকেই যায়, আর কিছু না কিছু দিয়ে তা ভরে ওঠে।"
+            "bn": "যাঁরা শব্দটায় কথা বলার অর্থ শোনেন, তাঁরা একেকজন একেকভাবে তা বোঝান। মুজাহিদ: কুরআন নিয়ে মন্দ কথা। সাঈদ ইবন জুবাইর: তারা রাত জেগে গল্প করত আর বাতিলে ডুবে থাকত। ইবন যায়দ: প্রলাপ, যেমন অসুস্থ মানুষ না বুঝে কথা বলে যায়। তাবারী জানান, ছেড়ে যাওয়া আর প্রলাপ বকা, দুই অর্থেই ব্যাখ্যা এসেছে। কার কোন মত তা তিনি সাজিয়ে দেন, কিন্তু কোনোটা বেছে নেন না। একই সন্ধ্যায় দুটোরই জায়গা হতে পারে। কুরআন ছেড়ে যে উঠে যায়, তার হাতে সময়টা তো থেকেই যায়, আর কিছু না কিছু দিয়ে তা ভরে ওঠে।"
           }
         ]
       },
@@ -6905,7 +6905,7 @@ Object.assign(TADABBUR_ARTICLES, {
         "p": [
           {
             "en": "The word mublisun also closes 6:44, and there at-Tabari records a remark of Ibn Zayd. The mublis, he says, is one on whom an evil has come down that he cannot push away, and it is worse than merely yielding; he recites 23:76. The first time held reproach and some sparing. Then came a matter with no sparing in it. Had they humbled themselves at the first, it would have been lifted. He is explaining 6:44 and does not mention 23:77. That 23:76 and 23:77 run in a similar order is our observation, not his.",
-            "bn": "৬:৪৪ আয়াতও শেষ হয় মুবলিসূন শব্দে, আর সেখানে তাবারী ইবন যায়েদের একটি কথা এনেছেন। তিনি বলেন, মুবলিস সে, যার উপর এমন অকল্যাণ নেমেছে যা সে ঠেকাতে পারে না। যে কেবল নত হয়েছে, তার চেয়ে মুবলিসের অবস্থা কঠিন। এ কথা বলে তিনি ২৩:৭৬ আয়াতটি পড়েন। প্রথমবার তাতে ছিল তিরস্কার আর কিছুটা ছাড়। তারপর এল এমন ব্যাপার, যাতে কোনো ছাড় নেই। প্রথমবারেই তারা কাকুতি-মিনতি করলে তা সরিয়ে নেওয়া হতো। তিনি ব্যাখ্যা করছেন ৬:৪৪, ২৩:৭৭ আয়াতের কথা বলেননি। ২৩:৭৬ ও ২৩:৭৭ আয়াতেও যে ক্রমটা কাছাকাছি, সেটা আমাদের নিজেদের লক্ষ করা, তাঁর কথা নয়।"
+            "bn": "৬:৪৪ আয়াতও শেষ হয় মুবলিসূন শব্দে, আর সেখানে তাবারী ইবন যায়দের একটি কথা এনেছেন। তিনি বলেন, মুবলিস সে, যার উপর এমন অকল্যাণ নেমেছে যা সে ঠেকাতে পারে না। যে কেবল নত হয়েছে, তার চেয়ে মুবলিসের অবস্থা কঠিন। এ কথা বলে তিনি ২৩:৭৬ আয়াতটি পড়েন। প্রথমবার তাতে ছিল তিরস্কার আর কিছুটা ছাড়। তারপর এল এমন ব্যাপার, যাতে কোনো ছাড় নেই। প্রথমবারেই তারা কাকুতি-মিনতি করলে তা সরিয়ে নেওয়া হতো। তিনি ব্যাখ্যা করছেন ৬:৪৪, ২৩:৭৭ আয়াতের কথা বলেননি। ২৩:৭৬ ও ২৩:৭৭ আয়াতেও যে ক্রমটা কাছাকাছি, সেটা আমাদের নিজেদের লক্ষ করা, তাঁর কথা নয়।"
           },
           {
             "en": "As-Sa'di draws a similar line under this very verse. Let them beware, he writes, before the severe punishment of Allah comes down, the one that is not turned back. Plain punishment is different, for it may be lifted from them, like the worldly punishments with which Allah disciplines His servants. He then quotes 30:41, where people are made to taste some of what they did so that perhaps they will return. One kind of pain still leaves a road back; the other does not.",

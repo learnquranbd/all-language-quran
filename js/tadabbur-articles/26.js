@@ -6481,7 +6481,7 @@ Object.assign(TADABBUR_ARTICLES, {
           },
           {
             "en": "Al-Bukhari records those words in his Sahih (4463), from Aisha (RA): \"When the Prophet ﷺ was healthy, he used to say: No prophet is taken until he is shown his place in Paradise and then given the choice. When death came to him, with his head on my thigh, he fainted, then came round, fixed his gaze on the ceiling of the house and said: O Allah, the highest companion. I said: Then he will not choose us. And I knew it was the narration he used to tell us when he was healthy. The last word he spoke was: O Allah, the highest companion.\" (our translation)",
-            "bn": "বুখারী তাঁর সহীহ গ্রন্থে (৪৪৬৩) আয়িশা (রাঃ)-এর সূত্রে কথাগুলো বর্ণনা করেছেন: \"নবী ﷺ সুস্থ থাকাকালে বলতেন, কোনো নবীর প্রাণ নেওয়া হয় না, যতক্ষণ না জান্নাতে তাঁর স্থান তাঁকে দেখানো হয়, তারপর তাঁকে এখতিয়ার দেওয়া হয়। যখন তাঁর মৃত্যু ঘনিয়ে এলো, তাঁর মাথা আমার ঊরুর ওপর, তিনি বেহুঁশ হয়ে গেলেন। তারপর হুঁশ ফিরে এলে ঘরের ছাদের দিকে দৃষ্টি স্থির করে বললেন, হে আল্লাহ, সর্বোচ্চ সঙ্গী। আমি মনে মনে বললাম, তাহলে তিনি আমাদের বেছে নেবেন না। আর বুঝলাম, সুস্থ অবস্থায় তিনি আমাদের যে কথা শোনাতেন, এ সেটাই। তাঁর শেষ কথা ছিল: হে আল্লাহ, সর্বোচ্চ সঙ্গী।\" (আমাদের অনুবাদ)"
+            "bn": "বুখারী তাঁর সহীহ গ্রন্থে (৪৪৬৩) আয়েশা (রাঃ)-এর সূত্রে কথাগুলো বর্ণনা করেছেন: \"নবী ﷺ সুস্থ থাকাকালে বলতেন, কোনো নবীর প্রাণ নেওয়া হয় না, যতক্ষণ না জান্নাতে তাঁর স্থান তাঁকে দেখানো হয়, তারপর তাঁকে এখতিয়ার দেওয়া হয়। যখন তাঁর মৃত্যু ঘনিয়ে এলো, তাঁর মাথা আমার ঊরুর ওপর, তিনি বেহুঁশ হয়ে গেলেন। তারপর হুঁশ ফিরে এলে ঘরের ছাদের দিকে দৃষ্টি স্থির করে বললেন, হে আল্লাহ, সর্বোচ্চ সঙ্গী। আমি মনে মনে বললাম, তাহলে তিনি আমাদের বেছে নেবেন না। আর বুঝলাম, সুস্থ অবস্থায় তিনি আমাদের যে কথা শোনাতেন, এ সেটাই। তাঁর শেষ কথা ছিল: হে আল্লাহ, সর্বোচ্চ সঙ্গী।\" (আমাদের অনুবাদ)"
           }
         ]
       },
@@ -11317,7 +11317,7 @@ Object.assign(TADABBUR_ARTICLES, {
           },
           {
             "en": "Others stand near Ibn Shaddad. By another route at-Tabari has Ibn 'Abbas (RA) himself say ashirin, insolent, so the same Companion's name is found on both sides. Mujahid said sharihin, greedy. Ibn Zayd stands a little apart: for him the form without the alif means strong. Qatada said pleased with your own handiwork, which is the quietest gloss of them all and perhaps the easiest to recognise. It needs no cruelty and no crowd. A person can finish a piece of work, step back, and be so taken with it that the One who gave the hands is not thought of at all.",
-            "bn": "ইবন শাদ্দাদের কাছাকাছি আরও কয়েকজন আছেন। অন্য এক সূত্রে তাবারী ইবন আব্বাস (রাঃ) থেকেই আনেন আশিরীন, মানে উদ্ধত। ফলে একই সাহাবীর নাম পাওয়া যায় দুই দিকেই। মুজাহিদ বলেন শারিহীন, লোভী। ইবন যাইদ একটু আলাদা, তাঁর কাছে আলিফ ছাড়া রূপটির মানে শক্তিশালী। কাতাদা বলেন, নিজেদের কারুকাজে নিজেরাই মুগ্ধ। সব ব্যাখ্যার মধ্যে এটাই সবচেয়ে নিচু গলার, আর হয়তো সবচেয়ে চেনা। এর জন্য জুলুম লাগে না, দর্শকও লাগে না। কাজ শেষ করে মানুষ এক পা পিছিয়ে দাঁড়ায়, আর নিজের কাজে এমন মজে যায় যে হাত দুটো যিনি দিয়েছেন তাঁর কথা মনেই পড়ে না।"
+            "bn": "ইবন শাদ্দাদের কাছাকাছি আরও কয়েকজন আছেন। অন্য এক সূত্রে তাবারী ইবন আব্বাস (রাঃ) থেকেই আনেন আশিরীন, মানে উদ্ধত। ফলে একই সাহাবীর নাম পাওয়া যায় দুই দিকেই। মুজাহিদ বলেন শারিহীন, লোভী। ইবন যায়দ একটু আলাদা, তাঁর কাছে আলিফ ছাড়া রূপটির মানে শক্তিশালী। কাতাদা বলেন, নিজেদের কারুকাজে নিজেরাই মুগ্ধ। সব ব্যাখ্যার মধ্যে এটাই সবচেয়ে নিচু গলার, আর হয়তো সবচেয়ে চেনা। এর জন্য জুলুম লাগে না, দর্শকও লাগে না। কাজ শেষ করে মানুষ এক পা পিছিয়ে দাঁড়ায়, আর নিজের কাজে এমন মজে যায় যে হাত দুটো যিনি দিয়েছেন তাঁর কথা মনেই পড়ে না।"
           }
         ]
       },
@@ -16253,7 +16253,7 @@ Object.assign(TADABBUR_ARTICLES, {
         "p": [
           {
             "en": "When the commentators put the image into plain words, they name things a person can do. At-Tabari glosses it: make your side gentle, and your speech. He supports this from Ibn Zayd, whose comment could hardly be shorter: be soft with them. The Muyassar keeps the same pair, side and speech, and names what they should come from, humility and mercy. The abridged English Ibn Kathir, in its note on the whole passage, has: kind and gentle.",
-            "bn": "ছবিটাকে সোজা কথায় আনতে গিয়ে তাফসীরকারেরা এমন সব জিনিসের নাম নেন, যা মানুষ করতে পারে। তাবারীর ব্যাখ্যা: তোমার আচরণ নরম করো, নরম করো তোমার কথাও। এর সমর্থনে তিনি ইবন যাইদের কথা আনেন, এর চেয়ে ছোট ব্যাখ্যা বোধহয় হয় না: তাদের প্রতি নরম হও। মুয়াসসার সেই জোড়াটাই রাখে, আচরণ আর কথা। সঙ্গে বলে দেয় এর উৎস কোথায়: বিনয় আর দয়ায়। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ পুরো অংশের আলোচনায় বলে: সদয় আর কোমল।"
+            "bn": "ছবিটাকে সোজা কথায় আনতে গিয়ে তাফসীরকারেরা এমন সব জিনিসের নাম নেন, যা মানুষ করতে পারে। তাবারীর ব্যাখ্যা: তোমার আচরণ নরম করো, নরম করো তোমার কথাও। এর সমর্থনে তিনি ইবন যায়দের কথা আনেন, এর চেয়ে ছোট ব্যাখ্যা বোধহয় হয় না: তাদের প্রতি নরম হও। মুয়াসসার সেই জোড়াটাই রাখে, আচরণ আর কথা। সঙ্গে বলে দেয় এর উৎস কোথায়: বিনয় আর দয়ায়। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ পুরো অংশের আলোচনায় বলে: সদয় আর কোমল।"
           },
           {
             "en": "As-Sa'di draws the list out furthest. The wing is lowered, he says, by a gentle manner, by kindness in the way you address them, by showing them love and making yourself dear to them, by good character, and by doing them good in full. Much of this is heard or felt before anything is handed over: a manner, a tone, a warmth that lets people know they are welcome.",

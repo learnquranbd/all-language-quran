@@ -2873,7 +2873,7 @@ Object.assign(TADABBUR_ARTICLES, {
           },
           {
             "en": "At-Tabari adds that the people of interpretation said the same, and he cites three of them by chain. Ibn 'Abbas (RA): by this is meant the punishment of this world. Qatada: the penalty of this world. Ibn Zayd: the punishment of this world, the destruction of their wealth. Al-Qurtubi opens his own comment with Ibn Zayd's words. On these readings the first clause is about loss here and now: a harvest that never came in, property that stood at night and was gone by morning.",
-            "bn": "তাবারী জানান, তাফসীরের আলেমরা এ কথাই বলেছেন, আর সনদসহ তিনজনের বক্তব্য উদ্ধৃত করেন। ইবন আব্বাস (রাঃ): এর দ্বারা দুনিয়ার শাস্তি বোঝানো হয়েছে। কাতাদা: দুনিয়ার সাজা। ইবন যাইদ: দুনিয়ার শাস্তি, তাদের সম্পদের বিনাশ। কুরতুবীও নিজের আলোচনা শুরু করেন ইবন যাইদের কথা দিয়েই। এসব ব্যাখ্যায় প্রথম অংশের বিষয় এখানকার, এখনকার ক্ষতি। যে ফসল আর ঘরে ওঠেনি, রাতে যে সম্পদ দাঁড়িয়ে ছিল আর সকালে আর নেই।"
+            "bn": "তাবারী জানান, তাফসীরের আলেমরা এ কথাই বলেছেন, আর সনদসহ তিনজনের বক্তব্য উদ্ধৃত করেন। ইবন আব্বাস (রাঃ): এর দ্বারা দুনিয়ার শাস্তি বোঝানো হয়েছে। কাতাদা: দুনিয়ার সাজা। ইবন যায়দ: দুনিয়ার শাস্তি, তাদের সম্পদের বিনাশ। কুরতুবীও নিজের আলোচনা শুরু করেন ইবন যায়দের কথা দিয়েই। এসব ব্যাখ্যায় প্রথম অংশের বিষয় এখানকার, এখনকার ক্ষতি। যে ফসল আর ঘরে ওঠেনি, রাতে যে সম্পদ দাঁড়িয়ে ছিল আর সকালে আর নেই।"
           }
         ]
       },

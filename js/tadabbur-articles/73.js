@@ -133,7 +133,7 @@ Object.assign(TADABBUR_ARTICLES, {
           },
           {
             "en": "Heavy in the scale: Ibn Zayd said it is heavy and blessed, and as it is heavy in this world it will be heavy in the balance on the Day of Resurrection. Al-Qurtubi opens with a reading tied to the verses before: the night prayer itself is the heavy word, since the night is for sleep and standing most of it takes hard effort against the self. He reports Ibn al-'Arabi preferring the descent, as the literal sense. At-Tabari will not narrow it: Allah called it heavy, so it is heavy to carry and heavy to act upon.",
-            "bn": "পাল্লায় ভারী: ইবন যায়েদ বলেছেন, এ বাণী ভারী ও বরকতময়। দুনিয়ায় যেমন ভারী, কিয়ামতের দিন মীযানেও তেমনি ভারী হবে। কুরতুবী শুরু করেন আগের আয়াতগুলোর সঙ্গে যুক্ত এক ব্যাখ্যা দিয়ে: রাতের নামাযই সেই ভারী বাণী। রাত তো ঘুমের জন্য, আর রাতের বেশির ভাগ দাঁড়িয়ে কাটাতে নফসের বিরুদ্ধে কঠিন লড়াই লাগে। তিনি জানান, ইবনুল আরাবী অবতরণের অর্থকেই অগ্রাধিকার দিয়েছেন, কারণ সেটাই শব্দের প্রকৃত অর্থ। তাবারী অর্থটাকে সংকুচিত করেন না: আল্লাহ একে ভারী বলেছেন, কাজেই তা বহন করতেও ভারী, আমল করতেও ভারী।"
+            "bn": "পাল্লায় ভারী: ইবন যায়দ বলেছেন, এ বাণী ভারী ও বরকতময়। দুনিয়ায় যেমন ভারী, কিয়ামতের দিন মীযানেও তেমনি ভারী হবে। কুরতুবী শুরু করেন আগের আয়াতগুলোর সঙ্গে যুক্ত এক ব্যাখ্যা দিয়ে: রাতের নামাযই সেই ভারী বাণী। রাত তো ঘুমের জন্য, আর রাতের বেশির ভাগ দাঁড়িয়ে কাটাতে নফসের বিরুদ্ধে কঠিন লড়াই লাগে। তিনি জানান, ইবনুল আরাবী অবতরণের অর্থকেই অগ্রাধিকার দিয়েছেন, কারণ সেটাই শব্দের প্রকৃত অর্থ। তাবারী অর্থটাকে সংকুচিত করেন না: আল্লাহ একে ভারী বলেছেন, কাজেই তা বহন করতেও ভারী, আমল করতেও ভারী।"
           }
         ]
       },
@@ -153,7 +153,7 @@ Object.assign(TADABBUR_ARTICLES, {
           },
           {
             "en": "Wa aqwamu qila: and more upright in speech. At-Tabari says more correct in recitation; Qatada, better for keeping the recitation; Ibn Zayd, more upright because the heart is free of the world; Ibn 'Abbas, nearer to understanding the Qur'an. Ibn Kathir sums it up: the night gathers the mind for reciting and grasping, unlike the day, a time of scattering, raised voices and earning a living. The next verse, 73:7, names that long occupation of the day, and 73:8 turns to remembering the Name of the Lord. The night keeps unhurried words, and a heart and tongue that agree.",
-            "bn": "ওয়া আকওয়ামু কীলা: আর কথায় বেশি সঠিক। তাবারীর মতে, তিলাওয়াতে বেশি নির্ভুল। কাতাদার মতে, পড়া মনে রাখার জন্য বেশি উপযোগী। ইবন যায়েদের মতে, বেশি সঠিক কারণ অন্তর তখন দুনিয়া থেকে ফারেগ। ইবন আব্বাসের মতে, কুরআন বোঝার বেশি কাছাকাছি। ইবন কাসীর সারকথা বলেন এভাবে: রাত মনকে এক জায়গায় জড়ো করে পড়া ও বোঝার জন্য, দিন যেমন পারে না। দিন তো ছড়িয়ে পড়ার, হইচইয়ের আর রুজির খোঁজের সময়। পরের আয়াত ৭৩:৭ দিনের সেই দীর্ঘ ব্যস্ততার কথা বলে, আর ৭৩:৮ ফিরে যায় রবের নাম স্মরণের দিকে। রাত তুলে রাখে ধীরে উচ্চারিত কথা, আর এমন অন্তর ও জিহ্বা যা একে অপরের সঙ্গে মেলে।"
+            "bn": "ওয়া আকওয়ামু কীলা: আর কথায় বেশি সঠিক। তাবারীর মতে, তিলাওয়াতে বেশি নির্ভুল। কাতাদার মতে, পড়া মনে রাখার জন্য বেশি উপযোগী। ইবন যায়দের মতে, বেশি সঠিক কারণ অন্তর তখন দুনিয়া থেকে ফারেগ। ইবন আব্বাসের মতে, কুরআন বোঝার বেশি কাছাকাছি। ইবন কাসীর সারকথা বলেন এভাবে: রাত মনকে এক জায়গায় জড়ো করে পড়া ও বোঝার জন্য, দিন যেমন পারে না। দিন তো ছড়িয়ে পড়ার, হইচইয়ের আর রুজির খোঁজের সময়। পরের আয়াত ৭৩:৭ দিনের সেই দীর্ঘ ব্যস্ততার কথা বলে, আর ৭৩:৮ ফিরে যায় রবের নাম স্মরণের দিকে। রাত তুলে রাখে ধীরে উচ্চারিত কথা, আর এমন অন্তর ও জিহ্বা যা একে অপরের সঙ্গে মেলে।"
           }
         ]
       }

@@ -2345,7 +2345,7 @@ Object.assign(TADABBUR_ARTICLES, {
           },
           {
             "en": "Ibn Zayd, in at-Tabari, spells out the scene: the disputes people brought to him, settled with understanding of speech, correct judgement and proofs. Al-Baghawi and al-Qurtubi add Ibn Mas'ud, al-Hasan, al-Kalbi and Muqatil to this group. A second line, from Ibn 'Abbas in al-Baghawi and al-Qurtubi, reads it as clarity of speech. Al-Qurtubi records two more under 'it was said': the statement that divides truth from falsehood, and concision, putting much meaning into few words.",
-            "bn": "তাবারীর বর্ণনায় ইবন যাইদ দৃশ্যটা খুলে বলেন। মানুষ যেসব বিবাদ নিয়ে তাঁর কাছে আসত, সেগুলো তিনি মিটিয়ে দিতেন কথার বুঝ, সঠিক রায় আর প্রমাণ দিয়ে। বাগাভী ও কুরতুবী এই দলে যোগ করেন ইবন মাসঊদ, হাসান, কালবী ও মুকাতিলকে। দ্বিতীয় ধারাটি এসেছে ইবন আব্বাস থেকে, বাগাভী ও কুরতুবীর বর্ণনায়: কথার স্পষ্টতা। কুরতুবী 'বলা হয়েছে' বলে আরও দুটি মত আনেন। এক, এমন বক্তব্য যা হক আর বাতিলকে আলাদা করে দেয়। দুই, সংক্ষেপ, অর্থাৎ অল্প শব্দে অনেক অর্থ ধরে দেওয়া।"
+            "bn": "তাবারীর বর্ণনায় ইবন যায়দ দৃশ্যটা খুলে বলেন। মানুষ যেসব বিবাদ নিয়ে তাঁর কাছে আসত, সেগুলো তিনি মিটিয়ে দিতেন কথার বুঝ, সঠিক রায় আর প্রমাণ দিয়ে। বাগাভী ও কুরতুবী এই দলে যোগ করেন ইবন মাসঊদ, হাসান, কালবী ও মুকাতিলকে। দ্বিতীয় ধারাটি এসেছে ইবন আব্বাস থেকে, বাগাভী ও কুরতুবীর বর্ণনায়: কথার স্পষ্টতা। কুরতুবী 'বলা হয়েছে' বলে আরও দুটি মত আনেন। এক, এমন বক্তব্য যা হক আর বাতিলকে আলাদা করে দেয়। দুই, সংক্ষেপ, অর্থাৎ অল্প শব্দে অনেক অর্থ ধরে দেওয়া।"
           }
         ]
       },
@@ -2809,7 +2809,7 @@ Object.assign(TADABBUR_ARTICLES, {
           },
           {
             "en": "How did he prevail? The early answers in at-Tabari count the ways. Ibn 'Abbas (RA): if I call and he calls, his side is the larger, and if I strike and he strikes, he is the stronger. Ad-Dahhak names three: if he speaks he is clearer than I am, if he strikes he is stronger, if he calls he has more. Qatada says he wronged me and overpowered me. Ibn Zayd says he overpowered me, and that khitab is simply speech. In these glosses the weaker man is outdone in words, in force and in numbers.",
-            "bn": "কীভাবে হারাল? তাবারীতে প্রথম যুগের জবাবগুলো একে একে পথগুলো দেখায়। ইবন আব্বাস (রাঃ): আমি ডাকলে আর সে ডাকলে তার দলই বড় হয়, আমি আঘাত করলে আর সে আঘাত করলে তার জোরই বেশি হয়। দাহহাক বলেন তিনটি কথা: মুখ খুললে সে আমার চেয়ে স্পষ্ট বলে, হাত তুললে সে আমার চেয়ে শক্ত, ডাক দিলে তার লোক আমার চেয়ে বেশি। কাতাদা বলেন, সে আমার উপর জুলুম করেছে, আমাকে দাবিয়ে দিয়েছে। ইবন যাইদ বলেন, সে আমাকে দাবিয়ে দিয়েছে, আর খিতাব মানে স্রেফ কথা। এসব ব্যাখ্যায় দুর্বল মানুষটা হারে কথায়, জোরে আর সংখ্যায়।"
+            "bn": "কীভাবে হারাল? তাবারীতে প্রথম যুগের জবাবগুলো একে একে পথগুলো দেখায়। ইবন আব্বাস (রাঃ): আমি ডাকলে আর সে ডাকলে তার দলই বড় হয়, আমি আঘাত করলে আর সে আঘাত করলে তার জোরই বেশি হয়। দাহহাক বলেন তিনটি কথা: মুখ খুললে সে আমার চেয়ে স্পষ্ট বলে, হাত তুললে সে আমার চেয়ে শক্ত, ডাক দিলে তার লোক আমার চেয়ে বেশি। কাতাদা বলেন, সে আমার উপর জুলুম করেছে, আমাকে দাবিয়ে দিয়েছে। ইবন যায়দ বলেন, সে আমাকে দাবিয়ে দিয়েছে, আর খিতাব মানে স্রেফ কথা। এসব ব্যাখ্যায় দুর্বল মানুষটা হারে কথায়, জোরে আর সংখ্যায়।"
           }
         ]
       },
@@ -3949,7 +3949,7 @@ Object.assign(TADABBUR_ARTICLES, {
           },
           {
             "en": "Ma'arif al-Qur'an draws one more lesson: inspecting horses kept for jihad was worship in its own right, yet that hour belonged to the prayer, just as after the call to Jumu'ah one should not stay busy with anything but preparing for it, even recitation. A sound narration, not attached to this verse, shows the same care. Al-Bukhari records from Aisha (Hadith 373) that the Prophet ﷺ looked at a garment's markings during prayer, then said, \"Take this Khamisa of mine to Abu Jahm and get me his Inbijaniya (a woolen garment without marks) as it (the Khamisa) has diverted my attention from the prayer.\"",
-            "bn": "মাআরিফুল কুরআন আরেকটি শিক্ষা টানে। জিহাদের জন্য রাখা ঘোড়া পরিদর্শন নিজেই ইবাদত ছিল, কিন্তু সময়টা ছিল নামাজের। তেমনি জুমার আজানের পর জুমার প্রস্তুতি ছাড়া অন্য কিছুতে ব্যস্ত থাকা ঠিক নয়, তা কুরআন তিলাওয়াত হলেও। একটি সহীহ বর্ণনা, যা এ আয়াতের সঙ্গে যুক্ত নয়, একই সতর্কতা দেখায়। বুখারী আয়িশা (রাঃ) থেকে বর্ণনা করেছেন (হাদীস ৩৭৩): নামাজের মধ্যে নবী ﷺ একটি চাদরের নকশার দিকে তাকিয়েছিলেন। পরে তিনি বললেন, \"আমার এই খামীসাটি আবূ জাহমের কাছে নিয়ে যাও, আর আমাকে আবূ জাহমের আম্বিজানিয়্যাটি (নকশাবিহীন পশমি চাদর) এনে দাও, কারণ এটি এইমাত্র আমাকে নামাজ থেকে অন্যমনস্ক করেছে।\""
+            "bn": "মাআরিফুল কুরআন আরেকটি শিক্ষা টানে। জিহাদের জন্য রাখা ঘোড়া পরিদর্শন নিজেই ইবাদত ছিল, কিন্তু সময়টা ছিল নামাজের। তেমনি জুমার আজানের পর জুমার প্রস্তুতি ছাড়া অন্য কিছুতে ব্যস্ত থাকা ঠিক নয়, তা কুরআন তিলাওয়াত হলেও। একটি সহীহ বর্ণনা, যা এ আয়াতের সঙ্গে যুক্ত নয়, একই সতর্কতা দেখায়। বুখারী আয়েশা (রাঃ) থেকে বর্ণনা করেছেন (হাদীস ৩৭৩): নামাজের মধ্যে নবী ﷺ একটি চাদরের নকশার দিকে তাকিয়েছিলেন। পরে তিনি বললেন, \"আমার এই খামীসাটি আবূ জাহমের কাছে নিয়ে যাও, আর আমাকে আবূ জাহমের আম্বিজানিয়্যাটি (নকশাবিহীন পশমি চাদর) এনে দাও, কারণ এটি এইমাত্র আমাকে নামাজ থেকে অন্যমনস্ক করেছে।\""
           }
         ]
       }
@@ -6105,7 +6105,7 @@ Object.assign(TADABBUR_ARTICLES, {
           },
           {
             "en": "One early voice reads hamim differently. Ibn Zayd, in at-Tabari and again in al-Qurtubi, says the hamim is the tears of their own eyes, gathered in pools of the Fire and given to them to drink. The other commentators keep to boiling water. The two readings do not exclude each other, but the commentaries do not reconcile them either, and this article leaves them side by side. The pair hamim and ghassaq appears once more in the Qur'an, in 78:25, after 78:24 says they will taste there neither coolness nor drink.",
-            "bn": "প্রথম যুগের একজন হামীমকে অন্যভাবে পড়েন। তাবারীতে এবং আবার কুরতুবীতে ইবন যাইদের কথা আছে: হামীম হলো তাদের নিজেদের চোখের পানি, জাহান্নামের হাউজে জমা করে তাদেরই পান করানো হবে। অন্য মুফাসসিরগণ ফুটন্ত পানির অর্থেই থাকেন। দুটি ব্যাখ্যা একে অপরকে বাতিল করে না। তবে তাফসীরগুলো এদের মিলিয়েও দেয়নি, তাই এ লেখা দুটিকে পাশাপাশি রেখে দিল। হামীম আর গাসসাকের এই জোড়া কুরআনে আরেকবার এসেছে, ৭৮:২৫ আয়াতে। তার আগে ৭৮:২৪ আয়াত বলে, সেখানে তারা কোনো শীতলতা বা পানীয়ের স্বাদ পাবে না।"
+            "bn": "প্রথম যুগের একজন হামীমকে অন্যভাবে পড়েন। তাবারীতে এবং আবার কুরতুবীতে ইবন যায়দের কথা আছে: হামীম হলো তাদের নিজেদের চোখের পানি, জাহান্নামের হাউজে জমা করে তাদেরই পান করানো হবে। অন্য মুফাসসিরগণ ফুটন্ত পানির অর্থেই থাকেন। দুটি ব্যাখ্যা একে অপরকে বাতিল করে না। তবে তাফসীরগুলো এদের মিলিয়েও দেয়নি, তাই এ লেখা দুটিকে পাশাপাশি রেখে দিল। হামীম আর গাসসাকের এই জোড়া কুরআনে আরেকবার এসেছে, ৭৮:২৫ আয়াতে। তার আগে ৭৮:২৪ আয়াত বলে, সেখানে তারা কোনো শীতলতা বা পানীয়ের স্বাদ পাবে না।"
           }
         ]
       },
@@ -6133,7 +6133,7 @@ Object.assign(TADABBUR_ARTICLES, {
         "p": [
           {
             "en": "The meaning at-Tabari lists first is the discharge of the people of the Fire. At-Tabari opens his list with it: what flows from their skins, of pus and blood. From Qatada he reports: we used to be told that ghassaq is what flows from between his skin and his flesh. Ibrahim says it is what flows from their bodies and falls from their skins, and Ibn Zayd that it is the pus gathered from their skins in pools, given to them to drink. As-Suddi, in at-Tabari and al-Qurtubi, makes it the tears flowing from their eyes, drunk with the hamim.",
-            "bn": "তাবারী প্রথমে যে অর্থটি আনেন তা হলো জাহান্নামবাসীদের দেহ থেকে ঝরা তরল। তাবারী তাঁর তালিকা এ দিয়েই শুরু করেন: তাদের চামড়া থেকে যে পুঁজ আর রক্ত গড়িয়ে পড়ে। কাতাদা থেকে তিনি বর্ণনা করেন: আমাদের বলা হতো, গাসসাক হলো চামড়া আর মাংসের ফাঁক থেকে যা ঝরে। ইবরাহীমের মতে, তাদের দেহ থেকে যা গড়িয়ে পড়ে আর চামড়া থেকে যা খসে যায়, তা-ই গাসসাক। ইবন যাইদ বলেন, তাদের চামড়া থেকে বেরোনো পুঁজ হাউজে জমা করে তাদেরই পান করানো হবে। তাবারী ও কুরতুবী সুদ্দীর মত আনেন: চোখ থেকে ঝরা অশ্রু, যা হামীমের সঙ্গে পান করানো হবে।"
+            "bn": "তাবারী প্রথমে যে অর্থটি আনেন তা হলো জাহান্নামবাসীদের দেহ থেকে ঝরা তরল। তাবারী তাঁর তালিকা এ দিয়েই শুরু করেন: তাদের চামড়া থেকে যে পুঁজ আর রক্ত গড়িয়ে পড়ে। কাতাদা থেকে তিনি বর্ণনা করেন: আমাদের বলা হতো, গাসসাক হলো চামড়া আর মাংসের ফাঁক থেকে যা ঝরে। ইবরাহীমের মতে, তাদের দেহ থেকে যা গড়িয়ে পড়ে আর চামড়া থেকে যা খসে যায়, তা-ই গাসসাক। ইবন যায়দ বলেন, তাদের চামড়া থেকে বেরোনো পুঁজ হাউজে জমা করে তাদেরই পান করানো হবে। তাবারী ও কুরতুবী সুদ্দীর মত আনেন: চোখ থেকে ঝরা অশ্রু, যা হামীমের সঙ্গে পান করানো হবে।"
           },
           {
             "en": "Two more voices belong to this meaning. At-Tabari narrates from 'Abd Allah ibn 'Amr (RA) that he asked what ghassaq is and answered: thick pus; were a drop of it poured out in the west, the people of the east would be filled with its stench. Al-Qurtubi carries the same, and adds Muhammad ibn Ka'b: it is what is wrung from the people of the Fire. Al-Muyassar keeps this sense alone, discharge flowing from their bodies, and as-Sa'di calls it the most loathsome of drinks, of pus and discharge, bitter to taste and foul in smell.",
