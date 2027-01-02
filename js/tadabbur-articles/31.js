@@ -2563,6 +2563,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "31:33": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Father's Surah Turns Outward",
+          "bn": "ছেলের পর ডাক পড়ল সবার"
+        },
+        "p": [
+          {
+            "en": "Earlier in this surah a father speaks to one child. Three times Luqman says ya bunayya, my dear son, in 31:13, 31:16 and 31:17. Near the end the call widens: ya ayyuha an-nas, O mankind, the only place where this surah calls out to all people. Its thirty Arabic words give two commands, to fear your Lord and to dread a Day; then a reason, that Allah's promise is true; then two prohibitions, about the life of this world and about al-gharur, the deceiver.",
+            "bn": "এ সূরার আগের অংশে একজন বাবা কথা বলেছেন একটিমাত্র সন্তানের সঙ্গে। লুকমান তিনবার ডেকেছেন ইয়া বুনাইয়া, হে আমার প্রিয় ছেলে: ৩১:১৩, ৩১:১৬ ও ৩১:১৭ আয়াতে। শেষের কাছে এসে ডাকটা ছড়িয়ে যায়: ইয়া আইয়ুহান নাস, হে মানুষ। গোটা সূরায় সব মানুষকে এভাবে ডাকা হয়েছে শুধু এখানেই। ত্রিশটি আরবি শব্দে আগে আসে দুটি আদেশ: তোমাদের রবকে ভয় করো, আর ভয় করো এক দিনকে। তারপর কারণ: আল্লাহর ওয়াদা সত্য। তারপর দুটি নিষেধ, একটি দুনিয়ার জীবন নিয়ে, অন্যটি আল-গারূর বা প্রতারককে নিয়ে।"
+          },
+          {
+            "en": "Who is being called? At-Tabari hears the mushrikun of Quraysh: fear Allah, he paraphrases, and be afraid that His anger may come down on you on that Day. Al-Qurtubi says the words mean the disbeliever and the believer alike, and he glosses the command as fear Him and hold Him to be one. Ma'arif al-Qur'an describes the same audience: people in general, believing and disbelieving. The verse describes a Day and gives a warning, and it licenses nothing against any living person or community.",
+            "bn": "ডাকা হচ্ছে কাকে? তাবারীর মতে কুরাইশের মুশরিকদের। তাঁর ভাষায় কথাটা এমন: আল্লাহকে ভয় করো, আর ভয় করো যে সেদিন তাঁর ক্রোধ তোমাদের উপর নেমে আসতে পারে। কুরতুবী বলেন, কাফির ও মুমিন দুজনকেই বলা হচ্ছে। আদেশটির অর্থ তিনি করেন: তাঁকে ভয় করো আর তাঁকে এক বলে মানো। মাআরিফুল কুরআনও শ্রোতার পরিচয় দেয় একইভাবে: সাধারণ মানুষ, বিশ্বাসী ও অবিশ্বাসী সবাই। আয়াতটি একটি দিনের বর্ণনা দেয়, আর সাবধান করে। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Lord Who Raised You",
+          "bn": "যে রব আপনাকে লালন করেছেন"
+        },
+        "p": [
+          {
+            "en": "Why rabbakum, your Lord, rather than the name Allah? Ma'arif al-Qur'an stops at the choice. The Lord is He who nourishes, sustains and cherishes, so this is not the fear a person has of a beast or an enemy. It is the awe that greatness places in the heart, and the commentary compares it to what a son feels before his father and a student before his teacher. Neither of those two means him harm, yet their standing makes him obey.",
+            "bn": "আল্লাহ নামটি না বলে রাব্বাকুম, তোমাদের রব, বলা হলো কেন? মাআরিফুল কুরআন এই শব্দচয়নের কাছে একটু থামে। রব তিনিই, যিনি খাওয়ান, বাঁচিয়ে রাখেন, আদরে লালন করেন। তাই হিংস্র পশু বা শত্রুকে মানুষ যেভাবে ভয় পায়, এ ভয় তেমন নয়। মহান কারও সামনে মনে যে সম্ভ্রম জাগে, এ হলো তা-ই। বাবার সামনে ছেলের, শিক্ষকের সামনে ছাত্রের যে অনুভূতি, তাফসীরটি তার সঙ্গেই তুলনা দেয়। ওই দুজনের কেউ তার ক্ষতি চান না, তবু তাঁদের মর্যাদাই তাকে কথা মানায়।"
+          },
+          {
+            "en": "As-Sa'di defines the taqwa commanded here as carrying out what Allah orders and leaving what He forbids, and the Muyassar explains it in nearly the same way. Turning a servant's attention to the frightening Day, as-Sa'di adds, strengthens him and makes taqwa easier for him. This belongs to Allah's mercy towards His servants: He commands them to the thing in which their happiness lies, promises them reward for it and warns them of punishment. Read his way, the warning is itself a kindness.",
+            "bn": "এখানে যে তাকওয়ার আদেশ, সা'দী তার অর্থ করেন আল্লাহর হুকুম পালন করা আর তাঁর নিষেধ ছেড়ে দেওয়া। মুয়াসসারের ব্যাখ্যাও প্রায় একই। সা'দী আরও লেখেন, বান্দার নজর ভয়ের এই দিনটার দিকে ফেরালে সে শক্তি পায়, তাকওয়ার পথ তার জন্য সহজ হয়। এ হলো বান্দাদের প্রতি আল্লাহর রহমত: যে কাজে তাদের সুখ, তিনি তারই আদেশ দেন, তার জন্য সওয়াবের ওয়াদা করেন, আর শাস্তি থেকে সাবধান করেন। তাঁর মতো করে পড়লে সতর্কবাণীটাও এক ধরনের দয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Word Avail Denies",
+          "bn": "কাজে না আসার মানে"
+        },
+        "p": [
+          {
+            "en": "La yajzi walidun 'an waladih: no father will avail his child. Al-Baghawi gives the verb two short glosses, la yaqdi, he will not settle, and la yughni, he will not avail. At-Tabari and the Muyassar use the second. The verb is weighed at length in the reflection on 2:48, where the same denial is made of any soul for another. What this page finds new here is who stands inside it. The verse passes over strangers and allies and names two people who would be expected to try.",
+            "bn": "লা ইয়াজযী ওয়ালিদুন আন ওয়ালাদিহ: কোনো বাবা তার সন্তানের কাজে আসবে না। বাগাভী ক্রিয়াটির দুটি ছোট অর্থ দেন: লা ইয়াকদী, অর্থাৎ সে মিটিয়ে দেবে না, আর লা ইউগনী, অর্থাৎ সে কাজে আসবে না। তাবারী ও মুয়াসসার নেন দ্বিতীয়টি। ক্রিয়াটির লম্বা আলোচনা আছে ২:৪৮ আয়াতের পাতায়, যেখানে একই কথা বলা হয়েছে যেকোনো মানুষের বেলায়। এ পাতার চোখে এখানে নতুন হলো, কাদের নাম নেওয়া হয়েছে। অচেনা মানুষ বা মিত্রদের কথা আয়াত তোলেনি। নাম নিয়েছে এমন দুজনের, যারা চেষ্টা করবে বলেই সবাই আশা করে।"
+          },
+          {
+            "en": "Ibn Kathir imagines a ransom: if the father wished to give himself in his son's place it would not be accepted from him, and if the son wished to give himself for his father, it would not be accepted from him either. As-Sa'di thinks of the record: neither one adds to the other's good deeds or takes away from his bad deeds, since each servant's work is finished and his recompense is settled. Al-Baghawi brings one sentence from Ibn 'Abbas (RA): every person is concerned with himself.",
+            "bn": "ইবন কাসীর ভাবেন মুক্তিপণের কথা: বাবা যদি ছেলের বদলে নিজেকে দিতে চাইতেন, তা তাঁর কাছ থেকে কবুল হতো না। ছেলে যদি বাবার বদলে নিজেকে দিতে চাইত, তার কাছ থেকেও হতো না। সা'দী ভাবেন আমলনামার কথা: একজন অন্যজনের নেকি বাড়াতে পারে না, গুনাহও কমাতে পারে না। কারণ প্রত্যেক বান্দার আমল তখন শেষ, তার প্রতিদানও স্থির হয়ে গেছে। বাগাভী আনেন ইবন আব্বাস (রাঃ)-এর একটি বাক্য: প্রত্যেক মানুষ নিজেকে নিয়েই চিন্তিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Halves, Two Shapes",
+          "bn": "দুই অংশের দুই গড়ন"
+        },
+        "p": [
+          {
+            "en": "The verse does not simply say the same thing twice. Ma'arif al-Qur'an points to two changes in the second half. The father's side is a verbal sentence, la yajzi walidun. The child's side is a nominal one, wa la mawludun huwa jazin 'an walidihi, and a nominal sentence is the more emphatic of the two. The commentary finds a hint here: a father's love for his children, it says, is more intense than theirs for him. Help is denied on both sides, but the child's inability is the one stated with added force.",
+            "bn": "আয়াতটি একই কথা দুবার বলেনি। দ্বিতীয় অংশে মাআরিফুল কুরআন দুটি বদল দেখায়। বাবার দিকের বাক্যটি শুরু ক্রিয়া দিয়ে: লা ইয়াজযী ওয়ালিদুন। সন্তানের দিকের বাক্যটি দাঁড়িয়ে আছে বিশেষ্যের উপর: ওয়ালা মাওলূদুন হুয়া জাযিন আন ওয়ালিদিহ। আরবিতে এই দ্বিতীয় ধরনের বাক্যে জোর বেশি। তাফসীরটি এতে একটা ইশারা খুঁজে পায়। তার কথায়, সন্তানের প্রতি বাবার টান যত গভীর, বাবার প্রতি সন্তানের টান ততটা হয় না। কাজে আসার কথা দুই দিকেই নাকচ হয়েছে, তবে সন্তানের অক্ষমতার কথাটাই বলা হয়েছে বাড়তি জোর দিয়ে।"
+          },
+          {
+            "en": "The second change is the noun. Walad, used in the first half, is general and takes in the children of one's children as well. Mawlud, one who was born, means a person's own child. So, as Ma'arif puts it, the verse is virtually saying that if a man's own son cannot avail him, hopes placed in a grandson or great-grandson are futile. The remark about love is a generalisation, not a measure of any one family.",
+            "bn": "দ্বিতীয় বদলটি শব্দে। প্রথম অংশের ওয়ালাদ শব্দটি ব্যাপক, তাতে সন্তানের সন্তানেরাও পড়ে। মাওলূদ মানে যার জন্ম হয়েছে, অর্থাৎ মানুষের একেবারে নিজের সন্তান। মাআরিফের ভাষায় আয়াতটি যেন বলছে, নিজের ছেলেই যখন কাজে আসবে না, তখন নাতি বা নাতির ছেলের উপর ভরসা করা বৃথা। ভালোবাসা নিয়ে কথাটা এ তাফসীরের সাধারণ মন্তব্য, কোনো একটি পরিবারকে মাপার দাঁড়িপাল্লা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Qurtubi Asks About Two Hadiths",
+          "bn": "দুটি হাদীস নিয়ে কুরতুবীর প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi raises a difficulty many readers will feel. If no child avails a parent, what of two sayings of the Prophet ﷺ? One concerns a Muslim who loses three children before they come of age: the Fire will not touch him except to fulfil an oath. The other concerns a person tested with daughters who is good to them, and they become a screen for him from the Fire. Al-Bukhari records a form of each (1251 and 1418). Each is quoted in a sister wording, the first in the reflection on 19:71, the second in the one on 16:59.",
+            "bn": "কুরতুবী এমন একটা প্রশ্ন তোলেন, যা অনেক পাঠকের মনেই আসবে। সন্তান যদি বাবা-মায়ের কাজে না-ই আসে, তাহলে নবী ﷺ-এর দুটি কথার কী হবে? একটি এমন মুসলিমকে নিয়ে, যার তিনটি সন্তান সাবালক হওয়ার আগেই মারা গেছে। শপথ পূরণের জন্য যতটুকু, তার বাইরে আগুন তাকে ছোঁবে না। অন্যটি এমন মানুষকে নিয়ে, যাকে মেয়েদের দিয়ে পরীক্ষা করা হয়েছে, আর সে তাদের সঙ্গে ভালো ব্যবহার করেছে। সেই মেয়েরাই আগুন থেকে তার আড়াল হবে। বুখারী দুটিরই কোনো না কোনো রূপ এনেছেন (১২৫১ ও ১৪১৮)। কাছাকাছি শব্দে প্রথমটির উদ্ধৃতি আছে ১৯:৭১ আয়াতের পাতায়, দ্বিতীয়টির ১৬:৫৯ আয়াতের পাতায়।"
+          },
+          {
+            "en": "He answers that the verse means a father does not carry his child's sin, nor a child his father's, and neither is held to account for the other. The hadiths mean that the reward for patience at a death, and for kindness to daughters, screens the servant from the Fire, and that the child goes ahead of him to the Garden. As this page understands him, what screens the parent is still something the parent did: bearing a loss with patience, or raising a daughter with kindness.",
+            "bn": "তিনি উত্তর দেন, আয়াতের অর্থ হলো, বাবা সন্তানের গুনাহ বইবে না, সন্তানও বাবার গুনাহ বইবে না, আর একজনের জন্য অন্যজনকে ধরা হবে না। আর হাদীস দুটির অর্থ হলো, মৃত্যুতে সবর করার এবং মেয়েদের সঙ্গে ভালো ব্যবহারের সওয়াব বান্দাকে আগুন থেকে আড়াল করে, আর সন্তান তার আগে জান্নাতে পৌঁছে যায়। এ পাতা তাঁর কথা যেভাবে বোঝে, বাবা-মাকে যা আড়াল করছে, তা তাঁদের নিজেদেরই আমল: সবর করে শোক সওয়া, কিংবা স্নেহ দিয়ে মেয়েকে মানুষ করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Whom Does This Hold?",
+          "bn": "এ কথা কাদের বেলায় খাটে?"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an meets a similar question by narrowing the case. Parents will intercede for their children, it says, and children for their parents. It cites 52:21, where believers' offspring who followed them in faith are joined to them, and 13:23, where people enter the gardens with the righteous among their fathers, spouses and offspring. From these it concludes, referring to Mazhari, that the rule in 31:33 operates only where one of the two is a believer and the other is not.",
+            "bn": "মাআরিফুল কুরআন কাছাকাছি একটা প্রশ্নের জবাব দেয় আয়াতের ক্ষেত্রটা ছোট করে এনে। সেখানে বলা হয়েছে, বাবা-মা সন্তানের জন্য সুপারিশ করবে, সন্তানও বাবা-মায়ের জন্য। প্রমাণ হিসেবে আনে ৫২:২১, যেখানে ঈমানে অনুসরণকারী সন্তানদের মুমিনদের সঙ্গে মিলিয়ে দেওয়া হয়। আনে ১৩:২৩, যেখানে মানুষ জান্নাতে ঢোকে তাদের নেককার বাবা-দাদা, স্বামী-স্ত্রী ও সন্তানদের সঙ্গে। এগুলো থেকে মাযহারীর বরাতে তাফসীরটি এই সিদ্ধান্তে আসে: দুজনের একজন মুমিন আর অন্যজন মুমিন না হলে তবেই ৩১:৩৩ আয়াতের বিধান খাটে।"
+          },
+          {
+            "en": "Others phrase it more widely. As-Sa'di says that on that Day each one is concerned with nobody but himself. At-Tabari, addressing the mushrikun of Quraysh, says the matter will rest with One who cannot be overpowered, before whom intercession and other means will not help, except one: righteous deeds sent ahead in this world. So the line falls in different places: al-Qurtubi speaks of sins carried, Ma'arif of faith not shared, at-Tabari of everything but one's own deeds. This page sets the answers side by side without choosing. How intercession by Allah's leave fits such verses is discussed under 2:48.",
+            "bn": "অন্যদের কথা আরও ব্যাপক। সা'দী বলেন, সেদিন প্রত্যেকে কেবল নিজেকে নিয়েই চিন্তিত থাকবে। তাবারীর মতে এখানে কুরাইশের মুশরিকদের ডাকা হচ্ছে। তাদের উদ্দেশে তিনি বলেন, বিষয়টি থাকবে এমন একজনের হাতে, যাঁকে কেউ হারাতে পারে না। তাঁর কাছে সুপারিশ বা অন্য কোনো উপায় কাজে আসবে না, একটি ছাড়া: দুনিয়ায় আগেভাগে পাঠানো নেক আমল। তাই সীমারেখাটা পড়ে একেক জায়গায়: কুরতুবী বলেন অন্যের গুনাহ বওয়ার কথা, মাআরিফ বলে ঈমান আলাদা হওয়ার কথা, তাবারী বলেন নিজের আমল ছাড়া আর সবকিছুর কথা। এ পাতা উত্তরগুলো পাশাপাশি রাখে, কোনোটি বেছে নেয় না। আল্লাহর অনুমতিতে যে সুপারিশ, তা এমন আয়াতের সঙ্গে কীভাবে মেলে, সে কথা আছে ২:৪৮ আয়াতের পাতায়।"
+          },
+          {
+            "en": "None of these commentaries uses the verse to announce where a particular father, mother or child will end, and no reader may do so either. Perhaps someone you love did not share your faith, or has left it. The verse names neither them nor you. It is a warning to the living about their own preparation, and the knowledge of every soul's end stays with Allah. The reflection on 13:23 speaks to homes where faith is not shared.",
+            "bn": "কোনো নির্দিষ্ট বাবা, মা বা সন্তানের শেষ পরিণতি কী হবে, এই তাফসীরগুলোর কোনোটিই এ আয়াত দিয়ে তা ঘোষণা করে না। কোনো পাঠকেরও সে অধিকার নেই। হয়তো আপনার ভালোবাসার কোনো মানুষ আপনার ঈমানের সঙ্গী ছিলেন না, কিংবা তা ছেড়ে গেছেন। আয়াতটি তাঁর নামও নেয়নি, আপনার নামও না। এটি জীবিতদের প্রতি সতর্কবাণী, তাদের নিজেদের প্রস্তুতি নিয়ে। কার শেষ কোথায়, সে জ্ঞান আল্লাহর কাছেই থাকে। যে ঘরে সবার ঈমান এক নয়, তাদের জন্য কিছু কথা আছে ১৩:২৩ আয়াতের পাতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Grief Is Yours",
+          "bn": "শোকটা যদি আপনার হয়"
+        },
+        "p": [
+          {
+            "en": "A parent who has buried a child may find this verse hard to hear. This page would point to what it leaves unsaid. It does not say that love ends, that families never meet again, or that tears are wasted; 52:21 and 13:23 speak of families gathered, on the terms those verses give. It says that no one can stand in for another on that Day. A son or daughter who misses a parent can hear it the same way. The verse asks nobody to love less, and nobody should use it to correct a person who is mourning.",
+            "bn": "যে বাবা-মা সন্তানকে কবরে রেখে এসেছেন, এ আয়াত শুনতে তাঁদের কষ্ট হতে পারে। আয়াতটি কী বলেনি, এ পাতা সেদিকে একটু নজর দিতে বলে। বলেনি যে ভালোবাসা ফুরিয়ে যায়, বলেনি যে পরিবারের আর দেখা হবে না, বলেনি যে চোখের পানি বৃথা। ৫২:২১ ও ১৩:২৩ আয়াতে বরং পরিবারের একত্র হওয়ার কথা আছে, ওই আয়াতগুলোতে বলা শর্ত মেনে। এ আয়াত বলে শুধু এটুকু: সেদিন একজনের জায়গায় আরেকজন দাঁড়াতে পারবে না। বাবা বা মাকে হারিয়ে যে সন্তান কষ্টে আছেন, তিনিও কথাটা এভাবেই শুনতে পারেন। আয়াত কাউকে কম ভালোবাসতে বলে না। শোকে থাকা মানুষকে শুধরে দিতে এ আয়াত তুলে ধরাও কারও উচিত নয়।"
+          },
+          {
+            "en": "Sahih Muslim (2635) has a narration, without separate grading, that no commentary read here ties to this verse. Abu Hassan, who had lost two sons, asked Abu Hurayrah (RA) for a comforting hadith of the Prophet ﷺ. He answered: \"Small children are the fowls of Paradise. If one of them meets his father (or he said his parents) he would take hold of his cloth, or he said with his hand as I take hold of the hem of your cloth (with my hand). And he (the child) would not take off (his hand) from it until Allah causes his father to enter Paradise.\"",
+            "bn": "সহীহ মুসলিমের একটি হাদীস (২৬৩৫) শুরু হয় এমনই এক বাবাকে দিয়ে, যদিও এখানে পড়া তাফসীরগুলোর কোনোটি একে এ আয়াতের সঙ্গে জোড়েনি। আবু হাসসান আবু হুরায়রা (রাঃ)-কে জানালেন, তাঁর দুটি ছেলে মারা গেছে। তিনি রাসূলুল্লাহ ﷺ-এর এমন একটি হাদীস শুনতে চাইলেন, যাতে মনটা শান্ত হয়। আবু হুরায়রা (রাঃ) শোনালেন: \"তাদের ছোটরা জান্নাতের দাআমীস। তাদের একজন তার বাবার দেখা পাবে, অথবা বলেছেন, বাবা-মায়ের। তখন সে তাঁর কাপড় ধরবে, অথবা বলেছেন, তাঁর হাত, যেমন আমি তোমার এই কাপড়ের কিনারা ধরছি। সে থামবে না, অথবা বলেছেন, ছাড়বে না, যতক্ষণ না আল্লাহ তাকে ও তার বাবাকে জান্নাতে প্রবেশ করান।\" (আমাদের অনুবাদ) মুসলিম আলাদা করে কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "Where this English has fowls, the Arabic word is da'amis. In the hadith it is Allah who admits the parent, and this page adds no promise of its own. Al-Qurtubi's answer above, on how such reports stand beside the verse, was given for two others. Nor does this rank people by having children: the means at-Tabari names, righteous deeds sent ahead, is open to someone with none.",
+            "bn": "উপরের অনুবাদে দাআমীস আরবি শব্দটিই রাখা হয়েছে। প্রকাশিত ইংরেজি অনুবাদে সেখানে আছে পাখির কথা। এ হাদীসে বাবা-মাকে জান্নাতে প্রবেশ করান আল্লাহ, আর এ পাতা নিজে থেকে কোনো প্রতিশ্রুতি যোগ করে না। এমন হাদীস এ আয়াতের পাশে কীভাবে দাঁড়ায়, কুরতুবী উপরে তার উত্তর দিয়েছেন অন্য দুটি হাদীস নিয়ে। সন্তান থাকা বা না থাকা দিয়ে এখানে কাউকে বড় বা ছোট করা হয়নি। তাবারী যে উপায়ের কথা বলেন, আগেভাগে পাঠানো নেক আমল, তা নিঃসন্তান মানুষের জন্যও খোলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "True Promise, Passing Shine",
+          "bn": "সত্য ওয়াদা, ক্ষণিকের চাকচিক্য"
+        },
+        "p": [
+          {
+            "en": "Inna wa'da Allahi haqq: the promise of Allah is true. Al-Qurtubi says in one word what was promised: the raising. At-Tabari paraphrases: know that the coming of this Day is true, because Allah has promised it to His servants, and His promise is not broken. As-Sa'di turns the sentence towards conduct: do not doubt it, and do not act like someone who does not believe it. The same sentence stands in 35:5, and the reflection there follows how the promise has been understood.",
+            "bn": "ইন্না ওয়াদাল্লাহি হাক্ক: আল্লাহর ওয়াদা সত্য। ওয়াদাটা কীসের, কুরতুবী তা বলেন এক কথায়: পুনরুত্থান। তাবারীর ব্যাখ্যা: জেনে রাখো, এ দিনের আসা সত্য, কারণ আল্লাহ বান্দাদের এ ওয়াদা দিয়েছেন, আর তাঁর ওয়াদার খেলাফ হয় না। সা'দী কথাটা নিয়ে যান আমলের দিকে: এতে সন্দেহ কোরো না, আর যে বিশ্বাস করে না তার মতো কাজও কোরো না। একই বাক্য আছে ৩৫:৫ আয়াতে। ওয়াদাটি কে কীভাবে বুঝেছেন, তার বিবরণ সেখানকার পাতায়।"
+          },
+          {
+            "en": "Then comes fa, so: because the promise is true, let not the life of this world delude you. Ibn Kathir's English abridgement explains: do not let contentment with this life make you forget the Hereafter. At-Tabari warns against being tricked by its adornment and pleasures, so that you lean towards it and leave off preparing for what would save you.",
+            "bn": "এরপর আসে ফা, অর্থাৎ কাজেই: ওয়াদা যেহেতু সত্য, দুনিয়ার জীবন যেন তোমাদের ধোঁকায় না ফেলে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে ব্যাখ্যাটা এমন: এ জীবনের তৃপ্তি যেন তোমাদের আখিরাত ভুলিয়ে না দেয়। তাবারী সাবধান করেন, এর সাজসজ্জা আর স্বাদে ভুলে তোমরা যেন এর দিকে ঝুঁকে না পড়ো আর যা তোমাদের বাঁচাবে তার প্রস্তুতি ছেড়ে না দাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is This Deceiver?",
+          "bn": "কে এই প্রতারক?"
+        },
+        "p": [
+          {
+            "en": "Wa la yaghurrannakum bi-llahi al-gharur: nor let the deceiver delude you about Allah. Ibn Kathir names four who said this is Satan: Ibn 'Abbas (RA), Mujahid, ad-Dahhak and Qatada. Al-Baghawi and as-Sa'di gloss it so too, and al-Qurtubi reports it from Mujahid and others. At-Tabari relays the same from Mujahid, ad-Dahhak and Qatada, but first gives the word a wider sense: whatever deludes a person, be it a devil, a human being or the world. The Muyassar stands near him: any deceiver from the devils of jinn and mankind.",
+            "bn": "ওয়ালা ইয়াগুররান্নাকুম বিল্লাহিল গারূর: আর প্রতারক যেন আল্লাহর ব্যাপারে তোমাদের ধোঁকা না দেয়। এ যে শয়তান, ইবন কাসীর সে কথা চারজনের নামে আনেন: ইবন আব্বাস (রাঃ), মুজাহিদ, দাহহাক ও কাতাদা। বাগাভী ও সা'দীও একই অর্থ করেন, আর কুরতুবী তা আনেন মুজাহিদ ও অন্যদের কথা হিসেবে। তাবারী মুজাহিদ, দাহহাক ও কাতাদার কাছ থেকে একই কথা বর্ণনা করেন, তবে তার আগে শব্দটির আরও চওড়া অর্থ দেন: মানুষকে যা-ই ধোঁকা দেয়, সে শয়তান হোক, মানুষ হোক বা দুনিয়া। মুয়াসসার তাঁর কাছাকাছি: জিন ও মানুষের মধ্যকার শয়তানদের যেকোনো প্রতারক।"
+          },
+          {
+            "en": "How is a person deluded about Allah? At-Tabari, al-Qurtubi and al-Baghawi all carry the answer of Sa'id ibn Jubayr, that he does what is disobedient and wishes for forgiveness; the reflection on 35:5 looks at that saying closely. Ibn Kathir, al-Qurtubi and as-Sa'di recall the words of 4:120 about Satan, who makes people promises and stirs up their hopes; that verse adds that what he promises is only delusion. This page notices that 31:33 calls only Allah's promise haqq.",
+            "bn": "আল্লাহর ব্যাপারে মানুষ ধোঁকা খায় কীভাবে? তাবারী, কুরতুবী ও বাগাভী তিনজনই সাঈদ ইবন জুবাইরের উত্তর আনেন: সে নাফরমানি করে, আবার মাফ পাওয়ার আশাও করে। কথাটি নিয়ে বিস্তারিত আছে ৩৫:৫ আয়াতের পাতায়। ইবন কাসীর, কুরতুবী ও সা'দী মনে করিয়ে দেন ৪:১২০ আয়াতে শয়তানের কথা। সে মানুষকে ওয়াদা দেয়, আশা জাগায়। সেই আয়াতই বলে, তার ওয়াদা ধোঁকা ছাড়া কিছু নয়। এ পাতা খেয়াল করে, ৩১:৩৩ আয়াতে হক বলা হয়েছে শুধু আল্লাহর ওয়াদাকে।"
+          },
+          {
+            "en": "Ibn Kathir also relays, from Ibn Abi Hatim, a report of Wahb ibn Munabbih about 'Uzayr (AS) on this theme. It has no grading, so it is only mentioned. None of these commentaries names an occasion for the verse. As-Sa'di would have a servant keep what he owes Allah, and its recompense, before his eyes, as the capital of his trade. So leave one wrong today and ask forgiveness for it today. Teach a child one good thing, as Luqman did, and do it yourself. Who knows when the Day will come is told in 31:34.",
+            "bn": "এ প্রসঙ্গে ইবন কাসীর ইবন আবী হাতিমের বরাতে উযাইর (আঃ)-কে নিয়ে ওয়াহব ইবন মুনাব্বিহের একটি বর্ণনাও আনেন। তার কোনো মান উল্লেখ নেই, তাই এখানে শুধু নামটুকু বলা হলো। আয়াতটি কোন ঘটনায় নাযিল হয়েছে, এই তাফসীরগুলোর কোনোটি তা বলে না। সা'দী চান, আল্লাহর যে হক তার উপর আছে আর তার যে প্রতিদান, বান্দা তা চোখের সামনে রাখুক, নিজের ব্যবসার মূলধনের মতো। তাই আজই একটা গুনাহ ছাড়ুন, আজই তার জন্য মাফ চান। লুকমানের মতো কোনো শিশুকে একটা ভালো কাজ শেখান, আর নিজেও সেটা করুন। দিনটি কবে আসবে তা কে জানেন, সে কথা আছে ৩১:৩৪ আয়াতে।"
+          }
+        ]
+      }
+    ]
+  },
   "31:34": {
     "sections": [
       {

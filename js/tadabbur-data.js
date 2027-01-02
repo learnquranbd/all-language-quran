@@ -80379,6 +80379,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Rebellion ends in being driven away, however high it climbs. Come to Allah as a servant who obeys and asks, for that is the way near to Him.",
     "lessonBn": "বিদ্রোহ যত উঁচুতেই উঠুক, শেষে তাকে তাড়িয়েই দেওয়া হয়। আল্লাহর কাছে আসুন অনুগত বান্দা হয়ে, চাইতে চাইতে। তাঁর কাছে যাওয়ার পথ এটাই।"
+  },
+  "31:33": {
+    "reflectionEn": "Earlier in this surah a father taught his son, gently, one lesson after another. Near its end the call goes out to all people, and it names a Day when no father will avail his child, and no child will avail a father. The verse does not ask me to love them less. It tells me where love stops: nobody can live my life for me, and I cannot live theirs. Those who have gone before me are with the Lord who knows them better than I do. For me there is still today. The world can keep me charmed, and a voice can speak to me about Allah and leave me careless. His promise is true. What am I sending ahead while I still can?",
+    "reflectionBn": "এ সূরার শুরুর দিকে একজন বাবা তাঁর ছেলেকে আদর করে একের পর এক উপদেশ দিয়েছেন। শেষের কাছে এসে ডাক পড়ে সব মানুষের। বলা হয় এমন এক দিনের কথা, যেদিন বাবা সন্তানের কাজে আসবে না, সন্তানও বাবার কাজে আসবে না। আয়াতটি আমাকে কম ভালোবাসতে বলে না। ভালোবাসার সীমা কোথায়, শুধু সেটুকু জানায়: আমার জীবন আর কেউ যাপন করে দিতে পারে না, আমিও পারি না তাদেরটা। যাঁরা আগে চলে গেছেন, তাঁরা আছেন সেই রবের কাছে, যিনি তাঁদের আমার চেয়ে ভালো জানেন। আমার হাতে এখনো আজকের দিনটা আছে। দুনিয়া আমাকে মুগ্ধ করে রাখতে পারে। আবার কোনো কণ্ঠ আল্লাহর নাম নিয়েই আমাকে গাফেল করে দিতে পারে। তাঁর ওয়াদা সত্য। সময় থাকতে আমি কী পাঠাচ্ছি সামনের জন্য?",
+    "pointsEn": [
+      "Whose goodness have I been quietly counting on to make up for what I leave undone?",
+      "What do I most want my child, or a young person near me, to be able to do for themselves when I am not there?",
+      "Which comfort has lately taken the time I meant to give to my own preparation?",
+      "Is there a wrong I keep repeating while telling myself that I will be forgiven anyway?",
+      "Whom can I comfort this week who is missing a parent or a child, without explaining their loss to them?"
+    ],
+    "pointsBn": [
+      "আমি যা করছি না, তার ঘাটতি কার নেকি দিয়ে পুষিয়ে যাবে বলে মনে মনে ভরসা করে আছি?",
+      "আমি যখন পাশে থাকব না, তখন আমার সন্তান বা কাছের কোনো ছোট মানুষ নিজে নিজে কোন কাজটা করতে পারুক বলে সবচেয়ে বেশি চাই?",
+      "নিজের প্রস্তুতির জন্য যে সময়টা রাখতে চেয়েছিলাম, ইদানীং কোন আরাম সেটা নিয়ে নিচ্ছে?",
+      "এমন কোনো গুনাহ কি আছে, যা বারবার করছি আর মনকে বলছি, মাফ তো হয়েই যাবে?",
+      "বাবা-মা বা সন্তান হারিয়ে কষ্টে আছেন, এ সপ্তাহে এমন কার পাশে গিয়ে একটু বসতে পারি, তাঁর শোকের ব্যাখ্যা না দিয়ে?"
+    ],
+    "lessonEn": "Love your family and teach them well, but prepare your own account yourself: Allah's promise is true, and nobody can live your life for you.",
+    "lessonBn": "পরিবারকে ভালোবাসুন, যত্ন করে শেখান, তবে নিজের হিসাবের প্রস্তুতি নিজেই নিন। আল্লাহর ওয়াদা সত্য, আর আপনার জীবন অন্য কেউ যাপন করে দেবে না।"
   }
 };
 
