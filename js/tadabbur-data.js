@@ -79401,6 +79401,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Prophet ﷺ said openly what he had not known, and told only what his Lord taught him. Say where your knowledge comes from, and where it ends, say so.",
     "lessonBn": "নবী ﷺ যা জানতেন না তা খোলাখুলি বলেছেন, আর শুনিয়েছেন শুধু তা-ই, যা তাঁর রব তাঁকে শিখিয়েছেন। আপনিও বলুন আপনার জানা কোথা থেকে এসেছে, আর যেখানে জানা শেষ, সেখানে সেটাও বলুন।"
+  },
+  "20:96": {
+    "reflectionEn": "Asked what made him do it, he gives an answer that sounds almost impressive. I saw what they did not see. I took a handful from the track of the messenger. I threw it. Only at the end does he reach the real cause: my own soul made it look good to me. Perhaps he had noticed something others missed. It did not save him; it became the raw material of his wrong. I know that order of telling. I start with what I understood and nobody else did, and leave my own wanting for the last line, if I say it at all. What would change if I began there, before the deed, while the handful was still in my hand?",
+    "reflectionBn": "কেন এমন করলে, এ প্রশ্নের জবাবে সে যা বলে, শুনতে প্রায় চমকে দেওয়ার মতো। আমি এমন কিছু দেখেছি, যা ওরা দেখেনি। রাসূলের চিহ্ন থেকে এক মুঠো নিয়েছি। ছুড়ে দিয়েছি। আসল কারণটা আসে একেবারে শেষে: আমার মনই কাজটাকে আমার কাছে সুন্দর করে তুলেছিল। হয়তো অন্যদের চোখ এড়িয়ে যাওয়া একটা জিনিস তার চোখে পড়েছিল, কিন্তু তাতে সে বাঁচেনি। সেটাই হয়ে গেল তার অন্যায়ের কাঁচামাল। বলার এই ধরনটা আমার চেনা। আমি শুরু করি আমি কী বুঝেছি, যা আর কেউ বোঝেনি, তা দিয়ে। আর নিজের চাওয়ার কথাটা রেখে দিই শেষ লাইনের জন্য, যদি আদৌ বলি। কাজটা করার আগেই, মুঠোটা হাতে থাকতেই, যদি ওই শেষ কথাটা দিয়ে শুরু করতাম, তাহলে কী বদলাত?",
+    "pointsEn": [
+      "When I explain something I did wrong, how long do I talk before I admit that I simply wanted it?",
+      "What do I know or notice that others around me do not, and am I using it to help them or to lead them where I like?",
+      "Which plan of mine looks beautiful to me right now, and whom have I asked to look at it with me?",
+      "Is there something good I once picked up from a teacher and have since quietly thrown aside?",
+      "When someone claims to have seen what nobody else can see, what do I ask before I follow?"
+    ],
+    "pointsBn": [
+      "নিজের কোনো ভুলের ব্যাখ্যা দিতে গিয়ে কতক্ষণ কথা বলার পর আমি মানি যে আসলে আমি ওটা চেয়েছিলাম?",
+      "এমন কী আমি জানি বা খেয়াল করি, যা আশপাশের মানুষ করে না? সেটা কি তাদের উপকারে লাগাই, নাকি তাদের নিজের পছন্দের দিকে টেনে নিতে?",
+      "আমার কোন পরিকল্পনাটা এখন আমার চোখে খুব সুন্দর লাগছে? সেটা আমার সঙ্গে বসে দেখার জন্য কাকে ডেকেছি?",
+      "কোনো শিক্ষকের কাছ থেকে একসময় ভালো কিছু নিয়েছিলাম, পরে চুপচাপ ছুড়ে ফেলেছি, এমন কিছু কি আছে?",
+      "কেউ যখন দাবি করে সে এমন কিছু দেখেছে যা আর কেউ দেখতে পায় না, তার পেছনে চলার আগে আমি কী কী জিজ্ঞেস করি?"
+    ],
+    "lessonEn": "Seeing what others miss is no proof of being right. Question your own soul when a deed looks beautiful to it, and do so before your hand lets go.",
+    "lessonBn": "অন্যরা যা দেখে না তা দেখতে পাওয়া সঠিক হওয়ার প্রমাণ নয়। কোনো কাজ মনের কাছে সুন্দর লাগলে মনকেই আগে প্রশ্ন করুন, হাত থেকে কাজটা বেরিয়ে যাওয়ার আগেই।"
   }
 };
 

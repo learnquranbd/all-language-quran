@@ -8779,6 +8779,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:96": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Answer in the First Person",
+          "bn": "জবাবটা নিজের মুখে"
+        },
+        "p": [
+          {
+            "en": "Musa (AS) has questioned his people (20:86) and his brother Harun (AS) (20:92). In 20:95 his question reaches the man behind the calf. At-Tabari paraphrases it: what is your affair, Samiri, and what called you to do what you did? Ibn Zayd hears it as: what is this that brought you into what you entered? The Samiri has been asked why, and it is worth watching how long he takes to reach the reason.",
+            "bn": "মূসা (আঃ) প্রথমে প্রশ্ন করেছেন নিজের জাতিকে (২০:৮৬), তারপর ভাই হারূন (আঃ)-কে (২০:৯২)। ২০:৯৫ আয়াতে প্রশ্নটা পৌঁছায় বাছুরের পেছনের মানুষটির কাছে। তাবারী কথাটা খুলে বলেন: হে সামিরী, তোমার ব্যাপার কী, কিসে তোমাকে এ কাজে ডেকে আনল? ইবন যায়দ প্রশ্নটা শোনেন এভাবে: যাতে তুমি ঢুকে পড়েছ, কিসে তোমাকে তার মধ্যে ঢোকাল? সামিরীকে জিজ্ঞেস করা হয়েছে, কেন। সেই কারণ পর্যন্ত পৌঁছাতে সে কতটা সময় নেয়, তা লক্ষ করার মতো।"
+          },
+          {
+            "en": "He speaks in the first person: basurtu, I saw; qabadtu, I took hold; nabadhtu, I threw. His people had said that they were made to carry their load (20:87); he at least says I. Then the last verb changes its subject, and it is his soul that acts: sawwalat li nafsi. The verse itself names no horse, no dust and no angel. It says a handful, a track, and the messenger. The rest is explanation, and the explainers did not all agree.",
+            "bn": "সে কথা বলে নিজের নামেই। বাসুরতু, আমি দেখেছি। কাবাদতু, আমি মুঠোয় নিয়েছি। নাবাযতু, আমি ছুড়ে দিয়েছি। তার জাতি বলেছিল, বোঝা তাদের দিয়ে বওয়ানো হয়েছে (২০:৮৭)। সে অন্তত 'আমি' বলে। এরপর শেষ ক্রিয়ায় এসে কর্তা বদলে যায়, কাজটা করে তার মন: সাওওয়ালাত লী নাফসী। আয়াতে ঘোড়ার কথা নেই, ধুলার কথা নেই, কোনো ফেরেশতার নামও নেই। আছে এক মুঠো, একটা চিহ্ন আর রাসূল শব্দটি। বাকিটা ব্যাখ্যা, আর ব্যাখ্যাকারেরা সবাই একমত হননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Basurtu: Saw It or Knew It",
+          "bn": "বাসুরতু: চোখে দেখা, নাকি জানা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari begins with the first verb and records two views. His own gloss is knowledge: I knew what they did not know, from basira, insight. Others, he says, take it as plain sight, I saw what they did not see, since basurtu and absartu are both used for the same thing. He brings Qatada for this side, who says that what the Samiri meant was the horse of Jibril (AS). Al-Baghawi simply joins the two: I saw what they did not see, and I recognised what they did not recognise.",
+            "bn": "তাবারী শুরু করেন প্রথম ক্রিয়াটি দিয়ে, আর দুটি মত তুলে ধরেন। তাঁর নিজের ব্যাখ্যা জ্ঞানের দিকে: আমি জেনেছি যা তারা জানেনি। শব্দটা এসেছে বাসীরা থেকে, যার অর্থ অন্তর্দৃষ্টি। অন্যরা, তিনি বলেন, একে সোজা চোখের দেখা ধরেন, কারণ বাসুরতু আর আবসারতু একই অর্থে বলা হয়। এই পক্ষে তিনি আনেন কাতাদাকে, যিনি বলেন, সামিরী বুঝিয়েছে জিবরীল (আঃ)-এর ঘোড়ার কথা। বাগাভী দুটো অর্থই পাশাপাশি রাখেন: আমি দেখেছি যা তারা দেখেনি, আর চিনেছি যা তারা চেনেনি।"
+          },
+          {
+            "en": "Who missed it? The reciters transmit two forms. Hamza and al-Kisa'i, as al-Baghawi and al-Qurtubi note, read tabsuru, you did not see. The others read yabsuru, they did not see, meaning the Children of Israel. At-Tabari takes the first as spoken to Musa (AS) and his companions. He calls both well-known readings, each recited by scholars and each sound in meaning. Read with they, the Samiri sets himself above the crowd. Read with you, he says it to the face of the prophet questioning him.",
+            "bn": "কারা তা দেখতে পায়নি? কারীদের থেকে দুটি পাঠ এসেছে। বাগাভী ও কুরতুবী জানান, হামযা ও কিসাঈ পড়েন তাবসুরূ, আপনারা দেখেননি। বাকিরা পড়েন ইয়াবসুরূ, তারা দেখেনি, অর্থাৎ বনী ইসরাঈল। প্রথমটাকে তাবারী মূসা (আঃ) ও তাঁর সঙ্গীদের উদ্দেশে বলা কথা ধরেন। তাঁর কথায় দুটোই পরিচিত পাঠ, আলেমরা দুটোই পড়েছেন, দুটোর অর্থই সঠিক। 'তারা' পড়লে সামিরী নিজেকে ভিড়ের উপরে বসায়। 'আপনারা' পড়লে সে কথাটা বলে খোদ সেই নবীর মুখের উপর, যিনি তাকে প্রশ্ন করছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Messenger Is Jibril",
+          "bn": "রাসূল যখন জিবরীল"
+        },
+        "p": [
+          {
+            "en": "Min athari r-rasul: from the track of the messenger. Ibn Kathir explains it as the track of the horse of Jibril (AS), and says this is what is well known among many of the commentators, or most of them. At-Tabari gives it as his own reading too, a handful from the hoofprint of Jibril's horse, and supports it from Ibn 'Abbas (RA) and Mujahid. Al-Baghawi, al-Qurtubi, the Muyassar and Ma'arif al-Qur'an read it the same way. So does as-Sa'di, with a careful phrase: according to what the commentators have said.",
+            "bn": "মিন আসারির রাসূল: রাসূলের, অর্থাৎ প্রেরিত দূতের, চিহ্ন থেকে। ইবন কাসীর ব্যাখ্যা করেন, জিবরীল (আঃ)-এর ঘোড়ার চিহ্ন থেকে। তিনি বলেন, অনেক তাফসীরকারের কাছে, বরং বেশির ভাগের কাছেই, এটাই প্রসিদ্ধ। তাবারীর নিজের মতও তাই: জিবরীলের ঘোড়ার খুরের দাগ থেকে এক মুঠো। এর পক্ষে তিনি ইবন আব্বাস (রাঃ) ও মুজাহিদের বর্ণনা আনেন। বাগাভী, কুরতুবী, মুয়াসসার আর মাআরিফুল কুরআনও একইভাবে পড়ে। সা'দীও তা-ই বলেন, তবে সাবধানী একটা কথা জুড়ে দেন: তাফসীরকারেরা যেমন বলেছেন।"
+          },
+          {
+            "en": "On this reading, when did he see the angel? Ibn Kathir says it was when Jibril (AS) came for the destruction of Pharaoh. The Muyassar and as-Sa'di place it at the same hour, as the people came out of the sea and Pharaoh and his soldiers drowned. Ma'arif al-Qur'an mentions that tradition and then another: Jibril came riding after the crossing, to invite Musa (AS) to the mountain, and the Samiri alone saw him. Al-Qurtubi too has one report set at the sea and one when Jibril came for Musa (AS). The verse gives no time, and those two works choose neither.",
+            "bn": "এ পাঠ ধরলে প্রশ্ন আসে, ফেরেশতাকে সে দেখল কখন? ইবন কাসীর বলেন, জিবরীল (আঃ) যখন ফেরাউনের ধ্বংসের জন্য এসেছিলেন তখন। মুয়াসসার আর সা'দীও সেই সময়ের কথাই বলেন: লোকেরা সাগর থেকে উঠে আসছে, ফেরাউন আর তার সৈন্যরা ডুবছে। মাআরিফুল কুরআন এ বর্ণনার পর আরেকটা আনে। সাগর পার হওয়ার পর জিবরীল ঘোড়ায় চড়ে এসেছিলেন মূসা (আঃ)-কে পাহাড়ে ডেকে নিতে, আর তাঁকে দেখেছিল একা সামিরী। কুরতুবীতেও একটা বর্ণনা সাগরের সময়ের, আরেকটা মূসা (আঃ)-কে নিতে জিবরীলের আসার সময়ের। আয়াত কোনো সময় বলে না, ওই দুই তাফসীরও কোনো একটিকে বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Told Around the Horse",
+          "bn": "ঘোড়াটিকে ঘিরে যত বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "How did one man recognise an angel that no one else noticed? Al-Baghawi raises the question himself, and his answer is a story. In the year when Pharaoh was killing the sons, the Samiri's mother hid her newborn in a cave, and Jibril (AS) was sent to care for him there. At-Tabari carries the story through Ibn Jurayj, al-Qurtubi with the words it is said, and Ma'arif al-Qur'an as a tradition of Ibn 'Abbas (RA). None of them grades it. It is only mentioned here, and nothing is built on it.",
+            "bn": "যে ফেরেশতাকে আর কেউ খেয়াল করল না, একজন মানুষ তাঁকে চিনল কী করে? প্রশ্নটা বাগাভী নিজেই তোলেন, আর উত্তরে একটা কাহিনি বলেন। যে বছর ফেরাউন ছেলেদের হত্যা করছিল, সে বছর সামিরীর মা নবজাতককে এক গুহায় লুকিয়ে রাখেন, আর সেখানে তার দেখাশোনার জন্য জিবরীল (আঃ)-কে পাঠানো হয়। তাবারী কাহিনিটা আনেন ইবন জুরায়জের সূত্রে, কুরতুবী 'বলা হয়' কথাটি দিয়ে, আর মাআরিফুল কুরআন ইবন আব্বাস (রাঃ)-এর বর্ণনা হিসেবে। কেউই এর মান বলেননি। এখানে তা শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হচ্ছে না।"
+          },
+          {
+            "en": "A second question follows: how did he know the dust could do anything? Ibn Kathir relays from 'Ikrima that it was cast into his mind that whatever he threw it on would become what he told it to be. Ma'arif al-Qur'an adds that some commentators say he saw grass spring up under the horse's hooves and drew his own conclusion. At-Tabari, explaining the reading you did not see, stays cautious: it may be that he saw Jibril, and that his own soul told him this about the dust, or that it came by some other cause.",
+            "bn": "এর পরের প্রশ্ন: ওই মাটিতে যে কিছু হবে, তা সে জানল কীভাবে? ইবন কাসীর ইকরিমা থেকে বর্ণনা করেন, তার মনে এ কথা ঢেলে দেওয়া হয়েছিল যে মাটিটা যার উপরই ফেলবে, তাকে যা হতে বলবে সে তা-ই হবে। মাআরিফুল কুরআন যোগ করে, কোনো কোনো তাফসীরকারের মতে ঘোড়ার খুরের নিচে ঘাস গজাতে দেখে সে নিজেই হিসাব মিলিয়েছিল। 'আপনারা দেখেননি' পাঠের ব্যাখ্যায় তাবারী সাবধানে কথা বলেন: হতে পারে সে জিবরীলকে দেখেছিল, আর মাটির ব্যাপারটা তার মনই তাকে বলেছিল, কিংবা অন্য কোনো কারণে তা জেনেছিল।"
+          },
+          {
+            "en": "Another report, traced to 'Ali (RA), places the sighting when Jibril (AS) came to take Musa (AS) up. Ibn Kathir relays it from Ibn Abi Hatim and calls it gharib, strange, so it is only named here. What the handful did to the gold, whether the calf had flesh or only wind in it, belongs to 20:88, and the reflection there sets out both sides. No commentary read here attaches a hadith of the Prophet ﷺ to this verse. The Qur'an's own sentence stands without these reports.",
+            "bn": "আলী (রাঃ) পর্যন্ত পৌঁছানো আরেকটি বর্ণনায় দেখার ঘটনাটা সেই সময়ের, যখন জিবরীল (আঃ) মূসা (আঃ)-কে উপরে নিয়ে যেতে এসেছিলেন। ইবন কাসীর তা ইবন আবী হাতিম থেকে আনেন এবং একে গরীব, অর্থাৎ অপরিচিত ধরনের, বলেন। তাই এখানে শুধু নামটুকু নেওয়া হলো। মুঠোটা সোনার কী করেছিল, বাছুরটা রক্তমাংসের ছিল নাকি ভেতরে কেবল বাতাস, সে কথা ২০:৮৮ আয়াতের, সেখানকার আলোচনায় দুই দিকই আছে। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি। এসব বর্ণনা ছাড়াই কুরআনের বাক্যটি দাঁড়িয়ে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Messenger Is Musa",
+          "bn": "রাসূল যখন মূসা"
+        },
+        "p": [
+          {
+            "en": "There is another reading, and Tantawi sets it out in al-Tafsir al-Wasit. Ar-Razi, he says, relates it from Abu Muslim al-Isfahani: nothing in the Qur'an indicates what the commentators have described, so the messenger may be Musa (AS) himself, and his track may be his way and his teaching. A man is said to follow another's track when he keeps to his pattern. The Samiri would then be saying to Musa: I had taken a handful from your track, messenger, something of your knowledge and your religion, and I threw it away.",
+            "bn": "আরেকটা পাঠও আছে। তানতাভী আত-তাফসীরুল ওয়াসীত-এ তা তুলে ধরেন। তিনি জানান, রাযী এটা বর্ণনা করেছেন আবু মুসলিম আল-ইসফাহানী থেকে: তাফসীরকারেরা যা বলেছেন, কুরআনে তার কোনো ইঙ্গিত নেই। তাই রাসূল বলতে স্বয়ং মূসা (আঃ) হতে পারেন, আর তাঁর চিহ্ন হতে পারে তাঁর পথ ও শিক্ষা। কেউ কারও দেখানো ধারা মেনে চললে বলা হয়, সে অমুকের পদচিহ্ন ধরে চলছে। তখন সামিরী মূসাকে বলছে: হে রাসূল, আপনার চিহ্ন থেকে, আপনার ইলম আর দ্বীন থেকে, এক মুঠো নিয়েছিলাম, তারপর তা ছুড়ে ফেলেছি।"
+          },
+          {
+            "en": "On this view his opening words become a charge: I came to know that what you are upon is not the truth. That is the Samiri's claim, and the Qur'an gives it no assent. Ar-Razi, as Tantawi summarises him, leans to this reading for three reasons. Jibril (AS) is not commonly known by the title the messenger, and he has not been mentioned here for it to point back to. Extra words must be supplied, the hoof and the horse. And it takes strain to explain how the Samiri alone saw the angel and knew what the dust would do.",
+            "bn": "এ মতে তার প্রথম কথাটা হয়ে যায় অভিযোগ: আমি জেনেছি, আপনারা যার উপর আছেন তা সত্য নয়। এটা সামিরীর দাবি, কুরআন তাতে সায় দেয় না। তানতাভীর সংক্ষেপে, রাযী তিনটি কারণে এই পাঠের দিকে ঝোঁকেন। জিবরীল (আঃ) 'রাসূল' উপাধিতে তেমন পরিচিত নন, আর আগে তাঁর উল্লেখও নেই যে শব্দটা তাঁর দিকে ফিরবে। বাক্যে বাড়তি শব্দ ধরে নিতে হয়, খুর আর ঘোড়া। আবার একা সামিরীই কীভাবে ফেরেশতাকে দেখল আর মাটির গুণ জানল, তা বোঝাতেও জোর খাটাতে হয়।"
+          },
+          {
+            "en": "Al-Alusi, also in Tantawi's summary, answers each point. The Qur'an does call Jibril a messenger, in the words of 81:19. Words left to be understood are countless in speech, and the Book of Allah has them too. And that the Samiri alone saw him was a trial from Allah. Tantawi himself finds Abu Muslim's view nearer to the apparent wording, once the stories are set aside, and in his judgement they lack a sound chain. Most commentaries read here hold the first reading. Scholars have argued for both, and this reflection does not choose.",
+            "bn": "আলূসী প্রতিটি কথার জবাব দেন, সেটাও তানতাভী সংক্ষেপে এনেছেন। কুরআন জিবরীলকে রাসূল বলেছে, ৮১:১৯ আয়াতের কথাতেই তা আছে। কথায় শব্দ উহ্য থাকার নজির গুনে শেষ করা যায় না, আল্লাহর কিতাবেও তা আছে। আর একা সামিরীর দেখতে পাওয়াটা ছিল আল্লাহর পক্ষ থেকে পরীক্ষা। তানতাভীর নিজের কাছে, কাহিনিগুলো সরিয়ে রাখলে আবু মুসলিমের মতটাই বাক্যের বাহ্যিক অর্থের বেশি কাছে। তাঁর বিচারে ওসব কাহিনির সহীহ সনদ নেই। এখানে পড়া বেশির ভাগ তাফসীর প্রথম পাঠটিই ধরে। দুই মতের পেছনেই আলেমদের যুক্তি আছে, এ আলোচনা কোনো একটিকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Hand Took and Threw",
+          "bn": "হাত যা নিল, যা ছুড়ল"
+        },
+        "p": [
+          {
+            "en": "Fa-qabadtu qabdatan: so I grasped a grasp. At-Tabari says that qabda, for the Arabs, is taking with the whole palm, and Ibn Kathir carries from Mujahid that it is a palmful. Then fa-nabadhtuha, and I threw it; at-Tabari and al-Baghawi say, I cast it. Where did it land? At-Tabari says on the ornaments over which the fire had been lit. Al-Baghawi says in the calf's mouth, as-Sa'di on the calf, al-Qurtubi into the calf. Ibn Kathir reads it as: I threw it along with those who were throwing.",
+            "bn": "ফাকাবাদতু কাবদাতান: তারপর আমি এক মুঠো নিলাম। তাবারী বলেন, আরবদের কাছে কাবদা মানে পুরো হাতের তালু দিয়ে ধরা। ইবন কাসীর মুজাহিদ থেকে আনেন, এটা হাতভরা পরিমাণ। তারপর ফানাবাযতুহা, আমি তা ছুড়ে দিলাম। তাবারী ও বাগাভীর ভাষায়, ফেলে দিলাম। পড়ল কোথায়? তাবারী বলেন, যে গয়নার উপর আগুন জ্বালানো হয়েছিল তার উপর। বাগাভী বলেন বাছুরের মুখে, সা'দী বলেন বাছুরের উপর, কুরতুবী বলেন বাছুরের ভেতরে। ইবন কাসীর পড়েন এভাবে: যারা ছুড়ছিল, আমিও তাদের সঙ্গে ছুড়লাম।"
+          },
+          {
+            "en": "On Abu Muslim's reading nothing lands anywhere. The throwing is abandonment: he had held part of the teaching of Musa (AS) and let it go. The Qur'an does use this verb for a Book thrown behind people's backs, in 2:101 and 3:187. That shows the verb can carry such a sense; it does not settle its meaning here. On either reading, something connected with a messenger of Allah was in his hand, and his wrong passed through that hand. Ibn Kathir reads the punishment in 20:97 as matching what he did.",
+            "bn": "আবু মুসলিমের পাঠে কিছুই কোথাও গিয়ে পড়ে না। সেখানে ছোড়া মানে ছেড়ে দেওয়া: মূসা (আঃ)-এর শিক্ষার কিছুটা সে ধরেছিল, পরে ফেলে দিয়েছে। কুরআন এই ক্রিয়া কিতাবের বেলায়ও ব্যবহার করেছে, ২:১০১ ও ৩:১৮৭ আয়াতে, যেখানে লোকেরা কিতাবকে পিঠের পেছনে ছুড়ে ফেলেছিল। এতে শুধু বোঝা যায়, ক্রিয়াটির এমন অর্থ হতে পারে। এখানে কোন অর্থ, তা এতে ঠিক হয়ে যায় না। দুই পাঠেই আল্লাহর এক রাসূলের সঙ্গে যুক্ত কিছু তার হাতে ছিল, আর তার অন্যায়টাও ঘটেছে ওই হাত দিয়েই। ইবন কাসীর ২০:৯৭ আয়াতের শাস্তিকে ওই কাজের মাপে মেলানো শাস্তি হিসেবে পড়েন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "My Own Soul Dressed It",
+          "bn": "সাজিয়ে দেখাল আমারই মন"
+        },
+        "p": [
+          {
+            "en": "Wa-kadhalika sawwalat li nafsi: and so my soul made it attractive to me. Here the question of 20:95 is finally answered. At-Tabari, al-Baghawi and al-Qurtubi all gloss the verb as adorned, and al-Qurtubi names al-Akhfash for it. Ibn Zayd says: my soul spoke to me of it. Al-Qurtubi finds these close in meaning. Ibn Kathir is fuller: it made the deed seem good, and it pleased my soul at that time. The Muyassar names the speaker as the soul that urges to evil.",
+            "bn": "ওয়া কাযালিকা সাওওয়ালাত লী নাফসী: আর এভাবেই আমার মন আমার কাছে তা আকর্ষণীয় করে তুলল। ২০:৯৫ আয়াতের প্রশ্নের উত্তর মেলে এখানে এসে। তাবারী, বাগাভী ও কুরতুবী তিনজনই ক্রিয়াটির অর্থ করেন সাজিয়ে দেখানো, আর কুরতুবী এ অর্থে আখফাশের নাম নেন। ইবন যায়দ বলেন, আমার মন আমাকে এ কথা বলেছিল। কুরতুবীর মতে এগুলোর অর্থ কাছাকাছি। ইবন কাসীর আরেকটু খুলে বলেন: মন কাজটাকে ভালো করে দেখিয়েছিল, আর তখন তা মনের পছন্দও হয়েছিল। মুয়াসসার জানায়, এ হলো মন্দের দিকে ঠেলে দেওয়া নফস।"
+          },
+          {
+            "en": "What exactly was made attractive? As-Sa'di keeps it to the act: that I should take it, then throw it, and what happened then happened. Al-Qurtubi ties it to the people's wish. In his paraphrase the Samiri tells Musa (AS): when they asked you to make them a god, my soul made that look fine to me. Their request stands in 7:138. Tantawi states an aim: to have the Children of Israel leave the worship of Allah for the calf. So a soul may adorn a handful, an opportunity, or a whole plan.",
+            "bn": "ঠিক কোন জিনিসটা সুন্দর হয়ে দেখা দিয়েছিল? সা'দী কথাটা কাজের মধ্যেই রাখেন: মাটি তুলে নেব, তারপর ছুড়ে দেব, এরপর যা হওয়ার তা হলো। কুরতুবী একে জুড়ে দেন লোকদের চাওয়ার সঙ্গে। তাঁর ব্যাখ্যায় সামিরী মূসা (আঃ)-কে বলছে: তারা যখন আপনার কাছে একজন ইলাহ বানিয়ে দেওয়ার আবদার করল, আমার মন সেটাকেই আমার কাছে সুন্দর করে তুলল। সেই আবদার আছে ৭:১৩৮ আয়াতে। তানতাভী উদ্দেশ্যটাও বলেন: বনী ইসরাঈল যেন আল্লাহর ইবাদত ছেড়ে বাছুরের ইবাদত ধরে। তাই মন যা সাজায় তা হতে পারে হাতের এক মুঠো, একটা সুযোগ, কিংবা গোটা একটা পরিকল্পনা।"
+          },
+          {
+            "en": "The Qur'an uses this verb in other places too. Ya'qub (AS) says it to his sons over a bloodstained shirt (12:18), and 47:25 says it of Satan. In those verses someone else names what is happening. Here the man says it about himself: he knows where the deed came from. Yet the verse records no request for forgiveness beside the admission, while the people who had followed the calf did ask for mercy (7:149). To know the cause of a wrong is not yet to turn back from it.",
+            "bn": "ক্রিয়াটি কুরআনে আরও জায়গায় আছে। রক্তমাখা জামা সামনে রেখে ইয়াকূব (আঃ) ছেলেদের এ কথাই বলেন (১২:১৮), আর ৪৭:২৫ আয়াতে তা বলা হয়েছে শয়তানের ব্যাপারে। সেখানে কী ঘটছে তা বলে দেয় অন্য কেউ। এখানে মানুষটি বলছে নিজের সম্পর্কেই। কাজটা কোথা থেকে এসেছে, সে জানে। তবু স্বীকারোক্তির পাশে আয়াতে ক্ষমা চাওয়ার কোনো কথা নেই। অথচ বাছুরের পেছনে যাওয়া লোকেরা রহমত চেয়েছিল (৭:১৪৯)। অন্যায়ের কারণ জানা মানেই তা থেকে ফিরে আসা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rare Sight Is Not Guidance",
+          "bn": "দুর্লভ দৃষ্টি মানেই হেদায়েত নয়"
+        },
+        "p": [
+          {
+            "en": "This must be said plainly. The verse reports what one man said about one deed in a story of the past. It licenses nothing against any living person or community, of any people or faith, and his name is not a label to fix on someone we disagree with. Nor does it invite anyone to look for hidden powers in dust. The Muyassar, which tells of the handful, calls the calf that came of it an affliction and a test.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি অতীতের এক কাহিনিতে একজন মানুষের একটি কাজ নিয়ে তার নিজের কথা জানায়। যে জাতি বা ধর্মেরই হোক, কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। যার সঙ্গে মত মেলে না, তার গায়ে সেঁটে দেওয়ার জন্যও এই নাম নয়। ধুলামাটিতে গোপন ক্ষমতা খুঁজতেও এ আয়াত কাউকে ডাকে না। মুঠোর কথা মুয়াসসারেও আছে, আর তা থেকে আসা বাছুরকে সে বলে বিপদ ও ফিতনা।"
+          },
+          {
+            "en": "What remains is a warning about the claim I saw what they did not see. It may even be true. A person can notice more, read more, or understand faster than everyone nearby, and still use it to lead them away from Allah. The Prophet ﷺ taught Abu Bakr (RA) words for morning, evening and bedtime that ask Allah's protection from the evil of one's own soul. At-Tirmidhi (3392) grades that narration hasan sahih. It is not about this verse, and its wording is given in the reflection on 12:106.",
+            "bn": "থেকে যায় একটা সতর্কতা, 'আমি দেখেছি যা ওরা দেখেনি' কথাটি নিয়ে। কথাটা সত্যও হতে পারে। কেউ আশপাশের সবার চেয়ে বেশি খেয়াল করতে পারে, বেশি পড়তে পারে, তাড়াতাড়ি বুঝতে পারে, আর তা দিয়েই তাদের আল্লাহর পথ থেকে সরিয়ে নিতে পারে। নবী ﷺ আবু বকর (রাঃ)-কে সকাল, সন্ধ্যা ও শোয়ার সময়ের জন্য কিছু কথা শিখিয়েছিলেন, যাতে নিজের নফসের অনিষ্ট থেকে আল্লাহর আশ্রয় চাওয়া হয়। তিরমিযী (৩৩৯২) বর্ণনাটিকে হাসান সহীহ বলেছেন। এটি এ আয়াত নিয়ে নয়, এর পুরো কথা আছে ১২:১০৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "So the verse leaves a habit to practise. When a plan begins to look beautiful, stop while it is still in the hand and ask who made it look so. Say the last line of the Samiri's answer first: is this my own soul dressing something up? Then show the plan to someone who fears Allah and has nothing to gain from it. And if the handful has already been thrown, do what his recorded answer does not do. Go on from I did it to forgive me, while there is still time to ask.",
+            "bn": "আয়াতটি তাই একটা অভ্যাস গড়তে বলে। কোনো পরিকল্পনা যখন সুন্দর লাগতে শুরু করে, জিনিসটা হাতে থাকতেই থামুন। জিজ্ঞেস করুন, একে এত সুন্দর করে দেখাচ্ছে কে? সামিরীর জবাবের শেষ কথাটা আগে বলুন: এ কি আমারই মন কিছু একটা সাজিয়ে দেখাচ্ছে? তারপর পরিকল্পনাটা এমন কাউকে দেখান, যিনি আল্লাহকে ভয় করেন আর যাঁর এতে কোনো লাভ নেই। আর মুঠো যদি ছোড়া হয়েই গিয়ে থাকে, তবে তার জবাবে যা নেই, আপনি তা করুন। 'আমি করেছি' থেকে এগিয়ে বলুন 'আমাকে ক্ষমা করুন', ক্ষমা চাওয়ার সময় থাকতে থাকতেই।"
+          }
+        ]
+      }
+    ]
+  },
   "20:97": {
     "sections": [
       {
