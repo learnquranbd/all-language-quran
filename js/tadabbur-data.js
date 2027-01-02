@@ -83695,6 +83695,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah wants no wrong for anyone, so trust His judgement when you are afraid or hurt, and clear your own heart of wanting wrong for others.",
     "lessonBn": "আল্লাহ কারও উপরই জুলুম চান না। তাই ভয় পেলে বা কষ্ট পেলে তাঁর বিচারের উপর ভরসা রাখুন, আর অন্যের ক্ষতি চাওয়া থেকে নিজের মনটাকেও পরিষ্কার রাখুন।"
+  },
+  "20:65": {
+    "reflectionEn": "Two sides stand facing each other, and the side that has come in a row speaks first. They call Musa (AS) by his name and hand him a choice: will you throw, or shall we be first? Heard one way, it is good manners. Heard another way, it is the ease of people sure of winning. I do not have to settle it to learn from it. I have offered people a choice out of respect, and I have offered one to show how little they worried me, and the words were almost the same. People could not tell the difference. Allah knew. What I can take from this moment is the plain thing that was done: before the contest began, Musa (AS) was given the choice.",
+    "reflectionBn": "দুই পক্ষ মুখোমুখি দাঁড়িয়ে। যারা সারি বেঁধে এসেছে, তারাই আগে মুখ খুলল। তারা মূসা (আঃ)-কে নাম ধরে ডাকল, আর বেছে নেওয়ার ভার তাঁর হাতে দিল: তুমি নিক্ষেপ করবে, নাকি আমরাই হব প্রথম? একভাবে শুনলে এটা সৌজন্য। আরেকভাবে শুনলে এটা জয় নিয়ে নিশ্চিন্ত মানুষের গা-ছাড়া ভাব। কোনটা ঠিক, তা মীমাংসা না করেও আমি এখান থেকে শিখতে পারি। কাউকে বেছে নিতে দিয়েছি সম্মান করে, আবার কাউকে দিয়েছি এটা দেখাতে যে তাকে নিয়ে আমার কোনো চিন্তা নেই। দুবারই কথাগুলো ছিল প্রায় একই। মানুষ তফাতটা ধরতে পারেনি, আল্লাহ জানতেন। এ মুহূর্ত থেকে আমি নিতে পারি সোজাসাপটা কাজটুকু: প্রতিযোগিতা শুরুর আগে মূসা (আঃ)-কে বেছে নিতে দেওয়া হয়েছিল।",
+    "pointsEn": [
+      "When I last said 'you go first', was I honouring the other person or showing how sure I was of myself?",
+      "Whose polite words have I decided were insincere, and what do I really know about their heart?",
+      "How do I speak of an opponent in private, and how do I speak when they are standing in front of me?",
+      "When someone brings me a doubt about faith, do I let them finish saying it before I answer?",
+      "Is there a small fairness I could offer today to someone I expect to disagree with?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন বলেছিলাম 'আপনিই আগে', তখন কি মানুষটিকে সম্মান করছিলাম, নাকি দেখাচ্ছিলাম নিজেকে নিয়ে আমি কত নিশ্চিত?",
+      "কার ভদ্র কথাকে আমি মেকি বলে ধরে নিয়েছি? তার মনের খবর আমি আসলে কতটুকু জানি?",
+      "আড়ালে প্রতিপক্ষকে নিয়ে আমি কীভাবে কথা বলি, আর সে সামনে দাঁড়ালে কীভাবে বলি?",
+      "কেউ দ্বীন নিয়ে সংশয়ের কথা তুললে, জবাব দেওয়ার আগে আমি কি তাকে কথাটা শেষ করতে দিই?",
+      "যার সঙ্গে আজ মতের অমিল হবে বলে জানি, তার প্রতি ছোট কোনো ইনসাফ কি আমি দেখাতে পারি?"
+    ],
+    "lessonEn": "Let the other side choose and speak before you press your own case; check that your courtesy is honest, and do not claim to know what lies behind theirs.",
+    "lessonBn": "নিজের যুক্তি চাপানোর আগে অন্য পক্ষকে বেছে নিতে ও বলতে দিন। নিজের সৌজন্যটা খাঁটি কি না দেখে নিন, আর তাদের সৌজন্যের পেছনে কী আছে তা জানার দাবি করবেন না।"
   }
 };
 

@@ -6583,6 +6583,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:65": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eleven Words Across the Field",
+          "bn": "মাঠের ওপার থেকে এগারো শব্দ"
+        },
+        "p": [
+          {
+            "en": "Qalu ya Musa imma an tulqiya wa-imma an nakuna awwala man alqa: they said, O Musa, either you throw, or we will be the first to throw. In 11 Arabic words the sorcerers turn and speak to Musa (AS) himself. In the private talk of 20:63 they had called him and Harun (AS) 'two sorcerers'. Now, to his face, they use his name. That contrast is this article's own observation. The commentators dwell more on other things: on what is left unsaid, and on the spirit in which such a choice was offered.",
+            "bn": "কালূ ইয়া মূসা ইম্মা আন তুলকিয়া ওয়া ইম্মা আন নাকূনা আওয়ালা মান আলকা: তারা বলল, হে মূসা, হয় তুমি নিক্ষেপ করবে, নয়তো আমরাই হব প্রথম নিক্ষেপকারী। ১১টি আরবি শব্দে যাদুকরেরা এবার সরাসরি মূসা (আঃ)-এর দিকে ফিরে কথা বলে। ২০:৬৩ আয়াতের গোপন আলাপে তারা তাঁকে আর হারূন (আঃ)-কে বলেছিল 'দুই যাদুকর'। এখন সামনে দাঁড়িয়ে তারা তাঁর নাম ধরে ডাকছে। এই তফাতটা এ লেখার নিজের লক্ষ করা। তাফসীরকারেরা বেশি কথা বলেন অন্য বিষয়ে: কোন কথা উহ্য রইল, আর এমন প্রস্তাব কোন মনোভাব থেকে এল।"
+          },
+          {
+            "en": "At-Tabari hears a gap before the sentence. The sorcerers resolved on their plan, came in a row, and then said this; the first two steps go unmentioned because the words themselves point to them. Ar-Razi says much the same: once the festival day and the order to come in a row had been mentioned (20:59 and 20:64), there was no need to add that they arrived. At-Tabari also lists here the reports of how many they were. The reflection on 20:66 sets those out.",
+            "bn": "বাক্যটির আগে তাবারী একটা ফাঁক দেখতে পান। যাদুকরেরা কৌশল পাকা করল, সারি বেঁধে এল, তারপর এ কথা বলল। প্রথম দুই ধাপের উল্লেখ নেই, কারণ কথা থেকেই তা বোঝা যায়। রাযীর কথাও প্রায় তাই: উৎসবের দিন আর সারি বেঁধে আসার নির্দেশ আগেই বলা হয়ে গেছে (২০:৫৯ ও ২০:৬৪), তাই তারা যে হাজির হলো তা আলাদা করে বলার দরকার পড়েনি। তাদের সংখ্যা নিয়ে বর্ণনাগুলোও তাবারী এখানেই আনেন। ২০:৬৬-এর আলোচনায় সেগুলো সাজানো আছে।"
+          },
+          {
+            "en": "Why speak of throwing at all? Because, says Abu Hayyan, they knew that Musa's (AS) sign lay in throwing down the staff. Al-Wahidi fills in the background: he had thrown it on the day he came in to Pharaoh, and when the sorcerers wanted to match him they said these words. So the contest was framed on the pattern of his sign. That last step is drawn here, not by the two commentators.",
+            "bn": "নিক্ষেপের কথাই বা উঠল কেন? আবু হাইয়ান বলেন, তারা জানত মূসা (আঃ)-এর নিদর্শন ছিল লাঠি নিক্ষেপে। পেছনের কথাটা ওয়াহিদী জুড়ে দেন: ফেরাউনের কাছে যেদিন তিনি ঢুকেছিলেন, সেদিনই লাঠি নিক্ষেপ করেছিলেন। যাদুকরেরা যখন তাঁর মোকাবিলা করতে চাইল, তখন এ কথা বলল। তার মানে প্রতিযোগিতার ছাঁচটা নেওয়া হলো তাঁরই নিদর্শন থেকে। শেষ এই কথাটুকু এ লেখার, ওই দুই তাফসীরকারের নয়।"
+          },
+          {
+            "en": "One thing needs saying before the readings begin. These are particular men in one story, brought by Pharaoh against a messenger of Allah, and the verse reports what they said. It licenses nothing against any living person or community. It gives no one a warrant to call an opponent a sorcerer, or to treat a stranger's politeness as a trick. And where a commentator below praises their manners, that is not praise of their craft, which 20:69 judges in its own words.",
+            "bn": "ব্যাখ্যাগুলোয় যাওয়ার আগে একটা কথা বলা দরকার। এরা একটি কাহিনির নির্দিষ্ট কিছু মানুষ, আল্লাহর এক রাসূলের বিরুদ্ধে ফেরাউন যাদের এনেছিল। আয়াত শুধু তাদের কথাটা জানায়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। প্রতিপক্ষকে যাদুকর বলার, কিংবা অচেনা কারও ভদ্রতাকে চালাকি ভাবার অধিকারও কাউকে দেয় না। আর নিচে কোনো তাফসীরকার তাদের আদবের প্রশংসা করলে তা তাদের বিদ্যার প্রশংসা নয়। সে বিদ্যার বিচার ২০:৬৯ নিজের ভাষায় করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb the Listener Supplies",
+          "bn": "যে ক্রিয়া শ্রোতা বসিয়ে নেন"
+        },
+        "p": [
+          {
+            "en": "Imma and wa-imma lay two courses side by side. Al-Farra', quoted by al-Wahidi, explains: choose one of these two things. At-Tabari puts it to Musa (AS) by name: choose, O Musa, one of these two, either you throw before us or we are the first to throw. As-Sam'ani begins with the bare word, choose. That verb is not in the verse. It is how they bring out the sense of an offer whose answer is left to him.",
+            "bn": "ইম্মা আর ওয়া ইম্মা পাশাপাশি দুটি পথ রাখে। ওয়াহিদীর উদ্ধৃতিতে ফাররা অর্থ করেন: এ দুই কাজের একটা বেছে নাও। তাবারী কথাটা মূসা (আঃ)-এর নাম ধরে বলেন: হে মূসা, এ দুটির একটা বেছে নাও, হয় আমাদের আগে তুমি নিক্ষেপ করো, নয়তো আমরাই প্রথম নিক্ষেপ করি। সামআনী শুরুই করেন একটিমাত্র শব্দে: বেছে নাও। ক্রিয়াটি আয়াতে নেই। এভাবেই তাঁরা ফুটিয়ে তোলেন যে এটা এক প্রস্তাব, আর জবাব তাঁর হাতে।"
+          },
+          {
+            "en": "The grammar follows the sense. At-Tabari reads both halves in the accusative, as things to be chosen, and allows the nominative as well, as a statement. Az-Zamakhshari gives the same pair: choose one of the two, or, the matter is your throwing or ours. Ibn 'Ashur, on the sister verse 7:115, asks what such a statement would tell anyone, since one side was bound to begin. The sentence, he answers, is not there to inform. It hands over a choice.",
+            "bn": "ব্যাকরণ চলে অর্থের পিছু পিছু। তাবারীর মতে দুই অংশই নসবের অবস্থায়, অর্থাৎ বেছে নেওয়ার বিষয়। রফা পড়াও চলে বলে তিনি মানেন, তখন সেটা হয় বিবৃতি। যামাখশারীও এই দুটিই বলেন: দুটির একটা বেছে নাও, অথবা, ব্যাপারটা হলো তোমার নিক্ষেপ নয়তো আমাদের। একই দৃশ্যের আরেক আয়াত ৭:১১৫-এর আলোচনায় ইবন আশূর প্রশ্ন তোলেন, এমন বিবৃতি কাকে কী জানাবে, এক পক্ষকে তো আগে শুরু করতেই হতো? তাঁর জবাব: বাক্যটা খবর দিতে আসেনি, এসেছে বেছে নেওয়ার ভার তুলে দিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Case for Good Manners",
+          "bn": "সৌজন্যের পক্ষে যাঁরা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's comment on the offer is a single line: they showed good manners towards Musa (AS), and that was the cause of their faith. Az-Zamakhshari spells the manners out. Giving him the choice was a fine courtesy, an act of humility, a lowering of the wing, and a sign that they were ready to deal fairly with him. It is, he says, as though Allah had inspired them to it.",
+            "bn": "প্রস্তাবটি নিয়ে কুরতুবীর মন্তব্য এক লাইনের: তারা মূসা (আঃ)-এর সঙ্গে আদব দেখিয়েছিল, আর সেটাই হলো তাদের ঈমানের কারণ। সেই আদবটা কী, যামাখশারী তা খুলে বলেন। তাঁকে বেছে নিতে দেওয়া ছিল সুন্দর সৌজন্য, বিনয়, ডানা নামিয়ে দেওয়া, আর এই ইশারা যে তারা তাঁর সঙ্গে ইনসাফ করতে রাজি। তাঁর ভাষায়, যেন আল্লাহই তাদের মনে এটা ঢেলে দিয়েছিলেন।"
+          },
+          {
+            "en": "On 7:115 he compares it to what people of a craft do when they meet: debaters before they plunge into argument, wrestlers before they take hold of each other. Al-Biqa'i, on that verse, calls it the custom of sensible opponents before a dispute begins. On ours he remarks that they open by calling out to him, because gentle speech with an opponent, if it does no good, does no harm.",
+            "bn": "৭:১১৫-এর আলোচনায় তিনি একে মেলান এক পেশার মানুষদের সঙ্গে, দেখা হলে যারা এমনটাই করে: তর্কে নামার আগে তার্কিকেরা, জাপটে ধরার আগে কুস্তিগিরেরা। সেই আয়াতে বিকাঈ একে বলেন বিবাদ শুরুর আগে বুদ্ধিমান প্রতিপক্ষদের রীতি। আর আমাদের আয়াতে তাঁর মন্তব্য, তারা শুরু করে তাঁকে ডাক দিয়ে, কারণ প্রতিপক্ষের সঙ্গে নরম কথায় লাভ না হলেও ক্ষতি নেই।"
+          },
+          {
+            "en": "Two more reasons are given. Ar-Razi points to the order of the words: they let him choose and also mentioned him first, and he counts this as good manners and humility. Abu as-Su'ud looks at what lay behind it: they had seen in him signs of goodness and a steady judgement. On this reading, men who had come to defeat a prophet still knew how to speak to him.",
+            "bn": "আরও দুটি কারণ পাওয়া যায়। রাযী দেখান কথার ক্রম: তারা তাঁকে বেছে নিতে দিল, আবার উল্লেখও করল তাঁকেই আগে। একে তিনি আদব ও বিনয় বলে গণ্য করেন। আবুস সুঊদ তাকান এর পেছনের দিকে: তারা তাঁর মধ্যে কল্যাণের লক্ষণ আর স্থির বিচারবুদ্ধি দেখেছিল। এ ব্যাখ্যায় যারা এক নবীকে হারাতে এসেছিল, তাঁর সঙ্গে কীভাবে কথা বলতে হয় তা তারা তখনো জানত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or the Ease of the Confident",
+          "bn": "নাকি আত্মবিশ্বাসীর ভঙ্গি"
+        },
+        "p": [
+          {
+            "en": "Others hear the same sentence differently. As-Sa'di says they gave him the choice while creating the impression that they were certain of overcoming him, whichever way it went. The Muyassar says nothing of the tone here, but on 7:115 it says they spoke out of arrogance and unconcern. Ibn 'Atiyya, also on 7:115, calls it the act of someone bold and sure of himself. For Tantawi it is a choice in which challenge and a hint of strength show through.",
+            "bn": "একই বাক্য অন্যরা শোনেন অন্যভাবে। সা'দী বলেন, তারা তাঁকে বেছে নিতে দিল এমন একটা ধারণা তৈরি করে যে, যেভাবেই হোক তাঁর উপর জয় তাদের নিশ্চিত। মুয়াসসার এখানে কথার সুর নিয়ে কিছু বলে না, তবে ৭:১১৫-এ বলে, তারা কথাটা বলেছিল অহংকার আর বেপরোয়া ভাব থেকে। ইবন আতিয়্যাও ৭:১১৫-এ একে বলেন নিজেকে নিয়ে নিশ্চিত, সাহস দেখানো মানুষের কাজ। তানতাবীর চোখে এ এমন এক প্রস্তাব, যার ভেতর থেকে চ্যালেঞ্জ আর শক্তির ইঙ্গিত উঁকি দেয়।"
+          },
+          {
+            "en": "Abu Hayyan argues the point. On 7:115 he quotes az-Zamakhshari and al-Qurtubi, then says that, as it appears to him, this was not a matter of manners at all. It was the boldness of people who knew their craft, trusted themselves and wished to seem already victorious. He recalls a scene between grammarians: when ar-Rashid brought Sibawayh and al-Kisa'i together, al-Farra' said to Sibawayh, will you ask and I answer, or shall I begin and you answer? That choice too, he says, was offered out of self-assurance.",
+            "bn": "আবু হাইয়ান এ নিয়ে যুক্তি দেন। ৭:১১৫-এ তিনি যামাখশারী আর কুরতুবীর কথা তুলে ধরে বলেন, তাঁর কাছে যা স্পষ্ট, এটা আদবের ব্যাপারই নয়। এ হলো সেইসব মানুষের সাহস দেখানো, যারা নিজের বিদ্যা চেনে, নিজের উপর ভরসা রাখে, আর আগেভাগেই বিজয়ী সাজতে চায়। তিনি ব্যাকরণবিদদের একটা দৃশ্য মনে করিয়ে দেন। রশীদ যখন সীবাওয়াইহ আর কিসাঈকে একসঙ্গে বসালেন, ফাররা সীবাওয়াইহকে বললেন, আপনি প্রশ্ন করবেন আর আমি জবাব দেব, নাকি আমি শুরু করব আর আপনি জবাব দেবেন? তাঁর মতে সেই প্রস্তাবও এসেছিল নিজের উপর আস্থা থেকে।"
+          },
+          {
+            "en": "Not everyone makes it one or the other. Abu as-Su'ud, having named manners, sets a second motive beside it: a show of toughness, to let it be seen that going first or second made no difference to them. Al-Alusi puts confidence first here and reports manners as something that 'is said'. The verse itself gives the words and not the tone. This article leaves both readings standing.",
+            "bn": "সবাই যে একটা বেছে নিয়ে অন্যটা ছাড়েন, তা নয়। আবুস সুঊদ আদবের কথা বলার পর পাশে আরেকটা উদ্দেশ্য রাখেন: দৃঢ়তা দেখানো, যেন সবাই দেখে যে আগে হোক বা পরে, তাদের কিছু আসে যায় না। আলূসী এখানে আগে আনেন আত্মবিশ্বাস, আর আদবের কথাটা আনেন 'বলা হয়' বলে। আয়াত আমাদের শব্দগুলো দেয়, সুরটা দেয় না। এ লেখা দুটি ব্যাখ্যাকেই নিজের জায়গায় থাকতে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Wanted the Opening Turn",
+          "bn": "প্রথম পালাটা কার চাওয়া"
+        },
+        "p": [
+          {
+            "en": "In 7:115 the same offer ends differently: or we will be the ones to throw, nahnu al-mulqin. Az-Zamakhshari and an-Nasafi notice that the pronoun is doubled for emphasis and the last word made definite, and conclude that they wished to throw before him. Ar-Razi says so too, and Ma'arif al-Qur'an finds that the mode of their sentence shows they wanted to start. On this view the offer was open, and a preference showed through it.",
+            "bn": "৭:১১৫-এ একই প্রস্তাবের শেষটা অন্যরকম: নয়তো আমরাই হব নিক্ষেপকারী, নাহনুল মুলকীন। যামাখশারী আর নাসাফী লক্ষ করেন, জোর দিতে সর্বনামটা দুবার এসেছে, আর শেষ শব্দটা করা হয়েছে নির্দিষ্ট। তা থেকে তাঁদের সিদ্ধান্ত, তারা তাঁর আগে নিক্ষেপ করতে চেয়েছিল। রাযীও তা-ই বলেন। মাআরিফুল কুরআনও বলে, তাদের বাক্যের ধরনেই বোঝা যায় তারা শুরু করতে চাইছিল। এ মতে প্রস্তাবটা খোলাই ছিল, শুধু ভেতরের ইচ্ছাটা একটু দেখা যাচ্ছিল।"
+          },
+          {
+            "en": "On the same verse Ibn 'Ashur disagrees. They meant to show that either order was the same to them, he says, and hinting at a wish would spoil that; the emphasis was there to make them loom larger in his eyes. Perhaps, he adds, they were also testing how sure Musa (AS) was of himself. And he explains why the turn mattered: in displays like theirs whoever begins has the advantage, because what comes first settles in people's minds.",
+            "bn": "একই আয়াতের আলোচনায় ইবন আশূর একমত নন। তাঁর কথা, তারা দেখাতে চেয়েছিল যে আগে-পরে তাদের কাছে সমান, আর ইচ্ছার ইশারা দিলে সেটা মাটি হয়ে যেত। জোরটা ছিল মূসা (আঃ)-এর চোখে নিজেদের বড় করে তুলতে। তিনি যোগ করেন, হয়তো তারা এটাও যাচাই করছিল যে মূসা (আঃ) নিজেকে নিয়ে কতটা নিশ্চিত। পালাটার দাম কেন ছিল, তা-ও তিনি বলেন: এ ধরনের প্রদর্শনীতে যে শুরু করে সে-ই সুবিধা পায়, কারণ আগে যা আসে তা মানুষের মনে বসে যায়।"
+          },
+          {
+            "en": "In Ta-Ha, he remarks, being first is stated outright in one of the two halves, so the choice is plainly about who begins. It is their half that has it. The word awwal, first, comes only when they speak of themselves; for the other half Ibn Kathir supplies it: you, first. Whether that placing lets a wish slip out, the verse does not say. Pointing to it is this article's own remark.",
+            "bn": "তিনি আরও বলেন, সূরা ত্ব-হায় প্রথম হওয়ার কথাটা দুই অংশের একটিতে খোলাখুলি এসেছে। তাই প্রস্তাবটা যে কে শুরু করবে তা নিয়ে, সেটা স্পষ্ট। শব্দটা আছে তাদের নিজেদের অংশে। আওয়াল, অর্থাৎ প্রথম, তারা বলে শুধু নিজেদের বেলায়। অন্য অংশে ইবন কাসীর তা বসিয়ে দেন: তুমি, আগে। শব্দটার এই অবস্থানে মনের ইচ্ছা বেরিয়ে এসেছে কি না, আয়াত তা বলে না। এদিকে নজর টানাটা এ লেখার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Courtesy, Then Faith",
+          "bn": "আগে সৌজন্য, পরে ঈমান"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi tied their manners to their faith. Ar-Razi says that Allah granted them faith through the blessing of that courtesy, and an-Nasafi that its blessing reached them. The prostration itself belongs to 20:70, and the reflection on 20:70 and 20:71 tells it. The link between the offer and the faith is these commentators' understanding; the verse does not state it. Abu Hayyan, who denies that it was manners at all, leaves no room for it.",
+            "bn": "কুরতুবী তাদের আদবকে জুড়েছেন তাদের ঈমানের সঙ্গে। রাযী বলেন, সেই আদবের বরকতে আল্লাহ তাদের ঈমান দান করেছেন। নাসাফী বলেন, এর বরকত তাদের কাছে পৌঁছেছিল। সিজদার ঘটনাটি ২০:৭০ আয়াতের, ২০:৭০ ও ২০:৭১-এর আলোচনায় তা বলা আছে। প্রস্তাব আর ঈমানের এই যোগসূত্র ওই তাফসীরকারদের বুঝ, আয়াতে তা বলা নেই। আবু হাইয়ান তো একে আদব বলেই মানেন না, তাই তাঁর ব্যাখ্যায় এই যোগের জায়গা থাকে না।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. A general one, not about the sorcerers, touches a similar hope. Hakim ibn Hizam (RA) asked the Prophet ﷺ about the good he used to do before Islam, and learned that he had entered Islam with that good still his. It speaks of what he kept, not of what brought him to faith. It is in Sahih al-Bukhari (1436), and the reflection on 90:17 gives the wording. Setting it beside this verse is this article's doing.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জোড়ে না। যাদুকরদের নিয়ে নয়, এমন একটি সাধারণ হাদীস কাছাকাছি এক আশার কথা বলে। হাকীম ইবন হিযাম (রাঃ) ইসলামের আগে করা নিজের ভালো কাজগুলো নিয়ে নবী ﷺ-কে জিজ্ঞেস করেছিলেন। তিনি জানলেন, সেই ভালোটুকু সঙ্গে নিয়েই তিনি ইসলামে এসেছেন। হাদীসটি বলে কী তাঁর সঙ্গে রয়ে গেল, কী তাঁকে ঈমানে আনল সে কথা নয়। এটি সহীহ বুখারীতে আছে (১৪৩৬), ৯০:১৭-এর আলোচনায় এর পুরো কথা পাবেন। এ আয়াতের পাশে একে রাখাটা এ লেখার কাজ।"
+          },
+          {
+            "en": "None of this turns politeness into a price that buys guidance. In ar-Razi's sentence it is Allah who gives the faith. What the comment does allow is a gentler thought about people who seem far from it: a decent act of theirs is not nothing, and nobody can say what Allah will bring out of it. That is offered here as a reflection, not as a ruling.",
+            "bn": "তাই বলে ভদ্রতা এমন কোনো দাম হয়ে যায় না, যা দিয়ে হেদায়েত কেনা চলে। রাযীর বাক্যেও ঈমান দেন আল্লাহ। তবে এ মন্তব্য ঈমান থেকে দূরে মনে হয় এমন মানুষদের নিয়ে একটু নরম করে ভাবতে দেয়। তাদের একটা ভালো আচরণ তুচ্ছ নয়, আর আল্লাহ তা থেকে কী বের করে আনবেন, কেউ বলতে পারে না। কথাটা এখানে ভাবনা হিসেবে বলা, বিধান হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearing a Doubt to Its End",
+          "bn": "সংশয়ের কথা শেষ পর্যন্ত শোনা"
+        },
+        "p": [
+          {
+            "en": "Musa's (AS) answer comes in the next verse, and the reflection on 20:66 gives the reasons found in Ibn Kathir and Ma'arif al-Qur'an. One remark belongs to the offer itself. Ar-Razi and az-Zamakhshari say here that he met manners with manners. Yet on 7:115 az-Zamakhshari explains the answer by how little he thought of their case and how sure he was of help from heaven. Al-Baydawi, there, leaves both open: generosity, or giving them no weight and being sure of his own case.",
+            "bn": "মূসা (আঃ)-এর জবাব আসে পরের আয়াতে। ইবন কাসীর আর মাআরিফুল কুরআনে এর যে কারণগুলো আছে, ২০:৬৬-এর আলোচনায় তা পাবেন। একটা কথা অবশ্য এই প্রস্তাবের সঙ্গেই যায়। রাযী আর যামাখশারী এখানে বলেন, তিনি আদবের জবাব দিয়েছেন আদব দিয়ে। অথচ ৭:১১৫-এ যামাখশারী জবাবটির ব্যাখ্যা দেন এভাবে: তাদের ব্যাপারটাকে তিনি গুরুত্বই দেননি, আর আসমানি সাহায্য নিয়ে ছিলেন নিশ্চিত। সেখানে বায়যাবী দুটি পথই খোলা রাখেন: উদারতা, অথবা তাদের গুরুত্ব না দেওয়া আর নিজের ব্যাপারে আস্থা।"
+          },
+          {
+            "en": "Ar-Razi also asks how the command to throw should be understood, coming from a prophet. Among his answers is a picture. Someone who holds the truth knows that another person carries a doubt, and that unless he asks for it to be stated as strongly as it can be, it will stay in that heart. So he asks to hear it in full, in order to answer it and remove its trace. Asking for that purpose, ar-Razi says, is allowed, and so it was here.",
+            "bn": "রাযী এ প্রশ্নও তোলেন: নিক্ষেপ করার কথাটা যখন একজন নবী বলেন, তখন তা কীভাবে বুঝতে হবে? তাঁর কয়েকটি জবাবের একটিতে আছে একটা ছবি। যিনি সত্যের উপর আছেন, তিনি জানেন আরেকজনের মনে একটা সংশয় আছে। যতটা জোরালোভাবে সম্ভব কথাটা বলতে না বললে তা সেই মনেই থেকে যাবে। তাই তিনি পুরোটা শুনতে চান, যাতে জবাব দিয়ে মন থেকে তার দাগ মুছে দিতে পারেন। রাযী বলেন, এই উদ্দেশ্যে শুনতে চাওয়া জায়েয, এখানেও ব্যাপারটা তেমনই।"
+          },
+          {
+            "en": "Ibn 'Ashur reaches a similar point on 7:115: here is evidence that a person may begin by setting out the objection, if he is confident of answering it. Each man attaches a condition. Ar-Razi's is the purpose, to clear the doubt away. Ibn 'Ashur's is the ability to do it. Neither is telling a person who has no answer to go looking for doubts.",
+            "bn": "৭:১১৫-এ ইবন আশূরও কাছাকাছি জায়গায় পৌঁছান: এখানে দলিল আছে যে আপত্তিটা আগে তুলে ধরে কথা শুরু করা যায়, যদি তা খণ্ডন করার আস্থা থাকে। দুজনেই শর্ত দেন। রাযীর শর্ত উদ্দেশ্য নিয়ে, সংশয়টা দূর করা। ইবন আশূরের শর্ত সামর্থ্য নিয়ে, তা পারা। যার কাছে জবাব নেই, তাকে সংশয় খুঁজে বেড়াতে এঁদের কেউ বলছেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Would You Like to Begin?",
+          "bn": "আপনি কি শুরু করবেন?"
+        },
+        "p": [
+          {
+            "en": "The disagreement is useful in itself. Careful readers looked at one sentence, and some heard courtesy while others heard pride. If they could differ over words the Qur'an has preserved, I should be slow to feel certain about the tone of a message, a relative's remark or a colleague's offer. Often I can see only what was done; here, Musa (AS) was given the choice. This is about tone, and it asks nobody to explain away real harm.",
+            "bn": "এই মতভেদ নিজেই কাজের জিনিস। যত্নশীল পাঠকেরা একটিই বাক্য দেখলেন, কেউ শুনলেন সৌজন্য, কেউ অহংকার। কুরআনের সংরক্ষিত কথা নিয়েই যদি তাঁদের মত আলাদা হয়, তবে কারও পাঠানো বার্তা, আত্মীয়ের মন্তব্য বা সহকর্মীর প্রস্তাবের সুর নিয়ে আমার এত তাড়াতাড়ি নিশ্চিত হওয়া সাজে না। অনেক সময় আমি দেখতে পাই শুধু কাজটুকু। এখানে সেটা হলো, মূসা (আঃ)-কে বেছে নিতে দেওয়া হয়েছিল। কথাটা শুধু সুর নিয়ে, এর জন্য সত্যিকারের ক্ষতিকে কারও উড়িয়ে দিতে হবে না।"
+          },
+          {
+            "en": "There is something to practise on both sides of such an offer. When I give someone the first word, I can check whether I am honouring them or displaying my ease. When it is given to me, I can take it at its best and answer it well. And in a disagreement at home, at work or about religion, I can ask early: would you like to begin, or shall I? It costs little, and the other person is heard.",
+            "bn": "এমন প্রস্তাবের দুই দিকেই চর্চা করার কিছু আছে। কাউকে আগে বলতে দিলে দেখে নিতে পারি, তাকে সম্মান করছি, নাকি নিজের নিশ্চিন্ত ভাবটা দেখাচ্ছি। আমাকে দেওয়া হলে সেটাকে ভালো অর্থে নিতে পারি, জবাবও দিতে পারি সুন্দর করে। আর ঘরে, কাজে বা দ্বীন নিয়ে মতের অমিল হলে শুরুতেই জিজ্ঞেস করা যায়: আপনি শুরু করবেন, নাকি আমি? এতে খরচ সামান্য, কিন্তু অন্য মানুষটির কথা শোনা হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "20:66": {
     "sections": [
       {
