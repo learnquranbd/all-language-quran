@@ -883,6 +883,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "71:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Question in Six Words",
+          "bn": "ছয় শব্দের এক প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Ma lakum la tarjuna li-llahi waqara: what is the matter with you, that you do not hope for waqar from Allah? The verse is six Arabic words, and all of them are one question. The speaker is Nuh (AS). He is telling his Lord what he said to his people, in the speech that opens at 71:10 with ask forgiveness of your Lord. Two words carry nearly everything the commentators discuss: tarjuna, from raja', which ordinarily means hope, and waqar, for which greatness is the commonest gloss but not the only one.",
+            "bn": "মা লাকুম লা তারজূনা লিল্লাহি ওয়াকারা: তোমাদের কী হলো যে তোমরা আল্লাহর জন্য কোনো ওয়াকারের আশা কর না? আরবিতে ছয়টি শব্দ, আর পুরোটাই একটি প্রশ্ন। প্রশ্ন করছেন নূহ (আঃ)। কওমকে তিনি কী বলেছিলেন, তা শোনাচ্ছেন নিজের রবকে। সে কথা শুরু হয়েছিল ৭১:১০ আয়াতে, রবের কাছে ক্ষমা চাওয়ার ডাক দিয়ে। তাফসীরকারদের প্রায় সব আলোচনা দুটি শব্দ ঘিরে। একটি তারজূনা, এসেছে আরবি 'রাজা' থেকে, যার সাধারণ অর্থ আশা। অন্যটি ওয়াকার। এর সবচেয়ে প্রচলিত ব্যাখ্যা মহত্ত্ব, তবে সেটাই একমাত্র ব্যাখ্যা নয়।"
+          },
+          {
+            "en": "Ibn Kathir marks a turn here. What came before, he says, was the station of calling by encouragement; then he turned them to being called by warning. The encouragement was forgiveness in 71:10, rain in 71:11, and wealth, children, gardens and rivers in 71:12, whose own reflection tells of them. Now no gift is named. The listeners are asked about themselves, and about how they regard the One whose gifts have just been listed for them.",
+            "bn": "ইবন কাসীর এখানে একটি মোড় দেখান। তাঁর কথায়, এতক্ষণ ছিল উৎসাহ দিয়ে ডাকার পর্ব, এবার তিনি তাদের ডাকলেন সতর্ক করে। উৎসাহের কথা ছিল ৭১:১০ আয়াতে মাগফিরাত, ৭১:১১ আয়াতে বৃষ্টি, আর ৭১:১২ আয়াতে ধনসম্পদ, সন্তান, বাগান ও নদী। সেগুলোর কথা ৭১:১২ আয়াতের তাদাব্বুরে আছে। এ আয়াতে কোনো দানের নাম নেই। এবার প্রশ্ন শ্রোতাদের নিজেদের নিয়ে: এইমাত্র যাঁর দানের কথা শুনল, তাঁকে তারা কী চোখে দেখে?"
+          },
+          {
+            "en": "Ma lakum, what is the matter with you, asks for a reason. Al-Qurtubi draws this out after the first reading he lists: what excuse do you have for leaving off the fear of Allah? No reply to it is recorded here. Nuh (AS) goes on instead to evidence: they were created in stages (71:14), and seven heavens were made in layers (71:15). Al-Qurtubi ends his note with the words, then he pointed them to that, and with them leads into the next verse.",
+            "bn": "মা লাকুম, তোমাদের কী হলো, কথাটা কারণ জানতে চায়। কুরতুবী প্রথম যে ব্যাখ্যাটি আনেন, তার পরেই এ সুরটা খুলে দেন: আল্লাহকে ভয় করা ছেড়ে দেওয়ার পক্ষে তোমাদের কী অজুহাত আছে? এ প্রশ্নের কোনো জবাব এখানে উল্লেখ করা হয়নি। নূহ (আঃ) এগিয়ে যান প্রমাণের দিকে। তাদের সৃষ্টি হয়েছে ধাপে ধাপে (৭১:১৪), আর সাতটি আসমান বানানো হয়েছে স্তরে স্তরে (৭১:১৫)। কুরতুবী আলোচনা শেষ করেন এই বলে: এরপর তিনি তাদের সেদিকে পথ দেখালেন। এ কথা দিয়েই তিনি পরের আয়াতে ঢোকেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Hope Stands for Fear",
+          "bn": "আশা শব্দে যদি ভয় বোঝায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari lists five groups of readings and then says which he holds closest to being right: why do you not fear greatness in Allah? His reason is a habit of speech. The Arabs, he says, may put raja' in the place of fear when a negation goes with it. His witness is a line by Abu Dhu'ayb about a man stung by bees, who did not hope for their sting, meaning that he did not fear it. This verse has just such a negation: la tarjuna.",
+            "bn": "তাবারী পাঁচ ধরনের ব্যাখ্যা সাজান, তারপর জানান কোনটি তাঁর কাছে সবচেয়ে সঠিক: তোমরা আল্লাহর মহত্ত্বকে ভয় কর না কেন? তাঁর যুক্তি আরবদের কথা বলার রীতি। তিনি বলেন, সঙ্গে 'না' থাকলে আরবরা কখনো কখনো ভয়ের জায়গায় রাজা শব্দটি বসায়। সাক্ষী হিসেবে আনেন কবি আবু যুআইবের একটি পঙ্‌ক্তি। সেখানে মৌমাছি এক লোককে হুল ফোটায়, আর সে সেই হুলের 'আশা করে না', মানে ভয় করে না। এ আয়াতেও ঠিক তেমন একটি 'না' আছে: লা তারজূনা।"
+          },
+          {
+            "en": "Others stand close to him. Al-Baghawi says raja' here has the sense of fear, and quotes al-Kalbi: you do not fear Allah as His greatness deserves. As-Sa'di says: you do not fear greatness in Allah, and Allah has no standing with you. The Muyassar asks why they do not fear Allah's greatness and authority. Al-Qurtubi puts this sense first in his list, introduced with it is said, and adds what there is to fear: His power to punish any of you.",
+            "bn": "আরও কয়েকজন তাঁর কাছাকাছি। বাগাভী বলেন, এখানে রাজা মানে ভয়, আর কালবীর কথা আনেন: আল্লাহর মহত্ত্ব যতটা দাবি করে, তোমরা তাঁকে ততটা ভয় কর না। সা'দী বলেন, তোমরা আল্লাহর মহত্ত্বকে ভয় কর না, তোমাদের কাছে আল্লাহর কোনো কদরই নেই। মুয়াসসারের প্রশ্ন, তোমরা আল্লাহর মহত্ত্ব আর ক্ষমতাকে ভয় কর না কেন? কুরতুবী তাঁর তালিকায় এ অর্থটিই আগে রাখেন, 'বলা হয়' কথাটি দিয়ে। ভয়টা কিসের, তাও বলেন: তোমাদের যে কাউকে শাস্তি দেওয়ার ক্ষমতা তাঁর আছে।"
+          },
+          {
+            "en": "Does this use need the negation? On 10:7, about those who do not hope for the meeting with Allah, al-Qurtubi records two answers without names. Some scholars said raja' takes the sense of fear only alongside a denial, and they cited this very verse. Others said it does so wherever the meaning points that way. The reflection on 4:104 follows that debate further. For 71:13 itself little hangs on it, since the denial is there in the wording.",
+            "bn": "এমন ব্যবহারের জন্য কি 'না' থাকতেই হবে? ১০:৭ আয়াতে তাদের কথা আছে যারা আল্লাহর সঙ্গে সাক্ষাতের আশা করে না। সেখানে কুরতুবী নাম না নিয়ে দুটি মত তুলে ধরেন। কোনো কোনো আলেমের মতে, সঙ্গে অস্বীকৃতি থাকলে তবেই রাজা ভয়ের অর্থ দেয়, আর তাঁরা প্রমাণ দেখান এই ৭১:১৩ আয়াতকেই। অন্যরা বলেন, অর্থ যেখানেই সেদিকে ইশারা করে, সেখানেই তা হতে পারে। ৪:১০৪ আয়াতের তাদাব্বুরে এ আলোচনা আরও দূর গেছে। ৭১:১৩ আয়াতের বেলায় এতে তেমন কিছু আটকায় না, কারণ 'না' শব্দটি এখানে আছেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Weight in Waqar",
+          "bn": "ওয়াকার শব্দের ভার"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi defines the second word in two short strokes: waqar is greatness, al-'azama, and tawqir is magnifying, at-ta'zim. Al-Baghawi says the same, and calls waqar a noun from tawqir. The family appears again in 48:9, in tuwaqqiruhu, which has its own reflection. At-Tabari explains tawqir there as magnifying, revering and honouring, and al-Qurtubi adds tarzin, treating as weighty. So Nuh's question comes close to asking what regard they have for Allah.",
+            "bn": "দ্বিতীয় শব্দটির সংজ্ঞা কুরতুবী দেন ছোট দুই কথায়: ওয়াকার মানে আযামাত বা মহত্ত্ব, আর তাওকীর মানে তাযীম, কাউকে বড় বলে মানা। বাগাভীও তা-ই বলেন, আর জানান ওয়াকার বিশেষ্যটি এসেছে তাওকীর থেকে। এই পরিবারের শব্দ আবার আসে ৪৮:৯ আয়াতে, তুওয়াক্কিরূহু। তার আলাদা তাদাব্বুর আছে। সেখানে তাবারী তাওকীরের অর্থ করেন তাযীম, শ্রদ্ধা ও সম্মান। কুরতুবী যোগ করেন তারযীন, অর্থাৎ ভারী বলে গণ্য করা। নূহ (আঃ)-এর প্রশ্নটা তাই অনেকটা মর্যাদা দেওয়ার প্রশ্ন: তোমাদের কাছে আল্লাহর কদর কতটুকু?"
+          },
+          {
+            "en": "Not everyone stops at greatness. At-Tabari reports from Ibn Zayd that waqar is obedience, and al-Qurtubi gives his sense as: why do you not render obedience to Allah? Ibn Bahr, in al-Qurtubi, hears firmness instead. He connects the word with 33:33, wa-qarna fi buyutikunna, which he takes as stay firm, and reads: why do you not affirm the oneness of Allah, that He is your God and you have no god but Him? The origin of that word in 33:33 is itself debated, as its reflection shows, and these senses are kept here beside greatness without ranking them.",
+            "bn": "সবাই মহত্ত্বে এসে থামেন না। তাবারী ইবন যায়দ থেকে বর্ণনা করেন, ওয়াকার মানে আনুগত্য। কুরতুবীর ভাষায় তাঁর কথাটা দাঁড়ায়: তোমরা আল্লাহর আনুগত্য কর না কেন? কুরতুবীর কিতাবে ইবন বাহর আবার শোনেন দৃঢ়তা। শব্দটিকে তিনি মেলান ৩৩:৩৩ আয়াতের ওয়া কারনা ফী বুয়ূতিকুন্নার সঙ্গে, যার অর্থ তিনি করেন স্থির থাকো। তাঁর ব্যাখ্যা: তোমরা আল্লাহর একত্ব সাব্যস্ত কর না কেন, যে তিনিই তোমাদের ইলাহ, তিনি ছাড়া তোমাদের আর কোনো ইলাহ নেই? ৩৩:৩৩ আয়াতের ওই শব্দটি কোথা থেকে এল, তা নিয়েও মতভেদ আছে। সেখানকার তাদাব্বুরে তা বলা আছে। মহত্ত্বের পাশে এ অর্থগুলোও এখানে রাখা হলো, কোনোটিকে আগে-পিছে না করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Companion, Several Wordings",
+          "bn": "একজন সাহাবী, কয়েক রকম ভাষা"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Abbas (RA) is quoted on this verse in more than one wording. At-Tabari has three reports from him. In one he gives a single word for waqar: greatness. In another, through Sa'id ibn Jubayr, he says: why do you not magnify Allah as His greatness deserves? In a third: why do you not know any greatness in Allah? Al-Qurtubi and al-Baghawi also have from him, you do not see any greatness in Allah. And al-Qurtubi brings one more through Sa'id: why do you not fear punishment from Allah and hope for reward from Him?",
+            "bn": "এ আয়াতে ইবন আব্বাস (রাঃ)-এর কথা একাধিক ভাষায় এসেছে। তাবারী তাঁর কাছ থেকে তিনটি বর্ণনা আনেন। একটিতে ওয়াকারের অর্থ মাত্র এক শব্দে: মহত্ত্ব। সাঈদ ইবন জুবাইরের সূত্রে আরেকটিতে: তোমরা আল্লাহকে তাঁর মহত্ত্বের হক অনুযায়ী বড় বলে মান না কেন? তৃতীয়টিতে: তোমরা আল্লাহর কোনো মহত্ত্ব জান না কেন? কুরতুবী ও বাগাভী তাঁর আরেকটি কথাও আনেন: তোমরা আল্লাহর কোনো মহত্ত্ব দেখ না। আর সাঈদের সূত্রেই কুরতুবী আনেন আরও একটি: তোমরা আল্লাহর শাস্তিকে ভয় কর না কেন, আর তাঁর কাছে সওয়াবের আশা কর না কেন?"
+          },
+          {
+            "en": "Set side by side, these are not one sentence repeated. Greatness may go unseen; it may be seen and not understood; it may be known and still not honoured. That ordering is ours. Ibn Kathir ties one of the wordings to fear. He quotes Ibn 'Abbas (RA), you do not magnify Allah as His greatness deserves, and explains: that is, you do not fear His might and His retribution. In that line the missing reverence and the missing fear are a single lack.",
+            "bn": "পাশাপাশি রাখলে বোঝা যায়, এগুলো একই বাক্যের পুনরাবৃত্তি নয়। মহত্ত্ব কারও চোখে না-ও পড়তে পারে। চোখে পড়লেও বোঝা না-ও হতে পারে। আবার জেনেও কেউ তার সম্মান না-ও করতে পারে। এভাবে সাজানোটা আমাদের নিজেদের। ইবন কাসীর এর একটি কথাকে ভয়ের সঙ্গে জুড়ে দেন। তিনি ইবন আব্বাস (রাঃ)-এর কথা আনেন, তোমরা আল্লাহকে তাঁর মহত্ত্বের হক অনুযায়ী বড় বলে মান না। তারপর ব্যাখ্যা করেন: অর্থাৎ তোমরা তাঁর পাকড়াও আর প্রতিশোধকে ভয় কর না। এ কথায় সম্মান না থাকা আর ভয় না থাকা একই অভাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Minding His Greatness",
+          "bn": "তাঁর মহত্ত্বের পরোয়া না করা"
+        },
+        "p": [
+          {
+            "en": "Mujahid too is quoted in more than one way. At-Tabari reports from him, you do not see any greatness in Allah. But three other reports from Mujahid use a different verb, to mind or to care. In one of them he says: you do not mind the greatness of your Lord; and the same report adds that raja' is both desire and dread. Al-Qurtubi gives the not minding from Mujahid and from ad-Dahhak. On this hearing the word holds hope and fear together, and the people in question feel neither.",
+            "bn": "মুজাহিদের কথাও এসেছে একাধিকভাবে। তাবারী তাঁর কাছ থেকে আনেন: তোমরা আল্লাহর কোনো মহত্ত্ব দেখ না। তবে মুজাহিদের আরও তিনটি বর্ণনায় ক্রিয়াটা আলাদা, তার অর্থ পরোয়া করা। একটিতে তিনি বলেন, তোমরা তোমাদের রবের মহত্ত্বের পরোয়া কর না। সেই বর্ণনাতেই আছে, রাজা মানে একসঙ্গে চাওয়া আর ভয়। পরোয়া না করার অর্থটি কুরতুবী আনেন মুজাহিদ আর দাহহাক দুজনের কাছ থেকে। এভাবে শুনলে একই শব্দে আশা আর ভয় দুটোই থাকে, আর যাদের প্রশ্ন করা হচ্ছে তাদের মনে এর কোনোটিই নেই।"
+          },
+          {
+            "en": "Al-Qurtubi adds a note on dialect from Qutrub: this is a usage of the Hijaz, and Hudhayl, Khuza'a and Mudar say lam arju, literally I did not hope, for lam ubali, I did not care. Taken so, the question is put to a shrug. The name of Allah is spoken, and nothing in the listener moves. The words are ours, but the verb Mujahid chose leads there: a person can reach this state without ever having decided anything against his Lord.",
+            "bn": "কুরতুবী এখানে কুতরুবের কাছ থেকে ভাষার একটি তথ্য যোগ করেন। এটি হিজাযের বাগরীতি। হুযাইল, খুযাআ ও মুদার গোত্রের লোকেরা বলে লাম আরজু, শাব্দিক অর্থে 'আমি আশা করিনি', আর বোঝায় লাম উবালি, 'আমি পরোয়া করিনি'। এভাবে নিলে প্রশ্নটা করা হচ্ছে গা-ছাড়া এক মনকে। আল্লাহর নাম উচ্চারিত হলো, অথচ শ্রোতার ভেতরে কিছুই নড়ল না। কথাটা আমাদের, তবে মুজাহিদের বেছে নেওয়া ক্রিয়া সেদিকেই নিয়ে যায়। রবের বিরুদ্ধে সচেতনভাবে কোনো সিদ্ধান্ত না নিয়েও মানুষ এ অবস্থায় পৌঁছে যেতে পারে।"
+          },
+          {
+            "en": "The same negated verb stands in 78:27, innahum kanu la yarjuna hisaba: they used not to hope for a reckoning. At-Tabari reads it as he reads this verse, as not fearing, and brings Qatada for it. From Mujahid he again brings the verb of not caring. Ibn Zayd takes it as not believing in the Raising or the Reckoning, and asks how anyone could hope for a reckoning who is not sure he will live again. One verse speaks of Allah's greatness, the other of His account.",
+            "bn": "এই একই 'না'-যুক্ত ক্রিয়া আছে ৭৮:২৭ আয়াতে, ইন্নাহুম কানূ লা ইয়ারজূনা হিসাবা: তারা কোনো হিসাবের আশা করত না। তাবারী সেখানেও এ আয়াতের মতো অর্থ করেন ভয় না করা, আর পক্ষে আনেন কাতাদার কথা। মুজাহিদের কাছ থেকে আবার আসে পরোয়া না করার ক্রিয়াটি। ইবন যায়দের মতে এর অর্থ, তারা পুনরুত্থান আর হিসাবে বিশ্বাস করত না। তাঁর প্রশ্ন, আবার জীবিত হবে বলেই যার দৃঢ় বিশ্বাস নেই, সে হিসাবের আশা করবে কীভাবে? এক আয়াতে কথা আল্লাহর মহত্ত্ব নিয়ে, অন্যটিতে তাঁর হিসাব নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Readings That Keep Hope",
+          "bn": "যে ব্যাখ্যায় আশা আশাই থাকে"
+        },
+        "p": [
+          {
+            "en": "Some early voices leave hope in the verb. Al-Qurtubi quotes Sa'id ibn Jubayr, Abu al-'Aliya and 'Ata' ibn Abi Rabah together: why do you not hope for reward from Allah, nor fear punishment from Him? Qatada, in two chains in at-Tabari, hears waqar as 'aqiba, an outcome: you do not hope for an outcome from Allah. Al-Qurtubi offers a way to fill that out, saying it is as if the meaning were the outcome of faith.",
+            "bn": "আগের যুগের কয়েকজন ক্রিয়াটিতে আশার অর্থ রেখে দেন। কুরতুবী সাঈদ ইবন জুবাইর, আবুল আলিয়া ও আতা ইবন আবী রাবাহর কথা একসঙ্গে আনেন: তোমরা আল্লাহর কাছে সওয়াবের আশা কর না কেন, আর তাঁর শাস্তিকে ভয় কর না কেন? তাবারীর দুটি সনদে কাতাদা ওয়াকারের অর্থ করেন আকিবাত, মানে পরিণাম: তোমরা আল্লাহর কাছে কোনো পরিণামের আশা কর না। কুরতুবী কথাটা একটু ভরাট করেন। তাঁর মতে এখানে যেন ঈমানের পরিণাম বোঝানো হয়েছে।"
+          },
+          {
+            "en": "Ibn Kaysan, in both al-Qurtubi and al-Baghawi, joins hope and reverence in one sentence: why do you not hope, in worshipping Allah, that He will reward you with good for your honouring Him? Here waqar is something the servant offers, and hope looks to how it will be received. Al-Hasan leaves both words aside and names the fault itself: you do not recognise any right of Allah's, and you do not thank Him for any favour.",
+            "bn": "ইবন কাইসান একটি বাক্যে আশা আর সম্মান দুটোকেই জুড়ে দেন। কুরতুবী ও বাগাভী দুজনেই তাঁর কথা এনেছেন: আল্লাহর ইবাদত করে তোমরা কেন এ আশা রাখ না যে, তাঁকে সম্মান করার বদলে তিনি তোমাদের ভালো প্রতিদান দেবেন? এখানে ওয়াকার বান্দার দেওয়া সম্মান, আর আশা সেই সম্মান কবুল হওয়ার দিকে তাকিয়ে থাকে। হাসান দুটি শব্দই পাশে রেখে সোজা দোষটার নাম নেন: তোমরা আল্লাহর কোনো হক চেন না, তাঁর কোনো নিয়ামতের শুকরিয়াও আদায় কর না।"
+          },
+          {
+            "en": "These readings fit the verses just before, though that remark is ours. People had been offered forgiveness, rain, children and rivers, and were then asked why they looked to Allah for nothing. The reading of fear fits the place as well, since Ibn Kathir hears warning begin here. At-Tabari sets Qatada's view down and prefers fear; al-Qurtubi gives the views in turn and declares for none. This reflection leaves the matter where they left it.",
+            "bn": "ঠিক আগের আয়াতগুলোর সঙ্গে এ ব্যাখ্যাগুলো মানিয়ে যায়, তবে এ মন্তব্য আমাদের। মানুষগুলোকে শোনানো হলো মাগফিরাত, বৃষ্টি, সন্তান আর নদীর কথা। তারপরই প্রশ্ন, আল্লাহর কাছে তোমাদের কোনো আশাই নেই কেন? ভয়ের অর্থটিও এ জায়গায় খাপ খায়, কারণ ইবন কাসীর সতর্ক করার শুরুটা শোনেন এখান থেকেই। তাবারী কাতাদার মত লিখে রাখেন, তবে বেছে নেন ভয়ের অর্থ। কুরতুবী একের পর এক মত আনেন, কোনোটির পক্ষে রায় দেন না। এ আলোচনাও বিষয়টিকে সেখানেই রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bow, and Magnify Him",
+          "bn": "রুকুতে রবকে বড় বলে মানা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also records, without a name: why do you not declare Allah to be One? For whoever has magnified Him, the view goes, has declared Him One. We find the link in the surah too: in 71:23 the same people urge one another never to leave their gods. On 22:74, they have not valued Allah as He deserves, al-Qurtubi's gloss is close to the wording heard here from Ibn 'Abbas (RA): they did not magnify Him as His greatness deserves, in that they made these idols partners to Him.",
+            "bn": "নাম না নিয়ে কুরতুবী আরও একটি মত আনেন: তোমরা আল্লাহকে এক বলে মান না কেন? এ মতের যুক্তি, যে আল্লাহকে বড় বলে মেনেছে, সে তাঁকে এক বলেও মেনেছে। আমাদের চোখে সূরার ভেতরেও এ যোগসূত্র দেখা যায়। ৭১:২৩ আয়াতে এই লোকেরাই একে অন্যকে বলে, নিজেদের উপাস্যদের কখনো ছেড়ো না। ২২:৭৪ আয়াতে আছে, তারা আল্লাহর যথাযোগ্য কদর করেনি। সেখানে কুরতুবীর ব্যাখ্যা ইবন আব্বাস (রাঃ)-এর এখানকার কথার খুব কাছাকাছি: তারা তাঁকে তাঁর মহত্ত্বের হক অনুযায়ী বড় বলে মানেনি, কারণ এই মূর্তিগুলোকে তারা তাঁর শরীক বানিয়েছে।"
+          },
+          {
+            "en": "A general narration, not attached to this verse, touches its theme. In Sahih Muslim (479), from Ibn 'Abbas (RA), the Prophet ﷺ drew his curtain aside, saw people in rows behind Abu Bakr (RA), and said: \"Nothing remains of the glad tidings of apostlehood, except good visions which a Muslim sees or someone is made to see for him. And see that I have been forbidden to recite the Qur'an in the state of bowing and prostration. So far as Ruk'u is concerned, extol in it the Great and Glorious Lord, and while prostrating yourselves be earnest in supplication, for it is fitting that your supplications should be answered.\"",
+            "bn": "একটি সাধারণ হাদীস এ আয়াতের সঙ্গে যুক্ত নয়, তবে এর বিষয়টিকে ছুঁয়ে যায়। সহীহ মুসলিমে (৪৭৯) ইবন আব্বাস (রাঃ) থেকে বর্ণিত, নবী ﷺ পর্দা সরিয়ে দেখলেন, মানুষ আবু বকর (রাঃ)-এর পেছনে কাতারবদ্ধ। তিনি বললেন: \"হে মানুষ, নবুওয়াতের সুসংবাদের মধ্যে নেক স্বপ্ন ছাড়া আর কিছু বাকি নেই, যা মুসলিম দেখে বা তার জন্য দেখা হয়। শোনো, রুকু বা সিজদারত অবস্থায় কুরআন পড়তে আমাকে নিষেধ করা হয়েছে। রুকুতে তোমরা মহান ও পরাক্রমশালী রবের বড়ত্ব বর্ণনা করো, আর সিজদায় দোয়ায় সর্বাত্মক চেষ্টা করো, কারণ তা তোমাদের জন্য কবুল হওয়ার উপযুক্ত।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Only his words are given, for their theme and not as a ruling on prayer; the reflection on 96:19 takes up their ending. The published English has extol; the Arabic verb is 'azzimu, from ta'zim, the very word by which al-Qurtubi and al-Baghawi explain tawqir. The link to Nuh's question is ours, and no commentary read here attaches a hadith or an occasion of revelation to the verse. Still, it gives a worshipper somewhere to begin. Each bowing is a moment set apart for giving Allah His greatness. The reflection on 36:82 tells of a night when the Prophet's ﷺ own bowing lasted as long as his standing.",
+            "bn": "এখানে শুধু নবী ﷺ-এর কথাটুকু দেওয়া হলো, বিষয়বস্তুর জন্য, নামাযের কোনো বিধান হিসেবে নয়। কথাটির শেষ অংশ নিয়ে আলোচনা আছে ৯৬:১৯ আয়াতের তাদাব্বুরে। হাদীসটির আরবি ক্রিয়া আযযিমূ, এসেছে তাযীম থেকে। ঠিক এই শব্দ দিয়েই কুরতুবী ও বাগাভী তাওকীরের অর্থ করেছেন। নূহ (আঃ)-এর প্রশ্নের সঙ্গে এ যোগসূত্র আমাদের নিজেদের। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে হাদীস বা নাযিলের উপলক্ষ জুড়ে দেয়নি। তবু নামাযী এখান থেকে একটা শুরু পান। প্রতিটি রুকু আল্লাহকে বড় বলে মানার জন্য আলাদা করে রাখা একটু সময়। ৩৬:৮২ আয়াতের তাদাব্বুরে এমন এক রাতের কথা আছে, যে রাতে নবী ﷺ-এর রুকু ছিল তাঁর দাঁড়ানোর সমান লম্বা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked Then, Heard Now",
+          "bn": "তখনকার প্রশ্ন, আজকের শ্রোতা"
+        },
+        "p": [
+          {
+            "en": "The question was put by a prophet to his own people, whose end is told in 71:25. The verse describes what he said to them, and it licenses nothing against any living person or community. No one may turn it on a neighbour, since no one can measure the awe or the hope in another heart. Nuh (AS) asked it as someone who had called them night and day (71:5), so that Allah might forgive them (71:7).",
+            "bn": "প্রশ্নটি এক নবী করেছিলেন তাঁর নিজের কওমকে। তাদের পরিণতির কথা আছে ৭১:২৫ আয়াতে। তিনি তাদের কী বলেছিলেন, আয়াতটি তার বর্ণনা দেয়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার বা বলার অনুমতি এতে নেই। এ আয়াত তুলে প্রতিবেশীর দিকে আঙুল তোলাও চলে না, কারণ অন্যের অন্তরে কতটা ভয় বা আশা আছে তা কেউ মাপতে পারে না। নূহ (আঃ) এ প্রশ্ন করেছিলেন সেই মানুষ হিসেবে, যিনি রাতদিন তাদের ডেকেছেন (৭১:৫), যাতে আল্লাহ তাদের ক্ষমা করেন (৭১:৭)।"
+          },
+          {
+            "en": "Turned inward, the readings become questions one can use. Is there something I would not do before a person I respect, and do before Allah without a second thought? That is the reading of fear. Has His name become a sound I no longer notice? That is the reading of not minding. Do I worship without expecting good from Him? That is the reading of hope. No one has to choose among the commentators to be helped by all three.",
+            "bn": "নিজের দিকে ফেরালে ব্যাখ্যাগুলো কাজে লাগানোর মতো প্রশ্ন হয়ে ওঠে। এমন কিছু কি আছে, যা সম্মানিত কোনো মানুষের সামনে আমি করতাম না, অথচ আল্লাহর সামনে দুবার না ভেবেই করি? এ হলো ভয়ের ব্যাখ্যা। তাঁর নাম কি আমার কাছে এমন এক শব্দ হয়ে গেছে, যা আর খেয়ালই করি না? এ হলো পরোয়া না করার ব্যাখ্যা। আমি কি ইবাদত করি, অথচ তাঁর কাছে ভালো কিছুর আশা রাখি না? এ হলো আশার ব্যাখ্যা। তিনটি থেকেই উপকার পেতে হলে তাফসীরকারদের কোনো একজনকে বেছে নিতে হয় না।"
+          }
+        ]
+      }
+    ]
+  },
   "71:14": {
     "sections": [
       {

@@ -80419,6 +80419,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not rest your heart on a wrong, however small the lean or useful the person. Being near it against your will is not leaning. Put your weight on Allah.",
     "lessonBn": "মানুষটা যত কাজেরই হোক, ঝোঁকটা যত সামান্যই হোক, অন্যায়ের উপর মনের ভর রাখবেন না। নিরুপায় হয়ে কাছে থাকা ঝুঁকে পড়া নয়। ভর রাখুন আল্লাহর উপর।"
+  },
+  "71:13": {
+    "reflectionEn": "Nuh (AS) has just spoken to his people of rain, wealth, children, gardens and rivers. Then the speech turns into a question: what is the matter with you, that you do not hope for waqar from Allah? Many explain waqar as greatness. Some hear fear in the verb: why does His greatness not move you to awe? Some hear indifference: why do you not mind it? Others keep the hope: why do you not look to Him for good? The readings differ, and each one finds me somewhere. It is easy to want what He gives and hardly think of who He is. When I next raise my hands to ask, will I notice whom I am asking?",
+    "reflectionBn": "নূহ (আঃ) এতক্ষণ তাঁর কওমকে শুনিয়েছেন বৃষ্টি, ধনসম্পদ, সন্তান, বাগান আর নদীর কথা। এরপর কথা মোড় নেয় এক প্রশ্নে: তোমাদের কী হলো যে তোমরা আল্লাহর জন্য কোনো ওয়াকারের আশা কর না? অনেকে ওয়াকারের অর্থ করেন মহত্ত্ব। কেউ ক্রিয়াটিতে শোনেন ভয়: তাঁর মহত্ত্ব তোমাদের মনে ভয় ও সম্মান জাগায় না কেন? কেউ শোনেন উদাসীনতা: তোমরা এর পরোয়া কর না কেন? আবার কেউ আশাকে আশাই রাখেন: তাঁর কাছে ভালো কিছুর আশা কর না কেন? ব্যাখ্যা আলাদা, তবু প্রতিটিই আমাকে কোথাও না কোথাও ধরে ফেলে। তিনি যা দেন তা চাওয়া সহজ, তিনি কে সে কথা খুব একটা মনে আসে না। এরপর যখন দোয়ায় হাত তুলব, আমি কি খেয়াল করব কার কাছে চাইছি?",
+    "pointsEn": [
+      "Whose opinion of me carries more weight in my day than what Allah thinks of me, and how did it come to be so?",
+      "When I hear Allah's name in the middle of an ordinary hour, does anything in me change, or does it pass by like any other word?",
+      "Which is weaker in me right now, my fear of displeasing Allah or my hope of good from Him, and what would strengthen it?",
+      "Do I thank Allah for what He gives while forgetting that He has a right over how I use it?",
+      "If someone watched only the way I pray, what would they learn about how great I believe Allah to be?"
+    ],
+    "pointsBn": [
+      "আল্লাহ আমাকে কীভাবে দেখছেন, তার চেয়ে কার মতামত আমার দিনটাকে বেশি নাড়া দেয়? ব্যাপারটা এমন হলো কী করে?",
+      "সাধারণ কোনো মুহূর্তে আল্লাহর নাম কানে এলে আমার ভেতরে কি কিছু বদলায়, নাকি আর দশটা শব্দের মতো পাশ কাটিয়ে চলে যায়?",
+      "এখন আমার মধ্যে কোনটা বেশি দুর্বল, আল্লাহকে নারাজ করার ভয়, নাকি তাঁর কাছে ভালো কিছুর আশা? কী করলে সেটা মজবুত হবে?",
+      "আল্লাহর দেওয়া জিনিসের জন্য শুকরিয়া জানাই ঠিকই, কিন্তু সেগুলো কীভাবে ব্যবহার করব সে ব্যাপারে তাঁর যে হক আছে, তা কি ভুলে থাকি?",
+      "কেউ যদি শুধু আমার নামায পড়াটুকু দেখত, আল্লাহকে আমি কত বড় মানি, সে সম্পর্কে সে কী বুঝত?"
+    ],
+    "lessonEn": "Give Allah the weight He is due in your heart: hold Him in awe, hope for good from Him, and never let His greatness become something you no longer notice.",
+    "lessonBn": "অন্তরে আল্লাহকে তাঁর প্রাপ্য মর্যাদা দিন। তাঁকে ভয় ও সম্মান করুন, তাঁর কাছেই ভালো কিছুর আশা রাখুন, আর তাঁর মহত্ত্ব যেন কখনো আপনার নজর এড়িয়ে না যায়।"
   }
 };
 
