@@ -3323,6 +3323,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:32": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Objection About Timing",
+          "bn": "আপত্তি নাযিলের ধরন নিয়ে"
+        },
+        "p": [
+          {
+            "en": "In 25:30 the Messenger ﷺ tells his Lord that his people have treated the Qur'an as a thing abandoned, and 25:31 comforts him. Now the objection turns to the Book itself. Ma'arif al-Qur'an notes that the run of objections which began early in the surah is still going on; 25:7 and 25:8 had asked about his food, an angel and a treasure. This one has nothing to say against what the Qur'an teaches. It is about the manner of its coming. Nine Arabic words report the complaint, and six carry the answer.",
+            "bn": "২৫:৩০ আয়াতে রাসূল ﷺ তাঁর রবকে জানান, তাঁর কওম এ কুরআনকে পরিত্যক্ত বানিয়ে রেখেছে। ২৫:৩১ আয়াত তাঁকে সান্ত্বনা দেয়। এবার আপত্তি ওঠে খোদ কিতাব নিয়ে। মাআরিফুল কুরআন ধরিয়ে দেয়, সূরার শুরুর দিকে আপত্তির যে ধারা চালু হয়েছিল, তা এখনো চলছে। ২৫:৭ ও ২৫:৮ আয়াতে কথা উঠেছিল তাঁর খাওয়া-দাওয়া, ফেরেশতা আর ধনভান্ডার নিয়ে। কিন্তু এবারের আপত্তিতে কুরআনের শিক্ষার বিরুদ্ধে একটি কথাও নেই। আপত্তি শুধু তা কীভাবে এল, তা নিয়ে। আরবিতে নয়টি শব্দে অভিযোগের বিবরণ, আর ছয়টি শব্দে জবাব।"
+          },
+          {
+            "en": "Lawla nuzzila 'alayhi al-qur'anu jumlatan wahida: why was the Qur'an not sent down to him all at once? At-Tabari explains lawla here as halla, the word for 'why not', and fills in the comparison: as the Torah was sent down to Musa (AS) all at once. Ibn Kathir hears in it their many objections and their stubbornness, and talk about what was not their concern. As-Sa'di counts it among the proposals that their own selves suggested to them. On these readings it is less a question than a condition.",
+            "bn": "লাওলা নুযযিলা আলাইহিল কুরআনু জুমলাতাঁও ওয়াহিদাহ: তাঁর উপর পুরো কুরআন একবারে নাযিল হলো না কেন? তাবারী বলেন, এখানে লাওলা মানে হাল্লা, অর্থাৎ 'কেন নয়'। উহ্য তুলনাটাও তিনি বলে দেন: যেমন মূসা (আঃ)-এর উপর তাওরাত একবারে নাযিল হয়েছিল। ইবন কাসীর এতে দেখেন তাদের আপত্তির বাহুল্য আর জেদ, এমন বিষয়ে কথা বলা যা তাদের মাথাব্যথাই নয়। সা'দীর মতে এ তাদের সেসব আবদারের একটি, যা তাদের নিজেদের মনই তাদের জুগিয়ে দিত। এসব ব্যাখ্যায় কথাটা যতটা না প্রশ্ন, তার চেয়ে বেশি শর্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Quraysh, or Another Group?",
+          "bn": "কুরাইশ, নাকি অন্য কেউ?"
+        },
+        "p": [
+          {
+            "en": "Who said it? The verse says only alladhina kafaru, those who disbelieved. Al-Qurtubi records two views. The first is that they were the disbelievers of Quraysh, and he gives it from Ibn 'Abbas (RA). The second, which he leaves without a name, is that they were Jews who saw the Qur'an coming down in parts and asked why it had not come at once, like the Torah to Musa (AS), the Injil to 'Isa (AS) and the Zabur to Dawud (AS). He does not choose between them. At-Tabari identifies no group, and says only that they disbelieved in Allah.",
+            "bn": "কথাটা কাদের? আয়াত শুধু বলে আল্লাযীনা কাফারূ, যারা কুফরী করেছে। কুরতুবী দুটি মত উল্লেখ করেন। প্রথম মতে তারা কুরাইশের কাফিররা, আর এ মত তিনি আনেন ইবন আব্বাস (রাঃ) থেকে। দ্বিতীয় মতটি কার, তা তিনি বলেননি। সে মতে তারা ছিল ইহুদি। কুরআন ভাগে ভাগে নাযিল হতে দেখে তারা বলেছিল, এটা একবারে এল না কেন, যেমন তাওরাত এসেছিল মূসা (আঃ)-এর উপর, ইনজীল ঈসা (আঃ)-এর উপর আর যাবূর দাঊদ (আঃ)-এর উপর। কুরতুবী কোনো মতকে এগিয়ে রাখেননি। তাবারী কোনো দলের নামই নেননি, শুধু বলেছেন তারা আল্লাহকে অস্বীকার করত।"
+          },
+          {
+            "en": "So the speakers stay partly unidentified, and the lesson does not need them named. The verse describes certain people who used the pace of revelation as a reason to refuse it, and the answer they were given. It licenses nothing against any living person or community, whichever of the two views is held. Nor does it make every question about how the Qur'an came down an act of denial. Al-Qurtubi raises much the same question in his own commentary, as a later section shows, and he raises it in order to understand.",
+            "bn": "কথাটা ঠিক কারা বলেছিল, তা তাই পুরোপুরি স্থির হয় না, আর শিক্ষার জন্য তার দরকারও নেই। আয়াতটি এমন কিছু মানুষের কথা বলে, যারা নাযিলের ধীর গতিকে অস্বীকারের অজুহাত বানিয়েছিল। সঙ্গে বলে তাদের কী জবাব দেওয়া হলো। দুই মতের যেটিই ধরা হোক, কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। কুরআন কীভাবে নাযিল হলো, এ প্রশ্ন তুললেই কেউ অস্বীকারকারী হয়ে যায় না। কুরতুবী নিজেও তাঁর তাফসীরে প্রায় একই প্রশ্ন তোলেন, সামনে তা দেখা যাবে। তিনি তোলেন বোঝার জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent to an Unlettered Prophet",
+          "bn": "উম্মী নবীর উপর নাযিল"
+        },
+        "p": [
+          {
+            "en": "The comparison with the earlier Books gets a direct reply from al-Baghawi and al-Qurtubi. Those Books, they say, came down to prophets who wrote and read, while the Qur'an came down to an unlettered prophet; al-Baghawi adds, who does not write and does not read. Both give two further reasons. The Qur'an contains the abrogating and the abrogated, and it contains answers to people who asked about things. So it was divided, they conclude, to be easier for the Messenger ﷺ to retain and easier for whoever acts on it.",
+            "bn": "আগের কিতাবগুলোর সঙ্গে তুলনার সোজা জবাব দেন বাগাভী ও কুরতুবী। তাঁরা বলেন, সেসব কিতাব নাযিল হয়েছিল এমন নবীদের উপর, যাঁরা লিখতেন ও পড়তেন। আর কুরআন নাযিল হয়েছে উম্মী নবীর উপর। বাগাভী কথাটা খুলে বলেন: যিনি লেখেন না, পড়েনও না। দুজনেই আরও দুটি কারণ দেন। কুরআনে নাসিখ ও মানসূখ আছে, মানে রহিতকারী ও রহিত বিধান। আবার মানুষ নানা বিষয়ে যা জানতে চেয়েছিল, তার জবাবও আছে। তাঁদের সিদ্ধান্ত, তাই একে ভাগ করে দেওয়া হলো, যাতে রাসূল ﷺ-এর পক্ষে মনে রাখা আর আমলকারীর পক্ষে মানা সহজ হয়।"
+          },
+          {
+            "en": "As-Sa'di meets the objection with a question of his own: what harm is there in its coming down this way? He answers that this way is more complete and better. The praise belongs to the manner suited to this Book and this Messenger, and it takes nothing from the scriptures before it. Ibn Kathir, making the same comparison, names the Torah, the Injil and the Zabur among the divine Books. What the objectors held up as a shortcoming, the commentators read as a fit between the Book and the one who received it.",
+            "bn": "সা'দী আপত্তির মুখে পাল্টা প্রশ্ন রাখেন: এভাবে নাযিল হলে ক্ষতিটা কী? তারপর নিজেই বলেন, এভাবে আসাটাই বেশি পূর্ণ, বেশি সুন্দর। এ প্রশংসা সেই ধরনটির, যা এই কিতাব আর এই রাসূলের সঙ্গে মানানসই। এতে আগের কিতাবগুলোর মর্যাদা একটুও কমে না। একই তুলনা করতে গিয়ে ইবন কাসীর তাওরাত, ইনজীল ও যাবূরকে আল্লাহর নাযিল করা কিতাব বলেই উল্লেখ করেন। আপত্তিকারীরা যাকে ঘাটতি ভেবেছিল, তাফসীরকারেরা সেখানে দেখেন মিল: কিতাব যেমন, যিনি তা পেলেন তাঁর জন্য তেমনই উপযোগী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Word Is Kadhalika?",
+          "bn": "'কাযালিকা' কার মুখের কথা?"
+        },
+        "p": [
+          {
+            "en": "One small word stands between the objection and the answer: kadhalika, thus. Most of the commentaries read here give it to Allah. At-Tabari fills it out: Our sending it down to you verse after verse, one thing after another, is so that We may make your heart firm by it. Al-Baghawi has: thus I did. As-Sa'di and the Muyassar have: thus We sent it down in parts. Read this way, the word grants the very fact the objectors pointed at. Yes, it came in portions, and it came so on purpose.",
+            "bn": "আপত্তি আর জবাবের মাঝখানে ছোট্ট একটা শব্দ: কাযালিকা, মানে এভাবেই। এখানে দেখা বেশির ভাগ তাফসীর শব্দটিকে আল্লাহর কথা হিসেবে পড়ে। তাবারী কথাটা পূর্ণ করে বলেন: আপনার উপর আয়াতের পর আয়াত, একটু একটু করে আমি তা নাযিল করেছি, যাতে এর দ্বারা আপনার হৃদয় মজবুত করি। বাগাভীর ভাষায়: এভাবেই আমি করেছি। সা'দী ও মুয়াসসারের ভাষায়: এভাবেই আমি তা ভাগে ভাগে নাযিল করেছি। এ পাঠে আপত্তিকারীরা যা দেখিয়েছিল, শব্দটি তা মেনেই নেয়। হ্যাঁ, তা অংশে অংশে এসেছে, আর ইচ্ছা করেই এভাবে পাঠানো হয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi reports another possibility. It was said that kadhalika belongs to the idolaters' speech: why was it not sent down to him all at once, like that, meaning like the Torah and the Injil? The reader would then pause after kadhalika and begin again at 'so that We may make your heart firm'. Or he may pause before it, and it opens the reply. Al-Qurtubi quotes Ibn al-Anbari, who calls the first, the pause after kadhalika, better and finer, and says the second has come in the transmitted tafsir, in a report from Ibn 'Abbas (RA).",
+            "bn": "কুরতুবী আরেকটি সম্ভাবনার কথা জানান। বলা হয়েছে, কাযালিকা মুশরিকদের কথারই অংশ: তাঁর উপর তা একবারে নাযিল হলো না কেন, ওভাবে, মানে তাওরাত ও ইনজীলের মতো? তাহলে পাঠক থামবেন কাযালিকার পরে, আবার শুরু করবেন 'যাতে এর দ্বারা আপনার হৃদয় মজবুত করি' থেকে। আবার শব্দটির আগেও থামা যায়, তখন জবাব শুরু হয় এ শব্দ দিয়েই। কুরতুবী ইবনুল আনবারীর কথা আনেন। তাঁর মতে প্রথমটি, অর্থাৎ কাযালিকার পরে থামা, বেশি ভালো, বেশি সুন্দর। আর দ্বিতীয়টি এসেছে বর্ণিত তাফসীরে, ইবন আব্বাস (রাঃ)-এর এক বর্ণনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Firmness, One Passage at a Time",
+          "bn": "একেক অংশে হৃদয়ের দৃঢ়তা"
+        },
+        "p": [
+          {
+            "en": "Li-nuthabbita bihi fu'adak: so that We may make your heart firm by it. At-Tabari glosses: to make sound by it the resolve of your heart and the certainty of your soul, and to give you courage by it. He relays two explanations of how. Ibn 'Abbas (RA) said that a verse would come down, and when Allah's Prophet knew it another would come, to teach him the Book by heart and make his heart firm. Ibn Jurayj said it came as an answer to what they said, so that he would know that Allah answers them with the truth.",
+            "bn": "লিনুসাব্বিতা বিহী ফুআদাক: যাতে এর দ্বারা আমি আপনার হৃদয়কে মজবুত করি। তাবারীর ব্যাখ্যায়, যাতে এর দ্বারা আপনার অন্তরের সংকল্প ও মনের ইয়াকীন সুদৃঢ় করি, আপনাকে সাহস জোগাই। কীভাবে, সে বিষয়ে তিনি দুটি ব্যাখ্যা আনেন। ইবন আব্বাস (রাঃ) বলেন, একটি আয়াত নাযিল হতো। আল্লাহর নবী তা শিখে নিলে নামত আরেকটি। এভাবে আল্লাহ তাঁকে কিতাব মুখস্থ শেখাতেন, তাঁর হৃদয় মজবুত করতেন। ইবন জুরাইজ বলেন, কুরআন নাযিল হতো তাদের কথার জবাব হয়ে, যাতে তিনি জানেন যে আল্লাহ সত্য দিয়ে তাদের জবাব দেন।"
+          },
+          {
+            "en": "As-Sa'di looks at the moment of need. Each time something came down, the Prophet ﷺ grew in calm and steadiness, above all when causes of distress arose; a passage that comes with the event, he says, lands far more deeply than words sent earlier and recalled when the event arrives. Ma'arif al-Qur'an lists three helps: memorising was made easy, comfort came with each hurt or objection, and the prompt reply was itself a confirmation of Allah's support. Ibn Kathir widens the circle and speaks of the hearts of the believers being made firm.",
+            "bn": "সা'দী তাকান প্রয়োজনের মুহূর্তটির দিকে। যখনই কুরআনের কিছু নাযিল হতো, নবী ﷺ-এর প্রশান্তি ও দৃঢ়তা বেড়ে যেত, বিশেষ করে দুশ্চিন্তার কোনো কারণ দেখা দিলে। তিনি বলেন, ঘটনার সঙ্গে সঙ্গে যা নাযিল হয়, তা অনেক গভীরে গিয়ে লাগে। আগে নাযিল হওয়া কথা পরে মনে করলে ততটা লাগে না। মাআরিফুল কুরআন তিনটি সহায়তার কথা বলে: মুখস্থ রাখা সহজ হলো, প্রতিটি কষ্ট বা আপত্তির সময় সান্ত্বনা এল, আর তাৎক্ষণিক জবাবই হয়ে উঠল আল্লাহর সাহায্যের নিশ্চয়তা। ইবন কাসীর পরিধি বাড়িয়ে বলেন মুমিনদের হৃদয় মজবুত করার কথা।"
+          },
+          {
+            "en": "These are words of increase. As-Sa'di says the Prophet ﷺ grew in calm; al-Qurtubi says each new revelation added strength of heart to him. None of these commentaries takes the clause as blame, or as a sign of anything lacking in him. It tells us how his Lord cared for him. The same phrase about his heart comes in 11:120, where the accounts of earlier messengers do the strengthening, and the reflection on that verse gathers the glosses. Here it is the spacing of the Book that does it.",
+            "bn": "এখানে সবার কথাই বৃদ্ধির কথা। সা'দী বলেন, নবী ﷺ-এর প্রশান্তি বেড়ে যেত। কুরতুবী বলেন, প্রতিটি নতুন ওহী তাঁর অন্তরের শক্তি আরও বাড়িয়ে দিত। এসব তাফসীরের কোনোটিই বাক্যটিকে তিরস্কার হিসেবে নেয় না, তাঁর মধ্যে কোনো ঘাটতির ইঙ্গিতও এতে দেখে না। রব তাঁর কেমন যত্ন নিয়েছেন, বাক্যটি সেটাই জানায়। তাঁর হৃদয় মজবুত করার এ কথা ১১:১২০ আয়াতেও আছে। সেখানে কাজটি করে আগের রাসূলদের কাহিনি, আর ব্যাখ্যাগুলো জড়ো করা আছে ওই আয়াতের আলোচনায়। এখানে কাজটি করে কিতাবের অংশে অংশে আসা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Could It Have Come at Once?",
+          "bn": "একবারে কি আসতে পারত না?"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi presses the question a step further. Suppose someone says: why was it not sent down all together and preserved in him, since that is within Allah's power? He grants the premise. It is in the power of Allah to teach him the Book in a single instant. But He did not do so, al-Qurtubi writes, and no one can object to Him in His judgement; and the wisdom of it has already been explained. Power was never the issue. Allah chose the slower way for a reason that He then states in the verse.",
+            "bn": "কুরতুবী প্রশ্নটিকে আরও এক ধাপ এগিয়ে নেন। কেউ যদি বলে, কুরআন একসঙ্গে নাযিল করে তাঁর মনে গেঁথে দেওয়া হলো না কেন, তা তো আল্লাহর ক্ষমতার মধ্যেই ছিল? কুরতুবী গোড়ার কথাটা মেনে নেন। এক মুহূর্তে তাঁকে কিতাব শিখিয়ে দেওয়া আল্লাহর ক্ষমতার মধ্যেই। কিন্তু তিনি তা করেননি, আর তাঁর ফয়সালায় আপত্তি তোলার কেউ নেই। এর হিকমত কী, তা তো আগেই বলা হয়েছে। ক্ষমতার প্রশ্ন এখানে ছিলই না। আল্লাহ ধীর পথটিই বেছে নিয়েছেন, আর কেন নিয়েছেন তা আয়াতেই বলে দিয়েছেন।"
+          },
+          {
+            "en": "How long did the slower way take? Ibn Kathir says twenty-three years, according to events and the rulings people needed. Al-Hasan, in at-Tabari, says about twenty. Ibn Jurayj counts by age: the Qur'an began to come to him at forty, and he died at sixty-two or sixty-three. The reflection on 17:106 compares the figures more fully, while the reflection on 97:1 takes up the reports of an earlier descent to the lowest heaven. On any count, a generation of believers received this Book while living the life it spoke to.",
+            "bn": "এই ধীর পথে কত সময় লেগেছিল? ইবন কাসীর বলেন তেইশ বছর, ঘটনা আর মানুষের প্রয়োজনীয় বিধান অনুযায়ী। তাবারীর বর্ণনায় হাসান বলেন, প্রায় বিশ বছর। ইবন জুরাইজ হিসাব করেন বয়স ধরে: চল্লিশ বছর বয়সে তাঁর উপর কুরআন নাযিল শুরু হয়, আর তিনি ইন্তেকাল করেন বাষট্টি বা তেষট্টি বছর বয়সে। সংখ্যাগুলোর বিস্তারিত তুলনা আছে ১৭:১০৬ আয়াতের আলোচনায়। আর এর আগে নিকটতম আসমানে নাযিলের বর্ণনাগুলো আছে ৯৭:১ আয়াতের আলোচনায়। হিসাব যেটিই হোক, এক প্রজন্মের মুমিন কিতাবটি পেয়েছেন সেই জীবনের ভেতরেই, যে জীবন নিয়ে তা কথা বলছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tartil: Spaced, or Made Clear",
+          "bn": "তারতীল: থেমে থেমে, না স্পষ্ট করে"
+        },
+        "p": [
+          {
+            "en": "Wa-rattalnahu tartila closes the verse, and the early explanations fall into two groups. The first hears spacing. Ibrahim an-Nakha'i said it came down in separate parts; al-Hasan, a verse, two verses, several verses, in answer to them; Mujahid, in al-Baghawi, one part on the heels of another. In al-Qurtubi's report Ibn 'Abbas (RA) says, one thing after another. At-Tabari follows this line: We taught it to you one thing after another until you memorised it. As-Sa'di says, We took you through it by degrees.",
+            "bn": "আয়াতের শেষ কথা ওয়া রাত্তালনাহু তারতীলা। এর প্রাচীন ব্যাখ্যাগুলো দুই ভাগে পড়ে। প্রথম ভাগে জোর বিরতির উপর। ইবরাহীম নাখাঈ বলেন, তা আলাদা আলাদা অংশে নাযিল হয়েছে। হাসান বলেন, এক আয়াত, দুই আয়াত, কয়েক আয়াত করে, তাদের জবাব হিসেবে। বাগাভীর বর্ণনায় মুজাহিদ বলেন, এক অংশের পিছু পিছু আরেক অংশ। কুরতুবীর আনা বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, একটার পর একটা। তাবারীও এ পথেই হাঁটেন: আমি আপনাকে একটু একটু করে তা শিখিয়েছি, যতক্ষণ না আপনি মুখস্থ করেছেন। সা'দী বলেন, আমি আপনাকে ধাপে ধাপে এর ভেতর দিয়ে এগিয়ে নিয়েছি।"
+          },
+          {
+            "en": "The second group hears clarity. At-Tabari gives it as what others said, and quotes Ibn Zayd: We explained it fully; he then recited the command in 73:4, recite the Qur'an with tartil. Al-Baghawi has Ibn 'Abbas (RA) say, We made it clear, and as-Suddi, We set it out in detail. Qatada stands on both sides: made clear, in Ibn Kathir; divided verse by verse, in al-Baghawi. Al-Baghawi's own definition joins the two: tartil is making clear, with ease and deliberation. The reflection on 73:1 to 73:6 treats tartil as a command to the reciter.",
+            "bn": "দ্বিতীয় ভাগে জোর স্পষ্টতার উপর। তাবারী একে অন্যদের মত হিসেবে আনেন, আর ইবন যায়দের কথা উদ্ধৃত করেন: আমি এর পূর্ণ ব্যাখ্যা দিয়েছি। এরপর ইবন যায়দ ৭৩:৪ আয়াতের হুকুমটি পড়েন, কুরআন পড়ুন তারতীলের সঙ্গে। বাগাভীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, আমি তা স্পষ্ট করেছি। সুদ্দী বলেন, আমি তা বিস্তারিত বলেছি। কাতাদার নাম আছে দুই দিকেই: ইবন কাসীরে স্পষ্ট করা, বাগাভীতে আয়াতের পর আয়াত করে ভাগ করা। বাগাভীর নিজের সংজ্ঞা দুটোকে মেলায়: তারতীল হলো ধীরে সুস্থে, থেমে থেমে স্পষ্ট করা। পাঠকের প্রতি হুকুম হিসেবে তারতীলের কথা আছে ৭৩:১ থেকে ৭৩:৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How He Gave It Back",
+          "bn": "যেভাবে তিনি তা পড়তেন"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a saying of the Prophet ﷺ to this verse. A general narration in Sahih Muslim (733), not tied to it, uses the verb of the closing phrase for the Prophet's ﷺ own recitation. Hafsa (RA) reported: \"Never did I see the Messenger of Allah (ﷺ) observing supererogatory prayer sitting till one year before his death when he would observe Nafl prayer in a sitting position, and he would recite the Surah (of the Qur'an) in such a slow-measured tone (that duration of its recital) became more lengthy than the one longer than this.\"",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি। সহীহ মুসলিমের (৭৩৩) একটি সাধারণ বর্ণনা আছে, যা এ আয়াত নিয়ে নয়। তবে আয়াতের শেষ কথার ক্রিয়াটিই সেখানে এসেছে নবী ﷺ-এর নিজের তিলাওয়াত বোঝাতে। হাফসা (রাঃ) বলেন: \"আমি রাসূলুল্লাহ ﷺ-কে কখনো বসে নফল নামায পড়তে দেখিনি, তাঁর ইন্তেকালের এক বছর আগ পর্যন্ত। এরপর তিনি বসে নফল পড়তেন। আর তিনি সূরা পড়তেন তারতীলের সঙ্গে, এমনকি তা তার চেয়ে লম্বা সূরার চেয়েও লম্বা হয়ে যেত।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The Arabic for that slow measure is fa-yurattiluha, from the same root as rattalnahu and tartil. Setting these side by side is this article's own step, not a commentator's, but it is a fitting one. The Book was given to him in measure, and near the end of his life, when he prayed sitting, he was still reciting it in measure. A short surah was not hurried because it was short. He gave it room until it lasted longer than surahs that are longer than it.",
+            "bn": "এই ধীর তিলাওয়াতের জন্য আরবিতে আছে ফাইউরাত্তিলুহা। রাত্তালনাহু আর তারতীলও এসেছে একই ধাতু থেকে। এভাবে পাশাপাশি রাখা এ লেখার নিজের কাজ, কোনো তাফসীরকারের নয়, তবে মিলটা সুন্দর। কিতাব তাঁকে দেওয়া হয়েছিল ধীরে, থেমে থেমে। জীবনের শেষ দিকে যখন তিনি বসে নামায পড়ছেন, তখনও তিনি তা ধীরে, থেমে থেমেই পড়ছেন। সূরা ছোট বলে তাড়াহুড়া করেননি। এতটা সময় দিয়েছেন যে, তা লম্বা সূরার চেয়েও বেশি সময় নিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Living With Today's Portion",
+          "bn": "আজকের অংশটুকু নিয়ে চলা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends on what all this shows: Allah's care for His Book and for His Messenger ﷺ, since He made its coming follow the Messenger's circumstances and the good of his religion. We hold the whole Qur'an between two covers, which the first believers did not for many years. Yet a heart still takes things in by degrees. Ibn 'Abbas's (RA) picture is one any learner can copy: one verse, known well, and then the next.",
+            "bn": "সা'দী শেষে বলেন, এ সবকিছু দেখিয়ে দেয় আল্লাহ তাঁর কিতাব আর তাঁর রাসূল ﷺ-এর কত যত্ন নিয়েছেন। কারণ কিতাবের নাযিলকে তিনি চালিয়েছেন রাসূলের অবস্থা আর তাঁর দ্বীনি কল্যাণ অনুসারে। আমাদের হাতে আজ দুই মলাটের ভেতর পুরো কুরআন। প্রথম যুগের মুমিনরা বহু বছর তা এভাবে পাননি। তবু মন আজও নেয় একটু একটু করেই। ইবন আব্বাস (রাঃ) যে ছবি এঁকেছেন, যেকোনো শিক্ষার্থী তা অনুসরণ করতে পারে: একটি আয়াত ভালো করে শেখা, তারপর পরেরটি।"
+          },
+          {
+            "en": "So take a portion you can keep. Learn it, pray with it, and let it meet whatever this week brings. When grief or worry comes, go back to the passage you already know and read it slowly, as something given for a hard hour. And when help or an answer seems late, remember that here the measured pace was part of the kindness. The next verse, 25:33, goes on to promise an answer for whatever they bring; its own reflection takes that up.",
+            "bn": "তাই ততটুকু নিন, যতটুকু ধরে রাখতে পারবেন। শিখুন, নামাযে পড়ুন, এ সপ্তাহে যা-ই সামনে আসুক তার মুখোমুখি হোন সেটুকু সঙ্গে নিয়ে। দুঃখ বা দুশ্চিন্তা এলে জানা অংশটিতেই ফিরে যান, ধীরে পড়ুন, কঠিন সময়ের জন্য দেওয়া কিছু মনে করে। সাহায্য বা জবাব আসতে দেরি মনে হলে মনে রাখুন, এখানে সময় নেওয়াটা ছিল দয়ারই অংশ। পরের আয়াত ২৫:৩৩ প্রতিশ্রুতি দেয়, তারা যা-ই আনুক, তার জবাব আসবে। সে কথা আছে ওই আয়াতের নিজস্ব আলোচনায়।"
+          }
+        ]
+      }
+    ]
+  },
   "25:33": {
     "sections": [
       {

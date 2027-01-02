@@ -79521,6 +79521,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your deeds choose your company, so stop wronging others, put right what you have done, and stay close to people who would hold you back from wrong.",
     "lessonBn": "আপনার কাজই আপনার সঙ্গী ঠিক করে দেয়। তাই অন্যায় ছাড়ুন, যা করে ফেলেছেন তা শুধরে নিন, আর তাদের কাছে থাকুন যারা আপনাকে অন্যায় থেকে টেনে ধরবে।"
+  },
+  "25:32": {
+    "reflectionEn": "They asked why the whole Qur'an had not come down to him in one piece. The question sounds reasonable until you notice what it misses: a Book may come slowly because someone is being looked after. A passage came, was learned and lived with, and then another came. When a day was hard, words arrived for that day. Allah gives the reason Himself: so that We may make your heart firm by it. I like things finished. I want the whole change by next week and the whole answer tonight, and I read slowness as refusal. This verse lets me think again. Perhaps the portion I was given today is the right size, and my task is to take it in before I ask for more.",
+    "reflectionBn": "তারা জানতে চেয়েছিল, গোটা কুরআন তাঁর উপর একবারে নাযিল হলো না কেন। শুনতে প্রশ্নটা মন্দ লাগে না। কিন্তু একটা কথা তাতে বাদ পড়ে যায়: কিতাব ধীরে আসতে পারে, কারণ যাঁর কাছে আসছে তাঁর যত্ন নেওয়া হচ্ছে। এক অংশ নাযিল হয়েছে, তা শেখা হয়েছে, জীবনে মিশেছে, তারপর এসেছে পরের অংশ। কোনো দিন কঠিন হলে সেই দিনের জন্যই কথা নেমেছে। কারণটা আল্লাহ নিজেই বলে দেন: যাতে এর দ্বারা আমি আপনার হৃদয়কে মজবুত করি। আমি সবকিছু চটজলদি শেষ দেখতে চাই। আগামী সপ্তাহেই নিজেকে পুরো বদলে ফেলতে চাই, আজ রাতেই চাই সব প্রশ্নের জবাব। আর দেরি দেখলেই ধরে নিই, না করে দেওয়া হয়েছে। এ আয়াত আমাকে নতুন করে ভাবায়। হয়তো আজ যতটুকু পেয়েছি, ততটুকুই আমার জন্য ঠিক। আরও চাওয়ার আগে সেটুকু মনে বসানোই আমার কাজ।",
+    "pointsEn": [
+      "Which change am I trying to finish all at once, when a small steady portion would hold better?",
+      "What was the last verse I stayed with long enough for it to steady me, and not only to be read?",
+      "When an answer comes slowly, do I take it as refusal, or as care I cannot see yet?",
+      "Have I ever objected to how a truth reached me so that I would not have to face what it said?",
+      "Who around me is still learning, and needs one thing at a time from me?"
+    ],
+    "pointsBn": [
+      "কোন পরিবর্তনটা আমি এক ধাক্কায় সেরে ফেলতে চাইছি, অথচ অল্প অল্প করে নিয়মিত এগোলে তা বেশি টিকত?",
+      "শেষ কোন আয়াতের সঙ্গে আমি এতটা সময় কাটিয়েছি যে তা শুধু পড়া হয়নি, মনকেও স্থির করেছে?",
+      "জবাব আসতে দেরি হলে আমি কি ধরে নিই আমাকে ফিরিয়ে দেওয়া হলো, নাকি ভাবি এর ভেতরে এমন যত্ন আছে যা এখনো চোখে পড়ছে না?",
+      "সত্যের কথাটা যাতে মানতে না হয়, সেজন্য কি কখনো তা কীভাবে এল তা নিয়েই আপত্তি তুলেছি?",
+      "আমার আশপাশে কে এখনো শিখছে, যাকে একবারে একটা জিনিসই দেওয়া দরকার?"
+    ],
+    "lessonEn": "Take the Qur'an in portions you can learn and live by, and let each one steady your heart before you reach for the next.",
+    "lessonBn": "কুরআন ততটুকু করে নিন, যতটুকু শিখে জীবনে ধরে রাখতে পারেন। পরের অংশে যাওয়ার আগে প্রতিটি অংশকে মন মজবুত করার সময় দিন।"
   }
 };
 
