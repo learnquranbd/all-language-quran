@@ -79839,6 +79839,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Many early voices remember this mountain for the words heard on it, so carry what your Lord has told you out of the place where you heard it and into how you live.",
     "lessonBn": "প্রথম যুগের অনেকেই পাহাড়টিকে মনে রেখেছেন সেখানে শোনা কথার জন্য। তাই রবের যে কথা আপনি যেখানেই শুনুন, তা সেখানে ফেলে আসবেন না, জীবনে বয়ে আনুন।"
+  },
+  "24:64": {
+    "reflectionEn": "The surah has spoken of bedrooms and doorways, of glances, meals and greetings, and of people slipping out of a gathering. It ends by lifting our eyes: all that is in the heavens and the earth belongs to Allah. Then it comes very near: He knows what you are upon. I hear in it a question wider than my last action: where I am standing, what I have settled into, what I am when no one has come to check. Then it turns to the Day of return, when deeds will be told. That can frighten me, and it can also steady me. The good nobody noticed is known too. If I were told tonight exactly what I am upon, what would I want to change before morning?",
+    "reflectionBn": "এ সূরা কথা বলেছে শোবার ঘর আর দরজা নিয়ে, চোখের দৃষ্টি, খাবার আর সালাম নিয়ে, মজলিস থেকে চুপিসারে সরে পড়া মানুষদের নিয়ে। শেষে এসে সে আমাদের চোখ উপরে তোলে: আসমান ও জমিনে যা কিছু আছে, সব আল্লাহর। তারপর কথাটা একেবারে কাছে চলে আসে: তোমরা যে অবস্থায় আছ, তিনি তা জানেন। এতে আমি এমন এক প্রশ্ন শুনি, যা আমার শেষ কাজটার চেয়ে বড়: আমি কোথায় দাঁড়িয়ে আছি, কিসে অভ্যস্ত হয়ে গেছি, কেউ খোঁজ নিতে না এলে আমি কেমন। তারপর আয়াত বলে ফেরার দিনের কথা, যেদিন আমল জানিয়ে দেওয়া হবে। এতে ভয় লাগে, আবার ভরসাও মেলে। যে ভালো কাজ কারও চোখে পড়েনি, সেটাও তাঁর জানা। আজ রাতেই যদি আমাকে বলে দেওয়া হতো আমি ঠিক কোন অবস্থায় আছি, ভোরের আগে আমি কী বদলাতে চাইতাম?",
+    "pointsEn": [
+      "If I had to finish the sentence 'what I am upon these days is...', what would I honestly write?",
+      "What do I treat as entirely mine, my time, my body, my home, and how would I use it if I remembered whose it is?",
+      "Where am I one person in company and another when I have slipped out of sight?",
+      "Which good deed of mine went unseen, and can I let Allah's knowing it be enough?",
+      "What would I rather put right now than be told about on the Day of return?"
+    ],
+    "pointsBn": [
+      "'আজকাল আমি যে অবস্থায় আছি তা হলো...', এ বাক্যটা শেষ করতে হলে সত্যি করে আমি কী লিখতাম?",
+      "আমার সময়, আমার শরীর, আমার ঘর: কোন জিনিসকে আমি পুরোপুরি নিজের ভাবি? আসল মালিক কে, তা মনে থাকলে সেটা কীভাবে কাজে লাগাতাম?",
+      "কোথায় আমি মানুষের সামনে একরকম, আর চোখের আড়ালে গেলেই আরেক রকম?",
+      "আমার কোন ভালো কাজটা কেউ দেখেনি? আল্লাহ জানেন, এটুকুই কি আমার জন্য যথেষ্ট হতে পারে?",
+      "ফেরার দিনে শোনার চেয়ে কোন জিনিসটা আমি বরং এখনই শুধরে নিতে চাই?"
+    ],
+    "lessonEn": "Everything belongs to Allah, and He knows the state you are in right now; set it right today, before the Day of return, when deeds will be told.",
+    "lessonBn": "সবকিছুর মালিক আল্লাহ, আর এই মুহূর্তে আপনি কোন অবস্থায় আছেন তা তিনি জানেন। ফেরার দিনে আমল জানিয়ে দেওয়া হবে, তার আগে আজই নিজেকে শুধরে নিন।"
   }
 };
 

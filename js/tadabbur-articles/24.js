@@ -6914,5 +6914,153 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "24:64": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where an-Nur Comes to Rest",
+          "bn": "সূরা নূর যেখানে এসে থামে"
+        },
+        "p": [
+          {
+            "en": "Ala inna li-llahi ma fi s-samawati wa-l-ard: unquestionably, to Allah belongs whatever is in the heavens and the earth. Surah an-Nur has spent much of its length on close and ordinary things: doors, glances, clothing, meals, and leave to enter and to go. Its last verse has twenty-two Arabic words and gives no new rule. It says four things: whose everything is, what He knows now, what will happen on the Day of return, and that nothing falls outside His knowledge.",
+            "bn": "আলা ইন্না লিল্লাহি মা ফিস সামাওয়াতি ওয়াল আরদ: জেনে রেখো, আসমান ও জমিনে যা কিছু আছে সব আল্লাহর। সূরা নূরের অনেকটা জুড়ে আছে কাছের, রোজকার বিষয়: দরজা, দৃষ্টি, পোশাক, খাওয়াদাওয়া, ঢোকা আর বেরোনোর অনুমতি। শেষ আয়াতে বাইশটি আরবি শব্দ, নতুন কোনো বিধান নেই। আছে চারটি কথা: সবকিছু কার, এখন তিনি কী জানেন, ফেরার দিনে কী ঘটবে, আর কিছুই তাঁর জ্ঞানের বাইরে নয়।"
+          },
+          {
+            "en": "The two verses before it are still in the air. 24:62 praised those who would not leave the Messenger ﷺ on a shared matter without asking, and 24:63 warned those who slipped away behind each other; their own reflections tell that story. At-Tabari keeps the thread. In the middle of explaining this verse he returns to the gathering and says: do not turn away from His Messenger, when you are with him on a matter that gathers you, except with his leave.",
+            "bn": "আগের দুই আয়াতের রেশ তখনো কাটেনি। যৌথ কাজে রাসূল ﷺ-এর কাছ থেকে যারা না বলে যায় না, ২৪:৬২ তাদের প্রশংসা করেছে। যারা একে অন্যের আড়ালে সরে পড়ে, ২৪:৬৩ তাদের সতর্ক করেছে। সে কাহিনি ওই দুই আয়াতের আলোচনাতেই আছে। তাবারী সুতোটা ছাড়েন না। এ আয়াত বোঝাতে গিয়েই তিনি আবার সেই জমায়েতে ফেরেন। বলেন, তাঁর রাসূলের সঙ্গে যখন তোমরা এমন কাজে থাকো যা সবাইকে জড়ো করে, তখন তাঁর অনুমতি ছাড়া সরে যেয়ো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose We Are, Whom We Obey",
+          "bn": "আমরা যাঁর, মানি তাঁকেই"
+        },
+        "p": [
+          {
+            "en": "Why would a warning about leaving a meeting end with the ownership of the universe? At-Tabari answers with an argument anyone can follow. To Allah belongs the dominion of all the heavens and the earth, so it is not fitting for one who is owned to go against the command of his owner, disobey him and so earn his punishment. In the same way, he continues, O people, it is not right for you to go against your Lord, who is your owner. So obey Him and carry out His command.",
+            "bn": "মজলিস ছেড়ে যাওয়া নিয়ে একটা সতর্কবাণী কেন গোটা সৃষ্টির মালিকানার কথায় গিয়ে শেষ হয়? তাবারীর যুক্তিটা যে কেউ বুঝবে। আসমান ও জমিনের সবটুকুর রাজত্ব আল্লাহর। কাজেই যে নিজে কারও মালিকানায়, মালিকের আদেশের উল্টো চলে নাফরমানি করা আর তাতে শাস্তি ডেকে আনা তার সাজে না। তিনি বলেন, হে মানুষ, তোমাদের বেলাতেও তাই। তোমাদের রবই তোমাদের মালিক, তাঁর বিরুদ্ধে চলা তোমাদের জন্য ঠিক নয়। তাই তাঁর আনুগত্য করো, তাঁর আদেশ পালন করো।"
+          },
+          {
+            "en": "The others describe the belonging in a word or two each. Al-Qurtubi says it is by creation and by dominion. Al-Muyassar names three: creation, dominion and worship. Al-Baghawi and as-Sa'di say that all of them are His property and His servants, and as-Sa'di adds that He disposes of them by His decree and by His law. Put simply, the first governs what happens and the second says what ought to be done. A person lives under both, and it is the second that can be obeyed or refused.",
+            "bn": "বাকিরা এ মালিকানার পরিচয় দেন দু-এক কথায়। কুরতুবী বলেন, সৃষ্টির দিক থেকে আর রাজত্বের দিক থেকে। মুয়াসসার তিনটি দিক বলে: সৃষ্টি, রাজত্ব আর ইবাদত। বাগাভী ও সা'দী বলেন, সবাই তাঁর মালিকানাধীন, তাঁর বান্দা। সা'দী আরও জানান, তিনি তাদের পরিচালনা করেন তাঁর তাকদীরের ফয়সালায় আর তাঁর শরীয়তের হুকুমে। সহজ করে বললে, এ দুই হুকুমের মধ্যে যা ঘটে তা প্রথমটির অধীন, আর দ্বিতীয়টি বলে দেয় কী করা উচিত। মানুষ দুটোরই অধীনে বাঁচে, তবে মানা বা না মানার প্রশ্ন ওঠে দ্বিতীয়টিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Small Word, Qad",
+          "bn": "ছোট্ট একটি শব্দ, কাদ"
+        },
+        "p": [
+          {
+            "en": "Qad ya'lamu ma antum 'alayh: He knows what you are upon. Ibn Kathir stops at the small word qad and says that it is for tahqiq, making a thing certain. He points first to the verse just before, qad ya'lamu llahu, about those who slip away, and then to others that open with qad: 33:18, 58:1, 6:33 and 2:144. In all of these, he says, qad makes the act certain. Two neighbouring verses, then, open a sentence with the same two words.",
+            "bn": "কাদ ইয়া'লামু মা আনতুম আলাইহ: তোমরা যে অবস্থায় আছ, তিনি তা জানেন। ইবন কাসীর ছোট্ট কাদ শব্দটিতে এসে থামেন। বলেন, এটি তাহকীকের জন্য, মানে কথাটাকে নিশ্চিত করার জন্য। প্রথমে দেখান ঠিক আগের আয়াতের কাদ ইয়া'লামুল্লাহ, যেখানে চুপিসারে সরে পড়া লোকদের কথা। তারপর কাদ দিয়ে শুরু হওয়া আরও বাক্য আনেন: ৩৩:১৮, ৫৮:১, ৬:৩৩ ও ২:১৪৪। তাঁর কথায়, সবগুলোতেই কাদ কাজটিকে নিশ্চিত করে। পাশাপাশি দুই আয়াতে তাই বাক্য শুরু হয় একই দুটি শব্দে।"
+          },
+          {
+            "en": "His last example comes from the mosque. It is like the muezzin, he says, who makes the matter certain and established with the words qad qamati s-salah, qad qamati s-salah: the prayer has been established. Anyone who has stood up for a prayer in congregation knows what those words do. Nobody hears them and wonders whether the prayer will take place; people straighten the row. Set beside that call, He knows what you are upon is heard in the same tone, as something already settled.",
+            "bn": "তাঁর শেষ উদাহরণটা মসজিদের। তিনি বলেন, এ যেন মুয়াজ্জিনের কথা, যিনি বিষয়টাকে নিশ্চিত ও পাকা করে বলেন: কাদ কামাতিস সালাহ, কাদ কামাতিস সালাহ, নামায দাঁড়িয়ে গেছে। জামাআতে যে দাঁড়িয়েছে, সে জানে এ কথায় কী হয়। শুনে কেউ ভাবে না নামায আদৌ হবে কি না, সবাই কাতার সোজা করে। এ ডাকের পাশে রাখলে 'তোমরা যে অবস্থায় আছ তিনি তা জানেন' কথাটাও সেই সুরেই শোনা যায়, যা আগেই স্থির হয়ে আছে।"
+          },
+          {
+            "en": "Others parse it differently. Al-Baghawi says that the meaning is simply He knows, and he calls qad here a sila, a connective. Al-Qurtubi looks at the verb instead: ya'lamu, which has the form of He knows, here has the sense of 'alima, He has known. So one reader hears emphasis in the particle, one counts it as a link that leaves the meaning as it is, and one hears in the verb a knowledge already complete. They differ over a point of grammar, and none of them leaves the knowledge itself in any doubt.",
+            "bn": "অন্যরা বাক্যটা অন্যভাবে ভাঙেন। বাগাভী বলেন, অর্থ সোজাসুজি 'তিনি জানেন', আর কাদ এখানে সিলা, মানে সংযোজক। কুরতুবী তাকান ক্রিয়ার দিকে। ইয়া'লামু শব্দের গড়ন 'তিনি জানেন', কিন্তু এখানে তার অর্থ আলিমা, মানে তিনি জেনেই আছেন। একজন তাহলে শব্দটিতে জোর শোনেন, একজন একে ধরেন বাক্যের জোড় বলে, যাতে অর্থ যেমন ছিল তেমনই থাকে, আরেকজন ক্রিয়াটিতে শোনেন এমন জানা যা আগে থেকেই পূর্ণ। মতভেদ ব্যাকরণের একটা জায়গায়। জ্ঞানটা নিয়ে তাঁদের কারও মনে কোনো সন্দেহ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Standing on What, Exactly?",
+          "bn": "ঠিক কিসের উপর দাঁড়িয়ে?"
+        },
+        "p": [
+          {
+            "en": "Ma antum 'alayh, what you are upon. The verse does not say here what you do; that comes later, in what they did. The wording pictures a person standing on something. What is it? At-Tabari ties it to the matter at hand: your obedience to Him in what He commanded you and forbade you of that. He supports this with a report from Ibn Zayd, who glossed the phrase in three Arabic words that come to: this doing of yours too.",
+            "bn": "মা আনতুম আলাইহ, তোমরা যার উপর আছ। আয়াত এখানে বলছে না 'তোমরা যা করো'। সে কথা আসবে পরে, 'তারা যা করেছে' অংশে। এখানকার শব্দে ভেসে ওঠে এমন একজন, যে কিছু একটার উপর দাঁড়িয়ে আছে। সেটা কী? তাবারী একে চলতি প্রসঙ্গের সঙ্গে বাঁধেন: এ ব্যাপারে তিনি যা আদেশ করেছেন আর যা নিষেধ করেছেন, তাতে তোমাদের আনুগত্য। সমর্থনে তিনি ইবন যায়দের একটি বর্ণনা আনেন। তিনটি আরবি শব্দে ইবন যায়দের ব্যাখ্যা দাঁড়ায়: তোমাদের এ কাজটাও।"
+          },
+          {
+            "en": "Al-Baghawi goes beneath the conduct to what drives it: of faith and of hypocrisy. As-Sa'di widens it to good and evil and to all their deeds, and describes the knowing in three steps: His knowledge has counted them, His pen has run with them, and the noble recording angels have written them down. Al-Muyassar sets no limit at all: His knowledge has encompassed everything you are upon. So the phrase has been read as obedience, as the state of the heart, and as the whole of a life.",
+            "bn": "বাগাভী আচরণের নিচে নেমে যান, যা আচরণকে চালায় সেখানে: ঈমান আর নিফাক। সা'দী পরিধি বাড়িয়ে আনেন ভালো ও মন্দ, তাদের সব আমল। জানার কথাটা তিনি বলেন তিনটি ধাপে: তাঁর জ্ঞান সেগুলো গুনে রেখেছে, তাঁর কলম তা নিয়ে চলেছে, আর সম্মানিত লেখক ফেরেশতারা তা লিখে রেখেছেন। মুয়াসসার কোনো সীমাই টানে না: তোমরা যা কিছুর উপর আছ, তাঁর জ্ঞান সবটা ঘিরে আছে। কথাটির অর্থ তাই কেউ নিয়েছেন আনুগত্য, কেউ অন্তরের অবস্থা, কেউ গোটা জীবন।"
+          },
+          {
+            "en": "These readings can be left side by side, since the commentators do not argue with one another here. Together they suggest a question different from the usual one. What did I do today can be answered with a list. What am I upon asks about direction and habit: the promise I am quietly keeping, or the excuse I have been living in for months. A single deed may surprise even the one who did it. What a person is upon has usually been there for some time.",
+            "bn": "ব্যাখ্যাগুলো পাশাপাশি রেখে দেওয়া যায়, কারণ এখানে তাফসীরকারেরা একে অন্যের মত খণ্ডন করেন না। সব মিলিয়ে একটা প্রশ্ন ওঠে, যা আমাদের চেনা প্রশ্নটার চেয়ে আলাদা। আজ কী করলাম, এর জবাবে তালিকা দেওয়া যায়। কিন্তু আমি কিসের উপর আছি, এ প্রশ্ন দিক আর অভ্যাস নিয়ে: যে ওয়াদা চুপচাপ রক্ষা করে চলেছি, কিংবা যে অজুহাতের ভেতর মাসের পর মাস কাটছে। একটা কাজ কখনো যে করেছে তাকেও অবাক করে। কিন্তু মানুষ যার উপর থাকে, তা সাধারণত অনেক দিনের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Chain of Seven Passages",
+          "bn": "সাতটি জায়গার এক মালা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir glosses the sentence like this: He knows it and witnesses it, and not an atom's weight escapes Him. Then he lets the Qur'an explain itself, with seven passages in a row. He begins with 26:217 to 26:220, where the Prophet ﷺ is told to rely on Him who sees him when he stands and as he moves among those who prostrate. It is a tender place to begin. The first person shown under that gaze is the Prophet ﷺ himself, and he is being told to trust Him who is looking.",
+            "bn": "ইবন কাসীর বাক্যটির ব্যাখ্যা দেন এভাবে: তিনি তা জানেন, তা দেখছেন, অণু পরিমাণও তাঁর কাছ থেকে আড়াল হয় না। তারপর তিনি কুরআনকেই কুরআনের ব্যাখ্যা করতে দেন, পরপর সাতটি জায়গা থেকে। শুরু করেন ২৬:২১৭ থেকে ২৬:২২০ দিয়ে। সেখানে নবী ﷺ-কে ভরসা রাখতে বলা হয় তাঁর উপর, যিনি আপনাকে দেখেন যখন আপনি দাঁড়ান, আর দেখেন সিজদাকারীদের মাঝে আপনার নড়াচড়া। শুরুটা বড় কোমল। সেই দৃষ্টির নিচে প্রথম যাঁকে দেখানো হলো, তিনি স্বয়ং নবী ﷺ, আর তাঁকে বলা হচ্ছে যিনি দেখছেন তাঁর উপরই ভরসা রাখতে।"
+          },
+          {
+            "en": "The other six each have a reflection of their own, so only their places are named here. 10:61 speaks of every affair and every recitation, and 13:33 of Him who has charge of every soul. 11:5 has people wrapping themselves in their garments, and 13:10 the whisperer and the open speaker. 11:6 has each creature's provision and dwelling, and 6:59 the leaf that falls. The verses and hadiths on this, Ibn Kathir ends, are very many. Set against 24:63, the list leaves no corner to slip into.",
+            "bn": "বাকি ছয়টির প্রতিটির আলাদা আলোচনা আছে, তাই এখানে শুধু জায়গাগুলোর নাম। ১০:৬১ বলে প্রতিটি কাজ আর প্রতিটি তিলাওয়াতের কথা, ১৩:৩৩ বলে তাঁর কথা যিনি প্রত্যেক প্রাণের উপর তত্ত্বাবধায়ক। ১১:৫ আয়াতে মানুষ কাপড়ে নিজেকে জড়ায়, ১৩:১০ আয়াতে কেউ কথা লুকায় আর কেউ জোরে বলে। ১১:৬ আয়াতে আছে প্রতিটি প্রাণীর রিজিক আর ঠিকানা, ৬:৫৯ আয়াতে ঝরে পড়া পাতা। ইবন কাসীর শেষে বলেন, এ বিষয়ে আয়াত ও হাদীস অনেক অনেক। ২৪:৬৩ আয়াতের পাশে রাখলে দেখা যায়, সরে পড়ার মতো কোনো কোণ এ তালিকা রাখেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When 'You' Turns Into 'They'",
+          "bn": "'তোমরা' যখন 'তারা' হয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "In the middle of the verse the speech changes direction. He knows what you are upon, and then: wa yawma yurja'una ilayh, and the Day they are returned to Him. A moment ago we were being spoken to; now someone is being spoken about. Al-Qurtubi notices it. After being in direct address, he says, it went back to telling, and this is called khitab at-talwin, speech that changes its colour. He names the device and moves on without saying what it is for.",
+            "bn": "আয়াতের মাঝখানে কথার মুখ ঘুরে যায়। 'তোমরা যে অবস্থায় আছ তিনি তা জানেন', তারপরই ওয়া ইয়াওমা ইউরজাঊনা ইলাইহ: আর যেদিন তাদের ফেরানো হবে তাঁর কাছে। একটু আগে কথা হচ্ছিল আমাদের সঙ্গে, এখন হচ্ছে কাদের যেন নিয়ে। কুরতুবী তা লক্ষ করেন। তিনি বলেন, সরাসরি সম্বোধনের পর কথা ফিরে গেছে বর্ণনায়, আর একে বলে খিতাবুত তালভীন, যে কথা রং বদলায়। কৌশলটার নাম বলে তিনি এগিয়ে যান, এর উদ্দেশ্য নিয়ে কিছু বলেন না।"
+          },
+          {
+            "en": "Who, then, are they? At-Tabari keeps to the story: the Day when those who go against His command are returned to Allah, in the same words 24:63 uses for the people it warns. Ibn Kathir opens it to everyone: the Day when all creatures return to Allah, which is the Day of Resurrection. Al-Muyassar likewise says the servants, in the Hereafter, and al-Baghawi explains only the Day, calling it the Day of rising. One reading follows the warning to its end, and the other lets the verse close over all mankind.",
+            "bn": "তাহলে এই 'তারা' কারা? তাবারী থাকেন আগের প্রসঙ্গেই: যেদিন তাঁর আদেশের উল্টো চলা লোকেরা আল্লাহর কাছে ফিরবে। ২৪:৬৩ যাদের সতর্ক করে, তাদের কথাও বলা হয়েছে ঠিক এই শব্দে। ইবন কাসীর কথাটা সবার জন্য খুলে দেন: যেদিন সমস্ত সৃষ্টি আল্লাহর কাছে ফিরবে, আর সেটা কিয়ামতের দিন। মুয়াসসারও বলে বান্দারা, আখিরাতে। বাগাভী শুধু দিনটির ব্যাখ্যা দেন: পুনরুত্থানের দিন। একটি ব্যাখ্যা সতর্কবাণীটাকে শেষ পর্যন্ত নিয়ে যায়, অন্যটিতে আয়াত শেষ হয় সব মানুষকে ঘিরে।"
+          },
+          {
+            "en": "On at-Tabari's reading a careful line is needed. He describes these people only by what they do, going against the command, and he names none of them. The telling of their deeds belongs to Allah. The verse licenses nothing against any living person or community, and it gives nobody the right to decide that a neighbour is one of them. Reading it well means beginning where the verse itself begins, with the word you. Whatever they were upon is known to Him, and so is whatever we are upon.",
+            "bn": "তাবারীর ব্যাখ্যা ধরলে একটা কথা পরিষ্কার করে বলা দরকার। এ মানুষদের পরিচয় তিনি দেন শুধু তাদের কাজ দিয়ে: তারা আদেশের উল্টো চলে। কারও নাম তিনি নেন না। তাদের কাজ জানিয়ে দেওয়ার ভার আল্লাহর। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। প্রতিবেশীকে তাদের একজন বলে ধরে নেওয়ার অধিকারও কাউকে দেয় না। ভালো করে পড়া মানে আয়াত যেখানে শুরু করেছে সেখান থেকে শুরু করা: 'তোমরা' থেকে। তারা যার উপর ছিল তা তাঁর জানা, আমরা যার উপর আছি তাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Informed, Then Repaid in Full",
+          "bn": "আগে জানানো, তারপর পুরো পাওনা"
+        },
+        "p": [
+          {
+            "en": "Fa-yunabbi'uhum bima 'amilu: then He will inform them of what they did. At-Tabari puts the steps in order. He tells them, then, what they did in this world, and after that He repays them for what they had sent ahead in it, their going against their Lord. Al-Baghawi says the news covers the good and the evil. Ibn Kathir stretches it to the grand and the trifling, the small and the great, and cites 75:13, where a person is told what he put forward and what he left behind, and 18:49, where the book leaves nothing out.",
+            "bn": "ফাইউনাব্বিউহুম বিমা আমিলূ: তখন তিনি তাদের জানিয়ে দেবেন তারা কী করেছিল। তাবারী ধাপগুলো সাজিয়ে দেন। সেদিন তিনি তাদের জানাবেন দুনিয়ায় তারা কী করেছে, তারপর সেখানে আগে যা করে এসেছে, রবের বিরুদ্ধে তাদের সেই চলার প্রতিদান দেবেন। বাগাভী বলেন, এ খবরে ভালো আছে, মন্দও আছে। ইবন কাসীর একে ছড়িয়ে দেন বড় আর তুচ্ছ, ছোট আর বিরাট সব কাজে। দলিল আনেন ৭৫:১৩, যেখানে মানুষকে জানানো হয় সে কী আগে পাঠিয়েছে আর কী পেছনে রেখে গেছে, আর ১৮:৪৯, যেখানে আমলনামা কিছুই বাদ দেয় না।"
+          },
+          {
+            "en": "As-Sa'di adds how exact it will be. He will inform them of all their deeds, the fine and the weighty, in a telling that matches what really happened; their own limbs will be called as witnesses, and they will not fail to find from Him either favour or justice. That last phrase deserves a second reading. There are two possibilities in it, and wrong is neither of them. At-Tabari says something close: on the Day you return to Him, He pays every worker among you the wage of his work in full.",
+            "bn": "সা'দী জানান সে খবর কতটা নিখুঁত হবে। তিনি তাদের সব আমল জানাবেন, সূক্ষ্মটা আর বড়টা, আর সে বলা মিলে যাবে যা সত্যিই ঘটেছিল তার সঙ্গে। তাদের নিজেদের অঙ্গপ্রত্যঙ্গকে সাক্ষী করা হবে। তাঁর কাছ থেকে তারা হয় অনুগ্রহ পাবে, নয়তো ইনসাফ। শেষ কথাটা আরেকবার পড়ার মতো। এতে সম্ভাবনা দুটি, আর জুলুম তার কোনোটিই নয়। তাবারীর কথাও এর কাছাকাছি: যেদিন তোমরা তাঁর কাছে ফিরবে, তিনি তোমাদের প্রত্যেক আমলকারীকে তার কাজের পারিশ্রমিক পুরো বুঝিয়ে দেবেন।"
+          },
+          {
+            "en": "None of the commentaries read here brings a graded hadith to explain this verse. One of them closes the surah with an ungraded report on another subject, not used here. Two narrations from the Sahih collections, general and not attached to the verse, touch its theme. At the close of a long hadith in Sahih Muslim (2577), Allah tells His servants that He records and repays their own deeds; the wording is in the reflection on 41:46. In Sahih al-Bukhari (2441), Allah shelters a believer with His screen, asks him about his sins, and forgives him when he has admitted them; that wording is in the reflection on 69:19.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের ব্যাখ্যায় মান উল্লেখ করা কোনো হাদীস আনে না। একটি তাফসীর সূরা শেষ করে অন্য বিষয়ের একটি বর্ণনা দিয়ে, যার মান সেখানে বলা নেই। সেটি এখানে নেওয়া হয়নি। তবে দুই সহীহ গ্রন্থের দুটি হাদীস এর বিষয়টা ছুঁয়ে যায়। দুটিই সাধারণ, এ আয়াতের সঙ্গে জুড়ে দেওয়া নয়। সহীহ মুসলিমের (২৫৭৭) দীর্ঘ এক হাদীসের শেষে আল্লাহ বান্দাদের জানান, তিনি তাদের নিজেদের আমলই লিখে রাখেন আর তার প্রতিদান দেন। এর শব্দ আছে ৪১:৪৬ আয়াতের আলোচনায়। সহীহ বুখারীর (২৪৪১) হাদীসে আল্লাহ এক মুমিনকে নিজের আড়ালে ঢেকে নেন, তার গুনাহের কথা জিজ্ঞেস করেন, আর সে স্বীকার করলে তাকে মাফ করে দেন। এর শব্দ আছে ৬৯:১৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Your Deeds to Everything",
+          "bn": "তোমাদের আমল থেকে সবকিছু"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu bi-kulli shay'in 'alim: and Allah is Knowing of all things. As-Sa'di explains why it comes last. The verse had tied His knowledge to their deeds, so it then mentioned the general after the particular. At-Tabari spells out the width: everything you have done, you and others, and other matters besides; nothing is hidden from Him, and He encompasses all of it. The same closing words stand at the end of 24:35, the verse of the Light, so the surah says them twice.",
+            "bn": "ওয়াল্লাহু বিকুল্লি শাইয়িন আলীম: আর আল্লাহ সবকিছু জানেন। কথাটা কেন সবার শেষে, সা'দী তা বুঝিয়ে দেন। আয়াত তাঁর জ্ঞানকে জুড়েছিল তাদের আমলের সঙ্গে, তাই বিশেষের পর এবার এল সাধারণ কথা। তাবারী এর বিস্তার খুলে দেখান: তোমরা যা করেছ, অন্যরা যা করেছে, এর বাইরেও যা কিছু আছে। কিছুই তাঁর কাছে গোপন নয়, সবটাই তিনি ঘিরে আছেন। নূরের আয়াত ২৪:৩৫ শেষ হয়েছে এই একই কথায়। সূরাটি তাই কথাটা বলেছে দুবার।"
+          },
+          {
+            "en": "Here the commentators put down their pens on an-Nur. Ibn Kathir praises Allah and asks Him for completion, and al-Qurtubi praises Him for making the work easy. A reader can close the surah in the same spirit. Take one rule from it that touches your own days, asking before you enter, lowering a glance, giving a salam at the door, not slipping away from a shared task. Keep it this week where no one will remark on it. He knows what you are upon, and that is reason enough.",
+            "bn": "এখানেই তাফসীরকারেরা সূরা নূরের কাজ শেষ করে কলম নামান। ইবন কাসীর আল্লাহর প্রশংসা করেন আর তাঁর কাছে কাজ পূর্ণ করার তাওফীক চান। কুরতুবী প্রশংসা করেন কাজটা সহজ করে দেওয়ার জন্য। পাঠকও সূরাটি বন্ধ করতে পারেন এই মন নিয়ে। নিজের রোজকার জীবনে লাগে এমন একটা নিয়ম বেছে নিন: ঢোকার আগে অনুমতি চাওয়া, চোখ নামানো, দরজায় সালাম দেওয়া, যৌথ কাজ থেকে চুপিসারে সরে না পড়া। এ সপ্তাহে সেটা এমন জায়গায় মেনে চলুন, যেখানে কেউ কিছু বলবে না। আপনি কোন অবস্থায় আছেন তিনি জানেন, আর এটুকুই যথেষ্ট কারণ।"
+          }
+        ]
+      }
+    ]
   }
 });
