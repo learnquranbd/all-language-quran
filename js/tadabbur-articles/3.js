@@ -9239,6 +9239,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:95": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Sayings After a Challenge",
+          "bn": "চ্যালেঞ্জের পরে তিনটি কথা"
+        },
+        "p": [
+          {
+            "en": "Qul sadaqa Allah, fa-ttabi'u millata Ibrahima hanifan, wa ma kana mina l-mushrikin: say, Allah has told the truth, so follow the way of Ibrahim (AS), hanif, and he was not of those who associate others with Allah. Three movements fit into these few words: a statement to be spoken, a command that grows out of it, and a clause about Ibrahim himself. In 3:93 those who disputed with the Prophet ﷺ over a food law were told to bring the Torah and recite it. The reflection on 3:93 tells that story; this one starts where it stops.",
+            "bn": "কুল সাদাকাল্লাহ, ফাত্তাবিঊ মিল্লাতা ইবরাহীমা হানীফা, ওয়ামা কানা মিনাল মুশরিকীন: বলুন, আল্লাহ সত্য বলেছেন। অতএব তোমরা ইবরাহীম (আঃ)-এর মিল্লাত অনুসরণ করো, যিনি ছিলেন হানীফ, আর তিনি মুশরিকদের দলে ছিলেন না। অল্প কটি শব্দে তিনটি ধাপ: মুখে বলার একটি কথা, সেখান থেকে বেরিয়ে আসা একটি আদেশ, আর শেষে ইবরাহীম (আঃ)-কে নিয়েই একটি বাক্য। খাবারের এক বিধান নিয়ে যারা নবী ﷺ-এর সঙ্গে তর্ক করছিল, ৩:৯৩ আয়াতে তাদের বলা হয়েছিল তাওরাত এনে পড়ে শোনাতে। সে কাহিনি আছে ৩:৯৩ আয়াতের আলোচনায়। সেটি যেখানে থেমেছে, এ লেখার শুরু সেখান থেকে।"
+          },
+          {
+            "en": "Ibn 'Ashur hears a longer thread. He ties the passage back to 3:67, which says that Ibrahim was neither a Jew nor a Christian; his evidence is this verse, whose command brings the listener back to the man the argument was about. Tantawi looks forward instead: after this matter the Qur'an takes up another disputed one, the rank of the Sacred Mosque, in 3:96.",
+            "bn": "ইবন আশূর এখানে আরও লম্বা একটি সুতা দেখতে পান। তিনি আলোচনাটিকে বাঁধেন ৩:৬৭ আয়াতের সঙ্গে, যেখানে বলা হয়েছে ইবরাহীম ইহুদি ছিলেন না, খ্রিস্টানও ছিলেন না। এ যোগসূত্রের প্রমাণ তাঁর কাছে এই আয়াতটিই, কারণ এর আদেশ শ্রোতাকে ফিরিয়ে আনে সেই মানুষটির কাছে, যাঁকে নিয়ে বিতর্ক। তানতাবী তাকান সামনের দিকে: এ প্রসঙ্গের পর কুরআন ৩:৯৬ আয়াতে ধরে আরেকটি বিতর্কের বিষয়, মাসজিদুল হারামের মর্যাদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truthful in Which Report?",
+          "bn": "কোন খবরে তিনি সত্যবাদী"
+        },
+        "p": [
+          {
+            "en": "Ibn al-Jawzi defines sidq as reporting a thing as it is, with lying as its opposite. Which report is meant here? He records two answers. Muqatil and Abu Sulayman ad-Dimashqi say it is 3:67, that Ibrahim (AS) was not a Jew. Ibn as-Sa'ib says it is 3:93, that all food was lawful to the Children of Israel. Abu Hayyan passes on both, and adds another whose holder he does not name: that Muhammad ﷺ is on the way of Ibrahim (AS), and that Ibrahim had submitted to Allah.",
+            "bn": "ইবনুল জাওযীর সংজ্ঞায় সিদক হলো কোনো জিনিস যেমন, ঠিক তেমন করেই তার খবর দেওয়া, আর এর বিপরীত মিথ্যা। তাহলে এখানে কোন খবরের কথা বলা হচ্ছে? তিনি দুটি উত্তর উল্লেখ করেন। মুকাতিল ও আবু সুলাইমান দিমাশকী বলেন, সেটি ৩:৬৭ আয়াতের খবর: ইবরাহীম (আঃ) ইহুদি ছিলেন না। ইবনুস সাইব বলেন, সেটি ৩:৯৩ আয়াতের খবর: বনী ইসরাঈলের জন্য সব খাবার হালাল ছিল। আবু হাইয়ান দুটি মতই আনেন। সঙ্গে আরেকটি যোগ করেন, তবে কার মত তা বলেন না: মুহাম্মাদ ﷺ ইবরাহীম (আঃ)-এর মিল্লাতেই আছেন, আর ইবরাহীম ছিলেন আল্লাহর কাছে আত্মসমর্পণকারী।"
+          },
+          {
+            "en": "Al-Qurtubi stays with the food: Allah told the truth, that it was not forbidden in the Torah. At-Tabari begins there too, saying that what Ya'qub (AS) gave up he had forbidden to himself, and then widens the words to every report Allah has given His servants. Ar-Razi finds three possible points. A food once lawful became unlawful, so rulings can be replaced. Or camel meat and milk had been lawful to Ibrahim (AS). Or the other foods had also been lawful, and were forbidden later as a recompense for wrongs. He does not choose.",
+            "bn": "কুরতুবী খাবারের প্রসঙ্গেই থাকেন: আল্লাহ সত্য বলেছেন যে, তাওরাতে তা হারাম ছিল না। তাবারীও শুরু করেন সেখান থেকে। তিনি বলেন, ইয়াকুব (আঃ) যা ছেড়েছিলেন, তা তিনি নিজেই নিজের উপর হারাম করেছিলেন। এরপর কথাটিকে তিনি ছড়িয়ে দেন বান্দাদের কাছে দেওয়া আল্লাহর প্রতিটি খবরের উপর। রাযী তিনটি সম্ভাবনা দেখেন। একসময়ের হালাল খাবার পরে হারাম হয়েছে, কাজেই এক বিধানের জায়গায় আরেক বিধান আসতে পারে। অথবা উটের গোশত ও দুধ ইবরাহীম (আঃ)-এর জন্য হালাল ছিল। অথবা অন্য খাবারগুলোও হালাল ছিল, পরে অন্যায়ের প্রতিফল হিসেবে হারাম হয়েছে। তিনি তিনটিই সাজিয়ে দেন, কোনোটি বেছে নেন না।"
+          },
+          {
+            "en": "Others do not narrow it at all. Ibn Kathir and al-Muyassar say: in what He reported and in what He laid down as law, and Ibn Kathir adds, in the Qur'an. As-Sa'di says: in what He reported and what He ruled. Abu Hayyan thinks it best to take the words as covering everything Allah has told in the books He sent down. These readings are left side by side. The narrow ones show why the sentence came at this moment, and the wide ones why it can be said at any other. That remark is ours.",
+            "bn": "অন্যরা কথাটিকে কোনো গণ্ডিতে বাঁধেন না। ইবন কাসীর ও মুয়াসসার বলেন: তিনি যা জানিয়েছেন আর যা বিধান হিসেবে দিয়েছেন, দুটোতেই; ইবন কাসীর যোগ করেন, কুরআনে। সা'দী বলেন: তিনি যা জানিয়েছেন আর যা ফয়সালা করেছেন, তাতে। আবু হাইয়ানের কাছে সবচেয়ে ভালো হলো, আল্লাহ তাঁর নাযিল করা কিতাবগুলোতে যা কিছু জানিয়েছেন, সবই এর মধ্যে ধরা। মতগুলো এখানে পাশাপাশি রাখা হলো। সীমিত অর্থগুলো দেখায় বাক্যটি ঠিক এ মুহূর্তে কেন এল, আর ব্যাপক অর্থগুলো দেখায় অন্য যেকোনো সময়েও কেন তা বলা যায়। শেষ কথাটি আমাদের নিজেদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Sentence Leaves Unsaid",
+          "bn": "যে কথা মুখে আনা হয়নি"
+        },
+        "p": [
+          {
+            "en": "The sentence does not say that anyone lied. Az-Zamakhshari and Ibn 'Ashur both call it a ta'rid, a remark whose second meaning is understood without being stated. Ibn 'Ashur explains how it works. When two reports exclude each other, the truth of one carries with it the falsehood of the other. So the words keep their plain sense and also show what that makes of the opposite claim. Az-Zamakhshari compares the close of 6:146, also on food laws: and indeed We are truthful.",
+            "bn": "কেউ মিথ্যা বলেছে, বাক্যটি এ কথা বলে না। যামাখশারী ও ইবন আশূর দুজনেই একে বলেন তা'রীদ, মানে এমন কথা, যার দ্বিতীয় অর্থটি না বললেও বোঝা যায়। ব্যাপারটা কীভাবে ঘটে, ইবন আশূর তা খুলে বলেন। দুটি খবর যখন একসঙ্গে সত্য হতে পারে না, তখন একটির সত্যতা মানেই অন্যটির অসত্যতা। তাই শব্দগুলো নিজের সোজা অর্থেই থাকে, আবার একই সঙ্গে বুঝিয়ে দেয়, বিপরীত দাবিটির তাহলে কী দশা। যামাখশারী এর সঙ্গে মেলান ৬:১৪৬ আয়াতের শেষ অংশ। সেটিও খাবারের বিধান নিয়ে, আর সেখানে আল্লাহ বলেন: আর নিশ্চয়ই আমি সত্যবাদী।"
+          },
+          {
+            "en": "Several commentators say the hidden half aloud, some sharply. The verse itself gives the Prophet ﷺ only the true half to speak, and leaves the listener to draw the rest. Ibn 'Atiyyah describes the same words as a command to declare openly his difference with those he was debating. Plainness and restraint meet here, and this remark is ours: nothing that matters is hidden, and no one is named.",
+            "bn": "না-বলা অংশটা কয়েকজন তাফসীরকার মুখে বলে দেন, কেউ কেউ বেশ কড়া ভাষায়। আয়াত নিজে নবী ﷺ-এর মুখে তুলে দেয় শুধু সত্যের দিকটুকু, বাকিটা বুঝে নেওয়ার ভার রাখে শ্রোতার উপর। ইবন আতিয়্যা এই শব্দগুলোকেই বলেন এক আদেশ: যাদের সঙ্গে বিতর্ক চলছে, তাদের সঙ্গে নিজের ভিন্নমত খোলাখুলি জানিয়ে দেওয়া। স্পষ্টতা আর সংযম এখানে একসঙ্গে মেলে, আর এ মন্তব্য আমাদের: দরকারি কিছুই লুকানো হয়নি, আবার কারও নামও নেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "On the Tongue, From the Heart",
+          "bn": "মুখের কথা, অন্তরের সাক্ষ্য"
+        },
+        "p": [
+          {
+            "en": "Qul, say, is addressed to the Prophet ﷺ, and as-Sa'di hears in it everyone who follows him. They are to say with their tongues that Allah has told the truth, believing it in their hearts on evidence that gives certainty, and to uphold this testimony before whoever denies it. From this he draws a rule: the people who affirm Allah's truth most are those with the most knowledge and certainty of its detailed proofs, both those that are heard and those that reason reaches. Knowledge is what gives the sentence its weight.",
+            "bn": "কুল, অর্থাৎ বলুন, কথাটি নবী ﷺ-কে উদ্দেশ করে। সা'দীর মতে তাঁর অনুসারী প্রত্যেকেই এর মধ্যে আছে। তারা মুখে বলবে আল্লাহ সত্য বলেছেন, অন্তরে তা বিশ্বাস করবে এমন দলিলের ভিত্তিতে যা নিশ্চিত জ্ঞান দেয়, আর কেউ অস্বীকার করলে তার সামনে এই সাক্ষ্য তুলে ধরবে। এখান থেকে তিনি একটি সূত্র বের করেন: আল্লাহকে সবচেয়ে বেশি সত্য বলে মানে তারাই, এর বিস্তারিত দলিল যারা সবচেয়ে ভালো জানে আর যাদের ইয়াকীন সবচেয়ে মজবুত। সে দলিল ওহি থেকে শোনা হোক বা আকল দিয়ে বোঝা। বাক্যটিতে ওজন আনে জ্ঞান।"
+          },
+          {
+            "en": "The Qur'an lets us hear believers say it. In 33:22 they face an army and say that Allah and His Messenger spoke the truth. In 4:87 and 4:122 the thought becomes a question: who is more truthful than Allah in speech? In al-Bukhari (5684) the Prophet ﷺ said these very words about a sick man whom honey had not yet cured; the reflection on 16:69 gives the wording. The commentaries read here do not bring that report to 3:95. It is here for the words alone, said before the cure was seen, not as medical advice.",
+            "bn": "কুরআন আমাদের শোনায়, মুমিনরাও এ কথা বলেছেন। ৩৩:২২ আয়াতে তাঁরা এক সেনাদলের সামনে দাঁড়িয়ে বলেন, আল্লাহ ও তাঁর রাসূল সত্য বলেছেন। ৪:৮৭ ও ৪:১২২ আয়াতে ভাবনাটি হয়ে যায় প্রশ্ন: কথায় আল্লাহর চেয়ে বেশি সত্যবাদী আর কে? বুখারীর এক বর্ণনায় (৫৬৮৪) নবী ﷺ হুবহু এই শব্দগুলো বলেন এমন এক রোগীর প্রসঙ্গে, মধু খেয়ে যে তখনো সারেনি। কথাগুলো আছে ১৬:৬৯ আয়াতের আলোচনায়। এখানে পড়া তাফসীরগুলো সেই বর্ণনা ৩:৯৫ আয়াতে আনে না। এর উল্লেখ এখানে শুধু এই শব্দগুলোর জন্য, যা বলা হয়েছিল আরোগ্য চোখে দেখার আগেই। চিকিৎসার পরামর্শ হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Command Opens With So",
+          "bn": "আদেশের শুরুতে কেন 'অতএব'"
+        },
+        "p": [
+          {
+            "en": "Fa-ttabi'u: so follow. The small fa makes the command a result. Ibn 'Ashur says it grows out of the words Allah has told the truth, because following one who is truthful in what he commands is safety from danger. Al-Biqa'i reasons the same way. Once His truthfulness is clear in everything He has said, following Him is due in everything He commands, above all the way of Ibrahim (AS), since it gathers all that is good.",
+            "bn": "ফাত্তাবিঊ: অতএব অনুসরণ করো। ছোট্ট একটি ফা আদেশটিকে বানিয়ে দেয় আগের কথার ফল। ইবন আশূর বলেন, এটি বেরিয়ে এসেছে 'আল্লাহ সত্য বলেছেন' কথাটি থেকেই। কারণ আদেশে যিনি সত্যবাদী, তাঁর অনুসরণেই বিপদ থেকে মুক্তি। বিকাঈর যুক্তিও একই পথে চলে। আল্লাহর প্রতিটি কথার সত্যতা যখন পরিষ্কার হলো, তখন তাঁর প্রতিটি আদেশ মানাও জরুরি হলো। আর তাঁর মতে এর মধ্যে সবচেয়ে বড় হলো ইবরাহীম (আঃ)-এর মিল্লাত, কারণ সব ভালো এতে এসে মিলেছে।"
+          },
+          {
+            "en": "Others find an if folded inside the command. At-Tabari: if you are right in claiming to be on the religion Allah approved for His prophets. Ibn 'Atiyyah: if you take pride in Ibrahim. Al-Muyassar: if you are truthful in your love for Ibrahim (AS), the close friend of Allah, and in tracing yourselves to him. Read together, and this is our reading, the three take an attachment at its word and ask it to show itself. The same can be asked of anyone who honours a prophet, Muslims included.",
+            "bn": "অন্যরা আদেশটির ভেতরে একটি 'যদি' খুঁজে পান। তাবারী: যদি তোমাদের এ দাবি ঠিক হয় যে, আল্লাহ তাঁর নবীদের জন্য যে দ্বীন পছন্দ করেছেন, তোমরা তার উপরেই আছ। ইবন আতিয়্যা: যদি ইবরাহীমকে নিয়ে তোমরা গর্ব করো। মুয়াসসার: যদি আল্লাহর খলীল ইবরাহীম (আঃ)-এর প্রতি ভালোবাসায় আর তাঁর সঙ্গে সম্পর্কের দাবিতে তোমরা সত্যবাদী হও। তিনটি একসঙ্গে পড়লে, আর এ পাঠ আমাদের নিজেদের, দেখা যায় মুখের ভালোবাসাকে মেনে নিয়েই তার প্রমাণ চাওয়া হচ্ছে। কোনো নবীকে যে সম্মান করে, তার কাছেই এ প্রমাণ চাওয়া যায়, মুসলিমের কাছেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Road as It Reaches Us",
+          "bn": "যেভাবে সেই পথ আমাদের হাতে"
+        },
+        "p": [
+          {
+            "en": "Where is that way found? Ibn Kathir answers: in the Qur'an, as Allah laid it down on the tongue of Muhammad ﷺ, the truth in which there is no doubt, and no prophet brought a way more complete or clearer. He sets 6:161 and 16:123 beside it. Al-Baghawi gives the reason briefly: they were called to follow the way of Ibrahim (AS) because following it includes following Muhammad ﷺ. Tantawi names it as the way of Islam, on which the Prophet ﷺ and the believers stand.",
+            "bn": "সেই পথ কোথায় পাওয়া যাবে? ইবন কাসীর বলেন, এ হলো ইবরাহীম (আঃ)-এর সেই মিল্লাত, যা আল্লাহ কুরআনে মুহাম্মাদ ﷺ-এর যবানে বিধান করে দিয়েছেন। এ এমন সত্য যাতে কোনো সন্দেহ নেই, এমন পথ যার চেয়ে পূর্ণ বা স্পষ্ট কিছু কোনো নবী আনেননি। এর পাশে তিনি রাখেন ৬:১৬১ ও ১৬:১২৩ আয়াত। বাগাভী কারণটা বলেন সংক্ষেপে: তাদের ইবরাহীমের মিল্লাতের দিকে ডাকা হয়েছে, কারণ সে মিল্লাত মানার মধ্যেই আছে মুহাম্মাদ ﷺ-এর অনুসরণ। তানতাবীর ভাষায় এ হলো ইসলামের মিল্লাত, যার উপর আছেন নবী ﷺ আর তাঁর প্রতি ঈমান আনা মানুষেরা।"
+          },
+          {
+            "en": "In how much is Ibrahim (AS) to be followed? Ar-Razi says Muhammad ﷺ is on his way in branches and roots alike: in the branches, because what he ruled lawful Ibrahim had ruled lawful too, and in the roots, because he calls only to the oneness of Allah, and Ibrahim held to nothing else. Al-Alusi passes on a concrete view: they should treat as lawful the camel meat and milk that were lawful to him. As-Sa'di speaks of tawhid and leaving shirk. The reflection on 6:161 gives al-Qurtubi's view that the following is in beliefs and not in branches. None is chosen here.",
+            "bn": "ইবরাহীম (আঃ)-কে অনুসরণ করতে হবে কতটুকুতে? রাযী বলেন, মুহাম্মাদ ﷺ শাখা আর মূল, দুটোতেই তাঁর দ্বীনের উপর আছেন। শাখায়, কারণ তিনি যা হালাল বলেছেন, ইবরাহীমও তা হালাল বলেছিলেন। মূলে, কারণ তিনি ডাকেন শুধু আল্লাহর একত্বের দিকে, আর ইবরাহীমও ছিলেন কেবল এই দ্বীনের উপরই। আলূসী একটি মত আনেন, যা বেশ সুনির্দিষ্ট: উটের যে গোশত আর দুধ তাঁর জন্য হালাল ছিল, তারাও যেন তা হালাল মানে। সা'দী বলেন তাওহীদ আর শিরক ছাড়ার কথা। ৬:১৬১ আয়াতের আলোচনায় আছে কুরতুবীর মত: অনুসরণ আকীদায়, শাখাগত বিধানে নয়। এখানে কোনোটিই বেছে নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hanif, Wherever the Proof Leads",
+          "bn": "হানীফ, দলিল যেদিকে ডাকে"
+        },
+        "p": [
+          {
+            "en": "The reflection on 2:135 lists the early glosses of hanif. On this verse at-Tabari explains the hanifiyya as standing upright upon Islam and its laws. Tantawi says: turned towards the truth, not swerving from it to any false religion, saying or deed. Al-Alusi allows either, leaning away from false religions to the religion of truth, or upright upon what Allah laid down, in his Hajj, his rites, his food and the rest.",
+            "bn": "হানীফ শব্দের প্রথম যুগের ব্যাখ্যাগুলো আছে ২:১৩৫ আয়াতের আলোচনায়। এ আয়াতে তাবারী হানীফিয়্যাহ শব্দের অর্থ করেন ইসলাম ও তার বিধানের উপর সোজা হয়ে থাকা। তানতাবী বলেন: সত্যের দিকে মুখ করা, সেখান থেকে কোনো বাতিল ধর্ম, কথা বা কাজের দিকে না সরা। আলূসী দুটোরই সুযোগ রাখেন: বাতিল সব ধর্ম থেকে সরে সত্য দ্বীনের দিকে ঝোঁকা, অথবা আল্লাহর দেওয়া বিধানে সোজা থাকা, হজে, ইবাদতের নিয়মে, খাবারে আর বাকি সবকিছুতে।"
+          },
+          {
+            "en": "Al-Biqa'i's gloss fits the scene closely. He explains Islam here as yielding to proof, and hanif as someone who follows an argument once it is established, not tied down by what he is used to. Ibn 'Ashur, on these verses, remarks that peoples cling to what is familiar, treat it as fact, and make it their scale for accepting and criticising. Set beside that habit, and the pairing is ours, al-Biqa'i's hanif is a person whom good evidence can still move.",
+            "bn": "বিকাঈর ব্যাখ্যাটি দৃশ্যের সঙ্গে খুব মেলে। এখানে ইসলামের অর্থ তিনি করেন দলিলের কাছে নত হওয়া। আর হানীফ তাঁর কাছে সেই মানুষ, যিনি দলিল সাব্যস্ত হলেই তার পেছনে চলেন, অভ্যাসের বাঁধনে আটকে থাকেন না। এই আয়াতগুলোর আলোচনায় ইবন আশূর বলেন, জাতিগুলো চেনা জিনিস আঁকড়ে থাকে, সেটাকেই ধ্রুব সত্য ধরে, আর তা দিয়েই মাপে কী মানবে আর কিসের সমালোচনা করবে। সেই অভ্যাসের পাশে রাখলে, আর এভাবে মেলানোটা আমাদের, বিকাঈর হানীফ এমন মানুষ, ভালো দলিল যাকে এখনো নাড়াতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither in Worship Nor in Company",
+          "bn": "ইবাদতে নয়, দলেও নয়"
+        },
+        "p": [
+          {
+            "en": "Wa ma kana mina l-mushrikin. At-Tabari explains the clause twice. First as worship: Ibrahim (AS) did not associate any of Allah's creation with Him when he worshipped. Then as company: he was not of their number, nor among their helpers and allies, and Allah cleared His close friend of that. The same words close 2:135, 3:67, 6:161 and 16:123, and the reflection on 16:120 gathers the places where the Qur'an says this of him.",
+            "bn": "ওয়ামা কানা মিনাল মুশরিকীন। তাবারী বাক্যটি দুভাবে বুঝিয়ে দেন। প্রথমে ইবাদতের দিক থেকে: ইবরাহীম (আঃ) ইবাদতে আল্লাহর কোনো সৃষ্টিকে তাঁর সঙ্গে শরিক করতেন না। তারপর দলের দিক থেকে: তিনি তাদের একজন ছিলেন না, তাদের সাহায্যকারী বা মিত্রও ছিলেন না, আর আল্লাহ তাঁর খলীলকে এ থেকে মুক্ত ঘোষণা করেছেন। একই শব্দে শেষ হয় ২:১৩৫, ৩:৬৭, ৬:১৬১ ও ১৬:১২৩ আয়াত। কুরআন কোথায় কোথায় তাঁর সম্পর্কে এ কথা বলে, তা একত্রে আছে ১৬:১২০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "At-Tabari hears a request in this, addressed to everyone in the quarrel. He turns to the People of the Book and then to the worshippers of idols, and asks the same of both: worship Allah sincerely, and take no one and nothing as a lord beside Him. All of you admit, he says, that Ibrahim (AS) was on truth and straight guidance. The reflection on 2:135 follows that appeal to shared ground further.",
+            "bn": "তাবারী এর মধ্যে একটি আহ্বানও শোনেন, যা বিবাদের সব পক্ষের জন্য। তিনি প্রথমে ফেরেন আহলে কিতাবের দিকে, তারপর মূর্তিপূজারীদের দিকে, আর দুদলের কাছে একই জিনিস চান: খাঁটিভাবে আল্লাহর ইবাদত করা, তাঁর পাশে কাউকে বা কিছুকে রব না বানানো। তিনি বলেন, তোমরা সবাই তো মানো যে ইবরাহীম (আঃ) সত্য ও সরল হিদায়াতের উপর ছিলেন। সবার মেনে নেওয়া সেই ভিত্তির কথা আরও আছে ২:১৩৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "A word of care belongs here. The verse answers a claim made by some of the People of the Book in the time of the Prophet ﷺ, and several commentators hear in its last clause a hint at the listeners of that day. It licenses nothing against any living person or community, and it is no verdict on Jews or Christians as peoples. The clause says what Ibrahim (AS) was free of, and each reader can ask quietly: could the same be said of me?",
+            "bn": "এখানে একটু সতর্কতা দরকার। নবী ﷺ-এর সময়ে আহলে কিতাবের কিছু লোক যে দাবি করেছিল, আয়াতটি তার জবাব। শেষ বাক্যে কয়েকজন তাফসীরকার সেদিনের শ্রোতাদের প্রতি একটি ইঙ্গিতও শোনেন। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। জাতি হিসেবে ইহুদি বা খ্রিস্টানদের ব্যাপারে এটি কোনো রায়ও নয়। ইবরাহীম (আঃ) কী থেকে মুক্ত ছিলেন, বাক্যটি তা জানায়। পাঠক নিরিবিলিতে নিজেকে জিজ্ঞেস করতে পারেন: আমার সম্পর্কেও কি এ কথা বলা চলে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Far Off, Yet Inside His Legacy",
+          "bn": "দূরে থেকেও তাঁর উত্তরাধিকারে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di looks to the verses that follow. Having commanded them to follow Ibrahim (AS) in tawhid, he says, Allah commanded them to follow him in honouring His Sacred House, by the Hajj and other acts. Abu Hayyan makes the same link: the pilgrimage was among the greatest marks of Ibrahim's way, so once following him was commanded, the House and its virtues are mentioned. So the way also has places where a body must go and stand. The House itself belongs to the reflection on 3:96 and 3:97.",
+            "bn": "সা'দীর চোখ পরের আয়াতগুলোর দিকে। তিনি বলেন, তাওহীদে ইবরাহীম (আঃ)-এর অনুসরণের আদেশ দেওয়ার পর আল্লাহ আদেশ দিলেন তাঁর সম্মানিত ঘরকে মর্যাদা দেওয়ার কাজেও তাঁকে অনুসরণ করতে, হজ ও অন্য আমলের মাধ্যমে। আবু হাইয়ানও একই যোগসূত্র দেখান: হজ ছিল ইবরাহীমের মিল্লাতের সবচেয়ে বড় নিদর্শনগুলোর একটি। তাই তাঁর অনুসরণের আদেশের পরই এল সেই ঘর আর তার ফজিলতের কথা। এ পথের তাই কিছু জায়গাও আছে, যেখানে শরীর নিয়ে গিয়ে দাঁড়াতে হয়। ঘরটির কথা আছে ৩:৯৬ ও ৩:৯৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "One narration shows pilgrims being told this. The commentaries read here do not attach it to the verse. In Jami' at-Tirmidhi (883), Yazid ibn Shayban was with others at the standing-place of the Hajj, at a spot that was far off, when Ibn Mirba' al-Ansari (RA) came and said: \"I am a messenger whom the Messenger of Allah sent to you to say: 'Stay with your (Hajj) rites, for indeed you are following a legacy left by Ibrahim.'\" At-Tirmidhi calls it hasan, and says he knows it only through Ibn 'Uyaynah from 'Amr ibn Dinar.",
+            "bn": "হাজীদের এ কথাই জানানো হচ্ছে, এমন একটি বর্ণনা আছে। এখানে পড়া তাফসীরগুলো একে এ আয়াতের সঙ্গে যুক্ত করে না। জামে তিরমিযীতে (৮৮৩) আছে, ইয়াযীদ ইবন শাইবান অন্যদের সঙ্গে হজের অবস্থানের জায়গায় ছিলেন, বেশ দূরের এক স্থানে। তখন ইবন মিরবা আনসারী (রাঃ) এসে বললেন: \"আমি তোমাদের কাছে রাসূলুল্লাহ ﷺ-এর পাঠানো দূত। তিনি বলছেন: তোমরা তোমাদের হজের ইবাদতের স্থানেই থাকো, কারণ তোমরা ইবরাহীমের রেখে যাওয়া এক উত্তরাধিকারের উপর আছ।\" (আমাদের অনুবাদ) তিরমিযী একে হাসান বলেছেন। তিনি আরও বলেন, আমর ইবন দীনার থেকে ইবন উয়াইনার সূত্র ছাড়া এটি তাঁর জানা নেই।"
+          },
+          {
+            "en": "They were far off, and the message did not move them. It told them what they were standing on. A reader may be far off in another way, late to learning or alone in faith. From anywhere one can say of a verse that feels hard that Allah has told the truth, look for its proofs, as as-Sa'di's rule suggests, and do something this week that agrees with it. A prayer in our own words: O Allah, You have told the truth. Make my steps agree with my tongue, and keep my worship for You alone.",
+            "bn": "তাঁরা ছিলেন দূরে, আর বার্তাটি তাঁদের সরায়নি। শুধু জানিয়ে দিয়েছে, তাঁরা কিসের উপর দাঁড়িয়ে আছেন। পাঠকও হয়তো অন্যভাবে দূরে আছেন: শেখা শুরু করেছেন দেরিতে, কিংবা একাই ঈমান আগলে আছেন। যেখান থেকেই হোক, কিছু করা যায়। যে আয়াত কঠিন লাগে, তার ব্যাপারে বলুন, আল্লাহ সত্য বলেছেন। সা'দীর সূত্র ধরে তার দলিল খুঁজুন। আর এ সপ্তাহে তার সঙ্গে মেলে এমন একটি কাজ করুন। আমাদের নিজেদের ভাষায় একটি দোয়া: হে আল্লাহ, আপনি সত্য বলেছেন। আমার চলাকে আমার মুখের কথার সঙ্গে মিলিয়ে দিন, আর আমার ইবাদত শুধু আপনার জন্যই রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "3:96-97": {
     "sections": [
       {

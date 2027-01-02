@@ -82297,6 +82297,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let the thought of meeting your Lord move you to one good deed today, and ask Him directly for the protection no one else can give.",
     "lessonBn": "রবের সঙ্গে দেখা হওয়ার কথা মনে এলে আজই একটা ভালো কাজ করুন, আর যে আশ্রয় আর কেউ দিতে পারে না, তা সরাসরি তাঁর কাছেই চান।"
+  },
+  "3:95": {
+    "reflectionEn": "An argument has reached its end. Some had said that Allah's law forbade a certain food, and they were asked to bring their scripture and read it out. Now the Prophet ﷺ is told to say three short things. Allah has told the truth. So follow the way of Ibrahim. And Ibrahim was never one of those who set partners beside Allah. No liar is named and no victory is counted. The sentence says whose word is true, and then it asks for steps. I know how easily I stop after the first part. I win a point about religion and go home unchanged. If I say that Allah has told the truth, what in my day shows it? Whose way do my feet follow?",
+    "reflectionBn": "একটা বিতর্ক শেষ প্রান্তে এসে পৌঁছেছে। কেউ কেউ বলেছিল, আল্লাহর বিধানে নাকি একটি খাবার হারাম। তাদের বলা হয়েছিল নিজেদের কিতাব এনে পড়ে শোনাতে। এবার নবী ﷺ-কে ছোট ছোট তিনটি কথা বলতে বলা হলো। আল্লাহ সত্য বলেছেন। অতএব তোমরা ইবরাহীমের পথে চলো। আর ইবরাহীম কখনো তাদের একজন ছিলেন না, যারা আল্লাহর সঙ্গে শরিক বসায়। এখানে কোনো মিথ্যাবাদীর নাম নেই, জয়ের হিসাবও নেই। কার কথা সত্য, আয়াত সেটুকু জানায়, তারপর চায় পা বাড়ানো। প্রথম অংশে এসেই থেমে যাওয়া কত সহজ, তা আমি জানি। দ্বীনের তর্কে জিতে যাই, অথচ ঘরে ফিরি আগের মানুষটাই। আল্লাহ সত্য বলেছেন, এ কথা যদি মুখে বলি, তবে আমার দিনের কোন কাজে তা ধরা পড়ে? আমার পা আসলে কার পথে চলে?",
+    "pointsEn": [
+      "When did I last win a point about religion, and what did I do differently afterwards?",
+      "Which word of Allah do I repeat easily and find hard to live by?",
+      "Whose name do I honour, a prophet, a parent or a teacher, while leaving aside what that person stood for?",
+      "When clear proof goes against what I grew up with, what do I do in the first moment?",
+      "Is there a hope or a fear that I have quietly placed beside Allah?"
+    ],
+    "pointsBn": [
+      "শেষ কবে দ্বীনের কোনো তর্কে জিতেছি, আর তারপর আমার জীবনে কী বদলেছে?",
+      "আল্লাহর কোন কথাটি আমি সহজে মুখে আনি, কিন্তু মেনে চলতে কষ্ট হয়?",
+      "কোনো নবী, বাবা-মা বা শিক্ষকের নাম আমি সম্মান দিয়ে নিই, অথচ তিনি যার পক্ষে দাঁড়িয়েছিলেন তা পাশে সরিয়ে রাখি, এমন কি হয়?",
+      "ছোটবেলা থেকে যা জেনে এসেছি, পরিষ্কার দলিল তার বিপরীতে গেলে প্রথম মুহূর্তে আমি কী করি?",
+      "এমন কোনো আশা বা ভয় কি আছে, যাকে আমি চুপচাপ আল্লাহর পাশে জায়গা দিয়ে রেখেছি?"
+    ],
+    "lessonEn": "Say that Allah has told the truth, learn why you say it, and let your steps agree: follow the way of Ibrahim (AS), with nothing set beside Allah.",
+    "lessonBn": "বলুন, আল্লাহ সত্য বলেছেন। কেন বলছেন তা জানুন, আর চলাটাও সে কথার সঙ্গে মিলিয়ে নিন: ইবরাহীম (আঃ)-এর পথে চলুন, আল্লাহর পাশে কিছুই না রেখে।"
   }
 };
 
