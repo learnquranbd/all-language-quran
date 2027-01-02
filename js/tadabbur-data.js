@@ -81177,6 +81177,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A cup is being kept for those who fear their Lord. Leave what He has forbidden now, thank Him for what He allows, and wait for His gift with hope.",
     "lessonBn": "যারা রবকে ভয় করে, তাদের জন্য পানপাত্র রাখা আছে। তিনি যা হারাম করেছেন তা এখন ছেড়ে দিন, যা হালাল করেছেন তার শোকর করুন, আর আশা নিয়ে তাঁর উপহারের অপেক্ষায় থাকুন।"
+  },
+  "4:173": {
+    "reflectionEn": "All are gathered, and now the two groups hear their answer. Those who believed and did good are given their wages in full, with nothing missing. That alone would be justice kept to the last grain. Then comes more, from His bounty, and the verse does not say how much. Those who thought themselves too great for His worship meet a painful punishment, and look for someone to stand beside them and find no one. I notice where I am standing while I read. I like to count what I have done, and I like to have people who will back me. This verse asks me to do the work, leave the counting to Him, and hope for the part that no work of mine could earn.",
+    "reflectionBn": "সবাইকে একত্র করা হয়েছে, এবার দুই দল তাদের ফয়সালা শুনছে। যারা ঈমান এনেছে আর নেক আমল করেছে, তারা মজুরি পাবে পুরোপুরি, কিছুই কম পড়বে না। শুধু এটুকু হলেও ইনসাফের কোনো কমতি থাকত না। এরপর আসে আরও, তাঁর নিজের অনুগ্রহ থেকে, আর কতটা আরও, আয়াত তা বলে না। যারা নিজেদের তাঁর ইবাদতের চেয়ে বড় ভেবেছিল, তাদের জন্য কষ্টের শাস্তি। পাশে দাঁড়ানোর কাউকে খুঁজবে, পাবে না। পড়তে পড়তে নিজের জায়গাটা খেয়াল করি। কী কী করেছি তা গুনতে আমার ভালো লাগে, আমার পক্ষে দাঁড়াবে এমন মানুষ পেলেও ভালো লাগে। আয়াত আমাকে বলে, কাজটা করো, গোনার ভার তাঁর হাতে ছাড়ো, আর আশা রাখো সেই অংশটুকুর, যা আমার কোনো আমল দিয়ে কেনা যায় না।",
+    "pointsEn": [
+      "Which good deed am I still waiting for people to repay, when Allah has promised its wage in full?",
+      "Do I ask Allah only for what I think I have earned, or also for more from His bounty?",
+      "Is there a command of Allah I quietly treat as beneath me or not meant for someone like me?",
+      "Whose support makes me feel safe, and what could they do for me on the Day I stand before Allah?",
+      "What small deed can I do today without keeping count of it?"
+    ],
+    "pointsBn": [
+      "কোন ভালো কাজের প্রতিদান আমি এখনো মানুষের কাছে আশা করে বসে আছি, অথচ আল্লাহ তার পুরো মজুরির কথা দিয়ে রেখেছেন?",
+      "আল্লাহর কাছে কি শুধু ততটুকুই চাই, যতটুকু আমার পাওনা বলে মনে হয়, নাকি তাঁর অনুগ্রহ থেকে আরও বেশিও চাই?",
+      "আল্লাহর এমন কোনো হুকুম কি আছে, যা আমি মনে মনে নিজের মর্যাদার চেয়ে ছোট ভাবি, বা ভাবি এটা আমার মতো মানুষের জন্য নয়?",
+      "কার সমর্থন থাকলে আমি নিজেকে নিরাপদ ভাবি? যেদিন আল্লাহর সামনে দাঁড়াব, সেদিন সে আমার কী কাজে আসবে?",
+      "হিসাব না রেখে আজ কোন ছোট ভালো কাজটা আমি করতে পারি?"
+    ],
+    "lessonEn": "Believe, do good and worship Allah without pride: He pays every wage in full and adds more from His bounty, and apart from Him no one can protect or help.",
+    "lessonBn": "ঈমান আনুন, নেক আমল করুন, অহংকার ছেড়ে আল্লাহর ইবাদত করুন; তিনি প্রতিটি মজুরি পুরোপুরি দেন, নিজ অনুগ্রহ থেকে আরও বাড়িয়ে দেন, আর তিনি ছাড়া কেউ রক্ষা বা সাহায্য করতে পারে না।"
   }
 };
 

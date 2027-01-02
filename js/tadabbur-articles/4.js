@@ -18379,6 +18379,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:173": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Gathering, Two Answers",
+          "bn": "একই সমাবেশ, দুই রকম জবাব"
+        },
+        "p": [
+          {
+            "en": "The verse before ended with a gathering. Whoever disdains Allah's worship and is arrogant, 4:172 said, He will gather them to Himself all together. What happens after that was left unsaid, and 4:173 says it. As-Sa'di introduces the verse as the detail of a judgement: then He set out His ruling about them. Ibn Kathir joins the two with a single word, wa li-hadha, and for this reason He said. The reflection on 4:172 tells who the near servants are; here the question is what each group receives.",
+            "bn": "আগের আয়াত শেষ হয়েছিল এক সমাবেশের কথায়। ৪:১৭২ বলেছিল, যে আল্লাহর ইবাদতকে হেয় মনে করে আর অহংকার করে, তিনি তাদের সবাইকে নিজের কাছে একত্র করবেন। তারপর কী হবে, সেখানে বলা হয়নি। ৪:১৭৩ সেটাই বলে। সা'দীর ভাষায়, এরপর আল্লাহ তাদের ব্যাপারে নিজের ফয়সালা খুলে বললেন। ইবন কাসীর দুই আয়াতকে জোড়েন ছোট্ট একটা কথায়, ওয়া লিহাযা: এ কারণেই তিনি বললেন। নৈকট্যপ্রাপ্ত বান্দা কারা, সে আলোচনা ৪:১৭২ আয়াতের লেখায় আছে। এখানে প্রশ্ন হলো, কোন দল কী পাবে।"
+          },
+          {
+            "en": "The answer comes in two halves, each opened by amma, as for. The first ten Arabic words belong to those who believed and did righteous deeds; the other sixteen belong to those who disdained and were arrogant. 4:172 had closed on the proud, yet 4:173 answers the believers first. A reader can set 3:56 and 3:57 beside it, which also follow a passage on 'Isa (AS). There the order is reversed: first those who disbelieved, who have no helpers, then those who believed, with the same promise, He will pay them their wages in full.",
+            "bn": "জবাব আসে দুই ভাগে, প্রতিটির শুরুতে আম্মা, অর্থাৎ আর যারা। আরবির প্রথম দশটি শব্দ তাদের জন্য, যারা ঈমান এনেছে ও নেক আমল করেছে। বাকি ষোলোটি তাদের জন্য, যারা হেয় মনে করেছে ও অহংকার করেছে। ৪:১৭২ শেষ হয়েছিল অহংকারীদের কথায়, অথচ ৪:১৭৩ আগে জবাব দেয় মুমিনদের। পাঠক পাশে রাখতে পারেন ৩:৫৬ ও ৩:৫৭ আয়াত, সেগুলোও এসেছে ঈসা (আঃ)-এর আলোচনার পরে। সেখানে ক্রমটা উল্টো: আগে যারা কুফরী করেছে, যাদের কোনো সাহায্যকারী নেই, তারপর মুমিনরা, আর তাদের জন্য হুবহু একই ওয়াদা, তিনি তাদের মজুরি পুরোপুরি দেবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Arrive as Servants",
+          "bn": "বান্দা হয়েই যাঁরা পৌঁছান"
+        },
+        "p": [
+          {
+            "en": "Who are the first group? At-Tabari's description is fuller than the few words of the verse. They are the believers who affirm Allah's oneness, who submit to Him in obedience and humble themselves to Him in servanthood, and who do righteous deeds. The word he uses for servanthood, 'ubudiyya, comes from the same root as the 'abd of 4:172. So on his reading the believer here is the plain opposite of the person who disdained. The Messiah (AS) and the near angels would never scorn that name, and these people lived by it too.",
+            "bn": "প্রথম দলটি কারা? আয়াতে তাদের পরিচয় কয়েকটি শব্দে, তাবারী তা আরেকটু খুলে বলেন। তারা সেই মুমিন, যারা আল্লাহকে এক বলে স্বীকার করে, আনুগত্যে তাঁর সামনে নত থাকে, বান্দা হিসেবে তাঁর কাছে নিজেকে ছোট করে, আর নেক আমল করে। বান্দা হওয়া বোঝাতে তিনি যে শব্দটি আনেন, উবুদিয়্যাহ, তার ধাতু আর ৪:১৭২ আয়াতের আবদ শব্দের ধাতু এক। তাঁর ব্যাখ্যায় তাই এখানকার মুমিন হলো সেই হেয় মনে করা লোকটির ঠিক বিপরীত। মাসীহ (আঃ) ও নৈকট্যপ্রাপ্ত ফেরেশতারা যে পরিচয়কে কখনো ছোট ভাবেন না, এরাও সেই পরিচয় নিয়েই বেঁচেছে।"
+          },
+          {
+            "en": "He then explains what the deeds are. It means that they come to their Lord having believed in Him and in His messengers, and having acted on what His messengers brought them from Him, doing what He commanded and keeping away from what He forbade. As-Sa'di spreads the same phrase across a whole life. They joined the faith they were commanded to have with good works, obligatory and recommended, and these include both the rights of Allah and the rights of His servants. A prayer belongs on that list, and so does a debt honestly repaid.",
+            "bn": "এরপর তিনি আমলের কথাটা বুঝিয়ে দেন। তারা রবের কাছে পৌঁছাবে এমন অবস্থায় যে তাঁর ওপর ও তাঁর রাসূলদের ওপর ঈমান এনেছে, আর রাসূলরা তাঁর কাছ থেকে যা এনেছেন সে অনুযায়ী চলেছে: যা করতে বলেছেন তা করেছে, যা নিষেধ করেছেন তা থেকে দূরে থেকেছে। সা'দী একই কথাকে পুরো জীবনের ওপর ছড়িয়ে দেন। যে ঈমানের হুকুম তারা পেয়েছে, তার সঙ্গে তারা জুড়েছে নেক আমল, ওয়াজিব ও মুস্তাহাব দুটোই। এর মধ্যে আল্লাহর হকও আছে, বান্দার হকও আছে। সেই তালিকায় নামায যেমন থাকে, সততার সঙ্গে শোধ করা ঋণও তেমনি থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wages With Nothing Held Back",
+          "bn": "মজুরিতে কিছুই বাকি থাকে না"
+        },
+        "p": [
+          {
+            "en": "Fa-yuwaffihim ujurahum: He will give them their wages in full. At-Tabari explains it as giving them the recompense of their righteous deeds wafiyan tamman, full and complete. He also says it from the other side: He pays them in full and does not take anything away from the reward of their deeds. Ibn Kathir says that He gives them reward according to the measure of their righteous deeds. As-Sa'di calls them the wages Allah has attached to deeds, and adds that each person receives according to his faith and his work.",
+            "bn": "ফাইউওয়াফফীহিম উজূরাহুম: তিনি তাদের মজুরি পুরোপুরি দেবেন। তাবারী এর অর্থ করেন, নেক আমলের প্রতিদান তিনি তাদের দেবেন ওয়াফিয়ান তাম্মান, ভরপুর ও সম্পূর্ণ। একই কথা তিনি উল্টো দিক থেকেও বলেন: আল্লাহ তাদের পুরোটা দেবেন, আমলের সওয়াব থেকে কিছুই কমাবেন না। ইবন কাসীর বলেন, তিনি তাদের সওয়াব দেবেন নেক আমলের পরিমাণ অনুযায়ী। সা'দীর কথায়, এ হলো সেই মজুরি যা আল্লাহ আমলের সঙ্গে বেঁধে দিয়েছেন, আর প্রত্যেকে পাবে তার নিজের ঈমান ও আমল অনুসারে।"
+          },
+          {
+            "en": "The word is ujur, wages, and it is a generous word for Him to choose. A wage is something a worker can expect. At-Tabari ties it to a promise: Allah promised the believer who comes with one good deed ten like it, and that, he says, is the wage of every worker among the people of faith, and its amount is fixed. Then he adds a sentence that changes how the wage looks: even so, all of it is from His bounty to His servants. What is called pay was a gift before it was pay.",
+            "bn": "শব্দটি উজূর, মানে মজুরি। আল্লাহ নিজে এ শব্দ বেছে নিয়েছেন, এটাই বড় দয়া, কারণ মজুরি এমন জিনিস যা শ্রমিক আশা করতে পারে। তাবারী একে জোড়েন এক ওয়াদার সঙ্গে: যে মুমিন একটি নেকি নিয়ে আসবে, আল্লাহ তাকে তার ১০ গুণ দেওয়ার কথা দিয়েছেন। তাঁর মতে এটাই ঈমানদার প্রত্যেক আমলকারীর মজুরি, আর এর পরিমাণ নির্দিষ্ট। তারপর তিনি এমন একটি কথা যোগ করেন, যাতে মজুরির চেহারাই বদলে যায়: তবু এর সবটাই বান্দার ওপর তাঁর অনুগ্রহ। যাকে মজুরি বলা হচ্ছে, মজুরি হওয়ার আগেই তা ছিল দান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Part Left Without a Figure",
+          "bn": "যে অংশের অঙ্ক বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "Wa yaziduhum min fadlihi: and He will give them more from His bounty. Here at-Tabari draws a clear line between the two gifts. The full wage has a known limit, the ten. The increase has none: Allah has not told them its amount and has not set an end to it. He increases whom He wills of His creation by as much as He wills, and there is no limit to it at which anyone could stop. So the verse moves from a gift whose size is known to a gift whose size is not.",
+            "bn": "ওয়া ইয়াযীদুহুম মিন ফাদলিহী: আর নিজ অনুগ্রহ থেকে তাদের আরও বাড়িয়ে দেবেন। এখানে তাবারী দুই দানের মাঝে পরিষ্কার একটা রেখা টানেন। পুরো মজুরির সীমা জানা, তা ১০ গুণ। বাড়তি অংশের কোনো সীমা নেই: এর পরিমাণ আল্লাহ তাদের জানাননি, শেষ কোথায় তা-ও বলে দেননি। সৃষ্টির মধ্যে যাকে চান, যতটা চান, তিনি বাড়িয়ে দেন। এর এমন কোনো সীমা নেই যেখানে গিয়ে থামতে হবে। আয়াত তাই মাপ জানা এক দান থেকে এগিয়ে যায় মাপ না জানা আরেক দানের দিকে।"
+          },
+          {
+            "en": "He knows that others did put figures on it. Some said the increase goes up to seven hundred times, he reports, and others said up to two thousand. He names neither group here and does not argue with them, since he has already set out that disagreement earlier in his work. The reflection on 2:261 follows the question of seven hundred. For this verse his own explanation leaves the amount open. The verse itself mentions His bounty and gives no number.",
+            "bn": "কেউ কেউ যে এর অঙ্কও বলেছেন, তাবারী তা জানেন। তিনি জানান, কারও মতে বাড়তি অংশ সাতশো গুণ পর্যন্ত, আবার অন্যদের মতে দুই হাজার পর্যন্ত। এখানে তিনি কোনো দলের নাম নেন না, তাদের সঙ্গে তর্কেও যান না, কারণ এ মতভেদ তিনি তাঁর কিতাবে আগেই আলোচনা করে এসেছেন। সাতশো গুণের প্রশ্নটি ২:২৬১ আয়াতের লেখায় আছে। এ আয়াতে তাঁর নিজের ব্যাখ্যা পরিমাণটা খোলাই রাখে। আয়াতেও আছে শুধু আল্লাহর অনুগ্রহের কথা, কোনো সংখ্যা নেই।"
+          },
+          {
+            "en": "A general narration carries the same two steps, though none of the commentaries read here attaches it to this verse. In Sahih Muslim (2687), Abu Dharr (RA) reports the Prophet ﷺ relating from Allah that a good deed brings ten like it, and then more. The reflection on 6:160 quotes its wording. And earlier in this same surah, 4:40 says that Allah does not do an atom's weight of wrong, and that if there is a good deed He multiplies it and gives from Himself a great reward.",
+            "bn": "একটি সাধারণ হাদীসেও এই দুই ধাপ আছে, যদিও এখানে দেখা কোনো তাফসীর সেটিকে এ আয়াতের সঙ্গে জোড়েনি। সহীহ মুসলিমে (২৬৮৭) আবু যার (রাঃ) জানান, নবী ﷺ আল্লাহর কথা বর্ণনা করেছেন যে একটি নেকির জন্য আছে তার ১০ গুণ, তারপর আরও। হাদীসটির পুরো ভাষ্য ৬:১৬০ আয়াতের লেখায় আছে। আর এ সূরাতেই আগে ৪:৪০ বলেছে, আল্লাহ অণু পরিমাণও জুলুম করেন না, আর কোনো নেকি থাকলে তিনি তা বহুগুণ করেন এবং নিজের কাছ থেকে দেন মহা পুরস্কার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Ways of Naming It",
+          "bn": "বাড়তিটুকুর আরও পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir names where the increase comes from: His bounty, His kindness, the breadth of His mercy and His giving. Al-Baghawi says it is multiplied reward such as no eye has seen, no ear has heard and has not crossed a human heart. He does not present those words as a hadith here, but the reflection on 32:17 quotes the narration in al-Bukhari where similar words stand. As-Sa'di says it is reward that their deeds did not attain, that their actions did not reach, and that never occurred to them.",
+            "bn": "ইবন কাসীর বলেন বাড়তি অংশ কোথা থেকে আসে: আল্লাহর অনুগ্রহ, তাঁর ইহসান, তাঁর রহমতের প্রশস্ততা আর তাঁর দান থেকে। বাগাভীর মতে এ হলো এমন বহুগুণ সওয়াব, যা কোনো চোখ দেখেনি, কোনো কান শোনেনি, কোনো মানুষের মনেও আসেনি। এখানে তিনি কথাগুলোকে হাদীস বলে উল্লেখ করেননি, তবে বুখারীর যে হাদীসে এর কাছাকাছি কথা আছে, তা ৩২:১৭ আয়াতের লেখায় উদ্ধৃত। সা'দী বলেন, এ সেই সওয়াব, যা তাদের আমল দিয়ে অর্জিত হয়নি, তাদের কাজ যার নাগাল পায়নি, আর যা তাদের মনেও কখনো আসেনি।"
+          },
+          {
+            "en": "He goes on to list what it includes: everything in the Garden, its food and drink, its spouses, its sights and its joy, the delight of heart and soul and the delight of the body. Then he widens it further, to every good of religion and of this world that Allah has attached to faith and righteous work. So for him the extra is not kept only for later. A worshipper who finds some calm after a prayer, and had not thought to ask for it, can thank Allah for it as part of His bounty.",
+            "bn": "এরপর তিনি গুনে গুনে বলেন এর মধ্যে কী কী আছে: জান্নাতের সবকিছু, তার খাবার ও পানীয়, দাম্পত্য সঙ্গ, দৃশ্য আর আনন্দ, অন্তর ও রূহের সুখ, শরীরের সুখ। তারপর পরিধি আরও বাড়িয়ে দেন: ঈমান ও নেক আমলের সঙ্গে আল্লাহ দ্বীন ও দুনিয়ার যত কল্যাণ জুড়ে দিয়েছেন, সবই এর ভেতরে পড়ে। তাঁর কাছে তাই বাড়তি দানটা শুধু পরকালের জন্য তুলে রাখা নয়। নামাযের পর কেউ যদি মনে একটু শান্তি পায়, যা চাওয়ার কথা তার মাথায়ও আসেনি, সে সেটাকেও আল্লাহর অনুগ্রহ জেনে শুকরিয়া আদায় করতে পারে।"
+          },
+          {
+            "en": "There is also a report about intercession. Ibn Kathir relays from Ibn Mardawayh a narration, raised to the Prophet ﷺ, that explains the increase by that subject. He says himself that its chain is not established, and that when it is related as Ibn Mas'ud's (RA) own words it is good. It is only mentioned here, and nothing is built on it. The same promise returns in 24:38, 35:30 and 42:26. The reflections on 35:29 and 42:26 set out what was said there about intercession, and the first reports Ma'arif al-Qur'an placing the sight of Allah foremost. No commentary read here names a hadith of al-Bukhari or Muslim for 4:173.",
+            "bn": "শাফাআত নিয়েও একটি বর্ণনা আছে। ইবন কাসীর ইবন মারদাওয়াইহ থেকে নবী ﷺ-এর নামে বর্ণিত একটি রেওয়ায়েত আনেন, যা বাড়তি অংশকে শাফাআতের প্রসঙ্গে ব্যাখ্যা করে। তিনি নিজেই বলেন, এর সনদ প্রমাণিত নয়, আর ইবন মাসউদ (রাঃ)-এর নিজের কথা হিসেবে বর্ণিত হলে তা ভালো। এখানে শুধু উল্লেখটুকু করা হলো, এর ওপর কোনো কথা দাঁড় করানো হয়নি। একই ওয়াদা আবার এসেছে ২৪:৩৮, ৩৫:৩০ ও ৪২:২৬ আয়াতে। সেখানে শাফাআত নিয়ে কী বলা হয়েছে, তা আছে ৩৫:২৯ ও ৪২:২৬ আয়াতের লেখায়। প্রথমটিতে এ-ও আছে যে মাআরিফুল কুরআন আল্লাহকে দেখার সৌভাগ্যকে সবার আগে রাখে। এখানে দেখা কোনো তাফসীর ৪:১৭৩ আয়াতের জন্য বুখারী বা মুসলিমের কোনো হাদীসের কথা বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Tear Moved Off the Cheek",
+          "bn": "গাল থেকে সরিয়ে দেওয়া অশ্রু"
+        },
+        "p": [
+          {
+            "en": "The second group is described by two verbs, istankafu and istakbaru. Al-Qurtubi's comment under this verse is almost all about the first. Its root is n-k-f, he says, and the ya, sin and ta before it are additions. Verbs from this root, he says, mean keeping a thing clear of what is felt to be beneath it. Then he quotes az-Zajjaj, who explains istankafa as scorned, and takes it from an expression for a small gesture: moving a tear away from your cheek with your finger.",
+            "bn": "দ্বিতীয় দলের পরিচয় দুটি ক্রিয়ায়, ইসতানকাফূ আর ইসতাকবারূ। এ আয়াতের নিচে কুরতুবীর প্রায় পুরো আলোচনাই প্রথমটি নিয়ে। তিনি বলেন, এর মূল ধাতু ন-ক-ফ, তার আগের ইয়া, সীন ও তা বাড়তি অক্ষর। তাঁর কথায়, এ ধাতুর ক্রিয়াগুলোর অর্থ কোনো কিছুকে তার মর্যাদার চেয়ে ছোট জিনিস থেকে দূরে রাখা। এরপর তিনি যাজ্জাজের কথা আনেন। যাজ্জাজ ইসতানকাফার অর্থ করেন হেয় মনে করল, আর বলেন, শব্দটি এসেছে ছোট্ট এক ভঙ্গি বোঝানোর কথা থেকে: আঙুল দিয়ে গাল থেকে চোখের পানি সরিয়ে দেওয়া।"
+          },
+          {
+            "en": "Under it is said, he adds another origin: nakaf, a fault, as when people say that a man has no nakaf in some matter, no blemish. Then he gathers these senses over the Messiah (AS): he will not refuse servanthood, nor hold himself clear of it, nor break off from it, nor find fault with it. Turn that sentence around, as I read it, and it describes the people of 4:173. They saw a flaw where there was an honour, and they brushed worship away like something wiped off the face.",
+            "bn": "'বলা হয়' কথাটি দিয়ে তিনি আরেকটি উৎসও জানান: নাকাফ, মানে দোষ। যেমন লোকে বলে, অমুক ব্যাপারে তার কোনো নাকাফ নেই, অর্থাৎ কোনো খুঁত নেই। তারপর সব অর্থ একসঙ্গে করে তিনি মাসীহ (আঃ)-এর কথায় ফেরেন: বান্দা হতে তিনি অস্বীকার করবেন না, তা থেকে নিজেকে দূরে রাখবেন না, তা ছেড়ে দেবেন না, তাতে কোনো দোষও দেখবেন না। আমার পাঠে, কথাটা উল্টে দিলেই ৪:১৭৩ আয়াতের লোকগুলোর ছবি পাওয়া যায়। যেখানে সম্মান ছিল, সেখানে তারা খুঁত দেখেছে, আর মুখ থেকে কিছু ঝেড়ে ফেলার মতো করে ইবাদতকে সরিয়ে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Helpers They Once Had",
+          "bn": "দুনিয়ার সেই সাহায্যকারীরা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says these are people who held themselves too great to affirm that they are Allah's servants and to yield to Him in obedience, and were too proud to humble themselves in His worship. The punishment is alim, which he explains as painful. As-Sa'di says it is Allah's displeasure and anger, and the kindled Fire. Ibn Kathir recalls 40:60, where those too proud for His worship enter Hell abased, and sees a likeness between the two states: brought low, just as they had been refusing and proud. The reflection on 40:60 treats that ending.",
+            "bn": "তাবারী বলেন, এরা সেই লোক, যারা আল্লাহর বান্দা বলে নিজেদের স্বীকার করতে আর আনুগত্যে তাঁর সামনে নত হতে নিজেদের বেশি বড় ভেবেছিল, তাঁর ইবাদতে নিজেকে ছোট করতে যাদের অহংকারে বেধেছিল। শাস্তিটি আলীম, তাঁর ব্যাখ্যায় কষ্টদায়ক। সা'দীর মতে তা আল্লাহর অসন্তুষ্টি ও ক্রোধ, আর প্রজ্বলিত আগুন। ইবন কাসীর মনে করিয়ে দেন ৪০:৬০ আয়াত, যেখানে তাঁর ইবাদতে অহংকারীরা জাহান্নামে ঢোকে লাঞ্ছিত হয়ে। দুই অবস্থার মিলও তিনি দেখান: তারা সেখানে অপমানিত, ঠিক যেমন এখানে তারা ছিল অবাধ্য ও অহংকারী। সেই পরিণতির আলোচনা ৪০:৬০ আয়াতের লেখায় আছে।"
+          },
+          {
+            "en": "The verse then says that they will not find, for themselves, besides Allah, any protector or helper. At-Tabari explains the helper by a memory. No one will rescue them from their Lord or push away by his strength what has come down on them, as their helpers used to do in this world, standing up for them and defending them whenever other people meant them harm. As-Sa'di divides the two words by need: nobody to take charge of them and bring them what they want, and nobody to help them and keep off what they fear.",
+            "bn": "এরপর আয়াত বলে, আল্লাহ ছাড়া নিজেদের জন্য তারা কোনো অভিভাবক পাবে না, সাহায্যকারীও না। সাহায্যকারী কথাটা তাবারী বোঝান পুরোনো দিনের কথা মনে করিয়ে। রবের হাত থেকে তাদের কেউ উদ্ধার করবে না, যা নেমে এসেছে তা নিজের শক্তিতে কেউ সরাবে না, যেমনটা দুনিয়ায় তাদের সাহায্যকারীরা করত: অন্য মানুষ তাদের ক্ষতি করতে চাইলে এরা পাশে দাঁড়াত, তাদের রক্ষা করত। সা'দী শব্দ দুটিকে ভাগ করেন প্রয়োজন দিয়ে: এমন কেউ নেই যে দায়িত্ব নিয়ে তাদের চাওয়া জিনিস এনে দেবে, আর এমন কেউ নেই যে সাহায্য করে তাদের ভয়ের জিনিস ঠেকিয়ে দেবে।"
+          },
+          {
+            "en": "One thing must be said plainly. The verse describes those who refuse Allah's worship out of pride, and what He will judge about them on a Day that belongs to Him. It licenses nothing against any living person or community, whatever their faith: no insult, no harm, and no claim to know how anyone's life will end. Nor is a person who stands alone today, without family or backing, being told that Allah has abandoned them. The verse speaks of those who turned from Him, and its warning is for the one who reads it.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। যারা অহংকারের কারণে আল্লাহর ইবাদত প্রত্যাখ্যান করে, আয়াত তাদের কথা বলছে, আর বলছে সেই দিনের ফয়সালার কথা, যে দিনের মালিক তিনি। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে, তাদের ধর্ম যা-ই হোক, এ আয়াত কিছুরই অনুমতি দেয় না: অপমান নয়, ক্ষতি নয়, কার জীবন কীভাবে শেষ হবে তা জানার দাবিও নয়। আজ যে মানুষটি একা, যার পরিবার নেই বা পাশে কেউ নেই, তাকেও বলা হচ্ছে না যে আল্লাহ তাকে ছেড়ে দিয়েছেন। কথাটা তাদের নিয়ে, যারা তাঁর দিক থেকে মুখ ফিরিয়েছে, আর সতর্কবাণীটা তার জন্য, যে আয়াতটি পড়ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "My Deed, His Bounty",
+          "bn": "আমার আমল, তাঁর অনুগ্রহ"
+        },
+        "p": [
+          {
+            "en": "Put the two halves together and a person can ask where their confidence rests. The proud trusted their own greatness and the people behind them, and the verse leaves them with neither. The believers bring deeds, and the verse does not belittle those deeds; every deed is paid. Yet the last word about them is bounty, and it belongs to Him. Someone who cares for an ageing parent unnoticed, or who is too weak for more than a short prayer and thinks it worthless, can hold on to both parts: no deed done for Him is lost, and what comes back is not limited to what was given.",
+            "bn": "দুই অংশ পাশাপাশি রাখলে মানুষ নিজেকে জিজ্ঞেস করতে পারে, আমার ভরসা কোথায়। অহংকারীরা ভরসা করেছিল নিজের বড়ত্বে আর পেছনে থাকা লোকজনের ওপর, আয়াতের শেষে দুটোর কোনোটাই তাদের হাতে থাকে না। মুমিনরা নিয়ে আসে আমল। আয়াত সেই আমলকে ছোট করে না, প্রতিটির মজুরি দেওয়া হয়। তবু তাদের নিয়ে শেষ কথাটা অনুগ্রহ, আর তা আল্লাহর। যে মানুষ সবার চোখের আড়ালে বুড়ো মা বা বাবার সেবা করে যাচ্ছে, কিংবা যার শরীরে ছোট একটি নামাযের বেশি শক্তি নেই আর সেটুকুকেও সে মূল্যহীন ভাবে, সে দুটো কথাই ধরে রাখতে পারে: আল্লাহর জন্য করা কোনো আমল হারাবে না, আর যা ফিরে আসবে তা শুধু দেওয়াটুকুর সমান হয়ে থেমে থাকবে না।"
+          },
+          {
+            "en": "After a good deed, I can leave it with Allah and not go back over it to see who noticed. And when a command of His feels beneath me, such as apologising when I was wrong or praying where others can see, I can remember the finger and the tear, and not brush it away. Humility before Allah does not ask anyone to accept ill-treatment from people. Then I can ask in my own words: O Allah, accept the little I have done, do not let me be too proud to be Your servant, and give me more from Your bounty.",
+            "bn": "ভালো কাজ করার পর তা আল্লাহর কাছে জমা রেখে দিই, কে দেখল তা জানতে বারবার পেছনে না ফিরি। আর তাঁর কোনো হুকুম যখন নিজের জন্য ছোট মনে হয়, যেমন নিজের ভুল হলে মাফ চাওয়া বা মানুষের সামনে নামাযে দাঁড়ানো, তখন সেই আঙুল আর অশ্রুর কথা মনে করি, হুকুমটাকে সরিয়ে না দিই। আল্লাহর সামনে বিনয়ী হওয়া মানে মানুষের দুর্ব্যবহার মেনে নেওয়া নয়। তারপর নিজের সহজ ভাষায় চাই: হে আল্লাহ, যে সামান্যটুকু করেছি তা কবুল করুন, আপনার বান্দা হতে আমার যেন কখনো অহংকারে না বাধে, আর আপনার অনুগ্রহ থেকে আমাকে আরও দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "4:174": {
     "sections": [
       {
