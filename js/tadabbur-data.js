@@ -81797,6 +81797,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Call on Allah, who hears and answers; whatever is worshipped besides Him gives no answer now and will disown that worship on the Day of Resurrection.",
     "lessonBn": "আল্লাহকেই ডাকুন, তিনি শোনেন এবং সাড়া দেন। তাঁকে ছাড়া আর যা কিছুর ইবাদত করা হয়, তা আজ কোনো সাড়া দেয় না, আর কিয়ামতের দিন সেই ইবাদতকে অস্বীকার করবে।"
+  },
+  "16:32": {
+    "reflectionEn": "Beside a dying person we hear a breath slow down and stop. This verse lets us hear what the angels say: peace be upon you, and, whether then or in the Hereafter, enter the Garden for what you used to do. It calls the people they come to good, and that word has been understood in several ways, among them faith kept clean, deeds and words kept clean, a heart at rest about where it is going. I need not choose one before it asks something of me. Each of these is something to care for while I am well. If someone I love had a hard end, this verse hands me no verdict on them. I can pray for them, and leave them with the Lord who knows them.",
+    "reflectionBn": "মৃত্যুপথযাত্রীর পাশে বসে আমরা শুনি, শ্বাস ধীর হতে হতে থেমে গেল। ফেরেশতারা কী বলেন, এ আয়াত আমাদের তা শোনায়: তোমাদের উপর শান্তি, আর তখনই হোক বা আখিরাতে, তোমরা যা করতে তার জন্য জান্নাতে প্রবেশ করো। যাঁদের কাছে তাঁরা আসেন, আয়াত তাঁদের বলে পবিত্র, ভালো। শব্দটি কয়েকভাবে বোঝা হয়েছে, যেমন নির্ভেজাল ঈমান, পরিচ্ছন্ন কাজ ও কথা, কোথায় যাচ্ছে তা নিয়ে নিশ্চিন্ত মন। আমার কাছে এ শব্দের দাবি বুঝতে এর একটিকে বেছে নেওয়া জরুরি নয়। প্রতিটিই এমন জিনিস, সুস্থ থাকতে থাকতেই যার যত্ন নিতে হয়। আর আমার প্রিয় কারও শেষটা যদি কষ্টের হয়ে থাকে, এ আয়াত তাঁর সম্পর্কে কোনো রায় আমার হাতে তুলে দেয় না। আমি তাঁর জন্য দোয়া করতে পারি, আর তাঁকে সেই রবের কাছে সঁপে দিতে পারি যিনি তাঁকে জানেন।",
+    "pointsEn": [
+      "If my heart, my tongue and my hands were looked at today, which of the three most needs cleaning?",
+      "What do I do regularly that I would be glad to hear called 'what you used to do'?",
+      "When I say peace be upon you to someone, do I mean that they are safe from me?",
+      "Have I ever judged someone by how they died, and can I let that judgement go?",
+      "Whom have I lost that I could pray for tonight, without searching their last hours for a sign?"
+    ],
+    "pointsBn": [
+      "আজ যদি আমার অন্তর, জিহ্বা আর হাত খুলে দেখা হয়, তিনটির কোনটি পরিষ্কার করা সবচেয়ে জরুরি?",
+      "নিয়মিত করি এমন কোন কাজটির কথা 'তোমরা যা করতে' বলে শুনতে পেলে আমি খুশি হব?",
+      "কাউকে সালাম দেওয়ার সময় আমি কি সত্যিই বোঝাই যে আমার দিক থেকে তিনি নিরাপদ?",
+      "কারও মৃত্যু কীভাবে হলো তা দেখে আমি কি কখনো তাঁকে বিচার করেছি? সেই বিচার কি এখন ছেড়ে দিতে পারি?",
+      "যাঁদের হারিয়েছি, তাঁদের মধ্যে কার জন্য আজ রাতে দোয়া করতে পারি, তাঁর শেষ সময়ে কোনো ইঙ্গিত না খুঁজে?"
+    ],
+    "lessonEn": "Care for your faith, your words and your deeds while you are well, hope for the angels' greeting of peace, and never read a hard death as a verdict on anyone.",
+    "lessonBn": "সুস্থ থাকতেই নিজের ঈমান, কথা ও কাজের যত্ন নিন, ফেরেশতাদের সালামের আশা রাখুন, আর কারও কষ্টের মৃত্যুকে কখনো তাঁর বিরুদ্ধে রায় ভাববেন না।"
   }
 };
 

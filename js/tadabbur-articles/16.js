@@ -3767,6 +3767,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:32": {
+    "sections": [
+      {
+        "h": {
+          "en": "Whom the Gardens Were For",
+          "bn": "বাগানগুলো যাঁদের জন্য"
+        },
+        "p": [
+          {
+            "en": "Alladhina tatawaffahumu l-mala'ikatu tayyibin: those whom the angels take in death while they are good. The verse before it ended, thus does Allah reward the mindful, and at-Tabari does not let that sentence close. He repeats it and runs straight on: thus does Allah reward the mindful, whose souls the angels of Allah take while they are good. Al-Muyassar joins the two verses in the same way, as the reflection on 16:31 shows. As-Sa'di puts the link into a phrase: they are taken while still going on in their taqwa.",
+            "bn": "আল্লাযীনা তাতাওয়াফফাহুমুল মালাইকাতু তাইয়্যিবীন: ফেরেশতারা যাঁদের মৃত্যু ঘটান যখন তাঁরা পবিত্র, ভালো। আগের আয়াত শেষ হয়েছিল এই বলে, এভাবেই আল্লাহ মুত্তাকীদের প্রতিদান দেন। তাবারী সেই বাক্যকে ওখানে থামতে দেন না। বাক্যটি আবার বলে তিনি সোজা এগিয়ে যান: এভাবেই আল্লাহ সেই মুত্তাকীদের প্রতিদান দেন, আল্লাহর ফেরেশতারা যাঁদের রূহ কবজ করেন ভালো অবস্থায়। মুয়াসসারও দুই আয়াতকে এভাবেই জোড়ে, ১৬:৩১ আয়াতের আলোচনায় তা আছে। সা'দী যোগসূত্রটা বলেন ছোট এক কথায়: মৃত্যুর সময়ও তাঁরা তাকওয়ার উপর চলমান।"
+          },
+          {
+            "en": "Ibn Kathir begins afresh. Allah, he writes, then told of their condition when death is near. The verse gives it twelve Arabic words. The same opening words stand over a very different ending in 16:28, and the reflection there sets the two beside each other. How the angel of death and the other angels share this work is explained at 32:11.",
+            "bn": "ইবন কাসীর শুরু করেন নতুন করে। তাঁর কথায়, মৃত্যু যখন কাছে আসে তখন তাঁদের কী অবস্থা হয়, আল্লাহ এবার সে খবর দিলেন। আয়াতটিতে এর জন্য আছে বারোটি আরবি শব্দ। শুরুর এই একই শব্দগুলো ১৬:২৮ আয়াতে আছে একেবারে অন্য এক পরিণতির উপরে, আর সেখানকার আলোচনায় দুটিকে পাশাপাশি রাখা হয়েছে। মৃত্যুর ফেরেশতা আর অন্য ফেরেশতারা কীভাবে এ কাজে শরিক, সে কথা আছে ৩২:১১ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Letter on the Angels' Verb",
+          "bn": "ফেরেশতাদের ক্রিয়ায় এক অক্ষর"
+        },
+        "p": [
+          {
+            "en": "The reciters differ over the first letter of the verb. Al-Qurtubi reports that Hamza read it with ya', yatawaffahum, in both places, which we take to be here and 16:28. The rest read it with ta', as in the text printed here, because what is meant is the group of angels. Abu 'Ubayd, he says, chose the ya', and he gives the reason: it is related from Ibn Mas'ud (RA) that Quraysh claimed the angels were female, so speak of them in the masculine. Al-Qurtubi gives no chain for this. The claim itself is answered in 43:19.",
+            "bn": "ক্রিয়াটির প্রথম অক্ষর নিয়ে কারীদের পাঠ দুই রকম। কুরতুবী জানান, হামযা দুই জায়গাতেই পড়েছেন ইয়া দিয়ে, ইয়াতাওয়াফফাহুম। আমরা ধরে নিচ্ছি, দুই জায়গা মানে ১৬:২৮ আর এই আয়াত। বাকিরা পড়েছেন তা দিয়ে, এখানে ছাপা পাঠেও তা-ই আছে, কারণ উদ্দেশ্য হলো ফেরেশতাদের দল। কুরতুবীর কথায়, আবু উবাইদ বেছে নিয়েছেন ইয়া। কারণটাও তিনি জানান: ইবন মাসউদ (রাঃ) থেকে বর্ণিত আছে, কুরাইশ দাবি করত ফেরেশতারা নারী, তাই তোমরা তাঁদের কথা বলো পুংলিঙ্গে। এর কোনো সনদ কুরতুবী দেননি। দাবিটির জবাব আছে ৪৩:১৯ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Six Answers for One Adjective",
+          "bn": "এক বিশেষণের ছয় জবাব"
+        },
+        "p": [
+          {
+            "en": "What does tayyibin say about them? Al-Qurtubi counts six views. They are clean of shirk. They are righteous. Their deeds and their words are pure. They are good in their own souls, trusting in the reward from Allah that they are about to meet. Their souls are glad to be returning to Allah. Or it is their passing that is good: easy, without difficulty or pain. As we group them, the first three look at what these people believed and did, the next two at how they feel as they go, and the last at the death itself. He ends with, and Allah knows best, and picks none.",
+            "bn": "তাইয়্যিবীন শব্দটি তাঁদের সম্পর্কে কী বলে? কুরতুবী গুনে গুনে ছয়টি মত দেন। তাঁরা শিরক থেকে পবিত্র। তাঁরা নেককার। তাঁদের কাজ ও কথা পরিশুদ্ধ। তাঁদের মন প্রশান্ত, কারণ আল্লাহর যে সওয়াব সামনে আসছে তার উপর তাঁদের ভরসা আছে। আল্লাহর কাছে ফিরে যাচ্ছেন বলে তাঁদের মন খুশি। অথবা ভালো হলো তাঁদের মৃত্যুটাই: সহজ, তাতে কোনো কষ্ট নেই, ব্যথা নেই। আমরা যেভাবে সাজাচ্ছি, প্রথম তিনটি দেখে তাঁরা কী বিশ্বাস করেছেন আর কী করেছেন। পরের দুটি দেখে যাওয়ার সময় তাঁদের মনের অবস্থা। শেষেরটি দেখে খোদ মৃত্যুকে। তিনি শেষ করেন 'আল্লাহই ভালো জানেন' বলে, কোনোটিকে বেছে নেন না।"
+          },
+          {
+            "en": "The other commentators stand at different points on that list. Al-Baghawi opens with believers, clean of shirk. Then he quotes Mujahid, pure in their deeds and words, which is the third view in al-Qurtubi, where it has no name on it. Last, under it is said, he adds that their passing is good and easy. Al-Muyassar says their hearts are clean of disbelief. Ibn Kathir draws the circle wider: free of shirk, of defilement and of every evil. None calls the others wrong, and none is ranked here.",
+            "bn": "অন্য তাফসীরকারেরা সেই তালিকার একেক জায়গায় দাঁড়িয়ে আছেন। বাগাভী শুরু করেন এভাবে: মুমিন, শিরক থেকে পবিত্র। তারপর আনেন মুজাহিদের কথা, তাঁদের কাজ ও কথা পরিশুদ্ধ। কুরতুবীর তালিকায় এটিই তৃতীয় মত, তবে সেখানে কারও নাম নেই। শেষে 'বলা হয়' কথাটি জুড়ে তিনি যোগ করেন, তাঁদের মৃত্যু হয় ভালো ও সহজ। মুয়াসসার বলে, তাঁদের অন্তর কুফর থেকে পবিত্র। ইবন কাসীরের পরিধি আরও বড়: শিরক, কলুষ আর সব রকম মন্দ থেকে মুক্ত। তাঁদের কেউ বলেন না যে অন্যরা ভুল। আমরাও এখানে কোনোটিকে আগে-পরে সাজাচ্ছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made Good, Alive and Dead",
+          "bn": "জীবনে-মরণে যাঁদের পবিত্র করা হলো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's gloss answers something the six views leave aside: who made them so? They are good, he says, by Allah's making them good, with the cleanness of faith and the purity of Islam, in their living and in their dying. Behind this he sets a short report from Mujahid: alive and dead; Allah decreed that for them. So two sayings of Mujahid have reached us on one word. In al-Baghawi he says what was pure about these people, and in at-Tabari he says when, and by whose decree.",
+            "bn": "ছয়টি মতে একটা প্রশ্ন ওঠেনি, তাবারীর ব্যাখ্যায় তার জবাব আছে: তাঁদের এমন বানাল কে? তিনি বলেন, তাঁরা ভালো, কারণ আল্লাহই তাঁদের ভালো করেছেন, ঈমানের পরিচ্ছন্নতা আর ইসলামের পবিত্রতা দিয়ে, জীবিত অবস্থায়ও, মৃত্যুর অবস্থায়ও। এর পেছনে তিনি রাখেন মুজাহিদের ছোট একটি কথা: জীবিত ও মৃত, আল্লাহ তাঁদের জন্য তা নির্ধারণ করেছেন। এক শব্দ নিয়ে মুজাহিদের তাহলে দুটি কথা আমাদের কাছে পৌঁছেছে। বাগাভীর বর্ণনায় তিনি বলেন, তাঁদের কোন জিনিসটি পরিশুদ্ধ ছিল। তাবারীর বর্ণনায় বলেন, কখন, আর কার নির্ধারণে।"
+          },
+          {
+            "en": "As-Sa'di describes the same people from within. They are clean, and have been cleansed, of every shortcoming and stain that could find its way to them and harm their faith. Then he names three places where the goodness settles. Their hearts became good by knowing Allah and loving Him, their tongues by remembering and praising Him, their limbs by obeying Him and turning towards Him. He explains the keepers' word tibtum, you have become good, in nearly the same way at the gates of Paradise, and the reflection on 39:73 has that passage.",
+            "bn": "সা'দী একই মানুষদের বর্ণনা করেন ভেতর থেকে। যত ত্রুটি আর ময়লা তাঁদের কাছে এসে ঈমানের ক্ষতি করতে পারত, সেসব থেকে তাঁরা পবিত্র, তাঁদের পবিত্র করা হয়েছে। এই ভালো হওয়া কোথায় কোথায় জায়গা নেয়, তা-ও তিনি বলেন, তিনটি জায়গা। তাঁদের অন্তর ভালো হয়েছে আল্লাহকে চিনে আর ভালোবেসে, জিহ্বা তাঁর জিকির ও প্রশংসায়, আর অঙ্গপ্রত্যঙ্গ তাঁর আনুগত্যে ও তাঁর দিকে এগিয়ে গিয়ে। জান্নাতের দরজায় প্রহরীরা বলবেন তিবতুম, তোমরা ভালো হয়েছ। সেই শব্দের ব্যাখ্যাও সা'দী দেন প্রায় এভাবেই, ৩৯:৭৩ আয়াতের আলোচনায় তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Last Hours Were Hard",
+          "bn": "শেষ সময়টা যদি কষ্টের হয়"
+        },
+        "p": [
+          {
+            "en": "The sixth view needs care, because many readers have sat beside someone whose end was not easy. Al-Qurtubi words it as a passing with no difficulty and no pain, and contrasts it with how the souls of two other kinds of people are taken. We give that contrast only in short; it names no person, and he adds no sign for a family to look for at the bedside. Al-Baghawi has the easy passing too, but only under it is said. It is one view among six, and al-Qurtubi does not choose it. A hard death is no verdict on anyone.",
+            "bn": "ষষ্ঠ মতটি পড়তে হয় সাবধানে, কারণ অনেক পাঠকই এমন কারও পাশে বসেছেন যাঁর শেষটা সহজ ছিল না। কুরতুবীর ভাষায় এটি এমন মৃত্যু, যাতে কষ্ট নেই, ব্যথা নেই, আর অন্য দুই ধরনের মানুষের রূহ যেভাবে নেওয়া হয় তার সঙ্গে তিনি এর পার্থক্য টানেন। সেই তুলনা আমরা এখানে সংক্ষেপে বললাম। তাতে কোনো ব্যক্তির নাম নেই, আর বিছানার পাশে বসে পরিবার খুঁজবে এমন কোনো লক্ষণও তিনি বলেন না। সহজ মৃত্যুর কথা বাগাভীও আনেন, তবে শুধু 'বলা হয়' কথাটির অধীনে। ছয়টি মতের এটি একটি, আর কুরতুবী একে অন্যগুলোর উপরে তোলেন না। কষ্টের মৃত্যু কারও বিরুদ্ধেই কোনো রায় নয়।"
+          },
+          {
+            "en": "A general narration, which none of these commentaries attaches to the verse, speaks to anyone who carries such a memory. In Sahih al-Bukhari (4446), in the published English: \"Narrated `Aisha: The Prophet (ﷺ) died while he was between my chest and chin, so I never dislike the death agony for anyone after the Prophet.\" The Arabic says shiddat al-mawt, the severity of death. 'A'isha (RA) had held him through it, a scene the Seerah entry on his passing tells, and after that she could not think less of a hard death in anyone else. What he himself said of death's hardship in that hour is in the reflection on 50:19.",
+            "bn": "এমন স্মৃতি যাঁদের আছে, একটি সাধারণ বর্ণনা তাঁদের সঙ্গে কথা বলে, যদিও এখানে পড়া তাফসীরগুলোর কোনোটিই একে আয়াতটির সঙ্গে জোড়ে না। সহীহ বুখারীতে (৪৪৪৬) আয়েশা (রাঃ) বলেন: \"নবী ﷺ ইন্তেকাল করেছেন আমার বুক আর থুতনির মাঝখানে থাকা অবস্থায়। তাই নবী ﷺ-এর পরে আর কারও বেলায় মৃত্যুর তীব্রতাকে আমি কখনো অপছন্দ করি না।\" (আমাদের অনুবাদ) আরবিতে আছে শিদ্দাতুল মাউত, মৃত্যুর তীব্রতা। সেই সময়টায় তিনি নবী ﷺ-কে নিজের কাছে ধরে রেখেছিলেন, সীরাত অংশে নবী ﷺ-এর ইন্তেকালের আলোচনায় সে দৃশ্য আছে। এরপর আর কারও কষ্টের মৃত্যুকে তিনি খাটো চোখে দেখতে পারেননি। সেই সময়ে মৃত্যুর কষ্ট নিয়ে নবী ﷺ নিজে কী বলেছিলেন, তা আছে ৫০:১৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "So we say this plainly, in our own words. The verse describes the people it describes, and it licenses no verdict on any person or community, living or dead. A struggle for breath, confusion or long pain is not a bad sign, and neither is a death that came suddenly, or in a way that still hurts to speak of. A quiet end is no certificate either. If you are grieving, hope for these words of the angels, and ask for them, for the person you lost. That you heard nothing proves nothing: those at a bedside do not see, as the reflection on 56:84 and 56:85 explains.",
+            "bn": "কথাটা তাই আমরা নিজেদের ভাষায় সোজাসুজি বলি। আয়াতটি যাঁদের বর্ণনা দেয়, তাঁদেরই বর্ণনা দেয়। জীবিত বা মৃত কোনো মানুষ বা সম্প্রদায় সম্পর্কে রায় দেওয়ার অনুমতি এতে নেই। শ্বাসের কষ্ট, এলোমেলো কথা বা দীর্ঘ যন্ত্রণা কোনো খারাপ লক্ষণ নয়। যে মৃত্যু হঠাৎ এসেছে, কিংবা এমনভাবে এসেছে যে বলতে গেলে এখনো কষ্ট হয়, তা-ও নয়। শান্ত মৃত্যুও কোনো সনদ নয়। আপনি যদি শোকের মধ্যে থাকেন, ফেরেশতাদের এই কথাগুলো আপনার হারানো মানুষটির জন্য আশা করার আর দোয়া করার বিষয়। আপনি কিছু শোনেননি, তাতে কিছুই প্রমাণ হয় না। মৃত্যুশয্যার পাশে থাকা মানুষেরা দেখতে পায় না, ৫৬:৮৪ ও ৫৬:৮৫ আয়াতের আলোচনায় সে কথাই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Greeting With Two Faces",
+          "bn": "এক সালামের দুই দিক"
+        },
+        "p": [
+          {
+            "en": "Yaquluna salamun 'alaykum: they say, peace be upon you. Al-Qurtubi allows two ways of hearing it. The greeting may be how they are given notice that death has come. Or it may be good news of the Garden, because salam is safety. As-Sa'di takes the word as greeting and safety together: the full greeting is yours, and safety from every harm, and you have been kept safe from everything you dislike. Al-Muyassar says nearly the same, and calls it a greeting special to them.",
+            "bn": "ইয়াকূলূনা সালামুন আলাইকুম: তাঁরা বলেন, তোমাদের উপর শান্তি। কুরতুবীর মতে কথাটি দুইভাবে শোনা যায়। হতে পারে, এই সালাম দিয়েই তাঁদের জানানো হয় যে মৃত্যু এসে গেছে। আবার হতে পারে এটি জান্নাতের সুসংবাদ, কারণ সালাম মানে নিরাপত্তা। সা'দী শব্দটিতে সালাম আর নিরাপত্তা দুটোই একসঙ্গে শোনেন: পরিপূর্ণ সম্ভাষণ তোমাদের জন্য, সব বিপদ থেকে নিরাপত্তাও, আর যা কিছু তোমরা অপছন্দ করো তা থেকে তোমরা বেঁচে গেছ। মুয়াসসারের কথাও প্রায় এক, সেখানে একে বলা হয়েছে তাঁদের জন্য বিশেষ সম্ভাষণ।"
+          },
+          {
+            "en": "Whose peace is it? The angels speak it, and at-Tabari calls it good news from Allah which the angels bring. He then relates from Muhammad ibn Ka'b al-Qurazi that an angel greets the believing servant as his soul makes ready to leave, and brings him peace from Allah; al-Qurazi then recited this verse. Al-Qurtubi has the same report through Ibn al-Mubarak, where the visitor is the angel of death. The reflection on 10:62 to 10:64 gives the greeting. Al-Baghawi keeps the idea without a name, under it is said: they convey to them the peace of Allah.",
+            "bn": "এ শান্তি কার পক্ষ থেকে? কথাটি বলেন ফেরেশতারা, আর তাবারী একে বলেন আল্লাহর পক্ষ থেকে সুসংবাদ, যা ফেরেশতারা নিয়ে আসেন। তারপর তিনি মুহাম্মাদ ইবন কা'ব কুরাযী থেকে বর্ণনা করেন: মুমিন বান্দার প্রাণ যখন বেরোনোর জন্য তৈরি, তখন একজন ফেরেশতা এসে তাঁকে সালাম দেন, আল্লাহর পক্ষ থেকে শান্তি পৌঁছে দেন। এ কথা বলে কুরাযী এই আয়াতটিই পড়েন। একই বর্ণনা কুরতুবী আনেন ইবনুল মুবারকের সূত্রে, সেখানে যিনি আসেন তিনি মৃত্যুর ফেরেশতা। সালামের কথাগুলো আছে ১০:৬২ থেকে ১০:৬৪ আয়াতের আলোচনায়। বাগাভী কারও নাম না নিয়ে 'বলা হয়' বলে ভাবটুকু রাখেন: তাঁরা তাঁদের কাছে আল্লাহর সালাম পৌঁছে দেন।"
+          },
+          {
+            "en": "At-Tabari gathers two more reports here, each on a different verse. Ibn 'Abbas (RA), on 56:91, says the angels bring the man it speaks of peace from Allah and tell him he is of the companions of the right. Al-Bara' (RA), on 36:58, says he is greeted with peace at death. Ibn Mas'ud (RA) is quoted by al-Qurtubi in similar words, which the reflection on 56:91 gives. These are sayings of Companions and of a later scholar, not words of the Prophet ﷺ, and the commentators who relate them here add no grading.",
+            "bn": "তাবারী এখানে আরও দুটি বর্ণনা জড়ো করেন, দুটিই অন্য আয়াত নিয়ে। ৫৬:৯১ সম্পর্কে ইবন আব্বাস (রাঃ) বলেন, ফেরেশতারা সেখানে উল্লেখ করা মানুষটির কাছে আল্লাহর পক্ষ থেকে সালাম নিয়ে আসেন আর জানান যে তিনি ডান দিকের দলের একজন। ৩৬:৫৮ সম্পর্কে বারা (রাঃ) বলেন, মৃত্যুর সময় তাঁকে সালাম দেওয়া হয়। ইবন মাসউদ (রাঃ) থেকেও কুরতুবী কাছাকাছি কথা আনেন, ৫৬:৯১ আয়াতের আলোচনায় তা আছে। এগুলো সাহাবীদের আর পরের যুগের এক আলেমের কথা, নবী ﷺ-এর কথা নয়। যাঁরা এখানে এগুলো এনেছেন, তাঁরা এসবের মান জানাননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enter: Now, or on the Day",
+          "bn": "প্রবেশ করো: এখনই, নাকি সেদিন"
+        },
+        "p": [
+          {
+            "en": "Udkhulu l-jannah: enter the Garden. Said to someone who is dying, what does it mean? Al-Qurtubi gives two possibilities and leaves both standing. It may mean, be glad that you will enter the Garden. Or the angels may say it to them in the Hereafter. At-Tabari hears it at the taking of the soul, as good news: go on to the Garden. Ibn Kathir also places the greeting and the good news when death is near, and quotes 41:30 to 41:32. The views on when those angels come down are in the reflection on 41:30.",
+            "bn": "উদখুলুল জান্নাহ: জান্নাতে প্রবেশ করো। যাঁর মৃত্যু হচ্ছে তাঁকে এ কথা বলার মানে কী? কুরতুবী দুটি সম্ভাবনা দেন, দুটিকেই রেখে দেন। এর অর্থ হতে পারে, জান্নাতে যে প্রবেশ করবে তাতে খুশি হও। আবার হতে পারে, ফেরেশতারা কথাটি তাঁদের বলবেন আখিরাতে। তাবারী একে শোনেন রূহ কবজের সময়ের সুসংবাদ হিসেবে: জান্নাতের দিকে চলো। ইবন কাসীরও সালাম আর সুসংবাদকে রাখেন মৃত্যু কাছে আসার সময়, আর সঙ্গে আনেন ৪১:৩০ থেকে ৪১:৩২। ওই ফেরেশতারা কখন নামেন, সে বিষয়ের মতগুলো আছে ৪১:৩০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi adds one more piece of news the dying may be given, and it is a tender one. Mujahid said that the believer is given the good news of his child's righteousness after him, so that his eye may be comforted. It is Mujahid's saying, and al-Qurtubi gives no chain for it here. A parent who is leaving may worry most about the children, and this report answers that worry too.",
+            "bn": "মৃত্যুপথযাত্রীকে আরও একটি খবর দেওয়া হতে পারে। কুরতুবী সেটিও যোগ করেন, আর খবরটা বড় কোমল। মুজাহিদ বলেছেন, মুমিনকে তাঁর পরে তাঁর সন্তান নেককার থাকবে বলে সুসংবাদ দেওয়া হয়, যাতে তাঁর চোখ জুড়ায়। এটি মুজাহিদের কথা, আর এখানে কুরতুবী এর কোনো সনদ দেননি। যে মা বা বাবা চলে যাচ্ছেন, রেখে যাওয়া সন্তানদের চিন্তাই হয়তো তাঁর সবচেয়ে বেশি। এ বর্ণনায় সেই দুশ্চিন্তারও জবাব আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Deeds and the Favour",
+          "bn": "আমল, আর তার পেছনের অনুগ্রহ"
+        },
+        "p": [
+          {
+            "en": "Bima kuntum ta'malun: for what you used to do. At-Tabari explains it as the obedience to Allah they achieved in this world while they lived in it, seeking His good pleasure. Al-Qurtubi says, the righteous deeds done in this world. Al-Muyassar and as-Sa'di give one and the same gloss: faith in Allah and submission to His command. None of these glosses ties the phrase to a single great deed.",
+            "bn": "বিমা কুনতুম তা'মালূন: তোমরা যা করতে তার জন্য। তাবারীর ব্যাখ্যায় এটি হলো দুনিয়ায় জীবিত থাকতে তাঁরা আল্লাহর যে আনুগত্য করেছেন, তাঁর সন্তুষ্টি চেয়ে। কুরতুবী বলেন, দুনিয়ায় করা নেক আমল। মুয়াসসার আর সা'দীর ব্যাখ্যা হুবহু এক: আল্লাহর প্রতি ঈমান আর তাঁর হুকুমের কাছে নিজেকে সঁপে দেওয়া। এই ব্যাখ্যাগুলোর কোনোটিই কথাটিকে একটিমাত্র বড় আমলের সঙ্গে বাঁধে না।"
+          },
+          {
+            "en": "As-Sa'di then guards the sentence from being misread. Deeds are the cause, the substance and the root of entering the Garden and being saved from the Fire, he writes, and those deeds came to them by Allah's mercy and His favour upon them, not by their own power and strength. Two reports in the Sahih collections, which he does not cite here, say that no one's deeds alone will bring him in. The reflection on 69:23 gives one of them in full, and the one on 78:36 takes up the other.",
+            "bn": "এরপর সা'দী বাক্যটিকে ভুল বোঝার হাত থেকে বাঁচান। তিনি লেখেন, জান্নাতে প্রবেশ আর আগুন থেকে মুক্তির কারণ, উপাদান ও মূল হলো আমল। আর সেই আমল তাঁরা করতে পেরেছেন আল্লাহর রহমতে, তাঁদের প্রতি তাঁর অনুগ্রহে, নিজেদের শক্তি-সামর্থ্যে নয়। সহীহ গ্রন্থের দুটি বর্ণনায় আছে, শুধু আমল কাউকে জান্নাতে নেবে না। সা'দী এখানে সেগুলো আনেন না। একটি পুরো আছে ৬৯:২৩ আয়াতের আলোচনায়, অন্যটির কথা আছে ৭৮:৩৬ আয়াতে।"
+          },
+          {
+            "en": "None of the commentaries read here quotes a saying of the Prophet ﷺ on this verse. Ibn Kathir says he has already brought the narrations on the taking of the believer's soul and the disbeliever's under 14:27. One such narration, from an-Nasa'i, is quoted in the reflection on 89:27 to 89:30; its gist is that angels of mercy call a believer's soul out to Allah's mercy. Nor does any of them give an occasion on which this verse came down.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের আলোচনায় নবী ﷺ-এর কোনো বাণী উদ্ধৃত করে না। ইবন কাসীর জানান, মুমিনের রূহ আর কাফিরের রূহ কবজের বর্ণনাগুলো তিনি আগেই এনেছেন ১৪:২৭ আয়াতে। এমন একটি বর্ণনা নাসাঈ থেকে উদ্ধৃত আছে ৮৯:২৭ থেকে ৮৯:৩০ আয়াতের আলোচনায়। তার সারকথা, রহমতের ফেরেশতারা মুমিনের রূহকে ডেকে নেন আল্লাহর রহমতের দিকে। আয়াতটি কোন ঘটনায় নাযিল হয়েছিল, তা-ও এঁদের কেউ বলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keeping Three Places Clean",
+          "bn": "তিনটি জায়গা পরিষ্কার রাখা"
+        },
+        "p": [
+          {
+            "en": "The verse names a state, and a state can be looked after. As-Sa'di's three places make a short list for an ordinary evening. The heart: is there a grudge or a show of piety in it that I have stopped noticing? The tongue: did it remember Allah today, and whom did it hurt? The limbs: what did they do when no one was watching? If one of the three is not clean, that is no reason to despair. At-Tabari says it is Allah who makes people good, so it is Allah we can ask.",
+            "bn": "আয়াতটি বলে একটি অবস্থার কথা, আর অবস্থার যত্ন নেওয়া যায়। সা'দীর তিনটি জায়গা যেকোনো সাধারণ সন্ধ্যার জন্য ছোট একটি তালিকা। অন্তর: সেখানে কি এমন কোনো বিদ্বেষ বা লোকদেখানো ভাব আছে, যা আমার আর চোখেই পড়ে না? জিহ্বা: আজ কি সে আল্লাহকে স্মরণ করেছে, আর কাকে কষ্ট দিয়েছে? হাত-পা: কেউ যখন দেখছিল না, তখন কী করেছে? তিনটির কোনোটি পরিষ্কার না থাকলে নিরাশ হওয়ার কারণ নেই। তাবারী বলেন, মানুষকে ভালো করেন আল্লাহই। তাই চাওয়াটাও তাঁর কাছেই।"
+          },
+          {
+            "en": "The words the angels speak here are close to the words we say at a door, on the phone, at the end of every prayer. Tomorrow, say them once the way as-Sa'di understood them, as a promise of safety, and see that the person in front of you is in fact safe from your tongue and your temper. Then hope, for yourself and for those you have buried, that the same words are waiting at the end.",
+            "bn": "ফেরেশতারা এখানে যে কথা বলেন, আমরাও প্রায় সে কথাই বলি দরজায় দাঁড়িয়ে, ফোনে, প্রত্যেক নামাযের শেষে। আগামীকাল অন্তত একবার কথাটি বলুন সা'দী যেভাবে বুঝেছেন সেভাবে, নিরাপত্তার প্রতিশ্রুতি হিসেবে। আর দেখুন, সামনের মানুষটি আপনার জিহ্বা আর মেজাজ থেকে সত্যিই নিরাপদ কি না। তারপর নিজের জন্য, আর যাঁদের কবরে রেখে এসেছেন তাঁদের জন্য আশা রাখুন, শেষে যেন এই কথাগুলোই অপেক্ষায় থাকে।"
+          }
+        ]
+      }
+    ]
+  },
   "16:33": {
     "sections": [
       {
