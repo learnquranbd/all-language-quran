@@ -82875,6 +82875,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Remember the plain clay you come from, thank Allah for what He made of it, and take care what you carry inside and how you sound when life knocks.",
     "lessonBn": "যে সাধারণ মাটি থেকে আপনার শুরু, তা মনে রাখুন। আল্লাহ তা দিয়ে যা বানিয়েছেন, তার শুকরিয়া আদায় করুন। ভেতরে কী বহন করছেন আর জীবনের টোকায় কেমন সাড়া দিচ্ছেন, সেদিকে খেয়াল রাখুন।"
+  },
+  "4:44": {
+    "reflectionEn": "They had been given a share of Allah's Book, and they used it badly. They bought error, and then wanted others to lose the way too. The verse speaks of some people in and around Madinah in the time of the Prophet ﷺ. It gives me no reason to look down on anyone alive. It gives me a question about my own share. I know some verses, and some of what is right. When keeping to it costs me money, or my friends' good opinion, what do I do with it? Buying is a choice; people pay for what they love. And when I slip, do I quietly hope that someone will slip with me? The little I hold is enough to guide me, if I hold on to it.",
+    "reflectionBn": "আল্লাহর কিতাবের একটা অংশ তাদের হাতে এসেছিল, কিন্তু তারা তা ভালোভাবে কাজে লাগায়নি। তারা গোমরাহি কিনেছে, তারপর চেয়েছে অন্যরাও পথ হারাক। আয়াতটি নবী ﷺ-এর সময়কার মদীনা ও তার আশপাশের কিছু মানুষের কথা বলে। আজকের কাউকে ছোট করে দেখার কোনো কারণ এখানে নেই। এখানে আছে আমার নিজের অংশটুকু নিয়ে একটা প্রশ্ন। কিছু আয়াত আমি জানি, কোনটা ঠিক তা-ও কিছুটা জানি। সেটা মানতে গিয়ে যখন টাকা হারাতে হয়, কিংবা বন্ধুদের চোখে ছোট হতে হয়, তখন আমার জানাটুকু নিয়ে আমি কী করি? কেনা মানে বেছে নেওয়া; মানুষ দাম দেয় তার ভালোবাসার জিনিসের জন্যই। আর নিজে পিছলে গেলে আমি কি মনে মনে চাই, আরেকজনও আমার সঙ্গে পিছলে যাক? আমার কাছে যেটুকু আছে, আঁকড়ে ধরলে পথ দেখাতে সেটুকুই যথেষ্ট।",
+    "pointsEn": [
+      "Which part of the Qur'an do I already know well, yet have not begun to live by?",
+      "What did I last gain by staying quiet about something I knew was right, and was it worth it?",
+      "When I have given in to something wrong, do I feel easier if a friend gives in too?",
+      "Who copies me, and where are my habits leading them?",
+      "When I read about people who misused what they were given, do I think of others first, or of myself?"
+    ],
+    "pointsBn": [
+      "কুরআনের কোন অংশ আমি ভালো করেই জানি, অথচ সে অনুযায়ী চলা এখনো শুরু করিনি?",
+      "ঠিক জেনেও শেষবার যখন চুপ থেকেছি, তাতে আমার কী লাভ হয়েছিল? লাভটা কি সেই দামের যোগ্য ছিল?",
+      "কোনো অন্যায়ে নিজে হার মানার পর বন্ধুও হার মানলে আমার কি একটু হালকা লাগে?",
+      "আমাকে দেখে কে শেখে, আর আমার অভ্যাস তাকে কোন দিকে নিয়ে যাচ্ছে?",
+      "যারা পাওয়া জিনিসের অপব্যবহার করেছে, তাদের কথা পড়ে আগে কার কথা মনে আসে: অন্যের, নাকি নিজের?"
+    ],
+    "lessonEn": "Hold on to the share of Allah's Book you have been given: act on it, do not trade it for money or standing, and never wish anyone to lose the way with you.",
+    "lessonBn": "আল্লাহর কিতাবের যেটুকু আপনি পেয়েছেন তা আঁকড়ে ধরুন: সে অনুযায়ী আমল করুন, টাকা বা সম্মানের বদলে তা বিকিয়ে দেবেন না, আর কেউ আপনার সঙ্গে পথ হারাক তা কখনো চাইবেন না।"
   }
 };
 

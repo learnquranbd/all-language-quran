@@ -5199,6 +5199,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:44": {
+    "sections": [
+      {
+        "h": {
+          "en": "When the Rulings Pause",
+          "bn": "বিধানের পর মানুষের কথা"
+        },
+        "p": [
+          {
+            "en": "Up to this point the surah has mostly been giving rulings: orphans, inheritance, marriage, spending, prayer and the washing before it. Now it turns to people. Ar-Razi, commenting on 4:44 and 4:45 together, says that staying with one kind of knowledge tires a person, while moving to another refreshes the mind. Ibn 'Ashur, on the same two verses, traces a line back to 4:36: first a warning to the idolaters, then one to the People of the Book, with prayer and purification set between them.",
+            "bn": "এ পর্যন্ত সূরাটি বেশির ভাগ জায়গায় বিধান দিয়ে এসেছে: এতিমের হক, মীরাস, বিয়ে, দান, নামায ও নামাযের আগের পবিত্রতা। এবার কথা ঘুরে গেল মানুষের দিকে। ৪:৪৪ ও ৪:৪৫ আয়াতের ব্যাখ্যা রাযী একসঙ্গে করেছেন। তিনি বলেন, এক ধরনের জ্ঞান নিয়ে পড়ে থাকলে মানুষ ক্লান্ত হয়; অন্য ধরনে গেলে মন আবার সতেজ হয়। একই দুই আয়াতের আলোচনায় ইবন আশূর একটা ধারা দেখেন, যার শুরু ৪:৩৬ আয়াতে। প্রথমে মুশরিকদের সতর্ক করা হলো, তারপর আহলে কিতাবকে, আর মাঝখানে বসল নামায ও পবিত্রতার আয়াত।"
+          },
+          {
+            "en": "Something must be said before going further. Most of the commentators read here explain the verse of Jews who lived in and around Madinah in the time of the Prophet ﷺ. It describes what those people did. It licenses nothing against any Jew today, or against any living person or community: no contempt, no suspicion, no harm. The same surah praises the Jews who are firm in knowledge and believe (4:162), and 60:8 says that Allah does not forbid kindness and justice towards those who have not fought the believers over religion or driven them from their homes.",
+            "bn": "এগোনোর আগে একটা কথা বলে নেওয়া দরকার। এখানে পড়া তাফসীরগুলোর বেশির ভাগই আয়াতটির ব্যাখ্যা করে নবী ﷺ-এর সময়ে মদীনা ও তার আশপাশে থাকা ইহুদিদের দিয়ে। সেই মানুষগুলো কী করেছিল, আয়াতে তারই বর্ণনা। আজকের কোনো ইহুদির বিরুদ্ধে, কিংবা জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে, এ আয়াত কোনো কিছুর অনুমতি দেয় না: অবজ্ঞার নয়, সন্দেহের নয়, ক্ষতিরও নয়। ইহুদিদের মধ্যে যাঁরা জ্ঞানে পরিপক্ব আর ঈমান আনেন, এই সূরাই তাঁদের প্রশংসা করে (৪:১৬২)। আর ৬০:৮ বলে, যারা দ্বীনের কারণে মুমিনদের সঙ্গে যুদ্ধ করেনি, ঘর থেকেও তাড়ায়নি, তাদের সঙ্গে সদাচার ও ইনসাফ করতে আল্লাহ নিষেধ করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen Without Eyes",
+          "bn": "চোখে নয়, অন্তরে দেখা"
+        },
+        "p": [
+          {
+            "en": "Alam tara: have you not seen? At-Tabari records two explanations, have you not been told, and have you not known, and accepts neither as it stands. News and knowledge, he says, are not sight; what is meant is the heart's own seeing, by knowledge: have you not seen with your heart, O Muhammad? Az-Zamakhshari, on 4:44 and 4:45, also begins with the heart. From the small word ila, to, he draws the sense: has your knowledge not reached them? Or: have you not looked at them?",
+            "bn": "আলাম তারা: আপনি কি দেখেননি? তাবারী দুটি ব্যাখ্যা তুলে ধরেন: আপনাকে কি জানানো হয়নি, আর আপনি কি জানেন না। কোনোটিই তিনি হুবহু মেনে নেন না। তাঁর কথায়, খবর আর জানা তো দেখা নয়। এখানে উদ্দেশ্য অন্তরের দেখা, যা জ্ঞান দিয়ে হয়: হে মুহাম্মাদ, আপনি কি অন্তর দিয়ে দেখেননি? যামাখশারীও ৪:৪৪ ও ৪:৪৫ আয়াতের আলোচনা শুরু করেন অন্তর থেকে। ছোট্ট শব্দ ইলা, অর্থাৎ দিকে, ধরে তিনি অর্থ করেন: আপনার জ্ঞান কি তাদের পর্যন্ত পৌঁছায়নি? এরপর আরেকটি অর্থ যোগ করেন: আপনি কি তাদের দিকে তাকাননি?"
+          },
+          {
+            "en": "Al-Alusi prefers the eyes. The sentence is there to make believers marvel, and a thing set before the eyes does that best. He takes the question as put to every believer able to look, and gives as a second view that it is put to the Prophet ﷺ. Ibn 'Ashur observes that the eye cannot watch error being bought; it is spoken of as seen because a fact so well known is as good as seen. Five verses of this surah open with alam tara ila alladhina: 4:44, 4:49, 4:51, 4:60 and 4:77.",
+            "bn": "আলূসী চোখের দেখাকেই এগিয়ে রাখেন। বাক্যটির কাজ মুমিনদের অবাক করা, আর চোখের সামনে রাখা জিনিসেই তা সবচেয়ে ভালো হয়। তাঁর মতে প্রশ্নটি এমন প্রত্যেক মুমিনের কাছে, যে তাকাতে পারে। দ্বিতীয় মত হিসেবে তিনি জানান, প্রশ্নটি নবী ﷺ-এর কাছে। ইবন আশূর বলেন, গোমরাহি কেনা চোখে দেখার ব্যাপার নয়। তবু একে দেখা জিনিসের মতো করে বলা হয়েছে, কারণ যা সবার জানা ও নিশ্চিত, তা দেখারই সমান। এই সূরার পাঁচটি আয়াত শুরু হয় আলাম তারা ইলাল্লাযীনা দিয়ে: ৪:৪৪, ৪:৪৯, ৪:৫১, ৪:৬০ আর ৪:৭৭।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Town, Which Men",
+          "bn": "কোন শহর, কোন লোকেরা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says it has been mentioned that Allah meant a group of the Jews who lived around the place to which the Messenger of Allah ﷺ had emigrated. Al-Baghawi says the Jews of Madinah, and al-Qurtubi adds the area near it. Ibn 'Ashur gives a reason: they were the ones who lived among the Muslims there, and the town had no Christians. Abu Hayyan, commenting on 4:44 to 4:46, notes that the wording by itself would take in Jews and Christians alike. Az-Zamakhshari and at-Tantawi narrow it to the rabbis, the scholars among the Jews.",
+            "bn": "তাবারী জানান, এমন কথা বর্ণিত আছে যে আল্লাহ এখানে ইহুদিদের একটি দলকে বুঝিয়েছেন, যারা রাসূলুল্লাহ ﷺ-এর হিজরতের জায়গার আশপাশে থাকত। বাগাভী বলেন মদীনার ইহুদি, কুরতুবী তার সঙ্গে যোগ করেন কাছের এলাকাও। ইবন আশূর কারণ দেখান: সেখানে মুসলিমদের সঙ্গে মিলেমিশে থাকত তারাই, ওই শহরে খ্রিস্টান কেউ ছিল না। ৪:৪৪ থেকে ৪:৪৬ আয়াতের ব্যাখ্যা আবু হাইয়ান একসঙ্গে করেছেন। তাঁর মন্তব্য, শুধু শব্দ ধরলে ইহুদি ও খ্রিস্টান দুই দলই এর মধ্যে পড়ে। যামাখশারী ও তানতাবী পরিধিটা আরও ছোট করেন: এরা ইহুদিদের আলেম।"
+          },
+          {
+            "en": "Some reports come closer still. Ibn al-Jawzi counts three views. The first two are both traced to Ibn 'Abbas (RA): one man, Rifa'ah ibn Zayd ibn at-Tabut, or two men who twisted their tongues when the Prophet ﷺ spoke, and found fault with him. The third, from Qatada, is that it came down about the Jews. Ar-Razi has another from Ibn 'Abbas (RA), of two rabbis who held 'Abdullah ibn Ubayy and his circle back from Islam. These commentaries give the reports no grading, so nothing here is built on them. What was said belongs to the reflection on 4:46.",
+            "bn": "কিছু বর্ণনা আরও কাছে নিয়ে যায়। ইবনুল জাওযী তিনটি মত গোনেন। প্রথম দুটিই ইবন আব্বাস (রাঃ)-এর সূত্রে: হয় একজন মানুষ, রিফাআ ইবন যায়দ ইবন তাবূত; নয়তো দুজন, নবী ﷺ কথা বললে যারা জিহ্বা বাঁকাত আর তাঁর দোষ ধরত। তৃতীয় মত কাতাদার: আয়াতটি নাযিল হয়েছে ইহুদিদের ব্যাপারে। রাযী ইবন আব্বাস (রাঃ) থেকে আরেকটি বর্ণনা আনেন দুজন ইহুদি আলেমের। তারা আবদুল্লাহ ইবন উবাই ও তার দলকে ইসলাম থেকে আটকে রাখত। এসব তাফসীরের কোনোটিই বর্ণনাগুলোর মান বলে না, তাই এ লেখার কোনো কথা এগুলোর উপর দাঁড়িয়ে নেই। কী বলা হয়েছিল, তা আছে ৪:৪৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Only a Portion?",
+          "bn": "পুরোটা নয়, একটা অংশ কেন?"
+        },
+        "p": [
+          {
+            "en": "The verse says nasiban, a portion of the Book. At-Tabari glosses it as a share, and adds that they knew it. What was in it? Ibn al-Jawzi gives two views: knowledge that Muhammad ﷺ was a prophet, or knowledge of what is in their Book without acting on it. Ar-Razi reasons differently. From the Torah they knew the prophethood of Musa (AS) and did not know that of Muhammad ﷺ. Those who knew both, like 'Abdullah ibn Salam (RA), are described as having knowledge of the Book, he says, citing 13:43; whom that verse means is debated, as the reflection on it shows.",
+            "bn": "আয়াতের শব্দ নাসীবান, কিতাবের একটা অংশ। তাবারী শব্দটির অর্থ করেন ভাগ, আর যোগ করেন যে সেটুকু তারা জানত। সেই ভাগে কী ছিল? ইবনুল জাওযী দুটি মত দেন: মুহাম্মাদ ﷺ যে নবী সেই জ্ঞান, কিংবা নিজেদের কিতাবে যা আছে তার জ্ঞান, তবে আমল ছাড়া। রাযীর যুক্তি অন্য রকম। তাওরাত থেকে তারা মূসা (আঃ)-এর নবুওয়াত জেনেছিল, মুহাম্মাদ ﷺ-এর নবুওয়াত জানেনি। যাঁরা দুটোই জেনেছেন, যেমন আবদুল্লাহ ইবন সালাম (রাঃ), তাঁদের বলা হয়েছে কিতাবের জ্ঞানের অধিকারী। এর জন্য রাযী ১৩:৪৩ আয়াতটি আনেন। সে আয়াতে কার কথা বলা হয়েছে তা নিয়েও মতভেদ আছে, ১৩:৪৩ আয়াতের আলোচনায় তা বলা হয়েছে।"
+          },
+          {
+            "en": "Is the portion small or great? Ibn 'Ashur thinks the word was chosen to let listeners suspect how little it was, and al-Baydawi, in a passage on 4:41 to 4:50, calls it a slight share of the Torah's knowledge. Al-Alusi hears the opposite. The ending of nasiban magnifies it, he says, and the word suggests a right they ought to have guarded. Al-Biqa'i's remark, on 4:44 to 4:46, stands on either view: the least part of the Book makes straying blameworthy, because it is enough to guide.",
+            "bn": "অংশটা কি ছোট, না বড়? ইবন আশূরের ধারণা, শব্দটি বেছে নেওয়াই হয়েছে যাতে শ্রোতার মনে আসে, অংশটা হয়তো সামান্য। বায়যাবী ৪:৪১ থেকে ৪:৫০ আয়াতের আলোচনায় একে বলেন তাওরাতের জ্ঞানের অল্প একটু ভাগ। আলূসী শোনেন উল্টো কথা। তাঁর মতে নাসীবান শব্দের শেষের ধ্বনিটা অংশটিকে বড় করে দেখায়। শব্দটিতে এমন আভাসও আছে যে এ ছিল তাদের নিজেদের এক হক, যার হেফাজত করা উচিত ছিল। বিকাঈ ৪:৪৪ থেকে ৪:৪৬ আয়াতের আলোচনায় একটি কথা বলেন, যা দুই মতেই খাটে। কিতাবের সামান্যতম অংশ হাতে থাকলেও পথ হারানো নিন্দনীয়, কারণ পথ দেখাতে সেটুকুই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Price Goes Unmentioned",
+          "bn": "দামের কথাটা উহ্য"
+        },
+        "p": [
+          {
+            "en": "Yashtaruna d-dalalah: they buy error. A purchase has a price, and the verse does not name it. Al-Qurtubi fills it in, citing al-Qutabi and others: they buy error with guidance, as 2:16 says in full. At-Tantawi says it was left out because it was too plain to need saying, and because the silence suggests people who seek error for its own sake. Ar-Razi reports from az-Zajjaj a reading in which nothing is missing: they prefer to deny the Messenger ﷺ so as to take bribes and have leadership, and this is called buying because whoever buys a thing has preferred it.",
+            "bn": "ইয়াশতারূনাদ দালালাহ: তারা গোমরাহি কেনে। কিনতে গেলে দাম লাগে, অথচ আয়াতে দামের উল্লেখ নেই। কুরতুবী তা পূরণ করেন কুতাবী ও অন্যদের বরাতে: তারা হিদায়াত দিয়ে গোমরাহি কেনে, যেমন ২:১৬ আয়াতে পুরোটা বলা আছে। তানতাবীর মতে এখানে তা বাদ গেছে, কারণ কথাটা এত স্পষ্ট যে বলার দরকার পড়েনি। আবার এই নীরবতা ইঙ্গিত দেয়, এরা গোমরাহির জন্যই গোমরাহি খোঁজে। রাযী যাজ্জাজ থেকে এমন এক ব্যাখ্যা আনেন, যাতে কিছুই উহ্য নেই। ঘুষ নেওয়া আর নেতৃত্ব পাওয়ার জন্য তারা রাসূল ﷺ-কে অস্বীকার করাই পছন্দ করে। একে কেনা বলা হয়েছে, কারণ মানুষ যা কেনে, তা সে পছন্দ করেই নেয়।"
+          },
+          {
+            "en": "Besides az-Zajjaj's view, Ibn al-Jawzi collects three more. Ibn 'Abbas (RA), through Abu Salih: they took error in exchange for faith. Muqatil: they had believed in the Prophet ﷺ before he appeared, and exchanged that for denial once he had. Al-Mawardi mentions another: they gave their rabbis money for the work of denying him. Ar-Razi knows this last view too, as being about ordinary people, but thinks it better to take the verse of the scholars.",
+            "bn": "যাজ্জাজের মতের পাশে ইবনুল জাওযী আরও তিনটি ব্যাখ্যা আনেন। আবু সালেহের সূত্রে ইবন আব্বাস (রাঃ) থেকে: তারা ঈমানের বদলে গোমরাহি নিয়েছে। মুকাতিল থেকে: নবী ﷺ আসার আগে তারা তাঁর উপর ঈমান রাখত, আর তিনি আসার পর সেই ঈমান দিয়ে নিল অস্বীকার। মাওয়ার্দী আরেকটি মত উল্লেখ করেন: তাঁকে অস্বীকার করার কাজে তারা নিজেদের আলেমদের টাকা দিত। শেষ মতটি রাযীও জানেন। তাঁর বর্ণনায় এরা সাধারণ মানুষ। তবে তাঁর মতে আয়াতটি আলেমদের ব্যাপারে ধরাই বেশি ভালো।"
+          },
+          {
+            "en": "Ibn 'Ashur explains the image. In common usage the buyer takes the thing he desires, so buying became a figure for choosing something and striving to get it. They went into error deliberately, he concludes. At-Tabari agrees: they knew the true road and took another. As-Sa'di puts feeling into it. They love error greatly, he says, preferring it like a man who spends great sums in pursuit of what he loves.",
+            "bn": "ছবিটা বুঝিয়ে দেন ইবন আশূর। মানুষের চলতি ব্যবহারে ক্রেতা সে-ই, যে তার পছন্দের জিনিসটা নিয়ে যায়। তাই কেনা কথাটা দাঁড়াল কিছু বেছে নেওয়া আর তা পেতে চেষ্টা করার রূপক। তাঁর সিদ্ধান্ত, তারা জেনেবুঝেই গোমরাহিতে ঢুকেছে। বেছে নেওয়ার কথাটা তাবারীও বলেন: সত্য পথ কোনটা তা জেনেও তারা ধরেছে অন্য পথ। সা'দী এর সঙ্গে যোগ করেন মনের টান। গোমরাহিকে তারা ভীষণ ভালোবাসে। ভালোবাসার জিনিসের পেছনে মানুষ যেমন অঢেল টাকা ঢালে, তারাও গোমরাহিকে তেমনি সবার উপরে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Bargain Still Being Made",
+          "bn": "যে কেনা এখনো শেষ হয়নি"
+        },
+        "p": [
+          {
+            "en": "Error is bought in three verses of the Qur'an. In 2:16 and 2:175 the purchase is told in the past: they bought. Only here is it in the present, yashtaruna, and the wanting that follows is present too. Al-Alusi explains that both verbs signal something that goes on and keeps being renewed. Each time they act on the bargain, it is as if they were striking it again, and he hears a further blame in that. Read so, the verse shows a habit, not one bad day.",
+            "bn": "কুরআনের তিনটি আয়াতে গোমরাহি কেনার কথা আছে। ২:১৬ ও ২:১৭৫ আয়াতে তা অতীতের কথা: তারা কিনেছে। শুধু এখানেই বর্তমান কালে, ইয়াশতারূনা: তারা কিনছে। এরপর যে চাওয়ার কথা, সেটাও বর্তমান কালে। আলূসী বলেন, দুটি ক্রিয়াই এমন কাজ বোঝায় যা চলতে থাকে, বারবার নতুন করে ঘটে। সেই লেনদেন অনুযায়ী যতবার তারা কাজ করে, ততবার যেন নতুন করে কেনে। এর মধ্যে তিনি বাড়তি এক নিন্দাও শোনেন। আয়াতটি তাই এক দিনের ভুল দেখায় না, দেখায় একটা অভ্যাস।"
+          },
+          {
+            "en": "A present tense also leaves something open, though this is the article's own observation. A bargain still being made can still be broken off. In 4:47 those given the Book are called to believe, and the reflection there tells of some who did. So the description was not the last word on every one of those people. The same holds for oneself. Whatever wrong I am in the middle of choosing, I have not finished choosing it, and tonight is early enough to stop.",
+            "bn": "বর্তমান কালের ক্রিয়া একটা দরজাও খোলা রাখে। এ কথা কোনো তাফসীরকারের নয়, এই লেখার নিজের পর্যবেক্ষণ। যে লেনদেন এখনো চলছে, তা এখনো থামানো যায়। ৪:৪৭ আয়াতে যাদের কিতাব দেওয়া হয়েছে তাদের ঈমান আনতে ডাকা হয়। তাদের কেউ কেউ যে সাড়া দিয়েছিলেন, সেখানকার আলোচনায় তা আছে। কাজেই ওই মানুষগুলোর প্রত্যেকের বেলায় এ বর্ণনা শেষ কথা ছিল না। নিজের বেলাতেও তা-ই। যে ভুলটা আমি এখন বেছে নিচ্ছি, তা বেছে নেওয়া এখনো শেষ হয়নি। থামার জন্য আজকের রাতও দেরি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wanting Others Lost as Well",
+          "bn": "অন্যরাও পথ হারাক, এই চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa yuriduna an tadillu s-sabil: and they want you to lose the way. At-Tabari explains you as the Companions, those who held Muhammad ﷺ to be true: they want you to leave the middle of the road, deny him, and be astray like them. Az-Zamakhshari says their own straying was not enough for them; they loved to see others stray with them. Ar-Razi adds that no state is worse or uglier than joining the two, being astray and leading astray.",
+            "bn": "ওয়া ইউরীদূনা আন তাদিল্লুস সাবীল: আর তারা চায় তোমরাও পথ হারাও। তাবারী বলেন, এখানে তোমরা মানে সাহাবীরা, যাঁরা মুহাম্মাদ ﷺ-কে সত্য বলে মেনেছেন। তারা চায় তোমরা সোজা রাস্তা থেকে সরে যাও, তাঁকে অস্বীকার করো, আর তাদেরই মতো পথহারা হও। যামাখশারী বলেন, নিজেদের পথ হারানোতে তাদের মন ভরেনি; তারা ভালোবাসত যে অন্যরাও তাদের সঙ্গে পথ হারাক। রাযী যোগ করেন, নিজে পথহারা হওয়া আর অন্যকে পথহারা করা, এ দুটি যে একত্র করে, তার চেয়ে মন্দ ও কুৎসিত অবস্থা আর নেই।"
+          },
+          {
+            "en": "Why want that? Abu Hayyan answers: knowing that they had left the truth, they disliked the believers having it to themselves, and he cites 4:89, they wish you would disbelieve as they disbelieved, so that you would be alike. Ibn 'Ashur says it was so that the believers should not surpass them in being guided, and he cites 2:109. Then he weighs the verb. Wanting may simply mean loving a thing. Or it may have its usual sense, an inner push towards an act: they were working for it by casting doubts. As-Sa'di says they spared no effort.",
+            "bn": "কেউ এমন চাইবে কেন? আবু হাইয়ানের উত্তর: তারা জানত যে তারা সত্য ছেড়ে এসেছে, তাই সত্যটা শুধু মুমিনদের হাতে থাকবে, এটা তাদের ভালো লাগেনি। তিনি আনেন ৪:৮৯ আয়াতের কথা: তারা চায়, তারা যেমন কুফরী করেছে তোমরাও তেমনি কুফরী করো, যাতে সবাই সমান হয়ে যাও। ইবন আশূর বলেন, কারণটা হলো, হিদায়াত পেয়ে মুমিনরা যেন তাদের ছাড়িয়ে না যায়। তিনি আনেন ২:১০৯। তারপর তিনি চাওয়া শব্দটা ওজন করেন। এর অর্থ হতে পারে শুধু পছন্দ করা। আবার হতে পারে এর চলতি অর্থ, মনের যে তাগিদ মানুষকে কাজে নামায়। তখন মানে দাঁড়ায়, সন্দেহ ছড়িয়ে তারা এর জন্য চেষ্টা করছিল। সা'দী বলেন, এ কাজে তারা সবটুকু শক্তি ঢেলে দিত।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a saying of the Prophet ﷺ to this verse. A general narration, not tied to it, joins what ar-Razi joined. In Sahih al-Bukhari (100), 'Abdullah ibn 'Amr (RA) heard the Prophet ﷺ say that knowledge will go with the death of its scholars, until people follow leaders who answer without knowledge, astray themselves and leading others astray. The wording is in the reflection on 13:41. It names no community, and its warning is about answering without knowledge, not about learning.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয় না। একটি সাধারণ হাদীস আছে, যা এ আয়াতের সঙ্গে যুক্ত নয়, তবে রাযী যে দুটি জিনিস একত্র করেছেন, তাতেও সে দুটি একসঙ্গে আছে। সহীহ বুখারীতে (১০০) আবদুল্লাহ ইবন আমর (রাঃ) নবী ﷺ-কে বলতে শুনেছেন, আলেমদের মৃত্যুর সঙ্গে জ্ঞান চলে যাবে। শেষে মানুষ এমন নেতাদের মানবে, যারা না জেনেই উত্তর দেয়; নিজেরাও পথ হারায়, অন্যদেরও পথহারা করে। হাদীসটির ভাষ্য আছে ১৩:৪১ আয়াতের আলোচনায়। সেখানে কোনো সম্প্রদায়ের নাম নেই। সতর্কতাটা না জেনে উত্তর দেওয়া নিয়ে, জ্ঞান শেখা নিয়ে নয়।"
+          },
+          {
+            "en": "At-Tabari closes with the practical point: Allah is warning His servants not to take advice from enemies of Islam in any matter of their religion, nor to listen to their attacks on the truth. The limit he names is religion; he says nothing here of neighbours or of trade. As-Sa'di looks at the care behind the warning: because Allah is the wali of His believing servants and their helper, He made plain to them what these people held of straying and leading astray. The reflection on 4:45 stays with those two names.",
+            "bn": "কাজের কথাটা তাবারী শেষে বলেন: আল্লাহ তাঁর বান্দাদের সতর্ক করছেন, দ্বীনের কোনো ব্যাপারে তারা যেন ইসলামের শত্রুদের কাছে পরামর্শ না চায়, আর সত্যের উপর তাদের আক্রমণে কান না দেয়। সীমাটা তিনি টানেন দ্বীনের ব্যাপারে; প্রতিবেশী বা বেচাকেনা নিয়ে এখানে কিছু বলেন না। সতর্কতার পেছনের যত্নটা দেখান সা'দী। আল্লাহ তাঁর মুমিন বান্দাদের ওয়ালী ও সাহায্যকারী। তাই এই লোকদের মধ্যে পথ হারানো আর পথহারা করার যা কিছু ছিল, তিনি তা তাদের স্পষ্ট করে জানিয়ে দিলেন। এই দুই নামের কথা আছে ৪:৪৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Share in My Hands",
+          "bn": "আমার ভাগে যেটুকু এসেছে"
+        },
+        "p": [
+          {
+            "en": "I have a portion too. It may be a few surahs by heart, a translation read through one Ramadan, a ruling learned from a teacher. Knowing the Book without acting on it is not hard to find in a Muslim home, or in me. And al-Biqa'i's remark is a comfort as well as a warning: even a little is enough to guide. What have I done with the part I already understand?",
+            "bn": "একটা অংশ আমার হাতেও আছে। হয়তো কয়েকটা সূরা মুখস্থ, এক রমাদানে পড়ে শেষ করা একটা অনুবাদ, কোনো উস্তাদের কাছে শেখা একটা মাসআলা। কিতাব জানা অথচ আমল না করা, মুসলিম ঘরে এ জিনিস খুঁজে পাওয়া কঠিন নয়, আমার নিজের মধ্যেও নয়। আর বিকাঈর কথাটিতে সতর্কতা যেমন আছে, সান্ত্বনাও তেমনি আছে: পথ দেখাতে অল্পটুকুও যথেষ্ট। যেটুকু বুঝি, তা দিয়ে আমি কী করেছি?"
+          },
+          {
+            "en": "The image of buying asks what I pay. Nobody says aloud, I am giving up guidance. We say the prayer can wait until this episode ends, or everyone in this trade pads the bill. As-Sa'di's comparison helps here, since what people spend on shows what they love. The two gains az-Zajjaj named, money and position, still tempt. If I know what is right and stay silent so as not to lose a client or a circle of friends, I can work out what I have handed over.",
+            "bn": "কেনার ছবিটা জিজ্ঞেস করে, আমি দাম দিচ্ছি কী দিয়ে? মুখ ফুটে কেউ বলে না, আমি হিদায়াত ছেড়ে দিচ্ছি। আমরা বলি, এই পর্বটা শেষ হোক, তারপর নামায পড়ব। কিংবা বলি, এ ব্যবসায় সবাই বিলে একটু বাড়িয়েই লেখে। এখানে সা'দীর তুলনাটা কাজে লাগে, কারণ মানুষ কিসের পেছনে খরচ করে তা দেখেই বোঝা যায় সে কী ভালোবাসে। যাজ্জাজ দুটি লাভের নাম করেছিলেন, টাকা আর নেতৃত্ব। দুটির লোভই আজও আছে। ঠিকটা জেনেও যদি চুপ থাকি, যাতে একজন খদ্দের না হারাই, কিংবা বন্ধুদের আসরে আমার জায়গাটা না যায়, তাহলে কী দিয়ে দিলাম তা আমি নিজেই হিসাব করে নিতে পারি।"
+          },
+          {
+            "en": "Then the second half: whom am I drawing along? Perhaps a younger brother who copies how I talk about people, or a friend I tease for getting up to pray. The cure is to want for them what I ask for myself. A request from the verse's words, composed here and not narrated: O Allah, You gave me a portion of Your Book. Let me act on it, let me never trade it away, and let no one lose the road because of me. What did I give away this week that I can still take back tonight?",
+            "bn": "এরপর আয়াতের দ্বিতীয় অর্ধেক: আমি কাকে সঙ্গে টানছি? হতে পারে ছোট ভাইটা, যে আমার দেখাদেখি মানুষকে নিয়ে কথা বলা শেখে। হতে পারে সেই বন্ধু, নামাযের জন্য উঠলে যাকে নিয়ে আমি ঠাট্টা করি। এর প্রতিকার হলো, আল্লাহর কাছে নিজের জন্য যা আশা করি, তাদের জন্যও তা-ই চাওয়া। আয়াতের শব্দ দিয়েই একটা দোয়া করা যায়। এটি হাদীসের দোয়া নয়, এই লেখার জন্য সাজানো: হে আল্লাহ, আপনার কিতাবের একটা অংশ আপনি আমাকে দিয়েছেন। আমাকে তা মেনে চলার তাওফীক দিন, কখনো যেন তা বিকিয়ে না দিই, আর আমার কারণে কেউ যেন পথ না হারায়। এ সপ্তাহে আমি এমন কী হাতছাড়া করেছি, যা আজ রাতেই ফিরিয়ে নিতে পারি?"
+          }
+        ]
+      }
+    ]
+  },
   "4:45": {
     "sections": [
       {
