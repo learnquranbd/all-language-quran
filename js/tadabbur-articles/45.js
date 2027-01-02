@@ -1651,6 +1651,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "45:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "Then You, After Them",
+          "bn": "তাদের পরে, এবার আপনি"
+        },
+        "p": [
+          {
+            "en": "Thumma ja'alnaka 'ala shari'atin min al-amr: then We set you on a shari'a of the amr, a word that can mean matter or command. The two verses before it told of the Children of Israel, their gifts and their split after knowledge came; 45:17 has its own reflection. At-Tabari supplies the link: then We set you, O Muhammad, after what We gave the Children of Israel, whom I have described to you. The verse speaks of people of that time. It licenses nothing against any living person or community, and it is no banner for or against any state, party, school of law or people of today.",
+            "bn": "সুম্মা জাআলনাকা আলা শারীআতিম মিনাল আমর: তারপর আমি আপনাকে আমরের এক শরীয়তের উপর রেখেছি। আমর শব্দের অর্থ বিষয়ও হতে পারে, আদেশও হতে পারে। আগের দুই আয়াতে ছিল বনী ইসরাঈলের কথা। তারা কী কী দান পেয়েছিল, আর জ্ঞান আসার পর কীভাবে ভাগ হয়ে গেল। ৪৫:১৭ আয়াতের আলাদা আলোচনা আছে। তাবারী দুই অংশকে জুড়ে দেন: হে মুহাম্মাদ, যে বনী ইসরাঈলের বর্ণনা আপনাকে দিলাম, তাদের যা দিয়েছি তার পরে আমি আপনাকে রেখেছি। আয়াতটি সে সময়ের মানুষদের কথা বলে। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। আজকের কোনো রাষ্ট্র, দল, মাযহাব বা জাতির পক্ষে বা বিপক্ষে এটি পতাকাও নয়।"
+          },
+          {
+            "en": "Why thumma, then, and not a plain and? Ibn 'Ashur says the word marks a distance in rank here: what follows it matters more than what came before. He hears in it an honouring of what the Prophet ﷺ was given, above the Book, judgement and prophethood given earlier. Ar-Razi looks at conduct instead. They had turned from the truth out of transgression and envy, so the Messenger ﷺ is told to hold to the truth and have no aim but making it plain.",
+            "bn": "শুধু 'আর' না বলে 'তারপর' কেন? ইবন আশূর বলেন, সুম্মা এখানে মর্যাদার দূরত্ব বোঝায়। আগের কথার চেয়ে পরের কথাটির গুরুত্ব বেশি। আগে যে কিতাব, হুকুম ও নবুওয়াত দেওয়া হয়েছিল, তার উপরে নবী ﷺ-কে দেওয়া দানের সম্মান তিনি এ শব্দে শুনতে পান। রাযী তাকান আচরণের দিকে। তারা সীমালঙ্ঘন আর হিংসার কারণে সত্য থেকে মুখ ফিরিয়েছিল। তাই রাসূল ﷺ-কে বলা হলো সত্যকে আঁকড়ে ধরতে, আর সত্য প্রকাশ করা ছাড়া অন্য কোনো উদ্দেশ্য না রাখতে।"
+          },
+          {
+            "en": "Ibn 'Atiyya hears the same link as preparation. His paraphrase runs: then We set you on a shari'a, and there is no escaping that people will differ over you, as happened before with the Children of Israel, so follow your shari'a. This reflection takes a steadying word from that: disagreement was expected from the start, so its coming does not mean the way is lost. The instruction for such a time is to keep to it.",
+            "bn": "একই যোগসূত্রে ইবন আতিয়্যা শোনেন আগাম প্রস্তুতির কথা। তাঁর ভাষ্য এ রকম: তারপর আমি আপনাকে এক শরীয়তের উপর রেখেছি। বনী ইসরাঈলের বেলায় যেমন হয়েছিল, আপনাকে নিয়েও মতভেদ হবেই, তাই আপনি আপনার শরীয়ত অনুসরণ করুন। এ লেখা সেখান থেকে একটি ভরসার কথা নেয়: মতভেদ যে হবে, তা শুরু থেকেই জানা। তাই মতভেদ দেখা দিলেই পথ হারিয়ে গেছে, এমন নয়। সে সময়ের নির্দেশ একটাই: পথে থাকুন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Thirsty Go Down",
+          "bn": "পিপাসার্তরা যেখানে নামে"
+        },
+        "p": [
+          {
+            "en": "Shari'a is also a word about water. Al-Qurtubi gives both uses: in the language it is a way and a creed, and the spot where drinkers come to the water is called a shari'a; a road is a shari' because it leads to the goal. Ibn 'Atiyya says that in the speech of the Arabs it is the place where people come down to rivers and waters. The shari'a of religion, he says, is from that, as though it were where people arrive at Allah's command, His mercy and nearness to Him.",
+            "bn": "শরীয়ত শব্দটি পানির সঙ্গেও জড়ানো। কুরতুবী দুটি ব্যবহারই দেখান। ভাষায় এর অর্থ পথ ও মিল্লাত। আবার মানুষ যেখানে পানি খেতে আসে, সেই ঘাটকেও শরীয়ত বলে। রাস্তাকে শারি' বলা হয়, কারণ তা গন্তব্যে পৌঁছে দেয়। ইবন আতিয়্যা বলেন, আরবদের কথায় শরীয়ত হলো নদী বা পানির সেই জায়গা, যেখানে মানুষ নামে। দ্বীনের শরীয়ত নামটা সেখান থেকেই। এ যেন সেই ঘাট, যেখান দিয়ে মানুষ পৌঁছায় আল্লাহর নির্দেশে, তাঁর রহমতে আর তাঁর নৈকট্যে।"
+          },
+          {
+            "en": "Ibn 'Ashur starts from the making of a path to walk on, and says the watering place took its name from that. He quotes ar-Raghib that the word was borrowed for the divine way by likeness to the shari'a of water, and places the likeness in water's benefits, the quenching of thirst and cleansing. Tantawi says people take from religion what their spirits live by, as they take from waters and rivers what their bodies live by.",
+            "bn": "ইবন আশূর শুরু করেন চলার পথ তৈরি করা থেকে। তাঁর মতে পানির ঘাটের নামটাও এসেছে সেখান থেকে। রাগিবের কথা তিনি উদ্ধৃত করেন: পানির ঘাটের সঙ্গে মিল দেখেই আল্লাহর দেওয়া পথের জন্য শব্দটি ধার নেওয়া হয়েছে। মিলটা কোথায়, তা-ও তিনি বলে দেন। পানির উপকারে: পানি তৃষ্ণা মেটায়, পানি পবিত্র করে। তানতাবী বলেন, পানি আর নদী থেকে মানুষ নেয় শরীর বাঁচানোর রসদ, আর দ্বীন থেকে নেয় রূহ বাঁচানোর রসদ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glosses Laid Side by Side",
+          "bn": "পাশাপাশি রাখা কয়েকটি অর্থ"
+        },
+        "p": [
+          {
+            "en": "What does the word mean here, in the only verse that has it, by this reflection's own count? At-Tabari answers: a way, a practice and a clear path, from the command Allah gave to the messengers before. Then he reports the early voices. Ibn 'Abbas (RA): on guidance from the amr, and a clear proof. Qatada: the obligations, the limits, the command and the prohibition. Ibn Zayd: the religion. He recited 42:13, He has laid down for you of the religion what He enjoined on Nuh, and said: Nuh (AS) is the first of them and you are the last of them.",
+            "bn": "এ লেখার নিজের গণনায় শরীয়ত শব্দটি কুরআনে আছে শুধু এ আয়াতেই। এখানে তার অর্থ কী? তাবারীর উত্তর: পথ, সুন্নাহ আর স্পষ্ট রাস্তা, যা এসেছে সেই নির্দেশ থেকে যা আল্লাহ আগের রাসূলদেরও দিয়েছিলেন। এরপর তিনি আগের যুগের মত তুলে ধরেন। ইবন আব্বাস (রাঃ): আমর থেকে আসা হিদায়াত ও সুস্পষ্ট প্রমাণের উপর। কাতাদা: ফরয, হুদুদ, আদেশ ও নিষেধ। ইবন যায়দ: দ্বীন। তিনি ৪২:১৩ আয়াত পড়েন, তিনি তোমাদের জন্য দ্বীনের সে বিধানই দিয়েছেন যার নির্দেশ দিয়েছিলেন নূহকে। তারপর বলেন: নূহ (আঃ) তাঁদের প্রথম, আর আপনি তাঁদের শেষ।"
+          },
+          {
+            "en": "Al-Qurtubi adds two more, each with its reason. Muqatil: the clear proof, because it is a road to the truth. Al-Kalbi: the sunna, because the Prophet ﷺ follows the way of the prophets before him. His own summary is a clear path in the matter of religion that brings you to the truth. As-Sa'di describes it by what it does: a complete shari'a that calls to every good and forbids every evil.",
+            "bn": "কুরতুবী আরও দুটি মত আনেন, কারণসহ। মুকাতিল: সুস্পষ্ট প্রমাণ, কারণ তা সত্যে পৌঁছানোর পথ। কালবী: সুন্নাহ, কারণ নবী ﷺ আগের নবীদের পথ ধরে চলেন। কুরতুবীর নিজের সারকথা: দ্বীনের বিষয়ে এমন এক স্পষ্ট রাস্তা, যা আপনাকে সত্যে পৌঁছে দেয়। সা'দী শরীয়তকে চেনান তার কাজ দিয়ে। এ এক পরিপূর্ণ শরীয়ত, যা প্রতিটি ভালোর দিকে ডাকে আর প্রতিটি মন্দ থেকে বারণ করে।"
+          },
+          {
+            "en": "The readings are set down here without choosing among them. This reflection adds only a remark of its own. A reader today may hear shari'a as a word for law alone. Law is there, in Qatada's gloss; way, guidance, clear proof, sunna and religion stand beside it in the others. None of them is set aside here.",
+            "bn": "মতগুলো এখানে পাশাপাশি রাখা হলো, কোনোটি বেছে নেওয়া হলো না। এ লেখা শুধু নিজের একটি মন্তব্য যোগ করে। আজকের পাঠক শরীয়ত শুনে হয়তো শুধু আইনের কথাই ভাবেন। আইন আছে, কাতাদার ব্যাখ্যাতেই আছে। তার পাশে অন্যদের ব্যাখ্যায় আছে পথ, হিদায়াত, সুস্পষ্ট প্রমাণ, সুন্নাহ ও দ্বীন। এখানে এর কোনোটিই বাদ দেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Amr, Affair or Command",
+          "bn": "আল-আমর: বিষয়, না আদেশ"
+        },
+        "p": [
+          {
+            "en": "A shari'a min al-amr: of the matter, or of the command? Al-Qurtubi quotes Ibn al-'Arabi that amr has two senses in the language. One is an affair, as in 11:97, they followed the affair of Pharaoh; the other is the kind of speech that stands opposite prohibition. Both, he says, can be meant here. Ibn 'Atiyya leaves the same two doors open: the matter of Allah's religion and the prophethoods He spread through earlier times, or a verbal noun, a shari'a made of commands and prohibitions, all of which Allah named amr.",
+            "bn": "শারীআতিম মিনাল আমর: এখানে আমর মানে বিষয়, না আদেশ? কুরতুবী ইবনুল আরাবীর কথা উদ্ধৃত করেন, ভাষায় আমর শব্দের দুটি অর্থ। একটি হলো বিষয় বা ব্যাপার, যেমন ১১:৯৭ আয়াতে ফেরাউনের 'আমর' অনুসরণের কথা আছে। অন্যটি হলো আদেশ, যা নিষেধের বিপরীত। তাঁর মতে এখানে দুটিই উদ্দেশ্য হতে পারে। ইবন আতিয়্যাও দুটি দরজাই খোলা রাখেন। হয় এর অর্থ আল্লাহর দ্বীন ও আগের যুগে ছড়িয়ে দেওয়া নবুওয়াতের বিষয়, নয়তো আদেশ ও নিষেধে গড়া শরীয়ত, যার সবটুকুকেই আল্লাহ আমর নাম দিয়েছেন।"
+          },
+          {
+            "en": "Others settle on one side. At-Tabari reads it as Our command, the one given to the messengers before, and as-Sa'di as Our command in the law. Al-Baghawi says simply: of the religion. Ibn 'Ashur takes it as the affair of religion, one of Allah's own affairs, and cites 42:52, where revelation is a spirit from Our amr. Whichever sense is taken, and this is the reflection's own remark, the way is traced to Allah and not to the one who walks it.",
+            "bn": "অন্যরা এক দিকেই থেকেছেন। তাবারীর কাছে এর অর্থ 'আমার আদেশ', যা আগের রাসূলদেরও দেওয়া হয়েছিল। সা'দীর কাছে 'আমার শরয়ী আদেশ'। বাগাভী শুধু বলেন: দ্বীনের। ইবন আশূরের মতে এ হলো দ্বীনের বিষয়, আর দ্বীন আল্লাহরই বিষয়গুলোর একটি। পাশে তিনি রাখেন ৪২:৫২ আয়াত, যেখানে ওহীকে বলা হয়েছে আল্লাহর আমর থেকে আসা রূহ। এ লেখার নিজের কথা শুধু এটুকু: যে অর্থই নেওয়া হোক, পথটির উৎস আল্লাহ, পথের পথিক নন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shared Creed, Differing Laws",
+          "bn": "আকীদা অভিন্ন, বিধান ভিন্ন"
+        },
+        "p": [
+          {
+            "en": "If the Prophet ﷺ was set on a shari'a, what of the ones before? Al-Qurtubi says there is no dispute that Allah made no difference between the shari'as in tawhid, noble character and the welfare of people; He made them differ in the branches, according to His knowledge. Ma'arif al-Qur'an draws the same line. The articles of faith, such as the Oneness of Allah and the Hereafter, were given to every prophet and do not change, while the practical laws of the earlier shari'as changed with the needs of their time. The reflection on 42:13 follows the shared part.",
+            "bn": "নবী ﷺ-কে যদি এক শরীয়তের উপর রাখা হয়, তাহলে আগের শরীয়তগুলোর কী হবে? কুরতুবী বলেন, এতে কোনো মতভেদ নেই যে তাওহীদ, উত্তম চরিত্র আর মানুষের কল্যাণের বেলায় আল্লাহ শরীয়তগুলোর মধ্যে কোনো পার্থক্য রাখেননি। পার্থক্য রেখেছেন শাখাগত বিষয়ে, তাঁর জ্ঞান অনুযায়ী। মাআরিফুল কুরআনও একই রেখা টানে। আল্লাহর একত্ব, আখিরাতের মতো ঈমানের মূল কথা সব নবীকেই দেওয়া হয়েছে, তা বদলায় না। আগের শরীয়তগুলোর কাজের বিধান বদলেছে তাদের সময়ের প্রয়োজনে। অভিন্ন অংশটুকুর আলোচনা আছে ৪২:১৩ আয়াতে।"
+          },
+          {
+            "en": "Then comes a question for jurists. Ma'arif al-Qur'an reports their ruling from this verse: the umma follows the shari'a of Muhammad ﷺ, and an earlier law binds it only where the Qur'an and Sunna confirm it. Ibn al-'Arabi, in al-Qurtubi, says some thought this verse proves that earlier law is not law for us. He grants that the Prophet ﷺ and his umma have a shari'a of their own; the dispute, he says, is whether what the Prophet ﷺ told of earlier law with praise must be followed. The passage leaves it a question, and the reflection on 5:48 has more on it.",
+            "bn": "এরপর আসে ফকীহদের এক প্রশ্ন। এ আয়াত থেকে তাঁদের সিদ্ধান্ত মাআরিফুল কুরআন জানায়: উম্মত মুহাম্মাদ ﷺ-এর শরীয়ত মেনে চলবে। আগের কোনো বিধান মানতে হবে কেবল তখনই, যখন কুরআন ও সুন্নাহ তা সমর্থন করে। কুরতুবীতে উদ্ধৃত ইবনুল আরাবী বলেন, কেউ কেউ ভেবেছেন এ আয়াতই প্রমাণ যে আগের শরীয়ত আমাদের শরীয়ত নয়। নবী ﷺ ও তাঁর উম্মতের যে নিজস্ব শরীয়ত আছে, তা তিনি মানেন। তাঁর মতে মতভেদ শুধু এখানে: আগের শরীয়তের যে কথা নবী ﷺ প্রশংসা করে জানিয়েছেন, তা মানা আবশ্যক কি না। উদ্ধৃত অংশে প্রশ্নটি খোলাই থাকে। এ নিয়ে আরও কথা আছে ৫:৪৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Placed First, Commanded Second",
+          "bn": "আগে পথে রাখা, পরে আদেশ"
+        },
+        "p": [
+          {
+            "en": "First comes ja'alnaka, We set you; only then fattabi'ha, so follow it. Ibn 'Ashur reads 'ala, upon, as being firmly established, as in 2:5, where the believers are upon guidance from their Lord. So when the command comes, he explains it as keep on following it: an order that asks for constancy, like 4:136, where those who already believe are told to believe. In his words the Messenger ﷺ is firmly upon it, and nothing shakes him from explaining it and calling to it.",
+            "bn": "আগে জাআলনাকা, আমি আপনাকে রেখেছি। তার পরেই ফাত্তাবি'হা, তাই এর অনুসরণ করুন। ইবন আশূর 'আলা' বা 'উপর' শব্দে দেখেন দৃঢ়ভাবে প্রতিষ্ঠিত থাকা। ২:৫ আয়াতেও মুমিনরা তাদের রবের হিদায়াতের উপর। তাই আদেশটির অর্থ তিনি করেন: অনুসরণ করে যেতে থাকুন। এ আদেশ অবিচল থাকার, যেমন ৪:১৩৬ আয়াতে যারা ঈমান এনেছে তাদেরই বলা হয়েছে ঈমান আনতে। তাঁর কথায়, রাসূল ﷺ এ শরীয়তের উপর দৃঢ়ভাবে প্রতিষ্ঠিত। তা বুঝিয়ে দেওয়া ও তার দিকে ডাকা থেকে কোনো কিছুই তাঁকে টলাতে পারে না।"
+          },
+          {
+            "en": "What does following come to? Ibn Kathir answers in words that are those of 6:106: follow what has been revealed to you from your Lord, there is no god but He, and turn away from the idolaters. As-Sa'di gives the reason to want it: in following it lie lasting happiness, soundness and success. The Muyassar finds in the verse a great indication of how complete and honoured this religion is.",
+            "bn": "অনুসরণ করা মানে কী? ইবন কাসীর উত্তর দেন ৬:১০৬ আয়াতের কথায়: আপনার রবের কাছ থেকে যে ওহী এসেছে তার অনুসরণ করুন, তিনি ছাড়া কোনো ইলাহ নেই, আর মুশরিকদের থেকে মুখ ফিরিয়ে নিন। সা'দী বলে দেন কেন তা চাওয়ার মতো: এর অনুসরণেই আছে চিরস্থায়ী সুখ, কল্যাণ ও সফলতা। মুয়াসসার এ আয়াতে দেখে এ দ্বীনের পূর্ণতা ও মর্যাদার এক বড় প্রমাণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Were Those Without Knowledge?",
+          "bn": "কারা জানত না?"
+        },
+        "p": [
+          {
+            "en": "Wa-la tattabi' ahwa'a lladhina la ya'lamun: and do not follow the desires of those who do not know. At-Tabari: those ignorant of Allah, who cannot tell truth from falsehood. Al-Qurtubi: the idolaters. Ibn 'Atiyya: the deniers who wanted to turn Muhammad ﷺ towards what they willed. Al-Qurtubi also relays from Ibn 'Abbas (RA) that Qurayza and an-Nadir are meant. As-Sa'di names no group but a trait: people whose desires do not follow knowledge or walk behind it, and anyone whose desire goes against the Messenger's ﷺ shari'a.",
+            "bn": "ওয়ালা তাত্তাবি' আহওয়াআল্লাযীনা লা ইয়ালামূন: আর যারা জানে না, তাদের খেয়াল-খুশির অনুসরণ করবেন না। তারা কারা? তাবারী: আল্লাহ সম্পর্কে অজ্ঞ লোকেরা, যারা সত্য-মিথ্যার ফারাক চেনে না। কুরতুবী: মুশরিকরা। ইবন আতিয়্যা: সেই অস্বীকারকারীরা, যারা মুহাম্মাদ ﷺ-কে নিজেদের ইচ্ছার দিকে ফেরাতে চাইত। ইবন আব্বাস (রাঃ) থেকে কুরতুবী এ কথাও আনেন যে এখানে কুরাইযা ও নাদীর উদ্দেশ্য। সা'দী কোনো দলের নাম নেন না, বলেন একটি স্বভাবের কথা: যাদের খেয়াল-খুশি জ্ঞানের অনুসরণ করে না, জ্ঞানের পেছনে চলে না, আর যার খেয়াল রাসূল ﷺ-এর শরীয়তের বিরুদ্ধে যায়।"
+          },
+          {
+            "en": "What did they ask of him? Al-Baghawi says they used to tell him: go back to the religion of your fathers. Ar-Razi has it from al-Kalbi, of the chiefs of Quraysh in Makka, and says the verse then came down; Ibn al-Jawzi has a like report through Abu Salih from Ibn 'Abbas (RA). None of these texts grades the report, so it is given here as what the commentators relate, not as an established occasion. The reflection on 45:19 takes up that call.",
+            "bn": "তারা তাঁর কাছে কী চাইত? বাগাভী বলেন, তারা তাঁকে বলত: আপনার বাপদাদার ধর্মে ফিরে যান। রাযী কথাটি আনেন কালবী থেকে, মক্কার কুরাইশ সরদারদের সম্পর্কে, আর বলেন এরপরই আয়াতটি নাযিল হয়। ইবনুল জাওযী আবু সালিহের সূত্রে ইবন আব্বাস (রাঃ) থেকে কাছাকাছি একটি বর্ণনা আনেন। এসব তাফসীরের কোনোটিতেই বর্ণনাটির মান বলা নেই। তাই এখানে তা তাফসীরকারদের বর্ণনা হিসেবেই রাখা হলো, প্রতিষ্ঠিত শানে নুযূল হিসেবে নয়। ওই ডাকের কথা আছে ৪৫:১৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn 'Ashur asks why it was said aloud. The address is to the Prophet ﷺ, he says, and the aim is that the idolaters hear it, so that his overlooking their slips and the pardon of 45:14 do not lead them to hope he will humour them. Muslims, too, are being put on their guard. None of this names anyone alive now. Nor is it a word against people who had little schooling: someone who has not learned needs kindness and teaching, not a label.",
+            "bn": "কথাটি প্রকাশ্যে বলা হলো কেন? ইবন আশূর বলেন, সম্বোধন নবী ﷺ-কে, উদ্দেশ্য মুশরিকদের শোনানো। তিনি তাদের ভুলত্রুটি উপেক্ষা করেন, ৪৫:১৪ আয়াতে ক্ষমার কথাও আছে। তা দেখে তারা যেন আশা না করে যে তিনি তাদের মন রাখতে ছাড় দেবেন। মুসলিমদেরও এতে সতর্ক করা হচ্ছে। এর কোনোটিই আজকের জীবিত কারও নাম করে না। যাঁরা পড়াশোনার সুযোগ কম পেয়েছেন, এ কথা তাঁদের বিরুদ্ধেও নয়। যে এখনো শেখেনি, তার দরকার মমতা আর শিক্ষা, গায়ে তকমা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Liking That Outruns Knowing",
+          "bn": "জানার আগেই ভালো লাগা"
+        },
+        "p": [
+          {
+            "en": "The word is ahwa', the plural of hawa, which Ibn 'Ashur defines as love and inclination. Their religion, he says, was deeds they had come to love, which Allah had not commanded and no proof required, and he points to 45:23, whoever takes his desire as his god. Ar-Razi and az-Zamakhshari draw the contrast tightly: follow your shari'a, which stands on proofs, and do not follow the desires of the ignorant, for which there is no proof.",
+            "bn": "শব্দটি আহওয়া, যা হাওয়া শব্দের বহুবচন। ইবন আশূরের সংজ্ঞায় হাওয়া মানে ভালোবাসা ও ঝোঁক। তিনি বলেন, তাদের ধর্ম ছিল এমন কিছু কাজ যা তাদের ভালো লেগে গিয়েছিল। আল্লাহ তার আদেশ দেননি, কোনো প্রমাণও তা দাবি করেনি। এখানে তিনি ৪৫:২৩ আয়াতের দিকে ইশারা করেন, যেখানে মানুষ নিজের খেয়ালকেই ইলাহ বানায়। রাযী ও যামাখশারী তফাতটা টানেন অল্প কথায়: আপনার শরীয়ত দলিলের উপর দাঁড়ানো, তা অনুসরণ করুন। অজ্ঞদের খেয়াল-খুশির কোনো দলিল নেই, তা অনুসরণ করবেন না।"
+          },
+          {
+            "en": "Command and prohibition use one verb, follow and do not follow, a pairing Ibn 'Ashur also notes. The same warning comes in 5:48, 5:49 and 42:15, each time about their desires; the reflection on 42:15 sets out whose there. Here the owners of the desires are described only as not knowing. So the choice, as this reflection reads it, is between a way that was taught and a wish that never asked. None of the commentaries read here attaches a hadith to the verse, so none is quoted.",
+            "bn": "আদেশ আর নিষেধ এসেছে একই ক্রিয়ায়: অনুসরণ করুন, অনুসরণ করবেন না। ইবন আশূরও এ জোড়ার কথা বলেন। একই সতর্কবাণী আছে ৫:৪৮, ৫:৪৯ ও ৪২:১৫ আয়াতে, প্রতিবারই 'তাদের খেয়াল-খুশি' নিয়ে। ৪২:১৫ আয়াতে সেগুলো কাদের, তা আছে সে আয়াতের আলোচনায়। আর এখানে খেয়াল-খুশির মালিকদের পরিচয় একটাই, তারা জানে না। তাই এ লেখার পাঠে আয়াতটির সামনে দুটি পথ: একটি শিখিয়ে দেওয়া, অন্যটি এমন এক ইচ্ছা যে কখনো জিজ্ঞেসই করেনি। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই কোনো হাদীস উদ্ধৃত হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Walking Back to the Water",
+          "bn": "আবার সেই ঘাটের দিকে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's picture can be used, this reflection suggests, on an ordinary day: does my wish walk behind what I know, or in front of it? Take a matter being settled by liking or habit: a debt, a wedding's cost, a quarrel at home. Ask what Allah has taught about it, and if the answer is not known, ask someone who has studied. The wish may turn out to be perfectly sound. Then it can be followed with a quiet heart.",
+            "bn": "সা'দীর ছবিটা, এ লেখার মতে, সাধারণ যেকোনো দিনে কাজে লাগে: আমার ইচ্ছা কি আমার জানার পেছনে হাঁটছে, নাকি সামনে? এমন একটা বিষয় ধরুন যা ভালো লাগা বা অভ্যাস দিয়েই ঠিক হচ্ছে। কোনো দেনা, বিয়ের খরচ, কিংবা ঘরের ঝগড়া। জিজ্ঞেস করুন, আল্লাহ এ নিয়ে কী শিখিয়েছেন। জানা না থাকলে যিনি পড়াশোনা করেছেন তাঁকে জিজ্ঞেস করুন। হয়তো দেখা যাবে ইচ্ছাটায় কোনো দোষ নেই। তখন নিশ্চিন্ত মনে সে পথে চলা যায়।"
+          },
+          {
+            "en": "For anyone to whom religion has come to feel like weight alone, the watering place is worth remembering. In Ibn 'Ashur's likeness, water quenches and water cleans. Nobody waits to be clean before going down to it. That last step is this reflection's own, and so is its invitation: whoever has wandered can walk back today. A supplication composed for this page: O Allah, You have laid down a clear way; keep our feet upon it, and let what we love walk behind what You have taught us.",
+            "bn": "দ্বীন যার কাছে এখন শুধু বোঝা মনে হয়, তার জন্য সেই পানির ঘাটের কথা মনে রাখার মতো। ইবন আশূরের উপমায় পানি তৃষ্ণা মেটায়, পানি পবিত্র করে। পরিষ্কার হয়ে তবে ঘাটে নামব, এমন কথা কেউ বলে না। শেষ কথাটুকু এ লেখার নিজের, ডাকটাও: যে দূরে সরে গেছে, সে আজই ফিরে আসতে পারে। এ পাতার জন্য লেখা একটি দোয়া: হে আল্লাহ, আপনি এক স্পষ্ট পথ ঠিক করে দিয়েছেন। আমাদের পা তার উপর স্থির রাখুন, আর আমরা যা ভালোবাসি তাকে আপনার শেখানো জ্ঞানের পেছনে চলতে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "45:19": {
     "sections": [
       {

@@ -83915,6 +83915,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "On that Day each soul speaks for itself and is paid for what it did, so trade your excuses now for honest repentance and good deeds, and hope in a Forgiving Lord.",
     "lessonBn": "সেদিন প্রত্যেকে নিজের হয়ে কথা বলবে, আর পাবে নিজের কাজের প্রতিদান। তাই অজুহাত ছেড়ে এখনই খাঁটি তওবা আর নেক আমলে ফিরুন, আর ক্ষমাশীল রবের উপর আশা রাখুন।"
+  },
+  "45:18": {
+    "reflectionEn": "A people had been given clear proofs, and still they split. Then the verse turns to the Prophet ﷺ: We have set you on a way, so follow it. The word for that way, shari'a, was also the Arabs' word for the place where people go down to the water to drink. What can sound like a list of rules is also the path a thirsty person takes to the river. He was placed on it and told to keep to it. Beside it lie other paths, made of what people like and have never checked. They are easy to take, because they feel like my own idea. When I want something and have not asked what Allah says about it, which path are my feet on?",
+    "reflectionBn": "একদল মানুষ সুস্পষ্ট প্রমাণ পেয়েছিল, তবু তারা ভাগ হয়ে গেল। এরপর আয়াত ফিরল নবী ﷺ-এর দিকে: আমি আপনাকে একটি পথের উপর রেখেছি, আপনি সে পথেই চলুন। পথটির নাম শরীয়ত। আরবরা এ শব্দ দিয়ে সেই ঘাটকেও বোঝাত, যেখানে মানুষ পানি খেতে নামে। যা শুনতে নিয়মের তালিকা মনে হয়, তা আসলে পিপাসার্ত মানুষের নদীতে যাওয়ার পথও। তাঁকে এর উপর রাখা হয়েছে, আর বলা হয়েছে এতেই থাকতে। পাশে আরও পথ আছে। সেগুলো মানুষের ভালো লাগা দিয়ে তৈরি, কেউ যাচাই করে দেখেনি। সেসব পথে নামা সহজ, কারণ মনে হয় বুদ্ধিটা আমার নিজেরই। যখন কিছু চাই, অথচ আল্লাহ এ নিয়ে কী বলেন তা জিজ্ঞেস করিনি, তখন আমার পা কোন পথে?",
+    "pointsEn": [
+      "Which decision am I about to make on liking alone, without having asked what Allah says about it?",
+      "When I hear the word shari'a, do I think only of limits, or also of water and a way to reach it?",
+      "Whose approval pulls at me most when it points away from what I know to be right?",
+      "What do I do only because it was always done around me, and have I ever asked whether it is sound?",
+      "Who could I ask, gently and soon, about the one matter I keep guessing at?"
+    ],
+    "pointsBn": [
+      "কোন সিদ্ধান্তটা আমি শুধু ভালো লাগে বলেই নিতে যাচ্ছি, আল্লাহ এ বিষয়ে কী বলেন তা একবারও জিজ্ঞেস না করে?",
+      "শরীয়ত শব্দটা শুনলে আমার মনে কি শুধু বিধিনিষেধ আসে, নাকি পানি আর পানির কাছে পৌঁছানোর পথও আসে?",
+      "যা ঠিক বলে জানি তার উল্টো দিকে কার সমর্থন আমাকে সবচেয়ে বেশি টানে?",
+      "কোন কাজটা আমি করি শুধু এ জন্য যে চারপাশে বরাবর তা-ই হয়ে এসেছে? তা ঠিক কি না, কখনো জিজ্ঞেস করেছি কি?",
+      "যে বিষয়ে আমি বারবার আন্দাজে চলছি, তা নিয়ে শিগগিরই বিনয়ের সঙ্গে কাকে জিজ্ঞেস করতে পারি?"
+    ],
+    "lessonEn": "Keep to the way Allah has laid down, and before you follow what you or others happen to like, ask what He has taught about it.",
+    "lessonBn": "আল্লাহ যে পথ ঠিক করে দিয়েছেন তাতেই থাকুন। নিজের বা অন্যের ভালো লাগার পেছনে চলার আগে জেনে নিন, এ বিষয়ে তিনি কী শিখিয়েছেন।"
   }
 };
 
