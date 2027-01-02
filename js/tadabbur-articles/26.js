@@ -4067,6 +4067,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:56": {
+    "sections": [
+      {
+        "h": {
+          "en": "Now He Speaks of Us",
+          "bn": "এবার নিজেদের কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-inna la-jami'un haadhirun: and we are surely a whole host, on guard. In Arabic it is three words, and they close a short speech. In 26:54 the people who left with Musa (AS) were called a small band; in 26:55 they were charged with enraging their masters. Now the speaker turns from them to us. Al-Muyassar names him, Pharaoh, and paraphrases his last line as: we are all alert and prepared for them. In the published English of Ibn Kathir, this is what was called out to the cities while the troops were being mobilised.",
+            "bn": "ওয়া ইন্না লাজামীউন হাযিরূন: আর আমরা তো গোটা এক দল, সজাগ। আরবিতে মাত্র তিনটি শব্দ, আর এখানেই ছোট এক ভাষণের শেষ। ২৬:৫৪ আয়াতে মূসা (আঃ)-এর সঙ্গে বেরিয়ে যাওয়া মানুষদের বলা হয়েছিল ছোট্ট এক দল। ২৬:৫৫ আয়াতে অভিযোগ এসেছিল, তারা মনিবদের রাগিয়ে তুলেছে। এবার বক্তা তাদের ছেড়ে নিজেদের কথায় আসে। মুয়াসসার বক্তার নাম বলে দেয়: ফেরাউন। শেষ কথাটির ভাবও সে খুলে দেয়: আমরা সবাই সজাগ, তাদের জন্য তৈরি। ইবন কাসীরের প্রকাশিত ইংরেজিতে আছে, সৈন্য জড়ো করার সময় শহরে শহরে এ কথাই হেঁকে বলা হয়েছিল।"
+          },
+          {
+            "en": "So the first thing to settle is whose sentence this is. The Qur'an quotes it and does not say it on its own account. Nothing in the verse confirms that the host was ready, or that it was right to be wary, and 26:57 answers it with what Allah did next. The boast about the small band is studied in the article on 26:54, and the loss of the gardens in that on 26:57. What remains for this verse is its own pair of words, jami' and haadhirun, and the commentators weigh both with care.",
+            "bn": "তাই সবার আগে বুঝে নিতে হয়, কথাটা কার। কুরআন কথাটা উদ্ধৃত করছে, নিজের পক্ষ থেকে বলছে না। দলটা সত্যিই তৈরি ছিল, কিংবা তাদের এ সতর্কতা ঠিক ছিল, আয়াতের কোথাও তার সমর্থন নেই। এরপর আল্লাহ কী করলেন, ২৬:৫৭ সেটা দিয়েই জবাব দেয়। ছোট্ট দল নিয়ে দম্ভের আলোচনা আছে ২৬:৫৪ আয়াতের প্রবন্ধে, বাগান হারানোর কথা ২৬:৫৭ আয়াতের প্রবন্ধে। এ আয়াতের নিজের ভাগে থাকে দুটি শব্দ: জামী আর হাযিরূন। তাফসীরকারেরা দুটিই যত্ন করে মেপে দেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gathered, or Every Last Man",
+          "bn": "জড়ো দল, নাকি প্রত্যেকে"
+        },
+        "p": [
+          {
+            "en": "Take jami' first. Al-Qurtubi glosses the phrase as gathered and prepared: we have taken our precautions and our weapons. As-Suddi, in at-Tabari's report, hears a decision in it: we have taken care, we have gathered our affair together. As-Sa'di spells out the speaker's case, and it takes in every man in the crowd: caution against them falls on everyone, for they are enemies to all, and the interest is shared. In the first gloss the word describes a body drawn together; in the last, a duty laid on each person in it.",
+            "bn": "আগে জামী শব্দটি। কুরতুবীর ব্যাখ্যায় এর মানে জড়ো হওয়া, তৈরি থাকা দল: আমরা সাবধানতা নিয়েছি, অস্ত্রও নিয়েছি। তাবারী সুদ্দীর যে কথা এনেছেন, তাতে শোনা যায় এক সিদ্ধান্তের সুর: আমরা সতর্ক হয়েছি, নিজেদের ব্যাপারটা গুছিয়ে এনেছি। সা'দী বক্তার যুক্তিটা খুলে বলেন, আর তাতে ভিড়ের প্রতিটি মানুষ এসে পড়ে: ওদের ব্যাপারে সতর্ক থাকার দায় সবার উপর, কারণ ওরা সবারই শত্রু, আর স্বার্থটাও সবার এক। প্রথম ব্যাখ্যায় শব্দটি একজোট হওয়া এক দলের ছবি। শেষেরটিতে তা দলের প্রত্যেকের কাঁধে চাপানো দায়িত্ব।"
+          },
+          {
+            "en": "As-Sa'di then tells what the appeal produced. Pharaoh and his soldiers went out in an enormous army, a general call-up, and no one stayed behind except those excused because they were unable. The same word, jami', stands in another boast, and the link is made here, not by the commentators. 54:44 quotes a crowd saying, we are a gathering that will prevail, and at-Tabari names the speakers as the disbelievers of Quraysh. What became of that gathering is told in the article on 54:45. Two crowds, far apart in time, each open with we, and each lean on being many together.",
+            "bn": "এ ডাকে কী হলো, সা'দী তা-ও বলেন। ফেরাউন আর তার সৈন্যরা বের হলো বিশাল বাহিনী নিয়ে, সাধারণ ডাকে সাড়া দিয়ে। পেছনে রইল শুধু তারা, যাদের অক্ষমতাই ছিল ওজর। জামী শব্দটি আরেক দম্ভোক্তিতেও আছে। এ মিলটা তাফসীরকারদের নয়, এখানে আমরা টানছি। ৫৪:৪৪ আয়াতে এক দলের কথা উদ্ধৃত হয়েছে: আমরা এমন এক দল, যারা জিতবেই। তাবারী বলেন, কথাটা কুরাইশের কাফেরদের। সে দলের পরিণতি আছে ৫৪:৪৫ আয়াতের প্রবন্ধে। সময়ের হিসাবে দুই দল বহু দূরের, অথচ দুজনেরই কথা শুরু আমরা দিয়ে, আর দুজনেরই ভর অনেকে একসঙ্গে থাকার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Long Vowel or Short Vowel",
+          "bn": "টেনে পড়া, না টেনে পড়া"
+        },
+        "p": [
+          {
+            "en": "The closing word is recited in two ways: haadhirun, with an alif that lengthens the first vowel, and hadhirun, without it. At-Tabari gives the first to the readers of Kufa in general, and the second to the readers of Madinah and Basra in general. Al-Baghawi says the people of the Hijaz and Basra read it without the alif and the others with it. Al-Qurtubi relays from an-Nahhas that the form without it is the reading of the Madinans and Abu 'Amr, and the form with it that of the Kufans, known also from 'Abdullah ibn Mas'ud (RA) and Ibn 'Abbas (RA).",
+            "bn": "শেষ শব্দটির তিলাওয়াত দুই রকম। একটিতে আলিফ আছে, হা টেনে পড়তে হয়: হাযিরূন। অন্যটিতে আলিফ নেই, টানও নেই: হযিরূন। তাবারী বলেন, প্রথমটি কুফার সাধারণ কারীদের পাঠ, দ্বিতীয়টি মদীনা ও বসরার সাধারণ কারীদের। বাগাভীর কথায়, হিজায ও বসরার কারীরা পড়েছেন আলিফ ছাড়া, বাকিরা আলিফসহ। কুরতুবী নাহহাসের সূত্রে জানান, আলিফ ছাড়া পাঠ মদীনার কারীদের আর আবূ আমরের। আলিফসহ পাঠ কুফার কারীদের, আর তা আবদুল্লাহ ইবন মাসঊদ (রাঃ) ও ইবন আব্বাস (রাঃ) থেকেও পরিচিত।"
+          },
+          {
+            "en": "At-Tabari's judgement is generous and brief. Both readings are widespread among the readers of the great cities, they are close in meaning, and whichever one a reader recites, he is right. That is worth holding on to through what follows. The discussion is about what each form brings out, and it leaves both standing. Someone whose copy has the alif and someone who learned the verse without it are reciting the same verse of the same Book. The two spellings are kept apart here, haadhirun and hadhirun, only so that the eye can tell them apart.",
+            "bn": "তাবারীর রায় ছোট, আর উদার। দুটি পাঠই বড় শহরগুলোর কারীদের মধ্যে ব্যাপকভাবে চালু, অর্থও কাছাকাছি। যে যেটাই পড়ুক, সে ঠিক পড়ছে। পরের আলোচনায় কথাটা মনে রাখা চাই। সেখানে দেখা হবে কোন রূপে অর্থের কোন দিকটা ফোটে, কোনোটিকে বাদ দেওয়া হবে না। যাঁর মুসহাফে আলিফ আছে, আর যিনি আলিফ ছাড়া শিখেছেন, দুজনেই একই কিতাবের একই আয়াত পড়ছেন। এখানে দুটি আলাদা বানান রাখা হয়েছে শুধু চোখে তফাতটা ধরা পড়ার জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Passing State or a Temperament",
+          "bn": "এখনকার সতর্কতা, নাকি স্বভাব"
+        },
+        "p": [
+          {
+            "en": "Do the two forms mean two things? Many said yes. Al-Farra', quoted by at-Tabari, takes the haadhir as the man who is wary of you now, and the hadhir as a man created wary, whom you never meet except on his guard. Az-Zajjaj, in al-Baghawi, says the haadhir is prepared and the hadhir is alert. Al-Jawhari, in al-Qurtubi, says ready, and afraid. Most grammarians, al-Qurtubi relays, separate the two, among them al-Kisa'i, al-Farra' and Muhammad ibn Yazid: the form with the alif speaks of preparation, the form without it of a wariness that is part of a person's make.",
+            "bn": "দুই রূপের অর্থ কি দুই রকম? অনেকেই বলেছেন, হ্যাঁ। তাবারী ফাররার কথা এনেছেন: আলিফসহ রূপটি বোঝায় তাকে, যে এ মুহূর্তে আপনার ব্যাপারে সতর্ক। আলিফ ছাড়া রূপটি বোঝায় তাকে, যার গড়নেই সতর্কতা, যখনই দেখা হোক তাকে সাবধানই পাবেন। বাগাভী যাজ্জাজের কথা আনেন: প্রথমজন প্রস্তুত, দ্বিতীয়জন সজাগ। কুরতুবীর আনা জাওহারীর কথায়, প্রথমজন তৈরি, দ্বিতীয়জন ভীত। কুরতুবী আরও জানান, বেশির ভাগ ব্যাকরণবিদ দুটিকে আলাদা ধরেন। তাঁদের মধ্যে আছেন কিসাঈ, ফাররা ও মুহাম্মাদ ইবন ইয়াযীদ। তাঁদের কাছে আলিফসহ রূপটি প্রস্তুতির কথা বলে, আলিফ ছাড়া রূপটি স্বভাবে মিশে থাকা সতর্কতার।"
+          },
+          {
+            "en": "Others said no. Al-Qurtubi relays from an-Nahhas that Abu 'Ubaydah held the two to be one in meaning, and that this is also the view of Sibawayh. Al-Baghawi calls them two ways of saying the word, before he lists the distinctions. And those who do separate them do not all draw the line in the same place, since for az-Zajjaj the shorter form means alertness and for al-Jawhari it means fear. So there are two questions here, whether the forms differ and how. Neither is closed in the texts, and neither is closed here.",
+            "bn": "অন্যরা বলেছেন, না। কুরতুবী নাহহাসের সূত্রে জানান, আবূ উবায়দার মতে দুটির অর্থ একই, আর সীবাওয়াইহের মতও তা-ই। বাগাভী পার্থক্যগুলো বলার আগে দুটিকে একই শব্দের দুই উচ্চারণরীতি বলেন। যাঁরা আলাদা করেন, তাঁরাও সবাই এক জায়গায় দাগ টানেন না। আলিফ ছাড়া রূপটি যাজ্জাজের কাছে সজাগ থাকা, জাওহারীর কাছে ভয় পাওয়া। প্রশ্ন তাই দুটি: রূপ দুটির অর্থ আলাদা কি না, আর আলাদা হলে কীভাবে। তাফসীরগুলোতে কোনোটিরই শেষ ফয়সালা নেই, এখানেও তা খোলাই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gear, Weapons and Mounts",
+          "bn": "সরঞ্জাম, অস্ত্র আর ঘোড়া"
+        },
+        "p": [
+          {
+            "en": "The early glosses at-Tabari collects are on the form with the alif, and most of them speak of equipment. Ibn 'Abbas (RA) recited it that way and explained it as mu'dun, muqwun: equipped and strong. Al-Aswad used the same pair, ad-Dahhak the first word alone, and Ibn Jurayj said equipped and prepared with weapons and mounts. Al-Qurtubi relays almost the same from 'Abdullah ibn Mas'ud (RA), and explains that mu'dun means they have their gear, their adah, with them. Al-Baghawi reports it from the people of tafsir: men with equipment and strength, prepared and fully armed.",
+            "bn": "তাবারী শুরুর যুগের যেসব ব্যাখ্যা জড়ো করেছেন, সেগুলো আলিফসহ পাঠের উপর। বেশির ভাগেই সরঞ্জামের কথা। ইবন আব্বাস (রাঃ) এভাবেই পড়েছেন, আর ব্যাখ্যা দিয়েছেন দুটি শব্দে: মু'দূন, মুকবূন, অর্থাৎ সরঞ্জামে সজ্জিত, শক্তিমান। আসওয়াদও এই জোড়াটিই বলেছেন, দাহহাক শুধু প্রথমটি। ইবন জুরাইজ বলেছেন, অস্ত্র আর ঘোড়া নিয়ে সজ্জিত ও তৈরি। কুরতুবী প্রায় একই কথা আনেন আবদুল্লাহ ইবন মাসঊদ (রাঃ) থেকে, আর বুঝিয়ে দেন যে মু'দূন মানে যাদের সঙ্গে সরঞ্জাম আছে। বাগাভী তাফসীরবিদদের থেকে জানান: সরঞ্জাম ও শক্তির অধিকারী, প্রস্তুত, পুরোপুরি সশস্ত্র।"
+          },
+          {
+            "en": "Al-Qurtubi records one more turn without naming who said it: we have weapons and they have none, spoken to spur the people on to fight. Heard that way, the line is less a description than a push. At-Tabari also places here a report counting Pharaoh's horses; its figure is left out, for the reasons Ibn Kathir gives in the article on 26:60. None of these glosses is raised to the Prophet ﷺ. None of the commentaries read here attaches a hadith of his to this verse, and none gives a cause of revelation for it.",
+            "bn": "কুরতুবী আরেকটি ব্যাখ্যাও রেখেছেন, কার কথা তা বলেননি: আমাদের অস্ত্র আছে, ওদের নেই। উদ্দেশ্য, লোকজনকে লড়াইয়ে উসকে দেওয়া। এভাবে শুনলে বাক্যটা বর্ণনার চেয়ে বেশি এক ধাক্কা। ফেরাউনের ঘোড়ার সংখ্যা নিয়ে একটি বর্ণনাও তাবারী এখানে এনেছেন। সংখ্যাটা বাদ রাখা হলো। কারণটা ইবন কাসীরের কথায় আছে ২৬:৬০ আয়াতের প্রবন্ধে। এসব ব্যাখ্যার কোনোটিই নবী ﷺ পর্যন্ত পৌঁছায় না। যে তাফসীরগুলো এখানে পড়া হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে তাঁর কোনো হাদীস জোড়েনি, নাযিলের কোনো উপলক্ষও বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Guard That Never Stood Down",
+          "bn": "যে পাহারা কখনো থামেনি"
+        },
+        "p": [
+          {
+            "en": "Other glosses are less confident. In the text read here, al-Baghawi gives the form with the alif a further meaning: afraid of their harm. Al-Qurtubi at first gives both forms the same sense, frightened and fearful, before he relays those who separate them. Ibn Kathir puts the speech in Pharaoh's mouth like this: at every moment we are on guard against the harm they might do us, and I mean to tear them out by the root. On such glosses, a man who has just called a people a small band tells his own cities that he never stops watching them. The article on 26:54 studies that strain.",
+            "bn": "অন্য কিছু ব্যাখ্যায় এত আত্মবিশ্বাস নেই। বাগাভীর তাফসীরের যে কপি এখানে পড়া হয়েছে, তাতে তিনি আলিফসহ রূপটির আরেকটি অর্থও দেন: তাদের অনিষ্টের ভয়ে ভীত। কুরতুবী শুরুতে দুই রূপের একই অর্থ দেন, শঙ্কিত ও ভীত। যাঁরা রূপ দুটিকে আলাদা করেন, তাঁদের কথা আনেন তার পরে। ইবন কাসীর ফেরাউনের মুখে কথাটা বসান এভাবে: ওরা আমাদের কী ক্ষতি করে বসে, সে ব্যাপারে আমরা প্রতি মুহূর্তে সতর্ক, আর আমি ওদের শিকড়সুদ্ধ উপড়ে ফেলতে চাই। এসব ব্যাখ্যা ধরলে, যে লোক এইমাত্র একদল মানুষকে ছোট্ট দল বলল, সে-ই নিজের শহরগুলোকে জানাচ্ছে যে ওদের উপর থেকে তার চোখ কখনো সরে না। এ টানাপোড়েনের আলোচনা আছে ২৬:৫৪ আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "Ibn Kathir ends briefly: he was repaid, in himself and in his soldiers, with what he had wanted for them. The watchfulness did not save him. Another verse, and the link is this article's own, uses the same root for the same court. In 28:6 Allah wills to show Pharaoh, Haman and their soldiers ma kanu yahdharun, the thing they had been wary of. Al-Baghawi defines the word there as guarding against harm, and says Allah showed them what they had guarded against. The article on 28:6 tells what it was. Beside that verse, this boast sounds like a guard posted at a door that was already open.",
+            "bn": "ইবন কাসীর শেষ করেন সংক্ষেপে: ওদের জন্য সে যা চেয়েছিল, তার নিজের উপর আর তার সৈন্যদের উপর সেটাই ফিরে এল। এত সতর্কতা তাকে বাঁচাতে পারেনি। এই একই দরবারের কথায় একই ধাতু এসেছে আরেক আয়াতে। মিলটা এ প্রবন্ধের নিজের টানা। ২৮:৬ আয়াতে আল্লাহ চান ফেরাউন, হামান আর তাদের সৈন্যদের দেখিয়ে দিতে মা কানূ ইয়াহযারূন, যে জিনিসের ভয়ে তারা সাবধান থাকত। বাগাভী সেখানে শব্দটির অর্থ করেন ক্ষতি থেকে আত্মরক্ষা, আর বলেন, যা থেকে তারা বাঁচতে চেয়েছিল, আল্লাহ তাদের সেটাই দেখালেন। জিনিসটা কী, তা আছে ২৮:৬ আয়াতের প্রবন্ধে। সে আয়াতের পাশে এ দম্ভ শোনায় এমন দরজার পাহারার মতো, যা আগেই খুলে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Precaution Is Not the Fault",
+          "bn": "সাবধান হওয়াটা দোষ নয়"
+        },
+        "p": [
+          {
+            "en": "Is being wary wrong in itself? The Qur'an's own usage, in verses this article brings together, says no. In 4:71 the believers are told to take their precaution, hidhrakum, and to go out in companies or jami'an, all together: both roots of our verse inside a command. At-Tabari explains the precaution there as their shields and weapons; as-Sa'di widens it to all the means of defence, the learning of useful crafts included. That order belonged to the struggle of the Prophet's ﷺ community, and it gives no individual a warrant of his own. The article on 4:102 and 4:103 shows the same care kept up even during prayer.",
+            "bn": "সতর্ক থাকাটাই কি তবে অন্যায়? কুরআনের নিজের ব্যবহার বলে, না। আয়াতগুলো এখানে পাশাপাশি এনেছে এ প্রবন্ধই। ৪:৭১ আয়াতে মুমিনদের বলা হয়েছে সাবধানতা, হিযরাকুম, অবলম্বন করতে, আর দলে দলে কিংবা জামীআন, সবাই একসঙ্গে, বের হতে। আমাদের আয়াতের দুটি ধাতুই সেখানে এক হুকুমের ভেতরে মিলেছে। তাবারী সেখানে সাবধানতার ব্যাখ্যা দেন ঢাল আর অস্ত্র দিয়ে। সা'দী একে ছড়িয়ে দেন আত্মরক্ষার সব উপায় পর্যন্ত, কাজে লাগে এমন শিল্প শেখাও তার মধ্যে। সে হুকুম ছিল নবী ﷺ-এর সমাজের সংগ্রামের জন্য। ব্যক্তি হিসেবে কাউকে তা নিজের হাতে কিছু করার ছাড়পত্র দেয় না। নামাযের মধ্যেও এ সাবধানতা কীভাবে বজায় ছিল, তা আছে ৪:১০২ ও ৪:১০৩ আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "In 39:9, again this article's own link, the verb takes a different object. The person who stands and prostrates through the night yahdharu l-akhirah, is wary of the Hereafter, and hopes for the mercy of his Lord. So one root can describe a tyrant's host, a company of believers, and a worshipper alone in the dark. What separates them is what each is guarding, and before whom. And all precaution has a limit. On 2:243 Ibn Kathir and as-Sa'di both say that caution is of no avail against what Allah has decreed, as the article on that verse relates.",
+            "bn": "৩৯:৯ আয়াতের সঙ্গে মিলটাও এ প্রবন্ধের নিজের। সেখানে এ ক্রিয়ার লক্ষ্য অন্য কিছু। রাতভর যে মানুষ দাঁড়িয়ে থাকে, সিজদায় পড়ে থাকে, সে ইয়াহযারুল আখিরাহ, আখিরাতকে ভয় করে সাবধান থাকে, আর তার রবের রহমতের আশা করে। তাহলে একই ধাতু দিয়ে বলা যায় এক জালিমের বাহিনীর কথা, মুমিনদের দলের কথা, আবার অন্ধকারে একা এক ইবাদতকারীর কথাও। তফাত এখানে: কে কী পাহারা দিচ্ছে, আর কার সামনে। সব সাবধানতারই আবার একটা সীমা আছে। ২:২৪৩ আয়াতের ব্যাখ্যায় ইবন কাসীর ও সা'দী দুজনেই বলেন, আল্লাহর তাকদিরের সামনে সতর্কতা কাজে আসে না। সে আয়াতের প্রবন্ধে কথাটা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Quoted Words, Not a Banner",
+          "bn": "উদ্ধৃত কথা, কারও পতাকা নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: words sent out for a ruler, against a people, when he set out to drag them back. It licenses nothing against any living person or community. No people, state or army today is that host, or the people it chased. Egyptians are not to be blamed for it, nor Jewish people watched, feared, praised or blamed on its account. No one may point at a minority, call it a danger that everyone must guard against, and lean on this line. That is the argument of the speaker, and the Qur'an records it next to his end.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, তা-ই বর্ণনা করে: এক শাসকের হয়ে পাঠানো কিছু কথা, এক জাতির বিরুদ্ধে, যখন সে তাদের টেনে ফিরিয়ে আনতে বেরিয়েছিল। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কোনো জাতি, রাষ্ট্র বা বাহিনী সেই বাহিনী নয়, যাদের তাড়া করা হয়েছিল তারাও নয়। এর জন্য মিসরীয়দের দোষ দেওয়া চলে না। এ আয়াতের দোহাই দিয়ে ইহুদিদের নজরে রাখা, ভয় করা, প্রশংসা করা বা দোষ দেওয়াও চলে না। কোনো সংখ্যালঘু গোষ্ঠীকে দেখিয়ে কেউ বলতে পারে না যে এরা বিপদ, সবাই সাবধান হও, আর এ বাক্যকে তার দলিল বানাতে পারে না। ওটা তো বক্তার যুক্তি, আর কুরআন তা তুলে রেখেছে তার পরিণতির পাশেই।"
+          },
+          {
+            "en": "Nor is it a motto for our own side. We are a host, all on guard, can sound admirable when lifted out of its place. In its place, it is spoken by the side about to lose everything. As-Sa'di's paraphrase shows how it persuades: they are everyone's enemy, the interest is common, so everyone is needed. Calls of that shape are still made, in families and offices as well as in public life. That a whole room is alarmed does not show that the alarm is just, and a believer may ask what the accused have actually done.",
+            "bn": "এ বাক্য আমাদের নিজেদের পক্ষের স্লোগানও নয়। আমরা গোটা এক দল, সবাই সজাগ: জায়গা থেকে তুলে আনলে কথাটা শুনতে বেশ লাগে। কিন্তু নিজের জায়গায় এ কথা বলছে সেই পক্ষ, যারা একটু পরেই সব হারাবে। কথাটা কীভাবে মানুষকে টানে, সা'দীর ব্যাখ্যায় তা ধরা পড়ে: ওরা সবার শত্রু, স্বার্থ সবার এক, তাই সবাইকে চাই। এ ধাঁচের ডাক আজও শোনা যায়, রাষ্ট্রে সমাজে যেমন, তেমনি পরিবারে আর অফিসে। ঘরসুদ্ধ লোক আতঙ্কিত, এতে প্রমাণ হয় না যে আতঙ্কটা ন্যায্য। যাদের দোষ দেওয়া হচ্ছে তারা আসলে কী করেছে, মুমিন সে প্রশ্ন তুলতেই পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What My Watchfulness Is For",
+          "bn": "আমার সজাগ থাকা কিসের জন্য"
+        },
+        "p": [
+          {
+            "en": "Most of us are on guard about something: a reputation, a position, an argument we might lose, a person whose success unsettles us. Some of that care is sensible. Some of it has become what al-Farra' describes in the shorter form of the word, a wariness so settled that nobody ever meets us without it. It may help to name the thing being guarded, out loud, and then ask two questions of it. Is it worth this much of my attention? And is anyone being harmed so that I can feel safe?",
+            "bn": "কোনো না কোনো ব্যাপারে আমরা প্রায় সবাই সজাগ: সুনাম, পদ, হেরে যাওয়ার ভয় আছে এমন কোনো তর্ক, কিংবা এমন কেউ, যার সাফল্যে মন অস্থির হয়। এ সাবধানতার কিছুটা দরকারি। আর কিছুটা হয়ে গেছে আলিফ ছাড়া রূপটির যে অর্থ ফাররা বলেছেন, তেমন: এত গভীরে বসা সতর্কতা যে তা ছাড়া আমাদের কেউ কখনো পায়ই না। কী পাহারা দিচ্ছি, জিনিসটার নাম মুখে আনলে হয়তো উপকার হয়। তারপর নিজেকে দুটি প্রশ্ন। এতটা মনোযোগ কি এর প্রাপ্য? আর আমি যাতে নিরাপদ বোধ করি, সেজন্য কি কারও ক্ষতি হচ্ছে?"
+          },
+          {
+            "en": "A few verses on, in 26:62, another sentence is spoken with this same host in view. Musa (AS) says: with me is my Lord; He will guide me. He had taken his precaution too, for in 26:52 he was told to travel by night. The difference lies in where the heart rests once the precaution is taken. One voice counts its own people and its own weapons. The other names his Lord. I can lock my door, prepare my case, look after what is mine, and then say what Musa (AS) said, and leave the rest of the night to Allah.",
+            "bn": "কয়েক আয়াত পরেই, ২৬:৬২ আয়াতে, এই একই বাহিনীকে সামনে রেখে শোনা যায় আরেকটি বাক্য। মূসা (আঃ) বলেন: আমার সঙ্গে আছেন আমার রব, তিনি আমাকে পথ দেখাবেন। সাবধানতা তিনিও নিয়েছিলেন। ২৬:৫২ আয়াতে তো তাঁকে রাতেই বেরিয়ে পড়তে বলা হয়েছিল। তফাতটা অন্যখানে: সাবধান হওয়ার পর মন কোথায় গিয়ে ভর করে। এক কণ্ঠ গোনে নিজের লোক আর নিজের অস্ত্র। অন্য কণ্ঠ নেয় নিজের রবের নাম। আমিও দরজায় তালা দিতে পারি, নিজের কাজ গুছিয়ে রাখতে পারি, যা আমার তার যত্ন নিতে পারি। তারপর মূসা (আঃ)-এর কথাটা মুখে এনে রাতের বাকিটা আল্লাহর হাতে ছেড়ে দিতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "26:57": {
     "sections": [
       {

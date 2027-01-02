@@ -80059,6 +80059,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah's servants are promised a spring that never fails and goes where they wish; let Him direct your days now, and send what He has given you towards someone in need.",
     "lessonBn": "আল্লাহর বান্দাদের জন্য আছে এমন এক ঝরনার ওয়াদা, যা শুকায় না আর তাদের ইচ্ছেমতো বয়ে চলে। আজকের দিনগুলো তাঁর হুকুমে চালান, আর তিনি যা দিয়েছেন তা থেকে অভাবী কারও দিকে কিছু পাঠিয়ে দিন।"
+  },
+  "26:56": {
+    "reflectionEn": "Pharaoh's summons ends by talking about his own side: and we, it says, are a whole host, on guard. The word it closes on has been heard in more than one way, as armed and ready, as alert, as afraid. The verse quotes the sentence; it does not praise it. Elsewhere the Qur'an tells believers to take precautions too, so care itself is not the fault. What matters is what the care is for. This host was gathered to drag back a people who had walked out of bondage, and in the whole speech Allah is never mentioned. What do I spend my watchfulness on? When everyone around me is alarmed, do I ask whether the alarm is just? And which of my fears goes about dressed as strength?",
+    "reflectionBn": "ফেরাউনের ডাক শেষ হয় নিজেদের কথা দিয়ে: আর আমরা গোটা এক দল, সজাগ। শেষ শব্দটির মানে একাধিকভাবে বোঝা হয়েছে। কেউ শুনেছেন অস্ত্র হাতে প্রস্তুত, কেউ সতর্ক, কেউ ভীত। আয়াত কথাটা উদ্ধৃত করে, প্রশংসা করে না। কুরআন অন্য জায়গায় মুমিনদেরও সতর্ক থাকতে বলেছে। কাজেই সাবধান হওয়াটা দোষ নয়। আসল কথা, সাবধানতা কিসের জন্য। এ দল জড়ো হয়েছিল গোলামি ছেড়ে বেরিয়ে যাওয়া মানুষদের টেনে ফিরিয়ে আনতে। আর পুরো ভাষণে আল্লাহর নাম একবারও আসেনি। আমার সজাগ দৃষ্টি কোথায় খরচ হয়? চারপাশের সবাই যখন আতঙ্কিত, আমি কি জিজ্ঞেস করি আতঙ্কটা ন্যায্য কি না? আর আমার কোন ভয়টা শক্তির পোশাক পরে ঘুরে বেড়ায়?",
+    "pointsEn": [
+      "What have I been most on guard about this month, and is it worth that much of my attention?",
+      "When did I last join in a shared alarm without asking whether the people we were alarmed about had done any wrong?",
+      "Is there someone who never meets me except braced and suspicious, and what would it take to lower my guard with them?",
+      "Once I have taken sensible precautions, where does my heart rest: on them, or on Allah?",
+      "Am I as careful about meeting Allah as I am about protecting my name and my place?"
+    ],
+    "pointsBn": [
+      "এ মাসে কোন ব্যাপারে আমি সবচেয়ে বেশি সজাগ ছিলাম? জিনিসটা কি এতটা মনোযোগের যোগ্য?",
+      "যাদের নিয়ে সবাই আতঙ্কিত, তারা আদৌ কোনো অন্যায় করেছে কি না, তা না জেনেই শেষ কবে আমি সেই আতঙ্কে গলা মিলিয়েছি?",
+      "এমন কেউ কি আছেন, যাঁর সামনে আমি সব সময় শক্ত হয়ে থাকি, সন্দেহ নিয়ে থাকি? তাঁর সঙ্গে সহজ হতে আমার কী লাগবে?",
+      "দরকারি সাবধানতাটুকু নেওয়ার পর আমার মন কিসের উপর ভর করে: সেই ব্যবস্থার উপর, নাকি আল্লাহর উপর?",
+      "নিজের সুনাম আর জায়গা বাঁচাতে আমি যত সাবধান, আল্লাহর সামনে দাঁড়ানোর ব্যাপারে কি ততটা?"
+    ],
+    "lessonEn": "Being on guard is only as good as what you are guarding; take sensible care, ask whether the alarm is just, and let your heart rest on Allah, not on your numbers.",
+    "lessonBn": "সতর্কতার দাম ততটুকুই, যতটুকু দাম সেই জিনিসের, যা আপনি পাহারা দিচ্ছেন। দরকারি সাবধানতা নিন, আতঙ্কটা ন্যায্য কি না জিজ্ঞেস করুন, আর ভরসা রাখুন আল্লাহর উপর, দলের সংখ্যার উপর নয়।"
   }
 };
 
