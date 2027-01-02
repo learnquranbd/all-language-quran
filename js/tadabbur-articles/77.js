@@ -1791,6 +1791,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "77:26": {
+    "sections": [
+      {
+        "h": {
+          "en": "Only Two Nouns",
+          "bn": "দুটি মাত্র বিশেষ্য"
+        },
+        "p": [
+          {
+            "en": "Ahya'an wa amwata: the living and the dead. The verse is two nouns joined by an \"and\", with no verb of its own. It finishes the question that 77:25 opened: have We not made the earth a kifat, a thing that gathers and holds? What that word means, the picture of the earth's back and belly, and what ash-Sha'bi said at a funeral are told in the reflection on 77:25. This one stays with the two words that close the question.",
+            "bn": "আহইয়াআন ওয়া আমওয়াতা: জীবিত ও মৃত। আয়াতে শুধু দুটি বিশেষ্য, মাঝখানে একটা 'ও', নিজের কোনো ক্রিয়াপদ নেই। ৭৭:২৫ যে প্রশ্ন শুরু করেছিল, এ আয়াত তা শেষ করে: আমি কি পৃথিবীকে কিফাত বানাইনি, এমন কিছু যা টেনে জড়ো করে আর ধরে রাখে? শব্দটির অর্থ কী, পৃথিবীর পিঠ আর পেটের ছবিটা কেমন, এক জানাযায় গিয়ে শা'বী কী বলেছিলেন, এসব আছে ৭৭:২৫ আয়াতের আলোচনায়। এখানে আমরা থাকব প্রশ্নের শেষ দুটি শব্দের সঙ্গে।"
+          },
+          {
+            "en": "Why name the two at all? Ibn 'Ashur says the benefit of mentioning these two plurals lies in what they mean: they remind the listener of life and of death. At-Tantawi gives the whole sense in a plain sentence. Allah has made the earth a vessel and a place where creatures come together: the living among them live on top of it, and the dead among them are buried inside it.",
+            "bn": "দুই দলের নাম নেওয়ার দরকার কী ছিল? ইবন আশূর বলেন, এই দুটি বহুবচন উল্লেখের ফায়দা তাদের অর্থেই আছে: শব্দ দুটি শ্রোতাকে জীবন আর মৃত্যুর কথা মনে করিয়ে দেয়। তানতাবী পুরো অর্থটা বলেন সাদামাটা এক বাক্যে। আল্লাহ পৃথিবীকে বানিয়েছেন আধার, এমন জায়গা যেখানে সব সৃষ্টি এসে জড়ো হয়। তাদের মধ্যে জীবিতরা থাকে তার উপরে, মৃতদের দাফন করা হয় তার ভেতরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Living and Dead Without \"the\"",
+          "bn": "নির্দিষ্ট না করেই বলা"
+        },
+        "p": [
+          {
+            "en": "Both nouns are indefinite. The Arabic does not say al-ahya' wa-l-amwat, with the article. Az-Zamakhshari stops at this and asks why, when the earth gathers all the living and all the dead. His first answer is that leaving a noun indefinite can magnify it, which he calls tafkhim. It is as if the verse said: it gathers living ones who cannot be counted and dead ones who cannot be numbered. Ar-Razi asks the same question of the verse and gives this same answer.",
+            "bn": "দুটি বিশেষ্যই অনির্দিষ্ট। আরবিতে আলিফ-লাম বসিয়ে আল-আহইয়া ওয়াল আমওয়াত বলা হয়নি। যামাখশারী এখানে থেমে প্রশ্ন তোলেন: পৃথিবী তো সব জীবিত আর সব মৃতকেই জড়ো করে, তাহলে শব্দ দুটি অনির্দিষ্ট কেন? তাঁর প্রথম উত্তর, বিশেষ্যকে অনির্দিষ্ট রাখলে কখনো কখনো তা আরও বিশাল হয়ে ওঠে। তিনি একে বলেন তাফখীম। যেন বলা হলো, পৃথিবী জড়ো করে এত জীবিতকে যাদের গোনা যায় না, আর এত মৃতকে যাদের হিসাব করা যায় না। রাযীও আয়াতটি নিয়ে একই প্রশ্ন করেন, উত্তরও দেন এটাই।"
+          },
+          {
+            "en": "Az-Zamakhshari adds a second thought: the living and the dead of humankind are not, after all, every living and dead thing. Ibn 'Ashur stays close to the first answer. He says the tanwin on the two words is for magnifying, and that what is meant by it is great number, and this is why they were not brought with the definite article. The Muyassar builds the same sense into its paraphrase: living beings beyond count on the earth's back, and dead beyond reckoning in its belly.",
+            "bn": "যামাখশারী আরেকটা কথাও যোগ করেন: মানুষের মধ্যে যারা জীবিত আর যারা মৃত, জগতের সব জীবিত আর সব মৃত তো শুধু তারাই নয়। ইবন আশূর থাকেন প্রথম উত্তরের কাছাকাছি। তাঁর মতে শব্দ দুটির তানবীন এসেছে বিশালতা বোঝাতে, আর উদ্দেশ্য হলো সংখ্যার আধিক্য। সে কারণেই এদের নির্দিষ্ট করে আনা হয়নি। মুয়াসসার এই অর্থটা নিজের ভাষ্যের ভেতরেই বসিয়ে দেয়: পৃথিবীর পিঠে এত জীবিত যে গুনে শেষ হয় না, আর পেটে এত মৃত যে হিসাব মেলে না।"
+          },
+          {
+            "en": "Hearing it this way changes the size of things. I am one among a number nobody has counted, and so is everyone I have lost. By our own observation, not the commentators', 19:94 can stand beside it: it says of all who come to the Most Merciful that He has enumerated them and counted them exactly. Beyond our counting is not beyond His.",
+            "bn": "এভাবে শুনলে সবকিছুর মাপ বদলে যায়। আমি এমন এক ভিড়ের একজন, যা কেউ গুনে দেখেনি। আমি যাঁদের হারিয়েছি, তাঁরাও তা-ই। এর পাশে ১৯:৯৪ আয়াতটি রাখা যায়; এ মিল আমাদের নিজেদের পর্যবেক্ষণ, তাফসীরকারদের কথা নয়। যারা পরম দয়াময়ের কাছে হাজির হবে, তাদের সবার ব্যাপারে সেখানে বলা হয়েছে, তিনি তাদের হিসাব রেখেছেন, এক এক করে গুনে রেখেছেন। আমাদের গোনার বাইরে মানে তাঁর গোনার বাইরে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Word Holds Them?",
+          "bn": "কোন শব্দ এদের ধরে আছে"
+        },
+        "p": [
+          {
+            "en": "Both nouns are in the accusative, so something in the sentence must govern them. At-Tabari's account of the Basran and Kufan answers, with the one he prefers, is set out at 77:25. Others add to it. Az-Zamakhshari says kifat itself can do the work, as if the verse said kafitatan, \"gathering\" the living and the dead, or else a hidden verb that kifat points to. At-Tantawi also offers these two. Ibn 'Ashur mentions both and remarks that all of this is close together.",
+            "bn": "দুটি বিশেষ্যই মানসূব, অর্থাৎ যবরের অবস্থায়। তাহলে বাক্যের কোনো একটা শব্দ নিশ্চয়ই এদের এ অবস্থায় এনেছে। এ নিয়ে বসরা আর কূফার ব্যাকরণবিদদের উত্তর, আর তাবারী কোনটিকে এগিয়ে রাখেন, তা বলা আছে ৭৭:২৫ আয়াতের আলোচনায়। অন্যরা আরও কিছু যোগ করেন। যামাখশারীর মতে কাজটা কিফাত শব্দ নিজেই করতে পারে, যেন বলা হলো কাফিতাতান, জীবিত ও মৃতদের 'জড়োকারী'। নয়তো আছে একটা উহ্য ক্রিয়া, কিফাত শব্দটিই যার ইশারা দেয়। তানতাবীও এই দুটি সম্ভাবনার কথা বলেন। ইবন আশূর দুটিই উল্লেখ করে মন্তব্য করেন, এসব কথা একে অন্যের কাছাকাছি।"
+          },
+          {
+            "en": "Az-Zamakhshari allows one more possibility, and it turns the two words towards the listener. The meaning may be takfitukum ahya'an wa amwata: it gathers you, alive and dead. The nouns would then describe the state of \"you\". He can supply the pronoun, he says, because it is already known that the earth gathers human beings. Ar-Razi words it with Allah as the one who gathers: We gather you, alive and dead. Read so, the verse is no longer about two groups of people. It is about two states of the same person.",
+            "bn": "যামাখশারী আরও একটা সম্ভাবনা খোলা রাখেন, আর তাতে শব্দ দুটি সোজা শ্রোতার দিকে ঘুরে যায়। অর্থ হতে পারে তাকফিতুকুম আহইয়াআন ওয়া আমওয়াতা: পৃথিবী তোমাদের জড়ো করে, জীবিত অবস্থায় আর মৃত অবস্থায়। তখন শব্দ দুটি হবে 'তোমাদের' অবস্থার বিবরণ। তিনি বলেন, সর্বনামটি ধরে নেওয়া যায়, কারণ পৃথিবী যে মানুষকে জড়ো করে তা জানা কথা। রাযীর ভাষ্যে জড়ো করেন আল্লাহ নিজে: আমি তোমাদের জড়ো করি, জীবিত আর মৃত অবস্থায়। এভাবে পড়লে আয়াতটি আর দুই দল মানুষের কথা থাকে না। হয়ে যায় একই মানুষের দুই অবস্থার কথা।"
+          },
+          {
+            "en": "There is also the reading, whose holders are named at 77:25, that takes the words to describe the land. Ibn 'Atiyyah explains it: the earth has living tracts and dead tracts, meaning what grows and what does not, and the accusative then describes the state of the earth. He calls the other interpretation stronger, with the living on its back and the dead in its belly. Ar-Razi lists the reading about land as the last of his four and passes no judgement on it. The difference is left here as they left it.",
+            "bn": "আরেকটি মতে শব্দ দুটি মানুষের নয়, জমিনের বিবরণ। মতটি কাদের, তা ৭৭:২৫ আয়াতের আলোচনায় আছে। ইবন আতিয়্যা এর ব্যাখ্যা দেন: পৃথিবীতে আছে জীবিত এলাকা আর মৃত এলাকা, মানে যেখানে গাছপালা গজায় আর যেখানে গজায় না। তখন যবর আসে পৃথিবীর অবস্থা বোঝাতে। তাঁর কাছে অন্য ব্যাখ্যাটি বেশি শক্তিশালী, যেখানে জীবিতরা পৃথিবীর পিঠে আর মৃতরা তার পেটে। রাযী জমিনের মতটি রাখেন তাঁর চারটি অর্থের শেষে, কোনো রায় দেন না। তাঁরা মতভেদটা যেমন রেখে গেছেন, এখানেও তা তেমনই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Favour Rests on Life",
+          "bn": "অনুগ্রহের ভার জীবনের উপর"
+        },
+        "p": [
+          {
+            "en": "Do the two words carry equal weight? Ibn 'Ashur thinks not. The place where the favour is counted, he says, is the word ahya'an, the living. The words \"and the dead\" are a completion, with a further thought folded into them. That thought is this: we see the living and the dead always keeping company with each other, and for him this shows that life is what was intended in creation.",
+            "bn": "দুটি শব্দের ওজন কি সমান? ইবন আশূরের মতে, না। তিনি বলেন, অনুগ্রহের কথাটা আসলে গণ্য হচ্ছে আহইয়াআন, 'জীবিত' শব্দটিতে। 'ও মৃত' কথাটি এসেছে বাক্য পূর্ণ করতে, আর তার ভাঁজে রাখা আছে বাড়তি একটা ভাবনা। ভাবনাটা হলো, জীবিত আর মৃতকে আমরা সব সময় পাশাপাশি দেখি, আর তাঁর কাছে এটাই দেখায় যে সৃষ্টির উদ্দেশ্য ছিল জীবন।"
+          },
+          {
+            "en": "As-Sa'di gives the dead an open share in the favour. On this verse he sets homes and graves side by side as gifts; his words are in the reflection on 77:25. Ibn 'Ashur does not shut that door either. A few lines later he says the verse also counts it a favour that Allah made the earth fit for burying the dead. So the two differ in where the weight falls.",
+            "bn": "সা'দী অনুগ্রহে মৃতদের ভাগটা খোলাখুলি দেন। এ আয়াতে তিনি ঘর আর কবরকে পাশাপাশি রাখেন, দুটোই দান হিসেবে। তাঁর কথাগুলো আছে ৭৭:২৫ আয়াতের আলোচনায়। ইবন আশূরও সে দরজা বন্ধ করেন না। কয়েক লাইন পরেই তিনি বলেন, আল্লাহ যে পৃথিবীকে মৃতদের দাফনের উপযোগী করেছেন, আয়াতে সে অনুগ্রহের কথাও আছে। কাজেই দুজনের পার্থক্য শুধু জোর কোথায় পড়বে তা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gathered the Way Children Are",
+          "bn": "মা যেমন সন্তানকে টেনে নেন"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi counts four senses for the gathering. The first is familiar: the living settle in their homes and the dead are buried in their graves. Because of this, he says, people used to call the earth a mother. In drawing people to itself it is like the mother who draws her child to her and takes care of it. And since people are gathered to it, it is spoken of as though it did the gathering. He puts all of this as a likeness.",
+            "bn": "এই জড়ো করার চারটি অর্থ গোনেন রাযী। প্রথমটি চেনা: জীবিতরা নিজেদের ঘরে থাকে, মৃতদের দাফন হয় কবরে। তিনি বলেন, এ কারণেই লোকে পৃথিবীকে মা বলত। মানুষকে নিজের কাছে টেনে নেওয়ায় পৃথিবী সেই মায়ের মতো, যিনি সন্তানকে বুকে টেনে নেন আর তার দেখাশোনা করেন। মানুষ যেহেতু তার কাছেই জড়ো হয়, তাই বলা হয় যেন সে-ই তাদের জড়ো করছে। পুরো কথাটা তিনি বলেন উপমা হিসেবে।"
+          },
+          {
+            "en": "The same verb was used of real children. Explaining this verse, Ibn 'Atiyyah cites a hadith that contains the command ikfitu sibyanakum, gather your children in. A narration with that wording is in Sahih al-Bukhari (3316), from Jabir ibn 'Abdullah (RA), where the Prophet ﷺ teaches households what to do as night comes on. It is not about this verse and does not explain it. It lets us hear the word at home: a parent calling a child indoors when it grows dark.",
+            "bn": "এই একই ক্রিয়া সত্যিকারের শিশুদের বেলায়ও বলা হতো। আয়াতটির ব্যাখ্যায় ইবন আতিয়্যা একটি হাদীসের উল্লেখ করেন, যাতে আছে ইকফিতূ সিবইয়ানাকুম, তোমাদের শিশুদের কাছে টেনে নাও। এ শব্দে একটি বর্ণনা আছে সহীহ বুখারীতে (৩৩১৬), জাবির ইবন আবদুল্লাহ (রাঃ) থেকে। রাত নামলে ঘরের লোকেরা কী কী করবে, নবী ﷺ সেখানে তা শিখিয়েছেন। হাদীসটি এ আয়াত নিয়ে নয়, এর ব্যাখ্যাও নয়। তবে শব্দটা তাতে ঘরের ভেতর থেকে শোনা যায়: অন্ধকার নামছে, আর মা-বাবা সন্তানকে ডেকে ঘরে তুলছেন।"
+          },
+          {
+            "en": "Ar-Razi's second sense, about what leaves the bodies of the living, belongs to the discussion at 77:25. His third is wider. The earth is a kifat for the living because it brings together what a person needs in the way of food and drink. All of that comes out of the earth, he says, and the buildings that gather benefits and keep off harm are built from it as well. On this reading the living are held by being provided for. A plate of rice and the wall behind it both belong to the verse.",
+            "bn": "রাযীর দ্বিতীয় অর্থ জীবিতদের শরীর থেকে যা বেরোয় তা নিয়ে, সে আলোচনা ৭৭:২৫ আয়াতে আছে। তৃতীয় অর্থটি আরও বড়। পৃথিবী জীবিতদের জন্য কিফাত, কারণ মানুষের যা যা দরকার, খাবার হোক বা পানীয়, সব সে এক জায়গায় এনে দেয়। তিনি বলেন, এর সবই মাটি থেকে বেরোয়। আর যে দালানকোঠা মানুষের উপকার জড়ো করে, ক্ষতি ঠেকায়, তা-ও এই মাটি দিয়েই তৈরি। এ পাঠে জীবিতদের ধরে রাখা মানে তাদের প্রয়োজন মেটানো। সামনের ভাতের থালা আর পেছনের দেয়াল, দুটোই তখন এ আয়াতের ভেতরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Third Case for Raising",
+          "bn": "পুনরুত্থানের তৃতীয় সাক্ষ্য"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Ashur then steps back to look at the passage as a whole. It sets out to establish the raising of the dead, he says, with three witnesses: the nations that passed away, the forming of a human being, and the return of everyone to the earth. The first two are treated at 77:16 and 77:20. At-Tantawi sees the same movement, and introduces these verses as a third way of showing that the raising is possible.",
+            "bn": "এরপর ইবন আশূর একটু পেছনে সরে পুরো অংশটা একসঙ্গে দেখেন। তাঁর মতে কথা এখানে এগিয়েছে মৃতদের আবার ওঠানোর বিষয়টা প্রমাণ করতে, আর সাক্ষী আনা হয়েছে তিনটি: হারিয়ে যাওয়া জাতিগুলোর পরিণতি, মানুষের গড়ে ওঠা, আর সবার মাটিতে ফিরে যাওয়া। প্রথম দুটির আলোচনা আছে ৭৭:১৬ ও ৭৭:২০ আয়াতে। তানতাবীও একই গতি দেখেন। পুনরুত্থান যে সম্ভব, এ আয়াতগুলোকে তিনি তা দেখানোর তৃতীয় পথ বলে পরিচয় করান।"
+          },
+          {
+            "en": "Ibn 'Ashur is careful about how much this proves. The deniers had claimed that the raising was impossible. These signs establish that it can happen, and once a thing is shown to be possible, the claim of impossibility falls. What is left, he says, is to look into the evidence that it will in fact take place. He adds that the question makes the listeners admit what they can see of the earth for themselves, and that what they see points to Allah alone as God.",
+            "bn": "এতে কতটুকু প্রমাণ হয়, সে ব্যাপারে ইবন আশূর সাবধান। অস্বীকারকারীদের দাবি ছিল, পুনরুত্থান অসম্ভব। এসব নিদর্শন দেখিয়ে দেয় যে তা হতে পারে। আর কোনো কিছু সম্ভব প্রমাণ হলে তাকে অসম্ভব বলার দাবি আর টেকে না। এরপর বাকি থাকে, তা যে সত্যিই ঘটবে তার দলিলগুলো খতিয়ে দেখা। তিনি আরও বলেন, পৃথিবীতে যা তারা নিজের চোখে দেখে, প্রশ্নটা শ্রোতাদের মুখ থেকে তার স্বীকৃতি আদায় করে। আর যা তারা দেখে, তা জানিয়ে দেয় ইলাহ একমাত্র আল্লাহ।"
+          },
+          {
+            "en": "Ar-Razi notices the order. The verses before recalled favours inside ourselves, and these recall favours in the world around us. The inner ones come first, because without life, hearing, sight and healthy limbs nothing outside could be enjoyed. The more the favours, he says, the uglier the offence, and so the woe returns at 77:28. That woe describes the deniers as this surah describes them. It licenses nothing against any living person or community, and it gives no one leave to pass a verdict on somebody in a grave.",
+            "bn": "রাযীর নজর পড়ে ক্রমের দিকে। আগের আয়াতগুলো মনে করিয়েছিল আমাদের নিজেদের ভেতরের নিয়ামত, এগুলো মনে করায় চারপাশের জগতের নিয়ামত। ভেতরেরগুলো আগে এসেছে, কারণ জীবন, শোনা, দেখা আর সুস্থ হাত-পা না থাকলে বাইরের কিছুই ভোগ করা যেত না। তিনি বলেন, নিয়ামত যত বেশি, অপরাধ তত কুৎসিত। তাই ৭৭:২৮ আয়াতে দুর্ভোগের কথাটা ফিরে আসে। সে দুর্ভোগ অস্বীকারকারীদের বর্ণনা দেয়, এ সূরা যেভাবে তাদের বর্ণনা দিয়েছে সেভাবে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে তা কিছুরই অনুমতি দেয় না। কবরে শোয়া কারও ব্যাপারে রায় দেওয়ার অধিকারও কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Covered, Not Cast Away",
+          "bn": "ফেলে দেওয়া নয়, ঢেকে রাখা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir relays a short line from Mujahid here: it gathers in the dead person, so that nothing of him is seen. Ibn 'Ashur ties burial to an old story. Allah inspired it, he says, to the son of Adam (AS) when he had killed his brother; that is told at 5:31. He also takes from the verse that the dead are to be buried in the earth unless that cannot be done. That conclusion is his, and the details are for the jurists. Nobody whose dead could not be buried is blamed here.",
+            "bn": "মুজাহিদের ছোট্ট একটা কথা ইবন কাসীর এখানে আনেন: মাটি মৃতকে নিজের ভেতরে টেনে নেয়, তার কিছুই আর দেখা যায় না। ইবন আশূর দাফনকে জুড়ে দেন পুরোনো এক ঘটনার সঙ্গে। তিনি বলেন, আদম (আঃ)-এর ছেলে যখন নিজের ভাইকে হত্যা করল, আল্লাহ তখন এটা তার মনে ঢেলে দিয়েছিলেন। সে কাহিনি আছে ৫:৩১ আয়াতের আলোচনায়। আয়াত থেকে তিনি এটাও নেন যে মৃতকে মাটিতে দাফন করতে হবে, যদি না তা অসম্ভব হয়। এ সিদ্ধান্ত তাঁর, আর খুঁটিনাটি ফকীহদের বিষয়। যাঁদের প্রিয়জনকে দাফন করা যায়নি, এখানে তাঁদের কাউকে দোষ দেওয়া হচ্ছে না।"
+          },
+          {
+            "en": "None of the commentaries read here attaches to this verse a hadith about honouring the dead. One narration, not tied to the verse, does bring its two words together. Abu Dawud (3207) records from 'A'ishah (RA): \"The Messenger of Allah (ﷺ) said: Breaking a dead man's bone is like breaking it when he is alive.\" He gives no grading with it. The Arabic has mayyit, a dead person, and hayy, alive, the singulars of this verse's two plurals. The narration speaks of respect for the dead; no verdict on surgeons, post-mortems or organ donors is drawn from it here.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই মৃতের সম্মান নিয়ে কোনো হাদীস এ আয়াতের সঙ্গে জুড়ে দেয়নি। তবে একটি বর্ণনা আছে, আয়াতের সঙ্গে যুক্ত নয়, অথচ আয়াতের শব্দ দুটি তাতে একসঙ্গে এসেছে। আবু দাউদ (৩২০৭) আয়েশা (রাঃ) থেকে বর্ণনা করেন: \"রাসূলুল্লাহ ﷺ বলেছেন: মৃত মানুষের হাড় ভাঙা তার জীবিত অবস্থায় হাড় ভাঙার মতোই।\" (আমাদের অনুবাদ) আবু দাউদ এর সঙ্গে কোনো মান উল্লেখ করেননি। আরবিতে আছে মাইয়িত, মৃত, আর হাইয়, জীবিত। এ আয়াতের দুটি বহুবচনের একবচন এ দুটিই। কথাটি মৃতের প্রতি সম্মানের; সার্জন, ময়নাতদন্ত বা অঙ্গদাতাদের ব্যাপারে এখানে তা থেকে কোনো রায় টানা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Someone You Love Lies There",
+          "bn": "প্রিয় কেউ যখন মাটির নিচে"
+        },
+        "p": [
+          {
+            "en": "Some people will read this verse with a fresh grave in mind, and for them the second word may hurt. It may help to notice how it is placed, when the two words are read as people. The dead are not left out of the sentence. They stand one \"and\" away from the living, in the same question about what Allah has given. The verse says nothing about the state of any particular person in the grave, and nothing should be read into it. What it does say is that the earth which holds them was made by Him.",
+            "bn": "কেউ কেউ আয়াতটি পড়বেন সদ্য দেওয়া একটা কবরের কথা মনে নিয়ে। দ্বিতীয় শব্দটা তাঁদের বুকে বাজতে পারে। শব্দ দুটিকে মানুষ অর্থে পড়লে, শব্দটা কোথায় বসেছে সেদিকে তাকালে হয়তো একটু সান্ত্বনা মেলে। মৃতদের বাক্য থেকে বাদ দেওয়া হয়নি। জীবিতদের থেকে তাঁরা মাত্র একটা 'ও' দূরে, আল্লাহর দান নিয়ে করা সেই একই প্রশ্নের ভেতরে। কবরে বিশেষ কোনো মানুষ কী অবস্থায় আছেন, আয়াত সে ব্যাপারে কিছু বলে না, আমাদেরও তা থেকে কিছু ধরে নেওয়া ঠিক নয়। আয়াত শুধু বলে, যে মাটি তাঁদের ধরে রেখেছে, তা আল্লাহরই বানানো।"
+          },
+          {
+            "en": "Nor does the verse tell anyone to stop missing the person. Some have no grave to visit: their dead were never found, were lost at sea, were cremated, or lie in a far country. The verse passes no verdict on them, and none of them is outside the count of 19:94. What the living can still do is pray. It is again our own observation that 59:10 fits here, where believers ask forgiveness for themselves and for their brothers who went before them in faith. That prayer, like this verse, puts those who are here and those who have gone into one sentence.",
+            "bn": "প্রিয় মানুষটার জন্য মন কাঁদা বন্ধ করতে হবে, এমন কথাও আয়াত কাউকে বলে না। কারও আবার যাওয়ার মতো কোনো কবরই নেই: তাঁদের প্রিয়জনকে আর খুঁজে পাওয়া যায়নি, কেউ সাগরে হারিয়ে গেছেন, কাউকে দাহ করা হয়েছে, কেউ শুয়ে আছেন দূরের কোনো দেশে। আয়াত তাঁদের ব্যাপারে কোনো রায় দেয় না, আর তাঁদের কেউ ১৯:৯৪ আয়াতের গোনার বাইরেও নন। জীবিতরা এখনো যা করতে পারে তা হলো দোয়া। এখানে ৫৯:১০ আয়াতটি যে মানায়, এটাও আমাদের নিজেদের পর্যবেক্ষণ। সেখানে মুমিনরা ক্ষমা চায় নিজেদের জন্য, আর সেই ভাইদের জন্য যাঁরা ঈমান নিয়ে আগে চলে গেছেন। এ আয়াতের মতো সেই দোয়াও যারা আছে আর যারা চলে গেছে তাদের একটি বাক্যে রাখে।"
+          },
+          {
+            "en": "So the two words come back to the reader. Today I am in the first of them. I eat what the earth brings up and sleep under a roof made from it, and the people I should thank or make peace with are mostly still in that word with me. Some day I will be in the second. The passage around the verse was spoken to people who thought the second word was the last. It answers that He who made the earth gather us can bring us out of it again.",
+            "bn": "শব্দ দুটি তাই শেষে পাঠকের কাছেই ফেরে। আজ আমি আছি প্রথমটিতে। মাটি যা ফলায় তা খাই, মাটি দিয়ে গড়া ছাদের নিচে ঘুমাই। যাঁদের ধন্যবাদ দেওয়ার কথা, যাঁদের সঙ্গে মিটমাট করার কথা, তাঁদের বেশির ভাগই এখনো আমার সঙ্গে এই শব্দেই আছেন। একদিন আমি থাকব দ্বিতীয়টিতে। আয়াতের আশপাশের কথাগুলো বলা হয়েছিল এমন লোকদের, যারা ভাবত দ্বিতীয় শব্দটাই শেষ। জবাব আসে, যিনি পৃথিবীকে দিয়ে আমাদের জড়ো করান, তিনি সেখান থেকে আবার আমাদের বের করেও আনতে পারেন।"
+          }
+        ]
+      }
+    ]
+  },
   "77:27": {
     "sections": [
       {

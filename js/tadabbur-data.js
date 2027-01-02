@@ -81897,6 +81897,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold to faith, good deeds and what was sent down to Muhammad ﷺ, and leave to Allah what only He can do: covering your wrongs and setting you right.",
     "lessonBn": "ঈমান, নেক আমল আর মুহাম্মাদ ﷺ-এর উপর যা নাযিল হয়েছে, তা আঁকড়ে থাকুন। আর যা শুধু আল্লাহই পারেন, আপনার ভুল ঢেকে দেওয়া আর আপনাকে ঠিক করে দেওয়া, তা তাঁর হাতে ছেড়ে দিন।"
+  },
+  "77:26": {
+    "reflectionEn": "Two words finish the question: the living and the dead. Only an \"and\" stands between them. This morning I am in the first word. I woke, I drank water, I walked on ground I did not make. People I have loved are in the second. The verse does not leave them out, and it does not hurry me towards them. As most have read it, it names us together, held by one earth, in a question about what Allah has given. And it says this to people who doubted that anyone would be raised. So being laid in the ground is not being lost. While I am still in the first word, I can be thankful, be gentle with the living, and pray for those who have gone ahead.",
+    "reflectionBn": "দুটি শব্দে প্রশ্নটা শেষ হয়: জীবিত ও মৃত। মাঝখানে শুধু একটা 'ও'। আজ সকালে আমি আছি প্রথম শব্দে। ঘুম ভেঙেছে, পানি খেয়েছি, এমন মাটির উপর হেঁটেছি যা আমার বানানো নয়। যাঁদের ভালোবেসেছি, তাঁদের কেউ কেউ আছেন দ্বিতীয় শব্দে। আয়াত তাঁদের বাদ দেয় না, আমাকেও তাড়া দিয়ে সেদিকে ঠেলে দেয় না। বেশির ভাগ মানুষ যেভাবে পড়েছেন, তাতে একই মাটির কোলে থাকা মানুষ হিসেবে আমাদের নাম সে একসঙ্গে নেয়, আর নেয় আল্লাহর দানের কথা বলতে গিয়ে। কথাটা বলা হচ্ছে তাদের, যারা মৃতদের আবার ওঠানো হবে বলে মানত না। তাই মাটিতে শোয়ানো মানে হারিয়ে যাওয়া নয়। যতদিন প্রথম শব্দে আছি, শোকর করতে পারি, জীবিতদের সঙ্গে নরম হতে পারি, আর যাঁরা আগে চলে গেছেন তাঁদের জন্য দোয়া করতে পারি।",
+    "pointsEn": [
+      "What did I receive from the earth today, from food to shelter, that I have not yet thanked Allah for?",
+      "Who is among the living now, and still waiting for a kind word or an apology from me?",
+      "Which of those who have died did I last pray for, and when?",
+      "If I am one among more living and dead than anyone can count, what does that do to my pride, and to my loneliness?",
+      "Do I treat the dead, their bodies, their graves and their names, with the care I would want while alive?"
+    ],
+    "pointsBn": [
+      "খাবার থেকে মাথার উপরের ছাদ পর্যন্ত, আজ মাটি থেকে কী কী পেলাম, যার শোকর এখনো আদায় করিনি?",
+      "এখনো বেঁচে আছেন, অথচ আমার মুখের একটু ভালো কথা বা একবার ক্ষমা চাওয়ার অপেক্ষায় আছেন, এমন কে আছেন?",
+      "যাঁরা মারা গেছেন, তাঁদের মধ্যে শেষ কার জন্য দোয়া করেছি, আর সেটা কবে?",
+      "জীবিত আর মৃত মিলিয়ে যত মানুষ, কেউ গুনে শেষ করতে পারে না। আমি তাঁদেরই একজন। এ কথা আমার অহংকারকে কী বলে, আর আমার একাকিত্বকে?",
+      "মৃত মানুষের শরীর, কবর আর নামের প্রতি কি সেই যত্ন রাখি, বেঁচে থাকতে নিজের জন্য যা চাই?"
+    ],
+    "lessonEn": "As most read it, the earth gathers the living and the dead by Allah's gift; be thankful and gentle while you are among the living, pray for those gone ahead, and expect the raising.",
+    "lessonBn": "বেশির ভাগের পাঠে, জীবিত ও মৃত দুজনকেই পৃথিবী ধরে রাখে আল্লাহর দানে। যতদিন জীবিতদের দলে আছেন, শোকর করুন, কোমল হোন, আগে চলে যাওয়া মানুষদের জন্য দোয়া করুন, আর আবার ওঠানোর দিনের জন্য তৈরি থাকুন।"
   }
 };
 
