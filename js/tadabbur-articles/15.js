@@ -1043,6 +1043,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Silent Questions Answered",
+          "bn": "না-বলা দুটি প্রশ্নের জবাব"
+        },
+        "p": [
+          {
+            "en": "Kadhalika naslukuhu fi qulubi l-mujrimin: thus do We make it enter the hearts of the criminals. Ibn 'Ashur, commenting on 15:12 and 15:13 together, reads this as the answer to something a listener would be wondering. 15:11 has just said that no messenger came to the earlier peoples but they mocked him. How did so many nations end up on one and the same road of error, so that the messengers' call did them no good? He sets 51:53 beside it, where the Qur'an asks whether they had passed it on to one another as advice.",
+            "bn": "কাযালিকা নাসলুকুহু ফী কুলূবিল মুজরিমীন: এভাবেই আমি অপরাধীদের অন্তরে তা ঢুকিয়ে দিই। ইবন আশূর ১৫:১২ ও ১৫:১৩ একসঙ্গে ব্যাখ্যা করেন। তাঁর মতে, শ্রোতার মনে যে প্রশ্ন জাগার কথা, এ বাক্য তারই জবাব। ১৫:১১ এইমাত্র বলেছে, আগের জাতিগুলোর কাছে এমন কোনো রাসূল আসেননি যাঁকে তারা বিদ্রূপ করেনি। তাহলে এতগুলো জাতি ভুলের একই পথে এসে জুটল কীভাবে, যে রাসূলদের ডাক তাদের কোনো কাজেই এল না? পাশে তিনি রাখেন ৫১:৫৩, যেখানে কুরআন জিজ্ঞেস করে, তারা কি একে অন্যকে এ কথাই শিখিয়ে দিয়ে গেছে?"
+          },
+          {
+            "en": "He finds a second question behind it, from 15:9. Allah has promised to guard the Reminder; might someone suppose that this guarding leaves no room for anyone to disbelieve in it? The reply, he says, is that what happens here is a punishment from Allah for their crime, and for meeting the truth with ridicule and without reflection. The verb's picture, a thread passed through a needle, is told in the reflection on 26:200, and the comfort this passage gives the Prophet ﷺ in the one on 15:11. This article stays with one small word: it.",
+            "bn": "এর পেছনে তিনি আরেকটি প্রশ্ন দেখেন, সেটি আসে ১৫:৯ থেকে। আল্লাহ এই উপদেশবাণী হেফাজতের ওয়াদা করেছেন। কেউ কি তবে ভাবতে পারে, এমন হেফাজত থাকলে একে অস্বীকার করার সুযোগই থাকে না? তাঁর মতে জবাব হলো, এখানে যা ঘটছে তা তাদের অপরাধের জন্য আল্লাহর দেওয়া শাস্তি। সত্য শুনে তারা ভাবেনি, বিদ্রূপ করেছে; শাস্তি তারও জন্য। ক্রিয়াটির ছবি, সুইয়ের ভেতর দিয়ে সুতা যাওয়া, বলা আছে ২৬:২০০ আয়াতের আলোচনায়। এ অংশে নবী ﷺ-এর জন্য যে সান্ত্বনা, তা আছে ১৫:১১ আয়াতের আলোচনায়। এ লেখা থাকবে ছোট্ট একটি শব্দ নিয়ে: 'তা'।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If It Means the Refusal",
+          "bn": "'তা' যদি হয় অস্বীকার"
+        },
+        "p": [
+          {
+            "en": "The reflection on 15:11 gives this side in at-Tabari's words: the it is the mocking of the messengers and the denial of them, just mentioned. Ibn al-Jawzi sorts the early voices into three answers. That it is shirk is the view of Ibn 'Abbas (RA), al-Hasan and Ibn Zayd. That it is mockery is Qatada's. That it is denial is the view of Ibn Jurayj and al-Farra'. All three name something in the people themselves, while the other reading, below, names something sent to them. That contrast is our own observation.",
+            "bn": "এ দিকের কথাটি তাবারীর ভাষায় আছে ১৫:১১ আয়াতের আলোচনায়: 'তা' মানে এইমাত্র বলা সেই বিদ্রূপ আর রাসূলদের অস্বীকার করা। প্রথম যুগের মতগুলো ইবনুল জাওযী তিনটি ভাগে সাজান। এটি শিরক, এ মত ইবন আব্বাস (রাঃ), হাসান ও ইবন যায়দের। এটি বিদ্রূপ, এ মত কাতাদার। এটি অস্বীকার, এ মত ইবন জুরাইজ ও ফাররার। তিনটি মতই এমন কিছুর কথা বলে যা ওই মানুষগুলোর নিজেদের ভেতরের। নিচের অন্য পাঠটি বলে এমন কিছুর কথা, যা তাদের কাছে পাঠানো হয়েছে। এই পার্থক্যটুকু আমাদের নিজেদের পর্যবেক্ষণ।"
+          },
+          {
+            "en": "Reports from one man do not always match. Humayd, who read the whole Qur'an to al-Hasan, asked him about this verse, and at-Tabari has the reply in two forms. In one, it is shirk. In the other, it is deeds they will do and have not yet done. Qatada is also reported in two ways. Where Ibn al-Jawzi gives mockery in his name, at-Tabari has the saying already told at 15:11: once they denied, what Allah made enter was that they would not believe. On the verb itself at-Tabari passes on a one-word gloss from Sufyan, naj'aluhu: We put it there.",
+            "bn": "একই মানুষের কাছ থেকে আসা বর্ণনাও সব সময় এক হয় না। হুমাইদ হাসানকে পুরো কুরআন পড়ে শুনিয়েছিলেন, আর এ আয়াত নিয়ে তাঁকে প্রশ্নও করেছিলেন। তাবারীতে সেই জবাব আছে দুই রকম। একটিতে জবাব: শিরক। অন্যটিতে: এমন সব কাজ যা তারা করবে, এখনো করেনি। কাতাদার কথাও এসেছে দুইভাবে। ইবনুল জাওযী তাঁর নামে লেখেন বিদ্রূপ। তাবারীতে আছে তাঁর সেই কথা, যা ১৫:১১ আয়াতের আলোচনায় এসেছে: তারা অস্বীকার করার পর আল্লাহ যা ঢুকিয়ে দিলেন তা হলো, তারা ঈমান আনবে না। ক্রিয়াটি নিয়ে তাবারী সুফইয়ানের এক শব্দের ব্যাখ্যা আনেন, নাজআলুহু: আমি তা রেখে দিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If It Means the Qur'an",
+          "bn": "'তা' যদি হয় কুরআন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records another view, told in the reflection on 15:11: it is the Qur'an that enters their hearts, and they deny it. Others make this view their own. Az-Zamakhshari, in al-Kashshaf, refers the pronoun to the Reminder: it is cast into their hearts denied, mocked and not accepted. He offers a comparison from daily life. You bring a need to a mean man and he does not answer you, so you say: that is how I bring it to the mean. You are saying that it was brought to them and came back unmet.",
+            "bn": "কুরতুবী আরেকটি মত উল্লেখ করেন, যা ১৫:১১ আয়াতের আলোচনায় আছে: তাদের অন্তরে ঢোকে কুরআন, আর তারা তা অস্বীকার করে। কেউ কেউ এ মতটিই নিজের করে নিয়েছেন। যামাখশারী তাঁর কাশশাফে সর্বনামটি ফেরান উপদেশবাণীর দিকে: তাদের অন্তরে তা ফেলা হয়, কিন্তু সেখানে তা অস্বীকৃত হয়, বিদ্রূপের শিকার হয়, গৃহীত হয় না। রোজকার জীবন থেকে তিনি একটা তুলনা দেন। আপনি কোনো নীচমনা লোকের কাছে একটা প্রয়োজন নিয়ে গেলেন, সে সাড়া দিল না। তখন আপনি বললেন: নীচ লোকের কাছে আমি এভাবেই প্রয়োজন নিয়ে যাই। মানে, তার কাছে নেওয়া হয়েছিল, আর তা অপূর্ণই ফিরে এসেছে।"
+          },
+          {
+            "en": "Ibn 'Ashur explains how a thing can enter and still not be received. The Qur'an is in their own language. They hear it, understand it and perceive its special qualities, yet it does not settle in their minds as something held to be true. Tantawi, in al-Tafsir al-Wasit, says nearly the same and names what stood in the way: denial, obstinacy and envy had taken hold of them. On this reading these hearts were not short of information. The words went in, and the assent did not follow.",
+            "bn": "একটা জিনিস ভেতরে ঢুকেও কীভাবে গৃহীত হয় না, ইবন আশূর তা বুঝিয়ে বলেন। কুরআন তাদের নিজেদের ভাষাতেই। তারা শোনে, বোঝে, এর বিশেষ গুণগুলোও টের পায়। তবু সত্য বলে মেনে নেওয়া কথা যেভাবে মনে থিতু হয়, এটি সেভাবে থিতু হয় না। তানতাবী আত-তাফসীরুল ওয়াসীতে প্রায় একই কথা বলেন। বাধাটা কী ছিল, তিনি তার নামও দেন: অস্বীকার, জেদ আর হিংসা তাদের পেয়ে বসেছিল। এ পাঠে ওই অন্তরগুলোর জানার কোনো ঘাটতি ছিল না। কথা ভেতরে গেছে, কিন্তু মেনে নেওয়াটা তার পেছনে আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Both Cases, Argued Aloud",
+          "bn": "যুক্তির দুই পাল্লা"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi sets out the arguments on each side. Those who say the Qur'an point to two pronouns in a row, naslukuhu here and bihi in 15:13. The second, they say, refers to the Qur'an by agreement, so the first should refer to it as well. They argue also from the opening word. Thus likens this act to some other act of Allah, and the act of His they find mentioned earlier is in 15:9, where He sends down the Reminder. So, they conclude, the Reminder is what is made to enter.",
+            "bn": "দুই পক্ষের যুক্তিই রাযী তুলে ধরেন। যাঁরা বলেন কুরআন, তাঁরা দেখান পরপর আসা দুটি সর্বনাম: এখানে নাসলুকুহু, আর ১৫:১৩ আয়াতে বিহী। তাঁদের কথায়, দ্বিতীয়টি যে কুরআনকে বোঝায় তাতে সবাই একমত, তাই প্রথমটিও কুরআনকেই বোঝানো উচিত। শুরুর শব্দটি থেকেও তাঁরা যুক্তি দেন। 'এভাবেই' কথাটি এ কাজকে আল্লাহর অন্য কোনো কাজের সঙ্গে তুলনা করে। আগে তাঁর যে কাজের উল্লেখ তাঁরা পান, তা আছে ১৫:৯ আয়াতে, যেখানে তিনি উপদেশবাণী নাযিল করেন। কাজেই তাঁদের সিদ্ধান্ত, ঢোকানো হয় ওই উপদেশবাণীকেই।"
+          },
+          {
+            "en": "Ar-Razi himself then answers that the pronoun cannot go back to the Reminder. It returns to the nearest thing mentioned, and the mocking in 15:11 is nearer than the Reminder. Pronouns that follow each other may point to different things, and he says this is not rare in the Qur'an. Besides, 15:13 does not open with and, so it reads like an explanation of what was made to enter. Al-Qurtubi says that most commentators hold the first view. Tantawi grants that at-Tabari's explanation has its weight, but leans to the Qur'an. The disagreement is real, and this article does not decide it.",
+            "bn": "এরপর রাযী নিজে জবাব দেন, সর্বনামটি উপদেশবাণীর দিকে ফিরতে পারে না। সর্বনাম ফেরে সবচেয়ে কাছের উল্লেখের দিকে, আর উপদেশবাণীর চেয়ে ১৫:১১ আয়াতের বিদ্রূপই বেশি কাছে। পরপর আসা সর্বনাম আলাদা জিনিসও বোঝাতে পারে, আর তাঁর কথায় কুরআনে এমনটা বিরল নয়। তা ছাড়া ১৫:১৩ 'আর' দিয়ে শুরু হয়নি, তাই বাক্যটি শোনায় কী ঢোকানো হলো তারই ব্যাখ্যার মতো। কুরতুবী বলেন, বেশির ভাগ তাফসীরকার প্রথম মতে আছেন। তানতাবী মানেন যে তাবারীর ব্যাখ্যার ওজন আছে, তবে তিনি নিজে ঝোঁকেন কুরআনের দিকে। মতভেদটা সত্যিকারের, এ লেখা তার মীমাংসা করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb in the Present",
+          "bn": "ক্রিয়াটি বর্তমান কালের"
+        },
+        "p": [
+          {
+            "en": "Naslukuhu is in the present: We make it enter. In 26:200 the same phrase has the past tense, as the reflection on 15:13 notes. Ibn 'Ashur draws two things from the present form. It places the act in the time when the Qur'an was coming down, so that nobody takes the criminals here to be the groups of earlier times. And it carries a sense of renewal, of something happening afresh: the Qur'an was now being conveyed to these people in the way that messages had been conveyed to those before them.",
+            "bn": "নাসলুকুহু বর্তমান কালের ক্রিয়া: আমি ঢুকিয়ে দিই। ২৬:২০০ আয়াতে একই কথা এসেছে অতীত কালে, ১৫:১৩ আয়াতের আলোচনায় তা বলা আছে। বর্তমান রূপটি থেকে ইবন আশূর দুটি কথা বের করেন। এক, কাজটি ঘটছে কুরআন নাযিলের সময়েই, যাতে কেউ এখানকার অপরাধীদের আগের যুগের দল বলে ধরে না নেয়। দুই, এতে আছে নতুন করে ঘটার ভাব: আগের লোকদের কাছে যেভাবে বার্তা পৌঁছানো হয়েছিল, এখন এদের কাছেও কুরআন পৌঁছানো হচ্ছে সেই একই রীতিতে।"
+          },
+          {
+            "en": "The comparison in thus, set out in the reflection on 15:11, brings at-Tabari, al-Qurtubi and al-Baghawi to the same people: after the earlier groups, the idolaters among the Prophet's ﷺ own people. Two times are laid one over the other, the first finished and the second still going on; the picture is our own. For the Prophet ﷺ, reciting to people who laughed at him, this was about the very days he was living through. The answer he was hearing had been heard by messengers before him.",
+            "bn": "'এভাবেই' শব্দের তুলনাটি খুলে বলা আছে ১৫:১১ আয়াতের আলোচনায়। সেটি ধরে তাবারী, কুরতুবী ও বাগাভী একই মানুষদের কাছে পৌঁছান: আগের দলগুলোর পরে নবী ﷺ-এর নিজের কওমের মুশরিকরা। দুটি সময় যেন একটির উপর আরেকটি বসানো। প্রথমটি শেষ হয়ে গেছে, দ্বিতীয়টি তখনো চলছে; ছবিটি আমাদের নিজেদের। নবী ﷺ এমন লোকদের সামনে তিলাওয়াত করছিলেন যারা তাঁকে নিয়ে হাসত। এ কথা ছিল তাঁর সেই চলমান দিনগুলো নিয়েই। যে জবাব তিনি শুনছিলেন, তাঁর আগের রাসূলরাও তা শুনেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Word Is Criminals",
+          "bn": "কেন বলা হলো অপরাধী"
+        },
+        "p": [
+          {
+            "en": "The verse does not say disbelievers. It says mujrimin, criminals, and Ibn 'Ashur finds a reason in the choice. Disbeliever had become something like a title for them, he writes, and a title does not make anyone think of a cause. Criminal does: what took place in their hearts was for what they had done. At-Tabari explains the word as those who committed crime by disbelieving in Allah. As-Sa'di takes it as people described by wrongdoing and slander, and he too speaks of a punishment, as the reflection on 15:11 tells.",
+            "bn": "আয়াতে কাফির বলা হয়নি, বলা হয়েছে মুজরিমীন, অপরাধী। এই বাছাইয়ের একটা কারণ ইবন আশূর খুঁজে পান। তিনি লেখেন, কাফির শব্দটি তাদের জন্য অনেকটা উপাধির মতো হয়ে গিয়েছিল, আর উপাধি শুনে কেউ কারণের কথা ভাবে না। অপরাধী শব্দটি কারণটা মনে করায়: তাদের অন্তরে যা ঘটল, তা তাদের কাজেরই ফল। তাবারীর ব্যাখ্যায় এরা তারা, যারা আল্লাহকে অস্বীকার করে অপরাধ করেছে। সা'দীর ব্যাখ্যায় এদের পরিচয় জুলুম আর মিথ্যা অপবাদ। তিনিও শাস্তির কথা বলেন, তা আছে ১৫:১১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The early voices quoted in the reflection on 15:11 speak from two sides. Ibn Zayd speaks of what Allah did, Qatada of what followed once the people had denied. At-Tabari gives both in one passage and does not set them against each other. Ibn 'Ashur, as we saw, calls it a punishment for their crime and their ridicule. How Allah's decree and a person's choice meet is a question this article leaves alone. Nobody should take the verse as an excuse for a sin, or as news about the state of their own heart; that caution is our own.",
+            "bn": "১৫:১১ আয়াতের আলোচনায় প্রথম যুগের যে কথাগুলো আছে, সেগুলো আসে দুই দিক থেকে। ইবন যায়দ বলেন আল্লাহ কী করেছেন, কাতাদা বলেন মানুষগুলো অস্বীকার করার পর কী হলো। তাবারী দুজনের কথাই একই অংশে আনেন, একটিকে অন্যটির বিপরীতে দাঁড় করান না। ইবন আশূর, আগেই দেখেছি, একে বলেন তাদের অপরাধ আর বিদ্রূপের শাস্তি। আল্লাহর ফয়সালা আর মানুষের বেছে নেওয়া কোথায় মেলে, সে প্রশ্নে এ লেখা ঢুকছে না। কেউ যেন আয়াতটিকে কোনো গুনাহের অজুহাত না বানান, নিজের অন্তরের অবস্থার খবর বলেও ধরে না নেন; এই সতর্কতাটুকু আমাদের নিজেদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Understood, and Still Outside",
+          "bn": "বোঝা গেল, বসল না"
+        },
+        "p": [
+          {
+            "en": "Why would the Qur'an be brought into hearts that will not believe it? One answer, that it makes the proof binding, al-Qurtubi relays from al-Hasan, as the reflection on 26:200 tells. Ibn 'Ashur says the same, and adds that they are made to hear it time after time for that reason. He points to 9:124 and 9:125, where one surah adds faith to some and filth to the filth of others. Tantawi quotes the author of al-Intisaf: it entered the hearts of those who denied as it entered the hearts of those who believed, and each side knew and understood what it was denying or believing.",
+            "bn": "যে অন্তর বিশ্বাস করবে না, সেখানে কুরআন পৌঁছানো হবে কেন? একটি জবাব কুরতুবী আনেন হাসান থেকে, যা ২৬:২০০ আয়াতের আলোচনায় আছে: যাতে তাদের সামনে প্রমাণ চূড়ান্ত হয়ে যায়। ইবন আশূরও তা-ই বলেন। তাঁর বাড়তি কথা, এ জন্যই তাদের বারবার শোনানো হয়। তিনি দেখান ৯:১২৪ ও ৯:১২৫, যেখানে একই সূরা নামে, তাতে কারও ঈমান বাড়ে, আর কারও কলুষের সঙ্গে আরও কলুষ যোগ হয়। তানতাবী আল-ইনতিসাফের লেখকের কথা আনেন: বিশ্বাসীদের অন্তরে কুরআন যেভাবে ঢুকেছে, অস্বীকারকারীদের অন্তরেও সেভাবেই ঢুকেছে, আর কী অস্বীকার করছে বা কী বিশ্বাস করছে, দুই পক্ষই তা জেনেবুঝে করেছে।"
+          },
+          {
+            "en": "No commentary read here attaches a hadith to this verse. A Companion's general words, not tied to it, come near the second reading. In Sahih Muslim (822) a man tells 'Abdullah ibn Mas'ud (RA) that he recites all the mufassal surahs in one rak'ah. He likens it to hurried poetry and says: \"there are people who recite the Qur'an, but it does not go down beyond their collar bones. It is (a fact with the Qur'an) that it is beneficial only when it settles in the heart and is rooted deeply in it.\" These are his own words, not the Prophet's ﷺ, said to a reciter, not about the deniers.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে হাদীস জুড়ে দেয়নি। একজন সাহাবীর কিছু সাধারণ কথা, যা এ আয়াতের সঙ্গে বাঁধা নয়, দ্বিতীয় পাঠটির কাছাকাছি আসে। সহীহ মুসলিমে (৮২২) এক লোক আবদুল্লাহ ইবন মাসউদ (রাঃ)-কে বলে, সে এক রাকাতেই মুফাসসালের সব সূরা পড়ে। তিনি একে তুলনা করেন তাড়াহুড়ো করে কবিতা আওড়ানোর সঙ্গে, তারপর বলেন: \"কিছু লোক কুরআন পড়ে, কিন্তু তা তাদের কণ্ঠার হাড় পেরোয় না। তবে তা যখন অন্তরে পড়ে আর সেখানে গেঁথে যায়, তখনই উপকার দেয়\" (আমাদের অনুবাদ)। কথাগুলো তাঁর নিজের, নবী ﷺ-এর নয়। বলেছেন এমন একজনকে যে কুরআন পড়ে, অস্বীকারকারীদের নিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Verdict on a Troubled Heart",
+          "bn": "সংশয়ে কাতর মানুষের বিরুদ্ধে নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: earlier groups who mocked their messengers and, as the commentators read it, the idolaters among the Prophet's ﷺ people who did the same. It licenses nothing against any living person or community, and it tells nobody whose heart is closed. Ibn 'Ashur says that the wording of 15:13 is general, but those meant are the ones among them who died in disbelief. The Muyassar, on both verses together, reserves its warning of ruin for those who persist. Even of those first listeners, then, these two do not read it as a sentence passed on every one.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যাদের কথা বলে তাদেরই কথা বলে: আগের সেই দলগুলো যারা নিজেদের রাসূলদের বিদ্রূপ করেছিল, আর তাফসীরকারদের পাঠে নবী ﷺ-এর কওমের সেই মুশরিকরা যারা একই কাজ করেছিল। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না, আর কার অন্তর বন্ধ সে খবরও কাউকে দেয় না। ইবন আশূর বলেন, ১৫:১৩ আয়াতের কথাটা সাধারণ, তবে উদ্দেশ্য তাদের মধ্যে যারা কুফরের উপর মারা গেছে। মুয়াসসার দুই আয়াতের ব্যাখ্যা একসঙ্গে দেয়, আর ধ্বংসের সতর্কবাণী রাখে শুধু তাদের জন্য যারা অটল থেকে যায়। তাহলে সেই প্রথম শ্রোতাদের বেলাতেও এ দুই ব্যাখ্যায় এটি প্রত্যেকের উপর দেওয়া রায় নয়।"
+          },
+          {
+            "en": "Nor is it aimed at a person troubled by doubts. The people of this passage mocked. Someone who is pained by a question, looks for its answer and keeps asking Allah is doing something very different. Some Companions once came to the Prophet ﷺ about thoughts they found too grave to speak aloud, and he did not tell them that their hearts were sealed. He spoke of plain faith; the reflection on 7:200 gives the wording from Sahih Muslim (132) and explains it. So take the doubt to someone who knows, and do not stop reading while you wait for the answer.",
+            "bn": "সংশয়ে কষ্ট পাওয়া মানুষও এর লক্ষ্য নয়। এ অংশের লোকেরা বিদ্রূপ করত। যে মানুষ একটা প্রশ্নে কষ্ট পায়, উত্তর খোঁজে আর আল্লাহর কাছে চাইতে থাকে, সে করছে একেবারেই অন্য কাজ। একবার কয়েকজন সাহাবী নবী ﷺ-এর কাছে এলেন মনের এমন কিছু ভাবনা নিয়ে, যা মুখে আনাও তাঁদের কাছে ভয়ানক লাগছিল। তিনি তাঁদের বলেননি যে তাঁদের অন্তরে মোহর পড়ে গেছে। তিনি বলেছেন স্পষ্ট ঈমানের কথা। সহীহ মুসলিমের (১৩২) সেই ভাষ্য আর তার ব্যাখ্যা আছে ৭:২০০ আয়াতের আলোচনায়। তাই সংশয়টা নিয়ে যান এমন কারও কাছে যিনি জানেন। উত্তরের অপেক্ষায় থাকার সময়েও পড়া থামাবেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What I Let In Today",
+          "bn": "আজ কী ঢুকতে দিচ্ছি"
+        },
+        "p": [
+          {
+            "en": "Each reading leaves me with a question. On the first, I look at what I repeat. A joke about something sacred, a habit of waving advice away: done once, it may be only a bad moment; done daily, it becomes the way I listen. I can take Qatada's order as a warning for myself and for no one else. First they denied, and after that came the not believing. The time to stop is early, while the sneer still makes me uneasy, before friends expect it of me. If it is already a habit, forgiveness is still offered to whoever stops, as 8:38 says and the reflection on 15:13 recalls.",
+            "bn": "দুটি পাঠই আমার সামনে একটা করে প্রশ্ন রেখে যায়। প্রথমটিতে আমি দেখি, কোন কাজটা বারবার করি। পবিত্র কিছু নিয়ে ঠাট্টা, কিংবা উপদেশ শুনলেই উড়িয়ে দেওয়া: একবার করলে হয়তো একটা খারাপ মুহূর্ত, রোজ করলে সেটাই হয়ে যায় আমার শোনার ধরন। কাতাদার বলা ক্রমটাকে আমি সতর্কবাণী হিসেবে নিতে পারি, শুধু নিজের জন্য, অন্য কারও জন্য নয়। আগে তারা অস্বীকার করেছে, ঈমান না আনা এসেছে তার পরে। থামার সময় তাই শুরুতেই, যখন বিদ্রূপ করতে এখনো অস্বস্তি লাগে, আর বন্ধুরা আমার কাছে সেটা আশা করতে শুরু করেনি। অভ্যাস যদি হয়েই গিয়ে থাকে, তবু যে থামে তার জন্য ক্ষমার কথা আছে ৮:৩৮ আয়াতে; ১৫:১৩ আয়াতের আলোচনায় তা মনে করিয়ে দেওয়া হয়েছে।"
+          },
+          {
+            "en": "On the second, I look at what becomes of what I hear. A verse can reach my ear, be understood, even be admired, and leave my day exactly as it was. So choose one ayah today whose meaning you already know. Read it slowly, more than once, and do one thing it asks of you before the evening. Then ask Allah to let it settle and take root, as Ibn Mas'ud (RA) said it must if it is to do good. Nobody who still wants that has any reason here to stop asking.",
+            "bn": "দ্বিতীয়টিতে আমি দেখি, যা শুনি তার শেষ পর্যন্ত কী হয়। একটা আয়াত কানে আসতে পারে, বোঝাও যেতে পারে, এমনকি মুগ্ধও করতে পারে, অথচ আমার দিনটা যেমন ছিল ঠিক তেমনই থেকে যেতে পারে। তাই আজ এমন একটা আয়াত বেছে নিন যার অর্থ আগে থেকেই জানেন। ধীরে ধীরে কয়েকবার পড়ুন, আর সন্ধ্যার আগেই তার চাওয়া একটা কাজ করে ফেলুন। তারপর আল্লাহর কাছে চান, এটি যেন অন্তরে থিতু হয়, শিকড় গাড়ে। ইবন মাসউদ (রাঃ) তো বলেছেন, উপকার মেলে তখনই। এ চাওয়া যার মনে এখনো আছে, এ আয়াতে তার থেমে যাওয়ার কোনো কারণ নেই।"
+          }
+        ]
+      }
+    ]
+  },
   "15:13": {
     "sections": [
       {

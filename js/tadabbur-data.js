@@ -81817,6 +81817,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Care for your faith, your words and your deeds while you are well, hope for the angels' greeting of peace, and never read a hard death as a verdict on anyone.",
     "lessonBn": "সুস্থ থাকতেই নিজের ঈমান, কথা ও কাজের যত্ন নিন, ফেরেশতাদের সালামের আশা রাখুন, আর কারও কষ্টের মৃত্যুকে কখনো তাঁর বিরুদ্ধে রায় ভাববেন না।"
+  },
+  "15:12": {
+    "reflectionEn": "Five words: thus do We make it enter the hearts of the criminals. What is this it? Some commentators say idolatry, or denial and mockery of the messengers; others say the Qur'an itself, heard and understood but never believed. The verse does not name it, and I need not settle the matter before I let it question me. On the first view, a sneer I repeat can become part of how I hear. On the second, true words can pass into me and change nothing. The verse gives me no knowledge of anyone else's heart, and it is no verdict on a person who is troubled by doubts and still asking. So I turn it on myself: what am I letting in, and does the good of it stay?",
+    "reflectionBn": "মাত্র পাঁচটি শব্দ: এভাবেই আমি অপরাধীদের অন্তরে তা ঢুকিয়ে দিই। কিন্তু এই 'তা' কী? কোনো কোনো তাফসীরকার বলেন, শিরক, কিংবা রাসূলদের অস্বীকার আর বিদ্রূপ। অন্যরা বলেন, কুরআন নিজেই, যা শোনা হলো, বোঝাও হলো, কিন্তু বিশ্বাস করা হলো না। আয়াত নামটা খুলে বলেনি। নিজেকে প্রশ্ন করার জন্য আমারও আগে এর মীমাংসা করার দরকার নেই। প্রথম মতে, যে বিদ্রূপ আমি বারবার করি, তা আমার শোনার ধরনেই মিশে যেতে পারে। দ্বিতীয় মতে, সত্য কথা আমার ভেতরে ঢুকেও কিছুই না বদলাতে পারে। অন্য কারও অন্তরের খবর এ আয়াত আমাকে দেয় না। যে মানুষ সংশয়ে কষ্ট পাচ্ছে আর এখনো উত্তর খুঁজছে, তার বিরুদ্ধেও এটি কোনো রায় নয়। তাই প্রশ্নটা নিজের দিকেই ফেরাই: আমি ভেতরে কী ঢুকতে দিচ্ছি, আর তার ভালোটুকু কি থেকে যাচ্ছে?",
+    "pointsEn": [
+      "What do I joke about so often that I no longer notice I am doing it?",
+      "Which verse have I understood for years without letting it change a single habit?",
+      "When a reminder reaches me, what is usually in the way: pride, envy, or only hurry?",
+      "Have I ever decided that someone's heart is closed, and who gave me that knowledge?",
+      "If a doubt is troubling me, whom can I ask about it this week instead of carrying it alone?"
+    ],
+    "pointsBn": [
+      "কোন বিষয় নিয়ে আমি এত ঘন ঘন ঠাট্টা করি যে এখন আর টেরও পাই না?",
+      "কোন আয়াতের অর্থ বহু বছর ধরে জানি, অথচ তা আমার একটা অভ্যাসও বদলাতে পারেনি?",
+      "কোনো উপদেশ কানে এলে সাধারণত কী বাধা হয়ে দাঁড়ায়: অহংকার, হিংসা, নাকি শুধুই তাড়াহুড়ো?",
+      "আমি কি কখনো ধরে নিয়েছি যে অমুকের অন্তর বন্ধ? সে খবর আমাকে কে দিল?",
+      "কোনো সংশয় আমাকে কষ্ট দিলে একা বয়ে না বেড়িয়ে এ সপ্তাহে কাকে জিজ্ঞেস করতে পারি?"
+    ],
+    "lessonEn": "Watch what you let into your heart: drop the sneer before it becomes a habit, let the verse you understood change something today, and leave other people's hearts to Allah.",
+    "lessonBn": "অন্তরে কী ঢুকতে দিচ্ছেন খেয়াল রাখুন: বিদ্রূপ অভ্যাস হয়ে ওঠার আগেই ছেড়ে দিন, বোঝা আয়াতটিকে আজই কিছু বদলাতে দিন, আর অন্যের অন্তরের বিচার আল্লাহর হাতে ছেড়ে দিন।"
   }
 };
 
