@@ -81737,6 +81737,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Turn while there is still somewhere to turn: leave the wrong, ask forgiveness, and ask Allah to keep the Fire away from you, before the Day when no way round it is found.",
     "lessonBn": "সরে আসার জায়গা থাকতেই সরে আসুন। অন্যায় ছাড়ুন, মাফ চান, আর আল্লাহকে বলুন আগুনকে আপনার কাছ থেকে দূরে রাখতে, সেই দিন আসার আগেই, যেদিন পাশ কাটানোর কোনো পথ মিলবে না।"
+  },
+  "12:29": {
+    "reflectionEn": "The truth has come out, and the first words go to the one who did nothing wrong: Yusuf, leave this. Only then is she addressed: ask forgiveness for your sin. One person is cleared and one is called to come back, in a single breath. I notice what is not said. He is not told that he imagined it, and she is not told that it did not matter. Her wrong is called a sin, and a way out is named beside it. This is no order for a person who has been hurt to keep quiet. It asks me something nearer. When I am the one who did wrong, do I want to be forgiven, or do I only want everyone to stop talking about it?",
+    "reflectionBn": "সত্য বেরিয়ে এসেছে। প্রথম কথাটা বলা হয় তাঁকে, যিনি কোনো অন্যায়ই করেননি: ইউসুফ, এ ব্যাপারটা ছেড়ে দাও। তারপর মহিলার দিকে ফিরে: তুমি নিজের গুনাহের জন্য ক্ষমা চাও। একই নিঃশ্বাসে একজন দোষমুক্ত হলেন, আরেকজন ফিরে আসার ডাক পেল। কী বলা হয়নি, সেটাও আমার চোখে পড়ে। তাঁকে বলা হয়নি যে এসব তাঁর মনের ভুল। মহিলাকেও বলা হয়নি যে ব্যাপারটা তেমন কিছু নয়। তার অন্যায়কে গুনাহ বলা হয়েছে, আর পাশেই রাখা হয়েছে বেরিয়ে আসার পথ। যার উপর জুলুম হয়েছে, তাকে চুপ থাকার হুকুম এখানে নেই। আয়াতটি আমাকে বরং আরও কাছের একটা প্রশ্ন করে। অন্যায়টা যখন আমার, তখন আমি কি ক্ষমা চাই, নাকি শুধু চাই সবাই এ নিয়ে কথা বলা বন্ধ করুক?",
+    "pointsEn": [
+      "Which wrong of mine have I been calling a mistake, a mood or a misunderstanding, when its real name is a sin?",
+      "Beyond my disobedience to Allah, who was hurt by what I did, and have I ever asked that person to forgive me?",
+      "Is there a story about someone's old fault that I could simply stop telling, starting today?",
+      "If someone told me they were being harmed, would I help them reach safety, or would I ask them to keep it quiet for the family's sake?",
+      "When my name has been cleared, can I let the talk go by, or do I keep the case open in my own heart?"
+    ],
+    "pointsBn": [
+      "আমার কোন অন্যায়কে আমি ভুল, মেজাজ বা ভুল-বোঝাবুঝি বলে চালিয়ে আসছি, অথচ তার আসল নাম গুনাহ?",
+      "আমার কাজে আল্লাহর নাফরমানি তো হয়েছেই, কিন্তু কোন মানুষটা কষ্ট পেয়েছে? তার কাছে কি কখনো মাফ চেয়েছি?",
+      "কারও পুরোনো কোনো দোষের গল্প কি আছে, যা আমি আজ থেকেই বলা বন্ধ করে দিতে পারি?",
+      "কেউ যদি আমাকে বলে তার উপর জুলুম হচ্ছে, আমি কি তাকে নিরাপদ জায়গায় পৌঁছাতে সাহায্য করব, নাকি পরিবারের মান রাখতে চুপ থাকতে বলব?",
+      "আমার নামে তোলা দোষ মিথ্যা প্রমাণ হওয়ার পর আমি কি লোকের কথা কানে না তুলে থাকতে পারি, নাকি মনে মনে মামলাটা খোলাই রাখি?"
+    ],
+    "lessonEn": "Call your own wrong by its name and seek forgiveness while the way is open. Do not spread a fault that is over, and never ask anyone who was harmed to stay silent.",
+    "lessonBn": "নিজের অন্যায়কে তার আসল নামে ডাকুন, আর পথ খোলা থাকতেই ক্ষমা চান। যে দোষ চুকে গেছে তা ছড়াবেন না, আর যার উপর জুলুম হয়েছে তাকে কখনো চুপ থাকতে বলবেন না।"
   }
 };
 

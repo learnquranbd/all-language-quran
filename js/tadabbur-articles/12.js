@@ -3835,6 +3835,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:29": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Breath, Two Listeners",
+          "bn": "এক নিঃশ্বাসে দুজন শ্রোতা"
+        },
+        "p": [
+          {
+            "en": "Ten Arabic words, and two people are addressed in them. Yusufu a'rid 'an hadha: Yusuf, turn away from this. Wa-staghfiri li-dhanbik: and you, ask forgiveness for your sin. Innaki kunti mina l-khati'in: you were one of those who did wrong. The shirt was looked at in 12:28 and the tear was at the back, so who pursued whom is no longer in doubt. What is left is what each of the two should do, now that the truth is known in that house.",
+            "bn": "আরবিতে দশটি শব্দ, আর তার ভেতরে কথা বলা হচ্ছে দুজনের সঙ্গে। ইউসুফু আ'রিদ আন হাযা: ইউসুফ, এ ব্যাপারটা ছেড়ে দাও। ওয়াসতাগফিরী লিযাম্বিক: আর তুমি নিজের গুনাহের জন্য ক্ষমা চাও। ইন্নাকি কুনতি মিনাল খাতিঈন: তুমি ছিলে অন্যায়কারীদের একজন। ১২:২৮ আয়াতে জামাটা দেখা হয়ে গেছে, ছেঁড়া ছিল পেছন দিকে। কে কার পিছু নিয়েছিল, তা নিয়ে আর সন্দেহ নেই। ওই ঘরে সত্য এখন জানা। বাকি থাকে শুধু এটুকু: এবার কার কী করণীয়।"
+          },
+          {
+            "en": "No separate phrase announces the turn between the two listeners. Yusuf (AS) is called by name, with the calling word left out; at-Tabari, al-Qurtubi and al-Baghawi each supply it, O Yusuf. The woman is not named, and the commentators mark the turn themselves: then he faced her, says al-Qurtubi, and as-Sa'di adds, O woman. As-Sa'di sums up the two commands: Yusuf was told to turn away, and she was told to seek forgiveness and repent. He is asked for no apology, because he owes none.",
+            "bn": "দুই শ্রোতার মাঝে কথা কখন ঘুরল, আলাদা কোনো কথায় তার ঘোষণা নেই। ইউসুফ (আঃ)-কে ডাকা হয়েছে নাম ধরে, ডাকার শব্দটা উহ্য। তাবারী, কুরতুবী ও বাগাভী তিনজনই সেটা বসিয়ে দেন: হে ইউসুফ। মহিলার নাম আয়াতে নেই। মোড়টা তাফসীরকারেরাই ধরিয়ে দেন। কুরতুবী বলেন, তারপর সে মহিলার দিকে ফিরল। সা'দী জুড়ে দেন, হে নারী। দুটি নির্দেশের সারকথাও সা'দীর কাছে মেলে: ইউসুফকে বলা হলো এড়িয়ে যেতে, আর মহিলাকে বলা হলো ইস্তিগফার ও তওবা করতে। ইউসুফ (আঃ)-এর কাছে কোনো ক্ষমাপ্রার্থনা চাওয়া হয়নি, কারণ তাঁর কোনো দায় ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Husband or Witness, Once More",
+          "bn": "স্বামী না সাক্ষী, আবার সেই প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Who is talking? The verse does not say, and the commentaries read here part over it. Ibn Kathir, al-Muyassar, as-Sa'di and Ma'arif al-Qur'an take the speaker to be the husband; al-Muyassar calls him the 'Aziz of Egypt, and as-Sa'di calls him her master. Al-Baghawi explains the words the same way at first, with the husband turning to his wife. Then he adds, under the words it is said, that this was the speech of the witness, addressed to Yusuf (AS) and to her.",
+            "bn": "কথাগুলো কার? আয়াত তা বলেনি, আর এখানে পড়া তাফসীরগুলো এ নিয়ে একমত নয়। ইবন কাসীর, মুয়াসসার, সা'দী ও মাআরিফুল কুরআন বক্তাকে স্বামী ধরেন। মুয়াসসার তাকে বলে মিসরের আযীয, সা'দী বলেন মহিলার কর্তা। বাগাভীও প্রথমে এভাবেই ব্যাখ্যা করেন, সেখানে স্বামী তার স্ত্রীর দিকে ফেরে। তারপর 'বলা হয়' কথাটি দিয়ে তিনি যোগ করেন, এটা ছিল সাক্ষীর কথা, ইউসুফ (আঃ) ও মহিলা দুজনকেই বলা।"
+          },
+          {
+            "en": "Two others begin from the opposite side. Al-Qurtubi opens by saying that the speaker is the witness, and only later gives the husband, under it is said. At-Tabari introduces the verse as Allah's report of what the witness told the woman and Yusuf (AS), in what has been mentioned from Ibn 'Abbas (RA), and he gives no chain for that here. The same question hangs over 12:28, and the reflection on that verse sets it out. Here too both views stand, and the speaker below means either man.",
+            "bn": "বাকি দুজন শুরু করেন উল্টো দিক থেকে। কুরতুবীর প্রথম কথাই হলো, বক্তা সেই সাক্ষী। স্বামীর মতটি তিনি আনেন পরে, 'বলা হয়' দিয়ে। তাবারীর ভূমিকায় আয়াতটি হলো সাক্ষী ওই মহিলা আর ইউসুফ (আঃ)-কে যা বলেছিল, আল্লাহর দেওয়া তার খবর। কথাটা তিনি আনেন ইবন আব্বাস (রাঃ) থেকে উল্লেখ করা হয়েছে বলে, আর এখানে তার কোনো সনদ দেন না। ১২:২৮ আয়াতেও একই প্রশ্ন আছে, সেই আয়াতের আলোচনায় তা খুলে বলা হয়েছে। এখানেও দুটি মতই থাকছে। সামনে 'বক্তা' বলতে দুজনের যে কাউকে বোঝাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leave It Unsaid, or Unheeded",
+          "bn": "চেপে যাওয়া, নাকি গায়ে না মাখা"
+        },
+        "p": [
+          {
+            "en": "A'rid is a command to turn away, and hadha, this, has no noun after it to say what this is. Most of the commentaries answer with speech. At-Tabari: turn away from mentioning what she did when she tried to seduce you, and tell no one. Ibn Zayd, whom at-Tabari quotes with a chain, says simply, do not mention it. Al-Qurtubi: do not mention it to anyone, and conceal it. Ibn Kathir has him pass over the matter and tell nobody, and al-Muyassar says much the same.",
+            "bn": "আ'রিদ মানে মুখ ফিরিয়ে নেওয়ার নির্দেশ। আর হাযা মানে 'এ'। কিন্তু 'এ' বলতে কী বোঝায়, তা বলে দেওয়ার মতো কোনো বিশেষ্য এর পরে নেই। বেশির ভাগ তাফসীরের উত্তর: এ নিয়ে কথা বলা। তাবারী বলেন, সে তোমাকে ফুসলাতে গিয়ে যা করেছে তার উল্লেখ থেকে সরে থাকো, কাউকে বোলো না। তাবারী সনদসহ ইবন যায়দের কথাও আনেন, ছোট্ট কথা: এটা উল্লেখ কোরো না। কুরতুবী বলেন, কাউকে বোলো না, গোপন রাখো। ইবন কাসীরের ব্যাখ্যায় তিনি বিষয়টা এড়িয়ে যাবেন, কাউকে জানাবেন না। মুয়াসসারের কথাও প্রায় তাই।"
+          },
+          {
+            "en": "Three of them give a purpose. Al-Baghawi: so that the talk does not spread. As-Sa'di: leave speaking of it, and make yourself forget it, out of a wish to cover the husband's family. Ma'arif al-Qur'an: do not speak about it before others, so that there is no disgrace. None of these glosses holds anything against Yusuf (AS), and none of them doubts him. What they ask of him is a kindness to a household whose secret he knows. How the talk got out all the same belongs to 12:30.",
+            "bn": "উদ্দেশ্যটা বলেন তিনজন। বাগাভী: যাতে কথাটা না ছড়ায়। সা'দী: এ নিয়ে কথা বলা ছেড়ে দাও, ভুলে থাকো, যেন স্বামীর পরিবারের উপর পর্দা থাকে। মাআরিফুল কুরআন: অন্যদের সামনে এ কথা তুলো না, যাতে বদনাম না হয়। এসব ব্যাখ্যার কোনোটি ইউসুফ (আঃ)-কে দোষ দেয় না, তাঁকে সন্দেহও করে না। যে ঘরের গোপন কথা তিনি জানেন, সেই ঘরের প্রতি একটু দয়া চাওয়া হচ্ছে তাঁর কাছে। তবু কথাটা কীভাবে বাইরে গেল, তা ১২:৩০ আয়াতের বিষয়।"
+          },
+          {
+            "en": "Al-Baghawi records another sense, again under it is said: do not be troubled by it, for your excuse and your innocence have become clear. Read this way, the words are not a request for silence at all. They are a comfort. A charge had been laid on Yusuf (AS) at the door, with a punishment already attached to it, and now he is told that he need carry it no further. Al-Baghawi does not choose between the two senses in so many words, and this article leaves both standing.",
+            "bn": "বাগাভী আরেকটি অর্থও আনেন, এবারও 'বলা হয়' দিয়ে: এ নিয়ে ভেবো না, তোমার ওজর আর তোমার নির্দোষিতা স্পষ্ট হয়ে গেছে। এভাবে পড়লে কথাটা চুপ থাকার অনুরোধই নয়, সান্ত্বনা। দরজার সামনে ইউসুফ (আঃ)-এর উপর একটা অভিযোগ চাপানো হয়েছিল, সঙ্গে সাজার প্রস্তাবও ছিল। এখন তাঁকে বলা হচ্ছে, এ বোঝা আর বয়ে বেড়ানোর দরকার নেই। দুটি অর্থের কোনটি ঠিক, বাগাভী তা স্পষ্ট করে বলেন না। এ লেখাও দুটোই রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Order for the Harmed",
+          "bn": "আক্রান্তের জন্য চুপ থাকার হুকুম নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly, and it is our own remark, since none of the commentaries read here raises it. Words spoken to Yusuf (AS) in that house, after the truth had been shown, are not a rule for anyone who is, or was, harassed, pressured or assaulted. Such a person is not told here to keep quiet, to guard a family's name, or to bear it alone. Speak, seek help from someone who can protect you, and report it. The verse gives no one a tool for silencing you, and it licenses nothing against any living person or community.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এটা আমাদের নিজেদের কথা, কারণ এখানে পড়া তাফসীরগুলোর কোনোটি এ প্রসঙ্গ তোলেনি। সত্য প্রমাণ হওয়ার পর ওই ঘরে ইউসুফ (আঃ)-কে যা বলা হয়েছিল, তা এমন কারও জন্য নিয়ম নয়, যিনি হয়রানি, চাপ বা নির্যাতনের শিকার হচ্ছেন বা আগে হয়েছেন। এমন মানুষকে এখানে চুপ থাকতে বলা হয়নি, পরিবারের মান বাঁচাতে বলা হয়নি, একা সয়ে যেতেও বলা হয়নি। মুখ খুলুন, যিনি আপনাকে রক্ষা করতে পারেন তাঁর সাহায্য নিন, অভিযোগ জানান। আপনার মুখ বন্ধ করার হাতিয়ার এ আয়াত কাউকে দেয় না। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও দেয় না।"
+          },
+          {
+            "en": "The surah itself shows that his discretion had limits. Accused at the door, Yusuf (AS) said in 12:26 that it was she who had sought to seduce him. In 12:42 he asked a fellow prisoner to mention him to his master. In 12:50 he would not leave the prison until the matter of the women was looked into, and even then he did not name her. He spread no story, and he let no falsehood stand over his name. 4:148 keeps the same room open for anyone who has been wronged.",
+            "bn": "তাঁর চুপ থাকারও যে সীমা ছিল, সূরা নিজেই তা দেখায়। দরজার সামনে অভিযোগ উঠলে ইউসুফ (আঃ) ১২:২৬ আয়াতে বলে দেন, সে-ই তাঁকে ফুসলাতে চেয়েছিল। ১২:৪২ আয়াতে তিনি এক কারাসঙ্গীকে বলেন, তার মনিবের কাছে যেন তাঁর কথা তোলে। ১২:৫০ আয়াতে নারীদের ব্যাপারটা খতিয়ে দেখার আগে তিনি জেল থেকে বেরোতে রাজি হননি, তখনও মহিলার নাম নেননি। তিনি গল্প ছড়াননি, আবার নিজের নামের উপর মিথ্যাকেও টিকে থাকতে দেননি। যার উপর জুলুম হয়েছে, তার জন্য ৪:১৪৮ আয়াতও কথা বলার এই জায়গাটুকু খোলা রাখে।"
+          },
+          {
+            "en": "A general narration, which none of these commentaries attaches to the verse, helps to draw the line. In al-Bukhari (2444), from Anas (RA), the Prophet ﷺ tells people to help a brother who is wronged, and to help one who does wrong by holding him back from it; the wording is in the reflection on 28:18. So we would say: not retelling a fault that is over can be a mercy, but hiding a harm done to someone, past or present, helps nobody, not even the one who did it.",
+            "bn": "সীমারেখাটা টানতে একটি সাধারণ হাদীস সাহায্য করে, যদিও এখানকার কোনো তাফসীর সেটিকে এ আয়াতের সঙ্গে জোড়েনি। বুখারীতে (২৪৪৪) আনাস (রাঃ)-এর বর্ণনায় নবী ﷺ মজলুম ভাইকে সাহায্য করতে বলেন, আর জালিম ভাইকেও সাহায্য করতে বলেন, তাকে জুলুম থেকে ঠেকিয়ে। কথাগুলো আছে ২৮:১৮ আয়াতের আলোচনায়। তাই আমরা বলব: যে দোষ চুকে গেছে, তা বলে না বেড়ানো রহমত হতে পারে। কিন্তু কারও উপর করা জুলুম, আগের হোক বা এখনকার, লুকালে কারও উপকার হয় না, যে জুলুম করেছে তারও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Pardon Should She Seek?",
+          "bn": "কার কাছে ক্ষমা চাইবে সে?"
+        },
+        "p": [
+          {
+            "en": "The verse names the sin and leaves open whom she is to ask. One answer is her husband. At-Tabari quotes Ibn Zayd: ask your husband not to punish you for the sin you committed, and to pardon it and cover it for you. Al-Qurtubi explains it the same way. Al-Baghawi joins this sense to the view that the witness is speaking, so that a third person tells her to seek her husband's pardon. Ma'arif al-Qur'an, which has the husband speaking, also calls this the obvious meaning.",
+            "bn": "গুনাহের কথা আয়াতে আছে, কিন্তু ক্ষমা কার কাছে চাইতে হবে তা খোলা রাখা হয়েছে। এক উত্তর: স্বামীর কাছে। তাবারী ইবন যায়দের কথা আনেন: তুমি যে গুনাহ করেছ তার জন্য তোমার স্বামী যেন তোমাকে শাস্তি না দেয়, তা মাফ করে দেয় আর ঢেকে রাখে, তার কাছে সেই আবেদন করো। কুরতুবীর ব্যাখ্যাও একই। বাগাভী এ অর্থকে জোড়েন সাক্ষীর মতটির সঙ্গে, অর্থাৎ তৃতীয় একজন তাকে স্বামীর কাছে মাফ চাইতে বলছে। মাআরিফুল কুরআন বক্তাকে স্বামী ধরেও এটাকেই স্পষ্ট অর্থ বলে।"
+          },
+          {
+            "en": "A second answer is Allah. Where the husband is the speaker, al-Baghawi glosses the command as repent to Allah. As-Sa'di speaks of seeking forgiveness and repenting, without saying to whom, and Ibn Kathir and al-Muyassar explain which sin is meant and leave the rest as the verse has it. Ma'arif al-Qur'an allows a third possibility: that she should ask the forgiveness of Yusuf (AS) himself, because the error was hers and she had put the blame on him. The three answers stand side by side, and none is preferred here.",
+            "bn": "দ্বিতীয় উত্তর: আল্লাহর কাছে। বক্তা যখন স্বামী, তখন বাগাভী নির্দেশটির অর্থ করেন, আল্লাহর কাছে তওবা করো। সা'দী ইস্তিগফার ও তওবার কথা বলেন, কার কাছে তা বলেন না। ইবন কাসীর ও মুয়াসসার কোন গুনাহ তা বুঝিয়ে দেন, বাকিটা আয়াতের মতোই রেখে দেন। মাআরিফুল কুরআন তৃতীয় একটি সম্ভাবনাও রাখে: সে ক্ষমা চাইবে খোদ ইউসুফ (আঃ)-এর কাছে, কারণ ভুলটা ছিল তার, আর দোষ সে চাপিয়েছিল তাঁর উপর। তিনটি উত্তর পাশাপাশি থাকল, এখানে কোনোটিকে এগিয়ে রাখা হচ্ছে না।"
+          },
+          {
+            "en": "Put together, and this is our observation, the three name everyone such a wrong touches: the Lord who was disobeyed, the man whose trust was broken, and the one who was falsely blamed. A general narration in al-Bukhari (2449), not tied to this verse by the commentaries read here, tells whoever has wronged another to settle it with that person before the Day when money is no use; 12:97 has the wording. To ask is the wrongdoer's duty. We add that this verse lays no duty to pardon on the person who was hurt.",
+            "bn": "তিনটি উত্তর একসঙ্গে রাখলে একটা ব্যাপার চোখে পড়ে, আর এ কথাটা আমাদের। এমন অন্যায় যাদের ছুঁয়ে যায়, তাদের সবার নামই এতে এসে যায়: যে রবের নাফরমানি হলো, যে মানুষের বিশ্বাস ভাঙল, আর যাঁর উপর মিথ্যা দোষ চাপল। বুখারীর (২৪৪৯) একটি সাধারণ হাদীস, যা এখানকার তাফসীরগুলো এ আয়াতের সঙ্গে জোড়েনি, বলে: যে অন্যের উপর জুলুম করেছে, সে যেন তার সঙ্গেই তা মিটিয়ে নেয়, সেই দিনের আগে যেদিন টাকাপয়সা কাজে আসবে না। কথাগুলো আছে ১২:৯৭ আয়াতের আলোচনায়। ক্ষমা চাওয়া অন্যায়কারীর দায়িত্ব। আমরা যোগ করি: যিনি কষ্ট পেয়েছেন, মাফ করার কোনো বাধ্যতা এ আয়াত তাঁর উপর চাপায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sin Named, a Temper Held",
+          "bn": "গুনাহের নাম নেওয়া, রাগ সামলানো"
+        },
+        "p": [
+          {
+            "en": "Li-dhanbik is one sin in the wording, and the commentators unpack it. For at-Tabari it is her attempt to seduce Yusuf (AS). Al-Muyassar counts two things, the attempt and the slander against him. Ibn Kathir has the same pair: the evil she intended with this young man, then accusing him of what he was innocent of. Al-Baghawi, explaining the witness's words, lists the pursuit, the betrayal of her husband, and the lie she told when Yusuf (AS) held firm. The false charge is counted with the deed it was meant to hide.",
+            "bn": "লিযাম্বিক শব্দে গুনাহ একটি, কিন্তু তাফসীরকারেরা তা খুলে দেখান। তাবারীর কাছে সেটা ইউসুফ (আঃ)-কে ফুসলানোর চেষ্টা। মুয়াসসার দুটি জিনিস ধরে: ওই চেষ্টা, আর তাঁর নামে অপবাদ। ইবন কাসীরের কাছেও সেই দুটি: এ যুবককে নিয়ে তার মন্দ ইচ্ছা, তারপর যে দোষ তিনি করেননি তা তাঁর উপর চাপানো। সাক্ষীর কথার ব্যাখ্যায় বাগাভী তালিকা দেন: পিছু নেওয়া, স্বামীর সঙ্গে খিয়ানত, আর ইউসুফ (আঃ) অটল থাকলে তাঁর নামে মিথ্যা বলা। যে কাজ ঢাকতে মিথ্যা অভিযোগটা তোলা হয়েছিল, সেই কাজের সঙ্গেই তা গোনা হচ্ছে।"
+          },
+          {
+            "en": "Why so calm, if the speaker is the husband? Ibn Kathir says he was easy-natured, or that he excused her. Al-Qurtubi offers two explanations: he was not a jealous man, or Allah took the jealousy from him, a kindness to Yusuf (AS), who was spared his outburst. Ma'arif al-Qur'an dwells on that protection: in anger the man might have harmed Yusuf (AS) by hand or by word. We add that his restraint is no fault to be corrected. Nothing here permits violence against a wife or anyone else, or exposing or suspecting her.",
+            "bn": "বক্তা যদি স্বামীই হয়, তবে এত শান্ত কেন? ইবন কাসীর বলেন, সে ছিল নরম স্বভাবের, অথবা স্ত্রীকে সে ছাড় দিয়েছিল। কুরতুবী দুটি ব্যাখ্যা দেন: তার মধ্যে ঈর্ষা ছিল না, অথবা আল্লাহ তা তুলে নিয়েছিলেন। এটা ছিল ইউসুফ (আঃ)-এর প্রতি অনুগ্রহ, স্বামীর রাগের ঝাপটা থেকে তিনি বেঁচে যান। মাআরিফুল কুরআন এই হেফাজতের কথাটাই বড় করে দেখায়: রাগের মাথায় লোকটি হাতে বা মুখে ইউসুফ (আঃ)-এর ক্ষতি করে ফেলতে পারত। আমাদের তরফ থেকে এটুকু: তার এই সংযম শুধরে নেওয়ার মতো কোনো দোষ নয়। স্ত্রীর উপর, কিংবা কারও উপরই, হাত তোলার অনুমতি এখানে নেই, স্ত্রীকে অপদস্থ বা সন্দেহ করারও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Among Wrongdoers, Not Women",
+          "bn": "অন্যায়কারীদের দলে, নারীদের নয়"
+        },
+        "p": [
+          {
+            "en": "One woman is addressed, yet the last word is a masculine plural, al-khati'in, those who do wrong. At-Tabari explains why it is not al-khati'at, the feminine: no report about women was intended; the report is about whoever does such a thing and so sins. Al-Baghawi says nearly the same, and fills in a noun: of the people who do wrong. Al-Qurtubi's reason is that male and female are both meant, and in such a case the masculine form prevails.",
+            "bn": "কথা বলা হচ্ছে একজন নারীর সঙ্গে, অথচ শেষ শব্দটি পুরুষবাচক বহুবচন: আল-খাতিঈন, যারা অন্যায় করে। স্ত্রীবাচক আল-খাতিআত কেন নয়? তাবারীর জবাব, এখানে নারীদের সম্পর্কে খবর দেওয়া উদ্দেশ্য ছিল না। খবরটা তাদের নিয়ে, যে-ই এমন কাজ করে গুনাহগার হয়। বাগাভীও প্রায় একই কথা বলেন, আর একটি উহ্য শব্দ বসিয়ে দেন: অন্যায়কারী লোকদের একজন। কুরতুবীর দেওয়া কারণ, নারী ও পুরুষ দুই-ই এখানে উদ্দেশ্য, আর এমন ক্ষেত্রে পুরুষবাচক রূপটিই প্রাধান্য পায়।"
+          },
+          {
+            "en": "Both al-Qurtubi and al-Baghawi bring parallels. In 27:43 a queen is said to have been from a disbelieving people, and in 66:12 Maryam is said to have been of the devoutly obedient, al-qanitin, in the same masculine plural. The form can carry honour as easily as blame. Set this beside 12:28, where the speaker said your scheming to women in the plural; the reflection on that verse shows why his sentence is no verdict on them. Here, on the commentators' own reading, the closing word does not single women out.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই কুরআন থেকে মিল দেখান। ২৭:৪৩ আয়াতে এক রানির কথা বলা হয়েছে, তিনি ছিলেন কাফির এক সম্প্রদায়ের। আর ৬৬:১২ আয়াতে মারইয়াম সম্পর্কে এসেছে, তিনি ছিলেন অনুগতদের একজন, আল-কানিতীন, সেই একই পুরুষবাচক বহুবচনে। অর্থাৎ রূপটি নিন্দা যেমন বয়, সম্মানও তেমনি বয়। এর পাশে ১২:২৮ আয়াত রাখুন। সেখানে বক্তা বহুবচনে নারীদের উদ্দেশে বলেছিল, তোমাদের চক্রান্ত। সে কথা কেন নারীদের সম্পর্কে রায় নয়, তা ওই আয়াতের আলোচনায় আছে। আর এখানে তাফসীরকারদের নিজেদের পাঠেই শেষ শব্দটি আলাদা করে নারীদের নিয়ে নয়।"
+          },
+          {
+            "en": "The surah uses the word twice more, and both times men say it of themselves: the brothers to Yusuf (AS) in 12:91, and to their father in 12:97. In this verse someone else says it to her. No reply of hers is recorded here, and the verse does not tell us whether she asked forgiveness that day. Much later, in 12:51, she owns the deed herself: it was I who sought to seduce him. Being told of a wrong is one step, and owning it is another.",
+            "bn": "এ সূরায় শব্দটি আরও দুবার আসে, আর দুবারই পুরুষেরা নিজেদের সম্পর্কে তা বলে: ১২:৯১ আয়াতে ভাইয়েরা ইউসুফ (আঃ)-কে, ১২:৯৭ আয়াতে তাদের পিতাকে। এ আয়াতে কথাটা মহিলাকে বলছে অন্য একজন। মহিলার কোনো জবাব এখানে নেই, সেদিন সে ক্ষমা চেয়েছিল কি না, আয়াত তা-ও জানায় না। অনেক পরে, ১২:৫১ আয়াতে, সে নিজের মুখেই কাজটা স্বীকার করে: আমিই তাঁকে ফুসলাতে চেয়েছিলাম। অন্যায়টা কেউ ধরিয়ে দেওয়া এক ধাপ, আর নিজে তা মেনে নেওয়া আরেক ধাপ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named a Sin, Shown a Way",
+          "bn": "গুনাহের নামের পাশেই ফেরার পথ"
+        },
+        "p": [
+          {
+            "en": "There is hope in how the sentence is built. The one who is told that she sinned is told in the same breath to ask forgiveness, so the fault and the way back from it are named together. 4:110 promises that whoever does evil or wrongs himself, and then asks Allah's forgiveness, will find Allah Forgiving and Merciful. 39:53 forbids despair of His mercy to those who have gone too far against themselves. Being found out did not close the way for her, and it need not close it for you.",
+            "bn": "বাক্যটির গড়নেই আশা আছে। যাকে বলা হচ্ছে তুমি গুনাহ করেছ, একই নিঃশ্বাসে তাকে বলা হচ্ছে ক্ষমা চাও। দোষ আর দোষ থেকে ফেরার পথ, দুটোর কথা এসেছে একসঙ্গে। ৪:১১০ আয়াতের ওয়াদা, যে মন্দ কাজ করে বা নিজের উপর জুলুম করে, তারপর আল্লাহর কাছে ক্ষমা চায়, সে আল্লাহকে পাবে ক্ষমাশীল, পরম দয়ালু। নিজেদের উপর যারা বাড়াবাড়ি করেছে, ৩৯:৫৩ আয়াত তাদেরও আল্লাহর রহমত থেকে নিরাশ হতে মানা করে। ধরা পড়ে যাওয়ায় তার পথ বন্ধ হয়ে যায়নি। আপনার পথও তাতে বন্ধ হওয়ার কথা নয়।"
+          },
+          {
+            "en": "The commentaries attach no hadith to this verse. Al-Bukhari (6398) records from Abu Musa (RA) a prayer for forgiveness that the Prophet ﷺ used to say; Muslim's wording of it is at 2:77. If he asked so often, none of us is above asking. Here are words of our own, not a narration: O Allah, forgive what I did and what I said to hide it. Help me clear the one I blamed. Protect everyone who is being harmed, and let their voice reach someone who will help.",
+            "bn": "এ আয়াতের সঙ্গে তাফসীরগুলো কোনো হাদীস জোড়েনি। বুখারী (৬৩৯৮) আবু মূসা (রাঃ) থেকে ক্ষমা চাওয়ার একটি দোয়া বর্ণনা করেন, যা নবী ﷺ করতেন। মুসলিমের বর্ণনায় তার কথাগুলো আছে ২:৭৭ আয়াতের আলোচনায়। তিনি যদি বারবার চেয়ে থাকেন, তবে চাওয়ার ঊর্ধ্বে আমরা কেউ নই। নিচের কথাগুলো আমাদের, কোনো হাদীস নয়: হে আল্লাহ, আমি যা করেছি আর তা লুকাতে যা বলেছি, সব মাফ করে দিন। যাকে দোষ দিয়েছিলাম, তাকে দোষমুক্ত করতে আমাকে সাহায্য করুন। যাদের উপর জুলুম চলছে তাদের রক্ষা করুন, আর তাদের কথা এমন কারও কাছে পৌঁছে দিন যে সাহায্য করবে।"
+          }
+        ]
+      }
+    ]
+  },
   "12:30": {
     "sections": [
       {
