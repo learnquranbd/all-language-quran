@@ -467,6 +467,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "14:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Rule Between Two Missions",
+          "bn": "দুই দায়িত্বের মাঝে এক নিয়ম"
+        },
+        "p": [
+          {
+            "en": "Wa-ma arsalna min rasulin illa bi-lisani qawmihi: and We sent no messenger except in the language of his people. The surah opened with a Book given to the Prophet ﷺ to bring mankind out of darknesses into light (14:1). The next verse, 14:5, sends Musa (AS) to bring out his own people. Between the two missions stands a rule about every messenger. At-Tabari words it as an address: to no nation before you, O Muhammad, and before your people, did We send a messenger except in that nation's own tongue.",
+            "bn": "ওয়ামা আরসালনা মিন রাসূলিন ইল্লা বিলিসানি কাওমিহি: আমি কোনো রাসূলকেই তাঁর জাতির ভাষা ছাড়া পাঠাইনি। সূরার শুরুতে নবী ﷺ-কে কিতাব দেওয়া হয়েছে, যেন তিনি মানবজাতিকে অন্ধকার থেকে আলোয় আনেন (১৪:১)। পরের আয়াত ১৪:৫-এ মূসা (আঃ)-কে পাঠানো হচ্ছে তাঁর নিজের জাতিকে বের করে আনতে। এই দুই দায়িত্বের মাঝখানে এসেছে সব রাসূলের বেলায় খাটে এমন এক নিয়ম। তাবারী কথাটি সম্বোধনের ভঙ্গিতে বলেন: হে মুহাম্মাদ, আপনার আগে ও আপনার জাতির আগে যে জাতির কাছেই রাসূল পাঠিয়েছি, পাঠিয়েছি সেই জাতির নিজের ভাষায়।"
+          },
+          {
+            "en": "Three of the commentaries read here begin with kindness. Ibn Kathir calls it part of Allah's lutf, His gentleness, towards His creation: He sends them messengers from among themselves, in their languages, so that they understand what those messengers want and what they were sent with. As-Sa'di uses the same word, lutf. Ma'arif al-Qur'an speaks of a particular blessing and ease. So before the verse says anything about who accepts and who strays, it says how near the message was brought to those who heard it.",
+            "bn": "এখানে পড়া তাফসীরগুলোর তিনটি শুরু করে দয়ার কথা দিয়ে। ইবন কাসীর একে বলেন সৃষ্টির প্রতি আল্লাহর লুতফ, মানে কোমল অনুগ্রহ: তিনি মানুষের কাছে তাদেরই মধ্য থেকে, তাদেরই ভাষায় রাসূল পাঠান, যেন রাসূলেরা কী চান আর কী নিয়ে এসেছেন তা তারা বুঝতে পারে। সা'দীও একই লুতফ শব্দ ব্যবহার করেন। মাআরিফুল কুরআন বলে বিশেষ নিয়ামত ও সহজতার কথা। কে মানল আর কে পথ হারাল, সে প্রসঙ্গ আসার আগেই তাই জানা গেল, শ্রোতাদের কত কাছে বার্তা আনা হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lisan, Whichever Language It Was",
+          "bn": "লিসান, সে যে ভাষাই হোক"
+        },
+        "p": [
+          {
+            "en": "Lisan is the tongue, and here the commentators take it as language. Al-Baghawi and al-Qurtubi both gloss it bi-lughatihim, in their language. Al-Qurtubi asks why the word is singular when it is attached to a whole people, and answers that language is meant, a generic noun that covers the few and the many. At-Tabari relays Qatada's gloss: in the language of his people, whatever it was. The verse names no language. It states a rule that held for each of them.",
+            "bn": "লিসান মানে জিহ্বা, আর এখানে তাফসীরকারেরা এর অর্থ করেন ভাষা। বাগাভী ও কুরতুবী দুজনেই বলেন বিলুগাতিহিম, তাদের ভাষায়। কুরতুবী একটা প্রশ্ন তোলেন: শব্দটি গোটা জাতির সঙ্গে যুক্ত, তবু একবচন কেন? তাঁর জবাব, এখানে উদ্দেশ্য ভাষা, আর তা এমন জাতিবাচক শব্দ যা অল্প ও বেশি দুটোকেই ধরে। তাবারী কাতাদার ব্যাখ্যা আনেন: তাঁর জাতির ভাষায়, তা যে ভাষাই হোক। আয়াতে কোনো ভাষার নাম নেই। আছে এক নিয়ম, যা প্রত্যেক ভাষার বেলায় খেটেছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an gives an example: the messenger sent to speakers of Hebrew spoke Hebrew. It then adds that he might be born among them, or he might be born into another language and, by Allah's arrangement, learn theirs. Its case is Lut (AS). He migrated, married among the people of his new land, and their language became his own; then Allah made him a prophet to a region there. On this account the people are given a messenger they can understand, whatever his mother tongue was.",
+            "bn": "মাআরিফুল কুরআন উদাহরণ দেয়: হিব্রুভাষীদের কাছে যে রাসূল এসেছেন, তাঁর ভাষাও ছিল হিব্রু। এরপর বলে, রাসূল সেই জাতির ঘরেই জন্মাতে পারেন, আবার অন্য ভাষায় জন্মে আল্লাহর ব্যবস্থায় তাদের ভাষা শিখেও নিতে পারেন। এর নমুনা লূত (আঃ)। তিনি হিজরত করেন, নতুন দেশের মানুষের মধ্যে বিয়ে করেন, তাদের ভাষা তাঁর নিজের ভাষা হয়ে যায়। তারপর আল্লাহ তাঁকে সেখানকার এক অঞ্চলের নবী করেন। এ ব্যাখ্যায় রাসূলের মাতৃভাষা যা-ই হোক, জাতি এমন রাসূল পায় যাঁর কথা তারা বোঝে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Foreign to Learn First",
+          "bn": "আগে ভিনভাষা শিখতে হয়নি"
+        },
+        "p": [
+          {
+            "en": "Li-yubayyina lahum: so that he makes it clear to them. Makes what clear? At-Tabari: what Allah sent him with, His commands and His prohibitions. Al-Qurtubi: the matter of their religion. The Muyassar: the law of Allah. As-Sa'di: what they need. Al-Baghawi looks at it from the listeners' side, so that they understand from him. The glosses sit close together. The shared language serves a purpose, and the purpose is that a person should know what Allah asks.",
+            "bn": "লিইউবাইয়িনা লাহুম: যেন তিনি তাদের কাছে স্পষ্ট করে দেন। কী স্পষ্ট করবেন? তাবারী বলেন, আল্লাহ তাঁকে যে আদেশ ও নিষেধ দিয়ে পাঠিয়েছেন তা। কুরতুবী বলেন, তাদের দ্বীনের বিষয়। মুয়াসসার বলে, আল্লাহর শরীয়ত। সা'দী বলেন, তাদের যা প্রয়োজন। বাগাভী তাকান শ্রোতাদের দিক থেকে: যেন তারা তাঁর কাছ থেকে বুঝে নিতে পারে। ব্যাখ্যাগুলো পরস্পরের খুব কাছাকাছি। ভাষা এক হওয়ার উদ্দেশ্য আছে। উদ্দেশ্যটি হলো, আল্লাহ কী চান মানুষ যেন তা জানতে পারে।"
+          },
+          {
+            "en": "As-Sa'di imagines the opposite case. Had the messenger spoken another language, his people would have needed to learn it first, and only then could they have understood him. Ma'arif al-Qur'an pictures the same burden as translation: they would have had to translate the injunctions before grasping them, and even then a correct understanding would have stayed in doubt. The excuse some would have raised had the Book been foreign is the subject of 41:44, and how far the Prophet's ﷺ own task of making clear extends is taken up at 16:44.",
+            "bn": "সা'দী উল্টো অবস্থাটা কল্পনা করেন। রাসূলের ভাষা যদি আলাদা হতো, তাঁর জাতিকে আগে সেই ভাষা শিখতে হতো, তারপর তাঁর কথা বুঝত। মাআরিফুল কুরআন একই বোঝা দেখে অনুবাদের দিক থেকে: বিধান বোঝার আগে তাদের তা অনুবাদ করে নিতে হতো, এরপরও ঠিক বোঝা হলো কি না সে সন্দেহ থেকে যেত। কিতাব ভিনভাষার হলে কেউ কেউ যে অজুহাত তুলত, তার আলোচনা আছে ৪১:৪৪ আয়াতের লেখায়। আর নবী ﷺ-এর নিজের স্পষ্ট করে দেওয়ার দায়িত্ব কতদূর, সে কথা আছে ১৬:৪৪ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Tongue, a Message for All",
+          "bn": "ভাষা একটি, বার্তা সবার"
+        },
+        "p": [
+          {
+            "en": "A question follows at once, and al-Baghawi asks it: how can this be, when the Prophet ﷺ was sent to all creation? The answer he records is that the Prophet ﷺ was sent from among the Arabs, in their tongue, and the rest of the people follow on from them. Then he sent envoys out to the distant regions. As we read this answer, his people here are where the message began, not where it was meant to stop.",
+            "bn": "সঙ্গে সঙ্গেই একটা প্রশ্ন ওঠে, আর বাগাভী সেটা তোলেন: নবী ﷺ তো সমগ্র সৃষ্টির কাছে প্রেরিত, তাহলে এটা কীভাবে হয়? তিনি যে জবাব আনেন তা হলো, নবী ﷺ প্রেরিত হয়েছেন আরবদের মধ্য থেকে, তাদের ভাষায়, আর বাকি মানুষ এতে তাদের অনুগামী। এরপর তিনি দূরের অঞ্চলগুলোতে দূত পাঠান। এ জবাব থেকে আমরা বুঝি, এ আয়াতে তাঁর জাতি বার্তার শুরুর জায়গা, থেমে যাওয়ার জায়গা নয়।"
+          },
+          {
+            "en": "Al-Qurtubi answers from the other end. The verse gives non-Arabs or others no argument, because whoever has the Prophet's ﷺ message translated for him in a way he understands is bound by its proof; the reflection on 12:2 sets this out with the verse he cites, 34:28. He also brings a saying of the Prophet ﷺ in Muslim (153) that warns those who hear of him and do not believe. Its wording is at 11:17, and it licenses nothing against any living person or community.",
+            "bn": "কুরতুবী জবাব দেন অন্য প্রান্ত থেকে। এ আয়াতে অনারব বা অন্য কারও পক্ষে কোনো অজুহাত নেই, কারণ নবী ﷺ-এর বার্তা যার কাছে তার বোঝার মতো করে অনুবাদ হয়ে পৌঁছেছে, তার উপর প্রমাণ কায়েম হয়ে গেছে। ১২:২ আয়াতের লেখায় কথাটি বিস্তারিত আছে, সঙ্গে আছে তাঁর আনা আয়াত ৩৪:২৮। তিনি মুসলিম (১৫৩) থেকে নবী ﷺ-এর একটি কথাও আনেন: যারা তাঁর কথা শুনেও ঈমান আনে না, তাদের জন্য সতর্কবাণী। তার পাঠ আছে ১১:১৭ আয়াতের লেখায়। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই।"
+          },
+          {
+            "en": "Ibn Kathir calls the rule Allah's way with His creation: each prophet conveyed his message to his own nation, and Muhammad ﷺ was singled out with a message to all people. He cites 7:158, and the hadith of Jabir (RA) in the two Sahihs about five things given to no prophet before him, one of them this very scope. Muslim's wording of it is at 72:13. Ma'arif al-Qur'an reaches further: every new nation and every new language, until the Last Day, falls within his call.",
+            "bn": "ইবন কাসীর এ নিয়মকে বলেন সৃষ্টির সঙ্গে আল্লাহর রীতি: প্রত্যেক নবী বার্তা পৌঁছাতেন নিজের উম্মতের কাছে, আর মুহাম্মাদ ﷺ-কে বিশেষভাবে দেওয়া হয়েছে সকল মানুষের জন্য রিসালাত। তিনি ৭:১৫৮ আয়াত আনেন। আরও আনেন দুই সহীহ গ্রন্থে জাবির (রাঃ)-এর হাদীস, যেখানে এমন পাঁচটি জিনিসের কথা আছে যা আগের কোনো নবীকে দেওয়া হয়নি, আর এই ব্যাপকতা তারই একটি। মুসলিমের পাঠটি আছে ৭২:১৩ আয়াতের লেখায়। মাআরিফুল কুরআন আরও দূরে তাকায়: কিয়ামত পর্যন্ত প্রতিটি নতুন জাতি ও প্রতিটি নতুন ভাষা তাঁর দাওয়াতের আওতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Envoys Who Translated",
+          "bn": "যে দূতেরা অনুবাদ করতেন"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi describes those envoys in a few words: they called people to Allah, mighty and exalted, and translated for them in their own tongues. To us, the rule of the verse lives on in that clause. A general narration, not attached to this verse, lets us hear the same verb from a man who did such work. In al-Bukhari (87) Abu Jamra says that he used to interpret between Ibn 'Abbas (RA) and the people.",
+            "bn": "সেই দূতদের কথা বাগাভী অল্প কথায় বলেন: তাঁরা মানুষকে মহান আল্লাহর দিকে ডাকতেন, আর তাদের নিজেদের ভাষায় তাদের জন্য অনুবাদ করে দিতেন। আমাদের চোখে আয়াতের নিয়মটি এই বাক্যে বেঁচে আছে। একটি সাধারণ বর্ণনায় একই ক্রিয়া শোনা যায় এমন একজনের মুখে, যিনি এ কাজ করতেন। বর্ণনাটি এ আয়াতের সঙ্গে যুক্ত নয়। বুখারীতে (৮৭) আবু জামরা বলেন, তিনি ইবন আব্বাস (রাঃ) ও মানুষের মধ্যে দোভাষীর কাজ করতেন।"
+          },
+          {
+            "en": "What Ibn 'Abbas (RA) went on to tell is the visit of the delegation of 'Abd al-Qays. They could reach the Prophet ﷺ only in the sacred month, so they asked for teaching they could take home. He gave them a short list of commands and prohibitions, then told them to memorize these and pass them on to the people they had left behind. A longer report of the visit, with the commands, is at 8:41. As we see it, the ones who would explain it at home were people from that home.",
+            "bn": "ওই বর্ণনায় ইবন আব্বাস (রাঃ) এরপর শোনান আবদুল কায়স গোত্রের প্রতিনিধিদলের আসার কথা। হারাম মাস ছাড়া নবী ﷺ-এর কাছে আসা তাদের পক্ষে সম্ভব ছিল না। তাই তারা এমন শিক্ষা চাইল, যা বাড়ি নিয়ে যেতে পারে। তিনি তাদের অল্প কয়েকটি আদেশ ও নিষেধ দিলেন। তারপর বললেন সেগুলো মুখস্থ রাখতে, আর যাদের পেছনে রেখে এসেছে তাদের জানিয়ে দিতে। এই সফরের একটি দীর্ঘ বর্ণনা, আদেশগুলোসহ, আছে ৮:৪১ আয়াতের লেখায়। আমাদের চোখে, বাড়ি ফিরে যারা বোঝাবে, তারা সেই বাড়িরই মানুষ।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an asks why there was not a separate Qur'an in every language. Allah had the power to do it, it says, but one Messenger, one Book and one law were meant to gather people, and many originals would have opened the door to alteration and scattered them. So the Book came in one language, its translations were to spread, and the scholars of each people were to teach it in that people's own speech. The Prophet's ﷺ command to convey even one verse, which it cites here, is quoted at 27:92.",
+            "bn": "মাআরিফুল কুরআন প্রশ্ন তোলে, প্রত্যেক ভাষায় আলাদা কুরআন এল না কেন? আল্লাহর পক্ষে তা কঠিন ছিল না। কিন্তু উদ্দেশ্য ছিল এক রাসূল, এক কিতাব ও এক শরীয়তে মানুষকে একত্র করা। মূল কিতাব অনেকগুলো হলে বিকৃতির দরজা খুলে যেত, মানুষও ছড়িয়ে পড়ত। তাই কিতাব এল এক ভাষায়, এর অনুবাদ ছড়িয়ে পড়ার কথা, আর প্রত্যেক জাতির আলিমরা নিজেদের মানুষের ভাষায় তা শেখাবেন। একটি আয়াত হলেও পৌঁছে দেওয়ার যে আদেশ নবী ﷺ দিয়েছেন, এখানে তা আনা হয়েছে। তার পাঠ আছে ২৭:৯২ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Arabic as Key, Not Rank",
+          "bn": "আরবি এখানে চাবি, মর্যাদার সিঁড়ি নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws from the verse a lesson about learning: the sciences of Arabic which lead to making clear the words of Allah and of His Messenger ﷺ are sought after and loved by Allah, because what was sent down is not fully known without them. He makes an exception for people who no longer need them: those raised on Arabic until it is second nature, who can receive directly as the Companions (RA) did. As we read him, Arabic's value lies in what it opens. And by al-Qurtubi's answer above, a reader who has the message in a translation they understand has truly been reached.",
+            "bn": "সা'দী এখান থেকে শেখার ব্যাপারে একটি শিক্ষা নেন। তাঁর মতে আয়াতটি দেখায়, আরবি ভাষার যেসব জ্ঞান আল্লাহর কথা ও তাঁর রাসূল ﷺ-এর কথা স্পষ্ট করার দিকে নিয়ে যায়, সেগুলো কাম্য এবং আল্লাহর কাছে প্রিয়। কারণ এগুলো ছাড়া নাযিল হওয়া বাণী পুরোপুরি জানা যায় না। তবে যাদের আর এসব লাগে না, তাদের তিনি আলাদা রাখেন: যারা আরবিতেই বেড়ে উঠেছে, আরবি যাদের স্বভাব হয়ে গেছে, তারা সাহাবীদের (রাঃ) মতো সরাসরি নিতে পারে। আমরা যেমন বুঝি, এখানে আরবির মূল্য এ ভাষা যা খুলে দেয় তার মধ্যে। আর কুরতুবীর আগের জবাব অনুযায়ী, যে পাঠক বোঝার মতো অনুবাদে বার্তাটি পেয়েছেন, তাঁর কাছেও তা সত্যিই পৌঁছেছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an adds that scholars rose among non-Arab peoples and taught the Qur'an and Sunnah in their own languages, and that the service of non-Arabs to both was no less than that of Arabs. As we read it, the verse itself sets no language and no people above another. It says that each nation's own tongue was used to make Allah's message clear, and it licenses nothing against any living person or community for the way they speak. The variety of languages is itself a sign at 30:22, and 49:13 places nobility in taqwa.",
+            "bn": "মাআরিফুল কুরআন আরও বলে, অনারব জাতিগুলোর মধ্যেও এমন আলিম উঠে এসেছেন যাঁরা নিজেদের ভাষায় কুরআন ও সুন্নাহ শিখিয়েছেন, আর এ দুইয়ের সেবায় অনারবদের অবদান আরবদের চেয়ে কম নয়। আমরা যেমন পড়ি, আয়াতটি নিজে কোনো ভাষা বা কোনো জাতিকে অন্যের উপরে তোলে না। এটি বলে, প্রত্যেক জাতির নিজের ভাষাতেই আল্লাহর বার্তা স্পষ্ট করা হয়েছে। কে কীভাবে কথা বলে, তা নিয়ে জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। ৩০:২২ আয়াতে ভাষার বৈচিত্র্য নিজেই এক নিদর্শন, আর ৪৯:১৩ আয়াতে সম্মানের মাপকাঠি তাকওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent to Explain, Not to Mislead",
+          "bn": "পাঠানো বোঝাতে, পথ ভোলাতে নয়"
+        },
+        "p": [
+          {
+            "en": "Then the sentence turns: fa-yudillu llahu man yasha'u wa-yahdi man yasha', so Allah sends astray whom He wills and guides whom He wills. Is this also a purpose of the sending? At-Tabari and al-Qurtubi answer through grammar. The verb yudillu is raised, so it starts a new statement and is not joined to li-yubayyina before it. Al-Qurtubi gives the reason in plain words: the sending was for making clear, not for leading astray. He also allows, as a point of grammar and without naming anyone who recites it so, the verb to be joined; straying is then an outcome, as in 28:8, because they disbelieved when the message came.",
+            "bn": "এরপর বাক্য মোড় নেয়: ফাইউদিল্লুল্লাহু মাইঁ ইয়াশাউ ওয়া ইয়াহদী মাইঁ ইয়াশা, অতঃপর আল্লাহ যাকে ইচ্ছা পথভ্রষ্ট করেন আর যাকে ইচ্ছা পথ দেখান। এটাও কি রাসূল পাঠানোর উদ্দেশ্য? তাবারী ও কুরতুবী উত্তর দেন ব্যাকরণ দিয়ে। ইউদিল্লু ক্রিয়াটির শেষে পেশ। তাই এখান থেকে নতুন কথা শুরু, আগের লিইউবাইয়িনার সঙ্গে এটি জোড়া নয়। কুরতুবী কারণটা সোজা কথায় বলেন: রাসূল পাঠানো হয়েছে স্পষ্ট করার জন্য, পথ ভোলানোর জন্য নয়। ক্রিয়াটিকে আগের সঙ্গে জোড়ার সুযোগও তিনি রাখেন। কথাটা তিনি বলেন ব্যাকরণের দিক থেকে, এভাবে পড়েছেন এমন কারও নাম নেন না। তখন পথ হারানো হবে পরিণতি, যেমন ২৮:৮ আয়াতে, কারণ বার্তা আসার পর তারা তা অস্বীকার করেছে।"
+          },
+          {
+            "en": "Ibn Kathir fixes the order of events. Allah sends astray and guides, he says, after the explanation and after the proof has been established over them. As-Sa'di has the same sequence: the messenger makes things clear, the proof stands, and then come these words. As we read it, then, the verse does not picture people lost because nobody told them, or because they were told in a language they could not follow.",
+            "bn": "ঘটনার ক্রম ঠিক করে দেন ইবন কাসীর। তিনি বলেন, আল্লাহ পথভ্রষ্ট করেন ও পথ দেখান স্পষ্ট বর্ণনার পরে, তাদের উপর প্রমাণ কায়েম হওয়ার পরে। সা'দীর কথাতেও একই ধারা: রাসূল স্পষ্ট করে দেন, প্রমাণ দাঁড়িয়ে যায়, তারপর আসে এই কথাগুলো। আমরা যেমন পড়ি, কেউ জানায়নি বলে মানুষ হারিয়ে গেল, বা এমন ভাষায় জানানো হলো যা তারা বোঝে না, আয়াতে সে ছবি নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Might and Wisdom Close It",
+          "bn": "শেষে পরাক্রম ও প্রজ্ঞা"
+        },
+        "p": [
+          {
+            "en": "How do they explain whom He wills? At-Tabari speaks of help given and help withheld: success and abandonment are in Allah's hand, so He withholds from whom He wills the acceptance of what the messenger brought, and grants it to whom He wills. As-Sa'di describes the two groups: those who did not yield to guidance, and those He singled out for His mercy. Ma'arif al-Qur'an draws the limit for everyone else: bringing a person onto the right path is beyond human control.",
+            "bn": "যাকে ইচ্ছা, এ কথা তাঁরা কীভাবে বোঝান? তাবারী বলেন সাহায্য দেওয়া আর সাহায্য তুলে নেওয়ার কথা: তাওফীক দেওয়া ও ছেড়ে দেওয়া আল্লাহর হাতে। রাসূল যা এনেছেন তা কবুল করার তাওফীক তিনি যাকে চান দেন না, যাকে চান দেন। সা'দী দুই দলের পরিচয় দেন: একদল হিদায়াতের সামনে নত হয়নি, আরেক দলকে আল্লাহ নিজের রহমতের জন্য বেছে নিয়েছেন। মাআরিফুল কুরআন বাকি সবার সীমা টেনে দেয়: কাউকে সঠিক পথে নিয়ে আসা মানুষের সাধ্যের বাইরে।"
+          },
+          {
+            "en": "Wa-huwa l-'azizu l-hakim: and He is the Mighty, the Wise. For at-Tabari, al-'Aziz is He whom nothing holds back from what He wills; for Ibn Kathir, what He wills happens and what He does not will does not. Then al-Hakim. Ibn Kathir says He sends astray whoever deserves it and guides whoever is fit for it. As-Sa'di says it is part of His wisdom that He places neither guidance nor straying except where it belongs.",
+            "bn": "ওয়াহুয়াল আযীযুল হাকীম: আর তিনি পরাক্রমশালী, প্রজ্ঞাময়। তাবারীর কাছে আল-আযীয তিনি, যাঁকে তাঁর ইচ্ছা থেকে কিছুই ঠেকাতে পারে না। ইবন কাসীরের কথায়, তিনি যা চান তা হয়, যা চান না তা হয় না। এরপর আল-হাকীম। ইবন কাসীর বলেন, পথ হারানো যার প্রাপ্য তাকেই তিনি পথভ্রষ্ট করেন, আর যে হিদায়াতের উপযুক্ত তাকে পথ দেখান। সা'দী বলেন, তাঁর প্রজ্ঞার অংশ এই যে হিদায়াত বা পথ হারানো কোনোটিই তিনি অনুপযুক্ত জায়গায় রাখেন না।"
+          },
+          {
+            "en": "As we read them, the closing names answer a worry the clause might raise: His will is not random, and no one overrules it. They also leave the judging to Him. The verse describes how Allah deals with those who heard His messengers, and it gives nobody the right to point at a living person or community and call them the ones sent astray. Nor does it tell any reader that guidance is closed to them. The reflection on 35:8 meets the same words in another setting.",
+            "bn": "আমরা যেমন বুঝি, এ কথায় মনে যে খটকা জাগতে পারে, শেষের দুই নাম তার জবাব দেয়: তাঁর ইচ্ছা এলোমেলো নয়, আর তা নাকচ করার কেউ নেই। বিচারের ভারও তাঁর হাতেই থাকে। যারা তাঁর রাসূলদের কথা শুনেছে, তাদের সঙ্গে আল্লাহ কী করেন আয়াতটি তার বর্ণনা দেয়। জীবিত কোনো ব্যক্তি বা সম্প্রদায়কে দেখিয়ে এরাই সেই পথভ্রষ্ট বলার অধিকার এতে কারও নেই। কোনো পাঠককেও আয়াতটি বলে না যে তার জন্য হিদায়াতের দরজা বন্ধ। ৩৫:৮ আয়াতের লেখায় একই কথা এসেছে অন্য প্রসঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Explain It in Their Words",
+          "bn": "তাদের কথায় বুঝিয়ে বলুন"
+        },
+        "p": [
+          {
+            "en": "We read the first half of the verse as a pattern for anyone who teaches. A parent explaining prayer to a child, a friend answering a friend, an imam before a mixed congregation: each has to ask what language the listener lives in, and that includes simple words as well as Arabic, Bengali or English. Learning a little of another person's language, or finding someone who can carry the meaning across, follows the example al-Baghawi described.",
+            "bn": "যিনি শেখান, আয়াতের প্রথম অংশকে আমরা তাঁর জন্য নমুনা হিসেবে পড়ি। মা-বাবা সন্তানকে নামায বোঝাচ্ছেন, বন্ধু বন্ধুর প্রশ্নের জবাব দিচ্ছেন, ইমাম কথা বলছেন নানা রকম মুসল্লির সামনে। প্রত্যেককেই ভাবতে হয়, শ্রোতা কোন ভাষায় বাঁচে। কথাটা শুধু আরবি, বাংলা বা ইংরেজির নয়, সহজ শব্দেরও। অন্যের ভাষা একটু শেখা, কিংবা এমন কাউকে খুঁজে নেওয়া যিনি অর্থটা পৌঁছে দিতে পারেন, এ তো বাগাভীর বর্ণনা করা সেই দূতদেরই পথ।"
+          },
+          {
+            "en": "The second half keeps the teacher humble. After the clearest explanation, the heart is still not ours to open, so there is no place for forcing, for despair over someone, or for pride when someone listens. If Allah's words have reached us in a language we understand, we already hold what the verse calls making clear. What is left is to ask the Mighty, the Wise to guide us by it, and to act on the part we have understood.",
+            "bn": "দ্বিতীয় অংশ শিক্ষককে বিনয়ী রাখে। সবচেয়ে পরিষ্কার ব্যাখ্যার পরেও অন্তর খোলা আমাদের হাতে নয়। তাই জোর করার সুযোগ নেই, কাউকে নিয়ে হতাশ হওয়ারও নয়, আর কেউ কথা শুনলে গর্ব করারও নয়। আল্লাহর বাণী যদি আমাদের বোঝার ভাষায় আমাদের কাছে পৌঁছে থাকে, তাহলে আয়াত যাকে স্পষ্ট করা বলছে তা আমরা পেয়ে গেছি। এখন বাকি আছে পরাক্রমশালী, প্রজ্ঞাময় আল্লাহর কাছে এর দ্বারা হিদায়াত চাওয়া, আর যতটুকু বুঝেছি তার উপর আমল করা।"
+          }
+        ]
+      }
+    ]
+  },
   "14:5": {
     "sections": [
       {

@@ -80837,6 +80837,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Call on Allah in pain from wherever you are, and when He lifts it, do not just walk on. Go back with thanks to the One you were calling.",
     "lessonBn": "কষ্টে যে অবস্থায় আছেন, সেখান থেকেই আল্লাহকে ডাকুন। আর তিনি কষ্ট সরিয়ে দিলে এমনি এমনি চলে যাবেন না, যাঁকে ডাকছিলেন তাঁর কাছেই শুকরিয়া নিয়ে ফিরে আসুন।"
+  },
+  "14:4": {
+    "reflectionEn": "Before this verse says who accepted a messenger and who did not, it says how close the message was brought to them. Every messenger spoke the language of the people he was sent to. Nobody had to learn a foreign tongue before hearing what Allah wanted from them. That is kindness, and it is also a duty for anyone who passes the message on. I may be right and still be unclear. I may use words that make me sound learned and leave the listener outside. The verse asks me to cross over to the other person's language, and then to stop where my part stops: hearts are in Allah's hand, not mine. I explain, I pray for them, and I ask Him to guide me too.",
+    "reflectionBn": "কে রাসূলকে মেনে নিল আর কে নিল না, সে কথায় যাওয়ার আগে আয়াতটি জানিয়ে দেয় বার্তা মানুষের কত কাছে আনা হয়েছিল। প্রত্যেক রাসূল সেই জাতির ভাষাতেই কথা বলতেন, যাদের কাছে তাঁকে পাঠানো হয়েছে। আল্লাহ কী চান তা জানার আগে কাউকে ভিনদেশি ভাষা শিখতে বসতে হয়নি। এটা আল্লাহর দয়া। যে এই বার্তা অন্যের কাছে পৌঁছায়, তার জন্য এতে দায়িত্বও আছে। আমার কথা ঠিক হতে পারে, তবু অস্পষ্ট থাকতে পারে। এমন শব্দে কথা বলতে পারি, যাতে আমাকে জ্ঞানী শোনায় অথচ শ্রোতা বাইরেই দাঁড়িয়ে থাকে। আয়াতটি আমাকে অন্যের ভাষার কাছে এগিয়ে যেতে বলে। তারপর যেখানে আমার কাজ শেষ, সেখানে থামতে বলে। অন্তর আল্লাহর হাতে, আমার হাতে নয়। আমি বুঝিয়ে বলি, তাদের জন্য দোয়া করি, আর নিজের হিদায়াতও তাঁর কাছেই চাই।",
+    "pointsEn": [
+      "When I explain something of the religion, do I check that it was understood, or only that I said it?",
+      "Which words do I use that my children, parents or friends quietly fail to follow?",
+      "I have Allah's message in a language I understand. What have I done with what I already understand?",
+      "Have I ever looked down on someone's language or accent, or felt ashamed of my own?",
+      "Whose heart am I trying to force open, when my part is to be clear, be kind and pray?"
+    ],
+    "pointsBn": [
+      "দ্বীনের কোনো কথা বুঝিয়ে বলার পর আমি কি দেখি মানুষটি বুঝল কি না, নাকি বলে ফেলেই দায়িত্ব শেষ মনে করি?",
+      "আমার কোন শব্দগুলো আমার সন্তান, মা-বাবা বা বন্ধুরা বোঝে না, অথচ মুখ ফুটে বলেও না?",
+      "আল্লাহর বার্তা আমার বোঝার ভাষাতেই আমার কাছে আছে। যতটুকু বুঝেছি, তা নিয়ে আমি কী করেছি?",
+      "কারও ভাষা বা উচ্চারণকে কি কখনো ছোট করে দেখেছি? কিংবা নিজের ভাষা নিয়ে লজ্জা পেয়েছি?",
+      "কার অন্তর আমি জোর করে খুলতে চাইছি, যেখানে আমার কাজ শুধু স্পষ্ট করে বলা, নরম থাকা আর দোয়া করা?"
+    ],
+    "lessonEn": "Pass on Allah's message in words the listener truly understands, then leave the heart to Him and ask Him to guide you both.",
+    "lessonBn": "আল্লাহর বার্তা এমন কথায় পৌঁছে দিন, যা শ্রোতা সত্যিই বোঝে। তারপর অন্তরের ভার আল্লাহর উপর ছেড়ে দিন, আর দুজনের জন্যই তাঁর কাছে হিদায়াত চান।"
   }
 };
 
