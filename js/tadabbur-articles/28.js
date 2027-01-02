@@ -2239,6 +2239,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "Turning His Face",
+          "bn": "মুখ ফেরালেন এক দিকে"
+        },
+        "p": [
+          {
+            "en": "Wa-lamma tawajjaha tilqa'a Madyan: and when he directed himself toward Madyan. In 28:21 Musa (AS) had left the city afraid, and that verse named no direction. Here the direction arrives. At-Tabari hears the word for face in the verb: when Musa set his face toward Madyan, going on to it, departing from Pharaoh's city and passing out of his authority. As-Sa'di keeps the same picture, a man making for Madyan with his face. Of the verse's eleven Arabic words, the first four do nothing but turn him.",
+            "bn": "ওয়া লাম্মা তাওয়াজ্জাহা তিলকাআ মাদইয়ান: আর যখন তিনি মাদইয়ানের দিকে মুখ ফেরালেন। ২৮:২১ আয়াতে মূসা (আঃ) ভয় নিয়ে শহর ছেড়েছিলেন, কোন দিকে যাচ্ছেন সে কথা সেখানে ছিল না। দিকটা জানা গেল এখানে এসে। ক্রিয়াটির ভেতরে তাবারী মুখ বা চেহারা শব্দটি শুনতে পান: মূসা যখন নিজের মুখ মাদইয়ানের দিকে করলেন, সেদিকে এগিয়ে চললেন, ফেরাউনের শহর ছেড়ে তার কর্তৃত্বের বাইরে বেরিয়ে গেলেন। সা'দীর কথাতেও একই ছবি, মুখ সামনে রেখে মাদইয়ানের দিকে চলেছেন এক মানুষ। আরবিতে আয়াতটি ১১ শব্দের, আর তার প্রথম চারটির কাজ শুধু তাঁকে ওই দিকে ফেরানো।"
+          },
+          {
+            "en": "Tilqa' means toward, at-Tabari says, and he shows how the Arabs use it. A man's house is tilqa' another's when it stands facing it, and a man does a thing min tilqa'i nafsihi when he does it from himself. Al-Baghawi repeats the example of the two houses and traces the word to liqa', meeting. He also quotes az-Zajjaj: Musa took the road that has Madyan before it. The word comes in only two other verses. In 7:47 eyes are turned toward the companions of the Fire, and in 10:15 the Prophet ﷺ is told to say that changing the Qur'an of his own accord is not his to do.",
+            "bn": "তাবারী বলেন, তিলকা মানে দিকে বা অভিমুখে। আরবরা শব্দটি কীভাবে ব্যবহার করে, তাও তিনি দেখান। একজনের বাড়ি আরেকজনের বাড়ির মুখোমুখি হলে বলা হয়, এ বাড়ি ও বাড়ির তিলকা। আবার কেউ নিজের থেকে কিছু করলে বলা হয়, সে তা করেছে মিন তিলকায়ি নাফসিহী। বাড়ির উদাহরণটি বাগাভীও দেন, আর বলেন শব্দটির মূল লিকা, অর্থাৎ সাক্ষাৎ। যাজ্জাজের কথাও তিনি আনেন: মাদইয়ান যে পথের সামনে, মূসা সেই পথ ধরলেন। কুরআনে শব্দটি আছে আর মাত্র দুটি আয়াতে। ৭:৪৭ আয়াতে চোখ ফেরানো হয় আগুনের অধিবাসীদের দিকে। আর ১০:১৫ আয়াতে নবী ﷺ-কে বলতে বলা হয়, নিজের থেকে কুরআন বদলে দেওয়া তাঁর কাজ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Distant Kin at Madyan",
+          "bn": "মাদইয়ানে দূরের আত্মীয়"
+        },
+        "p": [
+          {
+            "en": "Why Madyan, of all places? The verse does not say. Al-Qurtubi gives a reason, li-n-nasab, because of kinship. The people of Madyan were descended from Ibrahim (AS), and Musa (AS) was descended from Ya'qub son of Ishaq son of Ibrahim, peace be upon them all. Ma'arif al-Qur'an has the same thought but holds it more loosely: perhaps he decided to go toward Madyan because descendants of Ibrahim lived there and he was of that line too. Either way, a man who had lost his home was walking toward people he could still count as relatives.",
+            "bn": "এত জায়গা থাকতে মাদইয়ান কেন? আয়াত তা বলে না। কুরতুবী কারণ হিসেবে বলেন: লিন নাসাব, বংশের সম্পর্কের জন্য। মাদইয়ানের লোকেরা ইবরাহীম (আঃ)-এর বংশধর। আর মূসা (আঃ) ইয়াকূব (আঃ)-এর বংশধর, যাঁর পিতা ইসহাক (আঃ), পিতামহ ইবরাহীম (আঃ)। মাআরিফুল কুরআনেও একই ভাবনা আছে, তবে জোর কম: হয়তো তিনি মাদইয়ানের দিকে যাওয়ার সিদ্ধান্ত নিয়েছিলেন এ জন্য যে সেখানে ইবরাহীম (আঃ)-এর বংশধরেরা থাকত, আর তিনিও সেই বংশের। যেভাবেই ধরা হোক, ঘরহারা এক মানুষ চলেছেন এমন লোকদের দিকে, যাদের সঙ্গে অন্তত রক্তের একটা টান আছে।"
+          },
+          {
+            "en": "Several commentaries add something else about the place: Pharaoh did not rule it. As-Sa'di says Pharaoh had no dominion there, and Ma'arif al-Qur'an that it lay outside his empire. Al-Qurtubi notes that Madyan had another king. They mention this as a fact about the town, and do not say that Musa (AS) chose it for that reason. Still, the fear of 28:21 had a border, and he was walking toward it. How that safety was finally put into words for him belongs to 28:25, and the reflection on that verse tells it.",
+            "bn": "জায়গাটি নিয়ে কয়েকটি তাফসীর আরও একটি কথা বলে: সেখানে ফেরাউনের শাসন চলত না। সা'দী বলেন, ওখানে ফেরাউনের কোনো রাজত্ব ছিল না। মাআরিফুল কুরআন বলে, এলাকাটি তার সাম্রাজ্যের বাইরে। কুরতুবী জানান, মাদইয়ানের রাজা ছিল অন্য একজন। কথাটা তাঁরা বলেন শহরের পরিচয় হিসেবে। মূসা (আঃ) এ কারণেই জায়গাটি বেছে নিয়েছিলেন, এমন দাবি তাঁরা করেন না। তবু ২৮:২১ আয়াতের সেই ভয়ের একটা সীমানা ছিল, আর তিনি হেঁটে চলেছেন সেই সীমানার দিকে। নিরাপত্তার কথাটা তাঁকে শেষে কীভাবে শোনানো হলো, তা ২৮:২৫ আয়াতের বিষয়। সে আয়াতের আলোচনায় তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eight Days Between Two Verses",
+          "bn": "দুই আয়াতের মাঝে আট দিন"
+        },
+        "p": [
+          {
+            "en": "What was Madyan? Al-Baghawi and Ma'arif al-Qur'an say the town took its name from Madyan, a son of Ibrahim (AS). Qatada, in at-Tabari, calls it a water where the people of Shu'ayb (AS) lived, and at-Tabari says they were there at that time. As-Sa'di places it south of Palestine, and Ma'arif calls it a city of Sham. The reflection on 7:85 goes further into who its people were.",
+            "bn": "মাদইয়ান আসলে কী? বাগাভী ও মাআরিফুল কুরআন বলে, ইবরাহীম (আঃ)-এর এক ছেলের নাম ছিল মাদইয়ান, শহরের নাম তাঁর নামেই। তাবারীর বর্ণনায় কাতাদা একে বলেন একটি পানির জায়গা, যেখানে শু'আয়ব (আঃ)-এর জাতি বাস করত। তাবারীও বলেন, সে সময়ে তারা ওখানেই ছিল। সা'দীর মতে জায়গাটি ফিলিস্তিনের দক্ষিণে, আর মাআরিফুল কুরআনের ভাষায় তা শামের একটি শহর। সেখানকার মানুষের পরিচয় নিয়ে আরও কথা আছে ৭:৮৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The verse gives no distance, but the commentators do. Al-Baghawi, al-Qurtubi and Ma'arif al-Qur'an all say that Madyan was eight days from Egypt. At-Tabari has the same figure from Sa'id ibn Jubayr, who adds that people used to compare it to the road from Kufa to Basra. In 28:22 Musa (AS) turns toward Madyan, and the next verse opens with him already at its water. If the count is right, more than a week of travel lies between the two verses, and the Qur'an keeps one sentence from it.",
+            "bn": "আয়াত দূরত্ব বলে না, তাফসীরকারেরা বলেন। বাগাভী, কুরতুবী আর মাআরিফুল কুরআন তিন জায়গাতেই আছে, মিসর থেকে মাদইয়ান ৮ দিনের পথ। তাবারীতে একই হিসাব এসেছে সাঈদ ইবন জুবায়েরের কাছ থেকে। তিনি যোগ করেন, লোকে একে কুফা থেকে বসরার পথের সঙ্গে তুলনা করত। ২৮:২২ আয়াতে মূসা (আঃ) মাদইয়ানের দিকে ফিরলেন, আর পরের আয়াত শুরু হতেই তিনি সেখানকার পানির ধারে। হিসাবটা ঠিক হলে দুই আয়াতের মাঝখানে এক সপ্তাহেরও বেশি সময়ের সফর। সেই পুরো সময় থেকে কুরআন ধরে রেখেছে একটিমাত্র বাক্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Map but a Good Thought",
+          "bn": "পথ অচেনা, সম্বল সুধারণা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains why Musa (AS) spoke at all: he said this because he did not know the way there. Al-Baghawi gives the same reason. Then at-Tabari brings, with its chain, a saying of Ibn 'Abbas (RA) through Sa'id ibn Jubayr: Musa set out toward Madyan with no knowledge of the road except his good opinion of his Lord, for he said, perhaps my Lord will guide me to the even way. Where we would list a guide, a map or a landmark, Ibn 'Abbas lists a thought about Allah.",
+            "bn": "মূসা (আঃ) কথাটা কেন বললেন, তাবারী তা খুলে বলেন: সেখানে যাওয়ার পথ তাঁর জানা ছিল না। বাগাভীও একই কারণ দেন। এরপর তাবারী সনদসহ আনেন সাঈদ ইবন জুবায়েরের সূত্রে ইবন আব্বাস (রাঃ)-এর একটি কথা: মূসা মাদইয়ানের দিকে রওনা হলেন, পথ সম্পর্কে তাঁর কোনো জ্ঞান ছিল না, ছিল কেবল নিজের রবের ওপর সুধারণা। কেননা তিনি বলেছিলেন, আশা করি আমার রব আমাকে সোজা পথ দেখাবেন। পথের সম্বল গুনতে বসলে আমরা বলতাম পথপ্রদর্শক, মানচিত্র বা চেনা কোনো চিহ্নের কথা। ইবন আব্বাস (রাঃ) সেখানে রাখলেন আল্লাহর ব্যাপারে মনের একটা ধারণা।"
+          },
+          {
+            "en": "Al-Qurtubi draws the scene by counting what was missing. Musa (AS) had fled alone and afraid, with no provisions, no mount and no shoes. He saw the state he was in, his ignorance of the road and his empty hands, and he rested his affair on Allah with these words. Then al-Qurtubi adds a short sentence: this is the state of the mudtarr, the person driven to dire need. That is the word of 27:62, where Allah is the One who answers such a person when he calls, and the reflection there asks who the mudtarr is. Here we are shown one, on foot, with a single hope to speak.",
+            "bn": "কুরতুবী দৃশ্যটা আঁকেন যা যা ছিল না তার হিসাব দিয়ে। মূসা (আঃ) পালিয়ে এসেছেন একা, ভয় নিয়ে। সঙ্গে খাবার নেই, বাহন নেই, পায়ে জুতাও নেই। নিজের অবস্থা তিনি দেখলেন, দেখলেন পথ অজানা আর হাত খালি। তখন এই কথা বলে নিজের ব্যাপারটা আল্লাহর হাতে ছেড়ে দিলেন। এরপর কুরতুবী ছোট একটি বাক্য যোগ করেন: এ-ই হলো মুদতারের অবস্থা, অর্থাৎ যার আর কোনো উপায় নেই। শব্দটি ২৭:৬২ আয়াতের। সেখানে আল্লাহর পরিচয় দেওয়া হয়েছে এমন মানুষের ডাকে সাড়াদাতা হিসেবে, আর মুদতার কে, তা নিয়ে কথা আছে ওই আয়াতের আলোচনায়। এখানে তেমন একজনকে আমরা চোখের সামনে দেখি। তিনি পায়ে হেঁটে চলেছেন, মুখে একটিমাত্র আশার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hope Heard as Prayer",
+          "bn": "যে আশা দোয়া হয়ে পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "'Asa rabbi an yahdiyani: perhaps my Lord will guide me. In 28:21 he had asked outright, save me. This time there is no request in the wording, only a hope about what his Lord may do. Yet it has been heard as a prayer. Al-Baghawi goes on with the words, when he called, and Ma'arif al-Qur'an says that in his helplessness he turned to Allah, and that Allah accepted this prayer. As-Sa'di records the outcome in one line: so Allah guided him to the even way, and he reached Madyan. On such a reading, a hope spoken about Allah was received by Him as something asked.",
+            "bn": "আসা রাব্বী আন ইয়াহদিয়ানী: আশা করি আমার রব আমাকে পথ দেখাবেন। ২৮:২১ আয়াতে তিনি সরাসরি চেয়েছিলেন, আমাকে বাঁচাও। এবার কথার ভেতরে কোনো চাওয়া নেই, আছে শুধু আশা, তাঁর রব হয়তো কী করবেন। তবু একে দোয়া হিসেবেই শোনা হয়েছে। বাগাভী এরপরেই লেখেন, যখন তিনি দোয়া করলেন। মাআরিফুল কুরআন বলে, অসহায় অবস্থায় তিনি আল্লাহর দিকে ফিরলেন, আর আল্লাহ তাঁর এই দোয়া কবুল করলেন। ফলটা সা'দী জানান এক লাইনে: আল্লাহ তাঁকে সোজা পথ দেখালেন, আর তিনি মাদইয়ানে পৌঁছে গেলেন। এভাবে পড়লে দেখা যায়, আল্লাহকে নিয়ে মুখে বলা একটা আশাকেও আল্লাহ চাওয়া হিসেবে কবুল করেছেন।"
+          },
+          {
+            "en": "The words have close relatives in the Qur'an, though the comparison is this article's own and not the commentators'. In 18:24 the Prophet ﷺ is taught to say almost the same thing: perhaps my Lord will guide me to what is nearer than this to right conduct. Musa (AS) later comforts his people with 'asa rabbukum, perhaps your Lord, in 7:129. And in 26:62, with the sea before him and an army behind, he says that his Lord is with him and will guide him, and no perhaps is there. Nor was the earlier hope a doubt: Ibn 'Abbas (RA) called it a good opinion of his Lord.",
+            "bn": "কুরআনে এ কথার কাছাকাছি আরও কথা আছে। এখানে দেখা তাফসীরগুলো সেগুলো পাশাপাশি রাখে না, তুলনাটি এ আলোচনার নিজস্ব। ১৮:২৪ আয়াতে নবী ﷺ-কে প্রায় একই বাক্য শেখানো হয়: আশা করি আমার রব আমাকে এর চেয়েও সঠিক পথের কাছাকাছি কিছু দেখাবেন। ৭:১২৯ আয়াতে মূসা (আঃ) নিজেই পরে তাঁর জাতিকে সান্ত্বনা দেন আসা রাব্বুকুম বলে, অর্থাৎ আশা করা যায় তোমাদের রব। আর ২৬:৬২ আয়াতে, সামনে সাগর আর পেছনে সেনাদল নিয়ে তিনি বলেন, তাঁর রব তাঁর সঙ্গে আছেন, তিনি পথ দেখাবেন। সেখানে আর 'হয়তো' নেই। কথার ধরন আলাদা, কিন্তু আগের আশায় কোনো সন্দেহ ছিল না: ইবন আব্বাস (রাঃ) একে বলেছেন নিজের রবের ওপর সুধারণা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Makes the Way Even",
+          "bn": "পথ সোজা মানে কেমন পথ"
+        },
+        "p": [
+          {
+            "en": "Sawa'a s-sabil is what he hopes for. At-Tabari explains it as qasd as-sabil, the direct course of the road to Madyan: perhaps my Lord will make it clear to me. He then lists earlier voices whose wording runs close to his own. Mujahid says it is the road to Madyan, Qatada the direct course of the road, and al-Hasan the straight road. Al-Baghawi has the direct road to Madyan, the Muyassar the best road to it, and Ibn Kathir the straightest way. Most of these stay with the plain sense: a traveller wants the road that will bring him there.",
+            "bn": "তিনি আশা করছেন সাওয়াআস সাবীলের। তাবারী এর ব্যাখ্যা করেন কাসদুস সাবীল দিয়ে, অর্থাৎ মাদইয়ানে যাওয়ার সোজা রাস্তা: আশা করি আমার রব তা আমার কাছে স্পষ্ট করে দেবেন। এরপর তিনি আগের যুগের কয়েকজনের কথা আনেন, যা তাঁর নিজের কথার কাছাকাছি। মুজাহিদ বলেন, মাদইয়ানের রাস্তা। কাতাদা বলেন, সরাসরি রাস্তা। হাসান বলেন, সরল রাস্তা। বাগাভীর ভাষায় মাদইয়ানের সোজা রাস্তা, মুয়াসসারের ভাষায় সেখানে যাওয়ার সবচেয়ে ভালো রাস্তা, ইবন কাসীরের ভাষায় সবচেয়ে সোজা পথ। বেশির ভাগ ব্যাখ্যাই সরল অর্থে থাকে: একজন মুসাফির এমন রাস্তা চান, যা তাঁকে গন্তব্যে পৌঁছে দেবে।"
+          },
+          {
+            "en": "As-Sa'di gives the phrase its gentlest colour. Sawa' is the middle of the road, he says, and the road meant is the short one that brings a person there with ease and gentleness. Ibn Kathir finds ease even earlier, in the setting out: Musa (AS) took a broad, well-trodden road and was glad of it. A report from as-Suddi in at-Tabari has him instead among the small side tracks when help came. The verse settles neither picture. It lets us hear what he hoped for, and on as-Sa'di's reading a man alone on the road was allowed to hope for a road that would be easy on him.",
+            "bn": "কথাটির সবচেয়ে কোমল ব্যাখ্যা দেন সা'দী। তাঁর মতে সাওয়া মানে পথের মাঝখান, আর এখানে সেই সংক্ষিপ্ত পথের কথা, যা মানুষকে সহজে ও কোমলভাবে গন্তব্যে পৌঁছে দেয়। ইবন কাসীর সহজতা খুঁজে পান আরও আগে, রওনা হওয়ার মধ্যেই: মূসা (আঃ) চওড়া, চলাচলে পরিচিত এক রাস্তা ধরলেন, আর তাতে খুশি হলেন। তাবারীতে সুদ্দীর একটি বর্ণনায় আবার ছবিটা অন্য রকম, সাহায্য যখন এল তখন তিনি ছোট ছোট শাখা-পথে। আয়াত কোনো ছবিকেই চূড়ান্ত করে না। সে শুধু শোনায় তিনি কী আশা করেছিলেন। আর সা'দীর ব্যাখ্যা ধরলে, পথে একা এক মানুষ এমন পথেরও আশা করতে পারেন, যে পথে চলতে তাঁর কষ্ট কম হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "More Than the Road to Town",
+          "bn": "শহরের রাস্তার চেয়েও বেশি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir hears the answer reaching further than the request. Allah did that for him, he writes: He guided him to the straight path in this world and the next, and made him one who guides and is himself guided. The phrase has room for that; this observation is the article's own. In the five other verses where it stands, 2:108, 5:12, 5:60, 5:77 and 60:1, it is the way of faith, and each speaks of straying from it. Only here does someone hope to be led to it. In most glosses he meant the road to a town; Ibn Kathir sees him given the road of a whole life.",
+            "bn": "ইবন কাসীরের চোখে জবাবটা এসেছে চাওয়ার চেয়ে অনেক বড় হয়ে। তিনি লেখেন, আল্লাহ তাঁর জন্য তা-ই করলেন: দুনিয়া ও আখিরাতে তাঁকে সরল পথ দেখালেন, তাঁকে বানালেন এমন একজন, যিনি নিজে হেদায়েত পেয়েছেন আর অন্যকেও পথ দেখান। শব্দবন্ধটিতে এত বড় অর্থের জায়গা আছে, তবে এর পরের কথাটি এ আলোচনার নিজস্ব পর্যবেক্ষণ। এটি আরও পাঁচটি আয়াতে আছে: ২:১০৮, ৫:১২, ৫:৬০, ৫:৭৭ আর ৬০:১। প্রতিটিতে তা দ্বীনের পথ, আর কথাটা সে পথ থেকে সরে যাওয়ার। একমাত্র এখানেই একজন মানুষ সে পথ পাওয়ার আশা করছেন। বেশির ভাগ ব্যাখ্যায় তিনি চেয়েছিলেন এক শহরের রাস্তা। ইবন কাসীর দেখেন, তাঁকে দেওয়া হলো গোটা জীবনের পথ।"
+          },
+          {
+            "en": "None of the commentaries read here quotes a hadith of the Prophet ﷺ on this verse. One general narration, which is not about it, joins the same two meanings. In Sahih Muslim (2725) the Prophet ﷺ teaches 'Ali (RA) to ask Allah for guidance, and to keep in mind, while asking, being guided along a road; its wording is in the reflection on 26:78. In 20:10 Musa (AS) would again need the road, and hope to find guidance at a distant fire. Whoever asks in 1:6 to be guided to the straight path may bring both needs to those words.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতে নবী ﷺ-এর কোনো হাদীস উদ্ধৃত করে না। তবে একটি সাধারণ হাদীসে এই দুই অর্থ এক জায়গায় মেলে, যদিও তা এ আয়াত নিয়ে নয়। সহীহ মুসলিমে (২৭২৫) নবী ﷺ আলী (রাঃ)-কে আল্লাহর কাছে হেদায়েত চাইতে শেখান, আর বলেন, চাওয়ার সময় যেন রাস্তায় পথের দিশা পাওয়ার কথা মনে রাখেন। হাদীসটির ভাষ্য আছে ২৬:৭৮ আয়াতের আলোচনায়। এমন সাহায্যের দরকার মূসা (আঃ)-এর আবারও হয়েছিল। ২০:১০ আয়াতে দূরের এক আগুনের কাছে তিনি পথের সন্ধান পাওয়ার আশা করেছিলেন। ১:৬ আয়াতে যিনি সরল পথ চান, তিনি এই দুই প্রয়োজনই সে কথার ভেতরে রাখতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left Outside the Verse",
+          "bn": "আয়াতে যা বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "Reports tell how help came; the reflection on 28:21 has met one. As-Suddi, in at-Tabari, tells of an angel on a horse, a short spear in hand, who said follow me and led him to Madyan. Al-Qurtubi has a similar account from Abu Malik, and relays from Muqatil and as-Suddi that the angel was Jibril (AS), adding that Allah knows best. It is said the spear was given to Musa (AS) and became his staff, but al-Qurtubi calls another account more common and sounder: he took the staff in Madyan, for herding sheep. None of these is traced there to the Prophet ﷺ, and nothing here rests on them.",
+            "bn": "সাহায্য কীভাবে এল, তা নিয়ে তাফসীরে কিছু বর্ণনা আছে। একটির কথা ২৮:২১ আয়াতের আলোচনায় আগেই এসেছে। তাবারীতে সুদ্দী বলেন ঘোড়ায় চড়া এক ফেরেশতার কথা, যাঁর হাতে ছিল ছোট একটি বর্শা। তিনি বললেন, আমার পেছনে এসো, আর তাঁকে মাদইয়ানে পৌঁছে দিলেন। কুরতুবী আবু মালিক থেকে কাছাকাছি একটি বর্ণনা আনেন। মুকাতিল ও সুদ্দী থেকে তিনি জানান, ফেরেশতা ছিলেন জিবরীল (আঃ), আর সঙ্গে যোগ করেন, আল্লাহই ভালো জানেন। এমনও বলা হয়, সেই বর্শা মূসা (আঃ)-কে দেওয়া হয়েছিল, আর সেটাই হয় তাঁর লাঠি। তবে কুরতুবীর মতে অন্য বর্ণনাটি বেশি প্রচলিত ও বেশি সঠিক: লাঠিটি তিনি নিয়েছিলেন মাদইয়ানে, ভেড়া চরানোর জন্য। এসব বর্ণনার কোনোটিই সেখানে নবী ﷺ পর্যন্ত পৌঁছায় না, আর এ আলোচনার কোনো কথাও এগুলোর ওপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "Other reports describe the hardship of the journey: bare feet, and the leaves of trees for food. At-Tabari has them from Sa'id ibn Jubayr, and al-Qurtubi introduces his with it is narrated. The reflection on 28:24 follows them in more detail. Al-Baghawi and Ma'arif al-Qur'an add a remark from Ibn 'Abbas (RA), that this was the first trial Allah gave Musa (AS). The verse itself says nothing about hunger or feet. Out of everything that could have been told about those days, the Qur'an chose to tell us what he hoped.",
+            "bn": "অন্য কিছু বর্ণনায় আছে সফরের কষ্টের কথা: খালি পা, আর খাবার বলতে গাছের পাতা। তাবারী এগুলো আনেন সাঈদ ইবন জুবায়ের থেকে। কুরতুবী নিজের বর্ণনাটি শুরু করেন 'বর্ণিত আছে' বলে। ২৮:২৪ আয়াতের আলোচনায় এ নিয়ে আরও বিস্তারিত আছে। বাগাভী ও মাআরিফুল কুরআন ইবন আব্বাস (রাঃ)-এর একটি মন্তব্য যোগ করে: আল্লাহর পক্ষ থেকে মূসা (আঃ)-এর এটাই প্রথম পরীক্ষা। আয়াত নিজে ক্ষুধা বা পায়ের কথা কিছু বলে না। ওই দিনগুলোর এত কিছুর মধ্যে কুরআন আমাদের জানাল তিনি কী আশা করেছিলেন, সেটুকুই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Those Who Had to Leave",
+          "bn": "যাদের ঘর ছাড়তে হয়েছে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an says something here that many people need to hear. The fear that made Musa (AS) leave was natural, and it did not conflict with prophethood or with trust in Allah. If you have had to leave a home, being afraid does not by itself mean your faith failed you. The verse makes no promise that every road will be short or every border open. It also describes one flight from one ruler, and it licenses nothing against any living person or community, in Egypt, in the land of Madyan or anywhere else. What it offers is company: a prophet has walked such a road.",
+            "bn": "মাআরিফুল কুরআন এখানে এমন একটা কথা বলে, যা অনেকেরই শোনা দরকার। যে ভয়ে মূসা (আঃ) দেশ ছাড়লেন তা স্বাভাবিক ভয়। নবুয়তের সঙ্গে তার কোনো বিরোধ নেই, আল্লাহর ওপর ভরসার সঙ্গেও না। আপনাকে যদি কখনো ঘর ছাড়তে হয়ে থাকে, তবে ভয় পেয়েছিলেন বলেই আপনার ঈমান দুর্বল ছিল, এমন নয়। সব পথ ছোট হবে, সব সীমান্ত খোলা থাকবে, এমন কথা আয়াত দেয় না। এখানে বলা হয়েছে এক শাসকের হাত থেকে একজনের সরে যাওয়ার ঘটনা। মিসরে হোক, মাদইয়ানের মাটিতে হোক বা অন্য কোথাও, আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। আয়াত যা দেয় তা হলো সঙ্গ: এমন পথে একজন নবীও হেঁটেছেন।"
+          },
+          {
+            "en": "The rest of us can learn how he did it. He knew where he was going and not how to get there, so he used what he had. He turned his face, began to walk, and said what he hoped from his Lord. Our own uncertain roads come in many kinds: a job that ended, a diagnosis, a decision nobody else can make. The next step is usually known, even when the tenth is not. Take it, and say his sentence. And if today you are the one already settled, remember that someone may be arriving tired at your well, still looking for the even way.",
+            "bn": "বাকিরা শিখতে পারি তিনি কাজটা কীভাবে করলেন। কোন দিকে যাবেন তা জানতেন, কোন পথে যাবেন তা জানতেন না। যেটুকু হাতে ছিল তা-ই কাজে লাগালেন। মুখ ফেরালেন, হাঁটা ধরলেন, আর নিজের রবের কাছ থেকে কী আশা করেন তা মুখে বললেন। আমাদের অনিশ্চিত পথ নানা রকমের: চলে যাওয়া চাকরি, ডাক্তারের রিপোর্ট, এমন সিদ্ধান্ত যা অন্য কেউ নিয়ে দেবে না। দশ নম্বর পা কোথায় পড়বে তা জানা না থাকলেও পরের পা-টা সাধারণত জানা থাকে। সেটা ফেলুন, আর তাঁর কথাটা বলুন। আর আজ যদি আপনি থিতু মানুষদের একজন হন, মনে রাখবেন, ক্লান্ত কেউ হয়তো এই মুহূর্তে আপনার কুয়ার ধারে এসে পৌঁছাচ্ছে, এখনো সোজা পথটা খুঁজছে।"
+          }
+        ]
+      }
+    ]
+  },
   "28:23": {
     "sections": [
       {

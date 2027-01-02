@@ -79661,6 +79661,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Believe in Allah and His Messenger, give the Messenger ﷺ his support and honour, and keep the morning and the evening for glorifying Allah alone.",
     "lessonBn": "আল্লাহ ও তাঁর রাসূলের প্রতি ঈমান আনুন, রাসূল ﷺ-কে তাঁর প্রাপ্য সহযোগিতা ও সম্মান দিন, আর সকাল-সন্ধ্যা রাখুন শুধু আল্লাহর তাসবীহের জন্য।"
+  },
+  "28:22": {
+    "reflectionEn": "He knew the name of the place, and not the way to it. Musa (AS) had left the city where he was raised, and now he turned his face toward Madyan. The verse gives him one sentence to carry: perhaps my Lord will guide me to the even way. He does not wait until every turn is clear, and he does not pretend that it is. He starts, and he hopes, and the One he hopes in is his own Lord. Many people have had to leave a home with a direction and no map, and this verse is gentle company for them. When the road ahead of me is unclear, can I take the step I do know, and think well of my Lord about the rest?",
+    "reflectionBn": "জায়গাটার নাম তাঁর জানা ছিল, সেখানে যাওয়ার পথ জানা ছিল না। যে শহরে বড় হয়েছেন, মূসা (আঃ) তা ছেড়ে এসেছেন। এবার মুখ ফেরালেন মাদইয়ানের দিকে। পথের সম্বল হিসেবে আয়াত তাঁর মুখে দিয়েছে একটিমাত্র বাক্য: আশা করি আমার রব আমাকে সোজা পথ দেখাবেন। কোথায় কোন বাঁক, সব জেনে তবে পা বাড়াবেন, এমন অপেক্ষা তিনি করেননি। সব জানেন, এমন ভানও করেননি। হাঁটা শুরু করেছেন, আর আশা রেখেছেন নিজের রবের ওপর। কত মানুষকেই তো এভাবে ঘর ছাড়তে হয়েছে, দিক জানা আছে অথচ পথ অজানা। এ আয়াত তাদের পাশে নরম হয়ে বসে। আমার সামনের পথ যখন ঝাপসা, তখন যে পা-টুকু ফেলতে জানি তা কি ফেলতে পারি, আর বাকি পথের ব্যাপারে আমার রবের ওপর ভালো ধারণা রাখতে পারি?",
+    "pointsEn": [
+      "Which step do I already know I should take, while I keep waiting for the whole road to become clear?",
+      "When I do not know what comes next, what do I find myself expecting from my Lord?",
+      "Do I ask Allah for guidance in plain, practical things, such as a journey, a move or a decision, or only in matters I call religious?",
+      "Who around me has had to leave a home behind, and what would make their road a little gentler?",
+      "Can I admit that I do not know the way, without shame, and still keep walking?"
+    ],
+    "pointsBn": [
+      "কোন পদক্ষেপটা নেওয়া দরকার তা আমি জানি, তবু পুরো পথ পরিষ্কার হওয়ার অপেক্ষায় বসে আছি?",
+      "সামনে কী আছে জানি না, এমন সময়ে আমার রবের কাছ থেকে আমি মনে মনে কী আশা করি?",
+      "সফর, বাসা বদল বা কোনো সিদ্ধান্তের মতো রোজকার ব্যাপারেও কি আল্লাহর কাছে পথ চাই, নাকি শুধু যেগুলোকে দ্বীনি বিষয় ভাবি সেগুলোতেই?",
+      "আমার আশপাশে কাকে ঘর ছেড়ে আসতে হয়েছে? কী করলে তার পথটা একটু সহজ হয়?",
+      "পথ জানি না, এ কথা কি লজ্জা না পেয়ে মেনে নিতে পারি, আর তারপরও হাঁটা চালিয়ে যেতে পারি?"
+    ],
+    "lessonEn": "Take the step you know, admit what you do not know, and meet the rest of the road with a good thought of your Lord.",
+    "lessonBn": "যেটুকু জানেন সেই পা ফেলুন, যা জানেন না তা মেনে নিন, আর বাকি পথটুকু পাড়ি দিন আপনার রবের ওপর ভালো ধারণা রেখে।"
   }
 };
 
