@@ -7531,6 +7531,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:75": {
+    "sections": [
+      {
+        "h": {
+          "en": "Questioned by Name",
+          "bn": "নাম ধরে জিজ্ঞাসা"
+        },
+        "p": [
+          {
+            "en": "Qala ya Iblisu ma mana'aka an tasjuda li-ma khalaqtu bi-yadayya, a-stakbarta am kunta mina l-'alin: He said, O Iblis, what prevented you from prostrating to what I created with My two hands? Were you arrogant, or were you among the exalted? In 38:74 the refusal was described. Here it is questioned. After the single word qala come thirteen words, all of them put to Iblis by name, and they hold two questions: what stopped you, and which of these two was it? His reply is in 38:76, which has its own reflection. The question is for one named being; it licenses nothing against any living person or community.",
+            "bn": "কালা ইয়া ইবলীসু মা মানাআকা আন তাসজুদা লিমা খালাকতু বিইয়াদাইয়্যা, আসতাকবারতা আম কুনতা মিনাল আলীন: তিনি বললেন, হে ইবলীস, আমি যাকে নিজের দুই হাতে সৃষ্টি করেছি, তাকে সাজদা করতে কিসে তোমাকে বাধা দিল? তুমি কি অহংকার করলে, নাকি তুমি উঁচুদের একজন ছিলে? ৩৮:৭৪ আয়াতে ছিল তার অস্বীকারের বর্ণনা। এখানে সেই অস্বীকার নিয়ে প্রশ্ন। 'কালা' শব্দটির পরে তেরোটি শব্দ, সবই ইবলীসকে নাম ধরে বলা। তাতে আছে দুটি প্রশ্ন: কিসে আটকাল, আর এ দুইয়ের কোনটা? তার জবাব আছে ৩৮:৭৬ আয়াতে, সেই আয়াতের আলাদা আলোচনা আছে। প্রশ্নটা নাম ধরে একজনকেই। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এতে কোনো অনুমতি নেই।"
+          },
+          {
+            "en": "Two other surahs carry the same question, each from its own side. In 7:12 it leans on the order: when I commanded you. In 15:32 it leans on the company he left: you are not with those who prostrate. Here it leans on the one he would not bow to, described by how he was made. The reflections on 7:12 and 15:31 follow those two; the comparison is this article's own. On the opening words, at-Tabari glosses simply ayyu shay'in, what thing prevented you, and al-Qurtubi explains prevented as turned you away and held you back.",
+            "bn": "একই প্রশ্ন আরও দুই সূরায় আছে, প্রতিবার আলাদা দিক থেকে। ৭:১২ আয়াতে জোরটা হুকুমের উপর: আমি যখন তোমাকে আদেশ করেছিলাম। ১৫:৩২ আয়াতে জোরটা সেই দলের উপর, যাদের সে ছেড়ে গেল: তুমি সাজদাকারীদের সঙ্গে নেই। আর এখানে জোরটা তাঁর উপর, যাঁকে সে সাজদা করতে চায়নি। কীভাবে তাঁকে সৃষ্টি করা হয়েছে, সে কথা বলেই তাঁর পরিচয় দেওয়া হলো। ওই দুই প্রশ্নের কথা আছে ৭:১২ ও ১৫:৩১ আয়াতের আলোচনায়। তুলনাটুকু এ লেখার নিজের। প্রশ্নের শুরুটা তাবারী বোঝান সহজ কথায়: আইয়্যু শাইইন, কোন জিনিস তোমাকে বাধা দিল। কুরতুবী বলেন, বাধা দেওয়া মানে ফিরিয়ে দেওয়া, আটকে রাখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari States It Plainly",
+          "bn": "তাবারী যতটুকু বলেন"
+        },
+        "p": [
+          {
+            "en": "Li-ma khalaqtu bi-yadayya: to what I created with My two hands. At-Tabari adds very little here. He paraphrases the clause as li-khalqi yadayya, to the creation of My two hands, and then writes one sentence: yukhbiru ta'ala dhikruhu bi-dhalika annahu khalaqa Adama bi-yadayhi, by this He, exalted is His mention, tells us that He created Adam with His two hands. He does not exchange the word for another, and he does not say how. He states what the clause states, and then brings a report in support of it.",
+            "bn": "লিমা খালাকতু বিইয়াদাইয়্যা: আমি যাকে নিজের দুই হাতে সৃষ্টি করেছি। তাবারী এখানে খুব অল্প কথা যোগ করেন। বাক্যাংশটিকে তিনি নিজের ভাষায় বলেন লিখালকি ইয়াদাইয়্যা, আমার দুই হাতের সৃষ্টিকে। তারপর একটিমাত্র বাক্য লেখেন: ইউখবিরু তাআলা যিকরুহু বিযালিকা আন্নাহু খালাকা আদামা বিইয়াদাইহি, এর মাধ্যমে আল্লাহ তাআলা জানাচ্ছেন যে তিনি আদমকে তাঁর দুই হাতে সৃষ্টি করেছেন। শব্দটির জায়গায় তিনি অন্য শব্দ বসান না, কীভাবে তা-ও বলেন না। আয়াত যা বলে তিনি তা-ই বলেন, তারপর তার সমর্থনে একটি বর্ণনা আনেন।"
+          },
+          {
+            "en": "The report reaches him through Mujahid, from Ibn 'Umar (RA). It names Adam (AS) among four that Allah created with His hand; the others are the Throne, 'Adn and the Pen. Then, it says, He said to every thing Be, and it was. These are a Companion's words, not raised to the Prophet ﷺ, and at-Tabari says nothing about the strength of the chain. 'Adn is a garden; the reflection on 23:11 has a saying of Mujahid's about it. At-Tabari adds no explanation to the report, and this article adds none either.",
+            "bn": "বর্ণনাটি তাঁর কাছে পৌঁছেছে মুজাহিদ হয়ে, ইবন উমর (রাঃ) থেকে। তাতে আছে, আল্লাহ চারটি সৃষ্টিকে নিজের হাতে সৃষ্টি করেছেন। আদম (আঃ) তাদের একজন, অন্যগুলো আরশ, আদন ও কলম। তারপর তিনি প্রতিটি জিনিসকে বলেছেন 'হও', আর তা হয়ে গেছে। কথাগুলো একজন সাহাবীর, নবী ﷺ-এর বাণী হিসেবে বর্ণিত নয়। সনদ কতটা মজবুত, তাবারী সে বিষয়ে কিছু বলেননি। আদন এক জান্নাতের নাম, ২৩:১১ আয়াতের আলোচনায় এ নিয়ে মুজাহিদের একটি কথা আছে। বর্ণনাটির কোনো ব্যাখ্যা তাবারী দেননি, এ লেখাও দিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Honour Inside the Question",
+          "bn": "প্রশ্নের ভেতরেই এক সম্মান"
+        },
+        "p": [
+          {
+            "en": "Several commentators hear honour in the clause. As-Sa'di unfolds it with three verbs: sharraftuhu wa-karramtuhu wa-khtasastuhu, I ennobled him, honoured him and singled him out with this distinction, by which he is set apart from the rest of creation. That, he adds, calls for not being arrogant towards him. The Muyassar words it in the same spirit: him whom I honoured, and so created with My two hands. The Jalalayn, in its published English, says of the clause: \"This in itself is an honour for Adam\". So the question already holds the reason why refusing him was wrong.",
+            "bn": "কয়েকজন তাফসীরকার এই বাক্যাংশে সম্মানের কথা শোনেন। সা'দী তা খুলে বলেন তিনটি ক্রিয়ায়: শাররাফতুহু ওয়া কাররামতুহু ওয়াখতাসাসতুহু, আমি তাকে মর্যাদা দিয়েছি, সম্মানিত করেছি, আর এই বিশেষত্ব দিয়ে বেছে নিয়েছি, যা তাকে বাকি সৃষ্টি থেকে আলাদা করে। এরপর যোগ করেন, এর দাবি হলো তার সামনে অহংকার না করা। মুয়াসসারের ভাষাও এমন: যাকে আমি সম্মান দিয়েছি, তাই নিজের দুই হাতে সৃষ্টি করেছি। জালালাইনের প্রকাশিত ইংরেজি অনুবাদে এই বাক্যাংশ নিয়ে বলা হয়েছে, এটাই আদমের জন্য এক সম্মান। তাঁকে সাজদা না করা কেন অন্যায় ছিল, সেই কারণ তাই প্রশ্নের ভেতরেই আছে।"
+          },
+          {
+            "en": "Al-Qurtubi explains how the honour works. Allah attached Adam's (AS) creation to Himself takriman lahu, to honour him, although He is the Creator of everything, just as He attached to Himself the Spirit, the House, the she-camel and the mosques. He gives no references; the Qur'an has My Spirit in 38:72, My House in 22:26, the she-camel of Allah in 7:73, and the mosques are for Allah in 72:18. Ma'arif al-Qur'an makes the same point with the Ka'bah and the she-camel. To this article, the list suggests that the honour comes from Whose a thing is said to be, not from its material.",
+            "bn": "সম্মানটা কীভাবে আসে, কুরতুবী তা বুঝিয়ে দেন। আল্লাহ সবকিছুরই স্রষ্টা, তবু আদম (আঃ)-এর সৃষ্টিকে তিনি নিজের সঙ্গে জুড়ে বলেছেন তাকরীমান লাহু, তাঁকে সম্মান দিতে। একইভাবে তিনি নিজের সঙ্গে জুড়েছেন রূহ, ঘর, উটনী আর মসজিদকে। কুরতুবী আয়াত নম্বর দেননি। কুরআনে 'আমার রূহ' আছে ৩৮:৭২ আয়াতে, 'আমার ঘর' ২২:২৬ আয়াতে, 'আল্লাহর উটনী' ৭:৭৩ আয়াতে, আর 'মসজিদগুলো আল্লাহর' ৭২:১৮ আয়াতে। মাআরিফুল কুরআন একই কথা বলে কাবা আর উটনীর উদাহরণে। তালিকাটা দেখে এ লেখার মনে হয়, সম্মানটা আসে জিনিসটাকে কার বলা হচ্ছে তা থেকে, তার উপাদান থেকে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word Stands, Without Likeness",
+          "bn": "শব্দটি আছে, তাঁর তুলনা নেই"
+        },
+        "p": [
+          {
+            "en": "How is the word hands to be understood? One verse stands over every answer: nothing is like Him (42:11). Beyond that the commentaries read here differ, so each is reported under its holder. The Muyassar ends its note by saying that the verse affirms the attribute of two hands for Allah, 'ala l-wajhi l-la'iqi bihi, in the manner that befits Him. Tantawi describes the way of the early generations: when Allah describes Himself with the hand, in the singular or otherwise, it is established for Him in the manner that befits His perfection, while He is far above any likeness to created things.",
+            "bn": "'হাত' শব্দটি তাহলে কীভাবে বুঝতে হবে? সব উত্তরের উপরে আছে একটি আয়াত: তাঁর মতো কিছুই নেই (৪২:১১)। এর পরে এখানে পড়া তাফসীরগুলোর উত্তর আলাদা, তাই প্রতিটি মত তার বক্তার নামেই রাখা হলো। মুয়াসসার শেষে বলে, এ আয়াত আল্লাহর জন্য দুই হাতের গুণ সাব্যস্ত করে, আলাল ওয়াজহিল লাইকি বিহী, যেভাবে তাঁর শানের উপযুক্ত সেভাবে। তানতাবী প্রাথমিক যুগের আলেমদের পথটা তুলে ধরেন: আল্লাহ যখন হাত শব্দে নিজের বর্ণনা দেন, একবচনে হোক বা অন্যভাবে, তা তাঁর জন্য সাব্যস্ত, তাঁর পূর্ণতার সঙ্গে যেমন মানায় তেমনভাবে। আর সৃষ্টির সঙ্গে যেকোনো মিল থেকে তিনি পবিত্র।"
+          },
+          {
+            "en": "Al-Qurtubi records this among the views, without naming who held it: the word does not carry the sense of favour, strength or power; the two are attributes among the attributes of His essence. In the English Ma'arif al-Qur'an, a note signed by Muhammad Taqi Usmani reports a view close to it, also without names: the word, when used for Allah, does not refer to a limb like a human hand; it is an attribute of His, and its exact nature is unknown. The note sets this beside Ma'arif's own reading, which comes below.",
+            "bn": "কুরতুবী এই মতটিও উল্লেখ করেন, তবে কার মত তা বলেন না: শব্দটি এখানে নেয়ামত, শক্তি বা ক্ষমতার অর্থে নয়; এ দুটি তাঁর সত্তার গুণাবলিরই দুটি গুণ। মাআরিফুল কুরআনের ইংরেজি সংস্করণে মুহাম্মাদ তাকী উসমানীর স্বাক্ষর করা একটি টীকা আছে। সেখানে এর কাছাকাছি একটি মতের কথা এসেছে, সেটাও কারও নাম ছাড়া: আল্লাহর ক্ষেত্রে শব্দটি মানুষের হাতের মতো কোনো অঙ্গ বোঝায় না। এ তাঁর এক গুণ, যার প্রকৃত স্বরূপ অজানা। টীকাটি এই মতকে রাখে মাআরিফের নিজের ব্যাখ্যার পাশে, যা নিচে আসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Power, Emphasis, or Silence",
+          "bn": "ক্ষমতা, জোর, নাকি নীরবতা"
+        },
+        "p": [
+          {
+            "en": "Others explain the word by what it conveys. Al-Qurtubi himself begins this way: people were addressed in terms they know from their own dealings, and among creatures, he says, a chief does not take up a thing with his own hand except to honour it; the hand is mentioned here in that sense. Then he relays other views. Mujahid takes the word as emphasis, its sense being what I Myself created. Some took it as power, since Arabs say of a matter beyond them, I have no hand for this. Some understood: what I created without any intermediary.",
+            "bn": "অন্যরা শব্দটি বোঝান তার বক্তব্য দিয়ে। কুরতুবী নিজে শুরু করেন এভাবেই: মানুষ নিজেদের লেনদেনে যা চেনে, সেই ভাষাতেই তাদের সঙ্গে কথা বলা হয়েছে। তিনি বলেন, সৃষ্টির মধ্যে কোনো নেতা সম্মান দেখানোর জন্য ছাড়া কোনো কাজে নিজে হাত লাগায় না, আর এখানে হাতের উল্লেখ সেই অর্থেই। তারপর তিনি অন্য মতগুলো আনেন। মুজাহিদের মতে শব্দটি জোর বোঝাতে, অর্থ: যাকে আমি নিজে সৃষ্টি করেছি। কেউ অর্থ করেছেন ক্ষমতা, কারণ সাধ্যের বাইরের কাজ নিয়ে আরবরা বলে, এতে আমার হাত নেই, মানে এ আমার সাধ্যে নেই। কেউ বুঝেছেন, যাকে আমি কোনো মাধ্যম ছাড়াই সৃষ্টি করেছি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads power, comparing 2:237, in whose hand is the marriage tie, and gives its reason: Allah is free of any need for a body or limbs. Everything is made by His power, it adds, so linking Adam's (AS) creation to Himself brings out his distinction. The signed note says this reading follows some theologians, and mentions a third view, of some elders who stay silent and leave the exact meaning to Allah. Tantawi reports power or favour as the explanation of later scholars, the dual adding emphasis. This article does not rule between them. None of them, as reported here, likens Allah to His creation.",
+            "bn": "মাআরিফুল কুরআন অর্থ করে ক্ষমতা, মিলিয়ে দেখায় ২:২৩৭ আয়াতের সঙ্গে: যার হাতে বিয়ের বন্ধন। কারণও বলে, দেহ বা অঙ্গের কোনো প্রয়োজন আল্লাহর নেই। সবকিছুই তো তাঁর ক্ষমতায় সৃষ্টি, তাই আদম (আঃ)-এর সৃষ্টিকে নিজের সঙ্গে জুড়ে বলায় তাঁর বিশেষ মর্যাদা ফুটে ওঠে। স্বাক্ষর করা টীকাটি জানায়, এ ব্যাখ্যা কিছু ধর্মতাত্ত্বিকের পথ ধরে। সেখানে তৃতীয় এক মতের কথাও আছে: কিছু বুযুর্গ এ নিয়ে চুপ থাকেন, আর সঠিক অর্থ আল্লাহর উপর ছেড়ে দেন। তানতাবী জানান, পরবর্তী আলেমরা ব্যাখ্যা করেছেন ক্ষমতা বা নেয়ামত দিয়ে, আর দ্বিবচন তাতে জোর বাড়ায়। এর কোনটি ঠিক, এ লেখা সে রায় দেয় না। এখানে যেভাবে মতগুলো এসেছে, তার কোনোটিই আল্লাহকে সৃষ্টির মতো বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pride New, or Pride Old",
+          "bn": "অহংকার নতুন, নাকি পুরোনো"
+        },
+        "p": [
+          {
+            "en": "A-stakbarta am kunta mina l-'alin. At-Tabari, al-Qurtubi and al-Baghawi all explain al-'alin, the exalted, as the arrogant; al-Qurtubi adds, towards your Lord. If both halves speak of pride, what sets them apart? At-Tabari's answer is time. Did you hold yourself too great to prostrate to Adam, and leave it out of arrogance towards him, when you had not been one of the arrogant and exalted before? Or were you like that already, dha 'uluwwin wa-takabburin 'ala rabbik, one of height and arrogance towards your Lord? The first would be a pride born that day, the second a pride that day brought into view.",
+            "bn": "আসতাকবারতা আম কুনতা মিনাল আলীন। আলীন মানে উঁচুরা। তাবারী, কুরতুবী আর বাগাভী তিনজনই এর অর্থ করেন অহংকারী; কুরতুবী যোগ করেন, তোমার রবের সামনে। দুই ভাগেই যদি অহংকারের কথা থাকে, তবে তফাত কোথায়? তাবারীর উত্তর, সময়ে। তুমি কি আদমকে সাজদা করার চেয়ে নিজেকে বড় ভাবলে, তার উপর অহংকার করে সাজদা ছেড়ে দিলে, অথচ এর আগে অহংকারী উঁচুদের একজন ছিলে না? নাকি আগে থেকেই এমন ছিলে, যা উলুওয়্যিন ওয়া তাকাব্বুরিন আলা রাব্বিক, নিজের রবের সামনে উদ্ধত ও অহংকারী? প্রথমটা হলে অহংকারের জন্ম সেদিনই। দ্বিতীয়টা হলে সেদিন শুধু তা প্রকাশ পেল।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi draw the line elsewhere, at company: were you arrogant by yourself when you refused, or did you belong to people who are arrogant, and so refuse as one of them? The Muyassar divides by direction: arrogant over Adam (AS), or arrogant towards your Lord. Tantawi asks about grounds: was it arrogance with nothing to call for it, or were you one of those who rose above others without right? New or old, alone or in company, towards a creature or the Creator: on this verse, none of them says which was true of Iblis.",
+            "bn": "কুরতুবী আর বাগাভী রেখাটা টানেন অন্য জায়গায়, সঙ্গীর প্রশ্নে। সাজদা করতে অস্বীকার করার সময় তুমি কি একাই অহংকার করেছিলে? নাকি তুমি অহংকারী এক দলের লোক, তাদের একজন বলেই অহংকার করলে? মুয়াসসার ভাগ করে দিক ধরে: অহংকার আদম (আঃ)-এর উপর, নাকি নিজের রবের উপর। তানতাবীর প্রশ্ন ভিত্তি নিয়ে: এ কি এমন অহংকার যার কোনো কারণই ছিল না, নাকি তুমি তাদের একজন, যারা হক ছাড়াই অন্যের উপরে উঠে বসে? নতুন না পুরোনো, একা না দলে, সৃষ্টির উপর না স্রষ্টার উপর: ইবলীসের বেলায় কোনটা সত্যি, এ আয়াতে তাঁরা কেউ তা বলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Both Choices Name the Fault",
+          "bn": "দুই বিকল্পেই দোষের নাম"
+        },
+        "p": [
+          {
+            "en": "What kind of question is this? Al-Qurtubi calls it taqrir wa-tawbikh, a question that brings the fault home and rebukes. Al-Baghawi says tawbikh wa-inkar, rebuke and disapproval, and Tantawi uses the same pair. As-Sa'di introduces the words as spoken muwabbikhan wa-mu'atiban, rebuking and reproaching. So the commentators who describe the tone hear no request for information in it, and the reflection on 7:12 reports the same of the question there. It is asked by the One who already knows. What it does is set in front of Iblis what he has done.",
+            "bn": "এ কেমন প্রশ্ন? কুরতুবী বলেন তাকরীর ওয়া তাওবীখ, দোষটা মেনে নিতে বাধ্য করা আর তিরস্কার করা। বাগাভীর ভাষায় তাওবীখ ওয়া ইনকার, তিরস্কার আর আপত্তি। তানতাবীও এই জোড়া শব্দই ব্যবহার করেন। সা'দী কথাগুলোর আগে লেখেন মুওয়াব্বিখান ওয়া মুআতিবান, তিরস্কার আর ভর্ৎসনা করে। যাঁরা প্রশ্নের সুরটা ধরিয়ে দেন, তাঁরা তাই এতে কিছু জানতে চাওয়া শোনেন না। ৭:১২ আয়াতের প্রশ্ন নিয়েও একই কথা আছে সেই আয়াতের আলোচনায়। যিনি প্রশ্ন করছেন, তিনি আগে থেকেই জানেন। ইবলীস কী করেছে, প্রশ্নটা তা-ই তার সামনে তুলে ধরে।"
+          },
+          {
+            "en": "One more thing can be seen in the wording, and this is the article's own observation. Two possibilities are offered, and each is a form of pride. Nothing is said of not hearing, not understanding or not being able. The reply in 38:76 pleads none of these, and the reflection on 7:12 notes the same silence in the same reply. The two words, arrogance and being exalted, meet again in 23:46, about Pharaoh and his court, and the reflection there takes up the echo. There they stand side by side as a description. Here they are still a question.",
+            "bn": "শব্দগুলোর দিকে তাকালে আরও একটা জিনিস চোখে পড়ে। এটি এ লেখার নিজের পর্যবেক্ষণ। সামনে রাখা হয়েছে দুটি সম্ভাবনা, দুটিই অহংকারের রূপ। শুনতে না পাওয়া, বুঝতে না পারা বা সাধ্যে না কুলানোর কথা সেখানে নেই। ৩৮:৭৬ আয়াতের জবাবে সে এর একটিও তোলে না। একই জবাবে একই নীরবতার কথা আছে ৭:১২ আয়াতের আলোচনায়ও। অহংকার আর উঁচু হওয়া, এই দুই শব্দ আবার একসঙ্গে আসে ২৩:৪৬ আয়াতে, ফেরাউন আর তার দরবার প্রসঙ্গে। সেই আয়াতের আলোচনায় এই মিলের কথা আছে। সেখানে শব্দ দুটি পাশাপাশি বসে বর্ণনা হয়ে। এখানে তা এখনো প্রশ্ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Others Say to Adam",
+          "bn": "আদমকে অন্যরা যা বলেন"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse. Two general narrations, though, put its clause in other mouths. In the long hadith of intercession, people in distress on the Day of Resurrection come to Adam (AS) and recall what he was given: Allah created him with His hand and had the angels prostrate to him. Al-Bukhari records it from Abu Hurayra (RA) (4712); its wording is in the reflection on 15:29, and a telling from Anas (RA) is in the one on 2:30.",
+            "bn": "এখানে পড়া কোনো তাফসীরই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি। তবে সাধারণ দুটি বর্ণনায় এই বাক্যাংশের কথাটা শোনা যায় অন্যদের মুখে। শাফায়াতের দীর্ঘ হাদীসে কিয়ামতের দিন বিপদে পড়া মানুষ আদম (আঃ)-এর কাছে আসবে। তিনি কী পেয়েছিলেন, তারা তা মনে করিয়ে দেবে: আল্লাহ তাঁকে নিজের হাতে সৃষ্টি করেছেন, ফেরেশতাদের দিয়ে তাঁকে সাজদা করিয়েছেন। বুখারী এটি এনেছেন আবু হুরায়রা (রাঃ) থেকে (৪৭১২)। তার ভাষা আছে ১৫:২৯ আয়াতের আলোচনায়, আর আনাস (রাঃ)-এর একটি বর্ণনা আছে ২:৩০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The second is the exchange between Adam and Musa (AS). In one of the versions Muslim gathers under 2652, from Abu Hurayra (RA), Musa (AS) addresses Adam (AS) by the same gifts: created by Allah's hand, given of His Spirit, prostrated to by the angels. What the two then say is left to the reflections on 7:145 and 20:121, which quote other tellings. Setting these narrations beside 38:75 is this article's own step. Read together, they show one fact received in two ways. Iblis heard it in a question and answered with a comparison; a prophet, and a whole gathering in need, name it as Adam's honour.",
+            "bn": "দ্বিতীয়টি আদম ও মূসা (আঃ)-এর কথোপকথন। মুসলিম ২৬৫২ নম্বরে কয়েকটি বর্ণনা একত্র করেছেন। আবু হুরায়রা (রাঃ) থেকে আসা তারই একটিতে মূসা (আঃ) আদম (আঃ)-কে সম্বোধন করেন এসব দানের কথা বলে: আল্লাহর হাতে সৃষ্টি, তাঁর রূহ থেকে ফুঁকে দেওয়া, ফেরেশতাদের সাজদা। এরপর তাঁদের যে কথা হয়, তা রইল ৭:১৪৫ ও ২০:১২১ আয়াতের আলোচনার জন্য, সেখানে অন্য বর্ণনা উদ্ধৃত আছে। ৩৮:৭৫ আয়াতের পাশে এ দুটি হাদীস রাখা এ লেখার নিজের কাজ। একসঙ্গে পড়লে দেখা যায়, একই সত্য দুভাবে নেওয়া হয়েছে। ইবলীস তা শুনল প্রশ্নের ভেতরে, জবাব দিল তুলনা টেনে। আর একজন নবী, আর বিপন্ন মানুষের বিশাল সমাবেশ, সেটাকেই বলেন আদমের সম্মান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking Myself What Stops Me",
+          "bn": "নিজেকে জিজ্ঞেস করা, কিসে আটকায়"
+        },
+        "p": [
+          {
+            "en": "What was said at the start needs saying again. The verse questions Iblis alone, about one refusal. It gives no one the right to call an opponent by his name, to look down on any people, or to announce what pride lies in another person's heart. Nor does it ask for bowing to anyone today. Ibn Kathir describes that prostration as an honour shown to Adam (AS) and as obedience to the command of Allah. What passes to the reader is the question, and the only heart readers can question is their own.",
+            "bn": "শুরুতে বলা কথাটা আবার বলা দরকার। আয়াতটি প্রশ্ন করছে শুধু ইবলীসকে, তার একটি অস্বীকার নিয়ে। প্রতিপক্ষকে ইবলীস বলে ডাকার, কোনো জনগোষ্ঠীকে ছোট করে দেখার, কিংবা অন্যের মনে কী অহংকার আছে তা ঘোষণা করার অধিকার এ আয়াত কাউকে দেয় না। আজ কারও সামনে সাজদা করার কথাও এখানে নেই। ইবন কাসীরের বর্ণনায় সেই সাজদা ছিল আদম (আঃ)-এর প্রতি সম্মান আর আল্লাহর হুকুমের আনুগত্য। পাঠকের হাতে আসে শুধু প্রশ্নটা। আর পাঠক প্রশ্ন করতে পারেন কেবল নিজের মনকেই।"
+          },
+          {
+            "en": "Turned inward, and this use is the article's own, the verse becomes a short examination. An apology is mine to make, a neighbour needs help, a correction was fair, and I have not moved. What is stopping me? It may be illness, tiredness or a well-founded fear, and none of these is pride. If the honest answer is pride, the commentators' distinctions help me look closer. Is it new, or have I carried it for years? Is it mine alone, or learned from my company? Does it look down on a person, or does it resist Allah's command? Each answer shows where repair can begin, and it can begin today.",
+            "bn": "নিজের দিকে ফেরালে আয়াতটি হয়ে ওঠে ছোট এক আত্মপরীক্ষা। এভাবে কাজে লাগানোটা এ লেখার নিজের। আমারই ক্ষমা চাওয়ার কথা, এক প্রতিবেশীর সাহায্য দরকার, কেউ আমার ভুলটা ঠিকই ধরেছে, অথচ আমি নড়িনি। কিসে আটকাচ্ছে আমাকে? হতে পারে অসুস্থতা, ক্লান্তি বা এমন ভয় যার সত্যিই কারণ আছে। এগুলোর কোনোটাই অহংকার নয়। সৎ উত্তর যদি হয় অহংকার, তাফসীরকারদের করা ভাগগুলো আরও কাছ থেকে দেখতে সাহায্য করে। এটা কি নতুন, নাকি বহু বছর ধরে বয়ে বেড়াচ্ছি? এ কি শুধু আমার, নাকি যাদের সঙ্গে ওঠাবসা করি তাদের কাছে শেখা? এ কি কোনো মানুষকে ছোট করে দেখে, নাকি আল্লাহর হুকুমের সামনে বেঁকে বসে? মেরামত কোথা থেকে শুরু হতে পারে, প্রতিটি উত্তর তা দেখিয়ে দেয়। আর সেই শুরুটা আজই হতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "38:76": {
     "sections": [
       {

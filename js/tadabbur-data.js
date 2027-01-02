@@ -83175,6 +83175,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hear this warning as meant for you, never as an insult to the colour of anyone's skin, and turn back to Allah while your choices can still change you for the better.",
     "lessonBn": "এ সতর্কবাণী নিজের জন্য শুনুন, কারও গায়ের রঙের প্রতি কটাক্ষ হিসেবে কখনো নয়। নিজের কাজ দিয়ে এখনো যখন ভালোর দিকে বদলানো যায়, তখনই আল্লাহর দিকে ফিরে আসুন।"
+  },
+  "38:75": {
+    "reflectionEn": "Iblis has refused, and now he is asked why. The question does not begin with the order he broke. It begins with the one he would not honour: what stopped you from bowing to what I created with My two hands? Then it offers him two possibilities, and both of them are pride. Were you arrogant, or were you one of the exalted? No option says he did not hear, or could not. The question makes him look at the thing that stood between him and a simple act. I meet that question too, in smaller places. Something right is waiting to be done, and I am standing still. What is holding me? Is it new, or has it been living in me for years?",
+    "reflectionBn": "ইবলীস হুকুম মানেনি। এবার তাকে জিজ্ঞেস করা হচ্ছে, কেন। প্রশ্নটা শুরু হয় না যে হুকুম সে ভেঙেছে তা দিয়ে। শুরু হয় তাঁকে দিয়ে, যাঁকে সে সম্মান দিতে চায়নি: আমি যাকে নিজের দুই হাতে সৃষ্টি করেছি, তাকে সাজদা করতে কিসে তোমাকে আটকাল? তারপর সামনে রাখা হয় দুটি সম্ভাবনা, আর দুটিই অহংকার। তুমি কি অহংকার করলে, নাকি তুমি উঁচুদের একজন ছিলে? সে শুনতে পায়নি বা পারেনি, এমন কোনো কথা সেখানে নেই। একটা সহজ কাজ আর তার মাঝখানে কী দাঁড়িয়ে ছিল, প্রশ্নটা তাকে সেদিকেই তাকাতে বলে। ছোট ছোট জায়গায় প্রশ্নটা আমার সামনেও আসে। ভালো একটা কাজ করার অপেক্ষায় পড়ে আছে, অথচ আমি নড়ছি না। আমাকে ধরে রেখেছে কী? জিনিসটা কি নতুন, নাকি বহু বছর ধরে আমার ভেতরেই বাস করছে?",
+    "pointsEn": [
+      "Which right thing am I standing still in front of this week, and what would I say if I were asked what is stopping me?",
+      "When I explain why I did not do something, do I name the real reason or the one that sounds better?",
+      "Is the pride I notice in myself a moment's mood, or something I have carried for a long time?",
+      "Which of my proud habits did I pick up from the people I sit with?",
+      "Whom has Allah honoured that I still find it hard to treat with honour?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কোন ভালো কাজটার সামনে এসে আমি থেমে আছি? কেউ যদি জিজ্ঞেস করে কিসে আটকাচ্ছে, আমি কী বলব?",
+      "কোনো কাজ না করার কারণ বলতে গিয়ে আমি কি আসল কারণটা বলি, নাকি যেটা শুনতে ভালো লাগে সেটা?",
+      "নিজের ভেতরে যে অহংকার টের পাই, তা কি মুহূর্তের মেজাজ, নাকি অনেক দিন ধরে বয়ে বেড়ানো কিছু?",
+      "আমার কোন অহংকারী অভ্যাসগুলো এসেছে যাদের সঙ্গে ওঠাবসা করি তাদের কাছ থেকে?",
+      "আল্লাহ কাকে সম্মান দিয়েছেন, অথচ তাকে সম্মান দিতে আমার এখনো কষ্ট হয়?"
+    ],
+    "lessonEn": "When something right is left undone, ask yourself honestly what is stopping you. If the answer is pride, name it early, before it turns from a moment into a habit.",
+    "lessonBn": "ভালো কোনো কাজ পড়ে থাকলে নিজেকে সৎভাবে জিজ্ঞেস করুন, কিসে আটকাচ্ছে। উত্তর যদি অহংকার হয়, তবে শুরুতেই তাকে চিনে নিন, মুহূর্তের ব্যাপারটা অভ্যাস হয়ে ওঠার আগেই।"
   }
 };
 
