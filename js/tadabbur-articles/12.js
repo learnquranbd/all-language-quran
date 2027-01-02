@@ -6287,6 +6287,174 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:47": {
+    "sections": [
+      {
+        "h": {
+          "en": "First Word: You Will Sow",
+          "bn": "জবাবের শুরুতেই চাষের কথা"
+        },
+        "p": [
+          {
+            "en": "Qala tazra'una sab'a sinina: he said, you will sow for seven years. The freed man had repeated the king's dream, the cows and the ears of grain, and asked him to explain it (12:46). Yusuf (AS) does not begin with the cows. He begins with people, a field and a length of time. The dream's pictures have already become years, and the rest of the verse is about what those people should do with what they reap.",
+            "bn": "কালা তাযরাঊনা সাবআ সিনীন: তিনি বললেন, তোমরা সাতটি বছর চাষ করবে। মুক্তি পাওয়া লোকটি রাজার স্বপ্নের গাভী আর শিষের কথা শুনিয়ে তার ব্যাখ্যা চেয়েছিল (১২:৪৬)। ইউসুফ (আঃ) গাভী দিয়ে শুরু করলেন না। শুরু করলেন মানুষ, মাঠ আর সময়ের একটা মেয়াদ দিয়ে। স্বপ্নের ছবিগুলো ততক্ষণে বছর হয়ে গেছে। আর আয়াতের বাকিটা জুড়ে আছে ফসল কাটার পর সেই মানুষেরা কী করবে, তার কথা।"
+          },
+          {
+            "en": "One man is standing there, yet every verb in the answer is plural: you will sow, you reap, leave it, you eat. Tantawi hears a message to be carried home: go back to your people and tell them that Yusuf bids you sow your land for seven years. That he gave it without blaming the man for forgetting him, and without asking for his own release first, is told in the reflection on 12:46. Where a complaint might have stood, this verse has advice about other people's bread.",
+            "bn": "সামনে দাঁড়িয়ে একজন, অথচ জবাবের প্রতিটি ক্রিয়াই বহুবচন: তোমরা চাষ করবে, তোমরা কাটবে, তোমরা রেখে দাও, তোমরা খাবে। তানতাবীর কানে এটা বয়ে নিয়ে যাওয়ার বার্তা: তোমার কওমের কাছে ফিরে গিয়ে বলো, ইউসুফ তোমাদের সাতটি বছর জমি চাষ করতে বলছেন। লোকটি তাঁকে ভুলে গিয়েছিল, তবু তিনি তাকে দোষ দেননি, আগে নিজের মুক্তিও চাননি। সে কথা আছে ১২:৪৬ আয়াতের আলোচনায়। যেখানে অভিযোগ থাকতে পারত, সেখানে এ আয়াতে আছে অন্যদের রুটির চিন্তা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why a Cow Means a Year",
+          "bn": "গাভী কেন বছরের ছবি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and as-Sa'di give the same key to the dream. The seven fat cows and the seven green ears are seven fertile years; the lean cows and the dry ears are seven barren ones. But what has a cow to do with a year? Ibn Kathir answers from the plough. The cows are read as years, he says, because they turn over the soil from which fruits and crops are drawn, and those crops are the green ears.",
+            "bn": "স্বপ্নের চাবিটা কুরতুবী ও সা'দী একইভাবে দেন। সাতটি মোটা গাভী আর সাতটি সবুজ শিষ হলো সাতটি ফলনের বছর। রোগা গাভী আর শুকনো শিষ হলো সাতটি খরার বছর। কিন্তু গাভীর সঙ্গে বছরের সম্পর্ক কী? ইবন কাসীর জবাব খোঁজেন লাঙলে। তিনি বলেন, গাভীকে বছর ধরা হয়েছে, কারণ গাভী সেই মাটি ওলটপালট করে যেখান থেকে ফলমূল আর শস্য ওঠে। সেই শস্যই সবুজ শিষ।"
+          },
+          {
+            "en": "As-Sa'di offers a reason as well, and he puts it modestly, with a perhaps and an Allah knows best. Farming rests on whether the land is fertile or barren: in a fertile year the crops grow strong, look well and yield much, and in a barren one it is the opposite. Cows are what the land is mostly ploughed and watered with, and ears of grain are the greatest and best of staple foods. So the pictures, he says, suit what they stand for.",
+            "bn": "সা'দীও একটা কারণ দেখান, তবে বিনয়ের সঙ্গে। কথাটা শুরু করেন 'হয়তো' দিয়ে, সঙ্গে রাখেন 'আল্লাহই ভালো জানেন'। চাষবাস নির্ভর করে জমির ফলন আর খরার ওপর। ফলনের বছরে ফসল জোরালো হয়, দেখতে সুন্দর হয়, পাওয়াও যায় বেশি। খরায় হয় ঠিক উল্টো। জমি চাষ আর সেচের কাজ বেশির ভাগ সময় গাভী দিয়েই চলে। আর খাদ্যের মধ্যে শিষের দানাই সবচেয়ে বড়, সবচেয়ে উত্তম। তাই তাঁর মতে ছবিগুলো নিজেদের অর্থের সঙ্গে মানিয়ে যায়।"
+          },
+          {
+            "en": "Ibn Ashur, who explains 12:47 to 12:49 together, reads the ears in another way. For him they stand for food itself. Each green ear is one year's food, eaten fresh in the good years, and the dry ears stand for what is stored away, seven of them for seven years of storing. For al-Qurtubi and as-Sa'di the dry ears are the barren years; for Ibn Ashur they are the grain that will meet those years. The two are left side by side here.",
+            "bn": "ইবন আশূর ১২:৪৭ থেকে ১২:৪৯ একসঙ্গে ব্যাখ্যা করেন। শিষগুলোকে তিনি পড়েন অন্যভাবে। তাঁর কাছে শিষ মানে খাদ্য। প্রতিটি সবুজ শিষ একটি বছরের খাবার, যা ভালো বছরগুলোতে টাটকা খাওয়া হবে। আর শুকনো শিষ হলো জমিয়ে রাখা শস্য; সাতটি শিষ, সাত বছরের সঞ্চয়। কুরতুবী ও সা'দীর ব্যাখ্যায় শুকনো শিষ মানে খরার বছর। ইবন আশূরের ব্যাখ্যায় তা সেই দানা, যা দিয়ে খরার বছরগুলো পার করা হবে। এখানে দুটি কথাই পাশাপাশি রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Da'aban: Habit, Succession, Effort",
+          "bn": "দাআবান: অভ্যাস, ধারা, পরিশ্রম"
+        },
+        "p": [
+          {
+            "en": "One word describes the sowing: da'aban. At-Tabari explains it as habit, and quotes a line of Imru' al-Qays in which da'b means a man's usual way. So he reads: you will sow in these seven years as you sowed in all the years before them, following your custom. Al-Baghawi puts the same meaning first. Heard like this, the word asks for nothing strange: people carry on with the work they already know.",
+            "bn": "চাষের বর্ণনায় আছে একটিমাত্র শব্দ: দাআবান। তাবারী এর অর্থ করেন অভ্যাস। প্রমাণ হিসেবে আনেন ইমরুল কায়েসের একটি পঙ্‌ক্তি, যেখানে দা'ব মানে কারও চিরচেনা রীতি। তাই তিনি পড়েন এভাবে: আগের সব বছর তোমরা যেমন চাষ করে এসেছ, এই সাতটি বছরও নিজেদের সেই নিয়মেই চাষ করবে। বাগাভীও এই অর্থটিই আগে দেন। এভাবে শুনলে শব্দটি মাঠে নতুন কিছু দাবি করে না। মানুষ তাদের চেনা কাজই করে যাবে।"
+          },
+          {
+            "en": "Others hear a run of years without a gap. Al-Qurtubi glosses the word as following one upon another, though he too says that its root is habit, and as-Sa'di has consecutive. Al-Baghawi records a third sense under the words it is said: with seriousness and effort. Some join them. The Muyassar has successive years, worked in earnest so that the yield will be great; Tantawi has a continuous sowing that follows their custom. None of them argues against another, and no choice is made here.",
+            "bn": "অন্যরা শোনেন ফাঁকহীন বছরের ধারা। কুরতুবীর কাছে শব্দটির মানে একের পর এক, লাগাতার, যদিও মূল অর্থ যে অভ্যাস, তা তিনিও বলেন। সা'দী লেখেন পরপর। বাগাভী 'বলা হয়' বলে তৃতীয় একটি অর্থ আনেন: মন লাগিয়ে, খেটেখুটে। কেউ কেউ অর্থগুলো মিলিয়েও নেন। মুয়াসসারে আছে পরপর কয়েক বছর, ফলন বাড়াতে পরিশ্রম করে। তানতাবী বলেন অভ্যাসমতো একটানা চাষ। কেউ কারও কথা খণ্ডন করেন না, এখানেও কোনো একটি বেছে নেওয়া হলো না।"
+          },
+          {
+            "en": "The word is also recited in two forms. Al-Baghawi notes that 'Asim, as Hafs transmits from him, reads da'aban, with a vowel on the hamza; the other form is da'ban, without it. He and al-Qurtubi call them two dialect forms, and al-Baghawi gives both one meaning. Ar-Razi, who also takes 12:47 to 12:49 together, cites Abu 'Ali al-Farisi that most people leave the letter unvowelled. The same root returns in 14:33 and 40:31, and the reflections there follow it.",
+            "bn": "শব্দটি পড়াও হয় দুভাবে। বাগাভী জানান, আসিম থেকে হাফসের বর্ণনায় পড়া হয় দাআবান, হামযায় যবর দিয়ে। অন্য রূপটি দা'বান, সেখানে হামযা সাকিন। তিনি আর কুরতুবী দুজনেই বলেন, এ দুটি আরবদের দুই রকম উচ্চারণ। বাগাভী দুটির অর্থও একই দেন। রাযীও ১২:৪৭ থেকে ১২:৪৯ আয়াত একসঙ্গে ধরেন। তিনি আবু আলী আল-ফারিসীর কথা আনেন যে বেশির ভাগের মুখে হামযা সাকিন। একই মূল শব্দ আবার এসেছে ১৪:৩৩ ও ৪০:৩১ আয়াতে, সেখানকার আলোচনায় তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forecast, or Instruction?",
+          "bn": "আগাম খবর, না নির্দেশ?"
+        },
+        "p": [
+          {
+            "en": "In form, tazra'una is a plain statement: you will sow. Is it telling them what will happen, or what to do? Al-Baghawi calls it news with the meaning of a command: sow. Ar-Razi and Tantawi agree, and both point to the open command that follows, fa-dharuhu, leave it. Ar-Razi explains that an order is put in the form of news to press it harder, as in 2:228 and 2:233: the thing is treated as already there, and the speaker simply reports it.",
+            "bn": "গঠনে তাযরাঊনা সাদামাটা একটি খবর: তোমরা চাষ করবে। এটা কি যা ঘটবে তার খবর, নাকি যা করতে হবে তার নির্দেশ? বাগাভী বলেন, এটি খবর, কিন্তু অর্থ আদেশের: চাষ করো। রাযী ও তানতাবী একমত। দুজনেই দেখান পরের স্পষ্ট আদেশটি: ফাযারূহু, তা রেখে দাও। রাযী বুঝিয়ে বলেন, আদেশকে আরও জোরালো করতে খবরের রূপ দেওয়া হয়, যেমন ২:২২৮ ও ২:২৩৩ আয়াতে। কাজটা যেন হয়েই আছে, বক্তা শুধু জানাচ্ছেন।"
+          },
+          {
+            "en": "Al-Qurtubi leans the other way. The order comes in the second part, he says, and the first is news; it may be an order too, but news is the more evident. Ibn Ashur also takes it as news of what their work would be, since sowing was their habit, and groundwork for what comes next. On either view, the one open command in the verse falls on the harvest.",
+            "bn": "কুরতুবী ঝোঁকেন অন্যদিকে। তাঁর মতে আদেশ আছে দ্বিতীয় অংশে, প্রথমটা খবর। প্রথমটাও আদেশ হতে পারে, তবে খবর হওয়াটাই বেশি স্পষ্ট। ইবন আশূরও একে তাদের কাজের খবর ধরেন, কারণ চাষ তো তাদের অভ্যাসই ছিল। তাঁর কাছে এটা পরের কথার ভূমিকা। যেভাবেই পড়ি, আয়াতের একমাত্র খোলাখুলি আদেশটি পড়েছে কাটা ফসলের ওপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reaped but Not Threshed",
+          "bn": "কাটা হলো, মাড়াই হলো না"
+        },
+        "p": [
+          {
+            "en": "Fa-ma hasadtum fa-dharuhu fi sunbulihi: what you reap, leave it in its ears. Why there? The answers are short and close to each other. Ibn Kathir: so that it lasts longer and is further from spoiling quickly. Al-Baghawi: so that the wheat holds out over time and does not go bad. Al-Qurtubi gives, under it is said, safety from weevils and longer keeping, and adds that this is how it is in the land of Egypt.",
+            "bn": "ফামা হাসাদতুম ফাযারূহু ফী সুমবুলিহ: যা কাটবে, তা শিষেই রেখে দাও। শিষে কেন? জবাবগুলো ছোট, আর কাছাকাছি। ইবন কাসীর বলেন, তাতে শস্য বেশি দিন টেকে, তাড়াতাড়ি নষ্ট হয় না। বাগাভী বলেন, গম যাতে সময়ের সঙ্গে টিকে থাকে, খারাপ না হয়। কুরতুবী 'বলা হয়' বলে দুটি কারণ আনেন: পোকা ধরবে না, আর টিকবে বেশি। সঙ্গে যোগ করেন, মিসর দেশে ব্যাপারটা এমনই।"
+          },
+          {
+            "en": "As-Sa'di adds a reason of another kind. In the ear, he says, the grain lasts longer and is further from having attention turned to it. He does not explain the phrase. Perhaps clean grain in a heap invites the hand, while grain in the ear has to be worked for; that is a reader's guess, not his statement. At-Tabari says Yusuf (AS) was telling them to preserve their food, and brings Qatada's remark that what the prophet of Allah wanted was al-baqa', lasting.",
+            "bn": "সা'দী আরেক ধরনের কারণ যোগ করেন। তিনি বলেন, শিষে থাকলে শস্য বেশি টেকে, আর সেদিকে নজরও কম যায়। কথাটা তিনি খুলে বলেননি। হয়তো পরিষ্কার দানার স্তূপ হাতকে ডাকে, আর শিষের দানা পেতে খাটতে হয়। এটা পাঠকের অনুমান, তাঁর বক্তব্য নয়। তাবারী বলেন, ইউসুফ (আঃ) তাদের খাবার বাঁচিয়ে রাখতে বলছিলেন। এর পক্ষে তিনি কাতাদার কথা আনেন: আল্লাহর নবী চেয়েছিলেন আল-বাকা, অর্থাৎ টিকে থাকা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Little, While Fields Are Full",
+          "bn": "ভরা মাঠের দিনেও অল্প"
+        },
+        "p": [
+          {
+            "en": "Illa qalilan mimma ta'kulun: except a little, from what you eat. Nobody is told to go hungry beside a full store. Al-Baghawi explains: what you thresh, a little, for eating; they were to keep the greater part and eat by the measure of need. Al-Qurtubi says much the same. Ibn Kathir hears a manner in it as well as an amount: let it be little by little, without excess, so that you have the benefit of it in the seven hard years.",
+            "bn": "ইল্লা কালীলাম মিম্মা তা'কুলূন: তোমরা যা খাবে, সেই অল্প একটু ছাড়া। ভরা গোলার পাশে বসে না খেয়ে থাকতে কাউকে বলা হয়নি। বাগাভী বোঝান, খাওয়ার জন্য অল্প কিছু মাড়াই করবে, বেশির ভাগ রেখে দেবে, আর খাবে দরকারমতো। কুরতুবীর কথাও প্রায় একই। ইবন কাসীর এতে পরিমাণের সঙ্গে ধরনটাও শোনেন: একটু একটু করে খাও, অপচয় কোরো না, যাতে সাতটি কঠিন বছরে তা কাজে লাগে।"
+          },
+          {
+            "en": "As-Sa'di ties the small portion to its purpose: manage your eating too in these fertile years, and let it be little, so that what you store is more and does more good. Tantawi goes furthest, asking for the greatest economy they can manage, because the benefit at stake calls for it. Notice the timing. No one is hungry yet; restraint is asked for while there is still plenty. What those savings will meet is told at 12:48.",
+            "bn": "অল্প খাওয়ার উদ্দেশ্যটা সা'দী ধরিয়ে দেন: ফলনের এই বছরগুলোতে খাওয়াদাওয়াও হিসাব করে করো, তা অল্প হোক, তাহলে জমবে বেশি, উপকারও হবে বেশি। তানতাবী যান সবচেয়ে দূর। তিনি বলেন, খাবারে যতটা সম্ভব মিতব্যয়ী হতে হবে, কারণ কল্যাণের দাবি সেটাই। সময়টা খেয়াল করুন। তখনো কেউ ক্ষুধার্ত নয়। সংযম চাওয়া হচ্ছে প্রাচুর্যের দিনেই। সেই সঞ্চয় কিসের মুখে পড়বে, তা আছে ১২:৪৮ আয়াতে।"
+          },
+          {
+            "en": "So this is no verse to quote against the poor. It speaks to people with a harvest in their hands. Someone whose field has failed, whose wage is gone before the month is, or who is living through a famine has not disobeyed it, and no one may use it to tell the hungry that they should have saved. In this story foresight begins with the one who knows what is coming, and he shares it in time.",
+            "bn": "তাই গরিব মানুষকে খোঁটা দেওয়ার আয়াত এটি নয়। কথাটা বলা হচ্ছে তাদের, যাদের হাতে ফসল আছে। যার খেতে ফলন হয়নি, মাস ফুরানোর আগেই যার বেতন ফুরিয়ে যায়, কিংবা যে দুর্ভিক্ষের ভেতরে দিন কাটাচ্ছে, সে এ আয়াত অমান্য করেনি। ক্ষুধার্ত মানুষকে 'আগে জমাওনি কেন' বলার জন্য এ আয়াত ব্যবহার করার অধিকার কারও নেই। এ কাহিনিতে আগাম ভাবার কাজটা শুরু করেন এমন একজন, যিনি জানেন সামনে কী আসছে। আর তিনি তা সময় থাকতেই জানিয়ে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counsel Beyond the Question",
+          "bn": "প্রশ্নের চেয়ে বেশি জবাব"
+        },
+        "p": [
+          {
+            "en": "The messenger had asked what a dream meant. Ma'arif al-Qur'an points out that Yusuf (AS) did not think the interpretation enough by itself; he added good counsel, out of wisdom and fellow-feeling. As-Sa'di says he joined the meaning to a pointer towards what they should do and prepare in the fertile years for the barren ones. At-Tabari calls the words about the harvest a mashura, advice from the prophet of Allah that he held to be for their good.",
+            "bn": "দূত জানতে চেয়েছিল স্বপ্নের মানে। মাআরিফুল কুরআন দেখায়, ইউসুফ (আঃ) শুধু ব্যাখ্যাকে যথেষ্ট মনে করেননি। প্রজ্ঞা আর মানুষের প্রতি দরদ থেকে তিনি ভালো একটা পরামর্শও দিয়েছেন। সা'দী বলেন, তিনি স্বপ্নের অর্থের সঙ্গে জুড়ে দিয়েছেন করণীয়ের ইশারা: ফলনের বছরে খরার বছরের জন্য তারা কী করবে, কীভাবে তৈরি হবে। ফসল নিয়ে বলা কথাটাকে তাবারী বলেন মাশওয়ারা। অর্থাৎ আল্লাহর নবীর এমন এক পরামর্শ, যা তিনি তাদের জন্য কল্যাণকর মনে করেছেন।"
+          },
+          {
+            "en": "Ibn Ashur says he blended the interpretation with noble guidance on provisions and saving, for the good of the community. He sees kindness behind the dream as well: it was a favour from Allah to the people who had given Yusuf (AS) shelter. Al-Qurtubi draws a principle. The verse, he says, is a basis for upholding the benefits the Shari'a protects: religion, life, mind, lineage and property. Whatever secures any of these is a benefit, and whatever makes it slip away is a harm.",
+            "bn": "ইবন আশূর বলেন, তিনি ব্যাখ্যার সঙ্গে মিশিয়ে দিয়েছেন রসদ আর সঞ্চয় নিয়ে মূল্যবান দিকনির্দেশ, গোটা সমাজের কল্যাণে। স্বপ্নটার পেছনেও তিনি দয়া দেখেন: যে জাতি ইউসুফ (আঃ)-কে আশ্রয় দিয়েছিল, তাদের প্রতি এ ছিল আল্লাহর অনুগ্রহ। কুরতুবী এখান থেকে একটি মূলনীতি বের করেন। তাঁর মতে শরীয়ত যেসব কল্যাণ রক্ষা করে, এ আয়াত তার একটি ভিত্তি: দ্বীন, জীবন, বিবেকবুদ্ধি, বংশ আর সম্পদ। যা এর কোনোটিকে রক্ষা করে তা কল্যাণ, যা হাতছাড়া করায় তা ক্ষতি।"
+          },
+          {
+            "en": "He does not let the principle end at full barns. Revealed laws aim, he says, to guide people to what is good for them in this world so that they are able to know Allah and worship Him, and by that reach the happiness of the Hereafter; and all of this is Allah's favour and mercy to His servants. That is his principle; nothing here makes it a ruling on any market or policy of our time.",
+            "bn": "মূলনীতিটাকে তিনি ভরা গোলায় থামতে দেন না। তিনি বলেন, শরীয়তের উদ্দেশ্য মানুষকে দুনিয়ার কল্যাণের পথ দেখানো, যাতে তারা আল্লাহকে চিনতে ও তাঁর ইবাদত করতে পারে, আর তার মধ্য দিয়ে আখিরাতের সুখে পৌঁছায়। এর সবটাই বান্দার প্রতি আল্লাহর অনুগ্রহ আর রহমত। মূলনীতিটা তাঁর। আমাদের সময়ের কোনো বাজার বা সরকারি নীতির ওপর এখান থেকে ফতোয়া টানা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eat, Feed Others, and Store",
+          "bn": "খাও, খাওয়াও, জমাও"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a saying of the Prophet ﷺ to this verse, or names an occasion for its revelation. What follows is a general narration, set beside the verse by this reflection and by no commentator. It too has a hard year in it. It is about the meat of the sacrifice, not grain, and it comes from Salama ibn al-Akwa' (RA) in Sahih al-Bukhari (5569).",
+            "bn": "এখানে দেখা কোনো তাফসীরই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো বাণী জুড়ে দেয় না, নাযিলের কোনো উপলক্ষও বলে না। নিচের হাদীসটি সাধারণ একটি বর্ণনা। আয়াতের পাশে একে বসাচ্ছে এই আলোচনা, কোনো মুফাসসির নন। এতেও আছে এক কষ্টের বছরের কথা। কথাটা শস্য নিয়ে নয়, কুরবানির গোশত নিয়ে। বর্ণনা করেছেন সালামা ইবনুল আকওয়া (রাঃ), আছে সহীহ আল-বুখারীতে (৫৫৬৯)।"
+          },
+          {
+            "en": "Salama (RA) relates: “The Prophet ﷺ said, 'Whoever among you offers a sacrifice, let no morning after the third day find any of it still in his house.' When the next year came, they said, 'O Messenger of Allah, shall we do as we did last year?' He said, 'Eat, feed others and store, for that year the people were in hardship, and I wanted you to help in it.'” (our translation)",
+            "bn": "হাদীসটি এই: সালামা ইবনুল আকওয়া (রাঃ) বলেন, নবী ﷺ বললেন, “তোমাদের মধ্যে যে কুরবানি করেছে, তৃতীয় দিনের পরের কোনো সকালে তার ঘরে যেন এর কিছুই না থাকে।” পরের বছর এলে তাঁরা বললেন, “ইয়া রাসূলাল্লাহ, গত বছর যেমন করেছিলাম, এবারও কি তেমনই করব?” তিনি বললেন, “খাও, খাওয়াও, আর জমা করে রাখো। সে বছর মানুষ কষ্টে ছিল, তাই আমি চেয়েছিলাম তোমরা তাতে সাহায্য করো।” (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "'A'isha (RA) gives the same reason in al-Bukhari (5423): he did this only in a year when people were hungry, so that the rich would feed the poor. Keeping food is not in itself a lack of trust in Allah; the Prophet ﷺ stored a year's food for his family, as told at 29:60. But in that hungry year, feeding came before storing. How precaution and reliance fit together is taken up at 12:67.",
+            "bn": "আয়েশা (রাঃ)-ও একই কারণ বলেন, আল-বুখারীতে (৫৪২৩): মানুষ যে বছর ক্ষুধার্ত ছিল, কেবল সে বছরই নবী ﷺ এমন করেছিলেন, যাতে সচ্ছলরা গরিবদের খাওয়ায়। তাই খাবার জমানো মানেই আল্লাহর ওপর ভরসার অভাব নয়। নবী ﷺ নিজেও পরিবারের জন্য এক বছরের খাবার রাখতেন, তা আছে ২৯:৬০ আয়াতের আলোচনায়। তবে সেই ক্ষুধার বছরে জমানোর আগে ছিল খাওয়ানো। সতর্কতা আর তাওয়াক্কুল কীভাবে পাশাপাশি চলে, সে কথা ১২:৬৭ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Need Can Be Seen",
+          "bn": "অভাব চোখে পড়ার আগেই"
+        },
+        "p": [
+          {
+            "en": "Think of the farmer this advice was meant for. He was to cut a good harvest, eat a little and leave the rest in the ear, year after year, for a drought nobody could see yet. We know that kind of moment. The money is there, the health is there, the evening is free, and it is easy to thresh the whole of it at once.",
+            "bn": "যে চাষির জন্য এই পরামর্শ, তার কথা ভাবুন। সে ভালো ফসল কাটবে, অল্প একটু খাবে, বাকিটা শিষে রেখে দেবে। বছরের পর বছর এমন চলবে, এমন এক খরার জন্য যা এখনো কারও চোখে পড়ছে না। এমন মুহূর্ত আমাদের চেনা। হাতে টাকা আছে, শরীর ভালো, সন্ধ্যাটা ফাঁকা। সবটুকু একবারে মাড়াই করে ফেলা তখন খুব সহজ।"
+          },
+          {
+            "en": "Two things can be carried away. In a good season, keep at the ordinary work and leave something whole: part of a wage, an hour of rest. And when someone brings a question, answer it, then add the advice that will help them live with the answer. We are not given Yusuf's (AS) knowledge of the years ahead. We can ask Allah for enough in the lean ones, and for open hands in the full ones.",
+            "bn": "এখান থেকে দুটি জিনিস সঙ্গে নেওয়া যায়। ভালো সময়ে রোজকার কাজটা চালিয়ে যান, আর কিছু একটা আস্ত রেখে দিন: বেতনের একটা অংশ, এক ঘণ্টা বিশ্রাম। আর কেউ প্রশ্ন নিয়ে এলে জবাব দিন, তারপর যোগ করুন সেই পরামর্শ, যা জবাবটা নিয়ে চলতে তাকে সাহায্য করবে। সামনের বছরগুলোর যে জ্ঞান ইউসুফ (আঃ) পেয়েছিলেন, তা আমাদের নেই। আমরা আল্লাহর কাছে চাইতে পারি অভাবের দিনে যথেষ্টটুকু, আর ভরা দিনে খোলা হাত।"
+          }
+        ]
+      }
+    ]
+  },
   "12:48": {
     "sections": [
       {

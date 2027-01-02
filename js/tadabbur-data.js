@@ -81577,6 +81577,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Look at what your deeds rest on and mend it while you can; who is better guided is for your Lord to say, for He knows best.",
     "lessonBn": "আপনার আমল কিসের উপর দাঁড়িয়ে আছে তা দেখুন, সময় থাকতে শুধরে নিন; কে বেশি সঠিক পথে, সে কথা আপনার রবের, কারণ তিনিই সবচেয়ে ভালো জানেন।"
+  },
+  "12:47": {
+    "reflectionEn": "A question about a dream reaches a prison cell, and the answer begins with a field. You will sow for seven years, Yusuf (AS) says, and what you reap, leave in its ears, except a little that you eat. He was asked only what a dream meant. He also tells them what to do about it, and he names no price for telling them. The advice is plain: work while the land gives, take what you need, and let the rest stay whole for a day nobody can see yet. Some of us have no harvest to save from, and this verse does not scold us. But whatever has been put in my hands today, how much of it am I leaving in the ear?",
+    "reflectionBn": "স্বপ্ন নিয়ে একটা প্রশ্ন পৌঁছাল কারাগারের কুঠুরিতে, আর জবাব শুরু হলো ফসলের মাঠ দিয়ে। ইউসুফ (আঃ) বলছেন, সাত বছর তোমরা চাষ করবে। তারপর যা কাটবে তা শিষেই রেখে দেবে, শুধু খাওয়ার মতো অল্প একটু ছাড়া। তাঁর কাছে জানতে চাওয়া হয়েছিল কেবল স্বপ্নের মানে। তিনি সেই সঙ্গে করণীয়টাও বলে দিলেন, আর বলার বিনিময়ে কোনো দাম চাইলেন না। পরামর্শটা সোজা: জমি যতদিন দিচ্ছে কাজ করে যাও, যতটুকু দরকার নাও, বাকিটা আস্ত থাকুক এমন দিনের জন্য যা এখনো কারও চোখে পড়ছে না। আমাদের কারও কারও ঘরে জমানোর মতো ফসলই নেই, এ আয়াত তাদের তিরস্কার করে না। কিন্তু আজ আমার হাতে যা আছে, তার কতটুকু আমি শিষে রেখে দিচ্ছি?",
+    "pointsEn": [
+      "What ordinary work am I tempted to slacken in, now that things are going well?",
+      "Of what came to me this month, what did I need, and what did I use up only because it was there?",
+      "When someone asks me a question, do I stop at the bare answer, or do I add the advice that would really help them?",
+      "Is there help I am holding back until I have been thanked, paid or apologised to?",
+      "Who near me has nothing to store this year, and what could I share with them before I save?"
+    ],
+    "pointsBn": [
+      "সব ভালো চলছে বলে রোজকার কোন কাজটায় আমার ঢিল দিতে ইচ্ছে করছে?",
+      "এ মাসে যা হাতে এসেছে, তার কতটা সত্যিই দরকার ছিল, আর কতটা খরচ করেছি শুধু হাতের কাছে ছিল বলে?",
+      "কেউ কিছু জানতে চাইলে আমি কি শুধু জবাবটুকু দিয়ে থেমে যাই, নাকি যে পরামর্শ তার সত্যিই কাজে লাগবে সেটাও জুড়ে দিই?",
+      "ধন্যবাদ, পারিশ্রমিক বা ক্ষমা চাওয়ার অপেক্ষায় কোনো সাহায্য কি আমি আটকে রেখেছি?",
+      "আমার কাছের কার ঘরে এ বছর জমানোর মতো কিছুই নেই? নিজে জমানোর আগে তার সঙ্গে আমি কী ভাগ করে নিতে পারি?"
+    ],
+    "lessonEn": "Keep working while the good season lasts, take what you need and leave the rest whole, and when someone asks for an answer, give them useful advice along with it.",
+    "lessonBn": "ভালো সময় যতদিন আছে কাজ করে যান, যতটুকু দরকার নিয়ে বাকিটা আস্ত রেখে দিন। আর কেউ জবাব চাইলে জবাবের সঙ্গে কাজে লাগার মতো পরামর্শও দিন।"
   }
 };
 
