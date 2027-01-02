@@ -83355,6 +83355,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Invite people to Allah and not to yourself, speak only of what you truly know, try to live by it yourself, and leave the answer to them and to Him.",
     "lessonBn": "মানুষকে ডাকুন আল্লাহর দিকে, নিজের দিকে নয়। যতটুকু সত্যিই জানেন ততটুকুই বলুন, নিজেও তা মেনে চলার চেষ্টা করুন, আর সাড়া দেওয়ার ব্যাপারটা তাদের ও আল্লাহর হাতে ছেড়ে দিন।"
+  },
+  "6:39": {
+    "reflectionEn": "Someone is standing in the dark. A voice could guide him, but it does not reach him. People pass, and he asks none of them. There may be a way out a few steps off, and he cannot see it. This is how the verse draws those who deny the signs, and the sad part is that the signs were all around them. Then it speaks of Allah, who leaves astray whom He wills and sets whom He wills on a straight path. I do not read that as a list of names. I read it as a reason to ask. If I can see a little of the road today, it was given to me. If I cannot, I know whose door to knock on.",
+    "reflectionBn": "অন্ধকারে একজন মানুষ দাঁড়িয়ে আছে। একটা ডাক তাকে পথ দেখাতে পারত, কিন্তু সে ডাক তার কাছে পৌঁছায় না। পাশ দিয়ে মানুষ যায়, সে কাউকে কিছু জিজ্ঞেস করে না। বেরোনোর পথ হয়তো দু-চার কদম দূরেই, অথচ সে দেখতে পায় না। নিদর্শন যারা অস্বীকার করে, আয়াতটি তাদের ছবি এভাবেই আঁকে। কষ্টের কথা হলো, নিদর্শন ছিল তাদের চারপাশেই। এরপর আসে আল্লাহর কথা: তিনি যাকে চান পথহারা রাখেন, যাকে চান সরল পথে তুলে দেন। একে আমি নামের তালিকা হিসেবে পড়ি না। আমি এখানে চাওয়ার কারণ খুঁজে পাই। আজ যদি পথের একটুখানিও দেখতে পাই, তা আমাকে দেওয়া হয়েছে। আর যদি না পাই, কার দরজায় কড়া নাড়তে হবে তা আমার জানা।",
+    "pointsEn": [
+      "Which reminder has come to me more than once this month, and what did I do each time it came?",
+      "When I am unsure of the right way, whom do I ask, or do I keep my confusion to myself?",
+      "Which sign of Allah do I pass every day without giving it a single thought?",
+      "Have I ever decided in my heart that someone will never be guided? What did I really know about them?",
+      "When did I last ask Allah for guidance as someone who truly needs it?"
+    ],
+    "pointsBn": [
+      "এ মাসে কোন উপদেশটা আমার কাছে একাধিকবার এসেছে? প্রতিবার আমি তা নিয়ে কী করেছি?",
+      "কোনটা ঠিক পথ বুঝতে না পারলে আমি কাকে জিজ্ঞেস করি? নাকি দ্বিধাটা নিজের মধ্যেই চেপে রাখি?",
+      "আল্লাহর কোন নিদর্শনের পাশ দিয়ে আমি রোজ চলে যাই, অথচ একবারও তা নিয়ে ভাবি না?",
+      "কারও ব্যাপারে কি কখনো মনে মনে ধরে নিয়েছি, সে আর হিদায়াত পাবে না? তার সম্পর্কে আমি আসলে কতটুকু জানতাম?",
+      "সত্যিই আমার দরকার, এমন মানুষের মতো করে শেষ কবে আল্লাহর কাছে হিদায়াত চেয়েছি?"
+    ],
+    "lessonEn": "Listen while the reminder still reaches you, ask Allah to keep you on the straight path, and never decide for Him who will stay in the dark.",
+    "lessonBn": "উপদেশ যতক্ষণ কানে ও মনে পৌঁছাচ্ছে ততক্ষণ শুনুন, সরল পথে রাখার জন্য আল্লাহর কাছে চান, আর কে অন্ধকারেই থেকে যাবে সে রায় কখনো নিজে দেবেন না।"
   }
 };
 

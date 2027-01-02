@@ -4631,6 +4631,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:39": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Birds That Know Their Way",
+          "bn": "যে পাখিরা পথ চেনে, তাদের পরে"
+        },
+        "p": [
+          {
+            "en": "Walladhina kadhdhabu bi-ayatina summun wa-bukmun fi az-zulumat: those who denied Our signs are deaf and mute, in darknesses. Then: whom Allah wills, He leaves astray, and whom He wills, He sets on a straight path. Seven Arabic words describe a people, and ten speak of Allah's will. The verse before spoke of every creature that walks and every bird that flies. Why turn from them to this? Az-Zamakhshari asks that very question. Creation had just borne witness to its Lord, he answers, and the deniers pass by without reflecting.",
+            "bn": "ওয়াল্লাযীনা কাযযাবূ বিআয়াতিনা সুম্মুন ওয়া বুকমুন ফিয যুলুমাত: যারা আমার নিদর্শনকে মিথ্যা বলেছে তারা বধির ও মূক, নানা অন্ধকারের মধ্যে। তারপর: আল্লাহ যাকে চান পথহারা করেন, আর যাকে চান সরল পথে স্থাপন করেন। সাতটি আরবি শব্দে একদল মানুষের বর্ণনা, দশটিতে আল্লাহর ইচ্ছার কথা। আগের আয়াতে ছিল মাটিতে চলা প্রতিটি প্রাণী আর আকাশে ওড়া প্রতিটি পাখি। সেখান থেকে হঠাৎ এ কথায় কেন? যামাখশারী ঠিক এই প্রশ্নই তোলেন। তাঁর উত্তর, সৃষ্টি এইমাত্র তার রবের সাক্ষ্য দিয়ে গেল, অথচ অস্বীকারকারীরা তা নিয়ে না ভেবেই পাশ কাটিয়ে যায়।"
+          },
+          {
+            "en": "Two things come first. On no reading below is this verse about people who are deaf or who do not speak. Most of the commentaries read here take its words as an image for refusing Allah's signs, and nothing in them belittles a reader who lives without hearing, speech or sight, or that reader's family. And the verse licenses nothing against any living person or community.",
+            "bn": "শুরুতেই দুটি কথা। নিচের কোনো পাঠেই আয়াতটি বধির মানুষদের নিয়ে নয়, যাঁরা কথা বলতে পারেন না তাঁদের নিয়েও নয়। এখানে পড়া বেশির ভাগ তাফসীর শব্দগুলোকে আল্লাহর নিদর্শন প্রত্যাখ্যানের একটি উপমা হিসেবে নেয়। যে পাঠক শোনা, বলা বা দেখার ক্ষমতা ছাড়া জীবন কাটান, এতে তাঁকে বা তাঁর পরিবারকে ছোট করার কিছু নেই। আর জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না।"
+          },
+          {
+            "en": "Al-Qurtubi sharpens the contrast. Every community of animals and other creatures, he writes, finds its way to what is good for it, and the disbelievers do not find theirs. Others look further back. Ar-Razi and Ibn 'Ashur both allow a link with 6:36, only those who hear respond, so that this verse describes those who do not. Abu as-Su'ud ties it to the clause about the Book in which nothing was neglected: everything important was set out and every excuse removed, and still they denied. The reflection on 6:38 tells of the creatures themselves.",
+            "bn": "কুরতুবী বৈপরীত্যটা আরও স্পষ্ট করেন। তিনি লেখেন, প্রাণী ও অন্য সব সৃষ্টির প্রতিটি দল নিজের ভালোর পথ খুঁজে নেয়, আর কাফিররা তাদেরটা খুঁজে পায় না। অন্যরা তাকান আরেকটু পেছনে। রাযী ও ইবন আশূর দুজনেই ৬:৩৬ আয়াতের সঙ্গে যোগসূত্রের সুযোগ রাখেন: সাড়া দেয় কেবল তারাই যারা শোনে, আর এ আয়াতে আছে যারা সাড়া দেয় না তাদের কথা। আবুস সুঊদ একে জোড়েন সেই বাক্যের সঙ্গে, যেখানে বলা হয়েছে কিতাবে কিছুই বাদ রাখা হয়নি। জরুরি সব কথা বলে দেওয়া হলো, সব অজুহাত দূর করা হলো, তবু তারা অস্বীকার করল। প্রাণীদের নিজেদের কথা আছে ৬:৩৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Signs Seen and Signs Heard",
+          "bn": "চোখে দেখা আর কানে শোনা নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "What were the signs they denied? Abu Hayyan lists three answers: the Qur'an, the miracles that appeared at the hands of the Messenger ﷺ, and proofs and arguments in general. Ar-Razi gives two, the Qur'an with Muhammad ﷺ or every proof there is, and calls the second the soundest. Al-Biqa'i adds that a sign may be seen or heard, and that denial is repeated as often as the signs are, even when it takes no form but turning away.",
+            "bn": "তারা কোন নিদর্শন অস্বীকার করেছিল? আবু হাইয়ান তিনটি উত্তর গোনেন: কুরআন, রাসূল ﷺ-এর হাতে প্রকাশ পাওয়া মুজিযা, আর সাধারণভাবে সব দলিল ও প্রমাণ। রাযী দেন দুটি: কুরআন ও মুহাম্মাদ ﷺ, অথবা যত প্রমাণ আছে সবই। দ্বিতীয়টিকেই তিনি সবচেয়ে সঠিক বলেন। বিকাঈ যোগ করেন, নিদর্শন চোখে দেখার হতে পারে, কানে শোনারও হতে পারে। আর নিদর্শন যতবার আসে, অস্বীকারও ততবার ঘটে, এমনকি শুধু মুখ ফিরিয়ে নিলেও।"
+          },
+          {
+            "en": "And who are they? Abu as-Su'ud takes them to be the people already met in 6:25, who listen and then call what they heard tales of the ancients. They hear, he says, without the hearing that reflects and understands, so they ask for some other sign. Ibn 'Ashur says they are the idolaters this surah has been speaking about. Ibn 'Atiyya holds that the outward sense of the verse takes in everyone who denies.",
+            "bn": "আর এরা কারা? আবুস সুঊদের মতে এরা ৬:২৫ আয়াতের সেই লোকেরা, যারা কান পেতে শোনে, তারপর যা শুনল তাকে বলে আগের যুগের কাহিনি। তিনি বলেন, তারা শোনে ঠিকই, কিন্তু সে শোনায় ভাবনা নেই, বোঝা নেই। তাই তারা অন্য কোনো নিদর্শন চায়। ইবন আশূরের মতে এরা সেই মুশরিক, এ সূরায় যাদের কথা চলে আসছে। ইবন আতিয়্যা মনে করেন, আয়াতের বাহ্যিক অর্থে অস্বীকারকারী সবাই পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Traveller With Three Exits Closed",
+          "bn": "যে পথিকের তিনটি উপায়ই বন্ধ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes the words one at a time: deaf to hearing the truth, mute when it comes to saying it, and in the darkness of disbelief, stuck fast there and bewildered, not seeing Allah's signs so as to learn from them. He then gives Qatada's words, that this is a likeness of the disbeliever, who sees no guidance, gains nothing from it, and stumbles about in darknesses he cannot leave. The reflection on 2:18 explains how such words are used of people with working ears and tongues.",
+            "bn": "তাবারী শব্দগুলো ধরেন একটি একটি করে। সত্য শোনার বেলায় বধির, সত্য বলার বেলায় মূক, আর কুফরের অন্ধকারে আটকে পড়া দিশেহারা মানুষ, যে আল্লাহর নিদর্শন দেখে শিক্ষা নিতে পারে না। এরপর তিনি কাতাদার কথা আনেন: এটি কাফিরের একটি উপমা। সে হিদায়াত দেখে না, তা থেকে উপকারও পায় না, এমন অন্ধকারে হাতড়ে বেড়ায় যেখান থেকে বেরোতে পারে না। যাদের কান আর জিহ্বা ঠিকই কাজ করে, তাদের বেলায় বধির ও মূক কথা দুটি কীভাবে বসে, তা ২:১৮ আয়াতের আলোচনায় বলা আছে।"
+          },
+          {
+            "en": "Ibn 'Ashur turns the words into a scene. Picture people deaf and mute in the dark. Deafness keeps them from receiving the directions of anyone who would guide them. Muteness keeps them from asking whoever passes by. Darkness keeps them from making out the road, or the opening that would let them out of their trouble. Each part of the picture, he says, matches a part of what it pictures. Ibn Kathir ends with a question, and Tantawi repeats it almost word for word: how is someone like this to find the road, or come out of where he is?",
+            "bn": "ইবন আশূর শব্দগুলোকে একটা দৃশ্যে সাজান। ভাবুন, অন্ধকারে কিছু মানুষ, তারা বধির ও মূক। বধিরতার কারণে কেউ পথ বলে দিলেও তা তাদের কাছে পৌঁছায় না। মূক বলে পাশ দিয়ে যাওয়া কাউকে তারা জিজ্ঞেস করতে পারে না। আর অন্ধকারের কারণে রাস্তাটা চোখে পড়ে না, বিপদ থেকে বেরোনোর ফাঁকটুকুও না। তাঁর মতে, ছবির প্রতিটি অংশ আসল অবস্থার একেকটি অংশের সঙ্গে মেলে। ইবন কাসীর শেষ করেন একটি প্রশ্নে, তানতাবীও প্রায় একই ভাষায় তা আবার করেন: এমন মানুষ পথ পাবে কীভাবে, যেখানে আছে সেখান থেকে বেরোবেই বা কীভাবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Word Is Darknesses",
+          "bn": "অন্ধকার শব্দটিই এল কেন"
+        },
+        "p": [
+          {
+            "en": "Elsewhere the word blind completes the set: deaf, mute, blind in 2:18, and blind, mute and deaf in 17:97. Here it is in darknesses. Ibn 'Atiyya says the phrase stands in for blind and is the more fearful, the more eloquent, the one that strikes the soul harder. Abu Hayyan also finds it stronger, because the darknesses are made a container with the people inside. Ibn 'Ashur explains the fit: disbelief is like darkness in the way it comes between the person within it and the path to safety.",
+            "bn": "অন্য জায়গায় সঙ্গে থাকে অন্ধ শব্দটি। ২:১৮ আয়াতে বধির, মূক, অন্ধ। ১৭:৯৭ আয়াতে অন্ধ, মূক ও বধির। এখানে তার বদলে বলা হয়েছে, নানা অন্ধকারের মধ্যে। ইবন আতিয়্যা বলেন, কথাটা অন্ধ শব্দেরই জায়গা নিয়েছে, তবে এ বেশি ভয়ের, বেশি সাবলীল, মনে বেশি জোরে গিয়ে লাগে। আবু হাইয়ানের কাছেও এটি বেশি জোরালো, কারণ অন্ধকার এখানে যেন একটা পাত্র, আর মানুষগুলো তার ভেতরে। মিলটা কোথায়, ইবন আশূর তা বলেন: অন্ধকারের মতো কুফরও তার ভেতরের মানুষ আর মুক্তির পথের মাঝখানে এসে দাঁড়ায়।"
+          },
+          {
+            "en": "Why darknesses, in the plural? As-Sa'di counts ignorance, disbelief, wrongdoing, stubbornness and sins. Ibn 'Ashur thinks the plural is simply how good Arabic uses the word, and passes on another view with it is said: that it points to disbelief, ignorance and stubbornness, a darkness each. Ibn Kathir sets the layered sea of 24:40 beside the phrase.",
+            "bn": "অন্ধকার শব্দটা বহুবচনে কেন? সা'দী গোনেন অজ্ঞতা, কুফর, জুলুম, জেদ আর গুনাহ। ইবন আশূরের মতে বিশুদ্ধ আরবিতে শব্দটি এভাবেই চলে, আর অন্য একটি মত তিনি 'বলা হয়' বলে জানিয়ে দেন: কুফর, অজ্ঞতা ও জেদ, প্রতিটিই একেকটি অন্ধকার। ইবন কাসীর এ কথার পাশে রাখেন ২৪:৪০ আয়াতের স্তরে স্তরে আঁধার সমুদ্র।"
+          },
+          {
+            "en": "Al-Alusi mentions a way of parsing the phrase that some preferred. Take in darknesses as describing their state, and their deafness and muteness become tied to it: they are so while they are in the dark, and if they were brought out of it they would hear and speak. This article adds a thought of its own. Darkness here is somewhere a person is, and people can be brought out of a place. In 2:257 Allah is the One who brings those who believe out of darknesses into light.",
+            "bn": "বাক্যটা পড়ার একটা ধরন আলূসী উল্লেখ করেন, কেউ কেউ যেটিকে এগিয়ে রেখেছেন। 'অন্ধকারের মধ্যে' কথাটিকে তাদের অবস্থার বর্ণনা ধরলে বধিরতা আর মূকতাও সে অবস্থার সঙ্গে বাঁধা পড়ে। যতক্ষণ অন্ধকারে আছে ততক্ষণই তারা এমন। সেখান থেকে বের করে আনা হলে তারা শুনত, কথাও বলত। এর সঙ্গে এ লেখার নিজের একটা ভাবনা যোগ করা যায়। এখানে অন্ধকার হলো মানুষ যেখানে আছে সেই জায়গা। আর জায়গা থেকে মানুষকে বের করে আনা যায়। ২:২৫৭ আয়াতে আল্লাহই মুমিনদের নানা অন্ধকার থেকে আলোয় বের করে আনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Likeness Now, or Literal Later",
+          "bn": "এখনকার উপমা, নাকি পরকালের বাস্তব"
+        },
+        "p": [
+          {
+            "en": "Most of the commentaries read here take the words as a figure for life in this world. Al-Qurtubi says the deniers lost the benefit of their hearing and sight. He then records another opinion, from Abu 'Ali: the meaning may be that they are deaf and mute in the Hereafter, and then the words are literal. Ar-Razi reports the support offered for it, the gathering of 17:97, and adds that Abu 'Ali allowed the worldly reading too, as a comparison. Abu Hayyan calls the figure the apparent sense; al-Alusi finds the literal reading far-fetched.",
+            "bn": "এখানে পড়া বেশির ভাগ তাফসীর কথাগুলোকে দুনিয়ার জীবনেরই উপমা ধরেছে। কুরতুবী বলেন, অস্বীকারকারীরা নিজেদের শোনা ও দেখার উপকার হারিয়েছে। তারপর তিনি আবু আলীর আরেকটি মত আনেন: অর্থ এমনও হতে পারে যে তারা আখিরাতে বধির ও মূক হবে, তখন কথাটা আক্ষরিক। এর পক্ষে ১৭:৯৭ আয়াতের হাশরের বর্ণনা দেখানো হয়, রাযী তা জানান। তিনি এ-ও জানান, তুলনা হিসেবে দুনিয়ার অর্থটিও আবু আলী মেনে নিয়েছেন। আবু হাইয়ানের মতে উপমাই বাহ্যিক অর্থ, আর আলূসীর কাছে আক্ষরিক পাঠটি দূরের কথা।"
+          },
+          {
+            "en": "If you are deaf, or do not speak, neither reading is describing you, and no one may turn these words on you. Abu as-Su'ud himself remarks that a deaf and mute person who can see may understand something by another's gesture, and make his own mind known the same way. The verse's image goes further, he explains, to show how deep in ignorance the deniers were: it pictures people whom no signal reaches at all. This article adds only that truth can come by a hand, a page or a touch, and a heart can answer each.",
+            "bn": "আপনি যদি কানে না শোনেন বা কথা বলতে না পারেন, দুই পাঠের কোনোটিই আপনার বর্ণনা দিচ্ছে না, আর এসব শব্দ আপনার দিকে ছুড়ে দেওয়ার অধিকারও কারও নেই। আবুস সুঊদ নিজেই বলেন, যে বধির ও মূক মানুষ চোখে দেখেন, তিনি অন্যের ইশারা থেকে কিছু বুঝে নিতে পারেন, একইভাবে নিজের মনের কথাও জানাতে পারেন। তাঁর ব্যাখ্যায় আয়াতের উপমাটি আরও দূরে যায়, অস্বীকারকারীরা অজ্ঞতার কত গভীরে ছিল তা বোঝাতে: এ এমন মানুষের ছবি, যাদের কাছে কোনো সংকেতই পৌঁছায় না। এ লেখা নিজের থেকে শুধু এটুকু যোগ করে: সত্য হাতের ইশারায়, বইয়ের পাতায় বা স্পর্শেও পৌঁছাতে পারে, আর অন্তর প্রতিটিতেই সাড়া দিতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Will, and Their Own Doing",
+          "bn": "তাঁর ইচ্ছা, আর তাদের নিজেদের কাজ"
+        },
+        "p": [
+          {
+            "en": "Man yasha'i Allahu yudlilhu: whom Allah wills, He leaves astray. Ibn 'Ashur hears in it the answer to a question the first half raises: with proofs this clear, why are they not guided? At-Tabari says Allah is the One who leads astray whom He wills and guides whom He loves to guide, granting him success by His favour, and that all good is in His hand. Al-Qurtubi sees justice carried out in the one and favour in the other. Then he adds a line worth keeping: the willing concerns those very deniers, so some of them He leaves astray, and some of them He guides.",
+            "bn": "মান ইয়াশাইল্লাহু ইউদলিলহু: আল্লাহ যাকে চান পথহারা করেন। প্রথম অংশ থেকে একটা প্রশ্ন ওঠে, ইবন আশূর এখানে তারই উত্তর শোনেন: প্রমাণ যখন এত স্পষ্ট, তারা পথ পায় না কেন? তাবারী বলেন, যাকে চান পথহারা করেন আল্লাহই, আর যাকে হিদায়াত দিতে ভালোবাসেন, নিজের অনুগ্রহে তাওফীক দিয়ে তাকে হিদায়াত দেন। সব কল্যাণ তাঁরই হাতে। কুরতুবীর মতে একজনের বেলায় কার্যকর হয় তাঁর ইনসাফ, অন্যজনের বেলায় তাঁর অনুগ্রহ। তারপর তিনি এমন একটা কথা বলেন, যা মনে রাখার মতো। এ ইচ্ছা ওই অস্বীকারকারীদের নিয়েই, তাই তাদের কাউকে তিনি পথহারা রাখেন, আবার কাউকে হিদায়াত দেন।"
+          },
+          {
+            "en": "What part do people have in it? As-Sa'di says the deniers shut the door of guidance on themselves and opened the door of ruin, and that Allah guides and leaves astray as His favour and wisdom require. Tantawi writes that neither is forced on a servant without choice; a person chooses the road he walks. Two readings then stand side by side. Ar-Razi finds the verse explicit that guidance and straying come from Allah alone. Az-Zamakhshari explains leaves astray as forsaking a person and leaving him to his straying, and sets on a path as showing him grace. Theologians have long argued over this; this article takes no side.",
+            "bn": "এতে মানুষের নিজের ভাগ কতটুকু? সা'দী বলেন, অস্বীকারকারীরা নিজেরাই নিজেদের ওপর হিদায়াতের দরজা বন্ধ করেছে, খুলেছে ধ্বংসের দরজা। আর আল্লাহ হিদায়াত দেন ও পথহারা করেন তাঁর অনুগ্রহ ও হিকমত অনুযায়ী। তানতাবী লেখেন, এর কোনোটাই বান্দার ওপর এমনভাবে চাপানো নয় যে তার কোনো বাছাই থাকে না। মানুষ যে পথে চলে, তা সে নিজেই বেছে নেয়। এরপর দুটি পাঠ পাশাপাশি থাকে। রাযীর কাছে আয়াতটি স্পষ্ট: হিদায়াত ও পথহারা হওয়া দুটিই কেবল আল্লাহর পক্ষ থেকে। যামাখশারীর ব্যাখ্যায় পথহারা করা মানে মানুষকে সাহায্য না করে তার ভ্রান্তির মধ্যে ছেড়ে দেওয়া, আর পথে স্থাপন করা মানে তাকে অনুগ্রহ করা। কালামবিদেরা এ নিয়ে দীর্ঘ তর্ক করেছেন, এ লেখা কোনো পক্ষ নেয় না।"
+          },
+          {
+            "en": "Ibn 'Ashur describes how it looks from below. Many people take a first step into error. Then a warning comes, or the thought of being lost, but insistence will not let the person stop, until straying becomes his character. And Allah's leaving astray, he adds, is never a command to stray, nor a prompting to it. That is the work of Shaytan.",
+            "bn": "মানুষের দিক থেকে ব্যাপারটা কেমন দেখায়, ইবন আশূর তার বর্ণনা দেন। ভুল পথে প্রথম পা অনেকেই ফেলে। তারপর কোনো উপদেশদাতা সাবধান করেন, কিংবা নিজের মনেই খটকা লাগে যে সে পথ হারিয়েছে। কিন্তু জেদ তাকে থামতে দেয় না, শেষে পথভ্রষ্টতাই হয়ে যায় তার স্বভাব। তিনি আরও বলেন, আল্লাহর পথহারা করা মানে পথ হারানোর আদেশ নয়, সেদিকে উসকে দেওয়াও নয়। সে কাজ শয়তানের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lifted Onto the Road",
+          "bn": "পথের ওপর তুলে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "The last clause changes its verb. After leaves him astray we might expect guides him; the verse says yaj'alhu 'ala siratin mustaqim, He sets him upon a straight path. Al-Alusi reports an explanation: guidance in the sense of pointing the way is given to all, so this wording means more, that Allah directs a person to it and carries him onto it. Al-Biqa'i hears firmness in the word upon. Al-Baghawi names the path as Islam. And Abu as-Su'ud says that whoever goes by it does not stray, and whoever stands firm on it does not slip.",
+            "bn": "শেষ বাক্যে ক্রিয়াটা বদলে যায়। পথহারা করেন বলার পর আমরা হয়তো আশা করতাম, হিদায়াত দেন। আয়াত বলছে ইয়াজআলহু আলা সিরাতিম মুস্তাকীম: তাকে সরল পথের ওপর স্থাপন করেন। আলূসী একটা ব্যাখ্যা জানান। পথ দেখিয়ে দেওয়া অর্থে হিদায়াত সবার জন্যই আছে, তাই এ শব্দে আরও বেশি কিছু বোঝায়: আল্লাহ তাকে পথের দিশা দেন, আবার সে পথে তুলেও দেন। বিকাঈ 'ওপর' শব্দটিতে দৃঢ়ভাবে দাঁড়ানোর ইশারা পান। বাগাভী বলেন, পথটি ইসলাম। আর আবুস সুঊদের কথায়, এ পথে যে চলে সে পথ হারায় না, এখানে যার পা স্থির সে পিছলে পড়ে না।"
+          },
+          {
+            "en": "Ibn 'Ashur completes his scene. Against the group lost in the dark he sets a traveller on a clear road that does not bend: he is not bewildered and does not miss his aim, and because the road is straight it is easier to walk and sooner at its end. Such a person, he says, was given a mind that turns back from error and listens to advice. In a general narration, not about this verse, the Prophet ﷺ taught 'Ali (RA) to picture a road when asking Allah for guidance. Sahih Muslim (2725) has it, and the reflection on 26:78 gives the words.",
+            "bn": "যে দৃশ্য দিয়ে ইবন আশূর শুরু করেছিলেন, এবার তিনি তা পূর্ণ করেন। অন্ধকারে পথ হারানো দলটির বিপরীতে তিনি দাঁড় করান এক পথিককে। তার রাস্তা পরিষ্কার, কোথাও বাঁকা নয়। সে দিশেহারা হয় না, লক্ষ্যও হারায় না। রাস্তা সোজা বলে চলতে সহজ, পৌঁছানোও যায় তাড়াতাড়ি। তিনি বলেন, এমন মানুষকে দেওয়া হয়েছে সেই বুদ্ধি, যা ভুল থেকে ফিরে আসে আর উপদেশে কান দেয়। একটি সাধারণ হাদীসে, যা এ আয়াত নিয়ে নয়, নবী ﷺ আলী (রাঃ)-কে শিখিয়েছিলেন আল্লাহর কাছে হিদায়াত চাওয়ার সময় একটা রাস্তার কথা মনে আনতে। সহীহ মুসলিমে তা আছে (২৭২৫), কথাগুলো পাওয়া যাবে ২৬:৭৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Names Are Given",
+          "bn": "কারও নাম বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "The verse says that guidance is given by Allah; it is not ours to give or refuse. Nobody may call a neighbour, a relative or the follower of another faith deaf or lost on the strength of it, or announce that Allah has willed someone's ruin. Al-Biqa'i notes that guiding such people is beyond everyone except Allah, who does what He wills. And some of these very deniers, in al-Qurtubi's reading, He guides. So if you fear for yourself, or for someone you love, nothing here says that either of you is lost. Keep asking Allah, and keep speaking kindly.",
+            "bn": "আয়াতটি জানায়, হিদায়াত দেন আল্লাহ। তা দেওয়া বা আটকে রাখা আমাদের কাজ নয়। এর জোরে কেউ প্রতিবেশীকে, আত্মীয়কে বা অন্য ধর্মের কাউকে বধির বা পথহারা বলতে পারে না। আল্লাহ অমুকের সর্বনাশ চেয়েছেন, এমন ঘোষণাও দিতে পারে না। বিকাঈ মনে করিয়ে দেন, এমন মানুষকে পথ দেখানো আল্লাহ ছাড়া আর সবার সাধ্যের বাইরে, আর তিনি যা চান তা-ই করেন। আর কুরতুবীর পাঠে এই অস্বীকারকারীদেরই কাউকে কাউকে তিনি হিদায়াত দেন। তাই নিজেকে নিয়ে বা প্রিয় কাউকে নিয়ে যদি আপনার ভয় হয়, এখানে কোথাও বলা নেই যে আপনাদের কেউ হারিয়ে গেছেন। আল্লাহর কাছে চাইতে থাকুন, নরম ভাষায় কথা বলে যান।"
+          },
+          {
+            "en": "No commentary read here gives a report with a chain on why this verse came down. At-Tabari draws from its words a thought about being made. The person in the dark does not see that the One who made him, and planned for him in the best way, did not create him for nothing or leave him to himself, and gave him what he has only to use in obeying Him. He is heedless of what Allah will do on the Day he is gathered with the other communities, the gathering named at the end of 6:38.",
+            "bn": "এ আয়াত কেন নাযিল হলো, তা নিয়ে সনদসহ কোনো বর্ণনা এখানে পড়া কোনো তাফসীরে নেই। আয়াতের কথাগুলো থেকে তাবারী মানুষের সৃষ্টি নিয়ে একটা ভাবনা বের করেন। অন্ধকারের মানুষটি দেখে না, যিনি তাকে গড়েছেন, সবচেয়ে সুন্দরভাবে তার সব ব্যবস্থা করেছেন, তিনি তাকে অকারণে সৃষ্টি করেননি, এমনি ছেড়েও দেননি। তাকে যা দিয়েছেন, দিয়েছেন শুধু তাঁর আনুগত্যে লাগানোর জন্য। যেদিন অন্য সব দলের সঙ্গে তাকেও একত্র করা হবে, সেদিন আল্লাহ কী করবেন, সে বিষয়ে সে উদাসীন। সেই একত্র করার কথা আছে ৬:৩৮ আয়াতের শেষে।"
+          },
+          {
+            "en": "What follows is this article's own application. Ibn 'Ashur's people in the dark could not receive directions, ask, or look about them. Most of us have some way to do each. Advice still reaches us, so let one piece in today without preparing a reply. We can ask, so bring a hidden question to someone who knows. We can look, so give one ordinary sign, a bird or a verse, a full minute. And since being set upon the path is Allah's gift, ask Him for it by name in the next prayer, where 1:6 already holds the words.",
+            "bn": "এর পরের কথাগুলো এ লেখার নিজের প্রয়োগ। ইবন আশূরের ছবির মানুষেরা পথের কথা জানতে পারত না, জিজ্ঞেস করতে পারত না, চারপাশে তাকাতেও পারত না। আমাদের বেশির ভাগেরই এর প্রতিটির কোনো না কোনো উপায় আছে। উপদেশ আমাদের কাছে পৌঁছায়, তাই আজ একটা উপদেশ মনে ঢুকতে দিন, মনে মনে জবাব তৈরি না করেই। আমরা জিজ্ঞেস করতে পারি, তাই যে প্রশ্ন লুকিয়ে রেখেছি তা নিয়ে এমন কারও কাছে যাই যিনি জানেন। আমরা তাকাতে পারি, তাই সাধারণ একটা নিদর্শনকে, একটা পাখি কিংবা একটা আয়াতকে, পুরো এক মিনিট দিই। আর সরল পথে উঠতে পারা যেহেতু আল্লাহর দান, পরের নামাযে তা নাম ধরেই চাই। চাওয়ার ভাষা ১:৬ আয়াতে আগে থেকেই আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "6:40": {
     "sections": [
       {
